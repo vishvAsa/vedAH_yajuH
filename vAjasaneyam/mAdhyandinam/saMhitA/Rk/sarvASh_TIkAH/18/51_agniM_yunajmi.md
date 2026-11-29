@@ -63,7 +63,7 @@ by him may we fly to the summit of the ruddy one, ascending light in the highest
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.7.13)
 
 - अग्नि᳓म्
 - युनज्मि

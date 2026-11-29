@@ -63,7 +63,7 @@ and to be seen with great light, with shining glows, o Agni, come with high prai
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.1.4)
 
 - उ᳓त्
 - उ

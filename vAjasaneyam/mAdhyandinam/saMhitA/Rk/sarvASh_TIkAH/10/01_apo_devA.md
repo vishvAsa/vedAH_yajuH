@@ -75,7 +75,7 @@ with which they sprinkled Mitra and Varuṇa, with which they led Indra across h
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-1.8.11)
 
 - अपः᳓
 - देवीः᳓
@@ -97,7 +97,7 @@ with which they sprinkled Mitra and Varuṇa, with which they led Indra across h
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-1.8.11)
 
 - अपः᳓
 - देवीः᳓

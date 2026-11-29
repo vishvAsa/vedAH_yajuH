@@ -63,7 +63,7 @@ with both may we fly to the world of the virtuous, whither went the ancient sage
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.7.13)
 
 - इमौ᳓
 - ते

@@ -96,7 +96,7 @@ Varuṇa made a dwelling in the rivers, the child of the waters, within the most
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-1.8.12)
 
 - सध-मा᳓दः
 - द्युम्न्याः᳙ (*MS*-2, समानान्तर-पाठः (MS))

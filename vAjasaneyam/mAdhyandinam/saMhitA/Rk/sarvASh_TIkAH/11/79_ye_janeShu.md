@@ -75,7 +75,7 @@ whoever in the thickets are evil-minded, those I place between your jaws.
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.1.10)
 
 - ये᳓
 - ज᳓नेषु
@@ -94,7 +94,7 @@ whoever in the thickets are evil-minded, those I place between your jaws.
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.1.10)
 
 - ये᳓
 - ज᳓नेषु

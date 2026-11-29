@@ -38,7 +38,7 @@ o Agni of the loose earth, be overlord; bestow food and nourishment on our sacri
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-K)
+(Non-differing pada-s from the almost identical VS-K-13.59)
 
 - स᳓म्
 - वाम्

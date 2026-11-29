@@ -77,7 +77,7 @@ into whom this whole world has entered, upon her may the god Savitṛ impel our 
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-1.7.7)
 
 - वा᳓जस्य
 - नु᳓
@@ -103,7 +103,7 @@ into whom this whole world has entered, upon her may the god Savitṛ impel our 
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-1.7.7)
 
 - वा᳓जस्य
 - न᳓ (*MS*-806, *TS*-758, *RV*-2095, *TB*-429, *TK*-53, *AV*-649, *SB-M*-2493, *SB-K*-2328, *VS-M*-183, *VS-K*-160)

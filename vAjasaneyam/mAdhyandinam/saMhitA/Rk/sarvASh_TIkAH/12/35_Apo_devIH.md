@@ -56,7 +56,7 @@ let the wives, having good husbands, bow to him; bear him well like a mother her
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.2.3)
 
 - आ᳓पः
 - देवीः

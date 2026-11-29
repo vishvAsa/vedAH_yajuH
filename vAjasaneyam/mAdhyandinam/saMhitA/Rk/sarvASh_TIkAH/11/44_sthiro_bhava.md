@@ -57,7 +57,7 @@ be broad, easy to sit upon, bearer of Agni's soil.
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.1.4)
 
 - स्थिरः᳓
 - भव

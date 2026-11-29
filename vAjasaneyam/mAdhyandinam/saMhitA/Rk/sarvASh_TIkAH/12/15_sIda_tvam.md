@@ -63,7 +63,7 @@ do not scorch her with flame, nor with heat; shine brightly inside her with clea
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.1.9)
 
 - सी᳓द
 - त्व᳓म्

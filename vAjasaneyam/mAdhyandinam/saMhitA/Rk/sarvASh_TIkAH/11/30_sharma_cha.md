@@ -44,7 +44,7 @@ spacious, dwell together, bear Agni who is in the soil.
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-K)
+(Non-differing pada-s from the almost identical VS-K-12.30)
 
 - श᳓र्म
 - च

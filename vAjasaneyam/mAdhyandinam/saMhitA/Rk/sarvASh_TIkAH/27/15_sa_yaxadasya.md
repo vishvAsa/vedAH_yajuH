@@ -55,7 +55,7 @@ Worship let him pay to the greatness of him, of Agni; He [1] indeed is pre-emine
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.1.8)
 
 - सः᳓
 - यक्षत्

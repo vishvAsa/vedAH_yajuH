@@ -60,7 +60,7 @@ joint by joint let them make stitchings, stitching your limbs.
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.2.12)
 
 - दै᳓व्याः
 - अध्वर्य᳓वः

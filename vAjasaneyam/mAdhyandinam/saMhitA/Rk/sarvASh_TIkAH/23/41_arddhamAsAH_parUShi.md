@@ -60,7 +60,7 @@ let the Maruts, the days and nights, bring into order what is torn apart.
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.2.12)
 
 - अर्ध-मासाः᳓
 - प᳓रूंषि
