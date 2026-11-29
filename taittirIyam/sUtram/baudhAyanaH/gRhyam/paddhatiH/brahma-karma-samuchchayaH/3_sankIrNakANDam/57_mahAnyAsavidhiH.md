@@ -136,7 +136,7 @@ title = "५७ महान्यासविधिः"
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ विभूर्\ असि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH">
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
 </div>
 
 अं शिखायै नमः ॥१॥ ॐ आं वह्निरसि हव्यवाहनो रौद्रेणा॰ हिँसीः ॥ आं शिरसे नमः ॥२॥ ॐ इं
@@ -144,7 +144,7 @@ title = "५७ महान्यासविधिः"
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ श्वात्रो\ ऽसि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH">
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
 </div>
 
 इं मूर्ध्ने नमः ॥३॥ ॐ ईं
@@ -152,7 +152,7 @@ title = "५७ महान्यासविधिः"
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०४\ तुथोऽसि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH">
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
 </div>
 
 ईं ललाटाय नमः ॥४॥ ॐ उं उशिगसि कवी रौद्रेणा॰ हिँसीः ॥ उं नेत्राभ्यां नमः ॥५॥ ॐ ऊं अङ्घारिरसि बम्भारी रौद्रेणा॰ हिँसीः ॥ ऊं कर्णाभ्यां नमः ॥६॥ ॐ ऋं
@@ -160,7 +160,7 @@ title = "५७ महान्यासविधिः"
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ अवस्युर्\ असि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH">
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
 </div>
 
 ऋं मुखाय नमः ॥७॥

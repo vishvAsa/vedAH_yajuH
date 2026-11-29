@@ -327,7 +327,7 @@ title = "०८ उदकशान्तिविधिः"
 अ᳓था᳓भयं कृणुहि विश्व᳓तो नः
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/8_rAjasUyAdi/07_chAturmAsyeShu_shunAsIryaparva/ye_devAH_purassadaH.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/8_rAjasUyAdi/07_chAturmAsyeShu_shunAsIryaparva/ye_devAH_purassadaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये᳓ देवाᳶ᳓ पुरस्-स᳓दोऽग्नि᳓-नेत्राः [रक्षो-ह᳓णस्,  
@@ -335,36 +335,6 @@ title = "०८ उदकशान्तिविधिः"
 ते᳓ नोऽवन्तु,  
 ते᳓भ्यो न᳓मस्,  
 ते᳓भ्यस् स्वा᳓हा ]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-The gods that sit in the east, led by Agni;
-</details>
-
-<details><summary>मूलम्</summary>
-
-ये दे॒वाᳶ पु॑र॒स्सदो॒ऽग्निने॑त्राः [रक्षो॒हण॒स्ते नᳶ॑ पान्तु॒ ते नो॑ऽवन्तु॒ तेभ्यो॑  नम॒स्तेभ्य॒स्स्वाहा॑ ]
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ये । दे॒वाः । पु॒र॒स्सद॒ इति॑ पुरः-सदः॑ । अ॒ग्निने॑त्रा॒ इत्य॒ग्नि-ने॒त्राः॒ ।
-</details>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-ये दे॒वाᳶ पु॑र॒स्सदो॒ऽग्निने॑त्रा दक्षिण॒सदो॑ य॒मने॑त्राᳶ पश्चा॒त्सद॑स्सवि॒तृने॑त्रा उत्तर॒सदो॒ वरु॑णनेत्रा उपरि॒षदो॒ बृह॒स्पति॑नेत्रा रक्षो॒हण॒स्ते नᳶ॑ पान्तु॒ ते नो॑ऽवन्तु॒ तेभ्यः॑ [12] स्वाहा
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ये देवाः पुरस्सदः पूर्वस्यां दिशि सीदन्तीति । 'पूर्वापराधराणाम्' इत्यसिप्रत्ययः ।   
-अग्निनेत्राः अग्निप्रधानाः । 'छन्दसि नेतुरुपसङ्ख्यानम्' इत्यप्रत्ययः, 'ऋतश्छन्दसि' इति कबभावः ।    
-रक्षोहणः रक्षसां हन्तारः, ते नो ऽस्मान्पान्तु, ते नोस्मानवन्तु प्रीणयन्तु, तेभ्यो नमः नमस्कुर्मः, तेभ्यस्स्वाहा स्वाहुतमस्तु ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -376,29 +346,6 @@ The gods that sit in the east, led by Agni;
 ते᳓भ्यस् स्वा᳓हा ]
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-that sit in the south, led by Yama;
-</details>
-
-<details><summary>मूलम्</summary>
-
-[ये दे॒वाः] द॑क्षिण॒सदो॑ य॒मने॑त्राः [रक्षो॒हण॒स्ते नᳶ॑ पान्तु॒ ते नो॑ऽवन्तु॒ तेभ्यो॑  नम॒स्तेभ्य॒स्स्वाहा॑ ]
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-द॒क्षि॒ण॒सद॒ इति॑ दक्षिण-सदः॑ । य॒मने॑त्रा॒ इति॑ य॒म-ने॒त्राः॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-एवं ये देवाः दक्षिणसदः यमनेत्रा रक्षोहणः ते नः पान्तु ते नोवन्त्वित्यादि ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [ये᳓ देवाः᳓] पश्चात्-स᳓दस् सवितृ᳓-नेत्राः [रक्षो-ह᳓णस्,  
@@ -406,29 +353,6 @@ that sit in the south, led by Yama;
 ते᳓ नोऽवन्तु,  
 ते᳓भ्यो न᳓मस्,  
 ते᳓भ्यस् स्वा᳓हा ]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-that sit in the west, led by Savitr;
-</details>
-
-<details><summary>मूलम्</summary>
-
-[ये दे॒वाः] प॑श्चा॒त्सद॑स्सवि॒तृने॑त्राः [रक्षो॒हण॒स्ते नᳶ॑ पान्तु॒ ते नो॑ऽवन्तु॒ तेभ्यो॒ नम॒स्तेभ्य॒स्स्वाहा॑]
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-प॒श्चा॒त्सद॒ इति॑ पश्चात्-सदः॑ । स॒वि॒तृने॑त्रा॒ इति॑ सवि॒तृ-ने॒त्राः॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-तथा ये देवाः पश्चात्सदः सवितृनेत्राः रक्षोहण इत्यादि ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -440,29 +364,6 @@ that sit in the west, led by Savitr;
 ते᳓भ्यस् स्वा᳓हा ]
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-that sit in the north, led by Varuna;
-</details>
-
-<details><summary>मूलम्</summary>
-
-[ये दे॒वाः] उ॑त्तर॒सदो॒ वरु॑णनेत्राः [रक्षो॒हण॒स्ते नᳶ॑ पान्तु॒ ते नो॑ऽवन्तु॒ तेभ्यो॑  नम॒स्तेभ्य॒स्स्वाहा॑ ]
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-उ॒त्त॒र॒सद॒ इत्यु॑त्तर-सदः॑ । वरु॑णनेत्रा॒ इति॒ वरु॑ण-ने॒त्राः॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ये देवा उत्तरसदो वरुणनेत्राः रक्षोहण इत्यादि ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [ये᳓ देवाः᳓] उपरि-ष᳓दो बृ᳓हस्-प᳓ति-नेत्राः रक्षो-ह᳓णस्,  
@@ -470,31 +371,6 @@ that sit in the north, led by Varuna;
 ते᳓ नोऽवन्तु,  
 ते᳓भ्यो न᳓मस्,  
 ते᳓भ्यस् स्वा᳓हा ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-that sit above, led by Brhaspati; that slay the Raksases; may they protect us, may they help us; to them homage; to them hail! [1]
-</details>
-
-<details><summary>मूलम्</summary>
-
-[ये दे॒वाः] उ॑परि॒षदो॒ बृह॒स्पति॑नेत्राः रक्षो॒हण॒स्ते नᳶ॑ पान्तु॒ ते नो॑ऽवन्तु॒ तेभ्यो॒ नम॒स्तेभ्य॒स्स्वाहा॥
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-उ॒प॒रि॒षद॒ इत्यु॑परि-सदः॑ । बृह॒स्पति॑नेत्रा॒ इति॒ बृह॒स्पति॑-ने॒त्राः॒ । र॒क्षो॒हण॒ इति॑ रक्षः-हनः॑ । ते । नः॒ । पा॒न्तु॒ । ते । नः॒ । अ॒व॒न्तु॒ । तेभ्यः॑ । नमः॑ । तेभ्यः॑ । स्वाहा॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ये देवा उपरिषदो बृहस्पतिनेत्राः ।
-
-रक्षोहण इत्यादि । वनस्पत्यादित्वात् बृहस्पतिशब्दे पूर्वोत्तरयोः पदयोर्युगपत्प्रकृतिस्वरत्वम् ॥
-</details>
 </details>
 </div>
 
@@ -506,15 +382,7 @@ that sit above, led by Brhaspati; that slay the Raksases; may they protect us, m
 
 यज्ञ आयुष्मान्त्स दक्षिणाभिरायुष्मान्तेन त्वायुषायुष्मन्तङ्करोमि ॥ ब्रह्मायुष्मत्तद्ब्राह्मणैरायुष्मत्तेन त्वायुषायु प्मन्तङ्करोमि ॥ देवा आयुष्मन्तस्तेऽमृतेनायुष्मन्तस्तेन त्वायुषायुष्मन्तङ्करोमि ॥ ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/2/3/13_pApmanA_gRhItasyeShTiH/yA_vAm.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-1'यः पाप्मना गृहीतस्स्यात्तस्मा एतामैन्द्रावरुणीं पयस्यां निर्वपेत्' इत्यादि कारणं वक्ष्यति । तां पुरोडाशाच्चतुर्धा कृत्वा व्यूहति - यावामिन्द्रावरुणेति चतुर्भिर्मन्त्रैः॥ यतव्या सहस्या रक्षस्या तेजस्येति चतुर्णां विशेषः । शेषस्तुल्यः ।
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/2/3/13_pApmanA_gRhItasyeShTiH/yA_vAm.md">
 <details><summary>विश्वास-प्रस्तुतिः - सङ्क्षेपः</summary>
 
 [या᳓ वाम् इन्द्रावरुणा] यतव्या᳙ [तनू᳓स् त᳓येम᳓म् अँ᳓हसो मुञ्चतम्] ।  
@@ -533,56 +401,10 @@ that sit above, led by Brhaspati; that slay the Raksases; may they protect us, m
 त᳓येम᳓म् अँ᳓हसो मुञ्चतम् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-That body of yours, to be striven for, O Indra and Varuna, with that do ye free this one from tribulation;
-</details>
-
-<details><summary>मूलम्</summary>
-
-या वा॑मिन्द्रावरुणा यत॒व्या॑ त॒नूस्तये॒ममँह॑सो मुञ्चतम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-या । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णेती॑न्द्रा-व॒रु॒णा॒ । य॒त॒व्या॑ । त॒नूः । तया॑ । इ॒मम् । अँह॑सः । मु॒ञ्च॒त॒म्॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-हे इन्द्रावरुणा इन्द्रावरुणौ । 'सुपां सुलुक्' इत्याकारः । 'देवताद्वन्द्वे च' इति पूर्वपदस्यानङ् । वां युवयोः या यतव्या तनूः शरीरं । यातूनि यातुधानाः रक्षांसि तेषां हननी रक्षोयातूनां हन्त्रीति यावत् । तया तन्वा इमं यजमानं अंहसः पापात् अमुञ्चतं शोधयतम् ॥
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 या᳓ वाम् इन्द्रावरुणा  
 सहस्या᳙ [तनू᳓स् त᳓येम् अ᳓मँ᳓हसो मुञ्चतम्] ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-that strong [body of yours, O Indra and Varuna, with that do ye free him from tribulation].
-</details>
-
-<details><summary>मूलम्</summary>
-
-या वा॑मिन्द्रावरुणा सह॒स्या॑ {रक्ष॒स्या॑ तेज॒स्या॑ } त॒नूस्तये॒ममँह॑सो मुञ्चतम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-[या । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णेती॑न्द्रा-व॒रु॒णा॒ ।] स॒ह॒स्या॑ । [त॒नूः । तया॑ । इ॒मम् । अँह॑सः । मु॒ञ्च॒त॒म्॒ ।]
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-2यावामित्यादि ॥ या सहस्या तनूः सहो बलं अभिभवितृत्वं तद्वती । 'मत्वर्थे मासतन्वोः' इति यत् । समानमन्यत् ॥
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -590,68 +412,9 @@ that strong [body of yours, O Indra and Varuna, with that do ye free him from tr
 [या᳓ वामिन्द्रावरुणा] रक्षस्या᳙ [तनू᳓स् त᳓येम᳓म् अँ᳓हसो मुञ्चतम्] ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that] protecting [body of yours, O Indra and Varuna, with that do ye free him from tribulation].
-</details>
-
-<details><summary>मूलम्</summary>
-
-या वा॑मिन्द्रावरुणा {सह॒स्या॑} रक्ष॒स्या॑ {तेज॒स्या॑} त॒नूस्तये॒ममँह॑सो मुञ्चतम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-[या । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णेती॑न्द्रा-व॒रु॒णा॒ ।] र॒क्ष॒स्या॑ । [त॒नूः । तया॑ । इ॒मम् । अँह॑सः । मु॒ञ्च॒त॒म्॒ ।]
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-3यावामित्यादि ॥ या रक्षस्या तनूः रक्षसां हननी । स एव यत् । ततोनुषङ्गः ॥
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [या᳓ वामिन्द्रावरुणा] तेजस्या᳙ तनू᳓स् त᳓येम᳓म् अँ᳓हसो मुञ्चतम् ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that] brilliant body of yours, [O Indra and Varuna,] with that do ye free him from tribulation.
-</details>
-
-<details><summary>मूलम्</summary>
-
-या वा॑मिन्द्रावरुणा {सह॒स्या॑ रक्ष॒स्या॑} तेज॒स्या॑ त॒नूस्तये॒ममँह॑सो मुञ्चतम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-[या । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णेती॑न्द्रा-व॒रु॒णा॒ ।] ते॒ज॒स्या॑ । त॒नूः । तया॑ । इ॒मम् । अँह॑सः । मु॒ञ्च॒त॒म्॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-4यावामित्यादि ॥ या तेजस्या तनूः तेजस्विनी । पूर्ववन्मत्वर्थीयो यत् । स्पष्टमन्यत् ॥
-</details>
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-5-12अथोपहोमा अष्टौ - योवामित्यादयः ॥
-</details>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-यो वा॑मिन्द्रावरुणाव॒ग्नौ स्राम॒स्तव्ँवा॑मे॒तेनाव॑ यजे॒ यो वा॑मिन्द्रावरुणा द्वि॒पात्सु॑ प॒शुषु॒ चतु॑ष्पात्सु गो॒ष्ठे गृ॒हेष्व॒प्स्वोष॑धीषु॒ वन॒स्पति॑षु॒ स्राम॒स्तव्ँवा॑मे॒तेनाव॑ यजे
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -660,55 +423,9 @@ that strong [body of yours, O Indra and Varuna, with that do ye free him from tr
 तव्ँ᳓ वाम् एते᳓ना᳓वयजे ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-That disease of yours, O Indra and Varuna, that is in the fire, that of yours I appease hereby;
-</details>
-
-<details><summary>मूलम्</summary>
-
-यो वा॑मिन्द्रावरुणाव॒ग्नौ स्राम॒स्तव्ँवा॑मे॒तेनाव॑ यजे ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-यः । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णा॒विती॑न्द्रा-व॒रु॒णौ॒ । अ॒ग्नौ । स्रामः॑ । तम् । वा॒म्॒ । ए॒तेन॑ । अवेति॑ । य॒जे॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अग्न्यादयो वनस्पत्यन्ता विशेषाः । शिष्टमष्टस्वप्यनुषज्यते । स्रावयति नाशयतीति स्रामः पाप्मा येनायं गृहीतः । यो वां युवयोस्सम्बन्धिनो यजमानस्य अग्नौ स्रामः अग्न्याधारः पाप्मा तेन कृतः तं वा युवयोस्सम्बन्धिनानेन कर्मणा अवयजे नाशयामि हे इन्द्रावरुणौ । अवपूर्वो यजिर्विनाशकर्मा ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यो᳓ वाम् इन्द्रा-वरुणा द्विपा᳓त्सु पशु᳓षु  [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-यो वा॑मिन्द्रावरुणा द्वि॒पात्सु॑ प॒शुषु॒
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-यः । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णेती॑न्द्रा-व॒रु॒णा॒ । द्वि॒पात्स्विति॑ द्वि॒पात्-सु॒ । प॒शुषु॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'यो द्विपास्तु पशुषु स्रामः' इति द्वितीये । द्विपादो मनुष्याः । ' सङ्ख्यासुपूर्वस्य' इति लोपस्समासान्तः, 'पादः पत्' इति पद्भावः, 'द्वित्रिभ्यां पाद्दन्' इत्युत्तरपदान्तोदात्तत्वम् ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -716,55 +433,9 @@ that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [th
 [यो᳓ वाम् इन्द्रा-वरुणा] च᳓तुष्पात्सु पशु᳓षु  [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the four-footed, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-चतु॑ष्पात्सु प॒शुषु॒
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-चतु॑ष्पा॒त्स्विति॒ चतु॑ष्पात्-सु॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'यश्चतुष्पात्सु पशुषु स्रामः' इति तृतीये । स्वरवर्जं पूर्ववत् । गवादयः चतुष्पादः ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [यो᳓ वाम् इन्द्रा-वरुणा] गोष्ठे᳓  [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the cattle yard, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-गो॒ष्ठे
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-गो॒ष्ठ इति॑ गो-स्थे ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'यो गोष्ठे' इति चतुर्थे । गावस्तिष्ठन्त्यस्मिन्निति 'सुपि स्थः' इति कः । 'अम्बाम्ब' इत्यादिना षत्वम् ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -772,55 +443,9 @@ that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [th
 [यो᳓ वाम् इन्द्रा-वरुणा] गृहे᳓षु   [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the houses, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-गृ॒हेषु
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-गृ॒हेषु॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'यो गृहेषु' इति पञ्चमे । 'गेहे कः' इति कः ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [यो᳓ वाम् इन्द्रा-वरुणाव्] अप्सु᳓  [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the waters, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒प्सु ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अ॒प्स्वित्य॑प्-सु ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'योप्सु' इति षष्टे । 'ऊडिदम्' इति विभक्तेरुदात्तत्वम् ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -828,69 +453,15 @@ that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [th
 [यो᳓ वाम् इन्द्रा-वरुणा] ओ᳓षधीषु [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the plants, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-ओष॑धीषु।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ओष॑धीषु ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'य ओषधीषु' इति सप्तमे । यवादयः ओषधयः । 'ओषधेश्च विभक्तौ' इति दीर्घत्वम् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [यो᳓ वाम् इन्द्रा-वरुणा] व᳓नस्प᳓तिषु स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the trees, that of yours I appease hereby.
-</details>
-
-<details><summary>मूलम्</summary>
-
-वन॒स्पति॑षु॒ स्राम॒स्तव्ँवा॑मे॒तेनाव॑ यजे ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-वन॒स्पति॑षु । स्रामः॑ । तम् । वा॒म्॒ । ए॒तेन॑ । अवेति॑ । य॒जे॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'यो वनस्पतिषु' इत्यष्टमे । पलाशादयो वनस्पतयः । वनस्पत्यादित्वात्पूर्वोत्तरपदयोर्युगपत्प्रकृतिस्वरत्वम् । पारस्करप्रभृतित्वात् सुट् ॥
-</details>
 </details>
 </div>
 
 या वामिन्द्रावरुणा सहस्या तनूस्तयेममर हंसो मुश्चतम् ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/2/3/13_pApmanA_gRhItasyeShTiH/yA_vAm.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-1'यः पाप्मना गृहीतस्स्यात्तस्मा एतामैन्द्रावरुणीं पयस्यां निर्वपेत्' इत्यादि कारणं वक्ष्यति । तां पुरोडाशाच्चतुर्धा कृत्वा व्यूहति - यावामिन्द्रावरुणेति चतुर्भिर्मन्त्रैः॥ यतव्या सहस्या रक्षस्या तेजस्येति चतुर्णां विशेषः । शेषस्तुल्यः ।
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/2/3/13_pApmanA_gRhItasyeShTiH/yA_vAm.md">
 <details><summary>विश्वास-प्रस्तुतिः - सङ्क्षेपः</summary>
 
 [या᳓ वाम् इन्द्रावरुणा] यतव्या᳙ [तनू᳓स् त᳓येम᳓म् अँ᳓हसो मुञ्चतम्] ।  
@@ -909,56 +480,10 @@ that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [th
 त᳓येम᳓म् अँ᳓हसो मुञ्चतम् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-That body of yours, to be striven for, O Indra and Varuna, with that do ye free this one from tribulation;
-</details>
-
-<details><summary>मूलम्</summary>
-
-या वा॑मिन्द्रावरुणा यत॒व्या॑ त॒नूस्तये॒ममँह॑सो मुञ्चतम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-या । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णेती॑न्द्रा-व॒रु॒णा॒ । य॒त॒व्या॑ । त॒नूः । तया॑ । इ॒मम् । अँह॑सः । मु॒ञ्च॒त॒म्॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-हे इन्द्रावरुणा इन्द्रावरुणौ । 'सुपां सुलुक्' इत्याकारः । 'देवताद्वन्द्वे च' इति पूर्वपदस्यानङ् । वां युवयोः या यतव्या तनूः शरीरं । यातूनि यातुधानाः रक्षांसि तेषां हननी रक्षोयातूनां हन्त्रीति यावत् । तया तन्वा इमं यजमानं अंहसः पापात् अमुञ्चतं शोधयतम् ॥
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 या᳓ वाम् इन्द्रावरुणा  
 सहस्या᳙ [तनू᳓स् त᳓येम् अ᳓मँ᳓हसो मुञ्चतम्] ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-that strong [body of yours, O Indra and Varuna, with that do ye free him from tribulation].
-</details>
-
-<details><summary>मूलम्</summary>
-
-या वा॑मिन्द्रावरुणा सह॒स्या॑ {रक्ष॒स्या॑ तेज॒स्या॑ } त॒नूस्तये॒ममँह॑सो मुञ्चतम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-[या । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णेती॑न्द्रा-व॒रु॒णा॒ ।] स॒ह॒स्या॑ । [त॒नूः । तया॑ । इ॒मम् । अँह॑सः । मु॒ञ्च॒त॒म्॒ ।]
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-2यावामित्यादि ॥ या सहस्या तनूः सहो बलं अभिभवितृत्वं तद्वती । 'मत्वर्थे मासतन्वोः' इति यत् । समानमन्यत् ॥
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -966,68 +491,9 @@ that strong [body of yours, O Indra and Varuna, with that do ye free him from tr
 [या᳓ वामिन्द्रावरुणा] रक्षस्या᳙ [तनू᳓स् त᳓येम᳓म् अँ᳓हसो मुञ्चतम्] ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that] protecting [body of yours, O Indra and Varuna, with that do ye free him from tribulation].
-</details>
-
-<details><summary>मूलम्</summary>
-
-या वा॑मिन्द्रावरुणा {सह॒स्या॑} रक्ष॒स्या॑ {तेज॒स्या॑} त॒नूस्तये॒ममँह॑सो मुञ्चतम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-[या । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णेती॑न्द्रा-व॒रु॒णा॒ ।] र॒क्ष॒स्या॑ । [त॒नूः । तया॑ । इ॒मम् । अँह॑सः । मु॒ञ्च॒त॒म्॒ ।]
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-3यावामित्यादि ॥ या रक्षस्या तनूः रक्षसां हननी । स एव यत् । ततोनुषङ्गः ॥
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [या᳓ वामिन्द्रावरुणा] तेजस्या᳙ तनू᳓स् त᳓येम᳓म् अँ᳓हसो मुञ्चतम् ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that] brilliant body of yours, [O Indra and Varuna,] with that do ye free him from tribulation.
-</details>
-
-<details><summary>मूलम्</summary>
-
-या वा॑मिन्द्रावरुणा {सह॒स्या॑ रक्ष॒स्या॑} तेज॒स्या॑ त॒नूस्तये॒ममँह॑सो मुञ्चतम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-[या । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णेती॑न्द्रा-व॒रु॒णा॒ ।] ते॒ज॒स्या॑ । त॒नूः । तया॑ । इ॒मम् । अँह॑सः । मु॒ञ्च॒त॒म्॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-4यावामित्यादि ॥ या तेजस्या तनूः तेजस्विनी । पूर्ववन्मत्वर्थीयो यत् । स्पष्टमन्यत् ॥
-</details>
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-5-12अथोपहोमा अष्टौ - योवामित्यादयः ॥
-</details>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-यो वा॑मिन्द्रावरुणाव॒ग्नौ स्राम॒स्तव्ँवा॑मे॒तेनाव॑ यजे॒ यो वा॑मिन्द्रावरुणा द्वि॒पात्सु॑ प॒शुषु॒ चतु॑ष्पात्सु गो॒ष्ठे गृ॒हेष्व॒प्स्वोष॑धीषु॒ वन॒स्पति॑षु॒ स्राम॒स्तव्ँवा॑मे॒तेनाव॑ यजे
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1036,55 +502,9 @@ that strong [body of yours, O Indra and Varuna, with that do ye free him from tr
 तव्ँ᳓ वाम् एते᳓ना᳓वयजे ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-That disease of yours, O Indra and Varuna, that is in the fire, that of yours I appease hereby;
-</details>
-
-<details><summary>मूलम्</summary>
-
-यो वा॑मिन्द्रावरुणाव॒ग्नौ स्राम॒स्तव्ँवा॑मे॒तेनाव॑ यजे ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-यः । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णा॒विती॑न्द्रा-व॒रु॒णौ॒ । अ॒ग्नौ । स्रामः॑ । तम् । वा॒म्॒ । ए॒तेन॑ । अवेति॑ । य॒जे॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अग्न्यादयो वनस्पत्यन्ता विशेषाः । शिष्टमष्टस्वप्यनुषज्यते । स्रावयति नाशयतीति स्रामः पाप्मा येनायं गृहीतः । यो वां युवयोस्सम्बन्धिनो यजमानस्य अग्नौ स्रामः अग्न्याधारः पाप्मा तेन कृतः तं वा युवयोस्सम्बन्धिनानेन कर्मणा अवयजे नाशयामि हे इन्द्रावरुणौ । अवपूर्वो यजिर्विनाशकर्मा ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यो᳓ वाम् इन्द्रा-वरुणा द्विपा᳓त्सु पशु᳓षु  [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-यो वा॑मिन्द्रावरुणा द्वि॒पात्सु॑ प॒शुषु॒
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-यः । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णेती॑न्द्रा-व॒रु॒णा॒ । द्वि॒पात्स्विति॑ द्वि॒पात्-सु॒ । प॒शुषु॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'यो द्विपास्तु पशुषु स्रामः' इति द्वितीये । द्विपादो मनुष्याः । ' सङ्ख्यासुपूर्वस्य' इति लोपस्समासान्तः, 'पादः पत्' इति पद्भावः, 'द्वित्रिभ्यां पाद्दन्' इत्युत्तरपदान्तोदात्तत्वम् ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1092,55 +512,9 @@ that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [th
 [यो᳓ वाम् इन्द्रा-वरुणा] च᳓तुष्पात्सु पशु᳓षु  [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the four-footed, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-चतु॑ष्पात्सु प॒शुषु॒
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-चतु॑ष्पा॒त्स्विति॒ चतु॑ष्पात्-सु॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'यश्चतुष्पात्सु पशुषु स्रामः' इति तृतीये । स्वरवर्जं पूर्ववत् । गवादयः चतुष्पादः ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [यो᳓ वाम् इन्द्रा-वरुणा] गोष्ठे᳓  [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the cattle yard, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-गो॒ष्ठे
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-गो॒ष्ठ इति॑ गो-स्थे ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'यो गोष्ठे' इति चतुर्थे । गावस्तिष्ठन्त्यस्मिन्निति 'सुपि स्थः' इति कः । 'अम्बाम्ब' इत्यादिना षत्वम् ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1148,55 +522,9 @@ that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [th
 [यो᳓ वाम् इन्द्रा-वरुणा] गृहे᳓षु   [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the houses, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-गृ॒हेषु
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-गृ॒हेषु॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'यो गृहेषु' इति पञ्चमे । 'गेहे कः' इति कः ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [यो᳓ वाम् इन्द्रा-वरुणाव्] अप्सु᳓  [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the waters, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒प्सु ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अ॒प्स्वित्य॑प्-सु ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'योप्सु' इति षष्टे । 'ऊडिदम्' इति विभक्तेरुदात्तत्वम् ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1204,69 +532,15 @@ that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [th
 [यो᳓ वाम् इन्द्रा-वरुणा] ओ᳓षधीषु [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the plants, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-ओष॑धीषु।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ओष॑धीषु ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'य ओषधीषु' इति सप्तमे । यवादयः ओषधयः । 'ओषधेश्च विभक्तौ' इति दीर्घत्वम् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [यो᳓ वाम् इन्द्रा-वरुणा] व᳓नस्प᳓तिषु स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the trees, that of yours I appease hereby.
-</details>
-
-<details><summary>मूलम्</summary>
-
-वन॒स्पति॑षु॒ स्राम॒स्तव्ँवा॑मे॒तेनाव॑ यजे ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-वन॒स्पति॑षु । स्रामः॑ । तम् । वा॒म्॒ । ए॒तेन॑ । अवेति॑ । य॒जे॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'यो वनस्पतिषु' इत्यष्टमे । पलाशादयो वनस्पतयः । वनस्पत्यादित्वात्पूर्वोत्तरपदयोर्युगपत्प्रकृतिस्वरत्वम् । पारस्करप्रभृतित्वात् सुट् ॥
-</details>
 </details>
 </div>
 
 है| यो वामिन्द्रावरुणोषधीषु नामस्तं वामेतेनाव यजे ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/2/3/13_pApmanA_gRhItasyeShTiH/yA_vAm.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-1'यः पाप्मना गृहीतस्स्यात्तस्मा एतामैन्द्रावरुणीं पयस्यां निर्वपेत्' इत्यादि कारणं वक्ष्यति । तां पुरोडाशाच्चतुर्धा कृत्वा व्यूहति - यावामिन्द्रावरुणेति चतुर्भिर्मन्त्रैः॥ यतव्या सहस्या रक्षस्या तेजस्येति चतुर्णां विशेषः । शेषस्तुल्यः ।
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/2/3/13_pApmanA_gRhItasyeShTiH/yA_vAm.md">
 <details><summary>विश्वास-प्रस्तुतिः - सङ्क्षेपः</summary>
 
 [या᳓ वाम् इन्द्रावरुणा] यतव्या᳙ [तनू᳓स् त᳓येम᳓म् अँ᳓हसो मुञ्चतम्] ।  
@@ -1285,56 +559,10 @@ that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [th
 त᳓येम᳓म् अँ᳓हसो मुञ्चतम् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-That body of yours, to be striven for, O Indra and Varuna, with that do ye free this one from tribulation;
-</details>
-
-<details><summary>मूलम्</summary>
-
-या वा॑मिन्द्रावरुणा यत॒व्या॑ त॒नूस्तये॒ममँह॑सो मुञ्चतम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-या । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णेती॑न्द्रा-व॒रु॒णा॒ । य॒त॒व्या॑ । त॒नूः । तया॑ । इ॒मम् । अँह॑सः । मु॒ञ्च॒त॒म्॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-हे इन्द्रावरुणा इन्द्रावरुणौ । 'सुपां सुलुक्' इत्याकारः । 'देवताद्वन्द्वे च' इति पूर्वपदस्यानङ् । वां युवयोः या यतव्या तनूः शरीरं । यातूनि यातुधानाः रक्षांसि तेषां हननी रक्षोयातूनां हन्त्रीति यावत् । तया तन्वा इमं यजमानं अंहसः पापात् अमुञ्चतं शोधयतम् ॥
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 या᳓ वाम् इन्द्रावरुणा  
 सहस्या᳙ [तनू᳓स् त᳓येम् अ᳓मँ᳓हसो मुञ्चतम्] ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-that strong [body of yours, O Indra and Varuna, with that do ye free him from tribulation].
-</details>
-
-<details><summary>मूलम्</summary>
-
-या वा॑मिन्द्रावरुणा सह॒स्या॑ {रक्ष॒स्या॑ तेज॒स्या॑ } त॒नूस्तये॒ममँह॑सो मुञ्चतम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-[या । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णेती॑न्द्रा-व॒रु॒णा॒ ।] स॒ह॒स्या॑ । [त॒नूः । तया॑ । इ॒मम् । अँह॑सः । मु॒ञ्च॒त॒म्॒ ।]
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-2यावामित्यादि ॥ या सहस्या तनूः सहो बलं अभिभवितृत्वं तद्वती । 'मत्वर्थे मासतन्वोः' इति यत् । समानमन्यत् ॥
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1342,68 +570,9 @@ that strong [body of yours, O Indra and Varuna, with that do ye free him from tr
 [या᳓ वामिन्द्रावरुणा] रक्षस्या᳙ [तनू᳓स् त᳓येम᳓म् अँ᳓हसो मुञ्चतम्] ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that] protecting [body of yours, O Indra and Varuna, with that do ye free him from tribulation].
-</details>
-
-<details><summary>मूलम्</summary>
-
-या वा॑मिन्द्रावरुणा {सह॒स्या॑} रक्ष॒स्या॑ {तेज॒स्या॑} त॒नूस्तये॒ममँह॑सो मुञ्चतम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-[या । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णेती॑न्द्रा-व॒रु॒णा॒ ।] र॒क्ष॒स्या॑ । [त॒नूः । तया॑ । इ॒मम् । अँह॑सः । मु॒ञ्च॒त॒म्॒ ।]
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-3यावामित्यादि ॥ या रक्षस्या तनूः रक्षसां हननी । स एव यत् । ततोनुषङ्गः ॥
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [या᳓ वामिन्द्रावरुणा] तेजस्या᳙ तनू᳓स् त᳓येम᳓म् अँ᳓हसो मुञ्चतम् ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that] brilliant body of yours, [O Indra and Varuna,] with that do ye free him from tribulation.
-</details>
-
-<details><summary>मूलम्</summary>
-
-या वा॑मिन्द्रावरुणा {सह॒स्या॑ रक्ष॒स्या॑} तेज॒स्या॑ त॒नूस्तये॒ममँह॑सो मुञ्चतम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-[या । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णेती॑न्द्रा-व॒रु॒णा॒ ।] ते॒ज॒स्या॑ । त॒नूः । तया॑ । इ॒मम् । अँह॑सः । मु॒ञ्च॒त॒म्॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-4यावामित्यादि ॥ या तेजस्या तनूः तेजस्विनी । पूर्ववन्मत्वर्थीयो यत् । स्पष्टमन्यत् ॥
-</details>
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-5-12अथोपहोमा अष्टौ - योवामित्यादयः ॥
-</details>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-यो वा॑मिन्द्रावरुणाव॒ग्नौ स्राम॒स्तव्ँवा॑मे॒तेनाव॑ यजे॒ यो वा॑मिन्द्रावरुणा द्वि॒पात्सु॑ प॒शुषु॒ चतु॑ष्पात्सु गो॒ष्ठे गृ॒हेष्व॒प्स्वोष॑धीषु॒ वन॒स्पति॑षु॒ स्राम॒स्तव्ँवा॑मे॒तेनाव॑ यजे
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1412,55 +581,9 @@ that strong [body of yours, O Indra and Varuna, with that do ye free him from tr
 तव्ँ᳓ वाम् एते᳓ना᳓वयजे ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-That disease of yours, O Indra and Varuna, that is in the fire, that of yours I appease hereby;
-</details>
-
-<details><summary>मूलम्</summary>
-
-यो वा॑मिन्द्रावरुणाव॒ग्नौ स्राम॒स्तव्ँवा॑मे॒तेनाव॑ यजे ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-यः । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णा॒विती॑न्द्रा-व॒रु॒णौ॒ । अ॒ग्नौ । स्रामः॑ । तम् । वा॒म्॒ । ए॒तेन॑ । अवेति॑ । य॒जे॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अग्न्यादयो वनस्पत्यन्ता विशेषाः । शिष्टमष्टस्वप्यनुषज्यते । स्रावयति नाशयतीति स्रामः पाप्मा येनायं गृहीतः । यो वां युवयोस्सम्बन्धिनो यजमानस्य अग्नौ स्रामः अग्न्याधारः पाप्मा तेन कृतः तं वा युवयोस्सम्बन्धिनानेन कर्मणा अवयजे नाशयामि हे इन्द्रावरुणौ । अवपूर्वो यजिर्विनाशकर्मा ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यो᳓ वाम् इन्द्रा-वरुणा द्विपा᳓त्सु पशु᳓षु  [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-यो वा॑मिन्द्रावरुणा द्वि॒पात्सु॑ प॒शुषु॒
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-यः । वा॒म्॒ । इ॒न्द्रा॒व॒रु॒णेती॑न्द्रा-व॒रु॒णा॒ । द्वि॒पात्स्विति॑ द्वि॒पात्-सु॒ । प॒शुषु॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'यो द्विपास्तु पशुषु स्रामः' इति द्वितीये । द्विपादो मनुष्याः । ' सङ्ख्यासुपूर्वस्य' इति लोपस्समासान्तः, 'पादः पत्' इति पद्भावः, 'द्वित्रिभ्यां पाद्दन्' इत्युत्तरपदान्तोदात्तत्वम् ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1468,55 +591,9 @@ that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [th
 [यो᳓ वाम् इन्द्रा-वरुणा] च᳓तुष्पात्सु पशु᳓षु  [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the four-footed, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-चतु॑ष्पात्सु प॒शुषु॒
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-चतु॑ष्पा॒त्स्विति॒ चतु॑ष्पात्-सु॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'यश्चतुष्पात्सु पशुषु स्रामः' इति तृतीये । स्वरवर्जं पूर्ववत् । गवादयः चतुष्पादः ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [यो᳓ वाम् इन्द्रा-वरुणा] गोष्ठे᳓  [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the cattle yard, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-गो॒ष्ठे
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-गो॒ष्ठ इति॑ गो-स्थे ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'यो गोष्ठे' इति चतुर्थे । गावस्तिष्ठन्त्यस्मिन्निति 'सुपि स्थः' इति कः । 'अम्बाम्ब' इत्यादिना षत्वम् ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1524,55 +601,9 @@ that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [th
 [यो᳓ वाम् इन्द्रा-वरुणा] गृहे᳓षु   [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the houses, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-गृ॒हेषु
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-गृ॒हेषु॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'यो गृहेषु' इति पञ्चमे । 'गेहे कः' इति कः ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [यो᳓ वाम् इन्द्रा-वरुणाव्] अप्सु᳓  [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the waters, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒प्सु ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अ॒प्स्वित्य॑प्-सु ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'योप्सु' इति षष्टे । 'ऊडिदम्' इति विभक्तेरुदात्तत्वम् ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1580,55 +611,9 @@ that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [th
 [यो᳓ वाम् इन्द्रा-वरुणा] ओ᳓षधीषु [स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।]।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the plants, [that of yours I appease hereby;]
-</details>
-
-<details><summary>मूलम्</summary>
-
-ओष॑धीषु।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ओष॑धीषु ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'य ओषधीषु' इति सप्तमे । यवादयः ओषधयः । 'ओषधेश्च विभक्तौ' इति दीर्घत्वम् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [यो᳓ वाम् इन्द्रा-वरुणा] व᳓नस्प᳓तिषु स्रा᳓मस् तव्ँ᳓ वाम् एते᳓ना᳓व यजे ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-[that disease of yours, O Indra and Varuna, that is in] the trees, that of yours I appease hereby.
-</details>
-
-<details><summary>मूलम्</summary>
-
-वन॒स्पति॑षु॒ स्राम॒स्तव्ँवा॑मे॒तेनाव॑ यजे ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-वन॒स्पति॑षु । स्रामः॑ । तम् । वा॒म्॒ । ए॒तेन॑ । अवेति॑ । य॒जे॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'यो वनस्पतिषु' इत्यष्टमे । पलाशादयो वनस्पतयः । वनस्पत्यादित्वात्पूर्वोत्तरपदयोर्युगपत्प्रकृतिस्वरत्वम् । पारस्करप्रभृतित्वात् सुट् ॥
-</details>
 </details>
 </div>
 
@@ -2014,61 +999,10 @@ that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [th
 
 ओजस्विनी नामांसि दक्षिणा दिक्तस्यास्त इन्द्रोऽधिपतिः पृदाकू रक्षिता यश्चाधिपतिर्यश्च गोप्ता ताभ्यां नमस्तौ नो मृडयतां ते यं द्विष्मो यश्च नो द्वेष्टितं वां जम्भे दधामि ॥ प्राची नामासि प्रतीची दिक्तस्यास्ते सीमोऽधिपतिः स्वजो रक्षिता यश्चाधि । पतिर्यश्च गोप्ता ताभ्यां नमस्तौ ना मृडयतां ते यं द्विष्मो यश्च नो द्वेष्टितं वां जम्भे दधामि ।। अवस्थावा नामास्युदीची दिक्तस्यास्ते वरुणोऽ धिपतिस्तिरश्चराजी रक्षिता यश्चाधिपतिर्यश्च गोप्ता ताभ्यां नमस्तौ नी मृडयतां ते यं द्विष्मो यश्च नो द्वेष्टि तं वां जम्भे दधामि ॥ अधिपत्नी नामासि बृहती दिक्तस्यास्ते बृहस्पतिरधिपतिः श्वित्रा रक्षिता यश्चाधिपतिर्यश्च गोप्ता ताभ्यां नमस्ती नो मृडयता ते यं द्विष्मो ) ] यश्च नो द्वेष्टितं वां जम्भे दधामि ॥ वशिनी नामासीयं दिक्तस्यास्ते यमोऽधिपतिः कल्माषग्रीवो रक्षिता यश्चाधिपतिर्यश्च गोप्ता ताभ्यां नमस्तौ नो मृडयतां ते यं द्विष्मो यश्च नो द्वेष्टि तं वां जम्भे दधामि ॥ ॥ हेतयो नाम स्थ तेषां वः पुरो गृहा अग्नि | | इषवस्सलिलो वातनामन्तेभ्यो वो नमस्ते नो मृड्यत ते यं द्विष्मो यश्च नो द्वेष्टि तं वो जम्भे दधामि ॥ निलिम्पा नाम स्थ तेषां वो I दक्षिणा गृहाः पितरे। व इषवस्सगरो वातनामन्तेभ्यो वो नमस्तेनो' मृडयत 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/4/4/03_choDAkhyeShTakopadhAnam/ayaM_puro_harikeshaH.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-अ॒यम्पु॒रो हरि॑केश॒स्सूर्य॑रश्मि॒स्तस्य॑ रथगृ॒त्सश्च॒ रथौ॑जाश्च सेनानिग्राम॒ण्यौ॑ पुञ्जिकस्थ॒ला च॑ कृतस्थ॒ला चा॑प्स॒रसौ॑ यातु॒धाना॑ हे॒ती रक्षाँ॑सि॒ प्रहे॑तिर॒यन्द॑क्षि॒णा वि॒श्वक॑र्मा॒ तस्य॑ रथस्व॒नश्च॒ रथे॑चित्रश्च सेनानिग्राम॒ण्यौ॑ मेन॒का च॑ सहज॒न्या चा॑प्स॒रसौ॑ द॒ङ्क्ष्णवᳶ॑ प॒शवो॑ हे॒तिᳶ पौरु॑षेयो व॒धᳶ प्रहे॑तिर॒यम्प॒श्चाद्वि॒श्वव्य॑चा॒स्तस्य॒ रथ॑प्रोत॒श्चास॑मरथश्च सेनानिग्राम॒ण्यौ॑ प्र॒म्लोच॑न्ती च [7]  अ॒नु॒म्लोच॑न्ती चाप्स॒रसौ॑ स॒र्पा हे॒तिर्व्या॒घ्राᳶ प्रहे॑तिर॒यमु॑त्त॒रात्सय्ँ॒यद्व॑सु॒स्तस्य॑ सेन॒जिच्च॑ सु॒षेण॑श्च सेनानिग्राम॒ण्यौ॑ वि॒श्वाची॑ च घृ॒ताची॑ चाप्स॒रसा॒वापो॑ हे॒तिर्वात॒ᳶ प्रहे॑तिर॒यमु॒पर्य॒र्वाग्व॑सु॒स्तस्य॒ तार्क्ष्य॒श्चारि॑ष्टनेमिश्च सेनानिग्राम॒ण्या॑वु॒र्वशी॑ च पू॒र्वचि॑त्तिश्चाप्स॒रसौ॑ वि॒द्युद्धे॒तिर॑व॒स्फूर्ज॒न्प्रहे॑ति॒स्तेभ्यो॒ नम॒स्ते नो॑ मृडयन्तु॒ ते यम् [8]  द्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ तव्ँवो॒ जम्भे॑ दधाम्य्
-</details>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-(अथ चतुर्थकाण्डे चतुर्थप्रपाठके तृतीयोऽनुवाकः) ।
-द्वितीयेऽनुवाके नाकसदाख्या इष्टका उक्ताः।  
-अथ तृतीयो चोडाख्या इष्टका उच्यन्ते ।  
-कल्पः—“तासु पुरीषमध्यू (ध्यु) ह्यायं पुरो हरिकेश इति पञ्च चोडाअभ्युपदधाति द्वेष्यं मनसा ध्यानन्पश्चात्प्राचीमुत्तमाम्” इति।    
-तत्र प्रथमं मन्त्रमाह— अयं पुरो हरिकेश इति ।
-
-एतैर्मन्त्रैः साध्यमुपधानं विधत्ते—
-“पञ्चचोडा उप दधात्यप्सरस एवैतमेता भूता अमुष्मिल्ँ लोक उप शेरेऽथो तनूपानीरेवैता यजमानस्य” [सं. का. ५ प्र. ३ अ. ७] इति।  
-चूड संवरण इत्यास्माद्धातोरुत्पन्नश्चोडाशब्दः ।   नाकसदामुपरि च्छिद्रावरणार्थत्वादेता इष्टकाश्चोडा इत्युच्यन्ते ।   पञ्चसंख्याकाश्चोडाः पञ्चचाडोस्तासामु पधाने सत्येता इष्टका अप्सरस एव भूताः स्वर्गे लोक एनं यजमानमुपशेरते ।   अपि च, एता अप्सरसो यजमानस्य तनूपानीरेव शरीरपालनपरा एव ।  
-उपधानकाले ध्यानविशेषं विधत्ते— “यं द्विष्यात्तमुपदधद्ध्यायेदेताभ्य एवैनं देवताभ्य आ वृश्चाति ताजगार्ति मार्छति” (सं. का. ५ प्र. ३ अ. ७) इति।  
-यजमानो यं पुरुषं द्विष्यात्तं द्वेष्यमध्वर्युरुपधानं कुर्वन्ध्यायेत् ।   तेन ध्यानेनैताभ्य एवाग्निसेनान्यादिभ्यो देवताभ्य एनं द्वेष्यमावृश्चति सर्वतो विच्छिन्नं करोति ।   ताजगार्तिमार्छति तदानीमेव मरणं प्राप्नोति ।
-
-नाकसदामुपरि पञ्चचोडोपधानं विधत्ते— “उत्तरा नाकसद्भ्य उप दधाति यथा जायामनीय गृहेषु निषादयति तादृगेव तत्” [सं. का. ५ प्र. ३ अ. ७] इति।  
-गृहस्थानीया नाकसदो जायास्थानीयाः पञ्चचोडाः ।  
-तत्रायं पश्चादिति तृतीयमन्त्रेणोपधेया येयमिष्टका तस्याश्चरमत्वं विधत्ते— “पश्चात्प्राचीमुत्तरामुप दधाति तस्मात्पश्चात्प्राची पत्न्यन्वास्ते” [सं. का. ५ प्र. ३ अ. ७] इति।  
-यस्मात्पश्चिमायां दिशि प्राङ्मुखत्वेनापेधेया इ (मि) ष्टका (कां) चरमत्वे नोपधत्ते तस्मात्पश्चिमायां दिश्यवस्थाय प्राङ्मुखी पत्नी गार्हपत्यमुपविशति ।
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/4/4/03_choDAkhyeShTakopadhAnam/ayaM_puro_harikeshaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अय᳓म् पुरो᳓ ह᳓रि-केशस् सू᳓र्य-रश्मिः ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-This in the front, with tawny hair, with the sun's rays;
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒यम्पु॒रो हरि॑केश॒स्सूर्य॑रश्मिः ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अ॒यम् । पु॒रः । हरि॑केश॒ इति॒ हरि॑-के॒शः॒ । सूर्य॑रश्मि॒रिति॒ सूर्य॑-र॒श्मिः॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अयमग्निः पुरः पूर्वस्यां दिशि हरिकेशो हिरण्यवर्णकेशसमाना ज्वाला यस्यासौ हरिकेशः सूर्यसमानरश्मिस्
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2076,66 +1010,9 @@ This in the front, with tawny hair, with the sun's rays;
 त᳓स्य रथगृत्स᳓श् च र᳓थौजाश्च सेनानिग्रामण्यौ᳙ ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-the leaders of his host and bands are Rathagrtsa and Rathaujas,
-</details>
-
-<details><summary>मूलम्</summary>
-
-तस्य॑ रथगृ॒त्सश्च॒ रथौ॑जाश्च सेनानिग्राम॒ण्यौ॑ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-तस्य॑ । र॒थ॒गृ॒त्स इति॑ रथ-गृ॒त्सः । च॒ । रथौ॑जा॒ इति॒ रथ॑-ओ॒जाः॒ । च॒ । से॒ना॒नि॒ग्रा॒म॒ण्या॑विति॑ सेनानि-ग्रा॒म॒ण्यौ॑ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-तस्य तादृशस्याग्नेः  
-२०५४ परिचारकौ द्वौ सेनानिग्रामण्यौ ।  
-एकः सेनां परराज्येषु नयत्यपरः स्वराज्ये ग्रामं नयति ।  
-तत्र रथगृत्स इति सेनान्यो नामधेयम् ।  
-गृत्सो गर्धनवान् ।  
-यस्य रथे महती तृष्णा सोऽयं रथगृत्सः ।  
-रथौजा इति ग्रामण्यो नामधेयम् ।  
-ओजो बलम् ।  
-यस्य रथारोहणे बलाधिक्यं स रथौजाः ।  
-यथैतौ मुख्यौ परिचारकौ
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुञ्जिकस्थला᳓ च कृतस्थला᳓ चाप्सर᳓सौ ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-and Puñjikasthala and Krtasthala his Apsarases,
-</details>
-
-<details><summary>मूलम्</summary>
-
-पु॒ञ्जि॒क॒स्थ॒ला च॑ कृतस्थ॒ला चा॑प्स॒रसौ॑ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-पु॒ञ्जि॒क॒स्थ॒लेति॑ पुञ्जिक-स्थ॒ला । च॒ । कृ॒त॒स्थ॒लेति॑ कृत-स्थ॒ला । च॒ । अ॒प्स॒रसौ॑ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-तथा द्व अप्सरसौ परिचारिके ।  
-तत्र पुञ्जिकस्थलेत्येकस्या नामधेयं, कृतस्तले त्यपरस्या नामधेयम् ।  
-यातुधाना रक्षांसि चेत्यवान्तरजातिभेदोऽवगन्तव्यः ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2145,88 +1022,15 @@ and Puñjikasthala and Krtasthala his Apsarases,
 ते᳓ य᳓न्द्विष्मो᳓ य᳓श्च नो द्वे᳓ष्टि, तव्ँ᳓ वो ज᳓म्भे दधामि]
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-his missile wizards, his weapon the Raksases.
-</details>
-
-<details><summary>मूलम्</summary>
-
-या॒तु॒धाना॑ हे॒ती रक्षाँ॑सि॒ प्रहे॑तिः
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-या॒तु॒धाना॒ इति॑ यातु-धानाः॑ । हे॒तिः । रक्षाँ॑सि । प्रहे॑ति॒रिति॒ प्र-हे॒तिः॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-हेतिप्रहेती अप्यायुधविशेषौ ।  
-तत्र यातुधानाः क्रूरास्तीक्ष्णहेतिस्वरूषाः ।  
-रक्षांस्यतिक्रूराणि अतितीक्ष्णप्रहेतिरूपाणि ।  
-यस्याग्रेरिदं सर्वं हे इष्टके तदग्निस्वरूपाऽसीत्यभिप्रायः ।   एवं सर्वत्र योज्यम् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अय᳓न् दक्षिणा᳓ विश्व᳓कर्मा   ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-This on the right, all worker;
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒यन्द॑क्षि॒णा वि॒श्वक॑र्मा   ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अ॒यम् । द॒क्षि॒णा । वि॒श्वक॒र्मेति॑ वि॒श्व-क॒र्मा॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ द्वितीयमन्त्रमाह— अयं दक्षिणेति ।   विश्वानि कर्माण्यग्निहोत्रादीनि यस्याग्नेः सोऽयं विश्वकर्मादक्षिणस्यां दिशि स्थितः ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त᳓स्य रथस्वन᳓श्च र᳓थेचित्रश्च सेनानिग्रामण्यौ᳙   ।
 मेनका᳓ च सहजन्या᳓ चाप्सर᳓सौ ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-the leaders of his host and bands are Rathasvana and Rathecitra, and Menaka and Sahajanya his Apsarases,
-</details>
-
-<details><summary>मूलम्</summary>
-
-तस्य॑ रथस्व॒नश्च॒ रथे॑चित्रश्च सेनानिग्राम॒ण्यौ॑   ।
-मे॒न॒का च॑ सहज॒न्या चा॑प्स॒रसौ॑ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-तस्य॑ । र॒थ॒स्व॒न इति॑ रथ-स्व॒नः । च॒ । रथे॑चित्र॒ इति॒ रथे॑-चि॒त्रः॒ । च॒ । से॒ना॒नि॒ग्रा॒म॒ण्या॑विति॑ सेनानि-ग्रा॒म॒ण्यौ॑ । मे॒न॒का । च॒ । स॒ह॒ज॒न्येति॑ सह-ज॒न्या । च॒ । अ॒प्स॒रसौ॑ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-तस्य रथस्वनः सेनानी रथेचित्रो ग्रामणीः मेनकेति सहजन्येति चाप्सरसोर्नामधेयम् ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2236,55 +1040,9 @@ the leaders of his host and bands are Rathasvana and Rathecitra, and Menaka and 
 ते᳓ य᳓न् द्विष्मो᳓ य᳓श्च नो द्वे᳓ष्टि, तव्ँ᳓ वो ज᳓म्भे दधामि]
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-his missile biting beasts, his weapon the death of men.
-</details>
-
-<details><summary>मूलम्</summary>
-
-द॒ङ्क्ष्णवᳶ॑ प॒शवो॑ हे॒तिᳶ पौरु॑षेयो व॒धᳶ प्रहे॑तिः+++( तेभ्यो॒ नम॒स् , ते नो॑ मृडयन्तु॒ ते यन्द्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ , तव्ँवो॒ जम्भे॑ दधामि )+++  ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-द॒ङ्क्ष्णवः॑ । प॒शवः॑ । हे॒तिः । पौरु॑षेयः । व॒धः । प्रहे॑ति॒रिति॒ प्र-हे॒तिः॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-दङ्क्ष्णवो दंशनशीला व्याघ्रादयो हेतिः ।   संग्रामे पुरुषसंबन्धी यो वघः स प्रहेतिः ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अय᳓म् पश्चा᳓द् विश्व᳓व्यचाः   ।   
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-This behind, all extending;
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒यम्प॒श्चाद्वि॒श्वव्य॑चाः   ।   
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अ॒यम् । प॒श्चात् । वि॒श्वव्य॑चा॒ इति॑ वि॒श्व-व्य॒चाः॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ तृतीयमन्त्रमाह— अयं पश्चादिति ।   विश्वं व्यचति प्राप्नोतीति विश्वव्यचाः ।   सर्वमन्यत्पूर्ववद्व्याख्येयम् ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2296,52 +1054,9 @@ This behind, all extending;
 ते᳓ य᳓न् द्विष्मो᳓ य᳓श्च नो द्वे᳓ष्टि, तव्ँ᳓ वो ज᳓म्भे दधामि]
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-the leaders of his host and bands are Ratheprota and Asamaratha, and Pramlocanti [1] and Anumlocanti his Apsarases, his missile the serpents, his weapon tigers.
-</details>
-
-<details><summary>मूलम्</summary>
-
-तस्य॒ रथ॑प्रोत॒श्चास॑मरथश्च सेनानिग्राम॒ण्यौ॑    ।   
-प्र॒म्लोच॑न्ती चा॒नु॒म्लोच॑न्ती चाप्स॒रसौ॑    
-स॒र्पा हे॒तिर्व्या॒घ्राᳶ प्रहे॑तिः +++(तेभ्यो॒ नम॒स् , ते नो॑ मृडयन्तु॒  ते यन्द्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ , तव्ँवो॒ जम्भे॑ दधामि )+++ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-तस्य॑ । रथ॑प्रोत॒ इति॒ रथ॑-प्रो॒तः॒ । च॒ । अस॑मरथ॒ इत्यस॑म-र॒थः॒ । च॒ । से॒ना॒नि॒ग्रा॒म॒ण्या॑विति॑ सेनानि-ग्रा॒म॒ण्यौ॑ । प्र॒म्लोच॒न्तीति॑ प्र-म्लोच॑न्ती । च॒ । अ॒नु॒म्लोच॒न्तीत्य॑नु-म्लोच॑न्ती । च॒ । अ॒प्स॒रसौ॑ । स॒र्पाः । हे॒तिः । व्या॒घ्राः । प्रहे॑ति॒रिति॒ प्र-हे॒तिः॒ ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अय᳓म् उत्तरा᳓त् सय्ँय᳓द्-वसुः  ।     
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-This on the left, collecting riches;
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒यमु॑त्त॒रात्सय्ँ॒यद्व॑सुः  ।     
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अ॒यम् । उ॒त्त॒रादित्यु॑त्-त॒रात् । सय्ँ॒यद्व॑सु॒रिति॑ सय्ँ॒यत्-व॒सुः॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ चतुर्थमन्त्रमाह— अयमुत्तरादिति संयत्प्राप्तं वसु धनं यस्याग्नेः सोऽयं संयद्वसुः।   सोऽग्निरुत्तरादुत्तरस्यां दिशि वर्तते ।   शेषं पूर्वेवत् ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2353,52 +1068,9 @@ This on the left, collecting riches;
 ते᳓ य᳓न् द्विष्मो᳓ य᳓श्च नो द्वे᳓ष्टि, तव्ँ᳓ वो ज᳓म्भे दधामि]
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-the leaders of his host and bands are Senajit and Susena, and Viśvaci and Ghrtaci his Apsarases, his missile the waters, his weapon the wind.
-</details>
-
-<details><summary>मूलम्</summary>
-
-तस्य॑ सेन॒जिच्च॑ सु॒षेण॑श्च सेनानिग्राम॒ण्यौ॑    ।   
-वि॒श्वाची॑ च घृ॒ताची॑ चाप्स॒रसौ ।   
-आपो॑ हे॒तिर्वात॒ᳶ प्रहे॑तिः +++(तेभ्यो॒ नम॒स् , ते नो॑ मृडयन्तु॒  ते यन्द्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ , तव्ँवो॒ जम्भे॑ दधामि )+++ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-तस्य॑ । से॒न॒जिदिति॑ सेन-जित् । च॒ । सु॒षेण॒ इति॑ सु-सेनः॑ । च॒ । से॒ना॒नि॒ग्रा॒म॒ण्या॑विति॑ सेनानि-ग्रा॒म॒ण्यौ॑ । वि॒श्वाची॑ । च॒ । घृ॒ताची॑ । च॒ । अ॒प्स॒रसौ॑ । आपः॑ । हे॒तिः । वातः॑ । प्रहे॑ति॒रिति॒ प्र-हे॒तिः॒ ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अय᳓म् उप᳓र्य् अर्वा᳓ग्-वसुः   ।   
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-This above, bringing riches;
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒यमु॒पर्य॒र्वाग्व॑सुः   ।   
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अ॒यम् । उ॒परि॑ । अ॒र्वाग्व॑सु॒रित्य॒र्वाक्-व॒सुः॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ पञ्चममन्त्रमाह— अयमुत्तर्यर्वादिति ।   अर्वाग्वसुरधोमुखत्वेन वसुनो मेघाद्भूमौ पतनाद्वैद्युतोऽग्निस्तथोच्यते ।   स चोपर्यूर्ध्वायां दिशि प्रवर्तते ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2408,58 +1080,9 @@ This above, bringing riches;
 विद्यु᳓द्+हेति᳓र्, अवस्फू᳓र्जन् प्र᳓हेतिः ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-the leaders of his host and bands Tarksya and Aristamemi, and Urvaśi and Parvacitti his Apsarases, his missile the lightning, his weapon the thunder.
-</details>
-
-<details><summary>मूलम्</summary>
-
-तस्य॒ तार्क्ष्य॒श्चारि॑ष्टनेमिश्च सेनानिग्राम॒ण्यौ॑    ।   
-उ॒र्वशी॑ च पू॒र्वचि॑त्तिश्चाप्स॒रसौ॑    ।   
-वि॒द्युद्धे॒तिर॑व॒स्फूर्ज॒न्प्रहे॑तिः ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-तस्य॑ । तार्क्ष्यः॑ । च॒ । अरि॑ष्टनेमि॒रित्यरि॑ष्ट-ने॒मिः॒ । च॒ । से॒ना॒नि॒ग्रा॒म॒ण्या॑विति॑ सेनानि-ग्रा॒म॒ण्यौ॑ । उ॒र्वशी॑ । च॒ । पू॒र्वचि॑त्ति॒रिति॑ पू॒र्व-चि॒त्तिः॒ । च॒ । अ॒प्स॒रसौ॑ । वि॒द्युदिति॑ वि-द्युत् । हे॒तिः । अ॒व॒स्फूर्ज॒न्नित्य॑व-स्फूर्ज॑न् । प्रहे॑ति॒रिति॒ प्र-हे॒तिः॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-भयहेतुप्रकाशा विद्युत् ।   मारकोऽशनिरवस्फूर्जन् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते᳓भ्यो न᳓मः ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-To them homage;
-</details>
-
-<details><summary>मूलम्</summary>
-
-तेभ्यो॒ नमः॑ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-तेभ्यः॑ । नमः॑ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-एतेषु पञ्चस्वपि मन्त्रेष्वनुषञ्जनीयं शेषमाह—
-तेभ्यो नमस्त इति ।   योऽयमग्निर्यौ च सेनानिग्रामण्यौ ये चाप्सरसौ यौ च हेतिप्रहेती तेभ्यः सर्वेभ्यो नमोऽस्तु ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2467,55 +1090,9 @@ To them homage;
 ते᳓ नो मृडयन्तु  ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-be they gracious to us;
-</details>
-
-<details><summary>मूलम्</summary>
-
-ते नो॑ मृडयन्तु  ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ते । नः॒ । मृ॒ड॒य॒न्तु॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-ते सर्वे नोऽस्मान्मृडयन्तु सुखयन्तु ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते᳓ य᳓न् द्विष्मो᳓ य᳓श्च नो द्वे᳓ष्टि , तव्ँ᳓ वो ज᳓म्भे दधामि ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-him whom [2] we hate and who hateth us I place in your jaws.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ते यन्द्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ , तव्ँवो॒ जम्भे॑ दधामि ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ते । यम् । द्वि॒ष्मः । यः । च॒ । नः॒ । द्वेष्टि॑ । तम् । वः॒ । जम्भे॑ । द॒धा॒मि॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-यं वैरिणं ते वयं द्विष्मो यश्च वैरी नोऽस्मान्द्वेष्टि तं वैरिणं युष्माभिरनुगृहितोऽहं वो   २०५५ युष्माकं जम्भे विदारितास्ये दधामि स्थापयामि ।
-</details>
 </details>
 </div>
 

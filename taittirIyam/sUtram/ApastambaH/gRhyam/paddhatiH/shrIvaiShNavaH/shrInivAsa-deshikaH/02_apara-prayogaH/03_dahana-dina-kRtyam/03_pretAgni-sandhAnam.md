@@ -30,20 +30,11 @@ title = "०३ प्रेताग्नि-सन्धानम्"
 
 इति विध्यभावाच्च । अग्नेर्दक्षिणतः पात्रसादनं । दर्वीमाज्यस्थालीं प्रोक्षणीमितरदर्वीमिति एकैकशस्सादयित्वा । प्रोक्षणीपात्रमादाय एकदर्भकृत, आयामपवित्रञ्चादाय पवित्रान्तर्हिते प्रोक्षणीपात्रेऽप आनीय प्राचीस्त्रिरुत्पूय उत्तानानिपात्राणिकृत्वा सर्वाभिरद्भिः एकैकशः प्रोक्ष्य दक्षिणतो निधायाद्भिः पूरयित्वा पवित्रान्तर्हितायामाज्यस्थाल्यामाज्यन्निरुप्य, दक्षिणतो अङ्गारान्निरूह्य तेष्वधिश्रित्य ज्वलताऽवद्योत्यदर्भाग्रं प्रत्यस्य त्रिःपर्यग्निकृत्वा, दक्षिणत उद्वास्य, अङ्गारान्प्रत्यूह्य, दक्षिणाग्रेण पवित्रेण पुनराहारं त्रिरुत्पूय पवित्रग्रन्थिं विस्रस्य उपवीती, अपउपस्पृश्य प्राचीनावीती प्रागग्रमग्नौ प्रहरति । येन जुहोति + अग्नौ प्रहरति । तूष्णीं समन्तमप्रदक्षिणं परिषिच्य द्वादशगृहीतेन प्रधानदर्वीं पूरयित्वा ।
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/bhUr_bhuvas_suvas_svAhA.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/bhUr_bhuvas_suvas_svAhA.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ओं᳓ भू᳓र् भु᳓वस् सु᳓वस् स्वा᳓हा ॥  
 (प्रजा᳓पतय इदं᳓ न᳓ म᳓म) ॥१॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-ओं भूर् भुव॒स् सुव॒स् स्वाहा॑ ॥  
-(प्रजापतय इदं न मम) ॥१॥
-</details>
 </details>
 </div>
 
@@ -85,20 +76,11 @@ title = "०३ प्रेताग्नि-सन्धानम्"
 
 > अस्मिन्प्रेताग्निसन्धानहोमकर्मणिमध्ये सम्भावित समस्तदोषप्रायश्चित्तार्थं प्रायश्चित्तहोमं होष्यामि । 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/bhUr_bhuvas_suvas_svAhA.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/bhUr_bhuvas_suvas_svAhA.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ओं᳓ भू᳓र् भु᳓वस् सु᳓वस् स्वा᳓हा ॥  
 (प्रजा᳓पतय इदं᳓ न᳓ म᳓म) ॥१॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-ओं भूर् भुव॒स् सुव॒स् स्वाहा॑ ॥  
-(प्रजापतय इदं न मम) ॥१॥
-</details>
 </details>
 </div>
 
@@ -131,7 +113,7 @@ title = "०३ प्रेताग्नि-सन्धानम्"
 
 (अग्नये इदन्नमम) ।
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/vyAhRti-homAH_3.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/vyAhRti-homAH_3.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ओं᳓) भू᳓स् स्वा᳓हा ॥
@@ -142,21 +124,6 @@ title = "०३ प्रेताग्नि-सन्धानम्"
 
 (ओं᳓) सु᳓वस् स्वा᳓हा ॥  
 (सू᳓र्याय +इदं᳓ न᳓ म᳓म)
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-(ओं) भूस्स्वाहा॑ ॥
-(अग्नय इदं न मम)
-
-(ओं) भुव॒स्स्वाहा॑ ॥
-(वायव इदं न मम)
-
-(ओं) सुव॒स्स्वाहा॑ ॥  
-(सूर्याय इदं न मम)
-</details>
 </details>
 </div>
 

@@ -8,16 +8,8 @@ title = "१४ कूश्माण्डहोमविधिः"
 अमावास्यायां, पौर्णमास्यां वा अन्यत्र वा विदितकाले सर्वाणि केशश्मश्रुनखलोमानि वापयित्वा, स्नात्वा, प्रातरौपासनं कृत्वा, 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/shrIvaiShNavaH/mantrAdi/namas_sadase_sabhAM_gopAya/">
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/2/04_sphyAdyupasthAnamantrAH_vidhishcha/namas_sadase.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/2/04_sphyAdyupasthAnamantrAH_vidhishcha/namas_sadase.md">
 <details open><summary><h5>नमस् सदसे ...{Loading}...</h5></summary>
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-नम॒स्सद॑से॒ नम॒स्सद॑स॒स्पत॑ये॒ नम॒स्सखी॑नाम्पुरो॒गाणा॒ञ्चक्षु॑षे॒ नमो॑ दि॒वे नमᳶ॑ पृथि॒व्यै
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न᳓मस् स᳓दसे॥  
@@ -25,33 +17,6 @@ title = "१४ कूश्माण्डहोमविधिः"
 न᳓मस् स᳓खीनाम् पुरोगा᳓णाञ् च᳓क्षुषे॥    
 न᳓मो दिवे᳓॥   
 न᳓मᳶ पृथिव्यै᳓॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the friends who go before, homage to sky, homage to earth.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नम॒स्सद॑से  
-नम॒स्सद॑स॒स्पत॑ये    
-नम॒स्सखी॑नाम्पुरो॒गाणा॒ञ्चक्षु॑षे    
-नमो॑ दि॒वे   
-नमᳶ॑ पृथि॒व्यै
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । सद॑से । नमः॑ । सद॑सः । पत॑ये । नमः॑ । सखी॑नाम् । पु॒रो॒गाणा॒मिति॑ पुरः-गाना॑म् । चक्षु॑षे । नमः॑ । दि॒वे । नमः॑ । पृ॒थि॒व्यै ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'ऐन्द्रं हि देवतया सदः' इति इन्द्रः सदसस्पतिः पालयिता तस्मै नमः । 'षष्ठयाः पतिपुत्र' इति सत्वम् । सखीनां समानख्यानानामृत्विजां पुरोगाणामग्रतो गन्तृणां प्रधानानां सर्वेषामपि चक्षुषे चक्षुसथानीयाय दर्शनहेतवे सवित्रे च नमः । गतमन्यत् ॥
-</details>
 </details>
 </details>
 </div>
@@ -882,77 +847,10 @@ Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the f
 ताभ्य॒स्स्वाहा॑ ॥ (ऋक्सामेभ्योऽप्सरोभ्य इदं न मम) ॥९-१०॥
 ११-१२.
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/18/41_iShiro_vishvavyachA_vAto.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/18/41_iShiro_vishvavyachA_vAto.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इषिरो᳓ विश्व᳓व्यचा वा᳓तो गन्धर्वः᳓
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Griffith</summary>
-
-The Quick, All-reaching, Wind is the Gandharva.
-</details>
-
-<details><summary>Keith</summary>
-
-The swift, all-pervading wind is the Gandharva;
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-the vigorous, all-encompassing Wind is the Gandharva;
-</details>
-
-<details><summary>मूलम्</summary>
-
-इ॒षि॒रो वि॒श्वव्य॑चा॒ वातो॑ गन्ध॒र्वः
-</details>
-
-<details><summary>पदपाठः - दयानन्दादि</summary>
-
-इ॒षि॒रः। वि॒श्वव्य॑चाः। वातः॑। ग॒न्ध॒र्वः।
-</details>
-
-<details><summary>पदपाठः - काण्वः</summary>
-
-इ॒षि॒रः। वि॒श्वव्य॑चाः। वातः॑। ग॒न्ध॒र्वः।
-</details>
-
-<details><summary>पदपाठः - तैत्तिरीयः</summary>
-
-इ॒षि॒रः । वि॒श्वव्य॑चा॒ इति॑ वि॒श्व-व्य॒चाः॒ । वातः॑ । ग॒न्ध॒र्वः ।
-</details>
-
-<details><summary>उवट-टीका</summary>
-
-इषिरो विश्व-व्यचाः। य इषिरः क्षिप्रः। ‘इषु गतौ’ तस्य इषिरः। विश्व-व्यचाः सर्वतो-गमनः।  
-वातो गन्धर्वः तस्यापो अप्सरस ऊर्जो नाम।  
-आपो वा ऊर्जः अद्भ्यो ह्य् अग्निर् जायते।  
-तुल्य-व्याख्यानम् अन्यत्॥ ४१॥
-</details>
-
-<details><summary>सायण-टीका (काण्वी)</summary>
-
-अथ चतुर्थः - 'इषिरो विश्व-व्यचा वातो गन्धर्वः । तस्यापो अप्सरस ऊर्जी नाम ।  
-स न इदं ब्रह्म क्षत्रं पातु तस्मै स्वाहा वाट् ताभ्यः स्वाहा' इति ।  
-यः इषिरः क्षिप्रः ।  
-ईष गतौ ।  
-विश्व-व्यचाः सर्वतो गमन-शीलः वातः वायुः स एव गन्धर्वः । तस्य वातस्य आपः अप्सरसः, ऊर्जः अन्न-रसः नाम ।  
-स्पष्टम् अन्यत् ॥४॥
-</details>
-
-<details><summary>आनन्दबोध-टीका</summary>
-
-' इषिरो विश्व-व्यचाः ' इति ।  
-यः " इषिरः । क्षिप्र-नाम । इष गतौ । 'विश्व-व्यचाः सर्वतो गमन-शीलः । वातः वायुः, स एव गन्धर्वः । तस्य वातस्य आपः " अप्सरसः स्त्रियः, ऊर्जः अन्न-रसः 'नाम । ' स नः ' इत्य् आदिः समानार्थः ॥ ११ ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-6इषिरः सरणशीलस्सदागतिः । इष गतौ, औणादिकः किरच्प्रत्ययः । विश्वव्यचा विष्वग्भागं व्यचति पुरोवातादिरूपेण व्याप्नोति, विपूर्वादञ्चतेः 'गतिकारकयोरपि' इत्यसुन्, पूर्वपदप्रकृतिस्वरत्वस्य च बहुव्रीहिस्वरस्योपलक्षणत्वात् 'बहुव्रीहौ विश्वम्' इत्येतद्भवति । वातो गन्धर्वः,
-</details>
 </details>
 </div>
 
@@ -999,7 +897,7 @@ the vigorous, all-encompassing Wind is the Gandharva;
 वयँ᳓ **स्याम** प᳓तयो रयीणा᳓म्॥
 </div>
 > 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/vyAhRti-homAH_3.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/vyAhRti-homAH_3.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ओं᳓) भू᳓स् स्वा᳓हा ॥
@@ -1010,21 +908,6 @@ the vigorous, all-encompassing Wind is the Gandharva;
 
 (ओं᳓) सु᳓वस् स्वा᳓हा ॥  
 (सू᳓र्याय +इदं᳓ न᳓ म᳓म)
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-(ओं) भूस्स्वाहा॑ ॥
-(अग्नय इदं न मम)
-
-(ओं) भुव॒स्स्वाहा॑ ॥
-(वायव इदं न मम)
-
-(ओं) सुव॒स्स्वाहा॑ ॥  
-(सूर्याय इदं न मम)
-</details>
 </details>
 </div>
 १.

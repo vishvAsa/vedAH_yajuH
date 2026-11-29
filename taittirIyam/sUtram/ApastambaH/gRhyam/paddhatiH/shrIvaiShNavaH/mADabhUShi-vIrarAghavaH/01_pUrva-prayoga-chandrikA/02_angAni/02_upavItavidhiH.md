@@ -11,48 +11,12 @@ title = "०२ उपवीतविधिः"
 
 'आपो वा इद ँ सर्वम्' इति +अद्भिर् **अभिषिच्य**  
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/22_Apo_vA_idam/">
+<div class="js_include" includetitle="true" newlevelforh1="4" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/22_Apo_vA_idam/">
 
 <details open><summary><h4>२२ आपो वा इदम् …{Loading}…</h4></summary>
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भट्टभास्करः - अवतारिका</summary>
-
-आपो वा इत्यादिनाऽप्त्वेन ब्रह्म स्तूयते ।
-</details>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-वृष्ट्यभावकृतोपद्रवपरिहारेणोपकारिणमब्देवताकं मन्त्रमाह —
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ आपो वा</summary>
 
 आ᳓पो वा᳓ इदँ᳓ स᳓र्वं
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-The waters are, verily, all this
-</details>
-
-<details><summary>मूलम्</summary>
-
-आपो॒ वा इ॒दँ सर्वं॑
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-इदं दृश्यमानं श्रूयमाणं च सर्वमाप एव तदधीनत्वात् । किङ्किमित्याह - विश्वा विश्वानि भूतानि पृथिव्यादीनि प्राणाश् चक्षुरादयः पशवो द्विपादश् चतुष्पादश्च अमृतम् आत्मा अन्नम् अदनीयं सम्राट् सङ्गतदीप्तिर् विराट् विविधदीप्तिकं स्वराट् स्वायत्तदीप्तिकं छन्दांसि गायत्र्यादीनि ज्योतींष्य् आदित्यादीनि सत्यं ब्रह्म प्रपञ्चोत्तीर्णं सर्वा देवताः प्रपञ्चान्तर्वर्तिन्यः भूर्भुवस्सुवः व्याहृत्यात्मका लोका: ओं परमात्मा आप एव । तस्मात्ता उपास्मह इति शेषः ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-यदिदं जगदस्ति तत्सर्वमापो वै जलमेव। कथमिति तदेव प्रपञ्च्यते - विश्वा भूतानि सर्वाणि प्राणिशरीराण्यापो जलं रेतोरूपेण तदुत्पादकत्वात्। प्राणा वै शरीरवर्तिवायवोऽप्यापः, उदपानेन प्राणानामाप्यायनात्। अत एव च्छन्दोगा आमनन्ति---"आपोमयः प्राणो न पिबतो विच्छेत्स्यते " इति। पशवो गवादयोऽप्यापः क्षीरस्वरूपेण तत्र परिणतत्वात्। अन्नं व्रीहियवादिकमापः। जलस्यान्नहेतुत्वं प्रसिद्धम्। अमृतं देवैरूपजीव्यं वस्त्वापः। तद्रूपेणापि परिणतत्वात्। सम्यग्राजत इति सूत्रात्मा हिरण्यगर्भः सम्राट्। विस्पष्टं राजत इति ब्रह्माण्डदेहः पुरुषो विराट्। इन्द्रियादिनैरपेक्ष्येण स्वयमेव राजत इत्यव्याकृताभिमानीश्वरः स्वराट्। छन्दांसि गायत्र्यादीनि। ज्योतींष्यादित्यादीनि। यजूंष्यनियताक्षरा मन्त्राः। सत्यं यथार्थकथनम्। सर्वा देवता इन्द्रादयः। भूर्भुवः स्वस्त्रयो लोकाः। सम्राडादिलोकत्रयान्तपदार्थरूपेणाऽऽपः स्तूयन्ते। एताश्चऽऽपो मूलकारणं परमात्मरूपेण प्रणवप्रतिपाद्या इति वक्तुमोंकारः पिठितः॥
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ विश्वा भूतान्य्</summary>
@@ -60,35 +24,9 @@ The waters are, verily, all this
 वि᳓श्वा भूता᳓न्य् आ᳓पः
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-the waters are all the beings
-</details>
-
-<details><summary>मूलम्</summary>
-
-विश्वा॑ भू॒तान्यापः॑
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ प्राणा वा</summary>
 
 प्राणा᳓ वा᳓ आ᳓पः
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-the waters are the breaths
-</details>
-
-<details><summary>मूलम्</summary>
-
-प्रा॒णा वा आपः॑
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ पशव आपः,</summary>
@@ -96,35 +34,9 @@ the waters are the breaths
 पश᳓व आ᳓पः,
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-the waters are the animals
-</details>
-
-<details><summary>मूलम्</summary>
-
-प॒शव॒ आपः॑
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ अन्नम् आपः,</summary>
 
 अ᳓न्नम् आ᳓पः,
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-the waters are the food
-</details>
-
-<details><summary>मूलम्</summary>
-
-अन्न॒मापः॑
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ अमृतम् आपः</summary>
@@ -132,35 +44,9 @@ the waters are the food
 अमृ᳓तम् आ᳓पः
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-the waters are the nectar
-</details>
-
-<details><summary>मूलम्</summary>
-
-अमृ॑त॒म् आपः॑
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ सम्राड् आपो,</summary>
 
 सम्रा᳓ड् आ᳓पो, विरा᳓ड् आ᳓पः, स्वरा᳓ड् आ᳓पश्
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-the waters are the Samrat, Virat and Svarat
-</details>
-
-<details><summary>मूलम्</summary>
-
-स॒म्राडापो॑ वि॒राडापः॑ स्व॒राडाप॑श्
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०८ छन्दाँस्य् आपो,</summary>
@@ -168,35 +54,9 @@ the waters are the Samrat, Virat and Svarat
 छ᳓न्दाँस्य् आ᳓पो,
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-the waters are the metres
-</details>
-
-<details><summary>मूलम्</summary>
-
-छन्दाँ॒स्यापो॑
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०९ ज्योतीँष्य्</summary>
 
 ज्यो᳓तीँष्य् आ᳓पो,
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-the waters are the Yajuses
-</details>
-
-<details><summary>मूलम्</summary>
-
-ज्योतीँ॒ष्यापो॑
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १० यजूँष्य् आपस्,</summary>
@@ -204,35 +64,9 @@ the waters are the Yajuses
 य᳓जूँष्य् आ᳓पस्,
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-the waters are the truth
-</details>
-
-<details><summary>मूलम्</summary>
-
-यजूँ॒ष्याप॑स्
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ११ सत्यम् आपस्,</summary>
 
 सत्य᳓म् आ᳓पस्,
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-the waters are all the gods
-</details>
-
-<details><summary>मूलम्</summary>
-
-स॒त्यमाप॑स्
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १२ सर्वा देवता</summary>
@@ -240,20 +74,6 @@ the waters are all the gods
 स᳓र्वा देव᳓ता आ᳓पो,  
 भू᳓र् भु᳓वस् सु᳓वर् आ᳓प  
 ॐ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-the waters are Bhuh, Bhuvah, Suvah, Om.
-</details>
-
-<details><summary>मूलम्</summary>
-
-सर्वा॑ दे॒वता॒ आपो॒  
-भूर्भुव॒स्सुव॒राप॒ ॐ ॥
-</details>
 </details>
 </details>
 
@@ -522,16 +342,8 @@ the waters are Bhuh, Bhuvah, Suvah, Om.
 
 'भूर् अग्निं च' इत्य् **अनुवाकेनाभिमन्त्र्य** 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/1/02_bhUr_agnin_cha">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-1चतस्रस् स्वयमातृण्णा दिक्षूपदधाति -
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/1/02_bhUr_agnin_cha">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ भूर्! अग्निञ्</summary>
 
 भू᳓र्! अग्नि᳓ञ् च पृथिवी᳓ञ् च मा᳓ञ् च ।  
 त्रीँ᳓श् च लोका᳓न्त् सव्ँवत्सर᳓ञ् च ।  
@@ -539,34 +351,7 @@ the waters are Bhuh, Bhuvah, Suvah, Om.
 त᳓या देव᳓तया ऽङ्गिरस्व᳓द् ध्रुवा᳓ **सीद** ॥  
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-भूर॒ग्निञ्च॑ पृथि॒वीञ्च॒ माञ्च॑ ।  
-त्रीँश्च॑ लो॒कान्त्सव्ँ॑ वत्स॒रञ्च॑ ।  
-प्र॒जाप॑तिस्त्वा सादयतु ।  
-तया॑ दे॒वत॑याऽङ्गिर॒स्वद्ध्रु॒वा  सी॑द ॥  
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-भूः᳓ । अग्नि᳓म् । च । पृथिवी᳓म् । च । मा᳓म् । च । त्री᳓न् । च । लोका᳓न् । सम् । वत्सर᳓म् । च । प्रजा᳓-पतिः । त्वा । सादयतु । त᳓या । देव᳓तया । अङ्गिरस्व᳓त् । ध्रुवा᳓ । सीद ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-भूर्व्याहृतिः, अग्निर्देवता, पृथिवी लोकः, अहम् उपधाता,  
-त्रिलोकवासिनो जनाः, संवत्सरस् सर्वानुग्राही कालः,  
-सर्वमिदं त्वद्-उपधान-लब्धात्मकं, तस्माद्भूराद्यात्मिकां त्वां प्रजापतिस्सादयतु,  
-त्वं च तया देवतया सह  
-अङ्गिरसाम् इव स्थिरा सीद ।  
-एवं सर्वासु दिक्षु योज्यम् ॥  
-इति प्रथमे काठके सप्तदशोऽनृवाकः ॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ भुवो वायुञ्</summary>
 
 भु᳓वो वायु᳓ञ् चान्त᳓रिक्षञ् च मा᳓ञ्च ।  
 त्रीँ᳓श्च लोका᳓न्त् सव्ँवत्सर᳓ञ्च ।  
@@ -574,23 +359,7 @@ the waters are Bhuh, Bhuvah, Suvah, Om.
 त᳓या  देव᳓तया ऽङ्गिरस्व᳓द् ध्रुवा᳓ **सीद** ॥ 
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-भुवो॑ वा॒युञ्चा॒न्तरि॑क्षञ्च॒ माञ्च॑ ।  
-त्रीँश्च॑ लो॒कान्त्सव्ँ॑ वत्स॒रञ्च॑ ।  
-प्र॒जाप॑तिस्त्वा सादयतु ।  
-तया॑  दे॒वत॑याऽङ्गिर॒स्वद्ध्रु॒वा सी॑द ॥ 
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-भु᳓वः । वायु᳓म् । च । अन्त᳓रिक्षम् । च । मा᳓म् । च । त्री᳓न् । च । लोका᳓न् । सम् । वत्सर᳓म् । च । प्रजा᳓-पतिः । त्वा । सादयतु । त᳓या । देव᳓तया । अङ्गिरस्व᳓त् । ध्रुवा᳓ । सीद ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ स्वर् आदित्यञ्</summary>
 
 स्व᳙र् आदित्य᳓ञ् च दि᳓वञ् च मा᳓ञ् च ।  
 त्रीँ᳓श्च लोका᳓न्त् सव्ँवत्सर᳓ञ्च ।  
@@ -598,44 +367,12 @@ the waters are Bhuh, Bhuvah, Suvah, Om.
 त᳓या देव᳓तया ऽङ्गिरस्व᳓द् ध्रुवा᳓ **सीद** ॥
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-स्व॑रादि॒त्यञ्च॒ दिव॑ञ्च॒ माञ्च॑ ।  
-त्रीँश्च॑ लो॒कान्त्सव्ँ॑ वत्स॒रञ्च॑ ।  
-प्र॒जाप॑तिस्त्वा  सादयतु ।  
-तया॑ दे॒वत॑याऽङ्गिर॒स्वद्ध्रु॒वा सी॑द ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-स्वः᳙ । आदित्य᳓म् । च । दि᳓वम् । च । मा᳓म् । च । त्री᳓न् । च । लोका᳓न् । सम् । वत्सर᳓म् । च । प्रजा᳓-पतिः । त्वा । सादयतु । त᳓या । देव᳓तया । अङ्गिरस्व᳓त् । ध्रुवा᳓ । सीद ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ भूर् भुवस्</summary>
 
 भू᳓र् भु᳓वस् स्व᳙श् चन्द्र᳓मसञ् च दि᳓शश् च मा᳓ञ्च ।  
 त्रीँ᳓श्च लोका᳓न्त् सव्ँवत्सर᳓ञ्च ।  
 प्रजा᳓पतिस् त्वा **सादयतु** ।  
 त᳓या देव᳓तया ऽङ्गिरस्व᳓द् ध्रुवा᳓ **सीद** ॥ 5 ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-भूर्भुव॒स्स्व॑श्च॒न्द्रम॑सञ्च॒ दिश॑श्च॒ माञ्च॑ ।  
-त्रीँश्च॑ लो॒कान्त्सव्ँ॑ वत्स॒रञ्च॑  ।  
-प्र॒जाप॑तिस्त्वा सादयतु ।  
-तया॑ दे॒वत॑याऽङ्गिर॒स्वद्ध्रु॒वा सी॑द ॥ 5 ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-भूः᳓ । भु᳓वस् । स्वः᳙ । चन्द्र᳓मसम् । च । दि᳓शः । च । मा᳓म् । च । त्री᳓न् । च । लोका᳓न् । सम् । वत्सर᳓म् । च । प्रजा᳓-पतिः । त्वा । सादयतु । त᳓या । देव᳓तया । अङ्गिरस्व᳓त् । ध्रुवा᳓ । सीद ।
-</details>
 </details>
 </div>
 

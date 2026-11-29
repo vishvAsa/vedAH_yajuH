@@ -991,38 +991,10 @@ title = "४९ सांवत्सरिकश्राद्धविधि�
 आ᳓ ब्र᳓ह्मन् +++(जातौ)+++ ब्राह्मणो᳓ ब्रह्म-वर्चसी᳓ जायताम् ।
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/7/5/18/02_A-smin_rAShTre_rAjanya.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/7/5/18/02_A-smin_rAShTre_rAjanya.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आ᳓ऽस्मि᳓न् राष्ट्रे᳓ राजन्य᳙ इषव्य᳙श् शू᳓रो महारथो᳓ जायताम् ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-In this kingdom may a prince be born, an archer, a hero, and a great car fighter;
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-In this realm may a noble be born, an archer, a hero, a great charioteer!
-</details>
-
-<details><summary>मूलम्</summary>
-
-आऽस्मिन् रा॒ष्ट्रे रा॑ज॒न्य॑ इष॒व्य॑श् शूरो॑ महार॒थो जा॑यताम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-एति॑ । अ॒स्मिन् । रा॒ष्ट्रे । रा॒ज॒न्यः॑ । इ॒ष॒व्यः॑ । शूरः॑ । म॒हा॒र॒थ इति॑ महा-र॒थः । जा॒य॒ता॒म् ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अस्मिन्राष्ट्रे यजमानस्य सम्बन्धी राजन्यः सर्वोपि क्षत्रः इषव्यः इष्वादिषु साधुः शूरः महावीरः महारथः रथचर्यायां प्रकृष्टश्च आजायताम् । 'राजश्वशुराद्यत्' 'राज्ञोपत्ये जातिग्रहणम्' ।
-</details>
 </details>
 </div>
 
@@ -1190,76 +1162,10 @@ In this realm may a noble be born, an archer, a hero, a great charioteer!
 
 इति पृथक्पृथङ्मन्त्रेण गृह्णीयात् ॥ अपोद्धृत्य पवित्रं, 'तिलोऽसि॰ स्वधा नमः' इति तिलानावपति । 'मधुवाता॰ भवन्तु नः' इति तिरःपवित्रं मध्वानीय 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/10/15_somasya_tviShir_asi.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/10/15_somasya_tviShir_asi.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सो᳓मस्य त्वि᳓षिर् असि त᳓वेव मे त्वि᳓षिर् भूयात्।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Griffith</summary>
-
-Brilliance of Soma art thou, may my brilliance grow like thine.
-</details>
-
-<details><summary>Keith</summary>
-
-Thou art the glittering of Soma; as thine may my glittering be.
-</details>
-
-<details><summary>मूलम्</summary>
-
-सोम॑स्य॒ त्विषि॑रसि॒ तवे॑व मे॒ त्विषि॑र्भूयात्।
-</details>
-
-<details><summary>पदपाठः - दयानन्दादि</summary>
-
-सोम॑स्य। त्विषिः॑। अ॒सि॒। तवे॒वेति॒ तव॑ऽइव। मे॒। त्विषिः॑। भू॒या॒त्।
-</details>
-
-<details><summary>पदपाठः - काण्वः</summary>
-
-सोम॑स्य। त्विषिः॑। अ॒सि॒। तवे॒वेति॒ तव॑ऽइव। मे॒। त्विषिः॑। भू॒या॒त्।
-</details>
-
-<details><summary>पदपाठः - तैत्तिरीयः</summary>
-
-सोम॑स्य । त्विषिः॑ । अ॒सि॒ । तव॑ । इ॒व॒ । मे॒ । त्विषिः॑ । भू॒या॒त् ।
-</details>
-
-<details><summary>उवट-टीका</summary>
-
-व्याघ्र-चर्मारोहति।  
-सोमस्य त्विषिर् असि व्याख्यातम्।
-</details>
-
-<details><summary>महीधर-टीका</summary>
-
-अभिषेकार्थं राजानं व्याघ्र-चर्मणि स्थापयेत्।
-</details>
-
-<details><summary>सायण-टीका (काण्वी)</summary>
-
-कात्यायनः - “व्याघ्र-चर्मारोहयति सोमस्य त्विषिर् इति” ([[का १५०५०२५|का १५.५.२५]]) इति ।  
-अभिषेकार्थं राजानं व्याघ्र-चर्मण्य् अवस्थापयेत् ।  
-पाठस् तु - 'सोमस्य त्विषिर् असि तवेव मे त्विषिर् भूयात्' इति ।  
-हे [[व्याग्र-चर्म|व्याघ्र-चर्म]] त्वं सोमस्य त्विषिः असि दीप्तिर् असि । तवेव तव यथा दीप्तिर् वर्तते तथा मे ममापि दीप्तिः भूयात् ॥  
-कात्यायनः रुक्मम् अधस्-पदं कुरुते मृत्योर् इति ([[काश्रौ १५०५०२६|काश्रौ १५.५.२६]]) इति ।
-</details>
-
-<details><summary>आनन्दबोध-टीका</summary>
-
-व्याघ्र-चर्मारोहति - ' सोमस्य [[स्विषिरसि|त्विषिर् असि]]' इति ।  
-लिङ्गोक्त-दैवत्यं यजुः ।  
-सोमस्य 'त्विषिः दीप्तिः असि । तवेव तव त्विषिर् इव मे ममापि त्विषिः "भूयात् । रुक्मम् अधः पदं कुरुते । ' मृत्योः पाहि ' इति । लिङ्गोक्त-दैवत्यं यजुः । हे रुक्म, मृत्योः सकाशात् मां 'पाहि " प्राणो वा अमृतम् गोपाय । शिरसि च रुक्मं करोति । ' ओजो ऽसि ' इति । लिङ्गोक्त-दैवत्यानि यजूंषि । ओजः । इति मनो-बलम् । सहः ब्रह्मेन्द्रिय-बलम् । 'अमृतम् इति प्राण-बलम् ।  
-( माशा १४.४.४.३ ) इति श्रुतेः ॥ ६ ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-सोमस्य या त्विषिर्दीप्तिः सैव त्वमसि दीप्तत्वात् व्यापित्वाच्छान्तत्वाच्च । तवेव मे ममापि त्वीषिर्भूयात् दीप्ता व्यापिनी शान्ता चेत्याशास्ते ॥
-</details>
 </details>
 </div>
 
@@ -1531,7 +1437,7 @@ Thou art the glittering of Soma; as thine may my glittering be.
 
 > श्रद्धायां प्राणे निविष्टोऽमृत जुहोमि । श्रद्धायामपाने निविष्टो॰मि । श्रद्धायां व्याने॰ । श्रद्धायांमुदाने॰ । श्रद्धायाँ समाने नि॰ ।
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/04_brahmaNi_ma.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/04_brahmaNi_ma.md">
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/01_amRtopastaraNam.md">
@@ -1553,36 +1459,10 @@ Thou art the glittering of Soma; as thine may my glittering be.
 
 इति पञ्चभिः । 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/04_brahmaNi_ma.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/04_brahmaNi_ma.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्र᳓ह्मणि म आत्मा᳓ऽमृतत्वा᳓य । (48)
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-My soul is in Brahman for immortality.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ब्रह्म॑णि म आ॒त्माऽमृ॑त॒त्वाय॑ । (48)
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-- ब्र᳓ह्मणि (*TS*-0/157, *RV*-1/237, *TB*-0/72, *AV*-1/266, *SB-M*-1/203, *SB-K*-3/434, *VS-M*-0/37, *VS-K*-0/44, *KS*-2/53, *MS*-17/230)
-- मे (अनुदात्तम्, पा॰ ८.१.१८, *TS*-585, *RV*-303, *AV*-401, *SB-K*-434, *VS-K*-427, *KS*-356, *MS*-506)
-- आत्मा᳓ (*TS*-41/167, *RV*-13/20, *TB*-10/39, *TK*-4/7, *AV*-14/62, *SB-M*-47/108, *SB-K*-385/1051, *VS-M*-3/5, *VS-K*-7/12, *KS*-18/35, *MS*-48/194)
-- अमृत-त्वा᳓य (*TS*-1, *RV*-3, *SB-K*-1, *VS-K*-1)
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-एताभिः पञ्चभिराहुतिभिरमृतत्वाय मोक्षाय मे मदीय आत्मा जीवो ब्रह्मणि परमात्मनि एकी भवत्विति शेषः॥
-</details>
 </details>
 </div>
 
@@ -1707,42 +1587,10 @@ My soul is in Brahman for immortality.
 र᳓क्षा मा᳓किर् नो अघ᳓शंस ईशत
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/5/5/09/vasavas_tvA_rudraiH.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-8सञ्चितमग्रिं आज्येन प्रोक्षति - वसवस्त्वेत्यादिभिः ॥
-</details>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-वस॑वस्त्वा रु॒द्रैᳶ पु॒रस्ता॑त्पान्तु पि॒तर॑स्त्वा य॒मरा॑जानᳶ पि॒तृभि॑र्दक्षिण॒तᳶ पा॑न्त्वादि॒त्यास्त्वा॒ विश्वै॑र्दे॒वैᳶ प॒श्चात्पा॑न्तु द्युता॒नस्त्वा॑ मारु॒तो म॒रुद्भि॑रुत्तर॒तᳶ पा॑तु [40]  
-दे॒वास्त्वेन्द्र॑ज्येष्ठा॒ वरु॑णराजानो॒ऽधस्ता॑च्चो॒परि॑ष्टाच्च पान्तु॒
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/5/5/09/vasavas_tvA_rudraiH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **व᳓सवस्** त्वा रुद्रैᳶ᳓ **पुर᳓स्तात्** पान्तु।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-May the Vasus, with the Rudras, protect thee on the east;
-</details>
-
-<details><summary>मूलम्</summary>
-
-वस॑वस् त्वा रु॒द्रैᳶ पु॒रस्ता॑त् पान्तु ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-वस॑वः । त्वा॒ । रु॒द्रैः । पु॒रस्ता॑त् । पा॒न्तु॒ ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1750,45 +1598,9 @@ May the Vasus, with the Rudras, protect thee on the east;
 **पित᳓रस्** त्वा यम᳓-राजानᳶ पितृ᳓भिर् **दक्षिणतᳶ᳓** पान्तु।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-may the fathers, with Yama as their ruler, protect thee on the south;
-</details>
-
-<details><summary>मूलम्</summary>
-
-पि॒तर॑स् त्वा य॒मरा॑जानᳶ पि॒तृभि॑र् दक्षिण॒तᳶ पा॑न्तु ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-पि॒तरः॑ । त्वा॒ । य॒मरा॑जान॒ इति॑ य॒म-रा॒जा॒नः॒ । पि॒तृभि॒रिति॑ पि॒तृ-भिः॒ । द॒क्षि॒ण॒तः । पा॒न्तु॒ ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **आ᳓दित्या᳓स्** त्वा वि᳓श्वैर् देवैᳶ᳓ **पश्चा᳓त्** पान्तु।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-may the Adityas, with the All-gods, protect thee on the west;
-</details>
-
-<details><summary>मूलम्</summary>
-
-आदि॒त्यास् त्वा॒ विश्वै॑र्दे॒वैᳶ प॒श्चात् पा॑न्तु ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-आ॒दि॒त्याः । त्वा॒ । विश्वैः॑ । दे॒वैः । प॒श्चात् । पा॒न्तु॒ ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1796,50 +1608,9 @@ may the Adityas, with the All-gods, protect thee on the west;
 द्यु᳓तान᳓स् त्वा **मारुतो᳓** मरु᳓द्भिर् **उत्तरतᳶ᳓** पातु।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-may Dyutana Maruta, with the Maruts, protect thee on the north;
-</details>
-
-<details><summary>मूलम्</summary>
-
-द्युता॒नस् त्वा॑ मारु॒तो म॒रुद्भि॑रुत्तर॒तᳶ पा॑तु ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-द्यु॒ता॒नः । त्वा॒ । मा॒रु॒तः । म॒रुद्भि॒रिति॑ म॒रुत्-भिः॒ । उ॒त्त॒र॒तः । पा॒तु॒ ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **देवा᳓स्** त्वे᳓न्द्र-ज्येष्ठा व᳓रुण-राजानो **ऽध᳓स्ताच्** चोप᳓रिष्टाच् च पान्तु ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-may the gods, with Indra as their chief, with Varuna as their king, protect thee from below and from above.
-</details>
-
-<details><summary>मूलम्</summary>
-
-दे॒वास् त्वेन्द्र॑ज्येष्ठा॒ वरु॑णराजानो॒ ऽधस्ता॑च् चो॒परि॑ष्टाच् च पान्तु ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-दे॒वाः । त्वा॒ । इन्द्र॑ज्येष्ठा॒ इतीन्द्र॑-ज्ये॒ष्ठाः॒ । वरु॑णराजान॒ इति॒ वरु॑ण-रा॒जा॒नः॒ । अ॒धस्ता॑त् । च॒ । उ॒परि॑ष्टात् । च॒ । पा॒न्तु॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-त्वामेवमेतैस्सह पान्त्विति ॥
-</details>
 </details>
 </div>
 
@@ -2006,46 +1777,10 @@ may the gods, with Indra as their chief, with Varuna as their king, protect thee
 
 इति सङ्कल्प्य गन्धादिभिरभ्यर्च्य, अपूपादिकं ताम्बूलञ्च निवेद्य षड्भिर्नमस्कारैर्विपर्यासमुपतिष्ठते- (प्राचीनावीती) 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/2/05_bhaxAnuvAkaH/namo_vaH.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-18षद्भिर्नमस्कारैरुपतिष्ठते - नमो व इति ॥ 
-</details>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-नमो॑ वᳶ पितरो॒ रसा॑य॒ नमो॑ वᳶ पितर॒श्शुष्मा॑य॒ नमो॑ वᳶ पितरो जी॒वाय॒ नमो॑ वᳶ पितरः [20]  स्व॒धायै॒ नमो॑ वᳶ पितरो म॒न्यवे॒ नमो॑ वᳶ पितरो घो॒राय॒ पित॑रो॒ नमो॑ वो॒ य ए॒तस्मिल्ँ॑ लो॒के स्थ यु॒ष्माँस्तेऽनु॒ ये॑ऽस्मिल्ँ लो॒के मान्तेऽनु॒ य ए॒तस्मिल्ँ॑ लो॒के स्थ यू॒यन्तेषाव्ँ॒वसि॑ष्ठा भूयास्त॒ ये॑ऽस्मिल्ँ लो॒के॑ऽहन्तेषाव्ँ॒वसि॑ष्ठो भूयासम्
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/2/05_bhaxAnuvAkaH/namo_vaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न᳓मो वᳶ पितरो र᳓साय । [पि᳓तरो न᳓मो वः।],
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to your taste, O fathers; 
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ वᳶ पितरो॒ रसा॑य । [पित॑रो॒ नमो॑ वः।],
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । वः॒ । पि॒त॒रः॒ । रसा॑य ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-हे पितरः युष्मभ्यं नमः नमस्करोमि रसाय रसार्थं रसवान् भूयासमिति । 'पितरो नमो वः' इत्यादिकं षट्स्वप्यजुषज्यते ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2053,55 +1788,9 @@ Homage to your taste, O fathers;
 न᳓मो वᳶ पितरश् शु᳓ष्माय +++(पि᳓तरो न᳓मो वः )+++,,
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-homage to your birth, O fathers; 
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ वᳶ पितर॒श्शुष्मा॑य +++(पित॑रो॒ नमो॑ वः )+++,,
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । वः॒ । पि॒त॒रः॒ । शुष्मा॑य ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-शुष्मो बलम् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न᳓मो वᳶ पितरो जीवा᳓य᳓ । [पि᳓तरो न᳓मो वः।],
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-homage to your life, O fathers; 
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ वᳶ पितरो जी॒वाय । [पित॑रो॒ नमो॑ वः।],
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । वः॒ । पि॒त॒रः॒ । जी॒वाय॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-जीवः प्राणः ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2109,55 +1798,9 @@ homage to your life, O fathers;
 न᳓मो वᳶ पितरस् स्वधा᳓यै । [पि᳓तरो न᳓मो वः।],,
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-homage to your [5] custom, O fathers; 
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ वᳶ पि॒त॒र॒स्स्व॒धायै॑ । [पित॑रो॒ नमो॑ वः।],,
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । वः॒ । पि॒त॒रः॒ । स्व॒धाया॒ इति॑ स्व-धायै॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-स्वधा अन्नम् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न᳓मो वᳶ पितरो मन्य᳓वे । [पि᳓तरो न᳓मो वः।],,
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-homage to your anger, O fathers; 
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ वᳶ पितरो म॒न्यवे॑ । [पित॑रो॒ नमो॑ वः।],,
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । वः॒ । पि॒त॒रः॒ । म॒न्यवे॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-मन्युर्दीप्तिः, क्रोधो वा ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2165,55 +1808,9 @@ homage to your anger, O fathers;
 न᳓मो वᳶ पितरो घोरा᳓य । [पि᳓तरो न᳓मो वः।]
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-homage to your terrors, O fathers;
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ वᳶ पितरो घो॒राय॑ । [पित॑रो॒ नमो॑ वः।]
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । वः॒ । पि॒त॒रः॒ । घो॒राय॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-घोरः क्रूरम् । एतयोः स्थाने प्राधान्यं प्रार्थ्यते ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पि᳓तरो न᳓मो वः ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-O fathers, homage to you.
-</details>
-
-<details><summary>मूलम्</summary>
-
-पित॑रो॒ नमो॑ वः ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-पित॑रः । नमः॑ । वः॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-हे पितरः युष्मभ्यं नमः । फलमनपेक्ष्य सप्तमोयं नमस्कारः क्रियते । पुनर्वचनं फलनिरपेक्षया नमस्कारार्थम् । अन्य आहुः - पितृसंबन्धिभ्यो रसादिभ्यः प्रथमं षण्णमस्काराः, ततः पितृभ्य एव सप्तम इति ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2221,55 +1818,9 @@ O fathers, homage to you.
 य᳓ एत᳓स्मिल्ँ लोके᳓ स्थ᳓ युष्माँ᳓स्ते᳓ऽनु ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Ye that are in that world, may they follow you;
-</details>
-
-<details><summary>मूलम्</summary>
-
-य ए॒तस्मिल्ँ॑ लो॒के स्थ यु॒ष्माँस्तेऽनु॑ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ये । ए॒तस्मि॑न् । लो॒के । स्थ । यु॒ष्मान् । ते । अन्विति॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ये एतस्मिन् लोके पितरः स्थ । एतस्मिन्निति पितृलोकं व्यपदिशति । स्थेति सर्वपित्रभिप्रायेणोक्तम् । ते सर्वे युष्माननुसन्तु युष्मत्प्रधाना भवन्तु । 'हीने' इत्यनोः कर्मप्रवचनीयत्वम् । युष्मानिति पित्रादित्रयं व्यपदिशति ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये᳙ऽस्मिल्ँ᳓ लोके᳓ मा᳓न् ते᳓ऽनु ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-ye that are in this world, may they follow me.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ये॑ऽस्मिल्ँ लो॒के मान्तेऽनु॑ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ये । अ॒स्मिन् । लो॒के । माम् । ते । अन्विति॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अस्मिन् मनुष्यलोके मनुष्याः स्थ, ते सर्वे मामनु सन्तु मत्प्रधाना भवन्तु ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2277,55 +1828,9 @@ ye that are in this world, may they follow me.
 य᳓ एत᳓स्मिल्ँ लोके᳓ स्थ᳓ यूय᳓न् ते᳓षाव्ँ व᳓सिष्ठा भूयास्त ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Ye that are in that world, of them be ye the most fortunate; 
-</details>
-
-<details><summary>मूलम्</summary>
-
-य ए॒तस्मिल्ँ॑ लो॒के स्थ यू॒यन्तेषाव्ँ॒वसि॑ष्ठा भूयास्त ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ये । ए॒तस्मि॑न् । लो॒के । स्थ । यू॒यम् । तेषा॑म् । वसि॑ष्ठाः । भू॒या॒स्त॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ये यूयमेतस्मिन् लोके स्थ तेषां पितॄणां यूयं वसिष्ठाः वसुमत्तमा भूयास्त ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये᳙ऽस्मिल्ँ᳓ लोके᳙ ऽहन् तेषाव्ँव᳓सिष्ठो भूयासम् ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-ye that are in this world, of these may I be the most fortunate.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ये॑ऽस्मिल्ँ लो॒के॑ऽहन्तेषाव्ँ॒वसि॑ष्ठो भूयासम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ये । अ॒स्मिन् । लो॒के । अ॒हम् । तेषा॑म् । वसि॑ष्ठः । भू॒या॒स॒म् ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-येऽस्मिन् लोके सन्ति मनुष्यास्तेषां मनुष्याणामहं वसिष्ठो वसुमत्तमो भूयासम् । वसुशब्दादिष्ठनि 'विन्मतोर्लुक्' इति लुक्, 'टेः' इति टिलोपः ॥
-</details>
 </details>
 </div>
 

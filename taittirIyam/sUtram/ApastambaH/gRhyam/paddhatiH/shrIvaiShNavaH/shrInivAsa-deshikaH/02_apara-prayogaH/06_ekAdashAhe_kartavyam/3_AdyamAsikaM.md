@@ -69,76 +69,10 @@ title = "३ आद्यमासिकं"
 
 इति किञ्चिन्मधुनिनीय 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/10/15_somasya_tviShir_asi.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/10/15_somasya_tviShir_asi.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सो᳓मस्य त्वि᳓षिर् असि त᳓वेव मे त्वि᳓षिर् भूयात्।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Griffith</summary>
-
-Brilliance of Soma art thou, may my brilliance grow like thine.
-</details>
-
-<details><summary>Keith</summary>
-
-Thou art the glittering of Soma; as thine may my glittering be.
-</details>
-
-<details><summary>मूलम्</summary>
-
-सोम॑स्य॒ त्विषि॑रसि॒ तवे॑व मे॒ त्विषि॑र्भूयात्।
-</details>
-
-<details><summary>पदपाठः - दयानन्दादि</summary>
-
-सोम॑स्य। त्विषिः॑। अ॒सि॒। तवे॒वेति॒ तव॑ऽइव। मे॒। त्विषिः॑। भू॒या॒त्।
-</details>
-
-<details><summary>पदपाठः - काण्वः</summary>
-
-सोम॑स्य। त्विषिः॑। अ॒सि॒। तवे॒वेति॒ तव॑ऽइव। मे॒। त्विषिः॑। भू॒या॒त्।
-</details>
-
-<details><summary>पदपाठः - तैत्तिरीयः</summary>
-
-सोम॑स्य । त्विषिः॑ । अ॒सि॒ । तव॑ । इ॒व॒ । मे॒ । त्विषिः॑ । भू॒या॒त् ।
-</details>
-
-<details><summary>उवट-टीका</summary>
-
-व्याघ्र-चर्मारोहति।  
-सोमस्य त्विषिर् असि व्याख्यातम्।
-</details>
-
-<details><summary>महीधर-टीका</summary>
-
-अभिषेकार्थं राजानं व्याघ्र-चर्मणि स्थापयेत्।
-</details>
-
-<details><summary>सायण-टीका (काण्वी)</summary>
-
-कात्यायनः - “व्याघ्र-चर्मारोहयति सोमस्य त्विषिर् इति” ([[का १५०५०२५|का १५.५.२५]]) इति ।  
-अभिषेकार्थं राजानं व्याघ्र-चर्मण्य् अवस्थापयेत् ।  
-पाठस् तु - 'सोमस्य त्विषिर् असि तवेव मे त्विषिर् भूयात्' इति ।  
-हे [[व्याग्र-चर्म|व्याघ्र-चर्म]] त्वं सोमस्य त्विषिः असि दीप्तिर् असि । तवेव तव यथा दीप्तिर् वर्तते तथा मे ममापि दीप्तिः भूयात् ॥  
-कात्यायनः रुक्मम् अधस्-पदं कुरुते मृत्योर् इति ([[काश्रौ १५०५०२६|काश्रौ १५.५.२६]]) इति ।
-</details>
-
-<details><summary>आनन्दबोध-टीका</summary>
-
-व्याघ्र-चर्मारोहति - ' सोमस्य [[स्विषिरसि|त्विषिर् असि]]' इति ।  
-लिङ्गोक्त-दैवत्यं यजुः ।  
-सोमस्य 'त्विषिः दीप्तिः असि । तवेव तव त्विषिर् इव मे ममापि त्विषिः "भूयात् । रुक्मम् अधः पदं कुरुते । ' मृत्योः पाहि ' इति । लिङ्गोक्त-दैवत्यं यजुः । हे रुक्म, मृत्योः सकाशात् मां 'पाहि " प्राणो वा अमृतम् गोपाय । शिरसि च रुक्मं करोति । ' ओजो ऽसि ' इति । लिङ्गोक्त-दैवत्यानि यजूंषि । ओजः । इति मनो-बलम् । सहः ब्रह्मेन्द्रिय-बलम् । 'अमृतम् इति प्राण-बलम् ।  
-( माशा १४.४.४.३ ) इति श्रुतेः ॥ ६ ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-सोमस्य या त्विषिर्दीप्तिः सैव त्वमसि दीप्तत्वात् व्यापित्वाच्छान्तत्वाच्च । तवेव मे ममापि त्वीषिर्भूयात् दीप्ता व्यापिनी शान्ता चेत्याशास्ते ॥
-</details>
 </details>
 </div>
 
@@ -509,36 +443,10 @@ Thou art the glittering of Soma; as thine may my glittering be.
 
 (समानाय इदन्नमम) ।
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/04_brahmaNi_ma.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/04_brahmaNi_ma.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्र᳓ह्मणि म आत्मा᳓ऽमृतत्वा᳓य । (48)
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-My soul is in Brahman for immortality.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ब्रह्म॑णि म आ॒त्माऽमृ॑त॒त्वाय॑ । (48)
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-- ब्र᳓ह्मणि (*TS*-0/157, *RV*-1/237, *TB*-0/72, *AV*-1/266, *SB-M*-1/203, *SB-K*-3/434, *VS-M*-0/37, *VS-K*-0/44, *KS*-2/53, *MS*-17/230)
-- मे (अनुदात्तम्, पा॰ ८.१.१८, *TS*-585, *RV*-303, *AV*-401, *SB-K*-434, *VS-K*-427, *KS*-356, *MS*-506)
-- आत्मा᳓ (*TS*-41/167, *RV*-13/20, *TB*-10/39, *TK*-4/7, *AV*-14/62, *SB-M*-47/108, *SB-K*-385/1051, *VS-M*-3/5, *VS-K*-7/12, *KS*-18/35, *MS*-48/194)
-- अमृत-त्वा᳓य (*TS*-1, *RV*-3, *SB-K*-1, *VS-K*-1)
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-एताभिः पञ्चभिराहुतिभिरमृतत्वाय मोक्षाय मे मदीय आत्मा जीवो ब्रह्मणि परमात्मनि एकी भवत्विति शेषः॥
-</details>
 </details>
 </div>
 

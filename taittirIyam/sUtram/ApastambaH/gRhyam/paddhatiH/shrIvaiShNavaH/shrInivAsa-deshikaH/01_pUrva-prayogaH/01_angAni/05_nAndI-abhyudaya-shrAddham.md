@@ -206,8 +206,8 @@ title = "०५ नान्दी-श्राद्धम्"
 हिरण्यं निधाय 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/shrIvaiShNavaH/mantrAdi/hiraNya-garbha-garbhasthaM_sampradade/">
-
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/purANam/agni-purANam/sarva-prastutiH/167_ayutalaxakoTihomAH/hiraNya-garbha-garbhastham.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/purANam/agni-purANam/sarva-prastutiH/167_ayutalaxakoTihomAH/hiraNya-garbha-garbhastham.md">
+<details open><summary><h5>हिरण्य-गर्भ--गर्भ-स्थं ...{Loading}...</h5></summary>
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(हिरण्य!)+++ हिरण्य-गर्भ--गर्भ-स्थं  
@@ -215,21 +215,8 @@ title = "०५ नान्दी-श्राद्धम्"
 अनन्त-पुण्य-फल-दम्  
 अतश् शान्तिं प्रयच्छ मे॥
 </details>
-
-<details><summary>मूलम्</summary>
-
-हिरण्यगर्भगर्भस्थं  
-हेमबीजं विभावसोः ।  
-अनन्तपुण्यफलदम्  
-अदश्शान्तिं प्रयच्छ मे॥
-_________
-हिरण्यगर्भगर्भस्थं  
-हेमबीजं विभावसोः ।  
-अनन्तपुण्यफलदम्  
-अतश्शान्तिं प्रयच्छ मे॥
 </details>
 </div>
-
 <details open><summary>दानम्, त्यागः</summary>
 
 … यत्किञ्चिद्धिरण्यानि  
@@ -238,7 +225,6 @@ _________
 
 (न मम॥)
 </details>
-
 </div>
 
 <details><summary>तमिऴ्</summary>
@@ -282,20 +268,7 @@ _________
 [[26]]
 
 ### दानम्
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/3/02_stotropAkaraNam_pratigarAngamantrAshcha/iDA_devahUH.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-3आर्त्विज्यं वा करिष्यन् शस्त्रं वा प्रतिगरिष्यन् जपति - इडेति ॥ 
-</details>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-इडा॑ देव॒हूर्मनु॑र्यज्ञ॒नीर्बृह॒स्पति॑रुक्थाम॒दानि॑ शँसिष॒द्विश्वे॑ दे॒वाः [3]  सू॒क्त॒वाच॒ᳶ पृथि॑वि मात॒र्मा मा॑ हिँसी॒र्मधु॑ मनिष्ये॒ मधु॑ जनिष्ये॒ मधु॑ वक्ष्यामि॒ मधु॑ वदिष्यामि॒ मधु॑मतीन्दे॒वेभ्यो॒ वाच॑मुद्यासँ शुश्रू॒षेण्या॑म्मनु॒ष्ये॑भ्य॒स्तम्मा॑ दे॒वा अ॑वन्तु शो॒भायै॑ पि॒तरोऽनु॑ मदन्तु ॥ [4]  
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/3/02_stotropAkaraNam_pratigarAngamantrAshcha/iDA_devahUH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इ᳓डा देवहू᳓र्,  
@@ -303,95 +276,18 @@ _________
 बृ᳓हस्-प᳓तिर् उक्था-मदा᳓नि+++(=प्रतिगरान्)+++ **शँसिषत्** ।  
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-May Ida who summoneth the gods, Manu who leadeth the sacrifice,  
-May Brhaspati recite the hymns and acclamations.
-</details>
-
-<details><summary>मूलम्</summary>
-
-इडा॑ देव॒हूर्, मनु॑र्यज्ञ॒नीर्, बृह॒स्पति॑रुक्थाम॒दानि॑ शँसिषत् ।  
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-इडा॑ । दे॒व॒हूरिति॑ देव-हूः । मनुः॑ । य॒ज्ञ॒नीरिति॑ यज्ञ-नीः । बृह॒स्पतिः॑ । उ॒क्था॒म॒दानीत्यु॑क्थ-म॒दानि॑ । शँ॒सि॒ष॒त् ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-इडा देवी गौर् वा प्रष्टिर्वा,  
-यामुपह्वयते सा देवहूः  
-देवानामाह्वाता होता ।  
-यद्वा - सा देवानां  
-मनुर् यज्ञनीः यज्ञस्य नेता मनुः प्रजापतिः वा  
-बृहस्पतिरुक्थामदानि शस्त्र-प्रतिगरादीनि  
-**शंसिषत्** शंसति शस्त्राणि शंसति  
-मदान् प्रतिगरान् शंसति । शंसेर्लेटि 'सिब्बहुलं लेटि' इति सिप् । उक्थशब्दस्य संहितायां छान्दसं दीर्घत्वम् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वि᳓श्वे देवा᳓स् सूक्त-वा᳓चः  ।  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-The All-gods [1] are reciters of the hymns.
-</details>
-
-<details><summary>मूलम्</summary>
-
-विश्वे॑ दे॒वास्सू॑क्त॒वाचः॑  ।  
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-विश्वे॑ । दे॒वाः । सू॒क्त॒वाच॒ इति॑ सूक्त-वाचः॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-विश्वेदेवाः सूक्तवाचः सूक्तवाकस्य वक्तारः सूक्तं सूक्तवाकः, तद्ब्रुवन्तीति सूक्तवाचः । 'क्विब्वचि' इत्यादिना क्विप्दीर्घत्वे । यस्मादेवं सर्वमेतदिडादयः कुर्वन्ति तस्मात्सत्यपि प्रमादे न मे कश्चिदपराधः ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पृ᳓थिवि मातर् मा᳓ मा हिँसीः ।   
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-O earth mother, do not harm me.
-</details>
-
-<details><summary>मूलम्</summary>
-
-पृथि॑वि मात॒र्मा मा॑ हिँसीः ।   
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-पृथि॑वि । मा॒तः॒ । मा । मा॒ । हिँ॒सीः॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-तस्मात् हे पृथिवि मातः सर्वस्य रक्षिके मा मा हिंसीः ।
-</details>
-</details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/3/02_stotropAkaraNam_pratigarAngamantrAshcha/madhu_maniShye.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/3/02_stotropAkaraNam_pratigarAngamantrAshcha/madhu_maniShye.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 म᳓धु **मनिष्ये** ।  
@@ -400,109 +296,16 @@ O earth mother, do not harm me.
 म᳓धु **वदिष्यामि** ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Of honey shall I think, honey shall I produce, honey shall I proclaim, honey shall I speak,
-</details>
-
-<details><summary>त्रिभुवनः</summary>
-
-I will think the honey (Pravargya), I will produce the honey, I will speak the honey;
-</details>
-
-<details><summary>मूलम्</summary>
-
-मधु॑ मनिष्ये ।  
-मधु॑ जनिष्ये ।  
-मधु॑ वक्ष्यामि ।  
-मधु॑ वदिष्यामि ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-मधु॑ । म॒नि॒ष्ये॒ । मधु॑ । ज॒नि॒ष्ये॒ । मधु॑ । व॒क्ष्या॒मि॒ । मधु॑ । व॒दि॒ष्या॒मि॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अहं तु मधु मनिष्ये मधुवदेव मनसा चिन्तयिष्यामि ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 म᳓धुमतीन् देवे᳓भ्यो वा᳓चम् **उद्यासँ**
 शुश्रूषे᳓ण्याम् मनुष्ये᳙भ्यः
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-may I utter speech full of honey for the gods, and acceptable to men.
-</details>
-
-<details><summary>त्रिभुवनः</summary>
-
-may I speak the honeyful (sweet) speech for the gods, well-hearing for the men (fathers);
-</details>
-
-<details><summary>मूलम्</summary>
-
-मधु॑मतीन्दे॒वेभ्यो॒ वाच॑मुद्यासँ
-शुश्रू॒षेण्या॑म्मनु॒ष्ये॑भ्यः
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-मधु॑मती॒मिति॒ मधु॑-म॒ती॒म् । दे॒वेभ्यः॑ । वाच॑म् । उ॒द्या॒स॒म् । शु॒श्रू॒षेण्या॑म् । म॒नु॒ष्ये॑भ्यः ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-देवेभ्यो मधुमतीं मधुवदनहेतुं न केवलप्रमादां वाचं उद्यासं वदितुं समर्थो भूयासम् । 'किदाशिषि' इति कित्त्वात् 'वचिस्वपि' इति संप्रसारणम् ।
-
-मनुष्येभ्यः शुश्रूषेण्यां श्रवणीयां श्रुतिसुखहेतुं वाचं उद्यासमित्येव । उभयत्रापि षष्ठ्यर्थे चतुर्थी । सनन्तादौणादिक एण्यप्रत्ययः ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त᳓म् मा देवा᳓ **अवन्तु** शोभा᳓यै ।
 पित᳓रो᳓ **ऽनु मदन्तु** ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-May the gods aid me to radiance, may the Pitrs rejoice in me.
-</details>
-
-<details><summary>त्रिभुवनः</summary>
-
-may the gods protect me as such, may the fathers also please me for the sake of beauty.
-</details>
-
-<details><summary>मूलम्</summary>
-
-तम्मा॑ दे॒वा अ॑वन्तु शो॒भायै॑ ।
-पि॒तरोऽनु॑ मदन्तु ॥
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-तम् । मा॒ । दे॒वाः । अ॒व॒न्तु॒ । शो॒भायै॑ । पि॒तरः॑ । अन्विति॑ । म॒द॒न्तु॒ ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-तं मामेवंगुणं देवा अवन्तु रक्षन्तु शोभायै यथा मया कृतं शोभते तथा अनुमदन्तु अनुमोदन्तां, उत्कृष्टत्वेन समीचीनं करोतीति शोभार्थं पितरश्च अनुमोदन्तु । माद्यतेर्व्यत्ययेन शप् ॥
-
-इति तृतीये तृतीये द्वितीयोनुवाकः ॥
-</details>
 </details>
 </div>
 

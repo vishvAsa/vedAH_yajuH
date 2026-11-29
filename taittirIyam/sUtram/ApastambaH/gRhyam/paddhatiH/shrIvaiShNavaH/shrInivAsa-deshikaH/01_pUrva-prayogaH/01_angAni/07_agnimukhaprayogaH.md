@@ -67,7 +67,7 @@ title = "०७ अग्निमुखप्रयोगः"
 
 [[31]]
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/4/04_jayahomamantrAH_tatprashaMsA_cha/chittaM_cha_chittish_cha.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/4/04_jayahomamantrAH_tatprashaMsA_cha/chittaM_cha_chittish_cha.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चित्तं᳓ च [स्वा᳓हा]। चि᳓त्तिश् च [स्वा᳓हा]।  
@@ -76,47 +76,6 @@ title = "०७ अग्निमुखप्रयोगः"
 म᳓नश् च [स्वा᳓हा]। श᳓क्वरीश् च [स्वा᳓हा]।  
 द᳓र्शश् च [स्वा᳓हा]। पूर्ण᳓मासश् च [स्वा᳓हा]।  
 बृह᳓च् च [स्वा᳓हा]।  रथन्तरं᳓ च [स्वा᳓हा]।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Thought and thinking, intent and intention, known and knowledge, mind and power, the new and the full moon, the Brhat and the Rathantara.
-</details>
-
-<details><summary>मूलम्</summary>
-
-चि॒त्तञ्च॒ चित्ति॒श्चाकू॑त॒ञ्चाकू॑तिश्च॒ विज्ञा॑तञ्च वि॒ज्ञान॑ञ्च॒ मन॑श्च॒ शक्व॑रीश्च॒ दर्श॑श्च पू॒र्णमा॑सश्च बृ॒हच्च॑ रथन्त॒रञ्च॑
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-चि॒त्तम् । च॒ । चित्तिः॑ । च॒ । आकू॑त॒मित्या-कू॒त॒म् । च॒ । आकू॑ति॒रित्या-कू॒तिः॒ । च॒ । विज्ञा॑त॒मिति॒ वि-ज्ञा॒त॒म् । च॒ । वि॒ज्ञान॒मिति॑ वि-ज्ञान॑म् । च॒ । मनः॑ । च॒ । शक्व॑रीः । च॒ । दर्शः॑ । च॒ । पू॒र्णमा॑स॒ इति॑ पू॒र्ण-मा॒सः॒ । च॒ । बृ॒हत् । च॒ । र॒थ॒न्त॒रमिति॑ रथं-त॒रम् । च॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-चित्तं चेत्यादयस्स्रुवाहुतयः । चशब्दस्समुच्चयार्थः; वाक्यस्यापरिसमाप्तत्वात् । माऽस्त्विति शेषः । येन चेतयते तच्चित्तम् ।
-
-चित्तिश्चेतना ।
-
-आकूतं संकल्प्यो विषयः ।
-
-आकूतिस्संकल्पः ।
-
-विज्ञातं विविधं ज्ञातव्यम् ।
-
-विज्ञानं विविधं वेदनम् ।
-
-मनः अन्तःकरणम् ।
-
-शक्वरी शक्वर्यः चक्षुरादिबाह्येन्द्रियशक्तयः । 'वा छन्दसि' इति पूर्वसवर्णदीर्घत्वम् । आकूत्यादिषु त्रिषु गतेः प्रकृतिस्वरत्वम् ।
-
-दर्शपूर्णमासौ कालौ, कर्मणी वा । सर्वेषां कर्मकालानां कर्मणां च प्रधानयोरुपादानमुपलक्षणार्थम् ।
-
-एवं बृहद्रथन्तरयोस्साम्नोर्वेदितव्यम् ॥
-</details>
 </details>
 </div>
 
@@ -421,74 +380,10 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 
 [[35]]
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/18/182_RtAShADRta_dhAmAgnir_gandharvaH.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/18/182_RtAShADRta_dhAmAgnir_gandharvaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऋताषा᳓डृत᳓-धामाग्नि᳓र् गन्धर्वः᳓
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Griffith</summary>
-
-Maintainer of Law, true by nature, Agni is the Gandharva.
-</details>
-
-<details><summary>Keith</summary>
-
-Supporting holy order, abounding in truth, Agni is the Gandharva;
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Conquering by truth, truth-aboded Agni is the Gandharva;
-</details>
-
-<details><summary>मूलम्</summary>
-
-ऋता॒षाडृ॒तधा॑मा॒ग्निर्ग॑न्ध॒र्वः
-</details>
-
-<details><summary>मूलम् - तैत्तिरीयम्</summary>
-
-ऋ॒ता॒षाडृ॒तधा॑मा॒ अग्निर्ग॑न्ध॒र्वः
-</details>
-
-<details><summary>पदपाठः - दयानन्दादि</summary>
-
-ऋ॒ता॒षा॒ट्। ऋ॒तधा॒मेत्यृ॒तऽधा॑मा। अ॒ग्निः। ग॒न्ध॒र्वः।
-</details>
-
-<details><summary>पदपाठः - तैत्तिरीयः</summary>
-
-ऋ॒ता॒षाट् । ऋ॒तधा॒मेत्यृ॒त-धा॒मा॒ । अ॒ग्निः । ग॒न्ध॒र्वः ।
-</details>
-
-<details><summary>उवट-टीका</summary>
-
-द्वादश यजूंषि स नो भुवनस्य पत इत्य् एतस्याः [[प्राकृताषाडित्यादीनि|प्राग् ऋताषाड् इत्यादीनि]]।  
-अग्निर् उच्यते ऋताषाट्।  
-ऋतं सत्यं सहतीति ऋताषाट्।  
-ऋतं सत्यं धाम स्थानं यस्य स तथोक्तः।
-</details>
-
-<details><summary>महीधर-टीका</summary>
-
-प्रति-स्वाहाकारᳪं᳭ राष्ट्र-भृतो वाट्कारान्तः पूर्वः पूर्वो मन्त्रः।  
-आज्याद् द्वादश-गृहीतं गृहीत्वा विभज्य द्वादशांशं कृत्वा ऋतेत्य्-आदि-द्वादश-मन्त्रैः प्रति-स्वाहाकारं राष्ट्र-भृत्-संज्ञा आहुतीर् जुहोति।  
-व्यतिषक्तेषु द्वादश-मन्त्रेषु पूर्वो मन्त्रः स्वाहा वाड् इत्य्-अन्तः उत्तरस् ताभ्यः स्वाहेत्य्-अन्तः।  
-ततो मन्त्रे यानि पुंलिङ्गानि स न इदं ब्रह्मेत्य्-आदीनि तानि व्यवहित-पठितान्य् अप्य् अपकृष्य पठित्वा पूर्वो मन्त्रः संपाद्यः।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-भुवनस्य पते इति पञ्चपदा पङ्क्तिः । 'भुवनस्य पते ' इति प्रथमपादान्तः । इयं च पर्यायाणां सप्तमी, आहुतीनां त्रयोदशी ।
-अथ 'स नो भुवनस्य' इति न्यङ्कुसारिणी । द्वितीयः पादो द्वादशाक्षरः । इयं तु पर्यायाणां द्वादशी, आहुतीनां द्वाविंशतिः ।
-
-ऋताषाट् ऋतं सत्यं यज्ञं वा सहते अभिभवति अतःपरं नास्ति सत्यं यज्ञो वा । ऋतेन वा विश्वमभिभवति । 'छन्दसि सहः' इति ण्विः, 'अन्येषामपि दृश्यते' इति दीर्घत्वम्, 'सहेस्साढस्सः' इति षत्वम् ।
-
-ऋतधामा ऋतं सत्यं यज्ञो वा धाम स्थानं तेजो वा यस्य स ऋतधामा । ईदृशत्वादग्निर्गन्धर्वः गान्धारबन्धं धारयति उदकं वा यागद्वारेणोत्पादयतीति गन्धर्वः, पृषोदरादिः ।
-</details>
 </details>
 </div>
 
@@ -559,77 +454,10 @@ Conquering by truth, truth-aboded Agni is the Gandharva;
 </div>
 
 तस्मै स्वाहा — मनसे गन्धर्वाय इदं न मम । ताभ्यः स्वाहा — ऋक्सामेभ्यः अप्सरोभ्य इदं न मम ।
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/18/41_iShiro_vishvavyachA_vAto.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/18/41_iShiro_vishvavyachA_vAto.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इषिरो᳓ विश्व᳓व्यचा वा᳓तो गन्धर्वः᳓
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Griffith</summary>
-
-The Quick, All-reaching, Wind is the Gandharva.
-</details>
-
-<details><summary>Keith</summary>
-
-The swift, all-pervading wind is the Gandharva;
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-the vigorous, all-encompassing Wind is the Gandharva;
-</details>
-
-<details><summary>मूलम्</summary>
-
-इ॒षि॒रो वि॒श्वव्य॑चा॒ वातो॑ गन्ध॒र्वः
-</details>
-
-<details><summary>पदपाठः - दयानन्दादि</summary>
-
-इ॒षि॒रः। वि॒श्वव्य॑चाः। वातः॑। ग॒न्ध॒र्वः।
-</details>
-
-<details><summary>पदपाठः - काण्वः</summary>
-
-इ॒षि॒रः। वि॒श्वव्य॑चाः। वातः॑। ग॒न्ध॒र्वः।
-</details>
-
-<details><summary>पदपाठः - तैत्तिरीयः</summary>
-
-इ॒षि॒रः । वि॒श्वव्य॑चा॒ इति॑ वि॒श्व-व्य॒चाः॒ । वातः॑ । ग॒न्ध॒र्वः ।
-</details>
-
-<details><summary>उवट-टीका</summary>
-
-इषिरो विश्व-व्यचाः। य इषिरः क्षिप्रः। ‘इषु गतौ’ तस्य इषिरः। विश्व-व्यचाः सर्वतो-गमनः।  
-वातो गन्धर्वः तस्यापो अप्सरस ऊर्जो नाम।  
-आपो वा ऊर्जः अद्भ्यो ह्य् अग्निर् जायते।  
-तुल्य-व्याख्यानम् अन्यत्॥ ४१॥
-</details>
-
-<details><summary>सायण-टीका (काण्वी)</summary>
-
-अथ चतुर्थः - 'इषिरो विश्व-व्यचा वातो गन्धर्वः । तस्यापो अप्सरस ऊर्जी नाम ।  
-स न इदं ब्रह्म क्षत्रं पातु तस्मै स्वाहा वाट् ताभ्यः स्वाहा' इति ।  
-यः इषिरः क्षिप्रः ।  
-ईष गतौ ।  
-विश्व-व्यचाः सर्वतो गमन-शीलः वातः वायुः स एव गन्धर्वः । तस्य वातस्य आपः अप्सरसः, ऊर्जः अन्न-रसः नाम ।  
-स्पष्टम् अन्यत् ॥४॥
-</details>
-
-<details><summary>आनन्दबोध-टीका</summary>
-
-' इषिरो विश्व-व्यचाः ' इति ।  
-यः " इषिरः । क्षिप्र-नाम । इष गतौ । 'विश्व-व्यचाः सर्वतो गमन-शीलः । वातः वायुः, स एव गन्धर्वः । तस्य वातस्य आपः " अप्सरसः स्त्रियः, ऊर्जः अन्न-रसः 'नाम । ' स नः ' इत्य् आदिः समानार्थः ॥ ११ ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-6इषिरः सरणशीलस्सदागतिः । इष गतौ, औणादिकः किरच्प्रत्ययः । विश्वव्यचा विष्वग्भागं व्यचति पुरोवातादिरूपेण व्याप्नोति, विपूर्वादञ्चतेः 'गतिकारकयोरपि' इत्यसुन्, पूर्वपदप्रकृतिस्वरत्वस्य च बहुव्रीहिस्वरस्योपलक्षणत्वात् 'बहुव्रीहौ विश्वम्' इत्येतद्भवति । वातो गन्धर्वः,
-</details>
 </details>
 </div>
 
@@ -744,7 +572,7 @@ the vigorous, all-encompassing Wind is the Gandharva;
 
 [[37]]
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/vyAhRti-homAH_3.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/vyAhRti-homAH_3.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ओं᳓) भू᳓स् स्वा᳓हा ॥
@@ -755,21 +583,6 @@ the vigorous, all-encompassing Wind is the Gandharva;
 
 (ओं᳓) सु᳓वस् स्वा᳓हा ॥  
 (सू᳓र्याय +इदं᳓ न᳓ म᳓म)
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-(ओं) भूस्स्वाहा॑ ॥
-(अग्नय इदं न मम)
-
-(ओं) भुव॒स्स्वाहा॑ ॥
-(वायव इदं न मम)
-
-(ओं) सुव॒स्स्वाहा॑ ॥  
-(सूर्याय इदं न मम)
-</details>
 </details>
 </div>
 
@@ -810,20 +623,11 @@ the vigorous, all-encompassing Wind is the Gandharva;
 
 > प्रीत्यर्थम् अमुककर्मणि मध्ये सम्भावितमन्त्रतन्त्रस्वरवर्णविधिविपर्यासन्यूनातिरेकप्रायश्चित्तार्थं प्रायश्चित्ताहुतीर्होष्यामि । प्राणायामञ्च करिष्ये ।
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/bhUr_bhuvas_suvas_svAhA.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/bhUr_bhuvas_suvas_svAhA.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ओं᳓ भू᳓र् भु᳓वस् सु᳓वस् स्वा᳓हा ॥  
 (प्रजा᳓पतय इदं᳓ न᳓ म᳓म) ॥१॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-ओं भूर् भुव॒स् सुव॒स् स्वाहा॑ ॥  
-(प्रजापतय इदं न मम) ॥१॥
-</details>
 </details>
 </div>
 
@@ -898,7 +702,7 @@ the vigorous, all-encompassing Wind is the Gandharva;
 </div>
 
 विष्णवे इदन्न मम ।
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/vyAhRti-homAH_3.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/vyAhRti-homAH_3.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ओं᳓) भू᳓स् स्वा᳓हा ॥
@@ -910,37 +714,13 @@ the vigorous, all-encompassing Wind is the Gandharva;
 (ओं᳓) सु᳓वस् स्वा᳓हा ॥  
 (सू᳓र्याय +इदं᳓ न᳓ म᳓म)
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-(ओं) भूस्स्वाहा॑ ॥
-(अग्नय इदं न मम)
-
-(ओं) भुव॒स्स्वाहा॑ ॥
-(वायव इदं न मम)
-
-(ओं) सुव॒स्स्वाहा॑ ॥  
-(सूर्याय इदं न मम)
-</details>
-</details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/bhUr_bhuvas_suvas_svAhA.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/bhUr_bhuvas_suvas_svAhA.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ओं᳓ भू᳓र् भु᳓वस् सु᳓वस् स्वा᳓हा ॥  
 (प्रजा᳓पतय इदं᳓ न᳓ म᳓म) ॥१॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-ओं भूर् भुव॒स् सुव॒स् स्वाहा॑ ॥  
-(प्रजापतय इदं न मम) ॥१॥
-</details>
 </details>
 </div>
 

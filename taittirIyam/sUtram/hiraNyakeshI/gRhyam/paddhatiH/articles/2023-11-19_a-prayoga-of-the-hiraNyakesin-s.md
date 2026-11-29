@@ -358,63 +358,13 @@ Notes: the worship of Rudra Vāstoṣpati in this context is a distinctive aspec
 ता᳓ आ᳓पो देवी᳓र् इह᳓ मा᳓म् **अवन्तु** ॥
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/7_aiShTika-yAjamAnAdi/10_vAjaprasavIyAdi/devasya_tvA_sAmrAjyenAbhiShinchAmi.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-8-10अभिषेकमन्त्राः - देवस्येत्यादयः ॥
-</details>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-दे॒वस्य॑ त्वा सवि॒तुᳶ प्र॑स॒वे॑ऽश्विनो॑र्बा॒हुभ्या॑म्पू॒ष्णो हस्ता॑भ्याँ॒ सर॑स्वत्यै वा॒चो य॒न्तुर्य॒न्त्रेणा॒ग्नेस्त्वा॒ साम्रा॑ज्येना॒भिषि॑ञ्चा॒मीन्द्र॑स्य॒ बृह॒स्पते॑स्त्वा॒ साम्रा॑ज्येना॒भिषि॑ञ्चामि ॥ [42]
-</details>
-</details>
-
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/7_aiShTika-yAjamAnAdi/10_vAjaprasavIyAdi/devasya_tvA_sAmrAjyenAbhiShinchAmi.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
 +++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
 पूष्णो᳓ ह᳓स्ताभ्याम्…
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-On the instigation of god Savitr,  
-with the arms of the Aśvins,  
-with the hands of Pusan.
-</details>
-
-<details><summary>मूलम्</summary>
-
-दे॒वस्य॑ त्वा सवि॒तुᳶ प्र॑स॒वे॑ऽश्विनो॑र् बा॒हुभ्या॑म्,
-पू॒ष्णो हस्ता॑भ्यां॒…
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-दे॒वस्य॑ । त्वा॒ । स॒वि॒तुः । प्र॒स॒व इति॑ प्र-स॒वे । अ॒श्विनोः॑ । बा॒हुभ्या॒मिति॑ बा॒हु-भ्या॒म् । पू॒ष्णः । हस्ता॑भ्याम् ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-**सवितुस्** सर्वप्रेरकस्य **देवस्य** **प्रसवे** प्रेरणायां तेनैव प्रेरितोहं  
-
-'थाथघञ्क्ताजबित्रकाणाम्' (पा.सू. 6.2.144) इति सूत्रेण प्रसवशब्दोन्तोदात्तः । **अश्विनोर्बाहुभ्यां** नत्वात्मीयाभ्यामिति स्तुतिः । 'अश्विनौ हि देवानामध्वर्यू आस्ताम्' (तै.ब्रा. 3.2.4) । तथा **पूष्ण** एव **हस्ताभ्यां** पाणितलाभ्याम् । उदात्तनिवृत्तिस्वरेण षष्ठ्या उदात्तत्वम्॥
-______________
-सावित्रो व्याख्यातः । सवितुर् देवस्यानुज्ञाने **अश्विनोर्** एव **बाहुभ्यां पूष्ण** एव **हस्ताभ्याम्** । न त्व् आत्मीयाभ्यामिति ॥
-______________
-तत्र सावित्रो व्याख्यातः ।  
-सवितुर्देवस्य प्रसवे अनुज्ञायां लब्धायामेव  
-अश्विनोरेव बाहुम्यां नात्मीयाभ्यां  
-पूष्णो हस्ताभ्यां
-</details>
-</details>
-</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -423,73 +373,14 @@ ______________
 अ᳓ग्ने᳓स् त्वा सा᳓म्राज्येनाभि᳓षिञ्चामि  ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-with the bond of Sarasvati, of speech, the binder, I anoint thee with the lordship of Agni,
-</details>
-
-<details><summary>मूलम्</summary>
-
-सर॑स्वत्यै वा॒चो य॒न्तुर्य॒न्त्रेण
-अग्नेस्त्वा॒ साम्रा॑ज्येना॒भिषि॑ञ्चामि  ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-सर॑स्वत्यै । वा॒चः । य॒न्तुः । य॒न्त्रेण॑ । अ॒ग्नेः । त्वा॒ । साम्रा॑ज्ये॒नेति॒ साम्-रा॒ज्ये॒न॒ । अ॒भीति॑ । सि॒ञ्चा॒मि॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-सरस्वत्यै सरस्वत्याः । षष्ठ्यर्थे चतुर्थी ॥ सरस्वत्या वाचस्सम्बन्धिना यन्तुर्यन्त्रेण यन्तुरप्यन्यस्य यन्त्रणेन यमनेन । सामान्येन वा विवक्ष्यते, यन्त्र्याः वाचस्सरस्वत्याः यन्त्रणेन अग्नेश्च साम्राज्येन त्वामभिषिञ्चामि । सङ्गतं राजतीति सम्राट्, 'मो राजि समः क्वौ', 'गुणवचनब्राह्मणादिभ्यः' इति ष्यञ् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इ᳓न्द्रस्य सा᳓म्राज्येनाभि᳓षिञ्चामि ॥  
 बृ᳓हस्प᳓तेस् त्वा सा᳓म्राज्येनाभि᳓षिञ्चामि ॥
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-with the lordship of Indra, of Brhaspati, I anoint thee.
-</details>
-
-<details><summary>मूलम्</summary>
-
-इन्द्र॑स्य॒ साम्रा॑ज्येना॒भिषि॑ञ्चामि ॥
-
-बृह॒स्पते॑स्त्वा॒ साम्रा॑ज्येना॒भिषि॑ञ्चामि ॥
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-इन्द्र॑स्य । बृह॒स्पतेः॑ । त्वा॒ । साम्रा॑ज्ये॒नेति॒ साम्-रा॒ज्ये॒न॒ । अ॒भीति॑ । सि॒ञ्चा॒मि॒ ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-एवं 'इन्द्रस्य त्वा साम्राज्येन' 'बृहस्पतेस्त्वा साम्राज्येन', इत्येतौ गतौ ॥
-
-इति सप्तमे दशमोनुवाकः ॥
-</details>
-</details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH/devasya_tvA_tejo-vIrya-shrIbhyaH.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-5कल्पः - 'तस्यां प्राङ्मुखमासीनं प्रत्यङ्मुखस्तिष्ठन्नश्विनोः संपातैरभिषिञ्चति देवस्य त्वा' इति ।
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH/devasya_tvA_tejo-vIrya-shrIbhyaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳓ ।  
@@ -497,31 +388,6 @@ with the lordship of Indra, of Brhaspati, I anoint thee.
 पूष्णो᳓ ह᳓स्ताभ्याम् ।  
 अश्वि᳓नोर्भै᳓षज्येन ।  
 ते᳓जसे ब्रह्मवर्चसा᳓याभि᳓षिञ्चामि ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-दे॒वस्य॑ त्वा सवि॒तुᳶ प्र॑स॒वे ।  
-अ॒श्विनो॑र्बा॒हुभ्या॑म् ।  
-पू॒ष्णो हस्ता॑भ्याम् ।  
-अ॒श्विनो॒र्भैष॑ज्येन ।  
-तेज॑से ब्रह्मवर्च॒साया॒भिषि॑ञ्चामि ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-सवितुर्देवस्य प्रेरणे सति अश्विसंबन्धिभ्यां बाहुभ्यां पूषसंबन्धिम्यां हस्ताभ्यां अश्विनोस्सबन्धिना संपातेनौषधरूपेण कान्तिब्रह्मवर्चससिद्ध्यर्थं यजमानं त्वामभिषिञ्चामि ॥
-</details>
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-6कल्पः - 'एवमुत्तरेण मन्त्रेण सारस्वतस्योत्तमेनैन्द्रस्य' इति। संपातेनाभिषिञ्चतीत्युभयत्रानुवर्तते ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -533,23 +399,6 @@ with the lordship of Indra, of Brhaspati, I anoint thee.
 वीर्या᳙यान्ना᳓द्यायाभि᳓षिञ्चामि ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-दे॒वस्य॑ त्वा सवि॒तुᳶ प्र॑स॒वे ।  
-अ॒श्विनो॑र्बा॒हुभ्या॑म् ।  
-पू॒ष्णो हस्ता॑भ्याम् ।  
-सर॑स्वत्यै॒ भैष॑ज्येन ॥21॥  
-वी॒र्या॑या॒न्नाद्या॑या॒भिषि॑ञ्चामि ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-पूर्ववद्व्याख्येयम् ॥
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳓ ।  
@@ -558,23 +407,6 @@ with the lordship of Indra, of Brhaspati, I anoint thee.
 इ᳓न्द्रस्येन्द्रिये᳓ण ।  
 श्रियै᳓ य᳓शसे ब᳓लायाभि᳓षिञ्चामि ।
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-दे॒वस्य॑ त्वा सवि॒तुᳶ प्र॑स॒वे ।  
-अ॒श्विनो॑र्बा॒हुभ्या॑म् ।  
-पू॒ष्णो हस्ता॑भ्याम् ।  
-इन्द्र॑स्येन्द्रि॒येण॑ ।  
-श्रि॒यै यश॑से॒ बला॑या॒भिषि॑ञ्चामि ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-7पूर्ववद्व्याख्येयम् ॥
-</details>
-</details>
 </div>  
 
 ## उद्वासनम्
@@ -582,47 +414,12 @@ with the lordship of Indra, of Brhaspati, I anoint thee.
 
 भूर् भुवः॒ सुवः॑ ।  
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/5_iShTi-hautrAdi/11_shaMyu-vAkaH_tach_ChaMyoH">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-1शंयुवाकाय प्रेषितो ब्रवीति - तच्छंयोरित्यादि ॥ 
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/5_iShTi-hautrAdi/11_shaMyu-vAkaH_tach_ChaMyoH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ तच् छंयोर्</summary>
 
 +++(फलं)+++ त᳓च् छंयो᳓र् +++(बार्हस्पत्याद्)+++ **आ᳓वृणीमहे** -  
 +++(देवान् प्रति)+++ गातुं᳓ +++(=गमनं [हविषाम्])+++ - यज्ञा᳓य,  
 गातुं᳓+++(=गमनम्)+++ यज्ञ᳓पतये ।  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-We choose that blessing of Śaṃyu:  
-a path for the sacrifice,  
-a path for the lord of the sacrifice!
-</details>
-
-<details><summary>मूलम्</summary>
-
-तच्छय्ँ॒योरावृ॑णीमहे ।  
-गा॒तुय्ँ य॒ज्ञाय॑ ।  
-गा॒तुय्ँ य॒ज्ञप॑तये ।  
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-त᳓त् । शम्-योः᳓ । आ᳓-वृणीमहे । गातु᳓म् । यज्ञा᳓य । गातु᳓म् । यज्ञ᳓-पतये ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-**तत्** तादृशं प्रशस्तफलं **शंयोः** बार्हस्पत्य्-आदौ [देः] **आवृणीमहे** प्रार्थयामहे, किं पुनस्तत्? **गातुं** गमनं देवान्प्रति **यज्ञाय** यज्ञस्य, यज्ञपतये यजमानस्य च गातुं देवस्थानं प्रति गमनं वृणीमहे ।  
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ दैवी</summary>
@@ -631,66 +428,11 @@ a path for the lord of the sacrifice!
 स्वस्ति᳓र् मा᳓नुषेभ्यः ।  
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-May divine wellbeing be ours;  
-wellbeing for mortals!  
-Upward may the medicine go!
-</details>
-
-<details><summary>मूलम्</summary>
-
-दैवी॑ स्व॒स्तिर॑स्तु नः ।  
-स्व॒स्तिर्मानु॑षेभ्यः ।  
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-दै᳓वी । स्वस्तिः᳓ । अस्तु । नः । स्वस्तिः᳓ । मा᳓नुषेभ्यः ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अत्रैवं संपत्स्यमाना नः अस्माकं दैवी स्वस्तिः देवनिमित्तं विघ्नोपशमनमस्माकमस्तु । मानुषेभ्यश्च होतृभ्यः या स्वस्तिः सा चास्माकमस्तु ।  
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ ऊर्ध्वञ् जिगातु</summary>
 
 ऊर्ध्व᳓ञ् जिगातु+++(=गच्छतु)+++ भेषज᳓म् ।  
 श᳓न् नो अस्तु द्विप᳓दे ।  
 श᳓ञ् च᳓तुष्पदे ॥25॥  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-May there be peace for our two-footed,  
-peace for our four-footed!
-</details>
-
-<details><summary>मूलम्</summary>
-
-ऊ॒र्ध्वञ्जि॑गातु भेष॒जम् ।  
-शन्नो॑ अस्तु द्वि॒पदे॑ ।  
-शञ्चतु॑ष्पदे ॥25॥  
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-ऊर्ध्व᳓म् । जिगातु । भेषज᳓म् । श᳓न्नः । अस्तु । द्वि-प᳓दे । श᳓म् । च᳓तुः-पदे ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-किंच - **ऊर्ध्वं जिगातु** उद्गच्छतु भेषजं सर्वानिष्टशमनमेतत्कर्म सर्वोच्छ्रितमस्तु । किंच अस्माकं सम्बन्धिने द्विपदे मनुष्यादये चतुष्पदे च गवादये शं सुखं अस्तु । द्विपदोऽन्तोदात्तत्वमुक्तम् ॥  
-
-इत्येकादशोऽनुवाकः ॥  
-
-</details>
 </details>
 </div>  
 

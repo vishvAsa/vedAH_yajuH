@@ -280,70 +280,11 @@ title = "०५ भोजनम्"
 
 'रक्षोघ्नमन्त्रपठनं करिष्ये' इति सङ्कल्प्य,
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/01_niyata-yajJNa-prashaMsA/">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-Hariḥ Om.
-
-Salutation to Brahman, may salutation be to Fire, salutation to earth; salutation to the plants, salutation to Vāc (speech), salutation to Vācaspati (lord of speech), I make salutation to great Viṣṇu.
-
-Om Peace! Peace! Peace!
-</details>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-तैत्तिरीयारण्यकम् ॥  
-अथ द्वितीयः प्रपाठकः ॥  
-अथ स्वाध्यायब्राह्मणं काठकशेषमारभ्यते ।  
-उक्तं च -  
-
-> स्वाध्यायब्राह्मणं काण्डं  
-> काठके पठितो विधिः । 
-
-इति ।  
-
-ऋषिर्ब्रह्मा स्वयम्भूर् नाम ।  
-तत्र “स्वाध्यायोऽध्येतव्यः” इत्यादौ यज्ञोपवीतविधानार्थो ऽयम् अनुवाकः[दः] ।  
-एतेनैव सिद्धे “निवीतं मनुष्याणां” इत्यादि-विधानं  
-तद्-भ्रेषे श्रौतप्रायश्चित्तार्थम् ।
-</details>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-तत्राऽऽद्येनुवाकेऽध्ययनाङ्गत्वेन यज्ञोपवीतं विधातुं तत्प्रशंसार्थमादावुपाख्यानमाह -
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/01_niyata-yajJNa-prashaMsA/">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ सह वै</summary>
 
 स᳓ह वै᳓ देवा᳓नाञ् चा᳓सुराणाञ् च यज्ञौ᳓ प्र᳓तताव् आस्ताव्ँ,  
 "वयँ᳓ स्वर्गल्ँ᳓ लोक᳓म् एष्यामो, वय᳓म् एष्याम" इ᳓ति।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-1\. Om the sacrifices of the gods (Devas) and the demons (Asuras) were spread together (with the desire) 'we shall go to the heavenly world, we shall go to the heavenly world'.
-</details>
-
-<details><summary>मूलम्</summary>
-
-सह॒ वै दे॒वाना॒ञ् चासु॑राणाञ् च य॒ज्ञौ प्रत॑ताव् आस्ताव्ँ,  
-"व॒यँ स्व॒र्गल्ँ लो॒कम् ए॑ष्यामो, व॒यम् ए॑ष्याम॒" इति॑।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-सह वा इति ॥ सह वै यज्ञौ प्रततौ आरब्धौ आस्तां देवानामसुराणां च वयं स्वर्गं लोकं स्वामित्वेन एष्याम इति कृत्वा । यदा देवानां प्रवृत्तिरासीत् तदा असुराणामपि वयं स्वर्गं लोकमेष्याम इत्यासीत् । एवमन्योन्याभिभवेनैव यज्ञौ युगपदास्ताम् ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-वयमेवाऽऽधिपत्यनिमित्तं स्वर्गं गमिष्याम इत्येवं देवा यदा यज्ञे प्रवृत्तास्तदानीमेवासुरा अपि तथैवाभिप्रेत्य यज्ञे प्रवृत्ताः, तावुभौ यज्ञौ प्रततौ विस्तीर्णावास्ताम् ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ ते ऽसुरास्</summary>
@@ -351,55 +292,9 @@ Om Peace! Peace! Peace!
 ते᳓ ऽसुरास् सन्न᳓ह्य स᳓हसैवा᳓चरन्।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-Those Asuras being equipped conducted all of a sudden;
-</details>
-
-<details><summary>मूलम्</summary>
-
-ते ऽसु॑रास् स॒न्नह्य॒ सह॑सै॒वाच॑रन्।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-तत्र तेऽसुराः सन्नह्य कतोत्साहाः कृतसन्नाहाः सहसा भुजबलमात्रेणैव आचरन् यागमारब्धवन्तः ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-तदानीं तथाविधा असुराः संनह्य कृतसन्नाहाः सहसैव भुजबलान्न शास्त्रेणैवाऽऽचरन्यज्ञमारब्धवन्तः, ते मौर्ख्याद्ब्रह्मचर्यादिनियमं चानादृतवन्तः ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ ब्रह्मचर्येण</summary>
 
 ब्र᳓ह्मच᳓र्येण त᳓पसैव देवाः᳓।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-and the Devas (performed their sacrifice) by the austerity.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ब्रह्म॒चर्ये॑ण॒ तप॑सैव दे॒वाः।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ते देवास् तु ब्रह्मचर्यात्मना तपसा इत्थम्भूता एव यथोक्तं यज्ञमाचरन् । ब्रह्म व्रतं शास्त्रीयो नियमः यज्ञोपवीतीत्यादि, तस्य चरणं ब्रह्मचर्यम् । ‘गदमदचरयमश्चानुपसर्गे' इति यत् ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-देवास्तु ब्रह्मचर्यात्समस्ततपसा युक्ताः सन्तो यथाशास्त्रमनुष्ठितवन्तः ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ तेऽसुरा</summary>
@@ -407,55 +302,9 @@ and the Devas (performed their sacrifice) by the austerity.
 ते᳓ऽसुरा अमुह्यँस्,
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-Those Asuras became stupified;
-</details>
-
-<details><summary>मूलम्</summary>
-
-तेऽसु॑रा अमुह्यँस्,
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ततस् ते असुरा अयथोक्तमाचरन्तो अमुह्यन् वैचित्यमगमन् । मुह वैचित्ये ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-ते मूर्खा असुरा अमुह्यन्मौर्ख्यपारवश्येन मोहं प्राप्ताः, मूढाः सन्तः कर्तव्याकर्तव्यं किमपि न प्रजानन् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ ते न</summary>
 
 ते᳓ न᳓ प्रा᳓जानँस्,
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-they did not know,
-</details>
-
-<details><summary>मूलम्</summary>
-
-ते न प्राजा॑नँस्,
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ततो न किञ्चित् कर्तव्याकर्तव्यम् अजानन् ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-ततो यथाशास्त्रानुष्ठानाभावात्स्वर्गं न प्राप्ताः ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ ते पराऽभवन्,</summary>
@@ -463,114 +312,21 @@ they did not know,
 ते᳓ प᳓राऽभवन्,
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-they were defeated
-</details>
-
-<details><summary>मूलम्</summary>
-
-ते परा॑ऽभवन्,
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ततश्चैव ते पराभवन् विनष्टा अभवन्, प्रारब्धकर्मफलालाभो विनाशः ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ ते न</summary>
 
 ते᳓ न᳓ स्वर्गल्ँ᳓ लोक᳓मायन्।
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-and did not reach the heaven.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ते न स्व॒र्गल्ँ लो॒कमा॑यन्।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ततस् ते स्वर्गं लोकं नायन्न गताः । अय गतौ ॥
-</details>
-</details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/01_yajJNopavItam/">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>त्रिभुवनः - विनियोगः</summary>
-
-*(Mantras 1–3)* Importance of the sacrificial thread. The description of the Yajñopavīta (sacrificial thread).
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/01_yajJNopavItam/">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ प्रसृतेन वै</summary>
 
 प्र᳓सृतेन वै᳓ यज्ञे᳓न देवा᳓स् स्वर्गल्ँ᳓ लोक᳓म् आयन्।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-The Devas reached to the heavenly world by the well-performed sacrifice
-</details>
-
-<details><summary>मूलम्</summary>
-
-प्रसृ॑तेन॒ वै य॒ज्ञेन॑ दे॒वास् स्व॒र्गल्ँ लो॒कम् आ॑यन्।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अथ कीदृशः पुनस्स यज्ञः येन देवास्स्वर्गं लोकमायन् यद्रहिताश्चासुराः पराभवन् ? अत्राह - प्रसृतेनेति ॥ प्रसृतेन प्रकृष्टसरणेन प्रशस्तगमनेन यज्ञेन इष्ट्वा देवाः स्वर्गं लोकं गताः,
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-देवास्तु प्रसृतेनैव यज्ञेन स्वर्गं प्राप्ताः, अप्रसृतेन यज्ञेन युक्तानसुरान्पराभावयन् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ अप्रसृतेनासुरान्</summary>
 
 अ᳓प्र᳓सृतेना᳓सुरान् प᳓राभावयन्।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-and they defeated the Asuras, having no well-performed sacrifice.
-</details>
-
-<details><summary>मूलम्</summary>
-
-अप्रसृ॑ते॒नासु॑रा॒न् परा॑भावयन्।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-नप्रसृतेन प्रसृतविपरीतेन यज्ञेनेष्टवतोऽसुरान् पराभावयन् । नप्रसृतमप्रसृतं नलोपाभावश्छान्दसः । असुराः पराभूता इत्यर्थः ॥
-</details>
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-अथ प्रसृताप्रसृतयोः स्वरूपं विभजते -
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ प्रसृतो ह</summary>
@@ -579,103 +335,16 @@ and they defeated the Asuras, having no well-performed sacrifice.
 ऽप्रसृतो᳓ ऽनुपवीति᳓नः।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-2\. The sacrifice of the Yajñopavītin[P129_1] is, indeed, the well-performed one and not Yajñopavītin is not well-performed.
-
-[P129_1]: Yajñopavītin = one who wears the sacred thread called Yajñopavīta.
-</details>
-
-<details><summary>मूलम्</summary>
-
-प्रसृ॑तो ह॒ वै य॑ज्ञोपवी॒तिनो॑ य॒ज्ञो, ऽप्र॒सृ॒तो ऽनु॑पवी॒तिनः॑।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-कः पुनस्तर्हि प्रसृतो यज्ञ इत्याह - यज्ञोपवीतिनो यज्ञः प्रसृतः प्रसृतगुणकः । यज्ञोपवीतस्य लक्षणमिदानीमेव वक्ष्यते । अनुपवीतिनो ऽयज्ञोपवीतिनः यज्ञोपवीतिविपरीतस्य यो यज्ञः सोऽप्रसृतः प्रसृतगुणरहितः । 'देवलक्ष्ममेव तत् कुरुते' इति श्रुतेर् यज्ञोपवीतस्य यज्ञसाधनत्वात् तद्वतो यज्ञः प्रसृतः, इतरस्साधनवैकल्येन अयज्ञत्वादप्रसृतः ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-यज्ञोपवीतयुक्तस्य यो यज्ञः सोऽयं गुणाधिक्यात्प्रसृतः प्रकर्षेण वृत्त इत्युच्यते । अनुपवीतिनो यज्ञोपवीतरहितस्य यज्ञो गुणहीनत्वादप्रसृत इत्युच्यते । किञ्च ब्राह्मणो यज्ञोपवीतयुक्तः सन्यत्किमप्यधीते तत्सर्वं यागानुष्ठानसमं भवति । तदेवं यज्ञोपवीतं प्रशस्याध्ययनोपयोगं वदन्यज्ञानामङ्गत्वेन विधत्ते । प्रसृतिः प्रकृष्टगुणयुक्तत्वम् ।
-</details>
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-यज्ञोपवीतसाधनं द्रव्यं विधत्ते -
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ यत्किञ् च</summary>
 
 य᳓त्कि᳓ञ् च ब्राह्मणो᳓ यज्ञोपवीत्य् अ᳓धीते  
 य᳓जत एव᳓ त᳓त्।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-Whatever a Brāhmaṇa, the Yajñopavītin reads, he sacrifices, verily, (in) that (way).
-</details>
-
-<details><summary>मूलम्</summary>
-
-यत्किञ् च॑ ब्राह्म॒णो य॑ज्ञोपवी॒त्य् अधी॑ते॒ यज॑त ए॒व तत्।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-तस्माद् यत्किञ्च ब्राह्मणो यज्ञोपवीतवान् अधीते अध्ययनेनार्थमवबुध्यते तत्तेन यजते एव, न केवलमयमधीते नार्थं जानाति, अपितु यजत एव ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-कृष्णाजिनवस्त्रयोरन्यतरद्द्रव्यं दक्षिणभागे लम्बमानं कृत्वाऽधीयीतेत्यर्थः । एवमध्ययनादावनेनैव वाक्येन विहितस्यपि यज्ञोपवीतस्य दर्शपूर्णमासप्रकरणे निवीतं मनुष्याणामित्यत्र पुनर्विधानं तदतिक्रमे तत्रत्यविशेषप्रायश्चित्तार्थम् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ तस्माद्</summary>
 
 त᳓स्माद् यज्ञोपवीत्य् ए᳙वा᳓धीयीत  
 याज᳓येद् य᳓जेत वा।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-3\. Therefore, after being Yajñopavītin one should read, cause sacrifice or sacrifice himself for the sake of well-performance.
-</details>
-
-<details><summary>मूलम्</summary>
-
-तस्मा॑द् यज्ञोपवी॒त्य् ए॑वाधी॑यीत या॒जये॒द् यजे॑त वा।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-तस्माद्यज्ञोपवीत्येव अध्ययनं यजनं याजनं च कुर्याद् यज्ञस्य प्रसृत्यै प्रसृतगुणकत्वाय ॥
-</details>
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-यज्ञोपवीतप्रसङ्गात्त्रयाणामपि लक्षणं दर्शयति -
-</details>
-
-<details><summary>त्रिभुवनः - विनियोगः</summary>
-
-*(Mantras 4–5)* The articles of the Yajñopavīta and its wearing.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ यज्ञस्य</summary>
@@ -688,132 +357,23 @@ Whatever a Brāhmaṇa, the Yajñopavītin reads, he sacrifices, verily, (in) th
 इ᳓ति यज्ञोपवीत᳓म् एत᳓द् एव᳓।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-4\. (One becomes Yajñopavītin) wearing the hairy skin of an antelope or cloth in the right side.
-
-(One) puts upon the right hand and beneath the left hand; this is (called) the Yajñopavīta;
-</details>
-
-<details><summary>मूलम्</summary>
-
-य॒ज्ञस्य॒ प्रसृ॑त्या॒  
-अजि॑नव्ँ॒ वासो॑ वा  
-दक्षिण॒त उ॑प॒वीय॒  
-दक्षि॑णं बा॒हुम् उद्-ध॑र॒ते,  
-ऽव॑ धत्ते स॒व्यम्  
-इति॑ यज्ञोपवी॒तम् ए॒तद् ए॒व।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अथ कथं नाम यज्ञः प्रसृतस्स्यादिति - अजिनं वासो वेति द्रव्यविधिः । अथ यज्ञोपवीतस्य लक्षणमाह - दक्षिणत उपवीय देहस्यदक्षिणमर्धमुपवीय उपच्छाद्य । व्येञ् संरवणे, ल्यपि सम्प्रसारणे 'हलः' इति दीर्घः ।  
-स च न सर्वात्मना उपच्छाद्यः, अपि तु प्रागन्तावीतं दक्षिणमर्धं कृत्वा दक्षिणं बाहुमुद्धरते उपरि करोति सव्यम् अवधत्ते अधस्तात्करोति स्थापयति इत्येतद् यज्ञोपवीतं यज्ञसाधनमुपवीतं देवसम्बन्धीत्यर्थः ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-दक्षिणं बाहुमूर्ध्वं धृत्वा सव्ये बाहौ लम्बमाने सति यद्वेष्टनं तद्यज्ञोपवीतम् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ विपरीतम्</summary>
 
 वि᳓परीतं प्राचीनावीतँ᳓
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-contradictory to this is (called) the Prācīnāvīta;
-</details>
-
-<details><summary>मूलम्</summary>
-
-विप॑रीतं प्राचीनावी॒तँ
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-एतदेव विपरीतं प्राचीनावीतं यथा सव्यत उपवीय सव्यं बाहुमुद्धरते अवधत्ते दक्षिणमिति । सञ्ज्ञेयं 'प्राचीनावीती निर्वपति' इत्याद्यर्थम् । अन्वर्था चेयं सञ्ज्ञा, प्राचीनस्य उपवीतस्य आवीतम् आवेष्टनरूपं विपरीतात्मकत्वादिति । तेन पित्र्यमुक्तं भवति दैवविपरीतत्वात्पित्र्यस्य ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-एतदेव विपरीतं सव्यबाहोरूर्ध्वं धारणं दक्षिणबाहोर्लम्बमानं चेद्भवति तदा वेष्टनं प्राचीनावीतमित्युच्यते । बाह्वोरुभयोरप्यधो लम्बमानयोरंसद्वये (यद्वेष्टनं तत्) संवीतं तदेतन्मानुषं मनुष्याणामृषीणाम्, यज्ञोपवीतं देवानां यथा वा प्राचीनावीतं पितॄणां तद्वत् ॥
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०८ सव्ँवीतम्</summary>
 
 सव्ँवी᳓तं मानुष᳓म् । 1 ।
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-and that which is worn upon both shoulders is called the Mānuṣa (manly) (1).
-</details>
-
-<details><summary>मूलम्</summary>
-
-सव्ँ॒वीतं॑ मानु॒षम् । 1 ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-संवीतं समं वीतम् अंसद्वयावलम्बनेन वीतं संवीतम् । उभावपि बाहू यत्राधः क्रियते तत् संवीतं मानुषं मनुष्याणां स्वं भवति ॥  
-इत्यारण्यके द्वितीये प्रथमोनुवाकः ॥
-</details>
-</details>
 </div>
 
 [[124]]
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/02_sandhyA-vandanam/">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-प्रथमे यज्ञोपवीतविधानमुक्तम् ।
-</details>
-
-<details><summary>त्रिभुवनः - विनियोगः</summary>
-
-*(Mantras 1–5)* The importance of the Gāyatrī-Mantra (Sandhyā).
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/02_sandhyA-vandanam/">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ रक्षाँसि ह</summary>
 
 र᳓क्षाँसि ह᳓ वा पुरोऽनुवाके᳓ त᳓पो᳓ग्रम् अतिष्ठन्त।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-1\. Rākṣasas (demons) did, verily, great austerity in the ancient time.
-</details>
-
-<details><summary>मूलम्</summary>
-
-रक्षाँ॑सि॒ ह वा॑ पुरोऽनुवा॒के तपोग्र॑म् अतिष्ठन्त।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अथ स्वाध्यायात्प्राग्भावित्वादादावेव सन्ध्योपासनविधिं तावदाह - रक्षांसीति ॥ पुरोऽनुवाके पूर्वस्मिन्काले । अनु पश्चादुच्यत इत्यनुवाकः । इत्थं पूर्वमासीदिति यस्सर्वदाऽनूच्यते स कालः पुरोऽनुवाकः, पुराकल्प इति यावत् । तत्र रक्षांसि हवा हवार्थं युद्धार्थं ‘सुपां सुलुक्' इति चतुर्थ्या आकारः । यद्वा - हवेति निपातसमुदायः प्रसिद्ध्यर्थः । वैशब्दसमानार्थो वा हवाशब्दः । तपो ऽग्रं श्रेष्ठं तीव्रम् अतिष्ठन्त आस्थितवन्तः । आस्थाने तिष्ठतिर्वर्तते । व्यत्ययेनात्मनेपदम् । यद्वा - 'प्रकाशनस्थेयाख्ययोश्च' इत्यात्मनेपदम् । तीव्र तपः प्रकाशितवन्तः । अन्तर्भावितण्यर्थोऽयम् । तपसश्च अनुष्ठेयत्वेनाज्ञीप्स्यमानत्वात् 'श्लाघह्नुङ्स्थाशपां ज्ञीप्स्यमानः' इति चतुर्थ्यभावः । अन्य आह - पुरोऽनुवाकः प्रातरनुवाकः । तेन चाग्निष्टोमो लक्ष्यते - यज्ञे वर्तमानास्तपः कृतवन्त इति । अपर आह - पूर्वस्यां दिश्यनूच्यमाने देशे पुरोऽनुवाके कुरुक्षेत्रे इति ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-द्वितीये संध्योपासनविधानमुच्यते ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ तान् प्रजापतिर्</summary>
@@ -821,58 +381,9 @@ and that which is worn upon both shoulders is called the Mānuṣa (manly) (1).
 ता᳓न् प्रजा᳓पतिर् वरे᳓णोपा᳓मन्त्रयत।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-Prajāpati asked them to choose some boon.
-</details>
-
-<details><summary>मूलम्</summary>
-
-तान् प्र॒जाप॑तिर् व॒रेणो॒पाम॑न्त्रयत।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अथ तान् तानि रक्षांसि । लिङ्गव्यत्ययः । यद्वा - शेर्लोपेऽपि नुम् प्रवर्तते । प्रजापतिर् वरेण देयेन उपामन्त्रयत वरं वृणीध्वमिति रहस्युपच्छन्दितवान् । अथ तानि वरमवृणीत अवृणत । वर्णव्यत्ययेन ईकारः । वचनव्यत्ययो वा ।
-</details>
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-तत्प्रशंसार्थमादावाख्यायिकामाह -
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ तानि वरम्</summary>
 
 ता᳓नि व᳓रम् अवृणीत - "आदित्यो᳓ नो यो᳓द्धा" इ᳓ति᳓।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-(They said), "May Āditya become fighter against us".
-</details>
-
-<details><summary>मूलम्</summary>
-
-तानि॒ वर॑म् अवृणीत - "आदि॒त्यो नो॒ योद्धा॒" इति।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-वरमाह - आदियो नो ऽस्मान् योद्धै योधयेत्, वयं च तं योधयेम इति ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-हवाशब्दः प्रसिध्यर्थः । पुरोनुवाकः पूर्वकालः, पुर इत्येव पूर्वैरनूच्यते न त्विदानीमिति वा पश्चादिति वोच्यते । एतादृशे पूर्वकाले रक्षांसि खलूग्रं श्रेष्ठं तीव्रं तपोऽतिष्ठन्त कृतवन्तः । तेन तपसा तुष्टः प्रजापतिस्तान्रक्षोविशेषान्वरेणोपामन्त्रयतोपच्छन्दितवान्, वरं वृणीध्वमित्युक्त्वा तान्परितोष्य तपसो निवारितवान् । तानि रक्षांस्यादित्यो नोऽस्माकं योद्धा भवत्वित्येवंवरमवृणीत ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ तान् प्रजापतिर्</summary>
@@ -880,97 +391,15 @@ Prajāpati asked them to choose some boon.
 ता᳓न् प्रजा᳓पतिर् अब्रवीद् - "यो᳓धयध्व᳓मि᳓"ति᳓।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-Prajāpati said to them, "fight".
-</details>
-
-<details><summary>मूलम्</summary>
-
-तान् प्र॒जाप॑तिर् अब्रवी॒द् - "योध॑य॒ध्वमि"ति।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-प्रजापतिश् च अब्रवीद् योधयध्वमिति । युधेर्लेटि शपो लुकि 'छन्दस्युभयथा' इति तिङ आर्धधातुकत्वाद्गुणः । टेरेत्वे 'वैतोऽन्यत्र' इत्य् ऐकारे कृते संहितायामायादेशे ‘लोपश्शाकल्यस्य' इति लोपः । ण्यन्तादेव वा लेटि पूर्ववदार्धधातुकत्वेन णिलोपः । 'बुधयुधनश' इति परस्मैपदं व्यत्ययेन न प्रवर्तते । यो मन्यते 'अस्तु' इत्यध्याहारेण आदित्योऽस्माकं योद्धाऽस्त्विति, तस्यापि संहितायां गुणाभावाय यतितव्यमिति नाश्वासः ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-प्रजापतिस्तानादित्येन सह युद्धं कुरुतेत्यनुज्ञां दत्तवान् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ तस्माद्</summary>
 
 त᳓स्माद् उ᳓त्तिष्ठन्तँ ह᳓ वा ता᳓नि र᳓क्षाँस्यादित्यय्ँ᳓ यो᳓धयन्ति या᳓वदस्तम᳓न्वगात्।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-Therefore, the Rākṣasas fight against the rising sun (Āditya) until that sets.
-</details>
-
-<details><summary>मूलम्</summary>
-
-तस्मा॒द् उत्ति॑ष्ठन्तँ॒ ह वा॒ तानि॒ रक्षाँ॑स्यादि॒त्यय्ँ योध॑यन्ति॒ याव॑दस्त॒मन्व॑गात्।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-यस्मादेवं वरमलभन्त तस्माद्वरबलेन उत्तिष्ठन्तं - उर्ध्वकर्मत्वेन परस्मैपदं - उद्यन्तमादित्यं तानि रक्षांसि योधयन्ति । हवेति व्याख्यातम् । 
-
-यावदस्तमन्वगाद् यावति कालेऽस्तं गच्छति तदाऽपीत्यर्थः । अस्तं यन्तं च योधयन्तीत्युक्तं भवति । छान्दसो लुङ् ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-तस्मात्कारणात्तानि रक्षांसि, उत्तिष्ठन्तं हवोद्यन्तमेवाऽऽदित्यं योधयन्ति युद्धे प्रवर्तयन्ति । यावदयमादित्योऽस्तमन्वगादस्तं प्राप्नोति उदयमारभ्य तावदादित्येन सह युद्धं कुर्वन्ति ।
-</details>
-</details>
-
-### अर्घ्यम्
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ तानि ह</summary>
 
 ता᳓नि ह वा᳓ एता᳓नि र᳓क्षाँसि  
 गायत्रिया᳓ ऽभिमन्त्रितेना᳓म्भसा शाम्यन्ति।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-These Rākṣasas become destroyed by the waters consecrated by the Gāyatrī Mantra.
-</details>
-
-<details><summary>मूलम्</summary>
-
-तानि॑ ह॒ वा ए॒तानि॒ रक्षाँ॑सि  
-गायत्रि॒याऽभि॑मन्त्रिते॒नाम्भ॑सा शाम्यन्ति।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-इदानीं तेषां रक्षसां शान्तिं विदधाति - तानि तथा युध्यमानानि रक्षांस्य् एतानि गायत्र्या साविञ्या अभिमन्त्रितेनाम्भसा ऊर्द्धं विक्षिप्तेन शाम्यन्ति । तस्मात्तथा कुर्यादिति विधिः ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-तदा च युद्धे प्रवृत्तानि तानि रक्षांसि तत्सवितुर्वरेण्यमित्यनया गायत्र्याऽभिमन्त्रितं यज्जलं तेनैव शाम्यन्ति न त्वन्येन केनापि ।
-</details>
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-इत्यनेनाऽऽख्यानेन जलं प्रशस्यार्घ्यमभिधत्ते -
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ तदु ह</summary>
@@ -979,106 +408,14 @@ These Rākṣasas become destroyed by the waters consecrated by the Gāyatrī Ma
 गायत्रिया᳓ ऽभिमन्त्रिता आ᳓प ऊर्ध्वं᳓ वि᳓क्षिपन्ति।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-2\. Therefore, these Brahmavādins (devoted to sacred knowledge), sitting for Sandhyā (worship) with their face to the east throw above the waters consecrated by the Gāyatrī Mantra.
-</details>
-
-<details><summary>मूलम्</summary>
-
-तदु॑ ह॒ वा ए॒ते ब्र॑ह्मवा॒दिनः॑ पू॒र्वाभि॑मु॒खाः स॒न्ध्याया॑ङ्  
-गायत्रि॒या ऽभि॑मन्त्रिता॒ आप॑ ऊ॒र्ध्वं विक्षि॑पन्ति।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-तदु ह वै तस्मादेव हि खल्व् एते ब्रह्मवादिनः ब्रह्मणो वेदितारो ब्राह्मणादयः पूर्वाभिमुखास्तिष्ठन्तः सन्ध्याथां प्रातः गायत्र्या आभिमन्त्रिता आपो ऽपः - विभक्तिव्यत्ययः - ऊर्ध्वं विक्षिपन्ति । उपलक्षणत्वात्सायं प्रत्यङ्मुखा इत्यवगम्यते ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-यस्मादनेन जलेन रक्षसां शान्तिः, तदु ह वै तस्मादेव कारणादेते लोके दृश्यमाना ब्रह्मवादिनो वेदस्य वक्तारः संध्यायां प्रातःसंध्याकाले पूर्वाभिमुखाः सन्तो गायत्र्याऽभिमन्त्रितं जलमूर्ध्वं विक्षिपन्ति प्रक्षिपेयुरित्यर्थः ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०८ ता एता</summary>
 
 ता᳓ एता᳓ आ᳓पो वज्री᳓भूत्वा᳓ ता᳓नि र᳓क्षाँसि मन्दे᳓हा᳓रुणे द्वीपे᳓ प्र᳓क्षिपन्ति।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-These waters becoming as thunderbolt put away those Rākṣasas in the Maṇḍaheruṇa island.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ता ए॒ता आपो॑ व॒ज्रीभू॒त्वा तानि॒ रक्षाँ॑सि म॒न्देहारु॑णे द्वी॒पे प्रक्षि॑पन्ति।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ता एता आपो वज्रीभूत्वा तानि रक्षांसि मन्देहा मन्देहनाम्नां रक्षसां - "सुपां सुलुक्” इति षष्ठ्या आकारः - तेषां रक्षसां स्वभूते अरुणे अरुणनाम्नि द्वीपे प्रक्षिपन्ति पातयन्ति ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-ताश्च विक्षिप्ता आपो गायत्रीसामर्थ्याद्वज्ररूपं प्राप्य तान्यादित्ययुद्धार्थमागतानि रक्षांसि मन्देहनामकानां रक्षसां स्वभूते कस्मिंश्चिदरुणनाम्नि द्वीपे प्रक्षिपन्ति ।
-</details>
-</details>
-
-### प्रदक्षिणीकरणम्
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-अथ प्रदक्षिणावृत्तिं विधत्ते -
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०९ यत् प्रदक्षिणम्</summary>
 
 य᳓त् प्रदक्षिणं᳓ प्र᳓क्रमन्ति, ते᳓न पाप्मा᳓नम् अ᳓वधून्वन्ति।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-3\. They move in which Pradakṣiṇa (to turn towards something so as to place that on one's right)[P130_1] by that they vanish (their) sins.
-
-[P130_1]: "To turn towards something so as to place that on one's right".
-</details>
-
-<details><summary>मूलम्</summary>
-
-यत् प्र॑दक्षि॒णं प्रक्र॑मन्ति॒, तेन॑ पा॒प्मान॒म् अव॑धून्वन्ति।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-यत्प्रदक्षिणं प्रक्रमन्ति दक्षिणप्रारम्भमावर्तन्ते तेन पाप्मानम् आत्मस्थम् अवधून्वन्ति ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-प्रदक्षिणाप्रारम्भमावर्तनं प्रक्रमेयुः कुर्युः । तेन च पापक्षयो भवति ।
-</details>
-</details>
-
-### ब्रह्म-भावनम्
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-अथ ध्यानं विधत्ते -
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १० उद्यन्तम्</summary>
@@ -1088,68 +425,10 @@ These waters becoming as thunderbolt put away those Rākṣasas in the Maṇḍa
 असा᳓व् आदित्यो᳓ ब्रह्मे᳓ति -
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-4\. A learned Brāhmaṇa making meditation and Pradakṣiṇa of the rising and setting sun (Āditya), obtains all auspicious things; that sun (Āditya) is Brahman.
-</details>
-
-<details><summary>मूलम्</summary>
-
-उ॒द्यन्त॑म् अस्तय्ँ॒ यन्त॑म् आदि॒त्यम् अ॑भिध्या॒यन्  
-कु॒र्वन् ब्रा॑ह्म॒णो वि॒द्वान्त् स॒कलं॑ भ॒द्रम् अ॑श्नुते -  
-अ॒साव् आ॑दि॒त्यो ब्र॒ह्मेति॑ -
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-तस्माद् उद्यन्तमस्तंयन्तञ्चादित्यमभिध्यायन् आभिमुख्येन चिन्तयन् कुर्वंश्च प्रदक्षिणं विद्वांश्च असावादियो ब्रह्मेत्य् असावेवादित्यः परम्ब्रह्मेति ब्रह्मादित्ययोरभेदम् आदित्येन चात्मन ऐक्यं जानन् ब्राह्मणः सकलं भद्रं कल्याणम् अश्नुते न केवलं स्वर्गादिकमेव, अपितु सकलं कल्याणम् ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अयं परिदृश्यमान आदित्यो ब्रह्मेति शास्त्रतो विद्वान्पुमानुद्यन्तमस्तं यन्तं वाऽऽदित्यं तथा ध्यायन्प्रदक्षिणं च कुर्वन्वर्तते स पुमान्सकलं भद्रमश्नुते श्रेयः प्राप्नोति ।
-</details>
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-वेदनं प्रशंसति -
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ११ ब्रह्मैव सन्</summary>
 
 ब्र᳓ह्मैव᳓ स᳓न् ब्र᳓ह्माप्ये᳓ति-  
 य᳓ एवव्ँ᳓ वे᳓द ।2।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-5\. He, who knows thus, obtains Brahman being Brahman (himself) (1).
-</details>
-
-<details><summary>मूलम्</summary>
-
-ब्रह्मै॒व सन् ब्रह्मा॒प्येति॒-  
-य ए॒वव्ँ वेद॑ ।2।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अथ य एवं वेद सोऽपि ब्रह्मैव सन् ब्रह्माप्येति ब्रह्मणा ऐक्यं प्रतिपद्यते, किं पुनस्स्वर्गादि सकलं भद्रमश्नुत इति । यद्वा - असावादित्यो ब्रह्मेति विद्वान् तेन चादित्येनात्मन ऐक्यात् स्वयमपि ब्रह्मैव आदित्यः सन् कुर्वन् आचरन् एवं विशिष्टमादित्योपस्थानम् आचरन् सकलं भद्रमश्नुते अपवर्गमपि प्राप्नोति । अथ य एवं वेदिता सोऽपि ब्रह्माप्येति प्राप्नोति ॥  
-इति द्वितीथे द्वितीयोऽनुवाकः ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-यः पुमानादित्यो ब्रह्मेति वेद स पुमान्पूर्वमजानानोऽपि स्वयं वस्तुतो ब्रह्मैव सन्प्राप्ताद्वेदनादज्ञानापगमे सति स्वानुभवेनापि ब्रह्माऽऽप्नोति ॥
-</details>
 </details>
 </div>
 
@@ -1346,60 +625,12 @@ These waters becoming as thunderbolt put away those Rākṣasas in the Maṇḍa
 
 [[128]]
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/03_prANAhutir_dIrghaH.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-प्राणाहुतिष्वेव विकल्पितानि मन्त्रान्तराणि दर्शयति —
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/03_prANAhutir_dIrghaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ प्राणे निविष्टो</summary>
 
 प्राणे᳓ नि᳓विष्टो ऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 प्राणा᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Prana-breath; enter me being auspicious for not heating; Hail for the Prana.
-</details>
-
-<details><summary>मूलम्</summary>
-
-प्रा॒णे निवि॑ष्टो॒ ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-प्रा॒णाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- प्राणे᳓ (*TS*-3/320, *RV*-0/5, *TB*-1/65, *TK*-1/4, *AV*-4/132, *SB-M*-2/196, *SB-K*-12/1073, *VS-M*-0/25, *VS-K*-0/40, *KS*-0/70, *MS*-0/228)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- प्राणा᳓य (*TS*-15/320, *RV*-0/5, *TB*-4/65, *AV*-10/132, *SB-M*-16/196, *SB-K*-24/1073, *VS-M*-7/25, *VS-K*-7/40, *KS*-2/70, *MS*-16/228)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-व्याख्यातप्रायो मन्त्रः । विशेषस्तु शिव इत्यादि । शिवः शान्तो ऽनुपद्रवहेतुर्भूत्वा माम् आविश । हे अन्न! । 'सुपां सुलुक्' इति स्वादेशः । यद्वा - शिव एव भूत्वा मामाविश । किमर्थम् अप्रदाहाय अप्रदाहार्थ शरीरस्य । इतरथा जाठरो वह्निः शरीरं दहेत् । गतमन्यत् ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-हूयमान हे द्रव्यविशेष त्वं शिवः शान्तो भूत्वा मां प्रविश। किमर्थम्। अप्रदाहाय क्षुत्संपादितदाहशान्त्यर्थम्। अन्यत्पूर्ववव्द्याख्येयम्॥
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ अपाने</summary>
@@ -1409,71 +640,11 @@ I sacrifice nectar sitting in the Prana-breath; enter me being auspicious for no
 अपाना᳓य स्वा᳓हा ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Apana-breath; enter me being auspicious for not heating; Hail for the Apana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒पा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-अ॒पा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- अपाने᳓ (*TS*-1/54, *TB*-0/4, *AV*-0/30, *SB-K*-0/32, *KS*-0/2, *MS*-0/20)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- अपाना᳓य (*TS*-16/54, *TB*-1/4, *AV*-6/30, *SB-K*-10/32, *KS*-2, *MS*-13/20)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ व्याने</summary>
 
 व्याने᳓ नि᳓विष्टोऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 व्याना᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Vyana-breath; enter me being auspicious for not heating; Hail for the Vyana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-व्या॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-व्या॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- व्याने᳓ (*TS*-0/26, *TB*-0/5, *SB-M*-0/12, *SB-K*-0/51, *VS-M*-0/11, *VS-K*-0/13, *KS*-0/9, *MS*-0/30, फिषोऽन्तः फि॰ १.१, प्रत्ययस्वरः पा॰ ३.१.३)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- व्याना᳓य (*TS*-8/26, *TB*-2/5, *SB-M*-4/12, *SB-K*-8/51, *VS-M*-8/11, *VS-K*-7/13, *KS*-2/9, *MS*-5/30)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ उदाने</summary>
@@ -1483,104 +654,18 @@ I sacrifice nectar sitting in the Vyana-breath; enter me being auspicious for no
 उदाना᳓य स्वा᳓हा ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Udana-breath; enter me being auspicious for not heating; Hail for the Udana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-उ॒दा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-उ॒दा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- उदाने᳓ (*TS*-0/4, *SB-M*-0/15, *SB-K*-0/51, *VS-K*-0/5, *KS*-0/1, *MS*-0/1, फिषोऽन्तः फि॰ १.१, प्रत्ययस्वरः पा॰ ३.१.३)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- उदाना᳓य (*TS*-3/4, *SB-M*-1/15, *SB-K*-5/51, *VS-K*-2/5, *KS*-1, *MS*-1)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ समाने</summary>
 
 समाने᳓ नि᳓विष्टोऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 समाना᳓य स्वा᳓हा ।
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Samana-breath; enter me being auspicious for not heating; Hail for the Samana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-स॒मा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-स॒मा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- समाने᳓ (*TS*-1/50, *RV*-10/67, *TB*-0/17, *AV*-3/32, *SB-M*-0/12, *SB-K*-3/78, *VS-M*-0/4, *VS-K*-0/5, *KS*-0/5, *MS*-0/16)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- समाना᳓य (*TS*-0/50, *RV*-0/67, *TB*-0/17, *AV*-0/32, *SB-M*-0/12, *SB-K*-1/78, *VS-M*-0/4, *VS-K*-0/5, *KS*-1/5, *MS*-1/16, प्रातिपदिकम् समान᳓ (*MW*))
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-</details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/04_brahmaNi_ma.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/04_brahmaNi_ma.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्र᳓ह्मणि म आत्मा᳓ऽमृतत्वा᳓य । (48)
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-My soul is in Brahman for immortality.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ब्रह्म॑णि म आ॒त्माऽमृ॑त॒त्वाय॑ । (48)
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-- ब्र᳓ह्मणि (*TS*-0/157, *RV*-1/237, *TB*-0/72, *AV*-1/266, *SB-M*-1/203, *SB-K*-3/434, *VS-M*-0/37, *VS-K*-0/44, *KS*-2/53, *MS*-17/230)
-- मे (अनुदात्तम्, पा॰ ८.१.१८, *TS*-585, *RV*-303, *AV*-401, *SB-K*-434, *VS-K*-427, *KS*-356, *MS*-506)
-- आत्मा᳓ (*TS*-41/167, *RV*-13/20, *TB*-10/39, *TK*-4/7, *AV*-14/62, *SB-M*-47/108, *SB-K*-385/1051, *VS-M*-3/5, *VS-K*-7/12, *KS*-18/35, *MS*-48/194)
-- अमृत-त्वा᳓य (*TS*-1, *RV*-3, *SB-K*-1, *VS-K*-1)
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-एताभिः पञ्चभिराहुतिभिरमृतत्वाय मोक्षाय मे मदीय आत्मा जीवो ब्रह्मणि परमात्मनि एकी भवत्विति शेषः॥
-</details>
 </details>
 </div>  
 
@@ -1698,22 +783,7 @@ My soul is in Brahman for immortality.
 
 (मधुत्रयम्)
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/10_3_madhu">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-मधु वाता इति ॥
-</details>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-एकादशीमृचमाह —
-</details>
-</details>
-
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_3/01_madhu_vAtA.md">
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/10_3_madhu">
 <details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 म᳓धु वा᳓ता ऋतायते᳓  
@@ -1721,106 +791,6 @@ My soul is in Brahman for immortality.
 मा᳓द्ध्वीर् नस् सन्त्व् ओ᳓षधीः ॥
 
 </details>
-
-</div>
-
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/09_svayamAtRNNAdyupadhAnam/15_madhu_vAtA_RtAyate.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
-<details><summary>Keith</summary>
-
-To the pious the winds pour honey,  
-The streams honey;  
-Be sweet to us the plants.
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-clothing yourself in loose earth, to the world of good deeds!
-</details>
-
-<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
-
-Sweetly the winds blow for him who lives by truth, sweetly flow the rivers;  
-sweet to us be the plants!
-</details>
-
-<details><summary>मूलम् - तैत्तिरीयम्</summary>
-
-मधु॒ वाता॑ ऋताय॒ते मधु॑ क्षरन्ति॒ सिन्ध॑वः ।  
-माध्वी॑र्नस्स॒न्त्वोष॑धीः ।
-</details>
-
-<details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
-
-मधु॒ वाता॑ ऋताय॒ते  
-मधु॑ क्षरन्ति॒ सिन्ध॑वः ।  
-माद्ध्वी॑र् नस् स॒न्त्व् ओष॑धीः ॥
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-मधु॑ । वाताः॑ । ऋ॒ता॒य॒त इत्यृ॑त-य॒ते । मधु॑ । क्ष॒र॒न्ति॒ । सिन्ध॑वः ॥ माध्वीः॑ । नः॒ । स॒न्तु॒ । ओष॑धीः ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम्)</summary>
-
-(Non-differing pada-s from the almost identical TS-4.2.9.15)
-
-- म᳓धु
-- वा᳓ताः
-- ऋतायते᳓ (*TS*-2, *TB*-1, *VS-M*-1)
-- म᳓धु
-- क्षरन्ति
-- सि᳓न्धवः
-- मा᳓द्ध्वीः (*TS*-2/4 ४.२.९ माध्वीः॑, *RV*-2/11 १.९०.६, *AV*-0/1, *SB-M*-0/5, *VS-M*-0/1, *SB-K*-2/7, *VS-K*-2/3, *KS*-0/1, *MS*-2/4 माध्वीः, पा॰ ६.४.१७५; तैत्तिरीय-द्वित्वपाठः)
-- नः
-- सन्तु
-- ओ᳓षधीः
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-ऋतं यज्ञमात्मन इच्छतीत्यृतायन्, तस्मै यजमानाय वाता वायवो मधु क्षरन्ति मधुरं रसं स्रवयन्ति ।   सिन्धवः समुद्राश्च मधुरं रसं स्रावयन्ति ।   ओषधीरोषधयोऽपि नोऽस्मदर्थं माध्वीर्मधुररसोपेताः सन्तु ।
-</details>
-
-<details><summary>Schroeder - टिप्पणी</summary>
-
-- **[586_5]** So corr. Ch वात; aber vgl. RV 1, 90, 6; MS 2, 7, 16; TS 4, 2, 9, 3; VS 13, 27. (Thus emended Ch वात; but cf. RV 1, 90, 6; MS 2, 7, 16; TS 4, 2, 9, 3; VS 13, 27.)
-</details>
-
-<details><summary>त्रिभुवनः</summary>
-
-May the winds be honeyful for us, who wish the settled order; may the rivers pour honey; may the plants be honeyful.
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-मननीयत्वाद् रसत्वाद्वसनीयत्वाद् वा मधु ब्रह्म । तदेव भूत्वा तद्वन्तो वाता वान्त्व् ऋतायते ऋतं यज्ञम् इच्छते यजमानय । सिन्धवो ऽपि मधुमत्यः क्षरन्त्व् ओषधयोऽपि माध्वीर् माध्व्यः मधुमत्यस्सन्तु । 'ऋत्व्यवास्त्व' इति निपात्यते । 'छन्दसि' इति पूर्वसवर्णदीर्वत्वम् ॥
-</details>
-
-<details><summary>सायण-टीका (आरण्यकी)</summary>
-
-ऋतायत ऋतं परं ब्रह्म तदिच्छते मह्यं वाता वायवो मधु माधुर्योपलक्षितं सुखं यथा भवति तथा वान्त्विति शेषः। प्रबले तु वायौ रोगोत्पत्त्या तत्त्वज्ञानविघ्नः संपद्यते। अतः स मा भूदिति वायोरानुकूल्यं प्रार्थ्यते। एवमुत्तरत्रापि तत्तदानुकूल्यं द्रष्टव्यम्। सिन्धवो नद्यो मधु क्षरन्ति मधुरमारोग्यकरमुदकं संपादयन्त्वित्यर्थः। ओषधीर्व्रीहियवादयोऽपि नोऽस्माकं माध्वीर्मधुराः पथ्यरूपाः सन्तु।
-</details>
-</details>
-
-</div>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-मधु नक्तमिति ॥
-</details>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-द्वादशीमृचमाह —
-</details>
-</details>
-
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_3/03_madhu_naktam.md">
 
 <details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
@@ -1830,451 +800,6 @@ May the winds be honeyful for us, who wish the settled order; may the rivers pou
 
 </details>
 
-</div>
-
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/090/07_madhu_naktamutoShaso.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
-<details><summary>अधिमन्त्रम् - sa</summary>
-
-- देवता - विश्वेदेवाः
-- ऋषिः - गोतमो राहूगणः
-- छन्दः - गायत्री
-</details>
-
-<details><summary>Thomson & Solcum</summary>
-
-म᳓धु न᳓क्तम् उतो᳓ष᳓सो  
-म᳓धुमत् पा᳓र्थिवं र᳓जः  
-म᳓धु द्यउ᳓र् अस्तु नः पिता᳓
-</details>
-
-<details><summary>Vedaweb annotation</summary>
-
-_________
-**Strata**  
-Normal on metrical evidence alone
-
-_________
-**Pāda-label**  
-genre M  
-genre M  
-genre M
-_________
-**Morph**  
-mádhu ← mádhu- (nominal stem)  
-{case:NOM, gender:N, number:SG}
-
-náktam ← nákt- (nominal stem)  
-{case:ACC, gender:F, number:SG}
-
-uṣásaḥ ← uṣás- (nominal stem)  
-{case:NOM, gender:F, number:PL}
-
-utá ← utá (invariable)  
-{}
-
-mádhumat ← mádhumant- (nominal stem)  
-{case:NOM, gender:N, number:SG}
-
-pā́rthivam ← pā́rthiva- (nominal stem)  
-{case:NOM, gender:N, number:SG}
-
-rájaḥ ← rájas- (nominal stem)  
-{case:NOM, gender:N, number:SG}
-
-astu ← √as- 1 (root)  
-{number:SG, person:3, mood:IMP, tense:PRS, voice:ACT}
-
-dyaúḥ ← dyú- ~ div- (nominal stem)  
-{case:NOM, gender:M, number:SG}
-
-mádhu ← mádhu- (nominal stem)  
-{case:NOM, gender:N, number:SG}
-
-naḥ ← ahám (pronoun)  
-{case:ACC, number:PL}
-
-pitā́ ← pitár- (nominal stem)  
-{case:NOM, gender:M, number:SG}
-</details>
-
-<details><summary>मूलम् - शाकलम्</summary>
-
-मधु॒ नक्त॑मु॒तोषसो॒ मधु॑म॒त्पार्थि॑वं॒ रजः॑ ।  
-मधु॒ द्यौर॑स्तु नः पि॒ता ॥
-</details>
-
-<details><summary>मूलम् - माध्यन्दिनम्</summary>
-
-मधु॒ नक्त॑मु॒तोषसो॒ मधु॑म॒त् पार्थि॑वँ॒ रजः॑।  
-मधु॒ द्यौर॑स्तु नः पि॒ता ॥२८ ॥
-</details>
-
-<details><summary>मूलम् - तैत्तिरीयम्</summary>
-
-मधु॒ नक्त॑मु॒तोषसि॒ मधु॑म॒त्पार्थि॑वँ॒ रजः॑।  
-मधु॒ द्यौर॑स्तु नᳶ पि॒ता ।
-</details>
-
-<details><summary>मूलम् - मैत्रायणीयम्</summary>
-
-म᳓धु न᳓क्तम् उतो᳓ष᳓सो म᳓धुमत् पा᳓र्थिवँ र᳓जः  
-म᳓धु द्यौ᳓र् अस्तु नः पिता᳓
-</details>
-
-<details><summary>मूलम् - काठकम्</summary>
-
-मधु नक्तमुतोषसा मधुमत्पार्थिवं रजः।  
-मधु द्योरस्तु नः पिता
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-मधु॑ । नक्त॑म् । उ॒त । उ॒षसः॑ । मधु॑ऽमत् । पार्थि॑वम् । रजः॑ ।  
-मधु॑ । द्यौः । अ॒स्तु॒ । नः॒ । पि॒ता ॥
-</details>
-
-<details><summary>पदपाठः - दयानन्दादि</summary>
-
-मधु॑। नक्त॑म्। उ॒त। उ॒षसः॑। मधु॑म॒दिति॒ मधु॑ऽमत्। पार्थि॑वम्। रजः॑। मधु॑। द्यौः॑। अ॒स्तु॒। नः॒। पि॒ता। २८।
-</details>
-
-<details><summary>पदपाठः - काण्वः</summary>
-
-मधु॑। नक्त॑म्। उ॒त। उ॒षसः॑। मधु॑म॒दिति॒ मधु॑ऽमत्। पार्थि॑वम्। रजः॑। मधु॑। द्यौः॑। अ॒स्तु॒। नः॒। पि॒ता। २।
-</details>
-
-<details><summary>पदपाठः - तैत्तिरीयः</summary>
-
-मधु॑ । नक्त॑म् । उ॒त । उ॒षसि॑ । मधु॑म॒दिति॒ मधु॑-म॒त् । पार्थि॑वम् । रजः॑ ॥ मधु॑ । द्यौः । अ॒स्तु॒ । नः॒ । पि॒ता ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-(Non-differing pada-s from the almost identical RV-1.90.7)
-
-- म᳓धु
-- न᳓क्तम्
-- उत᳓
-- उष᳓सा (*MS*-8/31, *TS*-1/20, *RV*-32/237, *TB*-1/13, *TK*-0/1, *AV*-2/39, *SB-M*-2/12, *SB-K*-2/11, *VS-M*-3/21, *VS-K*-3/18)
-- म᳓धुमत्
-- पा᳓र्थिवम्
-- र᳓जः
-- म᳓धु
-- द्योः᳓ (*MS*-0/8, *TS*-0/6, *RV*-6/51, *TB*-2/3, *AV*-0/4, *SB-M*-0/3, *SB-K*-0/2, *VS-M*-1/6, *VS-K*-0/6)
-- अस्तु
-- नः
-- पिता᳓
-</details>
-
-<details><summary>Hellwig Grammar</summary>
-
--   *madhu*
-- \[noun\], nominative, singular, neuter
-- “honey; alcohol; sweet; nectar; madhu \[word\].”
-
-_________
-
-- *naktam* ← *nakta*
-- \[noun\], accusative, singular, neuter
-- “night; night.”
-
-_________
-
-- *utoṣaso* ← *uta*
-- \[adverb\]
-- “and; besides; uta \[indecl.\]; similarly; alike; even.”
-
-_________
-
-- *utoṣaso* ← *uṣasaḥ* ← *uṣas*
-- \[noun\], accusative, plural, feminine
-- “Ushas; dawn; uṣas \[word\]; morning.”
-
-_________
-
-- *madhumat*
-- \[noun\], nominative, singular, neuter
-- “sweet; honeyed; sweet; pleasant.”
-
-_________
-
-- *pārthivaṃ* ← *pārthivam* ← *pārthiva*
-- \[noun\], nominative, singular, neuter
-- “earthly; earthen; mundane; royal; tellurian; sublunar.”
-
-_________
-
-- *rajaḥ* ← *rajas*
-- \[noun\], nominative, singular, neuter
-- “powder; menorrhea; dust; Rajas; atmosphere; rajas; pollen; passion;
-    rajas \[word\]; sindūra; rust; tin; impurity; dark; sky.”
-
-_________
-
-- *madhu*
-- \[noun\], nominative, singular, neuter
-- “honey; alcohol; sweet; nectar; madhu \[word\].”
-
-_________
-
-- *dyaur* ← *dyauḥ* ← *div*
-- \[noun\], nominative, singular, masculine
-- “sky; Svarga; day; div \[word\]; heaven and earth; day; dawn.”
-
-_________
-
-- *astu* ← *as*
-- \[verb\], singular, Present imperative
-- “be; exist; become; originate; happen; result; be; dwell; be born;
-    stay; be; equal; exist; transform.”
-
-_________
-
-- *naḥ* ← *mad*
-- \[noun\], dative, plural
-- “I; mine.”
-
-_________
-
-- *pitā* ← *pitṛ*
-- \[noun\], nominative, singular, masculine
-- “father; Pitṛ; ancestor; parent; paternal ancestor; pitṛ \[word\];
-    forefather.”
-
-_________
-</details>
-
-<details><summary>रङ्गनाथः</summary>
-
-नक्तम्- रात्रिः। मधु- मधुरा। उत- अपि च। उषसः- अहानि। मधु- मधुराणि। मनुष्यप्रज्ञा  दैवप्रज्ञा च मधुरे। पार्थिवम्- पृथिवी। मधुमत्- मधुरा। रजः- अन्तरिक्षम्। मधुमत्- मधुरम्। नः  - अस्माकम्। पिता- जनकः। द्यौः- आकाशः। मधु- मधुरः। अस्तु- भवतु। मनःप्राणशरीराणि  मधुराणि भवन्तु॥७॥
-</details>
-
-<details><summary>सायण-भाष्यम्</summary>
-
-**नक्तं** रात्रिः **नः** अस्माकं **मधु** मधुमती माधुर्योपेतफलप्रदा भवतु। **उत** अपि च **उषसः** उषःकालोपलक्षितान्यहानि च मधुमन्ति भवन्तु । **पार्थिवं** रजः पृथिव्याः संबन्धी लोकोऽस्माकं **मधुमत्** माधुर्यविशिष्टफलयुक्तो भवतु । **पिता** वृष्टिप्रदानेन सर्वेषां पालयिता **द्यौः** द्युलोकोऽपि **मधु** मधुयुक्तः भवतु ॥ पार्थिवम् ।  ‘ पृथिव्या ञाञौ ' (पा. सू. ४. १. ८५. २ ) इति प्राग्दीव्यतीयः अञ्प्रत्ययः । रजः । रजःशब्दो लोकवाची । **लोका** रजांस्युच्यन्ते ' (निरु. ४. १९) इति यास्कः । रजन्त्यस्मिन् जना इति रजः । असुनि रजकरजनरजःसूपसंख्यानम् ' ( का. ६. ४. २४. ४ ) इति रञ्जेर्नलोपः ॥
-</details>
-
-<details><summary>उवट-टीका</summary>
-
-मधु नक्तम्।  
-मधुमत् नक्तं रात्रिर् अस्तु।  
-उत अपि च उषसः मधुमत्यः सन्तु।  
-मधुमद् रसवत् पार्थिवं रजो लोकः अस्तु मातृ-भूतः।  
-मधुमद् इत्य् अयं मतुप् सर्वेषां मधु-शब्दानाम् अनुषङ्गो द्रष्टव्यः साकाङ्क्षत्वात्।  
-मधु द्यौर् अस्तु नः पिता।  
-मधुमती द्यौर् अस्तु अस्माकं पितृ-भूता॥ २८॥
-</details>
-
-<details><summary>महीधर-टीका</summary>
-
-नक्तं रात्रिर् नो ऽस्माकं मधु मधुमत् मधुर-रसोपेतम् आनन्द-करम् अस्तु।  
-उतापि च उषसो दिवसा अपि मधुमन्तः सन्तु।  
-पार्थिवं रजः पृथिवी-लोको मातृ-भूतो मधुमन् मधुर-रसोपेतम् अस्तु।  
-पिता पितृ-भूतो द्यौः द्यु-लोको मधु मधुमान् मधुर-रसोपेतो ऽस्तु॥ २८॥
-</details>
-
-<details><summary>सायण-टीका (काण्वी)</summary>
-
-अथ द्वितीयः — 'मधु नक्तम् उतोषसो मधुमत् [[पार्थिव|पार्थिवं]] रजः। मधु द्यौर् अस्तु नः पिता' इति।  
-नक्तं रात्रिः मधुमत् अस्तु, 'उत' अपि च 'उषसः' मधुमत्यः सन्तु।  
-पार्थिवं पृथिव्य्-आत्मकम् इदं रजः मातृ-भूतो ऽयं लोकः मधुर-रसोपेतम् अस्तु।  
-'नः' अस्माकं पिता पितृ-भूतः द्यौः [[धुलोको|द्यु-लोको]] मधुमत् मधुमान् अस्तु ॥ २ ॥
-</details>
-
-<details><summary>आनन्दबोध-टीका</summary>
-
-मधु नक्तं रात्रिः मधुमत् अस्तु । उत अपि च उषसः मधुमत् [[मधुम् अत्यः|मधुमत्यः]] सन्तु । 'मधुमत् पार्थिवं रजः' । पृथिव्य्-आत्मकम् इदं रजः मातृ-भूतो ऽयं लोकः मधुमत् रसवत् अस्तु । मधुमद् इत्य् अत्र श्रुतो मतुप् सर्वैर् मधु-शब्दैर् अनुषज्यते । आकाङ्क्षितत्वात् विवक्षितत्वाच् च ।  
-मधु द्यौः अस्तु नः अस्माकं पिता पितृ-भूता द्यौः मधुमती अस्तु ॥ २ ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-नक्तं रात्रौ मध्वस्माकमस्तु ।   उतापि चोषसि प्रभाते मध्वस्तु ।   तथा यत्षार्थिवं रजस्तत्सर्वं मधुमन्माधुर्यरसोपेतमस्तु ।   नोऽस्माकं पिता पितृस्थानीया द्यौर्मध्वस्तु मधुररसोपेताऽस्तु ।
-</details>
-
-<details><summary>Schroeder - टिप्पणी</summary>
-
-- **[586_6]** Vgl. RV 1, 90, 7; zum folgenden Verse RV 1, 90, 8. (Cf. RV 1, 90, 7; to the following verse RV 1, 90, 8.)
-</details>
-
-<details><summary>त्रिभुवनः</summary>
-
-May honey be for us at night and dawn; may the earthly world be honeyful; may the heaven, our father, be honeyful.
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-मध्वेवास्त्व् अस्माकं नक्तं रात्रौ उषस्य् अप्य् अहन्यपि । पार्थिवं रजः पृथिव्याख्यो लोकः मधुमानस्तु । द्यौश्च पिता नो ऽस्माकं मधुमत्यस्तु ॥
-</details>
-
-<details><summary>सायण-टीका (आरण्यकी)</summary>
-
-नक्तं रात्रावुतापि चोषसि प्रभाते दिवसेऽपि विद्यार्थिनो मधु मधुरमनुकूलं सूखमस्तु कालकृतोऽपि विघ्नो मा भूदित्यर्थः। पार्थिवं रजः पृथिव्यामवस्थितं शयनादिस्थानगतं रजोऽपि मधुमन्माधुर्योपेतं कण्टकपाषाणादिराहित्येनानुकूलमस्तु। नोऽस्माकं पिता पितृसदृशी द्यौरपि मध्वस्तु, अतिवृष्ट्यादिप्रातिकूल्यरहिताऽस्तु। "द्यौः पिता पृथिवी माता " इति मन्त्रान्तराद्दिवः पितृत्वम्।
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
-
-फिर भी वही विषय अगले मन्त्र में कहा है ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि, मा.) - पदार्थः</summary>
-
-पदार्थान्वयभाषाः -  हे मनुष्यो ! जैसे वसन्त ऋतु में (नक्तम्) रात्रि (मधु) कोमलता से युक्त (उत) और (उषसः) प्रातःकाल से लेकर दिन मधुर (पार्थिवम्) पृथिवी का (रजः) द्व्यणुक वा त्रसरेणु आदि (मधुमत्) मधुर गुणों से युक्त और (द्यौः) प्रकाश भी (मधु) मधुरतायुक्त (पिता) रक्षा करनेहारा (नः) हमारे लिये (अस्तु) होवे, वैसे युक्ति से उस वसन्त ऋतु का सेवन तुम भी किया करो ॥२८ ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि, मा.) - भावार्थः</summary>
-
-भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। जब वसन्त ऋतु आता है, तब पक्षी भी कोमल मधुर-मधुर शब्द बोलते और अन्य सब प्राणी आनन्दित होते हैं ॥२८ ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
-
-पुनः स एव विषय उपदिश्यते ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
-
-पदार्थान्वयभाषाः -  हे मनुष्याः ! यथा वसन्ते नक्तं मधूताप्युषसो मधु पार्थिवं रजो मधुमद् द्यौर्मधु पिता नोऽस्तु, तथा यूयमप्येतं युक्त्या सेवध्वम् ॥२८ ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
-
-भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। प्राप्ते वसन्ते पक्षिणोऽपि मधुरं स्वनन्ति, हर्षिताः प्राणिनश्च जायन्ते ॥२८ ॥
-</details>
-
-<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
-
-भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जेव्हा वसंत ऋतू येतो तेव्हा पक्षीही कोमल व मधुर ध्वनी काढून गाऊ लागतात व इतर प्राणीही आनंदित होतात.
-</details>
-
-<details><summary>Wilson</summary>
-
-###### English translation:
-
-“May night and moring be sweet; may the region of the earth (lokā rajāṃsyucyate-**Nirukta** 4.19) be full of sweetness; may the protecting heaven be sweet to us.”
-</details>
-
-<details><summary>Jamison Brereton</summary>
-
-Honey by night and at dawn; honeyed is the earthly realm.  
-Honey be Father Heaven for us.
-</details>
-
-<details><summary>Griffith</summary>
-
-Sweet be the night and sweet the dawns, sweet the terrestrial atmosphere;  
-     Sweet be our Father Heaven to us.
-</details>
-
-<details><summary>Keith</summary>
-
-Sweet is the night, and sweet  
-At dawn the air of earth,  
-Sweet be the sky, our father.
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-May the great heaven and earth sprinkle this sacrifice of ours!  
-May they fill us with nourishments!
-</details>
-
-<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
-
-Sweet be the night and the dawns, full of sweetness the earthly realm;  
-sweet to us be heaven our father!
-</details>
-
-<details><summary>Geldner</summary>
-
-Süßigkeit sei uns bei Nacht und des Morgens, Süßes spendend der irdische Raum; Süßigkeit sei uns der Vater Himmel.
-</details>
-
-<details><summary>Grassmann</summary>
-
-Die Nacht sei Meth, die Morgen Meth, und reich an Meth der Erde Raum, Der Himmel, unser Vater, auch.
-</details>
-
-<details><summary>Elizarenkova</summary>
-
-Мед – ночью и на утренней заре!  
-Медоносным (пусть будет) земное пространство!  
-Медом пусть будет Небо – наш отец!
-</details>
-
-<details><summary>अधिमन्त्रम् (VC)</summary>
-
-- विश्वेदेवा:
-- गोतमो राहूगणः
-- गायत्री
-- षड्जः
-
-- विश्वेदेवा देवताः
-- गोतम ऋषिः
-- गायत्री
-- षड्जः
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
-
-फिर हम किसके लिये किस पुरुषार्थ को करें, इस विषय को अगले मन्त्र में कहा है ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
-
-पदार्थान्वयभाषाः -  हे विद्वानो ! जैसे (नः) हम लोगों के लिये (नक्तम्) रात्रि (मधु) मधुर (उषसः) दिन मधुर गुणवाले (पार्थिवम्) पृथिवी में (रजः) अणु और त्रसरेणु आदि छोटे-छोटे भूमि के कणके (मधुमत्) मधुर गुणों से युक्त सुख करनेवाले (उत) और पिता पालन करनेवाली (द्यौः) सूर्य्य की कान्ति (मधु) मधुर गुणवाली (अस्तु) हो, वैसे तुम लोगों के लिये भी हो ॥ ७ ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
-
-भावार्थभाषाः -  पढ़ानेवाले लोगों से जैसे मनुष्यों के लिये पृथिवीस्थ पदार्थ आनन्दायक हों, वैसे सब मनुष्यों को गुण, ज्ञान, और हस्तक्रिया से विद्या का उपयोग करना चाहिए ॥ ७ ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
-
-अन्वय:  हे विद्वांसो ! यथा नोऽस्मभ्यं नक्तं मधूषसो मधूनि पार्थिवं रजो मधुमदुत पिता द्यौर्मध्वस्तु तथा युष्मभ्यमप्येते स्युः ॥ ७ ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
-
-पुनर्वयं कस्मै कं पुरुषार्थं कुर्य्यामेत्युपदिश्यते ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
-
-पदार्थान्वयभाषाः -  (मधु) मधुरा (नक्तम्) रात्रिः (उत) अपि (उषसः) दिवसानि (मधुमत्) मधुरगुणयुक्तम् (पार्थिवम्) पृथिव्यां विदितम् (रजः) अणुत्रसरेण्वादि (मधु) माधुर्यसुखकारिका (द्यौः) सूर्यकान्तिः (अस्तु) भवतु (नः) अस्मभ्यम् (पिता) पालकः ॥ ७ ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
-
-भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। अध्यापकैर्यथा मनुष्येभ्यः पृथिवीस्थाः पदार्था आनन्दप्रदाः स्युस्तथा गुणज्ञानेन हस्तक्रियया च विद्योपयोगः सर्वैरनुष्ठेयः ॥ ७ ॥
-</details>
-
-<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
-
-भावार्थभाषाः -  जसे माणसांसाठी पृथ्वीवरील पदार्थ आनंददायक असतात. तसे अध्यापकांनी सर्व माणसांना गुण, ज्ञान व हस्तक्रियांनी विद्येचा उपयोग करून दिला पाहिजे. ॥ ७ ॥
-</details>
-</details>
-
-</div>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-मधुमान्न इति ॥
-</details>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-त्रयोदशीमृचमाह —
-</details>
-</details>
-
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_3/05_madhumAn_no.md">
-
 <details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 म᳓धुमान् नो व᳓नस्प᳓तिर्  
@@ -2282,439 +807,6 @@ Die Nacht sei Meth, die Morgen Meth, und reich an Meth der Erde Raum, Der Himmel
 मा᳓द्ध्वीर् गा᳓वो भवन्तु नः ॥
 
 </details>
-
-</div>
-
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/090/08_madhumAnno_vanaspatirmadhumA_N.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
-<details><summary>अधिमन्त्रम् - sa</summary>
-
-- देवता - विश्वेदेवाः
-- ऋषिः - गोतमो राहूगणः
-- छन्दः - गायत्री
-</details>
-
-<details><summary>Thomson & Solcum</summary>
-
-म᳓धुमान् नो व᳓नस्प᳓तिर्  
-म᳓धुमाँ अस्तु सू᳓रियः  
-मा᳓ध्वीर् गा᳓वो भवन्तु नः
-</details>
-
-<details><summary>मूलम् - तैत्तिरीयम्</summary>
-
-मधु॑मान्नो॒ वन॒स्पति॒र्मधु॑माँ अस्तु॒ सूर्यः॑ ।  
-माध्वी॒र्गावो॑ भवन्तु नः ।
-</details>
-
-<details><summary>Vedaweb annotation</summary>
-
-_________
-**Strata**  
-Normal on metrical evidence alone
-
-_________
-**Pāda-label**  
-genre M  
-genre M  
-genre M
-_________
-**Morph**  
-mádhumān ← mádhumant- (nominal stem)  
-{case:NOM, gender:M, number:SG}
-
-naḥ ← ahám (pronoun)  
-{case:ACC, number:PL}
-
-vánaspátiḥ ← vánaspáti- (nominal stem)  
-{case:NOM, gender:M, number:SG}
-
-astu ← √as- 1 (root)  
-{number:SG, person:3, mood:IMP, tense:PRS, voice:ACT}
-
-mádhumān ← mádhumant- (nominal stem)  
-{case:NOM, gender:M, number:SG}
-
-sū́ryaḥ ← sū́rya- (nominal stem)  
-{case:NOM, gender:M, number:SG}
-
-bhavantu ← √bhū- (root)  
-{number:PL, person:3, mood:IMP, tense:PRS, voice:ACT}
-
-gā́vaḥ ← gáv- ~ gó- (nominal stem)  
-{case:NOM, gender:F, number:PL}
-
-mā́dhvīḥ ← mā́dhvī- (nominal stem)  
-{case:NOM, gender:F, number:PL}
-
-naḥ ← ahám (pronoun)  
-{case:ACC, number:PL}
-</details>
-
-<details><summary>मूलम् - शाकलम्</summary>
-
-मधु॑मान्नो॒ वन॒स्पति॒र्मधु॑माँ अस्तु॒ सूर्यः॑ ।  
-माध्वी॒र्गावो॑ भवन्तु नः ॥
-</details>
-
-<details><summary>मूलम् - माध्यन्दिनम्</summary>
-
-मधु॑मान्नो॒ वन॒स्पति॒र्मधु॑माँ२ऽ अस्तु॒ सूर्य्यः॑।  
-माध्वी॒र्गावो॑ भवन्तु नः ॥२९ ॥
-</details>
-
-<details><summary>मूलम् - काण्वम्</summary>
-
-मधु॑मान्नो॒ वन॒स्पति॒र्मधु॑माँ३ अस्तु॒ सूर्यः॑ ।  
-माध्वी॒र्गावो॑ भवन्तु नः ॥३॥ ३१ (७८०)
-</details>
-
-<details><summary>मूलम् - मैत्रायणीयम्</summary>
-
-म᳓धुमान् नो व᳓नस्प᳓तिर् म᳓धुमं अस्तु सू᳓र्यः  
-मा᳓ध्वीर् गा᳓वो भवन्तु नः
-</details>
-
-<details><summary>मूलम् - काठकम्</summary>
-
-मधुमान्नो वनस्पतिर्मधुमाँ अस्तु सूर्यः।  
-माध्वीर्गावो भवन्तु नः
-</details>
-
-<details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
-
-मधु॑मान् नो॒ वन॒स्पति॒र्  
-मधु॑माँ अस्तु॒ सूर्यः॑ ।  
-माद्ध्वी॒र् गावो॑ भवन्तु नः ॥
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-मधु॑ऽमान् । नः॒ । वन॒स्पतिः॑ । मधु॑ऽमान् । अ॒स्तु॒ । सूर्यः॑ ।  
-माध्वीः॑ । गावः॑ । भ॒व॒न्तु॒ । नः॒ ॥
-</details>
-
-<details><summary>पदपाठः - दयानन्दादि</summary>
-
-मधु॑मा॒निति॒ मधु॑ऽमान्। नः॒। वन॒स्पतिः॑। मधु॑मा॒निति॒ मधु॑ऽमान्। अ॒स्तु॒। सूर्य्यः॑। माध्वीः॑। गावः॑। भ॒व॒न्तु॒। नः॒। २९।
-</details>
-
-<details><summary>पदपाठः - काण्वः</summary>
-
-मधु॑मा॒निति॒ मधु॑ऽमान्। नः॒। वन॒स्पतिः॑। मधु॑मा॒निति॒ मधु॑ऽमान्। अ॒स्तु॒। सूर्य्यः॑। माध्वीः॑। गावः॑। भ॒व॒न्तु॒। नः॒। ३।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
-
-(Non-differing pada-s from the almost identical RV-1.90.8)
-
-- म᳓धु-मान्
-- नः
-- व᳓नस्-प᳓तिः
-- म᳓धुमन् (*MW*)
-- अस्तु
-- सू᳓र्यः
-- मा᳓ध्वीः
-- गा᳓वः
-- भवन्तु
-- नः
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम्)</summary>
-
-(Non-differing pada-s from the almost identical RV-1.90.8)
-
-- म᳓धु-मान्
-- नः
-- व᳓नस्-प᳓तिः
-- म᳓धु-मान्
-- अस्तु
-- सू᳓र्यः
-- मा᳓द्ध्वीः (*TS*-2/4 ४.२.९ माध्वीः॑, *RV*-2/11 १.९०.८, *AV*-0/1, *SB-M*-0/5, *VS-M*-0/1, *SB-K*-2/7, *VS-K*-2/3, *KS*-0/1, *MS*-2/4)
-- गा᳓वः
-- भवन्तु
-- नः
-</details>
-
-<details><summary>Hellwig Grammar</summary>
-
--   *madhumān* ← *madhumat*
-- \[noun\], nominative, singular, masculine
-- “sweet; honeyed; sweet; pleasant.”
-
-_________
-
-- *no* ← *naḥ* ← *mad*
-- \[noun\], dative, plural
-- “I; mine.”
-
-_________
-
-- *vanaspatir* ← *vanaspatiḥ* ← *vanaspati*
-- \[noun\], nominative, singular, masculine
-- “tree; banyan; vanaspati \[word\]; vanaspativarga; vaṭādi.”
-
-_________
-
-- *madhumāṃ* ← *madhumat*
-- \[noun\], nominative, singular, masculine
-- “sweet; honeyed; sweet; pleasant.”
-
-_________
-
-- *astu* ← *as*
-- \[verb\], singular, Present imperative
-- “be; exist; become; originate; happen; result; be; dwell; be born;
-    stay; be; equal; exist; transform.”
-
-_________
-
-- *sūryaḥ* ← *sūrya*
-- \[noun\], nominative, singular, masculine
-- “sun; Surya; sūrya \[word\]; right nostril; twelve; Calotropis
-    gigantea Beng.; sūryakānta; sunlight; best.”
-
-_________
-
-- *mādhvīr* ← *mādhvīḥ* ← *mādhvī*
-- \[noun\], nominative, plural, feminine
-- “Mādhvī; sweet; mādhvī \[word\]; Hiptage benghalensis.”
-
-_________
-
-- *gāvo* ← *gāvaḥ* ← *go*
-- \[noun\], nominative, plural, feminine
-- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
-    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
-
-_________
-
-- *bhavantu* ← *bhū*
-- \[verb\], plural, Present imperative
-- “become; be; originate; transform; happen; result; exist; be born;
-    be; be; come to life; grow; elapse; come to mind; thrive; become;
-    impend; show; conceive; understand; stand; constitute; serve; apply;
-    behave.”
-
-_________
-
-- *naḥ* ← *mad*
-- \[noun\], dative, plural
-- “I; mine.”
-
-_________
-</details>
-
-<details><summary>रङ्गनाथः</summary>
-
-वनस्पतिः- वनाधिदेवता। नः- अस्माकम्। मधुमान्- मधुरा।  सूर्यः। मधुमान्- मधुरः। अस्तु-  भवतु। नः- अस्माकम्। गावः- सूर्यकिरणाः। माध्वीः- मधुराः। भवन्तु- सन्तु॥८॥
-</details>
-
-<details><summary>सायण-भाष्यम्</summary>
-
-**नः** अस्माकं **वनस्पतिः** वनानां पालयिता यूपाभिमानी देवः **मधुमान्** माधुर्योपेतफलवान् **अस्तु** । तादृशं फलमस्मभ्यं प्रयच्छत्वित्यर्थः। **सूर्यः** सर्वस्य प्रेरकः सविता च **मधुमान्** अस्तु । **गावः** अग्निहोत्राद्यर्था धेनवश्च **नः** अस्माकं **माध्वीः** माधुर्योपेतेन पयसा युक्ताः **भवन्तु** ॥ वनस्पतिः । वनानां पतिर्वनस्पतिः । पारस्करादित्वात् सुट् । वनपतिशब्दावाद्युदात्तौ ।' उभे वनस्पत्यादिषु युगपत् ' इति पूर्वोत्तरपदयोर्युगपत्प्रकृतिस्वरत्वम् ॥
-
-
-_____________
-
-वनस्पतिरश्वत्थादीर्नोऽस्मदर्थं मधुमानस्तु माधुर्यरसोपेतोऽस्तु ।   सूर्योऽपि मधुमान्संतापराहित्यलक्षणमाधुर्यरसोपेतोऽस्तु ।   तथा गावो नोस्मदर्थं माध्वीर्म-धुरक्षीरोपेता भवन्तु ।
-</details>
-
-<details><summary>उवट-टीका</summary>
-
-मधुमान् रसवान् नः अस्माकं वनस्पतिर् यज्ञस्य साधन-भूतो ऽस्तु।  
-सोमो वा वनस्पतिः।  
-मधुमान् अस्तु सूर्यः यज्ञ-साधन-भूतः।  
-माध्वीः मधुमत्यो रसवत्यः गावः यज्ञ-साधन-भूताः पशवो रश्मयो वा भवन्तु नो ऽस्माकम्[[। ।|।]]  
-‘रसो वै मधु’ इति श्रुतिः।  
-वाय्व्-आदीनि रसवन्त्य् अस्माकं भोग्यानि सन्त्व् इति समस्तार्थः॥ २९॥
-</details>
-
-<details><summary>महीधर-टीका</summary>
-
-वनस्पतिर् अश्वत्थादिर् नो ऽस्माकं मधुमान् रसवान् यज्ञ-साधन-भूतो ऽस्तु।  
-सूर्यो मधुमान् संताप-राहित्य-लक्षण-माधुर्य-रसोपेतो ऽस्तु।  
-गावः यज्ञ-साधन-भूता रश्मयः नो ऽस्माकं माध्वीः मधुमत्यो रसवत्यो भवन्तु।  
-‘रसो वै मधु’ (७। ५। १। ४) इति श्रुतेः।  
-वातादीनि रसवन्त्य् अस्माकं भोग्यानि भवन्तीति सर्वो ऽर्थः॥ २९॥
-</details>
-
-<details><summary>सायण-टीका (काण्वी)</summary>
-
-अथ तृतीयः — 'मधुमान् नो [[वनस्पतिर्मधुमा|वनस्पतिर् मधुमाँ]]३ अस्तु सूर्यः। माध्वीर् गावो भवन्तु नः' इति।  
-'वनस्पतिः' अश्वत्थादि 'नः' अस्मद्-अर्थं मधुमान् अस्तु माधुर्य-रसोपेतो भवतु।  
-'सूर्यः' अपि 'मधुमान्' संताप-राहित्य-लक्षण-माधुर्य-रसोपेतः अस्तु।  
-तथा "गावः नः अस्मद्-अर्थं" माध्वीः मधुर-क्षीरोपेता भवन्तु ॥ ३ ॥
-</details>
-
-<details><summary>आनन्दबोध-टीका</summary>
-
-'मधुमान् नो वनस्-पतिः' ।  
-नः अस्माकं वनस्-पतिः यज्ञ-साधन-भूतः मधुमान् अस्तु । वनस्-पति-शब्देन सोमो ऽप्य् उपलक्ष्यते । अतः सोमो ऽपि [[मधु-मानस् तु|मधुमान् अस्तु]] । '[[मधु-मानस् तु|मधुमान् अस्तु]] सूर्यः' । सूर्यः मधुमान् अस्तु यज्ञ-साधन-भूतः सूर्यः [[रस-वानस् तु|रसवान् अस्तु]] । माध्वीः गावः भवन्तु नः । गावः मधुमत्यो [[रसवायः|रसवत्यः]] भवन्तु । गावः यज्ञ-साधन-भूताः धेनवः रश्मयो भवन्तु । “रसो वै मधु” ([[शब्रा ७ ५.१.४|शब्रा ७.५.१.४]]) इति श्रुतेः ॥
-</details>
-
-<details><summary>त्रिभुवनः</summary>
-
-May the vegetable be honeyful for us; may the sun be honeyful; may the cows be honeyful.
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-वनस्पतिश्च अस्माकं मधुमानस्तु । सूर्योऽपि मधुमानस्तु गावोऽपि मधुमत्यस्सन्त्व् अस्माकम् ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-वनस्पतिश्चूतपनसादिर्नोऽस्मान्प्रति मधुमान्मधुरफलोपेतो जीवनहेतुरस्तु। सूर्योऽपि प्रभूतं संतापमकृत्वा मधुमान्माधुर्येणानुकूलप्रकाशनेन युक्तोऽस्तु। गावोऽपि नोऽस्मान्प्रति माध्वीर्जीवनहेतुमधुरक्षीरोपेता भवन्तु।
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
-
-अब वसन्त ऋतु में मनुष्यों को कैसा आचरण करना चाहिये, इस विषय का उपदेश अगले मन्त्र में किया है ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि, मा.) - पदार्थः</summary>
-
-पदार्थान्वयभाषाः -  हे विद्वान् लोगो ! जैसे वसन्त ऋतु में (नः) हमारे लिये (वनस्पतिः) पीपल आदि वनस्पति (मधुमान्) प्रशंसित कोमल गुणोंवाले और (सूर्य्यः) सूर्य्य भी (मधुमान्) प्रशंसित कोमलतायुक्त (अस्तु) होवे और (नः) हमारे लिये (गावः) गौओं के समान (माध्वीः) कोमल गुणोंवाली किरणें (भवन्तु) हों, वैसा ही उपदेश करो ॥२९ ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि, मा.) - भावार्थः</summary>
-
-भावार्थभाषाः -  हे मनुष्यो ! तुम लोग वसन्त ऋतु को प्राप्त होकर जिस प्रकार के पदार्थों के होम से वनस्पति आदि कोमल गुणयुक्त हों, ऐसे यज्ञ का अनुष्ठान करो और इस प्रकार वसन्त ऋतु के सुख को सब जने तुम लोग प्राप्त होओ ॥२९ ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
-
-अथ वसन्ते जनैः किमाचरणीयमित्याह ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
-
-पदार्थान्वयभाषाः -  हे विद्वांसः ! यया वसन्ते नो वनस्पतिर्मधुमान् सूर्य्यश्च मधुमानस्तु। नो गावो माध्वीर्भवन्तु तथोपदिशत ॥२९ ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
-
-भावार्थभाषाः -  हे मनुष्याः ! यूयं वसन्तमृतुं प्राप्य यादृग् द्रव्यहोमेन वनस्पत्यादयो मधुरादिगुणाः स्युः, तादृशं यज्ञमाचरतेत्थं वासन्तिकं सुखं सर्वे यूयं प्राप्नुत ॥२९ ॥
-</details>
-
-<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
-
-भावार्थभाषाः -  हे माणसांनो ! तुम्ही वसंत ऋतूमध्ये अशा पदार्थांचा होम करा की, ज्यामुळे वनस्पती इत्यादी सौम्य व कोमल गुणांनी युक्त होतील, अशा प्रकारच्या यज्ञाचे अनुष्ठान करा. या प्रकारे वसंत ऋतूचे सुख तुम्ही प्राप्त करा.
-</details>
-
-<details><summary>Wilson</summary>
-
-###### English translation:
-
-“May **Vanaspati** be possessed of sweetness towards us; may the sun be imbued with sweetness; may the cattle be sweet to us.”
-</details>
-
-<details><summary>Jamison Brereton</summary>
-
-Honeyed be the tree for us, honeyed the sun.  
-Honeyed be the cows for us.
-</details>
-
-<details><summary>Griffith</summary>
-
-May the tall tree be full of sweets for us, and full of sweets the Sun:  
-     May our milch-kine be sweet for us.
-</details>
-
-<details><summary>Keith</summary>
-
-Sweet to us be the lord of the forest,  
-Sweet the sun,  
-Sweet be the cows to us.
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-‘This did Viṣṇu…’  
-Now indeed, O tree, the wind blows through your very tip;  
-and now press the Soma for Indra to drink, O mortar!
-</details>
-
-<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
-
-Full of sweetness to us be the lord of the forest, full of sweetness be the sun;  
-sweet to us be the cows!
-</details>
-
-<details><summary>Geldner</summary>
-
-Voll Süßigkeit sei uns der Baum, voll Süßigkeit die Sonne, voll Süßigkeit sollen uns die Kühe sein.
-</details>
-
-<details><summary>Grassmann</summary>
-
-Uns sei der Waldbaum reich an Meth, und reich an Meth die Sonne uns, Die Kühe reich an süssem Meth.
-</details>
-
-<details><summary>Elizarenkova</summary>
-
-Медоносным (пусть будет) нам лесное дерево!  
-Медоносным пусть будет солнце!  
-Медовыми пусть станут нам коровы!
-</details>
-
-<details><summary>अधिमन्त्रम् (VC)</summary>
-
-- विश्वेदेवा:
-- गोतमो राहूगणः
-- पिपीलिकामध्यानिचृद्गायत्री
-- षड्जः
-
-- विश्वेदेवा देवताः
-- गोतम ऋषिः
-- निचृद्गायत्री
-- षड्जः
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
-
-फिर हम लोगों को किसलिए विद्या का अनुष्ठान करना चाहिये ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
-
-पदार्थान्वयभाषाः -  हे विद्वानो ! जैसे (नः) हम लोगों के लिये (मधुमान्) जिसमें प्रशंसित मधुर सुख है, ऐसा (वनस्पतिः) वनों में रक्षा के योग्य वट आदि वृक्षों का समूह वा मेघ और (सूर्यः) ब्रह्माण्डों में स्थिर होनेवाला सूर्य वा शरीरों में ठहरनेवाला प्राण (मधुमान्) जिसमें मधुर गुणों का प्रकाश है, ऐसा (अस्तु) हो तथा (नः) हम लोगों के हित के लिये (गावः) सूर्य को किरणें (माध्वीः) मधुर गुणवाली (भवन्तु) होवें, वैसी तुम लोग हमको शिक्षा करो ॥ ८ ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
-
-भावार्थभाषाः -  हे विद्वान् लोगो ! तुम और हम आओ मिलके ऐसा पुरुषार्थ करें कि जिससे हम लोगों के सब काम सिद्ध होवें ॥ ८ ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
-
-अन्वय:  भो विद्वांसो ! यथा नोऽस्मभ्यं वनस्पतिर्मधुमान् सूर्यश्च मधुमानस्तु नोऽस्माकं गावो माध्वीर्भवन्तु तथा यूयमस्मान् शिक्षध्वम् ॥ ८ ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
-
-पुनरस्माभिः किमर्थं विद्याऽनुष्ठानं कर्त्तव्यमित्युपदिश्यते ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
-
-पदार्थान्वयभाषाः -  (मधुमान्) प्रशस्तानि मधूनि सुखानि विद्यन्ते यस्मिन्सः (नः) अस्मदर्थम् (वनस्पतिः) वनानां मध्ये रक्षणीयो वटादिवृक्षसमूहो मेघो वा (मधुमान्) प्रशस्तो मधुरः प्रकाशो विद्यते यस्मिन् सः (अस्तु) भवतु (सूर्यः) ब्रह्माण्डस्थो मार्त्तण्डः शरीरस्थः प्राणो वा (माध्वीः) माध्व्यः (गावः) किरणाः (भवन्तु) (नः) अस्माकं हिताय ॥ ८ ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
-
-भावार्थभाषाः -  हे विद्वांसो ! यूयं वयं चेत्थं मिलित्वैवं पुरुषार्थं कुर्याम, येनाऽस्माकं सर्वाणि कार्याणि सिध्येयुः ॥ ८ ॥
-</details>
-
-<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
-
-भावार्थभाषाः -  हे विद्वान लोकांनो! तुम्ही व आम्ही मिळून असा पुरुषार्थ करावा की ज्यामुळे आमचे सर्व कार्य सिद्ध व्हावे. ॥ ८ ॥
-</details>
-</details>
-
-</div>
 </div>  
 
 > (ओं मधु॒ मधु॒ मधु॑ ॥)
@@ -2939,46 +1031,10 @@ Uns sei der Waldbaum reich an Meth, und reich an Meth die Sonne uns, Die Kühe r
 
 (उपस्थानम्)
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/2/05_bhaxAnuvAkaH/namo_vaH.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-18षद्भिर्नमस्कारैरुपतिष्ठते - नमो व इति ॥ 
-</details>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-नमो॑ वᳶ पितरो॒ रसा॑य॒ नमो॑ वᳶ पितर॒श्शुष्मा॑य॒ नमो॑ वᳶ पितरो जी॒वाय॒ नमो॑ वᳶ पितरः [20]  स्व॒धायै॒ नमो॑ वᳶ पितरो म॒न्यवे॒ नमो॑ वᳶ पितरो घो॒राय॒ पित॑रो॒ नमो॑ वो॒ य ए॒तस्मिल्ँ॑ लो॒के स्थ यु॒ष्माँस्तेऽनु॒ ये॑ऽस्मिल्ँ लो॒के मान्तेऽनु॒ य ए॒तस्मिल्ँ॑ लो॒के स्थ यू॒यन्तेषाव्ँ॒वसि॑ष्ठा भूयास्त॒ ये॑ऽस्मिल्ँ लो॒के॑ऽहन्तेषाव्ँ॒वसि॑ष्ठो भूयासम्
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/2/05_bhaxAnuvAkaH/namo_vaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न᳓मो वᳶ पितरो र᳓साय । [पि᳓तरो न᳓मो वः।],
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to your taste, O fathers; 
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ वᳶ पितरो॒ रसा॑य । [पित॑रो॒ नमो॑ वः।],
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । वः॒ । पि॒त॒रः॒ । रसा॑य ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-हे पितरः युष्मभ्यं नमः नमस्करोमि रसाय रसार्थं रसवान् भूयासमिति । 'पितरो नमो वः' इत्यादिकं षट्स्वप्यजुषज्यते ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2986,55 +1042,9 @@ Homage to your taste, O fathers;
 न᳓मो वᳶ पितरश् शु᳓ष्माय +++(पि᳓तरो न᳓मो वः )+++,,
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-homage to your birth, O fathers; 
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ वᳶ पितर॒श्शुष्मा॑य +++(पित॑रो॒ नमो॑ वः )+++,,
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । वः॒ । पि॒त॒रः॒ । शुष्मा॑य ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-शुष्मो बलम् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न᳓मो वᳶ पितरो जीवा᳓य᳓ । [पि᳓तरो न᳓मो वः।],
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-homage to your life, O fathers; 
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ वᳶ पितरो जी॒वाय । [पित॑रो॒ नमो॑ वः।],
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । वः॒ । पि॒त॒रः॒ । जी॒वाय॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-जीवः प्राणः ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3042,55 +1052,9 @@ homage to your life, O fathers;
 न᳓मो वᳶ पितरस् स्वधा᳓यै । [पि᳓तरो न᳓मो वः।],,
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-homage to your [5] custom, O fathers; 
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ वᳶ पि॒त॒र॒स्स्व॒धायै॑ । [पित॑रो॒ नमो॑ वः।],,
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । वः॒ । पि॒त॒रः॒ । स्व॒धाया॒ इति॑ स्व-धायै॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-स्वधा अन्नम् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न᳓मो वᳶ पितरो मन्य᳓वे । [पि᳓तरो न᳓मो वः।],,
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-homage to your anger, O fathers; 
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ वᳶ पितरो म॒न्यवे॑ । [पित॑रो॒ नमो॑ वः।],,
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । वः॒ । पि॒त॒रः॒ । म॒न्यवे॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-मन्युर्दीप्तिः, क्रोधो वा ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3098,55 +1062,9 @@ homage to your anger, O fathers;
 न᳓मो वᳶ पितरो घोरा᳓य । [पि᳓तरो न᳓मो वः।]
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-homage to your terrors, O fathers;
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ वᳶ पितरो घो॒राय॑ । [पित॑रो॒ नमो॑ वः।]
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । वः॒ । पि॒त॒रः॒ । घो॒राय॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-घोरः क्रूरम् । एतयोः स्थाने प्राधान्यं प्रार्थ्यते ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पि᳓तरो न᳓मो वः ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-O fathers, homage to you.
-</details>
-
-<details><summary>मूलम्</summary>
-
-पित॑रो॒ नमो॑ वः ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-पित॑रः । नमः॑ । वः॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-हे पितरः युष्मभ्यं नमः । फलमनपेक्ष्य सप्तमोयं नमस्कारः क्रियते । पुनर्वचनं फलनिरपेक्षया नमस्कारार्थम् । अन्य आहुः - पितृसंबन्धिभ्यो रसादिभ्यः प्रथमं षण्णमस्काराः, ततः पितृभ्य एव सप्तम इति ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3154,55 +1072,9 @@ O fathers, homage to you.
 य᳓ एत᳓स्मिल्ँ लोके᳓ स्थ᳓ युष्माँ᳓स्ते᳓ऽनु ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Ye that are in that world, may they follow you;
-</details>
-
-<details><summary>मूलम्</summary>
-
-य ए॒तस्मिल्ँ॑ लो॒के स्थ यु॒ष्माँस्तेऽनु॑ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ये । ए॒तस्मि॑न् । लो॒के । स्थ । यु॒ष्मान् । ते । अन्विति॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ये एतस्मिन् लोके पितरः स्थ । एतस्मिन्निति पितृलोकं व्यपदिशति । स्थेति सर्वपित्रभिप्रायेणोक्तम् । ते सर्वे युष्माननुसन्तु युष्मत्प्रधाना भवन्तु । 'हीने' इत्यनोः कर्मप्रवचनीयत्वम् । युष्मानिति पित्रादित्रयं व्यपदिशति ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये᳙ऽस्मिल्ँ᳓ लोके᳓ मा᳓न् ते᳓ऽनु ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-ye that are in this world, may they follow me.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ये॑ऽस्मिल्ँ लो॒के मान्तेऽनु॑ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ये । अ॒स्मिन् । लो॒के । माम् । ते । अन्विति॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अस्मिन् मनुष्यलोके मनुष्याः स्थ, ते सर्वे मामनु सन्तु मत्प्रधाना भवन्तु ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3210,55 +1082,9 @@ ye that are in this world, may they follow me.
 य᳓ एत᳓स्मिल्ँ लोके᳓ स्थ᳓ यूय᳓न् ते᳓षाव्ँ व᳓सिष्ठा भूयास्त ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Ye that are in that world, of them be ye the most fortunate; 
-</details>
-
-<details><summary>मूलम्</summary>
-
-य ए॒तस्मिल्ँ॑ लो॒के स्थ यू॒यन्तेषाव्ँ॒वसि॑ष्ठा भूयास्त ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ये । ए॒तस्मि॑न् । लो॒के । स्थ । यू॒यम् । तेषा॑म् । वसि॑ष्ठाः । भू॒या॒स्त॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ये यूयमेतस्मिन् लोके स्थ तेषां पितॄणां यूयं वसिष्ठाः वसुमत्तमा भूयास्त ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये᳙ऽस्मिल्ँ᳓ लोके᳙ ऽहन् तेषाव्ँव᳓सिष्ठो भूयासम् ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-ye that are in this world, of these may I be the most fortunate.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ये॑ऽस्मिल्ँ लो॒के॑ऽहन्तेषाव्ँ॒वसि॑ष्ठो भूयासम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ये । अ॒स्मिन् । लो॒के । अ॒हम् । तेषा॑म् । वसि॑ष्ठः । भू॒या॒स॒म् ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-येऽस्मिन् लोके सन्ति मनुष्यास्तेषां मनुष्याणामहं वसिष्ठो वसुमत्तमो भूयासम् । वसुशब्दादिष्ठनि 'विन्मतोर्लुक्' इति लुक्, 'टेः' इति टिलोपः ॥
-</details>
 </details>
 </div>  
 
@@ -3285,42 +1111,10 @@ ye that are in this world, of these may I be the most fortunate.
 त᳓त्रास्मा᳓भ्यम् इ᳓षवः श᳓र्म यँसन् ॥४८ ॥+++(5)+++
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/brAhmaNam/sarva-prastutiH/5/4/11/aShTAv_aShTau.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-ऽष्टाव॑ष्टाव॒न्येषु॒ धिष्णि॑ये॒षूप॑ दधात्य॒ष्टाश॑फाᳶ प॒शवᳶ॑ प॒शूने॒वाव॑ रुन्द्धे॒ षण्मा॑र्जा॒लीये॒ षड्वा ऋ॒तव॑ ऋ॒तव॒ᳵ खलु॒ वै दे॒वाᳶ पि॒तर॑ ऋ॒तूने॒व दे॒वान्पि॒तॄन्प्री॑णाति ॥ [55]
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/brAhmaNam/sarva-prastutiH/5/4/11/aShTAv_aShTau.md">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ अष्टाव्</summary>
 
 अ᳓ष्टा᳓व् अष्टावन्ये᳓षु धि᳓ष्णियेषू᳓प दधाति ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Eight each he puts down in the other altars;
-</details>
-
-<details><summary>मूलम्</summary>
-
-अष्टाव॑ष्टाव॒न्येषु॒ धिष्णि॑ये॒षूप॑ दधाति ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अ॒ष्टाव॒ष्टावित्य॒ष्टौ-अ॒ष्टौ । अ॒न्येषु॑ । धिष्णि॑येषु । उपेति॑ । द॒धा॒ति॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-14अष्टाविति ॥ एकां याजुषीम् । सप्त च लोकंपृणाः ।  
-अन्येषु धिष्ण्येषु आग्नीध्रीयादिषु
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ अष्टाशफा पशवः</summary>
@@ -3328,73 +1122,14 @@ Eight each he puts down in the other altars;
 अष्टा᳓शफाᳶ पश᳓वः ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-cattle have eight half-hooves;
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒ष्टाश॑फाᳶ प॒शवः॑ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अ॒ष्टाश॑फा॒ इत्य॑ष्ट-शफाः॑ । प॒शवः॑ ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ पशूनेवाव रुन्धे</summary>
 
 पशू᳓नेवा᳓व रुन्धे ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-verily he wins cattle.
-</details>
-
-<details><summary>मूलम्</summary>
-
-प॒शूने॒वाव॑ रुन्धे ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-प॒शून् । ए॒व । अवेति॑ । रु॒न्धे॒ ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ षण्मार्जालीये</summary>
 
 ष᳓ण्मार्जाली᳓ये ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-(He puts down) six on the Marjaliya;
-</details>
-
-<details><summary>मूलम्</summary>
-
-षण्मा॑र्जा॒लीये॑ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-षट् । मा॒र्जा॒लीये॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-षडिति । एकां याजुषीं पञ्च लोकंपृणाः ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ षड्वा ऋतवः</summary>
@@ -3403,58 +1138,9 @@ verily he wins cattle.
 ऋत᳓वᳵ ख᳓लु वै᳓ देवाᳶ᳓ पित᳓रः ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-the seasons are six, the gods, the fathers, are the seasons;
-</details>
-
-<details><summary>मूलम्</summary>
-
-षड्वा ऋ॒तवः॑ ।  
-ऋ॒तव॒ᳵ खलु॒ वै दे॒वाᳶ पि॒तरः॑ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-षट् । वै । ऋ॒तवः॑ । ऋ॒तवः॑ । खलु॑ । वै । दे॒वाः । पि॒तरः॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ऋतव एव खलु पितृरूपेण वर्तन्ते ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ ऋतूनेव</summary>
 
 ऋतू᳓नेव᳓ देवा᳓न्पितॄ᳓न्प्रीणाति ॥ [55]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-verily he delights the seasons, the gods, the fathers.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ऋ॒तूने॒व दे॒वान्पि॒तॄन्प्री॑णाति ॥ [55]
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ऋ॒तून् । ए॒व । दे॒वान् । पि॒तॄन् । प्री॒णा॒ति॒ ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-तस्माद् उभयान्प्रीणातीति ॥
-
-इति पञ्चमे चतुर्थे एकादशोनुवाकः ॥
-</details>
 </details>
 </div>  
 
@@ -3601,7 +1287,7 @@ verily he delights the seasons, the gods, the fathers.
 
 विसृष्टाश्च ब्राह्मणाः,
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/44_vAmadevAya_namaH/">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/44_vAmadevAya_namaH/">
 <details open><summary>विश्वास-प्रस्तुतिः (5/18 व्यत्यस्त-स्वराः)</summary>
 
 वामदेवा᳓य न᳓मो  
@@ -3615,130 +1301,6 @@ verily he delights the seasons, the gods, the fathers.
 [[ब᳓ल-प्रमथनाय|बल-प्रम᳓थनाय]] न᳓मस्  
 [[स᳓र्व-भूत-दमनाय|सर्व-भूत-द᳓मनाय]] न᳓मो  
 मनो᳓न्मनाय +++(←स्वरः?? व्युत्पत्तिः?)+++ न᳓मः । (59)
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>स्वरोहः</summary>
-
-तत्पुरुषग्रहणे -
-
-वा॒म॒दे॒वाय॒ नमो॑ ज्ये॒ष्ठाय॒ नमः॒ श्रेष्ठा॑य॒ नमो॑ रु॒द्राय॒ नमः॑ का॒लाय॒ नमः॑ कलवि॒कर॑णाय॒ नमो॑ बलवि॒कर॑णाय॒ नमो॒ बला॑य॒ नमो॑ बलप्र॒मथ॑नाय॒ नमः॑ सर्वभूत॒दम॑नाय॒ नमः॑।
-</details>
-
-<details><summary>त्रिभुवनः</summary>
-
-Hail for Vamadeva, salutation for the oldest, salutation for the best, salutation for Rudra, salutation for Kala (time); salutation for Kalavikarana; salutation to Balavikarana, salutation to Balapramathane (power-violating one), salutation to Sarvabhutadamana (one who perishes all the beings); salutation to Manonmana (mind-raising one).
-</details>
-
-<details><summary>मूलम्</summary>
-
-वा॒म॒दे॒वाय॒ नमो॑  
-ज्ये॒ष्ठाय॒ नमो॑  
-रु॒द्राय॒ नमः॒  
-काला॑य॒ नमः॒  
-कल॑विकरणाय॒ नमो॒  
-बल॑विकरणाय॒ नमो॒  
-बल॑प्रमथनाय॒ नम॒स्  
-सर्व॑भूतदमनाय॒ नमो॑  
-म॒नोन्म॑नाय॒ नमः॑ । (59)
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 5/18 व्यत्यस्त-स्वराः)</summary>
-
-- वाम-देवा᳓य (*AV*-0/1, कर्मधारयः समासस्य पा॰ ६.१.२२३; ऋषिनामनि बहुव्रीहौ तु वाम᳓-देव पा॰ ६.२.१, *RV*-0/1, *AV*-1, *MW*)
-- न᳓मः (*TS*-291/315, *RV*-49/137, *TB*-28/36, *AV*-230/244, *SB-M*-35, *SB-K*-100/102, *VS-M*-177/181, *VS-K*-206/226, *KS*-291/305, *MS*-286/313)
-- ज्येष्ठा᳓य (*TS*-2/10, *RV*-0/2, *TB*-0/6, *AV*-5/20, *SB-M*-2/3, *SB-K*-2/3, *VS-M*-1, *VS-K*-1, *KS*-1/3, *MS*-1/6)
-- न᳓मः (*TS*-291/315, *RV*-49/137, *TB*-28/36, *AV*-230/244, *SB-M*-35, *SB-K*-100/102, *VS-M*-177/181, *VS-K*-206/226, *KS*-291/305, *MS*-286/313)
-- रुद्रा᳓य (*TS*-13/162, *RV*-13/99, *TB*-11/42, *AV*-4/44, *SB-M*-6/34, *SB-K*-6/118, *VS-M*-6/25, *VS-K*-6/35, *KS*-8/54, *MS*-26/168)
-- न᳓मः (*TS*-291/315, *RV*-49/137, *TB*-28/36, *AV*-230/244, *SB-M*-35, *SB-K*-100/102, *VS-M*-177/181, *VS-K*-206/226, *KS*-291/305, *MS*-286/313)
-- का᳓लाय → **काला᳓य** (*TS*-0/3, *RV*-0/1, *TB*-0/1, *AV*-0/43, *SB-M*-0/4, *SB-K*-0/23, *MS*-0/2, काल᳓ *TS*-2, *TB*-1, *AV*-15, *SB-M*-1, *SB-K*-5, प्रत्ययस्वरः पा॰ ३.१.३, फि॰ १.१)
-- न᳓मः (*TS*-291/315, *RV*-49/137, *TB*-28/36, *AV*-230/244, *SB-M*-35, *SB-K*-100/102, *VS-M*-177/181, *VS-K*-206/226, *KS*-291/305, *MS*-286/313)
-- क᳓ल-विकरणाय → **कल-विक᳓रणाय** (कर्तरि ल्युट् पा॰ ३.३.११३, लिति पा॰ ६.१.१९३, गतिकारकोपपदात् कृत् पा॰ ६.२.१३९; बहुव्रीहौ तु पूर्वपदप्रकृतिस्वरः पा॰ ६.२.१)
-- न᳓मः (*TS*-291/315, *RV*-49/137, *TB*-28/36, *AV*-230/244, *SB-M*-35, *SB-K*-100/102, *VS-M*-177/181, *VS-K*-206/226, *KS*-291/305, *MS*-286/313)
-- ब᳓ल-विकरणाय → **बल-विक᳓रणाय** (कर्तरि ल्युट् पा॰ ३.३.११३, लिति पा॰ ६.१.१९३, गतिकारकोपपदात् कृत् पा॰ ६.२.१३९; बहुव्रीहौ तु पूर्वपदप्रकृतिस्वरः पा॰ ६.२.१)
-- न᳓मः (*TS*-291/315, *RV*-49/137, *TB*-28/36, *AV*-230/244, *SB-M*-35, *SB-K*-100/102, *VS-M*-177/181, *VS-K*-206/226, *KS*-291/305, *MS*-286/313)
-- ब᳓ल-प्रमथनाय → **बल-प्रम᳓थनाय** (कर्तरि ल्युट् पा॰ ३.३.११३, लिति पा॰ ६.१.१९३, गतिकारकोपपदात् कृत् पा॰ ६.२.१३९; बहुव्रीहौ तु पूर्वपदप्रकृतिस्वरः पा॰ ६.२.१)
-- न᳓मः (*TS*-291/315, *RV*-49/137, *TB*-28/36, *AV*-230/244, *SB-M*-35, *SB-K*-100/102, *VS-M*-177/181, *VS-K*-206/226, *KS*-291/305, *MS*-286/313)
-- स᳓र्व-भूत-दमनाय → **सर्व-भूत-द᳓मनाय** (कर्तरि ल्युः पा॰ ३.१.१३४, लिति पा॰ ६.१.१९३, गतिकारकोपपदात् कृत् पा॰ ६.२.१३९; बहुव्रीहौ तु पूर्वपदप्रकृतिस्वरः पा॰ ६.२.१)
-- न᳓मः (*TS*-291/315, *RV*-49/137, *TB*-28/36, *AV*-230/244, *SB-M*-35, *SB-K*-100/102, *VS-M*-177/181, *VS-K*-206/226, *KS*-291/305, *MS*-286/313)
-- मनो᳓न्मनाय (पा॰ ६.२.१९९)
-- न᳓मः (*TS*-291/315, *RV*-49/137, *TB*-28/36, *AV*-230/244, *SB-M*-35, *SB-K*-100/102, *VS-M*-177/181, *VS-K*-206/226, *KS*-291/305, *MS*-286/313)
-</details>
-
-<details><summary>मूलम् - आन्ध्र-पाठः</summary>
-
-वा॒म॒दे॒वाय॒ नमो॑  
-ज्ये॒ष्ठाय॒ नमः॑  
-श्रे॒ष्ठाय॒ नमो॑  
-रु॒द्राय॒ नमः॒  
-काला॑य॒ नमः॒  
-कल॑विकरणाय॒ नमो॒  
-बल॑विकरणाय॒ नमो॒  
-बला॑य॒ नमो॒  
-बल॑प्रमथनाय॒ नमः॒
-सर्व॑भूतदमनाय॒ नमो॑  
-म॒नोन्म॑नाय॒ नमः॑
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-उत्तरवक्त्रप्रतिपादकं मन्त्रमाह---  उत्तरवत्क्ररूपो वामदेवस्तस्यैव विग्रहविशेषा ज्येष्ठादिनामतकाः। एते च महादेवपीठशक्तीनां वामादीनां नवानां पतयः पुरुषाः। तेभ्यो नवभ्यो नमस्कारोऽस्तु॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-वामदेवादयो न विद्याशरीराश् चितिशक्तेस् तत्तन्नाम्नीभिः शक्तिभिः सहिताः । तद्व्यूहात्मकं द्वितीयं ब्रह्मात्र प्रतिपाद्यम् । वामदेवप्राधान्याच्च न्यासादौ तेन समुदायस्याख्यानम् । तत्रेच्छाज्ञानक्रियाशक्तिक्षोभका आद्यास्त्रयः । कालः कलयिता कुण्डलाख्याया विकृतेर् अव्यक्तविकृतिविशेषाया जनयिता । कलविकरणः । कलयतीति कलो ऽव्यक्तविकारविशेषावस्था यद्वत्कलिलमुच्यते । तस्य विकरणः विकर्ता विकारविशेषाणां कर्ता । ‘कृत्यल्युटो बहुलम्' इति कर्तरि ल्युट् । यद्वा - कर्मणि ल्युटि बहुभिः कलो विकरणो यस्य सः । पूर्वपदप्रकृतिस्वरश्चोपपन्नो भवति । कलशब्दः पचाद्यचि वृषादिर्द्रष्टव्यः । एवमुत्तरेऽपि बहुव्रीहित्वेन नेतव्याः । बलविकरणाय नमः बलविकरणो बलवैचित्र्यकारी । बलप्रमथनः बलानां प्रकर्षेण लोळयिता परिपाचयिता । सर्वभूतदमनः सर्वेषां भूतानां दमयिता नियन्ता बलविशेषपर्यवसितस्वभावहेतुभूतानाम् । मनोन्मनः मन्ता जीवः मनस् तस्योन्मानयिता उद्बोधकश् चैतन्योद्दीपकः । एतेभ्यो नमः ॥
-</details>
-
-<details><summary>मानसतरङ्गिणीकृत् - टिप्पनी</summary>
-
-The vAmadeva mantra of the pa~nchabrahma-s is the mantra of the 11 rudra-s. It names a total of 11 rudra-s, an ancient number associated with the rudra-s. The shatapatha brAhmaNa of the shuklayajurveda gives a different list of rudra-s, 9 in number. Notably, this number is important in the later tAntrika tradition (e.g., navAtman bhairava and the navAtman mantra of the early Urdhvasrotas; 9^2 also underlies the structure of the vyomavyApin mantra).  
-
-9 female forms of these rudra-s are the 9 shakti-s of the central maNDala of shiva in both the dakShiNasrotas and Urdhvasrotas. They are arranged as an ogdoad in an 8-petalled lotus around sadAshiva or svachChanda-bhairava, with manonmanI as the shakti in the center alongside shiva.+++(4)+++ 
-
-However, some texts, like the saiddhAntika texts, kiraNa and parAkhya, list 9 rudra-s.  
-These are extracted from the original 11 of the vAmadeva mantra parallel to the 9 shakti-s of rudra:
-
-1. vAmadeva; 2. jyeShTha; 3. rudra; 4. kAla; 5. kalavikaraNa (kalAkShepa); 6. balavikaraNa (balakShepa); 7. balapramathana; 8. sarvabhutasdamana; 9. manonmana
-
-> The corresponding Śaktis extracted from this mantra include all but shreSTha and bala, suggesting that the drAviDapATha could be the older one. - GA
-
-The parAkhya tantra, which lists slightly different variants (in brackets) of some of these rudra-s mentions explicitly that they reside with the respective shakti-s. 
-
-The sAdhaka of the nine-bIja navAtman invokes the 9 rudra-s on padmapITha-s blossoming in the chidabdhiH.
-
-But analysis of the pa~nchabrahma-s from various sources shows that the vAmadeva yajuSh is polymorphic across different traditions:
-
-**The 9-name version**: 
-
-We believe this variant goes back to the late kR^iShNa-yajurveda itself. Although the bodhAyana-s follow the taittirIya shruti, they have their own mantrapATha and prayoga with variants. They have a rite known as the pa~nchabrahma-nyAsa, which gives the vAmadeva mantra with 9 names:
-
-> vAmadevAya namo jyeShThAya namo rudrAya namaH kAlAya namaH kalavikaraNAya namo balavikaraNAya namo balapramathanAya namaH sarvabhUtadamanAya namo manonmanAya namaH ||
-
-The 9 names are used for the rudra-sarvopachAra-pUjA in the bodhAyana payoga.
-
-This 9-name version of the brahma-mantra was inherited by some siddhAnta-tantra-s, e.g., 1. kAlottara, which specifies it for several prayoga-s. 2. nishvAsa-kArika. The system of 9 rudra-s and 9 shakti-s is clearly derived from the bodhAyana variant. The invocation of the rudra-shakti-s specified by the female forms of the alternating names in the mantra is already seen in the bodhAyana prayoga.
-
-**The 8-name version**: 
-
-OM vAmadevAya namo jyeShThAya namo rudrAya namaH kAlAya namaH kalavikaraNAya namo balapramathanAya namaH sarvabhUtadamanAya namo manonmanAya namaH ||
-
-This is specified by the second adhyAya of the pAshupatasUtra-s. Some saiddhAntika-s prescribe this instead of the 9-name version. For example, it is explicitly provided by the deshika-s j~nAnashiva and vimalashiva, and mahArAja bhojadeva paramAra in their respective prayoga manuals.
-
-A corrupt version of the 8-name version is also provided by the pa~ncharAtra vaiShNava sanatkumAra tantra.
-
-**The 7-name version**:  
-OM vAmadevAya jyeShThAya namo rudrAya cha namaH | kalavikaraNAya namo balapramathanAya namaH | sarvabhUtadamanAya shrImanonmanAya namaH ||
-
-This version is found in the sanatkumArIya pa~nchabrahma (siddha-shaMkara) tantra. Above is the version in the printed text. Its quasi-metrical variant is seen in a prayoga based on it:
-
-> vAmadevAya jyeShThAya namo rudrAya cha namaH |  
-namaH kalavikaraNAya balapramathanAya |  
-namaH sarvabhUtadamanAya manonmanAya cha ||
-
-The more common 11, 9, and 8 name variants probably emerged early and existed side by side, depending on the theological principle onto which they were mapped.
-</details>
 </details>
 </div>  
 

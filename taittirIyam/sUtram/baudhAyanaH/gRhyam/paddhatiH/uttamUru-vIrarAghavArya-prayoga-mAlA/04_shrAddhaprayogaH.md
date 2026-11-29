@@ -78,20 +78,7 @@ title = "०४ श्राद्धप्रयोगः"
 
 अस्मिन् कुम्भे वरुणं ध्यायामि - वरुणम् आवाहयामि । वरुणाय नमः । आसनादिनिवेदनान्तं कृत्वा - सर्वोपचारान् समर्पयामि । पुण्याहवाचनजपकर्मणि सर्वेभ्यो ब्राह्मणेभ्यो नमः । ओं भवद्भिः अनुज्ञातः पुण्याहं वाचयिष्ये । ओं वाच्यताम् ॥ ओम् आपः - शिवापः सन्तु । ओं गन्धाः सुगन्धाः पान्तु ॥ ओं सुमनसः - सौमनस्यमस्तु ॥ ओम् अक्षतम् - अक्षतं चारिष्टं चास्तु ॥ ओम् अन्वाहार्यः स्वन्वाहार्योऽस्तु ॥ ओं दक्षिणाः - स्वस्ति दक्षिणाः सन्तु ॥ बहुदेयम् - अस्तु ॥ उदकुम्भं धारयन्
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/3/02_stotropAkaraNam_pratigarAngamantrAshcha/iDA_devahUH.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>भास्करोक्त-विनियोगः</summary>
-
-3आर्त्विज्यं वा करिष्यन् शस्त्रं वा प्रतिगरिष्यन् जपति - इडेति ॥ 
-</details>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-इडा॑ देव॒हूर्मनु॑र्यज्ञ॒नीर्बृह॒स्पति॑रुक्थाम॒दानि॑ शँसिष॒द्विश्वे॑ दे॒वाः [3]  सू॒क्त॒वाच॒ᳶ पृथि॑वि मात॒र्मा मा॑ हिँसी॒र्मधु॑ मनिष्ये॒ मधु॑ जनिष्ये॒ मधु॑ वक्ष्यामि॒ मधु॑ वदिष्यामि॒ मधु॑मतीन्दे॒वेभ्यो॒ वाच॑मुद्यासँ शुश्रू॒षेण्या॑म्मनु॒ष्ये॑भ्य॒स्तम्मा॑ दे॒वा अ॑वन्तु शो॒भायै॑ पि॒तरोऽनु॑ मदन्तु ॥ [4]  
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/3/02_stotropAkaraNam_pratigarAngamantrAshcha/iDA_devahUH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इ᳓डा देवहू᳓र्,  
@@ -99,95 +86,18 @@ title = "०४ श्राद्धप्रयोगः"
 बृ᳓हस्-प᳓तिर् उक्था-मदा᳓नि+++(=प्रतिगरान्)+++ **शँसिषत्** ।  
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-May Ida who summoneth the gods, Manu who leadeth the sacrifice,  
-May Brhaspati recite the hymns and acclamations.
-</details>
-
-<details><summary>मूलम्</summary>
-
-इडा॑ देव॒हूर्, मनु॑र्यज्ञ॒नीर्, बृह॒स्पति॑रुक्थाम॒दानि॑ शँसिषत् ।  
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-इडा॑ । दे॒व॒हूरिति॑ देव-हूः । मनुः॑ । य॒ज्ञ॒नीरिति॑ यज्ञ-नीः । बृह॒स्पतिः॑ । उ॒क्था॒म॒दानीत्यु॑क्थ-म॒दानि॑ । शँ॒सि॒ष॒त् ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-इडा देवी गौर् वा प्रष्टिर्वा,  
-यामुपह्वयते सा देवहूः  
-देवानामाह्वाता होता ।  
-यद्वा - सा देवानां  
-मनुर् यज्ञनीः यज्ञस्य नेता मनुः प्रजापतिः वा  
-बृहस्पतिरुक्थामदानि शस्त्र-प्रतिगरादीनि  
-**शंसिषत्** शंसति शस्त्राणि शंसति  
-मदान् प्रतिगरान् शंसति । शंसेर्लेटि 'सिब्बहुलं लेटि' इति सिप् । उक्थशब्दस्य संहितायां छान्दसं दीर्घत्वम् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वि᳓श्वे देवा᳓स् सूक्त-वा᳓चः  ।  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-The All-gods [1] are reciters of the hymns.
-</details>
-
-<details><summary>मूलम्</summary>
-
-विश्वे॑ दे॒वास्सू॑क्त॒वाचः॑  ।  
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-विश्वे॑ । दे॒वाः । सू॒क्त॒वाच॒ इति॑ सूक्त-वाचः॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-विश्वेदेवाः सूक्तवाचः सूक्तवाकस्य वक्तारः सूक्तं सूक्तवाकः, तद्ब्रुवन्तीति सूक्तवाचः । 'क्विब्वचि' इत्यादिना क्विप्दीर्घत्वे । यस्मादेवं सर्वमेतदिडादयः कुर्वन्ति तस्मात्सत्यपि प्रमादे न मे कश्चिदपराधः ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पृ᳓थिवि मातर् मा᳓ मा हिँसीः ।   
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-O earth mother, do not harm me.
-</details>
-
-<details><summary>मूलम्</summary>
-
-पृथि॑वि मात॒र्मा मा॑ हिँसीः ।   
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-पृथि॑वि । मा॒तः॒ । मा । मा॒ । हिँ॒सीः॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-तस्मात् हे पृथिवि मातः सर्वस्य रक्षिके मा मा हिंसीः ।
-</details>
-</details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/3/02_stotropAkaraNam_pratigarAngamantrAshcha/madhu_maniShye.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/3/02_stotropAkaraNam_pratigarAngamantrAshcha/madhu_maniShye.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 म᳓धु **मनिष्ये** ।  
@@ -196,109 +106,16 @@ O earth mother, do not harm me.
 म᳓धु **वदिष्यामि** ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Of honey shall I think, honey shall I produce, honey shall I proclaim, honey shall I speak,
-</details>
-
-<details><summary>त्रिभुवनः</summary>
-
-I will think the honey (Pravargya), I will produce the honey, I will speak the honey;
-</details>
-
-<details><summary>मूलम्</summary>
-
-मधु॑ मनिष्ये ।  
-मधु॑ जनिष्ये ।  
-मधु॑ वक्ष्यामि ।  
-मधु॑ वदिष्यामि ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-मधु॑ । म॒नि॒ष्ये॒ । मधु॑ । ज॒नि॒ष्ये॒ । मधु॑ । व॒क्ष्या॒मि॒ । मधु॑ । व॒दि॒ष्या॒मि॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अहं तु मधु मनिष्ये मधुवदेव मनसा चिन्तयिष्यामि ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 म᳓धुमतीन् देवे᳓भ्यो वा᳓चम् **उद्यासँ**
 शुश्रूषे᳓ण्याम् मनुष्ये᳙भ्यः
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-may I utter speech full of honey for the gods, and acceptable to men.
-</details>
-
-<details><summary>त्रिभुवनः</summary>
-
-may I speak the honeyful (sweet) speech for the gods, well-hearing for the men (fathers);
-</details>
-
-<details><summary>मूलम्</summary>
-
-मधु॑मतीन्दे॒वेभ्यो॒ वाच॑मुद्यासँ
-शुश्रू॒षेण्या॑म्मनु॒ष्ये॑भ्यः
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-मधु॑मती॒मिति॒ मधु॑-म॒ती॒म् । दे॒वेभ्यः॑ । वाच॑म् । उ॒द्या॒स॒म् । शु॒श्रू॒षेण्या॑म् । म॒नु॒ष्ये॑भ्यः ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-देवेभ्यो मधुमतीं मधुवदनहेतुं न केवलप्रमादां वाचं उद्यासं वदितुं समर्थो भूयासम् । 'किदाशिषि' इति कित्त्वात् 'वचिस्वपि' इति संप्रसारणम् ।
-
-मनुष्येभ्यः शुश्रूषेण्यां श्रवणीयां श्रुतिसुखहेतुं वाचं उद्यासमित्येव । उभयत्रापि षष्ठ्यर्थे चतुर्थी । सनन्तादौणादिक एण्यप्रत्ययः ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त᳓म् मा देवा᳓ **अवन्तु** शोभा᳓यै ।
 पित᳓रो᳓ **ऽनु मदन्तु** ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-May the gods aid me to radiance, may the Pitrs rejoice in me.
-</details>
-
-<details><summary>त्रिभुवनः</summary>
-
-may the gods protect me as such, may the fathers also please me for the sake of beauty.
-</details>
-
-<details><summary>मूलम्</summary>
-
-तम्मा॑ दे॒वा अ॑वन्तु शो॒भायै॑ ।
-पि॒तरोऽनु॑ मदन्तु ॥
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-तम् । मा॒ । दे॒वाः । अ॒व॒न्तु॒ । शो॒भायै॑ । पि॒तरः॑ । अन्विति॑ । म॒द॒न्तु॒ ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-तं मामेवंगुणं देवा अवन्तु रक्षन्तु शोभायै यथा मया कृतं शोभते तथा अनुमदन्तु अनुमोदन्तां, उत्कृष्टत्वेन समीचीनं करोतीति शोभार्थं पितरश्च अनुमोदन्तु । माद्यतेर्व्यत्ययेन शप् ॥
-
-इति तृतीये तृतीये द्वितीयोनुवाकः ॥
-</details>
 </details>
 </div>
 
@@ -480,76 +297,10 @@ may the gods protect me as such, may the fathers also please me for the sake of 
 मा᳓ध्वीर् गा᳓वो भवन्तु नः
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/10/15_somasya_tviShir_asi.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/10/15_somasya_tviShir_asi.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सो᳓मस्य त्वि᳓षिर् असि त᳓वेव मे त्वि᳓षिर् भूयात्।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Griffith</summary>
-
-Brilliance of Soma art thou, may my brilliance grow like thine.
-</details>
-
-<details><summary>Keith</summary>
-
-Thou art the glittering of Soma; as thine may my glittering be.
-</details>
-
-<details><summary>मूलम्</summary>
-
-सोम॑स्य॒ त्विषि॑रसि॒ तवे॑व मे॒ त्विषि॑र्भूयात्।
-</details>
-
-<details><summary>पदपाठः - दयानन्दादि</summary>
-
-सोम॑स्य। त्विषिः॑। अ॒सि॒। तवे॒वेति॒ तव॑ऽइव। मे॒। त्विषिः॑। भू॒या॒त्।
-</details>
-
-<details><summary>पदपाठः - काण्वः</summary>
-
-सोम॑स्य। त्विषिः॑। अ॒सि॒। तवे॒वेति॒ तव॑ऽइव। मे॒। त्विषिः॑। भू॒या॒त्।
-</details>
-
-<details><summary>पदपाठः - तैत्तिरीयः</summary>
-
-सोम॑स्य । त्विषिः॑ । अ॒सि॒ । तव॑ । इ॒व॒ । मे॒ । त्विषिः॑ । भू॒या॒त् ।
-</details>
-
-<details><summary>उवट-टीका</summary>
-
-व्याघ्र-चर्मारोहति।  
-सोमस्य त्विषिर् असि व्याख्यातम्।
-</details>
-
-<details><summary>महीधर-टीका</summary>
-
-अभिषेकार्थं राजानं व्याघ्र-चर्मणि स्थापयेत्।
-</details>
-
-<details><summary>सायण-टीका (काण्वी)</summary>
-
-कात्यायनः - “व्याघ्र-चर्मारोहयति सोमस्य त्विषिर् इति” ([[का १५०५०२५|का १५.५.२५]]) इति ।  
-अभिषेकार्थं राजानं व्याघ्र-चर्मण्य् अवस्थापयेत् ।  
-पाठस् तु - 'सोमस्य त्विषिर् असि तवेव मे त्विषिर् भूयात्' इति ।  
-हे [[व्याग्र-चर्म|व्याघ्र-चर्म]] त्वं सोमस्य त्विषिः असि दीप्तिर् असि । तवेव तव यथा दीप्तिर् वर्तते तथा मे ममापि दीप्तिः भूयात् ॥  
-कात्यायनः रुक्मम् अधस्-पदं कुरुते मृत्योर् इति ([[काश्रौ १५०५०२६|काश्रौ १५.५.२६]]) इति ।
-</details>
-
-<details><summary>आनन्दबोध-टीका</summary>
-
-व्याघ्र-चर्मारोहति - ' सोमस्य [[स्विषिरसि|त्विषिर् असि]]' इति ।  
-लिङ्गोक्त-दैवत्यं यजुः ।  
-सोमस्य 'त्विषिः दीप्तिः असि । तवेव तव त्विषिर् इव मे ममापि त्विषिः "भूयात् । रुक्मम् अधः पदं कुरुते । ' मृत्योः पाहि ' इति । लिङ्गोक्त-दैवत्यं यजुः । हे रुक्म, मृत्योः सकाशात् मां 'पाहि " प्राणो वा अमृतम् गोपाय । शिरसि च रुक्मं करोति । ' ओजो ऽसि ' इति । लिङ्गोक्त-दैवत्यानि यजूंषि । ओजः । इति मनो-बलम् । सहः ब्रह्मेन्द्रिय-बलम् । 'अमृतम् इति प्राण-बलम् ।  
-( माशा १४.४.४.३ ) इति श्रुतेः ॥ ६ ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-सोमस्य या त्विषिर्दीप्तिः सैव त्वमसि दीप्तत्वात् व्यापित्वाच्छान्तत्वाच्च । तवेव मे ममापि त्वीषिर्भूयात् दीप्ता व्यापिनी शान्ता चेत्याशास्ते ॥
-</details>
 </details>
 </div>
 
@@ -1295,38 +1046,10 @@ Thou art the glittering of Soma; as thine may my glittering be.
 आ᳓ ब्र᳓ह्मन् +++(जातौ)+++ ब्राह्मणो᳓ ब्रह्म-वर्चसी᳓ जायताम् ।
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/7/5/18/02_A-smin_rAShTre_rAjanya.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/7/5/18/02_A-smin_rAShTre_rAjanya.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आ᳓ऽस्मि᳓न् राष्ट्रे᳓ राजन्य᳙ इषव्य᳙श् शू᳓रो महारथो᳓ जायताम् ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-In this kingdom may a prince be born, an archer, a hero, and a great car fighter;
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-In this realm may a noble be born, an archer, a hero, a great charioteer!
-</details>
-
-<details><summary>मूलम्</summary>
-
-आऽस्मिन् रा॒ष्ट्रे रा॑ज॒न्य॑ इष॒व्य॑श् शूरो॑ महार॒थो जा॑यताम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-एति॑ । अ॒स्मिन् । रा॒ष्ट्रे । रा॒ज॒न्यः॑ । इ॒ष॒व्यः॑ । शूरः॑ । म॒हा॒र॒थ इति॑ महा-र॒थः । जा॒य॒ता॒म् ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अस्मिन्राष्ट्रे यजमानस्य सम्बन्धी राजन्यः सर्वोपि क्षत्रः इषव्यः इष्वादिषु साधुः शूरः महावीरः महारथः रथचर्यायां प्रकृष्टश्च आजायताम् । 'राजश्वशुराद्यत्' 'राज्ञोपत्ये जातिग्रहणम्' ।
-</details>
 </details>
 </div>
 
@@ -1485,61 +1208,10 @@ In this realm may a noble be born, an archer, a hero, a great charioteer!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/07_namo_dundubhyAya">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
-
-अग्निर्ऋषिः
-</details>
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-(अथ चतुर्थाष्टके पञ्चमप्रपाठके सप्तमोऽनुवाकः)।  
-षष्ठेऽनुवाकि यान्य् अन्यतरतोनमस्काराणि यजूंष्युक्तानि  
-तेभ्योऽन्यानि कानिचिद् यजूंषि सप्तमेऽभिधीयन्ते।  
-तत्र विद्यमानानि षोडश यजूंष्याह— नमो दुन्दुभ्यायेति।
-</details>
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-नमो॑ दुन्दु॒भ्या॑य चाहन॒न्या॑य च॒ नमो॑ धृ॒ष्णवे॑ च प्रमृ॒शाय॑ च॒ नमो॑ दू॒ताय॑ च॒ प्रहि॑ताय च॒ नमो॑ निष॒ङ्गिणे॑ चेषुधि॒मते॑ च॒ नम॑स्ती॒क्ष्णेष॑वे चायु॒धिने॑ च॒ नम॑स्स्वायु॒धाय॑ च सु॒धन्व॑ने च॒ नम॒स्स्रुत्या॑य च॒ पथ्या॑य च॒ नम॑ᳵ का॒ट्या॑य च नी॒प्या॑य च॒ नम॒स्सूद्या॑य च सर॒स्या॑य च॒ नमो॑ ना॒द्याय॑ च वैश॒न्ताय॑ च [15]  नम॒ᳵ कूप्या॑य चाव॒ट्या॑य च॒ नमो॒ वर्ष्या॑य चाव॒र्ष्याय॑ च॒ नमो॑ मे॒घ्या॑य च विद्यु॒त्या॑य च॒ नम॑ ई॒ध्रिया॑य चात॒प्या॑य च॒ नमो॒ वात्या॑य च॒ रेष्मि॑याय च॒ नमो॑ वास्त॒व्या॑य च वास्तु॒पाय॑ च ॥ [16]  
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/07_namo_dundubhyAya">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ नमो दुन्दुभ्याय</summary>
 
 न᳓मो दुन्दुभ्या᳙य चाहनन्या᳙य +++(शब्दाय)+++ च ।  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to him of the drum, and to him of the drumstick.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ दुन्दु॒भ्या॑य चाहन॒न्या॑य च ।  
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । दु॒न्दु॒भ्या॑य । च॒ । आ॒ह॒न॒न्या॑येत्या॑-ह॒न॒न्या॑य । च॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-दुन्दुभौ भेर्यां भवः शब्दो दुन्दुभ्यः।  
-आहन्यते ताड्यतेऽनेत्याहननं दुन्दुभ्याघातार्थो दण्डस्तत्र ताडनरूपेणोत्पन्न आहनन्यः।   
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ नमो धृष्णवे</summary>
@@ -1547,59 +1219,9 @@ Homage to him of the drum, and to him of the drumstick.
 न᳓मो धृष्ण᳓वे च प्रमृशा᳓य च ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to the bold, and to the cautious.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ धृ॒ष्णवे॑ च प्रमृ॒शाय॑ च ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । धृ॒ष्णवे॑ । च॒ । प्र॒मृ॒शायेति॑ प्र-मृ॒शाय॑ । च॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-घृष्णुर्युद्धे पलायनरहितः।   
-
-प्रमृशः परसैन्यवृत्तान्तपरामर्षकः।   
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ नमो दूताय</summary>
 
 न᳓मो दूता᳓य च प्र᳓हिताय च ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to the messenger, and to the servant.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ दू॒ताय॑ च॒ प्रहि॑ताय च ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । दू॒ताय॑ । च॒ । प्रहि॑ता॒येति॒ प्र-हि॒ता॒य॒ । च॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-दूतस्तद्वृत्तान्तज्ञापनकुशलः।   
-
-प्रहितः स्वामिना प्रेषितः पुरुषः।   
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ नमो निषङ्गिणे</summary>
@@ -1607,59 +1229,9 @@ Homage to the messenger, and to the servant.
 न᳓मो निषङ्गि᳓णे चेषुधिम᳓ते च ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to the quiver-bearer, and to the owner of the quiver.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ निष॒ङ्गिणे॑ चेषुधि॒मते॑ च ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । नि॒ष॒ङ्गिण॒ इति॑ नि-स॒ङ्गिने॑ । च॒ । इ॒षु॒धि॒मत॒ इती॑षुधि-मते॑ । च॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-निषङ्गी खड्गयुक्तः।
-
-इषुधि मान्बाणाधारयुक्तः।   
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ नमस्तीक्ष्णेषवे</summary>
 
 न᳓मस्तीक्ष्णे᳓षवे चायुधि᳓ने च ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to him of the sharp arrow, and to him of the weapon.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नम॑स्ती॒क्ष्णेष॑वे चायु॒धिने॑ च ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । ती॒क्ष्णेष॑व॒ इति॑ ती॒क्ष्ण-इष॑वे । च॒ । आ॒यु॒धिने॑ । च॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-तीक्ष्णा इषवो यस्यासौ तीक्ष्णेषुः।   
-
-बहून्यायुधानि यस्य सन्तीत्यायुधी।   
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ नमस्स्वायुधाय च</summary>
@@ -1667,59 +1239,9 @@ Homage to him of the sharp arrow, and to him of the weapon.
 न᳓मस्स्वायुधा᳓य च सुध᳓न्वने च
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to him of the good weapon, and to him of the good bow.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नम॑स्स्वायु॒धाय॑ च सु॒धन्व॑ने च
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । स्वा॒यु॒धायेति॑ सु-आ॒यु॒धाय॑ । च॒ । सु॒धन्व॑न॒ इति॑ सु-धन्व॑ने । च॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-शोभनमायुधं त्रिशूलरूपं यस्यासौ स्वायुधः।   
-
-शोभनं धन्वपिनाकरूपं यस्यासौ सुधन्वा।   
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ नमस्स्रुत्याय च</summary>
 
 न᳓मस्स्रु᳓त्याय च प᳓थ्याय च  ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to him of the stream, and to him of the way.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नम॒स्स्रुत्या॑य च॒ पथ्या॑य च  ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । स्रुत्या॑य । च॒ । पथ्या॑य । च॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-स्रुतिः पादसंचारमात्रयोग्यः क्षुद्रमार्गस्तमर्हतीति स्रुत्यः।   
-
-पन्या रथाश्वादिसंचारक्षमः प्रौढो मार्गस्तमर्हतीति पथ्यः।   
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०८ नम काऽट्याय</summary>
@@ -1727,59 +1249,9 @@ Homage to him of the stream, and to him of the way.
 न᳓मᳵ काऽट्या᳙य च नीप्या᳙य+++(←नीपः = जलपातस्थलम्)+++ च ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to him of the hole, and to him of the pool.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नम॑ᳵ का॒ट्या॑य च नी॒प्या॑य च ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । का॒ट्या॑य । च॒ । नी॒प्या॑य । च॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-कुत्सितम् अटति जलमत्रेति काटोऽल्पप्रवाहयोग्यः कुल्याप्रदेशस्तत्र जलरूपेण भवः काट्यः।
-
-यस्मिंन्प्रदेशे पर्वताग्राज् जलं न्यग्भावेन पतति स प्रदेशो नीपस्तत्र जलरूपेणावस्थितो नीप्यः  
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०९ नमस् सूद्याय</summary>
 
 न᳓मस् सू᳓द्याय+++(←सूदः=कर्दम-प्रदेशः)+++ च सरस्या᳙य च  +++(जलाय)+++  ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to him of the ditch, and to him of the lake.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नम॒स् सूद्या॑य च सर॒स्या॑य च।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । सूद्या॑य । च॒ । स॒र॒स्या॑य । च॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-सूदः कर्दमप्रदेशस्तत्रत्यजलरूपः सूद्यः।
-
-सरः प्रसिद्धं, तत्रत्य जलरूपः सरस्यः।   
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १० नमो नाद्याय</summary>
@@ -1787,59 +1259,9 @@ Homage to him of the ditch, and to him of the lake.
 न᳓मो नाद्या᳓य च वैशन्ता᳓य +++(←अल्पसरो वेशन्तः)+++ च +++(जलाय)+++
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to him of the stream, and to him of the tank.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ ना॒द्याय॑ च वैश॒न्ताय॑ च
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । ना॒द्याय॑ । च॒ । वै॒श॒न्ताय॑ । च॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-नदीगतजलरूपो नाद्यः।   
-
-अल्पसरो वेशन्तस् तत्रत्यजलरूपो वैशन्तः।   
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ११ नम कूप्याय</summary>
 
 न᳓मᳵ कू᳓प्याय चावट्या᳙य च  ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to him of the cistern, and to him of the well.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नम॒ᳵ कूप्या॑य चाव॒ट्या॑य च  ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । कूप्या॑य । च॒ । अ॒व॒ट्या॑य । च॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-कूपस्थजलरूपः कूप्यः।   
-
-अवटस्थजलरूपोऽवट्यः।   
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १२ नमो वर्ष्याय</summary>
@@ -1847,59 +1269,9 @@ Homage to him of the cistern, and to him of the well.
 न᳓मो  व᳓र्ष्याय चावर्ष्या᳓य च ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to him of the rain, and to him not of the rain.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॒  वर्ष्या॑य चाव॒र्ष्याय॑ च ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । वर्ष्या॑य । च॒ । अ॒व॒र्ष्याय॑ । च॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-वर्षजलरूपो वर्ष्यः।   
-
-वर्षनिरपेक्षजलरूपोऽवर्ष्यः।   
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - १३ नमो मेघ्याय</summary>
 
 न᳓मो मेघ्या᳙य च विद्युत्या᳙य च  ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to him of the cloud, and to him of the lightning.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ मे॒घ्या॑य च विद्यु॒त्या॑य च  ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । मे॒घ्या॑य । च॒ । वि॒द्यु॒त्या॑येति॑ वि-द्यु॒त्या॑य । च॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-मेघेषु स्थितो मेघ्यः ।   
-
-विद्युता सह चरतीति विद्युत्यः।   
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १४ नम ईध्रियाय</summary>
@@ -1907,91 +1279,14 @@ Homage to him of the cloud, and to him of the lightning.
 न᳓म ईध्रि᳓याय+++(←इध्)+++ चातप्या᳙य च  ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to him of the cloudy sky, and to him of the heat.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नम॑ ई॒ध्रिया॑य चात॒प्या॑य च  ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । ई॒ध्रिया॑य । च॒ । आ॒त॒प्या॑येत्या॑-त॒प्या॑य । च॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-ईध्रं निर्मलत्वेन दीप्यमानं शरदभ्रं तत्र भव ईध्रियः।   
-
-आतपेन सह दृष्ट आतप्यः।   
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - १५ नमो वात्याय</summary>
 
 न᳓मो  वा᳓त्याय च रे᳓ष्मियाय+++(←रिष्)+++ च
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to him of the wind, and to him of the storm.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॒  वात्या॑य च॒ रेष्मि॑याय च
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । वात्या॑य । च॒ । रेष्मि॑याय । च॒ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-वातेन सह वृष्टो वात्यः।   
-
-रिष्यन्ति विनश्यन्ति भूतान्यत्रेति **रेष्मः** प्रलयकालस्तत्र भवः शर्करापाषाणादिसहितो वृष्टिजलविशेषो रेष्मियः।  
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - १६ नमो वास्तव्याय</summary>
 
 न᳓मो वास्तव्या᳙य च वास्तुपा᳓य च ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to him of the dwelling, and to him who guardeth the dwelling.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ वास्त॒व्या॑य च वास्तु॒पाय॑ च ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । वा॒स्त॒व्या॑य । च॒ । वा॒स्तु॒पायेति॑ वास्तु-पाय॑ । च॒ ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-वस्तु धनं(न)गवाश्वदिपदार्थरूपं तत्र तत्कार्यरूपेण वा स्थितो वास्तव्यः।  
-
-गृहनिर्माणार्था भूमिर्वास्तु तत्पालको वास्तुपः॥
-
-इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाशे कृष्णयजुर्वेदीयतैत्तिरीयसंहिताभाष्ये चतुर्थकाण्डे पञ्चमप्रपाठके सप्तमोऽनुवाकः॥  ७ ॥
-</details>
 </details>
 </div>
 
@@ -2127,53 +1422,10 @@ Homage to him of the dwelling, and to him who guardeth the dwelling.
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/brAhmaNam/sarva-prastutiH/3/9_ashvamedha-dvitIya-tRtIyAhar-vidhAnAdi/05/02_hotA_cha_brahmA.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/brAhmaNam/sarva-prastutiH/3/9_ashvamedha-dvitIya-tRtIyAhar-vidhAnAdi/05/02_hotA_cha_brahmA.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हो᳓ता च ब्रह्मा᳓ च ब्रह्मो᳓द्यव्ँ वदतः ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-The Hotṛ and the Brahmā speak the theological dialogue.
-</details>
-
-<details><summary>मूलम्</summary>
-
-होता॑ च ब्र॒ह्मा च॑ ब्र॒ह्मोद्यव्ँ॑ वदतः ।
-</details>
-
-<details><summary>मूलम् - श्रीधरादि</summary>
-
-हो᳘ता च ब्रह्मा᳘ च ब्रह्मो᳘द्यम्वद᳘त
-</details>
-
-<details><summary>मूलम् - Weber</summary>
-
-हो᳘ता च ब्रह्मा᳘ च ब्रह्मो᳘द्यं वदत
-</details>
-
-<details><summary>मूलम् - विस्वरम् (माध्यन्दिन-ब्राह्मणम्)</summary>
-
-होता च ब्रह्मा च ब्रह्मोद्यं वदतः ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-हो᳓ता । च । ब्रह्मा᳓ । च । ब्रह्मो᳓द्यम् । वदतः ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - माध्यन्दिन-ब्राह्मणम्)</summary>
-
-- हो᳓ता (*TS*-43/63, *RV*-150/244, *TB*-95/136, *TK*-6/8, *AV*-18/28, *SB-K*-145/211, *VS-M*-55/70, *VS-K*-54/70, *KS*-27/37, *MS*-81/112)
-- च (अनुदात्तम्, पा॰ ८.१.१८, *TS*-1411, *AV*-1417, *RV*-1096, *TB*-530, *TK*-145, *KS*-766, *MS*-1700)
-- ब्रह्मा᳓ (*TS*-10/27, *RV*-24/47, *TB*-25/38, *TK*-1/2, *AV*-21/64, *SB-K*-72/113, *VS-M*-9/14, *VS-K*-5/12, *KS*-3/7, *MS*-16/31)
-- च (अनुदात्तम्, पा॰ ८.१.१८, *TS*-1411, *AV*-1417, *RV*-1096, *TB*-530, *TK*-145, *KS*-766, *MS*-1700)
-- ब्रह्मो᳓द्यम् (*TB*-1, *SB-K*-11/12)
-- वदतः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TB*-2)
-</details>
 </details>
 </div>
 
@@ -2567,60 +1819,12 @@ The Hotṛ and the Brahmā speak the theological dialogue.
 
 १. 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/03_prANAhutir_dIrghaH.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-प्राणाहुतिष्वेव विकल्पितानि मन्त्रान्तराणि दर्शयति —
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/03_prANAhutir_dIrghaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ प्राणे निविष्टो</summary>
 
 प्राणे᳓ नि᳓विष्टो ऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 प्राणा᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Prana-breath; enter me being auspicious for not heating; Hail for the Prana.
-</details>
-
-<details><summary>मूलम्</summary>
-
-प्रा॒णे निवि॑ष्टो॒ ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-प्रा॒णाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- प्राणे᳓ (*TS*-3/320, *RV*-0/5, *TB*-1/65, *TK*-1/4, *AV*-4/132, *SB-M*-2/196, *SB-K*-12/1073, *VS-M*-0/25, *VS-K*-0/40, *KS*-0/70, *MS*-0/228)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- प्राणा᳓य (*TS*-15/320, *RV*-0/5, *TB*-4/65, *AV*-10/132, *SB-M*-16/196, *SB-K*-24/1073, *VS-M*-7/25, *VS-K*-7/40, *KS*-2/70, *MS*-16/228)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-व्याख्यातप्रायो मन्त्रः । विशेषस्तु शिव इत्यादि । शिवः शान्तो ऽनुपद्रवहेतुर्भूत्वा माम् आविश । हे अन्न! । 'सुपां सुलुक्' इति स्वादेशः । यद्वा - शिव एव भूत्वा मामाविश । किमर्थम् अप्रदाहाय अप्रदाहार्थ शरीरस्य । इतरथा जाठरो वह्निः शरीरं दहेत् । गतमन्यत् ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-हूयमान हे द्रव्यविशेष त्वं शिवः शान्तो भूत्वा मां प्रविश। किमर्थम्। अप्रदाहाय क्षुत्संपादितदाहशान्त्यर्थम्। अन्यत्पूर्ववव्द्याख्येयम्॥
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ अपाने</summary>
@@ -2630,71 +1834,11 @@ I sacrifice nectar sitting in the Prana-breath; enter me being auspicious for no
 अपाना᳓य स्वा᳓हा ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Apana-breath; enter me being auspicious for not heating; Hail for the Apana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒पा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-अ॒पा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- अपाने᳓ (*TS*-1/54, *TB*-0/4, *AV*-0/30, *SB-K*-0/32, *KS*-0/2, *MS*-0/20)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- अपाना᳓य (*TS*-16/54, *TB*-1/4, *AV*-6/30, *SB-K*-10/32, *KS*-2, *MS*-13/20)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ व्याने</summary>
 
 व्याने᳓ नि᳓विष्टोऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 व्याना᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Vyana-breath; enter me being auspicious for not heating; Hail for the Vyana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-व्या॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-व्या॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- व्याने᳓ (*TS*-0/26, *TB*-0/5, *SB-M*-0/12, *SB-K*-0/51, *VS-M*-0/11, *VS-K*-0/13, *KS*-0/9, *MS*-0/30, फिषोऽन्तः फि॰ १.१, प्रत्ययस्वरः पा॰ ३.१.३)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- व्याना᳓य (*TS*-8/26, *TB*-2/5, *SB-M*-4/12, *SB-K*-8/51, *VS-M*-8/11, *VS-K*-7/13, *KS*-2/9, *MS*-5/30)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ उदाने</summary>
@@ -2704,71 +1848,11 @@ I sacrifice nectar sitting in the Vyana-breath; enter me being auspicious for no
 उदाना᳓य स्वा᳓हा ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Udana-breath; enter me being auspicious for not heating; Hail for the Udana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-उ॒दा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-उ॒दा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- उदाने᳓ (*TS*-0/4, *SB-M*-0/15, *SB-K*-0/51, *VS-K*-0/5, *KS*-0/1, *MS*-0/1, फिषोऽन्तः फि॰ १.१, प्रत्ययस्वरः पा॰ ३.१.३)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- उदाना᳓य (*TS*-3/4, *SB-M*-1/15, *SB-K*-5/51, *VS-K*-2/5, *KS*-1, *MS*-1)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ समाने</summary>
 
 समाने᳓ नि᳓विष्टोऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 समाना᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Samana-breath; enter me being auspicious for not heating; Hail for the Samana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-स॒मा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-स॒मा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- समाने᳓ (*TS*-1/50, *RV*-10/67, *TB*-0/17, *AV*-3/32, *SB-M*-0/12, *SB-K*-3/78, *VS-M*-0/4, *VS-K*-0/5, *KS*-0/5, *MS*-0/16)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- समाना᳓य (*TS*-0/50, *RV*-0/67, *TB*-0/17, *AV*-0/32, *SB-M*-0/12, *SB-K*-1/78, *VS-M*-0/4, *VS-K*-0/5, *KS*-1/5, *MS*-1/16, प्रातिपदिकम् समान᳓ (*MW*))
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
 </details>
 </div>
 
@@ -2776,60 +1860,12 @@ I sacrifice nectar sitting in the Samana-breath; enter me being auspicious for n
 
 २. 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/03_prANAhutir_dIrghaH.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-प्राणाहुतिष्वेव विकल्पितानि मन्त्रान्तराणि दर्शयति —
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/03_prANAhutir_dIrghaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ प्राणे निविष्टो</summary>
 
 प्राणे᳓ नि᳓विष्टो ऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 प्राणा᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Prana-breath; enter me being auspicious for not heating; Hail for the Prana.
-</details>
-
-<details><summary>मूलम्</summary>
-
-प्रा॒णे निवि॑ष्टो॒ ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-प्रा॒णाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- प्राणे᳓ (*TS*-3/320, *RV*-0/5, *TB*-1/65, *TK*-1/4, *AV*-4/132, *SB-M*-2/196, *SB-K*-12/1073, *VS-M*-0/25, *VS-K*-0/40, *KS*-0/70, *MS*-0/228)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- प्राणा᳓य (*TS*-15/320, *RV*-0/5, *TB*-4/65, *AV*-10/132, *SB-M*-16/196, *SB-K*-24/1073, *VS-M*-7/25, *VS-K*-7/40, *KS*-2/70, *MS*-16/228)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-व्याख्यातप्रायो मन्त्रः । विशेषस्तु शिव इत्यादि । शिवः शान्तो ऽनुपद्रवहेतुर्भूत्वा माम् आविश । हे अन्न! । 'सुपां सुलुक्' इति स्वादेशः । यद्वा - शिव एव भूत्वा मामाविश । किमर्थम् अप्रदाहाय अप्रदाहार्थ शरीरस्य । इतरथा जाठरो वह्निः शरीरं दहेत् । गतमन्यत् ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-हूयमान हे द्रव्यविशेष त्वं शिवः शान्तो भूत्वा मां प्रविश। किमर्थम्। अप्रदाहाय क्षुत्संपादितदाहशान्त्यर्थम्। अन्यत्पूर्ववव्द्याख्येयम्॥
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ अपाने</summary>
@@ -2839,71 +1875,11 @@ I sacrifice nectar sitting in the Prana-breath; enter me being auspicious for no
 अपाना᳓य स्वा᳓हा ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Apana-breath; enter me being auspicious for not heating; Hail for the Apana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒पा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-अ॒पा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- अपाने᳓ (*TS*-1/54, *TB*-0/4, *AV*-0/30, *SB-K*-0/32, *KS*-0/2, *MS*-0/20)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- अपाना᳓य (*TS*-16/54, *TB*-1/4, *AV*-6/30, *SB-K*-10/32, *KS*-2, *MS*-13/20)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ व्याने</summary>
 
 व्याने᳓ नि᳓विष्टोऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 व्याना᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Vyana-breath; enter me being auspicious for not heating; Hail for the Vyana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-व्या॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-व्या॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- व्याने᳓ (*TS*-0/26, *TB*-0/5, *SB-M*-0/12, *SB-K*-0/51, *VS-M*-0/11, *VS-K*-0/13, *KS*-0/9, *MS*-0/30, फिषोऽन्तः फि॰ १.१, प्रत्ययस्वरः पा॰ ३.१.३)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- व्याना᳓य (*TS*-8/26, *TB*-2/5, *SB-M*-4/12, *SB-K*-8/51, *VS-M*-8/11, *VS-K*-7/13, *KS*-2/9, *MS*-5/30)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ उदाने</summary>
@@ -2913,71 +1889,11 @@ I sacrifice nectar sitting in the Vyana-breath; enter me being auspicious for no
 उदाना᳓य स्वा᳓हा ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Udana-breath; enter me being auspicious for not heating; Hail for the Udana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-उ॒दा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-उ॒दा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- उदाने᳓ (*TS*-0/4, *SB-M*-0/15, *SB-K*-0/51, *VS-K*-0/5, *KS*-0/1, *MS*-0/1, फिषोऽन्तः फि॰ १.१, प्रत्ययस्वरः पा॰ ३.१.३)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- उदाना᳓य (*TS*-3/4, *SB-M*-1/15, *SB-K*-5/51, *VS-K*-2/5, *KS*-1, *MS*-1)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ समाने</summary>
 
 समाने᳓ नि᳓विष्टोऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 समाना᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Samana-breath; enter me being auspicious for not heating; Hail for the Samana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-स॒मा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-स॒मा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- समाने᳓ (*TS*-1/50, *RV*-10/67, *TB*-0/17, *AV*-3/32, *SB-M*-0/12, *SB-K*-3/78, *VS-M*-0/4, *VS-K*-0/5, *KS*-0/5, *MS*-0/16)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- समाना᳓य (*TS*-0/50, *RV*-0/67, *TB*-0/17, *AV*-0/32, *SB-M*-0/12, *SB-K*-1/78, *VS-M*-0/4, *VS-K*-0/5, *KS*-1/5, *MS*-1/16, प्रातिपदिकम् समान᳓ (*MW*))
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
 </details>
 </div>
 
@@ -2985,60 +1901,12 @@ I sacrifice nectar sitting in the Samana-breath; enter me being auspicious for n
 
 ३. 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/03_prANAhutir_dIrghaH.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-प्राणाहुतिष्वेव विकल्पितानि मन्त्रान्तराणि दर्शयति —
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/03_prANAhutir_dIrghaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ प्राणे निविष्टो</summary>
 
 प्राणे᳓ नि᳓विष्टो ऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 प्राणा᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Prana-breath; enter me being auspicious for not heating; Hail for the Prana.
-</details>
-
-<details><summary>मूलम्</summary>
-
-प्रा॒णे निवि॑ष्टो॒ ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-प्रा॒णाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- प्राणे᳓ (*TS*-3/320, *RV*-0/5, *TB*-1/65, *TK*-1/4, *AV*-4/132, *SB-M*-2/196, *SB-K*-12/1073, *VS-M*-0/25, *VS-K*-0/40, *KS*-0/70, *MS*-0/228)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- प्राणा᳓य (*TS*-15/320, *RV*-0/5, *TB*-4/65, *AV*-10/132, *SB-M*-16/196, *SB-K*-24/1073, *VS-M*-7/25, *VS-K*-7/40, *KS*-2/70, *MS*-16/228)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-व्याख्यातप्रायो मन्त्रः । विशेषस्तु शिव इत्यादि । शिवः शान्तो ऽनुपद्रवहेतुर्भूत्वा माम् आविश । हे अन्न! । 'सुपां सुलुक्' इति स्वादेशः । यद्वा - शिव एव भूत्वा मामाविश । किमर्थम् अप्रदाहाय अप्रदाहार्थ शरीरस्य । इतरथा जाठरो वह्निः शरीरं दहेत् । गतमन्यत् ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-हूयमान हे द्रव्यविशेष त्वं शिवः शान्तो भूत्वा मां प्रविश। किमर्थम्। अप्रदाहाय क्षुत्संपादितदाहशान्त्यर्थम्। अन्यत्पूर्ववव्द्याख्येयम्॥
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ अपाने</summary>
@@ -3048,71 +1916,11 @@ I sacrifice nectar sitting in the Prana-breath; enter me being auspicious for no
 अपाना᳓य स्वा᳓हा ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Apana-breath; enter me being auspicious for not heating; Hail for the Apana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒पा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-अ॒पा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- अपाने᳓ (*TS*-1/54, *TB*-0/4, *AV*-0/30, *SB-K*-0/32, *KS*-0/2, *MS*-0/20)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- अपाना᳓य (*TS*-16/54, *TB*-1/4, *AV*-6/30, *SB-K*-10/32, *KS*-2, *MS*-13/20)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ व्याने</summary>
 
 व्याने᳓ नि᳓विष्टोऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 व्याना᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Vyana-breath; enter me being auspicious for not heating; Hail for the Vyana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-व्या॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-व्या॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- व्याने᳓ (*TS*-0/26, *TB*-0/5, *SB-M*-0/12, *SB-K*-0/51, *VS-M*-0/11, *VS-K*-0/13, *KS*-0/9, *MS*-0/30, फिषोऽन्तः फि॰ १.१, प्रत्ययस्वरः पा॰ ३.१.३)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- व्याना᳓य (*TS*-8/26, *TB*-2/5, *SB-M*-4/12, *SB-K*-8/51, *VS-M*-8/11, *VS-K*-7/13, *KS*-2/9, *MS*-5/30)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ उदाने</summary>
@@ -3122,71 +1930,11 @@ I sacrifice nectar sitting in the Vyana-breath; enter me being auspicious for no
 उदाना᳓य स्वा᳓हा ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Udana-breath; enter me being auspicious for not heating; Hail for the Udana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-उ॒दा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-उ॒दा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- उदाने᳓ (*TS*-0/4, *SB-M*-0/15, *SB-K*-0/51, *VS-K*-0/5, *KS*-0/1, *MS*-0/1, फिषोऽन्तः फि॰ १.१, प्रत्ययस्वरः पा॰ ३.१.३)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- उदाना᳓य (*TS*-3/4, *SB-M*-1/15, *SB-K*-5/51, *VS-K*-2/5, *KS*-1, *MS*-1)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ समाने</summary>
 
 समाने᳓ नि᳓विष्टोऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 समाना᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Samana-breath; enter me being auspicious for not heating; Hail for the Samana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-स॒मा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-स॒मा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- समाने᳓ (*TS*-1/50, *RV*-10/67, *TB*-0/17, *AV*-3/32, *SB-M*-0/12, *SB-K*-3/78, *VS-M*-0/4, *VS-K*-0/5, *KS*-0/5, *MS*-0/16)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- समाना᳓य (*TS*-0/50, *RV*-0/67, *TB*-0/17, *AV*-0/32, *SB-M*-0/12, *SB-K*-1/78, *VS-M*-0/4, *VS-K*-0/5, *KS*-1/5, *MS*-1/16, प्रातिपदिकम् समान᳓ (*MW*))
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
 </details>
 </div>
 
@@ -3194,60 +1942,12 @@ I sacrifice nectar sitting in the Samana-breath; enter me being auspicious for n
 
 ४. 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/03_prANAhutir_dIrghaH.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-प्राणाहुतिष्वेव विकल्पितानि मन्त्रान्तराणि दर्शयति —
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/03_prANAhutir_dIrghaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ प्राणे निविष्टो</summary>
 
 प्राणे᳓ नि᳓विष्टो ऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 प्राणा᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Prana-breath; enter me being auspicious for not heating; Hail for the Prana.
-</details>
-
-<details><summary>मूलम्</summary>
-
-प्रा॒णे निवि॑ष्टो॒ ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-प्रा॒णाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- प्राणे᳓ (*TS*-3/320, *RV*-0/5, *TB*-1/65, *TK*-1/4, *AV*-4/132, *SB-M*-2/196, *SB-K*-12/1073, *VS-M*-0/25, *VS-K*-0/40, *KS*-0/70, *MS*-0/228)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- प्राणा᳓य (*TS*-15/320, *RV*-0/5, *TB*-4/65, *AV*-10/132, *SB-M*-16/196, *SB-K*-24/1073, *VS-M*-7/25, *VS-K*-7/40, *KS*-2/70, *MS*-16/228)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-व्याख्यातप्रायो मन्त्रः । विशेषस्तु शिव इत्यादि । शिवः शान्तो ऽनुपद्रवहेतुर्भूत्वा माम् आविश । हे अन्न! । 'सुपां सुलुक्' इति स्वादेशः । यद्वा - शिव एव भूत्वा मामाविश । किमर्थम् अप्रदाहाय अप्रदाहार्थ शरीरस्य । इतरथा जाठरो वह्निः शरीरं दहेत् । गतमन्यत् ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-हूयमान हे द्रव्यविशेष त्वं शिवः शान्तो भूत्वा मां प्रविश। किमर्थम्। अप्रदाहाय क्षुत्संपादितदाहशान्त्यर्थम्। अन्यत्पूर्ववव्द्याख्येयम्॥
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ अपाने</summary>
@@ -3257,71 +1957,11 @@ I sacrifice nectar sitting in the Prana-breath; enter me being auspicious for no
 अपाना᳓य स्वा᳓हा ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Apana-breath; enter me being auspicious for not heating; Hail for the Apana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒पा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-अ॒पा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- अपाने᳓ (*TS*-1/54, *TB*-0/4, *AV*-0/30, *SB-K*-0/32, *KS*-0/2, *MS*-0/20)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- अपाना᳓य (*TS*-16/54, *TB*-1/4, *AV*-6/30, *SB-K*-10/32, *KS*-2, *MS*-13/20)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ व्याने</summary>
 
 व्याने᳓ नि᳓विष्टोऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 व्याना᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Vyana-breath; enter me being auspicious for not heating; Hail for the Vyana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-व्या॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-व्या॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- व्याने᳓ (*TS*-0/26, *TB*-0/5, *SB-M*-0/12, *SB-K*-0/51, *VS-M*-0/11, *VS-K*-0/13, *KS*-0/9, *MS*-0/30, फिषोऽन्तः फि॰ १.१, प्रत्ययस्वरः पा॰ ३.१.३)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- व्याना᳓य (*TS*-8/26, *TB*-2/5, *SB-M*-4/12, *SB-K*-8/51, *VS-M*-8/11, *VS-K*-7/13, *KS*-2/9, *MS*-5/30)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ उदाने</summary>
@@ -3331,71 +1971,11 @@ I sacrifice nectar sitting in the Vyana-breath; enter me being auspicious for no
 उदाना᳓य स्वा᳓हा ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Udana-breath; enter me being auspicious for not heating; Hail for the Udana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-उ॒दा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-उ॒दा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- उदाने᳓ (*TS*-0/4, *SB-M*-0/15, *SB-K*-0/51, *VS-K*-0/5, *KS*-0/1, *MS*-0/1, फिषोऽन्तः फि॰ १.१, प्रत्ययस्वरः पा॰ ३.१.३)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- उदाना᳓य (*TS*-3/4, *SB-M*-1/15, *SB-K*-5/51, *VS-K*-2/5, *KS*-1, *MS*-1)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ समाने</summary>
 
 समाने᳓ नि᳓विष्टोऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 समाना᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Samana-breath; enter me being auspicious for not heating; Hail for the Samana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-स॒मा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-स॒मा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- समाने᳓ (*TS*-1/50, *RV*-10/67, *TB*-0/17, *AV*-3/32, *SB-M*-0/12, *SB-K*-3/78, *VS-M*-0/4, *VS-K*-0/5, *KS*-0/5, *MS*-0/16)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- समाना᳓य (*TS*-0/50, *RV*-0/67, *TB*-0/17, *AV*-0/32, *SB-M*-0/12, *SB-K*-1/78, *VS-M*-0/4, *VS-K*-0/5, *KS*-1/5, *MS*-1/16, प्रातिपदिकम् समान᳓ (*MW*))
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
 </details>
 </div>
 
@@ -3403,60 +1983,12 @@ I sacrifice nectar sitting in the Samana-breath; enter me being auspicious for n
 
 ५. 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/03_prANAhutir_dIrghaH.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>सायणोक्त-विनियोगः</summary>
-
-प्राणाहुतिष्वेव विकल्पितानि मन्त्रान्तराणि दर्शयति —
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/03_prANAhutir_dIrghaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ प्राणे निविष्टो</summary>
 
 प्राणे᳓ नि᳓विष्टो ऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 प्राणा᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Prana-breath; enter me being auspicious for not heating; Hail for the Prana.
-</details>
-
-<details><summary>मूलम्</summary>
-
-प्रा॒णे निवि॑ष्टो॒ ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-प्रा॒णाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- प्राणे᳓ (*TS*-3/320, *RV*-0/5, *TB*-1/65, *TK*-1/4, *AV*-4/132, *SB-M*-2/196, *SB-K*-12/1073, *VS-M*-0/25, *VS-K*-0/40, *KS*-0/70, *MS*-0/228)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- प्राणा᳓य (*TS*-15/320, *RV*-0/5, *TB*-4/65, *AV*-10/132, *SB-M*-16/196, *SB-K*-24/1073, *VS-M*-7/25, *VS-K*-7/40, *KS*-2/70, *MS*-16/228)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-व्याख्यातप्रायो मन्त्रः । विशेषस्तु शिव इत्यादि । शिवः शान्तो ऽनुपद्रवहेतुर्भूत्वा माम् आविश । हे अन्न! । 'सुपां सुलुक्' इति स्वादेशः । यद्वा - शिव एव भूत्वा मामाविश । किमर्थम् अप्रदाहाय अप्रदाहार्थ शरीरस्य । इतरथा जाठरो वह्निः शरीरं दहेत् । गतमन्यत् ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-हूयमान हे द्रव्यविशेष त्वं शिवः शान्तो भूत्वा मां प्रविश। किमर्थम्। अप्रदाहाय क्षुत्संपादितदाहशान्त्यर्थम्। अन्यत्पूर्ववव्द्याख्येयम्॥
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ अपाने</summary>
@@ -3466,71 +1998,11 @@ I sacrifice nectar sitting in the Prana-breath; enter me being auspicious for no
 अपाना᳓य स्वा᳓हा ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Apana-breath; enter me being auspicious for not heating; Hail for the Apana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒पा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-अ॒पा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- अपाने᳓ (*TS*-1/54, *TB*-0/4, *AV*-0/30, *SB-K*-0/32, *KS*-0/2, *MS*-0/20)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- अपाना᳓य (*TS*-16/54, *TB*-1/4, *AV*-6/30, *SB-K*-10/32, *KS*-2, *MS*-13/20)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ व्याने</summary>
 
 व्याने᳓ नि᳓विष्टोऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 व्याना᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Vyana-breath; enter me being auspicious for not heating; Hail for the Vyana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-व्या॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-व्या॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- व्याने᳓ (*TS*-0/26, *TB*-0/5, *SB-M*-0/12, *SB-K*-0/51, *VS-M*-0/11, *VS-K*-0/13, *KS*-0/9, *MS*-0/30, फिषोऽन्तः फि॰ १.१, प्रत्ययस्वरः पा॰ ३.१.३)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- व्याना᳓य (*TS*-8/26, *TB*-2/5, *SB-M*-4/12, *SB-K*-8/51, *VS-M*-8/11, *VS-K*-7/13, *KS*-2/9, *MS*-5/30)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ उदाने</summary>
@@ -3540,71 +2012,11 @@ I sacrifice nectar sitting in the Vyana-breath; enter me being auspicious for no
 उदाना᳓य स्वा᳓हा ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Udana-breath; enter me being auspicious for not heating; Hail for the Udana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-उ॒दा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-उ॒दा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- उदाने᳓ (*TS*-0/4, *SB-M*-0/15, *SB-K*-0/51, *VS-K*-0/5, *KS*-0/1, *MS*-0/1, फिषोऽन्तः फि॰ १.१, प्रत्ययस्वरः पा॰ ३.१.३)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- उदाना᳓य (*TS*-3/4, *SB-M*-1/15, *SB-K*-5/51, *VS-K*-2/5, *KS*-1, *MS*-1)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ समाने</summary>
 
 समाने᳓ नि᳓विष्टोऽमृ᳓तञ्जुहोमि।  
 शिवो᳓ मा᳓ ऽऽविशा᳓ऽप्रदाहाय।  
 समाना᳓य स्वा᳓हा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>त्रिभुवनः</summary>
-
-I sacrifice nectar sitting in the Samana-breath; enter me being auspicious for not heating; Hail for the Samana!
-</details>
-
-<details><summary>मूलम्</summary>
-
-स॒मा॒ने निवि॑ष्टो॒ऽमृत॑ञ्जुहोमि।  
-शि॒वो मा॑ ऽऽवि॒शाऽप्र॑दाहाय।  
-स॒मा॒नाय॒ स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
-
-- समाने᳓ (*TS*-1/50, *RV*-10/67, *TB*-0/17, *AV*-3/32, *SB-M*-0/12, *SB-K*-3/78, *VS-M*-0/4, *VS-K*-0/5, *KS*-0/5, *MS*-0/16)
-- नि᳓विष्टः (*TS*-1/2, *RV*-0/1, *TB*-0/1, *AV*-1/4, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/1, *MS*-1/2)
-- अमृ᳓तम् (*TS*-35/64, *RV*-45/187, *TB*-6/12, *AV*-38/96, *SB-M*-6/18, *SB-K*-196/312, *VS-K*-9/20, *KS*-19/30, *MS*-53/84)
-- जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-20, *RV*-5, *SB-K*-15, *VS-K*-5, *KS*-4, *MS*-10)
-- शिवः᳓ (*TS*-25/59, *RV*-19/50, *TB*-2/21, *AV*-11/82, *SB-M*-16/30, *SB-K*-25/49, *VS-M*-17/41, *VS-K*-19/44, *KS*-9/26, *MS*-23/68)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-202, *RV*-110, *AV*-302, *SB-K*-264, *VS-K*-64, *KS*-67, *MS*-192)
-- आ → **आ᳓** (*TS*-1107, *RV*-2810, *SB-K*-2120, *VS-K*-115, *KS*-316, *MS*-1274)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-6)
-- अ᳓-प्रदाहाय (*TS*-4, *TB*-4, *SB-M*-1, *SB-K*-2, *MS*-1)
-- समाना᳓य (*TS*-0/50, *RV*-0/67, *TB*-0/17, *AV*-0/32, *SB-M*-0/12, *SB-K*-1/78, *VS-M*-0/4, *VS-K*-0/5, *KS*-1/5, *MS*-1/16, प्रातिपदिकम् समान᳓ (*MW*))
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
-</details>
 </details>
 </div>
 
@@ -3795,42 +2207,10 @@ I sacrifice nectar sitting in the Samana-breath; enter me being auspicious for n
 
 (
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/brAhmaNam/sarva-prastutiH/5/4/11/aShTAv_aShTau.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-ऽष्टाव॑ष्टाव॒न्येषु॒ धिष्णि॑ये॒षूप॑ दधात्य॒ष्टाश॑फाᳶ प॒शवᳶ॑ प॒शूने॒वाव॑ रुन्द्धे॒ षण्मा॑र्जा॒लीये॒ षड्वा ऋ॒तव॑ ऋ॒तव॒ᳵ खलु॒ वै दे॒वाᳶ पि॒तर॑ ऋ॒तूने॒व दे॒वान्पि॒तॄन्प्री॑णाति ॥ [55]
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/brAhmaNam/sarva-prastutiH/5/4/11/aShTAv_aShTau.md">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ अष्टाव्</summary>
 
 अ᳓ष्टा᳓व् अष्टावन्ये᳓षु धि᳓ष्णियेषू᳓प दधाति ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Eight each he puts down in the other altars;
-</details>
-
-<details><summary>मूलम्</summary>
-
-अष्टाव॑ष्टाव॒न्येषु॒ धिष्णि॑ये॒षूप॑ दधाति ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अ॒ष्टाव॒ष्टावित्य॒ष्टौ-अ॒ष्टौ । अ॒न्येषु॑ । धिष्णि॑येषु । उपेति॑ । द॒धा॒ति॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-14अष्टाविति ॥ एकां याजुषीम् । सप्त च लोकंपृणाः ।  
-अन्येषु धिष्ण्येषु आग्नीध्रीयादिषु
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ अष्टाशफा पशवः</summary>
@@ -3838,73 +2218,14 @@ Eight each he puts down in the other altars;
 अष्टा᳓शफाᳶ पश᳓वः ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-cattle have eight half-hooves;
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒ष्टाश॑फाᳶ प॒शवः॑ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अ॒ष्टाश॑फा॒ इत्य॑ष्ट-शफाः॑ । प॒शवः॑ ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ पशूनेवाव रुन्धे</summary>
 
 पशू᳓नेवा᳓व रुन्धे ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-verily he wins cattle.
-</details>
-
-<details><summary>मूलम्</summary>
-
-प॒शूने॒वाव॑ रुन्धे ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-प॒शून् । ए॒व । अवेति॑ । रु॒न्धे॒ ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ षण्मार्जालीये</summary>
 
 ष᳓ण्मार्जाली᳓ये ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-(He puts down) six on the Marjaliya;
-</details>
-
-<details><summary>मूलम्</summary>
-
-षण्मा॑र्जा॒लीये॑ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-षट् । मा॒र्जा॒लीये॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-षडिति । एकां याजुषीं पञ्च लोकंपृणाः ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ षड्वा ऋतवः</summary>
@@ -3913,58 +2234,9 @@ verily he wins cattle.
 ऋत᳓वᳵ ख᳓लु वै᳓ देवाᳶ᳓ पित᳓रः ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-the seasons are six, the gods, the fathers, are the seasons;
-</details>
-
-<details><summary>मूलम्</summary>
-
-षड्वा ऋ॒तवः॑ ।  
-ऋ॒तव॒ᳵ खलु॒ वै दे॒वाᳶ पि॒तरः॑ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-षट् । वै । ऋ॒तवः॑ । ऋ॒तवः॑ । खलु॑ । वै । दे॒वाः । पि॒तरः॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ऋतव एव खलु पितृरूपेण वर्तन्ते ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ ऋतूनेव</summary>
 
 ऋतू᳓नेव᳓ देवा᳓न्पितॄ᳓न्प्रीणाति ॥ [55]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-verily he delights the seasons, the gods, the fathers.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ऋ॒तूने॒व दे॒वान्पि॒तॄन्प्री॑णाति ॥ [55]
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ऋ॒तून् । ए॒व । दे॒वान् । पि॒तॄन् । प्री॒णा॒ति॒ ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-तस्माद् उभयान्प्रीणातीति ॥
-
-इति पञ्चमे चतुर्थे एकादशोनुवाकः ॥
-</details>
 </details>
 </div>
 
@@ -3972,17 +2244,7 @@ verily he delights the seasons, the gods, the fathers.
 
 भोक्तारः -
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/2/3/10_AyuShkAmeShTimantrAH/agnir_AyuShmAn.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-अ॒ग्निरायु॑ष्मा॒न्त्स वन॒स्पति॑भि॒रायु॑ष्मा॒न्तेन॒ त्वायु॒षायु॑ष्मन्तङ्करोमि॒ सोम॒ आयु॑ष्मा॒न्त्स ओष॑धीभिर्य॒ज्ञ आयु॑ष्मा॒न्त्स दक्षि॑णाभि॒र्ब्रह्मायु॑ष्म॒त्तद्ब्रा॑ह्म॒णैरायु॑ष्मद्दे॒वा आयु॑ष्मन्त॒स्ते॑ऽमृते॑न पि॒तर॒ आयु॑ष्मन्त॒स्ते स्व॒धयायु॑ष्मन्त॒स्तेन॒ त्वायु॒षायु॑ष्मन्तङ्करोमि ॥ [40]
-</details>
-</details>
-
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/05_agnirAyuShmAn_vanaspatibhiH.md">
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/2/3/10_AyuShkAmeShTimantrAH/agnir_AyuShmAn.md">
 <details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 +++(हे यजमान)+++  
@@ -3992,56 +2254,11 @@ verily he delights the seasons, the gods, the fathers.
 
 </details>
 
-</div>
-
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/05_agnirAyuShmAn_vanaspatibhiH.md">
-
-<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
-<details><summary>Keith</summary>
-
-Agni is full of life; he is full of life through the trees; with this life I make thee full of life.
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒ग्निरायु॑ष्मा॒न्त्स वन॒स्पति॑भि॒रायु॑ष्मा॒न्तेन॒ त्वाऽऽयु॒षाऽऽयु॑ष्मन्तं करोमि॒ ।
-</details>
-
-<details><summary>हरदत्तः</summary>
-
-दक्षिणे कर्णे जापः - अग्निरायुष्मानिति ॥ पञ्च पर्यायः अग्नेः वनस्पतिभिरायुष्मत्त्वं तदन्नत्वात् । सोमस्य ओषधीभिरायुष्मत्त्वं ओषधिरसरूपामृतात्मकत्वात् । मृतो यज्ञस्त्वदक्षिणः इति वचनात् यज्ञस्य दक्षिणाभिरायुष्मत्त्वम् । ब्रह्म वेदः । ब्राह्मणास्तस्य धारयितारः । तेन तैस्तस्यायुष्मत्त्वम् । देवानाममृतेन आयुष्मत्तेन आयुष्मत्त्वं प्रसिद्धम् । तेन त्वेस्यादि सर्वत्रानुषज्यते शिष्टं स्पष्टम् ॥
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/06_soma_AyuShmAn_oShadhIbhiH.md">
-
 <details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 सो᳓म आ᳓युष्मान् स᳓ ओ᳓षधीभिर् [आ᳓युष्मान् ते᳓न त्वा᳓ ऽऽयुषा᳓ ऽऽयुष्मन्तङ् करोमि ।]
 
 </details>
-
-</div>
-
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/06_soma_AyuShmAn_oShadhIbhiH.md">
-
-<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
-<details><summary>Keith</summary>
-
-Soma is full of life; he is (full) through the plants;
-</details>
-
-<details><summary>मूलम्</summary>
-
-सोम॒ आयु॑ष्मा॒न्त्स ओष॑धीभि॒रायु॑ष्मा॒न्तेन॒ …।
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/07_yajna_AyuShmAn_dakShiNAbhiH.md">
 
 <details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
@@ -4049,61 +2266,11 @@ Soma is full of life; he is (full) through the plants;
 
 </details>
 
-</div>
-
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/07_yajna_AyuShmAn_dakShiNAbhiH.md">
-
-<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
-<details><summary>Keith</summary>
-
-the sacrifice is full of life; it is (full) through the sacrificial fees;
-</details>
-
-<details><summary>मूलम्</summary>
-
-य॒ज्ञ आयु॑ष्मा॒न्त्स दक्षि॑णाभि॒रायु॑ष्मा॒न्तेन॒ …।
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/08_brahma_AyuShmAn_brAhmaNaiH.md">
-
 <details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 +++(हे यजमान)+++ ब्र᳓ह्मा᳓युष्मत्, त᳓द्ब्राह्मणै᳓रा᳓युष्मत् , [ते᳓न त्वा᳓ ऽऽयुषा᳓ ऽऽयुष्मन्तङ् करोमि ।]
 
 </details>
-
-</div>
-
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/08_brahma_AyuShmAn_brAhmaNaiH.md">
-
-<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
-<details><summary>Keith</summary>
-
-the Brahman is full of life; that is full of life through the Brahmans;
-</details>
-
-<details><summary>मूलम्</summary>
-
-ब्रह्मायु॑ष्मत्तद् ब्रा॑ह्म॒णैरायु॑ष्म॒त्तेन॒ …।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 1/6 व्यत्यस्त-स्वराः)</summary>
-
-- ब्र᳓ह्म (*TS*-70/157, *RV*-96/237, *TB*-32/72, *AV*-133/266, *SB-M*-138/203, *VS-M*-22/37)
-- आ᳓युष्म᳓त् → **आ᳓युष्मत्** (*TS*-2/3, *AV*-1/3)
-- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-135/1327, *AV*-391/3163, *SB-M*-47/2303, *VS-M*-1/268)
-- ब्राह्मणैः᳓ (*TS*-1/73, *RV*-0/12, *TB*-0/38, *AV*-1/77, *SB-M*-0/59, *VS-M*-0/5)
-- आ᳓युष्मत् (*TS*-2/3, *AV*-1/3)
-- ते᳓न (*TS*-295/4763, *RV*-62/3136, *TB*-101/1327, *AV*-217/3163, *SB-M*-219/2303, *VS-M*-24/268)
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/09_devA_AyuShmantaH_amRutena.md">
 
 <details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
@@ -4112,75 +2279,9 @@ the Brahman is full of life; that is full of life through the Brahmans;
 
 </details>
 
-</div>
-
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/09_devA_AyuShmantaH_amRutena.md">
-
-<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
-<details><summary>Keith</summary>
-
-the gods are full of life; they are (full of life) through the ambrosia;
-</details>
-
-<details><summary>मूलम्</summary>
-
-दे॒वा आयु॑ष्मन्त॒स्ते॑ऽमृते॒नायु॑ष्मन्त॒स्तेन॒ …।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - 2/6 व्यत्यस्त-स्वराः)</summary>
-
-- देवाः᳓ (*TS*-376/1025, *RV*-238/1342, *TB*-38/242, *AV*-283/705, *SB-M*-106/567, *VS-M*-22/257)
-- आ᳓युष्मन्तः (*TS*-6/12, *TB*-0/1, *AV*-4)
-- ते᳓ → **ते** (अनुदात्तम्, पा॰ ८.१.१८, *TS*-541, *RV*-1280)
-- अमृतेन → **अमृ᳓तेन** (नञो जरमरमित्रमृताः पा॰ ६.२.११६ इति अमृ᳓तेन मध्योदात्तम् श्रेयः, *TS*-9, *RV*-1; पादादावामन्त्रिते त्व् अ᳓मृत पा॰ ६.१.१९८)
-- आ᳓युष्मन्तः (*TS*-6/12, *TB*-0/1, *AV*-4)
-- ते᳓न (*TS*-295/4763, *RV*-62/3136, *TB*-101/1327, *AV*-217/3163, *SB-M*-219/2303, *VS-M*-24/268)
-</details>
-</details>
-
-</div>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पित᳓र आ᳓युष्मन्तस् ते᳓ स्वध᳓या᳓ऽऽयुष्मन्तस्, ते᳓न त्वा᳓ ऽऽयुषा᳓ ऽऽयुष्मन्तङ् करोमि । 
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-the Pitrs are full of life; they are full of life through the Svadha-call with this life I make thee full of life.
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒ग्निरायु॑ष्मा॒न् ,   
-स वन॒स्पति॑भि॒रायु॑ष्मा॒न् ,   
-तेन॒ त्वायु॒षायु॑ष्मन्तङ्करोमि ।
-
-सोम॒ आयु॑ष्मा॒न् ,
-स ओष॑धीभिर्य॒ज्ञ आयु॑ष्मा॒न्,
-
-स दक्षि॑णाभि॒र्ब्रह्मायु॑ष्म॒त्,
-
-तद्ब्रा॑ह्म॒णैरायु॑ष्मत् ,
-
-दे॒वा  आयु॑ष्मन्तः
-ते॑ऽमृते॑न  
-पि॒तर॒ आयु॑ष्मन्त॒स्ते स्व॒धयायु॑ष्मन्त॒स्तेन॒ त्वायु॒षायु॑ष्मन्तङ्करोमि
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अ॒ग्निः । आयु॑ष्मान् । सः । वन॒स्पति॑भि॒रिति॒ वन॒स्पति॑-भिः॒ । आयु॑ष्मान् । तेन॑ । त्वा॒ । आयु॑षा । आयु॑ष्मन्तम् । क॒रो॒मि॒ । सोमः॑ । आयु॑ष्मान् । सः । ओष॑धीभि॒रित्योष॑धि-भिः॒ । य॒ज्ञः । आयु॑ष्मान् । सः । दक्षि॑णाभिः । ब्रह्म॑ । आयु॑ष्मत् । तत् । ब्रा॒ह्म॒णैः । आयु॑ष्मत् । दे॒वाः । आयु॑ष्मन्तः । ते । अ॒मृते॑न । पि॒तरः॑ । आयु॑ष्मन्तः । ते । स्व॒धयेति॑ स्व-धया॑ । आयु॑ष्मन्तः । तेन॑ । त्वा॒ । आयु॑षा । आयु॑ष्मन्तम् । क॒रो॒मि॒ ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अग्निरायुष्मान् दीर्घायुः । स वनस्पतिभिरायुष्मान् तैर्हेतुभिस्तैर्वासह । तेनायुषा उभयेनायुषा त्वामायुष्मन्तं करोमि दीर्घायुषं करोमि । हे यजमान सोमादिषु 'आयुष्मान्तेन' इत्याद्यनुषज्यते । सोम ओषधीभिः, यज्ञो दक्षिणाभिः ब्रह्म ब्राह्मणैः, देवा अमृतेन, पितरस्स्वधया ॥
-
-इति द्वितीये तृतीये दशमोनुवाकः ॥
-</details>
 </details>
 </div>
 
@@ -4332,7 +2433,7 @@ the Pitrs are full of life; they are full of life through the Svadha-call with t
 
 पवित्रं धृत्वा – एतत्कर्मसमृद्ध्यर्थं जयादिहोमं करिष्ये । अनूयाजसमिधमादाय अग्नौ निदधाति । अथ जयान् जुहोति ॥
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/4/04_jayahomamantrAH_tatprashaMsA_cha/chittaM_cha_chittish_cha.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/4/04_jayahomamantrAH_tatprashaMsA_cha/chittaM_cha_chittish_cha.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चित्तं᳓ च [स्वा᳓हा]। चि᳓त्तिश् च [स्वा᳓हा]।  
@@ -4341,47 +2442,6 @@ the Pitrs are full of life; they are full of life through the Svadha-call with t
 म᳓नश् च [स्वा᳓हा]। श᳓क्वरीश् च [स्वा᳓हा]।  
 द᳓र्शश् च [स्वा᳓हा]। पूर्ण᳓मासश् च [स्वा᳓हा]।  
 बृह᳓च् च [स्वा᳓हा]।  रथन्तरं᳓ च [स्वा᳓हा]।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Thought and thinking, intent and intention, known and knowledge, mind and power, the new and the full moon, the Brhat and the Rathantara.
-</details>
-
-<details><summary>मूलम्</summary>
-
-चि॒त्तञ्च॒ चित्ति॒श्चाकू॑त॒ञ्चाकू॑तिश्च॒ विज्ञा॑तञ्च वि॒ज्ञान॑ञ्च॒ मन॑श्च॒ शक्व॑रीश्च॒ दर्श॑श्च पू॒र्णमा॑सश्च बृ॒हच्च॑ रथन्त॒रञ्च॑
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-चि॒त्तम् । च॒ । चित्तिः॑ । च॒ । आकू॑त॒मित्या-कू॒त॒म् । च॒ । आकू॑ति॒रित्या-कू॒तिः॒ । च॒ । विज्ञा॑त॒मिति॒ वि-ज्ञा॒त॒म् । च॒ । वि॒ज्ञान॒मिति॑ वि-ज्ञान॑म् । च॒ । मनः॑ । च॒ । शक्व॑रीः । च॒ । दर्शः॑ । च॒ । पू॒र्णमा॑स॒ इति॑ पू॒र्ण-मा॒सः॒ । च॒ । बृ॒हत् । च॒ । र॒थ॒न्त॒रमिति॑ रथं-त॒रम् । च॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-चित्तं चेत्यादयस्स्रुवाहुतयः । चशब्दस्समुच्चयार्थः; वाक्यस्यापरिसमाप्तत्वात् । माऽस्त्विति शेषः । येन चेतयते तच्चित्तम् ।
-
-चित्तिश्चेतना ।
-
-आकूतं संकल्प्यो विषयः ।
-
-आकूतिस्संकल्पः ।
-
-विज्ञातं विविधं ज्ञातव्यम् ।
-
-विज्ञानं विविधं वेदनम् ।
-
-मनः अन्तःकरणम् ।
-
-शक्वरी शक्वर्यः चक्षुरादिबाह्येन्द्रियशक्तयः । 'वा छन्दसि' इति पूर्वसवर्णदीर्घत्वम् । आकूत्यादिषु त्रिषु गतेः प्रकृतिस्वरत्वम् ।
-
-दर्शपूर्णमासौ कालौ, कर्मणी वा । सर्वेषां कर्मकालानां कर्मणां च प्रधानयोरुपादानमुपलक्षणार्थम् ।
-
-एवं बृहद्रथन्तरयोस्साम्नोर्वेदितव्यम् ॥
-</details>
 </details>
 </div>
 
@@ -4737,77 +2797,10 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 
 - (ऋक्सामेभ्योऽप्सरोभ्य वह्निभ्य इदं न मम) ॥९ - १०॥
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/18/41_iShiro_vishvavyachA_vAto.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/18/41_iShiro_vishvavyachA_vAto.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इषिरो᳓ विश्व᳓व्यचा वा᳓तो गन्धर्वः᳓
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Griffith</summary>
-
-The Quick, All-reaching, Wind is the Gandharva.
-</details>
-
-<details><summary>Keith</summary>
-
-The swift, all-pervading wind is the Gandharva;
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-the vigorous, all-encompassing Wind is the Gandharva;
-</details>
-
-<details><summary>मूलम्</summary>
-
-इ॒षि॒रो वि॒श्वव्य॑चा॒ वातो॑ गन्ध॒र्वः
-</details>
-
-<details><summary>पदपाठः - दयानन्दादि</summary>
-
-इ॒षि॒रः। वि॒श्वव्य॑चाः। वातः॑। ग॒न्ध॒र्वः।
-</details>
-
-<details><summary>पदपाठः - काण्वः</summary>
-
-इ॒षि॒रः। वि॒श्वव्य॑चाः। वातः॑। ग॒न्ध॒र्वः।
-</details>
-
-<details><summary>पदपाठः - तैत्तिरीयः</summary>
-
-इ॒षि॒रः । वि॒श्वव्य॑चा॒ इति॑ वि॒श्व-व्य॒चाः॒ । वातः॑ । ग॒न्ध॒र्वः ।
-</details>
-
-<details><summary>उवट-टीका</summary>
-
-इषिरो विश्व-व्यचाः। य इषिरः क्षिप्रः। ‘इषु गतौ’ तस्य इषिरः। विश्व-व्यचाः सर्वतो-गमनः।  
-वातो गन्धर्वः तस्यापो अप्सरस ऊर्जो नाम।  
-आपो वा ऊर्जः अद्भ्यो ह्य् अग्निर् जायते।  
-तुल्य-व्याख्यानम् अन्यत्॥ ४१॥
-</details>
-
-<details><summary>सायण-टीका (काण्वी)</summary>
-
-अथ चतुर्थः - 'इषिरो विश्व-व्यचा वातो गन्धर्वः । तस्यापो अप्सरस ऊर्जी नाम ।  
-स न इदं ब्रह्म क्षत्रं पातु तस्मै स्वाहा वाट् ताभ्यः स्वाहा' इति ।  
-यः इषिरः क्षिप्रः ।  
-ईष गतौ ।  
-विश्व-व्यचाः सर्वतो गमन-शीलः वातः वायुः स एव गन्धर्वः । तस्य वातस्य आपः अप्सरसः, ऊर्जः अन्न-रसः नाम ।  
-स्पष्टम् अन्यत् ॥४॥
-</details>
-
-<details><summary>आनन्दबोध-टीका</summary>
-
-' इषिरो विश्व-व्यचाः ' इति ।  
-यः " इषिरः । क्षिप्र-नाम । इष गतौ । 'विश्व-व्यचाः सर्वतो गमन-शीलः । वातः वायुः, स एव गन्धर्वः । तस्य वातस्य आपः " अप्सरसः स्त्रियः, ऊर्जः अन्न-रसः 'नाम । ' स नः ' इत्य् आदिः समानार्थः ॥ ११ ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-6इषिरः सरणशीलस्सदागतिः । इष गतौ, औणादिकः किरच्प्रत्ययः । विश्वव्यचा विष्वग्भागं व्यचति पुरोवातादिरूपेण व्याप्नोति, विपूर्वादञ्चतेः 'गतिकारकयोरपि' इत्यसुन्, पूर्वपदप्रकृतिस्वरत्वस्य च बहुव्रीहिस्वरस्योपलक्षणत्वात् 'बहुव्रीहौ विश्वम्' इत्येतद्भवति । वातो गन्धर्वः,
-</details>
 </details>
 </div>
 
@@ -5344,8 +3337,9 @@ the vigorous, all-encompassing Wind is the Gandharva;
 
 )
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/vyAhRti-homAH_4.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/vyAhRti-homAH_4.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 
 (ओं᳓) भू᳓स् स्वा᳓हा ॥
 (अग्न᳓य +इदं᳓ न᳓ म᳓म)
@@ -5358,25 +3352,6 @@ the vigorous, all-encompassing Wind is the Gandharva;
 
 (ओं) भू᳓र् भु᳓वस् सु᳓व स्स्वा᳓हा ॥  
 (प्रजा᳓पतय +इदं᳓ न᳓ म᳓म)  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-(ओं) भूस्स्वाहा॑ ॥
-(अग्नय इदं न मम)
-
-(ओं) भुव॒स्स्वाहा॑ ॥
-(वायव इदं न मम)
-
-(ओं) सुव॒स्स्वाहा॑ ॥  
-(सूर्याय इदं न मम)
-
-(ओं) भूर्भुव॒स्सुव॒स्स्वाहा॑ ॥  
-(प्रजापतय इदं न मम)  
-
-</details>
 </details>
 </div>
 
@@ -5671,41 +3646,10 @@ the vigorous, all-encompassing Wind is the Gandharva;
 
 परिसमूह्य, समन्तम् अप्रदक्षिणं परिषिश्य, वरुणाय नमः, प्रणीता मोक्षणं - प्रोक्षणं ब्रह्मन्! वरं ते ददामि । ब्रह्मणे नमः सकलाराधनैः स्वतम् । अग्नि-उपस्थानं करिष्ये ।
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/5/03_viShNvatikramAH/yat_te_agne.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-यत्ते॑ अग्ने॒ तेज॒स्तेना॒हन्ते॑ज॒स्वी भू॑यासय्ँ॒यत्ते॑ अग्ने॒ वर्च॒स्तेना॒हव्ँव॑च॒स्वी भू॑यासय्ँ॒यत्ते॑ अग्ने॒ हर॒स्तेना॒हँ ह॑र॒स्वी भू॑यासम् ॥ [11]
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/5/03_viShNvatikramAH/yat_te_agne.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 य᳓त्ते अग्ने ते᳓जस् ते᳓नाह᳓न् तेजस्वी᳓ भूयासम्  ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-With the brilliance that is thine, O Agni, may I become brilliant;
-</details>
-
-<details><summary>मूलम्</summary>
-
-यत्ते॑ अग्ने॒ तेज॒स्तेना॒हन्ते॑ज॒स्वी भू॑यासम्  ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-यत् । ते॒ । अ॒ग्ने॒ । तेजः॑ । तेन॑ । अ॒हम् । ते॒ज॒स्वी । भू॒या॒स॒म् ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-5यत्ते अग्ने इत्यादि यजुः ॥ तेजो दीप्तिः ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5713,57 +3657,9 @@ With the brilliance that is thine, O Agni, may I become brilliant;
 य᳓त्ते अग्ने व᳓र्चस् ते᳓नाहव्ँ᳓ वचस्वी᳓ भूयासम्  ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-with the radiance that is thine, O Agni, may I become radiant;
-</details>
-
-<details><summary>मूलम्</summary>
-
-यत्ते॑ अग्ने॒ वर्च॒स्तेना॒हव्ँव॑च॒स्वी भू॑यासम्  ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-यत् । ते॒ । अ॒ग्ने॒ । वर्चः॑ । तेन॑ । अ॒हम् । व॒र्च॒स्वी । भू॒या॒स॒म् ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-वर्चोन्नम् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 य᳓त्ते अग्ने ह᳓रस् ते᳓नाहँ᳓ हरस्वी᳓ भूयासम् ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-with the splendour that is thine, O Agni, may I become resplendent.
-</details>
-
-<details><summary>मूलम्</summary>
-
-यत्ते॑ अग्ने॒ हर॒स्तेना॒हँ ह॑र॒स्वी भू॑यासम् ॥
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-यत् । ते॒ । अ॒ग्ने॒ । हरः॑ । तेन॑ । अ॒हम् । ह॒र॒स्वी । भू॒या॒स॒म् ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-हरः बलम् । त्वदीयैस्तेजःप्रभृतिभिः मदीयेन यागेन वर्धभानैर्हेतुभिः अहं तेजःप्रभृतिमान् भूयासमिति ॥
-
-इति तृतीये पञ्चमे तृतीयोनुवाकः ॥
-</details>
 </details>
 </div>
 

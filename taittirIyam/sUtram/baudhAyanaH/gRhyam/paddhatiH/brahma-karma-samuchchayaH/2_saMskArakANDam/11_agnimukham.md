@@ -66,47 +66,12 @@ title = "११ अग्निमुखम्"
 
 इति नवपदैः मध्ये - मध्यपश्चिमपूर्वषु, दक्षिणे - मध्याग्नेयनिर्ऋतिषु, उत्तरे - मध्यवायव्येशान्येषु, क्रमेणोद्धत्याप उपस्पृश्य ॥ "शन्नो॑ दे॒वीर॒॰ स्र॑वन्तु नः" इत्यवोक्ष्य तत्र सिकताः शुचयः शुक्ला अनार्द्राः केशकीटादिवर्जिताः पंचप्रस्थसम्मिताः 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
 +++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
 पूष्णो᳓ ह᳓स्ताभ्याम्…
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-On the instigation of god Savitr,  
-with the arms of the Aśvins,  
-with the hands of Pusan.
-</details>
-
-<details><summary>मूलम्</summary>
-
-दे॒वस्य॑ त्वा सवि॒तुᳶ प्र॑स॒वे॑ऽश्विनो॑र् बा॒हुभ्या॑म्,
-पू॒ष्णो हस्ता॑भ्यां॒…
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-दे॒वस्य॑ । त्वा॒ । स॒वि॒तुः । प्र॒स॒व इति॑ प्र-स॒वे । अ॒श्विनोः॑ । बा॒हुभ्या॒मिति॑ बा॒हु-भ्या॒म् । पू॒ष्णः । हस्ता॑भ्याम् ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-**सवितुस्** सर्वप्रेरकस्य **देवस्य** **प्रसवे** प्रेरणायां तेनैव प्रेरितोहं  
-
-'थाथघञ्क्ताजबित्रकाणाम्' (पा.सू. 6.2.144) इति सूत्रेण प्रसवशब्दोन्तोदात्तः । **अश्विनोर्बाहुभ्यां** नत्वात्मीयाभ्यामिति स्तुतिः । 'अश्विनौ हि देवानामध्वर्यू आस्ताम्' (तै.ब्रा. 3.2.4) । तथा **पूष्ण** एव **हस्ताभ्यां** पाणितलाभ्याम् । उदात्तनिवृत्तिस्वरेण षष्ठ्या उदात्तत्वम्॥
-______________
-सावित्रो व्याख्यातः । सवितुर् देवस्यानुज्ञाने **अश्विनोर्** एव **बाहुभ्यां पूष्ण** एव **हस्ताभ्याम्** । न त्व् आत्मीयाभ्यामिति ॥
-______________
-तत्र सावित्रो व्याख्यातः ।  
-सवितुर्देवस्य प्रसवे अनुज्ञायां लब्धायामेव  
-अश्विनोरेव बाहुम्यां नात्मीयाभ्यां  
-पूष्णो हस्ताभ्यां
-</details>
 </details>
 </div>
 
@@ -433,7 +398,7 @@ ______________
 
 इति ॥ (समुद्रायेदं॰) ॥ अथानूयाजसमिधमभ्याधाय केवलेनेध्मसन्नहनेन परिधीनग्निं च पूर्ववत्सकृत्सकृत्सम्मृज्येध्मसन्नहनं विस्रस्याद्भिः सँस्पृश्याग्नावनु प्रहरति -- "रुद्राय पशुपतये स्वाहा” इति ॥ (रुद्राय पशुपतय इदं॰) ॥ अप उपस्पृश्य ॥ एतत्कर्म समृध्यर्थं जयादि होमं करिष्ये ॥ सर्वत्र मंत्रादौ प्रणवमनुसंध्यात् ॥ अथ जयाञ्जुहोति --
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/4/04_jayahomamantrAH_tatprashaMsA_cha/chittaM_cha_chittish_cha.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/4/04_jayahomamantrAH_tatprashaMsA_cha/chittaM_cha_chittish_cha.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चित्तं᳓ च [स्वा᳓हा]। चि᳓त्तिश् च [स्वा᳓हा]।  
@@ -442,47 +407,6 @@ ______________
 म᳓नश् च [स्वा᳓हा]। श᳓क्वरीश् च [स्वा᳓हा]।  
 द᳓र्शश् च [स्वा᳓हा]। पूर्ण᳓मासश् च [स्वा᳓हा]।  
 बृह᳓च् च [स्वा᳓हा]।  रथन्तरं᳓ च [स्वा᳓हा]।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Thought and thinking, intent and intention, known and knowledge, mind and power, the new and the full moon, the Brhat and the Rathantara.
-</details>
-
-<details><summary>मूलम्</summary>
-
-चि॒त्तञ्च॒ चित्ति॒श्चाकू॑त॒ञ्चाकू॑तिश्च॒ विज्ञा॑तञ्च वि॒ज्ञान॑ञ्च॒ मन॑श्च॒ शक्व॑रीश्च॒ दर्श॑श्च पू॒र्णमा॑सश्च बृ॒हच्च॑ रथन्त॒रञ्च॑
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-चि॒त्तम् । च॒ । चित्तिः॑ । च॒ । आकू॑त॒मित्या-कू॒त॒म् । च॒ । आकू॑ति॒रित्या-कू॒तिः॒ । च॒ । विज्ञा॑त॒मिति॒ वि-ज्ञा॒त॒म् । च॒ । वि॒ज्ञान॒मिति॑ वि-ज्ञान॑म् । च॒ । मनः॑ । च॒ । शक्व॑रीः । च॒ । दर्शः॑ । च॒ । पू॒र्णमा॑स॒ इति॑ पू॒र्ण-मा॒सः॒ । च॒ । बृ॒हत् । च॒ । र॒थ॒न्त॒रमिति॑ रथं-त॒रम् । च॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-चित्तं चेत्यादयस्स्रुवाहुतयः । चशब्दस्समुच्चयार्थः; वाक्यस्यापरिसमाप्तत्वात् । माऽस्त्विति शेषः । येन चेतयते तच्चित्तम् ।
-
-चित्तिश्चेतना ।
-
-आकूतं संकल्प्यो विषयः ।
-
-आकूतिस्संकल्पः ।
-
-विज्ञातं विविधं ज्ञातव्यम् ।
-
-विज्ञानं विविधं वेदनम् ।
-
-मनः अन्तःकरणम् ।
-
-शक्वरी शक्वर्यः चक्षुरादिबाह्येन्द्रियशक्तयः । 'वा छन्दसि' इति पूर्वसवर्णदीर्घत्वम् । आकूत्यादिषु त्रिषु गतेः प्रकृतिस्वरत्वम् ।
-
-दर्शपूर्णमासौ कालौ, कर्मणी वा । सर्वेषां कर्मकालानां कर्मणां च प्रधानयोरुपादानमुपलक्षणार्थम् ।
-
-एवं बृहद्रथन्तरयोस्साम्नोर्वेदितव्यम् ॥
-</details>
 </details>
 </div>
 
@@ -771,74 +695,10 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
     
     इति कल्पसारे॥
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/18/182_RtAShADRta_dhAmAgnir_gandharvaH.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/18/182_RtAShADRta_dhAmAgnir_gandharvaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऋताषा᳓डृत᳓-धामाग्नि᳓र् गन्धर्वः᳓
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Griffith</summary>
-
-Maintainer of Law, true by nature, Agni is the Gandharva.
-</details>
-
-<details><summary>Keith</summary>
-
-Supporting holy order, abounding in truth, Agni is the Gandharva;
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Conquering by truth, truth-aboded Agni is the Gandharva;
-</details>
-
-<details><summary>मूलम्</summary>
-
-ऋता॒षाडृ॒तधा॑मा॒ग्निर्ग॑न्ध॒र्वः
-</details>
-
-<details><summary>मूलम् - तैत्तिरीयम्</summary>
-
-ऋ॒ता॒षाडृ॒तधा॑मा॒ अग्निर्ग॑न्ध॒र्वः
-</details>
-
-<details><summary>पदपाठः - दयानन्दादि</summary>
-
-ऋ॒ता॒षा॒ट्। ऋ॒तधा॒मेत्यृ॒तऽधा॑मा। अ॒ग्निः। ग॒न्ध॒र्वः।
-</details>
-
-<details><summary>पदपाठः - तैत्तिरीयः</summary>
-
-ऋ॒ता॒षाट् । ऋ॒तधा॒मेत्यृ॒त-धा॒मा॒ । अ॒ग्निः । ग॒न्ध॒र्वः ।
-</details>
-
-<details><summary>उवट-टीका</summary>
-
-द्वादश यजूंषि स नो भुवनस्य पत इत्य् एतस्याः [[प्राकृताषाडित्यादीनि|प्राग् ऋताषाड् इत्यादीनि]]।  
-अग्निर् उच्यते ऋताषाट्।  
-ऋतं सत्यं सहतीति ऋताषाट्।  
-ऋतं सत्यं धाम स्थानं यस्य स तथोक्तः।
-</details>
-
-<details><summary>महीधर-टीका</summary>
-
-प्रति-स्वाहाकारᳪं᳭ राष्ट्र-भृतो वाट्कारान्तः पूर्वः पूर्वो मन्त्रः।  
-आज्याद् द्वादश-गृहीतं गृहीत्वा विभज्य द्वादशांशं कृत्वा ऋतेत्य्-आदि-द्वादश-मन्त्रैः प्रति-स्वाहाकारं राष्ट्र-भृत्-संज्ञा आहुतीर् जुहोति।  
-व्यतिषक्तेषु द्वादश-मन्त्रेषु पूर्वो मन्त्रः स्वाहा वाड् इत्य्-अन्तः उत्तरस् ताभ्यः स्वाहेत्य्-अन्तः।  
-ततो मन्त्रे यानि पुंलिङ्गानि स न इदं ब्रह्मेत्य्-आदीनि तानि व्यवहित-पठितान्य् अप्य् अपकृष्य पठित्वा पूर्वो मन्त्रः संपाद्यः।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-भुवनस्य पते इति पञ्चपदा पङ्क्तिः । 'भुवनस्य पते ' इति प्रथमपादान्तः । इयं च पर्यायाणां सप्तमी, आहुतीनां त्रयोदशी ।
-अथ 'स नो भुवनस्य' इति न्यङ्कुसारिणी । द्वितीयः पादो द्वादशाक्षरः । इयं तु पर्यायाणां द्वादशी, आहुतीनां द्वाविंशतिः ।
-
-ऋताषाट् ऋतं सत्यं यज्ञं वा सहते अभिभवति अतःपरं नास्ति सत्यं यज्ञो वा । ऋतेन वा विश्वमभिभवति । 'छन्दसि सहः' इति ण्विः, 'अन्येषामपि दृश्यते' इति दीर्घत्वम्, 'सहेस्साढस्सः' इति षत्वम् ।
-
-ऋतधामा ऋतं सत्यं यज्ञो वा धाम स्थानं तेजो वा यस्य स ऋतधामा । ईदृशत्वादग्निर्गन्धर्वः गान्धारबन्धं धारयति उदकं वा यागद्वारेणोत्पादयतीति गन्धर्वः, पृषोदरादिः ।
-</details>
 </details>
 </div>
 
@@ -1402,59 +1262,11 @@ Conquering by truth, truth-aboded Agni is the Gandharva;
 
  (मूर्धाग्मय इदं॰) ॥
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/13_srug-vyUhanAdiH/devA_gAtuvidaH.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/13_srug-vyUhanAdiH/devA_gAtuvidaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दे᳓वा गातुविदो+++(=गतिज्ञाः)+++ गातुव्ँ᳓+++(=मार्गं)+++ वित्वा᳓+++(=लब्ध्वा)+++ **गातु᳓म् इत** +++(=गच्छत)+++।
 म᳓नसस्पत इम᳓न् नो देव देवे᳓षु यज्ञं᳓  +++(धाः)+++ स्वा᳓हा।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-O ye gods that know the way, knowing the way, go ye the way.  
-O lord of mind, this sacrifice for us (place) among the gods, O god, hail!  
-</details>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-देवा॑ गातुविदो गा॒तुव्ँ वि॒त्वा गा॒तुमि॑त॒ मन॑सस्पत इ॒मन्नो॑ देव दे॒वेषु॑ य॒ज्ञँ स्वाहा॑ वा॒चि स्वाहा॒ वाते॑ धाः ॥ [24]
-</details>
-
-<details><summary>मूलम्</summary>
-
-देवा॑ गातुविदो गा॒तुव्ँ वि॒त्वा गा॒तुमि॑त ।
-मन॑सस्पत इ॒मन्नो॑ देव दे॒वेषु॑ य॒ज्ञं  +++(धाः)+++ ।
-स्वाहा॑ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-देवाः॑ । गा॒तु॒वि॒द॒ इति॑ गातु-वि॒दः॒ । गा॒तुम् । वि॒त्त्वा । गा॒तुम् । इ॒त॒ । मन॑सः । प॒ते॒ । इ॒मम् । नः॒ । दे॒व॒ । दे॒वेषु॑ । य॒ज्ञम् । स्वाहा॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-हे देवाः गातुविदः गतिज्ञाः । गाङ् गतौ, 'कमिमनिजनि' (उ.सू. 72) इत्यादिना तुप्रत्ययः, 'विभाषितं विशेषवचने बहुवचनम्' (पा.सू. 8.1.74) इति पूर्वस्याविद्यमानत्वनिषेधात् निहन्यते । गातुं वित्वा मार्गं लब्ध्वा आगमनकाले यत्र स्थिताः ते यूयं गातुमित येन मार्गेणागताः तमेव मार्गं भजत समाप्ते कर्मणि तेनैव प्रतिनिवर्तध्वम् ।
-
-किञ्च, हे मनसस्पते सर्वभूतानामन्तरात्मन् । 'सुबामन्त्रिते पराङ्गवत्' (पा.सू. 2.1.2) इति षष्ठ्यन्तस्य परामन्त्रितानुप्रवेशात् षष्ठ्यामन्त्रितसमुदायस्य षाष्ठिकमामन्त्रिताद्युदात्तत्वम् (पा.सू. 6.1.198) । पदात्परत्वाभावान्निघाताभावः, 'षष्ठ्याः पति' (पा.सू. 8.3.53) इत्यादिना विसर्जनीयस्य सकारः । हे देव इममस्माकं यज्ञं देवेषु अग्न्यादिषु धाः धेहि स्थापय ।
-
-एवं हि सरस्वत्याह ।
-___________
-देवा गातुविदः गतिज्ञाः गातुं मार्गं वित्त्वा लब्ध्वा आगमनकाले यत्र स्थितास्ते यूयं गातुमित तमेव मार्गं समाप्ते कमणि गमनाय भजत ।  
-किञ्च - हे **मनसस्पते** सर्वभूतानामन्तरात्मतया मनसोपि पते देव इममस्माकं **यज्ञं देवेष्व्** अग्न्यादिषु **धाः** धेहि स्थापय ।   
-एवं हि सरस्वत्याह । तदनन्तरं वाचि वाग्देवतायां शाब्दे ब्रह्मणि धाः स्थापय । ततः पश्चादिमं यज्ञं वाते सर्वक्रियाधारे धाः स्थापय, यस्मादयं यज्ञः प्रयुक्तः तत्रैव वाते स्थापय । 'वाताद्वा अध्वर्युर्यज्ञं प्रयुङ्क्ते' इत्यादि ब्राह्मणम् , 'वासिष्ठो ह सात्यहव्यः' इत्यादि च ॥
-
-</details>
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-वा॒चि स्वाहा॒ वाते॑ धाः
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1462,57 +1274,9 @@ ___________
 +++(यज्ञं᳓)+++ वाचि᳓ +++(धाः)+++ स्वा᳓हा  ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-In speech, hail!
-</details>
-
-<details><summary>मूलम्</summary>
-
-वा॒चि  +++(धाः)+++ स्वाहा॑  ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-वा॒चि । स्वाहा॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-तदनन्तरं वाचि वाग्देवतायां शब्दब्रह्मणि च धाः । 'सावेकाचः' (पा.सू. 6.1.168) इति विभक्तेरुदात्तत्वम् ।
-
-वाचि धा इति सरस्वत्याह ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वा᳓ते धाः ॥ [24]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-in/or the wind, hail!
-</details>
-
-<details><summary>मूलम्</summary>
-
-वाते॑ धाः ॥ [24]
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-वाते॑ । धाः॒ ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ततः पश्चादिमं यज्ञं वाते सर्वक्रियाधारे धाः स्थापय । यस्मादयं यज्ञः प्रयुक्तः तत्रैव वाते स्थापय । 'वाताद्वा अध्वर्युर्यज्ञं प्रयुङ्क्ते' (तै.ब्रा. 3.3.9) इत्यादि ब्राह्मणम् । दधातेः लेटि 'बहुलं छन्दसि' (पा.सू. 2.4.73) इति शपो लुक्, 'इतश्च लोपः परस्मैपदेषु' (पा.सू. 3.4.98) इतीकारलोपः ॥
-</details>
 </details>
 </div>
 
@@ -1541,41 +1305,10 @@ in/or the wind, hail!
 
 इति ॥ अथैनँ समिधमाधायोपतिष्ठते - 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/5/03_viShNvatikramAH/yat_te_agne.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-यत्ते॑ अग्ने॒ तेज॒स्तेना॒हन्ते॑ज॒स्वी भू॑यासय्ँ॒यत्ते॑ अग्ने॒ वर्च॒स्तेना॒हव्ँव॑च॒स्वी भू॑यासय्ँ॒यत्ते॑ अग्ने॒ हर॒स्तेना॒हँ ह॑र॒स्वी भू॑यासम् ॥ [11]
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/5/03_viShNvatikramAH/yat_te_agne.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 य᳓त्ते अग्ने ते᳓जस् ते᳓नाह᳓न् तेजस्वी᳓ भूयासम्  ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-With the brilliance that is thine, O Agni, may I become brilliant;
-</details>
-
-<details><summary>मूलम्</summary>
-
-यत्ते॑ अग्ने॒ तेज॒स्तेना॒हन्ते॑ज॒स्वी भू॑यासम्  ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-यत् । ते॒ । अ॒ग्ने॒ । तेजः॑ । तेन॑ । अ॒हम् । ते॒ज॒स्वी । भू॒या॒स॒म् ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-5यत्ते अग्ने इत्यादि यजुः ॥ तेजो दीप्तिः ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1583,98 +1316,17 @@ With the brilliance that is thine, O Agni, may I become brilliant;
 य᳓त्ते अग्ने व᳓र्चस् ते᳓नाहव्ँ᳓ वचस्वी᳓ भूयासम्  ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-with the radiance that is thine, O Agni, may I become radiant;
-</details>
-
-<details><summary>मूलम्</summary>
-
-यत्ते॑ अग्ने॒ वर्च॒स्तेना॒हव्ँव॑च॒स्वी भू॑यासम्  ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-यत् । ते॒ । अ॒ग्ने॒ । वर्चः॑ । तेन॑ । अ॒हम् । व॒र्च॒स्वी । भू॒या॒स॒म् ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-वर्चोन्नम् ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 य᳓त्ते अग्ने ह᳓रस् ते᳓नाहँ᳓ हरस्वी᳓ भूयासम् ॥
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-with the splendour that is thine, O Agni, may I become resplendent.
-</details>
-
-<details><summary>मूलम्</summary>
-
-यत्ते॑ अग्ने॒ हर॒स्तेना॒हँ ह॑र॒स्वी भू॑यासम् ॥
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-यत् । ते॒ । अ॒ग्ने॒ । हरः॑ । तेन॑ । अ॒हम् । ह॒र॒स्वी । भू॒या॒स॒म् ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-हरः बलम् । त्वदीयैस्तेजःप्रभृतिभिः मदीयेन यागेन वर्धभानैर्हेतुभिः अहं तेजःप्रभृतिमान् भूयासमिति ॥
-
-इति तृतीये पञ्चमे तृतीयोनुवाकः ॥
-</details>
-</details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/3/01_atigrAhyamantrAH/mayi_medhAm.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-मयि॑ मे॒धाम्मयि॑ प्र॒जाम्मय्य॒ग्निस्तेजो॑ दधातु॒ मयि॑ मे॒धाम्मयि॑ प्र॒जाम्मयीन्द्र॑ इन्द्रि॒यन्द॑धातु॒ मयि॑ मे॒धाम्मयि॑ प्र॒जाम्मयि॒ सूर्यो॒ भ्राजो॑ दधातु ॥ [2]  
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/3/01_atigrAhyamantrAH/mayi_medhAm.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 म᳓यि मेधा᳓म् म᳓यि प्रजा᳓म्,  
 म᳓य्य् अग्नि᳓स् ते᳓जो दधातु ।  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-On me wisdom, on me offspring, on me brilliance may Agni bestow;  
-</details>
-
-<details><summary>मूलम्</summary>
-
-मयि॑ मे॒धाम्मयि॑ प्र॒जाम्मय्य॒ग्निस्तेजो॑ दधातु ।  
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-मयि॑ । मे॒धाम् । मयि॑ । प्र॒जामिति॑ प्र-जाम् । मयि॑ । अ॒ग्निः । तेजः॑ । द॒धा॒तु॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-मेधा ग्रन्थार्थधारणसामर्थ्यम् ।  
-प्रजा पुत्रादिः ।  
-
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1683,55 +1335,10 @@ On me wisdom, on me offspring, on me brilliance may Agni bestow;
 म᳓यी᳓न्द्र इन्द्रिय᳓न् दधातु ।  
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-on me wisdom, on me offspring, on me power may Indra bestow;  
-
-</details>
-
-<details><summary>मूलम्</summary>
-
-मयि॑ मे॒धाम्मयि॑ प्र॒जाम्मयीन्द्र॑ इन्द्रि॒यन्द॑धातु ।  
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-मयि॑ । मे॒धाम् । मयि॑ । प्र॒जामिति॑ प्र-जाम् । मयि॑ । इन्द्रः॑ । इ॒न्द्रि॒यम् । द॒धा॒तु॒ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-इन्द्रियं चक्षुरादिशक्तिः ।  
-दधातु स्थापयतु । गतमन्यत् ॥
-
-इति तृतीये तृतीये प्रथमोनुवाकः ॥  
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 म᳓यि मेधा᳓म् म᳓यि प्रजा᳓म्,  
 म᳓यि सू᳓र्यो भ्रा᳓जो दधातु  ॥ [2]  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-on me wisdom, on me offspring, on me blazing may Surya bestow.
-</details>
-
-<details><summary>मूलम्</summary>
-
-मयि॑ मे॒धाम्मयि॑ प्र॒जाम्मयि॒ सूर्यो॒ भ्राजो॑ दधातु  ॥ [2]  
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-मयि॑ । मे॒धाम् । मयि॑ । प्र॒जामिति॑ प्र-जाम् । मयि॑ । सूर्यः॑ । भ्राजः॑ । द॒धा॒तु॒ ॥
-</details>
 </details>
 </div>
 
