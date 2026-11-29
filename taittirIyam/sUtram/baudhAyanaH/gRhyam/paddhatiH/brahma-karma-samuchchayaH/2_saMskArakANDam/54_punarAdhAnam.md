@@ -1,6 +1,5 @@
 +++
 title = "५४ पुनराधानम्"
-
 +++
 ॥ पुनराधानम् ॥ ( बो. गृ. प. सू. १. १६) 
 
@@ -34,13 +33,64 @@ title = "५४ पुनराधानम्"
 
 इति वाचयेत् ॥ अथापरं चतुर्गृहीतं गृहीत्वा तिस्रस्तन्तुमतीर्विग्राहं जुहोति - 
 
-> ॐ तन्तुं तन्वन्॰ जनँ स्वाहा ॥ ॐ उद्बुध्यस्व॰ तन्तुमेतँ स्वाहा ॥ ॐ त्रयस्त्रिँ शत्तन्तवो ये वितत्निरे य इमं यज्ञँ स्वधया ददन्ते तेषां छिन्नं प्रत्येतद्दधामि स्वाहा धर्मो देवाँ अप्येतु स्वाहा
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/053/06_tantuM_tanvanrajaso.md">
+त᳓न्तुं तन्व᳓न् र᳓जसो+++(=दिवः)+++ भानु᳓म् **अ᳓न्विहि**  
+ज्यो᳓तिष्मतः पथो᳓ **रक्ष** धिया᳓ कृता᳓न् ।  
++++(तेन खगोलं, विषुव-स्थानञ् च साधु जानीहि!)+++  
+अन्-उल्बणं᳓+++(=उत्कटम् [ग्रन्थ्या])+++ **वयत** जो᳓गुवाम्+++(=स्तोतॄणाम्)+++ अ᳓पो+++(=कर्म)+++  
++++(विषुव-स्थानीय! अग्ने)+++ म᳓नुर् **भव**, **जन᳓या** दै᳓व्यं ज᳓नम् ॥६
+
++++(अग्नये तन्तुमत इदं न मम)+++
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/7/13_agniyogaH_punashchitishcha/45_udbudhyasvAgne_prati.md">
+**उ᳓द्बुध्यस्वाग्ने** प्र᳓ति जागृह्य्  
+एनम् इष्टा-पूर्ते᳓ सँ᳓सृजेथामय᳓ञ्च ।   
+पु᳓नᳵ **कृण्वँ᳓स्** त्वा पित᳓रय्ँ यु᳓वानम्  
+**अन्वा᳓ताँसीत्** त्व᳓यि त᳓न्तुम् एत᳓म् ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/77_trayastriMshat_tantavo.md">
+त्र᳓यस्-त्रिँशत् +++(देवरूपा)+++ **त᳓न्तवो** ये᳓ **वितत्निरे᳓**,  
+य᳓ इमय्ँ᳓ **यज्ञँ᳓** स्वध᳓या **द᳓दन्ते** ।   
+ते᳓षाञ् छिन्न᳓म् प्र᳓त्य् **एत᳓द् दधामि**  
+स्वा᳓हा   ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ घर्मो\ देवाँ" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ घर्मो देवाँ</summary>
+
+घर्मो᳓ देवाँ᳓ अ᳓प्येतु  ॥ [46]  
+</details>
+</div>
 
 इति ॥ (अग्नये तन्तुमत इदं॰), इति त्रयाणां त्यागः ॥ अपरं चतुर्गृहीतं गृहीत्वा चतस्रोऽभ्यावर्तिनीर्विग्राहं जुहोति - 
 
-> ॐ अग्नेऽभ्यावर्तिन्नभि न आवर्त स्वायुषा वर्चसा सन्या मेधया प्रजया धनेन स्वाहा ॥ ॐ अग्ने अङ्गिरः शतं ते सन्त्वावृतः सहस्रं त उपावृत्तः । तासां पोषस्य पोषेण पुनर्नो नष्टमाकृधि पुनों रयिमाधि स्वाहा ॥ ॐ पुनरुर्जा निवर्तस्व पुनरग्न इषायुषा । पुनर्नः पाहि विश्वतः स्वाहा ॥ ॐ सह रय्या निवर्तस्वाग्ने पिन्व॑स्व धारया । विश्वस्निया विश्वतस्परि स्वाहा
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/01_AsandyAmukhAgnisthApanam/06_agne-bhyAvartinnabhi_na_A.md">
+अ᳓ग्नेऽभ्यावर्तिन्नभि᳓ न आ᳓ वर्तस्वा᳓युषा व᳓र्चसा सन्या᳓ मेध᳓या प्रज᳓या ध᳓नेन ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ अग्ने" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/01_AsandyAmukhAgnisthApanam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अग्ने</summary>
+
+अ᳓ग्ने [2]  अङ्गिरश्शत᳓न्ते सन्त्वावृ᳓तस्सह᳓स्रन्त उपावृ᳓तः ।  
+
+ता᳓साम्पो᳓षस्य पो᳓षेण पु᳓नर्नो नष्ट᳓मा᳓ कृधि पु᳓नर्नो रयि᳓मा᳓ कृधि ।
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/01_AsandyAmukhAgnisthApanam/08_punarUrjA_ni_vartasva.md">
+पु᳓नरूर्जा᳓ नि᳓ वर्तस्व पु᳓नरग्न इषा᳓युषा ।  
+पु᳓नर्नᳶ पाहि विश्व᳓तः ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ सह\ रय्या" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/01_AsandyAmukhAgnisthApanam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ सह रय्या</summary>
+
+सह᳓ रय्या᳓ नि᳓ वर्तस्वा᳓ग्ने पि᳓न्वस्व धा᳓रया ।  
+विश्व᳓प्स्निया विश्व᳓तस्प᳓रि ।
+</details>
+</div>
 
 इति ॥ (अग्नयेऽभ्यावर्तिन इदं॰), इति चतुर्णां त्यागः ॥ पुनश्चतुर्गृहीतं गृहीत्वा मनस्वतीं जुहोति - 
 
@@ -52,13 +102,22 @@ title = "५४ पुनराधानम्"
 
 इति ॥ (प्रजापतय इदं॰) ॥ अपरं चतुर्गृहीतं गृहीत्वाऽनुख्यां जुहोति - 
 
-> ॐ अन्वग्निरुषसामग्रमख्यदन्वहानि प्रथमो जातवेदाः । अनु सूर्यस्य पुरुत्रा च रश्मीननुद्यावापृथिवी आतनात स्वाहा
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/2_gavAm-ayanAdi/1/235_anv_agnir.md">
+अ᳓न्व् अग्नि᳓र् उष᳓साम् अ᳓ग्रम् अख्यत् ।  
+अ᳓न्व् अ᳓हानि प्रथमो᳓ जात᳓वेदाः ।  
+अ᳓नु सू᳓र्यस्य पुरुत्रा᳓ च रश्मी᳓न् ।   
+अ᳓नु द्या᳓वा-पृथिवी᳓ आ᳓ततान ।
+</div>
 
 इति ॥ (अनूख्याऽग्नय इदं॰) ॥ पुनश्चतुर्ग्रहीतेन प्रायश्चितं जुहोति - 
 
-> ॐ अयाश्चाग्नेऽस्यनभिशस्तीश्च सत्यमित्वमया असि । अयसा मनसा धृतोऽयसा हव्यमूहिषेऽयानो धेहि भेषजँ स्वाहा
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_05/18_ayAshchAgne-syanabhishastIshcha_satyamittvamayA.md">
+अया᳓श्+++(=एतुम् योग्यः, गमनशीलो वा)+++ चाग्ने ऽस्य् अनभिशस्ती᳓श्च+++(=अनवद्यः)+++  
+सत्य᳓म् इ᳓त् त्व᳓म्+++(←स्वरः शोधितः)+++ अया᳓ असि ।  
+अ᳓यसा+++(←अय् + असुँन्)+++ म᳓नसा धृतो᳓  
+अय᳓सा+++(← इण् + असुँन्)+++ हव्य᳓म् ऊहिषे+++(=वहस्व)+++  
+अया᳓ नो धेहि भेषज᳓म् ।।+++(५)+++
+</div>
 
 इति ॥ (अग्नये अयस इदं॰) ॥ पुनश्चतुर्गृहीतेन ज्योतिष्मतीं जुहोति - 
 

@@ -1,6 +1,5 @@
 +++
 title = "१२ रविकल्पः"
-
 +++
 ॥ अथ रविकल्पः ॥ (बो. गृ. शे. सू. ३.८) अथातो रविकल्पं व्याख्यास्यामः - मण्डलं चतुरश्रं वा गोमयेन गोचर्ममात्र स्थण्डिलं कृत्वाऽष्टाचत्वारिंशत्कृत्वो रविवारे ताम्रपात्रे रक्तगन्धं रक्तपुष्पं वा 
 
@@ -151,8 +150,35 @@ title = "१२ रविकल्पः"
 
 इत्यादि नाममन्त्रैर्द्वादश नमस्कारान्कृत्वा, 
 
-> उद्यन्नद्य मित्रमहः । सपत्नान्मे अनीनशः । दिवैनान्विद्युता जहि । निम्रोचन्नधरान्कृधि ॥१॥ उद्यन्नद्य वि नो भज। पिता पुत्रेभ्यो यथा । दीर्घायुत्वस्य हेशिषे । तस्य नो देहि सूर्य ॥२॥ उद्यन्नद्य मित्रमहः । आरोहन्॰ ॥३॥ शुकेषु मे॰ ॥४॥ उद्गादयमादित्यः॰ ॥५॥  
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/06_aiShTikayAjamAnamantrAH/55_udyannadyamitra_mahaH.md">
+उद्य᳓न्नद्य᳓मित्र महः ।  
+सप᳓त्नान्मे अनीनशः ।  
+दि᳓वैनान् विद्यु᳓ता जहि ।  
+निम्रो᳓चन्न᳓धरान्कृधि ॥75॥
+</div>
+
+ ॥१॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ५४\ उद्यन्नद्य\ वि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/7_achChidra-prAyashchittAdi/06_aiShTikayAjamAnamantrAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ५४ उद्यन्नद्य वि</summary>
+
+उद्य᳓न्नद्य᳓ वि᳓ नो भज ।  
+पिता᳓ पुत्रे᳓भ्यो य᳓था ।  
+दीर्घायुत्व᳓स्य हेशिषे ।  
+त᳓स्य नो देहि सूर्य ।  
+</details>
+</div>
+
+ ॥२॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/050/11_udyannadya_mitramaha.md">
+उद्य᳓न्न् अद्य᳓ मित्रमह  
+आरो᳓हन्न् उ᳓त्तरां दि᳓वम्  
+हृद्रोग᳓म् म᳓म सूरिय  
+हरिमा᳓णं च नाशय
+</div>
+
+ ॥३॥ शुकेषु मे॰ ॥४॥ उद्गादयमादित्यः॰ ॥५॥
 
 इत्येतैर्मन्त्रैः प्रार्थयेत् ॥ 
 

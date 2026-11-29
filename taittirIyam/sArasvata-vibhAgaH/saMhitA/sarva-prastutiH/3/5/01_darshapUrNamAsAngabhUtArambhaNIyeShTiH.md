@@ -210,39 +210,11 @@ ________________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/5/01_darshapUrNamAsAngabhUtArambhaNIyeShTiH/04_agnIShomau_prathamau.md">
+</div>
 
-अ᳓ग्नीषोमौ प्रथमौ᳓ वीर्ये᳙ण व᳓सून्रुद्रा᳓नादित्या᳓निह᳓ जिन्वतम् ।   
-माध्यँ᳓ हि᳓ पौर्णमास᳓ञ्जुषे᳓थाम्ब्र᳓ह्मणा वृद्धौ᳓ सुकृते᳓न साता᳓व᳓थास्म᳓भ्यँ सह᳓वीराँ रयि᳓न्नि᳓ यच्छतम् ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-O Agni and Soma, the first in strength,  
-Do ye quicken the Vasus, the Rudras, the Adityas here;  
-Rejoice in him of the full moon in the midst,  
-Ye that are made to grow by holy power, won by good deeds,  
-And allot to us wealth with heroes.
-</details>
-
-<details><summary>मूलम्</summary>
-
-अग्नी॑षोमौ प्रथ॒मौ वी॒र्ये॑ण॒ वसू॑न्रु॒द्राना॑दि॒त्यानि॒ह जि॑न्वतम् ।   
-मा॒ध्यँ हि पौ॑र्णमा॒सञ्जु॒षेथा॒म्ब्रह्म॑णा वृ॒द्धौ सु॑कृ॒तेन॑ सा॒तावथा॒स्मभ्यँ॑ स॒हवी॑राँ र॒यिन्नि य॑च्छतम् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अग्नी॑षोमा॒वित्यग्नी॑-सो॒मौ॒ । प्र॒थ॒मौ । वी॒र्ये॑ण । वसून्॑ । रु॒द्रान् । आ॒दि॒त्यान् । इ॒ह । जि॒न्व॒त॒म् ॥ मा॒ध्यम् । हि । पौ॒र्ण॒मा॒समिति॑ पौर्ण-मा॒सम् । जु॒षेथा॑म् । ब्रह्म॑णा । वृ॒द्धौ । सु॒कृ॒तेनेति॑ सु-कृ॒तेन॑ । सा॒तौ । अथ॑ । अ॒स्मभ्य॒मित्य॒स्म-भ्य॒म् । स॒हवी॑रा॒मिति॑ स॒ह-वी॒रा॒म् । र॒यिम् । नीति॑ । य॒च्छ॒त॒म् ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-हे अग्नीषोमौ युवां प्रथमौ प्रधानौ वीर्येणात्मीयेन बलेन वसून् रुद्रानादित्यान् च इहास्मिन् कर्माणि जिन्वतं प्रीणयतम् । जिवि प्रीणने, इदित्वान्नुम् । माध्यं मध्यभावं सर्वदेवसाधारणं मध्यस्थमित्यर्थः । पौर्णमासं पौर्णमास्यां भवमिदं हविः जुषेथां ततो ब्रह्मणाऽनेन अन्नेन वृद्धौ सुकृतेन शोभनकर्मणा सातौ संसक्तौ । 'सुपमानात्कः' इति सुकृतशब्दोन्तोदात्तः । अथानन्तरमस्मभ्यं सहवीरां विक्रान्तपुरुषसहितां रयिं धनं नियच्छतं नियमेन दत्तम् ॥
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="2" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/5/01_darshapUrNamAsAngabhUtArambhaNIyeShTiH/04_agnIShomau_prathamau.md">
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

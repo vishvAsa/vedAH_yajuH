@@ -22,7 +22,7 @@ title = "२७ द्विपदाद्य्-उपधानम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ इमानुकं भुवना</summary>
 
 इमा᳓नुकं भु᳓वना सीषधेम ।  
 इ᳓न्द्रश्च वि᳓श्वे च देवाः᳓ ।
@@ -337,7 +337,7 @@ Last uns mit Indra und den Göttern allen nun diese Welten recht zum Heile förd
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ यज्ञञ्च</summary>
 
 यज्ञ᳓ञ्च नस्तन्व᳓ञ्च प्रजा᳓ञ्च ।  
 आदित्यै᳓रि᳓न्द्रस्सह᳓ सीषधातु ।
@@ -385,7 +385,7 @@ Last uns mit Indra und den Göttern allen nun diese Welten recht zum Heile förd
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ आदित्यैरिन्द्रस्सगणो</summary>
 
 आदित्यै᳓रि᳓न्द्रस्स᳓गणो मरु᳓द्भिः ।  
 अस्मा᳓कं भूत्वविता᳓ तनू᳓नाम् ।
@@ -628,7 +628,7 @@ Geschart mit den Aditja's und den Marut's mög' Indra sein der Schützer unsrer 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (5/13 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ आप्लवस्व (5/13 व्यत्यस्त-स्वराः)</summary>
 
 आ᳓प्लवस्व प्र᳓प्लवस्व ।  
 आ᳓ण्डी भव जमा᳓मु᳓हुः ।  
@@ -689,7 +689,7 @@ Geschart mit den Aditja's und den Marut's mög' Indra sein der Schützer unsrer 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (3/15 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ मरीचयः (3/15 व्यत्यस्त-स्वराः)</summary>
 
 म᳓रीचयः स्वायम्भुवाः᳓ ।  
 ये᳓ [[शरीरा᳓ण्यकल्पयन्|श᳓रीराण्य᳓कल्पयन्]] ।  
@@ -750,7 +750,7 @@ Geschart mit den Aditja's und den Marut's mög' Indra sein der Schützer unsrer 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ उत्तिष्ठत मा</summary>
 
 उ᳓त्तिष्ठत मा᳓ स्वप्त ।  
 अग्नि᳓मिच्छध्वं भा᳓रताः ।  
@@ -808,7 +808,7 @@ Geschart mit den Aditja's und den Marut's mög' Indra sein der Schützer unsrer 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ युवा सुवासाः</summary>
 
 यु᳓वा सुवा᳓साः ।
 </details>
@@ -846,7 +846,7 @@ Geschart mit den Aditja's und den Marut's mög' Indra sein der Schützer unsrer 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (2/12 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ अष्टाचक्रा (2/12 व्यत्यस्त-स्वराः)</summary>
 
 अष्टा᳓चक्रा न᳓वद्वारा । [114]  
 देवा᳓नां पू᳓रयोध्या᳓ ।  
@@ -901,7 +901,7 @@ The fort of Gods, impregnable, with circles eight and portals nine, Contains a g
 अ॒ष्टाऽच॑क्रा। नव॑ऽद्वारा। दे॒वाना॑म्। पूः। अ॒यो॒ध्या। तस्या॑म्। हि॒र॒ण्ययः॑। कोशः॑। स्वः॒ऽगः। ज्योति॑षा। आऽवृ॑तः। २.३१।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम् - 2/12 व्यत्यस्त-स्वराः)</summary>
 
 - अष्टा᳓-चक्रा (*AV*-1/2, बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - न᳓व-द्वारा (*AV*-1/2, न᳓व (*MW*), बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
@@ -915,21 +915,6 @@ The fort of Gods, impregnable, with circles eight and portals nine, Contains a g
 - लोकः᳓ (*TS*-47/676, *RV*-1/31, *TB*-27/252, *TK*-5/63, *AV*-18/191, *SB-M*-220/1215, *SB-K*-220/1158, *VS-M*-5/31, *VS-K*-5/39, *KS*-2/47, *MS*-60/486)
 - ज्यो᳓तिषा (*TS*-27/199, *RV*-34/148, *TB*-3/50, *AV*-13/66, *SB-M*-25/173, *SB-K*-24/174, *VS-M*-8/23, *VS-K*-12/53, *KS*-8/20, *MS*-25/134)
 - आ᳓वृतः (*TS*-0/1, *RV*-2/8, *AV*-4/18, *SB-M*-0/1, *MS*-0/1, ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, उणादिप्रत्ययस्वरः)
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
-
-- अष्टा᳓-चक्रा (*AV*-1/2)
-- न᳓व-द्वारा (*AV*-1/2)
-- देवा᳓णाम् (*MW* ŚBr., *Macdonell*, *Lanman*)
-- पूः᳓ (*TS*-1, *RV*-5, *TB*-1, *AV*-1, *SB-M*-3/4, *SB-K*-3/4, *MS*-2/3)
-- अयोध्या᳓ (*AV*-1/4, *MS*-0/1)
-- त᳓स्याम् (*TS*-9/4765, *RV*-2/3136, *TB*-4/2598, *TK*-0/357, *AV*-7/3165, *SB-M*-57/20461, *SB-K*-52/20301, *VS-M*-2/780, *VS-K*-4/650, *KS*-1/996, *MS*-11/5417)
-- हिरण्य᳓यः (*TS*-1/2, *RV*-10/44, *TB*-0/2, *AV*-12/26, *SB-M*-1, *SB-K*-1, *VS-M*-2/3, *VS-K*-2/3, *KS*-1, *MS*-3/5)
-- को᳓शः (*TS*-1, *RV*-4, *AV*-4, *SB-M*-1, *SB-K*-1, *MS*-1)
-- स्वर्गः᳓ (*RV*-0/1, *TK*-9/81, *AV*-16/49, *SB-M*-47/236, *SB-K*-57/250, *VS-M*-0/10, *VS-K*-0/11, *KS*-1/8, *MS*-18/137)
-- ज्यो᳓तिषा (*TS*-27/201, *RV*-34/148, *TB*-5/58, *TK*-1/5, *AV*-13/66, *SB-M*-25/173, *SB-K*-25/175, *VS-M*-16/72, *VS-K*-12/80, *KS*-6/12, *MS*-24/124)
-- वृतः᳓ (*TS*-0/1, *RV*-3/11, *TB*-0/3, *AV*-0/2, *SB-M*-8/11, *SB-K*-8/13, *VS-M*-0/3, *VS-K*-0/3, *MS*-1/5)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -987,7 +972,7 @@ The fort of Gods, impregnable, with circles eight and portals nine, Contains a g
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (7/17 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ यो वै (7/17 व्यत्यस्त-स्वराः)</summary>
 
 यो᳓ वै᳓ तां᳓ ब्र᳓ह्मणो वे᳓द ।  
 अमृ᳓तेनावृतां᳓ पुरी᳓म् ।  
@@ -1050,7 +1035,7 @@ The fort of Gods, impregnable, with circles eight and portals nine, Contains a g
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (2/10 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० विभ्राजमानाँ (2/10 व्यत्यस्त-स्वराः)</summary>
 
 विभ्रा᳓जमानाँ ह᳓रिणीम् ।  
 यश᳓सा संपरी᳓वृताम् ।  
@@ -1110,7 +1095,7 @@ The fort of Gods, impregnable, with circles eight and portals nine, Contains a g
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (7/15 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ पराङेत्यज्यामयी (7/15 व्यत्यस्त-स्वराः)</summary>
 
 प᳓राङेत्यज्यामयी᳓ ।  
 प᳓राङेत्यनाशकी᳓ ।  
@@ -1171,7 +1156,7 @@ The fort of Gods, impregnable, with circles eight and portals nine, Contains a g
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (1/16 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ यत्कुमारी (1/16 व्यत्यस्त-स्वराः)</summary>
 
 य᳓त्कुमारी᳓ मन्द्र᳓यते ।  
 [[यद्योषि᳓द्य᳓त्पतिव्र᳓ता|य᳓द्योषि᳓द्य᳓त्पतिव्र᳓ता]] ।  
@@ -1308,7 +1293,7 @@ The fort of Gods, impregnable, with circles eight and portals nine, Contains a g
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (6/13 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ सिकता इव (6/13 व्यत्यस्त-स्वराः)</summary>
 
 सि᳓कता इव [[सय्ँय᳓न्ति|सय्ँ᳓यन्ति]] ।  
 रश्मि᳓भिस्समुदी᳓रिताः ।  
@@ -1369,7 +1354,7 @@ The fort of Gods, impregnable, with circles eight and portals nine, Contains a g
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ अपेत वीत</summary>
 
 अ᳓पेत वी᳓त वि᳓ च सर्पता᳓तः ।  
 ये᳓ऽत्र स्थ᳓ पुराणा᳓ ये᳓ च नू᳓तनाः ।  
@@ -1440,7 +1425,7 @@ The fort of Gods, impregnable, with circles eight and portals nine, Contains a g
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (3/15 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ नृमुणन्तु (3/15 व्यत्यस्त-स्वराः)</summary>
 
 नृ᳓मुणन्तु [[नृपात्व᳓र्यः|नृ᳓पात्वर्यः᳓]] ।  
 [[अकृष्टा᳓|अ᳓कृष्टा]] ये᳓ च कृ᳓ष्टजाः ।  
@@ -1501,7 +1486,7 @@ The fort of Gods, impregnable, with circles eight and portals nine, Contains a g
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (2/11 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ रेतःपीता (2/11 व्यत्यस्त-स्वराः)</summary>
 
 रे᳓तःपीता आ᳓ण्डपीताः ।  
 अ᳓ड्गारेषु च ये᳓ हुताः᳓ ।  
@@ -1558,7 +1543,7 @@ The fort of Gods, impregnable, with circles eight and portals nine, Contains a g
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ शतमिन्नु शरदः</summary>
 
 शत᳓मि᳓न्नु᳓ शर᳓दः ।  
 [118]
@@ -1610,7 +1595,7 @@ The fort of Gods, impregnable, with circles eight and portals nine, Contains a g
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (3/14 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ अदो यद्ब्रह्म (3/14 व्यत्यस्त-स्वराः)</summary>
 
 [[अ᳓दो|अदो᳓]] य᳓द्ब्र᳓ह्म विलब᳓म् ।  
 पितृणा᳓ञ्च यम᳓स्य च ।  
@@ -1670,7 +1655,7 @@ The fort of Gods, impregnable, with circles eight and portals nine, Contains a g
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (8/18 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० कामप्रयवणम्मे (8/18 व्यत्यस्त-स्वराः)</summary>
 
 कामप्रय᳓वणम्मे अस्तु ।  
 स᳓ ह्ये᳙वा᳓स्मि सनात᳓नः ।  

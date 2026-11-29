@@ -23,6 +23,11 @@ title = "०९ रुद्रसूक्तम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+May we propagate, O Rudra, through offspring!
+</details>
+
 <details><summary>मूलम्</summary>
 
 परि॑ णो रु॒द्रस्य॑ हे॒तिस्स्तु॒हि श्रु॒तम् ।   
@@ -46,6 +51,14 @@ title = "०९ रुद्रसूक्तम्"
 </details>
 
 </div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Thus, O tawny, wise bull,
+</details>
+</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -119,10 +132,10 @@ Unstring your stiff [bows] away from our patrons; O bountiful one, be gracious t
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
 - प᳓रि (*MS*-238, *TS*-222, *RV*-506, *TB*-117, *TK*-1, *AV*-297, *SB-M*-446, *SB-K*-390, *VS-M*-84, *VS-K*-77)
-- णः (*MS*-17, *TS*-4, *TB*-7, *SB-M*-3, *VS-K*-5)
+- नः (अनुदात्तम्, पा॰ ८.१.१८, णत्वम् पा॰ ८.४.२७, *MS*-17, *TS*-4, *TB*-7, *SB-M*-3, *VS-K*-5)
 - रुद्र᳓स्य (*MS*-10/168, *TS*-11/161, *RV*-17/99, *TB*-8/78, *TK*-0/2, *AV*-9/44, *SB-M*-6/110, *SB-K*-5/118, *VS-M*-3/53, *VS-K*-2/59)
 - हेतिः᳓ (*MS*-8/21, *TS*-9/24, *RV*-6/17, *TB*-3, *AV*-19/28, *SB-M*-10/29, *SB-K*-8/30, *VS-M*-7/18, *VS-K*-6/23)
-- वृ᳓णक्तु (मूल-पाठः)
+- वृणक्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-4, *RV*-8, *VS-M*-2)
 - प᳓रि (*MS*-238, *TS*-222, *RV*-506, *TB*-117, *TK*-1, *AV*-297, *SB-M*-446, *SB-K*-390, *VS-M*-84, *VS-K*-77)
 - त्वेष᳓स्य (*MS*-2/7, *TS*-1/6, *RV*-2/41, *TB*-0/6, *TK*-0/1, *AV*-0/4, *SB-M*-0/6, *SB-K*-0/7, *VS-M*-1/7, *VS-K*-1/4)
 - दुः-मतिः᳓ (*MS*-1/4, *TS*-1/6, *RV*-7/25, *TB*-0/1, *AV*-0/1, *SB-M*-0/2, *SB-K*-0/2, *VS-M*-1/4, *VS-K*-1/4)
@@ -134,7 +147,7 @@ Unstring your stiff [bows] away from our patrons; O bountiful one, be gracious t
 - मीढ्वः (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *RV*-7, *AV*-1)
 - तोका᳓य (*MS*-8/15, *TS*-4/7, *RV*-22/61, *TB*-7/10, *AV*-1/7, *SB-M*-0/2, *SB-K*-0/3, *VS-M*-1/6, *VS-K*-1/10)
 - त᳓नयाय (*MS*-7/12, *TS*-2/5, *RV*-18/67, *TB*-6/9, *AV*-1, *SB-M*-0/1, *SB-K*-0/1, *VS-M*-1/5, *VS-K*-1/5)
-- मूड (मूल-पाठः)
+- मृड (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-8, *RV*-25, *VS-M*-3, काठके मूड)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -620,6 +633,14 @@ Sing' dem berühmten, jungen Wagenkämpfer, der kräftig angreift, wie ein grimm
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+be one who hears our calls here, O Rudra!
+</details>
+</details>
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -634,6 +655,11 @@ Sing' dem berühmten, jungen Wagenkämpfer, der kräftig angreift, wie ein grimm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May we, rich in heroes,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -758,6 +784,14 @@ And approach us bearing the spear [4].
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+speak loudly in the assembly!
+</details>
+</details>
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -769,6 +803,11 @@ And approach us bearing the spear [4].
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+“May the weapon of Rudra avoid us...”, “Praise the renowned...”,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -916,11 +955,6 @@ vidhatáḥ ← √vidh- (root)
 
 त्वम् । अ॒ग्ने॒ । रु॒द्रः । असु॑रः । म॒हः । दि॒वः । त्वम् । शर्धः॑ । मारु॑तम् । पृ॒क्षः । ई॒शि॒षे॒ ॥   
 त्वम् । वातैः॑ । अ॒रु॒णैः । या॒सि॒ । श॒ङ्ग॒य इति॑ शम्-ग॒यः । त्वम् । पू॒षा । वि॒ध॒त इति॑ वि-ध॒तः । पा॒सि॒ । नु । त्मना॑ ॥ 2B ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-काठकम्)</summary>
-
-त्व᳓म् । अग्ने । रुद्रः᳓ । अ᳓सुरः । महः᳓ । दिवः᳓ । त्व᳓म् । श᳓र्धः । मा᳓रुतम् । पृक्षः᳓ । ईशिषे । त्व᳓म् । वा᳓तैः । अरुणैः᳓ । यासि । शम्-गयः᳓ । त्व᳓म् । पूषा᳓ । वि-धतः᳓ । पासि । नु᳓ । त्म᳓ना ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1205,6 +1239,14 @@ Und Rudra bist du, des erhabnen Himmels Geist, die Marutschar, o Agni, Labung wo
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+“O most bountiful...”, “Worthy you bear...”,
+</details>
+</details>
+
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/003/01_A_vo.md">
 
 <details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
@@ -1318,13 +1360,13 @@ kr̥ṇudhvam ← √kr̥- (root)
 एति॑ । वः॒ । राजा॑नम् । अ॒ध्व॒रस्य॑ । रु॒द्रम् । होता॑रम् । स॒त्य॒यज॒मिति॑ सत्य-यज॑म् । रोद॑स्योः ॥ अ॒ग्निम् । पु॒रा । त॒न॒यि॒त्नोः । अ॒चित्ता॑त् । हिर॑ण्यरूप॒मिति॒ हिर॑ण्य-रू॒प॒म् । अव॑से । कृ॒णु॒ध्व॒म् ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/16 व्यत्यस्त-स्वराः)</summary>
 
 - आ᳓ (*MS*-1274, *TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-464, *VS-K*-414)
 - वः (अनुदात्तम्, पा॰ ८.१.१८, *MS*-231, *TS*-190, *RV*-565, *TB*-51, *TK*-6, *AV*-273, *SB-M*-143, *SB-K*-148, *VS-M*-114, *VS-K*-70)
 - राजानम् → **रा᳓जानम्** (स्वर-लोपः, *MS*-13/60, *TS*-14/48, *RV*-22/151, *TB*-14/63, *TK*-2, *AV*-6/78, *SB-M*-57/175, *SB-K*-34/139, *VS-M*-5/27, *VS-K*-5/29)
 - अध्वर᳓स्य (*MS*-4/44, *TS*-3/27, *RV*-19/196, *TB*-3/25, *TK*-0/2, *AV*-0/22, *SB-M*-22/71, *SB-K*-22/68, *VS-M*-1/29, *VS-K*-1/22)
-- रुद्र᳓ (*MS*-104, *TS*-2/4, *RV*-43, *TB*-44, *TK*-2, *AV*-28, *SB-M*-1/5, *SB-K*-86, *VS-M*-34, *VS-K*-39)
+- रुद्र (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-104, *TS*-2/4, *RV*-43, *TB*-44, *TK*-2, *AV*-28, *SB-M*-1/5, *SB-K*-86, *VS-M*-34, *VS-K*-39)
 - हो᳓तारम् (*MS*-13/112, *TS*-10/63, *RV*-62/244, *TB*-9/136, *TK*-1/8, *AV*-6/28, *SB-M*-18/211, *SB-K*-19/211, *VS-M*-6/73, *VS-K*-6/60)
 - सत्य-य᳓जम् (*MS*-1, *TS*-1, *RV*-2)
 - रो᳓दस्योः (*MS*-3/25, *TS*-3/18, *RV*-20/207, *TB*-0/6, *TK*-0/1, *AV*-0/28, *SB-M*-1/9, *SB-K*-1/9, *VS-M*-2/15, *VS-K*-2/16)
@@ -1960,6 +2002,15 @@ Dem Gott mit starkem Bogen, schnellen Pfeilen bringt, dem unumschränkten Herrsc
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+These songs to Rudra of the firm bow,  
+of swift arrows, the self-ruling god,
+</details>
+</details>
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -1977,6 +2028,11 @@ Dem Gott mit starkem Bogen, schnellen Pfeilen bringt, dem unumschränkten Herrsc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+unconquerable, overpowering, the bountiful,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2008,6 +2064,11 @@ Dem Gott mit starkem Bogen, schnellen Pfeilen bringt, dem unumschränkten Herrsc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+of sharp weapons—bring them and hear!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2439,6 +2500,15 @@ Als würd'ger trägst du deinen Pfeil und Bogen, als würd'ger hehren reichgezie
 
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Drive far away hatred from us, drive away distress,  
+drive away the diseases in every direction!
+</details>
+</details>
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -2490,16 +2560,15 @@ do not, in anger, slay our heroes, O Rudra; bearing oblations, with reverence le
 - नः (अनुदात्तम्, पा॰ ८.१.१८, *MS*-616, *TS*-587, *RV*-2404, *TB*-203, *TK*-14, *AV*-1014, *SB-M*-517, *SB-K*-533, *VS-M*-441, *VS-K*-382)
 - गो᳓षु (*MS*-12/149, *TS*-6/108, *RV*-43/521, *TB*-5/76, *AV*-36/195, *SB-M*-5/168, *SB-K*-3/149, *VS-M*-5/67, *VS-K*-5/67)
 - मा᳓ (*Whitney*, *MS*-238, *TS*-205, *RV*-389, *TB*-111, *TK*-16, *AV*-415, *SB-M*-206, *SB-K*-183, *VS-M*-146, *VS-K*-110)
-- न (समानान्तर-पाठः (TS), *MS*-92, *TS*-79, *TB*-28, *TK*-3, *AV*-5, *SB-K*-1, *VS-M*-2, *VS-K*-48)
-- उ (अनुदात्तम्, पा॰ ८.१.१८, *MS*-201, *TS*-96, *RV*-510, *TB*-121, *TK*-49, *AV*-215, *SB-M*-1841, *SB-K*-2028, *VS-K*-6)
+- नः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-587, *RV*-2404)
 - अ᳓श्वेषु (*MS*-3/117, *TS*-4/126, *RV*-8/226, *TB*-4/167, *AV*-12/76, *SB-M*-1/262, *SB-K*-1/255, *VS-M*-4/56, *VS-K*-4/52)
-- रीरिषः (समानान्तर-पाठः (TS), *MS*-2, *TS*-5, *TB*-2, *AV*-1, *VS-M*-3, *VS-K*-3)
+- रीरिषः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, समानान्तर-पाठः (TS), *MS*-2, *TS*-5, *TB*-2, *AV*-1, *VS-M*-3, *VS-K*-3)
 - वीरा᳓न् (*MS*-4/36, *TS*-3/20, *RV*-19/119, *TB*-2/25, *AV*-4/66, *SB-M*-6/28, *SB-K*-9/32, *VS-M*-3/19, *VS-K*-2/17)
 - मा᳓ (*Whitney*, *MS*-238, *TS*-205, *RV*-389, *TB*-111, *TK*-16, *AV*-415, *SB-M*-206, *SB-K*-183, *VS-M*-146, *VS-K*-110)
 - नः (अनुदात्तम्, पा॰ ८.१.१८, *MS*-616, *TS*-587, *RV*-2404, *TB*-203, *TK*-14, *AV*-1014, *SB-M*-517, *SB-K*-533, *VS-M*-441, *VS-K*-382)
-- रु᳓द्र (*MS*-5, *TS*-1, *RV*-1/3, *TB*-1, *TK*-1, *AV*-1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
+- रुद्र (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-5, *TS*-1, *RV*-1/3, *TB*-1, *TK*-1, *AV*-1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
 - भामितः᳓ (*MS*-1, *TS*-3, *RV*-1)
-- वधीः (समानान्तर-पाठः (TS), *MS*-5, *TS*-6, *RV*-7, *AV*-5, *VS-M*-2, *VS-K*-2)
+- वधीः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, समानान्तर-पाठः (TS), *MS*-5, *TS*-6, *RV*-7, *AV*-5, *VS-M*-2, *VS-K*-2)
 - हवि᳓ष्मन्तः (*MS*-2, *TS*-3, *RV*-18/20, *TB*-2, *AV*-2/4, *SB-M*-5/6, *SB-K*-5, *VS-M*-1, *VS-K*-1)
 - न᳓मसा (*MS*-16/313, *TS*-7/315, *RV*-83/182, *TB*-8/60, *TK*-0/4, *AV*-12/248, *SB-M*-0/105, *SB-K*-0/102, *VS-M*-5/244, *VS-K*-5/168)
 - विधेम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-29, *TS*-29, *RV*-28, *TB*-2, *TK*-2, *AV*-20, *SB-M*-11, *SB-K*-11, *VS-M*-18, *VS-K*-19)
@@ -2652,11 +2721,6 @@ rudra ← rudrá- (nominal stem)
 
 आ । ते॒ । पि॒तः॒ । म॒रु॒ता॒म् । सु॒म्नम् । ए॒तु॒ । मा । नः॒ । सूर्य॑स्य । स॒म्ऽदृशः॑ । यु॒यो॒थाः॒ ।  
 अ॒भि । नः॒ । वी॒रः । अर्व॑ति । क्ष॒मे॒त॒ । प्र । जा॒ये॒म॒हि॒ । रु॒द्र॒ । प्र॒ऽजाभिः॑ ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-आ᳓ । ते । पितः । मरुताम् । सुम्न᳓म् । एतु । मा᳓ । नः । सू᳓र्यस्य । सम्-दृ᳓शः । युयोथाः । अभि᳓ । नः । वीरः᳓ । अ᳓र्वति । क्षमेत । प्र᳓ । जायेमहि । रुद्र । प्र-जा᳓भिः ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -2912,6 +2976,15 @@ Es nahe deine Huld, o Marut-Vater, nicht halte fern uns von der Sonne Anblick; D
 </details>
 </details>
 </div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May your favor come, O father of the Maruts!  
+Do not separate us from the sight of the sun!
+</details>
+</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3296,5 +3369,13 @@ Als solcher dich, o brauner Stier, erweisend, der nicht, o Gott, du zürnest, no
 </details>
 </details>
 </div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May our hero hold his own upon his steed!
+</details>
+</details>
 </details>
 </div>

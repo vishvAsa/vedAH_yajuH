@@ -15,7 +15,7 @@ title = "०८ नम॑ इरि॒ण्या॑य"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ नम इरिण्याय</summary>
 
 न᳓म इरिण्या᳙य च
 </details>
@@ -45,7 +45,7 @@ Homage to him in the cleft,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ प्रपथ्याय च</summary>
 
 प्रपथ्या᳙य च +++(नमः)+++॥
 </details>
@@ -81,7 +81,7 @@ and to him in the distance.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ नम किँशिलाय</summary>
 
 न᳓मᳵ किँशिला᳓य च
 </details>
@@ -109,7 +109,7 @@ Homage to him dwelling in the stony,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ क्षयणाय च</summary>
 
 क्ष᳓यणाय च +++(नमः)+++।
 </details>
@@ -145,7 +145,7 @@ and to him in habitable places.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ नम कपर्दिने</summary>
 
 न᳓मᳵ कपर्दि᳓ने च
 </details>
@@ -173,7 +173,7 @@ Homage to him of braided hair,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ पुलस्तये च</summary>
 
 पुलस्त᳓ये च  +++(नमः)+++।
 </details>
@@ -209,7 +209,7 @@ and to him of plain hair.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ नमो गोष्ठ्याय</summary>
 
 न᳓मो  गो᳓ष्ठ्याय च
 </details>
@@ -237,7 +237,7 @@ Homage to him who dwelleth in the cowshed,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ गृह्याय च</summary>
 
 गृ᳓ह्याय च +++(नमः)+++।
 </details>
@@ -273,7 +273,7 @@ and to him of the house.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ नमस्तल्प्याय च</summary>
 
 न᳓मस्त᳓ल्प्याय च
 </details>
@@ -301,7 +301,7 @@ Homage to him of the bed,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० गेह्याय च</summary>
 
 गे᳓ह्याय च +++(नमः)+++।
 </details>
@@ -337,7 +337,7 @@ and to him of the dwelling.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ नम काट्याय</summary>
 
 न᳓मᳵ काट्या᳙य च
 </details>
@@ -365,7 +365,7 @@ Homage to him of the hole,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ गह्वरेष्ठाय च</summary>
 
 गह्वरेष्ठा᳓य च +++(नमः)+++।
 </details>
@@ -401,7 +401,7 @@ and to him of the abyss.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ नमो ह्रदय्याय</summary>
 
 न᳓मो ह्रदय्या᳙य च
 </details>
@@ -430,7 +430,7 @@ Homage to him of the lake,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ निवेष्प्याय च</summary>
 
 निवेष्प्या᳙य च +++(नमः)+++ ।
 </details>
@@ -467,7 +467,7 @@ and to him of the whirlpool.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ नम पाँसव्याय</summary>
 
 न᳓मᳶ पाँसव्या᳙य च ।
 </details>
@@ -495,7 +495,7 @@ Homage to him of the dust,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ रजस्याय च</summary>
 
 रजस्या᳙य च  +++(नमः)+++ ।
 </details>
@@ -531,7 +531,7 @@ and to him of the mist.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ नमश्शुष्क्याय च</summary>
 
 न᳓मश्शु᳓ष्क्याय च
 </details>
@@ -559,7 +559,7 @@ Homage to him of the dry,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ हरित्याय च</summary>
 
 हरित्या᳙य च +++(नमः)+++
 </details>
@@ -595,7 +595,7 @@ and to him of the green.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ नमो लोप्याय</summary>
 
 न᳓मो  लो᳓प्याय च
 </details>
@@ -623,7 +623,7 @@ Homage to him of the copse,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० उलप्याय च</summary>
 
 उलप्या᳙य च +++(नमः)+++।
 </details>
@@ -659,7 +659,7 @@ and to him of the grass.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ नम ऊर्व्याय</summary>
 
 न᳓म ऊर्व्या᳙य च
 </details>
@@ -687,7 +687,7 @@ Homage to him in the earth,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ सूर्म्याय च</summary>
 
 सूर्म्या᳙य च +++(नमः)+++।
 </details>
@@ -723,7 +723,7 @@ and to him in the gully.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ नम पर्ण्याय</summary>
 
 न᳓मᳶ पर्ण्या᳙य च ।
 </details>
@@ -751,7 +751,7 @@ Homage to him of the leaf,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ पर्णशद्याय च</summary>
 
 पर्णशद्या᳙य च  +++(नमः)+++
 </details>
@@ -788,7 +788,7 @@ and to him of the leaf-fall.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ नमोऽपगुरमाणाय च</summary>
 
 न᳓मोऽपगुर᳓माणाय च।
 </details>
@@ -816,7 +816,7 @@ Homage to him who growleth,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ अभिघ्नते च</summary>
 
 अभिघ्नते᳓ च +++(नमः)+++।
 </details>
@@ -852,7 +852,7 @@ and to him who smiteth away.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ नम आक्खिदते</summary>
 
 न᳓म आक्खिदते᳓ च  
 </details>
@@ -880,7 +880,7 @@ Homage to him who draggeth,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ प्रक्खिदते च</summary>
 
 प्रक्खिदते᳓ च  +++(नमः)+++।  
 </details>
@@ -908,7 +908,7 @@ and to him who repelleth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ नमो व</summary>
 
 न᳓मो वᳵ किरिके᳓भ्यो देवा᳓नाँ हृ᳓दयेभ्यः ।  
 </details>
@@ -936,7 +936,7 @@ Homage to you, sparkling hearts of the gods.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० नमो</summary>
 
 न᳓मो विक्षीणके᳓भ्यः ।  
 </details>
@@ -964,7 +964,7 @@ Homage to the destroyed.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ नमो</summary>
 
 न᳓मो विचिन्वत्के᳓भ्यः ।  
 </details>
@@ -992,7 +992,7 @@ Homage to the intelligent.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ नम आनिर्हतेभ्यः</summary>
 
 न᳓म आनिर्हते᳓भ्यः ।  
 </details>
@@ -1020,7 +1020,7 @@ Homage to the unconquerable.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ नम आमीवत्केभ्यः</summary>
 
 न᳓म आमीवत्के᳓भ्यः ॥  
 </details>

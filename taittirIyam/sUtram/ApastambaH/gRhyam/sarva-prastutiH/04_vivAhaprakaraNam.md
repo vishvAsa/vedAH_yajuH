@@ -3142,8 +3142,8 @@ ___________
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_07/15_ayanno_devassavitA.md">
 <details open><summary><h2>१५ अयन्नो देवस्सविता ...{Loading}...</h2></summary>
 
-+++(वाह!)+++ [[अय᳓न्|अ᳓यन्]] नो देव᳓स् सविता᳓ बृ᳓हस्प᳓तिर्  
-[[इन्द्राग्नी᳓|इ᳓न्द्राग्नी᳓]] मित्रा᳓व᳓रुणा स्वस्त᳓ये ।  
++++(वाह!)+++ अय᳓न् नो देव᳓स् सविता᳓ बृ᳓हस्प᳓तिर्  
+इन्द्राग्नी᳓ मित्रा᳓व᳓रुणा स्वस्त᳓ये ।  
 त्व᳓ष्टा वि᳓ष्णुः प्रज᳓या **सँरराणः᳓**+++(=सन्ददानः)+++  
 का᳓म+++(य्)+++ **आ᳓यातं** का᳓माय त्वा **वि᳓मुञ्चतु** ॥ (7)
 
@@ -7425,7 +7425,7 @@ Prajāpati, the firstborn of truth, possessing a thousand abodes, may he enjoy o
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ०१ अग्ने व्रतपते!</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अ᳓ग्ने व्रतपते!
 </details>
@@ -7492,7 +7492,7 @@ I will follow the rules; may I do so; may that be increased.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ०२ वायो व्रतपते</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वा᳓यो व्रतपते
 </details>
@@ -7546,7 +7546,7 @@ I will follow the rules; may I do so; may that be increased.
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ०३ आदित्य व्रतपते</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आ᳓दित्य व्रतपते
 </details>
@@ -7595,7 +7595,7 @@ I will follow the rules; may I do so; may that be increased.
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ०४ व्रतानाव्व्ँरतपते</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्रता᳓नाव्व्ँरतपते
 </details>
@@ -7676,7 +7676,7 @@ I will follow the rules; may I do so; may that be increased.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ०१ आ नो</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आ᳓ नो वि᳓श्वे +++(अभि=)+++अ᳓स्क्रा **ऽऽगमन्तु** देवाः᳓ ।  
 मित्रो᳓ अर्यमा᳓ व᳓रुणस् स-जो᳓षाः ।   
@@ -8101,7 +8101,7 @@ Vereinigt mögen alle Götter kommen, Arjaman, Mitra, Varuna gemeinsam, Damit si
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ०२ शन् नो</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श᳓न् नो देवा᳓ विश्व᳓-देवा **भवन्तु** ।  
 शँ᳓ स᳓रस्वती सह᳓ धीभि᳓र् अस्तु ॥ 42 ॥  
@@ -8225,11 +8225,6 @@ pā́rthivāḥ ← pā́rthiva- (nominal stem)
 
 शम् । नः॒ । दे॒वाः । वि॒श्वऽदे॑वाः । भ॒व॒न्तु॒ । शम् । सर॑स्वती । स॒ह । धी॒भिः । अ॒स्तु॒ ।  
 शम् । अ॒भि॒ऽसाचः॑ । शम् । ऊं॒ इति॑ । रा॒ति॒ऽसाचः॑ । शम् । नः॒ । दि॒व्याः । पार्थि॑वाः । शम् । नः॒ । अप्याः॑ ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-श᳓न्नः । देवाः᳓ । विश्व᳓-देवाः । भवन्तु । श᳓म् । स᳓रस्वती । सह᳓ । धीभिः᳓ । अस्तु । श᳓म् । अभिषा᳓ । चः । श᳓मु । राति-षा᳓चः । श᳓न्नः । दिव्याः᳓ । पा᳓र्थिवाः । श᳓न्नः । अ᳓प्याः ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -8484,17 +8479,6 @@ Uns sein zum Heil der Götterallheit Götter, Sarasvati mit Göttinnen der Andac
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-may Sarasvatī together with prayers bring peace.
-
-Peace from those who attend \[us\], peace from the bestowers of gifts!  
-Peace to us from the heavenly, the earthly, and the watery!
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -8503,7 +8487,7 @@ Peace to us from the heavenly, the earthly, and the watery!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ०३ ये सवितुस्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये᳓ सवितु᳓स् सत्य᳓-**सवस्य** वि᳓श्वे ।     
 मित्र᳓स्य व्रते᳓ व᳓रुणस्य देवाः᳓ ।  
@@ -8817,17 +8801,6 @@ Ihr Götter alle, die ihr in dem Gesetz des wahrhaft belebenden Savitar und des 
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Those all-gods who are in the ordinance of Savitṛ of true impulsion,  
-of Mitra, and of Varuṇa,  
-do you place in us good fortune, possessions rich in heroes and cattle,  
-and diverse wealth!
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -8836,7 +8809,7 @@ and diverse wealth!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ०४ अग्ने याहि</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अ᳓ग्ने **याहि᳓** दूत्यव्ँ᳙ वा᳓ **ऽरिषेण्यः** ।  
 देवाँ᳓ अ᳓च्छा ब्रह्म-कृ᳓ता गणे᳓न ।  
@@ -9182,17 +9155,6 @@ Geh aus auf Botschaft, Agni, säume nimmer, hin zu den Göttern mit der Schar de
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-O Agni, go as an envoy, you who are worthy to be chosen,  
-toward the gods with the host that performs the brahman!  
-Worship Sarasvatī, the Maruts, the Aśvins, the Waters,  
-and all the gods, for the bestowing of treasures!
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -9201,7 +9163,7 @@ and all the gods, for the bestowing of treasures!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ०५ द्यौ पित</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्यौᳶ᳓ पितᳶ पृ᳓थिवि मा᳓तर् अ᳓-ध्रुक+++(←द्रुह्)+++ ।  
 अ᳓ग्ने भ्रातर् वसवो **मृड᳓ता** नः ।  
@@ -9549,19 +9511,6 @@ O Vater Himmel, treue Mutter Erde, o Bruder Agni, seid uns hold, ihr guten, Adit
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-O Father Heaven, O Mother Earth, who do not deceive,  
-O brother Agni, O Vasus, be gracious to us!  
-All you Ādityas, harmonious with Aditi,  
-extend abundant protection to us!  
-O all-gods, hear this call of mine,  
-you who are in the midspace and you who abide in heaven,
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -9570,7 +9519,7 @@ you who are in the midspace and you who abide in heaven,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ०६ विश्वे देवाश्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वि᳓श्वे देवाश् **शृणुते᳓मँ᳓ ह᳓वम्** मे ।   
 ये᳓ अन्त᳓रिक्षे य᳓ उ᳓प द्य᳓वि ष्ठ᳓ ।  
@@ -10096,15 +10045,6 @@ Ihr Götter alle, höret hier mein Rufen, die ihr im Himmel und in weiter Luft s
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-you whose tongue is Agni, and who are worthy of worship;  
-seated on this barhis-grass, rejoice!
-</details>
-</details>
 </div>
 
 ###### सौम्यम् - शुक्रियम्

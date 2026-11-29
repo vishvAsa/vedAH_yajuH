@@ -260,39 +260,11 @@ May the goddess speech be bountiful to us.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/7_aiShTika-yAjamAnAdi/10_vAjaprasavIyAdi/06_aryamaNam_bRhaspatim.md">
+</div>
 
-अर्यम᳓णम् बृ᳓हस्प᳓तिम्  
-इ᳓न्द्रन् **दा᳓नाय चोदय** ।  
-वा᳓चव्ँ वि᳓ष्णुँ स᳓रस्वतीँ  
-सविता᳓रम् [41] च᳓ वाजि᳓नम्  ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-<details><summary>Keith</summary>
-
-Aryaman, Brhaspati, Indra,  
-Impel to give us gifts,  
-Speech, Visnu, Sarasvat!,  
-And Savitr the strong.
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒र्य॒मण॒म्बृह॒स्पति॒मिन्द्र॒न्दाना॑य चोदय ।  
-वाचव्ँ॒विष्णुँ॒ सर॑स्वतीँ सवि॒तार॑म् [41] च॒ वा॒जिन॑म्  ॥
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अ॒र्य॒मण॑म् । बृह॒स्पति॑म् । इन्द्र॑म् । दाना॑य । चो॒द॒य॒ ॥ वाच॑म् । विष्णु॑म् । सर॑स्वतीम् । स॒वि॒तार॑म् । च॒ । वा॒जिन॑म् ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-हे अग्ने दानाय चोदय अभिमतानि दापय । वाग्ग्रहणं सरस्वतीविशेषणं नदीनिवृत्त्यर्थम् । सवितृविशेषणं वाजिग्रहणम् ॥
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/10_vAjaprasavIyAdi/06_aryamaNam_bRhaspatim.md">
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -302,13 +274,8 @@ And Savitr the strong.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-सो᳓मँ रा᳓जानव्ँ व᳓रुणम्  
-अग्नि᳓म् **अन्वा᳓रभामहे**+++(=आलभामहे)+++ ।  
-आदित्या᳓न् वि᳓ष्णुँ सू᳓र्यम्  
-ब्रह्मा᳓णञ् च बृ᳓हस्प᳓तिम् ॥
-</details>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/7_aiShTika-yAjamAnAdi/10_vAjaprasavIyAdi/08_somaM_rAjAnav.N.md">
+</div>
 
 <div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/10_vAjaprasavIyAdi/08_somaM_rAjAnav.N.md">
 
@@ -358,7 +325,7 @@ We take hold from behind King Soma, Varuṇa, Agni,
 - सू᳓र्यम् (*MS*-22/143, *TS*-14/109, *RV*-88/337, *TB*-5/75, *TK*-1/8, *AV*-47/173, *SB-M*-19/152, *SB-K*-16/151, *VS-M*-8/38, *VS-K*-8/47)
 - ब्रह्मा᳓णम् (*MS*-1/31, *TS*-1/26, *RV*-5/47, *TB*-3/38, *TK*-0/2, *AV*-4/64, *SB-M*-9/112, *SB-K*-8/113, *VS-M*-2/14, *VS-K*-3/16)
 - च (अनुदात्तम्, पा॰ ८.१.१८, *MS*-1700, *TS*-1411, *RV*-1096, *TB*-530, *TK*-145, *AV*-1417, *SB-M*-3024, *SB-K*-2881, *VS-M*-920, *VS-K*-686)
-- बृ᳓हस्प᳓तिम् (*MS*-10, *TS*-9, *RV*-25, *TB*-1, *TK*-1, *AV*-13, *SB-M*-8, *SB-K*-5, *VS-M*-6, *VS-K*-8)
+- बृ᳓हस्-प᳓तिम् (*MS*-10, *TS*-9, *RV*-25, *TB*-1, *TK*-1, *AV*-13, *SB-M*-8, *SB-K*-5, *VS-M*-6, *VS-K*-8)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

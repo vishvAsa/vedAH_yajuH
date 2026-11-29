@@ -32,6 +32,14 @@ title = "३० ‘ता सूर्या चन्द्रमसा’,"
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/9_01-06_tA_sUryAchandramasA/02_tA_sUryAchandramasA.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+Those two, sun and moon, sustaining all, great,  
+radiant with treasure, rule in heaven;  
+their essence is the Sāman, moving in harmony,  
+the course of which two gods has never been measured.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ता सू॑र्याचन्द्र॒मसा॑ विश्व॒भृत्त॑मा म॒हत् ।   
@@ -72,6 +80,13 @@ title = "३० ‘ता सूर्या चन्द्रमसा’,"
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/9_01-06_tA_sUryAchandramasA/07_ubhAv_antau.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+The two travel around both borders \[of the sky\];  
+they spread out their rays like \[rays\] of heaven in the ocean;  
+both discerning beings, having poetic vision,
+</details>
+
 <details><summary>मूलम्</summary>
 
 उ॒भावन्तौ॒ परि॑ यात॒ अर्म्या॑ ।   
@@ -113,6 +128,15 @@ title = "३० ‘ता सूर्या चन्द्रमसा’,"
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/9_01-06_tA_sUryAchandramasA/11_patI_dyumad.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+sun and moon travel, minds intent;  
+both lords of heaven, luminous, all-knowing,  
+both sun and moon, far-seeing,
+
+all-desirable, wide-ruling, both choice;
+</details>
+
 <details><summary>मूलम्</summary>
 
 पती॑ द्यु॒मद्वि॑श्व॒विदा॑ उ॒भा दि॒वः ।   
@@ -153,6 +177,14 @@ title = "३० ‘ता सूर्या चन्द्रमसा’,"
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/9_01-06_tA_sUryAchandramasA/15_vishvavaparI_prataraNA.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+may those two wise ones of great vows protect us!  
+All-nourishing, transporting across, conquering,  
+finding heaven, of many rays for seeing,  
+sun and moon, bright treasures, wondrous to behold,
+</details>
+
 <details><summary>मूलम्</summary>
 
 वि॒श्व॒वप॑री प्र॒तर॑णा तर॒न्ता ।   
@@ -503,6 +535,17 @@ Die sieben Ströme wahren schutzreich seinen Ruhm, die weiten Erd' und Himmel se
 </details>
 </details>
 </div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+both thoughtful ones now traverse the sky together.  
+Seven rivers carry his fame;  
+heaven and earth \[bear\] the wondrous form.  
+For us to behold the sun and the moon,
+</details>
+</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -910,7 +953,8 @@ Nacheinander umwandern mit ihrer Zaubermacht diese beiden munteren Kinder [Sonne
 
 <details><summary>Gemini 3.8 Flash</summary>
 
-two children playing, they go round the sacrificial rite.
+Golden-colored, pure, purifying, whose king \[is Varuṇa\]  
+whose gods \[are …\], look on me with an auspicious eye,
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1245,15 +1289,6 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-there was neither the realm of space nor the sky beyond.  
-What covered \[it\]? Where? In whose protection?
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>भास्करोक्त-विनियोगः</summary>
@@ -1305,14 +1340,14 @@ All the fires that sit in the waters I invoke; deposit in me brilliance, strengt
 - आपः (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-7, *RV*-8, *TB*-2, *AV*-25, *SB-M*-9, *SB-K*-7, *VS-M*-6, *VS-K*-6, *KS*-5)
 - शिव᳓या (*TS*-1/59, *RV*-0/50, *TB*-0/26, *TK*-0/1, *AV*-2/83, *SB-M*-0/52, *SB-K*-0/49, *VS-M*-0/53, *VS-K*-0/47, *KS*-0/26)
 - तन्वः᳓ (*TS*-0/2, *RV*-44/111, *AV*-2/73, *SB-M*-3/32, *SB-K*-1/33, *VS-M*-14/24, *VS-K*-11/21, *KS*-18/33)
-- अ᳓प (*TS*-136, *RV*-226, *TB*-121, *TK*-11, *AV*-161, *SB-M*-338, *SB-K*-329, *VS-M*-37, *VS-K*-28, *KS*-54)
-- स्पृ᳓शत (मूल-पाठः)
+- उ᳓प (*TS*-300, *RV*-450)
+- स्पृशत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-3)
 - त्व᳓चम् (*TS*-9/21, *RV*-12/23, *TB*-4/14, *TK*-1, *AV*-11/17, *SB-M*-17/59, *SB-K*-17/63, *VS-M*-2/15, *VS-K*-1/15, *KS*-3/8)
 - मे (अनुदात्तम्, पा॰ ८.१.१८, *TS*-585, *RV*-303, *TB*-152, *TK*-30, *AV*-402, *SB-M*-455, *SB-K*-434, *VS-M*-503, *VS-K*-331, *KS*-356)
 - स᳓र्वम् (*TS*-49/287, *RV*-19/68, *TB*-44/159, *TK*-19/114, *AV*-108/444, *SB-M*-869/2265, *SB-K*-832/2224, *VS-M*-13/55, *VS-K*-7/42, *KS*-8/43)
-- अग्नीं᳓र् (मूल-पाठः)
+- अग्नी᳓न् (*TS*-14, *RV*-20)
 - अप्सु-स᳓दः (*TS*-3/7, *RV*-0/1, *AV*-2, *SB-K*-0/3, *VS-M*-0/2, *VS-K*-0/1, *KS*-1/2)
-- हुवे (*TS*-18, *RV*-44, *TB*-2, *AV*-18, *SB-M*-1, *VS-M*-2, *VS-K*-2, *KS*-4)
+- हुवे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-18, *RV*-44, *TB*-2, *AV*-18, *SB-M*-1, *VS-M*-2, *VS-K*-2, *KS*-4)
 - म᳓यि (*TS*-57/565, *RV*-8/1308, *TB*-28/270, *TK*-12/66, *AV*-49/1252, *SB-M*-58/723, *SB-K*-55/728, *VS-M*-37/314, *VS-K*-34/265, *KS*-11/242)
 - व᳓र्चः (*TS*-31/57, *RV*-6/12, *TB*-12/26, *AV*-47/120, *SB-M*-36/67, *SB-K*-33/61, *VS-M*-11/42, *VS-K*-5/29, *KS*-11/33)
 - ब᳓लम् (*TS*-24/27, *RV*-13/19, *TB*-21/29, *TK*-6/8, *AV*-41/62, *SB-M*-20/26, *SB-K*-17/26, *VS-M*-14/26, *VS-K*-10/21, *KS*-1/5)
@@ -1342,7 +1377,7 @@ All the fires that sit in the waters I invoke; deposit in me brilliance, strengt
 
 <details><summary>Gemini 3.8 Flash</summary>
 
-there was no sign of night nor of day.
+waters are auspicious, then indeed I see
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1369,16 +1404,6 @@ there was no sign of night nor of day.
 </details>
 
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-That One breathed, breathless, by its own impulse;  
-other than that there was nothing whatever beyond.  
-Darkness there was, hidden by darkness in the beginning;
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1916,7 +1941,7 @@ ráṇāya ← ráṇa- (nominal stem)
 - ताः᳓ (*MS*-302/5550, *TS*-136/4761, *RV*-70/3136, *TB*-75/2709, *TK*-54/363, *AV*-100/3165, *SB-M*-692/20457, *SB-K*-661/20018, *VS-M*-20/780, *VS-K*-17/660)
 - नः (अनुदात्तम्, पा॰ ८.१.१८, *MS*-616, *TS*-587, *RV*-2404, *TB*-203, *TK*-14, *AV*-1014, *SB-M*-517, *SB-K*-533, *VS-M*-441, *VS-K*-382)
 - ऊर्जे᳓ (*MS*-13/63, *TS*-6/42, *RV*-2/22, *TB*-3/13, *AV*-3/19, *SB-M*-12/44, *SB-K*-13/40, *VS-M*-5/24, *VS-K*-8/25)
-- दधातन (*MS*-4, *TS*-5, *RV*-10, *AV*-2, *VS-M*-4, *VS-K*-4)
+- दधातन (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-4, *TS*-5, *RV*-10, *AV*-2, *VS-M*-4, *VS-K*-4)
 - महे᳓ (*MS*-6/36, *TS*-6/26, *RV*-95/364, *TB*-5/17, *TK*-0/5, *AV*-14/77, *SB-M*-0/37, *SB-K*-0/37, *VS-M*-5/35, *VS-K*-5/41)
 - र᳓णाय (*MS*-5/6, *TS*-5/6, *RV*-14/26, *TB*-2/3, *AV*-9/12, *SB-M*-2/3, *SB-K*-2/3, *VS-M*-4/5, *VS-K*-4/5)
 - च᳓क्षमे (मूल-पाठः)
@@ -5025,6 +5050,45 @@ Von wannen diese Schöpfung sei gekommen, ob sie geschaffen oder unerschaffen, D
 </div>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+
+There was neither nonexistence nor existence then;  
+there was neither the realm of space nor the sky beyond.  
+What covered \[it\]? Where? In whose protection?
+
+Was there water, unfathomable and deep?  
+There was neither death nor immortality then;  
+there was no sign of night nor of day.  
+That One breathed, breathless, by its own impulse;  
+other than that there was nothing whatever beyond.  
+Darkness there was, hidden by darkness in the beginning;  
+all this was an unillumined flood.  
+What existed was enveloped by the void;  
+that One arose through the power of heat.  
+Desire arose in the beginning upon that,
+
+which was the first seed of the mind.  
+Sages, searching in the heart with intellect,  
+found the bond of the existent in the nonexistent.  
+Their cord was stretched across:  
+was there a below, was there an above?  
+There were seed-placers, there were powers;  
+impulse was below, offering was above.  
+Who really knows? Who will proclaim here,  
+whence it was born, whence this manifold creation?  
+The gods are on this side of its creation;
+
+then who knows whence it came into being?  
+Whence this manifold creation came into being,  
+whether it fashioned \[itself\] or whether not,  
+he who is its overseer in highest heaven,  
+he indeed knows, or if he does not know.
+</details>
+</details>
+
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/081/04_kiM_svidvanaM.md">
 
 <details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
@@ -5511,6 +5575,19 @@ Was war der Wald, und was war jener Baum doch, aus dem sie Erd' und Himmel schö
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+
+What was the forest, and what was the tree,  
+from which they carved out heaven and earth?  
+Wise men, ask with your mind that very thing,  
+whereon he stood while supporting the worlds:  
+brahman was the forest, brahman was that tree.
+</details>
+</details>
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -5927,6 +6004,15 @@ Frühmorgens laden Agni wir und Indra ein, frühmorgens Mitra-Varuna, die Ritter
 </details>
 </details>
 </div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+In the morning we invoke Agni, in the morning Indra,  
+in the morning Mitra and Varuṇa, in the morning the two Aśvins,
+</details>
+</details>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/041/02_prAtarjitaM_bhagamugraM.md">
 
@@ -6452,6 +6538,17 @@ Wir wollen den, der früh gewinnt und austheilt, den mächt'gen Bhaga, den Aditj
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+in the morning Bhaga, Pūṣan, Brahmaṇaspati;  
+in the morning may we invoke Soma and Rudra.  
+In the morning we invoke the victorious, mighty Bhaga,  
+the son of Aditi, who is the sustainer,
+</details>
+</details>
+
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/041/03_bhaga_praNetarbhaga.md">
 
 <details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
@@ -6934,6 +7031,18 @@ O Bhaga, Führer, Bhaga, wahrhaft reicher, begünst'ge, Bhaga, dieses Lied, uns 
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+upon whom the wretched, thinking \[of him\], and the swift \[call\],
+
+upon whom the king says, 'May I enjoy Bhaga!'  
+O Bhaga, leader! O Bhaga of true gifts!  
+O Bhaga, promote this inspired thought, giving to us!
+</details>
+</details>
+
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/041/04_utedAnIM_bhagavantaH.md">
 
 <details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
@@ -7278,6 +7387,18 @@ Auch jetzt versorge uns mit reichem Antheil beim Tages Anbruch und in Tages Mitt
 </details>
 </details>
 </div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Bhaga, generate us forth with cattle, with horses!  
+O Bhaga, with men may we be rich in men!  
+And may we now be fortunate,  
+and at the early morning, and in the middle of the days,  
+and at the rising of the sun, O bounteous one!
+</details>
+</details>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_15/05_bhaga_eva.md">
 
@@ -7795,6 +7916,19 @@ Ja reich an Gaben sei, o Götter, Bhaga, durch ihn auch mögen wir an Gaben reic
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May we be in the goodwill of the gods!  
+May Bhaga indeed be fortunate, O gods!
+
+Through him may we be fortunate!  
+As such, O Bhaga, do I invoke you entirely.  
+As such, O Bhaga, be our forerunner here!
+</details>
+</details>
+
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/041/06_samadhvarAyoShaso_namanta.md">
 
 <details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
@@ -8229,6 +8363,17 @@ Zum Opfer mögen sich die Morgenröthen, wie Dadhikra zum hellen Orte wenden; Si
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May the dawns bow down toward the sacrificial rite,  
+like Dadhikrāvan toward the bright place!  
+May the swift horses bring here to us  
+Bhaga, turned toward us, who finds wealth, like a chariot!
+</details>
+</details>
+
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/041/07_ashvAvatIrgomatIrna_uShAso.md">
 
 <details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
@@ -8558,6 +8703,17 @@ Stets mögen uns die Morgenröthen leuchten die schönen, reich an Rossen, Rinde
 </details>
 </details>
 </div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Rich in horses, rich in cattle, rich in heroes,  
+may the auspicious dawns ever shine upon us,  
+yielding ghee, overflowing from every side!  
+Do you always protect us with blessings!
+</details>
+</details>
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

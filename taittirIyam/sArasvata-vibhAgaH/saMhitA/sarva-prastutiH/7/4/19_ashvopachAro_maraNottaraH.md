@@ -24,7 +24,7 @@ title = "१९ अश्वोपचारो मरणोत्तरः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ अम्बे</summary>
 
 अ᳓म्बे
 </details>
@@ -60,7 +60,7 @@ O Amba!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ अम्बाल्य्</summary>
 
 अ᳓म्बाल्य्
 </details>
@@ -83,7 +83,7 @@ O Ambali!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ अम्बिके</summary>
 
 अ᳓म्बिके ।
 </details>
@@ -106,7 +106,7 @@ O Ambika!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ न मा</summary>
 
 न᳓ मा नयति क᳓श्चन᳓ ।
 </details>
@@ -129,7 +129,7 @@ No one leadest me.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ ससस्त्य् अश्वकः</summary>
 
 सस᳓स्त्य् अश्वकः᳓ ।
 </details>
@@ -180,7 +180,7 @@ The wicked horse is sleeping.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ सुभगे</summary>
 
 सु᳓भगे का᳓म्पीलवासिनि सुवर्गे᳓ लोके᳓ स᳓म्प्रो᳓र्ण्वाथाम् ।
 </details>
@@ -221,7 +221,7 @@ O fair one, clad in fair raiment in the world of heaven be ye two covered....
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ आ ऽहम्</summary>
 
 आ᳓ ऽह᳓म् अजानि गर्भध᳓म् आ᳓त्व᳓म् अजासि गर्भध᳓म् ।  
 तौ᳓ सह᳓ चतु᳓रᳶ पद᳓स् स᳓म्प्र᳓ सारयावहै ।
@@ -265,7 +265,7 @@ O fair one, clad in fair raiment in the world of heaven be ye two covered....
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ वृषा वाँ</summary>
 
 वृ᳓षा वाँ रेतोधा᳓ रे᳓तो दधातु ।  
 उ᳓त्सक्थ्यो᳙र् गृद᳓न् धेह्य् अञ्जि᳓म् उ᳓दञ्जिम् अ᳓न्वज ।
@@ -303,7 +303,7 @@ O fair one, clad in fair raiment in the world of heaven be ye two covered....
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ यस् स्त्रीणाञ्</summary>
 
 य᳓स् स्त्रीणा᳓ञ् जीवभो᳓जनो य᳓ आसाम्
 बिलधा᳓वनः  [47]।  
@@ -335,7 +335,7 @@ O fair one, clad in fair raiment in the world of heaven be ye two covered....
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० य आसाङ्</summary>
 
 य᳓ आसाङ् कृष्णे᳓ ल᳓क्ष्मणि स᳓र्दिगृदिम् परा᳓वधीत् ।
 </details>
@@ -531,7 +531,7 @@ then let her middle thrive, as if winnowing in a cold wind!"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ अम्बे</summary>
 
 अ᳓म्बे अ᳓म्बाल्य᳓म्बिके न᳓ मा यभति क᳓श्चन᳓ ।
 सस᳓स्त्य् अश्वकः᳓ ।
@@ -575,7 +575,7 @@ then let her middle thrive, as if winnowing in a cold wind!"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ यत् +</summary>
 
 य᳓त् + हरिणी᳓ य᳓वम् अ᳓त्ति , न᳓ पुष्ट᳓म् पशु᳓ मन्यते ।[48]  
 </details>
@@ -604,7 +604,7 @@ He deemeth not his flock fat.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ शूद्रा</summary>
 
 शूद्रा᳓ य᳓द᳓र्यजारा न᳓ पो᳓षाय धनायति ।
 </details>
@@ -646,7 +646,7 @@ She seeketh not wealth for prosperity....
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ अम्बे अम्बाल्य्</summary>
 
 अ᳓म्बे अ᳓म्बाल्य् अ᳓म्बिके न᳓ मा यभति क᳓श्चन᳓ । सस᳓स्त्यश्वकः᳓ ।
 </details>
@@ -682,7 +682,7 @@ She seeketh not wealth for prosperity....
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ इयय्ँ यका</summary>
 
 इयय्ँ᳓ यका᳓ शकुन्तिका᳓ऽऽह᳓लमि᳓ति स᳓र्पति ।  
 आ᳓हतङ् गभे᳓ प᳓सो नि᳓ जल्गुलीति धा᳓णिका ।
@@ -725,7 +725,7 @@ She seeketh not wealth for prosperity....
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ अम्बे अम्बाल्य्</summary>
 
 अ᳓म्बे अ᳓म्बाल्य् अ᳓म्बिके न᳓ मा यभति क᳓श्चन᳓ । सस᳓स्त्यश्वकः᳓ ।
 </details>
@@ -762,7 +762,7 @@ She seeketh not wealth for prosperity....
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ माता च</summary>
 
 माता᳓ च ते पिता᳓ च ते᳓ , ऽग्रव्ँ वृक्ष᳓स्य रोहतः । [49]  
 प्र᳓ सुलामी᳓ति ते पिता᳓ गभे᳓ मुष्टि᳓म् अतँसयत् ।
@@ -977,7 +977,7 @@ She seeketh not wealth for prosperity....
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० दधिक्राव्ण्णो</summary>
 
 दधिक्रा᳓व्ण्णो अकारिषञ् जिष्णो᳓र् अ᳓श्वस्य वाजि᳓नः ।  
 सुरभि᳓ नो मु᳓खा करत्प्र᳓ ण आ᳓यूँषि तारिषत् ॥ [47]
@@ -1109,11 +1109,11 @@ tāriṣat ← √tr̥̄- 1 (root)
 - सुरभि᳓ (*TS*-2/8, *RV*-2/12, *TB*-0/1, *AV*-2/10, *SB-M*-1/3, *SB-K*-1/2, *VS-M*-1/4, *VS-K*-1/4, *KS*-1/2)
 - नः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-587, *RV*-2404, *TB*-203, *TK*-14, *AV*-1014, *SB-M*-517, *SB-K*-533, *VS-M*-428, *VS-K*-348, *KS*-252)
 - मु᳓खा (*TS*-4/22, *RV*-1/6, *TB*-3/26, *TK*-0/1, *AV*-3/36, *SB-M*-15/82, *SB-K*-13/78, *VS-M*-3/14, *VS-K*-3/10, *KS*-1/11)
-- करत् (*TS*-2, *RV*-23, *TB*-9, *AV*-14, *VS-M*-4, *VS-K*-4, *KS*-3)
+- करत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-23, *TB*-9, *AV*-14, *VS-M*-4, *VS-K*-4, *KS*-3)
 - प्र᳓ (*TS*-780, *RV*-1193, *TB*-401, *TK*-34, *AV*-568, *SB-M*-1530, *SB-K*-1602, *VS-M*-203, *VS-K*-182, *KS*-205)
 - नाः (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - आ᳓यूंषि (*TS*-8, *RV*-9, *TB*-2, *AV*-10, *SB-M*-2, *SB-K*-3, *VS-M*-4, *VS-K*-4, *KS*-5)
-- तारिषत् (*TS*-2, *RV*-5, *AV*-6, *VS-M*-1, *VS-K*-1)
+- तारिषत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-5, *AV*-6, *VS-M*-1, *VS-K*-1)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1596,7 +1596,7 @@ ráṇāya ← ráṇa- (nominal stem)
 - ताः᳓ (*MS*-302/5550, *TS*-136/4761, *RV*-70/3136, *TB*-75/2709, *TK*-54/363, *AV*-100/3165, *SB-M*-692/20457, *SB-K*-661/20018, *VS-M*-20/780, *VS-K*-17/660)
 - नः (अनुदात्तम्, पा॰ ८.१.१८, *MS*-616, *TS*-587, *RV*-2404, *TB*-203, *TK*-14, *AV*-1014, *SB-M*-517, *SB-K*-533, *VS-M*-441, *VS-K*-382)
 - ऊर्जे᳓ (*MS*-13/63, *TS*-6/42, *RV*-2/22, *TB*-3/13, *AV*-3/19, *SB-M*-12/44, *SB-K*-13/40, *VS-M*-5/24, *VS-K*-8/25)
-- दधातन (*MS*-4, *TS*-5, *RV*-10, *AV*-2, *VS-M*-4, *VS-K*-4)
+- दधातन (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-4, *TS*-5, *RV*-10, *AV*-2, *VS-M*-4, *VS-K*-4)
 - महे᳓ (*MS*-6/36, *TS*-6/26, *RV*-95/364, *TB*-5/17, *TK*-0/5, *AV*-14/77, *SB-M*-0/37, *SB-K*-0/37, *VS-M*-5/35, *VS-K*-5/41)
 - र᳓णाय (*MS*-5/6, *TS*-5/6, *RV*-14/26, *TB*-2/3, *AV*-9/12, *SB-M*-2/3, *SB-K*-2/3, *VS-M*-4/5, *VS-K*-4/5)
 - च᳓क्षमे (मूल-पाठः)
@@ -1989,7 +1989,7 @@ Ihr Wasser seid erquickend ja, drum führet uns zu frischer Kraft, Damit wir hoh
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ यो वश्</summary>
 
 यो᳓ वश् शिव᳓तमो र᳓सस्
 त᳓स्य भाजयतेह᳓ नः ।  
@@ -2403,7 +2403,7 @@ Welch segenreichster Saft euch ist, an dem lasst Theil uns haben hier, Den liebe
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ तस्मा अरङ्</summary>
 
 त᳓स्मा अ᳓रङ् गमाम वो , य᳓स्य क्ष᳓याय जि᳓न्वथ ।
 आ᳓पो जन᳓यथा च नः ॥ [50]
@@ -2517,7 +2517,7 @@ naḥ ← ahám (pronoun)
 तस्मै॑ । अर॑म् । ग॒मा॒म॒ । वः॒ । यस्य॑ । क्षया॑य । जिन्व॑थ ॥ आपः॑ । ज॒नय॑थ । च॒ । नः॒ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 2/12 व्यत्यस्त-स्वराः)</summary>
 
 - तस्मै → **त᳓स्मै** (स्वर-लोपः, *MS*-74/5550, *TS*-128/4761, *RV*-58/3136, *TB*-31/2709, *TK*-5/363, *AV*-84/3165, *SB-M*-176/20457, *SB-K*-199/20018, *VS-M*-33/780, *VS-K*-31/660)
 - अ᳓रम् (*MS*-5, *TS*-4, *RV*-46, *TB*-3/6, *TK*-1, *AV*-2, *SB-M*-2/3, *SB-K*-1, *VS-M*-4, *VS-K*-4)

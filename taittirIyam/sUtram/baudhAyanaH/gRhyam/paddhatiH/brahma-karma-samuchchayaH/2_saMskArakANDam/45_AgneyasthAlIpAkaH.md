@@ -1,6 +1,5 @@
 +++
 title = "४५ आग्नेयस्थालीपाकः"
-
 +++
 ॥ अथानेयस्थालीपाकः ॥ (बो. गृ. सू. १. ५) 
 
@@ -34,20 +33,47 @@ title = "४५ आग्नेयस्थालीपाकः"
 
 अथ समारोपणम् ॥ पालाशीमाश्वत्थीमौदुम्बरीं खादिरीं वा समिधमादाय पत्न्यान्वारब्धोऽग्नौ प्रतापयति - 
 
-> अयं ते योनिर्ऋत्वियो यतो जातो अरोचथाः ॥ तं जानन्नग्न आरोहाथा नो वर्धया रयिम्
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ११\ अयन्ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/04_gArhapatyachayanam">
+<details open><summary>विश्वास-प्रस्तुतिः - ११ अयन्ते</summary>
+
+अय᳓न्ते यो᳓निरृत्वि᳓यो य᳓तो जातो᳓ अ᳓रोचथाः ।  
+त᳓ञ्जान᳓न्न् [16]  अग्न आ᳓ रोहा᳓था नो वर्धया रयि᳓म् ।
+</details>
+</div>
 
 इत्येवं समिध्यग्निं समारोप्य तां समिधं पुनरौपासनकाले - 
 
-> आजुह्वानः सुप्रतीकः पुरस्तादग्ने स्वां योनिमासीद साध्या ॥ अस्मिन्त्सधस्थे अध्युत्तरस्मिन्विश्वेदेवा यजमानश्च सीदत ॥ उद्बुध्यस्वाग्ने प्रतिजागृह्येनमिष्टापूर्ते सँ सृजेथामयं च ॥ पुनः कृण्वँस्त्वा पितरं युवानमन्वाताँसी त्वयि तंतुमेतम्
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/6/05_chityAm_agni-sthApanAdi-mAruta-homAntam/07_AjuhvAnas_supratIkapH.md">
+**आजु᳓ह्वानस्**+++(=हूयमानः)+++ सु-प्र᳓तीकᳶ पुर᳓स्ताद्  
+अ᳓ग्ने स्वाय्ँ᳓ यो᳓निम् **आ᳓ सीद** साध्या᳓+++(→ साधुया माध्यन्दिने)+++ ।  
+अस्मि᳓न्त् सध᳓-स्थे, अ᳓ध्य् उ᳓त्तरस्मिन्   
+वि᳓श्वे देवाः! य᳓जमानश् च **सीदत** ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १०\ अस्मिन्त्सधस्थे" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/5/7/07">
+<details open><summary>विश्वास-प्रस्तुतिः - १० अस्मिन्त्सधस्थे</summary>
+
+अस्मि᳓न्त्सध᳓स्थे अ᳓ध्यु᳓त्तरस्मिन् - वि᳓श्वे देवा य᳓जमानश्च सीदत ।  
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/7/13_agniyogaH_punashchitishcha/45_udbudhyasvAgne_prati.md">
+**उ᳓द्बुध्यस्वाग्ने** प्र᳓ति जागृह्य्  
+एनम् इष्टा-पूर्ते᳓ सँ᳓सृजेथामय᳓ञ्च ।   
+पु᳓नᳵ **कृण्वँ᳓स्** त्वा पित᳓रय्ँ यु᳓वानम्  
+**अन्वा᳓ताँसीत्** त्व᳓यि त᳓न्तुम् एत᳓म् ।
+</div>
 
 इति द्वाभ्यां लौकिकाग्नावभ्याधाय तत्रौपासनं हुत्वा पुनस्तथैव समारोपयेत् ॥
 
 अथ पंचमेऽहनि सायमौपासनहोमान्ते वधूवरावन्योन्यमलंकृत्य शय्यामधिरोहतः ॥ तत्र वरो वधूमभिमंत्रयते - 
 
-> सुमंगलीरियं वधूरिमाँ समेत पश्यत ॥ सौभाग्यमस्यै दत्वा याथास्तं विपरेतन
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085/33_sumangalIriyaM_vadhUrimAM.md">
+सुमङ्गली᳓र् इयं᳓ वधू᳓र्  
+इमाँ᳓ **समेत प᳓श्यत** ।  
+सौ᳓भाग्यम् अस्यै᳓ **दत्वा᳓य**+++(=दत्वा)+++-  
+**अ᳓था᳓ऽऽस्तं** +++(स्वस्वगृहाणि)+++ वि᳓ **प᳓रेतन**+++(=गच्छत)+++ ।+++(र४)+++
+</div>
 
 इति ॥ अथैनां सर्वसुरभिगंधया मालया युनक्ति - 
 

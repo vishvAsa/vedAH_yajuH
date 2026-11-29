@@ -63,7 +63,7 @@ ______________
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ सव्ँवपामि</summary>
 
 सव्ँ᳓-वपामि ।
 </details>
@@ -158,7 +158,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ अद्भ्य परि</summary>
 
 अद्भ्यᳶ᳓ प᳓रि प्र᳓जातास् स्थ +++(हे ओषधयः पार्थिवाः!)+++।   
 स᳓मद्भिᳶ᳓ पृच्यध्वम् ।
@@ -192,7 +192,7 @@ From the waters ye are born, be united with the waters.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ समद्भि</summary>
 
 सम᳓द्भिᳶ पृच्यध्वम् ।
 </details>
@@ -230,7 +230,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ जनयत्यै त्वा</summary>
 
 +++(प्रजानां)+++ ज᳓नयत्यै त्वा सय्ँ᳓यौमि+++(=मिश्रीकरोमि)+++ ।
 </details>
@@ -268,7 +268,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ अग्नये त्वा</summary>
 
 अग्न᳓ये त्वा +++(ऽभिमृशामि)+++।   
 अग्नी᳓षो᳓माभ्याम् [त्वा]  +++(ऽभिमृशामि)+++।  
@@ -297,7 +297,7 @@ For Agni thee, for Agni and Soma.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अग्नीषोमाभ्याम्</summary>
 
 अग्नीषो᳓माभ्याम् [ त्वा ] ।
 </details>
@@ -335,7 +335,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ मखस्य शिरोऽसि</summary>
 
 मख᳓स्य शि᳓रोऽसि ।+++(5)+++
 </details>
@@ -373,7 +373,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ घर्मो ऽसि</summary>
 
 घर्मो᳙ ऽसि विश्वा᳓युः।
 </details>
@@ -463,7 +463,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ त्वचङ्</summary>
 
 त्व᳓चङ् गृह्णीष्व ।
 </details>
@@ -501,7 +501,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० अन्तरितँ रक्षो</summary>
 
 अ᳓न्त᳓रितँ र᳓क्षो  
 ऽन्त᳓रिता अ᳓रातयः +++(→दिवि᳓ ना᳓को ना᳓माग्नी᳓ रक्षोहा᳓)+++।  
@@ -546,7 +546,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ देवस् त्वा</summary>
 
 देव᳓स् त्वा सविता᳓ **श्रपयतु**   
 व᳓र्षिष्ठे अ᳓धि ना᳓के+++(=द्युवह्नौ रक्षोहन्त्रे)+++।
@@ -590,7 +590,7 @@ Let the god Savitr make thee ready on the highest firmament.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ अग्निस् ते</summary>
 
 अग्नि᳓स् ते तनु᳓वम् मा᳓ ऽति धाक् ।
 </details>
@@ -679,7 +679,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ सम् ब्रह्मणा</summary>
 
 स᳓म् ब्र᳓ह्मणा पृच्यस्व +++(पशु-सम्बन्धाय, अ-खल्वाटत्वाय च)+++।
 </details>

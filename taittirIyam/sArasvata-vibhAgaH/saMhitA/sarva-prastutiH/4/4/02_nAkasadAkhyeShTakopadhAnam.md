@@ -461,7 +461,7 @@ May the first-born seers among the gods spread you out according to the measure 
 - दिवः᳓ (*MS*-95/308, *TS*-85/270, *RV*-423/854, *TB*-34/119, *TK*-4/15, *AV*-83/340, *SB-M*-82/353, *SB-K*-81/342, *VS-M*-44/167, *VS-K*-40/179)
 - मा᳓त्रया (*MS*-10/22, *TS*-5/10, *RV*-2/7, *TB*-3/33, *AV*-1/14, *SB-M*-6/192, *SB-K*-6/174, *VS-M*-7/9, *VS-K*-7/9)
 - वरिणा᳓ (*MS*-8, *TS*-5)
-- प्रथन्तु (*MS*-5, *TS*-1, *SB-M*-2, *SB-K*-2, *VS-M*-5, *VS-K*-5)
+- प्रथन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-5, *TS*-1, *SB-M*-2, *SB-K*-2, *VS-M*-5, *VS-K*-5)
 </details>
 
 <details><summary>सायण-टीका</summary>

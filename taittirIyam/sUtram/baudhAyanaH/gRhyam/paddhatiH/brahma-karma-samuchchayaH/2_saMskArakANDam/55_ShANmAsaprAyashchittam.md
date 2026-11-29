@@ -1,6 +1,5 @@
 +++
 title = "५५ अथ षाण्मासप्रायश्चित्तम्"
-
 +++
 ( बो. गृ. शे. सू. ४. ८. २) 
 
@@ -18,7 +17,41 @@ title = "५५ अथ षाण्मासप्रायश्चित्त
 
 इत्यादि सङ्कल्प्यान्वाधानाद्यग्निमुखान्ते सावित्र्या पक्वं हुत्वा पक्वादेव मेक्षणेनोपहत्य (हस्तेन) जुहोति - 
 
-> ॐ अग्नये स्वाहा ॥ (अग्नय इदं॰ इत्यादि यथालिङ्गमुद्देशत्यागः) ॐ सोमाय स्वाहा ॥ ॐ अग्नयेऽन्नवते स्वाहा ॥ ॐ अग्नयेऽन्नादाय स्वाहा ॥ ॐ अग्नयेऽन्नपतये स्वाहा ॥ ॐ अग्नये पवमानाय स्वाहा ॥ ॐ अग्नये पावकाय स्वाहा ॥ ॐ अग्नये शुचये स्वाहा ॥ ॐ अग्नये ज्योतिष्मते स्वाहा ॥ ॐ अग्नये व्रतपतये स्वाहा ॥ ॐ अग्नये पथिकृते स्वाहा ॥ ॐ अग्नये तन्तुमते स्वाहा ॥ ॐ अग्नये वैश्वानराय स्वाहा ॥ ॐ सूर्याय स्वाहा ॥ ॐ प्रजापतये स्वाहा ॥ ॐ ब्रह्मणे स्वाहा ॥ ॐ भूः स्वाहा ॥ ॐ भुवः स्वाहा ॥ ॐ सुवः स्वाहा ॥ ॐ भूर्भुवस्सुवः स्वाहा
+> ॐ अग्नये स्वाहा ॥ (अग्नय इदं॰ इत्यादि यथालिङ्गमुद्देशत्यागः) ॐ सोमाय स्वाहा ॥ ॐ अग्नयेऽन्नवते स्वाहा ॥ ॐ अग्नयेऽन्नादाय स्वाहा ॥ ॐ अग्नयेऽन्नपतये स्वाहा ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ७०\ अग्नये\ पवमानाय" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/1_agnyAdheyAdi/05_pavamAna-havIMShi">
+<details open><summary>विश्वास-प्रस्तुतिः - ७० अग्नये पवमानाय</summary>
+
+अग्न᳓ये प᳓वमानाय  +++(नि᳓र्वपति)+++।
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ७१\ अग्नये\ पावकाय" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/1_agnyAdheyAdi/05_pavamAna-havIMShi">
+<details open><summary>विश्वास-प्रस्तुतिः - ७१ अग्नये पावकाय</summary>
+
+अग्न᳓ये पावका᳓य   +++(नि᳓र्वपति)+++।
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ७२\ अग्नये\ शुचये" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/1_agnyAdheyAdi/05_pavamAna-havIMShi">
+<details open><summary>विश्वास-प्रस्तुतिः - ७२ अग्नये शुचये</summary>
+
+अग्न᳓ये शु᳓चये +++(नि᳓र्वपति)+++।  
+
++++(भास्करोक्तविकल्पो ऽत्र - अत्राप्य् ऐन्द्राग्नादित्याभ्यां अनुनिर्वाप्याभ्यां सह पञ्च हवींषि भवन्ति ।)+++
+</details>
+</div>
+
+ॐ अग्नये ज्योतिष्मते स्वाहा ॥ ॐ अग्नये व्रतपतये स्वाहा ॥ ॐ अग्नये पथिकृते स्वाहा ॥ ॐ अग्नये तन्तुमते स्वाहा ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ अग्नये" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/1/09_agnyutpAdanam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अग्नये</summary>
+
+अग्न᳓ये वैश्वानरा᳓य स्वा᳓हा ।
+</details>
+</div>
+
+ॐ सूर्याय स्वाहा ॥ ॐ प्रजापतये स्वाहा ॥ ॐ ब्रह्मणे स्वाहा ॥ ॐ भूः स्वाहा ॥ ॐ भुवः स्वाहा ॥ ॐ सुवः स्वाहा ॥ ॐ भूर्भुवस्सुवः स्वाहा
 [[TODO: परिष्कार्यम्]]
 
 इत्येकोनविंशत्याहुतीर्हुत्वा स्विष्टकृत्प्रभृति होमशेषं समापयेत् ॥ अथास्तमित आदित्ये तत्रैव सायमौपासनहोमं कुर्यात् ॥

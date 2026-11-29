@@ -1387,37 +1387,37 @@ title = "२१ २ ब्रह्ममेधः"
 </div>
 
 <div class="js_include" detailsPattern="विश्वास-प्रस्तुतिः.*" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/03_pashchAt_agnir_hotA">
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ अग्निर् होता</summary>
 
 अग्नि᳓र् हो᳓ता ।
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ अश्विनाऽध्वर्यू</summary>
 
 अश्वि᳓नाऽध्वर्यू᳓ ।
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ त्वष्टाऽग्नीत्</summary>
 
 त्व᳓ष्टाऽग्नी᳓त् ।
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ मित्र उपवक्ता</summary>
 
 मित्र᳓ उपवक्ता᳓ ।
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ सोमस् सोमस्य</summary>
 
 सो᳓मस् +++(वल्ली-रूपेण)+++ सो᳓मस्य **पुरो-गाः᳓** ।
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ शुक्रश्</summary>
 
 शुक्र᳓श् शुक्र᳓स्य **पुरो-गाः᳓** ।
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ श्रातास् त</summary>
 
 **श्राता᳓स्**+++(=पक्वाः)+++ त इन्द्र सो᳓माः ।  
 वा᳓तापेर्+++(←वात+आप्)+++ हवन-**श्रु᳓तस्** +++(←श्रुत् ←श्रु [त इन्द्र])+++ स्वा᳓हा ।
@@ -1632,7 +1632,7 @@ title = "२१ २ ब्रह्ममेधः"
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/14_bhartR-sUktam/06_tvay.N.md">
 त्वय्ँ᳓ यज्ञ᳓स्त्व᳓मुवेवा᳓सि सो᳓मः ।  
 त᳓व देवा᳓ ह᳓वमा᳓यन्ति स᳓र्वे ।  
-त्व᳓मे᳓कोऽसि [[बहू᳓न᳓नुप्र᳓विष्टः|बहू᳓ननुप्र᳓विष्टः]] ।  
+त्व᳓मे᳓कोऽसि बहू᳓ननुप्र᳓विष्टः ।  
 न᳓मस्ते अस्तु सुह᳓वो म एधि ।
 </div>
 
@@ -1670,7 +1670,7 @@ title = "२१ २ ब्रह्ममेधः"
 पूषे᳓मा᳓ आ᳓शा **अ᳓नुवेद** स᳓र्वास्  
 सो᳓ अस्माँ᳓ अ᳓भयतमेन **नेषत्** ।  
 स्वस्ति-**दा᳓** अ᳓घृणिस् स᳓र्ववीरो᳓+  
-**ऽप्रयुच्छन्**+++(=अप्रमाद्यन्)+++ पुर᳓ **एतु** [[प्र᳓|प्र]] **विद्वा᳓न्** । (1)
+**ऽप्रयुच्छन्**+++(=अप्रमाद्यन्)+++ पुर᳓ **एतु** प्र **विद्वा᳓न्** । (1)
 </div>
 
 > *(भर्ता सन् + प्राणयोनवे — पूर्वोक्तम्)*
@@ -6617,7 +6617,7 @@ samānám ← samāná- (nominal stem)
 सः । पू॒र्व॒ऽवत् । ज॒नय॑न् । ज॒न्तवे॑ । धन॑म् । स॒मा॒नम् । अज्म॑म् । परि॑ । ए॒ति॒ । जागृ॑विः ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम् - 1/19 व्यत्यस्त-स्वराः)</summary>
 
 - वैश्वानरः᳓ (*TS*-40/104, *RV*-20/42, *TB*-2/12, *AV*-14/31, *SB-M*-14/49, *SB-K*-55/140, *VS-M*-4/12, *VS-K*-6/23, *KS*-8/22, *MS*-56/116)
 - प्रत्न᳓था (*TS*-1, *RV*-8, *SB-K*-1, *VS-K*-1, *KS*-1, *MS*-2)
@@ -7298,7 +7298,7 @@ may Uttāna Āṅgirasa obtain you (5).
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/11_hotR-hRdayam/11_yena_rtavaH_panchadhota.md">
 ये᳓न र्त᳓वः पञ्चधो᳓त᳓ **कॢप्ताः᳓** ।  
-उत᳓ वा षड्धा᳓ [[म᳓नसो᳓त᳓|म᳓नसोत᳓]] **कॢप्ताः᳓** ।  
+उत᳓ वा षड्धा᳓ म᳓नसोत᳓ **कॢप्ताः᳓** ।  
 तँ᳓ ष᳓ड्ढोतारम् ऋतु᳓भिः **क᳓ल्पमानम्** ।  
 ऋत᳓स्य पदे᳓ कव᳓यो **नि᳓पान्ति** ।
 </div>
@@ -7358,7 +7358,7 @@ may Uttāna Āṅgirasa obtain you (5).
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/11_hotR-hRdayam/19_shata.N_shatA_asya.md">
 शतँ᳓ शता᳓ अस्य **युक्ता᳓** ह᳓रीणाम् ।  
 अर्वा᳓ङ् आ᳓ **यातु** व᳓सुभी रश्मि᳓र् इ᳓न्द्रः ।  
-**[[प्र᳓|प्र]] मँ᳓हमाणो**+++(=वर्धमानः)+++ बहुलाँ᳓ श्रि᳓यम् ।  
+**प्र मँ᳓हमाणो**+++(=वर्धमानः)+++ बहुलाँ᳓ श्रि᳓यम् ।  
 रश्मि᳓र् इ᳓न्द्रस् सविता᳓ मे **नि᳓यच्छतु** । (26)
 </div>
 

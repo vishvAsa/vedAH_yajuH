@@ -69,7 +69,7 @@ title = "२ शान्ति-होमः"
 प्रतिलोमकृतया वारण्या स्रुचा चतुर्गृहीतं जुहोतिद्वे आहुती। 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam/03_na_hi_te.md">
-न᳓ [[हि|हि᳓]] ते अग्ने तनु᳓वै  
+न᳓ हि᳓ ते अग्ने तनु᳓वै  
 क्रूर᳓ञ् चका᳓र म᳓र्त्यः ।  
 कपि᳓र् बभस्ति ते᳓जनं  
 पु᳓नर् जरा᳓यु गौ᳓र् इव ।

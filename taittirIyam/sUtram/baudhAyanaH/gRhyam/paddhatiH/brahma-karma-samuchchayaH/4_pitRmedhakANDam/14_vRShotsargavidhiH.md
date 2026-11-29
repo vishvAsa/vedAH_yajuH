@@ -1,6 +1,5 @@
 +++
 title = "१४ वृषोत्सर्गविधिः"
-
 +++
 ## वृषोत्सर्गविधिः 
 
@@ -68,20 +67,158 @@ title = "१४ वृषोत्सर्गविधिः"
 
 इति । सकृन्मन्त्रेण द्विस्तूष्णीं प्रोक्ष्य, आज्यनिर्वापाद्यग्निमुखान्तं कृत्वा पक्काज्जुहोति-
 
-> पूषा गा अन्वेतु नः पूषा रक्षत्वर्वतः। पूषा वाजँ सनोतु नों३ शुक्रन्ते॰ रातिरस्तु स्याही
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/1/11_chAturmAsyagatavaishvadevaparvaNi_vihita_yAjyAp/09_pUShA_gA_anvetu.md">
+पूषा᳓ गा᳓ अ᳓न्वेतु नᳶ पूषा᳓ रक्षत्व᳓र्वतः ।  
+पूषा᳓ वा᳓जँ सनोतु नः ।
+</div>
+
+३ शुक्रन्ते॰ रातिरस्तु स्याही
 [[TODO : परिष्कार्यम्]] 
 
 इति, पूष्ण इदं॰ ॥ स्विष्टकृतमयदायान्तः परिधौ निधायाऽऽज्याहुतीरुपजुहोति -
 
-> इह धृतिः स्वाहा । धृत्या इदं॰ ॥ इह विधृतिः स्वाहा । विधृत्या इदं॰ ॥ इह रन्तिः स्वाहा । रन्त्या इदं॰ ॥ इह रमतिः स्वाहा । रमत्या इदं॰ ॥ उपसृजन्मात्रे वत्सं धारयन्धरुणो धयन् । रायस्पोषमिषमूर्जमस्मासु दीधरत्स्याहा । पुष्टिपतय इदं॰ ॥ आगावों अग्मन्॰ दुहानाः स्वाहा ॥१॥ (अष्टसु, गोभ्य इदं॰ ) इन्द्रो यज्वने॰ देवयँ स्वाहा ॥२॥ न तानशन्ति॰ सह स्वाहा ॥३॥ न ता अर्वा॰ यज्वनः स्वाहा ॥४॥ गावो भगो॰ चिदिन्द्रँ स्वाहा ॥५॥ यूयं गायो॰ सभासु स्वाहा ॥६॥ प्रजावतीः॰ वृञ्ज्यात्स्वाहा ॥७॥ उपेदमुप॰ तव वीर्य स्वाहा ॥८॥ नमस्ते रुद्र॰ मुत ते नमः स्वाहा ॥१॥ ( पञ्चदशसु, रुद्रायेदं॰ ) यात इषुः॰ मृडय स्वाहा ॥२॥ या ते रुद्र शिवा॰ चाकशीहि स्वाहा ॥३॥ यामिषुं॰ जगत्स्वाहा ।।४॥ शिवेन वचसा॰ असत्स्वाहा ॥ ५॥ अध्यवो॰ धान्यः स्वाहा ॥६॥ असौ यस्ताम्रो॰ ईमहे स्वाहा ॥७॥ असौ योऽव॰ हार्यः । उतैन॰ मृडयाति नः स्वाहा ॥८॥ नमो अस्तु॰ करन्नमस्स्वाहा ॥९॥ प्रमुञ्च॰ वप स्वाहा ॥१०॥ अवतत्य॰ भव स्वाहा ॥११॥ विज्यं धनुः॰ निषङ्गथिः स्वाहा ।।१२॥ या ते हेति॰ भुज स्वाहा ॥१३॥ नमस्ते अस्त्वा॰ धन्वने स्वाहा ॥ १४ ॥ परि ते॰ धोहि तँ स्वाहा ॥१५॥
+> इह धृतिः स्वाहा । धृत्या इदं॰ ॥ इह विधृतिः स्वाहा । विधृत्या इदं॰ ॥ इह रन्तिः स्वाहा । रन्त्या इदं॰ ॥ इह रमतिः स्वाहा । रमत्या इदं॰ ॥ उपसृजन्मात्रे वत्सं धारयन्धरुणो धयन् । रायस्पोषमिषमूर्जमस्मासु दीधरत्स्याहा । पुष्टिपतय इदं॰ ॥ आगावों अग्मन्॰ दुहानाः स्वाहा ॥१॥ (अष्टसु, गोभ्य इदं॰ ) इन्द्रो यज्वने॰ देवयँ स्वाहा ॥२॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/6/63_na_tA.md">
+**न᳓** ता᳓ +++(गाः)+++ **नशन्ति**+++(←नश् )+++, **न᳓ दभाति** त᳓स्करः।   
+नै᳓ना अमित्रो᳓ व्य᳓थिर्+++(←व्यथ्)+++ **आ᳓दधर्षति** ।  
+देवाँ᳓श् च या᳓भिर् **य᳓जते द᳓दाति** च  
+ज्यो᳓ग् इ᳓त् ता᳓भिः +++(उभय-लोकयोः)+++ **सचते**+++(←समवाये)+++ गो᳓पतिः सह᳓ ॥
+</div>
+
+ ॥३॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/06/028/04_na_tA.md">
+**न᳓** ता᳓ +++(गाः)+++ अ᳓र्वा+++(=अश्वः)+++ रेणु᳓-ककाटो+++(=उत्थापकः)+++ **अश्नुते** +++(स्वाभाविक-वेगात्)+++  
+**न᳓** संस्कृत-त्र᳓म् +++(यष्टि-मन्तम्)+++ **उ᳓प यन्ति** ता᳓ अभि᳓ ।  
+उरुगाय᳓म् अ᳓भयं +++(स्थानं)+++ त᳓स्य ता᳓ अ᳓नु  
+गा᳓वो म᳓र्तस्य **वि᳓ चरन्ति** य᳓ज्वनः ॥
+</div>
+
+ ॥४॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_27-33_A_gAvo/34_gAvo_bhago.md">
+गा᳓वो भ᳓गो, गा᳓व इ᳓न्द्रो मे अच्छात् ।   
+गा᳓वस् सो᳓मस्य प्रथम᳓स्य भक्षः᳓ ।   
+इमा᳓ या᳓ गा᳓वस्, स᳓ जनास इ᳓न्द्रः ।   
+**इच्छा᳓मी᳓द्** +हृदा᳓ म᳓नसा चिदि᳓न्द्रम् ।
+</div>
+
+ ॥५॥ यूयं गायो॰ सभासु स्वाहा ॥६॥ प्रजावतीः॰ वृञ्ज्यात्स्वाहा ॥७॥ उपेदमुप॰ तव वीर्य स्वाहा ॥८॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ असौ\ यस्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ असौ यस्</summary>
+
+असौ᳓ य᳓स् ताम्रो᳓ अरुण᳓  
+उत᳓ बभ्रु᳓स् सुमङ्ग᳓लः ।   
+ये᳓ चेमाँ᳓ रुद्रा᳓ अभि᳓तो दिक्षु᳓ [2]   
+**श्रिता᳓स्** सहस्रशो᳓ **ऽवैषाँ हे᳓ड ईमहे** ।
+</details>
+</div>
+
+ ॥१॥ ( पञ्चदशसु, रुद्रायेदं॰ ) 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra/02_yA_ta_iShush.md">
+या᳓ त इ᳓षुश् शिव᳓तमा  
+**शिव᳓म् बभू᳓व** ते ध᳓नुः ।   
+शिवा᳓ शरव्या᳙+++(=इषुधिः)+++ या तव  
+त᳓या नो रुद्र **मृडय** ।
+</div>
+
+ ॥२॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ या\ ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ या ते</summary>
+
+या᳓ ते रुद्र **शिवा᳓ तनू᳓र्**  
+अ᳓घोरा᳓ ऽपाप-काशिनी ।   
+त᳓या नस् तनु᳓वा श᳓न्तमया  
+गि᳓रि-शन्त+++(←शम्)+++ +अभि᳓ **चाकशीहि** ।
+</details>
+</div>
+
+ ॥३॥ यामिषुं॰ जगत्स्वाहा ।।४॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०४\ शिवेन\ वचसा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ शिवेन वचसा</summary>
+
+शिवे᳓न व᳓चसा त्वा  
+गि᳓रिशा᳓च्छा **वदामसि** ।   
+य᳓था नस् स᳓र्वम् इ᳓ज् ज᳓गद्  
+अयक्ष्मँ᳓ **सुम᳓ना अ᳓सत्** ।
+</details>
+</div>
+
+ ॥ ५॥ अध्यवो॰ धान्यः स्वाहा ॥६॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ असौ\ यस्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ असौ यस्</summary>
+
+असौ᳓ य᳓स् ताम्रो᳓ अरुण᳓  
+उत᳓ बभ्रु᳓स् सुमङ्ग᳓लः ।   
+ये᳓ चेमाँ᳓ रुद्रा᳓ अभि᳓तो दिक्षु᳓ [2]   
+**श्रिता᳓स्** सहस्रशो᳓ **ऽवैषाँ हे᳓ड ईमहे** ।
+</details>
+</div>
+
+ ॥७॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ असौ\ योऽवसर्पति" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ असौ योऽवसर्पति</summary>
+
+असौ᳓ यो᳙ऽवस᳓र्पति  
+नी᳓लग्रीवो वि᳓लोहितः ।   
+उतै᳓नङ् गोपा᳓ **अदृशन्न्**  
+**अ᳓दृशन्न्** उद-हार्यः᳙ ।   
+उतै᳓नव्ँ वि᳓श्वा भूता᳓नि  
+स᳓ **दृष्टो᳓ मृडयाति** नः ।
+</details>
+</div>
+
+ ॥८॥ नमो अस्तु॰ करन्नमस्स्वाहा ॥९॥ प्रमुञ्च॰ वप स्वाहा ॥१०॥ अवतत्य॰ भव स्वाहा ॥११॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ११\ विज्यन्\ धनु" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
+<details open><summary>विश्वास-प्रस्तुतिः - ११ विज्यन् धनु</summary>
+
+वि᳓-ज्यन् ध᳓नुᳵ कपर्दि᳓नो  
+वि᳓शल्यो बा᳓णवाँ+++(=इषुधिर्)+++ उत᳓ ।   
+अ᳓नेशन्न्+++(←नश्)+++ अस्ये᳓षव  
+आभु᳓र् अस्य निषङ्ग᳓थिः+++(=निषङ्ग-धिः इति माध्यन्दिनो वरः)+++ ।
+</details>
+</div>
+
+ ।।१२॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १२\ या\ ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
+<details open><summary>विश्वास-प्रस्तुतिः - १२ या ते</summary>
+
+या᳓ ते हेति᳓र् मीढुष्टम  
+**ह᳓स्ते बभू᳓व** ते ध᳓नुः ।   
+त᳓यास्मा᳓न् विश्व᳓तस् त्व᳓म्  
+अयक्षम᳓या **प᳓रि भुज** ।
+</details>
+</div>
+
+ ॥१३॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra/14_namas_te_astv.md">
+**न᳓मस्** ते अस्त्व् आ᳓युधाय+ अ᳓नातताय धृष्ण᳓वे ।   
+उभा᳓भ्याम् उत᳓ ते न᳓मो बाहु᳓भ्यान् त᳓व ध᳓न्वने ।
+</div>
+
+ ॥ १४ ॥ परि ते॰ धोहि तँ स्वाहा ॥१५॥
 [[TODO : परिष्कार्यम्]]
 
 इति ॥ स्विष्टकृदादि प्रागुत्तरपरिषेकात्कृत्वाऽग्रेणाऽग्निमर्कपर्णेषु हुतशेषं[^१] निदधाति । - 
 
 [१]: हुतशेषनिधानं‌  गृह्यकारिकायामुक्तम् ।।
 
-> यो रुद्रो अग्नौ॰ नमो अस्तु
-[[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/5/5/09/38_yo_rudro.md">
+यो᳓ रुद्रो᳓ अग्नौ᳓ , यो᳓ अप्सु᳓ ,  
+य᳓ ओ᳓षधीषु, यो᳓ रुद्रो᳓  
+वि᳓श्वा भु᳓वना **विवे᳓श**   
+त᳓स्मै रुद्रा᳓य **न᳓मो अस्तु᳓** ।
+</div>
 
 इति । उत्तरपरिषेकादि होमशेषं समाप्य रुद्रजपं कृत्वाऽध्वर्यवे गोमिथुनं दद्यात् ॥ अथ वृषभं प्रदक्षिणमग्निं पर्याणयति- 
 
@@ -90,9 +227,19 @@ title = "१४ वृषोत्सर्गविधिः"
 
 इति ॥ अथ वृषभं वत्सतरीश्चोतकेन 'आपो हि ष्ठादिभिः' स्नापयित्वा वस्त्रगन्धपुष्पादिभिरलङ्करोति -
 
-> शिवस्त्वष्टरिहागहि विभुः पोष उतत्मना । यज्ञे यज्ञेन उदव ॥ पिशङ्गरूपः सुभरो वयोधाः श्रुष्टी वीरो जायते देवकामः । प्रजां त्वष्टा विष्यतु नाभिमस्मे अथा देवानामप्येतु 
-पाथः 
-[[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:०७|०८)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/1/11_chitrAdiyAjyApuronuvAkyAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ शिवस्त्वष्टरिहा</summary>
+
+शिव᳓स्त्वष्टरिहा᳓ गहि विभुᳶ᳓ पो᳓ष उत᳓ त्म᳓ना ।   
+यज्ञे᳓यज्ञे न उ᳓दव ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ पिशङ्गरूपस्सुभरो</summary>
+
+पिश᳓ङ्गरूपस्सुभ᳓रो वयोधा᳓श्श्रुष्टी᳓ वीरो᳓ जायते देव᳓कामः ।    
+प्रजा᳓न्त्व᳓ष्टा वि᳓ ष्यतु ना᳓भिमस्मे᳓ अ᳓था देवा᳓नाम᳓प्येतु पा᳓थः ।
+</details>
+</div>
 
 इति द्वाभ्याम् ॥ अथ वृषस्य दक्षिणोरौ शिवालङ्गं त्रिशूलं चाऽग्नितप्तेनाऽयसा विलिख्य तत्र रुद्रं षोडशोपचारैरभ्यर्च्य
 
@@ -131,18 +278,69 @@ title = "१४ वृषोत्सर्गविधिः"
 
 इत्युत्सृजेत् ॥ अथैनं मध्ये गोष्वपिसृजति - 
 
-> एतं युवानं परि वो ददामि तेन कीडन्तीश्चरत प्रियेण । मा नः शाप्त जनुषा सुभागा रायस्पोषेण समिषा मदेम ॥ नमो महिम्न उत चक्षुषे ते मरुतां पितस्तदहं गृणामि । अनुमन्यस्व सुयजा यजाम जुष्टं देवानामिदमस्तु हव्यम् । देवानामेष उपनाह आसीदपां गर्भ ओषधीषु न्यक्तः । सोमस्य द्रप्समवृणीत पूषा बृहन्नद्रिरभवत्तदेषाम् ॥ पिता वत्सानां पतिरघ्नियानामथो पिता महतां गर्गराणाम् । वत्सो जरायु प्रतिधुक्पीयूष आमिक्षा मस्तु घृतमस्य रेतः 
-[[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/3/09_jIrNavRShabhAlambhaH/01_etay.NyuvAnampari_vo.md">
+एतय्ँ᳓यु᳓वानम्प᳓रि वो ददामि ते᳓न क्री᳓डन्तीश्चरत प्रिये᳓ण ।  
+मा᳓ नश्शाप्त जनु᳓षा सुभागा राय᳓स्पो᳓षेण स᳓मिषा᳓ मदेम ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/3/09_jIrNavRShabhAlambhaH/02_namo_mahimna_uta.md">
+न᳓मो महिम्न᳓ उत᳓ च᳓क्षुषे ते म᳓रुताम्पितस्त᳓दह᳓ङ्गृणामि ।   
+अ᳓नु मन्यस्व सुय᳓जा यजाम जु᳓ष्टन्देवा᳓नामिद᳓मस्तु हव्य᳓म् ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/3/09_jIrNavRShabhAlambhaH/03_devAnAmeSha_upanAha.md">
+देवा᳓नामेष᳓ उपनाह᳓ आसीदपा᳓ङ्ग᳓र्भ ओ᳓षधीषु न्य᳙क्तः ।  
+सो᳓मस्य द्रप्स᳓मवृणीत पूषा᳓ [28]  बृह᳓न्न᳓द्रिरभवत्त᳓देषाम् ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/3/09_jIrNavRShabhAlambhaH/04_pitA_vatsAnAmpatiraghniyAnAmatho_pitA.md">
+पिता᳓ वत्सा᳓नाम्प᳓तिरघ्निया᳓नाम᳓थो पिता᳓ महता᳓ङ्ग᳓र्गराणाम् ।   
+वत्सो᳓ जरा᳓यु प्रतिधु᳓क्पीयू᳓ष आमि᳓क्षा म᳓स्तु घृत᳓मस्य रे᳓तः ।
+</div>
 
 इति । गच्छन्तमनुमन्त्रयते -
 
-> त्वां गावो वृणत राज्याय त्वाँहवन्त मरुतः स्वर्काः । वर्ष्मन्क्षत्रस्य ककुभि शिश्रियाणस्ततो न उग्रो विभजा वसूनि
-[[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/3/09_jIrNavRShabhAlambhaH/05_tvAngAvo-vRNata.md">
+त्वा᳓ङ्गा᳓वोऽवृणत राज्या᳓य त्वाँ᳓ हवन्त मरु᳓तस्स्वर्काः᳓ ।   
+व᳓र्ष्मन्क्षत्र᳓स्य ककु᳓भि शिश्रियाण᳓स्त᳓तो न उग्रो᳓ वि᳓ भजा व᳓सूनि ।
+</div>
 
 इति ॥ गोमध्यस्थमनुमन्त्रयते - 
 
-> मयोभूर्वातो अभिवातूस्रा ऊर्जस्वतीरोषधीरारिशन्ताम् । पीवस्वतीर्जीवधन्याः पिबन्त्ववसाय पद्वते रुद्र मृड ॥ याः सरूपा विरूपा एकरूपा यासामग्निरिष्ट्या नामानि वेद । या आङ्गिरसस्तपसेह चकुस्ताभ्यः पर्जन्य महि शर्म यच्छ ॥ या देवेषु तनुवमैरयन्त यासाँ सोमो विश्वा रूपाणि वेद । ता अस्मभ्यं पयसा पिन्वमानाः प्रजावतीरिन्द्रगोष्ठे रिरीहि ॥ प्रजापतिर्मह्यमेता रराणो विश्वैर्देवैः पितृभिः संविदानः । शिवाः सतीरुप नो गोष्ठमाकस्तासां वयं प्रजया सँ सदेम
-[[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:०१|०२|०३|०४)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/4/17_gavya-homaH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ मयोभूर् वातो</summary>
+
++++(दश गव्यानि जुहोति। त्रैष्टुभः सर्वोनुवाकः । इह धृतिरित्यादि यजुः ।)+++  
++++(हे रुद्र!)+++ मयोभू᳓र् वा᳓तो अभि᳓ वातु + उस्रा᳓+++(=गाः)+++  
+ऊ᳓र्जस्वतीर् ओ᳓षधीर् आ᳓रिशन्ताम्+++(=आहरन्तु)+++ ।  
+पी᳓वस्वतीर् जीव᳓-धन्याᳶ+++(=धनार्हा [वत्साः])+++ पिबन्त्व्  
+अवसा᳓य+++(=अवनीयाय)+++ पद्व᳓ते +++(हे)+++ रुद्र मृड ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ यास् सरूपा</summary>
+
+या᳓स् स᳓रूपा वि᳓रूपा ए᳓क-रूपा ,  
+या᳓साम् अग्नि᳓रि᳓ष्ट्या ना᳓मानि वे᳓द +++(अन्यदेवतापेक्षया सर्वदेवमुखत्वात्)+++।  
+या᳓ अ᳓ङ्गिरसस् त᳓पसेह᳓ चक्रु᳓स् ,  
+ता᳓भ्यᳶ +++(गोभ्यः)+++ पर्जन्य म᳓हि श᳓र्म यच्छ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ या देवेषु</summary>
+
+या᳓ देवे᳓षु तनु᳓वम् ऐ᳓रयन्त  
+या᳓साँ सो᳓मो वि᳓श्वा रूपा᳓णि +++(दध्यादिलक्षणानि)+++ वे᳓द ।  
+ता᳓ अस्म᳓भ्यम् प᳓यसा पि᳓न्वमानाᳶ  
+प्रजा᳓वतीर् इन्द्र गोष्ठे᳓ रिरीहि+++(=समागमय)+++ ।[43]
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ प्रजापतिर्</summary>
+
+प्रजा᳓पतिर् म᳓ह्यम् एता᳓ +++(गावो)+++ र᳓राणो+++(=ददन्)+++ ,  
+वि᳓श्वैर् देवैᳶ᳓ पितृ᳓भिस् सव्ँविदानः᳓+++(=ऐकमत्यं गतः)+++ ।  
+शिवा᳓स् सती᳓र् उ᳓प नो गोष्ठ᳓म् आ᳓कस्+++(=आकरोतु)+++ ,  
+ता᳓साव्ँ वय᳓म् प्रज᳓या सँ᳓ सदेम ।
+</details>
+</div>
 
 इति ॥ 
 

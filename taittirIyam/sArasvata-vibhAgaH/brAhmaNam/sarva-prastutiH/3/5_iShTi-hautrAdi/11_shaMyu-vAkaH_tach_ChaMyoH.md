@@ -11,7 +11,7 @@ unicode_script: devanagari
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ तच् छंयोर्</summary>
 
 +++(फलं)+++ त᳓च् छंयो᳓र् +++(बार्हस्पत्याद्)+++ **आ᳓वृणीमहे** -  
 +++(देवान् प्रति)+++ गातुं᳓ +++(=गमनं [हविषाम्])+++ - यज्ञा᳓य,  
@@ -45,7 +45,7 @@ a path for the lord of the sacrifice!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ दैवी</summary>
 
 दै᳓वी स्वस्ति᳓रस्तु नः ।  
 स्वस्ति᳓र् मा᳓नुषेभ्यः ।  
@@ -77,7 +77,7 @@ Upward may the medicine go!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ ऊर्ध्वञ् जिगातु</summary>
 
 ऊर्ध्व᳓ञ् जिगातु+++(=गच्छतु)+++ भेषज᳓म् ।  
 श᳓न् नो अस्तु द्विप᳓दे ।  

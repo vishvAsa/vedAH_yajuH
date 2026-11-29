@@ -3,7 +3,7 @@ title: ०२ अग्निहोत्रसान्नायासाधा
 unicode_script: devanagari
 
 ---
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ यद्विष्षण्णेन</summary>
 
 य᳓द्वि᳓ष्षण्णेन जुहुया᳓द् अ᳓प्रजा अपशु᳓र्य᳓जमानस्स्यात् ।
 </details>
@@ -41,7 +41,7 @@ the sacrificer would be without offspring, without domestic animals.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ यदनायतने</summary>
 
 य᳓द᳓नायतने निन᳓येद् अनायतन᳓स्स्यात् ।
 </details>
@@ -65,7 +65,7 @@ If he were to pour it out on an improper place,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ प्राजापत्ययर्चा</summary>
 
 प्राजापत्य᳓यर्चा᳓ वल्मीकवपा᳓याम᳓वनयेत् ।
 </details>
@@ -122,7 +122,7 @@ he would be without a proper place.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ प्राजापत्यो वै</summary>
 
 प्राजापत्यो᳓ वै᳓ वल्मी᳓कः ।
 </details>
@@ -154,7 +154,7 @@ With a verse to Prajāpati, he should pour it out into the mound of an anthill.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ यज्ञ प्रजापतिः</summary>
 
 यज्ञᳶ᳓ प्रजा᳓पतिः ।
 </details>
@@ -188,7 +188,7 @@ The anthill belongs to Prajāpati.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ प्रजापतावेव</summary>
 
 प्रजा᳓पतावेव᳓ यज्ञ᳓म्प्र᳓तिष्ठापयति ।
 </details>
@@ -212,7 +212,7 @@ He establishes the sacrifice in Prajāpati.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ "भू"रित्याह</summary>
 
 "भू᳓"रि᳓त्याह ।
 </details>
@@ -248,7 +248,7 @@ He says: 'Bhūḥ.'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ भूतो वै</summary>
 
 भूतो᳓ वै᳓ प्रजा᳓पतिः ॥10॥
 </details>
@@ -278,7 +278,7 @@ Prajāpati is being.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ भूतिमेवोपैति</summary>
 
 भू᳓तिमेवो᳓पैति ।
 </details>
@@ -301,7 +301,7 @@ He attains prosperity.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० तत्कृत्वा</summary>
 
 त᳓त्कृत्वा᳓ ।  
 अन्या᳓न्दुग्ध्वा᳓ पु᳓नर्होतव्य᳙म् ।
@@ -345,7 +345,7 @@ and having milked another \[cow\], an offering should be made again.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ सैव तत</summary>
 
 सै᳓व᳓ त᳓तᳶ प्रा᳓यश्चित्तिः  ।
 </details>
@@ -373,7 +373,7 @@ That is the expiation for it.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ यत्कीटावपन्नेन</summary>
 
 य᳓त्कीटा᳓वपन्नेन जुहुया᳓द् अ᳓प्रजा अपशु᳓र्य᳓जमानस्स्यात् ।
 </details>
@@ -405,7 +405,7 @@ the sacrificer would be without offspring, without domestic animals.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ यदनायतने</summary>
 
 य᳓द᳓नायतने निन᳓येद् अनायतन᳓स्स्यात् ।
 </details>
@@ -430,7 +430,7 @@ he would be without a proper place.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ मध्यमेन पर्णेन</summary>
 
 मध्यमे᳓न पर्णे᳓न द्यावापृथिव्य᳙यर्चा᳓ऽन्तᳶपरिधि᳓ नि᳓नयेत् ।
 </details>
@@ -462,7 +462,7 @@ With the middle \[leaf\] of the Palāśa tree, with a verse to heaven and earth,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ द्यावापृथिव्योरेवैनत्प्रतिष्ठापयति</summary>
 
 द्या᳓वापृथिव्यो᳓रेवै᳓नत्प्र᳓तिष्ठापयति ॥11॥
 </details>
@@ -485,7 +485,7 @@ He establishes it in heaven and earth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ तत्कृत्वा</summary>
 
 त᳓त्कृत्वा᳓ +अन्या᳓न्दुग्ध्वा᳓ पु᳓नर्होतव्य᳙म् ।
 </details>
@@ -518,7 +518,7 @@ and having milked another \[cow\], an offering should be made again.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ सैव तत</summary>
 
 सै᳓व᳓ त᳓तᳶ प्रा᳓यश्चित्तिः ।
 </details>
@@ -541,7 +541,7 @@ That is the expiation for it.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ यदववृष्टेन</summary>
 
 य᳓द᳓ववृष्टेन जुहुया᳓द् अ᳓परूपमस्यात्म᳓ञ्जायेत ।
 </details>
@@ -566,7 +566,7 @@ a disfigurement would arise on his body:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ किलासो वा</summary>
 
 किला᳓सो वा स्या᳓दर्शसो᳓ वा य᳓त्प्र᳓त्येया᳓द् यज्ञव्ँ᳓ वि᳓च्छिन्द्यात् ।
 </details>
@@ -601,7 +601,7 @@ he would interrupt the sacrifice.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० स जुहुयात्</summary>
 
 स᳓ जुहुयात् ।
 </details>
@@ -705,7 +705,7 @@ He should offer \[saying\]:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ मित्रेणैवैनत्कल्पयति</summary>
 
 मित्रे᳓णैवै᳓नत्कल्पयति ।
 </details>
@@ -729,7 +729,7 @@ Mitra gazes upon the settlements unblinking;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ तत्कृत्वा</summary>
 
 त᳓त्कृत्वा᳓ +अन्या᳓न्दुग्ध्वा᳓ पु᳓नर्होतव्य᳙म् ।
 </details>
@@ -763,7 +763,7 @@ to truth offer the ghee-rich oblation.'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ सैव तत</summary>
 
 सै᳓व᳓ त᳓तᳶ प्रा᳓यश्चित्तिः ।
 </details>
@@ -787,7 +787,7 @@ Having done that,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ यत्पूर्वस्यामाहुत्याँ</summary>
 
 य᳓त्पू᳓र्वस्यामा᳓हुत्याँ हुता᳓यामु᳓त्तरा᳓ऽऽहुतिस्स्क᳓न्देद्  द्विपा᳓द्भिᳶ पशु᳓भिर्य᳓जमानो व्यृ᳙ध्येत ।
 </details>
@@ -827,7 +827,7 @@ If, when the first offering has been offered, the subsequent offering spills,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ यदुत्तरयाऽभिजुहुयाच्चतुष्पाद्भि</summary>
 
 य᳓दु᳓त्तरयाऽभि᳓जुहुया᳓च्च᳓तुष्पाद्भिᳶ पशु᳓भिर्य᳓जमानो व्यृ᳙ध्येत ।
 </details>
@@ -864,7 +864,7 @@ If he should pour \[an offering\] over it with the subsequent \[mantra\],
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ "यत्र वेत्थ</summary>
 
 "य᳓त्र वे᳓त्थ वनस्पते देवा᳓नाङ्गु᳓ह्या ना᳓मानि ।  
 त᳓त्र हव्या᳓नि गामये᳓"ति वानस्पत्य᳓यर्चा᳓ समि᳓धमाधा᳓य तूष्णी᳓मेव᳓ पु᳓नर्जुहुयात् ।
@@ -899,7 +899,7 @@ there convey the oblations,'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ वनस्पतिनैव</summary>
 
 व᳓नस्प᳓तिनैव᳓ यज्ञ᳓स्या᳓र्ताञ्चा᳓नार्ताञ्चा᳓हुती वि᳓दाधार ।
 </details>
@@ -928,7 +928,7 @@ Through the forest lord he supports the injured and the uninjured offerings of t
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ तत्कृत्वा</summary>
 
 त᳓त्कृत्वा᳓ +अन्या᳓न्दुग्ध्वा᳓ पु᳓नर्होतव्य᳙म् ।
 </details>
@@ -979,7 +979,7 @@ and having milked another \[cow\], an offering should be made again.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० सैव तत</summary>
 
 सै᳓व᳓ त᳓तᳶ प्रा᳓यश्चित्तिः ।
 </details>
@@ -1019,7 +1019,7 @@ That is the expiation for it.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ यत्पुरा</summary>
 
 य᳓त्पुरा᳓ प्रयाजे᳓भ्यᳶ प्रा᳓ङ᳓ङ्गारस्स्क᳓न्देद् अध्वर्य᳓वे च य᳓जमानाय चा᳓कँ स्यात् ॥
 </details>
@@ -1059,7 +1059,7 @@ there would be misfortune for the Adhvaryu and for the sacrificer.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ यद्दक्षिणा</summary>
 
 य᳓द्दक्षिणा᳓ ब्रह्म᳓णे च य᳓जमानाय चा᳓कँ स्यात् ।
 </details>
@@ -1091,7 +1091,7 @@ there would be misfortune for the Brahman and for the sacrificer.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ यत्प्रत्यग्</summary>
 
 य᳓त्प्रत्य᳓ग् हो᳓त्रे च प᳓त्नियै च य᳓जमानाय चा᳓कँ स्यात् ।
 </details>
@@ -1124,7 +1124,7 @@ If northward,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३४ यदुदङ्ङ्</summary>
 
 य᳓दु᳓द᳓ङ्ङ् +अग्नी᳓धे च पशु᳓भ्यश्च य᳓जमानाय चा᳓कँ स्यात् ।
 </details>
@@ -1161,7 +1161,7 @@ there would be misfortune for the Agnīdh, the domestic animals, and the sacrifi
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ यदभिजुहुयाद्</summary>
 
 य᳓दभिजुहुया᳓द्   रुद्रो᳙ऽस्य पशू᳓न्घा᳓तुकस्स्यात् ।
 </details>
@@ -1206,7 +1206,7 @@ Rudra would be a slayer of his domestic animals.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ यन्नाभिजुहुयाद्</summary>
 
 य᳓न्ना᳓भिजुहुया᳓द् अ᳓शान्तᳶ प्र᳓ह्रियेत ॥
 </details>
@@ -1245,7 +1245,7 @@ it would be cast into \[the fire\] unappeased.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३७ स्रुवस्य</summary>
 
 स्रुव᳓स्य बु᳓ध्नेनाभिनि᳓दध्यात् ।
 </details>
@@ -1306,7 +1306,7 @@ He should press it down with the bottom of the sruva spoon:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ मा तमो</summary>
 
 मा᳓ तमो मा᳓ यज्ञ᳓स्तमन्मा᳓ य᳓जमानस्तमत् ।
 </details>
@@ -1338,7 +1338,7 @@ He should press it down with the bottom of the sruva spoon:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३९ नमस्ते</summary>
 
 न᳓मस्ते अस्त्वायते᳓ ।
 </details>
@@ -1361,7 +1361,7 @@ Homage be to you coming;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४० नमो रुद्र</summary>
 
 न᳓मो रुद्र परायते᳓ ।
 </details>
@@ -1396,7 +1396,7 @@ homage, O Rudra, to you departing;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४१ नमो यत्र</summary>
 
 न᳓मो य᳓त्र निषी᳓दसि ।
 </details>
@@ -1434,7 +1434,7 @@ homage to where you sit down;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४२ अमुम्मा</summary>
 
 अमु᳓म्मा᳓ हिँसीरमु᳓म्मा᳓ हिँसीरि᳓ति ये᳓न स्क᳓न्देत् ।
 </details>
@@ -1473,7 +1473,7 @@ do not harm so-and-so, do not harm so-and-so'—referring to the one towards who
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४३ तम्प्रहरेत्</summary>
 
 त᳓म्प्र᳓हरेत् ।
 </details>
@@ -1496,7 +1496,7 @@ He should cast it \[into the fire\]:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४४ सहस्रशृङ्गो</summary>
 
 सह᳓स्रशृङ्गो वृषभो᳓ जात᳓वेदाः ।
 </details>
@@ -1531,7 +1531,7 @@ He should cast it \[into the fire\]:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४५ स्तोमपृष्ठो</summary>
 
 स्तो᳓मपृष्ठो घृत᳓वान्त्सुप्र᳓तीकः ।
 </details>
@@ -1561,7 +1561,7 @@ backed by chants, rich in ghee, fair-faced,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४६ मा नो</summary>
 
 मा᳓ नो हासीन्मेत्थितो᳓ ने᳓त्त्वा ज᳓हाम ।  
 गोपोष᳓न्नो वीरपोष᳓ञ्च यच्छे᳓ति ।
@@ -1594,7 +1594,7 @@ bestow on us increase of cattle and increase of heroes.'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४७ ब्रह्मणैवैनम्प्रहरति</summary>
 
 ब्र᳓ह्मणैवै᳓नम्प्र᳓हरति ।
 </details>
@@ -1617,7 +1617,7 @@ With the brahman he casts it.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४८ सैव तत</summary>
 
 सै᳓व᳓ त᳓तᳶ प्रा᳓यश्चित्तिः ॥16॥
 </details>

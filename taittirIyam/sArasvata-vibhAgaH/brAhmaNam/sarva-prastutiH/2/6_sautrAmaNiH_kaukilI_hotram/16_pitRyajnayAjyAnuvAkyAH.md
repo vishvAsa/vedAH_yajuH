@@ -12,7 +12,7 @@ unicode_script: devanagari
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ उशन्तस्त्वा</summary>
 
 उश᳓न्तस्त्वा हवामह आ᳓ नो अग्ने सुकेतु᳓ना ।  
 </details>
@@ -52,7 +52,7 @@ The Fathers, releasing from distress, devoted to soma,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ त्वँ सोम</summary>
 
 त्वँ᳓ सोम महे᳓ भ᳓गन्त्वँ᳓ सोम प्र᳓चिकितो मनीषा᳓ ।  
 </details>
@@ -93,7 +93,7 @@ becoming immortal, both higher and lower,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ त्वया हि</summary>
 
 त्व᳓या हि᳓ नᳶ पित᳓रस्सोम पू᳓र्वे त्वँ᳓ सोम पितृ᳓भिस्सव्ँविदानः᳓ ।  
 ब᳓र्हिषदᳶ पितर आ᳓ऽह᳓म्पितॄ᳓न् ।  
@@ -166,73 +166,11 @@ may they speak in our favor, may they protect us,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/16_pitRyajnayAjyAnuvAkyAH/04_agniShvAttAnRtumato.md">
+</div>
 
-अग्निष्वात्ता᳓नृतुम᳓तो हवामहे ।  
-न᳓राशँ᳓से सोमपीथय्ँ᳓य᳓ आशुः᳓ ।   
-ते᳓ नो अ᳓र्वन्तस्सुह᳓वा भवन्तु ।  
-श᳓न्नो भवन्तु द्विप᳓दे श᳓ञ्च᳓तुष्पदे ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
-
-अ॒ग्नि॒ष्वा॒त्तानृ॑तु॒मतो॑ हवामहे ।  
-नरा॒शँसे॑ सोमपी॒थय्ँय आ॒शुः ।   
-ते नो॒ अर्व॑न्तस्सु॒हवा॑ भवन्तु ।  
-शन्नो॑ भवन्तु द्वि॒पदे॒ शञ्चतु॑ष्पदे ।
-</details>
-
-<details><summary>मूलम् - मैत्रायणीयम्</summary>
-
-अग्निष्वात्ता᳓न् ऋतुम᳓तो हवामहे न᳓राशँ᳓से सोमपीथँ᳓ य᳓ आशुः᳓  
-ते᳓ नो वि᳓प्रासः सुह᳓वा मृडन्तु शं᳓ नो भवन्तु द्विप᳓दे शं᳓ च᳓तुष्पदे
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-अग्नि-ष्वात्ता᳓न् । ऋतुम᳓तः । हवामहे । न᳓राशं᳓से । सोम-पीथ᳓म् । यः᳓ । आशुः᳓ । ते᳓ । न । उ । अ᳓र्वन्तः । सु-ह᳓वा । भवन्तु । श᳓न्नः । भवन्तु । द्वि-प᳓दे । श᳓म् । च᳓तुः-पदे ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
-
-- अग्नि-ष्वात्ता᳓न् (*TS*-0/1, *TB*-2/8, *SB-M*-2/6, *SB-K*-2/6, *VS-M*-1/7, *VS-K*-1/4, *KS*-1/2)
-- ऋतुम᳓तः (*TB*-1, *VS-M*-1, *VS-K*-1, *KS*-1)
-- हवामहे (*TS*-10, *RV*-93, *TB*-9, *AV*-32, *SB-M*-9, *SB-K*-5, *VS-M*-14, *VS-K*-11, *KS*-7)
-- न᳓राशं᳓से (*TB*-1, *KS*-1)
-- सोम-पीथ᳓म् (*TS*-14/33, *RV*-1/2, *TB*-5/13, *TK*-0/1, *AV*-1/2, *SB-M*-8/14, *SB-K*-8/19, *VS-M*-2/3, *VS-K*-1/3, *KS*-1/4)
-- यः᳓ (*TS*-687/3383, *RV*-1038/4011, *TB*-503/1735, *TK*-123/227, *AV*-928/3120, *SB-M*-1906/8327, *SB-K*-1905/8438, *VS-M*-137/639, *VS-K*-108/581, *KS*-223/818)
-- आशुः᳓ (*TS*-8/15, *RV*-8/76, *TB*-4/8, *TK*-1/2, *AV*-3/18, *SB-M*-9/13, *SB-K*-8/13, *VS-M*-7/11, *VS-K*-6/11, *KS*-2/5)
-- ते᳓ (*TS*-451/4763, *RV*-282/3136, *TB*-196/2709, *TK*-12/363, *AV*-224/3165, *SB-M*-1028/20457, *SB-K*-914/20018, *VS-M*-118/768, *VS-K*-88/624, *KS*-91/1225)
-- नः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-587, *RV*-2404, *TB*-203, *TK*-14, *AV*-1014, *SB-M*-517, *SB-K*-533, *VS-M*-428, *VS-K*-348, *KS*-252)
-- वि᳓प्रासः (*TS*-0/22, *RV*-28/218, *TB*-0/8, *AV*-5/31, *SB-M*-0/13, *SB-K*-0/11, *VS-M*-2/18, *VS-K*-2/18, *KS*-0/9)
-- सु-ह᳓वा (*TS*-3/9, *RV*-6/30, *TB*-3/4, *AV*-8/17, *SB-K*-0/1, *VS-M*-1/5, *VS-K*-1/4, *KS*-2/3)
-- मृडन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-2, *AV*-1)
-- श᳓म् (*TS*-33, *RV*-159, *TB*-19, *TK*-1, *AV*-185, *SB-M*-27, *SB-K*-29, *VS-M*-39, *VS-K*-21, *KS*-13)
-- नः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-587, *RV*-2404, *TB*-203, *TK*-14, *AV*-1014, *SB-M*-517, *SB-K*-533, *VS-M*-428, *VS-K*-348, *KS*-252)
-- भवन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-19, *RV*-28, *TB*-6, *AV*-45, *SB-M*-7, *SB-K*-7, *VS-M*-18, *VS-K*-14, *KS*-9)
-- द्वि-प᳓दे (*TS*-7/21, *RV*-11/16, *TB*-6/15, *TK*-1, *AV*-3/23, *SB-M*-6/11, *SB-K*-5/8, *VS-M*-5/10, *VS-K*-3/10, *KS*-4/8)
-- श᳓म् (*TS*-33, *RV*-159, *TB*-19, *TK*-1, *AV*-185, *SB-M*-27, *SB-K*-29, *VS-M*-39, *VS-K*-21, *KS*-13)
-- च᳓तुः-पदे (*TS*-7/24, *RV*-12/15, *TB*-5/12, *TK*-1, *AV*-4/23, *SB-M*-2/11, *SB-K*-1/14, *VS-M*-9/18, *VS-K*-5/13, *KS*-5/11)
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-'पितृभ्योऽग्निष्वात्तेभ्योऽभिवान्यायै दुग्धे मन्थम्'17 इत्यत्र 'अग्निष्वात्ताः पितरस्सोम्यासः'18 इत्येषा पुरोनुवाक्या ।  
- ता एताः 'त्वं सोम प्रचिकितः'18 इत्याद्यास्सप्त संहितायां 'उशन्तस्त्वा' इत्यनुवाके व्याख्याताः ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अग्निष्वात्ता अग्निष्वात्त नामकाः पितरः पितृविशेषाः । ते च चातुर्मास्यगतपितृयज्ञब्राह्यणे स्पष्टमभिहिताः - 'ये वा अयज्वानो गृहमेधिनः । ते पितरोऽग्निष्वात्ताः' इति । मनुष्यजन्मन्यग्निष्टोमादियागमकृत्वा स्मार्तकर्मनिष्ठाः सन्तो मृत्वा च पितृत्वं गताः तानग्रिष्वात्तानृतुमत ऋतुरूपेण यज्ञकालेन युक्तान् हवाहमे आह्वयामः । ये पितरो नराशंसे नरैः शंसनीय यज्ञे सोमादिरूपेण सोमपीथं सोमपानमाशुः प्राप्तवन्तः ते पितरो नोऽस्माकं सुहवाः सुखेनाह्वातुं शक्या अर्वन्तः शीघ्रगतिमन्तो भवन्तु । नोऽस्माकं द्विपदे मनुष्याय शं सुखकरा भवन्तु । चतुष्पदे पशवे च शं भवन्तु ॥
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-We invoke the Agniṣvāttas, who keep their seasons, who enjoyed the drinking of Soma at the Narāśaṃsa;  
-may those sages, easily invoked, be gracious to us; may they bring welfare to our two-footed, welfare to our four-footed.
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/6_sautrAmaNiH_kaukilI_hotram/16_pitRyajnayAjyAnuvAkyAH/04_agniShvAttAnRtumato.md">
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -242,7 +180,7 @@ may those sages, easily invoked, be gracious to us; may they bring welfare to ou
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ ये</summary>
 
 ये᳓ अग्निष्वात्ता᳓ ये᳓ऽनग्निष्वात्ताः ॥75॥  
 अँहोमु᳓चᳶ पित᳓रस्सोम्या᳓सः ।  
@@ -285,42 +223,13 @@ consumed by fire, in agreement with the seasons,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/16_pitRyajnayAjyAnuvAkyAH/06_vAnyAyai_dugdhe.md">
+</div>
 
-वान्या᳙यै दुग्धे᳓ जुष᳓माणाᳵ करम्भ᳓म् ।  
-उदी᳓राणा अ᳓वरे प᳓रे च।  
-अग्निष्वात्ता᳓ ऋतु᳓भिस्सव्ँविदानाः᳓ ।  
-इ᳓न्द्रवन्तो हवि᳓रिद᳓ञ्जुषन्ताम् ।  
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/6_sautrAmaNiH_kaukilI_hotram/16_pitRyajnayAjyAnuvAkyAH/06_vAnyAyai_dugdhe.md">
+</div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-accompanied by Indra, may they enjoy this oblation.  
-When, O Agni, bearer of ancestral oblations; you, O Agni, praised, O Jātavedas;
-</details>
-
-<details><summary>मूलम्</summary>
-
-वा॒न्या॑यै दु॒ग्धे जु॒षमा॑णाᳵ कर॒म्भम् ।  
-उ॒दीरा॑णा॒ अव॑रे॒ परे॑ च।  
-अ॒ग्नि॒ष्वा॒त्ता ऋ॒तुभि॑स्सव्ँविदा॒नाः ।  
-इन्द्र॑वन्तो ह॒विरि॒दञ्जु॑षन्ताम् ।  
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-वान्या᳙यै । दुग्धे᳓ । जुष᳓माणाः । करम्भ᳓म् । उत्-ई᳓राणाः । अ᳓वरे । प᳓रे । च । अग्नि-स्वात्ताः᳓ । ऋतु᳓भिः । सम्-विदानाः᳓ । इ᳓न्द्रवन्तः । हविः᳓ । इद᳓म् । जुषन्ताम् ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अग्निष्वात्तनामकाः पितरो मदीयमिदं हविर्जुषन्ताम् । कीदृशा अग्निष्वात्ताः? वान्यायै मृतवत्साया धेनोर्दुग्धे प्रक्षिप्तं करम्भं यवपिष्टरूपं मन्थं जुषाणाः । तेषु मध्ये ये परे उत्कृष्टाः ये चावरे निकृष्टाः ते सर्वेऽप्युदीराणा अस्मिन्कर्मणि उत्कर्षेण प्राप्ता ऋतुभिर्यज्ञकालाभिमानिदेवैः सह संविदाना ऐकमत्यं गताः इन्द्रवन्तः परमैश्वर्ययुक्तेन पितृराजेन यमेन संयुक्ताः ॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ यदग्ने कव्यवाहन</summary>
 
 य᳓दग्ने कव्यवाहन त्व᳓मग्न ईडितो᳓ जातवेदः ।  
 मा᳓तली कव्यैः᳓ ।  
@@ -377,7 +286,7 @@ who, yearning among the gods, took delight;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ ये</summary>
 
 ये᳓ तातृपु᳓र्देवत्रा᳓ जे᳓हमानाः ।  
 होत्रावृ᳓धस्स्तो᳓मतष्टासो अर्कैः᳓ ।  
@@ -707,55 +616,8 @@ Die bei den Göttern sitzend, lechzend dürsten, die Opfer kennend, mit Gesang g
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/16_pitRyajnayAjyAnuvAkyAH/09_havyavAhamajarampurupriyam.md">
+</div>
 
-हव्यवा᳓हमज᳓रम्पुरुप्रिय᳓म् ।  
-अग्नि᳓ङ्घृते᳓न हवि᳓षा सपर्य᳓न् ।   
-उ᳓पासदङ्कव्यवा᳓हम्पितृणा᳓म् ।  
-स᳓ नᳶ प्रजाव्ँ᳓ वीर᳓वतीँ स᳓मृण्वतु ॥76॥  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Serving Agni, the conveyor of oblations, ageless, dear to many,  
-with clarified butter, with the offering,  
-I have approached the ancestral oblation-bearer of the Fathers;  
-May he unite us with offspring rich in heroes!
-</details>
-
-<details><summary>मूलम्</summary>
-
-ह॒व्य॒वाह॑म॒जर॑म्पुरुप्रि॒यम् ।  
-अ॒ग्निङ्घृ॒तेन॑ ह॒विषा॑ सप॒र्यन् ।   
-उपा॑सदङ्कव्य॒वाह॑म्पितृ॒णाम् ।  
-स न॑ᳶ प्र॒जाव्ँ वी॒रव॑तीँ॒ समृ॑ण्वतु ॥76॥  
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-हव्य-वा᳓हम् । अ-ज᳓रम् । पुरु-प्रिय᳓म् । अग्नि᳓म् । घृते᳓न । हवि᳓षा । सपर्य᳓न् । उ᳓प । असदम् । कवि । अव । अ᳓हम् । पितृणा᳓म् । सः᳓ । नः । प्र-जा᳓म् । वीर᳓-वतीम् । स᳓म् । ऋण्वत् । उ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अहं स्विष्टकृदाख्यमिममग्निं उपासदं उपसन्नोऽस्मि । किं कुर्वन्? घृतेन हविषा सपर्यन् पूजयन् । कीदृशमग्निं? हव्यवाहं देवार्थं हव्यस्य वोढारं अजरं जरारहितं पुरुप्रियं पुरुषाणां बहूनां यजमानानां प्रियं पितॄणामर्थे कव्यवाहं कव्याख्यस्य हविषो वोढारम् । स तादृशोऽग्निः नोऽस्माकं वीरवतीं वीरैर्भृत्यैर्युक्तां प्रजां पुत्रपौत्रादिरूपां समृण्वतु सम्यक्प्रापयतु ॥
-
-अथ विनियोगसंग्रहः-
-पितृयज्ञे सामिधेनी ह्युशन्तस्त्वेति वर्णिता ।  
-नस्त्वं सोम इत्याज्यभागयोर्द्वे पुरोरुचौ ॥
-
-पितृमत्सोमयागे तु त्वं सोम प्रेत्युभे मते ।  
-पुरोनुवाक्ये याज्या तु त्वं सोमेत्यादिका मता ॥
-
-बर्हिषः पितृयागे तु वर्हिष्यादित्रयं तथा ।   
-अग्निष्वेति चतस्रस्स्युरग्निष्वात्तयजौ तथा ॥
-
-यदग्ने कव्यवाहेति कव्यवाहयजौ त्रयम् ।  
-येता द्वे स्विष्टकृद्यागे मन्त्रा अष्टादशेरिताः ॥
-
-इति श्रमित्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाशे कृष्णयजुर्वेदीयेतैत्तिरीयब्राह्मणभाष्ये द्वितीयाष्टके षष्ठप्रपाठके षोडशोऽनुवाकः ॥
-
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/6_sautrAmaNiH_kaukilI_hotram/16_pitRyajnayAjyAnuvAkyAH/09_havyavAhamajarampurupriyam.md">
+</div>

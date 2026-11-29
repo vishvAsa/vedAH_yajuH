@@ -194,39 +194,11 @@ Go away, hail! rejoicing in the oblation.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/8_rAjasUyAdi/01_nairRta-homAdi/05_eSha_te_nirRte.md">
+</div>
 
-एष᳓ ते निरृते भागो᳓,  
-भू᳓ते! हवि᳓ष्मत्य् **असि**।  
-**मुञ्चे᳓म᳓म्** अँ᳓हसः॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-<details><summary>Keith</summary>
-
-This is thy share, O Nirrti;  
-O thou who hast prospered, thou art rich in oblation;  
-Free him from evil. Hail!
-</details>
-
-<details><summary>मूलम्</summary>
-
-ए॒ष ते॑ निर्ऋते भा॒गो भूते॑ ह॒विष्म॑त्यसि मु॒ञ्चेममँह॑सः
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ए॒षः । ते॒ । नि॒र्॒ऋ॒त॒ इति॑ निः-ऋ॒ते॒ । भा॒गः । भूते॑ । ह॒विष्म॑ती । अ॒सि॒ । मु॒ञ्च । इ॒मम् । अँह॑सः ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-मुञ्चेति तिङः परत्वात् पादादित्वान् न निहन्यते ।  
-हे निरृते एष ते भागः, त्वयेदं हविर्भुज्यताम् । कर्मणि घञ्, 'कर्षात्वतः' इत्यन्तोदात्तत्वम् ।  
-हे **भूते** भूतरूपे निरृतिभूते वा । यद्वा - सर्वेषां भूतिहेतो । ब्राह्मणं च भवति 'भूतिम् एवोपावर्तते' इति । पादादित्वान् न निहन्यते ।  
-यस्मादनेन हविषा **हविष्मती** त्वम् **असि**, तस्माद् **इमं** हविषोऽस्य दातारं यजमानं अंहसः पापान्मुञ्चेति । 'अंहस एवैनं मुञ्चति' इति ब्राह्मणम् ॥
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/8_rAjasUyAdi/01_nairRta-homAdi/05_eSha_te_nirRte.md">
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

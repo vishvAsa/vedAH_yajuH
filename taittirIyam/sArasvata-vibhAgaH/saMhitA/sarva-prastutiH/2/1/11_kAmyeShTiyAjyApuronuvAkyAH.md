@@ -16,7 +16,7 @@ title = "११ काम्येष्टियाज्यापुरोन�
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ इन्द्रव्ँवो</summary>
 
 इ᳓न्द्रव्ँवो विश्व᳓तस्प᳓रि᳓ ।
 </details>
@@ -58,7 +58,7 @@ Indra on all sides.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ इन्द्रन्नरः</summary>
 
 इ᳓न्द्रन्न᳓रः ।
 </details>
@@ -99,7 +99,7 @@ On Indra men.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ मरुतो यद्ध</summary>
 
 म᳓रुतो य᳓द्ध वो दिवः᳓ ।
 </details>
@@ -140,7 +140,7 @@ O Maruts, what time from the sky.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ या वश्शर्म</summary>
 
 या᳓ वश्श᳓र्म ।
 </details>
@@ -216,11 +216,6 @@ In contests we invoke Indra, swift to hear, The divine folk working good, freein
 भरे॑षु । इन्द्र॑म् । सु॒हव॒मिति॑ सु-हव॑म् । ह॒वा॒म॒हे॒ । अँ॒हो॒मुच॒मित्यँ॑हः-मुच॑म् । सु॒कृत॒मिति॑ सु-कृत॑म् । दैव्य॑म् । जन॑म् ॥ अ॒ग्निम् । मि॒त्रम् । वरु॑णम् । सा॒तये॑ । भग॑म् । द्यावा॑पृथि॒वी इति॒ द्यावा॑-पृ॒थि॒वी । म॒रुतः॑ । स्व॒स्तये॑ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-भ᳓रेषु । इ᳓न्द्रम् । सु-ह᳓वम् । हवामहे । अंहः-मु᳓चम् । सु-कृ᳓तम् । दै᳓व्यम् । ज᳓नम् । अग्नि᳓म् । मित्र᳓म् । व᳓रुणम् । सात᳓ये । भ᳓गम् । द्या᳓वा-पृथिवी᳓ । मरु᳓तः । स्वस्त᳓ये ।
-</details>
-
 <details><summary>भट्टभास्कर-टीका</summary>
 
 भरेषु सङ्ग्रामेषु इन्द्रं सुहवं स्वाह्वानं आह्वानप्रयोजनस्य शीघ्रं कर्तारम् । प्रत्ययोत्पत्तेः प्रागेव 'बहुलं छन्दसि' इति सम्प्रसारणे अकारान्तलक्षणस्याचोप्रसङ्गात्, 'ईषद्दुस्सुषु' इति खल्, कृदुत्तरपदप्रकृतिस्वरत्वम्, लित्स्वरः । हवामहे आह्वयामः पूर्ववत्सम्प्रसारणम् । यद्वा - सुहवं सुयुद्धं युद्धे जेतृत्वात् । 'भावेनुपसर्गस्य' इति ह्वयतेरप्प्रत्यये सम्प्रसारणम्, तेनैव बहुव्रीहौ, 'आद्युदात्तं द्व्यच्छन्दसि' इत्युत्तरपदाद्युदात्तत्वम् । अंहोमुचं पापेभ्यो मोचयितारं सुकृतं सुष्ठु कर्तारम् । 'सुकर्मपाप' इति करोतेः क्विप् । दैव्यं दिवि भवम् । 'देवाद्यञञौ' इति यञ् । जनमन्यमपि द्युलोके जातम् । एकैकत्वेन तमाचष्टे - अग्निं मित्रं वरुणं सातये । 'ऊतियूति' इत्यादिना सनेः क्तिन्प्रत्ययो निपात्यते । भगं द्यावापृथिवी मरुतश्च, एतानप्याह्वयामः । किमर्थम् ? सातये लाभाय अभिमतानि नो दद्युरिति । किञ्च – स्वस्तये ग्रामस्य चाविनाशार्थम् ॥
@@ -241,7 +236,7 @@ In contests we invoke Indra, swift to hear, The divine folk working good, freein
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ ममत्तु न</summary>
 
 मम᳓त्तु नᳶ प᳓रिज्मा वसर्हा᳓ मम᳓त्तु वा᳓तो अपाव्ँ᳓ वृ᳓षण्वान् ।
 </details>
@@ -285,7 +280,7 @@ May the moving one who strikes at morning delight us;
 </details>
 </details>
 
-<details><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>विश्वास-प्रस्तुतिः - ०७ शिशीतमिन्द्रापर्वता</summary>
 
 शिशीत᳓मिन्द्रापर्वता युव᳓न्नस्त᳓न्नो वि᳓श्वे वरिवस्यन्तु देवाः᳓ ।
 </details>
@@ -316,7 +311,7 @@ Indra and Parvata quicken us;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ प्रिया वो</summary>
 
 प्रिया᳓ वो ना᳓म (60)  हुवे तुरा᳓णाम् ।  
 </details>
@@ -356,7 +351,7 @@ I hail the dear names [1] of yon impetuous ones,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ आयत्तृपन् मरुतो</summary>
 
 आ᳓य᳓त्तृप᳓न् मरुतो वावशानाः᳓ ।
 </details>
@@ -392,7 +387,7 @@ That, O Maruts, calling they may rejoice.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० श्रियसे</summary>
 
 श्रिय᳓से क᳓म्भानु᳓भिस्स᳓म्मिमिक्षिरे ... ते᳓ रश्मि᳓भिस्त᳓ ऋ᳓क्वभिस्सुखाद᳓यः ।
 </details>
@@ -415,7 +410,7 @@ For glory they are wreathed in flames, In the rays (of the sun), adorned with ri
 </details>
 </details>
 
-<details><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>विश्वास-प्रस्तुतिः - ११ ते वाशीमन्त</summary>
 
 ते᳓ वा᳓शीमन्त इष्मि᳓णो अ᳓भीरवो .. विद्रे᳓ प्रिय᳓स्य मा᳓रुतस्य धा᳓म्नः ।
 </details>
@@ -465,7 +460,7 @@ They wearing daggers, impetuous, fearless, Here found the dear home of the Marut
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ अग्नि प्रथमो</summary>
 
 अग्निᳶ᳓ प्रथमो᳓ व᳓सुभिर्नो अव्यात्सो᳓मो रुद्रे᳓भिरभि᳓रक्षतु त्म᳓ना ।
 </details>
@@ -488,7 +483,7 @@ First let Agni with the Vasus aid us;
 </details>
 </details>
 
-<details><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>विश्वास-प्रस्तुतिः - १३ इन्द्रो</summary>
 
 इ᳓न्द्रो मरु᳓द्भिरृतुधा᳓ कृणोत्वादित्यै᳓र्नो व᳓रुणस्सँ᳓शिशातु ।
 </details>
@@ -526,7 +521,7 @@ Let Indra with the Maruts act in due course;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ सन्नो देवो</summary>
 
 स᳓न्नो देवो᳓ व᳓सुभिरग्नि᳓स्स᳓म् (61)  सो᳓मस्तनू᳓भी रुद्रि᳓याभिः ।  
 स᳓मि᳓न्द्रो मरु᳓द्भिर्यज्ञि᳓यैस्स᳓मादित्यै᳓र्नो व᳓रुणो अजिज्ञिपत् ।
@@ -564,7 +559,7 @@ God Agni with the Vasus [2], Soma with the dread forms, Indra with the Maruts, w
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ यथाऽऽदित्या</summary>
 
 य᳓थाऽऽदित्या᳓ व᳓सुभिस्सम्बभूवु᳓र्मरु᳓द्भी रुद्रा᳓स्सम᳓जानताभि᳓ ।
 </details>
@@ -592,7 +587,7 @@ As the Adityas are united with the Vasus, The Rudras with the Maruts, So, O thou
 </details>
 </details>
 
-<details><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>विश्वास-प्रस्तुतिः - १६ एवा</summary>
 
 एवा᳓ त्रिणामन्न᳓हृणीयमाना वि᳓श्वे देवा᳓स्स᳓मनसो भवन्तु ।
 </details>
@@ -634,7 +629,7 @@ He in whose presence wheresoever Men rejoice in the dwellings of men, Whom in ho
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ कुत्राचिद्यस्य</summary>
 
 कु᳓त्राचिद्य᳓स्य स᳓मृतौ रण्वा᳓ न᳓रो नृष᳓दने ।   
 अ᳓र्हन्तश्चिद्य᳓मिन्धते᳓ सञ्जन᳓यन्ति जन्त᳓वः ।   
@@ -680,7 +675,7 @@ When we offer food, The oblations of men, He by the might of his glory [3], Gras
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ यज्ञो</summary>
 
 यज्ञो᳓ देवा᳓नाम्प्र᳓त्येति सुम्न᳓मा᳓दित्यासो भ᳓वता मृडय᳓न्तः ।
 </details>
@@ -727,7 +722,7 @@ The sacrifice seeketh the goodwill of the gods;
 </details>
 </details>
 
-<details><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>विश्वास-प्रस्तुतिः - १९ आवोऽर्वाची</summary>
 
 आ᳓वोऽर्वा᳓ची सुमति᳓र्ववृत्यादँहो᳓श्चिद्या᳓ वरिवोवि᳓त्तरा᳓ऽसत् ।
 </details>
@@ -777,7 +772,7 @@ Make your loving kindness turn (to us), Which shall more plenteously deliver us 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० शुचिरपस्सूयवसा</summary>
 
 शु᳓चिरप᳓स्सूय᳓वसा अ᳓दब्ध उ᳓पक्षेति वृद्ध᳓वयास्सुवी᳓रः ।
 </details>
@@ -817,7 +812,7 @@ Pure he dwelleth, undeceived, Among waters rich in grass, waxing old with noble 
 </details>
 </details>
 
-<details><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>विश्वास-प्रस्तुतिः - २१ नकिष्टङ्घ्नन्त्यन्तितो</summary>
 
 न᳓किष्ट᳓ङ्घ्नन्त्य᳓न्तितो न᳓ दूरा᳓द्य᳓ आदित्या᳓नाम्भ᳓वति प्र᳓णीतौ ।
 </details>
@@ -848,7 +843,7 @@ None slayeth him from near or from afar, Who is in the guidance of the Adityas.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ धारयन्त</summary>
 
 धार᳓यन्त आदित्या᳓सो ज᳓गत्स्था᳓ देवा᳓ वि᳓श्वस्य भु᳓वनस्य गोपाः᳓ ।   
 दीर्घा᳓धियो र᳓क्षमाणाः (63) असुर्य᳙मृता᳓वानश्च᳓यमाना ऋणा᳓नि ।
@@ -1213,7 +1208,7 @@ Was geht und steht, erhalten die Aditja's, des ganzen Weltalls himmlische Behüt
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ तिस्रो</summary>
 
 तिस्रो᳓ भू᳓मीर्धारयन्त्रीँ᳓ रुत᳓ द्यू᳓न्त्री᳓णि व्रता᳓ विद᳓थे अन्त᳓रेषाम् ।
 </details>
@@ -1255,7 +1250,7 @@ Three earths they support, and three skies;
 </details>
 </details>
 
-<details><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>विश्वास-प्रस्तुतिः - २४ ऋतेनादित्या महि</summary>
 
 ऋते᳓नादित्या म᳓हि वो महित्व᳓न्त᳓दर्यमन्वरुण मित्र चा᳓रु ।
 </details>
@@ -1291,7 +1286,7 @@ Through sacred law great is your mightiness, O Adityas;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ त्यान्नु</summary>
 
 त्या᳓न्नु᳓ क्षत्रि᳓याँ अ᳓व आदित्या᳓न् याचिषामहे ।   
 सुमृडीकाँ᳓ अभि᳓ष्टये ।
@@ -1545,7 +1540,7 @@ Wir flehen jene Herrscher nun um Hülfe, die Aditja's, an, Sie, die zum Beistand
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ न दक्षिणा</summary>
 
 न᳓ दक्षिणा᳓ वि᳓चिकिते न᳓ सव्या᳓ न᳓ प्राची᳓नमादित्या नो᳓त᳓ पश्चा᳓ ।
 </details>
@@ -1595,7 +1590,7 @@ Nor right is visible, nor left;
 </details>
 </details>
 
-<details><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>विश्वास-प्रस्तुतिः - २७ पाक्याचिद्वसवो</summary>
 
 पाक्या᳙चिद्वसवो धीर्या᳙चित् (64) युष्मा᳓नीतो अ᳓भयञ्ज्यो᳓तिरश्याम् ।
 </details>
@@ -1626,7 +1621,7 @@ Despite my feeble mind, O Vasus [5], Led by you, may I attain the light without 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ आदित्यानामवसा</summary>
 
 आदित्या᳓नाम᳓वसा नू᳓तनेन सक्षीम᳓हि श᳓र्मणा श᳓न्तमेन ।
 </details>
@@ -1654,7 +1649,7 @@ With the most recent help of the Adityas, With their most present succour, may w
 </details>
 </details>
 
-<details><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>विश्वास-प्रस्तुतिः - २९ अनागास्त्वे</summary>
 
 अनागास्त्वे᳓ अदितित्वे᳓ तुरा᳓स इमय्ँ᳓ यज्ञ᳓न्दधतु श्रो᳓षमाणाः ।
 </details>
@@ -1692,7 +1687,7 @@ May the mighty ones, hearkening, establish this sacrifice For release from sin, 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० इमम्मे वरुण</summary>
 
 इम᳓म्मे वरुण श्रुधी ह᳓वमद्या᳓ च मृडय ।
 </details>
@@ -1724,7 +1719,7 @@ Hear my cry, O Varuna, And be merciful this day;
 </details>
 </details>
 
-<details><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>विश्वास-प्रस्तुतिः - ३१ त्वामवस्युराचके</summary>
 
 त्वा᳓मवस्यु᳓रा᳓चके ।
 </details>
@@ -1755,7 +1750,7 @@ Seeking for help I call on thee.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ तत्त्वा यामि</summary>
 
 त᳓त्त्वा यामि ब्र᳓ह्मणा व᳓न्दमानस्त᳓दा᳓शास्ते य᳓जमानो हवि᳓र्भिः ।  
 अ᳓हेडमानो वरुणेह᳓ बोद्ध्यु᳓रुशँस मा᳓ न आ᳓युᳶ प्र᳓मोषीः ॥ (65)
@@ -1910,7 +1905,7 @@ prá ← prá (invariable)
 तत् । त्वा॒ । या॒मि॒ । ब्रह्म॑णा । वन्द॑मानः । तत् । एति॑ । शा॒स्ते॒ । यज॑मानः । ह॒विर्भि॒रिति॑ ह॒विः-भिः॒ ॥ अहे॑डमानः । व॒रु॒ण॒ । इ॒ह । बो॒धि॒ । उरु॑शँ॒सेत्युरु॑-शँ॒स॒ । मा॒ । नः॒ । आयुः॑ । प्रेति॑ । मो॒षीः॒ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम् - 1/21 व्यत्यस्त-स्वराः)</summary>
 
 - त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-612/2709, *TK*-43/363, *AV*-391/3165, *SB-M*-6428/20457, *SB-K*-6056/20018, *VS-M*-111/768, *VS-K*-78/624, *KS*-156/1225)
 - त्वा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-814, *RV*-590, *TB*-236, *TK*-47, *AV*-539, *SB-M*-706, *SB-K*-675, *VS-M*-615, *VS-K*-508, *KS*-326)
@@ -1932,17 +1927,18 @@ prá ← prá (invariable)
 - आ᳓ (*TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-461, *VS-K*-379, *KS*-316)
 - अयुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *TB*-60, *TK*-8, *SB-M*-25, *SB-K*-97, *KS*-37)
 - प्र᳓ (*TS*-780, *RV*-1193, *TB*-401, *TK*-34, *AV*-568, *SB-M*-1530, *SB-K*-1602, *VS-M*-203, *VS-K*-182, *KS*-205)
-- मोषीः (*TS*-1, *RV*-2, *AV*-2, *SB-M*-2, *SB-K*-2, *VS-M*-3, *VS-K*-2, *KS*-3)
+- मोषीः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-2, *AV*-2, *SB-M*-2, *SB-K*-2, *VS-M*-3, *VS-K*-2, *KS*-3)
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/21 व्यत्यस्त-स्वराः)</summary>
 
 - त᳓त् (*MS*-1125/5550, *TS*-687/4761, *RV*-552/3136, *TB*-612/2709, *TK*-43/363, *AV*-391/3165, *SB-M*-6428/20457, *SB-K*-6056/20018, *VS-M*-120/780, *VS-K*-90/660)
 - त्वा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-812, *TS*-814, *RV*-590, *TB*-236, *TK*-47, *AV*-539, *SB-M*-706, *SB-K*-675, *VS-M*-615, *VS-K*-519)
 - यामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-7, *TS*-5, *RV*-11, *TB*-2, *AV*-6, *SB-M*-1, *SB-K*-1, *VS-K*-2)
 - ब्र᳓ह्मणा (*MS*-58/230, *TS*-63/157, *RV*-31/237, *TB*-40/95, *TK*-8/38, *AV*-82/266, *SB-M*-62/420, *SB-K*-56/434, *VS-M*-10/55, *VS-K*-7/51)
 - व᳓न्दमानः (*MS*-2, *TS*-3, *RV*-6/7, *TB*-0/1, *AV*-2, *SB-M*-2, *SB-K*-2, *VS-M*-2, *VS-K*-2/4)
-- त᳓दा᳓ (मूल-पाठः)
+- त᳓त् (*TS*-687/4761, *RV*-552/3136)
+- आ᳓ (*TS*-1105, *RV*-2810)
 - शास्ते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-30, *RV*-2, *TB*-28, *SB-M*-77, *SB-K*-89, *VS-M*-3, *VS-K*-3, *MS*-30)
 - य᳓जमानः (*MS*-163/350, *TS*-174/419, *RV*-10/63, *TB*-130/267, *TK*-0/1, *AV*-4/46, *SB-M*-351/614, *SB-K*-365/631, *VS-M*-10/52, *VS-K*-10/57)
 - हवि᳓र्भिः (*MS*-5/213, *TS*-4/124, *RV*-11/166, *TB*-2/186, *TK*-0/17, *AV*-3/116, *SB-M*-20/380, *SB-K*-19/360, *VS-M*-2/92, *VS-K*-2/101)
@@ -1956,7 +1952,7 @@ prá ← prá (invariable)
 - आ᳓ (*MS*-1274, *TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-464, *VS-K*-414)
 - अयुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-141, *TS*-2, *TB*-60, *TK*-8, *SB-M*-25, *SB-K*-97)
 - प्र᳓ (*MS*-829, *TS*-780, *RV*-1193, *TB*-401, *TK*-34, *AV*-568, *SB-M*-1530, *SB-K*-1602, *VS-M*-203, *VS-K*-195)
-- मोषीः (*MS*-2, *TS*-1, *RV*-2, *AV*-2, *SB-M*-2, *SB-K*-2, *VS-M*-3, *VS-K*-2)
+- मोषीः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-2, *TS*-1, *RV*-2, *AV*-2, *SB-M*-2, *SB-K*-2, *VS-M*-3, *VS-K*-2)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

@@ -5,7 +5,7 @@ unicode_script: devanagari
 ---
 ## पुण्य-नक्षत्रम् उपव्युषम्
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ यत् पुण्यन्</summary>
 
 य᳓त् पु᳓ण्यन् न᳓क्षत्र᳓म्, त᳓द् ब᳓ट् कुर्वीतोपव्युष᳓म्  
 यदा᳓ वै᳓ सू᳓र्य उदे᳓ति,  
@@ -51,7 +51,7 @@ then the lunar mansion does not come \[into view\].
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ यावति तत्र</summary>
 
 या᳓वति त᳓त्र सू᳓र्यो ग᳓च्छेत्  
 य᳓त्र +++(पुण्य-नक्षत्रं)+++ जघन्यं᳙+++(=अन्तिमं)+++ प᳓श्येत् -  
@@ -96,7 +96,7 @@ in so much \[time\] he should act, whatever he would do.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ पुण्याह एव</summary>
 
 पुण्याह᳓ एव᳓ कुरुते ।
 </details>
@@ -131,7 +131,7 @@ He acts on an auspicious day itself.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ एवं ह</summary>
 
 एवं᳓ ह वै᳓ यज्ञे᳓षुञ् च शत᳓द्युम्नञ् च  
 मात्स्यो᳓ निरवसायया᳓ञ् +++(→निःशेषेण श्रैष्ठ्यम्)+++ चकार ॥ 6 ॥
@@ -211,7 +211,7 @@ Thus indeed the Matsya \[king\] settled Yajñeṣu and Śatadyumna.
 </details>
 
 ## नक्षत्रिय-प्रजापतिः
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ यो वै</summary>
 
 यो᳓ वै᳓ नक्षत्रि᳓यं प्रजा᳓पतिव्ँ वे᳓द - उभ᳓योर् एनल्ँ लोक᳓योर् विदुः +++(देवा मानुषाश्च)+++ ।
 </details>
@@ -248,7 +248,7 @@ they know him in both worlds.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ हस्त एवास्य</summary>
 
 ह᳓स्त एवा᳓स्य ह᳓स्तः ।
 </details>
@@ -276,7 +276,7 @@ Hasta indeed is his hand;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ चित्रा शिरः</summary>
 
 चित्रा᳓ शि᳓रः ।
 </details>
@@ -304,7 +304,7 @@ Citrā is the head;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ निष्ट्या हृदयम्</summary>
 
 नि᳓ष्ट्या हृ᳓दयम् ।
 </details>
@@ -332,7 +332,7 @@ Niṣṭyā is the heart;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ ऊरू विशाखे</summary>
 
 ऊरू᳓ वि᳓शाखे ।
 </details>
@@ -360,7 +360,7 @@ the two Viśākhes are the thighs;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० प्रतिष्ठा</summary>
 
 प्रतिष्ठा᳓ ऽनूराधाः᳓ ।
 </details>
@@ -388,7 +388,7 @@ the Anūrādhās are the firm foundation.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ एष वै</summary>
 
 एष᳓ वै᳓ नक्षत्रि᳓यᳶ प्रजा᳓पतिः ।
 </details>
@@ -416,7 +416,7 @@ This indeed is the astral Prajāpati.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ य एवव्ँ</summary>
 
 य᳓ एवव्ँ᳓ वे᳓दोभ᳓योर् एनल्ँ लोक᳓योर् विदुर् अस्मिँ᳓श् चामु᳓ष्मिँश् च ॥ 7॥
 </details>
@@ -474,7 +474,7 @@ they know him in both worlds,
 ## पुण्यनक्षत्राणि
 ### निष्ट्या
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ "याङ् कामयेत</summary>
 
 "या᳓ङ् काम᳓येत दुहित᳓रम् प्रिया᳓ स्यादि᳓"ति ता᳓न् नि᳓ष्ट्यायान् दद्यात् । प्रियै᳓व᳓ भवति ।
 </details>
@@ -517,7 +517,7 @@ he should give her away under Niṣṭyā.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ नेव तु</summary>
 
 ने᳓व तु᳓ पु᳓नर् आ᳓ गच्छति ।
 </details>
@@ -547,7 +547,7 @@ yet she returns again.
 </details>
 
 ### अभिजित्
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ अभिजिन् नाम</summary>
 
 अभिजि᳓न् ना᳓म न᳓क्षत्रम् , उप᳓रिष्टाद् अषाढा᳓नाम् अव᳓स्ताच् छ्रोणा᳓यै ।
 </details>
@@ -582,7 +582,7 @@ below Śroṇā.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ देवासुरास्</summary>
 
 देवासुरा᳓स् सय्ँ᳓यत्ता आसन् ।
 </details>
@@ -610,7 +610,7 @@ The gods and the asuras were in conflict;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ ते देवास्</summary>
 
 ते᳓ देवा᳓स् त᳓स्मिन् न᳓क्षत्रे ऽभ्य᳙जयन्न् ॥ 8 ॥
 </details>
@@ -639,7 +639,7 @@ those gods triumphed under that lunar mansion.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ यद् अभ्यजयन्न्</summary>
 
 य᳓द् अभ्य᳓जयन्न् त᳓द् अभिजि᳓तो ऽभिजित्त्व᳓म् ।
 </details>
@@ -673,7 +673,7 @@ Because they conquered (abhyajayan), that is the conquering nature (abhijittva) 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ यङ् कामयेत</summary>
 
 य᳓ङ् काम᳓येत +अनपजय्य᳓ञ् +++(अपरं)+++ "जयेद्" इ᳓ति तम् एत᳓स्मिन् न᳓क्षत्रे यातयेत् +++(=यत्नं कारयेत्)+++।
 </details>
@@ -707,7 +707,7 @@ If he should desire of someone, 'May he conquer unconquerably,' he should cause 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० अनपजय्यम् एव</summary>
 
 अनपजय्य᳓म् एव᳓ जयति पाप᳓-पराजितम् इव तु᳓ +++(न राज्ञः प्रयासेन)+++।
 </details>
@@ -742,7 +742,7 @@ He conquers unconquerably, though as if \[defeating\] one already poorly defeate
 </details>
 
 ### रेवती
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ प्रजापति पशून्</summary>
 
 प्रजा᳓पतिᳶ पशू᳓न् असृजत ।
 </details>
@@ -770,7 +770,7 @@ Prajāpati created domestic animals.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ ते नक्षत्त्रन्</summary>
 
 ते᳓ न᳓क्षत्त्रन् नक्षत्त्रम् +++(रेवतीभिन्नम् प्रति)+++ उ᳓पातिष्ठन्त ।
 </details>
@@ -803,7 +803,7 @@ They waited upon lunar mansion after lunar mansion.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ ते समावन्त</summary>
 
 ते᳓ समा᳓वन्त +++(=समाः, अवृद्धाः)+++ एवा᳓भवन् ।
 </details>
@@ -831,7 +831,7 @@ They remained just equal \[in number\].
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ ते रेवतीम्</summary>
 
 ते᳓ रेव᳓तीम् उ᳓पातिष्ठन्त ॥ 9 ॥
 </details>
@@ -854,7 +854,7 @@ They waited upon Revatī.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ ते रेवत्याम्</summary>
 
 ते᳓ रेव᳓त्याम् प्रा᳓भवन् ।
 </details>
@@ -882,7 +882,7 @@ They prospered at Revatī.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ तस्माद्</summary>
 
 त᳓स्माद् रेव᳓त्याम् पशूना᳓ङ् कुर्वीत ।
 </details>
@@ -928,7 +928,7 @@ Therefore, regarding domestic animals, one should act under Revatī.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ यत्</summary>
 
 य᳓त् कि᳓ञ्चार्वाची᳓नँ सो᳓मात् प्रै᳓व᳓ भवन्ति ।
 </details>
@@ -959,7 +959,7 @@ Whatever \[rites there are\] short of soma, they indeed prosper.
 
 ## नक्षत्राणि कानि?
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ सलिलव्ँ वा</summary>
 
 सलिलव्ँ᳓ वा᳓ इद᳓म् अन्तर् आ᳓सीत् ।
 </details>
@@ -982,7 +982,7 @@ Water, verily, was this between.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ यद् अतरन्न्</summary>
 
 य᳓द् अ᳓तरन्न् त᳓त् ता᳓रकाणान् तारकत्व᳓म् ।
 </details>
@@ -1011,7 +1011,7 @@ Because they crossed over (ataran), that is the star-nature (tārakatva) of the 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० यो वा</summary>
 
 यो᳓ वा᳓ इह᳓ य᳓जते,
 अमुँ᳓ +++(स्वर्गं)+++ स᳓ लोक᳓न् नक्षते +++(=प्राप्नोति)+++ ।
@@ -1041,7 +1041,7 @@ He who sacrifices here reaches (nakṣate) that realm; that is the lunar-mansion
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ देवगृहा वै</summary>
 
 देव-गृहा᳓ वै᳓ न᳓क्षत्राणि , य᳓ एवव्ँ᳓ वे᳓द गृह्य् ए᳙व᳓ भवति ।
 </details>
@@ -1092,7 +1092,7 @@ The lunar mansions, verily, are the dwellings of the gods. He who knows thus bec
 
 ## पुण्य-भूमिः
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ यानि वा</summary>
 
 या᳓नि वा᳓ इमा᳓नि पृथिव्या᳓श् चित्रा᳓णि  +++(ग्रामनगरादीनि)+++, ता᳓नि न᳓क्षत्राणि ।
 </details>
@@ -1129,7 +1129,7 @@ Verily, whatever bright ornaments (citrāṇi) there are of the earth, those are
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ तस्माद्</summary>
 
 त᳓स्माद् अश्लील᳓नामँश् चित्रे᳓ ना᳓वस्येन्+++(=न निवसेत्)+++ न᳓ यजेत ।
 </details>
@@ -1173,7 +1173,7 @@ Therefore, under an inauspiciously named \[lunar mansion\] and under Citrā,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३४ यथा पापाहे</summary>
 
 य᳓था पापाहे᳓ कुरुते᳓ ,तादृ᳓गेव᳓ त᳓त् ।
 </details>
@@ -1213,7 +1213,7 @@ one should neither settle nor sacrifice.
 
 ## पुण्य-नक्षत्र-चोदनम्
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ देवनक्षत्राणि</summary>
 
 देव-नक्षत्रा᳓णि वा᳓ अन्या᳓नि , यम-नक्षत्रा᳓ण्य् अन्या᳓नि ।
 </details>
@@ -1254,7 +1254,7 @@ Just as one fares on an evil day, such indeed is that. Some are the divine lunar
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ कृत्तिका</summary>
 
 कृ᳓त्तिकाᳶ प्रथम᳓म् ।
 </details>
@@ -1288,7 +1288,7 @@ others are Yama's lunar mansions. The Kṛttikās are the first,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३७ विशाखे उत्तमम्</summary>
 
 वि᳓शाखे उत्तम᳓म् ।
 </details>
@@ -1316,7 +1316,7 @@ the Viśākhās the last:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ तानि</summary>
 
 ता᳓नि देव-नक्षत्रा᳓णि ।
 </details>
@@ -1353,7 +1353,7 @@ these are the divine lunar mansions.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३९ अनूराधा प्रथमम्</summary>
 
 अनूराधाᳶ᳓ प्रथम᳓म् ।
 </details>
@@ -1381,7 +1381,7 @@ Anūrādhās are the first,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४० अपभरणीर्</summary>
 
 अपभ᳓रणीर् उत्तम᳓म् ।
 </details>
@@ -1409,7 +1409,7 @@ the Apabharaṇīs the last:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४१ तानि</summary>
 
 ता᳓नि यम-नक्षत्रा᳓णि ।
 </details>
@@ -1437,7 +1437,7 @@ these are Yama's lunar mansions.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४२ यानि</summary>
 
 या᳓नि देव-नक्षत्रा᳓णि , ता᳓नि द᳓क्षिणेन प᳓रियन्ति ।
 </details>
@@ -1466,7 +1466,7 @@ The ones that are the divine lunar mansions go around by the south.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४३ यानि</summary>
 
 या᳓नि यम-नक्षत्रा᳓णि , ता᳓न्य् उ᳓त्तरेण +++( प᳓रियन्ति)+++।
 </details>
@@ -1505,7 +1505,7 @@ The ones that are Yama's lunar mansions
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४४ " अन्व्</summary>
 
 "+++(युद्धसामाग्रिभिः)+++ अ᳓न्व् एषाम् अराथ्+++(=शीघ्रं)+++ स्मे᳓"ति त᳓द् अनूराधाः᳓+++(=अनुकूल-सामग्र्यः)+++ ।
 </details>
@@ -1534,7 +1534,7 @@ The ones that are Yama's lunar mansions
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४५ "ज्येष्ठम्</summary>
 
 "ज्येष्ठ᳓म् एषाम् अवधिष्मे᳓"ति, त᳓ज् ज्येष्ठघ्नी᳓ ।
 </details>
@@ -1583,7 +1583,7 @@ The ones that are Yama's lunar mansions
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४६ "मूलम् एषा</summary>
 
 "मू᳓लम् एषा+++(म्)+++ वृक्षामे᳓"ति त᳓न् मूलव᳓र्हणी ।
 </details>
@@ -1618,7 +1618,7 @@ The ones that are Yama's lunar mansions
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४७ यन् नासहन्त,</summary>
 
 य᳓न् ना᳓सहन्त, त᳓द् अषाढाः᳓ ।
 </details>
@@ -1647,7 +1647,7 @@ Because they could not endure (yán nā́sadhanta), therefore \[the name is\] A�
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४८ यद् अश्लोणत्</summary>
 
 य᳓द् अ᳓श्लोणत्+++(=[प्रहार]सङ्घम् अकरोत्)+++ - त᳓च् छ्रोणा᳓ ।
 </details>
@@ -1681,7 +1681,7 @@ Because it limped (áśloṇat),
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४९ यद् अशृणोत्</summary>
 
 य᳓द् अ᳓शृणोत् त᳓च् छ्र᳓विष्ठाः ।
 </details>
@@ -1710,7 +1710,7 @@ therefore \[the name is\] Śroṇā. Because it heard (áśṛṇot), therefore 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५० यच् छतम्</summary>
 
 य᳓च् छत᳓म् अ᳓भिषज्यन्न्+++(=अचिकित्सन्)+++ त᳓च् छत᳓भिषक् ।
 </details>
@@ -1739,7 +1739,7 @@ Because a hundred healed (śatam ábhiṣajyan), therefore \[the name is\] Śata
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५१ प्रोष्ठपदेषूदयच्छन्त</summary>
 
 प्रोष्ठपदे᳓षू᳓दयच्छन्त +++(=उदनयन्)+++ ।
 </details>
@@ -1778,7 +1778,7 @@ At the Proṣṭhapadās they held up.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५२ रेवत्याम्</summary>
 
 रेव᳓त्याम् अरवन्त ।
 </details>
@@ -1811,7 +1811,7 @@ At Revatī they roared.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५३ अश्वयुजोर्</summary>
 
 अश्वयु᳓जोर् अयुञ्जत ।
 </details>
@@ -1844,7 +1844,7 @@ At the Aśvayujau they harnessed.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५४ अपभरणीष्व्</summary>
 
 अपभ᳓रणीष्व् अ᳓पावहन् ।
 </details>
@@ -1879,7 +1879,7 @@ At the Apabharaṇīs they carried off.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५५ तानि वा</summary>
 
 ता᳓नि वा᳓ एता᳓नि यम-नक्षत्रा᳓णि ।
 </details>
@@ -1907,7 +1907,7 @@ These indeed are Yama's lunar mansions.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५६ यान्य् एव</summary>
 
 या᳓न्य् एव᳓ देव-नक्षत्रा᳓णि ते᳓षु कुर्वीत यत् कारी᳓ स्या᳓त् , पु᳓ण्याह᳓ एव᳓ कुरुते ॥ 14 ॥
 </details>

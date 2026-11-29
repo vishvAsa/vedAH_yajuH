@@ -1,6 +1,5 @@
 +++
 title = "०६ मातृकापूजननान्दीश्राद्धयोर्विधिः"
-
 +++
 तत्र मातृकापूजनविषये विधिरुक्तस्मृत्यन्तरे 
 
@@ -169,13 +168,24 @@ title = "०६ मातृकापूजननान्दीश्राद�
 
 इति सप्तविंशतिदेवता आवाह्य, 
 
-> नर्य प्रजां में गोपाय । अमृतत्वाय जीवसे । जातां जनिष्यमाणां च । अमृत सत्ये प्रतिष्ठिताम् ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ६२\ नर्य\ प्रजाम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/2_gavAm-ayanAdi/01_AdhAnamantrAH_pUrvaprapAThakasheShabhUtAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ६२ नर्य प्रजाम्</summary>
+
+न᳓र्य प्रजा᳓म् मे गोपाय ।   
+अमृतत्वा᳓य जीव᳓से ।  
+जाता᳓ञ् जनिष्य᳓माणाञ् च ।   
+अमृ᳓ते सत्ये᳓ प्र᳓तिष्ठिताम् ।
+</details>
+</div>
 
 इति प्रतिष्ठाप्य, 'गौर्याद्यावाहितदेवताभ्यो नमः' इति षोडशोपचारैः पञ्चोपचारैर्वा सम्पूज्य, 
 
-> गौरीमिमाय सलिलानि तक्षत्येकपदी द्विपदी सा चतुष्पदी । अष्टापदी नवपदी बभूवुषी सहस्राक्षरा परमे व्योमन् ' 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/164/41_gaurIrmimAya_salilAni.md">
+गौरी᳓ **मिमाय** सलिला᳓नि **त᳓क्षत्य्**   
+ए᳓क-पदी+++(→ॐ)+++ द्वि-प᳓दी→(व्या᳓हृ᳓त᳓यः᳓, गा᳓य᳓त्री᳓) सा᳓ च᳓तुष्-पदी+++(→वेदाः)+++ ।  
+अष्टा᳓-पदी+++(→वेदाङ्गानि, पुराणधर्मशास्त्रे)+++ न᳓व-पदी **बभूवु᳓षी**  
+सह᳓स्राक्षरा परमे᳓ व्योमन्न् ।
+</div>
 
 इति प्रार्थ्य अनेन पूजाराधनेन गौर्याद्यावाहितदेवताः प्रीयन्ताम् ॥ इति मातृकापूजनम् ॥
 
@@ -221,7 +231,24 @@ title = "०६ मातृकापूजननान्दीश्राद�
 
 इत्यादि प्रत्येकमनुदिश्य नमस्करोति । पुष्पफलाक्षतयवदुर्वाः सङ्गृह्य 
 
-> ओदनमुद्ब्रुवते । परमेष्टी वा एषः । यदोदनः । परमामेवैनँ श्रिय गमयति ॥ ॥ यन्तु नदयो वर्षन्तु पर्जन्याः । सुपिप्पला ओषधयो भवन्तु । अन्नवतामोदनवतामामिक्षवताम् । एषाँ राजा भूयासम् ॥ 
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:४९|५०|५१)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/7_rAjasUyAnu-brAhmaNAdi/10_Asane_samupaveshaH_sarvais_sevyatvaM_cha">
+<details open><summary>विश्वास-प्रस्तुतिः - ४९ ओदनमुद्ब्रुवते</summary>
+
+ओदन᳓मु᳓द्ब्रुवते ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ५० परमेष्ठी वा</summary>
+
+परमेष्ठी᳓ वा᳓ एष᳓ य᳓दोदनः᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ५१ परमामेवैनँ</summary>
+
+परमा᳓मेवै᳓नँ श्रि᳓यङ्गमयति ।
+</details>
+</div>
+
+यन्तु नदयो वर्षन्तु पर्जन्याः । सुपिप्पला ओषधयो भवन्तु । अन्नवतामोदनवतामामिक्षवताम् । एषाँ राजा भूयासम् ॥ 
 [[TODO: परिष्कार्यम्]]
 
 इति मन्त्रौ जापित्वा 
@@ -269,8 +296,60 @@ title = "०६ मातृकापूजननान्दीश्राद�
 
 [^१_४]: “ द्राक्षामलकमूलानि यवांश्च विनियोजयेत् । तान्येव दक्षिणार्थन्तु दद्याद्विप्रेषु सर्वदा” इति संस्कारकौस्तुभे ।
 
-> इडामग्ने पुरुद ँ सं ँ सनिङ्गोश्शश्वत्तमँ हवमानाय साध । स्यान्नस्सूनुस्तनयो विजा वाऽग्ने साते सुमतिर्भेत्वस्मे ॥ इड पहि । अदित एहि । सरस्वत्येहि ॥ शिवँ शिवँ शिवम् ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/04_gArhapatyachayanam/11_iDAmagne_puruda.Nsa.N_saningoshshashvatt.md">
+इ᳓डामग्ने पुरुदँ᳓सँ सनि᳓ङ्गो᳓श्शश्वत्तमँ᳓ ह᳓वमानाय साध ।  
+स्या᳓न्नस्सुनु᳓स्त᳓नयो विजा᳓वा᳓ग्ने सा᳓ ते सुमति᳓र्भूत्वस्मे᳓ ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/6_aiShTika-yAjamAnAdi/03_bhaxyAnumantraNAdi/iDa_ehi.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इ᳓ड+++(य्)+++ ए᳓हि+++(=आ᳓+इहि)+++ ।  
+अ᳓दित ए᳓हि ।  
+स᳓रस्वत्य् ए᳓हि+++(=आ᳓+इहि)+++ ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Keith</summary>
+
+O Ida, come hither; O Aditi, come hither; 
+O Sarasvati, come hither.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इड॒ एहि॑ ।  
+अदि॑त॒  एहि॑ ।  
+सर॑स्व॒त्येहि॑ ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+इडे॑ । एति॑ । इ॒हि॒ ।   
+अदि॑ते । एति॑ । इ॒हि॒ ।   
+सर॑स्वति । एति॑ । इ॒हि॒ । 
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+**इडादयश्** शब्दा गवां नामानि, यथा - 'इडे रन्तेदिते सरस्वति प्रिये प्रेयसि महि विश्रुत्येतनि ते अघ्निये नामानि' इति । ताच्-छब्द्येनेडा स्तूयते । 
+
+तत्र गवां भेदान् **निमृढ्वम्** इति बहुवचनम् उपपद्यते, हे इडादयो यूयमागत्य मां निमृढ्वमिति ।  यदा तु गोभिर् अभेदेनेडोच्यते हे इडादिरूपे इड इति तदा त्वेकवचनम् एव न्याय्यम् । **इडा** पशुसाधनीड्या वा । **अदितिर्** अदीना अखण्डनीया ।  
+सरस्वती सरणवती सरस्वतीसदृशा वा ।
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+त एवेडाविशेषा इडादिभिः सूनर्यन्तैः षड्भिर्नामविशेषैः स्पष्टी क्रियन्ते। इडादीनां गोनामविशेषत्वं सप्तमकाण्डे समाम्नातम् – ‘इडे रन्तेऽदिते सरस्वति प्रिये प्रेयसि महि विश्रुत्येतानि ते अघ्‍निये नामानि’ (सं॰ का॰ ७ प्र॰ १ अ॰ ६) इति।  
+एतेषां प्रदर्शनार्थत्वाद्रमत्यादिकमपि द्रष्टव्यम्। 
+</details>
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/22_shivaM_shivam.md">
+शिवँ᳓+++(~~शिवम्~~)+++, शिवम् ॥
+</div>
 
 इति गन्धपुष्पाक्षतादियुतपात्रं हस्ते धृत्वा हिरण्येन तदधास्त्रस्ताडयेदिति शिष्टाचारः । 
 

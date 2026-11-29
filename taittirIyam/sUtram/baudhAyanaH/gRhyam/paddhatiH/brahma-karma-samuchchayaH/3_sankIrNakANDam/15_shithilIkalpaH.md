@@ -1,6 +1,5 @@
 +++
 title = "१५ शिथिलीकल्पः"
-
 +++
 ॥ अथ शिथिलीकल्पः॥ (बो. ग. शे. सू. ३. १३. १-१६) अथातश्शिथिलीकल्प व्याख्यास्यामः- गृहसीमान्तचतुरश्रदिग्विधानेनान्तश्चोत्तरविधिः ॥ गृहमध्ये शिथिली जायेत सप्ताहात् शुभकरं भवत्वत ऊर्ध्वं ब्याधिपीडनं करोति 
 
@@ -248,8 +247,42 @@ title = "१५ शिथिलीकल्पः"
 
 इत्यादि पञ्चमन्त्रैर्दूर्वासमिद्भिः प्रत्येकं १०८ आहुतिभिः, 
 
-> (आ त्वाऽहार्षमन्तरभूः । ध्रुवस्तिष्ठाविचाचलिः । विशस्त्वा सर्वा वाञ्छन्तु । मा त्वद्राष्ट्रमधिभ्रशत्स्वाहा ॥ ध्रुवा द्यौर्ध्रुवा पृथिवी ध्रुवं विश्वमिदं जगत् । ध्रुवा ह पर्वता इमे । ध्रुवो राजा विशामयँ स्वाहा ॥ इहैवैधि मा व्यथिष्ठाः । पर्वत इवाविचाचलिः । इन्द्र इवेह ध्रुवास्तिष्ठ । इह राधमु धारय स्वाहा । अभितिष्ठ पृतन्यतः । अर्धरे सन्तु शत्रवः । इन्द्र इव वृत्रहातिष्ठ । अपः क्षेत्राणि सञ्जयन्स्वाहा ॥ इन्द्र एणमदीधरत् । ध्रुवं ध्रुवेण हविषा । तस्मै देवा अधिब्रुवन् । अयञ्च ब्रह्मणस्पतिः स्वाहा ॥ 
-[[TODO: परिष्कार्यम्]]
+> (
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/02_AtvA.ahArSham.md">
+आ᳓त्वा ऽहार्षम्, +++(राष्ट्रे)+++ अन्त᳓र् **अभूः**+++(→भूयाः)+++ ।
+ध्रुव᳓स् **तिष्ठा᳓विचाचलिः** ।
+वि᳓शस् त्वा स᳓र्वा **वाञ्छन्तु** ।
+मा᳓ त्व᳓द्-राष्ट्र᳓म् **अ᳓धि-भ्रशत्** ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/05_dhruvA_dyaur.md">
+ध्रुवा᳓ द्यौ᳓र्, ध्रुवा᳓ पृथिवी᳓ ।
+ध्रुवव्ँ᳓ वि᳓श्वम् इद᳓ञ् ज᳓गत् ।
+ध्रुवा᳓ ह प᳓र्वता इमे᳓ ।
+ध्रुवो᳓ रा᳓जा विशा᳓म् अय᳓म् ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/08_ihaivaidhi_mA.md">
+**इहै᳓वै᳓धि** मा᳓ **व्यथिष्ठाः** ॥19॥  
+प᳓र्वत इवा᳓विचाचलिः ।
+इ᳓न्द्र इवेह᳓ ध्रुव᳓स् **तिष्ठ** ।
+इह᳓ राष्ट्र᳓म् उ **धारय** ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/12_abhitiShTha_pRtanyataH.md">
+**अभि᳓-तिष्ठ** पृतन्यतः᳓ ।  
+अ᳓धरे **सन्तु** श᳓त्रवः ।  
+इ᳓न्द्र इव वृत्र-हा᳓ **तिष्ठ** ।  
+अपः᳓ क्षे᳓त्राणि **सञ्ज᳓यन्** ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/16_indra_eNam.md">
+इ᳓न्द्र एणम् **अदीधरत्** ।
+ध्रुव᳓न् ध्रुवे᳓ण हवि᳓षा ।
+त᳓स्मै देवा᳓ **अ᳓धि-ब्रवन्** ।
+अय᳓ञ् च ब्र᳓ह्मणस्-प᳓तिः ॥20॥
+</div>
 
 सर्वत्र, (इद्रायेदं॰), 
 

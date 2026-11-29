@@ -10,13 +10,8 @@ title = "८ १५-२० श्रद्धया"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-श्रद्ध᳓याऽग्नि᳓स्स᳓मिध्यते ।  
-श्रद्ध᳓या विन्दते हविः᳓ ।   
-श्रद्धा᳓म्भ᳓गस्य मूर्ध᳓नि ।  
-व᳓चसा᳓ ऽऽवेदयामसि ।
-</details>
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_15-20_shraddhayA/01_shraddhayA-gnissamidhyate.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="5" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/151/01_shraddhayAgniH_samidhyate.md">
 <details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
@@ -105,11 +100,6 @@ vedayāmasi ← √vid- 2 (root)
 
 श्र॒द्धया॒ ऽग्निस् समि॑ध्यते । श्र॒द्धया॑ विन्दते ह॒विः ।  
 श्र॒द्धां भग॑स्य मू॒र्धनि॑ । वच॒साऽऽवे॑दयामसि ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-श्रत्-ध᳓या । अग्निः᳓ । स᳓म् । इध्यते । श्रत्-ध᳓या । विन्दते । हविः᳓ । श्रत्-धा᳓म् । भ᳓गस्य । मूर्ध᳓नि । व᳓चसा । अ᳓-वेदया । आ । अमसि ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -852,7 +842,7 @@ in the fierce asuras,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ श्रद्धां देवा</summary>
 
 श्रद्धां᳓ देवा᳓ य᳓जमाना  
 वायु᳓गोपा **उ᳓पासते** ।  

@@ -12,7 +12,7 @@ unicode_script: devanagari
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ सर्वान्वा</summary>
 
 स᳓र्वान्वा᳓ एषो᳙ऽग्नौ कामान्प्र᳓वेश᳓य᳓ति᳓ यो᳙ऽग्नी᳓नन्वाधा᳓य व्रत᳓मुपै᳓ति ।
 </details>
@@ -42,7 +42,7 @@ who, having added the firewoods to the fires, enters upon the vow.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ स यदनिष्ट्वा</summary>
 
 स᳓ य᳓द᳓निष्ट्वा प्रयाया᳓द᳓कामप्रीता एनङ्का᳓मा ना᳓नुप्र᳓यायुः ।
 </details>
@@ -79,7 +79,7 @@ desires, unsatisfied by desire, would not follow after him;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ अतेजा</summary>
 
 अतेजा᳓ अवीर्य᳙स्स्यात् ।
 </details>
@@ -107,7 +107,7 @@ he would be without fiery energy, without heroic power.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ स जुहुयात्</summary>
 
 स᳓ जुहुयात् ।
 </details>
@@ -149,7 +149,7 @@ He should make an offering:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ तुभ्यन्ता</summary>
 
 तु᳓भ्यन्ता᳓ अङ्गिरस्तम ।
 </details>
@@ -193,7 +193,7 @@ all safe dwellings individually,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ विश्वास्सुक्षितय</summary>
 
 वि᳓श्वास्सुक्षित᳓यᳶ पृ᳓थक् ।  
 अ᳓ग्ने का᳓माय येमिर इ᳓ति ।
@@ -248,7 +248,7 @@ O Agni, have yielded to desire'—so saying;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ कामानेवास्मिन्दधाति</summary>
 
 का᳓मानेवा᳓स्मिन्दधाति ॥1॥
 </details>
@@ -279,7 +279,7 @@ he thereby places desires in himself.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ कामप्रीता</summary>
 
 का᳓मप्रीता एनङ्का᳓मा अ᳓नुप्र᳓यान्ति ।
 </details>
@@ -313,7 +313,7 @@ Satisfied by desire, desires follow after him;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ तेजस्वी</summary>
 
 तेजस्वी᳓ वीर्या᳙वान्भवति ।
 </details>
@@ -349,7 +349,7 @@ he becomes endowed with fiery energy, endowed with heroic power.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० सन्ततिर्वा एषा</summary>
 
 स᳓न्ततिर्वा᳓ एषा᳓ यज्ञ᳓स्य ।
 </details>
@@ -378,7 +378,7 @@ Truly, this is the continuity of the sacrifice:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ योऽग्नीनन्वाधाय</summary>
 
 यो᳙ऽग्नी᳓नन्वाधा᳓य व्रत᳓मुपै᳓ति स᳓ य᳓दुद्वा᳓यति वि᳓च्छित्तिरेवा᳓स्य सा᳓ ।
 </details>
@@ -418,7 +418,7 @@ that is indeed an interruption of it.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ तम्प्राञ्चमुद्धृत्य</summary>
 
 त᳓म्प्रा᳓ञ्चमुद्धृ᳓त्य म᳓नसो᳓पतिष्ठेत ।
 </details>
@@ -448,7 +448,7 @@ he should attend upon it with the mind.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ मनो वै</summary>
 
 म᳓नो वै᳓ प्रजा᳓पतिः ।
 </details>
@@ -477,7 +477,7 @@ Mind indeed is Prajāpati;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ प्राजापत्यो</summary>
 
 प्राजापत्यो᳓ यज्ञः᳓ ॥2॥
 </details>
@@ -508,7 +508,7 @@ the sacrifice belongs to Prajāpati.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ मनसैव यज्ञँ</summary>
 
 म᳓नसैव᳓ यज्ञँ᳓ स᳓न्तनोति ।
 </details>
@@ -544,7 +544,7 @@ With the mind indeed he extends the sacrifice.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ "भू"रित्याह</summary>
 
 "भू᳓"रि᳓त्याह ।
 </details>
@@ -575,7 +575,7 @@ He says, 'Bhūḥ.'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ भूतो वै</summary>
 
 भूतो᳓ वै᳓ प्रजा᳓पतिः ।
 </details>
@@ -603,7 +603,7 @@ Prajāpati is indeed the existent;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ भूतिमेवोपैति</summary>
 
 भू᳓तिमेवो᳓पैति ।
 </details>
@@ -626,7 +626,7 @@ he approaches prosperity itself.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ वि वा</summary>
 
 वि᳓ वा᳓ एष᳓ इन्द्रिये᳓ण वीर्ये᳙णर्ध्यते ।
 </details>
@@ -649,7 +649,7 @@ He is deprived of virile strength and heroic power
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० यस्याहिताग्नेरग्निरपक्षायति</summary>
 
 य᳓स्या᳓हिताग्नेरग्नि᳓रपक्षा᳓यति या᳓वच्छ᳓म्यया प्रवि᳓ध्येद् य᳓दि ता᳓वदपक्षा᳓येत् ।  
 तँ᳓ स᳓म्भरेत् ।
@@ -692,7 +692,7 @@ he should collect it together:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ इदन्त एकम्पर</summary>
 
 इद᳓न्त ए᳓कम्पर᳓ उत ए᳓कम् ॥3॥
 </details>
@@ -720,7 +720,7 @@ he should collect it together:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ तृतीयेन</summary>
 
 तृती᳓येन ज्यो᳓तिषा सव्ँ᳓ विशस्व ।
 </details>
@@ -748,7 +748,7 @@ enter together with the third light;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ सव्ँवेशनस्तनुवै</summary>
 
 सव्ँवे᳓शनस्तनु᳓वै चा᳓रुरेधि ।  
 प्रिये᳓ देवा᳓नाम्परमे᳓ जनि᳓त्र इ᳓ति ।
@@ -794,7 +794,7 @@ in the dear, highest birthplace of the gods'—so saying;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ ब्रह्मणैवैनँ</summary>
 
 ब्र᳓ह्मणैवै᳓नँ स᳓म्भरति ।
 </details>
@@ -817,7 +817,7 @@ by means of the brahman indeed he gathers it.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ सैव तत</summary>
 
 सै᳓व᳓ त᳓तᳶ प्रा᳓यश्चित्तिः ।
 </details>
@@ -855,7 +855,7 @@ That indeed is the expiation for it.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ यदि</summary>
 
 य᳓दि परस्तरा᳓मपक्षा᳓येद् अनुप्रया᳓या᳓वस्येत् ।
 </details>
@@ -897,7 +897,7 @@ having pursued it, he should make camp.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ सो एव</summary>
 
 सो᳓ एव᳓ त᳓तᳶ प्रा᳓यश्चित्तिः ।
 </details>
@@ -956,7 +956,7 @@ That indeed is the expiation for it.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ ओषधीर्वा एतस्य</summary>
 
 ओ᳓षधीर्वा᳓ एत᳓स्य पशू᳓न्प᳓यᳶ प्र᳓विशति ।    
 य᳓स्य हवि᳓षे वत्सा᳓ अपा᳓कृता ध᳓यन्ति ॥4॥
@@ -996,7 +996,7 @@ whose calves, having been set apart for the offering, suckle.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ तान्</summary>
 
 ता᳓न् य᳓द्दुह्या᳓द्  यात᳓याम्ना हवि᳓षा यजेत ।
 </details>
@@ -1031,7 +1031,7 @@ he would sacrifice with an oblation whose strength is spent.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० यन्न दुह्याद्</summary>
 
 य᳓न्न᳓ दुह्या᳓द् य᳓ज्ञ᳓परु᳓रन्त᳓रियात् ।
 </details>
@@ -1067,7 +1067,7 @@ he would leave out a joint of the sacrifice.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ वायव्याय्ँयवागून्निर्वपेत्</summary>
 
 वायव्याय्ँ᳙यवागू᳓न्नि᳓र्वपेत् ।
 </details>
@@ -1095,7 +1095,7 @@ He should apportion barley gruel for Vāyu.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ वायुर्वै पयस</summary>
 
 वायु᳓र्वै᳓ प᳓यसᳶ प्रदापयिता᳓ ।
 </details>
@@ -1132,7 +1132,7 @@ Vāyu indeed is the impeller of milk.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ स एवास्मै</summary>
 
 स᳓ एवा᳓स्मै प᳓यᳶ प्र᳓दापयति ।
 </details>
@@ -1161,7 +1161,7 @@ He makes milk be given to him.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३४ पयो वा</summary>
 
 प᳓यो वा᳓ ओ᳓षधयः ।
 </details>
@@ -1184,7 +1184,7 @@ Plants are milk.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ पय पयः</summary>
 
 प᳓यᳶ प᳓यः ।
 </details>
@@ -1213,7 +1213,7 @@ Milk is milk.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ पयसैवास्मै</summary>
 
 प᳓यसैवा᳓स्मै प᳓यो᳓ऽवरुन्धे ॥5॥
 </details>
@@ -1236,7 +1236,7 @@ By means of milk, he secures milk for him.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३७ अथोत्तरस्मै</summary>
 
 अ᳓थो᳓त्तरस्मै हवि᳓षे वत्सा᳓नपा᳓कुर्यात्त् सैव ततᳶ प्रा᳓यश्चित्तिः ।
 </details>
@@ -1279,7 +1279,7 @@ Then for the subsequent oblation he should separate the calves.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ अन्यतरान् वा</summary>
 
 अन्यतरा᳓न् वा᳓ एष᳓ देवा᳓न्भागधे᳓येन व्य᳙र्धयति ।
 </details>
@@ -1309,7 +1309,7 @@ He deprives one or the other gods of their share,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३९ ये यजमानस्य</summary>
 
 ये᳓ य᳓जमानस्य साय᳓ङ्गृह᳓माग᳓च्छन्ति य᳓स्य सायन्दुग्धँ᳓ हवि᳓रा᳓र्तिमार्च्छ᳓ती᳓न्द्राय व्रीही᳓न्निरु᳓प्यो᳓पवसेत् ।
 </details>
@@ -1348,7 +1348,7 @@ Having apportioned rice grains for Indra, he should fast.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४० पयो वा</summary>
 
 प᳓यो वा᳓ ओ᳓षधयः ।
 </details>
@@ -1382,7 +1382,7 @@ Plants are milk.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४१ पय एवारभ्य</summary>
 
 प᳓य एवा᳓र᳓भ्य गृहीत्वो᳓पवसति ।
 </details>
@@ -1410,7 +1410,7 @@ Having grasped and taken hold of milk, he fasts.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४२ यत्प्रातस्स्यात्</summary>
 
 य᳓त्प्रात᳓स्स्यात् त᳓च्छृत᳓ङ्कुर्यात् ॥6॥
 </details>
@@ -1446,7 +1446,7 @@ that he should boil.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४३ अथेतर ऐन्द्र</summary>
 
 अ᳓थे᳓तर ऐन्द्रᳶ᳓ पुरोडा᳓शस्स्याद् इन्द्रिये᳓ एवा᳓स्मै समी᳓ची दधाति ।
 </details>
@@ -1482,7 +1482,7 @@ He places harmonious faculties in him.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४४ पयो वा</summary>
 
 प᳓यो वा᳓ ओ᳓षधयः ।
 </details>
@@ -1516,7 +1516,7 @@ Plants are milk.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४५ पय पयः</summary>
 
 प᳓यᳶ प᳓यः ।
 </details>
@@ -1544,7 +1544,7 @@ Milk is milk.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४६ पयसैवास्मै</summary>
 
 प᳓यसैवा᳓स्मै प᳓यो᳓ऽवरुन्धे ।
 </details>
@@ -1572,7 +1572,7 @@ By means of milk, he secures milk for him.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४७ अथोत्तरस्मै</summary>
 
 अ᳓थो᳓त्तरस्मै हवि᳓षे वत्सा᳓नपा᳓कुर्यात् ।
 </details>
@@ -1600,7 +1600,7 @@ Then for the subsequent oblation he should separate the calves.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४८ सैव तत</summary>
 
 सै᳓व᳓ त᳓तᳶ प्रा᳓यश्चित्तिः ।
 </details>
@@ -1647,7 +1647,7 @@ That is the expiation for it.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४९ उभयान्वा एष</summary>
 
 उभ᳓यान्वा᳓ एष᳓ देवा᳓न्भागधे᳓येन व्य᳙र्धयति ।
 </details>
@@ -1676,7 +1676,7 @@ He deprives both \[classes of\] gods of their share,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५० ये यजमानस्य</summary>
 
 ये᳓ य᳓जमानस्य साय᳓ञ्च प्रात᳓श्च गृह᳓माग᳓च्छन्ति य᳓स्योभ᳓यँ हवि᳓रा᳓र्तिमार्च्छ᳓त्य् ऐन्द्र᳓म्प᳓ञ्चशरावमोदन᳓न्नि᳓र्वपेत् ।
 </details>
@@ -1714,7 +1714,7 @@ if both his oblations meet with mishap.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५१ अग्निन्देवतानाम्प्रथमय्ँयजेत्</summary>
 
 अग्नि᳓न्देव᳓तानाम्प्रथमय्ँ᳓यजेत् ।
 </details>
@@ -1742,7 +1742,7 @@ He should apportion a boiled rice mess in five bowls for Indra.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५२ अग्निमुखा एव</summary>
 
 अग्नि᳓मुखा एव᳓ देव᳓ताᳶ प्रीणाति ।
 </details>
@@ -1783,7 +1783,7 @@ He should sacrifice to Agni first among the deities.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५३ अग्निव्ँ वा</summary>
 
 अग्निव्ँ᳓ वा᳓ अ᳓न्वन्या᳓ देव᳓ताः ।
 </details>
@@ -1812,7 +1812,7 @@ Some deities follow Agni,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५४ इन्द्रमन्वन्याः</summary>
 
 इ᳓न्द्रम᳓न्वन्याः᳓ ।
 </details>
@@ -1840,7 +1840,7 @@ other deities follow Indra.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५५ ता एवोभयी</summary>
 
 ता᳓ एवो᳓भ᳓यीᳶ प्रीणाति ।
 </details>
@@ -1868,7 +1868,7 @@ He gladdens both of them.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५६ पयो वा</summary>
 
 प᳓यो वा᳓ ओ᳓षधयः ।
 </details>
@@ -1902,7 +1902,7 @@ Plants are milk.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५७ पय पयः</summary>
 
 प᳓यᳶ प᳓यः ।
 </details>
@@ -1930,7 +1930,7 @@ Milk is milk.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५८ पयसैवास्मै</summary>
 
 प᳓यसैवा᳓स्मै प᳓यो᳓ऽवरुन्धे ।
 </details>
@@ -1958,7 +1958,7 @@ By means of milk, he secures milk for him.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५९ अथोत्तरस्मै</summary>
 
 अ᳓थो᳓त्त᳓रस्मै हवि᳓षे वत्सा᳓नपा᳓कुर्यात् ॥8॥
 </details>
@@ -1986,7 +1986,7 @@ Then for the subsequent oblation he should separate the calves.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६० सैव तत</summary>
 
 सै᳓व᳓ त᳓तᳶ प्रा᳓यश्चित्तिः ।
 </details>
@@ -2019,7 +2019,7 @@ That is the expiation for it.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६१ अथोत्तरस्मै</summary>
 
 अ᳓थो᳓त्त᳓रस्मै हवि᳓षे वत्सा᳓नपा᳓कुर्यात् ॥8॥
 </details>
@@ -2047,7 +2047,7 @@ Half of his sacrifice is destroyed,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६२ सैव तत</summary>
 
 सै᳓व᳓ त᳓तᳶ प्रा᳓यश्चित्तिः ।
 </details>
@@ -2083,7 +2083,7 @@ whose wife becomes untouchable on the day of observance.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६३ अर्धो वा</summary>
 
 अर्धो᳓ वा᳓ एत᳓स्य यज्ञ᳓स्य मीयते ।
 </details>
@@ -2113,7 +2113,7 @@ Having set her aside,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६४ यस्य</summary>
 
 य᳓स्य व्र᳓त्ये᳓ऽहन्प᳓त्न्यनालम्भुका᳓ भ᳓वति ा᳓मपरु᳓ध्य यजेत ।
 </details>
@@ -2147,7 +2147,7 @@ he should sacrifice.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६५ सर्वेणैव यज्ञेन</summary>
 
 स᳓र्वेणैव᳓ यज्ञे᳓न यजते ।
 </details>
@@ -2181,7 +2181,7 @@ He sacrifices with the entire sacrifice.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६६ तामिष्ट्वोपह्वयेत</summary>
 
 ता᳓मिष्ट्वो᳓पह्वयेत ।
 </details>
@@ -2209,7 +2209,7 @@ Having sacrificed, he should summon her:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६७ अमूहमस्मि</summary>
 
 अ᳓मूह᳓मस्मि ।
 </details>
@@ -2250,7 +2250,7 @@ Having sacrificed, he should summon her:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६८ सा त्वम्</summary>
 
 सा᳓ त्व᳓म् ।
 </details>
@@ -2278,7 +2278,7 @@ you are she;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६९ द्यौरहम्</summary>
 
 द्यौ᳓रह᳓म् ।
 </details>
@@ -2306,7 +2306,7 @@ I am heaven,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७० पृथिवी त्वम्</summary>
 
 पृथिवी᳓ त्व᳓म् ।
 </details>
@@ -2341,7 +2341,7 @@ you are earth;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७१ सामाहम्</summary>
 
 सा᳓माह᳓म् ।
 </details>
@@ -2369,7 +2369,7 @@ I am the Sāman,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७२ ऋक्त्वम्</summary>
 
 ऋ᳓क्त्व᳓म् ।
 </details>
@@ -2403,7 +2403,7 @@ you are the Ṛk.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७३ तावेहि सम्भवाव</summary>
 
 ता᳓वे᳓हि स᳓म्भवाव ।
 </details>
@@ -2436,7 +2436,7 @@ Come, let the two of us unite,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७४ सह रेतो</summary>
 
 सह᳓ रे᳓तो दधावहै ।
 </details>
@@ -2464,7 +2464,7 @@ let us deposit seed together,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७५ पुँसे पुत्राय</summary>
 
 पुँसे᳓ पुत्रा᳓य वे᳓त्तवै ।  
 राय᳓स्पो᳓षाय सुप्रजास्त्वा᳓य सुवी᳓र्याये᳓ति ।
@@ -2505,7 +2505,7 @@ for the increase of wealth, for good offspring, for good heroic power.'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७६ अर्ध</summary>
 
 अर्ध᳓ एवै᳓नामु᳓पह्वयते ।
 </details>
@@ -2533,7 +2533,7 @@ He summons her into the half \[of the rite\].
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७७ सैव तत</summary>
 
 सै᳓व᳓ त᳓तᳶ प्रा᳓यश्चित्तिः ॥9॥
 </details>

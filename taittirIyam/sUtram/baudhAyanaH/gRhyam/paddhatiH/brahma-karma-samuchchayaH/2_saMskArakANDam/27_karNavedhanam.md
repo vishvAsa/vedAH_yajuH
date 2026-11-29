@@ -1,6 +1,5 @@
 +++
 title = "२७ कर्णवेधनम्"
-
 +++
 (बो. गृ. शे. सू. १. १२) 
 
@@ -40,7 +39,75 @@ title = "२७ कर्णवेधनम्"
 
 इति पक्वं हुत्वादत्तं स्विष्टकृतमन्तःपरिधौ निधायाज्याहुतीरुपजुहोति -
 
-> ॐ प्राणो रक्षति॰ व्यानशे स्वाहा ॥ (प्राणायेदं॰) ॥ ॐ यो देवो॰ हविः स्वाहा ॥ (प्राणायेदं॰) ॥ ॐ मनसश्चित्तेदं॰ अग्रियँ स्वाहा ॥ (मनस इदं॰) ॥ ॐ आ न एतु पुरश्चरम्॰ दधत्स्वाहा ॥ (मनस इदं॰) ॥ ॐ जुषतां मे॰ अनपायिनी स्वाहा ॥ (वाच इदं॰) ॥ ॐ यया रूपाणि॰ हविः स्वाहा ॥ (वाच इदं॰) ॥ ॐ चक्षुर्देवानां॰ विचक्षणँ स्वाहा ॥ (चक्षुष इदं॰) ॥ ॐ आयुरिन्नः॰ उतामृतँ स्वाहा ॥ (चक्षुष इदं॰) ॥ ॐ श्रोत्रेण भद्रं॰ शृणोमि स्वाहा ॥ (श्रोत्रायेदं॰) ॥ ॐ येन प्राच्या॰ बभूव स्वाहा ॥ (श्रोत्रायेदं॰) 
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/1/01_prANo_rakhShati.md">
+प्राणो᳓ **रक्षति** वि᳓श्वम् **ए᳓जत्** ।  
+**इ᳓र्यो भूत्वा᳓** बहुधा᳓ बहू᳓नि ।  
+स᳓ इ᳓त् स᳓र्वव्ँ **व्या᳙नशे**+++(=व्याप्तवान्)+++ ।
+</div>
+
+ (प्राणायेदं॰) ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/1/02_yo_devo.md">
+यो᳓ देवो᳓ देवे᳓षु विभू᳓र् अन्तः᳓ ।  
+आ᳓-वृद् **ऊदा᳓त्**+++(←वचने)+++ क्षे᳓त्रि᳓य् अध्व-ग᳓द् वृ᳓षा ।  
+त᳓म् इ᳓त् प्राण᳓म् म᳓नसो᳓प **शिक्षत** ।  
+अ᳓ग्रन् देवा᳓नाम् इद᳓म् **अत्तु** नो हविः᳓ ।
+</div>
+
+ (प्राणायेदं॰) ॥ ॐ मनसश्चित्तेदं॰ अग्रियँ स्वाहा ॥ (मनस इदं॰) ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/1/04_A_na.md">
+आ᳓ न **एतु** पुरश् चर᳓म् ।  
+सह᳓ देवै᳓र् इमँ᳓ ह᳓वम्+++(=आह्वानम्)+++ ।  
+म᳓नश् श्रे᳓यसिश्रेयसि ।  
+क᳓र्मन्+++(→णि)+++ यज्ञ᳓-पतिन् **द᳓धत्** ।+++(5)+++
+</div>
+
+ (मनस इदं॰) ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/1/05_juShatAmme_vAgidam.md">
+**जुष᳓ताम्** मे वा᳓ग् इदँ᳓ हविः᳓ ।  
+विरा᳓ड् देवी᳓ पुरो᳓हिता ।  
+हव्य-वा᳓ड् **अ᳓नपायिनी** ।
+</div>
+
+ (वाच इदं॰) ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/1/06_yayA_rUpANi.md">
+य᳓या रूपा᳓णि बहुधा᳓ **व᳓दन्ति** ।  
+पे᳓शाँसि देवाᳶ᳓ परमे᳓ जनि᳓त्रे ।          
+सा᳓ नो विरा᳓ड् **अ᳓नपस्फुरन्ती** ॥2॥                   
+वा᳓ग्-देवी᳓ **जुषताम्** इदँ᳓ हविः᳓ ।
+</div>
+
+ (वाच इदं॰) ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/1/07_chakhShurdevAnAnjyotiramRte.md">
+च᳓क्षुर् देवा᳓नाञ् +++(→सूर्यः)+++ ज्यो᳓तिर् अमृ᳓ते **न्य᳙क्तम्** ।  
+अस्य᳓ +++(→सर्वस्य)+++ विज्ञा᳓नाय बहुधा᳓ **नि᳓धीयते** ।  
+त᳓स्य +++(→चक्षुषोः)+++ सुम्न᳓म् **अशीमहि** ।  
+मा᳓ नो **हासीद्** विचक्षण᳓म् ।
+</div>
+
+ (चक्षुष इदं॰) ॥ ॐ आयुरिन्नः॰ उतामृतँ स्वाहा ॥ (चक्षुष इदं॰) ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/1/09_shrotreNa_bhadramuta.md">
+श्रो᳓त्रेण भद्र᳓म् उत᳓ **शृण्वन्ति** सत्य᳓म् ।  
+श्रो᳓त्रेण वा᳓चम् **बहुधो᳓द्य᳓मानाम्** ।  
+श्रो᳓त्रेण मो᳓दश् च म᳓हश् च **श्रूयते** ।  
+श्रो᳓त्रेण स᳓र्वा दि᳓श आ᳓ **शृणोमि** ।
+</div>
+
+ (श्रोत्रायेदं॰) ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/1/10_yena_prAchyA.md">
+ये᳓न प्रा᳓च्या उत᳓ दक्षिणा᳓ ।
+प्रती᳓च्यै दिश᳓श् **शृण्व᳓न्त्य्** उत्तरा᳓त् ।  
+त᳓द् इ᳓च् छ्रो᳓त्रम् **बहुधो᳓द्य᳓मानम्** ।  
+अरा᳓न् न᳓ नेमिᳶ᳓ प᳓रि स᳓र्वम् **बभूव** ॥3॥+++(5)+++
+</div>
+
+ (श्रोत्रायेदं॰) 
 [[TODO: परिष्कार्यम्]]
 
 इति दशाज्याहुतीर्तुत्वा स्विष्टकृदादि प्रागुत्तरपरिषेकात्कृत्वाग्रेणाग्निं वेणुपर्णेषु हुतशेषं निदधाति -

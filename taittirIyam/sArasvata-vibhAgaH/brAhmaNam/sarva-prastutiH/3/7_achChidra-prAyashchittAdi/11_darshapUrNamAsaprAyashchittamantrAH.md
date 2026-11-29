@@ -11,144 +11,23 @@ unicode_script: devanagari
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11_darshapUrNamAsaprAyashchittamantrAH/01_brahma_pratiShThA_manaso.md">
+</div>
 
-ब्र᳓ह्म **प्रतिष्ठा᳓** म᳓नसो ब्र᳓ह्म वाचः᳓ ।  
-ब्र᳓ह्म यज्ञा᳓नाँ हवि᳓षाम् आ᳓ज्यस्य ।  
-**अ᳓तिरिक्तङ्** क᳓र्मणो य᳓च्च **हीन᳓म्** ।  
-यज्ञᳶ᳓ प᳓र्वाणि **प्रतिर᳓न्न्** एति **कल्प᳓यन्** ।  
-स्वा᳓हा-**कृता᳓** ऽऽहुतिर् **एतु** देवा᳓न् ।
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/11_darshapUrNamAsaprAyashchittamantrAH/01_brahma_pratiShThA_manaso.md">
+</div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-<details><summary>Gemini 3.8 Flash</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11_darshapUrNamAsaprAyashchittamantrAH/02_AshrAvitam.md">
+</div>
 
-Brahman is the foundation of mind; brahman of speech;  
-brahman of sacrifices, of oblations, of clarified butter.  
-What is redundant in the rite and what is deficient,  
-the sacrifice, extending the joints, goes on putting in order.  
-May the oblation consecrated with svāhā reach the gods.
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/11_darshapUrNamAsaprAyashchittamantrAH/02_AshrAvitam.md">
+</div>
 
-<details><summary>मूलम्</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11_darshapUrNamAsaprAyashchittamantrAH/03_yad_vo_devA.md">
+</div>
 
-ब्रह्म॑ प्रति॒ष्ठा मन॑सो॒ ब्रह्म॑ वा॒चः ।  
-ब्रह्म॑ य॒ज्ञानाँ॑ ह॒विषा॒माज्य॑स्य ।  
-अति॑रिक्त॒ङ्कर्म॑णो॒ यच्च॑ ही॒नम् ।  
-य॒ज्ञᳶ पर्वा॑णि प्रति॒रन्ने॑ति क॒ल्पय॑न् ।  
-स्वाहा॑कृ॒ताऽऽहु॑तिरेतु दे॒वान् ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-ब्रह्म आत्मा कर्मणामपादानम् । यथा - 'यत एव यज्ञं प्रयुङ्क्ते । तदेनं प्रतिष्ठापयति' इति । ईश्वरस्य क्रियाशक्तिः वाताख्यः विश्वोपादानभूतः परमात्मा । तदेव ब्रह्म प्रतिष्ठा मनसः, वाचः, यज्ञानां, तत्साधनानां च हविषां, आज्यस्य च । तस्मात् अस्य कर्मणो यदतिरिक्तं मात्राधिक्येन कृतं यच्च हीनं मात्राया ऊनं तत्सर्वं यज्ञः यष्टव्यं तदेव ब्रह्म कल्पयन् गुणीकुर्वन् फलसाधनसमर्थं कुर्वन् पर्वाणि यागकालांश्च प्रतिरन् सम्यङ्निर्वर्तितयागतया वर्धयन् अशून्यं कुर्वन् एति अविच्छेदेन वर्तते । तदर्थं इयं स्वाहाकृता स्वाहाकारेण संस्कृता आहुतिः देवान् एतु गच्छतु तेषां स्थितये भवतु ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथैकादशोऽनुवाकः ।  
-दशमे सौमिकप्रायश्चित्तमन्त्रा उक्ताः ।  
-एकादशे दार्शिकादौ प्रायश्चित्त-मन्त्रा उच्यन्ते ।  
-तत्र प्रथमं मन्त्रमाह—  
-ब्रह्म॑ प्रतिष्ठा मन॑सो ब्रह्म वाचः ।  
-ब्रह्म॑ य॒ज्ञान् ह॒विषा॒मा॒ज्य॑स्य॒ ।  
-अति॑रिक्तं कर्म॑णो यच्च॑ हीनम् ।  
-यज्ञः पर्वाणि प्रतिरन्नेति कल्प-य॑न् ।  
-स्वाहा॑कृ॒ताऽऽहु॑तिरेतु देवान्, इति ।  
-ब्रह्म सर्वजगदपादानं यत् 'सत्यं ज्ञानमनन्तं ब्रह्म' इत्युपनिषदि प्रोक्तं तदेव मनसो वाचो यज्ञानां दर्शपूर्णमासादीनां हविषां पुरोडाशादीनां विशेषत आज्यस्य च प्रतिष्ठा निर्वाहहेतुः ।  
-सृष्टिस्थित्यादिकारित्वात् ।  
-एवं सति यदतिरिक्तं मन्त्रामन्त्राद्याधिक्येन कृतं यच्च कर्मणः संबन्धि हीनं मन्त्रादिभिर्न्यनं तत्सर्वं यज्ञो यष्टव्यं तदेव परब्रह्म कल्पयन्फलसाधनसमर्थं कुर्वन् ।  
-पर्वाणि यागकालांश्च प्रतिरन्वर्धयन् ।  
-यागैरशून्यं कुर्वनेत्यविच्छेदेन वर्तते ।  
-तस्मादियं स्वाहाकृता स्वाहाकारेण संस्कृताऽऽहुतिर्देवानेतु गच्छतु ।  
-अथ द्वितीयं मन्त्रमाह—  
-आवा॑तिम॒त्याना॑तिम् । वषट्कृतमत्यनूक्तं च यज्ञे । अतिरिक्तं कर्मणो यच्च॑ हीनम् । यज्ञः पर्वाणि पर्वाणि प्रतिरन्नेति कल्पयन् । स्वाहाकृताऽऽहुतिरेतु देवान् ( १ ), इति ।  
-अस्मिन्यज्ञे यद्धविराश्रावितं समीचीनाश्रावणयुक्तं यच्चात्याश्रावितमतिरिक्ताश्रावणयुक्तं यच्च वषट्कृतं सम्यग्वषट्कारेण दत्तं यच्चात्यनूक्तमतिक्रान्तानुवचनयुक्तं तत्सर्वं यज्ञः कल्पयन्नेतीत्यन्वयः । अतिरिक्तमित्यादि पूर्ववत् ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-**आ᳓श्रावितम् अत्या᳓श्रावितम्** ।  
-**व᳓षट्-कृतम् अत्य्-अ᳓नूक्तञ्** च यज्ञे᳓ ।  
-**अ᳓तिरिक्तङ्** क᳓र्मणो य᳓च्च **हीन᳓म्** ।  
-यज्ञᳶ᳓ प᳓र्वाणि **प्रतिर᳓न्न्** एति **कल्प᳓यन्** ।  
-स्वा᳓हा-कृता᳓ ऽऽहुतिर् **एतु** देवा᳓न् ॥111॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-<details><summary>Gemini 3.8 Flash</summary>
-
-What was made to resound, what was made to over-resound,  
-what was pronounced with vaṣaṭ, and what was over-recited in the sacrifice,  
-what is redundant in the rite and what is deficient,  
-the sacrifice, extending the joints, goes on putting in order.  
-May the oblation consecrated with svāhā reach the gods.
-</details>
-
-<details><summary>मूलम्</summary>
-
-आश्रा॑वितम॒त्याश्रा॑वितम् ।  
-वष॑ट्कृतम॒त्यनू॑क्तञ्च य॒ज्ञे ।  
-अति॑रिक्त॒ङ्कर्म॑णो॒ यच्च॑ ही॒नम् ।  
-य॒ज्ञᳶ पर्वा॑णि प्रति॒रन्ने॑ति क॒ल्पय॑न् ।  
-स्वाहा॑कृ॒ताऽऽहु॑तिरेतु दे॒वान् ॥111॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-2आश्रावितमिति ॥ अस्मिन् यज्ञे यत् आश्रावितं सम्यङ्निर्वर्तिताश्रावणं अत्याश्रावितं असमीचीनाश्रावणं वषट्कृतं सम्यक् वषट्कारेण दत्तं अत्यनूक्तं असमीचीनानुवचनम् ।  
-अतिरिक्तमित्यादि । समानम् । समीचीनकरणमत्र कल्पनं वेदितव्यम् ॥  
-
--  तस्मात् अस्य कर्मणो यदतिरिक्तं मात्राधिक्येन कृतं यच्च हीनं मात्राया ऊनं तत्सर्वं यज्ञः यष्टव्यं तदेव ब्रह्म कल्पयन् गुणीकुर्वन् फलसाधनसमर्थं कुर्वन् पर्वाणि यागकालांश्च प्रतिरन् सम्यङ्निर्वर्तितयागतया वर्धयन् अशून्यं कुर्वन् एति अविच्छेदेन वर्तते । तदर्थं इयं स्वाहाकृता स्वाहाकारेण संस्कृता आहुतिः देवान् एतु गच्छतु तेषां स्थितये भवतु ॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-य᳓द् वो देवा **अतिपाद᳓यानि** ।  
-वाचा᳓ चित् **प्र᳓यतन्** देव-**हे᳓डनम्** ।  
-अरायो᳓ अस्माँ᳓ अभि᳓ **दुच्-छुनाय᳓ते** ।  
-अन्य᳓त्रास्म᳓न् मरुतस् त᳓न् **नि᳓धेतन** ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-<details><summary>Gemini 3.8 Flash</summary>
-
-If, O gods, I should overstep,  
-even with speech, an intention offending the gods,  
-the stingy one plots misfortune against us;  
-elsewhere from us, O Maruts, deposit that!  
-My work is extended; that indeed is extended again.
-</details>
-
-<details><summary>मूलम्</summary>
-
-यद्वो॑ देवा अतिपा॒दया॑नि ।  
-वा॒चा चि॒त्प्रय॑तन्देव॒हेड॑नम् ।  
-अ॒रा॒यो अ॒स्माँ अ॒भिदु॑च्छुना॒यते॑ ।  
-अ॒न्यत्रा॒स्मन्म॑रुत॒स्तन्निधे॑तन ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-3यद्व डति जगती त्रिष्टुब्वा ॥ हे देवाः! मरुतः! युष्माकं संबन्धि यत् कर्म अहं अतिपादयानि अतिपन्नं यथाकामं करोमि । अकरणं अन्यथा करणं चातिपत्तिः । कामचारकरणे लोट् । वाचा चित् वाचा च, सामर्थ्यात् मनसा चेति गम्यते । प्रयतं प्रकर्षेण यतं उपरतम् । यम उपरमे । अत एव देवहेडनं देवानां क्रोधनम् । यच्चास्मान् अरायः निर्धनान् । 'ऊडिदम्' इति विभक्तेरुदात्तत्वं रैशब्दादपि भवति । अभिदुच्छुनायते आभिमुख्येन नाशयति अस्मान्वा अभिलक्ष्य दुच्छुनेवाचरति । दुच्छुना दारिद्र्यम्, तदिवास्मान् पीडयतीति यावत् । ईदृशं अतिपन्नं कर्म तत् अस्मत्तः अन्यत्र निधेतन स्थापयत तत्फलं अस्मासु मा भूत् । दधातेर्लिङि 'लिङ्याशिष्यङ्' यासुट्, 'अतो येयः' 'तप्तनप्तनधनाश्च' इति तनादेशः ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ तृतीयं मन्त्रमाह—  
-यदेव देवा अतिपादयानि ।  
-वाचाचित्प्रयतं प्रयतं यन्मम यद् दे॒व हेड॑नम् ।  
-अरायो अस्मा अभिच्छुनाय॒ते॑ ।  
-अन्य॒त्रस्मन्मरुतस्तन्निधेतन, इति ।  
-हे देवा मरुतो वो युष्माकं संबन्धि यत्कर्मातिपादयानि, अहमतिपन्नं करोमि ।  
-अकरणमन्यथाकरणं चातिपत्तिः ।  
-वाचाचिद्वाचा मनसाऽपि देवानां क्रोधकारणं यदस्माभिः प्रयतं प्रयत्नेन संपादितम् ।  
-अरायोऽरिः शत्रुर्यः कोऽप्यस्मानभिलक्ष्य दुच्छुनायते दुच्छुनायते दारिद्र्ययुक्तान्करोति ।  
-तत्सर्वमस्मतोऽन्यत्र निधेतन हे मरुतः स्थापयत तत्फलमस्मासु मा भूत् ।
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/11_darshapUrNamAsaprAyashchittamantrAH/03_yad_vo_devA.md">
+</div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11/11_tatamma_Apastadu.md">
 
@@ -554,7 +433,7 @@ This my \[prayer\], O Varuṇa; That I ask of you;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ उद्वयन्तमसस्परि</summary>
 
 उ᳓द्वय᳓न्त᳓मसस्प᳓रि ।  
 </details>
@@ -761,7 +640,7 @@ I put this enclosure for the living ones; may none of us obtain only his half li
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - यजुः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - यजुः - ०१ इष्टेभ्यस्स्वाहा</summary>
 
 इष्टे᳓भ्यस्स्वा᳓हा व᳓षड᳓निष्टेभ्यस्स्वा᳓हा ।  
 </details>
@@ -798,7 +677,7 @@ Medicine for mis-sacrifice, svāhā!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - यजुः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - यजुः - ०२ भेषजन्दुरिष्ट्यै</summary>
 
 भेषज᳓न्दु᳓रिष्ट्यै स्वा᳓हा नि᳓ष्कृत्यै स्वा᳓हा ।  
 दौ᳓रार्ध्यै स्वा᳓हा दै᳓वीभ्यस्तनू᳓भ्यस्स्वा᳓हा ॥113॥  
@@ -969,14 +848,14 @@ ví ← ví (invariable)
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
 - य᳓तः (*TS*-16, *RV*-28, *TB*-7, *AV*-22, *SB-M*-43, *SB-K*-45, *VS-M*-12, *VS-K*-13, *KS*-3, *MS*-22)
-- इ᳓न्द्र (*TS*-19/21, *RV*-226/237, *TB*-12/14, *TK*-1, *AV*-95, *SB-M*-9, *SB-K*-8, *VS-M*-19, *VS-K*-28/30, *KS*-4, *MS*-18/21)
+- इन्द्र (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-19/21, *RV*-226/237, *TB*-12/14, *TK*-1, *AV*-95, *SB-M*-9, *SB-K*-8, *VS-M*-19, *VS-K*-28/30, *KS*-4, *MS*-18/21)
 - भ᳓यामहे (*RV*-1, *AV*-1)
 - त᳓तः (*TS*-131, *RV*-23, *TB*-126, *TK*-22, *AV*-76, *SB-M*-425, *SB-K*-388, *VS-M*-22, *VS-K*-18, *KS*-27, *MS*-169)
 - न᳓ (*TS*-758, *RV*-2095, *TB*-368, *TK*-49, *AV*-649, *SB-M*-2493, *SB-K*-2366, *VS-M*-183, *VS-K*-160, *KS*-91, *MS*-772)
 - उ (अनुदात्तम्, पा॰ ८.१.१८, *TS*-96, *RV*-510, *TB*-105, *TK*-49, *AV*-215, *SB-M*-1842, *SB-K*-2041, *VS-K*-6, *KS*-43, *MS*-180)
 - अ᳓-भयम् (*TS*-4/6, *RV*-12/15, *TB*-8/9, *AV*-35/36, *SB-M*-13/69, *SB-K*-11/61, *VS-M*-4/5, *VS-K*-4/5, *MS*-8/10)
-- कृधि᳓ (*Whitney*, *TS*-1, *RV*-24, *AV*-1, *SB-M*-7, *SB-K*-7, *VS-K*-1, *MS*-0/2)
-- म᳓घ-वन् (*TS*-2, *RV*-9, *AV*-2, *SB-M*-2, *SB-K*-1, *VS-M*-1, *VS-K*-1, *MS*-1)
+- कृधि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *Whitney*, *TS*-1, *RV*-24, *AV*-1, *SB-M*-7, *SB-K*-7, *VS-K*-1, *MS*-0/2)
+- मघ-वन् (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-2, *RV*-9, *AV*-2, *SB-M*-2, *SB-K*-1, *VS-M*-1, *VS-K*-1, *MS*-1)
 - शग्धि᳓ (*Whitney*, *RV*-13, *AV*-2)
 - त᳓व (*TS*-50/313, *RV*-256/1488, *TB*-10/114, *TK*-0/31, *AV*-92/628, *SB-M*-41/387, *SB-K*-34/387, *VS-M*-34/216, *VS-K*-27/180, *KS*-11/65, *MS*-42/339)
 - त्व᳓म् (*TS*-158/313, *RV*-678/1488, *TB*-67/114, *TK*-5/31, *AV*-336/628, *SB-M*-192/387, *SB-K*-174/387, *VS-M*-111/216, *VS-K*-86/180, *KS*-30/65, *MS*-203/339)

@@ -903,7 +903,7 @@ To the new moon day hail! To desire hail! To attainment hail!
 </div>
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/1_nAxatrAdi/chandramasAdy-upahomAH">
 <details open><summary><h5>चन्द्रमसाद्य्-उपहोमाः ...{Loading}...</h5></summary>
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ चन्द्रमसे</summary>
 
 चन्द्र᳓मसे स्वा᳓हा प्रतीदृ᳓श्यायै स्वा᳓हा ।  
 अहोरात्रे᳓भ्यस् स्वा᳓हा ऽर्धमासे᳓भ्यस् स्वा᳓हा ।  
@@ -911,6 +911,14 @@ To the new moon day hail! To desire hail! To attainment hail!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+To the moon hail! To Pratīdṛśī hail!  
+To the day-and-nights hail! To the half-months hail!  
+To the months hail! To the seasons hail!  
+To the year hail!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -925,13 +933,19 @@ To the new moon day hail! To desire hail! To attainment hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ अह्ने स्वाहा</summary>
 
 अ᳓ह्ने स्वा᳓हा रा᳓त्रियै स्वा᳓हा ।  
 अ᳓तिमुक्त्यै स्वा᳓हा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+To day hail! To night hail!  
+To release beyond hail!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -945,12 +959,19 @@ To the new moon day hail! To desire hail! To attainment hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ उषसे स्वाहा</summary>
 
 उष᳓से स्वा᳓हा व्यु᳙ष्ट्यै स्वा᳓हा । व्यूषु᳓ष्यै स्वा᳓हा व्युच्छ᳓न्त्यै स्वा᳓हा । व्यु᳙ष्टायै स्वा᳓हा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+To the dawn hail! To the dawning hail!  
+To the one that has dawned hail! To the one dawning hail!  
+To the dawned hail!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -964,7 +985,7 @@ To the new moon day hail! To desire hail! To attainment hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ नक्षत्राय</summary>
 
 न᳓क्षत्राय स्वा᳓होदेष्यते᳓ स्वा᳓हा । उद्यते᳓ स्वा᳓हो᳓दिताय स्वा᳓हा ।     
 ह᳓रसे स्वा᳓हा भ᳓रसे स्वा᳓हा । भ्रा᳓जसे स्वा᳓हा ते᳓जसे स्वा᳓हा ।   
@@ -972,6 +993,15 @@ To the new moon day hail! To desire hail! To attainment hail!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+To the lunar mansion, svāhā! To the one about to rise, svāhā!  
+To the rising one, svāhā! To the risen one, svāhā!  
+To heat, svāhā! To support, svāhā!  
+To radiance, svāhā! To fiery energy, svāhā!  
+To heat-austerity, svāhā! To spiritual preeminence, svāhā!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -986,12 +1016,18 @@ To the new moon day hail! To desire hail! To attainment hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ सूर्याय स्वाहा</summary>
 
 सू᳓र्याय स्वा᳓हा न᳓क्षत्रेभ्यस् स्वा᳓हा । प्रतिष्ठा᳓यै स्वा᳓हा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+To Sūrya, svāhā! To the lunar mansions, svāhā!  
+To the foundation, svāhā!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1004,12 +1040,17 @@ To the new moon day hail! To desire hail! To attainment hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अदित्यै स्वाहा</summary>
 
 अ᳓दित्यै स्वा᳓हा प्रतिष्ठा᳓यै स्वा᳓हा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+To Aditi, svāhā! To the foundation, svāhā!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1022,12 +1063,18 @@ To the new moon day hail! To desire hail! To attainment hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ विष्णवे स्वाहा</summary>
 
 वि᳓ष्णवे स्वा᳓हा यज्ञा᳓य स्वा᳓हा । प्रतिष्ठा᳓यै स्वा᳓हा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+To Viṣṇu, svāhā! To the sacrifice, svāhā!  
+To the foundation, svāhā!
+</details>
 
 <details><summary>मूलम्</summary>
 

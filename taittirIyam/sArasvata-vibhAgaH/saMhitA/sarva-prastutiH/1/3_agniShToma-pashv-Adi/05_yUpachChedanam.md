@@ -295,7 +295,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ दिवम् अग्रेण</summary>
 
 दि᳓वम् अ᳓ग्रेण मा᳓ लेखीः ।  
 अन्त᳓रिक्षम् म᳓ध्येन मा᳓ हिँसीः ।  
@@ -340,7 +340,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ वनस्पते शतवल्शो</summary>
 
 व᳓नस्पते शत᳓वल्शो वि᳓ रोह ।
 </details>
@@ -425,7 +425,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ यन् त्वाऽयँ</summary>
 
 +++(तादृशस् त्वं)+++ य᳓न् त्वाऽयँ᳓ स्व᳓धितिस् ते᳓तिजानᳶ प्रणिना᳓य महते᳓ सौ᳓भगाय ।
 </details>

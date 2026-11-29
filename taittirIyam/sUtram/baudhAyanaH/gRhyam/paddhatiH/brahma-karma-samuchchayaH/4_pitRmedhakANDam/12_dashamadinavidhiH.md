@@ -1,6 +1,5 @@
 +++
 title = "१२ दशमदिनविधिः"
-
 +++
 ## दशमदिनविधिः
 
@@ -77,45 +76,158 @@ title = "१२ दशमदिनविधिः"
 
 पात्राण्यासाद्य नवं सर्पिः संस्कृत्य स्रुक्स्रुवसम्मार्जनान्तं कृत्वा वारणान्परि धीन्परिधाय प्रदक्षिणमग्निं परिषिच्य पालाशमिध्ममभ्यज्य स्वाहाकारेणाऽभ्याधायाऽऽज्येन व्याहृतीर्हुत्वा जघनेनाऽग्निं रोहितं चर्माऽनडुहं प्राचीनग्रीवमुत्तरलोमाऽऽस्तीर्य तस्मिन्सर्वे ज्ञातयः क्रमेणाऽन्वारोहन्ति-
 
-> आरोहताऽऽयुर्जरसं गृणाना अनुपूर्वं यतमाना यतिष्ठ। इह त्वष्टा सुजनिमा सुरत्नो दीर्घमायुः करोतु जीवसे वः
-[[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam/01_A_rohatAyur_jarasa~N.md">
+आ᳓ रोहता᳓युर् जर᳓सङ् गृणाना᳓  
+अनुपूर्वय्ँ᳓ य᳓तमाना य᳓ति [[ष्ट᳓|ष्ट]] ।  
+इह᳓ त्व᳓ष्टा सुज᳓निमा सुर᳓त्नो  
+दीर्घ᳓म् आ᳓युः करतु जीव᳓से वः ।
+</div>
 
 इति ॥ अथैनाननुपूर्वं यथाज्येष्ठं कर्तॄन् स्त्रीरग्रे
 यथावृद्धं ज्ञातीन्क्रमेणोपवेशयति- 
 
-> यथाहान्यनुपूर्वं भवन्ति यथर्तव ऋतुभिर्यन्ति क्लृप्ताः । यथा न पूर्वमपरो जहात्येवा
-धोतरायूँषि कल्पयैषाम्
-[[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ यथाहान्य्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ यथाहान्य्</summary>
+
+य᳓था᳓हान्य् अनुपूर्वं᳓ भ᳓वन्ति  
+य᳓थर्त᳓व ऋतु᳓भिर् य᳓न्ति कॢप्ताः᳓ ।  
+य᳓था न᳓ पू᳓र्वम् अ᳓परो ज᳓हात्य्  
+एवा᳓ धातर् आ᳓यूँषि कल्पयैषाम् ।
+</details>
+</div>
 
 इति ।। अथ स्रुचि चतुर्गृहीतं गृहीत्वा जुहोति-
 
-> न हि ते अग्ने तनुवै क्रूरं चकार मर्त्यः। कपिर्बभस्ति तेजनं पुनर्जरायुगौरिवो ३ मप नः शोशुचदघमग्ने शुशुध्या रयिम् । अपनश्शोशुंचघं मृत्यवे स्वाहा
-[[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam/03_na_hi_te.md">
+न᳓ [[हि|हि᳓]] ते अग्ने तनु᳓वै  
+क्रूर᳓ञ् चका᳓र म᳓र्त्यः ।  
+कपि᳓र् बभस्ति ते᳓जनं  
+पु᳓नर् जरा᳓यु गौ᳓र् इव ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ अप\ नश्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ अप नश्</summary>
+
+अ᳓प नश् शो᳓शुचद् अघ᳓म्  
+अ᳓ग्ने शुशुध्या᳓ रयि᳓म् ।  
+अ᳓प नश् शो᳓शुचद् अघ᳓म्॥
+</details>
+</div>
 
  "अग्नये मृत्यव इदं॰" ॥ अथ द्वादश स्रुवाहुतीर्जुहोति-
  
- > अप नः शोशुचद्घगमग्ने शुशुध्या रयिम् । अप नः शोशुचदघँ स्वाहा । ( अग्नय इदं॰, इति सर्वत्र त्यागः) । सुक्षेत्रिया सुगातुया वसूया च यजामहे । अप नः शोशुचदघँ स्वाहा ॥ प्रयद्भन्दिष्ठ एषां प्रास्माकासश्च सूरयः । अप नः॰ दघँ स्वाहा ॥ प्रयदग्नेः सहस्वतो विश्वतो यन्ति सूरयः। अप॰ दघँ स्वाहा ॥ प्रयत्ते अग्ने सूरयो जायेमहि प्र ते वयम् । अप॰ दघँ स्वाहा ॥ त्वँ हि विश्वतोमुख विश्वतः परिभूरसि । अप॰घँ स्वाहा ॥ द्विषो नो विश्वतोमुखाऽतिनावेव पारय । अप॰घँ स्वाहा । स नः सिन्धुमिव नावयाऽतिपर्षा स्वस्तये । अप॰घँ स्वाहा ॥ आपः प्रवणादिव यतीरपास्मत्स्यन्दतामघम् । अप॰घँ स्वाहा ॥ उद्वनादुदकानीवाऽपास्मत्स्यन्दतामघम् । अप॰घँ स्वाहा ॥ आनन्दाय प्रमोदाय पुनरागाँ स्वान्गृहान् । अप॰ घँ स्वाहा ॥ न वै तत्र प्रमीयते गौरश्वः पुरुषः पशुः । यत्रेदं ब्रह्म क्रियते परिधिर्जीवनायकमप॰ घँ स्वाहा” 
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ अप\ नश्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ अप नश्</summary>
+
+अ᳓प नश् शो᳓शुचद् अघ᳓म्  
+अ᳓ग्ने शुशुध्या᳓ रयि᳓म् ।  
+अ᳓प नश् शो᳓शुचद् अघ᳓म् ।
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/097/02_suxetriyA_sugAtuyA.md">
+सुक्षेत्रिया᳓ सुगातुया᳓  
+वसूया᳓ च यजामहे  
+अ᳓प नः शो᳓शुचद् अघ᳓म्
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/097/03_pra_yadbhandiShTha.md">
+प्र᳓ य᳓द् भ᳓न्दिष्ठ एषा᳐म्  
+प्रा᳓स्मा᳓कासश् च सूर᳓यः  
+अ᳓प नः शो᳓शुचद् अघ᳓म्
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ प्र\ यद्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ प्र यद्</summary>
+
+प्र᳓ य᳓द् अग्ने᳓स् स᳓हस्वतो  
+विश्व᳓तो य᳓न्ति सूर᳓यः ।  
+अ᳓प नश् शो᳓शुचद् अघ᳓म् ।
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/097/04_pra_yatte.md">
+प्र᳓ य᳓त् ते अग्ने सूर᳓यो  
+जा᳓येमहि प्र᳓ ते वय᳓म्  
+अ᳓प नः शो᳓शुचद् अघ᳓म्
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ त्वँ\ हि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ त्वँ हि</summary>
+
+त्वँ᳓ हि᳓ विश्वतो-मुख  
+विश्व᳓तः परिभू᳓र᳓सि ।  
+अ᳓प नश् शो᳓शुचद् अघ᳓म् ।
+</details>
+</div>
+
+द्विषो नो विश्वतोमुखाऽतिनावेव पारय । अप॰घँ स्वाहा । स नः सिन्धुमिव नावयाऽतिपर्षा स्वस्तये । अप॰घँ स्वाहा ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/11_homaH/09_ApaH_pravaNAd_iva.md">
+आ᳓पः प्रवणा᳓द् इव यती᳓र्  
+अ᳓पास्म᳓त् स्यन्दताम् अघ᳓म् ।  
+अ᳓प नश् शो᳓शुचद् अघ᳓म् ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/11_homaH/10_udvanAd_udakAnIva.md">
+उद्वना᳓द्+++(←उ᳓त्??)+++ उदका᳓नीव᳓  
++अ᳓पास्म᳓त् स्यन्दताम् अघ᳓म् ।  
+अ᳓प नश् शो᳓शुचद् अघ᳓म् ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ न\ वै" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ न वै</summary>
+
+न᳓ वै᳓ त᳓त्र प्र᳓मीयते  
+गौ᳓र् अ᳓श्वः पु᳓रुषः पशुः᳓ ।  
+य᳓त्रेदं᳓ ब्र᳓ह्म क्रिय᳓ते परिधि᳓र् जी᳓वनायक᳓म्  
+अ᳓प नश् शो᳓शुचद् अघ᳓म् ॥ (26)
+</details>
+</div>
+
+ 
  [[TODO : परिष्कार्यम्]]
 
  इति ॥ ततो मिन्दाहुती व्याहृतीर्यदस्यकर्मण इति स्विष्टकृतञ्च हुत्वा परिस्तरणान् परिधींश्चाऽनुप्रहृत्य सँस्रावं हुत्वोत्तरपरिषेकादि होमशेषं समापयेत् ॥ अथ सर्वे उत्थायाऽग्रेणाऽग्निं प्राङ्मुखमनड्वाहमन्वारभन्ते –
 
-> अनड्वाहमन्वारभामहे स्वस्तये । स न इन्द्र इव देवेभ्यो वह्निः सम्पारणो भव
-[[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०४\ अनड्वाहम्\ \(1/14\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ अनड्वाहम् (1/14 व्यत्यस्त-स्वराः)</summary>
+
+अनड्वा᳓हम् अन्वा᳓रभामहे स्वस्त᳓ये ।  
+स᳓ न इ᳓न्द्र इव देवे᳓भ्यो व᳓ह्निस् [[संपा᳓रणो|सं᳓पा᳓रणो]] भव ।  
+(23)
+</details>
+</div>
 
 इति ॥ अनड्वाहं पुरस्कृत्य प्राञ्चो यान्ति -
 
-> इमे जीवा विमृतैराववर्तिन्नभूद्भद्रा देवहूतिन्नो अद्य । प्राञ्जोगामानृतये हसाय द्राधीय आयुः प्रतरां दधानाः
-[[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam/07_ime_jIvA_vimRtair.md">
+इमे᳓ जीवा᳓ [[विमृतै᳓र्|वि᳓मृतै᳓र्]] आ᳓ववर्तिन्न्  
+अ᳓भूद् भद्रा᳓ देव᳓हूतिन् नो अद्य᳓ ।  
+प्रा᳓ञ्जोगाम् आनृत᳓ये ह᳓साय  
+द्रा᳓घीय आ᳓युः प्रतरा᳓न् द᳓धानाः ।
+</div>
 
  इति ॥ पश्चाद्गन्ता शमीशाखयाऽनडुहः पदानि सम्मार्जयते-
  
- > मृत्योः पदं योपयन्तो यदैम द्राघीय आयुः प्रतरां दधानाः । आप्यायमानाः प्रजया धनेन शुद्धाः पूता भवथ यज्ञियासः
- [[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam/08_mRtyoH_paday.N_yopayanto.md">
+मृत्योः᳓ पदय्ँ᳓ योप᳓यन्तो य᳓दै᳓म  
+द्रा᳓घीय आ᳓युः प्रतरा᳓न् द᳓धानाः ।  
+आप्या᳓यमानाः प्रज᳓या ध᳓नेन  
+शुद्धाः᳓ पूता᳓ भवथ [[यज्ञियासः|यज्ञि᳓यासः]] ।
+</div>
 
  इति ॥ ग्रामश्मशानयोर्मध्येऽश्मानमुपदधाति-
  
- > इमं जीवेभ्यः परिधिं दधामि मा नोऽनुगादपरो अर्धमेतम् । शतं जीवन्तु शरदः पुरूचीस्तिरो मृत्युं दद्महे पर्वतेन
- [[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०५\ इमञ्\ जीवेभ्यः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ इमञ् जीवेभ्यः</summary>
+
+इम᳓ञ् जीवे᳓भ्यः परिधि᳓न् दधामि  
+मा᳓ नो᳓ऽनु गाद᳓परो अ᳓र्धम् एत᳓म् ।  
+शत᳓ञ् जीवन्तु शर᳓दः पुरूची᳓स्  
+तिरो᳓ मृत्यु᳓न् दद्महे प᳓र्वतेन ।
+</details>
+</div>
 
  इति । अथैताः पत्नयो नवेन सर्पिषा नयने सम्मृशन्ति-
 
@@ -123,22 +235,46 @@ title = "१२ दशमदिनविधिः"
  
 इति ॥ अथ पुरुषा कुशतरुणकैस्त्रैककुदेनाऽञ्जनेनाऽञ्जते-
 
-> यदाञ्जनं त्रैककुदं जातँ हिमवतस्परि । तेनामृतस्य मूलेनारातीर्जम्भयामसि
-[[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ यदाञ्जनन्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ यदाञ्जनन्</summary>
+
+य᳓दा᳓ञ्जनन् त्रैककुद᳓ञ्  
+जातँ᳓ हिम᳓वतस्प᳓रि ।  
+ते᳓नामृ᳓तस्य मू᳓लेना᳓रातीर् जम्भयामसि ।
+</details>
+</div>
 
 इति ।। कुशतरुणकानि समुच्चित्य दर्भस्तम्बे निदधाति-
 
-> यथा त्वमुद्भिनत्स्योषधे पृथिव्या अधि। एवमिम उद्भिन्दन्तु कीर्त्या यशसा ब्रह्मवर्चसेन
-[[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०८\ यथा\ त्वम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ यथा त्वम्</summary>
+
+य᳓था त्व᳓म् उद्भिन᳓त्स्य्  
+ओषधे पृथिव्या᳓ अ᳓धि ।  
+एव᳓म् इम᳓ उ᳓द्भिन्दन्तु  
+कीर्त्या᳓ य᳓शसा ब्रह्मवर्चसे᳓न ।
+</details>
+</div>
 
 इति ॥ गृहं सम्मृज्य गोमयेनोपलिप्य पञ्चगव्येन प्रोक्ष्य स्त्रीपुरस्सराः प्रविश्य खट्वादिमारोहन्ति–
 
-> अनश्रवो अनमीवाः सुशेवा आरोहन्तु जनयो योनिमग्रे
-[[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ इमा\ नारीर्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ इमा नारीर्</summary>
+
+इमा᳓ ना᳓रीर् अ-विधवा᳓स् सुप᳓त्नीर्  
+आ᳓ञ्जनेन सर्पि᳓षा सं᳓मृशन्ताम् ।  
+अनश्र᳓वो अनमीवा᳓स् सुशे᳓वा  
+आ᳓रोहन्तु ज᳓नयो यो᳓निम् अ᳓ग्रे ।
+</details>
+</div>
 
 इति ॥ यवोदनं प्राश्नन्ति- 
 
-> यवोऽसि यवयास्मधा द्वेषाँसि
-[[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १०\ यवोऽसि\ \(1/6\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
+<details open><summary>विश्वास-प्रस्तुतिः - १० यवोऽसि (1/6 व्यत्यस्त-स्वराः)</summary>
+
+[[यवो᳙ऽसि|य᳓वोऽसि]] यव᳓यास्म᳓द् अघा᳓ द्वे᳓षाँसि ॥ (24)
+</details>
+</div>
 
 इति ॥ स्त्रीणान्तु नामान्ते 'दा' शब्दं ‘दायी' शब्दं वा स्त्रीलिङ्गविभक्त्यनुरूपमनुसन्धाय वर्ज्यमन्त्रान्विहाय सर्वं यथोक्तं कुर्यात् ।।

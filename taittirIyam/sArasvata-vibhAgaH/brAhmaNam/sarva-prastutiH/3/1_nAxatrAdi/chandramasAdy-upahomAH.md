@@ -2,7 +2,7 @@
 title = "चन्द्रमसाद्य्-उपहोमाः"
 +++
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ चन्द्रमसे</summary>
 
 चन्द्र᳓मसे स्वा᳓हा प्रतीदृ᳓श्यायै स्वा᳓हा ।  
 अहोरात्रे᳓भ्यस् स्वा᳓हा ऽर्धमासे᳓भ्यस् स्वा᳓हा ।  
@@ -32,7 +32,7 @@ To the year hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ अह्ने स्वाहा</summary>
 
 अ᳓ह्ने स्वा᳓हा रा᳓त्रियै स्वा᳓हा ।  
 अ᳓तिमुक्त्यै स्वा᳓हा
@@ -58,7 +58,7 @@ To release beyond hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ उषसे स्वाहा</summary>
 
 उष᳓से स्वा᳓हा व्यु᳙ष्ट्यै स्वा᳓हा । व्यूषु᳓ष्यै स्वा᳓हा व्युच्छ᳓न्त्यै स्वा᳓हा । व्यु᳙ष्टायै स्वा᳓हा
 </details>
@@ -84,7 +84,7 @@ To the dawned hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ नक्षत्राय</summary>
 
 न᳓क्षत्राय स्वा᳓होदेष्यते᳓ स्वा᳓हा । उद्यते᳓ स्वा᳓हो᳓दिताय स्वा᳓हा ।     
 ह᳓रसे स्वा᳓हा भ᳓रसे स्वा᳓हा । भ्रा᳓जसे स्वा᳓हा ते᳓जसे स्वा᳓हा ।   
@@ -115,7 +115,7 @@ To heat-austerity, svāhā! To spiritual preeminence, svāhā!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ सूर्याय स्वाहा</summary>
 
 सू᳓र्याय स्वा᳓हा न᳓क्षत्रेभ्यस् स्वा᳓हा । प्रतिष्ठा᳓यै स्वा᳓हा
 </details>
@@ -139,7 +139,7 @@ To the foundation, svāhā!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अदित्यै स्वाहा</summary>
 
 अ᳓दित्यै स्वा᳓हा प्रतिष्ठा᳓यै स्वा᳓हा
 </details>
@@ -162,7 +162,7 @@ To Aditi, svāhā! To the foundation, svāhā!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ विष्णवे स्वाहा</summary>
 
 वि᳓ष्णवे स्वा᳓हा यज्ञा᳓य स्वा᳓हा । प्रतिष्ठा᳓यै स्वा᳓हा
 </details>

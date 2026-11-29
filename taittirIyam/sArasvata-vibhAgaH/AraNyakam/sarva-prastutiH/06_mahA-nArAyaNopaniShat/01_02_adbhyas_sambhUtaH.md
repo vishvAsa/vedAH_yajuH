@@ -178,7 +178,7 @@ I know this mighty Purusha whose colour is like the Sun, beyond the reach of dar
 वेद। अहम्। एतम्। पुरुषम्। महान्तम्। आदित्यवर्णम्। तमसः। परस्तात्। तम्। एव। विदित्वा। अतिमृत्युम्। एति। न। अन्यः। पन्थाः। विद्यते। अयनाय। २।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम् - 1/19 व्यत्यस्त-स्वराः)</summary>
 
 - वे᳓द (*TS*-128, *RV*-26/31, *TB*-149/151, *TK*-71/72, *AV*-143/145, *SB-M*-194/200, *SB-K*-329, *VS-M*-4, *VS-K*-4, *KS*-17, *MS*-140)
 - अह᳓म् (*TS*-162/565, *RV*-198/1306, *TB*-18/114, *AV*-253/1248, *SB-M*-19/174, *SB-K*-254/728, *VS-M*-4/127, *VS-K*-15/178, *KS*-58/242, *MS*-160/641)
@@ -458,7 +458,8 @@ He who gives light and heat to Gods, first, foremost Agent of the Gods, Born ere
 
 - यः᳓ (*TS*-687/3383, *RV*-1038/4011, *TB*-127/728, *TK*-27/66, *AV*-928/3116, *SB-M*-376/1139, *SB-K*-1905/8438, *VS-M*-41/244, *VS-K*-81/456, *KS*-223/818, *MS*-852/3763)
 - देवे᳓भ्यः (*TS*-101/1025, *RV*-60/1342, *TB*-33/242, *AV*-40/705, *SB-M*-119/567, *SB-K*-210/1945, *VS-M*-42/257, *VS-K*-59/350, *KS*-40/317, *MS*-138/1216)
-- आ-त᳓पति (*TS*-1, *SB-K*-3, *VS-K*-1; यद्वृत्तान्नित्यम् पा॰ ८.१.६६, तिङि चोदात्तवति पा॰ ८.१.७१)
+- आ (तिङि चोदात्तवति पा॰ ८.१.७१, *TS*-5, *TB*-213, *SB-M*-601)
+- त᳓पति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-1, *SB-K*-3, *VS-K*-1)
 - यः᳓ (*TS*-687/3383, *RV*-1038/4011, *TB*-127/728, *TK*-27/66, *AV*-928/3116, *SB-M*-376/1139, *SB-K*-1905/8438, *VS-M*-41/244, *VS-K*-81/456, *KS*-223/818, *MS*-852/3763)
 - देवा᳓नाम् (*TS*-184/1287, *RV*-188/1354, *TB*-64/393, *AV*-110/706, *SB-M*-194/955, *SB-K*-295/1945, *VS-M*-35/307, *VS-K*-59/438, *KS*-67/317, *MS*-211/1218)
 - पुरो᳓हितः (*TS*-4/7, *TB*-1, *SB-M*-3/7, *SB-K*-0/5, *VS-M*-4/5, *VS-K*-5/6, *KS*-2/3, *MS*-6/10)
@@ -632,7 +633,7 @@ Thus spake the Gods at first, as they begat the bright and holy One: The Brahman
 रु॒चम्। ब्रा॒ह्मम्। ज॒नय॑न्तः। दे॒वाः। अग्रे॑। तत्। अ॒ब्रु॒व॒न्। यः। त्वा॒। ए॒वम्। ब्रा॒ह्म॒णः। वि॒द्यात्। तस्य॑। दे॒वाः। अ॒स॒न्। वशे॑। ५।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम् - 1/16 व्यत्यस्त-स्वराः)</summary>
 
 - रु᳓चम् (*TS*-29/50, *RV*-0/12, *TB*-1/4, *AV*-0/1, *SB-M*-3/6, *SB-K*-9/18, *VS-M*-6/18, *VS-K*-6/18, *KS*-0/3, *MS*-16/35)
 - ब्राह्म᳓म् (*AV*-0/1, *SB-M*-1, *SB-K*-1/2, *VS-M*-1, *VS-K*-1, प्रातिपदिकम् ब्राह्म᳓ (*MW*))
@@ -774,7 +775,7 @@ A Yajus Mantra.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ ह्रीश् च</summary>
 
 ह्री᳓श् च ते लक्ष्मी᳓श् च प᳓त्न्यौ ।
 </details>
@@ -807,7 +808,7 @@ A Yajus Mantra.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ अहोरात्रे</summary>
 
 अहोरात्रे᳓ पार्श्वे᳓ ।
 </details>
@@ -836,7 +837,7 @@ the days and the nights are the sides;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ नक्षत्राणि</summary>
 
 न᳓क्षत्राणि रूप᳓म् ।
 </details>
@@ -859,7 +860,7 @@ the stars are the forms;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ अश्विनौ</summary>
 
 अश्वि᳓नौ व्या᳓त्तम् +++(=मुखम्)+++ ।  
 +++(अश्विनयोः खल्ववर्तत विशुवस्थानम् पुरा।)+++
@@ -889,7 +890,7 @@ Aśvins are the opened (mouth);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ इष्टम् मनिषाण</summary>
 
 इष्ट᳓म् मनिषाण+++(=यच्छ)+++ ।
 </details>
@@ -918,7 +919,7 @@ grant the desired (thing);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अमुं मनिषाण</summary>
 
 अमुं᳓ +++(स्वर्लोकं)+++ मनिषाण ।
 </details>
@@ -947,7 +948,7 @@ grant that (heaven);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ सर्वम् मनिषाण</summary>
 
 स᳓र्वम्  मनिषाण । ६
 </details>

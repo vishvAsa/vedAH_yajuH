@@ -12,7 +12,7 @@ title = "१० प्रवत्स्यतो अग्निहोत्र
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ वास्तोष्पते</summary>
 
 वा᳓स्तोष्पते प्र᳓ति जानीह्यस्मा᳓न्त्स्वावेशो᳓ अनमीवो᳓ भवा नः ।   
 य᳓त्त्वे᳓महे प्र᳓ति त᳓न्नो जुषस्व श᳓न्न एधि द्विप᳓दे श᳓ञ्च᳓तुष्पदे ।
@@ -423,7 +423,7 @@ O Wohnungsherr, erkenn uns als die deinen, schaff guten Eingang uns, entfern die
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ वास्तोष्पते</summary>
 
 वा᳓स्तोष्पते शग्म᳓या सँस᳓दा ते सक्षीम᳓हि रण्व᳓या गातुम᳓त्या ।   
 आ᳓वः क्षे᳓म उत᳓ यो᳓गे व᳓रन्नो यूय᳓म्पात स्वस्ति᳓भिस्स᳓दा नः ।
@@ -793,7 +793,7 @@ Lass Wohnungsherr uns deiner Huld Gemeinschaft, der starken, lieben, segnenden g
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ यत्सायम्प्रातरग्निहोत्रञ्जुहोत्याहुति</summary>
 
 य᳓त्साय᳓म्प्रातरग्निहोत्र᳓ञ्जुहो᳓त्याहुति ।
 इ᳓ष्टका᳓ एव᳓ ता᳓ उ᳓प धत्ते [36] य᳓जमानः ।
@@ -823,7 +823,7 @@ In that evening and morning he offers the Agnihotra the sacrificer thus piles up
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ अहोरात्राणि वा</summary>
 
 अहोरात्रा᳓णि वा᳓ एत᳓स्ये᳓ष्टका य᳓ आ᳓हिताग्निः ।
 </details>
@@ -851,7 +851,7 @@ the bricks of him who has established a sacred fire are the days and nights;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ यत्सायम्प्रातर्जुहोति</summary>
 
 य᳓त्साय᳓म्प्रातर्जुहो᳓ति᳓ ।
 अहोरात्रा᳓ण्ये᳓वा᳓प्त्वे᳓ष्टकाᳵ कृत्वो᳓प धत्ते ।
@@ -889,7 +889,7 @@ in that he offers evening and morning, verily he obtains the days and nights, an
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ दश समानत्र</summary>
 
 द᳓श समान᳓त्र जुहोति ।
 </details>
@@ -917,7 +917,7 @@ He offers ten in the same place;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ दशाक्षरा विराड्</summary>
 
 द᳓शाक्षरा विरा᳓ड् ।
 </details>
@@ -940,7 +940,7 @@ the Viraj has ten syllables;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ विराजमेवाप्त्वेष्टकाङ्कृत्वोप</summary>
 
 विरा᳓जमेवा᳓प्त्वे᳓ष्टकाङ्कृत्वो᳓प धत्ते᳓ ।
 </details>
@@ -968,7 +968,7 @@ verily having obtained the Viraj, he makes it into a brick and piles it up;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ अथो विराज्येव</summary>
 
 अ᳓थो विरा᳓ज्येव᳓ यज्ञ᳓माप्नोति ।
 </details>
@@ -996,7 +996,7 @@ verily in the Viraj he obtains the sacrifice;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० चित्यश्चित्योऽस्य</summary>
 
 चि᳓त्यश्चित्योऽस्य भवति ।
 </details>
@@ -1037,7 +1037,7 @@ the piling up must be repeated by him.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ तस्माद्यत्र</summary>
 
 त᳓स्माद्य᳓त्र द᳓शोषित्वा᳓ प्रया᳓ति त᳓द्यज्ञवास्तु᳓ ।
 </details>
@@ -1065,7 +1065,7 @@ Therefore that is the place of sacrifice where he advances having spent ten (nig
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ अवास्त्वेव</summary>
 
 अ᳓वास्त्वेव᳓ त᳓द्य᳓त्त᳓तोऽर्वाची᳓नम् । [37]
 </details>
@@ -1101,7 +1101,7 @@ not suitable is the place where (he spends) less time than that [2]
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ रुद्र खलु</summary>
 
 रुद्रᳵ᳓ ख᳓लु वै᳓ वास्तोष्पति᳓र् ,
 </details>
@@ -1129,7 +1129,7 @@ Now Vastospati is Rudra.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ यदहुत्वा</summary>
 
 य᳓द᳓हुत्वा वास्तोष्पती᳓यम्प्रयाया᳓द्रुद्र᳓ एनम्भूत्वा᳓ग्नि᳓रनूत्था᳓य हन्यात् ।
 </details>
@@ -1157,7 +1157,7 @@ If he were to go on without offering to Vastospati, the fire becoming Rudra woul
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ वास्तोष्पतीयञ्जुहोति</summary>
 
 वा᳓स्तो᳓ष्पती᳓यञ्जुहोति ।
 </details>
@@ -1185,7 +1185,7 @@ he offers to Vastospati;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ भागधेयेनैवैनँ</summary>
 
 भागधे᳓येनैवै᳓नँ शमयति ।
 </details>
@@ -1208,7 +1208,7 @@ verily with his own share he appeases him;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ नार्तिमार्च्छति</summary>
 
 ना᳓र्तिमा᳓र्च्छति य᳓जमानः  ।
 </details>
@@ -1244,7 +1244,7 @@ the sacrificer does not come to ruin.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ यद्युक्ते</summary>
 
 य᳓द्युक्ते᳓ जुहुया᳓द् ,  
 य᳓था प्र᳓याते वा᳓स्तावा᳓हुतिञ्जुहो᳓ति तादृ᳓गेव᳓ त᳓त् ।
@@ -1274,7 +1274,7 @@ If he were to offer with the chariot yoked, that would be as when one offers an 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ यदयुक्ते</summary>
 
 य᳓द᳓युक्ते जुहुया᳓द् य᳓था क्षे᳓म आ᳓हुतिञ्जुहो᳓ति  ।   
 तादृ᳓गेव᳓ त᳓त्  ।
@@ -1304,7 +1304,7 @@ if he were to offer without the chariot being yoked, that would be as when one o
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० अहुतमस्य</summary>
 
 अ᳓हुतमस्य वास्तोष्पती᳓यँ स्यात्  । [38]
 </details>
@@ -1345,7 +1345,7 @@ verily no offering would be made to Vastospati [3].
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ दक्षिणो युक्तो</summary>
 
 द᳓क्षिणो युक्तो᳓ भ᳓वति सव्यो᳓ऽयुक्तः᳓ ।  
 अ᳓थ वास्तोष्पती᳓यञ्जुहोति ।
@@ -1375,7 +1375,7 @@ The right (animal) is yoked, the left not yoked, and thus he offers to Vastospat
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ उभयमेवाकरपरिवर्गमेवैनँ</summary>
 
 उभ᳓यमेवा᳓कर᳓परिवर्गमेवै᳓नँ शमयति ।
 </details>
@@ -1411,7 +1411,7 @@ verily he does both, and appeases him completely.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ यदेकया</summary>
 
 य᳓दे᳓कया जुहुया᳓द्दर्विहोम᳓ङ्कुर्यात् ।
 </details>
@@ -1439,7 +1439,7 @@ If he were to offer with one (verse) he would make (it) a ladle offering;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ पुरोनुवाक्यामनूच्य</summary>
 
 पुरोनुवाक्या᳙मनू᳓च्य याज्य᳙या जुहोति सदेवत्वा᳓य ।
 </details>
@@ -1475,7 +1475,7 @@ having pronounced the Puronuvakya he offers with the Yajya, to win the gods.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ यद्धुत आदध्याद्</summary>
 
 य᳓द्धुत᳓ आदध्या᳓द् रुद्र᳓ङ्गृहा᳓नन्वा᳓रोहयेत् ।
 </details>
@@ -1503,7 +1503,7 @@ If he were to load (his cart) after the offering, he would make Rudra enter his 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ यदवक्षाणान्यसम्प्रक्षाप्य</summary>
 
 य᳓दवक्षा᳓णान्य᳓सम्प्रक्षाप्य प्रयाया᳓त् ।
 य᳓था यज्ञवेशसव्ँ᳓वाद᳓हनव्ँवा तादृ᳓गेव᳓ त᳓त्  ।
@@ -1535,7 +1535,7 @@ If he were to set out without extinguishing the smouldering embers, it would be 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ अयन्ते</summary>
 
 अय᳓न्ते यो᳓निरृत्वि᳓य इ᳓त्यर᳓ण्योः समा᳓रोहयति । [39]
 </details>
@@ -1574,7 +1574,7 @@ If he were to set out without extinguishing the smouldering embers, it would be 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ एष वा</summary>
 
 एष᳓ वा᳓ अग्ने᳓र्यो᳓निः ।
 </details>
@@ -1602,7 +1602,7 @@ this is the birthplace of Agni;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ स्व एवैनय्ँयोनौ</summary>
 
 स्व᳓ एवै᳓नय्ँयो᳓नौ समा᳓रोहयति ।
 </details>
@@ -1633,7 +1633,7 @@ verily he mounts it on its own birthplace.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० अथो</summary>
 
 अ᳓थो ख᳓ल्वाहुर्य᳓दर᳓ण्योः समा᳓रूढो न᳓श्येदु᳓दस्याग्नि᳓स्सीदेत्   
 पुनराधे᳓यस्यादि᳓ति  ।
@@ -1663,7 +1663,7 @@ Now they say, 'If being placed on the kindling-sticks it should be lost, his fir
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ या ते</summary>
 
 या᳓ ते अग्ने यज्ञि᳓या तनू᳓स्त᳓ये᳓ह्या᳓ रोहे᳓ति ।  
 आत्म᳓न्त्समा᳓रोहयते ।
@@ -1693,7 +1693,7 @@ Now they say, 'If being placed on the kindling-sticks it should be lost, his fir
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ यजमानो वा</summary>
 
 य᳓जमानो वा᳓ अग्ने᳓र्यो᳓निः ।
 </details>
@@ -1721,7 +1721,7 @@ the birthplace of fire is the sacrificer;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ स्वायामेवैनय्ँयोन्याँ</summary>
 
 स्वा᳓यामेवै᳓नय्ँयो᳓न्याँ समा᳓रोहयते ॥ [40]
 </details>

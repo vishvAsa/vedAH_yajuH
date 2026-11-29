@@ -81,7 +81,7 @@ you, indeed, are the perceptible Brahman.
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ त्वाम् एव</summary>
 
 त्वा᳓म् एव᳓ प्रत्य᳓क्षं ब्र᳓ह्म वदिष्यामि ।
 </details>
@@ -113,7 +113,7 @@ I will declare you, indeed, the perceptible Brahman;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ ऋतव्ँ वदिष्यामि</summary>
 
 ऋतव्ँ᳓ वदिष्यामि।
 </details>
@@ -142,7 +142,7 @@ I will declare (you) settled order (ṛta),
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ सत्यव्ँ</summary>
 
 सत्यव्ँ᳓ वदिष्यामि ।
 </details>
@@ -171,7 +171,7 @@ I will declare (you) truth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ तन् माम्</summary>
 
 त᳓न् मा᳓म् अवतु ।
 </details>
@@ -201,7 +201,7 @@ May That protect me,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ तद् वक्तारम्</summary>
 
 त᳓द् वक्ता᳓रम् अवतु ।
 </details>
@@ -231,7 +231,7 @@ may That protect the speaker;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अवतु माम्</summary>
 
 अ᳓वतु मा᳓म् ।
 </details>
@@ -254,7 +254,7 @@ may That protect me,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ अवतु वक्तारम्</summary>
 
 अ᳓वतु वक्ता᳓रम् ।
 </details>
@@ -283,7 +283,7 @@ may That protect the speaker.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (2/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ ओम् शान्तिश् (2/4 व्यत्यस्त-स्वराः)</summary>
 
 ओ᳓म् शा᳓न्तिश् [[शा᳓न्तिश्|शान्तिश्]] [[शा᳓न्तिः|शान्तिः]] ॥
 </details>

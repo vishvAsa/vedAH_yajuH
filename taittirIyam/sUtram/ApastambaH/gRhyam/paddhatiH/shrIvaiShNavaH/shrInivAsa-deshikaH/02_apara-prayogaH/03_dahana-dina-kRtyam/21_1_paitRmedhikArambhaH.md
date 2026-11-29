@@ -122,8 +122,8 @@ title = "२१ १ पैतृमेधिकारम्भः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/01_dAhAntam/03_imau_yunajmi_te.md">
-इमौ᳓ **युनज्मि** ते [[वह्नी᳓|व᳓ह्नी]]  
-अ᳓सु-नीथाय **[[वोढ᳓वे|वो᳓ढवे]]** ।  
+इमौ᳓ **युनज्मि** ते व᳓ह्नी  
+अ᳓-सु-नीथाय **वो᳓ढवे** ।  
 या᳓भ्याय्ँ यम᳓स्य सा᳓दनँ  
 सु-कृ᳓ताञ् चा᳓पि **गच्छतात्** ।
 </div>
@@ -135,8 +135,8 @@ title = "२१ १ पैतृमेधिकारम्भः"
 वाहकाननुमन्त्रयते — 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/01_dAhAntam/03_imau_yunajmi_te.md">
-इमौ᳓ **युनज्मि** ते [[वह्नी᳓|व᳓ह्नी]]  
-अ᳓सु-नीथाय **[[वोढ᳓वे|वो᳓ढवे]]** ।  
+इमौ᳓ **युनज्मि** ते व᳓ह्नी  
+अ᳓-सु-नीथाय **वो᳓ढवे** ।  
 या᳓भ्याय्ँ यम᳓स्य सा᳓दनँ  
 सु-कृ᳓ताञ् चा᳓पि **गच्छतात्** ।
 </div>

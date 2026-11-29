@@ -287,13 +287,8 @@ The pure I purify you with the pure, the bright with the bright, the immortal wi
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-**सध+++(=सह)+++-मा᳓दो** द्युम्नि᳓नीर् ऊ᳓र्ज एता᳓  
-अ᳓निभृष्टा अपस्यु᳓वो+++(=अपस्=कर्म-कामाः)+++ **व᳓सानः** ।    
-पस्त्या᳙सु+++(=गृह-भूतासु)+++ **चक्रे** व᳓रुणस् सध᳓स्थम्  
-अपाँ᳓ शि᳓शुः मातृ᳓तमास्व् अन्तः᳓  ॥
-</details>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/8_rAjasUyAdi/12_jala-saMskArAdi/06_sadhamAdo_dyumninIr.md">
+</div>
 
 <div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/10/07_sadhamAdo_dyumninIrApa-etA-anAdhRShTA-apasyo.md">
 
@@ -371,7 +366,7 @@ Varuṇa made a dwelling in the rivers, the child of the waters, within the most
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
 - सध-मा᳓दः (*TS*-4/6, *RV*-9/24, *TB*-1/3, *TK*-0/1, *AV*-1/14, *SB-M*-2, *SB-K*-2, *VS-M*-1/2, *VS-K*-1/2, *KS*-1/4)
-- द्युम्न्याः᳙ (मूल-पाठः)
+- द्युम्न्याः᳙ (यत्-प्रत्यये स्वरितः पा॰ ६.१.१८५, *MS*-1, *KS*-1)
 - ऊ᳓र्जाः (*TS*-0/80, *RV*-0/47, *TB*-0/42, *TK*-0/2, *AV*-0/32, *SB-M*-0/42, *SB-K*-0/46, *VS-M*-0/28, *VS-K*-0/33, *KS*-0/22)
 - ए᳓काः (*TS*-0/127, *RV*-0/218, *TB*-0/51, *TK*-0/3, *AV*-2/123, *SB-M*-18/615, *SB-K*-19/586, *VS-M*-0/32, *VS-K*-0/26, *KS*-0/24)
 - अ᳓ना-धृष्टाः (*TS*-1/10, *RV*-0/6, *TB*-1, *SB-M*-6/19, *SB-K*-4/22, *VS-M*-2/10, *VS-K*-2/8, *KS*-1/5)
@@ -382,7 +377,7 @@ Varuṇa made a dwelling in the rivers, the child of the waters, within the most
 - व᳓रुणः (*TS*-55/118, *RV*-169/308, *TB*-37/85, *TK*-0/1, *AV*-52/113, *SB-M*-97/153, *SB-K*-102/152, *VS-M*-42/84, *VS-K*-39/82, *KS*-41/72)
 - सध᳓-स्थम् (*TS*-9/28, *RV*-14/45, *TB*-2/7, *TK*-0/1, *AV*-6/18, *SB-M*-13/39, *SB-K*-9/30, *VS-M*-7/27, *VS-K*-6/20, *KS*-1/6)
 - अपाम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-4, *TB*-1, *SB-K*-2, *VS-M*-1, *VS-K*-2, *KS*-1)
-- शिशुः (मूल-पाठः)
+- शि᳓शुः (*TS*-12/27, *RV*-25/60, *VS-M*-3/4, *MS*-1)
 - मातृ᳓-तमासु (*TS*-1, *RV*-0/3, *SB-M*-2, *SB-K*-2, *VS-M*-1, *VS-K*-1)
 - अन्तः᳓ (*TS*-81/87, *RV*-154, *TB*-13/16, *TK*-26, *AV*-102, *SB-M*-130/144, *SB-K*-117/122, *VS-M*-44, *VS-K*-35/42, *KS*-26)
 </details>
@@ -401,7 +396,7 @@ Varuṇa made a dwelling in the rivers, the child of the waters, within the most
 - व᳓रुणः (*MS*-107/226, *TS*-55/118, *RV*-169/308, *TB*-37/85, *TK*-0/1, *AV*-52/113, *SB-M*-97/153, *SB-K*-102/152, *VS-M*-42/84, *VS-K*-40/84)
 - सध᳓-स्थम् (*MS*-10/40, *TS*-9/28, *RV*-14/45, *TB*-2/7, *TK*-0/1, *AV*-6/18, *SB-M*-13/39, *SB-K*-9/30, *VS-M*-7/27, *VS-K*-6/21)
 - अपाम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-6, *TS*-4, *TB*-1, *SB-K*-2, *VS-M*-1, *VS-K*-2)
-- शिशुः (समानान्तर-पाठः (MS), *MS*-2)
+- शि᳓शुः (*TS*-12/27, *RV*-25/60, *VS-M*-3/4, *MS*-1)
 - मातृ᳓-तमासु (*TS*-1, *RV*-0/3, *SB-M*-2, *SB-K*-2, *VS-M*-1, *VS-K*-1, *MS*-1)
 - अन्तः᳓ (*MS*-79/81, *TS*-81/87, *RV*-154, *TB*-13/16, *TK*-26, *AV*-102, *SB-M*-130/144, *SB-K*-117/122, *VS-M*-44, *VS-K*-37/44)
 </details>

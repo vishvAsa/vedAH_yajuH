@@ -7,12 +7,17 @@ unicode_script = "devanagari"
 <details open><summary><h1>०४ आज्योत्प्लवनम् ...{Loading}...</h1></summary>
 
 ## आज्य-विधानम्
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ घृतञ् च</summary>
 
 घृत᳓ञ् च वै᳓ म᳓धु च प्रजा᳓पतिर् आसीत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Prajāpati was both ghee and honey.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -30,13 +35,19 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ यतो मध्व्</summary>
 
 य᳓तो म᳓ध्व् **आसीत्**   
 त᳓तᳶ प्रजा᳓ **असृजत** ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+From where honey was,  
+from there he created offspring.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -60,12 +71,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ तस्मान् मधुषि</summary>
 
 त᳓स्मान् म᳓धुषि+++(=मधुनि)+++ प्रज᳓ननम् इवास्ति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Therefore in honey there is, as it were, generative power.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -90,12 +106,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ तस्मान् मधुषा</summary>
 
 त᳓स्मान् म᳓धुषा **न᳓ प्र᳓चरन्ति** +++(यज्ञे)+++ - यात᳓याम हि᳓ +++(पूर्वम् एव प्रयुक्तत्वात्)+++।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Therefore they do not perform rites with honey;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -113,12 +134,18 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ आज्येन</summary>
 
 आ᳓ज्येन **प्र᳓चरन्ति** ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+for it is stale.  
+They perform rites with clarified butter.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -138,12 +165,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ यज्ञो वा</summary>
 
 यज्ञो᳓ वा᳓ आ᳓ज्यम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Clarified butter is the sacrifice;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -161,12 +193,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ यज्ञेनैव यज्ञम्</summary>
 
 यज्ञे᳓नैव᳓ यज्ञ᳓म् **प्र᳓चरन्त्य्** अ᳓-यातयामत्वाय ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+with the sacrifice they perform the sacrifice so that it is not stale.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -185,12 +222,19 @@ unicode_script = "devanagari"
 </details>
 
 ## अवेक्षणम्
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ पत्न्य्</summary>
 
 प᳓त्न्य् **अ᳓वेक्षते** - मिथुनत्वा᳓य प्र᳓जात्यै ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+The wife looks at it,
+
+for pairing, for procreation.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -215,12 +259,18 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ यद् वै</summary>
 
 य᳓द् वै᳓ प᳓त्नी यज्ञ᳓स्य **करो᳓ति** - मिथुन᳓न् त᳓त् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+What the wife does in the sacrifice,  
+that is a pair.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -234,12 +284,18 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० अथो पत्निया</summary>
 
 अ᳓थो प᳓त्निया एवै᳓ष᳓ यज्ञ᳓स्यान्वारम्भो᳓ ऽनवच्छित्त्यै ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Moreover, this is the wife’s taking hold of the sacrifice, that there be no disruption.  
+Unfit for sacrifice she makes it,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -258,12 +314,17 @@ unicode_script = "devanagari"
 </details>
 
 ## गार्हपत्ये श्रयणादि
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ अमेध्यव्ँ वा</summary>
 
 अमेध्यव्ँ᳓ वा᳓ एत᳓त् करोति यत् पत्न्य् **अवे᳓क्षते**।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+in that the wife looks at it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -288,12 +349,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ गार्हपत्ये ऽधि</summary>
 
 गा᳓र्हपत्ये᳓ **ऽधि श्रयति** - मेध्यत्वा᳓य।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+He sets it over the Gārhapatya \[fire\] to make it fit for sacrifice.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -306,12 +372,18 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ आहवनीयम् अभ्य्</summary>
 
 आहवनी᳓यम् **अभ्य् उ᳓द्द्रवति** यज्ञ᳓स्य स᳓न्तत्यै ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+He runs toward the Āhavanīya \[fire\],  
+for the continuity of the sacrifice.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -330,12 +402,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ "तेजोऽसि, तेजो</summary>
 
 "ते᳓जोऽसि, ते᳓जो᳓ ऽनुप्रे᳓ही᳓"त्याह ॥17॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+'You are fiery energy; go after fiery energy,' he says.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -359,12 +436,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ तेजो वा</summary>
 
 ते᳓जो वा᳓ अग्निः᳓ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Fiery energy is Agni;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -382,12 +464,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ तेज आज्यम्</summary>
 
 ते᳓ज आ᳓ज्यम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+fiery energy is clarified butter.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -405,12 +492,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ तेजसैव तेजस्</summary>
 
 ते᳓जसैव᳓ ते᳓जस् **स᳓मर्धयति** ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+With fiery energy he enriches fiery energy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -429,12 +521,17 @@ unicode_script = "devanagari"
 </details>
 
 ## सादनम्
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ "अग्निस् ते</summary>
 
 "अग्नि᳓स् ते ते᳓जो मा᳓ वि᳓नैद्" इ᳓त्य् आहा᳓हिँसायै ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+'May Agni not take away your fiery energy,' he says, for non-injury.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -457,12 +554,18 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ स्फ्यस्य</summary>
 
 स्फ्य᳓स्य व᳓र्त्मन्त् **सादयति** - यज्ञ᳓स्य स᳓न्तत्यै ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+He sets it down in the furrow of the wooden sword,  
+for the continuity of the sacrifice.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -477,13 +580,19 @@ unicode_script = "devanagari"
 </details>
 
 ## अवेक्षणम्
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० "अग्नेर्</summary>
 
 "अग्ने᳓र् जिह्वा᳓ऽसि, सुभू᳓र् देवा᳓ना"म् इ᳓त्य् आह ।
 यथायजु᳓र् एवै᳓त᳓त् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+'You are the tongue of Agni, the good abode of the gods,' he says;  
+this is just according to the Yajus.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -508,12 +617,17 @@ unicode_script = "devanagari"
 </details>
 
 ## उत्पवनम् आज्यस्य
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ "धाम्नेधाम्ने</summary>
 
 "धा᳓म्ने-धाम्ने देवे᳓भ्यो य᳓जुषे-यजुषे भवे᳓"त्याह ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+'For every abode, for the gods, for every yajus, be present,' he says;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -531,12 +645,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ आशिषम् एवैताम्</summary>
 
 आशि᳓षम् एवै᳓ता᳓म् आ᳓शास्ते ॥18॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+he thereby invokes this blessing.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -554,12 +673,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ तद् वा</summary>
 
 त᳓द् वा᳓ अ᳓तᳶ पवि᳓त्राभ्याम् एवो᳓त्पुनाति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Then, from here, he purifies it with two strainers.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -577,12 +701,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ यजमानो वा</summary>
 
 य᳓जमानो वा᳓ आ᳓ज्यम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Clarified butter is the sacrificer;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -595,12 +724,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ प्राणापानौ</summary>
 
 प्राणापानौ᳓ पवि᳓त्रे ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+the two strainers are exhalation and inhalation.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -618,12 +752,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ यजमान एव</summary>
 
 य᳓जमान एव᳓ प्राणापानौ᳓ दधाति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+He places exhalation and inhalation into the sacrificer
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -641,12 +780,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ पुनर् आहारम्</summary>
 
 पुनर् आहा᳓रम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+repeatedly;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -671,12 +815,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ एवम् इव</summary>
 
 एव᳓म् इव हि᳓ प्राणापानौ᳓ सञ्च᳓रतः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+for exhalation and inhalation circulate in just this way.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -695,12 +844,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ "शुक्रम् असि,</summary>
 
 "शुक्र᳓म् असि, ज्यो᳓तिर् असि, ते᳓जोऽसी᳓"त्याह ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+'You are the bright, you are light, you are fiery energy,' he says;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -718,12 +872,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० रूपम्</summary>
 
 रूप᳓म् एवा᳓स्यैत᳓न् महिमा᳓नव्ँ व्या᳓चष्टे ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+he thereby explains its form and majesty.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -736,12 +895,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ त्रिर् यजुषा</summary>
 
 त्रि᳓र् य᳓जुषा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Three times with a yajus;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -759,13 +923,20 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ त्रय इमे</summary>
 
 त्र᳓य इमे᳓ लोकाः᳓ ॥19 ॥  
 एषाल्ँ᳓ लोका᳓नाम् आ᳓प्त्यै ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+three are these worlds,
+
+for the winning of these worlds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -779,12 +950,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ त्रिः</summary>
 
 त्रिः᳓ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Three times;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -802,12 +978,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३४ त्र्यावृद् +धि</summary>
 
 त्र्या᳙वृद् +धि᳓ यज्ञः᳓ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+for the sacrifice is threefold;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -825,12 +1006,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ अथो मेध्यत्वाय</summary>
 
 अ᳓थो मेध्यत्वा᳓य ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+moreover, to make it fit for sacrifice.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -844,12 +1030,17 @@ unicode_script = "devanagari"
 </details>
 
 ## अपाम् प्रोक्षणम्
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ अथाज्यवतीभ्याम्</summary>
 
 अ᳓था᳓ज्यवतीभ्याम् +++(पवित्राभ्याम्)+++ अपः᳓ +++(प्रोक्षति)+++।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Then \[he purifies\] the water with the two \[strainers\] having clarified butter;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -875,12 +1066,18 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३७ रूपम् एवासाम्</summary>
 
 रूप᳓म् एवा᳓साम् +++(अपाम्)+++ एत᳓द् व᳓र्णन् दधाति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+he thereby imparts form and color to them.  
+They also say:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -893,7 +1090,7 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ अपि वा</summary>
 
 अ᳓पि वा᳓ उता᳓हुर् -
 
@@ -906,6 +1103,12 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+'Just as a young woman sits bearing beautiful, golden ornaments \[in varied\] forms,  
+so are these \[waters\] now.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -930,13 +1133,21 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३९ आपो वै</summary>
 
 आ᳓पो वै᳓ स᳓र्वा देव᳓ता  
 एषा᳓ हि᳓ वि᳓श्वेषान् देवा᳓नान् तनू᳓र् य᳓द् आ᳓ज्यम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Waters indeed are all the deities.
+
+For this is the body of all the gods,  
+namely clarified butter.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -962,12 +1173,17 @@ unicode_script = "devanagari"
 </details>
 
 ## अपाम् उत्पवनम्
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४० तत्रोभयोर्</summary>
 
 त᳓त्रोभ᳓योर् मीमाँसा᳓।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+There is a deliberation between the two:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -993,13 +1209,19 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४१ जामि स्याद्</summary>
 
 जामि᳓ स्या᳓द् +++(एव ←चादिलोपे विभाषा)+++   
 य᳓द् य᳓जुषा᳓ ऽऽज्यय्ँ य᳓जुषा ऽप᳓ उत्पुनीया᳓त् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+it would be monotonous  
+if he were to purify the clarified butter with a yajus and the water with a yajus.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1019,13 +1241,21 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४२ छन्दसाऽप</summary>
 
 छ᳓न्दसाऽप᳓ उ᳓त्पुनात्य् अ᳓जामित्वाया᳓थो मिथुनत्वा᳓य ।  
 सावित्रिय᳓र्चा᳓ +++(उत्पुनाति)+++ - स᳓वितृ᳓-प्रसूतम् मे क᳓र्मा ऽसद् इ᳓ति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+He purifies the water with a meter to avoid monotony,  
+and also for pairing.  
+With a verse to Savitṛ:  
+'May my work be impelled by Savitṛ,' he thinks;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1056,12 +1286,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४३ सवितृप्रसूतम्</summary>
 
 सवितृ᳓-प्रसूतम् एवा᳓स्य क᳓र्म भवति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+impelled by Savitṛ his work becomes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1074,12 +1309,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४४ पच्छो गायत्रिया</summary>
 
 पच्छो᳓ गायत्रिया᳓ - त्रिष्-षमृद्धत्वा᳓य +++(उत्पुनाति)+++।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Quarter-verse by quarter-verse with the Gāyatrī, for threefold success.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1104,12 +1344,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४५ अद्भिर्</summary>
 
 अद्भि᳓र् एवौ᳓षधीस् स᳓न्नयति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Through water he unites the plants,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1132,12 +1377,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४६ ओषधीभि पशून्</summary>
 
 ओ᳓षधीभिᳶ पशू᳓न् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+through plants the domestic animals,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1161,12 +1411,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४७ पशुभिर् यजमानम्</summary>
 
 पशु᳓भिर् य᳓जमानम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+through domestic animals the sacrificer.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1185,12 +1440,18 @@ unicode_script = "devanagari"
 </details>
 
 ## आज्यग्रहणम्
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४८ "शुक्रन्त्वा</summary>
 
 "शुक्र᳓न्त्वा शुक्रा᳓याञ्, ज्यो᳓तिस् त्वा ज्यो᳓तिष्य् अर्चि᳓स् त्वाऽर्चि᳓षी᳓"त्य् आह सर्वत्वा᳓य, प᳓र्याप्त्या, अ᳓नन्तरायाय ॥21॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+'You, the bright, in the bright; you, the light, in the light; you, the flame, in the flame,' he says, for completeness,  
+for attainment, without interruption.
+</details>
 
 <details><summary>मूलम्</summary>
 

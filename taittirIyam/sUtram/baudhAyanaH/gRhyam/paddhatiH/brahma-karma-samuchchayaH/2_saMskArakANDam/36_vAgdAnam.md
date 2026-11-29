@@ -1,6 +1,5 @@
 +++
 title = "३६ वाग्दानम्"
-
 +++
 ॥ अथ वाग्दानम् ॥ ( बो. गृ. सू. १. १. १४-१७ ) 
 
@@ -37,13 +36,21 @@ title = "३६ वाग्दानम्"
 
 अथ प्रयोगः ॥ वरः शुभे मुहूर्ते कन्यां वरयितुं प्रशस्तान् युग्मान् ब्राह्मणान् सम्पूज्य प्रहिणोति - 
 
-> प्रसुग्मन्ता धियसानस्य सक्षणि वरेभिर्वराँ अभिषु प्रसीदत । अस्माकमिन्द्र उभयं जुजोषति यत्सौम्यस्यान्धसो बुबोधति
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/032/01_pra_su.md">
+प्र᳓ सु᳓ ग्म᳓न्ता धियसान᳓स्य सक्ष᳓णि  
+वरे᳓भिर् वराँ᳓ अभि᳓ षु᳓ प्रसी᳓दतः  
+अस्मा᳓कम् इ᳓न्द्र उभ᳓यं जुजोषति  
+य᳓त् सोमिय᳓स्य अ᳓न्धसो बु᳓बोधति
+</div>
 
 इति ॥ गच्छतस्ताननुमंत्रयते - 
 
-> अनृक्षरा ऋजवः सन्तु पन्था येभिः सखायो यन्ति नो वरेयम् । समर्यमा संभगो नो निनीयात्सञ्जास्पत्यँ सुयममस्तु देवाः
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085/23_anRxarA_RjavaH.md">
+अनृक्षरा᳓+++(=कंटकशर्करादिरहिताः)+++ ऋज᳓वस् सन्तु प᳓न्था  
+ये᳓भिस् स᳓खायो य᳓न्ति नो वरेय᳓म्+++(=वरणीयं [कन्यायाः पित्रादिकं प्रति])+++ ।  
+स᳓म् अर्यमा᳓ सं᳓ भ᳓गो नो+++(=आवाम्, अस्मदो द्वयोश्च इति बहुवचनम्)+++ निनीयात्  
+स᳓ञ् जास्पत्यँ᳓+++(=जायापतिभावः)+++ सुय᳓मम् अस्तु देवाः ।+++(र५)+++
+</div>
 
 इति ॥ अथ ते ब्राह्मणा वरबन्धुभिः पुरन्ध्रीभिः सह मङ्गलवस्त्राभरणफलताम्बूलादीनि गृहीत्वा शकुनदर्शनपूर्वकं वधूगृहं गत्वासनेषूपविश्य कन्यादातारं ब्रूयुः - 
 
@@ -53,8 +60,29 @@ title = "३६ वाग्दानम्"
 
 इति ॥ अथ दाता भार्याज्ञातिबन्ध्वाद्यनुमतिं प्राप्य “वृणीध्वम्” इति प्रतिब्रूयात् ॥ एवं पुनर्द्विः प्रयुज्य दाता “प्रदास्यामि” इति चोच्चैस्त्रिर्वदेत् ॥ ततो वरपित्रादिः कन्यां प्राङ्मुखीमुपवेश्य हस्ते फलताम्बूलादि दत्वा गन्धाक्षतमङ्गलवस्त्राभरणादिभिर्यथाचारमभ्यर्चयेत् ॥ ब्राह्मणाश्च 
 
-> सुमङ्गलीरियं वधूरिमाँसमेत पश्यत । सौभाग्यमस्यै दत्वा याथास्तं विपरेतन ॥ ध्रुवं ते राजा वरुणो ध्रुवं देवो बृहस्पतिः । ध्रुवं त इन्द्रश्चाग्निश्च राष्ट्रं धारयतां ध्रुवम् ॥ अहेबुध्निय मन्त्रं॰ सताम्
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085/33_sumangalIriyaM_vadhUrimAM.md">
+सुमङ्गली᳓र् इयं᳓ वधू᳓र्  
+इमाँ᳓ **समेत प᳓श्यत** ।  
+सौ᳓भाग्यम् अस्यै᳓ **दत्वा᳓य**+++(=दत्वा)+++-  
+**अ᳓था᳓ऽऽस्तं** +++(स्वस्वगृहाणि)+++ वि᳓ **प᳓रेतन**+++(=गच्छत)+++ ।+++(र४)+++
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/173/05_dhruvaM_te.md">
+ध्रुवं᳓ ते रा᳓जा व᳓रुणो  
+ध्रुवं᳓ देवो᳓ बृ᳓हस्प᳓तिः  
+ध्रुवं᳓ त इ᳓न्द्रश् चाग्नि᳓श् च  
+राष्ट्रं᳓ धारयतां ध्रुव᳓म्
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ६५\ अहे\ बुध्निय" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/2_gavAm-ayanAdi/01_AdhAnamantrAH_pUrvaprapAThakasheShabhUtAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ६५ अहे बुध्निय</summary>
+
+अ᳓हे बुध्निय म᳓न्त्रम् मे गोपाय ।  
+य᳓म् ऋ᳓षयस् त्रैविदा᳓ विदुः᳓ ।  
+ऋ᳓चस् सा᳓मानि य᳓जूँषि ।   
+सा᳓ हि᳓ श्री᳓र् अमृ᳓ता सता᳓म् ॥26॥
+</details>
+</div>
 
 इत्याद्याशिषः प्रयुञ्जीरन् ॥ 
 
@@ -93,8 +121,54 @@ title = "३६ वाग्दानम्"
 
 इत्युक्त्वा 
 
-> आयुराशास्ते । सुप्रजास्त्वमाशास्ते । सजातवनस्यामाशास्ते । उत्तरां देवयज्यामाशास्ते । भूयो हविष्करणमाशास्ते । दिव्यं धामाशास्ते । विश्वं प्रियमाशास्ते । यदनेन हविषाशास्ते। तस्यात्तदृध्यात् । तदस्मै देवा रासन्ताम् । तदग्निर्देवो देवेभ्यो वनते । वयमग्नेर्मानुषाः। इष्टं च वीतं च । उभे च नो द्यावापृथिवी अँहसस्पाताम् । इह गतिर्वामस्येदं च । नमो देवेभ्यः
-[[TODO: परिष्कार्यम्]]
+> आयुराशास्ते । सुप्रजास्त्वमाशास्ते । सजातवनस्यामाशास्ते । 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:१९|२०)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/5_iShTi-hautrAdi/10_sUktavAkaH">
+<details open><summary>विश्वास-प्रस्तुतिः - १९ उत्तरान्</summary>
+
+उ᳓त्तरान् देवयज्या᳓म् आ᳓शास्ते ।  
+भू᳓यो हविष्-क᳓रणम् आ᳓शास्ते ।  
+दिव्य᳓न् धा᳓म् आ᳓शास्ते ।  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २० विश्वम् प्रियम्</summary>
+
+वि᳓श्वम् प्रिय᳓म् आ᳓शास्ते ।  
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/brAhmaNam/vishvAsa-prastutiH/3/5_iShTi-hautrAdi/10_sUktavAkaH/22_yad_anena_haviShA-.ashAste.md">
+य᳓द् अने᳓न हवि᳓षा᳓ऽऽशास्ते  
+त᳓द् अश्यात् त᳓द् ऋध्यात् ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:२१|२२)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/5_iShTi-hautrAdi/10_sUktavAkaH">
+<details open><summary>विश्वास-प्रस्तुतिः - २१ तद् अस्मै</summary>
+
+त᳓द् अस्मै देवा᳓ रासन्ताम् ।  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २२ तद् अग्निर्</summary>
+
+त᳓द् अग्नि᳓र् देवो᳓ देवे᳓भ्यो व᳓नते ।  
+</details>
+</div>
+
+वयमग्नेर्मानुषाः। 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:२४|२५)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/5_iShTi-hautrAdi/10_sUktavAkaH">
+<details open><summary>विश्वास-प्रस्तुतिः - २४ इष्टञ्च वीतञ्च</summary>
+
+इष्ट᳓ञ्च वीत᳓ञ्च ।  
+उभे᳓ च नो द्या᳓वापृथिवी᳓ अँ᳓हसस् पाताम् ।  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २५ इह गतिर्</summary>
+
+इह᳓ ग᳓तिर् वाम᳓स्येद᳓ञ् च।  
+न᳓मो देवे᳓भ्यः ॥24॥  
+</details>
+</div>
 
 इति मन्त्रं "अग्निरायुष्मान्” इति पंच मन्त्रांश्च पठेयुः ॥ ततो दाता विवाहसौभाग्याभिवृध्यर्थं शचीपूजां कुर्यात् ॥ पात्रस्थसिततण्डुलपुञ्चे 
 

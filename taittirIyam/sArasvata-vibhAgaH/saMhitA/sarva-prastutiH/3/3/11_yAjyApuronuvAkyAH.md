@@ -945,7 +945,7 @@ várivaḥ ← várivas- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-- बृ᳓हस्प᳓तिः (*MS*-97, *TS*-70/84, *RV*-53, *TB*-23, *TK*-4, *AV*-91, *SB-M*-66, *SB-K*-56, *VS-M*-22, *VS-K*-20/31)
+- बृ᳓हस्-प᳓तिः (*MS*-97, *TS*-70/84, *RV*-53, *TB*-23, *TK*-4, *AV*-91, *SB-M*-66, *SB-K*-56, *VS-M*-22, *VS-K*-20/31)
 - नः (अनुदात्तम्, पा॰ ८.१.१८, *MS*-616, *TS*-587, *RV*-2404, *TB*-203, *TK*-14, *AV*-1014, *SB-M*-517, *SB-K*-533, *VS-M*-441, *VS-K*-382)
 - प᳓रि (*MS*-238, *TS*-222, *RV*-506, *TB*-117, *TK*-1, *AV*-297, *SB-M*-446, *SB-K*-390, *VS-M*-84, *VS-K*-77)
 - पातु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-42, *TS*-34, *RV*-34, *TB*-2, *TK*-1, *AV*-56, *SB-M*-16, *SB-K*-7, *VS-M*-20, *VS-K*-15)
@@ -1962,7 +1962,7 @@ may he favor us with fullness!
 धा॒ता । द॒दा॒तु॒ । नः॒ । र॒यिम् । ईशा॑नः । जग॑तः । पतिः॑ ॥ सः । नः॒ । पू॒र्णेन॑ । वा॒व॒न॒त् ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/11 व्यत्यस्त-स्वराः)</summary>
 
 - धाता᳓ (*MS*-15/33, *TS*-24/76, *RV*-8/16, *TB*-9/14, *TK*-1, *AV*-32/38, *SB-M*-9/15, *SB-K*-9/14, *VS-M*-5/17, *VS-K*-4/14)
 - दधातु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-30, *TS*-22, *RV*-13, *TB*-5, *TK*-2, *AV*-49, *SB-M*-24, *SB-K*-28, *VS-M*-13, *VS-K*-10)
@@ -1974,7 +1974,7 @@ may he favor us with fullness!
 - सः᳓ (*MS*-784/5550, *TS*-766/4761, *RV*-1037/3136, *TB*-543/2709, *TK*-81/363, *AV*-689/3165, *SB-M*-3863/20457, *SB-K*-4217/20018, *VS-M*-123/780, *VS-K*-101/660)
 - नः (अनुदात्तम्, पा॰ ८.१.१८, *MS*-616, *TS*-587, *RV*-2404, *TB*-203, *TK*-14, *AV*-1014, *SB-M*-517, *SB-K*-533, *VS-M*-441, *VS-K*-382)
 - पूर्णेन → **पूर्णे᳓न** (स्वर-लोपः, *TS*-2, *AV*-3)
-- वावनत् (*TS*-2)
+- वावनत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2)
 </details>
 
 <details><summary>पद-पाठः (एकाग्निकाण्डम्)</summary>
@@ -2123,7 +2123,7 @@ Of the god whose gifts are true.
 - अ᳓क्षिताम् (*TS*-1/9, *RV*-0/18, *TK*-0/16, *AV*-3/27, *SB-M*-0/9, *SB-K*-0/11, *VS-M*-0/3, *VS-K*-0/3, *KS*-0/1)
 - वय᳓म् (*TS*-88/565, *RV*-297/1308, *TB*-54/270, *TK*-6/66, *AV*-196/1252, *SB-M*-112/723, *SB-K*-104/728, *VS-M*-67/314, *VS-K*-52/265, *KS*-46/242)
 - देव᳓स्य (*TS*-39/1025, *RV*-61/1342, *TB*-15/582, *TK*-0/32, *AV*-42/707, *SB-M*-50/2031, *SB-K*-47/1945, *VS-M*-43/517, *VS-K*-37/498, *KS*-22/317)
-- धीमहि (*TS*-6, *RV*-23, *TB*-1, *TK*-1, *AV*-4, *SB-M*-3, *SB-K*-3, *VS-M*-7, *VS-K*-6, *KS*-4)
+- धीमहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-6, *RV*-23, *TB*-1, *TK*-1, *AV*-4, *SB-M*-3, *SB-K*-3, *VS-M*-7, *VS-K*-6, *KS*-4)
 - सु-मति᳓म् (*TS*-6/23, *RV*-43/102, *TB*-4/8, *TK*-0/1, *AV*-12/35, *SB-M*-1/6, *SB-K*-1/4, *VS-M*-2/14, *VS-K*-2/15, *KS*-7/16)
 - सत्य᳓-धर्मणः (*TS*-0/4, *RV*-0/4, *TB*-0/3, *AV*-1/3, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-0/2, *VS-K*-0/3)
 </details>
@@ -2415,14 +2415,13 @@ Impel us to purpose, to skill; may he prolong our lifespans.
 
 - अ᳓नु (*TS*-471, *RV*-475, *TB*-221, *TK*-67, *AV*-299, *SB-M*-768, *SB-K*-716, *VS-M*-115, *VS-K*-108, *KS*-96)
 - इ᳓त् (*TS*-1, *RV*-809, *TB*-30, *TK*-5, *AV*-245, *SB-M*-87, *SB-K*-94, *VS-M*-60, *VS-K*-46, *KS*-42)
-- अमुम् (*VS-K*-3)
-- अते (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TB*-2, *TK*-1, *SB-M*-1, *SB-K*-1)
+- अनु-मते (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-2, *VS-M*-2, मैत्रायणीये अमुमते)
 - त्व᳓म् (*TS*-158/313, *RV*-678/1488, *TB*-83/152, *TK*-10/39, *AV*-336/628, *SB-M*-192/387, *SB-K*-174/387, *VS-M*-111/215, *VS-K*-79/167, *KS*-66/165)
 - म᳓न्यासै (*TS*-1, *VS-M*-1, *VS-K*-1)
 - श᳓म् (*TS*-33, *RV*-159, *TB*-19, *TK*-1, *AV*-185, *SB-M*-27, *SB-K*-29, *VS-M*-39, *VS-K*-21, *KS*-13)
 - च (अनुदात्तम्, पा॰ ८.१.१८, *TS*-1411, *RV*-1096, *TB*-530, *TK*-145, *AV*-1417, *SB-M*-3024, *SB-K*-2881, *VS-M*-920, *VS-K*-663, *KS*-766)
 - नः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-587, *RV*-2404, *TB*-203, *TK*-14, *AV*-1014, *SB-M*-517, *SB-K*-533, *VS-M*-428, *VS-K*-348, *KS*-252)
-- कृधि (*TS*-28, *RV*-76, *TB*-6, *AV*-42, *SB-M*-3, *SB-K*-3, *VS-M*-16, *VS-K*-17, *KS*-15)
+- कृधि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-28, *RV*-76, *TB*-6, *AV*-42, *SB-M*-3, *SB-K*-3, *VS-M*-16, *VS-K*-17, *KS*-15)
 - क्र᳓त्वे (*TS*-3, *RV*-11/13, *AV*-2, *SB-M*-1, *SB-K*-1, *VS-M*-3, *VS-K*-2, *KS*-1)
 - द᳓क्षाय (*TS*-4/13, *RV*-13/92, *TB*-0/5, *TK*-1/2, *AV*-3/11, *SB-M*-1/10, *SB-K*-1/13, *VS-M*-2/12, *VS-K*-2/13, *KS*-1/4)
 - नः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-587, *RV*-2404, *TB*-203, *TK*-14, *AV*-1014, *SB-M*-517, *SB-K*-533, *VS-M*-428, *VS-K*-348, *KS*-252)
@@ -2430,7 +2429,7 @@ Impel us to purpose, to skill; may he prolong our lifespans.
 - प्र᳓ (*TS*-780, *RV*-1193, *TB*-401, *TK*-34, *AV*-568, *SB-M*-1530, *SB-K*-1602, *VS-M*-203, *VS-K*-182, *KS*-205)
 - नाः (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - आ᳓यूंषि (*TS*-8, *RV*-9, *TB*-2, *AV*-10, *SB-M*-2, *SB-K*-3, *VS-M*-4, *VS-K*-4, *KS*-5)
-- तारिषत् (*TS*-2, *RV*-5, *AV*-6, *VS-M*-1, *VS-K*-1)
+- तारिषत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-5, *AV*-6, *VS-M*-1, *VS-K*-1)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -2543,13 +2542,8 @@ Impel us to purpose, to skill; may he prolong our lifespans.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-**अ᳓नु मन्यताम्** अनुम᳓न्यमाना  
-प्रजा᳓वन्तँ रयि᳓म् अ᳓क्षीयमाणम् ।   
-त᳓स्यै वयँ᳓ हे᳓डसि **मा᳓पि भूम**  
-सा᳓ नो देवी᳓ सुह᳓वा श᳓र्म **यच्छतु** ।
-</details>
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/3/11_yAjyApuronuvAkyAH/13_anu_manyatAm_anumanyamAnA.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/3/11_yAjyApuronuvAkyAH/13_anu_manyatAm_anumanyamAnA.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -2590,7 +2584,7 @@ May the goddess easy to invoke grant us protection.
 - अ᳓क्षीयमाणम् (*TS*-1/3, *RV*-1, *TB*-0/1, *AV*-1, *SB-M*-0/2, *SB-K*-0/3, *VS-M*-0/1, *VS-K*-0/1, *MS*-0/1)
 - त᳓स्याः (*TS*-27/4765, *RV*-9/3136, *TB*-17/2598, *TK*-1/357, *AV*-25/3165, *SB-M*-79/20461, *SB-K*-94/20301, *VS-M*-4/780, *VS-K*-3/650, *KS*-13/996, *MS*-42/5417)
 - वय᳓म् (*MW*, *TS*-88/566, *RV*-297/1308, *TB*-35/211, *TK*-6/66, *AV*-196/1252, *SB-M*-112/723, *SB-K*-116/758, *VS-M*-67/315, *VS-K*-53/274, *KS*-18/135, *MS*-105/587)
-- हे᳓डसि (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-1, *AV*-1)
+- हे᳓डसि (*TS*-1, *AV*-1)
 - मा᳓ (*Whitney*, *TS*-205, *RV*-389, *TB*-95, *TK*-15, *AV*-415, *SB-M*-207, *SB-K*-184, *VS-M*-146, *VS-K*-110, *KS*-56, *MS*-219)
 - वि᳓ (*TS*-379, *RV*-952, *TB*-164, *TK*-7, *AV*-458, *SB-M*-591, *SB-K*-639, *VS-M*-142, *VS-K*-127, *KS*-61, *MS*-503)
 - भू᳓म (*TS*-12, *RV*-29/34, *TB*-3, *TK*-1, *AV*-2, *SB-M*-3/5, *SB-K*-4/6, *VS-M*-5, *VS-K*-9, *KS*-4, *MS*-2/3)
@@ -2617,43 +2611,11 @@ May the goddess easy to invoke grant us protection.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/3/11_yAjyApuronuvAkyAH/14_yasyAm_idam_pradishi.md">
+</div>
 
-य᳓स्याम् इद᳓म् प्रदि᳓शि य᳓द् **विरो᳓चते᳓**  
-ऽनुमतिम् प्र᳓ति **भूषन्त्य्** आय᳓वः ।  
-य᳓स्या उप᳓स्थ उर्व् अ᳙न्त᳓रिक्षँ,  
-सा᳓ नो देवी᳓ सुह᳓वा श᳓र्म **यच्छतु** ॥ [35]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-<details><summary>Keith</summary>
-
-Anumati men reverence in the quarter  
-Wherein is that which shineth;  
-May she in whose lap is the broad atmosphere,  
-The goddess, easy to invoke, grant us protection [4].
-</details>
-
-<details><summary>मूलम्</summary>
-
-यस्या॑मि॒दम्प्र॒दिशि॒ यद्वि॒रोच॒तेऽनु॑मति॒म्प्रति॑ भूषन्त्या॒यवः॑ ।  
-यस्या॑ उ॒पस्थ॑ उ॒र्व॑न्तरि॑क्षँ॒ सा नो॑ दे॒वी सु॒हवा॒ शर्म॑ यच्छतु ॥ [35]
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-यस्या॑म् । इ॒दम् । प्र॒दिशीति॑ प्र-दिशि॑ । यत् । वि॒रोच॑त॒ इति॑ वि-रोच॑ते । अनु॑मति॒मित्यनु॑-म॒ति॒म्॒ । प्रतीति॑ । भू॒ष॒न्ति॒ । आ॒यवः॑ ॥ यस्याः॑ । उ॒पस्थ॒ इत्यु॒प-स्थः॒ । उ॒रु । अ॒न्तरि॑क्षम् । सा । नः॒ । दे॒वी । सु॒हवेति॑ सु-हवा॑ । शर्म॑ । य॒च्छ॒तु॒ ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-यस्यां देव्यां [**प्रदिशि** प्रकर्षेण दिशन्त्याम् आज्ञापयन्त्यां] **यद् विरोचते** विविधं भासते  
-जगदिदं विश्वं आज्ञाविधेयं वर्तते इति ।  
-किंच – याम् अनुमतिं **अनुमन्यमानां**,  
-भावो लक्ष्यते मद्भावे भावात्, अभावे चाभावात् ।  
-किंच - यस्या उपस्थः तत्स्थानीयं उर्वन्तरिक्षं महदिदमाकाशं विश्वं व्याप्य स्थितत्वात् । सा नः इति । गतम् ॥
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/3/11_yAjyApuronuvAkyAH/14_yasyAm_idam_pradishi.md">
+</div>
 
 ## राका
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -3909,28 +3871,11 @@ Breitflechtige Sinīvālī, die du der Götter Schwester bist, Geniess' den darg
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/3/11_yAjyApuronuvAkyAH/18_sinIvAli_yA_supANiH.md">
+</div>
 
-सि᳓नीवालि या᳓ सुपाणिः᳓ ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-The fairhanded.
-</details>
-
-<details><summary>मूलम्</summary>
-
-सिनी॑वालि॒ या सु॑पा॒णिः ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-सिनी॑वालि । या । सु॒पा॒णिरिति॑ सु-पा॒णिः । स्व॒ङ्गुरिरिति॑ सु-अ॒ङ्गु॒रिः । सु॒षूमेति॑ सु-सूमा॑ । ब॒हु॒सूव॒रीति॑ बहु-सूव॑री ॥ तस्यै॑ । वि॒श्पत्नि॑यै । ह॒विः । सि॒नी॒वा॒ल्यै । जु॒हो॒त॒न॒ ॥
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/3/11_yAjyApuronuvAkyAH/18_sinIvAli_yA_supANiH.md">
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3940,13 +3885,8 @@ The fairhanded.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-कुहू᳓म्+++(=नष्टचन्द्राऽमावास्या)+++ अहँ᳓ सुभ᳓गाव्ँ विद्मन्-आ᳓पसम्+++(=कर्माणं)+++  
-अस्मि᳓न् यज्ञे᳓ सुह᳓वाञ् **जोहवीमि** ।  
-सा᳓ नो **ददातु** श्र᳓वणम् पितृणा᳓न्  
-त᳓स्यास् ते देवि हवि᳓षा **विधेम** ।
-</details>
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/3/11_yAjyApuronuvAkyAH/48_kuhUm_aham.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/3/11_yAjyApuronuvAkyAH/48_kuhUm_aham.md">
 <details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
@@ -4052,13 +3992,8 @@ she who gives us the hearing of the ancestors—to her, to thee, O goddess, may 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-कुहू᳓र् देवा᳓नाम् अमृ᳓तस्य प᳓त्नी  
-ह᳓व्या नो अस्य᳓ हवि᳓षश् **चिकेतु** ।   
-स᳓न्दाशु᳓षे **किर᳓तु** भू᳓रि वामँ᳓  
-राय᳓स्-पो᳓षञ् चिकितु᳓षे **दधातु** ॥ [36]
-</details>
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/3/11_yAjyApuronuvAkyAH/52_kuhUr_devAnAm.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/3/11_yAjyApuronuvAkyAH/52_kuhUr_devAnAm.md">
 <details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>

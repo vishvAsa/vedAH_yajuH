@@ -235,12 +235,10 @@ __________________
 
 +++(सौवर्णे मणिं उदपात्रे परिप्लावयति)+++  
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/25_iyamoShadhe_trAyamANA.md">
-
-इय᳓म् +++(पृथिवी पार्थिवसुवर्णे वर्तमाना)+++ ओ᳓षधे+++(धीः)+++ त्रा᳓यमाणा  
+इय᳓म् +++(पृथिवी पार्थिवसुवर्णे वर्तमाना)+++ ओषधे+++(धीः)+++ त्रा᳓यमाणा  
 स᳓हमाना स᳓हस्वती ।  
 सा᳓ मा हि᳓रण्य-वर्चसं  
 ब्रह्मवर्चसि᳓नं मा करोतु ।
-
 </div>
 __________________
 

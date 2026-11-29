@@ -12,7 +12,7 @@ unicode_script: devanagari
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ अभिप्रेहि</summary>
 
 अभि᳓प्रे᳓हि वीर᳓यस्व ।  
 
@@ -48,7 +48,7 @@ Go forward, display your heroism;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ आतिष्ठ</summary>
 
 आ᳓तिष्ठ मित्रव᳓र्धनः ।
 </details>
@@ -79,7 +79,7 @@ fierce, mindful, slayer of rivals.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ आतिष्ठ</summary>
 
 आ᳓तिष्ठ वृत्रह᳓न्तमः ।  
 
@@ -124,7 +124,7 @@ the gods have spoken on your behalf.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ अङ्कौ</summary>
 
 अङ्कौ᳓ न्यङ्का᳓वभि᳓तो र᳓थय्ँयौ᳓ ।
 ध्वान्तव्ँ᳓ वाताग्र᳓म᳓नु सञ्च᳓रन्तौ ।
@@ -165,27 +165,6 @@ The fires which are furtherers, further us.
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
 अङ्कौ᳓ । न्यङ्कौ᳓ । अभि᳓तः । र᳓थम् । यौ᳓ । ध्वान्त᳓म् । वाताग्र᳓म् । अ᳓नु । सम्-च᳓रन्तौ । दूरे᳓-हेतिः । इन्द्रिय᳓-वान् । पतत्री᳓ । ते᳓ । नः । अग्न᳓यः । प᳓प्रयः । पारयन्तु ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - एकाग्निकाण्डम्)</summary>
-
-- अङ्कौ᳓ (*TS*-1/2, *RV*-0/1, *TB*-3, *AV*-0/2, *SB-K*-0/1, *MS*-0/1)
-- न्यङ्कौ᳓ (*TS*-1)
-- अभि᳓तः (*TS*-38, *SB-K*-67, *VS-K*-6, *KS*-5, *MS*-12)
-- र᳓थम् (*TS*-8/36, *RV*-168/393, *TB*-7/23, *AV*-21/57, *SB-M*-12/28, *SB-K*-20/53, *VS-M*-2/7, *VS-K*-3/10, *KS*-3/12, *MS*-20/57)
-- यौ᳓ (*TS*-9/3383, *RV*-8/4011, *TB*-2/728, *AV*-50/3116, *SB-M*-2/1139, *SB-K*-17/8438, *VS-M*-0/244, *VS-K*-0/456, *KS*-1/818, *MS*-7/3763)
-- ध्वान्त᳓म् (*TS*-1, *RV*-2/3, *TB*-1, *KS*-1)
-- वाताग्र᳓म् (*TS*-1)
-- अ᳓नु (*TS*-471, *SB-K*-716, *VS-K*-41, *KS*-96, *MS*-350)
-- सञ्च᳓रन्तौ (*TS*-1/4, *TB*-1, *VS-M*-0/1, *VS-K*-0/1, *KS*-0/1, *MS*-0/1)
-- दूरे᳓हेतिः (*TS*-2, *MS*-1)
-- इन्द्रिया᳓वान् (*VS-K*-2, मतुप् पा॰ ५.२.९४, अनुदात्तौ सुप्पितौ पा॰ ३.१.४)
-- पतत्री᳓ (*TS*-1/4, *RV*-0/11, *AV*-0/7, *SB-M*-0/2, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-0/3, *KS*-0/1, *MS*-0/3)
-- ते᳓ (*TS*-451/4763, *RV*-282/3136, *TB*-135/1327, *AV*-224/3163, *SB-M*-398/2303, *SB-K*-914/20018, *VS-M*-52/268, *VS-K*-83/395, *KS*-91/1225, *MS*-372/5550)
-- नः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-587, *RV*-2404, *SB-K*-533, *VS-K*-111, *KS*-252, *MS*-616)
-- अग्न᳓यः (*TS*-15/1195, *RV*-27/856, *TB*-1/310, *AV*-17/419, *SB-M*-10/111, *SB-K*-52/2289, *VS-M*-4/36, *VS-K*-16/193, *KS*-4/256, *MS*-22/1297)
-- प᳓प्रयः (*TS*-1/2, *RV*-0/5, *TB*-0/2, *AV*-0/2, *VS-M*-0/1, *VS-K*-0/1, *KS*-0/1, *MS*-0/1)
-- पारयन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-1)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -238,7 +217,7 @@ may those Agnis, fulfilling, bear us across.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ नमस्त ऋषे</summary>
 
 न᳓मस्त ऋषे गद ।   
 </details>
@@ -266,7 +245,7 @@ Homage to you, O seer; utter \[your words\];
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अव्यथायै त्वा</summary>
 
 अ᳓व्यथायै त्वा स्वधा᳓यै त्वा ॥55॥  
 </details>
@@ -294,7 +273,7 @@ for harmlessness to you, for self-sustenance to you!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ मा न</summary>
 
 मा᳓ न इन्द्राभि᳓तस्त्व᳓दृष्वा᳓रिष्टासः ।
 </details>
@@ -322,7 +301,7 @@ Let not \[enemies\] harm us from around you, O lofty Indra;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ एवा</summary>
 
 एवा᳓ ब्रह्मन्त᳓वे᳓दस्तु ।
 </details>
@@ -358,7 +337,7 @@ thus, O brahman, let it be yours.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ तिष्ठा रथे</summary>
 
 ति᳓ष्ठा र᳓थे अ᳓धि य᳓द्व᳓ज्रहस्तः ।  
 </details>
@@ -394,7 +373,7 @@ Stand upon the chariot, you who hold the vajra in your hand;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० आ रश्मीन्देव</summary>
 
 आ᳓ रश्मी᳓न्देव युवसे स्व᳓श्वः ।
 </details>
@@ -430,7 +409,7 @@ O god, having good horses, gather in the reins.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ आतिष्ठ</summary>
 
 आ᳓तिष्ठ वृत्रहन्नाति᳓ष्ठन्तम्प᳓रि ।
 अ᳓नु त्वे᳓न्द्रो मदत्व᳓नु त्वा मित्रा᳓व᳓रुणौ ।
@@ -555,8 +534,7 @@ let Indra exult along with you, let Mitra and Varuṇa exult along with you.
 - सो᳓मः (*MS*-133/396, *TS*-96/294, *RV*-229/728, *TB*-95/198, *TK*-2/4, *AV*-89/214, *SB-M*-221/443, *SB-K*-223/436, *VS-M*-50/130, *VS-K*-44/112)
 - अग्निः᳓ (*MS*-528/1297, *TS*-403/1194, *RV*-393/856, *TB*-223/520, *TK*-23/105, *AV*-219/419, *SB-M*-1226/2495, *SB-K*-1151/2289, *VS-M*-123/325, *VS-K*-118/349)
 - अ᳓नु (*MS*-350, *TS*-471, *RV*-475, *TB*-221, *TK*-67, *AV*-299, *SB-M*-768, *SB-K*-716, *VS-M*-115, *VS-K*-116)
-- तु (*TB*-16, *TK*-2, *SB-M*-3, *SB-K*-3, *VS-K*-9, *MS*-23)
-- आ (तिङि चोदात्तवति पा॰ ८.१.७१, *MS*-449, *TS*-5, *TB*-213, *TK*-32, *AV*-2, *SB-M*-601, *SB-K*-545, *VS-M*-6, *VS-K*-10)
+- त्वा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-814, *RV*-590)
 - अवतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-13, *TS*-14, *RV*-14, *TB*-6, *AV*-18, *SB-M*-10, *SB-K*-8, *VS-M*-11, *VS-K*-7)
 - सविता᳓ (*MS*-80/155, *TS*-50/120, *RV*-103/157, *TB*-39/71, *TK*-3, *AV*-80/96, *SB-M*-128/225, *SB-K*-109/198, *VS-M*-47/119, *VS-K*-44/109)
 - सवे᳓न (*MS*-3/17, *TS*-0/10, *RV*-1/13, *TB*-1/17, *AV*-2/5, *SB-M*-6/44, *SB-K*-7/42, *VS-M*-1/9, *VS-K*-1/6)
@@ -616,7 +594,7 @@ according to svadhā has Soma been recognized; may Agni, may Savitṛ favor you 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ इन्द्रव्ँविश्वा</summary>
 
 इ᳓न्द्रव्ँवि᳓श्वा अवीवृधन् ।  
 समुद्र᳓व्यचसङ्गि᳓रः ।  
@@ -694,7 +672,7 @@ the true lord, the master of prizes.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ परिमा सेन्या</summary>
 
 प᳓रिमा सेन्या᳓ घो᳓षाः ।  
 ज्या᳓नाव्ँ वृञ्जन्तु गृध्न᳓वः ।  
@@ -782,7 +760,7 @@ may mother earth and father heaven agree to that;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ अव ते</summary>
 
 अ᳓व ते हे᳓ड उ᳓दुत्तम᳓म् ।
 </details>
@@ -830,7 +808,7 @@ may the soma-pressing, delightful pressing-stones \[hear\] that;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ एना</summary>
 
 एना᳓ व्याघ्र᳓म्परिषस्वजानाः᳓ ।   
 सिँहँ᳓ हिन्वन्ति महते᳓ सौ᳓भगाय ।   
@@ -980,7 +958,7 @@ like the easily invoked sea standing firm,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ उदसावेतु सूर्यः</summary>
 
 उ᳓दसा᳓वेतु सू᳓र्यः ।  
 उ᳓दिद᳓म्मामकव्ँ᳓व᳓चः ।  
@@ -1063,7 +1041,7 @@ may the plants have abundant fruit;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० अन्नवतामोदनवतामामिक्षवताम्</summary>
 
 अ᳓न्नवतामोदन᳓वतामामि᳓क्षवताम् ।   
 एषाँ᳓ रा᳓जा भूयसाम् ॥58॥  

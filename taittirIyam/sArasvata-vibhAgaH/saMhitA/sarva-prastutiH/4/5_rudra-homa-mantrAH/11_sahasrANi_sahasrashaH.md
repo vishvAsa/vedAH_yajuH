@@ -57,14 +57,6 @@ At a thousand leagues.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-अस्मि᳓न् महत्य् अ᳙र्णवे᳙  
-ऽन्त᳓रिक्षे **भवा᳓** अ᳓धि ।   
-{ते᳓षाँ सहस्र-योजने᳓ **ऽव**  
-ध᳓न्वानि **तन्मसि** ।}
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -72,6 +64,9 @@ At a thousand leagues.
 अथ द्वितीयामाह— अस्मिन्निति।
 </details>
 </details>
+
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/02_asmin_mahaty_arNave.md">
+</div>
 
 <div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/55_asmin_mahatyarNave-ntarixe.md">
 
@@ -159,10 +154,10 @@ at a thousand leagues away we unstring their bows.
 - सहस्र-योजने᳓ (*TS*-2, *SB-M*-3/5, *SB-K*-3/5, *VS-M*-10, *VS-K*-10, *KS*-10)
 - अ᳓व (*TS*-497, *RV*-217, *TB*-363, *TK*-2, *AV*-114, *SB-M*-594, *SB-K*-561, *VS-M*-42, *VS-K*-38, *KS*-111)
 - ध᳓न्वानि (*TS*-2/13, *RV*-7/33, *TB*-0/1, *AV*-1/14, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-10/18, *VS-K*-10/18, *KS*-11/14)
-- तन्मसि (*TS*-2, *VS-M*-10, *VS-K*-10, *KS*-10)
+- तन्मसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *VS-M*-10, *VS-K*-10, *KS*-10)
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/10 व्यत्यस्त-स्वराः)</summary>
 
 - ये᳓ (*MS*-201/3763, *TS*-213/3385, *RV*-445/4011, *TB*-70/1735, *TK*-16/227, *AV*-448/3120, *SB-M*-316/8327, *SB-K*-319/8438, *VS-M*-104/651, *VS-K*-88/609)
 - अस्मि᳓न्महत्यृर्णवे᳓ → **अ᳓स्मिन्महत्यृर्णवे** (अनेकोदात्त-दोषः पा॰ ६.१.१५८)
@@ -173,7 +168,7 @@ at a thousand leagues away we unstring their bows.
 - सहस्र-योजने᳓ (*MS*-10, *TS*-2, *SB-M*-3/5, *SB-K*-3/5, *VS-M*-10, *VS-K*-10)
 - अ᳓व (*MS*-474, *TS*-497, *RV*-217, *TB*-363, *TK*-2, *AV*-114, *SB-M*-594, *SB-K*-561, *VS-M*-42, *VS-K*-39)
 - ध᳓न्वानि (*MS*-10/20, *TS*-2/13, *RV*-7/33, *TB*-0/1, *AV*-1/14, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-10/18, *VS-K*-10/18)
-- तन्मसि (*MS*-10, *TS*-2, *VS-M*-10, *VS-K*-10)
+- तन्मसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-10, *TS*-2, *VS-M*-10, *VS-K*-10)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -369,13 +364,12 @@ at a thousand leagues away we unstring their bows.
 - शिति-क᳓ण्ठाः (*TS*-2/3, *VS-M*-2/3, *VS-K*-1/3, *KS*-2/3)
 - शर्वाः᳓ (*TS*-1/3, *AV*-0/13, *SB-M*-0/2, *VS-M*-1/4, *VS-K*-1/3, *KS*-1/2)
 - अधः᳓ (*TS*-2, *RV*-5, *TB*-2, *TK*-1, *AV*-3, *SB-M*-26, *SB-K*-24, *VS-M*-2, *VS-K*-3, *KS*-2)
-- क्षाम् (मूल-पाठः)
-- आचराः᳓ (मूल-पाठः)
+- क्षमा-चराः᳓ (*TS*-1, *VS-M*-1, मैत्रायणीये क्षामाचराः)
 - ते᳓षाम् (*TS*-52/4763, *RV*-26/3136, *TB*-18/2709, *TK*-1/363, *AV*-40/3165, *SB-M*-137/20457, *SB-K*-115/20018, *VS-M*-21/768, *VS-K*-18/624, *KS*-18/1225)
 - सहस्र-योजने᳓ (*TS*-2, *SB-M*-3/5, *SB-K*-3/5, *VS-M*-10, *VS-K*-10, *KS*-10)
 - अ᳓व (*TS*-497, *RV*-217, *TB*-363, *TK*-2, *AV*-114, *SB-M*-594, *SB-K*-561, *VS-M*-42, *VS-K*-38, *KS*-111)
 - ध᳓न्वानि (*TS*-2/13, *RV*-7/33, *TB*-0/1, *AV*-1/14, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-10/18, *VS-K*-10/18, *KS*-11/14)
-- तन्मसि (*TS*-2, *VS-M*-10, *VS-K*-10, *KS*-10)
+- तन्मसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *VS-M*-10, *VS-K*-10, *KS*-10)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
@@ -390,7 +384,7 @@ at a thousand leagues away we unstring their bows.
 - सहस्र-योजने᳓ (*MS*-10, *TS*-2, *SB-M*-3/5, *SB-K*-3/5, *VS-M*-10, *VS-K*-10)
 - अ᳓व (*MS*-474, *TS*-497, *RV*-217, *TB*-363, *TK*-2, *AV*-114, *SB-M*-594, *SB-K*-561, *VS-M*-42, *VS-K*-39)
 - ध᳓न्वानि (*MS*-10/20, *TS*-2/13, *RV*-7/33, *TB*-0/1, *AV*-1/14, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-10/18, *VS-K*-10/18)
-- तन्मसि (*MS*-10, *TS*-2, *VS-M*-10, *VS-K*-10)
+- तन्मसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-10, *TS*-2, *VS-M*-10, *VS-K*-10)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -483,14 +477,6 @@ at a thousand leagues away we unstring their bows.
 
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-नी᳓ल-ग्रीवाश् शिति-क᳓ण्ठा  
-दि᳓वँ **रुद्रा᳓** उ᳓पश्रिताः ।   
-ते᳓षाँ सहस्र-योजने᳓ **ऽव**  
-ध᳓न्वानि **तन्मसि** ।
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -498,6 +484,9 @@ at a thousand leagues away we unstring their bows.
 अथ चतुर्थीमाह— नीलग्रीवा इति।
 </details>
 </details>
+
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/04_nIlagrIvAsh_shitikaNThA.md">
+</div>
 
 <div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/56_nIlagrIvAH_shitikaNThA.md">
 
@@ -578,22 +567,7 @@ at a thousand leagues away we unstring their bows.
 - सहस्र-योजने᳓ (*TS*-2, *SB-M*-3/5, *SB-K*-3/5, *VS-M*-10, *VS-K*-10, *KS*-10)
 - अ᳓व (*TS*-497, *RV*-217, *TB*-363, *TK*-2, *AV*-114, *SB-M*-594, *SB-K*-561, *VS-M*-42, *VS-K*-38, *KS*-111)
 - ध᳓न्वानि (*TS*-2/13, *RV*-7/33, *TB*-0/1, *AV*-1/14, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-10/18, *VS-K*-10/18, *KS*-11/14)
-- तन्मसि (*TS*-2, *VS-M*-10, *VS-K*-10, *KS*-10)
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-- ये᳓ (*MS*-201/3763, *TS*-213/3385, *RV*-445/4011, *TB*-70/1735, *TK*-16/227, *AV*-448/3120, *SB-M*-316/8327, *SB-K*-319/8438, *VS-M*-104/651, *VS-K*-88/609)
-- नी᳓ल-ग्रीवाः (*MS*-3/5, *TS*-3/6, *VS-M*-3/6, *VS-K*-2/4)
-- शिति-क᳓ण्ठाः (*MS*-2/3, *TS*-2/3, *VS-M*-2/3, *VS-K*-1/3)
-- दि᳓वम् (*MS*-45/308, *TS*-44/270, *RV*-37/854, *TB*-18/119, *TK*-4/15, *AV*-63/340, *SB-M*-81/353, *SB-K*-79/342, *VS-M*-28/167, *VS-K*-27/179)
-- रुद्राः᳓ (*MS*-28/168, *TS*-32/161, *RV*-11/99, *TB*-9/78, *TK*-0/2, *AV*-11/44, *SB-M*-38/110, *SB-K*-38/118, *VS-M*-18/53, *VS-K*-19/59)
-- उ᳓प-श्रिताः (*MS*-1/4, *TS*-1/4, *RV*-0/1, *TB*-0/1, *VS-M*-1)
-- ते᳓षाम् (*MS*-68/5550, *TS*-52/4761, *RV*-26/3136, *TB*-18/2709, *TK*-1/363, *AV*-40/3165, *SB-M*-137/20457, *SB-K*-115/20018, *VS-M*-21/780, *VS-K*-18/660)
-- सहस्र-योजने᳓ (*MS*-10, *TS*-2, *SB-M*-3/5, *SB-K*-3/5, *VS-M*-10, *VS-K*-10)
-- अ᳓व (*MS*-474, *TS*-497, *RV*-217, *TB*-363, *TK*-2, *AV*-114, *SB-M*-594, *SB-K*-561, *VS-M*-42, *VS-K*-39)
-- ध᳓न्वानि (*MS*-10/20, *TS*-2/13, *RV*-7/33, *TB*-0/1, *AV*-1/14, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-10/18, *VS-K*-10/18)
-- तन्मसि (*MS*-10, *TS*-2, *VS-M*-10, *VS-K*-10)
+- तन्मसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *VS-M*-10, *VS-K*-10, *KS*-10)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -775,7 +749,7 @@ at a thousand leagues away we unstring their bows.
 - सहस्र-योजने᳓ (*MS*-10, *TS*-2, *SB-M*-3/5, *SB-K*-3/5, *VS-M*-10, *VS-K*-10)
 - अ᳓व (*MS*-474, *TS*-497, *RV*-217, *TB*-363, *TK*-2, *AV*-114, *SB-M*-594, *SB-K*-561, *VS-M*-42, *VS-K*-39)
 - ध᳓न्वानि (*MS*-10/20, *TS*-2/13, *RV*-7/33, *TB*-0/1, *AV*-1/14, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-10/18, *VS-K*-10/18)
-- तन्मसि (*MS*-10, *TS*-2, *VS-M*-10, *VS-K*-10)
+- तन्मसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-10, *TS*-2, *VS-M*-10, *VS-K*-10)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -1275,14 +1249,6 @@ P वर्षमेघ, K वर्ष-वर्षमेघ for वर्ष
 
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-ये᳓ **भूता᳓नाम् अ᳓धिपतयो**  
-विशिखा᳓सᳵ कपर्दि᳓नः ।   
-ते᳓षाँ सहस्र-योजने᳓ **ऽव**  
-ध᳓न्वानि **तन्मसि** ।
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -1290,6 +1256,9 @@ P वर्षमेघ, K वर्ष-वर्षमेघ for वर्ष
 अथ षष्ठीमाह— ये भूतानामिति।
 </details>
 </details>
+
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/06_ye_bhUtAnAm_adhipatayo.md">
+</div>
 
 <div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/59_ye_bhUtAnAmadhipatayo.md">
 
@@ -1417,14 +1386,6 @@ at a thousand leagues away we unstring their bows.
 
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-ये᳓ अ᳓न्नेषु **विवि᳓ध्यन्ति**+++(←विध्)+++  
-पा᳓त्रेषु पि᳓बतो ज᳓नान् ।  
-ते᳓षाँ सहस्र-योजने᳓ **ऽव**  
-ध᳓न्वानि **तन्मसि** ।
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -1432,6 +1393,9 @@ at a thousand leagues away we unstring their bows.
 अथ सप्तमीमाह- ये अन्नेष्विति।
 </details>
 </details>
+
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/07_ye_anneShu_vividhyanti.md">
+</div>
 
 <div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/62_ye-nneShu_vividhyanti.md">
 
@@ -1486,22 +1450,6 @@ at a thousand leagues away we unstring their bows.
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 ये । अन्ने॑षु । वि॒विध्य॒न्तीति॑ वि-विध्य॑न्ति । पात्रे॑षु । पिब॑तः । जनान्॑ ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-- ये᳓ (*MS*-201/3763, *TS*-213/3385, *RV*-445/4011, *TB*-70/1735, *TK*-16/227, *AV*-448/3120, *SB-M*-316/8327, *SB-K*-319/8438, *VS-M*-104/651, *VS-K*-88/609)
-- अ᳓न्नेषु (*MS*-1/143, *TS*-1/201, *RV*-1/38, *TB*-0/95, *TK*-0/5, *AV*-0/57, *SB-M*-0/751, *SB-K*-0/797, *VS-M*-1/16, *VS-K*-1/20)
-- वि (तिङि चोदात्तवति पा॰ ८.१.७१, *TB*-45, *TK*-3, *AV*-1, *SB-M*-424, *SB-K*-339, *VS-M*-2, *VS-K*-2, *MS*-130)
-- वि᳓ध्यन्ति (*TS*-1, *SB-M*-2, *SB-K*-1, *MS*-1)
-- पा᳓त्रेषु (*MS*-3/64, *TS*-1/34, *RV*-0/13, *TB*-0/12, *AV*-2/26, *SB-M*-2/75, *SB-K*-2/60, *VS-M*-1/6, *VS-K*-1/6)
-- पि᳓बतः (*MS*-1/12, *TS*-1/5, *RV*-1/22, *TB*-0/3, *AV*-0/1, *SB-M*-0/4, *SB-K*-0/4, *VS-M*-1, *VS-K*-1/2)
-- ज᳓नान् (*MS*-2/62, *TS*-2/35, *RV*-30/298, *TB*-4/27, *AV*-18/92, *SB-M*-1/26, *SB-K*-1/26, *VS-M*-3/27, *VS-K*-4/27)
-- ते᳓षाम् (*MS*-68/5550, *TS*-52/4761, *RV*-26/3136, *TB*-18/2709, *TK*-1/363, *AV*-40/3165, *SB-M*-137/20457, *SB-K*-115/20018, *VS-M*-21/780, *VS-K*-18/660)
-- सहस्र-योजने᳓ (*MS*-10, *TS*-2, *SB-M*-3/5, *SB-K*-3/5, *VS-M*-10, *VS-K*-10)
-- अ᳓व (*MS*-474, *TS*-497, *RV*-217, *TB*-363, *TK*-2, *AV*-114, *SB-M*-594, *SB-K*-561, *VS-M*-42, *VS-K*-39)
-- ध᳓न्वानि (*MS*-10/20, *TS*-2/13, *RV*-7/33, *TB*-0/1, *AV*-1/14, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-10/18, *VS-K*-10/18)
-- तन्मसि (*MS*-10, *TS*-2, *VS-M*-10, *VS-K*-10)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -1661,7 +1609,7 @@ at a thousand leagues away we unstring their bows.
 - सहस्र-योजने᳓ (*MS*-10, *TS*-2, *SB-M*-3/5, *SB-K*-3/5, *VS-M*-10, *VS-K*-10)
 - अ᳓व (*MS*-474, *TS*-497, *RV*-217, *TB*-363, *TK*-2, *AV*-114, *SB-M*-594, *SB-K*-561, *VS-M*-42, *VS-K*-39)
 - ध᳓न्वानि (*MS*-10/20, *TS*-2/13, *RV*-7/33, *TB*-0/1, *AV*-1/14, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-10/18, *VS-K*-10/18)
-- तन्मसि (*MS*-10, *TS*-2, *VS-M*-10, *VS-K*-10)
+- तन्मसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-10, *TS*-2, *VS-M*-10, *VS-K*-10)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -1751,14 +1699,6 @@ at a thousand leagues away we unstring their bows.
 
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-ये᳓ तीर्था᳓नि प्रच᳓रन्ति  
-सृका᳓वन्तो+++(=छुरिकावन्तः)+++ निषङ्गि᳓णः+++(=खड्गयुक्ताः)+++ ।
-ते᳓षाँ सहस्र-योजने᳓ **ऽव**  
-ध᳓न्वानि **तन्मसि** ।
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -1766,6 +1706,9 @@ at a thousand leagues away we unstring their bows.
 अथ नवमीमाह— ये तीर्थानिति।
 </details>
 </details>
+
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/09_ye_tIrthAni_pracharanti.md">
+</div>
 
 <div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/61_ye_tIrthAni.md">
 
@@ -1834,7 +1777,7 @@ at a thousand leagues away we unstring their bows.
 - सहस्र-योजने᳓ (*MS*-10, *TS*-2, *SB-M*-3/5, *SB-K*-3/5, *VS-M*-10, *VS-K*-10)
 - अ᳓व (*MS*-474, *TS*-497, *RV*-217, *TB*-363, *TK*-2, *AV*-114, *SB-M*-594, *SB-K*-561, *VS-M*-42, *VS-K*-39)
 - ध᳓न्वानि (*MS*-10/20, *TS*-2/13, *RV*-7/33, *TB*-0/1, *AV*-1/14, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-10/18, *VS-K*-10/18)
-- तन्मसि (*MS*-10, *TS*-2, *VS-M*-10, *VS-K*-10)
+- तन्मसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-10, *TS*-2, *VS-M*-10, *VS-K*-10)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -2018,30 +1961,12 @@ at a thousand leagues away we unstring their bows.
 - दि᳓शः (*TS*-66, *RV*-10, *TB*-41, *TK*-8, *AV*-36, *SB-M*-206, *SB-K*-196, *VS-M*-24, *VS-K*-24, *KS*-14)
 - रुद्रा᳓ (*TS*-2/164, *RV*-2/101, *TB*-1/79, *TK*-0/2, *AV*-11/44, *SB-M*-4/114, *SB-K*-2/120, *VS-M*-1/54, *VS-K*-1/60, *KS*-4/58)
 - वि (तिङि चोदात्तवति पा॰ ८.१.७१, *TB*-45, *TK*-3, *AV*-1, *SB-M*-424, *SB-K*-339, *VS-M*-2, *VS-K*-2, *KS*-33)
-- तस्थिरे᳓ (*KS*-1, मूल-पाठः)
+- तस्थिरे᳓ (यद्वृत्तान्नित्यम्, पा॰ ८.१.६६, *TS*-1, *VS-M*-1, *KS*-1)
 - ते᳓षाम् (*TS*-52/4763, *RV*-26/3136, *TB*-18/2709, *TK*-1/363, *AV*-40/3165, *SB-M*-137/20457, *SB-K*-115/20018, *VS-M*-21/768, *VS-K*-18/624, *KS*-18/1225)
 - सहस्र-योजने᳓ (*TS*-2, *SB-M*-3/5, *SB-K*-3/5, *VS-M*-10, *VS-K*-10, *KS*-10)
 - अ᳓व (*TS*-497, *RV*-217, *TB*-363, *TK*-2, *AV*-114, *SB-M*-594, *SB-K*-561, *VS-M*-42, *VS-K*-38, *KS*-111)
 - ध᳓न्वानि (*TS*-2/13, *RV*-7/33, *TB*-0/1, *AV*-1/14, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-10/18, *VS-K*-10/18, *KS*-11/14)
-- तन्मसि (*TS*-2, *VS-M*-10, *VS-K*-10, *KS*-10)
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-- यः᳓ (*MS*-852/3763, *TS*-687/3385, *RV*-1038/4011, *TB*-503/1735, *TK*-123/227, *AV*-928/3120, *SB-M*-1906/8327, *SB-K*-1905/8438, *VS-M*-146/651, *VS-K*-116/609)
-- एता᳓वन्तः (*MS*-2/3, *TS*-13/15, *RV*-0/1, *TB*-5/7, *SB-M*-6/10, *SB-K*-8/13, *VS-M*-1, *VS-K*-1)
-- वा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-211, *TS*-155, *RV*-323, *TB*-73, *TK*-10, *AV*-148, *SB-M*-933, *SB-K*-986, *VS-M*-34, *VS-K*-36)
-- भू᳓यांसः (*MS*-5/6, *TS*-8, *TB*-1/2, *AV*-1, *SB-M*-5/9, *SB-K*-6/9, *VS-M*-1, *VS-K*-1)
-- वा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-211, *TS*-155, *RV*-323, *TB*-73, *TK*-10, *AV*-148, *SB-M*-933, *SB-K*-986, *VS-M*-34, *VS-K*-36)
-- दि᳓शः (*MS*-70, *TS*-66, *RV*-10, *TB*-41, *TK*-8, *AV*-36, *SB-M*-206, *SB-K*-196, *VS-M*-24, *VS-K*-25)
-- रुद्रा᳓ (*MS*-7/175, *TS*-2/163, *RV*-2/101, *TB*-1/79, *TK*-0/2, *AV*-11/44, *SB-M*-4/114, *SB-K*-2/120, *VS-M*-1/54, *VS-K*-1/60)
-- वि (तिङि चोदात्तवति पा॰ ८.१.७१, *TB*-45, *TK*-3, *AV*-1, *SB-M*-424, *SB-K*-339, *VS-M*-2, *VS-K*-2, *MS*-130)
-- तस्थिरे᳓ (*MS*-1, मूल-पाठः)
-- ते᳓षाम् (*MS*-68/5550, *TS*-52/4761, *RV*-26/3136, *TB*-18/2709, *TK*-1/363, *AV*-40/3165, *SB-M*-137/20457, *SB-K*-115/20018, *VS-M*-21/780, *VS-K*-18/660)
-- सहस्र-योजने᳓ (*MS*-10, *TS*-2, *SB-M*-3/5, *SB-K*-3/5, *VS-M*-10, *VS-K*-10)
-- अ᳓व (*MS*-474, *TS*-497, *RV*-217, *TB*-363, *TK*-2, *AV*-114, *SB-M*-594, *SB-K*-561, *VS-M*-42, *VS-K*-39)
-- ध᳓न्वानि (*MS*-10/20, *TS*-2/13, *RV*-7/33, *TB*-0/1, *AV*-1/14, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-10/18, *VS-K*-10/18)
-- तन्मसि (*MS*-10, *TS*-2, *VS-M*-10, *VS-K*-10)
+- तन्मसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *VS-M*-10, *VS-K*-10, *KS*-10)
 </details>
 
 <details><summary>उवट-टीका</summary>

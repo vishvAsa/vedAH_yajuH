@@ -18,7 +18,7 @@ title = "०७ चातुर्मास्येषु शुनासीर
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ ऐन्द्राग्नन्</summary>
 
 ऐन्द्राग्न᳓न् द्वा᳓दशकपालव्ँ, वैश्वदेव᳓ञ् चरु᳓म् …   
 </details>
@@ -51,7 +51,7 @@ title = "०७ चातुर्मास्येषु शुनासीर
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ इन्द्राय</summary>
 
 इ᳓न्द्राय शुनासी᳓राय पुरोडा᳓शन् द्वा᳓दशकपालम्  +++(निर्वपति)+++ ।
 </details>
@@ -79,7 +79,7 @@ a cake on twelve potsherds to Indra Śunasira,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ वायव्यम् पयस्,</summary>
 
 वायव्य᳙म् प᳓यस्, सौर्य᳓म् ए᳓ककपालम्   +++(निर्वपति)+++   
 द्वादशगवँ᳓ सी᳓रन्+++(=हलम्)+++ द᳓क्षिणा।
@@ -120,7 +120,7 @@ the sacrificial fee is a plough for twelve oxen.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ आग्नेयम्</summary>
 
 आग्नेय᳓म् अष्टा᳓कपालन् नि᳓र्वपति  ।   
 </details>
@@ -143,7 +143,7 @@ To Agni he offers on eight potsherds,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ रौद्रङ्</summary>
 
 रौद्र᳓ङ् गावीधुक᳓ञ्+++(=तृण-तण्डुलं)+++ चरु᳓म्  +++(निर्वपति)+++   ।  
 </details>
@@ -171,7 +171,7 @@ to Rudra an oblation of Gavidhuka,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ ऐन्द्रन् दधि</summary>
 
 ऐन्द्र᳓न् द᳓धि  ।  
 </details>
@@ -199,7 +199,7 @@ to Indra curds,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ वारुणय्ँ यवमयञ्</summary>
 
 वारुणय्ँ᳓ यवम᳓यञ् चरु᳓म्   +++(निर्वपति)+++   ।  
 वहि᳓नी धेनु᳓र् द᳓क्षिणा ।
@@ -425,7 +425,7 @@ that sit above, led by Brhaspati; that slay the Raksases; may they protect us, m
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ समूढँ रक्षः</summary>
 
 स᳓मूढँ र᳓क्षः ।  
 स᳓न्दग्धँ र᳓क्षः ।   
@@ -460,7 +460,7 @@ The Raksases are collected, the Raksases are burnt up;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ इदम् अहँ</summary>
 
 इद᳓म् अहँ᳓ र᳓क्षोऽभि᳓ स᳓न्दहामि ।  
 </details>
@@ -568,7 +568,7 @@ Savitr, Varuna, Brhaspati, the worshipful, the slayer of Raksases, hail!
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० प्रष्टिवाही रथो</summary>
 
 प्रष्टि+++(=त्र्यश्व)+++-वाही᳓ र᳓थो द᳓क्षिणा ।
 </details>
@@ -660,7 +660,7 @@ ______________
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ ‌… रक्षसो</summary>
 
 ‌… र᳓क्षसो वध᳓ञ् जुहोमि ।
 </details>
@@ -696,7 +696,7 @@ I offer (for) the death of the Raksases;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ हतँ रक्षः</summary>
 
 हतँ᳓ र᳓क्षः ।
 </details>
@@ -727,7 +727,7 @@ the Raksases are slain
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ अवधिष्म रक्षः</summary>
 
 अ᳓वधिष्म र᳓क्षः ।  
 </details>
@@ -755,7 +755,7 @@ we have killed the Raksases.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ यद् वस्ते</summary>
 
 य᳓द् व᳓स्ते+++(=परिधत्ते)+++ त᳓द् द᳓क्षिणा ॥ [13]
 </details>

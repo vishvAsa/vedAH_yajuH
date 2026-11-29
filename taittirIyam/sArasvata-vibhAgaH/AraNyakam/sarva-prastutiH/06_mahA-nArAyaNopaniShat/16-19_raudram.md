@@ -17,7 +17,7 @@ title = "१६-१९ रौद्रम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ सर्वो वै</summary>
 
 स᳓र्वो+++(→आपः)+++ वै᳓ रुद्र᳓स्, त᳓स्मै रुद्रा᳓य न᳓मो अस्तु ।  
 </details>
@@ -75,7 +75,7 @@ All is Rudra; may salutation be to that Rudra;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ पुरुषो वै</summary>
 
 पु᳓रुषो वै᳓ रुद्र᳓स् स᳓न् महो᳓, +++(तस्मै)+++ न᳓मो न᳓मः ।  
 </details>
@@ -124,7 +124,7 @@ Rudra is Purusa (Person) the mighty being: salutation, salutation (to him);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (1/17 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ विश्वं भूतम् (1/17 व्यत्यस्त-स्वराः)</summary>
 
 वि᳓श्वं भूतं᳓ भु᳓वनञ् चित्रं᳓  
 बहुधा᳓ जात᳓ञ् जा᳓यमानञ् च य᳓त् ।  
@@ -199,7 +199,7 @@ whatever is all, matter, world, wonderful, various born, to be born; that all is
 
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ सर्वो ह्येष</summary>
 
 स᳓र्वो ह्ये᳙ष रुद्र᳓स्  
 त᳓स्मै रुद्रा᳓य न᳓मो अस्तु । (32)
@@ -239,7 +239,7 @@ whatever is all, matter, world, wonderful, various born, to be born; that all is
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (7/7 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ नमो हिरण्यबाहवे (7/7 व्यत्यस्त-स्वराः)</summary>
 
 न᳓मो हि᳓रण्यबाहवे हि᳓रण्यपतये᳓ ऽम्बिकापतय उ᳓मापतये न᳓मो न᳓मः । (33)
 </details>
@@ -293,7 +293,7 @@ Salutation to (Rudra), gold-armed one, lord of the gold, husband of Ambika, husb
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (1/12 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ यस्य (1/12 व्यत्यस्त-स्वराः)</summary>
 
 य᳓स्य वै᳓कङ्कत्यग्निहोत्रह᳓वणी [[भवति|भ᳓वति]]  
 प्र᳓तिष्ठिताः प्र᳓त्येवा᳓स्या᳓हुतयस् तिष्ठन्त्य्, अ᳓थो प्र᳓तिष्ठित्यै । (34)

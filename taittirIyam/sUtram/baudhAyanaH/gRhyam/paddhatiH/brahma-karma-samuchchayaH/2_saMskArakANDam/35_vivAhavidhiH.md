@@ -1,6 +1,5 @@
 +++
 title = "३५ विवाहविधिः"
-
 +++
 ॥ श्रीः ॥ अथ विधिवच्चीर्णब्रह्मचर्येण ब्रह्मचारिणा ऋष्यृणाऽपाकरणाऽनन्तरं क्रमप्राप्तदेवपित्रर्णाऽपाकरणस्य अवश्यकर्तव्यत्वात् तत्राधिकारपरिप्रापको विवाहविधिरभिधीयते ॥
 
@@ -1287,9 +1286,87 @@ title = "३५ विवाहविधिः"
 सुदर्शनधरां वन्दे सभां विष्णोरिवाकृतिम् ॥  
 विद्वन्नदीव्रातसहस्रपूर्णं तथा सहस्रप्रभुरत्नपूर्णम् ।  
 वेदान्तवाक्यार्थतरङ्गलोलं सभासमुद्रं प्रणमामि मूर्ध्ना ॥ 
->
-> ॐ यूयं गावो मे दयथा कृशंचित् ॥ अश्लीलं चित्कृणुथा सुप्रतीकम् ॥ भद्रं गृहं कृणुथ भद्रवाचः ॥ बृहद्वो वय उच्यते सभासु ॥ नमः सदसे ॥ नमः सदसस्पतये ॥ नमः सखीनां पुरोगाणां चक्षुषे ॥ नमो दिवे ॥ नमः पृथिव्यै ॥ सप्रथ सभां में गोपाय ॥ ये च सभ्याः सभा 
-सदः ॥ तानिन्द्रियावतः कुरु ॥ सर्वमायुरुपासताम् ॥ अहेबुध्निय मन्त्रं मे गोपाय ॥ यमृषयस्त्रयिविदा विदुः ॥ ऋचः सामानि यजूँषि ॥ सा हि श्रीरमृतासताम् ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/06/028/06_yUyaM_gAvo.md">
+यूयं᳓ गावो! **मेदयथा** कृशं᳓ चिद् +++(स्वामिनम्)+++,  
+अ-श्रीरं᳓+++(=श्लीलं)+++ चित् **कृणुथा** सु-प्र᳓तीकम् +++(अङ्ग-पुष्ट्या)+++।  
+भद्रं᳓ गृहं᳓ **कृणुथ** भद्र-वाचो  
+बृह᳓द् वो व᳓य+++(=अन्नं)+++ **उच्यते** सभा᳓सु ॥
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/2/04_sphyAdyupasthAnamantrAH_vidhishcha/namas_sadase.md">
+<details><summary>सर्वा अवतारिकाः</summary>
+
+<details><summary>मूलम् (संयुक्तम्)</summary>
+
+नम॒स्सद॑से॒ नम॒स्सद॑स॒स्पत॑ये॒ नम॒स्सखी॑नाम्पुरो॒गाणा॒ञ्चक्षु॑षे॒ नमो॑ दि॒वे नमᳶ॑ पृथि॒व्यै
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न᳓मस् स᳓दसे॥  
+न᳓मस् स᳓दसस्-प᳓तये॥    
+न᳓मस् स᳓खीनाम् पुरोगा᳓णाञ् च᳓क्षुषे॥    
+न᳓मो दिवे᳓॥   
+न᳓मᳶ पृथिव्यै᳓॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Keith</summary>
+
+Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the friends who go before, homage to sky, homage to earth.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नम॒स्सद॑से  
+नम॒स्सद॑स॒स्पत॑ये    
+नम॒स्सखी॑नाम्पुरो॒गाणा॒ञ्चक्षु॑षे    
+नमो॑ दि॒वे   
+नमᳶ॑ पृथि॒व्यै
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+नमः॑ । सद॑से । नमः॑ । सद॑सः । पत॑ये । नमः॑ । सखी॑नाम् । पु॒रो॒गाणा॒मिति॑ पुरः-गाना॑म् । चक्षु॑षे । नमः॑ । दि॒वे । नमः॑ । पृ॒थि॒व्यै ।
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+'ऐन्द्रं हि देवतया सदः' इति इन्द्रः सदसस्पतिः पालयिता तस्मै नमः । 'षष्ठयाः पतिपुत्र' इति सत्वम् । सखीनां समानख्यानानामृत्विजां पुरोगाणामग्रतो गन्तृणां प्रधानानां सर्वेषामपि चक्षुषे चक्षुसथानीयाय दर्शनहेतवे सवित्रे च नमः । गतमन्यत् ॥
+</details>
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०५\ नमो\ दिवे" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/2_somayAgArambhaH/11_upasadAhutyantam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ नमो दिवे</summary>
+
+न᳓मो दिवे᳓ ।  
+न᳓मᳶ पृथिव्यै᳓ ।  
++++('द्यावापृथिवीभ्यामेव नमस्कृत्यास्मिन् लोके प्रतितिष्ठन्ति' इति ब्राह्मणम् ।)+++
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/2_gavAm-ayanAdi/1/267_sapratha_sabhAm.md">
+स᳓प्रथ सभा᳓म् मे गोपाय ।  
+ये᳓ च स᳓भ्यास् सभास᳓दः ।  
+ता᳓निन्द्रिया᳓वतᳵ कुरु ।  
+स᳓र्वम् आ᳓युर् उ᳓पासताम् ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ६५\ अहे\ बुध्निय" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/2_gavAm-ayanAdi/01_AdhAnamantrAH_pUrvaprapAThakasheShabhUtAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ६५ अहे बुध्निय</summary>
+
+अ᳓हे बुध्निय म᳓न्त्रम् मे गोपाय ।  
+य᳓म् ऋ᳓षयस् त्रैविदा᳓ विदुः᳓ ।  
+ऋ᳓चस् सा᳓मानि य᳓जूँषि ।   
+सा᳓ हि᳓ श्री᳓र् अमृ᳓ता सता᳓म् ॥26॥
+</details>
+</div>
+
+ 
 [[TODO: परिष्कायम्]]
 >
 > नास्ति सत्यात्परो धर्मः सन्तुष्टिर्नात्मजात्परा ।  

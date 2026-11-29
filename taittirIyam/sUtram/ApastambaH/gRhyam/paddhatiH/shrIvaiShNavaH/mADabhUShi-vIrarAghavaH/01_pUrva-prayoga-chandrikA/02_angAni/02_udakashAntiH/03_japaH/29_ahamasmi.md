@@ -1856,13 +1856,8 @@ Die Rede hat vier abgegrenzte Gattungen; die sind bekannt den Brahmanen, welche 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-श्रद्ध᳓याऽग्नि᳓स्स᳓मिध्यते ।  
-श्रद्ध᳓या विन्दते हविः᳓ ।   
-श्रद्धा᳓म्भ᳓गस्य मूर्ध᳓नि ।  
-व᳓चसा᳓ ऽऽवेदयामसि ।
-</details>
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_15-20_shraddhayA/01_shraddhayA-gnissamidhyate.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/151/01_shraddhayAgniH_samidhyate.md">
 <details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
@@ -1951,11 +1946,6 @@ vedayāmasi ← √vid- 2 (root)
 
 श्र॒द्धया॒ ऽग्निस् समि॑ध्यते । श्र॒द्धया॑ विन्दते ह॒विः ।  
 श्र॒द्धां भग॑स्य मू॒र्धनि॑ । वच॒साऽऽवे॑दयामसि ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-श्रत्-ध᳓या । अग्निः᳓ । स᳓म् । इध्यते । श्रत्-ध᳓या । विन्दते । हविः᳓ । श्रत्-धा᳓म् । भ᳓गस्य । मूर्ध᳓नि । व᳓चसा । अ᳓-वेदया । आ । अमसि ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -2120,6 +2110,17 @@ Durch Glauben wird das Feu'r entflammt, durch Glauben Opferguss geweiht; Auch au
 </details>
 </details>
 </div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+the fourth \[part\] of speech humans speak.  
+By faith Agni is kindled,  
+by faith the oblation is obtained.  
+Faith upon the head of Bhaga
+</details>
+</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2392,6 +2393,16 @@ O Glaube, lieb mach dieses Wort des Spenders, der noch spenden will, Mach lieb e
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+we proclaim with our speech.  
+Dear, O Faith, to the giver,  
+dear, O Faith, to one who desires to give,
+</details>
+</details>
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -2657,6 +2668,18 @@ Wie Götter der Asurenschar, der starken, schenkten ihr Vertraun, So mache du au
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+dear to the generous sacrificers—
+
+Make this \[wish\] of mine fulfilled!  
+Just as the gods placed faith  
+in the fierce asuras,
+</details>
+</details>
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -2665,7 +2688,7 @@ Wie Götter der Asurenschar, der starken, schenkten ihr Vertraun, So mache du au
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ श्रद्धां देवा</summary>
 
 श्रद्धां᳓ देवा᳓ य᳓जमाना  
 वायु᳓गोपा **उ᳓पासते** ।  
@@ -2922,6 +2945,18 @@ Den Glauben ehren andachtsvoll die Götter, die der Wind beschirmt; Der Glaube w
 </details>
 </details>
 </div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+so among the generous sacrificers  
+make our \[wish\] fulfilled!  
+The gods who sacrifice, guarded by Vāyu,  
+revere Faith.  
+Faith with the intention of the heart,
+</details>
+</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3193,6 +3228,18 @@ Den Glauben rufen Morgens wir, den Glauben in der Mittagszeit Den Glauben, wenn 
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+with faith the oblation is poured.  
+Faith we invoke in the morning,
+
+Faith around midday,  
+Faith at the setting of the sun.
+</details>
+</details>
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -3217,6 +3264,15 @@ Den Glauben rufen Morgens wir, den Glauben in der Mittagszeit Den Glauben, wenn 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_15-20_shraddhayA/07_shraddhA_devAnadhi.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Faith, inspire faith in me here!  
+Faith encompasses the gods,  
+Faith this whole world.  
+Faith, the mother of desire,  
+we magnify with an oblation.
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्र॒द्धा दे॒वानधि॑ वस्ते ।  
@@ -4154,6 +4210,15 @@ Gekommen sind die Kühe, Holdes wirkend, sie mögen ruhn im Stall, bei uns sich 
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+The cows have come and have brought good fortune;  
+let them settle in the pen and delight in us;
+</details>
+</details>
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -4541,6 +4606,13 @@ Indra schenkt Gut dem opfernden und spendenden; er theilt ihm mit und entzieht i
 **स्वं** आत्मानं **न मुषायति** न मुष्णाति ।  
 यजमानं प्रति भूयो भूयो ददानोऽपि कदाचिदपि न तिरोभवतीत्यर्थः ।  
 अस्य यजमानस्य **भूयो भूयः** पौनःपुन्येन **रयिमित्** धनमेव **वर्धयन् देवयुं** देवानात्मन इच्छन्तं यजमानं **अभिन्ने** स्वनिवासस्थाने भेदरहिते **खिल्ये** खिलीभूते यागरहितैरगम्ये निदधाति स्थापयति । स्यकीयलोक एव तं गमयतीत्यर्थः ॥
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+rich in offspring, of many forms let them be here,  
+milking many dawns for Indra.  
+Indra assists the sacrificer and the one who offers;
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4987,6 +5059,15 @@ Nicht schwinden sie und nicht verletzt ein Räuber sie, an ihre Gänge waget sic
 </details>
 
 </div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+he gives \[to him\], he does not steal what is his own;  
+increasing more and more his wealth,
+</details>
+</details>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/06/028/04_na_tA.md">
 
@@ -5533,32 +5614,6 @@ mánasā ← mánas- (nominal stem)
 
 गावः॑ । भगः॑ । गावः॑ । इन्द्रः॑ । मे॒ । अ॒च्छा॒न् । गावः॑ । सोम॑स्य । प्र॒थ॒मस्य॑ । भ॒क्षः ।  
 इ॒माः । याः । गावः॑ । सः । ज॒ना॒सः॒ । इन्द्रः॑ । इ॒च्छामि॑ । इत् । हृ॒दा । मन॑सा । चि॒त् । इन्द्र॑म् ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-- गा᳓वः (*MS*-7/149, *TS*-12/108, *RV*-98/521, *TB*-3/76, *AV*-35/195, *SB-M*-13/168, *SB-K*-16/149, *VS-M*-10/67, *VS-K*-9/67)
-- भ᳓गः (*MS*-16/33, *TS*-4/13, *RV*-63/115, *TB*-4/23, *TK*-0/1, *AV*-30/65, *SB-M*-6/23, *SB-K*-5/17, *VS-M*-8/26, *VS-K*-6/26)
-- गा᳓वः (*MS*-7/149, *TS*-12/108, *RV*-98/521, *TB*-3/76, *AV*-35/195, *SB-M*-13/168, *SB-K*-16/149, *VS-M*-10/67, *VS-K*-9/67)
-- इ᳓न्द्रः (*MS*-305/711, *TS*-179/497, *RV*-564/1345, *TB*-131/363, *TK*-5/8, *AV*-306/606, *SB-M*-291/535, *SB-K*-292/509, *VS-M*-97/392, *VS-K*-98/380)
-- मे (अनुदात्तम्, पा॰ ८.१.१८, *MS*-506, *TS*-585, *RV*-303, *TB*-152, *TK*-30, *AV*-402, *SB-M*-455, *SB-K*-434, *VS-M*-503, *VS-K*-332)
-- अच्छान् (*RV*-2)
-- गा᳓वः (*MS*-7/149, *TS*-12/108, *RV*-98/521, *TB*-3/76, *AV*-35/195, *SB-M*-13/168, *SB-K*-16/149, *VS-M*-10/67, *VS-K*-9/67)
-- सो᳓मस्य (*MS*-59/396, *TS*-38/294, *RV*-118/728, *TB*-20/198, *TK*-0/4, *AV*-26/214, *SB-M*-42/443, *SB-K*-34/436, *VS-M*-18/130, *VS-K*-17/112)
-- प्रथम᳓स्य (*MS*-2/106, *TS*-2/95, *RV*-6/170, *TB*-1/41, *TK*-0/7, *AV*-5/109, *SB-M*-1/287, *SB-K*-0/272, *VS-M*-0/38, *VS-K*-0/39)
-- भक्षः᳓ (*MS*-1/2, *TS*-3/5, *RV*-2/8, *TB*-0/3, *TK*-2, *AV*-2/7, *SB-M*-12/27, *SB-K*-12/29, *VS-M*-2/5, *VS-K*-2/5)
-- इमाः᳓ (*MS*-137/1379, *TS*-21/965, *RV*-60/1247, *TB*-8/567, *TK*-1/57, *AV*-50/1259, *SB-M*-201/5239, *SB-K*-253/5549, *VS-M*-13/319, *VS-K*-10/301)
-- या (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-15, *RV*-1, *TB*-6, *TK*-2, *SB-M*-1, *SB-K*-4, *VS-M*-4, *VS-K*-3, *MS*-6)
-- गा᳓वः (*MS*-7/149, *TS*-12/108, *RV*-98/521, *TB*-3/76, *AV*-35/195, *SB-M*-13/168, *SB-K*-16/149, *VS-M*-10/67, *VS-K*-9/67)
-- सः᳓ (*MS*-784/5550, *TS*-766/4761, *RV*-1037/3136, *TB*-543/2709, *TK*-81/363, *AV*-689/3165, *SB-M*-3863/20457, *SB-K*-4217/20018, *VS-M*-123/780, *VS-K*-101/660)
-- जनासः (*TS*-1, *RV*-19, *AV*-19)
-- इ᳓न्द्रः (*MS*-305/711, *TS*-179/497, *RV*-564/1345, *TB*-131/363, *TK*-5/8, *AV*-306/606, *SB-M*-291/535, *SB-K*-292/509, *VS-M*-97/392, *VS-K*-98/380)
-- इच्छा᳓मि (*RV*-1, *AV*-1)
-- इ᳓त् (*MS*-88, *TS*-1, *RV*-809, *TB*-30, *TK*-5, *AV*-245, *SB-M*-87, *SB-K*-94, *VS-M*-61, *VS-K*-50)
-- हृदा᳓ (*MS*-10/19, *TS*-6/16, *RV*-21/65, *TB*-4/5, *AV*-6/40, *SB-M*-1/9, *SB-K*-1/11, *VS-M*-4/10, *VS-K*-3/6)
-- म᳓नसा (*MS*-63/147, *TS*-58/141, *RV*-116/238, *TB*-42/72, *TK*-2/17, *AV*-59/161, *SB-M*-91/343, *SB-K*-70/312, *VS-M*-30/86, *VS-K*-30/78)
-- चित् (अनुदात्तम्, पा॰ ८.१.१८, *MS*-46, *TS*-32, *RV*-690, *TB*-10, *TK*-3, *AV*-96, *SB-M*-77, *SB-K*-106, *VS-M*-28, *VS-K*-26)
-- इ᳓न्द्रम् (*MS*-118/711, *TS*-101/497, *RV*-359/1345, *TB*-110/363, *TK*-1/8, *AV*-125/606, *SB-M*-47/535, *SB-K*-38/509, *VS-M*-98/392, *VS-K*-100/380)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -6207,6 +6262,17 @@ Ihr Kühe machet fett sogar den magern, den hässlichen auch macht ihr schön vo
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+You, O cows, make even the lean fat;  
+you make even the uncomely handsome;  
+you make the house auspicious, O auspicious-voiced ones;  
+exalted is your renown declared in assemblies.
+</details>
+</details>
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -6578,6 +6644,17 @@ An Kälbern reich, abweidend schöne Wiesen, an guter Tränke reines Wasser trin
 
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Rich in offspring, grazing on good pasture,  
+drinking pure waters at a good drinking-place,  
+let no thief master you, nor evil-speaker;  
+let Rudra's weapon pass you by.
+</details>
+</details>
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -6903,6 +6980,17 @@ Es werde diese Zumischung dieser Milch zugefüllt, und dem Samen des Stieres [de
 </details>
 
 </div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+This contact,  
+let it be joined to these cows,  
+to the semen of the bull,  
+to your heroic power, O Indra.
+</details>
+</details>
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

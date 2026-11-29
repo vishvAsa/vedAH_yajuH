@@ -10,7 +10,7 @@ title = "०७ यश् छन्दसाम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ यश् छन्दसाम्</summary>
 
 +++(ॐकारः→)+++ य᳓श् छ᳓न्दसाम् ऋषभो᳓ विश्व᳓रूपः।  
 छ᳓न्दोभ्यो᳓ ऽध्यमृ᳓तात् संबभू᳓व।  
@@ -72,7 +72,7 @@ Who is the bull (pre-eminent) in the vedic chants (chandas), (who) is the all-fo
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ शरीरं मे</summary>
 
 श᳓रीरं मे वि᳓चर्षणम्।  
 जिह्वा᳓ मे म᳓धुमत्तमा।  
@@ -120,7 +120,7 @@ May my body be able, my tongue sweetest; may I hear abundantly with ears.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (6/12 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ ब्रह्मणः (6/12 व्यत्यस्त-स्वराः)</summary>
 
 ब्र᳓ह्मणः [[कोशो᳙ऽसि|को᳓शोऽसि]] [[मेध᳓या᳓|मेध᳓या]] [[पिहितः|पि᳓हितः]]।  
 श्रुतं᳓ मे गोपाय।  

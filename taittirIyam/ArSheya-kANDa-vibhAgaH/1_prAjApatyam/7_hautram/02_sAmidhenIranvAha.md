@@ -108,19 +108,6 @@ sumnayúḥ ← sumnayú- (nominal stem)
 दे॒वान् । जि॒गा॒ति॒ । सु॒म्न॒युः ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
-
-- प्र᳓ (*TS*-780, *RV*-1193, *TB*-401, *TK*-34, *AV*-568, *SB-M*-1530, *SB-K*-1602, *VS-M*-203, *VS-K*-182, *KS*-205)
-- वः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-190, *RV*-565, *TB*-51, *TK*-6, *AV*-273, *SB-M*-143, *SB-K*-148, *VS-M*-114, *VS-K*-68, *KS*-122)
-- वा᳓जाः (*TS*-9/92, *RV*-13/350, *TB*-0/35, *TK*-0/1, *AV*-2/49, *SB-M*-9/73, *SB-K*-8/71, *VS-M*-3/69, *VS-K*-2/67, *KS*-2/53)
-- अभि᳓-द्यवः (*TS*-1/2, *RV*-10/15, *AV*-0/2, *SB-M*-5, *SB-K*-4, *KS*-0/1)
-- हवि᳓ष्मन्तः (*TS*-3, *RV*-18/20, *TB*-2, *AV*-2/4, *SB-M*-5/6, *SB-K*-5, *VS-M*-1, *VS-K*-1, *KS*-1)
-- घृता᳓च्या (*TS*-0/8, *RV*-1/18, *TB*-0/6, *AV*-0/4, *SB-M*-3/12, *SB-K*-2/12, *VS-M*-0/8, *VS-K*-0/7, *KS*-0/4)
-- देवा᳓न् (*TS*-95/1025, *RV*-193/1342, *TB*-46/582, *TK*-4/32, *AV*-48/707, *SB-M*-185/2031, *SB-K*-183/1945, *VS-M*-29/517, *VS-K*-26/498, *KS*-26/317)
-- जिगाति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-16, *SB-M*-2, *SB-K*-1)
-- सुम्न-युः᳓ (*TS*-1/2, *RV*-4/5, *AV*-1/2, *SB-M*-3/4, *SB-K*-2/3, *VS-M*-0/1, *VS-K*-0/1, *KS*-0/1)
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *pra*
@@ -1013,6 +1000,16 @@ Dich, Angiras, verherrlichen mit Brennholz und mit Butter wir, Erstrahle hell, o
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+sit down as Hotṛ upon the strew.  
+As such, O Aṅgiras, with firesticks  
+and with ghee we magnify you;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स᳓ नᳶ पृथु᳓श् श्रवा᳓य्यम् ॥2॥  
@@ -1021,6 +1018,14 @@ Dich, Angiras, verherrlichen mit Brennholz und mit Butter wir, Erstrahle hell, o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+glow greatly, O youngest one!  
+May he \[bring\] us broad, renowned \[wealth\].
+
+Toward \[us\], O god, you strive to win
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1136,6 +1141,16 @@ Meet to be lauded and adored, showing in beauty through the= dark, Agni the Bull
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+great, heroic power, O Agni.  
+Worthy of worship, to be reverenced, shining  
+through the darknesses, lovely to behold.
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वृ᳓षो अग्नि᳓स् स᳓मिध्यते ।  
@@ -1166,11 +1181,6 @@ Agni is kindled as a Bull, like a horse bearer of the Gods; Men with oblations w
 <details><summary>पदपाठः</summary>
 
 वृषो॒ इति॑। अ॒ग्निः। सम्। इ॒ध्य॒ते॒। अश्वः॑। न। दे॒व॒ऽवाह॑नः। तम्। ह॒विष्म॑न्तः। ई॒ल॒ते॒। १०२.२।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-वृ᳓षो । अग्निः᳓ । स᳓म् । इध्यते । अ᳓श्वः । न᳓ । देव-वा᳓हनः । त᳓म् । हवि᳓ष्मन्तः । ईडते ।
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -1220,6 +1230,16 @@ Agni is kindled as a Bull, like a horse bearer of the Gods; Men with oblations w
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Agni, the bull, is kindled together;  
+the bull Agni is kindled,  
+like a horse that bears the gods;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 वृ᳓षणन् त्वा वयव्ँ᳓ वृ᳓षन् ।  
@@ -1228,6 +1248,13 @@ Agni is kindled as a Bull, like a horse bearer of the Gods; Men with oblations w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+those possessing oblations praise him.  
+You, the bull, O bull,  
+we, bulls, would kindle.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1267,6 +1294,14 @@ Agni is kindled as a Bull, like a horse bearer of the Gods; Men with oblations w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Agni, shining greatly!  
+Agni the messenger we choose,  
+the Hotṛ who knows all,  
+the one of good wisdom for this sacrifice.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1376,11 +1411,6 @@ tám ← sá- ~ tá- (pronoun)
 
 स॒म्ऽइ॒ध्यमा॑नः । अ॒ध्व॒रे । अ॒ग्निः । पा॒व॒कः । ईड्यः॑ ।  
 शो॒चिःऽके॑शः । तम् । ई॒म॒हे॒ ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-सम्-इध्य᳓मानः । अध्वरे᳓ । अग्निः᳓ । पावकः᳓ । ई᳓ड्यः । शोचिः᳓-केशः । त᳓म् । ईमहे ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1558,6 +1588,16 @@ Der helle Agni wird entflammt, beim Opferfest des Preises werth, Den flammenhaar
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Being kindled at the sacrificial rite,  
+Agni, the purifier, worthy of worship,  
+with hair of flame, him we beseech.
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स᳓मिद्धो अग्न आहुत ।  
@@ -1642,11 +1682,6 @@ tvám ← tvám (pronoun)
 
 सम्ऽइ॑द्धः । अ॒ग्ने॒ । आ॒ऽहु॒त॒ । दे॒वान् । य॒क्षि॒ । सु॒ऽअ॒ध्व॒र॒ ।  
 त्वम् । हि । ह॒व्य॒ऽवाट् । असि॑ ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-स᳓म्-इद्धः । अग्ने । आ-हुत । देवा᳓न् । यक्षि । स्वध्वर । त्व᳓म् । हि᳓ । हव्य-वा᳓ट् । अ᳓सि ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1841,6 +1876,16 @@ Entflammt, o Agni, opferreich, die Götter ehr beopferter; Du bist's ja, der die
 </details>
 </details>
 </div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Kindled, O Agni, invoked with oblation,  
+sacrifice to the gods, O you of noble rite;  
+for you are the bearer of oblations.
+</details>
+</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2117,6 +2162,16 @@ Begiesst den Agni und beschenkt bei vorgeschrittner Feier ihn, Zum Opferfahrer w
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Offer oblation, pay worship  
+to Agni as the sacrificial rite proceeds;  
+choose the bearer of oblations.
+</details>
+</details>
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>भास्करोक्त-विनियोगः</summary>
@@ -2237,11 +2292,6 @@ yūyám ← tvám (pronoun)
 
 त्वम् । वरु॑णः । उ॒त । मि॒त्रः । अ॒ग्ने॒ । त्वाम् । व॒र्ध॒न्ति॒ । म॒तिऽभिः॑ । वसि॑ष्ठाः ।  
 त्वे इति॑ । वसु॑ । सु॒ऽस॒ण॒नानि॑ । स॒न्तु॒ । यू॒यम् । पा॒त॒ । स्व॒स्तिऽभिः॑ । सदा॑ । नः॒ ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-त्व᳓म् । व᳓रुणः । उत᳓ । मित्रः᳓ । अग्ने । त्वा᳓म् । वर्धन्ति । मति᳓भिः । व᳓सिष्ठाः । त्वे᳓ । व᳓सु । सु-षणना᳓नि । सन्तु । यूय᳓म् । पात । स्वस्ति᳓भिः । स᳓दा । नः ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -2487,5 +2537,16 @@ Tы – Варуна, а также Митра, о Агни.
 </details>
 </details>
 </div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+You are Varuṇa and Mitra, O Agni;  
+the Vasiṣṭhas magnify you with prayers.  
+In you let there be treasures easily gained;  
+do you \[gods\] always protect us with blessings!
+</details>
+</details>
 </details>
 </div>

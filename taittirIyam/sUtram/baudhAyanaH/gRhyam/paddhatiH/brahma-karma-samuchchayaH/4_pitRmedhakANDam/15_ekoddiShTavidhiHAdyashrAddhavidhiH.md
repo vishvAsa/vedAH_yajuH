@@ -1,6 +1,5 @@
 +++
 title = "१५ एकोद्दिष्टविधिः(आद्यश्राद्धविधिः)"
-
 +++
 ## एकोदिष्टविधिः 
 
@@ -145,13 +144,25 @@ title = "१५ एकोद्दिष्टविधिः(आद्यश्
 
 इति ॥ तस्मिन्यत्किञ्चिदापतितं स्यात्तदङ्गुष्ठेन महानाम्न्या चोपसङ्गृह्यमां दिशं निरस्यति – 
 
-> अवेष्टा दन्दशूका निरस्तं नमुचेः शिरः
-[[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:०३|०४)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/8_rAjasUyAdi/14_rAjasUyAbhiShekAdimantrAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ अवेष्टा</summary>
+
+अ᳓वेष्टा+++(←यज्)+++ दन्दशू᳓काः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ निरस्तन्</summary>
+
+नि᳓रस्तन् न᳓मुचेश् शि᳓रः  ॥
+</details>
+</div>
 
 इति ॥ अप उपस्पृश्य पुनरेवाऽभिमृशति-
 
-> शन्नो देवीरभिष्टये॰ स्रवन्तु नः
-[[TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/2_gavAm-ayanAdi/1/06_shan_no.md">
+श᳓न् नो देवी᳓र् अभि᳓ष्टये ।  
+आ᳓पो भवन्तु पीत᳓ये ।  
+शय्ँ᳓यो᳓र् अभि᳓ स्रवन्तु नः ।
+</div>
 
 इति ॥ अथैनद्गन्धपुष्पैरभ्यर्च्य दक्षिणाग्रैर्दर्भैः प्रतिच्छाद्य भोजनस्थानेष्वासनेषु ससिकततिलान्सम्प्रकिरति-
 

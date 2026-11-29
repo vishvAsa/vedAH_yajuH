@@ -29,7 +29,7 @@ ________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ अग्नेर्</summary>
 
 अग्ने᳓र् आतिथ्य᳓म् असि,
 </details>
@@ -72,7 +72,7 @@ Thou art the hospitality of Agni.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ विष्णवे त्वा</summary>
 
 +++(सर्वदेवतात्मने)+++ वि᳓ष्णवे त्वा +++(निर्वपामि)+++ ।  
 +++(सर्वदेवतात्मनो विष्णोर् अंशभूता एते अग्न्य्-आदयो राज्ञि गृहम् आगते आगता भवन्ति । 'यावद्भिर् वै राजानुचरैर् आगच्छति सर्वेभ्यो वै तेभ्य आतिथ्यं क्रियते' इति ब्राह्मणम्।)+++
@@ -102,7 +102,7 @@ For Visnu thee!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ सोमस्याऽऽतिथ्यम्</summary>
 
 सो᳓मस्याऽऽतिथ्य᳓म् असि,
 </details>
@@ -137,7 +137,7 @@ Thou art the hospitality of Soma.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ विष्णवे त्वा</summary>
 
 +++(सर्वदेवतात्मने)+++ वि᳓ष्णवे त्वा᳓ +++(निर्वपामि)+++  ।
 </details>
@@ -160,7 +160,7 @@ For Visnu thee!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ अतिथेर्</summary>
 
 अ᳓तिथेर्+++(=अतनशीलस्य [सुर्यस्य वायोर् वा])+++ आतिथ्य᳓मसि,
 </details>
@@ -193,7 +193,7 @@ Thou art the hospitality of the stranger.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ विष्णवे</summary>
 
 +++(सर्वदेवतात्मने)+++ वि᳓ष्णवे त्वाऽग्न᳓ये त्वा +++(निर्वपामि)+++  ।
 </details>
@@ -216,7 +216,7 @@ For Visnu thee!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ रायस्पोषदाव्न्ने</summary>
 
 रायस्-पोषदा᳓व्न्ने +++(ऽग्नये)+++ +++(तदात्मने)+++ वि᳓ष्णवे +++(च)+++ त्वा +++(निर्वपामि)+++ ।
 </details>
@@ -249,7 +249,7 @@ For Agni thee, giver of wealth, for Visnu thee;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ श्येनाय त्वा</summary>
 
 श्येना᳓य त्वा सोमभृ᳓ते वि᳓ष्णवे +++(च)+++ त्वा +++(निर्वपामि)+++।
 </details>
@@ -423,7 +423,7 @@ ________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ या ते</summary>
 
 +++(हे सोम)+++ या᳓ ते धा᳓मानि हवि᳓षा य᳓जन्ति  
 ता᳓ ते वि᳓श्वा परि-भू᳓र् अस्तु यज्ञ᳓म्+++(स्य)+++ ।
@@ -526,7 +526,7 @@ men!'
 - सु-वी᳓रः (*TS*-9/26, *RV*-16/92, *TB*-1/13, *AV*-7/22, *SB-K*-6/7, *VS-M*-5/12, *VS-K*-5/12, *KS*-3/13, *MS*-6/20)
 - अ᳓वीर-हा (*TS*-1/3, *RV*-1, *AV*-2, *SB-K*-1/2, *VS-M*-1/3, *VS-K*-0/1, *KS*-1)
 - प्र᳓चरा (*SB-K*-1, *VS-K*-1, *KS*-1, *MS*-1)
-- सोम᳓ (*TS*-3/5, *RV*-0/1, *SB-K*-9/10, *VS-M*-1/2, *VS-K*-0/1, *KS*-0/1, *MS*-0/2, *MW*)
+- सोम (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-3/5, *RV*-0/1, *SB-K*-9/10, *VS-M*-1/2, *VS-K*-0/1, *KS*-0/1, *MS*-0/2, *MW*)
 - दु᳓र्यान् (*TS*-4/10, *RV*-2/9, *TB*-0/1, *AV*-1, *SB-K*-1/4, *VS-K*-1/2, *KS*-1, *MS*-1/4)
 - इ᳓ति (*Whitney*, *TS*-1796, *AV*-1303, *TB*-1138, *RV*-83, *TK*-117, *VS-M*-2, *KS*-159, *MS*-1797)
 </details>
@@ -676,7 +676,7 @@ Sit on the seat of Aditi.
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० अदित्यास् सदो</summary>
 
 अदि᳓त्यास् सदो᳓ ऽस्य्,  
 अदि᳓त्यास् सद᳓ आ᳓ सीद ॥ [18]
@@ -724,7 +724,7 @@ ________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ वरुणोऽसि</summary>
 
 +++(तादात्म्येनाऽधुना)+++ व᳓रुणोऽसि धृत᳓व्रतो, वारुण᳓म् असि ।  
 +++('वरुणो वा एष यजमानमभ्यैति यत्क्रीतस्सोम उपनद्धः' इति ब्राह्मणम् ।)+++
@@ -773,7 +773,7 @@ ________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ शय्ँ योर्</summary>
 
 शय्ँ+++(=शमनम्)+++ यो᳓र्+++(=बन्धनाद्)+++ देवा᳓नाम् ।
 </details>
@@ -815,7 +815,7 @@ ________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ सख्यान् मा</summary>
 
 सख्या᳓न् मा᳓ देवा᳓नाम् अप᳓सश्+++(=कर्मतः)+++ छित्स्महि ।
 </details>
@@ -889,7 +889,7 @@ ________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ आपतये त्वा</summary>
 
 +++(हे आज्य)+++ आ᳓पतये+++(आपतततीति→प्राणाय)+++ त्वा गृह्णामि ।
 </details>
@@ -922,7 +922,7 @@ For him who rushes on I seize thee;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ परिपतये त्वा</summary>
 
 प᳓रिपतये+++(परिपततीति→मनसे)+++ त्वा गृह्णामि।
 </details>
@@ -955,7 +955,7 @@ for him who rushes around I seize thee;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ तनूनप्त्रे त्वा</summary>
 
 त᳓नू+++(=जल)+++न᳓प्त्रे+++(=शरीरस्थायाग्नये)+++ त्वा गृह्णामि।
 </details>
@@ -988,7 +988,7 @@ for Tanunapat I seize thee;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ शाक्वराय त्वा</summary>
 
 शाक्वरा᳓य+++(=शक्त्यै)+++ त्वा गृह्णामि।
 </details>
@@ -1021,7 +1021,7 @@ for the mighty I seize thee;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ शक्मन्न्</summary>
 
 श᳓क्मन्न्+++(=शक्तेषु)+++ ओ᳓जिष्ठाय +++(प्राणाय)+++ त्वा गृह्णामि।
 </details>
@@ -1109,7 +1109,7 @@ ________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ अनाधृष्टम् असि,</summary>
 
 अ᳓नाधृष्टम् असि,   
 अनाधृष्य᳓न्, देवा᳓नाम् ओ᳓जो, ऽभिशस्ति+++(=अभिशाप)+++पाः᳓, अनभिशस्तेन्य᳓म्+++(=अभिशस्तेनाऽवेध्या)+++ +++(असि)+++।
@@ -1179,7 +1179,7 @@ ________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० अनु मे</summary>
 
 अ᳓नु मे दीक्षा᳓न् दीक्षा᳓पतिर् मन्यताम्,  
 अनु त᳓पस् त᳓पस्पतिः+++(=अग्निः [मन्यताम्])+++।
@@ -1238,7 +1238,7 @@ the lord of penance my penance.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ अञ्जसा सत्यम्</summary>
 
 अ᳓ञ्जसा+++(=ऋजुना)+++ सत्य᳓म् +++(समयं तानूनप्त्राभिमर्शनेन)+++ उ᳓प गेषम्+++(=अगच्छम्)+++।
 </details>
@@ -1261,7 +1261,7 @@ Speedily may I attain truth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ सुविते मा</summary>
 
 सुविते᳓+++(=सूताय)+++ मा धाः ॥
 </details>

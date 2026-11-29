@@ -48,8 +48,8 @@ title = "०४ अस्थि-सञ्चयनम्"
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/04_asthi-sanchayAdi/03_shItike_shItikAvati.md">
 शी᳓तिके शी᳓तिकावति  
 ह्ला᳓दुके ह्ला᳓दुकावति ।  
-मण्डूक्या᳙ [[सुसङ्गम᳓य|सुस᳓ङ्गमय]]  
-इमँ᳓ [[स्व्-अग्निँ᳓|स्व्-अ᳙ग्निँ᳓]]+++(←स्वरो युक्तः)+++ [[शम᳓य|शमय]] ।
+मण्डूक्या᳙ सुसङ्गम᳓य  
+इमँ᳓ स्व्-अ᳙ग्निँ᳓+++(←स्वरो युक्तः)+++ शमय ।
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/04_asthi-sanchayAdi/05_shante_sravantIs_tanuve.md">
@@ -271,13 +271,13 @@ title = "०४ अस्थि-सञ्चयनम्"
 अस्थिकुम्भनिधानकाले ब्राह्मणैस्सह अघमर्षणं जपेत्। 
 
 <div class="js_include" detailsPattern="विश्वास-प्रस्तुतिः.*" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_07_hiraNya-shRngam">
-<details open><summary>विश्वास-प्रस्तुतिः (1/8 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ हिरण्यशृङ्गव्ँ (1/8 व्यत्यस्त-स्वराः)</summary>
 
 हि᳓रण्यशृङ्गव्ँ व᳓रुणं **प्र᳓पद्ये**  
 तीर्थं᳓ मे **देहि** [[या᳓चितः|याचितः᳓]]+++(→स्वरः??)+++ ।
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (7/25 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ यन् मया (7/25 व्यत्यस्त-स्वराः)</summary>
 
 य᳓न् म᳓या भुक्त᳓म् असा᳓धूनां  
 पापे᳓भ्यश् च प्रतिग्रहः᳓ ।  
@@ -450,7 +450,7 @@ title = "०४ अस्थि-सञ्चयनम्"
 जघनेन कर्पूः दीर्घान् त्रीन्गर्तान्खात्वा, अश्मनः सिकताश्च प्रकीर्यायुग्मैः कुम्भजलैः पूरयित्वा तेषुज्ञातयः कनिष्ठपूर्वाः 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/03_yama-sUktam/10_ashmanvatI_revatIs.md">
-अ᳓श्मन्वती [[रेवतीस्|रेव᳓तीस्]] सँ᳓-रभध्वम्  
+अ᳓श्मन्वती रेव᳓तीस् सँ᳓-रभध्वम्  
 उ᳓त्तिष्ठत प्र᳓तरता सखायः ।  
 अ᳓त्रा जहाम ये᳓ अ᳓सन्न् अ᳓शेवाश्  
 शिवा᳓न् वय᳓म् अभि᳓ वा᳓जान् उ᳓त्तरेम । (7)
@@ -468,7 +468,7 @@ title = "०४ अस्थि-सञ्चयनम्"
 शाखे उत्क्षिप्य रज्जून् छित्वा 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/03_yama-sUktam/12_yA_rAShTrAt_pannAd.md">
-या᳓ राष्ट्रा᳓त् पन्ना᳓द् अ᳓प य᳓न्ति शा᳓खा  
+या᳓ राष्ट्रा᳓त् पन्ना᳓द् अप य᳓न्ति शा᳓खा  
 अभि᳓मृता नृप᳓तिम् इच्छ᳓मानाः ।  
 धातु᳓स् ता᳓स् स᳓र्वाः प᳓वनेन पूताः᳓  
 प्रज᳓या ऽस्मा᳓न् रय्या᳓ व᳓र्चसा सँ᳓सृजाथ ।
@@ -582,37 +582,37 @@ title = "०४ अस्थि-सञ्चयनम्"
 (अग्नये अयसे इदन्नमम)
 
 <div class="js_include" detailsPattern="विश्वास-प्रस्तुतिः.*" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/03_pashchAt_agnir_hotA">
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ अग्निर् होता</summary>
 
 अग्नि᳓र् हो᳓ता ।
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ अश्विनाऽध्वर्यू</summary>
 
 अश्वि᳓नाऽध्वर्यू᳓ ।
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ त्वष्टाऽग्नीत्</summary>
 
 त्व᳓ष्टाऽग्नी᳓त् ।
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ मित्र उपवक्ता</summary>
 
 मित्र᳓ उपवक्ता᳓ ।
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ सोमस् सोमस्य</summary>
 
 सो᳓मस् +++(वल्ली-रूपेण)+++ सो᳓मस्य **पुरो-गाः᳓** ।
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ शुक्रश्</summary>
 
 शुक्र᳓श् शुक्र᳓स्य **पुरो-गाः᳓** ।
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ श्रातास् त</summary>
 
 **श्राता᳓स्**+++(=पक्वाः)+++ त इन्द्र सो᳓माः ।  
 वा᳓तापेर्+++(←वात+आप्)+++ हवन-**श्रु᳓तस्** +++(←श्रुत् ←श्रु [त इन्द्र])+++ स्वा᳓हा ।

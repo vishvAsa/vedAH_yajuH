@@ -16,7 +16,7 @@ title = "१४ काम्या याज्यापुरोनुवाक
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ स प्रत्नवत्</summary>
 
 स᳓ प्रत्नव᳓त् ..
 </details>
@@ -57,7 +57,7 @@ Thou from of old.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ निकाव्या</summary>
 
 नि᳓का᳓व्या ..
 </details>
@@ -100,7 +100,7 @@ The wise contrivings.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ इन्द्रव्ँवो</summary>
 
 इ᳓न्द्रव्ँवो विश्व᳓तस्प᳓रि᳓ ..
 </details>
@@ -141,7 +141,7 @@ Indra on all sides.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ इन्द्रन्नरः</summary>
 
 इ᳓न्द्रन्न᳓रः ..
 </details>
@@ -184,7 +184,7 @@ Indra men.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ त्वन्नस्सोम</summary>
 
 त्व᳓न्नस्सोम विश्व᳓तो र᳓क्षा राजन्नघायतः᳓ ।
 </details>
@@ -220,7 +220,7 @@ Do thou guard us, O Soma, on all sides, O king, from him who plots evil;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ न</summary>
 
 न᳓ रिष्येत्त्वा᳓वतस्स᳓खा ।
 </details>
@@ -251,7 +251,7 @@ Lot not the friend of such as thou come to harm.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ या ते</summary>
 
 या᳓ ते धा᳓मानि दिवि᳓ या᳓ पृथिव्याय्ँ᳓ या᳓ प᳓र्वतेष्वो᳓षधीष्वप्सु᳓ ।   
 ते᳓भिर्नो वि᳓श्वैः सुम᳓ना अ᳓हेडन्रा᳓जन्त्सोम प्र᳓ति हव्या᳓ गृभाय ।
@@ -390,59 +390,6 @@ soma ← sóma- (nominal stem)
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 या । ते॒ । धामा॑नि । दि॒वि । या । पृ॒थि॒व्याम् । या । पर्व॑तेषु । ओष॑धीषु । अ॒प्स्वित्य॑प्-सु ॥ तेभिः॑ । नः॒ । विश्वैः॑ । सु॒मना॒ इति॑ सु-मनाः॑ । अहे॑डन् । राज॑न् । सो॒म॒ । प्रतीति॑ । ह॒व्या । गृ॒भा॒य॒ ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-या᳓ । ते । धा᳓मानि । दिवि᳓ । या᳓ । पृथिव्या᳓म् । या᳓ । प᳓र्वतेषु । ओ᳓षधीषु । अप्सु᳓ । ते᳓भिः । नः । वि᳓श्वैः । सु-म᳓नाः । अ᳓हेडन् । रा᳓जन् । सोम । प्र᳓ति । हव्या᳓ । गृभाय ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
-
-- या᳓ (*TS*-96/3383, *RV*-159/4011, *TB*-50/1735, *TK*-1/227, *AV*-105/3120, *SB-M*-260/8327, *SB-K*-228/8438, *VS-M*-37/639, *VS-K*-28/581, *KS*-83/818)
-- ते (अनुदात्तम्, पा॰ ८.१.१८, *TS*-541, *RV*-1280, *TB*-214, *TK*-37, *AV*-1022, *SB-M*-649, *SB-K*-719, *VS-M*-390, *VS-K*-293, *KS*-298)
-- धा᳓मानि (*TS*-12/53, *RV*-25/92, *TB*-20/31, *TK*-0/2, *AV*-3/45, *SB-M*-22/67, *SB-K*-24/71, *VS-M*-29/49, *VS-K*-23/42, *KS*-6/20)
-- दिवि᳓ (*TS*-45/270, *RV*-124/854, *TB*-25/119, *TK*-5/15, *AV*-66/340, *SB-M*-49/353, *SB-K*-48/342, *VS-M*-27/167, *VS-K*-23/172, *KS*-21/128)
-- या᳓ (*TS*-96/3383, *RV*-159/4011, *TB*-50/1735, *TK*-1/227, *AV*-105/3120, *SB-M*-260/8327, *SB-K*-228/8438, *VS-M*-37/639, *VS-K*-28/581, *KS*-83/818)
-- पृथिव्या᳓म् (*TS*-30/116, *RV*-31/139, *TB*-16/48, *TK*-6/7, *AV*-40/92, *SB-M*-64/152, *SB-K*-62/160, *VS-M*-30/91, *VS-K*-25/84, *KS*-14/50)
-- या᳓ (*TS*-96/3383, *RV*-159/4011, *TB*-50/1735, *TK*-1/227, *AV*-105/3120, *SB-M*-260/8327, *SB-K*-228/8438, *VS-M*-37/639, *VS-K*-28/581, *KS*-83/818)
-- प᳓र्वतेषु (*TS*-1/10, *RV*-9/115, *TB*-1/5, *AV*-6/43, *SB-M*-1/8, *SB-K*-1/8, *VS-M*-0/6, *VS-K*-0/7, *KS*-0/8)
-- ओ᳓षधीषु (*TS*-16/114, *RV*-19/89, *TB*-8/57, *TK*-0/2, *AV*-9/86, *SB-M*-5/93, *SB-K*-5/98, *VS-M*-5/44, *VS-K*-5/49, *KS*-7/31)
-- अप्सु᳓ (*TS*-37/319, *RV*-84/532, *TB*-21/152, *TK*-3/14, *AV*-51/324, *SB-M*-61/760, *SB-K*-58/744, *VS-M*-18/146, *VS-K*-16/122, *KS*-15/99)
-- ते᳓भिः (*TS*-6/4763, *RV*-28/3136, *TB*-3/2709, *TK*-0/363, *AV*-12/3165, *SB-M*-0/20457, *SB-K*-0/20018, *VS-M*-2/768, *VS-K*-1/624, *KS*-2/1225)
-- नः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-587, *RV*-2404, *TB*-203, *TK*-14, *AV*-1014, *SB-M*-517, *SB-K*-533, *VS-M*-428, *VS-K*-348, *KS*-252)
-- वि᳓श्वैः (*TS*-10/283, *RV*-5/1116, *TB*-4/125, *TK*-0/124, *AV*-5/353, *SB-M*-9/248, *SB-K*-9/219, *VS-M*-4/214, *VS-K*-3/214, *KS*-4/118)
-- सु-म᳓नाः (*TS*-10/16, *RV*-27, *TB*-1, *AV*-10/11, *SB-M*-0/1, *SB-K*-1, *VS-M*-9, *VS-K*-9/13, *KS*-1/3)
-- अ᳓हेडन् (*TS*-2, *RV*-2, *TB*-1, *VS-M*-1)
-- रा᳓जन् (*TS*-2, *RV*-4/8, *TB*-2/3, *AV*-1/2, *KS*-1/2)
-- सोम (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-50, *RV*-225, *TB*-24, *AV*-10, *SB-M*-19, *SB-K*-15, *VS-M*-25, *VS-K*-14, *KS*-16)
-- प्र᳓ति (*TS*-334, *RV*-247, *TB*-230, *TK*-11, *AV*-196, *SB-M*-523, *SB-K*-530, *VS-M*-1, *VS-K*-18, *KS*-58)
-- हव्या᳓ (*TS*-15/65, *RV*-44/125, *TB*-12/33, *AV*-5/30, *SB-M*-5/27, *SB-K*-5/29, *VS-M*-8/26, *VS-K*-4/23, *KS*-10/34)
-- गृभाय (*TS*-4, *RV*-12, *TB*-3, *AV*-7, *VS-M*-1, *KS*-1)
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-- या᳓ (*MS*-177/3763, *TS*-96/3385, *RV*-159/4011, *TB*-50/1735, *TK*-1/227, *AV*-105/3120, *SB-M*-260/8327, *SB-K*-228/8438, *VS-M*-37/651, *VS-K*-29/609)
-- ते (अनुदात्तम्, पा॰ ८.१.१८, *MS*-668, *TS*-541, *RV*-1280, *TB*-214, *TK*-37, *AV*-1022, *SB-M*-649, *SB-K*-719, *VS-M*-391, *VS-K*-307)
-- धा᳓मानि (*MS*-28/69, *TS*-12/53, *RV*-25/92, *TB*-20/31, *TK*-0/2, *AV*-3/45, *SB-M*-22/67, *SB-K*-24/71, *VS-M*-29/49, *VS-K*-23/45)
-- दिवि᳓ (*MW* ŚBr., *MS*-63/308, *TS*-45/270, *RV*-124/854, *TB*-25/119, *TK*-5/15, *AV*-66/340, *SB-M*-49/353, *SB-K*-48/342, *VS-M*-27/167, *VS-K*-24/179)
-- या᳓ (*MS*-177/3763, *TS*-96/3385, *RV*-159/4011, *TB*-50/1735, *TK*-1/227, *AV*-105/3120, *SB-M*-260/8327, *SB-K*-228/8438, *VS-M*-37/651, *VS-K*-29/609)
-- पृथिव्या᳓म् (*MS*-40/155, *TS*-30/116, *RV*-31/139, *TB*-16/48, *TK*-6/7, *AV*-40/92, *SB-M*-64/152, *SB-K*-62/160, *VS-M*-30/91, *VS-K*-25/85)
-- या᳓ (*MS*-177/3763, *TS*-96/3385, *RV*-159/4011, *TB*-50/1735, *TK*-1/227, *AV*-105/3120, *SB-M*-260/8327, *SB-K*-228/8438, *VS-M*-37/651, *VS-K*-29/609)
-- प᳓र्वतेषु (*MS*-3/17, *TS*-1/10, *RV*-9/115, *TB*-1/5, *AV*-6/43, *SB-M*-1/8, *SB-K*-1/8, *VS-M*-0/6, *VS-K*-0/7)
-- ओ᳓षधीषु (*MS*-25/137, *TS*-16/114, *RV*-19/89, *TB*-8/57, *TK*-0/2, *AV*-9/86, *SB-M*-5/93, *SB-K*-5/98, *VS-M*-5/44, *VS-K*-5/49)
-- अप्सु᳓ (*MS*-38/374, *TS*-37/319, *RV*-84/532, *TB*-21/152, *TK*-3/14, *AV*-51/324, *SB-M*-61/760, *SB-K*-58/744, *VS-M*-18/146, *VS-K*-16/124)
-- ते᳓भिः (*MS*-9/5550, *TS*-6/4761, *RV*-28/3136, *TB*-3/2709, *TK*-0/363, *AV*-12/3165, *SB-M*-0/20457, *SB-K*-0/20018, *VS-M*-2/780, *VS-K*-1/660)
-- नः (अनुदात्तम्, पा॰ ८.१.१८, *MS*-616, *TS*-587, *RV*-2404, *TB*-203, *TK*-14, *AV*-1014, *SB-M*-517, *SB-K*-533, *VS-M*-441, *VS-K*-382)
-- वि᳓श्वैः (*MS*-8/301, *TS*-10/283, *RV*-5/1116, *TB*-4/125, *TK*-0/124, *AV*-5/353, *SB-M*-9/248, *SB-K*-9/219, *VS-M*-4/225, *VS-K*-3/224)
-- सु-म᳓नाः (*MS*-10/14, *TS*-10/16, *RV*-27, *TB*-1, *AV*-10/11, *SB-M*-0/1, *SB-K*-1, *VS-M*-9, *VS-K*-9/13)
-- अ᳓हेडन् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *MS*-2, *TS*-2, *RV*-2, *TB*-1, *VS-M*-1)
-- रा᳓जन् (*Whitney*, *MS*-3/4, *TS*-2, *RV*-4/8, *TB*-2/3, *AV*-1/2)
-- सो᳓म (*MS*-7, *TS*-3/4, *RV*-22, *TB*-3/4, *TK*-1, *AV*-2, *SB-M*-7, *SB-K*-4, *VS-M*-3, *VS-K*-5)
-- प्र᳓ति (*MS*-265, *TS*-334, *RV*-247, *TB*-230, *TK*-11, *AV*-196, *SB-M*-523, *SB-K*-530, *VS-M*-1, *VS-K*-1)
-- हव्या᳓ (*MS*-25/81, *TS*-15/65, *RV*-44/125, *TB*-12/33, *AV*-5/30, *SB-M*-5/27, *SB-K*-5/29, *VS-M*-8/26, *VS-K*-5/27)
-- गृभाय (समानान्तर-पाठः (TS), *MS*-5, *TS*-4, *RV*-12, *TB*-3, *AV*-7, *VS-M*-1)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -714,7 +661,7 @@ In alle Stätten, die du hast im Himmel, auf Erden und in Bergen, Kräutern, Was
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ अग्नीषोमा</summary>
 
 अ᳓ग्नीषोमा स᳓वेदसा स᳓हूती वनतङ्गि᳓रः ।  
 स᳓न्देवत्रा᳓ बभूवथुः ।
@@ -802,11 +749,6 @@ sám ← sám (invariable)
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 अग्नी॑षो॒मेत्यग्नी॑-सो॒मा॒ । सवे॑द॒सेति॒ स-वे॒द॒सा॒ । सहू॑ती॒ इति॒ स-हू॒ती॒ । व॒न॒त॒म्॒ । गिरः॑ ॥ समिति॑ । दे॒व॒त्रेति॑ देव-त्रा । ब॒भू॒व॒थुः॒ ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-अ᳓ग्नी-सोमा । स᳓वेदसा । स᳓हूती । वनतम् । गि᳓रः । स᳓म् । देवत्रा᳓ । बभूवथुः ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -966,7 +908,7 @@ Zugleich gerufen, gleich an Gut seid, Agni-Soma, hold dem Lied, Zugleich seid be
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ युवम् एतानि</summary>
 
 युव᳓म् [51]  एता᳓नि दिवि᳓ रोचना᳓न्यग्नि᳓श्च सोम स᳓क्रतू अधत्तम् ।
 </details>
@@ -1000,7 +942,7 @@ Ye [1], O Agni and Soma, with common inspiration, Placed these lights in the sky
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० युवँ सिन्धूँ</summary>
 
 युवँ᳓ सि᳓न्धूँ रभि᳓शस्तेरवद्या᳓द᳓ग्नीषोमाव᳓मुञ्चतङ्गृभीता᳓न् ।
 </details>
@@ -1031,7 +973,7 @@ Ye freed the streams from the dread imprecation When they were held fast.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ अग्नीषोमाविमँ</summary>
 
 अ᳓ग्नीषोमाविमँ᳓ सु᳓ मे शृणुतव्ँ᳓वृषणा ह᳓वम् ।
 </details>
@@ -1063,7 +1005,7 @@ O Agni and Soma, hearken kindly, O ye strong ones, to my invocation;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ प्रति सूक्तानि</summary>
 
 प्र᳓ति सूक्ता᳓नि हर्यतम्भ᳓वतन्दाशु᳓षे म᳓यः ।
 </details>
@@ -1099,7 +1041,7 @@ Accept gladly our songs, Be a refreshment to the giver.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ आन्यन्दिवो</summary>
 
 आ᳓न्य᳓न्दिवो᳓ मातरि᳓श्वा जभारा᳓मथ्नादन्य᳓म्प᳓रि श्येनो᳓ अ᳓द्रेः ।
 </details>
@@ -1131,7 +1073,7 @@ One from the sky Matariśvan bore, The falcon churned another from the rock;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ अग्नीषोमा</summary>
 
 अ᳓ग्नीषोमा ब्र᳓ह्मणा वावृधानो᳓रुय्ँ᳓ यज्ञा᳓य चक्रथुरु लोक᳓म् ।
 </details>
@@ -1200,7 +1142,7 @@ O Agni and Soma, the oblation which is set forth [2], Do ye taste, accept it, re
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ आ प्यायस्व</summary>
 
 आ᳓ प्यायस्व ..
 </details>
@@ -1249,7 +1191,7 @@ Swell.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ सन्ते</summary>
 
 स᳓न्ते ..
 </details>
@@ -1298,7 +1240,7 @@ Together thee.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ गणानान्त्वा</summary>
 
 गणा᳓नान्त्वा गण᳓पतिँ हवामहे कवि᳓ङ्कवीना᳓मुपम᳓श्रवस्तमम् ।
 </details>
@@ -1321,7 +1263,7 @@ Troop lord of troops we invoke thee, Sage of sages, most famous;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ ज्येष्ठराजम्ब्रह्मणाम्ब्रह्मणस्पत</summary>
 
 ज्येष्ठरा᳓जम्ब्र᳓ह्मणाम्ब्रह्मणस्पत आ᳓ नश्शृण्व᳓न्नूति᳓भिस्सीद सा᳓दनम् ।
 </details>
@@ -1377,7 +1319,7 @@ Highest king of Brahmans, O lord of prayer, Hearkening to us with help do thou s
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० स इज्जनेन</summary>
 
 स᳓ इ᳓ज्ज᳓नेन स᳓ विशा᳓ स᳓ ज᳓न्मना स᳓ पुत्रै᳓र्वा᳓जम्भरते ध᳓ना नृ᳓भिः ।  
 देवा᳓नाय्ँयᳶ᳓ पित᳓रमावि᳓वासति [53]  श्रद्धा᳓मना हवि᳓षा ब्र᳓ह्मणस्प᳓तिम् ।
@@ -1507,11 +1449,6 @@ pátim ← páti- (nominal stem)
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 सः । इत् । जने॑न । सः । वि॒शा । सः । जन्म॑ना । सः । पु॒त्रैः । वाज॑म् । भ॒र॒ते॒ । धना॑ । नृभि॒रिति॒ नृ-भिः॒ ॥ दे॒वाना॑म् । यः । पि॒तर॑म् । आ॒विवा॑स॒तीत्या॑-विवा॑सति । श्र॒द्धाम॑ना॒ इति॑ श्र॒द्धा-म॒नाः॒ । ह॒विषा॑ । ब्रह्म॑णः । पति॑म् ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-सः᳓ । इ᳓त् । ज᳓नेन । सः᳓ । विशा᳓ । सः᳓ । ज᳓न्मना । सः᳓ । पुत्रैः᳓ । वा᳓जम् । भरते । ध᳓ना । नृ᳓भिः । देवा᳓नाम् । यः᳓ । पित᳓रम् । आ । वि᳓वासति । श्रद्धा᳓-मनाः । हवि᳓षा । ब्र᳓ह्मणस्प᳓तिम् ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1779,7 +1716,7 @@ Durch Volk, Geschlecht, Verwandte, durch der Söhne Schar erlanget Preis und Beu
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ स सुष्टुभा</summary>
 
 स᳓ सुष्टु᳓भा स᳓ ऋ᳓क्वता गणे᳓न वलँ᳓ रुरोज फलिगँ᳓ र᳓वेण ।
 </details>
@@ -1819,7 +1756,7 @@ He with his fair singing, harmonious troop, Crushed Vala and Phaliga with his cr
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ बृहस्पतिरुस्रिया</summary>
 
 बृ᳓हस्प᳓तिरुस्रि᳓या हव्यसू᳓दᳵ क᳓निक्रदद्वा᳓वशतीरु᳓दाजत् ।
 </details>
@@ -1850,7 +1787,7 @@ Thundering as they lowed.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ मरुतो यद्ध</summary>
 
 म᳓रुतो य᳓द्ध वो दिवः᳓ ..
 </details>
@@ -1891,7 +1828,7 @@ O Maruts, what time from the sky.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ या वश्शर्म</summary>
 
 या᳓ वश्श᳓र्म ..
 </details>
@@ -1932,7 +1869,7 @@ The protections that ye.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ अर्यमा याति</summary>
 
 अर्यमा᳓ याति वृषभ᳓स्तु᳓विष्मान्दाता᳓ व᳓सूनाम्पुरुहूतो᳓ अ᳓र्हन् ।
 </details>
@@ -1966,7 +1903,7 @@ Aryaman goeth, the mighty bull, The giver of wealth, much invoked, deserving;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ सहस्राक्षो</summary>
 
 सहस्राक्षो᳓ गोत्रभि᳓द्व᳓ज्रबाहुरस्मा᳓सु देवो᳓ द्र᳓विणन्दधातु ।
 </details>
@@ -1997,7 +1934,7 @@ With a thousand eyes, opening the cow-pens, with the thunderbolt in his arm, May
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ ये</summary>
 
 ये᳓ तेऽर्यमन्बह᳓वो देवया᳓नाᳶ प᳓न्थानः [54]  राजन्दिव᳓ आच᳓रन्ति ।
 </details>
@@ -2027,7 +1964,7 @@ Thy many paths, O Aryaman, on which the gods go, O king, which come from the sky
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ तेभिर्नो देव</summary>
 
 ते᳓भिर्नो देव म᳓हि श᳓र्म यच्छ श᳓न्न एधि द्विप᳓दे श᳓ञ्च᳓तुष्पदे ।
 </details>
@@ -2134,7 +2071,7 @@ From the depth with the top he meted with measures, With the thunderbolt he crus
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ प्र यो</summary>
 
 प्र᳓ यो᳓ जज्ञे᳓ विद्वाँ᳓ अस्य᳓ ब᳓न्धुव्ँवि᳓श्वानि देवो᳓ ज᳓निमा विवक्ति ।  
 ब्र᳓ह्म ब्र᳓ह्मण उ᳓ज्जभार म᳓ध्यान्नीचा᳓दुच्चा᳓ स्वध᳓याभि᳓ प्र᳓ तस्थौ ।
@@ -2322,7 +2259,7 @@ he drew up the sacred word from the midst of the Brahman; from below, upward he 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ महान्मही</summary>
 
 महा᳓न्मही᳓ अस्तभायद्वि᳓ जातो᳓ द्याँ᳓ स᳓द्म पा᳓र्थिवञ्च र᳓जः ।
 </details>
@@ -2354,7 +2291,7 @@ Born in greatness, he established apart the great ones, The sky as a seat and th
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ स बुध्नादाष्ट</summary>
 
 स᳓ बुध्ना᳓दाष्ट जनु᳓षाभ्य᳓ग्रम्बृ᳓हस्प᳓तिर्देव᳓ता य᳓स्य सम्रा᳓ट् ।
 </details>

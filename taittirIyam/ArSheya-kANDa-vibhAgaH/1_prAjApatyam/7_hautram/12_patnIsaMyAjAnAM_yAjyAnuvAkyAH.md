@@ -20,6 +20,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+'Swell up', 'Together with you',
+</details>
+
 <details><summary>मूलम्</summary>
 
 आप्या॑यस्व॒ सन्ते॑ ।  
@@ -75,6 +80,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+'Here Tvaṣṭṛ, the foremost', 'That virile seed of ours'—
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -230,11 +240,6 @@ yachata ← √yam- (root)
 
 दे॒वाना॑म् । पत्नीः॑ । उ॒श॒तीः । अ॒व॒न्तु॒ । नः॒ । प्र । अ॒व॒न्तु॒ । नः॒ । तु॒जये॑ । वाज॑ऽसातये ।  
 याः । पार्थि॑वासः । याः । अ॒पाम् । अपि॑ । व्र॒ते । ताः । नः॒ । दे॒वीः॒ । सु॒ऽह॒वाः॒ । शर्म॑ । य॒च्छ॒त॒ ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-देवा᳓नाम् । प᳓त्नीः । उशतीः᳓ । अवन्तु । नः । प्र᳓ । अवन्तु । नः । तुज᳓ये । वा᳓ज-सातये । याः᳓ । पा᳓र्थिवासः । याः᳓ । अपा᳓म् । अ᳓पि । व्रते᳓ । ताः᳓ । नः । देवीः । सु-हवाः । श᳓र्म । यच्छत ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -487,7 +492,20 @@ Der Götter Frauen mögen gern uns hülfreich sein, zu Kinderschar und reichem G
 भावार्थभाषाः -  जसे राजे लोक पुरुषांचा न्याय करतात तसाच राणींनी स्त्रियांचा न्याय करावा. ॥ ७ ॥
 </details>
 </details>
-</div><div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/05/046/08_uta_gnA.md">
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+may the wives of the gods, longing, favor us;  
+may they favor us for offspring and the winning of booty.  
+Those that are of the earth and those that are in the realm of waters,  
+let those goddesses, easily invoked, grant us protection!
+</details>
+</details>
+
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/05/046/08_uta_gnA.md">
 
 <details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
@@ -833,6 +851,17 @@ Die gottvermählten Frauen mögen kommen, Indrani, Agnani, die Ritterfürstin, d
 </details>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+And may the divine wives, the women, come:  
+Indrāṇī, Agnāyī, Aśvinī the queen;  
+may Rodasī and Varuṇānī listen;  
+may the goddesses come, for it is the season of the wives.
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अग्नि᳓र् हो᳓ता गृह᳓पतिस्स᳓ रा᳓जा ।  
@@ -945,11 +974,6 @@ yájiṣṭhaḥ ← yájiṣṭha- (nominal stem)
 
 अ॒ग्निः । होता॑ । गृ॒हऽप॑तिः । सः । राजा॑ । विश्वा॑ । वे॒द॒ । जनि॑म । जा॒तऽवे॑दाः ।  
 दे॒वाना॑म् । उ॒त । यः । मर्त्या॑नाम् । यजि॑ष्ठः । सः । प्र । य॒ज॒ता॒म् । ऋ॒तऽवा॑ ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-अग्निः᳓ । हो᳓ता । गृह᳓-पतिः । सः᳓ । रा᳓जा । वि᳓श्वा । वेद । ज᳓निमा । जात᳓-वेदाः । देवा᳓नाम् । उत᳓ । यः᳓ । म᳓र्त्यानाम् । य᳓जिष्ठः । सः᳓ । प्र᳓ । यजताम् । ऋत᳓-वा ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1172,7 +1196,21 @@ Agni ist Priester, Hausgebieter, König; der Wesenkenner kennet alle Wesen; Der 
 भावार्थभाषाः -  हे माणसांनो ! जो संपूर्ण जग व जीवांचे कर्म जाणून फळ देतो तोच खरा राजा आहे, हे जाणले पाहिजे. ॥ १३ ॥
 </details>
 </details>
-</div><details open><summary>विश्वास-प्रस्तुतिः</summary>
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Agni is the Hotṛ, the master of the house, he the king;  
+he knows all births, Jātavedas;  
+of the gods and of mortals,  
+as the best sacrificer, true to cosmic order, may he sacrifice!  
+And we, O Agni, master of the house of the people,
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वय᳓म् उ त्वा गृहपते ज᳓नानाम् ।  
 अ᳓ग्ने **अ᳓कर्म** समि᳓धा बृह᳓न्तम् ।  
@@ -1284,11 +1322,6 @@ tigména ← tigmá- (nominal stem)
 
 व॒यम् । ऊं॒ इति॑ । त्वा॒ । गृ॒ह॒ऽप॒ते॒ । ज॒ना॒ना॒म् । अग्ने॑ । अक॑र्म । स॒म्ऽइधा॑ । बृ॒हन्त॑म् ।  
 अ॒स्थू॒रि । नः॒ । गार्ह॑ऽपत्यानि । स॒न्तु॒ । ति॒ग्मेन॑ । नः॒ । तेज॑सा । सम् । सि॒शा॒धि॒ ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-वय᳓म् । उ । त्वा । गृह-पते । ज᳓नानाम् । अ᳓ग्ने । अ᳓कर्म । सम्-इ᳓धा । बृह᳓न्तम् । अस्थूरि᳓ । णः । गा᳓र्हपत्यानि । सन्तु । तिग्मे᳓न । नः । ते᳓जसा । स᳓म् । शिशाधि ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1524,5 +1557,15 @@ Wir haben dich, o Agni, Hausherr der Menschen, gross gemacht durch Brennholz; vi
 </details>
 </details>
 </div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+have made you great with kindling wood;  
+unflagging may our household fires be;  
+sharpen us with sharp fiery energy!
+</details>
+</details>
 </details>
 </div>

@@ -1,6 +1,5 @@
 +++
 title = "२० जातकर्म"
-
 +++
 ॥ अथ जातकर्म ॥ (प्रहुतः) (बो. गृ. सू. ११. ५) 
 
@@ -113,13 +112,20 @@ title = "२० जातकर्म"
 
 इति षड्भिरनुच्छन्दसम् ॥ अथैनं स्वीत्सङ्गे आदधाति -
 
-> अङ्गादङ्गात्सम्भवसि हृदयादधिजायसे । आत्मा वै पुत्रनामासि स जीव शरदः शतम्
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_11/33_angAdangAtsambhavasi_hRdayAdadhi.md">
+अ᳓ङ्गाद् अङ्गात् **सं᳓भवसि**  
+हृ᳓दयाद् अ᳓धि **जायसे** ।  
+आत्मा᳓ वै᳓ पुत्र ना᳓मा **ऽसि**  
+स᳓ **जीव** शर᳓दश् शत᳓म् ।
+</div>
 
 इति । अथैनं मूर्धन्यभिजिघ्रति - 
 
-> अश्मा भव परशुर्भव हिरण्यमस्तृतं भव । पशूनां त्वा हिङ्कारेण ब्रह्मणाभिजिघ्राम्यसौ
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/01_ashmA_bhava.md">
+अ᳓श्मा भव, परशु᳓र् भव  
+हि᳓रण्यम् अ᳓स्तृतं भव ।  
+पशूना᳓न् त्वा हिङ्कारे᳓णाभि᳓ जिघ्राम्य् असौ+++(→नामनिर्देशः)+++।
+</div>
 
 इति ॥ अत्र ‘असौ' स्थाने सम्बुध्यन्तं तत्तन्नक्षत्रनामधेयं नियोजयेत् ॥ यथा 
 
@@ -156,7 +162,14 @@ title = "२० जातकर्म"
 
 इति विशेषः ॥ अथाग्निमुखान्तं कृत्वा पक्वाज्जुहोति - 
 
-> हरिँ हरन्तमनुयन्ति॰ विक्रमस्वों ३ माच्छिंदो मृत्यो॰ विधेम स्वाहा
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/15_mRtyu-sUktam/01_hari.N_harantamanuyanti.md">
+ह᳓रिँ ह᳓रन्तम᳓नुयन्ति देवाः᳓ ।  
+वि᳓श्वस्ये᳓शानव्ँ वृषभं᳓ मतीना᳓म् ।  
+ब्र᳓ह्म स᳓रूपम᳓नुमेद᳓मा᳓गात् ।  
+अ᳓यनं मा᳓ वि᳓वधीर्वि᳓क्रमस्व ।
+</div>
+
+३ माच्छिंदो मृत्यो॰ विधेम स्वाहा
 [[TODO: परिष्कार्यम्]]
 
 इति ॥ (मृत्यव इदं॰) ॥ अथ स्विष्टकृतमवदायान्तःपरिधौ निधायाज्याहुतीरुपजुहोति - 
@@ -182,18 +195,26 @@ title = "२० जातकर्म"
 
 इति स एवमेव फलीकरणहोमप्रभृति सायंप्रातर्दशरात्रं करोति ॥ सायमुपक्रमः प्रातरपवर्गः । दशरात्रमिमं सूतकाग्निं रक्षेत् ॥ दशमेऽह्नि प्रातः फलीकरणहोमं बलिं च कृत्वा सूतकाग्नावाज्यं विलाप्योत्पूय स्रुक्स्रुवं सम्मृज्यौपासनाग्नेः पुरस्तादुच्छ्रितं युगमुत्थापयति-"ब्रह्म जज्ञानम्" इति ॥ उदकुम्भं च "भूर्भुवस्सुवरोम्" इत्युत्थाप्य “समुद्र कः प्रहिणोमि” इति ता अपोऽप्सु विसृजति ॥ अथैतेनैव यथेतमेत्य सूतकााग्निमुपतिष्ठते - 
 
-> बोधानो अस्य वचसो यविष्ठ मँहिष्ठस्य प्रभृतस्य स्वधा वः । पीयति त्वो अनु त्वो गृणाति वन्दारुस्ते तनुवं चन्दे अग्ने
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/03_chayanArthathaM_devayajanasya_parigrahaH/14_bodhA_no_asya.md">
+बो᳓धा नो अस्य᳓ व᳓चसो यविष्ठ मँ᳓हिष्ठस्य प्र᳓भृतस्य स्वधावः ।  
+पी᳓यति त्वो अ᳓नु त्वो गृणाति वन्दा᳓रुस्ते तनु᳓वव्ँवन्दे अग्ने ।
+</div>
 
 इति ॥ अथ पुत्रप्रसूतिमुपतिष्ठते - 
 
-> सबोधि सूरिर्मघवा वसुदावा वसुपतिः । युयोध्यस्मद्द्वेषाँसि
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/03_chayanArthathaM_devayajanasya_parigrahaH/57_sa_bodhi.md">
+स᳓ बोधि सूरि᳓र्मघ᳓वा वसुदा᳓वा व᳓सुपतिः ।  
+युयोध्य᳙स्म᳓द्द्वे᳓षाँसि ॥ [13]
+</div>
 
 इति ॥ कुमारमुत्थापयति - 
 
-> उत्तिष्ठ ब्रह्मणस्पते । देवयन्तस्त्वेमहे ॥ उपप्रयन्तु मरुतः सुदानवः । इन्द्र प्राशूर्भवा सचा
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/040/01_uttiShTha_brahmaNaspate.md">
+उ᳓त् तिष्ठ ब्रह्मणस् पते  
+देवय᳓न्तस् तुवेमहे  
+उ᳓प प्र᳓ यन्तु मरु᳓तः सुदा᳓नव  
+इ᳓न्द्र प्राशू᳓र् भवा स᳓चा
+</div>
 
 इति ॥ कुमारमादायोपनिष्क्रम्यादित्यमुदीक्षयति - 
 

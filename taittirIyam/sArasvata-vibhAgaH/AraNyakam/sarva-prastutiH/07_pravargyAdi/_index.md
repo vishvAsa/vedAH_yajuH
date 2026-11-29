@@ -28,7 +28,7 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ नमो वाचे</summary>
 
 न᳓मो वाचे᳓ या᳓ चोदिता᳓ या᳓ चा᳓नुदिता  
 त᳓स्यै वाचे᳓ न᳓मो
@@ -73,7 +73,7 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ नमो वाचे</summary>
 
 न᳓मो वाचे᳓
 </details>
@@ -96,7 +96,7 @@ salutation to the speech,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ नमो वाचस्पतये</summary>
 
 न᳓मो वाच᳓स्प᳓तये
 </details>
@@ -130,7 +130,7 @@ salutation to the lord of the speech (Vācaspati);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ नम ऋषिभ्यो</summary>
 
 न᳓म ऋ᳓षिभ्यो मन्त्रकृ᳓द्भ्यो म᳓न्त्रपतिभ्यो
 </details>
@@ -174,7 +174,7 @@ salutation to the seers, the makers of the Mantras, the lords of the Mantras;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ मा माम्</summary>
 
 मा᳓ मा᳓म् ऋ᳓षयो मन्त्रकृ᳓तो मन्त्र-प᳓तयः **प᳓रादुर्**
 </details>
@@ -213,7 +213,7 @@ may not the seers, the makers of the Mantras, the lords of the Mantras disobey m
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ मा ऽहम्</summary>
 
 मा᳓ ऽह᳓म् ऋ᳓षीन् मन्त्रकृ᳓तो मन्त्र-प᳓तीन् प᳓रादाम्
 </details>
@@ -255,7 +255,7 @@ may I not disobey the seers, the makers of the Mantras, the lords of the Mantras
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (1/8 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ वैश्वदेवीव्ँ (1/8 व्यत्यस्त-स्वराः)</summary>
 
 वैश्वदेवीव्ँ᳓ [[वा᳓चमुद्यासँ|वा᳓चमु᳓द्यासँ]]
 शिवा᳓म् अ᳓दस् तां जु᳓ष्टान् देवे᳓भ्यः
@@ -310,7 +310,7 @@ may I not disobey the seers, the makers of the Mantras, the lords of the Mantras
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ शर्म मे</summary>
 
 श᳓र्म मे द्यौ᳓श्, श᳓र्म पृथिवी᳓, श᳓र्म वि᳓श्वम् इदं᳓ ज᳓गत् ।  
 श᳓र्म चन्द्र᳓श् च सू᳓र्यश् च,  
@@ -369,7 +369,7 @@ may I not disobey the seers, the makers of the Mantras, the lords of the Mantras
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ भूतव्ँ वदिष्ये,</summary>
 
 भूतव्ँ᳓ वदिष्ये, भु᳓वनव्ँ वदिष्ये,  
 ते᳓जो वदिष्ये, य᳓शो वदिष्ये,  
@@ -418,7 +418,7 @@ may I not disobey the seers, the makers of the Mantras, the lords of the Mantras
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० तस्मा अहम्</summary>
 
 त᳓स्मा अह᳓म् इद᳓म् उपस्त᳓रणम् **उ᳓पस्तृण**
 </details>
@@ -459,7 +459,7 @@ may I not disobey the seers, the makers of the Mantras, the lords of the Mantras
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ उपस्तरणं मे</summary>
 
 उपस्त᳓रणं मे प्रजा᳓यै पशूनां᳓ **भूयाद्**  
 उपस्त᳓रणम् अहं᳓ प्रजा᳓यै पशूनां᳓ **भूयासं**
@@ -510,7 +510,7 @@ may there be bed (shelter) for my offspring, cattle; may I become bed (shelter) 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ प्राणापानौ</summary>
 
 प्रा᳓णापानौ मृत्यो᳓र् मा **पातं**
 </details>
@@ -546,7 +546,7 @@ may there be bed (shelter) for my offspring, cattle; may I become bed (shelter) 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ प्राणापानौ मा</summary>
 
 प्रा᳓णापानौ मा᳓ **मा हासिष्टं**
 </details>
@@ -697,7 +697,7 @@ may the gods protect me as such, may the fathers also please me for the sake of 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (2/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ ओम् (2/4 व्यत्यस्त-स्वराः)</summary>
 
 ओं᳓ [[शा᳓न्तिश्शा᳓न्तिश्शा᳓न्तिः|शा᳓न्तिश्शान्तिश्शान्तिः]] ॥
 </details>
@@ -1073,7 +1073,7 @@ may Maruts, well donators go near; O Indra, become swift-going one with us.
 
 - प्र᳓ (*TS*-780, *RV*-1193, *TB*-63, *TK*-5, *SB-K*-1602, *VS-K*-60)
 - एतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-26, *RV*-51, *SB-K*-16, *VS-K*-7)
-- ब्र᳓ह्मणस्प᳓तिः (*TS*-1, *TB*-1, *SB-M*-2, *SB-K*-4, *VS-M*-3, *VS-K*-3/4; उभे वनस्पत्यादिषु युगपत् पा॰ ६.२.१४०)
+- ब्र᳓ह्मणस्-प᳓तिः (*TS*-1, *TB*-1, *SB-M*-2, *SB-K*-4, *VS-M*-3, *VS-K*-3/4; उभे वनस्पत्यादिषु युगपत् पा॰ ६.२.१४०)
 - प्र᳓ (*TS*-780, *RV*-1193, *TB*-63, *TK*-5, *SB-K*-1602, *VS-K*-60)
 - देवी᳓ (*TS*-15/38, *RV*-58/118, *TB*-21/27, *AV*-29/61, *SB-M*-12/38, *SB-K*-6/28, *VS-M*-10/15, *VS-K*-16/40)
 - एतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-26, *RV*-51, *SB-K*-16, *VS-K*-7)
@@ -4597,7 +4597,7 @@ disposer, above, in the rule of Bṛhaspati, grant me Brahma (sacred knowledge),
 
 - वि᳓धृतिः (*TS*-3/24, *TB*-0/5, *AV*-1/2, *SB-M*-2/12, *SB-K*-2/10, *VS-M*-0/1, *VS-K*-1/3)
 - उप᳓रिष्टात् (*TS*-36, *RV*-1, *TB*-1, *SB-K*-115, *VS-K*-1)
-- बृ᳓हस्प᳓तेः (*TS*-10/15, *RV*-6, *TB*-3/6, *AV*-3, *SB-M*-17, *SB-K*-9, *VS-K*-10/19)
+- बृ᳓हस्-प᳓तेः (*TS*-10/15, *RV*-6, *TB*-3/6, *AV*-3, *SB-M*-17, *SB-K*-9, *VS-K*-10/19)
 - आ᳓धिपत्ये (*TS*-5/24, *TB*-0/2, *AV*-0/2, *SB-M*-5/36, *SB-K*-5/36, *VS-M*-0/1, *VS-K*-0/5)
 - ब्र᳓ह्म (*TS*-70/157, *RV*-96/237, *TB*-32/72, *TK*-8/19, *AV*-133/266, *SB-M*-286/420, *SB-K*-285/434, *VS-M*-22/37, *VS-K*-26/44)
 - मे (अनुदात्तम्, पा॰ ८.१.१८, *TS*-585, *RV*-303, *AV*-402, *SB-K*-434, *VS-K*-427)
@@ -5857,7 +5857,7 @@ May Bṛhaspati, with all-gods (Viśve-devas), make you shine above by the Paṅ
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- बृ᳓हस्प᳓तिः (*TS*-70/84, *RV*-53, *TB*-10/14, *TK*-3, *AV*-91, *SB-M*-66, *SB-K*-56, *VS-M*-5, *VS-K*-16/28)
+- बृ᳓हस्-प᳓तिः (*TS*-70/84, *RV*-53, *TB*-10/14, *TK*-3, *AV*-91, *SB-M*-66, *SB-K*-56, *VS-M*-5, *VS-K*-16/28)
 - त्वा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-814, *RV*-590, *AV*-539, *SB-K*-675, *VS-K*-525)
 - वि᳓श्वैः (*TS*-10/283, *RV*-5/1116, *TB*-0/73, *AV*-5/353, *SB-M*-9/248, *SB-K*-9/219, *VS-M*-0/143, *VS-K*-3/192)
 - देवैः᳓ (*TS*-23/1025, *RV*-38/1342, *TB*-0/242, *AV*-21/707, *SB-M*-39/2031, *SB-K*-45/1945, *VS-M*-1/257, *VS-K*-5/350)
@@ -8115,7 +8115,7 @@ leave for the Gharma (Pravargya).
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- बृ᳓हस्प᳓तिः (*TS*-70/84, *RV*-53, *TB*-10/14, *TK*-3, *AV*-91, *SB-M*-66, *SB-K*-56, *VS-M*-5, *VS-K*-16/28)
+- बृ᳓हस्-प᳓तिः (*TS*-70/84, *RV*-53, *TB*-10/14, *TK*-3, *AV*-91, *SB-M*-66, *SB-K*-56, *VS-M*-5, *VS-K*-16/28)
 - त्वा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-814, *RV*-590, *AV*-539, *SB-K*-675, *VS-K*-525)
 - उ᳓प (*TS*-723, *RV*-487, *TB*-32, *TK*-7, *SB-K*-1332, *VS-K*-42)
 - सीदतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-3, *RV*-1)
@@ -8303,7 +8303,7 @@ for Bṛhaspati, cause to swell milk;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- बृ᳓हस्प᳓तये (*TS*-10, *RV*-1, *TB*-3, *AV*-2, *SB-M*-18, *SB-K*-17, *VS-M*-10, *VS-K*-10)
+- बृ᳓हस्-प᳓तये (*TS*-10, *RV*-1, *TB*-3, *AV*-2, *SB-M*-18, *SB-K*-17, *VS-M*-10, *VS-K*-10)
 - पिन्वस्व (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-1, *SB-K*-6, *VS-K*-6)
 </details>
 </details>
@@ -9518,7 +9518,7 @@ Hail for you, Bṛhaspati, accompanied with all the gods!
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- बृ᳓हस्प᳓तये (*TS*-10, *RV*-1, *TB*-3, *AV*-2, *SB-M*-18, *SB-K*-17, *VS-M*-10, *VS-K*-10; पा॰ ६.२.१९९)
+- बृ᳓हस्-प᳓तये (*TS*-10, *RV*-1, *TB*-3, *AV*-2, *SB-M*-18, *SB-K*-17, *VS-M*-10, *VS-K*-10; पा॰ ६.२.१९९)
 - त्वा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-814, *RV*-590, *AV*-539, *SB-K*-675, *VS-K*-525)
 - विश्व᳓देव्यावते (*TS*-1, *SB-M*-2, *VS-M*-1, *VS-K*-1; पा॰ ६.२.१९९)
 - स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498)
@@ -10459,7 +10459,7 @@ be increased for the vegetables;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- व᳓नस्प᳓तिभ्यः (*TS*-4/6, *RV*-1, *AV*-3, *SB-M*-3, *SB-K*-3, *VS-M*-3, *VS-K*-3; उभे वनस्पत्यादिषु युगपत् पा॰ ६.२.१४०)
+- व᳓नस्-प᳓तिभ्यः (*TS*-4/6, *RV*-1, *AV*-3, *SB-M*-3, *SB-K*-3, *VS-M*-3, *VS-K*-3; उभे वनस्पत्यादिषु युगपत् पा॰ ६.२.१४०)
 - पीपिहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
@@ -13967,7 +13967,7 @@ may they become bad friends of him, who hates me or whom I hate.
 
 - ज्योतिः-भाः᳓ (विच् पा॰ ३.२.७५, गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-782, *RV*-204, *SB-K*-600, *VS-K*-66)
-- व᳓नस्प᳓तीनाम् (*TS*-10, *RV*-1, *TB*-3, *AV*-8, *SB-M*-13, *SB-K*-14, *VS-M*-3, *VS-K*-3)
+- व᳓नस्-प᳓तीनाम् (*TS*-10, *RV*-1, *TB*-3, *AV*-8, *SB-M*-13, *SB-K*-14, *VS-M*-3, *VS-K*-3)
 - ओ᳓षधीनाम् (*TS*-25/161, *RV*-9/65, *TB*-9/45, *AV*-25/98, *SB-M*-24/192, *SB-K*-28/98, *VS-M*-1/13, *VS-K*-1/22)
 - र᳓सः (*TS*-32/52, *RV*-15/42, *TB*-9/20, *AV*-9/27, *SB-M*-184/312, *SB-K*-184/308, *VS-M*-2/7, *VS-K*-6/10)
 </details>
@@ -23134,7 +23134,7 @@ the plants are the peace,
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- व᳓नस्प᳓तयः (*TS*-13, *TB*-1, *TK*-1, *AV*-3, *SB-M*-29, *SB-K*-27, *VS-M*-1, *VS-K*-2/3)
+- व᳓नस्-प᳓तयः (*TS*-13, *TB*-1, *TK*-1, *AV*-3, *SB-M*-29, *SB-K*-27, *VS-M*-1, *VS-K*-2/3)
 - शा᳓न्तिः (*TS*-6/43, *TB*-2/15, *AV*-13/16, *SB-M*-22/43, *SB-K*-20/45, *VS-M*-5/6, *VS-K*-4/7)
 </details>
 </details>

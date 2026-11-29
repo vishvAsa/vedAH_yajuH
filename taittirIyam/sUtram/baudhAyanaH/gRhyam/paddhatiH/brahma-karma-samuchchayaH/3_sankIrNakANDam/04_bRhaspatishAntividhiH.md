@@ -1,6 +1,5 @@
 +++
 title = "०४ बृहस्पतिशान्तिविधिः"
-
 +++
 ॥ बृहस्पतिशान्तिविधिः ॥ मदनरत्ने-
 
@@ -84,22 +83,89 @@ title = "०४ बृहस्पतिशान्तिविधिः"
 
 इति ॥ तत आचार्यादयः कलशोदकेन सकुटुम्बं सपरिवारं यजमानं 'आपो हिष्ठा' इति तिसृृभिः
 
-> तत्त्वा यामि॰ प्रमोषीः ॥ तदिम्नक्तं तद्दिवा मह्यमाहुस्तदयं केतो हृद आ वि चष्टे । शुनःशेपो यमह्वद्गृभीतः सो अस्मान् राजा वरुणो मुमोक्तु ॥ शुनः शेपो ह्यह्वद्गृभीतस्त्रिष्वादित्यं दुपदेषु बद्धः । अवैनं राजा वरुणः स मृज्याद्विद्वाँ अदब्धो वि मुमोक्तु पाशान्
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/024/11_tattvA_yAmi.md">
+त᳓त् त्वा **यामि** ब्र᳓ह्मणा **व᳓न्दमानस्**  
+त᳓द् **आ᳓ शास्ते** य᳓जमानो हवि᳓र्भिः ।  
+अ᳓हेळमानो +++(=अक्रुध्यन्)+++ वरुणेह᳓ **बोध्य्** उ᳓रुशंस  
+मा᳓ न आ᳓युः **प्र᳓ मोषीः** ॥
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/024/12_tadinnaktaM_taddivA.md">
+त᳓द् इ᳓न् न᳓क्तं त᳓द् दि᳓वा म᳓ह्यम् आहुस्  
+त᳓द् अयं᳓ के᳓तो हृद᳓ आ᳓ वि᳓ चष्टे  
+शु᳓नःशे᳓पो य᳓म् अ᳓हुवद् गृभीतः᳓  
+सो᳓ अस्मा᳓न् रा᳓जा व᳓रुणो मुमोक्तु
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/024/13_shunaHshepo_hyahvadgRbhItastriShvAdityaM.md">
+शु᳓नःशे᳓पो हि᳓ अ᳓हुवद् गृभीत᳓स्  
+त्रिषु᳓ आदित्यं᳓ द्रुपदे᳓षु बद्धः᳓  
+अ᳓वैनं रा᳓जा व᳓रुणः ससृज्याद्  
+विद्वाँ᳓ अ᳓दब्धो वि᳓ मुमोक्तु पा᳓शान्
+</div>
 
 इति तिसृभिः,
 
-> स्वादिष्ठया मर्दिष्ठया पवस्व सोम धारया । इन्द्राय पातवे सुतः ॥ रक्षोहा विश्वचर्षणिरभि योनिमयोहतम् । दुणा सधस्थमासदत् ॥ वरिवोधातमो भव मंहिष्ठो वृत्रहन्तमः । पर्षिराधो मघोनाम्
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/001/01_svAdiShThayA_madiShThayA.md">
+स्वा᳓दिष्ठया म᳓दिष्ठया  
+प᳓वस्व सोम धा᳓रया  
+इ᳓न्द्राय पा᳓तवे सुतः᳓
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/001/02_raxohA_vishvacharShaNirabhi.md">
+रक्षोहा᳓ विश्व᳓चर्षणिर्  
+अभि᳓ यो᳓निम् अ᳓योहतम्  
+द्रु᳓णा सध᳓स्थम् आ᳓सदत्
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/001/03_varivodhAtamo_bhava.md">
+वरिवोधा᳓तमो भव  
+मं᳓हिष्ठो वृत्रह᳓न्तमः  
+प᳓र्षि रा᳓धो मघो᳓ना᳐म्
+</div>
 
 इति तिसृभिः,
 
-> समुद्रज्येष्ठाः सलिलस्य मध्यात्पुनाना यन्त्यनिविशमानाः । इन्द्रो या बज्री वृषभो रराद ता आपो देवीरिह मामवन्तु ॥ या आपो दिव्या उत वा स्रवन्ति खनित्रिमा उत वा याः स्वयञ्जाः । समुद्रार्था याः शुचयः पावकास्ता आपो॰ ॥ यासां राजा वरुणो याति मध्ये सत्यानृते अवपश्यञ्जनानाम् । मधुश्चुतः शुचयो याः पावकास्ता आपो॰ ॥ यासां राजा वरुणो याति मध्ये सत्यानृते अवपश्यञ्जनानां । मधुश्चुत: शुचयो या: पावकास्ता आपो यासु राजा वरुणो यासु सोमो विश्वे देवा यासूर्जं मर्दन्ति । वैश्वानरो यास्वग्निः प्रविष्टस्ता आपो॰
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/049/01_samudrajyeShThAH_salilasya.md">
+समुद्र᳓-ज्येष्ठाः सलिल᳓स्य म᳓ध्यात्  
+पुनाना᳓ **यन्त्य् अ᳓निविशमानाः** ।  
+इ᳓न्द्रो या᳓ वज्री᳓ वृषभो᳓ **ररा᳓द**+++(=विलिलेख)+++  
+ता᳓ आ᳓पो देवी᳓र् इह᳓ मा᳓म् **अवन्तु** ॥
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/049/02_yA_Apo.md">
+या᳓ आ᳓पो दिव्या᳓ उत᳓ वा स्र᳓वन्ति  
+खनि᳓त्रिमा उत᳓ वा याः᳓ स्वयंजाः᳓  
+समुद्रा᳓र्था याः᳓ शु᳓चयः पवाका᳓स्+  
+ता᳓ आ᳓पो देवी᳓र् इह᳓ मा᳓म् अवन्तु
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/049/03_yAsAM_rAjA.md">
+या᳓सां रा᳓जा व᳓रुणो या᳓ति म᳓ध्ये  
+सत्यानृते᳓ अवप᳓श्यञ् ज᳓नानाम्  
+मधुश्चु᳓तः शु᳓चयो याः᳓ पवाका᳓स्+  
+ता᳓ आ᳓पो देवी᳓र् इह᳓ मा᳓म् अवन्तु
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/5/6/01_hiraNyavarNAsh_shuchayaH/08_yAsAM_rAjA.md">
+या᳓साँ रा᳓जा व᳓रुणो **या᳓ति** म᳓ध्ये,  
+सत्यानृते᳓ **अवप᳓श्यञ्** ज᳓नानाम् ।  
+मधुश्-**चु᳓तश्** शु᳓चयो याᳶ᳓ पावका᳓स् -  
+ता᳓ न आ᳓पश् शँ᳓ स्योना᳓ **भवन्तु** ।
+</div>
+
+मधुश्चुत: शुचयो या: पावकास्ता आपो यासु राजा वरुणो यासु सोमो विश्वे देवा यासूर्जं मर्दन्ति । वैश्वानरो यास्वग्निः प्रविष्टस्ता आपो॰
 [[TODO: परिष्कार्यम्]]
 
 इति चतसृभिः ॥
 
-> इदमापः प्रवहत यत्किञ्च दुरितं मयि । यद्वाहमभिदुद्रोह यद्वाशेप उतानृतम्, तामग्निवर्णां तपसा तरसे नमः, या ओषधीः॰, अश्वावतीर्गोमतीः॰
-[[TODO: परिष्कार्यम्म]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/023/22_idamApaH_pra.md">
+इद᳓म् आपः प्र᳓ वहत  
+य᳓त् किं᳓ च दुरित᳓म् म᳓यि  
+य᳓द् वाह᳓म् अभिदुद्रो᳓ह  
+य᳓द् वा शेप᳓ उता᳓नृतम्
+</div>
+
+, तामग्निवर्णां तपसा तरसे नमः, या ओषधीः॰, अश्वावतीर्गोमतीः॰
 
 इति चतसृभिः 'यद्देवा देवहेळनं' इति त्रिभिरनुवाकैश्चाऽभिषिञ्चेयुः ॥ यजमान आचार्याय गां प्रतिमां सपीठं कलशं, ऋत्विग्भ्यश्च ग्रहोक्तदक्षिणां दत्वा कर्मेश्वराय समर्प्य यथाशक्ति ब्राह्मणान्सम्भोज्य तेभ्य आशिषो गृह्णीयात् ॥

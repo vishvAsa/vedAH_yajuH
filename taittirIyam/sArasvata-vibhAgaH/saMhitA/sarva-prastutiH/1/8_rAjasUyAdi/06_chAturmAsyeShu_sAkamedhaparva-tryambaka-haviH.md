@@ -18,7 +18,7 @@ title = "०६ चातुर्मास्येषु साकमेधप
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ प्रतिपूरुषम्</summary>
 
 +++(प्रतिस्त्रीकम्)+++ प्रतिपूरुष᳓म् +++(इति)+++ ए᳓ककपालान् नि᳓र्वपत्य्, +++(ततश्च)+++ ए᳓कम् अ᳓तिरिक्तम्। 
 </details>
@@ -57,7 +57,7 @@ For each he offers on one potsherd, and one over.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ यावन्तो गृह्याः</summary>
 
 या᳓वन्तो गृह्याः᳙ +++(वयं)+++ **स्म᳓स्** -  
 ते᳓भ्यᳵ क᳓म्+++(=सुखम्)+++ **अकरम्**  ।  
@@ -86,7 +86,7 @@ As many as we are of the house, to them have I made prosperity.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ पशूनाँ शर्मासि,</summary>
 
 पशूनाँ᳓ **श᳓र्मासि**,   
 श᳓र्म य᳓जमानस्य।  
@@ -129,7 +129,7 @@ give me protection.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ एक एव</summary>
 
 ए᳓क एव᳓ रुद्रो᳓  
 न᳓ द्विती᳓याय तस्थे ।  
@@ -158,7 +158,7 @@ Rudra alone yieldeth to no second.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ आखुस् ते</summary>
 
 आखु᳓स् ते रुद्र पशु᳓स्  
 त᳓ञ् जुषस्व ।
@@ -187,7 +187,7 @@ The mole is thy beast, O Rudra; rejoice in it.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ एष ते</summary>
 
 एष᳓ ते रुद्र भाग᳓स्,  
 सह᳓ +++(साहचर्येण)+++ स्व᳓स्रा᳓ ऽम्बिकया त᳓ञ् जुषस्व।
@@ -276,7 +276,7 @@ Good [1] for ram and sheep.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ अवाम्ब रुद्रम्</summary>
 
 अ᳓वाम्ब रुद्र᳓म् **अदिमहि᳓**+++(←दा)+++ ..    
 अ᳓व देव᳓न् त्र्य्-अ᳙म्बकम्  ॥   
@@ -431,21 +431,6 @@ mukṣīya ← √muc- (root)
 
 त्र्य॑म्बकम् । य॒जा॒म॒हे॒ । सु॒गन्धि॑म् । पु॒ष्टि॒ऽवर्ध॑नम् ।  
 उ॒र्वा॒रु॒कम्ऽइ॑व । बन्ध॑नात् । मृ॒त्योः । मु॒क्षी॒य॒ । मा । अ॒मृता॑त् ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
-
-- त्र्य᳙म्बकम् (*TS*-1, *RV*-1, *TB*-1, *SB-M*-3, *SB-K*-3, *KS*-1)
-- यजामहे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-5, *TB*-3, *TK*-2, *AV*-25, *SB-M*-4, *SB-K*-3, *VS-M*-3, *VS-K*-3, *KS*-3)
-- सु-गन्धि᳓म् (*TS*-1, *RV*-0/1, *SB-M*-2, *SB-K*-2, *VS-M*-2, *VS-K*-2, *KS*-1)
-- पुष्टि-व᳓र्धनम् (*TS*-1/2, *RV*-1/4, *TB*-1, *SB-M*-1/3, *SB-K*-1/3, *VS-M*-2/4, *VS-K*-2/3, *KS*-0/2)
-- उर्वारुक᳓म् (*TS*-1)
-- इव (अनुदात्तम्, पा॰ ८.१.१८, *TS*-205, *RV*-1, *TB*-93, *TK*-3, *AV*-2, *SB-M*-810, *SB-K*-741, *VS-M*-2, *VS-K*-2, *KS*-68)
-- ब᳓न्धनात् (*TS*-1/3, *RV*-1/4, *TB*-0/3, *AV*-3/4, *SB-M*-3/7, *SB-K*-3/7, *VS-M*-2/4, *VS-K*-2/4, *KS*-1)
-- मृत्योः᳓ (*TS*-13/40, *RV*-3/15, *TB*-10/35, *TK*-1/8, *AV*-24/100, *SB-M*-45/150, *SB-K*-46/140, *VS-M*-3/14, *VS-K*-3/12, *KS*-4/10)
-- मुक्षीय᳓ (मूल-पाठः)
-- मा᳓म् (*TS*-31/565, *RV*-50/1308, *TB*-25/270, *TK*-16/66, *AV*-47/1252, *SB-M*-42/723, *SB-K*-47/728, *VS-M*-8/314, *VS-K*-7/265, *KS*-12/242)
-- ऋ᳓तात् (*TS*-0/3, *RV*-0/1, *TB*-0/3, *SB-M*-2/3, *SB-K*-1/5, *VS-M*-0/1, *KS*-1)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -695,7 +680,7 @@ Den Triambaka verehren wir, den schönduftenden, Nahrung mehrenden. Wie eine Kü
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ एष ते</summary>
 
 एष᳓ ते रुद्र भाग᳓स्, त᳓ञ् जुषस्व  ।  
 </details>
@@ -723,7 +708,7 @@ This is thy portion, O Rudra; rejoice in it;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० तेनावसेन परो</summary>
 
 ते᳓नावसे᳓न +++(दत्तान्नभागरूपेण)+++ परो᳓ मू᳓जवतो᳓ **ऽतीहि**,  
 अ᳓वतत-धन्वा पि᳓नाक-हस्तᳵ कृ᳓त्तिवासाः ॥ [11]

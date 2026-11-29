@@ -4,7 +4,7 @@ unicode_script: devanagari
 
 ---
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ तिष्ठा हरी</summary>
 
 ति᳓ष्ठा ह᳓री र᳓थ आ᳓ युज्य᳓माना याहि᳓ ।  
 वायु᳓र्न᳓ नियु᳓तो नो अ᳓च्छ ।  
@@ -627,7 +627,7 @@ the slayer of Vṛtra, to drink soma?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ इन्द्रव्ँवयम्महाधने</summary>
 
 इ᳓न्द्रव्ँवय᳓म्महाधने᳓ ।  
 इ᳓न्द्रम᳓र्भे हवामहे ।  
@@ -893,7 +893,7 @@ as an ally against the foes, the wielder of the vajra.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ द्विता यो</summary>
 
 द्विता᳓ यो᳓ वृत्रह᳓न्तमः ।  
 विद᳓ इ᳓न्द्रश्शत᳓क्रतुः ।  
@@ -1147,39 +1147,11 @@ That sun, generating light, \[found\] Indra;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/7_ekAha-visheShAdi/13_indrastudyAge_grahANAM_puroruchaH/05_sa_sUra.md">
+</div>
 
-स᳓ सू᳓र आ᳓जन᳓यञ्ज्यो᳓तिरि᳓न्द्रम् ।  
-अया᳓ धिया᳓ तर᳓णिर᳓द्रिबर्हाः ।  
-ऋते᳓न शुष्मी᳓ न᳓वमानो अर्कैः᳓ ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-through this prayer, the swift one, firm like a rock,  
-mighty through truth, purified by hymns of praise,  
-the weapon broke the rock of the hostile ones.
-</details>
-
-<details><summary>मूलम्</summary>
-
-स सूर॒ आज॒नय॒ञ्ज्योति॒रिन्द्र॑म् ।  
-अ॒या धि॒या त॒रणि॒रद्रि॑बर्हाः ।  
-ऋ॒तेन॑ शु॒ष्मी नव॑मानो अ॒र्कैः ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-सः᳓ । सू᳓रः । आ᳓ । अजन᳓यन् । ज्यो᳓तिः । इ᳓न्द्रम् । अया᳓ । धिया᳓ । तर᳓णिः । अ᳓द्रि-बर्हाः । ऋते᳓न । शुष्मी᳓ । न᳓व । मानः । अर्कैः᳓ ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-स शुक्रग्रहरूपः सूरः आदित्यः ज्योतिः प्रकाशं जनयन्निन्द्रमागच्छतु । अया धिया अनया मदनुग्रहबुद्ध्या तरणिः त्वरमाणः अद्रिबर्हाः पर्वतानां शत्रूणां निबर्हिता अभिभविता भदति । ऋतेन यज्ञेनानुष्ठितेन शुष्मीन् बलवतोऽस्मान् अर्कैः अर्चनीयैः फलैः अवमानः पालयमानो वर्तते । अस्रः निरसनकुशलः अद्रिः पर्वतसमान इन्द्र उस्रिधः उत्कर्षेणागच्छतः शत्रून् विबिभेद विशेषेण दारितवात् ॥
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/7_ekAha-visheShAdi/13_indrastudyAge_grahANAM_puroruchaH/05_sa_sUra.md">
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1189,7 +1161,7 @@ the weapon broke the rock of the hostile ones.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ व्युस्रिधो</summary>
 
 व्यु᳙स्रि᳓धो अस्रो᳓ अ᳓द्रिर्बिभेद ।  
 उत᳓त्य᳓दाश्व᳓श्वियम् ।  
@@ -1235,7 +1207,7 @@ In battles we invoke Indra, easily invoked,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ भरेष्विन्द्रँ</summary>
 
 भ᳓रेष्वि᳓न्द्रँ सुह᳓वँ हवामहे ।  
 अँहोमु᳓चँ सुकृ᳓तन्दै᳓व्यञ्ज᳓नम् ।  
@@ -1269,11 +1241,6 @@ In contests we invoke Indra, swift to hear, The divine folk working good, freein
 भरे॑षु । इन्द्र॑म् । सु॒हव॒मिति॑ सु-हव॑म् । ह॒वा॒म॒हे॒ । अँ॒हो॒मुच॒मित्यँ॑हः-मुच॑म् । सु॒कृत॒मिति॑ सु-कृत॑म् । दैव्य॑म् । जन॑म् ॥ अ॒ग्निम् । मि॒त्रम् । वरु॑णम् । सा॒तये॑ । भग॑म् । द्यावा॑पृथि॒वी इति॒ द्यावा॑-पृ॒थि॒वी । म॒रुतः॑ । स्व॒स्तये॑ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-भ᳓रेषु । इ᳓न्द्रम् । सु-ह᳓वम् । हवामहे । अंहः-मु᳓चम् । सु-कृ᳓तम् । दै᳓व्यम् । ज᳓नम् । अग्नि᳓म् । मित्र᳓म् । व᳓रुणम् । सात᳓ये । भ᳓गम् । द्या᳓वा-पृथिवी᳓ । मरु᳓तः । स्वस्त᳓ये ।
-</details>
-
 <details><summary>भट्टभास्कर-टीका</summary>
 
 भरेषु सङ्ग्रामेषु इन्द्रं सुहवं स्वाह्वानं आह्वानप्रयोजनस्य शीघ्रं कर्तारम् । प्रत्ययोत्पत्तेः प्रागेव 'बहुलं छन्दसि' इति सम्प्रसारणे अकारान्तलक्षणस्याचोप्रसङ्गात्, 'ईषद्दुस्सुषु' इति खल्, कृदुत्तरपदप्रकृतिस्वरत्वम्, लित्स्वरः । हवामहे आह्वयामः पूर्ववत्सम्प्रसारणम् । यद्वा - सुहवं सुयुद्धं युद्धे जेतृत्वात् । 'भावेनुपसर्गस्य' इति ह्वयतेरप्प्रत्यये सम्प्रसारणम्, तेनैव बहुव्रीहौ, 'आद्युदात्तं द्व्यच्छन्दसि' इत्युत्तरपदाद्युदात्तत्वम् । अंहोमुचं पापेभ्यो मोचयितारं सुकृतं सुष्ठु कर्तारम् । 'सुकर्मपाप' इति करोतेः क्विप् । दैव्यं दिवि भवम् । 'देवाद्यञञौ' इति यञ् । जनमन्यमपि द्युलोके जातम् । एकैकत्वेन तमाचष्टे - अग्निं मित्रं वरुणं सातये । 'ऊतियूति' इत्यादिना सनेः क्तिन्प्रत्ययो निपात्यते । भगं द्यावापृथिवी मरुतश्च, एतानप्याह्वयामः । किमर्थम् ? सातये लाभाय अभिमतानि नो दद्युरिति । किञ्च – स्वस्तये ग्रामस्य चाविनाशार्थम् ॥
@@ -1305,7 +1272,7 @@ Having found a wide domain and much delight,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ महि</summary>
 
 महि᳓ क्षे᳓त्रम्पुरु᳓श्चन्द्रव्ँ᳓ वि᳓ विद्वा᳓न् ।  
 आ᳓दि᳓त्स᳓खिभ्यश्चर᳓थँ स᳓मैरत् ।  
@@ -1423,11 +1390,6 @@ uṣásam ← uṣás- (nominal stem)
 
 महि॑ । क्षेत्र॑म् । पु॒रु । च॒न्द्रम् । वि॒वि॒द्वान् । आत् । इत् । सखि॑ऽभ्यः । च॒रथ॑म् । सम् । ऐ॒रत् ।  
 इन्द्रः॑ । नृऽभिः॑ । अ॒ज॒न॒त् । दीद्या॑नः । सा॒कम् । सूर्य॑म् । उ॒षस॑म् । गा॒तुम् । अ॒ग्निम् ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-महि᳓ । क्षे᳓त्रम् । पुरुः᳓ । चंद्र᳓म् । वि᳓ । विद्वा᳓न् । आ᳓दि᳓त् । स᳓खिभ्यः । चर᳓थम् । स᳓म् । ऐरत् । इ᳓न्द्रः । नृ᳓भिः । अजनत् । दी᳓द्यानः । साक᳓म् । सू᳓र्यम् । उष᳓सम् । गातु᳓म् । अग्नि᳓म् ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1686,7 +1648,7 @@ Knowing \[the way\], you guide us to a broad world,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ उरुन्नो</summary>
 
 उरु᳓न्नो लोक᳓म᳓नुनेषि विद्वा᳓न् ।  
 सु᳓वर्वज्ज्यो᳓तिर᳓भयँ स्वस्ति᳓ ॥43॥  
@@ -2056,7 +2018,7 @@ may we take shelter under their broad protection.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ आ नो</summary>
 
 आ᳓ नो वि᳓श्वाभिरूति᳓भिस्सजो᳓षाः ।  
 ब्र᳓ह्म जुषाणो᳓ हर्यश्व याहि ।  
@@ -2442,7 +2404,7 @@ Komm her zu uns, versehn mit allen Hülfen, Gebet annehmend, du mit goldnen Ross
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ इन्द्राय गाव</summary>
 
 इ᳓न्द्राय गा᳓व आशि᳓रम् ।  
 दुदुह्रे᳓ वज्रि᳓णे म᳓धु ।  
@@ -2526,11 +2488,6 @@ yát ← yá- (pronoun)
 
 इन्द्रा॑य । गावः॑ । आ॒ऽशिर॑म् । दु॒दु॒ह्रे । व॒ज्रिणे॑ । मधु॑ ।  
 यत् । सी॒म् । उ॒प॒ऽह्व॒रे । वि॒दत् ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-इ᳓न्द्राय । गा᳓वः । आ-शि᳓रम् । दुदुह्रे᳓ । वज्रि᳓णे । म᳓धु । य᳓त् । सीमुपह्वरे᳓ । विद᳓त् ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -2690,44 +2647,11 @@ the sweet milk admixture for the wielder of the vajra,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/7_ekAha-visheShAdi/13_indrastudyAge_grahANAM_puroruchaH/12_tAste_vajrindhenavo.md">
+</div>
 
-ता᳓स्ते वज्रिन्धेन᳓वो जोजयुर्नः ॥44॥  
-ग᳓भस्तयो नियु᳓तो विश्व᳓वाराः ।  
-अ᳓हरहर्भू᳓य इ᳓ज्जो᳓गुवानाः ।  
-पूर्णा᳓ इन्द्र क्षुम᳓तो भो᳓जनस्य ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-when he found it in the secret recess.  
-May those milk cows of yours, O wielder of the vajra, refresh us.
-
-Your rays, your teams, bringing all desirable things,  
-resounding ever more day by day,  
-are full of rich food, O Indra.
-</details>
-
-<details><summary>मूलम्</summary>
-
-तास्ते॑ वज्रिन्धे॒नवो॑ जोजयुर्नः ॥44॥  
-गभ॑स्तयो नि॒युतो॑ वि॒श्ववा॑राः ।  
-अह॑रह॒र्भूय॒ इज्जोगु॑वानाः ।  
-पू॒र्णा इ॑न्द्र क्षु॒मतो॒ भोज॑नस्य ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-ताः᳓ । ते । वज्रिन् । धेन᳓वः । जः । जयुः । नः । ग᳓भस्तयः । नि । यु᳓तः । विश्व᳓-वाराः । अ᳓हः-अहः । भू᳓यः । इ᳓त् । जो᳓गुवानाः । पूर्णाः᳓ । इन्द्र । क्षु-म᳓तः । भो᳓जनस्य ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-हे वज्रिन् वज्रयुक्तेन्द्र ते त्वदर्थं ताः पूर्वोक्ता धेनवो नोऽस्माञ्जोजयुः शीघ्रमेव प्राप्ताः । कीदृश्यो धेनवः? गभस्तयो दीप्तिमत्यः पुष्टशरीरा इत्यर्थः । नियुतो नियमेन क्षीरादेर्मिश्रयित्र्यः । विश्ववाराः स्वकीयक्षीरेण क्षुधादिरूपं विश्वं सर्वमप्युपद्रवं वारयन्तीति विश्ववाराः । अहरहः दिनेदिने भूयइत् भूयिष्ठमेव जोगुवानाः शब्दयन्त्यः क्षीरपूर्णस्तनत्वेन दोहनार्थं वत्समाकारयितुं हम्भारवं कुर्वत्य इत्यर्थः । क्षुमतः शब्दवतो भोजनस्य पूर्णाः पूरयित्र्यः क्षीरस्य बाहुल्ये सति चुलुकेन पुनःपुनर्भोजने हि महान् शब्द उत्पद्यते ॥
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/7_ekAha-visheShAdi/13_indrastudyAge_grahANAM_puroruchaH/12_tAste_vajrindhenavo.md">
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2737,7 +2661,7 @@ are full of rich food, O Indra.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० इमान्ते</summary>
 
 इमा᳓न्ते धि᳓यम्प्र᳓ भरे महो᳓ मही᳓म् ।  
 अस्य᳓ स्तोत्रे᳓ धिष᳓णा य᳓त्त आनजे᳓ ।  
@@ -2872,11 +2796,6 @@ devā́saḥ ← devá- (nominal stem)
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 इ॒माम्। ते॒। धिय॑म्। प्र। भ॒रे॒। म॒हः। म॒हीम्। अ॒स्य। स्तो॒त्रे। धि॒षणा॑। यत्। ते॒। आ॒न॒जे। तम्। उ॒त्स॒व इत्यु॑त्ऽस॒वे। च॒। प्र॒स॒व इति॑ प्रऽस॒वे। च॒। सा॒स॒हिम्। स॒स॒हिमिति॑ सस॒हिम्। इन्द्र॑म्। दे॒वासः॑। शव॑सा। अ॒म॒द॒न्। अनु॑। २९।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-इमा᳓न् । ते । धि᳓यम् । प्र᳓ । भरे । महः᳓ । मही᳓म् । अस्य᳓ । स्तोत्रे᳓ । धिष᳓णा । य᳓त्ते । आनजे᳓ । त᳓म् । उत्-सवे᳓ । च । प्र-सवे᳓ । च । सासहि᳓म् । इ᳓न्द्रम् । देवा᳓सः । श᳓वसा । मदन् । अ᳓नु ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>

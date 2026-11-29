@@ -73,7 +73,7 @@ In the priesthood may a brahmin be born endowed with spiritual lustre!
 <details><summary>पद-पाठः (यान्त्रिकः - माध्यन्दिन-ब्राह्मणम्)</summary>
 
 - आ᳓ (*RV*-2810, *TS*-1105, *AV*-1040, *TB*-641, *TK*-36, *KS*-316, *MS*-1274)
-- ब्र᳓ह्मन् (*Whitney*, *TS*-9, *RV*-2, *TB*-11, *SB-K*-17, *VS-M*-4, *VS-K*-1, *KS*-3, *MS*-7)
+- ब्रह्मन् (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *Whitney*, *TS*-9, *RV*-2, *TB*-11, *SB-K*-17, *VS-M*-4, *VS-K*-1, *KS*-3, *MS*-7)
 - ब्राह्मणः᳓ (*TS*-32/73, *RV*-4/12, *TB*-34/66, *TK*-0/2, *AV*-8/78, *SB-K*-79/191, *VS-M*-4/10, *VS-K*-2/8, *KS*-6/15, *MS*-42/90)
 - ब्रह्म-वर्चसी᳓ (*TS*-20/22, *TB*-14/15, *TK*-3, *AV*-2, *SB-K*-16, *VS-M*-1, *VS-K*-1, *KS*-3, *MS*-5)
 - जायताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *AV*-6, *TS*-4, *RV*-3, *TB*-4, *KS*-5, *MS*-4)
@@ -140,7 +140,7 @@ In this realm may a noble be born, an archer, a hero, a great charioteer!
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ दोग्ध्री धेनुः</summary>
 
 दो᳓ग्ध्री धेनुः᳓ ।
 </details>
@@ -168,7 +168,7 @@ a milk cow;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ वोढाऽनड्वान्</summary>
 
 वो᳓ढाऽनड्वा᳓न् ।
 </details>
@@ -196,7 +196,7 @@ a draught ox;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ आशुस् सप्तिः</summary>
 
 आशु᳓स् स᳓प्तिः ।
 </details>
@@ -224,7 +224,7 @@ a swift racer;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ पुरन्धिर् योषा</summary>
 
 +++(सुन्दर-)+++पु᳓रन्+++(=कायं)+++-धिर् यो᳓षा ।
 </details>
@@ -254,7 +254,7 @@ a prolific woman;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ जिष्णू रथेष्ठाः</summary>
 
 जिष्णू᳓ रथेष्ठाः᳓ ।
 </details>
@@ -284,7 +284,7 @@ a victorious warrior;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ सभेयो युवा</summary>
 
 सभे᳓यो यु᳓वा ।
 </details>
@@ -314,7 +314,7 @@ a youth fit for the assembly.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ आऽस्य यजमानस्य</summary>
 
 आ᳓ऽस्य᳓ य᳓जमानस्य वीरो᳓ जायताम् ।
 </details>
@@ -344,7 +344,7 @@ To this sacrificer be a hero born.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ निकामेनिकामे न</summary>
 
 निकामे᳓निकामे नᳶ पर्ज᳓न्यो वर्षतु ।
 </details>
@@ -372,7 +372,7 @@ May Parjanya rain for us whensoever we desire.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ फलिन्यो न</summary>
 
 फलि᳓न्यो न ओ᳓षधयᳶ पच्यन्ताम् ।
 </details>
@@ -400,7 +400,7 @@ May our plants ripen with fruit.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० योगक्षेमो न</summary>
 
 योगक्षेमो᳓ नᳵ कल्पताम् ॥ [44]
 </details>
@@ -457,7 +457,7 @@ May union and peace be ours.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ नमः सहमानाय</summary>
 
 न᳓मः स᳓हमानाय निव्याधि᳓न  
 आव्याधि᳓नीनां प᳓तये न᳓मः
@@ -489,7 +489,7 @@ Homage to the strong, the piercing, to the lord of assailers homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ नमः ककुभाय</summary>
 
 न᳓मः ककुभा᳓य+++(=महते)+++ निषङ्गि᳓णे  
 स्तेना᳓नां प᳓तये न᳓मः
@@ -533,7 +533,7 @@ Homage to the leader, the holder of the quiver, to the lord of thieves homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ नमो निषङ्गिण</summary>
 
 न᳓मो निषङ्गि᳓ण इषुधिम᳓ते  
 त᳓स्कराणां प᳓तये न᳓मः
@@ -615,7 +615,7 @@ homage to the lord of stealthy pilferers!
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ नमो निचेरवे</summary>
 
 न᳓मो निचेर᳓वे+++(←चर्)+++ परिचरा᳓या᳓रण्यानां प᳓त᳓ये न᳓मः
 </details>
@@ -647,7 +647,7 @@ Homage to the glider, to the wanderer around, to the lord of the forests homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ नम सृकाविभ्यो</summary>
 
 न᳓म सृकावि᳓भ्यो+++(←सृक=बाणः)+++ जि᳓घाँसद्‍भ्यो  
 मुष्णतां᳓ प᳓तये न᳓मः
@@ -681,7 +681,7 @@ Homage to the bolt-armed destructive ones, to the lord of pilferers homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ नमोऽसिमद्‍भ्यो</summary>
 
 न᳓मोऽसिम᳓द्‍भ्यो न᳓क्तं च᳓रद्‍भ्यः  
 प्रकृन्ता᳓नां प᳓तये न᳓मः
@@ -715,7 +715,7 @@ Homage to the bearers of the sword, the night wanderers, to the lord of cut-purs
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ नम उष्णीषिणे</summary>
 
 न᳓म उष्णीषि᳓णे गिरिचरा᳓य  
 कु-लुञ्‍चा᳓नां प᳓तये न᳓मः
@@ -748,7 +748,7 @@ Homage to the turbaned wanderer on the mountains, to the lord of pluckers homage
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ नमः इषुमद्‍भ्यो</summary>
 
 न᳓मः इ᳓षुमद्‍भ्यो  
 धन्वावि᳓भ्यश् च वो न᳓मः
@@ -780,7 +780,7 @@ Homage to you, bearers of arrows, and to you, bowmen, homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ नम आतन्वानेभ्यः</summary>
 
 न᳓म आतन्वाने᳓भ्यः  
 प्रतिद᳓धाने᳓भ्य᳓श्‍च᳓ न᳓मः
@@ -811,7 +811,7 @@ Homage to you that string (the bow), and to you that place (on the arrow), homag
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० नम आयच्छद्‍भ्यो</summary>
 
 न᳓म आय᳓च्छद्‍भ्यो विसृज᳓ड्भ्यश्‍च वो न᳓मः
 </details>
@@ -841,7 +841,7 @@ Homage to you that bend (the bow), and to you that let go (the arrow) homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ नमोऽस्यद्‍भ्यो</summary>
 
 न᳓मो᳓ऽस्यद्‍भ्यो वि᳓ध्यद्‍भ्यश्‍च वो न᳓मः
 </details>
@@ -871,7 +871,7 @@ Homage to you that hurl, and to you that pierce homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ नम आसीनेभ्यः</summary>
 
 न᳓म आ᳓सीनेभ्यः श᳓यानेभ्यश्च वो न᳓मः
 </details>
@@ -899,7 +899,7 @@ Homage to you that art seated, and to you that lie homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ नमः स्वपद्‍भ्यो</summary>
 
 न᳓मः स्वप᳓द्‍भ्यो जा᳓ग्रद्‍भ्यश्‍च वो न᳓मः
 </details>
@@ -922,7 +922,7 @@ Homage to you that sleep, and to you that wake homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ नमस्</summary>
 
 न᳓मस् ति᳓ष्ठद्‍भ्यो धा᳓वद्‍भ्यश्‍च वो न᳓मः
 </details>
@@ -945,7 +945,7 @@ Homage to you that stand, and to you that run homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ नमः सभाभ्यः</summary>
 
 न᳓मः सभा᳓भ्यः सभा᳓पतिभ्यश्‍च वो न᳓मः
 </details>
@@ -968,7 +968,7 @@ Homage to you assemblies, and to you, lords of assemblies, homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ नमो</summary>
 
 न᳓मो अ᳓श्‍वेभ्योऽश्‍व᳓पतिभ्यश्‍च वो न᳓मः [ २ ] ।।
 </details>
@@ -1020,7 +1020,7 @@ Homage to you horses, and to you, lords of horses, homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ नमो दुन्दुभ्याय</summary>
 
 न᳓मो दुन्दुभ्या᳙य चाहनन्या᳙य +++(शब्दाय)+++ च ।  
 </details>
@@ -1049,7 +1049,7 @@ Homage to him of the drum, and to him of the drumstick.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ नमो धृष्णवे</summary>
 
 न᳓मो धृष्ण᳓वे च प्रमृशा᳓य च ।
 </details>
@@ -1079,7 +1079,7 @@ Homage to the bold, and to the cautious.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ नमो दूताय</summary>
 
 न᳓मो दूता᳓य च प्र᳓हिताय च ।
 </details>
@@ -1109,7 +1109,7 @@ Homage to the messenger, and to the servant.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ नमो निषङ्गिणे</summary>
 
 न᳓मो निषङ्गि᳓णे चेषुधिम᳓ते च ।
 </details>
@@ -1139,7 +1139,7 @@ Homage to the quiver-bearer, and to the owner of the quiver.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ नमस्तीक्ष्णेषवे</summary>
 
 न᳓मस्तीक्ष्णे᳓षवे चायुधि᳓ने च ।
 </details>
@@ -1169,7 +1169,7 @@ Homage to him of the sharp arrow, and to him of the weapon.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ नमस्स्वायुधाय च</summary>
 
 न᳓मस्स्वायुधा᳓य च सुध᳓न्वने च
 </details>
@@ -1199,7 +1199,7 @@ Homage to him of the good weapon, and to him of the good bow.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ नमस्स्रुत्याय च</summary>
 
 न᳓मस्स्रु᳓त्याय च प᳓थ्याय च  ।
 </details>
@@ -1229,7 +1229,7 @@ Homage to him of the stream, and to him of the way.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ नम काऽट्याय</summary>
 
 न᳓मᳵ काऽट्या᳙य च नीप्या᳙य+++(←नीपः = जलपातस्थलम्)+++ च ।
 </details>
@@ -1259,7 +1259,7 @@ Homage to him of the hole, and to him of the pool.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ नमस् सूद्याय</summary>
 
 न᳓मस् सू᳓द्याय+++(←सूदः=कर्दम-प्रदेशः)+++ च सरस्या᳙य च  +++(जलाय)+++  ।
 </details>
@@ -1289,7 +1289,7 @@ Homage to him of the ditch, and to him of the lake.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० नमो नाद्याय</summary>
 
 न᳓मो नाद्या᳓य च वैशन्ता᳓य +++(←अल्पसरो वेशन्तः)+++ च +++(जलाय)+++
 </details>
@@ -1319,7 +1319,7 @@ Homage to him of the stream, and to him of the tank.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ नम कूप्याय</summary>
 
 न᳓मᳵ कू᳓प्याय चावट्या᳙य च  ।
 </details>
@@ -1349,7 +1349,7 @@ Homage to him of the cistern, and to him of the well.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ नमो वर्ष्याय</summary>
 
 न᳓मो  व᳓र्ष्याय चावर्ष्या᳓य च ।
 </details>
@@ -1379,7 +1379,7 @@ Homage to him of the rain, and to him not of the rain.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ नमो मेघ्याय</summary>
 
 न᳓मो मेघ्या᳙य च विद्युत्या᳙य च  ।
 </details>
@@ -1409,7 +1409,7 @@ Homage to him of the cloud, and to him of the lightning.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ नम ईध्रियाय</summary>
 
 न᳓म ईध्रि᳓याय+++(←इध्)+++ चातप्या᳙य च  ।
 </details>
@@ -1439,7 +1439,7 @@ Homage to him of the cloudy sky, and to him of the heat.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ नमो वात्याय</summary>
 
 न᳓मो  वा᳓त्याय च रे᳓ष्मियाय+++(←रिष्)+++ च
 </details>
@@ -1469,7 +1469,7 @@ Homage to him of the wind, and to him of the storm.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ नमो वास्तव्याय</summary>
 
 न᳓मो वास्तव्या᳙य च वास्तुपा᳓य च ।
 </details>
@@ -1520,7 +1520,7 @@ Homage to him of the dwelling, and to him who guardeth the dwelling.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ किँ स्विद्</summary>
 
 किँ᳓ स्विद् आसीत् पूर्व᳓-चित्तिᳶ+++(=ज्ञानम्)+++,
 </details>
@@ -1548,7 +1548,7 @@ What was the first conception?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ किँ स्विद्</summary>
 
 किँ᳓ स्विद् आसीद् बृह᳓द् व᳓यः+++(=पक्षी)+++ ।
 </details>
@@ -1576,7 +1576,7 @@ What was the great age?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ किँ स्विद्</summary>
 
 किँ᳓ स्विद् आसीत् पिशङ्गिला᳓+++(=नानावर्णा)+++ ,
 </details>
@@ -1604,7 +1604,7 @@ What was the tawny one?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ किँ स्विद्</summary>
 
 किँ᳓ स्विद् आसीत् पिलिप्पिला᳓+++(=प्रीणयित्री)+++ ।
 </details>
@@ -1642,7 +1642,7 @@ What was the smooth one?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ द्यौर् आसीत्</summary>
 
 द्यौ᳓र् आसीत् पूर्व᳓-चित्तिर् ,
 </details>
@@ -1670,7 +1670,7 @@ The sky was the first conception.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अश्व आसीद्</summary>
 
 अ᳓श्व+++(=दधिक्रावा प्रोषपदासु)+++ आसीद् बृह᳓द् व᳓यः+++(=सूर्यः)+++ ।
 </details>
@@ -1698,7 +1698,7 @@ The horse was the great age.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ रात्रिर् आसीत्</summary>
 
 रा᳓त्रिर् आसीत् पिशङ्गिला᳓,
 </details>
@@ -1726,7 +1726,7 @@ The night was the tawny one.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ ऽविर् आसीत्</summary>
 
 ऽवि᳓र्+++(=मेषराशिः)+++ आसीत् पिलिप्पिला᳓ ।
 </details>
@@ -1770,7 +1770,7 @@ The sheep was the smooth one.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ कस् स्विद्</summary>
 
 क᳓स् स्विद् एकाकी᳓ चरति ,
 </details>
@@ -1798,7 +1798,7 @@ Who moveth alone?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० क उ</summary>
 
 क᳓ उ स्विज् जायते पु᳓नः ।
 </details>
@@ -1826,7 +1826,7 @@ Who too is born again?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ किँ स्विद्</summary>
 
 किँ᳓ स्विद् हिम᳓स्य भेषज᳓ङ् ,
 </details>
@@ -1854,7 +1854,7 @@ What is the remedy for the cold?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ किँ स्विद्</summary>
 
 किँ᳓ स्विद् आव᳓पनम् मह᳓त् ।
 </details>
@@ -1890,7 +1890,7 @@ What is the great enveloper?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ सूर्य एकाकी</summary>
 
 सू᳓र्य एकाकी᳓ चरति ,
 </details>
@@ -1918,7 +1918,7 @@ The sun moveth alone [1].
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ चन्द्रमा जायते</summary>
 
 चन्द्र᳓मा जायते पु᳓नः ।
 </details>
@@ -1946,7 +1946,7 @@ The moon is born again.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ अग्निर् हिमस्य</summary>
 
 अग्नि᳓र् हिम᳓स्य भेषज᳓म् ,
 </details>
@@ -1974,7 +1974,7 @@ Fire is the remedy for the cold.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ भूमिर् आवपनम्</summary>
 
 भू᳓मिर् +++(ओषध्यादीनां)+++ आव᳓पनम् मह᳓त् ।
 </details>
@@ -2011,7 +2011,7 @@ Earth is the great enveloper.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ पृच्छामि त्वा</summary>
 
 पृच्छा᳓मि त्वा प᳓रम् अ᳓न्तम् पृथिव्याᳶ᳓ ,
 </details>
@@ -2039,7 +2039,7 @@ I ask thee of the furthest end of the earth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ पृच्छामि त्वा</summary>
 
 पृच्छा᳓मि त्वा भु᳓वनस्य ना᳓भिम् ।
 </details>
@@ -2067,7 +2067,7 @@ I ask thee of the navel of the world.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ पृच्छामि त्वा</summary>
 
 पृच्छा᳓मि त्वा वृ᳓ष्णो अ᳓श्वस्य रे᳓तᳶ ,
 </details>
@@ -2095,7 +2095,7 @@ I ask thee of the seed of the strong horse.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० पृच्छामि वाच</summary>
 
 पृच्छा᳓मि वाचᳶ᳓ परमव्ँ᳓ व्योम ।
 </details>
@@ -2131,7 +2131,7 @@ I ask thee of speech's highest realm.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ वेदिम् आहु</summary>
 
 वे᳓दिम् आहुᳶ प᳓रम् अ᳓न्तम् पृथिव्या᳓ ,
 </details>
@@ -2159,7 +2159,7 @@ They call the altar-ground the furthest end of the earth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ यज्ञम् आहुर्</summary>
 
 यज्ञ᳓म् आहुर् भु᳓वनस्य ना᳓भिम् ।
 </details>
@@ -2187,7 +2187,7 @@ They call the sacrifice the navel of the world.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ सोमम् आहुर्</summary>
 
 सो᳓मम् आहुर् वृ᳓ष्णो अ᳓श्वस्य रे᳓तो ,
 </details>
@@ -2215,7 +2215,7 @@ They call Soma the seed of the strong horse.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ ब्रह्मैव वाच</summary>
 
 ब्र᳓ह्मैव᳓ वाचᳶ᳓ परमव्ँ᳓ व्योम ॥ [46]+++(5)+++
 </details>

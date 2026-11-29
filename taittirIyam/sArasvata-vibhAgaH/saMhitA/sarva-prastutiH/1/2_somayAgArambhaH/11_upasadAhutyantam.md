@@ -23,7 +23,7 @@ ________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ अँशुर् अँशुस्</summary>
 
 अँशु᳓र् अँशुस् ते +++(प्रत्येकः)+++ देव सोमा᳓ऽऽप्याय᳓ता᳓म् इ᳓न्द्रायैक-धन-वि᳓दे।  
 आ᳓ तु᳓भ्यम्+++(=त्वत्पानाय)+++ इ᳓न्द्रᳶ प्यायताम् ।  
@@ -84,7 +84,7 @@ ________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ आप्यायय सखीन्</summary>
 
 आ᳓प्यायय स᳓खीन् सन्या᳓ मेध᳓या ।  
 स्वस्ति᳓ ते देव सोम सुत्या᳓म्+++(=अभिषवम्)+++ अशीय+++(=आप्नुयाम्)+++ ।
@@ -171,7 +171,7 @@ ________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ एष्टा राय</summary>
 
 +++(हे प्रस्तर)+++ ए᳓ष्टा+++(=इच्छुक)+++ रा᳓यᳶ प्र᳓+इषे᳓ भ᳓गाय
 </details>
@@ -247,7 +247,7 @@ Desired are riches exceedingly for food, for prosperity.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ +ऋतम्</summary>
 
 +ऋत᳓म् ऋतवादि᳓भ्यः +++(भव)+++।
 </details>
@@ -270,7 +270,7 @@ Be right to the proclaimers of right.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ नमो दिवे</summary>
 
 न᳓मो दिवे᳓ ।  
 न᳓मᳶ पृथिव्यै᳓ ।  
@@ -331,7 +331,7 @@ ________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अग्ने व्रतपते</summary>
 
 अ᳓ग्ने व्रतपते - त्वव्ँ᳓ व्रता᳓नाव्ँ व्रत᳓पतिर् असि ।  
 या᳓ म᳓म तनू᳓र् एषा᳓ +++(इत्यङ्गुल्या अग्नेस्तनूं दर्शयति)+++ सा᳓ त्व᳓यि +++(निवेशिता)+++।  
@@ -384,7 +384,7 @@ that body of thine be in me.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ सह नौ</summary>
 
 सह᳓ नौ व्रतपते व्रति᳓नोर् व्रता᳓नि᳓ । +++(यन्मया कृतं तत्त्वयापि कृतं भवतीति ।)+++
 </details>
@@ -431,7 +431,7 @@ ________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ या ते</summary>
 
 या᳓ ते अग्ने रु᳓द्रिया तनू᳓स्, त᳓या नᳶ पाहि ।  
 त᳓स्यास् ते +++(पतिभूताय)+++ स्वा᳓हा ।

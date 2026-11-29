@@ -18,7 +18,7 @@ title = "०४ गार्हपत्यचयनम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ अपेत, वीत,</summary>
 
 अ᳓पेत, वी᳓त, वि᳓ च सर्पता᳓तो  
 ये᳓ऽत्र स्थ᳓ पुराणा᳓ ये᳓ च नू᳓तनाः ।  
@@ -92,7 +92,8 @@ Yama has given a resting-place of the earth; the fathers have made this world fo
 
 - अ᳓प (*MS*-172, *TS*-136, *RV*-226, *TB*-121, *TK*-11, *AV*-161, *SB-M*-338, *SB-K*-329, *VS-M*-37, *VS-K*-28)
 - इत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-21, *TS*-19, *RV*-12, *TB*-2, *TK*-1, *AV*-20, *SB-M*-18, *SB-K*-13, *VS-M*-7, *VS-K*-6)
-- वी᳙त (*MS*-2, *TS*-1)
+- वि᳓ (*TS*-379, *RV*-952, *VS-M*-142)
+- इत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-19, *VS-M*-7)
 - वि᳓ (*MS*-527, *TS*-379, *RV*-952, *TB*-188, *TK*-7, *AV*-458, *SB-M*-591, *SB-K*-637, *VS-M*-142, *VS-K*-127)
 - च (अनुदात्तम्, पा॰ ८.१.१८, *MS*-1700, *TS*-1411, *RV*-1096, *TB*-530, *TK*-145, *AV*-1417, *SB-M*-3024, *SB-K*-2881, *VS-M*-920, *VS-K*-686)
 - सर्पत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-1, *TB*-1, *AV*-1, *SB-M*-2, *SB-K*-2, *VS-M*-1, *VS-K*-1, *MS*-2)
@@ -252,7 +253,7 @@ You all that are stationed here from old and you that are new, Yama has given hi
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ अग्नेर्भस्मासि</summary>
 
 अग्ने᳓र्भ᳓स्मासि ।
 </details>
@@ -280,7 +281,7 @@ Thou art the ash of Agni,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ अग्ने पुरीषमसि</summary>
 
 अग्नेᳶ᳓ पु᳓रीषमसि ।
 </details>
@@ -320,7 +321,7 @@ thou art the dust of Agni.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ सञ्ज्ञानमसि</summary>
 
 संज्ञा᳓नमसि +++(निवपति)+++।
 </details>
@@ -350,7 +351,7 @@ Thou art accord,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ कामधरणम् मयि</summary>
 
 कामध᳓रणम् +++(असि)+++ ।  
 म᳓यि ते कामध᳓रणम्भूयात् ।  
@@ -534,7 +535,7 @@ Booty a thousandfold, like a swift steed.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ अग्ने दिवो</summary>
 
 अ᳓ग्ने दिवो᳓ अ᳓र्णम᳓च्छा जिगास्य᳓च्छा देवाँ᳓ ऊचिषे धि᳓ष्णिया ये᳓ ।  
 याᳶ᳓ पर᳓स्ताद्रोचने᳓ सू᳓र्यस्य या᳓श्चाव᳓स्तादुपति᳓ष्ठन्त आ᳓पः ।
@@ -1021,7 +1022,7 @@ Du gehst, o Agni, zu der Flut des Himmels, du rufst herbei die hülfsbereiten G�
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ अग्ने यत्ते</summary>
 
 अ᳓ग्ने य᳓त्ते दिवि᳓ व᳓र्चᳶ पृथिव्याय्ँ᳓य᳓दो᳓षधीषु [15]  अप्सु᳓ वा यजत्र ।  
 ये᳓नान्त᳓रिक्षमुर्वा᳙तत᳓न्थ त्वेष᳓स्स᳓ भानु᳓रर्णवो᳓ नृच᳓क्षाः ।
@@ -1573,11 +1574,8 @@ enjoy the offered oblation, healthy, great refreshments!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-इ᳓डामग्ने पुरुदँ᳓सँ सनि᳓ङ्गो᳓श्शश्वत्तमँ᳓ ह᳓वमानाय साध ।  
-स्या᳓न्नस्सुनु᳓स्त᳓नयो विजा᳓वा᳓ग्ने सा᳓ ते सुमति᳓र्भूत्वस्मे᳓ ।
-</details>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/04_gArhapatyachayanam/11_iDAmagne_puruda.Nsa.N_saningoshshashvatt.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/04_gArhapatyachayanam/11_iDAmagne_puruda.Nsa.N_saningoshshashvatt.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -1620,7 +1618,7 @@ may there be to us a son, an offspring, propagating; o Agni, let that goodwill o
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
 - इ᳓डाम् (*MS*-14/72, *TS*-15/45, *RV*-15/53, *TB*-3/30, *AV*-1/10, *SB-M*-8/66, *SB-K*-1/51, *VS-M*-1/26, *VS-K*-0/42)
-- अ᳓ग्ने (*MS*-180/193, *TS*-157, *RV*-265, *TB*-44/45, *TK*-3, *AV*-59, *SB-M*-87/88, *SB-K*-80, *VS-M*-93, *VS-K*-105/107)
+- अग्ने (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-180/193, *TS*-157, *RV*-265, *TB*-44/45, *TK*-3, *AV*-59, *SB-M*-87/88, *SB-K*-80, *VS-M*-93, *VS-K*-105/107)
 - पुरु-दं᳓सम् (*TS*-1, *RV*-7, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
 - सनि᳓म् (*MS*-4/6, *TS*-4/8, *RV*-14/37, *TB*-1/2, *AV*-1/2, *SB-M*-1/3, *SB-K*-1/3, *VS-M*-2, *VS-K*-1/2)
 - गोः᳓ (*MS*-10/149, *TS*-6/108, *RV*-49/521, *TB*-1/76, *AV*-10/195, *SB-M*-25/168, *SB-K*-17/149, *VS-M*-4/67, *VS-K*-3/67)
@@ -1632,11 +1630,11 @@ may there be to us a son, an offspring, propagating; o Agni, let that goodwill o
 - सूनुः᳓ (*MS*-2/7, *TS*-3/7, *RV*-25/68, *TB*-2/4, *AV*-2/5, *SB-M*-4/6, *SB-K*-4/7, *VS-M*-1/6, *VS-K*-1/8)
 - त᳓नयः (*MS*-1/12, *TS*-1/5, *RV*-8/67, *TB*-0/9, *AV*-0/1, *SB-M*-1, *SB-K*-1, *VS-M*-1/5, *VS-K*-0/5)
 - विजा᳓-वा (*TS*-1, *RV*-7, *VS-M*-1, *MS*-1)
-- अ᳓ग्ने (*MS*-180/193, *TS*-157, *RV*-265, *TB*-44/45, *TK*-3, *AV*-59, *SB-M*-87/88, *SB-K*-80, *VS-M*-93, *VS-K*-105/107)
+- अग्ने (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-180/193, *TS*-157, *RV*-265, *TB*-44/45, *TK*-3, *AV*-59, *SB-M*-87/88, *SB-K*-80, *VS-M*-93, *VS-K*-105/107)
 - सा᳓ (*MS*-276/5550, *TS*-167/4761, *RV*-89/3136, *TB*-111/2709, *TK*-6/363, *AV*-179/3165, *SB-M*-701/20457, *SB-K*-649/20018, *VS-M*-30/780, *VS-K*-28/660)
 - ते (अनुदात्तम्, पा॰ ८.१.१८, *MS*-668, *TS*-541, *RV*-1280, *TB*-214, *TK*-37, *AV*-1022, *SB-M*-649, *SB-K*-719, *VS-M*-391, *VS-K*-307)
 - सु-मतिः᳓ (*MS*-5/23, *TS*-5/23, *RV*-28/102, *TB*-0/8, *TK*-0/1, *AV*-2/35, *SB-M*-2/6, *SB-K*-2/4, *VS-M*-5/14, *VS-K*-6/15)
-- भूतु (समानान्तर-पाठः (VS-K), *TS*-1, *RV*-42, *AV*-4, *VS-M*-1, *MS*-1)
+- भूतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, समानान्तर-पाठः (VS-K), *TS*-1, *RV*-42, *AV*-4, *VS-M*-1, *MS*-1)
 - अस्मे᳓ (*MS*-42/641, *TS*-31/565, *RV*-211/1308, *TB*-17/270, *TK*-0/66, *AV*-14/1252, *SB-M*-19/723, *SB-K*-17/728, *VS-M*-28/315, *VS-K*-31/274)
 </details>
 
@@ -1666,7 +1664,7 @@ may there be to us a son, an offspring, propagating; o Agni, let that goodwill o
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ अयन्ते</summary>
 
 अय᳓न्ते यो᳓निरृत्वि᳓यो य᳓तो जातो᳓ अ᳓रोचथाः ।  
 त᳓ञ्जान᳓न्न् [16]  अग्न आ᳓ रोहा᳓था नो वर्धया रयि᳓म् ।
@@ -2266,7 +2264,7 @@ by that deity, like Aṅgiras, sit firm!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ परिचिदसि ,</summary>
 
 प᳓रिचि᳓दसि , त᳓या देव᳓तयाऽङ्गिरस्व᳓द्ध्रुवा᳓ सीद ।
 </details>
@@ -2311,7 +2309,7 @@ Thou art a piler round; in the manner of Angiras be firm with that deity.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ लोकम्पृण</summary>
 
 लोक᳓म्पृण छिद्र᳓म्पृणा᳓थो सीद शिवा᳓ त्व᳓म् ।  
 इन्द्राग्नी᳓ त्वा बृ᳓हस्प᳓तिरस्मि᳓न् यो᳓नावसीषदन् ।
@@ -2406,7 +2404,7 @@ Indra and Agni, [and] Bṛhaspati have seated thee in this womb.
 - त्व᳓म् (*TS*-158/313, *RV*-678/1488, *TB*-83/152, *TK*-10/39, *AV*-336/628, *SB-M*-192/387, *SB-K*-174/387, *VS-M*-111/215, *VS-K*-79/167, *KS*-66/165)
 - इन्द्राग्नी᳓ (*TS*-10/18, *RV*-0/6, *TB*-16/23, *TK*-1, *AV*-16/17, *SB-M*-46/58, *SB-K*-46/57, *VS-M*-8/14, *VS-K*-8/13, *KS*-6/10)
 - त्वा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-814, *RV*-590, *TB*-236, *TK*-47, *AV*-539, *SB-M*-706, *SB-K*-675, *VS-M*-615, *VS-K*-508, *KS*-326)
-- बृ᳓हस्प᳓तिः (*TS*-70/84, *RV*-53, *TB*-23, *TK*-4, *AV*-91, *SB-M*-66, *SB-K*-56, *VS-M*-22, *VS-K*-20/31, *KS*-23)
+- बृ᳓हस्-प᳓तिः (*TS*-70/84, *RV*-53, *TB*-23, *TK*-4, *AV*-91, *SB-M*-66, *SB-K*-56, *VS-M*-22, *VS-K*-20/31, *KS*-23)
 - अस्मि᳓न् (*TS*-74/965, *RV*-76/1247, *TB*-42/567, *TK*-4/57, *AV*-82/1259, *SB-M*-216/5239, *SB-K*-246/5549, *VS-M*-27/313, *VS-K*-22/289, *KS*-16/319)
 - यो᳓नाः (*TS*-0/18, *RV*-0/45, *TB*-0/7, *TK*-0/1, *AV*-0/10, *SB-M*-0/73, *SB-K*-0/70, *VS-M*-0/11, *VS-K*-0/16, *KS*-3/6)
 - असीषदन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *SB-M*-1, *SB-K*-1, *VS-M*-2, *VS-K*-2, *KS*-1)
@@ -2424,7 +2422,7 @@ Indra and Agni, [and] Bṛhaspati have seated thee in this womb.
 - त्व᳓म् (*MS*-225/382, *TS*-158/313, *RV*-678/1488, *TB*-83/152, *TK*-10/39, *AV*-336/628, *SB-M*-192/387, *SB-K*-174/387, *VS-M*-111/216, *VS-K*-86/180)
 - इन्द्राग्नी᳓ (*MS*-38/43, *TS*-10/18, *RV*-0/6, *TB*-16/23, *TK*-1, *AV*-16/17, *SB-M*-46/58, *SB-K*-46/57, *VS-M*-8/14, *VS-K*-8/13)
 - त्वा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-812, *TS*-814, *RV*-590, *TB*-236, *TK*-47, *AV*-539, *SB-M*-706, *SB-K*-675, *VS-M*-615, *VS-K*-519)
-- बृ᳓हस्प᳓तिः (*MS*-97, *TS*-70/84, *RV*-53, *TB*-23, *TK*-4, *AV*-91, *SB-M*-66, *SB-K*-56, *VS-M*-22, *VS-K*-20/31)
+- बृ᳓हस्-प᳓तिः (*MS*-97, *TS*-70/84, *RV*-53, *TB*-23, *TK*-4, *AV*-91, *SB-M*-66, *SB-K*-56, *VS-M*-22, *VS-K*-20/31)
 - अस्मि᳓न् (*MS*-59/1379, *TS*-74/965, *RV*-76/1247, *TB*-42/567, *TK*-4/57, *AV*-82/1259, *SB-M*-216/5239, *SB-K*-246/5549, *VS-M*-27/319, *VS-K*-22/301)
 - यो᳓नाः (*MS*-8/45, *TS*-0/18, *RV*-0/45, *TB*-0/7, *TK*-0/1, *AV*-0/10, *SB-M*-0/73, *SB-K*-0/70, *VS-M*-0/11, *VS-K*-0/16)
 - असीषदन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-1, *TS*-1, *SB-M*-1, *SB-K*-1, *VS-M*-2, *VS-K*-2)
@@ -2546,7 +2544,7 @@ Indra and Agni, [and] Bṛhaspati have seated thee in this womb.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ ता अस्य</summary>
 
 ता᳓ अस्य सू᳓ददोहसस्सो᳓मँ श्रीणन्ति पृ᳓श्ञयः ।  
 ज᳓न्मन्देवा᳓नाव्ँवि᳓शस्त्रिष्वा᳓ रोचने᳓ दिवः᳓ ॥ [17]  

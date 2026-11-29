@@ -18,7 +18,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ कृष्णोऽस्य्</summary>
 
 कृ᳓ष्णोऽस्य्    
 +++('अग्निर्देवेभ्यो निलायत । कृष्णो रूपं कृत्वा । स वनस्पतीन्प्राविशत्' (तै.ब्रा. 3.3.6) इत्यादिब्राह्मणोक्तो)+++  
@@ -55,7 +55,7 @@ Thou art a black deer, living in the lair, to Agni thee, hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ स्वाहा</summary>
 
 स्वा᳓हा ।
 </details>
@@ -94,7 +94,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ वेदिर् असि</summary>
 
 वे᳓दिर्+++(=वेदयित्री [हविषाम्] →पृथिवी)+++ असि ।  
 बर्हि᳓षे +++(→प्रजाः)+++ त्वा +++(प्रोक्षामि)+++ +++(इति)+++ स्वा᳓हा +++(←स्वा वाग् आह)+++।
@@ -141,7 +141,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ बर्हिर् असि</summary>
 
 बर्हि᳓र् +++(→प्रजाः)+++ असि ।  
 स्रुग्भ्य᳓स् +++(→यजमानाय)+++ त्वा +++(प्रोक्षामि)+++ +++(इति)+++ स्वा᳓हा +++(←स्वा वाग् आह)+++ ।  
@@ -253,7 +253,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ स्वधा पितृभ्यः</summary>
 
 +++(प्रोक्षणीशेष!)+++ स्वधा᳓+++(=अन्नं)+++ +++(सर्व-वर्धक-मास-नाम-)+++पितृ᳓भ्यः ऊ᳓र्ग्+++(=बलप्राणनयोरुद्दीपकं)+++ भव बर्हिष᳓द्भ्यः ।
 </details>
@@ -284,7 +284,7 @@ Be thou refreshment to the fathers, strength to those that sit on the strew.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ ऊर्जा पृथिवीङ्</summary>
 
 +++(हे आपः!)+++ ऊर्जा᳓+++(=रसेन सह)+++ पृथिवी᳓ङ् गच्छत ।
 </details>
@@ -317,7 +317,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ विष्णोस् स्तूपो</summary>
 
 +++(प्रस्तर!)+++ वि᳓ष्णोस् +++(यज्ञस्य)+++ स्तू᳓पो ऽसि।  
 +++('यज्ञो वै विष्णुः' (तै.ब्रा. 3.3.6) इति ब्राह्मणम् ।)+++
@@ -357,7 +357,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ ऊर्णाम्रदसन्</summary>
 
 +++(बर्हिः!)+++ ऊ᳓र्णा-म्रदसन्+++(=मृदुं)+++ त्वा स्तृणामि स्व्+आस-स्थ᳓न् देवे᳓भ्यः।
 </details>
@@ -482,7 +482,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ इन्द्रस्य</summary>
 
 +++(दक्षिण-परिधे!)+++ इ᳓न्द्रस्य बाहु᳓रसि᳓ द᳓क्षिणः᳓, य᳓जमानस्य परिधिः᳓, इड᳓+++(=इड्-वान् = अन्नवान्)+++  ईडितः᳓ ।  
 </details>
@@ -529,7 +529,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० मित्रावरुणौ</summary>
 
 +++(हे कुण्ड!)+++ मित्रा᳓व᳓रुणौ त्वोत्तरतᳶ᳓ प᳓रिधत्तां ध्रुवे᳓ण ध᳓र्मणा।  
 य᳓जमानस्य +++(उत्तर-)+++परिधि᳓र्, इड᳓+++(=इड्-वान् = अन्नवान्)+++  ईडितः᳓ ।  
@@ -580,7 +580,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ सूर्यस् त्वा</summary>
 
 +++(हे कुण्ड! उत्तर-परिधि-रूपः)+++ सू᳓र्यस् त्वा पुर᳓स्तात् पा᳓तु᳓ क᳓स्याश्चिद् अभि᳓शस्त्याः ।
 </details>
@@ -732,19 +732,6 @@ br̥hántam ← br̥hánt- (nominal stem)
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 वी॒तिहो॑त्र॒मिति॑ वी॒ति-हो॒त्र॒म् । त्वा॒ । क॒वे॒ । द्यु॒मन्त॒मिति॑ द्यु-मन्त॑म् । समिति॑ । इ॒धी॒म॒हि॒ । अग्ने॑ । बृ॒हन्त॑म् । अ॒ध्व॒रे ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-- वीति᳓-होत्रम् (*TS*-1/2, *RV*-2/4, *TB*-1, *SB-M*-2/3, *SB-K*-2/3, *VS-M*-1, *VS-K*-1, *MS*-0/1)
-- त्वा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-812, *TS*-814, *RV*-590, *TB*-236, *TK*-47, *AV*-539, *SB-M*-706, *SB-K*-675, *VS-M*-615, *VS-K*-519)
-- कवे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-2, *TS*-2, *RV*-26, *TB*-2, *AV*-2, *SB-M*-4, *SB-K*-4, *VS-M*-2, *VS-K*-2)
-- द्युम᳓न्तः (*MS*-2/5, *TS*-1/5, *RV*-4/20, *TB*-0/1, *AV*-3/5, *SB-M*-0/4, *SB-K*-0/4, *VS-M*-0/2, *VS-K*-0/2)
-- स᳓म् (*MW*, *MS*-668, *TS*-547, *RV*-608, *TB*-367, *TK*-14, *AV*-562, *SB-M*-1536, *SB-K*-1517, *VS-M*-187, *VS-K*-144)
-- इधीमहि᳓ (*AV*-1, *SB-M*-5, *SB-K*-7)
-- अ᳓ग्ने (*MS*-180/193, *TS*-157, *RV*-265, *TB*-44/45, *TK*-3, *AV*-59, *SB-M*-87/88, *SB-K*-80, *VS-M*-93, *VS-K*-105/107)
-- बृह᳓न्तम् (*MS*-11/14, *TS*-5/6, *RV*-35/44, *TB*-7/8, *TK*-1, *AV*-4/7, *SB-M*-4/6, *SB-K*-3/5, *VS-M*-5/7, *VS-K*-5/7)
-- अध्वरे᳓ (*MS*-7/44, *TS*-2/27, *RV*-68/196, *TB*-5/25, *TK*-2, *AV*-7/22, *SB-M*-7/71, *SB-K*-9/68, *VS-M*-3/29, *VS-K*-2/22)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1039,7 +1026,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ विशो यन्त्रे</summary>
 
 +++(दर्भद्वय!)+++ विशो᳓ यन्त्रे᳓+++(=यमने)+++ स्थः।
 </details>
@@ -1078,7 +1065,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ वसूनाँ</summary>
 
 +++(प्रस्तर)+++ व᳓सूनाँ रुद्रा᳓णाम् आदित्या᳓नाँ स᳓दसि सीद ।
 </details>
@@ -1116,7 +1103,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ जुहूर् असि</summary>
 
 जुहू᳓र् असि ।  
 </details>
@@ -1190,7 +1177,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ उपभृद् असि</summary>
 
 उपभृ᳓द् असि ।   
 [घृता᳓ची ना᳓म्ना प्रिये᳓ण ना᳓म्ना प्रिये᳓ स᳓दसि सीद ] ।  
@@ -1260,7 +1247,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ ध्रुवाऽसि</summary>
 
 ध्रुवा᳓ऽसि। 
 </details>
@@ -1334,7 +1321,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ एता असदन्त्</summary>
 
 एता᳓ +++(स्रुचः)+++ असदन्त् सुकृत᳓स्य +++(यागस्य)+++ लोके᳓ ।
 </details>
@@ -1372,7 +1359,7 @@ These have sat down in the world of good action.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ ता विष्णो</summary>
 
 ता᳓ विष्णो पाहि ।
 </details>
@@ -1395,7 +1382,7 @@ Protect them, O Visnu.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ पाहि यज्ञम्</summary>
 
 पाहि᳓ यज्ञ᳓म् ।  
 पाहि᳓ यज्ञ᳓पतिम् ।  

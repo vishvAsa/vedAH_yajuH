@@ -591,7 +591,7 @@ with the lordship of Indra, of Brhaspati, I anoint thee.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ तच् छंयोर्</summary>
 
 +++(फलं)+++ त᳓च् छंयो᳓र् +++(बार्हस्पत्याद्)+++ **आ᳓वृणीमहे** -  
 +++(देवान् प्रति)+++ गातुं᳓ +++(=गमनं [हविषाम्])+++ - यज्ञा᳓य,  
@@ -599,6 +599,13 @@ with the lordship of Indra, of Brhaspati, I anoint thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+We choose that blessing of Śaṃyu:  
+a path for the sacrifice,  
+a path for the lord of the sacrifice!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -618,13 +625,20 @@ with the lordship of Indra, of Brhaspati, I anoint thee.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ दैवी</summary>
 
 दै᳓वी स्वस्ति᳓रस्तु नः ।  
 स्वस्ति᳓र् मा᳓नुषेभ्यः ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May divine wellbeing be ours;  
+wellbeing for mortals!  
+Upward may the medicine go!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -643,7 +657,7 @@ with the lordship of Indra, of Brhaspati, I anoint thee.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ ऊर्ध्वञ् जिगातु</summary>
 
 ऊर्ध्व᳓ञ् जिगातु+++(=गच्छतु)+++ भेषज᳓म् ।  
 श᳓न् नो अस्तु द्विप᳓दे ।  
@@ -651,6 +665,12 @@ with the lordship of Indra, of Brhaspati, I anoint thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May there be peace for our two-footed,  
+peace for our four-footed!
+</details>
 
 <details><summary>मूलम्</summary>
 

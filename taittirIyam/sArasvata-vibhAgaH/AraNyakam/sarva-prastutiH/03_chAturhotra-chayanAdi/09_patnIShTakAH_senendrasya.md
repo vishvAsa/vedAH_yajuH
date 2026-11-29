@@ -82,7 +82,7 @@ Dhenu (speech), of Bṛhaspati;
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
 - धे᳓ना (*TS*-1, *RV*-2/15, *TB*-1, *AV*-2/4, *SB-M*-1, *SB-K*-2, *VS-K*-2, *KS*-0/1, *MS*-1/4)
-- बृ᳓हस्प᳓तेः (*TS*-10/15, *RV*-6, *TB*-3/6, *AV*-3, *SB-K*-9, *VS-K*-10/19, *KS*-5, *MS*-15)
+- बृ᳓हस्-प᳓तेः (*TS*-10/15, *RV*-6, *TB*-3/6, *AV*-3, *SB-K*-9, *VS-K*-10/19, *KS*-5, *MS*-15)
 </details>
 </details>
 

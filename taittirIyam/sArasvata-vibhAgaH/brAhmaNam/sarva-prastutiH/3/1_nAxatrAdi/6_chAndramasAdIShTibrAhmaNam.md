@@ -4,7 +4,7 @@ unicode_script: devanagari
 
 ---
 ## चन्द्रमाः
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ चन्द्रमा वा</summary>
 
 चन्द्र᳓मा वा᳓  **अकामयत** -  
 "अहो᳓रात्रा᳓न् अर्धमासा᳓न् मा᳓सान्  
@@ -53,7 +53,7 @@ may I obtain unison with the moon, co-residence \[with him\].”
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ स एतञ्</summary>
 
 स᳓ एत᳓ञ् चन्द्र᳓मसे प्रतीदृ᳓श्यायै पुरोडा᳓शम् प᳓ञ्चदश-कपालन् **नि᳓रवपत्** ।
 </details>
@@ -81,7 +81,7 @@ He poured out this fifteen-cup sacrificial cake for the moon, for Pratīdṛśī
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ ततो वै</summary>
 
 त᳓तो वै᳓ सो᳙ ऽहोरात्रा᳓न् अर्धमासा᳓न् मा᳓सान् ऋतू᳓न्त् सव्ँवत्सर᳓म् **आप्त्वा᳓**  
 चन्द्र᳓मसस् **सा᳓युज्यँ**  
@@ -114,7 +114,7 @@ he obtained unison with the moon, co-residence \[with him\].
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ अहोरात्रान् ह</summary>
 
 अहोरात्रा᳓न् ह वा᳓ अर्धमासा᳓न् मा᳓सान् ऋतू᳓न्त् सव्ँवत्सर᳓म् **आप्त्वा᳓**   
 चन्द्र᳓मसस् **सा᳓युज्यँ** सलोक᳓ताम् **आप्नोति**  
@@ -147,7 +147,7 @@ he obtains unison with the moon, co-residence \[with him\],
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ य उ</summary>
 
 य᳓ उ च+एनद् एवव्ँ᳓ **वे᳓द**, सो᳓ऽत्र **जुहोति** …
 </details>
@@ -189,7 +189,7 @@ He offers here:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ "चन्द्रमसे</summary>
 
 "चन्द्र᳓मसे स्वा᳓हा प्रतीदृ᳓श्यायै स्वा᳓हा ।  
 अहोरात्रे᳓भ्यस् स्वा᳓हा ऽर्धमासे᳓भ्यस् स्वा᳓हा ।  
@@ -232,7 +232,7 @@ To the year hail!”
 
 ## अहोरात्रे
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ अहोरात्रे वा</summary>
 
 अहोरात्रे᳓ वा᳓ अकामयेताम् -  
 "अ᳓त्यहोरात्रे᳓ मुच्येवहि ,  
@@ -274,7 +274,7 @@ may day and night not overtake us two.”
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ ते एतम्</summary>
 
 ते᳓ एत᳓म् अहोरात्रा᳓भ्याञ् चरु᳓न् **नि᳓रवपताम्**  
 द्वया᳓नाव्ँ व्रीँहीणा᳓म् शुक्ला᳓नाञ्च कृष्णा᳓नाञ्च,  
@@ -313,7 +313,7 @@ in the milk of two calving at the same time,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ ततो वै</summary>
 
 त᳓तो वै᳓ ते᳓ अ᳓त्यहोरात्रे᳓ **अमुच्येते** ।  
 नै᳓ने अहोरात्रे᳓ **आप्नुताम्** ।
@@ -347,7 +347,7 @@ Then indeed they two were released beyond day and night;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० अति ह</summary>
 
 अ᳓ति ह वा᳓ अहोरात्रे᳓ **मुच्यते**,  
 नै᳓नम् अहोरात्रे᳓ **आप्नुतो**  
@@ -380,7 +380,7 @@ Indeed, he is released beyond day and night;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ य उ</summary>
 
 य᳓ उ च+एनद् एवव्ँ᳓ **वे᳓द**, सो᳓ऽत्र **जुहोति** …
 </details>
@@ -420,7 +420,7 @@ who sacrifices with this oblation
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ "अह्ने स्वाहा</summary>
 
 "अ᳓ह्ने स्वा᳓हा रा᳓त्रियै स्वा᳓हा ।  
 अ᳓तिमुक्त्यै स्वा᳓हे᳓"ति ॥58॥
@@ -470,7 +470,7 @@ To release beyond hail!”
 </details>
 
 ## उषाः
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ उषा वा</summary>
 
 उषा᳓ वा᳓  **अकामयत** -  
 "प्रिया᳓ ऽऽदित्य᳓स्य सुभ᳓गा स्याम्" इ᳓ति ।
@@ -506,7 +506,7 @@ The dawn desired:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ सैतम् उषसे</summary>
 
 सै᳓त᳓म् उष᳓से चरु᳓न् **नि᳓रवपत्** ।
 </details>
@@ -534,7 +534,7 @@ She poured out this caru for the dawn.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ ततो वै</summary>
 
 त᳓तो वै᳓ सा᳓ प्रिया᳓ ऽऽदित्य᳓स्य सुभ᳓गा ऽभवत् ।
 </details>
@@ -562,7 +562,7 @@ Then indeed she became dear to the sun, fortunate.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ प्रियो ह</summary>
 
 प्रियो᳓ ह वै᳓ समाना᳓नाँ सुभ᳓गो भवति  
 य᳓ एते᳓न हवि᳓षा **य᳓जते**।
@@ -594,7 +594,7 @@ who sacrifices with this oblation
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ य उ</summary>
 
 य᳓ उ च+एनद् एवव्ँ᳓ **वे᳓द**,  
 सो᳓ ऽत्र **जुहोति** …
@@ -633,7 +633,7 @@ He offers here:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ "उषसे स्वाहा</summary>
 
 "उष᳓से स्वा᳓हा व्यु᳙ष्ट्यै स्वा᳓हा । व्यूषु᳓ष्यै स्वा᳓हा व्युच्छ᳓न्त्यै स्वा᳓हा । व्यु᳙ष्टायै स्वा᳓हे᳓"ति ॥59॥
 </details>
@@ -671,7 +671,7 @@ To the dawned hail!”
 </details>
 
 ## नक्षत्रम्
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ अथैतस्मै</summary>
 
 अ᳓थैत᳓स्मै न᳓क्षत्राय चरु᳓न् **नि᳓र्वपति** -  
 "य᳓था त्व᳓न् देवा᳓नाम् **अ᳓स्य्**   
@@ -706,7 +706,7 @@ so may I be among men.'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० यथा ह</summary>
 
 य᳓था ह वा᳓ एत᳓द् देवा᳓नाम्  
 एवँ᳓ ह वा᳓ एष᳓ मनुष्या᳙णाम् भवति,  
@@ -740,7 +740,7 @@ so indeed does he become among men,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ य उ</summary>
 
 य᳓ उ च+एनद् एवव्ँ᳓ **वे᳓द**, सो᳓ऽत्र **जुहोति** …
 </details>
@@ -782,7 +782,7 @@ Here he offers \[an oblation with the formula\]:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ "नक्षत्राय</summary>
 
 "न᳓क्षत्राय स्वा᳓होदेष्यते᳓ स्वा᳓हा । उद्यते᳓ स्वा᳓हो᳓दिताय स्वा᳓हा ।     
 ह᳓रसे स्वा᳓हा भ᳓रसे स्वा᳓हा । भ्रा᳓जसे स्वा᳓हा ते᳓जसे स्वा᳓हा ।   
@@ -840,7 +840,7 @@ To heat-austerity, svāhā! To spiritual preeminence, svāhā!'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ सूर्यो वा</summary>
 
 सू᳓र्यो वा᳓  **अकामयत** -  
 "न᳓क्षत्राणाम् प्रतिष्ठा᳓ **स्याम्**" इ᳓ति ।
@@ -872,7 +872,7 @@ Sūrya, indeed, desired:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ स एतँ</summary>
 
 स᳓ एतँ᳓ सू᳓र्याय न᳓क्षत्रेभ्यश् चरु᳓न् **नि᳓रवपत्** ।
 </details>
@@ -900,7 +900,7 @@ He offered this boiled rice mess to Sūrya \[and\] to the lunar mansions.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ ततो वै</summary>
 
 त᳓तो वै᳓ स᳓ न᳓क्षत्राणाम् **प्रतिष्ठा᳓ ऽभवत्** ।
 </details>
@@ -928,7 +928,7 @@ Then, indeed, he became the foundation of the lunar mansions.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ प्रतिष्ठा ह</summary>
 
 प्रतिष्ठा᳓ ह वै᳓ समाना᳓नाम् **भवति**  
 य᳓ एते᳓न हवि᳓षा **य᳓जते**।
@@ -961,7 +961,7 @@ and who thus knows this.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ य उ</summary>
 
 य᳓ उ च+एनद् एवव्ँ᳓ **वे᳓द**, सो᳓ऽत्र **जुहोति** …
 </details>
@@ -998,7 +998,7 @@ Here he offers \[with the formula\]:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ "सूर्याय स्वाहा</summary>
 
 "सू᳓र्याय स्वा᳓हा न᳓क्षत्रेभ्यस् स्वा᳓हा । प्रतिष्ठा᳓यै स्वा᳓हे᳓"ति ॥61॥
 </details>
@@ -1033,7 +1033,7 @@ To the foundation, svāhā!'
 </details>
 
 ## अदितिः
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ अथैतम् अदित्यै</summary>
 
 अ᳓थैत᳓म् अ᳓दित्यै चरु᳓न् **नि᳓र्वपति** ।
 </details>
@@ -1061,7 +1061,7 @@ Then he offers this boiled rice mess to Aditi.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० इयव्ँ वा</summary>
 
 इयव्ँ᳓ वा᳓ अ᳓दितिर् अस्या᳓म् एव᳓ **प्र᳓तितिष्ठति** ।
 </details>
@@ -1107,7 +1107,7 @@ On this \[earth\] indeed he becomes established.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ सोऽत्र जुहोत्य्</summary>
 
 सो᳓ऽत्र **जुहोत्य्** …  
 "अ᳓दित्यै स्वा᳓हा प्रतिष्ठा᳓यै स्वा᳓हे᳓"ति ॥62॥
@@ -1140,7 +1140,7 @@ Here he offers \[with the formula\]:
 </details>
 
 ## विष्णुः
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ अथैतव्ँ विष्णवे</summary>
 
 अ᳓थैतव्ँ᳓ वि᳓ष्णवे चरु᳓न्नि᳓र्वपति ।
 </details>
@@ -1168,7 +1168,7 @@ Then he offers this boiled rice mess to Viṣṇu.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ यज्ञो वै</summary>
 
 यज्ञो᳓ वै᳓ वि᳓ष्णुर् यज्ञ᳓ एवा᳓न्ततᳶ᳓ प्र᳓तितिष्ठति ।
 </details>
@@ -1207,7 +1207,7 @@ In the sacrifice itself he ultimately becomes established.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३४ सोऽत्र जुहोति</summary>
 
 सो᳓ऽत्र जुहोति ।
 </details>
@@ -1238,7 +1238,7 @@ Here he offers \[with the formula\]:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ "विष्णवे स्वाहा</summary>
 
 "वि᳓ष्णवे स्वा᳓हा यज्ञा᳓य स्वा᳓हा । प्रतिष्ठा᳓यै स्वा᳓हे᳓"ति ॥63॥
 </details>

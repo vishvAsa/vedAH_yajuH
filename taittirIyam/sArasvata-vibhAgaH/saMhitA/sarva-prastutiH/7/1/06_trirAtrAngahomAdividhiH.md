@@ -14,7 +14,7 @@ title = "०६ त्रिरात्राङ्गहोमादिवि�
 
 ## सहस्रतमीस्तुतिः
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ सोमो वै</summary>
 
 सो᳓मो वै᳓ +++(गवां)+++ सह᳓स्रम् अविन्दत् ।  
 </details>
@@ -43,7 +43,7 @@ Soma found a thousand;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ तम् इन्द्रो</summary>
 
 त᳓म् इ᳓न्द्रो᳓ ऽन्वविन्दत् ।  
 </details>
@@ -71,7 +71,7 @@ Indra discovered it after him.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ तौ यमो</summary>
 
 तौ᳓ +++(निकामयमानः)+++ यमो᳓ न्या᳓गच्छत् ।  
 </details>
@@ -99,7 +99,7 @@ Yama approached them
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ ताव् अब्रवीद्</summary>
 
 ता᳓व् अब्रवीद् - "अ᳓स्तु मे᳓ऽत्रा᳓पी᳓"ति ।  
 </details>
@@ -128,7 +128,7 @@ and said to them, 'May I have a share too in it.'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ अस्तु ही३</summary>
 
 अ᳓स्तु ही᳓३ इ᳓त्यब्रूताम् । +++('प्रतिश्रवणे च' इति प्लुतः, अभिपूजिते वा ।)+++  
 </details>
@@ -156,7 +156,7 @@ They said to him, 'Be it so.'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ स यम</summary>
 
 स᳓ यम᳓ +++(गोसमूहात्)+++ ए᳓कस्याव्ँ +++(सहस्रतम्यां)+++ वीर्य᳙म् प᳓र्यपश्यद् - इयव्ँ᳓ वा᳓ अस्य᳓ सह᳓स्रस्य वीर्य᳙म् बिभर्ती᳓ति ।  
 </details>
@@ -186,7 +186,7 @@ Yama saw in one of the (cows) strength.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ ताव् अब्रवीद्</summary>
 
 ता᳓व् अब्रवीद् - इय᳓म् म᳓मा᳓स्त्व्, एत᳓द् युव᳓योर् इ᳓ति ।  
 </details>
@@ -214,7 +214,7 @@ He said to them, 'This one has the strength of the thousand, this be mine, the r
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ ताव् अब्रूताँ</summary>
 
 ता᳓व् अब्रूताँ - +++(वयं)+++ स᳓र्वे वा᳓ एत᳓द् एत᳓स्याव्ँ वीर्य᳙म् [21] प᳓रि पश्यामः ।
 </details>
@@ -242,7 +242,7 @@ They said, 'We all see that in this one is strength [1].
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ ऽँशम् आहरामहा</summary>
 
 +++(अतो)+++ ऽँशम् आ᳓हरामहा इ᳓ति᳓ ।
 </details>
@@ -270,7 +270,7 @@ Let us each have a portion.'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० तस्याम् अँशम्</summary>
 
 त᳓स्याम् अँ᳓शम् आ᳓हरन्त।
 </details>
@@ -293,7 +293,7 @@ So they took shares in the one.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ ताम् अप्सु</summary>
 
 ता᳓म् अप्सु᳓ प्रा᳓वेशयन्थ् - सो᳓मायोदे᳓ही᳓ति ।  
 </details>
@@ -322,7 +322,7 @@ They put her into the waters, saying, 'Come out for Soma.'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ सा रोहिणी</summary>
 
 सा᳓ रो᳓हिणी पिङ्गलै᳓कहायनी+++(=एकवर्षा)+++ +++(तदनुगुण)+++रूप᳓ङ् कृत्वा᳓ त्र᳓यस्त्रिँशता च त्रिभि᳓श्च शतै᳓स् सहो᳓दै᳓त्।  
 </details>
@@ -350,7 +350,7 @@ She came out in the shape of a red brown cow of one year old, together with thre
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ तस्माद्</summary>
 
 त᳓स्माद् रो᳓हिण्या पिङ्गल᳓यै᳓कहायन्या सो᳓मङ् क्रीणीयाद् ।
 </details>
@@ -378,7 +378,7 @@ Therefore let one buy the Soma with a red brown cow one year old.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ य एवव्ँ</summary>
 
 य᳓ एवव्ँ᳓ विद्वा᳓न् रो᳓हिण्या पिङ्गल᳓यै᳓कहायन्या सो᳓मङ्क्रीणा᳓ति᳓, त्र᳓यस्त्रिँशता चैवा᳓स्य त्रिभि᳓श्च [22] शतै᳓स् सो᳓मᳵ क्रीतो᳓ भवति। सु᳓क्रीतेन यजते ।
 </details>
@@ -413,7 +413,7 @@ He, who knowing thus buys the Soma with a red brown cow one year old, buys the S
 
 ## इन्द्रयागे गो-निर्देशः
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ ताम् अप्सु</summary>
 
 ता᳓म् अप्सु᳓ प्रा᳓वेशयन्न्- इ᳓न्द्रायोदे᳓ही᳓ति ।  
 </details>
@@ -442,7 +442,7 @@ They put her into the waters, saying, 'Come out for Indra.'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ सा रोहिणी</summary>
 
 सा᳓ रो᳓हिणी लक्ष्मणा᳓+++(=लक्ष्मवती)+++ पष्ठौही᳓+++(=चतुर्वर्षा)+++ वा᳓र्त्रघ्नी+++(→द्विरूपेत्येके, इन्द्ररूपधारिणीत्यन्ये)+++ +++(तदनुगुण)+++रूप᳓ङ् कृत्वा᳓, त्र᳓यस्त्रिँशता च त्रिभि᳓श्च शतै᳓स्सहो᳓दै᳓त् ।  
 </details>
@@ -470,7 +470,7 @@ She came out in the shape of a red draught animal with good characteristics, des
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ तस्माद्</summary>
 
 त᳓स्माद् रो᳓हिणील्ँ लक्ष्मणा᳓म् पष्ठौहीव्ँ᳓ वा᳓र्त्रघ्नीन् दध्याद् ।
 </details>
@@ -493,7 +493,7 @@ Therefore one should give a red draught animal with good characteristics, destro
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ य एवव्ँ</summary>
 
 य᳓ एवव्ँ᳓ विद्वा᳓न् रो᳓हिणील्ँ लक्ष्मणा᳓म् पष्ठौहीव्ँ᳓ वा᳓र्त्रघ्नीन् द᳓दाति᳓, त्र᳓यस्त्रिँशच्चैवा᳓स्य त्री᳓णि च शता᳓नि, सा दत्ता᳓  भवति ।[23] +++(उक्तमाचार्येण - 'सङ्ग्रामं जित्वा राजन्ये एतां दद्यात्' इति ।)+++
 </details>
@@ -525,7 +525,7 @@ He who knowing thus gives a red draught animal with good characteristics, destro
 
 ## अनुस्तरण-गो-निर्देशः
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ ताम् अप्सु</summary>
 
 ता᳓म् अप्सु᳓ प्रा᳓वेशयन् - यम᳓योदे᳓ही᳓ति ।
 </details>
@@ -548,7 +548,7 @@ They put her into the waters' saying, 'Come out for Yama.'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० सा जरती</summary>
 
 सा᳓ ज᳓रती मूर्खा᳓+++(=रोषणशीला)+++ तज्जघन्या᳓+++(→जघन्यतमरूपा, दुश्शीलेत्यन्ये)+++ +++(तदनुगुण)+++रूप᳓ङ् कृत्वा᳓ त्र᳓यस्त्रिँशता च त्रिभि᳓श् च शतै᳓स् सहो᳓दै᳓त् ।
 </details>
@@ -583,7 +583,7 @@ She came out in the shape of an aged, stupid, utterly bad animal, together with 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ तस्माज् जरतीम्</summary>
 
 त᳓स्माज् ज᳓रतीम् मूर्खा᳓न् तज्जघन्या᳓म् +++(मृताय हन्यमाना, शवस्योपर्य्)+++ अनुस्त᳓रणीङ् कुर्वीत।  
 </details>
@@ -611,7 +611,7 @@ Therefore one should offer as the funeral cow one that is aged, stupid, utterly 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ य एवव्ँ</summary>
 
 य᳓ एवव्ँ᳓ विद्वा᳓ञ् ज᳓रतीम् मूर्खा᳓न् तज्जघन्या᳓म् अनुस्त᳓रणीङ् कुरुते᳓ ,
 त्र᳓यस्त्रिँशच् चैवा᳓स्य त्री᳓णि च शता᳓नि सा᳓ ऽमु᳓ष्मिल्ँ लोके᳓ +++(भोगाय)+++ भवति ।
@@ -643,7 +643,7 @@ If a man knowing thus offers a cow that is aged, stupid, utterly bad, as the fun
 
 ## वरप्राधान्यम्
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ वाग् एव</summary>
 
 +++(एवं दर्शितरूपत्रया)+++ वा᳓ग् एव᳓ सहस्रतमी᳓,
 </details>
@@ -673,7 +673,7 @@ Speech is the thousandth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ तस्माद् वरो</summary>
 
 त᳓स्माद् वरो दे᳓यः ।
 </details>
@@ -703,7 +703,7 @@ Therefore [4] a boon must be given;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ सा हि</summary>
 
 सा᳓ हि᳓ व᳓रः। +++(तद्दानेन)+++ +++(गो)+++सह᳓स्रम् अस्य सा᳓ दत्ता᳓ भवति ।  
 </details>
@@ -733,7 +733,7 @@ for she is a boon, and when she is given she is a thousand.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ तस्माद् वरो</summary>
 
 त᳓स्माद् व᳓रो न᳓ प्रति᳓गृ᳓ह्यः । 
 </details>
@@ -761,7 +761,7 @@ Therefore one must not accept a boon;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ सा हि</summary>
 
 सा᳓ हि᳓ व᳓रः ।
 </details>
@@ -790,7 +790,7 @@ for she is a boon;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ सहस्रम् अस्य</summary>
 
 सह᳓स्रम् अस्य प्र᳓तिगृहीतम् भवति ।
 </details>
@@ -820,7 +820,7 @@ verily he would be accepting a thousand.
 
 ## वरदानप्रक्रिया
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ "इयव्ँ वर"</summary>
 
 "इयव्ँ᳓ व᳓र" इ᳓ति +++(प्रतिग्राहयिता)+++ ब्रूया᳓द् ।  
 </details>
@@ -849,7 +849,7 @@ Let him say, 'She is a boon',
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० अथान्याम्</summary>
 
 अ᳓थान्या᳓म् +++(अन्यो)+++ ब्रूयाद् - "इय᳓म् म᳓मे᳓"ति ।  
 </details>
@@ -877,7 +877,7 @@ and of another, 'Let this be mine';
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ तथास्य तत्</summary>
 
 त᳓थास्य त᳓त् सह᳓स्रम् अ᳓प्रतिगृहीतम् भवति ।
 </details>
@@ -907,7 +907,7 @@ verily he avoids accepting a thousand.
 
 ## सहस्रतमीलक्षणम्
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ उभयतएनी स्यात्</summary>
 
 +++(सहस्रतमी)+++ उभयत-एनी᳓+++(=शुक्ला)+++ स्यात् ।
 </details>
@@ -937,7 +937,7 @@ She should be spotted on either side.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ तद् आहुर्</summary>
 
 त᳓द् आहुर् +++(अन्ये)+++ - अन्यत-एनी᳓+++(=शुक्ला)+++ स्यात् ।
 </details>
@@ -967,7 +967,7 @@ They say, 'Let her be spotted on one side only;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३४ सहस्रम्</summary>
 
 +++(तस्यास् सहस्रेण तुल्यत्वात्)+++ सह᳓स्रम् पर᳓स्ताद् +++(पार्श्वे)+++ ए᳓तम् +++(शुक्लम्)+++ इ᳓ति ।
 </details>
@@ -997,7 +997,7 @@ spotted is the thousand on the other side.'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ यैव वरः</summary>
 
 +++(पक्षान्तरमाह -)+++ यै᳓व᳓ व᳓रः कल्याणी᳓ रूप᳓-समृद्धा सा᳓ स्यात् ।  
 </details>
@@ -1025,7 +1025,7 @@ The one for a boon [5] should be beautiful, perfect in form;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ सा हि</summary>
 
 सा᳓ हि᳓ व᳓रः ।
 </details>
@@ -1048,7 +1048,7 @@ for she is a boon;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३७ समृद्ध्यै</summary>
 
 स᳓मृद्ध्यै +++(दातुः)+++ ।
 </details>
@@ -1078,7 +1078,7 @@ for she is a boon;
 
 ## आघ्रापणम्
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ ताम्</summary>
 
 ता᳓म् उ᳓त्तरेणा᳓ग्नीध्रम् पर्याणी᳓याहवनी᳓यस्या᳓न्ते द्रोण-कलश᳓म् अ᳓व घ्रा᳓प᳓ये᳓द् -
 </details>
@@ -1106,7 +1106,7 @@ Leading her round to the north of the Agnidh's place he makes her smell the wood
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३९ "आ जिघ्र</summary>
 
 +++(सप्तपदा शक्वरी सर्वे च पादा अष्टाक्षराः ।)+++  
 "आ᳓ जिघ्र कल᳓शम् मह्य्  
@@ -1138,7 +1138,7 @@ Leading her round to the north of the Agnidh's place he makes her smell the wood
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४० आ त्वा</summary>
 
 आ᳓ त्वा᳓ वि᳓शन्त्व् इ᳓न्दवस्+++(=सोमरसाः)+++  
 समुद्र᳓म् इव सि᳓न्धवः ।
@@ -1167,7 +1167,7 @@ Let the drops enter thee as the streams the ocean;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४१ सा मा</summary>
 
 सा᳓ +++(सहस्रतमी)+++ मा सह᳓स्र आ᳓ भज ।
 </details>
@@ -1195,7 +1195,7 @@ Give me a share in a thousand,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४२ प्रजया पशुभिस्</summary>
 
 प्रज᳓या पशु᳓भिस् सह᳓
 </details>
@@ -1218,7 +1218,7 @@ with offspring, with cattle;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४३ पुनर् मा</summary>
 
 पु᳓नर् मा᳓ विशताद् रयि᳓र्" इ᳓ति ।
 </details>
@@ -1246,7 +1246,7 @@ Let wealth again visit me.'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४४ प्रजयैवैनम्</summary>
 
 प्रज᳓यैवै᳓नम् पशु᳓भी रय्या᳓ स᳓मर्धयति । (26)
 </details>
@@ -1274,7 +1274,7 @@ Verily he unites him with offspring, with cattle, with wealth [6].
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४५ प्रजावान्</summary>
 
 प्रजा᳓वान् पशुमा᳓न् रयिमा᳓न् भवति य᳓ एवव्ँ᳓ वे᳓द ।
 </details>
@@ -1299,7 +1299,7 @@ He becomes rich in offspring, in cattle, in wealth, who knows thus.
 
 ## होमः
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४६ तया</summary>
 
 त᳓या सहा᳓ग्नीध्रम् परे᳓त्य पुर᳓स्तात् प्रती᳓च्यान् ति᳓ष्ठन्त्याञ् जुहुयाद् -
 </details>
@@ -1329,7 +1329,7 @@ Having gone round the Agnidh's place with her, he should offer in front, while t
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४७ "उभा जिग्यथुर्</summary>
 
 "उभा᳓ +++(इन्द्रविष्णू)+++ जिग्य᳓थु᳓र्+++(=जयथः)+++ ।
 </details>
@@ -1357,7 +1357,7 @@ Having gone round the Agnidh's place with her, he should offer in front, while t
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४८ न परा</summary>
 
 न᳓ प᳓रा जयेथे ।
 </details>
@@ -1385,7 +1385,7 @@ ye are not conquered;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४९ न परा</summary>
 
 न᳓ प᳓रा जिग्ये कतर᳓श् चनै᳓नोः ।
 </details>
@@ -1413,7 +1413,7 @@ Neither of the two of them hath been defeated;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५० इन्द्रश् च</summary>
 
 +++(त्वम्)+++ इ᳓न्द्रश् च +++(हे)+++ विष्णो य᳓द् +++(अस्मिन् गवि)+++ अ᳓पस्पृधेथान्,  
 त्रेधा᳓ सह᳓स्रव्ँ +++(गावं)+++ वि᳓ त᳓दैरयेथाम्+++(=विभक्तवन्तौ)+++" इ᳓ति ।
@@ -1451,7 +1451,7 @@ vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/2/11_traidh
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५१ त्रेधाविभक्तव्ँ</summary>
 
 +++(ननु)+++ त्रेधा-विभक्तव्ँ᳓ वै᳓ त्रिरात्रे᳓ सह᳓स्रम् +++(गौः᳓ - "ब्रह्म᳓णे चाग्नी᳓धे च दे᳓ये᳓ति" पक्षे)+++ ।
 </details>
@@ -1479,7 +1479,7 @@ The thousand is divided into three parts at the three-night festival;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५२ साहस्रीम्</summary>
 
 सा᳓हस्री᳓म् एवै᳓नाङ् करोति +++(अनेन कर्मणा)+++ ।  
 </details>
@@ -1507,7 +1507,7 @@ verily he makes her possessed of a thousand,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५३ सहस्रस्यैवैनाम्</summary>
 
 सह᳓स्रस्यैवै᳓नाम् मा᳓त्राङ् करोति ।(27)
 </details>
@@ -1535,7 +1535,7 @@ he makes her the measure of a thousand [7].
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५४ रूपाणि जुहोति</summary>
 
 +++(यान्यश्वमेधे प्रसिद्धानि 'अञ्जन्नेताय' इत्यादीनि)+++ रूपा᳓णि +++(यथार्थमूहित्वा)+++ जुहोति ।
 </details>
@@ -1563,7 +1563,7 @@ He offers to her forms;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५५ रूपैरेवैनाँ</summary>
 
 रूपै᳓रेवै᳓नाँ स᳓मर्धयति ।
 </details>
@@ -1591,7 +1591,7 @@ verily he unites her with her forms.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५६ तस्या उपोत्थाय</summary>
 
 त᳓स्या उपोत्था᳓य क᳓र्णमा᳓ जपेत् -
 </details>
@@ -1622,7 +1622,7 @@ Rising up he mutters in her ear,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५७ "इडे रन्ते</summary>
 
 +++('आमन्त्रितं पूर्वमविद्यमानवत्' इत्यविद्यमानत्वान्निघाताभावः)+++  
 "इ᳓डे र᳓न्ते᳓+++(=रतिहेतो)+++ ऽदिते+++(=अखण्डिते)+++ स᳓रस्वति  
@@ -1659,7 +1659,7 @@ Rising up he mutters in her ear,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५८ सुकृतम् मा</summary>
 
 सुकृ᳓तम् मा देवे᳓षु ब्रू᳓ता᳓द्" +++(भवती)+++  
 इ᳓ति ।
@@ -1688,7 +1688,7 @@ Proclaim me among the gods as a doer of good deeds.'
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५९ देवेभ्य एवैनम्</summary>
 
 देवे᳓भ्य एवै᳓नम् आ᳓ वेदयति᳓ । अ᳓न्व् एनन् +++(सुकर्माणं)+++ देवा᳓ बुध्यन्ते ॥ [28]
 </details>

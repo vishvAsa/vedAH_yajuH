@@ -1,6 +1,5 @@
 +++
 title = "२९ सूर्यसक्रांतिव्यतीपातवैधृतियोगेषु जन्मनि शान्तिविधिः"
-
 +++
 ॥ सूर्यसक्रांतिव्यतीपातवैधृतियोगेषु जन्मनि शान्तिविधिः॥ (वो. गृ. शे. सू. ६. ८ ) 
 
@@ -113,13 +112,134 @@ title = "२९ सूर्यसक्रांतिव्यतीपात�
 
 इति रुद्रञ्चावाह्य ) व्याहृतिपूर्वकं सम्पूजयेत् ॥ अथर्त्विजश्चतुर्दिक्षूपविष्य कुम्भमन्वारभ्य – अष्टोत्तरसहस्रमष्टोत्तरशतमष्टाविंशतिं वा 'त्र्यबकं' इति मन्त्रं, 
 
-> सूर्यो देवीमुषसँ राचमानामर्यः । न योषामभ्येति पश्चात् ॥ यत्रा नरो देवयन्तो युगानि । वितन्वते प्रतिभद्राय भद्रम् ॥ १ ॥ भद्रा अश्वा हरितः सूर्यस्य । चित्रा एतग्वा अनुमाद्यासः ॥ नमस्यन्तो दिव आ पृष्ठमस्थुः । परिद्यावापृथिवी यन्ति सद्यः॥ २ ॥ तत्सूर्यस्य देवत्वं तन्महित्वम् । मध्या कर्तोर्विततँसञ्जभार । यदेदयुक्त हरितः सधस्थात् । आद्रात्रीवासस्तनुतेऽसिमस्मै ॥ ३ ॥ तन्मित्रस्य वरुणस्याऽभिचक्षे । सूर्यो रूपं कृणुते धोरुपस्थं ॥ अनन्तमन्यदुर्शदस्य पाजः । कृष्णमन्यद्धरितः सम्भरन्ति ॥ ४ ॥ अद्या देवा उदिता सूर्यस्य । निरँहसः पितानिरवद्यात् । तन्नो मित्रो वरुणो मामहन्ताम् । अदितिः सिन्धुः पृथिवी उत द्यौः ॥ ५ ॥ दिवो रुक्म उरुचक्षा उदेति । दूरे अर्थस्तरणिजमानः ॥ नूनञ्जनाः सूर्येण प्रसूताः । आयन्नर्थानि कृणवन्नपाँसि ॥६॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ सूर्यो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ सूर्यो</summary>
+
+सू᳓र्यो देवी᳓मुष᳓सँ रो᳓चमानाम᳓र्यः ।  
+न᳓ यो᳓षामभ्ये᳙ति पश्चा᳓त् ।  
+य᳓त्रा न᳓रो देवय᳓न्तो युगा᳓नि ।  
+वितन्व᳓ते प्र᳓ति भद्रा᳓य भद्र᳓म् ।
+</details>
+</div>
+
+ ॥ १ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/115/03_bhadrA_ashvA.md">
+भद्रा᳓ अ᳓श्वा हरि᳓तः सू᳓रियस्य  
+चित्रा᳓ ए᳓तग्वा अनुमा᳓दियासः  
+नमस्य᳓न्तो दिव᳓ आ᳓ पृष्ठ᳓म् अस्थुः  
+प᳓रि द्या᳓वापृथिवी᳓ यन्ति सद्यः᳓
+</div>
+
+॥ २ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/115/04_tatsUryasya_devatvaM.md">
+त᳓त् सू᳓र्यस्य देवत्वं᳓ त᳓न् महित्व᳓म्  
+मध्या᳓ क᳓र्तोर् वि᳓ततं सं᳓ जभार  
+यदे᳓द् अ᳓युक्त हरि᳓तः सध᳓स्थाद्  
+आ᳓द् रा᳓त्री वा᳓सस् तनुते सिम᳓स्मै
+</div>
+
+ ॥ ३ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/115/05_tanmitrasya_varuNasyAbhichaxe.md">
+त᳓न् मित्र᳓स्य व᳓रुणस्याभिच᳓क्षे  
+सू᳓र्यो रूपं᳓ कृणुते द्यो᳓र् उप᳓स्थे  
+अनन्त᳓म् अन्य᳓द् रु᳓शद् अस्य पा᳓जः  
+कृष्ण᳓म् अन्य᳓द् धरि᳓तः स᳓म् भरन्ति
+</div>
+
+ ॥ ४ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/115/06_adyA_devA.md">
+अद्या᳓ देवा उ᳓दिता सू᳓रियस्य  
+नि᳓र् अं᳓हसः पिपृता᳓ नि᳓र् अवद्या᳓त्  
+त᳓न् नो मित्रो᳓ व᳓रुणो मामहन्ताम्  
+अ᳓दितिः सि᳓न्धुः पृथिवी᳓ उत᳓ द्यउः᳓
+</div>
+
+ ॥ ५ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ दिवो\ रुक्म" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni">
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ दिवो रुक्म</summary>
+
+दिवो᳓ रुक्म᳓ उरुच᳓क्षा उ᳓देति ।   
+दूरे᳓ अर्थस्तर᳓णिर्भ्रा᳓जमानः ।  
+नून᳓ञ्ज᳓नास्सू᳓र्येण प्र᳓सूताः ।   
+आ᳓य᳓न्न᳓र्थानि कृण᳓वन्न᳓पाँसि ।
+</details>
+</div>
+
+ ॥६॥
 
 इति सूर्यसूक्तं, 
 
-> सोमो धेनुँसोमो अर्वन्तमाशुम् । सोमो वीरं कर्मण्यं ददातु ॥ सादन्यं विदथ्यँ सभेयम् । पितु श्रवणं यो ददाशवस्मै ॥ १ ॥ अषाढं युत्सु पृतनासु पप्रिंम् । सुवर्षामप्स्वां वृजनस्य गोपाम् ॥ भरेषुजाँ सुक्षितिँ सुश्रवसम् । जयन्तन्त्वामनुमदेम सोम ॥ २ ॥ त्वँ सोम कर्तुभिः सुक्रतुर्भूः। त्वं दक्षैः सुदक्षो विश्ववेदाः ॥ त्वं वृषा वृषत्वेभिर्महित्वा । हुम्नेभिर्युम्न्यभवो नृचक्षाः ॥ ३ ॥ या ते धामानि हविषा यजन्ति । ता ते विश्वा परिभूरस्तु यज्ञम् ॥ गयस्फानः प्रतरणः सुवीरः । अवीरहा प्रचरा सोम दुर्यान् ॥ ४ ॥ त्वमिमा ओषधीः सोम विश्वाः । त्वमपो अजनयस्त्वनाः ॥ त्वमाततन्योर्वन्तरिक्षम् । त्वं ज्योतिषा वितमो ववर्थ ॥ ५ ॥ या ते धामानि दिवि या पृथिव्याम् । या पर्वतेष्वोषधष्विप्सु ॥ तभिर्नो विश्वैः सुमना अहेडन् । राजन्सोम प्रति हव्या गृभाय ॥ ६ ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ सोमो\ धेनुं," url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/3_saumyAdi-sUktAni/01_somaH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ सोमो धेनुं,</summary>
+
+सो᳓मो धेनुं᳓, सो᳓मो अ᳓र्वन्तम् आशुं᳓  
+सो᳓मो वीरं᳓ कर्मण्यं᳙ **ददातु** ।  
+सादन्यं᳙+++(←सदन)+++ विदथ्यं᳙ सभे᳓यं  
+पितुश्-श्र᳓वणय्ँ यो᳓ **द᳓दाशद्**+++(=दद्यात्)+++ अस्मै +++(यजमानाय)+++ ॥
+</details>
+</div>
+
+ ॥ १ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १८\ अषाढय्ँ\ युत्सु" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/4_upahomAdi/3">
+<details open><summary>विश्वास-प्रस्तुतिः - १८ अषाढय्ँ युत्सु</summary>
+
+अ᳓षाढय्ँ युत्सु᳓ पृ᳓तनासु प᳓प्रिम् ।  
+सुवर्षा᳓मप्स्वाव्ँ᳓ वृज᳓नस्य गोपा᳓म् ।  
+भरेषुजाँ᳓ सुक्षितिँ᳓ सुश्र᳓वसम् ।  
+ज᳓यन्तन्त्वा᳓म᳓नुमदेम सोम ।  
+</details>
+</div>
+
+ ॥ २ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/3/19_tva.N_soma.md">
+त्वँ᳓ सोम क्र᳓तुभिस्सुक्र᳓तुर्भूः ।  
+त्व᳓द᳓न्द᳓क्षैस्सुद᳓क्षो विश्व᳓वेदाः ।  
+त्वव्ँ᳓ वृ᳓षा वृषत्वे᳓भिर्महित्वा᳓ ।  
+द्युम्ने᳓भिर्द्युम्न्य᳙भवो नृच᳓क्षाः ।
+</div>
+
+ ॥ ३ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०९\ या\ ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/2_somayAgArambhaH/10_shAlApraveshAdikam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ या ते</summary>
+
++++(हे सोम)+++ या᳓ ते धा᳓मानि हवि᳓षा य᳓जन्ति  
+ता᳓ ते वि᳓श्वा परि-भू᳓र् अस्तु यज्ञ᳓म्+++(स्य)+++ ।
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/2_somayAgArambhaH/10_shAlApraveshAdikam/10_gayasphAna_prataraNas_suvIro.md">
+गय+++(=गृह)+++स्फा᳓नᳶ+++(=वर्धयिता)+++ प्रत᳓रणस् सुवी᳓रो᳓  
+ऽ+++(स्वपक्ष)+++वीरहा प्र᳓ चरा सोम दु᳓र्यान्+++(=गृहान् [प्राग्वंशदीन्])+++ ॥
+</div>
+
+ ॥ ४ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/091/22_tvamimA_oShadhIH.md">
+तुव᳓म् इमा᳓ ओ᳓षधीः सोम वि᳓श्वास्  
+तुव᳓म् अपो᳓ अजनयस् तुवं᳓ गाः᳓  
+त्व᳓म् आ᳓ ततन्थ उरु᳓ अन्त᳓रिक्षं  
+तुवं᳓ ज्यो᳓तिषा वि᳓ त᳓मो ववर्थ
+</div>
+
+ ॥ ५ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ या\ ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/3/14_kAmyA_yAjyApuronuvAkyAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ या ते</summary>
+
+या᳓ ते धा᳓मानि दिवि᳓ या᳓ पृथिव्याय्ँ᳓ या᳓ प᳓र्वतेष्वो᳓षधीष्वप्सु᳓ ।   
+ते᳓भिर्नो वि᳓श्वैः सुम᳓ना अ᳓हेडन्रा᳓जन्त्सोम प्र᳓ति हव्या᳓ गृभाय ।
+</details>
+</div>
+
+ ॥ ६ ॥
 
 इति सोमसूक्तं, 
 

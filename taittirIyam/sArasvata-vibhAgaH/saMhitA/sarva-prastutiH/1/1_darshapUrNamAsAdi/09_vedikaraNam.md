@@ -994,35 +994,11 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/1_darshapUrNamAsAdi/09_vedikaraNam/17_devasya_savitus_save.md">
+</div>
 
-देव᳓स्य सवितु᳓स् सवे᳓ +++(=अनुज्ञायाम्)+++  
-क᳓र्म कृण्वन्ति वेध᳓सः+++(=ऋत्विजः)+++ ।  
-+++(ततो मम नापराधः।)+++
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-On the impulse of the god Savitr wise ones perform the rite.
-</details>
-
-<details><summary>मूलम्</summary>
-
-दे॒वस्य॑ सवि॒तुस्स॒वे कर्म॑ कृण्वन्ति वे॒धसः॑ ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-दे॒वस्य॑ । स॒वि॒तुः । स॒वे । कर्म॑ । कृ॒ण्व॒न्ति॒ । वे॒धसः॑ । 
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-सवितुः सर्वप्रेरकस्य देवस्य सवे अनुज्ञायाम् अनुज्ञां लब्ध्वैव वेधसो विधायका ऋत्विजः कर्म कृण्वन्ति । यत एवं, तस्मादहमपि देवेन सवित्राऽनुज्ञात एव वेदिं खनामि । ततो मम नापराध इति । कृवि जिघांसायां, कृवि हिंसाकरणयोरित्यन्ये । 'धिन्विकृण्व्योर च' (पा.सू. 3.1.80) इत्युप्रत्ययः, 'अतो लोपः' (पा.सू. 6.4.48) । 'सवजवौ छन्दसि' (पा.सू. 3.3.56 वा 4) इति सवशब्दोऽजन्तत्वादन्तोदात्तः ॥
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/09_vedikaraNam/17_devasya_savitus_save.md">
+</div>
 
 ____
 

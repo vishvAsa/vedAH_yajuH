@@ -1275,64 +1275,11 @@ O lord of the homestead, find a homestead for me.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/09_upAshvabhiShavamantrAH/25_namo_rudrAya.md">
+</div>
 
-न᳓मो रुद्रा᳓य वास्तोष्प᳓तये ।  
-आ᳓यने विद्र᳓वणे ॥102॥  
-उद्या᳓ने य᳓त्परा᳓यणे ।  
-आव᳓र्तने विव᳓र्तने ।  
-यो᳓ गोपाय᳓ति तँ᳓ हुवे ।  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Homage to Rudra, lord of the homestead,  
-in coming, in running away;
-
-in setting forth, in departing,  
-in turning towards, in turning away,  
-whoever watches over, him I call.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमो॑ रु॒द्राय॑ वास्तो॒ष्पत॑ये ।  
-आय॑ने वि॒द्रव॑णे ॥102॥  
-उ॒द्याने॒ यत्प॒राय॑णे ।  
-आ॒वर्त॑ने वि॒वर्त॑ने ।  
-यो गो॑पा॒यति॒ तँ हु॑वे ।  
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-न᳓मः । रुद्रा᳓य । वास्तोष्प᳓तये । आ᳓यने । विद्र᳓वणे । उद्-या᳓ने । य᳓त् । परा᳓यणे । आव᳓र्तने । वि-व᳓र्तने । यः᳓ । गोपाय᳓ति । त᳓म् । हुवे ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-नमः रुद्राय देवाय वास्तोष्पतये गृहग्रामादिस्वामिने आयने वास्तौ वस्तुं आगमने प्रवेशने विद्रवणे वास्तोरन्यत्र गमने उद्याने उत्थाने अन्यत्र वासार्थं वास्तोः त्यागे परायणे मृत्वा वास्तोः त्यागे च यत् यः गोपायति । 'सुपां सुलुक्' इति लुक् । यश्च आवर्तने गत्वा पुनरागमने विवर्तने वास्तौ विविधं वर्तने च वास्तव्यान् गोपायति रक्षति तं हुवे आह्वयामि आराधयितुं तस्मै वा इदं जुहोमि । शपो लुक् ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथावभृथगमनकाले होममन्त्रम् आह—  
-नमो रुद्रायं वास्तोष्पत॑ये ।  
-आज्यने विद्रणे ( ७ ) ।  
-उद्याने यत्परायणे ।  
-आवर्तने विवर्तने ।  
-यो गोपायति त हुंबे, इति ।  
-वास्तोष्पतये गृहग्रामादिभूमिस्वामिने रुद्राय नमोऽस्तु ।  
-आयने वास्तुं प्रत्यागमने प्रवेशावसरे विद्रवणे वास्तोः सकाशादन्यत्र गमनावसर उद्यानेऽ- न्यत्र वासार्थं वास्तोः परित्यागे परायणे मरणेन वास्तोः परित्यागे यत्र यो रुद्रो गोपायति ।  
-आवर्तनं कुत्रचित्वा पुनर्वास्तुं प्रत्यागमनमावर्तनम् ।  
-तस्मिन्-एव वास्तौ विविधं वर्तनं विवर्तनम् ।  
-तत्रोभयत्र च यो रुद्रो गोपायति तं रुद्रं हुवे, आराधयितुमाह्वयामि ।  
-अथ यस्त्रिविधः सक्तहोमस्तत्र प्रथमो मन्त्रो "विश्वलोपविश्वदावस्य" इत्य् असौ संहितायामेवाऽऽन्नातः ।  
-अत्र द्वितीयमन्त्रम् आह—  
-यान्य॑पामित्या-न्यप्र॑तीतान्यस्मिं ।
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/09_upAshvabhiShavamantrAH/25_namo_rudrAya.md">
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

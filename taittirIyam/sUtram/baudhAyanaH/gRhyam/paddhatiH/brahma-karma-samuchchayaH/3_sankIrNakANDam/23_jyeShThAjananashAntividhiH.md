@@ -1,6 +1,5 @@
 +++
 title = "२३ ज्येष्ठाजननशान्तिविधिः"
-
 +++
 ॥ ज्येष्ठाजननशान्तिविधिः ॥ स्मृत्यन्तरे- 
 
@@ -98,8 +97,65 @@ title = "२३ ज्येष्ठाजननशान्तिविधि�
 
 इति इन्द्रसूक्तं (१३)
 
-> मित्रो जनान्यातयति प्रजानन्मित्रो दाधार पृथिवीमुत द्याम् । मित्रः कृष्टीरनिमिषाभिचष्टे सत्याय हव्यं घृतवद्विधेम ॥ १ ॥ प्र स मित्र मर्तो अस्तु प्रयस्वान्यस्त आदित्य शिक्षति व्रतेन । न हन्यते न जीयते त्वोतो नैनमँहो अश्नोत्यन्तितो न दूरात् ॥ २ ॥ अयं मित्रो नमस्यः सुशेवः । राजा सुक्षत्रो अजनिष्ट वेधाः । तस्य वयँसुमतौ यज्ञियस्य । अपि भद्रे सौमनसे स्याम ॥ ३ ॥ अनमीवास इडया मदन्तः। मितज्मवो वरिमन्ना पृथिव्याः ॥ आदित्यस्य व्रतभुपक्ष्यन्तः । वयं मित्रस्य सुमतौ स्याम ॥ ४ ॥ मित्रन्न इँशिम्या गोषु गव्यवत् । स्वाधियो विदथे अप्स्वजीजनन् ॥ अरेजयता्ँ रोदसी पाजसा गिरा। पतिप्रियं यजतं जनुषामवः ॥ ५ ॥ महाँ आदित्यो नमसोपसद्यः । यातयज्जनो गृणते सुशेवः । तस्मा एतत्पन्यतमाय जुष्टम् । अग्नौ मित्राय हविराजुहोत ॥ ६ ॥
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/4/11_rAjasUyagatA_yAjyApuronuvAkyAH/mitro_janAn.md">
+मित्रो᳓ ज᳓नान् **यातयति** प्रजान᳓न्,  
+मित्रो᳓ **दाधार** पृथिवी᳓म् उत᳓ द्या᳓म् ।  
+मित्रᳵ᳓ कृष्टी᳓र्+++(=मानुषान्)+++ अ᳓निमिषा **ऽभि᳓ चष्टे**+++(=वीक्षते)+++,  
+सत्या᳓य हव्यं᳓ घृत᳓वद् **विधेम**+++(←विध्)+++॥
+</div>
+
+ ॥ १ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/059/02_pra_sa.md">
+प्र᳓ स᳓ मित्र म᳓र्तो **अस्तु प्र᳓-यस्+++(=यत्ने)+++-वान्**,  
+य᳓स् त आदित्य **शि᳓क्षति** व्रते᳓न।  
+न᳓ हन्यते न᳓ जीयते +++(यस्)+++ त्वो᳓तो+++(=त्वद्रक्षितः, →तृतीया कर्मणीति स्वरः)+++ - नै᳓नम्  
+अँ᳓हो अश्नोत्य᳓न्तितो न᳓ दूरा᳓त् ॥
+</div>
+
+ ॥ २ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १४\ अयम्मित्रो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni">
+<details open><summary>विश्वास-प्रस्तुतिः - १४ अयम्मित्रो</summary>
+
+अय᳓म्मित्रो᳓ नमस्य᳙स्सुशे᳓वः ।  
+रा᳓जा सुक्षत्रो᳓ अजनिष्ट वेधाः᳓ ।   
+त᳓स्य वयँ᳓ सुमतौ᳓ यज्ञि᳓यस्य ।  
+अ᳓पि भद्रे᳓ सौमनसे᳓ स्याम ।
+</details>
+</div>
+
+ ॥ ३ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १५\ अनमीवास\ इडया" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni">
+<details open><summary>विश्वास-प्रस्तुतिः - १५ अनमीवास इडया</summary>
+
+अनमीवा᳓स इ᳓डया म᳓दन्तः ।  
+मित᳓ज्मवो व᳓रिमन्ना᳓ पृथिव्याः᳓ ।  
+आदित्य᳓स्य व्रत᳓मुपक्ष्य᳓न्तः ॥ 53 ॥  
+वय᳓म्मित्र᳓स्य सुमतौ᳓ स्याम ।
+</details>
+</div>
+
+ ॥ ४ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni/16_mitranna_I.N_shimyA.md">
+मित्र᳓न्न᳓ ईँ᳓ शि᳓म्या गो᳓षु गव्य᳓वत् ।  
+स्वाधि᳓यो विद᳓थे अप्स्व᳓जीजनन् ।   
+अ᳓रेजयताँ रो᳓दसी पा᳓जसा गिरा᳓ ।  
+प्र᳓ति प्रियय्ँ᳓यजत᳓ञ्जनु᳓षाम᳓वः ।
+</div>
+
+ ॥ ५ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/059/05_mahA_N_Adityo.md">
+महाँ᳓ आदित्यो᳓ न᳓मसोपस᳓द्यो  
+यातय᳓ज्जनो गृणते᳓ सुशे᳓वः  
+त᳓स्मा एत᳓त् प᳓न्यतमाय जु᳓ष्टम्  
+अग्नउ᳓ मित्रा᳓य हवि᳓र् आ᳓ जुहोत
+</div>
+
+ ॥ ६ ॥
 
 इति मित्रसूक्तं, 
 

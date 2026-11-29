@@ -11,7 +11,7 @@ title = "१८ ब्रह्मोद्यम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ किँ स्विद्</summary>
 
 किँ᳓ स्विद् आसीत् पूर्व᳓-चित्तिᳶ+++(=ज्ञानम्)+++,
 </details>
@@ -39,7 +39,7 @@ What was the first conception?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ किँ स्विद्</summary>
 
 किँ᳓ स्विद् आसीद् बृह᳓द् व᳓यः+++(=पक्षी)+++ ।
 </details>
@@ -67,7 +67,7 @@ What was the great age?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ किँ स्विद्</summary>
 
 किँ᳓ स्विद् आसीत् पिशङ्गिला᳓+++(=नानावर्णा)+++ ,
 </details>
@@ -95,7 +95,7 @@ What was the tawny one?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ किँ स्विद्</summary>
 
 किँ᳓ स्विद् आसीत् पिलिप्पिला᳓+++(=प्रीणयित्री)+++ ।
 </details>
@@ -133,7 +133,7 @@ What was the smooth one?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ द्यौर् आसीत्</summary>
 
 द्यौ᳓र् आसीत् पूर्व᳓-चित्तिर् ,
 </details>
@@ -161,7 +161,7 @@ The sky was the first conception.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अश्व आसीद्</summary>
 
 अ᳓श्व+++(=दधिक्रावा प्रोषपदासु)+++ आसीद् बृह᳓द् व᳓यः+++(=सूर्यः)+++ ।
 </details>
@@ -189,7 +189,7 @@ The horse was the great age.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ रात्रिर् आसीत्</summary>
 
 रा᳓त्रिर् आसीत् पिशङ्गिला᳓,
 </details>
@@ -217,7 +217,7 @@ The night was the tawny one.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ ऽविर् आसीत्</summary>
 
 ऽवि᳓र्+++(=मेषराशिः)+++ आसीत् पिलिप्पिला᳓ ।
 </details>
@@ -261,7 +261,7 @@ The sheep was the smooth one.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ कस् स्विद्</summary>
 
 क᳓स् स्विद् एकाकी᳓ चरति ,
 </details>
@@ -289,7 +289,7 @@ Who moveth alone?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० क उ</summary>
 
 क᳓ उ स्विज् जायते पु᳓नः ।
 </details>
@@ -317,7 +317,7 @@ Who too is born again?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ किँ स्विद्</summary>
 
 किँ᳓ स्विद् हिम᳓स्य भेषज᳓ङ् ,
 </details>
@@ -345,7 +345,7 @@ What is the remedy for the cold?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ किँ स्विद्</summary>
 
 किँ᳓ स्विद् आव᳓पनम् मह᳓त् ।
 </details>
@@ -381,7 +381,7 @@ What is the great enveloper?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ सूर्य एकाकी</summary>
 
 सू᳓र्य एकाकी᳓ चरति ,
 </details>
@@ -409,7 +409,7 @@ The sun moveth alone [1].
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ चन्द्रमा जायते</summary>
 
 चन्द्र᳓मा जायते पु᳓नः ।
 </details>
@@ -437,7 +437,7 @@ The moon is born again.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ अग्निर् हिमस्य</summary>
 
 अग्नि᳓र् हिम᳓स्य भेषज᳓म् ,
 </details>
@@ -465,7 +465,7 @@ Fire is the remedy for the cold.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ भूमिर् आवपनम्</summary>
 
 भू᳓मिर् +++(ओषध्यादीनां)+++ आव᳓पनम् मह᳓त् ।
 </details>
@@ -502,7 +502,7 @@ Earth is the great enveloper.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ पृच्छामि त्वा</summary>
 
 पृच्छा᳓मि त्वा प᳓रम् अ᳓न्तम् पृथिव्याᳶ᳓ ,
 </details>
@@ -530,7 +530,7 @@ I ask thee of the furthest end of the earth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ पृच्छामि त्वा</summary>
 
 पृच्छा᳓मि त्वा भु᳓वनस्य ना᳓भिम् ।
 </details>
@@ -558,7 +558,7 @@ I ask thee of the navel of the world.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ पृच्छामि त्वा</summary>
 
 पृच्छा᳓मि त्वा वृ᳓ष्णो अ᳓श्वस्य रे᳓तᳶ ,
 </details>
@@ -586,7 +586,7 @@ I ask thee of the seed of the strong horse.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० पृच्छामि वाच</summary>
 
 पृच्छा᳓मि वाचᳶ᳓ परमव्ँ᳓ व्योम ।
 </details>
@@ -622,7 +622,7 @@ I ask thee of speech's highest realm.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ वेदिम् आहु</summary>
 
 वे᳓दिम् आहुᳶ प᳓रम् अ᳓न्तम् पृथिव्या᳓ ,
 </details>
@@ -650,7 +650,7 @@ They call the altar-ground the furthest end of the earth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ यज्ञम् आहुर्</summary>
 
 यज्ञ᳓म् आहुर् भु᳓वनस्य ना᳓भिम् ।
 </details>
@@ -678,7 +678,7 @@ They call the sacrifice the navel of the world.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ सोमम् आहुर्</summary>
 
 सो᳓मम् आहुर् वृ᳓ष्णो अ᳓श्वस्य रे᳓तो ,
 </details>
@@ -706,7 +706,7 @@ They call Soma the seed of the strong horse.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ ब्रह्मैव वाच</summary>
 
 ब्र᳓ह्मैव᳓ वाचᳶ᳓ परमव्ँ᳓ व्योम ॥ [46]+++(5)+++
 </details>

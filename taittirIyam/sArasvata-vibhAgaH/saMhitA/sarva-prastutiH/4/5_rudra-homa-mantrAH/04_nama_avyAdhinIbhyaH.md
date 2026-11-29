@@ -15,7 +15,7 @@ title = "०४ नम॑ आव्या॒धिनी॑भ्यः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ नम</summary>
 
 न᳓म आव्याधि᳓नीभ्यः  
 </details>
@@ -46,7 +46,7 @@ Homage to you that wound,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ विविध्यन्तीभ्यश्च</summary>
 
 विवि᳓ध्यन्तीभ्यश्च वो न᳓मः ।
 </details>
@@ -82,7 +82,7 @@ and to you that pierce homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ नम उगणाभ्यः</summary>
 
 न᳓म उ᳓गणाभ्यः ..   
 तृँहती᳓भ्यश्च  वो न᳓मः ।
@@ -121,7 +121,7 @@ Homage to you that are in bands, and to you that are destructive homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ नमो गृत्सेभ्यः</summary>
 
 न᳓मो गृत्से᳓भ्यः   
 गृत्स᳓पतिभ्यश्च वो न᳓मः ।
@@ -161,7 +161,7 @@ Homage to you sharpers, and to you, lords of sharpers, homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ नमो व्रातेभ्यः</summary>
 
 न᳓मो व्रा᳓तेभ्यः᳓  ..   
 व्रा᳓तपतिभ्यश्च वो न᳓मः ।
@@ -200,7 +200,7 @@ Homage to you hosts, and to you, lord of hosts, homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ नमो गणेभ्यः</summary>
 
 न᳓मो गणे᳓भ्यः   
 गण᳓पतिभ्यश्च वो न᳓मः ।
@@ -233,7 +233,7 @@ Homage to you troops, and to you, lords of troops, homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ नमो विरूपेभ्यः</summary>
 
 न᳓मो वि᳓रूपेभ्यः ।
 </details>
@@ -262,7 +262,7 @@ Homage to you of misshapen form,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ विश्वरूपेभ्यश्च</summary>
 
 विश्व᳓रूपेभ्यश्च वो न᳓मः ।
 </details>
@@ -298,7 +298,7 @@ and to you of all forms homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ नमो महद्भ्यः</summary>
 
 न᳓मो मह᳓द्भ्यः  ..    
 क्षुल्लके᳓भ्यश्च वो न᳓मः ।
@@ -336,7 +336,7 @@ Homage to you that are great, and to you that are small homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० नमो रथिभ्यः</summary>
 
 न᳓मो  रथि᳓भ्यः ।
 अरथे᳓भ्यश्च वो न᳓मः ।
@@ -375,7 +375,7 @@ Homage to you that have chariots, and to you that are chariotless homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ नमस्सेनाभ्यः</summary>
 
 न᳓मस्से᳓नाभ्यः  ..   
 सेनानि᳓भ्यश्च वो न᳓मः ।
@@ -408,7 +408,7 @@ Homage to you chariots, and to you, lords of chariots, homage! Homage to you hos
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ नमः,</summary>
 
 न᳓मः, क्षत्तृ᳓भ्यः
 सङ्ग्रहीतृ᳓भ्यश्च वो न᳓मः ।
@@ -441,7 +441,7 @@ Homage to you, doorkeepers, and to you, charioteers, homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ नमस्तक्षभ्यः</summary>
 
 न᳓मस्त᳓क्षभ्यः ..   
 रथकारे᳓भ्यश्च वो न᳓मः ।
@@ -474,7 +474,7 @@ Homage to you, carpenters, and to you, makers of chariots, homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ नम कुलालेभ्यः</summary>
 
 न᳓मᳵ कु᳓लालेभ्यः  ..   
 कर्मा᳓रेभ्यश्च वो न᳓मः ।
@@ -512,7 +512,7 @@ Homage to you, potters, and to you, smiths, homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ नम</summary>
 
 न᳓मᳶ पुञ्जि᳓ष्टे᳓भ्यः᳓  ...
 </details>
@@ -540,7 +540,7 @@ Homage to you, Puñjistas,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ निषादेभ्यश्च वो</summary>
 
 निषादे᳓भ्यश्च  वो न᳓मः ।
 </details>
@@ -576,7 +576,7 @@ and to you, Nisadas, homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ नम इषुकृद्भ्यः</summary>
 
 न᳓म इषुकृ᳓द्भ्यः ।   
 
@@ -611,7 +611,7 @@ Homage to you, makers of arrows, and to you, makers of bows, homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ नमो मृगयुभ्यः</summary>
 
 न᳓मो मृगयु᳓भ्यः  ..  
 श्वनि᳓भ्यश्च वो न᳓मः ।
@@ -644,7 +644,7 @@ Homage to you, hunters, and to you, dog-leaders, homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ नमश्श्वभ्यः</summary>
 
 न᳓मश्श्व᳓भ्यः  ..
 

@@ -223,7 +223,7 @@ title = "१० सम्भाव्यानि प्रायश्चित
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ अग्निर् होता</summary>
 
 अग्नि᳓र् हो᳓ता ।
 </details>
@@ -251,7 +251,7 @@ The fire is the Hotṛ priest;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ अश्विनाऽध्वर्यू</summary>
 
 अश्वि᳓नाऽध्वर्यू᳓ ।
 </details>
@@ -274,7 +274,7 @@ Aśvins, the Adhvaryu priest;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ त्वष्टाऽग्नीत्</summary>
 
 त्व᳓ष्टाऽग्नी᳓त् ।
 </details>
@@ -293,8 +293,8 @@ Tvaṣṭr, verily, the fire;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- त्व᳓ष्टा (*TS*-30, *RV*-42/43, *TB*-12, *AV*-29/30, *SB-M*-23, *SB-K*-30, *VS-M*-13, *VS-K*-13)
-- अग्नी᳓त् (*TS*-5/6, *TB*-1/2, *SB-K*-32)
+- त्व᳓ष्टा (*TS*-30, *RV*-42/43, *TB*-12, *AV*-29/30, *SB-M*-23, *SB-K*-30, *VS-M*-13, *VS-K*-13, *KS*-7, *MS*-42/43)
+- अग्नी᳓त् (*TS*-5/6, *TB*-1/2, *SB-K*-32, *MS*-14)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -303,7 +303,7 @@ Tvaṣṭr, verily, the fire;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ मित्र उपवक्ता</summary>
 
 मित्र᳓ उपवक्ता᳓ ।
 </details>
@@ -322,8 +322,8 @@ Mitra, the impeller.
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- मित्रः᳓ (*TS*-29/68, *RV*-156/284, *TB*-14/25, *AV*-27/51, *SB-M*-8/23, *SB-K*-40/74, *VS-M*-10/28, *VS-K*-19/39)
-- उपवक्ता᳓ (*RV*-1)
+- मित्रः᳓ (*TS*-29/68, *RV*-156/284, *TB*-14/25, *AV*-27/51, *SB-M*-8/23, *SB-K*-40/74, *VS-M*-10/28, *VS-K*-19/39, *KS*-18/26, *MS*-44/111)
+- उपवक्ता᳓ (*RV*-1, *KS*-4, *MS*-7)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -347,7 +347,7 @@ Mitra, the impeller.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ सोमस् सोमस्य</summary>
 
 सो᳓मस् +++(वल्ली-रूपेण)+++ सो᳓मस्य **पुरो-गाः᳓** ।
 </details>
@@ -366,9 +366,9 @@ Soma is the first going one of the Soma-plant;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- सो᳓मः (*TS*-96/294, *RV*-229/728, *TB*-48/135, *AV*-89/213, *SB-M*-126/248, *SB-K*-223/436, *VS-M*-29/90, *VS-K*-36/107)
-- सो᳓मस्य (*TS*-38/294, *RV*-118/728, *TB*-18/135, *AV*-25/213, *SB-M*-37/248, *SB-K*-34/436, *VS-M*-16/90, *VS-K*-19/107)
-- पुरो-गाः᳓ (*TS*-2/3, *VS-M*-3, *VS-K*-2)
+- सो᳓मः (*TS*-96/294, *RV*-229/728, *TB*-48/135, *AV*-89/213, *SB-M*-126/248, *SB-K*-223/436, *VS-M*-29/90, *VS-K*-36/107, *KS*-35/80, *MS*-133/396)
+- सो᳓मस्य (*TS*-38/294, *RV*-118/728, *TB*-18/135, *AV*-25/213, *SB-M*-37/248, *SB-K*-34/436, *VS-M*-16/90, *VS-K*-19/107, *KS*-10/80, *MS*-59/396)
+- पुरो-गाः᳓ (*TS*-2/3, *VS-M*-3, *VS-K*-2, *KS*-4/5, *MS*-3)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -377,7 +377,7 @@ Soma is the first going one of the Soma-plant;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ शुक्रश्</summary>
 
 शुक्र᳓श् शुक्र᳓स्य **पुरो-गाः᳓** ।
 </details>
@@ -400,7 +400,7 @@ the white Soma-juice is the first going one of the white (shining Mantras).
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ श्रातास् त</summary>
 
 **श्राता᳓स्**+++(=पक्वाः)+++ त इन्द्र सो᳓माः ।  
 वा᳓तापेर्+++(←वात+आप्)+++ हवन-**श्रु᳓तस्** +++(←श्रुत् ←श्रु [त इन्द्र])+++ स्वा᳓हा ।
@@ -421,13 +421,13 @@ Indra, Soma-juices have been prepared for you, who are of the speed of the wind 
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- श्राताः᳓ (*RV*-0/4, *AV*-0/4, *SB-M*-0/1, *SB-K*-0/1, प्रातिपदिकम् श्रात᳓ (*MW*))
-- ते (अनुदात्तम्, पा॰ ८.१.१८, *TS*-541, *RV*-1280, *AV*-1022, *SB-K*-719, *VS-K*-345)
-- इन्द्र (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
-- सो᳓माः (*TS*-2/294, *RV*-43/728, *TB*-1/135, *AV*-5/213, *SB-M*-2/248, *SB-K*-3/436, *VS-M*-2/90, *VS-K*-2/107)
+- श्राताः᳓ (*RV*-0/4, *AV*-0/4, *SB-M*-0/1, *SB-K*-0/1, *MS*-2, प्रातिपदिकम् श्रात᳓ (*MW*))
+- ते (अनुदात्तम्, पा॰ ८.१.१८, *TS*-541, *RV*-1280, *AV*-1022, *SB-K*-719, *VS-K*-345, *KS*-298, *MS*-668)
+- इन्द्र (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-28, *MS*-51)
+- सो᳓माः (*TS*-2/294, *RV*-43/728, *TB*-1/135, *AV*-5/213, *SB-M*-2/248, *SB-K*-3/436, *VS-M*-2/90, *VS-K*-2/107, *KS*-2/80, *MS*-22/396)
 - वा᳓त-आपेः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
-- हवन-श्रु᳓तः (*TS*-2, *RV*-2/6, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-2, क्विप् पा॰ ६.२.१३९)
-- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498)
+- हवन-श्रु᳓तः (*TS*-2, *RV*-2/6, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-2, *KS*-2, *MS*-4, क्विप् पा॰ ६.२.१३९)
+- स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -452,8 +452,206 @@ Indra, Soma-juices have been prepared for you, who are of the speed of the wind 
 
 ततः स्रुवेण- 
 
-> ब्राह्मण एकहोता । स यज्ञः। स मे ददातु प्रजां पशून्पुष्टिं यशः । यज्ञश्च मे भूयात्स्वाहा ॥ ब्रह्मण इदं॰ ॥ अग्निर्द्विहोता। स भर्ता । स मे ददातु॰ यशः। भर्ता च मे भूयात्स्वाहा । अग्नय इदं॰ ॥ पृथिवी त्रिहोता। स प्रतिष्ठा । स मे ददातु॰ यशः। प्रतिष्ठा च मे भूयात्स्वाहा ॥ पृथिव्या इदं॰ ॥ अन्तरिक्षं चतुर्होता । स विष्ठाः । स मे॰ यशः । विष्टाश्च मे भूयात्स्वाहा ॥ अन्तरिक्षायेदं॰ ॥ वायुः पञ्चहोता । स प्राणः। स मे॰ यशः। प्राणश्च मे भूयात् स्वाहा ॥ वायव इदं॰ ॥ चन्द्रमाः षढ्ढोता । स ऋतून्कल्पयाति । स मे॰ यशः। ऋतवश्च मे कल्पन्ता स्वाहा । चन्द्रमस इदं॰ ।। अन्नँ सप्तहोता । स प्राणस्य प्राणः। स मे॰ यशः। प्राणस्य च मे प्राणो भूयात्स्वाहा ॥ अन्नायेदं॰ ॥ द्यौरष्टहोता। सोऽनाधृष्यः । स मे॰ यशः । अनाधृष्यश्च भूयासँ स्वाहा ।। दिव इदं। आदित्यो नवहोता। स तेजस्वी। स मे॰ यशः। तेजस्वी च भूयासँ स्वाहा ॥ आदित्यायेदं॰ । प्रजापतिर्दशहोता। स इद सर्वम् । स मे॰ यशः । सर्वं च मे भूयात्स्वाहा । प्रजापतय इदं॰
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:०१|०२|०३|०४)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ ब्राह्मण एकहोता</summary>
+
+ब्राह्मण᳓ ए᳓क-होता +++(यज्ञः)+++।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ स यज्ञः</summary>
+
+स᳓ यज्ञः᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ यज्ञश् च</summary>
+
+यज्ञ᳓श् च मे **भूयात्** ।
+</details>
+</div>
+
+ब्रह्मण इदं॰ ॥ अग्निर्द्विहोता। स भर्ता । 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ स\ मे" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+</div>
+
+भर्ता च मे भूयात्स्वाहा । अग्नय इदं॰ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:०९|१०|११|१२)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ पृथिवी त्रिहोता</summary>
+
+पृथिवी᳓ त्रि᳓होता +++(यज्ञः)+++।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १० स प्रतिष्ठा</summary>
+
+स᳓ प्रतिष्ठा᳓ ।   (7)
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ११ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १२ प्रतिष्ठा च</summary>
+
+**प्रतिष्ठा᳓** च मे **भूयात्** ।
+</details>
+</div>
+
+पृथिव्या इदं॰ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:१३|१४|१५|१६)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - १३ अन्तरिक्षञ्</summary>
+
+अन्त᳓रिक्षञ् च᳓तुर्-होता +++(यज्ञः)+++।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १४ स विष्ठाः</summary>
+
+स᳓ विष्ठाः᳓ +++(दिक्-सङ्ख्यया)+++।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १५ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १६ विष्ठाश् च</summary>
+
+विष्ठा᳓श् च मे **भूयात्** ।
+</details>
+</div>
+
+अन्तरिक्षायेदं॰ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:१७|१८|१९|२०)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - १७ वायुः पञ्चहोता</summary>
+
+वायुः᳓ प᳓ञ्च-होता +++(यज्ञः)+++।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १८ स प्राणः</summary>
+
+स᳓ प्राणः᳓ +++(पञ्चत्वात्)+++।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १९ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २० प्राणश्च मे</summary>
+
+प्राण᳓श्च मे **भूयात्** ।   (8)
+</details>
+</div>
+
+वायव इदं॰ ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:२१|२२)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - २१ चन्द्रमाष्</summary>
+
+चन्द्र᳓माष् ष᳓ड्-ढोता ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २२ स ऋतून्</summary>
+
+स᳓ ऋतू᳓न् **कल्पयाति** ।
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:२३|२४)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - २३ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २४ ऋतवश् च</summary>
+
+ऋत᳓वश् च मे **कल्पन्ताम्** ।
+</details>
+</div>
+
+चन्द्रमस इदं॰ ।। अन्नँ सप्तहोता । 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २६\ स\ प्राणस्य" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - २६ स प्राणस्य</summary>
+
+स᳓ प्राण᳓स्य प्राणः᳓ ।
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:२७|२८)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - २७ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २८ प्राणस्य च</summary>
+
+प्राण᳓स्य च मे प्राणो᳓ **भूयात्** ।
+</details>
+</div>
+
+अन्नायेदं॰ ॥ द्यौरष्टहोता। सोऽनाधृष्यः । 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:३१|३२)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ अनाधृष्यश् च</summary>
+
+अनाधृष्य᳓श् च **भूयासम्** ।
+</details>
+</div>
+
+दिव इदं। आदित्यो नवहोता। स तेजस्वी। 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:३५|३६)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ तेजस्वी च</summary>
+
+तेजस्वी᳓ च भूयासम् ।
+</details>
+</div>
+
+आदित्यायेदं॰ । प्रजापतिर्दशहोता। 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३८\ स\ इदँ" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ स इदँ</summary>
+
+स᳓ इदँ᳓ स᳓र्वम् ।
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:३९|४०)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - ३९ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ४० सर्वञ् च</summary>
+
+स᳓र्वञ् च मे **भूयात्** ।   (10)
+</details>
+</div>
+
+प्रजापतय इदं॰
 
 मनस्वती, 
 

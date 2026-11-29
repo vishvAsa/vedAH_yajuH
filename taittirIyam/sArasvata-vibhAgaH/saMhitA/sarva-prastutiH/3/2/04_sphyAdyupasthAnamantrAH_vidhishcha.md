@@ -10,7 +10,7 @@ title = "०४ स्फ्याद्युपस्थानमन्त्�
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ स्फ्यस्स्वस्तिर्विघनस्स्वस्ति</summary>
 
 स्फ्य᳓स्स्वस्ति᳓र्विघन᳓स्स्वस्तिᳶ᳓ प᳓र्शुर्वे᳓दिᳶ परशु᳓र्नस्स्वस्तिः᳓ ।
 </details>
@@ -38,7 +38,7 @@ The wooden sword is safety, the hammer is safety, the knife, the sacrificial enc
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ यज्ञिया</summary>
 
 यज्ञि᳓या यज्ञकृ᳓तस्स्थ ।
 </details>
@@ -66,7 +66,7 @@ sacrificial ye art, makers of the sacrifice;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ ते मास्मिन्यज्ञ</summary>
 
 ते᳓ मास्मि᳓न्यज्ञ᳓ उ᳓प ह्वयध्वम् ।
 </details>
@@ -102,7 +102,7 @@ do ye invite me to this sacrifice.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ उप मा</summary>
 
 उ᳓प मा द्या᳓वापृथिवी᳓ ह्वयेताम् ।
 </details>
@@ -138,7 +138,7 @@ May sky and earth invite me
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ उपाऽऽस्तावः</summary>
 
 उ᳓पाऽऽस्तावः᳓ +++(ह्वयताम्)+++ ।
 </details>
@@ -174,7 +174,7 @@ May sky and earth invite me
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ कलशः</summary>
 
 +++( उ᳓प मा )+++ कल᳓शः +++(ह्वयताम्)+++ ।
 </details>
@@ -205,7 +205,7 @@ the bowl,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ सोमः</summary>
 
 +++( उ᳓प मा )+++ सो᳓मः +++(ह्वयताम्)+++ ।
 </details>
@@ -236,7 +236,7 @@ Soma,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ अग्निः</summary>
 
 +++( उ᳓प मा )+++अग्निः᳓  +++(ह्वयताम्)+++ ।
 </details>
@@ -272,7 +272,7 @@ the fire (invite me)
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ उप देवाः</summary>
 
 +++( उ᳓प मा )+++उ᳓प देवाः᳓  +++(ह्वयन्ताम्)+++ ।
 </details>
@@ -308,7 +308,7 @@ the fire (invite me)
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० उप यज्ञः</summary>
 
 +++( उ᳓प मा )+++ उ᳓प यज्ञः᳓ +++(ह्वयताम्)+++ ।
 </details>
@@ -345,7 +345,7 @@ the sacrifice,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ उप मा</summary>
 
 उ᳓प मा हो᳓त्रा उपहवे᳓ ह्वयन्ताम् ।
 </details>
@@ -381,7 +381,7 @@ The Hotras call upon me in invitation.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ नमोऽग्नये</summary>
 
 न᳓मोऽग्न᳓ये मखघ्ने᳓ ।
 </details>
@@ -409,7 +409,7 @@ The Hotras call upon me in invitation.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ मखस्य मा</summary>
 
 मख᳓स्य मा य᳓शः अर्यादि᳓त्याहवनी᳓यमु᳓प तिष्ठते ।
 </details>
@@ -440,7 +440,7 @@ may the glory of Makha impel me'--(with these words) he reverences the Ahavaniya
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ यज्ञो वै</summary>
 
 यज्ञो᳓ वै᳓ मखः᳓ ।
 </details>
@@ -463,7 +463,7 @@ Makha is the sacrifice [1];
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ यज्ञव्ँ वाव</summary>
 
 यज्ञव्ँ᳓ वा᳓व᳓ स᳓ त᳓दहन् ।
 </details>
@@ -491,7 +491,7 @@ verily he slays the sacrifice;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ तस्मा एव</summary>
 
 त᳓स्मा एव᳓ नमस्कृ᳓त्य स᳓दᳶ प्र᳓ सर्पत्यात्म᳓नो᳓ऽनार्त्यै ।
 </details>
@@ -532,7 +532,7 @@ verily paying homage to him he creeps to the Sadas, for his own safety.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ नमो रुद्राय</summary>
 
 न᳓मो रुद्रा᳓य मखघ्ने᳓ ।
 </details>
@@ -560,7 +560,7 @@ verily paying homage to him he creeps to the Sadas, for his own safety.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ नमस्कृत्या मा</summary>
 
 न᳓मस्कृत्या मा पाहि᳓   
 इ᳓त्या᳓ग्नीद्ध्रम् +++(उपतिष्ठते)+++
@@ -585,7 +585,7 @@ for this homage guard me' (with these words he reverences) the place of the Agni
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ तस्मा एव</summary>
 
 त᳓स्मा एव᳓ नमस्कृ᳓त्य स᳓दᳶ प्र᳓ सर्पत्यात्म᳓नो᳓ऽनार्त्यै ।
 </details>
@@ -627,7 +627,7 @@ verily paying homage to him he creeps to the Sadas, for his own safety.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० नम इन्द्राय</summary>
 
 न᳓म इ᳓न्द्राय मखघ्न᳓ ।
 </details>
@@ -655,7 +655,7 @@ verily paying homage to him he creeps to the Sadas, for his own safety.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ इन्द्रियम्मे</summary>
 
 इन्द्रिय᳓म्मे वीर्य᳙म्मा᳓ नि᳓र्वधीः ।
 
@@ -687,7 +687,7 @@ injure not my power and strength'--(with these words he reverences) the place of
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ आशिषमेवैतामा</summary>
 
 आशि᳓षमेवै᳓ता᳓मा᳓ शास्ते ।  
 इ᳓न्द्रिय᳓स्य वीर्य᳙स्या᳓निर्घा᳓ता᳓य ।
@@ -717,7 +717,7 @@ verily he invokes this blessing, for the preserving of his power and strength [2
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ या वै</summary>
 
 या᳓ वै᳓ देव᳓तास्स᳓दस्या᳓र्तिमार्प᳓यन्ति ।  
 य᳓स्ता᳓ विद्वा᳓न्प्रस᳓र्पति ।  
@@ -749,7 +749,7 @@ He who creeps forward knowing the gods who cause ruin at the Sadas is not ruined
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ नमोऽग्नये मखघ्न</summary>
 
 न᳓मोऽग्न᳓ये मखघ्न᳓ इ᳓त्याह ।
 </details>
@@ -772,7 +772,7 @@ He who creeps forward knowing the gods who cause ruin at the Sadas is not ruined
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ एता वै</summary>
 
 एता᳓ वै᳓  देव᳓तास्स᳓दस्या᳓र्तिमा᳓र्पयन्ति ।
 </details>
@@ -800,7 +800,7 @@ These gods cause ruin at the Sadas.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ ता य</summary>
 
 ता᳓ य᳓ एवव्ँ᳓विद्वा᳓न्प्रस᳓र्पति ।  
 न᳓ स᳓दस्या᳓र्तिमा᳓र्च्छति ।
@@ -838,7 +838,7 @@ He, who knowing them thus creeps forward, is not ruined at the Sadas.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ दृढे</summary>
 
 दृढे᳓ स्थश्शिथिरे᳓ ।
 </details>
@@ -866,7 +866,7 @@ Ye two are firm, loose;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ समीची</summary>
 
 समी᳓ची माँ᳓हसस्पातम् ।
 </details>
@@ -902,7 +902,7 @@ united guard me from trouble.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ सूर्यो मा</summary>
 
 सू᳓र्यो मा देवो᳓ दिव्या᳓दँ᳓हसस्पातु ।
 </details>
@@ -938,7 +938,7 @@ May the sun, the god, guard me from trouble from the sky,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० वायुरन्तरिक्षात्</summary>
 
 वायु᳓रन्त᳓रिक्षात् [13] +++(पातु)+++ ।
 </details>
@@ -974,7 +974,7 @@ Vayu from the atmosphere [3],
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ अग्नि पृथिव्याः</summary>
 
 अग्निᳶ᳓ पृथिव्याः᳓ +++(पातु)+++ ।
 </details>
@@ -1005,7 +1005,7 @@ Agni from earth,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ यम पितृभ्यः</summary>
 
 यमᳶ᳓ पितृ᳓भ्यः +++(पातु)+++ ।
 </details>
@@ -1041,7 +1041,7 @@ Yama from the fathers,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ ्सरस्वती</summary>
 
 ्स᳓रस्वती मनुष्ये᳙भ्यः +++(पातु)+++ ।
 </details>
@@ -1077,7 +1077,7 @@ Sarasvati from men.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३४ देवी द्वारौ</summary>
 
 दे᳓वी द्वारौ मा᳓ मा स᳓न्ताप्तम् ।
 </details>
@@ -1159,7 +1159,7 @@ Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the f
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ अहे</summary>
 
 अ᳓हे दैधिषव्यो᳓द᳓तस्तिष्ठ ।
 </details>
@@ -1187,7 +1187,7 @@ Ho! son of a second marriage, get thee hence;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ अन्यस्य सदने</summary>
 
 अन्य᳓स्य स᳓दने सीद यो᳙ऽस्म᳓त्पा᳓कतरः ।
 </details>
@@ -1223,7 +1223,7 @@ sit on the seat of another more foolish than we are.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३७ उन्निवत</summary>
 
 उ᳓न्निव᳓त उ᳓दुद्व᳓तश्च गेषम् ।
 </details>
@@ -1259,7 +1259,7 @@ From the low, from the high may I go.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ पातम्मा</summary>
 
 पात᳓म्मा द्यावापृथिवी अद्या᳓ह्नः ।
 </details>
@@ -1295,7 +1295,7 @@ O sky and earth protect me from this day to-day.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३९ सदो वै</summary>
 
 स᳓दो वै᳓ प्रस᳓र्पन्तम् पित᳓रो᳓ऽनु प्र᳓ सर्पन्ति ।
 </details>
@@ -1323,7 +1323,7 @@ When he creeps forward to the seat [4], the fathers creep along after him;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४० त एनमीश्वरा</summary>
 
 त᳓ एनमीश्वरा᳓ हिँ᳓सितोः ।
 </details>
@@ -1351,7 +1351,7 @@ they have power to injure him;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४१ सद प्रसृप्य</summary>
 
 स᳓दᳶ प्रसृ᳓प्य दक्षिणार्ध᳓म्प᳓रेक्षेत᳓ ।  
 आ᳓गन्त पितरः ।
@@ -1381,7 +1381,7 @@ having crept to the seat he should look along the south side (saying), 'Come, O 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४२ पितृमानहय्ँयुष्माभिर्भूयासम्</summary>
 
 पितृमा᳓नहय्ँ᳓युष्मा᳓भिर्भूयासम्।
 </details>
@@ -1409,7 +1409,7 @@ through you may I possess the fathers;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४३ सुप्रजसो मया</summary>
 
 सुप्रज᳓सो म᳓या यूय᳓म्भूयास्ते᳓ति ।
 </details>
@@ -1437,7 +1437,7 @@ may ye have good offspring in me';
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४४ तेभ्य एव</summary>
 
 ते᳓भ्य एव᳓ नमस्कृ᳓त्य स᳓दᳶ प्र᳓ सर्पत्यात्म᳓नो᳓ऽनार्त्यै ॥ [15]
 </details>

@@ -1,6 +1,5 @@
 +++
 title = "०१ समिद्-आधानम्"
-
 +++
 ## विधिः १
 बोधायनीयसमिदाधानम्
@@ -11,27 +10,88 @@ title = "०१ समिद्-आधानम्"
 
 इत्युक्त्वा ततनः
 
-१. ‘ओम् अदि॒तेऽनु॑म॒न्यस्व’  
-२. ‘ओम् अनु॑म॒तेऽनु॑म॒न्यस्व'  
-३. ‘ओं सर॑स्व॒तेऽनु॑म॒न्यस्व'  
-४. ‘ओं देव॑ सवितः॒ प्र सु॑व' [[TODO:परिष्कार्यम्??]]
+१. 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/01_adite-nu_manyasva.md">
+अ᳓दिते᳓ऽनु मन्यस्व। +++(इति दक्षिणतः, प्राचीनम्)+++
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/02_anumate-nu_manyasva.md">
+अ᳓नुमते᳓+++(=ऊनचन्द्रे पूर्णमासि)+++ ऽनु मन्यस्व। +++(इति पश्चिमाद् उदीचीनम्)+++
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/03_saras-vate-nu_manyasva.md">
+स᳓रस्-वते᳓+++(→छान्दसो गुणः)+++ ऽनु मन्यस्व। +++(इति उत्तरतः प्राचीनम्)+++
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/04_deva_savitaH.md">
+दे᳓व सवितः प्र᳓सुव। +++(इति प्रागारम्भं प्रदक्षिणं)+++
+</div>
 
 इति परिषिच्य, ‘अग्नौ तूष्णीं समिध आधास्ये' इति स्मृत्वा चतस्रः पालाशसमिधः आधाय,
 
-१. ओं भूस्स्वाहा॑'। (अग्नय॒ इदम्)  
-२. ओं भुव॒स्स्वाहा॑ ॥ (वायव इदम्)  
-३.ओँ सु॒व॒स्स्वाहा॑ । (सूर्याय इदम्)  
-४. ओं भूर्भुव॒स्सुव॒स्स्वाहा॑ । (प्र॒जापतय इदम्) [[TODO:परिष्कार्यम्??]]
+१. 
 
-> जु॒षस्व॑नस्स॒मिध॑मग्ने अ॒द्य शोचा॑ बृ॒हद्य॑ज॒तं धूम्रमृ॒ण्वन् ।  
-उप॑ स्पृश दि॒व्यं सानुस्तूपैः सं र॒श्मिभि॑स्ततनः॒ सूर्य॑स्य ॥ [[TODO:परिष्कार्यम्??]] 
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/vyAhRti-homAH_4.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+
+(ओं᳓) भू᳓स् स्वा᳓हा ॥
+(अग्न᳓य +इदं᳓ न᳓ म᳓म)
+
+(ओं᳓) भु᳓वस् स्वा᳓हा ॥
+(वाय᳓व +इदं᳓ न᳓ म᳓म)
+
+(ओं᳓) सु᳓वस् स्वा᳓हा ॥  
+(सू᳓र्याय +इदं᳓ न᳓ म᳓म)
+
+(ओं) भू᳓र् भु᳓वस् सु᳓व स्स्वा᳓हा ॥  
+(प्रजा᳓पतय +इदं᳓ न᳓ म᳓म)  
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+(ओं) भूस्स्वाहा॑ ॥
+(अग्नय इदं न मम)
+
+(ओं) भुव॒स्स्वाहा॑ ॥
+(वायव इदं न मम)
+
+(ओं) सुव॒स्स्वाहा॑ ॥  
+(सूर्याय इदं न मम)
+
+(ओं) भूर्भुव॒स्सुव॒स्स्वाहा॑ ॥  
+(प्रजापतय इदं न मम)  
+
+</details>
+</details>
+</div>
+
+)
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/002/01_juShasva_naH.md">
+**जुष᳓स्व** नः समि᳓धम् अग्ने अद्य᳓  
+शो᳓चा बृह᳓द् यजतं᳓+++(=यज्ञीयं)+++ धूम᳓म् **ऋण्व᳓न्**+++(=प्रेरयन्)+++ ।  
+उ᳓प **स्पृश** दिव्यं᳓ सा᳓नु स्तू᳓पैः  
+सं᳓+++(→ततनः)+++ रश्मि᳓भिस् **ततनः**+++(←तन्)+++ सू᳓र्यस्य ॥
+</div>
 
 इत्युक्त्वा,
 
-१. ओम् अदि॒तेऽन्व॑मँस्थाः ।  
-२. ओम् अनु॑म॒तेन्व॑मँस्थाः ।  
-३. ओं सर॑स्वतेन्व॑मँस्थाः ।  
-४. ओं देव॑ सवितः॒ प्रासा॑वीः ॥ [[TODO:परिष्कार्यम्??]]  
+१. 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/12_adite-nvama.NsthAH_anumate-nvama.NsthAH.md">
+अ᳓दिते᳓ऽन्वमँस्थाः। +++(इति दक्षिणतः, प्राचीनम्)+++ 
+
+अ᳓नुमते᳓ऽन्वमँस्थाः।  +++(इति पश्चिमाद् उदीचीनम्)+++
+
+स᳓रस्वते᳓ ऽन्वमँस्थाः।  +++(इति उत्तरतः प्राचीनम्)+++
+
+दे᳓व सवितः प्रा᳓सावीः।  +++(इति प्रागारम्भं प्रदक्षिणं)+++
+</div>
+
 इति परिषिच्य,
 
 [[180]]
@@ -232,13 +292,28 @@ on me wisdom, on me offspring, on me blazing may Surya bestow.
 
 इति ।
 
-(मा न॑स्तो॒के तन॑ये॒ मा न॒ आयु॑षि मा नो॒ गोषु॒ मा नो॒ अश्वे॑षु रीरिषः ।  
-वी॒रान् मा नो॑ रुद्र भामि॒तो व॑धीर्हविष्मन्तो॒ नम॑सा विधेम ते ॥ [[TODO:परिष्कार्यम्??]]
+(
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/5_rudra-homa-mantrAH/10_drApe_andhasas-pate/07_mA_nas.md">
+मा᳓ नस् तोके᳓+++(=अपत्यमात्रे)+++ त᳓नये मा᳓ न आ᳓युषि  
+मा᳓ नो गो᳓षु **मा᳓** नो अ᳓श्वेषु **रीरिषः** ।   
+वीरा᳓न् **मा᳓** नो रुद्र **भामितो᳓+++(=क्रुद्धः)+++ वधीर्**  
+**हवि᳓ष्मन्तो न᳓मसा विधेम** ते ।
+</div>
 
 मेधावी भूयासम् । तेजस्वी भूयासम् । वर्चस्वी भूयासम् । ब्रह्मवर्चसी भूयासम् । आयुष्मान् भूयासम् । अन्नादो भूयासम् ॥)
 
-अग्ने॒ नय॑ सु॒पथा॑ रा॒ये अ॒स्मा॒न् विश्वा॑नि देव व॒युना॑नि वि॒द्वान् ।  
-यु॒यो॒ध्य॑स्मज्जु॑हुरा॒णमेनो॒ भूयि॑ष्ठां ते॒ नम॑ उक्तिं विधेम ॥ [[TODO:परिष्कार्यम्??]] - इत्युपस्थाय,
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ अग्ने\ नय" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ अग्ने नय</summary>
+
+अ᳓ग्ने न᳓य सुप᳓था राये᳓ अस्मा᳓न् ।  
+वि᳓श्वानि देव वयु᳓नानि विद्वा᳓न् ।  
+युयोध्य᳙स्म᳓ज्जुहुराण᳓मे᳓नः ।  
+भू᳓यिष्ठान्ते न᳓म उक्तिव्ँ विधेम ।
+</details>
+</div>
+
+,
 
 स्वस्ति श्रद्धां यशः प्रज्ञां विद्यां बुद्धिं श्रियं बलम् ।  
 आयुष्यं तेज आरोग्यं देहि मे हव्यवाहन ॥ 
@@ -255,26 +330,76 @@ on me wisdom, on me offspring, on me blazing may Surya bestow.
 
 आचम्य, प्राणानायम्य.... प्रीत्यर्थं (प्रातः / सायं) समिदाधानं करिष्ये । अग्निं प्रतिष्ठाप्य -
 
-> जुषस्व॑नस्स॒मिध॑मग्ने अ॒द्य शोचा॑ बृ॒द्य॑ज॒तं धूम्रमृ॒ण्वन् ।  
-उप॑ स्पृश दि॒व्यं सानु॒स्तू॒पैः सं र॒श्मिभि॑स्ततनः॒ सूर्य॑स्य ॥ [[TODO:परिष्कार्यम्??]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/002/01_juShasva_naH.md">
+**जुष᳓स्व** नः समि᳓धम् अग्ने अद्य᳓  
+शो᳓चा बृह᳓द् यजतं᳓+++(=यज्ञीयं)+++ धूम᳓म् **ऋण्व᳓न्**+++(=प्रेरयन्)+++ ।  
+उ᳓प **स्पृश** दिव्यं᳓ सा᳓नु स्तू᳓पैः  
+सं᳓+++(→ततनः)+++ रश्मि᳓भिस् **ततनः**+++(←तन्)+++ सू᳓र्यस्य ॥
+</div>
 
 प्रदक्षिणमग्निं परिसमूह्य, परिषिश्य,
 १. ‘ओम् अदि॒तेऽनु॑मन्यस्व',  
 २. 'ओम् अनु॑म॒तेऽनु॑म॒न्यस्व',  
 ३. ‘ओं सर॑स्व॒तेऽनु॑म॒न्यस्व',  
-४. ओं देव॑ सवितः॒ प्र सु॑व' इति । [[TODO:परिष्कार्यम्??]]
+४. 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/04_deva_savitaH.md">
+दे᳓व सवितः प्र᳓सुव। +++(इति प्रागारम्भं प्रदक्षिणं)+++
+</div>
+
+ [[TODO:परिष्कार्यम्??]]
 
 अथ चतस्रः समित् आहुतीः 
 
-१. ओं भूस्स्वाहा॑ ॥ (अग्नय इदं)  
-२. ओं भुव॒स्स्वाहा॑ ॥ (वायव इदं)  
-३. ओँ सु॒व॒स्स्वाहा॑ । (सूर्याय इदं)  
-४. ओं भूर्भुव॒स्सुव॒स्स्वाहा॑ । (प्रजापतय) [[TODO:परिष्कार्यम्??]]
+१. 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/vyAhRti-homAH_4.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+
+(ओं᳓) भू᳓स् स्वा᳓हा ॥
+(अग्न᳓य +इदं᳓ न᳓ म᳓म)
+
+(ओं᳓) भु᳓वस् स्वा᳓हा ॥
+(वाय᳓व +इदं᳓ न᳓ म᳓म)
+
+(ओं᳓) सु᳓वस् स्वा᳓हा ॥  
+(सू᳓र्याय +इदं᳓ न᳓ म᳓म)
+
+(ओं) भू᳓र् भु᳓वस् सु᳓व स्स्वा᳓हा ॥  
+(प्रजा᳓पतय +इदं᳓ न᳓ म᳓म)  
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+(ओं) भूस्स्वाहा॑ ॥
+(अग्नय इदं न मम)
+
+(ओं) भुव॒स्स्वाहा॑ ॥
+(वायव इदं न मम)
+
+(ओं) सुव॒स्स्वाहा॑ ॥  
+(सूर्याय इदं न मम)
+
+(ओं) भूर्भुव॒स्सुव॒स्स्वाहा॑ ॥  
+(प्रजापतय इदं न मम)  
+
+</details>
+</details>
+</div>
+
+)
 
 पूर्ववत् परिसमूह्य,
 
-> जुषस्व॑नस्स॒मिध॑मग्ने अ॒द्य शोचा॑ बृ॒हद्य॑ज॒तं धूम्रमृ॒ण्वन् ।  
-उप॑ स्पृश दि॒व्यं सानु॒स्तूपैः सं र॒श्मिभि॑स्ततनः॒ सूर्य॑स्य ॥ [[TODO:परिष्कार्यम्??]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/002/01_juShasva_naH.md">
+**जुष᳓स्व** नः समि᳓धम् अग्ने अद्य᳓  
+शो᳓चा बृह᳓द् यजतं᳓+++(=यज्ञीयं)+++ धूम᳓म् **ऋण्व᳓न्**+++(=प्रेरयन्)+++ ।  
+उ᳓प **स्पृश** दिव्यं᳓ सा᳓नु स्तू᳓पैः  
+सं᳓+++(→ततनः)+++ रश्मि᳓भिस् **ततनः**+++(←तन्)+++ सू᳓र्यस्य ॥
+</div>
 
 उपस्थानं करिष्ये
 
@@ -474,8 +599,12 @@ on me wisdom, on me offspring, on me blazing may Surya bestow.
 </details>
 </div>
 
-अग्ने॒ नय॑ सु॒पथा॑ रा॒ये अ॒स्मान् विश्वा॑नि देव व॒युना॑नि वि॒द्वान् ।  
-यु॒यो॒ध्य॑स्मज्जु॑हुराणमेनो॒ भूयि॑ष्ठां ते॒ नम॑उक्तिं विधेम ॥ [[TODO:परिष्कार्यम्??]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/189/01_agne_naya.md">
+अ᳓ग्ने **न᳓य** सुप᳓था **राये᳓** अस्मा᳓न्  
+वि᳓श्वानि देव वयु᳓नानि+++(=ज्ञानानि)+++ विद्वा᳓न् ।  
+**युयोध्य्**+++(=अपनय)+++ अ᳙स्मज्-जुहुराण᳓म्+++(=कुटिलकारि)+++ ए᳓नो  
+भू᳓यिष्ठान् ते **न᳓म-उक्तिव्ँ विधेम** ॥
+</div>
 
 इत्युपस्थाय,
 

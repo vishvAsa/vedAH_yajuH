@@ -18,7 +18,7 @@ title = "१३-१५ आदित्यः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ आदित्यो वा</summary>
 
 आदित्यो᳓ वा᳓ एष᳓ एत᳓न् मण्ड᳓लन् त᳓पति,  
 त᳓त्र ता᳓ ऋ᳓चस्, त᳓द् ऋचां᳓ मण्ड᳓लँ, स᳓ ऋचाल्ँ᳓ लोकः᳓,
@@ -48,7 +48,7 @@ That (God) is, verily, this sun, heating this orb; in that there are those Ṛca
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ अथ य</summary>
 
 अ᳓थ  य᳓ एष᳓ एत᳓स्मिन् मण्ड᳓ले ऽर्चि᳓र् दीप्य᳓ते  
 ता᳓नि सा᳓मानि, स᳓ साम्ना᳓म् मण्ड᳓लँ, स᳓ साम्नाल्ँ᳓ लोकः᳓,
@@ -73,7 +73,7 @@ and what are the rays shining in this orb, those are the Samans; that is the wor
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ अथ य</summary>
 
 अ᳓थ  य᳓ एष᳓ एत᳓स्मिन् मण्ड᳓ले ऽर्चि᳓षि पु᳓रुषस्  
 ता᳓नि य᳓जूँषि, स᳓ य᳓जुषां मण्ड᳓लँ, स᳓ य᳓जुषाल्ँ लोक᳓स्,
@@ -98,7 +98,7 @@ and which is the Person in the ray of the orb that is the Yajus-Mantra, that is 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ सैषा त्रय्य्</summary>
 
 सै᳓षा᳓  त्रय्य् ए᳓व विद्या᳓ तपति,  
 य᳓ एषो᳙न्त᳓र् आदित्ये᳓ हिरण्म᳓यः पु᳓रुषः । (28)
@@ -138,7 +138,7 @@ that is this three knowledge shining there, who is this golden Person shining in
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ आदित्यो वै</summary>
 
 आदित्यो᳓ वै᳓ ते᳓ज ओ᳓जो ब᳓लय्ँ य᳓शश्  
 च᳓क्षुश् श्रो᳓त्रम्  
@@ -180,7 +180,7 @@ The sun is, verily, the brilliance, vigour, power, fame, eye, ear, soul, mind, a
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ य एष</summary>
 
 य᳓ एष᳓ पु᳓रुष  
 एष᳓ भूता᳓नाम् अ᳓धिपतिर्
@@ -213,7 +213,7 @@ Who is this Person, that is the lord of the beings.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ ब्रह्मणस्</summary>
 
 ब्र᳓ह्मणस् सा᳓युज्यँ सलोक᳓ताम् आप्नोत्य्  
 एता᳓सामेव᳓ देव᳓तानाँ  सा᳓युज्यँ सार्ष्टि᳓ताँ समानलोक᳓ताम् आप्नोति
@@ -251,7 +251,7 @@ He obtains the company and the common world to Brahman and also obtains the comp
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (2/5 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ य एवव्ँ (2/5 व्यत्यस्त-स्वराः)</summary>
 
 य᳓ एवव्ँ᳓ वे᳓दे᳓त्युपनिष᳓त् । (29)
 </details>
@@ -288,7 +288,7 @@ This is the Upanisat (mystic knowledge).
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ घृणिस्सूर्य,</summary>
 
 घृ᳓णिस्सू᳓र्य,
 </details>
@@ -324,7 +324,7 @@ The shining sun, Aditya, Om.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (2/19 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० आदित्यम् (2/19 व्यत्यस्त-स्वराः)</summary>
 
 आदित्य᳓म् अर्चयन्ति,  
 त᳓पस्सत्यं᳓, म᳓धु क्षरन्ति,  

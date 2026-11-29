@@ -28,7 +28,7 @@ title = "०७ नमो॑ दुन्दु॒भ्या॑य"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ नमो दुन्दुभ्याय</summary>
 
 न᳓मो दुन्दुभ्या᳙य चाहनन्या᳙य +++(शब्दाय)+++ च ।  
 </details>
@@ -57,7 +57,7 @@ Homage to him of the drum, and to him of the drumstick.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ नमो धृष्णवे</summary>
 
 न᳓मो धृष्ण᳓वे च प्रमृशा᳓य च ।
 </details>
@@ -87,7 +87,7 @@ Homage to the bold, and to the cautious.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ नमो दूताय</summary>
 
 न᳓मो दूता᳓य च प्र᳓हिताय च ।
 </details>
@@ -117,7 +117,7 @@ Homage to the messenger, and to the servant.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ नमो निषङ्गिणे</summary>
 
 न᳓मो निषङ्गि᳓णे चेषुधिम᳓ते च ।
 </details>
@@ -147,7 +147,7 @@ Homage to the quiver-bearer, and to the owner of the quiver.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ नमस्तीक्ष्णेषवे</summary>
 
 न᳓मस्तीक्ष्णे᳓षवे चायुधि᳓ने च ।
 </details>
@@ -177,7 +177,7 @@ Homage to him of the sharp arrow, and to him of the weapon.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ नमस्स्वायुधाय च</summary>
 
 न᳓मस्स्वायुधा᳓य च सुध᳓न्वने च
 </details>
@@ -207,7 +207,7 @@ Homage to him of the good weapon, and to him of the good bow.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ नमस्स्रुत्याय च</summary>
 
 न᳓मस्स्रु᳓त्याय च प᳓थ्याय च  ।
 </details>
@@ -237,7 +237,7 @@ Homage to him of the stream, and to him of the way.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ नम काऽट्याय</summary>
 
 न᳓मᳵ काऽट्या᳙य च नीप्या᳙य+++(←नीपः = जलपातस्थलम्)+++ च ।
 </details>
@@ -267,7 +267,7 @@ Homage to him of the hole, and to him of the pool.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ नमस् सूद्याय</summary>
 
 न᳓मस् सू᳓द्याय+++(←सूदः=कर्दम-प्रदेशः)+++ च सरस्या᳙य च  +++(जलाय)+++  ।
 </details>
@@ -297,7 +297,7 @@ Homage to him of the ditch, and to him of the lake.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० नमो नाद्याय</summary>
 
 न᳓मो नाद्या᳓य च वैशन्ता᳓य +++(←अल्पसरो वेशन्तः)+++ च +++(जलाय)+++
 </details>
@@ -327,7 +327,7 @@ Homage to him of the stream, and to him of the tank.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ नम कूप्याय</summary>
 
 न᳓मᳵ कू᳓प्याय चावट्या᳙य च  ।
 </details>
@@ -357,7 +357,7 @@ Homage to him of the cistern, and to him of the well.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ नमो वर्ष्याय</summary>
 
 न᳓मो  व᳓र्ष्याय चावर्ष्या᳓य च ।
 </details>
@@ -387,7 +387,7 @@ Homage to him of the rain, and to him not of the rain.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ नमो मेघ्याय</summary>
 
 न᳓मो मेघ्या᳙य च विद्युत्या᳙य च  ।
 </details>
@@ -417,7 +417,7 @@ Homage to him of the cloud, and to him of the lightning.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ नम ईध्रियाय</summary>
 
 न᳓म ईध्रि᳓याय+++(←इध्)+++ चातप्या᳙य च  ।
 </details>
@@ -447,7 +447,7 @@ Homage to him of the cloudy sky, and to him of the heat.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ नमो वात्याय</summary>
 
 न᳓मो  वा᳓त्याय च रे᳓ष्मियाय+++(←रिष्)+++ च
 </details>
@@ -477,7 +477,7 @@ Homage to him of the wind, and to him of the storm.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ नमो वास्तव्याय</summary>
 
 न᳓मो वास्तव्या᳙य च वास्तुपा᳓य च ।
 </details>

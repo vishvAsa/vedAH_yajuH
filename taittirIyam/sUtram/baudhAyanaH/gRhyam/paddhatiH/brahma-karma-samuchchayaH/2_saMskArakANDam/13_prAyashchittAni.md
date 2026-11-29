@@ -1,6 +1,5 @@
 +++
 title = "१३ प्रायश्चित्तानि"
-
 +++
 ॥ अथ प्रायश्चित्तानि ॥ अथात्र कर्मणि सम्भाव्यानि प्रायश्चित्तानि ॥ 
 
@@ -42,8 +41,31 @@ title = "१३ प्रायश्चित्तानि"
 
 इति । पूरयित्वोपतिष्ठते - 
 
-> भूरायुर्मे धारयत प्राणं मे धारयत प्रजा मे धारयत पशून्मे धारयत माम आयुः प्राणाः प्रजाः पशवः परांसिच्येरन्
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/shrautam/mantraH/yajuH/bhUr_Ayur_me_dhArayata.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भूर्  
+आयु॑र् मे धारयत।  
+प्रा॒णं मे॑ धारयत।  
+प्र॒जां मे॑ धारयत।  
+प॒शून् मे॑ धारयत।  
+मा म॒ आयुः॑ प्रा॒णः प्र॒जाः प॒शवः॒ परा॑सिच्येरन्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+भूर्  
+आयुर्मे धारयत  
+प्राणं मे धारयत  
+प्रजां मे धारयत  
+पशून् मे धारयत  
+मा म आयुः प्राणः प्रजाः पशवः परासिच्येरन्
+
+</details>
+</details>
+</div>
 
 इति ॥
 
@@ -61,8 +83,13 @@ title = "१३ प्रायश्चित्तानि"
 
 इति द्वाभ्यां परिस्तीर्य “इन्द्रा॑य॒ स्वाहा॑” इति पुनर्जुहुयात् ॥ (इन्द्रायेदं॰) ॥ ॥ परिधिदाहे अन्यं परिधाय 
 
-> परि त्वाग्ने पुरं वयं विप्रँ सहस्य धीमहि । धृषद्वर्णं दिवेदिवे भेत्तारं भङ्गुरावतः स्वाहा
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/5_punarAdheyAdi/06_gArhapatyAhavanIyayor_upasthAnamantrAH/216_pari_tvAgne.md">
+प᳓रि त्वाग्ने! पु᳓रव्ँ+++(=दुर्गं)+++ वयव्ँ᳓  
+वि᳓प्रँ सहस्य! **धीमहि** ।  
+धृष᳓द्+++(=धर्षक)+++-वर्णन् दिवे᳓-दिवे  
+भेत्ता᳓रम् भङ्गुरा᳓वतः  ॥  
++++(→हन्ता᳓रं भङ्गुरा᳓वताम् इति शाकले)+++
+</div>
 
 इति जुहुयात् ॥ (अग्नय इदं॰) ॥ ॥ अथ वस्त्राणां प्रोक्षितानां चेद्दाहोपघाते नाशे विनाशे वा अन्यद्यथालिङ्गं कृत्वा यथालिङ्गमुपसाद्य जुहोति - "सोमा॑य॒ स्वाहा॑” इति ॥ (सोमायेदं॰) ॥ ॥ अथ सिचाभिधातः स्यात्तदभिमन्त्रयते -- 
 
@@ -74,7 +101,16 @@ title = "१३ प्रायश्चित्तानि"
 
 इति ॥ ॥ अथ यद्येत एव रौद्रमभिव्याहरेयुः रौद्र्यावृचौ जुहुयाज्जपेद्वा -- "त्वमग्ने रुद्रः, आवो राजानं" इति ॥ ॥ अथ यदि शकुनमभिव्याहरेत्तां वाचमनुमन्त्रयते -- 
 
-> द्विपच्चतुष्पदस्माकँ सर्वमस्त्वनातुरम् ॥ उद्गातेव शकुने साम गायसि ब्रह्मपुत्र इव सवनेषु सँससि । स्वस्ति नः शकुने अस्तु प्रति नः सुमना भव 
+> द्विपच्चतुष्पदस्माकँ सर्वमस्त्वनातुरम् ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_14/10_udgAteva_shakune.md">
+उद्गाते᳓व शकुने सा᳓म **गायसि**  
+ब्रह्मपुत्र᳓+++(=ब्राह्मणाच्छंसी)+++ इव स᳓वनेषु **शँससि** ।  
+स्वस्ति᳓ नश् शकुने **अस्तु**  
+प्र᳓ति नस् सुम᳓ना **भव** ॥ (14)
+</div>
+
+ 
 [[TODO: परिष्कार्यम्]]
 
 इति ॥ ॥ अथ यदि सालावृकी वाश्येत तामनुमन्त्रयते -- 
@@ -84,8 +120,19 @@ title = "१३ प्रायश्चित्तानि"
 
 इति ॥ ॥ अथ परिक्षवे परिकासने चाप उपस्पृश्य जपेत् - 
 
-> अनुहवं परिहवं परीवादM परिक्षपम् । दुःस्वप्नं दुरुदितM तद्विषद्भ्यो दिशाम्यहम् ॥ अनुहूतं परिहूतँ शकुनेर्यदशाकुनम् । मृगस्य सृतमक्ष्णया तद्द्विषद्भ्यो दिशाम्यहम्" 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_14/05_anuhavam_parihavam.md">
+अनुहवं᳓+++(=पृष्ठत आह्वानं)+++ परिहवं᳓+++(=परित आह्वानं)+++  
+परीवादं᳓ परिक्षप᳓म्+++(=परितः क्षवतुः → अक्षिशब्दः)+++ ।  
+दु᳓स्स्वप्नं दु᳓रुदितं  
+त᳓द् द्विष᳓द्भ्यो **दिशाम्य्** अह᳓म् ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_14/06_anuhUtam_parihUtam.md">
+अ᳓नुहूतं प᳓रिहूतँ  
+शकु᳓नेर् य᳓द् अशाकुन᳓म्+++(→दुर्निमित्तम्)+++ ।  
+मृग᳓स्य +++(अपसव्यादि)+++सृत᳓म् अक्ष्णया᳓+++(→अक्षणेन)+++  
+त᳓द् द्विष᳓द्भ्यो दिशाम्य् अह᳓म् ।
+</div>
 
 इति ॥
 
@@ -93,8 +140,19 @@ title = "१३ प्रायश्चित्तानि"
 
 >> सर्वत्र स्वयं प्रज्वलितेऽग्नौ समिधावादधाति - 
 
-> उद्दीप्यस्व जातवेदोपघ्नं निर्ऋतिं मम । पशूँश्च मह्यमावह जीवनञ्च दिशो दिश स्वाहा ॥ मा नो हिँसीज्जातवेदो गामश्वं पुरुषं जगत् । अबिभ्रदग्न आगहि श्रिया मा परिपातय स्वाहा 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_09/09_uddIpyasva_jAtavedo-paghnannirRtim.md">
+**उ᳓द्दीप्यस्व** जातवेदो  
+**अपघ्न᳓न्** नि᳓रृतिं म᳓म ।  
+पशूँ᳓श् च म᳓ह्यम् **आ᳓ वह**  
+जी᳓वनञ् च दि᳓शो **दिश** ।+++(र५)+++
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/03_mA_no.md">
+**मा᳓** नो **हिँसीज्** जातवेदो  
+गा᳓म् अ᳓श्वं पु᳓रुषञ् ज᳓गत् । 
+**अ᳓बिभ्रद्**, अग्न **आ᳓गहि**  
+श्रिया᳓ मा **प᳓रिपातय** ॥
+</div>
 
 इति द्वाभ्याम् ॥ 
 
@@ -129,13 +187,54 @@ title = "१३ प्रायश्चित्तानि"
 
 (वाचस्पतये ब्रह्मण इदं॰) ॥ 
 
-> ॐ अन्वग्निरुषसामग्रख्यदन्वानि प्रथमो जातवेदाः ॥ अनु सूर्यस्य पुरुत्राच रश्मीननु द्यावापृथिवी आततान स्वाहा ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/2_gavAm-ayanAdi/1/235_anv_agnir.md">
+अ᳓न्व् अग्नि᳓र् उष᳓साम् अ᳓ग्रम् अख्यत् ।  
+अ᳓न्व् अ᳓हानि प्रथमो᳓ जात᳓वेदाः ।  
+अ᳓नु सू᳓र्यस्य पुरुत्रा᳓ च रश्मी᳓न् ।   
+अ᳓नु द्या᳓वा-पृथिवी᳓ आ᳓ततान ।
+</div>
 
 (अनूख्याग्नय इदं॰) ॥ ॥ अन्तर्हिते चतुर्होतारं चानुख्याञ्च जुहोति -
 
-> ॐ पृथिवी होता । द्यौरध्वर्युः । रुद्रोऽग्नीत् । बृहस्पतिरुपवक्ता । वाचस्पते वाचो वीर्येण । सम्भृततमेनायक्ष्यसे । यजमानाय वार्यम् । आ सुवस्करस्मै । वाचस्पतिः सोम पिबति । जजनदिन्द्रमिन्द्रियाय स्वाहा" 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:०१|०२|०३|०४|०५|०६|०७)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/02_daxiNataH_pRthivI_hotA">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ पृथिवी होता</summary>
+
+पृथिवी᳓ हो᳓ता ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ द्यौर्</summary>
+
+द्यौ᳓र् अध्वर्युः᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ रुद्रोऽग्नीत्</summary>
+
+रुद्रो᳙ऽग्नी᳓त् ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ बृहस्पतिर्</summary>
+
+बृ᳓हस्प᳓तिर् उपवक्ता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ वाचस्पते वाचो</summary>
+
+वा᳓चस्पते वाचो᳓ वीर्ये᳙ण  
+सं᳓भृततमेन **+आ᳓यक्ष्यसे** ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ यजमानाय वार्यम् (1/6 व्यत्यस्त-स्वराः)</summary>
+
+य᳓जमानाय वा᳓र्यम्  
+**आ᳓** सु᳓वस् **[[क᳓र्|कर्]]** अस्मै ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ वाचस्पतिस् सोमम्</summary>
+
+वाच᳓स्प᳓तिस् सो᳓मं **पिबतु** ।  
+**जज᳓नद्** इ᳓न्द्रम् इन्द्रिया᳓य स्वा᳓हा ॥ (2)
+</details>
+</div>
 
 (वाचस्पतये ब्रह्मण इदं॰) ॥ "अन्व॒ग्निरु॒षसां॒" इत्यपि जुहुयात् ॥ ॥ अथ मण्डूकसर्पमूषिकमार्जारान्तरागमने पञ्चहोतारं चानुख्याञ्च जुहोति - 
 
@@ -145,8 +244,11 @@ title = "१३ प्रायश्चित्तानि"
 
 अथ विकृतरूपे विकृतशब्द विस्फुटे शंयुवाकं चानुख्यां च जुहोति --- "ॐ तच्छं॒योरावृ॑णीमहे॰ चतु॑ष्पदे॒ स्वाहा॑" ॥ (शंयव इदं॰) ॥ "ॐ अन्व॒ग्निः॰ आत॑तान॒ स्वाहा॑” इति ॥ ॥ अनादिष्टं सर्वप्रायश्चित्तं व्याख्यातं वारुणीमिति निर्दिशेत् ॥ देवतामन्त्रतन्त्रकर्मादिविपर्यासे पाहीति पञ्च स्रुवाहुतीर्जुहोति ॥ ॥ अथ स्वराक्षरपदवृत्तभ्रेषेषु “आ॒भिर्गी॒र्भिः” इति जुहुयात् ॥ ( वो. गृ. सू. ४.१० ) अथ यदि होमकालेष्वग्निरुद्वातः स्यात्सर्वं तत् - 
 
-> अपहता असुरा रक्षाँ सि पिशाचा ये क्षयन्ति पृथिवीमर्नु । अन्यत्रेतो गच्छन्तु यत्रैषां गतं मनः
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH/prakIrNaH/devaH/classes/raxAMsi/Rk/apahatA_asurA.md">
+अप॑हता॒ असु॑रा॒ रक्षाँ॑सि  
+पिशा॒चा ये क्षय॑न्ति पृथि॒वीम् अनु॑ ।  
+अ॒न्यत्रेतो॑ गच्छन्तु॒ यत्रैषां॑ गतं॒ मनः॑ ॥
+</div>
 
 इति प्रोक्ष्य "अयन्ते योनिः" इति क्षिप्रं तद्भस्म समिधि समारोप्य स्थण्डिलमुद्धृत्य लौकिकाग्निं प्रतिष्ठाप्य “आजुह्वानः, उद्बुध्यस्वाग्ने” इति द्वाभ्यां समारोपितसमिधमाधाय सम्परिस्तीर्य प्रायश्चित्तं जुहोति -
 
@@ -154,53 +256,243 @@ title = "१३ प्रायश्चित्तानि"
 
 इति ॥ यद्युपनयनाग्निर्विवाहाग्निर्जातकर्माग्निः स्मशानाग्निराचतुर्थादादशाहादासञ्चयनादुद्वातः स्यादेतदेव प्रायश्चित्तं जुहुयात् ॥ 
 
-> ॐ ब्राह्मण एकहोता । स यज्ञः । स मे ददातु प्र॒जां पशून्पुष्टिं यशः । यज्ञश्च मे भूयात्स्वाहा ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:०१|०२|०३|०४)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ ब्राह्मण एकहोता</summary>
+
+ब्राह्मण᳓ ए᳓क-होता +++(यज्ञः)+++।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ स यज्ञः</summary>
+
+स᳓ यज्ञः᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ यज्ञश् च</summary>
+
+यज्ञ᳓श् च मे **भूयात्** ।
+</details>
+</div>
 
 (यज्ञायेदं॰) ॥ 
 
-> ॐ अग्निर्द्विहोता । स भर्ता । स मे ददातु प्र॒जां पशून्पुष्टिं यशः । भर्ता च मे भूयात्स्वाहा ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:०५|०६|०७|०८)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ अग्निर्</summary>
+
+अग्नि᳓र् द्वि᳓-होता +++(यज्ञः)+++।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ स भर्ता</summary>
+
+स᳓ **भर्ता᳓** +++(पाक-हविर्-वहनाभ्यां)+++।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ भर्ता च</summary>
+
+भर्ता᳓ च मे **भूयात्** ।
+</details>
+</div>
 
 (अग्नय इदं॰) ॥ 
 
-> ॐ पृथिवी त्रिहोता । स प्रतिष्ठा । स मे ददातु॰ यशः । प्रतिष्ठा च मे भूयात्स्वाहा ॥
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:०९|१०|११|१२)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ पृथिवी त्रिहोता</summary>
+
+पृथिवी᳓ त्रि᳓होता +++(यज्ञः)+++।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १० स प्रतिष्ठा</summary>
+
+स᳓ प्रतिष्ठा᳓ ।   (7)
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ११ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १२ प्रतिष्ठा च</summary>
+
+**प्रतिष्ठा᳓** च मे **भूयात्** ।
+</details>
+</div>
 
 (पृथिव्या इदं॰) ॥ 
 
-> ॐ अन्तरिक्षं चतुर्होता । स विष्ठाः । स मे ददातु॰ यशः । विष्ठाश्च मे भूया त्स्वाहा ॥
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:१३|१४|१५|१६)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - १३ अन्तरिक्षञ्</summary>
+
+अन्त᳓रिक्षञ् च᳓तुर्-होता +++(यज्ञः)+++।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १४ स विष्ठाः</summary>
+
+स᳓ विष्ठाः᳓ +++(दिक्-सङ्ख्यया)+++।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १५ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १६ विष्ठाश् च</summary>
+
+विष्ठा᳓श् च मे **भूयात्** ।
+</details>
+</div>
 
 (अन्तरिक्षायेदं॰) ॥ 
 
-> ॐ वायुः पञ्चहोता । स प्राणः । स मे॰ यशः । प्राणश्च मे भूयात्स्वाहा ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:१७|१८|१९|२०)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - १७ वायुः पञ्चहोता</summary>
+
+वायुः᳓ प᳓ञ्च-होता +++(यज्ञः)+++।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १८ स प्राणः</summary>
+
+स᳓ प्राणः᳓ +++(पञ्चत्वात्)+++।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १९ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २० प्राणश्च मे</summary>
+
+प्राण᳓श्च मे **भूयात्** ।   (8)
+</details>
+</div>
 
 (वायव इदं॰) ॥ 
 
-> ॐ चन्द्रमाः षड्ढोता । स ऋतून्कल्पयाति । स मे॰ यशः । ऋतवश्च मे कल्पन्ताँ स्वाहा ॥
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:२१|२२|२३|२४)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - २१ चन्द्रमाष्</summary>
+
+चन्द्र᳓माष् ष᳓ड्-ढोता ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २२ स ऋतून्</summary>
+
+स᳓ ऋतू᳓न् **कल्पयाति** ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २३ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २४ ऋतवश् च</summary>
+
+ऋत᳓वश् च मे **कल्पन्ताम्** ।
+</details>
+</div>
 
 (चन्द्रमस इदं॰) ॥
 
-> ॐ अन्नँ सप्तहोता । स प्राणस्य प्राणः । स मे॰ यशः । प्राणस्य च मे प्राणो भूयात्स्वाहा ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:२५|२६|२७|२८)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - २५ अन्नँ सप्तहोता</summary>
+
+अ᳓न्नँ सप्त᳓-होता ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २६ स प्राणस्य</summary>
+
+स᳓ प्राण᳓स्य प्राणः᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २७ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २८ प्राणस्य च</summary>
+
+प्राण᳓स्य च मे प्राणो᳓ **भूयात्** ।
+</details>
+</div>
 
 (अन्नायेदं॰) ॥ 
 
-> ॐ द्यौरष्टहोता । सोऽनाधृष्यः । स में॰ यशः । अनाधृष्यश्च भूयासँ स्वाहा ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:२९|३०|३१|३२)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - २९ द्यौर् अष्टहोता</summary>
+
+द्यौ᳓र् अष्ट᳓-होता ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ३० सो ऽनाधृष्यः</summary>
+
+सो᳓ **ऽनाधृष्यः᳓** ।(9)
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ अनाधृष्यश् च</summary>
+
+अनाधृष्य᳓श् च **भूयासम्** ।
+</details>
+</div>
 
 (दिव इदं॰) ॥ 
 
-> ॐ आदित्यो नवहोता । स तेजस्वी । स मे॰ यशः । तेजस्वी च भूयासँ स्वाहा ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:३३|३४|३५|३६)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ आदित्यो नवहोता</summary>
+
+आदित्यो᳓ न᳓वहोता ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ३४ स तेजस्वी</summary>
+
+स᳓ तेजस्वी᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ तेजस्वी च</summary>
+
+तेजस्वी᳓ च भूयासम् ।
+</details>
+</div>
 
 (आदित्यायेदं॰) ॥ 
 
-> ॐ प्रजापतिर्दशहोता । स इदँ सर्वम् । स मे॰ यशः । सर्वञ्च मे भूयात्स्वाहा ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:३७|३८|३९|४०)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<details open><summary>विश्वास-प्रस्तुतिः - ३७ प्रजापतिर्</summary>
+
+प्रजा᳓पतिर् द᳓श-होता ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ स इदँ</summary>
+
+स᳓ इदँ᳓ स᳓र्वम् ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ३९ स मे</summary>
+
+स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ४० सर्वञ् च</summary>
+
+स᳓र्वञ् च मे **भूयात्** ।   (10)
+</details>
+</div>
 
 (प्रजापतय इदं॰) ॥ इति ॥ अन्ये मन्त्राः प्रागुक्ताः ॥ ॥
 
@@ -264,8 +556,23 @@ title = "१३ प्रायश्चित्तानि"
 > मा तमो मा यज्ञस्तमन्मा यजमानस्तमत् । नमस्ते अस्त्वायते । नमो रुद्र परायते । नमो यत्र निषीदसि । अमुं मा हिँ सीरमुं मा हिँसीः ॥ 
 [[TODO: परिष्कार्यम्]]
 
-> सहस्रशृङ्गो वृषभो जातवेदाः । स्तोमपृष्ठोघृतावान्सुप्रतीकः ॥ मा नो हासीन्मेत्थितो नेत्वा जहाम । गोपोषं नो वीरपोष चे यच्छ ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:४४|४५|४६)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/7_achChidra-prAyashchittAdi/02_agnihotrasAnnAyAsAdhAraNAni_prAyashchittAni">
+<details open><summary>विश्वास-प्रस्तुतिः - ४४ सहस्रशृङ्गो</summary>
+
+सह᳓स्रशृङ्गो वृषभो᳓ जात᳓वेदाः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ४५ स्तोमपृष्ठो</summary>
+
+स्तो᳓मपृष्ठो घृत᳓वान्त्सुप्र᳓तीकः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ४६ मा नो</summary>
+
+मा᳓ नो हासीन्मेत्थितो᳓ ने᳓त्त्वा ज᳓हाम ।  
+गोपोष᳓न्नो वीरपोष᳓ञ्च यच्छे᳓ति ।
+</details>
+</div>
 
 ॥ प्र॰ तिलके - 
 
@@ -275,8 +582,22 @@ title = "१३ प्रायश्चित्तानि"
 
 इति ॥ 
 
-> आयुष्टे विश्वतो दधदयमग्निर्वरेण्यः । पुनस्ते प्राण आयति । परा यक्ष्मँ सुवामि ते स्वाहा॥ आयुर्दा अग्ने हविषो जुषाणो घृतप्रेतीको घृतयोनिरेधि । घृतं पीत्वा मधु चारु गव्यं पितेव पुत्रमभिरक्षतादिमँ स्वाहा
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ आयुष्टे\ विश्वतो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/14_kAmyeShTiyAjyApuronuvAkyAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ आयुष्टे विश्वतो</summary>
+
+आ᳓युष्टे विश्व᳓तो दधद्  
+अय᳓म् अग्नि᳓र् व᳓रेण्यः ।  
+पु᳓नस् ते प्राण᳓ आ᳓यति  
+प᳓रा य᳓क्ष्मँ सुवामि ते ॥
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/3_agniShToma-pashv-Adi/14_kAmyeShTiyAjyApuronuvAkyAH/AyurdA.md">
+आयुर्दा᳓ अग्ने हवि᳓षो जुषाणो᳓  
+घृत᳓-प्रतीको घृत᳓-योनिर् **एधि** ।  
+**घृत᳓म् पीत्वा᳓**, म᳓धु चा᳓रु ग᳓व्यम्  
+पिते᳓व पुत्र᳓म् अभि᳓ **र᳓क्ष᳓ता᳓द् इम᳓म्** ॥
+</div>
 
 इति ॥ (आयुर्दाऽग्नय इदं॰) ॥ पाहाति पञ्चभिर्वा जुहुयात् ॥ 
 

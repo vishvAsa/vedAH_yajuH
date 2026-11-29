@@ -1079,7 +1079,7 @@ following the design, Dadhikrā, striving to win, bounds following the bends of 
 - स्य᳓ (*MS*-2, *TS*-3, *RV*-1, *TB*-1, *AV*-1, *SB-M*-3, *SB-K*-2, *VS-M*-4, *VS-K*-5)
 - वाजी᳓ (*MS*-12/48, *TS*-30/55, *RV*-67/172, *TB*-8/18, *TK*-0/1, *AV*-5/25, *SB-M*-15/28, *SB-K*-12/24, *VS-M*-14/35, *VS-K*-14/33)
 - क्षिपणि᳓म् (*MS*-1, *TS*-1, *RV*-1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
-- तुरण्यति (*MS*-1, *TS*-1, *RV*-1, *SB-M*-1, *SB-K*-1, *VS-K*-1)
+- तुरण्यति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-1, *TS*-1, *RV*-1, *SB-M*-1, *SB-K*-1, *VS-K*-1)
 - ग्रीवा᳓सु (*MS*-1/8, *TS*-1/17, *RV*-0/3, *TB*-0/1, *AV*-1/11, *SB-M*-2/25, *SB-K*-2/26, *VS-M*-1/6, *VS-K*-1/8)
 - बद्धः᳓ (*MS*-4/9, *TS*-4/7, *RV*-6/10, *TB*-0/3, *AV*-1, *SB-M*-2/6, *SB-K*-2/6, *VS-M*-2, *VS-K*-2)
 - अपि-कक्षे᳓ (*TS*-1, *RV*-1/2, *SB-M*-1, *SB-K*-1, *VS-M*-1)
@@ -1243,7 +1243,7 @@ táritrataḥ ← √tr̥̄- 1 (root)
 
 - उत᳓ (*Whitney*, *Lanman*, *MS*-127, *TS*-120, *RV*-701, *TB*-48, *TK*-2, *AV*-311, *SB-M*-81, *SB-K*-92, *VS-M*-74, *VS-K*-72)
 - स्म (अनुदात्तम्, पा॰ ८.१.१८, *MS*-27, *TS*-14, *RV*-108, *TB*-4, *TK*-4, *AV*-23, *SB-M*-134, *SB-K*-129, *VS-M*-5, *VS-K*-3)
-- अस्य (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-398, *TS*-315, *RV*-415, *TB*-178, *TK*-24, *AV*-256, *SB-M*-871, *SB-K*-590, *VS-M*-56, *VS-K*-45)
+- अस्य (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२, *MS*-398, *TS*-315, *RV*-415, *TB*-178, *TK*-24, *AV*-256, *SB-M*-871, *SB-K*-590, *VS-M*-56, *VS-K*-45)
 - द्र᳓वतः (*MS*-2/4, *TS*-1, *RV*-2/3, *TB*-0/2, *TK*-0/1, *SB-M*-1/2, *SB-K*-1/2, *VS-M*-1, *VS-K*-1/2)
 - तुरण्यतः᳓ (*MS*-1, *TS*-1, *RV*-1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
 - पर्ण᳓म् (*MS*-4/16, *TS*-3/12, *RV*-3/6, *TB*-4/14, *AV*-1/6, *SB-M*-5/15, *SB-K*-4/12, *VS-M*-1/4, *VS-K*-1/3)
@@ -1546,13 +1546,8 @@ Und dieses schnellen Läufers Fittich fliegt dahin, wie eines Vogels, der begehr
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-**आ᳓** मा वा᳓जस्य प्रसवो᳓ **जगम्याद्**  
-आ᳓ द्या᳓वापृथिवी᳓ विश्व᳓-शम्-भू ।  
-**आ᳓** मा **गन्ताम्** पित᳓रा [36] मात᳓रा  
-**चा᳓** ऽऽमा सो᳓मो अमृतत्वा᳓य **गम्यात्**  ॥
-</details>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/7_aiShTika-yAjamAnAdi/08_rathArohaNAdi/09_A_mA.md">
+</div>
 
 <div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/08_rathArohaNAdi/09_A_mA.md">
 
@@ -1594,14 +1589,14 @@ May the parents, father and mother, come to me; may Soma come to me with immorta
 - मा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-192, *TS*-202, *RV*-110, *TB*-80, *TK*-13, *AV*-302, *SB-M*-252, *SB-K*-264, *VS-M*-69, *VS-K*-60)
 - वा᳓जस्य (*MS*-26/115, *TS*-21/92, *RV*-32/350, *TB*-5/35, *TK*-0/1, *AV*-5/49, *SB-M*-17/73, *SB-K*-15/71, *VS-M*-16/71, *VS-K*-17/73)
 - प्र-सवः᳓ (*MS*-11/63, *TS*-9/42, *RV*-2/16, *TB*-8/19, *AV*-0/6, *SB-M*-11/52, *SB-K*-8/52, *VS-M*-5/34, *VS-K*-5/35)
-- जगम्यात् (*MS*-2, *TS*-1, *RV*-11, *TB*-1, *AV*-4, *SB-M*-2, *SB-K*-2, *VS-M*-1)
+- जगम्यात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-2, *TS*-1, *RV*-11, *TB*-1, *AV*-4, *SB-M*-2, *SB-K*-2, *VS-M*-1)
 - आ᳓ (*MS*-1274, *TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-464, *VS-K*-414)
 - मा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-192, *TS*-202, *RV*-110, *TB*-80, *TK*-13, *AV*-302, *SB-M*-252, *SB-K*-264, *VS-M*-69, *VS-K*-60)
 - द्या᳓वा-पृथिवी᳓ (*MS*-61/70, *TS*-43/52, *RV*-65, *TB*-26/29, *AV*-63/68, *SB-M*-64/88, *SB-K*-42/63, *VS-M*-37/46, *VS-K*-29/37)
 - विश्व᳓-रूपे (*MS*-0/15, *TS*-0/11, *RV*-0/20, *TB*-1/5, *TK*-0/1, *AV*-0/44, *SB-M*-1/16, *SB-K*-1/17, *VS-M*-1/8, *VS-K*-1/9)
 - आ᳓ (*MS*-1274, *TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-464, *VS-K*-414)
 - मा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-192, *TS*-202, *RV*-110, *TB*-80, *TK*-13, *AV*-302, *SB-M*-252, *SB-K*-264, *VS-M*-69, *VS-K*-60)
-- गन्ताम् (*TS*-1, *SB-M*-1, *VS-M*-1)
+- गन्ताम् (तिङन्तम् अनुदात्तम्, लोट्, पा॰ ८.१.२८, *TS*-1, *SB-M*-1, *VS-M*-1)
 - पित᳓रा (*MS*-1/68, *TS*-4/49, *RV*-18/93, *TB*-1/54, *TK*-0/1, *AV*-2/84, *SB-M*-3/123, *SB-K*-3/120, *VS-M*-1/32, *VS-K*-1/30)
 - मात᳓रा (*MS*-1/21, *TS*-1/15, *RV*-30/80, *TB*-0/6, *AV*-2/27, *SB-M*-3/21, *SB-K*-2/21, *VS-M*-3/15, *VS-K*-5/21)
 - चाः᳓ (*Macdonell*)

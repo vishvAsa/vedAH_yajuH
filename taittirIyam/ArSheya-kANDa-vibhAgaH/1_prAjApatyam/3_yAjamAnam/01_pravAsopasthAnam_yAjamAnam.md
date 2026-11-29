@@ -542,7 +542,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ अग्ने व्रतपते</summary>
 
 अ᳓ग्ने व्रतपते व्रत᳓ञ् चरिष्यामि ।  
 </details>
@@ -570,7 +570,7 @@ O Agni, lord of vows, I shall perform this vow;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ तच् छकेयम्</summary>
 
 त᳓च् छकेयम् ।  
 </details>
@@ -598,7 +598,7 @@ may I accomplish it;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ तन् मे</summary>
 
 त᳓न् मे राध्यताम्+++(=सिद्ध्यतु)+++  ॥
 </details>
@@ -709,7 +709,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ कस् त्वा</summary>
 
 क᳓स्+++(→प्रजापतिः पक्षे)+++ त्वा युनक्ति -
 </details>
@@ -745,7 +745,7 @@ Who yoketh thee?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ स त्वा</summary>
 
 स᳓ त्वा युनक्तु ।
 </details>
@@ -1063,7 +1063,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ घर्मो देवाँ</summary>
 
 घर्मो᳓ देवाँ᳓ अ᳓प्येतु  ॥ [46]  
 </details>

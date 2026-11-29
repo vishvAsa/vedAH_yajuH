@@ -12,7 +12,7 @@ unicode_script: devanagari
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ इदन्</summary>
 
 इद᳓न् द्यावापृथिवी! भद्र᳓म् अभूत् ।  
 आ᳓र्ध्म सूक्त-वाक᳓म् ।  
@@ -50,7 +50,7 @@ May we succeed, O Agni, in that which is to be spoken in the hymn;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ त्वँ सूक्तवाग्</summary>
 
 त्वँ᳓ सूक्त-वा᳓ग् असि,  
 उ᳓पश्रितो दिवᳶ᳓ पृथिव्योः᳓ ।  
@@ -84,7 +84,7 @@ May heaven and earth be full of protection for you in this sacrifice, O sacrific
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ शङ्गये जीरदानू</summary>
 
 शङ्गये᳓ जीर᳓दानू ।  
 अ᳓त्रस्नू अ᳓प्रवेदे ।  
@@ -118,7 +118,7 @@ of wide pastures, providing security.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ वृष्टिद्यावा</summary>
 
 वृष्टि᳓द्यावा रीत्या᳙पा,  
 शम्-भु᳓वौ मयो-भु᳓वौ,  
@@ -265,7 +265,7 @@ Agni has enjoyed this oblation;
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ सोम इदँ</summary>
 
 सो᳓म इदँ᳓ हवि᳓र् अजुषत ।  
 अ᳓वीवृधत म᳓हो ज्या᳓यो ऽकृत ।  
@@ -296,7 +296,7 @@ Soma has enjoyed this oblation;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अग्निर् इदँ</summary>
 
 अग्नि᳓र् इदँ᳓ हवि᳓र् अजुषत ॥21॥  
 अ᳓वीवृधत म᳓हो ज्या᳓यो ऽकृत ।
@@ -322,7 +322,7 @@ Agni has enjoyed this oblation;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ प्रजापतिर् इदँ</summary>
 
 प्रजा᳓पतिर् इदँ᳓ हवि᳓र् अजुषत ।  
 अ᳓वीवृधत म᳓हो ज्या᳓यो ऽकृत ।  
@@ -353,7 +353,7 @@ Prajāpati has enjoyed this oblation;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ अग्नीषोम् आविदँ</summary>
 
 अग्नी᳓षो᳓म् आविदँ᳓ हवि᳓र् अजुषेताम् ।  
 अ᳓वीवृधेताम् म᳓हो ज्या᳓योऽक्राताम् ।
@@ -379,7 +379,7 @@ Agni and Soma have enjoyed this oblation;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ इन्द्राग्नी इदम्</summary>
 
 इन्द्राग्नी᳓ इदꣳ᳓ हवि᳓र् अजुषेताम् ।  
 अ᳓वीवृधेतां म᳓हो ज्या᳓योऽक्राताम् ।
@@ -404,7 +404,7 @@ they have magnified themselves; they have accomplished greater greatness.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० इन्द्र इदँ</summary>
 
 इ᳓न्द्र इदँ᳓ हवि᳓र् अजुषत ।  
 अ᳓वीवृधत म᳓हो ज्या᳓योऽकृत ।
@@ -431,7 +431,7 @@ Indra has enjoyed this oblation;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ महेन्द्र इदँ</summary>
 
 महेन्द्र᳓ इदँ᳓ हवि᳓रजुषत ॥22॥  
 अ᳓वीवृधत म᳓हो ज्या᳓यो ऽकृत ।
@@ -457,7 +457,7 @@ Mahendra has enjoyed this oblation;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ देवा आज्यपा</summary>
 
 देवा᳓ आज्यपा᳓ आ᳓ज्यम् अजुषन्त ।  
 अ᳓वीवृधन्त म᳓हो ज्या᳓योऽक्रत ।
@@ -483,7 +483,7 @@ The gods who drink clarified butter have enjoyed the clarified butter;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ अग्निर्</summary>
 
 अग्नि᳓र् होत्रे᳓णेदँ᳓ हवि᳓र् अजुषत ।  
 अ᳓वीवृधत म᳓हो ज्या᳓यो ऽकृत ।  
@@ -514,7 +514,7 @@ Agni, through the Hotṛ's office, has enjoyed this oblation;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ अस्याम् ऋधद्</summary>
 
 अस्या᳓म् ऋ᳓धद् धो᳓त्रायान् देवङ्-गमा᳓याम् ।  
 </details>
@@ -543,7 +543,7 @@ In this god-reaching Hotṛ's office may he prosper!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ आशास्ते ऽयय्ँ</summary>
 
 आ᳓शास्ते ऽयय्ँ᳓ य᳓जमानोऽसौ᳓ ।  
 </details>
@@ -571,7 +571,7 @@ This sacrificer, so-and-so, prays for:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ आयुर् आशास्ते</summary>
 
 आ᳓युर् आ᳓शास्ते ।  
 </details>
@@ -599,7 +599,7 @@ he prays for lifespan;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ सुप्रजास्त्वम्</summary>
 
 सुप्रजास्त्व᳓म् आ᳓शास्ते ।  
 </details>
@@ -627,7 +627,7 @@ he prays for good offspring;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ सजातवनस्याम्</summary>
 
 सजात-वनस्या᳓म् आ᳓शास्ते ॥23॥  
 </details>
@@ -655,7 +655,7 @@ he prays for the affection of his kinsmen;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ उत्तरान्</summary>
 
 उ᳓त्तरान् देवयज्या᳓म् आ᳓शास्ते ।  
 भू᳓यो हविष्-क᳓रणम् आ᳓शास्ते ।  
@@ -689,7 +689,7 @@ he prays for a heavenly abode;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० विश्वम् प्रियम्</summary>
 
 वि᳓श्वम् प्रिय᳓म् आ᳓शास्ते ।  
 </details>
@@ -783,7 +783,7 @@ may he attain that, may he succeed in that!
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ तद् अस्मै</summary>
 
 त᳓द् अस्मै देवा᳓ रासन्ताम् ।  
 </details>
@@ -811,7 +811,7 @@ May the gods bestow that upon him!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ तद् अग्निर्</summary>
 
 त᳓द् अग्नि᳓र् देवो᳓ देवे᳓भ्यो व᳓नते ।  
 </details>
@@ -840,7 +840,7 @@ We are Agni's human \[subjects\].
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ वयम् अग्नेर्</summary>
 
 वय᳓म् अग्ने᳓र् मा᳓नुषाः ।  
 </details>
@@ -868,7 +868,7 @@ What is sacrificed and what is enjoyed—
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ इष्टञ्च वीतञ्च</summary>
 
 इष्ट᳓ञ्च वीत᳓ञ्च ।  
 उभे᳓ च नो द्या᳓वापृथिवी᳓ अँ᳓हसस् पाताम् ।  
@@ -898,7 +898,7 @@ and may both heaven and earth protect us from distress!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ इह गतिर्</summary>
 
 इह᳓ ग᳓तिर् वाम᳓स्येद᳓ञ् च।  
 न᳓मो देवे᳓भ्यः ॥24॥  

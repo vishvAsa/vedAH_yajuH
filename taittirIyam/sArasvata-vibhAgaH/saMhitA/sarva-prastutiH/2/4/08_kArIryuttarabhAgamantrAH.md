@@ -32,7 +32,7 @@ title = "०८ कारीर्युत्तरभागमन्त्र�
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ देवा वसव्या</summary>
 
 दे᳓वा वसव्या अ᳓ग्ने सोम सूर्य ।  
 </details>
@@ -112,7 +112,7 @@ from the sky, from Parjanya, from the atmosphere, from the earth, thence do ye h
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ देवाः शर्मण्या</summary>
 
 दे᳓वाः शर्मण्या मि᳓त्रावरुणार्यमन् ।  
 </details>
@@ -191,7 +191,7 @@ from the sky, from Parjanya, from the atmosphere, from the earth, thence do ye h
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ देवाः सपीतयो</summary>
 
 दे᳓वाः सपीतयो᳓ ऽपान्नपाद् आशु-हेमन् ।
 </details>
@@ -325,7 +325,7 @@ What time they inundate the earth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ आ</summary>
 
 आ᳓ य᳓न्न᳓रस्सुदा᳓नवो ददाशु᳓षे दिवᳵ᳓ को᳓शम᳓चुच्यवुः ।
 </details>
@@ -355,7 +355,7 @@ The treasure-house of sky which the heroes rich in dew Make to shake for the gen
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ वि पर्जन्याः</summary>
 
 वि᳓ पर्ज᳓न्याः सृजन्ति रो᳓दसी अ᳓नु ध᳓न्वना यन्ति वृष्ट᳓यः ।
 </details>
@@ -385,7 +385,7 @@ The rains pour over the desert [1].
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ उदीरयथा</summary>
 
 उ᳓दीरयथा मरुतस्समुद्रतो᳓ यूयव्ँ᳓वृष्टिव्ँ᳓वर्षयथा पुरीषिणः ।
 </details>
@@ -419,7 +419,7 @@ From the ocean, O Maruts, ye make (the rain) to start, Ye make the rain to fall,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ न वो</summary>
 
 न᳓ वो दस्रा उ᳓प दस्यन्ति धेन᳓वः᳓ ।
 </details>
@@ -442,7 +442,7 @@ Your cows, O ye wondrous, fail not;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ शुभय्ँयातामनु</summary>
 
 शु᳓भय्ँयाता᳓म᳓नु र᳓था अवृत्सत ।
 </details>
@@ -473,7 +473,7 @@ As ye fly swiftly your chariots turned.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० सृजा</summary>
 
 सृजा᳓ वृष्टि᳓न्दिव᳓ आ᳓द्भि᳓स्समुद्र᳓म्पृण ।
 </details>
@@ -512,7 +512,7 @@ With waters fill the ocean;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ अब्जा असि</summary>
 
 अब्जा᳓ असि प्रथमजा᳓ ब᳓लमसि समुद्रि᳓यम् ।
 </details>
@@ -540,7 +540,7 @@ Thou art born of waters, first-born;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ उन्नम्भय</summary>
 
 उ᳓न्नम्भय पृथिवी᳓म्भिन्द्धी᳓द᳓न्दिव्य᳓न्न᳓भः ।
 </details>
@@ -571,7 +571,7 @@ Flood the earth, Break this divine cloud;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ उद्गो दिव्यस्य</summary>
 
 उद्गो᳓ दिव्य᳓स्य नो देही᳓शानो वि᳓ सृजा दृ᳓तिम् ।
 </details>
@@ -613,7 +613,7 @@ Give to us of the divine water, Ruling loosen the water bag.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ ये देवा</summary>
 
 ये᳓ देवा᳓ दिवि᳓भागा ..  
 ये᳙ऽन्त᳓रिक्षभागा ..  

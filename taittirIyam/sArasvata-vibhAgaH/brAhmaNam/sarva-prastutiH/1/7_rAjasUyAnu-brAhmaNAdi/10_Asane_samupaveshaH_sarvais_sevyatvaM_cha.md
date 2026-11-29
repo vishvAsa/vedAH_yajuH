@@ -3,7 +3,7 @@ title: १० आसने समुपवेशः, सर्वैस्  स�
 unicode_script: devanagari
 
 ---
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ "मित्रोऽसि</summary>
 
 "मित्रो᳙ऽसि व᳓रुणोऽसी᳓"त्याह ।
 </details>
@@ -32,7 +32,7 @@ unicode_script: devanagari
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ मैत्रव्ँ वा</summary>
 
 मैत्रव्ँ᳓ वा᳓ अ᳓हः ।
 </details>
@@ -55,7 +55,7 @@ Day belongs to Mitra;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ वारुणी रात्रिः</summary>
 
 वारुणी᳓ रा᳓त्रिः ।
 </details>
@@ -78,7 +78,7 @@ night belongs to Varuṇa.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ अहोरात्राभ्यामेवैनमुपावहरति</summary>
 
 अहोरात्रा᳓भ्यामेवै᳓नमुपा᳓वहरति ।
 </details>
@@ -106,7 +106,7 @@ By both day and night he brings him down.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ "मित्रोऽसि</summary>
 
 "मित्रो᳙ऽसि व᳓रुणोऽसी᳓"त्याह ।
 </details>
@@ -129,7 +129,7 @@ By both day and night he brings him down.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ मैत्रो वै</summary>
 
 मैत्रो᳓ वै᳓ द᳓क्षिणः ।
 </details>
@@ -158,7 +158,7 @@ The right \[side\] belongs to Mitra;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ वारुणस्सव्यः</summary>
 
 वारुण᳓स्सव्यः᳓ ।
 </details>
@@ -181,7 +181,7 @@ the left belongs to Varuṇa.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ वैश्वदेव्यामिक्षा</summary>
 
 वैश्वदेव्या᳙मि᳓क्षा ।
 </details>
@@ -204,7 +204,7 @@ The clotted curds belong to the All-Gods;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ स्वमेवैनौ</summary>
 
 स्व᳓मेवै᳓नौ भागधे᳓यमुपा᳓वहरति ।
 </details>
@@ -232,7 +232,7 @@ he brings them down to their own portion.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० "समहव्ँ</summary>
 
 "स᳓महव्ँ᳓ वि᳓श्वैर्देवै᳓"रि᳓त्याह ॥ 59 ॥
 </details>
@@ -260,7 +260,7 @@ he brings them down to their own portion.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ वैश्वदेव्यो वै</summary>
 
 वैश्वदेव्यो᳙ वै प्रजाः᳓ ।
 </details>
@@ -289,7 +289,7 @@ Offspring belong to the All-Gods;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ ता एवाद्या</summary>
 
 ता᳓ एवा᳓द्याᳵ कुरुते ।
 </details>
@@ -312,7 +312,7 @@ he makes them eaters.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ क्षत्त्रस्य</summary>
 
 क्षत्त्र᳓स्य ना᳓भिरसि क्षत्त्र᳓स्य यो᳓निरसी᳓त्यधीवास᳓मा᳓स्तृणाति सयोनित्वा᳓य ।
 </details>
@@ -340,7 +340,7 @@ he makes them eaters.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ "स्योनामा सीद</summary>
 
 "स्योना᳓मा᳓ सीद सुष᳓दामा᳓ सीदे᳓"त्याह ।
 </details>
@@ -369,7 +369,7 @@ he makes them eaters.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ यथायजुरेवैतत्</summary>
 
 यथायजु᳓रेवै᳓त᳓त् ।  
 "मा᳓ त्वा हिँसीन्मा᳓ मा हिँसी"दि᳓त्याहा᳓हिँसायै ।
@@ -395,7 +395,7 @@ this is strictly according to the sacrificial formula.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ "निषसाद</summary>
 
 "नि᳓षसाद+++(←स्वरः??)+++ धृत᳓व्रतो व᳓रुणᳶ पस्त्या᳙स्वा᳓ सा᳓म्राज्याय सुक्र᳓तु"रि᳓त्याह ।
 </details>
@@ -427,7 +427,7 @@ this is strictly according to the sacrificial formula.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ साम्राज्यमेवैनँ</summary>
 
 सा᳓म्राज्यमेवै᳓नँ सुक्र᳓तुङ्करोति ।
 </details>
@@ -450,7 +450,7 @@ he makes him one of universal rule, of good purpose.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ "ब्रह्मान्त्वँ</summary>
 
 "ब्र᳓ह्मा᳓(३)न्त्वँ᳓ राजन्ब्रह्मा᳓ऽसि सविता᳓ऽसि सत्य᳓सव" इ᳓त्याह ।
 </details>
@@ -478,7 +478,7 @@ he makes him one of universal rule, of good purpose.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ सवितारमेवैनँ</summary>
 
 सविता᳓रमेवै᳓नँ सत्य᳓सवङ्करोति ॥ 60 ॥
 </details>
@@ -507,7 +507,7 @@ he makes him Savitṛ of true impulse.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० "ब्रह्मान्त्वँ</summary>
 
 "ब्र᳓ह्मा᳓(३)न्त्वँ᳓ राजन्ब्रह्मा᳓ऽसी᳓न्द्रोऽसि सत्यौ᳓जा" इ᳓त्याह ।
 </details>
@@ -530,7 +530,7 @@ he makes him Savitṛ of true impulse.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ इन्द्रमेवैनँ</summary>
 
 इ᳓न्द्रमेवै᳓नँ सत्यौ᳓जसङ्करोति ।
 </details>
@@ -559,7 +559,7 @@ he makes him Indra of true splendorous might.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ "ब्रह्मान्त्वँ</summary>
 
 "ब्र᳓ह्मा᳓(३)न्त्वँ᳓ राजन्ब्रह्मा᳓ऽसि मित्रो᳙ऽसि सुशे᳓व" इ᳓त्याह ।
 </details>
@@ -588,7 +588,7 @@ he makes him Indra of true splendorous might.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ मित्रमेवैनँ</summary>
 
 मित्र᳓मेवै᳓नँ सुशे᳓वङ्करोति ।
 </details>
@@ -611,7 +611,7 @@ he makes him Mitra the most benevolent.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ "ब्रह्मान्त्वँ</summary>
 
 "ब्र᳓ह्मा᳓(३)न्त्वँ᳓ राजन्ब्रह्मा᳓सि व᳓रुणोऽसि सत्य᳓धर्मे᳓"त्याह ।
 </details>
@@ -640,7 +640,7 @@ he makes him Mitra the most benevolent.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ वरुणमेवैनँ</summary>
 
 व᳓रुणमेवै᳓नँ सत्य᳓धर्माणङ्करोति ।
 </details>
@@ -663,7 +663,7 @@ he makes him Varuṇa of true ordinances.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ "सविताऽसि</summary>
 
 "सविता᳓ऽसि सत्य᳓सव" इ᳓त्याह ।
 </details>
@@ -691,7 +691,7 @@ he makes him Varuṇa of true ordinances.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ गायत्रीमेवैतेनाभि</summary>
 
 गायत्री᳓मेवै᳓ते᳓नाभि व्या᳓हरति ।
 </details>
@@ -719,7 +719,7 @@ with this he proclaims the gāyatrī.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ "इन्द्रोऽसि</summary>
 
 "इ᳓न्द्रोऽसि सत्यौ᳓जा" इ᳓त्याह ।
 </details>
@@ -742,7 +742,7 @@ with this he proclaims the gāyatrī.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ त्रिष्टुभमेवैतेनाभि</summary>
 
 त्रिष्टु᳓भमेवै᳓ते᳓नाभि व्या᳓हरति ॥ 61 ॥
 </details>
@@ -770,7 +770,7 @@ with this he proclaims the triṣṭubh.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० "मित्रोऽसि</summary>
 
 "मित्रो᳙ऽसि सुशे᳓व" इ᳓त्याह ।
 </details>
@@ -793,7 +793,7 @@ with this he proclaims the triṣṭubh.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ जगतीमेवैतेनाभि</summary>
 
 ज᳓गतीमेवै᳓ते᳓नाभि व्या᳓हरति ।
 </details>
@@ -816,7 +816,7 @@ with this he proclaims the jagatī.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ सत्यमेता देवताः</summary>
 
 सत्य᳓मेता᳓ देव᳓ताः ।
 </details>
@@ -839,7 +839,7 @@ These deities are truth;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ सत्यमेतानि</summary>
 
 सत्य᳓मेता᳓नि छ᳓न्दाँसि ।
 </details>
@@ -868,7 +868,7 @@ these meters are truth;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३४ सत्यमेवावरुन्धे</summary>
 
 सत्य᳓मेवा᳓वरुन्धे ।
 </details>
@@ -891,7 +891,7 @@ he secures truth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ "वरुणोऽसि</summary>
 
 "व᳓रुणोऽसि सत्य᳓धर्मे᳓"त्याह ।
 </details>
@@ -919,7 +919,7 @@ he secures truth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ अनुष्टुभमेवैतेनाभि</summary>
 
 अनुष्टु᳓भमेवै᳓ते᳓नाभि व्या᳓हरति ।
 </details>
@@ -947,7 +947,7 @@ with this he proclaims the anuṣṭubh.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३७ सत्यानृते वा</summary>
 
 सत्यानृते᳓ वा᳓ अनुष्टु᳓प् ।
 </details>
@@ -975,7 +975,7 @@ The anuṣṭubh is truth and untruth;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ सत्यानृते वरुणः</summary>
 
 सत्यानृते᳓ व᳓रुणः ।
 </details>
@@ -998,7 +998,7 @@ Varuṇa is truth and untruth;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३९ सत्यानृते</summary>
 
 सत्यानृते᳓ एवा᳓वरुन्धे ॥ 62 ॥
 </details>
@@ -1021,7 +1021,7 @@ he secures truth and untruth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४० नैनँ सत्यानृते</summary>
 
 नै᳓नँ सत्यानृते᳓ उदिते᳓ हिँस्तः ।
 </details>
@@ -1050,7 +1050,7 @@ Truth and untruth, when spoken, do not injure him
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४१ य एवव्ँ</summary>
 
 य᳓ एवव्ँ᳓ वे᳓द ।
 </details>
@@ -1073,7 +1073,7 @@ who knows thus.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४२ इन्द्रस्य</summary>
 
 इ᳓न्द्रस्य व᳓ज्रोऽसि वा᳓र्त्रघ्न इ᳓ति स्फ्य᳓म्प्र᳓यच्छति ।
 </details>
@@ -1101,7 +1101,7 @@ who knows thus.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४३ वज्रो वै</summary>
 
 व᳓ज्रो वै᳓ स्फ्यः᳓ ।
 </details>
@@ -1132,7 +1132,7 @@ for the wooden sword is the thunderbolt;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४४ वज्रेणैवास्मा</summary>
 
 व᳓ज्रेणैवा᳓स्मा अवरपरँ᳓ रन्धयति ।
 </details>
@@ -1155,7 +1155,7 @@ with the thunderbolt he subdues for him his rivals lower and further.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४५ एवँ हि</summary>
 
 एवँ᳓ हि᳓ त᳓च्छ्रे᳓यः ।
 </details>
@@ -1183,7 +1183,7 @@ For so it is better,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४६ यदस्मा एते</summary>
 
 य᳓दस्मा एते᳓ र᳓ध्येयुर् दि᳓शोऽभ्य᳙यँ᳓ रा᳓जाऽभूदि᳓ति प᳓ञ्चाक्षा᳓न्प्र᳓यच्छति ।
 </details>
@@ -1213,7 +1213,7 @@ that these should be subdued for him.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४७ एते वै</summary>
 
 एते᳓ वै᳓ स᳓र्वे᳓ऽयाः ।
 </details>
@@ -1241,7 +1241,7 @@ these are indeed all the winning throws;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४८ अपराजायिनमेवैनङ्करोति</summary>
 
 अ᳓पराजायिनमेवै᳓नङ्करोति ॥63॥
 </details>
@@ -1264,7 +1264,7 @@ he makes him one who never loses at play.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४९ ओदनमुद्ब्रुवते</summary>
 
 ओदन᳓मु᳓द्ब्रुवते ।
 </details>
@@ -1287,7 +1287,7 @@ They proclaim the boiled rice mess \[for the king\];
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५० परमेष्ठी वा</summary>
 
 परमेष्ठी᳓ वा᳓ एष᳓ य᳓दोदनः᳓ ।
 </details>
@@ -1317,7 +1317,7 @@ he is the highest deity,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५१ परमामेवैनँ</summary>
 
 परमा᳓मेवै᳓नँ श्रि᳓यङ्गमयति ।
 </details>
@@ -1347,7 +1347,7 @@ he causes him to attain the highest distinction.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५२ "सुश्लोकाँ</summary>
 
 "सु᳓श्लोकाँ᳓ (4) सु᳓मङ्गलाँ᳓ (4) स᳓त्यराजा᳓ (३) नि᳓"त्याह ।
 </details>
@@ -1375,7 +1375,7 @@ he causes him to attain the highest distinction.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५३ आशिषमेवैतामा</summary>
 
 आशि᳓षमेवै᳓ता᳓मा᳓ शास्ते ।
 </details>
@@ -1403,7 +1403,7 @@ this is the blessing he invokes.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५४ शौनश्शेपमाख्यापयते</summary>
 
 शौनश्शेप᳓मा᳓ख्यापयते ।
 </details>
@@ -1432,7 +1432,7 @@ He causes the story of Śunaḥśepa to be recited;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५५ वरुणपाशादेवैनम्मुञ्चति</summary>
 
 वरुणपाशा᳓देवै᳓नम्मुञ्चति ।
 </details>
@@ -1455,7 +1455,7 @@ he frees him from Varuṇa's noose.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५६ परश्शतम्भवति</summary>
 
 परश्शत᳓म्भवति ।
 </details>
@@ -1478,7 +1478,7 @@ More than a hundred \[cows\] are given;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५७ शतायु</summary>
 
 शता᳓युᳶ पु᳓रुषश्शते᳓न्द्रियः᳓
 आ᳓युष्येवे᳓न्द्रिये᳓ प्र᳓ति तिष्ठति ।
@@ -1503,7 +1503,7 @@ man has a lifespan of a hundred \[years\], a hundred faculties;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५८ शतायु</summary>
 
 शता᳓युᳶ पु᳓रुषश्शते᳓न्द्रिय आ᳓युष्येवे᳓न्द्रिये᳓ प्र᳓ति तिष्ठति ।
 </details>
@@ -1531,7 +1531,7 @@ he firmly stands in lifespan, in Indra's power.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५९ मारुतस्य</summary>
 
 मारुत᳓स्य चै᳓कविँशतिकपालस्य वैश्वदेव्यै᳓ चामि᳓क्षाया अग्न᳓ये स्विष्टकृ᳓ते सम᳓वद्यति ।
 </details>
@@ -1562,7 +1562,7 @@ He cuts portions for Agni Sviṣṭakṛt from \[the cake\] on twenty-one potshe
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६० देवताभिरेवैनमुभयत</summary>
 
 देव᳓ताभिरेवै᳓नमुभय᳓तᳶ प᳓रि गृह्णाति ।
 </details>
@@ -1586,7 +1586,7 @@ he encompasses him on both sides with deities.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६१ "अपान्नप्त्रे</summary>
 
 "अपा᳓न्न᳓प्त्रे स्वा᳓होर्जो᳓ न᳓प्त्रे स्वा᳓हाऽग्न᳓ये गृह᳓पतये स्वा᳓हे᳓"ति तिस्र᳓ आ᳓हुतीर्जुहोति ।
 </details>
@@ -1615,7 +1615,7 @@ he encompasses him on both sides with deities.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६२ त्रय इमे</summary>
 
 त्र᳓य इमे᳓ लोकाः᳓ ।
 </details>
@@ -1646,7 +1646,7 @@ These worlds are three;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६३ एष्वेव लोकेषु</summary>
 
 एष्वे᳙व लोके᳓षु प्र᳓ति तिष्ठति ॥ 64॥
 </details>

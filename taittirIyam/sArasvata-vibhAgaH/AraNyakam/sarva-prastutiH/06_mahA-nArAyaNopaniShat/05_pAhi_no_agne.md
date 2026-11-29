@@ -20,7 +20,7 @@ title = "०५ पाहि नो अग्ने"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (स्वाभाविक-स्वरेण)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ पाहि नो</summary>
 
 पाहि᳓ नो᳓ अ᳓ग्न ए᳓नसे स्वा᳓हा ।
 </details>
@@ -48,7 +48,7 @@ O fire, protect us from the sin, Hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (स्वाभाविक-स्वरेण)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ पाहि नो</summary>
 
 पाहि᳓ नो᳓ विश्व᳓वेदसे स्वा᳓हा ।
 </details>
@@ -71,7 +71,7 @@ Protect us for knowledge of all, Hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (स्वाभाविक-स्वरेण)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ यज्ञं पाहि</summary>
 
 यज्ञं᳓ पाहि᳓ विभावसो स्वा᳓हा ।
 </details>
@@ -94,7 +94,7 @@ O Vibhāvasu (having the shining wealth), protect us for the sacrifice, Hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (स्वाभाविक-स्वरेण)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ सर्वं पाहि</summary>
 
 स᳓र्वं पाहि᳓ शतक्रतो स्वा᳓हा । (15)
 </details>

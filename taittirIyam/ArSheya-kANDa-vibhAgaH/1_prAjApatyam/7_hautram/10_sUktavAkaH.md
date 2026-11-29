@@ -13,7 +13,7 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ इदन्</summary>
 
 इद᳓न् द्यावापृथिवी! भद्र᳓म् अभूत् ।  
 आ᳓र्ध्म सूक्त-वाक᳓म् ।  
@@ -22,6 +22,14 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+This has become auspicious, O heaven and earth.  
+We have brought to success the Sūktavāka  
+and the utterance of homage.  
+May we succeed, O Agni, in that which is to be spoken in the hymn;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -43,7 +51,7 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ त्वँ सूक्तवाग्</summary>
 
 त्वँ᳓ सूक्त-वा᳓ग् असि,  
 उ᳓पश्रितो दिवᳶ᳓ पृथिव्योः᳓ ।  
@@ -51,6 +59,13 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+you are the speaker of the hymn,  
+leaning upon heaven and earth.  
+May heaven and earth be full of protection for you in this sacrifice, O sacrificer,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -70,7 +85,7 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ शङ्गये जीरदानू</summary>
 
 शङ्गये᳓ जीर᳓दानू ।  
 अ᳓त्रस्नू अ᳓प्रवेदे ।  
@@ -78,6 +93,13 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+bringing peace to the homestead, of quick-flowing gifts,  
+not trembling, not liable to sink,  
+of wide pastures, providing security.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -97,7 +119,7 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ वृष्टिद्यावा</summary>
 
 वृष्टि᳓द्यावा रीत्या᳙पा,  
 शम्-भु᳓वौ मयो-भु᳓वौ,  
@@ -107,6 +129,14 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Having rain as their sky, flowing with waters,  
+bringing welfare, bringing joy,  
+full of vigor and full of milk,  
+easy to approach and easy to dwell upon.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -152,6 +182,12 @@ unicode_script = "devanagari"
 <details><summary>C R Swaminathan</summary>
 
 (He says), "Agni has with pleasure accepted this oblation, he has greatly grown, he has made (acquired) greater power (lustre)". Thus he speaks of the Agni's share of ghee.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+In the presence of these two:  
+Agni has enjoyed this oblation;
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -228,13 +264,21 @@ unicode_script = "devanagari"
 **अग्निरिदँ हविः** । तदाग्नेयमिति समस्तार्थवचनम् । यदेतदग्निना हविषः सेचनमतीतं कीर्त्यत एवं तावद् आग्नेयाज्यभागं याग इत्याह । अथवा आज्यञ्चासौ भागश्चेत्याज्यभागः; आज्यमेव होतव्यमिति भागशब्दार्थं दर्शयति । एवं पुरोडाशेन वैलक्षण्यं भवति; इतरथा तत्र पुरोडाशेन यागो लक्ष्येत । 'अजुषत'- इत्यादींस्तु शब्दानग्रे व्याख्यास्यति ॥ ९ ॥
 </details>
 </details>
-</div><details open><summary>विश्वास-प्रस्तुतिः</summary>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ सोम इदँ</summary>
 
 सो᳓म इदँ᳓ हवि᳓र् अजुषत ।  
 अ᳓वीवृधत म᳓हो ज्या᳓यो ऽकृत ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+he has magnified himself; he has accomplished greater greatness.  
+Soma has enjoyed this oblation;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -253,13 +297,19 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अग्निर् इदँ</summary>
 
 अग्नि᳓र् इदँ᳓ हवि᳓र् अजुषत ॥21॥  
 अ᳓वीवृधत म᳓हो ज्या᳓यो ऽकृत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+he has magnified himself; he has accomplished greater greatness.  
+Agni has enjoyed this oblation;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -273,13 +323,19 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ प्रजापतिर् इदँ</summary>
 
 प्रजा᳓पतिर् इदँ᳓ हवि᳓र् अजुषत ।  
 अ᳓वीवृधत म᳓हो ज्या᳓यो ऽकृत ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+he has magnified himself; he has accomplished greater greatness.  
+Prajāpati has enjoyed this oblation;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -298,13 +354,19 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ अग्नीषोम् आविदँ</summary>
 
 अग्नी᳓षो᳓म् आविदँ᳓ हवि᳓र् अजुषेताम् ।  
 अ᳓वीवृधेताम् म᳓हो ज्या᳓योऽक्राताम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+he has magnified himself; he has accomplished greater greatness.  
+Agni and Soma have enjoyed this oblation;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -318,13 +380,18 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ इन्द्राग्नी इदम्</summary>
 
 इन्द्राग्नी᳓ इदꣳ᳓ हवि᳓र् अजुषेताम् ।  
 अ᳓वीवृधेतां म᳓हो ज्या᳓योऽक्राताम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+they have magnified themselves; they have accomplished greater greatness.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -338,13 +405,20 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० इन्द्र इदँ</summary>
 
 इ᳓न्द्र इदँ᳓ हवि᳓र् अजुषत ।  
 अ᳓वीवृधत म᳓हो ज्या᳓योऽकृत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Indra and Agni have enjoyed this oblation;  
+they have magnified themselves; they have accomplished greater greatness.  
+Indra has enjoyed this oblation;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -358,13 +432,19 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ महेन्द्र इदँ</summary>
 
 महेन्द्र᳓ इदँ᳓ हवि᳓रजुषत ॥22॥  
 अ᳓वीवृधत म᳓हो ज्या᳓यो ऽकृत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+he has magnified himself; he has accomplished greater greatness.  
+Mahendra has enjoyed this oblation;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -378,13 +458,19 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ देवा आज्यपा</summary>
 
 देवा᳓ आज्यपा᳓ आ᳓ज्यम् अजुषन्त ।  
 अ᳓वीवृधन्त म᳓हो ज्या᳓योऽक्रत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+he has magnified himself; he has accomplished greater greatness.  
+The gods who drink clarified butter have enjoyed the clarified butter;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -398,13 +484,19 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ अग्निर्</summary>
 
 अग्नि᳓र् होत्रे᳓णेदँ᳓ हवि᳓र् अजुषत ।  
 अ᳓वीवृधत म᳓हो ज्या᳓यो ऽकृत ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+they have magnified themselves; they have accomplished greater greatness.  
+Agni, through the Hotṛ's office, has enjoyed this oblation;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -423,12 +515,18 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ अस्याम् ऋधद्</summary>
 
 अस्या᳓म् ऋ᳓धद् धो᳓त्रायान् देवङ्-गमा᳓याम् ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+he has magnified himself; he has accomplished greater greatness.  
+In this god-reaching Hotṛ's office may he prosper!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -446,12 +544,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ आशास्ते ऽयय्ँ</summary>
 
 आ᳓शास्ते ऽयय्ँ᳓ य᳓जमानोऽसौ᳓ ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+This sacrificer, so-and-so, prays for:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -469,12 +572,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ आयुर् आशास्ते</summary>
 
 आ᳓युर् आ᳓शास्ते ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+he prays for lifespan;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -492,12 +600,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ सुप्रजास्त्वम्</summary>
 
 सुप्रजास्त्व᳓म् आ᳓शास्ते ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+he prays for good offspring;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -515,12 +628,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ सजातवनस्याम्</summary>
 
 सजात-वनस्या᳓म् आ᳓शास्ते ॥23॥  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+he prays for the affection of his kinsmen;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -538,7 +656,7 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ उत्तरान्</summary>
 
 उ᳓त्तरान् देवयज्या᳓म् आ᳓शास्ते ।  
 भू᳓यो हविष्-क᳓रणम् आ᳓शास्ते ।  
@@ -546,6 +664,13 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+he prays for a subsequent sacrifice to the gods;  
+he prays for a greater offering-preparation;  
+he prays for a heavenly abode;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -565,12 +690,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० विश्वम् प्रियम्</summary>
 
 वि᳓श्वम् प्रिय᳓म् आ᳓शास्ते ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+he prays for all that is dear;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -600,6 +730,12 @@ unicode_script = "devanagari"
 <details><summary>Eggeling</summary>
 
 'May he obtain, may he accomplish what he prays for through this offering!'
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+whatever he prays for with this oblation,  
+may he attain that, may he succeed in that!
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -646,12 +782,19 @@ unicode_script = "devanagari"
 किं च - यदनेन प्रशस्ततराज्येन प्रह्रियमाणेन हविषाऽऽशास्ते तदश्यात् तत्फलं भुङ्क्ताम्, तच्च फलं ऋध्यात् समृद्धमस्य भवतु ।
 </details>
 </details>
-</div><details open><summary>विश्वास-प्रस्तुतिः</summary>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २१ तद् अस्मै</summary>
 
 त᳓द् अस्मै देवा᳓ रासन्ताम् ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May the gods bestow that upon him!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -669,12 +812,18 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ तद् अग्निर्</summary>
 
 त᳓द् अग्नि᳓र् देवो᳓ देवे᳓भ्यो व᳓नते ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+That, may the divine Agni win from the gods!  
+We are Agni's human \[subjects\].
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -692,12 +841,17 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ वयम् अग्नेर्</summary>
 
 वय᳓म् अग्ने᳓र् मा᳓नुषाः ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+What is sacrificed and what is enjoyed—
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -715,13 +869,18 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ इष्टञ्च वीतञ्च</summary>
 
 इष्ट᳓ञ्च वीत᳓ञ्च ।  
 उभे᳓ च नो द्या᳓वापृथिवी᳓ अँ᳓हसस् पाताम् ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+and may both heaven and earth protect us from distress!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -740,13 +899,19 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ इह गतिर्</summary>
 
 इह᳓ ग᳓तिर् वाम᳓स्येद᳓ञ् च।  
 न᳓मो देवे᳓भ्यः ॥24॥  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Here is the resort of you two, and this \[is ours\].  
+Homage to the gods!
+</details>
 
 <details><summary>मूलम्</summary>
 

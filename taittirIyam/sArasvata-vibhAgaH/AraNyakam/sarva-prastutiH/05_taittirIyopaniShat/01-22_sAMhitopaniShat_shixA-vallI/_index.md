@@ -25,7 +25,7 @@ title = "+०१-२२ सांहितोपनिषत् शिक्ष�
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/05_taittirIyopaniShat/shanno_mitraH.md">
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/05_taittirIyopaniShat/shanno_mitraH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श᳓न् नो मित्र᳓श्, शव्ँ᳓ व᳓रुणः ।  
@@ -85,7 +85,7 @@ you, indeed, are the perceptible Brahman.
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ त्वाम् एव</summary>
 
 त्वा᳓म् एव᳓ प्रत्य᳓क्षं ब्र᳓ह्म वदिष्यामि ।
 </details>
@@ -104,10 +104,10 @@ I will declare you, indeed, the perceptible Brahman;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- त्वा᳓म् (*TS*-36/313, *RV*-179/1488, *TB*-2/46, *AV*-69/627, *SB-M*-3/116, *SB-K*-19/387, *VS-M*-6/95, *VS-K*-7/114)
-- एव᳓ (*TS*-3243, *RV*-173, *TB*-507, *TK*-18, *SB-K*-8573, *VS-K*-5)
-- प्रत्य᳓क्षम् (*TS*-10, *SB-M*-22, *SB-K*-65/74)
-- ब्र᳓ह्म (*TS*-70/157, *RV*-96/237, *TB*-32/72, *TK*-8/19, *AV*-133/266, *SB-M*-138/203, *SB-K*-285/434, *VS-M*-22/37, *VS-K*-26/44)
+- त्वा᳓म् (*TS*-36/313, *RV*-179/1488, *TB*-2/46, *AV*-69/627, *SB-M*-3/116, *SB-K*-19/387, *VS-M*-6/95, *VS-K*-7/114, *KS*-14/165, *MS*-33/382)
+- एव᳓ (*TS*-3243, *RV*-173, *TB*-507, *TK*-18, *SB-K*-8573, *VS-K*-5, *KS*-434, *MS*-2376)
+- प्रत्य᳓क्षम् (*TS*-10, *SB-M*-22, *SB-K*-65/74, *KS*-3, *MS*-8)
+- ब्र᳓ह्म (*TS*-70/157, *RV*-96/237, *TB*-32/72, *TK*-8/19, *AV*-133/266, *SB-M*-138/203, *SB-K*-285/434, *VS-M*-22/37, *VS-K*-26/44, *KS*-25/53, *MS*-115/230)
 - वदिष्यामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1)
 </details>
 
@@ -117,7 +117,7 @@ I will declare you, indeed, the perceptible Brahman;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ ऋतव्ँ वदिष्यामि</summary>
 
 ऋतव्ँ᳓ वदिष्यामि।
 </details>
@@ -136,7 +136,7 @@ I will declare (you) settled order (ṛta),
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- ऋत᳓म् (*TS*-21/80, *RV*-78/361, *TB*-7/31, *AV*-48/106, *SB-M*-3/11, *SB-K*-16/74, *VS-M*-2/15, *VS-K*-5/19)
+- ऋत᳓म् (*TS*-21/80, *RV*-78/361, *TB*-7/31, *AV*-48/106, *SB-M*-3/11, *SB-K*-16/74, *VS-M*-2/15, *VS-K*-5/19, *KS*-3/25, *MS*-21/93)
 - वदिष्यामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1)
 </details>
 
@@ -146,7 +146,7 @@ I will declare (you) settled order (ṛta),
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ सत्यव्ँ</summary>
 
 सत्यव्ँ᳓ वदिष्यामि ।
 </details>
@@ -165,7 +165,7 @@ I will declare (you) truth.
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- सत्य᳓म् (*TS*-20/77, *RV*-52/133, *TB*-15/26, *TK*-14/28, *AV*-33/70, *SB-M*-30/51, *SB-K*-129/184, *VS-M*-4/17, *VS-K*-3/18)
+- सत्य᳓म् (*TS*-20/77, *RV*-52/133, *TB*-15/26, *TK*-14/28, *AV*-33/70, *SB-M*-30/51, *SB-K*-129/184, *VS-M*-4/17, *VS-K*-3/18, *KS*-13/24, *MS*-64/103)
 - वदिष्यामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1)
 </details>
 
@@ -175,7 +175,7 @@ I will declare (you) truth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ तन् माम्</summary>
 
 त᳓न् मा᳓म् अवतु ।
 </details>
@@ -194,9 +194,9 @@ May That protect me,
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-135/1327, *TK*-6/135, *AV*-391/3163, *SB-M*-47/2303, *SB-K*-6056/20018, *VS-M*-1/268, *VS-K*-2/395)
-- मा᳓म् (*TS*-31/565, *RV*-50/1306, *TB*-8/114, *AV*-47/1248, *SB-M*-9/174, *SB-K*-47/728, *VS-M*-4/127, *VS-K*-6/178)
-- अवतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-14, *RV*-14, *SB-K*-8, *VS-K*-1)
+- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-135/1327, *TK*-6/135, *AV*-391/3163, *SB-M*-47/2303, *SB-K*-6056/20018, *VS-M*-1/268, *VS-K*-2/395, *KS*-156/1225, *MS*-1125/5550)
+- मा᳓म् (*TS*-31/565, *RV*-50/1306, *TB*-8/114, *AV*-47/1248, *SB-M*-9/174, *SB-K*-47/728, *VS-M*-4/127, *VS-K*-6/178, *KS*-12/242, *MS*-37/641)
+- अवतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-14, *RV*-14, *SB-K*-8, *VS-K*-1, *KS*-5, *MS*-13)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -205,7 +205,7 @@ May That protect me,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ तद् वक्तारम्</summary>
 
 त᳓द् वक्ता᳓रम् अवतु ।
 </details>
@@ -224,9 +224,9 @@ may That protect the speaker;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-135/1327, *TK*-6/135, *AV*-391/3163, *SB-M*-47/2303, *SB-K*-6056/20018, *VS-M*-1/268, *VS-K*-2/395)
+- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-135/1327, *TK*-6/135, *AV*-391/3163, *SB-M*-47/2303, *SB-K*-6056/20018, *VS-M*-1/268, *VS-K*-2/395, *KS*-156/1225, *MS*-1125/5550)
 - वक्ता᳓रम् (*RV*-0/4, *AV*-0/2, *SB-K*-0/1, प्रातिपदिकम् वक्तृ᳓ (*MW*))
-- अवतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-14, *RV*-14, *SB-K*-8, *VS-K*-1)
+- अवतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-14, *RV*-14, *SB-K*-8, *VS-K*-1, *KS*-5, *MS*-13)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -235,7 +235,7 @@ may That protect the speaker;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अवतु माम्</summary>
 
 अ᳓वतु मा᳓म् ।
 </details>
@@ -258,7 +258,7 @@ may That protect me,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ अवतु वक्तारम्</summary>
 
 अ᳓वतु वक्ता᳓रम् ।
 </details>
@@ -277,7 +277,7 @@ may That protect the speaker.
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- अ᳓वतु (पादादिः, पा॰ ८.१.१८ अपादादौ; *RV*-1)
+- अ᳓वतु (पादादिः, पा॰ ८.१.१८ अपादादौ, *MS*-1; *RV*-1)
 - वक्ता᳓रम् (*RV*-0/4, *AV*-0/2, *SB-K*-0/1, प्रातिपदिकम् वक्तृ᳓ (*MW*))
 </details>
 
@@ -287,7 +287,7 @@ may That protect the speaker.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (2/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ ओम् शान्तिश् (2/4 व्यत्यस्त-स्वराः)</summary>
 
 ओ᳓म् शा᳓न्तिश् [[शा᳓न्तिश्|शान्तिश्]] [[शा᳓न्तिः|शान्तिः]] ॥
 </details>
@@ -306,8 +306,8 @@ Om. Peace, peace, peace. (1)
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/4 व्यत्यस्त-स्वराः)</summary>
 
-- ओ᳓म् (*TK*-1, *SB-K*-28, *VS-K*-1)
-- शा᳓न्तिः (*TS*-6/43, *TB*-2/15, *AV*-13/16, *SB-M*-0/14, *SB-K*-20/45, *VS-M*-5/6, *VS-K*-4/7)
+- ओ᳓म् (*TK*-1, *SB-K*-28, *VS-K*-1, *MS*-2)
+- शा᳓न्तिः (*TS*-6/43, *TB*-2/15, *AV*-13/16, *SB-M*-0/14, *SB-K*-20/45, *VS-M*-5/6, *VS-K*-4/7, *KS*-2/8, *MS*-21/40)
 - शा᳓न्तिः → **शान्तिः** (द्विर्वचने परस्यानुदात्तत्वम्, पा॰ ८.१.३)
 - शा᳓न्तिः → **शान्तिः** (द्विर्वचने परस्यानुदात्तत्वम्, पा॰ ८.१.३)
 </details>
@@ -941,7 +941,7 @@ He who knows these great combinations thus explained, is conjoined with progeny,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ यश् छन्दसाम्</summary>
 
 +++(ॐकारः→)+++ य᳓श् छ᳓न्दसाम् ऋषभो᳓ विश्व᳓रूपः।  
 छ᳓न्दोभ्यो᳓ ऽध्यमृ᳓तात् संबभू᳓व।  
@@ -1003,7 +1003,7 @@ Who is the bull (pre-eminent) in the vedic chants (chandas), (who) is the all-fo
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ शरीरं मे</summary>
 
 श᳓रीरं मे वि᳓चर्षणम्।  
 जिह्वा᳓ मे म᳓धुमत्तमा।  
@@ -1051,7 +1051,7 @@ May my body be able, my tongue sweetest; may I hear abundantly with ears.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (6/12 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ ब्रह्मणः (6/12 व्यत्यस्त-स्वराः)</summary>
 
 ब्र᳓ह्मणः [[कोशो᳙ऽसि|को᳓शोऽसि]] [[मेध᳓या᳓|मेध᳓या]] [[पिहितः|पि᳓हितः]]।  
 श्रुतं᳓ मे गोपाय।  

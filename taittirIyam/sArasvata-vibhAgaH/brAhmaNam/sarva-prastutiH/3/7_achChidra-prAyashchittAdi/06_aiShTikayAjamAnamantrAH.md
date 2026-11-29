@@ -76,45 +76,11 @@ yonder in that other world.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/06_aiShTikayAjamAnamantrAH/02_bhUpate_bhuvanapate_mahato.md">
+</div>
 
-भू᳓पते भु᳓वनपते ।  
-महतो᳓ भूत᳓स्य पते ।  
-ब्रह्मा᳓णन्त्वा वृणीमहे ।  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-O lord of the earth, lord of the world,  
-lord of the great being,  
-we choose you as the brahman-priest.
-</details>
-
-<details><summary>मूलम्</summary>
-
-भूप॑ते॒ भुव॑नपते ।  
-म॒ह॒तो भू॒तस्य॑ पते ।  
-ब्र॒ह्माण॑न्त्वा वृणीमहे ।  
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-भू᳓-पते । भु᳓वन-पते । महतः᳓ । भूत᳓स्य । पते । ब्रह्मा᳓णम् । त्वा । वृणीमहे ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-आद्या वा गायत्री ॥ हे भूपते! यागद्वारेण पृथिव्याः पालयितः! भुवनपते! भवनस्य अन्तरिक्षस्य पालयितः! महतो भूतस्य द्युलोकस्य च पालयितः! । यद्वा - सर्वत्र ब्रह्मणा अभेदेनोच्यते । भुवां पते! सर्वस्य भूतजातस्य पते! भुवनानां लोकानां पते! महतो भूतस्य आकाशादेरपि पते! तादृशं त्वां ब्रह्माणं वयं वृणीमहे ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ ब्रह्मणो वरणे मन्त्रमाह भूप॑ते॒ भुव॑नपते । महतो भू॒तस्य॑ पते । त्वा वृणीमहे, इति । ब्रह्माणं हे भूपते भूमेः पालक भुवनपतेऽन्तरिक्षपालक महतो भूतस्य पते द्युलोकस्यापि पालक त्वां वृणीमहे ।  
-अथ वृतस्य ब्रह्मणो जप्यं मन्त्रमाह अहं भूपतिरहं भुवनपतिः ।
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/06_aiShTikayAjamAnamantrAH/02_bhUpate_bhuvanapate_mahato.md">
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -124,7 +90,7 @@ we choose you as the brahman-priest.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ अहम्भूपतिरहम्भुवनपतिः</summary>
 
 अह᳓म्भू᳓पतिरह᳓म्भु᳓वनपतिः ।  
 अह᳓म्महतो᳓ भूत᳓स्य प᳓तिः ॥55॥  
@@ -165,7 +131,7 @@ Impelled by the divine Savitṛ, I shall perform the office of ṛtvij.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ देव</summary>
 
 दे᳓व सवितरेत᳓न्त्वा वृणते ।  
 बृ᳓हस्प᳓तिन्दै᳓व्यम्ब्रह्मा᳓णम् ।  
@@ -208,7 +174,7 @@ the mind to the Gāyatrī;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ मनो गायत्रियै,</summary>
 
 म᳓नो गायत्रियै᳓,  
 गा᳓यत्री᳓ त्रिष्टु᳓भे ,  
@@ -278,7 +244,7 @@ Prajāpati to the All-Gods;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ बृहस्पतिर्देवानाम्ब्रह्मा</summary>
 
 बृ᳓हस्प᳓तिर्देवा᳓नाम्ब्रह्मा᳓ ।  
 अह᳓म्मनुष्या᳙णाम् ।  
@@ -316,7 +282,7 @@ brahman: bhūr, bhuvaḥ, suvaḥ.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ बृहस्पते</summary>
 
 बृ᳓हस्पते यज्ञ᳓ङ्गोपाय ।  
 </details>
@@ -708,7 +674,7 @@ yield desires to me, the sacrificer!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ शिवा च</summary>
 
 शिवा᳓ च मे शग्मा᳓ चैधि ।  
 स्योना᳓ च मे सुष᳓दा चैधि ।  
@@ -1317,7 +1283,7 @@ May I be superior;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ ऋषभोऽसि शाक्वरः</summary>
 
 ऋषभो᳙ऽसि शाक्वरः᳓ ।  
 घृता᳓चीनाँ सूनुः᳓ ।  
@@ -1412,7 +1378,7 @@ May I be superior;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ इयँ स्थाली</summary>
 
 इयँ᳓ स्थाली᳓ घृत᳓स्य पूर्णा᳓ ।  
 अ᳓च्छिन्नपयाश्शत᳓धार उ᳓त्सः ।  
@@ -1461,7 +1427,7 @@ With divine shelter through the Maruts,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ यज्ञोऽसि</summary>
 
 यज्ञो᳙ऽसि सर्व᳓तश्श्रितः᳓ ।  
 सर्व᳓तो मा᳓म्भूत᳓म्भविष्य᳓च्छ्रयताम् ।  
@@ -1495,7 +1461,7 @@ May a hundred blessings be mine;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ सहस्रम्मे सन्तु</summary>
 
 सह᳓स्रम्मे सन्तु सूनृ᳓ताः ।  
 इ᳓रावतीᳶ पशुम᳓तीः ।  
@@ -1531,7 +1497,7 @@ full of refreshments, full of domestic animals.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ प्रजापतिरसि</summary>
 
 प्रजा᳓पतिरसि सर्व᳓तश्श्रितः᳓ ॥65॥  
 सर्व᳓तो मा᳓म्भूत᳓म्भविष्य᳓च्छ्रयताम् ।  
@@ -1580,7 +1546,7 @@ full of refreshments, full of domestic animals.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० इदमिन्द्रियममृतव्ँ</summary>
 
 इद᳓मिन्द्रिय᳓ममृ᳓तव्ँ वीर्य᳙म् ।  
 अने᳓ने᳓न्द्राय पश᳓वोऽचिकित्सन् ।  
@@ -1870,7 +1836,7 @@ May I find offspring rich in heroes.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ अग्ने वाजजित्</summary>
 
 अ᳓ग्ने वाजजित् ।  
 वा᳓जन्त्वा सरिष्य᳓न्तम् ।  
@@ -1936,7 +1902,7 @@ Agni, the eater of food, for the eating of food.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ उपहूतो द्यौ</summary>
 
 उ᳓पहूतो द्यौᳶ᳓ पिता᳓ ।  
 उ᳓प मा᳓न्द्यौᳶ᳓ पिता᳓ ह्वयताम् ।  
@@ -2000,7 +1966,7 @@ may Mother Earth invoke me;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३७ अग्निराग्नीध्रात्</summary>
 
 अग्नि᳓रा᳓ग्नीध्रात् ॥69॥  
 आ᳓युषे व᳓र्चसे ।  
@@ -2043,7 +2009,7 @@ for life-sustenance, and holiness.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ मनो</summary>
 
 म᳓नो ज्यो᳓तिर्जुषतामा᳓ज्यम् ।  
 वि᳓च्छिन्नय्ँ यज्ञँ᳓ स᳓मिम᳓न्दधातु ।  
@@ -2286,7 +2252,7 @@ and whom I hate and who \[hates\] me,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४२ अग्ने वाजजित्</summary>
 
 अ᳓ग्ने वाजजित् ।  
 वा᳓जन्त्वा ससृवाँ᳓सम् ॥71॥  
@@ -2483,7 +2449,7 @@ O herb, may I not grieve.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४५ यज्ञ नमस्ते</summary>
 
 य᳓ज्ञ न᳓मस्ते यज्ञ ।  
 न᳓मो न᳓मश्च ते यज्ञ ।  
@@ -2520,7 +2486,7 @@ homage and homage to thee, O sacrifice.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४६ शिवेन मे</summary>
 
 शिवे᳓न मे स᳓न्तिष्ठस्व ।  
 </details>
@@ -2553,7 +2519,7 @@ I शिवेनं मे संति॑ष्ठस्व ।
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४७ स्योनेन मे</summary>
 
 स्योने᳓न मे स᳓न्तिष्ठस्व ॥73॥  
 सुभूते᳓न मे स᳓न्तिष्ठस्व ।  
@@ -2591,7 +2557,7 @@ conclude for me with prosperity;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४८ ब्रह्मवर्चसेन</summary>
 
 ब्रह्मवर्चसे᳓न मे स᳓न्तिष्ठस्व ।  
 </details>
@@ -2629,7 +2595,7 @@ conclude for me with spiritual preeminence;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४९ यज्ञस्यर्द्धिमनु</summary>
 
 यज्ञ᳓स्य᳓र्द्धिम᳓नु स᳓न्तिष्ठस्व ।  
 </details>
@@ -2662,7 +2628,7 @@ conclude following the success of the sacrifice.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५० उप ते</summary>
 
 उ᳓प ते यज्ञ न᳓मः ।  
 उ᳓प ते न᳓मः ।  
@@ -2811,7 +2777,7 @@ may the All-gods relish this oblation.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५३ यज्ञे या</summary>
 
 यज्ञे᳓ या᳓ विप्रु᳓षस्स᳓न्ति बह्वीः᳓ ।  
 अग्नौ᳓ ता᳓स्स᳓र्वास्स्वि᳙ष्टास्सु᳓हुता जुहोमि ।  
@@ -2859,55 +2825,13 @@ all those I offer in the fire, well-sacrificed, well-poured.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/06_aiShTikayAjamAnamantrAH/55_udyannadyamitra_mahaH.md">
+</div>
 
-उद्य᳓न्नद्य᳓मित्र महः ।  
-सप᳓त्नान्मे अनीनशः ।  
-दि᳓वैनान् विद्यु᳓ता जहि ।  
-निम्रो᳓चन्न᳓धरान्कृधि ॥75॥  
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/06_aiShTikayAjamAnamantrAH/55_udyannadyamitra_mahaH.md">
+</div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Rising today, O Mitra of vast might,  
-destroy my rivals;  
-strike them with lightning from heaven;  
-setting, make them low.
-</details>
-
-<details><summary>मूलम्</summary>
-
-उ॒द्यन्न॒द्यमि॑त्र महः ।  
-स॒पत्ना॑न्मे अनीनशः ।  
-दिवै॑नान् वि॒द्युता॑ जहि ।  
-नि॒म्रोच॒न्नध॑रान्कृधि ॥75॥  
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-उत्-य᳓न् । अद्य᳓ । मित्र । महः । सप᳓त्नान् । मे । अनीनशः । दि᳓वा । एनान् । वि-द्यु᳓ता । जहि । नि-म्रो᳓चन् । अ᳓धरान् । कृधि ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-हे आदित्य! मित्रमहः! दुःखात्त्रायकतेजः! त्वं उद्यन् उदयं गच्छन् अद्यैवाहनि मम सपत्नान् शत्रून् अनीनशः नाशय 'छान्दसो लुङ् । तत्क्रममाह - एनान् सपत्नान् दिवा अहनि विद्युता विद्योतमानया भासा जहि नाशय । हन्तेर्जः । अथ निम्रोचन् अस्तं गच्छन् अधरान् निकष्टान् कृधि कुरु रात्रौ तमसैव पीडितान् कुरु । 'श्रुशृणुपॄकृवृभ्यः' इति धिभावश्छान्दसः । शपो लुक् ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथाऽऽदित्योपस्थानार्थाः षण्मन्त्राः ।  
-तत्र प्रथमम् आह —  
-उद्यन्नद्य मित्रमहः । सपत्नान्मे अनीनशः । दिवैनान्विद्युता जहि । निम्रोचन्नधरान्कृधि (२१), इति ।  
-हे मित्रमहो ऽनुकूलतेजोयुक्ताऽऽदित्य त्वम् उद्यन्-उदयम् गच्छन्न् अवाऽह्र मे सपत्नान्-शत्रूननीनशो नाशय ।  
-तत्प्रकार उच्यते —  
-दिवा विद्युता विद्योतमानया तीक्ष्णया भासैनाञ्-शत्रूहि नाशय ।  
-अथ निम्रोचनस्तम् गच्छन्नधरान्निकृष्टाः कृधि कुरु रात्रौ तमसैव पीडितान्कुरु ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५४ उद्यन्नद्य वि</summary>
 
 उद्य᳓न्नद्य᳓ वि᳓ नो भज ।  
 पिता᳓ पुत्रे᳓भ्यो य᳓था ।  
@@ -2955,7 +2879,7 @@ grant us that, O Sūrya.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५५ उद्यन्नद्य</summary>
 
 उद्य᳓न्नद्य᳓ मित्रमहः ।  
 आरो᳓हन्नु᳓त्तरान्दि᳓वम् ।  
@@ -3270,7 +3194,7 @@ and the jaundice make vanish.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५६ शुकेषु मे</summary>
 
 शु᳓केषु मे हरिमा᳓णम् ।  
 रोपणा᳓कासु दध्मसि ॥76॥  
@@ -3364,11 +3288,6 @@ ní ← ní (invariable)
 
 शुके॑षु । मे॒ । ह॒रि॒माण॑म् । रो॒प॒णाका॑सु । द॒ध्म॒सि॒ ।  
 अथो॒ इति॑ । हा॒रि॒द्र॒वेषु॑ । मे॒ । ह॒रि॒माण॒म् । नि । द॒ध्म॒सि॒ ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-शु᳓केषु । मे । हरिमा᳓णम् । रोपणा᳓कासु । दध्मसि । अ᳓थो । हारिद्रवे᳓षु । मे । हरिमा᳓णम् । नि᳓ । दध्मसि ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -3574,7 +3493,7 @@ we deposit my jaundice.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५७ उदगादयमादित्यः</summary>
 
 उ᳓दगादय᳓मादित्यः᳓ ।  
 वि᳓श्वेन स᳓हसा सह᳓ ।  
@@ -4018,7 +3937,7 @@ may nothing of him remain.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६० अवसृष्ट परापत</summary>
 
 अ᳓वसृष्टᳶ प᳓रापत ।  
 शरो᳓ ब्र᳓ह्मसँशितः ।  

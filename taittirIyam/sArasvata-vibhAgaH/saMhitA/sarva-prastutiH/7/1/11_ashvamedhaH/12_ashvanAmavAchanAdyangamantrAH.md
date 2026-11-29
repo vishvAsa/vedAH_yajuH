@@ -23,7 +23,7 @@ ___________________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ विभूर् मात्रा</summary>
 
 विभू᳓र् मात्रा᳓ +++(पृथिव्या)+++, प्रभूᳶ᳓ पित्रा᳓ +++(द्यवा वर्षकेण)+++। +++(उदात्तयणः इति तृतीयाया उदात्तत्वम् ।)+++
 </details>
@@ -75,7 +75,7 @@ thou art a horse, thou art a steed, thou art a runner, thou art a male, thou art
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ आदित्यानाम्</summary>
 
 आदित्या᳓नाम् प᳓त्वा᳓न्विहि ।
 </details>
@@ -113,7 +113,7 @@ ___________________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ अग्नये स्वाहा</summary>
 
 अग्न᳓ये स्वा᳓हा।
 </details>
@@ -143,7 +143,7 @@ To Agni hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ स्वाहेन्द्राग्निभ्याम्</summary>
 
 स्वा᳓हेन्द्राग्नि᳓भ्याम्।
 </details>
@@ -166,7 +166,7 @@ Hail to Indra and Agni!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ स्वाहा</summary>
 
 स्वा᳓हा प्रजा᳓पतये।
 </details>
@@ -265,7 +265,7 @@ Hail to the All-gods!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ स्वाहा</summary>
 
 स्वा᳓हा स᳓र्वाभ्यो देव᳓ताभ्यः ।
 </details>
@@ -428,7 +428,7 @@ ___________________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ भूर् असि</summary>
 
 भू᳓र् असि +++(=भावयिता त्वं विश्वस्यापि)+++ ।
 </details>
@@ -456,7 +456,7 @@ Thou art becoming;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ भुवे त्वा</summary>
 
 भुवे᳓ त्वा +++(उत्सृजामि)+++, भ᳓व्याय त्वा +++(उत्सृजामि)+++, भविष्यते᳓ त्वा +++(उत्सृजामि)+++,
 </details>
@@ -494,7 +494,7 @@ to being thee, to what is becoming thee, to what shall be thee!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ विश्वेभ्यस्</summary>
 
 वि᳓श्वेभ्यस् त्वा भूते्᳓ए᳓भ्यः +++(उत्सृजामि)+++।
 </details>
@@ -530,7 +530,7 @@ To all beings thee!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० देवा आशापाला,</summary>
 
 +++(अथैनं देवताभ्यो रक्षार्थं परिददाति)+++  
 

@@ -22,7 +22,7 @@ title = "०३ पश्चात् अग्निर् होता"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ अग्निर् होता</summary>
 
 अग्नि᳓र् हो᳓ता ।
 </details>
@@ -50,7 +50,7 @@ The fire is the Hotṛ priest;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ अश्विनाऽध्वर्यू</summary>
 
 अश्वि᳓नाऽध्वर्यू᳓ ।
 </details>
@@ -73,7 +73,7 @@ Aśvins, the Adhvaryu priest;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ त्वष्टाऽग्नीत्</summary>
 
 त्व᳓ष्टाऽग्नी᳓त् ।
 </details>
@@ -102,7 +102,7 @@ Tvaṣṭr, verily, the fire;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ मित्र उपवक्ता</summary>
 
 मित्र᳓ उपवक्ता᳓ ।
 </details>
@@ -146,7 +146,7 @@ Mitra, the impeller.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ सोमस् सोमस्य</summary>
 
 सो᳓मस् +++(वल्ली-रूपेण)+++ सो᳓मस्य **पुरो-गाः᳓** ।
 </details>
@@ -176,7 +176,7 @@ Soma is the first going one of the Soma-plant;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ शुक्रश्</summary>
 
 शुक्र᳓श् शुक्र᳓स्य **पुरो-गाः᳓** ।
 </details>
@@ -199,7 +199,7 @@ the white Soma-juice is the first going one of the white (shining Mantras).
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ श्रातास् त</summary>
 
 **श्राता᳓स्**+++(=पक्वाः)+++ त इन्द्र सो᳓माः ।  
 वा᳓तापेर्+++(←वात+आप्)+++ हवन-**श्रु᳓तस्** +++(←श्रुत् ←श्रु [त इन्द्र])+++ स्वा᳓हा ।

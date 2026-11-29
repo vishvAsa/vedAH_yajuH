@@ -1,6 +1,5 @@
 +++
 title = "१० श्रावणोपाकर्मविधिः"
-
 +++
 
 हरिः ॐ श्री-विखनस-गुरुभ्यो नमः 
@@ -23,7 +22,61 @@ title = "१० श्रावणोपाकर्मविधिः"
 
 [[170]]
 
-> अदितेनु मन्यस्य....... देवसवितः प्रसुव। प्रजापतये काण्ड-ऋषये स्वाहा। (प्रजापतये काण्ड-ऋषय इदम्)। सदसस्पतिमद्भुतं प्रियमिन्द्रस्य काम्यं, सनिम्मेधा मया सिषँ स्वाहा। (सदसस्पतय इदम्)। प्रजापते नत्वदेत्वान्यन्यो विश्वा जातानिपरिता बभूव, यत्कामास्ते जुहुमस्तन्नो अस्तु वयग्ग्स्याम पतयो रयीणाँ स्वाहा। (प्रजापतय इदम्)। प्रजापते त्वं निधिपाः पुराणो देवानां पिताजनिता प्रजानां, पतिर्विश्वस्य जगतः परस्पाहविर्नोदेव विहवेजुषस्व स्वाहा। (प्रजापतय इदम्)। तवेमेलोकाः प्रदिशोदिशश्च परावतो निवत उद्वतश्च प्रजापते विश्वसृग्जीवधन्य इदन्नो देव प्रतिहर्य हव्यग्ग् स्वाहा। (प्र.....दम्) प्रजापतिं प्रथमं यज्ञियानां देवानामग्रे यजतं यजध्वं सनो ददातु द्रविणँ सुवीर्यं रायस्पोषं विष्यतुनाभिमस्मे स्वाहा। (प्र.....दम्)...... योराय ईशे शतदाय उक्थ्योयः पशूनाँ रक्षिता विष्ठितानाम्। प्रजापतिः प्रथमजा ऋतस्य सहस्रधामाजुषतां हविर्न स्वाहा। (प्र।)
+> अदितेनु मन्यस्य....... देवसवितः प्रसुव। प्रजापतये काण्ड-ऋषये स्वाहा। (प्रजापतये काण्ड-ऋषय इदम्)। 
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/018/06_sadasaspatimadbhutaM_priyamindrasya.md">
+स᳓दसस्प᳓तिम् अ᳓द्भुतं  
+प्रिय᳓म् इ᳓न्द्रस्य का᳓म्यम् ।  
+सनिं᳓ +++(=दानरूपम्)+++ मेधा᳓म् अयासिषम् ६
+</div>
+
+ (सदसस्पतय इदम्)। 
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०८\ प्रजापते\ न" url="/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/sarva-prastutiH/07_pAramAtmikopaniShat/06">
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ प्रजापते न</summary>
+
+प्र᳓जापते न᳓ त्वदेता᳓न्यन्यो᳓ वि᳓श्वा जाता᳓नि प᳓रिता᳓ बभूव ।  
+य᳓त्कामास्ते जुहुम᳓स्त᳓न्नो अस्तु वय᳓ग्ग्ꣳ᳓ स्याम प᳓तयो रयीणा᳓ग्ꣳ᳓ स्वा᳓हा ॥६.८॥
+</details>
+</div>
+
+ (प्रजापतय इदम्)। 
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH/03_prajApate_tvan.md">
+प्र᳓जा-पते त्व᳓न् निधि-**पाᳶ᳓** पुराणः᳓ ।  
+देवा᳓नाम् पिता᳓, जनिता᳓ प्रजा᳓नाम् ।  
+प᳓तिर् वि᳓श्वस्य, ज᳓गतᳶ परस्-**पाः᳓**+++(=पालकः)+++ ।   
+हवि᳓र् नो देव विहवे᳓+++(=यज्ञे)+++ **जुषस्व** ।
+</div>
+
+ (प्रजापतय इदम्)। 
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH/04_taveme_lokApH.md">
+त᳓वेमे᳓ लोकाᳶ᳓ प्रदि᳓शो दि᳓शश् च ॥ 3 ॥  
+पराव᳓तो निव᳓त+++(=अधरा)+++ उद्व᳓तश्+++(=ऊर्ध्वाश्)+++ च ।  
+प्र᳓जापते विश्व-**सृ᳓ज्** जीव᳓-धन्य  
+इद᳓न् नो दे᳓व᳓ **प्र᳓तिहर्य** हव्य᳓म् ।
+</div>
+
+ (प्र.....दम्) 
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH/05_prajApatim_prathamay.N.md">
+प्रजा᳓पतिम् प्रथमय्ँ᳓ यज्ञि᳓यानाम् ।  
+देवा᳓नाम् अ᳓ग्रे यजतय्ँ᳓ **यजध्वम्** ।  
+स᳓ नो **ददातु** द्र᳓विणँ सुवी᳓र्यम् ।  
+राय᳓स्-पो᳓षव्ँ **वि᳓ ष्यतु**+++(=शिथिलयतु)+++ ना᳓भिम्+++(=नहनं)+++ अस्मे᳓ ।
+</div>
+
+ (प्र.....दम्)...... 
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH/06_yo_rAya.md">
+यो᳓ राय᳓ **ई᳓शे** शतदाय᳓ उक्थ्यः᳙ ।   
+यᳶ᳓ पशूनाँ᳓ **रक्षिता᳓** वि᳓ष्ठितानाम् ।  
+प्रजा᳓पतिᳶ प्रथम-जा᳓ ऋत᳓स्य ॥ 4 ॥  
+सह᳓स्र-धामा **जुषताँ** हवि᳓र् नः ।
+</div>
+
+ (प्र।)
 [[TODO: परिष्कार्यम्]]
 
 पञ्च-समिधः हावयेत्, शिष्यः 

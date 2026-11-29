@@ -1,6 +1,5 @@
 +++
 title = "६० अष्टकाहोमः"
-
 +++
 ॥अथाष्टकाहोमः॥ (बो. गृ. सू. २. ११) 
 
@@ -76,7 +75,100 @@ title = "६० अष्टकाहोमः"
 
 इत्यादि त्रिभिर्मंत्रैः पैतृकं चरुं हुत्वाऽऽज्येनाष्टकाहोमं जुहोति -
 
-> ॐ इयमेव सा या प्रथमा व्यौच्छंदन्तरस्यां चरति प्रविष्टा । वधूर्जजान नवगज्जनित्री त्रय एनां महिमा नः सचन्ते स्वाहा ॥ (अकाष्टकाया उषस इदं॰) इति सर्वत्र त्यागः ॥ छन्दस्वती उषसा पेपिशाने समानं योनिमर्नु संचरन्ती । सूर्यपत्नी वि चरतः प्रजानती केतुं कृण्वाने अजरे भूरिरतसा स्वाहा ॥ ऋतस्य पन्थामर्नु तिस्र आऽगुस्त्रयो धर्मासो अनु ज्योतिषाऽऽगुः । प्रजामेका रक्षत्यूर्जमेका व्रतमेका रक्षति देवयूनाँ स्वाहा ॥ चतुष्टोमो अभवद्या तुरीयां यज्ञस्य पक्षावृषयो भवन्ती । गायत्रीं त्रिष्टुभं जगतीमनुष्टुभं बृहद युञ्जानाः सुवराऽभरन्निदँ स्वाहा ॥ पञ्चभिर्धाता वि दंधाविदं यत् तासाँ स्वसृरजनयत् पंचपंच । तासामु यन्ति प्रयवेण पञ्च नाना रूपाणि क्रतो वसानाः स्वाहा ॥ त्रिँशत् स्वसार उप यन्ति निष्कृतँ समानं केतुं प्रति मुञ्चमानाः । ऋतूँस्तन्वते कवयः प्रजानतीमध्येछन्दसः परि यन्ति भास्वतीः स्वाहा ॥ ज्योतिष्मती प्रति मुञ्चते नभो रात्री देवी सूर्यस्य व्रतानि । वि पश्यन्ति पशवो जाय॑माना नानारूपा मातुरस्या उपस्थे स्वाहा ॥ एकाष्टका तपसा तप्यमाना जजान गर्भं महिमानमिन्द्रम् । तेन दस्यून् व्यसहन्त देवा हन्साऽसुराणामभवच्छचीभिः स्वाहा ॥ अनानुजामनुजां मामकर्त सत्यं वदन्त्यन्विच्छ एतत् । भूयासमस्य सुमतौ या यूयमन्या वो अन्यामति मा प्र युक्त स्वाहा ॥ अभून्मम सुमतौ विश्ववेदा आष्ट प्रतिष्ठामविवृद्धि गाधम् । भूयासमस्य सुम॒तौ यथा यूयमन्या वो अन्यामति मा प्र युक्त स्वाहा ॥ पञ्च व्युष्टीरनु पञ्च दोहा गां पञ्चनाम्नीमृतवोऽनु पञ्च । पञ्च दिशः पञ्चदशेनं क्लृप्ताः समानमूनीरभि लोकमेकँ स्वाहा ॥ ऋतस्य गर्भ ः प्रथमा व्यूषुष्यपामेका महिमानं बिभर्ति । सूर्यस्यैका चरति निष्कृतेषु धर्मस्यैका सवितैकां नि यच्छति स्वाहा ॥ या प्रथमा व्यौच्छत् सा धेनुरंभवद्यमे । सा नः पयस्वती धुत्वोत्तरामुत्तराँ समाँ स्वाहा ॥ शुक्रर्षभा नभसा ज्योतिषाऽऽगाद्विश्वरूपा शवलीरनिकेतुः । समानमर्थँ स्वपस्यमाना बिभ्रती जरामजर उष आऽगाः स्वाहा ॥ ऋतूनां पत्नी प्रथमेयमाऽगादह्नां नेत्री जनित्री प्रजानाम् । एका सती बहुधोषो व्युच्छस्यजीर्णा त्वं जरयसि सर्वमन्यत् स्वाहा ॥ ईयुष्टे ये पूर्वतरामपश्यन् व्युच्छन्तीमुषसं मर्त्यासः । अस्माभिरू नु प्रतिचक्ष्याऽभूदो ते यन्ति ये अपरीषु पक्ष्यान् स्वाहा ॥ संवत्सरस्य प्रतिमां यां त्वा रात्र्युपासते । प्रजाँ सुवीरां कृत्वा विश्वमायुर्व्यश्नवत् स्वाहा
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/01_iyameva_sA_yA.md">
+इय᳓मेव᳓ सा᳓ या᳓ प्रथमा᳓ व्यौ᳓च्छदन्त᳓रस्या᳓ञ्चरति प्र᳓विष्टा ।  
+वधू᳓र्जजान नवग᳓ज्ज᳓नित्री त्र᳓य एनाम्महिमा᳓नस्सचन्ते ॥
+</div>
+
+ (अकाष्टकाया उषस इदं॰) इति सर्वत्र त्यागः ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/02_ChandasvatI_uShasA_pepishAne.md">
+छ᳓न्दस्वती उष᳓सा पे᳓पिशाने समानय्ँ᳓यो᳓निम᳓नु सञ्च᳓रन्ती ।  
+सू᳓र्यपत्नी वि᳓ चरतᳶ प्रजानती᳓ केतु᳓ङ्कृण्वाने᳓ अज᳓रे भू᳓रिरेतसा ॥
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/03_Rtasya_panthAmanu_tisra.md">
+ऋत᳓स्य प᳓न्थाम᳓नु तिस्र᳓ आ᳓गुस्त्र᳓यो घर्मा᳓सो अ᳓नु ज्यो᳓तिषा᳓गुः ।  
+प्रजा᳓मे᳓का र᳓क्षत्यू᳓र्जमे᳓का [21]  व्रत᳓मे᳓का रक्षति देवयूना᳓म् ॥
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ चतुष्टोमो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ चतुष्टोमो</summary>
+
+चतुष्टोमो᳓ अभवद्या᳓ तुरी᳓या यज्ञ᳓स्य पक्षा᳓वृषयो भ᳓वन्ती ।  
+गायत्री᳓न्त्रिष्टु᳓भञ्ज᳓गतीमनुष्टु᳓भम्बृह᳓दर्कय्ँ᳓युञ्जाना᳓स्सु᳓वरा᳓भरन्निद᳓म् ॥
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/05_panchabhirdhAtA_vi_dadhAviday.NyattAsA.N.md">
+पञ्च᳓भिर्धाता᳓ वि᳓ दधाविदय्ँ᳓य᳓त्ता᳓साँ स्व᳓सॄरजनयत्प᳓ञ्चपञ्च ।  
+ता᳓सामु यन्ति प्रयवे᳓ण प᳓ञ्च ना᳓ना रूपा᳓णि क्र᳓तवो व᳓सानाः ॥
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/06_tri.NshatsvasAra_upa_yanti.md">
+त्रिँश᳓त्स्व᳓सार उ᳓प यन्ति निष्कृतँ᳓ समान᳓ङ्केतु᳓म्प्रतिमुञ्च᳓मानाः ।  [22]  
+ऋतूँ᳓स्तन्वते कव᳓यᳶ प्रजानती᳓र्म᳓ध्येछन्दसᳶ प᳓रि यन्ति भा᳓स्वतीः ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/07_jyotiShmatI_prati_munchate.md">
+ज्यो᳓तिष्मती प्र᳓ति मुञ्चते न᳓भो रा᳓त्री देवी᳓ सू᳓र्यस्य व्रता᳓नि ।  
+वि᳓ पश्यन्ति पश᳓वो जा᳓यमाना ना᳓नारूपा मातु᳓रस्या᳓ उप᳓स्थे ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/08_ekAShTakA_tapasA_tapyamAnA.md">
+एकाष्टका᳓ त᳓पसा त᳓प्यमाना जजा᳓न ग᳓र्भम्महिमा᳓नमि᳓न्द्रम् ।  
+ते᳓न द᳓स्यून्व्य᳙सहन्त देवा᳓ हन्ता᳓सुराणामभवच्छ᳓चीभिः ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/09_anAnujAmanujAmmAmakarta.md">
+अ᳓नानुजामनुजा᳓म्मा᳓मकर्त सत्यव्ँ᳓व᳓दन्त्य᳓न्विच्छ एत᳓त् ।  
+भूया᳓सम् [23]  अस्य सुमतौ᳓ य᳓था यूय᳓मन्या᳓ वो अन्या᳓म᳓ति मा᳓ प्र᳓ युक्त ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/10_abhUnmama_sumatau_vishvavedA.md">
+अ᳓भून्म᳓म सुमतौ᳓ विश्व᳓वेदा आ᳓ष्ट प्रतिष्ठा᳓म᳓विदद्धि᳓ गाध᳓म् ।  
+भूया᳓समस्य सुमतौ᳓ य᳓था यूय᳓मन्या᳓ वो अन्या᳓म᳓ति मा᳓ प्र᳓ युक्त ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ पञ्च" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ पञ्च</summary>
+
+प᳓ञ्च व्यु᳙ष्टीर᳓नु प᳓ञ्च दो᳓हा गा᳓म्प᳓ञ्चनाम्नीमृत᳓वो᳓ऽनु प᳓ञ्च ।  
+प᳓ञ्च दि᳓शᳶ पञ्चदशे᳓न कॢप्ता᳓स्समान᳓मूर्ध्नीरभि᳓ लोक᳓मे᳓कम् ॥    [24]
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/12_Rtasya_garbha_prathamA.md">
+ऋत᳓स्य ग᳓र्भᳶ प्रथमा᳓ व्यूषु᳓ष्यपा᳓मे᳓का महिमा᳓नम्बिभर्ति ।  
+सू᳓र्यस्यै᳓का च᳓रति निष्कृते᳓षु घर्म᳓स्यै᳓का सवितै᳓कान्नि᳓ यच्छति ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ या\ प्रथमा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ या प्रथमा</summary>
+
+या᳓ प्रथमा᳓ व्यौ᳓च्छत्सा᳓ धेनु᳓रभवद्यमे᳓ ।  
+सा᳓ नᳶ प᳓यस्वती धुक्ष्वो᳓त्तरामुत्तराँ स᳓माम् ।
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/14_shukrarShabhA_nabhasA.md">
+शुक्र᳓र्षभा न᳓भसा ज्यो᳓तिषा᳓गाद्विश्व᳓रूपा शबली᳓रग्नि᳓केतुः ।  
+समान᳓म᳓र्थँ स्वपस्य᳓माना बि᳓भ्रती जरा᳓मजर उष आ᳓गाः ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/15_RtUnAmpatnI.md">
+ऋतूना᳓म्प᳓त्नी प्रथमे᳓य᳓मा᳓गाद᳓ह्नान्नेत्री᳓ जनित्री᳓ प्रजा᳓नाम् ।  
+ए᳓का सती᳓ बहुधो᳓षो व्यु᳙च्छस्य᳓जीर्णा त्व᳓ञ्जरयसि स᳓र्वमन्य᳓त् ॥   [25]
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/113/11_IyuShTe_ye.md">
++++(पूर्वजाः)+++ **ईयु᳓ष् टे᳓ ये᳓** पू᳓र्वतराम् **अ᳓पश्यन्**  
+व्युच्छ᳓न्तीम् **उष᳓सं** म᳓र्त्यासः ।  
+अस्मा᳓भिर् ऊ नु᳓ **प्रतिच᳓क्ष्या ऽभूद्**  
+आ᳓+उ᳓ ते᳓ +++(प्रजाः)+++ **यन्ति ये᳓ अपरी᳓षु+++(=अनागतासु)+++ प᳓श्यान्** ॥
+</div>
+
+संवत्सरस्य प्रतिमां यां त्वा रात्र्युपासते । प्रजाँ सुवीरां कृत्वा विश्वमायुर्व्यश्नवत् स्वाहा
 [[TODO: परिष्कार्यम्]]
 
 इति ॥ ततोऽपूपं 

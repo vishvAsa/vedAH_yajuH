@@ -19,7 +19,7 @@ title = "०३ नमः॒ सह॑मानाय"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ नमः सहमानाय</summary>
 
 न᳓मः स᳓हमानाय निव्याधि᳓न  
 आव्याधि᳓नीनां प᳓तये न᳓मः
@@ -51,7 +51,7 @@ Homage to the strong, the piercing, to the lord of assailers homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ नमः ककुभाय</summary>
 
 न᳓मः ककुभा᳓य+++(=महते)+++ निषङ्गि᳓णे  
 स्तेना᳓नां प᳓तये न᳓मः
@@ -95,7 +95,7 @@ Homage to the leader, the holder of the quiver, to the lord of thieves homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ नमो निषङ्गिण</summary>
 
 न᳓मो निषङ्गि᳓ण इषुधिम᳓ते  
 त᳓स्कराणां प᳓तये न᳓मः
@@ -177,7 +177,7 @@ homage to the lord of stealthy pilferers!
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ नमो निचेरवे</summary>
 
 न᳓मो निचेर᳓वे+++(←चर्)+++ परिचरा᳓या᳓रण्यानां प᳓त᳓ये न᳓मः
 </details>
@@ -209,7 +209,7 @@ Homage to the glider, to the wanderer around, to the lord of the forests homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ नम सृकाविभ्यो</summary>
 
 न᳓म सृकावि᳓भ्यो+++(←सृक=बाणः)+++ जि᳓घाँसद्‍भ्यो  
 मुष्णतां᳓ प᳓तये न᳓मः
@@ -243,7 +243,7 @@ Homage to the bolt-armed destructive ones, to the lord of pilferers homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ नमोऽसिमद्‍भ्यो</summary>
 
 न᳓मोऽसिम᳓द्‍भ्यो न᳓क्तं च᳓रद्‍भ्यः  
 प्रकृन्ता᳓नां प᳓तये न᳓मः
@@ -277,7 +277,7 @@ Homage to the bearers of the sword, the night wanderers, to the lord of cut-purs
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ नम उष्णीषिणे</summary>
 
 न᳓म उष्णीषि᳓णे गिरिचरा᳓य  
 कु-लुञ्‍चा᳓नां प᳓तये न᳓मः
@@ -310,7 +310,7 @@ Homage to the turbaned wanderer on the mountains, to the lord of pluckers homage
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ नमः इषुमद्‍भ्यो</summary>
 
 न᳓मः इ᳓षुमद्‍भ्यो  
 धन्वावि᳓भ्यश् च वो न᳓मः
@@ -342,7 +342,7 @@ Homage to you, bearers of arrows, and to you, bowmen, homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ नम आतन्वानेभ्यः</summary>
 
 न᳓म आतन्वाने᳓भ्यः  
 प्रतिद᳓धाने᳓भ्य᳓श्‍च᳓ न᳓मः
@@ -373,7 +373,7 @@ Homage to you that string (the bow), and to you that place (on the arrow), homag
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० नम आयच्छद्‍भ्यो</summary>
 
 न᳓म आय᳓च्छद्‍भ्यो विसृज᳓ड्भ्यश्‍च वो न᳓मः
 </details>
@@ -403,7 +403,7 @@ Homage to you that bend (the bow), and to you that let go (the arrow) homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ नमोऽस्यद्‍भ्यो</summary>
 
 न᳓मो᳓ऽस्यद्‍भ्यो वि᳓ध्यद्‍भ्यश्‍च वो न᳓मः
 </details>
@@ -433,7 +433,7 @@ Homage to you that hurl, and to you that pierce homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ नम आसीनेभ्यः</summary>
 
 न᳓म आ᳓सीनेभ्यः श᳓यानेभ्यश्च वो न᳓मः
 </details>
@@ -461,7 +461,7 @@ Homage to you that art seated, and to you that lie homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ नमः स्वपद्‍भ्यो</summary>
 
 न᳓मः स्वप᳓द्‍भ्यो जा᳓ग्रद्‍भ्यश्‍च वो न᳓मः
 </details>
@@ -484,7 +484,7 @@ Homage to you that sleep, and to you that wake homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ नमस्</summary>
 
 न᳓मस् ति᳓ष्ठद्‍भ्यो धा᳓वद्‍भ्यश्‍च वो न᳓मः
 </details>
@@ -507,7 +507,7 @@ Homage to you that stand, and to you that run homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ नमः सभाभ्यः</summary>
 
 न᳓मः सभा᳓भ्यः सभा᳓पतिभ्यश्‍च वो न᳓मः
 </details>
@@ -530,7 +530,7 @@ Homage to you assemblies, and to you, lords of assemblies, homage!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ नमो</summary>
 
 न᳓मो अ᳓श्‍वेभ्योऽश्‍व᳓पतिभ्यश्‍च वो न᳓मः [ २ ] ।।
 </details>

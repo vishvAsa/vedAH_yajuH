@@ -13,7 +13,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ विभूर् असि</summary>
 
 विभू᳓र् असि प्रवा᳓हणः। 
 </details>
@@ -95,7 +95,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ वह्निरसि</summary>
 
 व᳓ह्निरसि हव्य-वा᳓हनः ।  
 </details>
@@ -177,7 +177,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ श्वात्रो ऽसि</summary>
 
 श्वात्रो᳙+++(=आशु त्राता)+++ ऽसि प्र᳓-चेताः।
 </details>
@@ -261,7 +261,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ तुथोऽसि</summary>
 
 तुथो᳙ऽसि विश्व᳓वेदाः।  
 +++('तुथो ह स्म वै विश्ववेदा देवानां दक्षिणा विभजति' इति ब्राह्मणे। )+++
@@ -344,7 +344,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ उशिग् असि</summary>
 
 उशि᳓ग्+++(←वश कान्तौ)+++ असि कविः᳓।
 </details>
@@ -426,7 +426,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अङ्घारिर् असि</summary>
 
 अ᳓ङ्घारिर्+++(=अङ्घमानाश् च्यवमाना अरयो यस्य)+++ असि ब᳓म्भारिः+++(=बम्भ्रम्यमाणारिः)+++ ।
 </details>
@@ -512,7 +512,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ अवस्युर् असि</summary>
 
 +++(वातेषु)+++ अवस्यु᳓र्+++(←अव्)+++ असि दु᳓वस्वान्+++(=←दुवस्यतिः परिचारकर्मा)+++ ।
 </details>
@@ -598,7 +598,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ शुन्ध्यूर् असि</summary>
 
 शुन्ध्यू᳓र्+++(=शोधयिता)+++ असि मार्जाली᳓यः+++(=मृज्यन्ते पात्राणीति)+++।
 </details>
@@ -680,7 +680,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ सम्राड् असि</summary>
 
 सम्रा᳓ड् असि कृशा᳓नुः+++(←कृशा अनवः=प्राणिनः यस्य)+++ ।
 </details>
@@ -762,7 +762,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० परिषद्योऽसि</summary>
 
 प᳓रिष᳓द्योऽसि प᳓वमानः ।
 </details>
@@ -844,7 +844,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ प्रतक्वा ऽसि</summary>
 
 प्रत᳓क्वा+++(←तकतिर् गतिकर्मा)+++ ऽसि न᳓भस्वान्  ।
 </details>
@@ -926,7 +926,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ असम्मृष्टोऽसि</summary>
 
 अ᳓सम्मृष्टोऽसि हव्यसू᳓दः ।
 </details>
@@ -1008,7 +1008,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ ऋतधामाऽसि</summary>
 
 ऋत᳓धामाऽसि सु᳓वर्ज्योतिः ।
 </details>
@@ -1090,7 +1090,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ ब्रह्मज्योतिरसि</summary>
 
 ब्र᳓ह्मज्योतिरसि सु᳓वर्धामा ।
 </details>
@@ -1172,7 +1172,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ अजोऽस्य् एकपात्</summary>
 
 अजो᳙ऽस्य् ए᳓क-पात् ।  
 +++(पूर्वप्रोष्ठपद-नक्षत्र-दैवतम्। ३५००BCE इति समये सूर्यस्य +उत्तरायणारम्भस्थानम्। )+++
@@ -1255,7 +1255,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ अहिर् असि</summary>
 
 अ᳓हिर् असि बुध्नि᳓यः ।  
 +++(उत्तरप्रोष्ठपदानां देवो ऽहिर् बुध्नियः।)+++

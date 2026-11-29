@@ -199,7 +199,7 @@ title = "११ उद्वाहे प्रविश्यहोमः"
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_07/15_ayanno_devassavitA.md">
 +++(वाह!)+++ अय᳓न् नो देव᳓स् सविता᳓ बृ᳓हस्प᳓तिर्  
-इ᳓न्द्राग्नी᳓ मित्रा᳓व᳓रुणा स्वस्त᳓ये ।  
+इन्द्राग्नी᳓ मित्रा᳓व᳓रुणा स्वस्त᳓ये ।  
 त्व᳓ष्टा वि᳓ष्णुः प्रज᳓या **सँरराणः᳓**+++(=सन्ददानः)+++  
 का᳓म+++(य्)+++ **आ᳓यातं** का᳓माय त्वा **वि᳓मुञ्चतु** ॥ (7)
 </div>

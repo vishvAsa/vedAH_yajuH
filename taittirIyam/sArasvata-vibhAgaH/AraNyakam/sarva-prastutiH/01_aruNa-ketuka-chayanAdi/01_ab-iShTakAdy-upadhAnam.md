@@ -381,7 +381,7 @@ title = "०१ अब्-इष्टकाद्य्-उपधानम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ शिवानश्शन्तमा</summary>
 
 शिवा᳓नश्श᳓न्तमा भवन्तु ।  
 दिव्या᳓ आ᳓प ओ᳓षधयः ।
@@ -442,7 +442,7 @@ title = "०१ अब्-इष्टकाद्य्-उपधानम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ सुमृडीका</summary>
 
 सुमृडीका᳓ स᳓रस्वति ।  
 मा᳓ ते व्यो᳙म सन्दृ᳓शि ।  [3]

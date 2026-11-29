@@ -30,7 +30,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ ध्रुवोऽसि</summary>
 
 ध्रुवो᳙ऽसि ।  
 ध्रुवो᳙ऽहँ᳓ सजाते᳓षु भूयासन्  
@@ -80,7 +80,7 @@ Thou art secure; may I be secure among my equals, wise, a guardian, a granter of
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ उग्रोऽस्य्</summary>
 
 उग्रो᳙ऽस्य् -  
 उग्रो᳙ ऽहँ᳓ सजाते᳓षु भूयासम्,  
@@ -130,7 +130,7 @@ Thou art dread; may I be dread among my equals, dread, a guardian, a granter of 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ अभिभूर् असि</summary>
 
 अभिभू᳓र् असि ।  
 अभिभू᳓र् अहँ᳓ सजाते᳓षु भूयासम् - अभिभू᳓श् चे᳓त्ता वसुवि᳓त्।
@@ -181,7 +181,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ युनज्मि त्वा</summary>
 
 युन᳓ज्मि त्वा ब्र᳓ह्मणा दै᳓व्येन  
 हव्या᳓यास्मै᳓ वो᳓ढवे᳓ जातवेदः ।
@@ -225,7 +225,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ इन्धानास् त्वा</summary>
 
 इ᳓न्धानास् त्वा सुप्रज᳓सस् सुवी᳓रा  
 ज्यो᳓ग् जीवेम बलि-हृ᳓तो वय᳓न् ते  ॥
@@ -324,7 +324,7 @@ with that I smite the malevolent rival, and I place him in the lap of Nirṛti.
 
 - य᳓त् (*MW*, *MS*-1830/3763, *TS*-1461/3385, *RV*-1325/4011, *TB*-821/1735, *TK*-52/227, *AV*-726/3120, *SB-M*-4454/8327, *SB-K*-4555/8438, *VS-M*-158/651, *VS-K*-134/609)
 - मे (अनुदात्तम्, पा॰ ८.१.१८, *MS*-506, *TS*-585, *RV*-303, *TB*-152, *TK*-30, *AV*-402, *SB-M*-455, *SB-K*-434, *VS-M*-503, *VS-K*-332)
-- अ᳓ग्ने (*MS*-180/193, *TS*-157, *RV*-265, *TB*-44/45, *TK*-3, *AV*-59, *SB-M*-87/88, *SB-K*-80, *VS-M*-93, *VS-K*-105/107)
+- अग्ने (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-180/193, *TS*-157, *RV*-265, *TB*-44/45, *TK*-3, *AV*-59, *SB-M*-87/88, *SB-K*-80, *VS-M*-93, *VS-K*-105/107)
 - अस्य᳓ (*MS*-37/1379, *TS*-34/965, *RV*-188/1247, *TB*-18/567, *TK*-0/57, *AV*-64/1259, *SB-M*-475/5239, *SB-K*-674/5549, *VS-M*-27/319, *VS-K*-18/301)
 - यज्ञ᳓स्य (*MS*-180/933, *TS*-211/863, *RV*-56/448, *TB*-91/399, *TK*-1/21, *AV*-25/231, *SB-M*-386/1803, *SB-K*-394/1754, *VS-M*-23/223, *VS-K*-15/187)
 - रि᳓ष्यात् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-2)
@@ -333,7 +333,7 @@ with that I smite the malevolent rival, and I place him in the lap of Nirṛti.
 - स्क᳓न्दात् (*TS*-3, *SB-M*-1, *SB-K*-3/4, *VS-K*-0/1)
 - आ᳓ज्यस्य (*MS*-49/90, *TS*-8/54, *RV*-0/6, *TB*-56/121, *TK*-1, *AV*-1/27, *SB-M*-64/288, *SB-K*-36/240, *VS-M*-39/44, *VS-K*-21/27)
 - उत᳓ (*Whitney*, *Lanman*, *MS*-127, *TS*-120, *RV*-701, *TB*-48, *TK*-2, *AV*-311, *SB-M*-81, *SB-K*-92, *VS-M*-74, *VS-K*-72)
-- वि᳓ष्णो (*MS*-7, *TS*-4, *RV*-4, *TB*-1, *TK*-1, *AV*-19, *SB-M*-6, *SB-K*-4, *VS-M*-2, *VS-K*-1)
+- विष्णो (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-7, *TS*-4, *RV*-4, *TB*-1, *TK*-1, *AV*-19, *SB-M*-6, *SB-K*-4, *VS-M*-2, *VS-K*-1)
 - ते᳓न (*MS*-494/5550, *TS*-295/4761, *RV*-62/3136, *TB*-166/2709, *TK*-17/363, *AV*-217/3165, *SB-M*-616/20457, *SB-K*-684/20018, *VS-M*-35/780, *VS-K*-31/660)
 - हन्मि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-1, *AV*-21, *SB-M*-1, *SB-K*-1)
 - सप᳓त्नम् (*MS*-5/27, *TS*-1/15, *RV*-0/4, *TB*-1/13, *TK*-0/1, *AV*-1/67, *SB-M*-5/73, *SB-K*-10/74, *VS-M*-0/7, *VS-K*-0/8)
@@ -375,7 +375,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ भूर् भुवस्</summary>
 
 भू᳓र् भु᳓वस् सु᳓वः ।
 </details>
@@ -480,7 +480,7 @@ O Agni, kindled by the gods, kindled by Manu, with sweet tongue,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ अमर्त्यस्य ते</summary>
 
 अ᳓मर्त्यस्य ते होतर्  
 मूर्ध᳓न्न् **आ᳓ जिघर्मि**  
@@ -573,18 +573,6 @@ enter into me with existing mind!
 मनः॑ । अ॒सि॒ । प्रा॒जा॒प॒त्यमिति॑ प्राजा-प॒त्यम् । मन॑सा । मा॒ । भू॒तेन॑ । एति॑ । वि॒श॒ ।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-- म᳓नः (*MS*-64/147, *TS*-65/141, *RV*-90/238, *TB*-23/72, *TK*-11/17, *AV*-75/161, *SB-M*-198/343, *SB-K*-191/312, *VS-M*-41/86, *VS-K*-33/78)
-- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-805, *TS*-782, *RV*-204, *TB*-210, *TK*-48, *AV*-268, *SB-M*-606, *SB-K*-600, *VS-M*-508, *VS-K*-349)
-- प्राजा-पत्य᳓म् (*MS*-10/51, *TS*-16/53, *TB*-5/37, *AV*-3/6, *SB-M*-21/93, *SB-K*-19/90, *VS-M*-0/5, *VS-K*-0/5)
-- म᳓नसा (*MS*-63/147, *TS*-58/141, *RV*-116/238, *TB*-42/72, *TK*-2/17, *AV*-59/161, *SB-M*-91/343, *SB-K*-70/312, *VS-M*-30/86, *VS-K*-30/78)
-- मा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-192, *TS*-202, *RV*-110, *TB*-80, *TK*-13, *AV*-302, *SB-M*-252, *SB-K*-264, *VS-M*-69, *VS-K*-60)
-- भूते᳓न (*MS*-2/66, *TS*-2/65, *RV*-0/22, *TB*-0/32, *TK*-0/37, *AV*-2/74, *SB-M*-3/303, *SB-K*-3/290, *VS-M*-0/28, *VS-K*-0/26)
-- आ᳓ (*MS*-1274, *TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-464, *VS-K*-414)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-13, *RV*-18, *TB*-9, *AV*-5, *SB-M*-6, *SB-K*-11, *VS-M*-3, *VS-K*-3, *MS*-6)
-</details>
-
 <details><summary>भट्टभास्कर-टीका</summary>
 
 मनोसि मनसानिर्वर्तितत्वात्त्वम्मन एवासि ।
@@ -620,7 +608,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ वाग्</summary>
 
 वा᳓ग् अस्यैन्द्री᳓ सपत्न-क्ष᳓यणी।  
 </details>
@@ -656,7 +644,7 @@ Thou art speech, derived from Indra, destroying the foe [2];
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ वाचा</summary>
 
 वाचा᳓ मेन्द्रिये᳓णा᳓ऽऽविश ।
 </details>
@@ -704,7 +692,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० वसन्तम् ऋतूनाम्</summary>
 
 वसन्त᳓म् ऋतूना᳓म् प्रीणामि  - स᳓ मा प्रीतᳶ᳓ प्रीणातु।   
 </details>
@@ -756,7 +744,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ ग्रीष्मम्</summary>
 
 ग्रीष्म᳓म् ऋतूना᳓म् प्रीणामि ।  
 स᳓ मा प्रीतᳶ᳓ प्रीणातु ।
@@ -803,7 +791,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ वर्षा ऋतूनाम्</summary>
 
 वर्षा᳓ ऋतूना᳓म् प्रीणामि।   
 ता᳓ मा प्रीताᳶ᳓ प्रीणन्तु ।
@@ -849,7 +837,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ शरदम् ऋतूनाम्</summary>
 
 शर᳓दम् ऋतूना᳓म् प्रीणामि ।  
 सा᳓ मा प्रीता᳓ प्रीणातु ।
@@ -895,7 +883,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ हेमन्तशिशिराव्</summary>
 
 हेमन्त-शिशिरा᳓व् ऋतूना᳓म् प्रीणामि ।   
 तौ᳓ मा प्रीतौ᳓ प्रीणीताम् ।
@@ -937,7 +925,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ अग्नीषोमयोर्</summary>
 
 अग्नी᳓षो᳓मयोर् अह᳓न् देव-यज्य᳓या च᳓क्षुष्मान् भूयासम्।
 </details>
@@ -986,7 +974,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ अग्नेर् अहन्</summary>
 
 अग्ने᳓र् अह᳓न् देवयज्य᳓यान्नादो᳓ भूयासम् [6] ।
 </details>
@@ -1041,7 +1029,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ दब्धिर् असि</summary>
 
 द᳓ब्धिर् असि  ।  
 अ᳓दब्धो भूयासम् ।  
@@ -1098,7 +1086,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ अग्नीषोमयोर्</summary>
 
 अग्नी᳓षो᳓मयोर् अह᳓न् देवयज्य᳓या वृत्रहा᳓ भूयासम् ।
 </details>
@@ -1147,7 +1135,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ इन्द्राग्नियोर्</summary>
 
 इन्द्राग्नियो᳓र् अह᳓न् देव-यज्य᳓येन्द्रियाव्य् अ᳙न्नादो᳓ भूयासम् ।
 </details>
@@ -1200,7 +1188,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० इन्द्रस्याहन्</summary>
 
 इ᳓न्द्रस्याह᳓न् देवयज्य᳓येन्द्रियावी᳓ भूयासम् ।
 </details>
@@ -1249,7 +1237,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ महेन्द्रस्याहन्</summary>
 
 महेन्द्र᳓स्याह᳓न् देवयज्य᳓या जेमा᳓नम् महिमा᳓नङ् गमेयम् ।
 </details>
@@ -1293,7 +1281,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ अग्नेस्</summary>
 
 अग्ने᳓स् स्विष्टकृ᳓तो ऽह᳓न् देवयज्य᳓या᳓  
 ऽऽयुष्मान् यज्ञे᳓न प्रतिष्ठा᳓ङ् गमेयम् ॥ [7]

@@ -12,7 +12,7 @@ unicode_script: devanagari
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ मित्रोऽसि</summary>
 
 मित्रो᳙ऽसि व᳓रुणोऽसि ।  
 स᳓महव्ँ᳓वि᳓श्वैर्देवैः᳓ ।  
@@ -58,7 +58,7 @@ Varuṇa, whose ordinances are steadfast,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ क्षत्रस्य</summary>
 
 क्षत्र᳓स्य ना᳓भिरसि ।  
 क्षत्र᳓स्य यो᳓निरसि ।  
@@ -98,7 +98,7 @@ well-disposed for universal sovereignty.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ स्योनामा सीद</summary>
 
 स्योना᳓मा᳓ सीद ।  
 सुष᳓दामा᳓ सीद ।  
@@ -129,7 +129,7 @@ with the arms of the Aśvins,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ मा त्वा</summary>
 
 मा᳓ त्वा हिँसीत् ।  
 मा᳓ मा हिँसीत् ।  
@@ -168,7 +168,7 @@ with the healing power of the Aśvins,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ निषसाद धृतव्रतो</summary>
 
 नि᳓षसाद धृत᳓व्रतो व᳓रुणः ।  
 पस्त्या᳙स्वा ॥20॥  
@@ -294,24 +294,7 @@ sukrátuḥ ← sukrátu- (nominal stem)
 नीति॑ । स॒सा॒द॒ । धृ॒तव्र॑त॒ इति॑ धृ॒त-व्र॒तः॒ । वरु॑णः । प॒स्त्या॑सु । एति॑ । साम्रा॑ज्या॒येति॒ साम्-रा॒ज्या॒य॒ । सु॒क्रतु॒रिति॑ सु-क्रतुः॑ ।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-नि᳓ । ससाद । धृत᳓-व्रतः । व᳓रुणः । पस्त्या᳙सु । आ । सा᳓म्-राज्याय । सु-क्र᳓तुः ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
-
-- नि᳓ (*TS*-125, *RV*-482, *TB*-86, *TK*-2, *AV*-207, *SB-M*-414, *SB-K*-397, *VS-M*-47, *VS-K*-35, *KS*-78)
-- ससाद (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-3, *RV*-6, *TB*-2, *SB-M*-6, *SB-K*-6, *VS-M*-2, *KS*-4)
-- धृत᳓-व्रतः (*TS*-2/3, *RV*-9/13, *TB*-2/4, *AV*-2, *SB-M*-4/6, *SB-K*-3/4, *VS-M*-2/3, *VS-K*-2/3, *KS*-6)
-- व᳓रुणः (*TS*-55/118, *RV*-169/308, *TB*-37/85, *TK*-0/1, *AV*-52/113, *SB-M*-97/153, *SB-K*-102/152, *VS-M*-42/84, *VS-K*-39/82, *KS*-41/72)
-- पस्त्या᳙सु (*TS*-2, *RV*-3, *TB*-2, *SB-M*-3, *SB-K*-3, *VS-K*-1, *KS*-2)
-- आ᳓ (*TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-461, *VS-K*-379, *KS*-316)
-- सा᳓म्-राज्याय (*TS*-1/10, *RV*-3, *TB*-2/3, *AV*-0/1, *SB-M*-6/19, *SB-K*-5/18, *VS-M*-2/3, *VS-K*-4/5, *KS*-4)
-- सु-क्र᳓तुः (*TS*-3/4, *RV*-33/44, *TB*-3/6, *AV*-1/2, *SB-M*-5/7, *SB-K*-4/6, *VS-M*-3/4, *VS-K*-3/4, *KS*-5)
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/9 व्यत्यस्त-स्वराः)</summary>
 
 - नि᳓ (*MS*-193, *TS*-125, *RV*-482, *TB*-86, *TK*-2, *AV*-207, *SB-M*-414, *SB-K*-397, *VS-M*-46, *VS-K*-36)
 - ससाद (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-3, *RV*-6, *TB*-2, *SB-M*-6, *SB-K*-6, *VS-M*-2, *MS*-5)
@@ -761,7 +744,7 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ कोऽसि कतमोऽसि</summary>
 
 को᳙ऽसि कतमो᳙ऽसि ।  
 क᳓स्मै त्वा का᳓य त्वा ।  
@@ -800,7 +783,7 @@ with the healing power of Sarasvatī,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ सुश्लोकाँ</summary>
 
 सु᳓श्लोकाँ᳓ (4) सु᳓मङ्गलाँ᳓ (4) स᳓त्यराजा᳓ ३न् ।  
 </details>
@@ -836,7 +819,7 @@ I perform your royal unction for heroic power, for the eating of food.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ शिरो मे</summary>
 
 शि᳓रो मे श्रीः᳓ ॥22॥  
 </details>
@@ -864,7 +847,7 @@ At the impulse of the divine Savitṛ,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ यशो मुखम्</summary>
 
 य᳓शो मु᳓खम् ।  
 </details>
@@ -892,7 +875,7 @@ with the arms of the Aśvins,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० त्विषि केशाश्च</summary>
 
 त्वि᳓षिᳶ+++(=कान्तिः)+++ के᳓शाश्च श्म᳓श्रूणि ।
 </details>
@@ -921,7 +904,7 @@ with the sensory power of Indra,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ राजा मे</summary>
 
 रा᳓जा मे प्राणो᳙ऽमृ᳓तम् ।  
 </details>
@@ -949,7 +932,7 @@ I perform your royal unction for glory, for fame, for strength.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ सम्राट् चक्षुः</summary>
 
 सम्रा᳓ट् च᳓क्षुः ।  
 </details>
@@ -977,7 +960,7 @@ Who are you? Which one are you?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ विराट्</summary>
 
 विरा᳓ट् छ्रो᳓त्रम् ।  
 </details>
@@ -1005,7 +988,7 @@ For whom are you? For what are you?
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ जिह्वा मे</summary>
 
 जिह्वा᳓ मे भद्र᳓म् ।  
 </details>
@@ -1033,7 +1016,7 @@ Having good renown, highly auspicious, true kings!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ वाङ् महः</summary>
 
 वा᳓ङ् म᳓हः+++(=पूजा)+++ ।
 </details>
@@ -1061,7 +1044,7 @@ My head is majesty;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ मनो मन्युः</summary>
 
 म᳓नो मन्युः᳓ ।  
 </details>
@@ -1089,7 +1072,7 @@ fame is my face;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ स्वराड् भामः</summary>
 
 स्वरा᳓ड् भा᳓मः+++(=क्रोधः)+++ ।  
 </details>
@@ -1117,7 +1100,7 @@ brilliance are my head-hair and whiskers;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ मोदा प्रमोदा</summary>
 
 मो᳓दाᳶ प्रमोदा᳓ अङ्गु᳓लीर᳓ङ्गानि +++(क्रमशः)+++ ॥23॥  
 </details>
@@ -1147,7 +1130,7 @@ the universal sovereign is my sight;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ चित्तम् मे</summary>
 
 चित्त᳓म् मे स᳓हः ।  
 </details>
@@ -1176,7 +1159,7 @@ the all-ruler is my hearing;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० बाहू मे</summary>
 
 बाहू᳓ मे ब᳓लम् इन्द्रिय᳓म् ।  
 </details>
@@ -1205,7 +1188,7 @@ speech is greatness;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ हस्तौ मे</summary>
 
 ह᳓स्तौ मे क᳓र्म वीर्य᳙म् ।  
 </details>
@@ -1234,7 +1217,7 @@ self-ruler is wrathful glow;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ आत्मा क्षत्रम्</summary>
 
 आत्मा᳓ क्षत्र᳓म् उ᳓रो म᳓म ।  
 </details>
@@ -1262,7 +1245,7 @@ pleasures and delight are my fingers and limbs.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ पृष्टीर्मे</summary>
 
 पृष्टी᳓र्मे +++(=पञ्चरम्/ ribs)+++ राष्ट्र᳓म्।  
 </details>
@@ -1290,7 +1273,7 @@ My thought is overpowering force;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ उदरम् अँसौ</summary>
 
 उद᳓रम् अँ᳓सौ ।
 ग्रीवा᳓श्च श्रो᳓ण्यौ ।
@@ -1329,7 +1312,7 @@ my self is regal power, my chest \[its domain\].
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ नाभिर्मे</summary>
 
 ना᳓भिर्मे चित्तव्ँ᳓, विज्ञा᳓नम् पायु᳓र्, मे᳓ऽपचितिर् भस᳓त्+++(=जघनम्)+++ ।
 </details>
@@ -1359,7 +1342,7 @@ my thighs, forearms, knees;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ आनन्दनन्दाव्</summary>
 
 आनन्द-नन्दा᳓व् आण्डौ᳓ मे, भगस् सौ᳓भाग्यं प᳓सः+++(=प्रजननम्)+++ ।
 </details>
@@ -1397,7 +1380,7 @@ my navel is thought and discernment;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ जङ्घाभ्याम्पद्भ्यान्धर्मोऽस्मि</summary>
 
 ज᳓ङ्घाभ्याम्पद्भ्या᳓न्ध᳓र्मोऽस्मि ।  
 विशि᳓ रा᳓जा प्र᳓तिष्ठितः ।  
@@ -1497,7 +1480,8 @@ the king firmly established among the clan.
 - क्षत्रे᳓ (*TS*-2/74, *RV*-0/43, *TB*-3/47, *TK*-0/1, *AV*-1/33, *SB-K*-9/306, *VS-M*-1/45, *VS-K*-0/40, *KS*-0/41, *MS*-4/122)
 - प्र᳓ति (*TS*-334, *RV*-247, *AV*-196, *VS-M*-1, *TB*-230, *TK*-11, *KS*-58, *MS*-265)
 - तिष्ठामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TB*-8, *AV*-1, *MS*-5)
-- राष्ट्रइ᳓ति (*TS*, *RV*, *TB*, *AV*, *VS-M*)
+- राष्ट्रे᳓ (*TS*-4/54, *TB*-3/66, *AV*-2/53)
+- इ᳓ति (*TS*-1796, *TB*-1138, *MS*-1797)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1547,7 +1531,7 @@ In regal power he is established, in the realm;
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ प्रत्यङ्गेषु</summary>
 
 प्र᳓त्य᳓ङ्गेषु प्र᳓तितिष्ठाम्यात्म᳓न् ।  
 </details>
@@ -1575,7 +1559,7 @@ I am firmly established among horses, firmly established among cattle;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ प्रति प्राणेषु</summary>
 
 प्र᳓ति प्राणे᳓षु प्र᳓तितिष्ठामि पुष्टे᳓ ।  
 प्र᳓ति द्या᳓वापृथिव्योः᳓ ।  
@@ -1618,7 +1602,7 @@ I am firmly established in the sacrifice.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० त्रया देवा</summary>
 
 त्रया᳓ देवा᳓ ए᳓कादश ।  
 त्रयस्त्रिँशा᳓स्सुरा᳓धसः ।  
@@ -1669,7 +1653,7 @@ the third with truth,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ सत्यय्ँ यज्ञेन</summary>
 
 सत्यय्ँ᳓ यज्ञे᳓न ।  
 यज्ञो᳓ य᳓जुर्भिः ॥26 ॥  
@@ -1727,7 +1711,7 @@ May the oblations fulfill my desires.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ भूस्स्वाहा</summary>
 
 भू᳓स्स्वा᳓हा ।  
 </details>
@@ -1763,7 +1747,7 @@ Bhūḥ, svāhā!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ लोमानि</summary>
 
 लो᳓मानि प्र᳓यतिर्म᳓म ।  
 </details>
@@ -1791,7 +1775,7 @@ My hairs are striving forth;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३४ त्वङ्म</summary>
 
 त्व᳓ङ्म आ᳓नतिरा᳓गतिः ।  
 </details>
@@ -1819,7 +1803,7 @@ my skin is bowing down, coming forth;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ माँसम्म उपनतिः</summary>
 
 माँस᳓म्म उ᳓पनतिः ।  
 </details>
@@ -1847,7 +1831,7 @@ my flesh is submission;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ वस्वस्थि</summary>
 
 व᳓स्व᳓स्थि ।  
 </details>
@@ -1875,7 +1859,7 @@ wealth is my bone;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३७ मज्जा म</summary>
 
 मज्जा᳓ म आ᳓नतिः ॥27॥  
 </details>

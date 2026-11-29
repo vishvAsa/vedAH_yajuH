@@ -4,7 +4,7 @@ unicode_script: devanagari
 
 ---
 ## आधानमन्त्रः
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ प्रजापतिर्</summary>
 
 प्रजा᳓पतिर् वाच᳓स् सत्य᳓म् अपश्यत् ।
 </details>
@@ -52,7 +52,7 @@ Prajāpati saw the truth of speech.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ तेनाग्निम्</summary>
 
 ते᳓नाग्नि᳓म् आ᳓धत्त ।
 </details>
@@ -75,7 +75,7 @@ With it he established the fire;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ तेन वै</summary>
 
 ते᳓न वै᳓ स᳓ आर्ध्नोत् ।
 </details>
@@ -98,7 +98,7 @@ by it he indeed prospered.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ "भूर् भुवस्</summary>
 
 "भू᳓र् भु᳓वस् सु᳓वर्" इ᳓त्य् आह ।
 </details>
@@ -150,7 +150,7 @@ He says: "Bhūḥ, bhuvaḥ, suvaḥ."
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ एतद् वै</summary>
 
 एत᳓द् वै᳓ वाच᳓स् सत्य᳓म् ।
 </details>
@@ -173,7 +173,7 @@ This indeed is the truth of speech.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ य एतेनाग्निम्</summary>
 
 य᳓ एते᳓नाग्नि᳓म् आधत्त᳓ ऋध्नो᳓त्य् एव᳓ ।
 </details>
@@ -202,7 +202,7 @@ Whoever establishes the fire with this prospers indeed.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ अथो</summary>
 
 अ᳓थो सत्य᳓-प्राशूर्+++(←अश्)+++ एव᳓ भवति ।
 </details>
@@ -231,7 +231,7 @@ Moreover, he becomes one whose prayer is true.
 </details>
 
 ### अभिचारे योगः
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ अथो य</summary>
 
 अ᳓थो य᳓ एवव्ँ᳓ विद्वा᳓न् अभि-च᳓रति, स्तृणुत᳓+++(=हिनस्ति)+++ एवै᳓नम् +++(अभिचर्यमाणम्)+++ ॥35॥
 </details>
@@ -261,7 +261,7 @@ Moreover, if one who knows thus practices sorcery against \[an enemy\], he overt
 </details>
 
 ### सिद्ध्यन्तरम्
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ "भूर्" इत्य्</summary>
 
 "भू᳓र्" इ᳓त्य् आह ।
 </details>
@@ -291,7 +291,7 @@ He says: "Bhūḥ."
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० प्रजा एव</summary>
 
 प्रजा᳓ एव᳓ त᳓द् य᳓जमानस् सृजते ।
 </details>
@@ -314,7 +314,7 @@ Thereby the sacrificer creates offspring.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ "भुव" इत्य्</summary>
 
 "भु᳓व" इ᳓त्य् आह।
 </details>
@@ -337,7 +337,7 @@ He says: "Bhuvaḥ."
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ अस्मिन्न् एव</summary>
 
 अस्मि᳓न्न् एव᳓ लोके᳓ प्र᳓ति-तिष्ठति ।
 </details>
@@ -360,7 +360,7 @@ In this very world he stands firm.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ "सुवर्" इत्य्</summary>
 
 "सु᳓वर्" इ᳓त्य् आह ।
 </details>
@@ -383,7 +383,7 @@ He says: "Suvaḥ."
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ सुवर्ग एव</summary>
 
 सुवर्ग᳓ एव᳓ लोके᳓ प्र᳓ति-तिष्ठति ।
 </details>
@@ -408,7 +408,7 @@ In the heavenly realm he stands firm.
 
 ## गार्हपत्याहवनीययोर् विनियोगः
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ त्रिभिर्</summary>
 
 +++(भूर्भुवः इति)+++ त्रिभि᳓र् अक्ष᳓रैर् गा᳓र्हपत्यम् आ᳓दधाति ।
 </details>
@@ -436,7 +436,7 @@ With three syllables he establishes the Gārhapatya.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ त्रय इमे</summary>
 
 त्र᳓य इमे᳓ लोकाः᳓ ।
 </details>
@@ -459,7 +459,7 @@ Three are these worlds;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ एष्व् एवैनल्ँ</summary>
 
 एष्व् ए᳙वै᳓नल्ँ लोके᳓षु प्र᳓तिष्ठितम् आ᳓धत्ते ।
 </details>
@@ -488,7 +488,7 @@ established in these very worlds he establishes it.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ सर्वै पञ्चभिर्</summary>
 
 +++(भूर् भुवः सुवर् इति)+++ स᳓र्वैᳶ पञ्च᳓भिर् आहवनी᳓यम् ॥36॥
 </details>
@@ -516,7 +516,7 @@ With all five \[syllables he establishes\] the Āhavanīya.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ सुवर्गाय वा</summary>
 
 सुवर्गा᳓य वा᳓ एष᳓ लोका᳓या᳓धीयते य᳓द् आहवनी᳓यः।
 </details>
@@ -540,7 +540,7 @@ For the heavenly realm indeed is this established, namely the Āhavanīya.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० सुवर्ग एवास्मै</summary>
 
 सु᳓वर्ग᳓ एवा᳓स्मै लोके᳓ वाच᳓स् सत्यँ᳓ स᳓र्वम् आप्नोति ।
 </details>
@@ -573,7 +573,7 @@ In the heavenly realm he obtains all the truth of speech.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ त्रिभिर्</summary>
 
 त्रिभि᳓र् गा᳓र्हपत्यम् आ᳓ दधाति, पञ्च᳓भिर् आहवनी᳓यम्।
 </details>
@@ -604,7 +604,7 @@ With three \[syllables\] he establishes the Gārhapatya, with five the Āhavanī
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ अष्टौ</summary>
 
 अष्टौ᳓ स᳓म्पद्यन्ते ।
 </details>
@@ -627,7 +627,7 @@ they amount to eight.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ अष्टाक्षरा</summary>
 
 अष्टा᳓क्षरा गायत्री᳓, गायत्रो᳙ ऽग्निः।
 </details>
@@ -656,7 +656,7 @@ The Gāyatrī has eight syllables; Agni belongs to the Gāyatrī.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ यावान्</summary>
 
 या᳓वान् एवा᳓ग्नि᳓स् त᳓म् आ᳓धत्ते ॥37॥
 </details>
@@ -681,7 +681,7 @@ As great as Agni is, so great he establishes him.
 </details>
 
 ## अग्नेः प्रणयनय् उच्चता
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ प्रजापति प्रजा</summary>
 
 प्रजा᳓पतिᳶ प्रजा᳓ असृजत ।
 </details>
@@ -716,7 +716,7 @@ Prajāpati created offspring.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ ता अस्मात्</summary>
 
 ता᳓ अस्मात् सृष्टाᳶ᳓ प᳓राचीर् आयन् ।
 </details>
@@ -744,7 +744,7 @@ Having been created, they went away from him.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ ताभ्यो ज्योतिर्</summary>
 
 ता᳓भ्यो+++(→तदर्थम्)+++ ज्यो᳓तिर्+++(→अग्निम्)+++  उ᳓द्-अगृह्णात् ।
 </details>
@@ -777,7 +777,7 @@ For them he held up a light.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ तञ् ज्योति</summary>
 
 त᳓ञ् ज्यो᳓तिᳶ प᳓श्यन्तीᳶ प्रजा᳓ अभि᳓-समा᳓वर्तन्त ।
 </details>
@@ -810,7 +810,7 @@ Seeing that light, the offspring turned back toward him.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ उपरीवाग्निम्</summary>
 
 उप᳓रीवाग्नि᳓म् उ᳓द् गृह्णीयाद् उद्ध᳓रन् +++(प्रणयनार्थं कुण्डात् कुण्डम् अग्निहोत्रादौ)+++ ।
 </details>
@@ -843,7 +843,7 @@ When taking out \[the fire\], he should hold the fire high up, as it were.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० ज्योतिर् एव</summary>
 
 ज्यो᳓तिर् एव᳓ प᳓श्यन्तीᳶ प्रजा᳓ य᳓जमानम् अभि᳓ समा᳓वर्तन्ते ।
 </details>
@@ -878,7 +878,7 @@ Seeing the light, the offspring turn back toward the sacrificer.
 
 ## अश्वनयनम्
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ प्रजापतेर्</summary>
 
 प्रजा᳓पतेर् अ᳓क्ष्य् अश्वयत्+++(=बृहद् अभवत्)+++ ।
 </details>
@@ -923,7 +923,7 @@ Prajāpati's eye swelled;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ तत् परा</summary>
 
 त᳓त् प᳓रा ऽपतत् ।
 </details>
@@ -960,7 +960,7 @@ it fell away.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ तद् अश्वो</summary>
 
 त᳓द् अ᳓श्वो ऽभवत् ।
 </details>
@@ -988,7 +988,7 @@ It became a horse.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३४ तद्</summary>
 
 त᳓द्+++(→श्वयनाज् जन्म)+++ अ᳓श्वस्याश्वत्व᳓म् ॥38॥
 </details>
@@ -1016,7 +1016,7 @@ That is the horsehood of the horse.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ एष वै</summary>
 
 एष᳓ वै᳓ प्रजा᳓पतिर् य᳓द् अग्निः᳓ +++(सर्वदेवतात्मकत्वात्)+++ ।
 </details>
@@ -1051,7 +1051,7 @@ This is Prajāpati, namely Agni; the horse belongs to Prajāpati.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ प्राजापत्यो</summary>
 
 प्राजापत्यो᳓ ऽश्वः ।
 </details>
@@ -1085,7 +1085,7 @@ When he leads the horse in front,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३७ यद् अश्वम्</summary>
 
 य᳓द् अ᳓श्वम् पुर᳓स्तान् न᳓यति, स्व᳓म् एव᳓ च᳓क्षुᳶ प᳓श्यन् प्रजा᳓पतिर् अ᳓नू᳓देति ।
 </details>
@@ -1125,7 +1125,7 @@ Prajāpati rises up behind, beholding his own eye.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ वज्री वा</summary>
 
 वज्री᳓ वा᳓ एष᳓ य᳓द् अ᳓श्वः ।
 </details>
@@ -1154,7 +1154,7 @@ Possessed of the vajra indeed is this one, namely the horse.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३९ यद् अश्वम्</summary>
 
 य᳓द् अ᳓श्वम् पुर᳓स्तान् न᳓यति, जाता᳓न् एव᳓ भ्रा᳓तृव्यान् प्र᳓णुदते ।
 </details>
@@ -1200,7 +1200,7 @@ When he leads the horse in front, he thrusts away born rivals.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४० पुनर् आवर्तयति</summary>
 
 +++(य᳓द् अ᳓श्वम्)+++ पु᳓नर् आ᳓वर्तयति , ज᳓निष्य᳓माणान् एव᳓ +++(भ्रा᳓तृव्यान्)+++ प्र᳓ति-नुदते ।
 </details>
@@ -1231,7 +1231,7 @@ He turns \[him\] back;
 
 ### अग्निविभागार्थः
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४१ न्य् आहवनीयो</summary>
 
 न्य् आ᳓हवनी᳓यो गा᳓र्हपत्यम् +++(महिमानम्)+++ अकामयत ।
 </details>
@@ -1269,7 +1269,7 @@ he thrusts back those who are yet to be born. The Āhavanīya desired the Gārha
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४२ निगार्हपत्य</summary>
 
 नि᳓-गा᳓र्हपत्य आहवनी᳓यम् +++(महिमानम् अकामयत)+++ ।
 </details>
@@ -1297,7 +1297,7 @@ the Gārhapatya \[desired\] the Āhavanīya.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४३ तौ विभाजन्</summary>
 
 तौ᳓ विभा᳓जन्+++(गम्)+++ न᳓+ अ᳓शक्नोत् +++(प्रजापतिः)+++।
 </details>
@@ -1330,7 +1330,7 @@ He was not able to separate them.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४४ सो ऽश्व</summary>
 
 सो᳓ ऽश्वᳶ पूर्व-वा᳓ड्+++(←वह्+ण्विः)+++ भूत्वा᳓ प्रा᳓ञ्चम् +++(आहवनीयम् अग्निं)+++ पू᳓र्वम् उ᳓दवहत् ।
 </details>
@@ -1364,7 +1364,7 @@ That horse, having become a leader-horse, carried the ancient \[fire\] toward th
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४५ तत् पूर्ववाह</summary>
 
 त᳓त् पूर्व-वा᳓हᳶ पूर्व-वाट्त्व᳓म् ।
 </details>
@@ -1411,7 +1411,7 @@ That is the nature of a leader-horse as a leader-horse.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४६ यद् अश्वम्</summary>
 
 य᳓द् अ᳓श्वम् पुर᳓स्तान् न᳓यति,  वि᳓भक्तिर् एवै᳓नयोस् +++(अग्न्योः)+++ सा᳓ ।
 </details>
@@ -1440,7 +1440,7 @@ When he leads the horse in front, that is their separation;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४७ अथो</summary>
 
 अ᳓थो ना᳓नावीर्याव् एवै᳓नौ कुरुते ॥40॥
 </details>
@@ -1469,7 +1469,7 @@ moreover, he makes the two of different powers.
 </details>
 
 ## अग्नेः प्रणयनय् मध्यमोच्चता
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४८ यद् उपर्य्</summary>
 
 य᳓द् उप᳓र्य् उपरि शि᳓रो ह᳓रेत्, प्राणा᳓न् वि᳓च्छिन्द्यात् ।
 </details>
@@ -1516,7 +1516,7 @@ If he were to carry \[the fire\] above the head, he would cut off the vital brea
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४९ अधो ऽधश्</summary>
 
 अधो᳙ ऽधश् शि᳓रो हरति । +++('उपर्यध्यधसः सामीप्ये' इति द्विर्वचनम्, 'धिगुपर्यादिषु त्रिषु' इति द्वितीया ।)+++
 </details>
@@ -1544,7 +1544,7 @@ He carries it below the head,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५० प्राणानाङ्</summary>
 
 प्राणा᳓नाङ् गोपीथा᳓येयत्य् +++(→ग्रीवदघ्न)+++ अ᳓ग्रे हरति ।
 </details>
@@ -1568,7 +1568,7 @@ for the protection of the vital breaths.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५१ अथ+ इयत्य्</summary>
 
 अ᳓थ+ इयत्य् +++(→नाभिदघ्ने)+++ अ᳓थ+इ᳓यति +++(→जानुदघ्न)+++ ।
 </details>
@@ -1611,7 +1611,7 @@ At first he carries it this \[high\],
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५२ त्रय इमे</summary>
 
 त्र᳓य इमे᳓ लोकाः᳓ ।
 </details>
@@ -1640,7 +1640,7 @@ then this \[high\], then this \[high\].
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५३ एष्व् एवैनल्ँ</summary>
 
 एष्व् ए᳙वै᳓नल्ँ लोके᳓षु प्र᳓तिष्ठितम् आ᳓धत्ते ।
 </details>
@@ -1663,7 +1663,7 @@ Three are these worlds; established in these worlds he establishes it.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५४ प्रजापतिर्</summary>
 
 प्रजा᳓पतिर् अ᳓ग्नि᳓म् असृजत ।
 </details>
@@ -1686,7 +1686,7 @@ Prajāpati created Agni.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५५ सो ऽबिभेत्</summary>
 
 सो᳙ ऽबिभेत् - "प्र᳓ मा धक्ष्यती᳓"ति ॥41॥
 </details>
@@ -1715,7 +1715,7 @@ He feared: "He will burn me up."
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५६ तस्य त्रेधा</summary>
 
 त᳓स्य त्रेधा᳓ महिमा᳓नव्ँ व्यौ᳙हच् - छा᳓न्त्या, अ᳓प्रदाहाय ।
 </details>
@@ -1754,7 +1754,7 @@ He distributed his greatness threefold for appeasement, that he might not burn.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५७ यत् त्रेधा</summary>
 
 य᳓त् त्रेधा᳓ ऽग्नि᳓र् आधीय᳓ते महिमा᳓नम् एवा᳓स्य त᳓द् व्यूहति - शा᳓न्त्या अ᳓प्रदाहाय ।
 </details>
@@ -1784,7 +1784,7 @@ When the fire is established threefold, he thereby distributes his greatness for
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५८ पुनर् आवर्तयति</summary>
 
 पु᳓नर् +++(आहवनीय-प्रतिष्ठापनम्)+++ आ᳓वर्तयति ।
 </details>
@@ -1814,7 +1814,7 @@ He turns \[him\] back;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५९ महिमानम् एवास्य</summary>
 
 महिमा᳓नम् एवा᳓स्य +++(आहवनीयस्य)+++ स᳓न्दधाति ।
 </details>
@@ -1847,7 +1847,7 @@ he thereby restores his greatness.
 
 ## अश्वपदपार्श्वे स्थापनम्
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६० पशुर् वा</summary>
 
 पशु᳓र् वा᳓ एष᳓ य᳓द् अ᳓श्वः ।
 </details>
@@ -1889,7 +1889,7 @@ An animal indeed is this one, namely the horse;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६१ एष रुद्रो</summary>
 
 एष᳓ रुद्रो᳓ य᳓द् अग्निः᳓ ।
 </details>
@@ -1918,7 +1918,7 @@ Rudra is this one,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६२ यद् अश्वस्य</summary>
 
 य᳓द् अ᳓श्वस्य पदे᳙ ऽग्नि᳓म् आदध्या᳓द् , रुद्रा᳓य पशू᳓न् अ᳓पि-दध्यात् ।
 </details>
@@ -1947,7 +1947,7 @@ namely Agni. If he were to establish the fire in the footprint of the horse, he 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६३ अपशुर् यजमानस्</summary>
 
 अपशु᳓र् य᳓जमानस् स्यात् ।
 </details>
@@ -1975,7 +1975,7 @@ the sacrificer would be without domestic animals.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६४ यन् नाक्रमयेद्</summary>
 
 य᳓न् ना᳓क्रम᳓येद् +++(पदस्य पार्श्वे अग्निं निदध्यात्)+++ - अ᳓नवरुद्धा अस्य पश᳓वस् स्युः ।
 </details>
@@ -2004,7 +2004,7 @@ If he were not to make \[him\] step, his domestic animals would not be secured.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६५ पार्श्वत</summary>
 
 पार्श्वत᳓ आ᳓क्रम᳓ये᳓द् य᳓था᳓ ऽऽहितस्य +अग्ने᳓र् अ᳓ङ्गारा अभ्य् अवव᳓र्तेरन् +++(अश्वपदम्)+++।
 </details>
@@ -2049,7 +2049,7 @@ He should make him step to the side, so that the embers of the established fire 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६६ अवरुद्धा अस्य</summary>
 
 अ᳓वरुद्धा अस्य पश᳓वो भ᳓वन्ति ।
 </details>
@@ -2077,7 +2077,7 @@ His domestic animals become secured;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६७ न</summary>
 
 न᳓ रुद्रा᳓या᳓पि-दधाति +++(पशून्)+++ ॥43॥
 </details>
@@ -2107,7 +2107,7 @@ he does not consign them to Rudra.
 
 ## हविर्निर्वापः
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६८ त्रीणि हवीँषि</summary>
 
 त्री᳓णि हवीँ᳓षि नि᳓र्वपति ।
 </details>
@@ -2130,7 +2130,7 @@ He pours out three sacrificial offerings.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६९ विराज एव</summary>
 
 +++(अग्निविशेषस्य)+++ विरा᳓ज एव᳓ वि᳓क्रान्तय्ँ य᳓जमानो᳓ ऽनु-वि᳓क्रमते ।  
 
@@ -2163,7 +2163,7 @@ The sacrificer strides out along the striding-out of the Virāj:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७० अग्नये पवमानाय</summary>
 
 अग्न᳓ये प᳓वमानाय  +++(नि᳓र्वपति)+++।
 </details>
@@ -2202,7 +2202,7 @@ for Agni Pavamāna,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७१ अग्नये पावकाय</summary>
 
 अग्न᳓ये पावका᳓य   +++(नि᳓र्वपति)+++।
 </details>
@@ -2281,7 +2281,7 @@ for Agni Pāvaka, for Agni Śuci.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७२ अग्नये शुचये</summary>
 
 अग्न᳓ये शु᳓चये +++(नि᳓र्वपति)+++।  
 
@@ -2306,7 +2306,7 @@ When he pours out \[an offering\]
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७३ यद् अग्नये</summary>
 
 य᳓द् अग्न᳓ये प᳓वमानाय निर्व᳓पति , पुना᳓त्य् एवै᳓नम् ।
 </details>
@@ -2337,7 +2337,7 @@ for Agni Pavamāna, he purifies him indeed.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७४ यद् अग्नये</summary>
 
 य᳓द् अग्न᳓ये पावका᳓य +++(निर्व᳓पति)+++, +++(प्रथमनिर्वापेण)+++ पूत᳓ एवा᳓स्मिन्न् +++(जने)+++ अन्ना᳓द्यन्+++(=अन्नादनसामर्थ्यं)+++ दधाति ।
 </details>
@@ -2366,7 +2366,7 @@ When for Agni Pāvaka, he puts food into him once purified.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७५ यद् अग्नये</summary>
 
 य᳓द् अग्न᳓ये शु᳓चये +++(निर्व᳓पति)+++ ब्रह्म-वर्चस᳓म् एवा᳓स्मिन्न् उप᳓रिष्टाद् दधाति ॥44॥
 </details>

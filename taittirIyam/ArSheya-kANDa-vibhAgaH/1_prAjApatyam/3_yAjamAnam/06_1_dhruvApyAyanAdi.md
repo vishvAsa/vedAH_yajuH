@@ -92,7 +92,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ प्रजापतेर्</summary>
 
 प्रजा᳓पतेर् विभा᳓न् ना᳓म लोकः᳓  ।  
 </details>
@@ -126,7 +126,7 @@ Prajapati's is the world called Vibhan.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ तस्मिँस् त्वा</summary>
 
 त᳓स्मिँस् त्वा दधामि सह᳓ य᳓जमानेन ।
 </details>
@@ -178,7 +178,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ सद् असि,</summary>
 
 स᳓द् असि, स᳓न् मे भूयाः ।
 </details>
@@ -211,7 +211,7 @@ Thou art real, be real for me;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ सर्वम् असि,</summary>
 
 स᳓र्वम् असि, स᳓र्वम् मे भूयाः ।
 </details>
@@ -244,7 +244,7 @@ thou art all, be all for me;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ पूर्णम् असि</summary>
 
 पूर्ण᳓म् असि पूर्ण᳓म् मे भूयाः ।
 </details>
@@ -277,7 +277,7 @@ thou art full, be full for me;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अक्षितम् असि</summary>
 
 अ᳓क्षितम् असि - मा᳓ मे क्षेष्ठाः ।
 </details>
@@ -324,7 +324,7 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ प्राच्यान् दिशि</summary>
 
 प्रा᳓च्यान् दिशि᳓ देवा᳓ ऋत्वि᳓जो +++(आत्मानं मां च)+++ मार्जयन्ताम्+++(=शोधयन्ताम्)+++ ।
 </details>
@@ -359,7 +359,7 @@ In the eastern quarter may the gods, the priests, make (me) bright;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ दक्षिणायां दिशि</summary>
 
 द᳓क्षिणायां [15] दिशि᳓ मा᳓साः पित᳓रो मार्जयन्ताम्।  
 </details>
@@ -387,7 +387,7 @@ in the southern [1] quarter may the months, the fathers, make (me) bright;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ प्रतीच्यान्</summary>
 
 प्रती᳓च्यान् दिशि᳓ गृहाᳶ᳓ पश᳓वो मार्जयन्ताम् ।  
 </details>
@@ -415,7 +415,7 @@ in the western quarter may the houses, the cattle, make (me) bright;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० उदीच्यान्</summary>
 
 उ᳓दीच्यान् दिश्य् आ᳓प ओ᳓षधयो व᳓नस्प᳓तयो मार्जयन्ताम्
 </details>
@@ -438,7 +438,7 @@ in the northern quarter may the waters, the plants, the trees make (me) bright;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ ऊर्ध्वायान्</summary>
 
 ऊर्ध्वा᳓यान् दिशि᳓ यज्ञ᳓स् सव्ँवत्सरो᳓ यज्ञ᳓पतिर् मार्जयन्ताम् ।
 </details>

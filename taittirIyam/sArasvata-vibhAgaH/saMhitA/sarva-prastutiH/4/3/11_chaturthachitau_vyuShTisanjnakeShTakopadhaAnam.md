@@ -18,11 +18,8 @@ title = "११ चतुर्थचितौ व्युष्टिसञ्
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-इय᳓मेव᳓ सा᳓ या᳓ प्रथमा᳓ व्यौ᳓च्छदन्त᳓रस्या᳓ञ्चरति प्र᳓विष्टा ।  
-वधू᳓र्जजान नवग᳓ज्ज᳓नित्री त्र᳓य एनाम्महिमा᳓नस्सचन्ते ॥
-</details>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/01_iyameva_sA_yA.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/01_iyameva_sA_yA.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -43,28 +40,6 @@ Three greatnesses attend her.
 <details><summary>पद-पाठः</summary>
 
 इ॒यम् । ए॒व । सा । या । प्र॒थ॒मा । व्यौच्छ॒दिति॑ वि-औच्छ॑त् । अ॒न्तः । अ॒स्याम् । च॒र॒ति॒ । प्रवि॒ष्टेति॒ प्र-वि॒ष्टा॒ ॥ व॒धूः । ज॒जा॒न॒ । न॒व॒गदिति॑ नव-गत् । जनि॑त्री । त्रयः॑ । ए॒ना॒म् । म॒हि॒मानः॑ । स॒च॒न्ते॒ ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - एकाग्निकाण्डम्)</summary>
-
-- इय᳓म् (*TS*-104/968, *RV*-74/1246, *TB*-43/287, *AV*-68/1253, *SB-M*-25/379, *SB-K*-326/5549, *VS-M*-4/70, *VS-K*-7/151, *KS*-30/319, *MS*-138/1379)
-- एव᳓ (*TS*-3243, *RV*-173, *SB-K*-8573, *VS-K*-5, *KS*-434, *MS*-2376)
-- सा᳓ (*TS*-167/4763, *RV*-89/3136, *TB*-73/1327, *AV*-179/3163, *SB-M*-210/2303, *SB-K*-649/20018, *VS-M*-23/268, *VS-K*-23/395, *KS*-64/1225, *MS*-276/5550)
-- या᳓ (*TS*-96/3383, *RV*-159/4011, *TB*-45/728, *AV*-105/3116, *SB-M*-135/1139, *SB-K*-228/8438, *VS-M*-34/244, *VS-K*-44/456, *KS*-83/818, *MS*-177/3763)
-- प्रथमाः᳓ (*TS*-1/95, *RV*-14/169, *TB*-0/23, *AV*-10/108, *SB-M*-0/108, *SB-K*-14/272, *VS-M*-0/27, *VS-K*-0/34, *KS*-0/25, *MS*-4/106)
-- व्यौ᳓च्छत् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
-- अन्तः᳓ (*TS*-81/87, *RV*-154, *TB*-2, *AV*-102, *SB-M*-2, *SB-K*-117/122, *VS-M*-2, *VS-K*-6/9, *KS*-26, *MS*-79/81 अन्तर्)
-- अस्या᳓म् (*TS*-34/968, *RV*-4/1246, *TB*-15/287, *AV*-110/1253, *SB-M*-8/379, *SB-K*-144/5549, *VS-M*-0/70, *VS-K*-1/151, *KS*-9/319, *MS*-59/1379)
-- चरति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-22, *RV*-25, *SB-K*-75, *VS-K*-7, *KS*-5, *MS*-33)
-- प्र᳓विष्टा (*TS*-2/6, *RV*-1/3, *TB*-2/8, *AV*-3/17, *SB-M*-0/8, *SB-K*-1/18, *VS-K*-0/1, *KS*-1/2, *MS*-1/7, प्रातिपदिकम् प्र᳓-विष्टा (*MW*))
-- वधूः᳓ (*TS*-1, *RV*-3/4, *AV*-6, *MS*-1)
-- जजान (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-2, *MS*-4)
-- नवग᳓त् (*TS*-1, *AV*-2, *MS*-1)
-- ज᳓नित्री (*TS*-1, *RV*-20/25, *TB*-1, *AV*-4/7, *VS-M*-1, *VS-K*-1, *KS*-1, *MS*-1/2)
-- त्र᳓यः (*TS*-81/235, *RV*-21/156, *TB*-7/36, *AV*-15/85, *SB-M*-57/169, *SB-K*-123/388, *VS-M*-0/13, *VS-K*-4/30, *KS*-8/32, *MS*-41/153)
-- एनाम् (अन्वादेशेऽनुदात्तम् पा॰ २.४.३४, *KS*-3, *MS*-55)
-- महिमा᳓नः (*TS*-2/35, *RV*-5/55, *TB*-0/12, *AV*-4/39, *SB-M*-1/14, *SB-K*-4/42, *VS-M*-1/18, *VS-K*-1/21, *KS*-1/4, *MS*-2/36)
-- सचन्ते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-2, *MS*-2)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -95,11 +70,8 @@ Three greatnesses attend her.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-छ᳓न्दस्वती उष᳓सा पे᳓पिशाने समानय्ँ᳓यो᳓निम᳓नु सञ्च᳓रन्ती ।  
-सू᳓र्यपत्नी वि᳓ चरतᳶ प्रजानती᳓ केतु᳓ङ्कृण्वाने᳓ अज᳓रे भू᳓रिरेतसा ॥
-</details>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/02_ChandasvatI_uShasA_pepishAne.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/02_ChandasvatI_uShasA_pepishAne.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -136,7 +108,7 @@ the two wives of the sun wander knowing, bearing signs, unaging, rich in seed.
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-- छ्न्द᳓स्वती (अनाम्नातम् (अनुमानम्))
+- छ᳓न्दस्वती (*TS*-1, *VS-M*-1, काठके छ्न्दस्वती)
 - उष᳓सौ (*MS*-1/23, *TS*-0/11, *RV*-2/174, *TB*-0/10, *TK*-0/1, *AV*-0/26, *SB-M*-0/5, *SB-K*-0/5, *VS-M*-1/12, *VS-K*-1/10)
 - पे᳓पिशाने (*MS*-1, *TS*-1, *AV*-1)
 - स᳓म् (*MW*, *MS*-668, *TS*-547, *RV*-608, *TB*-367, *TK*-14, *AV*-562, *SB-M*-1536, *SB-K*-1517, *VS-M*-187, *VS-K*-144)
@@ -144,7 +116,7 @@ the two wives of the sun wander knowing, bearing signs, unaging, rich in seed.
 - यो᳓निम् (*MS*-24/208, *TS*-34/170, *RV*-62/110, *TB*-7/38, *TK*-1/6, *AV*-26/45, *SB-M*-34/284, *SB-K*-33/261, *VS-M*-17/93, *VS-K*-19/100)
 - अनु (गतिर्गतौ पा॰ ८.१.७०, *MS*-182, *TS*-2, *RV*-1, *TB*-31, *TK*-5, *AV*-1, *SB-M*-463, *SB-K*-445, *VS-M*-2, *VS-K*-1)
 - स᳓म् (*MW*, *MS*-668, *TS*-547, *RV*-608, *TB*-367, *TK*-14, *AV*-562, *SB-M*-1536, *SB-K*-1517, *VS-M*-187, *VS-K*-144)
-- चरेते (*RV*-2, *AV*-1, *MS*-1)
+- चरेते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-2, *AV*-1, *MS*-1)
 - सू᳓र्य-पत्नी (*MS*-1, *TS*-1, *AV*-2)
 - वि᳓ (*MS*-527, *TS*-379, *RV*-952, *TB*-188, *TK*-7, *AV*-458, *SB-M*-591, *SB-K*-637, *VS-M*-142, *VS-K*-127)
 - चरतः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-2, *TS*-2, *RV*-12, *TB*-2, *AV*-7, *SB-M*-5, *VS-M*-1, *VS-K*-1)
@@ -152,25 +124,6 @@ the two wives of the sun wander knowing, bearing signs, unaging, rich in seed.
 - केतुम᳓ती (*MS*-1, *AV*-2)
 - अज᳓रे (*MS*-2/15, *TS*-1/11, *RV*-3/62, *TB*-0/4, *AV*-2/17, *SB-M*-0/11, *SB-K*-0/11, *VS-M*-1/5, *VS-K*-1/5)
 - भू᳓रि-रेतसा (*MS*-1/2, *TS*-2/3, *RV*-3, *AV*-1, *VS-M*-1, *VS-K*-1)
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - एकाग्निकाण्डम्)</summary>
-
-- छ᳓न्दस्वती (*TS*-1, *MS*-1)
-- उष᳓सा (*TS*-1/20, *RV*-32/237, *TB*-0/6, *AV*-1/38, *SB-M*-0/2, *SB-K*-2/11, *VS-K*-0/7, *KS*-0/6, *MS*-8/31)
-- पे᳓पिशाने (*TS*-1, *AV*-1, *MS*-1)
-- समान᳓म् (*TS*-9/50, *RV*-38/67, *TB*-1/17, *AV*-21/32, *SB-M*-3/12, *SB-K*-40/78, *VS-M*-1/4, *VS-K*-1/5, *KS*-0/5, *MS*-0/16)
-- यो᳓निम् (*TS*-34/170, *RV*-62/110, *TB*-4/17, *AV*-26/45, *SB-M*-10/88, *SB-K*-33/261, *VS-M*-5/19, *VS-K*-5/23, *KS*-13/61, *MS*-24/208)
-- अ᳓नु (*TS*-471, *SB-K*-716, *VS-K*-41, *KS*-96, *MS*-350)
-- सञ्च᳓रन्ती (*TS*-1/2)
-- सू᳓र्यपत्नी (*TS*-1, *AV*-2, *MS*-1)
-- वि᳓ (*TS*-379, *SB-K*-637, *VS-K*-49, *KS*-135, *MS*-527)
-- चरतः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-2)
-- प्रजानती᳓ (*TS*-2/3, *AV*-3/4, *MS*-2/3)
-- केतु᳓म् (*TS*-6/12, *RV*-34/82, *TB*-2/5, *AV*-5/27, *SB-M*-1/9, *SB-K*-1/11, *VS-M*-3/12, *VS-K*-3/15, *KS*-3/10, *MS*-5/14)
-- कृण्वाने᳓ (*TS*-1/2, *RV*-1/17, *AV*-0/4, *MS*-1/6)
-- अज᳓रे (*TS*-1/11, *RV*-3/62, *TB*-0/1, *AV*-2/17, *SB-K*-0/11, *VS-K*-1/3, *KS*-0/9, *MS*-2/15)
-- भू᳓रिरेतसा (*TS*-2/3, *RV*-3, *AV*-1, *VS-K*-1, *MS*-1/2)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -206,11 +159,8 @@ the two wives of the sun wander knowing, bearing signs, unaging, rich in seed.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-ऋत᳓स्य प᳓न्थाम᳓नु तिस्र᳓ आ᳓गुस्त्र᳓यो घर्मा᳓सो अ᳓नु ज्यो᳓तिषा᳓गुः ।  
-प्रजा᳓मे᳓का र᳓क्षत्यू᳓र्जमे᳓का [21]  व्रत᳓मे᳓का रक्षति देवयूना᳓म् ॥
-</details>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/03_Rtasya_panthAmanu_tisra.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/03_Rtasya_panthAmanu_tisra.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -330,7 +280,7 @@ One protects the offspring, one the nourishment, one protects the dominion of th
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ चतुष्टोमो</summary>
 
 चतुष्टोमो᳓ अभवद्या᳓ तुरी᳓या यज्ञ᳓स्य पक्षा᳓वृषयो भ᳓वन्ती ।  
 गायत्री᳓न्त्रिष्टु᳓भञ्ज᳓गतीमनुष्टु᳓भम्बृह᳓दर्कय्ँ᳓युञ्जाना᳓स्सु᳓वरा᳓भरन्निद᳓म् ॥
@@ -376,11 +326,8 @@ The hymn, they have borne forward this heaven.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-पञ्च᳓भिर्धाता᳓ वि᳓ दधाविदय्ँ᳓य᳓त्ता᳓साँ स्व᳓सॄरजनयत्प᳓ञ्चपञ्च ।  
-ता᳓सामु यन्ति प्रयवे᳓ण प᳓ञ्च ना᳓ना रूपा᳓णि क्र᳓तवो व᳓सानाः ॥
-</details>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/05_panchabhirdhAtA_vi_dadhAviday.NyattAsA.N.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/05_panchabhirdhAtA_vi_dadhAviday.NyattAsA.N.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -436,13 +383,12 @@ and of them five go forth in succession, the intentions putting on various forms
 - इद᳓म् (*TS*-139/965, *RV*-178/1247, *TB*-104/567, *TK*-34/57, *AV*-257/1259, *SB-M*-1046/5239, *SB-K*-982/5549, *VS-M*-65/313, *VS-K*-61/289, *KS*-72/319)
 - ता᳓साम् (*TS*-25/4763, *RV*-10/3136, *TB*-9/2709, *TK*-3/363, *AV*-20/3165, *SB-M*-39/20457, *SB-K*-38/20018, *VS-M*-3/768, *VS-K*-3/624, *KS*-5/1225)
 - स्वः᳙ (*TS*-2, *RV*-97, *TB*-11, *TK*-11, *AV*-84, *SB-M*-36, *SB-K*-41, *VS-M*-50, *VS-K*-41, *KS*-16)
-- अजनन् (*RV*-1)
+- अजनन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-1)
 - प᳓ञ्च-पञ्च (*TS*-1, *RV*-1, *SB-M*-5, *SB-K*-4)
 - ता᳓साम् (*TS*-25/4763, *RV*-10/3136, *TB*-9/2709, *TK*-3/363, *AV*-20/3165, *SB-M*-39/20457, *SB-K*-38/20018, *VS-M*-3/768, *VS-K*-3/624, *KS*-5/1225)
 - उ (अनुदात्तम्, पा॰ ८.१.१८, *TS*-96, *RV*-510, *TB*-121, *TK*-49, *AV*-215, *SB-M*-1841, *SB-K*-2028, *VS-K*-6, *KS*-77)
 - यन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-117, *RV*-76, *TB*-34, *TK*-2, *AV*-22, *SB-M*-133, *SB-K*-108, *VS-K*-1, *KS*-10)
-- प्र (तिङि चोदात्तवति पा॰ ८.१.७१, *TS*-5, *TB*-67, *TK*-6, *AV*-2, *SB-M*-335, *SB-K*-369, *VS-M*-5, *VS-K*-5, *KS*-40)
-- यवे᳓ण (मूल-पाठः)
+- प्र-यवे᳓ण (*TS*-2, *VS-M*-1)
 - प᳓ञ्च (*TS*-57/61, *RV*-40, *TB*-41, *TK*-11, *AV*-35, *SB-M*-232/234, *SB-K*-214/220, *VS-M*-9, *VS-K*-4, *KS*-21)
 - ना᳓ना (*TS*-8, *RV*-13, *TB*-6, *AV*-3, *SB-M*-96, *SB-K*-100, *VS-M*-1, *VS-K*-1, *KS*-2)
 - रूपा᳓णि (*TS*-21/144, *RV*-11/37, *TB*-7/84, *TK*-0/3, *AV*-16/46, *SB-M*-57/480, *SB-K*-58/460, *VS-M*-5/43, *VS-K*-6/40, *KS*-2/11)
@@ -461,7 +407,7 @@ and of them five go forth in succession, the intentions putting on various forms
 - आ᳓ (*MS*-1274, *TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-464, *VS-K*-414)
 - असा᳓म् (*MS*-7/108, *TS*-0/85, *RV*-0/8, *TB*-0/36, *TK*-0/4, *AV*-0/56, *SB-M*-1/308, *SB-K*-23/326, *VS-M*-0/9, *VS-K*-0/5)
 - स्व᳓सॄः (*RV*-2)
-- अजनन् (*MS*-2, *RV*-1)
+- अजनन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-2, *RV*-1)
 - प᳓ञ्च (*MS*-54/64, *TS*-57/61, *RV*-40, *TB*-41, *TK*-11, *AV*-35, *SB-M*-232/234, *SB-K*-214/220, *VS-M*-9, *VS-K*-4)
 - प᳓ञ्च (*MS*-54/64, *TS*-57/61, *RV*-40, *TB*-41, *TK*-11, *AV*-35, *SB-M*-232/234, *SB-K*-214/220, *VS-M*-9, *VS-K*-4)
 - ता᳓साम् (*MS*-28/5550, *TS*-25/4761, *RV*-10/3136, *TB*-9/2709, *TK*-3/363, *AV*-20/3165, *SB-M*-39/20457, *SB-K*-38/20018, *VS-M*-3/780, *VS-K*-3/660)
@@ -497,11 +443,8 @@ and of them five go forth in succession, the intentions putting on various forms
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-त्रिँश᳓त्स्व᳓सार उ᳓प यन्ति निष्कृतँ᳓ समान᳓ङ्केतु᳓म्प्रतिमुञ्च᳓मानाः ।  [22]  
-ऋतूँ᳓स्तन्वते कव᳓यᳶ प्रजानती᳓र्म᳓ध्येछन्दसᳶ प᳓रि यन्ति भा᳓स्वतीः ।
-</details>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/06_tri.NshatsvasAra_upa_yanti.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/06_tri.NshatsvasAra_upa_yanti.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -576,8 +519,7 @@ the wise extend the seasons, knowing them; luminous, they go around in the midst
 - उ᳓प (*MS*-488, *TS*-723, *RV*-487, *TB*-218, *TK*-39, *AV*-247, *SB-M*-1430, *SB-K*-1332, *VS-M*-68, *VS-K*-60)
 - यन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-65, *TS*-117, *RV*-76, *TB*-34, *TK*-2, *AV*-22, *SB-M*-133, *SB-K*-108, *VS-K*-1)
 - निः-कृत᳓म् (*MS*-2/3, *TS*-2/3, *RV*-23)
-- सम् (तिङि चोदात्तवति पा॰ ८.१.७१, *MS*-217, *TS*-4, *RV*-1, *TB*-68, *TK*-29, *AV*-1, *SB-M*-507, *SB-K*-470, *VS-K*-2)
-- आन᳓म् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *RV*-1, *TB*-9, *TK*-1, *SB-M*-6, *SB-K*-12, *MS*-21)
+- समान᳓म् (*TS*-19/42, *RV*-14/36, *MS*-11/31)
 - केतु᳓म् (*MS*-5/14, *TS*-6/12, *RV*-34/82, *TB*-4/9, *TK*-0/4, *AV*-5/27, *SB-M*-2/11, *SB-K*-1/11, *VS-M*-3/15, *VS-K*-3/13)
 - प्रति-मुञ्च᳓मानाः (*MS*-1, *TS*-1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
 - ऋतू᳓न् (*MS*-11/164, *TS*-28/226, *RV*-8/38, *TB*-24/90, *TK*-1/13, *AV*-9/60, *SB-M*-54/429, *SB-K*-56/426, *VS-M*-1/44, *VS-K*-0/36)
@@ -618,11 +560,8 @@ the wise extend the seasons, knowing them; luminous, they go around in the midst
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-ज्यो᳓तिष्मती प्र᳓ति मुञ्चते न᳓भो रा᳓त्री देवी᳓ सू᳓र्यस्य व्रता᳓नि ।  
-वि᳓ पश्यन्ति पश᳓वो जा᳓यमाना ना᳓नारूपा मातु᳓रस्या᳓ उप᳓स्थे ।
-</details>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/07_jyotiShmatI_prati_munchate.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/07_jyotiShmatI_prati_munchate.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -731,11 +670,8 @@ the cattle, being born manifold in form, look out from the lap of this mother.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-एकाष्टका᳓ त᳓पसा त᳓प्यमाना जजा᳓न ग᳓र्भम्महिमा᳓नमि᳓न्द्रम् ।  
-ते᳓न द᳓स्यून्व्य᳙सहन्त देवा᳓ हन्ता᳓सुराणामभवच्छ᳓चीभिः ।
-</details>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/08_ekAShTakA_tapasA_tapyamAnA.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/08_ekAShTakA_tapasA_tapyamAnA.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -810,11 +746,8 @@ by him the gods overcame the Dasyus; by his powers he became the slayer of the A
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-अ᳓नानुजामनुजा᳓म्मा᳓मकर्त सत्यव्ँ᳓व᳓दन्त्य᳓न्विच्छ एत᳓त् ।  
-भूया᳓सम् [23]  अस्य सुमतौ᳓ य᳓था यूय᳓मन्या᳓ वो अन्या᳓म᳓ति मा᳓ प्र᳓ युक्त ।
-</details>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/09_anAnujAmanujAmmAmakarta.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/09_anAnujAmanujAmmAmakarta.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -853,14 +786,14 @@ may I be in his favor as you [are]; let not one of you drive past another!
 - अ᳓नानु-जाम् (*TS*-1)
 - अनु-जा᳓म् (*TS*-1, *TB*-0/2)
 - मा᳓म् (*MW*, *MS*-37/641, *TS*-31/565, *RV*-50/1308, *TB*-25/270, *TK*-16/66, *AV*-47/1252, *SB-M*-42/723, *SB-K*-47/728, *VS-M*-8/315, *VS-K*-7/274)
-- अकर्त (समानान्तर-पाठः (TS), *MS*-1, *TS*-2, *RV*-2, *SB-M*-1)
+- अकर्त (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, समानान्तर-पाठः (TS), *MS*-1, *TS*-2, *RV*-2, *SB-M*-1)
 - सत्य᳓म् (*MS*-64/103, *TS*-20/77, *RV*-52/133, *TB*-45/68, *TK*-25/44, *AV*-33/71, *SB-M*-132/187, *SB-K*-129/184, *VS-M*-19/36, *VS-K*-23/47)
-- व᳓दन्ति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *MS*-2, *TS*-1, *RV*-2, *TB*-6, *AV*-3, *SB-M*-7, *SB-K*-7)
+- व᳓दन्ती (शतृ-ङीप्, *TS*-1)
 - अ᳓नु (*MS*-350, *TS*-471, *RV*-475, *TB*-221, *TK*-67, *AV*-299, *SB-M*-768, *SB-K*-716, *VS-M*-115, *VS-K*-116)
-- यच्छे᳓ (अनाम्नातम् (अनुमानम्))
+- यच्छ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-10, *RV*-25)
 - एत᳓त् (*MS*-869/2587, *TS*-319/1673, *RV*-40/320, *TB*-182/858, *TK*-12/130, *AV*-100/340, *SB-M*-4802/11086, *SB-K*-4477/10669, *VS-M*-17/129, *VS-K*-14/104)
 - भूया᳓सम् (वाक्यादिः तिङन्तम्, पा॰ ८.१.१८, *Whitney*, *MS*-6, *TS*-2, *AV*-1)
-- अस्य (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-398, *TS*-315, *RV*-415, *TB*-178, *TK*-24, *AV*-256, *SB-M*-871, *SB-K*-590, *VS-M*-56, *VS-K*-45)
+- अस्य (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२, *MS*-398, *TS*-315, *RV*-415, *TB*-178, *TK*-24, *AV*-256, *SB-M*-871, *SB-K*-590, *VS-M*-56, *VS-K*-45)
 - सु-मतौ᳓ (*MS*-9/23, *TS*-10/23, *RV*-13/102, *TB*-4/8, *TK*-1, *AV*-18/35, *SB-M*-3/6, *SB-K*-1/4, *VS-M*-6/14, *VS-K*-3/15)
 - य᳓था (*MW* ŚBr., *MS*-122, *TS*-123, *RV*-238, *TB*-59, *TK*-5, *AV*-254, *SB-M*-646, *SB-K*-683, *VS-M*-27, *VS-K*-24)
 - यूय᳓म् (*MS*-9/382, *TS*-14/313, *RV*-132/1488, *TB*-7/152, *TK*-0/39, *AV*-23/628, *SB-M*-16/387, *SB-K*-17/387, *VS-M*-7/216, *VS-K*-7/180)
@@ -896,11 +829,8 @@ may I be in his favor as you [are]; let not one of you drive past another!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-अ᳓भून्म᳓म सुमतौ᳓ विश्व᳓वेदा आ᳓ष्ट प्रतिष्ठा᳓म᳓विदद्धि᳓ गाध᳓म् ।  
-भूया᳓समस्य सुमतौ᳓ य᳓था यूय᳓मन्या᳓ वो अन्या᳓म᳓ति मा᳓ प्र᳓ युक्त ।
-</details>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/10_abhUnmama_sumatau_vishvavedA.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/10_abhUnmama_sumatau_vishvavedA.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -940,13 +870,13 @@ may I be in his favor as you [are]; let not one of you drive past another!
 - नः (अनुदात्तम्, पा॰ ८.१.१८, *MS*-616, *TS*-587, *RV*-2404, *TB*-203, *TK*-14, *AV*-1014, *SB-M*-517, *SB-K*-533, *VS-M*-441, *VS-K*-382)
 - सु-मतौ᳓ (*MS*-9/23, *TS*-10/23, *RV*-13/102, *TB*-4/8, *TK*-1, *AV*-18/35, *SB-M*-3/6, *SB-K*-1/4, *VS-M*-6/14, *VS-K*-3/15)
 - विश्व᳓-वेदाः (*MS*-16, *TS*-9/14, *RV*-8, *TB*-3, *AV*-2, *SB-M*-2, *SB-K*-3, *VS-M*-6, *VS-K*-8/11)
-- आ᳓ष्ट (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *Whitney*, *Lanman*, *MW*, *TS*-1, *RV*-1)
+- आ᳓ष्ट (वाक्यादिः तिङन्तम्, पा॰ ८.१.१८, *Whitney*, *Lanman*, *MW*, *TS*-1, *RV*-1)
 - प्रति-स्था᳓म् (*TS*-37/75, *RV*-2/3, *TB*-12/13, *TK*-3, *AV*-6/32, *SB-K*-46/80, *VS-M*-0/4, *VS-K*-0/5, *MS*-5)
 - अविदन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-2, *AV*-1, *SB-M*-1, *SB-K*-1, *MS*-1)
 - उ (अनुदात्तम्, पा॰ ८.१.१८, *MS*-201, *TS*-96, *RV*-510, *TB*-121, *TK*-49, *AV*-215, *SB-M*-1841, *SB-K*-2028, *VS-K*-6)
 - गाध᳓म् (*MS*-1, *TS*-1, *RV*-7/9, *TB*-1, *AV*-2, *SB-M*-4, *SB-K*-4)
 - भूया᳓सम् (वाक्यादिः तिङन्तम्, पा॰ ८.१.१८, *Whitney*, *MS*-6, *TS*-2, *AV*-1)
-- अस्य (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-398, *TS*-315, *RV*-415, *TB*-178, *TK*-24, *AV*-256, *SB-M*-871, *SB-K*-590, *VS-M*-56, *VS-K*-45)
+- अस्य (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२, *MS*-398, *TS*-315, *RV*-415, *TB*-178, *TK*-24, *AV*-256, *SB-M*-871, *SB-K*-590, *VS-M*-56, *VS-K*-45)
 - सु-मतौ᳓ (*MS*-9/23, *TS*-10/23, *RV*-13/102, *TB*-4/8, *TK*-1, *AV*-18/35, *SB-M*-3/6, *SB-K*-1/4, *VS-M*-6/14, *VS-K*-3/15)
 - य᳓था (*MW* ŚBr., *MS*-122, *TS*-123, *RV*-238, *TB*-59, *TK*-5, *AV*-254, *SB-M*-646, *SB-K*-683, *VS-M*-27, *VS-K*-24)
 - यूय᳓म् (*MS*-9/382, *TS*-14/313, *RV*-132/1488, *TB*-7/152, *TK*-0/39, *AV*-23/628, *SB-M*-16/387, *SB-K*-17/387, *VS-M*-7/216, *VS-K*-7/180)
@@ -982,7 +912,7 @@ may I be in his favor as you [are]; let not one of you drive past another!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ पञ्च</summary>
 
 प᳓ञ्च व्यु᳙ष्टीर᳓नु प᳓ञ्च दो᳓हा गा᳓म्प᳓ञ्चनाम्नीमृत᳓वो᳓ऽनु प᳓ञ्च ।  
 प᳓ञ्च दि᳓शᳶ पञ्चदशे᳓न कॢप्ता᳓स्समान᳓मूर्ध्नीरभि᳓ लोक᳓मे᳓कम् ॥    [24]
@@ -1186,70 +1116,11 @@ the five quarters arranged by the fifteenfold [stoma], having a common summit to
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/12_Rtasya_garbha_prathamA.md">
+</div>
 
-ऋत᳓स्य ग᳓र्भᳶ प्रथमा᳓ व्यूषु᳓ष्यपा᳓मे᳓का महिमा᳓नम्बिभर्ति ।  
-सू᳓र्यस्यै᳓का च᳓रति निष्कृते᳓षु घर्म᳓स्यै᳓का सवितै᳓कान्नि᳓ यच्छति ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-<details><summary>Keith</summary>
-
-She who first shone forth is the child of holy order; One supporteth the might of the waters;  
-One moveth in the places of the sun,  
-And one in those of the heat; Savitr governeth one.
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Shining forth first in the domain of cosmic order, one bears the greatness of the waters;  
-one moves in the appointed places of the sun; one of the cauldron; Savitṛ controls one.
-</details>
-
-<details><summary>मूलम् - तैत्तिरीयम्</summary>
-
-ऋ॒तस्य॒ गर्भᳶ॑ प्रथ॒मा व्यू॒षुष्य॒पामेका॑ महि॒मान॑म्बिभर्ति ।  
-सूर्य॒स्यैका॒ चर॑ति निष्कृ॒तेषु॑ घ॒र्मस्यैका॑ सवि॒तैका॒न्नि य॑च्छति ।
-</details>
-
-<details><summary>मूलम् - मैत्रायणीयम्</summary>
-
-ऋत᳓स्य धा᳓मन् प्रथमा᳓ व्यूषु᳓ष्य् अपा᳓म् ए᳓का महिमा᳓नं बिभर्ति  
-सू᳓र्यस्यै᳓का चरति निष्कृता᳓नि घर्म᳓स्यै᳓का सवितै᳓कां नि᳓यछते
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ऋ॒तस्य॑ । गर्भः॑ । प्र॒थ॒मा । व्यू॒षुषीति॑ वि-ऊ॒षुषी॑ । अ॒पाम् । एका॑ । म॒हि॒मान॑म् । बि॒भ॒र्ति॒ ॥ सूर्य॑स्य । एका॑ । चर॑ति । नि॒ष्कृ॒तेष्विति॑ निः-कृ॒तेषु॑ । घ॒र्मस्य॑ । एका॑ । स॒वि॒ता । एका॑म् । नीति॑ । य॒च्छ॒ति॒ ॥
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
-
-- ऋत᳓स्य (*TS*-45/80, *RV*-195/361, *TB*-13/62, *TK*-1/2, *AV*-39/107, *SB-M*-12/72, *SB-K*-13/74, *VS-M*-18/41, *VS-K*-18/41, *KS*-9/25)
-- धा᳓मन् (*TS*-1, *RV*-4/5, *TB*-2, *AV*-1, *SB-M*-1, *SB-K*-1, *VS-M*-2, *VS-K*-1)
-- प्रथमा᳓ (*TS*-12/95, *RV*-29/170, *TB*-9/41, *TK*-6/7, *AV*-15/109, *SB-M*-47/287, *SB-K*-44/272, *VS-M*-7/35, *VS-K*-8/36, *KS*-6/25)
-- व्यूषु᳓षि (*TB*-0/2)
-- अपा᳓म् (*TS*-81/319, *RV*-111/532, *TB*-27/152, *TK*-1/14, *AV*-62/324, *SB-M*-102/760, *SB-K*-102/744, *VS-M*-46/146, *VS-K*-37/122, *KS*-28/99)
-- ए᳓का (*TS*-15/127, *RV*-5/218, *TB*-5/51, *TK*-2/3, *AV*-10/123, *SB-M*-52/615, *SB-K*-62/586, *VS-M*-2/32, *VS-K*-1/26, *KS*-1/24)
-- महि-मा᳓नम् (*TS*-22/35, *RV*-27/56, *TB*-13/20, *TK*-0/1, *AV*-11/39, *SB-M*-15/48, *SB-K*-12/42, *VS-M*-6/26, *VS-K*-5/24, *KS*-0/4)
-- बिभर्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-4, *RV*-21, *TB*-3, *AV*-7, *SB-M*-38, *SB-K*-37, *VS-K*-1, *KS*-1)
-- सू᳓र्यस्य (*TS*-26/109, *RV*-84/337, *TB*-12/75, *TK*-0/8, *AV*-22/173, *SB-M*-34/152, *SB-K*-32/151, *VS-M*-8/36, *VS-K*-12/44, *KS*-6/52)
-- ए᳓का (*TS*-15/127, *RV*-5/218, *TB*-5/51, *TK*-2/3, *AV*-10/123, *SB-M*-52/615, *SB-K*-62/586, *VS-M*-2/32, *VS-K*-1/26, *KS*-1/24)
-- चरति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-22, *RV*-25, *TB*-28, *AV*-23, *SB-M*-81, *SB-K*-75, *VS-K*-3, *KS*-5)
-- निः-कृता᳓नि (*TS*-0/3, *RV*-0/23, *KS*-0/1)
-- घर्म᳓स्य (*TS*-1/21, *RV*-0/25, *TB*-0/12, *AV*-1/18, *SB-M*-2/36, *SB-K*-2/37, *VS-M*-1/20, *VS-K*-1/20, *KS*-0/3)
-- ए᳓का (*TS*-15/127, *RV*-5/218, *TB*-5/51, *TK*-2/3, *AV*-10/123, *SB-M*-52/615, *SB-K*-62/586, *VS-M*-2/32, *VS-K*-1/26, *KS*-1/24)
-- सविता᳓ (*TS*-50/120, *RV*-103/157, *TB*-39/71, *TK*-3, *AV*-80/96, *SB-M*-128/225, *SB-K*-109/198, *VS-M*-47/110, *VS-K*-43/99, *KS*-14/41)
-- ए᳓काम् (*TS*-10/127, *RV*-3/218, *TB*-5/51, *TK*-2/3, *AV*-2/123, *SB-M*-22/615, *SB-K*-17/586, *VS-M*-0/32, *VS-K*-0/26, *KS*-1/24)
-- नि᳓ (*TS*-125, *RV*-482, *TB*-86, *TK*-2, *AV*-207, *SB-M*-414, *SB-K*-397, *VS-M*-47, *VS-K*-35, *KS*-78)
-- यछते (मूल-पाठः)
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-या एताः पूर्वोक्ताः पञ्चोषसो मुख्यास्तासां मध्ये प्रथमा या व्युषूषी व्युष्टिरुषःकालरूमाऽस्ति सर्वस्य सत्यस्य गर्भो गर्भसदृशी तेनाऽऽदित्येन सहैव वर्तते ।   एका काचिदुषा रश्मिसहकारिण्यपां महिमान विभर्ति।   घर्मकाले रश्मिद्वारा जलमानीय मेधोदरे गर्भरूपं भइत्वं पोषयति ।   एका काचिदन्योषाः सूर्यस्य संबन्धिषु निष्कृतेषु संस्कृतेषु चरति प्रकाशं कुर्वती वर्त ते।   एका काजिदन्योषा धर्मस्य दीष्यमानस्याग्नेः संबन्धिषु चरति प्रकाशं करोति।   एका कांचिदन्यामुषसं सविता नियच्छति दैनंदिनप्रकाशकारित्वेन नियतां करोति।
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/12_Rtasya_garbha_prathamA.md">
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1259,7 +1130,7 @@ one moves in the appointed places of the sun; one of the cauldron; Savitṛ cont
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ या प्रथमा</summary>
 
 या᳓ प्रथमा᳓ व्यौ᳓च्छत्सा᳓ धेनु᳓रभवद्यमे᳓ ।  
 सा᳓ नᳶ प᳓यस्वती धुक्ष्वो᳓त्तरामुत्तराँ स᳓माम् ।
@@ -1300,11 +1171,8 @@ Season after season.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-शुक्र᳓र्षभा न᳓भसा ज्यो᳓तिषा᳓गाद्विश्व᳓रूपा शबली᳓रग्नि᳓केतुः ।  
-समान᳓म᳓र्थँ स्वपस्य᳓माना बि᳓भ्रती जरा᳓मजर उष आ᳓गाः ।
-</details>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/14_shukrarShabhA_nabhasA.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/14_shukrarShabhA_nabhasA.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -1343,20 +1211,17 @@ doing good work toward a common goal, bringing old age, you, unaging Dawn, have 
 - शुक्र᳓-र्षभा (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.१/६.२.२, *TS*-1)
 - न᳓भसा (*MS*-0/15, *TS*-4/19, *RV*-2/16, *TB*-0/6, *AV*-1/22, *SB-M*-0/9, *SB-K*-0/12, *VS-M*-0/10, *VS-K*-0/10)
 - ज्यो᳓तिषा (*MS*-25/134, *TS*-27/199, *RV*-34/148, *TB*-4/70, *TK*-1/5, *AV*-13/66, *SB-M*-25/173, *SB-K*-24/174, *VS-M*-16/72, *VS-K*-12/80)
-- अ᳓गात् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *Whitney*, *Lanman*, *RV*-3, *SB-M*-6, *SB-K*-5, *VS-K*-1, *MS*-3)
+- अगात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *Whitney*, *Lanman*, *RV*-3, *SB-M*-6, *SB-K*-5, *VS-K*-1, *MS*-3)
 - विश्व᳓-रूपा (*MS*-4/19, *TS*-2/13, *RV*-7/22, *TB*-2/6, *TK*-1/2, *AV*-6/53, *SB-M*-3/16, *SB-K*-1/18, *VS-M*-1/8, *VS-K*-1/10)
-- श᳓व् (अनाम्नातम् (अनुमानम्))
-- अलि (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- शबलीः᳓ (*TS*-1, काठके शवली)
 - अग्नि᳓-केतुः (*TS*-1)
-- स᳓मानमंर्थ (अनाम्नातम् (अनुमानम्))
-- सु (गतिर्गतौ पा॰ ८.१.७०, *MS*-22, *TS*-1, *TB*-13, *TK*-1, *SB-M*-7, *SB-K*-4, *VS-K*-1)
-- अ᳓प (*MS*-172, *TS*-136, *RV*-226, *TB*-121, *TK*-11, *AV*-161, *SB-M*-338, *SB-K*-329, *VS-M*-37, *VS-K*-28)
-- स्य᳓मान् (अनाम्नातम् (अनुमानम्))
-- आ᳓ (*MS*-1274, *TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-464, *VS-K*-414)
+- समान᳓म् (*TS*-19/42, *RV*-14/36)
+- अ᳓र्थम् (*TS*-5/12, *RV*-18/40)
+- स्वपस्य᳓माना (*TS*-1, *RV*-1)
 - बि᳓भ्रती (*MS*-1/2, *TS*-1/3, *RV*-7/8, *TB*-1, *AV*-12/15, *SB-M*-1/7, *SB-K*-0/7)
 - जरा᳓म् (*MS*-0/2, *TS*-1/2, *RV*-2/4, *TB*-1/3, *AV*-2/13, *SB-M*-1/6, *SB-K*-1/5, *VS-M*-0/1, *VS-K*-0/1)
 - अ-जरे (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
-- उषः (समानान्तर-पाठः (TS), *TS*-2, *RV*-19, *AV*-2, *MS*-1)
+- उषः (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, समानान्तर-पाठः (TS), *TS*-2, *RV*-19, *AV*-2, *MS*-1)
 - आ᳓ (*MS*-1274, *TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-464, *VS-K*-414)
 - अगाः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-4, *RV*-3, *AV*-4, *SB-M*-2, *SB-K*-3, *VS-M*-1)
 </details>
@@ -1385,11 +1250,8 @@ doing good work toward a common goal, bringing old age, you, unaging Dawn, have 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-ऋतूना᳓म्प᳓त्नी प्रथमे᳓य᳓मा᳓गाद᳓ह्नान्नेत्री᳓ जनित्री᳓ प्रजा᳓नाम् ।  
-ए᳓का सती᳓ बहुधो᳓षो व्यु᳙च्छस्य᳓जीर्णा त्व᳓ञ्जरयसि स᳓र्वमन्य᳓त् ॥   [25]
-</details>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/15_RtUnAmpatnI.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam/15_RtUnAmpatnI.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -1476,7 +1338,7 @@ being one, O Dawn, shine forth manifold; unaged yourself, make everything else g
 - ए᳓का (*MS*-40/146, *TS*-15/127, *RV*-5/218, *TB*-5/51, *TK*-2/3, *AV*-10/123, *SB-M*-52/615, *SB-K*-62/586, *VS-M*-2/32, *VS-K*-1/27)
 - सती᳓ (*MW*, *MS*-5/7, *TS*-7/15, *RV*-4/11, *TB*-2/3, *AV*-2/5, *SB-M*-8/24, *SB-K*-9/24, *VS-M*-1/2, *VS-K*-1/2)
 - बहु-धा᳓ (*MS*-7, *TS*-3, *RV*-9, *TB*-3, *TK*-1, *AV*-44, *SB-M*-6, *SB-K*-6, *VS-M*-2, *VS-K*-2)
-- उषः (समानान्तर-पाठः (MS), *TS*-2, *RV*-19, *AV*-2, *MS*-1)
+- उषः (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, समानान्तर-पाठः (MS), *TS*-2, *RV*-19, *AV*-2, *MS*-1)
 - वि᳓ (*MS*-527, *TS*-379, *RV*-952, *TB*-188, *TK*-7, *AV*-458, *SB-M*-591, *SB-K*-637, *VS-M*-142, *VS-K*-127)
 - उच्छ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-14)
 - अ᳓जीर्णा (*TS*-1, *MS*-1)

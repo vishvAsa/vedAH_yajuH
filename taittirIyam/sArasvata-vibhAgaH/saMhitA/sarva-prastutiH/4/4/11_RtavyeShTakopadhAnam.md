@@ -22,7 +22,7 @@ title = "११ ऋतव्येष्टकोपधानम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ मधुश्च माधवश्च</summary>
 
 म᳓धुश्च मा᳓धवश्च वा᳓सन्तिकावृतू᳓
 [अग्ने᳓रन्तश्श्लेषो᳙ऽसि,  क᳓ल्पेता᳓म् द्या᳓वापृथिवी᳓ ।  
@@ -65,7 +65,7 @@ title = "११ ऋतव्येष्टकोपधानम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ शुक्रश्च</summary>
 
 शुक्र᳓श्च शु᳓चिश्च ग्रै᳓ष्मावृतू᳓ ।
 [अग्ने᳓रन्तश्श्लेषो᳙ऽसि,  क᳓ल्पेता᳓म् द्या᳓वापृथिवी᳓ ।  
@@ -107,7 +107,7 @@ title = "११ ऋतव्येष्टकोपधानम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ नभश्च नभस्यश्च</summary>
 
 न᳓भश्च नभस्य᳙श्च वा᳓र्षिकावृतू᳓
 [अग्ने᳓रन्तश्श्लेषो᳙ऽसि,  क᳓ल्पेता᳓म् द्या᳓वापृथिवी᳓ ।  
@@ -140,7 +140,7 @@ title = "११ ऋतव्येष्टकोपधानम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ इषश्चोर्जश्च</summary>
 
 इष᳓श्चोर्ज᳓श्च शारदा᳓वृतू᳓ ।  
 [अग्ने᳓रन्तश्श्लेषो᳙ऽसि,  क᳓ल्पेता᳓म् द्या᳓वापृथिवी᳓ ।  
@@ -183,7 +183,7 @@ title = "११ ऋतव्येष्टकोपधानम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ सहश्च सहस्यश्च</summary>
 
 स᳓हश्च सहस्य᳙श्च है᳓मन्तिकावृतू᳓ ।
 [अग्ने᳓रन्तश्श्लेषो᳙ऽसि,  क᳓ल्पेता᳓म् द्या᳓वापृथिवी᳓ ।  
@@ -226,7 +226,7 @@ title = "११ ऋतव्येष्टकोपधानम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ तपश्च तपस्यश्च</summary>
 
 त᳓पश्च तपस्य᳙श्च शैशिरा᳓वृतू᳓ ।
 [अग्ने᳓रन्तश्श्लेषो᳙ऽसि,  क᳓ल्पेता᳓म् द्या᳓वापृथिवी᳓ ।  
@@ -268,7 +268,7 @@ title = "११ ऋतव्येष्टकोपधानम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ अग्नेरन्तश्श्लेषोऽसि</summary>
 
 अग्ने᳓रन्तश्श्लेषो᳙ऽसि ।  
 </details>
@@ -296,7 +296,7 @@ Thou art the internal bond of the fire,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ कल्पेताम्</summary>
 
 क᳓ल्पेता᳓म् द्या᳓वापृथिवी᳓ ..
 क᳓ल्पन्तामा᳓प ओ᳓षधीः ।  
@@ -545,7 +545,7 @@ fitting with these two spring seasons, may they enter into [me] like the gods in
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० सय्ँयच्च ,</summary>
 
 सय्ँय᳓च्च +++(असि)+++ ,  प्र᳓चेताश्च +++(असि)+++ ,  अग्ने᳓स्सो᳓मस्य सू᳓र्यस्य [ते᳓ ते᳓ऽधिपतयस्ते᳓भ्यो न᳓मस्ते᳓ नो मृडयन्तु ते यन्द्विष्मो᳓ य᳓श्च नो द्वे᳓ष्टि तव्ँ᳓वो ज᳓म्भे दधामि]
 </details>
@@ -581,7 +581,7 @@ fitting with these two spring seasons, may they enter into [me] like the gods in
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ उग्रा च</summary>
 
 उग्रा᳓ च +++(असि)+++ , भीमा᳓ च +++(असि)+++ , पितृणा᳓म् यम᳓स्ये᳓न्द्रस्य [ते᳓ ते᳓ऽधिपतयस्ते᳓भ्यो न᳓मस्ते᳓ नो मृडयन्तु ते यन्द्विष्मो᳓ य᳓श्च नो द्वे᳓ष्टि तव्ँ᳓वो ज᳓म्भे दधामि]
 </details>
@@ -617,7 +617,7 @@ Thou art the dread, the terrible, of the fathers, of Yama, of Indra.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ ध्रुवा च</summary>
 
 ध्रुवा᳓ च +++(असि)+++ , पृथिवी᳓ च +++(असि)+++ ,  देव᳓स्य सवितु᳓र्मरु᳓ताव्ँव᳓रुणस्य +++(ते᳓ ते᳓ऽधिपतयस्ते᳓भ्यो न᳓मस्ते᳓ नो मृडयन्तु , ते यन्द्विष्मो᳓ य᳓श्च नो द्वे᳓ष्टि तव्ँ᳓वो ज᳓म्भे दधामि)+++
 </details>
@@ -653,7 +653,7 @@ Thou art the firm (quarter) and the earth of the god Savitr, the Maruts, Varuna.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ धर्त्री च</summary>
 
 धर्त्री᳓ च +++(असि)+++ , ध᳓रित्री च +++(असि)+++ ,  मित्रा᳓व᳓रुणयोर्मित्र᳓स्य धातुः᳓ [ते᳓ ते᳓ऽधिपतयस्ते᳓भ्यो न᳓मस्ते᳓ नो मृडयन्तु ते यन्द्विष्मो᳓ य᳓श्च नो द्वे᳓ष्टि तव्ँ᳓वो ज᳓म्भे दधामि]
 </details>
@@ -689,7 +689,7 @@ Thou art the support, the upholder, of Mitra and Varuna, Mitra, Dhatr.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ प्राची च</summary>
 
 प्रा᳓ची च +++(असि)+++ ,  प्रती᳓ची च +++(असि)+++ , व᳓सूनाँ रुद्रा᳓णाम् [30]  आदित्या᳓ना᳓म्  [ते᳓ ते᳓ऽधिपतयस्ते᳓भ्यो न᳓मस्ते᳓ नो मृडयन्तु ते यन्द्विष्मो᳓ य᳓श्च नो द्वे᳓ष्टि तव्ँ᳓वो ज᳓म्भे दधामि]
 </details>
@@ -725,7 +725,7 @@ Thou art the eastern, the western (quarter) of the Vasus, the Rudras, the Aditya
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ ते</summary>
 
 ते᳓ ते᳓ऽधिपतयस्ते᳓भ्यो न᳓मस् ,  
 ते᳓ नो मृडयन्तु ,  
@@ -775,7 +775,7 @@ These are thine overlords, to them honour, be they gracious to us, him whom we h
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ सहस्रस्य प्रमा</summary>
 
 सह᳓स्रस्य प्रमा᳓ असि ।  
 </details>
@@ -803,7 +803,7 @@ Thou art the measure of a thousand,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ सहस्रस्य</summary>
 
 सह᳓स्रस्य प्रतिमा᳓ असि ।  
 </details>
@@ -831,7 +831,7 @@ thou art the image of a thousand,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ सहस्रस्य विमा</summary>
 
 सह᳓स्रस्य विमा᳓ असि ।  
 </details>
@@ -859,7 +859,7 @@ thou art the size of a thousand,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ सहस्रस्योन्मा</summary>
 
 सह᳓स्रस्योन्मा᳓ असि  ।
 </details>
@@ -882,7 +882,7 @@ thou art the replica of a thousand,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० साहस्रोऽसि</summary>
 
 साहस्रो᳙ऽसि ।
 </details>
@@ -910,7 +910,7 @@ thou art of a thousand,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ सहस्राय त्वा</summary>
 
 सह᳓स्राय त्वा +++(प्रोक्षामि )+++ ।
 </details>
@@ -951,7 +951,7 @@ for a thousand thee!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ इमा मे</summary>
 
 इ᳓मा᳓ मे अग्न इ᳓ष्टका धेन᳓वस्सन्तु᳓ ।  
 ए᳓का च  +++( भूत्वा मां प्रीणयन्तु)+++ ।  
@@ -1003,7 +1003,7 @@ May these bricks, O Agni, be milch cows for me, one, and a hundred, and a thousa
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ इमा मे</summary>
 
 इमा᳓ मे अग्न इ᳓ष्टका धेन᳓वस्सन्तु ।  
 
@@ -1035,7 +1035,7 @@ may these bricks, O Agni, be for me milch cows, sixty, a thousand, ten thousand 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ ता मे</summary>
 
 ता᳓ मे अग्न इ᳓ष्टका धेन᳓वस्सन्तु  
 विरा᳓जो ना᳓म कामदु᳓घा अमु᳓त्रामु᳓ष्मिल्ँ लोके᳓ ॥   [32]  

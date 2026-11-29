@@ -438,6 +438,14 @@ Die Feinde schlage, Agni, todt im Beutedrang mit Wundermacht, Entflammt, beopfer
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Delighted, may Agni partake of the ghee.  
+You, O Soma, are the true master;  
+you are the king and slayer of Vṛtra;  
+you are auspicious wisdom.
+</details>
+
 <details><summary>मूलम्</summary>
 
 जु॒षा॒णो अ॒ग्निराज्य॑स्य वेतु ।  
@@ -473,6 +481,15 @@ Die Feinde schlage, Agni, todt im Beutedrang mit Wundermacht, Entflammt, beopfer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Delighted, may Soma partake of the oblation of ghee.  
+Agni, through his ancient birth,  
+adorning his own body,  
+the poet, has grown great through the inspired sage.  
+Delighted, may Agni partake of the ghee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -591,16 +608,11 @@ viśa ← √viś- (root)
 सु॒ऽमृ॒ळी॒कः । नः॒ । आ । वि॒श॒ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-सो᳓म । गीर्भिः᳓ । ट्वा । वय᳓म् । वर्ध᳓यामः । वचः-वि᳓दः । सु-मृडीकः᳓ । नः । आ᳓ । विश ।
-</details>
-
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
 - सो᳓म (*TS*-3/4, *RV*-22, *TB*-3/4, *TK*-1, *AV*-2, *SB-M*-7, *SB-K*-4, *VS-M*-3, *VS-K*-5, *KS*-5)
 - गीर्भिः᳓ (*TS*-3, *RV*-85, *TB*-8, *AV*-4, *SB-M*-1, *SB-K*-1, *VS-M*-3, *VS-K*-1, *KS*-5)
-- ट्वा (*TB*-1, *KS*-1)
+- त्वा (अनुदात्तम्, पा॰ ८.१.१८, ष्टुत्वम् पा॰ ८.४.४१, *TB*-1, *KS*-1)
 - वय᳓म् (*TS*-88/565, *RV*-297/1308, *TB*-54/270, *TK*-6/66, *AV*-196/1252, *SB-M*-112/723, *SB-K*-104/728, *VS-M*-67/314, *VS-K*-52/265, *KS*-46/242)
 - वर्ध᳓यामः (*RV*-1, *TB*-1)
 - वचः-वि᳓दः (*RV*-2/4, *TB*-1, *KS*-1)
@@ -608,20 +620,6 @@ viśa ← √viś- (root)
 - नाः (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - आ᳓ (*TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-461, *VS-K*-379, *KS*-316)
 - विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-13, *RV*-18, *TB*-9, *AV*-5, *SB-M*-6, *SB-K*-11, *VS-M*-3, *VS-K*-3, *KS*-8)
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-- सो᳓म (*MS*-7, *TS*-3/4, *RV*-22, *TB*-3/4, *TK*-1, *AV*-2, *SB-M*-7, *SB-K*-4, *VS-M*-3, *VS-K*-5)
-- गीर्भिः᳓ (*MS*-9, *TS*-3, *RV*-85, *TB*-8, *AV*-4, *SB-M*-1, *SB-K*-1, *VS-M*-3, *VS-K*-1)
-- ट्वा (*MS*-26, *TB*-1)
-- वय᳓म् (*MS*-120/641, *TS*-88/565, *RV*-297/1308, *TB*-54/270, *TK*-6/66, *AV*-196/1252, *SB-M*-112/723, *SB-K*-104/728, *VS-M*-67/315, *VS-K*-53/274)
-- व᳓र्धयामः (मूल-पाठः)
-- वचः-वि᳓दः (*RV*-2/4, *TB*-1, *MS*-1)
-- सु-मृडीकः᳓ (*MS*-3/6, *TS*-1/4, *RV*-7/13, *TB*-2/3, *AV*-2/4, *SB-M*-0/3, *SB-K*-0/1, *VS-M*-3/6, *VS-K*-2/11)
-- नः (अनुदात्तम्, पा॰ ८.१.१८, *MS*-616, *TS*-587, *RV*-2404, *TB*-203, *TK*-14, *AV*-1014, *SB-M*-517, *SB-K*-533, *VS-M*-441, *VS-K*-382)
-- आ᳓ (*MS*-1274, *TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-464, *VS-K*-414)
-- विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-13, *RV*-18, *TB*-9, *AV*-5, *SB-M*-6, *SB-K*-11, *VS-M*-3, *VS-K*-3, *MS*-6)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -831,6 +829,11 @@ Wir redekund'gen stärken dich, o Soma, durch der Lieder Schall, Komm reich an G
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Delighted, may Soma partake of the oblation of ghee.
+</details>
 
 <details><summary>मूलम्</summary>
 

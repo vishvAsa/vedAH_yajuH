@@ -456,7 +456,7 @@ Over thy caul let Agni, aroused, creep.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ अग्ने यत्ते</summary>
 
 अ᳓ग्ने य᳓त्ते शुक्रय्ँ᳓य᳓च्चन्द्रय्ँ᳓य᳓त्पूतय्ँ᳓य᳓द्यज्ञि᳓यम् ।  
 त᳓द्देवे᳓भ्यो भरामसि ।
@@ -528,7 +528,7 @@ that we bring to the gods.
 - यज्ञि᳓यम् (*TS*-13/44, *RV*-13/96, *TB*-6/26, *AV*-4/39, *SB-M*-21/54, *SB-K*-20/50, *VS-M*-4/16, *VS-K*-2/12, *KS*-3/21)
 - त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-612/2709, *TK*-43/363, *AV*-391/3165, *SB-M*-6428/20457, *SB-K*-6056/20018, *VS-M*-111/768, *VS-K*-78/624, *KS*-156/1225)
 - देवे᳓भ्यः (*TS*-101/1025, *RV*-60/1342, *TB*-58/582, *TK*-2/32, *AV*-40/707, *SB-M*-249/2031, *SB-K*-210/1945, *VS-M*-64/517, *VS-K*-58/498, *KS*-40/317)
-- भरामसि (*TS*-1, *RV*-3, *AV*-3, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
+- भरामसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-3, *AV*-3, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -664,7 +664,7 @@ I abandon decline, lack of food, and ill-health.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ अग्ने तव</summary>
 
 अ᳓ग्ने त᳓व श्र᳓वो व᳓यो म᳓हि भ्राजन्त्यर्च᳓यो विभावसो ।  
 बृ᳓हद्भानो श᳓वसा वा᳓जमुक्थ्य᳙न्द᳓धासि दाशु᳓षे कवे ।
@@ -807,7 +807,7 @@ kave ← kaví- (nominal stem)
 - म᳓हि (*Whitney*, *MS*-28/58, *TS*-19/35, *RV*-118/255, *TB*-9/39, *TK*-0/5, *AV*-10/40, *SB-M*-9/40, *SB-K*-11/34, *VS-M*-14/43, *VS-K*-12/33)
 - भ्राजनि᳓ (*MW*, *Macdonell*)
 - अर्च᳓यः (*MS*-2/7, *TS*-3/7, *RV*-14/23, *TB*-0/6, *TK*-0/2, *AV*-0/9, *SB-M*-4/31, *SB-K*-4/32, *VS-M*-1/3, *VS-K*-1/4)
-- विभा-वसो᳓ (*SB-M*-1, *SB-K*-1)
+- विभा-वसो (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *SB-M*-1, *SB-K*-1)
 - बृह᳓त् (*MS*-33/39, *TS*-57/69, *RV*-151/156, *TB*-32/33, *AV*-43, *SB-M*-31/36, *SB-K*-30/35, *VS-M*-27/28, *VS-K*-25/32)
 - वा᳓नः (*MW*, *Macdonell*, *Lanman*)
 - श᳓वसा (*MS*-6/12, *TS*-7/11, *RV*-80/161, *TB*-4/5, *AV*-16/39, *SB-M*-2/7, *SB-K*-2/6, *VS-M*-6/9, *VS-K*-6/8)
@@ -1192,7 +1192,7 @@ You shine over a lovely form; you bestow enduring wealth.
 - व᳓पुषः (*MS*-1/4, *TS*-1/2, *RV*-4/39, *TB*-0/2, *AV*-0/7, *SB-M*-2, *SB-K*-2, *VS-M*-1/3, *VS-K*-1/3)
 - वि᳓ (*MS*-527, *TS*-379, *RV*-952, *TB*-188, *TK*-7, *AV*-458, *SB-M*-591, *SB-K*-637, *VS-M*-142, *VS-K*-127)
 - राजसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-19, *AV*-3, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1, *MS*-1)
-- पृण᳓क्षि (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *MS*-1, *TS*-2, *RV*-2, *SB-M*-3, *SB-K*-3, *VS-M*-2, *VS-K*-2)
+- पृण᳓क्षि (तिङः परत्वात् पा॰ ८.१.२८ अप्रवृत्तेः, *MS*-1, *TS*-2, *RV*-2, *SB-M*-3, *SB-K*-3, *VS-M*-2, *VS-K*-2)
 - सानसि᳓म् (*MS*-3/6, *TS*-5, *RV*-8/15, *TB*-1, *AV*-3, *SB-M*-2, *SB-K*-2, *VS-M*-2/3, *VS-K*-2/3)
 - रयि᳓म् (*MS*-51/71, *TS*-41/63, *RV*-198/269, *TB*-12/20, *TK*-0/4, *AV*-50/65, *SB-M*-13/22, *SB-K*-11/20, *VS-M*-25/36, *VS-K*-27/37)
 </details>
@@ -1212,7 +1212,7 @@ You shine over a lovely form; you bestow enduring wealth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ ऊर्जो</summary>
 
 ऊ᳓र्जो नपाज्जा᳓तवेदस्सुशस्ति᳓भिर्म᳓न्दस्व [30]  धीति᳓भिर्हितः᳓ ।  
 त्वे᳓ इ᳓षस्स᳓न्दधुर्भू᳓रिरेतसश्चित्रो᳓तयो वाम᳓जाताः ।
@@ -1371,7 +1371,7 @@ vāmájātāḥ ← vāmájāta- (nominal stem)
 
 - ऊ᳓र्जः (*MS*-5/144, *TS*-6/123, *RV*-11/58, *TB*-1/60, *TK*-0/3, *AV*-1/41, *SB-M*-5/121, *SB-K*-3/124, *VS-M*-2/51, *VS-K*-2/69)
 - नपात् (समानान्तर-पाठः (TS), *MS*-9, *TS*-8, *RV*-16, *TB*-3, *AV*-7, *SB-K*-2, *VS-M*-2, *VS-K*-3)
-- जा᳓त-वेदः (*MS*-4, *TS*-8, *RV*-11, *TB*-1, *AV*-5, *SB-M*-4, *SB-K*-1, *VS-M*-3, *VS-K*-2)
+- जात-वेदः (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-4, *TS*-8, *RV*-11, *TB*-1, *AV*-5, *SB-M*-4, *SB-K*-1, *VS-M*-3, *VS-K*-2)
 - सुशस्ति᳓भिः (*MS*-2/3, *TS*-2, *RV*-6/10, *SB-M*-2/3, *SB-K*-2/3, *VS-M*-2/3, *VS-K*-2/4)
 - म᳓न्दस्व (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *MS*-1, *TS*-1, *RV*-5, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
 - धीति᳓भिः (*MS*-3/4, *TS*-1/2, *RV*-27/73, *TB*-3, *AV*-1/4, *SB-M*-2, *SB-K*-2, *VS-M*-1/2, *VS-K*-1/4)
@@ -1729,7 +1729,7 @@ O Wesenkenner, Sohn der Kraft, erfreue dich am Lob, mit Andacht hingesetzt; Dir 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ पावकवर्चाश्शुक्रवर्चा</summary>
 
 पावक᳓वर्चाश्शुक्र᳓वर्चा अ᳓नूनवर्चा उ᳓दियर्षि भानु᳓ना ।  
 पुत्रᳶ᳓ पित᳓रा विच᳓रन्नु᳓पावस्युभे᳓ पृणक्षि रो᳓दसी ।  
@@ -1769,7 +1769,7 @@ Thou fillest both worlds.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ ऋतावानम्महिषव्ँविश्वचर्षणिमग्निँ</summary>
 
 ऋता᳓वानम्महिषव्ँ᳓विश्व᳓चर्षणिमग्निँ᳓ सुम्ना᳓य दधिरे पुरो᳓ ज᳓नाः ।  
 श्रु᳓त्कर्णँ सप्र᳓थस्तमन्त्वा गिरा᳓ दै᳓व्यम्मा᳓नुषा युगा᳓ ।  
@@ -1860,7 +1860,7 @@ The giver of the Bhrgus, the eager, skilled in the sacrifice Thou fillest glorio
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ चितस्स्थ ,</summary>
 
 चि᳓तस्स्थ , परिचि᳓त +++(स्थ)+++, ऊर्ध्वचि᳓तः +++(स्थ)+++ , श्रयध्वम् ,
  त᳓या देव᳓तयाङ्गिरस्व᳓द्ध्रुवा᳓स्सीदत ।
@@ -1908,7 +1908,7 @@ Ye are pilers, ye are pilers around, do ye pile upwards as a support, with that 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० आ प्यायस्व</summary>
 
 आ᳓ प्यायस्व स᳓मेतु ते विश्व᳓तस्सोम वृ᳓ष्णियम् ।  
 भ᳓वा वा᳓जस्य सङ्गथे᳓ ।
@@ -2292,11 +2292,8 @@ Schwill an von Saft, in dich geh ein, o Soma, alle Stieresmacht, Sei da, wo Kraf
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-स᳓न्ते प᳓याँसि स᳓मु यन्तु वा᳓जास्सव्ँ᳓वृ᳓ष्णियान्यभिमातिषा᳓हः ।  
-आप्या᳓यमानो अमृ᳓ताय सोम दिवि᳓ श्र᳓वाँस्युत्तमा᳓नि धिष्व ॥ [32]
-</details>
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/07_loShTaxepAdikam/13_sante_payA.Nsi_samu.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/07_loShTaxepAdikam/13_sante_payA.Nsi_samu.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -2368,13 +2365,13 @@ Swelling for immortality, O Soma, place the highest glories in heaven!"
 - वृ᳓ष्ण्यानि (*RV*-8/22, *AV*-1/8, *SB-M*-1/3, *SB-K*-1/3, *VS-M*-1/3, *VS-K*-1/2)
 - अभिमाति-सा᳓हः (*TS*-1/4, *SB-K*-1, *KS*-1/2)
 - आ-प्या᳓यमानः (*TS*-1/3, *RV*-1/2, *TK*-0/2, *AV*-0/1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1, *KS*-0/2)
-- आमृ᳓ताय (मूल-पाठः)
+- अ-मृ᳓ताय (*TS*-3/66, *RV*-5/187, काठके आमृताय)
 - सोम (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-50, *RV*-225, *TB*-24, *AV*-10, *SB-M*-19, *SB-K*-15, *VS-M*-25, *VS-K*-14, *KS*-16)
 - दिवि᳓ (*TS*-45/270, *RV*-124/854, *TB*-25/119, *TK*-5/15, *AV*-66/340, *SB-M*-49/353, *SB-K*-48/342, *VS-M*-27/167, *VS-K*-23/172, *KS*-21/128)
 - श्र᳓वांसि (*TS*-2/9, *RV*-18/145, *TB*-0/4, *AV*-0/12, *SB-M*-1/5, *SB-K*-1/5, *VS-M*-1/8, *VS-K*-1/7, *KS*-0/4)
 - उत् (तिङि चोदात्तवति पा॰ ८.१.७१, *TS*-2, *TB*-66, *TK*-2, *SB-M*-259, *SB-K*-258, *VS-M*-1, *VS-K*-1, *KS*-21)
 - स्तमा᳓नि (*VS-K*-0/1, *KS*-1)
-- धिष्व (*TS*-1, *RV*-4, *VS-M*-1, *VS-K*-1)
+- धिष्व (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-4, *VS-M*-1, *VS-K*-1)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
@@ -2392,12 +2389,12 @@ Swelling for immortality, O Soma, place the highest glories in heaven!"
 - अभिमाति-सा᳓हः (*TS*-1/4, *SB-K*-1, *MS*-1/4)
 - आ-प्या᳓यमानः (*MS*-1/3, *TS*-1/3, *RV*-1/2, *TK*-0/2, *AV*-0/1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
 - अमृ᳓ताय (*MS*-1/84, *TS*-1/65, *RV*-14/187, *TB*-0/49, *TK*-0/39, *AV*-2/97, *SB-M*-1/332, *SB-K*-1/312, *VS-M*-1/64, *VS-K*-1/60)
-- सो᳓म (*MS*-7, *TS*-3/4, *RV*-22, *TB*-3/4, *TK*-1, *AV*-2, *SB-M*-7, *SB-K*-4, *VS-M*-3, *VS-K*-5)
+- सोम (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-7, *TS*-3/4, *RV*-22, *TB*-3/4, *TK*-1, *AV*-2, *SB-M*-7, *SB-K*-4, *VS-M*-3, *VS-K*-5)
 - दिवि᳓ (*MW* ŚBr., *MS*-63/308, *TS*-45/270, *RV*-124/854, *TB*-25/119, *TK*-5/15, *AV*-66/340, *SB-M*-49/353, *SB-K*-48/342, *VS-M*-27/167, *VS-K*-24/179)
 - श्र᳓वांसि (*MS*-2/16, *TS*-2/9, *RV*-18/145, *TB*-0/4, *AV*-0/12, *SB-M*-1/5, *SB-K*-1/5, *VS-M*-1/8, *VS-K*-1/8)
 - उ᳓त् (*MS*-339, *TS*-274, *RV*-293, *TB*-176, *TK*-6, *AV*-293, *SB-M*-684, *SB-K*-667, *VS-M*-114, *VS-K*-85)
 - स्तमा᳓नि (समानान्तर-पाठः (TS), *VS-K*-0/1, *MS*-2)
-- धिष्व (समानान्तर-पाठः (TS), *MS*-1, *TS*-1, *RV*-4, *VS-M*-1, *VS-K*-1)
+- धिष्व (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, समानान्तर-पाठः (TS), *MS*-1, *TS*-1, *RV*-4, *VS-M*-1, *VS-K*-1)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
@@ -2414,7 +2411,7 @@ Swelling for immortality, O Soma, place the highest glories in heaven!"
 - अभिमाति-सा᳓हः (*TS*-1/4, *SB-K*-1, *MS*-0/2)
 - आ-प्या᳓यमानः (*TS*-1/3, *RV*-1/2, *TK*-0/2, *AV*-0/1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1, *KS*-0/2, *MS*-0/2)
 - अमृ᳓ताय (*TS*-1/66, *RV*-14/187, *TB*-0/35, *TK*-0/39, *AV*-2/97, *SB-M*-1/332, *SB-K*-1/325, *VS-M*-1/64, *VS-K*-1/60, *KS*-0/15, *MS*-1/71)
-- सो᳓म (*TS*-3/4, *RV*-22, *TB*-1, *TK*-1, *AV*-2, *SB-M*-7, *SB-K*-4, *VS-M*-3, *VS-K*-5, *KS*-1, *MS*-7)
+- सोम (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-3/4, *RV*-22, *TB*-1, *TK*-1, *AV*-2, *SB-M*-7, *SB-K*-4, *VS-M*-3, *VS-K*-5, *KS*-1, *MS*-7)
 - दिवि᳓ (*MW* ŚBr., *TS*-45/265, *RV*-124/844, *TB*-17/91, *TK*-4/13, *AV*-66/334, *SB-M*-51/350, *SB-K*-48/339, *VS-M*-27/162, *VS-K*-24/170, *KS*-10/64, *MS*-51/273)
 - श्र᳓वांसि (*TS*-2/9, *RV*-18/145, *AV*-0/12, *SB-M*-1/5, *SB-K*-1/5, *VS-M*-1/8, *VS-K*-1/8, *MS*-1/12)
 - उत्-तमा᳓नि (*TS*-1/62, *RV*-2/39, *TB*-0/26, *TK*-0/1, *AV*-2/42, *SB-M*-6/173, *SB-K*-5/167, *VS-M*-2/24, *VS-K*-3/24, *KS*-0/3, *MS*-0/64)

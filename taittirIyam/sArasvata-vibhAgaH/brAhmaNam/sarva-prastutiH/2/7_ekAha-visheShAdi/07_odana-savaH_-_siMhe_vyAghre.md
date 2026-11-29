@@ -514,7 +514,7 @@ the fortunate goddess who brought forth Indra, she has come here, harmonizing wi
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ राड् असि</summary>
 
 +++(हे आज्यमन्थ!)+++ रा᳓ड् असि। विरा᳓ड् असि ।
 </details>
@@ -542,7 +542,7 @@ You are king, you are sovereign ruler,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ सम्राड् असि</summary>
 
 सम्रा᳓ड् असि। स्व-रा᳓ड् असि ।
 </details>
@@ -578,7 +578,7 @@ you are emperor, you are autonomous ruler.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ इन्द्राय त्वा</summary>
 
 इ᳓न्द्राय त्वा ते᳓जस्वते ते᳓जस्वन्तँ **श्रीणामि** ।  
 </details>
@@ -606,7 +606,7 @@ For Indra full of fiery energy, I mix you full of fiery energy.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ इन्द्राय</summary>
 
 इ᳓न्द्राय त्वौ᳓जस्वत ओ᳓जस्वन्तँ **श्रीणामि** ॥17॥  
 </details>
@@ -634,7 +634,7 @@ For Indra full of splendorous might, I mix you full of splendorous might.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ इन्द्राय त्वा</summary>
 
 इ᳓न्द्राय त्वा प᳓यस्वते प᳓यस्वन्तँ **श्रीणामि** ।
 </details>
@@ -662,7 +662,7 @@ For Indra full of milk, I mix you full of milk.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ इन्द्राय</summary>
 
 इ᳓न्द्राय त्वा᳓ऽऽयुष्मत आ᳓युष्मन्तँ **श्रीणामि** ।
 </details>
@@ -698,7 +698,7 @@ For Indra endowed with a lifespan, I mix you endowed with a lifespan.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ तेजो ऽसि</summary>
 
 +++(आज्यमन्थ!)+++ ते᳓जो ऽसि ।
 </details>
@@ -726,7 +726,7 @@ For Indra endowed with a lifespan, I mix you endowed with a lifespan.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ तत् ते</summary>
 
 +++(यजमान!)+++ त᳓त् ते प्र᳓यच्छामि ।
 </details>
@@ -807,7 +807,7 @@ Unite me with fiery energy!”
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ ओजोऽसि</summary>
 
 ओ᳓जोऽसि ।
 </details>
@@ -835,7 +835,7 @@ that I bestow on you.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० तत्ते</summary>
 
 त᳓त्ते प्र᳓यच्छामि ॥18॥  
 </details>
@@ -908,7 +908,7 @@ Might-filled may my face be;
 - प्रत्य᳓ङ् (*MS*-14, *TS*-2, *RV*-12, *TB*-8, *AV*-17, *SB-M*-34, *SB-K*-40, *VS-M*-5, *VS-K*-6)
 - ओ᳓जसा (*MS*-30/106, *TS*-9/97, *RV*-103/169, *TB*-5/23, *TK*-0/3, *AV*-28/92, *SB-M*-13/46, *SB-K*-13/46, *VS-M*-14/37, *VS-K*-16/35)
 - स᳓म् (*MS*-668, *TS*-547, *RV*-608, *TB*-367, *TK*-14, *AV*-562, *SB-M*-1536, *SB-K*-1517, *VS-M*-187, *VS-K*-144)
-- पिपृग्धि (*MS*-1, *RV*-1, *TB*-1, *AV*-1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
+- पिपृग्धि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-1, *RV*-1, *TB*-1, *AV*-1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
 - मा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-192, *TS*-202, *RV*-110, *TB*-80, *TK*-13, *AV*-302, *SB-M*-252, *SB-K*-264, *VS-M*-69, *VS-K*-60)
 </details>
 
@@ -935,7 +935,7 @@ Sap-rich be my face, sap-rich be my head;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ पयोऽसि</summary>
 
 प᳓योऽसि ।
 </details>
@@ -963,7 +963,7 @@ Sap-rich be my face, sap-rich be my head;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ तत्ते</summary>
 
 त᳓त्ते प्र᳓यच्छामि ।
 </details>
@@ -1031,7 +1031,7 @@ that I bestow on you.
 - प्रत्य᳓ङ् (*MS*-14, *TS*-2, *RV*-12, *TB*-8, *AV*-17, *SB-M*-34, *SB-K*-40, *VS-M*-5, *VS-K*-6)
 - प᳓यसा (*MS*-34/138, *TS*-18/63, *RV*-29/97, *TB*-18/73, *AV*-22/64, *SB-M*-32/133, *SB-K*-31/139, *VS-M*-14/55, *VS-K*-13/43)
 - स᳓म् (*MS*-668, *TS*-547, *RV*-608, *TB*-367, *TK*-14, *AV*-562, *SB-M*-1536, *SB-K*-1517, *VS-M*-187, *VS-K*-144)
-- पिपृग्धि (*MS*-1, *RV*-1, *TB*-1, *AV*-1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
+- पिपृग्धि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-1, *RV*-1, *TB*-1, *AV*-1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
 - मा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-192, *TS*-202, *RV*-110, *TB*-80, *TK*-13, *AV*-302, *SB-M*-252, *SB-K*-264, *VS-M*-69, *VS-K*-60)
 </details>
 
@@ -1058,7 +1058,7 @@ long-lived from every side, turned inwards, unite me with life.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ आयुरसि</summary>
 
 आ᳓युरसि ।
 </details>
@@ -1086,7 +1086,7 @@ that I bestow on you.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ तत्ते</summary>
 
 त᳓त्ते प्र᳓यच्छामि ।
 </details>
@@ -1159,7 +1159,7 @@ Endowed with a lifespan may my face be;
 - प्रत्य᳓ङ् (*MS*-14, *TS*-2, *RV*-12, *TB*-8, *AV*-17, *SB-M*-34, *SB-K*-40, *VS-M*-5, *VS-K*-6)
 - आ᳓युषा (*MS*-18/51, *TS*-16/176, *RV*-4/97, *TB*-2/23, *TK*-0/3, *AV*-25/136, *SB-M*-9/149, *SB-K*-9/80, *VS-M*-5/55, *VS-K*-5/72)
 - स᳓म् (*MS*-668, *TS*-547, *RV*-608, *TB*-367, *TK*-14, *AV*-562, *SB-M*-1536, *SB-K*-1517, *VS-M*-187, *VS-K*-144)
-- पिपृग्धि (*MS*-1, *RV*-1, *TB*-1, *AV*-1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
+- पिपृग्धि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-1, *RV*-1, *TB*-1, *AV*-1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
 - मा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-192, *TS*-202, *RV*-110, *TB*-80, *TK*-13, *AV*-302, *SB-M*-252, *SB-K*-264, *VS-M*-69, *VS-K*-60)
 </details>
 
@@ -1368,7 +1368,7 @@ like a mother, O Aditi, grant him protection,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ आयुर् असि</summary>
 
 आ᳓युर् **असि**।  
 विश्वा᳓युर् **असि** ।
@@ -1529,7 +1529,7 @@ like the sun pervading with light.”
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ अपाय्ँ यो</summary>
 
 अपाय्ँ᳓ यो᳓ द्र᳓वणे र᳓सः ।  
 त᳓म् अह᳓म् अस्मा᳓ आमुष्यायणा᳓य +++(→पुत्राय)+++  
@@ -1564,7 +1564,7 @@ for fiery energy, for spiritual preeminence.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ अपाय्ँ य</summary>
 
 अपाय्ँ᳓ य᳓ ऊर्मौ᳓ र᳓सः ।   
 त᳓म् अह᳓म् अस्मा᳓ आमुष्यायणा᳓य  
@@ -1593,7 +1593,7 @@ for splendorous might, for heroic power.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ अपाय्ँ यो</summary>
 
 अपाय्ँ᳓ यो᳓ मध्यतो᳓ र᳓सः ।  
 त᳓म् अह᳓म् अस्मा᳓ आमुष्यायणा᳓य  
@@ -1621,7 +1621,7 @@ for nourishment, for procreation.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ अपाय्ँ यो</summary>
 
 अपाय्ँ᳓ यो᳓ यज्ञि᳓यो र᳓सः ।  
 त᳓म् अह᳓म् अस्मा᳓ आमुष्यायणा᳓य  

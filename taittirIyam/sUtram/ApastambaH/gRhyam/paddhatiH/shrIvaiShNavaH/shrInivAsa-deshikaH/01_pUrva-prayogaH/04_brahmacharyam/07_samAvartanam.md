@@ -238,7 +238,7 @@ Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the f
 “मुखमग्रतो ब्राह्मणोऽनुलिम्पेत् ॥” इति वचनात् पूर्वं मुखेऽनुलिप्य उरसि अङ्गेषु चानुलिम्पेत् ॥ पवित्रं धृत्वा सौवर्णं मणिं वज्रवैडूर्यादियुक्तं सूत्रोतम्, उदपात्रे, 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/25_iyamoShadhe_trAyamANA.md">
-इय᳓म् +++(पृथिवी पार्थिवसुवर्णे वर्तमाना)+++ ओ᳓षधे+++(धीः)+++ त्रा᳓यमाणा  
+इय᳓म् +++(पृथिवी पार्थिवसुवर्णे वर्तमाना)+++ ओषधे+++(धीः)+++ त्रा᳓यमाणा  
 स᳓हमाना स᳓हस्वती ।  
 सा᳓ मा हि᳓रण्य-वर्चसं  
 ब्रह्मवर्चसि᳓नं मा करोतु ।

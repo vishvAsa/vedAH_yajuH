@@ -1,6 +1,5 @@
 +++
 title = "६७ कपिलसंन्यासविधिः"
-
 +++
 ॥ कपिलसंन्यासविधिः ॥ (बो, गृ. शे. सू. ४.१६) 
 
@@ -178,8 +177,10 @@ title = "६७ कपिलसंन्यासविधिः"
 
 इति दण्डमादत्ते । 
 
-> यदस्य पारे रजसश्शुक्रं ज्योतिरजायत । तन्नः पर्षदति द्विषोऽग्ने वैश्वानर स्वाहा
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam/06_yadasya_pAre_rajasashshukranjyotirajAyat.md">
+य᳓दस्य᳓ पारे᳓ र᳓जसश्शुक्र᳓ञ्ज्यो᳓तिर᳓जायत ।  
+त᳓न्नᳶ पर्षद᳓ति द्वि᳓षो᳓ऽग्ने वैश्वानर स्वा᳓हा ।
+</div>
 
 इति शिक्यं, 
 
@@ -226,8 +227,12 @@ title = "६७ कपिलसंन्यासविधिः"
 
 इत्युक्त्वा त्रिर्जलाञ्चलिं विसृजेत् ॥ अथ शिखामुत्पाट्य, यज्ञोपवीतमुध्दृत्य करे गृहीत्वाऽद्भिः संस्पृश्याऽप्सु जुहोति - 
 
-> वेदान्तविज्ञानसुनिश्चितार्थाः संन्यास योगाद्यतयः शुद्धसत्वाः । ते ब्रह्मलोके तु परान्तकाले परामृतात्परिमुच्यन्ति सर्वे स्वाहा
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_5/03_vedAntavijnAnasunishchitArthAs_sannyAsayogAd.md">
+वेदान्तविज्ञा᳓न-सुनिश्चितार्थास्  
+सन्न्यास-योगा᳓द् य᳓तयश् शुद्ध᳓सत्वाः ।  
+ते᳓ ब्रह्मलोके᳓ तु᳓ परान्तकाले᳓  
+परामृता᳓त् प᳓रिमुच्यन्ति  स᳓र्वे ॥
+</div>
 
 इति । ततः प्रार्थयेत् -
 

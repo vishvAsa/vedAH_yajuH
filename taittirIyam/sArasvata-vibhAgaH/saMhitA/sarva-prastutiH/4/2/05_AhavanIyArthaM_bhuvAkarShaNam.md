@@ -24,7 +24,7 @@ title = "०५ आहवनीयार्थं भुवाकर्षणम
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ समितँ</summary>
 
 स᳓मितँ स᳓ङ्कल्पेथाँ स᳓म्प्रियौ रोचिष्णू᳓ सुमनस्य᳓मानौ ।  
 इ᳓षमू᳓र्जमभि᳓ सव्ँव᳓सानौ सव्ँ᳓वाम्म᳓नाँसि स᳓व्व्ँरता᳓ स᳓मु चित्ता᳓न्या᳓करम् ।  
@@ -147,7 +147,7 @@ Bestow food and strength on the sacrificer.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ पुरीष्यस्त्वमग्ने</summary>
 
 पुरीष्य᳙स्त्व᳓मग्ने रयिमा᳓न्पुष्टिमाँ᳓ असि ।  
 शिवाᳵ᳓ कृत्वा᳓ दि᳓शस्स᳓र्वास्स्वाय्ँ᳓यो᳓निमिहा᳓सदः ।  
@@ -189,7 +189,7 @@ Thou hast sat down on thine own birthplace.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ भवतन्नस्समनसौ</summary>
 
 भ᳓वतन्नस्स᳓मनसौ स᳓मोकसौ [18]  अरेप᳓सौ ।
 मा᳓ यज्ञँ᳓ हिँसिष्टम्मा᳓ यज्ञ᳓पतिञ्जातवेदसौ शिवौ᳓ भवतमद्य᳓ नः ।
@@ -236,7 +236,7 @@ Harm not the sacrifice, nor the lord of the sacrifice, O all-knowers; Be ye two 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ मातेव</summary>
 
 माते᳓व पुत्र᳓म्पृथिवी᳓ पुरीष्य᳙मग्निँ᳓ स्वे᳓ यो᳓नावभारुखा᳓ ।  
 ताव्ँ᳓वि᳓श्वैर्देवै᳓रृतु᳓भिस्सव्ँविदानᳶ᳓ प्रजा᳓पतिर्विश्व᳓कर्मा वि᳓ मुञ्चतु ।
@@ -314,29 +314,6 @@ let all the gods, in agreement with the seasons, Prajāpati [and] Viśvakarman, 
 मा॒ता । इ॒व॒ । पु॒त्रम् । पृ॒थि॒वी । पु॒री॒ष्य॑म् । अ॒ग्निम् । स्वे । योनौ॑ । अ॒भाः॒ । उ॒खा ॥ ताम् । विश्वैः॑ । दे॒वैः । ऋ॒तुभि॒रित्यृ॒तु-भिः॒ । सव्ँ॒वि॒दा॒न इति॑ सम्-वि॒दा॒नः । प्र॒जाप॑ति॒रिति॑ प्र॒जा-प॒तिः॒ । वि॒श्वक॒र्मेति॑ वि॒श्व-क॒र्मा॒ । वीति॑ । मु॒ञ्च॒तु॒ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
-
-- माता᳓ (*TS*-17/44, *RV*-63/165, *TB*-15/28, *TK*-2, *AV*-36/77, *SB-M*-34/79, *SB-K*-35/72, *VS-M*-12/34, *VS-K*-14/35, *KS*-11/21)
-- इव (अनुदात्तम्, पा॰ ८.१.१८, *TS*-205, *RV*-1, *TB*-93, *TK*-3, *AV*-2, *SB-M*-810, *SB-K*-741, *VS-M*-2, *VS-K*-2, *KS*-68)
-- पुत्र᳓म् (*TS*-17/56, *RV*-18/104, *TB*-5/23, *TK*-0/4, *AV*-55/118, *SB-M*-34/119, *SB-K*-32/119, *VS-M*-11/29, *VS-K*-12/28, *KS*-10/19)
-- पृथिवी᳓ (*TS*-43/106, *RV*-89/156, *TB*-25/52, *TK*-1/6, *AV*-77/155, *SB-M*-96/156, *SB-K*-54/126, *VS-M*-20/53, *VS-K*-21/54, *KS*-20/35)
-- पुरीष्य᳙म् (*TS*-18, *SB-M*-9, *SB-K*-6, *VS-M*-10, *VS-K*-8)
-- अग्नि᳓म् (*TS*-293/1195, *RV*-287/856, *TB*-133/520, *TK*-34/105, *AV*-67/419, *SB-M*-424/2495, *SB-K*-379/2289, *VS-M*-71/322, *VS-K*-62/339, *KS*-38/256)
-- स्वे᳓ (*TS*-35/250, *RV*-32/227, *TB*-1/80, *TK*-1/16, *AV*-7/149, *SB-M*-17/306, *SB-K*-27/301, *VS-M*-6/67, *VS-K*-5/66, *KS*-3/60)
-- यो᳓नाः (*TS*-0/18, *RV*-0/45, *TB*-0/7, *TK*-0/1, *AV*-0/10, *SB-M*-0/73, *SB-K*-0/70, *VS-M*-0/11, *VS-K*-0/16, *KS*-3/6)
-- अभाः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
-- उखा᳓ (*TS*-10/32, *RV*-2/3, *TB*-1/3, *AV*-1/2, *SB-M*-44/99, *SB-K*-42/99, *VS-M*-2/8, *VS-K*-1/7)
-- ता᳓म् (*TS*-104/4763, *RV*-32/3136, *TB*-46/2709, *TK*-3/363, *AV*-149/3165, *SB-M*-405/20457, *SB-K*-394/20018, *VS-M*-15/768, *VS-K*-9/624, *KS*-40/1225)
-- वि᳓श्वैः (*TS*-10/283, *RV*-5/1116, *TB*-4/125, *TK*-0/124, *AV*-5/353, *SB-M*-9/248, *SB-K*-9/219, *VS-M*-4/214, *VS-K*-3/214, *KS*-4/118)
-- देवैः᳓ (*TS*-23/1025, *RV*-38/1342, *TB*-15/582, *TK*-1/32, *AV*-21/707, *SB-M*-39/2031, *SB-K*-45/1945, *VS-M*-24/517, *VS-K*-24/498, *KS*-10/317)
-- ऋतु᳓भिः (*TS*-31/226, *RV*-15/38, *TB*-10/90, *TK*-0/13, *AV*-12/60, *SB-M*-25/429, *SB-K*-24/426, *VS-M*-8/44, *VS-K*-7/35, *KS*-5/34)
-- सम्-विदानः᳓ (*TS*-7/11, *RV*-4/9, *TB*-1/3, *AV*-14/24, *SB-M*-4/6, *SB-K*-4/10, *VS-M*-2/9, *VS-K*-2/9, *KS*-1/2)
-- प्रजा᳓-पतिः (*TS*-172/437, *RV*-5, *TB*-165/248, *TK*-30/46, *AV*-50/76, *SB-M*-544/774, *SB-K*-529/769, *VS-M*-23/44, *VS-K*-20/46, *KS*-34/48)
-- विश्व᳓-कर्मा (*TS*-25/33, *RV*-3/5, *TB*-5/6, *AV*-7/12, *SB-M*-37/53, *SB-K*-34/45, *VS-M*-14/27, *VS-K*-10/20, *KS*-14/15)
-- वि᳓ (*TS*-379, *RV*-952, *TB*-188, *TK*-7, *AV*-458, *SB-M*-591, *SB-K*-637, *VS-M*-142, *VS-K*-118, *KS*-135)
-- मुञ्चतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-9, *TB*-7, *AV*-17, *SB-M*-1, *SB-K*-1, *VS-M*-5, *VS-K*-3, *KS*-6)
-</details>
-
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
 - माता᳓ (*MS*-26/61, *TS*-17/44, *RV*-63/165, *TB*-15/28, *TK*-2, *AV*-36/77, *SB-M*-34/79, *SB-K*-35/72, *VS-M*-12/34, *VS-K*-14/38)
@@ -347,7 +324,8 @@ let all the gods, in agreement with the seasons, Prajāpati [and] Viśvakarman, 
 - अग्नि᳓म् (*MS*-307/1297, *TS*-293/1194, *RV*-287/856, *TB*-133/520, *TK*-34/105, *AV*-67/419, *SB-M*-424/2495, *SB-K*-379/2289, *VS-M*-71/325, *VS-K*-66/349)
 - स्वे᳓ (*MS*-22/260, *TS*-35/250, *RV*-32/227, *TB*-1/80, *TK*-1/16, *AV*-7/149, *SB-M*-17/306, *SB-K*-27/301, *VS-M*-6/67, *VS-K*-6/72)
 - यो᳓नाः (*MS*-8/45, *TS*-0/18, *RV*-0/45, *TB*-0/7, *TK*-0/1, *AV*-0/10, *SB-M*-0/73, *SB-K*-0/70, *VS-M*-0/11, *VS-K*-0/16)
-- अभारुखा᳓ (अनाम्नातम् (अनुमानम्))
+- अभाः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *VS-M*-1, *MS*-1)
+- उखा᳓ (*TS*-20/40, *VS-M*-5, *MS*-15)
 - ता᳓म् (*MS*-179/5550, *TS*-104/4761, *RV*-32/3136, *TB*-46/2709, *TK*-3/363, *AV*-149/3165, *SB-M*-405/20457, *SB-K*-394/20018, *VS-M*-15/780, *VS-K*-9/660)
 - वि᳓श्वे (*MS*-70/301, *TS*-84/283, *RV*-186/1116, *TB*-30/125, *TK*-6/124, *AV*-77/353, *SB-M*-85/248, *SB-K*-74/219, *VS-M*-56/225, *VS-K*-47/224)
 - देवाः᳓ (*MS*-453/1216, *TS*-376/1023, *RV*-238/1342, *TB*-202/582, *TK*-12/32, *AV*-283/707, *SB-M*-1032/2031, *SB-K*-984/1945, *VS-M*-108/528, *VS-K*-101/523)
@@ -471,11 +449,8 @@ let all the gods, in agreement with the seasons, Prajāpati [and] Viśvakarman, 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-य᳓दस्य᳓ पारे᳓ र᳓जसश्शुक्र᳓ञ्ज्यो᳓तिर᳓जायत ।  
-त᳓न्नᳶ पर्षद᳓ति द्वि᳓षो᳓ऽग्ने वैश्वानर स्वा᳓हा ।
-</details>
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam/06_yadasya_pAre_rajasashshukranjyotirajAyat.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam/06_yadasya_pAre_rajasashshukranjyotirajAyat.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -531,42 +506,11 @@ O Agni Vaiśvanara, hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam/07_namassu_te_nirRte.md">
+</div>
 
-न᳓मस्सु᳓ ते निरृते विश्वरूपे [19]  अयस्म᳓यव्ँवि᳓ चृता बन्ध᳓मेत᳓म् ।  
-यमे᳓न त्वय्ँ᳓यम्या᳙ सव्ँविदानो᳓त्तम᳓न्ना᳓कम᳓धि रोहयेम᳓म् ।  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to thee, O Nirrti of every form [2],  
-Loosen ye this bond made of iron;
-  
-Do thou in accord with Yama and Yami  
-Mount this highest vault.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नम॒स्सु ते॑ निर्ऋते विश्वरूपे [19]  अ॒य॒स्मयव्ँ॒वि चृ॑ता ब॒न्धमे॒तम् ।  
-य॒मेन॒ त्वय्ँय॒म्या॑ सव्ँविदा॒नोत्त॒मन्नाक॒मधि॑ रोहये॒मम् ।  
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । स्विति॑ । ते॒ । नि॒र्॒ऋ॒त॒ इति॑ निः-ऋ॒ते॒ । वि॒श्व॒रू॒प॒ इति॑ विश्व-रू॒पे॒ । अ॒य॒स्मय॑म् । वीति॑ । चृ॒त॒ । ब॒न्धम् । ए॒तम् ॥ य॒मेन॑ । त्वम् । य॒म्या॑ । सव्ँ॒वि॒दा॒नेति॑ सम्-वि॒दा॒ना । उ॒त्त॒ममित्यु॑त्-त॒मम् । नाक॑म् । अधीति॑ । रो॒ह॒य॒ । इ॒मम् ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-हे निर्ऋते दक्षिणपश्चिममध्यमस्थितावान्तरदिगभिमा-निनि देवते विश्वरूपे बहुविधरूपयुक्ते ते तुभ्यं नमोऽस्तु ।   अयस्मयं लोहनिर्मितं शृङ्खलावद्दृढमेतं बन्धं स्वर्गप्राप्तिप्रतिबन्धकमिमं पाप्मानं विचृत विनाशय।   ततस्त्वं यमेनाग्निना यम्या पृथिव्या च संविदानैकगत्यं गता सतीमं यजमानमुत्तमं नाकं सर्वसुखोपेतं दुःखमात्ररहितं स्वर्गमधिरोहय प्रापय ।  
-अत्रोदाहृते सूत्रे या इष्टका अभिहितास्ता विधत्ते— “नैर्ऋतिः कृष्णास्रिस्रस्तुषपक्वा भवन्ति निर्ऋत्यै वा एतद्भागधेयं यत्तुषा निर्ऋत्यै रूपं कृष्णँ रूपेणैव निर्ऋतिं निरवदयते” [सं. का. ५ प्र. २ अ. ४] इति ।  
-निर्ऋतिर्देवता यासामिष्टकानां ता नैर्ऋत्यः ।   तुषा इति यत्तदेतन्निर्ऋते राक्षसदेवताया भागधेयम् ।   अत एवैष्टिकप्रकरणे रक्षसां भागोऽसीति तुषोपवापमन्त्र आम्नातः ।   रूपं च निर्ऋतिदेवतायाः कृष्णम् ।   अतस्तदानुकूल्पायेष्टकास्तुषपक्वाः कृष्णवर्णाश्च कुर्युः ।   तथा सत्यनुरूपेणैव भागेन निर्ऋतिं निरवदयते निःसारित-वान्भवति ।  
-दक्षिणपश्चिमावान्तरदिशमङ्गुल्या निर्दिश्य विधत्ते— “इमां दिशं यन्त्येषा वै निर्ऋत्यै दिक्स्वायामेव दिशि निर्ऋतिं निरवदयते” (सं. का. ५ प्र. २ अ. ४) इति।  
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam/07_namassu_te_nirRte.md">
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -577,7 +521,7 @@ Mount this highest vault.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ यत्ते देवी</summary>
 
 य᳓त्ते देवी᳓ नि᳓रृतिरा बब᳓न्ध दा᳓म ग्रीवा᳓स्वविचर्त्य᳓म् ।  
 इद᳓न्ते त᳓द्वि᳓ ष्याम्या᳓युषो न᳓ म᳓ध्याद᳓था जीवᳶ᳓ पितु᳓मद्धि प्र᳓मुक्तः ।  
@@ -617,37 +561,11 @@ This I loosen for thee as from the middle of life; Then living, let loose, do th
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam/09_yasyAste_asyA_krUra.md">
+</div>
 
-य᳓स्यास्ते अस्याᳵ᳓ क्रूर᳓ आस᳓ञ्जुहो᳓म्येषा᳓म्बन्धा᳓नामवस᳓र्जनाय ।  
-भू᳓मिरि᳓ति त्वा ज᳓ना विदु᳓र्नि᳓रृतिः᳓ [20]  इ᳓ति त्वाह᳓म्प᳓रि वेद विश्व᳓तः ।  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Thee in whose cruel mouth here I make offering, For the loosening of these bonds,  
-As 'earth' men know thee,  
-As 'Nirrti' [3], I know thee on every side.
-</details>
-
-<details><summary>मूलम्</summary>
-
-यस्या॑स्ते अ॒स्याᳵ क्रू॒र आ॒सञ्जु॒होम्ये॒षाम्ब॒न्धाना॑मव॒सर्ज॑नाय ।  
-भूमि॒रिति॑ त्वा॒ जना॑ वि॒दुर्निर्ऋ॑तिः [20]  इति॑ त्वा॒हम्परि॑ वेद वि॒श्वतः॑ ।  
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-यस्याः॑ । ते॒ । अ॒स्याः । क्रू॒रे । आ॒सन् । जु॒होमि॑ । ए॒षाम् । ब॒न्धाना॑म् । अ॒व॒सर्ज॑ना॒येत्य॑व-सर्ज॑नाय ॥ भूमिः॑ । इति॑ । त्वा॒ । जनाः॑ । वि॒दुः । निर्ऋ॑ति॒रिति॒ निः-ऋ॒तिः॒ । इति॑ । त्वा॒ । अ॒हम् । परीति॑ । वे॒द॒ । वि॒श्वतः॑ ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-हे निर्ऋते यस्यास्ते तवास्याः क्रूर आसन्नुग्ररूप आस्ये जुहोमि आहुतिवदिष्टकामुपदधामि ।   किभर्थम् ।   एषां बन्धानामवसर्जनाय यजमान-स्य परलोकप्राप्तिप्रतिबन्धकानामेषां पाप्मनां विनाशाय ।   यस्यास्ते तव मुखे प्रदररूप इरिणरूपे वाऽहमिष्टकामुपदधामि त्वा तादृशीं त्वां जना जन्तुमात्ररूपाः शास्त्रासं-स्काररहिता भूमिरिति विदुर्न तु निर्ऋतिर्देवीति ।   अहं तु शास्त्राभिज्ञतया त्वां विश्वतः सर्वतः सर्वथा निर्ऋतिर्देवीत्येव परिवेद सम्यग्जानामि ।   तत्र तावान्नीर्ऋ-तिरित्येतद्देवतानामधेयम् ।   अवयवार्थश्चैवं व्युत्पादनीयः—सर्वदेवसाधारणाद्देवय जनान्निष्कृष्य स्वकृते प्रदरादावृतिः प्राप्तिर्यस्याः सा निर्ऋतिः ।   तदिदं प्रकारद्वयम-भिप्रेत्य विश्वत इत्युक्तम् ।  
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam/09_yasyAste_asyA_krUra.md">
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -657,7 +575,7 @@ As 'Nirrti' [3], I know thee on every side.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ असुन्वन्तमयजमानमिच्छ</summary>
 
 अ᳓सुन्वन्तम᳓यजमानमिच्छ स्तेन᳓स्येत्या᳓न्त᳓स्करस्या᳓न्वेषि ।  
 अन्य᳓मस्म᳓दिच्छ सा᳓ त इत्या᳓ न᳓मो देवि निरृते तु᳓भ्यमस्तु ।
@@ -738,8 +656,8 @@ Seek another than us; that is your path; homage, o goddess Nirṛti, be to you!
 - ते (अनुदात्तम्, पा॰ ८.१.१८, *MS*-668, *TS*-541, *RV*-1280, *TB*-214, *TK*-37, *AV*-1022, *SB-M*-649, *SB-K*-719, *VS-M*-391, *VS-K*-307)
 - इत्या᳓ (*MS*-2/3, *TS*-1/2, *RV*-1/2, *TB*-1, *SB-M*-19/22, *SB-K*-30/34, *VS-M*-2/3, *VS-K*-1/5)
 - न᳓मः (*Whitney*, *MS*-286/313, *TS*-291/315, *RV*-49/182, *TB*-47/60, *TK*-4, *AV*-230/248, *SB-M*-102/105, *SB-K*-100/102, *VS-M*-235/244, *VS-K*-147/168)
-- दे᳓वि (*MS*-0/16, *TS*-1/10, *RV*-2/6, *TB*-0/2, *AV*-0/1, *SB-M*-1/11, *SB-K*-2/12, *VS-M*-1/8, *VS-K*-0/8)
-- निः-ऋते (समानान्तर-पाठः (TS), *MS*-2, *TS*-2, *RV*-6, *TB*-1, *AV*-4, *SB-M*-4, *SB-K*-4, *VS-M*-3, *VS-K*-3)
+- देवि (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-0/16, *TS*-1/10, *RV*-2/6, *TB*-0/2, *AV*-0/1, *SB-M*-1/11, *SB-K*-2/12, *VS-M*-1/8, *VS-K*-0/8)
+- निः-ऋते (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, समानान्तर-पाठः (TS), *MS*-2, *TS*-2, *RV*-6, *TB*-1, *AV*-4, *SB-M*-4, *SB-K*-4, *VS-M*-3, *VS-K*-3)
 - तु᳓भ्यम् (*MS*-14/382, *TS*-11/313, *RV*-93/1488, *TB*-10/152, *TK*-2/39, *AV*-37/628, *SB-M*-17/387, *SB-K*-16/387, *VS-M*-9/216, *VS-K*-10/180)
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-111, *TS*-65, *RV*-170, *TB*-40, *TK*-3, *AV*-211, *SB-M*-54, *SB-K*-62, *VS-M*-60, *VS-K*-39)
 </details>
@@ -857,47 +775,11 @@ Seek another than us; that is your path; homage, o goddess Nirṛti, be to you!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam/11_devImahannirRtiv.NvandamAna.md">
+</div>
 
-देवी᳓मह᳓न्नि᳓रृतिव्ँव᳓न्दमानᳶ पिते᳓व पुत्र᳓न्दसये व᳓चोभिः ।  
-वि᳓श्वस्य या᳓ जा᳓यमानस्य वे᳓द शि᳓रश्शिरᳶ प्र᳓ति सूरी᳓ वि᳓ चष्टे ।  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Praising Nirrti, the goddess,  
-Like a father his son, I weary her with my words; She who knoweth all that is born,  
-Discerneth, the lady, every head.
-</details>
-
-<details><summary>मूलम्</summary>
-
-दे॒वीम॒हन्निर्ऋ॑तिव्ँ॒वन्द॑मानᳶ पि॒तेव॑ पु॒त्रन्द॑सये॒ वचो॑भिः ।  
-विश्व॑स्य॒ या जाय॑मानस्य॒ वेद॒ शिर॑श्शिर॒ᳶ प्रति॑ सू॒री वि च॑ष्टे ।  
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-दे॒वीम् । अ॒हम् । निर्ऋ॑ति॒मिति॒ निः-ऋ॒ति॒म् । वन्द॑मानः । पि॒ता । इ॒व॒ । पु॒त्रम् । द॒स॒ये॒ । वचो॑भि॒रिति॒ वचः॑-भिः॒ ॥ विश्व॑स्य । या । जाय॑मानस्य । वेद॑ । शिर॑श्शिर॒ इति॒ शिरः॑-शि॒रः॒ । प्रतीति॑ । सू॒री । वीति॑ । च॒ष्टे॒ ॥
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-देवीं निर्ऋतिं वन्दमानोऽहं वचोभिः स्तुतिरूपैर्वाक्यैर्दसय   १९०१ उपक्षीणां स्वाधीनां करोमि ।   तत्र दृष्टान्तः—यथा लोके पिता पुत्रं दुःशीलं बालं हे तात हे वत्सेत्यादिभिरुपलालनवचनैः स्वाधीनं करोति तद्वत् ।   या सूरी विदुषी निर्ऋतिर्जायमानस्य विश्वस्य सर्वस्य स्तेनतस्करादेः शिरःशिरः प्रति हस्तेनैकैकं शिरः प्रतिगृह्य वेद त्दीयमपराधं जानामीति विचष्टे विशेषेण कथयति तादृशीं निर्ऋतिं देवीं वन्दमान इति पूर्वत्रान्वयः ।  
-एतैर्मन्त्रैः साध्यमिष्टकोपधानं विधत्ते— “स्वकृत इरिण उप दधाति प्रदरे वैतद्वै निर्ऋत्या आयतनंँ स्व एवाऽऽयतने निर्ऋतिं निरवदयते” [सं. का. ५ प्र. २ अ. ४] इति ।  
-स्वकृतं स्वयमेव निष्पन्नं न तु देशान्तरादानीय चयनस्थान इव प्रक्षिप्तं, तादृश इरिण ऊपरे वा प्रदरे भूछिद्रे वा कृष्णस्तिस्र इष्टका उपदध्यात् ।   एतदुभयमेव निर्ऋत्या आयतनं स्थानमतिस्पष्टमिति यद्यत्रेष्टक्रोपधानं क्रियते तदा स्वीय एव स्थाने तां निर्ऋतिं निरवदयते देवयजनान्निष्कृष्येमामव स्थापयति ।  
-“शिक्योपरि जालमूलभागं परित्यज्य पाशरूपमग्रभागममिलक्ष्यावस्थितो यो देशस्तं देशमिष्टकोपधानस्य विधत्ते— “शिक्यमभ्युप दधाति नैर्ऋतो वै पाशः साक्षादेवैनं निर्ऋतिपाशा-न्मुञ्चति” [सं. का. ५ प्र. २ अ. ४] इति।  
-“शिक्यमभिलक्ष्य तत्पाशभागमभिलक्ष्यावस्थितो यो देशस्तत्रोपदध्यादि-त्यर्थः ।   साक्षाद्विलम्बमन्तरेण ।   एनं यजमानम् ।  
-इष्टकानां संख्यां विधत्ते— “तिस्र उप दधाति त्रेधाविहितो वै पुरुषो यानानेव पुरुषस्तस्मान्निर्ऋति-मव यजते” (सं. का. ५ प्र. २ अ. ४) इति ।  
-शरीरस्योर्ध्वाधोमध्यभागैः पुरुषस्त्रेधाविहितस्तादृशात्पुरुषादादाय त्रिसंख्या निर्ऋतिमवयजते विनाशयति ।  
-यदुक्तं सूत्रकारेण “पराचीरसंस्पृष्टा दक्षिणापवर्गम्” इति ।   तदिदं विधत्ते—  १९०२ “पराचीरुप दधाति पराचीमेवास्मान्निर्ऋतिं प्रणुदते” (सं. का. ५ प्र. २ अ. ४) इति।  
-दक्षिणामुखः पुरुष एकामुपधाय ततो दक्षिणतो द्वितीयां ततोऽपि दक्षिण-तस्तृतीयामुपदध्यात्तदिदं पराक्त्वम् ।   एवं सत्यस्माद्देवयजनाद्यजमानाद्वा पराङ्मुखीं कृत्वा निर्ऋतिं निःसारयति ।  
-उपधाधादूर्ध्वं देवयजनं प्रत्यागमनं विधत्ते— “अप्रतीक्षमा यन्ति निर्ऋत्या अन्तर्हित्यै” [सं. का. ५ प्र. २ अ. ४] इति।  
-अप्रतीक्षं पृष्ठतो दृष्टिमकृत्वेत्यर्थः ।   तच्च निर्ऋत्या अन्तर्धानाय दर्शना-भावाय भवति।  
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam/11_devImahannirRtiv.NvandamAna.md">
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -907,7 +789,7 @@ Discerneth, the lady, every head.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ निवेशनस्सङ्गमनो</summary>
 
 निवे᳓शनस्सङ्ग᳓मनो व᳓सूनाव्ँवि᳓श्वा रूपा᳓भि᳓ चष्टे᳓ [21] श᳓चीभिः ।  
 देव᳓ इव सविता᳓ सत्य᳓धर्मे᳓न्द्रो न᳓ तस्थौ समरे᳓ पथीना᳓म् ।
@@ -1148,11 +1030,8 @@ like god Savitṛ of true ordinances, like Indra, he stood at the meeting of the
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-सव्ँ᳓वरत्रा᳓ दधातन नि᳓राहावा᳓न्कृणोतन ।  
-सिञ्चा᳓महा अवट᳓मुद्रि᳓णव्ँवयव्ँ᳓वि᳓श्वा᳓हा᳓दस्तम᳓क्षितम् ।
-</details>
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam/13_sav.NvaratrA_dadhAtana_nirAhAvAnkRNotana.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam/13_sav.NvaratrA_dadhAtana_nirAhAvAnkRNotana.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -1191,10 +1070,10 @@ Let us draw from the water-bearing well, ever unfailing, unexhausted!
 
 - स᳓म् (*MS*-668, *TS*-547, *RV*-608, *TB*-367, *TK*-14, *AV*-562, *SB-M*-1536, *SB-K*-1517, *VS-M*-187, *VS-K*-144)
 - वरत्रा᳓न् (*TS*-0/1, *RV*-0/4, *AV*-0/3)
-- दधातन (*MS*-4, *TS*-5, *RV*-10, *AV*-2, *VS-M*-4, *VS-K*-4)
+- दधातन (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-4, *TS*-5, *RV*-10, *AV*-2, *VS-M*-4, *VS-K*-4)
 - निः᳓ (*MS*-282, *TS*-292, *RV*-113, *TB*-152, *TK*-12, *AV*-144, *SB-M*-340, *SB-K*-325, *VS-M*-22, *VS-K*-16)
 - आ-हाव᳓म् (*TS*-0/1, *RV*-1/4)
-- कृणोतन (*TS*-1, *RV*-4)
+- कृणोतन (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-4)
 - सिञ्चा᳓महै (*TS*-1, *RV*-1)
 - अवत᳓म् (*RV*-11/18, *AV*-0/1, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-2, *VS-K*-2)
 - वय᳓म् (*MS*-120/641, *TS*-88/565, *RV*-297/1308, *TB*-54/270, *TK*-6/66, *AV*-196/1252, *SB-M*-112/723, *SB-K*-104/728, *VS-M*-67/315, *VS-K*-53/274)
@@ -1226,7 +1105,7 @@ Let us draw from the water-bearing well, ever unfailing, unexhausted!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ निष्कृताहावमवटँ</summary>
 
 नि᳓ष्कृताहावमवटँ᳓ सुवरत्रँ᳓ सुषेचन᳓म् ।  
 उद्रि᳓णँ सिञ्चे अ᳓क्षितम् ।
@@ -1828,7 +1707,7 @@ Die es verstehen, spannen die Stränge an und legen die Joche gesondert auf, die
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० युनक्त सीरा</summary>
 
 युन᳓क्त सी᳓रा वि᳓ युगा᳓ तनोत कृते᳓ यो᳓नौ वपतेह᳓ [22]  बी᳓जम् ।  
 गिरा᳓ च श्रुष्टि᳓स्स᳓भरा अ᳓सन्नो ने᳓दीय इ᳓त्सृण्या᳙ पक्व᳓मा᳓यत् ।
@@ -2026,7 +1905,7 @@ And by our song may there be hearing, full of yield for us; nearer indeed let th
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ लाङ्गलम्पवीरवँ</summary>
 
 ला᳓ङ्गलम्प᳓वीरवँ सुशे᳓वँ सुमति᳓त्सरु ।  
 उ᳓दि᳓त्कृषति गा᳓म᳓विम्प्रफर्व्य᳙ञ्च पी᳓वरीम् ।  
@@ -2070,7 +1949,7 @@ A chariot support with a platform.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ शुनन्न फाला</summary>
 
 शुन᳓न्नᳶ फा᳓ला वि᳓ तुदन्तु भू᳓मिँ शुन᳓ङ्कीना᳓शा अभि᳓ यन्तु वाहा᳓न् ।  
 शुन᳓म्पर्ज᳓न्यो म᳓धुना प᳓योभिश्शु᳓नासीरा शुन᳓मस्मा᳓सु धत्तम् ।
@@ -2398,7 +2277,7 @@ Zum Gedeihn möge die Pflugschar das Land durchpflügen, zum Gedeihen die Pfllig
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ कामङ्कामदुघे</summary>
 
 का᳓मङ्कामदुघे धुक्ष्व मित्रा᳓य व᳓रुणाय च ।  
 इ᳓न्द्रायाग्न᳓ये पूष्ण᳓ ओ᳓षधीभ्यᳶ प्रजा᳓भ्यः ।
@@ -2441,7 +2320,7 @@ To the plants, and to offspring.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ घृतेन सीता</summary>
 
 घृते᳓न सी᳓ता म᳓धुना स᳓मक्ता वि᳓श्वैर्देवै᳓र᳓नुमता मरु᳓द्भिः ।  
 ऊ᳓र्जस्वती प᳓यसा पि᳓न्वमानास्मा᳓न्त्सीते प᳓यसाभ्या᳓ववृत्स्व ॥ [23]
@@ -2532,7 +2411,7 @@ swelling with honey, with milk, a share of nourishment, turn toward us, o furrow
 - प᳓यसा (*TS*-18/63, *RV*-29/97, *TB*-18/73, *AV*-22/64, *SB-M*-32/133, *SB-K*-31/139, *VS-M*-14/55, *VS-K*-13/43, *KS*-10/49)
 - अभि᳓ (*TS*-345, *RV*-754, *TB*-262, *TK*-15, *AV*-269, *SB-M*-606, *SB-K*-595, *VS-M*-97, *VS-K*-111, *KS*-76)
 - आ᳓ (*TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-464, *VS-K*-414, *KS*-316)
-- ववृत्स्व (*RV*-9, *TK*-1, *AV*-1, *SB-K*-2, *VS-M*-1, *VS-K*-1)
+- ववृत्स्व (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-9, *TK*-1, *AV*-1, *SB-K*-2, *VS-M*-1, *VS-K*-1)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
@@ -2555,7 +2434,7 @@ swelling with honey, with milk, a share of nourishment, turn toward us, o furrow
 - प᳓यसा (*MS*-34/138, *TS*-18/63, *RV*-29/97, *TB*-18/73, *AV*-22/64, *SB-M*-32/133, *SB-K*-31/139, *VS-M*-14/55, *VS-K*-13/43)
 - अभि (गतिर्गतौ पा॰ ८.१.७०, *TB*-38, *TK*-9, *AV*-3, *SB-M*-549, *SB-K*-502, *VS-K*-2, *MS*-215)
 - आ᳓ (*MS*-1274, *TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-464, *VS-K*-414)
-- ववृत्स्व (*RV*-9, *TK*-1, *AV*-1, *SB-K*-2, *VS-M*-1, *VS-K*-1, *MS*-1)
+- ववृत्स्व (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-9, *TK*-1, *AV*-1, *SB-K*-2, *VS-M*-1, *VS-K*-1, *MS*-1)
 </details>
 
 <details><summary>उवट-टीका</summary>

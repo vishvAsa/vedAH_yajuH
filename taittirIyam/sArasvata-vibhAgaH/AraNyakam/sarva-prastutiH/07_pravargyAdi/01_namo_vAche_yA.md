@@ -24,7 +24,7 @@ title = "०१ नमो॑ वा॒चे"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ नमो वाचे</summary>
 
 न᳓मो वाचे᳓ या᳓ चोदिता᳓ या᳓ चा᳓नुदिता  
 त᳓स्यै वाचे᳓ न᳓मो
@@ -69,7 +69,7 @@ title = "०१ नमो॑ वा॒चे"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ नमो वाचे</summary>
 
 न᳓मो वाचे᳓
 </details>
@@ -92,7 +92,7 @@ salutation to the speech,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ नमो वाचस्पतये</summary>
 
 न᳓मो वाच᳓स्प᳓तये
 </details>
@@ -126,7 +126,7 @@ salutation to the lord of the speech (Vācaspati);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ नम ऋषिभ्यो</summary>
 
 न᳓म ऋ᳓षिभ्यो मन्त्रकृ᳓द्भ्यो म᳓न्त्रपतिभ्यो
 </details>
@@ -170,7 +170,7 @@ salutation to the seers, the makers of the Mantras, the lords of the Mantras;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ मा माम्</summary>
 
 मा᳓ मा᳓म् ऋ᳓षयो मन्त्रकृ᳓तो मन्त्र-प᳓तयः **प᳓रादुर्**
 </details>
@@ -209,7 +209,7 @@ may not the seers, the makers of the Mantras, the lords of the Mantras disobey m
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ मा ऽहम्</summary>
 
 मा᳓ ऽह᳓म् ऋ᳓षीन् मन्त्रकृ᳓तो मन्त्र-प᳓तीन् प᳓रादाम्
 </details>
@@ -251,7 +251,7 @@ may I not disobey the seers, the makers of the Mantras, the lords of the Mantras
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (1/8 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ वैश्वदेवीव्ँ (1/8 व्यत्यस्त-स्वराः)</summary>
 
 वैश्वदेवीव्ँ᳓ [[वा᳓चमुद्यासँ|वा᳓चमु᳓द्यासँ]]
 शिवा᳓म् अ᳓दस् तां जु᳓ष्टान् देवे᳓भ्यः
@@ -306,7 +306,7 @@ may I not disobey the seers, the makers of the Mantras, the lords of the Mantras
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ शर्म मे</summary>
 
 श᳓र्म मे द्यौ᳓श्, श᳓र्म पृथिवी᳓, श᳓र्म वि᳓श्वम् इदं᳓ ज᳓गत् ।  
 श᳓र्म चन्द्र᳓श् च सू᳓र्यश् च,  
@@ -365,7 +365,7 @@ may I not disobey the seers, the makers of the Mantras, the lords of the Mantras
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ भूतव्ँ वदिष्ये,</summary>
 
 भूतव्ँ᳓ वदिष्ये, भु᳓वनव्ँ वदिष्ये,  
 ते᳓जो वदिष्ये, य᳓शो वदिष्ये,  
@@ -414,7 +414,7 @@ may I not disobey the seers, the makers of the Mantras, the lords of the Mantras
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० तस्मा अहम्</summary>
 
 त᳓स्मा अह᳓म् इद᳓म् उपस्त᳓रणम् **उ᳓पस्तृण**
 </details>
@@ -455,7 +455,7 @@ may I not disobey the seers, the makers of the Mantras, the lords of the Mantras
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ उपस्तरणं मे</summary>
 
 उपस्त᳓रणं मे प्रजा᳓यै पशूनां᳓ **भूयाद्**  
 उपस्त᳓रणम् अहं᳓ प्रजा᳓यै पशूनां᳓ **भूयासं**
@@ -506,7 +506,7 @@ may there be bed (shelter) for my offspring, cattle; may I become bed (shelter) 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ प्राणापानौ</summary>
 
 प्रा᳓णापानौ मृत्यो᳓र् मा **पातं**
 </details>
@@ -542,7 +542,7 @@ may there be bed (shelter) for my offspring, cattle; may I become bed (shelter) 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ प्राणापानौ मा</summary>
 
 प्रा᳓णापानौ मा᳓ **मा हासिष्टं**
 </details>
@@ -693,7 +693,7 @@ may the gods protect me as such, may the fathers also please me for the sake of 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (2/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ ओम् (2/4 व्यत्यस्त-स्वराः)</summary>
 
 ओं᳓ [[शा᳓न्तिश्शा᳓न्तिश्शा᳓न्तिः|शा᳓न्तिश्शान्तिश्शान्तिः]] ॥
 </details>
