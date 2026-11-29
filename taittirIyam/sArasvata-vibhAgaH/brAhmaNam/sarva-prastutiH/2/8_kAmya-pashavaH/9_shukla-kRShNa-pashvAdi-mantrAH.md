@@ -1962,7 +1962,7 @@ ráṇāya ← ráṇa- (nominal stem)
 - दधातन
 - महे᳓
 - र᳓णाय
-- च᳓क्षमे (मूल-पाठः)
+- च᳓क्षसे (*RV*-20, *TS*-10, काठके च᳓क्षमे लिपिदोषः)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

@@ -945,30 +945,6 @@ várivaḥ ← várivas- (nominal stem)
 इन्द्रः॑ । पु॒रस्ता॑त् । उ॒त । म॒ध्य॒तः । नः॒ । सखा॑ । सखि॑ऽभ्यः । वरि॑वः । कृ॒णो॒तु॒ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-(Non-differing pada-s from the almost identical RV-10.42.11)
-
-- बृ᳓हस्-प᳓तिः
-- नः
-- प᳓रि
-- पातु
-- पश्चा᳓त्
-- उत᳓
-- उ᳓त्-तरस्मात्
-- अ᳓ध (*MS*-10, *TS*-8/9, *RV*-195, *TB*-4/5, *TK*-1, *AV*-39, *SB-M*-3/7, *SB-K*-4/9, *VS-M*-11, *VS-K*-15/19)
-- राघायोः᳓ (मूल-पाठः)
-- इ᳓न्द्रः
-- पुर᳓स्तात्
-- उत᳓
-- मध्यतः᳓
-- नः
-- स᳓खा
-- स᳓खिभ्यः
-- व᳓रिवः
-- कृणोतु
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *bṛhaspatir* ← *bṛhaspatiḥ* ← *bṛhaspati*

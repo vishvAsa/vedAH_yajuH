@@ -999,7 +999,7 @@ nemíḥ ← nemí- (nominal stem)
 - नेमिः᳓
 - चक्र᳓म्
 - इव
-- आ-भुवत् (मूल-पाठः)
+- अभुवत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-1, ऋग्वेदे अभवत्)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
