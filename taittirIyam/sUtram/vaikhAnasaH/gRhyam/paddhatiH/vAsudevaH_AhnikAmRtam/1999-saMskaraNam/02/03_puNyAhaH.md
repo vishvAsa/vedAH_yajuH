@@ -455,8 +455,14 @@ Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the f
 हि᳓रण्य-वर्णा **अ᳓तृपय्ँ** यदा᳓ वः ।
 </div>
 
-आपोहिष्ठामयोभुव-------यथाचनः। 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/01_Apo_hi.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/02_yo_vaH.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/03_tasmA_araM.md">
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:०१|०२|०३)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/5/6/01_kumbheShTakA">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ दिवि श्रयस्व</summary>
@@ -665,8 +671,8 @@ Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the f
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ राजा\ त्वा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/01_agnaye_hiraNyam">
 </div>
 
-तेनामृतत्वमश्याम्, वयोदात्रे मयो मह्यमस्तु प्रतिग्रहीत्रे क इदं कस्मा अदात्। कामः कामाय कामोदाता, कामः प्रतिग्रहीता, कामँ समुद्रमाविश, कामेनत्वा प्रतिगृह्लामि, कामैतत्ते, एषा ते कामदक्षिणा उत्तानस्वाङ्गीरसः प्रतिगृह्लातु॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+</div>
 
 अस्मिन् गृहे सर्वारिष्ट शान्तिर् अस्तु॥ शुभगं शुभम्॥ 
 

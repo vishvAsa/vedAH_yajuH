@@ -2590,7 +2590,7 @@ vanate ← √vanⁱ- (root)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.6.1)
 
 - अग्निः᳓
 - तिग्मे᳓न

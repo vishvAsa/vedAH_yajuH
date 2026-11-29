@@ -620,7 +620,7 @@ be auspicious to us today!
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-1.3.7)
 
 - भ᳓वतम्
 - नः

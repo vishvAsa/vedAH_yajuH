@@ -86,7 +86,7 @@ by him may we fly to the summit of the ruddy one, ascending light in the highest
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.7.13)
 
 - अग्नि᳓म्
 - युनज्मि
@@ -296,7 +296,7 @@ with both may we fly to the world of the virtuous, whither went the ancient sage
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.7.13)
 
 - इमौ᳓
 - ते
@@ -670,7 +670,7 @@ seizing the firmament in the world of the well-done, on the third back, upon the
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.7.13)
 
 - त᳓म्
 - प᳓त्नीभिः
@@ -1500,7 +1500,7 @@ Then (he chants), "This is thy seasonal source (womb), born from which you shone
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-3.14)
 
 - अय᳓म्
 - ते
@@ -1522,7 +1522,7 @@ Then (he chants), "This is thy seasonal source (womb), born from which you shone
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-3.14)
 
 - अय᳓म्
 - ते
@@ -1587,7 +1587,7 @@ Then (he chants), "This is thy seasonal source (womb), born from which you shone
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-3.14)
 
 - अय᳓म्
 - ते

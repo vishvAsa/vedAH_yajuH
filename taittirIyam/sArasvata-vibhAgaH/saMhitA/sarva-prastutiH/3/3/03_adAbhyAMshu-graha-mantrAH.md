@@ -981,7 +981,7 @@ nemíḥ ← nemí- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-3.3.3)
 
 - दधन्वे᳓
 - वा

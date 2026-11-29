@@ -1303,7 +1303,7 @@ vihváyāmahe ← √hvā- (root)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-K)
+(Non-differing pada-s from the almost identical VS-K-12.42)
 
 - ऊर्ध्वः᳓
 - ऊ

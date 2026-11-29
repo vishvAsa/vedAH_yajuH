@@ -149,7 +149,7 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-13.3)
 
 - ब्र᳓ह्म
 - जज्ञान᳓म्

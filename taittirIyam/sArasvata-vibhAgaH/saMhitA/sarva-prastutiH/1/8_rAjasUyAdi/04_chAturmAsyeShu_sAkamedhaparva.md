@@ -178,7 +178,7 @@ Let us two barter, as it were for a price, refreshment and nourishment, O Śatak
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-1.8.4)
 
 - पूर्णा᳓
 - दर्वे (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *AV*-1, *KS*-1)
@@ -199,7 +199,7 @@ Let us two barter, as it were for a price, refreshment and nourishment, O Śatak
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-1.8.4)
 
 - पूर्णा᳓
 - दर्वे (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-1, *AV*-1)

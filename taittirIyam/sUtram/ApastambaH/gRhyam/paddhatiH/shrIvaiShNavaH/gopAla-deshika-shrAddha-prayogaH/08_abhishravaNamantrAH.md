@@ -747,7 +747,7 @@ that good arrangement of yours, O Agni, we rekindle you again.
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-1.5.3)
 
 - य᳓त्
 - त्वा
@@ -10922,7 +10922,7 @@ víśvā ← víśva- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-5.20)
 
 - प्र᳓
 - त᳓त्
@@ -13992,15 +13992,14 @@ rátnam ← rátna- (nominal stem)
 त्वम्। सो॒म॒। प्र। चि॒कि॒तः॒। म॒नी॒षा। त्वम्। रजि॑ष्ठम्। अनु॑। ने॒षि॒। पन्था॑म्। तव॑। प्रणी॑ती। प्रनी॒तीति॒ प्रऽनी॑ती। पि॒तरः॑। नः॒। इ॒न्दो॒ऽइति॑ इन्दो। दे॒वेषु॑। रत्न॑म्। अ॒भ॒ज॒न्त॒। धीराः॑। २।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 2/19 व्यत्यस्त-स्वराः)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/18 व्यत्यस्त-स्वराः)</summary>
 
 - त्व᳓म् (*MS*-225/382, *TS*-158/313, *RV*-678/1488, *TB*-83/152, *TK*-10/39, *AV*-336/628, *SB-M*-192/387, *SB-K*-174/387, *VS-M*-111/216, *VS-K*-86/180)
 - सोम (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-45, *TS*-50, *RV*-225, *TB*-24, *AV*-10, *SB-M*-19, *SB-K*-15, *VS-M*-25, *VS-K*-14)
 - प्र᳓-चिकितः (*MS*-1, *TS*-1, *RV*-1, *TB*-1)
 - मनीषाम् → **मनीषा᳓म्** (स्वर-लोपः, *MS*-1/10, *TS*-1/5, *RV*-22/65, *TB*-0/2, *AV*-2/8, *VS-M*-1/6, *VS-K*-1/5)
 - त्व᳓म् (*MS*-225/382, *TS*-158/313, *RV*-678/1488, *TB*-83/152, *TK*-10/39, *AV*-336/628, *SB-M*-192/387, *SB-K*-174/387, *VS-M*-111/216, *VS-K*-86/180)
-- र᳓ज् (मूल-पाठः)
-- इष्टम् → **इष्ट᳓म्** (स्वर-लोपः, *MS*-9/24, *TS*-3/15, *RV*-1/12, *TB*-3/6, *AV*-6/11, *SB-M*-27/55, *SB-K*-21/51, *VS-M*-2/7, *VS-K*-1/5)
+- र᳓जिष्ठम् (*RV*-1, *TS*-1, *VS-M*-1, काठके र᳓जिष्टम्)
 - अ᳓नु (*MS*-350, *TS*-471, *RV*-475, *TB*-221, *TK*-67, *AV*-299, *SB-M*-768, *SB-K*-716, *VS-M*-115, *VS-K*-116)
 - नेषि (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-4, *TS*-3, *RV*-6, *TB*-4, *AV*-2, *SB-M*-1, *SB-K*-2, *VS-M*-2, *VS-K*-1)
 - प᳓न्थाम् (*MS*-18/60, *TS*-12/72, *RV*-31/149, *TB*-2/22, *AV*-23/76, *SB-M*-5/46, *SB-K*-8/52, *VS-M*-7/38, *VS-K*-5/35)
@@ -15550,7 +15549,7 @@ sárvavīram ← sárvavīra- (nominal stem)
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम् - 1/15 व्यत्यस्त-स्वराः)</summary>
 
 - अ᳓ग्नि-स्वात्ताः (*TS*-1, *RV*-1, *TB*-1, *AV*-1, *VS-M*-1, *VS-K*-1, *KS*-2)
-- पितराः (मूल-पाठः)
+- पितरः (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *RV*-50, *VS-M*-10)
 - ए᳓ह᳓ → **एह᳓** (अनेकोदात्त-दोषः पा॰ ६.१.१५८, *Whitney*, *TB*-1, *AV*-1, *VS-K*-1)
 - गछत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *SB-M*-3)
 - स᳓दः-सदः (*TS*-1, *RV*-2, *AV*-2, *VS-M*-1, *VS-K*-1, *KS*-1)
@@ -18789,7 +18788,7 @@ svā́hā ← svā́hā (invariable)
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-2.6.12)
 
 - मा᳓तली
 - क᳓वैः (*TK*-0/1)
@@ -19491,7 +19490,7 @@ yajñé ← yajñá- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-2.6.12)
 
 - अ᳓ङ्गिरोभिः (*TS*-5/34, *RV*-9/40, *TB*-0/10, *TK*-0/3, *AV*-5/27, *SB-M*-0/21, *SB-K*-0/20, *VS-M*-0/4, *VS-K*-0/3, *KS*-0/8)
 - आ᳓
@@ -19504,7 +19503,7 @@ yajñé ← yajñá- (nominal stem)
 - वि᳓वस्वन्तम्
 - हुवे
 - यः᳓
-- पिता (*VS-M*-1, *VS-K*-1, *KS*-1)
+- पिता᳓ (*RV*-50/200, *TS*-40/150, *VS-M*-10/40)
 - ते
 - अस्मि᳓न्
 - यज्ञे᳓

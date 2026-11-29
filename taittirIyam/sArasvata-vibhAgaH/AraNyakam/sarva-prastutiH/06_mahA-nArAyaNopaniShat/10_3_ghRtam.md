@@ -162,7 +162,7 @@ vr̥ṣabha ← vr̥ṣabhá- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-17.88)
 
 - घृत᳓म्
 - मिमिक्षे

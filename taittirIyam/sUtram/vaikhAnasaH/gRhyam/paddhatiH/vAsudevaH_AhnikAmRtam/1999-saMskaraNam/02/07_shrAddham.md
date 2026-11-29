@@ -218,8 +218,8 @@ title = "०७ श्राद्धम्"
 
 मन्त्रः -- 
 
-> अर्चित प्रार्चित प्रियमेधासो अर्चतार्चन्तु पुत्रका उतरन्नधृष्ण्वर्चत। 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/08/069/08_archata_prArchata.md">
+</div>
 
 अक्षतान् समर्पयामि।
 
@@ -349,8 +349,17 @@ title = "०७ श्राद्धम्"
 
 उपवीती - अप उपस्पृश्य 
 
-> अदितेनु मन्यस्व........ प्रसुव। 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/01_adite-nu_manyasva.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/02_anumate-nu_manyasva.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/03_saras-vate-nu_manyasva.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/04_deva_savitaH.md">
+</div>
 
 आज्येन 
 
@@ -386,8 +395,17 @@ title = "०७ श्राद्धम्"
 
 इति वपा होम-स्थले पिष्टस्य "माष-पिष्टमि"ति स्मृत्यां पिष्टस्य "अपूपमि"ति नृ-सिंह-वाजपेये माषापूपस्य शिष्टानुष्ठान-बाहुल्यं प्राचीनावीती, अवसव्यं 
 
-> अदितेनुमन्यस्य......... प्रसुव।
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/01_adite-nu_manyasva.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/02_anumate-nu_manyasva.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/03_saras-vate-nu_manyasva.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/04_deva_savitaH.md">
+</div>
 
 आज्येन 
 
@@ -453,8 +471,8 @@ title = "०७ श्राद्धम्"
 
 अग्नये कव्यवाहनायेत्यादि व्याहृति पर्यन्तं प्रतिमन्त्रम् अभिघार्य गृहीत्वा जुहुयात्। उपवीती, व्याहृतीः।
 
-> अदितेन्वमग्ग्स्थाः.......... प्रासावीः। 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/12_adite-nvama.NsthAH_anumate-nvama.NsthAH.md">
+</div>
 
 इति अपसव्यं परिषिच्य, उपवीती अप उपस्पृश्य।
 
@@ -931,8 +949,17 @@ Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the f
 
 इति सङ्कल्प्य अप उपस्पृश्य। 
 
-> अदितेनुमन्यस्व...... प्रसुव। 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/01_adite-nu_manyasva.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/02_anumate-nu_manyasva.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/03_saras-vate-nu_manyasva.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/04_deva_savitaH.md">
+</div>
 
 आज्येन यदस्य कर्मण इत्यादि अन्त-होमं कुर्यात्। अत्र विशेषः, "अग्निर् भुक्तमि"ति स्थले अग्निर् भुक्तं, अग्निर् जीर्णं विना प्राचीनावीती।
 

@@ -1758,7 +1758,7 @@ I considered myself a partaker of nectar then, when I satisfied you, the golden-
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.6.1)
 
 - आ᳓त्
 - इ᳓त्
@@ -1964,7 +1964,7 @@ ráṇāya ← ráṇa- (nominal stem)
 - दधातन
 - महे᳓
 - र᳓णाय
-- च᳓क्षमे (मूल-पाठः)
+- च᳓क्षसे (*RV*-20, *TS*-10, काठके च᳓क्षमे लिपिदोषः)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

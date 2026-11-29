@@ -887,8 +887,8 @@ title = "३३ वेदव्रतानि"
 
 इति ॥ अथ पक्वाद्धस्ते उपस्तीर्णाऽभिघारितं हविरादाय प्राश्नाति -
 
->‌ यथापः प्रवता यन्ति । यथामासा अहर्जरम् ॥ एवं मां ब्रह्मचारिणः । धातरायन्तु सर्वतः स्वाहा
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २३\ यथापः\ प्रवता" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/05_taittirIyopaniShat/01-22_sAMhitopaniShat_shixA-vallI">
+</div>
 
 इति ॥ प्राश्याप आचम्योरः प्रत्यभिमृशते - 
 

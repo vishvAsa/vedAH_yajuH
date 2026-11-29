@@ -1247,8 +1247,10 @@ title = "०१ अभिगमन-कालक्रमः"
 माते᳓दं᳓ ब्र᳓ह्म जुषस्व नः ।
 </div>
 
-ओजोसि सहोसि बलमसि भ्राजोसि देवानां धामनामासि विश्वमसि विश्वायुः। सर्वमसि सर्वायुः। अभिभूरों - गायत्रीमावाहयामि। सावित्रीमावाहयामि। सरस्वतीमावाहयामि। 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०१|०२|०३|०४|०५|०६|०७)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/26_AyAtu_varadA">
+</div>
+
+सावित्रीमावाहयामि। सरस्वतीमावाहयामि।
 
 > सावित्र्या ऋषिः विश्वामित्रः। देवीगायत्री छन्दः। परमात्मा सविता देवता॥ 
 
@@ -1322,8 +1324,8 @@ title = "०१ अभिगमन-कालक्रमः"
 
 मन्त्रः --
 
-> उत्तमेशिखरेदेवि भूम्याम्पर्वतमूर्धनि। ब्राह्मणेभ्योह्यनुज्ञानं गच्छदेवियथासुखम्। 
-[[TODO: परिष्कार्यम्]] 
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/30_uttame_shikhare.md">
+</div>
 
 मित्रस्येतिमन्त्रस्य, 
 
@@ -1659,8 +1661,23 @@ title = "०१ अभिगमन-कालक्रमः"
 शं᳓ यो᳓र्+++(=[अ]मिश्रणाय)+++ अभि᳓ स्रवन्तु नः ॥ ०४॥
 </div>
 
-> हरिः ॐ इषेत्वोर्जेत्वा वायवस्त्सोपायवस्त्सदेवोवस्सविताप्रार्पयतु श्रेष्ठ तमायकर्मण आप्यायध्व मघ्निया देव भागमूर्जस्वतीः पयस्वतीः प्रजावतीरनमीवा अयक्ष्मा मावस्तेन ईशतमाघशँसो रुद्रस्य हेतिः परिवो वृणक्तु ध्रुवा अस्मिन् गोपतौ स्यात बह्वीर्यजमानस्य पशून्पाहि।
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०१|०२)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH/14_devo_vas.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH/19_A_pyAyadhvam.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ रुद्रस्य\ हेतिः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/01/01_dhruvA_asmin_go.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०४\ यजमानस्य\ पशून्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH">
+</div>
 
 हरिः ॐ हरिः ओम्। यथाकाममध्यापयेदिति। 
 

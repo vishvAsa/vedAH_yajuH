@@ -2909,7 +2909,7 @@ vājayántā ← √vājay- 2 (root)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.2.11)
 
 - अ᳓थ (*MS*-482, *TS*-161, *RV*-117, *TB*-146, *TK*-34, *AV*-68, *SB-M*-3814, *SB-K*-3581, *VS-M*-17, *VS-K*-14)
 - द्वृत् (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
@@ -3247,7 +3247,7 @@ highest, for our aid.
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-3.4.11)
 
 - ए᳓न्द्र (*MS*-1, *TS*-1, *TB*-1)
 - सानसि᳓म्

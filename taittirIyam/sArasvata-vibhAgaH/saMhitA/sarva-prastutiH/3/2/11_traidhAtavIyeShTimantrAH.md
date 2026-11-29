@@ -1207,7 +1207,7 @@ Indra and Viṣṇu, when you contended, you divided the thousand into three par
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-3.2.11)
 
 - उभा᳓
 - जिग्यथुः

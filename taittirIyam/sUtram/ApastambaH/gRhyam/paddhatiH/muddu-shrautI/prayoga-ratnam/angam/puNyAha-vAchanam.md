@@ -854,7 +854,7 @@ Indra, with his powers, [held back] you, the divine [waters]; therefore the name
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.6.1)
 
 - अप-काम᳓म्
 - स्य᳓न्दमानाः
@@ -1028,7 +1028,7 @@ One god stood by when you came flowing;
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.6.1)
 
 - ए᳓कः
 - देवः᳓
@@ -1452,7 +1452,7 @@ I considered myself a partaker of nectar then, when I satisfied you, the golden-
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.6.1)
 
 - आ᳓त्
 - इ᳓त्
@@ -3447,7 +3447,7 @@ Indra, with his powers, [held back] you, the divine [waters]; therefore the name
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.6.1)
 
 - अप-काम᳓म्
 - स्य᳓न्दमानाः
@@ -3621,7 +3621,7 @@ One god stood by when you came flowing;
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.6.1)
 
 - ए᳓कः
 - देवः᳓
@@ -4045,7 +4045,7 @@ I considered myself a partaker of nectar then, when I satisfied you, the golden-
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.6.1)
 
 - आ᳓त्
 - इ᳓त्

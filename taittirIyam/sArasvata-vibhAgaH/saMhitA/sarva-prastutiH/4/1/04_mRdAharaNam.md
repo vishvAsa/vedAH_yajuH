@@ -198,7 +198,7 @@ and to be seen with great light, with shining glows, o Agni, come with high prai
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.1.4)
 
 - उ᳓त्
 - उ
@@ -460,7 +460,7 @@ vihváyāmahe ← √hvā- (root)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-K)
+(Non-differing pada-s from the almost identical VS-K-12.42)
 
 - ऊर्ध्वः᳓
 - ऊ
@@ -1387,7 +1387,7 @@ be broad, easy to sit upon, bearer of Agni's soil.
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.1.4)
 
 - स्थिरः᳓
 - भव

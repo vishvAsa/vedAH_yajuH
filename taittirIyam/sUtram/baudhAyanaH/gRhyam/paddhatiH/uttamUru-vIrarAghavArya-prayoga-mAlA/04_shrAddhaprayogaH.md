@@ -434,7 +434,10 @@ may the gods protect me as such, may the fathers also please me for the sake of 
 
 [[197]]
 
-‘वरु॑णोऽसि । धृ॒तव्र॑तो वारु॒णम॑सि' । [[TODO:परिष्कार्यम्??]] इति उत्पूय । उत्तरेणाग्निं दर्भेषु सादयित्वा - दर्भैः प्रच्छाद्य - वरुणाय नमः - सकलाराधनैः स्वर्चितम् ॥
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ११\ वरुणोऽसि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/2_somayAgArambhaH/10_shAlApraveshAdikam">
+</div>
+
+ इति उत्पूय । उत्तरेणाग्निं दर्भेषु सादयित्वा - दर्भैः प्रच्छाद्य - वरुणाय नमः - सकलाराधनैः स्वर्चितम् ॥
 
 ## चरुनिर्वापणम् 
 
@@ -2287,7 +2290,8 @@ The Hotṛ and the Brahmā speak the theological dialogue.
 </details>
 </div>
 
-अश्व॑मे॒वाव॑रुन्धे । किँस्वि॑दासीत्पिशङ्गि॒लेत्या॑ह । रात्रि॒र्वै पि॑शङ्गि॒ला । रात्रि॑मे॒वाव॑रुन्धे । किँस्वि॑दासीत्पिलिप्पि॒लेत्या॑ह । श्रीर्वै पि॑लिप्पि॒ला । अ॒न्नाद्य॑मे॒वाव॑रुन्धे । () कस्स्वि॑देका॒की च॑र॒तीत्या॑ह । [[TODO:परिष्कार्यम्??]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:२२|२३|२४|२५|२६|२७|२८|२९)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/9_ashvamedha-dvitIya-tRtIyAhar-vidhAnAdi/05">
+</div>
 
 [[218]]
 
@@ -2414,7 +2418,8 @@ The Hotṛ and the Brahmā speak the theological dialogue.
 </details>
 </div>
 
-ब्र॒ह्म॒व॒र्चसमे॒वाव॑रुन्धे ॥ [[TODO:परिष्कार्यम्??]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ५२\ ब्रह्मवर्चसमेवावरुन्धे" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/9_ashvamedha-dvitIya-tRtIyAhar-vidhAnAdi/05">
+</div>
 
 ## दत्तम्
 
@@ -3677,10 +3682,19 @@ I sacrifice nectar sitting in the Samana-breath; enter me being auspicious for n
 
 विकिरान्ते द्विराचम्य
 
-पुरूरवार्द्रवसंज्ञकाः विश्वेदेवाः! अ॒मृ॒ता॒पि॒धा॒न॑मसि । [[TODO:परिष्कार्यम्??]]
+पुरूरवार्द्रवसंज्ञकाः विश्वेदेवाः!
 
-(प्राचीनावीती) पितृपितामहप्रपितामहाः! अ॒मृ॒ता॒पि॒धा॒न॑मसि । [[TODO:परिष्कार्यम्??]]  
-(उपवीती) श्राद्धसंरक्षकश्रीमहाविष्णो! अ॒मृतपि॒धा॒न॑मसि ॥ [[TODO:परिष्कार्यम्??]]  
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/05_amRtApidhAnam.md">
+</div>
+
+(प्राचीनावीती) पितृपितामहप्रपितामहाः!
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/05_amRtApidhAnam.md">
+</div>  
+(उपवीती) श्राद्धसंरक्षकश्रीमहाविष्णो!
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/05_amRtApidhAnam.md">
+</div>  
 (प्राचीनावीती) देवपितृमध्ये भूमिं प्रोक्ष्य - तिलदर्भान् निक्षिप्य - दक्षिणाग्रान् दर्भान् सँस्तीर्य दक्षिणाभिमुख आसीनः दक्षिणं जान्वाच्य - तूष्णीं तिलोदकमुत्सिच्य, पिण्डं गृहीत्वा,
 
 ये अग्निदग्धा येऽनग्निदग्धा ये वा जाताः कुले मम ।  
@@ -4663,9 +4677,22 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 
 [[236]]
 
-ऋ॒ता॒षाडृतधा॑मा॒ग्निर्गन्ध॒र्वस्स इ॒दं ब्रह्म॑ क्ष॒त्रं पा॑तु तस्मै॒ स्वाहा॑ (ऋतासाहे ऋतधाम्ने अग्नये गन्धर्वायेदं न मम) । तस्यौष॑धषोऽप्स॒रस॒ ऊर्जो॒ नाम॒ ता इदं॒ ब्रह्म॑ क्ष॒त्रं पान्तु॒ ताभ्यः॒ स्वाहा॑ [[TODO:परिष्कार्यम्??]] - (ओषधीभ्योऽप्सरोभ्य ऊर्ज इदं न मम ) ॥ १-२ ॥
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/18/182_RtAShADRta_dhAmAgnir_gandharvaH.md">
+</div>
 
-सँ॒हि॒तो वि॒श्वसा॑मा॒ सूर्या॑ गन्ध॒र्वस्स इ॒दं ब्रह्म॑ क्ष॒त्रं पा॑तु॒ तस्मै॒ स्वाहा॑ [[TODO:परिष्कार्यम्??]] - (सँहिताय विश्वसाम्ने सूर्याय गन्धर्वायेदं) तस्य॒ मरी॑चयोऽप्स॒रस॑ आ॒यु॒वो॒ नाम॒ ता इदं॒ ब्रह्म॑ क्ष॒त्रं पा॑न्तु॒ ताभ्यः॒ स्वाहा॑ - (मरीचिभ्योऽप्सरोभ्य आयुभ्य इदम्) ॥३-४॥
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०१|०२|०३|०४)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/07_rAShTrabhRnmantrAH">
+</div>
+
+(ऋतासाहे ऋतधाम्ने अग्नये गन्धर्वायेदं न मम)
+
+ - (ओषधीभ्योऽप्सरोभ्य ऊर्ज इदं न मम ) ॥ १-२ ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०५\ सँहितो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/07_rAShTrabhRnmantrAH">
+</div>
+
+-(सँहिताय विश्वसाम्ने सूर्याय गन्धर्वायेदं)
+
+- (मरीचिभ्योऽप्सरोभ्य आयुभ्य इदम्) ॥३-४॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ सुषुम्नस्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/07_rAShTrabhRnmantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ सुषुम्नस्</summary>
@@ -4685,7 +4712,12 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 
 (नक्षत्रेभ्योऽप्सरोभ्य बेकुरिभ्य [[??]] इदम्) ॥ ५-६ ॥
 
-भु॒ज्युस्सु॑प॒र्णो य॒ज्ञो ग॑न्ध॒र्वस्स इ॒दं ब्रह्म॑ क्ष॒त्रं पा॑तु॒ तस्मै॒ स्वाहा॑ - (भुज्यवे॑ सु॒पर्णाय यज्ञाय गन्धर्वायदं) । तस्य॒ दक्षि॑णा अप्स॒रस॑स्स्त॒वा नाम॒ ता इ॒दं ब्रह्म॑ अ॒त्रं पा॑न्तु॒ ताभ्यः स्वाहा॑ - [[TODO:परिष्कार्यम्??]] (दक्षिणाभ्योऽप्सरोभ्य स्तवाभ्य इदं न मम) ॥७ - ८॥
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०८\ भुज्युस्सुपर्णो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/07_rAShTrabhRnmantrAH">
+</div>
+
+-(भुज्यवे॑ सु॒पर्णाय यज्ञाय गन्धर्वायदं)
+
+ (दक्षिणाभ्योऽप्सरोभ्य स्तवाभ्य इदं न मम) ॥७ - ८॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०९\ प्रजापतिर्विश्वकर्मा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/07_rAShTrabhRnmantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०९ प्रजापतिर्विश्वकर्मा</summary>
@@ -4835,7 +4867,15 @@ the vigorous, all-encompassing Wind is the Gandharva;
 
 - (विद्युद्भ्योऽप्सरोभ्यो रुग्भ्य इदं न मम) ॥ ॥ १६-१७ ॥
 
-दू॒रेहे॑तिरमृड॒यो मृ॒त्युर्ग॑न्ध॒र्वस्स इ॒दं ब्रह्म॑ क्ष॒त्रं पा॑तु॒ तस्मै॒ स्वाहा॑ - (दूरेहेतये अमृडयाय मृत्यवे गन्धर्वायदं न मम) । तस्य॑ प्र॒जा अ॑प्स॒रसो॑ भी॒रुवो॒ नाम॒ ता इदं॒ ब्रह्म॑ क्ष॒त्रं पा॑न्तु ताभ्यः॒ स्वाहा॑ - [[TODO:परिष्कार्यम्??]] (प्रजाभ्योऽप्सरोभ्यो भीरुभ्य इदं न मम) ॥ १८-१९ ॥
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १६\ दूरेहेतिरमृडयो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/07_rAShTrabhRnmantrAH">
+</div>
+
+- (दूरेहेतये अमृडयाय मृत्यवे गन्धर्वायदं न मम) ।
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १७\ तस्य\ प्रजा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/07_rAShTrabhRnmantrAH">
+</div>
+
+- (प्रजाभ्योऽप्सरोभ्यो भीरुभ्य इदं न मम) ॥ १८-१९ ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १८\ चारु\ कृपणकाशी" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/07_rAShTrabhRnmantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - १८ चारु कृपणकाशी</summary>
@@ -5307,7 +5347,6 @@ the vigorous, all-encompassing Wind is the Gandharva;
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/vyAhRti-homAH_4.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-
 (ओं᳓) भू᳓स् स्वा᳓हा ॥
 (अग्न᳓य +इदं᳓ न᳓ म᳓म)
 
@@ -5583,7 +5622,10 @@ the vigorous, all-encompassing Wind is the Gandharva;
 
 </div>  
 
-विष्णो॑ र॒राट॑मसि॒ स्वाहा॑ ॥ (विष्णव इदं न मम) विष्णोः॑ पृ॒ष्ठम॑सि॒ स्वाहा॑ ॥ (विष्णव इदं न मम ) । विष्णो॒श्श्ञप्त्रे॑ स्थ॒स्स्वाहा॑ ॥ (विष्णव इदं न मम) विष्णो॒स्स्यूर॑सि॒ स्वाहा॑ ॥ (विष्णव इदं न मम) विष्णो॑र्ध्रुवम॑सि॒ स्वाहा॑ ॥ (विष्णव इदं न मम) वै॒ष्ण॒वम॑सि॒ स्वाहा॑ ॥ (विष्णव इदं न मम ) विष्ण॑वे॒ त्वा॒ स्वाहा॑ ॥ [[TODO:परिष्कार्यम्??]] (विष्णव इदं न मम) ॥
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/2_somayAgArambhaH/13_havirdhAna-maNDapa-nirmANam/viShNo_rarATam.md">
+</div>
+
+स्वाहा ॥ (विष्णव इदं न मम) ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/mantrAdi/yad_asya_karmaNaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>

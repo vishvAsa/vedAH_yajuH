@@ -347,7 +347,7 @@ rejoicing together in vigor with wealth's increase, o Agni, may we, your neighbo
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.1.10)
 
 - रा᳓त्रीम् (*MS*-11/36, *TS*-0/34, *RV*-2/13, *TB*-0/4, *TK*-0/6, *AV*-0/31, *SB-M*-2/36, *SB-K*-3/37, *VS-M*-1/9, *VS-K*-1/14)
 - रा᳓त्रीम् (*MS*-11/36, *TS*-0/34, *RV*-2/13, *TB*-0/4, *TK*-0/6, *AV*-0/31, *SB-M*-2/36, *SB-K*-3/37, *VS-M*-1/9, *VS-K*-1/14)
@@ -370,7 +370,7 @@ rejoicing together in vigor with wealth's increase, o Agni, may we, your neighbo
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.1.10)
 
 - रा᳓त्रिम्-रात्रिम्
 - अ᳓प्र-यामम् (नञ्तत्पुरुषे पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
@@ -975,7 +975,7 @@ whoever in the thickets are evil-minded, those I place between your jaws.
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.1.10)
 
 - ये᳓
 - ज᳓नेषु
@@ -994,7 +994,7 @@ whoever in the thickets are evil-minded, those I place between your jaws.
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.1.10)
 
 - ये᳓
 - ज᳓नेषु

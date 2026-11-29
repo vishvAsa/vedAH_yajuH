@@ -63,7 +63,7 @@ This is known also as 34. It is intended to propitiate the forefathers in a spec
 
 ## Agnimukha Prayoga
 
-Agni pratishta is a very vital and important item in all our functions. The Agni kunda is to be surrounded in the four directions east, south, west and north by 16 darbhas (B). These are called paristharanas. To the north of the north paristharana 12 darbhas are to be kept with their ends pointing to the east. These are for keeping the vessels. It is generally noted that no Brahaspati adheres to the prescribed number of darbhas.+++(5)+++ This should be noted and followed hereafter.
+Agni pratishta is a very vital and important item in all our functions. The Agni kunda is to be surrounded in the four directions east, south, west and north by 16 darbhas. These are called paristharanas. To the north of the north paristharana 12 darbhas are to be kept with their ends pointing to the east. These are for keeping the vessels. It is generally noted that no Brahaspati adheres to the prescribed number of darbhas.+++(5)+++ This should be noted and followed hereafter.
 
 The ritual called T (śamyā) is explained in these pages. This is in the nature of a prayaschitta (atonement) to be done in marriage, upanayana, samavartana, seemantham, choulam, godana (a) etc.+++(4)+++ The four Samit (f) placed are called for according to the function. In page 40 a special
 
@@ -72,7 +72,7 @@ The ritual called T (śamyā) is explained in these pages. This is in the nature
 
 (xi)
 
-note has been made regarding how pariśechanam () (பரிசேஷனம்) is to be performed. There is no mantra for offering to Brahma. While offering "ahutis" and the ghee should flow in unbroken continuous streak धारा.
+note has been made regarding how pariśechanam is to be performed. There is no mantra for offering to Brahma. While offering "ahutis" and the ghee should flow in unbroken continuous streak धारा.
 
 The "upariṣṭāt tantra" and "pāhitrayodasatha" homa (पाहित्रयोदशक) have been described very lucidly.
 
@@ -114,11 +114,11 @@ The author has spared no pains to make this very important part exhaustive, clea
 
 (xiii)
 
-The contents of page 90 and 91 till the end of palasa karma (பலாச கர்மா) has not been adequately explained in the Tamil version below and does not mention what palasa karma is.
+The contents of page 90 and 91 till the end of palasa karma (पलास कर्मा) has not been adequately explained in the Tamil version below and does not mention what palasa karma is.
 
 ## Prajapatyakanda Vrataupakarma and Utsarjana
 
-The Prajapatya-kandavrata part of the rituals has been explained very nicely and clearly. In these pages the Vratotsarjanam has been clearly dealt with in page 94. It is mentioned that Matandhi (??) is boiled water. This expression for hot water has not been generally in use so far as known.+++(5)+++ This portion of the Tamil writeup is not found in the sanskrit portion.+++(4)+++ From ech: Terenci jufa in page 104 is not contained in the Tamil portion. This is likely to cause confusion in the minds of beginners and inexperienced.+++(4)+++
+The Prajapatya-kandavrata part of the rituals has been explained very nicely and clearly. In these pages the Vratotsarjanam has been clearly dealt with in page 94. It is mentioned that Madanti (मदन्दि) is boiled water. This expression for hot water has not been generally in use so far as known.+++(5)+++ This portion of the Tamil writeup is not found in the sanskrit portion.+++(4)+++ From ech: Terenci jufa in page 104 is not contained in the Tamil portion. This is likely to cause confusion in the minds of beginners and inexperienced.+++(4)+++
 
 Sowmyakanda Vrata, Ageneyakanda Vrata, Vaiswadeva Kanda Vrata has been exhaustively enumerated in both the parts viz., Upakrama and Utsarjana. It is very enlightening to go through these pages.
 
@@ -197,7 +197,7 @@ Now adays marriage are one day function of about 4 to 5 hours. The girl is seate
 
 (xvii)
 
-He utters the manthraf etc.+++(5)+++ Samanjanthu Dhidestuthow given at page 164. The Tamil portion for this is given at page 162 is not exact. The mantras for the marriage end with taking தாம்பூலம் and offering Paladana பலதானம்.
+He utters the manthraf etc.+++(5)+++ Samanjanthu Dhidestuthow given at page 164. The Tamil portion for this is given at page 162 is not exact. The mantras for the marriage end with taking ताम्बूलम् and offering Paladana पलदाऩम्.
 
 ## Agneya Sthalipaka
 

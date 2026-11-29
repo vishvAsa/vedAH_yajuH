@@ -212,7 +212,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ वसुभ्यस् त्वा</summary>
 
 व᳓सुभ्यस् त्वा +++(अनज्मि)+++।   
 रुद्रे᳓भ्यस्त्वा +++(अनज्मि)+++।   
@@ -259,7 +259,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ अक्तँ रिहाणा</summary>
 
 अक्तँ᳓ +++(प्रस्तरं)+++ रि᳓हाणा+++(=लिहाना)+++  
 </details>
@@ -301,7 +301,7 @@ ___________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ वियन्तु वयः</summary>
 
 विय᳓न्तु+++([पादादित्वान्न निहन्यते स्वरः])+++ व᳓यः+++(=पक्षिणः [आदित्य-रश्मयः])+++ ।  
 </details>
@@ -338,7 +338,7 @@ __________
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ प्रजाय्ँ योनिम्</summary>
 
 प्रजाय्ँ᳓ यो᳓निम् मा᳓ नि᳓र्मृक्षम्+++(=विनीनशं)+++ ॥  
 </details>
@@ -390,7 +390,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ आप्यायन्ताम् आप</summary>
 
 आ᳓प्यायन्ताम् आ᳓प ओ᳓षधयः ।
 </details>
@@ -424,7 +424,7 @@ Swell, ye waters and plants.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ मरुताम् पृषतयस्</summary>
 
 मरु᳓ताम् पृ᳓षतयस्+++(=बिन्दुमत्यः [अश्वाः])+++ स्थ।
 </details>
@@ -455,7 +455,7 @@ Ye are the spotted steeds of the Maruts.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ दिवङ् गच्छ</summary>
 
 +++(हे प्रस्तर!)+++ दि᳓वङ् गच्छ ।  
 त᳓तो नो वृ᳓ष्टिम् ए᳓रय ।+++(5)+++
@@ -502,7 +502,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ आयुष्पा अग्ने</summary>
 
 आयुष्पा᳓ अग्ने ऽस्य्, आ᳓युर् मे पाहि ।
 </details>
@@ -616,7 +616,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ ध्रुवाऽसि</summary>
 
 ध्रुवा᳓ऽसि ।
 </details>
@@ -715,7 +715,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० यज्ञस्य पाथ</summary>
 
 +++(शिष्टौ समिधौ!)+++ यज्ञ᳓स्य पा᳓थ+++(=अन्नं)+++ **उ᳓प स᳓म् इतम्**+++(=आप्नुतम्)+++ ।
 </details>
@@ -871,7 +871,7 @@ I set you in the seat of Agni, whose house has fallen away.
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ सुम्नाय</summary>
 
 +++(यजमान-)+++सुम्ना᳓य+++(=सुखाय)+++ सुम्निनी +++(जुहूपभृतौ!)+++ +++(स्व-)+++सुम्ने᳓ मा +++(अध्वर्युं)+++ धत्तम्।
 </details>
@@ -894,7 +894,7 @@ For goodwill, O ye two with goodwill, place me in goodwill.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ धुरि धुर्यौ</summary>
 
 +++(याग-)+++धुरि᳓ धुर्यौ᳙ +++(पत्नीयजमानौ)+++ पातम्+++(=रक्षतम्)+++ ।
 </details>
@@ -941,7 +941,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ अग्ने</summary>
 
 अ᳓ग्ने ऽदब्धा-ऽऽयो ऽशीत-तनो पाहि᳓ माऽद्य᳓ दिवः᳓।
 </details>
@@ -971,7 +971,7 @@ O Agni, with life unhurt, with not-cool body, guard me this day from the sky,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ पाहि प्रसित्यै</summary>
 
 पाहि᳓ प्र᳓सित्यै+++(=कर्मनाशात्)+++ ।
 </details>
@@ -999,7 +999,7 @@ guard from bondage,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ पाहि दुरिष्ट्यै</summary>
 
 पाहि᳓ दु᳓रिष्ट्यै ।   
 पाहि᳓ दुर्-अद्मन्यै᳓+++(=भुक्त्यै)+++ ।
@@ -1030,7 +1030,7 @@ guard from evil food,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ पाहि</summary>
 
 पाहि᳓ दु᳓श्चरितात् ।
 </details>
@@ -1058,7 +1058,7 @@ guard from ill deed.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ अविषन् न</summary>
 
 अ᳓विषन् नᳶ पितु᳓ङ्+++(=अन्नं)+++ कृणु । +++(गायत्री－एकपदा)+++
 </details>
@@ -1086,7 +1086,7 @@ Make our food free from poison,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ सुषदा योनिँ</summary>
 
 सु-ष᳓दा +++(हेतुना)+++ यो᳓निँ +++(तुभ्यम् इदं)+++ स्वा᳓हा +++(=इति स्वयं वाग् आह (नि. 8.20))+++ ।
 </details>

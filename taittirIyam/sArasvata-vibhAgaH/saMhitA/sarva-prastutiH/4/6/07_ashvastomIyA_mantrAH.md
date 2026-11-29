@@ -165,7 +165,7 @@ upastútyam ← upastútya- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-29.12)
 
 - य᳓त्
 - अ᳓क्रन्दः
@@ -3235,7 +3235,7 @@ grásiṣṭhaḥ ← grásiṣṭha- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-29.18)
 
 - अ᳓त्रा (*MS*-1/61, *TS*-3/23, *RV*-0/121, *TB*-0/48, *TK*-0/12, *AV*-0/57, *SB-M*-1/500, *SB-K*-4/444, *VS-M*-0/18, *VS-K*-1/18)
 - ते
@@ -4322,7 +4322,7 @@ yát ← yá- (pronoun)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.6.7)
 
 - ईर्म-अ᳓न्तासः (*RV*-1, *TS*-1, *VS-M*-1)
 - सि᳓लिकमध्यमास् (*MW*, *TS*-0/1, *RV*-0/1, *VS-M*-0/1, *VS-K*-0/1)

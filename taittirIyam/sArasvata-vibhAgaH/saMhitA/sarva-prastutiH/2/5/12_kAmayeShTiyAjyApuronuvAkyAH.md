@@ -1068,7 +1068,7 @@ tasthuḥ ← √sthā- (root)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-2.5.12)
 
 - स᳓म्
 - अन्या᳓ (*TS*-10/165, *RV*-16/176, *TB*-15/92, *TK*-0/2, *AV*-4/108, *SB-M*-17/332, *SB-K*-17/340, *VS-M*-8/32, *VS-K*-8/33, *KS*-4/31)

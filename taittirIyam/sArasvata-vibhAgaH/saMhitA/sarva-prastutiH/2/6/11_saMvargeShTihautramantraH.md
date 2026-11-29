@@ -137,7 +137,7 @@ sadaḥ ← √sad- (root)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-2.6.11)
 
 - युक्षु᳓ (*SB-M*-3, *SB-K*-1)
 - आ᳓ (*TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-461, *VS-K*-379, *KS*-316)
@@ -3668,7 +3668,7 @@ várdha ← √vr̥dh- (root)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-2.6.11)
 
 - अन्य᳓म्
 - अस्म᳓त्

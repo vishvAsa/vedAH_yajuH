@@ -89,8 +89,12 @@ title = "२७ कर्णवेधनम्"
 मा᳓ नो **हासीद्** विचक्षण᳓म् ।
 </div>
 
- (चक्षुष इदं॰) ॥ ॐ आयुरिन्नः॰ उतामृतँ स्वाहा ॥ (चक्षुष इदं॰) ॥ 
-[[TODO: परिष्कार्यम्]]
+ (चक्षुष इदं॰) ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/1/08_AyurinnapH_pratIryatAm.md">
+</div>
+
+स्वाहा ॥ (चक्षुष इदं॰) ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/1/09_shrotreNa_bhadramuta.md">
 श्रो᳓त्रेण भद्र᳓म् उत᳓ **शृण्वन्ति** सत्य᳓म् ।  

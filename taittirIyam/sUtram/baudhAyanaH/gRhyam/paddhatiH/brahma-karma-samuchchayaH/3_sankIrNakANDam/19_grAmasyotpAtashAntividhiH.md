@@ -133,8 +133,10 @@ title = "१९ ग्रामस्योत्पातशान्तिव�
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २१५\ सवित्रे" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/07_pravargyAdi">
 </div>
 
-यमाय त्वाऽङ्गिरस्वते पितृमते॰ ॥ सर्वत्र, (समुद्राय वातायेदं॰) इत्यादि यथालिङ्गं त्यागः) ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २१६\ यमाय" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/07_pravargyAdi">
+</div>
+
+सर्वत्र, (समुद्राय वातायेदं॰) इत्यादि यथालिङ्गं त्यागः) ॥
 
 अथाऽग्रेणाऽग्निं ग्रहेभ्यो हुतशेषेण बलिमुपहृत्योत्तरतः शमीपत्रेषु 
 

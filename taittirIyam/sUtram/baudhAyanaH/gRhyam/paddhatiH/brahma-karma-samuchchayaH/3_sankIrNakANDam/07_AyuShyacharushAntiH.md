@@ -247,8 +247,27 @@ title = "०७ आयुष्यचरुशान्तिः"
 सुऊत᳓यो व ऊत᳓यः
 </div>
 
- ॥ १२ ॥ यदाविर्यदपीच्यं देवासो अस्ति दुष्कृतम् । त्रिते तद्विश्वमाप्त्य आरे अस्मद्दधातनानेहसो व॰ ॥ १३ ॥ यच्च गोषु दुष्ष्वप्न्यं यच्चास्मे दुहितर्दिवः । त्रिताय तद्विभावर्याप्त्याय परा वहानेहसो व॰ ॥ १४ ॥ निष्कं वा घा कृणवते स्रज वा दुहितर्दिवः । त्रिते दुष्ष्वप्न्यं सर्वाप्त्ये परि दद्मस्यनेहसो व॰ ॥ १५ ॥ तदन्नाय तदपसे तं भागमुपसेदुषे । त्रितायं च द्विताय चोषो दुष्ष्वप्न्यं वहानेहसो व॰ ॥ १६ ॥ यथा कलां यथा शफं यथ ऋणं सन्नयामसि । एवा दुष्ष्वप्न्यं सर्वमाप्त्ये सन्नयामस्यनेहसो व॰ ॥ १७ ॥ अजैष्माद्यासनाम चाभूमानागसो वयम् । उषो यस्माद्युष्ष्वप्न्यादभैष्माप तदुच्छत्वनेहसो व॰ ॥१८॥ 
-[[TODO: परिष्कार्यम्]]
+ ॥ १२ ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/08/047/13_yadAviryadapIchyaM1_devAso.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/08/047/14_yachcha_goShu.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/08/047/15_niShkaM_vA.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/08/047/16_tadannAya_tadapase.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/08/047/17_yathA_kalAM.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/08/047/18_ajaiShmAdyAsanAma_chAbhUmAnAgaso.md">
+</div>
+
+॥ १८ ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/02/021/06_indra_shreShThAni.md">
 इ᳓न्द्र श्रे᳓ष्ठानि द्र᳓विणानि धेहि  

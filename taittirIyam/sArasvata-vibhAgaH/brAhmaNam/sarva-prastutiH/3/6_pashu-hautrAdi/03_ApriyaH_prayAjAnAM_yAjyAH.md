@@ -344,7 +344,7 @@ furthering our thoughts with prayers and [furthering] the sacrifice, place our r
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-29.26)
 
 - त᳓नू-नपात्
 - पथः᳓

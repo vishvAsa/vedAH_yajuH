@@ -62,7 +62,7 @@ Enjoying the first beacon of the cooking-pot, may the two Aśvins as Adhvaryus s
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.3.4)
 
 - ध्रुव᳓-क्षितिः
 - ध्रुव᳓-योनिः

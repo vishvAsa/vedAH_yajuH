@@ -168,8 +168,8 @@ title = "६० अष्टकाहोमः"
 आ᳓+उ᳓ ते᳓ +++(प्रजाः)+++ **यन्ति ये᳓ अपरी᳓षु+++(=अनागतासु)+++ प᳓श्यान्** ॥
 </div>
 
-संवत्सरस्य प्रतिमां यां त्वा रात्र्युपासते । प्रजाँ सुवीरां कृत्वा विश्वमायुर्व्यश्नवत् स्वाहा
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/5/7/02/05_sav.Nvatsarasya.md">
+</div>
 
 इति ॥ ततोऽपूपं 
 

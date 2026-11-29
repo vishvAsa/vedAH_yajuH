@@ -1534,8 +1534,8 @@ Thou art the glittering of Soma; as thine may my glittering be.
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/04_brahmaNi_ma.md">
 </div>
 
-अमृतोपस्तरणमसि" 
-[[TODO: परिष्कार्य्म्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/01_amRtopastaraNam.md">
+</div> "
 
 इत्यापोशनं दत्वा ‘विश्वेषां देवानामक्षय्यमस्तु' इति विश्वेदेवसमीपे दर्भेषु पूर्ववद्यवोदकं दत्वा (प्राचीनावीती) 'पितृपिता॰ नामक्षय्यमस्तु' इति पितृसमीपे तिलोदकं दद्यात् । ('अस्तु अक्षय्यम्' इति प्र॰)। उपवीती -
 

@@ -92,8 +92,27 @@ title = "५७ महान्यासविधिः"
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/43_sadyojAtam_prapadyAmi.md">
 </div>
 
-वाय नमः ॥ पादाभ्यां॰ ॥ १ ॥ वामदेवाय॰ मनोन्मनाय नमः । ऊरुमध्याय॰ ॥ २ ॥ अघोरेभ्यो॰ रुद्ररूपेभ्यः ॥ हृदयाय॰ ॥ ३ ॥ तत्पुरुषाय॰ प्रचोदयात् ॥ मुखाय॰ ॥ ४ ॥ ईशानः॰ सदाशिवोम् ॥ मर्ध्ने॰ ॥ ५ ॥ (३)॥ ॥ 
-[[TODO: परिष्कार्यम्]]
+वाय नमः ॥ पादाभ्यां॰ ॥ १ ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/44_vAmadevAya_namaH">
+</div>
+
+ऊरुमध्याय॰ ॥ २ ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/45_aghorebhyo_atha.md">
+</div>
+
+हृदयाय॰ ॥ ३ ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/07_tatpuruShAya_vidmahe.md">
+</div>
+
+मुखाय॰ ॥ ४ ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/47_IshAnas_sarvabhUtAnAm">
+</div>
+
+मर्ध्ने॰ ॥ ५ ॥ (३)॥ ॥
 
 अस्य श्रीहंसगायत्रीमन्त्रस्य । आत्मा ऋषिः । (अव्यक्त) गायत्री छन्दः। परमात्मा देवता । हंसगायत्रीप्रसादसिध्यर्थे जपे विनियोगः ॥ हं सां अगुष्ठाभ्यां नमः । हं सीं तर्जनीभ्यां नमः । हं सूं मध्यमाभ्यां॰ । हं सैं अनामिकाभ्यां॰ । हं सौं कनिष्ठिकाभ्यां॰ । हं सः करतलकरपृष्ठाभ्यां॰ । हं सां हृदयाय नमः । हं सीं शिरसे स्वाहा । हं सूं शिखायै वषट् । हं सैं कवचाय हुम् । हं सौं नेत्रत्रयाय वौषट् । हं सः अस्त्राय फट् । भूर्भुवः सुवरोमिति दिग्बन्धः ॥ 
 
@@ -144,8 +163,81 @@ title = "५७ महान्यासविधिः"
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
 </div>
 
-ऋं मुखाय नमः ॥७॥ ॠं शुन्ध्यूरसि मार्जालीयो रौद्रेणा॰ हिँसीः ॥ ॠं कण्ठाय नमः ॥८॥ ॐ लृं सम्राडसि कृशानू रौद्रेणा॰ हिँसीः ॥ लृं बाहुभ्यां नमः ॥९॥ ॐ लॄं परिषद्योऽसि पर्वमानो॰ हिँसीः॥ लॄं हृदयाय नमः ॥१०॥ ॐ एं प्रतक्वासि नभस्वान् रौद्रेणा॰ हिँसीः ॥ एं नाभ्यै नमः ॥११॥ ॐ ऐं असम्मृष्टोऽसि हव्यसूदो रौद्रेणा॰ हिँसीः ॥ ऐं कट्यै नमः ॥१२॥ ॐ ओं ऋतधामासि सुवर्ज्योती रौद्रेणा॰ हिँसीः ॥ ओमूरुभ्यां नमः ॥१३॥ ॐ औं ब्रह्मज्योतिरसि सुवर्धामा रौद्रेणा॰ हिँसीः ॥ औं जानुभ्यां नमः ॥१४॥ ॐ अं अजोऽस्येकपाद्रौद्रेणा॰ हिँसीः ॥ अं जङ्घाभ्यां नमः ॥१५॥ ॐ अः अहिरसि बुध्नियो रौद्रेणा॰ हिँसीः ॥ अः पादाभ्यां नमः ॥१६॥ ॥ 
-[[TODO: परिष्कार्यम्]]
+ऋं मुखाय नमः ॥७॥
+
+ॠं
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०८\ शुन्ध्यूर्\ असि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
+</div>
+
+ॠं कण्ठाय नमः ॥८॥ ॐ लृं
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०९\ सम्राड्\ असि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
+</div>
+
+लृं बाहुभ्यां नमः ॥९॥ ॐ लॄं
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १०\ परिषद्योऽसि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
+</div>
+
+लॄं हृदयाय नमः ॥१०॥ ॐ एं
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ११\ प्रतक्वा\ ऽसि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
+</div>
+
+एं नाभ्यै नमः ॥११॥ ॐ ऐं
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १२\ असम्मृष्टोऽसि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
+</div>
+
+ऐं कट्यै नमः ॥१२॥ ॐ ओं
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १३\ ऋतधामाऽसि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
+</div>
+
+ओमूरुभ्यां नमः ॥१३॥ ॐ औं
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १४\ ब्रह्मज्योतिरसि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
+</div>
+
+औं जानुभ्यां नमः ॥१४॥ ॐ अं
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १५\ अजोऽस्य्\ एकपात्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
+</div>
+
+अं जङ्घाभ्यां नमः ॥१५॥ ॐ अः
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १६\ अहिर्\ असि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/03_dhiShNiyAH/raudreNa.md">
+</div>
+
+अः पादाभ्यां नमः ॥१६॥ ॥
 
 त्वगस्थिगतैस्सर्वपापैः प्रमुच्यते सर्वभूतेष्वपराजितो भवति ततो भूतप्रेतपिशाचब्रह्मराक्षसयक्षयमदूतशाकिनीडाकिनीसर्पश्वपदतस्करज्वराग्रुपद्रवजोपघाताः सर्वे ज्वलन्तं पश्यन्तु माँ रक्षन्तु (मम यजमानँ रक्षन्तु।) ॥ ॥ 
 

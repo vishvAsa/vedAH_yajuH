@@ -16,13 +16,13 @@ Ganapati Sri U.Ve. Swami has made the subject easily understandable. If a religi
 
 ## Paribhasa (परिभाषा)
 
-The first sloka "लक्ष्मी नारायणं वन्दे" is itself pregnant with meaning and as serves an appropriate threshold to the subject matter. The paribasha portion given in the Purva prayoga is equally applicable to this Apara part also with difference or changes required for this part. A few such differences are mentioned below: The functions of the first ten days have to be done by the Karta wearing wet clothes and with the Prachinavita position of the holy-thread [(??)]. The items lika achamana, pranayama and pradakshina should be performed only with upavita. Every rule has some exceptions. This rule also has a few exceptions which should be carefully noted and followed. When the dead-body is carried to the burning ghat, at three places pradakshina and apradakshina are prescribed. On this occasion even pradakshina should be made with prachinavita only.
+The first sloka "लक्ष्मी नारायणं वन्दे" is itself pregnant with meaning and as serves an appropriate threshold to the subject matter. The paribasha portion given in the Purva prayoga is equally applicable to this Apara part also with difference or changes required for this part. A few such differences are mentioned below: The functions of the first ten days have to be done by the Karta wearing wet clothes and with the Prachinavita position of the holy-thread (पूणूल्). The items lika achamana, pranayama and pradakshina should be performed only with upavita. Every rule has some exceptions. This rule also has a few exceptions which should be carefully noted and followed. When the dead-body is carried to the burning ghat, at three places pradakshina and apradakshina are prescribed. On this occasion even pradakshina should be made with prachinavita only.
 
 ## Jiva Prayaschita
 
 This is a ceremony which a person can do it for himself when he is fit, well and sturdy. This comprises mantra snana, krichra, kaveri snana, dasa dana (10 gifts). The benefit is that the person will be able to take full bath in the river. If it has not been possible to do so, he can have it performed through his son as proxy. The Tamil write up in page 3 is incomplete and continued at page 5. The process is well explained.
 
-## Utkranti "Go-danam" [(??)]
+## Utkranti "Go-danam" (कोदाऩम्)
 
 It is evident that all these, if done when one is healthy, the benefits to be achieved will be enormous. But if not earlier, then it may be done when the death is shortly expected, by the son at the stage the breath is gurgling (making noise) at the throat. After the godana is done, prana mantra should be said in the right ear, keeping the head of the dying person (male or female) on the right lap of the son. The karnamantra should be followed by Dwaya, ie, "श्रीमन् नारायण चरणौ शरणं प्रपद्ये । श्रीमते नारायणाय नमः" ॥
 
@@ -34,9 +34,9 @@ In practice ladies wash the dead body by pouring water. But as mentioned “घ�
 
 ## Sri Churna Paripalanam
 
-This is a special observance by Sri Vaishnavas. It has been mentioned that this is a function specified in the "Vriddha Haritha Smriti". The elderly Sri Vaishnava Swamigal present there are requested to initiate the function (अनुज्ञा). The swamigals recite Azhwar's pasurangal i.e. Kovil Thiruvaimozhi. The kalasa sthapana japa etc., mentioned in the sruti is not followed. Turmeric powder prepared on the spot ponuding with wooden-ural and ulakkai (உரல், உலக்கை) is put in the thiruman which is already on the forehead of the corpse. In the cases of Sanyasis this is performed as specified in the smruti vide page 10 of संस्कृत part.
+This is a special observance by Sri Vaishnavas. It has been mentioned that this is a function specified in the "Vriddha Haritha Smriti". The elderly Sri Vaishnava Swamigal present there are requested to initiate the function (अनुज्ञा). The swamigals recite Azhwar's pasurangal i.e. Kovil Thiruvaimozhi. The kalasa sthapana japa etc., mentioned in the sruti is not followed. Turmeric powder prepared on the spot ponuding with wooden-ural and ulakkai (उरल्, उलक्कै) is put in the thiruman which is already on the forehead of the corpse. In the cases of Sanyasis this is performed as specified in the smruti vide page 10 of संस्कृत part.
 
-## Pretagni Sandhanam [ப்ரேதாக்நி ஸந்தானம்]
+## Pretagni Sandhanam [प्रेदाक्नि सन्दाऩम्]
 
 This being an अशुभ कर्म it has been clearly stated at each stage, that the actions are to be done differently and in directions opposite to the शुभकर्म . This should be carefully analysed and borne in mind. It has been stated that paristharanam is an exception. As will be seen in page 14, अपोपस्पृश्य, सात्विकत्याग pranayamam has to be done in "upavitam". The position of यज्ञोपवीतं in the various stages of religious function should be meticulously followed as the benefits depend on this. The Tamil portion in pages 11 and 12 should be studied and noted.
 
@@ -64,13 +64,13 @@ This is regarding preparing the pyre. In towns and cities the pyre is prepared b
 
 ## Agni pradanam and Anusamsanam
 
-After describing Agnipradanam (lighting the pyre), Anusamsanam (अनुशंसनम्) is described. The posture in which the karta should sit, the position of his hands, legs, as given is strange. ie, such as we do not generally adopt. The nine mantras to be chanted in udatta (ஸ்வரம்) only in continuous strain (page 37 Tamil portion) one after another. When the first "Rikh" is over, pranava is to be uttered with three matras (मात्रा) and without break the first half of the second mantra should be chanted and then have a stop. Similarly the rest should be chanted (vide page 37 of Tamil and pages 46 & 47 of Sanskrit portion). Presumably because of the rigour in posture and utterance this part has dropped off by itself. It is not in vogue.
+After describing Agnipradanam (lighting the pyre), Anusamsanam (अनुशंसनम्) is described. The posture in which the karta should sit, the position of his hands, legs, as given is strange. ie, such as we do not generally adopt. The nine mantras to be chanted in udatta (स्वरम्) only in continuous strain (page 37 Tamil portion) one after another. When the first "Rikh" is over, pranava is to be uttered with three matras (मात्रा) and without break the first half of the second mantra should be chanted and then have a stop. Similarly the rest should be chanted (vide page 37 of Tamil and pages 46 & 47 of Sanskrit portion). Presumably because of the rigour in posture and utterance this part has dropped off by itself. It is not in vogue.
 
 ## Nagnaprachachadanam
 
 This is of the nature of Sraddha and is done Ama/Hiranya rupa. But chewing of neem leaves, using white mustard, using of gomayam is not in vogue (page 41 of Tamil portion).
 
-## Nadi Thataka Kunda (நதீ தடாக குண்டம்)
+## Nadi Thataka Kunda (नदी तडाग कुण्डम्)
 
 Pashana sthapana and ekothra vrita are explained in these pages. There is an important note that the pashana (stones), vasudaka cloth, the vessel for water, the cooking vessel etc. should all be preserved very carefully. If any of them is lost or misplaced, the loss entails redoing the karma again from the first day. Obviously every one is careful in this respect and avoid loss or misplacement.
 

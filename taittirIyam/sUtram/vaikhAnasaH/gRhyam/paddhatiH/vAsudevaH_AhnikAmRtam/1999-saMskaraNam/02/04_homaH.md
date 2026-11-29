@@ -397,8 +397,8 @@ In me I take first Agni, For increase of wealth, for good offspring with noble h
 
 मन्त्रः -- 
 
-> कर्मणेवान्देभ्यश्शकेयम्, 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ कर्मणे\ वान्," url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH">
+</div>
 
 सूत्रम् -- 
 
@@ -550,8 +550,8 @@ In me I take first Agni, For increase of wealth, for good offspring with noble h
 
 मन्त्रः -- 
 
-> कृष्णोऽस्याखरेष्ठोऽग्नयेत्वास्वाहा 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०१|०२)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/11_havirAsanAdiH">
+</div>
 
 सूत्रम् -- 
 
@@ -559,8 +559,8 @@ In me I take first Agni, For increase of wealth, for good offspring with noble h
 
 मन्त्रः -- 
 
-> वेदिरसि बर्हिषेत्वा स्वाहा 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ वेदिर्\ असि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/11_havirAsanAdiH">
+</div>
 
 सूत्रम् -- 
 
@@ -887,8 +887,8 @@ In me I take first Agni, For increase of wealth, for good offspring with noble h
 
 मन्त्रः -- 
 
-> तत्सवितु .......प्रचोदयात् 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+</div>
 
 सूत्रम् -- 
 
@@ -993,8 +993,8 @@ In me I take first Agni, For increase of wealth, for good offspring with noble h
 
 मन्त्रः -- 
 
-> देवोवस्सवितोत्पुनातु ........रश्मिभिः। 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/1_darshapUrNamAsAdi/05_haviHproxaNAdiH/devo_vas_savitotpunAtu.md">
+</div>
 
 सूत्रम् -- 
 
@@ -1040,8 +1040,8 @@ In me I take first Agni, For increase of wealth, for good offspring with noble h
 
 मन्त्रः -- 
 
-> तत्सवितु ..... चोदयात्।
-[[TODO: परिष्कार्यम्]] 
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+</div>
 
 "पञ्च-गायत्रीम् उच्चरेद्" इति सुन्दर-राजीयो विशेषः अधिश्रवण-वर्जम् एव कर्तव्यम्। चरु-स्थालीम् उदग् उद्वास्य, पश्चिम-वेद्यां स्रुवादीनां पश्चिमत आज्य-स्थालीन् निधाय 
 
@@ -1060,8 +1060,10 @@ In me I take first Agni, For increase of wealth, for good offspring with noble h
 
 मन्त्रः -- 
 
-> आप्यायन्तामाप ओषधयो मरुतां पृषतयस्थ दिवं, गच्छततोनो वृष्टिमेरयस्वाहा। (अद्भ्य ओषधीभ्य इदं नमम,) 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०५|०६|०७)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/13_srug-vyUhanAdiH">
+</div>
+
+स्वाहा। (अद्भ्य ओषधीभ्य इदं नमम,)
 
 सूत्रम् -- 
 
@@ -1325,8 +1327,8 @@ The Raksas is burned up, the evil spirits are burned up.
 
 मन्त्रः -- 
 
->तत्सवितु .... ..... चोदयात्॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+</div>
 
 सूत्रम् -- 
 
@@ -1338,8 +1340,8 @@ The Raksas is burned up, the evil spirits are burned up.
 
 इति अत्र मन्त्रावृत्तिः प्रत्येकं भवति ॥ 
 
-> तत्सवितु ......चोदयात्, 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+</div>
 
 इति समिधः प्रोक्ष्य समिधो गृहीत्वा, मूलाग्राभ्यां, घृतं स्वर्शयित्वाभ्यर्च्य, 
 
@@ -2000,11 +2002,67 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ इन्द्रो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
 </div>
 
-(इन्द्रायेदम्)॥२॥ यमः पृथिव्या अधिपतिस्समावत्वस्मिन्......... देवहूत्याग् स्वाहा। (यमायेदम्)॥३॥ वायुरन्तरिक्षस्याधिपतिस्समावत्वस्मिन्...... स्वाहा। (वायव इदम्)॥४॥ सूर्योदिवोधिपतिस्समावत्वस्मिन्...... स्वाहा। (सूर्यायेदम्)॥५॥ चन्द्रमानक्षत्राणामधिपतिस्समावत्वस्मिन्... स्वाहा। (चन्द्रमस इदम्)॥६॥ बृहस्पतिर्ब्रह्मणोधिपतिस्समावत्वस्मिन्.... स्वाहा। (बृहस्पतय इदम्)॥७॥ मित्रस्सत्यानामधिपतिस्समावत्वस्मिन्..... स्वाहा। (मित्रायेदम्)॥८॥ वरुणोपामधिपतिस्समावत्वस्मिन्..... स्वाहा। (वरुणायेदम्)॥९॥ समुद्रस्स्रोत्यानामधिपतिस्समावत्वस्मिन्....... स्वाहा। (समुद्रायेदम्)॥१०॥
-[[TODO: परिष्कार्यम्]]
+(इन्द्रायेदम्)॥२॥
 
-> अन्नँ साम्राज्यानामधिपतिस्समावत्वस्मिन्.......स्वाहा। (अन्नायेदम्)॥११॥ सोम ओषधीनामधिपतिस्समावत्वस्मिन्..... स्वाहा। (सोमायेदम्)॥१२॥ सविता प्रसवानामधिपतिस्समावात्वस्मिन्........स्वाहा। (सवित्र इदम्)॥१३॥ रुद्रः पशूनामधिपतिस्समावत्वस्मिन्....... स्वाहा। (रुद्रायेदम्)॥१४॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ यम\ पृथिव्याः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+</div>
+
+(यमायेदम्)॥३॥
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०४\ वायुरन्तरिक्षस्य" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+</div>
+
+(वायव इदम्)॥४॥
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०५\ सूर्यो\ दिवः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+</div>
+
+(सूर्यायेदम्)॥५॥
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ चन्द्रमा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+</div>
+
+(चन्द्रमस इदम्)॥६॥
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ बृहस्पतिर्ब्रह्मणः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+</div>
+
+(बृहस्पतय इदम्)॥७॥
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०८\ मित्रस्सत्यानाम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+</div>
+
+(मित्रायेदम्)॥८॥
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०९\ वरुणोऽपाम्\ ," url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+</div>
+
+(वरुणायेदम्)॥९॥
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १०\ समुद्रस्स्रोत्यानाम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+</div>
+
+(समुद्रायेदम्)॥१०॥
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ११\ अन्नँ" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+</div>
+
+(अन्नायेदम्)॥११॥
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १२\ सोम\ ओषधीनाम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+</div>
+
+(सोमायेदम्)॥१२॥
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १३\ सविता" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+</div>
+
+(सवित्र इदम्)॥१३॥
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १४\ रुद्र\ पशूनाम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+</div>
+
+(रुद्रायेदम्)॥१४॥
 
 अप उपस्पृश्य 
 
@@ -2027,8 +2085,17 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/4/07_rAShTrabhRnmantrAH/12_bhuvanasyapate_yasya_ta.md">
 </div>
 
-(भुवनस्यत्य इदम्)॥७॥ परमेष्ठ्यधिपतिर्मृत्युर्गन्धर्वस्तस्य विश्वमप्सरसो भुवोनामस इदं ब्रह्म.......... स्वाहा। (मृत्यवे गन्धर्वायेदम्।) ताभ्यस्वाहा। (विश्वस्मा अप्सरोभ्य इदम्)॥८॥ सुक्षितिस्सुभूतिर्भद्रकृत्सु वर्वान्पर्जन्यो गन्धर्वस्तस्यविद्युतोप्सरसोरुचोनामस इदं ब्रह्म......... स्वाहा। (पर्जन्याय गन्धर्वायेदम्।) ताभ्यस्स्वाहा। (विद्युद्भ्य
-[[TODO: परिष्कार्यम्]]
+(भुवनस्यत्य इदम्)॥७॥
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:१२|१३)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/07_rAShTrabhRnmantrAH">
+</div>
+
+(मृत्यवे गन्धर्वायेदम्।) ताभ्यस्वाहा। (विश्वस्मा अप्सरोभ्य इदम्)॥८॥
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:१४|१५)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/07_rAShTrabhRnmantrAH">
+</div>
+
+(पर्जन्याय गन्धर्वायेदम्।) ताभ्यस्स्वाहा। (विद्युद्भ्य
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:१६|१७|१८|१९|२०)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/07_rAShTrabhRnmantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - १६ दूरेहेतिरमृडयो</summary>
@@ -2134,8 +2201,10 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 
 मन्त्रः -- 
 
-> यन्मआत्मनो मिन्दाभूदग्निस्तत्पुनराहार्जातवेदा विचर्षणिस्स्वाहा। (अग्नये जातवेदसे विचर्षणय इदम्।)
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/2/05_bhaxAnuvAkaH/07_yan_ma.md">
+</div>
+
+(अग्नये जातवेदसे विचर्षणय इदम्।)
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/2/05_bhaxAnuvAkaH/08_punar_agnish.md">
 पु᳓नर् अग्नि᳓श् च᳓क्षुर् **अदात्**  
@@ -2286,8 +2355,8 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 
 इति दक्षिणस्यां तर्पयति। उपवीति। अप उपस्पृश्य।
 
-> अदितेन्वमग्ग्स्थाः .... प्रासावीः,
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/12_adite-nvama.NsthAH_anumate-nvama.NsthAH.md">
+</div>
 
 दक्षिणोत्तर प्रणिध्योः आवाहित-देवताः यथा स्थानं प्रतिष्ठापयामि दक्षिणोत्तर-प्रणिध्योरुपान्ताङ्गुष्ठानामिकाभिः पवित्रम् अक्षतं गृहीत्वा पर्यायतो जुहोति।
 
@@ -2354,8 +2423,8 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 
 अद्भिः प्रोक्ष्य, अप उपस्पृश्य "आप्यायन्तामि"ति नात्यग्रं जुहोति। 
 
-> आप्यायन्तामाप ओषधयो मरुतां पृषतयस्थदिवं गच्छततोनो वृष्टिमेरय स्वाहा।
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०५|०६|०७)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/13_srug-vyUhanAdiH">
+</div>
 
 (अद्भ्य ओषधीभ्य इदम्) इत्य विच्छिन्नम् आस्तीर्य नैर्ऋत्ये दहेत्। अविच्छिन्नेन ब्रह्मवर्चसायेति यजमानो भवतीति विज्ञायते
 

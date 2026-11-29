@@ -1467,7 +1467,7 @@ yát ← yá- (pronoun)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-19.47)
 
 - द्वे᳓
 - स्रुती᳓ (*TS*-7, *RV*-1/7, *TB*-2)

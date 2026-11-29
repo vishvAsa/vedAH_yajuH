@@ -1093,8 +1093,8 @@ title = "२८ चूडाकर्म"
 **तु᳓रं भ᳓गस्य धीमहि** ॥
 </div>
 
-तत्सवितुर्वरेण्यं॰ चोदयात् ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11/26_yata_indra.md">
 य᳓त इन्द्र भ᳓यामहे  

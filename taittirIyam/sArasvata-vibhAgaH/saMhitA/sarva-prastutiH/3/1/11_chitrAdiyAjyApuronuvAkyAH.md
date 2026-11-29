@@ -2393,7 +2393,7 @@ in whose vow the lord of nourishment is established—that Sarasvant we would in
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-3.1.11)
 
 - य᳓स्य
 - व्रत᳓म्

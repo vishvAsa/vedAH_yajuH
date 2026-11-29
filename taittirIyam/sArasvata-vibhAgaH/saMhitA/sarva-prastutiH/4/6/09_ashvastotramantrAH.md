@@ -740,7 +740,7 @@ sūnā́ḥ ← sūnā́- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-25.36)
 
 - य᳓त्
 - नी᳓क्षणम् (*MS*-1, *TS*-1)
@@ -3659,7 +3659,7 @@ míthu ← míthu (invariable)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-25.43)
 
 - मा᳓
 - त्वा
@@ -4182,7 +4182,7 @@ vājī́ ← vājín- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-25.44)
 
 - न᳓
 - वै᳓

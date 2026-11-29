@@ -1593,7 +1593,7 @@ ví ← ví (invariable)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-17.60)
 
 - उक्षा᳓
 - समुद्रे᳓ (*TS*-7/51, *RV*-29/131, *TB*-1/22, *TK*-1/3, *AV*-10/66, *SB-M*-7/71, *SB-K*-8/74, *VS-M*-7/35, *VS-K*-6/33, *KS*-2/14)
@@ -1618,7 +1618,7 @@ ví ← ví (invariable)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-17.60)
 
 - उक्षा᳓
 - समुद्रे᳓ (*MS*-7/62, *TS*-7/51, *RV*-29/131, *TB*-1/22, *TK*-1/3, *AV*-10/66, *SB-M*-7/71, *SB-K*-8/74, *VS-M*-7/35, *VS-K*-6/33)
@@ -2183,7 +2183,7 @@ With the impulsion of invigorating food, with uplifting power [he] lifted me up;
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.6.3)
 
 - वा᳓जस्य
 - मा

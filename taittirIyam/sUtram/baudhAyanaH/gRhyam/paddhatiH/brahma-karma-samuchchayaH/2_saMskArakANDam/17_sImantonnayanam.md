@@ -108,8 +108,10 @@ title = "१७ सीमन्तोन्नयनम्"
 </details>
 </div>
 
- (इत्येतयोः, सिनीवाल्या इदं॰) ॥ कुहूमहं॰ विधेम स्वाहा ॥ 
-[[TODO: परिष्कार्यम्]]
+ (इत्येतयोः, सिनीवाल्या इदं॰) ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/3/11_yAjyApuronuvAkyAH/48_kuhUm_aham.md">
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/3/11_yAjyApuronuvAkyAH/52_kuhUr_devAnAm.md">
 कुहू᳓र् देवा᳓नाम् अमृ᳓तस्य प᳓त्नी  

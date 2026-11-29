@@ -2156,7 +2156,7 @@ he drew up the sacred word from the midst of the Brahman; from below, upward he 
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-2.3.14)
 
 - प्र᳓
 - यः᳓
@@ -2184,7 +2184,7 @@ he drew up the sacred word from the midst of the Brahman; from below, upward he 
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-2.3.14)
 
 - प्र᳓
 - यः᳓

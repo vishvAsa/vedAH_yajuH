@@ -5269,7 +5269,7 @@ svā́hā ← svā́hā (invariable)
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-2.6.12)
 
 - मा᳓तली
 - क᳓वैः (*TK*-0/1)
@@ -5971,7 +5971,7 @@ yajñé ← yajñá- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-2.6.12)
 
 - अ᳓ङ्गिरोभिः (*TS*-5/34, *RV*-9/40, *TB*-0/10, *TK*-0/3, *AV*-5/27, *SB-M*-0/21, *SB-K*-0/20, *VS-M*-0/4, *VS-K*-0/3, *KS*-0/8)
 - आ᳓

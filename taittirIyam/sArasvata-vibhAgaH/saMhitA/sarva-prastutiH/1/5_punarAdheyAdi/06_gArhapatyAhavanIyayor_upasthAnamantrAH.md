@@ -1267,7 +1267,7 @@ svastáye ← svastí- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-1.5.6)
 
 - सः᳓
 - नः

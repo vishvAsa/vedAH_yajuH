@@ -226,8 +226,21 @@ title = "३४ अस्थिक्षेपविधिः"
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/119/09_hantAhaM_pRthivImimAM.md">
 </div>
 
-॥९॥ ओषमित्पृथिवीमहं जनानीह वेहवा । कुवित्सो॰ ॥ १०॥ दिवि मे अन्यः पक्षोधो अन्यमाकृषम् । कुवित्सो॰ ॥११॥ अहमस्मि महामहोऽभिनभ्यमुदीषितः । कुवित्सो॰ ॥१२॥ गृहो याम्यरङ्कृतो देवेभ्यो हव्यवाहनः । कुवित्सो॰ ॥१३॥
-[[TODO: परिष्कार्यम्]]
+॥९॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/119/10_oShamitpRthivImahaM_janghanAnIha.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/119/11_divi_me.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/119/12_ahamasmi_mahAmaho_abhinabhyamudIShitaH.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/119/13_gRho_yAmyaraMkRto.md">
+</div>
+
+॥१३॥
  
  इति त्रयोदशभिः,
  

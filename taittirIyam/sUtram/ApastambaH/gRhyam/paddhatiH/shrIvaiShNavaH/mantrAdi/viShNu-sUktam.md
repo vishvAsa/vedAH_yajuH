@@ -1287,7 +1287,7 @@ víśvā ← víśva- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-5.20)
 
 - प्र᳓
 - त᳓त्

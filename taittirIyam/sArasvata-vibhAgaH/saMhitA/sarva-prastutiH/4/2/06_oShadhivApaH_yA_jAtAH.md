@@ -902,7 +902,7 @@ yát ← yá- (pronoun)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-12.79)
 
 - अश्वत्थे᳓
 - वः
@@ -1795,7 +1795,7 @@ táva ← tvám (pronoun)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.2.6)
 
 - उ᳓ञ् (*MS*-2)
 - शु᳓ष्माः
@@ -2247,7 +2247,7 @@ yát ← yá- (pronoun)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.2.6)
 
 - अ᳓ति
 - वि᳓श्वाः
@@ -3715,7 +3715,7 @@ sá ← sá- ~ tá- (pronoun)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.2.6)
 
 - अव-प᳓तन्तीः (*TS*-1, *RV*-1, *VS-M*-1, *KS*-1)
 - अवदन्

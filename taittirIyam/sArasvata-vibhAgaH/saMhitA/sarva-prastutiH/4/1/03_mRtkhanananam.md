@@ -1988,7 +1988,7 @@ yájamāne ← √yaj- (root)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-3.5.11)
 
 - सी᳓द
 - होतः

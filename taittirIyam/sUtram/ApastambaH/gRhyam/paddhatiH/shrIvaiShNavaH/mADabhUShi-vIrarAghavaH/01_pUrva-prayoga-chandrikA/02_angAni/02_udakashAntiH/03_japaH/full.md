@@ -370,6 +370,7 @@ title = "+०३ जपः (पूर्णपाठः)"
 
 
 
+
 ‘इन्द्रं वो विश्वतस्परि हवामहे' इत्यनुवाकं"
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/6_aiShTika-yAjamAnAdi/12_kAmyeShTi-mantrAH">
@@ -840,7 +841,7 @@ vrajé ← vrajá- (nominal stem)
 - आ᳓
 - गो᳓-मति
 - व्रजे᳓
-- भजा (*TS*-1, *AV*-1)
+- भजा (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *AV*-1, ऋग्वेदे भज)
 - त्व᳓म्
 - नः
 </details>
@@ -7980,7 +7981,7 @@ sénāḥ ← sénā- (nominal stem)
 - सम्-क्र᳓न्दनः (*TS*-1, *RV*-1, *AV*-2, *VS-M*-1, *VS-K*-2, *MS*-1)
 - अनि-मिषः᳓
 - एक-वीरः᳓
-- शतम् (*MS*-7, *TB*-1, *SB-M*-2, *SB-K*-2, *VS-K*-1)
+- शत᳓म् (*RV*-83/100, *TS*-24/76)
 - से᳓नाः
 - अजयत्
 - साक᳓म्
@@ -15944,6 +15945,7 @@ Ally of it we make thee, O lord of the bays.
 
 
 
+
 ‘अग्नेर्मन्वे’ इत्यनुवाकान्,
 
 <div class="js_include" includetitle="true" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/7/15_ashvamedha-yAjyAnuvAkyAH_mRgAram_agner_manve/">
@@ -16337,7 +16339,7 @@ distressed, I praise Indra, I call upon him repeatedly: may he release us from d
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.7.15)
 
 - यः᳓
 - सं-ग्राम᳓म् (*MS*-25/41, *TS*-15/20, *TB*-1, *SB-M*-4/11, *SB-K*-3/10)
@@ -16735,7 +16737,7 @@ who have become the two overlords of all: release us from transgression.
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.7.15)
 
 - वायोः᳓
 - सवितुः᳓
@@ -27919,7 +27921,7 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-13.3)
 
 - ब्र᳓ह्म
 - जज्ञान᳓म्
@@ -31573,6 +31575,8 @@ to your heroic power, O Indra.
 
 
 
+
+
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/9_shukla-kRShNa-pashvAdi-mantrAH">
 <details open><summary><h4>०९ शुक्लकृष्णपश्वादीनां सूक्तानि ...{Loading}...</h4></summary>
 
@@ -33329,7 +33333,7 @@ I considered myself a partaker of nectar then, when I satisfied you, the golden-
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.6.1)
 
 - आ᳓त्
 - इ᳓त्
@@ -33535,7 +33539,7 @@ ráṇāya ← ráṇa- (nominal stem)
 - दधातन
 - महे᳓
 - र᳓णाय
-- च᳓क्षमे (मूल-पाठः)
+- च᳓क्षसे (*RV*-20, *TS*-10, काठके च᳓क्षमे लिपिदोषः)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -46231,7 +46235,7 @@ víśvā ← víśva- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-5.20)
 
 - प्र᳓
 - त᳓त्
@@ -49417,6 +49421,7 @@ To the foundation, svāhā!
 
 
 
+
 'उदुत्तमं वरुण’, ‘अस्तभ्नाद् द्यां’, ‘यत्किञ्चेदं’, ‘कितवासो', ‘अवते हेडः,' 'तत्त्वायामि' इति वरुण-सूक्तं
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/04_vAruNam">
@@ -49943,7 +49948,7 @@ vratā́ni ← vratá- (nominal stem)
 
 (Non-differing pada-s from the almost identical RV-8.42.1)
 
-- अ᳓स्तभ्रात् (मूल-पाठः)
+- अ᳓स्तभ्नात् (*RV*-2, *TS*-1, *MS*-1, काठके अ᳓स्तभ्रात् लिपिदोषः)
 - द्या᳓म्
 - ऋषभः᳓ (*MS*-29/54, *TS*-13/25, *RV*-0/4, *TB*-17/33, *TK*-1, *AV*-9/24, *SB-M*-23/36, *SB-K*-22/39, *VS-M*-6/20, *VS-K*-6/19)
 - विश्व᳓-वेदाः
@@ -52156,6 +52161,8 @@ Dies bitt' ich dich, verehrend mit Gebeten, und darum wirbt mit Opfertrank der O
 
 
 
+
+
 <details><summary>वडवूरु-श्रीनिवास-विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
 अत्र प्रतिसर-जप-काले "हिरण्य-वर्णा इत्य् अनुवाक" इतिवद्  
@@ -52927,7 +52934,7 @@ Indra, with his powers, [held back] you, the divine [waters]; therefore the name
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.6.1)
 
 - अप-काम᳓म्
 - स्य᳓न्दमानाः
@@ -53101,7 +53108,7 @@ One god stood by when you came flowing;
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.6.1)
 
 - ए᳓कः
 - देवः᳓
@@ -53525,7 +53532,7 @@ I considered myself a partaker of nectar then, when I satisfied you, the golden-
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.6.1)
 
 - आ᳓त्
 - इ᳓त्
@@ -53723,7 +53730,7 @@ ráṇāya ← ráṇa- (nominal stem)
 - दधातन
 - महे᳓
 - र᳓णाय
-- च᳓क्षमे (मूल-पाठः)
+- च᳓क्षसे (*RV*-20, *TS*-10, काठके च᳓क्षमे लिपिदोषः)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -54657,7 +54664,7 @@ naḥ ← ahám (pronoun)
 
 - तस्मै → **त᳓स्मै** (स्वर-लोपः, *MS*-74/5550, *TS*-128/4761, *RV*-58/3136, *TB*-31/2709, *TK*-5/363, *AV*-84/3165, *SB-M*-176/20457, *SB-K*-199/20018, *VS-M*-33/780, *VS-K*-31/660)
 - अ᳓रम् (*MS*-5, *TS*-4, *RV*-46, *TB*-3/6, *TK*-1, *AV*-2, *SB-M*-2/3, *SB-K*-1, *VS-M*-4, *VS-K*-4)
-- गमाम (*MS*-2, *TS*-3, *RV*-2, *AV*-1, *VS-M*-2, *VS-K*-2)
+- गमाम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-2, *TS*-3, *RV*-2, *AV*-1, *VS-M*-2, *VS-K*-2)
 - वः (अनुदात्तम्, पा॰ ८.१.१८, *MS*-231, *TS*-190, *RV*-565, *TB*-51, *TK*-6, *AV*-273, *SB-M*-143, *SB-K*-148, *VS-M*-114, *VS-K*-70)
 - य᳓स्य (*MS*-155/3763, *TS*-134/3385, *RV*-207/4011, *TB*-71/1735, *TK*-2/227, *AV*-112/3120, *SB-M*-143/8327, *SB-K*-136/8438, *VS-M*-28/651, *VS-K*-25/609)
 - क्षयाय → **क्ष᳓याय** (स्वर-लोपः, *MS*-7/18, *TS*-6/19, *RV*-24/72, *TB*-0/1, *AV*-2/5, *SB-M*-3/8, *SB-K*-3/8, *VS-M*-4/8, *VS-K*-8/11)
@@ -55521,7 +55528,7 @@ Indra, with his powers, [held back] you, the divine [waters]; therefore the name
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.6.1)
 
 - अप-काम᳓म्
 - स्य᳓न्दमानाः
@@ -55695,7 +55702,7 @@ One god stood by when you came flowing;
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.6.1)
 
 - ए᳓कः
 - देवः᳓
@@ -56119,7 +56126,7 @@ I considered myself a partaker of nectar then, when I satisfied you, the golden-
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.6.1)
 
 - आ᳓त्
 - इ᳓त्
@@ -56317,7 +56324,7 @@ ráṇāya ← ráṇa- (nominal stem)
 - दधातन
 - महे᳓
 - र᳓णाय
-- च᳓क्षमे (मूल-पाठः)
+- च᳓क्षसे (*RV*-20, *TS*-10, काठके च᳓क्षमे लिपिदोषः)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -57251,7 +57258,7 @@ naḥ ← ahám (pronoun)
 
 - तस्मै → **त᳓स्मै** (स्वर-लोपः, *MS*-74/5550, *TS*-128/4761, *RV*-58/3136, *TB*-31/2709, *TK*-5/363, *AV*-84/3165, *SB-M*-176/20457, *SB-K*-199/20018, *VS-M*-33/780, *VS-K*-31/660)
 - अ᳓रम् (*MS*-5, *TS*-4, *RV*-46, *TB*-3/6, *TK*-1, *AV*-2, *SB-M*-2/3, *SB-K*-1, *VS-M*-4, *VS-K*-4)
-- गमाम (*MS*-2, *TS*-3, *RV*-2, *AV*-1, *VS-M*-2, *VS-K*-2)
+- गमाम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-2, *TS*-3, *RV*-2, *AV*-1, *VS-M*-2, *VS-K*-2)
 - वः (अनुदात्तम्, पा॰ ८.१.१८, *MS*-231, *TS*-190, *RV*-565, *TB*-51, *TK*-6, *AV*-273, *SB-M*-143, *SB-K*-148, *VS-M*-114, *VS-K*-70)
 - य᳓स्य (*MS*-155/3763, *TS*-134/3385, *RV*-207/4011, *TB*-71/1735, *TK*-2/227, *AV*-112/3120, *SB-M*-143/8327, *SB-K*-136/8438, *VS-M*-28/651, *VS-K*-25/609)
 - क्षयाय → **क्ष᳓याय** (स्वर-लोपः, *MS*-7/18, *TS*-6/19, *RV*-24/72, *TB*-0/1, *AV*-2/5, *SB-M*-3/8, *SB-K*-3/8, *VS-M*-4/8, *VS-K*-8/11)

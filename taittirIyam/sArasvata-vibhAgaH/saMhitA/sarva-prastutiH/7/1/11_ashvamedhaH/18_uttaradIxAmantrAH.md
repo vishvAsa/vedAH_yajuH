@@ -933,7 +933,7 @@ may we mount the divine boat with good oars, guiltless, unswerving, for well-bei
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-21.6)
 
 - सु-त्रा᳓माणम्
 - पृथिवी᳓म्

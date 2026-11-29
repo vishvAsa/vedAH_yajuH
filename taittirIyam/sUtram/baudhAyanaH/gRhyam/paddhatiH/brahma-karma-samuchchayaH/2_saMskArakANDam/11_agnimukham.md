@@ -1353,8 +1353,10 @@ Conquering by truth, truth-aboded Agni is the Gandharva;
 शं᳓ न एधि द्विप᳓दे शं᳓ च᳓तुष्पदे ।
 </div>
 
- (वास्तोष्पतय इदं॰) ॥ त्र्यंबकं यजामहे सुगंधिं पुष्टिवर्धनम् ॥ उर्वारुकमिव बंधनान्मृत्योर्मुक्षीय मामृतात्स्वाहा ॥ (त्र्यंबकायेदं॰) ॥ 
-[[TODO: परिष्कार्यम्म]]
+ (वास्तोष्पतय इदं॰) ॥ <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/059/12_tryambakaM_yajAmahe.md">
+</div>
+
+स्वाहा ॥ (त्र्यंबकायेदं॰) ॥
 
 व्याहृतीश्च हुत्वा सौविष्टकृतमुत्तरार्धपूर्वार्धे जुहोति - 
 
