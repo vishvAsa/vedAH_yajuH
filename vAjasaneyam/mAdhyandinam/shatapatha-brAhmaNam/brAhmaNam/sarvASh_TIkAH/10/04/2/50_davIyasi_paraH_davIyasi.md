@@ -60,7 +60,7 @@ In the course of a half-month, his first body is fashioned, in another (half-mon
 - अस्क्रियत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काण्व-ब्राह्मणम् - 5/10 व्यत्यस्त-स्वराः)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - काण्व-ब्राह्मणम् - 4/10 व्यत्यस्त-स्वराः)</summary>
 
 - दवीयसि → **द᳓वीयसि** (*TS*-0/1, *RV*-0/1, *AV*-0/2, *SB-M*-4/5, *MS*-0/1)
 - प᳓रः (*RV*-4, *AV*-3, *TS*-1, *TB*-6, *MS*-2)
@@ -71,5 +71,5 @@ In the course of a half-month, his first body is fashioned, in another (half-mon
 - स᳓र्वः (*TS*-10/287, *RV*-6/68, *TB*-3/159, *TK*-0/114, *AV*-11/444, *SB-M*-85/2265, *VS-M*-2/55, *VS-K*-0/41, *KS*-1/43, *MS*-28/419)
 - कृत्स्नः᳓ (*TB*-0/1, *SB-M*-26/107)
 - स᳓म् (*MW*, *RV*-608, *AV*-562, *TS*-547, *VS-M*-187, *TB*-367, *TK*-14, *KS*-174, *MS*-668)
-- स्क्रियते → **स्क्रिय᳓ते** (*SB-M*-2)
+- स्क्रियते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *SB-M*-2)
 </details>

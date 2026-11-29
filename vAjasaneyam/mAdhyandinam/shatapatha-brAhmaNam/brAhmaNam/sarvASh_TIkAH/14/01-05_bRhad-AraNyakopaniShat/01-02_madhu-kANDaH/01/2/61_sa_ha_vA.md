@@ -56,7 +56,7 @@ Thus, whoever knowing this, fashions him in both these forms, he fash- ions the 
 - कृत्स्न᳓म् (*TB*-0/1, *SB-M*-76/107)
 - प्रजा᳓-पतिम् (*TS*-46/437, *RV*-0/5, *TB*-22/248, *TK*-2/46, *AV*-7/76, *SB-M*-116/774, *VS-M*-1/44, *VS-K*-0/42, *KS*-2/48, *MS*-34/297)
 - स᳓म् (*MW*, *RV*-608, *AV*-562, *TS*-547, *VS-M*-187, *TB*-367, *TK*-14, *KS*-174, *MS*-668)
-- स्करोति᳓ (*SB-M*-2)
+- स्करोति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *SB-M*-2)
 </details>
 
 <details><summary>सायणः</summary>

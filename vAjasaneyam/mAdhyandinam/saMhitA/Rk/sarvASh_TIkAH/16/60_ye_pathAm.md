@@ -73,7 +73,7 @@ at a thousand leagues away we unstring their bows.
 - सहस्र-योजने᳓ (*MS*-10, *TS*-2, *SB-M*-3/5, *SB-K*-3/5, *VS-M*-10, *VS-K*-10)
 - अ᳓व (*MS*-474, *TS*-497, *RV*-217, *TB*-363, *TK*-2, *AV*-114, *SB-M*-594, *SB-K*-561, *VS-M*-42, *VS-K*-39)
 - ध᳓न्वानि (*MS*-10/20, *TS*-2/13, *RV*-7/33, *TB*-0/1, *AV*-1/14, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-10/18, *VS-K*-10/18)
-- तन्मसि (*MS*-10, *TS*-2, *VS-M*-10, *VS-K*-10)
+- तन्मसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-10, *TS*-2, *VS-M*-10, *VS-K*-10)
 </details>
 
 <details><summary>उवट-टीका</summary>

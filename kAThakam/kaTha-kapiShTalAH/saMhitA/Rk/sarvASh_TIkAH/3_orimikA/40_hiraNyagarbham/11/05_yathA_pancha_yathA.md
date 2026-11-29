@@ -41,7 +41,7 @@ he who knows Yama should declare it, as the sole ṛṣi [declares] to him who u
 - जानते᳓ (*SB-K*-0/1, *VS-M*-0/1, *VS-K*-0/4)
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम् - 5/16 व्यत्यस्त-स्वराः)</summary>
 
 - य᳓था (*TS*-123, *RV*-238, *TB*-39, *TK*-5, *SB-K*-683, *VS-K*-13, *KS*-37, *MS*-122)
 - प᳓ञ्च (*TS*-57/61, *RV*-40, *TB*-17, *TK*-4, *AV*-35, *SB-M*-112/113, *SB-K*-214/220, *VS-M*-9, *VS-K*-9, *KS*-21, *MS*-54/64)

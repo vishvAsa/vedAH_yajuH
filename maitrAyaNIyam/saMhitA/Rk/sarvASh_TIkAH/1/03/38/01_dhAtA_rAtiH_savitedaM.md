@@ -47,7 +47,7 @@ Tvaṣṭṛ, Viṣṇu, rejoicing together with progeny, bestow wealth upon the
 - दधातु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-22, *RV*-13, *TB*-5, *TK*-2, *AV*-49, *SB-M*-24, *SB-K*-28, *VS-M*-13, *VS-K*-10, *KS*-11)
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 2/16 व्यत्यस्त-स्वराः)</summary>
 
 - धाता᳓ (*MS*-15/33, *TS*-24/76, *RV*-8/16, *TB*-9/14, *TK*-1, *AV*-32/38, *SB-M*-9/15, *SB-K*-9/14, *VS-M*-5/17, *VS-K*-4/14)
 - रातिः᳓ (*MS*-6/11, *TS*-3/6, *RV*-23/76, *TB*-2/4, *AV*-5/11, *SB-M*-1/6, *SB-K*-2/7, *VS-M*-3/8, *VS-K*-3/8)
