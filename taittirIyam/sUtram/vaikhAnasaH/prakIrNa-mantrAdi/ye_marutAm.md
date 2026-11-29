@@ -45,10 +45,10 @@ by that you (together) protect the secret of the "cows".
 
 The mantra is close but not identical to a triShTubh mantra of the atri-s to agni as rudra with an association with viShNu in the maNDala 5 of the R^igveda RV 5.3.3:
 
-> तव॑ श्रि॒ये म॒रुतो॑ **मर्जयन्त॒**+++(=मार्जयन्ति)+++  
-रुद्र॒ यत् ते॒ **जनि॑म॒** +++(वैद्युतलक्षणं)+++ चारु॑ चि॒त्रम् ।  
-प॒दं यद् विष्णो॑र् उप॒मं **नि॒धायि॒**  
-तेन॑ **पासि॒** गुह्यं॒ नाम॒ गोना॑म् ॥
+> त᳓व श्रिये᳓ मरु᳓तो **मर्जयन्त**+++(=मार्जयन्ति)+++  
+रु᳓द्र य᳓त् ते **ज᳓निम** +++(वैद्युतलक्षणं)+++ चा᳓रु चित्र᳓म् ।  
+पदं᳓ य᳓द् वि᳓ष्णोर् उपमं᳓ **निधा᳓यि**  
+ते᳓न **पासि** गु᳓ह्यं ना᳓म गो᳓नाम् ॥
 
 It is clear that the vaikhAnasa mantra is derived from the RV one.  At first sight, one might think the vaikhAnasa-s intended to give the RV mantra but have erroneously recorded it. However, we believe that the vaikhAnasa-s, deliberately, albeit clumsily, reworked the RV mantra to make it viShNu-centric
 </details>

@@ -101,7 +101,7 @@ title = "भू-सूक्तम्"
 </details>
 </div>
 
-(स्वाहा॑ ॥ विष्णुपत्न्या इदं न मम) ॥
+(स्वा᳓हा ॥ विष्णुपत्न्या इदं न मम) ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/14_tredhA_viShNururugAyo.md">
 <details open><summary><h2>14 त्रेधा विष्णुरुरुगायो ...{Loading}...</h2></summary>
@@ -114,4 +114,4 @@ title = "भू-सूक्तम्"
 </details>
 </div>
 
-(स्वाहा॑ ॥ विष्ण॒व इदं न मम) ॥
+(स्वा᳓हा ॥ विष्णव इदं न मम) ॥

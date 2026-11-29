@@ -2823,9 +2823,9 @@ title = "२१ २ ब्रह्ममेधः"
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/11_hotR-hRdayam/23_sapta_yunjanti_ratham.md">
 सप्त᳓ **युञ्जन्ति** र᳓थम् ए᳓क-चक्रम् +++(सूर्यस्य)+++। (27)  
-ए᳓को अ᳓श्वो **वहति** [[सप्त-नामा᳓|सप्त᳓-नामा]] ।  
-त्रिणा᳓भि चक्र᳓म् अज᳓रम् [[अ᳓नर्वम्|अनर्व᳓म्]] ।  
-ये᳓नेमा᳓ वि᳓श्वा भु᳓वनानि **[[तस्थुः|तस्थुः᳓]]** ।
+ए᳓को अ᳓श्वो **वहति** सप्त᳓-नामा ।  
+त्रिणा᳓भि चक्र᳓म् अज᳓रम् अनर्व᳓म् ।  
+ये᳓नेमा᳓ वि᳓श्वा भु᳓वनानि **तस्थुः᳓** ।
 </div>
 
 <div class="js_include" detailsPattern="विश्वास-प्रस्तुतिः - (?:१२|१३|१४|१५|१६|१७|१८)(?:\s|$).*" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/11_hotR-hRdayam">

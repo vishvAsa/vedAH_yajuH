@@ -18,7 +18,7 @@ title = "२४ अग्नि-प्रदानम्"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/01_dAhAntam/20_shRtay.N_yadA_karasi.md">
-शृतय्ँ᳓ यदा᳓ **[[कर᳓सि|क᳓रसि]]** [[जातवेदो᳓|जातवेदो]]  
+शृतय्ँ᳓ यदा᳓ **क᳓रसि** जातवेदो  
 +अ᳓थेम् एनं **प᳓रिदत्तात्** पितृ᳓भ्यः ।  
 यदा᳓ **ग᳓च्छात्य्** अ᳓सु-**नीतिम्** एता᳓म्  
 अ᳓था देवा᳓नाव्ँ वशनी᳓र् **भवाति** ।
