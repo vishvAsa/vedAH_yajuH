@@ -83,7 +83,7 @@ the consecration has come down, dominant and fierce.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ येनावपत्सविता</summary>
 
 ये᳓ना᳓वपत्सविता᳓ क्षुरे᳓ण ।  
 सो᳓मस्य रा᳓ज्ञो व᳓रुणस्य विद्वा᳓न् ।  

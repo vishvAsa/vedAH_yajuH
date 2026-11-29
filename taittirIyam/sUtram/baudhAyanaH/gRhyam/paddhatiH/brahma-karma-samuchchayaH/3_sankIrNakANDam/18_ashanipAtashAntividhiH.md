@@ -93,7 +93,12 @@ title = "१८ अशनिपातशान्तिविधिः"
 देवा᳓ अग्निं᳓ धारयन् द्रविणोदा᳓म्
 </div>
 
- ॥ ३ ॥ स मातरिश्वा पुरुवारपुष्टिविंदद्गातुं तनयाय स्वर्वित् । विशां गोपा जनिता रोदस्योर्देवा अग्निं॰ ॥ ४ ॥ 
+॥ ३ ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/096/04_sa_mAtarishvA.md">
+</div>
+
+॥ ४ ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/096/05_naktoShAsA_varNamAmemyAne.md">
 न᳓क्तोषा᳓सा व᳓र्णम् आमे᳓मियाने  
@@ -139,7 +144,6 @@ title = "१८ अशनिपातशान्तिविधिः"
 </div>
 
  ॥ ९ ॥ 
-[[TODO: परिष्कार्यम्]]
 
 (सर्वत्र, अग्नय इदं॰) ॥ ततः स्विष्टकृदादि होमशेषं समाप्य, 
 

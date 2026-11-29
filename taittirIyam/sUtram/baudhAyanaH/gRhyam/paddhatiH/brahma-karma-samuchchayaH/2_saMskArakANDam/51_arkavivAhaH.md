@@ -10,8 +10,22 @@ title = "५१ अथार्कविवाहः"
 
 इति ॥ ततोऽलङ्क्रत्याऽर्कं स्पृष्ट्वाऽऽदित्यमुपतिष्ठते – 
 
-> सूर्यो देवीमुषसँ रोचमानामर्यः । न योषामभ्येति पश्चात् । यत्रा नरो देवयन्तो युगानि । वितन्वते प्रतिभद्राय भद्रम् ॥१॥ भद्रा अश्वा हरितः सूर्यस्य । चित्रा एदग्वा अनुमाद्यासः॥ नमस्यन्तो दिव आ पृष्ठमस्थुः । परिद्यावापृथिवी यन्ति सद्यः ॥२॥ तत्सूर्यस्य देवत्वं तन्महित्वम् । मध्या कर्तोर्विततँ सञ्जभार ॥ यदेदयुक्त हरितः सधस्थात् । आद्रात्री वासस्तनुते सिमस्मै ॥३॥ तन्मित्रस्य वरुणस्याभिचक्षे । सूर्यो रूपं कृणुते द्यौरुपस्थे । अनन्तमन्यदुशदस्य पाजः । कृष्णमन्यद्धरितः सम्भरन्ति ॥४॥ अधो देवा उदिता सूर्यस्य । निरँ हसः पिपृतां निरवद्यात् ॥ तन्नो मित्रो वरुणो मामहन्ताम् । अदितिः सिन्धुः पृथिवी उत द्यौः ॥५॥
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ सूर्यो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ भद्रा\ अश्वा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ तत्सूर्यस्य" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/115/05_tanmitrasya_varuNasyAbhichaxe.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०५\ अद्या\ देवा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni">
+</div>
+
+॥५॥
 
 इति पञ्चभिः ॥ अथ वस्त्रं माङ्गल्यसूत्रं चार्के बध्वा - 'पुण्याहं स्वस्ति ऋद्धिम्' इति वाचयेदादित्योऽत्र देवता ॥ पूर्वोक्तविधिनाऽग्निमुपसमाधाय सम्परिस्तीर्याज्यं संस्कृत्य स्रुक्स्रुवं सम्मृज्यादित्यं ध्यायन्नर्कं गृह्णाति - 
 

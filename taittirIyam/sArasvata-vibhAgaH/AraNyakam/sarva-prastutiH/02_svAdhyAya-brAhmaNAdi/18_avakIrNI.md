@@ -18,7 +18,7 @@ Atonement for the violation of the vow of chastity. (From 1 to 8).
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ कतिधा ऽवकीर्णी</summary>
 
 कतिधा᳓ ऽवकीर्णी+++(=भग्नव्रतो ब्रह्मचारी रेतःस्कन्दादिकम् कृत्वा)+++ प्रविश᳓ति +++(देवान् नाशाय)+++?
 </details>
@@ -41,7 +41,7 @@ Atonement for the violation of the vow of chastity. (From 1 to 8).
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ चतुर्धेत्याहुर्</summary>
 
 चतुर्धे᳓त्याहुर् ब्रह्मवादि᳓नो -
 </details>
@@ -69,7 +69,7 @@ The speakers of the sacred knowledge say: in four ways,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ मरुतः प्राणैर्,</summary>
 
 मरु᳓तः प्राणै᳓र्,
 </details>
@@ -87,7 +87,7 @@ by the breaths to Maruts,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ इन्द्रं बलेन,</summary>
 
 इ᳓न्द्रं ब᳓लेन,
 </details>
@@ -113,7 +113,7 @@ by the vigours to Indra,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ बृहस्पतिम्</summary>
 
 बृ᳓हस्प᳓तिं ब्रह्मवर्चसे᳓नाग्नि᳓मेवे᳓तरेण स᳓र्वेण।
 </details>
@@ -136,7 +136,7 @@ by the splendor of the sacred knowledge to Brhaspati and by the all others to Fi
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ तस्यैताम्</summary>
 
 त᳓स्यैतां᳓ प्रा᳓यश्चित्तिं विदा᳓ञ् चकार सुदेवः᳓ काश्यपो᳓ -
 </details>
@@ -159,7 +159,7 @@ Sudeva, the son of Kasyapa, has found out this atonement of that.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ यो ब्रह्मचार्य्</summary>
 
 यो᳓ ब्रह्मचार्य् अ᳙वकि᳓रेद्  
 अमावास्या᳙याँ रा᳓त्र्याम् अग्निं᳓ प्रणी᳓योपसमाधा᳓य  
@@ -195,7 +195,7 @@ Sudeva, the son of Kasyapa, has found out this atonement of that.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ अमृतव्ँ वा</summary>
 
 अमृ᳓तव्ँ वा᳓ आ᳓ज्यम्।
 </details>
@@ -213,7 +213,7 @@ Nectar is, verily, the ghee;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ अमृतमेवात्मन्</summary>
 
 अमृ᳓तमेवा᳓त्म᳓न्+++(नि)+++ धत्ते।
 </details>
@@ -236,7 +236,7 @@ he puts in himself the ghee, the nectar.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० हुत्वा</summary>
 
 हुत्वा᳓ प्र᳓यताञ्जलिः᳓ क᳓वातिर्यङ्ङ्+++(=ईषत्तिर्यङ्)+++ अग्नि᳓मभि᳓मन्त्रयेत -
 </details>
@@ -267,7 +267,7 @@ he puts in himself the ghee, the nectar.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ "सम् मा</summary>
 
 "स᳓म् मा ऽऽसिञ्चन्तु मरु᳓तस्  
 स᳓म् इ᳓न्द्रस् सं᳓ बृ᳓हस्प᳓तिः ।  
@@ -295,7 +295,7 @@ he puts in himself the ghee, the nectar.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ प्रति हास्मै</summary>
 
 प्र᳓ति हास्मै मरु᳓तः प्राणा᳓न् दधति,
 </details>
@@ -313,7 +313,7 @@ he puts in himself the ghee, the nectar.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ प्रतीन्द्रो</summary>
 
 प्र᳓ती᳓न्द्रो ब᳓लं,
 </details>
@@ -331,7 +331,7 @@ Indra puts vigour in him,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ प्रति</summary>
 
 प्र᳓ति बृ᳓हस्प᳓तिर् ब्रह्मवर्चसं᳓,
 </details>
@@ -349,7 +349,7 @@ Brhaspati puts the splendor of the sacred knowledge in him,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ प्रत्यग्निरितरत्सर्वँ</summary>
 
 प्र᳓त्यग्नि᳓रित᳓रत्स᳓र्वँ।
 </details>
@@ -372,7 +372,7 @@ the fire puts all others in him,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ सर्वतनुर्भूत्वा</summary>
 
 स᳓र्वतनुर्भूत्वा᳓ स᳓र्वमा᳓युरेति।
 </details>
@@ -395,7 +395,7 @@ becoming full in all the limbs of the body he obtains the whole (span of) life.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ त्रिरभिमन्त्रयेत</summary>
 
 त्रि᳓रभि᳓मन्त्रयेत -
 </details>
@@ -413,7 +413,7 @@ becoming full in all the limbs of the body he obtains the whole (span of) life.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ त्रिषत्या हि</summary>
 
 त्रि᳓षत्या+++(=त्रिवारानुष्ट्ःआने सत्यमिदं न तु कपटरूपमिति विश्वासो येषाम्)+++ हि᳓ देवा᳓।
 </details>
@@ -436,7 +436,7 @@ for the gods are thrice (fully) true.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ … यो</summary>
 
 … यो᳓ ऽपूत इव म᳓न्येत +++(ब्रह्मचारी)+++ स᳓ इत्थ᳓ञ् जुहुयादित्थ᳓मभि᳓मन्त्रयेत।
 </details>
@@ -454,7 +454,7 @@ for the gods are thrice (fully) true.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० पुनीत</summary>
 
 पु᳓नीत एवा᳓त्मा᳓नम्।
 </details>
@@ -472,7 +472,7 @@ he makes (in this way) purified himself;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ आयुरेवात्मन्</summary>
 
 आ᳓युरेवा᳓त्म᳓न् धत्ते।
 </details>
@@ -530,7 +530,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ कतिधावकीर्णी</summary>
 
 कतिधा᳓वकीर्णी प्रविश᳓ति
 </details>
@@ -543,7 +543,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ चतुर्धेत्याहुर्ब्रह्मवादिनो</summary>
 
 चतुर्धे᳓त्याहुर्ब्रह्मवादि᳓नो मरु᳓तः प्राणै᳓रि᳓न्द्रं ब᳓लेन बृ᳓हस्प᳓तिं ब्रह्मवर्चसे᳓नाग्नि᳓मेवे᳓तरेण स᳓र्वेण
 </details>
@@ -561,7 +561,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ तस्यैताम्</summary>
 
 त᳓स्यैतां᳓ प्रा᳓यश्चित्तिं विदा᳓ञ्चकार सुदेवः᳓ काश्यपो᳓
 </details>
@@ -579,7 +579,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ यो</summary>
 
 यो᳓ ब्रह्मचार्य᳙वकि᳓रेदमावास्या᳙याँ रा᳓त्र्यामग्निं᳓ प्रणी᳓योपसमाधा᳓य द्वि᳓रा᳓ज्यस्योपघा᳓तञ्जुहोति
 </details>
@@ -592,7 +592,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ कामावकीर्णोऽस्म्यवकीर्णोऽस्मि</summary>
 
 का᳓मा᳓वकीर्णोऽस्म्य᳓वकीर्णोऽस्मि का᳓म का᳓माय स्वा᳓हा
 </details>
@@ -613,7 +613,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ कामाभिद्रुग्धोऽस्म्यभिद्रुग्धोऽस्मि</summary>
 
 का᳓मा᳓भिद्रुग्धोऽस्म्य᳓भिद्रुग्धोऽस्मि का᳓म का᳓माय स्वा᳓हे᳓त्यमृ᳓तव्ँ वा᳓ आ᳓ज्यममृ᳓तमेवा᳓त्म᳓न्धत्ते
 </details>
@@ -639,7 +639,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ हुत्वा</summary>
 
 हुत्वा᳓ प्र᳓यताञ्जलिः᳓ क᳓वातिर्यङ्ङग्नि᳓मभि᳓मन्त्रयेत
 </details>
@@ -665,7 +665,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ सम्माऽऽसिञ्चन्तु</summary>
 
 स᳓म्माऽऽसिञ्चन्तु मरु᳓तस्स᳓मि᳓न्द्रस्सं᳓ बृ᳓हस्प᳓तिः । स᳓म्माय᳓मग्नि᳓स्सिञ्चत्वा᳓युषा च ब᳓लेन चा᳓युष्मन्तङ्करोतमे᳓ति
 </details>
@@ -691,7 +691,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० प्रति हास्मै</summary>
 
 प्र᳓ति हास्मै मरु᳓तः प्राणा᳓न्दधति
 </details>
@@ -709,7 +709,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ प्रतीन्द्रो बलम्</summary>
 
 प्र᳓ती᳓न्द्रो ब᳓लं
 </details>
@@ -722,7 +722,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ प्रति</summary>
 
 प्र᳓ति बृ᳓हस्प᳓तिर्ब्रह्मवर्चसं᳓
 </details>
@@ -735,7 +735,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ प्रत्यग्निरितरत्सर्वँ</summary>
 
 प्र᳓त्यग्नि᳓रित᳓रत्स᳓र्वँ
 </details>
@@ -748,7 +748,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३४ सर्वतनुर्भूत्वा</summary>
 
 स᳓र्वतनुर्भूत्वा᳓ स᳓र्वमा᳓युरेति
 </details>
@@ -774,7 +774,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ त्रिरभिमन्त्रयेत</summary>
 
 त्रि᳓रभि᳓मन्त्रयेत त्रि᳓षत्या हि᳓ देवा᳓
 </details>
@@ -800,7 +800,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ योऽपूत इव</summary>
 
 यो᳓ऽपूत इव म᳓न्येत स᳓ इत्थ᳓ञ्जुहुयादित्थ᳓मभि᳓मन्त्रयेत पु᳓नीत एवा᳓त्मा᳓नमा᳓युरेवा᳓त्म᳓न्धत्ते
 </details>
@@ -826,7 +826,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३७ वरो दक्षिणा</summary>
 
 व᳓रो द᳓क्षिणा व᳓रेणैव᳓ व᳓रँ स्पृणोत्यात्मा᳓ हि᳓ व᳓रः । (21) ॥ 18 ।
 </details>

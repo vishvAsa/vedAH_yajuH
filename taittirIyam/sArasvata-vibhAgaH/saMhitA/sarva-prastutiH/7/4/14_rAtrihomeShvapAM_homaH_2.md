@@ -15,7 +15,7 @@ title = "१४ रात्रिहोमेष्वपां होमः �
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ अद्भ्यस् स्वाहा</summary>
 
 अद्भ्य᳓स् स्वा᳓हा ।
 </details>
@@ -45,7 +45,7 @@ To waters hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ वहन्तीभ्यस्</summary>
 
 व᳓हन्तीभ्यस् स्वा᳓हा ।
 </details>
@@ -68,7 +68,7 @@ To those that flow hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ परिवहन्तीभ्यस्</summary>
 
 परिव᳓हन्तीभ्यस् स्वा᳓हा ।
 </details>
@@ -96,7 +96,7 @@ To those that flow around hail
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ समन्तव्ँ</summary>
 
 समन्तव्ँ᳓ व᳓हन्तीभ्यस् स्वा᳓हा ।
 </details>
@@ -124,7 +124,7 @@ To those that flow all about hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ शीघ्रव्ँ</summary>
 
 शी᳓घ्रव्ँ व᳓हन्तीभ्यस्स्वा᳓हा ।
 </details>
@@ -154,7 +154,7 @@ To those that flow swiftly hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ शीभव्ँ</summary>
 
 शी᳓भव्ँ व᳓हन्तीभ्यस् स्वा᳓हा ।
 </details>
@@ -177,7 +177,7 @@ To those that flow quickly hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ उग्रव्ँ</summary>
 
 उग्रव्ँ᳓ व᳓हन्तीभ्यस् स्वा᳓हा ।
 </details>
@@ -209,7 +209,7 @@ To those that flow wildly hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ भीमव्ँ</summary>
 
 भीमव्ँ᳓ व᳓हन्तीभ्यस् स्वा᳓हा ।
 </details>
@@ -232,7 +232,7 @@ To those that flow terribly hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ अम्भोभ्यस्</summary>
 
 अ᳓म्भोभ्यस् स्वा᳓हा । +++(अम्भांसि अस्मिन् लोके भवाः आपः 'अयं वै लोकोम्भांसि' इति ब्राह्मणम् ।)+++
 </details>
@@ -255,7 +255,7 @@ To the waters of earth hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० नभोभ्यस् स्वाहा</summary>
 
 न᳓भोभ्यस् +++(अन्तरिक्षस्थाभ्यः)+++ स्वा᳓हा ।
 </details>
@@ -278,7 +278,7 @@ To those of the atmosphere hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ महोभ्यस् स्वाहा</summary>
 
 म᳓होभ्यस् +++(द्युस्थाभ्यः)+++ स्वा᳓हा ।
 </details>
@@ -301,7 +301,7 @@ To those of the sky hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ सर्वस्मै स्वाहा</summary>
 
 स᳓र्वस्मै स्वा᳓हा ॥ [40]
 </details>

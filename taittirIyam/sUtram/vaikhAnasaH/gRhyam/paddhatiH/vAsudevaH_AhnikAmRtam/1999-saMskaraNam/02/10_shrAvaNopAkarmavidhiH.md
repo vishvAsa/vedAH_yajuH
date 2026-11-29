@@ -23,6 +23,7 @@ title = "१० श्रावणोपाकर्मविधिः"
 [[170]]
 
 > अदितेनु मन्यस्य....... देवसवितः प्रसुव। प्रजापतये काण्ड-ऋषये स्वाहा। (प्रजापतये काण्ड-ऋषय इदम्)। 
+[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/018/06_sadasaspatimadbhutaM_priyamindrasya.md">
 स᳓दसस्प᳓तिम् अ᳓द्भुतं  
@@ -77,7 +78,6 @@ title = "१० श्रावणोपाकर्मविधिः"
 </div>
 
  (प्र।)
-[[TODO: परिष्कार्यम्]]
 
 पञ्च-समिधः हावयेत्, शिष्यः 
 

@@ -98,16 +98,28 @@ Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the f
 </div>
 
 इति उत्तरे परिस्तृणामि ॥ दक्षिणान् उत्तरान्, उत्तरान् अधरान् कुर्यात् । पात्रोतरासनं पात्रसादनम् - आज्यस्थालीं जुहू प्रोक्षणीं सुवं सादयित्वा आयामपवित्रतः परिमाणं प्रोक्षणीसँस्कारः । प्रोक्षणीपात्रमादाय अक्षतैः सह - अप आसिच्य - त्रिरुत्पूय - पात्राणि उत्तानानि कृत्वा, त्रिः प्रोक्ष्य - प्रोक्षणीशेषं दक्षिणतो निधाय - आज्यपात्रमादाय, अपरेणाग्निं पवित्रान्तर्हितायाम् आज्यस्थाल्याम् आज्यं निरुप्य - उदीचोऽङ्गारान् निरूह्य - तेष्वधिश्रित्य, अभिद्योत्य, द्वे दर्भाग्रे प्रच्छिद्य प्रक्षाल्य प्रत्यस्य, पुनरभिद्योत्य - त्रिः पर्यग्निकृत्वा, उदगुद्वास्य, अङ्गारान् अग्नौ प्रत्यूह्य - बर्हिरास्तीर्य - बर्हिष्याज्यं निधाय - उदगग्राभ्यां पवित्राभ्यां पुनराहारमाज्यं त्रिरुत्पूय - विस्रस्य पवित्रम् - अद्भिः संस्पृश्य अग्नौ प्रहरति । अत्र जुहूं स्रुवञ्च निष्टप्य दर्भैः संमृज्य पुनर्निष्टप्य - प्रोक्ष्य - निधाय दर्भान् अद्भिः सँस्पर्श्य अग्नौ प्रहरति । अग्निं परिषिञ्चति ।  
-१. ‘ओम् अदि॒तेऽनु॑मन्यस्व'  
-२. ‘ओम् अनु॑म॒तेऽनु॑म॒न्यस्व’  
-३. 'ओं सर॑स्व॒तेऽनु॑म॒न्यस्व'  
+१.
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/01_adite-nu_manyasva.md">
+अ᳓दिते᳓ऽनु मन्यस्व। +++(इति दक्षिणतः, प्राचीनम्)+++
+</div>
+
+२.
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/02_anumate-nu_manyasva.md">
+अ᳓नुमते᳓+++(=ऊनचन्द्रे पूर्णमासि)+++ ऽनु मन्यस्व। +++(इति पश्चिमाद् उदीचीनम्)+++
+</div>
+
+३.
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/03_saras-vate-nu_manyasva.md">
+स᳓रस्-वते᳓+++(→छान्दसो गुणः)+++ ऽनु मन्यस्व। +++(इति उत्तरतः प्राचीनम्)+++
+</div>
 ४. 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/04_deva_savitaH.md">
 दे᳓व सवितः प्र᳓सुव। +++(इति प्रागारम्भं प्रदक्षिणं)+++
 </div>
-
- [[TODO:परिष्कार्यम्??]]
 
 [[183]]
 

@@ -531,7 +531,25 @@ Savitr, Varuna, Brhaspati, the worshipful, the slayer of Raksases, hail!
 शं᳓ नो र᳓जसस् प᳓तिर् अस्तु जिष्णुः᳓
 </div>
 
- ॥५॥ शन्न इन्द्रो वसुभिर्देवो अस्तु शमादित्येभिर्वरुणः सुशंसः । शन्नो रुद्रो रुद्रेभिर्जलाषः शन्नस्त्वष्टा ग्निभिरिह शृणोतु स्वाहा ॥६॥ शन्नः सोमो भवतु ब्रह्म शन्नः शन्नो ग्रावाणः शमु सन्तु यज्ञाः । शन्नः स्वरणां मितयो भवन्तु शन्नः प्रस्वः शम्वस्तु वेदिः स्वाहा ॥७॥ 
+ ॥५॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/035/06_shaM_na.md">
+शं᳓ न इ᳓न्द्रो व᳓सुभिर् देवो᳓ अस्तु  
+श᳓म् आदित्ये᳓भिर् व᳓रुणः सुशं᳓सः  
+शं᳓ नो रुद्रो᳓ रुदरे᳓भिर्+ ज᳓लाषः  
+शं᳓ नस् त्व᳓ष्टा ग्ना᳓भिर् इह᳓ शृणोतु
+</div>
+
+ ॥६॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/035/07_shaM_naH.md">
+शं᳓ नः सो᳓मो भवतु ब्र᳓ह्म शं᳓ नः  
+शं᳓ नो ग्रा᳓वाणः श᳓म् उ सन्तु यज्ञाः᳓  
+शं᳓ नः स्व᳓रूणाम् मित᳓यो भवन्तु  
+शं᳓ नः प्रसु᳓वः श᳓म् उ अस्तु वे᳓दिः
+</div>
+
+ ॥७॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/035/08_shaM_naH.md">
 शं᳓ नः सू᳓र्य उरुच᳓क्षा उ᳓द् एतु  
@@ -540,7 +558,16 @@ Savitr, Varuna, Brhaspati, the worshipful, the slayer of Raksases, hail!
 शं᳓ नः सि᳓न्धवः श᳓म् उ सन्तु आ᳓पः
 </div>
 
- ॥८॥ शन्नो अदितिर्भवतु व्रतेभिः शन्नो भवन्तु मरुतः स्वर्काः । शन्नो विष्णुः शमु पूषा नो अस्तु शन्नो भवित्रं शम्वस्तु वायुः स्वाहा ॥९॥ 
+ ॥८॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/035/09_shaM_no.md">
+शं᳓ नो अ᳓दितिर् भवतु व्रते᳓भिः  
+शं᳓ नो भवन्तु मरु᳓तः सुअर्काः᳓  
+शं᳓ नो वि᳓ष्णुः श᳓म् उ पूषा᳓ नो अस्तु  
+शं᳓ नो भवि᳓त्रं श᳓म् उ अस्तु वायुः᳓
+</div>
+
+ ॥९॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/035/10_shaM_no.md">
 शं᳓ नो देवः᳓ सविता᳓ त्रा᳓यमाणः  
@@ -567,7 +594,16 @@ Savitr, Varuna, Brhaspati, the worshipful, the slayer of Raksases, hail!
 शं᳓ नो भवन्तु पित᳓रो ह᳓वेषु
 </div>
 
- ॥१२॥ शन्नो अजएकपाद्देवो अस्तु शन्नोऽहिर्बुध्न्य शं समुद्रः । शन्नो अपान्नपात्पेरुरस्तु शन्नः पृश्निर्भवतु देवगोपा स्वाहा ॥१३॥ 
+ ॥१२॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/035/13_shaM_no.md">
+शं᳓ नो अज᳓ ए᳓कपाद् देवो᳓ अस्तु  
+शं᳓ नो अ᳓हिर् बुध्नि᳓यः शं᳓ समुद्रः᳓  
+शं᳓ नो अपां᳐᳓ न᳓पात् पेरु᳓र् अस्तु  
+शं᳓ नः पृ᳓श्निर् भवतु देव᳓गोपा
+</div>
+
+ ॥१३॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/035/14_AdityA_rudrA.md">
 आदित्या᳓ रुद्रा᳓ व᳓सवो जुषन्त  
@@ -586,7 +622,6 @@ Savitr, Varuna, Brhaspati, the worshipful, the slayer of Raksases, hail!
 </div>
 
  ॥१५॥ 
-[[TODO: परिष्कार्यम्]]
 
 इति शन्नसूक्तेन च हुत्वा, ‘शन्नो देवीः॰' इति मन्त्रेण शमीसमिदाज्यचर्वाज्यपञ्चगव्याप्लुतदूर्वाभिः, तथा ब्रह्मादित्रिपञ्चाशद्देवतानाममन्त्रैः मध्वाज्यदुग्धाप्लुतव्रीहिमुद्गयवैः पायसेन च हुत्वा स्विष्टकृदादि प्रागुत्तरपरिषेकात्कृत्वाऽग्रेणाऽग्निं दर्भस्तम्वेषु हुतशेषं निदधाति – 
 

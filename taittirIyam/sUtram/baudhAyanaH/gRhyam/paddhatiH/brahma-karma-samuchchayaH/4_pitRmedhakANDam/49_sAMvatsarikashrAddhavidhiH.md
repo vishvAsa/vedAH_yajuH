@@ -1106,8 +1106,23 @@ In this realm may a noble be born, an archer, a hero, a great charioteer!
 शय्ँ᳓यो᳓र् अभि᳓ स्रवन्तु नः ।
 </div>
 
-चरणं पवित्रं विततं पुराणम् । येन पूतस्तरति दुष्कृतानि ॥ तेन पवित्रेण शुद्धेन पूताः । अति पाप्मानमरातिं तरेम ॥ लोकस्य द्वारमर्चिमत्पवित्रम् । ज्योतिष्मद्भ्राजमान महस्वत् ॥ अमृतस्य धारा बहुधा दोहमानम् । चरणन्नो लोके सुधितां दधातु। 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:०२|०३)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/3/03_4">
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ चरणं पवित्रम्</summary>
+
+च᳓रणं पवि᳓त्रं वि᳓ततं पुराण᳓म् ।  
+ये᳓न पूत᳓स्त᳓रति दुष्कृता᳓नि ।  
+ते᳓न पवि᳓त्रेण शुद्धे᳓न पूताः᳓ ।  
+अ᳓ति पाप्मा᳓नम᳓रातिं तरेम ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ लोकस्य</summary>
+
+लोक᳓स्य द्वा᳓रमर्चिम᳓त्पवि᳓त्रम् ।  
+ज्यो᳓तिष्मद्भ्रा᳓जमानं म᳓हस्वत् ।  
+अमृ᳓तस्य धा᳓रा बहुधा᳓ दो᳓हमानम् ।  
+च᳓रणं नो लोके᳓ सु᳓धितां दधातु ।
+</details>
+</div>
 
 > पृथिव्यां यानि तीर्थानि यानि तीर्थानि सागरे ।  
 तानि सर्वाणि तीर्थानि पदे विप्रस्य दक्षिणे 
@@ -1514,7 +1529,12 @@ Thou art the glittering of Soma; as thine may my glittering be.
 
 इति पठित्वा ब्राह्मणेभ्यो विश्वेदेवपूर्वं 
 
-> श्रद्धायां प्राणे निविष्टोऽमृत जुहोमि । श्रद्धायामपाने निविष्टो॰मि । श्रद्धायां व्याने॰ । श्रद्धायांमुदाने॰ । श्रद्धायाँ समाने नि॰ । ब्रह्मणि म आत्माऽमृतत्वाय । अमृतोपस्तरणमसि" 
+> श्रद्धायां प्राणे निविष्टोऽमृत जुहोमि । श्रद्धायामपाने निविष्टो॰मि । श्रद्धायां व्याने॰ । श्रद्धायांमुदाने॰ । श्रद्धायाँ समाने नि॰ ।
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/04_brahmaNi_ma.md">
+</div>
+
+अमृतोपस्तरणमसि" 
 [[TODO: परिष्कार्य्म्]]
 
 इत्यापोशनं दत्वा ‘विश्वेषां देवानामक्षय्यमस्तु' इति विश्वेदेवसमीपे दर्भेषु पूर्ववद्यवोदकं दत्वा (प्राचीनावीती) 'पितृपिता॰ नामक्षय्यमस्तु' इति पितृसमीपे तिलोदकं दद्यात् । ('अस्तु अक्षय्यम्' इति प्र॰)। उपवीती -
@@ -1846,6 +1866,7 @@ may the gods, with Indra as their chief, with Varuna as their king, protect thee
 इत्याशिषो दद्युः ॥ प्राचीनावीती 
 
 > उत्तिष्ठत पितरः प्रेत शूराय यमस्य पन्थामनुयाता पुराणम् । धत्तादस्मासु द्रविणं यच्च भद्रं प्र णो बूताद्भागधान्देवतासु
+[[TODO: परिष्कार्यम्]]
 
 'पितृ॰ पिता रूपानुद्वासयामि', इति दर्भहस्तः पित्रादीनुद्वास्य, 
  
@@ -1861,7 +1882,6 @@ may the gods, with Indra as their chief, with Varuna as their king, protect thee
 </details>
 </div>
 
-[[TODO: परिष्कार्यम्]]
  
  इति प्रसाद्य 
  
@@ -1985,8 +2005,6 @@ may the gods, with Indra as their chief, with Varuna as their king, protect thee
 > कुलाभिवृद्धयर्थं पिण्डपूजां करिष्ये
 
 इति सङ्कल्प्य गन्धादिभिरभ्यर्च्य, अपूपादिकं ताम्बूलञ्च निवेद्य षड्भिर्नमस्कारैर्विपर्यासमुपतिष्ठते- (प्राचीनावीती) 
-
-> नमो वः पितरो रसाय पितरो नमो वो य एतस्मिन्लोके स्थ युष्माँ स्तेऽनु येऽस्मिन्लोके मां तेऽनु य एतस्मिन्लोके स्थ यूयं तेषां वसिष्ठा भूयास्त येऽस्मिन्लोकेऽहं तेषां वसिष्ठो भूयासम् ॥ 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/2/05_bhaxAnuvAkaH/namo_vaH.md">
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2310,8 +2328,6 @@ ye that are in this world, of these may I be the most fortunate.
 </details>
 </details>
 </div>
-
-[[TODO: परिष्कार्यम्]]
 
 इति षड्भिः ॥ अथ वीरं याचते -- 
 

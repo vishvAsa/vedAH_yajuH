@@ -24,7 +24,7 @@ title = "2"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ भूर्! अग्निञ्</summary>
 
 भू᳓र्! अग्नि᳓ञ् च पृथिवी᳓ञ् च मा᳓ञ् च ।  
 त्रीँ᳓श् च लोका᳓न्त् सव्ँवत्सर᳓ञ् च ।  
@@ -89,7 +89,7 @@ title = "2"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ भुवो वायुञ्</summary>
 
 भु᳓वो वायु᳓ञ् चान्त᳓रिक्षञ् च मा᳓ञ्च ।  
 त्रीँ᳓श्च लोका᳓न्त् सव्ँवत्सर᳓ञ्च ।  
@@ -118,7 +118,7 @@ title = "2"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ स्वर् आदित्यञ्</summary>
 
 स्व᳙र् आदित्य᳓ञ् च दि᳓वञ् च मा᳓ञ् च ।  
 त्रीँ᳓श्च लोका᳓न्त् सव्ँवत्सर᳓ञ्च ।  
@@ -155,7 +155,7 @@ title = "2"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ भूर् भुवस्</summary>
 
 भू᳓र् भु᳓वस् स्व᳙श् चन्द्र᳓मसञ् च दि᳓शश् च मा᳓ञ्च ।  
 त्रीँ᳓श्च लोका᳓न्त् सव्ँवत्सर᳓ञ्च ।  

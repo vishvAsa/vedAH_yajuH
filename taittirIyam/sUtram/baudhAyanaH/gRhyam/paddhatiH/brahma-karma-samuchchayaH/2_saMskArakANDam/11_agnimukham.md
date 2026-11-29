@@ -364,6 +364,7 @@ ______________
 [[TODO: परिष्कार्यम्]]
 
 > ॐ या तिरश्ची निपद्यसेहं विधरणी इति ॥ तां त्वा घृतस्य धारयाग्नौ सराधिनी यजे स्वाहा ॥ (तिर्यङ्निपद्यमानायै विधरण्यै सँ राधिन्या इदं॰) ॥ ॐ सँ राधिन्यै देव्यै स्वाहा ॥ (सँ राधिन्यै देव्या इदं॰) ॥ ॐ प्रसाधिन्यै देव्यै स्वाहा ॥ (प्रसाधिन्यै देव्या इद॰) ।। ॐ भूः स्वाहा ॥ (अग्नय इदं॰) ॥ ॐ भुवः स्वाहा । (वायव इदं॰) ॥ ॐ सुवः स्वाहा । (सूर्यायेदं॰) ॥ 
+[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ भूर्\ भुवस्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/6_aiShTika-yAjamAnAdi/02_paridhyanumantraNAdi">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ भूर् भुवस्</summary>
@@ -373,11 +374,13 @@ ______________
 </div>
 
  (प्रजापतय इदं॰) ॥ 
-[[TODO: परिष्कार्यम्]]
 
 "अथ चरूत्सेकप्रायश्चित्तं करिष्ये" इति संकल्प्य ॥ 
 
-> ॐ अग्नये[^१_१४] स्वाहा ॥ (अग्नय इदं॰) ॥ ॐ यमाय स्वाहा ॥ (यमायेदं॰) ॥ अप उपस्पृश्य ॥ ॐ वरुणाय स्वाहा ।। (वरुणायेदं॰) ॥ ॐ सोमाय स्वाहा ॥ (सोमायेदं॰) ॥ व्याहृतीश्च हुत्वा आज्येन चरुमाप्याययति- ॐ आप्यायस्व समेतु ते विश्वतः सोम वृष्णियम्। 
+> ॐ अग्नये[^१_१४] स्वाहा ॥ (अग्नय इदं॰) ॥ ॐ यमाय स्वाहा ॥ (यमायेदं॰) ॥ अप उपस्पृश्य ॥ ॐ वरुणाय स्वाहा ।। (वरुणायेदं॰) ॥ ॐ सोमाय स्वाहा ॥ (सोमायेदं॰) ॥
+[[TODO: परिष्कार्यम्]]
+
+व्याहृतीश्च हुत्वा आज्येन चरुमाप्याययति-
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/091/16_A_pyAyasva.md">
 **आ᳓ प्यायस्व स᳓मेतु** ते  
@@ -389,9 +392,6 @@ ______________
 स᳓न्ते प᳓याँसि स᳓मु यन्तु वा᳓जास्सव्ँ᳓वृ᳓ष्णियान्यभिमातिषा᳓हः ।  
 आप्या᳓यमानो अमृ᳓ताय सोम दिवि᳓ श्र᳓वाँस्युत्तमा᳓नि धिष्व ॥ [32]
 </div>
-
- 
-[[TODO: परिष्कार्यम्]]
 
 [^१_१४]: 
 
@@ -498,8 +498,50 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 
 अथाभ्यातानान् जुहोति - 
 
-> अग्निर्भूतानामधिपतिः स मावत्वस्मिन्ब्रह्मन्नस्मिन्क्षत्रेऽस्यामाशिष्यस्यां पुरोधायामस्मिन्कर्मन्नस्यां देवहूत्याँ स्वाहा ॥ (अग्नये भूतानामधिपतय इदं॰) ॥ इंद्रो ज्येष्ठानामधिपतिः स मावत्वस्मिन्ब्रह्मन्नस्मिन्क्षत्रेऽस्यामाशिष्यस्यां पुरोधायामस्मिन्कर्मन्नस्यां देवहूत्याँ स्वाहा ॥ (इन्द्राय ज्येष्ठानामधिपतय इदं॰) ॥ यमः पृथिव्या अधिपतिः स मावत्वस्मिन्॰ देवहूत्याँ स्वाहा ॥ (यमाय पृथिव्या अधिपतय इदं॰) ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ अग्निर्भूतानाम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ अग्निर्भूतानाम्</summary>
+
+अग्नि᳓र्भूता᳓नाम् अ᳓धिपतिस् स᳓ माऽवतु   
+[अस्मि᳓न् ब्र᳓ह्मन्न् +++(अस्मिन्ब्रह्मण्य् इत्यथर्ववेदे)+++᳓  
+अस्मि᳓न् क्षत्रे᳙  
+ऽस्याम् आशि᳓ष्य्  
+अस्या᳓म् पुरोधा᳓याम्  
+अस्मि᳓न् क᳓र्मन्न्  
+अस्यां᳓ देव᳓हूत्याम् [स्वा᳓हा᳓]॥]
+</details>
+</div>
+
+ (अग्नये भूतानामधिपतय इदं॰) ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ इन्द्रो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ इन्द्रो</summary>
+
+इ᳓न्द्रो ज्येष्ठा᳓नाम्  [अ᳓धिपतिस् स᳓ माऽवतु] ,  
+[अस्मि᳓न् ब्र᳓ह्मन्न्  
+अस्मि᳓न् क्षत्रे᳙  
+ऽस्याम् आशि᳓ष्य्  
+अस्या᳓म् पुरोधा᳓याम्  
+अस्मि᳓न् क᳓र्मन्न्  
+अस्यां᳓ देव᳓हूत्याम् [स्वा᳓हा᳓]॥]
+</details>
+</div>
+
+ (इन्द्राय ज्येष्ठानामधिपतय इदं॰) ॥ 
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ यम\ पृथिव्याः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ यम पृथिव्याः</summary>
+
+यमᳶ᳓ पृथिव्याः᳓      [अ᳓धिपतिस् स᳓ माऽवतु] ,  
+[अस्मि᳓न् ब्र᳓ह्मन्न्  
+अस्मि᳓न् क्षत्रे᳙  
+ऽस्याम् आशि᳓ष्य्  
+अस्या᳓म् पुरोधा᳓याम्  
+अस्मि᳓न् क᳓र्मन्न्  
+अस्यां᳓ देव᳓हूत्याम् [स्वा᳓हा᳓]॥]  
+</details>
+</div>
+
+ (यमाय पृथिव्या अधिपतय इदं॰) ॥
 
 अप उपस्पृश्य ॥ 
 
@@ -1123,6 +1165,7 @@ Conquering by truth, truth-aboded Agni is the Gandharva;
 </div>
 
  (अग्नय इदं॰) ॥ यत्पाकत्रा मनसा दनि दक्षान ॥ यज्ञस्य मन्चते मतीसः ॥ अग्निष्टद्धोता कृतुविद्विजानन् । यजिष्ठो देवाँ ऋतुशो यजाति स्वाहा । (अग्नय इदं॰) ।। 
+[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ भूरग्नये\ च" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/04_bhUr_agnaye">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ भूरग्नये च</summary>
@@ -1207,7 +1250,7 @@ Conquering by truth, truth-aboded Agni is the Gandharva;
 पाहि᳓ चतसृ᳓भिर् वसो ॥
 </div>
 
-पाह्युत द्वितीयया ॥ पाह्यूर्जं तृतीयया ।। पाहि गीर्भिश्चतसृभिर्वसो स्वाहा । (अग्नय इदं॰) ॥ 
+ (अग्नय इदं॰) ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/5_punarAdheyAdi/03_punar-AdhAna-mantrAH/03_upasthAnam/02_sapta_te.md">
 सप्त᳓ ते अग्ने समि᳓धस्, सप्त᳓ जिह्वा᳓स्  
@@ -1226,9 +1269,6 @@ Conquering by truth, truth-aboded Agni is the Gandharva;
 
 +++(अग्नये वसुनीथायेदं न मम॥)+++
 </div>
-
- 
-[[TODO: परिष्कार्यम्]]
 
 इति घृतानुषिक्ताँ[^१_२१] समिधं हुत्वा पुनस्तेनैवाज्याहुतिं जुहुयात् -- 
 
@@ -1351,7 +1391,14 @@ Conquering by truth, truth-aboded Agni is the Gandharva;
     
     इति गृ॰ संग्रहे ॥ “तत उत्थाय संस्राव्य देवा गातुविदस्त्विति" इति प्र॰ तिलके ।।
 
-> ॐ मूर्धानं दिवो अरतिं पृथिव्या वैश्वानरमृताय जातमग्निम् ॥ कविँ सम्म्राजमतिथिं जनानामासन्नापात्रं जनयंत देवाः स्वाहा ॥ (मूर्धाग्मय इदं॰) ॥ 
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/06/007/01_mUrdhAnaM_divo.md">
++++(विषुव-स्थान-रूपेण)+++ मूर्धा᳓नं दिवो᳓, अरतिं᳓+++(=चक्र-परिधिं)+++ पृथिव्या᳓,  
+वैश्वानर᳓म्, ऋत᳓+++(य्)+++ **आ᳓ जात᳓म्** अग्नि᳓म् ।  
+कविं᳓, सम्रा᳓जम्, अ᳓तिथिं ज᳓नानाम्,  
++++(विषुव-स्थान-रूपेणापि)+++ आस᳓न्न्+++(=आस्यं)+++ आ᳓ पा᳓त्रं **जनयन्त** देवाः᳓ ॥
+</div>
+
+ (मूर्धाग्मय इदं॰) ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/13_srug-vyUhanAdiH/devA_gAtuvidaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1468,7 +1515,6 @@ in/or the wind, hail!
 </div>
 
  (देवेभ्यो गातुविद्भ्य यज्ञाय परमात्मन इदं॰) ॥ 
-[[TODO: परिष्कार्यम्]]
 
 अत्र हुतशेषप्रदानं[^१_२६] प्राशनं चान्यानि तत्तत्कर्मसु विहितानि यथाम्नातं कृत्वा पूर्ववज्जुषस्व न इत्याद्यग्निं परिषिंचति - 
 

@@ -23,7 +23,7 @@ title = "०६ नमो ज्येष्ठाय"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ नमो ज्येष्ठाय</summary>
 
 न᳓मो ज्येष्ठा᳓य च
 </details>
@@ -51,7 +51,7 @@ Homage to the oldest,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ कनिष्ठाय च</summary>
 
 कनिष्ठा᳓य च +++(नमः)+++।  
 </details>
@@ -87,7 +87,7 @@ and to the youngest.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ नम पूर्वजाय</summary>
 
 न᳓मᳶ पूर्वजा᳓य च  
 </details>
@@ -115,7 +115,7 @@ Homage to the first born,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ अपरजाय च</summary>
 
 अपरजा᳓य च  +++(नमः)+++।
 </details>
@@ -151,7 +151,7 @@ and to the later born.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ नमो मध्यमाय</summary>
 
 न᳓मो मध्यमा᳓य च  
 </details>
@@ -179,7 +179,7 @@ Homage to the midmost,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अपगल्भाय च</summary>
 
 अपगल्भा᳓य च +++(नमः)+++।
 </details>
@@ -215,7 +215,7 @@ and to the immature.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ नमो जघन्याय</summary>
 
 न᳓मो जघन्या᳙य च
 </details>
@@ -243,7 +243,7 @@ Homage to the hindmost,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ बुध्नियाय च</summary>
 
 बु᳓ध्नियाय च +++(नमः)+++।  
 </details>
@@ -279,7 +279,7 @@ and to him in the depth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ नमस्सोभ्याय च</summary>
 
 न᳓मस्सोभ्या᳙य च
 </details>
@@ -309,7 +309,7 @@ Homage to Sobhya,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० प्रतिसर्याय च</summary>
 
 प्रतिस᳓र्याय च  +++(नमः)+++।  
 </details>
@@ -345,7 +345,7 @@ and to him of the amulet.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ नमो याम्याय</summary>
 
 न᳓मो  या᳓म्याय च
 </details>
@@ -373,7 +373,7 @@ Homage to him who dwelleth with Yama,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ क्षेम्याय च</summary>
 
 क्षे᳓म्याय च +++(नमः)+++।  
 </details>
@@ -410,7 +410,7 @@ and to him at peace.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ नम उर्वर्याय</summary>
 
 न᳓म उर्वर्या᳙य च
 </details>
@@ -438,7 +438,7 @@ Homage to him of the ploughed field,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ खल्याय च</summary>
 
 ख᳓ल्याय च +++(नमः)+++।  
 </details>
@@ -474,7 +474,7 @@ and to him of the threshing-floor.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ नमश्श्लोक्याय च</summary>
 
 न᳓मश्श्लो᳓क्याय च
 </details>
@@ -502,7 +502,7 @@ Homage to him of fame,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ अवसान्याय च</summary>
 
 अवसान्या᳙य च +++(नमः)+++।  
 </details>
@@ -545,7 +545,7 @@ and to him at his end. Homage to him of the wood,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ कक्ष्याय च</summary>
 
 क᳓क्ष्याय च +++(नमः)+++।  
 </details>
@@ -581,7 +581,7 @@ and to him of the thicket.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ नमश्श्रवाय च</summary>
 
 न᳓मश्श्रवा᳓य च
 </details>
@@ -609,7 +609,7 @@ Homage to sound,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ प्रतिश्रवाय च</summary>
 
 प्रतिश्रवा᳓य च  +++(नमः)+++।  
 </details>
@@ -645,7 +645,7 @@ and to echo.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० नम आशुषेणाय</summary>
 
 न᳓म आशु᳓षेणाय च
 </details>
@@ -673,7 +673,7 @@ Homage to him of the swift host,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ आशुरथाय च</summary>
 
 आशु᳓रथाय च+++(नमः)+++।  
 </details>
@@ -709,7 +709,7 @@ and to him of the swift car.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ नमश्शूराय च</summary>
 
 न᳓मश्शू᳓राय च
 </details>
@@ -737,7 +737,7 @@ Homage to the hero,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ अवभिन्दते च</summary>
 
 अवभिन्दते᳓  च᳓ +++(नमः)+++।
 </details>
@@ -773,7 +773,7 @@ and the destroyer.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ नमो वर्मिणे</summary>
 
 न᳓मो वर्मि᳓णे च
 </details>
@@ -801,7 +801,7 @@ Homage to the armoured,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ वरूथिने च</summary>
 
 वरूथि᳓ने च  +++(नमः)+++।  
 </details>
@@ -837,7 +837,7 @@ and to the corsleted.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ नमो बिल्मिने</summary>
 
 न᳓मो बिल्मि᳓ने च
 </details>
@@ -865,7 +865,7 @@ Homage to the mailed,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ कवचिने च</summary>
 
 कवचि᳓ने च +++(नमः)+++।
 </details>
@@ -901,7 +901,7 @@ and to the cuirassed.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ नमश्श्रुताय च</summary>
 
 न᳓मश्श्रुता᳓य च
 </details>
@@ -929,7 +929,7 @@ Homage to the famous,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ श्रुतसेनाय च</summary>
 
 श्रुतसेना᳓य च +++(नमः)+++॥   
 </details>

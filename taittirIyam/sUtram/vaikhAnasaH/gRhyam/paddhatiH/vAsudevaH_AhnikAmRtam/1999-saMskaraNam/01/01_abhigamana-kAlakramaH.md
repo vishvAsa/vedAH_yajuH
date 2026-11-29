@@ -338,7 +338,6 @@ title = "०१ अभिगमन-कालक्रमः"
 
 सकृदाचम्य, शिरोवेष्टनं कृत्वा 
 
-
 नवनीते --
 श्लो॥
 
@@ -577,8 +576,6 @@ title = "०१ अभिगमन-कालक्रमः"
 
 मन्त्रः --
 
-> ह
-
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:०१|०२)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_07_hiraNya-shRngam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ हिरण्यशृङ्गव्ँ (1/8 व्यत्यस्त-स्वराः)</summary>
 
@@ -608,6 +605,7 @@ title = "०१ अभिगमन-कालक्रमः"
 </div>
 
 नमोग्नयेप्सुमते नम इन्द्राय नमो वरुणाय नमो वारुण्यै नमोद्भ्यः। 
+[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/11_yadapA~N_krUray.N.md">
 य᳓द् अपा᳓ङ् क्रूरय्ँ᳓,  
@@ -623,7 +621,12 @@ title = "०१ अभिगमन-कालक्रमः"
 पाणि᳓ना ह्य् **अ᳙वम᳓र्शतु** ।
 </div>
 
-तन्मे वरुणो राजा पाणिना ह्यवमर्शतु। सोहमपापो विरजोनिर्मुक्तो मुक्तकिल्बिषः। नाकस्य पृष्ठमारुह्यगच्छेद्रह्म सलोकताम्। 
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/16_so-ham_apApo.md">
+सो᳙ऽह᳓म् अपापो᳓ वि᳓रजो  
+नि᳓र्मुक्तो मुक्त᳓-किल्बिषः ।  
+ना᳓कस्य पृष्ठ᳓म् **आरु᳓ह्य**  
+**ग᳓च्छेद्** ब्रह्म-सलोक᳓ताम् ।
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/19_imaM_me.md">
 इमं᳓ मे गङ्गे यमुने सरस्वति  
@@ -631,8 +634,6 @@ title = "०१ अभिगमन-कालक्रमः"
 असिक्निया᳓ मरुद्-वृधे वित᳓स्तया᳓  
 ऽऽर्जीकीये **श्रुणुह्या᳓** सुषो᳓मया ।
 </div>
-
-[[TODO: परिष्कार्यम्]]
 
 इति प्रणम्यः 
 
@@ -838,7 +839,11 @@ title = "०१ अभिगमन-कालक्रमः"
 
 मन्त्रः -- 
 
-> उद्धृताऽसिवराहेण कृष्णेन शतबाहुना, भूमिर्धेनुर्धरणी लोकधारिणी, मृत्तिकेहनमे पापं यन्मया दुष्कृतं कृतम्। त्वया हतेन पापेन जीवामि शरदश्शतम्। मृत्तिके देहिमे पुष्टिं त्वयि सर्वं प्रतिष्ठितम्॥ 
+> उद्धृताऽसिवराहेण कृष्णेन शतबाहुना, भूमिर्धेनुर्धरणी लोकधारिणी, मृत्तिकेहनमे पापं यन्मया दुष्कृतं कृतम्। त्वया हतेन पापेन जीवामि शरदश्शतम्।
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_07_mRttike/03_mRttike_dehi.md">
+</div>
+
 [[TODO: परिष्कार्यम्]]
 
 इति मन्त्रेण मृदं प्रार्थयित्वा, 
@@ -1326,7 +1331,11 @@ title = "०१ अभिगमन-कालक्रमः"
 
 मन्त्रः --
 
-> मित्रस्यचर्षणीधृतश्रवो देवस्य सानसिम्। सत्यञ्चित्रश्रवस्तमम्। 
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/1/06_ukhAsaMskAraH/04_mitrasya_charShaNIdhRtaH.md">
+मित्र᳓स्य चर्षणी+++(मनुष्य)+++-**धृ᳓तः**  
+श्र᳓वो+++(=श्रव्यो, शाकले अवो)+++ देव᳓स्य **सानसि᳓म्**+++(←सन् दाने)+++ ।  
+**सत्यं᳓** चित्र᳓-श्रवस्तमम् ॥
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/4/11_rAjasUyagatA_yAjyApuronuvAkyAH/mitro_janAn.md">
 मित्रो᳓ ज᳓नान् **यातयति** प्रजान᳓न्,  
@@ -1341,9 +1350,6 @@ title = "०१ अभिगमन-कालक्रमः"
 न᳓ हन्यते न᳓ जीयते +++(यस्)+++ त्वो᳓तो+++(=त्वद्रक्षितः, →तृतीया कर्मणीति स्वरः)+++ - नै᳓नम्  
 अँ᳓हो अश्नोत्य᳓न्तितो न᳓ दूरा᳓त् ॥
 </div>
-
- 
-[[TODO: परिष्कार्यम्]]
 
 > उदितार्कां प्रपद्येहमिन्द्राणीं वेदमातरम्
 सन्ध्यां वै सर्वदैवत्यां प्रणम्यपरमेश्वरीम्। 
@@ -1503,7 +1509,14 @@ title = "०१ अभिगमन-कालक्रमः"
 
 मन्त्रः --
 
-> कूप्याभ्यस्स्वाहा कूल्याभ्यस्स्वाहा विकर्याभ्यस्स्वाहा अवट्याभ्यस्स्वाहा खन्याभ्यस्स्वाहा ह्रद्याभ्यस्स्वाहा सूद्याभ्यस्स्वाहा सरस्याभ्यस्स्वाहा वैशन्तीभ्यस्स्वाहा पल्वल्याभ्यस्स्वाहा वर्ष्याभ्यस्स्वाहा अवर्ष्याभ्यस्स्वाहा ह्रादुनीभ्यस्स्वाहा पृष्ट्वाभ्यस्स्वाहा स्यन्दमानाभ्यस्स्वाहा स्थावराभ्यस्स्वाहा, सर्वाभ्यस्स्वाहा, अद्भ्यस्स्वाहा नादेयीभ्यस्स्वाहा, सैन्धवीभ्यस्वाहा, समुद्रियाभिस्स्वाहा, नादेयीभ्यस्स्वाहा वहन्तीभ्यस्स्वाहा परिवहन्तीभ्यस्स्वाहा समन्तं वहन्तीभ्यस्स्वाहा शीघ्रं, वहन्तीभ्यस्स्वाहा शीभं वहन्तीभ्यस्स्वाहा उग्रं वहन्तीभ्यस्स्वाहा भीमं वहन्तीभ्यस्स्वाहा अम्भोभ्यस्स्वाहा नभोभ्यस्स्वाहा महोभ्यस्स्वाहा सर्वस्मैस्वाहा॥ 
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०१|०२|०३|०४|०५|०६|०७|०८|०९|१०|११|१२|१३|१४|१५|१६)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/4/13_rAtrihomeShvapAM_homaH_1">
+</div>
+
+सर्वाभ्यस्स्वाहा, अद्भ्यस्स्वाहा नादेयीभ्यस्स्वाहा, सैन्धवीभ्यस्वाहा, समुद्रियाभिस्स्वाहा, नादेयीभ्यस्स्वाहा वहन्तीभ्यस्स्वाहा परिवहन्तीभ्यस्स्वाहा समन्तं
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०५|०६|०७|०८|०९|१०|११|१२)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/4/14_rAtrihomeShvapAM_homaH_2">
+</div>
+
 [[TODO: परिष्कार्यम्]]
 
 इति देवतीर्थेन पूर्वदिशि गोशृङ्गमात्रमुद्धृत्य तर्पयेत् 
@@ -1620,8 +1633,13 @@ title = "०१ अभिगमन-कालक्रमः"
 
 इति समस्तामद्याप्य। 
 
-> हरिः ॐ। हरिः ॐ। इषेत्वोर्जेत्वा वायवस्त्सोपायवस्त्सदेवो वस्सविताप्रार्पयतु श्रेष्ठतमायकर्मणे। 
-[[TODO: परिष्कार्यम्]]
+> हरिः ॐ। हरिः ॐ।
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०१|०२)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH/14_devo_vas.md">
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/001/01_agnimILe_purohitaM.md">
 अग्नि᳓म् ईळे पुरो᳓हितं  

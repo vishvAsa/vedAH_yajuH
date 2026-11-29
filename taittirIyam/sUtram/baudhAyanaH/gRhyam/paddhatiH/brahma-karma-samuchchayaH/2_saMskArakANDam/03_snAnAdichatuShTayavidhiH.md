@@ -105,8 +105,11 @@ title = "०३ स्नानादिचतुष्टयविधिः"
 त᳓रत् स᳓ मन्दी᳓ धावति
 </div>
 
-ध्वस्रयोः पुरुषन्त्योरा सहस्राणि दद्महे ॥ तत्समन्दी॰ ॥ आययोस्त्रिँशतन्तना सहस्राणि च दद्महे । तरत्समन्दी॰ ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/058/03_dhvasrayoH_puruShantyorA.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/058/04_A_yayostriMshataM.md">
+</div>
 
 इत्यतैश्च मन्त्रैरात्मानं प्रोक्षयेत् । 
 

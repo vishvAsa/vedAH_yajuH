@@ -15,7 +15,7 @@ title = "१३ रात्रिहोमेष्वपां होमः �
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ कूप्याभ्यस्</summary>
 
 कू᳓प्याभ्यस् स्वा᳓हा ।
 </details>
@@ -47,7 +47,7 @@ To (the waters of) wells hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ कूल्याभ्यस्</summary>
 
 कू᳓ल्याभ्यस्+++(=कूले भवाभ्यः)+++ स्वा᳓हा ।
 </details>
@@ -70,7 +70,7 @@ To those of the pools hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ विकर्याभ्यस्</summary>
 
 विकर्या᳙भ्यस्+++(=भूविवरस्थाभ्यः)+++ स्वा᳓हा ।
 </details>
@@ -98,7 +98,7 @@ To those of the clefts hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ अवट्याभ्यस्</summary>
 
 अवट्या᳙भ्यस्+++(=गर्तस्थाभ्यः)+++ स्वा᳓हा ।
 </details>
@@ -126,7 +126,7 @@ To those of holes hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ खन्याभ्यस्</summary>
 
 ख᳓न्याभ्यस् स्वा᳓हा ।
 </details>
@@ -156,7 +156,7 @@ To those which are dug for hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ ह्रद्याभ्यस्</summary>
 
 ह्र᳓द्याभ्यस् स्वा᳓हा ।
 </details>
@@ -179,7 +179,7 @@ To those of lakes hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ सूद्याभ्यस्</summary>
 
 सू᳓द्याभ्यस्+++(=अशोष्य-पङ्कस्थाभ्यः/ काष्ठादि-यन्त्रोन्नेयाभ्यः)+++ स्वा᳓हा ।
 </details>
@@ -213,7 +213,7 @@ To those of morasses hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ सरस्याभ्यस्</summary>
 
 +++(स्वयमुत्पन्न-)+++सरस्या᳙भ्यस् स्वा᳓हा ।
 </details>
@@ -236,7 +236,7 @@ To those of ponds hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ वैशन्तीभ्यस्</summary>
 
 वैशन्ती᳓भ्यस्+++(←आर्तास्वार्तासु स्फुटं पुनःपुनर्विशन्ति)+++ स्वा᳓हा ।
 </details>
@@ -259,7 +259,7 @@ To those of tanks hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० पल्वल्याभ्यस्</summary>
 
 पल्वल्या᳙भ्यस्+++(=वन्या जलाशयाः)+++ स्वा᳓हा ।
 </details>
@@ -282,7 +282,7 @@ To those of marshes hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ वर्ष्याभ्यस्</summary>
 
 व᳓र्ष्याभ्यस् स्वा᳓हा ।
 </details>
@@ -310,7 +310,7 @@ To those of rain hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ अवर्ष्याभ्यस्</summary>
 
 अवर्ष्या᳓भ्यस् स्वा᳓हा ।
 </details>
@@ -338,7 +338,7 @@ To those without rain hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ ह्रादुनीभ्यस्</summary>
 
 ह्रा-दु᳓नीभ्यस्+++(=शब्दाभ्यः)+++ स्वा᳓हा ।
 </details>
@@ -361,7 +361,7 @@ To those of hail hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ पृष्वाभ्यस्</summary>
 
 पृ᳓+++(प्रु)+++ष्वाभ्यस्+++(←प्रुष्णाति सिञ्चतीति)+++ स्वा᳓हा ।
 </details>
@@ -389,7 +389,7 @@ To those of rime hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ स्यन्दमानाभ्यस्</summary>
 
 स्य᳓न्दमानाभ्यस् स्वा᳓हा ।
 </details>
@@ -417,7 +417,7 @@ To those which glide hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ स्थावराभ्यस्</summary>
 
 स्थावरा᳓भ्यस् स्वा᳓हा ।
 </details>
@@ -449,7 +449,7 @@ To those which are stagnant hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ नादेयीभ्यस्</summary>
 
 नादेयी᳓भ्यस् स्वा᳓हा ।
 </details>
@@ -472,7 +472,7 @@ To those of the streams hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ सैन्धवीभ्यस्</summary>
 
 सैन्धवी᳓भ्यस् स्वा᳓हा ।
 </details>
@@ -495,7 +495,7 @@ To those of the rivers hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ समुद्रियाभ्यस्</summary>
 
 समुद्रि᳓याभ्यस् स्वा᳓हा ।
 </details>
@@ -525,7 +525,7 @@ To those of the ocean hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० सर्वाभ्यस्</summary>
 
 स᳓र्वाभ्यस् स्वा᳓हा ॥ [39]
 </details>

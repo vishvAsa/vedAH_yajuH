@@ -157,8 +157,10 @@ title = "०५ औपासनम्"
 
 भूर् आज्यं गृह्णामि एकाहुतेः 
 
-> अयाश्चाग्नेस्यनभिशस्तीश्च सत्यमित्वमया असि, अयसामनसा धृतोयसा हव्यमूहिषे यानोधेहि भेषजग्ग् स्वाहा, (अग्नये अयस इदम्।)
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_05/18_ayAshchAgne-syanabhishastIshcha_satyamittvamayA.md">
+</div>
+
+(अग्नये अयस इदम्।)
 
 भूर् आज्यं गृह्णामि - आहुतेर् एकस्य 
 
@@ -184,8 +186,10 @@ title = "०५ औपासनम्"
 
 भूर् आज्यं गृह्णामि - आहुति-द्वयस्य 
 
-> यन्म आत्मनो मिन्दाभूदग्निस्तत्पुनराहार्जातवेदा विचर्षणि स्वाहा, (अग्नये जातवेदसे विचर्षण इदम्।) 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/2/05_bhaxAnuvAkaH/07_yan_ma.md">
+</div>
+
+(अग्नये जातवेदसे विचर्षण इदम्।)
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/2/05_bhaxAnuvAkaH/08_punar_agnish.md">
 पु᳓नर् अग्नि᳓श् च᳓क्षुर् **अदात्**  
@@ -391,8 +395,17 @@ with the splendour that is thine, O Agni, may I become resplendent.
 </details>
 </div>
 
-यत्ते अग्ने हरस्ते नाहँ हरस्वी भूयासं, मयि मेधां मयि प्रजां मय्यग्निस्तेजो दधातु। मयि मेधां मयि प्रजां मयीन्द्र इन्द्रियं दधातु। मयि मेधां मयि प्रजां मयिसूर्यो भ्राजो दधातु।
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/5/03_viShNvatikramAH/yat_te_agne.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/3/01_atigrAhyamantrAH/mayi_medhAm.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ४८२\ मयि\ मेधाम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/07_pravargyAdi">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/3/01_atigrAhyamantrAH/mayi_medhAm.md">
+</div>
 
 "उद्वयं तमस" इति यत्रादित्यो दृश्यते तत्रादित्यं चोपस्थाय। 
 

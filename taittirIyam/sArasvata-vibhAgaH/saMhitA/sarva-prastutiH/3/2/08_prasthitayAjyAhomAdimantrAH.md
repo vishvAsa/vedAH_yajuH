@@ -13,7 +13,7 @@ title = "०८ प्रस्थितयाज्याहोमादिम�
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ श्येनाय पत्वने</summary>
 
 श्येना᳓य प᳓त्वने स्वा᳓हा ।  
 व᳓ट्त्स्वय᳓मभिगूर्ताय न᳓मः ।
@@ -43,7 +43,7 @@ To the flying eagle hail! Vat! To him who approveth himself homage.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ विष्टम्भाय</summary>
 
 विष्टम्भा᳓य ध᳓र्मणे स्वा᳓हा व᳓ट्त्स्वय᳓मभिगूर्ताय न᳓मः ।
 </details>
@@ -71,7 +71,7 @@ To the support, the law, hail! Vat! To him who approveth himself homage.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ परिधये</summary>
 
 परिध᳓ये जनप्र᳓थनाय स्वा᳓हा व᳓ट्त्स्वय᳓मभिगूर्ताय न᳓मः ।
 </details>
@@ -99,7 +99,7 @@ To the enclosing-stick which extendeth men hail! Vat! To him who approveth himse
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ ऊर्जे होत्राणाँ</summary>
 
 ऊर्जे᳓ हो᳓त्राणाँ स्वा᳓हा व᳓ट्त्स्वय᳓मभिगूर्ताय न᳓मः ।
 </details>
@@ -127,7 +127,7 @@ To the strength of the Hotras hail! Vat! To him who approveth himself homage.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ पयसे होत्राणाँ</summary>
 
 प᳓यसे हो᳓त्राणाँ स्वा᳓हा व᳓ट्त्स्वय᳓मभिगूर्ताय न᳓मः ।
 </details>
@@ -155,7 +155,7 @@ To the milk of the Hotras hail! Vat! To him who approveth himself homage.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ प्रजापतये मनवे</summary>
 
 प्रजा᳓पतये म᳓नवे स्वा᳓हा व᳓ट्त्स्वय᳓मभिगूर्ताय न᳓मः ।
 </details>
@@ -183,7 +183,7 @@ To Prajapati, to Manu, hail! Vat! To him who approveth himself homage.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ ऋतमृतपास्सुवर्वाट्त्स्वाहा</summary>
 
 ऋत᳓मृतपास्सुवर्वाट्त्स्वा᳓हा व᳓ट्त्स्वय᳓मभिगूर्ताय न᳓मः ।
 </details>
@@ -211,7 +211,7 @@ Right, guardian of right, heaven-bearing, hail! Vat! To him who approveth himsel
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ तृम्पन्ताँ</summary>
 
 तृम्प᳓न्ताँ हो᳓त्रा म᳓धोर्घृत᳓स्य ।
 </details>
@@ -456,7 +456,7 @@ Trouble us not for this sin.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ यावन्तो वै</summary>
 
 या᳓वन्तो वै᳓ सदस्या᳙स्ते स᳓र्वे दक्षिण्या᳙स् ।
 </details>
@@ -484,7 +484,7 @@ All those who are in the Sadas must have presents;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ तेभ्यो यो</summary>
 
 तेभ्यो यो᳓ द᳓क्षिणान्न᳓ [31]  न᳓येत् ।  
 ऐ᳓भ्यो वृश्च्येत ।
@@ -509,7 +509,7 @@ he who did not [3] give them a present would fall a victim to them;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ यद्वैश्वकर्मणानि</summary>
 
 य᳓द्वैश्वकर्मणा᳓नि जुहो᳓ति ।  
 सदस्या᳙नेव᳓ त᳓त्प्रीणाति ।
@@ -542,41 +542,11 @@ in that he offers the libations to Viśvakarman, he thus delights those who are 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/2/08_prasthitayAjyAhomAdimantrAH/17_asme_devAso_vapuShe.md">
+</div>
 
-अस्मे᳓ देवासो व᳓पुषे चिकित्सत य᳓माशि᳓रा द᳓म्पती वाम᳓मश्ञुतः᳓ ।  
-पु᳓मान्पुत्रो᳓ जायते विन्द᳓ते व᳓सु  
-अथ वि᳓श्वे अरपा᳓ एधते गृहः᳓ ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Ye gods, have regard to this wonder,  
-The good thing which the husband and wife win with the milk admixture;  
-A male child is born, be findeth riches,  
-And all the house prospereth unhurt.
-</details>
-
-<details><summary>मूलम्</summary>
-
-अ॒स्मे दे॑वासो॒ वपु॑षे चिकित्सत॒ यमा॒शिरा॒ दम्प॑ती वा॒मम॑श्ञु॒तः ।  
-पुमा॑न्पु॒त्रो जा॑यते वि॒न्दते॒ वसु॑  
-अथ॒ विश्वे॑ अर॒पा ए॑धते गृ॒हः ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अ॒स्मे इति॑ । दे॒वा॒सः॒ । वपु॑षे । चि॒कि॒त्स॒त॒ । यम् । आ॒शिरा॑ । दम्प॑ती॒ इति॑ । वा॒मम् । अ॒श्ञु॒तः ॥ पुमान्॑ । पु॒त्रः । जा॒य॒ते॒ । वि॒न्दते॑ । वसु॑ । अथ॑ । विश्वे॑ । अ॒र॒पाः । ए॒ध॒ते॒ । गृ॒हः ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अत्र द्वे जगत्यौ द्वे त्रिष्टुभौ । तत्र प्रथमा - 'वसु' इति तृतीयपादान्तः ॥ हे देवासः देवाः । 'आज्जसेरसुक्' । वपुषे शोभनाय रूपाय अस्मे अस्मान् चिकित्सत निर्दोषान् कुरुत । 'गुप्तिज्किद्भ्यस्सन्' व्यत्ययेव परस्मैपदम् ।    
-कीदृशायेत्याह - यमिति । लिङ्गव्यत्ययः । वामं कमनीयं कल्याणं आशिरा अवनीयमानया दम्पती जायापती पत्नीयजमानौ । दासीभारादिः । अश्नुतः । व्यत्ययेन परस्मैपदम् । तादृशाय वपुषे अस्मान् चिकित्सत अस्माकं वपुषे चिकित्सया गुणोत्कर्षं कुरुत । कीदृशं यत् वामं वननीयं आशिरा दम्पती अश्नुत इति । घोळा नाम दधिविशेषः आशीः दोहनपात्रस्थमेव घनीभवति । न शीर्यत इत्याशीः । 'अपस्पृधेथाम्' इत्यादौ निपात्यते । किं च - युष्मच्चिकित्सया अस्माकं पुमान् पुत्रो जायते जायताम् । द्वयोरुपादानं प्रशंसार्थम् । वसु चास्मान्विन्दते विन्दतां प्राप्नोतु । अथ अनन्तरं विश्वे । व्यत्ययेन बहुवचनम् । विश्वोपि गृहः गृहवासी जनः अरपाः अपापः एधते वर्धताम् । यद्वा - अथशब्दो यथेत्यस्यार्थे । यथा चिकित्सिते दम्पती वाममश्नुतः, पुमान्पुत्रो जायते, वसु च विन्दते, गृहजनश्चापाप एधते तथा चिकित्सतेति ॥
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/2/08_prasthitayAjyAhomAdimantrAH/17_asme_devAso_vapuShe.md">
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -586,37 +556,11 @@ And all the house prospereth unhurt.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/2/08_prasthitayAjyAhomAdimantrAH/18_AshIrdAyA_dampatI.md">
+</div>
 
-आशीर्दाया᳓ द᳓म्पती वाम᳓मश्ञुताम᳓रिष्टो रा᳓यस्सचताँ स᳓मोकसा ।  
-य᳓ आ᳓सिचत्स᳓न्दुग्धङ्कुम्भ्या᳓ सहे᳓ष्टे᳓न या᳓मन्न᳓मतिञ्जहातु सः᳓ ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-May the husband and wife who give the milk admixture win good;  
-May wealth unharmed attend them dwelling in harmony;  
-May he, who poureth that which hath been milked together with the pot (of Soma), By the sacrifice leave misfortune on his way.
-</details>
-
-<details><summary>मूलम्</summary>
-
-आ॒शी॒र्दा॒या दम्प॑ती वा॒मम॑श्ञुता॒मरि॑ष्टो॒ राय॑स्सचताँ॒ समो॑कसा ।  
-य आसि॑च॒त्सन्दु॑ग्धङ्कु॒म्भ्या स॒हेष्टेन॒ याम॒न्नम॑तिञ्जहातु॒ सः ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-आ॒शी॒र्दा॒येत्या॑शीः-दा॒या । दम्प॑ती॒ इति॑ । वा॒मम् । अ॒श्ञु॒ता॒म्॒ । अरि॑ष्टः । रायः॑ । स॒च॒ता॒म्॒ । समो॑क॒सेति॒ सम्-ओ॒क॒सा॒ ॥ यः । एति॑ । असि॑चत् । सन्दु॑ग्ध॒मिति॒ सम्-दु॒ग्ध॒म्॒ । कु॒म्भ्या । स॒ह । इ॒ष्टेन॑ । याम॑न् । अम॑तिम् । ज॒हा॒तु॒ । सः ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'सह' इति तृतीयपादान्तः । आशीर्दाया आशिरं दत्त इत्याशीर्दाया दम्पती पत्नीयजमानौ वामं कल्याणं अश्नुताम् । दय दानगतिरक्षणेषु; 'कर्मण्यण्', 'सुपां सुलुक्' इत्यकारः । दधातेरेव वा विजन्तात्तेनैव सूत्रेण याजादेशः । दानं चावनयनमेव । यज्ञो वा आशिरा लक्ष्यते । किं च - अरिष्टः अहिंसितः रायो धनम् । रातेर्घञ्, रायः । बहुवचनं, व्यत्ययो वा । सचतां दम्पती समोकसा एकगृहौ अवियुक्तौ । किं च - योयं यजमान आसिचत् आसिक्तवान् संदुग्धं एकत्र सहितं दुग्धं आशीराख्यम् । पूर्ववद्गतिस्वरः । कुम्भ्या आसिचत् प्रभूतमित्यर्थः । सहेष्टेन संपद्यमानेन यागेन सहासिचत् । क्व यामन् यामनि सारभूते सोमे य आसिचत् । 'लिपि सिचि ह्वश्च' इत्यङ् । सः अमतिं शरीरमरोगम् । अमेरतिप्रत्ययः, मतिविपर्यासो वा अमतिः, तां जहातु त्यजतु अरोगशरीरो यागकृतबुद्धिर्वा भवत्वित्यर्थः ॥
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/2/08_prasthitayAjyAhomAdimantrAH/18_AshIrdAyA_dampatI.md">
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -626,38 +570,11 @@ May he, who poureth that which hath been milked together with the pot (of Soma),
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/2/08_prasthitayAjyAhomAdimantrAH/19_sarpirgrIvI.md">
+</div>
 
-सर्पिर्ग्रीवी᳓ [32]  पी᳓वर्यस्य जाया᳓ पी᳓वानᳶ पुत्रा᳓ अ᳓कृशासो अस्य ।  
-सह᳓जानिर्य᳓स्सुमखस्य᳓मान इ᳓न्द्रायाशि᳓रँ सह᳓ कुम्भ्या᳓दात् ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Butter-necked [4], fat is his wife;  
-Fat his sons and not meagre,  
-Who with his wife eager to offer a good sacrifice  
-Hath given to Indra the milk admixture together with the pot (of Soma).
-</details>
-
-<details><summary>मूलम्</summary>
-
-स॒र्पि॒र्ग्री॒वी [32]  पीव॑र्यस्य जा॒या पीवा॑नᳶ पु॒त्रा अकृ॑शासो अस्य ।  
-स॒हजा॑नि॒र्यस्सु॑मख॒स्यमा॑न॒ इन्द्रा॑या॒शिरँ॑ स॒ह कु॒म्भ्यादा॑त् ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-स॒र्पि॒र्ग्री॒वीति॑ सर्पिः-ग्री॒वी । पीव॑री । अ॒स्य॒ । जा॒या । पीवा॑नः । पु॒त्राः । अकृ॑शासः । अ॒स्य॒ ॥ स॒हजा॑नि॒रिति॑ स॒ह-जा॒निः॒ । यः । सु॒म॒ख॒स्यमा॑न॒ इति॑ सु-म॒ख॒स्यमा॑नः । इन्द्रा॑य । आ॒शिर॑म् । स॒ह । कु॒म्भ्या । अदा॑त् ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अस्य यजमानस्य सर्पिर्ग्रीवी स्निग्धकण्ठी मृष्टभोजना वा जाया भवति । 'स्वाङ्गाच्चोपसर्जनात्' इति ङीप् । पीवरी प्यायनशीला अकृपणाङ्गी । प्यायतेः 'अन्येभ्योपि दृश्यते' इति क्वनिप्, 'प्यायः पी' इति पीभावः, 'वनो र च' इति ङीब्रेफौ । पुत्राश्च पीवानः प्यायनशीलाः पुष्टाङ्गाः अकृशासः विद्याधनादिभिरकृशाः अस्य भवन्ति । 'आज्जेसरसुक्' । कस्येत्याह - यो यजमानः सहजानिः सभार्यः । जायाया निङादेशः । सुमखस्यमानः शोभनं यज्ञं आत्मन इच्छन् । असुगागमश्छान्दसः, व्यत्ययेनात्मनेपदम्, भृशादिर्वा द्रष्टव्यः । सुमखो भवतीति क्यङ् । इन्द्रायाशिरं कुम्भ्या सहादात् प्रभूतं ददाति दास्यति । छान्दसो लुङ्, 'गातिस्था' इति सिचो लुक् ॥
-</details>
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/2/08_prasthitayAjyAhomAdimantrAH/19_sarpirgrIvI.md">
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -667,11 +584,8 @@ Hath given to Indra the milk admixture together with the pot (of Soma).
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-आशी᳓र्म ऊ᳓र्जमुत᳓ सुप्रजास्त्व᳓मि᳓षन्दधातु द्र᳓विणँ स᳓वर्चसम् ।  
-सञ्ज᳓यन्क्षे᳓त्राणि स᳓हसाह᳓मिन्द्र कृण्वानो᳓ अन्याँ᳓ अ᳓धरान्त्सप᳓त्नान् ।
-</details>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/2/08_prasthitayAjyAhomAdimantrAH/20_AshIrma_Urjamuta.md">
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/2/08_prasthitayAjyAhomAdimantrAH/20_AshIrma_Urjamuta.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -716,45 +630,49 @@ winning the fields with overpowering might, O Indra, making the other rivals low
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
+(Non-differing pada-s from the almost identical TS-3.2.8.20)
+
 - आ-शीः᳓ (*MS*-16, *TS*-16/18, *RV*-1/4, *TB*-1, *AV*-3/5, *SB-M*-24, *SB-K*-19)
-- मे (अनुदात्तम्, पा॰ ८.१.१८, *MS*-506, *TS*-585, *RV*-303, *TB*-152, *TK*-30, *AV*-402, *SB-M*-455, *SB-K*-434, *VS-M*-503, *VS-K*-332)
-- ऊ᳓र्जम् (*MS*-66/144, *TS*-73/123, *RV*-36/58, *TB*-41/60, *TK*-2/3, *AV*-29/41, *SB-M*-37/121, *SB-K*-41/124, *VS-M*-21/51, *VS-K*-39/69)
-- उत᳓ (*Whitney*, *Lanman*, *MS*-127, *TS*-120, *RV*-701, *TB*-48, *TK*-2, *AV*-311, *SB-M*-81, *SB-K*-92, *VS-M*-74, *VS-K*-72)
+- मे
+- ऊ᳓र्जम्
+- उत᳓
 - सुप्रजास्त्व᳓म् (*MS*-2, *TS*-2/7, *RV*-1, *TB*-1, *SB-M*-2/3, *SB-K*-1, *VS-K*-0/1)
 - इ᳓धम् (*MS*-0/88, *TS*-0/1, *RV*-0/809, *TB*-0/31, *TK*-0/5, *AV*-0/245, *SB-M*-0/87, *SB-K*-0/94, *VS-M*-0/61, *VS-K*-0/55)
-- दधातु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-30, *TS*-22, *RV*-13, *TB*-5, *TK*-2, *AV*-49, *SB-M*-24, *SB-K*-28, *VS-M*-13, *VS-K*-10)
-- द्र᳓विणम् (*MS*-32/43, *TS*-28/37, *RV*-41/42, *TB*-5/8, *AV*-17/22, *SB-M*-16/17, *SB-K*-14/15, *VS-M*-20/21, *VS-K*-18/19)
-- स᳓वर्चसम् (*MS*-1, *TS*-1)
+- दधातु
+- द्र᳓विणम्
+- स᳓वर्चसम्
 - सं-ज᳓यन् (*MS*-1, *TS*-1, *TB*-1)
-- क्षे᳓त्राणि (*MS*-3/26, *TS*-4/14, *RV*-1/19, *TB*-1/3, *AV*-2/16, *VS-M*-0/1, *VS-K*-0/1)
-- स᳓हसा (*MS*-8/43, *TS*-8/35, *RV*-29/122, *TB*-7/28, *TK*-1/4, *AV*-10/50, *SB-M*-5/21, *SB-K*-10/24, *VS-M*-3/28, *VS-K*-3/40)
-- अह᳓म् (*MW*, *MS*-160/641, *TS*-162/565, *RV*-198/1308, *TB*-68/270, *TK*-30/66, *AV*-254/1252, *SB-M*-268/723, *SB-K*-254/728, *VS-M*-61/315, *VS-K*-39/274)
-- इन्द्र (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-22/25, *TS*-19/20, *RV*-226/237, *TB*-19/25, *TK*-1, *AV*-95, *SB-M*-9, *SB-K*-8, *VS-M*-19, *VS-K*-28/30)
+- क्षे᳓त्राणि
+- स᳓हसा
+- अह᳓म्
+- इन्द्र
 - कुर्वाणः᳓ (*MW*, *TB*-1/2, *AV*-0/1, *MS*-0/3)
 - अन्या᳓म् (*MS*-14/208, *TS*-16/165, *RV*-4/176, *TB*-5/92, *TK*-0/2, *AV*-2/108, *SB-M*-10/332, *SB-K*-14/340, *VS-M*-1/32, *VS-K*-1/34)
-- अ᳓धरान् (*MS*-2/12, *TS*-5/10, *RV*-1/11, *TB*-1/7, *AV*-10/26, *SB-M*-0/12, *SB-K*-1/10, *VS-M*-1/4, *VS-K*-1/3)
+- अ᳓धरान्
 - सप᳓त्नान् (*MS*-12/27, *TS*-11/15, *RV*-1/4, *TB*-6/13, *TK*-1, *AV*-47/67, *SB-M*-43/73, *SB-K*-37/74, *VS-M*-5/7, *VS-K*-5/8)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
+(Non-differing pada-s from the almost identical TS-3.2.8.20)
+
 - आ-शीः᳓ (*TS*-16/18, *RV*-1/4, *TB*-1, *AV*-3/5, *SB-M*-24, *SB-K*-19, *MS*-16)
 - नः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-8, *TB*-3, *SB-M*-3, *VS-K*-5, *KS*-4, *MS*-14)
-- ऊ᳓र्जम् (*TS*-73/123, *RV*-36/58, *TB*-40/58, *TK*-1/2, *AV*-29/41, *SB-M*-37/121, *SB-K*-41/128, *VS-M*-21/51, *VS-K*-39/69, *KS*-14/33, *MS*-62/138)
-- उत᳓ (*Whitney*, *Lanman*, *TS*-120, *RV*-701, *TB*-27, *TK*-2, *AV*-311, *SB-M*-81, *SB-K*-92, *VS-M*-74, *VS-K*-72, *KS*-14, *MS*-105)
+- ऊ᳓र्जम्
+- उत᳓
 - सुप्रजास्त्व᳓म् (*TS*-2/7, *RV*-1, *TB*-1, *SB-M*-2/3, *SB-K*-1, *VS-K*-0/1, *MS*-2)
 - द᳓क्षम् (*TS*-3/13, *RV*-29/92, *TB*-1/6, *TK*-0/1, *AV*-8/11, *SB-M*-0/10, *SB-K*-0/13, *VS-M*-2/12, *VS-K*-2/13, *KS*-0/1, *MS*-3/18)
-- दधातु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-22, *RV*-13, *TB*-2, *TK*-2, *AV*-49, *SB-M*-25, *SB-K*-28, *VS-M*-13, *VS-K*-10, *KS*-6, *MS*-25)
-- द्र᳓विणम् (*TS*-28/37, *RV*-41/42, *TB*-2/5, *AV*-17/22, *SB-M*-16/17, *SB-K*-14/15, *VS-M*-20/21, *VS-K*-18/19, *KS*-3, *MS*-29/40)
+- दधातु
+- द्र᳓विणम्
 - सु-व᳓र्चसम् (*MW*, *Lanman*)
 - सं-ज᳓यन् (*TS*-1, *TB*-1, *MS*-1)
-- क्षे᳓त्राणि (*TS*-4/14, *RV*-1/19, *AV*-2/16, *VS-M*-0/1, *VS-K*-0/1, *KS*-0/1, *MS*-3/24)
-- स᳓हसा (*TS*-8/35, *RV*-29/122, *TB*-4/17, *TK*-0/3, *AV*-10/50, *SB-M*-5/21, *SB-K*-10/24, *VS-M*-3/28, *VS-K*-3/40, *KS*-0/8, *MS*-8/37)
-- अह᳓म् (*MW*, *TS*-162/566, *RV*-198/1308, *TB*-60/211, *TK*-30/66, *AV*-254/1252, *SB-M*-268/723, *SB-K*-256/758, *VS-M*-61/315, *VS-K*-39/274, *KS*-48/135, *MS*-156/587)
-- इन्द्र (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-19/21, *RV*-226/237, *TB*-12/14, *TK*-1, *AV*-95, *SB-M*-9, *SB-K*-8, *VS-M*-19, *VS-K*-28/30, *KS*-4, *MS*-18/21)
-- कृण्वानः᳓ (*TS*-1/2, *RV*-9/17, *TB*-0/1, *AV*-1/4, *MS*-2/5)
-- अन्या᳓न् (*TS*-8/165, *RV*-10/176, *TB*-8/79, *TK*-0/1, *AV*-9/108, *SB-M*-16/333, *SB-K*-10/341, *VS-M*-5/32, *VS-K*-4/34, *KS*-2/22, *MS*-20/203)
-- अ᳓धरान् (*TS*-5/10, *RV*-1/11, *TB*-1/5, *AV*-10/26, *SB-M*-0/12, *SB-K*-1/10, *VS-M*-1/4, *VS-K*-1/3, *KS*-1, *MS*-2/11)
+- क्षे᳓त्राणि
+- स᳓हसा
+- अह᳓म्
+- इन्द्र
+- कृण्वानः᳓
+- अन्या᳓न्
+- अ᳓धरान्
 - सप᳓त्नान् (*TS*-11/15, *RV*-1/4, *TB*-5/10, *TK*-1, *AV*-47/67, *SB-M*-43/73, *SB-K*-37/74, *VS-M*-5/7, *VS-K*-5/8, *KS*-1/2, *MS*-12/27)
 </details>
 
@@ -773,7 +691,7 @@ winning the fields with overpowering might, O Indra, making the other rivals low
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ भूतमसि भूते</summary>
 
 भूत᳓मसि भूते᳓ मा धाः ।
 </details>
@@ -801,7 +719,7 @@ Thou art being, place me in being;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ मुखमसि</summary>
 
 मु᳓खमसि मु᳓खम्भूयासम् ।
 </details>
@@ -837,7 +755,7 @@ thou art the mouth, may I be the mouth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ द्यावापृथिवीभ्यान्त्वा</summary>
 
 द्या᳓वापृथिवी᳓भ्यान्त्वा प᳓रि गृह्णामि ।
 </details>
@@ -873,7 +791,7 @@ From sky and earth I take thee.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० विश्वे त्वा</summary>
 
 वि᳓श्वे त्वा देवा᳓ वैश्वानराः᳓ [33] प्र᳓ च्यावयन्तु ।
 </details>
@@ -901,7 +819,7 @@ May the All-gods, belonging to all men [5], move thee forward.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ दिवि देवान्दृँह</summary>
 
 दिवि᳓ देवा᳓न्दृँह ।  
 अन्त᳓रिक्षे व᳓याँसि +++(दृंह)+++ ।  

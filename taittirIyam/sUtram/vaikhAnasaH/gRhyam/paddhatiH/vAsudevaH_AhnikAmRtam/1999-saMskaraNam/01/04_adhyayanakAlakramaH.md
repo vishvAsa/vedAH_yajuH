@@ -67,8 +67,11 @@ title = "०४ अध्ययनकालक्रमः"
 देवा᳓था ते स्याम वरुण प्रिया᳓सः ॥
 </div>
 
-इमम्मेवरुण श्रुथीहवमद्याचमृडय, त्वामवन्युराचके, तत्वायामि ब्रह्मणा वन्दमानन्तदाशास्ते यजमानो हविर्भिः, अहेडमानो वरुणेह बोध्युरुशगं सामान आयुः प्रमोषीः॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:३०|३१)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/1/11_kAmyeShTiyAjyApuronuvAkyAH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३२\ तत्त्वा\ यामि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/1/11_kAmyeShTiyAjyApuronuvAkyAH">
+</div>
 
 > पश्चिमार्कां प्रपद्येहं वारुणीं वेद-मातरम्।  
 सन्ध्यां वै सर्वदैवत्यां, प्रणम्य परमेश्वरीम् 

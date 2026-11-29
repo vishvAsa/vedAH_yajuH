@@ -889,8 +889,15 @@ Thou art of Vishu; to Visnu thee!
 
 ॐ भूर्भुवस्सुवः अभयङ्करेन्द्रमावाहयामि ॥ तदुत्तरे 
 
-> ॐ ये ते सहस्रमयुतं पाशा मृत्यो माय हन्तवे । तान्यज्ञस्य मायया सर्वानवयजामहे 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ ये\ ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/1/08_02">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ ये ते</summary>
+
+ये᳓ ते सह᳓स्रमयु᳓तं पा᳓शाः ।  
+मृ᳓त्यो म᳓र्त्याय ह᳓न्तवे ।  
+ता᳓न् यज्ञ᳓स्य माय᳓या ।  
+स᳓र्वान᳓व यजामहे ।
+</details>
+</div>
 
 ॐ भूर्भुवस्सुवः मृत्युमावाहयामि ॥ तदुत्तरे 
 

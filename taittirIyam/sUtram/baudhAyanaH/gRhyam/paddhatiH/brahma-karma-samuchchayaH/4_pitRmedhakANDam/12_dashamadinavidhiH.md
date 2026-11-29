@@ -161,7 +161,23 @@ title = "१२ दशमदिनविधिः"
 </details>
 </div>
 
-द्विषो नो विश्वतोमुखाऽतिनावेव पारय । अप॰घँ स्वाहा । स नः सिन्धुमिव नावयाऽतिपर्षा स्वस्तये । अप॰घँ स्वाहा ॥ 
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०४\ द्विषो\ नो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ द्विषो नो</summary>
+
+द्वि᳓षो नो [[विश्वतोमुखा᳓|विश्वतोमुखा]]  
++अ᳓ति नावे᳓व पारय ।  
+अ᳓प नश् शो᳓शुचद् अघ᳓म् ।
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०५\ स\ नस्सिन्धुम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ स नस्सिन्धुम्</summary>
+
+स᳓ नस्सि᳓न्धुम् इव नाव᳓या  
++अ᳓ति पर्षा स्वस्त᳓ये ।  
+अ᳓प नश् शो᳓शुचद् अघ᳓म् ।
+</details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/11_homaH/09_ApaH_pravaNAd_iva.md">
 आ᳓पः प्रवणा᳓द् इव यती᳓र्  
@@ -184,9 +200,6 @@ title = "१२ दशमदिनविधिः"
 अ᳓प नश् शो᳓शुचद् अघ᳓म् ॥ (26)
 </details>
 </div>
-
- 
- [[TODO : परिष्कार्यम्]]
 
  इति ॥ ततो मिन्दाहुती व्याहृतीर्यदस्यकर्मण इति स्विष्टकृतञ्च हुत्वा परिस्तरणान् परिधींश्चाऽनुप्रहृत्य सँस्रावं हुत्वोत्तरपरिषेकादि होमशेषं समापयेत् ॥ अथ सर्वे उत्थायाऽग्रेणाऽग्निं प्राङ्मुखमनड्वाहमन्वारभन्ते –
 

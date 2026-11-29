@@ -93,17 +93,17 @@ title = "०६ ब्रह्मचर्यम्"
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/08_apsarAsu_yA.md">
 अप्सरा᳓सु [च] या᳓ मेधा᳓  
 गन्धर्वे᳓षु च य᳓न् म᳓नः ।  
-दै᳓वी मेधा᳓ मनुष्य-**जा᳓** सा᳓ [[मां|मां᳓]]  
-मेधा᳓ [[सुर᳓भिर्|सुरभि᳓र्]] **जुषताम्** । (56)
+दै᳓वी मेधा᳓ मनुष्य-**जा᳓** सा᳓ मां᳓  
+मेधा᳓ सुरभि᳓र् **जुषताम्** । (56)
 </div>
 
 )
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/10_A_mAm.md">
-आ᳓ [[मां|मां᳓]] मेधा᳓ [[सुर᳓भिर्|सुरभि᳓र्]] विश्व᳓रूपा  
+आ᳓ मां᳓ मेधा᳓ सुरभि᳓र् विश्व᳓रूपा  
 हि᳓रण्यवर्णा ज᳓गती **जगम्या᳓**+++(=??)+++ ।  
 ऊ᳓र्जस्वती प᳓यसा **पि᳓न्वमाना**  
-सा᳓ [[मां|मां᳓]] मेधा᳓ सुप्र᳓तीका **जुषताम्** । (57)
+सा᳓ मां᳓ मेधा᳓ सुप्र᳓तीका **जुषताम्** । (57)
 </div>
 
 )

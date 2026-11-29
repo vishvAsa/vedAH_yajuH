@@ -901,7 +901,24 @@ Thou art the glittering of Soma; as thine may my glittering be.
 
 नीराजनम्
 
-सोमो॒ वा ए॒तस्य॑ रा॒ज्यमाद॑त्ते । यो राजा॒ सन्रा॒ज्यो वा॒ सोमे॑न॒ यज॑ते । दे॒व॒सु॒वामे॒तानि॑ ह॒वीँषि॑ भवन्ति । ए॒ताव॑न्तो॒ वै दे॒वानाँ॑ स॒वाः । त ए॒वास्मै॑ स॒वान्प्रय॑च्छन्ति । त ए॑न॒म्पुन॑स्सु॒वन्ते रा॒ज्याय॑ । दे॒व॒सू राजा॑ भवति ॥ [[TODO:परिष्कार्यम्??]]
+सोमो॒ वा ए॒तस्य॑ रा॒ज्यमाद॑त्ते । यो राजा॒ सन्रा॒ज्यो वा॒ सोमे॑न॒ यज॑ते ।
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०८\ देवसुवामेतानि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/5/6/03">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १३\ एतावन्तो\ वै" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/4_somAdi/02_sautrAmaNIsheShA_mantrAH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १४\ त\ एवास्मै" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/4_somAdi/02_sautrAmaNIsheShA_mantrAH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १५\ त\ एनम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/4_somAdi/02_sautrAmaNIsheShA_mantrAH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १६\ देवसू\ राजा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/4_somAdi/02_sautrAmaNIsheShA_mantrAH">
+</div>
+
+[[TODO:परिष्कार्यम्??]]
 
 [[207]]
 
@@ -2453,7 +2470,8 @@ The Hotṛ and the Brahmā speak the theological dialogue.
 
 आहुतिशेषमन्नं भोजनपात्रे निधाय अप [[पः??]] प्रोक्ष्य दर्भान् आदान् अन्नमभिमृश्य - पृथिवी समन्तस्यते । अग्निरुपद्रष्टा - ऋचस्ते महिमा । दत्तस्याग्रमादाय । अन्तरिक्षं समन्तस्यते । वायुरुपश्रोता - यजूँषि ते महिमा । दत्तस्याप्रमादाय । द्यौः समन्तस्यते । आदित्योऽनुख्याता - सामानि ते महिमा । दत्तस्याप्रमादाय ।
 
-> पृ॒थि॒वी ते॒ पात्रं॒ द्यौर॑पि॒धानं॒ ब्रह्म॑ण॒स्त्वा॒ मुखे॑ जुहोमि ब्राह्म॒णानां॑ त्वा प्राणापा॒नयो॑र्जुहो॒म्यक्षि॑तमसि॒ मा प्रपितामहानां क्षेष्ठाः अ॒मुत्रा॒मुष्मि॑न् लो॒के ॥ [[TODO:परिष्कार्यम्??]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/01_pRthivI_te.md">
+</div>
 
 सर्वमन्नम् अभिमृश्य -
 
@@ -5510,8 +5528,21 @@ the vigorous, all-encompassing Wind is the Gandharva;
 
 )
 
-(ग॒णाना॑न्त्वा ग॒णप॑तिँ हवामहे क॒विङ्क॑वी॒नामु॑प॒मश्र॑वस्तमम् ।  
-ज्ये॒ष्ठ॒राजं॒ ब्रह्म॑णां ब्रह्मणस्पत॒ आ न॑श्शृ॒ण्वन्नू॒तिभि॑स्सीद॒ साद॑नँ॒ स्वाहा॑ ॥ [[TODO:परिष्कार्यम्??]] (गणपतये इदं न मम)
+(
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:१८|१९)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/3/14_kAmyA_yAjyApuronuvAkyAH">
+<details open><summary>विश्वास-प्रस्तुतिः - १८ गणानान्त्वा</summary>
+
+गणा᳓नान्त्वा गण᳓पतिँ हवामहे कवि᳓ङ्कवीना᳓मुपम᳓श्रवस्तमम् ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १९ ज्येष्ठराजम्ब्रह्मणाम्ब्रह्मणस्पत</summary>
+
+ज्येष्ठरा᳓जम्ब्र᳓ह्मणाम्ब्रह्मणस्पत आ᳓ नश्शृण्व᳓न्नूति᳓भिस्सीद सा᳓दनम् ।
+</details>
+</div>
+
+(गणपतये इदं न मम)
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11_darshapUrNamAsaprAyashchittamantrAH/01_brahma_pratiShThA_manaso.md">
 ब्र᳓ह्म **प्रतिष्ठा᳓** म᳓नसो ब्र᳓ह्म वाचः᳓ ।  

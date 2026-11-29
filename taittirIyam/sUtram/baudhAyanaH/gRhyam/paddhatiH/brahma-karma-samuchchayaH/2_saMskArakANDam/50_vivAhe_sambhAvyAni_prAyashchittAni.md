@@ -274,7 +274,16 @@ title = "५० विवाहे सम्भाव्यानि प्र�
 >
 > इति ॥ (अग्नये पुरीष्यायेदं॰) ॥ अथ स्विष्टकृतमवदायान्तःपरिधौ निधायाज्याहुतीरुपजुहोति - 
 >
->> ॐ पुरीष्यस्त्वमग्ने रयिमान्पुष्टिमाँ असि । शिवाः कृत्वा दिशः सर्वाः स्वां योनिमिहासदः स्वाहा ॥ (पुरीष्याग्नय इदं॰) ॥ ॐ भवतं नस्समनसौ समोकसावरेपसौ । मा यज्ञँ हिँसिष्टं मा यज्ञप॑तिं जातवेदसौ शिवौ भवतमद्य नः स्वाहा ॥ (जातवेदोभ्यामिदं॰) ॥ 
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ पुरीष्यस्त्वमग्ने" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+</div>
+
+(पुरीष्याग्नय इदं॰) ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/3_agniShToma-pashv-Adi/07_pashUpAkaraNam/02_bhavataM_nas.md">
+</div>
+
+(जातवेदोभ्यामिदं॰) ॥ 
+[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०५\ मातेव" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ मातेव</summary>
@@ -419,6 +428,6 @@ title = "५० विवाहे सम्भाव्यानि प्र�
 </div>
 
  (सीताया इदं॰)
-[[TODO: परिष्कार्यम्]]
+
 >
 > इत्यष्टादशभिरुपहुत्य स्विष्टकृत्प्रभृति सिद्धमाधेनुवरप्रदानात् ॥ अथाग्रेणाग्निं दर्भस्तम्भेषु हुतशेषं निदधाति - 'ब्रह्मजज्ञानं, पिता विराजाम्' इति द्वाभ्याम् ॥ (अथोत्तरपरिषेकादिहोमशेषं समाप्य तमग्निं समिधि समारोपयेत्) प्रसिद्धमौपासने पार्वणानि कुर्यात्सन्तिष्ठत औपासनतन्त्रम् ॥ ॥

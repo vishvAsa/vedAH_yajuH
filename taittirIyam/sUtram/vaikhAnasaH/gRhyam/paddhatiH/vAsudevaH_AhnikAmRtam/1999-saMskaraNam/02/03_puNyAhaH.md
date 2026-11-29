@@ -166,8 +166,8 @@ Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the f
 प्र᳓ चन्द्र᳓मास् **तिरते**+++(=वर्धयति)+++ दीर्घ᳓म् आ᳓युः ॥१९
 </div>
 
-> विद्युन्नया पतन्तीदविद्योद्भरन्तीमे अप्याकाम्यानि जनिष्टो आपो नर्यस्सुजातः प्रोर्वशीतिरत दीर्घम् आयुः॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/095/10_vidyunna_yA.md">
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/161/04_shataM_jIva.md">
 शतं᳓ जीव शर᳓दो व᳓र्धमानः  
@@ -406,8 +406,6 @@ Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the f
 
 [[105]]
  
-> बहुधा भवन्ति। याः पृथिवीं पयसोन्दन्ति शुक्रास्तान आपश्शग्ग् स्योनाभवन्तु। 
-
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/5/6/01_hiraNyavarNAsh_shuchayaH/16_shivena_mA.md">
 शिवे᳓न मा च᳓क्षुषा **पश्यतापश्** -  
 शिव᳓या तनु᳓वो᳓प **स्पृशत** त्व᳓चम् मे ।  
@@ -458,6 +456,7 @@ Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the f
 </div>
 
 आपोहिष्ठामयोभुव-------यथाचनः। 
+[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:०१|०२|०३)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/5/6/01_kumbheShTakA">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ दिवि श्रयस्व</summary>
@@ -476,9 +475,6 @@ Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the f
 ब्रह्मवर्चसा᳓य त्वा …॥ [4]  
 </details>
 </div>
-
- 
-[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/4_somAdi/08_pAvamAnyaH/01_pavamAnas_suvarjanaH.md">
 प᳓वमानस् सु᳓वर्-ज᳓नः ।  
@@ -664,7 +660,12 @@ Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the f
 देवे᳓भिर् मा᳓नुषे ज᳓ने
 </div>
 
-देवस्यत्वा सवितुः प्रसवे, अश्विनोर्बाहुभ्यां, पूष्णोहस्ताभ्यां प्रतिगृष्णमि, राजात्वा वरुणोनयतु देवि दक्षिणेग्नये हिरण्यम्, तेनामृतत्वमश्याम्, वयोदात्रे मयो मह्यमस्तु प्रतिग्रहीत्रे क इदं कस्मा अदात्। कामः कामाय कामोदाता, कामः प्रतिग्रहीता, कामँ समुद्रमाविश, कामेनत्वा प्रतिगृह्लामि, कामैतत्ते, एषा ते कामदक्षिणा उत्तानस्वाङ्गीरसः प्रतिगृह्लातु॥ 
+देवस्यत्वा सवितुः प्रसवे, अश्विनोर्बाहुभ्यां, पूष्णोहस्ताभ्यां प्रतिगृष्णमि,
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ राजा\ त्वा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/01_agnaye_hiraNyam">
+</div>
+
+तेनामृतत्वमश्याम्, वयोदात्रे मयो मह्यमस्तु प्रतिग्रहीत्रे क इदं कस्मा अदात्। कामः कामाय कामोदाता, कामः प्रतिग्रहीता, कामँ समुद्रमाविश, कामेनत्वा प्रतिगृह्लामि, कामैतत्ते, एषा ते कामदक्षिणा उत्तानस्वाङ्गीरसः प्रतिगृह्लातु॥ 
 [[TODO: परिष्कार्यम्]]
 
 अस्मिन् गृहे सर्वारिष्ट शान्तिर् अस्तु॥ शुभगं शुभम्॥ 

@@ -168,6 +168,7 @@ title = "२८ चूडाकर्म"
 इति ॥ (केशिभ्य इदं॰) ॥ अथ स्विष्टकृतमवदायान्तःपरिधौ निधायाज्याहुतीरुपजुहोति - 
 
 > ॐ आरोह प्रोष्टं॰ पाशात्स्वाहा ॥ (सोमाय[^१_३] राज्ञ इदं॰) ॥ ॐ येनापत्सविता॰ सँसृजाय स्वाहा ॥ (ब्रह्मभ्य इदं॰) ॥ 
+[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/7_ekAha-visheShAdi/17_rAjAbhiShekAnge_vapanam/05_mA_te_keshAnanu.md">
 मा᳓ ते के᳓शान᳓नु गाद्व᳓र्च एत᳓त् ।  
@@ -204,7 +205,6 @@ title = "२८ चूडाकर्म"
 </div>
 
  (अश्विभ्यामिदं॰)
-[[TODO: परिष्कार्यम्]]
 
 [^१_३]: सोमराजोद्देश्यकत्वान्मंत्रस्यैवमुद्देशत्यागः समादृतः ॥
 
@@ -374,7 +374,6 @@ title = "२८ चूडाकर्म"
 </details>
 </div>
 
-
 इति ॥ अथैनं स्नापयति - 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/6/03_khShetriyai_tvA.md">
@@ -391,7 +390,19 @@ title = "२८ चूडाकर्म"
 श᳓न्ते च᳓तस्रᳶ प्रदि᳓शो भवन्तु ।
 </div>
 
-या दैवीश्चतस्रः प्रदिशः । वातपत्नीरभिसूर्यो विचष्टे । तासां त्वा जरस आदधामि ॥ प्रयक्ष्म एतु नितिं परा चैः ॥ अमोचि यक्ष्मादुरितादवत्यै ॥ दुहः पाशान्नित्यै चोदमोचि ॥ अहा अतिमविदत्स्यानम् । अप्यभूद्रे सुकृतस्य लोके ॥ 
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/6/05_yA_daivIshchatasrapH.md">
+या᳓ दै᳓वीश्च᳓तस्रᳶ प्रदि᳓शः ।  
+वा᳓तपत्नीरभि᳓ सू᳓र्यो विचष्टे᳓ ।  
+ता᳓सान्त्वा जर᳓स आ᳓दध᳓
+प्र᳓ य᳓क्ष्म एतु नि᳓रृतिम्पराचैः᳓ ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/6/06_amochi.md">
+अ᳓मोचि य᳓क्ष्माद्दुरिता᳓द᳓वर्त्यै ॥26॥  
+द्रुहᳶ᳓ पा᳓शान्नि᳓रृत्यै चो᳓दमोचि ।  
+अ᳓हा अ᳓वर्तिम᳓विदत्स्योन᳓म् ।  
+अ᳓प्यभूद्भद्रे᳓ सुकृत᳓स्य लोके᳓ ।
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/6/07_sUryamRtantamaso.md">
 सू᳓र्यमृत᳓न्त᳓मसो ग्रा᳓ह्या य᳓त् ।  
@@ -409,8 +420,6 @@ title = "२८ चूडाकर्म"
 यूय᳓म्पात स्वस्ति᳓भिस्स᳓दा नः ।
 </details>
 </div>
-
-[[TODO: परिष्कार्यम्]]
 
 इति ॥ अथैनं स्वांके उपवेशयति - 
 
@@ -468,6 +477,7 @@ title = "२८ चूडाकर्म"
 </div>
 
 यया रूपाणि हविः । चक्षुर्देवानां० विचक्षणम् ॥ आयुरिन्नः० उतामृतम् ॥ 
+[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/1/09_shrotreNa_bhadramuta.md">
 श्रो᳓त्रेण भद्र᳓म् उत᳓ **शृण्वन्ति** सत्य᳓म् ।  
@@ -482,8 +492,6 @@ title = "२८ चूडाकर्म"
 त᳓द् इ᳓च् छ्रो᳓त्रम् **बहुधो᳓द्य᳓मानम्** ।  
 अरा᳓न् न᳓ नेमिᳶ᳓ प᳓रि स᳓र्वम् **बभूव** ॥3॥+++(5)+++
 </div>
-
-[[TODO: परिष्कार्यम्]]
 
 इति दशभिः प्रत्यृचं प्राशयित्वा अतिशिष्टं गोपदे निनयति - “भूर्भुवस्सुवः” इति ॥ अथैनं मातुरुत्सङ्गे उपवेशयति - 
 
@@ -511,8 +519,8 @@ title = "२८ चूडाकर्म"
 </details>
 </div>
 
-हँ सः शुचिषद्वसुरन्तीरक्षसद्धोता वेदिषदतिथिर्दुरोणसत् । नृषरसदृतसद्व्योमसद्ब्जा गोजा ऋतुजा अद्विजा ऋतं बृहत्
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १४\ हँसश्शुचिषद्वसुरन्तरिक्षसद्धोता" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/01_AsandyAmukhAgnisthApanam">
+</div>
 
 इति ॥ स्तनमभिमन्त्रयते[^१_६] - 
 
@@ -745,7 +753,7 @@ title = "२८ चूडाकर्म"
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/15_mRtyu-sUktam/02_mA_Chido_mRtyo.md">
 मा᳓ छिदो मृत्यो मा᳓ वधीः ।  
-मा᳓ मे [[ब᳓ल᳓व्ँ|ब᳓लव्ँ]] वि᳓वृहो मा᳓ प्र᳓मोषीः ।  
+मा᳓ मे ब᳓लव्ँ वि᳓वृहो मा᳓ प्र᳓मोषीः ।  
 प्रजां᳓ मा᳓ मे रीरिष आ᳓युरुग्र ।  
 नृच᳓क्षसन्त्वा हवि᳓षा विधेम ।
 </div>
@@ -778,7 +786,14 @@ title = "२८ चूडाकर्म"
 वयँ᳓ **स्याम** प᳓तयो रयीणा᳓म्॥
 </div>
 
-सर्वत्र (प्रजापतय इदं न ममैत्युद्देशत्यागः) ॥ ॐ रयीणां पतिं यजतं बृहन्तम् । अस्मिन्भरेऽनृतमं वार्जसातौ ॥ प्रजापति प्रथमजामृतस्य । याम देवमधि नो ब्रवीतु स्वाहा । ॐ 
+सर्वत्र (प्रजापतय इदं न ममैत्युद्देशत्यागः) ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH/02_rayINAm_patiy.N.md">
+रयीणा᳓म् प᳓तिय्ँ **यजत᳓म्**+++(=यजनीयम्)+++ बृह᳓न्तम् ।  
+अस्मि᳓न् भ᳓रे नृ᳓तमव्ँ वा᳓ज+++(=अन्न)+++-**सातौ**+++(=दाने)+++ ।  
+प्रजा᳓-पतिम् प्रथम-जा᳓म् ऋत᳓स्य ।   
+**य᳓जाम** देव᳓म् अ᳓धि नो **ब्रवीतु** ।
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH/03_prajApate_tvan.md">
 प्र᳓जा-पते त्व᳓न् निधि-**पाᳶ᳓** पुराणः᳓ ।  
@@ -808,8 +823,6 @@ title = "२८ चूडाकर्म"
 सह᳓स्र-धामा **जुषताँ** हवि᳓र् नः ।
 </div>
 
-[[TODO: परिष्कार्यम्]]
-
 इति षड्भिः ॥ अथ व्याहृतीर्मिन्दाहुती हुत्वा उपनिष्क्रमणपक्वं जुहोति - 
 
 > ॐ भूर्भुव॒स्सुव॒रों ३ तत्स॑वि॒तुः॰ चो॒दया॒त्स्वाहा॑ ॥ 
@@ -832,7 +845,16 @@ title = "२८ चूडाकर्म"
 सुअस्त᳓य आदित्या᳓सो भवन्तु नः
 </div>
 
- (वायुसोमबृहस्पत्यादित्येभ्य इदं॰) ॥ ॐ विश्वे देवा नो अद्या स्वस्तये वैश्वानरो वसुरग्निः स्वस्तये । देवा अवन्त्वृभवः स्वस्तये स्वस्ति नो रुद्रः पात्वँहसः स्वाहा ॥ (विश्वेदेववैश्वानरवस्वग्निदेवऋभुरुद्रेभ्य इदं॰) ॥ 
+ (वायुसोमबृहस्पत्यादित्येभ्य इदं॰) ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/05/051/13_vishve_devA.md">
+वि᳓श्वे देवा᳓ नो अद्या᳓ सुअस्त᳓ये  
+वैश्वानरो᳓ व᳓सुर् अग्निः᳓ सुअस्त᳓ये  
+देवा᳓ अवन्तु ऋभ᳓वः सुअस्त᳓ये  
+सुअस्ति᳓ नो रुदरः᳓+ पातु अं᳓हसः
+</div>
+
+ (विश्वेदेववैश्वानरवस्वग्निदेवऋभुरुद्रेभ्य इदं॰) ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/05/051/14_svasti_mitrAvaruNA.md">
 सुअस्ति᳓ मित्रावरुणा  
@@ -851,6 +873,7 @@ title = "२८ चूडाकर्म"
 </div>
 
  (देवेभ्य इदं॰) ॥ ॐ स्वस्त्ययनं तार्क्ष्यमरिष्टनेमि महद्भूतं वायसं देवानाम् । असुरघ्नमिन्द्रसखँ समत्सु बृहद्यशी नावमिवारुहेम स्वाहा ॥ (तार्क्ष्यारिष्टनेमयेऽसुरघ्नायेन्द्रसखायेदं॰) ॥ ॐ अँहोमुचमाङ्गिरस गये च स्वस्त्यात्रयं मनसा च तायन् ॥ प्रयतपाणिः शरणं प्रपद्ये स्वस्ति संबाधेष्वभयं नो अस्तु स्वाहा ॥ (स्वस्त्यात्रेयाय तार्क्ष्यायेदं॰) ॥ 
+[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/089/06_svasti_na.md">
 स्वस्ति᳓ न इ᳓न्द्रो वृद्ध᳓-श्रवाः  
@@ -860,7 +883,6 @@ title = "२८ चूडाकर्म"
 </div>
 
  (इन्द्राय वृद्धश्रवसे पूष्णे विश्ववेदसे तार्क्ष्यायारिष्टनेमये बृहस्पतये चेदं॰)
-[[TODO: परिष्कार्यम्]]
 
 इति ॥ अथ व्याहृतीर्मिन्दाहुती हुत्वान्नप्राशनपक्वं सावित्र्या पूर्ववदेव हुत्वाज्याहुतीरुपजुहोति - 
 
@@ -982,6 +1004,7 @@ title = "२८ चूडाकर्म"
 </div>
 
  (चक्षुष इदं॰) ॥ ॐ आयुरिनः उतामृतँ स्वाहा ॥ (चक्षुष इदं॰) ॥ 
+[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/1/09_shrotreNa_bhadramuta.md">
 श्रो᳓त्रेण भद्र᳓म् उत᳓ **शृण्वन्ति** सत्य᳓म् ।  
@@ -1000,7 +1023,6 @@ title = "२८ चूडाकर्म"
 </div>
 
  (श्रोत्रायेदं॰)
-[[TODO: परिष्कार्यम्]]
 
 इति ॥ अथ पूर्ववद्व्याहृतीर्मिन्दाहुती हुत्वावदानधर्मेणावदाय चूडाकर्मणः पक्वं जुहोति - 
 
@@ -1022,7 +1044,12 @@ title = "२८ चूडाकर्म"
 
 इति ॥ (केशिभ्य इदं॰) ॥ अथ स्विष्टकृतमुत्तरार्धात् सर्वतः सकृत्सकृदयदाय द्विरभिघार्यान्तःपरिधौ निधायाज्याहुतीरुपजुहोति - 
 
-> ॐ आरोह प्रोष्ठं विषहस्व शत्रून् । अवास्राग् दीक्षा वशिनी ह्युग्रा ॥ देहि दक्षिणां प्रतिरस्वायुः । अथा मुच्यस्व वरुणस्य पाशात्स्वाहा ॥ (सोमाय राज्ञ इदं॰) ॥ ॐ येनावपत् सविता क्षुरेण सोमस्य राज्ञो वरुणस्य विद्वान् । तेन ब्रह्माणो वपतेदमस्योर्जेभम् । रय्या वर्चसा सँ सृजाय स्वाहा ॥ (ब्रह्मभ्य इदं॰) ॥ ॐ मा ते केशानुदगार्च एतत् । तथा धाता करोतु ते ॥ तुभ्यमिन्द्रो बृहस्पतिः। सविता वर्च आदधात्स्वाहा ॥ (धात्र इन्द्राय बृहस्पतये सवित्र इदं॰) ॥ ॐ तेभ्यो' निधानं बहुधा व्यैच्छन् । अन्तरा द्यावापृथिवी अपः सुवः ॥ दर्भस्तम्बे वीर्यकृते निधाय । पौँस्यनेमं वर्चसा सँसृजाय स्वाहा ॥ (ब्रह्मभ्य इदं॰) ॥ ॐ बलं ते बाहुवोः सविता दधातु । सोमस्त्वाननु पय॑सा घृतेन ॥ स्त्रीषु रूपमश्विनैतं निधत्तम् । पौँस्येनमं वर्चसा सँ सृजाथ स्वाहा ॥ (सवित्रे सोमायाश्विभ्यामिदं॰) ॥ ॐ यत्सीमन्तं कङ्कतस्ते लिलेख । यो क्षुरः परिववर्ज वपँ स्ते ॥ स्त्रीषु रूपमश्विनैतं निधत्तम् । पौँस्यनेमँ सँ सृजाथो वीर्येण स्वाहा । (अश्विभ्यामिदं॰) 
+> ॐ आरोह प्रोष्ठं विषहस्व शत्रून् । अवास्राग् दीक्षा वशिनी ह्युग्रा ॥ देहि दक्षिणां प्रतिरस्वायुः । अथा मुच्यस्व वरुणस्य पाशात्स्वाहा ॥ (सोमाय राज्ञ इदं॰) ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ येनावपत्सविता" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/7_ekAha-visheShAdi/17_rAjAbhiShekAnge_vapanam">
+</div>
+
+(ब्रह्मभ्य इदं॰) ॥ ॐ मा ते केशानुदगार्च एतत् । तथा धाता करोतु ते ॥ तुभ्यमिन्द्रो बृहस्पतिः। सविता वर्च आदधात्स्वाहा ॥ (धात्र इन्द्राय बृहस्पतये सवित्र इदं॰) ॥ ॐ तेभ्यो' निधानं बहुधा व्यैच्छन् । अन्तरा द्यावापृथिवी अपः सुवः ॥ दर्भस्तम्बे वीर्यकृते निधाय । पौँस्यनेमं वर्चसा सँसृजाय स्वाहा ॥ (ब्रह्मभ्य इदं॰) ॥ ॐ बलं ते बाहुवोः सविता दधातु । सोमस्त्वाननु पय॑सा घृतेन ॥ स्त्रीषु रूपमश्विनैतं निधत्तम् । पौँस्येनमं वर्चसा सँ सृजाथ स्वाहा ॥ (सवित्रे सोमायाश्विभ्यामिदं॰) ॥ ॐ यत्सीमन्तं कङ्कतस्ते लिलेख । यो क्षुरः परिववर्ज वपँ स्ते ॥ स्त्रीषु रूपमश्विनैतं निधत्तम् । पौँस्यनेमँ सँ सृजाथो वीर्येण स्वाहा । (अश्विभ्यामिदं॰) 
 [[TODO: परिष्कार्यम्]]
 
 इति ॥ अत्र “हव्यवाहं, स्विष्टमग्ने” इति सौविष्टवतीभ्यां स्विष्टकृतं हुत्वा मेक्षणप्रहरणादि प्रागुत्तरपरिषेकात् कृत्वाग्रेणाग्निं जातकर्मादिहुतशेषषट्कं निदधाति । तत्राद्यं चतुष्टयमश्वत्थपर्णेषु 
@@ -1067,6 +1094,7 @@ title = "२८ चूडाकर्म"
 </div>
 
 तत्सवितुर्वरेण्यं॰ चोदयात् ॥ 
+[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11/26_yata_indra.md">
 य᳓त इन्द्र भ᳓यामहे  
@@ -1082,12 +1110,19 @@ title = "२८ चूडाकर्म"
 सोम-पा᳓ **अभयङ्-करः᳓** ॥
 </div>
 
-[[TODO: परिष्कार्यम्]]
-
 इति ॥ पुंसवनतंत्रे - 
 
-> अस्मे देवासो वपुषे चिकित्सत यमाशिरा दम्पती वाममश्नुतः । पुमान्पुत्रो जायते विन्दते वस्वथ विश्व अरपा एधते गृहः ॥ आशीर्दाया दम्पती वाममश्नुतामरिष्टो रायः सचताँ समोकसा। य आसिचत्सन्दुग्धं कुम्भ्या सहेष्टेन यामन्नमति जहातु सः ॥ सर्पिीवी पीवर्यस्य जाया पीवानः पुत्रा अकृशासो अस्य । सह जानियः सुमखस्य मा न इन्द्रायाशिरँ सह कुम्भ्यादात् ॥ आशीर्म ऊर्जमुत सुप्रजास्त्वमिषं दधातु द्रविण सवर्चसम् । सञ्जयन्क्षेत्राणि सहसाहमिन्द्र कृण्वानो अन्याः अर्धरान्सपत्नान्
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/2/08_prasthitayAjyAhomAdimantrAH/17_asme_devAso_vapuShe.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/2/08_prasthitayAjyAhomAdimantrAH/18_AshIrdAyA_dampatI.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/2/08_prasthitayAjyAhomAdimantrAH/19_sarpirgrIvI.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/2/08_prasthitayAjyAhomAdimantrAH/20_AshIrma_Urjamuta.md">
+</div>
 
 इति ॥ सीमतोन्नयनतंत्रे -
 

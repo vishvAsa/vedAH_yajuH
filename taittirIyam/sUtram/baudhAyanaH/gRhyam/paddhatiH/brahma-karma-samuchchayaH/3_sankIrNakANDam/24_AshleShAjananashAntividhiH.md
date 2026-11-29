@@ -357,7 +357,16 @@ title = "२४ आश्लेषाजननशान्तिविधिः"
 अद्धि᳓ त्वं᳓ देव प्र᳓यता हवीं᳓षि
 </div>
 
-  ॥ १५ ॥ मातली कव्यैर्यमो अङ्गिरोभिवृहस्पतिऋर्क्कभिर्वावृधानः । याँश्च देवा वावृधुर्ये च देवान्स्वाहाऽन्ये स्वधाऽन्ये भदन्ति ॥ १६ ॥ 
+ ॥ १५ ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/014/03_mAtalI_kavyairyamo.md">
+मा᳓तली कव्यइ᳓र् यमो᳓ अ᳓ङ्गिरोभिर्  
+बृ᳓हस्प᳓तिर् ऋ᳓क्वभिर् वावृधानः᳓  
+यां᳓श् च देवा᳓ वावृधु᳓र् ये᳓ च देवा᳓न्  
+स्वा᳓हा अन्ये᳓ स्वध᳓यान्ये᳓ मदन्ति
+</div>
+
+ ॥ १६ ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ ये" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/16_pitRyajnayAjyAnuvAkyAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ ये</summary>
@@ -379,7 +388,6 @@ title = "२४ आश्लेषाजननशान्तिविधिः"
 </div>
 
  ॥ १८ ॥
-[[TODO: परिष्कार्यम्]]
 
 इति ॥ सूक्तत्रयम् ॥ अथ ग्रहदेवताभ्यः सर्पेभ्यो बृहस्पतये पितृभ्यश्च चरुनिर्वापाद्यग्निमुखान्तं समानम् ॥ ग्रहपक्वहोमान्ते - 
 

@@ -398,6 +398,7 @@ title = "०७ श्राद्धम्"
 </div>
 
  (अग्नय..... न मम) सोमाय पितृमते स्वधा नमस् स्वाहा (सोमायेदम्)। यमाय चाङ्गिरस्पतये स्वधा नमस् स्वाहा, (यमायेदम्।) एतेय इह पितरः। एतेदेवाश्च विद्मयान् पितृ-यज्ञं सुहुतं सुष्टुतं सुवेदसोहवीर्येवहन्ते स्वधा नमस् स्वाहा। (पितृभ्य इदम्)। 
+[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/016/12_ushantastvA_ni.md">
 उश᳓न्तस् त्वा नि᳓ धीमहि  
@@ -407,7 +408,6 @@ title = "०७ श्राद्धम्"
 </div>
 
  (पितृभ्य इदम्)
-[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/3/11_yAjyApuronuvAkyAH/48_kuhUm_aham.md">
 कुहू᳓म्+++(=नष्टचन्द्राऽमावास्या)+++ अहँ᳓ सुभ᳓गाव्ँ विद्मन्-आ᳓पसम्+++(=कर्माणं)+++  

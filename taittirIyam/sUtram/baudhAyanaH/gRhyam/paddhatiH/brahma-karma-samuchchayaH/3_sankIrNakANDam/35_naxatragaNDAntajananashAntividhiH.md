@@ -71,8 +71,8 @@ title = "३५ नक्षत्रगण्डान्तजननशान�
 ता᳓ आ᳓पो देवी᳓र् इह᳓ मा᳓म् अवन्तु
 </div>
 
-यासु राजा वरुणो यासु सोमो विश्वे देवा यासूर्ज मदन्ति । वैश्वानरो यास्वग्निः प्रविष्टस्ता आपो॰
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/049/04_yAsu_rAjA.md">
+</div>
 
 इत्येतैर्मन्त्रैः 
 

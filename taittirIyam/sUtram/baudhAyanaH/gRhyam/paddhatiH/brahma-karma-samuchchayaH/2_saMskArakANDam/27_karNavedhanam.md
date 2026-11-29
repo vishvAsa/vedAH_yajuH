@@ -90,6 +90,7 @@ title = "२७ कर्णवेधनम्"
 </div>
 
  (चक्षुष इदं॰) ॥ ॐ आयुरिन्नः॰ उतामृतँ स्वाहा ॥ (चक्षुष इदं॰) ॥ 
+[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/1/09_shrotreNa_bhadramuta.md">
 श्रो᳓त्रेण भद्र᳓म् उत᳓ **शृण्वन्ति** सत्य᳓म् ।  
@@ -108,7 +109,6 @@ title = "२७ कर्णवेधनम्"
 </div>
 
  (श्रोत्रायेदं॰) 
-[[TODO: परिष्कार्यम्]]
 
 इति दशाज्याहुतीर्तुत्वा स्विष्टकृदादि प्रागुत्तरपरिषेकात्कृत्वाग्रेणाग्निं वेणुपर्णेषु हुतशेषं निदधाति -
 

@@ -322,7 +322,7 @@ Om. Peace, peace, peace. (1)
 </div>
 
 ## शिक्षा
-<details open><summary>विश्वास-प्रस्तुतिः (3/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ शीक्षाव्ँ (3/4 व्यत्यस्त-स्वराः)</summary>
 
 शी᳓क्षाव्ँ [[व्या᳙ख्यास्यामः|व्या᳓ख्यास्यामः]] ।
 </details>
@@ -353,7 +353,7 @@ Om. We will explain orthoepy:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (1/2 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ वर्णः स्वरः (1/2 व्यत्यस्त-स्वराः)</summary>
 
 व᳓र्णः स्व᳓रः ।
 </details>
@@ -389,7 +389,7 @@ sound (varṇa), accent (svara),
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (1/2 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ मात्रा बलम् (1/2 व्यत्यस्त-स्वराः)</summary>
 
 मा᳓त्रा ब᳓लम् ।
 </details>
@@ -427,7 +427,7 @@ quantity (mātrā), force (bala),
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ साम सन्तानः</summary>
 
 सा᳓म सन्तानः᳓ ।
 </details>
@@ -464,7 +464,7 @@ modulation (sāma), combination (saṃhitā).
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (1/3 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ इत्युक्तश् (1/3 व्यत्यस्त-स्वराः)</summary>
 
 इ᳓त्युक्त᳓श् शीक्षाद्ध्यायः᳓ ॥ (2)
 </details>
@@ -511,7 +511,7 @@ Prapathaka V according to Commentator Bhaṭṭa Bhāskara. He gives all the thr
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (1/3 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ सह नौ (1/3 व्यत्यस्त-स्वराः)</summary>
 
 सह᳓ नौ य᳓शः ।
 </details>
@@ -543,7 +543,7 @@ Prapathaka V according to Commentator Bhaṭṭa Bhāskara. He gives all the thr
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (2/3 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ सह नौ (2/3 व्यत्यस्त-स्वराः)</summary>
 
 सह᳓ नौ ब्रह्मवर्चस᳓म् ।
 </details>
@@ -568,7 +568,7 @@ Prapathaka V according to Commentator Bhaṭṭa Bhāskara. He gives all the thr
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (11/14 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ अथातस् सँहिताया (11/14 व्यत्यस्त-स्वराः)</summary>
 
 अ᳓था᳓तस् सँ᳓हिताया उपनिष᳓दव्ँ [[व्या᳙ख्यास्यामः|व्या᳓ख्यास्यामः]],  
 पञ्च᳓स्व् अधिक᳓रणेषु - अधिलोक᳓म् अधिज्यौतिष᳓म् अधिविद्य᳓म् अधिप्रज᳓म् अद्ध्यात्म᳓म् ।
@@ -613,7 +613,7 @@ Now next, we will explain the mystic meaning (upaniṣad) of combination (saṃh
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (4/5 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ ता महासँहिता (4/5 व्यत्यस्त-स्वराः)</summary>
 
 ता᳓ महासँहिता᳓ इ᳓त्य् आ᳓चक्षते ।
 </details>
@@ -645,7 +645,7 @@ These are the great combinations, they say.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (5/12 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० अथाधिलोकम् (5/12 व्यत्यस्त-स्वराः)</summary>
 
 अ᳓थाधिलोक᳓म् ।  
 पृथिवी᳓ पूर्वरूप᳓म् । द्यौ᳓रुत्तररूप᳓म् । आकाश᳓स्सन्धिः᳓ । वायु᳓स्सन्धा᳓नम् ।  
@@ -688,7 +688,7 @@ Now, concerning the worlds: earth is the prior form, heaven, the latter form, sp
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (7/12 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ अथाधिज्यौतिषम् (7/12 व्यत्यस्त-स्वराः)</summary>
 
 अ᳓थाधिज्यौतिष᳓म् ।  
 अग्निः᳓ पूर्वरूप᳓म् । आदित्य᳓ उत्तररूप᳓म् । आ᳓पस्सन्धिः᳓ । वैद्युत᳓स् सन्धा᳓नम् ।  
@@ -734,7 +734,7 @@ Now, concerning the luminaries: fire (is) the prior form, sun, the latter form, 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (5/12 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ अथाधिविद्यम् (5/12 व्यत्यस्त-स्वराः)</summary>
 
 अ᳓थाधिविद्य᳓म् ।  
 आचा᳓र्यः पूर्वरूप᳓म् । अन्तेवास्य् उ᳙त्तररूप᳓म् । विद्या᳓ सन्धिः᳓ । प्रव᳓चनँ सन्धा᳓नम् ।  
@@ -777,7 +777,7 @@ Now, concerning knowledge: teacher is the prior form (2), pupil, the latter form
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (9/12 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ अथाधिप्रजम् (9/12 व्यत्यस्त-स्वराः)</summary>
 
 अ᳓थाधिप्रज᳓म् ।  
 माता᳓ पूर्वरूप᳓म् । पितो᳓त्तररूप᳓म् । प्रजा᳓ सन्धिः᳓ । प्रज᳓ननँ सन्धा᳓नम् ।  
@@ -820,7 +820,7 @@ Now, concerning progeny: mother is the prior form, father, the latter form, prog
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (7/12 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ अथाद्ध्यात्मम् (7/12 व्यत्यस्त-स्वराः)</summary>
 
 अ᳓थाद्ध्यात्म᳓म् ।  
 अधराहनुः᳓ पूर्वरूप᳓म् । उत्तराहनु᳓र् उत्तररूप᳓म् । वा᳓क् सन्धिः᳓ । जिह्वा᳓ सन्धा᳓नम् ।  
@@ -863,7 +863,7 @@ Now, concerning the self: lower jaw is the prior form, upper jaw, the latter for
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (2/3 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ इतीमा (2/3 व्यत्यस्त-स्वराः)</summary>
 
 इ᳓तीमा᳓ महासँहिताः᳓ ।
 </details>
@@ -888,7 +888,7 @@ Thus these are the great combinations.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (11/13 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ य एवम् (11/13 व्यत्यस्त-स्वराः)</summary>
 
 य᳓ एव᳓म् एता᳓ महासँहिता᳓ व्या᳓ख्याता वे᳓द, स᳓न्धीयते प्रज᳓या पशु᳓भिः,, ब्रह्मवर्चसे᳓नान्ना᳓द्येन सुवर्ग्ये᳓ण लोके᳓न ॥ (6)
 </details>
@@ -1198,7 +1198,7 @@ Bringing, increasing (1), making herself long, my clothes, cows, food and drink 
 
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ आ मा</summary>
 
 आ᳓ मा यन्तु ब्रह्मचारि᳓णस् स्वा᳓हा ।
 </details>
@@ -1223,7 +1223,7 @@ May students of sacred knowledge (brahmacārin) come to me from all sides. Hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ यशो जने</summary>
 
 य᳓शो ज᳓ने ऽसानि+++(??)+++ स्वा᳓हा ।
 </details>
@@ -1246,7 +1246,7 @@ Glorious among men may I become. Hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ श्रेयान् वस्यसो</summary>
 
 श्रे᳓यान् व᳓स्यसो ऽसानि स्वा᳓हा ।
 </details>
@@ -1269,7 +1269,7 @@ Best among the wealthy may I become. Hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० तन्त्वा भग</summary>
 
 त᳓न्त्वा भग प्र᳓विशानि स्वा᳓हा ।
 </details>
@@ -1292,7 +1292,7 @@ May I enter you as such, Lord. Hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ स मा</summary>
 
 स᳓ मा भग प्र᳓विश स्वा᳓हा ।
 </details>
@@ -1315,7 +1315,7 @@ You as such enter me, O Lord. Hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ तस्मिन्त्</summary>
 
 त᳓स्मिन्त् सह᳓स्रशाखे, नि᳓भगाह᳓न् त्व᳓यि मृजे स्वा᳓हा ।
 </details>
@@ -1338,7 +1338,7 @@ In That (who is) of thousand branches, in you, O Lord, do I wash myself. Hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ यथापः प्रवता</summary>
 
 य᳓था᳓पः प्र᳓वता य᳓न्ति,  
 य᳓था मा᳓सा अहर्जर᳓म् ।  
@@ -1369,7 +1369,7 @@ As waters go downward; as months into the year; so to me may students of sacred 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ प्रतिवेशोसि,</summary>
 
 प्रतिवेशो᳙सि, प्र᳓ मा भाहि, प्र᳓ मा पद्यस्व ॥
 </details>
@@ -1395,7 +1395,7 @@ You are a refuge; shine upon me, come to me. (3)
 ## व्याहृतिभावः
 सायण-टीका [ऽत्र](https://archive.org/stream/Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series/ASS_036_Taittiriya_Aranyakam_With_Sayana_Bhashya_Part_1_-_Babasastri_Phadke_1898#page/n505/mode/2up) ।
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ भूर् भुवस्</summary>
 
 भू᳓र् भु᳓वस् सु᳓वर् इ᳓ति वा᳓ एता᳓स् तिस्रो᳓ व्या᳓हृतयः ।
 </details>
@@ -1418,7 +1418,7 @@ Bhūr, Bhuvas, Suvar: verily, these (are) the three utterances (vyāhṛtis).
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ तासाम् उ</summary>
 
 ता᳓साम् उ ह स्मैता᳓ञ् चतुर्थी᳓म् मा᳓हाचमस्यः प्र᳓वेदयते ।
 </details>
@@ -1449,7 +1449,7 @@ Of them, verily, the fourth, Mahācamasya discovered.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ मह इति</summary>
 
 म᳓ह इ᳓ति ।
 </details>
@@ -1472,7 +1472,7 @@ namely Mahas.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ तद्ब्रह्म</summary>
 
 त᳓द्ब्र᳓ह्म ।
 </details>
@@ -1495,7 +1495,7 @@ That (is) Brahman;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ स आत्मा</summary>
 
 स᳓ आत्मा᳓ ।
 </details>
@@ -1518,7 +1518,7 @@ That is self (ātman);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० अङ्गान्यन्या</summary>
 
 अ᳓ङ्गान्यन्या᳓ देव᳓ताः ।
 </details>
@@ -1537,7 +1537,7 @@ That is self (ātman);
 </details>
 
 ### लोकाः
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ भूर् इति</summary>
 
 भू᳓र् इ᳓ति वा᳓ अयल्ँ᳓ लोकः᳓ ।
 </details>
@@ -1560,7 +1560,7 @@ Bhūr, verily, (is) this world;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ भुव</summary>
 
 भु᳓व इ᳓त्यन्त᳓रिक्षम् ।
 </details>
@@ -1583,7 +1583,7 @@ Bhuvas, the mid-region;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ सुवरित्यसौ लोकः</summary>
 
 सु᳓वरि᳓त्यसौ᳓ लोकः᳓ ।
 </details>
@@ -1606,7 +1606,7 @@ Suvar, the other world (1);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३४ मह इत्यादित्यः</summary>
 
 म᳓ह इ᳓त्यादित्यः᳓ ।
 </details>
@@ -1629,7 +1629,7 @@ Mahas, the sun;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ आदित्येन वाव</summary>
 
 आदित्ये᳓न वा᳓व᳓ स᳓र्वे लोका᳓ म᳓हीयन्ते ।
 </details>
@@ -1653,7 +1653,7 @@ by the sun, indeed, all the worlds are glorified.
 </details>
 
 ### ज्योतींषि
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ भूरिति वा</summary>
 
 भू᳓रि᳓ति वा᳓ अग्निः᳓ ।
 </details>
@@ -1671,7 +1671,7 @@ Bhūr, verily, (is) Fire (Agni);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३७ भुव इति</summary>
 
 भु᳓व इ᳓ति वायुः᳓ ।
 </details>
@@ -1694,7 +1694,7 @@ Bhuvas, the wind;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ सुवर् इत्य्</summary>
 
 सु᳓वर् इ᳓त्य् आदित्यः᳓ ।
 </details>
@@ -1712,7 +1712,7 @@ Suvar, the sun (Āditya);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३९ मह इति</summary>
 
 म᳓ह इ᳓ति चन्द्र᳓माः ।
 </details>
@@ -1730,7 +1730,7 @@ Mahas, the Moon (Candramas);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४० चन्द्रमसा वाव</summary>
 
 चन्द्र᳓मसा वा᳓व᳓ स᳓र्वाणि ज्यो᳓तीँषि म᳓हीयन्ते ।
 </details>
@@ -1754,7 +1754,7 @@ by Moon, indeed, all the luminaries are glorified.
 </details>
 
 ### वेदाः
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४१ भूर् इति</summary>
 
 भू᳓र् इ᳓ति वा᳓ ऋ᳓चः ।
 </details>
@@ -1772,7 +1772,7 @@ Bhūr, verily, (is) the Ṛks;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४२ भुव इति</summary>
 
 भु᳓व इ᳓ति सा᳓मानि ।
 </details>
@@ -1790,7 +1790,7 @@ Bhuvas, the Sāmans;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४३ सुवर् इति</summary>
 
 सु᳓वर् इ᳓ति य᳓जूँषि ।
 </details>
@@ -1808,7 +1808,7 @@ Suvar, the Yajuses (2);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४४ मह इति</summary>
 
 म᳓ह इ᳓ति ब्र᳓ह्म+++(=ॐकारः)+++ ।
 </details>
@@ -1826,7 +1826,7 @@ Mahas, the Brahman;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४५ ब्रह्मणा वाव</summary>
 
 ब्र᳓ह्मणा वा᳓व᳓ स᳓र्वे वेदा᳓ म᳓हीयन्ते ।
 </details>
@@ -1850,7 +1850,7 @@ by Brahman, indeed, all the Vedas are glorified.
 </details>
 
 ### प्राणाः
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४६ भूर् इति</summary>
 
 भू᳓र् इ᳓ति वै᳓ प्राणः᳓ ।
 </details>
@@ -1868,7 +1868,7 @@ Bhūr, verily, (is) the vital breath (prāṇa);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४७ भुव इत्य्</summary>
 
 भु᳓व इ᳓त्य् अपानः᳓ ।
 </details>
@@ -1886,7 +1886,7 @@ Bhuvas, the out-breath (apāna);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४८ सुवर् इति</summary>
 
 सु᳓वर् इ᳓ति व्यानः᳓ ।
 </details>
@@ -1904,7 +1904,7 @@ Suvar, the pervading breath (vyāna);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४९ मह इत्य्</summary>
 
 म᳓ह इ᳓त्य् अ᳓न्नम् ।
 </details>
@@ -1922,7 +1922,7 @@ Mahas, the food (anna);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५० अन्नेन वाव</summary>
 
 अ᳓न्नेन वा᳓व᳓ स᳓र्वे प्राणा᳓ म᳓हीयन्ते ।
 </details>
@@ -1946,7 +1946,7 @@ by food, indeed, all the vital breaths are glorified.
 </details>
 
 ### फलश्रुतिः
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५१ ता वा</summary>
 
 ता᳓ वा᳓ एता᳓श् च᳓तस्रश् चतुर्धा᳓, च᳓तस्रश् चतस्रो व्या᳓हृतयः ।
 </details>
@@ -1969,7 +1969,7 @@ They, verily, these four (are) fourfold; four, four (are) the utterances (vyāh�
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५२ ता यो</summary>
 
 ता᳓ यो᳓ वे᳓द । स᳓ वेद ब्र᳓ह्म ।
 </details>
@@ -1992,7 +1992,7 @@ Who knows these, he knows Brahman;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५३ सर्वेऽस्मै देवा</summary>
 
 स᳓र्वेऽस्मै देवा᳓ बलि᳓मा᳓वहन्ति ॥ (11)
 </details>
@@ -2016,7 +2016,7 @@ all the gods bring offering to him. (3)
 </details>
 
 ## पुरुषस्थानम्
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५४ स य</summary>
 
 स᳓ य᳓ एषो᳙ऽन्त᳓र्-हृदय आकाशः᳓, त᳓स्मिन्न् अयं᳓ पु᳓रुषो मनोम᳓यः ।  
 अ᳓मृतो हिरण्म᳓यः,,
@@ -2041,7 +2041,7 @@ This space that is within the heart, therein is this Person (Puruṣa), consisti
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५५ अन्तरेण तालुके</summary>
 
 अ᳓न्तरेण ता᳓लुके ।  
 य᳓ एष᳓ स्त᳓न इवावल᳓म्बते, से᳙न्द्रयोनिः᳓ ।  
@@ -2070,7 +2070,7 @@ Within the palate, that which hangs down like a nipple, that is the birthplace o
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५६ भूर् इत्य्</summary>
 
 भू᳓र् इ᳓त्य् अग्नौ᳓ प्र᳓तितिष्ठति ।
 </details>
@@ -2093,7 +2093,7 @@ Within the palate, that which hangs down like a nipple, that is the birthplace o
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५७ भुव इति</summary>
 
 भु᳓व इ᳓ति वायौ᳓ ।
 </details>
@@ -2116,7 +2116,7 @@ Within the palate, that which hangs down like a nipple, that is the birthplace o
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५८ सुवर् इत्य्</summary>
 
 सु᳓वर् इ᳓त्य् आदित्ये᳓ ।
 </details>
@@ -2139,7 +2139,7 @@ Within the palate, that which hangs down like a nipple, that is the birthplace o
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५९ मह इति</summary>
 
 म᳓ह इ᳓ति ब्र᳓ह्मणि ।
 </details>
@@ -2162,7 +2162,7 @@ Within the palate, that which hangs down like a nipple, that is the birthplace o
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६० आप्नोति</summary>
 
 आप्नो᳓ति स्वा᳓राज्यम् ।
 </details>
@@ -2185,7 +2185,7 @@ He obtains self-leadership (svārājya);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६१ आप्नोति</summary>
 
 आप्नो᳓ति म᳓नसस्-प᳓तिम् ।
 </details>
@@ -2208,7 +2208,7 @@ he obtains the lord of mind,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६२ वाक्पतिश्</summary>
 
 वा᳓क्पतिश् च᳓क्षुष्पतिः । श्रो᳓त्रपतिर् विज्ञा᳓नपतिः ।
 </details>
@@ -2231,7 +2231,7 @@ lord of the voice, lord of the eye, lord of the ear, lord of knowledge;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६३ एतत् ततो</summary>
 
 एत᳓त् त᳓तो भवति ।  
 आकाश᳓-शरीरं ब्र᳓ह्म ।  
@@ -2262,7 +2262,7 @@ lord of the voice, lord of the eye, lord of the ear, lord of knowledge;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६४ इति</summary>
 
 इ᳓ति प्राचीनयोग्यो᳓पास्व । (13)
 </details>
@@ -2286,7 +2286,7 @@ Thus, O Prācīnayogya, worship.
 </details>
 
 ## पाङ्क्तविद्या
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६५ पृथिव्य्</summary>
 
 पृथिव्य् अ᳙न्त᳓रिक्षन् द्यौ᳓र् दि᳓शो ऽवान्तरदिशाः᳓,,  
 अग्नि᳓र् वायु᳓र् आदित्य᳓श् चन्द्र᳓मा न᳓क्षत्राणि,,  
@@ -2315,7 +2315,7 @@ Earth, mid-region, heaven, quarters, intermediate quarters; Fire (Agni), Wind (V
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६६ अथाद्ध्यात्मम्</summary>
 
 अ᳓था᳓द्ध्यात्म᳓म् ।  
 प्राणो᳓ व्यानो᳙ ऽपान᳓ उदान᳓स् समानः᳓,  
@@ -2344,7 +2344,7 @@ Now concerning the self (adhyātma): prāṇa, vyāna, apāna, udāna, samāna; 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६७ एतदधि</summary>
 
 एत᳓दधि विधा᳓यर्षिर् अ᳓वोचत् ।
 </details>
@@ -2367,7 +2367,7 @@ Having ordained this, the seer said:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६८ पाङ्क्तव्ँ वा</summary>
 
 पा᳓ङ्क्तव्ँ वा᳓ इदँ᳓ स᳓र्वम् ।
 </details>
@@ -2390,7 +2390,7 @@ Having ordained this, the seer said:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६९ पाङ्क्तेनैव</summary>
 
 पा᳓ङ्क्तेनैव᳓ पा᳓ङ्क्तँ स्पृणोती᳓ति । (14)
 </details>
@@ -2414,7 +2414,7 @@ with the fivefold, indeed, one strengthens the fivefold.' (1)
 </details>
 
 ## ॐकारः
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७० ओम् इति</summary>
 
 ओ᳓म् इ᳓ति ब्र᳓ह्म ।
 </details>
@@ -2437,7 +2437,7 @@ Om is Brahman.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७१ ओम् इतीदँ</summary>
 
 ओ᳓म् इ᳓तीदँ᳓ स᳓र्वम् ।
 </details>
@@ -2460,7 +2460,7 @@ Om is this all (world).
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७२ ओम् इत्य्</summary>
 
 ओ᳓म् इ᳓त्य् एत᳓द् अनुकृति ह स्म वा᳓ अप्य् ओ᳓श्रावये᳓त्या᳓श्रावयन्ति ।
 </details>
@@ -2483,7 +2483,7 @@ Om, verily, this is compliance; and (on uttering) 'O recite' they recite.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७३ ओम् इति</summary>
 
 ओ᳓म् इ᳓ति सा᳓मानि गायन्ति ।
 </details>
@@ -2506,7 +2506,7 @@ With Om they sing Sāmans.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७४ ओँ शोम्</summary>
 
 ओँ᳓ शो᳓म् इ᳓ति शस्त्रा᳓णि शँसन्ति ।
 </details>
@@ -2524,7 +2524,7 @@ With Om 'Śaṃs' they recite the prayers (śastras).
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७५ ओम् इत्य्</summary>
 
 ओ᳓म् इ᳓त्य् अद्ध्वर्युः᳓ प्रतिगरं᳓ प्र᳓तिगृणाति ।
 </details>
@@ -2542,7 +2542,7 @@ With Om the Adhvaryu (priest) utters the encouraging word (pratigara).
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७६ ओम् इति</summary>
 
 ओ᳓म् इ᳓ति ब्र᳓ह्मा प्र᳓सौति ।
 </details>
@@ -2560,7 +2560,7 @@ With Om the Brahman (priest) impels.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७७ ओम् इत्य्</summary>
 
 ओ᳓म् इ᳓त्य् अग्निहोत्र᳓म् अ᳓नुजानाति ।
 </details>
@@ -2578,7 +2578,7 @@ With Om (one) assents to the oblation to Fire (Agnihotra).
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७८ ओम् इति</summary>
 
 ओ᳓म् इ᳓ति ब्राह्मणः᳓ प्रवक्ष्य᳓न्न् आह - ब्र᳓ह्मो᳓पाप्नवानी᳓ति ।
 </details>
@@ -2601,7 +2601,7 @@ With Om (one) assents to the oblation to Fire (Agnihotra).
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७९ ब्रह्मैवोपाप्नोति</summary>
 
 ब्र᳓ह्मैवो᳓पाप्नोति । (15)
 </details>
@@ -2625,7 +2625,7 @@ He does obtain the Brahman. (1)
 </details>
 
 ## स्वाध्यायप्रवचने
-<details open><summary>विश्वास-प्रस्तुतिः (4/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८० ऋतञ् च (4/4 व्यत्यस्त-स्वराः)</summary>
 
 ऋत᳓ञ् च स्वाद्ध्यायप्रवचने᳓ च ।
 </details>
@@ -2656,7 +2656,7 @@ The settled order (ṛta), as well as study and teaching;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (4/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८१ सत्यञ् च (4/4 व्यत्यस्त-स्वराः)</summary>
 
 सत्य᳓ञ् च स्वाद्ध्यायप्रवचने᳓ च ।
 </details>
@@ -2687,7 +2687,7 @@ the truth, as well as study and teaching;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (4/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८२ तपश् च (4/4 व्यत्यस्त-स्वराः)</summary>
 
 त᳓पश् च स्वाद्ध्यायप्रवचने᳓ च ।
 </details>
@@ -2718,7 +2718,7 @@ penance, as well as study and teaching;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (4/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८३ दमश् च (4/4 व्यत्यस्त-स्वराः)</summary>
 
 द᳓मश् च स्वाद्ध्यायप्रवचने᳓ च ।
 </details>
@@ -2749,7 +2749,7 @@ self-control, as well as study and teaching;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (4/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८४ शमश् च (4/4 व्यत्यस्त-स्वराः)</summary>
 
 श᳓मश् च स्वाद्ध्यायप्रवचने᳓ च ।
 </details>
@@ -2780,7 +2780,7 @@ peace, as well as study and teaching;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (4/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८५ अग्नयश् च (4/4 व्यत्यस्त-स्वराः)</summary>
 
 अग्न᳓यश् च स्वाद्ध्यायप्रवचने᳓ च ।
 </details>
@@ -2811,7 +2811,7 @@ the (sacrificial) fires, as well as study and teaching;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (4/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८६ अग्निहोत्रञ् च (4/4 व्यत्यस्त-स्वराः)</summary>
 
 अग्निहोत्र᳓ञ् च स्वाद्ध्यायप्रवचने᳓ च ।
 </details>
@@ -2842,7 +2842,7 @@ Agnihotra (sacrifice), as well as study and teaching;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (4/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८७ अतिथयश् च (4/4 व्यत्यस्त-स्वराः)</summary>
 
 अ᳓तिथयश् च स्वाद्ध्यायप्रवचने᳓ च ।
 </details>
@@ -2873,7 +2873,7 @@ guests, as well as study and teaching;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (4/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८८ मानुषञ् च (4/4 व्यत्यस्त-स्वराः)</summary>
 
 मानुष᳓ञ् च स्वाद्ध्यायप्रवचने᳓ च ।
 </details>
@@ -2904,7 +2904,7 @@ humanity, as well as study and teaching;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (4/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८९ प्रजा च (4/4 व्यत्यस्त-स्वराः)</summary>
 
 प्रजा᳓ च स्वाद्ध्यायप्रवचने᳓ च ।
 </details>
@@ -2935,7 +2935,7 @@ offspring, as well as study and teaching;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (4/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ९० प्रजनश् च (4/4 व्यत्यस्त-स्वराः)</summary>
 
 प्रजन᳓श् च स्वाद्ध्यायप्रवचने᳓ च ।
 </details>
@@ -2966,7 +2966,7 @@ begetting, as well as study and teaching;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (4/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ९१ प्रजातिश् च (4/4 व्यत्यस्त-स्वराः)</summary>
 
 प्र᳓जातिश् च स्वाद्ध्यायप्रवचने᳓ च ।
 </details>
@@ -2997,7 +2997,7 @@ procreation, as well as study and teaching.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (4/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ९२ सत्यम् इति (4/4 व्यत्यस्त-स्वराः)</summary>
 
 सत्य᳓म् इ᳓ति सत्य᳓वचा राथीतरः᳓ ।
 </details>
@@ -3028,7 +3028,7 @@ procreation, as well as study and teaching.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (4/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ९३ तप इति (4/4 व्यत्यस्त-स्वराः)</summary>
 
 त᳓प इ᳓ति तपोनित्यः᳓ पौ᳓रुशिष्टिः ।
 </details>
@@ -3059,7 +3059,7 @@ procreation, as well as study and teaching.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (6/11 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ९४ स्वाद्ध्यायप्रवचने (6/11 व्यत्यस्त-स्वराः)</summary>
 
 स्वाद्ध्यायप्रवचने᳓ एवे᳓ति ना᳓को मौद्गल्यः᳓ ।  
 त᳓द्धि᳓ त᳓पस्- त᳓द्धि᳓ त᳓पः । (16)
@@ -3100,7 +3100,7 @@ procreation, as well as study and teaching.
 </details>
 
 ## त्रिशङ्कोर् वेदानुवचनम्
-<details open><summary>विश्वास-प्रस्तुतिः (5/18 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ९५ अहव्ँ वृक्षस्य (5/18 व्यत्यस्त-स्वराः)</summary>
 
 अहव्ँ᳓ वृक्ष᳓स्य रे᳓रिवा ।  
 कीर्तिः᳓ पृष्ठ᳓ङ् गिरे᳓रिव ।  

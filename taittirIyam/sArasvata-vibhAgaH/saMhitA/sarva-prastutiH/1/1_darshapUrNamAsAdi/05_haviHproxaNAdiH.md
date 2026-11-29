@@ -65,28 +65,32 @@ May the god Savitṛ purify you with an unbroken filter, with the rays of the go
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-- देवः᳓ (*TS*-66/1025, *RV*-210/1342, *TB*-49/582, *TK*-2/32, *AV*-94/707, *SB-M*-86/2031, *SB-K*-81/1945, *VS-M*-65/517, *VS-K*-61/498, *KS*-24/317)
-- वः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-190, *RV*-565, *TB*-51, *TK*-6, *AV*-273, *SB-M*-143, *SB-K*-148, *VS-M*-114, *VS-K*-68, *KS*-122)
-- सविता᳓ (*TS*-50/120, *RV*-103/157, *TB*-39/71, *TK*-3, *AV*-80/96, *SB-M*-128/225, *SB-K*-109/198, *VS-M*-47/110, *VS-K*-43/99, *KS*-14/41)
-- पुनातु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-10, *RV*-1, *TB*-2, *AV*-5, *SB-M*-11, *SB-K*-8, *VS-M*-10, *VS-K*-10, *KS*-5)
-- अ᳓-छिद्रेण (*SB-M*-5/11, *SB-K*-0/2, *VS-M*-0/1, *VS-K*-2)
-- पवि᳓त्रेण (*TS*-6/20, *RV*-2/101, *TB*-11/33, *TK*-1/5, *AV*-3/11, *SB-M*-21/64, *SB-K*-24/63, *VS-M*-13/24, *VS-K*-13/19, *KS*-7/13)
-- व᳓सोः (*TS*-14/143, *RV*-9/311, *TB*-3/59, *TK*-1/2, *AV*-7/90, *SB-M*-28/113, *SB-K*-27/111, *VS-M*-7/76, *VS-K*-4/95, *KS*-1/41)
-- सू᳓र्यस्य (*TS*-26/109, *RV*-84/337, *TB*-12/75, *TK*-0/8, *AV*-22/173, *SB-M*-34/152, *SB-K*-32/151, *VS-M*-8/36, *VS-K*-12/44, *KS*-6/52)
-- रश्मि᳓भिः (*TS*-11/30, *RV*-36/69, *TB*-4/13, *TK*-1, *AV*-12/24, *SB-M*-15/73, *SB-K*-14/71, *VS-M*-8/23, *VS-K*-7/24, *KS*-5/10)
+(Non-differing pada-s from the almost identical TS-1.1.5)
+
+- देवः᳓
+- वः
+- सविता᳓
+- पुनातु
+- अ᳓-छिद्रेण
+- पवि᳓त्रेण
+- व᳓सोः
+- सू᳓र्यस्य
+- रश्मि᳓भिः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-- देवः᳓ (*MS*-104/1216, *TS*-66/1023, *RV*-210/1342, *TB*-49/582, *TK*-2/32, *AV*-94/707, *SB-M*-86/2031, *SB-K*-81/1945, *VS-M*-65/528, *VS-K*-65/523)
-- वः (अनुदात्तम्, पा॰ ८.१.१८, *MS*-231, *TS*-190, *RV*-565, *TB*-51, *TK*-6, *AV*-273, *SB-M*-143, *SB-K*-148, *VS-M*-114, *VS-K*-70)
-- सविता᳓ (*MS*-80/155, *TS*-50/120, *RV*-103/157, *TB*-39/71, *TK*-3, *AV*-80/96, *SB-M*-128/225, *SB-K*-109/198, *VS-M*-47/119, *VS-K*-44/109)
-- उ᳓त् (*MS*-339, *TS*-274, *RV*-293, *TB*-176, *TK*-6, *AV*-293, *SB-M*-684, *SB-K*-667, *VS-M*-114, *VS-K*-85)
-- पुनातु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-19, *TS*-10, *RV*-1, *TB*-2, *AV*-5, *SB-M*-11, *SB-K*-8, *VS-M*-10, *VS-K*-10)
-- अ᳓-च्छिद्रेण (*TS*-3/6, *RV*-0/6, *TB*-1/6, *SB-M*-4, *SB-K*-11/17, *VS-M*-6, *VS-K*-4/5)
-- पवि᳓त्रेण (*MS*-20/45, *TS*-6/20, *RV*-2/101, *TB*-11/33, *TK*-1/5, *AV*-3/11, *SB-M*-21/64, *SB-K*-24/63, *VS-M*-15/26, *VS-K*-16/22)
-- सू᳓र्यस्य (*MS*-49/143, *TS*-26/109, *RV*-84/337, *TB*-12/75, *TK*-0/8, *AV*-22/173, *SB-M*-34/152, *SB-K*-32/151, *VS-M*-8/38, *VS-K*-13/47)
-- रश्मि᳓भिः (*MS*-14/46, *TS*-11/30, *RV*-36/69, *TB*-4/13, *TK*-1, *AV*-12/24, *SB-M*-15/73, *SB-K*-14/71, *VS-M*-8/23, *VS-K*-7/24)
+(Non-differing pada-s from the almost identical TS-1.1.5)
+
+- देवः᳓
+- वः
+- सविता᳓
+- उ᳓त्
+- पुनातु
+- अ᳓-च्छिद्रेण
+- पवि᳓त्रेण
+- सू᳓र्यस्य
+- रश्मि᳓भिः
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/bhaTTa-bhAskara-TIkA/1/1_darshapUrNamAsAdiH/05_haviHproxaNAdiH/achChidreNa.md">
@@ -113,7 +117,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ आपो देवीर्</summary>
 
 +++(हे)+++ आ᳓पो देवीर् अग्रेपुवो, अग्रेगुवो᳓+++(=अग्रेसराः)+++ ऽग्र इमय्ँ᳓ यज्ञ᳓न् नयत ।  
 अ᳓ग्रे यज्ञ᳓पतिन् धत्त ।
@@ -155,7 +159,7 @@ Ye divine waters, that go in front and first purify, forward lead this sacrifice
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ युष्मान्</summary>
 
 युष्मा᳓न् इ᳓न्द्रो ऽवृणीत +++(अपाम् अभि-प्रवृत्ते)+++ वृत्र-तू᳓र्ये+++(=वधे)+++  ।  
 यूय᳓म् इ᳓न्द्रम् अवृणीध्वव्ँ वृत्र-तू᳓र्ये  ।
@@ -205,7 +209,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ प्रोक्षितास्</summary>
 
 प्रो᳓क्षितास् स्थ ।
 </details>
@@ -243,7 +247,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ अग्नये वो</summary>
 
 अग्न᳓ये वो जु᳓ष्टम्+++(=प्रियं)+++ +++(यथा तथा)+++ प्रो᳓क्षामि  ।  
 अग्नी᳓षो᳓माभ्याम् [वो जु᳓ष्टम् प्रो᳓क्षामि ] +++(र᳓क्षसाम् अ᳓पहत्यै)+++।
@@ -433,7 +437,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ अधिषवणम् असि</summary>
 
 अधि-ष᳓वणम्+++(=निपीडनम्)+++ असि वानस्पत्य᳓म् ।  
 प्र᳓ति त्वा᳓+++(ं)+++ ऽदित्यास् त्व᳓ग् +++(कृष्णाजिनरूपम्)+++ वेत्तु ।  
@@ -583,7 +587,7 @@ You are the body of Agni, the release of speech.
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ देववीतये त्वा</summary>
 
 देव᳓-वीतये+++(=भोगाय)+++ त्वा गृह्णामि᳓ ।  +++(दासीभारादित्वात् (पा.सू. 6.2.42) पूर्वपदप्रकृतिस्वरत्वम् ॥)+++
 </details>
@@ -616,7 +620,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ अद्रिर् असि</summary>
 
 +++(मुसल!)+++ अ᳓द्रिर् असि वानस्पत्यः᳓ ।
 </details>
@@ -650,7 +654,7 @@ Thou art the stone of wood.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ स इदन्</summary>
 
 स᳓ इद᳓न् देवे᳓भ्यो हव्यँ᳓ सुश᳓मि+++(=सु शाम्यतीति)+++  शमिष्व᳓+++(=शामय)+++ ।
 </details>
@@ -690,7 +694,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ इषम् आ</summary>
 
 इ᳓षम् आ᳓  वद  +++(देवेभ्यः!)+++।  
 ऊ᳓र्जम्+++(=रसं)+++ आ᳓ वद  ।
@@ -727,7 +731,7 @@ Utter food, utter strength;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० द्युमद् वदत</summary>
 
 +++(हे यज्ञायुधानि!)+++ द्युम᳓द् +++(अन्नं)+++ वदत ।
 </details>
@@ -755,7 +759,7 @@ Make ye glorious sounds.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ वयँ सङ्घातञ्</summary>
 
 वयँ᳓ +++(शत्रु)+++सङ्घात᳓ञ् जेष्म+++(=जयेम)+++ ।  
 +++(म᳓नोश् श्रद्धा᳓-देवस्य य᳓जमानस्यासुर-घ्नी᳓ वा᳓ग्  
@@ -843,7 +847,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ प्रति त्वा</summary>
 
 प्र᳓ति त्वा वर्ष᳓वृद्धव्ँ वेत्तु ।
 </details>
@@ -881,7 +885,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ परापूतँ रक्ष</summary>
 
 प᳓रापूतँ र᳓क्षᳶ  
 प᳓रापूता अ᳓रातयः  ।
@@ -922,7 +926,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ रक्षसाम्</summary>
 
 र᳓क्षसाम् भागो᳙ऽसि ।
 </details>
@@ -960,7 +964,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ वायुर् वो</summary>
 
 वायु᳓र् वो +++(तण्डुलेभ्यः कणान्)+++ वि᳓विनक्तु ।
 </details>

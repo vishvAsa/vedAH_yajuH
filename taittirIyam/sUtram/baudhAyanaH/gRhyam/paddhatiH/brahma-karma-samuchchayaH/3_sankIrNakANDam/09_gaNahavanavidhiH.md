@@ -111,6 +111,7 @@ title = "०९ गणहवनविधिः"
 </div>
 
  (अग्नय इदं°) ॥ ४ ॥ अग्ने त्वं पारया नव्यो° शं योः स्वाहा ॥ (अग्नय इदं°) ॥ ५ ॥ 
+[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १२\ प्रकारवो\ मनना" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
 <details open><summary>विश्वास-प्रस्तुतिः - १२ प्रकारवो मनना</summary>
@@ -123,7 +124,6 @@ title = "०९ गणहवनविधिः"
 </div>
 
  (अग्नय इदं°) ॥ ६ ॥
-[[TODO: परिष्कार्यम्]]
 
 ॐ सहस्रशीर्षा° दशांगुलँ स्वाहा ॥ (पुरुषाय नारायणायेदं°) ॥ १ ॥  
 पुरुष एवे° तिरोहति स्वाहा ॥ (पुरुषाय नारायणायेदं°) ॥ २ ॥  

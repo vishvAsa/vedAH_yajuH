@@ -26,17 +26,19 @@ title = "०४ होमः"
 
 मन्त्रः -- 
 
-> एतोन्विन्द्रं स्तवामशुद्धं शुद्धेनसाम्ना। शुद्धैरुकेर्वा वृद्ध्यांसं शुद्ध आशीर्वान्ममत्तु। इन्द्रशुद्धोन आगहिशुद्धश्शुद्धाभिरूतिभिः। शुद्धोरयिं निधारय शुद्धोममद्धि सोम्यः। 
-
-<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/08/095/09_indra_shuddho.md">
-इ᳓न्द्र शुद्धो᳓ हि᳓ नो रयिं᳓  
-शुद्धो᳓ र᳓त्नानि दाशु᳓षे  
-शुद्धो᳓ वृत्रा᳓णि जिघ्नसे  
-शुद्धो᳓ वा᳓जं सिषाससि
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/08/095/07_eto_nvindraM.md">
+ए᳓तो नु इ᳓न्द्रं स्त᳓वाम  
+शुद्धं᳓ शुद्धे᳓न सा᳓मना  
+शुद्धइ᳓र् उक्थइ᳓र् वावृध्वां᳓सं  
+शुद्ध᳓ आशी᳓र्वान् ममत्तु
 </div>
 
- 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/08/095/08_indra_shuddho.md">
+इ᳓न्द्र शुद्धो᳓ न आ᳓ गहि  
+शुद्धः᳓ शुद्धा᳓भिर् ऊति᳓भिः  
+शुद्धो᳓ रयिं᳓ नि᳓ धारय  
+शुद्धो᳓ ममद्धि सोमियः᳓
+</div>
 
 सूत्रम् -- 
 
@@ -486,7 +488,16 @@ In me I take first Agni, For increase of wealth, for good offspring with noble h
 
 मन्त्रः -- 
 
-> अहं भूपतिरहम्भुवनपतिरहं महतोभूतस्य पतिः, देवेन सवित्रा प्रसूत आर्त्विज्यं करिष्यामि, देवसवितरेतन्त्वावृणते बृहस्पतिं दैव्यं ब्रह्माणं तदहं मनसे प्रब्रवीमि, मनोगायत्र्यै, गायत्री त्रिष्टुभे, त्रिष्टुब्जगत्यै जगत्यनुष्टुभे अनुष्टुक्पङ्क्त्यै पङ्क्तिः प्रजापतये प्रजापतिर्विश्वेभ्योदेवेभ्यः - विश्वेदेवा बृहस्पतये, बृहस्पतिर्ब्रह्मणे, ब्रह्मभूर्भुवस्सुवः, बृहस्पतिर्देवानां ब्रह्माऽहं मनुष्याणां बृहस्पते यज्ञं गोपाय। 
+> अहं भूपतिरहम्भुवनपतिरहं महतोभूतस्य पतिः, देवेन सवित्रा प्रसूत आर्त्विज्यं करिष्यामि,
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ देव" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/7_achChidra-prAyashchittAdi/06_aiShTikayAjamAnamantrAH">
+</div>
+
+मनोगायत्र्यै, गायत्री त्रिष्टुभे, त्रिष्टुब्जगत्यै जगत्यनुष्टुभे अनुष्टुक्पङ्क्त्यै पङ्क्तिः प्रजापतये प्रजापतिर्विश्वेभ्योदेवेभ्यः - विश्वेदेवा बृहस्पतये, बृहस्पतिर्ब्रह्मणे, ब्रह्मभूर्भुवस्सुवः,
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०५|०६)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/7_achChidra-prAyashchittAdi/06_aiShTikayAjamAnamantrAH">
+</div>
+
 [[TODO: परिष्कार्यम्]]
 
 उत्तरतः -- 
@@ -526,7 +537,11 @@ In me I take first Agni, For increase of wealth, for good offspring with noble h
 
 मन्त्रः -- 
 
-> परशुरसि पवित्रेस्थोवैष्णव्योदेवसवितः प्रसुव पुनात्वच्छिद्रेण पवित्रेण वसोस्सूर्यस्य रश्मिभिः, आपोदेवीरग्रेपुवो गुवोग्र इमं यज्ञं नयताग्रे यज्ञपतिन्धत्त युष्मानिन्द्रोवृणीत वृत्रतूर्येयूयमिन्द्रमवृणीद्ध्वं वृत्रतूर्ये प्रोक्षितास्स्थ।
+> परशुरसि पवित्रेस्थोवैष्णव्योदेवसवितः प्रसुव पुनात्वच्छिद्रेण पवित्रेण वसोस्सूर्यस्य रश्मिभिः,
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०१|०२|०३)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/05_haviHproxaNAdiH">
+</div>
+
 [[TODO: परिष्कार्यम्]]
 
 सूत्रम् -- 
@@ -693,8 +708,8 @@ In me I take first Agni, For increase of wealth, for good offspring with noble h
 
 मन्त्रः -- 
 
-> गन्धर्वोसि विश्वावसुर्विश्वस्मादीषतो यजमानस्य परिधिरि ईडितः इति पश्चिमतः।
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/1_darshapUrNamAsAdi/11_havirAsanAdiH/10_gandharvo-si_vishvAvasur_vishvasmAd.md">
+</div>
 
 सूत्रम् -- 
 
@@ -702,8 +717,8 @@ In me I take first Agni, For increase of wealth, for good offspring with noble h
 
 मन्त्रः -- 
 
-> इन्द्रस्यबाहुरसिदक्षिणो यजमानस्य परिधिरिड ईडितः। 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०९\ इन्द्रस्य" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/11_havirAsanAdiH">
+</div>
 
 सूत्रम् -- 
 
@@ -1299,8 +1314,10 @@ The Raksas is burned up, the evil spirits are burned up.
 
 [[123]]
 
-> देवस्वा सवितापुनात्वच्छद्रेण पवित्रेण वसोस्सूर्यस्यरश्मिभि (देवायसवित्र इदम्) 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/2_somayAgArambhaH/01_agniShTome_yajamAnasya_xaurAdisaMskArAH/05_devas_tvA.md">
+</div>
+
+(देवायसवित्र इदम्)
 
 सूत्रम् -- 
 
@@ -1524,7 +1541,6 @@ The Raksas is burned up, the evil spirits are burned up.
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/vyAhRti-homAH_4.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-
 (ओं᳓) भू᳓स् स्वा᳓हा ॥
 (अग्न᳓य +इदं᳓ न᳓ म᳓म)
 
@@ -1643,8 +1659,8 @@ The Raksas is burned up, the evil spirits are burned up.
 
 मन्त्रः --
 
-> अदितेन्वमग्ग्स्थाः, अनुमतेन्वमग्ग्स्थाः, सरस्वतेन्वमग्ग्स्थाः, देवसवितः प्रासावीः॥
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/12_adite-nvama.NsthAH_anumate-nvama.NsthAH.md">
+</div>
 
 इत्याघार-होमस् समाप्तः।
 
@@ -1976,7 +1992,15 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 
 [[173]]
 
-> अग्निर्भूतानामधिपतिस्समावत्वस्मिन्ब्रह्मन्नस्मिन् क्षत्रेस्यामाशिष्यस्यां पुरोधायामस्मिन्कर्मन्नस्यां देवहूत्याग् स्वाहा। (अग्नय इदम्)॥१॥ इन्द्रोज्येष्ठानामधिपतिस्समावत्वस्मिन्ब्रह्मन्नस्मिन् क्षत्रेस्यामाशिष्यस्यां पुरोधायामस्मिन् कर्मन्नस्यां देवहूत्याग् स्वाहा। (इन्द्रायेदम्)॥२॥ यमः पृथिव्या अधिपतिस्समावत्वस्मिन्......... देवहूत्याग् स्वाहा। (यमायेदम्)॥३॥ वायुरन्तरिक्षस्याधिपतिस्समावत्वस्मिन्...... स्वाहा। (वायव इदम्)॥४॥ सूर्योदिवोधिपतिस्समावत्वस्मिन्...... स्वाहा। (सूर्यायेदम्)॥५॥ चन्द्रमानक्षत्राणामधिपतिस्समावत्वस्मिन्... स्वाहा। (चन्द्रमस इदम्)॥६॥ बृहस्पतिर्ब्रह्मणोधिपतिस्समावत्वस्मिन्.... स्वाहा। (बृहस्पतय इदम्)॥७॥ मित्रस्सत्यानामधिपतिस्समावत्वस्मिन्..... स्वाहा। (मित्रायेदम्)॥८॥ वरुणोपामधिपतिस्समावत्वस्मिन्..... स्वाहा। (वरुणायेदम्)॥९॥ समुद्रस्स्रोत्यानामधिपतिस्समावत्वस्मिन्....... स्वाहा। (समुद्रायेदम्)॥१०॥
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ अग्निर्भूतानाम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+</div>
+
+(अग्नय इदम्)॥१॥
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ इन्द्रो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+</div>
+
+(इन्द्रायेदम्)॥२॥ यमः पृथिव्या अधिपतिस्समावत्वस्मिन्......... देवहूत्याग् स्वाहा। (यमायेदम्)॥३॥ वायुरन्तरिक्षस्याधिपतिस्समावत्वस्मिन्...... स्वाहा। (वायव इदम्)॥४॥ सूर्योदिवोधिपतिस्समावत्वस्मिन्...... स्वाहा। (सूर्यायेदम्)॥५॥ चन्द्रमानक्षत्राणामधिपतिस्समावत्वस्मिन्... स्वाहा। (चन्द्रमस इदम्)॥६॥ बृहस्पतिर्ब्रह्मणोधिपतिस्समावत्वस्मिन्.... स्वाहा। (बृहस्पतय इदम्)॥७॥ मित्रस्सत्यानामधिपतिस्समावत्वस्मिन्..... स्वाहा। (मित्रायेदम्)॥८॥ वरुणोपामधिपतिस्समावत्वस्मिन्..... स्वाहा। (वरुणायेदम्)॥९॥ समुद्रस्स्रोत्यानामधिपतिस्समावत्वस्मिन्....... स्वाहा। (समुद्रायेदम्)॥१०॥
 [[TODO: परिष्कार्यम्]]
 
 > अन्नँ साम्राज्यानामधिपतिस्समावत्वस्मिन्.......स्वाहा। (अन्नायेदम्)॥११॥ सोम ओषधीनामधिपतिस्समावत्वस्मिन्..... स्वाहा। (सोमायेदम्)॥१२॥ सविता प्रसवानामधिपतिस्समावात्वस्मिन्........स्वाहा। (सवित्र इदम्)॥१३॥ रुद्रः पशूनामधिपतिस्समावत्वस्मिन्....... स्वाहा। (रुद्रायेदम्)॥१४॥ 
@@ -1984,7 +2008,12 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 
 अप उपस्पृश्य 
 
-> त्वष्टारूपाणामधिपतिस्समावत्वस्मिन्....... स्वाहा। (त्वष्ट्र इदम्)॥१५॥ विष्णुः पर्वतानामधिपतिस्समावत्वस्मिन्....... स्वाहा। (विष्णव इदम्)॥१६॥ मरुतो गणानामधिपतयस्तेमावं त्वस्मिन्..... स्वाहा। (मरुद्भ्य इदम्)॥१७॥ पितरः पितामहाः परेवरेततास्ततामहा इहमावत अस्मिन्ब्रह्बन्नस्मिन् क्षत्रेस्यामाशिष्यस्यां पुरोधायामस्मिन् कर्मन्नस्यां देवहूत्याग् स्वाहा। (मन्त्रोक्त देवताभ्य इदम्)॥१८॥ 
+> त्वष्टारूपाणामधिपतिस्समावत्वस्मिन्....... स्वाहा। (त्वष्ट्र इदम्)॥१५॥ विष्णुः पर्वतानामधिपतिस्समावत्वस्मिन्....... स्वाहा। (विष्णव इदम्)॥१६॥ मरुतो गणानामधिपतयस्तेमावं त्वस्मिन्..... स्वाहा। (मरुद्भ्य इदम्)॥१७॥
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:१८|१९)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH">
+</div>
+
+(मन्त्रोक्त देवताभ्य इदम्)॥१८॥ 
 [[TODO: परिष्कार्यम्]]
 
 व्याहृतिः इत्यष्टादशाभ्यातानाः।
@@ -1993,7 +2022,13 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 
 [[174]]
 
-> ताभ्यस्स्वाहा, (दक्षिणाभ्योप्सराभ्यो इदम्)॥४॥ प्रजापतिर्विश्वकर्मामनो गन्धर्वस्तस्यर्क्सामान्यप्सरसोवह्नयोनामस इदं ब्रह्म.....स्वाहा। (मनसे गन्धर्वायेदम्।) ताभ्यस्स्वाहा (ऋक्सामेभ्योप्सरोभ्य इदम्)॥५॥ इषिरो विश्वव्यचावातो गन्धर्वस्तस्यापोप्सरसोमुदानामस इदं ब्रह्म....... स्वाहा। (वाताय गन्धर्वायेदम्।) ताभ्यस्वाहा। (अद्भ्योप्सरोभ्य इदम्)॥६॥ भुवनस्य पते यस्यत उपरिगृहा इह च। सनोरास्वाज्यानिँ रायस्पोषँ सुवीर्यँ संवत्सरीणाँ स्वस्तिँ स्वाहा। (भुवनस्यत्य इदम्)॥७॥ परमेष्ठ्यधिपतिर्मृत्युर्गन्धर्वस्तस्य विश्वमप्सरसो भुवोनामस इदं ब्रह्म.......... स्वाहा। (मृत्यवे गन्धर्वायेदम्।) ताभ्यस्वाहा। (विश्वस्मा अप्सरोभ्य इदम्)॥८॥ सुक्षितिस्सुभूतिर्भद्रकृत्सु वर्वान्पर्जन्यो गन्धर्वस्तस्यविद्युतोप्सरसोरुचोनामस इदं ब्रह्म......... स्वाहा। (पर्जन्याय गन्धर्वायेदम्।) ताभ्यस्स्वाहा। (विद्युद्भ्य
+> ताभ्यस्स्वाहा, (दक्षिणाभ्योप्सराभ्यो इदम्)॥४॥ प्रजापतिर्विश्वकर्मामनो गन्धर्वस्तस्यर्क्सामान्यप्सरसोवह्नयोनामस इदं ब्रह्म.....स्वाहा। (मनसे गन्धर्वायेदम्।) ताभ्यस्स्वाहा (ऋक्सामेभ्योप्सरोभ्य इदम्)॥५॥ इषिरो विश्वव्यचावातो गन्धर्वस्तस्यापोप्सरसोमुदानामस इदं ब्रह्म....... स्वाहा। (वाताय गन्धर्वायेदम्।) ताभ्यस्वाहा। (अद्भ्योप्सरोभ्य इदम्)॥६॥
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/4/07_rAShTrabhRnmantrAH/12_bhuvanasyapate_yasya_ta.md">
+</div>
+
+(भुवनस्यत्य इदम्)॥७॥ परमेष्ठ्यधिपतिर्मृत्युर्गन्धर्वस्तस्य विश्वमप्सरसो भुवोनामस इदं ब्रह्म.......... स्वाहा। (मृत्यवे गन्धर्वायेदम्।) ताभ्यस्वाहा। (विश्वस्मा अप्सरोभ्य इदम्)॥८॥ सुक्षितिस्सुभूतिर्भद्रकृत्सु वर्वान्पर्जन्यो गन्धर्वस्तस्यविद्युतोप्सरसोरुचोनामस इदं ब्रह्म......... स्वाहा। (पर्जन्याय गन्धर्वायेदम्।) ताभ्यस्स्वाहा। (विद्युद्भ्य
+[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:१६|१७|१८|१९|२०)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/07_rAShTrabhRnmantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - १६ दूरेहेतिरमृडयो</summary>
@@ -2039,7 +2074,6 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 </div>
 
  (भुवनस्य पते ब्रह्मण इदम्)॥१२॥ 
-[[TODO: परिष्कार्यम्]]
 
 व्याहृतिः। इति द्वादश-राष्ट्र-भृतः॥
 
@@ -2166,8 +2200,10 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 
 )
 
-> अयाश्चाग्नेस्यनभिशस्तीश्च सत्यमित्वमया असि, अयसामनसाधृतोयसाहव्यमूहिषेयानोधेहि भेषजँ स्वाहा, (अग्नये अयस इदम्।)
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_05/18_ayAshchAgne-syanabhishastIshcha_satyamittvamayA.md">
+</div>
+
+(अग्नये अयस इदम्।)
 
 > यदस्मिन्यज्ञेन्तरगामि किञ्चिदस्मिन्यज्ञे मन्त्रतः कर्मतो वा अनया हुत्या तच्छमयामि सर्वं तृप्यन्तु देवा आवृषन्तां घृतेन स्वाहा, (देवेभ्य इदम्।)
 [[TODO: परिष्कार्यम्]]

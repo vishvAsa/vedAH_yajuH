@@ -351,6 +351,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 </div>
 
  (आयुर्देऽग्नय इदं॰) ॥३६॥ ॐ इममग्न॰ जरैदष्टियथासत्स्वाहा ॥ (अग्नये वरुणायाऽदितये विश्वेभ्यो देवेभ्य इदं॰) ॥३७॥ 
+[[TODO: परिष्कार्यम्]]
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/066/19_agna_AyUMShi.md">
 अ᳓ग्न आ᳓यूंषि **पवस**  
@@ -474,7 +475,17 @@ title = "४४ कूष्माण्डहोमविधिः"
 </details>
 </div>
 
- (ब्रह्मण इदं॰) ॥५०॥ पुनर्मनः पुनरायुर्म आगात्पुनश्चक्षुः पुनः A श्रोत्र म आगात्पुनः प्राणः पुनराकृतं म आगात्पुनश्चित्तं पुनराधीतं म आगात् । वैश्वानरो मेऽदधस्तनूपा अब बाधतां दुरितानि विश्वा स्वाहा ॥ (अग्नये वैश्वानरायेदं॰) ॥५१॥ 
+ (ब्रह्मण इदं॰) ॥५०॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३६\ पुनर्मनः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ पुनर्मनः</summary>
+
+पु᳓नर्म᳓नः पु᳓नरा᳓युर्म आ᳓गात्पु᳓नश्च᳓क्षुः पु᳓नः श्रो᳓त्रम्म आ᳓गात्पु᳓नः प्राणः᳓ पु᳓नरा᳓धीतं म आ᳓गात् ।  
+वैश्वानरो᳓ मे᳓ऽदब्धस्तनूपा᳓ अ᳓वबाधतान्दुरिता᳓नि वि᳓श्वा । 7 ।
+</details>
+</div>
+
+ (अग्नये वैश्वानरायेदं॰) ॥५१॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/7_ekAha-visheShAdi/07_odana-savaH_siMhe-vyAghre/02_siMhe_vyAghra.md">
 सिँहे᳓ व्याघ्र᳓ उत᳓ या᳓ पृ᳓दाकौ+++(=अजगरे)+++ ।  
@@ -552,7 +563,6 @@ title = "४४ कूष्माण्डहोमविधिः"
 </div>
 
  (अभ्यावर्तिनेग्नय इदं॰) ॥५९॥ 
-[[TODO: परिष्कार्यम्]]
 
 ततश्चतस्रो व्याहृतीर्हुत्वा समित्पाणिर्यजमानायतनेऽवस्थाय - 
 
@@ -596,7 +606,13 @@ title = "४४ कूष्माण्डहोमविधिः"
 </details>
 </div>
 
-ततन्तन्तुमन्वेके अनुसञ्चरन्ति येषान्दत्तं पित्र्यमायनवत् । अबन्ध्येके ददतः प्रयच्छादातुश्चेच्छक्नवाँसः स्वर्ग एषाम् ॥ 
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ४२\ ततन्तन्तुमन्वेके" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ४२ ततन्तन्तुमन्वेके (1/21 व्यत्यस्त-स्वराः)</summary>
+
+तत᳓न्त᳓न्तुम᳓न्वे᳓के अ᳓नु स᳓ञ्चरन्ति ये᳓षान्दत्तं᳓ पि᳓त्र्यमा᳓यनवत् ।  
+अबन्ध्वे᳓के द᳓दतः [[प्रय᳓च्छाद्दा᳓तुञ्चे᳓च्छक्न᳓वाँस᳓स्स्वर्ग᳓|प्रय᳓च्छाद्दा᳓तुञ्चे᳓च्छक्नवाँस᳓स्स्वर्ग᳓]] एषाम् ।
+</details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ४३\ आरभेथामनु\ \(1/21\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ४३ आरभेथामनु (1/21 व्यत्यस्त-स्वराः)</summary>
@@ -645,8 +661,6 @@ title = "४४ कूष्माण्डहोमविधिः"
 य᳓द्देवा᳓नाञ्च᳓क्षुष्या᳓गो अ᳓स्ति य᳓देव᳓ कि᳓ञ्च प्रतिजग्राह᳓मग्नि᳓र्मा त᳓स्मादनृण᳓ङ्कृणोतु ।
 </details>
 </div>
-
-[[TODO: परिष्कार्यम्]]
 
 इति द्वादशर्चेन सूक्तेनोपस्थाय उपविश्य - 
 
