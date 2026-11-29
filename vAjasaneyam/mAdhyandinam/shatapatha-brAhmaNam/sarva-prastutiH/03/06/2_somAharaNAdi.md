@@ -127,7 +127,7 @@ They have the same marks, and those which have the same marks are congeners; and
 ## ०२
 
 
-<details open><summary>विश्वास-प्रस्तुतिः (1/34 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः (2/34 व्यत्यस्त-स्वराः)</summary>
 
 दिवि᳓ वै᳓ सो᳓म आ᳓सीत्॥  
 अ᳓थेह᳓ देवाः᳓।  
