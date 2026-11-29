@@ -29,7 +29,7 @@ Original R^ivedic version is often termed the kAshmIra-pATha because it appears 
 भूसूक्तम् (पु. ७२) 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/shrIvaiShNavaH/mantrAdi/bhU-sUktam">
-("स्वाहा॑ ॥ भूम्या इदं न मम" इति त्यागः।)
+("स्वा᳓हा" ॥ भूम्या इदं न मम इति त्यागः।)
 
 <div class="js_include" includetitle="false" newlevelforh1="6" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/5_punarAdheyAdi/03_punar-AdhAna-mantrAH/01_gArhapatyam">
 <details open><summary><h5>०१ गार्हपत्यम् ...{Loading}...</h5></summary>
@@ -114,7 +114,7 @@ Original R^ivedic version is often termed the kAshmIra-pATha because it appears 
 ॐ ध॒नुर्ध॒रायै॑ वि॒द्महे॑  
 सर्वसि॒द्ध्यै च॑ धीमहि ।  
 तन् नो॑ धरा प्रचो॒दया॑त् ॥  
-(स्वाहा॑ ॥ धुनुर्धराया इदं न मम)
+(स्वा᳓हा ॥ धनुर्धराया इदं न मम)
 
 <div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/13_shRNvanti_shroNAmamRtasya.md">
 <details open><summary><h2>13 शृण्वन्ति श्रोणाममृतस्य ...{Loading}...</h2></summary>
@@ -578,7 +578,7 @@ Original R^ivedic version is often termed the kAshmIra-pATha because it appears 
 'विष्णोर्नुकं,' 'तदस्य प्रियं', 'प्रतद्विष्णुः,' ‘परोमात्रया’, ‘विचक्रमे’, ‘त्रिर्देवः' इति विष्णुसूक्तं निर्दिष्टं माडभूषि-वीरराघवप्रयोगग्रन्थे।  तच्च तैत्तिरीयब्राह्मणे ऽनेनैव क्रमेणाम्नातम्। 
 
 गोपालदेशिक-श्राद्धप्रयोगे ऽभिश्रवणमन्त्रेषु तु प्रथमर्चो ऽनन्तरम् 
-विष्णो॑ र॒राट॑मसि …वैष्ण॒वम॑सि, विष्ण॑वे त्वा॥ इति ६ यजूंषि मध्ये निवेशितान्य् ऋचम् इव।  
+वि᳓ष्णो ररा᳓टम् असि … वैष्णव᳓म् असि, वि᳓ष्णवे त्वा॥ इति ६ यजूंषि मध्ये निवेशितान्य् ऋचम् इव।  
 काञ्चीपुरय् एवं हि पठ्यत इति शठकोप-ताताचार्यः। 
 
 पूर्वम् अन्ते वा निवेशने नास्ति विप्रतिपत्तिः, किन्तु ऋचाम् मध्ये विलक्षणम्।   
@@ -732,7 +732,7 @@ Original R^ivedic version is often termed the kAshmIra-pATha because it appears 
 
 ॥ राक्षोघ्नमन्त्रौ ॥
 
-९. कृ॒णु॒ष्व पाजः॒ (पु. २६)
+९. कृणुष्व᳓ पा᳓जः (पु. २६)
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004_kRNuShva_pAjaH/">
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
@@ -1205,8 +1205,8 @@ Original R^ivedic version is often termed the kAshmIra-pATha because it appears 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आ॒पूर्या॑स् स्थ,  
-+आ मा॑ पूरयत प्र॒जया॑ च॒ धने॑न च ।
+आपू᳓र्यास् स्थ᳓,  
++आ᳓ मा पूरयत प्रज᳓या च ध᳓नेन च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

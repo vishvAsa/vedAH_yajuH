@@ -131,10 +131,10 @@ title = "२५ दर्शादितर्पणम्"
 <details open><summary><h5>५८ आ यन्तु ...{Loading}...</h5></summary>
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आ य॑न्तु नः पि॒तरः॑ सो॒म्यासो॑  
-ऽग्निष्वा॒त्ताः प॒थिभि॑र् देव॒यानैः॑।  
-अ॒स्मिन् य॒ज्ञे स्व॒धया॒ मद॒न्त्व्  
-अधि॑ ब्रुवन्तु॒ ते᳖ अवन्त्व् अ॒स्मान् ॥
+आ᳓ यन्तु नः पित᳓रः सोम्या᳓सो  
+ऽग्निष्वात्ताः᳓ पथि᳓भिर् देवया᳓नैः।  
+अस्मि᳓न् यज्ञे᳓ स्वध᳓या म᳓दन्तो᳓  
+ऽधि ब्रुवन्तु ते᳙ऽवन्त्व् अस्मा᳓न् ॥
 </details>
 
 <div class="js_include" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/19/58_A_yantu.md" unfilled newLevelForH1="6" title="सर्वाष् टीकाः"> </div>
@@ -173,10 +173,10 @@ title = "२५ दर्शादितर्पणम्"
 <details open><summary><h5>५८ आ यन्तु ...{Loading}...</h5></summary>
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आ य॑न्तु नः पि॒तरः॑ सो॒म्यासो॑  
-ऽग्निष्वा॒त्ताः प॒थिभि॑र् देव॒यानैः॑।  
-अ॒स्मिन् य॒ज्ञे स्व॒धया॒ मद॒न्त्व्  
-अधि॑ ब्रुवन्तु॒ ते᳖ अवन्त्व् अ॒स्मान् ॥
+आ᳓ यन्तु नः पित᳓रः सोम्या᳓सो  
+ऽग्निष्वात्ताः᳓ पथि᳓भिर् देवया᳓नैः।  
+अस्मि᳓न् यज्ञे᳓ स्वध᳓या म᳓दन्तो᳓  
+ऽधि ब्रुवन्तु ते᳙ऽवन्त्व् अस्मा᳓न् ॥
 </details>
 
 <div class="js_include" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/19/58_A_yantu.md" unfilled newLevelForH1="6" title="सर्वाष् टीकाः"> </div>
@@ -463,10 +463,10 @@ title = "२५ दर्शादितर्पणम्"
 <details open><summary><h5>५८ आ यन्तु ...{Loading}...</h5></summary>
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आ य॑न्तु नः पि॒तरः॑ सो॒म्यासो॑  
-ऽग्निष्वा॒त्ताः प॒थिभि॑र् देव॒यानैः॑।  
-अ॒स्मिन् य॒ज्ञे स्व॒धया॒ मद॒न्त्व्  
-अधि॑ ब्रुवन्तु॒ ते᳖ अवन्त्व् अ॒स्मान् ॥
+आ᳓ यन्तु नः पित᳓रः सोम्या᳓सो  
+ऽग्निष्वात्ताः᳓ पथि᳓भिर् देवया᳓नैः।  
+अस्मि᳓न् यज्ञे᳓ स्वध᳓या म᳓दन्तो᳓  
+ऽधि ब्रुवन्तु ते᳙ऽवन्त्व् अस्मा᳓न् ॥
 </details>
 
 <div class="js_include" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/19/58_A_yantu.md" unfilled newLevelForH1="6" title="सर्वाष् टीकाः"> </div>
@@ -534,10 +534,10 @@ title = "२५ दर्शादितर्पणम्"
 <details open><summary><h5>५८ आ यन्तु ...{Loading}...</h5></summary>
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आ य॑न्तु नः पि॒तरः॑ सो॒म्यासो॑  
-ऽग्निष्वा॒त्ताः प॒थिभि॑र् देव॒यानैः॑।  
-अ॒स्मिन् य॒ज्ञे स्व॒धया॒ मद॒न्त्व्  
-अधि॑ ब्रुवन्तु॒ ते᳖ अवन्त्व् अ॒स्मान् ॥
+आ᳓ यन्तु नः पित᳓रः सोम्या᳓सो  
+ऽग्निष्वात्ताः᳓ पथि᳓भिर् देवया᳓नैः।  
+अस्मि᳓न् यज्ञे᳓ स्वध᳓या म᳓दन्तो᳓  
+ऽधि ब्रुवन्तु ते᳙ऽवन्त्व् अस्मा᳓न् ॥
 </details>
 
 <div class="js_include" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/19/58_A_yantu.md" unfilled newLevelForH1="6" title="सर्वाष् टीकाः"> </div>

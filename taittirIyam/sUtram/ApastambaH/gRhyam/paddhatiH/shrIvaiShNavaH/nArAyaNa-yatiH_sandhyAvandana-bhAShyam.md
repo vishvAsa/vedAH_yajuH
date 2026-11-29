@@ -551,7 +551,7 @@ title = "नारायणयतिः - सन्ध्यावन्दन-�
 
 प्र स मित्र मर्तो अस्तु प्रयस्वान् यस्त आदित्य शिक्षति व्रतेन।
 
-न हन्यते न जीयते त्वोतो ननैमँहो अश्नोत्यन्तितो न दूरात् ॥
+न हन्यते न जीयते त्वोतो नैनमँहो अश्नोत्यन्तितो न दूरात् ॥
 > mitrasya carshaNI dhrtaH Sravo devasya sAnasim | 
 > satyam citraSravastamam || 
 > mitro janAn yAtayati prajAnan  

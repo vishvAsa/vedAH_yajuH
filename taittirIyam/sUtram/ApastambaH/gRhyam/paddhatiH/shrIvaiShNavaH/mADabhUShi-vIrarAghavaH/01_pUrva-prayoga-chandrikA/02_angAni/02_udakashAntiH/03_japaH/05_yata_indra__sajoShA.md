@@ -2,7 +2,7 @@
 title = "०५ 'यत इन्द्र'"
 
 +++
-## यत॑ इन्द्र॒
+## य᳓त इन्द्र
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11/26_yata_indra.md">
 <details open><summary><h2>26 यत इन्द्र ...{Loading}...</h2></summary>
 

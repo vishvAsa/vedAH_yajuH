@@ -412,7 +412,7 @@ Notes: the worship of Rudra Vāstoṣpati in this context is a distinctive aspec
 ## उद्वासनम्
 ॐ वरुणाय नमः । वरुणम् उद्वासयामि । यथा स्थानम् प्रतिष्ठापयामि शोभनार्थाय क्षेमाय पुनर् आगमनाय च ॥
 
-भूर् भुवः॒ सुवः॑ ।  
+भू᳓र् भु᳓वः सु᳓वः ।  
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/5_iShTi-hautrAdi/11_shaMyu-vAkaH_tach_ChaMyoH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ तच् छंयोर्</summary>

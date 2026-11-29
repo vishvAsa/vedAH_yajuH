@@ -71,7 +71,7 @@ title = "२५ पिण्डप्रदानशेषकार्यम्"
 
 </details>
 
-उपविश्य अर्घ्यतीर्थेन तिलोदकञ्च संसृज्य पिण्डान्त्रिः प्रसव्यं परि॒षिञ्चेत्,
+उपविश्य अर्घ्यतीर्थेन तिलोदकञ्च संसृज्य पिण्डान्त्रिः प्रसव्यं परिषिञ्चेत्,
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/27_putrAnpautrAnabhi_tarpayantI.md">
 पुत्रा᳓न् पौ᳓त्रान् अभि᳓ तर्प᳓यन्तीर्  

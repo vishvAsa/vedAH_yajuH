@@ -134,10 +134,10 @@ unicode_script: devanagari
 > (बौ.गृ.२५) इति बौधायनः ।  
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/Rk/vishvAsa-prastutiH/yajnopavItam_paramam.md">
-य॒ज्ञो॒प॒वी॒तं प॑र॒मं प॒वित्रं॑  
-प्र॒जाप॑ति॒र् यत् स॑ह॒जं पु॒रस्ता॑त् ।  
-आ॒यु॒ष्य॑म् अ॒ग्र्यं॑ प्रति॑मुञ्च शु॒भ्रं  
-य॑ज्ञोपवी॒तं बल॑म् अस्तु॒ तेजः॑ ॥
+यज्ञोपवीतं᳓ परमं᳓ पवि᳓त्रं  
+प्रजा᳓पतिर् य᳓त् सहजं᳓ पुर᳓स्तात् ।  
+आयुष्य᳙म् अग्र्यं᳙ प्र᳓तिमुञ्च शुभ्रं᳓  
+यज्ञोपवीतं᳓ ब᳓लम् अस्तु ते᳓जः ॥
 
 <details><summary>छन्द-आदि (द्रष्टुं नोद्यम्)</summary>
 
@@ -623,7 +623,7 @@ unicode_script: devanagari
 
 ## प्रधानहोमः
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/11_05_uktamAjyabhAgAntam.md">
-उक्तम् आज्यभागान्तम् +++("आ॒यु॒र्दा दे॑व …" इति समिदाधाने)+++ ५
+उक्तम् आज्यभागान्तम् +++("आयुर्दा᳓ देव …" इति समिदाधाने)+++ ५
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/11_06_atrainamuttarA_AhutIrhAvayitvA.md">
@@ -780,21 +780,21 @@ unicode_script: devanagari
 (आद्युच्चारणपक्षे)
 
 ###### पादशः
-ओं भूस् तत् सवि॒तुर् वरे॑ण्य+++(णिय)+++म्।  
-ओं भुव॒र् +++(पापादि)+++भर्गो॑+++(=भर्जनम्)+++ दे॒वस्य॑ धीमहि+++(←ध्यै ध्याने / धी आराधने)+++ ।  
-ओं सुव॒र् धियो॒ यो नः॑ प्रचो॒दया॑त् ॥  
+ओ᳓म् भू᳓स् त᳓त् सवितु᳓र्व᳓रेण्य+++(णिय)+++म्।  
+ओ᳓म् भु᳓वर् +++(पापादि)+++भ᳓र्गो+++(=भर्जनम्)+++ देव᳓स्य धीमहि+++(←ध्यै ध्याने / धी आराधने)+++ ।  
+ओ᳓म् सु᳓वर् धि᳓यो यो᳓ नः प्रचोद᳓यात् ॥  
 
 ###### अर्धशः पूर्णश्श्च
-ओं भूस् तत् सवि॒तुर् वरे॑ण्य+++(णिय)+++म् +++(पापादि)+++भर्गो॑+++(=भर्जनम्)+++ दे॒वस्य॑ धीमहि+++(←ध्यै ध्याने / धी आराधने)+++ ।  
-ओं भुव॒र् धियो॒ यो नः॑ प्रचो॒दया॑त् ॥  
+ओ᳓म् भू᳓स् त᳓त् सवितु᳓र्व᳓रेण्य+++(णिय)+++म् +++(पापादि)+++भ᳓र्गो+++(=भर्जनम्)+++ देव᳓स्य धीमहि+++(←ध्यै ध्याने / धी आराधने)+++ ।  
+ओ᳓म् भु᳓वर् धि᳓यो यो᳓ नः प्रचोद᳓यात् ॥  
 
-ओं सुव॒स्
+ओ᳓म् सु᳓वस्
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
 </div>
 
 ###### पुनः पूर्णोच्यते कैश्चित्
-ॐ भूर्-भुव॒स्-सुव॒स्
+ॐ भू᳓र् भु᳓वस् सु᳓वस्
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
 </div>

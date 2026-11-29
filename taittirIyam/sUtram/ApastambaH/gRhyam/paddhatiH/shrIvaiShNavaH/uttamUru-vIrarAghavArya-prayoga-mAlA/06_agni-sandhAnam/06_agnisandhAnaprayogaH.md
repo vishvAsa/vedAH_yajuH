@@ -33,7 +33,7 @@ title = "०६ अग्नि-सन्धान-प्रयोगः"
 </details>
 </div>
 
-(सर्वे॑भ्यः श्रीवैष्ण॒वेभ्यो॒ नमः॑॥)
+(स᳓र्वेभ्यः श्रीवैष्णवे᳓भ्यो न᳓मः॥)
 
 </details>
 </div> 
@@ -646,7 +646,7 @@ y los medios de alcanzarlo).
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/shrIvaiShNavaH/mantrAdi/shrI-viShNave_svAhA.md">
 <details open><summary><h5>shrI-viShNave_svAhA ...{Loading}...</h5></summary>
 
-(ॐ) श्रीवि॒ष्णवे॒ / विष्ण॑वे॒ स्वाहा॑  
+(ॐ) श्रीवि᳓ष्णवे / वि᳓ष्णवे स्वा᳓हा  
 
 (विष्णवे परमात्मने इदन्न मम) 
 </details>

@@ -14,7 +14,7 @@ Sit down on the āsana, and take akṣata in the hands.
 Having recited this completely, form fists with both hands and gently tap both sides of the head six times with them.
 
 
-ॐ भूः ... भूर्भुवः॒सुव॒रोम्॥
+ॐ भूः ... भू᳓र् भु᳓वस् सु᳓वर् ओ᳓म् ॥
 ममोपात्त-समस्त-दुरितक्षयद्वारा श्रीपरमेश्वर-प्रीत्यर्थं
 तदेव लग्नं सुदिनं तदेव ताराबलं चन्द्रबलं तदेव
 विद्याबलं दैवबलं तदेव लक्ष्मीपते तेऽङ्घ्रियुगं स्मरामि
@@ -24,9 +24,9 @@ Discard the akṣatas to the North, and then with the instruction अप उप�
 With haldi powder (and water), make a small gaṇeśa vigraha and then start the pūjā. Always use maṅgala akṣatas (i.e. smeared with haldi).
 
 
-ॐ ग॒णानां॑ त्वा ग॒णप॑तिँ हवामहे क॒विं क॑वी॒नामु॑प॒मश्र॑वस्तमम्।  
-ज्ये॒ष्ठ॒राजं॒ ब्रह्म॑णां ब्रह्मणस्पत॒ आ नः॑ शृ॒ण्वन्नू॒तिभिः॑ सीद॒ साद॑नम्॥  
-ॐ भूर्भुवः॒सुव॒रोम्। अस्मिन् हरिद्राबिम्बे विघ्नेश्वरं ध्यायामि॥
+ॐ गणा᳓नान् त्वा गण᳓पतिँ हवामहे कवि᳓ङ् कवीना᳓म् उपम᳓श्रवस्तमम् ।  
+ज्येष्ठरा᳓जम् ब्र᳓ह्मणां ब्रह्मणस्पत आ᳓ नश् शृण्व᳓न्न् ऊति᳓भिस् सीद सा᳓दनम् ॥  
+ॐ भू᳓र् भु᳓वस् सु᳓वर् ओ᳓म् । अस्मिन् हरिद्राबिम्बे विघ्नेश्वरं ध्यायामि ॥
 
 Place some akṣatas on top of the gaṇeśa bimba.
 
@@ -124,32 +124,32 @@ Put some akṣatā on the devatā.
 For naivedya, break a coconut and offer it's two halves, having removed it's tuft. Also offer some bananas (offering a minimum of two ... never a single banana)
 
 
-ॐ भूर्भुवः॒सुवः॑।
+ॐ भू᳓र् भु᳓वस् सु᳓वः ।
 
 Having said the mantra above, perform pariśecana.
 
 
-तत्स॑वि॒तुवरे॑ण्यं॒ भर्गो॑ दे॒वस्य॑ धीमहि। धियो॒ यो नः॑ प्रचो॒दया॑त्॥
+त᳓त् सवितु᳓र् व᳓रेण्यं भ᳓र्गो देव᳓स्य धीमहि । धि᳓यो यो᳓ नः प्रचोद᳓यात् ॥
 
 Having said the mantra above, perform prokṣana (sprinkle)
 
 
-देव॑ सवितः॒ प्र सु॑व।
+दे᳓व सवितः प्र᳓ सुव ।
 
 With the mantra above, perform a second pariśecana
 
 
-स॒त्यं त्व॒र्तेन॒ परि॑षिञ्चामि।
+सत्यं᳓ त्वर्ते᳓न प᳓रिषिञ्चामि ।
 
 With the mantra above, perform a third pariśecana
 
 
-अ॒मृ॒तो॒प॒स्तर॑णमसि।
+अमृतोपस्त᳓रणम् असि ।
 
 With the mantra above, pour some water into another vessel. Then take some akṣatas in hand
 
 
-ॐ प्रा॒णाय॒ स्वाहा॑। अ॒पा॒नाय॒ स्वाहा॑। व्या॒नाय॒ स्वाहा॑। उ॒दा॒नाय॒ स्वाहा। स॒मा॒नाय॒ स्वाहा॑। ब्रह्म॑णे॒ स्वाहा॥
+ॐ प्राणा᳓य स्वा᳓हा । अपाना᳓य स्वा᳓हा । व्याना᳓य स्वा᳓हा । उदाना᳓य स्वा᳓हा । समाना᳓य स्वा᳓हा । ब्र᳓ह्मणे स्वा᳓हा ॥
 
 Having recited these mantras, take the hand from the place with the naivedya and wave it towards the bimba to offer it to gaṇeśa.
 
@@ -159,7 +159,7 @@ Having recited these mantras, take the hand from the place with the naivedya and
 Saying the above, put the akṣatas on the bimba.
 
 
-अ॒मृ॒ता॒पि॒धा॒नम॑सि।
+अमृतापिधा᳓नम् असि ।
 
 Saying the above, pour some water into another vessel.
 
@@ -169,7 +169,7 @@ Saying the above, pour some water into another vessel.
 Saying the above, take some water with an uddhariṇī close to the mouth and pour some water into another vessel.
 
 
-भूर्भुवः॒सुवः॑।
+भू᳓र् भु᳓वस् सु᳓वः ।
 
 Saying the above, do prokṣana of a betel leaf and tāmbūla
 
@@ -223,14 +223,14 @@ Declaring दर्भेष्वासीनः, take a minimum of four darbha
 शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम्।  
 प्रसन्नवदनं ध्यायेत् सर्वविघ्नोपशान्तये॥
 
-ॐ भूः ... भूर्भुवः॒सुव॒रोम्॥
+ॐ भूः ... भू᳓र् भु᳓वस् सु᳓वर् ओ᳓म् ॥
 ममोपात्त-समस्त-दुरितक्षयद्वारा श्रीपरमेश्वर-प्रीत्यर्थ ... करिष्ये॥
 
 State the sankalpa for the specific karma being undertaken above.
 
 
-ग॒णानां॑ त्वा ग॒णप॑तिँ हवामहे क॒विं क॑वी॒नामु॑प॒मश्र॑वस्तमम्।  
-ज्ये॒ष्ठ॒राजं॒ ब्रह्म॑णां ब्रह्मणस्पत॒ आ नः॑ शृ॒ण्वन्नू॒तिभिः॑ सीद॒ साद॑नम्॥  
+गणा᳓नान् त्वा गण᳓पतिँ हवामहे कवि᳓ङ् कवीना᳓म् उपम᳓श्रवस्तमम् ।  
+ज्येष्ठरा᳓जम् ब्र᳓ह्मणां ब्रह्मणस्पत आ᳓ नश् शृण्व᳓न्न् ऊति᳓भिस् सीद सा᳓दनम् ॥  
 अस्मात् हरिद्राबिम्बात् विघ्नेश्वरं यथास्थानं प्रतिष्ठापयामि।
 
 Having recited the mantras above, move the turmeric gaṇeśa slightly to the north

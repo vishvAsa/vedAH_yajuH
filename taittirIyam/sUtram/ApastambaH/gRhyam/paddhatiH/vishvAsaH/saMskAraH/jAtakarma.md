@@ -510,12 +510,13 @@ unicode_script: devanagari
 
 ### कुमार्या अभिमन्त्रणम्  
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/14_nAmakaraNam/15_13_kumArImuttareNa.md">
-कुमारीमुत्तरेण यजुषा +++("सर्व॑स्मादा॒त्मन॒स्संभू॑ताऽसि॒ सा जी॑व श॒रद॑श्श॒तम् । ")+++ ऽभिमन्त्रयते १३  
+कुमारीमुत्तरेण यजुषा +++("स᳓र्वस्माद् आत्म᳓नस् सं᳓भूताऽसि, सा᳓ जीव शर᳓दश् शत᳓म् । ")+++ ऽभिमन्त्रयते १३  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/10_sarvasmAdAtmanassambhUtA-si_sA.md">
 <details open><summary><h2>१० सर्वस्मादात्मनस्सम्भूताऽसि सा ...{Loading}...</h2></summary>
 
-सर्व॑स्माद् आ॒त्मन॒स् संभू॑ताऽसि॒, सा जी॑व श॒रद॑श् श॒तम् ।  
+स᳓र्वस्माद् आत्म᳓नस् सं᳓भूताऽसि,  
+सा᳓ जीव शर᳓दश् शत᳓म् ।  
 
 </details>
 </div>

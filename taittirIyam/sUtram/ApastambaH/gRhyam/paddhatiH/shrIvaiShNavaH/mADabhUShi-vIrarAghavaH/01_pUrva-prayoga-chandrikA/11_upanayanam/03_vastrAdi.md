@@ -107,7 +107,7 @@ title = "०३ वस्त्रादि"
 </details>
 </div>
 
-"परी॒दं वासो॒" ~~'या अकृन्तन्'~~ इत्येतया कुमारम् अभिमन्त्रयेत् । 
+"प᳓रीदं᳓ वा᳓सो" ~~'या अकृन्तन्'~~ इत्येतया कुमारम् अभिमन्त्रयेत् । 
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/08_parIdaM_vAso.md">
 <details open><summary><h2>०८ परीदं वासो ...{Loading}...</h2></summary>

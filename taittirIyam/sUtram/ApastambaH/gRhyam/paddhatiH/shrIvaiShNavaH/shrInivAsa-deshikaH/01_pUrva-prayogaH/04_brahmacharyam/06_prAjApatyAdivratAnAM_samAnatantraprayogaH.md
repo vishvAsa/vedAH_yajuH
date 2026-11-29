@@ -40,7 +40,7 @@ title = "०६ प्राजापत्यादिव्रतानां 
 </details>
 </div>
 
-(सर्वे॑भ्यः श्रीवैष्ण॒वेभ्यो॒ नमः॑॥)
+(स᳓र्वेभ्यः श्रीवैष्णवे᳓भ्यो न᳓मः॥)
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/shrIvaiShNavaH/mantrAdi/asheShe_pariShat_svIkRtya.md">
@@ -172,7 +172,7 @@ title = "०६ प्राजापत्यादिव्रतानां 
 > स्वाहा - प्रजापतय इदन्न मम ।
 
 ### सोमाय
-> सोमाय काण्डर्षये स्वाहा॑ । सोमाय काण्डर्षये इदन्न मम ॥
+> सो᳓माय काण्डर्ष᳓ये स्वा᳓हा । सोमाय काण्डर्षये इदन्न मम ॥
 <div class="js_include" detailsPattern="विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/3_saumyAdi-sUktAni/01_somaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ सोमो धेनुं,</summary>
 
@@ -230,7 +230,7 @@ title = "०६ प्राजापत्यादिव्रतानां 
 
 सोमाय इदन्न मम ॥
 
-> अग्नये काण्डर्षये स्वाहा॑ । अग्नये काण्डर्षये इदन्न मम ॥
+> अग्न᳓ये काण्डर्ष᳓ये स्वा᳓हा । अग्नये काण्डर्षये इदन्न मम ॥
 <div class="js_include" detailsPattern="विश्वास-प्रस्तुतिः - ०७(?:\s|$).*" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ अग्ने नय</summary>
 
@@ -300,7 +300,7 @@ title = "०६ प्राजापत्यादिव्रतानां 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वि᳓श्वेभ्यो देवे᳓भ्यः काण्डऋषि᳓भ्यः स्वा᳓हा ।  
-(वि᳓श्वेभ्यो देवे᳓भ्य इद᳓न्, न᳓ म᳓म । )
+(वि᳓श्वेभ्यो देवे᳓भ्य इद᳓न् न᳓ म᳓म । )
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -308,7 +308,7 @@ title = "०६ प्राजापत्यादिव्रतानां 
 <details><summary>मूलम्</summary>
 
 वि᳓श्वेभ्यो देवे᳓भ्यः काण्डऋषि᳓भ्यः स्वा᳓हा ।  
-(वि᳓श्वेभ्यो देवे᳓भ्य इद᳓न्, न᳓ म᳓म । )
+(वि᳓श्वेभ्यो देवे᳓भ्य इद᳓न् न᳓ म᳓म । )
 </details>
 </details>
 </div>
@@ -389,7 +389,7 @@ title = "०६ प्राजापत्यादिव्रतानां 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सांहि᳓तीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्यः स्वा᳓हा  
-(सांहि᳓तीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्य इद᳓न्, न᳓ म᳓म)  
+(सांहि᳓तीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्य इद᳓न् न᳓ म᳓म)  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -410,7 +410,7 @@ title = "०६ प्राजापत्यादिव्रतानां 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 याज्ञि᳓कीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्यः स्वा᳓हा  
-(याज्ञि᳓कीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्य इद᳓न्, न᳓ म᳓म)  
+(याज्ञि᳓कीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्य इद᳓न् न᳓ म᳓म)  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -431,7 +431,7 @@ title = "०६ प्राजापत्यादिव्रतानां 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वारु᳓णीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्यः स्वा᳓हा  
-(वारु᳓णीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्यः इद᳓न्, न᳓ म᳓म)   
+(वारु᳓णीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्य इद᳓न् न᳓ म᳓म)   
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -452,7 +452,7 @@ title = "०६ प्राजापत्यादिव्रतानां 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्र᳓ह्मणे स्वयम्भु᳓वे स्वा᳓हा ।  
-(ब्र᳓ह्मणे स्वयम्भु᳓वे, इद᳓न्, न᳓ म᳓म)
+(ब्र᳓ह्मणे स्वयम्भु᳓व इद᳓न् न᳓ म᳓म)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -482,7 +482,7 @@ title = "०६ प्राजापत्यादिव्रतानां 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(स᳓दसस्-प᳓तये इद᳓न्, न᳓ म᳓म॥)
+(स᳓दसस्-प᳓तय इद᳓न् न᳓ म᳓म॥)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -498,7 +498,7 @@ title = "०६ प्राजापत्यादिव्रतानां 
 
 [[111]]
 
-(अधः "का॒ण्ड॒र्षिभ्यः॑ प्रा॒जा॒प॒त्यं व्र॒तं च॑रिष्यामि इत्यूहनीयम्।)
+(अधः "काण्डर्षि᳓भ्यः प्राजापत्यं᳓ व्रतं᳓ चरिष्यामि" इत्यूहनीयम्।)
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/07_pravargyAdi/84_agne_vratapate">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ अग्ने व्रतपते!</summary>
@@ -758,7 +758,7 @@ title = "०६ प्राजापत्यादिव्रतानां 
 
 अग्नेरुत्तरतः स्थित्वा । 
 
-(अधः "का॒ण्ड॒र्षिभ्यः॑ सौ॒म्यं व्र॒तं च॑रिष्यामि इत्यूहनीयम्।)
+(अधः "काण्डर्षि᳓भ्यः सौम्यं᳓ व्रतं᳓ चरिष्यामि" इत्यूहनीयम्।)
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/07_pravargyAdi/84_agne_vratapate">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ अग्ने व्रतपते!</summary>
@@ -811,11 +811,11 @@ title = "०६ प्राजापत्यादिव्रतानां 
 </div>
 
   
-यु॒ञ्जते॑ - स॒वि॒ता [[TODO::परिष्कार्यम्??]]
+युञ्ज᳓ते - सविता᳓
 
 इति पदद्वयं माणवकं वाचयित्वा
 
-(अधः "का॒ण्ड॒र्षिभ्यः॑ आ॒ग्ने॒यं व्र॒तं च॑रिष्यामि इत्यूहनीयम्।)
+(अधः "काण्डर्षि᳓भ्य आग्नेयं᳓ व्रतं᳓ चरिष्यामि" इत्यूहनीयम्।)
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/07_pravargyAdi/84_agne_vratapate">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ अग्ने व्रतपते!</summary>
@@ -867,7 +867,7 @@ title = "०६ प्राजापत्यादिव्रतानां 
 </details>
 </div>
 
-(अधः "का॒ण्ड॒र्षिभ्यः॑ वै॒श्व॒दे॒वं व्र॒तं च॑रिष्यामि इत्यूहनीयम्।)
+(अधः "काण्डर्षि᳓भ्यो वैश्वदेवं᳓ व्रतं᳓ चरिष्यामि" इत्यूहनीयम्।)
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/07_pravargyAdi/84_agne_vratapate">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ अग्ने व्रतपते!</summary>
@@ -925,7 +925,7 @@ title = "०६ प्राजापत्यादिव्रतानां 
 
 आचार्यः माणवकेनान्वारब्धः
 
-"प्र॒जापॅतये, का॒ण्ड॒र्षये॒ स्वाहा॑" [[TODO::परिष्कार्यम्??]] इत्यारभ्य "सनिं मेधा मयासिषँस्वाहा" इत्येतावत्पर्यन्तं पूर्वोक्तवत् त्रयस्त्रिंशदाहुतीर्जुहुयात् । माणवकः उत्तरतः स्थित्वा ।
+"प्रजा᳓पतये काण्डर्ष᳓ये स्वा᳓हा" इत्यारभ्य "सनिं᳓ मेधा᳓म् अयासिषँ स्वा᳓हा" इत्येतावत्पर्यन्तं पूर्वोक्तवत् त्रयस्त्रिंशदाहुतीर्जुहुयात् । माणवकः उत्तरतः स्थित्वा ।
 
 <div class="js_include" detailsPattern="विश्वास-प्रस्तुतिः - (?:०१|०२|०३|०४|०५|०६|०७|०८|०९|१०|११|१२)(?:\s|$).*" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/07_pravargyAdi/88_Aditya_vratapate">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ आदित्य व्रतपते</summary>
@@ -1706,7 +1706,7 @@ title = "०६ प्राजापत्यादिव्रतानां 
 </details>
 </div>
 
-वाचं यच्छेत् । अहतेन वाससा प्रदक्षिणं समुखं व्रतिन[[??]]शिरो वेष्टयेत् । “ततः प्रभाते तु" इति श्लोकोक्तप्रकारेण वह्निः सूर्यः, उदकुम्भः आकाशः, गिरिः, वत्सः, दि॒रण्यं इत्येतान् सम्पश्य 
+वाचं यच्छेत् । अहतेन वाससा प्रदक्षिणं समुखं व्रतिन[[??]]शिरो वेष्टयेत् । “ततः प्रभाते तु" इति श्लोकोक्तप्रकारेण वह्निः सूर्यः, उदकुम्भः आकाशः, गिरिः, वत्सः, हिरण्यम् इत्येतान् सम्पश्य 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/073/11_vayaH_suparNA.md">
 व᳓यः सुपर्णा᳓ उ᳓प सेदुर् इ᳓न्द्रम्  

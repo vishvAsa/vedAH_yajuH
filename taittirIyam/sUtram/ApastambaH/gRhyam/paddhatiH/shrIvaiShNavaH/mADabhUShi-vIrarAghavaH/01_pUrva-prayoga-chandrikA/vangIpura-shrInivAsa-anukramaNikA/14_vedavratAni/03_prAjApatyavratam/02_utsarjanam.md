@@ -156,7 +156,7 @@ title = "०२ उत्सर्जनम्"
 </details>
 </div>
 
-> स्वा᳓हा, प्रजापतय इद᳓न्, न᳓ म᳓म ।
+> स्वा᳓हा । प्रजा᳓पतय इद᳓न् न᳓ म᳓म ।
 
 <div class="js_include" newlevelforh1="4" none="" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH/03_prajApate_tvan.md">
 <details open><summary><h4>03 प्रजापते त्वन् ...{Loading}...</h4></summary>
@@ -180,7 +180,7 @@ title = "०२ उत्सर्जनम्"
 </details>
 </div>
 
-> स्वा᳓हा, प्रजापतय इद᳓न्, न᳓ म᳓म ।
+> स्वा᳓हा । प्रजा᳓पतय इद᳓न् न᳓ म᳓म ।
 
 <div class="js_include" newlevelforh1="4" none="" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH/05_prajApatim_prathamay.N.md">
 <details open><summary><h4>05 प्रजापतिम् प्रथमय्ँ ...{Loading}...</h4></summary>
@@ -192,7 +192,7 @@ title = "०२ उत्सर्जनम्"
 </details>
 </div>
 
-> स्वा᳓हा, प्रजापतय इद᳓न्, न᳓ म᳓म ।
+> स्वा᳓हा । प्रजा᳓पतय इद᳓न् न᳓ म᳓म ।
 
 [[88]]
 
@@ -206,13 +206,13 @@ title = "०२ उत्सर्जनम्"
 </details>
 </div>
 
-> स्वा᳓हा, प्रजापतय इद᳓न्, न᳓ म᳓म ।
+> स्वा᳓हा । प्रजा᳓पतय इद᳓न् न᳓ म᳓म ।
 
 <div class="js_include" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/mantrAdi/prajApataye_kANDarShaye.md" unfilled newLevelForH1="5" includeTitle="false">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रजा᳓पतये काण्डऋष᳓ये स्वा᳓हा ।  
-(प्रजा᳓पतये काण्डर्ष᳓य इद᳓न्, न᳓ म᳓म । )
+(प्रजा᳓पतये काण्डर्ष᳓य इद᳓न् न᳓ म᳓म । )
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -231,7 +231,7 @@ title = "०२ उत्सर्जनम्"
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सांहि᳓तीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्यः स्वा᳓हा  
-(सांहि᳓तीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्य इद᳓न्, न᳓ म᳓म)  
+(सांहि᳓तीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्य इद᳓न् न᳓ म᳓म)  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -252,7 +252,7 @@ title = "०२ उत्सर्जनम्"
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 याज्ञि᳓कीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्यः स्वा᳓हा  
-(याज्ञि᳓कीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्य इद᳓न्, न᳓ म᳓म)  
+(याज्ञि᳓कीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्य इद᳓न् न᳓ म᳓म)  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -273,7 +273,7 @@ title = "०२ उत्सर्जनम्"
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वारु᳓णीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्यः स्वा᳓हा  
-(वारु᳓णीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्यः इद᳓न्, न᳓ म᳓म)   
+(वारु᳓णीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्य इद᳓न् न᳓ म᳓म)   
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -294,7 +294,7 @@ title = "०२ उत्सर्जनम्"
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्र᳓ह्मणे स्वयम्भु᳓वे स्वा᳓हा ।  
-(ब्र᳓ह्मणे स्वयम्भु᳓वे, इद᳓न्, न᳓ म᳓म)
+(ब्र᳓ह्मणे स्वयम्भु᳓व इद᳓न् न᳓ म᳓म)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -324,7 +324,7 @@ title = "०२ उत्सर्जनम्"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(स᳓दसस्-प᳓तये इद᳓न्, न᳓ म᳓म॥)
+(स᳓दसस्-प᳓तय इद᳓न् न᳓ म᳓म॥)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

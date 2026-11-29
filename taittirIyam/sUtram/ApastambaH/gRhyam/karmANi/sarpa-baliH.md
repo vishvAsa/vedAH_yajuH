@@ -419,7 +419,7 @@ unicode_script: devanagari
 </div>  
 
 ### अनुकल्पः
-- पर्वस्व् एव बलिदानेनालमिति केचित् - "तत्स॒त्यं यत्ते॑ऽमावा॒स्या॑याञ्च पौर्णमा॒स्याञ् च॒ विष॑ब॒लिं हर॑न्ति॒ सर्व॑ उदरस॒र्पिणः॑ ।" इति मन्त्रात् प्रायः।
+- पर्वस्व् एव बलिदानेनालमिति केचित् - "त᳓त् सत्यं᳓ य᳓त् ते ऽमावास्या᳙याञ् च पौर्णमास्या᳓ञ् च विषबलिँ᳓ ह᳓रन्ति स᳓र्व उदर-सर्पि᳓णः ।" इति मन्त्रात् प्रायः।
 
 ## अवसानम्
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/20_sarpabaliH/19_03_mArgashIrShyAm.md">

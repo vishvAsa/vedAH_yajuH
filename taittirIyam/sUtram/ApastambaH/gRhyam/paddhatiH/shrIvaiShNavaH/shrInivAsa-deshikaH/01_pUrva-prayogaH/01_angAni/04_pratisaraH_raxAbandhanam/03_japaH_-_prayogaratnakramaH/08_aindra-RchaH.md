@@ -31,7 +31,7 @@ title = "०८ ऐन्द्र-ऋचः"
 </details>
 </div>
 
-## त्रा॒तार॒म्
+## त्राता᳓रम्
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/6_aiShTika-yAjamAnAdi/12_kAmyeShTi-mantrAH/06_trAtAram_indram.md">
 <details open><summary><h4>06 त्रातारम् इन्द्रम् ...{Loading}...</h4></summary>
 

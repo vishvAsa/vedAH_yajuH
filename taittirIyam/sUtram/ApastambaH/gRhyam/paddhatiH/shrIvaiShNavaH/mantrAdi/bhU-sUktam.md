@@ -3,7 +3,7 @@ title = "भू-सूक्तम्"
 
 +++
 
-("स्वाहा॑ ॥ भूम्या इदं न मम" इति त्यागः।)
+("स्वा᳓हा" ॥ भूम्या इदं न मम इति त्यागः।)
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/5_punarAdheyAdi/03_punar-AdhAna-mantrAH/01_gArhapatyam">
 <details open><summary><h5>०१ गार्हपत्यम् ...{Loading}...</h5></summary>
@@ -88,7 +88,7 @@ title = "भू-सूक्तम्"
 ॐ ध॒नुर्ध॒रायै॑ वि॒द्महे॑  
 सर्वसि॒द्ध्यै च॑ धीमहि ।  
 तन् नो॑ धरा प्रचो॒दया॑त् ॥  
-(स्वाहा॑ ॥ धुनुर्धराया इदं न मम)
+(स्वा᳓हा ॥ धनुर्धराया इदं न मम)
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/13_shRNvanti_shroNAmamRtasya.md">
 <details open><summary><h2>13 शृण्वन्ति श्रोणाममृतस्य ...{Loading}...</h2></summary>

@@ -232,11 +232,11 @@ title = "०७ होमः"
 <details open><summary><h5>Yad asya karmaNaH ...{Loading}...</h5></summary>
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यद् अ॑स्य॒ कर्म॒णो ऽत्यरी॑रिचं॒  
-यद् वा॒ न्यू॑नम् इ॒हाक॑रम् ।  
-अ॒ग्निष् टत् स्वि॑ष्ट॒कृद् वि॒द्वान्थ्  
-सर्वँ॒ स्वि॑ष्टँ॒ सुहु॑तं करोतु॒  
-स्वाहा॑ ।
+य᳓द् अस्य क᳓र्मणो᳓ ऽत्य᳓रीरिचं  
+य᳓द् वा न्यू᳙नम् इहा᳓करम् ।  
+अग्नि᳓ष् ट᳓त् स्विष्टकृ᳓द् विद्वा᳓न्त्  
+स᳓र्वँ स्वि᳙ष्टँ सु᳓हुतं करोतु  
+स्वा᳓हा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -392,7 +392,7 @@ title = "०७ होमः"
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/shrIvaiShNavaH/mantrAdi/shrI-viShNave_svAhA.md">
 <details open><summary><h5>shrI-viShNave_svAhA ...{Loading}...</h5></summary>
 
-(ॐ) श्रीवि॒ष्णवे॒ / विष्ण॑वे॒ स्वाहा॑  
+(ॐ) श्रीवि᳓ष्णवे / वि᳓ष्णवे स्वा᳓हा  
 
 (विष्णवे परमात्मने इदन्न मम) 
 </details>

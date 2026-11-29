@@ -209,7 +209,7 @@ title = "०८ समिदाधानम्"
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/shrIvaiShNavaH/mantrAdi/shrI-viShNave_svAhA.md">
 <details open><summary><h5>shrI-viShNave_svAhA ...{Loading}...</h5></summary>
 
-(ॐ) श्रीवि॒ष्णवे॒ / विष्ण॑वे॒ स्वाहा॑  
+(ॐ) श्रीवि᳓ष्णवे / वि᳓ष्णवे स्वा᳓हा  
 
 (विष्णवे परमात्मने इदन्न मम) 
 </details>
