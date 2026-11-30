@@ -4786,6 +4786,11 @@ Agni is head and height of heaven, the Master of the earth is he:
 agni is the head and the axis of heaven, the lord of this earth. He makes the seed of water successful.
 </details>
 
+<details><summary>भट्टभास्कर-टीका (तैत्तिरीया)</summary>
+
+अन्या त्वग्निकाण्डे व्याख्यास्यते, यत्राम्नायते । 'अग्निर्मूर्धा' इत्यत्रानुवाके । इह तु प्रतीके अनयोर्गृह्येते ।
+</details>
+
 <details><summary>Keith</summary>
 
 Agni is the head of the sky, the height,  
@@ -4888,29 +4893,6 @@ Agni, des Himmels Haupt und Höh', und er, der Erde Oberherr, Erregt der Wasser 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-अ॒ग्निर्मू॒र्धा ।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-अ॒ग्निः । मू॒र्धा ।
-</details>
-
-<details><summary>Keith</summary>
-
-Agni, the head.
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-अन्या त्वग्निकाण्डे व्याख्यास्यते, यत्राम्नायते । 'अग्निर्मूर्धा' इत्यत्रानुवाके । इह तु प्रतीके अनयोर्गृह्येते । 
-</details>
-</details>
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/4/04_ChandobhidheShTakopadhAnam/bhuvo_yaJNasya.md">
 
@@ -5463,24 +5445,6 @@ Du bist des Opfers und der Lüfte Lenker, wohin du eilst mit holden Rossescharen
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-भुवः॑।
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-भुवः॑ ॥
-</details>
-
-<details><summary>Keith</summary>
-
-Thou art.
-</details>
-</details>
 
 ## ग्रामकामस्य मारुते पुरोनुवाक्या
 

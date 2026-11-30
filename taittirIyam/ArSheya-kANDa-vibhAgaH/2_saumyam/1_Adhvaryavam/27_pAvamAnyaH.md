@@ -498,25 +498,6 @@ Mit dem Gebet, dem Läutrungsnetz, was, Agni, durch dein Licht hindurch Gespannt
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-That purifier of thine which is in the flame,  
-stretched out within, O Agni,  
-with that brahman we purify ourselves.
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ चतुर्थीमाह—  
-यत्ते॑ प॒वित्र॑म॒र्चिषं ।  
-अग्ने॒ विर्ततमन्तरा [[विततमन्तरा]] ।  
-ब्रह्म तेन॑ पुनीमहे, इति ।  
-हेऽग्ने ते तवार्चिषि ज्वालायामन्तरा मध्ये विततं विस्तृतं यत्पवित्रं शुद्धि- साधनं ब्रह्म प्रवृद्धमस्ति तेन वयं पुनीमहे ।
-</details>
-</details>
-
 <div class="js_include collapsed" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" open unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/4_somAdi/08_pAvamAnyaH/05_ubhAbhyAn_deva.md">
 
 <details><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
@@ -822,20 +803,6 @@ rejoicing with her in joint revels, may we be masters of riches!
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-अथ पष्ठीमाह—  
-वैश्वदेवी पु॑न॒ती दे॒व्यागा॑व [[देव्यगात्]] ।  
-यस्यै बह्वीस्त - नुवों वीतपृ॑ष्ठाः ।  
-तया॒ मद॑न्तः सधैँ माद्ये॑षु [[सहैव माद्येषु]] ।  
-वयः स्याम पत॑यो रयीणाम् ( २ ), इति ।  
-सर्वदेव संवन्धिनी [[संबन्धिनी]] या देवी शोधनकुशला साऽस्मान्पुनती शोधयन्ती आगादागच्छतु [[आगाद् आगच्छतु]] ।  
-यस्यै यस्या देव्यास्तनुत्रः [[तनुवः]] शुद्धिहेतवो देहविशेषा वीत- पृष्ठाः कान्तस्तुतयस्तया देव्याऽनुगृहीताः सघ माद्येषु [[सहैव माद्येषु]] ऋत्विग्भिः सह हर्षयो- ग्येषु कर्मसु मदन्तो हृप्यन्तो [[हृष्यन्तो]] वयं रयीणां धनानां पतयः स्याम ।
-</details>
-</details>
 
 <div class="js_include collapsed" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" open unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/4_somAdi/08_pAvamAnyaH/07_vaishvAnaro_rashmibhir.md">
 
@@ -1281,24 +1248,6 @@ Wer die von dem Pavamāna [dem rieselnden Soma] handelnden Verse liest, die von 
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Whoever studies the purifying \[hymns\],  
-the sap gathered by the ṛṣis,  
-eats all that is purified,  
-sweetened by Mātariśvan.
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ दशमीम् आह –  
-यः पावमानीर् अध्येति । ऋषिभिः संभृतो रसम् । सर्वं स प्रतमश्नाति । स्वदितं मातरिश्वना, इति ।  
-यः पुमान् पावमानीः शोधकदेवतासंबन्धिनीर् एता ऋचोऽभ्येति पठत्यर्थतः स्मरति वा स पुरुषः सर्वे रसं सारभूतं फलम् अश्नाति भुङ्गे । कीदृशम् रसमृषिभिः संभृतं मन्त्रैस् तदभिज्ञैर्मुनिभिश्व संपादितम् । अत एव पूतं शुद्धं मातरिश्वना वायुना स्वदितं स्वाद्वीकृतम् ।
-</details>
-</details>
-
 <div class="js_include collapsed" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" open unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/4_somAdi/08_pAvamAnyaH/11_pAvamAnIr_yo.md">
 
 <details><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
@@ -1588,24 +1537,6 @@ Wer die von dem Pavamāna handelnden Verse liesst, die von den Sängern zusammen
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Whoever studies the purifying \[hymns\],  
-the sap gathered by the ṛṣis,  
-for him Sarasvatī yields  
-milk, clarified butter, honey, and water.
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथैकादशीम् आह –  
-पावमानीर् यो अध्येति । ऋषिभिः संभृतो रसम् । तस्मै सरस्वती दुहे । वीरः सषिरम् अभूद् अकम्, इति ।  
-यः पावमानीर् अध्येति तस्मै पुरुषाय सरस्वती रसं दुहे । कीदृशं क्षीरादिरूपम् ।
-</details>
-</details>
 
 <div class="js_include collapsed" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" open unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/4_somAdi/08_pAvamAnyaH/12_pAvamAnIs_svastyayanIH.md">
 
@@ -1905,13 +1836,5 @@ may Jātavedas purify me with invigorating \[power\]!
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>विश्वास-टिप्पनी</summary>
-
-स्मार्ते स्नानादौ मार्जनार्थाश्च।
-</details>
-</details>
 </details>
 </div>

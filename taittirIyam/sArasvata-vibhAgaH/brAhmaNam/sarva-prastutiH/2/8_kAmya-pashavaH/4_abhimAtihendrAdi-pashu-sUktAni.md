@@ -3496,18 +3496,6 @@ Die weiten, breiten, grossen, fernbegrenzten ruf' ich mit Ehrfurcht an bei diese
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-May we find refreshment, an abode, and quick-giving rain!  
-Broad, wide, vast, with distant ends,  
-I invoke you two with reverence at this sacrifice.  
-You two who bear \[all\], fortunate, swift-moving:  
-O heaven and earth, protect us from monstrosity!
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>

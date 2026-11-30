@@ -995,10 +995,6 @@ May the god Savitṛ purify you with an unbroken filter, with the rays of the go
 
 **वसोर्** जगतां वासहेतोः **सूर्यस्य** मण्डलात्मनो **रश्मिभिः** जगतां शुद्धि-हेतुभिः **उत्पुनातु** । वसेः करणे उप्रत्ययः, (उ.सू. 10) स च नित् ।
 </div>
-</details>
-</div>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>भट्टभास्कर-टीका</summary>
 
@@ -1007,6 +1003,7 @@ May the god Savitṛ purify you with an unbroken filter, with the rays of the go
 'अथाज्यवतीभ्याम्' (तै.ब्रा. 3.3.4) इत्यादि ब्राह्मणम् । 'तत्रोभयोर्मीमाँसा' (तै.ब्रा. 3.3.4) इत्यादि च ॥
 </details>
 </details>
+</div>
 
 ____
 

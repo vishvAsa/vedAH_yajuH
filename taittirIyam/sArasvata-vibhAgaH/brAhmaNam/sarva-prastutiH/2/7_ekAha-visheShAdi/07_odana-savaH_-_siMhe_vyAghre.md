@@ -1360,16 +1360,6 @@ O ye All-gods, that he may win old age.
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-“Make this man, O Agni, \[ready\] for lifespan, for luster,  
-a dear seed, O Varuṇa, O king Soma;  
-like a mother, O Aditi, grant him protection,
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>

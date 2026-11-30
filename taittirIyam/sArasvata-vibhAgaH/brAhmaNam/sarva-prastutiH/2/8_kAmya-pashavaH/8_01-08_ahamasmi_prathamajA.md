@@ -660,17 +660,6 @@ Vergeblich nur erwirbt der Thor sich Speise, ich spreche Wahrheit, sie wird nur 
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-food they call the generative power of offspring.  
-In vain does the unthinking man obtain food;  
-I speak the truth: it is indeed his death;  
-he nourishes neither Aryaman nor a comrade;
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>

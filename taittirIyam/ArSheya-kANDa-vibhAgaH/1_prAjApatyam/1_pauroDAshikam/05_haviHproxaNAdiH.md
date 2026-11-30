@@ -101,6 +101,13 @@ May the god Savitṛ purify you with an unbroken filter, with the rays of the go
 
 **वसोर्** जगतां वासहेतोः **सूर्यस्य** मण्डलात्मनो **रश्मिभिः** जगतां शुद्धि-हेतुभिः **उत्पुनातु** । वसेः करणे उप्रत्ययः, (उ.सू. 10) स च नित् ।
 </div>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+सा च व्याख्याता (तै.सं. 1.1.5)
+
+'अथाज्यवतीभ्याम्' (तै.ब्रा. 3.3.4) इत्यादि ब्राह्मणम् । 'तत्रोभयोर्मीमाँसा' (तै.ब्रा. 3.3.4) इत्यादि च ॥
+</details>
 </details>
 </div>  
 
@@ -119,7 +126,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ आपो देवीर्</summary>
 
 +++(हे)+++ आ᳓पो देवीर् अग्रेपुवो, अग्रेगुवो᳓+++(=अग्रेसराः)+++ ऽग्र इमय्ँ᳓ यज्ञ᳓न् नयत ।  
 अ᳓ग्रे यज्ञ᳓पतिन् धत्त ।
@@ -161,7 +168,7 @@ Ye divine waters, that go in front and first purify, forward lead this sacrifice
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ युष्मान्</summary>
 
 युष्मा᳓न् इ᳓न्द्रो ऽवृणीत +++(अपाम् अभि-प्रवृत्ते)+++ वृत्र-तू᳓र्ये+++(=वधे)+++  ।  
 यूय᳓म् इ᳓न्द्रम् अवृणीध्वव्ँ वृत्र-तू᳓र्ये  ।
@@ -211,7 +218,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ प्रोक्षितास्</summary>
 
 प्रो᳓क्षितास् स्थ ।
 </details>
@@ -249,7 +256,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ अग्नये वो</summary>
 
 अग्न᳓ये वो जु᳓ष्टम्+++(=प्रियं)+++ +++(यथा तथा)+++ प्रो᳓क्षामि  ।  
 अग्नी᳓षो᳓माभ्याम् [वो जु᳓ष्टम् प्रो᳓क्षामि ] +++(र᳓क्षसाम् अ᳓पहत्यै)+++।
@@ -439,7 +446,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ अधिषवणम् असि</summary>
 
 अधि-ष᳓वणम्+++(=निपीडनम्)+++ असि वानस्पत्य᳓म् ।  
 प्र᳓ति त्वा᳓+++(ं)+++ ऽदित्यास् त्व᳓ग् +++(कृष्णाजिनरूपम्)+++ वेत्तु ।  
@@ -589,7 +596,7 @@ You are the body of Agni, the release of speech.
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ देववीतये त्वा</summary>
 
 देव᳓-वीतये+++(=भोगाय)+++ त्वा गृह्णामि᳓ ।  +++(दासीभारादित्वात् (पा.सू. 6.2.42) पूर्वपदप्रकृतिस्वरत्वम् ॥)+++
 </details>
@@ -622,7 +629,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ अद्रिर् असि</summary>
 
 +++(मुसल!)+++ अ᳓द्रिर् असि वानस्पत्यः᳓ ।
 </details>
@@ -656,7 +663,7 @@ Thou art the stone of wood.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ स इदन्</summary>
 
 स᳓ इद᳓न् देवे᳓भ्यो हव्यँ᳓ सुश᳓मि+++(=सु शाम्यतीति)+++  शमिष्व᳓+++(=शामय)+++ ।
 </details>
@@ -696,7 +703,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ इषम् आ</summary>
 
 इ᳓षम् आ᳓  वद  +++(देवेभ्यः!)+++।  
 ऊ᳓र्जम्+++(=रसं)+++ आ᳓ वद  ।
@@ -733,7 +740,7 @@ Utter food, utter strength;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० द्युमद् वदत</summary>
 
 +++(हे यज्ञायुधानि!)+++ द्युम᳓द् +++(अन्नं)+++ वदत ।
 </details>
@@ -761,7 +768,7 @@ Make ye glorious sounds.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ वयँ सङ्घातञ्</summary>
 
 वयँ᳓ +++(शत्रु)+++सङ्घात᳓ञ् जेष्म+++(=जयेम)+++ ।  
 +++(म᳓नोश् श्रद्धा᳓-देवस्य य᳓जमानस्यासुर-घ्नी᳓ वा᳓ग्  
@@ -849,7 +856,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ प्रति त्वा</summary>
 
 प्र᳓ति त्वा वर्ष᳓वृद्धव्ँ वेत्तु ।
 </details>
@@ -887,7 +894,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ परापूतँ रक्ष</summary>
 
 प᳓रापूतँ र᳓क्षᳶ  
 प᳓रापूता अ᳓रातयः  ।
@@ -928,7 +935,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ रक्षसाम्</summary>
 
 र᳓क्षसाम् भागो᳙ऽसि ।
 </details>
@@ -966,7 +973,7 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ वायुर् वो</summary>
 
 वायु᳓र् वो +++(तण्डुलेभ्यः कणान्)+++ वि᳓विनक्तु ।
 </details>

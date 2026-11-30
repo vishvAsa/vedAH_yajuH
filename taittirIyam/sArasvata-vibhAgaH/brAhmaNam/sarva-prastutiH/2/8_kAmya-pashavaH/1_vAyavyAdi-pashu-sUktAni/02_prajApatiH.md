@@ -703,17 +703,6 @@ Pradschāpati, kein anderer als du nur hält alle diese Wesen hier umschlungen, 
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Do you ever protect us with blessings!  
-O Prajāpati, none other than you  
-has encompassed all these creatures;  
-that desire with which we offer to you, let that be ours!
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्र᳓जापते न᳓ त्व᳓देता᳓न्यन्यः᳓ ।  

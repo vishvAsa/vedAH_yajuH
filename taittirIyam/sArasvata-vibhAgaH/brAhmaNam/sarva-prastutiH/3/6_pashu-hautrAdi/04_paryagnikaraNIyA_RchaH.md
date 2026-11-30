@@ -335,14 +335,6 @@ Herumgeführt wird bei dem Fest als Priester Agni wie ein Ross, Der Gott bei Gö
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-अथ चतुर्थोऽनुवाकः ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प᳓रित्रिविष्ट्य᳙ध्वर᳓म् ।  

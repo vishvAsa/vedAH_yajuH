@@ -3241,19 +3241,6 @@ Was war der Wald, und was war jener Baum doch, aus dem sie Erd' und Himmel schö
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-
-What was the forest, and what was the tree,  
-from which they carved out heaven and earth?  
-Wise men, ask with your mind that very thing,  
-whereon he stood while supporting the worlds:  
-brahman was the forest, brahman was that tree.
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>

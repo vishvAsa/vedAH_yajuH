@@ -1573,6 +1573,16 @@ May we know and meditate the form of the person, the great god (Mahadeva); may t
 
 तमागमप्रसिद्धं पुरुषाकारं महादेवं जानीमो ध्यायाम च। तत्तस्मिन्ध्यानेऽ- स्मान्‍रुद्रः प्ररेयतु।
 </details>
+
+<details><summary>त्रिभुवनः - अनुवाक ४६</summary>
+
+May we know and meditate the form of Purusa, Mahadeva; may that Rudra impell us.
+</details>
+
+<details><summary>भट्टभास्कर-टीका - अनुवाक ४६</summary>
+
+तत्पुरुषायेति व्याख्यातं 'अम्भस्यपारे' इत्यत्र । अत्रापि पुरुषेश्वर रुद्रव्यापको देवांशः कश्चित्प्रतिपाद्यः । आद्यं पदद्वयं तस्य नाम ॥
+</details>
 </details>
 
 </div>
@@ -19638,10 +19648,6 @@ May we know and meditate the form of the person, the great god (Mahadeva); may t
 
 तमागमप्रसिद्धं पुरुषाकारं महादेवं जानीमो ध्यायाम च। तत्तस्मिन्ध्यानेऽ- स्मान्‍रुद्रः प्ररेयतु।
 </details>
-</details>
-</div>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>त्रिभुवनः - अनुवाक ४६</summary>
 
@@ -19653,6 +19659,7 @@ May we know and meditate the form of Purusa, Mahadeva; may that Rudra impell us.
 तत्पुरुषायेति व्याख्यातं 'अम्भस्यपारे' इत्यत्र । अत्रापि पुरुषेश्वर रुद्रव्यापको देवांशः कश्चित्प्रतिपाद्यः । आद्यं पदद्वयं तस्य नाम ॥
 </details>
 </details>
+</div>
 
 ## 47
 

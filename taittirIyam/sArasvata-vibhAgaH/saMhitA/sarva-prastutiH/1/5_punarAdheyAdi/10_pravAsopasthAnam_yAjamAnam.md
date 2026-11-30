@@ -870,16 +870,13 @@ ______________
 
 **समानान्तराणि:** cf. Mâitr. S. 1, 1, 8 ; Kap. S. 1, 7.
 </details>
-</details>
-</div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>भट्टभास्कर-टीका</summary>
+<details><summary>भट्टभास्कर-टीका (तैत्तिरीया)</summary>
 
 इयं चाध्वर्यवे व्याख्याता 'धृष्टिरसि' इत्यत्र ।
 </details>
 </details>
+</div>
 
 _______
 <details><summary>सर्वा अवतारिकाः</summary>

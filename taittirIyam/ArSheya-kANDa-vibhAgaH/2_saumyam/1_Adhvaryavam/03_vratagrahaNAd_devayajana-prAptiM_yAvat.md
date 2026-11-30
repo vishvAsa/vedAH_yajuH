@@ -634,25 +634,6 @@ Du Agni bist des Opfers Hort, ein Gott du unter Sterblichen, Und bei den Opfern 
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-त्वम॑ग्ने व्रत॒पा अ॑सि दे॒व आ मर्त्ये॒ष्वा ।     
-त्वम् [6] य॒ज्ञेष्वीड्यः॑ ॥
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-त्वम् । अ॒ग्ने॒ । व्र॒त॒पा इति॑ व्रत-पाः । अ॒सि॒ । दे॒वः । एति॑ । मर्त्ये॑षु । आ ॥ त्वम् । य॒ज्ञेषु॑ । ईड्यः॑ ॥
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-व्याख्याता चेयमृक् 'उभा वामिन्द्राग्नी' इत्यनुवाके । 'अव्रत्यमिव वा एष करोति यो दीक्षितः' इत्यादि ब्राह्मणम् ॥
-</details>
-</details>
-
 ## सनीहारः
 _____
 ________

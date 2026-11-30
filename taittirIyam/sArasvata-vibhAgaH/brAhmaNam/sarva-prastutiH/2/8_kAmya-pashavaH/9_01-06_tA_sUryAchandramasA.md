@@ -530,17 +530,6 @@ Die sieben Ströme wahren schutzreich seinen Ruhm, die weiten Erd' und Himmel se
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-both thoughtful ones now traverse the sky together.  
-Seven rivers carry his fame;  
-heaven and earth \[bear\] the wondrous form.  
-For us to behold the sun and the moon,
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>

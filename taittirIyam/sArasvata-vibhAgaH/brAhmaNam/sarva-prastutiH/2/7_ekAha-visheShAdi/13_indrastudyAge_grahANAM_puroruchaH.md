@@ -604,16 +604,6 @@ An wessen Trank mag sich erfreun der Stier mit seinem Vielgespann, Der Vritrafei
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-By whose pressed \[soma\] does the bull,  
-with his teams, the virile one, delight—  
-the slayer of Vṛtra, to drink soma?
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -1141,6 +1131,29 @@ That sun, generating light, \[found\] Indra;
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/7_ekAha-visheShAdi/13_indrastudyAge_grahANAM_puroruchaH/05_sa_sUra.md">
+<details><summary>Gemini 3.8 Flash</summary>
+
+through this prayer, the swift one, firm like a rock,  
+mighty through truth, purified by hymns of praise,  
+the weapon broke the rock of the hostile ones.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स सूर॒ आज॒नय॒ञ्ज्योति॒रिन्द्र॑म् ।  
+अ॒या धि॒या त॒रणि॒रद्रि॑बर्हाः ।  
+ऋ॒तेन॑ शु॒ष्मी नव॑मानो अ॒र्कैः ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+सः᳓ । सू᳓रः । आ᳓ । अजन᳓यन् । ज्यो᳓तिः । इ᳓न्द्रम् । अया᳓ । धिया᳓ । तर᳓णिः । अ᳓द्रि-बर्हाः । ऋते᳓न । शुष्मी᳓ । न᳓व । मानः । अर्कैः᳓ ।
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+स शुक्रग्रहरूपः सूरः आदित्यः ज्योतिः प्रकाशं जनयन्निन्द्रमागच्छतु । अया धिया अनया मदनुग्रहबुद्ध्या तरणिः त्वरमाणः अद्रिबर्हाः पर्वतानां शत्रूणां निबर्हिता अभिभविता भदति । ऋतेन यज्ञेनानुष्ठितेन शुष्मीन् बलवतोऽस्मान् अर्कैः अर्चनीयैः फलैः अवमानः पालयमानो वर्तते । अस्रः निरसनकुशलः अद्रिः पर्वतसमान इन्द्र उस्रिधः उत्कर्षेणागच्छतः शत्रून् विबिभेद विशेषेण दारितवात् ॥
+</details>
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2644,6 +2657,33 @@ the sweet milk admixture for the wielder of the vajra,
 </div>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/7_ekAha-visheShAdi/13_indrastudyAge_grahANAM_puroruchaH/12_tAste_vajrindhenavo.md">
+<details><summary>Gemini 3.8 Flash</summary>
+
+when he found it in the secret recess.  
+May those milk cows of yours, O wielder of the vajra, refresh us.
+
+Your rays, your teams, bringing all desirable things,  
+resounding ever more day by day,  
+are full of rich food, O Indra.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तास्ते॑ वज्रिन्धे॒नवो॑ जोजयुर्नः ॥44॥  
+गभ॑स्तयो नि॒युतो॑ वि॒श्ववा॑राः ।  
+अह॑रह॒र्भूय॒ इज्जोगु॑वानाः ।  
+पू॒र्णा इ॑न्द्र क्षु॒मतो॒ भोज॑नस्य ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+ताः᳓ । ते । वज्रिन् । धेन᳓वः । जः । जयुः । नः । ग᳓भस्तयः । नि । यु᳓तः । विश्व᳓-वाराः । अ᳓हः-अहः । भू᳓यः । इ᳓त् । जो᳓गुवानाः । पूर्णाः᳓ । इन्द्र । क्षु-म᳓तः । भो᳓जनस्य ।
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+हे वज्रिन् वज्रयुक्तेन्द्र ते त्वदर्थं ताः पूर्वोक्ता धेनवो नोऽस्माञ्जोजयुः शीघ्रमेव प्राप्ताः । कीदृश्यो धेनवः? गभस्तयो दीप्तिमत्यः पुष्टशरीरा इत्यर्थः । नियुतो नियमेन क्षीरादेर्मिश्रयित्र्यः । विश्ववाराः स्वकीयक्षीरेण क्षुधादिरूपं विश्वं सर्वमप्युपद्रवं वारयन्तीति विश्ववाराः । अहरहः दिनेदिने भूयइत् भूयिष्ठमेव जोगुवानाः शब्दयन्त्यः क्षीरपूर्णस्तनत्वेन दोहनार्थं वत्समाकारयितुं हम्भारवं कुर्वत्य इत्यर्थः । क्षुमतः शब्दवतो भोजनस्य पूर्णाः पूरयित्र्यः क्षीरस्य बाहुल्ये सति चुलुकेन पुनःपुनर्भोजने हि महान् शब्द उत्पद्यते ॥
+</details>
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

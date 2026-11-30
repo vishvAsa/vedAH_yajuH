@@ -309,7 +309,6 @@ O Visnu, as our nearest, O mighty one, grant us protection; the streams dripping
 </details>
 </details>
 </div>
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् (संशयास्पद-स्वर-सहितम्)</summary>
 
@@ -342,7 +341,6 @@ O Visnu, as our nearest, O mighty one, grant us protection; the streams dripping
 विष्णो॒ त्वं नो॒ अन्त॑म॒श्शर्म॑यच्छ सहन्त्य । प्रते॒धारा॑ मधु॒श्चुत॒  
 उत्सं॑ दुह्रते॒ अक्षि॑तम् ॥  
   
-॥ ॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥  
+॥ ॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥
+</details>
 
-</details>
-</details>

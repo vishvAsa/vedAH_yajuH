@@ -336,16 +336,6 @@ Ich habe dich hierher gebracht, sei hier, nicht wankend stehe fest; Lieb sollst 
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-May that goddess, easily invoked, grant us protection.  
-I have brought you hither; you have stepped inside;  
-stand firm, unshakeable;
-</details>
-</details>
-
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/05_dhruvA_dyaur.md">
 
 <details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
@@ -434,17 +424,6 @@ Firm is the sky, firm is the earth, and firm is all this living world; Firm are 
 </details>
 
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-let all the clans desire you;  
-let not the kingdom fall away from you.  
-Firm is the sky, firm is the earth,  
-firm is this entire world;
-</details>
-</details>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/08_ihaivaidhi_mA.md">
 
@@ -569,21 +548,6 @@ Be even here: fall not away: be like a mountain unremoved. Stand stedfast here l
 
 22इहैवैधीति ॥ **इहैव** राष्ट्रे **एधि** राजा भव । **मा व्यथिष्ठाः पर्वत इव अविचाचलिः** अविचलो भव । 'उपसर्गाच्छन्दसि' इति इप्रत्ययः । **इन्द्र इव ध्रुवो** भव । **इह** राजभावे **तिष्ठ** । **राष्ट्रं** च **धारय** । अवधारणे उकारः । राष्ट्रं धारयैव माऽमुचः ॥
 </details>
-</details>
-
-</div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-firm indeed are these mountains;  
-firm is this king of the clans.  
-Be right here, do not waver,
-
-Unshakeable like a mountain;  
-like Indra, stand firm here;
-</details>
 
 <details><summary>English</summary>
 
@@ -593,6 +557,8 @@ Like Indra, stand firm here.
 Bear the nation here.
 </details>
 </details>
+
+</div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/12_abhitiShTha_pRtanyataH.md">
 
@@ -618,7 +584,7 @@ let your enemies be beneath \[you\];
 stand like Indra, the slayer of Vṛtra,
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 अ॒भिति॑ष्ठ पृतन्य॒तः ।
 अध॑रे सन्तु॒ शत्र॑वः ।
@@ -630,11 +596,6 @@ stand like Indra, the slayer of Vṛtra,
 
 23अभितिष्ठेति । । पृतन्यतः संग्रामं कर्तुमिच्छतः 'कव्यध्वरपृतनस्यर्चि लोपः' 'शतुरनुमः' इति विभक्तेरुदात्तत्वम् । शत्रवोऽधरे त्वत्तो निकृष्टैश्वर्यबलास्सन्तु । **वृत्रहा** वृत्रस्य हन्ता **इन्द्र इव पृतन्यतोऽभितिष्ठ** । यथा **शत्रूणां अपः** कर्माणि **क्षेत्राणि संजयन्** **वृत्रहेव** शत्रूनाक्राम ॥
 </details>
-</details>
-
-</div>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -644,6 +605,8 @@ Stand like Indra vRtra-killer.
 Thoroughly winning (their) deeds and lands.
 </details>
 </details>
+
+</div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/16_indra_eNam.md">
 
@@ -670,7 +633,7 @@ to him have the gods spoken favor,
 and this Brahmaṇaspati.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 इन्द्र॑ एणमदीधरत् ।
 ध्रु॒वन्ध्रु॒वेण॑ ह॒विषा॑ ।
@@ -684,13 +647,8 @@ and this Brahmaṇaspati.
 
 इत्युपहोमभाष्ये द्वितीयोऽनुवाकः ॥
 </details>
-</details>
 
-</div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details open><summary>English</summary>
+<details><summary>English</summary>
 
 Indra Bear this king!  
 Firm with firm offerings.  
@@ -698,3 +656,6 @@ Gods speak in his favor!
 Him too, the brahmaNas-pati!
 </details>
 </details>
+
+</div>
+

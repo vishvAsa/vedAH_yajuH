@@ -443,24 +443,6 @@ Immer wieder neu wird er geboren, als der Tage Banner geht er den Morgenröthen 
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-नवो॑नवो भवति॒ जाय॑मानो॒ …     
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-न᳓वः-नवः । भवति । जा᳓यमानः ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ प्रथमे तृतीयो ऽनुवाकः ।
-</details>
-</details>
-
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/2/4/14_kAmyeShTiyAjyApuronuvAkyAH/23_yam_AdityA.md">
 
 <details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
@@ -503,15 +485,6 @@ The guardians of the world make us to swell.
 </details>
 
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-The two of different form, of one mind, clothing themselves together,  
-who stretch around the common thread,
-</details>
-</details>
 
 ## अहोरात्रे
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1311,19 +1284,6 @@ Den Wesenkenner führen schon empor die Strahlen, ihn, den Gott, Dass jedermann 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-उदु॒ त्यञ्   
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-उ᳓त् । उ । त्य᳓ञ् ।
-</details>
-</details>
 
 ## सूर्यः
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3509,6 +3469,11 @@ Agni is head and height of heaven, the Master of the earth is he:
 agni is the head and the axis of heaven, the lord of this earth. He makes the seed of water successful.
 </details>
 
+<details><summary>भट्टभास्कर-टीका (तैत्तिरीया)</summary>
+
+अन्या त्वग्निकाण्डे व्याख्यास्यते, यत्राम्नायते । 'अग्निर्मूर्धा' इत्यत्रानुवाके । इह तु प्रतीके अनयोर्गृह्येते ।
+</details>
+
 <details><summary>Keith</summary>
 
 Agni is the head of the sky, the height,  
@@ -3611,19 +3576,6 @@ Agni, des Himmels Haupt und Höh', und er, der Erde Oberherr, Erregt der Wasser 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-अ॒ग्निर्मू॒र्धा ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-अग्निः᳓ । मूर्धा᳓ ।
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -4189,15 +4141,6 @@ Du bist des Opfers und der Lüfte Lenker, wohin du eilst mit holden Rossescharen
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-अथ शाखान्तरोक्तानुमतिचरौ याज्यानुवाक्ययोः प्रतीके दर्शयति—  
-अनु॑ नोऽद्यानु॑मतरन् विद् अनु॒मते॒ त्वम्, इति ।
-</details>
-</details>
-
 ## अनुमतिः
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -4339,15 +4282,6 @@ A joy to the giver.
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-“Here Viṣṇu…”, “Forth that Viṣṇu…”  
-“Agni is head…”, “Bhūḥ…”
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -4554,15 +4488,6 @@ Impel us to purpose, to skill; may he prolong our lifespans.
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-अथ सर्वासूक्तास्विष्टिषु स्विष्टकृतः संयाज्ययोः प्रतीके दर्शयति—  
-हव्यवाहरस्विष्टम्, इति । आगमत् स्विष्टम् ॥
-</details>
-</details>
 
 ## संयाज्ये
 <details><summary>सर्वा अवतारिकाः</summary>

@@ -810,6 +810,29 @@ Dir räumten alles ein die Götter alle, der grossen Indramacht beim Vritrakampf
 </div>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/13_kAmyeShTayaH/03_indrANImAsu_nAriShu.md">
+<details><summary>Keith</summary>
+
+Indrani beyond other women  
+I have heard to be favoured with a spouse,  
+For never at any time [1]  
+Shall her husband die of old age.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इ॒न्द्रा॒णीमा॒सु नारि॑षु सु॒पत्नी॑म॒हम॑श्रवम् ।   
+न ह्य॒स्या अप॒रञ्च॒न ज॒रसा॑ [47]मर॑ते॒ पतिः॑  ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+इ॒न्द्रा॒णीम् । आ॒सु । नारि॑षु । सु॒पत्नी॒मिति॑ सु-पत्नी॑म् । अ॒हम् । अ॒श्र॒व॒म् ॥ न । हि । अ॒स्याः॒ । अ॒प॒रम् । च॒न । ज॒रसा॑ । मर॑ते । पतिः॑ ॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+इन्द्रणीमिन्द्रस्य पत्नीम् । 'इन्द्रवरुण' इति ङीष् । आसु नारिषु मध्ये । छान्दसं ह्रस्वत्वम् । सुपत्नीं शोभनपतिकाम् । 'विभाषा सपूर्वस्य' इति ङीष्, 'आद्युदात्तं द्व्यच्छन्दसि' इत्युत्तरपदाद्युदात्तत्वम् । अहमश्रवं श्रुतवानस्मि । शृणोतेर्लङि व्यत्ययेन शप् । लुग्वा शपः । **अपरञ्चन** किञ्चन किञ्चान्यदित्यर्थः अयमस्मा अन्यो विशेषः । चनेति समुच्चये । **न ह्यस्याः पतिः जरसा** वयोहान्या **मरते** म्रियते । व्यत्ययेन शप्, 'हि च' इति निघातप्रतिषेधः । सैव महाभागा इन्द्राणी अस्मत्सेनामुत्साहवतीं करोत्वित्यर्थः ॥
+</details>
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -833,17 +856,6 @@ Dir räumten alles ein die Götter alle, der grossen Indramacht beim Vritrakampf
 </details>
 
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-I have not joyed, O Indrani,  
-Without my friend Vrsakapi,  
-Whose oblation rich in water  
-Goeth dear to the gods.
-</details>
-</details>
 
 <div class="js_include collapsed" newlevelforh1="5" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/086/12_nAhamindrANi_rAraNa.md">
 <details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
@@ -1143,20 +1155,6 @@ Doch, o Indrānī, ich habe keine Freude ohne diesen Genossen, den Vrischākapi,
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-नाहमि॑न्द्राणि रारण॒ सख्यु॑र्वृ॒षाक॑पेर् ऋ॒ते ।   
-यस्ये॒दमप्यँ॑ ह॒विᳶ प्रि॒यन्दे॒वेषु॒ गच्छ॑ति  ॥
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-न । अ॒हम् । इ॒न्द्रा॒णि॒ । रा॒र॒ण॒ । सख्युः॑ । वृ॒षाक॑पे॒रिति॑ वृ॒षा-क॒पेः॒ । ऋ॒ते ॥ यस्य॑ । इ॒दम् । अप्य॑म् । ह॒विः । प्रि॒यम् । दे॒वेषु॑ । गच्छ॑ति ॥
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1585,17 +1583,6 @@ Der kaum geboren, kühngesinnt die Götter der Gott zuerst mit Muth und Kraft be
 </details>
 
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Hitherward be thy might with aid, O dread Indra,  
-What time the armies meet in combat,  
-And the arrow flieth from the arms of the strong men;  
-Let not thy mind wander about.
-</details>
-</details>
 
 <div class="js_include collapsed" newlevelforh1="5" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/025/01_A_te.md">
 <details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>

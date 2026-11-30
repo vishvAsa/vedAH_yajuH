@@ -136,14 +136,20 @@ let the god Mitra become our alliance.
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/17_mitrAya_svAhA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Mitra svāhā! To the Anūrādhas svāhā!  
 To friendship svāhā! To victory svāhā!
 </details>
+
+<details><summary>मूलम्</summary>
+
+मि॒त्राय॒ स्वाहा॑ऽनूरा॒धेभ्य॒स्स्वाहा॑ । मि॒त्र॒धेया॑य॒ स्वाहा॒ऽभिजि॑त्यै॒ स्वाहा॑ ॥42॥
 </details>
+</details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/15_anurAdhAH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
@@ -283,13 +289,20 @@ possessing heroes.
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/18_indrAya_svAhA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Indra svāhā! To Jyeṣṭhā svāhā! To supremacy svāhā! To victory svāhā!
 </details>
+
+<details><summary>मूलम्</summary>
+
+इन्द्रा॑य॒ स्वाहा॑ ज्ये॒ष्ठायै॒ स्वाहा॑ ।  
+ज्यैष्ठ्या॑य॒ स्वाहा॒भिजि॑त्यै॒ स्वाहा॑ ॥43॥
 </details>
+</details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/16_jyeShThA/">
 <details open><summary>विश्वास-टिप्पनी</summary>
@@ -387,16 +400,12 @@ through it Mitra walks along the paths of the gods,
 अह॑र्नो अ॒द्य सु॑वि॒ते द॑धातु ।   
 मूल॒न्नक्ष॑त्र॒मिति॒ यद्वद॑न्ति ।  
 परा॑चीव्ँ वा॒चा निर्ऋ॑तिन्नुदामि ।  
-शि॒वम्प्र॒जायै॑ शि॒वम॑स्तु॒ मह्य॑म् ।  
-
-
+शि॒वम्प्र॒जायै॑ शि॒वम॑स्तु॒ मह्य॑म् ।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
 
 6अहर्न इति ॥ अहराख्यं नक्षत्रं अहरिव प्रकाशतां गतं वा अद्य अस्मिन्कर्मणि नः सुविते सुष्ठु गन्तव्ये फले दधातु । मूलं नक्षत्रमिति यद्वदन्ति लोकेऽपि, अथ तद्देवतां निर्ऋतिं वाचा मन्त्रेण पराचीं अपुनरावृतां नुदामि । यत इतो गमयामि, ततश्च शिवं कल्याणं प्रजायै मदीयायै मह्यं चास्तु ॥
-
-
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -406,6 +415,7 @@ through it Mitra walks along the paths of the gods,
 पराचीं वाचा निर्ऋतिं नुदामि शिवं प्रजात्यै शिवम् अस्तु मह्यम्, इति ।  
 सर्वे लोका यन् नक्षत्रं नाम्ना मूलम् इति वदन्ति तन् नक्षत्रम् अद्यास्मिन् कर्मण्य् अहर्-दिवसवत् प्रकाशकं भूत्वा नो ऽस्मान् सुविते सुष्ठु गन्तव्ये फले दधातु स्थापयतु ।  
 अहं तु त्वत्-प्रसादात् पराचीं पराङ्मुखीं निर्ऋतिं वाचा वाङ्-मात्रेण नुदामि निराकरोमि ।
+मदीयायै प्रजायै शिवं श्रेयो ऽस्तु मह्यं च शिवम् अस्तु ।
 </details>
 </details>
 </div>
@@ -419,19 +429,20 @@ through it Mitra walks along the paths of the gods,
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/19_prajApataye_svAhA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Prajāpati svāhā! To Mūla svāhā!  
 To offspring svāhā!
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>मूलम्</summary>
 
-मदीयायै प्रजायै शिवं श्रेयो ऽस्तु मह्यं च शिवम् अस्तु ।
+प्र॒जाप॑तये॒ स्वाहा॒ मूला॑य॒ स्वाहा॑ । प्र॒जायै॒ स्वाहा॑ ॥44॥
 </details>
 </details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/17_mUlam/">
 <details open><summary>विश्वास-टिप्पनी</summary>
@@ -573,15 +584,21 @@ Indra follows the lunar mansion Jyeṣṭhā,
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/20_adbhyas_svAhA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the Waters svāhā! To the Aṣāḍhās svāhā!  
 To the ocean svāhā! To desire svāhā!  
 To victory svāhā!
 </details>
+
+<details><summary>मूलम्</summary>
+
+अ॒द्भ्यस् स्वाहा॑ऽषा॒ढाभ्य॒स् स्वाहा॑ । स॒मु॒द्राय॒ स्वाहा॒ कामा॑य॒ स्वाहा॑ । अ॒भिजि॑त्यै॒  स्वाहा॑ ॥45॥
 </details>
+</details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/18_aShADhAH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
@@ -676,17 +693,12 @@ which he overcame Vṛtra in the battle
 शु॒भ्राᳵ क॒न्या॑ युव॒तय॑स्सु॒पेश॑सः ।   
 क॒र्म॒कृत॑स्सु॒कृतो॑ वी॒र्या॑वतीः ।  
 विश्वा॑न्दे॒वान् ह॒विषा॑ व॒र्धय॑न्तीः ।     
-अ॒षा॒ढाᳵ काम॒मुप॑ यान्तु य॒ज्ञम् ॥16॥  
-
-
-
+अ॒षा॒ढाᳵ काम॒मुप॑ यान्तु य॒ज्ञम् ॥16॥
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
 
 10शुभ्रा इति ॥ शुभ्राः शोभनाः कन्याः तरुण्यः दीप्तिमत्यो वा । कन दीप्तौ । युवतयः मिश्रिण्थः सुपेशसः सुरूपाः कर्मकृतः कर्मकरणकुशलाः शोभनकारिण्यः वीर्यावतीः प्रसवसामर्थ्यवत्यः विश्वान् देवाननेन हविषा वर्धयन्त्योऽषाढाः अस्मद्यज्ञं उपयान्तु कामं यथायथा कामयामहे तदनुरूपमुपयान्तु ॥
-
-
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -700,6 +712,7 @@ which he overcame Vṛtra in the battle
 विश्वा॑न् दे॒वान् ह॒विषा॑ व॒र्ध-य॑न्तीः ।  
 अषाढाः काम॒म् उप॑यान्तु य॒ज्ञम् (४), इति ।  
 अषाढा उत्तराषाढाख्या नक्षत्रदेव्यः कामं काम्यमानमस्मदीयं यज्ञमुपयान्तु ।
+कीदृश्योऽषाढाः — शुभ्रा निर्मलाः, कन्याः कान्तियुक्ताः, युवतयो नित्यतरुण्यः, सुपेशसः सुरूपाः, कर्मकृतः कर्मकरणकुशलाः, सुकृतः शोभनकारिण्यः, वीर्यावतीः वीर्यवत्यः प्रसवसामर्थ्यवत्यः, विश्वान् देवान् स्वकीयस्वामिनो हविषाऽस्मदीयेन वर्धयन्तीः परितोषयन्त्यः ।
 </details>
 </details>
 </div>
@@ -721,19 +734,20 @@ which he overcame Vṛtra in the battle
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/21_vishvebhyo_devebhyas.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the All-gods svāhā! To the Aṣāḍhās svāhā!  
 To the unconquerable svāhā! To conquest svāhā!
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>मूलम्</summary>
 
-कीदृश्योऽषाढाः — शुभ्रा निर्मलाः, कन्याः कान्तियुक्ताः, युवतयो नित्यतरुण्यः, सुपेशसः सुरूपाः, कर्मकृतः कर्मकरणकुशलाः, सुकृतः शोभनकारिण्यः, वीर्यावतीः वीर्यवत्यः प्रसवसामर्थ्यवत्यः, विश्वान् देवान् स्वकीयस्वामिनो हविषाऽस्मदीयेन वर्धयन्तीः परितोषयन्त्यः ।
+विश्वे॑भ्यो दे॒वेभ्य॒स्स्वाहा॑ऽषा॒ढाभ्य॒स्स्वाहा॑ । अ॒न॒प॒ज॒य्याय॒ स्वाहा॒ जित्यै॒ स्वाहा॑ ॥46॥
 </details>
 </details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/19_aShADhAH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
@@ -839,8 +853,6 @@ May I attain Mūla, offspring possessing heroes;
 <details><summary>भट्टभास्कर-टीका</summary>
 
 12उभौ लोकाविति ॥ इमौ उभौ लोकौ ब्रह्मणा संजिता सहजितौ अभिजिन्महिम्ना । तदभिजित् नक्षत्रं आत्मीयं महिमानं अस्मदर्थं विचष्टां पश्यतु प्रकटयतु । यद्वा - उभौ लोकौ ब्रह्मणा संजितौ यस्मिन्नक्षत्रे, तदभिजिन्नक्षत्रं अस्मान् विचष्टां सानुग्रहं पश्यतु । तस्मात् वयमपि तस्मिन् नक्षत्रे पृतनाः सङ्ग्रामान् संजयेम, तस्माच्च तत् अभिप्रेतं देवा अनुजानन्तु कामं यथेष्टम् ॥
-
-
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -853,6 +865,7 @@ May I attain Mūla, offspring possessing heroes;
 भूमिश्चान्तरिक्षञ्चेति भूमिश्चीमावुभौ लोकावभिजिन्नाम्नि नक्षत्रे ब्रह्मणा प्रजापतिना संजिताः सम्यग्जिताः ।  
 तन्नक्षत्रमभिजिदाख्यं नोऽस्मान्विचष्टां देवेषु विशेषेण ख्यापयतु ।  
 तस्मिन्नक्षत्रे कर्मानुष्ठायिनो वयं पृतनाः परकीयाः सेनाः संजयेम ।
+देवासो देवाः सर्वे नोऽस्माकं तं काममनुजानन्त्वङ्गीकुर्वन्तु ।
 </details>
 </details>
 </div>
@@ -874,19 +887,20 @@ May I attain Mūla, offspring possessing heroes;
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/22_brahmaNe_svAhA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the brahman svāhā! To Abhijit svāhā!  
 To the world of brahman svāhā! To victory svāhā!
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>मूलम्</summary>
 
-देवासो देवाः सर्वे नोऽस्माकं तं काममनुजानन्त्वङ्गीकुर्वन्तु ।
+ब्रह्म॑णे॒ स्वाहा॑ऽभि॒जिते॒ स्वाहा॑ । ब्र॒ह्म॒लो॒काय॒ स्वाहा॒ऽभिजि॑त्यै॒ स्वाहा॑ ॥47॥
 </details>
 </details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/20_abhijit/">
 <details open><summary>विश्वास-टिप्पनी</summary>
@@ -1007,15 +1021,11 @@ whose desire the Aṣāḍhās pursue,
 म॒हीन्दिव॑म्पृथि॒वीम॒न्तरि॑क्षम् ।  
 तच्छ्रो॒णैति॒ श्रव॑ इ॒च्छमा॑ना ।  
 पुण्यँ॒ श्लोकय्ँ॒यज॑मानाय कृण्व॒ती ।
-
-
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
 
 14त्रेधेति ॥ विष्णुरुरुगायः उरुभिः महात्मभिः गातव्यः स्तोतव्यः त्रेधा विचक्रमे विक्रान्तवान् । महीं महतीं दिवं पृथिवीं अन्तरिक्षं च श्रोणायां, तस्मादियं श्रोणा श्रवः अन्नं यशो वा इच्छमाना उत्पादयन्ती यजमानाय एति गच्छति ॥ कर्मणः संप्रदानत्वात् चतुर्थी । यजमानाय च पुण्यं श्लोकं स्तोत्रं कृण्वती कुर्वती - अहो सम्यगिष्टमनेनेति । यद्वा - पुण्यं श्लोकं यजमानाय प्रजाभिः कुर्वती कारयन्ती ॥
-
-
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1024,6 +1034,7 @@ whose desire the Aṣāḍhās pursue,
 तच् छ्रोणेति श्रव॑ इच्छ- मोना ।  
 पुण्य‍श्लोकं यज॑मानाय कृण्वती, इति ।  
 उरु प्रभूतं यथा भवति तथा गीयते वेदेषु श्रूयत इत्युरुगायस् तादृशो विष्णुर् महीं दिवं महान्तं द्युलोकं पृथिवीम् अन्तरिक्षं चोद्दिश्य त्रेधा विचक्रमे त्रिकारं त्रिविधं क्रमणं कृतवान् पादत्रयेण लोकत्रयं व्याप्नोत्, तत्रिविक्रमरूपं श्रोणा नक्षत्रम् रूपैति मामोति ।
+कीदृशी श्रोणा?— श्रव इच्छमाना कीर्तिमपेक्षमाणा यज- मानाय यजमानार्थं पुण्यं श्लोकं कृण्वत्युत्तमां कीर्तिं कुर्वती ।
 </details>
 </details>
 </div>
@@ -1046,19 +1057,20 @@ whose desire the Aṣāḍhās pursue,
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/23_viShNave_svAhA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Viṣṇu hail! To Śroṇā hail!  
 To praise hail! To what is heard hail!
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>मूलम्</summary>
 
-कीदृशी श्रोणा?— श्रव इच्छमाना कीर्तिमपेक्षमाणा यज- मानाय यजमानार्थं पुण्यं श्लोकं कृण्वत्युत्तमां कीर्तिं कुर्वती ।
+विष्ण॑वे॒ स्वाहा॑ श्रो॒णायै॒ स्वाहा॑ । श्लोका॑य॒ स्वाहा॑ श्रु॒ताय॒ स्वाहा॑ ॥48॥
 </details>
 </details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/20_shroNA/">
 <details open><summary>विश्वास-टिप्पनी</summary>
@@ -1172,16 +1184,12 @@ Bright maidens, youthful, richly ornamented,
 य॒ज्ञन्न॑ᳶ पान्तु॒ वस॑वᳶ पु॒रस्ता॑त् ।  
 द॒क्षि॒ण॒तो॑ऽभिय॑न्तु॒ श्रवि॑ष्ठाः ।   
 पुण्य॒न्नक्ष॑त्रम॒भिसव्ँ वि॑शाम ।  
-मा नो॒ अरा॑तिर॒घशँ॒साऽग॑न् ।  
-
-
+मा नो॒ अरा॑तिर॒घशँ॒साऽग॑न् ।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
 
 16यज्ञं न इति ॥ अस्माकं यज्ञं वसवः पुरस्तात् पूर्वस्यां दिशि पान्तु । श्रविष्ठाश्च दक्षिणतः दक्षिणस्यां दिश्यभियन्तु आभिमुख्येन प्राप्नुवन्तु । श्रविष्ठाः पुनः पितृसम्भवाः दक्षप्रजापतेः पितृत्वमप्यस्ति, ततस्तासां दक्षिणतोऽभिगमनं युक्तम् । वयमपीदं पुण्यं नक्षत्रं अभिसंविशाम आभिमुख्येन परिचरामः ततः अघशंसा पापरुचिः अरातिः नः माऽगन् मागमत् । अरात्यपेक्षं स्त्रीत्वम् । गमेर्लुडिः 'मन्त्रे घस' इति च्लेर्लुक् ॥
-
-
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1191,6 +1199,8 @@ Bright maidens, youthful, richly ornamented,
 मा नो अरा॑तिरघशःसा गनू, इति ।  
 येऽष्टसंख्याका वसवस् ते पुरस्तात् पूर्वस्यां दिशि नोऽस्मदीयं यज्ञं पान्तु ।  
 श्रविष्ठा नक्षत्रमूर्तयो दक्षिणतो दक्षिणस्यां दिश्यभियन्त्वाभिमुख्येन प्राप्नुवन्तु ।
+वयमपि धनिष्ठाख्यं पुण्यनक्षत्रम् अभिसंविशामाऽऽभिमुख्येन सम्यक् प्रविशामा भजामेत्यर्थः ।  
+अघशंसाऽस्मदीयस्य पापस्य शंसको योऽयमरातिः शत्रुः सोऽयं नोऽस्मान् प्रति मा गन् मा गच्छतु ।
 </details>
 </details>
 </div>
@@ -1213,20 +1223,20 @@ Bright maidens, youthful, richly ornamented,
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/24_vasubhyas_svAhA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the Vasus hail! To the Śraviṣṭhās hail!  
 To the forefront hail! To the attainment hail!
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>मूलम्</summary>
 
-वयमपि धनिष्ठाख्यं पुण्यनक्षत्रम् अभिसंविशामाऽऽभिमुख्येन सम्यक् प्रविशामा भजामेत्यर्थः ।  
-अघशंसाऽस्मदीयस्य पापस्य शंसको योऽयमरातिः शत्रुः सोऽयं नोऽस्मान् प्रति मा गन् मा गच्छतु ।
+वसु॑भ्य॒स्स्वाहा॒ श्रवि॑ष्ठाभ्य॒स्स्वाहा॑ । अग्रा॑य॒ स्वाहा॒ परी॑त्यै॒ स्वाहा॑ ॥49॥
 </details>
 </details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/21_shraviShThA/">
 <details open><summary>विश्वास-टिप्पनी</summary>
@@ -1383,14 +1393,20 @@ may that lunar mansion Abhijit look upon that for us.
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/25_varuNAya_svAhA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Varuṇa hail! To Śatabhiṣaj hail!  
 To the healing herbs hail!
 </details>
+
+<details><summary>मूलम्</summary>
+
+वरु॑णाय॒ स्वाहा॑ श॒तभि॑षजे॒ स्वाहा॑ । भे॒ष॒जेभ्य॒स् स्वाहा॑ ॥50॥
 </details>
+</details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/22_shatabhiShA/">
 <details open><summary>विश्वास-टिप्पनी</summary>
@@ -1554,14 +1570,20 @@ The eight divine Vasus, belonging to Soma,
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/26_ajAyaikapade_svAhA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Aja Ekapād hail! To the Proṣṭhapadas hail!  
 To fiery energy hail! To spiritual preeminence hail!
 </details>
+
+<details><summary>मूलम्</summary>
+
+अ॒जायैक॑पदे॒ स्वाहा॑ प्रोष्ठप॒देभ्य॒स्स्वाहा॑ । तेज॑से॒ स्वाहा॑ ब्रह्मवर्च॒साय॒ स्वाहा॑ ॥51॥
 </details>
+</details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/23_proShThapadaH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
@@ -1719,14 +1741,20 @@ Varuṇa is the king, the overlord of regal power;
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/27_ahaye_budhniyAya.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Ahi Budhnya hail! To the Proṣṭhapadas hail!  
 To the firm foundation hail!
 </details>
+
+<details><summary>मूलम्</summary>
+
+अह॑ये बु॒ध्निया॑य॒ स्वाहा॑ प्रोष्ठप॒देभ्य॒स्स्वाहा॑ । प्र॒ति॒ष्ठायै॒ स्वाहा॑ ॥52॥
 </details>
+</details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/24_proShThapadaH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
@@ -1885,14 +1913,21 @@ the Proṣṭhapadās, the protectors of immortality.
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/28_pUShNe_svAhA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Pūṣan hail! To Revatī hail!  
 To domestic animals hail!
 </details>
+
+<details><summary>मूलम्</summary>
+
+पू॒ष्णे स्वाहा॑ रे॒वत्यै॒ स्वाहा॑ ।  
+प॒शुभ्य॒स्स्वाहा॑ ॥53॥
 </details>
+</details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/25_revatI/">
 <details open><summary>विश्वास-टिप्पनी</summary>
@@ -2047,14 +2082,20 @@ praising the Budhnya who sits in council,
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/29_ashvibhyAM_svAhA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the two Aśvins hail! To the two Aśvayujas hail!  
 To hearing hail! To hearing hail!
 </details>
+
+<details><summary>मूलम्</summary>
+
+अ॒श्विभ्याँ॒ स्वाहा॑ऽश्व॒युग्भ्याँ॒ स्वाहा॑ ।  श्रोत्रा॑य॒ स्वाहा॒ श्रुत्यै॒ स्वाहा॑ ॥54॥
 </details>
+</details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/26_ashvinI/">
 <details open><summary>विश्वास-टिप्पनी</summary>
@@ -2225,19 +2266,20 @@ worshiping their own lunar mansion with an oblation,
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/30_yamAya_svAhA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Yama hail! To the Apabharaṇīs hail!  
 To sovereignty hail! To conquest hail!
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>मूलम्</summary>
 
-ततार मह्यं प्रासचीर्या यांन्तु य॒ज्ञं वाच स्वस्ति देवा अनुयन्ति सर्वे वार्जवस्त्यौ सम॑क्तौ देवास्त्रीणि च ॥
+य॒माय॒ स्वाहा॑ऽप॒भर॑णीभ्य॒स्स्वाहा॑ । रा॒ज्याय॒ स्वाहा॒भिजि॑त्यै॒ स्वाहा॑ ॥55॥
 </details>
 </details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/27_bharaNI/">
 <details open><summary>विश्वास-टिप्पनी</summary>
@@ -2385,14 +2427,6 @@ ________________
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-The abiding place which the gods established for you—
-</details>
-</details>
-
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/31_amAvAsyAyai_svAhA.md">
 
 <details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
@@ -2402,10 +2436,17 @@ The abiding place which the gods established for you—
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/31_amAvAsyAyai_svAhA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the new moon day hail! To desire hail! To attainment hail!
 </details>
+
+<details><summary>मूलम्</summary>
+
+अ॒मा॒वा॒स्या॑यै॒ स्वाहा॒ कामा॑य॒ स्वाहाऽऽग॑त्यै॒ स्वाहा॑ ॥56॥
 </details>
+</details>
+</div>
+

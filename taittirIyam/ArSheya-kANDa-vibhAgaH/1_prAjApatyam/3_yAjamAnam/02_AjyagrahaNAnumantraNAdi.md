@@ -76,13 +76,6 @@ I sprinkle well offspring, life and wealth for you by the Yajus-Mantra.
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-आज्य॑मसि स॒त्यम॑सि स॒त्यस्याध्य॑क्षमसि ह॒विर॑सि वैश्वान॒रव्ँ वै॑श्वदे॒वमुत्पू॑तशुष्मँ स॒त्यौजाः
-</details>
-</details>
 _______
 <details><summary>सर्वा अवतारिकाः</summary>
 

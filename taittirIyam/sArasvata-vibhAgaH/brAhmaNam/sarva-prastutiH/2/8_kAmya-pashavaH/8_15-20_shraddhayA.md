@@ -265,17 +265,6 @@ Durch Glauben wird das Feu'r entflammt, durch Glauben Opferguss geweiht; Auch au
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-the fourth \[part\] of speech humans speak.  
-By faith Agni is kindled,  
-by faith the oblation is obtained.  
-Faith upon the head of Bhaga
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -547,16 +536,6 @@ O Glaube, lieb mach dieses Wort des Spenders, der noch spenden will, Mach lieb e
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-we proclaim with our speech.  
-Dear, O Faith, to the giver,  
-dear, O Faith, to one who desires to give,
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -821,18 +800,6 @@ Wie Götter der Asurenschar, der starken, schenkten ihr Vertraun, So mache du au
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-dear to the generous sacrificers—
-
-Make this \[wish\] of mine fulfilled!  
-Just as the gods placed faith  
-in the fierce asuras,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1381,18 +1348,6 @@ Den Glauben rufen Morgens wir, den Glauben in der Mittagszeit Den Glauben, wenn 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-with faith the oblation is poured.  
-Faith we invoke in the morning,
-
-Faith around midday,  
-Faith at the setting of the sun.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

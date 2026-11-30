@@ -41,7 +41,7 @@ Instigated by Brhaspati may the sacrificer here come to no harm.
 I sprinkle well offspring, life and wealth for you by the Yajus-Mantra.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 सन्त्वा॑ सिञ्चामि॒ यजु॑षा प्र॒जामायु॒र्धन॑ञ्च ।  
 बृह॒स्पति॑प्रसूतो॒ यज॑मान इ॒ह मा रि॑षत्  ॥
@@ -62,11 +62,6 @@ I sprinkle well offspring, life and wealth for you by the Yajus-Mantra.
 पाठस्तु -  
 सं त्वा सिञ्चामीति। हे स्कन्नाज्य बृहस्पतिप्रेरितोऽहं प्रजादीन्संपादयेयम। त्वामनेन यजुषा मन्त्रेण पात्रे सम्यक्सिञ्चामि। इह कर्मणि यजमानः स्कन्दनापराधेन मा रिषन्मा हिंस्यताम्। अयं मन्त्र आध्वर्यवः। अतो यजमानस्यान्यत्वेनोक्तिरविरुद्धा।
 </details>
-</details>
-
-</div>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>त्रिभुवनः - शान्तिपाठः (समाप्तिः)</summary>
 
@@ -81,3 +76,6 @@ Peace !
 Peace !
 </details>
 </details>
+
+</div>
+

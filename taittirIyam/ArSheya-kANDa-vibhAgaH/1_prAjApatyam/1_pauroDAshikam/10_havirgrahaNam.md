@@ -1001,16 +1001,6 @@ May the god Savitṛ purify you with an unbroken filter, with the rays of the go
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-सा च व्याख्याता (तै.सं. 1.1.5)
-
-'अथाज्यवतीभ्याम्' (तै.ब्रा. 3.3.4) इत्यादि ब्राह्मणम् । 'तत्रोभयोर्मीमाँसा' (तै.ब्रा. 3.3.4) इत्यादि च ॥
-</details>
-</details>
-
 ____
 
 <details><summary>सर्वा अवतारिकाः</summary>

@@ -181,41 +181,6 @@ title = "०५ प्रधान-होमः"
 [स्वा᳓हा॥]
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/4/04_jayahomamantrAH_tatprashaMsA_cha/02_prajApatir_jayAn.md">
-<details open><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
-<details><summary>Keith</summary>
-
-Prajapati bestowed victories on Indra  
-The strong, he who is dread in battle contest,  
-To him all the people bowed in reverence,  
-For he waxed dread, worthy of offering.
-</details>
-
-<details><summary>मूलम्</summary>
-
-प्र॒जाप॑ति॒र्जया॒निन्द्रा॑य॒ वृष्णे॒ प्राय॑च्छदु॒ग्रᳶ पृ॑त॒नाज्ये॑षु॒ तस्मै॒ विश॒स्सम॑नमन्त॒ सर्वा॒स्स उ॒ग्रस्स हि हव्यो॑ ब॒भूव॑
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-प्र॒जाप॑ति॒रिति॑ प्र॒जा-प॒तिः॒ । जयान्॑ । इन्द्रा॑य । वृष्णे॑ । प्रेति॑ । अ॒य॒च्छ॒त् । उ॒ग्रः । पृ॒त॒नाज्ये॑षु । तस्मै॑ । विशः॑ । समिति॑ । अ॒न॒म॒न्त॒ । सर्वाः॑ । सः । उ॒ग्रः । सः । हि । हव्यः॑ । ब॒भूव॑ ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-प्रजापतिर्जयानेतानिन्द्राय वृष्णे वर्षित्रे प्रायच्छत् दत्तवान् ।
-
-**उग्रः** उद्गीर्णः  
-**पृतनाज्येषु** संग्रामाभिगमनेषु उद्गीर्णशक्तिः प्रजापतिः ।  
-यद्वा - जयान् लब्ध्वा इन्द्रःसंग्रामेषूद्गीर्णो बतूव ।  
-अजः अञ्जो वा भावे यति छान्दसं रूपं, अत एवानवग्रहः ।  
-
-ततः प्रभृति तस्मै इन्द्राय सर्वा विशः प्रजास् समनमन्त प्रतिज्ञाविधेया अभवन् । स उग्रः स खलूग्रो भवति, यस्मै विशस्समनमन्त, याः पूर्वं स्पर्धीताः ।
-
-यद्वा - यो जयान् जुहोति स खलूग्रो भवति स एब हव्यो यागार्हश्च इज्यश्च बभूव भवति । छान्दसो लिट् ॥
-</details>
-</details>
-</div>
 <div class="js_include" includetitle="false" newlevelforh1="6" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/05_abhyAtAnamantrAH/">
 <details open><summary><h5>०५ अभ्यातानमन्त्राः ...{Loading}...</h5></summary>
 

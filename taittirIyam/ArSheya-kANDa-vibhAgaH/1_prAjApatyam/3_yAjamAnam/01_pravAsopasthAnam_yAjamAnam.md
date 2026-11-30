@@ -875,14 +875,6 @@ ______________
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-इयं चाध्वर्यवे व्याख्याता 'धृष्टिरसि' इत्यत्र ।
-</details>
-</details>
-
 _______
 <details><summary>सर्वा अवतारिकाः</summary>
 

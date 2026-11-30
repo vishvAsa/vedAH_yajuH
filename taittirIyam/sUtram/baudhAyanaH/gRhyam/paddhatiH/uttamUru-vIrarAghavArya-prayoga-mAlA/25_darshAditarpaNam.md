@@ -137,7 +137,6 @@ title = "२५ दर्शादितर्पणम्"
 ऽधि ब्रुवन्तु ते᳙ऽवन्त्व् अस्मा᳓न् ॥
 </details>
 
-<div class="js_include" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/19/58_A_yantu.md" unfilled newLevelForH1="6" title="सर्वाष् टीकाः"> </div>
 </details>
 </div>
 
@@ -179,7 +178,6 @@ title = "२५ दर्शादितर्पणम्"
 ऽधि ब्रुवन्तु ते᳙ऽवन्त्व् अस्मा᳓न् ॥
 </details>
 
-<div class="js_include" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/19/58_A_yantu.md" unfilled newLevelForH1="6" title="सर्वाष् टीकाः"> </div>
 </details>
 </div>
 
@@ -469,7 +467,6 @@ title = "२५ दर्शादितर्पणम्"
 ऽधि ब्रुवन्तु ते᳙ऽवन्त्व् अस्मा᳓न् ॥
 </details>
 
-<div class="js_include" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/19/58_A_yantu.md" unfilled newLevelForH1="6" title="सर्वाष् टीकाः"> </div>
 </details>
 </div>
 
@@ -540,7 +537,6 @@ title = "२५ दर्शादितर्पणम्"
 ऽधि ब्रुवन्तु ते᳙ऽवन्त्व् अस्मा᳓न् ॥
 </details>
 
-<div class="js_include" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/19/58_A_yantu.md" unfilled newLevelForH1="6" title="सर्वाष् टीकाः"> </div>
 </details>
 </div>
 

@@ -850,17 +850,6 @@ Die gottvermählten Frauen mögen kommen, Indrani, Agnani, die Ritterfürstin, d
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-And may the divine wives, the women, come:  
-Indrāṇī, Agnāyī, Aśvinī the queen;  
-may Rodasī and Varuṇānī listen;  
-may the goddesses come, for it is the season of the wives.
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अग्नि᳓र् हो᳓ता गृह᳓पतिस्स᳓ रा᳓जा ।  

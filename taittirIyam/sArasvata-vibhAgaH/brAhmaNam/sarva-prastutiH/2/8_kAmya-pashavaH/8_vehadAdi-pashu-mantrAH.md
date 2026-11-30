@@ -30,6 +30,15 @@ unicode_script: devanagari
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/02_aham_asmi.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+I am the first-born of truth,  
+prior to the gods, the navel of immortality.  
+He who gives me, he indeed has preserved me;  
+I, food, eat the eater of food.  
+Prior to fire, food also consumes.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अ॒हम॑स्मि प्रथम॒जा ऋ॒तस्य॑ ।  
@@ -80,6 +89,13 @@ unicode_script: devanagari
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/06_pUrvam_agner.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+Where those two sit, in the highest \[heavens\],  
+the animals see his open mouth, well-toothed;  
+the wise perceive \[it\], the simple-minded wander about.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पूर्व॑म॒ग्नेरपि॑ दह॒त्यन्न॑म् ।  
@@ -134,6 +150,15 @@ unicode_script: devanagari
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/10_jahAmy_anyan.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+I abandon the one, I do not abandon the other;  
+I, food, wander at will.
+
+To a common purpose I go around, consuming;  
+what mortal would have mercy on me, the food?
+</details>
+
 <details><summary>मूलम्</summary>
 
 जहा॑म्य् अ॒न्यन् न ज॑हाम्य॒न्यम् ।  
@@ -179,6 +204,13 @@ unicode_script: devanagari
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/14_parAke_annam.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+Placed in the far distance, in this world,  
+is food, guarded by all the gods, by the ancestors.  
+That which is eaten, that which is torn away, that which is cast aside—
+</details>
+
 <details><summary>मूलम्</summary>
 
 परा॑के॒ अन्न॒न्निहि॑तल्ँ लो॒क ए॒तत् ।  
@@ -222,6 +254,14 @@ unicode_script: devanagari
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/18_mahAntau_charU.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+that has become my hundredth body.  
+The two great vessels were filled with a single milking,  
+heaven and the dappled earth together;  
+drinking it fully, the wise ordainers do not diminish it;
+</details>
+
 <details><summary>मूलम्</summary>
 
 म॒हान्तौ॑ च॒रू स॑कृद्दु॒ग्धेन॑ पप्रौ ।   
@@ -265,6 +305,15 @@ unicode_script: devanagari
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/22_annaM_prANam.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+it neither becomes greater nor less.
+
+They call food exhalation, food inhalation;  
+food they call death, and that same \[food\] they call life;  
+food the Brahmins call old age;
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्न॑म्प्रा॒णमन्न॑मपा॒नमा॑हुः ।  
@@ -639,6 +688,16 @@ Vergeblich nur erwirbt der Thor sich Speise, ich spreche Wahrheit, sie wird nur 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/30_aham_meghas.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+eating alone, he becomes purely guilty.  
+I am the cloud, thundering, raining;  
+me they eat, I eat the others.
+
+I, being \[truth\], become immortal;  
+through me all the Ādityas shine with heat.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अ॒हम्मे॒घस्स्त॒नय॒न्वर्ष॑न्नस्मि ।  
@@ -668,6 +727,11 @@ Vergeblich nur erwirbt der Thor sich Speise, ich spreche Wahrheit, sie wird nur 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+The gods brought forth divine speech—what speech they speak—
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1341,6 +1405,13 @@ Wenn Vāk [die Stimme], die Königin der Götter, unverständliche Worte [den Do
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/40_anantAm_antAd.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+in speech are set all these beings.
+
+May she, the wife of Indra, favor our invocation:
+</details>
+
 <details><summary>मूलम्</summary>
 
 अ॒न॒न्तामन्ता॒दधि॒ निर्मि॑ताम्म॒हीम् ।  
@@ -1380,6 +1451,12 @@ Wenn Vāk [die Stimme], die Königin der Götter, unverständliche Worte [den Do
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/44_vAchaM_devA.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+speech, the imperishable syllable, first-born of truth,  
+mother of the Vedas, navel of immortality!
+</details>
+
 <details><summary>मूलम्</summary>
 
 वाच॑न्दे॒वा उप॑ जीवन्ति॒ विश्वे॑ ।  
@@ -1419,6 +1496,13 @@ Wenn Vāk [die Stimme], die Königin der Götter, unverständliche Worte [den Do
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/48_vAg_axaram.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+May she, delighting \[in us\], come to the sacrifice;  
+may the goddess, easily invoked, be my protector!  
+Whom the seers, the mantra-makers, the wise ones,
+</details>
+
 <details><summary>मूलम्</summary>
 
 वाग॒क्षर॑म्प्रथम॒जा ऋ॒तस्य॑ ।  
@@ -1458,6 +1542,13 @@ Wenn Vāk [die Stimme], die Königin der Götter, unverständliche Worte [den Do
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/52_yAm_RShayo.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+sought out, \[whom\] the gods \[sought\] by ascetic toil, by effort;  
+that divine speech we worship with oblation;  
+may she place us in the world of the well-done!
+</details>
+
 <details><summary>मूलम्</summary>
 
 यामृष॑यो मन्त्र॒कृतो॑ मनी॒षिणः॑ ।  
@@ -4251,15 +4342,6 @@ Gekommen sind die Kühe, Holdes wirkend, sie mögen ruhn im Stall, bei uns sich 
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-The cows have come and have brought good fortune;  
-let them settle in the pen and delight in us;
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -4537,6 +4619,16 @@ _________
 **इन्द्रो** **यज्वने** यजनशीलाय **पृणते** **च** स्तुतिभिः प्रीणयित्रे च स्तोत्रे **शिक्षति** अपेक्षितं धनं ददाति । न केवलं सकृदेव दानम् अपि तु सर्वदैवेत्याह **उपेद्ददाति** उपेत्य सर्वदा ददात्येव । यज्वनः स्तोतुश्च **स्वं** स्वभूतं धनं **न** **मुषायति** कदाचिदपि नापहरति । अपि च **अस्य** उभयविधस्य **रयिं** धनमात्मना दत्तं **भूयोभूयः** पुनः पुनः **वर्धयन्** **इत्** वृद्धिं प्रापयन्नेव **देवयुं** देवमिन्द्रमात्मन इच्छन्तं तं जनम् **अभिन्ने** शत्रुभिरभेद्ये **खिल्ये**। खिलमप्रतिहतं स्थानम् । तदेव खिल्यम् । स्वार्थिको यत् । अन्यैर्गन्तुमशक्ये स्थले **नि** **दधाति** निक्षिपति । निवासयतीत्यर्थः ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+योऽयं **यज्वा** यागानुष्ठायी, यश्च **पृणन्** यागकाले हविः पूरयन् वर्तते, अथवा गां ददाति  
+तयोर् उभयोर् अर्थे इन्द्रः **शिक्षति** फलं ददाति ।  
+**उपेत्** पुनर् अपि **ददाति** ।  
+**स्वं** आत्मानं **न मुषायति** न मुष्णाति ।  
+यजमानं प्रति भूयो भूयो ददानोऽपि कदाचिदपि न तिरोभवतीत्यर्थः ।  
+अस्य यजमानस्य **भूयो भूयः** पौनःपुन्येन **रयिमित्** धनमेव **वर्धयन् देवयुं** देवानात्मन इच्छन्तं यजमानं **अभिन्ने** स्वनिवासस्थाने भेदरहिते **खिल्ये** खिलीभूते यागरहितैरगम्ये निदधाति स्थापयति । स्यकीयलोक एव तं गमयतीत्यर्थः ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -4636,42 +4728,6 @@ Indra schenkt Gut dem opfernden und spendenden; er theilt ihm mit und entzieht i
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-योऽयं **यज्वा** यागानुष्ठायी, यश्च **पृणन्** यागकाले हविः पूरयन् वर्तते, अथवा गां ददाति  
-तयोर् उभयोर् अर्थे इन्द्रः **शिक्षति** फलं ददाति ।  
-**उपेत्** पुनर् अपि **ददाति** ।  
-**स्वं** आत्मानं **न मुषायति** न मुष्णाति ।  
-यजमानं प्रति भूयो भूयो ददानोऽपि कदाचिदपि न तिरोभवतीत्यर्थः ।  
-अस्य यजमानस्य **भूयो भूयः** पौनःपुन्येन **रयिमित्** धनमेव **वर्धयन् देवयुं** देवानात्मन इच्छन्तं यजमानं **अभिन्ने** स्वनिवासस्थाने भेदरहिते **खिल्ये** खिलीभूते यागरहितैरगम्ये निदधाति स्थापयति । स्यकीयलोक एव तं गमयतीत्यर्थः ॥
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-rich in offspring, of many forms let them be here,  
-milking many dawns for Indra.  
-Indra assists the sacrificer and the one who offers;
-</details>
-
-<details><summary>मूलम्</summary>
-
-न ता न॑शन्ति॒  
-न ता अर्वा॑ ॥ 69 ॥  
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
-
-न᳓ । ताः᳓ । नशन्ति । न᳓ । ताः᳓ । अ᳓र्वा ।
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-'न ता अर्वा रेणुककाटोः' इति चतुर्थी । एतच्चोभयम् 'उत नः प्रिया' इत्यत्र व्याख्यातम् ॥
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -5000,6 +5056,11 @@ _________
 ताभिर् गोभिस्सह गोपतिर्गवां स्वामी **ज्योगित्** चिरमेव **सचते** स्वर्गे समवेतो भवति ॥
 </details>
 
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+'न ता अर्वा रेणुककाटोः' इति चतुर्थी । एतच्चोभयम् 'उत नः प्रिया' इत्यत्र व्याख्यातम् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -5100,15 +5161,6 @@ Nicht schwinden sie und nicht verletzt ein Räuber sie, an ihre Gänge waget sic
 </details>
 
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-he gives \[to him\], he does not steal what is his own;  
-increasing more and more his wealth,
-</details>
-</details>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/06/028/04_na_tA.md">
 
@@ -6303,17 +6355,6 @@ Ihr Kühe machet fett sogar den magern, den hässlichen auch macht ihr schön vo
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-You, O cows, make even the lean fat;  
-you make even the uncomely handsome;  
-you make the house auspicious, O auspicious-voiced ones;  
-exalted is your renown declared in assemblies.
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -6685,17 +6726,6 @@ An Kälbern reich, abweidend schöne Wiesen, an guter Tränke reines Wasser trin
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Rich in offspring, grazing on good pasture,  
-drinking pure waters at a good drinking-place,  
-let no thief master you, nor evil-speaker;  
-let Rudra's weapon pass you by.
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -7021,17 +7051,6 @@ Es werde diese Zumischung dieser Milch zugefüllt, und dem Samen des Stieres [de
 </details>
 
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-This contact,  
-let it be joined to these cows,  
-to the semen of the bull,  
-to your heroic power, O Indra.
-</details>
-</details>
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
