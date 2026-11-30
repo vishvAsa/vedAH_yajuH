@@ -24,7 +24,7 @@ title = "२५ अनुशंसनम्"
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/03_yama-sUktam/01_pra_ketunA_bRhatA.md">
 प्र᳓ केतु᳓ना बृहता᳓ भात्य् अग्नि᳓र्  
 आवि᳓र् वि᳓श्वानि वृषभो᳓ रोरवीति ।  
-दिव᳓श् चिद् अ᳓न्ताद् उ᳓प मा᳓म् [[उदा᳓नड्|उ᳓दानड्]]  
+दिव᳓श् चिद् अ᳓न्ताद् उ᳓प मा᳓म् उ᳓दानड्  
 अपा᳓म् उप᳓स्थे महिषो᳓ ववर्ध ।
 </div>
 
