@@ -24,6 +24,13 @@ This is thy birthplace;
 ए॒षः । ते॒ । योनिः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एषः᳓
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- यो᳓निः
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 **एष ते योनिः** स्थानम् ।

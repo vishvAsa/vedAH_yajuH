@@ -24,6 +24,15 @@ The three days are the Jyotis, Go, and Ayus.
 
 ज्योतिः॑ । गौः । आयुः॑ । इति॑ । त्र्य॒ह इति॑ त्रि-अ॒हः । भ॒व॒ति॒ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ज्यो᳓तिः (उणा॰ २.११० इसिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- गौः᳓
+- आ᳓युः (पा॰ ६.४.७१)
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -46,6 +55,16 @@ The Jyotis is this (earth), the Go the atmosphere, the Ayus yonder (sky);
 <details><summary>पद-पाठः</summary>
 
 इ॒यम् । वाव । ज्योतिः॑ । अ॒न्तरि॑क्षम् । गौः । अ॒सौ । आयुः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इय᳓म्
+- ज्यो᳓तिः (उणा॰ २.११० इसिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- अन्त᳓रिक्षम्
+- गौः᳓
+- असौ᳓
+- आ᳓युः (पा॰ ६.४.७१)
 </details>
 
 <details><summary>विश्वास-टिप्पनी</summary>

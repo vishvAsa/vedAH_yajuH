@@ -33,6 +33,16 @@ Welcome to him concealed afar shall be the lair that he hath found.
 दू॒रे। च॒त्ताय॑। छ॒न्त्स॒त्। गह॑नम्। यत्। इन॑क्षत्।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- दूरे᳓
+- चत्ता᳓य
+- छन्त्सत्
+- ग᳓हनम्
+- य᳓त्
+- इ᳓नक्षत्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - माध्यन्दिन-ब्राह्मणम्)</summary>
 
 - दूरे᳓ (*TS*-3/8, *RV*-18/47, *TB*-1/4, *AV*-5/30, *SB-K*-6/16, *VS-M*-4/9, *VS-K*-5/8, *KS*-1/4, *MS*-3/10)

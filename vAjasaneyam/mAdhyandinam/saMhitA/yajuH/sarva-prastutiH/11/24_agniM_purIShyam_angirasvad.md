@@ -3,7 +3,7 @@ title = "२४ अग्निं पुरीष्यम् अङ्गि�
 unicode_script = "devanagari"
 +++
 
-<details open><summary>विश्वास-प्रस्तुतिः - यजुः</summary>
+<details><summary>विश्वास-प्रस्तुतिः - यजुः</summary>
 
 अग्निं᳓ पुरीष्य᳙म् अङ्गिरस्व᳓द् भरिष्यामः ॥१६ ॥
 </details>
@@ -63,14 +63,6 @@ unicode_script = "devanagari"
 अग्निं᳓ पुरीष्य᳙म् अङ्गिरस्व᳓द् भरिष्यामः
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
-
-- अग्नि᳓म् (*TS*-293/1195, *RV*-287/856, *TB*-133/520, *TK*-34/105, *AV*-67/419, *SB-M*-424/2495, *SB-K*-379/2289, *VS-M*-71/322, *VS-K*-62/339, *KS*-38/256)
-- पुरीष्य᳙म् (*TS*-18, *SB-M*-9, *SB-K*-6, *VS-M*-10, *VS-K*-8)
-- अङ्गिरस्व᳓त् (*TS*-48/49, *RV*-9, *TK*-32, *SB-M*-42, *SB-K*-38, *VS-M*-44, *VS-K*-30, *KS*-9)
-- भरिष्यामः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *SB-M*-3, *SB-K*-1, *VS-M*-1, *VS-K*-1)
-</details>
-
 <details><summary>Griffith</summary>
 
 Agni Purîshya we will bear after the wont of Angiras.
@@ -84,6 +76,14 @@ Agni Purîshya we will bear after the wont of Angiras.
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 अ॒ग्निम्। पु॒री॒ष्य᳖म्। अ॒ङ्गि॒र॒स्वत्। भ॒रि॒ष्या॒मः॒। १६।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अग्नि᳓म् (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- पुरीष्य᳙म् (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- अङ्गिरस्व᳓त् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
+- भरिष्यामः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>महीधर-टीका</summary>

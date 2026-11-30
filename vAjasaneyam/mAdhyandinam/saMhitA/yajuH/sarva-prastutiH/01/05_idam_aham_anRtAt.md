@@ -20,9 +20,24 @@ Now into truth from untruth do I enter.
 
 इ॒दम्। अ॒हम्। अनृ॑तात्। स॒त्यम्। उप॑ ए॒मि॒। ५।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इद᳓म्
+- अह᳓म्
+- अ᳓नृतात्
+- सत्य᳓म्
+- उ᳓प एमि
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 इ॒दम्। अ॒हम्। अनृ॑तात्। स॒त्यम्। उप॑। ए॒मि॒। १।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- उ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- एमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 <details><summary>महीधर-टीका</summary>
 

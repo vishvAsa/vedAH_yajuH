@@ -20,6 +20,13 @@ Thou art the head of Makha.
 
 म॒खस्य॑। शिरः॑। अ॒सि॒।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मख᳓स्य
+- शि᳓रः
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 म॒खस्य॑। शिरः॑। अ॒सि॒।

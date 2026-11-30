@@ -20,6 +20,13 @@ Mead, mead, mead.
 
 मधु॑। मधु॑। मधु॑। १३।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- म᳓धु
+- म᳓धु
+- म᳓धु
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 मधु॑। मधु॑। मधु॑। ३।

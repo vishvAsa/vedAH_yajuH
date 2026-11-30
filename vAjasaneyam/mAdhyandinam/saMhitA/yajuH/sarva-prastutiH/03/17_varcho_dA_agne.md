@@ -30,6 +30,15 @@ Thou art giver of radiance, O Agni; give me radiance.
 व॒र्च्चो॒दा इति॑ वर्च्चः॒ऽदाः। अ॒ग्ने॒। अ॒सि॒। वर्च्चः॑। मे॒। दे॒हि॒।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अग्ने
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- व᳓र्च्चः
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- देहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 व॒र्च्चो॒दा इति॑ वर्च्चः॒ऽदाः। अ॒ग्ने॒। अ॒सि॒। वर्च्चः॑। मे॒। दे॒हि॒। ७।
@@ -38,6 +47,11 @@ Thou art giver of radiance, O Agni; give me radiance.
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 व॒र्चो॒दा इति॑ वर्चः-दाः । अ॒ग्ने॒ । अ॒सि॒ । वर्चः॑ । मे॒ । दे॒हि॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- व᳓र्चः
 </details>
 
 <details><summary>उवट-टीका</summary>

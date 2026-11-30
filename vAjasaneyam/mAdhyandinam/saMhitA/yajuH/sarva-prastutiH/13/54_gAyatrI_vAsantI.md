@@ -20,6 +20,12 @@ The Gâyatrî is the daughter of Spring.
 
 गा॒य॒त्री। वा॒स॒न्ती।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- गायत्री᳓ (उदात्तयणो हल्पूर्वात् पा॰ ६.१.१७४)
+- वासन्ती᳓
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 गा॒य॒त्री। वा॒स॒न्ती। १।

@@ -20,9 +20,21 @@ From you may I obtain my heart's desire.
 
 मयि॑ वः॒। का॒म॒धर॑ण॒मिति॑ काम॒ऽधर॑णम्। भू॒या॒त्। २७।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- म᳓यि वः
+- भूयात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 मयि॑। वः॒। का॒म॒धर॑ण॒मिति॑ काम॒ऽधर॑णम्। भू॒या॒त्। १९।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- म᳓यि
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
 </details>
 <details><summary>उवट-टीका</summary>
 

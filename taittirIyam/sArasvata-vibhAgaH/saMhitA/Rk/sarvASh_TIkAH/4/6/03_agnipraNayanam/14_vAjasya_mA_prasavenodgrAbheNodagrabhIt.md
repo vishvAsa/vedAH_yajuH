@@ -29,9 +29,17 @@ With the impulsion of invigorating food, with uplifting power [he] lifted me up;
 वाज॑स्य । मा॒ । प्र॒स॒वेनेति॑ प्र-स॒वेन॑ । उ॒द्ग्रा॒भेणेत्यु॑त्-ग्रा॒भेण॑ । उदिति॑ । अ॒ग्र॒भी॒त् ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वा᳓जस्य
+- मा (अनुदात्तम्, पा॰ ८.१.२३)
+- उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- अग्रभीत्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS-4.6.3)
+(Non-differing pada-s from the almost identical TS-4.6.3.14)
 
 - वा᳓जस्य
 - मा

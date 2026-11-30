@@ -20,6 +20,12 @@ the Bright with milk about him; Manthin commingled with the meal of barley;
 
 शु॒क्रः। क्षी॒र॒श्रीरिति॑ क्षीर॒ऽश्रीः। म॒न्थी। स॒क्तु॒श्रीरिति॑ सक्तु॒ऽश्रीः। ५७।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शुक्रः᳓
+- मन्थी᳓
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 शु॒क्रः। क्षी॒र॒श्रीरिति॑ क्षीर॒ऽश्रीः। म॒न्थी। स॒क्तु॒श्रीरिति॑ सक्तु॒ऽश्रीः।

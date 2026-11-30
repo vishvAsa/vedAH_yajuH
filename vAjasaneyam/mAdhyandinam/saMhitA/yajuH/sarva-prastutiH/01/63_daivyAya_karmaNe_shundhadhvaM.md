@@ -25,6 +25,13 @@ Pure for the work divine be ye, and holy, pure for the sacrifice to Gods.
 दैव्या॑य। कर्म॑णे। शु॒न्ध॒ध्व॒म्। दे॒व॒य॒ज्याया॒ इति॑ देवऽय॒ज्यायै॑।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- दै᳓व्याय
+- क᳓र्मणे
+- शुन्धध्वम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 दैव्या॑य। कर्म॑णे। शु॒न्ध॒ध्व॒म्। दे॒व॒य॒ज्याया॒ इति॑ देवऽय॒ज्यायै॑।

@@ -35,6 +35,14 @@ the vigorous, all-encompassing Wind is the Gandharva;
 इ॒षि॒रः। वि॒श्वव्य॑चाः। वातः॑। ग॒न्ध॒र्वः।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इषिरः᳓
+- विश्व᳓व्यचाः
+- वा᳓तः (उणा॰ ३.८६ तन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- गन्धर्वः᳓
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 इ॒षि॒रः। वि॒श्वव्य॑चाः। वातः॑। ग॒न्ध॒र्वः।
@@ -43,6 +51,11 @@ the vigorous, all-encompassing Wind is the Gandharva;
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 इ॒षि॒रः । वि॒श्वव्य॑चा॒ इति॑ वि॒श्व-व्य॒चाः॒ । वातः॑ । ग॒न्ध॒र्वः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- विश्व᳓-व्यचाः (बहुव्रीहौ विश्वं संज्ञायाम् पा॰ ६.२.१०६)
 </details>
 
 <details><summary>उवट-टीका</summary>

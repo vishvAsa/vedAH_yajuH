@@ -28,6 +28,15 @@ I set you in the seat of Agni, whose house has fallen away.
 अ॒ग्नेः । वा॒म्॒ । अप॑न्नगृह॒स्येत्यप॑न्न-गृ॒ह॒स्य॒ । सद॑सि । सा॒द॒या॒मि॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अग्नेः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- वाम् (अनुदात्तम्, पा॰ ८.१.२०)
+- अ᳓पन्न-गृहस्य
+- स᳓दसि
+- सादयामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
 (Non-differing pada-s from the almost identical TS-1.1.13.15)

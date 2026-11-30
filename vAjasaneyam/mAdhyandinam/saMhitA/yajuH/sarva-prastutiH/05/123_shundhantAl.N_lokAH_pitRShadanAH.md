@@ -30,6 +30,13 @@ May the worlds, seats of the fathers, be cleansed!
 शुन्ध॑न्ताम्। लो॒काः। पि॒तृ॒षद॑नाः। पि॒तृ॒सद॑ना॒ इति॑ पितृ॒ऽसद॑नाः।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शु᳓न्धन्ताम्
+- लोकाः᳓
+- पितृष᳓दनाः
+</details>
+
 <details><summary>उवट-टीका</summary>
 
 अवटे शेषम् आसिञ्चति।  

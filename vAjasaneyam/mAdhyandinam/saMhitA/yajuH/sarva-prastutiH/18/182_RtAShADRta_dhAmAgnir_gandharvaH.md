@@ -40,9 +40,22 @@ Conquering by truth, truth-aboded Agni is the Gandharva;
 ऋ॒ता॒षा॒ट्। ऋ॒तधा॒मेत्यृ॒तऽधा॑मा। अ॒ग्निः। ग॒न्ध॒र्वः।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऋताषाट्
+- ऋत᳓-धामा (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- गन्धर्वः᳓
+</details>
+
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 ऋ॒ता॒षाट् । ऋ॒तधा॒मेत्यृ॒त-धा॒मा॒ । अ॒ग्निः । ग॒न्ध॒र्वः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- ऋताषा᳓ट्
 </details>
 
 <details><summary>उवट-टीका</summary>

@@ -30,6 +30,13 @@ with you may we conquer encounter after encounter!
 त्वया॑। व॒यम्। सं॒घा॒तम् सं॑घात॒मि॑ति संघा॒तँसं॑घातम्। जे॒ष्म॒।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त्व᳓या
+- वय᳓म्
+- जेष्म
+</details>
+
 <details><summary>उवट-टीका</summary>
 
 आवद आभिमुख्येन वद। त्वया च सहाय-भूतेन। वयं संघातं।  

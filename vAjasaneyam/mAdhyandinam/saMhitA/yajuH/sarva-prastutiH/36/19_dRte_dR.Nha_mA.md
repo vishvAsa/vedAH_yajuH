@@ -20,9 +20,21 @@ Do thou, O Caldron, strengthen me.
 
 दृते॑। दृँह॑। मा।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- दृ᳓ते (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- दृँ᳓ह (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 दृते॑। दृँह॑। मा॒।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- मा (अनुदात्तम्, पा॰ ८.१.२३)
 </details>
 <details><summary>उवट-टीका</summary>
 

@@ -23,6 +23,15 @@ Homage to the turbaned wanderer on the mountains, to the lord of pluckers homage
 नमः॑। उ॒ष्णी॒षिणे॑। गि॒रि॒च॒रायेति॑ गिरिऽच॒राय॑। कु॒लु॒ञ्चाना॑म्। पत॑ये। नमः॑।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- उष्णीषि᳓णे
+- कुलुञ्चा᳓नाम्
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
+</details>
+
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 नमः॑ । उ॒ष्णी॒षिणे॑ । गि॒रि॒च॒रायेति॑ गिरि-च॒राय॑ । कु॒लु॒ञ्चाना॑म् । पत॑ये । नमः॑ ।

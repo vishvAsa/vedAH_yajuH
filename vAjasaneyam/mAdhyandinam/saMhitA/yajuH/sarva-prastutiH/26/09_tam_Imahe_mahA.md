@@ -20,6 +20,12 @@ To him of mighty wealth we pray.
 
 तम्। ई॒म॒हे॒। म॒हा॒ग॒यमिति॑ महाऽग॒यम्।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓म्
+- ईमहे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 तम्। ई॒म॒हे॒। म॒हा॒ग॒यमिति॑ महाऽग॒यम्। १।

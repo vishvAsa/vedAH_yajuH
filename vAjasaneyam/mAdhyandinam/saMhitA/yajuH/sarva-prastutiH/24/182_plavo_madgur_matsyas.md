@@ -30,6 +30,14 @@ the plava-bird, the cormorant, the fish: those belong to the lord of streams;
 प्ल॒वः। म॒द्गुः। मत्स्यः॑। ते। न॒दी॒प॒तय॒ऽइति॑ नदीऽप॒तये॑।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्लवः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- मद्गुः᳓ (उणा॰ १.७ उ, प्रत्ययस्वरः पा॰ ३.१.३)
+- म᳓त्स्यः
+- ते᳓
+</details>
+
 <details><summary>उवट-टीका</summary>
 
 प्लवः जल-पक्षी मद्गुः कारण्डवः मत्स्यः ते नदी-पतये।

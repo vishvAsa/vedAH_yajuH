@@ -20,6 +20,13 @@ We, never injured, Agni, thee uninjured injurer of foes.
 
 अग्ने॑। स॒प॒त्न॒दम्भ॑न॒मिति॑ सपत्न॒ऽदम्भ॑नम्। अद॑ब्धासः। अदा॑भ्यम्।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓ग्ने
+- अ᳓दब्धासः
+- अ᳓दाभ्यम्
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 अग्ने॑। स॒प॒त्न॒दम्भ॑न॒मिति॑ सपत्न॒ऽदम्भ॑नम्। अद॑ब्धासः। अदा॑भ्यम्। ९।

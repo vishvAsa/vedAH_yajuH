@@ -31,6 +31,18 @@ With the brilliance that is thine, O Agni, may I become brilliant;
 यत् । ते॒ । अ॒ग्ने॒ । तेजः॑ । तेन॑ । अ॒हम् । ते॒ज॒स्वी । भू॒या॒स॒म् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- य᳓त्
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- अग्ने
+- ते᳓जः
+- ते᳓न
+- अह᳓म्
+- तेजस्वी᳓
+- भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 5यत्ते अग्ने इत्यादि यजुः ॥ तेजो दीप्तिः ।
@@ -59,6 +71,18 @@ with the radiance that is thine, O Agni, may I become radiant;
 यत् । ते॒ । अ॒ग्ने॒ । वर्चः॑ । तेन॑ । अ॒हम् । व॒र्च॒स्वी । भू॒या॒स॒म् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- य᳓त्
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- अग्ने
+- व᳓र्चः
+- ते᳓न
+- अह᳓म्
+- वर्चस्वी᳓
+- भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 वर्चोन्नम् ।
@@ -85,6 +109,18 @@ with the splendour that is thine, O Agni, may I become resplendent.
 <details><summary>पद-पाठः</summary>
 
 यत् । ते॒ । अ॒ग्ने॒ । हरः॑ । तेन॑ । अ॒हम् । ह॒र॒स्वी । भू॒या॒स॒म् ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- य᳓त्
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- अग्ने
+- ह᳓रः
+- ते᳓न
+- अह᳓म्
+- हरस्वी᳓
+- भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

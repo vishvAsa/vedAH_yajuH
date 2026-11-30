@@ -20,9 +20,23 @@ So may the Deities wait on me.
 
 माम्। उ॒ इत्यूँ॑। दे॒वताः॑। स॒च॒न्ता॒म्। १।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मा᳓म्
+- उ इ᳓त्यूँ
+- देव᳓ताः
+- सचन्ताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 माम्। उ॒। इत्यूँ॑। दे॒वताः॑। स॒च॒न्ता॒म्। १।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- उ (अनुदात्तम्, पा॰ ८.१.१८)
+- इ᳓त्यूँ
 </details>
 <details><summary>उवट-टीका</summary>
 

@@ -30,6 +30,13 @@ To the grandfathers entitled to the svadhā, svadhā, homage!
 पि॒ता॒म॒हेभ्यः॑। स्व॒धा॒यिभ्य॒ इति॑ स्वधा॒यिऽभ्यः॑। स्व॒धा। नमः॑।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पितामहे᳓भ्यः
+- स्वधा᳓
+- न᳓मः
+</details>
+
 <details><summary>उवट-टीका</summary>
 
 बहुवचनं पितृव्य-सव्यपेक्षं पूजार्थं वा।  

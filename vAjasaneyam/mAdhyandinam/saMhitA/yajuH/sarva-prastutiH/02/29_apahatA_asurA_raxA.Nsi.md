@@ -20,9 +20,21 @@ Expelled are Asuras and fiends who sate upon the covering grass.
 
 अप॑हता॒ इत्यप॑ऽहताः। असु॑राः। रक्षाँ॑सि। वे॒दि॒षदः॑। वे॒दि॒सद॑ इति॑ वेदि॒ऽषदः॑। २९।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓सुराः
+- र᳓क्षाँसि
+- वेदिष᳓दः
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 अप॑हता॒। इत्यप॑ऽहताः। असु॑राः। रक्षाँ॑सि। वे॒दि॒षदः॑। वे॒दि॒सद॑ इति॑ वेदि॒ऽषदः॑। १।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- अ᳓पहता (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 <details><summary>उवट-टीका</summary>
 

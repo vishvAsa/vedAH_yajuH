@@ -3,7 +3,7 @@ title = "०३ अश्विना ऽध्वर्यू सादयत�
 unicode_script = "devanagari"
 +++
 
-<details open><summary>विश्वास-प्रस्तुतिः - यजुः</summary>
+<details><summary>विश्वास-प्रस्तुतिः - यजुः</summary>
 
 अश्वि᳓ना ऽध्वर्यू᳓ सादयताम् इह᳓ त्वा ॥१ ॥
 </details>
@@ -65,11 +65,13 @@ May the two Aśvins as Adhvaryus seat thee here!
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-- अश्वि᳓ना (*TS*-11/63, *RV*-69/122, *TB*-38/74, *AV*-29/47, *SB-M*-13/119, *SB-K*-15/120, *VS-M*-57/111, *VS-K*-51/100, *KS*-10/32)
+(Non-differing pada-s from the almost identical VS-M-14.1)
+
+- अश्वि᳓ना
 - अध्वर्यू᳓ (*TS*-10/96, *RV*-1/28, *TB*-1/34, *TK*-0/1, *AV*-0/4, *SB-M*-23/299, *SB-K*-22/250, *VS-M*-10/11, *VS-K*-6/11, *KS*-6/14)
-- सादयताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-6, *SB-M*-6, *SB-K*-6, *VS-M*-10, *VS-K*-3, *KS*-7)
-- इह᳓ (*TS*-100, *RV*-277, *TB*-57, *TK*-1, *AV*-262, *SB-M*-168, *SB-K*-166, *VS-M*-89, *VS-K*-83, *KS*-43)
-- त्वा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-814, *RV*-590, *TB*-236, *TK*-47, *AV*-539, *SB-M*-706, *SB-K*-675, *VS-M*-615, *VS-K*-508, *KS*-326)
+- सादयताम्
+- इह᳓
+- त्वा
 </details>
 
 <details><summary>Griffith</summary>
@@ -85,6 +87,14 @@ Here let the Asvins, the Adhvaryus, seat thee.
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 अ॒श्विना॑। अ॒ध्व॒र्यूऽइत्य॑ध्व॒र्यू। सा॒द॒य॒ता॒म्। इ॒ह। त्वा॒। १।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अश्वि᳓ना
+- सादयताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- इह᳓
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 </details>
 
 <details><summary>उवट-टीका</summary>

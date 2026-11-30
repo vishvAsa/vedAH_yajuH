@@ -20,6 +20,11 @@ From heated vapour may it reel and totter,—the disconcerted hatred of our foem
 
 प्रयु॑त॒मिति॒ प्रऽयु॑त॒म्। द्वेषः॑। १८।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- द्वे᳓षः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 प्रयु॑त॒मिति॒ प्रऽयु॑त॒म्। द्वेषः॑। २।

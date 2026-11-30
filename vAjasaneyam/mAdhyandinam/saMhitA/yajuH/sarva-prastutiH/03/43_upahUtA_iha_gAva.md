@@ -20,9 +20,22 @@ Here have the cows been called to us, the goats and sheep have been called near,
 
 उप॑हूता॒ इत्युप॑ऽहूताः। इ॒ह। गावः॑। उप॑हूता॒ इत्युप॑ऽहूताः। अ॒जा॒वयः॑।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इह᳓
+- गा᳓वः
+- अजाव᳓यः
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 उप॑हूता॒। इत्युप॑ऽहूताः। इ॒ह। गावः॑। उप॑हूता॒। इत्युप॑ऽहूताः। अ॒जा॒वयः॑। ६।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- उ᳓पहूता (गतिरनन्तरः पा॰ ६.२.४९)
+- उ᳓पहूता (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 <details><summary>उवट-टीका</summary>
 

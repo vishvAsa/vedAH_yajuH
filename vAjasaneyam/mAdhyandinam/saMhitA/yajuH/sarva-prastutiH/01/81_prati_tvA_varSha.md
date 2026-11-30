@@ -41,9 +41,20 @@ May that which is increased by the rain recognize thee.
 प्रति। त्वा॒। व॒र्षवृ॑द्ध॒मिति व॒र्षऽवृ॑द्धम्। वे॒त्तु॒।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- वेत्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 प्रतीति॑ । त्वा॒ । व॒र्षवृ॑द्ध॒मिति॑ व॒र्ष-वृ॒द्ध॒म् । वे॒त्तु॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- प्र᳓ति (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 </details>
 
 <details><summary>उवट-टीका</summary>

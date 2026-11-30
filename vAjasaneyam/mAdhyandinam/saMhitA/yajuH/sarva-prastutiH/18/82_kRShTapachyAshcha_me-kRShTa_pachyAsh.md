@@ -30,6 +30,12 @@ and what ripens cultivated for me, and what ripens uncultivated for me,
 अ॒कृ॒ष्ट॒प॒च्या इत्य॑कृष्टऽप॒च्याः। च॒। मे॒।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>महीधर-टीका</summary>
 
 ओषधयः फल-पाकान्ताः।  

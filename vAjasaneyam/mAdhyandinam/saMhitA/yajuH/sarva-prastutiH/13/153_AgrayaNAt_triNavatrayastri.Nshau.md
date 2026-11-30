@@ -30,6 +30,12 @@ from the Āgrayaṇa, the Triṇava and Trayastriṃśa [stomas];
 आ॒ग्र॒य॒णात्। त्रि॒ण॒व॒त्र॒य॒स्त्रिँ॒शौ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आग्रयणा᳓त्
+- त्रिणवत्रयस्त्रिँशौ᳓
+</details>
+
 <details><summary>महीधर-टीका</summary>
 
 आग्रयणाद् उत्पन्नौ यौ त्रिणव-त्रयस्त्रिंशौ द्वौ स्तोमौ तद्-रूपां सा॰।  

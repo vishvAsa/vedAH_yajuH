@@ -25,9 +25,21 @@ kindling thee, O Agni, may I shine.
 स॒मे॒द्धेति॑ सम्-ए॒द्धा । ते॒ । अ॒ग्ने॒ । दी॒द्या॒स॒म् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- अग्ने
+- दीद्यासम्
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 स॒मे॒द्धेति॑ स॒म् ऽर॒द्धा। ते॒। अग्ने। दास॒म्। ८।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- दा᳓सम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

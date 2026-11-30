@@ -18,3 +18,13 @@ the gods are full of life; they are (full of life) through the ambrosia;
 दे॒वाः । आयु॑ष्मन्तः । ते । अ॒मृते॑न । आयु॑ष्मन्तः । तेन॑ …।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- देवाः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- आ᳓युष्मन्तः
+- ते᳓
+- अमृ᳓तेन
+- आ᳓युष्मन्तः
+- ते᳓न …
+</details>
+

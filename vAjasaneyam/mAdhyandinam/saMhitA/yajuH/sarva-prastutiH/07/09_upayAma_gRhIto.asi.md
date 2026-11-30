@@ -20,9 +20,21 @@ Taken upon a base art thou. For Mitra thee, for Varuna.
 
 उ॒प॒या॒मगृ॑हीत॒ इत्यु॑पया॒मऽगृ॑हीतः। अ॒सि॒। मि॒त्रावरु॑णाभ्याम्। त्वा॒। ९।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- मित्रा᳓व᳓रुणाभ्याम्
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 उपयाम-। गृहीतोऽसि। मित्रावरुणाभ्याम्। त्वा'। १।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- त्वा᳓'
 </details>
 <details><summary>उवट-टीका</summary>
 

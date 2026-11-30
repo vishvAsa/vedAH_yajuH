@@ -31,6 +31,12 @@ the shining is the fifteenfold;
 आ॒शुः। त्रि॒वृदिति॑ त्रि॒ऽवृत्। भा॒न्तः। प॒ञ्च॒द॒श इति॑ पञ्चऽद॒शः।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आशुः᳓
+- भान्तः᳓
+</details>
+
 <details><summary>Schroeder - टिप्पणी</summary>
 
 - **[246_1]** Ch भीवन्तस्स°

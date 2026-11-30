@@ -37,6 +37,14 @@ Homage to your taste, O fathers;
 नमः॑ । वः॒ । पि॒त॒रः॒ । रसा॑य ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- पितरः
+- र᳓साय
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 हे पितरः युष्मभ्यं नमः नमस्करोमि रसाय रसार्थं रसवान् भूयासमिति । 'पितरो नमो वः' इत्यादिकं षट्स्वप्यजुषज्यते ।
@@ -63,6 +71,14 @@ homage to your birth, O fathers;
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । वः॒ । पि॒त॒रः॒ । शुष्मा॑य ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- पितरः
+- शु᳓ष्माय
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -93,6 +109,14 @@ homage to your life, O fathers;
 नमः॑ । वः॒ । पि॒त॒रः॒ । जी॒वाय॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- पितरः
+- जीवा᳓य
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 जीवः प्राणः ।
@@ -119,6 +143,13 @@ homage to your [5] custom, O fathers;
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । वः॒ । पि॒त॒रः॒ । स्व॒धाया॒ इति॑ स्व-धायै॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- पितरः
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -149,6 +180,14 @@ homage to your anger, O fathers;
 नमः॑ । वः॒ । पि॒त॒रः॒ । म॒न्यवे॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- पितरः
+- मन्य᳓वे
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 मन्युर्दीप्तिः, क्रोधो वा ।
@@ -175,6 +214,14 @@ homage to your terrors, O fathers;
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । वः॒ । पि॒त॒रः॒ । घो॒राय॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- पितरः
+- घोरा᳓य
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -205,6 +252,13 @@ O fathers, homage to you.
 पित॑रः । नमः॑ । वः॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पि᳓तरः (तरप् पित् अनुदात्तः पा॰ ३.१.४)
+- न᳓मः
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 हे पितरः युष्मभ्यं नमः । फलमनपेक्ष्य सप्तमोयं नमस्कारः क्रियते । पुनर्वचनं फलनिरपेक्षया नमस्कारार्थम् । अन्य आहुः - पितृसंबन्धिभ्यो रसादिभ्यः प्रथमं षण्णमस्काराः, ततः पितृभ्य एव सप्तम इति ।
@@ -231,6 +285,17 @@ Ye that are in that world, may they follow you;
 <details><summary>पद-पाठः</summary>
 
 ये । ए॒तस्मि॑न् । लो॒के । स्थ । यु॒ष्मान् । ते । अन्विति॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ये᳓
+- एत᳓स्मिन्
+- लोके᳓
+- स्थ᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.१.१८६)
+- युष्मा᳓न्
+- ते᳓
+- अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -261,6 +326,16 @@ ye that are in this world, may they follow me.
 ये । अ॒स्मिन् । लो॒के । माम् । ते । अन्विति॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ये᳓
+- अस्मि᳓न्
+- लोके᳓
+- मा᳓म्
+- ते᳓
+- अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 अस्मिन् मनुष्यलोके मनुष्याः स्थ, ते सर्वे मामनु सन्तु मत्प्रधाना भवन्तु ।
@@ -289,6 +364,18 @@ Ye that are in that world, of them be ye the most fortunate;
 ये । ए॒तस्मि॑न् । लो॒के । स्थ । यू॒यम् । तेषा॑म् । वसि॑ष्ठाः । भू॒या॒स्त॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ये᳓
+- एत᳓स्मिन्
+- लोके᳓
+- स्थ᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.१.१८६)
+- यूय᳓म्
+- ते᳓षाम्
+- व᳓सिष्ठाः
+- भूयास्त (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 ये यूयमेतस्मिन् लोके स्थ तेषां पितॄणां यूयं वसिष्ठाः वसुमत्तमा भूयास्त ।
@@ -315,6 +402,17 @@ ye that are in this world, of these may I be the most fortunate.
 <details><summary>पद-पाठः</summary>
 
 ये । अ॒स्मिन् । लो॒के । अ॒हम् । तेषा॑म् । वसि॑ष्ठः । भू॒या॒स॒म् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ये᳓
+- अस्मि᳓न्
+- लोके᳓
+- अह᳓म्
+- ते᳓षाम्
+- व᳓सिष्ठः
+- भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

@@ -20,6 +20,12 @@ Obeisance to Agni!
 
 नमः॑। अ॒ग्नये॑। १३।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- अग्न᳓ये (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 नमः॑। अ॒ग्नये॑। २।

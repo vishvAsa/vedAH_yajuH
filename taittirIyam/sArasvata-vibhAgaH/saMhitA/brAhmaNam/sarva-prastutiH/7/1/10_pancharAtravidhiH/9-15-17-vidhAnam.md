@@ -33,6 +33,11 @@ There is an Agnistoma characterized by the Trivrt (Stoma);
 त्रि॒वृदिति॑ त्रि-वृत् । अ॒ग्नि॒ष्टो॒म इत्य॑ग्नि-स्तो॒मः । भ॒व॒ति॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 6त्रिवृदित्यादि ॥ त्रिवृदग्निष्टोमः प्रथममहर्भवति तेजोवरुद्ध्यै तद्भवति त्रिवृता सहोत्पन्नत्वात् ।
@@ -60,6 +65,14 @@ verily he wins brilliance.
 
 तेजः॑ । ए॒व । अवेति॑ । रु॒न्द्धे॒ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ते᳓जः
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- रुन्द्धे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -82,6 +95,11 @@ There is a Pañcadaśa (Stoma);
 <details><summary>पद-पाठः</summary>
 
 प॒ञ्च॒द॒श इति॑ पञ्च-द॒शः । भ॒व॒ति॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -111,6 +129,14 @@ verily he wins power.
 
 इ॒न्द्रि॒यम् । ए॒व । अवेति॑ । रु॒न्द्धे॒ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इन्द्रिय᳓म्
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- रुन्द्धे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -136,6 +162,11 @@ There is a Saptadaśa (Stoma), for the obtainment of food;
 
 स॒प्त॒द॒श इति॑ सप्त-द॒शः । भ॒व॒ति॒ ।  
 अ॒न्नाद्य॒स्येत्य॑न्न-अद्य॑स्य । अव॑रुद्ध्या॒ इत्यव॑-रु॒द्ध्यै॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -164,6 +195,15 @@ verily also he gains offspring by reason of it.
 <details><summary>पद-पाठः</summary>
 
 अथो॒ इति॑ । प्रेति॑ । ए॒व । तेन॑ । जा॒य॒ते॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓थो (निपाता आद्युदात्ताः फि॰ ४.१२)
+- प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- ते᳓न
+- जायते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

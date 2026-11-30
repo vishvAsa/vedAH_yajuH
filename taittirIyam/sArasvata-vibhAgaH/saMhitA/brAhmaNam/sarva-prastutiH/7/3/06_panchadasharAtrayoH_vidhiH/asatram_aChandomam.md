@@ -32,6 +32,13 @@ There can be no Sattra where there is no Chandoma;
 
 अस॑त्त्र॒मित्य॑-स॒त्त्र॒म् । वै । ए॒तत् । यत् । अ॒छ॒न्दो॒ममित्य॑-छ॒न्दो॒मम् ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- एत᳓त्
+- य᳓त्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -54,6 +61,15 @@ in that there axe Chandomas, there is the Sattra.
 <details><summary>पद-पाठः</summary>
 
 यत् । छ॒न्दो॒माः । भव॑न्ति । तेन॑ । स॒त्त्रम् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- य᳓त्
+- छन्दोमाः᳓
+- भ᳓वन्ति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; शप् अनुदात्त पा॰ ३.१.४)
+- ते᳓न
+- सत्त्र᳓म्
 </details>
 </details>
 
@@ -78,6 +94,17 @@ The gods they win by the Prsthas, the cattle by the Chandomas.
 
 दे॒वताः॑ । ए॒व । पृ॒ष्ठैः । अवेति॑ । रु॒न्ध॒ते॒ । प॒शून् । छ॒न्दो॒मैः ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- देव᳓ताः
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- पृष्ठैः᳓
+- अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- रुन्धते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- पशू᳓न्
+- छन्दोमैः᳓
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -101,6 +128,16 @@ The Prsthas are force and strength, the Chandomas cattle;
 
 ओजः॑ । वै । वी॒र्य॑म् । पृ॒ष्ठानि॑ । प॒शवः॑ । छ॒न्दो॒माः ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ओ᳓जः (उणा॰ ४.१९१ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- वीर्य᳙म् (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- पृष्ठा᳓नि
+- पश᳓वः
+- छन्दोमाः᳓
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -123,5 +160,15 @@ verily in force [2] and strength they find support.
 <details><summary>पद-पाठः</summary>
 
 ओज॑सि । ए॒व । वी॒र्ये॑ । प॒शुषु॑ । प्रतीति॑ । ति॒ष्ठ॒न्ति॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ओ᳓जसि (उणा॰ ४.१९१ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- वीर्ये᳙ (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- पशु᳓षु
+- प्र᳓ति (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- तिष्ठन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>

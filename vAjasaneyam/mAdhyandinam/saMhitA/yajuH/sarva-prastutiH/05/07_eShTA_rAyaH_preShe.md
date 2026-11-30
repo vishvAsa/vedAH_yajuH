@@ -20,9 +20,22 @@ May longed-for wealth come forth for strength and fortune.
 
 एष्टा॒ इत्याऽइ॑ष्टाः। रायः॑। प्र। इ॒षे। भगा॑य।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- रा᳓यः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- इषे᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+- भ᳓गाय
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 एष्टा॒। इत्याऽइ॑ष्टाः। रायः॑। प्र। इ॒षे। भगा॑य।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- ए᳓ष्टा (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 <details><summary>उवट-टीका</summary>
 

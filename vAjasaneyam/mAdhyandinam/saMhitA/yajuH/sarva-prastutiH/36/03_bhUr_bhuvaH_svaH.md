@@ -20,6 +20,13 @@ Earth! Ether! Heaven!
 
 भूः। भुवः॑। स्वः᳖।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भूः᳓
+- भु᳓वः
+- स्वः᳙ (न्यङ्स्वरौ स्वरितौ फि॰ ४.६)
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 भूः। भुवः॑। स्वः᳖।

@@ -26,6 +26,21 @@ Tvastr the bull, the strong, May he delight us in our homes, With a thousand, wi
 त्वष्टा॑ । यः । वृ॒ष॒भः । वृषा॑ । सः । नः॒ । गृ॒हेषु॑ । रा॒र॒ण॒त् ॥ स॒हस्रे॑ण । अ॒युते॑न । च॒ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त्व᳓ष्टा (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- यः᳓
+- वृषभः᳓
+- वृ᳓षा (वृषादीनां च पा॰ ६.१.२०३)
+- सः᳓
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- गृहे᳓षु
+- रारणत्
+- सह᳓स्रेण
+- अयु᳓तेन
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
 (Non-differing pada-s from the almost identical TS-2.4.5.4)

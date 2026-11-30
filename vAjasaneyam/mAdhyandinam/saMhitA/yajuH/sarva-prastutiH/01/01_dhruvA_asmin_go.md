@@ -40,6 +40,12 @@ may you be steadfast and manifold for this master of cattle!
 ध्रुवाः। अस्मिन्। गोप॑ता॒विति॒ गोऽप॑तौ। स्या॒त॒। ब॒ह्वीः।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्यात (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- बह्वीः᳓
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 ध्रुवाः। अस्मिन्। गोप॑ता॒विति॒ गोऽप॑तौ। स्या॒त॒। ब॒ह्वीः।

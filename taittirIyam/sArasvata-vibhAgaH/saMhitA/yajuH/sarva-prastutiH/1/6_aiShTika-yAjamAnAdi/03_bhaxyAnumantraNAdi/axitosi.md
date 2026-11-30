@@ -32,6 +32,12 @@ Thou art imperishable,
 अक्षि॑तः । अ॒सि॒ ।  
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓क्षितः
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 अक्षितः अक्षीणोसि ।
@@ -60,6 +66,12 @@ for imperishableness thee;
 अक्षि॑त्यै । त्वा॒ ।  
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓क्षित्यै
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 अक्षित्यै इह चामुत्र चाक्षयाय त्वां ददामीति सामर्थ्यात् ।
@@ -86,6 +98,16 @@ mayst thou not perish for me, yonder, in yonder world.
 <details><summary>पद-पाठः</summary>
 
 मा । मे॒ । क्षे॒ष्ठाः॒ । अ॒मुत्र॑ । अ॒मुष्मि॑न् । लो॒के ॥ 
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- क्षेष्ठाः
+- अमु᳓त्र
+- अमु᳓ष्मिन्
+- लोके᳓
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

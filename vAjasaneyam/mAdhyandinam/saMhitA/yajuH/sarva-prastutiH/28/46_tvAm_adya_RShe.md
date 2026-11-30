@@ -20,6 +20,13 @@ Thee, to-day, O Rishi, etc.......
 
 त्वाम्। अ॒द्य। ऋ॒षे॒। ४६।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त्वा᳓म्
+- अद्य᳓
+- ऋषे
+</details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 त्वाम्। अ॒द्य। ऋ॒षे॒। १२।
