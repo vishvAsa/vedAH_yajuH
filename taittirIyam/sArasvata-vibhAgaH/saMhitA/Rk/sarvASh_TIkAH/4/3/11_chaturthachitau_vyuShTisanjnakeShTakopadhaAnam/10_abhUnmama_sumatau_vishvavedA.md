@@ -56,7 +56,8 @@ may I be in his favor as you [are]; let not one of you drive past another!
 - अन्या᳓म्
 - अ᳓ति
 - मा᳓
-- प्र᳓-युक्त (गतिरनन्तरः पा॰ ६.२.४९, *MS*-1, *RV*-1, *SB-M*-0/4)
+- प्र᳓
+- युक्त
 </details>
 
 <details><summary>सायण-टीका</summary>

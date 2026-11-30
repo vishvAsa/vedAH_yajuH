@@ -72,8 +72,7 @@ rich in ghee under the overlordship of Savitṛ, rich in milk, may the delight, 
 
 (Non-differing pada-s from the almost identical TS-4.4.12.13)
 
-- स्तो᳓म (*Whitney*, *MS*-70, *TS*-8/13, *RV*-152, *TB*-26, *AV*-32, *SB-M*-103, *SB-K*-102, *VS-M*-40, *VS-K*-2)
-- त्रयस्-त्रिंशे᳓ (*MW* ŚBr., *Macdonell*, *MS*-2/7, *TS*-0/25, *TB*-1/2, *TK*-0/1, *AV*-0/1, *SB-M*-0/19, *SB-K*-1/22, *VS-M*-1/4, *VS-K*-1/4)
+- स्तो᳓म-त्रयस्त्रिँशे
 - भु᳓वनस्य
 - पत्नि
 - वि᳓वस्वत्-वाते

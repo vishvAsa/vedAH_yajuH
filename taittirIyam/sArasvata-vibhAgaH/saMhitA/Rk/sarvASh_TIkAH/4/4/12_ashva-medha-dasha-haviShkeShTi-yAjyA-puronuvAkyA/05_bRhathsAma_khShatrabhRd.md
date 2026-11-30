@@ -72,7 +72,8 @@ O Indra, with the fifteenfold stoma, with the wind, with the ocean, protect this
 
 (Non-differing pada-s from the almost identical TS-4.4.12.5)
 
-- बृहत्-साम᳓ (समासस्य पा॰ ६.१.२२३)
+- बृह᳓त्
+- सा᳓म
 - क्षत्र-भृ᳓त् (*MS*-2, *TS*-2, *AV*-1, *VS-M*-1, *VS-K*-1/2)
 - वृद्ध᳓-वृष्ण (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.१/६.२.२, *MS*-1)
 - य᳓म् (*MS*-183/3763, *TS*-164/3385, *RV*-269/4011, *TB*-52/1735, *TK*-1/227, *AV*-176/3120, *SB-M*-288/8327, *SB-K*-351/8438, *VS-M*-63/651, *VS-K*-38/609)

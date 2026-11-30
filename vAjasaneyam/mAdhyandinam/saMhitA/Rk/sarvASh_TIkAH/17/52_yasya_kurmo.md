@@ -75,7 +75,8 @@ on his behalf may the gods speak favor, and this Brahmaṇaspati.
 - त्व᳓म्
 - त᳓स्मै
 - देवाः᳓
-- अ᳓धि-ब्रुवन् (*MS*-1)
+- अ᳓धि
+- ब्रुवन्
 - अय᳓म्
 - च
 - ब्र᳓ह्मणस्-प᳓तिः (*MS*-10/11, *TS*-1, *TB*-2, *SB-M*-2, *SB-K*-4, *VS-K*-1)

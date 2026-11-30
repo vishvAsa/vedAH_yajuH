@@ -31,7 +31,7 @@ the Triṣṭubh metre, faculty here, the six-year-old bull, [and] vitality have
 <details><summary>मूलम् - काठकम्</summary>
 
 उषे यह्वी सुपेशसा विश्वे देवा अमर्त्याः।  
-त्रिष्टुप्छन्द इहेन्द्रियं पष्ठवाङ्गौर्वयो दधुः
+त्रिष्टुप्छन्द इहेन्द्रियं पष्ठवाड्गौर्वयो दधुः
 </details>
 
 <details><summary>पदपाठः - दयानन्दादि</summary>
@@ -47,25 +47,6 @@ the Triṣṭubh metre, faculty here, the six-year-old bull, [and] vitality have
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
 उषे᳓ । यह्वी᳓ । सु-पे᳓शसा । वि᳓श्वे । देवाः᳓ । अ᳓मर्त्याः । त्रि-ष्टु᳓प् । छं᳓दः । इन्द्रिय᳓म् । पष्ठ-वा᳓त् । गौः᳓ । व᳓यः । दधुः ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-(Non-differing pada-s from the almost identical VS-K-23.18)
-
-- उषे᳓
-- यह्वी᳓
-- सु-पे᳓शसा
-- वि᳓श्वे
-- देवाः᳓
-- अ᳓मर्त्याः
-- त्रि-ष्टुप्छंदः᳓ (समासस्य पा॰ ६.१.२२३)
-- इह᳓
-- इन्द्रिय᳓म्
-- पष्ठ-ङ्वा᳓ट् (*TB*-1, *VS-M*-1, काठके पष्ठवाङ् +++(should be ड् - fix typo - look for other ड्  ङ् confusions!!)+++)
-- गौः᳓
-- व᳓यः
-- दधुः
 </details>
 
 <details><summary>उवट-टीका</summary>

@@ -31,7 +31,7 @@ the Paṅkti metre, faculty here, the four-year-old bull, [and] vitality have be
 <details><summary>मूलम् - काठकम्</summary>
 
 दुरो देवीर्दिशो महीर्ब्रह्मा देवो बृहस्पतिः।  
-पङ्क्तिश्छन्द इदेन्द्रियं तुर्यवाङ्गौर्वयो दधुः
+पङ्क्तिश्छन्द इहेन्द्रियं तुर्यवाड्गौर्वयो दधुः
 </details>
 
 <details><summary>पदपाठः - दयानन्दादि</summary>
@@ -47,28 +47,6 @@ the Paṅkti metre, faculty here, the four-year-old bull, [and] vitality have be
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
 दु᳓रः । देवीः᳓ । दि᳓शः । महीः᳓ । ब्रह्मा᳓ । देवः᳓ । बृ᳓हस्प᳓तिः । पङ्क्तिः᳓ । छ᳓न्दः । इह᳓ । इन्द्रिय᳓म् । तुर्य-वा᳓ट् । गौः᳓ । व᳓यः । दधुः ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-(Non-differing pada-s from the almost identical VS-M-21.16)
-
-- दु᳓रः
-- देवीः᳓
-- दि᳓शः
-- महीः᳓
-- ब्रह्मा᳓
-- देवः᳓
-- बृ᳓हस्-प᳓तिः
-- पङ्क्तिः᳓
-- छ᳓न्दः
-- इदा᳓ (*MS*-1/232, *TS*-0/139, *RV*-16/194, *TB*-0/104, *TK*-0/34, *AV*-1/259, *SB-M*-0/1046, *SB-K*-1/985, *VS-M*-0/65, *VS-K*-0/64)
-- इन्द्रिय᳓म्
-- तुरि᳓ (*Whitney*)
-- अ᳓वाङ् (*MS*-3, *TS*-3, *TB*-1, *SB-M*-15, *SB-K*-23)
-- गौः᳓
-- व᳓यः
-- दधुः
 </details>
 
 <details><summary>उवट-टीका</summary>

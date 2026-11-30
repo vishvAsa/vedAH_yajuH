@@ -47,7 +47,7 @@ O Śunāsīra, pleasing with the oblation, make the plants bear good fruit for u
 (Non-differing pada-s from the almost identical VS-M-12.69)
 
 - शुन᳓म्
-- सु-फा᳓लाः (*SB-M*-1)
+- सु-फा᳓लाः (प्रादिसमासः, *SB-M*-1; *VS-M-12.69* सु । फालाः॑)
 - वि᳓
 - तुदन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *AV*-1)
 - भू᳓मिम्
