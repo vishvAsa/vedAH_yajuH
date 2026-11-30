@@ -14,7 +14,7 @@ unicode_script: devanagari
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11_darshapUrNamAsaprAyashchittamantrAH/01_brahma_pratiShThA_manaso.md">
 </div>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/11_darshapUrNamAsaprAyashchittamantrAH/01_brahma_pratiShThA_manaso.md">
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Brahman is the foundation of mind; brahman of speech;  
@@ -59,12 +59,12 @@ May the oblation consecrated with svāhā reach the gods.
 आवा॑तिम॒त्याना॑तिम् । वषट्कृतमत्यनूक्तं च यज्ञे । अतिरिक्तं कर्मणो यच्च॑ हीनम् । यज्ञः पर्वाणि पर्वाणि प्रतिरन्नेति कल्पयन् । स्वाहाकृताऽऽहुतिरेतु देवान् ( १ ), इति ।  
 अस्मिन्यज्ञे यद्धविराश्रावितं समीचीनाश्रावणयुक्तं यच्चात्याश्रावितमतिरिक्ताश्रावणयुक्तं यच्च वषट्कृतं सम्यग्वषट्कारेण दत्तं यच्चात्यनूक्तमतिक्रान्तानुवचनयुक्तं तत्सर्वं यज्ञः कल्पयन्नेतीत्यन्वयः । अतिरिक्तमित्यादि पूर्ववत् ।
 </details>
-</div>
+</details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11_darshapUrNamAsaprAyashchittamantrAH/02_AshrAvitam.md">
 </div>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/11_darshapUrNamAsaprAyashchittamantrAH/02_AshrAvitam.md">
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 What was made to resound, what was made to over-resound,  
@@ -90,12 +90,12 @@ May the oblation consecrated with svāhā reach the gods.
 
 -  तस्मात् अस्य कर्मणो यदतिरिक्तं मात्राधिक्येन कृतं यच्च हीनं मात्राया ऊनं तत्सर्वं यज्ञः यष्टव्यं तदेव ब्रह्म कल्पयन् गुणीकुर्वन् फलसाधनसमर्थं कुर्वन् पर्वाणि यागकालांश्च प्रतिरन् सम्यङ्निर्वर्तितयागतया वर्धयन् अशून्यं कुर्वन् एति अविच्छेदेन वर्तते । तदर्थं इयं स्वाहाकृता स्वाहाकारेण संस्कृता आहुतिः देवान् एतु गच्छतु तेषां स्थितये भवतु ॥
 </details>
-</div>
+</details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11_darshapUrNamAsaprAyashchittamantrAH/03_yad_vo_devA.md">
 </div>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/11_darshapUrNamAsaprAyashchittamantrAH/03_yad_vo_devA.md">
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 If, O gods, I should overstep,  
@@ -131,7 +131,7 @@ My work is extended; that indeed is extended again.
 अरायोऽरिः शत्रुर्यः कोऽप्यस्मानभिलक्ष्य दुच्छुनायते दुच्छुनायते दारिद्र्ययुक्तान्करोति ।  
 तत्सर्वमस्मतोऽन्यत्र निधेतन हे मरुतः स्थापयत तत्फलमस्मासु मा भूत् ।
 </details>
-</div>
+</details>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11/11_tatamma_Apastadu.md">
 
@@ -256,6 +256,30 @@ u ← u (invariable)
 
 त॒तम् । मे॒ । अपः॑ । तत् । ऊं॒ इति॑ । ता॒य॒ते॒ । पुन॒रिति॑ । स्वादि॑ष्ठा । धी॒तिः । उ॒चथा॑य । श॒स्य॒ते॒ ।  
 अ॒यम् । स॒मु॒द्रः । इ॒ह । वि॒श्वऽदे॑व्यः । स्वाहा॑ऽकृतस्य । सम् । ऊं॒ इति॑ । तृ॒प्णु॒त॒ । ऋ॒भ॒वः॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- तत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- अ᳓पः (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त᳓त्
+- ऊं᳓
+- तायते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- पु᳓नः (निपाता आद्युदात्ताः फि॰ ४.१२)
+- स्वा᳓दिष्ठा
+- धीतिः᳓ (क्तिच् चितः पा॰ ६.१.१६३)
+- उच᳓थाय
+- शस्यते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- अय᳓म्
+- समुद्रः᳓
+- इह᳓
+- विश्व᳓-देव्यः (बहुव्रीहौ विश्वं संज्ञायाम् पा॰ ६.२.१०६)
+- स्वा᳓हा-कृतस्य (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- ऊं᳓
+- तृप्णुत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- ऋभवः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -941,34 +965,36 @@ ví ← ví (invariable)
 मघ॑ऽवन् । श॒ग्धि । तव॑ । तम् । नः॒ । ऊ॒तिऽभिः॑ । वि । द्विषः॑ । वि । मृधः॑ । ज॒हि॒ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+<details><summary>स्वर-व्युत्पत्तिः</summary>
 
-(Non-differing pada-s from the almost identical RV-8.61.13)
-
-- य᳓तः
-- इन्द्र
-- भ᳓यामहे
-- त᳓तः
-- न᳓ (*TS*-758, *RV*-2095, *TB*-368, *TK*-49, *AV*-649, *SB-M*-2493, *SB-K*-2366, *VS-M*-183, *VS-K*-160, *KS*-91, *MS*-772)
-- उ (अनुदात्तम्, पा॰ ८.१.१८, *TS*-96, *RV*-510, *TB*-105, *TK*-49, *AV*-215, *SB-M*-1842, *SB-K*-2041, *VS-K*-6, *KS*-43, *MS*-180)
-- अ᳓-भयम्
-- कृधि
-- मघ-वन् (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-2, *RV*-9, *AV*-2, *SB-M*-2, *SB-K*-1, *VS-M*-1, *VS-K*-1, *MS*-1)
+- य᳓तः (निपाता आद्युदात्ताः फि॰ ४.१२)
+- इन्द्र (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- भ᳓यामहे (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
+- त᳓तः (निपाता आद्युदात्ताः फि॰ ४.१२)
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- अ᳓भयम् (नब्विषयस्यानिसन्तस्य फि॰ २.३)
+- कृधि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- म᳓घ-वन् (आमन्त्रितम् आद्युदात्तम्, पा॰ ६.१.१९८)
 - शग्धि᳓
-- त᳓व
-- त्व᳓म् (*TS*-158/313, *RV*-678/1488, *TB*-67/114, *TK*-5/31, *AV*-336/628, *SB-M*-192/387, *SB-K*-174/387, *VS-M*-111/216, *VS-K*-86/180, *KS*-30/65, *MS*-203/339)
-- नः
-- ऊति᳓भिः
-- वि᳓
+- त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
+- त᳓म्
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- ऊति᳓-भिः
+- वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - द्वि᳓षः
-- वि᳓
+- वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - मृ᳓धः
-- जहि
+- जहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>
 
 यतः॑। इ॒न्द्र॒। भया॑महे। ततः॑। नः॒। अभ॑यम्। कृ॒धि॒। मघ॑ऽवन्। श॒ग्धि। तव॑। त्वम्। नः॒। ऊ॒तिऽभिः॑। वि। द्विषः॑। वि। मृधः॑। ज॒हि॒। १५.१।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - शौनकः</summary>
+
+- त्व᳓म्
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1351,9 +1377,31 @@ somapā́ḥ ← somapā́- (nominal stem)
 वृषा॑ । इन्द्रः॑ । पु॒रः । ए॒तु॒ । नः॒ । सो॒म॒ऽपाः । अ॒भ॒य॒म्ऽक॒रः ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वस्ति-दाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
+- विशः᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+- प᳓तिः
+- वृत्र-हा᳓ (समासस्य पा॰ ६.१.२२३)
+- वि-मृधः᳓ (समासस्य पा॰ ६.१.२२३)
+- वशी᳓
+- वृ᳓षा (वृषादीनां च पा॰ ६.१.२०३)
+- इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- पुरः᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+- एतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- सोम-पाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
+- अभयम्-करः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३))
+</details>
+
 <details><summary>पदपाठः - शौनकः</summary>
 
 स्व॒स्ति॒ऽदाः। वि॒शाम्। पतिः॑। वृ॒त्र॒ऽहा। वि॒ऽमृ॒धः। व॒शी। वृषा॑। इन्द्रः॑। पु॒रः। ए॒तु॒। नः॒। सो॒म॒ऽपाः। अ॒भ॒य॒म्ऽक॒रः।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - शौनकः</summary>
+
+- विशा᳓म् (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1613,8 +1661,7 @@ Der Segen schenkt als Stammes Herr den Vritra schlägt, den Feind bezwingt, Als 
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/11/32_Abhir_gIrbhir.md">
-<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 bestowing welfare, creating freedom from fear.  
@@ -1647,7 +1694,6 @@ Swell, O lord of bay steeds, increasing;
 हे हरिवो यदा यस्मिन् काले स्तोतुभ्यः स्तोत्रनुग्रहार्थं महि गोत्रा महतः पर्वतान् मेघान् वा रुजासि भग्नान् करोषि, अध तदा वयं ते तवानुग्रहाद् भूयिष्ठभाजः स्याम प्रभूतधनानां लब्धारो भूयास्म ।
 </details>
 </details>
-</div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11/35_anAjnAtay.NyadAjnAtam_yajnasya.md">
 
@@ -1661,8 +1707,7 @@ Swell, O lord of bay steeds, increasing;
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/11/35_anAjnAtay.NyadAjnAtam_yajnasya.md">
-<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 when for the praisers you burst open the great cow-pens,  
@@ -1692,7 +1737,6 @@ that is done mistakenly in the sacrifice,
 हि यस्मात् कारणात् त्वं यथातथं कर्मणो वस्तुतत्त्वं वेत्थ ।
 </details>
 </details>
-</div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11/38_puruShasammito_yajnaH.md">
 
@@ -1706,8 +1750,7 @@ that is done mistakenly in the sacrifice,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/11/38_puruShasammito_yajnaH.md">
-<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 O Agni, put that in order here;  
@@ -1740,7 +1783,6 @@ man is proportionate to the sacrifice.
 किंचायं यज्ञः पुरुषसंमितः पुरुषेण सम्यङ्-निमितश् च यस्मादेवं तस्माद् हे तदस्येत्यादि पूर्ववत् ।
 </details>
 </details>
-</div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11/41_yatpAkatrA_manasA.md">
 
@@ -1856,6 +1898,27 @@ yájiṣṭhaḥ ← yájiṣṭha- (nominal stem)
 
 यत् । पा॒क॒ऽत्रा । मन॑सा । दी॒नऽद॑क्षाः । न । य॒ज्ञस्य॑ । म॒न्व॒ते । मर्त्या॑सः ।  
 अ॒ग्निः । तत् । होता॑ । क्र॒तु॒ऽवित् । वि॒ऽजा॒नन् । यजि॑ष्ठः । दे॒वान् । ऋ॒तु॒ऽशः । य॒जा॒ति॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- य᳓त्
+- पाक-त्रा᳓ (समासस्य पा॰ ६.१.२२३)
+- म᳓नसा (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- दीन᳓-दक्षाः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- यज्ञ᳓स्य (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- मन्वते᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ३.१.३)
+- म᳓र्त्यासः
+- अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- त᳓त्
+- हो᳓ता (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- क्रतु-वि᳓त् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
+- वि-जान᳓न् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
+- य᳓जिष्ठः
+- देवा᳓न् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- ऋतु-शः᳓ (समासस्य पा॰ ६.१.२२३)
+- यजाति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

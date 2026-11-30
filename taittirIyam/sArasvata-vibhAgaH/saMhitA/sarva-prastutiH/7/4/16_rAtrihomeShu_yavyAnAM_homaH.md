@@ -37,6 +37,12 @@ Homage to the king!
 नमः॑ । राज्ञे॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- रा᳓ज्ञे (उणा॰ १.१५४ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 सर्वं निगदसिद्धम् । राजा सोमः ।
@@ -63,6 +69,12 @@ Homage to Varuna!
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । वरु॑णाय ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- व᳓रुणाय (उनर्वन्नन्तानाम् फि॰ २.९)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -92,6 +104,12 @@ Homage to the horse!
 
 नमः॑ । अश्वा॑य ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- अ᳓श्वाय (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -114,6 +132,12 @@ Homage to Prajapati!
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । प्र॒जाप॑तय॒ इति॑ प्र॒जा-प॒त॒ये॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- प्रजा᳓-पतये (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 </details>
 
@@ -138,6 +162,11 @@ Homage to the overlord!
 
 नमः॑ । अधि॑पतय॒ इत्यधि॑-प॒त॒ये॒ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -160,6 +189,11 @@ Thou art an overlord;
 <details><summary>पद-पाठः</summary>
 
 अधि॑पति॒रित्यधि॑-प॒तिः॒ । अ॒सि॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
 
@@ -184,6 +218,12 @@ make me an overlord;
 
 अधि॑पति॒मित्यधि॑-प॒ति॒म् । मा॒ । कु॒रु॒ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मा (अनुदात्तम्, पा॰ ८.१.२३)
+- कुरु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -206,6 +246,12 @@ may I be overlord of creatures.
 <details><summary>पद-पाठः</summary>
 
 अधि॑पति॒रित्यधि॑-प॒तिः॒ । अ॒हम् । प्र॒जाना॒मिति॑ प्र-जाना॑म् । भू॒या॒स॒म् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अह᳓म्
+- भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
 
@@ -231,6 +277,14 @@ Place me, place in me.
 <details><summary>पद-पाठः</summary>
 
 माम् । धे॒हि॒ । मयि॑ । धे॒हि॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मा᳓म्
+- धेहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- म᳓यि
+- धेहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
 
@@ -264,6 +318,11 @@ To him that is driven near hail!
 उ॒पाकृ॑ता॒येत्यु॑प-आकृ॑ताय । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 2उपाकृताय इत्यादौ लिङ्गादेव सिद्धो विनियोगः ।
@@ -295,6 +354,12 @@ To him that is taken hold of hail!
 
 आल॑ब्धा॒येत्या-ल॒ब्धा॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आ᳓-लब्धाय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -317,6 +382,12 @@ To him that is sacrificed hail!
 <details><summary>पद-पाठः</summary>
 
 हु॒ताय॑ । स्वाहा॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- हुता᳓य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 

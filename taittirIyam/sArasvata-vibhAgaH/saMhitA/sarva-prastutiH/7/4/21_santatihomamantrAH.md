@@ -38,6 +38,11 @@ To expiration hail!
 प्रा॒णायेति॑ प्र-अ॒नाय॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 प्राणादयश्शब्दा निगदसिद्धाः ॥
@@ -67,6 +72,11 @@ To cross-breathing hail!
 
 व्या॒नायेति॑ वि-अ॒नाय॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -89,6 +99,11 @@ To inspiration hail!
 <details><summary>पद-पाठः</summary>
 
 अ॒पा॒नायेत्य॑प-अ॒नाय॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -113,6 +128,12 @@ To sinews hail!
 
 स्नाव॑भ्य॒ इति॒ स्नाव॑-भ्यः॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्ना᳓व-भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -135,6 +156,11 @@ To ligatures hail!
 <details><summary>पद-पाठः</summary>
 
 स॒न्ता॒नेभ्य॒ इति॑ सम्-ता॒नेभ्यः॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -159,6 +185,12 @@ To surrounding ligatures hail!
 
 परि॑सन्तानेभ्य॒ इति॒ परि॑-स॒न्ता॒ने॒भ्यः॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प᳓रि-सन्तानेभ्यः (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -181,6 +213,12 @@ To joints hail!
 <details><summary>पद-पाठः</summary>
 
 पर्व॑भ्य॒ इति॒ पर्व॑-भ्यः॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प᳓र्व-भ्यः (उनर्वन्नन्तानाम् फि॰ २.९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -205,6 +243,11 @@ To joinings hail!
 
 स॒न्धाने॑भ्य॒ इति॑ सम्-धाने॑भ्यः । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -227,6 +270,12 @@ To bodies hail!
 <details><summary>पद-पाठः</summary>
 
 शरी॑रेभ्यः । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- श᳓रीरेभ्यः (उशीरादिः आद्युदात्तः फि॰ ३.१८)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -251,6 +300,12 @@ To the sacrifice hail!
 
 य॒ज्ञाय॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- यज्ञा᳓य (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -273,6 +328,12 @@ To the sacrificial gifts hail!
 <details><summary>पद-पाठः</summary>
 
 दक्षि॑णाभ्यः । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- द᳓क्षिणाभ्यः (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -297,6 +358,11 @@ To heaven hail!
 
 सु॒व॒र्गायेति॑ सुवः-गाय॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -320,6 +386,12 @@ To the world hail!
 
 लो॒काय॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- लोका᳓य
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -342,6 +414,12 @@ To all hail!
 <details><summary>पद-पाठः</summary>
 
 सर्व॑स्मै । स्वाहा॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓र्वस्मै (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 

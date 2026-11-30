@@ -37,6 +37,12 @@ To the going hail!
 
 आय॑ना॒येत्या-अ॒य॒ना॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आ᳓-अयनाय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -60,6 +66,11 @@ To the advancing hail!
 
 प्राय॑णा॒येति॑ प्र-अय॑नाय । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -82,6 +93,11 @@ To the running hail!
 <details><summary>पद-पाठः</summary>
 
 उ॒द्द्रा॒वायेत्यु॑त्-द्रा॒वाय॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -115,6 +131,12 @@ To him after be hath run hail!
 
 उद्द्रु॑ता॒येत्युत्-द्रु॒ता॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उ᳓त्-द्रुताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -137,6 +159,11 @@ To the crying of 'shoo' hail!
 <details><summary>पद-पाठः</summary>
 
 शू॒का॒रायेति॑ शू-का॒राय॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -168,6 +195,12 @@ To him over whom is cried 'shoo' hail!
 
 शूकृ॑ता॒येति॒ शू-कृ॒ता॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शू᳓-कृताय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -190,6 +223,12 @@ To him who hath moved hail!
 <details><summary>पद-पाठः</summary>
 
 पला॑यिताय । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प᳓लायिताय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -214,6 +253,11 @@ To him who hath moved forward hail!
 
 आ॒पला॑यिता॒येत्या॑-पला॑यिताय । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -236,6 +280,11 @@ To him springing forward hail!
 <details><summary>पद-पाठः</summary>
 
 आ॒वल्ग॑त॒ इत्या॑-वल्ग॑ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -269,6 +318,11 @@ To him jumping away hail!
 
 प॒रा॒वल्ग॑त॒ इति॑ परा-वल्ग॑ते । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -291,6 +345,11 @@ To him who advanceth hail!
 <details><summary>पद-पाठः</summary>
 
 आ॒य॒त इत्या॑-य॒ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -321,6 +380,11 @@ To him who advanceth forward hail!
 प्र॒य॒त इति॑ प्र-य॒ते । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 प्रयते प्रयाणकुशलाय प्रकृष्टगमनकुशलाय ।
@@ -349,6 +413,12 @@ To all hail!
 <details><summary>पद-पाठः</summary>
 
 सर्व॑स्मै । स्वाहा॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓र्वस्मै (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

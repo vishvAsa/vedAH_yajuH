@@ -37,6 +37,11 @@ To the glossy and variegated one hail!
 अ॒ञ्ज्ये॒तायेत्य॑ञ्जि-ए॒ताय॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 अन्ये आहुः - अञ्जिः कृष्णः एतः शुक्लः इति । अञ्जिश्चासौ एतश्च अञ्ज्येतः ।
@@ -65,6 +70,11 @@ To the glossy-thighed one hail!
 <details><summary>पद-पाठः</summary>
 
 अ॒ञ्जि॒स॒क्थायेत्य॑ञ्जि-स॒क्थाय॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -97,6 +107,11 @@ To the white-footed hail!
 शि॒ति॒पद॒ इति॑ शिति-पदे॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 शितिपदे शुक्लपादाय 'पादस्य लोपः' इति लोपः समासान्त, 'पादः पत्' इति पद्भावः, 'शितेर्नित्या बह्वच्' इत्युतरपदप्रकृतिस्वरत्वम् ।
@@ -123,6 +138,12 @@ To the white-humped one hail!
 <details><summary>पद-पाठः</summary>
 
 शिति॑ककुद॒ इति॒ शिति॑-क॒कु॒दे॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शि᳓ति-ककुदे
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -152,6 +173,11 @@ To the one with white openings hail!
 
 शि॒ति॒रन्ध्रा॒येति॑ शिति-रन्ध्रा॑य । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -174,6 +200,11 @@ To the white-backed one hail!
 <details><summary>पद-पाठः</summary>
 
 शि॒ति॒पृ॒ष्ठायेति॑ शिति-पृ॒ष्ठाय॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -198,6 +229,11 @@ To the white-shouldered one hail!
 
 शि॒त्यँसा॒येति॑ शिति-अँसा॑य । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -220,6 +256,11 @@ To the flower-cared one hail!
 <details><summary>पद-पाठः</summary>
 
 पु॒ष्प॒कर्णा॒येति॑ पुष्प-कर्णा॑य । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -249,6 +290,11 @@ To the white-lipped one hail!
 
 शि॒त्योष्ठा॒येति॑ शिति-ओष्ठा॑य । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -272,6 +318,11 @@ To the white-browed one hail!
 
 शि॒ति॒भ्रव॒ इति॑ शिति-भ्रवे॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -294,6 +345,12 @@ To the one with white buttocks hail!
 <details><summary>पद-पाठः</summary>
 
 शिति॑भसद॒ इति॒ शिति॑-भ॒स॒दे॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शि᳓ति-भसदे
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -326,6 +383,12 @@ To the white shining one hail!
 श्वे॒तानू॑काशा॒येति॑ श्वे॒त-अ॒नू॒का॒शा॒य॒ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- श्वेत᳓-अनूकाशाय (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 श्वेतानूकाय श्वेताक्षायेति केचित् । श्वेतशरीरप्रकाशायेत्यन्ये ।
@@ -352,6 +415,12 @@ To the glossy hail!
 <details><summary>पद-पाठः</summary>
 
 अ॒ञ्जये॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अञ्ज᳓ये
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -382,6 +451,12 @@ To the marked one hail!
 ल॒लामा॑य । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- लला᳓माय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 ललामाय ललामवते ।
@@ -408,6 +483,11 @@ To the black-kneed hail!
 <details><summary>पद-पाठः</summary>
 
 असि॑तज्ञव॒ इत्यसि॑त-ज्ञ॒वे॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -438,6 +518,11 @@ To the black-speckled hail!
 कृ॒ष्णै॒तायेति॑ कृष्ण-ए॒ताय॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 कृष्णैताय कृष्णश्चासावेतश्च, स्वरसमासौ पूर्वावेव । एवमुत्तरयोरपि लोहितः शुक्लाधिको रक्तः ।
@@ -465,6 +550,11 @@ To the red-speckled hail!
 
 रो॒हि॒तै॒तायेति॑ रोहित-ए॒ताय॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -488,6 +578,11 @@ To the ruddy-speckled hail!
 
 अ॒रु॒णै॒तायेत्य॑रुण-ए॒ताय॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -510,6 +605,12 @@ To such hail!
 <details><summary>पद-पाठः</summary>
 
 ई॒दृशा॑य । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ईदृ᳓शाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -539,6 +640,12 @@ To what sort hail!
 
 की॒दृशा॑य । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कीदृ᳓शाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -562,6 +669,12 @@ To one like this hail!
 
 ता॒दृशा॑य । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- तादृ᳓शाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -584,6 +697,12 @@ To a like one hail!
 <details><summary>पद-पाठः</summary>
 
 स॒दृशा॑य । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सदृ᳓शाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -615,6 +734,12 @@ To a different one hail!
 
 विस॑दृशा॒येति॒ वि-स॒दृ॒शा॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓-सदृशाय (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -638,6 +763,12 @@ To a fair-like one hail!
 
 सुस॑दृशा॒येति॒ सु-स॒दृ॒शा॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सु᳓-सदृशाय (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -660,6 +791,12 @@ To form hail!
 <details><summary>पद-पाठः</summary>
 
 रू॒पाय॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- रूपा᳓य
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -688,6 +825,12 @@ To all hail!
 <details><summary>पद-पाठः</summary>
 
 सर्व॑स्मै । स्वाहा॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓र्वस्मै (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

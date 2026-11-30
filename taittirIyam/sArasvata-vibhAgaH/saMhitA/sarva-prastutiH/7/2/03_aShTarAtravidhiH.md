@@ -34,6 +34,14 @@ Brhaspati desired, 'May I be resplendent.'
 बृह॒स्पतिः॑ । अ॒का॒म॒य॒त॒ । ब्र॒ह्म॒व॒र्च॒सीति॑ ब्रह्म-व॒र्च॒सी । स्या॒म् । इति॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- बृ᳓हस्प᳓तिः
+- अकामयत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- स्याम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 1अथाष्टरात्र एकस्तद्विदधाति - बृहस्पतिरित्यादि ॥ गतम् ।
@@ -61,6 +69,13 @@ He saw this rite of eight nights,
 
 सः । ए॒तम् । अ॒ष्ट॒रा॒त्रमित्य॑ष्ट-रा॒त्रम् । अ॒प॒श्य॒त् ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सः᳓
+- एत᳓म् (क्त प्रत्ययस्वरः पा॰ ३.१.३)
+- अपश्यत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -83,6 +98,13 @@ he grasped it,
 <details><summary>पद-पाठः</summary>
 
 तम् । एति॑ । अ॒ह॒र॒त् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓म्
+- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- अहरत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
 
@@ -107,6 +129,12 @@ and sacrificed with it.
 
 तेन॑ । अ॒य॒ज॒त॒ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ते᳓न
+- अयजत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -129,6 +157,14 @@ Then indeed did he become resplendent.
 <details><summary>पद-पाठः</summary>
 
 ततः॑ । वै । सः । ब्र॒ह्म॒व॒र्च॒सीति॑ ब्रह्म-व॒र्च॒सी । अ॒भ॒व॒त् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓तः (निपाता आद्युदात्ताः फि॰ ४.१२)
+- वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- सः᳓
+- अभवत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
 
@@ -153,6 +189,16 @@ He, who knowing thus sacrifices with (the rite) of eight nights, becomes resplen
 
 यः । ए॒वम् । वि॒द्वान् । अ॒ष्ट॒रा॒त्रेणेत्य॑ष्ट-रा॒त्रेण॑ । यज॑ते । ब्र॒ह्म॒व॒र्च॒सीति॑ ब्रह्म-व॒र्च॒सी । ए॒व । भ॒व॒ति॒ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- यः᳓
+- एव᳓म् (एवादीनामन्तः फि॰ ४.१४)
+- विद्वा᳓न्
+- य᳓जते (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; शप् अनुदात्त पा॰ ३.१.४)
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -175,6 +221,11 @@ He, who knowing thus sacrifices with (the rite) of eight nights, becomes resplen
 <details><summary>पद-पाठः</summary>
 
 अ॒ष्ट॒रा॒त्र इति॑ अष्ट-रा॒त्रः । भ॒व॒ति॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -204,6 +255,11 @@ the Gayatri has eight syllables,
 
 अ॒ष्टाक्ष॑रेत्य॑ष्ट-अ॒क्ष॒रा । गा॒य॒त्री ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- गायत्री᳓ (उदात्तयणो हल्पूर्वात् पा॰ ६.१.१७४)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -226,6 +282,11 @@ the Gayatri is splendour;
 <details><summary>पद-पाठः</summary>
 
 गा॒य॒त्री । ब्र॒ह्म॒व॒र्च॒समिति॑ ब्रह्म-व॒र्च॒सम् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- गायत्री᳓ (उदात्तयणो हल्पूर्वात् पा॰ ६.१.१७४)
 </details>
 </details>
 
@@ -250,6 +311,14 @@ verily by the Gayatri he wins splendour.
 
 गा॒य॒त्रि॒या । ए॒व । ब्र॒ह्म॒व॒र्च॒समिति॑ ब्रह्म-व॒र्च॒सम् । अवेति॑ । रु॒न्द्धे॒ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- गायत्रिया᳓
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- रुन्द्धे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -272,6 +341,11 @@ verily by the Gayatri he wins splendour.
 <details><summary>पद-पाठः</summary>
 
 अ॒ष्ट॒रा॒त्र इति॑ अष्ट-रा॒त्रः । भ॒व॒ति॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -301,6 +375,13 @@ the quarters are four,
 
 चत॑स्रः । वै । दिशः॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च᳓तस्रः
+- वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- दि᳓शः (पा॰ ३.२.५९, प्रत्ययस्वरः पा॰ ३.१.३)
+</details>
 </details>
 
 
@@ -325,6 +406,11 @@ the intermediate quarters four;
 
 चत॑स्रः । अ॒वा॒न्त॒र॒दि॒शा इत्या॑वान्तर-दि॒शाः ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च᳓तस्रः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -347,6 +433,14 @@ verily from the quarters he wins splendour [1].
 <details><summary>पद-पाठः</summary>
 
 दि॒ग्भ्यः । ए॒व । ब्र॒ह्म॒व॒र्च॒समिति॑ ब्रह्म-व॒र्च॒सम् । अवेति॑ । रु॒न्द्धे॒ [8] ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- दिग्भ्यः᳓
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- रुन्द्धे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -388,6 +482,11 @@ There is an Agnistoma characterized by the Trivrt (Stoma);
 त्रि॒वृदिति॑ त्रि-वृत् । अ॒ग्नि॒ष्टो॒म इत्य॑ग्नि-स्तो॒मः । भ॒व॒ति॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 6त्रिवृदित्यादि ॥ त्रिवृदग्निष्टोमः प्रथममहर्भवति तेजोवरुद्ध्यै तद्भवति त्रिवृता सहोत्पन्नत्वात् ।
@@ -415,6 +514,14 @@ verily he wins brilliance.
 
 तेजः॑ । ए॒व । अवेति॑ । रु॒न्द्धे॒ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ते᳓जः
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- रुन्द्धे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -437,6 +544,11 @@ There is a Pañcadaśa (Stoma);
 <details><summary>पद-पाठः</summary>
 
 प॒ञ्च॒द॒श इति॑ पञ्च-द॒शः । भ॒व॒ति॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -466,6 +578,14 @@ verily he wins power.
 
 इ॒न्द्रि॒यम् । ए॒व । अवेति॑ । रु॒न्द्धे॒ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इन्द्रिय᳓म्
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- रुन्द्धे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -491,6 +611,11 @@ There is a Saptadaśa (Stoma), for the obtainment of food;
 
 स॒प्त॒द॒श इति॑ सप्त-द॒शः । भ॒व॒ति॒ ।  
 अ॒न्नाद्य॒स्येत्य॑न्न-अद्य॑स्य । अव॑रुद्ध्या॒ इत्यव॑-रु॒द्ध्यै॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -519,6 +644,15 @@ verily also he gains offspring by reason of it.
 <details><summary>पद-पाठः</summary>
 
 अथो॒ इति॑ । प्रेति॑ । ए॒व । तेन॑ । जा॒य॒ते॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓थो (निपाता आद्युदात्ताः फि॰ ४.१२)
+- प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- ते᳓न
+- जायते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -550,6 +684,12 @@ There is an Ekavinśa (Stoma), for support;
 
 ए॒क॒विँ॒श इत्ये॑क-विँ॒शः । भ॒व॒ति॒ । प्रति॑ष्ठित्या॒ इति॒ प्रति॑-स्थि॒त्यै॒ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- प्र᳓ति-स्थित्यै (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -573,6 +713,15 @@ verily also they place radiance in themselves.
 
 अथो॒ इति॑ । रुच॑म् । ए॒व । आ॒त्मन् । द॒ध॒ते॒ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓थो (निपाता आद्युदात्ताः फि॰ ४.१२)
+- रु᳓चम्
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- आत्म᳓न् (उणा॰ ४.१५२ मनिण्, प्रत्ययस्वरः पा॰ ३.१.३)
+- दधते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -595,6 +744,12 @@ There is a Trinava (Stoma), for conquest.
 <details><summary>पद-पाठः</summary>
 
 त्रि॒ण॒व इति॑ त्रि-न॒वः । भ॒व॒ति॒ । विजि॑त्या॒ इति॒ वि-जि॒त्यै॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- वि᳓-जित्यै (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 </details>
 </div>
@@ -620,6 +775,12 @@ There is a Trayastrinśa (Stoma), for support.
 <details><summary>पद-पाठः</summary>
 
 त्र॒य॒स्त्रिँ॒श इति॑ त्रयः-त्रिँ॒शः । भ॒व॒ति॒ । प्रति॑ष्ठित्या॒ इति॒ प्रति॑-स्थि॒त्यै॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- प्र᳓ति-स्थित्यै (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 </details>
 </div>
@@ -653,6 +814,13 @@ There is an Agnistoma with the Pañcadaśa (Stoma), for the gaining of Prajapati
 <details><summary>पद-पाठः</summary>
 
 प॒ञ्च॒विँ॒श इति॑ पञ्च-विँ॒शः । अ॒ग्नि॒ष्टो॒म इत्य॑ग्नि-स्तो॒मः । भ॒व॒ति॒ । प्र॒जाप॑ते॒रिति॑ प्र॒जा-प॒तेः॒ । आप्त्यै॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- प्रजा᳓-पतेः (पत्यावैश्वर्ये पा॰ ६.२.१८)
+- आ᳓प्त्यै (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -721,6 +889,13 @@ There is a Viśvajit Atiratra, with all the Prstha (Stotras), for the winning of
 
 वि॒श्व॒जिदिति॑ विश्व-जित् । सर्व॑पृष्ठ॒ इति॒ सर्व॑-पृ॒ष्ठः॒ । अ॒ति॒रा॒त्र इत्य॑ति-रा॒त्रः । भ॒व॒ति॒  ।     
 सर्व॑स्य । अ॒भिजि॑त्या॒ इत्य॒भि-जि॒त्यै॒ ॥  
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓र्व-पृष्ठः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- स᳓र्वस्य (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

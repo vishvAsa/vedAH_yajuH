@@ -37,6 +37,13 @@ Homage to him in the cleft,
 नमः॑ । इ॒रि॒ण्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- इरिण्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 (अथ चतुर्थकाण्डे पञ्चमप्रपाठके नवमोऽनुवाकः)।  
@@ -65,6 +72,11 @@ and to him in the distance.
 <details><summary>पद-पाठः</summary>
 
 प्र॒प॒थ्या॑येति॑ प्र-प॒थ्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -103,6 +115,13 @@ Homage to him dwelling in the stony,
 नमः॑ । किँ॒शि॒लाय॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- किँशिला᳓य
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 कुत्सिताः क्षुद्राः शिला यत्र प्रदेशे तादृशः शार्वरिस्तः प्रदेशः किंशिलः।  
@@ -129,6 +148,12 @@ and to him in habitable places.
 <details><summary>पद-पाठः</summary>
 
 क्षय॑णाय । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क्ष᳓यणाय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -167,6 +192,13 @@ Homage to him of braided hair,
 नमः॑ । क॒प॒र्दिने॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- कपर्दि᳓ने
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 कपर्दी जटाबन्धवान्।   
@@ -193,6 +225,12 @@ and to him of plain hair.
 <details><summary>पद-पाठः</summary>
 
 पु॒ल॒स्तये॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पुलस्त᳓ये
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -231,6 +269,13 @@ Homage to him who dwelleth in the cowshed,
 नमः॑ । गोष्ठ्या॒येति॒ गो-स्थ्या॒य॒ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- गो᳓-स्थ्याय (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 गवां स्थानं गोष्ठं तत्र भवो गोष्ठ्यः।   
@@ -257,6 +302,12 @@ and to him of the house.
 <details><summary>पद-पाठः</summary>
 
 गृह्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- गृ᳓ह्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -295,6 +346,13 @@ Homage to him of the bed,
 नमः॑ । तल्प्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- त᳓ल्प्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 तल्पे खट्वायां शयानस्तल्प्यः।   
@@ -321,6 +379,12 @@ and to him of the dwelling.
 <details><summary>पद-पाठः</summary>
 
 गेह्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- गे᳓ह्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -359,6 +423,13 @@ Homage to him of the hole,
 नमः॑ । का॒ट्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- काट्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 कुत्सितमटति कण्टकलतादिपूर्णतया दुष्प्रदेशत्वं प्राप्नोतीति दुर्गमोऽरण्यविशेषः काटस्तत्र भवः काट्यः।  
@@ -385,6 +456,11 @@ and to him of the abyss.
 <details><summary>पद-पाठः</summary>
 
 ग॒ह्व॒रे॒ष्ठायेति॑ गह्वरे-स्थाय॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -423,6 +499,13 @@ Homage to him of the lake,
 नमः॑ । ह्र॒द॒य्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- ह्रदय्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 हृदेष्वगाधजलेषु भवो हृदय्यः।  
@@ -450,6 +533,11 @@ and to him of the whirlpool.
 <details><summary>पद-पाठः</summary>
 
 नि॒वे॒ष्प्या॑येति॑ नि-वे॒ष्प्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -489,6 +577,13 @@ Homage to him of the dust,
 नमः॑ । पाँ॒स॒व्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- पाँसव्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 पांसुषुपरमाणुष्ववस्थितः पांसव्यः।   
@@ -515,6 +610,12 @@ and to him of the mist.
 <details><summary>पद-पाठः</summary>
 
 र॒ज॒स्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- रजस्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -553,6 +654,13 @@ Homage to him of the dry,
 नमः॑ । शुष्क्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- शु᳓ष्क्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 शुष्केषु काष्ठेषु भवः शुष्क्यः ।  
@@ -579,6 +687,12 @@ and to him of the green.
 <details><summary>पद-पाठः</summary>
 
 ह॒रि॒त्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- हरित्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -617,6 +731,13 @@ Homage to him of the copse,
 नमः॑ । लोप्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- लो᳓प्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 लुप्यते तृणादिकमस्मिन्नति लोपः कठिणप्रदेशस्तत्र भवो लोप्यः।   
@@ -643,6 +764,12 @@ and to him of the grass.
 <details><summary>पद-पाठः</summary>
 
 उ॒ल॒प्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उलप्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -681,6 +808,13 @@ Homage to him in the earth,
 नमः॑ । ऊ॒र्व्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- ऊर्व्या᳙य (ण्यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 ऊर्व्यां पृथिव्यां भव ऊर्व्यः।   
@@ -707,6 +841,12 @@ and to him in the gully.
 <details><summary>पद-पाठः</summary>
 
 सू॒र्म्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सूर्म्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -745,6 +885,13 @@ Homage to him of the leaf,
 नमः॑ । प॒र्ण्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- पर्ण्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 पर्णेषु पत्रेषु भवः पर्ण्यः।   
@@ -771,6 +918,11 @@ and to him of the leaf-fall.
 <details><summary>पद-पाठः</summary>
 
 प॒र्ण॒श॒द्या॑येति॑ पर्ण-श॒द्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -810,6 +962,12 @@ Homage to him who growleth,
 नमः॑ । अ॒प॒गु॒रमा॑णा॒येत्य॑प-गु॒रमा॑णाय । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अपगुरमाण उद्यतायुधः।   
@@ -836,6 +994,11 @@ and to him who smiteth away.
 <details><summary>पद-पाठः</summary>
 
 अ॒भि॒घ्न॒त इत्य॑भि-घ्न॒ते । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -874,6 +1037,12 @@ Homage to him who draggeth,
 नमः॑ । आ॒क्खि॒द॒त इत्या॑-खि॒द॒ते । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 आक्खिदन्नीषत्खेदयन्।
@@ -900,6 +1069,11 @@ and to him who repelleth.
 <details><summary>पद-पाठः</summary>
 
 प्र॒क्खि॒द॒त इति॑ प्र-खि॒द॒ते । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -930,6 +1104,15 @@ Homage to you, sparkling hearts of the gods.
 नमः॑ । वः॒ । कि॒रि॒केभ्यः॑ । दे॒वाना॑म् । हृद॑येभ्यः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- किरिके᳓भ्यः
+- देवा᳓नाम् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- हृ᳓दयेभ्यः (उशीरादिः आद्युदात्तः फि॰ ३.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 किरन्ति भक्तेभ्यो धनानिति किरिका उदारा रुद्रावताराः ते च देवानां हृदयभूताः सर्वदेवप्रिय त्वात्तादृशेभ्यो वो युष्मभ्यं नमः।  
@@ -956,6 +1139,11 @@ Homage to the destroyed.
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । वि॒क्षी॒ण॒केभ्य॒ इति॑ वि-क्षी॒ण॒केभ्यः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -986,6 +1174,11 @@ Homage to the intelligent.
 नमः॑ । वि॒चि॒न्व॒त्केभ्य॒ इति॑ वि-चि॒न्व॒त्केभ्यः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 विचिन्वन्त्वपेक्षितमर्थं संपादयन्तीति विचिन्वत्काः।   
@@ -1014,6 +1207,11 @@ Homage to the unconquerable.
 नमः॑ । आ॒नि॒र्ह॒तेभ्य॒ इत्या॑निः-ह॒तेभ्यः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 आसमन्तान्निःशेषेण हतं पापं यैस्त आनिर्हताः।   
@@ -1040,6 +1238,11 @@ Homage to the destroyers.
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । आ॒मी॒व॒त्केभ्य॒ इत्या॑-मी॒व॒त्केभ्यः॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>

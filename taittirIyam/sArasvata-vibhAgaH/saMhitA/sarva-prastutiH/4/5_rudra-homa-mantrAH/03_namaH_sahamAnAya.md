@@ -43,6 +43,14 @@ Homage to the strong, the piercing, to the lord of assailers homage!
 नमः॑ । सह॑मानाय । नि॒व्या॒धिन॒ इति॑ नि-व्या॒धिने॑ । आ॒व्या॒धिनी॑ना॒मित्या॑-व्या॒धिनी॑नाम् । पत॑ये । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- स᳓हमानाय (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 तत्र प्रथमं यजुराह- नमः सहमानायेति । सहमानो विरोधिनोऽभिभवन् । नितरां विरोधिनो
@@ -73,6 +81,15 @@ Homage to the leader, the holder of the quiver, to the lord of thieves homage!
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । क॒कु॒भाय॑ । नि॒ष॒ङ्गिण॒ इति॑ नि-स॒ङ्गिने॑ । स्ते॒नाना॑म् । पत॑ये । नमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- ककुभा᳓य
+- स्तेना᳓नाम्
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -118,6 +135,14 @@ Homage to the holder of the quiver, to the owner of the quiver, to the lord of r
 नमः॑ । नि॒ष॒ङ्गिण॒ इति॑ नि-स॒ङ्गिने॑ । इ॒षु॒धि॒मत॒ इती॑षुधि-मते॑ । तस्क॑राणाम् । पत॑ये । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- त᳓स्कराणाम्
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ तृतीयं यजुराह— नमो निषङ्गिण इति।  
@@ -160,6 +185,15 @@ homage to the lord of stealthy pilferers!
 नमः॑ । वञ्च॑ते । प॒रि॒वञ्च॑त॒ इति॑ परि-वञ्च॑ते । स्ता॒यू॒नाम् । पत॑ये । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- व᳓ञ्चते (शतृ पा॰ ३.१.४ / ६.१.१९७)
+- स्तायूना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 अथ चतुर्थं यजुराह— नमो वञ्चत इति।  
@@ -199,6 +233,14 @@ Homage to the glider, to the wanderer around, to the lord of the forests homage!
 नमः॑ । नि॒चे॒रव॒ इति॑ नि-चे॒रवे॑ । प॒रि॒च॒रायेति॑ परि-च॒राय॑ । अर॑ण्यानाम् । पत॑ये । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- अ᳓रण्यानाम् (उशीरादिः आद्युदात्तः फि॰ ३.१८)
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ पञ्चमं यजुराह— नमो निचेरव इति।  
@@ -233,6 +275,15 @@ Homage to the bolt-armed destructive ones, to the lord of pilferers homage!
 नमः॑ । सृ॒का॒विभ्य॒ इति॑ सृका॒वि-भ्यः॒ । जिघाँ॑सद्भ्य॒ इति॒ जिघाँ॑सत्-भ्यः॒ । मु॒ष्ण॒ताम् । पत॑ये । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- जि᳓घाँसत्-भ्यः
+- मुष्णता᳓म्
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ षष्ठं यजुराह—  २१२१  
@@ -265,6 +316,15 @@ Homage to the bearers of the sword, the night wanderers, to the lord of cut-purs
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । अ॒सि॒मद्भ्य॒ इत्य॑सि॒मत्-भ्यः॒ । नक्त॑म् । चर॑द्भ्य॒ इति॒ चर॑त्-भ्यः॒ । प्र॒कृ॒न्ताना॒मिति॑ प्र-कृ॒न्ताना॑म् । पत॑ये । नमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- न᳓क्तम् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- च᳓रत्-भ्यः
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -303,6 +363,15 @@ Homage to the turbaned wanderer on the mountains, to the lord of pluckers homage
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 नमः॑। उ॒ष्णी॒षिणे॑। गि॒रि॒च॒रायेति॑ गिरिऽच॒राय॑। कु॒लु॒ञ्चाना॑म्। पत॑ये। नमः॑।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- उष्णीषि᳓णे
+- कुलुञ्चा᳓नाम्
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
 </details>
 
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
@@ -358,6 +427,14 @@ Homage to you, bearers of arrows, and to you, bowmen, homage!
 नमः॑ । इषु॑मद्भ्य॒ इतीषु॑मत्-भ्यः॒ । ध॒न्वा॒विभ्य॒ इति॑ धन्वा॒वि-भ्यः॒ । च॒ । वः॒ । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ नवमं यजुराह– नम इषुमद्भ्य इति।  
@@ -390,6 +467,14 @@ Homage to you that string (the bow), and to you that place (on the arrow), homag
 नमः॑ । आ॒त॒न्वा॒नेभ्य॒ इत्या॑-त॒न्वा॒नेभ्यः॑ । प्र॒ति॒दधा॑नेभ्य॒ इति॑ प्रति-दधा॑नेभ्यः । च॒ । वः॒ । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ दशमं यजुराह— नम आतन्वानेभ्य इति।  
@@ -418,6 +503,14 @@ Homage to you that bend (the bow), and to you that let go (the arrow) homage!
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । आ॒यच्छ॑द्भ्य॒ इत्या॒यच्छ॑त्-भ्यः॒ । वि॒सृ॒जद्भ्य॒ इति॑ विसृ॒जत्-भ्यः॒ । च॒ । वः॒ । नमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -450,6 +543,15 @@ Homage to you that hurl, and to you that pierce homage!
 नमः॑ । अस्य॑द्भ्य॒ इत्यस्य॑त्-भ्यः॒ । विध्य॑द्भ्य॒ इति॒ विध्य॑त्-भ्यः॒ । च॒ । वः॒ । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- वि᳓ध्यत्-भ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ द्वादशं यजुराह— नमोऽस्यद्भ्य इति।  
@@ -480,6 +582,16 @@ Homage to you that art seated, and to you that lie homage!
 नमः॑ । आसी॑नेभ्यः । शया॑नेभ्यः । च॒ । वः॒ । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- आ᳓सीनेभ्यः
+- श᳓यानेभ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ त्रयोदशयजुरारभ्य सप्तदशयजुःपर्यन्तानि स्पष्टार्थानि यजूंष्याह-नम आसीनेभ्य इति।  
@@ -507,6 +619,16 @@ Homage to you that sleep, and to you that wake homage!
 
 नमः॑ । स्व॒पद्भ्य॒ इति॑ स्व॒पत्-भ्यः॒ । जाग्र॑द्भ्य॒ इति॒ जाग्र॑त्-भ्यः॒ । च॒ । वः॒ । नमः॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- स्वप᳓त्-भ्यः
+- जा᳓ग्रत्-भ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १४ नमस्</summary>
@@ -529,6 +651,16 @@ Homage to you that stand, and to you that run homage!
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । तिष्ठ॑द्भ्य॒ इति॒ तिष्ठ॑त्-भ्यः॒ । धाव॑द्भ्य॒ इति॒ धाव॑त्-भ्यः॒ । च॒ । वः॒ । नमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- ति᳓ष्ठत्-भ्यः
+- धा᳓वत्-भ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
 </details>
 </details>
 
@@ -553,6 +685,16 @@ Homage to you assemblies, and to you, lords of assemblies, homage!
 
 नमः॑ । स॒भाभ्यः॑ । स॒भाप॑तिभ्य॒ इति॑ स॒भाप॑ति-भ्यः॒ । च॒ । वः॒ । नमः॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- सभा᳓भ्यः
+- सभा᳓पति-भ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १६ नमो</summary>
@@ -575,5 +717,14 @@ Homage to you horses, and to you, lords of horses, homage!
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । अश्वे॑भ्यः । अश्व॑पतिभ्य॒ इत्यश्व॑पति-भ्यः॒ । च॒ । वः॒ । नमः॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- अ᳓श्वेभ्यः (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
 </details>
 </details>

@@ -139,9 +139,37 @@ tvám ← tvám (pronoun)
 आ । सि॒ञ्च॒स्व॒ । ज॒ठरे॑ । मध्वः॑ । ऊ॒र्मिम् । त्वम् । राजा॑ । अ॒सि॒ । प्र॒ऽदिवः॑ । सु॒ताना॑म् ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मरु᳓त्वान् (मतुप् प्रत्ययस्वरः पा॰ ३.१.३)
+- इन्द्र (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- वृषभः᳓
+- र᳓णाय
+- पि᳓ब (शप् अनुदात्त पा॰ ३.१.४)
+- सो᳓मम् (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- अनु-स्वध᳓म् (समासस्य पा॰ ६.१.२२३)
+- म᳓दाय
+- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- सिञ्चस्व (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- जठ᳓रे
+- म᳓ध्वः (नब्विषयस्यानिसन्तस्य फि॰ २.३)
+- ऊर्मि᳓म्
+- त्व᳓म्
+- रा᳓जा (उणा॰ १.१५४ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- प्र-दि᳓वः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- सुता᳓नाम् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 म॒रुत्वा॑न्। इ॒न्द्र॒। वृष॒भः। रणा॑य॒। पिब॑। सोम॑म्। अ॒नुष्व॒धम्। अ॒नुस्व॒धमित्य॑नु॒। स्व॒धम्। मदा॑य। आ। सि॒ञ्च॒स्व॒। ज॒ठरे॑। मध्वःः॑। ऊ॒र्मिम्। त्वम्।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- स्वध᳓म्
+- म᳓ध्वःः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
@@ -469,12 +497,13 @@ __________
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
-
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपयाम᳓-गृहीतो ऽसि।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -501,7 +530,7 @@ ________________
 
 उपयामगृहीतोसीति व्याख्यातम् । 'इयं वा उपयामः' तयैव गृहीतोसीति ।
 </details>
-
+</details>
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -524,6 +553,13 @@ to Indra with the Maruts thee!
 <details><summary>पद-पाठः</summary>
 
 इन्द्रा॑य । त्वा॒ । म॒रुत्व॑ते ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- मरु᳓त्वते (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 </details>
 </details>
 
@@ -556,6 +592,16 @@ This is thy birthplace; to Indra with the Maruts thee!
 <details><summary>पद-पाठः</summary>
 
 ए॒षः । ते॒ । योनिः॑ । इन्द्रा॑य । त्वा॒ । म॒रुत्व॑ते ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एषः᳓
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- यो᳓निः
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- मरु᳓त्वते (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 </details>
 </details>
 </div>

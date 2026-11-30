@@ -37,6 +37,11 @@ Homage to you that wound,
 नमः॑ । आ॒व्या॒धिनी॑भ्य॒ इत्या॑-व्या॒धिनी॑भ्यः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 २१२२ (अथ चतुर्थाष्टके पञ्चमप्रपाठके चतुर्थोऽनुवाकः)।  
@@ -66,6 +71,13 @@ and to you that pierce homage!
 <details><summary>पद-पाठः</summary>
 
 वि॒विध्य॑न्तीभ्य॒ इति॑ वि-विध्य॑न्तीभ्यः । च॒ । वः॒ । नमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -106,6 +118,16 @@ Homage to you that are in bands, and to you that are destructive homage!
 नमः॑ । उग॑णाभ्यः । तृँ॒ह॒तीभ्यः॑ । च॒ । वः॒ । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- उ᳓गणाभ्यः
+- तृँहती᳓भ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ द्वितीयं यजुराह— नम उगणाभ्य इति।  
@@ -143,6 +165,16 @@ Homage to you sharpers, and to you, lords of sharpers, homage!
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । गृ॒त्सेभ्यः॑ । गृ॒त्सप॑तिभ्य॒ इति॑ गृ॒त्सप॑ति-भ्यः॒ । च॒ । वः॒ । नमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- गृत्से᳓भ्यः
+- गृत्स᳓पति-भ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -185,6 +217,16 @@ Homage to you hosts, and to you, lord of hosts, homage!
 नमः॑ । व्राते॑भ्यः । व्रात॑पतिभ्य॒ इति॒ व्रात॑पति-भ्यः॒ । च॒ । वः॒ । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- व्रा᳓तेभ्यः
+- व्रा᳓तपति-भ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ चतुर्थं यजुराह— नमो व्रातेभ्य इति।  
@@ -223,6 +265,16 @@ Homage to you troops, and to you, lords of troops, homage!
 
 नमः॑ । ग॒णेभ्यः॑ । ग॒णप॑तिभ्य॒ इति॑ ग॒णप॑ति-भ्यः॒ । च॒ । वः॒ । नमः॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- गणे᳓भ्यः
+- गण᳓पति-भ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
+</details>
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -255,6 +307,12 @@ Homage to you of misshapen form,
 नमः॑ । विरू॑पेभ्य॒ इति॒ वि-रू॒पे॒भ्यः॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- वि᳓-रूपेभ्यः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ पञ्चमं यजुराह— नमो विरूपेभ्य इति।  
@@ -282,6 +340,14 @@ and to you of all forms homage!
 <details><summary>पद-पाठः</summary>
 
 वि॒श्वरू॑पेभ्य॒ इति॑ वि॒श्व-रू॒पे॒भ्यः॒ । च॒ । वः॒ । नमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- विश्व᳓-रूपेभ्यः (बहुव्रीहौ विश्वं संज्ञायाम् पा॰ ६.२.१०६)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -322,6 +388,16 @@ Homage to you that are great, and to you that are small homage!
 नमः॑ । म॒हद्भ्य॒ इति॑ म॒हत्-भ्यः॒ । क्षु॒ल्ल॒केभ्यः॑ । च॒ । वः॒ । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- मह᳓त्-भ्यः
+- क्षुल्लके᳓भ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ ....... +++(अत्र षष्टं यजुर् इत्यादिः टीकाभागः न  लब्धः )+++
@@ -358,6 +434,16 @@ Homage to you that have chariots, and to you that are chariotless homage!
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । र॒थिभ्य॒ इति॑ र॒थि-भ्यः॒ । अ॒र॒थेभ्यः॑ । च॒ । वः॒ । नमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- रथि᳓-भ्यः
+- अरथे᳓भ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -398,6 +484,21 @@ Homage to you chariots, and to you, lords of chariots, homage! Homage to you hos
 
 नमः॑ । रथे॑भ्यः । रथ॑पतिभ्य॒ इति॒ रथ॑पति-भ्यः॒ । च॒ । वः॒ । नमः॑ । नमः॑ । सेना॑भ्यः । से॒ना॒निभ्य॒ इति॑ सेना॒नि-भ्यः॒ । च॒ । वः॒ । नमः॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- र᳓थेभ्यः
+- र᳓थपति-भ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
+- न᳓मः
+- से᳓नाभ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
+</details>
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -430,6 +531,15 @@ Homage to you, doorkeepers, and to you, charioteers, homage!
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । क्ष॒त्तृभ्य॒ इति॑ क्ष॒त्तृ-भ्यः॒ । स॒ङ्ग्र॒ही॒तृभ्य॒ इति॑ सङ्ग्रही॒तृ-भ्यः॒ । च॒ । वः॒ । नमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- क्षत्तृ᳓-भ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
 </details>
 </details>
 
@@ -464,6 +574,15 @@ Homage to you, carpenters, and to you, makers of chariots, homage!
 
 नमः॑ । तक्ष॑भ्य॒ इति॒ तक्ष॑-भ्यः॒ । र॒थ॒का॒रेभ्य॒ इति॑ रथ-का॒रेभ्यः॑ । च॒ । वः॒ । नमः॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- त᳓क्ष-भ्यः (उणा॰ १.१५४ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
+</details>
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -496,6 +615,16 @@ Homage to you, potters, and to you, smiths, homage!
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । कुला॑लेभ्यः । क॒र्मारे॑भ्यः । च॒ । वः॒ । नमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- कु᳓लालेभ्यः
+- कर्मा᳓रेभ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -534,6 +663,12 @@ Homage to you, Puñjistas,
 नमः॑ । पु॒ञ्जिष्टे॑भ्यः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- पुञ्जि᳓ष्टेभ्यः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 पक्षिपुञ्जानां धातकाः पुञ्जिष्टाः।   
@@ -560,6 +695,14 @@ and to you, Nisadas, homage!
 <details><summary>पद-पाठः</summary>
 
 नि॒षा॒देभ्यः॑ । च॒ । वः॒ । नमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- निषादे᳓भ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -601,6 +744,14 @@ Homage to you, makers of arrows, and to you, makers of bows, homage!
 
 नमः॑ । इ॒षु॒कृद्भ्य॒ इती॑षु॒कृत्-भ्यः॒ । ध॒न्व॒कृद्भ्य॒ इति॑ धन्व॒कृत्-द्भ्यः॒ । च॒ । वः॒ । नमः॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
+</details>
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -633,6 +784,15 @@ Homage to you, hunters, and to you, dog-leaders, homage!
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । मृ॒ग॒युभ्य॒ इति॑ मृग॒यु-भ्यः॒ । श्व॒निभ्य॒ इति॑ श्व॒नि-भ्यः॒ । च॒ । वः॒ । नमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- श्वनि᳓-भ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
 </details>
 </details>
 
@@ -668,6 +828,16 @@ Homage to you dogs, and to you, lords of dogs, homage!
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । श्वभ्य॒ इति॒ श्व-भ्यः॒ । श्वप॑तिभ्य॒ इति॒ श्वप॑ति-भ्यः॒ । च॒ । वः॒ । नमः॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- श्व᳓-भ्यः
+- श्व᳓पति-भ्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>

@@ -126,23 +126,69 @@ After causing one sacrifice and taking (fee) from him, he should read thrice his
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/brAhmaNam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/vara-prashaMsA.md">
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/Rk/vishvAsa-prastutiH/3/05_07/02_varo_daxiNA_vareNaiva.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+व᳓रो द᳓क्षिणा ।  
+व᳓रेणैव᳓ व᳓रँ स्पृणोति ।  
+आत्मा᳓ हि᳓ व᳓रः ।
+</details>
+</div>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/Rk/sarvASh_TIkAH/3/05_07/02_varo_daxiNA_vareNaiva.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>Gemini 3.8 Flash</summary>
 
-व᳓रो+++(=महार्हो गौरिव)+++ द᳓क्षिणा। व᳓रेणैव᳓ व᳓रँ+++(=श्रेष्ठं)+++ **स्पृणोति**+++(=प्रीणाति)+++।  
-आत्मा᳓ हि᳓ व᳓रः +++(अत आत्मैव दत्तः)+++ । 
+The choice gift is the sacrificial gift; by the choice gift he preserves his choice self, for the self is the choice gift.
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>मूलम् - तैत्तिरीय-काठकम्</summary>
+
+वरो॒ दक्षि॑णा ।  
+वरे॑णै॒व वरँ॑ स्पृणोति ।  
+आ॒त्मा हि वरः॑ ।
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
+
+वरो॒ दक्षि॑णा॒ वरे॑णै॒व वरँ॑ स्पृणोत्या॒त्मा हि वरः॑ । (21) ॥ 18 ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+व᳓रः । द᳓क्षिणा । व᳓रेण । एव᳓ । व᳓रम् । स्पृणोति । आत्मा᳓ । हि᳓ । व᳓रः ।
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+10वर इति ॥ वरिष्ठं द्रव्यं गवादि, तेन वरेण वरं आत्मानमेव स्पृणोति प्रीणयति ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+चयनस्य दक्षिणां विधत्ते ।  
+वरो दक्षिणा ।  
+वरेणैव वरं स्पृणोति ।  
+आत्मा हि वरः, इति ।  
+वर-शब्देन गौरभिधीयते ' गौर्वै वरः ' इत्य् आपस्तम्बेनाभिधानात् ।  
+' सा हि वरः ' इति श्रुतेश् च ।  
+एवं सति श्रेष्ठेनैव दक्षिणा-द्रव्येण श्रेष्ठं प्रीणयति ।  
+श्रेष्ठ आत्मा सर्वस्य भोग्यस्य तच्-छेषत्वात् ।  
+ततः स्वात्मानम् एव प्रीणयतीत्य् उक्तं भवति ।  
+पक्षान्तरम् आह ।
+</details>
 
 <details><summary>त्रिभुवनः</summary>
 
 The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātman) by the vara (cow); for Ātman is the vara.
 </details>
 
-<details><summary>भट्टभास्कर-टीका</summary>
+<details><summary>भट्टभास्कर-टीका (आरण्यकम्)</summary>
 
 वरो गौः । वरेणैव वरं स्पृणोति प्रीणयति । आत्मा हि वरः ॥
+</details>
+
+<details><summary>सायण-टीका (आरण्यकी)</summary>
+
+पूर्ववद्व्याख्येयम् ॥
 </details>
 </details>
 </div>

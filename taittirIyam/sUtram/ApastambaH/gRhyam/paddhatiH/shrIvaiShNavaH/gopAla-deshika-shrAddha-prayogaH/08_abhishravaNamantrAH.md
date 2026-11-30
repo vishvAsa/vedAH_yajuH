@@ -71,22 +71,20 @@ Original R^ivedic version is often termed the kAshmIra-pATha because it appears 
 
 </details>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 य᳓त् त्वा [10] क्रुद्धᳶ᳓ **परोव᳓प**+++(=उद्वासितवान् अस्मि)+++,  
 मन्यु᳓ना य᳓द् अ᳓वर्त्या ।    
 सुक᳓ल्पम् अग्ने त᳓त् त᳓व,  
 +++(यतः पुनराधाने)+++ पु᳓नस् **त्वो᳓द्दीपयामसि**  ॥
-
 </details>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 य᳓त् ते मन्यु᳓-परोप्तस्य  
 पृथिवी᳓म् अ᳓नु **दध्वसे᳓**+++(←ध्वस्)+++ ।  
 आदित्या᳓ वि᳓श्वे त᳓द् देवा᳓  
 व᳓सवश् च **समा᳓भरन्न्**  ॥
-
 </details>
 </details>
 </div>  

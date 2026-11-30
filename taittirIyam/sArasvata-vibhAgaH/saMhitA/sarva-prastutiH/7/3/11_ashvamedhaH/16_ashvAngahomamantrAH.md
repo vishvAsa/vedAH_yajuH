@@ -38,6 +38,11 @@ To the teeth hail!
 द॒द्भ्य इति॑ दत्-भ्यः । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 'पद्दन्' इत्यादिना दद्भावः, 'ऊडिदम्' इत्यादिना विभक्तेरुदात्तत्वम् ।
@@ -64,6 +69,11 @@ To the jaws hail!
 <details><summary>पद-पाठः</summary>
 
 हनू॑भ्या॒मिति॒ हनु॑-भ्या॒म् । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -93,6 +103,12 @@ To the lips hail!
 
 ओष्ठा॑भ्याम् । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ओ᳓ष्ठाभ्याम् (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -115,6 +131,12 @@ To the mouth hail!
 <details><summary>पद-पाठः</summary>
 
 मुखा॑य । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मु᳓खाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -139,6 +161,12 @@ To the nostrils hail!
 
 नासि॑काभ्याम् । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ना᳓सिकाभ्याम्
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -161,6 +189,12 @@ To the eyes hail!
 <details><summary>पद-पाठः</summary>
 
 अ॒क्षीभ्या॑म् । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अक्षी᳓भ्याम्
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -190,6 +224,12 @@ To the ears hail!
 
 कर्णा॑भ्याम् । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क᳓र्णाभ्याम् (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -212,6 +252,15 @@ The eyelashes above the lower eyelashes-(to them) hail!
 <details><summary>पद-पाठः</summary>
 
 पा॒रे । इ॒क्षवः॑ । अ॒वा॒र्ये॑भ्यः । पक्ष्म॑भ्य॒ इति॒ पक्ष्म॑-भ्यः॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पारे᳓
+- इक्ष᳓वः
+- अवार्ये᳙भ्यः (ण्यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- प᳓क्ष्म-भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -242,6 +291,15 @@ The eyelashes below the upper eyelashes-(to them) hail!,
 अ॒वा॒रे । इ॒क्षवः॑ । पा॒र्ये॑भ्यः । पक्ष्म॑भ्य॒ इति॒ पक्ष्म॑-भ्यः॒ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अवारे᳓
+- इक्ष᳓वः
+- पार्ये᳙भ्यः (ण्यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- प᳓क्ष्म-भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 इक्षवः अक्षिरोमाणि पारे अक्ष्युपरिपुटे ये इक्षवः ते अवार्येऽभ्यः अधराक्षिपुटस्थेभ्यः पक्ष्मरोमभ्यः प्रवर्तन्ते तदर्थं तानि वा अपेक्ष्येत्यर्थ्यः ।
@@ -270,6 +328,12 @@ To the head hail!
 शी॒र्ष्णे । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शीर्ष्णे᳓
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 तेभ्यः स्वाहेति ।
@@ -296,6 +360,12 @@ To the brows hail!
 <details><summary>पद-पाठः</summary>
 
 भ्रू॒भ्याम् । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भ्रूभ्या᳓म्
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -331,6 +401,12 @@ To the forehead hail!
 
 ल॒लाटा॑य । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- लला᳓टाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -353,6 +429,12 @@ To the (upper part of the) head hail!
 <details><summary>पद-पाठः</summary>
 
 मू॒र्ध्ने । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मूर्ध्ने᳓
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -385,6 +467,12 @@ To the brain hail!
 म॒स्तिष्का॑य । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मस्ति᳓ष्काय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 मस्तिष्काय शिरोमांसाय ।
@@ -412,6 +500,12 @@ To the hairs hail!
 
 केशे॑भ्यः । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- के᳓शेभ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -434,6 +528,12 @@ To the part that bears (the yoke) hail!
 <details><summary>पद-पाठः</summary>
 
 वहा॑य । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓हाय (वृषादीनां च पा॰ ६.१.२०३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -464,6 +564,12 @@ To the cervical vertebrae hail!
 ग्री॒वाभ्यः॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ग्रीवा᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 ग्रीवाभ्यः धमनीभ्यः ।
@@ -491,6 +597,12 @@ To the neck bones hail!
 
 स्क॒न्धेभ्यः॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्कन्धे᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -513,6 +625,12 @@ To the spinal column hail!
 <details><summary>पद-पाठः</summary>
 
 कीक॑साभ्यः । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- की᳓कसाभ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -543,6 +661,12 @@ To the vertical column hail!
 पृ॒ष्टीभ्य॒ इति॑ पृ॒ष्टि-भ्यः॒ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पृष्टि᳓-भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 पृष्टीभ्यः हस्तयोरुपरि पृष्ठवंशस्योभयतः स्थितानि अस्थीनि पृष्टयः । सांहितिकं दीर्घत्वं छान्दसम् ।
@@ -569,6 +693,12 @@ To the flank hail!
 <details><summary>पद-पाठः</summary>
 
 पा॒ज॒स्या॑य । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पाजस्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -598,6 +728,12 @@ To the sides hail! [1]
 
 पा॒र्श्वाभ्या॑म् । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पार्श्वा᳓भ्याम्
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -623,6 +759,12 @@ To the shoulders hail!
 
 अँसा॑भ्याम् । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अँ᳓साभ्याम् (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -645,6 +787,11 @@ To the upper forefeet hail!
 <details><summary>पद-पाठः</summary>
 
 दो॒षभ्या॒मिति॑ दो॒ष-भ्या॒म् । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -676,6 +823,11 @@ To the lower forefeet hail!
 
 बा॒हुभ्या॒मिति॑ बा॒हु-भ्या॒म् । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -698,6 +850,12 @@ To the legs hail!
 <details><summary>पद-पाठः</summary>
 
 जङ्घा॑भ्याम् । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ज᳓ङ्घाभ्याम्
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -727,6 +885,11 @@ To the hips hail!
 
 श्रोणी॑भ्या॒मिति॒ श्रोणि॑-भ्या॒म् । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -749,6 +912,11 @@ To the thighs hail!
 <details><summary>पद-पाठः</summary>
 
 ऊ॒रुभ्या॒मित्यू॒रु-भ्या॒म् । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -773,6 +941,11 @@ To the knees hail!
 
 अ॒ष्ठी॒वद्भ्या॒मित्य॑ष्ठी॒वत्-भ्या॒म् । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -795,6 +968,12 @@ To the legs hail!
 <details><summary>पद-पाठः</summary>
 
 जङ्घा॑भ्याम् । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ज᳓ङ्घाभ्याम्
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -825,6 +1004,12 @@ To the buttocks hail!
 भ॒सदे॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भस᳓दे
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 भसदे अपानप्रदेशाय । शिखण्डेम्यः चूडेभ्यः ।
@@ -852,6 +1037,12 @@ To the mane hail!
 
 शि॒ख॒ण्डेभ्यः॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शिखण्डे᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -874,6 +1065,11 @@ To the tail hail!
 <details><summary>पद-पाठः</summary>
 
 वा॒ल॒धाना॒येति॑ वाल-धाना॑य । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -904,6 +1100,12 @@ To the testicles hail
 आ॒ण्डाभ्या॑म् । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आण्डा᳓भ्याम्
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 अण्डाभ्याम् ।
@@ -931,6 +1133,12 @@ To the member hail!
 
 शेपा॑य । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शे᳓पाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -953,6 +1161,12 @@ To the seed hail!
 <details><summary>पद-पाठः</summary>
 
 रेत॑से । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- रे᳓तसे
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -977,6 +1191,11 @@ To offspring hail!
 
 प्र॒जाभ्य॒ इति॑ प्र-जाभ्यः॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -999,6 +1218,11 @@ To begetting hail!
 <details><summary>पद-पाठः</summary>
 
 प्र॒जन॑ना॒येति॑ प्र-जन॑नाय । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1027,6 +1251,11 @@ To the feet hail!
 <details><summary>पद-पाठः</summary>
 
 प॒द्भ्य इति॑ पत्-भ्यः । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1058,6 +1287,12 @@ To the hoofs hail!
 
 श॒फेभ्यः॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शफे᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1080,6 +1315,12 @@ To the hairs (of the body) hail!
 <details><summary>पद-पाठः</summary>
 
 लोम॑भ्य॒ इति॒ लोम॑-भ्यः॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- लो᳓म-भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -1104,6 +1345,12 @@ To the skin hail!
 
 त्व॒चे । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त्वचे᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1126,6 +1373,12 @@ To the blood hail!
 <details><summary>पद-पाठः</summary>
 
 लोहि॑ताय । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- लो᳓हिताय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -1150,6 +1403,12 @@ To the flesh hail!
 
 माँ॒साय॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- माँसा᳓य
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1172,6 +1431,12 @@ To the sinews hail!
 <details><summary>पद-पाठः</summary>
 
 स्नाव॑भ्य॒ इति॒ स्नाव॑-भ्यः॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्ना᳓व-भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -1196,6 +1461,11 @@ To the bones hail!
 
 अ॒स्थभ्य॒ इत्य॒स्थ-भ्यः॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1218,6 +1488,12 @@ To the marrow hail!
 <details><summary>पद-पाठः</summary>
 
 म॒ज्जभ्य॒ इति॑ म॒ज्ज-भ्यः॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मज्ज᳓-भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -1242,6 +1518,12 @@ To the limbs hail!
 
 अङ्गे॑भ्यः । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓ङ्गेभ्यः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1265,6 +1547,12 @@ To the trunk hail!
 
 आ॒त्मने॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आत्म᳓ने (उणा॰ ४.१५२ मनिण्, प्रत्ययस्वरः पा॰ ३.१.३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1287,5 +1575,11 @@ To all hail!
 <details><summary>पद-पाठः</summary>
 
 सर्व॑स्मै । स्वाहा॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓र्वस्मै (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>

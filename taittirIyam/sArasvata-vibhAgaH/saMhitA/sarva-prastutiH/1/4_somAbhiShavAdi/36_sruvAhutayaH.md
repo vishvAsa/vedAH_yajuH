@@ -39,6 +39,11 @@ Hail! for Prayāsa,
 प्र॒या॒सायेति॑ प्र-या॒साय॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 प्रयासः प्रकृष्टो यासः क्रिया यागादिः ।
@@ -70,6 +75,11 @@ Hail! for Āyāsa!
 <details><summary>पद-पाठः</summary>
 
 आ॒या॒सायेत्या॑-या॒साय॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -105,6 +115,11 @@ Hail! for Viyāsa,
 वि॒या॒सायेति॑ वि-या॒साय॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 वियासः विविधो व्यापारः हसितकण्डूयितादिः ।
@@ -136,6 +151,11 @@ Hail! for Saṃyāsa!
 <details><summary>पद-पाठः</summary>
 
 सय्ँ॒या॒सायेति॑ सम्-या॒साय॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -171,6 +191,11 @@ Hail! for Udyāsa,
 उ॒द्या॒सायेत्यु॑त्-या॒साय॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 उद्यासः उद्भूतो व्यापारः महाभूतविकारादिः ।
@@ -202,6 +227,11 @@ Hail! for Avayāsa!
 <details><summary>पद-पाठः</summary>
 
 अ॒व॒या॒सायेत्य॑व-या॒साय॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -237,6 +267,12 @@ Hail! for Śuce!
 शु॒चे । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शुचे᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 शुक् शोचयितृस्वभावं दुःखात्मकं कर्म ।
@@ -268,6 +304,12 @@ Hail! for Śoka!
 <details><summary>पद-पाठः</summary>
 
 शोका॑य । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शो᳓काय (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -303,6 +345,12 @@ Hail! for Tapyatva,
 त॒प्य॒त्वै । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- तप्यत्वै᳓
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 तप्यतुः तापहेतुः अनिष्टाचरणम् । तपतेरौणादिकोतुच्प्रत्ययः, यकारोपजनश्छान्दसः, 'उदात्तयणः ' इति विभक्तेरुदात्तत्वम् ।
@@ -334,6 +382,12 @@ Hail! for Tapat!
 <details><summary>पद-पाठः</summary>
 
 तप॑ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓पते (शतृ पा॰ ३.१.४ / ६.१.१९७)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -369,6 +423,11 @@ Hail! for the (sin of) killing of the Brāhmaṇas,
 ब्र॒ह्म॒ह॒त्याया॒ इति॑ ब्रह्म-ह॒त्यायै॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 ब्रह्महत्या ग्रहणं महापातकानामुपलक्षणम् ।
@@ -395,6 +454,12 @@ Hail! for all.
 <details><summary>पद-पाठः</summary>
 
 सर्व॑स्मै । स्वाहा॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓र्वस्मै (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>Keith</summary>

@@ -37,6 +37,11 @@ To the plants hail!
 ओष॑धीभ्य॒ इत्योष॑धि-भ्यः॒ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 ओषधीभ्यः फलपाकावसानाभ्यः ।
@@ -66,6 +71,12 @@ To the roots hail!
 
 मूले॑भ्यः । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मू᳓लेभ्यः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -88,6 +99,12 @@ To the panicles hail!
 <details><summary>पद-पाठः</summary>
 
 तूले॑भ्यः । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- तू᳓लेभ्यः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -117,6 +134,12 @@ To the joints hail!
 
 काण्डे॑भ्यः । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- का᳓ण्डेभ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -139,6 +162,12 @@ To the twigs hail!
 <details><summary>पद-पाठः</summary>
 
 वल्‌शे॑भ्यः । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓ल्शेभ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -168,6 +197,12 @@ To the flowers hail!
 
 पुष्पे॑भ्यः । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पु᳓ष्पेभ्यः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -191,6 +226,12 @@ To the fruits hail!
 
 फले॑भ्यः । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- फ᳓लेभ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -213,6 +254,12 @@ To those that are used hail!
 <details><summary>पद-पाठः</summary>
 
 गृ॒ही॒तेभ्यः॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- गृहीते᳓भ्यः (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -243,6 +290,12 @@ To those that are not used hail!
 अगृ॑हीतेभ्यः । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓गृहीतेभ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 अगृहीतेभ्यः स्वयंनिपतितेभ्यः ।
@@ -269,6 +322,11 @@ To those that have fallen off hail!
 <details><summary>पद-पाठः</summary>
 
 अव॑पन्नेभ्य॒ इत्यव॑-प॒न्ने॒भ्यः॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -299,6 +357,12 @@ To those that are lying (on the ground) hail!
 शया॑नेभ्यः । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- श᳓यानेभ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 शयानेभ्यः स्तम्बशुष्केभ्यः ॥
@@ -327,5 +391,11 @@ To all hail!
 <details><summary>पद-पाठः</summary>
 
 सर्व॑स्मै । स्वाहा॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓र्वस्मै (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>

@@ -38,6 +38,13 @@ May the fire for me (prosper through the sacrifice);
 अ॒ग्निः । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अग्निश्चीयमानो वह्निः।  
@@ -64,6 +71,13 @@ May the cauldron for me (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 घ॒र्मः । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- घर्मः᳓
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -94,6 +108,13 @@ May the beam for me (prosper through the sacrifice);
 अ॒र्कः । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अर्कः᳓
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 इन्द्रायार्क वंते पुरोडाशमिति विहितो यागोऽर्कः ।  
@@ -120,6 +141,13 @@ May the sun for me (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 सूर्यः॑ । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सू᳓र्यः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -150,6 +178,12 @@ May breath for me (prosper through the sacrifice);
 प्रा॒ण इति॑ प्र-अ॒नः । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 प्राणाय स्वाहेति विहितो होमःप्राणः ।  
@@ -176,6 +210,12 @@ May the horse sacrifice for me (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 अ॒श्व॒मे॒ध इत्य॑श्व-मे॒धः । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -212,6 +252,22 @@ May earth, Aditi, Diti, sky (prosper through the sacrifice);
 पृ॒थि॒वी । च॒ । मे॒ । अदि॑तिः । च॒ । मे॒ । दितिः॑ । च॒ । मे॒ । द्यौः । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पृथिवी᳓
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- अ᳓दितिः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- दि᳓तिः (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- द्यौः᳓
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 पृथिव्यादयो देवताविशेषाः।  
@@ -238,6 +294,11 @@ May the Sakvari verses prosper for me through the sacrifice;
 <details><summary>पद-पाठः</summary>
 
 शक्व॑रीः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- श᳓क्वरीः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -268,6 +329,11 @@ May the fingers prosper for me through the sacrifice;
 अ॒ङ्गुल॑यः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अङ्गु᳓लयः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अङ्गुलयोऽङ्गुलिवद्विराट्पुरुषस्यावयवविशेषाः ।  
@@ -294,6 +360,15 @@ May the quarters prosper for me through the sacrifice;
 <details><summary>पद-पाठः</summary>
 
 दिशः॑ । च॒ । मे॒ । य॒ज्ञेन॑ । क॒ल्प॒न्ता॒म् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- दि᳓शः (पा॰ ३.२.५९, प्रत्ययस्वरः पा॰ ३.१.३)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- कल्पन्ताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -327,6 +402,16 @@ May the Rc, the Saman (prosper through the sacrifice);
 ऋक् । च॒ । मे॒ । साम॑ । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऋ᳓क्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- सा᳓म (उणा॰ ४.१५२ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 ऋगादयो मन्त्रविशेषाः ।  
@@ -357,6 +442,16 @@ May the hymn tune, the Yajus (prosper through the sacrifice);
 स्तोमः॑ । च॒ । मे॒ । यजुः॑ । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्तो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- य᳓जुः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 स्तोमः सामावृत्तिरूपं स्तोत्रम् ।  
@@ -383,6 +478,13 @@ May consecration (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 दी॒क्षा । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- दीक्षा᳓
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -413,6 +515,13 @@ May penance (prosper through the sacrifice);
 तपः॑ । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓पः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 तपः पापक्षयार्थमनशनादि ।  
@@ -439,6 +548,13 @@ May the season (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 ऋ॒तुः । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऋतुः᳓ (उणा॰ १.७१ तु, प्रत्ययस्वरः पा॰ ३.१.३)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -469,6 +585,13 @@ May the vow prosper through the sacrifice;
 व्र॒तम् । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व्रत᳓म्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 व्रतमेकस्तनादि ।  
@@ -497,6 +620,12 @@ May (prosperity come) through the rain of day and night;
 अ॒हो॒रा॒त्रयो॒रित्य॑हः-रा॒त्रयोः॑ । वृ॒ष्ट्या ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अहोरात्र᳓योरि᳓त्यहः-रात्र᳓योः
+- वृष्ट्या᳓ (क्तिच् चितः पा॰ ६.१.१६३)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अहोरात्रयोः संबन्धिनी या वृष्टिस्तया मदीयं सस्यं कल्पतामिति शेषः ।  
@@ -523,6 +652,14 @@ May the Brhat and Rathantara prosper for me through the sacrifice.
 <details><summary>पद-पाठः</summary>
 
 बृ॒ह॒द्र॒थ॒न्त॒रे इति॑ बृहत्-र॒थ॒न्त॒रे । च॒ । मे॒ । य॒ज्ञेन॑ । क॒ल्पे॒ता॒म् ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- कल्पेताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>सायण-टीका</summary>

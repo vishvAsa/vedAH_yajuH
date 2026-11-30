@@ -50,6 +50,14 @@ Homage to him of the drum, and to him of the drumstick.
 नमः॑ । दु॒न्दु॒भ्या॑य । च॒ । आ॒ह॒न॒न्या॑येत्या॑-ह॒न॒न्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- दुन्दुभ्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 दुन्दुभौ भेर्यां भवः शब्दो दुन्दुभ्यः।  
@@ -77,6 +85,14 @@ Homage to the bold, and to the cautious.
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । धृ॒ष्णवे॑ । च॒ । प्र॒मृ॒शायेति॑ प्र-मृ॒शाय॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- धृष्ण᳓वे
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -109,6 +125,15 @@ Homage to the messenger, and to the servant.
 नमः॑ । दू॒ताय॑ । च॒ । प्रहि॑ता॒येति॒ प्र-हि॒ता॒य॒ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- दूता᳓य
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- प्र᳓-हिताय (गतिरनन्तरः पा॰ ६.२.४९)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 दूतस्तद्वृत्तान्तज्ञापनकुशलः।   
@@ -137,6 +162,13 @@ Homage to the quiver-bearer, and to the owner of the quiver.
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । नि॒ष॒ङ्गिण॒ इति॑ नि-स॒ङ्गिने॑ । च॒ । इ॒षु॒धि॒मत॒ इती॑षुधि-मते॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -169,6 +201,14 @@ Homage to him of the sharp arrow, and to him of the weapon.
 नमः॑ । ती॒क्ष्णेष॑व॒ इति॑ ती॒क्ष्ण-इष॑वे । च॒ । आ॒यु॒धिने॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- आयुधि᳓ने
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 तीक्ष्णा इषवो यस्यासौ तीक्ष्णेषुः।   
@@ -197,6 +237,13 @@ Homage to him of the good weapon, and to him of the good bow.
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । स्वा॒यु॒धायेति॑ सु-आ॒यु॒धाय॑ । च॒ । सु॒धन्व॑न॒ इति॑ सु-धन्व॑ने । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -229,6 +276,15 @@ Homage to him of the stream, and to him of the way.
 नमः॑ । स्रुत्या॑य । च॒ । पथ्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- स्रु᳓त्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- प᳓थ्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 स्रुतिः पादसंचारमात्रयोग्यः क्षुद्रमार्गस्तमर्हतीति स्रुत्यः।   
@@ -257,6 +313,15 @@ Homage to him of the hole, and to him of the pool.
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । का॒ट्या॑य । च॒ । नी॒प्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- काट्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- नीप्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -289,6 +354,15 @@ Homage to him of the ditch, and to him of the lake.
 नमः॑ । सूद्या॑य । च॒ । स॒र॒स्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- सू᳓द्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- सरस्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 सूदः कर्दमप्रदेशस्तत्रत्यजलरूपः सूद्यः।
@@ -317,6 +391,15 @@ Homage to him of the stream, and to him of the tank.
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । ना॒द्याय॑ । च॒ । वै॒श॒न्ताय॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- नाद्या᳓य
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वैशन्ता᳓य
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -349,6 +432,15 @@ Homage to him of the cistern, and to him of the well.
 नमः॑ । कूप्या॑य । च॒ । अ॒व॒ट्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- कू᳓प्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- अवट्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 कूपस्थजलरूपः कूप्यः।   
@@ -377,6 +469,15 @@ Homage to him of the rain, and to him not of the rain.
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । वर्ष्या॑य । च॒ । अ॒व॒र्ष्याय॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- व᳓र्ष्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- अवर्ष्या᳓य
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -409,6 +510,14 @@ Homage to him of the cloud, and to him of the lightning.
 नमः॑ । मे॒घ्या॑य । च॒ । वि॒द्यु॒त्या॑येति॑ वि-द्यु॒त्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- मेघ्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 मेघेषु स्थितो मेघ्यः ।   
@@ -437,6 +546,14 @@ Homage to him of the cloudy sky, and to him of the heat.
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । ई॒ध्रिया॑य । च॒ । आ॒त॒प्या॑येत्या॑-त॒प्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- ईध्रि᳓याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -469,6 +586,15 @@ Homage to him of the wind, and to him of the storm.
 नमः॑ । वात्या॑य । च॒ । रेष्मि॑याय । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- वा᳓त्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- रे᳓ष्मियाय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 वातेन सह वृष्टो वात्यः।   
@@ -497,6 +623,14 @@ Homage to him of the dwelling, and to him who guardeth the dwelling.
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । वा॒स्त॒व्या॑य । च॒ । वा॒स्तु॒पायेति॑ वास्तु-पाय॑ । च॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- वास्तव्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>

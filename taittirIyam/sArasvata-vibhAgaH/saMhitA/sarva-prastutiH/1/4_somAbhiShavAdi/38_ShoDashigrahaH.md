@@ -121,9 +121,33 @@ vagnúnā ← vagnú- (nominal stem)
 अ॒र्वा॒चीन॑म् । सु । ते॒ । मनः॑ । ग्रावा॑ । कृ॒णो॒तु॒ । व॒ग्नुना॑ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- तिष्ठ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- वृत्र-हन् (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- र᳓थम्
+- युक्ता᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- ब्र᳓ह्मणा (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- ह᳓री
+- अर्वाची᳓नम्
+- सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- म᳓नः (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- ग्रा᳓वा
+- कृणोतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- वग्नु᳓ना
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 आ। ति॒ष्ठ॒। वृ॒त्र॒ह॒न्निति॑ वृत्रऽहन्। रथ॑म्। यु॒क्ता। ते॒। ब्रह्म॑णा। हरी॒ऽइति॒ हरी॑। अ॒र्वा॒चीन॑म्। सु। ते॒। मनः॑। ग्रावा॑। कृ॒णो॒तु॒। व॒ग्नुना॑।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- वृत्रहन्नि᳓ति वृत्र-हन्
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -381,12 +405,13 @@ _______
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
-
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपयाम᳓-गृहीतो ऽसि।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -413,7 +438,7 @@ ________________
 
 उपयामगृहीतोसीति व्याख्यातम् । 'इयं वा उपयामः' तयैव गृहीतोसीति ।
 </details>
-
+</details>
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -438,6 +463,14 @@ to Indra of the Sodaśin thee!
 <details><summary>पद-पाठः</summary>
 
 उ॒प॒या॒मगृ॑हीत॒ इत्यु॑पया॒म-गृ॒ही॒तः॒ । अ॒सि॒ । इन्द्रा॑य । त्वा॒ । षो॒ड॒शिने॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- षोडशि᳓ने
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -477,6 +510,16 @@ This is thy birthplace; to Indra of the Sodaśin thee!
 <details><summary>पद-पाठः</summary>
 
 ए॒षः । ते॒ । योनिः॑ । इन्द्रा॑य । त्वा॒ । षो॒ड॒शिने॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एषः᳓
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- यो᳓निः
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- षोडशि᳓ने
 </details>
 </details>
 </div>

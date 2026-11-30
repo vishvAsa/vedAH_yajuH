@@ -34,6 +34,11 @@ title = "३७ राजगवी-होमः"
 चि॒त्तम् । स॒न्ता॒नेनेति॑ सम्-ता॒नेन॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- चित्त᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+</details>
+
 <details><summary>Keith</summary>
 
 Citta with the sinew,
@@ -72,6 +77,12 @@ for Bhava by liver (Yakṛt),
 भ॒वम् । य॒क्ना ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भव᳓म् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- यक्ना᳓
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 भवः अपामधिष्ठाता । यकृत् कृष्णो मांसविशेषः ।
@@ -98,6 +109,12 @@ for Rudra by the flesh of the lower part,
 <details><summary>पद-पाठः</summary>
 
 रु॒द्रम् । तनि॑म्ना ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- रुद्र᳓म्
+- त᳓निम्ना
 </details>
 
 <details><summary>Keith</summary>
@@ -171,6 +188,12 @@ for the fire by heart,
 अ॒ग्निम् । हृद॑येन ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अग्नि᳓म् (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- हृ᳓दयेन (उशीरादिः आद्युदात्तः फि॰ ३.१८)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 अग्निः अग्नेरधिष्ठाता । हृदयं सूक्ष्माकाशाधारः प्रदेशविशेषः ।
@@ -202,6 +225,12 @@ for Rudra by the blood,
 <details><summary>पद-पाठः</summary>
 
 रु॒द्रम् । लोहि॑तेन ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- रुद्र᳓म्
+- लो᳓हितेन
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -237,6 +266,12 @@ for Śarva by the nerves,
 श॒र्वम् । मत॑स्नाभ्याम् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शर्व᳓म्
+- म᳓तस्नाभ्याम्
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 शर्वं आकाशस्य अधिष्ठाता । **मतस्ने** दीर्घौ सिराविशेषौ ।
@@ -268,6 +303,11 @@ for Mahādeva (great god) by the inner sides,
 <details><summary>पद-पाठः</summary>
 
 म॒हा॒दे॒वमिति॑ महा-दे॒वम् । अ॒न्तᳶपा॑र्श्वे॒नेत्य॒न्तः-पा॒र्श्वे॒न॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अन्तः᳓-पार्श्वेन (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

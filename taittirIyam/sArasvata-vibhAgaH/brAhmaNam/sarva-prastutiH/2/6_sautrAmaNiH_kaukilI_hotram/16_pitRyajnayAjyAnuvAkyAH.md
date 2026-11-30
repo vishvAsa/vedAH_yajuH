@@ -226,8 +226,31 @@ consumed by fire, in agreement with the seasons,
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/16_pitRyajnayAjyAnuvAkyAH/06_vAnyAyai_dugdhe.md">
 </div>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/6_sautrAmaNiH_kaukilI_hotram/16_pitRyajnayAjyAnuvAkyAH/06_vAnyAyai_dugdhe.md">
-</div>
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+accompanied by Indra, may they enjoy this oblation.  
+When, O Agni, bearer of ancestral oblations; you, O Agni, praised, O Jātavedas;
+</details>
+
+<details><summary>मूलम्</summary>
+
+वा॒न्या॑यै दु॒ग्धे जु॒षमा॑णाᳵ कर॒म्भम् ।  
+उ॒दीरा॑णा॒ अव॑रे॒ परे॑ च।  
+अ॒ग्नि॒ष्वा॒त्ता ऋ॒तुभि॑स्सव्ँविदा॒नाः ।  
+इन्द्र॑वन्तो ह॒विरि॒दञ्जु॑षन्ताम् ।  
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+वान्या᳙यै । दुग्धे᳓ । जुष᳓माणाः । करम्भ᳓म् । उत्-ई᳓राणाः । अ᳓वरे । प᳓रे । च । अग्नि-स्वात्ताः᳓ । ऋतु᳓भिः । सम्-विदानाः᳓ । इ᳓न्द्रवन्तः । हविः᳓ । इद᳓म् । जुषन्ताम् ।
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+अग्निष्वात्तनामकाः पितरो मदीयमिदं हविर्जुषन्ताम् । कीदृशा अग्निष्वात्ताः? वान्यायै मृतवत्साया धेनोर्दुग्धे प्रक्षिप्तं करम्भं यवपिष्टरूपं मन्थं जुषाणाः । तेषु मध्ये ये परे उत्कृष्टाः ये चावरे निकृष्टाः ते सर्वेऽप्युदीराणा अस्मिन्कर्मणि उत्कर्षेण प्राप्ता ऋतुभिर्यज्ञकालाभिमानिदेवैः सह संविदाना ऐकमत्यं गताः इन्द्रवन्तः परमैश्वर्ययुक्तेन पितृराजेन यमेन संयुक्ताः ॥
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ यदग्ने कव्यवाहन</summary>
 
@@ -398,6 +421,26 @@ satyaíḥ ← satyá- (nominal stem)
 
 ये । त॒तृ॒षुः । दे॒व॒ऽत्रा । जेह॑मानाः । हो॒त्रा॒ऽविदः॑ । स्तोम॑ऽतष्टासः । अ॒र्कैः ।  
 आ । अ॒ग्ने॒ । या॒हि॒ । सु॒ऽवि॒दत्रे॑भिः । अ॒र्वाङ् । स॒त्यैः । क॒व्यैः । पि॒तृऽभिः॑ । घ॒र्म॒सत्ऽभिः॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ये᳓
+- ततृषुः᳓
+- देव-त्रा᳓ (समासस्य पा॰ ६.१.२२३)
+- जे᳓हमानाः (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
+- होत्रा-वि᳓दः
+- स्तो᳓म-तष्टासः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- अर्कैः᳓
+- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- अग्ने (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- याहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- सु-विद᳓त्रेभिः
+- अर्वा᳓ङ्
+- सत्यैः᳓
+- कव्यैः᳓
+- पितृ᳓-भिः
+- घर्मस᳓त्-भिः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
@@ -621,5 +664,46 @@ Die bei den Göttern sitzend, lechzend dürsten, die Opfer kennend, mit Gesang g
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/16_pitRyajnayAjyAnuvAkyAH/09_havyavAhamajarampurupriyam.md">
 </div>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/6_sautrAmaNiH_kaukilI_hotram/16_pitRyajnayAjyAnuvAkyAH/09_havyavAhamajarampurupriyam.md">
-</div>
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+Serving Agni, the conveyor of oblations, ageless, dear to many,  
+with clarified butter, with the offering,  
+I have approached the ancestral oblation-bearer of the Fathers;  
+May he unite us with offspring rich in heroes!
+</details>
+
+<details><summary>मूलम्</summary>
+
+ह॒व्य॒वाह॑म॒जर॑म्पुरुप्रि॒यम् ।  
+अ॒ग्निङ्घृ॒तेन॑ ह॒विषा॑ सप॒र्यन् ।   
+उपा॑सदङ्कव्य॒वाह॑म्पितृ॒णाम् ।  
+स न॑ᳶ प्र॒जाव्ँ वी॒रव॑तीँ॒ समृ॑ण्वतु ॥76॥  
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+हव्य-वा᳓हम् । अ-ज᳓रम् । पुरु-प्रिय᳓म् । अग्नि᳓म् । घृते᳓न । हवि᳓षा । सपर्य᳓न् । उ᳓प । असदम् । कवि । अव । अ᳓हम् । पितृणा᳓म् । सः᳓ । नः । प्र-जा᳓म् । वीर᳓-वतीम् । स᳓म् । ऋण्वत् । उ ।
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+अहं स्विष्टकृदाख्यमिममग्निं उपासदं उपसन्नोऽस्मि । किं कुर्वन्? घृतेन हविषा सपर्यन् पूजयन् । कीदृशमग्निं? हव्यवाहं देवार्थं हव्यस्य वोढारं अजरं जरारहितं पुरुप्रियं पुरुषाणां बहूनां यजमानानां प्रियं पितॄणामर्थे कव्यवाहं कव्याख्यस्य हविषो वोढारम् । स तादृशोऽग्निः नोऽस्माकं वीरवतीं वीरैर्भृत्यैर्युक्तां प्रजां पुत्रपौत्रादिरूपां समृण्वतु सम्यक्प्रापयतु ॥
+
+अथ विनियोगसंग्रहः-
+पितृयज्ञे सामिधेनी ह्युशन्तस्त्वेति वर्णिता ।  
+नस्त्वं सोम इत्याज्यभागयोर्द्वे पुरोरुचौ ॥
+
+पितृमत्सोमयागे तु त्वं सोम प्रेत्युभे मते ।  
+पुरोनुवाक्ये याज्या तु त्वं सोमेत्यादिका मता ॥
+
+बर्हिषः पितृयागे तु वर्हिष्यादित्रयं तथा ।   
+अग्निष्वेति चतस्रस्स्युरग्निष्वात्तयजौ तथा ॥
+
+यदग्ने कव्यवाहेति कव्यवाहयजौ त्रयम् ।  
+येता द्वे स्विष्टकृद्यागे मन्त्रा अष्टादशेरिताः ॥
+
+इति श्रमित्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाशे कृष्णयजुर्वेदीयेतैत्तिरीयब्राह्मणभाष्ये द्वितीयाष्टके षष्ठप्रपाठके षोडशोऽनुवाकः ॥
+
+</details>
+</details>

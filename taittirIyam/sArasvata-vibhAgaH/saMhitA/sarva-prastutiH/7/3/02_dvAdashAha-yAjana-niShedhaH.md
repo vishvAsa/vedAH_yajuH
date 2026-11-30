@@ -35,6 +35,18 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 ब्र॒ह्म॒वा॒दिन॒ इति॑ ब्रह्म-वा॒दिनः॑ । व॒द॒न्ति॒ । किम् । द्वा॒द॒शा॒हस्येति॑ द्वादश-अ॒हस्य॑ । प्र॒थ॒मेन॑ । अह्ना॑ । ऋ॒त्विजा॑म् । यज॑मानः । वृ॒ङ्क्ते॒ । इति॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वदन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- कि᳓म्
+- प्रथमे᳓न
+- अ᳓ह्ना
+- ऋत्वि᳓जाम् (पा॰ ३.२.५९, गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- य᳓जमानः (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
+- वृङ्क्ते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 14'द्वादशाहेन न याज्यम्' इति यदुक्तं तत्र हेत्वन्तरं चाह - ब्रह्मवादिन इत्यादि ॥ ऋत्विक्प्रतिषेधात् अहीन एव निषेधः ।
@@ -64,6 +76,13 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 तेजः॑ । इ॒न्द्रि॒यम् । इति॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ते᳓जः
+- इन्द्रिय᳓म्
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -86,6 +105,13 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 <details><summary>पद-पाठः</summary>
 
 किम् । द्वि॒तीये॑न । इति॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कि᳓म्
+- द्विती᳓येन
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 </details>
 
@@ -110,6 +136,11 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 प्रा॒णानिति॑ प्र-अ॒नान् । अ॒न्नाद्य॒मित्य॑न्न-अद्य॑म् । इति॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -132,6 +163,13 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 <details><summary>पद-पाठः</summary>
 
 किम् । तृ॒तीये॑न । इति॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कि᳓म्
+- तृती᳓येन
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 </details>
 
@@ -156,6 +194,14 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 त्रीन् । इ॒मान् । लो॒कान् । इति॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त्री᳓न्
+- इमा᳓न्
+- लोका᳓न्
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -179,6 +225,13 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 किम् । च॒तु॒र्थेन॑ । इति॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कि᳓म्
+- चतुर्थे᳓न
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -201,6 +254,13 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 <details><summary>पद-पाठः</summary>
 
 चतु॑ष्पद॒ इति॒ चतुः॑-प॒दः॒ । प॒शून् । इति॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च᳓तुः-पदः
+- पशू᳓न्
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -230,6 +290,13 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 किम् । प॒ञ्च॒मेन॑ । इति॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कि᳓म्
+- पञ्चमे᳓न
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -252,6 +319,12 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 <details><summary>पद-पाठः</summary>
 
 पञ्चा॑क्षरा॒मिति॒ पञ्च॑-अ॒क्ष॒रा॒म् । प॒ङ्क्तिम् । इति॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पङ्क्ति᳓म् (क्तिच् चितः पा॰ ६.१.१६३)
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -281,6 +354,13 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 किम् । ष॒ष्ठेन॑ । इति॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कि᳓म्
+- षष्ठे᳓न
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -303,6 +383,13 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 <details><summary>पद-पाठः</summary>
 
 षट् । ऋ॒तून् । इति॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ष᳓ट्
+- ऋतू᳓न् (उणा॰ १.७१ तु, प्रत्ययस्वरः पा॰ ३.१.३)
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 </details>
 
@@ -327,6 +414,13 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 किम् । स॒प्त॒मेन॑ । इति॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कि᳓म्
+- सप्तमे᳓न
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -349,6 +443,12 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 <details><summary>पद-पाठः</summary>
 
 स॒प्तप॑दा॒मिति॑ स॒प्त-प॒दा॒म् । शक्व॑रीम् । इति॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- श᳓क्वरीम्
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 </details>
 
@@ -373,6 +473,13 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 किम् । अ॒ष्ट॒मेन॑ । इति॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कि᳓म्
+- अष्टमे᳓न
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -395,6 +502,12 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 <details><summary>पद-पाठः</summary>
 
 अ॒ष्टाक्ष॑रा॒मित्य॒ष्टा-अ॒क्ष॒रा॒म् । गा॒य॒त्रीम् । इति॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- गायत्री᳓म्
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 </details>
 
@@ -419,6 +532,13 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 किम् । न॒व॒मेन॑ । इति॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कि᳓म्
+- नवमे᳓न
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -441,6 +561,12 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 <details><summary>पद-पाठः</summary>
 
 त्रि॒वृत॒मिति॑ त्रि-वृत॑म् । स्तोम॑म् । इति॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्तो᳓मम् (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 </details>
 
@@ -465,6 +591,13 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 किम् । द॒श॒मेन॑ । इति॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कि᳓म्
+- दशमे᳓न
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -487,6 +620,11 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 <details><summary>पद-पाठः</summary>
 
 दशा॑क्षरा॒मिति॒ दश॑-अ॒क्ष॒रा॒म् । वि॒राज॒मिति॑ वि-राज॑म् । इति॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 </details>
 
@@ -511,6 +649,13 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 किम् । ए॒का॒द॒शेन॑ । इति॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कि᳓म्
+- एकादशे᳓न
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -533,6 +678,12 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 <details><summary>पद-पाठः</summary>
 
 एका॑दशाक्षरा॒मित्येका॑दश-अ॒क्ष॒रा॒म् । त्रि॒ष्टुभ॑म् । इति॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त्रिष्टु᳓भम्
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 </details>
 
@@ -557,6 +708,13 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 किम् । द्वा॒द॒शेन॑ । इति॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कि᳓म्
+- द्वादशे᳓न
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -580,6 +738,12 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 द्वाद॑शाक्षरा॒मिति॒ द्वाद॑श-अ॒क्ष॒रा॒म् । जग॑तीम् । इति॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ज᳓गतीम्
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -602,6 +766,15 @@ So much is there as that.
 <details><summary>पद-पाठः</summary>
 
 ए॒ताव॑त् । वै । अ॒स्ति॒ । याव॑त् । ए॒तत् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एता᳓वत् (मतुप् प्रत्ययस्वरः पा॰ ३.१.३)
+- वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- अस्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- या᳓वत्
+- एत᳓त्
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -630,6 +803,16 @@ So much as that he takes from them.
 <details><summary>पद-पाठः</summary>
 
 याव॑त् । ए॒व । अस्ति॑ । तत् । ए॒षा॒म् । वृ॒ङ्क्ते॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- या᳓वत्
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- अ᳓स्ति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.१.१८६)
+- त᳓त्
+- एषाम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
+- वृङ्क्ते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

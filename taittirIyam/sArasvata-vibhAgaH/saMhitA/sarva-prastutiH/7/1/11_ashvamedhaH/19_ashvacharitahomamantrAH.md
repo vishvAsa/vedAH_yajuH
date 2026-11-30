@@ -33,6 +33,11 @@ To the sounding of 'Im' hail!
 
 ई॒ङ्का॒रायेती॑म्-का॒राय॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -55,6 +60,12 @@ To him over whom 'Im' is sounded hail!
 <details><summary>पद-पाठः</summary>
 
 ईङ्कृ॑ता॒येतीम्-कृ॒ता॒य॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इ᳓म्-कृताय (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -89,6 +100,12 @@ To him neighing hail!
 क्रन्द॑ते । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क्र᳓न्दते (पादादावनिघातः पा॰ ८.१.२८; शप् अनुदात्त पा॰ ३.१.४)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 क्रन्दते उच्चैर्हेषमाणाय ।
@@ -115,6 +132,11 @@ To him neighing down hail!
 <details><summary>पद-पाठः</summary>
 
 अ॒व॒क्रन्द॑त॒ इत्य॑व-क्रन्द॑ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -145,6 +167,12 @@ To him snorting hail!
 प्रोथ॑ते । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्रो᳓थते (पादादावनिघातः पा॰ ८.१.२८; शप् अनुदात्त पा॰ ३.१.४)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 प्रोथते नासापुटाभ्यां शब्दं विस्तारयते ।
@@ -171,6 +199,11 @@ To him snorting forth hail!
 <details><summary>पद-पाठः</summary>
 
 प्र॒प्रोथ॑त॒ इति॑ प्र-प्रोथ॑ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -203,6 +236,12 @@ To the smell hail!
 ग॒न्धाय॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- गन्धा᳓य
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 गन्धाय गन्धयित्रे गन्धं गृह्णते ।
@@ -231,6 +270,12 @@ To what is smelt hail!
 <details><summary>पद-पाठः</summary>
 
 घ्रा॒ताय॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- घ्राता᳓य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -265,6 +310,11 @@ To expiration hail!
 प्रा॒णायेति॑ प्र-अ॒नाय॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 प्राणव्यानापाना व्याख्याताः । पचाद्यजन्ताः ।
@@ -294,6 +344,11 @@ To cross-breathing hail!
 
 व्या॒नायेति॑ वि-अ॒नाय॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -316,6 +371,11 @@ To inspiration hail!
 <details><summary>पद-पाठः</summary>
 
 अ॒पा॒नायेत्य॑प-अ॒नाय॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -348,6 +408,11 @@ To him being bound hail!
 
 स॒न्दी॒यमा॑ना॒येति॑ सम्-दी॒यमा॑नाय । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -370,6 +435,12 @@ To him after being bound hail!
 <details><summary>पद-पाठः</summary>
 
 सन्दि॑ता॒येति॒ सम्-दि॒ता॒य॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓म्-दिताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -394,6 +465,11 @@ To him being untied hail!
 
 वि॒चृ॒त्यमा॑ना॒येति॑ वि-चृ॒त्यमा॑नाय । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -416,6 +492,12 @@ To him untied hail!
 <details><summary>पद-पाठः</summary>
 
 विचृ॑त्ता॒येति॒ वि-चृ॒त्ता॒य॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓-चृत्ताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -440,6 +522,12 @@ To him about to run hail!
 
 प॒ला॒यि॒ष्यमा॑णाय । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पलायिष्य᳓माणाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -462,6 +550,12 @@ To him having run hail!
 <details><summary>पद-पाठः</summary>
 
 पला॑यिताय । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प᳓लायिताय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -486,6 +580,11 @@ To him about to rest hail!
 
 उ॒प॒रँ॒स्य॒त इत्यु॑प-रँ॒स्य॒ते । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -508,6 +607,12 @@ To him having rested hail!
 <details><summary>पद-पाठः</summary>
 
 उप॑रता॒येत्युप॑-र॒ता॒य॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उ᳓प-रताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -532,6 +637,11 @@ To him about to go to rest hail!
 
 नि॒वे॒क्ष्य॒त इति॑ नि-वे॒क्ष्य॒ते । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -555,6 +665,11 @@ To him going to rest hail!
 
 नि॒वि॒शमा॑ना॒येति॑ नि-वि॒शमा॑नाय । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -577,6 +692,12 @@ To him having gone to rest hail!
 <details><summary>पद-पाठः</summary>
 
 निवि॑ष्टा॒येति॒ नि-वि॒ष्टा॒य॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- नि᳓-विष्टाय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -613,6 +734,11 @@ To him about to sit down hail!
 नि॒ष॒त्स्य॒त इति॑ नि-स॒त्स्य॒ते । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 23-34निषत्स्यते । निषीदनं आसनाधिकरणावस्थानपरिग्रहः ।
@@ -643,6 +769,11 @@ To him sitting down hail!
 नि॒षीद॑त॒ इति॑ नि-सीद॑ते । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 निषीदते पाघ्रादिना सीदादेशः ।
@@ -669,6 +800,12 @@ To him having sat down hail!
 <details><summary>पद-पाठः</summary>
 
 निष॑ण्णा॒येति॒ नि-स॒न्ना॒य॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- नि᳓-सन्नाय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -699,6 +836,12 @@ To him having sat down hail!
 आ॒सि॒ष्य॒ते । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आसिष्यते᳓
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 आसिष्यते इत्यादि । गतम् ।
@@ -725,6 +868,12 @@ To him who is standing hail!
 <details><summary>पद-पाठः</summary>
 
 आसी॑नाय । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आ᳓सीनाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -754,6 +903,12 @@ To him who hath stood hail!
 
 आ॒सि॒ताय॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आसिता᳓य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -776,6 +931,11 @@ To him about to go down hail!
 <details><summary>पद-पाठः</summary>
 
 नि॒प॒त्स्य॒त इति॑ नि-प॒त्स्य॒ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -804,6 +964,11 @@ To him going down hail!
 <details><summary>पद-पाठः</summary>
 
 नि॒पद्य॑माना॒येति॑ नि-पद्य॑मानाय । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -835,6 +1000,12 @@ To him having gone down hail!
 
 निप॑न्ना॒येति॒ नि-प॒न्ना॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- नि᳓-पन्नाय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -857,6 +1028,12 @@ To him about to lie hail!
 <details><summary>पद-पाठः</summary>
 
 श॒यि॒ष्य॒ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शयिष्यते᳓
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -887,6 +1064,12 @@ To him lying hail!
 शया॑नाय । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- श᳓यानाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 शयानाय । ङित्वाल्लसार्वधातुकानुदात्तत्वम् ॥
@@ -914,6 +1097,12 @@ To him who hath lain hail!
 
 श॒यि॒ताय॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शयिता᳓य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -936,6 +1125,11 @@ To him about to close the eyes hail!
 <details><summary>पद-पाठः</summary>
 
 स॒म्मी॒लि॒ष्य॒त इति॑ सम्-मी॒लि॒ष्य॒ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -965,6 +1159,11 @@ To him closing the eyes hail!
 
 स॒म्मील॑त॒ इति॑ सम्-मील॑ते । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -988,6 +1187,12 @@ To him having closed the eyes hail!
 
 सम्मी॑लिता॒येति॒ सम्-मी॒लि॒ता॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓म्-मीलिताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1010,6 +1215,12 @@ To him about to sleep hail!
 <details><summary>पद-पाठः</summary>
 
 स्व॒प्स्य॒ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वप्स्यते᳓ (शतुरनुमो नद्यजादी पा॰ ६.१.१७३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1039,6 +1250,12 @@ To him sleeping hail!
 
 स्व॒प॒ते । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वपते᳓ (शतुरनुमो नद्यजादी पा॰ ६.१.१७३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1062,6 +1279,12 @@ To him who hath slept hail!
 
 सु॒प्ताय॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सुप्ता᳓य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1084,6 +1307,11 @@ To him about to wake hail!
 <details><summary>पद-पाठः</summary>
 
 प्र॒भो॒त्स्य॒त इति॑ प्र-भो॒त्स्य॒ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1116,6 +1344,11 @@ To him awakening hail!
 प्र॒बुध्य॑माना॒येति॑ प्र-बुध्य॑मानाय । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 प्रबुद्ध्यमानाय जागरिष्यते । गतम् ।
@@ -1143,6 +1376,12 @@ To him who hath awakened hail!
 
 प्रबु॑द्धा॒येति॒ प्र-बु॒द्धा॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्र᳓-बुद्धाय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1166,6 +1405,12 @@ To him about to become awake hail!
 
 जा॒ग॒रि॒ष्य॒ते । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- जागरिष्यते᳓ (शतुरनुमो नद्यजादी पा॰ ६.१.१७३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1188,6 +1433,12 @@ To him becoming awake hail!
 <details><summary>पद-पाठः</summary>
 
 जाग्र॑ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- जा᳓ग्रते
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1218,6 +1469,12 @@ To him who hath become awake hail!
 <details><summary>पद-पाठः</summary>
 
 जा॒ग॒रि॒ताय॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- जागरिता᳓य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1256,6 +1513,12 @@ To him about to hear hail!
 शुश्रू॑षमाणाय । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शु᳓श्रूषमाणाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 47-58शुश्रूषमाणाय जागरित्वा शब्दं श्रोतुमिच्छते । पूर्ववदाद्युदात्तत्वम् । 'ज्ञाश्रुस्मृदृशाम्' इत्यात्मनेपदम् । उत्तरे गते ।
@@ -1283,6 +1546,12 @@ To him hearing hail!
 
 शृ॒ण्व॒ते । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शृण्वते᳓ (पादादावनिघातः पा॰ ८.१.२८)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1306,6 +1575,12 @@ To him who hath heard hail!
 
 श्रु॒ताय॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- श्रुता᳓य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1328,6 +1603,11 @@ To him about to look hail!
 <details><summary>पद-पाठः</summary>
 
 वी॒क्षि॒ष्य॒त इति॑ वि-ई॒क्षि॒ष्य॒ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1358,6 +1638,11 @@ To him who is looking hail!
 
 वीक्ष॑माणा॒येति॑ वि-ईक्ष॑माणाय । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1381,6 +1666,12 @@ To him who hath looked hail!
 
 वीक्षि॑ता॒येति॒ वि-ई॒क्षि॒ता॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓-ईक्षिताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1403,6 +1694,11 @@ To him who is about to go out hail!
 <details><summary>पद-पाठः</summary>
 
 सँ॒हा॒स्य॒त इति॑ सम्-हा॒स्य॒ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1433,6 +1729,11 @@ To him going out hail!
 स॒ञ्जिहा॑ना॒येति॑ सम्-जिहा॑नाय । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 संजिहानाय । 'भृञामित्' इतीत्वम् ।
@@ -1459,6 +1760,11 @@ To him who hath gone out hail!
 <details><summary>पद-पाठः</summary>
 
 उ॒ज्जिहा॑ना॒येत्यु॑त्-जिहा॑नाय । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1489,6 +1795,11 @@ To him about to roll about hail!
 वि॒व॒र्त्स्य॒त इति॑ वि-व॒र्त्स्य॒ते । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 विवर्त्स्यते ।
@@ -1515,6 +1826,11 @@ To him rolling about hail!
 <details><summary>पद-पाठः</summary>
 
 वि॒वर्त॑माना॒येति॑ वि-वर्त॑मानाय । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1547,6 +1863,12 @@ To him who hath rolled about hail!
 विवृ॑त्ता॒येति॒ वि-वृ॒त्ता॒य॒ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓-वृत्ताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 विवृत्ताय ।
@@ -1575,6 +1897,11 @@ To him about to get up hail!
 <details><summary>पद-पाठः</summary>
 
 उ॒त्था॒स्य॒त इत्यु॑त्-स्था॒स्य॒ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1606,6 +1933,11 @@ To him getting up hail!
 
 उ॒त्तिष्ठ॑त॒ इत्यु॑त्-तिष्ठ॑ते । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1629,6 +1961,12 @@ To him who hath got up hail!
 
 उत्थि॑ता॒येत्युत्-स्थि॒ता॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उ᳓त्-स्थिताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1651,6 +1989,11 @@ To him about to shake himself hail!
 <details><summary>पद-पाठः</summary>
 
 वि॒ध॒वि॒ष्य॒त इति॑ वि-ध॒वि॒ष्य॒ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1679,6 +2022,11 @@ To him shaking himself hail!
 <details><summary>पद-पाठः</summary>
 
 वि॒धू॒न्वा॒नायेति॑ वि-धू॒न्वा॒नाय॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1710,6 +2058,12 @@ To him who hath shaken himself hail!
 
 विधू॑ता॒येति॒ वि-धू॒ता॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓-धूताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1732,6 +2086,11 @@ To him about to step out hail!
 <details><summary>पद-पाठः</summary>
 
 उ॒त्क्रँ॒स्य॒त इत्यु॑त्-क्रँ॒स्य॒ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -1756,6 +2115,11 @@ To him stepping out hail!
 
 उ॒त्क्राम॑त॒ इत्यु॑त्-क्राम॑ते । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1779,6 +2143,12 @@ To him who hath stopped out hail!
 
 उत्क्रा॑न्ता॒येत्युत्-क्रा॒न्ता॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उ᳓त्-क्रान्ताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1801,6 +2171,12 @@ To him who is about to rush hail!
 <details><summary>पद-पाठः</summary>
 
 च॒ङ्क्र॒मि॒ष्य॒ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- चङ्क्रमिष्यते᳓
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1832,6 +2208,12 @@ To him who is rushing hail!
 
 च॒ङ्क्र॒म्यमा॑णाय । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- चङ्क्रम्य᳓माणाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1855,6 +2237,12 @@ To him who hath rushed hail!
 
 च॒ङ्क्र॒मि॒ताय॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- चङ्क्रमिता᳓य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1877,6 +2265,12 @@ To him about to scratch hail!
 <details><summary>पद-पाठः</summary>
 
 क॒ण्डू॒यि॒ष्य॒ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कण्डूयिष्यते᳓
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1906,6 +2300,12 @@ To him scratching hail!
 
 क॒ण्डू॒यमा॑नाय । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कण्डूय᳓मानाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1929,6 +2329,12 @@ To him having scratched hail!
 
 क॒ण्डू॒यि॒ताय॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कण्डूयिता᳓य
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1951,6 +2357,11 @@ To him about to rub hail!
 <details><summary>पद-पाठः</summary>
 
 नि॒क॒षि॒ष्य॒त इति॑ नि-क॒षि॒ष्य॒ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1979,6 +2390,11 @@ To him rubbing hail!
 <details><summary>पद-पाठः</summary>
 
 नि॒कष॑माणा॒येति॑ नि-कष॑माणाय । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -2012,6 +2428,12 @@ To him who hath rubbed hail!
 
 निक॑षिता॒येति॒ नि-क॒षि॒ता॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- नि᳓-कषिताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2034,6 +2456,14 @@ What he eateth, to that hail!
 <details><summary>पद-पाठः</summary>
 
 यत् । अत्ति॑ । तस्मै॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- य᳓त्
+- अ᳓त्ति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.१.१८६)
+- त᳓स्मै
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -2063,6 +2493,14 @@ What he drinketh, to that hail!
 
 यत् । पिब॑ति । तस्मै॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- य᳓त्
+- पि᳓बति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; शप् अनुदात्त पा॰ ३.१.४)
+- त᳓स्मै
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2085,6 +2523,14 @@ To what he evacuateth, to that hail!
 <details><summary>पद-पाठः</summary>
 
 यत् । मेह॑ति । तस्मै॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- य᳓त्
+- मे᳓हति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; शप् अनुदात्त पा॰ ३.१.४)
+- त᳓स्मै
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -2109,6 +2555,15 @@ To the dung he maketh hail!
 
 यत् । शकृ॑त् । क॒रोति॑ । तस्मै॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- य᳓त्
+- श᳓कृत्
+- करो᳓ति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; स्वादिभ्यः श्नुः पा॰ ३.१.७३, पा॰ ३.१.३)
+- त᳓स्मै
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2131,6 +2586,12 @@ To seed hail!
 <details><summary>पद-पाठः</summary>
 
 रेत॑से । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- रे᳓तसे
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -2161,6 +2622,11 @@ To offspring hail!
 प्र॒जाभ्य॒ इति॑ प्र-जाभ्यः॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 प्रजाभ्यः प्रजोत्पादनसामथ्यार्य ।
@@ -2189,6 +2655,11 @@ To begetting hail!
 प्र॒जन॑ना॒येति॑ प्र-जन॑नाय । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 प्रजननाय प्रजननेन्द्रियाय ।
@@ -2215,6 +2686,12 @@ To all hail!
 <details><summary>पद-पाठः</summary>
 
 सर्व॑स्मै । स्वाहा॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓र्वस्मै (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

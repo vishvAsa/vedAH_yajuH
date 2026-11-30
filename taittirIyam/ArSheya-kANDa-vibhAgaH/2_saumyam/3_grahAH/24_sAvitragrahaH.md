@@ -139,14 +139,50 @@ rákṣa ← √rakṣⁱ- (root)
 हिर॑ण्यऽजिह्वः । सु॒वि॒ताय॑ । नव्य॑से । रक्ष॑ । माकिः॑ । नः॒ । अ॒घऽशं॑सः । ई॒श॒त॒ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓दब्धेभिः
+- पायु᳓-भिः
+- त्व᳓म्
+- शिवे᳓भिः
+- अद्य᳓
+- प᳓रि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- पाहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- ग᳓यम् (वृषादीनां च पा॰ ६.१.२०३)
+- हि᳓रण्य-जिह्वः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- सुविता᳓य
+- न᳓व्यसे (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- र᳓क्ष (शप् अनुदात्त पा॰ ३.१.४)
+- मा᳓किः
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- अघ᳓-शंसः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- ईशत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 अद॑ब्धेभिः। स॒वित॒रिति॑ सवितः। पा॒युभि॒रिति॑ पा॒युभिः॑। त्वम्। शि॒वेभिः॑। अ॒द्य। परि॑। पा॒हि॒। नः॒। गयम्। हिर॑ण्यजिह्व इति॒ हिर॑ण्यऽजिह्वः। सु॒विताय॑। नव्य॑से। र॒क्ष॒। माकिः॑ नः॒। अ॒घशं॑सः। ई॒श॒त॒। ६९।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- पायु᳓भिः
+- रक्ष (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- मा᳓किः नः
+- अघ᳓शंसः
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 अद॑ब्धेभिः। स॒वित॒रिति॑ सवितः। पा॒युभि॒रिति॑ पा॒युभिः॑। त्वम्। शि॒वेभिः॑। अ॒द्य। परि॑। पा॒हि॒। नः॒। गयम्। हिर॑ण्यजिह्व इति॒ हिर॑ण्यऽजिह्वः। सु॒विताय॑। नव्य॑से। र॒क्ष॒। माकिः॑। नः॒। अ॒घशं॑सः। ई॒श॒त॒। १५।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- पायु᳓भिः
+- रक्ष (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- अघ᳓शंसः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
@@ -843,12 +879,13 @@ _______
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/23_sAvitragrahaH/upayAmagRhItaH.md">
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
-
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपयाम᳓-गृहीतो ऽसि।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -875,7 +912,7 @@ ________________
 
 उपयामगृहीतोसीति व्याख्यातम् । 'इयं वा उपयामः' तयैव गृहीतोसीति ।
 </details>
-
+</details>
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -898,6 +935,13 @@ to the god Savitr thee!
 <details><summary>पद-पाठः</summary>
 
 दे॒वाय॑ । त्वा॒ । स॒वि॒त्रे ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- देवा᳓य (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- सवित्रे᳓ (उदात्तयणो हल्पूर्वात् पा॰ ६.१.१७४)
 </details>
 </details>
 </div>

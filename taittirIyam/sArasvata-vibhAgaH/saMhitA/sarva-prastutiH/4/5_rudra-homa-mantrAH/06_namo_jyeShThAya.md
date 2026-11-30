@@ -45,6 +45,13 @@ Homage to the oldest,
 नमः॑ । ज्ये॒ष्ठाय॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- ज्येष्ठा᳓य
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 विद्यैश्वर्यादिभिरधिको ज्येष्ठः।  
@@ -71,6 +78,12 @@ and to the youngest.
 <details><summary>पद-पाठः</summary>
 
 क॒नि॒ष्ठाय॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कनिष्ठा᳓य
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -109,6 +122,12 @@ Homage to the first born,
 नमः॑ । पू॒र्व॒जायेति॑ पूर्व-जाय॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 पूर्वं जगदादौ हिरण्यगर्भरूपेणोत्पन्नः पूर्वजः।   
@@ -135,6 +154,11 @@ and to the later born.
 <details><summary>पद-पाठः</summary>
 
 अ॒प॒रजायेत्य॑पर-जाय॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -173,6 +197,13 @@ Homage to the midmost,
 नमः॑ । म॒ध्य॒माय॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- मध्यमा᳓य
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 मध्यकाले देवतिर्यगादिरूपेणोत्पन्नो मध्यमः ।
@@ -199,6 +230,11 @@ and to the immature.
 <details><summary>पद-पाठः</summary>
 
 अ॒प॒ग॒ल्भायेत्य॑प-ग॒ल्भाय॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -237,6 +273,13 @@ Homage to the hindmost,
 नमः॑ । ज॒घ॒न्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- जघन्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 जघने गवादीनां पश्चाद्भागे वत्सादिरूपेण भवो जघन्यः।      
@@ -263,6 +306,12 @@ and to him in the depth.
 <details><summary>पद-पाठः</summary>
 
 बुध्नि॑याय । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- बु᳓ध्नियाय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -301,6 +350,13 @@ Homage to Sobhya,
 नमः॑ । सो॒भ्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- सोभ्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 उभाम्यां पुण्यपापाभ्यां सह वर्तत इति सोमो मनुष्यलोकः।  
@@ -329,6 +385,11 @@ and to him of the amulet.
 <details><summary>पद-पाठः</summary>
 
 प्र॒ति॒स॒र्या॑येति॑ प्रति-स॒र्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -367,6 +428,13 @@ Homage to him who dwelleth with Yama,
 नमः॑ । याम्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- या᳓म्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 यमलोके पापिशिक्षकरूपेणोत्पन्नो याम्यः।   
@@ -393,6 +461,12 @@ and to him at peace.
 <details><summary>पद-पाठः</summary>
 
 क्षेम्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क्षे᳓म्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -432,6 +506,13 @@ Homage to him of the ploughed field,
 नमः॑ । उ॒र्व॒र्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- उर्वर्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 उर्वरा सर्वसस्याढ्या भूमिस्तामर्हसि धान्यविशेषरूपेणे त्युर्वर्यः।      
@@ -458,6 +539,12 @@ and to him of the threshing-floor.
 <details><summary>पद-पाठः</summary>
 
 खल्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ख᳓ल्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -496,6 +583,13 @@ Homage to him of fame,
 नमः॑ । श्लोक्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- श्लो᳓क्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 श्लोका वैदिकमन्त्रास्तत्प्रतिपाद्यत्वेन तत्र भवः श्लोक्यः।   
@@ -522,6 +616,14 @@ and to him at his end. Homage to him of the wood,
 <details><summary>पद-पाठः</summary>
 
 अ॒व॒सा॒न्या॑येत्य॑व-सा॒न्या॑य । च॒ । नमः॑ । वन्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- न᳓मः
+- व᳓न्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -567,6 +669,12 @@ and to him of the thicket.
 कक्ष्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क᳓क्ष्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 कक्षे लतादिरूपेण भवः कक्ष्यः।   
@@ -603,6 +711,13 @@ Homage to sound,
 नमः॑ । श्र॒वाय॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- श्रवा᳓य
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 श्रूयत इति श्रवः शब्दः।   
@@ -629,6 +744,11 @@ and to echo.
 <details><summary>पद-पाठः</summary>
 
 प्र॒ति॒श्र॒वायेति॑ प्रति-श्र॒वाय॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -667,6 +787,13 @@ Homage to him of the swift host,
 नमः॑ । आ॒शुषे॑णा॒येत्या॒शु-से॒ना॒य॒ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- आशु᳓-सेनाय (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 आशुः शीघ्रं गामिनी सेना यस्यासावाशुषेणः।  
@@ -693,6 +820,12 @@ and to him of the swift car.
 <details><summary>पद-पाठः</summary>
 
 आ॒शुर॑था॒येत्या॒शु-र॒था॒य॒ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आशु᳓-रथाय (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -731,6 +864,13 @@ Homage to the hero,
 नमः॑ । शूरा॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- शू᳓राय (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 शूरो युद्धे धैर्यवान्।   
@@ -757,6 +897,11 @@ and the destroyer.
 <details><summary>पद-पाठः</summary>
 
 अ॒व॒भि॒न्द॒त इत्य॑व-भि॒न्द॒ते । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -795,6 +940,13 @@ Homage to the armoured,
 नमः॑ । व॒र्मिणे॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- वर्मि᳓णे
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 वर्मी कञ्चुकोपेतः।  
@@ -821,6 +973,12 @@ and to the corsleted.
 <details><summary>पद-पाठः</summary>
 
 व॒रू॒थिने॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वरूथि᳓ने
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -859,6 +1017,13 @@ Homage to the mailed,
 नमः॑ । बि॒ल्मिने॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- बिल्मि᳓ने
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 बिल्मं विलेपेतं युद्धे शिरोरक्षकं तदस्यास्तीति बिल्मी।  
@@ -885,6 +1050,12 @@ and to the cuirassed.
 <details><summary>पद-पाठः</summary>
 
 क॒व॒चिने॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कवचि᳓ने
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -923,6 +1094,13 @@ Homage to the famous,
 नमः॑ । श्रु॒ताय॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- श्रुता᳓य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 श्रुतो वेदेषु प्रसिद्धः।   
@@ -949,6 +1127,11 @@ and to him of a famous host.
 <details><summary>पद-पाठः</summary>
 
 श्रु॒त॒से॒नायेति॑ श्रुत-से॒नाय॑ । च॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>

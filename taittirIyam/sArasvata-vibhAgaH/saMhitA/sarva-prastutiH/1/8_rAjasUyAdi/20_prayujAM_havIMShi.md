@@ -25,6 +25,13 @@ To Agni he offers on eight potsherds;
 आ॒ग्ने॒यम् । अ॒ष्टाक॑पाल॒मित्य॒ष्टा-क॒पा॒ल॒म् । निरिति॑ । व॒प॒ति॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आग्नेय᳓म्
+- निः᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- वपति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 1तस्मिन्नपराह्णे षड्भिः प्रयुजां हविर्भिर्यजते, तानि विदधाति - आग्नेयमिति ॥ प्रयुजां हविर्भिर्यक्ष्ये इति सङ्कल्पः । षड्ढविष्क एको यज्ञ इति आग्नेयेष्ट्यन्ते सत्यान् दूतान् दक्षिणाद्रव्यहस्तान् प्रतिराजभ्यः प्रहिणोति । 'अभ्यषिक्षि राजाऽभूवम्' इति चावेदनं, आगतेषु दक्षिणाद्रव्याणि ऋत्विग्भ्य एव ददाति । ततस्सौम्यसावित्रबार्हस्पत्यत्वाष्ट्रवैश्वानराणि हवींषि ।
@@ -52,6 +59,12 @@ to Soma, an oblation;
 
 सौ॒म्यम् । च॒रुम् ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सौम्य᳓म्
+- चरु᳓म्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -74,6 +87,11 @@ to Savitr on twelve potsherds;
 <details><summary>पद-पाठः</summary>
 
 सा॒वि॒त्रम् । द्वाद॑शकपाल॒मिति॒ द्वाद॑श-क॒पा॒ल॒म् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सावित्र᳓म्
 </details>
 </details>
 
@@ -98,6 +116,12 @@ to Brhaspati an oblation;
 
 बा॒र्ह॒स्प॒त्यम् । च॒रुम् ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- बार्हस्पत्य᳓म्
+- चरु᳓म्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -120,6 +144,11 @@ to Tvastr on eight potsherds;
 <details><summary>पद-पाठः</summary>
 
 त्वा॒ष्ट्रम् । अ॒ष्टाक॑पाल॒मित्य॒ष्टा-क॒पा॒ल॒म् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त्वाष्ट्र᳓म्
 </details>
 </details>
 
@@ -147,6 +176,13 @@ to (Agni) Vaiśvanara on twelve potsherds; the sacrificial fee is the southern d
 <details><summary>पद-पाठः</summary>
 
 वै॒श्वा॒न॒रम् । द्वाद॑शकपाल॒मिति॒ द्वाद॑श-क॒पा॒ल॒म् । दक्षि॑णः । र॒थ॒वा॒ह॒न॒वा॒ह इति॑ रथवाहन-वा॒हः । दक्षि॑णा ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वैश्वानर᳓म्
+- द᳓क्षिणः (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- द᳓क्षिणा (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -186,6 +222,14 @@ To Sarasvati he offers an oblation;
 सा॒र॒स्व॒तम् । च॒रुम् । निरिति॑ । व॒प॒ति॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सारस्वत᳓म्
+- चरु᳓म्
+- निः᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- वपति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 2श्वोभूते सारस्वतादीभिः प्रयुजां हविर्भिर्यजते, तानि विदधाति - सारस्वतं चरुमित्यादि ॥ सारस्वतपौष्णमैत्रवारुणक्षैत्रपत्यादित्यानि हवींषि । 
@@ -213,6 +257,12 @@ to Pusan an oblation;
 
 पौ॒ष्णम् । च॒रुम् ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पौष्ण᳓म्
+- चरु᳓म्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -235,6 +285,12 @@ to Mitra an oblation;
 <details><summary>पद-पाठः</summary>
 
 मै॒त्रम् । च॒रुम् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मैत्र᳓म्
+- चरु᳓म्
 </details>
 </details>
 
@@ -259,6 +315,12 @@ to Varuna an oblation;
 
 वा॒रु॒णम् । च॒रुम् ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वारुण᳓म्
+- चरु᳓म्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -281,6 +343,11 @@ to the lord of the fields an oblation;
 <details><summary>पद-पाठः</summary>
 
 क्षै॒त्र॒प॒त्यमिति॑ क्षैत्र-प॒त्यम् । च॒रुम् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- चरु᳓म्
 </details>
 </details>
 
@@ -305,6 +372,12 @@ to the Adityas an oblation;
 
 आ॒दि॒त्यम् । च॒रुम् ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आदित्य᳓म्
+- चरु᳓म्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -327,6 +400,11 @@ the sacrificial fee is the northern drawer of the chariot stand.
 <details><summary>पद-पाठः</summary>
 
 उत्त॑र॒ इत्युत्-त॒रः॒ । र॒थ॒वा॒ह॒न॒वा॒ह इति॑ रथवाहन-वा॒हः । दक्षि॑णा ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- द᳓क्षिणा (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

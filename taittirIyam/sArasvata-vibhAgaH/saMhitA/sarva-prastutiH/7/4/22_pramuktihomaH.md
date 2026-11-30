@@ -38,6 +38,12 @@ To the bound hail!
 सि॒ताय॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सिता᳓य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 इति भट्टभास्करमिश्रविरचिते ज्ञानयज्ञास्ये यजुर्वेदभाष्ये सप्तमे काण्डे चतुर्थे प्रश्ने द्वाविंशोनुवाकः ॥
@@ -65,6 +71,12 @@ To the unbound hail!
 
 असि॑ताय । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓सिताय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -87,6 +99,12 @@ To the fastened hail!
 <details><summary>पद-पाठः</summary>
 
 अ॒भिहि॑ता॒येत्य॒भि-हि॒ता॒य॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अभि᳓-हिताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -111,6 +129,12 @@ To the unfastened hail!
 
 अन॑भिहिता॒येत्यन॑भि-हि॒ता॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓नभि-हिताय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -133,6 +157,12 @@ To the yoked hail!
 <details><summary>पद-पाठः</summary>
 
 यु॒क्ताय॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- युक्ता᳓य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -157,6 +187,12 @@ To the unyoked hail!
 
 अयु॑क्ताय । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓युक्ताय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -179,6 +215,12 @@ To the well-yoked hail!
 <details><summary>पद-पाठः</summary>
 
 सुयु॑क्ता॒येति॒ सु-यु॒क्ता॒य॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सु᳓-युक्ताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -203,6 +245,12 @@ To the unyoked hail!
 
 उद्यु॑क्ता॒येत्युत्-यु॒क्ता॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उ᳓त्-युक्ताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -225,6 +273,12 @@ To the one set free hail!
 <details><summary>पद-पाठः</summary>
 
 विमु॑क्ता॒येति॒ वि-मु॒क्ता॒य॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓-मुक्ताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -249,6 +303,12 @@ To the one lot go hail!
 
 प्रमु॑क्ता॒येति॒ प्र-मु॒क्ता॒य॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्र᳓-मुक्ताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -271,6 +331,12 @@ To that which moveth crookedly hail!
 <details><summary>पद-पाठः</summary>
 
 वञ्च॑ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓ञ्चते (शतृ पा॰ ३.१.४ / ६.१.१९७)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -295,6 +361,11 @@ To that which moveth around hail!
 
 प॒रि॒वञ्च॑त॒ इति॑ परि-वञ्च॑ते । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -317,6 +388,11 @@ To that which moveth together hail!
 <details><summary>पद-पाठः</summary>
 
 सव्ँ॒वञ्च॑त॒ इति॑ सम्-वञ्च॑ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -341,6 +417,11 @@ To that which moveth along hail!
 
 अ॒नु॒वञ्च॑त॒ इत्य॑नु-वञ्च॑ते । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -363,6 +444,11 @@ To that which goeth hail!
 <details><summary>पद-पाठः</summary>
 
 उ॒द्वञ्च॑त॒ इत्यु॑त्-वञ्च॑ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -387,6 +473,12 @@ To that which riseth hail!
 
 य॒ते । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- यते᳓ (शतुरनुमो नद्यजादी पा॰ ६.१.१७३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -409,6 +501,12 @@ To that which runneth hail!
 <details><summary>पद-पाठः</summary>
 
 धाव॑ते । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- धा᳓वते (पादादावनिघातः पा॰ ८.१.२८; शप् अनुदात्त पा॰ ३.१.४)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -433,6 +531,12 @@ To that which standeth hail!
 
 तिष्ठ॑ते । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ति᳓ष्ठते (पादादावनिघातः पा॰ ८.१.२८; शप् अनुदात्त पा॰ ३.१.४)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -455,5 +559,11 @@ To all hail!
 <details><summary>पद-पाठः</summary>
 
 सर्व॑स्मै । स्वाहा॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓र्वस्मै (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>

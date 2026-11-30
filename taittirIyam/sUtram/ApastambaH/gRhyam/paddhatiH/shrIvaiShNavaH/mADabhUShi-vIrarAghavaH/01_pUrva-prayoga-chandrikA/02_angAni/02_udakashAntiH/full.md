@@ -280,6 +280,7 @@ title = "+०२ उदकशान्तिः (पूर्णपाठः)"
 
 
 
+
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="../03_japaH">
 
 </div>
@@ -3094,6 +3095,7 @@ title = "+०२ उदकशान्तिः (पूर्णपाठः)"
 
 
 
+
 <div class="js_include" includetitle="false" newlevelforh1="6" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/7_ekAha-visheShAdi/07_odana-savaH_-_siMhe_vyAghre">
 <details open><summary><h4>०७ ओदन-सवः - सिंहे व्याघ्रे ...{Loading}...</h4></summary>
 <details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
@@ -3238,13 +3240,12 @@ title = "+०२ उदकशान्तिः (पूर्णपाठः)"
 
 </details>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 इम᳓म् अग्न आ᳓युषे व᳓र्चसे **कृधि** ।  
 प्रियँ᳓ रे᳓तो वरुण सोम राजन् ।  
 माते᳓वास्मा अदिते श᳓र्म **यच्छ** ।  
 वि᳓श्वे देवा ज᳓र-दष्टिर् य᳓था᳓ **ऽसत्** ॥20॥
-
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १५ आयुर् असि</summary>
@@ -3263,13 +3264,12 @@ title = "+०२ उदकशान्तिः (पूर्णपाठः)"
 
 </details>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 समुद्र᳓ **इवासि** गह्म᳓ना ।  
 सो᳓म इवास्य् **अ᳓दाभ्यः** ।  
 अग्नि᳓र् इव विश्व᳓तᳶ प्रत्य᳓ङ्ङ् ।  
 सू᳓र्य इव ज्यो᳓तिषा विभूः᳓ ॥21॥+++(5)+++
-
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १६ अपाय्ँ यो</summary>
@@ -4710,6 +4710,7 @@ title = "+०२ उदकशान्तिः (पूर्णपाठः)"
 
 
 
+
 'नवोनवो भवति' इत्यनुवाकान्
 
 <div class="js_include" includetitle="false" newlevelforh1="6" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/1_nAxatrAdi/3_chAndramAsAdInAM_saptAnAmiShTInAM_yAjyAnuvAkyAH">
@@ -4731,22 +4732,20 @@ title = "+०२ उदकशान्तिः (पूर्णपाठः)"
 
 </details>
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 ये᳓ वि᳓रूपे स᳓मनसा सव्ँ व्य᳓यन्ती ।  
 समान᳓न्त᳓न्तुम्परितातना᳓ ते ।  
 विभू᳓ प्रभू᳓ अनुभू᳓ विश्व᳓तो हुवे ।   
 ते᳓ नो न᳓क्षत्रे ह᳓वमा᳓गमेतम् ।
-
 </details>
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 वय᳓न्देवी᳓ ब्र᳓ह्मणा सव्ँ विदानाः᳓ ।     
 सुर᳓त्नासो देव᳓वीतिन्द᳓धानाः ।   
 अहोरात्रे᳓ हवि᳓षा वर्ध᳓यन्तः ।        
-अ᳓ति पाप्मा᳓नम᳓ति मुक्त्या गमेम ।  
-
+अ᳓ति पाप्मा᳓नम᳓ति मुक्त्या गमेम ।
 </details>
 
 <details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
@@ -4766,22 +4765,20 @@ title = "+०२ उदकशान्तिः (पूर्णपाठः)"
 
 </details>
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 स᳓म्भक्ते᳓न गमेमहि ।  
 त᳓न्नो न᳓क्षत्रमर्चिम᳓त् ।  
 भानुम᳓त्ते᳓ज उच्च᳓रत् ।  
-उ᳓पयज्ञ᳓मिहा᳓गमत् ॥25॥  
-
+उ᳓पयज्ञ᳓मिहा᳓गमत् ॥25॥
 </details>
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 प्र᳓ न᳓क्षत्राय देवा᳓य ।  
 इ᳓न्द्राये᳓न्दुँ हवामहे ।  
 स᳓नस्सविता᳓ सुवत्सनि᳓म् ।  
-पुष्टिदाव्ँ᳓ वीर᳓वत्तमम् ।  
-
+पुष्टिदाव्ँ᳓ वीर᳓वत्तमम् ।
 </details>
 
 <details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
@@ -5816,6 +5813,7 @@ title = "+०२ उदकशान्तिः (पूर्णपाठः)"
 
 
 
+
 'यो ब्रह्मा ब्रह्मण' इति घृतसूक्तं च जपित्वा, 
 
 <div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantrAdi/AyuShya-ghRta-sUktam__yo_brahmA">
@@ -6118,6 +6116,23 @@ O Visnu, as our nearest, O mighty one, grant us protection; the streams dripping
 <details><summary>पद-पाठः</summary>
 
 विष्णो॒ इति॑ । त्वम् । नः॒ । अन्त॑मः । शर्म॑ । य॒च्छ॒ । स॒ह॒न्त्य॒ ॥ प्रेति॑ । ते॒ । धाराः॑ । म॒धु॒श्चुत॒ इति॑ मधु-श्चुतः॑ । उत्स॑म् । दु॒ह्र॒ते॒ । अक्षि॑तम् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓ष्णो
+- त्व᳓म्
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- अ᳓न्तमः (तमप् पित् अनुदात्तः पा॰ ३.१.४)
+- श᳓र्म (उणा॰ ४.१४४ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- यच्छ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- सहन्त्य
+- प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- धा᳓राः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- उ᳓त्सम्
+- दुह्रते
+- अ᳓क्षितम्
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

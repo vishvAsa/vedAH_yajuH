@@ -118,6 +118,25 @@ sū́ryaḥ ← sū́rya- (nominal stem)
 आ । त्वा॒ । पृ॒ण॒क्तु॒ । इ॒न्द्रि॒यम् । रजः॑ । सू॒र्यः॑ । न । र॒श्मिऽभिः॑ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓सावि (पादादावनिघातः पा॰ ८.१.२८; पा॰ ६.४.७१)
+- सो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- इन्द्र (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- श᳓विष्ठ (आमन्त्रितम् आद्युदात्तम्, पा॰ ६.१.१९८)
+- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- गहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- पृणक्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- इन्द्रिय᳓म्
+- र᳓जः (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- सूर्यः᳙ (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- रश्मि᳓-भिः
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *asāvi* ← *su*
@@ -365,12 +384,13 @@ _______
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
-
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपयाम᳓-गृहीतो ऽसि।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -397,7 +417,7 @@ ________________
 
 उपयामगृहीतोसीति व्याख्यातम् । 'इयं वा उपयामः' तयैव गृहीतोसीति ।
 </details>
-
+</details>
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -422,6 +442,14 @@ to Indra of the Sodaśin thee!
 <details><summary>पद-पाठः</summary>
 
 उ॒प॒या॒मगृ॑हीत॒ इत्यु॑पया॒म-गृ॒ही॒तः॒ । अ॒सि॒ । इन्द्रा॑य । त्वा॒ । षो॒ड॒शिने॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- षोडशि᳓ने
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -461,6 +489,16 @@ This is thy birthplace; to Indra of the Sodaśin thee!
 <details><summary>पद-पाठः</summary>
 
 ए॒षः । ते॒ । योनिः॑ । इन्द्रा॑य । त्वा॒ । षो॒ड॒शिने॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एषः᳓
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- यो᳓निः
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- षोडशि᳓ने
 </details>
 </details>
 </div>

@@ -1451,7 +1451,7 @@ there is nothing here for the non-Brahmin.
 - {दिव्य᳓न्न᳓भो गच्छतु य᳓त्स्वा᳓हा ।}
 </div>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/05_aiShTikayAjamAnamantrAH/29_samanktAmbarhirhaviShA.md">
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 May the sacrificial grass be anointed with the oblation, with ghee,  
@@ -1483,7 +1483,7 @@ Let it be anointed with Indra, with the All-Gods;
 समि-  
 न्द्रे॑ण॒ विश्वे॑भिर्दे॒वेभि॑रक्ताम् ।
 </details>
-</div>
+</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1865,6 +1865,31 @@ We sacrifice to the vigorous bull,
 अदा॑रऽसृत्। भ॒व॒तु॒। दे॒व॒। सो॒म॒। अ॒स्मिन्। य॒ज्ञे। म॒रु॒तः॒। मृ॒डत॑। नः॒। मा। नः॒। वि॒द॒त्। अ॒भि॒ऽभाः। मो इति॑। अश॑स्तिः। मा। नः॒। वि॒द॒त्। वृ॒जि॒ना। द्वेष्या॑। या।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓दार-सृत्
+- भवतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- देव (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- सोम
+- अस्मि᳓न्
+- यज्ञे᳓ (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- मरुतः
+- मृड᳓त (तुदादिभ्यः शः पा॰ ३.१.७७)
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- विदत्
+- अभि-भाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- मो᳓
+- अ᳓शस्तिः
+- मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- विदत्
+- वृजिना᳓
+- द्वे᳓ष्या (यत् यतोऽनावः पा॰ ६.१.२१३)
+- या᳓
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
 अ᳓दार-सृत् । भवत । देव । सोम । अस्मि᳓न् । यज्ञे᳓ । मरुतः । मृडता । नः । मा᳓ । नः । विदत् । अभि᳓ । भामः᳓ । अ᳓शस्तिः । मा᳓ । नः । विदत् । वृज᳓ना । द्वे᳓ष्या । या᳓ ।
@@ -1970,7 +1995,7 @@ We sacrifice to the vigorous bull,
 पूर्ण᳓मासाय स्वा᳓हा ।
 </div>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/05_aiShTikayAjamAnamantrAH/37_RShabhav.N_vAjinav.Nvayam.md">
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 the full moon.  
@@ -2012,7 +2037,7 @@ The auspicious, very benevolent new moon,
 स च देवः सुराधसे शोभनधन-हेतवे प्राणाय प्राणवृत्ति-स्थित्यर्थं नः अस्माकं सुवीर्यं शोभनापत्य-युक्तं सहस्रिणं सहस्रसंख्या-युक्तं रायस्पोषं धन-पुष्टिं दोहतां दोग्धां संपादयतु इति अर्थः ।  
 पूर्णमासाय देवाय स्वाहा इदं हविः स्वाहुतम्-अस्तु ।
 </details>
-</div>
+</details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/05_aiShTikayAjamAnamantrAH/38_amAvAsyA_subhagA_sushevA.md">
 अमावास्या᳙ सुभ᳓गा सुशे᳓वा ।  
@@ -2023,7 +2048,7 @@ The auspicious, very benevolent new moon,
 अमावास्या᳙यै स्वा᳓हा ।
 </div>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/05_aiShTikayAjamAnamantrAH/38_amAvAsyA_subhagA_sushevA.md">
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 swelling ever more like a milk cow,  
@@ -2066,7 +2091,7 @@ Svāhā to the new moon!
 सा नः इति-आदि पूर्ववत् ।  
 अपानाय आपानवृत्ति-स्थित्यर्थम् ।
 </details>
-</div>
+</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

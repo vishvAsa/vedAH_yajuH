@@ -121,9 +121,28 @@ vāvr̥dhe ← √vr̥dh- (root)
 स्तोमैः॑ । व॒त्सस्य॑ । व॒वृ॒धे॒ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- महा᳓न्
+- इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- यः᳓
+- ओ᳓जसा (उणा॰ ४.१९१ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- पर्ज᳓न्यः
+- वृष्टिमा᳓न्-इव (इव अनुदात्तम् पा॰ ८.१.१८)
+- स्तो᳓मैः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- वत्स᳓स्य
+- ववृधे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 म॒हान्। इन्द्रः॑। यः। ओज॑सा। प॒र्जन्यः॑। वृ॒ष्टि॒माँ२इ॑व। वृ॒ष्टि॒मानि॒वेति॑ वृष्टि॒मान्ऽइ॑व। स्तोमैः॑। व॒त्सस्य॑। वा॒वृ॒धे॒। व॒वृ॒ध इति॑ ववृधे।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- वृष्टिमाँ᳓इव
+- वावृधे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 2/10 व्यत्यस्त-स्वराः)</summary>
@@ -350,7 +369,7 @@ _______
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपयाम᳓-गृहीतो ऽसि।
@@ -407,6 +426,11 @@ to Mahendra thee!
 
 म॒हे॒न्द्रायेति॑ महा-इ॒न्द्राय॑ । त्वा॒ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+</details>
 </details>
 
 _______
@@ -439,6 +463,14 @@ This is thy birthplace; to Mahendra thee!
 <details><summary>पद-पाठः</summary>
 
 ए॒षः । ते॒ । योनिः॑ । म॒हे॒न्द्रायेति॑ महा-इ॒न्द्राय॑ । त्वा॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एषः᳓
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- यो᳓निः
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 </details>
 </details>
 </div>

@@ -44,6 +44,13 @@ title = "०९ यज्ञतन्वाख्येष्टकोपधा�
 प्र॒जाप॑ति॒रिति॑ प्र॒जा-प॒तिः॒ । मन॑सा । अन्धः॑ । अच्छे॑त॒ इत्यच्छ॑-इ॒तः॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्रजा᳓-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
+- म᳓नसा
+- अ᳓न्धः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अत्र संकल्पमारभ्य समाप्तिपर्यन्तं ये सोमयागास्ते यज्ञ पुरुषस्य तनुविशेषाः।  
@@ -78,6 +85,12 @@ the creator in the consecration;
 धा॒ता । दी॒क्षाया॑म् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- धाता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
+- दीक्षा᳓याम्
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 दीक्षायां यो विग्रहो यज्ञसंबन्धी सधाता धातुसदृशमूर्तिः ।  
@@ -108,6 +121,12 @@ Savitr in the bearing;
 स॒वि॒ता । भृ॒त्याम् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सविता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
+- भृत्या᳓म् (क्तिच् चितः पा॰ ६.१.१६३)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 भृतिर्यज्ञ भिक्षा तस्यां सवितृसमानमूर्तिर्यज्ञतनुः ।   
@@ -134,6 +153,11 @@ Pusan in the cow for the purchase of the Soma;
 <details><summary>पद-पाठः</summary>
 
 पू॒षा । सो॒म॒क्रय॑ण्या॒मिति॑ सोम-क्रय॑ण्याम् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पूषा᳓
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -164,6 +188,11 @@ Varuna when bound (in the cloth);
 वरु॑णः । उप॑नद्ध॒ इत्युप॑-न॒द्धः॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓रुणः (उनर्वन्नन्तानाम् फि॰ २.९)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 उपनद्धो वस्त्रेण बद्धो चः सोमः स वरुणसमानशरीरो यज्ञपुरुषः ।   
@@ -192,6 +221,12 @@ Asura in the being bought;
 असु॑रः । क्री॒यमा॑णः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓सुरः
+- क्रीय᳓माणः (यक् पा॰ ३.१.६७, पा॰ ३.१.३)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 क्रीयामाणो यः सोऽयमसुर इन्द्रसमानविग्रहः, शत्रू नस्यति क्षिप तीत्यसुरः असून्प्राणान्राति ददातीति वाऽसुरः ।  
@@ -218,6 +253,12 @@ Mitra when purchased;
 <details><summary>पद-पाठः</summary>
 
 मि॒त्रः । क्री॒तः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मित्रः᳓
+- क्रीतः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -276,6 +317,11 @@ delighter of men when being carried forward;
 न॒रन्धि॑षः । प्रो॒ह्यमा॑ण॒ इति॑ प्र-उ॒ह्यमा॑नः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- नर᳓न्धिषः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 प्रोह्यमाणः शकटेन प्राग्वंशं प्रति नीयमानो यः सोमः  सोऽयं नरंधिषोऽग्निसमासविग्रहो यज्ञः, नरैर्यजमानैर्धीयत आधीयत इति नरंविषोऽग्निः ।   
@@ -332,6 +378,11 @@ Prajapati being carried forward;
 प्र॒जाप॑ति॒रिति॑ प्र॒जा-प॒तिः॒ । प्र॒णी॒यमा॑न॒ इति॑ प्र-नी॒यमा॑नः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्रजा᳓-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 प्रणीयमानः प्राग्वंशादाग्राघ्रिं प्रति नियमानो यः सोमः सोऽयं प्रजापतिसमानविग्रहः ।  
@@ -358,6 +409,11 @@ Agni in the Agnidh's altar;
 <details><summary>पद-पाठः</summary>
 
 अ॒ग्निः । आग्नी॑ध्र॒ इत्याग्नि॑-इ॒ध्रे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -389,6 +445,11 @@ Brhaspati being carried forward from the Agnidh's altar;
 बृह॒स्पतिः॑ । आग्नी॑ध्रा॒दित्याग्नि॑-इ॒ध्रा॒त् । प्र॒णी॒यमा॑न॒ इति॑ प्र-नी॒यमा॑नः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- बृ᳓हस्प᳓तिः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 आग्नीघ्राद्वीवर्धानं प्रति नीयमानो यः सोमः स बृहस्पतिसमानविग्रहः ।   
@@ -415,6 +476,11 @@ Indra in the oblation-holder;
 <details><summary>पद-पाठः</summary>
 
 इन्द्रः॑ । ह॒वि॒र्धान॒ इति॑ हविः-धाने॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -445,6 +511,11 @@ Aditi when put in place;
 अदि॑तिः । आसा॑दित॒ इत्या-सा॒दि॒तः॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓दितिः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 आसादित आसन्द्यां स्थापितः सोमोऽदितिसमानविग्रहः ।   
@@ -471,6 +542,11 @@ Visnu when being taken down;
 <details><summary>पद-पाठः</summary>
 
 विष्णुः॑ । उ॒पा॒व॒ह्रि॒यमा॑ण॒ इत्यु॑प-अ॒व॒ह्रि॒यमा॑णः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓ष्णुः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -501,6 +577,11 @@ Atharvan when produced;
 अथ॑र्वा । उपो॑त्त॒ इत्युप॑-उ॒त्तः॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓थर्वा
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 उपोत्तो वसतीवरीभिरद्भिः क्लेदितः सोमोऽथर्वाऽथर्वऋषिसमानविग्रहः ।   
@@ -527,6 +608,11 @@ Yama when pressed;
 <details><summary>पद-पाठः</summary>
 
 य॒मः । अ॒भिषु॑त॒ इत्य॒भि-सु॒तः॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- यमः᳓
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -585,6 +671,12 @@ Vayu when purifying;
 वा॒युः । पू॒यमा॑नः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वायुः᳓ (पादादावनिघातः पा॰ ८.१.२८; यासुट् परस्मैपदेषूदात्तो ङिच्च पा॰ ३.४.१०३)
+- पूय᳓मानः (यक् पा॰ ३.१.६७, पा॰ ३.१.३)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 पूयमानो दशापवित्रेण शोध्यगानः सोमा वायुर्वायुसमानविग्रहः ।   
@@ -613,6 +705,11 @@ Mitra when mixed with milk;
 मि॒त्रः । क्षी॒र॒श्रिरिति॑ क्षीर-श्रीः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मित्रः᳓
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 क्षीरश्रीर्मैत्रावरुणग्रहे पयसा मिश्रितः सोमो मित्रसमानविग्रहः ।  
@@ -639,6 +736,11 @@ the Manthin when mixed with meal;
 <details><summary>पद-पाठः</summary>
 
 म॒न्थी । स॒क्तु॒श्रीरिति॑ सक्तु-श्रीः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मन्थी᳓
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -697,6 +799,11 @@ Rudra when offered;
 रु॒द्रः । आहु॑त॒ इत्या-हु॒तः॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- रुद्रः᳓
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 आहुतो वह्नौ प्रक्षिप्तः सोनो रुद्रसमानविग्रहः य़
@@ -723,6 +830,11 @@ Vayu when revolving;
 <details><summary>पद-पाठः</summary>
 
 वा॒युः । आवृ॑त्त॒ इत्या-वृ॒त्तः॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वायुः᳓ (पादादावनिघातः पा॰ ८.१.२८; यासुट् परस्मैपदेषूदात्तो ङिच्च पा॰ ३.४.१०३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -753,6 +865,11 @@ the watcher of men when looked at;
 नृ॒चक्षा॒ इति॑ नृ-चक्षाः॑ । प्रति॑ख्यात॒ इति॒ प्रति॑-ख्या॒तः॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्र᳓ति-ख्यातः (गतिरनन्तरः पा॰ ६.२.४९)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 प्रतिख्यातो भक्षार्थमेवेक्षितः सोमो नृचक्षा मनुष्यदृष्टिसमानविग्रहः
@@ -779,6 +896,11 @@ the consumer when arrived;
 <details><summary>पद-पाठः</summary>
 
 भ॒क्षः । आग॑त॒ इत्या-ग॒तः॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भक्षः᳓
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -809,6 +931,12 @@ the Naraśaṁsa of the fathers;
 पि॒तृ॒णाम् । ना॒रा॒शँ॒सः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पितृणा᳓म्
+- नाराशँसः᳓
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 नारशंसो भक्षितशेषः सन्पुनर्वसतीवरीभिराप्यायितः सोम पितृसमानविग्रहः ।  
@@ -835,6 +963,12 @@ then taken;
 <details><summary>पद-पाठः</summary>
 
 असुः॑ । आत्तः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓सुः (पादादावनिघातः पा॰ ८.१.२८; पा॰ ६.४.७१)
+- आ᳓त्तः (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -867,6 +1001,12 @@ the ocean at the final bath;
 सिन्धुः॑ । अ॒व॒भृ॒थमित्य॑व-भृ॒थम् । अ॒व॒प्र॒यन्नित्य॑व-प्र॒यन् । स॒मु॒द्रः । अव॑गत॒ इत्यव॑-ग॒तः॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सि᳓न्धुः
+- समुद्रः᳓
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अवभृथमवप्रयन्नवभृथर्मार्थं मार्गे गच्छन्सोमः सिन्धुर्नदीदेवतासमानविग्रहः ।   
@@ -897,6 +1037,11 @@ water when gone to the goal;
 स॒लि॒लः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सलिलः᳓
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अवगतोऽवभृथप्रदेशं प्राप्तः सोमः समुद्रदेवतासमानविग्रहः ।  
@@ -925,6 +1070,12 @@ the heaven when arrived at the end;
 प्रप्लु॑त॒ इति॒ प्र-प्लु॒तः॒ । सुवः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्र᳓-प्लुतः (गतिरनन्तरः पा॰ ६.२.४९)
+- सु᳓वः (पा॰ ६.१.१८६)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 प्रप्लुतो जले प्रक्षिप्तः सोमो जलदेवतासमानविग्रहः ।   
@@ -951,6 +1102,11 @@ heaven when gone to the goal.
 <details><summary>पद-पाठः</summary>
 
 उ॒दृच॒मित्यु॑त्-ऋच॑म् । ग॒तः ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- गतः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 </details>
 
 <details><summary>सायण-टीका</summary>

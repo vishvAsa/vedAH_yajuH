@@ -108,9 +108,28 @@ víśvam ← víśva- (nominal stem)
 विश्व॑म् । आ । भा॒सि॒ । रो॒च॒नम् ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- तर᳓णिः
+- विश्व᳓-दर्शतः (बहुव्रीहौ विश्वं संज्ञायाम् पा॰ ६.२.१०६)
+- ज्योतिः-कृ᳓त् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- सूर्य (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- वि᳓श्वम् (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- भासि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- रोचन᳓म्
+</details>
+
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 त॒रणिः॑। वि॒श्वद॑र्शत॒ इति॑ वि॒श्वऽद॑र्शतः। ज्यो॒ति॒ष्कृत्। ज्यो॒तिः॒कृदिति॑ ज्योतिः॒ऽकृत्। अ॒सि॒। सू॒र्य्य॒। विश्व॑म्। आ। भा॒सि॒। रो॒च॒नम्। ३६।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- ज्योतिष्कृ᳓त्
+- सूर्य्य (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -121,6 +140,11 @@ víśvam ← víśva- (nominal stem)
 <details><summary>पदपाठः - शौनकः</summary>
 
 त॒रणिः॑। वि॒श्वऽद॑र्शतः। ज्यो॒तिः॒ऽकृत्। अ॒सि॒। सू॒र्य॒। विश्व॑म्। आ। भा॒सि॒। रो॒च॒न॒। २.१९।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - शौनकः</summary>
+
+- रोचन
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -478,12 +502,13 @@ Für alle sichtbar, schnellen Laufs erzeugst du Licht, o Sonnengott, Den ganzen 
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
-
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपयाम᳓-गृहीतो ऽसि।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -510,7 +535,7 @@ ________________
 
 उपयामगृहीतोसीति व्याख्यातम् । 'इयं वा उपयामः' तयैव गृहीतोसीति ।
 </details>
-
+</details>
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -533,6 +558,13 @@ ________________
 <details><summary>पद-पाठः</summary>
 
 [विश्वे॑भ्यः । त्वा॒ । दे॒वेभ्यः॑ ।]
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓श्वेभ्यः (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- देवे᳓भ्यः (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -580,6 +612,14 @@ thou art the good leader;
 आ॒ग्र॒य॒णः । अ॒सि॒ । स्वा॑ग्रयण॒ इति॒ सु-आ॒ग्र॒य॒णः॒ । जिन्व॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आग्रयणः᳓
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- सु᳓-आग्रयणः (गतिरनन्तरः पा॰ ६.२.४९)
+- जि᳓न्व (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 आग्रयणोसि आग्रयणाख्यो ग्रहस्त्वमस्ति । अग्रे इर्यते गृह्यत इत्यग्रयणः ग्रहाणामग्रेसरोसि । 'ते देवा आग्रयाणाग्रान्ग्रहानपश्यन्' इति ब्राह्मणम् । शकन्ध्वादित्वात्पररूपत्वम् । अग्रयाण एवाग्रयणाः । 'सान्नाय्यानुजावर' इत्यादिना स्वार्थिकोण्निपातितः । यद्वा - वाचा अग्रे प्रथममीयत इत्याग्रयणः । 'वाग्वै देवेभ्यः' इत्यादि ब्राह्मणं 'तदाग्रयणस्याग्रयणत्वम्' इत्यन्तम् ।
@@ -611,6 +651,12 @@ quicken the lord of the sacrifice;
 य॒ज्ञम् । जिन्व॑ । य॒ज्ञप॑ति॒मिति॑ य॒ज्ञ-प॒ति॒म् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- यज्ञ᳓म् (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- जि᳓न्व (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 यस्मादीदृशस्त्वमसि तस्माज्जिन्व प्रीणय यज्ञं, यज्ञपतिं च जिन्व । उभयत्रापि वाक्यादित्वान्न निहन्यते । जिवि प्रीणने ।
@@ -637,6 +683,13 @@ guard the pressings;
 <details><summary>पद-पाठः</summary>
 
 अ॒भि । सव॑ना । पा॒हि॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
+- स᳓वना
+- पाहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -668,6 +721,17 @@ do thou guard the folk with thy power;
 <details><summary>पद-पाठः</summary>
 
 विष्णुः॑ । त्वाम् । पा॒तु॒ । विश॑म् । त्वम् । पा॒हि॒ । इ॒न्द्रि॒येण॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓ष्णुः
+- त्वा᳓म्
+- पातु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- वि᳓शम्
+- त्व᳓म्
+- पाहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- इन्द्रिये᳓ण
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -708,6 +772,13 @@ this is thy birthplace;
 
 ए॒षः । ते॒ । योनिः॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एषः᳓
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- यो᳓निः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -730,6 +801,13 @@ to the All-gods thee!
 <details><summary>पद-पाठः</summary>
 
 विश्वे॑भ्यः । त्वा॒ । दे॒वेभ्यः॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓श्वेभ्यः (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- देवे᳓भ्यः (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -759,6 +837,13 @@ to Surya the radiant thee!
 <details><summary>पद-पाठः</summary>
 
 सूर्या॑य । त्वा॒ । भ्राज॑स्वते ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सू᳓र्याय
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- भ्रा᳓जस्वते (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 </details>
 </details>
 
@@ -791,6 +876,16 @@ This is thy birthplace; to Surya the radiant thee!
 <details><summary>पद-पाठः</summary>
 
 ए॒षः । ते॒ । योनिः॑ । सूर्या॑य । त्वा॒ । भ्राज॑स्वते ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एषः᳓
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- यो᳓निः
+- सू᳓र्याय
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- भ्रा᳓जस्वते (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

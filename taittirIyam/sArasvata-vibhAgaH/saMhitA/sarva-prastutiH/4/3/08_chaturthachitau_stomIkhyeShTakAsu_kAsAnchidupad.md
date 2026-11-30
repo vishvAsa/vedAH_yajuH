@@ -43,6 +43,11 @@ title = "०८ चतुर्थचितौ स्तोमीख्येष
 आ॒शुः । त्रि॒वृदिति॑ त्रि-वृत् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आशुः᳓
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अत्र त्रिवृत्पञ्चदशसप्तदशाष्टादशनवदशादिशब्दाः स्तोमविशेषवाचिनः ।  
@@ -83,6 +88,11 @@ the shining, the fifteenfold;
 भा॒न्तः । प॒ञ्च॒द॒श इति॑ पञ्च-द॒शः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भान्तः᳓
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 भान्तो भासमानः ।   
@@ -109,6 +119,11 @@ the sky, the seventeenfold;
 <details><summary>पद-पाठः</summary>
 
 व्यो॑मेति॒ वि-ओ॒म॒ । स॒प्त॒द॒श इति॑ सप्त-द॒शः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓-ओम (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -139,6 +154,11 @@ speed, the eighteenfold;
 प्रतू॑र्ति॒रिति॒ प्र-तू॒र्तिः॒ । अ॒ष्टा॒द॒श इत्य॑ष्टा-द॒शः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्र᳓-तूर्तिः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 प्रकृष्टां तूर्तिस्त्वरा यस्यासौ प्रतूर्तिः ।  
@@ -166,6 +186,11 @@ fervour, the nineteenfold;
 <details><summary>पद-पाठः</summary>
 
 तपः॑ । न॒व॒द॒श इति॑ नव-द॒शः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓पः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -225,6 +250,11 @@ support, the twenty-onefold;
 ध॒रुणः॑ । ए॒क॒विँ॒श इत्ये॑क-विँ॒शः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- धरु᳓णः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 धरुणो धारकः ।    
@@ -251,6 +281,12 @@ radiance, the twenty-twofold;
 <details><summary>पद-पाठः</summary>
 
 वर्चः॑ । द्वा॒विँ॒शः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓र्चः
+- द्वाविँशः᳓
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -309,6 +345,11 @@ the womb, the twenty-fourfold;
 योनिः॑ । च॒तु॒र्विँ॒श इति॑ चतुः-विँ॒शः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- यो᳓निः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 योनिः प्रजोत्पादकः ।  
@@ -335,6 +376,11 @@ the embryo, the twenty-fivefold;
 <details><summary>पद-पाठः</summary>
 
 गर्भाः॑ । प॒ञ्च॒विँ॒श इति॑ पञ्च-विँ॒शः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ग᳓र्भाः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -365,6 +411,11 @@ might, the twenty-sevenfold;
 ओजः॑ । त्रि॒ण॒व इति॑ त्रि-न॒वः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ओ᳓जः (उणा॰ ४.१९१ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 ओजोऽष्टमधातु ।   
@@ -391,6 +442,11 @@ inspiration, the thirty-onefold;
 <details><summary>पद-पाठः</summary>
 
 क्रतुः॑ । ए॒क॒त्रिँ॒श इत्ये॑क-त्रिँ॒शः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क्र᳓तुः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -460,6 +516,12 @@ the summit of the ruddy sun is the thirty-four-fold;
 ब्र॒ध्नस्य॑। वि॒ष्टप॑म्। च॒तु॒स्त्रिँ॒श इति॑ चतुःऽत्रिँ॒शः।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ब्रध्न᳓स्य
+- विष्ट᳓पम्
+</details>
+
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 ब्र॒ध्नस्य॑ । वि॒ष्टप॑म् । च॒तु॒स्त्रिँ॒श इति॑ चतुः-त्रिँ॒शः ।
@@ -511,6 +573,11 @@ the vault, the thirty-sixfold;
 <details><summary>पद-पाठः</summary>
 
 नाकः॑ । ष॒ट्त्रिँ॒श इति॑ षट्-त्रिँ॒शः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ना᳓कः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -569,6 +636,11 @@ the support, the fourfold Stoma.
 <details><summary>पद-पाठः</summary>
 
 ध॒र्त्रः । च॒तु॒ष्टो॒म इति॑ चतुः-स्तो॒मः ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- धर्त्रः᳓
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -632,6 +704,11 @@ the shining, the fifteenfold;
 भा॒न्तः । प॒ञ्च॒द॒श इति॑ पञ्च-द॒शः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भान्तः᳓
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 भासनस्यौजःकार्यत्वादोजस्त्वम् ।  
@@ -669,6 +746,12 @@ the sky, the seventeenfold;
 <details><summary>पद-पाठः</summary>
 
 व्यो॑मेति॒ वि-ओ॒म॒ । स॒प्त॒द॒श इति॑ सप्त-द॒शः । प्रतू॑र्ति॒रिति॒ प्र-तू॒र्तिः॒ । अ॒ष्टा॒द॒श इत्य॑ष्टा-द॒शः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓-ओम (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- प्र᳓-तूर्तिः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -749,6 +832,13 @@ support, the twenty-onefold; radiance, the twenty-twofold;
 ध॒रुणः॑ । ए॒क॒विँ॒श इत्ये॑क-विँ॒शः । वर्चः॑ । द्वा॒विँ॒शः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- धरु᳓णः
+- व᳓र्चः
+- द्वाविँशः᳓
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 द्वावि॑शतिसंख्यामध्ये येयं विंशतिस्तेन विंशतिसंख्याविशेषेण दशसंख्यो पेते द्वे विराजौ संपद्येते ।  
@@ -785,6 +875,11 @@ fervour, the nineteenfold;
 <details><summary>पद-पाठः</summary>
 
 तपः॑ । न॒व॒द॒श इति॑ नव-द॒शः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓पः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -824,6 +919,11 @@ the womb, the twenty-fourfold;
 योनिः॑ । च॒तु॒र्विँ॒श इति॑ चतुः-विँ॒शः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- यो᳓निः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 प्रातःसवने प्रवृत्तत्वाद्गायत्र्या यज्ञमुखत्वम् ।
@@ -860,6 +960,11 @@ the embryo, the twenty-fivefold;
 गर्भाः॑ । प॒ञ्च॒विँ॒श इति॑ पञ्च-विँ॒शः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ग᳓र्भाः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 गर्भाणामन्नकार्यत्वादन्नत्वं, पञ्चविंशस्यान्नहेतुत्वादन्नत्वम्।  
@@ -894,6 +999,11 @@ might, the twenty-sevenfold;
 <details><summary>पद-पाठः</summary>
 
 ओजः॑ । त्रि॒ण॒व इति॑ त्रि-न॒वः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ओ᳓जः (उणा॰ ४.१९१ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -969,6 +1079,11 @@ inspiration, the thirty-onefold;
 क्रतुः॑ । ए॒क॒त्रिँ॒श इत्ये॑क-त्रिँ॒शः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क्र᳓तुः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 मन्त्रनिष्पाद्यत्वात्क्रतोवार्ग्रूपत्वम् ।  
@@ -1016,6 +1131,12 @@ the summit of the ruddy sun is the thirty-four-fold;
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 ब्र॒ध्नस्य॑। वि॒ष्टप॑म्। च॒तु॒स्त्रिँ॒श इति॑ चतुःऽत्रिँ॒शः।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ब्रध्न᳓स्य
+- विष्ट᳓पम्
 </details>
 
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
@@ -1117,6 +1238,12 @@ the vault, the thirty-sixfold;
 <details><summary>पद-पाठः</summary>
 
 नाकः॑ । ष॒ट्त्रिँ॒श इति॑ षट्-त्रिँ॒शः । वि॒व॒र्त इति॑ वि-व॒र्तः । अ॒ष्टा॒च॒त्वा॒रिँ॒श इत्य॑ष्टा-च॒त्वा॒रिँ॒शः । ध॒र्त्रः । च॒तु॒ष्टो॒म इति॑ चतुः-स्तो॒मः ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ना᳓कः
+- धर्त्रः᳓
 </details>
 
 <details><summary>सायण-टीका</summary>

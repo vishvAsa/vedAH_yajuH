@@ -39,6 +39,13 @@ May the embryo for me (prosper through the sacrifice);
 गर्भाः॑ । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ग᳓र्भाः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 गर्भा वत्साश्च प्रसिद्धाः ।  
@@ -65,6 +72,13 @@ May the calves for me (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 व॒त्साः । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वत्साः᳓
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -97,6 +111,14 @@ May the one-and-a-half-year-old male and female (prosper through the sacrifice);
 त्र्यवि॒रिति॑ त्रि-अविः॑ । च॒ । मे॒ । त्र्य॒वीति॑ त्रि-अ॒वी । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 तथाविधा गौस्त्र्यवी ।  
@@ -123,6 +145,12 @@ May the two-year-old male (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 दि॒त्य॒वाडिति॑ दित्य-वाट् । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -153,6 +181,13 @@ May the two-year-old female (prosper through the sacrifice);
 दि॒त्यौ॒ही । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- दित्यौही᳓
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 तथाविधा गौर्दित्यौही ।  
@@ -179,6 +214,13 @@ May the two-and-a-half-year-old male (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 पञ्चा॑वि॒रिति॒ पञ्च॑-अ॒विः॒ । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प᳓ञ्च-अविः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -209,6 +251,12 @@ May the two-and-a-half-year-old female (prosper through the sacrifice);
 प॒ञ्चा॒वीति॑ पञ्च-अ॒वी । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 तश्चाविधा गौः पञ्चावी ।  
@@ -235,6 +283,12 @@ May the three-year-old male (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 त्रि॒व॒त्स इति॑ त्रि-व॒त्सः । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -265,6 +319,12 @@ May the three-year-old female (prosper through the sacrifice);
 त्रि॒व॒त्सा इति॑ त्रि-व॒त्साः । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 तथाविधा गौस्त्रिवत्सा ।  
@@ -291,6 +351,12 @@ May the four-year-old male (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 तु॒र्य॒वाडिति॑ तुर्य-वाट् । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -321,6 +387,13 @@ May the four-year-old female (prosper through the sacrifice);
 तु॒र्यौ॒ही । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- तुर्यौही᳓
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 तथाविधा नौस्तुर्यौहि ।  
@@ -347,6 +420,12 @@ May the draught ox (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 प॒ष्ठ॒वादिति॑ पष्ठ-वात् । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -377,6 +456,13 @@ May the draught cow (prosper through the sacrifice);
 प॒ष्ठौ॒ही । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पष्ठौही᳓
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 तथाविधा गौः पष्ठौही ।  
@@ -403,6 +489,13 @@ May the bull (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 उ॒क्षा । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उक्षा᳓
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -433,6 +526,13 @@ May the cow that is barren (prosper through the sacrifice);
 व॒शा । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वशा᳓
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 वन्ध्या गौर्वशा ।  
@@ -459,6 +559,13 @@ May the steer (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 ऋ॒ष॒भः । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऋषभः᳓
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -489,6 +596,13 @@ May the cow that miscarries (prosper through the sacrifice);
 वे॒हत् । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वेह᳓त्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 गर्भघातिनी गोर्वेहत् ।  
@@ -517,6 +631,13 @@ May the bullock (prosper through the sacrifice);
 अ॒न॒ड्वान् । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अनड्वा᳓न् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 शकटस्य वाहकोऽनड्वान् ।  
@@ -543,6 +664,13 @@ May the cow prosper through the sacrifice;
 <details><summary>पद-पाठः</summary>
 
 धे॒नुः । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- धेनुः᳓
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -587,6 +715,31 @@ May life prosper through the sacrifice, may expiration prosper through the sacri
 आयुः॑ । य॒ज्ञेन॑ । क॒ल्प॒ता॒म् । प्रा॒ण इति॑ प्र-अ॒नः । य॒ज्ञेन॑ । क॒ल्प॒ता॒म् । अ॒पा॒न इत्य॑प-अ॒नः । य॒ज्ञेन॑ । क॒ल्प॒ता॒म् । व्या॒न इति॑ वि-अ॒नः । य॒ज्ञेन॑ । क॒ल्प॒ता॒म् । चक्षुः॑ । य॒ज्ञेन॑ । क॒ल्प॒ता॒म् । श्रोत्र॑म् । य॒ज्ञेन॑ । क॒ल्प॒ता॒म् । मनः॑ । य॒ज्ञेन॑ । क॒ल्प॒ता॒म् । वाक् । य॒ज्ञेन॑ । क॒ल्प॒ता॒म् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आ᳓युः (पादादावनिघातः पा॰ ८.१.२८; पा॰ ६.४.७१)
+- यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- कल्पताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- कल्पताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- कल्पताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- कल्पताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- च᳓क्षुः
+- यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- कल्पताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- श्रो᳓त्रम् (उणा॰ ४.१६७ त्रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- कल्पताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- म᳓नः
+- यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- कल्पताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- वा᳓क्
+- यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- कल्पताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 आयुरादयः प्रसिद्धाः ।   
@@ -613,6 +766,13 @@ May the self prosper through the sacrifice;
 <details><summary>पद-पाठः</summary>
 
 आ॒त्मा । य॒ज्ञेन॑ । क॒ल्प॒ता॒म् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आत्मा᳓ (उणा॰ ४.१५२ मनिण्, प्रत्ययस्वरः पा॰ ३.१.३)
+- यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- कल्पताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -642,6 +802,13 @@ May the sacrifice prosper through the sacrifice.
 <details><summary>पद-पाठः</summary>
 
 य॒ज्ञः । य॒ज्ञेन॑ । क॒ल्प॒ता॒म् ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- यज्ञः᳓ (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- कल्पताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>सायण-टीका</summary>

@@ -94,6 +94,19 @@ sá ← sá- ~ tá- (pronoun)
 सः । चेत्ता॑ । दे॒वता॑ । प॒दम् ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- हि᳓रण्य-पाणिम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- ऊत᳓ये
+- सविता᳓रम् (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
+- उ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- ह्वये (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- सः᳓
+- चे᳓त्ता
+- देव᳓ता (मतुप् प्रत्ययस्वरः पा॰ ३.१.३)
+- पद᳓म्
+</details>
+
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 हिर॑ण्यपाणि॒मिति॒ हिर॑ण्यऽपाणिम्। ऊ॒तये॑। स॒वि॒तार॑म्। उप॑। ह्व॒ये॒। सः। चेत्ता॑। दे॒वता॑। प॒दम्। १०।
@@ -397,12 +410,13 @@ _______
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/23_sAvitragrahaH/upayAmagRhItaH.md">
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
-
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपयाम᳓-गृहीतो ऽसि।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -429,7 +443,7 @@ ________________
 
 उपयामगृहीतोसीति व्याख्यातम् । 'इयं वा उपयामः' तयैव गृहीतोसीति ।
 </details>
-
+</details>
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -452,6 +466,13 @@ to the god Savitr thee!
 <details><summary>पद-पाठः</summary>
 
 दे॒वाय॑ । त्वा॒ । स॒वि॒त्रे ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- देवा᳓य (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- सवित्रे᳓ (उदात्तयणो हल्पूर्वात् पा॰ ६.१.१७४)
 </details>
 </details>
 </div>

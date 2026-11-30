@@ -39,6 +39,25 @@ May he smite him who hateth us.
 म॒हान् । इन्द्रः॑ । वज्र॑बाहु॒रिति॒ वज्र॑-बा॒हुः॒ । षो॒ड॒शी । शर्म॑ । य॒च्छ॒तु॒ ॥ स्व॒स्ति । नः॒ । म॒घवेति॑ म॒घ-वा॒ । क॒रो॒तु॒ । हन्तु॑ । पा॒प्मान॑म् । यः । अ॒स्मान् । द्वेष्टि॑ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- महा᳓न्
+- इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- व᳓ज्र-बाहुः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- षोडशी᳓
+- श᳓र्म (उणा॰ ४.१४४ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- यच्छतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- स्वस्ति᳓ (उणा॰ ४.१८० ति, प्रत्ययस्वरः पा॰ ३.१.३)
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- मघ᳓-वा (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- करोतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- ह᳓न्तु (पा॰ ६.१.१८६)
+- पाप्मा᳓नम्
+- यः᳓
+- अस्मा᳓न्
+- द्वे᳓ष्टि (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 1महाँ इन्द्र इत्यादि । इयमप्यनुष्टुप् ॥ महत्त्वादिगुणविशिष्ट इन्द्रः अस्मभ्यं शर्म सुखं यच्छतु ददातु । स्वस्ति अविनाशं चास्माकं करोतु । हन्तु चास्माकं पाप्मानं पापम् । योस्मान्द्वेष्टि तं च हन्तु । यद्वा - योस्मान्द्वेष्टि तं पाप्मानं हन्तु ॥
@@ -63,12 +82,13 @@ _______
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
-
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपयाम᳓-गृहीतो ऽसि।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -95,7 +115,7 @@ ________________
 
 उपयामगृहीतोसीति व्याख्यातम् । 'इयं वा उपयामः' तयैव गृहीतोसीति ।
 </details>
-
+</details>
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -120,6 +140,14 @@ to Indra of the Sodaśin thee!
 <details><summary>पद-पाठः</summary>
 
 उ॒प॒या॒मगृ॑हीत॒ इत्यु॑पया॒म-गृ॒ही॒तः॒ । अ॒सि॒ । इन्द्रा॑य । त्वा॒ । षो॒ड॒शिने॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- षोडशि᳓ने
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -159,6 +187,16 @@ This is thy birthplace; to Indra of the Sodaśin thee!
 <details><summary>पद-पाठः</summary>
 
 ए॒षः । ते॒ । योनिः॑ । इन्द्रा॑य । त्वा॒ । षो॒ड॒शिने॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एषः᳓
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- यो᳓निः
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- षोडशि᳓ने
 </details>
 </details>
 </div>

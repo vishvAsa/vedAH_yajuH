@@ -1135,9 +1135,7 @@ You are the sheath of Brahman, veiled by intelligence. Protect that which I have
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/05_taittirIyopaniShat/02_AvahantI_vitanvAnA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>त्रिभुवनः</summary>
 
 Bringing, increasing (1), making herself long, my clothes, cows, food and drink always—(such is the prosperity). Therefore, bring that prosperity to me with wool[P275_1] (and) with cattle. Hail!
@@ -1195,8 +1193,6 @@ Bringing, increasing (1), making herself long, my clothes, cows, food and drink 
 प्रथमा षट्पदा जगती । श्रीः प्रार्थ्यते - आवहन्ती वितन्वाना विस्तारयन्त्य् अथ विस्तार्य आत्मनश् चीरं चिरं दीर्घकालं कुर्वाणा यत्नेन लब्धानि तस्यैव स्वानि कुर्वाणा अविनष्टानि स्थापयन्ती । यद्वा - चिरमात्मनः कुर्वाणा आत्मसात्कुर्वाणा आत्मीयानि रक्षन्ती । व्यत्ययेन दीर्घत्वम् । कानि पुनस्तानीत्याह - वासांसि वस्त्राणि विचित्राणि गावश्च गा बहुप्रकारा अन्नपाने च अदनीयं पानीयं च सर्वदा ममावहन्ती वितन्वाना कुर्वाणा च यस्मात्त्वमसि ततो हेतोर् मे मम श्रियं महतीं विभूतिम् आवह हे देवि! । कीदृशीमित्याह - लोमा क्षेत्रपुत्रादिबहुद्रव्यवतीं पशुभिः सह आवहेति । यद्वा - पशुभिर्लोमशां विचित्ररूपां श्रियं सह युगपद् आवह । स्वाहा हुतमिदं तवास्तु ।।
 </details>
 </details>
-
-</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १७ आ मा</summary>
 

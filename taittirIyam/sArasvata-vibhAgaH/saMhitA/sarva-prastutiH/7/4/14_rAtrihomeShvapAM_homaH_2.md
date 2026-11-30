@@ -37,6 +37,11 @@ To waters hail!
 अ॒द्भ्य इत्य॑त्-भ्यः । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 अद्भ्यः सामान्याभिधानं विशेषान्वक्ष्यामीति ।
@@ -66,6 +71,12 @@ To those that flow hail!
 
 वह॑न्तीभ्यः । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓हन्तीभ्यः (शतृ पा॰ ३.१.४ / ६.१.१९७)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ परिवहन्तीभ्यस्</summary>
@@ -88,6 +99,11 @@ To those that flow around hail
 <details><summary>पद-पाठः</summary>
 
 प॒रि॒वह॑न्तीभ्य॒ इति॑ परि-वह॑न्तीभ्यः । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -118,6 +134,12 @@ To those that flow all about hail!
 स॒म॒न्तमिति॑ सम्-अ॒न्तम् । वह॑न्तीभ्यः । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓हन्तीभ्यः (शतृ पा॰ ३.१.४ / ६.१.१९७)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 समन्तं वहन्त्यः कूले अतिलङ्घ्य पर्वतो गच्छन्त्यः ।
@@ -144,6 +166,13 @@ To those that flow swiftly hail!
 <details><summary>पद-पाठः</summary>
 
 शीघ्र॑म् । वह॑न्तीभ्यः । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शी᳓घ्रम्
+- व᳓हन्तीभ्यः (शतृ पा॰ ३.१.४ / ६.१.१९७)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -175,6 +204,13 @@ To those that flow quickly hail!
 
 शीभ॑म् । वह॑न्तीभ्यः । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शी᳓भम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- व᳓हन्तीभ्यः (शतृ पा॰ ३.१.४ / ६.१.१९७)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ उग्रव्ँ</summary>
@@ -197,6 +233,13 @@ To those that flow wildly hail!
 <details><summary>पद-पाठः</summary>
 
 उ॒ग्रम् । वह॑न्तीभ्यः । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उग्र᳓म्
+- व᳓हन्तीभ्यः (शतृ पा॰ ३.१.४ / ६.१.१९७)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -230,6 +273,13 @@ To those that flow terribly hail!
 
 भी॒मम् । वह॑न्तीभ्यः । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भीम᳓म्
+- व᳓हन्तीभ्यः (शतृ पा॰ ३.१.४ / ६.१.१९७)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०९ अम्भोभ्यस्</summary>
@@ -252,6 +302,11 @@ To the waters of earth hail!
 <details><summary>पद-पाठः</summary>
 
 अम्भो॑भ्य॒ इत्यम्भः॑-भ्यः॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -276,6 +331,12 @@ To those of the atmosphere hail!
 
 नभो॑भ्य॒ इति॒ नभः॑-भ्यः॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓भः-भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ११ महोभ्यस् स्वाहा</summary>
@@ -299,6 +360,12 @@ To those of the sky hail!
 
 महो॑भ्य॒ इति॒ महः॑-भ्यः॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- म᳓हः-भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १२ सर्वस्मै स्वाहा</summary>
@@ -321,6 +388,12 @@ To all hail!
 <details><summary>पद-पाठः</summary>
 
 सर्व॑स्मै । स्वाहा॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓र्वस्मै (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

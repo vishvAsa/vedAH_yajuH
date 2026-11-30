@@ -35,8 +35,7 @@ unicode_script = "devanagari"
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/1/01_prANo_rakhShati.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Exhalation protects all that moves;  
@@ -59,7 +58,6 @@ it has pervaded everything.
 
 </details>
 </details>
-</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -82,8 +80,7 @@ it has pervaded everything.
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/1/02_yo_devo.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 The god who is widely present among the gods,  
@@ -113,7 +110,6 @@ foremost of the gods, let it eat this our oblation.
 यः इत्यस्य वाक्ये वर्तमानत्वाद्  तिङन्तस्वरो न हन्यते - तथा सति वद् → ऊदात्  इत्यस्मिन् तादृशः स्वरो भवितुम् अर्हति न वेति … ??
 </details>
 </details>
-</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -135,8 +131,7 @@ foremost of the gods, let it eat this our oblation.
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/1/03_manasashchittedam.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 By the thought of the mind, this—  
@@ -159,7 +154,6 @@ for that is the foremost among the gods.
 
 </details>
 </details>
-</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -182,8 +176,7 @@ for that is the foremost among the gods.
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/1/04_A_na.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 May the mind that goes before come to us  
@@ -209,7 +202,6 @@ in better and better work.
 
 </details>
 </details>
-</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -231,8 +223,7 @@ in better and better work.
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/1/05_juShatAmme_vAgidam.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 May the goddess Virāj, placed in front,  
@@ -256,7 +247,6 @@ enjoy this my oblation.
 
 </details>
 </details>
-</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -279,8 +269,7 @@ enjoy this my oblation.
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/1/06_yayA_rUpANi.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Through whom the gods speak forms in many ways,  
@@ -304,7 +293,6 @@ may she, Virāj, not kicking back,
 
 </details>
 </details>
-</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -327,8 +315,7 @@ may she, Virāj, not kicking back,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/1/07_chakhShurdevAnAnjyotiramRte.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 the goddess Speech, enjoy this oblation.  
@@ -355,7 +342,6 @@ May we attain its favor;
 
 </details>
 </details>
-</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -378,8 +364,7 @@ May we attain its favor;
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/1/08_AyurinnapH_pratIryatAm.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 may keen sight not abandon us.  
@@ -405,7 +390,6 @@ the sun-light and the immortal.
 
 </details>
 </details>
-</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -428,8 +412,7 @@ the sun-light and the immortal.
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/1/09_shrotreNa_bhadramuta.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 With the ear they hear what is auspicious and true;  
@@ -455,7 +438,6 @@ with the ear I listen to all the directions.
 
 </details>
 </details>
-</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -478,8 +460,7 @@ with the ear I listen to all the directions.
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/1/10_yena_prAchyA.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Whereby they hear from the east, and from the south,  
@@ -505,4 +486,3 @@ encompassed everything like a felly around spokes.
 इति तैत्तिरीयब्राह्मणभाष्ये द्वितीयाष्टके पञ्चमप्रपाठके प्रथमोऽनुवाकः ॥  
 </details>
 </details>
-</div>

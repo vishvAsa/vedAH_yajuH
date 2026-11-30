@@ -138,6 +138,25 @@ ugrám ← ugrá- (nominal stem)
 वि॒श्व॒ऽसह॑म् । अव॑से । नूत॑नाय । उ॒ग्रम् । स॒हः॒ऽदाम् । इ॒ह । तम् । हु॒वे॒म॒ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मरु᳓त्वन्तम्
+- वृषभ᳓म्
+- ववृधान᳓म् (कानच् चितः पा॰ ६.१.१६३)
+- अ᳓कव-अरिम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- दिव्य᳓म्
+- शास᳓म्
+- इ᳓न्द्रम् (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- विश्व-स᳓हम्
+- अ᳓वसे (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- नू᳓तनाय (नब्विषयस्यानिसन्तस्य फि॰ २.३)
+- उग्र᳓म्
+- सहः-दा᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
+- इह᳓
+- त᳓म्
+- हुवेम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
 मरु᳓त्वन्तम् । वृषभ᳓म् । वावृधान᳓म् । अ᳓-कवारिम् । दिव्य᳓म् । शास᳓म् । इ᳓न्द्रम् । विश्व-सा᳓हम् । अ᳓वसे । नू᳓तनाय । उग्र᳓म् । सहः-दा᳓म् । इह᳓ । त᳓म् । हुवेम ।
@@ -434,12 +453,13 @@ _______
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
-
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपयाम᳓-गृहीतो ऽसि।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -466,7 +486,7 @@ ________________
 
 उपयामगृहीतोसीति व्याख्यातम् । 'इयं वा उपयामः' तयैव गृहीतोसीति ।
 </details>
-
+</details>
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -489,6 +509,13 @@ to Indra with the Maruts thee!
 <details><summary>पद-पाठः</summary>
 
 इन्द्रा॑य । त्वा॒ । म॒रुत्व॑ते ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- मरु᳓त्वते (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 </details>
 </details>
 
@@ -521,6 +548,16 @@ This is thy birthplace; to Indra with the Maruts thee!
 <details><summary>पद-पाठः</summary>
 
 ए॒षः । ते॒ । योनिः॑ । इन्द्रा॑य । त्वा॒ । म॒रुत्व॑ते ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एषः᳓
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- यो᳓निः
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- मरु᳓त्वते (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 </details>
 </details>
 </div>

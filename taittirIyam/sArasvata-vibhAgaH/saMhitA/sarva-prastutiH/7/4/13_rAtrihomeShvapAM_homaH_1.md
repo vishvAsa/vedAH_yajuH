@@ -37,6 +37,12 @@ To (the waters of) wells hail!
 कूप्या॑भ्यः । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कू᳓प्याभ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 कूपाः प्रसिद्धाः ।
@@ -68,6 +74,12 @@ To those of the pools hail!
 
 कूल्या॑भ्यः । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कू᳓ल्याभ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ विकर्याभ्यस्</summary>
@@ -90,6 +102,11 @@ To those of the clefts hail!
 <details><summary>पद-पाठः</summary>
 
 वि॒क॒र्या॑भ्य॒ इति॑ वि-क॒र्या॑भ्यः । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -120,6 +137,12 @@ To those of holes hail!
 अ॒व॒ट्या॑भ्यः । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अवट्या᳙भ्यः (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 अवटा गर्ताः ।
@@ -146,6 +169,12 @@ To those which are dug for hail!
 <details><summary>पद-पाठः</summary>
 
 खन्या॑भ्यः । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ख᳓न्याभ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -177,6 +206,12 @@ To those of lakes hail!
 
 ह्रद्या॑भ्यः । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ह्र᳓द्याभ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ सूद्याभ्यस्</summary>
@@ -199,6 +234,12 @@ To those of morasses hail!
 <details><summary>पद-पाठः</summary>
 
 सूद्या॑भ्यः । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सू᳓द्याभ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -234,6 +275,12 @@ To those of ponds hail!
 
 स॒र॒स्या॑भ्यः । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सरस्या᳙भ्यः (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०९ वैशन्तीभ्यस्</summary>
@@ -256,6 +303,12 @@ To those of tanks hail!
 <details><summary>पद-पाठः</summary>
 
 वै॒श॒न्तीभ्यः॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वैशन्ती᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -280,6 +333,12 @@ To those of marshes hail!
 
 प॒ल्व॒ल्या॑भ्यः । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पल्वल्या᳙भ्यः (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ११ वर्ष्याभ्यस्</summary>
@@ -302,6 +361,12 @@ To those of rain hail!
 <details><summary>पद-पाठः</summary>
 
 वर्ष्या॑भ्यः । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓र्ष्याभ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -332,6 +397,12 @@ To those without rain hail!
 अ॒व॒र्ष्याभ्यः॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अवर्ष्या᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 वर्षे न भवन्तीत्यवर्ष्याः पीडनप्रभवाः । 'ययतोश्चातदर्थे' इत्युत्तरपदान्तोदात्तत्वम् । ह्रादुन्यः ह्रादुशब्दवत्यः । ह्रादेरौणादिको निप्रत्ययः, छान्दसं दीर्घत्वम् ।
@@ -359,6 +430,12 @@ To those of hail hail!
 
 ह्रा॒दुनी॑भ्य॒ इति॑ ह्रा॒दुनि॑-भ्यः॒ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ह्रादु᳓नि-भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १४ पृष्वाभ्यस्</summary>
@@ -381,6 +458,12 @@ To those of rime hail!
 <details><summary>पद-पाठः</summary>
 
 पृष्वा॑भ्यः । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पृ᳓ष्वाभ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -411,6 +494,12 @@ To those which glide hail!
 स्यन्द॑मानाभ्यः । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्य᳓न्दमानाभ्यः (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 स्यन्दमानाः वहन्त्यो यत्र क्वापि ।
@@ -437,6 +526,12 @@ To those which are stagnant hail!
 <details><summary>पद-पाठः</summary>
 
 स्था॒व॒राभ्यः॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्थावरा᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -470,6 +565,12 @@ To those of the streams hail!
 
 ना॒दे॒यीभ्यः॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- नादेयी᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १८ सैन्धवीभ्यस्</summary>
@@ -493,6 +594,12 @@ To those of the rivers hail!
 
 सै॒न्ध॒वीभ्यः॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सैन्धवी᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १९ समुद्रियाभ्यस्</summary>
@@ -515,6 +622,12 @@ To those of the ocean hail!
 <details><summary>पद-पाठः</summary>
 
 स॒मु॒द्रिया॑भ्यः । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- समुद्रि᳓याभ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -545,6 +658,12 @@ To all hail!
 <details><summary>पद-पाठः</summary>
 
 सर्वा॑भ्यः । स्वाहा॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓र्वाभ्यः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 

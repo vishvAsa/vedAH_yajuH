@@ -148,9 +148,38 @@ vāmabhā́jaḥ ← vāmabhā́j- (nominal stem)
 वा॒मस्य॑ । हि । क्षय॑स्य । दे॒व॒ । भूरेः॑ । अ॒या । धि॒या । वा॒म॒ऽभाजः॑ । स्या॒म॒ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वाम᳓म्
+- अद्य᳓
+- सवितः
+- वाम᳓म्
+- ऊं᳓
+- श्वः᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- दिवे᳓-दिवे (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- वाम᳓म्
+- अस्म᳓भ्यम्
+- सावीः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- वाम᳓स्य
+- हि᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- क्ष᳓यस्य
+- देव (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- भू᳓रेः
+- अया᳓
+- धिया᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+- वाम-भा᳓जः
+- स्याम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 वा॒मम्। अ॒द्य। स॒वि॒तः॒। वा॒मम्। ऊँ॒ऽइत्यूँ॑। श्वः। दि॒वेदि॑व॒ इति॑ दि॒वेऽदि॑वे। वा॒मम्। अ॒स्मभ्य॑म्। सा॒वीः। वा॒मस्य॑। हि। क्षय॑स्य। दे॒व॒। भूरेः॑। अ॒या। धि॒या। वाम॑भाज॒ इति॑ वाम॒ऽभाजः॑। स्या॒म॒। ६।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- ऊँ-इ᳓त्यूँ
+- सावीः᳓
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -158,9 +187,21 @@ vāmabhā́jaḥ ← vāmabhā́j- (nominal stem)
 वा॒मम्। अ॒द्य। स॒वि॒तः॒। वा॒मम्। ऊँ॒ऽइत्यूँ॑। श्वः। दि॒वेदि॑व॒ इति॑ दि॒वेऽदि॑वे। वा॒मम्। अ॒स्मभ्य॑म्। सा॒वीः। वा॒मस्य॑। हि। क्षय॑स्य। दे॒व॒। भूरेः॑। अ॒या। धि॒या। वाम॑भाज॒ इति॑ वाम॒ऽभाजः॑। स्या॒म॒। १।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- ऊँ-इ᳓त्यूँ
+- सावीः᳓
+</details>
+
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 वा॒मम् । अ॒द्य । स॒वि॒तः॒ । वा॒मम् । उ॒ । श्वः । दि॒वेदि॑व॒ इति॑ दि॒वे-दि॒वे॒ । वा॒मम् । अ॒स्मभ्य॒मित्य॒स्म-भ्य॒म्॒ । सा॒वीः॒ ॥ वा॒मस्य॑ । हि । क्षय॑स्य । देव॑ । भूरेः॑ । अ॒या । धि॒या । वा॒म॒भाज॒ इति॑ वाम-भाजः॑ । स्या॒म॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- उ (अनुदात्तम्, पा॰ ८.१.१८)
+- दे᳓व (आमन्त्रितम् आद्युदात्तम्, पा॰ ६.१.१९८)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -556,12 +597,13 @@ _______
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/23_sAvitragrahaH/upayAmagRhItaH.md">
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
-
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपयाम᳓-गृहीतो ऽसि।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -588,7 +630,7 @@ ________________
 
 उपयामगृहीतोसीति व्याख्यातम् । 'इयं वा उपयामः' तयैव गृहीतोसीति ।
 </details>
-
+</details>
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -611,6 +653,13 @@ to the god Savitr thee!
 <details><summary>पद-पाठः</summary>
 
 दे॒वाय॑ । त्वा॒ । स॒वि॒त्रे ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- देवा᳓य (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- सवित्रे᳓ (उदात्तयणो हल्पूर्वात् पा॰ ६.१.१७४)
 </details>
 </details>
 </div>

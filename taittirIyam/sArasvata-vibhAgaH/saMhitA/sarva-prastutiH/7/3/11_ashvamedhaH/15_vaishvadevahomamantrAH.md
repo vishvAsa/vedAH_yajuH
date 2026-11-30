@@ -39,6 +39,11 @@ Hail! (To) meditation (I offer).
 स्वाहा॑ । आ॒धिमित्या॑-धिम् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 अत्र त्रीणि पूर्वाणि दीक्षायां समस्तानि रात्रिहोमेषु । आधीयतेऽनेनेत्याधिः । बुद्धिः । 'उपसर्गे घोः किः' व्यत्ययेन द्वितीया ।
@@ -65,6 +70,12 @@ To that meditated upon hail!
 <details><summary>पद-पाठः</summary>
 
 आधी॑ता॒येत्या-धी॒ता॒य॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आ᳓-धीताय (गतिरनन्तरः पा॰ ६.२.४९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -100,6 +111,11 @@ Hail! (To) that which we meditate on (I offer).
 
 स्वाहा॑ । आधी॑त॒मित्या-धी॒त॒म् ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -122,6 +138,12 @@ To mind hail!
 <details><summary>पद-पाठः</summary>
 
 मन॑से । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- म᳓नसे
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -146,6 +168,12 @@ Hail! (To) mind (I offer).
 
 स्वाहा॑ । मनः॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+- म᳓नः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -168,6 +196,12 @@ To Prajapati hail!
 <details><summary>पद-पाठः</summary>
 
 प्र॒जाप॑तय॒ इति॑ प्र॒जा-प॒त॒ये॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्रजा᳓-पतये (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -193,6 +227,12 @@ To Ka hail!
 <details><summary>पद-पाठः</summary>
 
 काय॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- का᳓य (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -223,6 +263,12 @@ To Who hail!'
 कस्मै॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क᳓स्मै
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 कस्मै अज्ञातस्वरूपाय । सार्वात्म्यात् सर्वनामत्वम् ।
@@ -249,6 +295,12 @@ To Whoever (katamásmai) hail!
 <details><summary>पद-पाठः</summary>
 
 क॒त॒मस्मै॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कतम᳓स्मै
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -279,6 +331,12 @@ To Aditi hail!
 अदि॑त्यै । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓दित्यै
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 अदित्यै पृथिव्यै देवमात्रे वा ।
@@ -305,6 +363,13 @@ To Aditi the great hail!
 <details><summary>पद-पाठः</summary>
 
 अदि॑त्यै । म॒ह्यै॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓दित्यै
+- मह्यै᳙
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -334,6 +399,12 @@ To Aditi the gentle hail!
 
 अदि॑त्यै । सु॒मृ॒डी॒काया॒ इति॑ सु-मृ॒डी॒कायै॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓दित्यै
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -356,6 +427,12 @@ To Sarasvati hail!
 <details><summary>पद-पाठः</summary>
 
 सर॑स्वत्यै । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓रस्वत्यै
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
 
@@ -380,6 +457,13 @@ To Sarasvati the mighty hail!
 
 सर॑स्वत्यै । बृ॒ह॒त्यै॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓रस्वत्यै
+- बृहत्यै᳙
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -402,6 +486,13 @@ To Sarasvati, the purifying hail!
 <details><summary>पद-पाठः</summary>
 
 सर॑स्वत्यै । पा॒व॒कायै॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓रस्वत्यै
+- पावका᳓यै
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -432,6 +523,12 @@ To Pusan hail!
 पू॒ष्णे । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पूष्णे᳓
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 पूष्णे । उदात्तनिवृत्तिस्वरेण विभक्तिरुदात्ता ।
@@ -458,6 +555,12 @@ To Pusan guardian of travellers hail!
 <details><summary>पद-पाठः</summary>
 
 पू॒ष्णे । प्र॒प॒थ्या॑येति॑ प्र-प॒थ्या॑य । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पूष्णे᳓
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -488,6 +591,13 @@ To Pusan watcher of men hail!
 पू॒ष्णे । न॒रन्धि॑षाय । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पूष्णे᳓
+- नर᳓न्धिषाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 नरन्धिषाय नराणां धारयित्रे । दधातेः छान्दसः खच्, भष्भावश्च । पूर्वपदान्तोदात्तत्वं च ।
@@ -515,6 +625,12 @@ To Tvastr hail!
 
 त्वष्ट्रे॑ । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त्व᳓ष्ट्रे (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -537,6 +653,13 @@ To Tvastr the seminal hail!
 <details><summary>पद-पाठः</summary>
 
 त्वष्ट्रे॑ । तु॒रीपा॑य । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त्व᳓ष्ट्रे (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- तुरी᳓पाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -578,9 +701,19 @@ To Tvaṣṭṛ of manifold forms, svāhā!
 त्वष्ट्रे॑। पु॒रु॒रूपा॒येति॑ पुरु॒ऽरूपा॑य स्वाहा॑।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त्व᳓ष्ट्रे (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 त्वष्ट्रे॑ । पु॒रु॒रूपा॒येति॑ पुरु-रूपा॑य । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -611,6 +744,12 @@ To Visnu hail!
 
 विष्ण॑वे । स्वाहा॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓ष्णवे
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -633,6 +772,12 @@ To Visnu the Nikhuryapa hail!
 <details><summary>पद-पाठः</summary>
 
 विष्ण॑वे । नि॒खु॒र्य॒पायेति॑ निखुर्य-पाय॑ । स्वाहा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓ष्णवे
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -663,6 +808,12 @@ To Visnu the Nibhuyapa hail!
 विष्ण॑वे । नि॒भू॒य॒पायेति॑ निभूय-पाय॑ । स्वाहा॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓ष्णवे
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 निभूयपाय न्यग्भवनीयाः कर्मभिः निभूयाः तेषां पात्रे । पूर्ववत्क्यप् । गतमन्यत् ॥
@@ -691,5 +842,11 @@ To all hail!
 <details><summary>पद-पाठः</summary>
 
 सर्व॑स्मै । स्वाहा॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓र्वस्मै (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>

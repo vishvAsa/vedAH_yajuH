@@ -36,6 +36,12 @@ The east of the quarters;
 प्राची॑ । दि॒शाम् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्रा᳓ची
+- दिशा᳓म् (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 (चतुर्थकाण्डे तृतीयप्रपाठके तृतीयोऽनुवाकः)
@@ -68,6 +74,12 @@ the spring of the seasons;
 व॒स॒न्तः । ऋ॒तू॒नाम् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वसन्तः᳓
+- ऋतूना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 ऋतूनां मध्ये यो वसन्तस्तद्रूपाऽसि।  
@@ -94,6 +106,12 @@ Agni the deity;
 <details><summary>पद-पाठः</summary>
 
 अ॒ग्निः । दे॒वता॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- देव᳓ता (मतुप् प्रत्ययस्वरः पा॰ ३.१.३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -124,6 +142,12 @@ holy power the wealth;
 ब्रह्म॑ । द्रवि॑णम् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ब्र᳓ह्म (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- द्र᳓विणम्
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 स्वकीयत्वने संपादनीयानां द्रविणानां मध्ये विशिष्टब्राह्मण्यरूपं यद्धनं तद्रूपा त्वमसि।   
@@ -150,6 +174,11 @@ the Trivrt the Stoma,
 <details><summary>पद-पाठः</summary>
 
 त्रि॒वृदिति॑ त्रि-वृत् । स्तोमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्तो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -180,6 +209,12 @@ and it forming the path of the fifteenfold (Stoma);
 सः । उ॒ । प॒ञ्च॒द॒शव॑र्तनि॒रिति॑ पञ्चद॒श-व॒र्त॒निः॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सः᳓
+- उ (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 स उ सोऽपि त्रिवृत्स्तोमः पञ्चदशवर्तनिः पञ्चदशस्तोमस्य प्रवर्तकः।  
@@ -207,6 +242,11 @@ the eighteen-month-old calf the strength;
 <details><summary>पद-पाठः</summary>
 
 त्र्यवि॒रिति॑ त्रि-अविः॑ । वयः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓यः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -240,6 +280,12 @@ the Krta of throws (at dice);
 कृ॒तम् । अया॑नाम् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कृत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- अ᳓यानाम्
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अयानां युगानां मध्ये यत्कृतयुगं तद्रूपा त्वमसि।   
@@ -268,6 +314,11 @@ the east wind the wind;
 पु॒रो॒वा॒त इति॑ पुरः-वा॒तः । वातः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वा᳓तः (उणा॰ ३.८६ तन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 वायूनां मध्ये पुरोवाताख्यो यो वायुस्तद्रूपा त्वमसि।   
@@ -294,6 +345,12 @@ Sanaga the Rsi;
 <details><summary>पद-पाठः</summary>
 
 सान॑गः । ऋषिः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सा᳓नगः
+- ऋ᳓षिः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -347,6 +404,19 @@ The south of the quarters; the summer of the seasons; Indra the deity; the kingl
 
 द॒क्षि॒णा । दि॒शाम् । ग्री॒ष्मः । ऋ॒तू॒नाम् । इन्द्रः॑ । दे॒वता॑ । क्ष॒त्रम् । द्रवि॑णम् । प॒ञ्च॒द॒श इति॑ पञ्च-द॒शः । स्तोमः॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- दक्षिणा᳓
+- दिशा᳓म् (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+- ग्रीष्मः᳓
+- ऋतूना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
+- इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- देव᳓ता (मतुप् प्रत्ययस्वरः पा॰ ३.१.३)
+- क्षत्र᳓म्
+- द्र᳓विणम्
+- स्तो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -369,6 +439,12 @@ and it forming the path of the seventeenfold (Stoma);
 <details><summary>पद-पाठः</summary>
 
 सः । उ॒ । स॒प्त॒द॒शव॑र्तनि॒रिति॑ सप्तद॒श-व॒र्त॒निः॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सः᳓
+- उ (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -397,6 +473,11 @@ the two-year-old the strength;
 <details><summary>पद-पाठः</summary>
 
 दि॒त्य॒वाडिति॑ दित्य-वाट् । वयः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓यः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -436,6 +517,15 @@ the Treta of throws; the south wind the wind; Sanatana the Rsi;
 <details><summary>पद-पाठः</summary>
 
 त्रेता॑ । अया॑नाम् । द॒क्षि॒णा॒द्वा॒त इति॑ दक्षिणात्-वा॒तः । वातः॑ । स॒ना॒तनः॑ । ऋषिः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त्रे᳓ता
+- अ᳓यानाम्
+- वा᳓तः (उणा॰ ३.८६ तन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- सनात᳓नः
+- ऋ᳓षिः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -489,6 +579,22 @@ The west of the quarters; the rains of the seasons; the All-gods the deity; the 
 
 प्र॒तीची॑ । दि॒शाम् । व॒र्षाः । ऋ॒तू॒नाम् । विश्वे॑ । दे॒वाः । दे॒वता॑ । विट् । द्रवि॑णम् । स॒प्त॒द॒श इति॑ सप्त-द॒शः । स्तोमः॑ । सः । उ॒ । ए॒क॒विँ॒शव॑र्तनि॒रित्ये॑कविँ॒श-व॒र्त॒निः॒ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्रती᳓ची
+- दिशा᳓म् (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+- वर्षाः᳓
+- ऋतूना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
+- वि᳓श्वे (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- देवाः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- देव᳓ता (मतुप् प्रत्ययस्वरः पा॰ ३.१.३)
+- वि᳓ट्
+- द्र᳓विणम्
+- स्तो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- सः᳓
+- उ (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -511,6 +617,11 @@ the three-year-old the strength;
 <details><summary>पद-पाठः</summary>
 
 त्रि॒व॒त्स इति॑ त्रि-व॒त्सः । वयः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓यः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -541,6 +652,12 @@ the Dvapara of throws;
 द्वा॒प॒रः । अया॑नाम् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- द्वापरः᳓
+- अ᳓यानाम्
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अयसि गच्छति तत्तत्कालानुसारेण वर्तन्ते प्राणिनोऽत्रेत्यया युगरूपाः कालविशेषाः तेषां मध्ये यो द्वापरस्तद्रूपा त्वमसि ।   
@@ -567,6 +684,11 @@ the west wind the wind;
 <details><summary>पद-पाठः</summary>
 
 प॒श्चा॒द्वा॒त इति॑ पश्चात्-वा॒तः । वातः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वा᳓तः (उणा॰ ३.८६ तन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -596,6 +718,12 @@ Ahabhuna the Rsi;
 <details><summary>पद-पाठः</summary>
 
 अ॒ह॒भूनः॑ । ऋषिः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अहभू᳓नः
+- ऋ᳓षिः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -639,6 +767,16 @@ The north of the quarters; the autumn of the seasons; Mitra and Varuna the deity
 
 उदी॑ची । दि॒शाम् । श॒रत् । ऋ॒तू॒नाम् । मि॒त्रावरु॑णा॒विति॑ मि॒त्रा-वरु॑णौ । दे॒वता॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उ᳓दीची
+- दिशा᳓म् (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+- शर᳓त्
+- ऋतूना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
+- मित्रा᳓व᳓रुणावि᳓ति मित्रा᳓-व᳓रुणौ
+- देव᳓ता (मतुप् प्रत्ययस्वरः पा॰ ३.१.३)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -665,6 +803,15 @@ prosperity the wealth; the twenty-onefold the Stoma; and it forming a path of th
 <details><summary>पद-पाठः</summary>
 
 पु॒ष्टम् । द्रवि॑णम् । ए॒क॒विँ॒श इत्ये॑क-विँ॒शः । स्तोमः॑ । सः । उ॒ । त्रि॒ण॒वव॑र्तनि॒रिति॑ त्रिण॒व-व॒र्त॒निः॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पुष्ट᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- द्र᳓विणम्
+- स्तो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- सः᳓
+- उ (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -696,6 +843,11 @@ the four-year-old the strength;
 तु॒र्य॒वाडिति॑ तुर्य-वाट् । वयः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓यः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 तुर्यं चतुर्थ चतुर्थसंवत्सरोपक्रमं वहतीति तुर्यवाट्, सार्धत्रिसंवत्सररूपं यद्वयस्तद्रूपा त्वमसि ।  
@@ -722,6 +874,12 @@ the Askanda of throws;
 <details><summary>पद-पाठः</summary>
 
 आ॒स्क॒न्दः । अया॑नाम् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आस्कन्दः᳓
+- अ᳓यानाम्
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -754,6 +912,13 @@ the north wind the wind; Pratna the Rsi;
 <details><summary>पद-पाठः</summary>
 
 उ॒त्त॒रा॒द्वा॒त इत्यु॑त्तरात्-वा॒तः । वातः॑ । प्र॒त्नः । ऋषिः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वा᳓तः (उणा॰ ३.८६ तन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- प्रत्नः᳓
+- ऋ᳓षिः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -799,6 +964,15 @@ The zenith of the quarters; the winter and the cool season of the seasons; Brhas
 
 ऊ॒र्ध्वा । दि॒शाम् । हे॒म॒न्त॒शि॒शि॒राविति॑ हेमन्त-शि॒शि॒रौ । ऋ॒तू॒नाम् । बृह॒स्पतिः॑ । दे॒वता॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऊर्ध्वा᳓
+- दिशा᳓म् (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+- ऋतूना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
+- बृ᳓हस्प᳓तिः
+- देव᳓ता (मतुप् प्रत्ययस्वरः पा॰ ३.१.३)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -821,6 +995,12 @@ radiance the wealth;
 <details><summary>पद-पाठः</summary>
 
 वर्चः॑ । द्रवि॑णम् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓र्चः
+- द्र᳓विणम्
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -857,6 +1037,14 @@ the twenty-sevenfold the Stoma, and it forming a path of the thirty-threefold; t
 <details><summary>पद-पाठः</summary>
 
 त्रि॒ण॒व इति॑ त्रि-न॒वः । स्तोमः॑ । सः । उ॒ । त्र॒य॒स्त्रिँ॒शव॑र्तनि॒रिति॑ त्रयस्त्रिँ॒श-व॒र्त॒निः॒ । प॒ष्ठ॒वादिति॑ पष्ठ-वात् । वयः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्तो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- सः᳓
+- उ (अनुदात्तम्, पा॰ ८.१.१८)
+- व᳓यः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -916,6 +1104,12 @@ the wind blowing all ways the wind;
 अया॑नाम् । वि॒ष्व॒ग्वा॒त इति॑ विष्वक्-वा॒तः । वातः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓यानाम्
+- वा᳓तः (उणा॰ ३.८६ तन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 नानादिक्षु सौकर्येण संचरन्वायुर्विष्षग्वातसंज्ञकः, तथाविधो यो वायुस्तद्रूपा त्वमसि ।  
@@ -942,6 +1136,11 @@ Suparna the Rsi;
 <details><summary>पद-पाठः</summary>
 
 सु॒प॒र्ण इति॑ सु-प॒र्णः । ऋषिः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऋ᳓षिः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -980,6 +1179,17 @@ Fathers, grandfathers, near and far, may they protect us,
 पि॒तरः॑ । पि॒ता॒म॒हाः । परे॑ । अव॑रे । ते । नः॒ । पा॒न्तु॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पित᳓रः
+- पितामहाः᳓
+- प᳓रे (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- अ᳓वरे (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- ते᳓
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- पान्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 हे पितरो हे पितामहा हे परे प्रपितामहादयो हऽवरे भ्रातृपुत्रादय ईदृशा ये भवन्तः सन्ति ते भवन्तो नोऽस्मान्कर्मानुष्ठानाय पान्तु पालयन्तु ।   
@@ -1006,6 +1216,13 @@ may they help us,
 <details><summary>पद-पाठः</summary>
 
 ते । नः॒ । अ॒व॒न्तु॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ते᳓
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- अवन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1036,6 +1253,19 @@ in this holy power, this lordly power, this prayer, this Purohita-ship, this rit
 <details><summary>पद-पाठः</summary>
 
 अ॒स्मिन् । ब्रह्म॑न् । अ॒स्मिन् । क्ष॒त्रे । अ॒स्याम् । आ॒शिषीत्या॑-शिषि॑ । अ॒स्याम् । पु॒रो॒धाया॒मिति॑ पुरः-धाया॑म् । अ॒स्मिन् । कर्म॑न् । अ॒स्याम् । दे॒वहू॑त्या॒मिति॑ दे॒व-हू॒त्या॒म् ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अस्मि᳓न्
+- ब्र᳓ह्मन् (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- अस्मि᳓न्
+- क्षत्रे᳓ (उदात्तयणो हल्पूर्वात् पा॰ ६.१.१७४)
+- अस्या᳓म् (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
+- अस्या᳓म् (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
+- अस्मि᳓न्
+- क᳓र्मन्
+- अस्या᳓म् (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 </details>
 
 <details><summary>सायण-टीका</summary>

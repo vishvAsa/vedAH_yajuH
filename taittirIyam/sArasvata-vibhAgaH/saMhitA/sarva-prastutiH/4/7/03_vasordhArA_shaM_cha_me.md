@@ -44,6 +44,16 @@ May for me prosperity, comfort (prosper through the sacrifice);
 शम् । च॒ । मे॒ । मयः॑ । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- श᳓म्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- म᳓यः (वृषादीनां च पा॰ ६.१.२०३)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 शंशब्द ऐहिकसुखवाची ।  
@@ -71,6 +81,15 @@ May for me desire, wish (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 प्रि॒यम् । च॒ । मे॒ । अ॒नु॒का॒म इत्य॑नु-का॒मः । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्रिय᳓म्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -103,6 +122,16 @@ May for me longing, kindliness (prosper through the sacrifice);
 कामः॑ । च॒ । मे॒ । सौ॒म॒न॒सः । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- का᳓मः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- सौमनसः᳓
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 काम आमुष्मिकः स्वर्गादिः ।  
@@ -130,6 +159,16 @@ May for me good, better (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 भ॒द्रम् । च॒ । मे॒ । श्रेयः॑ । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भद्र᳓म्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- श्रे᳓यः (यत् यतोऽनावः पा॰ ६.१.२१३)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -161,6 +200,16 @@ May for me superior, fame (prosper through the sacrifice);
 वस्यः॑ । च॒ । मे॒ । यशः॑ । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓स्यः (यत् यतोऽनावः पा॰ ६.१.२१३)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- य᳓शः (उणा॰ ४.१९० असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 वस्यो निवासहेतुर्गृहादिः ।  
@@ -188,6 +237,16 @@ May for me good luck, riches (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 भगः॑ । च॒ । मे॒ । द्रवि॑णम् । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भ᳓गः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- द्र᳓विणम्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -219,6 +278,16 @@ May for me restrainer, supporter (prosper through the sacrifice);
 य॒न्ता । च॒ । मे॒ । ध॒र्ता । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- यन्ता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- धर्ता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 यन्ता नियामक आचार्यदिः ।  
@@ -246,6 +315,16 @@ May for me peace, firmness (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 क्षेमः॑ । च॒ । मे॒ । धृतिः॑ । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क्षे᳓मः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- धृ᳓तिः (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -278,6 +357,16 @@ May for me all, greatness (prosper through the sacrifice);
 विश्व॑म् । च॒ । मे॒ । महः॑ । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓श्वम् (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- म᳓हः (उणा॰ १.१५७ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 विश्वं सर्वजना नुकूल्यम् ।  
@@ -305,6 +394,15 @@ May for me discovery, knowledge (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 सव्ँ॒विदिति॑ सम्-वित् । च॒ । मे॒ । ज्ञात्र॑म् । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- ज्ञा᳓त्रम्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -337,6 +435,15 @@ May for me begetting, procreation (prosper through the sacrifice);
 सूः । च॒ । मे॒ । प्र॒सूरिति॑ प्र-सूः । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सूः᳓
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 सूः पुत्रादिप्रेरणसामर्थ्यम् ।  
@@ -364,6 +471,16 @@ May for me plough, harrow (prosper through the sacrifice);
 <details><summary>पद-पाठः</summary>
 
 सीर॑म् । च॒ । मे॒ । ल॒यः । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सी᳓रम्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- लयः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -395,6 +512,16 @@ May for me holy order, immortality (prosper through the sacrifice);
 ऋ॒तम् । च॒ । मे॒ । अ॒मृत॑म् । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऋत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- अमृ᳓तम्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 ऋतं यज्ञादिकर्म ।  
@@ -422,6 +549,16 @@ May for me freeness from disease, freedom from illness (prosper through the sacr
 <details><summary>पद-पाठः</summary>
 
 अ॒य॒क्ष्मम् । च॒ । मे॒ । अना॑मयत् । च॒ । मे॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अयक्ष्म᳓म्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- अ᳓नामयत् (चवायोगे प्रथमा पा॰ ८.१.५९; पा॰ ६.४.७१)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -462,6 +599,15 @@ May for me life, longevity (prosper through the sacrifice);
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 जी॒वातुः॑। च॒। मे॒। दी॒र्घा॒यु॒त्वमिति॑ दीर्घायु॒ऽत्वम्। च॒। मे॒।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- जीवा᳓तुः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
@@ -509,6 +655,16 @@ May for me freedom from foes, fearlessness (prosper through the sacrifice);
 अ॒न॒मि॒त्रम् । च॒ । मे॒ । अभ॑यम् । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अनमित्र᳓म्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- अ᳓भयम्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अनमित्रं वैरिराहित्यम् ।  
@@ -538,6 +694,15 @@ May for me ease of going, lying (prosper through the sacrifice);
 सु॒गमिति॑ सु-गम् । च॒ । मे॒ । शय॑नम् । च॒ । मे॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- श᳓यनम्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 सुगं शोभनगमनं सर्वैरङ्गीकृताचरणमित्यर्थः ।  
@@ -565,6 +730,14 @@ May for me fair dawning, and fair day prosper through the sacrifice.
 <details><summary>पद-पाठः</summary>
 
 सू॒षेति॑ सु-उ॒षा । च॒ । मे॒ । सु॒दिन॒मिति॑ सु-दिन॑म् । च॒ । मे॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 
 <details><summary>सायण-टीका</summary>

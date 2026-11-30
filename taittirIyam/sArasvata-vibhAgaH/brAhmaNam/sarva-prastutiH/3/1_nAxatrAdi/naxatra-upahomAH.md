@@ -96,9 +96,7 @@ To Prajāpati, svāhā! To Rohiṇī, svāhā! To the shining one, svāhā! To o
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/04_somAya_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Soma, svāhā! To Mṛgaśīrṣa, svāhā!  
@@ -113,8 +111,6 @@ To kingship, svāhā! To victory, svāhā!
 रा॒ज्याय॒ स्वाहा॒ऽभिजि॑त्यै॒ स्वाहा॑ ॥29॥
 </details>
 </details>
-
-</div>
 
 ## आर्द्रा - रुद्रः
 

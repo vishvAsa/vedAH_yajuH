@@ -80,6 +80,16 @@ Homage to the golden-armed leader of hosts, and to the lord of the quarters homa
 नमः॑ । हिर॑ण्यबाहव॒ इति॒ हिर॑ण्य-बा॒ह॒वे॒ । से॒ना॒न्य॑ इति॑ सेना-न्ये॑ । दि॒शाम् । च॒ । पत॑ये । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- हि᳓रण्य-बाहवे (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- दिशा᳓म् (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - माध्यन्दिन-ब्राह्मणम्)</summary>
 
 - न᳓मः (*Whitney*, *TS*-291/315, *RV*-49/182, *TB*-47/60, *TK*-4, *AV*-230/248, *SB-K*-100/102, *VS-M*-235/244, *VS-K*-206/226, *KS*-291/305, *MS*-286/313)
@@ -129,6 +139,16 @@ Homage to the trees with green tresses, to the lord of cattle homage!
 नमः॑ । वृ॒क्षेभ्यः॑ । हरि॑केशेभ्य॒ इति॒ हरि॑-के॒शे॒भ्यः॒ । प॒शू॒नाम् । पत॑ये । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- वृक्षे᳓भ्यः
+- ह᳓रि-केशेभ्यः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- पशूना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ द्वितीयं यजुराह— नमो वृक्षेभ्य इति।  
@@ -160,6 +180,16 @@ Homage to the one who is yellowish-red like young grass, to the radiant, to the 
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । स॒स्पिञ्ज॑राय । त्विषी॑मत॒ इति॒ त्विषि॑-म॒ते॒ । प॒थी॒नाम् । पत॑ये । नमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- सस्पि᳓ञ्जराय
+- त्वि᳓षि-मते (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- पथीना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -199,6 +229,15 @@ Homage to the brown one, to the piercer, to the lord of food homage!
 नमः॑ । ब॒भ्लु॒शाय॑ । वि॒व्या॒धिन॒ इति॑ वि-व्या॒धिने॑ । अन्ना॑नाम् । पत॑ये । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- बभ्लुशा᳓य
+- अ᳓न्नानाम्
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ चतुर्थ यजुराह— नमो बभ्लुशायेति।  
@@ -235,6 +274,15 @@ Homage to the green-haired, wearer of the cord, to the lord of prosperity homage
 नमः॑ । हरि॑केशा॒येति॒ हरि॑-के॒शा॒य॒ । उ॒प॒वी॒तिन॒ इत्यु॑प-वी॒तिने॑ । पु॒ष्टाना॑म् । पत॑ये । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- ह᳓रि-केशाय (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- पुष्टा᳓नाम् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ पञ्चमं यजुराह— नमो हरिकेशायेति।  
@@ -267,6 +315,16 @@ Homage to the dart of Bhava, to the lord of the moving world homage!
 नमः॑ । भ॒वस्य॑ । हे॒त्यै । जग॑ताम् । पत॑ये । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- भव᳓स्य (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- हेत्यै᳓
+- ज᳓गताम्
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ +++(अत्र टीकाभागः न लब्धः??)+++
@@ -293,6 +351,15 @@ Homage to Rudra, with bent bow, to the lord of fields homage!
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । रु॒द्राय॑ । आ॒त॒ता॒विन॒ इत्या॑-त॒ता॒विने॑ । क्षेत्रा॑णाम् । पत॑ये । नमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- रुद्रा᳓य
+- क्षे᳓त्राणाम्
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -324,6 +391,16 @@ Homage to the minstrel, the inviolate, to the lord of the woods homage!
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । सू॒ताय॑ । अह॑न्त्याय । वना॑नाम् । पत॑ये । नमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- सूता᳓य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- अ᳓हन्त्याय
+- व᳓नानाम्
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -380,6 +457,16 @@ homage to the lord of trees!
 नमः॑ । रोहि॑ताय । स्थ॒पत॑ये । वृ॒क्षाणा॑म् । पत॑ये । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- रो᳓हिताय
+- स्थप᳓तये
+- वृक्षा᳓णाम्
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ नवमं यजुराह— नमो रोहितायेति।  
@@ -415,6 +502,16 @@ Homage to the minister, the trader, to the lord of thickets homage!
 नमः॑ । म॒न्त्रिणे॑ । वा॒णि॒जाय॑ । कक्षा॑णाम् । पत॑ये । नमः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- मन्त्रि᳓णे
+- वाणिजा᳓य
+- क᳓क्षाणाम्
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अथ दशमं यजुराह— नमो मर्न्त्रिण इति।  
@@ -445,6 +542,15 @@ Homage to the extender of the world, the offspring of the maker of room, to the 
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । भु॒व॒न्तये॑ । वा॒रि॒व॒स्कृ॒तायेति॑ वारिवः-कृ॒ताय॑ । ओष॑धीनाम् । पत॑ये । नमः॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- भुवन्त᳓ये
+- ओ᳓षधीनाम्
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -489,6 +595,15 @@ to the lord of footmen homage!
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 नमः॑। उ॒च्चैर्घो॑षा॒येत्यु॒च्चैःऽघो॑षाय। आ॒क्र॒न्दय॑त॒ इत्या॑ऽक्र॒न्दय॑ते। प॒त्ती॒नाम्। पत॑ये। नमः॑। १९।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- उच्चैः᳓-घोषाय (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- पत्तीना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
 </details>
 
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
@@ -586,6 +701,15 @@ Homage to the wholly covered, to the running, to the lord of warriors homage!
 <details><summary>पद-पाठः</summary>
 
 नमः॑ । कृ॒त्स्न॒वी॒तायेति॑ कृत्स्न-वी॒ताय॑ । धाव॑ते । सत्व॑नाम् । पत॑ये । नमः॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- धा᳓वते (शप् अनुदात्त पा॰ ३.१.४)
+- स᳓त्वनाम्
+- प᳓तये (णिच् पा॰ ३.१.३)
+- न᳓मः
 </details>
 
 <details><summary>सायण-टीका</summary>

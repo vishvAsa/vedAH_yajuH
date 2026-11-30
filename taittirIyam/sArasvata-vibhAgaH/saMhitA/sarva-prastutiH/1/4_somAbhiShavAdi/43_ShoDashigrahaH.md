@@ -117,9 +117,37 @@ viśvátas ← viśvátas (invariable)
 ज॒हि । शत्रू॑न् । अप॑ । मृधः॑ । नु॒द॒स्व॒ । अथ॑ । अभ॑यम् । कृ॒णु॒हि॒ । वि॒श्वतः॑ । नः॒ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स-जो᳓षाः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
+- इन्द्र (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- स᳓-गणः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१, सहस्य सः पा॰ ६.३.८२)
+- मरु᳓त्-भिः
+- सो᳓मम् (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- पिब (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- वृत्र-हा᳓ (समासस्य पा॰ ६.१.२२३)
+- शूर (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- विद्वा᳓न्
+- जहि᳓ (पादादावनिघातः पा॰ ८.१.२८; पा॰ ३.१.३)
+- श᳓त्रून्
+- अ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- मृ᳓धः
+- नुदस्व (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- अ᳓थ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- अ᳓भयम् (नब्विषयस्यानिसन्तस्य फि॰ २.३)
+- कृणुहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- विश्व᳓तः (तसिल् लिति पा॰ ६.१.१९३)
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 स॒जोषा॒ इ॒ति॑ स॒ऽजोषाः॑। इ॒न्द्र॒। सग॑ण इति॒ सऽग॑णः। म॒रुद्भि॒रिति॑ म॒रुत्ऽभिः॑। सोम॑म्। पि॒ब॒। वृ॒त्र॒हेति॑ वृत्र॒ऽहा। शू॒र॒। वि॒द्वान्। ज॒हि। शत्रू॑न्। अप॑। मृधः॑। नु॒द॒स्व॒। अथ॑। अ॒भय॑म्। कृ॒णु॒हि॒। वि॒श्वतः॑। नः॒।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- अभ᳓यम्
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -393,12 +421,13 @@ _______
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
-
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपयाम᳓-गृहीतो ऽसि।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -425,7 +454,7 @@ ________________
 
 उपयामगृहीतोसीति व्याख्यातम् । 'इयं वा उपयामः' तयैव गृहीतोसीति ।
 </details>
-
+</details>
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -450,6 +479,14 @@ to Indra of the Sodaśin thee!
 <details><summary>पद-पाठः</summary>
 
 उ॒प॒या॒मगृ॑हीत॒ इत्यु॑पया॒म-गृ॒ही॒तः॒ । अ॒सि॒ । इन्द्रा॑य । त्वा॒ । षो॒ड॒शिने॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- षोडशि᳓ने
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -489,6 +526,16 @@ This is thy birthplace; to Indra of the Sodaśin thee!
 <details><summary>पद-पाठः</summary>
 
 ए॒षः । ते॒ । योनिः॑ । इन्द्रा॑य । त्वा॒ । षो॒ड॒शिने॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एषः᳓
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- यो᳓निः
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- षोडशि᳓ने
 </details>
 </details>
 </div>

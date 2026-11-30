@@ -37,6 +37,13 @@ Homage to Bhava,
 नमः॑ । भ॒वाय॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- भवा᳓य (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 २१२४ (अथ चतुर्थकाण्डे पञ्चमप्रपाठके पञ्चमोऽनुवाकः)।  
@@ -66,6 +73,12 @@ and to Rudra.
 <details><summary>पद-पाठः</summary>
 
 रु॒द्राय॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- रुद्रा᳓य
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -104,6 +117,13 @@ Homage to Śarva,
 नमः॑ । श॒र्वाय॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- शर्वा᳓य
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 शृणाति हिनस्ति पापमिति शर्वः।   
@@ -130,6 +150,11 @@ and to the lord of cattle.
 <details><summary>पद-पाठः</summary>
 
 प॒शु॒पत॑य॒ इति॑ पशु-पत॑ये । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -168,6 +193,13 @@ Homage to the blue-necked one,
 नमः॑ । नील॑ग्रीवा॒येति॒ नील॑-ग्री॒वा॒य॒ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- नी᳓ल-ग्रीवाय (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 कालकूटधारणेन नीलवर्णो ग्रीवैकदेशो यस्यासौ नीलग्रीवः।  
@@ -194,6 +226,11 @@ and to the white-throated.
 <details><summary>पद-पाठः</summary>
 
 शि॒ति॒कण्ठा॒येति॑ शिति-कण्ठा॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -232,6 +269,13 @@ Homage to the wearer of braids,
 नमः॑ । क॒प॒र्दिने॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- कपर्दि᳓ने
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 कपर्दो जटाजूटो यस्यास्तीति कपर्दी।   
@@ -258,6 +302,12 @@ and to him of shaven hair.
 <details><summary>पद-पाठः</summary>
 
 व्यु॑प्तकेशा॒येति॒ वि-उ॒प्त॒के॒शा॒य॒ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि᳓-उप्तकेशाय (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -298,6 +348,12 @@ Homage to him of a thousand eyes,
 नमः॑ । स॒ह॒स्रा॒क्षायेति॑ सहस्र-अ॒क्षाय॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 इन्द्रवेषेण सहस्राक्षत्बम्।   
@@ -324,6 +380,12 @@ and to him of a hundred bows.
 <details><summary>पद-पाठः</summary>
 
 श॒तध॑न्वन॒ इति॑ श॒त-ध॒न्व॒ने॒ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शत᳓-धन्वने (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -354,6 +416,13 @@ Homage to him who haunteth the mountains,
 नमः॑ । गि॒रि॒शाय॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- गिरिशा᳓य
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 गिरौ कैलासे शेते तिष्ठतीति गिरिशः।  
@@ -380,6 +449,11 @@ and to Śipivista.
 <details><summary>पद-पाठः</summary>
 
 शि॒पि॒वि॒ष्टायेति॑ शिपि-वि॒ष्टाय॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -419,6 +493,13 @@ Homage to the most bountiful,
 नमः॑ । मी॒ढुष्ट॑मा॒येति॑ मी॒ढुः-त॒मा॒य॒ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- मीढुः᳓-तमाय (तमप् पित् अनुदात्तः पा॰ ३.१.४)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 मेघरूपेणात्यन्तं वर्षयिता भीढुष्टमः।
@@ -445,6 +526,11 @@ and to the bearer of the arrow.
 <details><summary>पद-पाठः</summary>
 
 इषु॑मत॒ इतीषु॑-म॒ते॒ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -475,6 +561,13 @@ Homage to the short,
 नमः॑ । ह्र॒स्वाय॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- ह्रस्वा᳓य
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 शरीरेऽल्पप्रमाणत्वं ह्रस्वत्वम्।
@@ -501,6 +594,12 @@ and to the dwarf.
 <details><summary>पद-पाठः</summary>
 
 वा॒म॒नाय॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वामना᳓य
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -539,6 +638,13 @@ Homage to the great,
 नमः॑ । बृ॒ह॒ते । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- बृहते᳓ (शतुरनुमो नद्यजादी पा॰ ६.१.१७३)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 आकारेण प्रौढो बृहन्।   
@@ -565,6 +671,12 @@ and to the stronger.
 <details><summary>पद-पाठः</summary>
 
 वर्षी॑यसे । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓र्षीयसे (ईयसुन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -603,6 +715,13 @@ Homage to him who hath waxed,
 नमः॑ । वृ॒द्धाय॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- वृद्धा᳓य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 वयसाऽधिको वृद्धः।   
@@ -629,6 +748,11 @@ and to the waxing.
 <details><summary>पद-पाठः</summary>
 
 स॒व्वृँध्व॑न॒ इति॑ सम्-वृध्व॑ने । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -667,6 +791,13 @@ Homage to the chief,
 नमः॑ । अग्रि॑याय । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- अ᳓ग्रियाय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 जगदुत्पत्तेः पूर्वमवस्थितोऽग्रियः।
@@ -693,6 +824,12 @@ and to the first.
 <details><summary>पद-पाठः</summary>
 
 प्र॒थ॒माय॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्रथमा᳓य
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -731,6 +868,13 @@ Homage to the swift,
 नमः॑ । आ॒शवे॑ । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- आश᳓वे
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 आशर्व्यापी।
@@ -757,6 +901,12 @@ and to the active.
 <details><summary>पद-पाठः</summary>
 
 अ॒जि॒राय॑ । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अजिरा᳓य
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -795,6 +945,13 @@ Homage to the rapid,
 नमः॑ । शीघ्रि॑याय । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- शी᳓घ्रियाय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 शीघ्रियः शीघ्रगामी।  
@@ -821,6 +978,12 @@ and to the hasty.
 <details><summary>पद-पाठः</summary>
 
 शीभ्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शी᳓भ्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -859,6 +1022,13 @@ Homage to him of the wave,
 नमः॑ । ऊ॒र्म्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- ऊर्म्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 ऊर्मौ तरङ्गे स्थित ऊर्म्यः।   
@@ -885,6 +1055,11 @@ and to the roaring.
 <details><summary>पद-पाठः</summary>
 
 अ॒व॒स्व॒न्या॑येत्य॑व-स्व॒न्या॑य । च॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -923,6 +1098,13 @@ Homage to him of the stream,
 नमः॑ । स्रो॒त॒स्या॑य । च॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- स्रोतस्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 स्त्रोतसि प्रवाहे स्थितः स्रो तस्यः।  
@@ -949,6 +1131,12 @@ and to him of the island.
 <details><summary>पद-पाठः</summary>
 
 द्वीप्या॑य । च॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- द्वी᳓प्याय
+- च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
 <details><summary>सायण-टीका</summary>

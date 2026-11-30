@@ -43,6 +43,11 @@ Thou givest good protection, and art well established.
 सु॒शर्मेति॑ सु-शर्मा॑ । अ॒सि॒ । सु॒प्र॒ति॒ष्ठा॒न इति॑ सु-प्र॒ति॒ष्ठा॒नः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 वैश्वदेवो गण उच्यते ।
@@ -85,6 +90,13 @@ Homage to the great bull!
 
 बृ॒हत् । उ॒क्षे । नमः॑ ।
 </details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- बृह᳓त्
+- उक्षे᳓
+- न᳓मः
+</details>
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/16_vaishvadevagrahaH/eShaH.md">
@@ -116,6 +128,16 @@ This is thy birthplace; to the All-gods thee!
 <details><summary>पद-पाठः</summary>
 
 ए॒षः । ते॒ । योनिः॑ । विश्वे॑भ्यः । त्वा॒ । दे॒वेभ्यः॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एषः᳓
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- यो᳓निः
+- वि᳓श्वेभ्यः (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- देवे᳓भ्यः (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 </details>
 </details>
 </div>

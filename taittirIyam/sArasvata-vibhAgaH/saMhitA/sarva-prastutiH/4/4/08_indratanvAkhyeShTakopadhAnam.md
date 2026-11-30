@@ -41,6 +41,12 @@ title = "०८ इन्द्रतन्वाख्येष्टकोप�
 अ॒ग्निना॑ । वि॒श्वा॒षाट् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अग्नि᳓ना (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- विश्वाषा᳓ट्
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 विश्वं सहते तत्पालनप्रयासमङ्गी करोतिति विश्वाषाट् ।  
@@ -69,6 +75,11 @@ self-ruling through the sun;
 <details><summary>पद-पाठः</summary>
 
 सूर्ये॑ण । स्व॒राडिति॑ स्व-राट् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सू᳓र्येण
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -106,6 +117,12 @@ lord of strength through might;
 क्रत्वा॑ । शची॒पतिः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क्र᳓त्वा
+- श᳓चीप᳓तिः
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 क्रत्वा ज्योतिष्ठोमादिप्रौढकर्मणा सहितः शच्या देव्याः पतिरिन्द्रः ।   
@@ -132,6 +149,12 @@ creator with the bull;
 <details><summary>पद-पाठः</summary>
 
 ऋ॒ष॒भेण॑ । त्वष्टा॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऋषभे᳓ण
+- त्व᳓ष्टा (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -162,6 +185,11 @@ bountiful through the sacrifice;
 य॒ज्ञेन॑ । म॒घवा॒निति॑ म॒घ-वा॒न् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 यज्ञेनाल्पेन पाकयज्ञेन सहितो मघवानन्नवानिन्द्रः ।   
@@ -188,6 +216,11 @@ heavenly through the sacrificial fee;
 <details><summary>पद-पाठः</summary>
 
 दक्षि॑णया । सु॒व॒र्ग इति॑ सुवः-गः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- द᳓क्षिणया (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -218,6 +251,11 @@ slayer of enemies through rage;
 म॒न्युना॑ । वृ॒त्र॒हेति॑ वृत्र-हा ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मन्यु᳓ना
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 मन्युना क्रोधेन सह वृत्रहा शत्रुघातीन्द्रः ।  
@@ -244,6 +282,11 @@ supporter of the body through kindliness;
 <details><summary>पद-पाठः</summary>
 
 सौहा॑र्द्येन । त॒नू॒धा इति॑ तनू-धाः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सौ᳓हार्द्येन
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -274,6 +317,12 @@ wealth through food;
 अन्ने॑न । गयः॑ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓न्नेन
+- ग᳓यः (वृषादीनां च पा॰ ६.१.२०३)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अन्नेन सहितो गयो गृहविशेषरूप इन्द्रः।  
@@ -300,6 +349,12 @@ through the earth he hath won;
 <details><summary>पद-पाठः</summary>
 
 पृ॒थि॒व्या । अ॒स॒नो॒त् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पृथिव्या᳓
+- असनोत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -358,6 +413,11 @@ increased by the Vasat cry;
 व॒ष॒ट्का॒रेणेति॑ वषट्-का॒रेण॑ । ऋ॒द्धः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऋद्धः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 वषट्कारेण हविष्प्रदानेन हेतुना सह ऋद्धः समृद्ध इन्द्रः ।  
@@ -384,6 +444,11 @@ protector of the body through the Saman;
 <details><summary>पद-पाठः</summary>
 
 साम्ना॑ । त॒नू॒पा इति॑ तनू-पाः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सा᳓म्ना (उणा॰ ४.१५२ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -414,6 +479,11 @@ full of light with the Viraj;
 वि॒राजेति॑ वि-राजा॑ । ज्योति॑ष्मान् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ज्यो᳓तिष्मान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 विराजा दशाक्षरच्छन्दसा सह ज्योतिष्मान्प्रकाशवानिन्द्रः ।  
@@ -440,6 +510,11 @@ drinker of Soma through the holy power;
 <details><summary>पद-पाठः</summary>
 
 ब्रह्म॑णा । सो॒म॒पा इति॑ सोम-पाः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ब्र᳓ह्मणा (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -470,6 +545,15 @@ with cows he supporteth the sacrifice;
 <details><summary>पद-पाठः</summary>
 
 गोभिः॑ । य॒ज्ञम् । दा॒धा॒र॒ । क्ष॒त्रेण॑ । म॒नु॒ष्यान्॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- गो᳓भिः
+- यज्ञ᳓म् (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- दाधार
+- क्षत्रे᳓ण
+- मनुष्या᳓न्
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -506,6 +590,15 @@ with lordly power men; with horse and car bearer of the bolt;
 <details><summary>पद-पाठः</summary>
 
 अश्वे॑न । च॒ । रथे॑न । च॒ । व॒ज्री ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓श्वेन (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- र᳓थेन
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- वज्री᳓
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -592,6 +685,11 @@ unassailable through penance;
 तप॑सा । अना॑धृष्ट॒ इत्यना॑-धृ॒ष्टः॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓पसा
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 तपसाऽशनवर्जनधनदानादिरूपेणानाधृष्टः केनाप्यतिरस्कृत इन्द्रः ।
@@ -618,6 +716,13 @@ the sun with bodies.
 <details><summary>पद-पाठः</summary>
 
 सूर्यः॑ । सन् । त॒नूभिः॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सू᳓र्यः
+- स᳓न्
+- तनू᳓भिः
 </details>
 
 <details><summary>सायण-टीका</summary>

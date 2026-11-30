@@ -827,6 +827,24 @@ Rich in milk are the plants;
 पय॑स्वतीः । ओष॑धयः ।  पय॑स्वत् । वी॒रुधा॑म् । पयः॑ ॥ अ॒पाम् । पय॑सः । यत् । पयः॑ । तेन॑ । माम् । इ॒न्द्र॒ । समिति॑ । सृ॒ज॒ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प᳓यस्वतीः (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- ओ᳓षधयः
+- प᳓यस्वत् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- वीरु᳓धाम्
+- प᳓यः
+- अपा᳓म् (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
+- प᳓यसः
+- य᳓त्
+- प᳓यः
+- ते᳓न
+- मा᳓म्
+- इन्द्र
+- स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- सृज (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 **पयस्वतीः** पयस्वत्यः क्षीरवत्यस्सारवत्यो वा । पानरसेन तद्वत्य ओषधयः । ओषध्यः फलपाकान्ताः । 'वा छन्दसि' पूर्वसवर्णदीर्घत्वम् ।   
@@ -1353,8 +1371,7 @@ May I fall into no sin whatsoever;
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/04/90_sakRdAchChinnaM_barhir.md">
-<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 rising up again, may \[the plants\] become abundant.  
@@ -1388,7 +1405,6 @@ grandfathers and great-grandfathers, together with their followers.
 अथ शाखापवित्रस्य क्रियमाणस्यानुमन्त्रणार्थौ द्वौ मन्त्रौ ।
 </details>
 </details>
-</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

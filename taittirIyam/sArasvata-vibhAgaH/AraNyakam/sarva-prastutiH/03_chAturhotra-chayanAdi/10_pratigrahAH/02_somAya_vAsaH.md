@@ -42,7 +42,7 @@ for Soma as clothes
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -68,6 +68,16 @@ with the hands of Pusan.
 <details><summary>पद-पाठः</summary>
 
 दे॒वस्य॑ । त्वा॒ । स॒वि॒तुः । प्र॒स॒व इति॑ प्र-स॒वे । अ॒श्विनोः॑ । बा॒हुभ्या॒मिति॑ बा॒हु-भ्या॒म् । पू॒ष्णः । हस्ता॑भ्याम् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- देव᳓स्य (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- सवितुः᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
+- अश्वि᳓नोः
+- पूष्णः᳓
+- ह᳓स्ताभ्याम् (उणा॰ ३.८६ तन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
