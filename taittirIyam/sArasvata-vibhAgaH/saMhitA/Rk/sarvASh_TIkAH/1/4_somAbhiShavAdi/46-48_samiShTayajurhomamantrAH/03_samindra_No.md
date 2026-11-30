@@ -11,6 +11,14 @@ With the holy power that is made by the gods,
 With loving kindness of the gods to whom sacrifice is made.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+unite us with the patron-singers, O bounteous one, unite us with well-being,  
+unite us with brahman, whatever is made by the gods,
+
+unite us with the favor of the gods worthy of sacrifice!
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 समि॑न्द्र णो॒ मन॑सा नेषि॒ गोभि॒स्सँ सू॒रिभि॑र्मघव॒न्त्सँ स्व॒स्त्या ।  

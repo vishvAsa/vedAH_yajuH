@@ -8,6 +8,13 @@ unicode_script = "devanagari"
 He as a son knoweth the father, he the mother, He is a son, he is of generous returns; He hath enveloped the sky, the atmosphere, he the heaven; He hath become all the worlds, he hath come to be.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+May we be lords of riches!  
+He knows the father, he the mother, as the son;  
+he shall become the son, he shall become repeatedly giving gifts;
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 स वे॑द पु॒त्रᳶ पि॒तरँ॒ स मा॒तरँ॒ स सू॒नुर्भु॑व॒त्स भु॑व॒त्पुन॑र्मघः ।   

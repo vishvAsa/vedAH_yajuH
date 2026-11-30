@@ -8,6 +8,14 @@ title = "६६ गोभिर्न सोममश्विना"
 Asvins, to Indra ye with cows, with Mâsara and foaming drink Gave, with Sarasvatî—All hail!—the pressed-out Soma juice and mead.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+As if with cows, soma, O Aśvins,  
+adorned with fermented liquor,  
+they set together with Sarasvatī,  
+Svāhā, honey pressed for Indra.
+</details>
+
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
 
 गोभि॒र्न सोम॑मश्विना॒ मास॑रेण परि॒स्रुता॑।  

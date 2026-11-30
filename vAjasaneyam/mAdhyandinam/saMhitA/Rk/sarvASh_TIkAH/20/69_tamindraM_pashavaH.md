@@ -14,6 +14,15 @@ Together with cattle, both Aśvins and Sarasvatī
 cheered that Indra, bestowing faculty through the oblation at the sacrifice.
 </details>
 
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+Indra him the cattle together,  
+both Aśvins, Sarasvatī,
+
+holding, have acclaimed;  
+the sacrifice, sensory power, through the oblation.
+</details>
+
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
 
 तमिन्द्रं॑ प॒शवः॒ सचा॒श्विनो॒भा सर॑स्वती।  
@@ -24,6 +33,14 @@ cheered that Indra, bestowing faculty through the oblation at the sacrifice.
 
 तमिन्द्रं पशवस्सचाश्विनोभा सरस्वती।  
 दधाना अभ्यनूषत हविषा यज्ञ इन्द्रियम्
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+तमिन्द्र॑म्प॒शव॒स्सचा॑ ।  
+अ॒श्विनो॒भा सर॑स्वती ॥64॥  
+दधा॑ना अ॒भ्य॑नूषत ।  
+ह॒विषा॑ य॒ज्ञमि॑न्द्रि॒यम् ।
 </details>
 
 <details><summary>पदपाठः - दयानन्दादि</summary>
@@ -54,6 +71,11 @@ cheered that Indra, bestowing faculty through the oblation at the sacrifice.
 - हवि᳓षा
 - यज्ञः᳓ (*MS*-290/933, *TS*-194/863, *RV*-48/448, *TB*-108/399, *TK*-12/21, *AV*-66/231, *SB-M*-608/1803, *SB-K*-599/1754, *VS-M*-25/223, *VS-K*-25/187)
 - इन्द्रिय᳓म् (*MS*-137/243, *TS*-133/191, *RV*-26/41, *TB*-145/217, *TK*-0/1, *AV*-10/21, *SB-M*-66/99, *SB-K*-66/98, *VS-M*-86/106, *VS-K*-67/83)
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+
+त᳓म् । इ᳓न्द्रम् । पश᳓वः । स᳓चा । अश्वि᳓ना । उभा᳓ । स᳓रस्वती । द᳓धानाः । अभि᳓ । अनु । ऊषत । हवि᳓षा । यज्ञ᳓म् । इन्द्रिय᳓म् ।
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -87,6 +109,11 @@ cheered that Indra, bestowing faculty through the oblation at the sacrifice.
 ' तम् इन्द्रं पशवः ’। कर्माङ्ग-भूताः गोमेषाजाः 'उभा 'अश्विना उभौ भश्विनौ 'सरस्वती च एते सर्वे सचा एकीभूय यज्ञे 'हविषा 'इन्द्रियैः वीर्यैः च ।
 
 “ इन्द्रियं वीर्यम् " ( शत्रा ३०९०१०१९ ) इति श्रुतेः । इन्द्रं दधानाः पुष्णन्तः सन्तः अभ्यनूषत अवर्धयन्, अस्तुवन् वा । नू स्तवने । अनूषतिर्वृद्ध्य्-अर्थे इत्य् उक्तेः ॥३॥
+</details>
+
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+छागमेषर्षभा य एते पशवः, यावुभावश्विनौ, या च सरस्वती ते सर्वे सचा परस्परं संबद्धाः इन्द्रियं इन्द्वियवृद्धिहेतुं यज्ञं हविषा दधानाः तमिन्द्रमभ्यनूषत ॥
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

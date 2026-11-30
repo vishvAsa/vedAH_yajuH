@@ -19,6 +19,14 @@ may the falcon, the winged one, the lion, protect Soma from distress.
 21. [Vāj. S. XIX, 10; 11,] 'That dysentery which spareth both the tiger and the wolf, the winged eagle and the lion, may it spare this (Sacrificer) trouble!--Whereas, as a child, joyfully sucking, I chafed my mother, so now, O Agni, I become freed from my debt: unharmed by me are my parents.'
 </details>
 
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+you are overpowering force; place overpowering force in me.  
+The Viṣūcikā who protects the tiger  
+and both the wolf  
+and the flying falcon, the lion,
+</details>
+
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
 
 या व्या॒घ्रं विषू॑चिको॒भौ वृकं॑ च॒ रक्ष॑ति।  
@@ -54,6 +62,14 @@ may the falcon, the winged one, the lion, protect Soma from distress.
 
 या᳓ व्या᳓घ्रं᳓ वि᳓षूचिका᳓ ।॥  
 उभौ᳓ वृ᳓कं च र᳓क्षति श्येनं᳓ पतत्रि᳓णँ सिँहँ᳓ से᳙मं᳓ पा᳓त्वँ᳓हसः ।
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+या व्या॒घ्रव्ँविषू॑चिका ।  
+उ॒भौ वृक॑ञ्च॒ रक्ष॑ति ।  
+श्ये॒नम्प॑त॒त्रिणँ॑ सिँ॒हम् ।  
+सेमम्पा॒त्वँह॑सः ।
 </details>
 
 <details><summary>पदपाठः - दयानन्दादि</summary>
@@ -166,6 +182,11 @@ I न स्पृशतीत्यर्थः । ईदृशी सा व�
 <details><summary>हरिस्वामी</summary>
 
 [व्याख्यानं षोडशे]
+</details>
+
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+मुक्तान्नजरणविरोधिव्याधिविशेषा विषूचिका । तादृशी या व्याघ्रं वृकं चोभौ रक्षति । वृकोऽरण्यश्वा । व्याघ्रवृकयोर्दीपनपाटवात्कदाचिदप्यजरणदोषो नास्ति । तथा सा विषूचिका श्येनाख्यं पक्षिणं सिंहं च रक्षति । तयोरपि नास्ति सा व्याधिः । सा व्याघ्रादिरक्षिका विषूचिका इमं यजमानं अंहसः पापफलाद्व्याधेः पातु ॥
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

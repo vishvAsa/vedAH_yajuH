@@ -26,6 +26,11 @@ May we conquer host upon host!
 You are grown by rain;
 </details>
 
+<details><summary>Keith</summary>
+
+May that which is increased by the rain recognize thee.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रति॑ त्वा व॒र्षवृ॑द्धं वेत्तु॒
@@ -34,6 +39,11 @@ You are grown by rain;
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 प्रति। त्वा॒। व॒र्षवृ॑द्ध॒मिति व॒र्षऽवृ॑द्धम्। वे॒त्तु॒।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+प्रतीति॑ । त्वा॒ । व॒र्षवृ॑द्ध॒मिति॑ व॒र्ष-वृ॒द्ध॒म् । वे॒त्तु॒ ।
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -47,5 +57,10 @@ You are grown by rain;
 <details><summary>महीधर-टीका</summary>
 
 हे हविः, वर्ष-वृद्धं शूर्पं त्वा त्वां प्रतिवेत्तु स्वकीयत्वेन जानातु।
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+हे पुरोडाशीयसमूह वर्षवृद्धं त्वां शूर्पः प्रतिवेत्तु अनुजानातु आत्मोपरि तव प्रक्षेपणं क्षमताम् ॥
 </details>
 </details>

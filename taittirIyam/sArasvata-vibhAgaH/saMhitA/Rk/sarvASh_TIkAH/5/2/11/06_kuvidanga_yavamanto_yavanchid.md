@@ -8,6 +8,14 @@ unicode_script = "devanagari"
 What then? As men who have barley Reap the barley in order, removing it, Hither bring the food of those Who have not gone to the reverential cutting of the strew.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Surely, as those having barley harvest barley,  
+having separated it in due order,  
+so make here and here the food of these  
+who have not gone to bend in reverence to the sacrificial grass.
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 कु॒विद॒ङ्ग यव॑मन्तो॒ यव॑ञ्चि॒द् यथा॒ दान्त्य् अ॑नुपू॒र्वव्ँ वि॒यूय॑ ।  

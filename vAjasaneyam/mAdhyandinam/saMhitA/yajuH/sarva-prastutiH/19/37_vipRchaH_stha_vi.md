@@ -58,6 +58,12 @@ unicode_script = "devanagari"
 You are dividers: divide me from evil!
 </details>
 
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+You are connectors; connect me with good fortune;  
+you are separators; separate me from evil.
+</details>
+
 <details><summary>मूलम् - काठकम्</summary>
 
 विपृचस्स्थ वि मा पाप्मना पृङ्क्त
@@ -71,5 +77,10 @@ You are dividers: divide me from evil!
 - मा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-192, *TS*-202, *RV*-110, *TB*-80, *TK*-13, *AV*-302, *SB-M*-252, *SB-K*-264, *VS-M*-69, *VS-K*-60)
 - पाप्म᳓ना (*MS*-20/65, *TS*-14/49, *TB*-6/51, *TK*-1/11, *AV*-12/23, *SB-M*-19/334, *SB-K*-16/322, *VS-M*-2/7, *VS-K*-1/5)
 - पृङ्क्त (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-1, *TB*-2, *SB-M*-2, *VS-M*-2, *VS-K*-4)
+</details>
+
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+इह तु पृथक्पात्रे धृतत्वाद्विपृचो वियुक्तरूपाः स्थ । अतो मां पाप्मना विष्टङ्क वियोज्यत ॥
 </details>
 </details>

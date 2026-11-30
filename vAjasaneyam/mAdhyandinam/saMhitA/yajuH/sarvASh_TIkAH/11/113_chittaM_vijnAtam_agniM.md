@@ -18,6 +18,11 @@ To thought, to understanding, to Agni, the yoked one, svāhā!
 17. 'Thought, knowledge, Agni, the Impulse, hail!'
 </details>
 
+<details><summary>Keith</summary>
+
+Thought, knowledge, Agni, impulse, hail!
+</details>
+
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
 
 चि॒त्तं विज्ञा॑तम॒ग्निं प्र॒युजँ॒ स्वाहा॑
@@ -38,6 +43,16 @@ To thought, to understanding, to Agni, the yoked one, svāhā!
 **"चित्तं विज्ञातमग्निं प्रयुजं स्वाहा"**- इति ।
 </details>
 
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+चि॒त्तव्ँविज्ञा॑तम॒ग्निम्प्र॒युजँ॒ स्वाहा॑ ।
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+चित्तँ᳓ वि᳓ज्ञा᳓तम् अग्निं᳓ प्रयु᳓जँ स्वा᳓हा
+</details>
+
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 चि॒त्तम्। विज्ञा॑त॒मिति॒ विऽज्ञा॑तम्। अ॒ग्निम्। प्र॒युज॒मिति॑ प्र॒ऽयुज॑म्। स्वाहा॑।
@@ -53,6 +68,22 @@ To thought, to understanding, to Agni, the yoked one, svāhā!
 - इ᳓ति (*Whitney*, *TS*-1796, *AV*-1303, *TB*-1138, *RV*-83, *TK*-117, *VS-M*-2, *KS*-159, *MS*-1797)
 </details>
 
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+चि॒त्तम् । विज्ञा॑त॒मिति॒ वि-ज्ञा॒त॒म् । अ॒ग्निम् । प्र॒युज॒मिति॑ प्र-युज॑म् । स्वाहा॑ ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम् - 1/5 व्यत्यस्त-स्वराः)</summary>
+
+(Non-differing pada-s from the almost identical VS-M-11.113)
+
+- चित्त᳓म्
+- वि᳓-ज्ञा᳓तम् → **वि᳓-ज्ञातम्** (अनेकोदात्त-दोषः पा॰ ६.१.१५८, *TS*-2, *SB-M*-3/5, *SB-K*-3/4, *VS-M*-1/2, *VS-K*-1/2)
+- अग्नि᳓म्
+- प्र-यु᳓जम्
+- स्वा᳓हा
+</details>
+
 <details><summary>महीधर-टीका</summary>
 
 यजुर्-जगती।  
@@ -63,4 +94,9 @@ To thought, to understanding, to Agni, the yoked one, svāhā!
 <details><summary>सायणः (माध्यन्दिन-ब्राह्मणम्)</summary>
 
 **चित्तं विज्ञातमग्निमि**ति । अनुसन्धानरूपं 'चित्तम्', "अनुसंन्धानतश्चित्तं विमर्शान्मन उच्यते"- इति स्मरणात् । गतमन्यत् ॥ १७ ॥
+</details>
+
+<details><summary>सायण-टीका (तैत्तिरीया)</summary>
+
+अविज्ञातस्या-नुष्ठानस्य ज्ञानसाधनं यच्चित्तं यदपि तेन चित्तेन ज्ञातु ( तु ) मनुष्ठानं यदुभयं प्रति प्रेरकमग्निमुद्दिश्य स्वाहुतमिदमस्तु ।
 </details>

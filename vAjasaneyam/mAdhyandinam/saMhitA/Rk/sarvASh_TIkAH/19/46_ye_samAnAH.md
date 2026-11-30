@@ -20,6 +20,14 @@ Those equals of mine, of one mind, living among the living:
 may their prosperity be accomplished in me in this world for a hundred years!
 </details>
 
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+Those kinsmen of equal mind,  
+who are my living among the living—  
+may their glory be established in me  
+in this world for a hundred autumns.
+</details>
+
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
 
 ये स॑मा॒नाः सम॑नसो जी॒वा जी॒वेषु॑ माम॒काः।  
@@ -44,6 +52,14 @@ may their prosperity be accomplished in me in this world for a hundred years!
 तेषाँ श्रीर्मयि कल्पतामस्मिंल्लोके शतँ समाः
 </details>
 
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+ये स॑जा॒तास्सम॑नसः ।  
+जी॒वा जी॒वेषु॑ माम॒काः ।  
+तेषाँ॒ श्रीर्मयि॑ कल्पताम् ।  
+अ॒स्मिल्ँ लो॒के श॒तँ समाः॑ ।
+</details>
+
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 ये। स॒मा॒नाः। सम॑नस॒ इति॒ सऽम॑नसः। जी॒वाः। जी॒वेषु॑। मा॒म॒काः। तेषा॑म्। श्रीः। मयि॑। क॒ल्प॒ता॒म्। अ॒स्मिन्। लो॒के। श॒तम्। समाः॑। ४६।
@@ -52,6 +68,11 @@ may their prosperity be accomplished in me in this world for a hundred years!
 <details><summary>पदपाठः - काण्वः</summary>
 
 ये। स॒मा॒नाः। सम॑नस॒ इति॒ सऽम॑नसः। जी॒वाः। जी॒वेषु॑। मा॒म॒काः। तेषा॑म्। श्रीः। मयि॑। क॒ल्प॒ता॒म्। अ॒स्मिन्। लो॒के। श॒तम्। समाः॑। १७।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+
+ये᳓ । सजाताः᳓ । स᳓मनसः । जीवाः᳓ । जीवे᳓षु । मामकाः᳓ । ते᳓षाम् । श्रीः᳓ । म᳓यि । कल्पताम् । अस्मि᳓न् । लोके᳓ । शत᳓म् । स᳓माः ।
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -93,6 +114,11 @@ may their prosperity be accomplished in me in this world for a hundred years!
 <details><summary>Schroeder - टिप्पणी</summary>
 
 - **[568_7]** So corr. Ch समानस्सम° (Thus emended; Ch reads समानस्सम°)
+</details>
+
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+जीवेषु वर्तमानेषु मध्ये मामका मदीया ये जीवाः सजाता भ्रात्रादिरूपेण मया सहोत्पन्नाः संगतमनस्का मयि प्रीतियुक्ताः तेषां सर्वेषां श्रीः धनादिसंपत् मयि कल्पतां तिष्ठतु मदधीना भवत्वित्यर्थः । अस्मिन् लोके मम समाः शतसंख्याकाः सन्तु ॥
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

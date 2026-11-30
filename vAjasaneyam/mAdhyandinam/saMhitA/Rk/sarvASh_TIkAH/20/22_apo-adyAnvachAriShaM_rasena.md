@@ -8,6 +8,15 @@ title = "२२ अपोऽअद्यान्वचारिषं रसे
 The waters I this day have sought, and to their essence have we come. Agni, come hither rich in milk, splendour and brilliancy bestow on me, and progeny and wealth.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+I have followed after the waters;  
+we have united with the sap.  
+Endowed with milk, O Agni, I have come;  
+unite me with luster,  
+with offspring, and with wealth.
+</details>
+
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
 
 अ॒पोऽअ॒द्यान्व॑चारिषँ॒ रसे॑न॒ सम॑सृक्ष्महि।  

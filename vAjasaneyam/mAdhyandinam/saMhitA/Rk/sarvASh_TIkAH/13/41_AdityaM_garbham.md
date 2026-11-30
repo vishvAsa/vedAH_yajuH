@@ -20,6 +20,14 @@ Anointing the embryo of the Ādityas with milk, the image of a thousand, of all 
 spare him with your heat, do not plot against [him]; being piled up, make [the sacrificer] live a hundred years!
 </details>
 
+<details><summary>Keith</summary>
+
+Anointing with milk Aditya, the embryo,  
+Counterpart of a thousand, of every form,  
+Spare him, injure him not with thy heat;  
+Make him of a hundred (years of) life, as thou art piled.
+</details>
+
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
 
 आ॒दि॒त्यं गर्भं॒ पय॑सा॒ सम॑ङ्धि स॒हस्र॑स्य प्रति॒मां वि॒श्वरू॑पम्।  
@@ -36,6 +44,12 @@ spare him with your heat, do not plot against [him]; being piled up, make [the s
 
 आदित्यं᳓ ग᳓र्भं प᳓यसा समञ्ज᳓न्सह᳓स्रस्य प्रतिमां᳓ विश्व᳓रूपम्।  
 प᳓रिवृङ्धि ह᳓रसा मा᳓भि᳓मँस्थाश्शता᳓युषं कृणुहि चीय᳓मानः
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+आ॒दि॒त्यङ्गर्भ॒म्पय॑सा सम॒ञ्जन्त्स॒हस्र॑स्य प्रति॒माव्ँवि॒श्वरू॑पम् ।  
+परि॑ वृङ्ग्धि॒ हर॑सा॒ माभि मृ॑क्षश्श॒तायु॑षङ्कृणुहि ची॒यमा॑नः ।
 </details>
 
 <details><summary>पदपाठः - दयानन्दादि</summary>
@@ -91,6 +105,11 @@ spare him with your heat, do not plot against [him]; being piled up, make [the s
 - शता᳓युषम्
 - कृणुहि
 - चीय᳓मानः
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+आ॒दि॒त्यम् । गर्भ॑म् । पय॑सा । स॒म॒ञ्जन्निति॑ सम्-अ॒ञ्जन् । स॒हस्र॑स्य । प्र॒ति॒मामिति॑ प्रति-माम् । वि॒श्वरू॑प॒मिति॑ वि॒श्व-रू॒प॒म् ॥ परीति॑ । वृ॒ङ्ग्धि॒ । हर॑सा । मा । अ॒भीति॑ । मृ॒क्षः॒ । श॒तायु॑ष॒मिति॑ श॒त-आ॒यु॒ष॒म् । कृ॒णु॒हि॒ । ची॒यमा॑नः ॥
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -160,6 +179,16 @@ spare him with your heat, do not plot against [him]; being piled up, make [the s
 - **[238_4]** D समञ्जत्स॰
 
 - **[238_5]** So Brl, desgl. wohl auch Ch, ohne Acc.; D परिवृग्धि (Thus Brl, likewise probably also Ch, without accent; D परिवृग्धि)
+</details>
+
+<details><summary>सायण-टीका (तैत्तिरीया)</summary>
+
+हेऽग्ने त्वं चीयमानः सन्नादित्यं गर्भमदितिदेवतायाः संबन्धि तत्कार्यरूपं गर्भसदृशमिदं परुषशीर्षं परिवृङ्ग्धि परितो वर्जितं कुरु ।  
+हरसा तेजसा त्वदीयज्वालरूपेण माऽभिवृक्षोऽभिमर्शनं स्पर्शं मा कुरु ।  
+ज्वालया सर्वं दहन्नप्येत-त्पुरुषशीर्षं मा दहेत्यर्थः ।  
+अनेन दाहाभावेन तं गर्मं यजमानं वा शतायुषं कृणुहि कुरु।  
+कीदृशं गर्भं, सहस्त्रस्य प्रतिमां पशुसहस्रेण तुल्यं सदृ  १९५७ शम् ।  
+अत एव ब्राह्मणेऽभिहितम्—“सहस्र वै प्रति पुरुषः पशूनां यच्छति सहस्त्रमन्ये पशवो प्रध्ये पुरुषशीर्षमपु दधाति सवीर्यत्वाय” इति।
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

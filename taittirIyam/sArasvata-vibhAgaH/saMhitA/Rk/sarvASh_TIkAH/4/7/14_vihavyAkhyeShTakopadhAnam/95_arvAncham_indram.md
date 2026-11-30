@@ -10,6 +10,14 @@ Him who is winner of cows, of booty, and winner too of horses; Do thou accept th
 Ally of it we make thee, O lord of the bays.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+who wins cattle, wins wealth, who wins horses.
+
+Enjoy this our sacrifice at the rival invocation;  
+we make you, lord of the bay horses, our comrade in this.
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 अ॒र्वाञ्च॒मिन्द्र॑म॒मुतो॑ हवामहे॒ यो गो॒जिद्ध॑न॒जिद॑श्व॒जिद्यः ।   

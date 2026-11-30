@@ -20,6 +20,14 @@ With milk they generate from surā, from urine, the bright, immortal generative 
 repelling thoughtlessness and ill-intent, the entrails' contents, the flatulence, casting all that far away.
 </details>
 
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+with milk \[they produce\] the bright, immortal seed of origin,  
+from urine they generate semen through surā,  
+driving away destitution and ill will,  
+the belly's waste and foul flatulence far away.
+</details>
+
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
 
 पय॑सा शु॒क्रम॒मृतं॑ ज॒नित्रँ॒ सुर॑या॒ मूत्रा॑ज्जनयन्त॒ रेतः॑।  
@@ -42,6 +50,14 @@ repelling thoughtlessness and ill-intent, the entrails' contents, the flatulence
 
 पयसा शुक्रममृतं जनित्रँ सुराया मूत्राज्जनयन्ति रेतः।  
 अपामतिं दुर्मतिं बाधमाना ऊवध्यं वातँ सब्वं तदारात्
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+पय॑सा शु॒क्रम॒मृत॑ञ्ज॒नित्र॑म् ।  
+सुर॑या॒ मूत्रा॑ज्जनयन्ति॒ रेतः॑ ।  
+अपाम॑तिन्दुर्म॒तिम्बाध॑मानाः ।  
+ऊव॑ध्यव्ँ॒वातँ॑ स॒बुव॒न्तदा॒रात् ॥15॥
 </details>
 
 <details><summary>पदपाठः - दयानन्दादि</summary>
@@ -98,6 +114,11 @@ repelling thoughtlessness and ill-intent, the entrails' contents, the flatulence
 - सब्व᳓म्
 - त᳓त्
 - आरा᳓त्
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+
+प᳓यसा । शुक्र᳓म् । अ-मृ᳓तम् । जनि᳓त्रम् । सु᳓-रया । मू᳓त्रात् । जनयन्ति । रे᳓तः । अ᳓प । अ᳓मतिम् । दुः-मति᳓म् । बा᳓धमानाः । ऊ᳓वध्यम् । वा᳓तम् । सबु᳓वम् । त᳓त् । आरा᳓त् ।
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -170,6 +191,11 @@ repelling thoughtlessness and ill-intent, the entrails' contents, the flatulence
 <details><summary>Schroeder - टिप्पणी</summary>
 
 - **[569_7]** So corr. Ch सव्वं; cf. Mâitr. S. 3, 11, 9. (Thus emended; Ch reads सव्वं; cf. Mâitr. S. 3, 11, 9)
+</details>
+
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+यदेतदत्र पयोहव्यं यच्च सुराद्वव्यं तेन द्रव्यद्वयेन मूत्रात् मूत्रद्वारात् सकाशात् निर्गमनयोग्यं रेतो देवता जनयन्ति । कीदृशं रेतः? शुक्रं दीप्तिमच्छ्वेतवर्णं अमृतं विनाशरहितं अत एव जनित्रं अपत्योत्पादकम् । या देवता रेतो जनयन्ति ताः कीदृश्यः? अमतिं दुर्मतिं चापबाधमानाः । अमतिः कर्तव्यविषयज्ञानाभावः, दुर्मतिर्विपरीतज्ञानम् । किंच - ता देवताः तत्तस्मिन् संपादयितव्ये शरीरे आरात्समीपे उदरमध्ये ऊवध्यं जनयन्ति । अर्धं जीर्णमन्नं अपरिपक्वं पुरीषं ऊवध्यशब्दवाच्यम् । पयस्सुराभ्यामेव तज्जनयन्ति । तथा सबुवं वातं जनयन्ति । वातः प्राणवायुः । बुवशब्दः श्वासकालीनं शब्दमनुकरोति । तेन शब्देन सहितमित्यर्थः ॥
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

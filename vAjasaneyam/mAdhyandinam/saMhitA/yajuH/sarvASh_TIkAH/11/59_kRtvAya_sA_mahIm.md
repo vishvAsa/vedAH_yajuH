@@ -14,6 +14,14 @@ Having made that great earthen cooking-pot, the womb for Agni,
 Aditi gave it to her sons, saying: 'Bake it!'
 </details>
 
+<details><summary>Keith</summary>
+
+Having made the great pan,  
+Wrought of clay, as a birthplace for Agni,  
+Aditi gave it to her sons,  
+(Saying), 'Let them cook it.'
+</details>
+
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
 
 कृ॒त्वाय॒ सा म॒हीमु॒खां मृ॒न्मयीं॒ योनि॑म॒ग्नये॑। पु॒त्रेभ्यः॒ प्राय॑च्छ॒ददि॑तिः श्र॒पया॒निति॑ ॥५९ ॥
@@ -23,6 +31,12 @@ Aditi gave it to her sons, saying: 'Bake it!'
 
 कृत्वा᳓य सा᳓ मही᳓म् उखां᳓ मृन्म᳓यीँ यो᳓निम् अग्न᳓ये  
 तां᳓ पुत्रे᳓भ्यः प्रा᳓यछद् अ᳓दितिः श्रप᳓यान् इ᳓ति
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+कृ॒त्वाय॒ सा म॒हीमु॒खाम्मृ॒न्मयीय्ँ॒योनि॑म॒ग्नये॑ ।  
+ताम्पु॒त्रेभ्य॒स्सम्प्राय॑च्छ॒ददि॑तिश्श्र॒पया॒निति॑ ॥ [21]
 </details>
 
 <details><summary>पदपाठः - दयानन्दादि</summary>
@@ -53,6 +67,11 @@ Aditi gave it to her sons, saying: 'Bake it!'
 - अ᳓दितिः
 - श्रप᳓यान्
 - इ᳓ति (*TS*-1796, *RV*-83, *TB*-1138, *TK*-117, *AV*-1303, *SB-M*-9224, *SB-K*-9397, *VS-M*-2, *VS-K*-1, *KS*-159)
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+कृ॒त्वाय॑ । सा । म॒हीम् । उ॒खाम् । मृ॒न्मयी॒मिति॑ मृत्-मयी॑म् । योनि॑म् । अ॒ग्नये॑ ॥ ताम् । पु॒त्रेभ्यः॑ । सम् । प्रेति॑ । अ॒य॒च्छ॒त् । अदि॑तिः । श्र॒पयान्॑ । इति॑ ॥
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -97,6 +116,12 @@ Aditi gave it to her sons, saying: 'Bake it!'
 [[श्री|श्रै]] पाके ।  
 श्रपयतु ( तु ? ) इति शब्दः प्रयोजन-प्रख्यापनार्थः ।  
 श्रपयत्वि (न्त्वि ? ) ति स्व-पुत्रेभ्यः प्रायच्छद् इति संबन्धः ॥ १० ॥
+</details>
+
+<details><summary>सायण-टीका (तैत्तिरीया)</summary>
+
+सेयमदितिर्मृन्मयीं मृत्कार्यामग्नये योनिमग्नेः कारणभूतां महीं महतीमुखां कृत्वाय निष्पाद्य ततस्तामुखां पुत्रेभ्यः स्वपुत्रसदृशेभ्यः श्रपणकारिमभ्यः संप्रायच्छत्सम्यग्दत्तवती।   किं ब्रुवतीति ततुच्यते— श्रपयानिति अपयन्तु भवन्त इति ब्रुवती ।     
+अदितिपुत्राणां देवतारूपत्वाद्देवतासु प्रतिष्ठापनं संपद्यते।
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

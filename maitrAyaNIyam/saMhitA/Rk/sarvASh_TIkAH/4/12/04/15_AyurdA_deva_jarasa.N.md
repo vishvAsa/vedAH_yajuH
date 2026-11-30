@@ -3,6 +3,18 @@ title = "१५ आयुर्दा देव जरसँ"
 unicode_script = "devanagari"
 +++
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Granting long life, O god, choosing old age, ghee-faced, ghee-backed, O Agni,  
+drinking the sweet, lovely nectar of the cow, [lead] this [son] of mine to old age like a father a son.
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+O God, life-giver, choosing old age, clad in ghee, ghee-backed, O Agni,  
+drinking ghee, the sweet bovine ambrosia, lead this one to old age like a father his son!
+</details>
+
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
 
 आयुर्दा᳓ देव जर᳓सँ वृणानो᳓ घृत᳓प्रतीको घृत᳓पृष्ठो अग्ने  
@@ -15,6 +27,12 @@ unicode_script = "devanagari"
 घृतप्रतीको घृतपृष्ठो अग्ने ।  
 घृतं पिबन्न् अमृतं चारु गव्यं  
 पितेव पुत्रं जरसे नयेमम् ॥
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+आयुर्दा᳓ देव जर᳓सं वृणानो᳓ घृतं᳓ व᳓सानो घृत᳓पृष्ठो अग्ने।  
+घृतं᳓ पि᳓बन्नमृ᳓तं चा᳓रु ऽव्यं पिते᳓व पुत्रं᳓ जर᳓से नयेम᳓म्
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
@@ -59,4 +77,26 @@ unicode_script = "devanagari"
 - जर᳓से (*TS*-0/2, *RV*-0/7, *TB*-0/2, *AV*-16/32, *SB-M*-0/6, *SB-K*-0/5, *VS-M*-0/1, *VS-K*-0/1, *KS*-2/5, *MS*-0/2)
 - नय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-3, *RV*-1, *TB*-2, *AV*-1, *SB-M*-3, *SB-K*-4, *VS-M*-3, *VS-K*-3, *MS*-2)
 - इम᳓म् (*TS*-107/965, *RV*-136/1247, *TB*-41/513, *TK*-3/56, *AV*-148/1259, *SB-M*-204/5242, *SB-K*-219/5669, *VS-M*-46/319, *VS-K*-53/301, *KS*-18/218, *MS*-109/1325)
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+
+- आयुः-दाः᳓ (*TS*-7/10, *AV*-1, *SB-M*-1, *SB-K*-1, *KS*-1)
+- देव (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-57, *RV*-123, *TB*-28, *TK*-2, *AV*-24, *SB-M*-47, *SB-K*-34, *VS-M*-45, *VS-K*-36, *KS*-26)
+- जर᳓सम् (*RV*-2/4, *AV*-3/24, *SB-M*-1/3, *SB-K*-0/2, *VS-M*-1, *VS-K*-1, *KS*-2/3)
+- वृणानः᳓ (*TS*-1, *RV*-3/9, *AV*-2/3, *KS*-1/2)
+- घृत᳓-प्रतीकः (*TS*-3, *RV*-2/4, *AV*-1, *SB-M*-1, *VS-M*-2, *VS-K*-2)
+- घृत᳓-पृष्ठः (*RV*-2/9, *AV*-5/6, *KS*-1)
+- अग्ने (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-219, *RV*-588, *TB*-76, *TK*-15, *AV*-143, *SB-M*-94, *SB-K*-88, *VS-M*-112, *VS-K*-94, *KS*-122)
+- घृत᳓म् (*TS*-41/64, *RV*-51/91, *TB*-21/34, *TK*-1, *AV*-26/40, *SB-M*-35/51, *SB-K*-33/51, *VS-M*-33/49, *VS-K*-26/43, *KS*-22/39)
+- पि᳓बन् (*RV*-1, *KS*-1)
+- अ-मृ᳓तम् (*TS*-35/65, *RV*-45/187, *TB*-29/49, *TK*-19/39, *AV*-39/97, *SB-M*-208/332, *SB-K*-196/312, *VS-M*-40/64, *VS-K*-36/59, *KS*-19/30)
+- चा᳓रु (*TS*-3/9, *RV*-28/70, *TB*-2/6, *AV*-8/16, *SB-M*-1/3, *SB-K*-1/3, *VS-M*-1/3, *VS-K*-1/3, *KS*-3/4)
+- ग᳓व्यम् (*TS*-3, *RV*-15/27, *AV*-4/7, *SB-M*-1/2, *SB-K*-1/2, *VS-M*-3/4, *VS-K*-3/4)
+- पिता᳓ (*TS*-34/121, *RV*-66/254, *TB*-18/111, *TK*-4/6, *AV*-55/228, *SB-M*-76/321, *SB-K*-79/317, *VS-M*-23/80, *VS-K*-18/63, *KS*-13/43)
+- इव (अनुदात्तम्, पा॰ ८.१.१८, *TS*-205, *RV*-1, *TB*-93, *TK*-3, *AV*-2, *SB-M*-810, *SB-K*-741, *VS-M*-2, *VS-K*-2, *KS*-68)
+- पुत्र᳓म् (*TS*-17/56, *RV*-18/104, *TB*-5/23, *TK*-0/4, *AV*-55/118, *SB-M*-34/119, *SB-K*-32/119, *VS-M*-11/29, *VS-K*-12/28, *KS*-10/19)
+- जर᳓से (*TS*-0/2, *RV*-0/7, *TB*-0/2, *AV*-16/32, *SB-M*-0/6, *SB-K*-0/5, *VS-M*-0/1, *VS-K*-0/1, *KS*-1/5)
+- मे (अनुदात्तम्, पा॰ ८.१.१८, *TS*-585, *RV*-303, *TB*-152, *TK*-30, *AV*-402, *SB-M*-455, *SB-K*-434, *VS-M*-503, *VS-K*-331, *KS*-356)
+- एम᳓म् (मूल-पाठः)
 </details>

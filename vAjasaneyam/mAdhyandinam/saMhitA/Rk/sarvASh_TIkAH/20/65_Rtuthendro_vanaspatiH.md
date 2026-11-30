@@ -8,6 +8,13 @@ title = "६५ ऋतुथेन्द्रो वनस्पतिः"
 Praising with foaming liquor at due times, Indra, Vanaspatî, Sarasvatî as cow gave forth sweet beverage with the Asvins Twain.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+exerting himself with filtered wine,  
+sweet draught for the Aśvins  
+yields Sarasvatī, the milch cow.
+</details>
+
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
 
 ऋ॒तु॒थेन्द्रो॒ वन॒स्पतिः॑ शशमा॒नः प॑रि॒स्रुता॑।  

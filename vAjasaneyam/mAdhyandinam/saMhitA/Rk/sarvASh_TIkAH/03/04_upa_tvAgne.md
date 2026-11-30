@@ -8,6 +8,13 @@ title = "०४ उप त्वाग्ने"
 Rich in oblations, dropping oil, to thee, sweet Agni, let them go. Accept with favour these my brands.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+pour oblations into him.  
+Towards you, Agni, let the oblation-bearing  
+ladles dripping with clarified butter approach, o desired one;
+</details>
+
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
 
 उप॑ त्वाग्ने ह॒विष्म॑तीर्घृ॒ताची॑र्यन्तु हर्यत।  
@@ -66,6 +73,14 @@ Rich in oblations, dropping oil, to thee, sweet Agni, let them go. Accept with f
 <details><summary>भट्टभास्कर-टीका</summary>
 
 हे अग्ने त्वां हविष्मतीः हविष्मत्यः ब्रह्मौदनसम्पृक्ताः घृताचीः घृताच्यः घृताञ्चनाः घृतसम्पृक्ताः। उभयत्रापि 'वा छन्दसि' इति पूर्वसवर्णदीर्घत्वम् । ईदृश्यः समिधः उपयन्तु उपगच्छन्तु । त्वं च ताः हर्यत हर्य प्रतिगृहाण । हर्य गतौ, वचनव्यत्ययः । यद्वा - हे हर्यत! भजनीय! । औणादिकोऽतच्प्रत्ययः । ता मय मदीयाः समिधो जुषस्व सेवस्व प्रीत्या वा स्वीकुरु ॥
+</details>
+
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+अथ द्वितीयमाह—  
+उप त्वाऽग्ने हविष्मतीः । घृताचीर्यन्तु हर्यंत । जु॒षस्य॑ स॒मिधो मर्म, इति ।  
+हे हर्यत भजनीय वह्ने हविष्मतीर्ब्रह्मादनाख्यहविष्मत्यो घृताचीर्-घृताच्यो घृतसंपृक्ता एताः समिधस्त्वामुपयन्तु ।  
+मम समिधो जुपस्व प्रीत्या सेवस्त्र ।
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

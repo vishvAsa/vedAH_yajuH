@@ -3,6 +3,18 @@ title = "०४ यस्येमे विश्वे गिरयो"
 unicode_script = "devanagari"
 +++
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Whose these mountains are all by his greatness, whose the ocean along with the Rasā they call,  
+whose the directions, the five divine quarters: to which god shall we do homage with an oblation?
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+Whose are all these mountains by his greatness; whose, they say, is the ocean together with the Rasā;  
+whose regions are the five divine directions: to which god shall we make offering with the oblation?
+</details>
+
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
 
 य᳓स्येमे᳓ वि᳓श्वे गिर᳓यो महित्वा᳓ समुद्रँ᳓ य᳓स्य रस᳓या सहा᳓हुः᳓  
@@ -60,4 +72,9 @@ unicode_script = "devanagari"
 - देवा᳓य (*TS*-16/1027, *RV*-28/1342, *TB*-0/527, *TK*-0/31, *AV*-9/707, *SB-M*-9/2034, *SB-K*-8/1952, *VS-M*-16/528, *VS-K*-16/523, *KS*-6/201, *MS*-7/1095)
 - हवि᳓षा (*TS*-39/126, *RV*-56/166, *TB*-48/160, *TK*-15/16, *AV*-52/116, *SB-M*-45/380, *SB-K*-47/372, *VS-M*-36/92, *VS-K*-40/101, *KS*-9/38, *MS*-44/189)
 - विधेम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-29, *RV*-28, *TK*-2, *AV*-20, *SB-M*-11, *SB-K*-11, *VS-M*-18, *VS-K*-19, *KS*-8, *MS*-22)
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[600_7]** So Accent corrigirt; Mss. सहा᳓हुः (Thus accent emended; mss. read सहा᳓हुः)
 </details>

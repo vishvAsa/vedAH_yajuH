@@ -11,6 +11,14 @@ Do thou, wonder-working, O drop [4], enter us,
 Be propitious and kindly to our children, our descendants.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Gods, you have brought us together with auspicious fortune;  
+through you as nourishment may we enjoy you;  
+enter into us, O food, bringing delight,  
+gentle, wholesome for progeny and body.
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 भ॒द्रान् न॒श् श्रेय॒स् सम॑नैष्ट देवा॒स् त्वया॑व॒सेन॒ सम॑शीमहि त्वा ।   

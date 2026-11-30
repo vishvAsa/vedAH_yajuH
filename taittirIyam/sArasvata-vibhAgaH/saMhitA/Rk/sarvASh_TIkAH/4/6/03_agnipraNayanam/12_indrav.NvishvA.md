@@ -11,6 +11,23 @@ Best charioteer of charioteers,
 True lord and lord of strength.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+so may Savitṛ make you.  
+All songs have magnified Indra,  
+expansive as the sea,  
+the best chariot-fighter of chariot-fighters,  
+the true lord, master of spoils.
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+All songs have magnified Indra,  
+wide as the sea,  
+the greatest charioteer among charioteers,  
+the true lord, the master of prizes.
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 इन्द्रव्ँ॒विश्वा॑ अवीवृधन्त्समु॒द्रव्य॑चस॒ङ्गिरः॑ ।  

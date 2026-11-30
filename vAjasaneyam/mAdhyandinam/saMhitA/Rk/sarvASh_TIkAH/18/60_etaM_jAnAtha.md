@@ -13,6 +13,13 @@ Acknowledge him, ye Gods, in highest heaven. Ye who are present, know the shape 
 "Recognise him, and you gods, seated in the highest heaven; you identify his form when he arrives by the divine paths; you render the fruits of his noble deeds revealed to him." As the text, so its meaning.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Know us at the meeting of paths!  
+Know this one in the highest firmament!  
+O wolves of the assembly, discern his form!
+</details>
+
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
 
 ए॒तं जा॑नाथ पर॒मे व्यो॑म॒न् देवाः॑ सधस्था वि॒द रू॒पम॑स्य।  
@@ -22,6 +29,14 @@ Acknowledge him, ye Gods, in highest heaven. Ye who are present, know the shape 
 <details><summary>मूलम् - काण्व-ब्राह्मणम्</summary>
 
 एतं᳘ जानाथ परमे᳘ व्योमन्दे᳘वाः सध᳘स्थाविद रूप᳘मस्य य᳘दाग᳘च्छात्पथि᳘भिर्देवया᳘नैरिष्टापूर्ते᳘ कृणवथावि᳘रस्मा इ᳘ति
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+ए॒तञ्जा॑नीतात्पर॒मे व्यो॑मन् ।  
+वृका॑स्सधस्था वि॒द रू॒पम॑स्य ॥124॥  
+यदा॒गच्छा॑त्प॒थिभि॑र्देव॒यानैः॑ ।  
+इ॒ष्टा॒पू॒र्ते कृ॑णुतादा॒विर॑स्मै ।
 </details>
 
 <details><summary>पदपाठः - दयानन्दादि</summary>
@@ -54,6 +69,11 @@ Acknowledge him, ye Gods, in highest heaven. Ye who are present, know the shape 
 - आविः᳓ (*TS*-4, *RV*-41, *TB*-5, *AV*-16, *SB-M*-31, *VS-M*-4, *KS*-3/4, *MS*-9/11)
 - अस्मै᳓ (*TS*-22/965, *RV*-21/1247, *TB*-10/567, *TK*-1/57, *AV*-59/1259, *SB-M*-95/5239, *VS-M*-9/313, *VS-K*-1/151, *KS*-12/319, *MS*-26/1379)
 - इ᳓ति (*Whitney*, *TS*-1796, *AV*-1303, *TB*-1138, *RV*-83, *TK*-117, *VS-M*-2, *KS*-159, *MS*-1797)
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+
+एत᳓म् । जानीतात् । परमे᳓ । व्यो᳙मन् । वृ᳓काः । सध-स्था । विद᳓ । रूप᳓म् । अस्य । य᳓त् । आ-ग᳓च्छात् । पथि᳓भिः । देव-या᳓नैः । इष्टा-पूर्ते᳓ । कृणुतात् । आविः᳓ । अस्मै ।
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -110,6 +130,19 @@ Acknowledge him, ye Gods, in highest heaven. Ye who are present, know the shape 
 यद् आगच्छेत् तदा ।  
 इष्टापूर्ते कृणवथाविर् अस्मै ।  
 अस्मै यजमानाय इष्टापूर्ते, इष्टं यागादि [[पूर्त|पूर्तं]] तडागादिकं, आविः कृणवथ आविर्भूत-फल-भूते कुरुत, इष्टापूर्त-[[फला भिव्यक्ति कुस्तेत्यर्थः|फलाभिव्यक्तिं कुरुतेत्य् अर्थः]] ॥ २० ॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+8एतमित्यादि ॥ हे वृकाः! वारकाः रश्मयः! यद्बा - विवृतकान्तयो वृकाः पुण्यात्मानः हे सधस्थाः! सहानेन स्थिताः 'सधमाधस्थयोः' इति सधादेशः । एतं सोमं परमे व्योमन् विविधरक्षणे स्वर्गे जानीतात् जानीत । 'तस्य तात्' इति तादादेशः । रूपं च अस्य सोमस्य स्पष्टं विद जानीत कियत्पुण्योऽयमिति । 'विदो लटो वा' इति थस्याकारः । आमन्त्रितयोरविद्यमानत्वात् निघाताभावः । ततः यदा अयं पथिभिः देवयानार्हैः गच्छात् गच्छेत् । लेट्याडागमः । तदा अस्मै इष्टापूर्ते इष्टापूर्तफलानि आविष्कृणुतात् आविष्कृणुत त्वया एतानि भोक्तव्यानीति । इष्टं देवानां, पूर्तं पितृणाम् ॥
+</details>
+
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+अथाष्टमं मन्त्रमाह एतं जानीतात्परमे व्योमन् ।  
+वृकः सवस्था विद रू॒पम॑स्य ( ३ ) ।  
+यदा॒ गच्छत्प॒थिभि॑र्दे- व॒याने॑ः ।  
+इष्टापूर्ते कृ॑णुतादा॒विर॑स्मै इति ।
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
