@@ -3029,7 +3029,7 @@ utá ← utá (invariable)
 
 (Non-differing pada-s from the almost identical RV-2.9.6)
 
-- सः᳓ (*TS*-950/4761, *RV*-950/3136)
+- सः᳓
 - ए᳓ना (*RV*-30, *TS*-5)
 - अनी᳓केन (*RV*-5/40, *TS*-2/15)
 - सु-विद᳓त्रः
@@ -3054,7 +3054,7 @@ utá ← utá (invariable)
 
 (Non-differing pada-s from the almost identical RV-2.9.6)
 
-- सः᳓ (*TS*-950/4761, *RV*-950/3136)
+- सः᳓
 - ए᳓ना (*RV*-30, *TS*-5)
 - अनी᳓केन (*RV*-5/40, *TS*-2/15)
 - सु-विद᳓त्रः

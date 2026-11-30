@@ -59,7 +59,7 @@ title = "११ अस्थिसञ्चयनविधिः"
 
 इत्यादि सङ्कल्प्याऽन्वाधायाऽऽज्यस्थालीं स्रुवं प्रोक्षणीं समिधञ्चेत्यैकैकशस्सादयित्वैकदर्भपवित्रकरणादि स्रुवसम्मार्जनान्तं कृत्वाऽग्निमपसव्यं परिषिच्य समिधमाधाय स्रुवेण तिस्रोऽवसर्जनीया जुहोति -
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ अव\ सृज" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/04_asthi-sanchayAdi">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/04_asthi-sanchayAdi">
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ अव सृज</summary>
 
 अ᳓व सृज पु᳓नर् अग्ने पितृ᳓भ्यो  
@@ -78,7 +78,7 @@ title = "११ अस्थिसञ्चयनविधिः"
 
  ( 'यत्ते कृष्ण' इति स्त्रीणां वर्ज्यम् ) 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०४\ यत्\ ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/04_asthi-sanchayAdi">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/04_asthi-sanchayAdi">
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ यत् ते</summary>
 
 य᳓त् ते कृष्ण᳓श् शकुन᳓ आतुतो᳓द  
@@ -97,7 +97,7 @@ title = "११ अस्थिसञ्चयनविधिः"
 क्षीरे᳓ण चोदके᳓न च ।
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ यन्\ त्वम्\ \(1/14\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/04_asthi-sanchayAdi">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/04_asthi-sanchayAdi">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ यन् त्वम् (1/14 व्यत्यस्त-स्वराः)</summary>
 
 य᳓न् त्व᳓म् अग्ने सम᳓दहस्  
@@ -114,7 +114,7 @@ title = "११ अस्थिसञ्चयनविधिः"
 इमँ᳓ [[स्व्-अग्निँ᳓|स्व्-अ᳙ग्निँ᳓]]+++(←स्वरो युक्तः)+++ [[शम᳓य|शमय]] ।
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ शन्\ ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/04_asthi-sanchayAdi">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/04_asthi-sanchayAdi">
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ शन् ते</summary>
 
 श᳓न् ते धन्वन्या᳓ आ᳓पश्  
@@ -164,12 +164,12 @@ title = "११ अस्थिसञ्चयनविधिः"
 
 इति, व्याहृतिभिरपि वा । हिरण्यशकलं क्षिप्त्वाभ्यर्च्य वस्त्रेणाऽऽच्छाद्याऽस्थिकुम्भमादायोपोत्तिष्ठति - 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ उत्तिष्ठ\ प्रेहि\ \(1/20\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/04_asthi-sanchayAdi">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/04_asthi-sanchayAdi">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ उत्तिष्ठ प्रेहि (1/20 व्यत्यस्त-स्वराः)</summary>
 
 उ᳓त्तिष्ठ प्रे᳓हि प्र᳓द्रवौ᳓कः  
 कृणुष्व परमे᳓ व्यो᳙मन् ।  
-यमे᳓न त्वय्ँ᳓ यम्या᳙ [[सव्ँ|सव्ँ᳓]] विदान᳓+++(ः)+++  
+यमे᳓न त्वय्ँ᳓ यम्या᳙ सव्ँ-विदान᳓+++(ः)+++  
 +उत्तम᳓न् ना᳓कम् अ᳓धि रोहेम᳓म् ।
 </details>
 </div>

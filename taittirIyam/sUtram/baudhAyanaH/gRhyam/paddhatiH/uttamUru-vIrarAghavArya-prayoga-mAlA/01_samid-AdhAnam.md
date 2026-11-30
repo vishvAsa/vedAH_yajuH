@@ -127,7 +127,7 @@ title = "०१ समिद्-आधानम्"
 
 मेधावी भूयासम् । तेजस्वी भूयासम् । वर्चस्वी भूयासम् । ब्रह्मवर्चसी भूयासम् । आयुष्मान् भूयासम् । अन्नादो भूयासम् ॥)
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ अग्ने\ नय" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ अग्ने नय</summary>
 
 अ᳓ग्ने न᳓य सुप᳓था राये᳓ अस्मा᳓न् ।  

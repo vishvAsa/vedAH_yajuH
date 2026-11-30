@@ -57,7 +57,7 @@ title = "५४ पुनराधानम्"
 स्वा᳓हा   ।
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ घर्मो\ देवाँ" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ घर्मो देवाँ</summary>
 
 घर्मो᳓ देवाँ᳓ अ᳓प्येतु  ॥ [46]  
@@ -70,7 +70,7 @@ title = "५४ पुनराधानम्"
 अ᳓ग्नेऽभ्यावर्तिन्नभि᳓ न आ᳓ वर्तस्वा᳓युषा व᳓र्चसा सन्या᳓ मेध᳓या प्रज᳓या ध᳓नेन ।
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ अग्ने" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/01_AsandyAmukhAgnisthApanam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/01_AsandyAmukhAgnisthApanam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ अग्ने</summary>
 
 अ᳓ग्ने [2]  अङ्गिरश्शत᳓न्ते सन्त्वावृ᳓तस्सह᳓स्रन्त उपावृ᳓तः ।  
@@ -84,7 +84,7 @@ title = "५४ पुनराधानम्"
 पु᳓नर्नᳶ पाहि विश्व᳓तः ।
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ सह\ रय्या" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/01_AsandyAmukhAgnisthApanam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/01_AsandyAmukhAgnisthApanam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ सह रय्या</summary>
 
 सह᳓ रय्या᳓ नि᳓ वर्तस्वा᳓ग्ने पि᳓न्वस्व धा᳓रया ।  

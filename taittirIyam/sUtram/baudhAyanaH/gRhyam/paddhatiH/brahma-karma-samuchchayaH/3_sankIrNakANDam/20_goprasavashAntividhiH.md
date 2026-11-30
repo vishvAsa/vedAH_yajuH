@@ -202,8 +202,8 @@ title = "२० गोप्रसवशान्तिविधिः"
 त᳓म् इदं᳓ वि᳓ **वृहामि** ते
 </div>
 
-ॐ अनादङ्गाल्लोम्नोलोम्नो जातं पर्वणिपर्वणि । यक्ष्मं सर्वस्मात्॰॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/163/06_angAdangAllomnolomno_jAtaM.md">
+</div>
 
 इति यक्ष्मसूक्तम् । 
 

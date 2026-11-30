@@ -99,15 +99,35 @@ title = "१३ सहस्रभोजनविधिः"
 
 इत्यादि द्वादशनाममन्त्रैः ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३०\ सर्वस्मै\ स्वाहा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/2/21_ashvamedhAnga-rAtri-homa-mantrAH_sankhyA-devatAkAH/11_1_2_-_100">
-<details open><summary>विश्वास-प्रस्तुतिः - ३० सर्वस्मै स्वाहा</summary>
-
-+++(अनुक्त-सङ्ख्या-परिग्रह-स्पष्टतार्थं)+++ स᳓र्वस्मै स्वा᳓हा ॥ [41]
-</details>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/2/21_ashvamedhAnga-rAtri-homa-mantrAH_sankhyA-devatAkAH/11_1_2_-_100">
 </div>
 
-एकस्मै॰ । त्रिभ्य॰। । पञ्चभ्यः॰ । सप्तभ्य:॰ । नवभ्यः॰ । एकादशभ्यः॰ । त्रयोदशभ्यः॰ । पञ्चदशभ्यः॰ । सप्तदशभ्यः॰ । एकान्नविशत्य॰ । नवविँशत्यै॰ । एकानचत्वारिँशते । नवचत्वारिँशते । एकान्नषष्ट्यै॰ । नवषष्ट्यै॰ । एकान्नाऽशीत्यै॰ । नवाऽशीत्यै॰ । एकानशताय॰ । शताय॰ । सर्वस्मै॰ ॥ द्वाभ्याँ स्वाहा । चतुर्थ्यः॰ । षड्भ्यः॰ । अष्टाभ्यः॰ । दशभ्यः॰ । द्वादशभ्यः॰ । चतुर्दशभ्यः॰ । षोडशभ्यः॰ । अष्टादशभ्यः॰ । विँशत्यै॰ । अष्टानवत्यै॰ । शताय॰ । सर्वस्मै॰ ॥ त्रिभ्यः॰ । पञ्चभ्यः॰ । सप्तभ्यः॰ । नवभ्यः॰ । एकादशभ्यः॰ । त्रयोदशभ्यः॰ । पञ्चदशभ्यः॰ । सप्तदशभ्यः॰। एकान्नविँशत्यै॰ । नवविँशत्यै॰ । एकान्नचत्वारिँशते॰ । नवचत्वारिँशते॰ । एकान्नषष्ट्यै॰। नवषष्ट्यै॰ । एकान्नाशीत्यै॰ । नाऽशीत्यै॰ । एकान्नशताय॰ । शताय॰ । सर्वस्मै॥ चतुर्थ्यः॰ । अष्टाभ्यः॰ । द्वादशभ्यः॰ । षोडशभ्यः॰ । विँशत्यै॰ । षणवत्यै॰ । शताय॰ । सर्वस्मै॰ ॥ पञ्चभ्यः॰ । दशभ्यः॰ । पञ्चदशभ्यः॰ । विँशत्यैः । पञ्चनवत्यै॰ । शताय॰ । सर्वस्मै॰ ॥ दशभ्यः॰ । विँशत्यै॰ । त्रिँशते॰ । चत्वारिँशते॰ । पञ्चाशते॰ । षष्ट्यैः । सप्तत्यै॰ । अशीत्यै॰ । नवत्यै॰ । शताय॰ । सर्वस्मै॰ ॥ विँशत्यै॰ । चत्वारिँशते । षष्ट्यैः॰ । अशीत्यै॰ । शताय॰ । सर्वस्मै॰ ॥ पञ्चाशते॰ । शताय॰ । द्वाभ्याँ शताभ्याँ स्वाहा। त्रिभ्यः शतेभ्यः॰। चतुभ्यः शतेभ्यः॰ । पञ्चभ्यः शतेभ्यः॰ । षड्भ्यः शतेभ्यः॰ । सप्तभ्यः शतेभ्यः॰ । अष्टाभ्यः शतेभ्यः॰ । नवभ्यः शतेभ्यः॰ । सहस्राय॰ । सर्वस्मै॰ ॥ शताय॰ । सहस्राय॰ । अयुताय॰। नियुताय॰ । प्रयुताय॰ । अर्बुदाय॰ । न्यर्बुदाय॰ । समुद्राय॰ । मध्याय॰ । अन्ताय॰। परार्धाय॰ । उषसे॰ । व्युष्ट्यै॰ । उदेष्यते॰ । उद्यते॰ । उदिताय॰ । सुवर्गाय॰ । लोकाय॰ । सर्वस्मै स्वाहा 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/2/21_ashvamedhAnga-rAtri-homa-mantrAH_sankhyA-devatAkAH/12_1_3_5_-_100">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/2/21_ashvamedhAnga-rAtri-homa-mantrAH_sankhyA-devatAkAH/13_2_4_6_-_100">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/2/21_ashvamedhAnga-rAtri-homa-mantrAH_sankhyA-devatAkAH/14_3_5_7_-_100">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/2/21_ashvamedhAnga-rAtri-homa-mantrAH_sankhyA-devatAkAH/15_4_8_12_-_100">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/2/21_ashvamedhAnga-rAtri-homa-mantrAH_sankhyA-devatAkAH/16_5_10_-_100">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/2/21_ashvamedhAnga-rAtri-homa-mantrAH_sankhyA-devatAkAH/17_10_20_-_100">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/2/21_ashvamedhAnga-rAtri-homa-mantrAH_sankhyA-devatAkAH/18_20_40_-_100">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/2/21_ashvamedhAnga-rAtri-homa-mantrAH_sankhyA-devatAkAH/19_50_100_200_-_1000">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/2/21_ashvamedhAnga-rAtri-homa-mantrAH_sankhyA-devatAkAH/20_100_1000_-_108_udayaH">
+</div>
 
 इति दशानुवानुवाकमन्त्रैश्च ॥ (सर्वत्र – यथालिङ्गं त्यागः) स्विष्टकृदादि प्रागुत्तरपरिषेकात्कृत्वाऽग्निं विष्णवे गुडपायसं घृतमिश्रमन्नञ्च 
 

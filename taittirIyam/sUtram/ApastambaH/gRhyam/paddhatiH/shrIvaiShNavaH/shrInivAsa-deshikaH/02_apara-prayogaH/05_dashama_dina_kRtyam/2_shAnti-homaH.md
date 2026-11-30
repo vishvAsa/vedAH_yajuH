@@ -40,7 +40,7 @@ title = "२ शान्ति-होमः"
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam/01_A_rohatAyur_jarasa~N.md">
 आ᳓ रोहता᳓युर् जर᳓सङ् गृणाना᳓  
-अनुपूर्वय्ँ᳓ य᳓तमाना य᳓ति [[ष्ट᳓|ष्ट]] ।  
+अनुपूर्वय्ँ᳓ य᳓तमाना य᳓ति ष्ठ᳓ ।  
 इह᳓ त्व᳓ष्टा सुज᳓निमा सुर᳓त्नो  
 दीर्घ᳓म् आ᳓युः करतु जीव᳓से वः ।
 </div>
@@ -225,7 +225,7 @@ title = "२ शान्ति-होमः"
 (सू - प्राञ्चोगच्छन्ति, इमे जीवा इति)
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam/07_ime_jIvA_vimRtair.md">
-इमे᳓ जीवा᳓ [[विमृतै᳓र्|वि᳓मृतै᳓र्]] आ᳓ववर्तिन्न्  
+इमे᳓ जीवा᳓ विमृतै᳓र् आ᳓ववर्तिन्न्  
 अ᳓भूद् भद्रा᳓ देव᳓हूतिन् नो अद्य᳓ ।  
 प्रा᳓ञ्जोगाम् आनृत᳓ये ह᳓साय  
 द्रा᳓घीय आ᳓युः प्रतरा᳓न् द᳓धानाः ।
@@ -241,7 +241,7 @@ title = "२ शान्ति-होमः"
 मृत्योः᳓ पदय्ँ᳓ योप᳓यन्तो य᳓दै᳓म  
 द्रा᳓घीय आ᳓युः प्रतरा᳓न् द᳓धानाः ।  
 आप्या᳓यमानाः प्रज᳓या ध᳓नेन  
-शुद्धाः᳓ पूता᳓ भवथ [[यज्ञियासः|यज्ञि᳓यासः]] ।
+शुद्धाः᳓ पूता᳓ भवथ यज्ञि᳓यासः ।
 </div>
 
 संलोपयन् (अदृश्यतां कुर्वन्) गच्छति।

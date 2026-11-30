@@ -191,9 +191,6 @@ title = "५३ औपासनोपयोगिविषयाः"
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/22_ayam_agnish.md">
 </div>
 
-अस्मा अस्तु सुवीर्यम् 
-[[TODO: परिष्कार्यम्]]
-
 इति द्वाभ्यामुपतिष्ठेत् ॥  
 
 प्रवासकाले यजमानः प्रत्यहं सायं प्रातर्होममन्त्रान्  

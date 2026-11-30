@@ -39,7 +39,7 @@ unicode_script: devanagari
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_16/04_na_hyasyai.md">
 <details open><summary><h2>०४ न ह्यस्यै ...{Loading}...</h2></summary>
 
-**न᳓** ह्य् अ᳙स्यै ना᳓म **गृ᳓भ्णामि**  
+**नह्य᳙स्यै** ना᳓म **गृभ्णा᳓मि**  
 +++(यतः)+++ **नो᳓** अस्मि᳓न् **रमते** ज᳓ने ।  
 प᳓राम् एव᳓ पराव᳓तँ+++(=दूरम्)+++  
 सप᳓त्नीं **नाशयामसि** ।  

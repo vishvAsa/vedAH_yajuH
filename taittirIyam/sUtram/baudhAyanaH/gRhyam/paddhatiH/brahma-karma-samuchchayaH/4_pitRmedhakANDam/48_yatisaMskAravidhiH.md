@@ -99,7 +99,7 @@ title = "४८ यतिसंस्कारविधिः"
 
 इत्येतान्होतृमन्त्रान्पठित्वा तस्य दक्षिणहस्ते कमण्डलुं दद्यात् । अपि वा तत्तत्स्थाने तूष्णीं पात्राणि निदध्यात् । पूर्वोक्तकमेण मूर्धानं भित्वा व्याहृतीभिः अभिमन्त्र्य प्रागग्रैर्दर्भैः प्रतिच्छाद्य लवणैरवटं सप्तव्याहृतीभिः पूरयेत् । शृगालश्ववायसादयः खादन्ति चेन्महादोषः । तस्मादविशङ्कां वेदिं प्रच्छादयेत् ।।
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ अग्निनाऽग्निस्समिध्यते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/7_ekAha-visheShAdi/12_agniShTudyAge_grahANAM_puroruchaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/7_ekAha-visheShAdi/12_agniShTudyAge_grahANAM_puroruchaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ अग्निनाऽग्निस्समिध्यते</summary>
 
 अग्नि᳓नाऽग्नि᳓स्स᳓मिध्यते ।   
@@ -108,7 +108,7 @@ title = "४८ यतिसंस्कारविधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १७\ त्वँ\ ह्यग्ने" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/5/11_pAshuka-hautra-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/5/11_pAshuka-hautra-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - १७ त्वँ ह्यग्ने</summary>
 
 त्वँ᳓ ह्यग्ने अग्नि᳓ना वि᳓प्रो वि᳓प्रेण स᳓न्त्सता᳓  ।   
@@ -218,10 +218,9 @@ title = "४८ यतिसंस्कारविधिः"
 
 इत्युपस्थाय ब्रह्मार्पणं कृत्वा । 
 
-> ॐ तद्ब्रह्म ॥ ॐ तद्वायुः ।। ॐ तदात्मा ॥ॐ तत्सत्यम् ॥ ॐ तत्सर्वम् ॥ ॐ तत्पुरोर्नमः ॥ अन्तश्चरति भूतेषु गुहायां विश्वमूर्तिषु ॥ त्वं यज्ञस्त्वं वषट्कारस्त्वम् इन्द्रस् त्वँ रुद्रस् त्वं विष्णुस्त्वं ब्रह्म त्वं प्रजापतिः॥ 
-[[TODO: परिष्कार्यम्]]
+> ॐ तद् ब्रह्म ॥ ॐ तद् वायुः ॥ ॐ तदात्मा ॥ ॐ तत् सत्यम् ॥ ॐ तत् सर्वम् ॥ ॐ तत् पुरोर् नमः ॥ अन्तश्चरति भूतेषु गुहायां विश्वमूर्तिषु ॥ त्वं यज्ञस् त्वं वषट्कारस् त्वम् इन्द्रस् त्वँ रुद्रस् त्वं विष्णुस् त्वं ब्रह्म त्वं प्रजापतिः ॥
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १०\ आदित्यम्\ \(2/19\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/13-15_AdityaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/13-15_AdityaH">
 <details open><summary>विश्वास-प्रस्तुतिः - १० आदित्यम् (2/19 व्यत्यस्त-स्वराः)</summary>
 
 आदित्य᳓म् अर्चयन्ति,  
@@ -236,8 +235,19 @@ title = "४८ यतिसंस्कारविधिः"
 
 इति सङ्कल्प्य ॥ चतुरस्रमण्डलं गोमयेनोपलिप्य तत्र रङ्गवल्यादिभिरलङ्कृत्य, तन्मण्डले धान्योपरि पादोदककलशं संस्थाप्य, तत्र गङ्गादितीर्थानि भावयित्वा, पुरुषसूक्तेन प्रत्यृचं 'तीर्थराजाय नमः' इति मन्त्रेण षोडशोपचारैरभ्यर्च्य तत्पात्रं शिरसि धारयित्वा 
 
->‌ भीषास्माद्वातः पवते ॥ भीषोदेति सूर्यः ॥ भीषास्मादग्निश्चेन्द्रश्च ॥ मृत्युर्धावति पञ्चम इति ॥
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ७०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/05_taittirIyopaniShat/23-42_vAruNy-upaniShat/23-32_Ananda-vallI_brahmavid_Apnoti">
+<details open><summary>विश्वास-प्रस्तुतिः - ७० तद् अप्य् (13/23 व्यत्यस्त-स्वराः)</summary>
+
+त᳓द् अ᳓प्य् एष᳓ श्लो᳓को भवति - (30)
+
+भीषा᳓ऽस्मा᳓द् वा᳓तः पवते  
+भीषो᳓देति सू᳓र्यः ।  
+भीषा᳓ऽस्मा᳓द् अग्नि᳓श् चे᳓न्द्रश् च,  
+मृत्यु᳓र् धावति पञ्चमः᳓  
+
+इ᳓ति ।
+</details>
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:०२|०३)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/3/03_4">
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ चरणं पवित्रम्</summary>

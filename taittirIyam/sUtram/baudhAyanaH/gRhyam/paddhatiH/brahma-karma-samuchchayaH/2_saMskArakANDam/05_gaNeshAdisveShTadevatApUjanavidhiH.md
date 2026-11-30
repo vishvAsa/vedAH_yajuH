@@ -69,12 +69,15 @@ title = "०५ गणेशादिस्वेष्टदेवतापू�
 
 इति समर्प्यान्ते विसर्जयेत् ॥ ततः क्षेत्राधिपतिं फलताम्बूलादिना सन्तोष्य प्रणम्य 
 
-> क्षेत्रस्य पतिना, क्षेत्रस्यपते
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/057/01_xetrasya_patinA.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/057/02_xetrasya_pate.md">
+</div>
 
 इति द्वाभ्यां प्रार्थयेत् ॥ अथ वास्तुसमीपं गत्वा वास्तोष्पतिं गन्धादिभिरभ्यर्च्य ॥
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ वास्तोष्पते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/10_pravatsyato_agnihotriNo_homaH_samAropashcha">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/10_pravatsyato_agnihotriNo_homaH_samAropashcha">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ वास्तोष्पते</summary>
 
 वा᳓स्तोष्पते प्र᳓ति जानीह्यस्मा᳓न्त्स्वावेशो᳓ अनमीवो᳓ भवा नः ।   

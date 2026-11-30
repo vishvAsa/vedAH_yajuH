@@ -33,7 +33,7 @@ title = "४५ आग्नेयस्थालीपाकः"
 
 अथ समारोपणम् ॥ पालाशीमाश्वत्थीमौदुम्बरीं खादिरीं वा समिधमादाय पत्न्यान्वारब्धोऽग्नौ प्रतापयति - 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ११\ अयन्ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/04_gArhapatyachayanam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ११(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/04_gArhapatyachayanam">
 <details open><summary>विश्वास-प्रस्तुतिः - ११ अयन्ते</summary>
 
 अय᳓न्ते यो᳓निरृत्वि᳓यो य᳓तो जातो᳓ अ᳓रोचथाः ।  
@@ -50,7 +50,7 @@ title = "४५ आग्नेयस्थालीपाकः"
 वि᳓श्वे देवाः! य᳓जमानश् च **सीदत** ।
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १०\ अस्मिन्त्सधस्थे" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/5/7/07">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/5/7/07">
 <details open><summary>विश्वास-प्रस्तुतिः - १० अस्मिन्त्सधस्थे</summary>
 
 अस्मि᳓न्त्सध᳓स्थे अ᳓ध्यु᳓त्तरस्मिन् - वि᳓श्वे देवा य᳓जमानश्च सीदत ।  
@@ -77,7 +77,6 @@ title = "४५ आग्नेयस्थालीपाकः"
 
 इति ॥ अथैनां सर्वसुरभिगंधया मालया युनक्ति - 
 
-> सन्नाम्नः सँहृदयानि सन्नाभिः सन्तनु त्वचः ॥ सन्त्वा कामस्य योक्त्रेण युंजाम्यविमोचनाय
-[[TODO: परिष्कार्यम्]]
+> सन्नाम्नः सँहृदयानि सन्नाभिः सन्तनु त्वचः ॥ सन् त्वा कामस्य योक्त्रेण युञ्जाम्य् अविमोचनाय
 
 इति ॥ ॥ इति पंचमेऽहनि कर्तव्यविधिः ॥

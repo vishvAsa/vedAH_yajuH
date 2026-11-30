@@ -70,7 +70,7 @@ title = "५३ अगारकरणप्रयोगः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^(?:विश्वास\-प्रस्तुतिः\ \-\ ०१\ विश्वेभ्यस्त्वा)$" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/4_somAbhiShavAdi/16_vaishvadevagrahaH">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/4_somAbhiShavAdi/16_vaishvadevagrahaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ विश्वेभ्यस्त्वा</summary>
 
 वि᳓श्वेभ्यस्त्वा देवे᳓भ्यः ।

@@ -1304,7 +1304,7 @@ title = "३५ विवाहविधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०५\ नमो\ दिवे" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/2_somayAgArambhaH/11_upasadAhutyantam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०५(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/2_somayAgArambhaH/11_upasadAhutyantam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ नमो दिवे</summary>
 
 न᳓मो दिवे᳓ ।  
@@ -1320,7 +1320,7 @@ title = "३५ विवाहविधिः"
 स᳓र्वम् आ᳓युर् उ᳓पासताम् ।
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ६५\ अहे\ बुध्निय" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/2_gavAm-ayanAdi/01_AdhAnamantrAH_pUrvaprapAThakasheShabhUtAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ६५(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/2_gavAm-ayanAdi/01_AdhAnamantrAH_pUrvaprapAThakasheShabhUtAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ६५ अहे बुध्निय</summary>
 
 अ᳓हे बुध्निय म᳓न्त्रम् मे गोपाय ।  

@@ -196,7 +196,7 @@ title = "२३ नामकरणम्"
 
 इति सङ्कल्प्य ब्राह्मणान्यथानुकूलमभ्यर्च्य "प्रजापतिः प्रीयताम्" इति पुण्याहं वाचयित्वा॥ यथाचारं तण्डुलपूर्णे सुवर्णाद्यन्यतमे पात्रे सुवर्णशलाकया हरिद्राखण्डेन वा नामचतुष्टयं लिखेत् - "गणपतिभक्तः” इत्यादि तत्तत्कुलदेवतानाम । “वैकुण्ठः” इत्यादि यथाप्राप्तं मासनाम॥ “आश्वयुजः" इत्यादि तत्तन्नक्षत्रनाम ॥ “हरिशर्मा" इत्यादि यथाभिमतं व्यावहारिकं नाम चेत्येवं नामचतुष्टयं विलिख्य 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ६२\ नर्य\ प्रजाम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/2_gavAm-ayanAdi/01_AdhAnamantrAH_pUrvaprapAThakasheShabhUtAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ६२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/2_gavAm-ayanAdi/01_AdhAnamantrAH_pUrvaprapAThakasheShabhUtAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ६२ नर्य प्रजाम्</summary>
 
 न᳓र्य प्रजा᳓म् मे गोपाय ।   

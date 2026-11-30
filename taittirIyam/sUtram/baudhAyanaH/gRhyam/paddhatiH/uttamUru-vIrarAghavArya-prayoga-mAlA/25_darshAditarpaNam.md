@@ -260,21 +260,21 @@ title = "२५ दर्शादितर्पणम्"
 
  
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ६५\ नमो\ व" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/3_vAjapeyAdi/10">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ६५(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/3_vAjapeyAdi/10">
 <details open><summary>विश्वास-प्रस्तुतिः - ६५ नमो व</summary>
 
 न᳓मो वᳶ पितरो घोरा᳓य ।
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ६२\ नमो\ व" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/3_vAjapeyAdi/10">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ६२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/3_vAjapeyAdi/10">
 <details open><summary>विश्वास-प्रस्तुतिः - ६२ नमो व</summary>
 
 न᳓मो वᳶ पितरो जीवा᳓य ।
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ६०\ नमो\ व" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/3_vAjapeyAdi/10">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ६०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/3_vAjapeyAdi/10">
 <details open><summary>विश्वास-प्रस्तुतिः - ६० नमो व</summary>
 
 न᳓मो वᳶ पितरो र᳓साय ।
@@ -341,8 +341,8 @@ title = "२५ दर्शादितर्पणम्"
 </details>
 </div>
 
-नमः एता युष्माकं पितरः ।  
-इमाः अस्माकम् । जीवाः वः । जीवन्त इह सन्तः स्याम । [[TODO:परिष्कार्यम्??]]
+> नम एता युष्माकं पितरः ।  
+> इमा अस्माकम् । जीवा वः । जीवन्त इह सन्तः स्याम ।
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:०६|०७)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/8_rAjasUyAdi/05_chAturmAsyeShu_sAkamedha-parva-mahApitR-yajnaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ मनो न्व्</summary>
@@ -578,7 +578,7 @@ title = "२५ दर्शादितर्पणम्"
 > ज्ञाताज्ञात मातुः पितॄन् स्वधा नमस्तर्पयामि (त्रिः)  
 ज्ञाताज्ञात मातुः पितृपत्नीः स्वधा नमस्तर्पयामि (त्रिः)
 
-गायत्रं साम, यद्वा ऊ विश्पतिः, सनादग्ने, अभिस्त्रिपिष्टम्, अत ... कायासाम, आक्रान् समुद्रः, कनिक्रान्ति सामानि गीत्वा [[TODO:परिष्कार्यम्??]] 
+गायत्रं साम, यद्वा उ विश्पतिः, सनादग्ने, अभि त्रिपृष्ठम्, अत ... कायासाम, आ क्रान्त् समुद्रः, कनिक्रन्ति सामानि गीत्वा [[TODO: मूले 'अत ... कायासाम' (अक्षन्न् अमीमदन्त हि?) अक्षराणि परीक्ष्याणि]]
 
 [[178]]
 

@@ -88,7 +88,7 @@ title = "०९ गणहवनविधिः"
 
  (अग्नय इदं°) ॥ १ ॥ प्र वः शुक्राय° जिगाति स्वाहा ॥ (अग्नय इदं°) ॥ २ ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०९\ अच्छा\ गिरो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०९(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
 <details open><summary>विश्वास-प्रस्तुतिः - ०९ अच्छा गिरो</summary>
 
 अ᳓च्छा गि᳓रो मत᳓यो देवय᳓न्तीः ।  
@@ -100,7 +100,7 @@ title = "०९ गणहवनविधिः"
 
  (अग्नय इदं°) ॥ ३ ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १०\ अग्ने" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
 <details open><summary>विश्वास-प्रस्तुतिः - १० अग्ने</summary>
 
 अ᳓ग्ने त्व᳓मस्म᳓द्युयोध्य᳓मीवाः ।  
@@ -110,10 +110,14 @@ title = "०९ गणहवनविधिः"
 </details>
 </div>
 
- (अग्नय इदं°) ॥ ४ ॥ अग्ने त्वं पारया नव्यो° शं योः स्वाहा ॥ (अग्नय इदं°) ॥ ५ ॥ 
-[[TODO: परिष्कार्यम्]]
+ (अग्नय इदं°) ॥ ४ ॥
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १२\ प्रकारवो\ मनना" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ११(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
+</div>
+
+स्वाहा ॥ (अग्नय इदं°) ॥ ५ ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
 <details open><summary>विश्वास-प्रस्तुतिः - १२ प्रकारवो मनना</summary>
 
 प्र᳓कारवो मनना᳓ वच्य᳓मानाः ।  

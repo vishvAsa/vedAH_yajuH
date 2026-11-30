@@ -4988,7 +4988,7 @@ Then (he chants), "This is thy seasonal source (womb), born from which you shone
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M-3.14)
+(Non-differing pada-s from the almost identical AV-3.20.1)
 
 - अय᳓म्
 - ते
@@ -5010,7 +5010,7 @@ Then (he chants), "This is thy seasonal source (womb), born from which you shone
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M-3.14)
+(Non-differing pada-s from the almost identical AV-3.20.1)
 
 - अय᳓म्
 - ते
@@ -5075,7 +5075,7 @@ Then (he chants), "This is thy seasonal source (womb), born from which you shone
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M-3.14)
+(Non-differing pada-s from the almost identical AV-3.20.1)
 
 - अय᳓म्
 - ते
@@ -7116,30 +7116,6 @@ and you have stretched along the rays of the sun in many places, along heaven an
 अन्विति॑ । अ॒ग्निः । उ॒षसा॑म् । अग्र॑म् । अ॒ख्य॒त् । अन्विति॑ । अहा॑नि । प्र॒थ॒मः । जा॒तवे॑दा॒ इति॑ जा॒त-वे॒दाः॒ ॥ अन्विति॑ । सूर्य॑स्य । पु॒रु॒त्रेति॑ पुरु-त्रा । च॒ । र॒श्मीन् । अन्विति॑ । द्यावा॑पृथि॒वी इति॒ द्यावा॑-पृ॒थि॒वी । एति॑ । त॒ता॒न॒ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
-
-(Non-differing pada-s from the almost identical VS-M-11.17)
-
-- अ᳓नु
-- अग्निः᳓
-- उष᳓साम्
-- अ᳓ग्रम्
-- अख्यत्
-- अ᳓नु
-- अ᳓हानि
-- प्रथमः᳓
-- जात᳓-वेदाः
-- अ᳓नु
-- सू᳓र्यस्य
-- पुरुत्रा᳓
-- च
-- रश्मी᳓न्
-- अ᳓नु
-- द्या᳓वा-पृथिवी᳓
-- आ᳓
-- ततान (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-5, *RV*-11, *TB*-1, *AV*-4, *SB-M*-1, *SB-K*-2, *VS-M*-1, *VS-K*-1, *MS*-2)
-</details>
-
 <details><summary>उवट-टीका</summary>
 
 वल्मीक-वपाम् आदाय छिद्रेण पिण्डम् ईक्षते।  
@@ -7682,7 +7658,8 @@ and those of one hoof, swift-running.
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/1/2_gavAm-ayanAdi/1/267_sapratha_sabhAm.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 O far-reaching one, protect my assembly  
@@ -7704,6 +7681,7 @@ may they attend during their full lifespan.
 हे सप्रथ! सविस्तार! मे मम समां बन्धुसंघातं गोपाय रक्ष सर्वदा सभां प्रवर्तय । ये च सभ्याः सभार्हाः सभायां साधवः सन्तः मत्सभासदो भवन्ति सभां सीदन्तीति तान् सर्वान् इन्द्रियावतः वीर्यवतः कुरु । 'मन्त्रे सोमाश्वेन्द्रिय'इति दीर्घत्वम् । किञ्च - ते सभासदः सर्वमायुः पुरुषायुषं उपासतां उपसम्प्राप्नुवन्तु ॥
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

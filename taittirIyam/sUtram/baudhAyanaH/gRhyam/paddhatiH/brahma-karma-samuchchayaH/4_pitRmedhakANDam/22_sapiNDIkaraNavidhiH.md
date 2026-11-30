@@ -160,7 +160,7 @@ title = "२२ सपिण्डीकरणविधिः"
 
 इति ॥ तिरः पवित्रं 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १३\ शुक्रम्\ असि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/10_havirgrahaNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/10_havirgrahaNam">
 <details open><summary>विश्वास-प्रस्तुतिः - १३ शुक्रम् असि</summary>
 
 शुक्र᳓म्+++(=शुद्धम्)+++ असि ।  
@@ -195,8 +195,8 @@ title = "२२ सपिण्डीकरणविधिः"
 
 इति । तस्मिन्यत्किञ्चिदापतितं । स्यात्तदङ्गुष्ठेन महानाम्न्या चोपसङ्गृह्य नैर्ऋत्यां दिशि निरस्यति- 
 
->‌ अवेष्टा दन्दशूका निरस्तं नमुचे शिरः
-[TODO: परिष्कार्यम्]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०३|०४)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/8_rAjasUyAdi/14_rAjasUyAbhiShekAdimantrAH">
+</div>
 
 इति । अप उपस्पृश्य पुनरेवाऽभिमृशति- 
 
@@ -238,8 +238,11 @@ title = "२२ सपिण्डीकरणविधिः"
 > आगच्छन्तु महाभागा विश्वेदेवा महाबलाः ।  
 ये ह्यत्र विहिताः श्राद्धे सावधाना भवन्तु ते ॥ 
 
-> विश्वेदेवास आगत शृणुताम इमँ हवम् । एदं बर्हिर्निषीदत ॥ विश्वेदेवाः शृणुतेमँहवं मे ये अन्तरिक्षे य उप द्यवि ष्ठ । ये अग्निजिह्वा उत वा यजत्रा आसद्याऽस्मिन्बर्हिषि मादयध्वम् ॥ 
-[TODO: परिष्कार्यम्]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/02/041/13_vishve_devAsa.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/6_sAvitrAdi-pashu-sUktAni/02_vaishvadevam">
+</div>
 
 > कामकालसंज्ञकान्विश्वान्देवानावायमि
 
@@ -321,20 +324,35 @@ title = "२२ सपिण्डीकरणविधिः"
  
  इति विज्ञाप्य — 'संयोजय' इत्यनुज्ञातः, अर्घ्यपिण्डसंयोजनाधिकारसिध्यर्थं कृच्छ्रत्रयप्रत्याम्नायहिरण्यं दत्वा 'अधिकारसिद्धिरस्तु' इति वाचयित्वा प्रेताऽर्घ्योदकं पितामहाद्यर्घ्योदकेषु निनयति-- 
  
- >‌ मधुवाता॰ भवन्तु नः ॥३॥ सङ्गच्छध्वँ संवदध्वम् । सं वो मनाँसि जानताम् । देवा भागं यथा पूर्वे। सानाना उपासत
- [TODO: परिष्कार्यम्]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_3/01_madhu_vAtA.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_3/03_madhu_naktam.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_3/05_madhumAn_no.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/4/11_sangachChadhva.N.md">
+</div>
  
  इति ॥ त्रिगुणाकृतरज्वा प्रेतपिण्डं त्रिधा विभज्य पितामहादिपिण्डत्रये संयोजयति[^१_३]- 
 
  [^१_३]: कुंभकोणप्रयोगे --पिण्डसंयोजनात्पूर्वं वैतरणीगोदानं, दशदानं नौदानं, शय्यादानं पददानादिकञ्चोक्तम् ॥
  
- >‌ समानो मन्त्रः समितिः समानी । समानं मनः सहचित्तमेषाम् । समानङ्केतो अभि सँरेभध्वम् ॥ संज्ञानेन वो हविषा यजामः ॥ समानी व आकूतिः ।। समाना हृदयानि वः ॥ समानमस्तु वो मनः ॥ यथा वः सु सहा सति
-[TODO: परिष्कार्यम्] 
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/4/12_samAno.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ११(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/4_upahomAdi/4">
+</div>
 
  इति द्वाभ्याम् । पिण्डत्रयं दृढं कृत्वोपतिष्ठते -
  
- >‌ ये समानाः समनसः॰ कल्पताम् ॥ ये सजाताः समनसः शतँ समाः
- [TODO: परिष्कार्यम्]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/03_grahahomaH">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/03_grahahomaH/09_ye_sajAtAssamanasaH_jIvA.md">
+</div>
   
  इति द्वाभ्याम् ।
  

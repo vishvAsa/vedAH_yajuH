@@ -70,7 +70,7 @@ title = "०४ अध्ययनकालक्रमः"
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:३०|३१)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/1/11_kAmyeShTiyAjyApuronuvAkyAH">
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३२\ तत्त्वा\ यामि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/1/11_kAmyeShTiyAjyApuronuvAkyAH">
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ३२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/1/11_kAmyeShTiyAjyApuronuvAkyAH">
 </div>
 
 > पश्चिमार्कां प्रपद्येहं वारुणीं वेद-मातरम्।  

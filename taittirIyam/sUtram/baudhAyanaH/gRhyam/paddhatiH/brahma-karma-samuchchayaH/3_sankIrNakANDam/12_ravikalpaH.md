@@ -56,8 +56,7 @@ title = "१२ रविकल्पः"
 
 इति दर्भद्वयकृतं प्रागग्रं कूर्चं निधाय, 
 
-> घृणिः सूर्य आदित्यो न प्रभावात्यक्षरम् । मधु क्षरन्ति तद्रसम् । सत्यं वै तवसमापो ज्योतीरसोऽमृतं ब्रह्म भूर्भुवस्सुवरोम्
-[[TODO: परिष्कार्यम्]] 
+> घृणिः सूर्य आदित्यो न प्रभा वात्य् अक्षरम् । मधु क्षरन्ति तद्रसम् । सत्यं वै तद्रसम् आपो ज्योती रसोऽमृतं ब्रह्म भूर्भुवस् सुवरोम्
 
 इति रविमावाह्य । ताम्रपात्रे-शुद्धजलं प्रपूर्य, रक्तगन्धं रक्तपुष्पं रक्ताक्षतान्निक्षिप्य, 
 
@@ -137,8 +136,7 @@ title = "१२ रविकल्पः"
 
 इति नीराजनं, 
 
-> भास्कराय विद्महे महद्युतिकराय धीमहि । तन्नो आदित्यः प्रचोदयात्
-[[TODO: परिष्कार्यम्]]
+> भास्कराय विद्महे महद्द्युतिकराय धीमहि । तन् नो आदित्यः प्रचोदयात्
 
 इति मन्त्रपुष्पं॰ ॥ 
 
@@ -159,7 +157,7 @@ title = "१२ रविकल्पः"
 
  ॥१॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ५४\ उद्यन्नद्य\ वि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/7_achChidra-prAyashchittAdi/06_aiShTikayAjamAnamantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ५४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/7_achChidra-prAyashchittAdi/06_aiShTikayAjamAnamantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ५४ उद्यन्नद्य वि</summary>
 
 उद्य᳓न्नद्य᳓ वि᳓ नो भज ।  

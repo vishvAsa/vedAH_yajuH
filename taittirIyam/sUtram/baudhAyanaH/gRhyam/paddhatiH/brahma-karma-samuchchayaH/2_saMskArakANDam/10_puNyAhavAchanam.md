@@ -142,7 +142,7 @@ title = "१० पुण्याहवाचनम्"
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/19_imaM_me.md">
 इमं᳓ मे गङ्गे यमुने सरस्वति  
-शु᳓तुद्रि स्तो᳓मँ **सचता** [[प᳓रुष्णि᳓या᳓|परुष्णिया᳓]] ।  
+शु᳓तुद्रि स्तो᳓मँ **सचता** प᳓रुष्णिया᳓ ।  
 असिक्निया᳓ मरुद्-वृधे वित᳓स्तया᳓  
 ऽऽर्जीकीये **श्रुणुह्या᳓** सुषो᳓मया ।
 </div>
@@ -207,7 +207,7 @@ title = "१० पुण्याहवाचनम्"
 
 इति रत्नानि ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १०\ अग्ने\ रेतश्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/2_gavAm-ayanAdi/01_AdhAnamantrAH_pUrvaprapAThakasheShabhUtAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/2_gavAm-ayanAdi/01_AdhAnamantrAH_pUrvaprapAThakasheShabhUtAH">
 <details open><summary>विश्वास-प्रस्तुतिः - १० अग्ने रेतश्</summary>
 
 अग्ने᳓ रे᳓तश् चन्द्रँ᳓ हि᳓रण्यम् ।   

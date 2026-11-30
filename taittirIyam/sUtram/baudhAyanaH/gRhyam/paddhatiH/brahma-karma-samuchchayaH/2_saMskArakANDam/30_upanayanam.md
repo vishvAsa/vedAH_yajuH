@@ -295,7 +295,6 @@ title = "३० उपनयनम्"
 [^१_१]: 
 
     'नाभेरधोऽवसक्तं' इत्यर्थः । एतदेव संवीतं मानुषं इति चोच्यते। अञ्जनाभ्यञ्जनोद्वर्तनादिषु मनुष्य कार्येषु तथा कर्तव्यम् ॥
-[[TODO: पादटिप्पनीस्थानम् ऊहितम् ]] 
 
 > उपवीतं बटोरेकं द्वे तथेतरयोः स्मृते ।  
 एकमेव यतीनां स्यादिति शास्त्रस्य निश्चयः
@@ -418,7 +417,7 @@ title = "३० उपनयनम्"
 
 इत्येतमनुवाकम् ॥ अथ सावित्र्या पुनस्त्रिगुणीकृत्य प्रदक्षिणं वलितं कुर्वन्नभिमन्त्रयते -
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ भूर्!\ अग्निञ्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/1/02_bhUr_agnin_cha">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/1/02_bhUr_agnin_cha">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ भूर्! अग्निञ्</summary>
 
 भू᳓र्! अग्नि᳓ञ् च पृथिवी᳓ञ् च मा᳓ञ् च ।  
@@ -677,8 +676,7 @@ title = "३० उपनयनम्"
 
 इति सम्बुध्यन्तं बटोर्नाम निर्दिशेत् । अथैनं देवताभ्यः परिददाति -
 
-> देवेभ्यस्त्वा परिददामि विश्वदेवेभ्यस्त्वा परिददामि विश्वेभ्यस्त्वा देवेभ्यः परिददामि सर्वेभ्यस्त्वा देवेभ्यः परिददामि सर्वाभ्यस्वा देवताभ्यः परिददामि हरिशर्मन् 
-[[TODO: परिष्कार्यम्]]
+> देवेभ्यस् त्वा परिददामि विश्वदेवेभ्यस् त्वा परिददामि विश्वेभ्यस् त्वा देवेभ्यः परिददामि सर्वेभ्यस् त्वा देवेभ्यः परिददामि सर्वाभ्यस् त्वा देवताभ्यः परिददामि हरिशर्मन्
 
 इति ॥ ततो ज्योतिर्विदादिष्टे सुमुहूर्ते द्विजमङ्गलाशीर्भिरभिनन्दितं कृपादृष्यानुगृहीतं बटुमात्मनोङ्कसम्मुखमुपनयते[^१_११] -
 
@@ -688,7 +686,7 @@ title = "३० उपनयनम्"
 
 इति ॥ किञ्चित्कालं तन्मुखं सम्यगीक्षेत । अथ कुमारो यथास्थानमुपविश्य पक्वाज्जुहोति -
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ यश्\ छन्दसाम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/05_taittirIyopaniShat/01-22_sAMhitopaniShat_shixA-vallI/07_yash_ChandasAm">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/05_taittirIyopaniShat/01-22_sAMhitopaniShat_shixA-vallI/07_yash_ChandasAm">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ यश् छन्दसाम्</summary>
 
 +++(ॐकारः→)+++ य᳓श् छ᳓न्दसाम् ऋषभो᳓ विश्व᳓रूपः।  
@@ -752,7 +750,7 @@ title = "३० उपनयनम्"
 
  (देवेभ्य इदं॰) ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ बृहस्पते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/5_upahomAdi/6">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/5_upahomAdi/6">
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ बृहस्पते</summary>
 
 बृ᳓हस्पते युव᳓मि᳓न्द्रश्च व᳓स्वः ।  
@@ -766,7 +764,7 @@ title = "३० उपनयनम्"
 
 एवं ब्रह्मसूक्तेन -
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०४\ ब्रह्म" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/08">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/08">
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ ब्रह्म</summary>
 
 ब्र᳓ह्म जज्ञान᳓म्प्रथम᳓म्पुर᳓स्ताद्वि᳓ सीमत᳓स्सुरु᳓चो वेन᳓ आवः ।  
@@ -813,7 +811,7 @@ title = "३० उपनयनम्"
 
 इति ॥ अथ स्विष्टकृदाद्युत्तरपरिषेकात्प्राक्कृत्वाग्रेणाग्निं पलाशपर्णेषु हुतशेषं निदधाति- 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०८\ नमो\ अस्तु" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
 <details open><summary>विश्वास-प्रस्तुतिः - ०८ नमो अस्तु</summary>
 
 **न᳓मो अस्तु** नी᳓लग्रीवाय  
@@ -850,7 +848,7 @@ title = "३० उपनयनम्"
 
  (अग्नये व्रतपतय इदं॰) ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १९\ वायो\ व्रतपत" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/7_achChidra-prAyashchittAdi/04_aiShTikayAjamAnamantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १९(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/7_achChidra-prAyashchittAdi/04_aiShTikayAjamAnamantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - १९ वायो व्रतपत</summary>
 
 वा᳓यो व्रतपत आ᳓दित्य व्रतपते ॥30॥  
@@ -880,8 +878,7 @@ title = "३० उपनयनम्"
 धि᳓यो यो᳓ नः प्रचोद᳓यात् ॥
 </div>
 
-ॐ भूः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि । ॐ भुवः धियो यो नः प्रचोदयात् । ॐ 
-[[TODO: परिष्कार्यम्]]
+> ॐ भूः᳓ त᳓त् सवितु᳓र् व᳓रेण्यम् भ᳓र्गो देव᳓स्य धीमहि । ॐ भु᳓वः धि᳓यो यो᳓ नः प्रचोद᳓यात् । ॐ
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
 त᳓त् सवितु᳓र् व᳓रेण्य+++(णिय)+++म्  
@@ -986,8 +983,19 @@ title = "३० उपनयनम्"
 </details>
 </div>
 
-, (अग्नये व्रतपतय इदं॰) ॥ ॐ वायो व्रतपते सावित्रं व्रतमैचारिषं॰ राधि स्वाहा, (वायवे व्रतपतय इदं॰) ॥ ॐ आदित्य व्रतपते सावित्रं॰ राधि स्वाहा, (आदित्याय व्रतपतय इंद॰) ॥ ॐ व्रतानां व्रतपते सावित्रं व्रतर्मचारिषं तदशकं तन्मे राधि स्वाहा, (व्रतानां व्रतपतय इदं॰)
-[[TODO: परिष्कार्यम्]]
+, (अग्नये व्रतपतय इदं॰) ॥
+
+> ॐ वायो व्रतपते सावित्रं व्रतमचारिषं॰ राधि स्वाहा ॥
+
+(वायवे व्रतपतय इदं॰) ॥
+
+> ॐ आदित्य व्रतपते सावित्रं॰ राधि स्वाहा ॥
+
+(आदित्याय व्रतपतय इदं॰) ॥
+
+> ॐ व्रतानां व्रतपते सावित्रं व्रतमचारिषं तद् अशकं तन् मे राधि स्वाहा ॥
+
+(व्रतानां व्रतपतय इदं॰)
 
 इति ॥ पुनः पूर्ववत् सुश्रवसमभ्यर्च्य ब्राह्मणान् सम्पूज्य “सुश्रवाः प्रीयताम्" इति पुण्याहं वाचयित्वा अत्रैव पालाशवृक्षमूले दण्डमजिनं मेखलां वासश्च विसृज्याप उपस्पृश्यान्यानि मन्त्रवद्धारयेत् । उत्सृष्टं वास आचार्य आदत्ते - 
 
@@ -1033,7 +1041,7 @@ title = "३० उपनयनम्"
 
 इति सर्वं तद्भस्म प्रोक्ष्य 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ११\ अयन्ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/04_gArhapatyachayanam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ११(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/04_gArhapatyachayanam">
 <details open><summary>विश्वास-प्रस्तुतिः - ११ अयन्ते</summary>
 
 अय᳓न्ते यो᳓निरृत्वि᳓यो य᳓तो जातो᳓ अ᳓रोचथाः ।  
@@ -1496,7 +1504,7 @@ title = "३० उपनयनम्"
 
  (अग्नये व्रतपतय इदं॰) ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २६\ व्रतानुबिभ्रद्व्रतपा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/4_upahomAdi/1">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/4_upahomAdi/1">
 <details open><summary>विश्वास-प्रस्तुतिः - २६ व्रतानुबिभ्रद्व्रतपा</summary>
 
 व्रता᳓नु᳓बि᳓भ्रद्व्रतपा᳓ अ᳓दाभ्यः ।  
@@ -1546,15 +1554,22 @@ title = "३० उपनयनम्"
 
 > अथाऽवकीर्ण्यमावास्यायां निश्यग्निमुपसमाधाय दार्विहोमिकीं परिचेष्टां कृत्वा द्वे आज्याहुती जुहोति - 
 >
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २६\ कामावकीर्णोऽस्म्यवकीर्णोऽस्मि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/18_avakIrNI">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/18_avakIrNI">
+<details open><summary>विश्वास-प्रस्तुतिः - २६ कामावकीर्णोऽस्म्यवकीर्णोऽस्मि</summary>
+
+का᳓मा᳓वकीर्णोऽस्म्य᳓वकीर्णोऽस्मि का᳓म का᳓माय स्वा᳓हा
+</details>
 </div>
 
-कामाऽभिदुग्धोऽस्म्यभिदुग्धोऽस्मि काम कामाय स्वाहा
-[[TODO: परिष्कार्यम्]]
+> का᳓मा᳓भिद्रुग्धोऽस्म्य᳓भिद्रुग्धोऽस्मि का᳓म का᳓माय स्वा᳓हा
 >
 > इति ॥ हुत्वा प्रयताऽञ्जलिः कवातिर्यङ्ङग्निमुपतिष्ठते - 
 >
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २९\ सम्माऽऽसिञ्चन्तु" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/18_avakIrNI">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २९(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/18_avakIrNI">
+<details open><summary>विश्वास-प्रस्तुतिः - २९ सम्माऽऽसिञ्चन्तु</summary>
+
+स᳓म्माऽऽसिञ्चन्तु मरु᳓तस्स᳓मि᳓न्द्रस्सं᳓ बृ᳓हस्प᳓तिः । स᳓म्माय᳓मग्नि᳓स्सिञ्चत्वा᳓युषा च ब᳓लेन चा᳓युष्मन्तङ्करोतमे᳓ति
+</details>
 </div>
 >
 > इति ॥ प्रति हाऽस्मै मरुतः प्राणान्दधति प्रतीन्द्रो बलं प्रति बृहस्पतिर्ब्रह्मवर्चसं प्रत्यग्निरितरत्सर्वं सर्वतनुर्भूत्वा सर्वमायुरेति । त्रिरभिमन्त्रयेत । त्रिषत्या हि देवा इति विज्ञायते । योऽपूत इव मन्येत आत्मानमुपपातकैः । स हुत्वैतेन विधिना सर्वस्मात्पापात्प्रमुच्यते ॥

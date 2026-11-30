@@ -8,8 +8,35 @@ title = "२९ अस्थिसंस्कारप्रयोगः"
 
 इति सङ्कल्प्य कृच्छ्रं चरित्वा अस्थान्यद्भिः प्रक्षाळ्य कृष्णाजिनं प्राचीनग्रीवमुत्तरलोमाऽऽस्तीर्य तत्र दक्षिणाग्रान्दर्भान्सस्तीर्य तेषु त्रयस्त्रिंशदस्थीनि शिरःप्रभृति स्थलेषु (ग्रहणक्रमेण ) निधाय स्पृष्ट्वा जपति -
 
->‌ इन्द्रो दधीची अस्थभिः॰ ववक्षुरुयो अस्तृतः
-[TODO: परिष्कार्यम्]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/084/13_indro_dadhIcho.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/084/14_ichChannashvasya_yachChiraH.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/084/15_atrAha_goramanvata.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/007/01_indramidgAthino_bRhadindramarkebhirarkiNaH.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/007/02_indra_iddharyoH.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/007/03_indro_dIrghAya.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/007/04_indra_vAjeShu.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/08/093/07_tamindraM_vAjayAmasi.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/5_nAxatrAdi/08_atharva-shira-iShTakAH_indro_dadhIcho/205_indras_sa.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/5_nAxatrAdi/08_atharva-shira-iShTakAH_indro_dadhIcho/208_girA_vajro.md">
+</div>
 
 इत्यनुवाकम् । तयादेवतं करोति -
 
@@ -18,8 +45,8 @@ title = "२९ अस्थिसंस्कारप्रयोगः"
 
 इति । सूददोहसं करोति - 
 
-ता अस्य सूददोहसः॰ रोचने दिवः
-[TODO: परिष्कार्यम्]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/04_gArhapatyachayanam">
+</div>
 
 इति मृतं पुरुषरूपं भावयित्वा मधुना सर्पिषा वाऽभ्यज्य कर्णमन्त्रजपादि सर्वं कुर्यात् । सङ्कल्पे 
 

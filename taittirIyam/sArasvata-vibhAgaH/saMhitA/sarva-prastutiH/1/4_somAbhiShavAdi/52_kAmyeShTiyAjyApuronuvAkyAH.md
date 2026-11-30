@@ -2848,7 +2848,7 @@ samidhyáse ← √idh- 1 (root)
 (Non-differing pada-s from the almost identical RV-8.43.14)
 
 - त्य᳓म् (*MS*-6/13, *TS*-10/14, *RV*-47/91, *TB*-4/7, *AV*-7/14, *SB-M*-6/11, *SB-K*-4/17)
-- हि᳓ (*TS*-456, *RV*-662, *TB*-201, *TK*-7, *AV*-155, *SB-M*-2665, *SB-K*-2823, *VS-M*-48, *VS-K*-43, *KS*-58, *MS*-707)
+- हि᳓
 - अग्ने
 - अग्नि᳓ना
 - वि᳓प्रः

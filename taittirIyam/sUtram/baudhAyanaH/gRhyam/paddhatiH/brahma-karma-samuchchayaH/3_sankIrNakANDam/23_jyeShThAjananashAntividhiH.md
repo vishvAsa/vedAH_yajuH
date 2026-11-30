@@ -115,7 +115,7 @@ title = "२३ ज्येष्ठाजननशान्तिविधि�
 
  ॥ २ ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १४\ अयम्मित्रो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni">
 <details open><summary>विश्वास-प्रस्तुतिः - १४ अयम्मित्रो</summary>
 
 अय᳓म्मित्रो᳓ नमस्य᳙स्सुशे᳓वः ।  
@@ -127,7 +127,7 @@ title = "२३ ज्येष्ठाजननशान्तिविधि�
 
  ॥ ३ ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १५\ अनमीवास\ इडया" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १५(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni">
 <details open><summary>विश्वास-प्रस्तुतिः - १५ अनमीवास इडया</summary>
 
 अनमीवा᳓स इ᳓डया म᳓दन्तः ।  
@@ -195,8 +195,16 @@ title = "२३ ज्येष्ठाजननशान्तिविधि�
 
 अथाज्याहुतीरुपजुहोति - 
 
-> इन्द्राय स्वाहा ॥ १ ॥ ज्येष्ठायै॰ ॥ २ ॥ ज्येष्ठ्याय॰ ॥ ३ ॥ अभिजित्यै॰ ॥ ४ ॥ मित्राय॰ ॥ ५ ॥ अनूराधेभ्यः॰ ॥ ६ ॥ मित्रधेयाय॰ ॥ ७ ॥ आभजित्यै॰ ॥ ८ ॥ प्रजापतये॰ ॥ ९ ॥ मूलाय॰ ॥ १० ॥ प्रजायै॰ ॥ ११ ॥ (यथालिङ्गं त्यागः) 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/18_indrAya_svAhA.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/17_mitrAya_svAhA.md">
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/19_prajApataye_svAhA.md">
+</div>
+
+(यथालिङ्गं त्यागः)
 
 अपि वा 
 

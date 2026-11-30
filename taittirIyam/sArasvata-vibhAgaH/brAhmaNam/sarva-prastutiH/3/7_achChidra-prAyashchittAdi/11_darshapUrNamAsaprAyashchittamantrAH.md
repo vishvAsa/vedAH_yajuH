@@ -1424,7 +1424,8 @@ may the bull Indra go before us,
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/11/32_Abhir_gIrbhir.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 bestowing welfare, creating freedom from fear.  
@@ -1457,6 +1458,7 @@ Swell, O lord of bay steeds, increasing;
 हे हरिवो यदा यस्मिन् काले स्तोतुभ्यः स्तोत्रनुग्रहार्थं महि गोत्रा महतः पर्वतान् मेघान् वा रुजासि भग्नान् करोषि, अध तदा वयं ते तवानुग्रहाद् भूयिष्ठभाजः स्याम प्रभूतधनानां लब्धारो भूयास्म ।
 </details>
 </details>
+</div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11/35_anAjnAtay.NyadAjnAtam_yajnasya.md">
 
@@ -1470,7 +1472,8 @@ Swell, O lord of bay steeds, increasing;
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/11/35_anAjnAtay.NyadAjnAtam_yajnasya.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 when for the praisers you burst open the great cow-pens,  
@@ -1500,6 +1503,7 @@ that is done mistakenly in the sacrifice,
 हि यस्मात् कारणात् त्वं यथातथं कर्मणो वस्तुतत्त्वं वेत्थ ।
 </details>
 </details>
+</div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11/38_puruShasammito_yajnaH.md">
 
@@ -1513,7 +1517,8 @@ that is done mistakenly in the sacrifice,
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/11/38_puruShasammito_yajnaH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 O Agni, put that in order here;  
@@ -1546,6 +1551,7 @@ man is proportionate to the sacrifice.
 किंचायं यज्ञः पुरुषसंमितः पुरुषेण सम्यङ्-निमितश् च यस्मादेवं तस्माद् हे तदस्येत्यादि पूर्ववत् ।
 </details>
 </details>
+</div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11/41_yatpAkatrA_manasA.md">
 

@@ -126,7 +126,7 @@ title = "४४ वनस्पतिशान्तिः"
 
  ॥१॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ या\ ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/3/14_kAmyA_yAjyApuronuvAkyAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/3/14_kAmyA_yAjyApuronuvAkyAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ या ते</summary>
 
 या᳓ ते धा᳓मानि दिवि᳓ या᳓ पृथिव्याय्ँ᳓ या᳓ प᳓र्वतेष्वो᳓षधीष्वप्सु᳓ ।   
@@ -161,8 +161,10 @@ title = "४४ वनस्पतिशान्तिः"
 इ᳓न्द्राग्नी स्तो᳓मञ् जनयामि न᳓व्यम् ॥
 </div>
 
- ॥५॥ (सर्वत्र, सोमायेदं॰) वनस्पतिभ्यः स्वाहा । मूलेभ्यः॰ । तूलेभ्यः॰ । स्कन्धोभ्यः॰ । शाखाभ्यः॰ । पर्णेभ्यः॰ । पुष्पेभ्यः॰ । फलेभ्यः॰ । गृहीतेभ्यः॰। अगृहीतेभ्यः॰ । अवपन्नेभ्यः॰ । शयानेभ्यः॰। शिष्टाय॰ । अतिशिष्टाय॰ । परिशिष्टाय॰ । सँशिष्टाय॰। उच्छिष्टाय॰। रिक्ताय॰ । अरिक्ताय॰ । प्ररिक्ताया॰। सँ रिक्ताय॰ । उद्रिक्ताय॰ । सर्वस्मै स्वाहा । 
-[[TODO: परिष्कार्यम्]]
+ ॥५॥ (सर्वत्र, सोमायेदं॰)
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/3/11_ashvamedhaH/20_vanaspatihomamantrAH">
+</div>
 
 (सर्वत्र, यथालिङ्गं त्यागः) स्विष्टकदादि प्रागुत्तरपरिषेकात्कृत्वाऽग्रेणाऽग्निं – 
 

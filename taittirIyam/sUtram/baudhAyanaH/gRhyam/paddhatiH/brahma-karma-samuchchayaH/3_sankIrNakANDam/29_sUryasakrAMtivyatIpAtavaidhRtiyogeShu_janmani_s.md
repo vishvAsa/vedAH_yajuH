@@ -112,7 +112,7 @@ title = "२९ सूर्यसक्रांतिव्यतीपात�
 
 इति रुद्रञ्चावाह्य ) व्याहृतिपूर्वकं सम्पूजयेत् ॥ अथर्त्विजश्चतुर्दिक्षूपविष्य कुम्भमन्वारभ्य – अष्टोत्तरसहस्रमष्टोत्तरशतमष्टाविंशतिं वा 'त्र्यबकं' इति मन्त्रं, 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ सूर्यो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ सूर्यो</summary>
 
 सू᳓र्यो देवी᳓मुष᳓सँ रो᳓चमानाम᳓र्यः ।  
@@ -160,7 +160,7 @@ title = "२९ सूर्यसक्रांतिव्यतीपात�
 
  ॥ ५ ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ दिवो\ रुक्म" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ दिवो रुक्म</summary>
 
 दिवो᳓ रुक्म᳓ उरुच᳓क्षा उ᳓देति ।   
@@ -174,7 +174,7 @@ title = "२९ सूर्यसक्रांतिव्यतीपात�
 
 इति सूर्यसूक्तं, 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ सोमो\ धेनुं," url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/3_saumyAdi-sUktAni/01_somaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/3_saumyAdi-sUktAni/01_somaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ सोमो धेनुं,</summary>
 
 सो᳓मो धेनुं᳓, सो᳓मो अ᳓र्वन्तम् आशुं᳓  
@@ -186,7 +186,7 @@ title = "२९ सूर्यसक्रांतिव्यतीपात�
 
  ॥ १ ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १८\ अषाढय्ँ\ युत्सु" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/4_upahomAdi/3">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/4_upahomAdi/3">
 <details open><summary>विश्वास-प्रस्तुतिः - १८ अषाढय्ँ युत्सु</summary>
 
 अ᳓षाढय्ँ युत्सु᳓ पृ᳓तनासु प᳓प्रिम् ।  
@@ -207,7 +207,7 @@ title = "२९ सूर्यसक्रांतिव्यतीपात�
 
  ॥ ३ ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०९\ या\ ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/2_somayAgArambhaH/10_shAlApraveshAdikam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०९(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/2_somayAgArambhaH/10_shAlApraveshAdikam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०९ या ते</summary>
 
 +++(हे सोम)+++ या᳓ ते धा᳓मानि हवि᳓षा य᳓जन्ति  
@@ -231,7 +231,7 @@ title = "२९ सूर्यसक्रांतिव्यतीपात�
 
  ॥ ५ ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ या\ ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/3/14_kAmyA_yAjyApuronuvAkyAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/3/14_kAmyA_yAjyApuronuvAkyAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ या ते</summary>
 
 या᳓ ते धा᳓मानि दिवि᳓ या᳓ पृथिव्याय्ँ᳓ या᳓ प᳓र्वतेष्वो᳓षधीष्वप्सु᳓ ।   

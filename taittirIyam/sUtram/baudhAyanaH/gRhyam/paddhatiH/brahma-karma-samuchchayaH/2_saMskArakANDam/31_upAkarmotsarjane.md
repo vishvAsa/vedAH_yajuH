@@ -297,8 +297,51 @@ title = "३१ उपाकर्मोत्सर्जने"
 इद᳓म् ब्र᳓ह्म **पुनीमहे** ।
 </div>
 
- (देवेभ्योऽद्भ्य इदं॰) ॥ ॐ यः पावमानीः॰ मातरिश्चना स्वाहा । (पावमानीभ्य इदं॰) ॥ ॐ पाचमानीर्यो॰ मधूदकँ स्वाहा । (पावमानीभ्य इदं॰) ॥ ॐ पावमानीः स्वस्त्ययनीः॰ हितर स्वाहा। (पावमानीभ्य इदं॰) ॥ ॐ पावमानीदिशन्तु नः समाभृताः स्वाहा । (पावमानीभ्य इदं॰) ॥ ॐ पायमानीः स्वस्त्ययनीः॰ हितँ स्वाहा । (पावमानीभ्य इदं॰) ॥ ॐ येन देवाः पवित्रेण पुनन्तु मा स्वाहा । (पावमानीभ्य इदं॰) ॥ 
-[[TODO: परिष्कार्यम्]]
+ (देवेभ्योऽद्भ्य इदं॰) ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/4_somAdi/08_pAvamAnyaH/10_yapH_pAvamAnIr.md">
+यᳶ᳓ पावमानी᳓र् **अध्ये᳓ति** ।  
+**ऋ᳓षिभिस् स᳓म्भृतँ** र᳓सम् ।  
+स᳓र्वँ स᳓ पूत᳓म् **अश्ञाति** ।   
+**स्वदित᳓म्**+++(=स्वादुकृतं)+++ मातरि᳓श्वना+++(=वायुना)+++ ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/4_somAdi/08_pAvamAnyaH/11_pAvamAnIr_yo.md">
+पावमानी᳓र् यो᳓ **अध्ये᳓ति** ।   
+ऋ᳓षिभिस् **स᳓म्भृतँ** र᳓सम् ।  
+त᳓स्मै स᳓रस्वती **दुहे** ।   
+क्षीरँ᳓ सर्पि᳓र् म᳓धूदक᳓म् ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/4_somAdi/08_pAvamAnyaH/12_pAvamAnIs_svastyayanIH.md">
+पावमानी᳓स् **स्वस्त्य्-अ᳓यनीः** ॥49॥   
+सु-दु᳓घा हि᳓ प᳓यस्वतीः ।  
+ऋ᳓षिभिस् **स᳓म्भृतो** र᳓सः ।  
+ब्राह्मणे᳓ष्व् अमृ᳓तँ **हित᳓म्** ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/4_somAdi/08_pAvamAnyaH/13_pAvamAnIr_dishantu.md">
+पावमानी᳓र् **दिशन्तु** नः ।  
+इमल्ँ᳓ लोक᳓म् अ᳓थो अमु᳓म् ।  
+का᳓मान्त् **स᳓मर्धयन्तु** नः ।  
+देवी᳓र् देवै᳓स् **समा᳓भृताः** ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/4_somAdi/08_pAvamAnyaH/14_pAvamAnIs_svastyayanIH.md">
+पावमानी᳓स् **स्वस्त्य्-अ᳓यनीः** ।  
+सु-दु᳓घा हि᳓ घृतश्-**चु᳓तः**+++(=क्षारयित्र्यः)+++ ।  
+ऋ᳓षिभिस् **स᳓म्भृतो** र᳓सः ॥50॥  
+ब्राह्मणे᳓ष्व् अमृ᳓तँ **हित᳓म्** ।
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/4_somAdi/08_pAvamAnyaH/15_yena_devApH.md">
+ये᳓न देवाᳶ᳓ पवि᳓त्रेण ।  
+आत्मा᳓नम् **पुन᳓ते** स᳓दा ।  
+ते᳓न सह᳓स्र-धारेण ।   
+पावमान्यᳶ᳓ **पुनन्तु** मा ।
+</div>
+
+स्वाहा । (पावमानीभ्य इदं॰) ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/4_somAdi/08_pAvamAnyaH/16_prAjApatyam_pavitram.md">
 प्राजापत्य᳓म् पवि᳓त्रम् ।  
@@ -416,8 +459,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 त्व᳓यि स᳓र्वं प्र᳓तिष्ठितम् ॥
 </div>
 
-मृत्तिके प्रतिष्ठिते सर्वं तन्मे निर्णद मृत्तिके ॥ तयां हतेन पापेन गच्छामि परमां गतिम्
-[[TODO: परिष्कार्यम्]]
+> मृत्तिके प्रतिष्ठिते सर्वं तन् मे निर्णद मृत्तिके ॥ त्वया हतेन पापेन गच्छामि परमां गतिम्
 
 इति दूर्वां मृदि प्रतिष्ठाप्य तदेकदेशं क्रमेण दिक्षु विनिक्षिपेत् - “य᳓त इन्द्र ॰ जहि” इति प्राच्याम् । “स्वस्तिदा᳓ ॰ अभयङ्करः᳓” इति दक्षिणस्याम् । “स्वस्ति᳓ न इ᳓न्द्रो ॰ दधातु" इति प्रतीच्याम् । “त्राता᳓रम् इ᳓न्द्र ॰ धात्व् इ᳓न्द्रः” इत्युत्तरस्याम् । "आ᳓पान्तमन्युः ॰ प्रतिमा᳓नानि देभुः" इत्यूर्ध्वम् । “प᳓रं मृत्यो ॰ वीरा᳓न्" इत्यधश्च निक्षिप्य, “गन्ध᳓द्वारां ॰ श्रि᳓यम्" इत्यवशिष्टां मृदं गृहीत्वा, “उ᳓दु त्यं ॰ सू᳓र्यम्" इत्यादित्यं दर्शयित्वा, प्रत्यङ्गं क्रमेण विलिम्पेत् – 
 
@@ -466,7 +508,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 
 इति जङ्घे । 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ चरणं\ पवित्रम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/3/03_4">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/3/03_4">
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ चरणं पवित्रम्</summary>
 
 च᳓रणं पवि᳓त्रं वि᳓ततं पुराण᳓म् ।  
@@ -524,8 +566,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 
 इति नमस्कृत्य त्रिः प्रदक्षिणमुदकमावर्तयति - 
 
-> यदपां क्रूरं यदमेध्यं यदेशान्तं तदपगच्छतात् । अत्याशनादतीपानाद्यच्च उग्रात्प्रतिग्रहात् ॥ तन्नो वरुणो राजा पाणिना ह्यवमर्शतु । सोहमपापो विरजो निर्मुक्तो मुक्तकिल्बिषः ॥ नाकस्य पृष्ठमारुह्य गच्छेद्ब्र्ह्म सलोकताम् । यश्चाप्सु वरुणः स पुनात्वघमर्षणः
-[[TODO: परिष्कार्यम्]]
+> य᳓द् अपा᳓ङ् क्रूरं य᳓द् अमेध्यं य᳓द् अशान्तं त᳓द् अपगच्छतात् । अत्याशना᳓द् अतीपाना᳓द् य᳓च् च उग्रा᳓त् प्रतिग्र᳓हात् ॥ त᳓न् नो व᳓रुणो रा᳓जा पाणि᳓ना ह्य् अवम᳓र्शतु । सो᳙ऽह᳓म् अपापो᳓ वि᳓रजो नि᳓र्मुक्तो मुक्त᳓-किल्बिषः ॥ ना᳓कस्य पृष्ठ᳓म् आरु᳓ह्य ग᳓च्छेद् ब्रह्म-सलोक᳓ताम् । यश् चाप्सु वरुणः स पुनात्व् अघमर्षणः
 
 इति । "इमं᳓ मे गङ्गे ॰ सुषो᳓मया” इत्यपोऽभिमन्त्र्य (प्रार्थयते - 
 
@@ -564,7 +605,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 
 इत्यघमर्षणेनान्तर्गतजलस्त्रीन्प्राणायामान्धारयित्वा 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ यत्\ पृथिव्याँ\ \(3/11\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_09_yat_pRthivyAm">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_09_yat_pRthivyAm">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ यत् पृथिव्याँ (3/11 व्यत्यस्त-स्वराः)</summary>
 
 य᳓त् पृथिव्याँ᳓ र᳓जस्वम्  
@@ -574,7 +615,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ पुनन्तु\ ऋषयः,\ \(1/8\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_10_ArdraM_jvalati">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_10_ArdraM_jvalati">
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ पुनन्तु ऋषयः, (1/8 व्यत्यस्त-स्वराः)</summary>
 
 पुन᳓न्तु ऋ᳓षयः, पुन᳓न्तु व᳓सवः,  
@@ -582,7 +623,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ एष\ भूतस्य" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_09_yat_pRthivyAm">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_09_yat_pRthivyAm">
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ एष भूतस्य (2/11 व्यत्यस्त-स्वराः)</summary>
 
 एष᳓ भूत᳓स्य [[भव्ये᳓|भ᳓व्ये]] भु᳓वनस्य गोप्ता᳓ ।  
@@ -590,7 +631,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ द्यावापृथिव्योर्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_09_yat_pRthivyAm">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_09_yat_pRthivyAm">
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ द्यावापृथिव्योर् (1/10 व्यत्यस्त-स्वराः)</summary>
 
 द्या᳓वा-पृथिव्यो᳓र् हिरण्म᳓यँ [[सँ᳓श्रितँ|सँ᳓श्रितँ᳓]] सु᳓वः । (9)  
@@ -616,7 +657,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 त᳓स्मात् पापा᳓त् **प्र᳓मुच्यते** ।
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ रजो\ भूमिस्\ \(3/8\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_10_ArdraM_jvalati">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_10_ArdraM_jvalati">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ रजो भूमिस् (3/8 व्यत्यस्त-स्वराः)</summary>
 
 [[रजो᳓|र᳓जो]] भू᳓मिस् [[त्वमाँ᳓|त्व᳓माँ᳓]] [[रो᳓दयस्व|रोदयस्व]] प्र᳓वदन्ति धी᳓राः ।
@@ -813,8 +854,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 
 इति ब्रह्मयज्ञं समाप्य । न्यूनातिरेकदोषपरिहारार्थं 
 
-> ॐ कामोऽकार्षीन्नमो नमः ॥  कामोऽकार्षीत्कामः करोति नाहं करोमि कामः कर्ता नाहं कर्ता कामः कारयिता नाहं कारयिता एष ते काम कामाय स्वाहा ॥ मन्युरकार्षीन्नमो नमः ॥ मन्युरकार्षीन्मन्युः करोति नाहं करोमि मन्युः कर्ता नाहं कर्ता मन्युः कारयिता नाहं कारयिता एष ते मन्यो मन्यवे स्वाहा
-[[TODO: परिष्कार्यम्]]
+> ॐ कामोऽकार्षीन् नमो नमः ॥ कामोऽकार्षीत् कामः करोति नाहं करोमि कामः कर्ता नाहं कर्ता कामः कारयिता नाहं कारयिता एष ते काम कामाय स्वाहा ॥ मन्युरकार्षीन् नमो नमः ॥ मन्युरकार्षीन् मन्युः करोति नाहं करोमि मन्युः कर्ता नाहं कर्ता मन्युः कारयिता नाहं कारयिता एष ते मन्यो मन्यवे स्वाहा
 
 इति मन्तौ पठित्वा “उत्सृष्टा वै वेदाः" इति छन्दांस्युत्सृज्य देवर्षिपितॄन्क्रमेणोद्वास्य जलसमीपे 
 
@@ -854,7 +894,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 
 > ॐ याज्ञिकीभ्यो देवताभ्यः स्वाहा ॥ (याज्ञिकीभ्यो देवताभ्य इदं॰) ॥ ॐ साँहितीभ्यो देवताभ्यः स्वाहा॥ (साँहितीभ्यो देवताभ्य इदं॰) ॥ ॐ वारुणीभ्यो देवताभ्यः स्वाहा ॥ (वारुणीभ्यो देवताभ्य इदं॰) ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ स्वाहा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/1/11_ashvamedhaH/12_ashvanAmavAchanAdyangamantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/1/11_ashvamedhaH/12_ashvanAmavAchanAdyangamantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ स्वाहा</summary>
 
 स्वा᳓हा स᳓र्वाभ्यो देव᳓ताभ्यः ।
@@ -869,8 +909,15 @@ title = "३१ उपाकर्मोत्सर्जने"
 सनिं᳓ +++(=दानरूपम्)+++ मेधा᳓म् अयासिषम् ६
 </div>
 
- (सदसस्पतय इदं॰) ॥ ॐ तत्सवितुर्वरेण्यंः प्रचोदयात्स्वाहा ॥ (सवित्र इदं॰)॥ ॐ ऋग्वेदायस्वाहा ॥ (ऋग्वेदायेदं॰) ॥ ॐ यजुर्वेदाय स्वाहा ॥ (यजुर्वेदायेदं॰) ॥ ॐ सामवेदाय स्वाहा ॥ (सामवेदायेदं॰)॥ अथर्ववेदाय स्वाहा ॥ (अथर्ववेदायेदं॰) ॥ ॐ अथर्वाङ्गिरोभ्यः स्वाहा ॥ (अथर्वाङ्गिरोभ्य इदं॰) ॥ ॐ इतिहासपुराणेभ्यः स्वाहा ॥ (इतिहासपुराणेभ्य इदं॰) ॥ ॐ सर्पदेवजनेभ्यः स्वाहा ॥ (सर्पदेवजनेभ्य इदं॰) ॥ ॐ सर्वभूतेभ्यः स्वाहा ॥ (सर्वभूतेभ्य इदं॰) ॥ 
-[[TODO: परिष्कार्यम्]]
+ (सदसस्पतय इदं॰) ॥
+
+> ॐ त᳓त् सवितु᳓र् व᳓रेण्यं ॰ प्रचोद᳓यात् स्वा᳓हा ॥
+
+(सवित्र इदं॰) ॥
+
+> ॐ ऋग्वेदाय स्वाहा ॥ (ऋग्वेदायेदं॰) ॥ ॐ यजुर्वेदाय स्वाहा ॥ (यजुर्वेदायेदं॰) ॥ ॐ सामवेदाय स्वाहा ॥ (सामवेदायेदं॰) ॥ ॐ अथर्ववेदाय स्वाहा ॥ (अथर्ववेदायेदं॰) ॥ ॐ अथर्वाङ्गिरोभ्यः स्वाहा ॥ (अथर्वाङ्गिरोभ्य इदं॰) ॥ ॐ इतिहासपुराणेभ्यः स्वाहा ॥ (इतिहासपुराणेभ्य इदं॰) ॥ ॐ सर्पदेवजनेभ्यः स्वाहा ॥ (सर्पदेवजनेभ्य इदं॰) ॥ ॐ सर्वभूतेभ्यः स्वाहा ॥
+
+(सर्वभूतेभ्य इदं॰) ॥
 
 इत्येकोनविंशत्याज्याहुतीर्हुत्वा दर्व्यां यज्ञोपवीतमवदानधर्मेणावदाय जुहोति[^१_७] - 
 
@@ -1196,7 +1243,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 
  ॥ १४ ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ सरस्वत्यभिनोनेषि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/4_upahomAdi/3">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/4_upahomAdi/3">
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ सरस्वत्यभिनोनेषि</summary>
 
 स᳓रस्वत्यभि᳓नोनेषि व᳓स्यः ।  
@@ -1249,8 +1296,9 @@ title = "३१ उपाकर्मोत्सर्जने"
 इद᳓न्नो हव्य᳓ङ्घृत᳓वत्सरस्वति ।
 </div>
 
- ॥ २० ॥ ॐ इदं ते हव्यं धृतवत्सरस्वति । सत्यवाचे प्रभरेमा हवीँषि । इमानि ते दुरिता सौभगानि । तेभिर्वयँ सुभगास स्याम स्वाहा ॥ २१ ॥ 
-[[TODO: परिष्कार्यम्]]
+ ॥ २० ॥
+
+> ॐ इदं᳓ ते हव्यं᳓ घृत᳓वत् सरस्वति । सत्यवा᳓चे प्र᳓भरेमा हवीँ᳓षि । इमा᳓नि ते दुरिता᳓ सौ᳓भगानि । ते᳓भिर् वयँ᳓ सुभ᳓गासस् स्याम स्वा᳓हा ॥ २१ ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/5_upahomAdi/8/15_yad_apsu_te.md">
 य᳓द् अप्सु᳓ ते सरस्वति ।  
@@ -1298,7 +1346,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 
  ॥२॥ ॐ यया देवा॰ अस्माकमुदितं कृधि स्वाहा ॥३॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^(?:विश्वास\-प्रस्तुतिः\ \-\ ०१\ श्रद्धां\ देवा)$" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/8_15-20_shraddhayA">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/8_15-20_shraddhayA">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ श्रद्धां देवा</summary>
 
 श्रद्धां᳓ देवा᳓ य᳓जमाना  
@@ -1308,10 +1356,11 @@ title = "३१ उपाकर्मोत्सर्जने"
 </details>
 </div>
 
-॥४॥ ॐ श्रद्धां प्रातर्ह॰ श्रद्धापयेह मा स्वाहा ॥५॥ ॐ श्रद्धा देवानधि॰ वर्धयामास स्वाहा ॥६॥
-[[TODO: परिष्कार्यम्]]
+ ॥४॥
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ श्रद्धया\ देवो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/3/03_1">
+> ॐ श्रद्धा᳓म् प्रात᳓र् ह॰ श्रद्धा᳓पयेह᳓ मा स्वा᳓हा ॥५॥ ॐ श्रद्धा᳓ देवा᳓न᳓धि॰ वर्धयामास स्वा᳓हा ॥६॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/3/03_1">
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ श्रद्धया देवो</summary>
 
 श्रद्ध᳓या᳓ देवो देवत्व᳓मश्नुते ।  
@@ -1319,7 +1368,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ सा\ नो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/3/03_2">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/3/03_2">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ सा नो</summary>
 
 सा᳓ नो जुषाणो᳓प यज्ञ᳓मा᳓गात् ।  
@@ -1329,7 +1378,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 
 ॥७॥
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ श्रद्धा\ देवी" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/3/03_2">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/3/03_2">
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ श्रद्धा देवी</summary>
 
 श्रद्धा᳓ देवी᳓ प्रथमजा᳓ ऋत᳓स्य ।  
@@ -1391,7 +1440,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 
 इति मेधासूक्तेन चेत्येवमष्टात्रिंशन्मंत्रेष्वाद्याभ्यां पक्वं हुत्वा इतरैः षट्त्रिंशन्मन्त्रैराज्याहुतीरुपहुत्य स्विष्टकृदादिहोमशेषं समाप्य कलशस्थां देवीं पुनः पूजयित्वा सम्प्रार्थ्य शिष्यमुदङ्मुखमुपवेश्य तस्मिन्देवीमावाह्य “आपो हि ष्ठा" इति तिसृभिः, “हिरण्यवर्णाः" इति चतसृभिः, “पवमानः सुवर्जनः" इत्येतेनानुवाकेन सरस्वत्यादिसूक्तत्रयेण च कलशोदकैस्तमभिषिच्य गन्धादिभिरलंकृत्य वनौषधिरसमिश्रं सम्पातमाज्यं “शिरो मे श्रीः" इत्यादिभिः “कामान् समर्धयन्तु" इत्यन्तैश्चतुर्वारमुक्तैः क्रमेण व्याहृतिचतुष्टययोजितैः स्वाहान्तैः प्राशयेत् -
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०८\ शिरो\ मे" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०८ शिरो मे</summary>
 
 शि᳓रो मे श्रीः᳓ ॥22॥  
@@ -1459,21 +1508,21 @@ title = "३१ उपाकर्मोत्सर्जने"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २०\ बाहू\ मे" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
 <details open><summary>विश्वास-प्रस्तुतिः - २० बाहू मे</summary>
 
 बाहू᳓ मे ब᳓लम् इन्द्रिय᳓म् ।  
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २१\ हस्तौ\ मे" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
 <details open><summary>विश्वास-प्रस्तुतिः - २१ हस्तौ मे</summary>
 
 ह᳓स्तौ मे क᳓र्म वीर्य᳙म् ।  
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २२\ आत्मा\ क्षत्रम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
 <details open><summary>विश्वास-प्रस्तुतिः - २२ आत्मा क्षत्रम्</summary>
 
 आत्मा᳓ क्षत्र᳓म् उ᳓रो म᳓म ।  
@@ -1495,7 +1544,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २५\ नाभिर्मे" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २५(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
 <details open><summary>विश्वास-प्रस्तुतिः - २५ नाभिर्मे</summary>
 
 ना᳓भिर्मे चित्तव्ँ᳓, विज्ञा᳓नम् पायु᳓र्, मे᳓ऽपचितिर् भस᳓त्+++(=जघनम्)+++ ।
@@ -1504,7 +1553,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 
 पायुर्मेपचितिर्भसत् ॥ आनन्दनन्दावाण्डौ मे ॥ भगः सौभाग्यं पसः ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २७\ जङ्घाभ्याम्पद्भ्यान्धर्मोऽस्मि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
 <details open><summary>विश्वास-प्रस्तुतिः - २७ जङ्घाभ्याम्पद्भ्यान्धर्मोऽस्मि</summary>
 
 ज᳓ङ्घाभ्याम्पद्भ्या᳓न्ध᳓र्मोऽस्मि ।  
@@ -1522,7 +1571,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 
 प्रत्यंगेषु प्रतितिष्ठाम्यात्मन् ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २९\ प्रति\ प्राणेषु" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २९(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
 <details open><summary>विश्वास-प्रस्तुतिः - २९ प्रति प्राणेषु</summary>
 
 प्र᳓ति प्राणे᳓षु प्र᳓तितिष्ठामि पुष्टे᳓ ।  
@@ -1541,7 +1590,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 +++(ततो मम नापराधः।)+++
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३०\ त्रया\ देवा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ३०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ३० त्रया देवा</summary>
 
 त्रया᳓ देवा᳓ ए᳓कादश ।  
@@ -1556,10 +1605,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 </details>
 </div>
 
-सत्यं यज्ञेन ॥ यज्ञो यजुर्भिः॥ यजूँषि सामभिः ॥ सामान्यृग्भिः ॥ 
-[[TODO: परिष्कार्यम्]]
-
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३१\ सत्यय्ँ\ यज्ञेन" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ३१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ३१ सत्यय्ँ यज्ञेन</summary>
 
 सत्यय्ँ᳓ यज्ञे᳓न ।  

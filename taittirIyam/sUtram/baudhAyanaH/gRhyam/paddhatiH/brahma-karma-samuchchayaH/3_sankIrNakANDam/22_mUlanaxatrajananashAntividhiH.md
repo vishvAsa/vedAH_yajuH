@@ -98,7 +98,7 @@ title = "२२ मूलनक्षत्रजननशान्तिवि�
 
 ततः सऋत्विगाचार्यःप्रधानकलशमन्वारभ्य वक्ष्यमाणमन्त्रान् जपेत् - रुद्रैकादशिनीं, शतायुधायेति पञ्चमन्त्रान्, आशुः शिशानः॰, कृणुष्व पाजः॰,ममाग्ने वर्चः॰,आपो हि ष्ठेति तिस्रः, हिरण्यवर्णा इति चतस्रः, पवमानः सुवर्जनः॰ इत्यनुवाकं, पुरुषसूक्तमुत्तरनारायणं च, चक्षुषो हे ते इति नवर्चं निर्ऋतिसूक्तं, 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ तिष्ठा\ हरी" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/7_ekAha-visheShAdi/13_indrastudyAge_grahANAM_puroruchaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/7_ekAha-visheShAdi/13_indrastudyAge_grahANAM_puroruchaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ तिष्ठा हरी</summary>
 
 ति᳓ष्ठा ह᳓री र᳓थ आ᳓ युज्य᳓माना याहि᳓ ।  
@@ -192,7 +192,7 @@ title = "२२ मूलनक्षत्रजननशान्तिवि�
 पूर्णा᳓ इन्द्र क्षुम᳓तो भो᳓जनस्य ।
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १०\ इमान्ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/7_ekAha-visheShAdi/13_indrastudyAge_grahANAM_puroruchaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/7_ekAha-visheShAdi/13_indrastudyAge_grahANAM_puroruchaH">
 <details open><summary>विश्वास-प्रस्तुतिः - १० इमान्ते</summary>
 
 इमा᳓न्ते धि᳓यम्प्र᳓ भरे महो᳓ मही᳓म् ।  

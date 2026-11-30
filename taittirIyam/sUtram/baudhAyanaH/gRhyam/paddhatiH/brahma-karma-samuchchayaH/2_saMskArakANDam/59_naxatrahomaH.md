@@ -149,8 +149,9 @@ title = "५९ नक्षत्रहोमः"
 
 इति ॥ एवमेव पाद्याऽर्घ्यादिभिरुपचारैर्यथोपपादमभ्यर्चयेत् ॥ ततः पत्नीपुत्रादिभिर्गृह्यैरन्वारब्धः अवदानधर्मेण पक्वस्यावदाय - 
 
-> ॐ सहस्राणि सहस्रशः॰ तन्मसो३ (इति पुरोनुवाक्यामनूच्य) 
-[[TODO: परिष्कार्यम्]]
+> ॐ सह᳓स्राणि सहस्रशः᳓ ॰ त᳓न्मसो३
+
+(इति पुरोनुवाक्याम् अनूच्य)
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/7/30_IshAnantvA.md">
 ई᳓शानन्त्वा भु᳓वनानामभिश्रि᳓यम् ।

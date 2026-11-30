@@ -186,7 +186,7 @@ title = "०४ अस्थि-सञ्चयनम्"
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/03_yama-sUktam/02_idan_ta_ekam.md">
 इद᳓न् त ए᳓कं पर᳓ ऊत ए᳓कन्  
 तृती᳓येन ज्यो᳓तिषा सं᳓विशस्व ।  
-[[सव्ँवे᳓शनस्|सव्ँ᳓वे᳓शनस्]] तनु᳓वै चा᳓रुर् एधि  
+सव्ँवे᳓शनस् तनु᳓वै चा᳓रुर् एधि  
 प्रियो᳓ देवा᳓नां परमे᳓ सध᳓स्थे ।
 </div>
 
@@ -346,7 +346,7 @@ title = "०४ अस्थि-सञ्चयनम्"
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/19_imaM_me.md">
 इमं᳓ मे गङ्गे यमुने सरस्वति  
-शु᳓तुद्रि स्तो᳓मँ **सचता** [[प᳓रुष्णि᳓या᳓|परुष्णिया᳓]] ।  
+शु᳓तुद्रि स्तो᳓मँ **सचता** प᳓रुष्णिया᳓ ।  
 असिक्निया᳓ मरुद्-वृधे वित᳓स्तया᳓  
 ऽऽर्जीकीये **श्रुणुह्या᳓** सुषो᳓मया ।
 </div>

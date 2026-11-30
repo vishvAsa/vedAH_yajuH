@@ -201,7 +201,7 @@ title = "०७ अङ्कुरार्पणविधिः"
 
 इत्यनुवाकेनाभिमन्त्र्य मथाक्रमं निवपति -
  
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०४\ ब्रह्म" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/08">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/08">
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ ब्रह्म</summary>
 
 ब्र᳓ह्म जज्ञान᳓म्प्रथम᳓म्पुर᳓स्ताद्वि᳓ सीमत᳓स्सुरु᳓चो वेन᳓ आवः ।  
@@ -270,7 +270,7 @@ title = "०७ अङ्कुरार्पणविधिः"
 
 इति द्वाभ्यां प्रतीच्याम् ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ सोमो\ धेनुं," url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/3_saumyAdi-sUktAni/01_somaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/3_saumyAdi-sUktAni/01_somaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ सोमो धेनुं,</summary>
 
 सो᳓मो धेनुं᳓, सो᳓मो अ᳓र्वन्तम् आशुं᳓  
@@ -280,7 +280,7 @@ title = "०७ अङ्कुरार्पणविधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १०\ आ\ प्यायस्व" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/07_loShTaxepAdikam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/07_loShTaxepAdikam">
 <details open><summary>विश्वास-प्रस्तुतिः - १० आ प्यायस्व</summary>
 
 आ᳓ प्यायस्व स᳓मेतु ते विश्व᳓तस्सोम वृ᳓ष्णियम् ।  

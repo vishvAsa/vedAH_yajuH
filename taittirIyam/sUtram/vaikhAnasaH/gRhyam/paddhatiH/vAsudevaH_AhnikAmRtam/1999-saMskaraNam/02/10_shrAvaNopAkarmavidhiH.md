@@ -23,19 +23,22 @@ title = "१० श्रावणोपाकर्मविधिः"
 [[170]]
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/01_adite-nu_manyasva.md">
+अ᳓दिते᳓ऽनु मन्यस्व। +++(इति दक्षिणतः, प्राचीनम्)+++
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/02_anumate-nu_manyasva.md">
+अ᳓नुमते᳓+++(=ऊनचन्द्रे पूर्णमासि)+++ ऽनु मन्यस्व। +++(इति पश्चिमाद् उदीचीनम्)+++
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/03_saras-vate-nu_manyasva.md">
+स᳓रस्-वते᳓+++(→छान्दसो गुणः)+++ ऽनु मन्यस्व। +++(इति उत्तरतः प्राचीनम्)+++
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/04_deva_savitaH.md">
+दे᳓व सवितः प्र᳓सुव। +++(इति प्रागारम्भं प्रदक्षिणं)+++
 </div>
 
- प्रजापतये काण्ड-ऋषये स्वाहा। (प्रजापतये काण्ड-ऋषय इदम्)। 
-[[TODO: परिष्कार्यम्]]
+> प्रजापतये काण्ड-ऋषये स्वाहा । (प्रजापतये काण्ड-ऋषय इदम्) ।
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/018/06_sadasaspatimadbhutaM_priyamindrasya.md">
 स᳓दसस्प᳓तिम् अ᳓द्भुतं  
@@ -45,7 +48,7 @@ title = "१० श्रावणोपाकर्मविधिः"
 
  (सदसस्पतय इदम्)। 
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०८\ प्रजापते\ न" url="/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/sarva-prastutiH/07_pAramAtmikopaniShat/06">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/sarva-prastutiH/07_pAramAtmikopaniShat/06">
 <details open><summary>विश्वास-प्रस्तुतिः - ०८ प्रजापते न</summary>
 
 प्र᳓जापते न᳓ त्वदेता᳓न्यन्यो᳓ वि᳓श्वा जाता᳓नि प᳓रिता᳓ बभूव ।  
@@ -93,8 +96,12 @@ title = "१० श्रावणोपाकर्मविधिः"
 
 पञ्च-समिधः हावयेत्, शिष्यः 
 
-> अग्ने व्रतपते प्राजापत्यव्रतं चरिष्यामि तच्छकेयं तन्मे राध्यतां तत्समृध्यतां तत्प्राजापत्यव्रतं बन्धयामि स्वाहा। (अग्नय इदम्) वायो व्रतपते........ बन्धयामि स्वाहा, (वायव इदम्), इन्द्र व्रतपते........ बन्धयामि स्वाहा, (इन्द्रायेदम्)। आदित्य व्रतपते............. बन्धयामि स्वाहा। (आदित्यायेदम्) व्रतानां व्रतपते........ बन्धयामि स्वाहा, (व्रतानां व्रतपतय इदम्)। ॐ भूस्वाहा, (प्रजापतय इदम्), 
-[[TODO: परिष्कार्यम्]]
+> अग्ने व्रतपते प्राजापत्य-व्रतं चरिष्यामि तच् छकेयं तन् मे राध्यतां तत् समृध्यतां तत् प्राजापत्य-व्रतं बन्धयामि स्वाहा । (अग्नय इदम्)  
+> वायो व्रतपते प्राजापत्य-व्रतं चरिष्यामि तच् छकेयं तन् मे राध्यतां तत् समृध्यतां तत् प्राजापत्य-व्रतं बन्धयामि स्वाहा । (वायव इदम्)  
+> इन्द्र व्रतपते प्राजापत्य-व्रतं चरिष्यामि तच् छकेयं तन् मे राध्यतां तत् समृध्यतां तत् प्राजापत्य-व्रतं बन्धयामि स्वाहा । (इन्द्रायेदम्)  
+> आदित्य व्रतपते प्राजापत्य-व्रतं चरिष्यामि तच् छकेयं तन् मे राध्यतां तत् समृध्यतां तत् प्राजापत्य-व्रतं बन्धयामि स्वाहा । (आदित्यायेदम्)  
+> व्रतानां व्रतपते प्राजापत्य-व्रतं चरिष्यामि तच् छकेयं तन् मे राध्यतां तत् समृध्यतां तत् प्राजापत्य-व्रतं बन्धयामि स्वाहा । (व्रतानां व्रतपतय इदम्)  
+> ॐ भूस् स्वाहा । (प्रजापतय इदम्) ।
 
 पूर्ववत् धातादि पञ्च-वारुणं मूल-होमं स्विष्टाकारं च हुत्वा, 
 

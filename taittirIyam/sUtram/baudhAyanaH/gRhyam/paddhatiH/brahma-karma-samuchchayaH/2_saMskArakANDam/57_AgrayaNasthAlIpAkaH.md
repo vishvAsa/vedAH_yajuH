@@ -43,7 +43,7 @@ title = "५७ आग्रयणस्थालीपाकः"
 
 ३ँ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ श्ञथद्वृत्रमुत" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/11_yAjyAnuvAkyAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/11_yAjyAnuvAkyAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ श्ञथद्वृत्रमुत</summary>
 
 श्ञ᳓थद्वृत्र᳓मुत᳓ सनोति वा᳓जमि᳓न्द्रा यो᳓ अग्नी᳓ स᳓हुरी सपर्या᳓त् ।  

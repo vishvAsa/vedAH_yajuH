@@ -232,7 +232,7 @@ title = "०९ प्रतिसरबन्धविधिः"
 वि᳓ष्णो देव त्व᳓म् परम᳓स्य वित्से
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ११\ विचक्रमे" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/4_upahomAdi/3">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ११(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/4_upahomAdi/3">
 <details open><summary>विश्वास-प्रस्तुतिः - ११ विचक्रमे</summary>
 
 वि᳓चक्रमे पृथिवी᳓मेष᳓ एता᳓म् ।  

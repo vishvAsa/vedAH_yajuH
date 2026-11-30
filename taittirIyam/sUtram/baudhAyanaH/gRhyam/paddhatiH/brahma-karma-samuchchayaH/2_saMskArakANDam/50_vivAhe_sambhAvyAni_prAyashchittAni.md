@@ -17,8 +17,7 @@ title = "५० विवाहे सम्भाव्यानि प्र�
 
 इति ॥ ॥ अथ यदि कन्योपसाद्यमाना वोह्यमाना वा रजस्वला स्यात्तामनुमन्त्रयते - 
 
-> पुमाँसौ मित्रावरुणौ पुमँसावश्विनावुभौ । पुमानिन्द्रश्च सूर्यश्च पुमाँसं वर्धयताम्
-[[TODO: परिष्कार्यम्]]
+> पुमाँसौ मित्रावरुणौ पुमाँसाव् अश्विनाव् उभौ । पुमान् इन्द्रश् च सूर्यश् च पुमाँसं वर्धयताम्
 
 इति ॥ (बो. गृ. शे. सू. ५.२) अथ विवाह्य कन्यारजस्वलाप्रायश्चित्तादिविधिं व्याख्यास्यामः -
 
@@ -248,7 +247,7 @@ title = "५० विवाहे सम्भाव्यानि प्र�
 >
 >> ॐ नमस्त ऋषे गद । 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ अव्यथायै\ त्वा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/7_ekAha-visheShAdi/16_rAjAbhiShekAnge_rathArohaNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/7_ekAha-visheShAdi/16_rAjAbhiShekAnge_rathArohaNam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ अव्यथायै त्वा</summary>
 
 अ᳓व्यथायै त्वा स्वधा᳓यै त्वा ॥55॥  
@@ -268,25 +267,46 @@ title = "५० विवाहे सम्भाव्यानि प्र�
 </div>
 
  (ऋषय इन्द्राय ब्रह्मण इदं॰) ॥ अथ समारोपयति - “अयं ते योनिर्ऋत्वियः" इति समिधि समारोप्य पूर्वाग्निमुपसमाधाय 'आजुह्वानः, उद्बुध्यस्वाग्ने' इति द्वाभ्यां समिधमाधाय सम्परिस्तीर्याऽज्यं विलाप्योत्पूय स्रुक्स्रुवं निष्टप्य सम्मृज्य स्रुचि चतुर्गृहीतं गृहीत्वा द्वयोर्भार्ययोरन्वारब्धयोर्यजमानो जुहोति - “ॐ यो ब्रह्मा ब्रह्मणः" इत्येतेन सूक्तेनैकैकं चतुर्गृहीतं गृहीत्वा जुहुयात् ॥ (ततो गृह्याग्निसाध्यानां कर्मणां तन्त्रेणानुष्ठानसिद्धिद्वारा श्रीपरमेश्वरप्रीत्यर्थ गृह्याग्निद्वयसंसर्गहोमं करिष्ये, बलवर्धनो नामाग्निः, पुरीष्याग्निर्देवता, चरुर्हविः, अग्निः स्विष्टकृत् इत्यादि सङ्कल्पपूर्वकमन्वाधाय) प्रसिद्धमाग्निमुखात्कृत्वा पक्वाज्जुहोति -
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^(?:विश्वास\-प्रस्तुतिः\ \-\ ०१\ समितँ|विश्वास\-प्रस्तुतिः\ \-\ ब्राह्मणम्)$" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^(?:विश्वास-प्रस्तुतिः - ०१(?:\s|$).*|विश्वास-प्रस्तुतिः - ब्राह्मणम्(?:\s|$).*)$" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ समितँ</summary>
+
+स᳓मितँ स᳓ङ्कल्पेथाँ स᳓म्प्रियौ रोचिष्णू᳓ सुमनस्य᳓मानौ ।  
+इ᳓षमू᳓र्जमभि᳓ सव्ँव᳓सानौ सव्ँ᳓वाम्म᳓नाँसि स᳓व्व्ँरता᳓ स᳓मु चित्ता᳓न्या᳓करम् ।  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ब्राह्मणम्</summary>
+
+अ᳓ग्ने पुरीष्याधिपा᳓ भवा त्व᳓न्नः ।  
+इ᳓षमू᳓र्जय्ँय᳓जमानाय धेहि ।
+</details>
 </div>
 
 स्वाहा
 >
 > इति ॥ (अग्नये पुरीष्यायेदं॰) ॥ अथ स्विष्टकृतमवदायान्तःपरिधौ निधायाज्याहुतीरुपजुहोति - 
 >
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ पुरीष्यस्त्वमग्ने" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ पुरीष्यस्त्वमग्ने</summary>
+
+पुरीष्य᳙स्त्व᳓मग्ने रयिमा᳓न्पुष्टिमाँ᳓ असि ।  
+शिवाᳵ᳓ कृत्वा᳓ दि᳓शस्स᳓र्वास्स्वाय्ँ᳓यो᳓निमिहा᳓सदः ।  
+</details>
 </div>
 
 (पुरीष्याग्नय इदं॰) ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/3_agniShToma-pashv-Adi/07_pashUpAkaraNam/02_bhavataM_nas.md">
++++(मथिताग्ने, आहवनीयाग्ने च!)+++  
+भ᳓वतं नस् स᳓-मनसौ  
+स᳓म्-ओकसाव्+++(=गृहौ)+++ अ-रेप᳓सौ+++(←रेपस्=दुष्ट)+++ ।     
+मा᳓ यज्ञँ᳓ हिँसिष्टम्  
+मा᳓ यज्ञ᳓पतिञ् +++(हे)+++ जातवेदसौ ।  
+शिवौ᳓ भवतम् अद्य᳓ नः ॥
 </div>
 
-(जातवेदोभ्यामिदं॰) ॥ 
-[[TODO: परिष्कार्यम्]]
+(जातवेदोभ्यामिदं॰) ॥
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०५\ मातेव" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०५(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ मातेव</summary>
 
 माते᳓व पुत्र᳓म्पृथिवी᳓ पुरीष्य᳙मग्निँ᳓ स्वे᳓ यो᳓नावभारुखा᳓ ।  
@@ -310,7 +330,7 @@ title = "५० विवाहे सम्भाव्यानि प्र�
 
  (निर्ऋतय इदं॰) ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ यत्ते\ देवी" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ यत्ते देवी</summary>
 
 य᳓त्ते देवी᳓ नि᳓रृतिरा बब᳓न्ध दा᳓म ग्रीवा᳓स्वविचर्त्य᳓म् ।  
@@ -327,7 +347,7 @@ title = "५० विवाहे सम्भाव्यानि प्र�
 
  (निर्ऋतय इदं॰) ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ असुन्वन्तमयजमानमिच्छ" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ असुन्वन्तमयजमानमिच्छ</summary>
 
 अ᳓सुन्वन्तम᳓यजमानमिच्छ स्तेन᳓स्येत्या᳓न्त᳓स्करस्या᳓न्वेषि ।  
@@ -344,7 +364,7 @@ title = "५० विवाहे सम्भाव्यानि प्र�
 
  (निर्ऋतय इदं॰) ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०८\ निवेशनस्सङ्गमनो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०८ निवेशनस्सङ्गमनो</summary>
 
 निवे᳓शनस्सङ्ग᳓मनो व᳓सूनाव्ँवि᳓श्वा रूपा᳓भि᳓ चष्टे᳓ [21] श᳓चीभिः ।  
@@ -361,7 +381,7 @@ title = "५० विवाहे सम्भाव्यानि प्र�
 
  (अग्नय इदं॰) ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०९\ निष्कृताहावमवटँ" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०९(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०९ निष्कृताहावमवटँ</summary>
 
 नि᳓ष्कृताहावमवटँ᳓ सुवरत्रँ᳓ सुषेचन᳓म् ।  
@@ -379,7 +399,7 @@ title = "५० विवाहे सम्भाव्यानि प्र�
 
  (अग्नय इदं॰) ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १०\ युनक्त\ सीरा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
 <details open><summary>विश्वास-प्रस्तुतिः - १० युनक्त सीरा</summary>
 
 युन᳓क्त सी᳓रा वि᳓ युगा᳓ तनोत कृते᳓ यो᳓नौ वपतेह᳓ [22]  बी᳓जम् ।  
@@ -389,7 +409,7 @@ title = "५० विवाहे सम्भाव्यानि प्र�
 
  (अग्नय इदं॰) ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ११\ लाङ्गलम्पवीरवँ" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ११(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
 <details open><summary>विश्वास-प्रस्तुतिः - ११ लाङ्गलम्पवीरवँ</summary>
 
 ला᳓ङ्गलम्प᳓वीरवँ सुशे᳓वँ सुमति᳓त्सरु ।  
@@ -400,7 +420,7 @@ title = "५० विवाहे सम्भाव्यानि प्र�
 
  (अग्नय इदं॰) ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १२\ शुनन्न\ फाला" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
 <details open><summary>विश्वास-प्रस्तुतिः - १२ शुनन्न फाला</summary>
 
 शुन᳓न्नᳶ फा᳓ला वि᳓ तुदन्तु भू᳓मिँ शुन᳓ङ्कीना᳓शा अभि᳓ यन्तु वाहा᳓न् ।  
@@ -410,7 +430,7 @@ title = "५० विवाहे सम्भाव्यानि प्र�
 
  (अग्नय इदं॰) ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १३\ कामङ्कामदुघे" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
 <details open><summary>विश्वास-प्रस्तुतिः - १३ कामङ्कामदुघे</summary>
 
 का᳓मङ्कामदुघे धुक्ष्व मित्रा᳓य व᳓रुणाय च ।  
@@ -420,7 +440,7 @@ title = "५० विवाहे सम्भाव्यानि प्र�
 
  (कामदुह इदं॰) ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १४\ घृतेन\ सीता" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
 <details open><summary>विश्वास-प्रस्तुतिः - १४ घृतेन सीता</summary>
 
 घृते᳓न सी᳓ता म᳓धुना स᳓मक्ता वि᳓श्वैर्देवै᳓र᳓नुमता मरु᳓द्भिः ।  

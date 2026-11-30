@@ -72,8 +72,15 @@ title = "१४ वृषोत्सर्गविधिः"
 पूषा᳓ वा᳓जँ सनोतु नः ।
 </div>
 
-३ शुक्रन्ते॰ रातिरस्तु स्याही
-[[TODO : परिष्कार्यम्]] 
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/1/11_chAturmAsyagatavaishvadevaparvaNi_vihita_yAjyAp">
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ शुक्रन्ते</summary>
+
+शुक्र᳓न्ते अन्य᳓द्यजत᳓न्ते अन्य᳓त् [44]  वि᳓षुरूपे अ᳓हनी द्यौ᳓रिवासि ।  
+वि᳓श्वा हि᳓ माया᳓ अ᳓वसि स्वधावो भद्रा᳓ ते पूषन्निह᳓ राति᳓रस्तु ।
+</details>
+</div>
+
+स्वाहा
 
 इति, पूष्ण इदं॰ ॥ स्विष्टकृतमयदायान्तः परिधौ निधायाऽऽज्याहुतीरुपजुहोति -
 
@@ -106,7 +113,7 @@ title = "१४ वृषोत्सर्गविधिः"
 
  ॥५॥ यूयं गायो॰ सभासु स्वाहा ॥६॥ प्रजावतीः॰ वृञ्ज्यात्स्वाहा ॥७॥ उपेदमुप॰ तव वीर्य स्वाहा ॥८॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ असौ\ यस्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ असौ यस्</summary>
 
 असौ᳓ य᳓स् ताम्रो᳓ अरुण᳓  
@@ -127,7 +134,7 @@ title = "१४ वृषोत्सर्गविधिः"
 
  ॥२॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ या\ ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ या ते</summary>
 
 या᳓ ते रुद्र **शिवा᳓ तनू᳓र्**  
@@ -139,7 +146,7 @@ title = "१४ वृषोत्सर्गविधिः"
 
  ॥३॥ यामिषुं॰ जगत्स्वाहा ।।४॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०४\ शिवेन\ वचसा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ शिवेन वचसा</summary>
 
 शिवे᳓न व᳓चसा त्वा  
@@ -151,7 +158,7 @@ title = "१४ वृषोत्सर्गविधिः"
 
  ॥ ५॥ अध्यवो॰ धान्यः स्वाहा ॥६॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ असौ\ यस्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ असौ यस्</summary>
 
 असौ᳓ य᳓स् ताम्रो᳓ अरुण᳓  
@@ -163,7 +170,7 @@ title = "१४ वृषोत्सर्गविधिः"
 
  ॥७॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ असौ\ योऽवसर्पति" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ असौ योऽवसर्पति</summary>
 
 असौ᳓ यो᳙ऽवस᳓र्पति  
@@ -177,7 +184,7 @@ title = "१४ वृषोत्सर्गविधिः"
 
  ॥८॥ नमो अस्तु॰ करन्नमस्स्वाहा ॥९॥ प्रमुञ्च॰ वप स्वाहा ॥१०॥ अवतत्य॰ भव स्वाहा ॥११॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ११\ विज्यन्\ धनु" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ११(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
 <details open><summary>विश्वास-प्रस्तुतिः - ११ विज्यन् धनु</summary>
 
 वि᳓-ज्यन् ध᳓नुᳵ कपर्दि᳓नो  
@@ -189,7 +196,7 @@ title = "१४ वृषोत्सर्गविधिः"
 
  ।।१२॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १२\ या\ ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
 <details open><summary>विश्वास-प्रस्तुतिः - १२ या ते</summary>
 
 या᳓ ते हेति᳓र् मीढुष्टम  
@@ -206,8 +213,19 @@ title = "१४ वृषोत्सर्गविधिः"
 उभा᳓भ्याम् उत᳓ ते न᳓मो बाहु᳓भ्यान् त᳓व ध᳓न्वने ।
 </div>
 
- ॥ १४ ॥ परि ते॰ धोहि तँ स्वाहा ॥१५॥
-[[TODO : परिष्कार्यम्]]
+ ॥ १४ ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/5_rudra-homa-mantrAH/01_namas_te_rudra">
+<details open><summary>विश्वास-प्रस्तुतिः - १३ परि ते</summary>
+
+**प᳓रि** ते ध᳓न्वनो हेति᳓र्  
+अस्मा᳓न् **वृणक्तु** विश्व᳓तः ।   
+अ᳓थो य᳓ इषुधि᳓स् त᳓वारे᳓  
+अस्म᳓त्+ **नि᳓ धेहि** त᳓म् ॥ [4]
+</details>
+</div>
+
+स्वाहा ॥१५॥
 
 इति ॥ स्विष्टकृदादि प्रागुत्तरपरिषेकात्कृत्वाऽग्रेणाऽग्निमर्कपर्णेषु हुतशेषं[^१] निदधाति । - 
 
@@ -222,8 +240,7 @@ title = "१४ वृषोत्सर्गविधिः"
 
 इति । उत्तरपरिषेकादि होमशेषं समाप्य रुद्रजपं कृत्वाऽध्वर्यवे गोमिथुनं दद्यात् ॥ अथ वृषभं प्रदक्षिणमग्निं पर्याणयति- 
 
-> इयं नार्युपब्रूतेऽग्नौ लाजानावपन्ती । दीर्घायुरस्तु मे पतिर्जीवातु शरदः शतम्
-[[TODO : परिष्कार्यम्]]
+> इय᳓न् ना᳓र्य् उ᳓पब्रूतेऽग्नौ लाजा᳓न् आवपन्ती᳓ । दीर्घा᳓युर् अस्तु मे प᳓तिर् जी᳓वातु शर᳓दश् शत᳓म्
 
 इति ॥ अथ वृषभं वत्सतरीश्चोतकेन 'आपो हि ष्ठादिभिः' स्नापयित्वा वस्त्रगन्धपुष्पादिभिरलङ्करोति -
 

@@ -84,7 +84,7 @@ title = "३९ कन्यादानम्"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ राजा\ त्वा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/05_prajApataye_puruSham">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/05_prajApataye_puruSham">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ राजा त्वा</summary>
 
 रा᳓जा त्वा व᳓रुणो नयतु  
@@ -165,7 +165,7 @@ title = "३९ कन्यादानम्"
 >
 > प्रजापतिः स्त्रियां यशः । मुष्कयोरदधात्सपम् । कामस्य तृप्तिमानन्दम् । तस्याग्ने भाजयेह मा । मोदः प्रमोदा आनन्दः । मुष्कयोर्निहितः सपः । सृत्वेव कामस्य तृप्याणि । दक्षिणानां प्रतिग्रहे । मनसश्चित्तमाकूतिम् । वाचस्सत्यमशीमहि । पशूनाँ रूपमन्नस्य ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १०\ मनसः\ कामम्" url="/vedAH_Rk/shAkalam/khilam/2/06_shrI-sUktam_hiraNya-varNAm/01_drAviDapAThaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १०(?:\s|$).*" url="/vedAH_Rk/shAkalam/khilam/2/06_shrI-sUktam_hiraNya-varNAm/01_drAviDapAThaH">
 <details open><summary>विश्वास-प्रस्तुतिः - १० मनसः कामम्</summary>
 
 मन॑सः॒ काम॒म् आकू॑तिं वा॒चः स॒त्यम् अ॑शीमहि।  
@@ -177,10 +177,13 @@ title = "३९ कन्यादानम्"
 प्रिया ॥ एवं भगस्य तृप्याणि ॥ यज्ञस्य काम्यः प्रियः ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/6_15-20_kanyA-daxiNA/14_dadAmIty_agnir.md">
++++(कन्यां)+++ **द᳓दामी᳓त्य्** अग्नि᳓र् **वदति** ।  
+त᳓थे᳓ति वायु᳓र् **आह** त᳓त् ।  
+ह᳓न्ते᳓ति सत्य᳓ञ् चन्द्र᳓माः ।  
+आदित्य᳓स् सत्य᳓म् ओ᳓म् इ᳓ति ।
 </div>
 
-आपस्तत्सत्यमाभरन् । यशो यज्ञस्य दक्षिणाम् ॥ प्रजा मे कामः समृध्यताम्
-[[TODO: परिष्कार्यम्]]
+> आ᳓पस् त᳓त् सत्य᳓म् आ᳓भरन् । य᳓शो यज्ञ᳓स्य द᳓क्षिणाम् ॥ प्रजा᳓ मे का᳓मस् स᳓मृद्ध्यताम्
 
 इत्युक्त्वा वरः स्वाञ्जलिस्थतण्डुलान् वधूशिरस्यावपेत् ॥ पुनः पूर्ववदञ्जलिं पूरयित्वैवमेव शान्तिरस्तु इत्यादि 
 

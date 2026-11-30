@@ -10,8 +10,7 @@ title = "०६ ब्रह्मचर्यम्"
 
 आज्येन 
 
-> पाहि नो अग्न एनसे पाहि नो विश्व वेदसे यज्ञं पाहि सर्वम्पाहि कामावकीर्णः, कामाभिद्रुग्धः, सम्मासिञ्चन्तु, समुद्रादूर्मिरिति चतुर्भिरूर्णां पते पाहि चतसृभिस्स्वाहेत्यतो देवा इदं विष्णुरिति 
-[[TODO: परिष्कार्यम्]]
+> पाहि नो अग्न एनसे, पाहि नो विश्व-वेदसे, यज्ञं पाहि, सर्वम् पाहि, कामावकीर्णः, कामाभिद्रुग्धः, सं मा सिञ्चन्तु, समुद्राद् ऊर्मिर् इति चतुर्भिर्, ऊर्जां पते पाहि चतसृभिस् स्वाहेत्य्, अतो देवा, इदं विष्णुर् इति
 
 जुहुयादिति।
 
@@ -24,15 +23,19 @@ title = "०६ ब्रह्मचर्यम्"
 सङ्कल्प्य। अप उपस्पृश्य। 
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/01_adite-nu_manyasva.md">
+अ᳓दिते᳓ऽनु मन्यस्व। +++(इति दक्षिणतः, प्राचीनम्)+++
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/02_anumate-nu_manyasva.md">
+अ᳓नुमते᳓+++(=ऊनचन्द्रे पूर्णमासि)+++ ऽनु मन्यस्व। +++(इति पश्चिमाद् उदीचीनम्)+++
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/03_saras-vate-nu_manyasva.md">
+स᳓रस्-वते᳓+++(→छान्दसो गुणः)+++ ऽनु मन्यस्व। +++(इति उत्तरतः प्राचीनम्)+++
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/04_deva_savitaH.md">
+दे᳓व सवितः प्र᳓सुव। +++(इति प्रागारम्भं प्रदक्षिणं)+++
 </div>
 
 आज्येन 
@@ -50,8 +53,33 @@ title = "०६ ब्रह्मचर्यम्"
 ये᳓भिस् सपित्वं᳓+++(=समानपानं)+++ पित᳓रो न **आ᳓यन्** ।
 </div>
 
- (समुद्रायेदम्।) अतो देवा.... दामभिस्स्वाहा। (विष्णव इदम्।) इदं विष्णुः, ..... सुरे स्वाहा। (विष्णव इदम्।) अदित्येन्वमग्ग्स्थाः .... प्रासावीः 
-[[TODO: परिष्कार्यम्]]
+(समुद्रायेदम् ।)
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/16_ato_devA.md">
+अ᳓तो देवा᳓ अवन्तु नो  
+य᳓तो वि᳓ष्णुर् विचक्रमे᳓  
+पृथिव्याः᳓ सप्त᳓ धा᳓मभिः
+</div>
+
+(विष्णव इदम् ।)
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/17_idaM_viShNurvi.md">
+इद᳓व्ँ वि᳓ष्णुर् +++(अग्नि-विद्युत्-सूर्यात्मना)+++ **वि᳓ चक्रमे**  
++++(पृथिव्याम् अन्तरिक्षे दिवि च)+++ त्रेधा᳓ **नि᳓ दधे** पद᳓म् ।  
++++(तैर् आधारैर् जगत्)+++ **स᳓म् ऊढम्** अस्य पाँसुरे᳓ +++(ले इति साम्नि, पांसुमति [पादे])+++ ॥
+</div>
+
+(विष्णव इदम् ।)
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/12_adite-nvama.NsthAH_anumate-nvama.NsthAH.md">
+अ᳓दिते᳓ऽन्वमँस्थाः। +++(इति दक्षिणतः, प्राचीनम्)+++ 
+
+अ᳓नुमते᳓ऽन्वमँस्थाः।  +++(इति पश्चिमाद् उदीचीनम्)+++
+
+स᳓रस्वते᳓ ऽन्वमँस्थाः।  +++(इति उत्तरतः प्राचीनम्)+++
+
+दे᳓व सवितः प्रा᳓सावीः।  +++(इति प्रागारम्भं प्रदक्षिणं)+++
+</div>
 
 इत्यवकीर्ण-प्रायश्चित्तं समाप्तम्। 
 
@@ -62,15 +90,19 @@ title = "०६ ब्रह्मचर्यम्"
 अप उपस्पृश्य। याथा हेति दक्षिणादि वेदिं प्रदक्षिणं परिमृज्य। “यथाहतत् आयुः” 
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/01_adite-nu_manyasva.md">
+अ᳓दिते᳓ऽनु मन्यस्व। +++(इति दक्षिणतः, प्राचीनम्)+++
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/02_anumate-nu_manyasva.md">
+अ᳓नुमते᳓+++(=ऊनचन्द्रे पूर्णमासि)+++ ऽनु मन्यस्व। +++(इति पश्चिमाद् उदीचीनम्)+++
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/03_saras-vate-nu_manyasva.md">
+स᳓रस्-वते᳓+++(→छान्दसो गुणः)+++ ऽनु मन्यस्व। +++(इति उत्तरतः प्राचीनम्)+++
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/04_deva_savitaH.md">
+दे᳓व सवितः प्र᳓सुव। +++(इति प्रागारम्भं प्रदक्षिणं)+++
 </div>
 
 अष्टाभिस् समिद्भिः व्याहृतिर् एषाते मेधाम्म अप्सरासामां मेथेत्यष्टौ जुहोति। 
@@ -81,7 +113,7 @@ title = "०६ ब्रह्मचर्यम्"
 भू᳓स् स्वा᳓हा, भु᳓वस् स्वा᳓हा, सु᳓वस् स्वा᳓होँ᳓ स्वा᳓हा ॥ (10)
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ भूर्\ भुवस्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/6_aiShTika-yAjamAnAdi/02_paridhyanumantraNAdi">
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/6_aiShTika-yAjamAnAdi/02_paridhyanumantraNAdi">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ भूर् भुवस्</summary>
 
 भू᳓र् भु᳓वस् सु᳓वः ।
@@ -96,8 +128,7 @@ title = "०६ ब्रह्मचर्यम्"
 त᳓याऽहं᳓ व᳓र्धमानो भूयासम्, आप्या᳓यमानश्च स्वा᳓हा ।
 </div>
 
-समिध्य स्वचाचप्यायस्व वर्धताञ्च ते यज्ञपतिराचप्यायताम्। वर्धिषीमहिचवयमाचप्यायसिषीमहि स्वाहा। (अग्नय इदम्।) 
-[[TODO: परिष्कार्यम्]]
+> समिध्यस्व चाप्यायस्व वर्धताञ्च ते यज्ञपतिर् आप्यायताम् । वर्धिषीमहि च वयम् आ च प्यासिषीमहि स्वाहा । (अग्नय इदम् ।)
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/06_medhAM_ma.md">
 मेधां᳓ म इ᳓न्द्रो **ददातु**  
@@ -126,16 +157,26 @@ title = "०६ ब्रह्मचर्यम्"
 
 )
 
-> यथाहतत्.... आयुः। 
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/7/15_ashvamedha-yAjyAnuvAkyAH_mRgAram_agner_manve/103_yathA_ha.md">
+य᳓था ह त᳓द् वसवो गौर्य᳙ञ् चित् +++(गाम्)+++  
+पदि᳓ षिता᳓म्+++(=बद्धां)+++ **अ᳓मुञ्चता** यजत्राः ।   
+एवा᳓ त्व᳓म् अस्म᳓त् **प्र᳓ मुञ्चा** व्यँ᳓हᳶ  
+**प्रा᳓तार्य्** अग्ने, **प्रतरा᳓न्** न आ᳓युः ॥ [39]
+</div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/12_adite-nvama.NsthAH_anumate-nvama.NsthAH.md">
-</div> 
-[[TODO: परिष्कार्यम्]]
+अ᳓दिते᳓ऽन्वमँस्थाः। +++(इति दक्षिणतः, प्राचीनम्)+++ 
+
+अ᳓नुमते᳓ऽन्वमँस्थाः।  +++(इति पश्चिमाद् उदीचीनम्)+++
+
+स᳓रस्वते᳓ ऽन्वमँस्थाः।  +++(इति उत्तरतः प्राचीनम्)+++
+
+दे᳓व सवितः प्रा᳓सावीः।  +++(इति प्रागारम्भं प्रदक्षिणं)+++
+</div>
 
 "भूतिस्मे"ति भस्म गृहीत्वा। 
 
-> भूतिस्माते.... भूतिः।
-[[TODO: परिष्कार्यम्]]
+> भूतिस्मा ते लभते नित्यँ सर्व-यज्ञ-कृतं भवेत्, अग्नि-मारुतयोर् भूतिः ।
 
 [[137]]
  
@@ -145,8 +186,72 @@ title = "०६ ब्रह्मचर्यम्"
 
 "यत्ते अग्ने तेजस् तेने"त्यग्निं, "उद्ययं तमसमि"त्यादित्यञ् चोपतिष्ठेत। 
 
-> "यत्ते अग्ने.... दधातु।" "उद्वयं..... मनसापुनातु।” कामो.... षीत्।” 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः$" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/5/03_viShNvatikramAH/yat_te_agne.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+य᳓त्ते अग्ने ते᳓जस् ते᳓नाह᳓न् तेजस्वी᳓ भूयासम्  ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+य᳓त्ते अग्ने व᳓र्चस् ते᳓नाहव्ँ᳓ वचस्वी᳓ भूयासम्  ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+य᳓त्ते अग्ने ह᳓रस् ते᳓नाहँ᳓ हरस्वी᳓ भूयासम् ॥
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः$" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/3/01_atigrAhyamantrAH/mayi_medhAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+म᳓यि मेधा᳓म् म᳓यि प्रजा᳓म्,  
+म᳓य्य् अग्नि᳓स् ते᳓जो दधातु ।  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+म᳓यि मेधा᳓म् म᳓यि प्रजा᳓म्,  
+म᳓यी᳓न्द्र इन्द्रिय᳓न् दधातु ।  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+म᳓यि मेधा᳓म् म᳓यि प्रजा᳓म्,  
+म᳓यि सू᳓र्यो भ्रा᳓जो दधातु  ॥ [2]  
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/050/10_udvayaM_tamasaspari.md">
+उ᳓द् वयं᳓ त᳓मसस् प᳓रि  
+ज्यो᳓तिष् **प᳓श्यन्त** उ᳓त्तरम् ।  
+देवं᳓ देवत्रा᳓ सू᳓र्यम्  
+**अ᳓गन्म** ज्यो᳓तिर् उत्तम᳓म् +++(←"उत्तमशश्वत्तमौ सर्वत्र" इत्य् अन्तोदात्तः)+++ ॥
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/050/01_udu_tyaM.md">
+उ᳓दु त्यं᳓ **जात᳓वेदसं**  
+देवं᳓ **वहन्ति केत᳓वः**+++(→रश्मयः)+++ ।  
+दृशे᳓ वि᳓श्वाय सू᳓र्यम् ॥
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_05/12_tachchaxurdevahitam_purastAchChukramuchcharat.md">
++++(सूर्यस्)+++ त᳓च् च᳓क्षुर् देव᳓+++(नि)+++हितं पुर᳓स्ताच् छुक्र᳓+++(द्ध)+++म् उच्च᳓रत् -  
+प᳓श्येम शर᳓दश् शतं᳓  
+जी᳓वेम शर᳓दश् शतं᳓  
+न᳓न्दाम शर᳓दश् शतं᳓  
+मो᳓दाम शर᳓दश् शतं᳓  
+भ᳓वाम शर᳓दश् शतँ᳓  
+शृण᳓वाम शर᳓दश् शतं᳓  
+प्र᳓ब्रवाम शर᳓दश् शत᳓म्  
+अ᳓जीताः स्याम शर᳓दश् शतं᳓  
+ज्यो᳓क्+++(=दीर्घकालं)+++ च सू᳓र्यन् दृशे᳓ ।
+</div>
+
+> य उदगान् महतोऽर्णवाद् विभ्राजमानस् सरिरस्य मध्यात् । स मा वृषभो लोहिताक्षस् सूर्यो विपश्चिन् मनसा पुनातु ।
+
+> कामोऽकार्षीन् मन्युर् अकार्षीन् नमो नमः ।
 
 अभिवाद्य भगवतो बलेनेति। सात्विक-त्यागञ् च कृत्वा। 
 

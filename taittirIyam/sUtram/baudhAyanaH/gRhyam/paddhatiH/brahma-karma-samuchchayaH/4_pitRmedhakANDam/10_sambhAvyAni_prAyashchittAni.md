@@ -269,7 +269,7 @@ title = "१० सम्भाव्यानि प्रायश्चित
 
 ब्रह्मण इदं॰ ॥ अग्निर्द्विहोता। स भर्ता । 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ स\ मे" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ स मे</summary>
 
 स᳓ मे **ददातु** प्रजां᳓ पशू᳓न् पु᳓ष्टिय्ँ य᳓शः ।
@@ -376,7 +376,7 @@ title = "१० सम्भाव्यानि प्रायश्चित
 
 चन्द्रमस इदं॰ ।। अन्नँ सप्तहोता । 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २६\ स\ प्राणस्य" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
 <details open><summary>विश्वास-प्रस्तुतिः - २६ स प्राणस्य</summary>
 
 स᳓ प्राण᳓स्य प्राणः᳓ ।
@@ -425,7 +425,7 @@ title = "१० सम्भाव्यानि प्रायश्चित
 
 आदित्यायेदं॰ । प्रजापतिर्दशहोता। 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३८\ स\ इदँ" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ३८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/07_brAhmaNa_ekahotA">
 <details open><summary>विश्वास-प्रस्तुतिः - ३८ स इदँ</summary>
 
 स᳓ इदँ᳓ स᳓र्वम् ।

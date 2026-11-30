@@ -58,7 +58,7 @@ title = "१६ पुंसवनम्"
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_11/04_prajApate_tanvam.md">
 प्र᳓जापते तन्वं᳙ मे **जुषस्व**  
 त्व᳓ष्टर् देवे᳓भिस् सह᳓ साम᳓+++(न= सममान)+++ इन्द्र ।  
-वि᳓श्वैर् देवै᳓ राति᳓भिस् सँ᳓ र᳓राणः  
+वि᳓श्वैर् देवै᳓ राति᳓भिस् सँ र᳓राणः  
 पुँसां᳓ बहूनां᳓ मात᳓रस् स्याम ।+++(र४)+++
 </div>
 

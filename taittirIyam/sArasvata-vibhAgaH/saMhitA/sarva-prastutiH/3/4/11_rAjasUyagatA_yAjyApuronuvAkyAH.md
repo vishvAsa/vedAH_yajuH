@@ -1720,8 +1720,8 @@ yāti ← √yā- 1 (root)
 - च
 - हिरण्य᳓येन
 - सविता᳓
-- र᳓थे (*TS*-5/36, *RV*-48/393, *TB*-2/36, *TK*-1/3, *AV*-15/57, *SB-M*-0/50, *SB-K*-4/53, *VS-M*-2/16, *VS-K*-2/12, *KS*-2/12)
-- अना᳓ (*TS*-0/34, *RV*-5/11, *TB*-4/18, *AV*-1/36, *SB-M*-3/147, *SB-K*-4/135, *VS-M*-0/1, *VS-K*-0/1, *KS*-1/6)
+- र᳓थेन
+- आ᳓
 - देवः᳓
 - याति
 - भु᳓वना (*TS*-6/45, *RV*-37/181, *TB*-4/36, *TK*-0/6, *AV*-13/78, *SB-M*-1/31, *SB-K*-3/29, *VS-M*-3/45, *VS-K*-3/42, *KS*-3/19)
@@ -2706,7 +2706,7 @@ highest, for our aid.
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS-3.4.11)
+(Non-differing pada-s from the almost identical AV-20.70.17)
 
 - ए᳓न्द्र (*MS*-1, *TS*-1, *TB*-1)
 - सानसि᳓म्

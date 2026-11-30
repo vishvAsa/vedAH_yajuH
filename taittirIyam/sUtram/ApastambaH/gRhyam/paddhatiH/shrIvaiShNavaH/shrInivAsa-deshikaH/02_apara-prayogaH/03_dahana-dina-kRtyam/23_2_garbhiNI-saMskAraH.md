@@ -115,7 +115,7 @@ See pg 186
 </details>
 </div>
 
-(सँयासाय इदन्नमम) ।
+(संयासाय इदन्न मम) ।
 
 <div class="js_include" detailsPattern="विश्वास-प्रस्तुतिः - ०५(?:\s|$).*" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/4_somAbhiShavAdi/36_sruvAhutayaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ उद्यासाय स्वाहा</summary>

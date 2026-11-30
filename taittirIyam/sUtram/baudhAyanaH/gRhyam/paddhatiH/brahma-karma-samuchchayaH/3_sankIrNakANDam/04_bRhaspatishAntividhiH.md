@@ -154,8 +154,8 @@ title = "०४ बृहस्पतिशान्तिविधिः"
 ता᳓ न आ᳓पश् शँ᳓ स्योना᳓ **भवन्तु** ।
 </div>
 
-मधुश्चुत: शुचयो या: पावकास्ता आपो यासु राजा वरुणो यासु सोमो विश्वे देवा यासूर्जं मर्दन्ति । वैश्वानरो यास्वग्निः प्रविष्टस्ता आपो॰
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/049/04_yAsu_rAjA.md">
+</div>
 
 इति चतसृभिः ॥
 

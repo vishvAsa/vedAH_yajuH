@@ -1356,7 +1356,8 @@ May I fall into no sin whatsoever;
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/04/90_sakRdAchChinnaM_barhir.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 rising up again, may \[the plants\] become abundant.  
@@ -1390,6 +1391,7 @@ grandfathers and great-grandfathers, together with their followers.
 अथ शाखापवित्रस्य क्रियमाणस्यानुमन्त्रणार्थौ द्वौ मन्त्रौ ।
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

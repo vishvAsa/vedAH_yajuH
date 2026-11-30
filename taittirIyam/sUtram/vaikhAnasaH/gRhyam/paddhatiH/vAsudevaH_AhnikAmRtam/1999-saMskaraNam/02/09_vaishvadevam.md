@@ -32,8 +32,7 @@ title = "०९ वैश्वदेवम्"
 >
 > अप उपस्पृश्य। परिस्तीर्य यथा हतदित्यादि। "अदि तेनुमन्यस्व..... प्रसुव" इति परिषिच्य। वैश्वदेवार्थं गृहीतं शुद्धम् ओदनं चतुर्धा विभज्य अभिघार्य तत्-तद्-भागे अङ्गुष्टानामिकामध्यमैर् अक्ष-मात्रम् अवदाय जुहुयात्। अग्नेर् उत्तरे "अग्नये स्वाहा" (अग्नय इदम्), दक्षिणे "सोमाय स्वाहा" (सोमायेदम्) चक्षुषी बुध्वामध्यमास्यमिति बुध्वा तत्र व्याहृतिः "भूस् स्वाहा" (अग्नय इदम्) "भुवस् स्वाहा", (वायव इदम्) "सुवस् स्वाहा" (सूर्यायेदम्), "ॐ भूर् भुवस् सुवस् स्वाहा" (प्रजापतय इदम्), "विश्वेभ्यो देवेभ्यस् स्वाहा", (विश्वेभ्यो देवेभ्य इदम्), "धन्वन्तरये स्वाहा", (धन्वन्तरय इदम्), "कुह्वै स्वाहा", (कुह्वा इदम्), "अनुमत्यै स्वाहा", (अनुमत्या इदम्), द्या"यावापृथिवीभ्याँ स्वाहा", (द्यावापृथिवीभ्याम् इदम्), "भूस्वाहा...." (प्रजापतय इदम्), "इमाम्मे अग्न" इति चरुं सेध्मं जुहुयात्। 
 >
-> इमाम्मे अग्ने मनसाच्छिन्नां यावाचायाच मेहृदि अयं बृहस्पतिर्देवाश्छन्दाश्छिदन्तु राजसा मनसा प्रजापतये स्वाहा,(प्रजापतय इदम्।)
-[[TODO: परिष्कार्यम्]]
+> इमाम् मे अग्ने मनसाऽच्छिन्नां या वाचा या च मे हृदि अयं बृहस्पतिर् देवाश् छन्दाश् छिदन्तु राजसा मनसा प्रजापतये स्वाहा, (प्रजापतय इदम् ।)
 >
 > पुनर् हविरेव, "अग्निहोत्राय स्वाहा", (अग्निहोत्रायेदम्) "वैश्वदेव-यज्ञाय स्वाहा", (वैश्वदेव-यज्ञायेदम्), "ब्रह्म-यज्ञाय स्वाहा", (ब्रह्म-यज्ञायेदम्) "देव-यज्ञाय स्वाहा", (देवयज्ञायेदम्), "भूत-यज्ञाय स्वाहा", (भूत-यज्ञायेदम्), "मनुष्य-यज्ञाय स्वाहा", (मनुष्य-यज्ञायेदम्), "पितृ-यज्ञाय स्वधा नमस् स्वाहा", (पितृयज्ञायेदम्), अप उपस्पृश्य, 
 
@@ -54,10 +53,88 @@ title = "०९ वैश्वदेवम्"
 
 इति बलिं निक्षिप्य, 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ भूर्\ भुवस्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/6_aiShTika-yAjamAnAdi/02_paridhyanumantraNAdi">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/6_aiShTika-yAjamAnAdi/02_paridhyanumantraNAdi">
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ भूर् भुवस्</summary>
+
+भू᳓र् भु᳓वस् सु᳓वः ।
+</details>
 </div>
 
-अदितेन्वमग्ग्स्थाः; प्रासावीः, भूतिस्माते......... आदित्यस् सोमो नमः आपोहिष्ठा, यत्ते अग्ने उद्वयं तमसः। 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/12_adite-nvama.NsthAH_anumate-nvama.NsthAH.md">
+अ᳓दिते᳓ऽन्वमँस्थाः। +++(इति दक्षिणतः, प्राचीनम्)+++ 
+
+अ᳓नुमते᳓ऽन्वमँस्थाः।  +++(इति पश्चिमाद् उदीचीनम्)+++
+
+स᳓रस्वते᳓ ऽन्वमँस्थाः।  +++(इति उत्तरतः प्राचीनम्)+++
+
+दे᳓व सवितः प्रा᳓सावीः।  +++(इति प्रागारम्भं प्रदक्षिणं)+++
+</div>
+
+> भूतिस्मा ते लभते नित्यँ सर्व-यज्ञ-कृतं भवेत्, अग्नि-मारुतयोर् भूतिः ।
+
+> आदित्यस् सोमो नमः ।
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/01_Apo_hi.md">
+आ᳓पो हि᳓ ष्ठा᳓ मयो-भु᳓वस्  
+ता᳓ न ऊर्जे᳓+++(जाः)+++ दधातन ।  
+महे᳓ र᳓णाय+++(=रमणीयाय)+++ च᳓क्षसे+++(=दर्शनाय)+++ ॥
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/02_yo_vaH.md">
+यो᳓ वः शिव᳓तमो र᳓सस्  
+त᳓स्य भाजयतेह᳓ नः ।  
+उशती᳓र्+++(=कामयमाना)+++ इव मात᳓रः ॥
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/03_tasmA_araM.md">
++++(रसाय)+++ त᳓स्मा अ᳓रं+++(=शीघ्रम्)+++ **गमाम** वो  
+य᳓स्य +++(प्रभावेण)+++ **क्ष᳓याय**+++(=निवासाय)+++ **जि᳓न्वथ**+++(=प्रीणयथ)+++ ।  
+आ᳓पो +++(प्रजा)+++ **जन᳓यथा** च नः ॥  
++++(`चादिषु` च इति न स्वर-निघातः। )+++
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः$" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/5/03_viShNvatikramAH/yat_te_agne.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+य᳓त्ते अग्ने ते᳓जस् ते᳓नाह᳓न् तेजस्वी᳓ भूयासम्  ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+य᳓त्ते अग्ने व᳓र्चस् ते᳓नाहव्ँ᳓ वचस्वी᳓ भूयासम्  ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+य᳓त्ते अग्ने ह᳓रस् ते᳓नाहँ᳓ हरस्वी᳓ भूयासम् ॥
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः$" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/3/01_atigrAhyamantrAH/mayi_medhAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+म᳓यि मेधा᳓म् म᳓यि प्रजा᳓म्,  
+म᳓य्य् अग्नि᳓स् ते᳓जो दधातु ।  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+म᳓यि मेधा᳓म् म᳓यि प्रजा᳓म्,  
+म᳓यी᳓न्द्र इन्द्रिय᳓न् दधातु ।  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+म᳓यि मेधा᳓म् म᳓यि प्रजा᳓म्,  
+म᳓यि सू᳓र्यो भ्रा᳓जो दधातु  ॥ [2]  
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/050/10_udvayaM_tamasaspari.md">
+उ᳓द् वयं᳓ त᳓मसस् प᳓रि  
+ज्यो᳓तिष् **प᳓श्यन्त** उ᳓त्तरम् ।  
+देवं᳓ देवत्रा᳓ सू᳓र्यम्  
+**अ᳓गन्म** ज्यो᳓तिर् उत्तम᳓म् +++(←"उत्तमशश्वत्तमौ सर्वत्र" इत्य् अन्तोदात्तः)+++ ॥
+</div>
 
 पूर्वोक्तवद् उपस्थानं कुर्यात्। नित्यं सायं प्रातः पत्नी वा भूष्णु-कामा-बलिं हरेत् पादौ प्रक्षाल्याचम्य, मनुष्य-यज्ञेन यक्ष्ये। वैश्वदेव-काले प्राप्त-अतिथीन् शक्त्या तर्पयेत्। वैश्वानरो ह्येषभवति। "हरिः ॐ" इति वैश्वदेव-विधिस् समाप्तः। 

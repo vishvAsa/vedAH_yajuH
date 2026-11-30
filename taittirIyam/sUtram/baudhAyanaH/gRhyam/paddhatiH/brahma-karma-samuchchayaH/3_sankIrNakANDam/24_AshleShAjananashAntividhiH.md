@@ -175,7 +175,7 @@ title = "२४ आश्लेषाजननशान्तिविधिः"
 
  ॥ २ ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १९\ बृहस्पति" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १९(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
 <details open><summary>विश्वास-प्रस्तुतिः - १९ बृहस्पति</summary>
 
 बृ᳓हस्प᳓तिᳶ प्रथम᳓ञ्जा᳓यमानः ।  
@@ -187,7 +187,7 @@ title = "२४ आश्लेषाजननशान्तिविधिः"
 
  ॥ ३ ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २०\ बृहस्पतिस्समजयद्वसूनि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
 <details open><summary>विश्वास-प्रस्तुतिः - २० बृहस्पतिस्समजयद्वसूनि</summary>
 
 बृ᳓हस्प᳓तिस्स᳓मजयद्व᳓सूनि ।  
@@ -322,7 +322,7 @@ title = "२४ आश्लेषाजननशान्तिविधिः"
 
  ॥ ११ ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०४\ ये" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/16_pitRyajnayAjyAnuvAkyAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/16_pitRyajnayAjyAnuvAkyAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ ये</summary>
 
 ये᳓ अग्निष्वात्ता᳓ ये᳓ऽनग्निष्वात्ताः ॥75॥  
@@ -368,7 +368,7 @@ title = "२४ आश्लेषाजननशान्तिविधिः"
 
  ॥ १६ ॥
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ ये" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/16_pitRyajnayAjyAnuvAkyAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/16_pitRyajnayAjyAnuvAkyAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ ये</summary>
 
 ये᳓ तातृपु᳓र्देवत्रा᳓ जे᳓हमानाः ।  

@@ -1208,8 +1208,8 @@ at the evening is the finishing of that sacrifice (Brahma-Yajna), begun in the m
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/02_svAdhyAya-brAhmaNAdi/namo_brahmaNe.md">
+<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>त्रिभुवनः</summary>
 
 4\. Salutation to Brahman, may salutation be for the fire, salutation to the earth, salutation to the plants, salutation to the Vac, salutation to the Vacaspati; I make salutation to Visnu, the great one (1).
@@ -1224,6 +1224,7 @@ at the evening is the finishing of that sacrifice (Brahma-Yajna), begun in the m
 अध्ययनान्ते नमो ब्रह्मण इति पूर्वोक्तामृचं परिधानीयां परि समापनीयां त्रिरन्वाह । आदावपीति केचित्, 'त्रिः प्रथमामन्वाह त्रिरुत्तमाम्' इति न्यायात् ॥
 </details>
 </details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 

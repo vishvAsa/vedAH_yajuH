@@ -44,7 +44,7 @@ title = "६० अश्वत्थसंस्कारः"
 
 इति भूमौ प्रादेशं कुर्यात् ॥ यथोक्तमण्डपाऽकरणे साधारणमण्डपे प्राग्द्वारे-अमन्त्रकं चूतपल्लवतोरणं दक्षिणे-प्लक्षपल्लवतोरणं, पश्चिमे-वटपल्लवतोरणं, उत्तरे-अशोकपल्लवतोरणञ्च बध्वा, तथैव प्रागादि चतुर्द्वारेषु-श्वेत-कृष्ण-हरित-रक्तपताका, अश्वत्थशिरसि महान्तं चित्रध्वजं च बध्नीयात् । अथ प्रागादिद्वारचतुष्टये वेदादिक्रमेण द्वौद्बावेकमेकं वा ब्राह्मणं जपार्थं वृत्वाऽश्वत्थस्य तैलहरिद्रारोपणादि लौकिकं कुर्यात् ॥ ततः आग्नेय्यां पृथक्स्थाण्डिले-राक्षोघ्नहोमं विधाय, ईशान्यां प्रधानकुण्डे स्थण्डिलोल्लेखनाद्यग्निं प्रतिष्ठाप्य, सग्रहमखस्य वास्तुहोमस्यान्वाधानं कृत्वा, ग्रहवेद्यां-ग्रहान्सम्पूज्य, तदुत्तरे अष्टदलपद्मे-वास्तोष्पतिं, वास्तुमण्डले-ब्रह्मादि त्रिपञ्चाशद्देवता आवाह्य सम्पूजयेत् ॥ ततो ग्रहवास्तुहोमान्ते पृथगग्नौ कूष्माण्डहोमं कृत्वा, ततः पृथग्घव्यवाहसंज्ञकेऽग्नावग्नेः षोडशसंस्कारसिद्धये प्रत्येकं चतुर्व्याहृतिभिराज्यं हुत्वा, तस्मात्कुण्डात् “अग्निनाग्निः॰" इत्यग्निमुद्धृत्य व्याहृत्या स्वे स्वे कुण्डे निक्षिपेयुः ॥ मुख्याचार्यः स्वर्णसूच्याऽश्वत्थे लक्ष्मीनारायणौ लिखेत् । अश्वत्थोपरि चित्रध्वजं पताकाञ्च बध्वा विधिवत्सर्वौषधि कलशं प्रतिष्ठाप्य, तेन “या ओषधीः॰” इति स्नापयित्वा, पिष्टकेन भूषयित्वा, 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ वनस्पते\ शतवल्शो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/05_yUpachChedanam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/05_yUpachChedanam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ वनस्पते शतवल्शो</summary>
 
 व᳓नस्पते शत᳓वल्शो वि᳓ रोह ।
@@ -58,7 +58,7 @@ title = "६० अश्वत्थसंस्कारः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ यन्\ त्वाऽयँ" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/05_yUpachChedanam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/05_yUpachChedanam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ यन् त्वाऽयँ</summary>
 
 +++(तादृशस् त्वं)+++ य᳓न् त्वाऽयँ᳓ स्व᳓धितिस् ते᳓तिजानᳶ प्रणिना᳓य महते᳓ सौ᳓भगाय ।

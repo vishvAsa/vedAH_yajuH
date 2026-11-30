@@ -13,9 +13,8 @@ source_url = "https://www.ebharatisampat.in/readbook3.php?bookid=ODY0MDE3MDQ4NTk
 +++
 [[बोधायन-पूर्वप्रयोगदर्शः	Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=ODY0MDE3MDQ4NTkzOTE3&pageno=MjI0MjQyNjk5NTk=)]]
 
-\[
 
-
+[[TODO: परिष्कार्यम्]]
 
 
 
@@ -5555,29 +5554,6 @@ source_url = "https://www.ebharatisampat.in/readbook3.php?bookid=ODY0MDE3MDQ4NTk
 इत्यं कनक सभापतिपूर्वप्रयोगादर्शग्रन्थः समाप्तः \।\।
 
     इति शुभम्॥ श्रीकृष्णार्पणमस्तु॥
-
-
-
-
-
-
-
-
-
-
-\]
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 

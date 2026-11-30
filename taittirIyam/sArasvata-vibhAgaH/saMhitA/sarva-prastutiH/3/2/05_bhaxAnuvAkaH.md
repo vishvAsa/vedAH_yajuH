@@ -1207,7 +1207,8 @@ Wir tranken Soma, wurden nun unsterblich, erlangten Glanz und fanden auf die Gö
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/2/05_bhaxAnuvAkaH/07_yan_ma.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Whatever fault has been mine,  
@@ -1245,6 +1246,7 @@ Agni hath put that right, all-knower, he who belongeth to all men;
 तत्पुनः आहाः आहरतु । छान्दसे लिङि सिचि वृद्धौ 'बहुलं छन्दसि' इतीडभावे हल्ङ्यादिसंयोगान्तलोपौ ॥
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1269,7 +1271,8 @@ Agni hath put that right, all-knower, he who belongeth to all men;
 
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/2/05_bhaxAnuvAkaH/08_punar_agnish.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Agni hath given back the eye,  
@@ -1294,6 +1297,7 @@ Replace my eye within its sockets.
 पुनः मह्यं अग्निश्चक्षुरदात् ददातु । स एव लुङ्' 'गातिस्थ' इति सिचो लुक् । इन्द्रश्च बृहस्पतिश्च पुनश्चक्षुरदादित्येव । बृहस्पतेस्सुडुदात्तत्वे उक्ते । हे अश्विना अश्विनौ युवं युवामपि पुनर्मे चक्षुर्दर्शनसामर्थ्यं अक्ष्योः अक्ष्णोः आधत्तं स्थापयतम् । 'ई द्विवचने' इतीकारः, स चोदात्तः, तेन 'उदात्तयणः' इति विभक्तेरुदात्तत्वम् ॥
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

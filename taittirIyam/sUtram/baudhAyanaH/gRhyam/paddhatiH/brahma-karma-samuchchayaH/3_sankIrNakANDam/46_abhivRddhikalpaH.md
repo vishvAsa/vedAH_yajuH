@@ -29,7 +29,7 @@ title = "४६ अभिवृद्धिकल्पः"
 
 इति द्वाभ्यां पक्वं हुत्वा स्विष्टकृतमवदायान्तःपरिधौ निधायान्वाधानोक्तक्रमेणोपहुत्य स्विष्टकृदादि प्रागुत्तरपरिषेकात्कृत्वाग्रेणाग्निं पुष्करपर्णेषु - 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०८\ यत्\ पर्यपश्यत्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/2_gavAm-ayanAdi/01_AdhAnamantrAH_pUrvaprapAThakasheShabhUtAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/2_gavAm-ayanAdi/01_AdhAnamantrAH_pUrvaprapAThakasheShabhUtAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०८ यत् पर्यपश्यत्</summary>
 
 य᳓त् पर्य᳓पश्यत् सरिर᳓स्य म᳓ध्ये ।  

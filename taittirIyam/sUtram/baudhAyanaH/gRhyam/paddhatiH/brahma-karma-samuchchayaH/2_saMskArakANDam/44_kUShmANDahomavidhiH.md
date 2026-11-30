@@ -33,7 +33,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
 इति शान्तिं पठित्वा - 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ यद्देवा\ \(1/14\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ यद्देवा (1/14 व्यत्यस्त-स्वराः)</summary>
 
 य᳓द्देवा देवहे᳓ळनन्दे᳓वासश्चकृमा᳓ वय᳓म् ।  
@@ -43,7 +43,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (देवेभ्य आदित्येभ्य इदं॰) ॥१॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ देवा\ जीवनकाम्या" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ देवा जीवनकाम्या</summary>
 
 दे᳓वा जीवनकाम्या᳓ य᳓द्वाचा᳓ऽनृतमूदिम᳓ ।  
@@ -53,7 +53,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (विश्वेभ्यो देवेभ्य इदं॰) ॥२॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ ऋतेन" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ ऋतेन</summary>
 
 ऋते᳓न द्यावापृथिवी ऋते᳓न त्वँ᳓ सरस्वति ।  
@@ -63,7 +63,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (द्यावापृथिवीभ्याँ सरस्वत्या इदं॰) ॥३॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०४\ इन्द्राग्नी" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ इन्द्राग्नी</summary>
 
 इन्द्राग्नी᳓ मित्रा᳓व᳓रुणौ सो᳓मो धाता᳓ बृ᳓हस्प᳓तिः ।  
@@ -73,7 +73,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (इन्द्राग्निभ्यां मित्रावरुणाभ्याँ सोमाय धात्रे बृहस्पतय इदं॰) ॥४॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०५\ सजातशँसादुत" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०५(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ सजातशँसादुत</summary>
 
 सजातशँसा᳓दुत᳓ जामिशँसा᳓ज्ज्या᳓यसश्शँ᳓सादुत᳓ वा क᳓नीयसः ।  
@@ -83,7 +83,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (जातवेदस इदं॰) ॥५॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ यद्वाचा\ यन्मनसा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ यद्वाचा यन्मनसा</summary>
 
 य᳓द्वाचा᳓ य᳓न्म᳓नसा बाहु᳓भ्याम् ऊरु᳓भ्याम्  
@@ -95,7 +95,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (अग्नये गार्हपत्यायेदं॰) ॥६॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ येन\ त्रितो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ येन त्रितो</summary>
 
 ये᳓न त्रितो᳓ अर्णवा᳓न्निर्बभू᳓व ये᳓न सू᳓र्यन्त᳓मसो निर्मुमो᳓च ।  
@@ -105,7 +105,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (ज्योतिष इदं॰) ॥७॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०८\ यत्कुसीदमप्रतीत्तम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०८ यत्कुसीदमप्रतीत्तम्</summary>
 
 य᳓त्कु᳓सीदम᳓प्रतीत्तं म᳓येह᳓ ये᳓न यम᳓स्य निधि᳓ना च᳓रामि ।  
@@ -210,7 +210,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (अग्नीवरुणाभ्यामिदं॰) ॥१९॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २२\ स\ त्वन्नो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/5/12_kAmayeShTiyAjyApuronuvAkyAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/5/12_kAmayeShTiyAjyApuronuvAkyAH">
 <details open><summary>विश्वास-प्रस्तुतिः - २२ स त्वन्नो</summary>
 
 स᳓ त्व᳓न्नो अग्नेऽवमो᳓ भवोती᳓ ने᳓दिष्ठो अस्या᳓ उष᳓सो व्यु᳙ष्टौ  ।  
@@ -220,17 +220,17 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (अग्नीवरुणाभ्यामिदं॰) ॥२०॥ ॐ त्वमग्ने अयास्य॰ धेहि भेषजँ स्वाहा ॥ (अयसेऽग्नय इदं॰) ॥२१॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १५\ यददीव्यन्नृणमहम्\ \(1/18\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १५(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - १५ यददीव्यन्नृणमहम् (1/18 व्यत्यस्त-स्वराः)</summary>
 
 य᳓द᳓दीव्यन्नृण᳓महं᳓ बभू᳓वा᳓दित्सन्वा सञ्जग᳓र ज᳓नेभ्यः ।  
-अग्नि᳓र्मा त᳓स्मादि᳓न्द्रश्च [[सव्ँ|सव्ँ᳓]] विदानौ᳓ प्र᳓मुञ्चताम् ॥
+अग्नि᳓र्मा त᳓स्मादि᳓न्द्रश्च सव्ँ-विदानौ᳓ प्र᳓मुञ्चताम् ॥
 </details>
 </div>
 
  (अग्नय इन्द्रायेदं॰) ॥२२॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १६\ यद्धस्ताभ्याञ्चकर" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - १६ यद्धस्ताभ्याञ्चकर</summary>
 
 य᳓द्ध᳓स्ताभ्याञ्चक᳓र कि᳓ल्बिषाण्यक्षा᳓णाव्ँ वग्नु᳓मुपजि᳓घ्नमानः ।  
@@ -240,7 +240,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (उग्रंपश्यायै राष्ट्रभृतेऽप्सरोभ्यामिदं॰) ॥२३॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १७\ उग्रम्पश्ये\ \(1/17\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - १७ उग्रम्पश्ये (1/17 व्यत्यस्त-स्वराः)</summary>
 
 उ᳓ग्रंपश्ये रा᳓ष्ट्रभृत्कि᳓ल्बिषाणि य᳓दक्ष᳓वृत्तम᳓नुदत्तमेत᳓त् ।  
@@ -250,7 +250,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (उग्रंपश्यायै राष्ट्रभृते यमायेदं॰) ॥२४॥ ॐ अवते हेडो॰ कृतानि स्वाहा ॥ (वरुणायेदं॰) ॥२५॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०८\ उदुत्तमव्ँवरुण" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/01_AsandyAmukhAgnisthApanam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/01_AsandyAmukhAgnisthApanam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०८ उदुत्तमव्ँवरुण</summary>
 
 उ᳓दुत्तमव्ँ᳓वरुण पा᳓शमस्म᳓द᳓वाधम᳓म् [3] वि᳓ मध्यमँ᳓ श्रथाय ।  
@@ -301,7 +301,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (अग्नीवरुणाभ्यामिदं॰) ॥३०॥ ॐ सङ्कुसुको विकुसुको निर्ऋथो यश्च निस्स्वनः । ते येऽस्मद्यश्ममागसो दूराइदूरमचीचतँ स्वाहा ॥ (सङ्कसुकाय विकुसुकाय निर्ऋथाय निस्स्वनायेदं॰) ॥३१॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २०\ निर्यक्ष्ममचीचते\ \(1/14\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - २० निर्यक्ष्ममचीचते (1/14 व्यत्यस्त-स्वराः)</summary>
 
 [[नि᳓र्यक्ष्ममचीचते|नि᳓र्य᳓क्ष्ममचीचते]] कृत्या᳓न्नि᳓रृतिञ्च ।  
@@ -311,7 +311,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (कृत्यायै निर्ऋतय इदं॰) ॥३२॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २१\ दुश्शँसानुशँसाभ्याङ्घणेनानुघणेन" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - २१ दुश्शँसानुशँसाभ्याङ्घणेनानुघणेन</summary>
 
 दुश्शँसानुशँसा᳓भ्याङ्घणे᳓नानुघणे᳓न च ।  
@@ -321,7 +321,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (दुश्शँसायाऽनुशँसाय घणायाऽनुघणायेदं॰)॥३३॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २२\ सव्ँ\ वर्चसा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - २२ सव्ँ वर्चसा</summary>
 
 सव्ँ᳓ व᳓र्चसा प᳓यसा स᳓न्तनू᳓भिर᳓गन्महि म᳓नसा सँ᳓ शिवे᳓न ।  
@@ -331,7 +331,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (त्वष्ट्र इदं॰) ॥३४॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ आयुष्टे\ विश्वतो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/14_kAmyeShTiyAjyApuronuvAkyAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/14_kAmyeShTiyAjyApuronuvAkyAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ आयुष्टे विश्वतो</summary>
 
 आ᳓युष्टे विश्व᳓तो दधद्  
@@ -350,8 +350,18 @@ title = "४४ कूष्माण्डहोमविधिः"
 पिते᳓व पुत्र᳓म् अभि᳓ **र᳓क्ष᳓ता᳓द् इम᳓म्** ॥
 </div>
 
- (आयुर्देऽग्नय इदं॰) ॥३६॥ ॐ इममग्न॰ जरैदष्टियथासत्स्वाहा ॥ (अग्नये वरुणायाऽदितये विश्वेभ्यो देवेभ्य इदं॰) ॥३७॥ 
-[[TODO: परिष्कार्यम्]]
+ (आयुर्देऽग्नय इदं॰) ॥३६॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २५(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<details open><summary>विश्वास-प्रस्तुतिः - २५ इममग्न आयुषे</summary>
+
+इम᳓मग्न आ᳓युषे व᳓र्चसे कृधि तिग्म᳓मो᳓जो वरुण सँ᳓शिशाधि ।  
+माते᳓वास्मा अदिते श᳓र्म यच्छ  
+वि᳓श्वे देवा ज᳓रदष्टिर्य᳓था᳓ऽसत् ॥
+</details>
+</div>
+
+स्वाहा ॥ (अग्नये वरुणायाऽदितये विश्वेभ्यो देवेभ्य इदं॰) ॥३७॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/066/19_agna_AyUMShi.md">
 अ᳓ग्न आ᳓यूंषि **पवस**  
@@ -377,7 +387,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (अग्नये पवमानायेदं॰) ॥४०॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २६\ अग्ने" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - २६ अग्ने</summary>
 
 अ᳓ग्ने जाता᳓न्प्र᳓णुदा नस्सप᳓त्नान्प्र᳓त्य᳓जाता- ञ्जातवेदो नुदस्व ।  
@@ -387,7 +397,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (अग्नये जातवेदस इदं॰) ॥४१॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ सहसा\ जातान्प्र" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/3/12_panchamachitau_asapatnAdyeShTakopadhAnam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/3/12_panchamachitau_asapatnAdyeShTakopadhAnam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ सहसा जातान्प्र</summary>
 
 स᳓हसा जाता᳓न्प्र᳓ णुदा नस्सप᳓त्नान्प्र᳓त्य᳓जाताञ्जातवेदो नुदस्व ।  
@@ -397,7 +407,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (अग्नये जातवेदस इदं॰) ॥४२॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २८\ अग्ने\ यो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - २८ अग्ने यो</summary>
 
 अ᳓ग्ने यो᳓ नोऽभि᳓तो ज᳓नो वृ᳓को वा᳓रो जि᳓घाँसति ।  
@@ -407,7 +417,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (अग्नये वृत्रघ्न इदं॰) ॥४३॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २९\ अग्ने\ यो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २९(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - २९ अग्ने यो</summary>
 
 अ᳓ग्ने यो᳓ नोऽभिदा᳓सति समानो᳓ य᳓श्च नि᳓ष्ट्यः ।  
@@ -417,7 +427,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (अग्नय इदं॰) ॥४४॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३०\ यो\ नश्शपादशपतो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ३०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ३० यो नश्शपादशपतो</summary>
 
 यो᳓ नश्श᳓पाद᳓शपतो य᳓श्च नश्श᳓पतश्श᳓पात् ।  
@@ -427,7 +437,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (उषसे निम्रुच इदं॰) ॥४५॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३१\ यो\ नस्सपत्नो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ३१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ३१ यो नस्सपत्नो</summary>
 
 यो᳓ नस्सप᳓त्नो यो᳓ र᳓णो म᳓र्तोऽभिदा᳓सति देवाः ।  
@@ -437,7 +447,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (देवेभ्य इदं॰) ॥४६॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३२\ यो\ मान्द्वेष्टि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ३२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ३२ यो मान्द्वेष्टि</summary>
 
 यो᳓ मा᳓न्द्वे᳓ष्टि जातवेदो य᳓ञ्चाह᳓न्द्वे᳓ष्मि य᳓श्च मा᳓म् ।  
@@ -447,7 +457,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (जातवेदसेऽग्नय इदं॰) ॥४७॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३३\ यो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ३३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ३३ यो</summary>
 
 यो᳓ अस्म᳓भ्यमरातीया᳓द्य᳓श्च नो द्वे᳓षते ज᳓नः ।  
@@ -457,7 +467,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (अग्नय इदं॰) ॥४८॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०९\ सँशितम्मे" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/1/10_agnidhAraNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०९(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/1/10_agnidhAraNam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०९ सँशितम्मे</summary>
 
 सँ᳓शितम्मे ब्र᳓ह्म सँ᳓शितव्ँ᳓वी᳓र्यम्ब᳓लम् ।  
@@ -467,7 +477,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (ब्रह्मण इदं॰) ॥४९॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३५\ उदेषां\ बाहू" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ३५(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ३५ उदेषां बाहू</summary>
 
 उ᳓देषां बाहू᳓ अतिरमु᳓द्व᳓र्चो अ᳓थो ब᳓लम् ।  
@@ -477,7 +487,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (ब्रह्मण इदं॰) ॥५०॥
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३६\ पुनर्मनः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ३६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ३६ पुनर्मनः</summary>
 
 पु᳓नर्म᳓नः पु᳓नरा᳓युर्म आ᳓गात्पु᳓नश्च᳓क्षुः पु᳓नः श्रो᳓त्रम्म आ᳓गात्पु᳓नः प्राणः᳓ पु᳓नरा᳓धीतं म आ᳓गात् ।  
@@ -536,7 +546,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (अभ्यावर्तिनेऽग्नय इदं॰) ॥५६॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ अग्ने" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/01_AsandyAmukhAgnisthApanam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/01_AsandyAmukhAgnisthApanam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ अग्ने</summary>
 
 अ᳓ग्ने [2]  अङ्गिरश्शत᳓न्ते सन्त्वावृ᳓तस्सह᳓स्रन्त उपावृ᳓तः ।  
@@ -554,7 +564,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
  (अभ्यावर्तिनेऽग्नय इदं॰) ॥५८॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ सह\ रय्या" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/01_AsandyAmukhAgnisthApanam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/01_AsandyAmukhAgnisthApanam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ सह रय्या</summary>
 
 सह᳓ रय्या᳓ नि᳓ वर्तस्वा᳓ग्ने पि᳓न्वस्व धा᳓रया ।  
@@ -566,7 +576,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 
 ततश्चतस्रो व्याहृतीर्हुत्वा समित्पाणिर्यजमानायतनेऽवस्थाय - 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३७\ वैश्वानराय\ \(1/18\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ३७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ३७ वैश्वानराय (1/18 व्यत्यस्त-स्वराः)</summary>
 
 वैश्वानरा᳓य प्र᳓तिवेदयामो य᳓दीनृणँ᳓ सङ्गरो᳓ देव᳓तासु ।  
@@ -574,7 +584,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३८\ वैश्वानरः\ \(1/18\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ३८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ३८ वैश्वानरः (1/18 व्यत्यस्त-स्वराः)</summary>
 
 वैश्वानरः᳓ [[प᳓वयान्नः|पवयान्नः]] पवि᳓त्रैर्य᳓त्सङ्गर᳓मभिधा᳓वाम्याशा᳓म् ।  
@@ -582,7 +592,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३९\ अमी\ ये" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ३९(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ३९ अमी ये</summary>
 
 अमी᳓ ये᳓ सुभ᳓गे दिवि᳓ विचृ᳓तौ ना᳓म ता᳓रके ।  
@@ -590,7 +600,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ४०\ विजिहीर्ष्व" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ४०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ४० विजिहीर्ष्व</summary>
 
 वि᳓जिहीर्ष्व लोका᳓न्कृधि बन्धा᳓न्मुञ्चासि ब᳓द्धकम् ।  
@@ -598,7 +608,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ४१\ स" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ४१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ४१ स</summary>
 
 स᳓ प्रजान᳓न्प्र᳓तिगृभ्णीत विद्वा᳓न्प्रजा᳓पतिः प्रथमजा᳓ ऋत᳓स्य ।  
@@ -606,7 +616,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ४२\ ततन्तन्तुमन्वेके" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ४२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ४२ ततन्तन्तुमन्वेके (1/21 व्यत्यस्त-स्वराः)</summary>
 
 तत᳓न्त᳓न्तुम᳓न्वे᳓के अ᳓नु स᳓ञ्चरन्ति ये᳓षान्दत्तं᳓ पि᳓त्र्यमा᳓यनवत् ।  
@@ -614,7 +624,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ४३\ आरभेथामनु\ \(1/21\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ४३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ४३ आरभेथामनु (1/21 व्यत्यस्त-स्वराः)</summary>
 
 आ᳓रभेथाम᳓नु सँ᳓रभेथाँ समानं᳓ प᳓न्थामवथो घृते᳓न ।  
@@ -622,7 +632,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ४४\ यदन्तरिक्षम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ४४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ४४ यदन्तरिक्षम्</summary>
 
 य᳓दन्त᳓रिक्षं पृथिवी᳓मुत᳓ द्याय्ँ᳓य᳓न्मात᳓रं पित᳓रव्ँ वा जिहिँसिम᳓ ।  
@@ -630,7 +640,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ४५\ भूमिर्माताऽदितिर्नो\ \(2/21\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ४५(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ४५ भूमिर्माताऽदितिर्नो (2/21 व्यत्यस्त-स्वराः)</summary>
 
 भू᳓मिर्माता᳓ऽदितिर्नो जनि᳓त्रं भ्रा᳓तान्त᳓रिक्षमभि᳓शस्त [[एनः|ए᳓नः]] ।  
@@ -638,7 +648,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ४६\ यत्र" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ४६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ४६ यत्र</summary>
 
 य᳓त्र सुहा᳓र्दस्सुकृ᳓तो म᳓दन्ते विहा᳓य रो᳓गन्तन्वा᳓ १ँ᳓ स्वा᳓याम् ।  
@@ -646,7 +656,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ४७\ यदन्नमद्म्यनृतेन" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ४७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ४७ यदन्नमद्म्यनृतेन</summary>
 
 य᳓द᳓न्नम᳓द्म्य᳓नृतेन देवा दास्य᳓न्न᳓दास्यन्नुत᳓ वा करिष्य᳓न् ।  
@@ -654,7 +664,7 @@ title = "४४ कूष्माण्डहोमविधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ४८\ यदन्नमद्मि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ४८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ४८ यदन्नमद्मि</summary>
 
 य᳓द᳓न्नम᳓द्मि बहुधा᳓ वि᳓रूपव्ँ वा᳓सो हि᳓रण्यमुत᳓ गा᳓मजा᳓म᳓विम् ।  
@@ -664,8 +674,15 @@ title = "४४ कूष्माण्डहोमविधिः"
 
 इति द्वादशर्चेन सूक्तेनोपस्थाय उपविश्य - 
 
-> न्मया मनसा वाचा कृतमेनः कदाचन । सर्वस्मात्तस्मान्मेळितो मोग्धि त्वँ हि वेत्थं यथातथँ स्वाहा ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ४९(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ४९ यन्मे मनसा (6/16 व्यत्यस्त-स्वराः)</summary>
+
+य᳓न्मे म᳓नसा वाचा᳓ कृत᳓मे᳓नः कदा᳓चन᳓ ।  
+स᳓र्वस्मान्मेळितो᳓ मोग्धि त्वँ᳓ हि᳓ वे᳓त्थ यथातथ᳓म् । 9 ।
+</details>
+</div>
+
+स्वाहा ॥
 
 (अग्नये वैश्वानरायेदं॰) ॥ ततस्विष्टकृत्प्रभृति उत्तरपरिषेकात्प्राक्कृत्वाऽग्रेणाऽग्निमश्वत्थपर्णेषु हुतशेषं निदधाति - 'ॐ त᳓त् सवितु᳓र् व᳓रेण्यम् ॰' इति ॥ उत्तरपरिषेकादि होमशेषं समापयेत् ॥ ॥ इति कूष्माण्डहोमः ॥ अशक्तौ - अपूर्वविधिना आज्यं संस्कृत्य कूष्माण्डहोमोपस्थानवरदानानि कुर्यात् ॥
 
@@ -761,8 +778,27 @@ title = "४४ कूष्माण्डहोमविधिः"
 
 इति ॥ (अग्नये स्विष्टकृत इदं॰) ॥ उपरिष्टात्स्रुवाहुतिं हुत्वा मेक्षणमग्नौ प्रहृत्य संक्षाळननिनयनादि प्रागुत्तरपरिषेकात्कृत्वा वधूमूर्ध्नि हिरण्यमंतर्धायाज्यशेषेण सँस्रावं जुहोति - 
 
-> ॐ भूः स्वाहा ॥ (अग्नय इदं॰) ॥ भुवः स्वाहा ॥ (वायव इदं॰) ॥ सुवः स्वाहा ॥ (सूर्यायेदं॰) ॥ भूर्भुवः सुवः स्वाहा ॥ (प्रजापतय इदं॰) ॥ ॐ ओँ स्वाहा[^१_१] ॥ (ब्रह्मण इदं॰) ॥ 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantraH/yajuH/sarva-prastutiH/vyAhRti-homAH_4.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+
+(ओं᳓) भू᳓स् स्वा᳓हा ॥
+(अग्न᳓य +इदं᳓ न᳓ म᳓म)
+
+(ओं᳓) भु᳓वस् स्वा᳓हा ॥
+(वाय᳓व +इदं᳓ न᳓ म᳓म)
+
+(ओं᳓) सु᳓वस् स्वा᳓हा ॥  
+(सू᳓र्याय +इदं᳓ न᳓ म᳓म)
+
+(ओं) भू᳓र् भु᳓वस् सु᳓व स्स्वा᳓हा ॥  
+(प्रजा᳓पतय +इदं᳓ न᳓ म᳓म)  
+</details>
+</div>
+
+> ॐ ओँ स्वाहा[^१_१] ॥
+
+(ब्रह्मण इदं॰) ॥
 
 [^१_१]: 
 
@@ -781,12 +817,11 @@ title = "४४ कूष्माण्डहोमविधिः"
 
 इति संकल्प्याग्निं परिषिच्य 
 
-> ॐ अग्ने व्रतपत उपयमनं व्रतमचारिषं तदशकं तन्मे राधि स्वाहा ॥ वायो व्रतपते॰ ॥ आदित्य व्रतपते॰ ॥ व्रतानां व्रतपत उपयमनं व्रतमचारिषं तदशकं तन्मे राधि स्वाहा
-[[TODO: परिष्कार्यम्]]
+> ॐ अग्ने व्रतपत उपयमनं व्रतमचारिषं तद् अशकं तन् मे राधि स्वाहा ॥ वायो व्रतपते॰ ॥ आदित्य व्रतपते॰ ॥ व्रतानां व्रतपत उपयमनं व्रतमचारिषं तद् अशकं तन् मे राधि स्वाहा
 
 इति चतस्रो घृतान्वक्ताः समिधोऽभ्याधाय पुनः परिषिंचेत् ॥ केवलं मत्रान्वा जपेत् ॥ अथैनं शय्यांतर्हितमौदुंबरं दंडमुत्थापयति -
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १२\ ऊर्ज\ पृथिव्या" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/2_gavAm-ayanAdi/01_AdhAnamantrAH_pUrvaprapAThakasheShabhUtAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/1/2_gavAm-ayanAdi/01_AdhAnamantrAH_pUrvaprapAThakasheShabhUtAH">
 <details open><summary>विश्वास-प्रस्तुतिः - १२ ऊर्ज पृथिव्या</summary>
 
 ऊर्जᳶ᳓ पृथिव्या᳓ अ᳓ध्यु᳓त्थितो ऽसि ।  
@@ -863,18 +898,15 @@ title = "४४ कूष्माण्डहोमविधिः"
 
 इति सङ्कल्प्य गणपतिं सम्पूज्योदुम्बरतरुमीशान्यमारभ्य प्रदक्षिणं परिसमूह्यासनाद्युपचारैरभ्यर्च्य प्रदक्षिणं गंधैरनुलिंपति -
 
-> यथा त्वं वनस्पत ऊर्जाभ्युत्थितः शतवल्शो विरोहस्येवमहं पुत्रैश्च पशुभिश्च सहस्रवल्शा विवयँ रुहेम 
-[[TODO: परिष्कार्यम्]]
+> यथा त्वं वनस्पत ऊर्जाऽभ्युत्थितः शतवल्शो विरोहस्य् एवम् अहं पुत्रैश् च पशुभिश्च सहस्रवल्शा वि वयँ रुहेम
 
 इति ॥ सुमनोभिः प्रच्छादयति -
 
-> यथा त्वं वनस्पते फलवानस्येवमंह पुत्रैश्च पशुभिश्च फलवान् भवानि
-[[TODO: परिष्कार्यम्]]
+> यथा त्वं वनस्पते फलवान् अस्य् एवम् अहं पुत्रैश् च पशुभिश्च फलवान् भवानि
 
 इति ॥ त्रिवृतान्नेन बलिमुपहरति - (भक्ष्यं भोज्यं च पेयं चेत्येतत्समुदितं त्रिवृत) 
 
-> ऊर्जस्वान्पयस्वान्पयसा पिन्वमानोऽस्मान्वनस्पते पयसाभ्याववृत्स्व
-[[TODO: परिष्कार्यम्]]
+> ऊर्जस्वान् पयस्वान् पयसा पिन्वमानोऽस्मान् वनस्पते पयसाऽभ्याववृत्स्व
 
 इति ॥ अथ ब्राह्मणान्संपूज्य “उदुंबरः प्रीयताम्" इति पुण्याहं वाचयित्वा [^१_२]अथाचारादुदुम्बरमूलेऽष्टदलपद्मं विलिख्य तत्र हरिद्राकुंकुमोदकपूर्णं कलशं निधाय 
 

@@ -27,15 +27,75 @@ title = "३९ यमलकल्पः"
 इति बलिं दत्वाऽप आचम्याऽऽचार्यं सम्पूज्य गोमिथुनं दद्यात् ॥ अथाऽऽचार्यो देवयजनोल्लेखनाद्यग्निं प्रतिष्ठाप्य, प्राणानायम्य यजमानस्य भार्याया॰ यमलजननशान्तिहोमं | | करिष्ये॰ वरदो नामाऽग्निः, सविता देवता, चरुर्हविः, उपहोमे – 'हिरण्यगर्भ॰' इत्याद्यष्टमन्त्रैराज्येन, "अग्निः स्विष्टकृत्", इत्याद्यन्वाधायाऽग्निमुखान्तं कृत्वा सावित्र्या पक्वं हुत्वा स्विष्टकृतमवदायान्तःपरिधौ निधायाज्याहुतीरुपजुहोति -
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/121/01_hiraNyagarbhaH_samavartatAgre.md">
+हिरण्यगर्भः᳓ स᳓म् अवर्तता᳓ग्रे  
+भूत᳓स्य जातः᳓ प᳓तिर् ए᳓क आसीत्  
+स᳓ दाधार पृथिवीं᳓ द्या᳓म् उते᳓मां᳓  
+क᳓स्मै देवा᳓य हवि᳓षा विधेम
 </div>
 
-( सर्वत्र, प्रजापतय इदं॰) यः प्राणतो निमिषतो महित्वैक इद्राजा जगतो बभूव । ये ईशे अस्य द्विपदश्चतुष्पदः कस्मै॰ स्वाहा ॥
+(सर्वत्र, प्रजापतय इदं॰) ॥
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ य\ आत्मदा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/5/17">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/1/08_Apriyo_yAjyApuronuvAkyAH">
+<details open><summary>विश्वास-प्रस्तुतिः - १० य प्राणतो</summary>
+
+यᳶ᳓ प्राणतो᳓ निमिषतो᳓ महित्वै᳓क इ᳓द्रा᳓जा ज᳓गतो बभू᳓व ।  
+य᳓ ई᳓शे अस्य᳓ द्विप᳓दश्च᳓तुष्पदᳵ क᳓स्मै देवा᳓य हवि᳓षा विधेम ।
+</details>
 </div>
 
-यस्य छायाऽमृतं यस्य मृत्युः कस्मै॰ स्वाहा ॥ यस्येमे हिमवन्तो महित्वा यस्य समुद्रँ रसया सहाऽऽहुः । यस्यमाः प्रदिशो यस्य बाहू कस्मै॰ स्वाहा ॥ यङ्क्रन्दसी अवसा तस्तभाने अभ्यक्षेता मनसा रेजमाने । यत्राधि सूर उदिती व्येति कस्मै॰ स्वाहा । येन द्यौरुग्रा पृथिवी चे दृढे येन सुवः स्तभितं येन नाकः । यो अन्तरिक्षे रजसो विमानः कस्मै॰ स्वाहा ॥ आपो ह यन्महीर्विश्वमायन्दक्षं दधाना जनयन्तीरग्निम् । ततो देवानां निरवर्ततासुरेकः कस्मै॰ विधेम स्वाहा ॥ यश्चिदापो महिना पर्यपश्यदक्षं दधाना जनयन्तीरग्निम् ॥ यो देवेष्वधि देव एक आसीत्कस्मै॰ स्वाहा ॥ 
-[[TODO: परिष्कार्यम्]]
+स्वाहा ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ११(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/1/08_Apriyo_yAjyApuronuvAkyAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ११ य आत्मदा</summary>
+
+य᳓ आत्मदा᳓ बलदा᳓ य᳓स्य वि᳓श्व उपा᳓सते प्रशि᳓षय्ँय᳓स्य देवाः᳓ ।  
+य᳓स्य छाया᳓मृ᳓तय्ँय᳓स्य मृत्युᳵ᳓ क᳓स्मै देवा᳓य हवि᳓षा विधेम ।
+</details>
+</div>
+
+स्वाहा ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/1/08_Apriyo_yAjyApuronuvAkyAH">
+<details open><summary>विश्वास-प्रस्तुतिः - १२ यस्येमे</summary>
+
+य᳓स्येमे᳓ हिम᳓वन्तो महित्वा᳓ य᳓स्य समुद्रँ᳓ रस᳓या सह᳓ [32]  आहुः᳓ ।  
+य᳓स्येमाᳶ᳓ प्रदि᳓शो य᳓स्य बाहू᳓ क᳓स्मै देवा᳓य हवि᳓षा विधेम ।
+</details>
+</div>
+
+स्वाहा ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/1/08_Apriyo_yAjyApuronuvAkyAH">
+<details open><summary>विश्वास-प्रस्तुतिः - १३ यङ्क्रन्दसी</summary>
+
+य᳓ङ्क्र᳓न्दसी अ᳓वसा तस्तभाने᳓ अभ्यै᳓क्षेताम्म᳓नसा रे᳓जमाने ।  
+य᳓त्रा᳓धि सू᳓र उ᳓दितौ व्ये᳓ति क᳓स्मै देवा᳓य हवि᳓षा विधेम ।
+</details>
+</div>
+
+स्वाहा ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/1/08_Apriyo_yAjyApuronuvAkyAH">
+<details open><summary>विश्वास-प्रस्तुतिः - १४ येन द्यौरुग्रा</summary>
+
+ये᳓न द्यौ᳓रुग्रा᳓ पृथिवी᳓ च दृढे᳓ ये᳓न सु᳓वस्स्तभितय्ँ᳓ये᳓न ना᳓कः ।  
+यो᳓ अन्त᳓रिक्षे र᳓जसो विमा᳓नᳵ क᳓स्मै देवा᳓य हवि᳓षा विधेम ।
+</details>
+</div>
+
+स्वाहा ॥
+
+> आ᳓पो ह य᳓न् मही᳓र् वि᳓श्वम् आय᳓न् द᳓क्षन् द᳓धाना जन᳓यन्तीर् अग्नि᳓म् । त᳓तो देवा᳓नान् नि᳓रवर्तता᳓सुर् ए᳓कः क᳓स्मै देवा᳓य हवि᳓षा विधेम स्वा᳓हा ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/1/08_Apriyo_yAjyApuronuvAkyAH">
+<details open><summary>विश्वास-प्रस्तुतिः - १६ यश्चिदापो महिना</summary>
+
+य᳓श्चिदा᳓पो महिना᳓ पर्य᳓पश्यद्द᳓क्षन्द᳓धाना जन᳓यन्तीरग्नि᳓म् ।  
+यो᳓ देवे᳓ष्व᳓धि देव᳓ ए᳓क आ᳓सीत्क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥ [34]
+</details>
+</div>
+
+स्वाहा ॥
 
 स्विष्टकृदादि होमशेषं समापयेत् ॥ ततो यजमानो गृह्याग्नौ मारुतस्थालीपाकं कुर्यात् । तत्र 
 

@@ -78,7 +78,7 @@ title = "१२ दशमदिनविधिः"
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam/01_A_rohatAyur_jarasa~N.md">
 आ᳓ रोहता᳓युर् जर᳓सङ् गृणाना᳓  
-अनुपूर्वय्ँ᳓ य᳓तमाना य᳓ति [[ष्ट᳓|ष्ट]] ।  
+अनुपूर्वय्ँ᳓ य᳓तमाना य᳓ति ष्ठ᳓ ।  
 इह᳓ त्व᳓ष्टा सुज᳓निमा सुर᳓त्नो  
 दीर्घ᳓म् आ᳓युः करतु जीव᳓से वः ।
 </div>
@@ -86,7 +86,7 @@ title = "१२ दशमदिनविधिः"
 इति ॥ अथैनाननुपूर्वं यथाज्येष्ठं कर्तॄन् स्त्रीरग्रे
 यथावृद्धं ज्ञातीन्क्रमेणोपवेशयति- 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ यथाहान्य्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ यथाहान्य्</summary>
 
 य᳓था᳓हान्य् अनुपूर्वं᳓ भ᳓वन्ति  
@@ -105,7 +105,7 @@ title = "१२ दशमदिनविधिः"
 पु᳓नर् जरा᳓यु गौ᳓र् इव ।
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ अप\ नश्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ अप नश्</summary>
 
 अ᳓प नश् शो᳓शुचद् अघ᳓म्  
@@ -116,7 +116,7 @@ title = "१२ दशमदिनविधिः"
 
  "अग्नये मृत्यव इदं॰" ॥ अथ द्वादश स्रुवाहुतीर्जुहोति-
  
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ अप\ नश्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ अप नश्</summary>
 
 अ᳓प नश् शो᳓शुचद् अघ᳓म्  
@@ -137,7 +137,7 @@ title = "१२ दशमदिनविधिः"
 अ᳓प नः शो᳓शुचद् अघ᳓म्
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ प्र\ यद्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ प्र यद्</summary>
 
 प्र᳓ य᳓द् अग्ने᳓स् स᳓हस्वतो  
@@ -152,7 +152,7 @@ title = "१२ दशमदिनविधिः"
 अ᳓प नः शो᳓शुचद् अघ᳓म्
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ त्वँ\ हि" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ त्वँ हि</summary>
 
 त्वँ᳓ हि᳓ विश्वतो-मुख  
@@ -161,7 +161,7 @@ title = "१२ दशमदिनविधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०४\ द्विषो\ नो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ द्विषो नो</summary>
 
 द्वि᳓षो नो [[विश्वतोमुखा᳓|विश्वतोमुखा]]  
@@ -170,7 +170,7 @@ title = "१२ दशमदिनविधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०५\ स\ नस्सिन्धुम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०५(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ स नस्सिन्धुम्</summary>
 
 स᳓ नस्सि᳓न्धुम् इव नाव᳓या  
@@ -191,7 +191,7 @@ title = "१२ दशमदिनविधिः"
 अ᳓प नश् शो᳓शुचद् अघ᳓म् ।
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ न\ वै" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/11_homaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ न वै</summary>
 
 न᳓ वै᳓ त᳓त्र प्र᳓मीयते  
@@ -203,11 +203,11 @@ title = "१२ दशमदिनविधिः"
 
  इति ॥ ततो मिन्दाहुती व्याहृतीर्यदस्यकर्मण इति स्विष्टकृतञ्च हुत्वा परिस्तरणान् परिधींश्चाऽनुप्रहृत्य सँस्रावं हुत्वोत्तरपरिषेकादि होमशेषं समापयेत् ॥ अथ सर्वे उत्थायाऽग्रेणाऽग्निं प्राङ्मुखमनड्वाहमन्वारभन्ते –
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०४\ अनड्वाहम्\ \(1/14\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
-<details open><summary>विश्वास-प्रस्तुतिः - ०४ अनड्वाहम् (1/14 व्यत्यस्त-स्वराः)</summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ अनड्वाहम्</summary>
 
 अनड्वा᳓हम् अन्वा᳓रभामहे स्वस्त᳓ये ।  
-स᳓ न इ᳓न्द्र इव देवे᳓भ्यो व᳓ह्निस् [[संपा᳓रणो|सं᳓पा᳓रणो]] भव ।  
+स᳓ न इ᳓न्द्र इव देवे᳓भ्यो व᳓ह्निस् संपा᳓रणो भव ।  
 (23)
 </details>
 </div>
@@ -215,7 +215,7 @@ title = "१२ दशमदिनविधिः"
 इति ॥ अनड्वाहं पुरस्कृत्य प्राञ्चो यान्ति -
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam/07_ime_jIvA_vimRtair.md">
-इमे᳓ जीवा᳓ [[विमृतै᳓र्|वि᳓मृतै᳓र्]] आ᳓ववर्तिन्न्  
+इमे᳓ जीवा᳓ विमृतै᳓र् आ᳓ववर्तिन्न्  
 अ᳓भूद् भद्रा᳓ देव᳓हूतिन् नो अद्य᳓ ।  
 प्रा᳓ञ्जोगाम् आनृत᳓ये ह᳓साय  
 द्रा᳓घीय आ᳓युः प्रतरा᳓न् द᳓धानाः ।
@@ -227,12 +227,12 @@ title = "१२ दशमदिनविधिः"
 मृत्योः᳓ पदय्ँ᳓ योप᳓यन्तो य᳓दै᳓म  
 द्रा᳓घीय आ᳓युः प्रतरा᳓न् द᳓धानाः ।  
 आप्या᳓यमानाः प्रज᳓या ध᳓नेन  
-शुद्धाः᳓ पूता᳓ भवथ [[यज्ञियासः|यज्ञि᳓यासः]] ।
+शुद्धाः᳓ पूता᳓ भवथ यज्ञि᳓यासः ।
 </div>
 
  इति ॥ ग्रामश्मशानयोर्मध्येऽश्मानमुपदधाति-
  
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०५\ इमञ्\ जीवेभ्यः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०५(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ इमञ् जीवेभ्यः</summary>
 
 इम᳓ञ् जीवे᳓भ्यः परिधि᳓न् दधामि  
@@ -248,7 +248,7 @@ title = "१२ दशमदिनविधिः"
  
 इति ॥ अथ पुरुषा कुशतरुणकैस्त्रैककुदेनाऽञ्जनेनाऽञ्जते-
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ यदाञ्जनन्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ यदाञ्जनन्</summary>
 
 य᳓दा᳓ञ्जनन् त्रैककुद᳓ञ्  
@@ -259,7 +259,7 @@ title = "१२ दशमदिनविधिः"
 
 इति ।। कुशतरुणकानि समुच्चित्य दर्भस्तम्बे निदधाति-
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०८\ यथा\ त्वम्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०८ यथा त्वम्</summary>
 
 य᳓था त्व᳓म् उद्भिन᳓त्स्य्  
@@ -271,7 +271,7 @@ title = "१२ दशमदिनविधिः"
 
 इति ॥ गृहं सम्मृज्य गोमयेनोपलिप्य पञ्चगव्येन प्रोक्ष्य स्त्रीपुरस्सराः प्रविश्य खट्वादिमारोहन्ति–
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ इमा\ नारीर्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ इमा नारीर्</summary>
 
 इमा᳓ ना᳓रीर् अ-विधवा᳓स् सुप᳓त्नीर्  
@@ -283,7 +283,7 @@ title = "१२ दशमदिनविधिः"
 
 इति ॥ यवोदनं प्राश्नन्ति- 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १०\ यवोऽसि\ \(1/6\ व्यत्यस्त\-स्वराः\)" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
 <details open><summary>विश्वास-प्रस्तुतिः - १० यवोऽसि (1/6 व्यत्यस्त-स्वराः)</summary>
 
 [[यवो᳙ऽसि|य᳓वोऽसि]] यव᳓यास्म᳓द् अघा᳓ द्वे᳓षाँसि ॥ (24)

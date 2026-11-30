@@ -226,7 +226,7 @@ title = "११ मृत्युञ्जयकल्पः"
 
 (सरस्वत्या इद॰) अथ स्विष्टकृतमवदायान्तःपरिधौ निधायाऽऽज्याहुतीरुपजुहोति - 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ प्र\ णो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/5/12_kAmayeShTiyAjyApuronuvAkyAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/5/12_kAmayeShTiyAjyApuronuvAkyAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ प्र णो</summary>
 
 प्र᳓ णो देवी᳓ ..
@@ -240,7 +240,7 @@ title = "११ मृत्युञ्जयकल्पः"
 शग्मां᳓+++(=सुखकरीं)+++ नो वा᳓चम् **उशती᳓+++(=कामयमाना)+++ शृणोतु** ॥
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १२\ ये\ ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/1/11_chitrAdiyAjyApuronuvAkyAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/1/11_chitrAdiyAjyApuronuvAkyAH">
 <details open><summary>विश्वास-प्रस्तुतिः - १२ ये ते</summary>
 
 ये᳓ ते सरस्व ऊर्म᳓यो म᳓धुमन्तो घृतश्चु᳓तः ।  

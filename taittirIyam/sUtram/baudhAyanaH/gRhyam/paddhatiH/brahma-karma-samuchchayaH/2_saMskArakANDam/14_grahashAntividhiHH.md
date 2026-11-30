@@ -235,8 +235,9 @@ title = "१४ ग्रहशान्तिविधिःः"
 +आ᳓ऽऽदेवो᳓ **याति** भु᳓वना **विप᳓श्यन्** ॥
 </div>
 
-ॐ भूर्भुवस्सुवः[^१_३] आदित्याय नमः आदित्यमावाहयामि । तत्रैव दक्षिणे 
-[[TODO: परिष्कार्यम्]]
+> ॐ भू᳓र् भु᳓वस् सु᳓वः[^१_३] आदित्याय नमः आदित्यमावाहयामि ॥
+
+तत्रैव दक्षिणे
 
 [^१_३]: 
 
@@ -253,16 +254,16 @@ title = "१४ ग्रहशान्तिविधिःः"
 अस्य᳓ यज्ञ᳓स्य सुक्र᳓तुम्
 </div>
 
-ॐ भूर्भुवस्सुवः आदित्याऽधिदेवायाऽग्नये नमः आदित्याधिदेवमग्निमावाहयामि ॥ एवं सर्वत्र ॥ उत्तरे 
-[[TODO: परिष्कार्यम्]]
+> ॐ भू᳓र् भु᳓वस् सु᳓वः आदित्याऽधिदेवायाऽग्नये नमः आदित्याधिदेवम् अग्निम् आवाहयामि ॥
+
+एवं सर्वत्र ॥ उत्तरे
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/1/04_pashUpAkaraNamantrAH/04_yeShAmIshe_pashupati.md">
 ये᳓षामी᳓शे [11]  पशुप᳓तिᳶ पशूना᳓ञ्च᳓तुष्पदामुत᳓ च द्विप᳓दाम् ।  
 नि᳓ष्क्रीतोऽयय्ँ᳓ यज्ञि᳓यम्भाग᳓मेतु राय᳓स्पो᳓षा य᳓जमानस्य सन्तु ।
 </div>
 
-ॐ भूर्भुवस्सुवः आदित्यप्रत्यधिदेवं रुद्रमावाहयामि 
-[[TODO: परिष्कार्यम्]]
+> ॐ भू᳓र् भु᳓वस् सु᳓वः आदित्यप्रत्यधिदेवं रुद्रम् आवाहयामि
 
 इत्यावाह्य ॥ ॥ अथ दक्षिणदळेंऽगारकमावाहयेत् - 
 
@@ -307,7 +308,7 @@ title = "१४ ग्रहशान्तिविधिःः"
 
 सूर्यस्य पूर्वदिग्भागे पञ्चकोणाकारमण्डले प्राङ्मुखं भोजकटकदेशजं भार्गवगोत्रजं शौनकार्षं तिष्यनक्षत्रजं त्रिष्टुप्छन्दसं हाटकाग्निकं श्वेतमक्षसूत्रदण्डकमण्डलुवरदचतुर्भुजं श्वेताम्बरगन्धमाल्यवज्ररत्नाभरणभूषितं किरीटिनं श्वेतच्छत्रध्वजपताकिनं श्वेताश्ववाहनं भूसंभवश्वेतदशाश्वं श्वेतं रथमारुह्य दिव्यं मेरुं प्रदक्षिणीकुर्वाणं ग्रहमण्डले प्रविष्टमधिदेवतेन्द्राणीं प्रत्यधिदेवतेन्द्रं च, ध्यात्वा ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०८\ प्र\ वश्शुक्राय" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/2_vashAdi-sUktAni">
 <details open><summary>विश्वास-प्रस्तुतिः - ०८ प्र वश्शुक्राय</summary>
 
 प्र᳓ वश्शुक्रा᳓य भान᳓वे भरध्वम् ।  
@@ -500,12 +501,11 @@ title = "१४ ग्रहशान्तिविधिःः"
 
 ॐ भूर्भुवस्सुवः राहवे नमः राहुमावाहयामि ॥ 
 
-> ॐ आयङ्गौः पृश्निरक्रमीदसनन्मातरं पुनः । पितरं च प्रयन्त्सुवः ॥ 
-[[TODO: परिष्कार्यम्]]
+> ॐ आ᳓ ऽयं᳓ गौः᳓ पृ᳓श्निर् अक्रमीद् अ᳓सनन् मात᳓रम् पु᳓नः । पित᳓रञ् च प्र-य᳓न्त् सु᳓वः ॥
 
 ॐ भूर्भुवस्सुवः राह्वाधिदेवं सर्पमावाहयामि ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ यत्ते\ देवी" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ यत्ते देवी</summary>
 
 य᳓त्ते देवी᳓ नि᳓रृतिरा बब᳓न्ध दा᳓म ग्रीवा᳓स्वविचर्त्य᳓म् ।  
@@ -571,7 +571,7 @@ title = "१४ ग्रहशान्तिविधिःः"
 
 ॐ भूर्भुवस्सुवः यममावाहयामि ॥ नैर्ऋत्यदळाग्रे 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ असुन्वन्तमयजमानमिच्छ" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/05_AhavanIyArthaM_bhuvAkarShaNam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ असुन्वन्तमयजमानमिच्छ</summary>
 
 अ᳓सुन्वन्तम᳓यजमानमिच्छ स्तेन᳓स्येत्या᳓न्त᳓स्करस्या᳓न्वेषि ।  
@@ -599,7 +599,7 @@ title = "१४ ग्रहशान्तिविधिःः"
 
 ॐ भूर्भुवस्सुवः वायुमावाहयामि ॥ उत्तरदळाग्रे 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ सोमो\ धेनुं," url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/3_saumyAdi-sUktAni/01_somaH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/3_saumyAdi-sUktAni/01_somaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ सोमो धेनुं,</summary>
 
 सो᳓मो धेनुं᳓, सो᳓मो अ᳓र्वन्तम् आशुं᳓  
@@ -624,7 +624,7 @@ title = "१४ ग्रहशान्तिविधिःः"
 
 ॐ भूर्भुवस्सुवः अभयङ्करेन्द्रमावाहयामि ॥ तदुत्तरे 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ ये\ ते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/1/08_02">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/sarva-prastutiH/1/08_02">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ ये ते</summary>
 
 ये᳓ ते सह᳓स्रमयु᳓तं पा᳓शाः ।  

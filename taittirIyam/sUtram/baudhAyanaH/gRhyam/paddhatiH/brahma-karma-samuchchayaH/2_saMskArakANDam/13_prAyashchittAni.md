@@ -101,8 +101,7 @@ title = "१३ प्रायश्चित्तानि"
 
 इति ॥ ॥ अथ यद्येत एव रौद्रमभिव्याहरेयुः रौद्र्यावृचौ जुहुयाज्जपेद्वा -- "त्वमग्ने रुद्रः, आवो राजानं" इति ॥ ॥ अथ यदि शकुनमभिव्याहरेत्तां वाचमनुमन्त्रयते -- 
 
-> द्विपच्चतुष्पदस्माकँ सर्वमस्त्वनातुरम् ॥ 
-[[TODO: परिष्कार्यम्]]
+> द्विपच् चतुष्पद् अस्माकँ सर्वम् अस्त्व् अनातुरम् ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_14/10_udgAteva_shakune.md">
 उद्गाते᳓व शकुने सा᳓म **गायसि**  
@@ -114,6 +113,16 @@ title = "१३ प्रायश्चित्तानि"
 इति ॥ ॥ अथ यदि सालावृकी वाश्येत तामनुमन्त्रयते -- 
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:४१५|४१६)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/07_pravargyAdi">
+<details open><summary>विश्वास-प्रस्तुतिः - ४१५ दीर्घमुखि</summary>
+
+दी᳓र्घमुखि दु᳓र्हणु ।  
+मा᳓ स्म दक्षिणतो᳓ वदः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ४१६ यदि दक्षिणतो</summary>
+
+य᳓दि दक्षिणतो᳓ व᳓दाद्द्विष᳓न्तं मे᳓ऽव बाधासै । (73)
+</details>
 </div>
 
 इति ॥ ॥ अथ परिक्षवे परिकासने चाप उपस्पृश्य जपेत् - 
@@ -551,19 +560,30 @@ title = "१३ प्रायश्चित्तानि"
 अमुं स्थाने नाम चैषां नियोज्याग्नौ विनिक्षिपेत् ॥  
 सहस्रशृङ्गमन्त्रेण जुहुयाच्च स्रुवा हुतिम् ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ३८\ मा\ तमो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/7_achChidra-prAyashchittAdi/02_agnihotrasAnnAyAsAdhAraNAni_prAyashchittAni">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ३८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/7_achChidra-prAyashchittAdi/02_agnihotrasAnnAyAsAdhAraNAni_prAyashchittAni">
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ मा तमो</summary>
+
+मा᳓ तमो मा᳓ यज्ञ᳓स्तमन्मा᳓ य᳓जमानस्तमत् ।
+</details>
 </div>
 
 नमस्ते अस्त्वायते ।
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ४०\ नमो\ रुद्र" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/7_achChidra-prAyashchittAdi/02_agnihotrasAnnAyAsAdhAraNAni_prAyashchittAni">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ४०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/7_achChidra-prAyashchittAdi/02_agnihotrasAnnAyAsAdhAraNAni_prAyashchittAni">
+<details open><summary>विश्वास-प्रस्तुतिः - ४० नमो रुद्र</summary>
+
+न᳓मो रुद्र परायते᳓ ।
+</details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ४१\ नमो\ यत्र" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/7_achChidra-prAyashchittAdi/02_agnihotrasAnnAyAsAdhAraNAni_prAyashchittAni">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ४१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/7_achChidra-prAyashchittAdi/02_agnihotrasAnnAyAsAdhAraNAni_prAyashchittAni">
+<details open><summary>विश्वास-प्रस्तुतिः - ४१ नमो यत्र</summary>
+
+न᳓मो य᳓त्र निषी᳓दसि ।
+</details>
 </div>
 
-अमुं मा हिँ सीरमुं मा हिँसीः ॥ 
-[[TODO: परिष्कार्यम्]]
+> अमु᳓म् मा᳓ हिँसीर् अमु᳓म् मा᳓ हिँसीः ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:४४|४५|४६)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/7_achChidra-prAyashchittAdi/02_agnihotrasAnnAyAsAdhAraNAni_prAyashchittAni">
 <details open><summary>विश्वास-प्रस्तुतिः - ४४ सहस्रशृङ्गो</summary>
@@ -591,7 +611,7 @@ title = "१३ प्रायश्चित्तानि"
 
 इति ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ आयुष्टे\ विश्वतो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/14_kAmyeShTiyAjyApuronuvAkyAH">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/3_agniShToma-pashv-Adi/14_kAmyeShTiyAjyApuronuvAkyAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ आयुष्टे विश्वतो</summary>
 
 आ᳓युष्टे विश्व᳓तो दधद्  

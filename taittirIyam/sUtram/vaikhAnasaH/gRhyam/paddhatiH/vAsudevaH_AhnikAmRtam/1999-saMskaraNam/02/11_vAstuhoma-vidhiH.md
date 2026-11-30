@@ -31,7 +31,7 @@ title = "११ वास्तुहोम-विधिः"
 
  (वास्तोष्पतय इदम्)। 
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ वास्तोष्पते" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/10_pravatsyato_agnihotriNo_homaH_samAropashcha">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/10_pravatsyato_agnihotriNo_homaH_samAropashcha">
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ वास्तोष्पते</summary>
 
 वा᳓स्तोष्पते शग्म᳓या सँस᳓दा ते सक्षीम᳓हि रण्व᳓या गातुम᳓त्या ।   
@@ -39,22 +39,38 @@ title = "११ वास्तुहोम-विधिः"
 </details>
 </div>
 
- (वास्तोष्पतय इदम्)॥ भूमि-यज्ञाय स्वाहा, (भूमि-यज्ञायेदम्), यज्ञ-दैवतं प्रसोदर्यैस् स्वाहा - (यज्ञ-दैवतं प्रसोदर्या इदम्)। व्याहृतिः मेदिनी देवी वसुन्धरी स्याद्वसुधा देवी वासवी ब्रह्मवर्चसः पितॄणां श्रोत्रं विष्णुर्मनस् स्वाहा। (मेदिन्या इदम्)। देवी हिरण्यगर्भिणी देवी प्रसोदरी। रसने सत्यायनेसीद स्वाहा। (मेदिन्या इदम्)। समुद्रवती सावित्री हनोदेवी मह्यकी, महाधरणि महोध्यतिस्थ स्वाहा। (मेदिन्या इदम्)। शृङ्गे शृङ्गे यज्ञे यज्ञे विभीषणी, इन्द्रपत्नी व्याजनी सुरसित इह स्वाहा। (मेदिन्या इदम्)। वायुपरी जलशयनी स्वयं धारासत्यन्धो परिमेदिनी, सोपरिधत्तङ्गाय स्वाहा। (मेदिन्या इदम्)।
-[[TODO: परिष्कार्यम्]]
+(वास्तोष्पतय इदम्) ॥
+
+> भूमि-यज्ञाय स्वाहा । (भूमि-यज्ञायेदम्) ।  
+> यज्ञ-दैवतं प्रसोदर्यै स्वाहा । (यज्ञ-दैवतं प्रसोदर्या इदम्) ।
+
+व्याहृतिः ।
+
+> मेदिनी देवी वसुन्धरी स्याद् वसुधा देवी वासवी ब्रह्म-वर्चसः पितॄणां श्रोत्रं विष्णुर् मनस् स्वाहा । (मेदिन्या इदम्) ।  
+> देवि हिरण्य-गर्भिणी देवी प्रसोदरी । रसने सत्यायने सीद स्वाहा । (मेदिन्या इदम्) ।  
+> समुद्रवती सावित्रीह नो देवी मह्यकी महा-धरणि महोध्य तिष्ठ स्वाहा । (मेदिन्या इदम्) ।  
+> शृङ्गे शृङ्गे यज्ञे यज्ञे विभीषणी इन्द्र-पत्नी व्याजनी सुरसित इह स्वाहा । (मेदिन्या इदम्) ।  
+> वायुपरी जल-शयनी स्वयन्धारा सत्यन्धोपरि मेदिनी सोपरि धत्तङ्गाय स्वाहा । (मेदिन्या इदम्) ।
 
 व्याहृतिः। अत्र मेदिन्यादि पञ्च-मन्त्राः भट्ट-भास्करीय-भाष्य-प्रकारेण लिखिताः पुण्याहं कृत्वा, "अहम् अग्ने, अग्निं गृह्णामि", अग्निष्ठाद् दर्भ-मूलेन अग्निं गृहीत्वा "अहम् अग्ने अग्निं गृह्णामि", 
 
-> ममाग्नेग्निर्मामन्तरिक्षं, मार्गोऽहमस्मिन् प्रमदां कामये तुभ्यं मनसा प्रजापतये, अहमग्नेरग्निं गृह्णामि, दहनादशुद्दा श्शुद्दध्वं, अग्ने इदन्दीपयामि, 
-[[TODO: परिष्कार्यम्]]
+> ममाग्नेऽग्निर् ममान्तरिक्षं, मार्गोऽहम् अस्मिन् प्रमदां कामये तुभ्यं मनसा प्रजापतये स्वाहा । अहमग्नेर् अग्निं गृह्णामि, दहनाद् अशुद्धाश् शुन्धध्वम्, अग्न इदं दीपयामि स्वाहा ।
 
 प्रथमादैन्द्रात् भुवङ्गादारभ्य वास्तुनः कुड्य-मूलात् बहिर् अन्तश् च वामं परीत्य ब्रह्म-स्थानात्, पर्यग्निं कारयित्वा अपरद्वारेण विसृजेत्, "वामं परीत्ये"त्यत्र भाष्ये "प्रेतके अपसव्यं सूतकादिषु सव्यमि"ति तथैव "अणोरणीयानि"ति पात्रेणान्वपस् स्रावयित्वा, शिष्टाद्भिस् सर्वत्र प्रोक्षयति॥ ततः, 
 
-> अणोरनीयान्महतो महीयानात्मागुहायां निहितोस्य जन्तोः, तमक्रतुं पश्यति वीतशोको धातुः प्रसादान्महिमानमीशं,
-
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_1/03_sapta_prANAH.md">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_1/01_aNoraNIyAnmahato_mahIyAn.md">
+अ᳓णोर᳓णीयान्महतो᳓ म᳓हीयान्  
+आत्मा᳓ गु᳓हायान् नि᳓हितोऽस्य जन्तोः᳓ ।  
+त᳓म् अक्रतुं᳓ पश्यति वीत᳓शोको  
+धातुः᳓  प्रसा᳓दान् महिमा᳓नम् ईश᳓म् ॥
 </div>
 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_1/03_sapta_prANAH.md">
+सप्त᳓ प्राणाः᳓ प्र᳓भवन्ति त᳓स्मात्  
+सप्ता᳓र्चिषस् समि᳓धस् सप्त᳓ जिह्वाः᳓ ।  
+सप्त᳓ इमे᳓ लोका᳓ ये᳓षु  च᳓रन्ति प्राणा᳓  
+गुहा᳓शयान् नि᳓हितास् सप्त᳓-सप्त ॥
+</div>
 
 [[176]]
 
@@ -66,7 +82,7 @@ title = "११ वास्तुहोम-विधिः"
 
 > ये ते शतं वरुणये सहस्रं यज्ञियाः पाशावितताः पुरुत्रा। तेभ्योन इन्द्रस्सवितोत विष्णुर्विश्वे देवा अमुञ्चन्तु मरुतः स्वस्त्या स्वाहा। (वरुणायेदम्)। 
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०८\ उदुत्तमव्ँवरुण" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/01_AsandyAmukhAgnisthApanam">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/01_AsandyAmukhAgnisthApanam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०८ उदुत्तमव्ँवरुण</summary>
 
 उ᳓दुत्तमव्ँ᳓वरुण पा᳓शमस्म᳓द᳓वाधम᳓म् [3] वि᳓ मध्यमँ᳓ श्रथाय ।  
@@ -75,10 +91,13 @@ title = "११ वास्तुहोम-विधिः"
 </details>
 </div>
 
- (वरुणायेदम्)। अयाश्चाग्नेस्य नभिश्चस्तीश्चायातः यज्ञं वहतु सदाधेहि भेषजग् स्वाहा। (वरुणायेदम्)। 
-[[TODO: परिष्कार्यम्]]
+(वरुणायेदम्) ।
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १२\ आपः\ सृजन्तु" url="/vedAH_Rk/shAkalam/khilam/2/06_shrI-sUktam_hiraNya-varNAm/01_drAviDapAThaH">
+> अयाश्चाग्नेऽस्यनभिशस्तीश्चायातः । यज्ञं वहतु सदा धेहि भेषजँ स्वाहा ।
+
+(वरुणायेदम्) ।
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १२(?:\s|$).*" url="/vedAH_Rk/shAkalam/khilam/2/06_shrI-sUktam_hiraNya-varNAm/01_drAviDapAThaH">
 <details open><summary>विश्वास-प्रस्तुतिः - १२ आपः सृजन्तु</summary>
 
 आपः॑ सृ॒जन्तु॑ स्निग्धा॒नि चिक्ली॒त व॑स मे॒ गृहे।  
@@ -90,20 +109,75 @@ title = "११ वास्तुहोम-विधिः"
 
 व्याहृतिः। 
 
-> विश्वे देवस्य विश्वे अद्येति द्वौवैश्यदेवौ विश्वेदेवस्य नेतु...........पुष्यसे स्वाहा। (विश्वेभ्यो देवेभ्यो इदम्)। विश्वे अद्य मरुतः....... अस्मै स्वाहा। (विश्वेभ्यो देवेभ्यो इदम्)। 
-[[TODO: परिष्कार्यम्]]
+"विश्वे देवस्य विश्वे अद्ये"ति द्वौ वैश्वदेवौ ।
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/2_somayAgArambhaH/02_dIxA/03_vishve_devasya.md">
+वि᳓श्वे +++(सवितुः)+++ देव᳓स्य नेतु᳓र्,  
++++(अतो ऽयम्)+++ म᳓र्तो ऽवृणीत +++(तस्य सवितुः)+++ सख्य᳓म्।  
+वि᳓श्वे राय᳓+++(ः)+++, +++(त्वम् अग्ने तस्य)+++ इषुध्यसि+++(=इषुधिर् इवाचरसि)+++  
+द्युम्नव्ँ᳓+++(=धनं)+++ वृणीत, +++(त्वञ्च तम्)+++ पुष्य᳓से।+++(४)+++  
+ 
+(… स्वा᳓हा ।)
+</div>
+
+(विश्वेभ्यो देवेभ्य इदम्) ।
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/035/13_vishve_adya.md">
+वि᳓श्वे अद्य᳓ मरु᳓तो वि᳓श्व ऊती᳓  
+वि᳓श्वे भवन्तु अग्न᳓यः स᳓मिद्धाः  
+वि᳓श्वे नो देवा᳓ अ᳓वसा᳓ गमन्तु  
+वि᳓श्वम् अस्तु द्र᳓विणं वा᳓जो अस्मे᳓
+</div>
+
+(विश्वेभ्यो देवेभ्य इदम्) ।
 
 व्याहृतिः। 
 
-> अतो देवादि षड्वैष्णवाः द्वावाद्यावित्येके। अतो देवादीनां षण्णां विष्णव इदम्। 
-[[TODO: परिष्कार्यम्]]
+"अतो देवा"दि षड् वैष्णवाः, "द्वाव् आद्याव्" इत्य् एके ।
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/16_ato_devA.md">
+अ᳓तो देवा᳓ अवन्तु नो  
+य᳓तो वि᳓ष्णुर् विचक्रमे᳓  
+पृथिव्याः᳓ सप्त᳓ धा᳓मभिः
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/17_idaM_viShNurvi.md">
+इद᳓व्ँ वि᳓ष्णुर् +++(अग्नि-विद्युत्-सूर्यात्मना)+++ **वि᳓ चक्रमे**  
++++(पृथिव्याम् अन्तरिक्षे दिवि च)+++ त्रेधा᳓ **नि᳓ दधे** पद᳓म् ।  
++++(तैर् आधारैर् जगत्)+++ **स᳓म् ऊढम्** अस्य पाँसुरे᳓ +++(ले इति साम्नि, पांसुमति [पादे])+++ ॥
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/18_trINi_padA.md">
+त्री᳓णि पदा᳓ वि᳓ चक्रमे  
+वि᳓ष्णुर् गोपा᳓ अ᳓दाभियः  
+अ᳓तो ध᳓र्माणि धार᳓यन्
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/19_viShNoH_karmANi.md">
+वि᳓ष्णोः क᳓र्माणि पश्यत  
+य᳓तो व्रता᳓नि पस्पशे᳓+++(←स्पश बाधनस्पर्शनयोः)+++ ।  
+इ᳓न्द्रस्य यु᳓ज्यः स᳓खा ॥
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/20_tadviShNoH_paramaM.md">
+त᳓द्वि᳓ष्णोः परमं᳓ पदं᳓  
+स᳓दा **पश्यन्ति** सूर᳓यः ।  
+दिवी᳙व च᳓क्षुर्+++(→सूर्यः|श्रोणाः)+++ आ᳓ततम् ॥
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/21_tadviprAso_vipanyavo.md">
+त᳓द् वि᳓प्रासो विपन्य᳓वो  
+जागृवां᳓सः स᳓म् इन्धते  
+वि᳓ष्णोर् य᳓त् परम᳓म् पद᳓म्
+</div>
+
+(अतो देवादीनां षण्णां विष्णव इदम्) ।
 
 व्याहृतिः। 
 
 "रुद्रमन्यन्त्रयम्बकमि"ति द्वौ रुद्र-दैवत्यौ - 
 
-> रुद्रमन्यं बहुतो हुतं वृषभं नमस्ते अस्तु। तन्मे अस्तु बाहुभ्यां वीतये स्वाहा। (रुद्रायेदम्)। 
-[[TODO: परिष्कार्यम्]]
+> रुद्रमन्यं बहुतो हुतं वृषभं नमस्ते अस्तु । तन् मे अस्तु बाहुभ्यां वीतये स्वाहा । (रुद्रायेदम्) ।
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/059/12_tryambakaM_yajAmahe.md">
 त्रि᳓यम्बकं यजामहे  
@@ -118,7 +192,7 @@ title = "११ वास्तुहोम-विधिः"
 
 "ब्रह्मजज्ञानं हिरण्य-गर्भ" इति द्वौ ब्रह्म-दैवत्यौ - 
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०४\ ब्रह्म" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/08">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/2/08">
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ ब्रह्म</summary>
 
 ब्र᳓ह्म जज्ञान᳓म्प्रथम᳓म्पुर᳓स्ताद्वि᳓ सीमत᳓स्सुरु᳓चो वेन᳓ आवः ।  
@@ -128,7 +202,7 @@ title = "११ वास्तुहोम-विधिः"
 
 (ब्रह्मण इदम्)॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०९\ हिरण्यगर्भस्समवर्तताग्रे" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/1/08_Apriyo_yAjyApuronuvAkyAH">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०९(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/1/08_Apriyo_yAjyApuronuvAkyAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०९ हिरण्यगर्भस्समवर्तताग्रे</summary>
 
 हिरण्यगर्भ᳓स्स᳓मवर्तता᳓ग्रे भूत᳓स्य जातᳶ᳓ प᳓तिरे᳓क आसीत् ।  
@@ -168,28 +242,58 @@ title = "११ वास्तुहोम-विधिः"
 
 "युवमेतान्यग्नीषोमावान्यं" दिव इति त्रयोऽग्नीषोमीयाः॥ 
 
-> युवमेतानि दिविरोचनान्यग्निश्च सोमसक्रतू आधत्तम्॥
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०९|१०)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/3/14_kAmyA_yAjyApuronuvAkyAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ युवम् एतानि</summary>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १०\ युवँ\ सिन्धूँ" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/3/14_kAmyA_yAjyApuronuvAkyAH">
+युव᳓म् [51]  एता᳓नि दिवि᳓ रोचना᳓न्यग्नि᳓श्च सोम स᳓क्रतू अधत्तम् ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १० युवँ सिन्धूँ</summary>
+
+युवँ᳓ सि᳓न्धूँ रभि᳓शस्तेरवद्या᳓द᳓ग्नीषोमाव᳓मुञ्चतङ्गृभीता᳓न् ।
+</details>
 </div>
 
-(अग्निषोमाभ्याम् इदम्)॥
+(अग्नीषोमाभ्याम् इदम्) ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/093/01_agnIShomAvimaM_su.md">
+अ᳓ग्नीषोमाव् इमं᳓ सु᳓ मे  
+शृणुतं᳓ वृषणा ह᳓वम्  
+प्र᳓ति सूक्ता᳓नि हर्यतम्  
+भ᳓वतं दाशु᳓षे म᳓यः
 </div>
 
-(अग्निष्टोमाभ्याम् इदम्)॥
+(अग्नीषोमाभ्याम् इदम्) ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:१३|१४)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/2/3/14_kAmyA_yAjyApuronuvAkyAH">
+<details open><summary>विश्वास-प्रस्तुतिः - १३ आन्यन्दिवो</summary>
+
+आ᳓न्य᳓न्दिवो᳓ मातरि᳓श्वा जभारा᳓मथ्नादन्य᳓म्प᳓रि श्येनो᳓ अ᳓द्रेः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १४ अग्नीषोमा</summary>
+
+अ᳓ग्नीषोमा ब्र᳓ह्मणा वावृधानो᳓रुय्ँ᳓ यज्ञा᳓य चक्रथुरु लोक᳓म् ।
+</details>
 </div>
 
-(अग्नीषोमाभ्याम् इदम्)॥ 
-[[TODO: परिष्कार्यम्]]
+(अग्नीषोमाभ्याम् इदम्) ॥
 
 व्याहृतिः॥ "बृहस्पतिर्देवानामि"त्याद्याश्चत्वारो बार्हस्पत्याः 
 
-> बृहस्पतिर्देवानामिमं यज्ञं बृहतो मे दधातु, बृहस्पतिवीतये स्वाहा। (बृहस्पतय इदम्)। बृहस्पतिस्सोमन्दधातु, बृहस्पतिर्यज्ञं दधातु बृहस्पतिवीतये स्वाहा ॥ (बृहस्पतय इदम्) ॥ बृहस्पते अतियदर्यो अर्हद्युमद्विभाति क्रतु मज्जनेषु, यद्दीदयच्छवसर्तप्रजाततदस्मासु द्रविणं देहि चित्रँ स्वाहा। उपयाम गृहीतो ऽसि बृहस्पते त्वेषते योनिः बृहस्पतितये स्वाहा (बृहस्पतय इदम्)॥ 
-[[TODO: परिष्कार्यम्]]
+> बृहस्पतिर् देवानाम् इमं यज्ञं बृहतो मे दधातु, बृहस्पति-वीतये स्वाहा । (बृहस्पतय इदम्) ।  
+> बृहस्पतिस् सोमन् दधातु, बृहस्पतिर् यज्ञं दधातु बृहस्पति-वीतये स्वाहा ॥ (बृहस्पतय इदम्) ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/02/023/15_bRhaspate_ati.md">
+बृ᳓हस्-पते **अ᳓ति** य᳓द् अर्यो᳓ **अ᳓र्हाद्**  
+द्युम᳓द् **विभा᳓ति** क्र᳓तुमज् ज᳓नेषु ।  
+य᳓द् **दीद᳓यच्**+++(=दीप्यते)+++ छ᳓वस+++(←सा+)+++ ऋत-प्रजात  
+त᳓द् अस्मा᳓सु द्र᳓विणं **धेहि** चित्र᳓म् ॥
+</div>
+
+(बृहस्पतय इदम्) ।
+
+> उपयाम-गृहीतोऽसि बृहस्पते त्वेष ते योनिः बृहस्पतिवीतये स्वाहा । (बृहस्पतय इदम्) ॥
 
 व्याहृति ॥ 
 
@@ -222,7 +326,7 @@ title = "११ वास्तुहोम-विधिः"
 +उरुः᳓ पृथुः᳓ **सु᳓कृतः** कर्तृ᳓भिर् **भूत्** ॥
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १२\ भुवस्त्वमिन्द्र" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/11_rAjasUyagatA_yAjyApuronuvAkyAH">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/11_rAjasUyagatA_yAjyApuronuvAkyAH">
 <details open><summary>विश्वास-प्रस्तुतिः - १२ भुवस्त्वमिन्द्र</summary>
 
 भुव᳓स्त्व᳓मिन्द्र ब्र᳓ह्मणा महा᳓न्भु᳓वो वि᳓श्वेषु स᳓वनेषु यज्ञि᳓यः ।   
@@ -230,7 +334,7 @@ title = "११ वास्तुहोम-विधिः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०९\ एन्द्र\ सानसिँ" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/11_rAjasUyagatA_yAjyApuronuvAkyAH">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०९(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/4/11_rAjasUyagatA_yAjyApuronuvAkyAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०९ एन्द्र सानसिँ</summary>
 
 ए᳓न्द्र सानसिँ᳓ रयि᳓म् [43]  सजि᳓त्वानँ सदास᳓हम् ।   
@@ -252,8 +356,12 @@ title = "११ वास्तुहोम-विधिः"
 अस्मा᳓न् उ देवा **अवता** ह᳓वेषु ॥
 </div>
 
-इन्द्रोभूदस्य भुवस्यराजेन्द्रोदाधार पृथिवीं द्यामुतेमां, इन्द्रोहविश्वानि भूतानि भुवनाश्रितानि स्वाहा। इन्द्रो द्यौर्व्योम भूरिन्द्रस्समुद्भवनो विराट्पश्च उर्वन्तरिक्ष स्वर्गववनमिन्द्रादिन्द्रं मन्ये पितरं मातरं च स्वाहा। इन्द्रं प्रणयन्तं वपुरिन्द्रग्ग् स्रवन्तँ सवितारमिन्द्रं दधातु शक्रस्सुकृतस्य लोकमिन्द्रं मन्येपितरं मातरं च स्वाहा। इन्द्रोवृत्रं वज्रेणावधीदिन्द्रोव्ययस्समुद्र शुष्कः। इन्द्रम्मन्ये पितरं मातरं च स्वाहा। इन्द्रो बभूव ब्रह्मणो गम्भीरमाभूतिपरितुष्टिः। इन्द्रो भविष्यदुतभूतमिन्द्रमन्ये पितरं मातरं च स्वाहा। इन्द्रोस्मानवतु वज्रबाहुरिन्द्रो भूतानि भुवनानि। इन्द्रोस्माकमवतु वज्रप्रसादमिन्द्रं मन्ये पितरं मातरं च स्वाहा। 
-[[TODO: परिष्कार्यम्]]
+> इन्द्रोऽभूद् अस्य भुवनस्य राजेन्द्रो दाधार पृथिवीन् द्याम् उतेमां, इन्द्रो ह विश्वानि भूतानि भुवनाश्रितानि स्वाहा ।  
+> इन्द्रो द्यौर् व्योम भूर् इन्द्रस् समुद्भव नो विराट् पश्च उर्व् अन्तरिक्ष-स्वर्ग-पवनम् इन्द्राद् इन्द्रं मन्ये पितरं मातरं च स्वाहा ।  
+> इन्द्रं प्रणयन्तं वपुर् इन्द्रँ स्रवन्तँ सवितारम् इन्द्रं दधातु शक्रस् सुकृतस्य लोकम् इन्द्रं मन्ये पितरं मातरं च स्वाहा ।  
+> इन्द्रो वृत्रं वज्रेणावधीद् इन्द्रो व्ययस् समुद्र-शुष्कः । इन्द्रं मन्ये पितरं मातरं च स्वाहा ।  
+> इन्द्रो बभूव ब्रह्मणो गम्भीरम् आभूति-परितुष्टिः । इन्द्रो भविष्यद् उत भूतम् इन्द्रं मन्ये पितरं मातरं च स्वाहा ।  
+> इन्द्रोऽस्मान् अवतु वज्र-बाहुर् इन्द्रो भूतानि भुवनानि । इन्द्रोऽस्माकम् अवतु वज्र-प्रसादम् इन्द्रं मन्ये पितरं मातरं च स्वाहा ।
 
 [[178]]
 
@@ -261,8 +369,8 @@ title = "११ वास्तुहोम-विधिः"
 
 मन्त्रः -- 
 
-> यमोदाधार पृथिवीं यमोद्यामुत सूर्यः॥ यमस्सर्व मृत्युस्तेनः प्राणानां वायूनाँ स्वाहा। (यमामेदम्)॥ नमस्ते निर्ऋतये घनतेजाय तस्मै विसृज बन्धनात्। यमन यत्वँ सवितादेव उत्तमाननीके अभिरोचययायिनाँ स्वाहा।  
-[[TODO: परिष्कार्यम्]]
+> यमो दाधार पृथिवीं यमो द्याम् उत सूर्यः । यमस् सर्व-मृत्युस् ते नः प्राणानां वायूनाँ स्वाहा । (यमायेदम्) ॥  
+> नमस्ते निर्ऋतये घन-तेजाय तस्मै विसृज बन्धनात् । यम नय त्वँ सविता देव उत्तमाननीके अभिरोचय यायिनाँ स्वाहा । (यमायेदम्) ।
 
 "मित्रस्य चर्षणी मित्रो जनान्प्रसमित्रे"ति त्रयो मैत्राः।
 
@@ -292,7 +400,7 @@ title = "११ वास्तुहोम-विधिः"
 
  (मित्रायेदम्)॥ भूस् स्वाहा, (अग्नय इदम्, न मम,) भुवस् स्वाहा (वायव इदं न मम)। सुवस् स्वाहा (सूर्यायेदं न मम।) ॐ 
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०६\ भूर्\ भुवस्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/6_aiShTika-yAjamAnAdi/02_paridhyanumantraNAdi">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/6_aiShTika-yAjamAnAdi/02_paridhyanumantraNAdi">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ भूर् भुवस्</summary>
 
 भू᳓र् भु᳓वस् सु᳓वः ।

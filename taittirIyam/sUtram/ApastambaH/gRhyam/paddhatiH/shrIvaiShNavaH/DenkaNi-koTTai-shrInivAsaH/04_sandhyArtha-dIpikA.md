@@ -4,7 +4,7 @@ title = "०४ सन्ध्यार्थ-दीपिका"
 +++
 Source: [TW](https://archive.org/details/panchakalaprakas015157mbp/page/n65/mode/2up)
 
-[TODO: परिष्कार्यम्]
+[TODO: परिष्कार्यम् — Tamil Maṇipravāḷam appendix scan needed; panchakala-prakAshaH (panchakalaprakas015157mbp) is Telugu script and covers the Sanskrit portions of this directory rather than this Tamil commentary]
 
 मूलं - आपोहिष्ठामयोभुवः। तान ऊर्जे दधातन महेरणाय चक्षसे। योवश् शिवतमोरसः। तस्य भाजयते हनः। उशतीरिव मातरः। तस्मा आरङ्गमामवः। यस्य क्षयाय जिन्वथ। आपो जनयथा च नः॥
 

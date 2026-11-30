@@ -569,8 +569,7 @@ title = "०१ अभिगमन-कालक्रमः"
 
 मन्त्रः --
 
-> इदमापः प्रवहता वद्यञ्च मलञ्चयत्। यद्वाभि रुद्रहानृता यद्वाशेपो अभीरुणम्। आपो मातस्मादेनसो विश्वान्मुञ्चं त्वँ हसः। निर्मामुञ्चामिशपधान्निर्मा वरुणादधि। निर्मायमस्य पड्बिशात् सर्वस्माद्देवकिल्बिषात्। इदमापः प्रणीत भेषजं तन्मेवरुणं नमः। 
-[[TODO: परिष्कार्यम्]]
+> इदम् आपः प्रवहताऽवद्यञ् च मलञ् च यत् । यद् वाऽभिरुद्रहानृता, यद् वा शेपो अभीरुणम् । आपो मा तस्माद् एनसो विश्वान् मुञ्चत्व् अंहसः । निर्मा मुञ्चामि शपथात्, निर्मा वरुणाद् अधि । निर्मायमस्य पड्बीशात्, सर्वस्माद् देवकिल्बिषात् । इदम् आपः प्रणीत भेषजं, तन् मे वरुण नमः ।
 
 इति जलसमीपं गत्वा। "हिरण्यशृङ्गम्" इति प्रणम्य। 
 
@@ -594,7 +593,7 @@ title = "०१ अभिगमन-कालक्रमः"
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०७\ सुमित्रा\ न" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/06_avabhRthaH">
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/06_avabhRthaH">
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ सुमित्रा न</summary>
 
 सुमित्रा᳓ न आ᳓प ओ᳓षधयस्सन्तु ।  
@@ -604,8 +603,7 @@ title = "०१ अभिगमन-कालक्रमः"
 </details>
 </div>
 
-नमोग्नयेप्सुमते नम इन्द्राय नमो वरुणाय नमो वारुण्यै नमोद्भ्यः। 
-[[TODO: परिष्कार्यम्]]
+> नमोऽग्नयेऽप्सुमते, नम इन्द्राय, नमो वरुणाय, नमो वारुण्यै, नमोऽद्भ्यः ।
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/11_yadapA~N_krUray.N.md">
 य᳓द् अपा᳓ङ् क्रूरय्ँ᳓,  
@@ -630,7 +628,7 @@ title = "०१ अभिगमन-कालक्रमः"
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/19_imaM_me.md">
 इमं᳓ मे गङ्गे यमुने सरस्वति  
-शु᳓तुद्रि स्तो᳓मँ **सचता** [[प᳓रुष्णि᳓या᳓|परुष्णिया᳓]] ।  
+शु᳓तुद्रि स्तो᳓मँ **सचता** प᳓रुष्णिया᳓ ।  
 असिक्निया᳓ मरुद्-वृधे वित᳓स्तया᳓  
 ऽऽर्जीकीये **श्रुणुह्या᳓** सुषो᳓मया ।
 </div>
@@ -641,15 +639,13 @@ title = "०१ अभिगमन-कालक्रमः"
 
 मन्त्रः --
 
-> आपः पुनातु पृथिवी सर्वं पुनातु धरणी। सर्वपूतामाँ सर्वपापैः पुनातु॥
-[[TODO: परिष्कार्यम्]]
+> आपः पुनातु पृथिवी, सर्वं पुनातु धरणी । सर्व-पूता माँ सर्व-पापैः पुनातु ॥
 
 खण्डः -- "इदमापश्शिवा" इति विगाह्य सुस्नाति। 
 
 मन्त्रः --
 
-> इदमापश्शिवाश्शिवतमाश्शान्ताः ........ रश्मिभिः 
-[[TODO: परिष्कार्यम्]]
+> इदम् आपश् शिवाश् शिवतमाश् शान्ताश् शान्ततमाश् शुभाश् शुभतमाः पूताः पूततमाः पुण्याः पुण्यतमा मेध्या मेध्यतमा अमृता अमृतरसाः, पूता ब्रह्म-पवित्रेण पूतास् सूर्यस्य रश्मिभिः ।
 
 इति नाभि-दघ्नतीर्थे चतुर्निमज्ज्य । 
 
@@ -748,15 +744,19 @@ title = "०१ अभिगमन-कालक्रमः"
 
 मन्त्रः -- 
 
-> सोमस्य तनूरसि, तनुवम्मे पाहि सामेतनूरसि। शिवामेतनूराविशेति
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/20_somasya_tanUrasi.md">
+सो᳓मस्य तनू᳓र् असि। +++(सौम्यँ वै वासः इति श्रुतेः।)+++  
+तनु᳓वं मे पाहि।  
+स्वा᳓मा तनू᳓र् आ᳓विश +++(सोमस्य यथा)+++।+++(र५)+++
+</div>
+
+इति
 
 मन्त्रेण उत्तरीयं शिरसि संवेष्ट्य, यज्ञ-सूत्रं दक्षिणकर्णे अपुच्छं संवेष्ट्य, नाभेरूर्ध्वं कटिसूत्रं सन्धार्य कौपीनं चापुच्छं सन्धार्य, हस्तं समृदोदकेन प्रक्षाल्य।
 
 मन्त्रः --
 
-> तेजोवत्स्यावस्सवितुः प्रसवेश्विनोर्बाहुभ्यां पूष्णो हस्ताभ्याम्
-[[TODO: परिष्कार्यम्]]
+> तेजोवत् स्यावस् सवितुः प्रसवेऽश्विनोर् बाहुभ्यां पूष्णो हस्ताभ्याम् ।
 
 इत्युच्चार्य, सद्यो धौतवस्त्राभावे पूर्वदिन-धौत-वस्त्रं प्रणवेन प्रोक्ष्यादाय, सव्यावर्तेन परिवेष्ट्य, मौनी नोद्धृतपादः. 
 
@@ -839,19 +839,29 @@ title = "०१ अभिगमन-कालक्रमः"
 
 मन्त्रः -- 
 
-> उद्धृताऽसिवराहेण कृष्णेन शतबाहुना, भूमिर्धेनुर्धरणी लोकधारिणी, मृत्तिकेहनमे पापं यन्मया दुष्कृतं कृतम्। त्वया हतेन पापेन जीवामि शरदश्शतम्।
-
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_07_mRttike/03_mRttike_dehi.md">
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_06/09_uddhRtAsi_varAheNa.md">
+**उ᳓द्धृतासि** वराहे᳓ण  
+कृष्णे᳓न शत᳓बाहुना । (6)
+भू᳓मिर् धेनु᳓र् ध᳓रणी लोक-धारि᳓णी॥
 </div>
 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_07_mRttike/01_mRttike_hana.md">
+मृ᳓त्तिके **ह᳓न** मे पापय्ँ᳓  
+य᳓न् म᳓या दुष्-कृत᳓ङ् **कृत᳓म्** ।  
+त्व᳓या हते᳓न पापे᳓न  
+**जी᳓वामि**  शर᳓दश्शत᳓म् ॥
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_07_mRttike/03_mRttike_dehi.md">
+मृ᳓त्तिके देहि᳓ मे पु᳓ष्टिन्  
+त्व᳓यि स᳓र्वं प्र᳓तिष्ठितम् ॥
+</div>
 
 इति मन्त्रेण मृदं प्रार्थयित्वा, 
 
 मन्त्रः --
 
-> शतधारँ हिरण्मयगं सहस्रधारममृतं निहितं परमे व्योमन् 
-[[TODO: परिष्कार्यम्]]
+> शत-धारँ हिरण्मयँ सहस्र-धारम् अमृतं निहितं परमे व्योमन् ।
 
 इति वामहस्ते दर्व्या तोयञ्च निक्षिप्य, 
 
@@ -979,10 +989,26 @@ title = "०१ अभिगमन-कालक्रमः"
 
 मन्त्रः -- 
 
-> आपोहिष्ठामयोभुवः। तानऊर्जेदधातन। महेरणाय चक्षसे। योवश्शिवतमोरसः तस्य भाजयतेहनः। उशतीरिवमातरः। तस्मा अरङ्ग मामवः। 
-[[TODO: परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/01_Apo_hi.md">
+आ᳓पो हि᳓ ष्ठा᳓ मयो-भु᳓वस्  
+ता᳓ न ऊर्जे᳓+++(जाः)+++ दधातन ।  
+महे᳓ र᳓णाय+++(=रमणीयाय)+++ च᳓क्षसे+++(=दर्शनाय)+++ ॥
+</div>
 
-इतिशिरसि "यस्यक्षयायजिन्वथ" इत्यधः, जान्वोर्वा। "आपोजनयथाचन" इति प्रदक्षिणं परिषिच्य, "सूर्यश्च" इति मस्त्रस्य। 
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/02_yo_vaH.md">
+यो᳓ वः शिव᳓तमो र᳓सस्  
+त᳓स्य भाजयतेह᳓ नः ।  
+उशती᳓र्+++(=कामयमाना)+++ इव मात᳓रः ॥
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/03_tasmA_araM.md">
++++(रसाय)+++ त᳓स्मा अ᳓रं+++(=शीघ्रम्)+++ **गमाम** वो  
+य᳓स्य +++(प्रभावेण)+++ **क्ष᳓याय**+++(=निवासाय)+++ **जि᳓न्वथ**+++(=प्रीणयथ)+++ ।  
+आ᳓पो +++(प्रजा)+++ **जन᳓यथा** च नः ॥  
++++(`चादिषु` च इति न स्वर-निघातः। )+++
+</div>
+
+इति शिरसि "यस्य क्षयाय जिन्वथ" इत्य् अधः, जान्वोर् वा । "आपो जनयथा च नः" इति प्रदक्षिणं परिषिच्य, "सूर्यश्च" इति मन्त्रस्य ।
 
 > अग्निऋषिः। गायत्री छन्दः। सूर्योदेवता। अपाम्प्राशने विनियोगः। 
 
@@ -1021,7 +1047,7 @@ title = "०१ अभिगमन-कालक्रमः"
 
 मन्त्रः -- 
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ २०\ दधिक्राव्ण्णो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/4/19_ashvopachAro_maraNottaraH">
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २०(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/4/19_ashvopachAro_maraNottaraH">
 <details open><summary>विश्वास-प्रस्तुतिः - २० दधिक्राव्ण्णो</summary>
 
 दधिक्रा᳓व्ण्णो अकारिषञ् जिष्णो᳓र् अ᳓श्वस्य वाजि᳓नः ।  
@@ -1248,6 +1274,41 @@ title = "०१ अभिगमन-कालक्रमः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०१|०२|०३|०४|०५|०६|०७)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/26_AyAtu_varadA">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ ओजोऽसि</summary>
+
+ओ᳓जोऽसि।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ सहोऽसि</summary>
+
+स᳓होऽसि।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ बलमसि</summary>
+
+ब᳓लमसि।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ भ्राजोऽसि</summary>
+
+भ्रा᳓जोऽसि।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ देवानान् धाम</summary>
+
+देवा᳓नान् धा᳓म ना᳓मासि।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ विश्वम् असि</summary>
+
+वि᳓श्वम् असि विश्वा᳓युस्,  
+स᳓र्वम् असि सर्वा᳓युः।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ अभिभूर् (2/5 व्यत्यस्त-स्वराः)</summary>
+
+अभिभू᳓र् [ओ᳓ङ् गायत्री᳓म् आ᳓वाहयामि । (41)]
+</details>
 </div>
 
 सावित्रीमावाहयामि। सरस्वतीमावाहयामि।
@@ -1325,6 +1386,10 @@ title = "०१ अभिगमन-कालक्रमः"
 मन्त्रः --
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/30_uttame_shikhare.md">
+उत्तमे᳓ [[शि᳓खरे|शिख᳓रे]] देवी᳓  
+भू᳓म्यां [[पर्वतमू᳓र्धनि|पर्वतमूर्ध᳓नि]] ।  
+ब्राह्मणे᳓भ्यो ह्य् अ᳙नुज्ञा᳓नङ्  
+ग᳓च्छ देवि यथासुख᳓म् । (45)
 </div>
 
 मित्रस्येतिमन्त्रस्य, 
@@ -1470,14 +1535,13 @@ title = "०१ अभिगमन-कालक्रमः"
 
 मन्त्रः --
 
-> कौरुक्षेत्रं पुण्यं जपति, कुरुक्षेत्रं वेदिक्षेत्रं ब्रह्मक्षेत्रं, प्रजापतिक्षेत्रमृषिक्षेत्रं जम्बूक्षेत्रं सम्मितं परिमितँ शयनं दयनं मध्वग्रं मधुशाखं पूति प्लक्षाणाकमसि स्थानमसि विराट्स्वराट् सविराट् सम्राट्पारि प्लवनं सौमनसं सुस्थानं सुगन्धिनित्यं कुरुक्षेत्रे वसताम्॥ 
-[[TODO: परिष्कार्यम्]]
+> कौरुक्षेत्रं पुण्यं जपति, कुरुक्षेत्रं वेदिक्षेत्रं ब्रह्मक्षेत्रं प्रजापतिक्षेत्रम् ऋषिक्षेत्रं जम्बूक्षेत्रं परिभुक्-क्षेत्रँ सम्मितं परिमितँ शयनं दयनं मध्वग्रं मधुशाखं पूति प्लक्षाणाकम् असि स्थानम् असि विराट् स्वराट् सविराट् सम्राट् पारिप्लवनं सौमनसं सुस्थानं सुगन्धि नित्यं कुरुक्षेत्रे वसताम् ॥
 
 महाव्याहृत्या जलमभिमन्त्र्य 
 
 मन्त्रः --
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ भूरग्नये\ च" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/04_bhUr_agnaye">
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/04_bhUr_agnaye">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ भूरग्नये च</summary>
 
 भू᳓रग्न᳓ये च पृथिव्यै᳓ च महते᳓ च स्वा᳓हा॥  
@@ -1511,15 +1575,169 @@ title = "०१ अभिगमन-कालक्रमः"
 
 मन्त्रः --
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०१|०२|०३|०४|०५|०६|०७|०८|०९|१०|११|१२|१३|१४|१५|१६)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/4/13_rAtrihomeShvapAM_homaH_1">
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०१|०२|०३|०४|०५|०६|०७|०८|०९|१०|११|१२|१३|१४|१५|१६|१७|१८|१९|२०)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/4/13_rAtrihomeShvapAM_homaH_1">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ कूप्याभ्यस्</summary>
+
+कू᳓प्याभ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ कूल्याभ्यस्</summary>
+
+कू᳓ल्याभ्यस्+++(=कूले भवाभ्यः)+++ स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ विकर्याभ्यस्</summary>
+
+विकर्या᳙भ्यस्+++(=भूविवरस्थाभ्यः)+++ स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ अवट्याभ्यस्</summary>
+
+अवट्या᳙भ्यस्+++(=गर्तस्थाभ्यः)+++ स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ खन्याभ्यस्</summary>
+
+ख᳓न्याभ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ ह्रद्याभ्यस्</summary>
+
+ह्र᳓द्याभ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ सूद्याभ्यस्</summary>
+
+सू᳓द्याभ्यस्+++(=अशोष्य-पङ्कस्थाभ्यः/ काष्ठादि-यन्त्रोन्नेयाभ्यः)+++ स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ सरस्याभ्यस्</summary>
+
++++(स्वयमुत्पन्न-)+++सरस्या᳙भ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ वैशन्तीभ्यस्</summary>
+
+वैशन्ती᳓भ्यस्+++(←आर्तास्वार्तासु स्फुटं पुनःपुनर्विशन्ति)+++ स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १० पल्वल्याभ्यस्</summary>
+
+पल्वल्या᳙भ्यस्+++(=वन्या जलाशयाः)+++ स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ११ वर्ष्याभ्यस्</summary>
+
+व᳓र्ष्याभ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १२ अवर्ष्याभ्यस्</summary>
+
+अवर्ष्या᳓भ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १३ ह्रादुनीभ्यस्</summary>
+
+ह्रा-दु᳓नीभ्यस्+++(=शब्दाभ्यः)+++ स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १४ पृष्वाभ्यस्</summary>
+
+पृ᳓+++(प्रु)+++ष्वाभ्यस्+++(←प्रुष्णाति सिञ्चतीति)+++ स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १५ स्यन्दमानाभ्यस्</summary>
+
+स्य᳓न्दमानाभ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १६ स्थावराभ्यस्</summary>
+
+स्थावरा᳓भ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १७ नादेयीभ्यस्</summary>
+
+नादेयी᳓भ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १८ सैन्धवीभ्यस्</summary>
+
+सैन्धवी᳓भ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १९ समुद्रियाभ्यस्</summary>
+
+समुद्रि᳓याभ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २० सर्वाभ्यस्</summary>
+
+स᳓र्वाभ्यस् स्वा᳓हा ॥ [39]
+</details>
 </div>
 
-सर्वाभ्यस्स्वाहा, अद्भ्यस्स्वाहा नादेयीभ्यस्स्वाहा, सैन्धवीभ्यस्वाहा, समुद्रियाभिस्स्वाहा, नादेयीभ्यस्स्वाहा वहन्तीभ्यस्स्वाहा परिवहन्तीभ्यस्स्वाहा समन्तं
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०१|०२|०३|०४|०५|०६|०७|०८|०९|१०|११|१२)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/4/14_rAtrihomeShvapAM_homaH_2">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ अद्भ्यस् स्वाहा</summary>
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०५|०६|०७|०८|०९|१०|११|१२)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/7/4/14_rAtrihomeShvapAM_homaH_2">
+अद्भ्य᳓स् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ वहन्तीभ्यस्</summary>
+
+व᳓हन्तीभ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ परिवहन्तीभ्यस्</summary>
+
+परिव᳓हन्तीभ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ समन्तव्ँ</summary>
+
+समन्तव्ँ᳓ व᳓हन्तीभ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ शीघ्रव्ँ</summary>
+
+शी᳓घ्रव्ँ व᳓हन्तीभ्यस्स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ शीभव्ँ</summary>
+
+शी᳓भव्ँ व᳓हन्तीभ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ उग्रव्ँ</summary>
+
+उग्रव्ँ᳓ व᳓हन्तीभ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ भीमव्ँ</summary>
+
+भीमव्ँ᳓ व᳓हन्तीभ्यस् स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ अम्भोभ्यस्</summary>
+
+अ᳓म्भोभ्यस् स्वा᳓हा । +++(अम्भांसि अस्मिन् लोके भवाः आपः 'अयं वै लोकोम्भांसि' इति ब्राह्मणम् ।)+++
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १० नभोभ्यस् स्वाहा</summary>
+
+न᳓भोभ्यस् +++(अन्तरिक्षस्थाभ्यः)+++ स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ११ महोभ्यस् स्वाहा</summary>
+
+म᳓होभ्यस् +++(द्युस्थाभ्यः)+++ स्वा᳓हा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १२ सर्वस्मै स्वाहा</summary>
+
+स᳓र्वस्मै स्वा᳓हा ॥ [40]
+</details>
 </div>
-
-[[TODO: परिष्कार्यम्]]
 
 इति देवतीर्थेन पूर्वदिशि गोशृङ्गमात्रमुद्धृत्य तर्पयेत् 
 
@@ -1638,9 +1856,22 @@ title = "०१ अभिगमन-कालक्रमः"
 > हरिः ॐ। हरिः ॐ।
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०१|०२)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ इषे त्वा</summary>
+
++++(हे शाखे!)+++ इषे᳓+++(=अन्नाय सवैरिष्टाय [सन्नायलक्षणाय])+++ त्वा  ।+++(र५)+++  
+ऊर्जे᳓ त्वा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ वायवस् स्थ</summary>
+
++++(हे वत्साः! धेनोः सकाशाद्)+++ वाय᳓वस् +++(=गन्तारः)+++ स्थ +++(अन्तरिक्ष-देवत्यत्वात्)+++।  
+उपाय᳓वस् +++(=उपगन्तारः)+++ स्थ +++(दोहनकाले)+++।+++(र५)+++
+</details>
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH/14_devo_vas.md">
+देवो᳓ वस् सविता᳓ +++(प्रसूत्या)+++ **प्रा᳓र्पयतु**+++(=प्रस्थापयतु)+++  
+श्रे᳓ष्ठतमाय क᳓र्मणे +++(यज्ञाय)+++। +++(र५)+++
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/001/01_agnimILe_purohitaM.md">
@@ -1662,21 +1893,51 @@ title = "०१ अभिगमन-कालक्रमः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०१|०२)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ इषे त्वा</summary>
+
++++(हे शाखे!)+++ इषे᳓+++(=अन्नाय सवैरिष्टाय [सन्नायलक्षणाय])+++ त्वा  ।+++(र५)+++  
+ऊर्जे᳓ त्वा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ वायवस् स्थ</summary>
+
++++(हे वत्साः! धेनोः सकाशाद्)+++ वाय᳓वस् +++(=गन्तारः)+++ स्थ +++(अन्तरिक्ष-देवत्यत्वात्)+++।  
+उपाय᳓वस् +++(=उपगन्तारः)+++ स्थ +++(दोहनकाले)+++।+++(र५)+++
+</details>
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH/14_devo_vas.md">
+देवो᳓ वस् सविता᳓ +++(प्रसूत्या)+++ **प्रा᳓र्पयतु**+++(=प्रस्थापयतु)+++  
+श्रे᳓ष्ठतमाय क᳓र्मणे +++(यज्ञाय)+++। +++(र५)+++
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH/19_A_pyAyadhvam.md">
++++(वत्सैर्)+++ **आ᳓ प्यायध्वम्** अघ्निया+++(=अहननार्हाः)+++ देव-भाग᳓म्। 
+ऊ᳓र्जस्वतीᳶ प᳓यस्वतीᳶ  
+प्रजा᳓-वतीर् अन्-अमीवा᳓ अ-यक्ष्मा᳓  
+**मा᳓** वस् स्तेन᳓ **ईशत**+++(=स्ववशं कुर्यात्)+++ मा᳓ऽघ᳓शँसः।+++(र४)+++
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ रुद्रस्य\ हेतिः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH">
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ रुद्रस्य हेतिः</summary>
+
+रुद्र᳓स्य हेतिःᳶ᳓  
+प᳓रि वो **वृणक्तु**+++(=वर्जयतु)+++।+++(र४)+++  
+</details>
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/01/01_dhruvA_asmin_go.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ध्रुवा᳓ अस्मि᳓न् गो᳓-पतौ स्यात बह्वीः᳓
+</details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०४\ यजमानस्य\ पशून्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH">
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ यजमानस्य पशून्</summary>
+
++++(हे शाखे)+++ य᳓जमानस्य पशू᳓न् पाहि ॥ 
+</details>
 </div>
 
 हरिः ॐ हरिः ओम्। यथाकाममध्यापयेदिति। 

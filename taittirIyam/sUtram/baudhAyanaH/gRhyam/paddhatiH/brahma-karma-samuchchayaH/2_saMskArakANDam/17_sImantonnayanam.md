@@ -98,7 +98,7 @@ title = "१७ सीमन्तोन्नयनम्"
 
 अन्विदनुमते॰ तारिषः स्वाहा ॥ अनुमन्यता॰ यच्छतु स्वाहा ॥ यस्यामिदं॰ यच्छतु स्वाहा ॥ (एतेषां चतुर्णां, अनुमत्या इदं॰) ॥ राकामहं॰ उक्थ्यँ स्वाहा ॥ यास्तै राके॰ रराणा स्वाहा ॥ (द्वयोः, राकाया इदं॰) ॥ सिनीवालि॰ दिदिहि नः स्वाहा ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ १६\ या\ सुपाणिस्" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/1/11_chitrAdiyAjyApuronuvAkyAH">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/1/11_chitrAdiyAjyApuronuvAkyAH">
 <details open><summary>विश्वास-प्रस्तुतिः - १६ या सुपाणिस्</summary>
 
 या᳓ सुपाणि᳓स् स्वङ्गुरि᳓स्  

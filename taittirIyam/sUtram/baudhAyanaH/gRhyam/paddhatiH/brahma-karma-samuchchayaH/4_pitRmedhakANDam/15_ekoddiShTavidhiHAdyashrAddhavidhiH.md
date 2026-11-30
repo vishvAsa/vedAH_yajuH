@@ -139,8 +139,25 @@ title = "१५ एकोद्दिष्टविधिः(आद्यश्
 
 इति तिसृभिः प्रत्यृचम् । अथैनत्सर्वाभिरङ्गुलीभिः समुदायुत्याऽभिमृशति-
 
-> सोमस्य त्विषिरसि तवेव मे त्विषिर्भूयादमृतमसि मृत्योर्मा पाहि दिद्योन्मा पाहि 
-[[TOTO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/10/15_somasya_tviShir_asi.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सो᳓मस्य त्वि᳓षिर् असि त᳓वेव मे त्वि᳓षिर् भूयात्।
+</details>
+</div>
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास-प्रस्तुतिः - (?:०१|०२)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/8_rAjasUyAdi/14_rAjasUyAbhiShekAdimantrAH">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ अमृतम् असि,</summary>
+
+अमृ᳓तम् असि,  
+मृत्यो᳓र् मा पाहि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ दिद्योन् मा</summary>
+
+दिद्यो᳓न्+++(→विद्युतः)+++ मा पाहि ।
+</details>
+</div>
 
 इति ॥ तस्मिन्यत्किञ्चिदापतितं स्यात्तदङ्गुष्ठेन महानाम्न्या चोपसङ्गृह्यमां दिशं निरस्यति – 
 
@@ -216,8 +233,23 @@ title = "१५ एकोद्दिष्टविधिः(आद्यश्
 
 इति द्वाभ्यां (षोडशाऽऽवृत्ताभ्याम् ) 
 
-> यमाय सोमँसुनुत यमाय जुहुता हविः। यमँ ह यज्ञो गच्छत्यग्निदूतो अरङ्कृतः स्वाहा ॥ यमाय घृतवद्धविर्जुहोत प्र च तिष्ठत । स नो देवेष्वायमद्दीर्घमायुः प्रजीवसे स्वाहा
-[[‌TODO : परिष्कार्यम्]]
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/014/13_yamAya_somaM.md">
+यमा᳓य सो᳓मँ **सुनुत**  
+यमा᳓य **जुहुता** हविः᳓ ।  
+यमँ᳓ ह यज्ञो᳓ **गच्छत्य्**  
+अग्नि᳓-दूतो अ᳓रङ्-कृतः ।
+</div>
+
+स्वाहा ॥
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/014/14_yamAya_ghRtavaddhavirjuhota.md">
+यमा᳓य घृत᳓वद्-धवि᳓र्  
+**जुहो᳓त** प्र᳓ च **तिष्ठत** ।  
+स᳓ नो देवे᳓ष्व् **आ᳓यमद्**  
+दीर्घ᳓म् आ᳓युः प्र᳓ जीव᳓से ।
+</div>
+
+स्वाहा
 
 इति ॥ यमायेदं॰ ॥ प्रत्येकं पुरस्तादुपरिष्टाच्च स्रुवाहुतिं जुहुयात् ॥ अथ दर्वीं प्रहृत्याऽभिहुत्याऽग्निसमीपे दक्षिणाग्रेषु दर्भेषु "मार्जयताममुकप्रेतः" इति तिलोदकं दत्वा 
 

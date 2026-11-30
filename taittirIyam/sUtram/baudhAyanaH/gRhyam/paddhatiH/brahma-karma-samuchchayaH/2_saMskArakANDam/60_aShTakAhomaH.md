@@ -92,7 +92,7 @@ title = "६० अष्टकाहोमः"
 प्रजा᳓मे᳓का र᳓क्षत्यू᳓र्जमे᳓का [21]  व्रत᳓मे᳓का रक्षति देवयूना᳓म् ॥
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०१\ चतुष्टोमो" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ चतुष्टोमो</summary>
 
 चतुष्टोमो᳓ अभवद्या᳓ तुरी᳓या यज्ञ᳓स्य पक्षा᳓वृषयो भ᳓वन्ती ।  
@@ -130,7 +130,7 @@ title = "६० अष्टकाहोमः"
 भूया᳓समस्य सुमतौ᳓ य᳓था यूय᳓मन्या᳓ वो अन्या᳓म᳓ति मा᳓ प्र᳓ युक्त ।
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०२\ पञ्च" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ पञ्च</summary>
 
 प᳓ञ्च व्यु᳙ष्टीर᳓नु प᳓ञ्च दो᳓हा गा᳓म्प᳓ञ्चनाम्नीमृत᳓वो᳓ऽनु प᳓ञ्च ।  
@@ -143,7 +143,7 @@ title = "६० अष्टकाहोमः"
 सू᳓र्यस्यै᳓का च᳓रति निष्कृते᳓षु घर्म᳓स्यै᳓का सवितै᳓कान्नि᳓ यच्छति ।
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="विश्वास\-प्रस्तुतिः\ \-\ ०३\ या\ प्रथमा" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/3/11_chaturthachitau_vyuShTisanjnakeShTakopadhaAnam">
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ या प्रथमा</summary>
 
 या᳓ प्रथमा᳓ व्यौ᳓च्छत्सा᳓ धेनु᳓रभवद्यमे᳓ ।  

@@ -1500,7 +1500,7 @@ Then (he chants), "This is thy seasonal source (womb), born from which you shone
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M-3.14)
+(Non-differing pada-s from the almost identical AV-3.20.1)
 
 - अय᳓म्
 - ते
@@ -1522,7 +1522,7 @@ Then (he chants), "This is thy seasonal source (womb), born from which you shone
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M-3.14)
+(Non-differing pada-s from the almost identical AV-3.20.1)
 
 - अय᳓म्
 - ते
@@ -1587,7 +1587,7 @@ Then (he chants), "This is thy seasonal source (womb), born from which you shone
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M-3.14)
+(Non-differing pada-s from the almost identical AV-3.20.1)
 
 - अय᳓म्
 - ते
