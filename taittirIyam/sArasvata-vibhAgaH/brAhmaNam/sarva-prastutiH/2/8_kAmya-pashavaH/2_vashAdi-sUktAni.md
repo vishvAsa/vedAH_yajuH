@@ -3260,11 +3260,96 @@ Yours is all this around that has cattle,
 भक्षीम᳓हि ते प्र᳓यतस्य व᳓स्वः ।
 </details>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/20/087/06_tavedaM_vishvamabhitaH.md">
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/098/06_tavedaM_vishvamabhitaH.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Griffith</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-Thine is this world of flocks and herds around thee, which with the eye of Surya thou beholdest. Thou, Indra, art alone the Lord of cattle: may we enjoy the treasure which thou givest.
+- देवता - इन्द्रः
+- ऋषिः - वसिष्ठः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+त᳓वेदं᳓ वि᳓श्वम् अभि᳓तः पशव्यं᳙  
+य᳓त् प᳓श्यसि च᳓क्षसा सू᳓रियस्य  
+ग᳓वाम् असि गो᳓पतिर् ए᳓क इन्द्र  
+भक्षीम᳓हि ते प्र᳓यतस्य व᳓स्वः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Strophic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+abhítas ← abhítas (invariable)  
+{}
+
+idám ← ayám (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+paśavyàm ← paśavyà- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+táva ← tvám (pronoun)  
+{case:GEN, number:SG}
+
+víśvam ← víśva- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+cákṣasā ← cákṣas- (nominal stem)  
+{case:INS, gender:N, number:SG}
+
+páśyasi ← √paś- (root)  
+{number:SG, person:2, mood:IND, tense:PRS, voice:ACT}
+
+sū́ryasya ← sū́rya- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+yát ← yá- (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+asi ← √as- 1 (root)  
+{number:SG, person:2, mood:IND, tense:PRS, voice:ACT}
+
+ékaḥ ← éka- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+gávām ← gáv- ~ gó- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+gópatiḥ ← gópati- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+indra ← índra- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+bhakṣīmáhi ← √bhaj- (root)  
+{number:PL, person:1, mood:OPT, tense:AOR, voice:MED}
+
+práyatasya ← √yam- (root)  
+{case:GEN, gender:M, number:SG, non-finite:PPP}
+
+te ← tvám (pronoun)  
+{case:DAT, number:SG}
+
+vásvaḥ ← vásu- (nominal stem)  
+{case:GEN, gender:N, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+तवे॒दं विश्व॑म॒भितः॑ पश॒व्यं१॒॑ यत्पश्य॑सि॒ चक्ष॑सा॒ सूर्य॑स्य ।  
+गवा॑मसि॒ गोप॑ति॒रेक॑ इन्द्र भक्षी॒महि॑ ते॒ प्रय॑तस्य॒ वस्वः॑ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -3281,12 +3366,154 @@ Thine is this world of flocks and herds around thee, which with the eye of Surya
 भ॒क्षी॒महि॑ ते॒ प्रय॑तस्य॒ वस्वः॑ ।
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+तव॑ । इ॒दम् । विश्व॑म् । अ॒भितः॑ । प॒श॒व्य॑म् । यत् । पश्य॑सि । चक्ष॑सा । सूर्य॑स्य ।  
+गवा॑म् । अ॒सि॒ । गोऽप॑तिः । एकः॑ । इ॒न्द्र॒ । भ॒क्षी॒महि॑ । ते॒ । प्रऽय॑तस्य । वस्वः॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 तव॑। इ॒दम्। विश्व॑म्। अ॒भित॑। प॒श॒व्य॑म्। यत्। पश्य॑सि। चक्ष॑सा। सूर्य॑स्य। गवा॑म्। अ॒सि॒। गोऽप॑तिः। एकः॑। इ॒न्द्र॒। भ॒क्षी॒महि॑। ते॒। प्रऽय॑तस्य। वस्वः॑। ८७.६।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *tavedaṃ* ← *tava* ← *tvad*
+- \[noun\], genitive, singular
+- “you.”
+
+_________
+
+- *tavedaṃ* ← *idam*
+- \[noun\], nominative, singular, neuter
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *viśvam* ← *viśva*
+- \[noun\], nominative, singular, neuter
+- “all(a); whole; complete; each(a); viśva \[word\]; completely;
+    wholly.”
+
+_________
+
+- *abhitaḥ* ← *abhitas*
+- \[adverb\]
+- “about; around; regarding; about.”
+
+_________
+
+- *paśavyaṃ* ← *paśavyam* ← *paśavya*
+- \[noun\], nominative, singular, neuter
+
+_________
+
+- *yat* ← *yad*
+- \[noun\], accusative, singular, neuter
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *paśyasi* ← *paś*
+- \[verb\], singular, Present indikative
+- “see; view; watch; meet; observe; think of; look; examine; behold;
+    visit; understand.”
+
+_________
+
+- *cakṣasā* ← *cakṣas*
+- \[noun\], instrumental, singular, neuter
+- “eye; look; radiance.”
+
+_________
+
+- *sūryasya* ← *sūrya*
+- \[noun\], genitive, singular, masculine
+- “sun; Surya; sūrya \[word\]; right nostril; twelve; Calotropis
+    gigantea Beng.; sūryakānta; sunlight; best.”
+
+_________
+
+- *gavām* ← *go*
+- \[noun\], genitive, plural, masculine
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *asi* ← *as*
+- \[verb\], singular, Present indikative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *gopatir* ← *go*
+- \[noun\], masculine
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *gopatir* ← *patiḥ* ← *pati*
+- \[noun\], nominative, singular, masculine
+- “husband; overlord; king; deity; īśvara; ruler; pati \[word\];
+    commanding officer; leader; owner; mayor; lord.”
+
+_________
+
+- *eka* ← *ekaḥ* ← *eka*
+- \[noun\], nominative, singular, masculine
+- “one; single(a); alone(p); some(a); single(a); eka \[word\];
+    alone(p); excellent; each(a); some(a); one; same; alone(p); some(a);
+    consistent; any(a); undifferentiated; disjunct.”
+
+_________
+
+- *indra*
+- \[noun\], vocative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *bhakṣīmahi* ← *bhakṣ*
+- \[verb\], plural, Aorist optative
+- “eat; feed.”
+
+_________
+
+- *te* ← *tvad*
+- \[noun\], genitive, singular
+- “you.”
+
+_________
+
+- *prayatasya* ← *prayam* ← *√yam*
+- \[verb noun\], genitive, singular
+- “give; emit; send; transmit.”
+
+_________
+
+- *vasvaḥ* ← *vasu*
+- \[noun\], genitive, singular, neuter
+- “wealth; property; gold; vasu \[word\]; ruby; treasure; jewel.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+यत्- यदा। सूर्यस्य- सवितुः। चक्षसा- तेजसा। पश्यसि- प्रकाशयसि। तदा। तव- ते। इदम्-  एतत्। विश्वम्- सर्वम्। अभितः। पशव्यम्- दर्शनम्। पश्यतीति पशुरिति यास्कः। इन्द्र। एकः।  गवां गोपतिः- चिद्रश्मिपालकः। असि- भवसि। ते- तव। प्रयतस्य- नियतम्। वस्वः- धनम्।  भक्षीमहि- भजेमहि॥६॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे इन्द्र **पशव्यम्** । पशवो द्विविधा द्विपादश्चतुष्पादश्च । तेभ्यो हितम् **अभितः** सर्वतो विद्यमानम् **इदं** **विश्वं** सर्वं जगत् **तवेत्** तवैव स्वभूतम् । **सूर्यस्य** प्रेरकस्यादित्यस्य **चक्षसा** तेजसा **यत्** विश्वं **पश्यसि** त्वं प्रकाशयसि । अपि च हे **इन्द्र** **एकः** एव त्वं **गोपतिः** **असि** । न केवलमेकस्या एव गोः पतिः अपि तु सर्वासामित्याह **गवाम्** इति । अतः कारणात् **ते** त्वया **प्रयतस्य** प्रत्तस्य । द्वितीयार्थे षष्ठी । प्रत्तं **वस्वः** धनं **भक्षीमहि** भजेमहि ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - इन्द्रः
 - वसिष्ठः
@@ -3317,6 +3544,78 @@ Thine is this world of flocks and herds around thee, which with the eye of Surya
 <details><summary>सायण-टीका</summary>
 
 हे इन्द्र सूर्यस्य चक्षसा प्रकाशेन यद्विश्वं पश्यसि, तदिदं विश्वमभितः सर्वतः पशव्यं पशुयुक्तं तवाधीनमिति शेषः । त्वमेक एव गवां मध्ये गोपतिरसि प्रशस्तगोस्वामी भवसि । प्रयतस्य प्रयतमानस्य ते तव वस्वः वसूनि धनानि भक्षीमहि अनुभूयास्म ।
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Thine is all this animal world around you, which you illumine with the light of the sun; you, **Indra**, are theone lord of cattle, thence may we possess wealh bestowed by you.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Yours is all this (wealth in) livestock all around, which you see with the  eye of the sun.  
+You alone are the cowherd of cows, Indra. Might we share in your  
+proffered goods.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thine is this world of flocks and herds around thee, which with the eye of Surya thou beholdest.  
+     Thou, Indra, art alone the Lord of cattle; may we enjoy the treasure which thou givest.
+</details>
+
+<details><summary>Geldner</summary>
+
+Dir gehört der ganze Viehreichtum allenthalben, den du durch der Sonne Auge siehst. Du bist der einzige Herr der Rinder, Indra. Wir möchten an deinem verschenkten Gute Anteil haben.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Dein Eigenthum ist rings der Welten Heerde, die mit der Sonne Auge du beschauest; Du Indra bist allein der Herr der Rinder, mach theilhaft uns des Gutes, das du bietest.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Все это богатство из скота целиком твое,  
+(То,) которое ты озираешь глазом солнца.  
+Ты единственный господин коров, о Индра.  
+Пусть насладимся мы подаренным тобой добром!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- वसिष्ठः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>आर्यमुनि - विषयः</summary>
+
+जिस परमात्मा की कृपा से पूर्वोक्त विद्वान् उक्त ऐश्वर्य को प्राप्त होता है, अब सूक्त की समाप्ति में उसका वर्णन करते हैं।
+</details>
+
+<details><summary>आर्यमुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे परमात्मन् ! (तव, इदम्, विश्वम्) तुम्हारा जो यह संसार है, यह (अभितः) सब ओर से (पशव्यम्) प्राणिमात्र का हितकर है, क्योंकि (यत्, पश्यसि) तुम इसके प्रकाशक हो (चक्षसा) और अपने तेज से आप (सूर्यस्य) सूर्य के भी प्रकाशक हैं, (इन्द्रः) “इन्दतीतीन्द्रः, इदि परमैश्वर्ये” हे परमात्मन् ! तुम (एकः) अकेले ही (गवाम्, असि) सब विभूतियों के आधार हो और (गोपतिः) सब विभूतियों के पति हो। (ते) तुम्हारा (प्रयतस्य) दिया हुआ (वस्वः) ऐश्वर्य (भक्षीमहि) हम भोगें ॥६॥
+</details>
+
+<details><summary>आर्यमुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  हे परमात्मन् ! आप सम्पूर्ण विश्व के प्रकाशक हैं और आपका यह संसार प्राणिमात्र के लिये सुखदायक है, जो कुछ हम इसमें दुःखप्रद अर्थात् दुःखदायक देखते हैं, वह सब हमारे ही अज्ञान का फल है ॥६॥
+</details>
+
+<details><summary>आर्यमुनि (सं) - विषयः</summary>
+
+अथ सूक्तसमाप्तौ परमात्मा ऐश्वर्य्यदातृत्वेन वर्ण्यते।
+</details>
+
+<details><summary>आर्यमुनि  (सं)- पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे भगवन् ! (तव, इदम्, विश्वम्) तवेदं दृश्यमानं भुवनमखिलं (अभितः) सर्वतः (पशव्यम्) हितमस्ति यतः (यत्, पश्यसि) त्वमेवास्य प्रकाशकः (चक्षसा) स्वतेजसा (सूर्यस्य) सूर्यस्यापि प्रकाशकश्च (इन्द्र) हे परमात्मन् ! (एकः) केवल एकस्त्वं (गवाम्, असि) विभूतीनामाधारोऽसि (गोपतिः) विभूतीनामीश्वरोऽसि च (ते) तव (प्रयतस्य) दत्तस्य (वस्वः) धनादेः (भक्षीमहि) वयं भोक्तारो भवेम ॥६॥
 </details>
 </details>
 </div>
@@ -3527,6 +3826,12 @@ vā́jaratnām ← vā́jaratna- (nominal stem)
 अस्मे᳓ धेहि य᳓वमद् गो᳓मद् इन्द्र कृधी᳓ धि᳓यं जरित्रे᳓ वा᳓जरत्नाम्
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+आ॒राच्छत्रु॒मप॑ बाधस्व दू॒रमु॒ग्रो यः शम्बः॑ पुरुहूत॒ तेन॑।  
+अ॒स्मे धे॑हि॒ यव॑म॒द्गोम॑दिन्द्र कृ॒धी धियं॑ जरि॒त्रे वाज॑रत्नाम् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 आ॒रात् । शत्रु॑म् । अप॑ । बा॒ध॒स्व॒ । दू॒रम् । उ॒ग्रः । यः । शम्बः॑ । पु॒रु॒ऽहू॒त॒ । तेन॑ ।  
@@ -3557,6 +3862,11 @@ vā́jaratnām ← vā́jaratna- (nominal stem)
 - धि᳓यम्
 - जरित्रे᳓
 - वा᳓ज-रत्नाम्
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+आ॒रात्। शत्रू॑न्। अप॑। बा॒ध॒स्व॒। दू॒रम्। उ॒ग्रः। यः। शम्बः॑। पु॒रु॒ऽहू॒त॒। तेन॑। अ॒स्मै इति॑। धे॒ह‍ि॒। यव॑ऽमत्। गोऽम॑त्। इ॒न्द्र॒। कृ॒धि। धिय॑म्। ज॒रि॒त्रे। वाज॑ऽरत्नाम्। ८९.७।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -3710,6 +4020,34 @@ _________
 हे पुरुहूत बहुभिर्यजमानैराहूतेन्द्र, उग्रः क्रूरो यः शम्बनामकोऽसुरोऽस्ति तेन सहितं आरात्समीपे वर्तमानं शत्रुं दूरं यथा भवति तथाऽपबाधस्व । हे इन्द्र यवमत् यवैः प्रभूतैरुपेतं गोमत् बहुभिर्गोभिरुपेतं धनं अस्मे धेहि अस्मासु स्थापय । जरित्रे जरणशीले मयि वाजरत्नां अन्नेन रत्नैश्च संपूर्णां धियं अनुग्रहबुद्धिं कृधि कुरु ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- कृष्णः
+- त्रिष्टुप्
+- सूक्त-८९
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+मनुष्य के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (पुरुहूत) हे बहुत प्रकार बुलाये गये ! [वीर] (यः) जो (शम्बः) तेरा वज्र (उग्रः) प्रचण्ड है, (तेन) उससे (शत्रुम्) शत्रु को (आरात्) दूर से (दूरम्) दूर (अप बाधस्व) हटा दे। (इन्द्र) हे इन्द्र ! [बड़े प्रतापी वीर] (अस्मे) हमको (यवमत्) अन्नवाला (गोमत्) विद्याओं और गौओं वाला धन (धेहि) दे और (जरित्रे) स्तोता [गुण प्रसिद्ध करनेवाले] कि लिये (धियम्) बुद्धि को (वाजरत्नाम्) बलों और सुवर्ण आदि रत्नोंवाली (कृधि) कर ॥७॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  वीर प्रधान पुरुष अपने प्रचण्ड दण्डदान से शत्रुओं को हटाकर प्रजागणों को विद्याद्वारा पराक्रमी और धनाढ्य बनावे ॥७॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ७−(आरात्) दूरात् (शत्रुम्) (अप बाधस्व) अपगमय (दूरम्) (उग्रः) प्रचण्डः (यः) (शम्बः) अ० ९।२।६। शम्ब इति वज्रनाम, शमयतेर्वा शाततेर्वा-निरु० ।२४। वज्रः (पुरुहूत) हे बहुविधाहूत (तेन) वज्रेण (अस्मे) अस्मभ्यम् (धेहि) देहि (यवमत्) अन्नयुक्तम् (गोमत्) गोभिर्विद्याभिर्धेनुभिश्च युक्तं धनम् (इन्द्र) हे महाप्रतापिन् वीर (कृधि) कुरु (धियम्) प्रज्ञाम् (जरित्रे) स्तोत्रे (वाजरत्नाम्) वाजैर्बलैः सुवर्णादिरत्नैश्च युक्ताम् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -3845,25 +4183,84 @@ To the creator, for he is pure;
 वि᳓ सप्त᳓रश्मिरधमत्त᳓माँसि ॥ 13 ॥
 </details>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/20/088/04_bRhaspatiH_prathamam.md">
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/050/04_bRhaspatiH_prathamaM.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Griffith</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-Brihaspati, when first he had his being from mighty splendour in supremest heaven. Strong, with his sevenfold mouth, with noise of thunder, with his seven rays blew and dispersed the darkness.
+- देवता - बृहस्पतिः
+- ऋषिः - वामदेवो गौतमः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Bṛhaspati, first being born from the great light in the highest firmament,  
-seven-mouthed, born of great might, with a roar, seven-rayed, blew away the darknesses.
+बृ᳓हस्प᳓तिः प्रथमं᳓ जा᳓यमानो  
+महो᳓ ज्यो᳓तिषः परमे᳓ वि᳓ओमन्  
+सप्ता᳓सियस् तुविजातो᳓ र᳓वेण  
+वि᳓ सप्त᳓रश्मिर् अधमत् त᳓मांसि
 </details>
 
-<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+<details><summary>Vedaweb annotation</summary>
 
-“ā no divas…”  
-[The text has:] “bṛhaspate juṣasva naḥ…”  
-Bṛhaspati, when first being born from the great light in the highest firmament,  
-seven-mouthed, mighty-born, with a roar, seven-rayed, blew away the darknesses.
+_________
+**Strata**  
+Normal
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+bŕ̥haspátiḥ ← bŕ̥haspáti- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+jā́yamānaḥ ← √janⁱ- (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:MED}
+
+prathamám ← prathamá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+jyótiṣaḥ ← jyótis- (nominal stem)  
+{case:ABL, gender:N, number:SG}
+
+maháḥ ← máh- (nominal stem)  
+{case:ABL, number:SG}
+
+paramé ← paramá- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+vyòman ← vyòman- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+ráveṇa ← ráva- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+saptā́syaḥ ← saptā́sya- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+tuvijātáḥ ← tuvijātá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+adhamat ← √dhamⁱ- (root)  
+{number:SG, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+saptáraśmiḥ ← saptáraśmi- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+támāṁsi ← támas- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+ví ← ví (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+बृह॒स्पतिः॑ प्रथ॒मं जाय॑मानो म॒हो ज्योति॑षः पर॒मे व्यो॑मन् ।  
+स॒प्तास्य॑स्तुविजा॒तो रवे॑ण॒ वि स॒प्तर॑श्मिरधम॒त्तमां॑सि ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -3886,7 +4283,13 @@ seven-mouthed, mighty-born, with a roar, seven-rayed, blew away the darknesses.
 सप्ता᳓स्यस्तुविजातो᳓ र᳓वेण वि᳓ सप्त᳓रश्मिरधमत्त᳓मँसि
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+बृह॒स्पतिः॑ । प्र॒थ॒मम् । जाय॑मानः । म॒हः । ज्योति॑षः । प॒र॒मे । विऽओ॑मन् ।  
+स॒प्तऽआ॑स्यः । तु॒वि॒ऽजा॒तः । रवे॑ण । वि । स॒प्तऽर॑श्मिः । अ॒ध॒म॒त् । तमां॑सि ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 बृह॒स्पतिः॑। प्र॒थ॒मम्। जाय॑मानः। म॒हः। ज्योति॑षः। प॒र॒मे। विऽओ॑मन्। स॒प्तऽआ॑स्यः। तु॒वि॒ऽजा॒तः। रवे॑ण। वि। स॒प्तऽर॑श्मिः। अ॒ध॒म॒त्। तमां॑सि। ८८.४।
 </details>
@@ -3898,7 +4301,7 @@ seven-mouthed, mighty-born, with a roar, seven-rayed, blew away the darknesses.
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-20.88.4)
+(Non-differing pada-s from the almost identical RV-4.50.4)
 
 - बृ᳓हस्-प᳓तिः
 - प्रथम᳓म्
@@ -3916,7 +4319,130 @@ seven-mouthed, mighty-born, with a roar, seven-rayed, blew away the darknesses.
 - त᳓मांसि
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *bṛhaspatiḥ* ← *bṛhaspati*
+- \[noun\], nominative, singular, masculine
+- “Brihaspati; Jupiter; Bṛhaspati.”
+
+_________
+
+- *prathamaṃ* ← *prathamam* ← *prathama*
+- \[noun\], accusative, singular, neuter
+- “first; prathama \[word\]; third; young; chief(a); best;
+    antecedent.”
+
+_________
+
+- *jāyamāno* ← *jāyamānaḥ* ← *jan*
+- \[verb noun\], nominative, singular
+- “become; originate; be born; transform; happen; result; grow; beget;
+    produce; create; conceive; separate; cause; give birth; grow;
+    produce; generate; be; become; arise; come on.”
+
+_________
+
+- *maho* ← *mahaḥ* ← *mah*
+- \[noun\], genitive, singular, neuter
+- “great; great; distinguished; much(a); adult; long; high.”
+
+_________
+
+- *jyotiṣaḥ* ← *jyotis*
+- \[noun\], genitive, singular, neuter
+- “light; star; luminosity; fire; jyotis \[word\]; digestion; planet;
+    light; sunlight.”
+
+_________
+
+- *parame* ← *parama*
+- \[noun\], locative, singular, neuter
+- “extreme; best; excellent; highest; highest; devoted(p); maximal;
+    distant; parama \[word\]; very; farthermost.”
+
+_________
+
+- *vyoman*
+- \[noun\], locative, singular, neuter
+- “abhra; sky; ākāśa; Svarga; Vyoman.”
+
+_________
+
+- *saptāsyas* ← *sapta* ← *saptan*
+- \[noun\]
+- “seven; seventh.”
+
+_________
+
+- *saptāsyas* ← *āsyaḥ* ← *āsya*
+- \[noun\], nominative, singular, masculine
+- “mouth; mouth; aperture; face; mukha; jaw; point.”
+
+_________
+
+- *tuvijāto* ← *tuvi*
+- \[noun\]
+- “mighty; very; diverse; much(a); many.”
+
+_________
+
+- *tuvijāto* ← *jātaḥ* ← *jan*
+- \[verb noun\], nominative, singular
+- “become; originate; be born; transform; happen; result; grow; beget;
+    produce; create; conceive; separate; cause; give birth; grow;
+    produce; generate; be; become; arise; come on.”
+
+_________
+
+- *raveṇa* ← *rava*
+- \[noun\], instrumental, singular, masculine
+- “sound; howl; thunder; cry; talk; cry.”
+
+_________
+
+- *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *saptaraśmir* ← *sapta* ← *saptan*
+- \[noun\]
+- “seven; seventh.”
+
+_________
+
+- *saptaraśmir* ← *raśmiḥ* ← *raśmi*
+- \[noun\], nominative, singular, masculine
+- “beam; rein; sunbeam; shininess; cord.”
+
+_________
+
+- *adhamat* ← *dham*
+- \[verb\], singular, Imperfect
+- “heat; blow; fan; blow; ignite; blow; inflate.”
+
+_________
+
+- *tamāṃsi* ← *tamas*
+- \[noun\], accusative, plural, neuter
+- “dark; darkness; Tamas; tamas \[word\]; faint; tamas; gloom;
+    ignorance.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+बृहस्पतिः। प्रथमम्- आदौ। जायमानः- उद्भूतः। महः- महतः। ज्योतिषः- प्रकाशस्य। परमे-  श्रेष्ठे। व्योमन्- नभसि। चिदाकाश इति भावः। सप्तास्यः- सप्तसाधनभूमिकास्यः। तुविजातः-  बहुधोद्भूतः। सप्तरश्मिः- सप्तसाधनभूमिकास्थचित्किरणसम्पन्नः। तमांसि- अन्धकारम्। वि-  विशेषेण। अधमत्- अनाशयत्॥४॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+अयं **बृहस्पतिः** मन्त्राभिमानी देवः **महः** महतः **ज्योतिषः** दीप्तस्य आदित्यस्य  **परमे** निरतिशये **व्योमन्** व्योमनि **प्रथमं** **जायमानः** प्रादुर्भवन् **सप्तास्यः** सप्तच्छन्दोमयमुखः **तुविजातः** बहुप्रकारं संभूतः **रवेण** शब्देन **सप्तरश्मिः** सर्पणस्वभावतेजोयुक्तः **तमांसि** **वि** **अधमत्** ।' धमतिर्गतिकर्मा ' ( निरु. ६. २ ) इति निरुक्तम् । विविधं गच्छति । नाशयतीत्यर्थः ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - बृहस्पतिः
 - वामदेवः
@@ -3953,6 +4479,128 @@ seven-mouthed, mighty-born, with a roar, seven-rayed, blew away the darknesses.
 
 - **[160_4]** Dies Wort in allen Mss. ohne Accent; dieser daher von mir ergänzt. (This word without accent in all mss.; hence this supplied by me.)
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“**Bṛhaspati**, when first being born in the highest heaven of supreme light, seven-mouthed, multiform, (combined) with sound, and seven-rayed, has subdued the darkness.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Seven-mouthed: the seven metres are said to be his mouths
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Br̥haspati, on first being born from the great light, in the farthest  distant heaven,  
+he, possessing seven mouths [=Aṅgirases] and seven reins [=seers?],  being powerfully born, blew apart the dark shades with  
+his roar.
+</details>
+
+<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/04/050/01-06.md">
+<details><summary><h2>01-06 ...{Loading}...</h2></summary>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+As indicated in the published introduction, this section concerns the unitary figure (Indra-)Bṛhaspati, here insistently identified as Bṛhaspati: there are 7 occurrences of the name in 6 vss., one in each save for two in vs. 2.
+</details>
+
+</details>
+</div>
+
+<details><summary>Griffith</summary>
+
+Brhaspati, when first he had his being from mighty splendour in supremest heaven,  
+     Strong, with his sevenfold mouth, with noise of thunder, with his seven rays, blew and dispersed the darkness.
+</details>
+
+<details><summary>Macdonell</summary>
+
+Bṛhaspati when first he was engendered From mighty lustre in the highest heaven, Seven-mouthed and high-born, with his voice of thunder And seven rays asunder blew the darkness.
+</details>
+
+<details><summary>Geldner</summary>
+
+Brihaspati hat zuerst, als er im höchsten Raume des großen Lichtes geboren ward, mit Gebrüll aus siebenfachem Munde die Finsternis zerblasen, von starker Art, mit sieben Zügeln.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Bṛhaspati, first being born from the great light in the highest firmament,  
+seven-mouthed, born of great might, with a roar, seven-rayed, blew away the darknesses.
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+“ā no divas…”  
+[The text has:] “bṛhaspate juṣasva naḥ…”  
+Bṛhaspati, when first being born from the great light in the highest firmament,  
+seven-mouthed, mighty-born, with a roar, seven-rayed, blew away the darknesses.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Brihaspati, sobald er war geboren im höchsten Himmel aus dem hellen Glanze, Zerblies das Dunkel mit Gebraus gewaltig, mit sieben Strahlen und aus sieben Schlünden.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Брихаспати, рождаясь сначала  
+От великого света на высшем небе,  
+Семиротый, рожденный силой, с семью поводьями,  
+(Своим) ревом раздул в разные стороны мрак.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- बृहस्पतिः
+- वामदेवो गौतमः
+- विराट्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर उसी विषय को अगले मन्त्र में कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! जैसे (परमे) उत्तम (व्योमन्) व्यापक में (महः) बड़े (ज्योतिषः) प्रकाश से (प्रथमम्) पहिले (जायमानः) उत्पन्न हुआ (सप्तास्यः) सात किरणरूप मुखों से युक्त (तुविजातः) बहुतों में प्रसिद्ध (सप्तरश्मिः) सात प्रकार के किरणों से युक्त (बृहस्पतिः) बड़ा सूर्य (रवेण) शब्द से अर्थात् गति शब्द से (तमांसि) रात्रियों को (वि, अधमत्) दूर करता है, वैसे बड़ा विद्वान् उपदेश से अविद्या का निवारण करके विद्या को प्रकट करे ॥४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे विद्वानो ! जैसे सूर्य्य में सात प्रकार के रूपवाले तत्त्व मिले हुए वर्त्तमान हैं, जिन किरणों के द्वारा सब से रसों को ग्रहण करता है, वैसे पाँच ज्ञानेन्द्रिय, मन और आत्मा से सब विद्याओं को ग्रहण करके पढ़ाने और उपदेश करने से सबके अज्ञान को दूर करके विद्या के प्रकाश को उत्पन्न करो ॥४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे मनुष्या ! यथा परमे व्योमन् महो ज्योतिषः प्रथमं जायमानः सप्तास्यस्तुविजातस्सप्तरश्मिर्बृहस्पतिस्सूर्य्यो रवेण तमांसि व्यधमत् तथैव महान् विद्वानुपदेशेनाऽविद्यां निवार्य्य विद्यां जनयेत् ॥४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनस्तमेव विषयमाह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (बृहस्पतिः) महान् (प्रथमम्) आदौ (जायमानः) (महः) महतः (ज्योतिषः) प्रकाशात् (परमे) प्रकृष्टे (व्योमन्) व्यापके (सप्तास्यः) सप्तकिरणा आस्यानि यस्य (तुविजातः) बहुषु प्रसिद्धः (रवेण) शब्देन (वि) (सप्तरश्मिः) सप्तविधकिरणः (अधमत्) धमति निराकरोति (तमांसि) रात्रीः ॥४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे विद्वांसो ! यथा सूर्य्ये सप्तविधरूपाणि तत्त्वानि मिलितानि यैः सर्वेभ्यो रसान् गृह्णाति तथैव पञ्चभिर्ज्ञानेन्द्रियैर्मनसात्मना च सर्वा विद्याः सङ्गृह्याऽध्यापनोपदेशाभ्यां सर्वेषामज्ञानं निवार्य्य विद्याप्रकाशं जनयन्तु ॥४॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे विद्वानांनो ! जशी सूर्यामध्ये सात प्रकारची तत्त्वे मिसळलेली आहेत, किरणांद्वारे तो सर्वांकडून रसांचे ग्रहण करतो, तशी पाच ज्ञानेंद्रिये, मन व आत्म्याने सर्व विद्या ग्रहण करून, शिकवून व उपदेश करून सर्वांचे अज्ञान दूर करून विद्येचा प्रकाश उत्पन्न करा. ॥ ४ ॥
+</details>
 </details>
 </div>
 
@@ -3972,23 +4620,93 @@ seven-mouthed, mighty-born, with a roar, seven-rayed, blew away the darknesses.
 बृ᳓हस्प᳓तिर्ह᳓न्त्यमि᳓त्रमर्कैः᳓ ।
 </details>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/20/090/03_bRhaspatiH_samajayadvasUni.md">
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/073/03_bRhaspatiH_samajayadvasUni.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Griffith</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-Brihaspati in war hath won rich treasures, hath won, this God, the great stalls filled with cattle. Striving to win waters and light, resistless, Brihaspati with light- ning smites the foeman.
+- देवता - बृहस्पतिः
+- ऋषिः - भरद्वाजो बार्हस्पत्यः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Bṛhaspati won the goods together, the great stalls full of cattle, this god.  
-Wishing to win the waters, the sun, unopposed, Bṛhaspati slays the enemy with hymns of praise.
+बृ᳓हस्प᳓तिः स᳓म् अजयद् व᳓सूनि  
+महो᳓ व्रजा᳓न् गो᳓मतो देव᳓ एषः᳓  
+अपः᳓ सि᳓षासन् सु᳓वर् अ᳓प्रतीतो  
+बृ᳓हस्प᳓तिर् ह᳓न्ति अमि᳓त्रम् अर्कइः᳓
 </details>
 
-<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+<details><summary>Vedaweb annotation</summary>
 
-Bṛhaspati won all goods, the great cattle-rich pens, being a god.  
-Seeking to win the waters and the light of heaven, irresistible, Bṛhaspati slays the enemy with his hymns.
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+ajayat ← √ji- 1 (root)  
+{number:SG, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+bŕ̥haspátiḥ ← bŕ̥haspáti- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+sám ← sám (invariable)  
+{}
+
+vásūni ← vásu- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+deváḥ ← devá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+eṣáḥ ← eṣá (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+gómataḥ ← gómant- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+maháḥ ← máh- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+vrajā́n ← vrajá- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+apáḥ ← áp- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+ápratītaḥ ← ápratīta- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+síṣāsan ← √sanⁱ- (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:ACT, mood:DES}
+
+svàr ← svàr- (nominal stem)  
+{case:ACC, gender:N, number:SG}
+
+amítram ← amítra- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+arkaíḥ ← arká- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+bŕ̥haspátiḥ ← bŕ̥haspáti- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+hánti ← √han- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+बृह॒स्पतिः॒ सम॑जय॒द्वसू॑नि म॒हो व्र॒जान्गोम॑तो दे॒व ए॒षः ।  
+अ॒पः सिषा॑स॒न्त्स्व१॒॑रप्र॑तीतो॒ बृह॒स्पति॒र्हन्त्य॒मित्र॑म॒र्कैः ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -4011,7 +4729,13 @@ Seeking to win the waters and the light of heaven, irresistible, Bṛhaspati sla
 अपः᳓ सि᳓षासन्स्व᳙र᳓प्रतीतो बृ᳓हस्प᳓ति᳓र्हन्त्यमि᳓त्रम᳓र्कैः
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+बृह॒स्पतिः॑ । सम् । अ॒ज॒य॒त् । वसू॑नि । म॒हः । व्र॒जान् । गोऽम॑तः । दे॒वः । ए॒षः ।  
+अ॒पः । सिसा॑सन् । स्वः॑ । अप्र॑तिऽइतः । बृह॒स्पतिः॑ । हन्ति॑ । अ॒मित्र॑म् । अ॒र्कैः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 बृह॒स्पतिः॑। सम्। अ॒ज॒य॒त्। वसू॑नि। म॒हः। व्र॒जान्। गोऽम॑तः। दे॒वः। ए॒षः। अ॒पः। सिसा॑सन्। स्वः॑। अप्र॑तिऽइतः। बृह॒स्पतिः॑। हन्ति॑। अ॒मित्र॑म्। अ॒र्कैः। ९०.३।
 </details>
@@ -4021,9 +4745,9 @@ Seeking to win the waters and the light of heaven, irresistible, Bṛhaspati sla
 बृ᳓हस्प᳓तिः । स᳓म् । अजयत् । व᳓सूनि । महः᳓ । व्रजा᳓न् । गो᳓-मतः । देवः᳓ । एषः᳓ । अपः᳓ । सि᳓षासन् । सु᳓वर् । अ᳓-प्रतीत्तः । बृ᳓हस्प᳓तिः । ह᳓न्ति । अमि᳓त्रम् । अर्कैः᳓ ।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 3/34 व्यत्यस्त-स्वराः)</summary>
 
-- बृ᳓हस्प᳓तिः (*MS*-97, *TS*-70/84, *RV*-53, *TB*-23, *TK*-4, *AV*-91, *SB-M*-66, *SB-K*-56, *VS-M*-22, *VS-K*-20/31)
+- बृ᳓हस्-प᳓तिः (*MS*-97, *TS*-70/84, *RV*-53, *TB*-23, *TK*-4, *AV*-91, *SB-M*-66, *SB-K*-56, *VS-M*-22, *VS-K*-20/31)
 - स᳓म् (*MS*-668, *TS*-547, *RV*-608, *TB*-367, *TK*-14, *AV*-562, *SB-M*-1536, *SB-K*-1517, *VS-M*-187, *VS-K*-144)
 - अजयत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-39, *TS*-19, *RV*-5, *TB*-16, *TK*-3, *AV*-9, *SB-M*-10, *SB-K*-9, *VS-M*-14, *VS-K*-6)
 - व᳓सूनि (*MS*-13, *TS*-13, *RV*-66, *TB*-7, *AV*-15, *SB-M*-3, *SB-K*-2, *VS-M*-3, *VS-K*-3)
@@ -4036,33 +4760,152 @@ Seeking to win the waters and the light of heaven, irresistible, Bṛhaspati sla
 - सि᳓षासन् (*TB*-1)
 - स्वः᳙ (*MS*-88, *TS*-2, *RV*-97, *TB*-11, *TK*-11, *AV*-84, *SB-M*-36, *SB-K*-41, *VS-M*-50, *VS-K*-44)
 - अ᳓-प्रतीतः (*MS*-0/2, *SB-M*-0/1, *SB-K*-0/1, *VS-K*-0/1)
-- बृ᳓हस्प᳓तिः᳓ (मूल-पाठः)
+- बृ᳓हस्-प᳓तिः᳓ → **बृ᳓हस्-प᳓तिः** (अनेकोदात्त-दोषः, *MS*-97, *TS*-70/84, *RV*-53, *AV*-91)
 - हन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-34, *TS*-31, *RV*-18, *TB*-29, *AV*-11, *SB-M*-97, *SB-K*-77)
 - अमि᳓त्रम् (*MS*-2/6, *TS*-1/9, *RV*-3/35, *TB*-2/7, *AV*-1/70, *SB-M*-1/9, *SB-K*-1/6, *VS-M*-0/7, *VS-K*-0/3)
 - अ᳓र्कैः (*SB-K*-0/4)
 
-- बृ᳓हस्प᳓तिः (*MS*-97, *TS*-70/84, *RV*-53, *TB*-23, *TK*-4, *AV*-91, *SB-M*-66, *SB-K*-56, *VS-M*-22, *VS-K*-20/31)
+- बृ᳓हस्-प᳓तिः (*MS*-97, *TS*-70/84, *RV*-53, *TB*-23, *TK*-4, *AV*-91, *SB-M*-66, *SB-K*-56, *VS-M*-22, *VS-K*-20/31)
 - सः᳓ (*MS*-784/5550, *TS*-766/4761, *RV*-1037/3136, *TB*-543/2709, *TK*-81/363, *AV*-689/3165, *SB-M*-3863/20457, *SB-K*-4217/20018, *VS-M*-123/780, *VS-K*-101/660)
-- जयत् (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- अजयत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-39, *TS*-19, *RV*-5, *AV*-9)
 - व᳓सूनि (*MS*-13, *TS*-13, *RV*-66, *TB*-7, *AV*-15, *SB-M*-3, *SB-K*-2, *VS-M*-3, *VS-K*-3)
 - महः᳓ (*MS*-17/36, *TS*-9/26, *RV*-173/364, *TB*-7/17, *TK*-3/5, *AV*-20/77, *SB-M*-7/37, *SB-K*-7/37, *VS-M*-12/35, *VS-K*-12/41)
 - व्रजा᳓न् (*MS*-0/10, *TS*-0/6, *RV*-2/46, *TB*-1/6, *AV*-1/11, *SB-M*-0/5, *SB-K*-0/5, *VS-M*-0/5, *VS-K*-0/1)
 - गो᳓-मतः (*MS*-1/5, *TS*-2/3, *RV*-28/62, *TB*-1/4, *AV*-4/11, *VS-M*-1/8, *VS-K*-1/4)
 - देवः᳓ (*MS*-104/1216, *TS*-66/1023, *RV*-210/1342, *TB*-49/582, *TK*-2/32, *AV*-94/707, *SB-M*-86/2031, *SB-K*-81/1945, *VS-M*-65/528, *VS-K*-65/523)
 - एषः᳓ (*MS*-571/2587, *TS*-392/1673, *RV*-108/320, *TB*-177/858, *TK*-31/130, *AV*-72/340, *SB-M*-2033/11086, *SB-K*-1981/10669, *VS-M*-71/129, *VS-K*-51/104)
-- अप᳓रि (मूल-पाठः)
-- स्मि᳓ (*SB-M*-1, *SB-K*-4)
-- षाः (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-1)
-- आसन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-24, *TS*-31, *RV*-16, *TB*-20, *AV*-18, *SB-M*-16, *SB-K*-17, *VS-M*-7, *VS-K*-11)
+- अपः᳓ (*MS*-86/374, *TS*-54/319, *RV*-159/532, *AV*-59/324)
+- सि᳓षासन् (*TB*-1, *RV*-1, *AV*-1)
 - स्वः᳙ (*MS*-88, *TS*-2, *RV*-97, *TB*-11, *TK*-11, *AV*-84, *SB-M*-36, *SB-K*-41, *VS-M*-50, *VS-K*-44)
 - अ᳓-प्रतीतः (*MS*-0/2, *SB-M*-0/1, *SB-K*-0/1, *VS-K*-0/1)
-- बृ᳓हस्प᳓तिः᳓ (मूल-पाठः)
+- बृ᳓हस्-प᳓तिः᳓ → **बृ᳓हस्-प᳓तिः** (अनेकोदात्त-दोषः, *MS*-97, *TS*-70/84, *RV*-53, *AV*-91)
 - हन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-34, *TS*-31, *RV*-18, *TB*-29, *AV*-11, *SB-M*-97, *SB-K*-77)
 - अमि᳓त्रम् (*MS*-2/6, *TS*-1/9, *RV*-3/35, *TB*-2/7, *AV*-1/70, *SB-M*-1/9, *SB-K*-1/6, *VS-M*-0/7, *VS-K*-0/3)
 - अ᳓र्कैः᳓ → **अर्कैः᳓** (अनेकोदात्त-दोषः पा॰ ६.१.१५८, *MS*-4/45, *TS*-2/24, *RV*-43/100, *TB*-4/12, *AV*-6/34, *SB-M*-0/52, *SB-K*-0/36, *VS-M*-2/7, *VS-K*-3/7)
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *bṛhaspatiḥ* ← *bṛhaspati*
+- \[noun\], nominative, singular, masculine
+- “Brihaspati; Jupiter; Bṛhaspati.”
+
+_________
+
+- *sam*
+- \[adverb\]
+- “sam; together; together; saṃ.”
+
+_________
+
+- *ajayad* ← *ajayat* ← *ji*
+- \[verb\], singular, Imperfect
+- “overcome; cure; win; conquer; control; win; succeed; remove; beat;
+    govern; surpass; suppress.”
+
+_________
+
+- *vasūni* ← *vasu*
+- \[noun\], accusative, plural, neuter
+- “wealth; property; gold; vasu \[word\]; ruby; treasure; jewel.”
+
+_________
+
+- *maho* ← *mahaḥ* ← *mah*
+- \[noun\], accusative, plural, masculine
+- “great; great; distinguished; much(a); adult; long; high.”
+
+_________
+
+- *vrajān* ← *vraja*
+- \[noun\], accusative, plural, masculine
+- “cow pen; Vraja; battalion; Vraja; Vraja; vraja \[word\]; vraj;
+    herd; flock; group.”
+
+_________
+
+- *gomato* ← *gomataḥ* ← *gomat*
+- \[noun\], accusative, plural, masculine
+- “rich in cattle; bovine.”
+
+_________
+
+- *deva* ← *devaḥ* ← *deva*
+- \[noun\], nominative, singular, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *eṣaḥ* ← *etad*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); etad \[word\].”
+
+_________
+
+- *apaḥ* ← *ap*
+- \[noun\], accusative, plural, feminine
+- “water; body of water; water; ap \[word\]; juice; jala.”
+
+_________
+
+- *siṣāsan* ← *siṣās* ← *√san*
+- \[verb noun\], nominative, singular
+- “win; gain.”
+
+_________
+
+- *svar*
+- \[adverb\]
+- “sun; sky; sunlight.”
+
+_________
+
+- *apratīto* ← *apratītaḥ* ← *apratīta*
+- \[noun\], nominative, singular, masculine
+- “irresistible.”
+
+_________
+
+- *bṛhaspatir* ← *bṛhaspatiḥ* ← *bṛhaspati*
+- \[noun\], nominative, singular, masculine
+- “Brihaspati; Jupiter; Bṛhaspati.”
+
+_________
+
+- *hanty* ← *hanti* ← *han*
+- \[verb\], singular, Present indikative
+- “kill; cure; māray; remove; destroy; hit; injure; damage; destroy;
+    paralyze; hurt; forge; beat; cut off; stop; overwhelm; kick; hunt;
+    affect; strike; hammer; love; obstruct; shoot.”
+
+_________
+
+- *amitram* ← *amitra*
+- \[noun\], accusative, singular, masculine
+- “enemy; foe.”
+
+_________
+
+- *arkaiḥ* ← *arka*
+- \[noun\], instrumental, plural, masculine
+- “Calotropis gigantea Beng.; sun; copper; Surya; hymn; twelve; fire;
+    beam.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+बृहस्पतिः- मेधामन्त्राधिदेवता। वसूनि- सम्पदः। समजयत्। महः- महतः। गोमतः- धेनुयुक्तस्य  चिद्रश्मियुक्तस्य। व्रजान्- समूहान्। एषः- अयम्। देवः। अजयत्। अप्रतीतः- अप्रतिगतः।  अपः- जीवोदकानि। स्वः- स्वर्गमपि। सिषसन्- सम्भक्तुमिच्छन्। बृहस्पतिः। अर्कैः- मन्त्रैः।  अमित्रम्- विरोधिनम्। हन्ति- नाशयति॥३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**देवः** द्योतमानः **एषः** प्रसिद्धः **बृहस्पतिः** **वसूनि** पणीनामसुराणां वलस्य वा धनानि **महः** महतः **गोमतः** गोसहितान् **व्रजान्** च **समजयत्** । तथा च निगमौ-- बृहस्पतिर्गोवपुषो वलस्य निर्मज्जानं न पर्वणो जभार ' (ऋ. सं. १०. ६८. ९) इति, ‘ दूरमित पणयो वरीय उद्गावो यन्तु मिनतीर्ऋतेन । बृहस्पतिर्या अविन्दन्निगूळ्हाः सोमो ग्रावाण ऋषयश्च विप्राः ' ( ऋ. सं. १०. १०८. ११) इति । किंच **बृहस्पतिः** **अप्रतीतः** केनाप्यप्रतिगतः **सिषासन्** संभक्तुकामः **स्वः** स्वर्गस्य **अमित्रम्** असुरम् **अर्कैः** अर्चनसाधनैर्मन्त्रैः **हन्ति** ।  ‘ अर्को मन्त्रो भवति यदेनेनार्चन्ति' ( निरु. ५. ४ ) इति यास्कः ॥ ॥ १७ ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - बृहस्पतिः
 - भरद्वाजः
@@ -4100,6 +4943,105 @@ Seeking to win the waters and the light of heaven, irresistible, Bṛhaspati sla
 - **[609_8]** So Brl und W 1; Ch सुरप्रतीतो; G स्व᳓रप्रीतीतो; vgl. oben 4, 16; RV 6, 73, 3; TS 2, 8, 2, 8. (Thus Brl and W 1; Ch सुरप्रतीतो; G स्व᳓रप्रीतीतो; cf. above 4, 16; RV 6, 73, 3; TS 2, 8, 2, 8.)
 
 - **[609_9]** Accent corr; Brl हन्त्य᳓मि᳓॰ ; aber vgl. oben 4, 16; RV 6, 73, 3. (Accent emended; Brl reads हन्त्य᳓मि᳓॰; but cf. above 4, 16; RV 6, 73, 3.)
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“This **Bṛhaspati** has conquered the treasures (of the enemy), and the spacious pastures with the cattle; purposing to appropriate he waters (of the firmament), he destroys with sacred prayers the adversary of heaven.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Br̥haspati entirely conquered goods; this god conquered the great  enclosures full of cattle.  
+When he sets out to win the waters and the sun, Br̥haspati is  
+unopposable. He smites the foe with his chants.
+</details>
+
+<details><summary>Griffith</summary>
+
+Brhaspati in war hath won rich treasures, hath won, this God, the great stalls filled with cattle.  
+     Striving to win waters and light, resistless, Brhaspati with lightning smites the foeman.
+</details>
+
+<details><summary>Geldner</summary>
+
+Brihaspati erbeutete die Schätze insgesamt, dieser Gott die großen Rinderherden. Wenn er willens ist, die Gewässer, das Himmelslicht zu gewinnen, so ist Brihaspati unwiderstehlich; er erschlägt mit seinen Gesängen den Feind.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Bṛhaspati won the goods together, the great stalls full of cattle, this god.  
+Wishing to win the waters, the sun, unopposed, Bṛhaspati slays the enemy with hymns of praise.
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+Bṛhaspati won all goods, the great cattle-rich pens, being a god.  
+Seeking to win the waters and the light of heaven, irresistible, Bṛhaspati slays the enemy with his hymns.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Brihaspati erkämpfte alle Güter, und er, der Gott, der Kühe grosse Ställe, Der unbezwungne, Wasser, Licht begehrend, erschlägt den Feind, Brihaspati mit Blitzen.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Брихаспати завоевал вместе (все) блага,  
+Этот бог (опустошил) великие загоны, полные коров.  
+Желая покорить воды, солнце, он не имеет себе равных,  
+Брихаспати убивает недругов песнями.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- बृहस्पतिः
+- भरद्वाजो बार्हस्पत्यः
+- विराट्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर वह कैसा हो, इस विषय को कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! जैसे (महः) महान् (देवः) देदीप्यमान (एषः) यह (बृहस्पतिः) सूर्य के समान वेदवाणी को पालनेवाला (गोमतः) बहुत किरणों से युक्त (व्रजान्) मेघों को छिन्न-भिन्न कर (अपः) जलों को वर्षाय जगत् की पालना करता है, वैसे शत्रुओं से (अप्रतीतः) न प्रतीत को प्राप्त होता हुआ (बृहस्पतिः) बड़े राज्य की यथावत् रक्षा करनेवाला राजा (अर्कैः) वज्र आदि के साथ प्रजाजनों के (सिषासन्) काम पूरे करने की इच्छा कर (अमित्रम्) शत्रु को (हन्ति) मारता है तथा शत्रुओं को (सम्, अजयत्) अच्छे प्रकार जीतता है तथा (वसूनि) धनों को प्राप्त होता और (स्वः) अन्तरिक्ष के समान अक्षय सुख को उत्पन्न करता है ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। जो राजा सूर्य के समान विद्या, विनय और अच्छे सहाय से प्रकाशमान, प्रजाजनों की पालना करता और सब के लिये अभयदान देता हुआ दुष्टकर्म करनेवालों की निवृत्ति करता है, वही यहाँ राजाओं में महान् राजा होता है ॥३॥ इस सूक्त में बृहस्पति के गुणों का वर्णन होने से इस सूक्त के अर्थ की इससे पूर्व सूक्त के अर्थ के साथ सङ्गति जाननी चाहिये ॥ यह तिहत्तरवाँ सूक्त और सत्रहवाँ वर्ग समाप्त हुआ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे मनुष्या ! यथा महो देव एषो बृहस्पतिर्गोमतो व्रजान् हत्वाऽपो वर्षयित्वा जगत्पालयति तथा शत्रुभिरप्रतीतो बृहस्पती राजाऽर्कैः प्रजाः सिषासन्नमित्रं हन्ति शत्रून् समजयद्वसूनि प्राप्नोति स्वर्जनयति ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनः स कीदृशो भवेदित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (बृहस्पतिः) सूर्य इव बृहत्या वेदवाचः पालकः (सम्) सम्यक् (अजयत्) जयति (वसूनि) धनानि (महान्) सन् (व्रजान्) मेघान् (गोमतः) बहुकिरणयुक्तान् (देवः) देदीप्यमानः (एषः) प्रत्यक्षः (अपः) जलानि (सिषासन्) कर्मसमाप्तिं कर्त्तुमिच्छन् (स्वः) अन्तरिक्षमिवाक्षयं सुखम् (अप्रतीतः) यः शत्रुभिरप्रतीयमानः (बृहस्पतिः) बृहतो राज्यस्य यथावद्रक्षकः (हन्ति) (अमित्रम्) शत्रुम् (अर्कैः) वज्रादिभिः। अर्क इति वज्रनाम। (निघं०२.२०) ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। यो राजा सूर्यवद्विद्याविनयसुसहायैः प्रकाशमानः प्रजाः पालयन् सर्वेभ्योऽभयं ददन् दुष्टकर्मकारिणो निवारयति स एवाऽत्र राजसु महान् राजा जायत इति ॥३॥ अत्र बृहस्पतिगुणवर्णनादेतदर्थस्य पूर्वसूक्तार्थेन सह सङ्गतिर्वेद्या ॥ इति त्रिसप्ततितमं सूक्तं सप्तदशो वर्गश्च समाप्तः ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जो राजा सूर्याप्रमाणे विद्या, विनय, उत्तम साह्य याद्वारे कीर्तिमान बनून प्रजेचे पालन करतो तोच राजांमध्ये महान राजा असतो. ॥ ३ ॥
 </details>
 </details>
 </div>

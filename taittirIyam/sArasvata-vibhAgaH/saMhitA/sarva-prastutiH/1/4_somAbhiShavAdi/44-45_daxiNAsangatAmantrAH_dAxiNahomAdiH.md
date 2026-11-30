@@ -97,6 +97,14 @@ víśvāya ← víśva- (nominal stem)
 दृ॒शे विश्वा॑य॒ सूर्य॑म् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+उदु॒ त्यं जा॒तवे॑दसं दे॒वं व॑हन्ति के॒तवः॑।  
+दृशे विश्वा॑य॒ सूर्य॑म् ॥  
+उदु॒ त्यं जा॒तवे॑दसं दे॒वं व॑हन्ति के॒तवः॑।  
+दृ॒शे विश्वा॑य॒ सूर्य॑म् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 उत् । ऊं॒ इति॑ । त्यम् । जा॒तऽवे॑दसम् । दे॒वम् । व॒ह॒न्ति॒ । के॒तवः॑ ।  
@@ -121,6 +129,11 @@ víśvāya ← víśva- (nominal stem)
 
 उदिति॑ । उ॒ । त्यम् । जा॒तवे॑दस॒मिति॑ जा॒त-वे॒द॒स॒म् । दे॒वम् । व॒ह॒न्ति॒ । के॒तवः॑ ॥   
 दृ॒शे । विश्वा॑य । सूर्य॑म् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+उत्। ऊं॒ इति॑। त्यम्। जा॒तऽवे॑दसम्। दे॒वम्। व॒ह॒न्त‍ि॒। के॒तवः॑। दृ॒शे। विश्वा॑य। सूर्य॑म्। २.१६।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -281,6 +294,41 @@ ___________
 'उदायुषा' इत्यत्र व्याख्याता । …  'सुवर्गाय वा एतानि लोकाय हूयन्ते यद्दाक्षिणानि' इत्यादि ब्राह्मणम् ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- रोहितः, आदित्यः, अध्यात्मम्
+- ब्रह्मा
+- आर्षी गायत्री
+- अध्यात्म सूक्त  
+- सूर्यः
+- प्रस्कण्वः
+- गायत्री
+- सूक्त-४७
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमात्मा और जीवात्मा के विषय का उपदेश।  
+१३-२१। परमात्मा और जीवात्मा के विषय का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (केतवः) किरणें (त्यम्) उस (जातवेदसम्) उत्पन्न पदार्थों को प्राप्त करनेवाले, (देवम्) चलते हुए (सूर्यम्) रविमण्डल को (विश्वाय दृशे) सबके देखने के लिये (उ) अवश्य (उत् वहन्ति) ऊपर ले चलती हैं ॥१६॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जिस प्रकार सूर्य किरणों के आकर्षण से ऊँचा होकर सब पदार्थों को प्रकट करता है, वैसे ही मनुष्य विद्या और धर्म से उन्नति करके सबका उपकार करें ॥१६॥यह मन्त्र ऋग्वेद में है−१।५०।१, यजु० ७।४१, ३३।३१ तथा सामवेद पू० १।३।५। तथा निरु० १२।१५। में व्याख्यात है ॥  
+भावार्थभाषाः -  जिस प्रकार सूर्य किरणों के आकर्षण से ऊँचा होकर सब पदार्थों को प्रकट करता है, वैसे ही मनुष्य विद्या और धर्म से उन्नति करके सबका उपकार करें ॥१३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १६−(उत्) ऊर्ध्वम् (उ) निश्चये (त्यम्) तम् (जातवेदसम्) यो जातान् पदार्थान् विन्दति तम् (देवम्) गच्छन्तम् (वहन्ति) गमयन्ति (केतवः) किरणाः (दृशे) द्रष्टुम् (विश्वाय) सर्वस्मै जगते (सूर्यम्) रविमण्डलम् ॥  
+टिप्पणी:   मन्त्र १३-२१ आ चुके हैं-अ० १३।२।१६-२४ ॥  १३-२१−एते मन्त्रा व्याख्याताः-अ० १३।२।१६-२४ ॥
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
 
 अब सूर्यमण्डल कैसा है, इस विषय को अगले मन्त्र में कहा है ॥
@@ -370,6 +418,26 @@ the sun, that everyone may behold him.
 <details><summary>Geldner</summary>
 
 Dort fahren den Gott Jatavedas seine Strahlen herauf, auf daß die ganze Welt den Sonnengott schaue.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+16. This heavenly Jātavedas the lights (*ketú*) draw (*vah*) up, for  
+every one to see the sun.
+
+###### Notes
+Or *sū́ryam* may be in apposition with *jātávedasam*. 'Draw,' i.e. as  
+horses do. This verse, with the eight that follow, constitute RV. i. 50.  
+1-9, in the same order of verses, and with few variants; they are also  
+all found in one or more other Vedic texts: this one in SV. (i. 31), VS.  
+(7. 41; 8. 41; 33. 31), TS. (i. 2. 8²; 4. 43¹), and MS. (i. 3. 37)—in  
+all, without a variant. The whole hymn ⌊i.e. vss. 16-24⌋ is repeated  
+further in xx. 47. 13-21. This verse is used three times in Vāit.: at  
+21. 23; at 33. 5 (with the following five verses); and at 39. 16 (with  
+the following two verses). ⌊The *pratīka* is cited at MGS. i. 2. 4. The  
+frequency of the citation or occurrence of the verse may be judged by  
+consulting MGS. Index, p. 148.⌋
 </details>
 
 <details><summary>Grassmann</summary>
@@ -577,6 +645,12 @@ tasthúṣaḥ ← √sthā- (root)
 "चि॒त्रन्दे॒वाना॒मुद॑गा॒द् अनी॑क॒ञ् चक्षु॑र् मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः । आप्रा॒ द्यावा॑पृथि॒वी अ॒न्तरि॑क्षँ॒ सूर्य॑ आ॒त्मा जग॑तस् त॒स्थुष॒श्" चेति॑।
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+चि॒त्रं दे॒वाना॒मुद॑गा॒दनी॑कं॒ चक्षु॑र्मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः।  
+आप्रा॒द्द्यावा॑पृथि॒वी अ॒न्तरि॑क्षं॒ सूर्य॑ आ॒त्मा जग॑तस्त॒स्थुष॑श्च ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 चि॒त्रम् । दे॒वाना॑म् । उत् । अ॒गा॒त् । अनी॑कम् । चक्षुः॑ । मि॒त्रस्य॑ । वरु॑णस्य । अ॒ग्नेः ।  
@@ -593,6 +667,11 @@ tasthúṣaḥ ← √sthā- (root)
 चित्र॒म्। दे॒वाना॑म्। उत्। अ॒गा॒त्। अनी॑कम्। चक्षुः॑। मि॒त्रस्य॑। वरु॑णस्य। अ॒ग्नेः।
 
 चि॒त्रम्। दे॒वाना॑म्। उत्। अ॒गा॒त्। अनी॑कम्। चक्षुः॑। मि॒त्रस्य॑। वरु॑णस्य। अ॒ग्नेः। आ। अ॒प्राः॒। द्यावा॑पृथि॒वीऽइति॒ द्यावा॑पृथि॒वी। अ॒न्तरि॑क्षम्। सूर्य्यः॑। आ॒त्मा। जग॑तः। त॒स्थुषः॑। च॒। ९।
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+चि॒त्रम्। दे॒वाना॑म्। उत्। अ॒गा॒त्। अनी॑कम्। चक्षुः॑। मि॒त्रस्य॑। वरु॑णस्य। अ॒ग्नेः। आ। अ॒प्रा॒त्। द्यावा॑पृथि॒वी इति॑। अ॒न्तरि॑क्षम्। सूर्यः॑। आ॒त्मा। जग॑तः। त॒स्थुषः॑। च॒। २.३५।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -800,6 +879,41 @@ _____________
 सेयं दक्षिणा गृह एव न चारण्य इत्यर्थः ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- रोहितः, आदित्यः, अध्यात्मम्
+- ब्रह्मा
+- त्रिष्टुप्
+- अध्यात्म सूक्त  
+- सूर्यः
+- ब्रह्मा
+- त्रिष्टुप्
+- सूक्त-१०७
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमात्मा और जीवात्मा के विषय का उपदेश।  
+मन्त्र १३-१ परमात्मा और जीवात्मा के विषय का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (देवानाम्) गतिमान् लोकों का (चित्रम्) अद्भुत (अनीकम्) जीवनदाता, (मित्रस्य) सूर्य [वा प्राण] का, (वरुणस्य) चन्द्रमा [अथवा जल वा अपान] का और (अग्नेः) बिजुली का (चक्षुः) दिखानेवाला [ब्रह्म] (उत्) सर्वोपरि (अगात्) व्यापा है। (सूर्यः) सर्वप्रेरक, (जगतः) जङ्गम (च) और (तस्थुषः) स्थावर संसार के (आत्मा) आत्मा [निरन्तर व्यापक परमात्मा] ने (द्यावापृथिवी) सूर्य भूमि [प्रकाशमान अप्रकाशमान लोकों] और (अन्तरिक्षम्) अन्तरिक्ष को (आ) सब प्रकार से (अप्रात्) पूर्ण किया है ॥३५॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जो अद्भुतस्वरूप परमात्मा सूर्य, चन्द्र, वायु आदि द्वारा सब प्राणियों को सुख देता है, मनुष्य उसको उपासना द्वारा जानकर आत्मोन्नति करें ॥३५॥यह मन्त्र कुछ भेद से ऋग्वेद में है−१।११५।१। यजुः० ७।४२। तथा १३।४३, और साम पू० ६।१४।३ ॥  
+भावार्थभाषाः -  जो अद्भुतस्वरूप परमात्मा सूर्य, चन्द्र, वायु आदि द्वारा सब प्राणियों को सुख देता है, मनुष्य उसको उपासना द्वारा जानकर आत्मोन्नति करें ॥१४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३५−(चित्रम्) अद्भुतस्वरूपम् (देवानाम्) गतिमतां लोकानाम् (उत्) सर्वोपरि (अगात्) व्यापत् (अनीकम्) म० ३४। जीवनप्रदम् (चक्षुः) दर्शकं ब्रह्म (मित्रस्य) सूर्यस्य प्राणस्य (वरुणस्य) चन्द्रस्य। जलस्य अपानस्य (अग्नेः) विद्युतः (आ) समन्तात् (अप्रात्) प्रा पूरणे-लङ्। पूरितवान् (द्यावापृथिवी) प्रकाशमानाप्रकाशमानलोकौ (अन्तरिक्षम्) (सूर्यः) सर्वप्रेरकः परमेश्वरः (आत्मा) अतति सततं गच्छति व्याप्नोतीति। अन्तर्यामी परमात्मा (जगतः) जङ्गमस्य (तस्थुषः) ष्ठा गतिनिवृत्तौ-क्वसु। स्थावरस्य (च) ॥  
+टिप्पणी:   १३, १४−मन्त्रौ व्याख्यातौ-अथर्व० १३।२।३४, ३ ॥
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
 
 अब ईश्वर कैसा है, यह यह विषय अगले मन्त्र में कहा है ॥
@@ -891,6 +1005,31 @@ he has filled heaven and earth and the atmosphere, the sun, the soul of what mov
 <details><summary>Geldner</summary>
 
 Prangend ist das Antlitz der Götter aufgegangen, das Auge von Mitra, Varuna, Agni. Er hat Himmel und Erde und die Luft erfüllt; Surya ist die Seele von allem was geht und steht.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+35. The wondrous front of the gods hath arisen, the eye of Mitra, of  
+Varuṇa, of Agni; he hath filled heaven-and-earth, the atmosphere; the  
+sun is the soul of the moving creation (*jágat*) and of the stationary  
+(*tasthivā́ṅs*).
+
+###### Notes
+The verse is RV. i. 115. 1 (only variant *ā́: aprāḥ* in **c**), and it is  
+found almost everywhere else: thus, in SV. (i. 630: Nāigeya appendix),  
+VS. (vii. 42; xiii. 46), TS. (1. 4. 43¹; ii. 4. 14⁴), TB. (ii. 8. 7³),  
+TA. (i. 7. 6; ii. 13. 1), MS. (i. 3. 37), AA. (iii. 2. 3); all have the  
+same text as RV.; and so, apparently, has Ppp., ⌊combining, however,  
+*āprādyā-*⌋. ⌊Deussen, *Geschichte*, i. 1. 213, interprets the vs.⌋ The  
+quotation in Vāit. 33. 6 evidently applies to the verse as AV. xx. 107.  
+14. ⌊in **d**, *jágas tas-* is a misprint for *jágatas tas-*: an  
+interesting instance of most modern haplography.⌋
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+He hath gone up on high, the Gods' bright presence, the eye of Mitra, Varuna and Agni. The soul of all that moveth not or moveth, Surya hath filled the earth and air and heaven,
 </details>
 
 <details><summary>Grassmann</summary>

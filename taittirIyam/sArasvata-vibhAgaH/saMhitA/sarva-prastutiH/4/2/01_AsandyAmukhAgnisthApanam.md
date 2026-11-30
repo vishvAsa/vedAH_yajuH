@@ -917,6 +917,7 @@ Es brüllte Agni, donnernd wie der Himmel, den Boden leckend, um die Pflanzen fl
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/01_AsandyAmukhAgnisthApanam/06_agne-bhyAvartinnabhi_na_A.md">
+अ᳓ग्नेऽभ्यावर्तिन्नभि᳓ न आ᳓ वर्तस्वा᳓युषा व᳓र्चसा सन्या᳓ मेध᳓या प्रज᳓या ध᳓नेन ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/01_AsandyAmukhAgnisthApanam/06_agne-bhyAvartinnabhi_na_A.md">
@@ -1189,9 +1190,33 @@ then with the thriving of prosperity bring back to us what was lost, bring back 
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/01_AsandyAmukhAgnisthApanam/08_punarUrjA_ni_vartasva.md">
+पु᳓नरूर्जा᳓ नि᳓ वर्तस्व पु᳓नरग्न इषा᳓युषा ।  
+पु᳓नर्नᳶ पाहि विश्व᳓तः ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/01_AsandyAmukhAgnisthApanam/08_punarUrjA_ni_vartasva.md">
+<details><summary>Keith</summary>
+
+Return with strength,  
+Return, O Agni, with food and life;  
+Again guard us on all sides.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पुन॑रू॒र्जा नि व॑र्तस्व॒ पुन॑रग्न इ॒षायु॑षा ।  
+पुन॑र्नᳶ पाहि वि॒श्वतः॑ ।  
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+पुनः॑ । ऊ॒र्जा । नीति॑ । व॒र्त॒स्व॒ । पुनः॑ । अ॒ग्ने॒ । इ॒षा । आयु॑षा ॥ पुनः॑ । नः॒ । पा॒हि॒ । वि॒श्वतः॑ ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+हेऽग्ने त्वमूर्जा क्षीरादिरसेन सह पुनर्निवर्तस्वात्रात्राऽगच्छ ।   इषाऽन्नेनाऽऽयुषा सह पुनरागच्छ ।   नोऽस्मान्पुन पुनः कृताद्विश्वतः सर्वस्मादपराधात्पाहि ।
+</details>
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1387,70 +1412,102 @@ all-nourishing from every side!
 अ᳓था वय᳓मादित्य व्रते᳓ त᳓वा᳓नागसो अ᳓दितये स्याम ।
 </details>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/004_pitRmedhaH/69_uduttamaMvaruNa_pAshamasmadavAdhamam.md">
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/024/15_uduttamaM_varuNa.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-69. Loosen up the uppermost fetter from us, O Varuṇa, \[loosen\] down  
-the lowest, off the midmost; then may we in thy sphere, O Āditya, be  
-guiltless unto Aditi.
-
-##### Notes
-The verse ⌊which is RV. i. 24. 15, etc.⌋ occurred above as vii. 83. 3  
-⌊which see⌋; among our mss., only O.R. write it out in full. The comm.  
-notices the repetition, yet goes on to give a full explication. In Kāuś.  
-(82. 8), it is used in the ceremony of the first day after cremation  
-(next before 3. 56), with the direction *iti jyeṣṭhaḥ*, apparently  
-implying that "the oldest" son of the deceased pours water on the  
-attendants; the comm. says that with this verse, immediately after the  
-cremation, all the Brahmans should take a bath (*snānaṁ kuryuḥ*).
+- देवता - वरुणः
+- ऋषिः - शुनःशेप आजीगर्तिः | कृत्रिमो वैश्वामित्रो देवरातः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Loosen, O Varuna, the bond that binds us; loosen the bond above, between, and under. Then under thy protection, O Aditya, may we be sinless and restored to freedom.
+उ᳓द् उत्तमं᳓ वरुण पा᳓शम् अस्म᳓द्  
+अ᳓वाधमं᳓ वि᳓ मध्यमं᳓ श्रथाय  
+अ᳓था वय᳓म् आदितिय व्रते᳓ त᳓व  
+अ᳓नागसो अ᳓दितये सियाम
 </details>
 
-<details><summary>Keith</summary>
+<details><summary>Vedaweb annotation</summary>
 
-Unloose from us, O Varuna, the highest,  
-The lowest, the midmost knot [3];  
-Then may we, O Aditya, in thy rule,  
-Be guiltless before Aditi.
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+asmát ← ahám (pronoun)  
+{case:ABL, number:PL}
+
+pā́śam ← pā́śa- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+út ← út (invariable)  
+{}
+
+uttamám ← uttamá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+varuṇa ← váruṇa- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+adhamám ← adhamá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+áva ← áva (invariable)  
+{}
+
+madhyamám ← madhyamá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+śrathāya ← √śrathⁱ- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+ví ← ví (invariable)  
+{}
+
+āditya ← ādityá- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+átha ← átha (invariable)  
+{}
+
+táva ← tvám (pronoun)  
+{case:GEN, number:SG}
+
+vayám ← ahám (pronoun)  
+{case:NOM, number:PL}
+
+vraté ← vratá- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+áditaye ← áditi- (nominal stem)  
+{case:DAT, gender:F, number:SG}
+
+ánāgasaḥ ← ánāgas- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+syāma ← √as- 1 (root)  
+{number:PL, person:1, mood:OPT, tense:PRS, voice:ACT}
 </details>
 
-<details><summary>Griffith (माध्यन्दिनम्)</summary>
+<details><summary>मूलम् - शाकलम्</summary>
 
-Varuna, from the upmost bond release us, let down the lowest and remove the midmost. So in thy holy law may we made sinless belong to Aditi, O thou Âditya.
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Loosen upward the highest noose from us, O Varuṇa, downward the lowest, away the middle one!  
-Then, O Āditya, in your vow may we be sinless for Aditi!
-</details>
-
-<details><summary>Gemini 3.8 Flash (मैत्रायणीयम्)</summary>
-
-Loosen the uppermost bond from us, O Varuṇa, [loosen] down the lowest, loosen apart the middle one;  
-then may we, O Āditya, in your ordinance, be sinless for Aditi!
-</details>
-
-<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
-
-Loosen the uppermost bond from us, O Varuṇa, the lowest downward, the middle one apart!  
-Then may we, O Āditya, in your observance, be guiltless before Aditi!
-
-Untie the highest fetter from us, o Varuṇa, the lowest, loosen the middle one;  
-then may we, o Āditya, in your vow, be sinless for Aditi.
-
-Loosen the highest bond from us, O Varuṇa, [loosen] down the lowest, cast apart the middle one!  
-Then, O Āditya, in your ordinance, guiltless before Aditi, may we remain!
+उदु॑त्त॒मं व॑रुण॒ पाश॑म॒स्मदवा॑ध॒मं वि म॑ध्य॒मं श्र॑थाय ।  
+अथा॑ व॒यमा॑दित्य व्र॒ते तवाना॑गसो॒ अदि॑तये स्याम ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
 
+उदु॑त्त॒मं व॑रुण॒ पाश॑म॒स्मदवा॑ध॒मं वि म॑ध्य॒मं श्र॑थाय।  
+अधा॑ व॒यमा॑दित्य व्र॒ते त॒वाना॑गसो॒ अदि॑तये स्याम ॥  
 उदु॑त्त॒मंव॑रुण॒ पाश॑म॒स्मदवा॑ध॒मं वि म॑ध्य॒मं श्र॑थाय।  
 अधा॑ व॒यमा॑दित्य व्र॒ते तवाना॑गसो॒ अदि॑तयेस्याम ॥
 </details>
@@ -1480,9 +1537,15 @@ Then, O Āditya, in your ordinance, guiltless before Aditi, may we remain!
 अ᳓था वय᳓मादित्य व्रते᳓ त᳓वा᳓नागसो अ᳓दितये स्याम
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
 
-उत्। उ॒त्ऽत॒मम्। व॒रु॒ण॒। पाश॑म्। अ॒स्मत्। अव॑। अ॒ध॒मम्। वि। म॒ध्य॒मम्। श्र॒थ॒य॒। अध॑। व॒यम्। आ॒दि॒त्य॒। व्र॒ते। तव॑। अना॑गसः। अदि॑तये। स्या॒म॒। ४.६९।
+उत् । उ॒त्ऽत॒मम् । व॒रु॒ण॒ । पाश॑म् । अ॒स्मत् । अव॑ । अ॒ध॒मम् । वि । म॒ध्य॒मम् । श्र॒थ॒य॒ ।  
+अथ॑ । व॒यम् । आ॒दि॒त्य॒ । व्र॒ते । तव॑ । अना॑गसः । अदि॑तये । स्या॒म॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+उत्। उ॒त्ऽत॒मम्। व॒रु॒ण॒। पाश॑म्। अ॒स्मत्। अव॑। अ॒ध॒मम्। वि। म॒ध्य॒मम्। श्र॒य॒थ॒। अध॑। व॒यम्। आ॒दि॒त्य॒। व्र॒ते। तव॑। अना॑गसः। अदि॑तये। स्या॒म॒। ८८.३।
 </details>
 
 <details><summary>पदपाठः - दयानन्दादि</summary>
@@ -1541,37 +1604,142 @@ Then, O Āditya, in your ordinance, guiltless before Aditi, may we remain!
 - स्याम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-30, *TS*-28, *RV*-113, *TB*-9, *TK*-5, *AV*-47, *SB-M*-17, *SB-K*-13, *VS-M*-21, *VS-K*-18)
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
 
-- त्रिष्टुप्
-- यम, मन्त्रोक्त
-- अथर्वा
-- पितृमेध सूक्त
+-   *ud*
+- \[adverb\]
+- “up.”
 
-- वरुणो देवता
-- शुनःशेप ऋषिः
-- विराडार्षी त्रिष्टुप्
-- धैवतः
+_________
+
+- *uttamaṃ* ← *uttamam* ← *uttama*
+- \[noun\], accusative, singular, masculine
+- “best; excellent; highest; better; extreme; last; first; topmost;
+    chief(a); higher; highest; maximal; uttama \[word\]; prevailing;
+    finest.”
+
+_________
+
+- *varuṇa*
+- \[noun\], vocative, singular, masculine
+- “Varuna; varuṇa \[word\]; Crataeva religiosa Forst.; Varuṇa;
+    varuṇādi.”
+
+_________
+
+- *pāśam* ← *pāśa*
+- \[noun\], accusative, singular, masculine
+- “noose; shackle; eye; pāśa \[word\]; fetter.”
+
+_________
+
+- *asmad* ← *asmat* ← *mad*
+- \[noun\], ablative, plural
+- “I; mine.”
+
+_________
+
+- *avādhamaṃ* ← *ava*
+- \[adverb\]
+- “down.”
+
+_________
+
+- *avādhamaṃ* ← *adhamam* ← *adhama*
+- \[noun\], accusative, singular, masculine
+- “worst; bottom; despicable; worse; adhama \[word\]; last.”
+
+_________
+
+- *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *madhyamaṃ* ← *madhyamam* ← *madhyama*
+- \[noun\], accusative, singular, masculine
+- “intermediate; middle; average; second; average; adult; central;
+    moderate; mean; center(a).”
+
+_________
+
+- *śrathāya* ← *śrathāy* ← *√śrath*
+- \[verb\], singular, Present imperative
+
+_________
+
+- *athā* ← *atha*
+- \[adverb\]
+- “now; then; furthermore; now; then.”
+
+_________
+
+- *vayam* ← *mad*
+- \[noun\], nominative, plural
+- “I; mine.”
+
+_________
+
+- *āditya*
+- \[noun\], vocative, singular, masculine
+- “sun; Aditya; Surya; āditya \[word\].”
+
+_________
+
+- *vrate* ← *vrata*
+- \[noun\], locative, singular, neuter
+- “vrata (vote); commandment; law; oath; command; rule; custom; vrata
+    \[word\]; rule; behavior.”
+
+_________
+
+- *tavānāgaso* ← *tava* ← *tvad*
+- \[noun\], genitive, singular
+- “you.”
+
+_________
+
+- *tavānāgaso* ← *anāgasaḥ* ← *anāgas*
+- \[noun\], nominative, plural, masculine
+- “blameless; impeccant.”
+
+_________
+
+- *aditaye* ← *aditi*
+- \[noun\], dative, singular, feminine
+- “Aditi; aditi \[word\].”
+
+_________
+
+- *syāma* ← *as*
+- \[verb\], plural, Present optative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>रङ्गनाथः</summary>
 
-ईश्वर के नियमों का उपदेश।
+वरुण- प्रकृतिनियत्यधिदैवत। अस्मत्- अस्मत्तः। उत्तमं पाशम्- सुवर्लोकाख्यमनसि यः  प्रकृतिनियतिविरोधकर्मफलभूतपाशो भवति तम्। उत् श्रथाय- उत्कृष्य दुर्बलं कुरु। अधमम्-  भूलोकाख्यशरीरे यः प्रकृतिनियतिविरोधकर्मफलभूतपाशो भवति तम्। अव श्रथाय- अधस्तादवकृष्य  शिथिलीकुरु। मध्यमम्- भुवर्लोकाख्यप्राणे यः प्रकृतिनियतिविरोधकर्मफलभूतपाशो भवति तम्। वि  श्रथाय- विशेषेण शिथिलीकुरु। अथ- विमोचनानन्तरम्। अनागसः-  प्रकृतिनियतिविरोधकर्मरहिताः। आदित्य- अखण्डप्रकृतिज वरुण। तव- भवतः। व्रते-  प्रकृतिनियतौ। अदितये- अखण्डप्रकृतिलब्ध्यर्थम्। स्याम- भवेम॥१५॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>सायण-भाष्यम्</summary>
 
-पदार्थान्वयभाषाः -  (वरुण) हे स्वीकारकरने योग्य ईश्वर ! (अस्मत्) हम से (उत्तमम्) ऊँचेवाले (पाशम्) पाश को (उत्) ऊपरसे, (अधमम्) नीचेवाले को (अव) नीचे से, और (मध्यमम्) बीचवाले को (वि) विविधप्रकार से (श्रथय) खोल दे। (आदित्य) हे सर्वत्र प्रकाशमान वा अखण्डनीय जगदीश्वर ! (अध) फिर (वयम्) हम लोग (ते) तेरे (व्रते) वरणीय नियम में (अदितये) अदीनापृथिवी के [राज्य के] लिये (अनागसः) निरपराधी (स्याम) होवें ॥६९॥
+हे **वरुण** **उत्तमम्** उत्कृष्टं शिरसि बद्धं **पाशम्** **अस्मत्** अस्मत्तः **उत्** **श्रथाय** उत्कृष्य शिथिलं कुरु । **अधमं** निकृष्टं पादेऽवस्थितं पाशम् **अव** श्रथाय अधस्तादवकृष्य शिथिलीकुरु । **मध्यमं** नाभिप्रदेशगतं पाशं **वि** श्रथाय वियुज्य शिथिलीकुरु । **अथ** अनन्तरं हे **आदित्य** अदितेः पुत्र वरुण **वयं** शुनःशेपाः **तव** **व्रते** त्वदीये कर्मणि **अदितये** खण्डनराहित्याय **अनागसः** अपराधरहिताः **स्याम** भवेम ॥ उत्तमम् । तमपः पित्त्वादनुदात्तत्वेन आद्युदात्तत्वे प्राप्ते उत्तमशश्वत्तमौ सर्वत्र' (पा. सू. ६. १. १६० ग. ) इति उञ्छादिषु पाठादन्तोदात्तत्वम् । अधमम् । अवद्यावमाधमार्वरेफाः कुत्सिते' (उ. सू. ५. ७३२ ) इति अवतेः अमच्; वस्य धः। श्रथाय। श्रथ दौर्बल्ये'। संहितायां छान्दसो दीर्घः । तव । युष्मदस्मदोर्ङसि' इत्याद्युदात्तत्वम् । अनागसः। बहुव्रीहौ पूर्वपदप्रकृतिस्वरत्वम्। ‘नञ्सुभ्याम्' इति तु व्यत्ययेन प्रवर्तते । यद्वा । आगस्शब्दात् ‘अस्मायामेधा ' ( पा. सू. ५, २. १२१ ) इति मत्वर्थीयो विनिः । तस्य ‘विन्मतोर्लुक्' ( पा. सू. ५. ३. ६५) इति लुक् । नञ्समासे अव्ययपूर्वपदप्रकृतिस्वरत्वम् ॥ ॥ १५ ॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>भट्टभास्कर-टीका</summary>
 
-भावार्थभाषाः -  मनुष्य परमेश्वर कीआज्ञा का यथावत् पालन कर के धर्माचरण से भूत, भविष्यत्, और वर्तमान क्लेशों कोअलग कर के सदा सुखी रहें ॥६९॥यह मन्त्र ऊपर आ चुका है-अ० ७।८३।३ ॥
-</details>
+हे वरुण उत्तमं पाशमस्मत्सकाशादुच्छ्रथाय ऊर्ध्वमुच्छ्रथय । अधममवश्रथय अधस्तादवकृष्य नाशय । मध्यमं विश्रथय विष्वक्कृत्य नाशय । श्रथ दौर्बल्ये चुरादिरदन्तः, वर्णव्यत्ययेनोपान्त्यस्य दीर्घत्वम् ।
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+अत्र केचित् - उद्भूतादिभूत-मध्यस्थ-शक्तितया धर्मपाशानां त्रैविध्यम् आहुः । उत्तमाधम-मध्यम-देह-प्रभवतया त्वन्ये ।  ऊर्ध्वाधोमध्यम-गतिहेतुत्वेनापरे ।
 
-टिप्पणी:   ६९-अयं मन्त्रोव्याख्यातः-अ० ७।८३।३ ॥
+अथानन्तरं वयमनागसः विमुक्तसर्वपापाः तव व्रते कर्मणि स्याम योग्या भवेम । अदितये अखण्डितत्वाय अदीनत्वाय वा स्यामेति । हे आदित्य अदितेः पुत्र । यद्वा - इत्थमनागसस्सन्तो वयमदितये अनभिशस्तये स्याम । किमर्थं? तव व्रते कर्मणि कर्मार्थं योग्यतार्थमिति । अनागस इति बहुव्रीहौ व्यत्ययेन 'नञ्सुभ्याम्' इति न प्रवर्तते, लुप्तमत्वर्थीयो वा अनागस्विन इति ॥
+
+_______________
+हे वरुण उत्तमं उत्तमफलप्राप्तिहेतुं ऊर्ध्वकर्षणं वा पाशं कर्मपाशं अस्मत्त उच्छ्रथाय ऊर्ध्वमुत्क्षिप्य उत्कृष्य नाशय । अधमं निकृष्टफलप्राप्तिहेतुं अधःपतनहेतुं वा कर्मपाशमवश्रथय अधस्तादपकृष्य नाशय । मध्यमं पाशं विश्रथय विष्वङ्नाना विकृष्य नाशय । अथैवं त्वया कृते वयमनागसः क्षालितसर्वकर्माणः तव व्रते कर्मणि उपासनात्मनि स्याम अदितये अखण्डितैश्वर्याय हे आदित्य देवानामादिभूत अदितेर्वा अपत्येति ॥
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -1614,6 +1782,211 @@ Then, O Āditya, in your ordinance, guiltless before Aditi, may we remain!
 
 - **[610_9]** Dieser Vers findet sich so, d. h. vollständig gegeben, in Brl und G; desgl. W 1, ohne Accent. In Ch dagegen nur der Anfang उदुत्तमम्॥ vgl, RV 1, 24, 15. (This verse is found thus, i.e., given in full, in Brl and G; likewise W 1, without accent. In Ch, on the other hand, only the beginning उदुत्तमम्॥; cf. RV 1, 24, 15.)
 </details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- वरुणः
+- शुनःशेपः
+- त्रिष्टुप्
+- पाशमोचन सूक्त  
+- त्रिष्टुप्
+- यम, मन्त्रोक्त
+- अथर्वा
+- पितृमेध सूक्त
+
+- वरुणो देवता
+- शुनःशेप ऋषिः
+- विराडार्षी त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+ईश्वर के नियम का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वरुण) हे स्वीकार करने योग्य ईश्वर ! (अस्मत्) हमसे (उत्तमम्) ऊँचेवाले (पाशम्) पाश को (उत्) ऊपर से, (अधमम्) नीचेवाले को (अव) नीचे से, और (मध्यमम्) बीचवाले को (वि) विविध प्रकार से (श्रथाय) खोल दे। (आदित्य) हे सर्वत्र प्रकाशमान वा अखण्डनीय जगदीश्वर ! (अध) फिर (वयम्) हम लोग (ते) तेरे (व्रते) वरणीय नियम में (अदितये) अदीना पृथिवी के [राज्य के] लिये (अनागसः) निरपराधी (स्याम) होवें ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य परमेश्वर की आज्ञा का यथावत् पालन करके धर्माचरण से भूत, भविष्यत् और वर्तमान क्लेशों को अलग करके सदा सुखी रहें ॥३॥ यह मन्त्र ऋग्वेद में है। १।२४।१५। और यजु० १२।१२। और अथर्ववेद में भी है−१८।४।६९ ॥  
+भावार्थभाषाः -  मनुष्य परमेश्वर कीआज्ञा का यथावत् पालन कर के धर्माचरण से भूत, भविष्यत्, और वर्तमान क्लेशों कोअलग कर के सदा सुखी रहें ॥६९॥यह मन्त्र ऊपर आ चुका है-अ० ७।८३।३ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(उत्) ऊर्ध्वम्। उत्कृष्य (उत्तमम्) ऊर्ध्वस्थिम् (पाशम्) बन्धनम् (अस्मत्) अस्मत्तः (अव) अधस्तात्। अवकृष्य (अधमम्) नीचस्थम् (वि) विविधम् (मध्यमम्) मध्यस्थम् (श्रथाय) श्रथ दौर्बल्ये, चुरादिः, छान्दसो दीर्घः। शिथीलीकुरु। विमोचय (अध) अथ। अनन्तरम् (आदित्य) अ० १।९।१। आ+दीपी दीप्तौ-यक्। यद्वा। नञ्−दो अव खण्डने-क्तिन्, ततो ण्य प्रत्ययः। सर्वतः प्रकाशमान। अदितिरखण्डनं यस्यास्ति आदित्यः। हे अखण्डनीय (व्रते) वरणीये नियमे (तव) (अनागसः) अ० ७।७।१। अनपराधिनः। (अदितये) अ० २।२८।४। अदीनायै पृथिव्यै, तद्राज्याय (स्याम) भवेम ॥  
+टिप्पणी:   ६९-अयं मन्त्रोव्याख्यातः-अ० ७।८३।३ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“**Varuṇa**, loosen for me the upper, the middle, the lower band; so, son of **Aditi**, shall we, through faultlessness in the worship, become freed from siṇ”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Reference to the ligature fastening the head, the feet, and the waist; resulting in loosening from the bonds of sin: anāgasaḥ **syāma**, may we be sinless
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Loosen above the uppermost fetter from us, o Varuṇa, below the lowest,  away the midmost.  
+Then under your commandment, o Āditya, we would be without  
+offense for Aditi [/Guiltlessness].
+</details>
+
+<details><summary>Griffith</summary>
+
+Loosen the bonds, O Varuna, that hold me, loosen the bonds above, between, and under.  
+     So in thy holy law may we made sinless belong to Aditi, O thou Aditya.
+</details>
+
+<details><summary>Keith</summary>
+
+Unloose from us, O Varuna, the highest,  
+The lowest, the midmost knot;  
+Then may we, O Aditya [3], in thy rule,  
+Be guiltless before Aditi.
+</details>
+
+<details><summary>Geldner</summary>
+
+Löse die oberste Schlinge von uns, o Varuna, löse die unterste ab, löse die mittlere auf! Dann wollen wir, Sohn der Aditi, in deinem Dienste vor Aditi sündlos sein.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+3. Loosen up the uppermost fetter from us, O Varuṇa, \[loosen\] down the  
+lowest, off the midmost; then may we, O Āditya, in thy sphere (*vratá*),  
+be guiltless unto Aditi.
+
+##### Notes
+The verse is RV. i. 24. 15, and found also as VS. xii. 12, and in TS.  
+(i. 5. 11³ et al.), MS. (i. 2. 18 et al.), SV. i. 589 (Nāigeya appendix  
+i. 4), and MB. (i. 7. 10). All agree in reading *áthā* at beginning of  
+**c** instead of our *ádhā* (the comm. has *atha*), and SV. and MB.  
+further put *vayam* after *vraté* in **c**, while SV. accents *anāgásas*  
+in **d**. ⌊Knauer, Index to MGS., p. 148, cites many occurrences of the  
+verse.⌋ ⌊Repeated below as xviii. 4. 69.⌋  
+##### Translation
+69. Loosen up the uppermost fetter from us, O Varuṇa, \[loosen\] down  
+the lowest, off the midmost; then may we in thy sphere, O Āditya, be  
+guiltless unto Aditi.
+
+##### Notes
+The verse ⌊which is RV. i. 24. 15, etc.⌋ occurred above as vii. 83. 3  
+⌊which see⌋; among our mss., only O.R. write it out in full. The comm.  
+notices the repetition, yet goes on to give a full explication. In Kāuś.  
+(82. 8), it is used in the ceremony of the first day after cremation  
+(next before 3. 56), with the direction *iti jyeṣṭhaḥ*, apparently  
+implying that "the oldest" son of the deceased pours water on the  
+attendants; the comm. says that with this verse, immediately after the  
+cremation, all the Brahmans should take a bath (*snānaṁ kuryuḥ*).
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Loosen the bonds, O Varuna, that hold us, loosen the bond. above, between, and under. So before Aditi may we be sinless under thy favouring auspices, Aditya!  
+Loosen, O Varuna, the bond that binds us; loosen the bond above, between, and under. Then under thy protection, O Aditya, may we be sinless and restored to freedom.
+</details>
+
+<details><summary>Griffith (माध्यन्दिनम्)</summary>
+
+Varuna, from the upmost bond release us, let down the lowest and remove the midmost. So in thy holy law may we made sinless belong to Aditi, O thou Âditya.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Loosen upward the highest noose from us, O Varuṇa, downward the lowest, away the middle one!  
+Then, O Āditya, in your vow may we be sinless for Aditi!
+</details>
+
+<details><summary>Gemini 3.8 Flash (मैत्रायणीयम्)</summary>
+
+Loosen the uppermost bond from us, O Varuṇa, [loosen] down the lowest, loosen apart the middle one;  
+then may we, O Āditya, in your ordinance, be sinless for Aditi!
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+Loosen the uppermost bond from us, O Varuṇa, the lowest downward, the middle one apart!  
+Then may we, O Āditya, in your observance, be guiltless before Aditi!
+
+Untie the highest fetter from us, o Varuṇa, the lowest, loosen the middle one;  
+then may we, o Āditya, in your vow, be sinless for Aditi.
+
+Loosen the highest bond from us, O Varuṇa, [loosen] down the lowest, cast apart the middle one!  
+Then, O Āditya, in your ordinance, guiltless before Aditi, may we remain!
+</details>
+
+<details><summary>Grassmann</summary>
+
+O Varuna, lös' ab von uns die Stricke, den untersten, den mittelsten und höchsten, Dann mögen wir in deinem Dienst, Aditja, von Schuld befreit, der Aditi gehören.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Вверх – верхнюю петлю с нас, о Варуна,  
+Вниз – нижнюю, посреди среднюю сними!  
+Тогда сможем мы, о Адитья, пребывать  
+В твоем завете безгрешные перед Несвязанностью!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- वरुणः
+- शुनःशेप आजीगर्तिः स कृत्रिमो वैश्वामित्रो देवरातः
+- विराट्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर भी अगले मन्त्र में वरुण शब्द ही का प्रकाश किया है॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (वरुण) स्वीकार करने योग्य ईश्वर ! आप (अस्मत्) हम लोगों से (अधमम्) निकृष्ट (मध्यमम्) अर्थात् निकृष्ट से कुछ विशेष (उत्) और (उत्तमम्) अति दृढ़ अत्यन्त दुःख देनेवाले (पाशम्) बन्धन को (व्यवश्रथाय) अच्छे प्रकार नष्ट कीजिये (अथ) इसके अनन्तर हे (आदित्य) विनाशरहित जगदीश्वर ! (तव) उपदेश करनेवाले सब के गुरु आपके (व्रते) सत्याचरणरूपी व्रत को करके (अनागसः) निरपराधी होके हम लोग (अदितये) अखण्ड अर्थात् विनाशरहित सुख के लिये (स्याम) नियत होवें॥१५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो ईश्वर की आज्ञा को यथावत् नित्य पालन करते हैं, वे ही पवित्र और सब दुःख बन्धनों से अलग होकर सुखों को निरन्तर प्राप्त होते हैं॥१५॥तेईसवें सूक्त के कहे हुए वायु आदि अर्थों के अनुकूल प्रजापति आदि अर्थों के कहने से इस चौबीसवें सूक्त की उक्त सूक्त के अर्थ के साथ सङ्गति जाननी चाहिये॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे वरुण ! त्वमस्मदधमं मध्यममुदुत्तमं पाशं व्यवश्रथाय दूरतो विनाशयाथेत्यनन्तरं हे आदित्य ! तव व्रत आचरिते सत्यनागसः सन्तो वयमदितये स्याम भवेम॥१५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनः स एवार्थ उपदिश्यते।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (उत्) अपि (उत्तमम्) उत्कृष्टं दृढम् (वरुण) स्वीकर्त्तुमर्हेश्वर (पाशम्) बन्धनम् (अस्मत्) अस्माकं सकाशात् (अव) क्रियार्थे (अधमम्) निकृष्टम् (वि) विशेषार्थे (मध्यमम्) उत्तमाधमयोर्मध्यस्थम् (श्रथाय) शिथिलीकुरु। अत्र छन्दसि शायजपि। (अष्टा०३.१.८४) अनेन शायजादेशः। (अथ) अनन्तरार्थे। अत्र निपातस्य च इति दीर्घः। (वयम्) मनुष्यादयः प्राणिनः (आदित्य) विनाशरहित (व्रते) सत्याचरणादावाचरिते सति (तव) सत्योपदेष्टुस्सर्वगुरोः (अनागसः) अविद्यमान आगोऽपराधो येषां ते (अदितये) अखण्डितसुखाय (स्याम) भवेम॥१५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  य ईश्वराज्ञां यथावत्पालयन्ति ते पवित्रास्सन्तः सर्वेभ्यो दुःखबन्धनेभ्यः पृथग्भूत्वा नित्यं सुखं प्राप्नुवन्ति नेतर इति॥१५॥त्रयोविंशसूक्तोक्तार्थानां वाय्वादीनामनुयोगिनां प्राजापत्यादीनामर्थानामत्र कथनादेतस्य चतुर्विंशस्य पूर्वसूक्तार्थेन सह सङ्गतिरस्तीति बोध्यम्॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जे ईश्वराची आज्ञा यथायोग्य नित्य पाळतात, तेच पवित्र असतात व सर्व दुःखबंधनांतून पृथक होऊन निरंतर सुख प्राप्त करतात.
+</details>
 </details>
 </div>
 
@@ -1631,43 +2004,101 @@ Then, O Āditya, in your ordinance, guiltless before Aditi, may we remain!
 वि᳓शस्त्वा स᳓र्वा वाञ्छन्त्वस्मि᳓न्राष्ट्र᳓म᳓धि श्रय ।
 </details>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/087_rAjnaH_saMvaraNam/01_A_tvAhArShamantarabhUrdhruvastiShThAvichAchalat.md">
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/01_A_tvAhArShamantaredhi.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-1. I have taken thee; thou hast become within; stand thou fixed, not  
-unsteady; let all the people (*víśas*) want thee; let not the kingdom  
-fall away from thee.
-
-##### Notes
-The RV. version has, in **a**, *edhi* for *abhūs;* and RV.TB. (also VS.  
-xii. 11) have *-cācalis* at end of **b**; and so has TS. (iv. 2. 1⁴),  
-though it reads ⌊in **d** *asmín* for *mā́ tvát* and *śraya* for  
-*bhraśat*⌋; while MS. (ii. 7. 8) agrees with our text in **a, b, c**,  
-but gives for **d** *asmé rāṣṭrā́ṇi dhāraya*. The comm. explains *antar  
-abhūs* by *asmākam madhye ‘dhipatir abhavaḥ*, which reminds us of  
-*madhyameṣṭhā* and *madhyamaśī* ⌊see note to iv. 9. 4⌋. ⌊Our **c** is  
-the **c** of iv. 8. 4 (see the note thereon), of which the TB. version  
-has our **d** here as its **d**.⌋
+- देवता - राज्ञस्तुतिः
+- ऋषिः - ध्रुवः
+- छन्दः - अनुष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Here art thou: I have chosen thee. Stand stedfast and immov- able. Let all the clans desire thee: let not thy kingdom fall away.
+आ᳓ त्वाहार्षम् अन्त᳓र् एधि  
+ध्रुव᳓स् तिष्ठा᳓विचाचलिः  
+वि᳓शस् त्वा स᳓र्वा वाञ्छन्तु  
+मा᳓ त्व᳓द् राष्ट्र᳓म् अ᳓धि भ्रशत्
 </details>
 
-<details><summary>Keith</summary>
+<details><summary>Vedaweb annotation</summary>
 
-I have drawn thee, thou hast become within,  
-Be thou firm and motionless,  
-Lot all the folk desire thee;  
-In him establish the kingship.
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)
+_________
+**Morph**  
+ā́ ← ā́ (invariable)  
+{}
+
+ahārṣam ← √hr̥- 1 (root)  
+{number:SG, person:1, mood:IND, tense:AOR, voice:ACT}
+
+antár ← antár (invariable)  
+{}
+
+edhi ← √as- 1 (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+tvā ← tvám (pronoun)  
+{case:ACC, number:SG}
+
+ávicācaliḥ ← ávicācali- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+dhruváḥ ← dhruvá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+tiṣṭha ← √sthā- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+sárvāḥ ← sárva- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+tvā ← tvám (pronoun)  
+{case:ACC, number:SG}
+
+vāñchantu ← √vanⁱ- (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+víśaḥ ← víś- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+ádhi ← ádhi (invariable)  
+{}
+
+bhraśat ← √bhraś- (root)  
+{number:SG, person:3, mood:INJ, tense:PRS, voice:ACT}
+
+mā́ ← mā́ (invariable)  
+{}
+
+rāṣṭrám ← rāṣṭrá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+tvát ← tvám (pronoun)  
+{case:ABL, number:SG}
 </details>
 
-<details><summary>Griffith (माध्यन्दिनम्)</summary>
+<details><summary>मूलम् - शाकलम्</summary>
 
-I brought thee: thou hast entered in. Stand stedfast and immovable. Lot all the people long for thee. Let not thy kingship fall away.
+आ त्वा॑हार्षम॒न्तरे॑धि ध्रु॒वस्ति॒ष्ठावि॑चाचलिः ।  
+विश॑स्त्वा॒ सर्वा॑ वाञ्छन्तु॒ मा त्वद्रा॒ष्ट्रमधि॑ भ्रशत् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+आत्वा॑ऽहार्षम॒न्तर॑भूः ।
+ध्रु॒वस्ति॒ष्ठावि॑चाचलिः ।
+विश॑स्त्वा॒ सर्वा॑ वाञ्छन्तु ।
+मा त्वद्रा॒ष्ट्रमधि॑भ्रशत् ।
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -1696,7 +2127,13 @@ I brought thee: thou hast entered in. Stand stedfast and immovable. Lot all the 
 मा त्वद् राष्ट्रम् अधि भ्रशत् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+आ । त्वा॒ । अ॒हा॒र्ष॒म् । अ॒न्तः । ए॒धि॒ । ध्रु॒वः । ति॒ष्ठ॒ । अवि॑ऽचाचलिः ।  
+विशः॑ । त्वा॒ । सर्वाः॑ । वा॒ञ्छ॒न्तु॒ । मा । त्वत् । रा॒ष्ट्रम् । अधि॑ । भ्र॒श॒त् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 आ। त्वा॒। अ॒हा॒र्ष॒म्। अ॒न्तः। अ॒भूः॒। ध्रु॒वः। ति॒ष्ठ॒। अवि॑ऽचाचलत्। विशः॑। त्वा॒। सर्वाः॑। वा॒ञ्छ॒न्तु॒। मा। त्वत्। रा॒ष्ट्रम्। अधि॑। भ्र॒श॒त्। ८७.१।
 </details>
@@ -1741,7 +2178,135 @@ I brought thee: thou hast entered in. Stand stedfast and immovable. Lot all the 
 - भ्रशत्
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *tvāhārṣam* ← *tvā* ← *tvad*
+- \[noun\], accusative, singular
+- “you.”
+
+_________
+
+- *tvāhārṣam* ← *ahārṣam* ← *hṛ*
+- \[verb\], singular, Athematic s aor. (Ind.)
+- “cure; remove; kidnap; rob; take away; get; destroy; take; extract;
+    collect; seize; clean; offer; drain; pick; take out; bring; accept;
+    sever; produce; conquer; steal; deprive; press out.”
+
+_________
+
+- *antar*
+- \[adverb\]
+- “inside; in; antar \[word\]; midmost; between; among.”
+
+_________
+
+- *edhi* ← *as*
+- \[verb\], singular, Present imperative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *dhruvas* ← *dhruvaḥ* ← *dhruva*
+- \[noun\], nominative, singular, masculine
+- “certain; fixed; permanent; changeless; firm; safe; resident;
+    immovable; fixed; fixed; vital; faithful.”
+
+_________
+
+- *tiṣṭhāvicācaliḥ* ← *tiṣṭhā* ← *sthā*
+- \[verb\], singular, Present imperative
+- “stay; stand; situate; exist; \[in\]; resist; endure; put; soak; be;
+    stop; adhere; get stale; concentrate; grow; trust; wake; consociate;
+    last; dwell; lie; stand; stop.”
+
+_________
+
+- *tiṣṭhāvicācaliḥ* ← *avicācaliḥ* ← *avicācali*
+- \[noun\], nominative, singular, masculine
+- “firm; fast.”
+
+_________
+
+- *viśas* ← *viśaḥ* ← *viś*
+- \[noun\], nominative, plural, feminine
+- “people; tribe; Vaisya; national; viś; real property; Vaisya.”
+
+_________
+
+- *tvā* ← *tvad*
+- \[noun\], accusative, singular
+- “you.”
+
+_________
+
+- *sarvā* ← *sarvāḥ* ← *sarva*
+- \[noun\], nominative, plural, feminine
+- “all(a); whole; complete; sarva \[word\]; every(a); each(a); all;
+    entire; sāṃnipātika; manifold; complete; all the(a); different;
+    overall.”
+
+_________
+
+- *vāñchantu* ← *vāñch*
+- \[verb\], plural, Present imperative
+- “desire; recommend.”
+
+_________
+
+- *mā*
+- \[adverb\]
+- “not.”
+
+_________
+
+- *tvad* ← *tvat* ← *tvad*
+- \[noun\], ablative, singular
+- “you.”
+
+_________
+
+- *rāṣṭram* ← *rāṣṭra*
+- \[noun\], nominative, singular, neuter
+- “kingdom; kingdom; kingship; rāṣṭra \[word\]; citizenry.”
+
+_________
+
+- *adhi*
+- \[adverb\]
+- “on; from; accordingly.”
+
+_________
+
+- *bhraśat* ← *bhraṃś*
+- \[verb\], singular, Aorist inj. (proh.)
+- “fall; decay; fail; lose; apostatize; disappear.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+त्वा- त्वाम्। आ अहार्षं- राष्ट्रस्य नृपत्वेनानैषम्। अन्तः- जनानां हृदये मध्ये वा। एधि- वृद्धो  भव। ध्रुवः- स्थिरः। अविचाचलिः- अकम्प्यः। तिष्ठ। त्वा- त्वाम्। सर्वाः। विशः- प्रजाः।  वाञ्छन्तु- कामयन्ताम्। त्वद्राष्ट्रम्- तव राष्ट्रम्। मा अधि भ्रशत्- मा भ्रश्यतु। मा त्वद्वियुक्तं  भवतु॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+आ त्वेति षडृचं द्वाविंशं सूक्तमाङ्गिरसस्य ध्रुवस्यार्षमानुष्टुभम्। अभिषिक्तस्य राज्ञः स्तुतिरूपोऽर्थो देवता। तथा चानुक्रान्तम्। अ त्वा षट् ध्रुवो राज्ञः स्तुतिस्त्वानुष्टुभं त्विति। राज्ञो युद्धाय सम्नहनेऽनेन सूक्तेनाभिमन्त्रणम् पुरोधसा कर्तव्यम्। सूत्रितं च। आ त्वाहार्षमन्तरेधीति पश्चाद्रथस्यावस्थाय। आ. गृ. ३-१२-२। इति॥हे राजन् त्वा त्वामाहार्षम्। अस्मद्राष्ट्रस्य स्वामित्वेनानैषम्। स त्वमन्तरस्मासु मध्य एधि। स्वामी भव। ध्रुवो नित्यः सन्नविचाचलिरतिशयेन चलनरहित एव संस्तिष्ठ। राष्ट्रमधितिष्ठ। सर्वाश्च विशः प्रजास्त्वां वान्छन्तु। अयमेवास्माकं राजास्त्विति कामयन्तु। वाछि इच्छायाम्। त्वत् त्वत्तः सकाशाद्राष्ट्रं राज्यं माधिभ्रशत्। मा भ्रश्यतु। मा वियुक्तं भवतु। भन्यु अधः पतने॥१॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+व्याख्याता 'विष्णोः क्रमोसि' इत्यत्र । पुरोहितो राजानं प्रत्याह - **त्वां** अहं **आहार्षं** स्थानाच्च्युतमाहरामि । आहृतश्च त्वं **अन्तर् अभूः** राष्ट्रस्य मध्ये भव । अविचाचलिः विचालयितुमशक्यः ध्रुवश्च तिष्ठ । विशो राष्ट्रवर्तिन्यः प्रजाः त्वामेव राजानं वाञ्छन्तु राष्ट्रं च त्वत्तो माऽधिभ्रशत् । अधिरत्र पञ्चम्यर्थानुवादी । भ्रष्टं मा मृत् ।।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - ध्रुवः
 - अथर्वा
@@ -1834,7 +2399,7 @@ I brought thee: thou hast entered in. Stand stedfast and immovable. Lot all the 
 यतः द्यु-लोकात् वा अन्नं [[वाम्|त्वाम्]] 'आहार्षम्' आहृतवान् अस्मि । त्वं च 'अन्तः अभूः' अन्तर् नाभ्याम् उपरि शरीर-मध्ये अभूः स्याः । अतस् त्वां ब्रवीमि - 'ध्रुवस् तिष्ठाविचाचलिः' । ध्रुवः स्थिरः सन् तिष्ठ । 'अविचाचलिः' स्व-कार्ये चलन-रहितो भव । किं च - 'विशस् त्वा सर्वा वाञ्छन्तु' । 'सर्वाः' 'विशः' प्रजाः 'वाञ्छन्तु' अन्नं वा त्वाम् । आसदास्मासु [[??]] तिष्ठत्व् इति । अन्नं वाञ्छन्ति । 'मा त्वद् राष्ट्रम् अधि भ्रशत्' । जन-पद-समूहः राष्ट्रं मा भ्रश्य[तु] । भ्रंशु अधः-पतने । [[वत्|त्वत्]] त्वत्तः अन्नात् इदं राष्ट्रं मा अधि भ्रशत् मा विनश्येत् । अन्न-शून्यं मा [[भूदित्यर्थः ए|भूद् इत्य् अर्थः]] ॥ १२ ॥
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>सायण-टीका (शौनकीया)</summary>
 
 हेऽग्ने त्वामाहार्षमाहृतवानस्मि ।   त्वं चोखाया अन्तर भृरवस्थितोऽसि ।   अविचाचलिरत्यन्तं चलनरहितो घ्रुवस्तिष्ठ स्थिरस्तिष्ठ ।   सवां विशः प्रजास्त्वां वाञ्छन्तु ।   अस्मिन्यजमाने राष्ट्रमधिश्रयाधिकं स्थापय ।  
 अस्य मन्त्रस्य प्रथमपादे वह्नेराहरणं प्रसिद्धमेव प्रतीयत इति दर्शयति— “आ त्वाऽहार्षमित्याहाऽऽ ह्येनँ हरति” (सं. का. ५ प्र. २ अ. १) इति।   द्वितीयपादेऽन्वयव्यतिरेकाम्यां प्रतिष्ठा सिध्यतीत्याह— “घ्रुवस्तिष्ठाविचाचलिरित्याह प्रतिष्ठित्यै” (सं. का. ५ प्र. २ अ. १) इति।   तृतीयपादे प्रजासमृद्धिं चतुर्थपादे राज्यस्थैर्यं च क्रमेण दर्शयति— “विशस्त्वा सर्वा वाञ्छन्त्वित्याह विशैवैनँ समर्धत्यस्मिन्नाष्ट्रमधि श्रयेत्याह राष्ट्रमेवास्मिन्ध्रुवमकः” [सं. का. ५ प्र. २ अ. १] इति।  
@@ -1876,6 +2441,113 @@ I brought thee: thou hast entered in. Stand stedfast and immovable. Lot all the 
 <details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
 
 भावार्थभाषाः -  उत्तम प्रजेने सर्वात उत्तम पुरुषाला राजा मानून त्याला असा उपदेश करावा की त्याने जितेन्द्रिय बनून सर्वकाळी धार्मिक व पुरुषार्थी बनावे. त्याच्या वाईट वर्तनाने राज्य कधीही नष्ट होता कामा नये. सर्व प्रजेने राजाच्या अनुकूल वर्तन करावे.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“I have consecrated you, (**Rasa**); come among us, be steady and unvacillating, may all your subjectsdesire you (for their king), may the kingdom never fall from you.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+A plural y on the words: rasa and **rājā**, as thedevatā
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+I have brought you here: be among (us). Stand firm, without wavering. Let all the clans want you. Let kingship not fall away from you.
+</details>
+
+<details><summary>Griffith</summary>
+
+BE with us; I have chosen thee: stand stedfast and immovable.  
+     Let all the people wish for thee let not thy kingship fall away.
+</details>
+
+<details><summary>Geldner</summary>
+
+Ich habe dich geholt, bleibe unter uns; steh fest ohne zu wanken! Alle Clane sollen dich wünschen; die Herrschaft soll dir nicht entfallen.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+1. I have taken thee; thou hast become within; stand thou fixed, not  
+unsteady; let all the people (*víśas*) want thee; let not the kingdom  
+fall away from thee.
+
+##### Notes
+The RV. version has, in **a**, *edhi* for *abhūs;* and RV.TB. (also VS.  
+xii. 11) have *-cācalis* at end of **b**; and so has TS. (iv. 2. 1⁴),  
+though it reads ⌊in **d** *asmín* for *mā́ tvát* and *śraya* for  
+*bhraśat*⌋; while MS. (ii. 7. 8) agrees with our text in **a, b, c**,  
+but gives for **d** *asmé rāṣṭrā́ṇi dhāraya*. The comm. explains *antar  
+abhūs* by *asmākam madhye ‘dhipatir abhavaḥ*, which reminds us of  
+*madhyameṣṭhā* and *madhyamaśī* ⌊see note to iv. 9. 4⌋. ⌊Our **c** is  
+the **c** of iv. 8. 4 (see the note thereon), of which the TB. version  
+has our **d** here as its **d**.⌋
+</details>
+
+<details><summary>Keith</summary>
+
+I have drawn thee, thou hast become within,  
+Be thou firm and motionless,  
+Lot all the folk desire thee;  
+In him establish the kingship.
+</details>
+
+<details><summary>Griffith (माध्यन्दिनम्)</summary>
+
+I brought thee: thou hast entered in. Stand stedfast and immovable. Lot all the people long for thee. Let not thy kingship fall away.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Ich habe dich hierher gebracht, sei hier, nicht wankend stehe fest; Lieb sollst du allen Stämmen sein, die Herrschaft weiche nie von dir.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Тебя я привел. Будь среди (нас)!  
+Твердо стой непоколебимый!  
+Да пожелают тебя все племена!  
+Да не отпадет от тебя господство!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- राज्ञःस्तुतिः
+- ध्रुवः
+- अनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+स सूक्त में राजा शासन अधिकार प्राप्त करके प्रजा को सुखी करे, राष्ट्र को दृढ़ समृद्ध करे, उस में अन्य राज्याधिकारियों विद्वानों के साथ सुराज्य बनावे, इत्यादि विषय हैं।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (त्वा) हे राजन् ! मैं पुरोहित राजसूययज्ञ में तुझे राष्ट्र के स्वामी होने के लिये राजसूयवेदी पर (आहार्षम्)लाया हूँ-लाता हूँ (अन्तः-एधि) हमारे मध्य में स्वामी हो (ध्रुवः) ध्रुव (अविचाचलिः-तिष्ठ) राजपद पर नियत-अविचलित हुआ प्रतिष्ठित हो (सर्वाः-विशः) सारी प्रजाएँ (त्वा वाञ्छन्तु) तुझे चाहें चाहती हैं (त्वत्-राष्ट्रम्) तुझसे-तेरे शासन से राष्ट्र (मा-भ्रशत्) नष्ट न हो ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  पुरोहित राजा को राजसूययज्ञ में वेदी पर प्रतिष्ठित करता है और सारी प्रजाएँ उसे चाहें, राजा को इस प्रकार शासन करना चाहिये कि प्रजाएँ सब सुखी रहें, प्रसन्न रहें और राष्ट्र विपत्ति को प्राप्त न हो ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+अत्र सूक्ते राजा शासनाधिकारं प्राप्य प्रजाः सुखयेत् राष्ट्रं दृढं समृद्धं कुर्यात् तत्रान्यै राज्याधिकारिभिः विद्वद्भिः सह च सुराज्यं कुर्यादित्येवं विषयाः सन्ति।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (त्वा-आहार्षम्) हे राजन् ! अहं पुरोहितो राजसूये यज्ञे त्वां राष्ट्रस्य स्वामित्वाय राजसूयवेद्यामानयम्-आनयामि (अन्तः-एधि) अस्माकं मध्ये स्वामी भव (ध्रुवः-अविचाचलिः-तिष्ठ) ध्रुवराजपदे नियतः प्रतिष्ठितो भव “यद्वै स्थिरं यत्प्रतिष्ठितं तद्ध्रुवम्” [श० ८।२।१।४] भृशमविचलः “चल धातोर्यङ्लुगन्तादौणादिक इ प्रत्ययः” राष्ट्रमधितिष्ठ (सर्वाः-विशः-त्वा वाञ्छन्तु) सर्वाः प्रजास्त्वां कामयन्ते लडर्थे लोट् व्यत्ययेन (त्वत्-राष्ट्रं मा-भ्रशत्) त्वत्तो त्वच्छासनाद्राष्ट्रं न भ्रश्येत-भ्रष्टं न भवतु ॥१॥
 </details>
 </details>
 </div>

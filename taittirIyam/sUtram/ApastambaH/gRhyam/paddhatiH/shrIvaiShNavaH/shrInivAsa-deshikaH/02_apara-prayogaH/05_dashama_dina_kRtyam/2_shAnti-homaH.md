@@ -212,10 +212,10 @@ title = "२ शान्ति-होमः"
 (सू - तं ज्ञातयोऽन्वारभन्तेऽनड्वाहमन्वारभामह इति।) अग्नेरुत्तरतः, लोहितमनड्वाहं प्राङ्मुखत्वेनावस्थाप्य ज्ञातयः कनिष्ठक्रमेण, 
 
 <div class="js_include" detailsPattern="विश्वास-प्रस्तुतिः - ०४(?:\s|$).*" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam">
-<details open><summary>विश्वास-प्रस्तुतिः - ०४ अनड्वाहम् (1/14 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ अनड्वाहम्</summary>
 
 अनड्वा᳓हम् अन्वा᳓रभामहे स्वस्त᳓ये ।  
-स᳓ न इ᳓न्द्र इव देवे᳓भ्यो व᳓ह्निस् [[संपा᳓रणो|सं᳓पा᳓रणो]] भव ।  
+स᳓ न इ᳓न्द्र इव देवे᳓भ्यो व᳓ह्निस् संपा᳓रणो भव ।  
 (23)
 </details>
 </div>

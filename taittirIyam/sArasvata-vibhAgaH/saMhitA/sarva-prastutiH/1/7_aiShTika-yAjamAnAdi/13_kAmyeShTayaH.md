@@ -807,6 +807,10 @@ Dir räumten alles ein die Götter alle, der grossen Indramacht beim Vritrakampf
 </details>
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/7_aiShTika-yAjamAnAdi/13_kAmyeShTayaH/03_indrANImAsu_nAriShu.md">
+इन्द्राणी᳓मासु᳓ ना᳓रिषु  
+सुप᳓त्नीम् अह᳓म् अश्रवम् ।   
+न᳓ ह्य् अस्या᳓ अ᳓पर᳓ञ् चन᳓ +++(→किम् अन्यत्!)+++  
+जर᳓सा [47]म᳓रते प᳓तिः  ॥
 </div>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/13_kAmyeShTayaH/03_indrANImAsu_nAriShu.md">
@@ -1275,6 +1279,12 @@ sá ← sá- ~ tá- (pronoun)
 य᳓स्य शुष्मा᳓द्रो᳓दसी अ᳓न्न्यसेतां नृम्ण᳓स्य महूा᳓ स᳓ जनास इ᳓न्द्रः
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+यो जा॒त ए॒व प्र॑थ॒मो मन॑स्वान्दे॒वो दे॒वान्क्रतु॑ना प॒र्यभू॑षत्।  
+यस्य॒ शुष्मा॒द्रोद॑सी॒ अभ्य॑सेतां नृ॒म्णस्य॑ म॒ह्ना स ज॑नास॒ इन्द्रः॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 यः । जा॒तः । ए॒व । प्र॒थ॒मः । मन॑स्वान् । दे॒वः । दे॒वान् । क्रतु॑ना । प॒रि॒ऽअभू॑षत् ।  
@@ -1304,6 +1314,11 @@ sá ← sá- ~ tá- (pronoun)
 - सः᳓
 - जनासः
 - इ᳓न्द्रः
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+यः। जा॒तः। ए॒व। प्र॒थ॒मः। मन॑स्वान्। दे॒वः। दे॒वान्। क्रतु॑ना। प॒रि॒ऽअभू॑षत्। यस्य॑। शुष्मा॑त्। रोद॑सी॒ इति॑। अभ्य॑सेताम्। नृ॒म्णस्य॑। म॒ह्ना। सः। ज॒ना॒सः॒। इन्द्रः॑। ३४.१।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1444,6 +1459,34 @@ _________
 <details><summary>Schroeder - टिप्पणी</summary>
 
 - **[101_6]** Ch रोदसेदभ्यसेतां; D रोदसी अभ्युसीन्नृº
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- गृत्समदः
+- त्रिष्टुप्
+- सूक्त-३४
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमेश्वर के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (जातः एव) प्रकट होते ही (यः) जिस (प्रथमः) पहिले (मनस्वान्) मननशील (देवः) प्रकाशमान [परमेश्वर] ने (केतुना) अपनी बुद्धि से (देवान्) चलते हुए [पृथिवी आदि लोकों] को (पर्यभूषत्) सब ओर सजाया है। (यस्य) जिसके (शुष्मात्) बल से (नृम्णस्य) मनुष्यों को झुकानेवाले सामर्थ्य की (मह्ना) महिमा के कारण (रोदसी) दोनों आकाश और भूमि (अभ्यसेताम्) भय को प्राप्त हुए हैं, (जनासः) हे मनुष्यो ! (सः) वह (इन्द्रः) इन्द्र [बड़े ऐश्वर्यवाला परमेश्वर] है ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जिस अनादि पुरुष ने अपने अनन्त ज्ञान और सामर्थ्य से पृथिवी आदि लोकों को रचकर नियम में रक्खा है, उस परमेश्वर के गुण विचारकर मनुष्य अपना सामर्थ्य बढ़ावें ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   यह सूक्त मन्त्र १२, १६ और १७ को छोड़कर ऋग्वेद में है-२।१२।१-१॥१−(यः) इन्द्रः (जातः) प्रकटः सन् (एव) (प्रथमः) आदिमः (मनस्वान्) मननवान् (देवः) प्रकाशमानः परमेश्वरः (देवान्) दिवु गतौ-पचाद्यच्। गच्छतः पृथिव्यादिलोकान् (क्रतुना) प्रज्ञया-निघ०३।९। (पर्यभूषत्) भूष अलङ्कारे लङ्। परितो भूषितवान् (यस्य) (शुष्मात्) बलात् (रोदसी) अ०४।१।४। द्यावापृथिव्यौ (अभ्यसेताम्) भ्यस भये-लङ्। अबिभीताम्-निरु०१०।१०। (नृम्णस्य) अ०४।२४।३। नृ+णम प्रह्वत्वे शब्दे च-पचाद्यच्, आद्यन्तविपर्ययोऽलोपश्च। नॄन् शत्रुभूतान् नमयति प्रह्वीकरोतीति नृम्णं बलम्-निघ०२।९। मनुष्याणां नमयितुः सामर्थ्यस्य (मह्ना) महिम्ना (सः) पूर्वोक्तः (जनासः) हे मनुष्याः (इन्द्रः) परमैश्वर्यवान् परमेश्वरः ॥
 </details>
 
 <details><summary>Wilson</summary>
@@ -2936,17 +2979,13 @@ Be thou health and wealth to the sacrificer.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/07/091_sutrAmA_indraH/01_indraH_sutrAmA.md">
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/06/047/12_indraH_sutrAmA.md">
 
 <details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/06/047/12_indraH_sutrAmA.md">
-
 इ᳓न्द्रः सुत्रा᳓मा स्व᳓वाँ+++(=स्ववान्)+++ अ᳓वोभिः  
 सुमृळीको᳓ **भवतु** विश्व᳓वेदाः।  
 **बा᳓धतां** द्वे᳓षो, अ᳓भयं नः **कृणोतु**  
 सुवी᳓र्यस्य प᳓तयः **स्याम** ॥
-
-</div>
 </details>
 
 </div>
@@ -3031,10 +3070,57 @@ syāma ← √as- 1 (root)
 बाध॑तां॒ द्वेषो॒ अभ॑यं कृणोतु सु॒वीर्य॑स्य॒ पत॑यः स्याम ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इन्द्रः॑ सु॒त्रामा॒ स्ववाँ॒ अवो॑भिः सुमृडी॒को भ॑वतु वि॒श्ववे॑दाः।  
+बाध॑तां॒ द्वेषो॒ अभ॑यं नः कृणोतु सु॒वीर्य॑स्य॒ पत॑यः स्याम ॥
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+इन्द्रः॑ सु॒त्रामा॒ स्ववाँ॒२ऽअवो॑भिः सुमृडी॒को भ॑वतु वि॒श्ववे॑दाः।  
+बाध॑तां॒ द्वेषो॒ऽअभ॑यं कृणोतु सु॒वीर्य॑स्य॒ पत॑यः स्याम ॥५१ ॥
+</details>
+
+<details><summary>मूलम् - काण्वम्</summary>
+
+इन्द्रः॑ सु॒त्रामा॒ स्ववाँ॒२ अवो॑भिः सुमृळी॒को भ॑वतु वि॒श्ववे॑दाः । 
+बाध॑तां॒ द्वेषो॒ अभ॑यं कृणोतु सु॒वीर्य॑स्य॒ पत॑यः स्याम ॥५॥ ३६
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+इ᳓न्द्रस्सुत्रा᳓मा स्व᳓वाँ अ᳓वोभिस्सुमृडीको᳓ भवतु विश्व᳓वेदाः।  
+बा᳓धतां द्वे᳓षो अ᳓भयं कृणोतु सुवी᳓र्यस्य प᳓तयस्स्याम
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
++++(not found in PSK)+++इन्द्रः सुत्रामा स्ववाँ अवोभिः  
+सुमृडीको भवतु विश्ववेदाः ।  
+बाधतां द्वेषो अभयं कृणोतु  
+सुवीर्यस्य पतयः स्याम ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इन्द्रः॑ । सु॒ऽत्रामा॑ । स्वऽवा॑न् । अवः॑ऽभिः । सु॒ऽमृ॒ळी॒कः । भ॒व॒तु॒ । वि॒श्वऽवे॑दाः ।  
 बाध॑ताम् । द्वेषः॑ । अभ॑यम् । कृ॒णो॒तु॒ । सु॒ऽवीर्य॑स्य । पत॑यः । स्या॒म॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इन्द्रः॑। सु॒ऽत्रामा॑। स्वऽवा॑न्। अवः॑ऽभिः। सु॒ऽमृ॒डी॒कः। भ॒व॒तु॒। वि॒श्वऽवे॑दाः। बाध॑ताम्। द्वेषः॑। अभ॑यम्। नः॒। कृ॒णो॒तु॒। सु॒ऽवीर्य॑स्य। पत॑यः। स्या॒म॒। ९६.१।
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+इन्द्रः॑। सु॒त्रामेति॑ सु॒ऽत्रामा॑। स्ववा॒निति॒ स्वऽवा॑न्। अवो॑भि॒रित्यवः॑ऽभिः। सु॒मृ॒डी॒क इति॑ सुऽमृडी॒कः। भ॒व॒तु॒। वि॒श्ववे॑दा॒ इति॑ वि॒श्वऽवे॑दाः। बाध॑ताम्। द्वेषः॑। अभ॑यम्। कृ॒णो॒तु॒। सु॒वीर्य॒स्योति॑ सु॒ऽवीर्य॑स्य। पत॑यः। स्या॒म॒। ५१।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+इन्द्रः॑। सु॒त्रामेति॑ सु॒ऽत्रामा॑। स्ववा॒निति॒ स्वऽवा॑न्। अवो॑भि॒रित्यवः॑ऽभिः। सु॒मृ॒डी॒क इति॑ सुऽमृडी॒कः। भ॒व॒तु॒। वि॒श्ववे॑दा॒ इति॑ वि॒श्वऽवे॑दाः। बाध॑ताम्। द्वेषः॑। अभ॑यम्। कृ॒णो॒तु॒। सु॒वीर्य॒स्योति॑। सु॒ऽवीर्य॑स्य। पत॑यः। स्या॒म॒। ५।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -3174,6 +3260,160 @@ _________
 किञ्च - बाधतां नाशयतु द्वेष द्वेष्टॄन् । 'अन्येभ्योपि दृश्यते' इत्यसुनि वा जातावेकवचनम् । अभयं चास्माकं कृणोतु । 'धिन्विकृण्व्योरच' इत्युप्रत्ययः । सुवीर्यस्य सुसारस्य सर्वस्य वयं पतयस्स्याम भूयास्म । 'वीरवीय्रौ च' इत्युत्तरपदाद्युदात्तत्वम् ॥
 </details>
 
+<details><summary>उवट-टीका</summary>
+
+इन्द्रः सु-त्रामा इन्द्रः साधु-त्राणः स्ववान् धनवान् ।  
+अवोभिः अन्नैः सु-मृडीकः शोभन-सुख-कारी भवतु ।  
+विश्व-वेदाः सर्व-धनः ।  
+किं च बाधताम् अपगमयतु द्वेषः दौर्भाग्यम् ।  
+अभयं कृणोतु करोतु ।  
+त्वत्-प्रसादाच् च सु-वीर्यस्य धनस्य पतयः स्याम ॥ ५१ ॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+इन्द्रः अवोभिर् अन्नैः सुमृडीकः शोभन-सुख-कारी भवतु।  
+शोभनं मृडीकं सुखं यस्मात् स सुमृडीकः।  
+कीदृश इन्द्रः।  
+सुत्रामा सुष्ठु त्रायते रक्षति सुत्रामा [[ऽआतो|‘आतो]] मनिन्-’ [[(पा॰ । ३। २। ७४)|(पा॰ ३। २। ७४)]] इति मनिन्।  
+स्ववान् स्वं धनम् अस्यास्तीति स्ववान्।  
+‘आतोऽटि नित्यम्’ [[(पा. ८.३.३)|(पा॰ ८। ३। ३)]] इत्य् अनुनासिकत्वम्।  
+‘दीर्घादटि समानपादे’ (पा॰ ८। ३। ९) इति नस्य रुः।  
+विश्ववेदाः विश्वं सर्वं वेदो धनं यस्य सः।  
+स चेन्द्रो द्वेषः दौर्भाग्यं बाधतां निवर्तयतु।  
+अभयं च कृणोतु करोतु।  
+किंच इन्द्र-प्रसादाद् वयं सुवीर्यस्य धनस्य पतयः स्वामिनः स्याम भवेम।  
+शोभनाश् च ते वीराश् च सुवीराः पुत्रादयः तेभ्यो हितं सुवीर्यं तस्य॥५१॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+अथ पञ्चमी —  
+[[ २२ । १६-१९ ( अनु॰ २।५-८)|[२२.१६-१९ (अनु॰ २.५-८)]]] 'सुत्रामा' शोभन-त्राणवान्, 'स्ववान्' धनवान्, 'विश्व-वेदाः' सर्वज्ञः सर्व-धनो वा इन्द्रः, '[[अवोभी|अवोभिः]]' रक्षणैः, 'सुमृडीकः' [[शोभन-सुख-कारी|शोभन-सुख-कारी]] भवतु ।  
+किं च '[[द्वेषो|द्वेषः]]' व्यत्ययः, द्विषः शत्रून्, द्वेषो ऽप्रीतीः 'बाधताम्' अपगमयतु ।  
+तन्-निवारणेन 'अभयं' [[भय राहित्यं|भय-राहित्त्यं]] 'कृणोतु' करोतु ।  
+किं च वयं 'सुवीर्यस्य' [[शोभन-सामर्थ्यस्य|शोभन-सामर्थ्यस्य]] [[सुवीरकर्मणो|सुवीर-कर्मणो]] वा 'पतयः' 'स्याम' भवेम ।
+
+अथ षष्ठी —
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+‘ इन्द्रः सुत्रामा ' इति ।  
+'इन्द्रः परमैश्वर्य-संपन्नः सुत्रामा साधु-त्राणवान् ।  
+स्वं धनम् अस्यास्तीति स्ववान् धनवान् ।  
+'अवोभिः अवनैः रक्षणैः । मृड सुखने । 'सुमृळीकः शोभन-सुख-कारी । विद सत्तायाम् ।  
+[[विश्व|विश्वं]] विद्यत इति विश्व-वेदाः विश्व-धनः भवतु ।  
+किं च- ' बाधतां द्वेषः । द्विष अप्रीतौ । द्वेषः अप्रीतिः ।  
+तद् धर्मे स्वात्मनि च द्वेषः दुर्भगं वा बाधताम् [[अपगम् अयतु|अपगमयतु]] । "अभयं सर्व-भय-राहित्यं कृणोतु ।  
+त्वत्-प्रसादात् " सुवीर्यस्य शोभन-सामर्थ्यस्य सुवीर-कर्मादेः उत्साहाभिमान-वर्धनस्य च वयं पतयः स्याम बाधताम् ।  
+भवेम ॥ ३६ ॥
+</details>
+
+<details><summary>अनन्ताचार्य-टीका</summary>
+
+' इन्द्रं सुत्रामा ' ।
+
+'इन्द्रः 'अवोभिः रक्षणैर् अन्नैर् वा सुमृळीकः शोभन-सुख-कारी 'भवतु ।
+
+अस्माकम् इति शेषः ।
+
+मृड सुखने ।
+
+कीदृश इन्द्रः ?
+
+सुष्ठु त्रायते ऽसौ सुत्रामा ।
+
+" आतो मनिन् " ( पा ३ २०७४ ) इति मनिप् ।
+
+स्ववान् स्वं धनं ज्ञातिर् वा यस्य स तथा ।
+
+विश्वं सर्वं वेदो धनं यस्याsसौ विश्व-वेदाः ।
+
+वेद इति धन-नाम ।
+
+यद्वा- विश्व पूर्ण वेदो वेदनं यस्य स तथा ।
+
+सर्व-ज्ञ इत्य् अर्थः ।
+
+स चेन्द्रः 'द्वेषः द्विषः शत्रून् 'बाधताम् ।
+
+गुण आर्षः ।
+
+यद्वा- द्वेषो दौर्भाग्यं बाधताम् ।
+
+द्विष अप्रीतावित्यस्मात् धात्वर्थेऽसुन् ।
+
+"अभयं च "कृणोतु ।
+
+किं च त्वत्-प्रसादाद्वयं सुवीर्यस्य शोभन-विनियोगस्य धनस्य 'पतयः स्वामिनः 'स्याम भवेम ।
+
+यद्वा- शोभनाश् च ते वीराश् च सुवीराः पुत्र-क्षत्रादयः ।
+
+तेभ्यो हितं सुवीर्यं विषय-जातम् ।
+
+तस्य पतयः स्याम ॥५॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[101_7]** Ch स्ववँ
+
+- **[101_8]** Ch द्विषो
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - विषयः</summary>
+
+फिर राज विषय को अगले मन्त्र में कहा है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  जो (सुत्रामा) अच्छे प्रकार रक्षा करनेहारा (स्ववान्) स्वकीय बहुत उत्तम जनों से युक्त (विश्ववेदाः) समग्र धनवान् (सुमृडीकः) अच्छा सुख करने और (इन्द्रः) ऐश्वर्य का बढ़ानेवाला राजा (अवोभिः) न्यायपूर्वक रक्षणादि से प्रजा की रक्षा करे, वह (द्वेषः) शत्रुओं को (बाधताम्) हटावे (अभयम्) सब को भयरहित (कृणोतु) करे और आप भी वैसा ही (भवतु) हो, जिससे हम लोग (सुवीर्यस्य) अच्छे पराक्रम के (पतयः) पालनेहारे (स्याम) हों ॥५१ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो विद्या विनय से युक्त होके राजपुरुष प्रजा की रक्षा करनेहारे न हों तो सुख की वृद्धि भी न होवे ॥५१ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+पुना राजविषयमाह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  यः सुत्रामा स्ववान् विश्ववेदाः सुमृडीको भवतु। इन्द्रोऽवोभिः प्रजा रक्षेत्, स द्वेषो बाधतामभयं कृणोतु, स्वयमपि तादृश एव भवतु, यतो वयं सुवीर्यस्य पतयः स्याम ॥५१ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  यदि राजपुरुषा विद्याविनायाभ्यां युक्ता भूत्वा प्रजारक्षका नाभविष्यँस्तर्हि सुखवृद्धिरपि नाभविष्यत् ॥५१ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  विद्या व विनय यांनी युक्त, प्रजेचे रक्षण करणारे राजपुरुष नसतील तर सुखाची वृद्धी कधीच होणार नाही.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- चन्द्रमाः
+- अथर्वा
+- त्रिष्टुप्
+- सुत्रामाइन्द्र सूक्त  
+- इन्द्रः
+- सुर्कीतिः
+- त्रिष्टुप्
+- सूक्त-१२५
+
+- इन्द्रो देवता
+- गर्ग ऋषिः
+- भुरिक्पङ्क्तिः
+- पञ्चमः
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -3191,7 +3431,10 @@ Let him thrust away hatred; let him create fearlessness. Might we be  lords of g
 <div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/11-13.md">
 <details><summary><h2>11-13 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 The first pāda of 12 recasts that of 11: with sutrā́mā matching trātā́ram and s u vávām̐ávobhiḥ matching avitā́ram; 13a then repeats sutrā́mā su vávān. The connections between 12-13 and neighboring vss. in this hymn make it less likely (at least to me) that they are direct evidence of the Sautrāmaṇī ritual here, instead of being pressed into service of that ritual later. See published introduction.
+</details>
 
 </details>
 </div>
@@ -3236,6 +3479,23 @@ May helpful Indra as our good Protector, Lord of all treasures, favour us with s
 <details><summary>Geldner</summary>
 
 Indra, der gute Schirmer, der gute Helfer mit seinen Hilfen, soll uns barmherzig sein, der Allwissende. Er soll die Anfeindungen vertreiben, Sicherheit schaffen. Wir wollen Besitzer tüchtiger Mannschaft sein.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Indra is strong to save, rich in assistance: may he, possessing all, be kind and gracious. May he disperse our foes and give us safety, and may we be the lords of hero vigour.
+</details>
+
+<details><summary>Griffith (माध्यन्दिनम्)</summary>
+
+May helpful Indra as our Good Protector, Lord of all treasures, favour us with succour, Baffle our foes and give us rest and safety, and may we be the lords of hero vigour.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May Indra, the good savior, wealthy with his aids,  
+be very gracious, all-possessing.  
+May he ward off enmity, may he create safety; may we be masters of good heroism.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -3326,12 +3586,14 @@ Schönschirmend sei, der alles kennet, Indra, und gnadenreich, mit Hülfen kräf
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
 
-भावार्थभाषाः -  राजा दुष्ट स्वभावों और दुष्ट लोगों को नाश करके प्रजा की रक्षा करे ॥१॥ यह मन्त्र कुछ भेद से ऋग्वेद में है−६।४७।१२। तथा १०।१३१।६। और यजु०−२०।५१ ॥
+भावार्थभाषाः -  राजा दुष्ट स्वभावों और दुष्ट लोगों को नाश करके प्रजा की रक्षा करे ॥१॥ यह मन्त्र कुछ भेद से ऋग्वेद में है−६।४७।१२। तथा १०।१३१।६। और यजु०−२०।५१ ॥  
+भावार्थभाषाः -  राजा दुष्ट स्वभावों और दुष्ट लोगों को नाश करके प्रजा की रक्षा करे ॥६॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
-टिप्पणी:   १−(इन्द्रः) परमैश्वर्यवान् राजा (सुत्रामा) त्रैङ् पालने-मनिन्। अतिरक्षकः (स्ववान्) स्वा ज्ञातयः। प्रशस्तज्ञातियुक्तः (अवोभिः) रक्षणैः (सुमृडीकः) बहुसुखयिता (विश्ववेदाः) वेदांसि धनानि ज्ञानानि वा। बहुधनः। बहुज्ञानः। (बाधताम्) निवारयतु (द्वेषः) द्विष अप्रीतौ-विच्। द्वेष्टॄन् (अभयम्) निर्भयत्वम् (नः) अस्मभ्यम् (कृणोतु) करोतु (सुवीर्यस्य) अतिपराक्रमस्य (पतयः) पालकाः (स्याम) भवेम ॥
+टिप्पणी:   १−(इन्द्रः) परमैश्वर्यवान् राजा (सुत्रामा) त्रैङ् पालने-मनिन्। अतिरक्षकः (स्ववान्) स्वा ज्ञातयः। प्रशस्तज्ञातियुक्तः (अवोभिः) रक्षणैः (सुमृडीकः) बहुसुखयिता (विश्ववेदाः) वेदांसि धनानि ज्ञानानि वा। बहुधनः। बहुज्ञानः। (बाधताम्) निवारयतु (द्वेषः) द्विष अप्रीतौ-विच्। द्वेष्टॄन् (अभयम्) निर्भयत्वम् (नः) अस्मभ्यम् (कृणोतु) करोतु (सुवीर्यस्य) अतिपराक्रमस्य (पतयः) पालकाः (स्याम) भवेम ॥  
+टिप्पणी:   मन्त्र ६, ७ आचुके हैं-अथ० ७ सू० ९१, ९२ ॥  ६, ७−मन्त्रौ व्याख्यातौ-अथ० ७ सू० ९१, ९२ ॥
 </details>
 </details>
 </div>
@@ -3925,35 +4187,84 @@ Wir mögen stehn in deiner Huld, des Heil'gen, in segensvollem Glücke fest gegr
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/20/122/01_revatIrnaH_sadhamAda.md">
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/030/13_revatIrnaH_sadhamAda.md">
 
 <details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
-रे+++(=रयि)+++-व᳓तीर् नः सध+++(ह)+++-मा᳓द  
-इ᳓न्द्रे **सन्तु** तुवि᳓+++(=बहु)+++-वाजाः।  
-क्षुम᳓न्तो+++(←क्षुताव् आशिषः!)+++ या᳓भिर् **म᳓देम** ॥
+रे+++(=रयि)+++-व᳓तीर् नः सध+++(=सह)+++-मा᳓द  
+इ᳓न्द्रे **सन्तु** तुवि᳓+++(=बहु)+++-वाजाः ।  
+क्षुम᳓न्तो+++(=कीर्तिमन्तो)+++ या᳓भिर् **म᳓देम** ॥
 </details>
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="5" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/20/122/01_revatIrnaH_sadhamAda.md">
+<div class="js_include collapsed" newlevelforh1="5" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/030/13_revatIrnaH_sadhamAda.md">
 <details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
-<details><summary>भट्टभास्कर-टीका</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-**रेवत्यः** धनवत्यः सर्वधनसाधनभूताः । पूर्ववत्पूर्वसवार्णदीर्घत्वम् । **नो** ऽस्माकं **सधमादः** अस्माभिस्सह माद्यन्तः । मद तृप्तियोगे, चुरादिः ततो ण्यन्तात्क्विप्, 'सधमादस्थयोः' इति सहस्य सधादेशः । आपश्चोच्यन्ते ।  
-**तुवि-वाजाः** बह्वन्नं चरुपुरोडाशादिबह्वन्नसम्पादिन्यः अस्माकं इन्द्रे इन्द्रनिमित्तं सन्तु याभीर्विषयं **क्षुमन्तः** इन्द्रमेन स्तुवन्तो मदेम माद्येम । व्यत्ययेन शप् । क्षौतेः क्विपि छान्दसस्तुगभावः, 'ह्रस्वनुङ्भ्याम्मतुप्' इति मतुप उदात्तत्वम् ॥
+- देवता - इन्द्रः
+- ऋषिः - शुनःशेप आजीगर्तिः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>Keith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Rich banquets be ours with Indra,  
-With mighty strength,  
-Wherewith fed we may be glad.
+रेव᳓तीर् नः सधमा᳓द  
+इ᳓न्द्रे सन्तु तुवि᳓वाजाः  
+क्षुम᳓न्तो या᳓भिर् म᳓देम
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Vedaweb annotation</summary>
 
-With Indra splendid feasts be ours enriched with ample spoil, wherewith, Wealthy in food, we may rejoice.
+_________
+**Strata**  
+Strophic
+
+_________
+**Pāda-label**  
+genre M;; Trochaic gāyatrī; see Oldenberg (1888) 25 and Vedic Metre (Arnold, 1905) 165.  
+genre M;; Trochaic gāyatrī; see Oldenberg (1888) 25 and Vedic Metre (Arnold, 1905) 165.  
+genre M;; Trochaic gāyatrī; see Oldenberg (1888) 25 and Vedic Metre (Arnold, 1905) 165.
+_________
+**Morph**  
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+revátīḥ ← revánt- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+sadhamā́de ← sadhamā́da- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+índre ← índra- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+santu ← √as- 1 (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+tuvívājāḥ ← tuvívāja- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+kṣumántaḥ ← kṣumánt- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+mádema ← √mad- (root)  
+{number:PL, person:1, mood:OPT, tense:PRS, voice:ACT}
+
+yā́bhiḥ ← yá- (pronoun)  
+{case:INS, gender:F, number:PL}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+रे॒वती॑र्नः सध॒माद॒ इन्द्रे॑ सन्तु तु॒विवा॑जाः ।  
+क्षु॒मन्तो॒ याभि॒र्मदे॑म ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+रे॒वती॑र्नस्सध॒माद॒ इन्द्रे॑ सन्तु तु॒विवा॑जाः ।  
+क्षु॒मन्तो॒ याभि॒र्मदे॑म ।
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -3962,12 +4273,125 @@ With Indra splendid feasts be ours enriched with ample spoil, wherewith, Wealthy
 क्षु॒मन्तो॒ याभि॒र्मदे॑म ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+रे॒वतीः॑ । नः॒ । स॒ध॒ऽमादे॑ । इन्द्रे॑ । स॒न्तु॒ । तु॒विऽवा॑जाः ।  
+क्षु॒ऽमन्तः॑ । याभिः॑ । मदे॑म ॥
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+रे॒वतीः॑ । नः॒ । स॒ध॒माद॒ इति॑ सध-मादः॑ । इन्द्रे॑ । स॒न्तु॒ । तु॒विवा॑जा॒ इति॑ तु॒वि-वा॒जाः॒ ॥ क्षु॒मन्तः॑ । याभिः॑ । मदे॑म ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 रे॒वतीः॑। नः॒। स॒ध॒ऽमादे॑। इन्द्रे॑। स॒न्तु॒। तु॒विऽवा॑जाः। क्षु॒ऽमन्तः॑। याभिः॑। मदे॑म। १२२.१।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *revatīr* ← *revatīḥ* ← *revat*
+- \[noun\], nominative, plural, feminine
+- “abundant; rich; affluent; brilliant; brilliant.”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *sadhamāda* ← *sadhamāde* ← *sadhamāda*
+- \[noun\], locative, singular, masculine
+- “banquet; party; drink.”
+
+_________
+
+- *indre* ← *indra*
+- \[noun\], locative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *santu* ← *as*
+- \[verb\], plural, Present imperative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *tuvivājāḥ* ← *tuvi*
+- \[noun\]
+- “mighty; very; diverse; much(a); many.”
+
+_________
+
+- *tuvivājāḥ* ← *vājāḥ* ← *vāja*
+- \[noun\], nominative, plural, feminine
+- “prize; Vāja; reward; reward; Ribhus; vigor; strength; contest.”
+
+_________
+
+- *kṣumanto* ← *kṣumantaḥ* ← *kṣumat*
+- \[noun\], nominative, plural, masculine
+
+_________
+
+- *yābhir* ← *yābhiḥ* ← *yad*
+- \[noun\], instrumental, plural, feminine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *madema* ← *mad*
+- \[verb\], plural, Present optative
+- “rut; intoxicate; delight; revel; rejoice; drink; ramp; exult.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+सधमादे- अस्माभिः सह हर्षानुभवकरे। इन्द्रे- बलाधिदैवते सति। नः- अस्माकम्।  गावश्चिद्रश्मयः। याभिः। मदेम- हर्षिता भवेयुः। मदी हर्षे। ताः। रेवतीः- रयिसंपन्नाः।  तुविवाजाः- प्रभूतगतयः। वज गतौ। क्षुमन्तः- मन्त्रवत्यः। टुक्षु शब्दे। सन्तु- भवन्तु॥१३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**क्षुमन्तः** अन्नवन्तो वयं **याभिः** गोभिः सह **मदेम** हृष्येम **इन्द्र** **सधमादे** अस्माभिः सह हर्षयुक्ते सति **नः** अस्माकं ता गावः **रेवतीः** क्षीराज्यादिधनवत्यः **तुविवाजाः** प्रभूतबलाश्च **सन्तु** ॥ रेवतीः । रयिशब्दात् मतुपि ‘रयेर्मतौ बहुलम् ' इति संप्रसारणं परपूर्वत्वम् । छन्दसीरः' इति मतुपो वत्वम् ।' वा छन्दसि ' इति पूर्वसवर्णदीर्घः । ‘आरेशब्दाच्च मतुप उदात्तत्वं वक्तव्यम्' इति 
+रेशब्दात उत्तरस्यापि भवतीति पूर्वमेवोक्तम् । सधमादे । ‘मद तृप्तियोगे । चौरादिकः । सह मादयतीति सधमादः । पचाद्यच् । सध मादस्थयोश्छन्दसि ' ( पा. सु. ६. ३. ९६ ) इति सहशब्दस्य सधादेशः । थाथादिना उत्तरपदान्तोदात्तत्वे प्राप्ते • परादिश्छन्दसि बहुलम् ' इत्युत्तरपदाद्युदात्तत्वम् । तुविवाजाः । ‘तु ' इति सौत्रो धातुर्वृद्ध्यर्थः । ‘अच इः ' इति इः । संज्ञापूर्वकत्वात् गुणो न भवति । बहुव्रीहौ पूर्वपदप्रकृतिस्वरत्वम् । क्षुमन्तः । ‘टुक्षु शब्दे ' । अस्मात् क्विपि तुगभावश्छान्दसः । ‘ह्रस्वनुड्भ्यां मतुप्' इति मतुप उदात्तत्वम् । मदेम । **मदी** हर्षे'। व्यत्ययेन शप् । अदुपदेशात् लसार्वधातुकानुदात्तत्वे शपः पित्त्वादनुदात्तत्वम् । ततो धातुस्वरः शिष्यते ॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+**रेवत्यो** धनवत्यः **सधमादः** सहमाद्यन्त्यः । तुविवाजाः बह्वन्नाः समृद्धान्ना वा अस्माकं सन्तु अस्मदीया वा इन्द्रे सन्तु ईदृशयस्सन्तु आपो गावो वा । याभिर्वयं **क्षुमन्तः** कीर्तिमन्तः मदेम माद्येमेति ॥
+
+________________
+
+रेवत्यः धनवत्यः सर्वधनसाधनभूताः । पूर्ववत्पूर्वसवार्णदीर्घत्वम् । नोस्माकं सधमादः अस्माभिस्सह माद्यन्तः । मद तृप्तियोगे, चुरादिः ततो ण्यन्तात्क्विप्, 'सधमादस्थयोः' इति सहस्य सधादेशः । आपश्चोच्यन्ते । तुविवाजाः बह्वन्नं चरुपुरोडाशादिबह्वन्नसम्पादिन्यः अस्माकं इन्द्रे इन्द्रनिमित्तं सन्तु याभीर्विषयं क्षुमन्तः इन्द्रमेन स्तुवन्तो मदेम माद्येम । व्यत्ययेन शप् । क्षौतेः क्विपि छान्दसस्तुगभावः, 'ह्रस्वनुङ्भ्याम्मतुप्' इति मतुप उदात्तत्वम् ॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका (तैत्तिरीया)</summary>
+
+व्याख्याता चेयं 'अन्वह मासाः' इत्यत्र । रेवतीर्धनवत्यः नोस्माकं सधमादः सहमाद्यन्त्यः इन्द्रे सन्तु तुविवाजाः चरुपुरोडाशादिबह्वन्नाः याभिर्वयं क्षुमन्तश्शब्दयन्तः स्तुवन्तः मदेम माद्येम ता इन्द्रार्थमस्माकं बह्वन्नास्सन्तु, सर्वार्थसाधनभूता आप उच्यन्ते ॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[103_1]** Dies Kap. auch collat. mit T1, L und Brl; darnach auch accentuirt. (This chap. is also collated with T1, L, and Brl; also accented according to them.)
+
+- **[103_2]** Ch रेवतीन्नस्सदमाद
+</details>
+
+<details><summary>भट्टभास्कर-टीका (शौनकम्)</summary>
+
+**रेवत्यः** धनवत्यः सर्वधनसाधनभूताः । पूर्ववत्पूर्वसवार्णदीर्घत्वम् । **नो** ऽस्माकं **सधमादः** अस्माभिस्सह माद्यन्तः । मद तृप्तियोगे, चुरादिः ततो ण्यन्तात्क्विप्, 'सधमादस्थयोः' इति सहस्य सधादेशः । आपश्चोच्यन्ते ।  
+**तुवि-वाजाः** बह्वन्नं चरुपुरोडाशादिबह्वन्नसम्पादिन्यः अस्माकं इन्द्रे इन्द्रनिमित्तं सन्तु याभीर्विषयं **क्षुमन्तः** इन्द्रमेन स्तुवन्तो मदेम माद्येम । व्यत्ययेन शप् । क्षौतेः क्विपि छान्दसस्तुगभावः, 'ह्रस्वनुङ्भ्याम्मतुप्' इति मतुप उदात्तत्वम् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - इन्द्र
 - शुनःशेपः
@@ -3993,6 +4417,124 @@ With Indra splendid feasts be ours enriched with ample spoil, wherewith, Wealthy
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   यह तृच ऋग्वेद में है-१।३०।१३-१ सामवेद उ० ४।१। तृच १४ म० १ सा० पू० २।६।८ ॥  १−(रेवतीः) धनवत्यः प्रजाः (नः) अस्माकम् (सधमादे) आनन्देन सह वर्तमाने महोत्सवे (इन्द्रे) परमैश्वर्यवति सभाध्यक्षे (सन्तु) (तुविवाजाः) बहुबलयुक्ताः (क्षुमन्तः) बहुविधान्नयुक्ताः (याभिः) प्रजाभिः (मदेम) हृष्येम ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“So, **Indra**, rejoicing along with us, we may have (abundant food) and cows may be ours, robust and rich in milk, with which we may be happy.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Let there be rich (refreshments?) bringing powerful prizes for us for our  joint exhilaration in company with Indra—  
+(refreshments) with which we, rich in livestock, might reach  
+exhilaration.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+A noun needs to be supplied with revátīḥ ‘rich (fem.)’. Oldenberg suggests íṣaḥ ‘refreshments’, which works formulaically with the rest of the lexicon in the passage (including the verb in c; cf., e.g., VII.64.3 iṣā́madema, with an instr. as in our yā́bhir madema). Geldner’s “Geschenke” (gifts) is not so happy.
+
+sadhamā́da out of sandhi could end in either -e (so Pp., followed by most) or - aḥ. Complicating the decision is the fact that both a thematic stem sadhamā́da- and a root noun sadhamā́d- are well attested. Though most tr. take presumed underlying sadhamā́de as loc. to the thematic stem (Geldner “bei dem Mahlgenossen”), I think it possible that it is the dat. of purpose to the root noun. It may be that Renou’s “pour le symposion” also assumes such a dative.
+</details>
+
+<details><summary>Griffith</summary>
+
+With Indra splendid feasts be ours, rich in all strengthening things wherewith,  
+     Wealthy in food, we may rejoice.
+</details>
+
+<details><summary>Keith</summary>
+
+With Indra may splendid feasts be ours,  
+Rich in strength,  
+Wherewith we may rejoice in food.
+</details>
+
+<details><summary>Keith (तैत्तिरीयम्)</summary>
+
+Rich banquets be ours with Indra, With mighty strength, Wherewith fed we may rejoice.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May the wealthy ones, rich in prizes, be in common revelry for us in Indra,  
+with whom we, possessing livestock, would rejoice.
+</details>
+
+<details><summary>Geldner</summary>
+
+Reiche Geschenke sollen uns bei dem Mahlgenossen Indra werden, lohnvolle, an denen wir im Besitz von Vieh uns gütlich tun können.
+</details>
+
+<details><summary>Keith (शौनकम्)</summary>
+
+Rich banquets be ours with Indra,  
+With mighty strength,  
+Wherewith fed we may be glad.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Reich sei uns an Gut und Nahrung jedes Mahl, dem Indra beiwohnt, Das wir labungsreich geniessen.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Пусть будут нам для совместного пира  
+У Индры богатые (милости), сильные награды,  
+Обильные питанием, которым мы бы радовались!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- शुनःशेप आजीगर्तिः
+- गायत्री
+- षड्जः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+उसमें क्या-क्या स्थापन करके सब मनुष्यों को सुखयुक्त होना चाहिये, इस विषय का उपदेश अगले मन्त्र में किया है॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (क्षुमन्तः) जिनके अनेक प्रकार के अन्न विद्यमान हैं, वे हम लोग (याभिः) जिन प्रजाओं के साथ (सधमादे) आनन्दयुक्त एक स्थान में जैसे आनन्दित होवें, वैसे (तुविवाजाः) बहुत प्रकार के विद्याबोधवाली (रेवतीः) जिनके प्रशंसनीय धन हैं, वे प्रजा (इन्द्रे) परमैश्वर्य के निमित्त (सन्तु) हों॥१३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  यहाँ वाचकलुप्तोपमालङ्कार है। मनुष्यों को सभाध्यक्ष सेनाध्यक्ष सहित सभाओं में सब राज्य विद्या और धर्म के प्रचार करनेवाले कार्य स्थापन करके सब सुख भोगना वा भोगाना चाहिये और वेद की आज्ञा से एक से रूप स्वभाव और एकसी विद्या तथा युवा अवस्थावाले स्त्री और पुरुषों की परस्पर इच्छा से स्वयंवर विधान से विवाह होने योग्य हैं और वे अपने घर के कामों में तथा एक-दूसरे के सत्कार में नित्य यत्न करें और वे ईश्वर की उपासना वा उस की आज्ञा तथा सत्पुरुषों की आज्ञा में सदा चित्त देवें, किन्तु उक्त व्यवहार से विरुद्ध व्यवहार में कभी किसी पुरुष वा स्त्री को क्षणभर भी रहना न चाहिये॥१३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  यथा क्षुमन्तो वयं याभिः प्रजाभिः सधमादे मदेम तुविवाजा रेवतीः रेवत्यः प्रजा इन्द्रे परमैश्वर्ये नियुक्ताः सन्तु॥१३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+तस्मिन्किं किं स्थापयित्वा सर्वैः सुखयितव्यमित्युपदिश्यते॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (रेवतीः) रयिः शोभा धनं प्रशस्तं विद्यते यासु ताः (प्रजाः)। अत्र प्रशंसार्थे मतुप्। रयेर्मतौ बहुलम्। (अष्टा०वा०६.१.३७) अनेन सम्प्रसारणम्। छन्दसीर इति मस्य वत्वम्। सुपां सुलुग्० इति पूर्वसवर्णादेशश्च। (नः) अस्माकम् (सधमादे) मादेनानन्देन सह वर्त्तमाने। अत्र सधमादस्थयोश्छन्दसि। (अष्टा०६.३.९६) इति सहस्य सधादेशः। (इन्द्रे) परमैश्वर्ये (सन्तु) भवन्तु (तुविवाजाः) तुवि बहुविधो वाजो विद्याबोधो यासां ताः (क्षुमन्तः) बहुविधं क्ष्वन्नं विद्यते येषां ते। अत्र भूम्न्यर्थे मतुप्। क्ष्वित्यन्ननामसु पठितम्। (निघं०२.७) (याभिः) प्रजाभिः (मदेम) आनन्दं प्राप्नुयाम॥१३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। मनुष्यैः ससभासेनाध्यक्षेषु सभासत्सु सर्वाणि राज्यविद्याधर्मप्रचारकराणि कार्य्याणि संस्थाप्य प्रशस्तं सुखं भोज्यं भोजयतिव्यं च वेदाज्ञया समानविद्यारूपस्वभावानां युवावस्थानां स्त्रीपुरुषाणां परस्परानुमत्या स्वयंवरो विवाहो भवितुं योग्यस्ते खलु गृहकृत्ये परस्परसत्कारे नित्यं प्रयतेरन् सर्व एते परमेश्वरस्योपासने तदाज्ञायां सत्पुरुषसभाज्ञायां च सदा वर्त्तेरन् नैतद्भिन्ने व्यवहारे कदाचित् केनचित्पुरुषेण कयाचित् स्त्रिया च क्षणमपि स्थातुं योग्यमस्तीति॥१३॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  येथे वाचकलुप्तोपमालंकार आहे. माणसांनी सभाध्यक्ष सेनाध्यक्षासहित सभेमध्ये सर्व राज्य विद्या व धर्माचा प्रचार करणारे कार्य करून सर्व सुख भोगावे व भोगवावे. वेदाच्या आज्ञेप्रमाणे एकसारखे रूप, स्वभाव, विद्या असणाऱ्या तरुण स्त्री-पुरुषांनी परस्पर इच्छेने स्वयंवर विधान करून विवाह करणे योग्य आहे. त्यांनी आपल्या घराच्या कामात साह्य करून एकमेकांचा सत्कार करण्याचा प्रयत्न करावा. ईश्वराची उपासना व आज्ञा पाळण्यात तसेच सत्पुरुषांच्या आज्ञा पाळण्यात तत्पर असावे. वरील व्यवहाराविरुद्ध कोणत्याही स्त्री-पुरुषाने कधी वागू नये. ॥ १३ ॥
 </details>
 </details>
 </div>
@@ -4022,8 +4564,341 @@ With Indra splendid feasts be ours enriched with ample spoil, wherewith, Wealthy
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="5" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/20/095/02_pro_Shvasmai.md">
+<div class="js_include collapsed" newlevelforh1="5" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/133/01_pro_Shvasmai.md">
 <details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - इन्द्रः
+- ऋषिः - सुदाः पैजवनः
+- छन्दः - शक्वरी
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+प्रो᳓ षु᳓ अस्मै पुरोरथ᳓म्  
+इ᳓न्द्राय शूष᳓म् अर्चत  
+अभी᳓के चिद् उलोककृ᳓त्†  
+संगे᳓ सम᳓त्सु वृत्रहा᳓  
+अस्मा᳓कम् बोधि चोदिता᳓  
+न᳓भन्ताम् अन्यके᳓षां᳐  
+जियाका᳓ अ᳓धि ध᳓न्वसु
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Strophic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+asmai ← ayám (pronoun)  
+{case:DAT, gender:M, number:SG}
+
+prá ← prá (invariable)  
+{}
+
+purorathám ← purorathá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+sú ← sú (invariable)  
+{}
+
+u ← u (invariable)  
+{}
+
+arcata ← √r̥c- (root)  
+{number:PL, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+índrāya ← índra- (nominal stem)  
+{case:DAT, gender:M, number:SG}
+
+śūṣám ← śūṣá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+abhī́ke ← abhī́ka- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+cit ← cit (invariable)  
+{}
+
+ulokakŕ̥t ← ulokakŕ̥t- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+samátsu ← samád- (nominal stem)  
+{case:LOC, gender:F, number:PL}
+
+saṁgé ← saṁgá- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+vr̥trahā́ ← vr̥trahán- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+asmā́kam ← ahám (pronoun)  
+{case:GEN, number:PL}
+
+bodhi ← √bhū- (root)  
+{number:SG, person:2, mood:IMP, tense:AOR, voice:ACT}
+
+coditā́ ← coditár- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+anyakéṣām ← anyaká- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+nábhantām ← √nabh- 1 (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:MED}
+
+ádhi ← ádhi (invariable)  
+{}
+
+dhánvasu ← dhánur ~ dhánvan- (nominal stem)  
+{case:LOC, gender:N, number:PL}
+
+jyākā́ḥ ← jyāká- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+प्रो ष्व॑स्मै पुरोर॒थमिन्द्रा॑य शू॒षम॑र्चत ।  
+अ॒भीके॑ चिदु लोक॒कृत्सं॒गे स॒मत्सु॑ वृत्र॒हास्माकं॑ बोधि चोदि॒ता नभ॑न्तामन्य॒केषां॑ ज्या॒का अधि॒ धन्व॑सु ॥
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+प्रो᳓ ष्व् अ᳙स्मै पुरोरथ᳓म् इ᳓न्द्राय शूष᳓म् अर्चत  
+अभी᳓के चिद् उलोककृ᳓त् सङ्गे᳓ सम᳓त्सु वृत्रहा᳓  
+अस्मा᳓कं बोधि चोदिता᳓ न᳓भन्ताम् अन्यके᳓षाम्  
+ज्याका᳓ अ᳓धि ध᳓न्वसु
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+प्रो ष्व॑स्मै पुरोर॒थमिन्द्रा॑य शू॒षम॑र्चत।  
+अ॒भीके॑ चिदु लोक॒कृत्सं॒गे स॒मत्सु॑ वृत्र॒हास्माकं॑ बोधि चोदि॒ता नभ॑न्तामन्य॒केषां॑ ज्या॒का अधि॒ धन्व॑सु ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+प्रोष्व॑स्मै पुरोर॒थम् ।  
+इन्द्रा॑य शू॒षम॑र्चत ॥34॥  
+अ॒भीके॑ चिदु लोक॒कृत् ।  
+स॒ङ्गे स॒मत्सु॑ वृत्र॒हा ।  
+अ॒स्माक॑म्बोधि चोदि॒ता ।  
+नभ॑न्तामन्य॒केषा॑म् ।  
+ज्या॒का अधि॒ धन्व॑सु ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+प्रो इति॑ । सु । अ॒स्मै॒ । पु॒रः॒ऽर॒थम् । इन्द्रा॑य । शू॒षम् । अ॒र्च॒त॒ ।  
+अ॒भीके॑ । चि॒त् । ऊं॒ इति॑ । लो॒क॒ऽकृत् । स॒म्ऽगे । स॒मत्ऽसु॑ । वृ॒त्र॒ऽहा । अ॒स्माक॑म् । बो॒धि॒ । चो॒दि॒ता । नभ॑न्ताम् । अ॒न्य॒केषा॑म् । ज्या॒काः । अधि॑ । धन्व॑ऽसु ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.133.1)
+
+- प्रो᳓ (*TS*-1, *RV*-9, *TB*-1, *AV*-2, *SB-M*-1, *SB-K*-2)
+- सु᳓
+- अस्मै
+- पुरः-रथ᳓म्
+- इ᳓न्द्राय
+- शूष᳓म्
+- अर्चत
+- अभी᳓के
+- चित्
+- उ (अनुदात्तम्, पा॰ ८.१.१८, *TS*-96, *RV*-510, *TB*-121, *TK*-49, *AV*-215, *SB-M*-1841, *SB-K*-2028, *VS-K*-6, *KS*-77)
+- लोक-कृ᳓त्
+- सङ्गे᳓ (*TS*-1, *VS-K*-1)
+- सम᳓त्सु
+- वृत्र-हाः᳓ (*TS*-0/10, *RV*-0/57, *TB*-0/7, *AV*-0/21, *SB-M*-0/1, *SB-K*-0/1, *VS-M*-0/5, *VS-K*-0/4, *KS*-0/3)
+- अस्मा᳓कम्
+- बोधि
+- चोदिता᳓
+- न᳓भन्ताम्
+- अन्यके᳓षाम्
+- ज्याकाः᳓
+- अ᳓धि
+- ध᳓न्वसु
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+प्रो इति॑। सु। अ॒स्मै॒। पु॒रः॒ऽर॒थम्। इन्द्रा॑य। शू॒षम्। अ॒र्च॒त॒। अ॒भीके॑। चि॒त्। ऊं॒ इति॑। लो॒क॒ऽकृत्। स॒म्ऽगे। स॒मत्ऽसु॑। वृ॒त्र॒ऽहा। अ॒स्माक॑म्। बो॒धि॒। चो॒दि॒ता। नभ॑न्ताम्। अ॒न्य॒केषा॑म्। ज्या॒काः। अधि॑। धन्व॑ऽसु। ९५.२।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *pro* ← *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *pro* ← *u*
+- \[adverb\]
+- “ukāra; besides; now; indeed; u.”
+
+_________
+
+- *ṣv* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *asmai* ← *idam*
+- \[noun\], dative, singular, masculine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *puroratham* ← *puroratha*
+- \[noun\], accusative, singular, masculine
+
+_________
+
+- *indrāya* ← *indra*
+- \[noun\], dative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *śūṣam* ← *śūṣa*
+- \[noun\], accusative, singular, masculine
+- “song; energy.”
+
+_________
+
+- *arcata* ← *arc*
+- \[verb\], plural, Present imperative
+- “sing; worship; honor; praise; welcome.”
+
+_________
+
+- *abhīke* ← *abhīka*
+- \[noun\], locative, singular, neuter
+- “battle; meeting.”
+
+_________
+
+- *cid* ← *cit*
+- \[adverb\]
+- “even; indeed.”
+
+_________
+
+- *u*
+- \[adverb\]
+- “ukāra; besides; now; indeed; u.”
+
+_________
+
+- *lokakṛt* ← *loka*
+- \[noun\], masculine
+- “Loka; Earth; world; vernacular; people; room; world; Earth; loka
+    \[word\]; space; Loka; topographic point; region; common sense.”
+
+_________
+
+- *lokakṛt* ← *kṛt*
+- \[noun\], nominative, singular, masculine
+- “causing; making; performing; promotive; producing; doing; acting;
+    writing; transforming; effecting.”
+
+_________
+
+- *saṃge* ← *saṃga*
+- \[noun\], locative, singular, masculine
+- “war; conflict.”
+
+_________
+
+- *samatsu* ← *samad*
+- \[noun\], locative, plural
+- “conflict; strife.”
+
+_________
+
+- *vṛtrahāsmākam* ← *vṛtrahā* ← *vṛtrahan*
+- \[noun\], nominative, singular, masculine
+- “Indra.”
+
+_________
+
+- *vṛtrahāsmākam* ← *asmākam* ← *mad*
+- \[noun\], genitive, plural
+- “I; mine.”
+
+_________
+
+- *bodhi* ← *bhū*
+- \[verb\], singular, Aorist imperative
+- “become; be; originate; transform; happen; result; exist; be born;
+    be; be; come to life; grow; elapse; come to mind; thrive; become;
+    impend; show; conceive; understand; stand; constitute; serve; apply;
+    behave.”
+
+_________
+
+- *coditā* ← *coditṛ*
+- \[noun\], nominative, singular, masculine
+
+_________
+
+- *nabhantām* ← *nabh*
+- \[verb\], plural, Present imperative
+- “burst.”
+
+_________
+
+- *anyakeṣāṃ* ← *anyakeṣām* ← *anyaka*
+- \[noun\], genitive, plural, masculine
+- “other; another(a).”
+
+_________
+
+- *jyākā* ← *jyākāḥ* ← *jyākā*
+- \[noun\], nominative, plural, feminine
+- “bowstring.”
+
+_________
+
+- *adhi*
+- \[adverb\]
+- “on; from; accordingly.”
+
+_________
+
+- *dhanvasu* ← *dhanvan*
+- \[noun\], locative, plural, neuter
+- “bow; desert; steppe; barren.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अस्मै- एतस्य। इन्द्राय- बलाधिदैवतस्य। पुरोरथम्- रथस्य रंहणप्रतीकस्य पुरतः स्थितम्।  शूषम्- सारथ्यबलम्। अर्चत- पूजयत। समत्सु- वृत्रैर्जनितसङ्ग्रामेषु। सङ्गे - भवत्सङ्गे। अभीके-  निकटं प्राप्ते। लोककृत्- भुवनकृत्। अस्माकम्- नः। चोदिता- चोदकः। वृत्रहा- इन्द्रः। बोधि-  बुध्यताम्। अन्यकेषाम्- अस्मच्छत्रूणाम्। धन्वसु- चापेषु। अधि। ज्याकाः- ज्याः। नभन्ताम्-  नश्यन्तु॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**अस्मै** **इन्द्राय** । षष्य् र्थे चतुर्थी । अस्येन्द्रस्य **पुरोरथं** रथस्य पुरः पुरतः । ‘पुरोऽव्ययम्' इति गतित्वाद्गतिसमासः । रथस्याग्रतो वर्तमानं **शूषं** बलं **सु** **प्रो** **अर्चत** । हे स्तोतारः सुष्ठु प्रपूजयत । प्र उ इति निपातसमुदायः प्रो इति । ‘ओत्' इति प्रगृह्यसंज्ञम् । इन्द्रो विशेष्यते । समत्सु । समानं माद्यन्यत्रेति समदः संग्रामाः । औणादिकोऽधिकरणे क्विप्। समानस्य छन्दसि० इति सभावः । **समत्सु** संग्रामेषु **संगे** संगमनीये शत्रुबले। ‘डोऽन्यत्रापि दृश्यते ' (पा. सू. ३. २. ४८) इति गमेर्डः। **अभीके** **चित्** अभ्यर्णेऽपि निकटं प्राप्तेऽपि केशाकेश्यवस्थायामपि **लोककृत्** स्थितिकृन्न पलायिता स्थित्वा च **वृत्रहा** वृत्राणामावरकाणां हन्ता एवंविधः स इन्द्रः **अस्माकं** स्तोतॄणां  **चोदिता** धनानां प्रेरिता सन् **बोधि** । अस्माभिः कृतानि परिचरणानि बुध्यताम् । बुधेश्छान्दसे लुङि  ‘ दीपजनबुध°' इत्यादिना कर्तरि च्लेश्चिणादेशः ।  ‘ बहुलं छन्दस्यमाङ्योगेऽपि  इत्यडभावः । अपि च **अन्यकेषां** कुत्सितानामन्येषां शत्रूणाम् **अधि** **धन्वसु** धनुःष्वधिरोपिता **ज्याकाः** कुत्सिता ज्या **नभन्तां** हिंस्यन्तां नश्यन्तु। ज्याशब्दात् कुत्सायां प्रागिवात्कः ( पा. सू. ५. ३. ७०; ७४ )। ‘नभ तुभ हिंसायाम्' । क्रैयादिकः । व्यत्ययेन शप् ॥
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 **अस्मै** इन्द्राय । षष्ठ्यर्थे चतुर्थी ।  
@@ -4051,45 +4926,7 @@ With Indra splendid feasts be ours enriched with ample spoil, wherewith, Wealthy
 3तृतीयामाह - अस्मा इन्द्राय अस्येन्द्रस्य पुरोरथं रथस्य पुरोभागे शूषं बलं प्रोष्वर्चत प्रकर्षेण सुष्ठु पूजयत ॥ कथं बलस्य पूजेत्युच्यते - अयमिन्द्रः वृत्रहा वैरिघाती समत्सु सङ्ग्रामेषु सङ्गे योद्धृभिर्वैरिभटैः सङ्गे सति संयोगे सति अभीकेचित् हन्तुं कामयमानेऽपि वैरिणि लोककृत् स्थितिं करोत्येव न तु पलायते ॥ इत्थं बलस्य पूजा ॥ तथा पूजित इन्द्रोऽस्माकं इतरव्यावृत्तये चोदिता प्रेरयिता सन् बोधि बुध्यतां सावधानो भवतु ॥ अन्यकेषां कुत्सितानां वैरिणां धन्वसु अधिश्रित्य वर्तमाना ज्याकाः कुत्सितज्या नभन्तां हिंसन्तां त्रुट्यन्त्वित्यर्थः ॥ एतच्चोभयं कस्मिंश्चिदैन्द्रे कर्मणि विनियोज्यम् ॥॥
 </details>
 
-<details><summary>Keith</summary>
-
-To Indra, here sing strength  
-To place his chariot in the front;  
-Even in conflict in battle he maketh wide room;  
-Slayer of foes in the contests  
-Be thou our comforter;  
-Let the feeble bowstrings  
-Of the others break on their bows.
-</details>
-
-<details><summary>Griffith</summary>
-
-Sing strength to Indra that shall set his chariot in the foremost place. Giver of room in closest fight, slayer of foes in shock of war, be thou our great encourager. Let the weak bowstrings break upon the bows of feeble enemies.
-</details>
-
-<details><summary>मूलम् - शौनकम्</summary>
-
-प्रो ष्व॑स्मै पुरोर॒थमिन्द्रा॑य शू॒षम॑र्चत।  
-अ॒भीके॑ चिदु लोक॒कृत्सं॒गे स॒मत्सु॑ वृत्र॒हास्माकं॑ बोधि चोदि॒ता नभ॑न्तामन्य॒केषां॑ ज्या॒का अधि॒ धन्व॑सु ॥
-</details>
-
-<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
-
-प्रोष्व॑स्मै पुरोर॒थम् ।  
-इन्द्रा॑य शू॒षम॑र्चत ॥34॥  
-अ॒भीके॑ चिदु लोक॒कृत् ।  
-स॒ङ्गे स॒मत्सु॑ वृत्र॒हा ।  
-अ॒स्माक॑म्बोधि चोदि॒ता ।  
-नभ॑न्तामन्य॒केषा॑म् ।  
-ज्या॒का अधि॒ धन्व॑सु ।
-</details>
-
-<details><summary>पदपाठः</summary>
-
-प्रो इति॑। सु। अ॒स्मै॒। पु॒रः॒ऽर॒थम्। इन्द्रा॑य। शू॒षम्। अ॒र्च॒त॒। अ॒भीके॑। चि॒त्। ऊं॒ इति॑। लो॒क॒ऽकृत्। स॒म्ऽगे। स॒मत्ऽसु॑। वृ॒त्र॒ऽहा। अ॒स्माक॑म्। बो॒धि॒। चो॒दि॒ता। नभ॑न्ताम्। अ॒न्य॒केषा॑म्। ज्या॒काः। अधि॑। धन्व॑ऽसु। ९५.२।
-</details>
-
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - इन्द्रः
 - सुदाः पैजवनः
@@ -4115,6 +4952,101 @@ Sing strength to Indra that shall set his chariot in the foremost place. Giver o
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   मन्त्र २-४ ऋग्वेद में हैं-१०।१३३।१-३। और सामवेद-उ० ९।१। तृच १४ ॥  २−(प्रो) प्र उ इति निपातसमुदायः। ओत्। पा० १।१।१। इति प्रगृह्यम्। प्रकर्षेणैव। अवश्यमेव (सु) सुष्ठु (अस्मै) (पुरोरथम्) अग्रे रथयुक्तम् (इन्द्राय) महाप्रतापिने राज्ञे (शूषम्) अ० २०।७१।१६। शत्रुशोषकं बलम् (अर्चत) सत्कुरुत (अभीके) अलीकादयश्च। उ० ४।२। अभि+इण् गतौ-कीकन्। धातोर्लोपः। आसन्ने-निरु० ३।२०। (चित्) एव (उ) अवधारणे (लोककृत्) स्थानस्य कर्ता (संगे) संगमे (समत्सु) परस्परादनस्थानेषु संग्रामेषु (वृत्रहा) शत्रुनाशकः (अस्माकम्) (बोधि) अबोधि। ज्ञायते (चोदिता) प्रेरकः। उत्साहवर्धकः (नभन्ताम्) नभतेर्वधकर्मा-निघ० २।१९। हिंस्यन्ताम्। नश्यन्तु (अन्यकेषाम्) अव्ययसर्वनाम्नामकच् प्राक् टेः। पा० ।३।७१। अन्य-अकच्। कुत्सितानामन्येषां शत्रूणाम् (ज्याकाः) कुत्सिते। पा० ।३।७४। ज्या-क प्रत्ययः। कुत्सितो निर्बला ज्याः (अधि) उपरि (धन्वसु) धनुःषु ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Adore fervently the might of that **Indra** which goes before his chariot; he who makes room for us in the(the adoration paid by us); may the bowstrings on the bows of our enemies be destroyed.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Chant forth to him a leading chariot (of a hymn), a fortifying (hymn)  to Indra.  
+As a maker of wide space even in close quarters, a Vr̥tra-smiter in  
+combat and conflicts, become our inciter.  
+– Let the little bowstrings of the other squirts burst on their bows.
+</details>
+
+<details><summary>Griffith</summary>
+
+SING strength to Indra that shall set his chariot in the foremost place.  
+     Giver of room in closest fight, slayer of foes in shock of war, be thou our great encourager. Let the weak bowstrings break upon the bows of feeble enemies.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Sing forth powerfully to this Indra, whose chariot goes first;  
+even in close fight he makes wide room, slayer of Vṛtra in the clash of battles.  
+Be our inciter! Let [the bowstrings] of others burst,  
+the petty bowstrings upon their bows!
+</details>
+
+<details><summary>Geldner</summary>
+
+Stimmet fein auf ihn, auf Indra, ein anfeuerndes Lied an, dessen Wagen den Vorsprung gewinnt. Auch im dichten Kampfe Raum schaffend, im Zusammenstoß, in den Schlachten der Feindetöter, sei unser Aneiferer! Die Sehnchen der anderen Schwächlinge sollen an dem Bogen entzwei gehen!
+</details>
+
+<details><summary>Keith</summary>
+
+To Indra, here sing strength  
+To place his chariot in the front;  
+Even in conflict in battle he maketh wide room;  
+Slayer of foes in the contests  
+Be thou our comforter;  
+Let the feeble bowstrings  
+Of the others break on their bows.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Auf, diesem Indra singet schön ein Lied, das alles überholt, Der Raum uns schafft im Schlachtgewühl, der Feinde schlägt in Kampf und Streit, Sei du es, der uns Kraft verleiht; zerreissen soll den anderen Die Sehne, die den Bogen spannt.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Исполните-ка этому Индре громкую песнь,  
+Чья колесница приходит первой!  
+(Ты,) даже в ближнем бою создающий пространство,  
+Убивающий врагов при столкновении в сражениях,  
+Будь нашим вдохновителем!  
+Пусть лопнут у других людишек  
+(Их) жалкие тетивы на луках!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- सुदाः पैजवनः
+- शक्वरी
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+इस सूक्त में राजा के रथ के आगे सैनिक चलें, आक्रमणकारी शत्रु को राजा तुरन्त मार दे, प्रजा भी राजा की सहायता करे, आदि विषय हैं।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अस्मै-इन्द्राय)इस राजा के (पुरोरथम्) रथ के सामने-आगे (शूषम्) सैन्यबलको प्रशस्त करो, जिससे राजा रथ पर बैठा (समत्सु) संग्रामों में (अभीके चित्) समीप में भी (सङ्गे)साम्मुख्य होने पर (लोककृत्) स्थान करनेवाला अविचल (वृत्रहा) शत्रुनाशक (अस्माकं चोदिता) हमारा प्रेरक (बोधि) बोध दे (अन्यकेषां ज्याकाः)अन्यों-शत्रुओं के कुत्सित ज्याएँ डोरियाँ (धन्वसु-अधि) धनुषों में बन्धी (नभन्ताम्) नष्ट हो जावें ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  सङ्ग्राममें राजा केसाङ्ग्रामिक रथ के आगे सैनिकबल रहे, सामने आये शत्रुदल पर शस्त्रप्रहार करे, शत्रुओं के धनुषास्त्रों की डोरियाँ टूट जावें, शत्रु परास्त हो जावें ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+अत्र सूक्ते राज्ञो रथस्याग्रे सैनिका गच्छन्तु आक्रमणकारिणः शत्रून् सद्यो मारयेत् प्रजाजनास्तस्य राज्ञः साहाय्यं दद्युरित्येवमादयो विषयाः सन्ति।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अस्मै-इन्द्राय) अस्येन्द्रस्य-अस्य राज्ञः “षष्ठ्यर्थे चतुर्थीत्यपि वक्तव्यमिति वार्तिकेन [अष्टा० २।३।६२ चतुर्थी” (पुरोरथम्) रथस्य पुरस्तात् (शूषम्-उ सु प्र-अर्चत) सैन्यबलम् “शूषं बलनाम” [निघ० २।९] अवश्यं प्रशंसत यतः स इन्द्रो राजा रथस्थः (समत्सु-अभीके चित्) सङ्ग्रामेषु “समत्सु सङ्ग्रामनाम” [निघ० २।१७] समीपे “अभीके इत्यासन्नस्य-अभ्यक्ते” [निरु० ३।२०] अपि (सङ्गे) साम्मुख्ये (लोककृत्) स्वस्थानकृत् अविचलितः सन् (वृत्रहा) शत्रुनाशकः (अस्माकं चोदिता बोधि) अस्माकं प्रेरयिता सन् बोधयेत् (अन्यकेषां ज्याकाः) अन्येषां शत्रूणां कुत्सिता ज्याः खल्वपि (धन्वसु-अधि नभन्ताम्) धनुष्षु बद्धाः खलु नश्यन्ताम् “णभ हिंसायाम्” [भ्वादि०] ॥१॥
 </details>
 </details>
 </div>

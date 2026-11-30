@@ -142,6 +142,12 @@ tirate ← √tr̥̄- 1 (root)
 भागं देवेभ्यो विदधात्यायन्प्र चन्द्रमास्तिरते दीर्घम्मायुः
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+नवो॑नवो भवसि॒ जाय॑मा॒नोऽह्नां॑ के॒तुरु॒षसा॑मे॒ष्यग्र॑म्।  
+भा॒गं दे॒वेभ्यो॒ वि द॑धास्या॒यन्प्र च॑न्द्रमस्तिरसे दी॒र्घमायुः॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 नवः॑ऽनवः । भ॒व॒ति॒ । जाय॑मानः । अह्ना॑म् । के॒तुः । उ॒षसा॑म् । ए॒ति॒ । अग्र॑म् ।  
@@ -171,6 +177,11 @@ tirate ← √tr̥̄- 1 (root)
 - तिरते
 - दीर्घ᳓म्
 - मायुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+नवः॑ऽनवः। भ॒व॒सि॒। जाय॑मानः। अह्ना॑म्। के॒तुः। उ॒षसा॑म्। ए॒षि॒। अग्र॑म्। भा॒गम्। दे॒वेभ्यः॑। वि। द॒धा॒सि॒। आ॒ऽयन्। प्र। च॒न्द्र॒मः॒। ति॒र॒से॒। दी॒र्घम्। आयुः॑। ८६.२।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -350,6 +361,41 @@ _______________________
 **समानान्तराणि:** cf. Mâitr. S. 2. 2, 4. 6; TBr. 2, 4, 4 flg. (cf. Mâitr. S. 2. 2, 4. 6; TBr. 2, 4, 4 ff.)
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- सावित्री, सूर्यः, चन्द्रमाः
+- अथर्वा
+- त्रिष्टुप्
+- सूर्य-चन्द्र सूक्त  
+- त्रिष्टुप्
+- चन्द्रमा
+- सवित्री, सूर्या
+- विवाह प्रकरण सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+सूर्य, चन्द्रमा के लक्षणों का उपदेश।  
+विवाह संस्कार का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (चन्द्रमः) हे चन्द्रमा ! तू [शुक्लपक्ष में] (नवोनवः) नया-नया (जायमानः) प्रकट होता हुआ (भवसि) रहता है, और (अह्नाम्) दिनों का (केतुः) जतानेवाला तू (उषसाम्) उषाओं [प्रभातवेलाओं] के (अग्रम्) आगे (एषि) चलता है। और (आयन्) आता हुआ तू (देवेभ्यः) उत्तम पदार्थों को (भागम्) सेवनीय उत्तम गुण (वि दधासि) विविध प्रकार देता है, और (दीर्घम्) लम्बे (आयुः) जीवनकाल को (प्र) अच्छे प्रकार (तिरसे) पार लगाता है ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  चन्द्रमा शुक्लपक्ष में एक-एक कला बढ़कर नया-नया होता है और दिनों, अर्थात् प्रतिप्रदा आदि चान्द्र तिथियों को बनाता है। और पृथिवी के पदार्थों में जीवनशक्ति देकर पुष्टिकारक होता है ॥२॥ भगवान् यास्क का मत है-निरु० ११।६।नया-नया प्रकट होता हुआ-यह शुक्लपक्ष के आरम्भ से अभिप्राय है। दिनों को जतानेवाला उषाओं के आगे चलता है, यह कृष्णपक्ष की समाप्ति से अभिप्राय है। कोई कहते हैं कि दूसरा पाद सूर्य देवता का है ॥  
+भावार्थभाषाः -  चन्द्रमा शुक्लपक्षमें एक-एक कला बढ़कर नया-नया होता है, और दिनों अर्थात् प्रतिपदा आदि चान्द्रतिथियों को बनाता, और पृथिवी के पदार्थों में पुष्टि देकर प्राणियों का जीवनबढ़ाता है, इसी प्रकार स्त्री-पुरुष संसार में उपकार करके अपना जीवन सुफल करें॥२४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(नवोनवः) पुनःपुनरभिनवः शुक्लपक्षप्रतिपदादिषु, एकैककलावृद्ध्या (भवसि) (जायमानः) प्रादुर्भवन् (अह्नाम्) चान्द्रतिथीनाम् (केतुः) केतयिता ज्ञापयिता (उषसाम्) प्रभातवेलानाम् (एषि) प्राप्नोषि (अग्रम्) पुरोगतिम् (भागम्) सेवनीयमुत्तमं गुणम् (देवेभ्यः) दिव्यपदार्थेभ्यः (वि) विविधम् (दधासि) ददासि (आयन्) आगच्छन् प्रादुर्भवन् (प्र) प्रकर्षेण (चन्द्रमः) अ० ५।२४।१०। हे चन्द्र (तिरसे) पारयसे (दीर्घम्) अ० १।३५।२। लम्बमानम् (आयुः) जीवनकालम् ॥  
+टिप्पणी:   २४-अयं मन्त्रो व्याख्यातः-अ० ७।८१।२ ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -403,6 +449,46 @@ Ever anew, being born again, he rises; He goes before the dawns as daylight's to
 <details><summary>Geldner</summary>
 
 Immer wieder wird er neu geboren, als das Wahrzeichen der Tage geht er der Usas voran. Durch sein Kommen bestimmt er den Göttern ihren Anteil: der Mond zieht sein Leben in die Länge.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+2. Ever new art thou, being born; sign (*ketú*) of the days, thou goest  
+to the apex (*ágra*) of the dawns; thou disposest their share to the  
+gods as thou comest; thou stretchest out, O moon, a long life-time.
+
+###### Notes
+In RV. and MS. (as above), and TS. ii. 4. 14¹, the four verbs are in the  
+third person, and we have *candrámās* nom. in **d**. Further, TS. reads  
+*ágre* at end of **b**, and *tirati* in **d**. The application of **b**  
+to the moon is obscure. The absence of any allusion to the asterisms is  
+not without significance. ⌊Over "stretchest" W. interlines "extendest."⌋  
+⌊Vss. 1-2 are repeated below as xiv. i. 23-24.⌋  
+###### Translation
+24. Ever new art thou, being born; sign of the days, thou goest to the  
+apex of the dawns; thou disposest to the gods their share as thou  
+comest; thou extendest, O moon, a long life-time.
+
+###### Notes
+These two verses are repeated here from vii. 81. 1, 2; ⌊see the notes to  
+those verses: also the Anukr. extracts at p. 739, ¶4. which refer vs. 23  
+to sun and moon and vs. 24 to the moon⌋. Most of verse 23 we had also as  
+xiii. 2. 11. In order to make sure that the two right ones are  
+reproduced, all our mss. read here *pūrvāparáṁ návonavaḥ* (instead of,  
+as usual, *pūrvāparám íti dvé*). They are RV. x. 85. 18, 19, and are  
+found also in other texts, as to which and the various readings see the  
+notes to vii. 81. 1, 2. Ppp. has in 23 **d** (with RV.) *jāyate punaḥ*,  
+and in 24 (also with RV.) *bhavati*, *eti*, and *dadhāti* (but  
+apparently *tirase*). In Kāuś. 75. 6, vs. 23 (according to the comm.,  
+both 23 and 24) is used with vs. 1; in 79. 28, vs. 64 is allowed instead  
+of vs. 24, in case the latter is not known.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Thou art re-born for ever new: thou marchest, ensign of days, in forefront of the mornings. Marching thou dealest to the Gods their portion. Thou lengthe- nest, Moon! the days of man's existence.  
+Thou, born afresh, art new and new for ever; ensign of days, before the Dawns thou goest. Coming, thou orderest for Gods their portion. Thou lengthenest, Moon, the days of our existence.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -938,6 +1024,14 @@ víśvāya ← víśva- (nominal stem)
 दृ॒शे विश्वा॑य॒ सूर्य॑म् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+उदु॒ त्यं जा॒तवे॑दसं दे॒वं व॑हन्ति के॒तवः॑।  
+दृशे विश्वा॑य॒ सूर्य॑म् ॥  
+उदु॒ त्यं जा॒तवे॑दसं दे॒वं व॑हन्ति के॒तवः॑।  
+दृ॒शे विश्वा॑य॒ सूर्य॑म् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 उत् । ऊं॒ इति॑ । त्यम् । जा॒तऽवे॑दसम् । दे॒वम् । व॒ह॒न्ति॒ । के॒तवः॑ ।  
@@ -962,6 +1056,11 @@ víśvāya ← víśva- (nominal stem)
 
 उदिति॑ । उ॒ । त्यम् । जा॒तवे॑दस॒मिति॑ जा॒त-वे॒द॒स॒म् । दे॒वम् । व॒ह॒न्ति॒ । के॒तवः॑ ॥   
 दृ॒शे । विश्वा॑य । सूर्य॑म् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+उत्। ऊं॒ इति॑। त्यम्। जा॒तऽवे॑दसम्। दे॒वम्। व॒ह॒न्त‍ि॒। के॒तवः॑। दृ॒शे। विश्वा॑य। सूर्य॑म्। २.१६।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1122,6 +1221,41 @@ ___________
 'उदायुषा' इत्यत्र व्याख्याता । …  'सुवर्गाय वा एतानि लोकाय हूयन्ते यद्दाक्षिणानि' इत्यादि ब्राह्मणम् ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- रोहितः, आदित्यः, अध्यात्मम्
+- ब्रह्मा
+- आर्षी गायत्री
+- अध्यात्म सूक्त  
+- सूर्यः
+- प्रस्कण्वः
+- गायत्री
+- सूक्त-४७
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमात्मा और जीवात्मा के विषय का उपदेश।  
+१३-२१। परमात्मा और जीवात्मा के विषय का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (केतवः) किरणें (त्यम्) उस (जातवेदसम्) उत्पन्न पदार्थों को प्राप्त करनेवाले, (देवम्) चलते हुए (सूर्यम्) रविमण्डल को (विश्वाय दृशे) सबके देखने के लिये (उ) अवश्य (उत् वहन्ति) ऊपर ले चलती हैं ॥१६॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जिस प्रकार सूर्य किरणों के आकर्षण से ऊँचा होकर सब पदार्थों को प्रकट करता है, वैसे ही मनुष्य विद्या और धर्म से उन्नति करके सबका उपकार करें ॥१६॥यह मन्त्र ऋग्वेद में है−१।५०।१, यजु० ७।४१, ३३।३१ तथा सामवेद पू० १।३।५। तथा निरु० १२।१५। में व्याख्यात है ॥  
+भावार्थभाषाः -  जिस प्रकार सूर्य किरणों के आकर्षण से ऊँचा होकर सब पदार्थों को प्रकट करता है, वैसे ही मनुष्य विद्या और धर्म से उन्नति करके सबका उपकार करें ॥१३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १६−(उत्) ऊर्ध्वम् (उ) निश्चये (त्यम्) तम् (जातवेदसम्) यो जातान् पदार्थान् विन्दति तम् (देवम्) गच्छन्तम् (वहन्ति) गमयन्ति (केतवः) किरणाः (दृशे) द्रष्टुम् (विश्वाय) सर्वस्मै जगते (सूर्यम्) रविमण्डलम् ॥  
+टिप्पणी:   मन्त्र १३-२१ आ चुके हैं-अ० १३।२।१६-२४ ॥  १३-२१−एते मन्त्रा व्याख्याताः-अ० १३।२।१६-२४ ॥
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
 
 अब सूर्यमण्डल कैसा है, इस विषय को अगले मन्त्र में कहा है ॥
@@ -1211,6 +1345,26 @@ the sun, that everyone may behold him.
 <details><summary>Geldner</summary>
 
 Dort fahren den Gott Jatavedas seine Strahlen herauf, auf daß die ganze Welt den Sonnengott schaue.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+16. This heavenly Jātavedas the lights (*ketú*) draw (*vah*) up, for  
+every one to see the sun.
+
+###### Notes
+Or *sū́ryam* may be in apposition with *jātávedasam*. 'Draw,' i.e. as  
+horses do. This verse, with the eight that follow, constitute RV. i. 50.  
+1-9, in the same order of verses, and with few variants; they are also  
+all found in one or more other Vedic texts: this one in SV. (i. 31), VS.  
+(7. 41; 8. 41; 33. 31), TS. (i. 2. 8²; 4. 43¹), and MS. (i. 3. 37)—in  
+all, without a variant. The whole hymn ⌊i.e. vss. 16-24⌋ is repeated  
+further in xx. 47. 13-21. This verse is used three times in Vāit.: at  
+21. 23; at 33. 5 (with the following five verses); and at 39. 16 (with  
+the following two verses). ⌊The *pratīka* is cited at MGS. i. 2. 4. The  
+frequency of the citation or occurrence of the verse may be judged by  
+consulting MGS. Index, p. 148.⌋
 </details>
 
 <details><summary>Grassmann</summary>
@@ -1440,6 +1594,12 @@ tasthúṣaḥ ← √sthā- (root)
 "चि॒त्रन्दे॒वाना॒मुद॑गा॒द् अनी॑क॒ञ् चक्षु॑र् मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः । आप्रा॒ द्यावा॑पृथि॒वी अ॒न्तरि॑क्षँ॒ सूर्य॑ आ॒त्मा जग॑तस् त॒स्थुष॒श्" चेति॑।
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+चि॒त्रं दे॒वाना॒मुद॑गा॒दनी॑कं॒ चक्षु॑र्मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः।  
+आप्रा॒द्द्यावा॑पृथि॒वी अ॒न्तरि॑क्षं॒ सूर्य॑ आ॒त्मा जग॑तस्त॒स्थुष॑श्च ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 चि॒त्रम् । दे॒वाना॑म् । उत् । अ॒गा॒त् । अनी॑कम् । चक्षुः॑ । मि॒त्रस्य॑ । वरु॑णस्य । अ॒ग्नेः ।  
@@ -1456,6 +1616,11 @@ tasthúṣaḥ ← √sthā- (root)
 चित्र॒म्। दे॒वाना॑म्। उत्। अ॒गा॒त्। अनी॑कम्। चक्षुः॑। मि॒त्रस्य॑। वरु॑णस्य। अ॒ग्नेः।
 
 चि॒त्रम्। दे॒वाना॑म्। उत्। अ॒गा॒त्। अनी॑कम्। चक्षुः॑। मि॒त्रस्य॑। वरु॑णस्य। अ॒ग्नेः। आ। अ॒प्राः॒। द्यावा॑पृथि॒वीऽइति॒ द्यावा॑पृथि॒वी। अ॒न्तरि॑क्षम्। सूर्य्यः॑। आ॒त्मा। जग॑तः। त॒स्थुषः॑। च॒। ९।
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+चि॒त्रम्। दे॒वाना॑म्। उत्। अ॒गा॒त्। अनी॑कम्। चक्षुः॑। मि॒त्रस्य॑। वरु॑णस्य। अ॒ग्नेः। आ। अ॒प्रा॒त्। द्यावा॑पृथि॒वी इति॑। अ॒न्तरि॑क्षम्। सूर्यः॑। आ॒त्मा। जग॑तः। त॒स्थुषः॑। च॒। २.३५।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1663,6 +1828,41 @@ _____________
 सेयं दक्षिणा गृह एव न चारण्य इत्यर्थः ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- रोहितः, आदित्यः, अध्यात्मम्
+- ब्रह्मा
+- त्रिष्टुप्
+- अध्यात्म सूक्त  
+- सूर्यः
+- ब्रह्मा
+- त्रिष्टुप्
+- सूक्त-१०७
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमात्मा और जीवात्मा के विषय का उपदेश।  
+मन्त्र १३-१ परमात्मा और जीवात्मा के विषय का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (देवानाम्) गतिमान् लोकों का (चित्रम्) अद्भुत (अनीकम्) जीवनदाता, (मित्रस्य) सूर्य [वा प्राण] का, (वरुणस्य) चन्द्रमा [अथवा जल वा अपान] का और (अग्नेः) बिजुली का (चक्षुः) दिखानेवाला [ब्रह्म] (उत्) सर्वोपरि (अगात्) व्यापा है। (सूर्यः) सर्वप्रेरक, (जगतः) जङ्गम (च) और (तस्थुषः) स्थावर संसार के (आत्मा) आत्मा [निरन्तर व्यापक परमात्मा] ने (द्यावापृथिवी) सूर्य भूमि [प्रकाशमान अप्रकाशमान लोकों] और (अन्तरिक्षम्) अन्तरिक्ष को (आ) सब प्रकार से (अप्रात्) पूर्ण किया है ॥३५॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जो अद्भुतस्वरूप परमात्मा सूर्य, चन्द्र, वायु आदि द्वारा सब प्राणियों को सुख देता है, मनुष्य उसको उपासना द्वारा जानकर आत्मोन्नति करें ॥३५॥यह मन्त्र कुछ भेद से ऋग्वेद में है−१।११५।१। यजुः० ७।४२। तथा १३।४३, और साम पू० ६।१४।३ ॥  
+भावार्थभाषाः -  जो अद्भुतस्वरूप परमात्मा सूर्य, चन्द्र, वायु आदि द्वारा सब प्राणियों को सुख देता है, मनुष्य उसको उपासना द्वारा जानकर आत्मोन्नति करें ॥१४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३५−(चित्रम्) अद्भुतस्वरूपम् (देवानाम्) गतिमतां लोकानाम् (उत्) सर्वोपरि (अगात्) व्यापत् (अनीकम्) म० ३४। जीवनप्रदम् (चक्षुः) दर्शकं ब्रह्म (मित्रस्य) सूर्यस्य प्राणस्य (वरुणस्य) चन्द्रस्य। जलस्य अपानस्य (अग्नेः) विद्युतः (आ) समन्तात् (अप्रात्) प्रा पूरणे-लङ्। पूरितवान् (द्यावापृथिवी) प्रकाशमानाप्रकाशमानलोकौ (अन्तरिक्षम्) (सूर्यः) सर्वप्रेरकः परमेश्वरः (आत्मा) अतति सततं गच्छति व्याप्नोतीति। अन्तर्यामी परमात्मा (जगतः) जङ्गमस्य (तस्थुषः) ष्ठा गतिनिवृत्तौ-क्वसु। स्थावरस्य (च) ॥  
+टिप्पणी:   १३, १४−मन्त्रौ व्याख्यातौ-अथर्व० १३।२।३४, ३ ॥
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
 
 अब ईश्वर कैसा है, यह यह विषय अगले मन्त्र में कहा है ॥
@@ -1754,6 +1954,31 @@ he has filled heaven and earth and the atmosphere, the sun, the soul of what mov
 <details><summary>Geldner</summary>
 
 Prangend ist das Antlitz der Götter aufgegangen, das Auge von Mitra, Varuna, Agni. Er hat Himmel und Erde und die Luft erfüllt; Surya ist die Seele von allem was geht und steht.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+35. The wondrous front of the gods hath arisen, the eye of Mitra, of  
+Varuṇa, of Agni; he hath filled heaven-and-earth, the atmosphere; the  
+sun is the soul of the moving creation (*jágat*) and of the stationary  
+(*tasthivā́ṅs*).
+
+###### Notes
+The verse is RV. i. 115. 1 (only variant *ā́: aprāḥ* in **c**), and it is  
+found almost everywhere else: thus, in SV. (i. 630: Nāigeya appendix),  
+VS. (vii. 42; xiii. 46), TS. (1. 4. 43¹; ii. 4. 14⁴), TB. (ii. 8. 7³),  
+TA. (i. 7. 6; ii. 13. 1), MS. (i. 3. 37), AA. (iii. 2. 3); all have the  
+same text as RV.; and so, apparently, has Ppp., ⌊combining, however,  
+*āprādyā-*⌋. ⌊Deussen, *Geschichte*, i. 1. 213, interprets the vs.⌋ The  
+quotation in Vāit. 33. 6 evidently applies to the verse as AV. xx. 107.  
+14. ⌊in **d**, *jágas tas-* is a misprint for *jágatas tas-*: an  
+interesting instance of most modern haplography.⌋
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+He hath gone up on high, the Gods' bright presence, the eye of Mitra, Varuna and Agni. The soul of all that moveth not or moveth, Surya hath filled the earth and air and heaven,
 </details>
 
 <details><summary>Grassmann</summary>
@@ -2305,6 +2530,12 @@ sámūḷham ← √vah- (root)
 स᳓मूढमस्य पाँसुरे᳓
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इ॒दं विष्णु॒र्वि च॑क्रमे त्रे॒धा नि द॑धे प॒दा।  
+समू॑ढमस्य पांसु॒रे ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इ॒दम् । विष्णुः॑ । वि । च॒क्र॒मे॒ । त्रे॒धा । नि । द॒धे॒ । प॒दम् ।  
@@ -2314,6 +2545,11 @@ sámūḷham ← √vah- (root)
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 इ॒दम् । विष्णुः॑ । वीति॑ । च॒क्र॒मे॒ । त्रे॒धा । नीति॑ । द॒धे॒ । प॒दम् ॥ समू॑ढ॒मिति॒ सम्-ऊ॒ढ॒म् । अ॒स्य॒ । [25]  पाँ॒सु॒रे ।
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इ॒दम्। विष्णुः॑। वि। च॒क्र॒मे॒। त्रे॒धा। नि। द॒धे॒। प॒दा। सम्ऽऊ॑ढम्। अ॒स्य॒। पां॒सु॒रे। २७.४।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -2420,6 +2656,34 @@ _________
 विष्णुस् त्रिविक्रमावतारं धृत्वेदं विश्वं विभज्य क्रमते स्म भूमाव् एकं पदमन्तरिक्षे द्वितीयं दिवि तृतीयमित्येवं त्रेधा पदं निदधे। पांसवो भूम्यादि-लोकरूपा यस्य पदस्य सन्ति तत्पांसुरम्। अस्य विष्णोस् तस्मिन् पदे विश्वं समूढं सम्यगन्तर्भूतम्।
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- विष्णुः
+- मेधातिथिः
+- गायत्री
+- विष्णु सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+व्यापक ईश्वर के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (विष्णुः) विष्णु सर्वव्यापी भगवान् ने (समूढम्) आपस में एकत्र किये हुए वा यथावत् विचारने योग्य (इदम्) इस जगत् को (वि चक्रमे) पराक्रमयुक्त [शरीरवाला] किया है, उसने (अस्य) इस जगत् के (पदा) स्थिति और गति के कर्मों को (त्रेधा) तीन प्रकार (पांसुरे) परमाणुओंवाले अन्तरिक्ष में (नि दधे) स्थिर किया है ॥४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  परमेश्वर ने इस जगत् को परमाणुओं से रचकर उत्पत्ति, स्थिति प्रलय द्वारा पृथिवी, अन्तरिक्ष और द्यु लोक, अर्थात् नीचे, मध्यम और ऊँचे स्थानों में धारण किया है ॥४॥ यह मन्त्र ऋग्वेद में है-१।२२।१७; यजु० ५।१५, और साम० पू० ३।३।९। और उ० ८।२।८। भगवान् यास्क ने निरु० १२।१८, १९ में भी इस मन्त्र की व्याख्या की है ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ४−(इदम्) परिदृश्यमानं जगत् (विष्णुः) व्यापकः परमेश्वरः (वि चक्रमे) विक्रान्तं पराक्रमयुक्तं सशरीरं कृतवान् (त्रेधा) त्रिप्रकारम् (निदधे) नियमेन स्थापयामास (पदा) पद स्थैर्ये गतौ च-अच्। स्थितिगतिकर्माणि (समूढम्) सम्+वह प्रापणे, ऊह वितर्के वा-क्त राशीकृतम्। सम्यग् वितर्कणीयमनुमीयं जगत् (अस्य) जगतः (पांसुरे) नगपांसुपाण्डुभ्यश्चेति वक्तव्यम्। वा० पा० ५।२।१०७। इति पांसु-रो मत्वर्थे। पांसुभी रजोभिः परमाणुभिर्युक्तोऽन्तरिक्षे ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -2461,6 +2725,30 @@ it is gathered up in its dust.
 <details><summary>Geldner</summary>
 
 Vishnu hat dieses All ausgeschritten, dreimal hat er seine Spur hinterlassen. In seiner staubigen Fußspur ist es zusammengehäuft.
+</details>
+
+<details><summary>Whitney</summary>
+
+#### Translation
+4. Here Vishṇu strode out; thrice he set down his steps; \[it is\]  
+collected in his dust.
+
+#### Notes
+This and the three following verses form one connected passage also in  
+RV. (i. 22. 17-20) and SV. (ii. 1019-22), but not in the other texts in  
+which they are, in part or all, found. In this verse, RV.SV. read  
+*padám* at end of **b**,\* and SV. has *pāṅsule* at end of **c**. Of the  
+other texts, VS. (v. 15) and TS. (i. 2. 13¹) agree with RV.; MS. (i. 2.  
+9 et al.) has *padā́*, like our text. The meaning of **c** is obscure and  
+disputed: the comm. here explains thus: *viṣṇoḥ...pāṅsumati pāde  
+lokatrayam...samavasthāpitaṁ samākṛṣṭaṁ vā*. Henry renders "for him it  
+is reduced to a dust-heap." \*⌊SV. also at i. 222.⌋
+</details>
+
+<details><summary>Gemini 3.8 Flash (शौनकम्)</summary>
+
+Through this Viṣṇu strode; thrice he placed his foot;  
+[the world] is gathered in its dusty footprint.
 </details>
 
 <details><summary>Grassmann</summary>

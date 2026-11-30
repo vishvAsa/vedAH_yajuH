@@ -34,6 +34,10 @@ Ceremonies to be performed on the tenth day after cremation.
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam/01_A_rohatAyur_jarasa~N.md">
+आ᳓ रोहता᳓युर् जर᳓सङ् गृणाना᳓  
+अनुपूर्वय्ँ᳓ य᳓तमाना य᳓ति ष्ठ᳓ ।  
+इह᳓ त्व᳓ष्टा सुज᳓निमा सुर᳓त्नो  
+दीर्घ᳓म् आ᳓युः करतु जीव᳓से वः ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/018/06_A_rohatAyurjarasaM.md">
@@ -411,23 +415,99 @@ Des Lebens Kraft erreicht zu hohem Alter, wie viel ihr seid, zu einem Zug verbun
 एवा᳓ धातर् आ᳓यूँषि कल्पयैषाम् ।
 </details>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/002/25_yathAhAnyanupUrvaM_bhavanti.md">
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/018/05_yathAhAnyanupUrvaM_bhavanti.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-25. As days take place (*bhū*) one after another, as seasons go along  
-with seasons, as an after one does not desert (*hā*) a preceding—so, O  
-creator (*dhā́tṛ*), arrange their life-times.
-
-##### Notes
-This verse is RV. x. 18. 5, found also in TA. (vi. 10. 1). For *sākám*,  
-at end of **b**, RV. reads *sādhú*, and TA. *kḷptā́ḥ*.
+- देवता - धाता
+- ऋषिः - सङ्कुसुको यामायनः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-As the days follow days in close succession, as with the seasons duly come the seasons. As each successor fails not his foregoer, so constitute the lives of these, Ordainer!
+य᳓था᳓हानि अनुपूर्व᳓म् भ᳓वन्ति  
+य᳓थ र्त᳓व ऋतु᳓भिर् य᳓न्ति साधु᳓  
+य᳓था न᳓ पू᳓र्वम् अ᳓परो ज᳓हाति  
+एवा᳓ धातर् आ᳓यूंषि कल्पयैषाम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+áhāni ← áhar ~ áhan- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+anupūrvám ← anupūrvám (invariable)  
+{}
+
+bhávanti ← √bhū- (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:ACT}
+
+yáthā ← yáthā (invariable)  
+{}
+
+r̥távaḥ ← r̥tú- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+r̥túbhiḥ ← r̥tú- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+sādhú ← sādhú- (nominal stem)  
+{case:ACC, gender:N, number:SG}
+
+yánti ← √i- 1 (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:ACT}
+
+yáthā ← yáthā (invariable)  
+{}
+
+áparaḥ ← ápara- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+jáhāti ← √hā- 2 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+ná ← ná (invariable)  
+{}
+
+pū́rvam ← pū́rva- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+yáthā ← yáthā (invariable)  
+{}
+
+ā́yūṁṣi ← ā́yus- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+dhātar ← dhātár- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+eṣām ← ayám (pronoun)  
+{case:GEN, gender:M, number:PL}
+
+evá ← evá (invariable)  
+{}
+
+kalpaya ← √kl̥p- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+यथाहा॑न्यनुपू॒र्वं भव॑न्ति॒ यथ॑ ऋ॒तव॑ ऋ॒तुभि॒र्यन्ति॑ सा॒धु ।  
+यथा॒ न पूर्व॒मप॑रो॒ जहा॑त्ये॒वा धा॑त॒रायूं॑षि कल्पयैषाम् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -450,14 +530,20 @@ As the days follow days in close succession, as with the seasons duly come the s
 एवा त्वष्टर् आयुंषि कल्पयैषाम् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+यथा॑ । अहा॑नि । अ॒नु॒ऽपू॒र्वम् । भव॑न्ति । यथा॑ । ऋ॒तवः॑ । ऋ॒तुऽभिः॑ । यन्ति॑ । सा॒धु ।  
+यथा॑ । न । पूर्व॑म् । अप॑रः । जहा॑ति । ए॒व । धा॒तः॒ । आयूं॑षि । क॒ल्प॒य॒ । ए॒षाम् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 यथा॑। अहा॑नि। अ॒नु॒ऽपू॒र्वम्। भव॑न्ति। यथा॑। ऋ॒तवः॑। ऋ॒तुऽभिः॑। यन्ति॑। सा॒कम्। यथा॑। न। पूर्व॑म्। अप॑रः। जहा॑ति। ए॒व। धा॒तः॒। आयूं॑षि। क॒ल्प॒य॒। ए॒षाम्। २.२५।
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम् - 1/19 व्यत्यस्त-स्वराः)</summary>
 
-(Non-differing pada-s from the almost identical AV-12.2.25)
+(Non-differing pada-s from the almost identical RV-10.18.5)
 
 - य᳓था
 - अ᳓हानि
@@ -505,7 +591,146 @@ As the days follow days in close succession, as with the seasons duly come the s
 - एषा᳓म्
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *yathāhāny* ← *yathā*
+- \[adverb\]
+- “equally; as; so that; like; how; yathā \[word\]; that; wherein.”
+
+_________
+
+- *yathāhāny* ← *ahāni* ← *ahar*
+- \[noun\], nominative, plural, neuter
+- “day; day; ahar \[word\]; day; day.”
+
+_________
+
+- *anupūrvam* ← *anupūrva*
+- \[noun\], accusative, singular, neuter
+- “consecutive; regular; regular.”
+
+_________
+
+- *bhavanti* ← *bhū*
+- \[verb\], plural, Present indikative
+- “become; be; originate; transform; happen; result; exist; be born;
+    be; be; come to life; grow; elapse; come to mind; thrive; become;
+    impend; show; conceive; understand; stand; constitute; serve; apply;
+    behave.”
+
+_________
+
+- *yatha* ← *yathā*
+- \[adverb\]
+- “equally; as; so that; like; how; yathā \[word\]; that; wherein.”
+
+_________
+
+- *ṛtava* ← *ṛtavaḥ* ← *ṛtu*
+- \[noun\], nominative, plural, masculine
+- “season; turn; menstruation; ṛtu \[word\]; time period; order; six.”
+
+_________
+
+- *ṛtubhir* ← *ṛtubhiḥ* ← *ṛtu*
+- \[noun\], instrumental, plural, masculine
+- “season; turn; menstruation; ṛtu \[word\]; time period; order; six.”
+
+_________
+
+- *yanti* ← *i*
+- \[verb\], plural, Present indikative
+- “go; travel; enter (a state); return; walk; continue; reach; ask.”
+
+_________
+
+- *sādhu*
+- \[noun\], accusative, singular, neuter
+- “good; good; correct; correct; sādhu \[word\]; excellent;
+    efficient.”
+
+_________
+
+- *yathā*
+- \[adverb\]
+- “equally; as; so that; like; how; yathā \[word\]; that; wherein.”
+
+_________
+
+- *na*
+- \[adverb\]
+- “not; like; no; na \[word\].”
+
+_________
+
+- *pūrvam* ← *pūrva*
+- \[noun\], accusative, singular, masculine
+- “aforesaid(a); antecedent; previous(a); first; eastern; former(a);
+    pūrva \[word\]; age-old; anterior; bygone; fore(a); predictive;
+    firstborn; easterly; instrumental.”
+
+_________
+
+- *aparo* ← *aparaḥ* ← *apara*
+- \[noun\], nominative, singular, masculine
+- “other; another(a); following; western; future; apara \[word\];
+    elder; remaining; some(a); later(a); back(a).”
+
+_________
+
+- *jahāty* ← *jahāti* ← *hā*
+- \[verb\], singular, Present indikative
+- “abandon; decrease; want; kill; deteriorate; get rid of; exclude;
+    lose; avoid; remove; leave; abandon; neglect; leave; discard;
+    apostatize; discontinue; weaken; abandon; assail; subtract;
+    foreswear; pour away; withdraw; depart; reduce.”
+
+_________
+
+- *evā* ← *eva*
+- \[adverb\]
+- “indeed; merely; thus; even; surely; same; eva \[word\];
+    successively; immediately; in truth.”
+
+_________
+
+- *dhātar* ← *dhātṛ*
+- \[noun\], vocative, singular, masculine
+- “Brahma; Dhātṛ; creator; Dhātṛ.”
+
+_________
+
+- *āyūṃṣi* ← *āyus*
+- \[noun\], accusative, plural, neuter
+- “life; longevity; āyus; life; āyus \[word\]; Āyus.”
+
+_________
+
+- *kalpayaiṣām* ← *kalpaya* ← *kalpay* ← *√kﾱp*
+- \[verb\], singular, Present imperative
+- “prepare; assign; create; produce; fix; restore; order; prepare;
+    imitate; restore; make; treat.”
+
+_________
+
+- *kalpayaiṣām* ← *eṣām* ← *idam*
+- \[noun\], genitive, plural, masculine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+धातः- विधायक देव। यथा। अहानि- दिनानि। अनुपूर्वं- यथाक्रमेण। भवन्ति- सन्ति। यथा।  ऋतवः- वसन्तादिकालाः। ऋतुभिः- कालैरनुक्रमेण। साधु- सम्यक्। यन्ति- सरन्ति। यथा।  पूर्वं- पूर्वकालीनं जनकादिकम्। अपरः- अर्वाचीनः पुत्रादिकः। न जहाति- न त्यजति। एव-  तथा। एषाम्- एतेषाम्। आयूंषि- जीवनानि। कल्पय- रचय॥५॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**यथा** येन प्रकारेण **अहानि** अहोरात्रात्मकानि दिनानि **अनुपूर्वं** पूर्वपूर्वमनुक्रमेण **भवन्ति** परिवर्तन्ते । **यथा** च **ऋतवः** वसन्तादयः **ऋतुभिः** सह **साधु** शोभनमविपर्यासेन **यन्ति** गच्छन्ति । **यथा** च **पूर्वं** पूर्वकालीनं पितरम् **अपरः** अर्वाक्कालीनः पुत्रः **न** **जहाति** न परित्यजति पूर्वमरणेन । **एव** **एवं**  तेनैवोक्तप्रकारेण हे **धातः** सर्वेषां धारयितरेतन्नामक देव **एषाम्** अस्मत्कुलीनानां जीवानाम् **आयूंषि** जीवनानि **कल्पय** समर्थय। कुर्वित्यर्थः ॥ ॥ २६ ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - मृत्युः
 - भृगुः
@@ -547,6 +772,89 @@ As the days come in successive order from the preceding; as the seasons go with 
 
 यथा लोके ऽहानि दिनान्य् अनुपूर्वं भवन्ति, प्रतिपद्-द्वितीया-तृतीया चेत्य् एवम् अनुक्रमेणैव वर्तन्ते। यथा च वसन्ताद्य्-ऋतव ऋतुभिर् उत्तरोत्तरैः क्लृप्ताः संबद्धा यन्ति गच्छन्ति प्रवर्तन्ते। यथा च पूर्वं पितरं ज्येष्ठं वापरो पुत्रः कनिष्ठो वा न जहाति न परित्यजति। हे धातः, एवैवम् अनेनैव प्रकारेणैषां ज्ञातीनाम् आयूंषि कल्पय संपादय।
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“As days pass along in succession; as season are duly followed by seasons; as the successor doesnot abandon his predecessor, so, **Dhātā**, support the lives of these (my kinsmen).”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+As the successor: i.e., as ason does not leave his father by dying first
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Just as the days follow each upon the last, just as the seasons follow  straightaway upon the seasons,  
+so, o Ordainer, arrange their lifetimes, so that the later does not leave  behind the earlier.
+</details>
+
+<details><summary>Griffith</summary>
+
+As the days follow days in close succession, as with the seasons duly come the seasons,  
+     As each successor fails not his foregoer, so form the lives of these, O great Ordainer.
+</details>
+
+<details><summary>Macdonell</summary>
+
+As days in order follow one another, As seasons duly alternate with seasons. And as the later ne'er forsakes the earlier, So settle thou the lives of these, Ordainer.
+</details>
+
+<details><summary>Geldner</summary>
+
+Wie die Tage in richtiger Folge erscheinen, wie die Jahreszeiten um Jahreszeiten richtig kommen, also, o Schöpfer, regle ihre Lebenszeiten, daß nicht der Jüngere den Älteren verlasse!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+25. As days take place (*bhū*) one after another, as seasons go along  
+with seasons, as an after one does not desert (*hā*) a preceding—so, O  
+creator (*dhā́tṛ*), arrange their life-times.
+
+##### Notes
+This verse is RV. x. 18. 5, found also in TA. (vi. 10. 1). For *sākám*,  
+at end of **b**, RV. reads *sādhú*, and TA. *kḷptā́ḥ*.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Wie Tag auf Tag in steter Reihe folget, wie Zeit auf Zeit in gradem Weg dahingeht, Die folgende sich eng der frühern anschliesst, so bild', o Schöpfer, ihre Lebenstage.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Как дни возникают один за другим,  
+Как времена года идут за временами года правильной чередой,  
+Так, о Создатель, соразмеряй сроки их жизни,  
+Чтобы последующий не покидал предыдущего!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- धाता
+- सङ्कुसुको यामायनः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यथा-अहानि-अनुपूर्वं भवन्ति) जैसे दिन प्रातः से सायं पर्यन्त होकर निरन्तर दिन अर्थात् दिन-रात क्रम से चलते हैं-प्रवृत्त होते हैं (यथा-ऋतवः-ऋतुभिः साधु यन्ति) जैसे वसन्तादि ऋतुएँ परस्पर ऋतुओं के साथ क्रमशः प्रवृत्त होती हैं-चलती हैं (यथा पूर्वम्-अपरः-न जहाति) जैसे वंश में पूर्वभावी पिता आदि को पिछला पुत्र नहीं त्यागता, जिससे कि पूर्वभावी पिता आदि का पश्चात् भावी पुत्र होता है-इस प्रकार वंश-परम्परा होती है (एव धातः एषाम्-आयूंषि-कल्पय) धाता विधाता परमात्मा ! इन मुमुक्षुओं की आयु तथा जीवनों को आगे-आगे सिद्ध कर-सफल-समृद्ध कर ॥५॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  जैसे दिन-रात आनुपूर्वी क्रम से निरन्तर होते रहते हैं तथा जैसे ऋतुएँ एक दूसरे क्रम से चलती रहती हैं अथवा जैसे पुर्वोत्पन्न पिता के पश्चात् पुत्र और पुत्र भावी पिता के पीछे उसका पुत्र वंश-परम्परा से होते रहते हैं, इसी प्रकार मुमुक्षुओं के जीवन भी आगे-आगे चलते रहते हैं ॥५॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यथा-अहानि-अनुपूर्वं भवन्ति) यथा हि दिनानि प्रातरारभ्य सायमिति यावत्, अहानि खल्वहोरात्राणि क्रमानुरोधेन प्रवर्तन्ते (यथा-ऋतवः-ऋतुभिः साधु यन्ति) यथा हि खल्वृतवो वसन्तादयः-ऋतुभिः क्रमैः सम्यक् प्रवर्तन्ते (यथा पूर्वम्-अपरः न जहाति) यथैव वंशे पूर्वभाविनं पितरमपरः पुत्रो न त्यजति यतः पूर्वं पितरमपेक्ष्य हि पुत्रो भवतीति वंशपरम्परा भवति (एव धातः-एषाम्-आयूंषि कल्पय) एषां मुमुक्षूणां जीवनानि-अग्रेऽग्रे सिद्धानि कुरु ॥५॥
+</details>
 </details>
 </div>
 
@@ -573,9 +881,52 @@ Oblation of ghee.
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam/03_na_hi_te.md">
+न᳓ हि᳓ ते अग्ने तनु᳓वै  
+क्रूर᳓ञ् चका᳓र म᳓र्त्यः ।  
+कपि᳓र् बभस्ति ते᳓जनं  
+पु᳓नर् जरा᳓यु गौ᳓र् इव ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/04_pitR-medhAdi/10_navamI-kRtyam/03_na_hi_te.md">
+<details><summary>त्रिभुवनः</summary>
+
+O fire, mortal one has not done anything cruel for your body; he (acting) as a monkey burns you shiningly again as a cow (covers the womb by) the membrane.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न हि॑ ते अग्ने त॒नुवै॑ क्रू॒रञ्च॒कार॒ मर्त्यः॑ ।  
+क॒पिर्ब॑भस्ति॒ तेज॑नं॒ पुन॑र्ज॒रायु॒ गौरि॑व ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - 1/15 व्यत्यस्त-स्वराः)</summary>
+
+- न᳓ (*TS*-758, *RV*-2095, *SB-K*-2328, *VS-K*-139, *KS*-139, *MS*-806)
+- हि → **हि᳓** (*TS*-456, *RV*-662, *TB*-136, *TK*-7, *SB-K*-2819, *VS-K*-35, *KS*-81, *MS*-717)
+- ते (अनुदात्तम्, पा॰ ८.१.१८, *TS*-541, *RV*-1280, *AV*-1022, *SB-K*-719, *VS-K*-345, *KS*-298, *MS*-668)
+- अग्ने (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-122, *MS*-210)
+- तनु᳓वै (*TB*-1)
+- क्रूर᳓म् (*TS*-15/22, *TB*-2/4, *AV*-5/7, *SB-M*-4/6, *SB-K*-5/6, *VS-M*-1/2, *VS-K*-2/3, *KS*-2/4, *MS*-17/21)
+- चका᳓र (*TS*-3, *RV*-18, *SB-K*-3, *VS-K*-4, *KS*-4, *MS*-5; हि च, पा॰ ८.१.३४)
+- म᳓र्त्यः (*TS*-1/14, *RV*-55/182, *TB*-1/5, *AV*-8/37, *SB-M*-11/84, *SB-K*-10/81, *VS-M*-2/11, *VS-K*-1/16, *KS*-1/9, *MS*-3/18)
+- कपिः᳓ (*RV*-1, *AV*-2, *KS*-1)
+- बभस्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-2, *MS*-1)
+- ते᳓जनम् (*TS*-1, *RV*-0/1, *AV*-3, *KS*-1)
+- पु᳓नः (*TS*-111, *RV*-93, *TB*-30, *SB-K*-285, *VS-K*-22, *KS*-26, *MS*-190)
+- जरा᳓यु (*TS*-3/4, *RV*-1/2, *TB*-1, *AV*-5/10, *SB-M*-14/24, *SB-K*-14/22, *VS-M*-0/1, *VS-K*-0/1, *KS*-2/3, *MS*-2/4)
+- गौः᳓ (*TS*-32/108, *RV*-19/521, *TB*-8/32, *AV*-15/195, *SB-M*-66/168, *SB-K*-68/149, *VS-M*-1/32, *VS-K*-3/44, *KS*-4/37, *MS*-36/149)
+- इव (अनुदात्तम्, पा॰ ८.१.१८, *TS*-205, *RV*-1, *TB*-41, *SB-K*-741, *VS-K*-38, *KS*-68, *MS*-240)
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+हे अग्ने ! तनुवै । तृतीयार्थे चतुर्थी । तत्सम्बन्धिना तन्वा अस्मदीयो मर्त्यः क्रूरं कर्म पितृमेधं न हि चकार । लोडर्थे लिट् । हि शब्दोऽवधारणे । नैव करोतु । उत्तरेणार्धेन अग्निस्स्तूयते । तत्रैकवाक्यताप्रसिद्ध्यर्थं यस्य ते इत्यध्याहारः । यस्य ते तेजनं तेजः कपिर् आदित्यः कम् उदकं भूयिष्ठं पिबति रश्मिभिरादत्त इति । पुनः वीप्साया लोपो द्रष्टव्यः । पुनःपुनो ऽहरहः बभस्ति भक्षयति रात्री प्रवेशितं तेजः प्रातरुपादत्ते ; जरायु गौरिव यथा गौः प्रसूता अनिवार्यमाणा स्वं जरायु भक्षयते तद्वत् । 'अग्निं वावादित्यः सायं प्रविशति । उद्यन्तं वावादित्यमग्निरनु समारोहति' इति । एवं नामभागस्त्वं यथाऽऽदित्यमाप्याययसि तेन चाप्याय्यसे इति ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+हे अग्ने, ते तव तनुवै शरीरार्थं मर्त्यो मनुष्यः क्रूरम् उग्रं व्यापारं न हि चकार। कपिः कपि-वच् चेष्टा-कारी मनुष्यः पुनस् तेजनम् उत्तेजनं यथा भवति तथा बभस्ति दीपयति। तत्र दृष्टान्तः - गौर् इव जरायु। यथा गौः स्व-गर्भस्य रक्षार्थं जरायु-पटं संपादयति न तु क्रूरं करोति तद्वत्।
+</details>
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ अप नश्</summary>
@@ -585,25 +936,76 @@ Oblation of ghee.
 अ᳓प नश् शो᳓शुचद् अघ᳓म्॥
 </details>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/033_pApa-nAshanam/01_apa_naH.md">
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/01_apa_naH.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-1. Gleaming (*śuc*) away our evil (*aghá*), O Agni, gleam thou wealth  
-unto \[us\]: gleaming away our evil.
-
-##### Notes
-This first verse is found a second time in TA. (vi. 10. i). The refrain  
-is a mechanical repetition of 1 **a**, having no connection of meaning  
-with any of the verses. The comm. explains *ápa śóśucat* by *naśyatu*,  
-and *ā́ śuśugdhi* by *samṛddhaṁ kuru.* ⌊TA. reads *śuśudhyā́* in both  
-places in both editions.⌋
+- देवता - अग्निरग्निः शुचिर्वा
+- ऋषिः - कुत्स आङ्गिरसः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Chasing our pain with splendid light, O Agni, shine thou wealth on us. His lustre flash our pain away.
+अ᳓प नः शो᳓शुचद् अघ᳓म्  
+अ᳓ग्ने शुशुग्धि᳓ आ᳓ रयि᳓म्  
+अ᳓प नः शो᳓शुचद् अघ᳓म्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular;; repeated line
+_________
+**Morph**  
+aghám ← aghá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+ápa ← ápa (invariable)  
+{}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+śóśucat ← √śuc- (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:ACT}
+
+ā́ ← ā́ (invariable)  
+{}
+
+ágne ← agní- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+rayím ← rayí- ~ rāy- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+śuśugdhí ← √śuc- (root)  
+{number:SG, person:2, mood:IMP, tense:PRF, voice:ACT}
+
+aghám ← aghá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+ápa ← ápa (invariable)  
+{}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+śóśucat ← √śuc- (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अप॑ नः॒ शोशु॑चद॒घमग्ने॑ शुशु॒ग्ध्या र॒यिम् ।  
+अप॑ नः॒ शोशु॑चद॒घम् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -618,14 +1020,20 @@ Chasing our pain with splendid light, O Agni, shine thou wealth on us. His lustr
 अप॑ न॒श्शोशु॑चद॒घम् ।
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+अप॑ । नः॒ । शोशु॑चत् । अ॒घम् । अग्ने॑ । शु॒शु॒ग्धि । आ । र॒यिम् ।  
+अप॑ । नः॒ । शोशु॑चत् । अ॒घम् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 अप॑। नः॒। शोशु॑चत्। अ॒घम्। अग्ने॑। शु॒शु॒ग्धि। आ। र॒यिम्। अप॑। नः॒। शोशु॑चत्। अ॒घम्। ३३.१।
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-4.33.1)
+(Non-differing pada-s from the almost identical RV-1.97.1)
 
 - अ᳓प
 - नः
@@ -641,7 +1049,94 @@ Chasing our pain with splendid light, O Agni, shine thou wealth on us. His lustr
 - अघ᳓म्
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *apa*
+- \[adverb\]
+- “away.”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], accusative, plural
+- “I; mine.”
+
+_________
+
+- *śośucad* ← *śośucat* ← *śośuc* ← *√śuc*
+- \[verb noun\], nominative, singular
+- “blaze.”
+
+_________
+
+- *agham* ← *agha*
+- \[noun\], accusative, singular, neuter
+- “sin; evil; impurity; agha \[word\].”
+
+_________
+
+- *agne* ← *agni*
+- \[noun\], vocative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *śuśugdhy* ← *śuśugdhi* ← *śuc*
+- \[verb\], singular, Perfect imperative
+- “mourn; grieve; flame; glow; burn; repent.”
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *rayim* ← *rayi*
+- \[noun\], accusative, singular, feminine
+- “wealth; property.”
+
+_________
+
+- *apa*
+- \[adverb\]
+- “away.”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], accusative, plural
+- “I; mine.”
+
+_________
+
+- *śośucad* ← *śośucat* ← *śośuc* ← *√śuc*
+- \[verb\], singular, Present conjunctive (subjunctive)
+- “blaze.”
+
+_________
+
+- *agham* ← *agha*
+- \[noun\], accusative, singular, neuter
+- “sin; evil; impurity; agha \[word\].”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+नः- अस्माकम्। अघम्- पापम्। अप शोशुचत्- विषादं गच्छतु। शुच शोके। नश्यत्विति भावः।  मम मनः पापं विहाय शुद्धं भवतु। अग्ने- सर्वभूतहितक्रतो। रयिम्- दानयोग्यधनम्। आ-  समन्तात्। शुशुग्धि- प्रकाशय। शोधय॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **अग्ने** **नः** अस्माकम् **अघं** पापम् **अप** **शोशुचत्** अस्मत्तो निर्गत्यास्मदीयं शत्रुं शोचयतु । यद्वा । अस्मदीयं पापं शोशुचत् शोकग्रस्तं सद्विनश्यतु । अपि चास्माकं **रयिं** धनम् **आ** समन्तात् **शुशुग्धि** प्रकाशय । उक्तार्थमपि वाक्यमादरातिशयद्योतनाय पुनः पठ्यते । अवश्यमस्माकमघं विनश्यत्विति ॥ शोशुचत् । शुच शोके । अस्मात् यङ्लुगन्तात् लेटि अडागमः ।' अदादिवञ्च ' इति वचनात् शपो लुक् । ‘ अभ्यस्तानामादिः' इत्याद्युदात्तत्वम् । अघं शोशुचच्च रयिं शुशुग्धि चेति चार्थप्रतीतेः ‘चादिलोपे विभाषा' इति निघातप्रतिषेधः । शुशुग्धि । शुच दीप्तौ । लोटि ‘बहुलं छन्दसि ' इति शपः श्लुः । **हुझल्भ्यो** हेर्धिः । ‘ चोः कुः' इति कुत्वम् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अग्निः
 - ब्रह्मा
@@ -684,6 +1179,130 @@ O fire, may you shine taking away our sin; may you shine wealth; may you shine t
 <details><summary>सायण-टीका</summary>
 
 पूर्वानुवाके व्याख्यातो मन्त्रः।
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May our sin, **Agni**, be repented of; manifest riches to us; may our sin be repented of.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Agham apa naḥ śośucad: from śuc, to sorrow, with the vedic imperative apa (let) prefixed; two interpretations: 'let our sin pass away from us, and light upon our adversaries'; or 'let our sin, afected by grief, perish'
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Blazing away the bad for us, blaze wealth here, o Agni,  
+—blazing away the bad for us.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+It does not seem worthwhile to try to replicate the difference between the two reduplicated forms, the intensive participle (śośucat) and the perfect imperative (śuśugdhi) in tr. — Renou’s tr. of the inten. part., “écartant-par-ton-éclat-puissant,” is a cautionary example of why. Witzel Gotō’s “immer wieder wegflammend” is somewhat less clunky but still gets wearisome in repetition.
+</details>
+
+<details><summary>Griffith</summary>
+
+Chasing with light our sin away, O Agni, shine thou wealth on us.  
+     May his light chase our sin away.
+</details>
+
+<details><summary>Oldenberg</summary>
+
+Driving away evil 1 with thy light, Agni, shine upon us with wealth—driving away evil with thy light.
+</details>
+
+<details><summary>Geldner</summary>
+
+Das Übel von uns hinwegflammend, flamme uns Reichtum zu, Agni - das Übel von uns hinwegflammend!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+1. Gleaming (*śuc*) away our evil (*aghá*), O Agni, gleam thou wealth  
+unto \[us\]: gleaming away our evil.
+
+##### Notes
+This first verse is found a second time in TA. (vi. 10. i). The refrain  
+is a mechanical repetition of 1 **a**, having no connection of meaning  
+with any of the verses. The comm. explains *ápa śóśucat* by *naśyatu*,  
+and *ā́ śuśugdhi* by *samṛddhaṁ kuru.* ⌊TA. reads *śuśudhyā́* in both  
+places in both editions.⌋
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Chasing our pain with splendid light, O Agni, shine thou wealth on us. His lustre flash our pain away.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Er strahle Leid von uns hinweg, o Agni, strahle Reichthum her, Er strahle Leid von uns hinweg.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Прочь от нас засвечивая зло,  
+О Агни, воссвети богатство,  
+Прочь от нас засвечивая зло!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- कुत्सः आङ्गिरसः
+- पिपीलिकामध्यानिचृद्गायत्री
+- षड्जः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अब आठ ऋचावाले सत्तानवें सूक्त का प्रारम्भ है। उसके प्रथम मन्त्र में सभाध्यक्ष कैसा हो, यह उपदेश किया है ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (अग्ने) सभापते ! आप (नः) हम लोगों के (अघम्) रोग और आलस्यरूपी पाप का (अप, शोशुचत्) बार-बार निवारण कीजिये (रयिम्) धन को (आ) अच्छे प्रकार (शुशुग्धि) शुद्ध और प्रकाशित कराइये तथा (नः) हम लोगों के (अघम्) मन, वचन और शरीर से उत्पन्न हुए पाप की (अप, शोशुचत्) शुद्धि के अर्थ दण्ड दीजिये ॥ १ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  सभाध्यक्ष को चाहिये कि सब मनुष्यों के लिये जो-जो उनका अहितकारक कर्म और प्रमाद है, उसको मेट के निरालस्यपन से धन की प्राप्ति करावे ॥ १ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे अग्ने भवान् नोऽस्माकमघमपशोशुचत्पुनः पुनर्दूरीकुर्य्यात्। रयिमाशुशुग्धि। नोऽस्माकमघमपशोशुचत् ॥ १ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अथायं सभाध्यक्षः कीदृश इत्युपदिश्यते ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अप) दूरीकरणे (नः) अस्माकम् (शोशुचत्) शोशुच्यात् (अघम्) रोगालस्यं पापम् (अग्ने) सभापते (शुशुग्धि) शोधय प्रकाशय। अत्र विकरणव्यत्ययेन श्लुः। (आ) समन्तात् (रयिम्) धनम् (अप) दूरीकरणे (नः) अस्माकम् (शोशुचत्) दूरीकुर्यात् (अघम्) मनोवाक्छरीरजन्यं पापम् ॥ १ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  सभाध्यक्षेण सर्वमनुष्येभ्यो यद्यदहितकरं कर्म प्रमादोऽस्ति तं दूरीकृत्यानालस्येन श्रीः प्रापयितव्या ॥ १ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - विषयः</summary>
+
+या सूक्तात सभाध्यक्ष, अग्नी व ईश्वर यांच्या गुणांचे वर्णन असून, या सूक्ताच्या अर्थाची मागच्या सूक्ताच्या अर्थाबरोबर संगती जाणली पाहिजे.
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  सभाध्यक्षाने सर्व माणसांचे अहितकर कर्म व प्रमाद दूर करून आळस सोडून त्यांना धनाची प्राप्ती करवावी. ॥ १ ॥
 </details>
 </details>
 </div>
@@ -937,6 +1556,10 @@ We touch the bull for our welfare; may you (o bull), like Indra, (as) fire, beco
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam/07_ime_jIvA_vimRtair.md">
+इमे᳓ जीवा᳓ विमृतै᳓र् आ᳓ववर्तिन्न्  
+अ᳓भूद् भद्रा᳓ देव᳓हूतिन् नो अद्य᳓ ।  
+प्रा᳓ञ्जोगाम् आनृत᳓ये ह᳓साय  
+द्रा᳓घीय आ᳓युः प्रतरा᳓न् द᳓धानाः ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/018/03_ime_jIvA.md">
@@ -1315,6 +1938,10 @@ The last man rubs out, with a Sami branch, the foot-prints of those that precede
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/10_navamI-kRtyam/08_mRtyoH_paday.N_yopayanto.md">
+मृत्योः᳓ पदय्ँ᳓ योप᳓यन्तो य᳓दै᳓म  
+द्रा᳓घीय आ᳓युः प्रतरा᳓न् द᳓धानाः ।  
+आप्या᳓यमानाः प्रज᳓या ध᳓नेन  
+शुद्धाः᳓ पूता᳓ भवथ यज्ञि᳓यासः ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/018/02_mRtyoH_padaM.md">
@@ -1678,6 +2305,15 @@ The Adhvaryu priest places a stone on the ground.
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/11/17_imanjIvebhyapH_paridhindadhAmi.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+You, O Agni, are Ayās; O Prajāpati;  
+This perimeter I place for the living,  
+lest any other of them go to this region now.  
+May they live a hundred full autumns;  
+let them conceal death with a mountain.
+</details>
+
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 इ॒मञ्जी॒वेभ्य॑ᳶ परि॒धिन्द॑धामि ।  
@@ -1767,31 +2403,90 @@ Mantra for putting collyrium by the women.
 आ᳓रोहन्तु ज᳓नयो यो᳓निम् अ᳓ग्रे ।
 </details>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/002/31_imA_nArIravidhavAH.md">
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/018/07_imA_nArIravidhavAH.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-31. Let these women, not widows, well-spoused, touch themselves with  
-ointment, with butter; tearless, without disease, with good treasures  
-(*-rátna*), let the wives ascend first to the place of union (*yóni*).
-
-##### Notes
-This verse is repeated below, as xviii. 3. 57. It is RV. x. 18. 7, and  
-found also in TA. (vi. 10. 2). RV. has *viśantu*, and TA. *mṛśantām*,  
-for our *spṛśantām* in **b**, and TA. *suśévas* for *surátnās* in **c**;  
-RV. also combines *anaśrávo ‘nam-* in **c**. Ppp. reads *saṁ viśanta* in  
-**b**; and it adds another corresponding verse for the men: *ime vīrar  
-avidhavās sujānayā narā ”ñjanena sarpiṣā* etc. (**d**) *syonād yoner  
-adhi talpaṁ vṛheyuḥ* ⌊intending *ruheyuḥ*⌋. With our verse, in Kāuś. 72.  
-11, grass shoots dipped in butter are handed to the women; and 72. 12  
-appears to quote the Ppp. verse (the *pratīka* is given as *ime jīvā  
-avidhavāḥ sujāmaya*) to accompany a similar act to the men.
+- देवता - पितृमेधः
+- ऋषिः - सङ्कुसुको यामायनः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Let these unwidowed dames with goodly husbands adorn them- selves with fragrant balm and unguent, Decked with fair jewels, tearless, sound and healthy, first let the dames go up to where he lieth.
+इमा᳓ ना᳓रीर् अविधवाः᳓ सुप᳓त्नीर्  
+आ᳓ञ्जनेन सर्पि᳓षा सं᳓ विशन्तु  
+अनश्र᳓वो अनमीवाः᳓ सुर᳓त्ना  
+आ᳓ रोहन्तु ज᳓नयो यो᳓निम् अ᳓ग्रे
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+avidhavā́ḥ ← avidhavā́- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+imā́ḥ ← ayám (pronoun)  
+{case:NOM, gender:F, number:PL}
+
+nā́rīḥ ← nā́rī- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+supátnīḥ ← supátnī- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+ā́ñjanena ← ā́ñjana- (nominal stem)  
+{case:INS, gender:N, number:SG}
+
+sám ← sám (invariable)  
+{}
+
+sarpíṣā ← sarpís- (nominal stem)  
+{case:INS, gender:N, number:SG}
+
+viśantu ← √viś- (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+anamīvā́ḥ ← anamīvá- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+anaśrávaḥ ← anaśrú- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+surátnāḥ ← surátna- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+ā́ ← ā́ (invariable)  
+{}
+
+ágre ← ágra- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+jánayaḥ ← jáni- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+rohantu ← √ruh- (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+yónim ← yóni- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+इ॒मा नारी॑रविध॒वाः सु॒पत्नी॒राञ्ज॑नेन स॒र्पिषा॒ सं वि॑शन्तु ।  
+अ॒न॒श्रवो॑ऽनमी॒वाः सु॒रत्ना॒ आ रो॑हन्तु॒ जन॑यो॒ योनि॒मग्रे॑ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -1806,14 +2501,20 @@ Let these unwidowed dames with goodly husbands adorn them- selves with fragrant 
 अ॒न॒श्रवो॑ अनमी॒वा स्सु॒शेवा॒ आरो॑हन्तु॒ जन॑यो॒ योनि॒मग्रे॑ ।
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+इ॒माः । नारीः॑ । अ॒वि॒ध॒वाः । सु॒ऽपत्नीः॑ । आ॒ऽअञ्ज॑नेन । स॒र्पिषा॑ । सम् । वि॒श॒न्तु॒ ।  
+अ॒न॒श्रवः॑ । अ॒न॒मी॒वाः । सु॒ऽरत्नाः॑ । आ । रो॒ह॒न्तु॒ । जन॑यः । योनि॑म् । अग्रे॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 इ॒माः। नारीः॑। अ॒वि॒ध॒वाः। सु॒ऽपत्नीः॑। आ॒ऽअञ्ज॑नेन। स॒र्पिषा॑। सम्। स्पृ॒श॒न्ता॒म्। अ॒न॒श्रवः॑। अ॒न॒मी॒वाः। सु॒ऽरत्नाः॑। आ। रो॒ह॒न्तु॒। जन॑यः। योनि॑म्। अग्रे॑। २.३१।
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-12.2.31)
+(Non-differing pada-s from the almost identical RV-10.18.7)
 
 - इमाः᳓
 - ना᳓रीः
@@ -1833,17 +2534,159 @@ Let these unwidowed dames with goodly husbands adorn them- selves with fragrant 
 - अ᳓ग्रे
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *imā* ← *imāḥ* ← *idam*
+- \[noun\], nominative, plural, feminine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *nārīr* ← *nārīḥ* ← *nārī*
+- \[noun\], nominative, plural, feminine
+- “woman; wife; female.”
+
+_________
+
+- *avidhavāḥ* ← *a*
+- \[adverb\]
+- “not; akāra; a \[taddhita\]; a \[word\]; a; a.”
+
+_________
+
+- *avidhavāḥ* ← *vidhavāḥ* ← *vidhavā*
+- \[noun\], nominative, plural, feminine
+- “widow.”
+
+_________
+
+- *supatnīr* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *supatnīr* ← *patnīḥ* ← *patnī*
+- \[noun\], nominative, plural, feminine
+- “wife; mistress; queen.”
+
+_________
+
+- *āñjanena* ← *āñjana*
+- \[noun\], instrumental, singular, neuter
+
+_________
+
+- *sarpiṣā* ← *sarpis*
+- \[noun\], instrumental, singular, neuter
+- “ghee; clarified butter; sarpiḥprameha.”
+
+_________
+
+- *saṃ* ← *sam*
+- \[adverb\]
+- “sam; together; together; saṃ.”
+
+_________
+
+- *viśantu* ← *viś*
+- \[verb\], plural, Present imperative
+- “enter; penetrate; settle; settle.”
+
+_________
+
+- *anaśravo* ← *an*
+- \[adverb\]
+- “not.”
+
+_________
+
+- *anaśravo* ← *aśravaḥ* ← *aśru*
+- \[noun\], nominative, plural, feminine
+- “tear.”
+
+_________
+
+- *'namīvāḥ* ← *anamīvāḥ* ← *anamīva*
+- \[noun\], nominative, plural, feminine
+- “healthy; comfortable; beneficial.”
+
+_________
+
+- *suratnā* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *suratnā* ← *ratnāḥ* ← *ratna*
+- \[noun\], nominative, plural, feminine
+- “jewel; wealth; best; treasure; vajra; property; jewel; ruby;
+    jewelry.”
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *rohantu* ← *ruh*
+- \[verb\], plural, Present imperative
+- “heal; grow; cicatrize; climb; board; ascend; grow.”
+
+_________
+
+- *janayo* ← *janayaḥ* ← *jani*
+- \[noun\], nominative, plural, feminine
+- “wife; jan; woman; jani \[word\]; birth.”
+
+_________
+
+- *yonim* ← *yoni*
+- \[noun\], accusative, singular, masculine
+- “vagina; vulva; uterus; beginning; origin; reincarnation;
+    birthplace; family; production; cause; race; grain; raw material;
+    birth; kind; caste; kinship; bed.”
+
+_________
+
+- *agre* ← *agra*
+- \[noun\], locative, singular, neuter
+- “tip; beginning; peak; end; front; top; beginning; battlefront; agra
+    \[word\]; acme; fingertip; top; best; optimum; climax; matter;
+    glans.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+इमाः- एताः। नारीः- स्त्रियः। अविधवाः- पत्यवियुक्ताः। आञ्जनेन सर्पिषा- शोभनशृङ्गारेण। सं  विशन्तु- प्रविशन्तु। अनश्रवः- अश्रुरहिताः। अनमीवाः- अरोगाः। सुरत्नाः- शोभनरमणीयभावनासंपन्नाः। जनयः- पतिव्रताः। अग्रे- मुख्यतया। योनिम्- गृहम्। आ रोहन्तु-  प्रविशन्तु॥७॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**अविधवाः** । धवः पतिः । अविगतपतिकाः । जीवद्भर्तृका इत्यर्थः । **सुपत्नीः** शोभनपतिकाः **इमाः** **नारीः** नार्यः **आञ्जनेन** सर्वतोऽञ्जनसाधनेन **सर्पिषा** घृतेन अक्तनेत्राः सत्यः **सं** **विशन्तु** स्वगृहान् प्रविशन्तु । तथा **अनश्रवः** अश्रुवर्जिता अरुदत्यः **अनमीवाः** । अमीवा रोगः। तद्वर्जिताः। मानसदुःखवर्जिता इत्यर्थः। **सुरत्नाः** शोभनधनसहिताः **जनयः**। जनयन्त्यपत्यमिति जनयो भार्याः । ताः **अग्रे** सर्वेषां प्रथमत एव **योनिं** गृहम् **आ** **रोहन्तु** आगच्छन्तु ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - मृत्युः
 - भृगुः
 - त्रिष्टुप्
-- यक्ष्मारोगनाशन सूक्त
+- यक्ष्मारोगनाशन सूक्त  
+- त्रिष्टुप्
+- यम, मन्त्रोक्त
+- अथर्वा
+- पितृमेध सूक्त
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
 
-राजा और प्रजा के कर्तव्य का उपदेश।
+राजा और प्रजा के कर्तव्य का उपदेश।  
+घर की रक्षा का उपदेश।
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
@@ -1853,12 +2696,14 @@ Let these unwidowed dames with goodly husbands adorn them- selves with fragrant 
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
 
-भावार्थभाषाः -  जो विदुषी स्त्रियाँ ब्रह्मचर्य आदि शुभ गुणवाली होती हैं, वे अपने विद्वान् सुयोग्य कुटुम्बियों, पतियों और पुत्र आदि के साथ शरीर और आत्मा से स्वस्थ रहकर बहुत धनवती और सुखवती होकर अग्रगामिनी बनती हैं ॥३१॥  यह मन्त्र आगे है−अ० १८।३।५७। और कुछ भेद से ऋग्वेद में है−१०।१८।७ ॥
+भावार्थभाषाः -  जो विदुषी स्त्रियाँ ब्रह्मचर्य आदि शुभ गुणवाली होती हैं, वे अपने विद्वान् सुयोग्य कुटुम्बियों, पतियों और पुत्र आदि के साथ शरीर और आत्मा से स्वस्थ रहकर बहुत धनवती और सुखवती होकर अग्रगामिनी बनती हैं ॥३१॥  यह मन्त्र आगे है−अ० १८।३।५७। और कुछ भेद से ऋग्वेद में है−१०।१८।७ ॥  
+भावार्थभाषाः -  जो विदुषी स्त्रियाँब्रह्मचर्य आदि शुभ गुणवाली होती हैं, वे अपने विद्वान् सुयोग्य कुटुम्बियोंपतियों और पुत्र आदि के साथ शरीर और आत्मा से स्वस्थ रहकर बहुत धनवती और सुखवतीहोकर अग्रगामिनी बनती हैं ॥५७॥यह मन्त्र कुछ भेद से ऋग्वेद में है−१०।१८।७। औरऊपर आचुका है-अ० १२।२।३१ ॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
-टिप्पणी:   ३१−(इमाः) विदुष्यः (नारीः) नार्यः (अविधवाः) धूञ् धुञ् वा कम्पने−पचाद्यच्, यद्वा, धावु गतिशुद्ध्योः−पचाद्यच्, ह्रस्वः पृषोदरादित्वात्। धवाः=मनुष्याः−निघ० २।३। विधवा विधातृका भवति विधवनाद्वा विधावनाद्वेति घर्मशिरा अपि वा धव इति मनुष्यनाम तद्वियोगाद् विधवा−निरु० ३।१५। सधवाः। समनुष्याः (सुपत्नीः) धार्मिकपतिकाः (आञ्जनेन) आङ्+अञ्जू म्रक्षणे−ल्युट्। समन्ताद् मेलनेन (सर्पिषा) धृतादिसारपदार्थेन (संस्पृशन्ताम्) संयुक्ता भवन्तु (अनश्रवः) अश्रुवर्जिताः। अरुदत्यः (अनमीवाः) अरोगाः। शारीरिकमानसिकदुःखवर्जिताः (सुरत्नाः) बहुमूल्यधनोपेताः (आ रोहन्तु) अधितिष्ठन्तु (जनयः) जनन्यः मातरः (योनिम्) मिश्रणस्थानम्। गृहम्। समाजम् (अग्रे) प्रधाने स्थाने ॥
+टिप्पणी:   ३१−(इमाः) विदुष्यः (नारीः) नार्यः (अविधवाः) धूञ् धुञ् वा कम्पने−पचाद्यच्, यद्वा, धावु गतिशुद्ध्योः−पचाद्यच्, ह्रस्वः पृषोदरादित्वात्। धवाः=मनुष्याः−निघ० २।३। विधवा विधातृका भवति विधवनाद्वा विधावनाद्वेति घर्मशिरा अपि वा धव इति मनुष्यनाम तद्वियोगाद् विधवा−निरु० ३।१५। सधवाः। समनुष्याः (सुपत्नीः) धार्मिकपतिकाः (आञ्जनेन) आङ्+अञ्जू म्रक्षणे−ल्युट्। समन्ताद् मेलनेन (सर्पिषा) धृतादिसारपदार्थेन (संस्पृशन्ताम्) संयुक्ता भवन्तु (अनश्रवः) अश्रुवर्जिताः। अरुदत्यः (अनमीवाः) अरोगाः। शारीरिकमानसिकदुःखवर्जिताः (सुरत्नाः) बहुमूल्यधनोपेताः (आ रोहन्तु) अधितिष्ठन्तु (जनयः) जनन्यः मातरः (योनिम्) मिश्रणस्थानम्। गृहम्। समाजम् (अग्रे) प्रधाने स्थाने ॥  
+टिप्पणी:   ५७−अयं मन्त्रो व्याख्यातः-अ० १२।२।३१ ॥
 </details>
 
 <details><summary>त्रिभुवनः</summary>
@@ -1874,6 +2719,101 @@ May these women, unwidowed, good wives, touch their eyes by the collyrium-gee; w
 <details><summary>सायण-टीका</summary>
 
 इमा नारीर् एतास् त्रियो ऽविधवा वैधव्य-रहिताः सु-पत्नीः शोभन-पति-युक्ताः सत्य आञ्जनेनाञ्जन-हेतुना सर्पिषा संमृशन्तां चक्षुषी संस्पृशन्तु। अनश्रवो ऽश्रु-रहिता अनमीवा रोग-रहिताः सु-शेवाः सुष्ठु सेवितुं योग्या जनयो जाया अग्र इतः परं योनिं स्व-स्थानम् आरोहन्तु प्राप्नुवन्तु।
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Let these women who are not widows, who have good husbands, enter (anointed) with unguent andbutter. Let women without tears, without sorrow, and decorated with jewels, first proceed to the house.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+These women here, non-widows with good husbands—let them, with  fresh butter as ointment, approach together.  
+Without tears, without afflictions, well-jeweled, let the wives first mount  the womb.
+</details>
+
+<details><summary>Griffith</summary>
+
+Let these unwidowed dames with noble husbands adorn themselves with fragrant balm and unguent.  
+     Decked with fair jewels, tearless, free from sorrow, first let the dames go up to where he lieth.
+</details>
+
+<details><summary>Macdonell</summary>
+
+These women here, non-widows, with good husbands, Let them provide themselves with fat and butter. Tearless and free from care, well-decked with jewels, Let first these wives ascend the place of mourning.
+</details>
+
+<details><summary>Geldner</summary>
+
+Diese Frauen, Nichtwitwen mit guten Gatten, sollen mit Butter als Augensalbe gesalbt sich niederlegen. Ohne Tränen, frei von Krankheit, mit schönen Kleinodien sollen die Frauen zuerst das Lager wieder besteigen.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+31. Let these women, not widows, well-spoused, touch themselves with  
+ointment, with butter; tearless, without disease, with good treasures  
+(*-rátna*), let the wives ascend first to the place of union (*yóni*).
+
+##### Notes
+This verse is repeated below, as xviii. 3. 57. It is RV. x. 18. 7, and  
+found also in TA. (vi. 10. 2). RV. has *viśantu*, and TA. *mṛśantām*,  
+for our *spṛśantām* in **b**, and TA. *suśévas* for *surátnās* in **c**;  
+RV. also combines *anaśrávo ‘nam-* in **c**. Ppp. reads *saṁ viśanta* in  
+**b**; and it adds another corresponding verse for the men: *ime vīrar  
+avidhavās sujānayā narā ”ñjanena sarpiṣā* etc. (**d**) *syonād yoner  
+adhi talpaṁ vṛheyuḥ* ⌊intending *ruheyuḥ*⌋. With our verse, in Kāuś. 72.  
+11, grass shoots dipped in butter are handed to the women; and 72. 12  
+appears to quote the Ppp. verse (the *pratīka* is given as *ime jīvā  
+avidhavāḥ sujāmaya*) to accompany a similar act to the men.  
+##### Translation
+57. Let these women, not widows, well-spoused, touch themselves with  
+ointment, with butter; tearless, without disease, with good treasures,  
+let the wives ascend first to the place of union.
+
+##### Notes
+This verse (= RV. x. 18. 7; TA. vi. 10. 2) was found above, as xii. 2.  
+31, where see: it is not used by Kāuś. in the book of funeral and  
+ancestral ceremonies.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Mit fettem Oel und Salben mögen kommen die Weiber hier, vermählt und nicht verwitwet, Die Stätte mögen sie zuerst beschreiten, die schöngeschmückten, ohne Leid und Thränen.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Эти жены, не вдовые, счастливые в браке,  
+Пусть натрутся маслом как притиранием!  
+Без слез, без болезней, в красивых драгоценностях  
+Пусть взойдут сначала женщины на (супружеское) ложе!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- पितृमेधः
+- सङ्कुसुको यामायनः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इमाः-अविधवाः-सुपत्नीः-नारीः-आञ्जनेन सर्पिषा संविशन्तु) ये जीवित पतिवाली सुशील नारियाँ भली प्रकार नेत्रमुखप्रक्षालन के कारण जल का सेवन करें (अनश्रवः-अनमीवाः सुरत्नाः-जनयः अग्रे योनिम्-आरोहन्तु) आँसू रहित हुई स्वस्थ युवतियाँ पूर्व से ही घर में आ विराजें ॥७॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  शव के साथ जानेवाली स्त्रियाँ जो पतिवाली और युवति हों, वे किसी जलाशय तक पहुँचकर वहाँ नेत्र मुख आदि धोकर पुनः आँसू रहित स्वस्थ हुई घर को वापिस चली आवें ॥७॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इमाः-अविधवाः-सुपत्नीः-नारीः-आञ्जनेन सर्पिषा संविशन्तु) इमाः सपतिकाः सुपत्न्यो नार्यः, ‘अत्र सर्वत्र विभक्तिव्यत्ययः’। समन्तादञ्जनेन नेत्रमुखप्रक्षालनहेतुना सर्पिषा ‘सर्पिरुदकं’ सङ्गृह्णन्तु। “सर्पिरुदकनाम” [नि०१।१२] ‘विभक्तिव्यत्ययः’ (अनश्रवः-अनमीवाः सुरत्नाः-जनयः-अग्रे योनिं-आरोहन्तु) अश्रुरहिताः-रोगरहिताः-स्वस्थाः सुरमणा जनयः-युवतयः पूर्वत एव योनिम्-गृहं, आरोहन्तु-अधितिष्ठन्तु ॥७॥
 </details>
 </details>
 </div>

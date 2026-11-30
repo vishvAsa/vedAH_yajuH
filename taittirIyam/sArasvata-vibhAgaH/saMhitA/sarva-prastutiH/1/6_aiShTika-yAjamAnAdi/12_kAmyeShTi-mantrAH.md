@@ -116,6 +116,12 @@ kévalaḥ ← kévala- (nominal stem)
 अ॒स्माक॑मस्तु॒ केव॑लः ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इन्द्रं॑ वो वि॒श्वत॒स्परि॒ हवा॑महे॒ जने॑भ्यः।  
+अ॒स्माक॑मस्तु॒ केव॑लः ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इन्द्र॑म् । वः॒ । वि॒श्वतः॑ । परि॑ । हवा॑महे । जने॑भ्यः ।  
@@ -125,6 +131,11 @@ kévalaḥ ← kévala- (nominal stem)
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 इन्द्र॑म् । वः॒ । वि॒श्वतः॑ । परीति॑ । हवा॑महे । जने॑भ्यः ॥ अ॒स्माक॑म् । अ॒स्तु॒ । केव॑लः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इन्द्र॑म्। वः॒। वि॒श्वतः॑। परि॑। हवा॑महे। जने॑भ्यः। अ॒स्माक॑म्। अ॒स्तु॒। केव॑लः। ३९.१।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -208,6 +219,36 @@ _________________________________
 यद्वा - **विश्वतो जनेभ्य** उपरिस्थितम् **इन्द्रं वो** युष्मदर्थं **हवामहे** । किमर्थम्? **अस्माकम्** एव **केवलो** ऽसाधारणो ऽस्तु साधको नान्येषामिति ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- मधुच्छन्दाः
+- गायत्री
+- सूक्त-३९
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमेश्वर की उपासना का उपदेश।  
+१०-२० परमेश्वर की उपासना का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे मनुष्यो !] (इन्द्रम्) इन्द्र [बड़े ऐश्वर्यवान् परमात्मा] को (वः) तुम्हारे लिये और (विश्वतः) सब (जनेभ्यः) प्राणियों के लिये (परि) सब प्रकार (हवामहे) हम बुलाते हैं। वह (अस्माकम्) हमारा (केवलः) सेवनीय (अस्तु) होवे ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  सब मनुष्य सर्वहितकारी जगदीश्वर की आज्ञा में रहकर आनन्द पावें ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   यह मन्त्र ऋग्वेद में है-१।७।१०, सामवेद-उ०८।१।२ और आगे है-अ०२०।७०।१६॥१−(इन्द्रम्) परमेश्वर्यवन्तं परमात्मानम् (वः) युष्मभ्यम् (विश्वतः) सर्वेभ्यः। सर्वेषां हिताय (परि) सर्वतः (हवामहे) आह्वयामः (जनेभ्यः) प्रादुर्भूतानां प्राणिनां हिताय (अस्माकम्) मनुष्याणाम् (अस्तु) (केवलः) केवृ सेवने-कलच्। सेवनीयः ॥  
+टिप्पणी:   यह मन्त्र आचुका है-अ० २०।३९।१ ॥  १६−अयं मन्त्रो व्याख्यातः-अ० २०।३९।१ ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -238,6 +279,18 @@ Be he ours only.
 <details><summary>Geldner</summary>
 
 Den Indra rufen wir für euch von allen Stämmen her; er soll uns alleine gehören.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Indra we call from all sides for you, away from [other] people;  
+may he be ours alone.
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+We call Indra to you from all sides, away from [other] people;  
+let him be solely ours.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -859,6 +912,12 @@ vr̥ṇe ← √vr̥- ~ vr̥̄- (root)
 इन्द्र॒ तानि॑ त॒ आ वृ॑णे ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इ॑न्द्रि॒याणि॑ शतक्रतो॒ या ते॒ जने॑षु प॒ञ्चसु॑।  
+इन्द्र॒ तानि॑ त॒ आ वृ॑णे ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इ॒न्द्रि॒याणि॑ । श॒त॒क्र॒तो॒ इति॑ शतऽक्रतो । या । ते॒ । जने॑षु । प॒ञ्चऽसु॑ ।  
@@ -868,6 +927,11 @@ vr̥ṇe ← √vr̥- ~ vr̥̄- (root)
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 इ॒न्द्रि॒याणि॑ । श॒त॒क्र॒तो॒ इति॑ शत-क्र॒तो॒ । या । ते॒ । जने॑षु । प॒ञ्चस्विति॑ प॒ञ्च-सु॒ ॥ इन्द्र॑ । तानि॑ । ते॒ । एति॑ । वृ॒णे॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इ॒न्द्रि॒याणि॑। श॒त॒क्र॒तो॒ इत‍ि॑ शतऽक्रतो। या। ते॒। जने॑षु। प॒ञ्चऽसु॑। इन्द्र॑। तानि॑। ते॒। आ। वृ॒णे॒। २०..२।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -961,6 +1025,36 @@ ___________________________________
 <details><summary>भट्टभास्कर-टीका</summary>
 
 हे इन्द्र शतक्रतो या यानि ते तवेन्द्रियाणि वीर्याणि पञ्चसु जनेषु निषादपञ्चमेषु ब्राह्मणादिषु देवमनुष्यपितृरक्षोगन्धर्वेषु वा त्वया दत्तानि तिष्ठन्ति । यद्वा - पञ्चसु जनेषु निमित्तभूतेषु पञ्चजनपरिपालनार्थानि यानि तव वीर्याणि त्वयि तिष्ठन्ति तान्यहमावृणे आभिमुख्येन याचे ते तवैव प्रसादान्मदभिमतान्यपि साधयन्त्विति प्रार्थये । त्वं च तथानुज्ञातुमर्हसि, यथाहं पशुमान्त्स्यामिति । यद्वा - मय्यपि तानि वीर्याणि सन्त्विति याचे, त्वं च तानि देहि । 'स एवास्मा इन्द्रियं पशून्प्र यच्छति पशुमानेव भवति' इति ब्राह्मणम् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- विश्वामित्रः
+- गायत्री
+- सूक्त-२०
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा और प्रजा के धर्म का उपदेश।  
+१-१० मनुष्य के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (शतक्रतो) हे सैकड़ों कर्मों वा बुद्धियोंवाले (इन्द्र) इन्द्र ! [बड़े ऐश्वर्यवाले राजन्] (या) जो (ते) तेरे (इन्द्रियाणि) इन्द्र [ऐश्वर्यवान्] के चिह्न धनादि (पञ्चसु जनेषु) पञ्च [मुख्य] लोगों में हैं। (ते) तेरे (तानि) उन [चिह्नों] को (आ) सब प्रकार (वृणे) मैं स्वीकार करता हूँ ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  बुद्धिमान् धार्मिक राजा बड़े-बड़े अधिकारियों का आदर करके प्रजा की रक्षा करे ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(इन्द्रियाणि) इन्द्रियं धननाम-निघ० २।१०। इन्द्रस्य परमैश्वर्यवतः पुरुषस्य लिङ्गानि धनादीनि (शतक्रतो) म० १ (या) यानि (ते) तव (जनेषु) पुरुषेषु (पञ्चसु) पचि व्यक्तीकरणे-कनिन्। प्रधानेषु (इन्द्रः) (तानि) लिङ्गानि (ते) तव (आ) समन्तात् (वृणे) स्वीकरोमि ॥  
+टिप्पणी:   ४-१०- एते मन्त्रा व्याख्याताः-अ० २।२०।१-७ ॥
 </details>
 
 <details><summary>Wilson</summary>
@@ -2047,6 +2141,12 @@ vā́ṇīḥ ← vā́ṇī- (nominal stem)
 इन्द्रं॒ वाणी॑रनूषत ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इन्द्र॒मिद्गा॒थिनो॑ बृ॒हदिन्द्र॑म॒र्केभि॑र॒र्किणः॑।  
+इन्द्रं॒ वाणी॑रनूषत ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इन्द्र॑म् । इत् । गा॒थिनः॑ । बृ॒हत् । इन्द्र॑म् । अ॒र्केभिः॑ । अ॒र्किणः॑ ।  
@@ -2056,6 +2156,11 @@ vā́ṇīḥ ← vā́ṇī- (nominal stem)
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 इन्द्र॑म् । इत् । गा॒थिनः॑ । बृ॒हत् । इन्द्र॑म् । अ॒र्केभिः॑ । अ॒र्किणः॑ ॥ इन्द्र॑म् । वाणीः॑ । अ॒नू॒ष॒त॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इन्द्र॑म्। इत्। गा॒थिनः॑। बृ॒हत्। इन्द्र॑म्। अ॒र्केभिः॑। अ॒र्किणः॑। इन्द्र॑म्। वाणीः॑। अ॒नू॒ष॒त॒। ३८.४।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -2180,6 +2285,37 @@ ______________________________________________
 हे इष्टके तथा-विधैन्द्र-रूपा त्वम् असि ।
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- मधुच्छन्दाः
+- गायत्री
+- सूक्त-३८
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा और प्रजा के कर्तव्य का उपदेश।  
+१-९ राजा और प्रजा के धर्म का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (गाथिनः) गानेवालों और (अर्किणः) विचार करनेवालों ने (अर्केभिः) पूजनीय विचारों से (इन्द्रम्) सूर्य [के समान प्रतापी], (इन्द्रम्) वायु [के समान फुरतीले] (इन्द्रम्) इन्द्र [बड़े ऐश्वर्यवाले राजा] को और (वाणीः) वाणियों [वेदवचनों] को (इत्) निश्चय करके (बृहत्) बड़े ढंग से (अनूषत) सराहा है ॥४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य सुनीतिज्ञ, प्रतापी, उद्योगी राजा के व्यवहारों और परमेश्वर की दी हुई वेदवाणी के गुणों को विचारकर सबके सुख के लिये यथावत् उपाय करें ॥४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   मन्त्र ४-६ ऋग्वेद में हैं-१।७।१-३, सामवेद-उ०२।१।८ और आगे हैं-अ०२०।४७।४-६ तथा ७०।७-९ और मन्त्र ४ सामवेद-पू०३।१।॥४−(इन्द्रम्) सूर्यमिव प्रतापिनम् (इत्) निश्चयेन (गाथिनः) उषिकुषिगर्त्तिभ्यस्थन्। उ०२।४। गायतेः-थन्प्रत्ययः, टाप्। व्रीह्यादिभ्यश्च। पा०।२।११६। गाथा-इनि। गानशीलाः (बृहत्) यथा भवति तथा। बृहद्भावेन (इन्द्रम्) वायुमिव शीघ्रगामिनम्। उद्योगिनम् (अर्केभिः) अ०३।३।२।पूजनीयविचारैः (अर्किणः) विचारवन्तः (इन्द्रम्) परमैश्वर्यन्तं राजानम् (वाणीः) वेदचतुष्टयीः (अनूषत) अ०२०।१७।१। स्तुतवन्तः ॥  
+टिप्पणी:   मन्त्र ४-६ आ चुके हैं-अ० २०।३८।४-६ और आगे हैं-२०।७०।७-९ ॥  ४-६-एते मन्त्रा व्याख्याताः-अ० २०।३८।४-६ ॥  
+टिप्पणी:   मन्त्र ७-९ आचुके हैं-अथ० २०।३८।४-६ तथा ४७।४-६ ॥  ७-९−एते मन्त्रा आगताः-अथ० २०।३८।४-६ तथा ४७।४-६ ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -2241,6 +2377,11 @@ the voices have sung in praise of Indra.
 <details><summary>Geldner</summary>
 
 Indra haben laut die Sänger, Indra mit Preisliedern die Preisenden Indra die Stimmen angerufen.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+इन्द्र॒मिद् गा॒थिनो॑ बृ॒हदिन्द्र॑म॒र्केभि॑र॒र्किणः॑ । इन्द्रं॒ वाणी॑रनूषत ॥४॥
 </details>
 
 <details><summary>Grassmann</summary>
@@ -3531,6 +3672,26 @@ urúm ← urú- (nominal stem)
 अपा॑नुदो॒ जन॑ममित्र॒यन्त॑मु॒रुं दे॒वेभ्यो॑ अकृणोरु लो॒कम् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इन्द्र॑ क्ष॒त्रम॒भि वा॒ममोजोऽजा॑यथा वृषभ चर्षणी॒नाम्।  
+अपा॑नुदो॒ जन॑ममित्रा॒यन्त॑मु॒रुं दे॒वेभ्यो॑ अकृणोरु लो॒कम् ॥
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+इ᳓न्द्र क्षत्र᳓मभि᳓ वाम᳓मो᳓जो᳓ऽजायथा वृषभ चर्षणीना᳓म्।  
+अ᳓पानुदो जन᳓ममित्रय᳓न्तमु᳓रुं देवे᳓भ्यो अकृणोरु लोक᳓म्
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+इन्द्र क्षत्रम् अभि वामम् ओजो  
+ऽजायथा वृषभ चर्षणीनाम् ।  
+अपानुदो जनम् अमित्रयन्तम्  
+उरुं देवेभ्यो अकृणोर् उलोकम् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इन्द्र॑ । क्ष॒त्रम् । अ॒भि । वा॒मम् । ओजः॑ । अजा॑यथाः । वृ॒ष॒भ॒ । च॒र्ष॒णी॒नाम् ।  
@@ -3541,6 +3702,11 @@ urúm ← urú- (nominal stem)
 
 इन्द्र॑ । क्ष॒त्रम् । अ॒भीति॑ । वा॒मम् । ओजः॑ । अजा॑यथाः । वृ॒ष॒भ॒ । च॒र्ष॒णी॒नाम् ॥   
 अपेति॑ । अ॒नु॒दः॒ । जन॑म् । अ॒मि॒त्र॒यन्त॒मित्य॑मित्र-यन्त॑म् । उ॒रुम् । दे॒वेभ्यः॑ । अ॒कृ॒णोः॒ । उ॒ । लो॒कम् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इन्द्र॑। क्ष॒त्रम्। अ॒भ‍ि। वा॒मम्। ओजः॑। अजा॑यथाः। वृ॒ष॒भः॒। च॒र्ष॒णी॒नाम्। अप॑। अ॒नु॒दः॒। जन॑म्। अ॒मि॒त्र॒ऽयन्त॑म्। उ॒रुम्। दे॒वेभ्यः॑। अ॒कृ॒णोः॒। ऊं॒ इति॑। लो॒कम्। ८९.२।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -3676,6 +3842,39 @@ _________
 इन्द्र क्षत्रमिति। हे इन्द्र वामं वननीयं क्षत्रं क्षताद्रक्षणमोजोऽस्मदीयं बलं चाभिलक्ष्याजायथा एतत्सर्वं संपादयितुं जातोऽसि। चर्षणीनां मनुष्याणां हे वृषभ कामानां वर्षकामित्रयन्तं शत्रुभावमिच्छन्तं जनमपानुदस्तिरस्कृतवानसि। देवेभ्यो हविष्प्रदानादिव्यवहारिभ्यो यजमानेभ्य उरुं विस्तीर्णं लोकं भोगस्थानमकृणोरु कृतवानेवासि।
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- भृगुः 
+- त्रिष्टुप्
+- क्षत्रभृदग्नि सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा के धर्म का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्र) हे परम ऐश्वर्यवाले राजन् ! (चर्षणीनाम् वृषभ) हे मनुष्यों में श्रेष्ठ ! (वामम्) उत्तम (क्षत्रम्) राज्य और (ओजः अभि) पराक्रम के लिये (अजायथाः) तू उत्पन्न हुआ है। तूने (अमित्रयन्तम्) अमित्र समान आचरणवाले (जनम्) लोगों को (अप अनुदः) हटा दिया है (उ) और (देवेभ्यः) विजय चाहनेवालों के लिये (उरुम्) विस्तीर्ण (लोकम्) स्थान (अकृणोः) किया है ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  राजा के पराक्रमी होने से सेनापति लोग और प्रजागण भी ओजस्वी होते हैं ॥२॥ यह मन्त्र ऋग्वेद में है−१०।१८०।३ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(इन्द्र) परमैश्वर्यवन् राजन् (क्षत्रम्) क्षतात् त्रायकं राज्यम् (अभि) अभिलक्ष्य (वामम्) प्रशस्यम्-निघ० ३।८। (ओजः) पराक्रमम् (अजायथाः) उत्पन्नोऽभवः (चर्षणीनाम्) मनुष्याणाम्-निघ० २।३। (अप अनुदः) अपागमयः (जनम्) लोकम् (अमित्रयन्तम्) उपमानादाचारे। पा० ३।१।१०। अमित्र-क्यच्, शतृ। नच्छन्दस्य पुत्रस्य। पा० ७।४।३५। इति ईत्वस्य आत्वस्य च निषेधः। सांहितिको दीर्घः। अमित्रः शत्रुः स इवाचरन्तम् (उरुम्) विस्तीर्णम् (देवेभ्यः) विजिगीषुभ्यः (अकृणोः) अकार्षीः (उ) समुच्चये (लोकम्) स्थानम् ॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[102_11]** So Brl u. L, desgl. D, ohne Acc. T6 वृषभश्चर्षणीना᳓म्; desgl. Ch, ohne Acc. (Thus Brl and L, likewise D, without accent T6 वृषभश्चर्षणीना᳓म्; likewise Ch, without accent)
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -3709,6 +3908,39 @@ And madest wide room for the gods.
 <details><summary>Geldner</summary>
 
 Indra, du wurdest zu guter Herrschaft und Stärke geboren, du Bulle der Völker. Du vertriebst das feindselige Volk und machtest für die Götter weiten Platz.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+2. O Indra, unto dominion, \[unto\] pleasant force, wast thou born, thou  
+bull of men (*carṣaṇí*); thou didst push away the inimical people; thou  
+didst make wide room for the gods.
+
+###### Notes
+This verse and the next are two verses, connected (but in inverted  
+order), in RV. (x. 180. 3, 2), found also in TS. i. 6. 12⁴. Both these  
+read in **c** *amitrayántam*, their only variant in this verse. In **d**  
+*carṣaṇīnā́m* is most naturally made dependent on *vṛṣabha*, although, as  
+such, it ought to be without accent; Henry takes it as governed by the  
+nouns in **a**. The verse (doubtless with vs. 3) is used by Kāuś. (17.  
+31) in the consecration of a king ⌊Weber, *Rājasūya*, p. 142⌋, and (140.  
+17) in the *indramahotsava*, with libation to Indra, and service of  
+Brahmans. ⌊RV.TS. accent *carṣaṇinā́m* and all of W's and SPP's mss. seem  
+to do so. Perhaps, in spite of W's version, we have no right to correct  
+our text by deleting the accent; but the accent can hardly be aught else  
+than an old blunder.⌋
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Thou, Indra, lord and leader of the people, wast born for lovely strength and high dominion. Thou dravest off the folk who were unfriendly, and madest for the Gods wide room and freedom.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Indra, for dominion, for desirable might were you born, O bull of the peoples!  
+You drove away the hostile folk; you made wide space for the gods.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -3776,37 +4008,121 @@ Zu grosser Macht und Herrschaft bist du, Indra, geboren als der Lebenden Gebiete
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/084_xatrabhRdagniH/03_mRgo_na.md">
+<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/180/02_mRgo_na.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-###### Translation
-3. Like a fearful wild beast, wandering, mountain-staying, from distant  
-distance may he come hither; sharpening, O Indra, \[thy\] missile (?  
-*sṛká*), \[thy\] keen rim, smite away the foes, push away the scorners.
-
-###### Notes
-The first half-verse was read above as 26. 2 **b, c**. The verse is RV.  
-x. 180. 2, TS. i. 6. 12⁴ (as noted under the preceding verse), and also  
-SV. ii. 1223, MS. iv. 12. 3, VS. xviii. 71; their only variant is at  
-*jagamyāt* in **b**, for which TS. has *jagāmā*, and all the rest  
-*jaganthā*. The comm. takes *sṛka* as an adj., = *saraṇaśīla*. ⌊Cf.  
-Knauer's *Index* to MGS., p. 153.⌋ ⌊For use by Kāuś., see under vs. 2.⌋  
-Vāit. (29. 5) uses the verse in the *agnicayana*, in the covering of the  
-first layers.
+- देवता - इन्द्रः
+- ऋषिः - जय ऐन्द्रः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Like a dread wild beast roaming on the mountain, may he. approach us from the farthest distance. Whetting thy bolt and thy sharp blade, O Indra, crush down our foes and scatter those who hate us.
+मृगो᳓ न᳓ भीमः᳓ कुचरो᳓ गिरिष्ठाः᳓  
+पराव᳓त आ᳓ जगन्था प᳓रस्याः  
+सृकं᳓ संशा᳓य पवि᳓म् इन्द्र तिग्मं᳓  
+वि᳓ श᳓त्रून् ताळ्हि वि᳓ मृ᳓धो नुदस्व
 </details>
 
-<details><summary>Keith</summary>
+<details><summary>Vedaweb annotation</summary>
 
-Like a dread beast, evil, roaming the mountains, He hath come from the furthest place [4];  
-Sharpening thy lance, thy sharp edge, O Indra,  
-Smite the foes, drive away the enemy.
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; repeated line  
+popular  
+popular  
+popular
+_________
+**Morph**  
+bhīmáḥ ← bhīmá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+giriṣṭhā́ḥ ← giriṣṭhā́- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+kucaráḥ ← kucará- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+mr̥gáḥ ← mr̥gá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ná ← ná (invariable)  
+{}
+
+ā́ ← ā́ (invariable)  
+{}
+
+jagantha ← √gam- (root)  
+{number:SG, person:2, mood:IND, tense:PRF, voice:ACT}
+
+párasyāḥ ← pára- (nominal stem)  
+{case:ABL, gender:F, number:SG}
+
+parāvátaḥ ← parāvát- (nominal stem)  
+{case:ABL, gender:F, number:SG}
+
+indra ← índra- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+pavím ← paví- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+saṁśā́ya ← √śā- ~ śī- (root)  
+{non-finite:CVB}
+
+sr̥kám ← sr̥ká- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+tigmám ← tigmá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+mŕ̥dhaḥ ← mŕ̥dh- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+nudasva ← √nud- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:MED}
+
+śátrūn ← śátru- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+tāḷhi ← √takṣ- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+ví ← ví (invariable)  
+{}
+
+ví ← ví (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+मृ॒गो न भी॒मः कु॑च॒रो गि॑रि॒ष्ठाः प॑रा॒वत॒ आ ज॑गन्था॒ पर॑स्याः ।  
+सृ॒कं सं॒शाय॑ प॒विमि॑न्द्र ति॒ग्मं वि शत्रू॑न्ताळ्हि॒ वि मृधो॑ नुदस्व ॥
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+मृ॒गो न भी॒मः कु॑च॒रो गि॑रि॒ष्ठाः प॑रा॒वत॒ऽआ ज॑गन्था॒ पर॑स्याः।  
+सृ॒कँ सँ॒शाय॑ प॒विमि॑न्द्र ति॒ग्मं वि शत्रू॑न् ताढि॒ वि मृधो॑ नुदस्व ॥७१ ॥
+</details>
+
+<details><summary>मूलम् - काण्वम्</summary>
+
+मृ॒गो न भी॒मः कु॑च॒रो गि॑रि॒ष्ठाः प॑रा॒वत॒ आज॑गन्था॒ पर॑स्याः । 
+सृ॒कँ सँ॒शाय॑ प॒विमि॑न्द्र ति॒ग्मं वि शत्रू॑न्ताळिह॒ वि मृधो॑ नुदस्व ॥४॥ ४०
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+मृगो᳓ न᳓ भीमः᳓ कुचरो᳓ गिरिष्ठाः᳓ पराव᳓त आ᳓जगन्था प᳓रस्याः।  
+सृकँ सँश᳓य पवि᳓मिन्द्र तिग्मं᳓ वि᳓ श᳓त्रून्ताढि वि᳓ मृ᳓धो नुदस्व
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -3829,7 +4145,48 @@ Smite the foes, drive away the enemy.
 वि शत्रून् ताढि वि मृधो नुदस्व ॥ +++(Bhatt. tāḍi)+++
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+मृ॒गः । न । भी॒मः । कु॒च॒रः । गि॒रि॒ऽस्थाः । प॒रा॒ऽवतः॑ । आ । ज॒ग॒न्थ॒ । पर॑स्याः ।  
+सृ॒कम् । स॒म्ऽशाय॑ । प॒विम् । इ॒न्द्र॒ । ति॒ग्मम् । वि । शत्रू॑न् । ता॒ळ्हि॒ । वि । मृधः॑ । नु॒द॒स्व॒ ॥
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+मृ॒गः। न। भी॒मः। कु॒च॒र इति॑ कुऽच॒रः। गि॒रि॒ष्ठाः। गि॒रि॒स्था इति॑ गिरि॒ऽस्थाः। प॒रा॒वतः॑। आ। ज॒ग॒न्थ॒। पर॑स्याः। सृ॒कम्। सँ॒शायेति॑ स॒म्ऽशाय॑। प॒विम्। इ॒न्द्र॒। ति॒ग्मम्। वि। शत्रू॑न्। ता॒ढि॒। वि॒। मृधः॑। नु॒द॒स्व॒। ७१।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+मृगः। न। भीमः। कुचरः। गिरिष्ठाः। गिर॒स्था इति॑ गऽस्थाः। प॒रा॒वत॒ इति॑ प॒रा॒ऽवतः॑। आ। ज॒ग॒न्य॒। पर॑स्याः। स॒कम्। स॒৺शायेति॑ स॒मा॒ऽशाय॑। प॒विम्। इ॒न्द्र॒। ति॒ग्मम्। वि। शत्रून्। ता॒ह॒। वि। मृ॒धः॑। नु॒द॒स्व॒। ४।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/19 व्यत्यस्त-स्वराः)</summary>
+
+(Non-differing pada-s from the almost identical VS-M-18.71)
+
+- मृगः᳓
+- न᳓
+- भीमः᳓
+- कुचरः᳓
+- गिरि-ष्ठाः᳓
+- परा-व᳓तः
+- आ᳓जगन्था (*MS*-1, *VS-K*-1)
+- प᳓रस्याः
+- सृकम् → **सृक᳓म्** (स्वर-लोपः, *MS*-1, *TS*-1, *RV*-1/2, *AV*-1, *VS-M*-1, *VS-K*-1)
+- सम्-श᳓य (ल्यप् लिति पा॰ ६.१.१९३, गतिकारकोपपदात् कृत् पा॰ ६.२.१३९, काठके सँश᳓य, ऋग्वेदे सम्-शा᳓य)
+- पवि᳓म्
+- इन्द्र
+- तिग्म᳓म्
+- वि᳓
+- श᳓त्रून्
+- ताढि
+- वि᳓ (*MS*-527, *TS*-379, *RV*-952, *TB*-188, *TK*-7, *AV*-458, *SB-M*-591, *SB-K*-637, *VS-M*-142, *VS-K*-127)
+- मृ᳓धः
+- नुदस्व
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 मृ॒गः। न। भी॒मः। कु॒च॒रः। गि॒रि॒ऽस्थाः। प॒रा॒ऽवतः॑। आ। ज॒ग॒म्या॒त्। पर॑स्याः। सृ॒कम्। स॒म्ऽशाय॑। प॒विम्। इ॒न्द्र॒। ति॒ग्मम्। वि। शत्रू॑न्। ता॒ढि॒। वि। मृधः॑। नु॒द॒स्व॒। ८९.३।
 </details>
@@ -3840,7 +4197,242 @@ Smite the foes, drive away the enemy.
 सृ॒कम् । सँ॒शायेति॑ सम्-शाय॑ । प॒विम् । इ॒न्द्र॒ । ति॒ग्मम् । वीति॑ । शत्रू॑न् । ता॒ढि॒ । वीति॑ । मृधः॑ । नु॒द॒स्व॒ ॥
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *mṛgo* ← *mṛgaḥ* ← *mṛga*
+- \[noun\], nominative, singular, masculine
+- “game; deer; animal; antelope; mṛga \[word\]; Mṛgaśiras.”
+
+_________
+
+- *na*
+- \[adverb\]
+- “not; like; no; na \[word\].”
+
+_________
+
+- *bhīmaḥ* ← *bhīma*
+- \[noun\], nominative, singular, masculine
+- “awful; amazing; terrific; enormous; bhīma \[word\]; fearful.”
+
+_________
+
+- *kucaro* ← *kucaraḥ* ← *kucara*
+- \[noun\], nominative, singular, masculine
+
+_________
+
+- *giriṣṭhāḥ* ← *giriṣṭhā*
+- \[noun\], nominative, singular, masculine
+
+_________
+
+- *parāvata* ← *parāvataḥ* ← *parāvat*
+- \[noun\], ablative, singular, feminine
+- “distance; distance; distance.”
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *jaganthā* ← *gam*
+- \[verb\], singular, Perfect indicative
+- “go; situate; enter (a state); travel; disappear; \[in\]; elapse;
+    leave; reach; vanish; love; walk; approach; issue; hop on; gasify;
+    get; come; die; drain; spread; transform; happen; discharge; ride;
+    to be located; run; detect; refer; go; shall; drive.”
+
+_________
+
+- *parasyāḥ* ← *para*
+- \[noun\], ablative, singular, feminine
+- “best; other; following; devoted(p); extreme; highest; otherwordly;
+    better; hostile; maximal; distant; another(a); para \[word\]; upper;
+    concluding; foreign; earlier; worse; longer; finest; excessive.”
+
+_________
+
+- *sṛkaṃ* ← *sṛkam* ← *sṛka*
+- \[noun\], accusative, singular, masculine
+
+_________
+
+- *saṃśāya* ← *saṃśā* ← *√śā*
+- \[verb noun\]
+- “sharpen.”
+
+_________
+
+- *pavim* ← *pavi*
+- \[noun\], accusative, singular, masculine
+- “vajra; tire; rim.”
+
+_________
+
+- *indra*
+- \[noun\], vocative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *tigmaṃ* ← *tigmam* ← *tigma*
+- \[noun\], accusative, singular, masculine
+- “sharp; pointed; fiery.”
+
+_________
+
+- *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *śatrūn* ← *śatru*
+- \[noun\], accusative, plural, masculine
+- “enemy; foe; enemy; Asura.”
+
+_________
+
+- *tāḍhi* ← *takṣ*
+- \[verb\], singular, Present imperative
+- “produce; shape; fashion; chisel; invent.”
+
+_________
+
+- *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *mṛdho* ← *mṛdhaḥ* ← *mṛdh*
+- \[noun\], accusative, plural, feminine
+- “enemy; adversary.”
+
+_________
+
+- *nudasva* ← *nud*
+- \[verb\], singular, Present imperative
+- “push; propel; expel; push; move.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+कुचरः- कष्टवनचरः। गिरिष्ठाः- पर्वतस्थः। भीमः- भयङ्करः। मृगः- सिंहः। न- इव। परस्याः  परावतः- परात्परान्नभसः। आ जगन्थ- आगच्छ। सृकम्- सरणशीलम्। तिग्मम्- तीक्ष्णम्।  पविम्- वज्रम्। संशाय- तीक्ष्णीकृत्य। शत्रून्- वृत्राणि। वि- विशेषेण। ताळ्हि- ताडय। मृधः-  स्पर्धमानान्। वि- विशेषेण। नुदस्व- तिरस्कुरु॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**कुचरः** कुत्सितचरणः **गिरिष्ठाः** पर्वतनिवासी **मृगो** **न** सिंह इव हे इन्द्र त्वं **भीमः** भयंकरोsसि । स त्वं **परस्याः** **परावतः** अतिशयेन दूरात् द्युलोकात **आ** **जगन्थ** आगच्छ । गमेश्छान्दसे लिट कादिनियमप्राप्तस्येटः  ‘ उपदेशेऽत्वत: ' ( पा. सू. ७.२.६२ ) इति प्रतिषेधः ॥ आगत्य  च **सृकं** सरणशीलं **तिग्मं** तीक्ष्णं **पविं** वज्रं **संशाय** सम्यक् तीक्ष्णीकृत्य **शत्रून्** अस्मदीयान् वैरिणो हे **इन्द्र** तेन वज्रेण **वि** **ताळिह** विशेषेण ताडय । विनाशयेत्यर्थः ॥  ‘ तड आघाते' । अस्माल्लोटि ण्यन्ताद्रूपमेतत् ॥ तथा **मृधः** संग्रामोद्युक्तान् युयुत्सूनन्यानपि **वि** **नुदस्व** विशेषेण तिरस्कुरु ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+मृगो न मृग इव।  
+मृगो व्याघ्रो वा सिंहो वा।  
+भीमो भीषणः कुचरः कुत्सित-चारी हिंस्रः प्राणि-वध-जीवनः।  
+गिरिष्ठाः पर्वताश्रयः स यथा कांश्चिद् दैत्य-प्राणि-विशेषान् हन्ति तैर् अनभिभूयमानः एवं त्वं परावतः दूर-प्रदेशाद् आहूयमानान् आजगन्थ आगच्छ।  
+आगत्य च शृणु यत् प्रार्थ्यसे ऽस्माभिः।  
+सृकं शरणं वज्रं संशाय।  
+‘शो तनूकरणे’ तीक्ष्णीकृत्य।  
+पविम् शत्रु-कायेषु गन्तारम् हे इन्द्र, तिग्मम् तेजनम् उत्साहवन्तम्।  
+ततो वि शत्रून् ताढि वि ताढि।  
+ताडयतेर् हिंसा-कर्मण एतद् रूपम्।  
+वि मृधो नुदस्व प्रेरयस्व मृधः संग्रामाद् अपुनर्-आगमनाय॥ ७१॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+जय-दृष्टा त्रिष्टुप् हे इन्द्र, परस्याः परावतो दूर-तराद् देशाद् आजगन्थ आगच्छ।  
+परावच्-छब्दो दूर-वचनः।  
+परस्या दूर-दिशो ऽपि परावतः दूर-देशाद् इत्य् अर्थः।  
+लोड्-अर्थे लिट्।  
+आगत्य च शत्रून् विताढि विशेषेण ताडय।  
+मृधः संग्रामांश् च विनुदस्व विशेषेण प्रेरय दूरी-कुरु।  
+किं कृत्वा।  
+पविं वज्रं संशाय तीक्ष्णी-कृत्य ‘शो तनू-करणे’ ल्यप्।  
+कीदृशं पविम्।  
+सृकम् सरति शत्रु-शरीरे गच्छतीति सृकः तम्।  
+तिग्मम् उत्साहवन्तम् ‘तिग्मं तेजतेर् उत्साह-कर्मणः’ (निरु॰ १०। ६) इति यास्कः।  
+क इव।  
+मृगो न मृग इव।  
+यथा मृगः सिंहो दूराद् एत्य प्राणिनं हन्ति।  
+कीदृशः।  
+भीमः भयं-करः।  
+कु-चरः कुत्सितं चरति गच्छति कु-चरः।  
+गिरि-ष्ठाः गिरौ तिष्ठति गिरि-ष्ठाः पर्वताश्रयः।  
+ताडयतिर् हिंसा-कर्मा तस्य हौ परे [[ऽछन्दस्युभयथा-’|‘छन्दस्य् उभयथा’]] [[(पा॰ ३॥ ४। ११७)|(पा॰ ३। ४। ११७)]] इत्य् आर्ध-धातुकत्वे णिचो लोपः हु-झल्भ्यो हेर् धिः ष्टुत्वम् ताढि॥ ७१॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+अथ चतुर्थः 'मृगो न भीमः कुचरो गिरिष्ठाः परावत [[भा|आ]] जगन्था परस्याः ।  
+[[सृक|सृकं]] [[सराय|संशाय]] पविम् इन्द्र [[तिग्म|तिग्मं]] वि शत्रून् [[ताव्हि|ताळ्हि]] वि मृधो नुदस्व' इति ।  
+मृगः 'न मृग इव भीमः भय-हेतुः व्याघ्रो वा सिंहो वा ।  
+भीमो भीषणः ।  
+कुचरः कुत्सिताचारी हिंस्रः प्राणि-वध-जीवनः ।  
+गिरिष्ठाः पर्वताश्रयः ।  
+स यथा कांश्चित् प्राणि-विशेषान् हन्ति [[तैश्वानभिभूयमानः|तैश् चानभिभूयमानः]], एवं त्वं 'परस्याः पृथिव्याः परा-वतः ।  
+परावत इति दूर-नाम ।  
+दूर-दूरतर-प्रदेशाद् आहूयमान इव आ 'जगन्थ आगच्छ ।  
+आगत्य च शृणु यत् प्रार्थ्यसे ऽस्माभिः ।  
+सृकं वज्रम् ।  
+सृकति हिनस्तीति सृकं हिंसा-साधनम् ।  
+संशाय ।  
+शो तनू-करणे ।  
+निशित-धारं कृत्वा ।  
+पविं शत-धारम् ।  
+तद् अपि तिग्मम् अतितीक्ष्णं वज्रं गृहीत्वा हे इन्द्र, शत्रून् वि [[ताहि|ताळ्हि]] ।  
+[[वघार्थो|वधार्थो]] ऽयं धातुः ।  
+विनाशय ।  
+हन लभ प्रतिष्ठायाम् इति वा ।  
+अप्रतिष्ठान् वा गच्छतु ।  
+प्रधान-भूतान् शत्रून् हत्वा अवशिष्टान् क्षीणान् मृधः रण-मण्डलात् वि नुदस्व प्रेरय अपुनर् आगमनाय ॥ ४ ॥
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+'वि न इन्द्र', 'मृगो न' - इति द्वे वि ( ? वै ) मृधेन्द्र-देवत्ये ।  
+[[अनुष्टुपत्रिष्टुभौ|अनुष्टुप्-त्रिष्टुभौ]] ।  
+व्यासो [[भारद्वाजच|भारद्वाजश् च]] क्रमेणानयोः ऋषी ।  
+[[आधो|आद्यो]] व्याख्यातः ॥  
+"मृगः न मृगः इव भीमः भय-हेतुः ।  
+व्याघ्रो वा सिंहो वा ।  
+भीमो भीषणः [[। । । । "|।]] "कुचरः कुत्सिताचारी हिंस्रः प्राणि-वध-जीवनः ।  
+गिरिष्ठाः पर्वताश्रयः ।  
+स यथा कांश्चित् प्राणि-विशेषान् [[इन्ति|हन्ति]] [[तैश्वानभिभूयमानः|तैश् चानभिभूयमानः]], एवं त्वं परस्याः पृथिव्याः परावतः ।  
+आगत्य [ परावत ] इति दूर-नाम ।  
+दूर-दूरतरात् देशात् आहूयमानः '[[आजगन्ध|आजगन्थ]] ।  
+च शृणु यत् प्रार्थ्यसे ऽस्माभिः ।  
+सृकं वज्रम् ।  
+सृकति हिनस्तीति सृकं हिंसा-साधनम् ।  
+"संशाय ।  
+शो तनू-करणे ।  
+निशित-धारं कृत्वा ।  
+तच् च [[पवि|पविं]] शत-धारम् ।  
+तद् अपि तिग्मम् अतितीक्ष्णं वज्रं गृहीत्वा हे इन्द्र, शत्रून् वि [[ताहि|ताळ्हि]] ।  
+[[वघार्थो|वधार्थो]] ऽयं धातुः ।  
+शत्रून् विनाशय ।  
+हन प्रतिष्ठायाम् ।  
+अप्रतिष्ठान् वा कुरु ।  
+प्रधान-भूतान् शत्रून् [[इत्वा|हत्वा]] अवशिष्टान् क्षीणान् मृधः रण-मण्डलात् [[नुदख|नुदस्व]] पुनर् अनागमनाय ॥ २७ - ३८ ॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[102_12]** T 6 गिरिष्ठः᳓
+
+- **[102_13]** T 6 आ᳓जगन्थः; Ch गन्ना
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - इन्द्रः
 - भृगुः 
@@ -3886,6 +4478,144 @@ Smite the foes, drive away the enemy.
 
 मृगो नेति।  
 हे इन्द्र भीमो भयंकरः कुचरः प्राणिभक्षणादिरूपकुत्सिताचरणशीलो गिरिष्ठाः पर्वतनिवासी मृगो न सिंहव्याघ्रादिमृग इव परस्याः परावतो महतो दूरादाजगामास्मद्विरोधिनं हन्तुमागतोऽसि। आजगन्थेति हि शाखान्तरे मध्यमपुरुषः पठितः। सृकं परशरीरादिषु सरणशीलं तिग्मं तीक्ष्णं पविं वज्रं संशाय सम्यक्तीक्ष्णं कृत्वा विशेषेण शत्रूंस्ताडय। मृधो योद्धॄञ्शत्रून्विशेषेण नुदस्व निराकुरु।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+राजपुरुषों को कैसा होना चाहिये, इस विषय का उपदेश अगले मन्त्र में किया है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (इन्द्र) सेनाओं के पति ! तू (कुचरः) कुटिल चाल चलता (गिरिष्ठाः) पर्वतों में रहता (भीमः) भयङ्कर (मृगः) सिंह के (न) समान (परावतः) दूरदेशस्थ शत्रुओं को (आ, जगन्थ) चारों ओर से घेरे (परस्याः) शत्रु की सेना पर (तिग्मम्) अति तीव्र (पविम्) दुष्टों को दण्ड से पवित्र करनेहारे (सृकम्) वज्र के तुल्य शस्त्र को (संशाय) सम्यक् तीव्र करके (शत्रून्) शत्रुओं को (वि, ताढि) ताड़ित कर और (मृधः) सङ्ग्रामों को (वि, नुदस्व) जीत कर अच्छे कर्मों में प्रेरित कर ॥७१ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो सेना के पुरुष सिंह के समान पराक्रम कर तीक्ष्ण शस्त्रों से शत्रुओं के सेनाङ्गों का छेदन कर सङ्ग्रामों को जीतते हैं, वे अतुल प्रशंसा को प्राप्त होते हैं, इतर क्षुद्राशय मनुष्य विजयसुख को प्राप्त कभी नहीं हो सकते ॥७१ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+राजजनैः कीदृशैर्भवितव्यमित्युपदिश्यते ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे इन्द्र ! त्वं कुचरो गिरिष्ठा भीमो मृगो न परावत आजगन्थ परस्यास्तिग्मं पविं सृकं संशाय शत्रून् विताढि मृधो विनुदस्व च ॥७१ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  ये सेनापुरुषाः सिंहवत् पराक्रम्य तीक्ष्णैः शस्त्रैः शत्रुसेनाङ्गानि छित्त्वा सङ्ग्रामान् विजयन्ते, तेऽतुलां प्रशंसां प्राप्नुवन्ति, नेतरे क्षुद्राशया भीरवः ॥७१ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  ज्या सेनेतील पुरुष सिंहाप्रमाणे पराक्रम करून तीक्ष्ण शस्रांनी शत्रूसेनेला नष्टभ्रष्ट करून लढाई जिंकतात ते अत्यंत प्रशंसा करण्यायोग्य असतात. इतर क्षुद्र माणसे कधीच विजय प्राप्त करू शकत नाहीत.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Terrible are you as a wandering lion who dwells in the mountains; come from a far-off, distant (world);having whetted your rapid and sharp bolt, destroy our enemies, **Indra**, put to flight our opponents.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+**Nirukta** 1.20:**kucaraḥ** = having a bad gait; cf. about **Viṣṇu** RV 1.154.2
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Like a fearsome wild beast, living in the mountains and roaming  
+wherever it wants, you have come here from the farther distance.  
+Having honed sharp your fang and your wheel-rim, Indra, carve apart  your rivals. Shove aside the scornful.
+</details>
+
+<details><summary>Griffith</summary>
+
+Like a dread wild beast roaming on the mountain thou hast approached us from the farthest distance.  
+     Whetting thy bold and thy sharp blade, O Indra, crush thou the foe and scatter those who hate us.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Like a terrible beast roaming at will, dwelling in the mountains, you have come from the furthest distance;  
+sharpening the tip, the sharp blade, O Indra, strike the enemies, drive away the adversaries!
+</details>
+
+<details><summary>Geldner</summary>
+
+Im Gebirge hausend wie das furchtbare umherschweifende wilde Tier, bist du aus fernster Ferne gekommen. Deinen Spieß schärfend, deine spitze Klinge, o Indra, enthaupte die Feinde, treibe die Verächter auseinander!
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+3. Like a fearful wild beast, wandering, mountain-staying, from distant  
+distance may he come hither; sharpening, O Indra, \[thy\] missile (?  
+*sṛká*), \[thy\] keen rim, smite away the foes, push away the scorners.
+
+###### Notes
+The first half-verse was read above as 26. 2 **b, c**. The verse is RV.  
+x. 180. 2, TS. i. 6. 12⁴ (as noted under the preceding verse), and also  
+SV. ii. 1223, MS. iv. 12. 3, VS. xviii. 71; their only variant is at  
+*jagamyāt* in **b**, for which TS. has *jagāmā*, and all the rest  
+*jaganthā*. The comm. takes *sṛka* as an adj., = *saraṇaśīla*. ⌊Cf.  
+Knauer's *Index* to MGS., p. 153.⌋ ⌊For use by Kāuś., see under vs. 2.⌋  
+Vāit. (29. 5) uses the verse in the *agnicayana*, in the covering of the  
+first layers.
+</details>
+
+<details><summary>Keith</summary>
+
+Like a dread beast, evil, roaming the mountains, He hath come from the furthest place [4];  
+Sharpening thy lance, thy sharp edge, O Indra,  
+Smite the foes, drive away the enemy.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Du bist aus weiter Ferne hergekommen, ein grimmer Leu, der durch die Berge hinstürmt, Den Blitzstrahl wetze, deine scharfe Klinge, zerschlag die Feinde, Indra, und zerstreu sie.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Страшный, как зверь, бродящий (неизвестно) где, живущий в горах,  
+Ты пришел из самой дальней дали.  
+Оттачивая лезвие, острый наконечник,  
+Обезглавь врагов, разгони противников!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- जयः
+- त्रिष्टुप्
+- धैवतः
+
+- इन्द्रो देवता
+- जय ऋषिः
+- आर्षी त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्र) हे राजन् ! तू (कुचरः) वक्र गति से चरणशील (गिरिष्ठाः) पर्वतस्थित (मृगः-न) सिंह के समान (भीमः) भयंकर(परस्याः) परदिशा से (परावतः) दूर देश से (आ जगन्थ) उपयुक्त हुआ आता है (सृकम्) सरणशील (तिग्मं पविम्)तीक्ष्ण वज्र को (संशाय) तीक्ष्ण करके (शत्रून् ताळ्हि) शत्रुओं को ताड़ (मृधः) संग्रामों को (वि नुदस्व) विक्षिप्त कर परास्त कर ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  राजा को शत्रुओं के लिए पर्वतीय सिंह की भाँति भयंकर होना चाहिये, संग्राम में किसी भी दिशा और किसी भी दूर देश से आकर फैलानेवाले तीक्ष्ण वज्र को शत्रुओं पर फैंके और संग्राम को विजय करना चाहिये ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्र) हे राजन् ! त्वम् (कुचरः गिरिष्ठाः-मृगः-न भीमः) कुत्सितचरो वक्रगत्या चरणशीलः पर्वतस्थायी सिंह इव भयङ्करः (परस्याः परावतः-आजगन्थ) परस्या दिशः दूरदेशादपि खलूपयुक्तः सन् आगच्छसि (सृकं तिग्मं पविं संशाय) सरणशीलं तीक्ष्णं वज्रम् “पविर्वज्रनाम” [निघ० २।२०] तीक्ष्णीकृत्य (शत्रून्ताळ्हि) शत्रून् ताडय (मृधः-वि नुदस्व) संग्रामान् “मृधः संग्रामनाम” [निघ० २।१७] विक्षिप ॥२॥
 </details>
 </details>
 

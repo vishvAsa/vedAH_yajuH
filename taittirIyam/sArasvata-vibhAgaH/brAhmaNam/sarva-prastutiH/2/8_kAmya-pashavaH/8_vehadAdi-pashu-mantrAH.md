@@ -1681,10 +1681,21 @@ vadanti ← √vadⁱ- (root)
 गुहा॒ त्रीणि॒ निहि॑ता॒ नेङ्ग॑यन्ति तु॒रीयं॑ वा॒चो म॑नु॒ष्या॑ वदन्ति ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+च॒त्वारि॒ वाक्परि॑मिता प॒दानि॒ तानि॑ विदुर्ब्राह्म॒णा ये म॑नी॒षिणः॑।  
+गुहा॒ त्रीणि॒ निहि॑ता॒ नेङ्ग॑यन्ति तु॒रीयं॑ वा॒चो म॑नु॒ष्या᳡ वदन्ति ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 च॒त्वारि॑ । वाक् । परि॑ऽमिता । प॒दानि॑ । तानि॑ । वि॒दुः॒ । ब्रा॒ह्म॒णाः । ये । म॒नी॒षिणः॑ ।  
 गुहा॑ । त्रीणि॑ । निऽहि॑ता । न । इ॒ङ्ग॒य॒न्ति॒ । तु॒रीय॑म् । वा॒चः । म॒नु॒ष्याः॑ । व॒द॒न्ति॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+च॒त्वारि॑। वाक्। परि॑ऽमिता। प॒दानि॑। तानि॑। वि॒दुः॒। ब्रा॒ह्म॒णाः। ये। म॒नी॒षिणः॑। गुहा॑। त्रीणि॑। निऽहि॑ता। न। इ॒ङ्ग॒य॒न्ति॒। तु॒रीय॑म्। वा॒चः। म॒नु॒ष्याः᳡। व॒द॒न्ति॒। १५.२७।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1839,6 +1850,34 @@ ______________
 इति । तस्माच्छरीरमध्ये गूढं पादत्रयं मनीषिण एव जानन्ति । मूढास्तुरीयमेव वदन्ति ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- गौः, विराट्, अध्यात्मम्
+- ब्रह्मा
+- भुरिक्त्रिष्टुप्
+- आत्मा सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+जीवात्मा और परमात्मा के लक्षणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वाक्=वाचः) वाणी के (चत्वारि) चार [परा, पश्यन्ती, मध्यमा और वैखरी रूप] (परिमिता) परिमाणयुक्त (पदानि) जानने योग्य पद हैं, (तानि) उनको (ब्राह्मणाः) वे ब्राह्मण [ब्रह्मज्ञानी] (विदुः) जानते हैं (ये) जो (मनीषिणः) मननशील हैं। (गुहा) गुहा [गुप्त स्थान] में (निहिता) रक्खे हुए (त्रीणि) तीन [परा, पश्यन्ती और मध्यमा रूप पद] (न) नहीं (ईङ्गयन्ति) चलते [निकलते] हैं, (मनुष्याः) मनुष्य [साधारण लोग] (वाचः) वाणी के (तुरीयम्) चौथे [वैखरी रूप पद] को (वदन्ति) बोलते हैं ॥२७॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  वाणी की चार अवस्थाएँ हैं−परा, पश्यन्ती, मध्यमा और वैखरी। १−नादरूपा मूल आधार नाभि से निकलती हुई परा वाक् है, २−वही हृदय में पहुँचती हुई पश्यन्ती वाक् है, ३−वही बुद्धि में पहुँचकर उच्चारण से पहिले मध्यमा वाक् है, इन तीनों को योगी ही समझते हैं, और ४−मुख में ठहरकर तालु ओष्ठ आदि के व्यापार से बाहिर निकली हुई वैखरी वाक् है, जिस को सब साधारण मनुष्य समझते हैं। विद्वान् लोग अवधारण शक्ति बढ़ाकर प्राणियों के भीतरी भावों को जानकर आनन्द पावें ॥२७॥ पदपाठ में (ईङ्गयन्ति) के स्थान पर [इङ्गयन्ति] है−ऋक्० १।१६४।४५। तथा निरुक्−१३।९ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २७−(चत्वारि) चतुर्विधानि परा पश्यन्ती मध्यमा वैखरीति। एकैव नादात्मिका वाक् मूलाधारनाभिप्रदेशाद् उदिता सती परेत्युच्यते, सैव हृदयगामिनी पश्यन्तीत्युच्यते, सैव बुद्धिं गता विवक्षां प्राप्ता मध्यमेत्युच्यते, यदा सैव मुखे स्थिता ताल्वोष्ठादिव्यापारेण बहिर्निर्गच्छति तदा वैखरीत्युच्यते। (वाक्) वाचः (परिमिता) परिमाणयुक्तानि (पदानि) वेदितुं योग्यानि प्रयोजनानि (तानि) (विदुः) जानन्ति। (ब्राह्मणाः) अ० २।६।३। ब्रह्मज्ञानिनः (ये) (मनीषिणः) अ० ३।५।६। मननशीलाः। मेधाविनः-निघ० ३।१५। (गुहा) गुहायाम्। गुप्तदेशे (त्रीणि) परापश्यन्तीमध्यमारूपाणि (निहिता) स्थापितानि (न) निषेधे (ईङ्गयन्ति) इङ्गयन्ति। चेष्टन्ते। प्रकाशन्ते (तुरीयम्) चतुर्थं पदम्। वैखरीरूपम् (वाचः) वाण्याः, (मनुष्याः) साधारणजनाः (वदन्ति) उच्चारयन्ति ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -1867,6 +1906,19 @@ Speech hath been measured out in four divisions, the Brahmans who have understan
 <details><summary>Geldner</summary>
 
 Auf vier Viertel ist die Sprache bemessen; die kennen die nachsinnenden Brahmanen. Die drei Viertel, die geheim gehalten werden, bringen sie nicht in Umlauf. Das vierte Viertel der Sprache reden die Menschen.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+27. Speech \[is\] four measured out quarters (*padá*); those are known  
+by Brahmans who are skilful; three, deposited in secret, they do not set  
+in motion (*in̄gay-*); a fourth of speech human beings speak.
+
+###### Notes
+This verse is found, without variant, in TB. (ii. 8. 8⁵) and śB. (iv. i.  
+3¹⁷), as well as in RV. ⌊vs. 45⌋. Our Bp.²D.Kp. read *ná: īn̄gayanti* in  
+**c**.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -4087,10 +4139,21 @@ uṣásaḥ ← uṣás- (nominal stem)
 प्र॒जाव॑तीः पुरु॒रूपा॑ इ॒ह स्यु॒रिन्द्रा॑य पू॒र्वीरु॒षसो॒ दुहा॑नाः ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+आ गावो॑ अग्मन्नु॒त भ॒द्रम॑क्र॒न्त्सीद॑न्तु गो॒ष्ठे र॒णय॑न्त्व॒स्मे।  
+प्र॒जाव॑तीः पुरु॒रूपा॑ इ॒ह स्यु॒रिन्द्रा॑य पू॒र्वीरु॒षसो॒ दुहा॑नाः ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 आ । गावः॑ । अ॒ग्म॒न् । उ॒त । भ॒द्रम् । अ॒क्र॒न् । सीद॑न्तु । गो॒ऽस्थे । र॒णय॑न्तु । अ॒स्मे इति॑ ।  
 प्र॒जाऽव॑तीः । पु॒रु॒ऽरूपाः॑ । इ॒ह । स्युः॒ । इन्द्रा॑य । पू॒र्वीः । उ॒षसः॑ । दुहा॑नाः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+आ। गावः॑। अ॒ग्म॒न्। उ॒त। भ॒द्रम्। अ॒क्र॒न्। सीद॑न्तु। गो॒ऽस्थे। र॒णय॑न्तु। अ॒स्मे इति॑। प्र॒जाऽव॑तीः। पु॒रु॒ऽरूषाः॑। इ॒ह। स्युः॒। इन्द्रा॑य। पू॒र्वीः। उ॒षसः॑। दुहा॑नाः। २१.१।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -4243,6 +4306,34 @@ _________
 या एता गावः सन्ति ता आग्मन् इहागच्छन्तु । उत अपिच भद्रं कल्याणं अक्रन् कुर्वन्तु । अस्मदीये गोष्ठे सीदन्तु तिष्ठन्तु । अस्मे अस्मान् रणयन्तु रमयन्तु । इह अस्मद्गृहे प्रजावतीः बहुवत्सोपेताः पुरुरूपाः श्वेतकृष्णादिरूपेण बहुरूपाः स्युः भवेयुः । उषसः उषःकालात् पूर्वीः पूर्वासु रात्रिष्विन्द्राय इन्द्रार्थं सान्नाय्यमाशिरं च दुहानास्तिष्ठन्तु ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- गोसमूहः
+- ब्रह्मा
+- त्रिष्टुप्
+- गोसमूह सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+विद्या के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (गावः) पाने वा स्तुति योग्य, विद्याएँ (आ अग्मन्) प्राप्त हुई हैं, (उत) और उन्होंने (भद्रम्) कल्याण (अक्रन्) किया है। वे (गोष्ठे) हमारी गोठ अर्थात् विद्यासमाज में (सीदन्तु) प्राप्त होवें और (अस्मे) हमें (रणयन्तु=रमयन्तु) सुख देवें। वे (इह) यहाँ समाज में (इन्द्राय) परम ऐश्वर्यवाले पुरुष के लिये (पूर्वीः) बहुत (उषसः) प्रभातवेलाओं तक (प्रजावतीः) उत्तम मनुष्योंवाली, (पुरुरूपाः) अनेक लक्षणवाली होकर (दुहानाः) [कामनाओं को] पूर्ण करती हुईं (स्युः) रहें ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  विद्याएँ परमेश्वर से आकर संसार को महा उपकारी हुई हैं। मनुष्य ईश्वरविद्या, शिल्पविद्या आदि अनेक विद्याओं को प्राप्त करें और (इन्द्र) महापुरुषार्थी प्रधान पुरुष के सहायक होकर बहुत काल तक सुख भोगें ॥१॥ यह सूक्त कुछ भेद से ऋग्वेद में है, म० ६ सू० २८ म० १-७। उस में सूक्त के भरद्वाज बार्हस्पत्य ऋषि हैं ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १−(गावः) गमेर्डोः। उ० २।६७। इति गम्लृ गतौ गाने वा-डो। गौरिति वाङ्नाम-निघ० १।११। प्रापणीया गानयोग्या वा वाचः। विद्याः (आ अग्मन्) मन्त्रे घसह्वर०। पा० २।४।८०। इति लुङि च्लेर्लुक्। अगमन् आगताः प्राप्ता अभवन् (उत) अपि च (भद्रम्) कल्याणम् (अक्रन्) पूर्ववत् लुङ्। अकार्षुः (सीदन्तु) षद्लृ गतौ। ताः प्राप्नुवन्तु (गोष्ठे) गावो वाचस्तिष्ठन्ति यत्र। विद्यासमाजे (रणयन्तु) रणाय रमणीयाय संग्रामाय-निरु० १०।४७। इति निर्देशात् मस्य णः। रमयन्तु सुखयन्तु (अस्मे) विभक्तेः शे। अस्मान् (प्रजावतीः) प्रजावत्यः। प्रशस्तजनवत्यः (पुरुरूपाः) बहुरूपाः। नानाविधाः (इह) अस्मिन् गोष्ठे (स्युः) भवेयुः (इन्द्राय) परमैश्वर्ययुक्ताय पुरुषाय (पूर्वीः) पुरु बहुनाम-निघ० ३।१। ततो ङीप्। पूर्वीः। बह्वीः (उषसः) कालाध्वनोरत्यन्तसंयोगे। पा० २।३।५। इति द्वितीया। उषः−कालोपलक्षितान् दिवसान्। सर्वकालम् (दुहानाः) दुह प्रपूरणे-शानच्। कामान् प्रपूरयन्त्यः ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -4272,6 +4363,21 @@ THE Kine have come and brought good fortune: let them rest in the cow-pen and be
 <details><summary>Geldner</summary>
 
 Die Kühe sind angekommen und haben Glück gebracht. Sie sollen sich im Kuhstall niederlegen und sich bei uns wohl fühlen. Reich an Nachkommenschaft mögen die Buntfarbigen hier sein und viele Morgen für Indra Milch geben.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+1. The kine have come, and have done what is excellent; let them stay  
+(*sad*) in the stall (*goṣṭhá*); let them take pleasure with us; may  
+they be rich in progeny here, many-formed, milking for Indra many dawns.
+
+###### Notes
+The other texts have no variants for this verse. The comm., after his  
+wont, turns the two aorists in **a** into imperatives; he renders  
+*raṇayantu* alternatively by *ramayantu* and *ramantām;* and he takes  
+"dawns" as equivalent to "days" (*divasān*). ⌊'Full many a morning  
+yielding milk for Indra.'⌋
 </details>
 
 <details><summary>Grassmann</summary>
@@ -4464,10 +4570,21 @@ ní ← ní (invariable)
 भूयो॑भूयो र॒यिमिद॑स्य व॒र्धय॒न्नभि॑न्ने खि॒ल्ये नि द॑धाति देव॒युम् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इन्द्रो॒ यज्व॑ने गृण॒ते च॒ शिक्ष॑त॒ उपेद्द॑दाति॒ न स्वं मु॑षायति।  
+भूयो॑भूयो र॒यिमिद॑स्य व॒र्धय॑न्नभि॒न्ने खि॒ल्ये नि द॑धाति देव॒युम् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इन्द्रः॑ । यज्व॑ने । पृ॒ण॒ते । च॒ । शि॒क्ष॒ति॒ । उप॑ । इत् । द॒दा॒ति॒ । न । स्वम् । मु॒षा॒य॒ति॒ ।  
 भूयः॑ऽभूयः । र॒यिम् । इत् । अ॒स्य॒ । व॒र्धय॑न् । अभि॑न्ने । खि॒ल्ये । नि । द॒धा॒ति॒ । दे॒व॒ऽयुम् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इन्द्रः॑। यज्व॑ने। गृ॒ण॒ते। च॒। शिक्ष॑ते। उप॑। इत्। द॒दा॒ति॒। न। स्वम्। मु॒षा॒य॒ति॒। भूयः॑ऽभूयः। र॒यिम्। इत्। अ॒स्य॒। व॒र्धय॑न्। अ॒भि॒न्ने। खि॒ल्ये। नि। द॒धा॒ति॒। दे॒व॒ऽयुम्। २१.२।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -4629,6 +4746,34 @@ _________
 अस्य यजमानस्य **भूयो भूयः** पौनःपुन्येन **रयिमित्** धनमेव **वर्धयन् देवयुं** देवानात्मन इच्छन्तं यजमानं **अभिन्ने** स्वनिवासस्थाने भेदरहिते **खिल्ये** खिलीभूते यागरहितैरगम्ये निदधाति स्थापयति । स्यकीयलोक एव तं गमयतीत्यर्थः ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- गोसमूहः
+- ब्रह्मा
+- जगती
+- गोसमूह सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+विद्या के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्रः) बड़े ऐश्वर्यवाला राजा (यज्वने) यज्ञ करनेवाले (च) और (गृणते) उपदेशक पुरुष को (शिक्षते) शिक्षा देता है, और (उप=उपेत्य) आदर करके (स्वम्) धन (ददाति) देता है, और (न) न (मुषायति) चुराता है, और (देवयुम्) दिव्य गुण वा विद्वानों के प्राप्त करानेवाले (रयिम्) धन को (भूयोभूयः) अधिक-अधिक (इत्) ही (वर्धयन्) बढ़ाता हुआ (अस्य) इस संसार के (अभिन्ने) अटूट (खिल्ये) कण-कण प्राप्ति के लाभ में (निदधाति) निधिरूप से रखता है ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  प्रतापी राजा स्वार्थ छोड़कर विद्यादानादि में धन को व्यय करता है, विद्याबल से धन बढ़ाता हुआ संसार को बहुत लाभ पहुँचाता है ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(इन्द्रः) राजा (यज्वने) सुयजोर्ङ्वनिप्। पा० ३।२।१०३। इति यज देवपूजासङ्गतिकरणदानेषु-ङ्वनिप्। यज्ञकर्त्रे (गृणते) गॄ शब्दे-शतृ। उपदेशकाय जनाय (च) (शिक्षते) उपदिशति (उप) उपेत्य (इत्) अवधारणे (ददाति) सुपात्राय प्रयच्छति (न) निषेधे (स्वम्) धनम् (मुषायति) छन्दसि शायजपि। पा० ३।१।८४। इति मुष स्तेये श्नः शायच्। मुष्णाति, चोरयति (भूयोभूयो) बहुतरम् (रयिम्) धनम्, (इत्) (अस्य) संसारस्य (वर्धयन्) समर्धयन् (अभिन्ने) अच्छिन्ने। निरुपद्रवे (खिल्ये) खिल कणश आदाने-क। ततो यत्। कणश आदानस्थाने, अप्रहते देशे भवे सुरक्षिते लाभे (निदधाति) निधिरूपेण स्थापयति (देवयुम्) मृगय्वादयश्च। उ० १।३७। इति देव+या प्रापणे-कु। देवानां दिव्यगुणानां विदुषां वा प्रापकम् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -4664,6 +4809,25 @@ Indra aids him who offers sacrifice and gifts: he takes not what is his, and giv
 <details><summary>Geldner</summary>
 
 Indra will dem, der opfert und schenkt, nützlich sein; er gibt ihm noch dazu, aber raubt nicht seine Habe. Immer mehr seinen Reichtum vergrößernd setzt er den Gottergebenen in ein ungeteiltes Brachland.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+2. To the sacrificer and singer, to the helpful one (?), Indra verily  
+gives further, steals not what is his; increasing more and more the  
+wealth of him, he sets the godly man (*devayú*) in an undivided domain  
+(? *khilyá*).
+
+###### Notes
+The other texts have in **a** the decidedly better reading *pṛṇaté ca  
+śikṣati* of which ours is simply a corruption; the comm., heedless of  
+the accent, takes our *śíkṣate* as a verb (= *gāḥ prayacchati*). In  
+**d** they have the better accent *ábhinne;* and TB. reads *khillé;*  
+most of our mss. could be better understood as *khilpé* than as  
+*khilyé;* the comm. defines *khila* as *aprahataṁ sthānam*, and *khilya*  
+as *tatrabhava;* R. conjectures "stonewall" for *khilya*. All our mss.,  
+and part of SPP's, read *mukhāyati* in **b**.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -4869,10 +5033,21 @@ tā́bhiḥ ← sá- ~ tá- (pronoun)
 ज्योगित्ताभि॑स्सचते॒ गोप॑तिस्स॒ह ।
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+न ता न॑शन्ति॒ न द॑भाति॒ तस्क॑रो॒ नासा॑मामि॒त्रो व्य॒थिरा द॑धर्षति।  
+दे॒वांश्च॒ याभि॒र्यज॑ते॒ ददा॑ति च॒ ज्योगित्ताभिः॑ सचते॒ गोप॑तिः स॒ह ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 न । ताः । न॒श॒न्ति॒ । न । द॒भा॒ति॒ । तस्क॑रः । न । आ॒सा॒म् । आ॒मि॒त्रः । व्यथिः॑ । आ । द॒ध॒र्ष॒ति॒ ।  
 दे॒वान् । च॒ । याभिः॑ । यज॑ते । ददा॑ति । च॒ । ज्योक् । इत् । ताभिः॑ । स॒च॒ते॒ । गोऽप॑तिः । स॒ह ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+न। ताः। न॒श॒न्ति॒। न। द॒भा॒ति॒। तस्क॑रः। न। आ॒सा॒म्। आ॒मि॒त्रः। व्य॒थिः। आ। द॒ध॒र्ष॒ति॒। दे॒वान्। च॒। याभिः॑। यज॑ते। ददा॑ति। च॒। ज्योक्। इत्। ताभिः॑। स॒च॒ते॒। गोऽप॑तिः। स॒ह। २१.३।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -5061,6 +5236,34 @@ _________
 'न ता अर्वा रेणुककाटोः' इति चतुर्थी । एतच्चोभयम् 'उत नः प्रिया' इत्यत्र व्याख्यातम् ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- गोसमूहः
+- ब्रह्मा
+- त्रिष्टुप्
+- गोसमूह सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+विद्या के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (ताः) वे [विद्यायें] (न) नहीं (नशन्ति) नष्ट होती हैं, (न) न [उन्हें] (तस्करः) चोर (दभाति) ठगता है, (न) न (आमित्रः) पीड़ा देनेवाला (व्यथिः) व्यथाकारी शत्रु (आसाम्) इनकी (आ दधर्षति) हंसी उड़ाता है। (च) और (गोपतिः) विद्याओं का स्वामी, वाचस्पति (याभिः) जिन [विद्याओं] से (देवान्) दिव्य गुणों को (यजते) पूजता (च) और (ददाति) देता है, (ताभिः सह) उन [विद्याओं] के साथ (ज्योक् इत्) बहुत ही काल तक वह (सचते) मिला रहता है ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  विद्या अक्षय कोश है। जो मनुष्य विद्याओं को सत्कारपूर्वक ग्रहण करके संसार में फैलाता है। वह यशस्वी होकर सदा आनन्द भोगता है ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(न) नहि (ताः) गावः। विद्याः (नशन्ति) णश अदर्शने, श्यनः शप्। नश्यन्ति (दभाति) दम्भु दम्भे=वञ्चने, छान्दसं रूपम्। दम्भयति दभ्नोति वञ्चति ताः तस्करः अ० ४।३।२। उपतापकरः। चोरः (आसाम्) गवाम्। विद्यानाम् (आमित्रः) अमेर्द्विषति चित्। उ० ४।१७४। इति आङ्+अम पीडने-इत्रच्। आ समन्ताद् आमयति पीडयतीति सः। शत्रुः (व्यथिः) सर्वधातुभ्य इन्। उ० ४।११८। इति व्यथ भयसंचलनयोः-इन्। व्यथाजनको दुष्टः (आ दधर्षति) धृष प्रहसने। आधर्षति आधर्षणं प्रहसनं तिरस्कारं करोति (देवान्) दिव्यगुणान् (च) (याभिः) गोभिः। विद्याभिः (यजते) पूजयति (ददाति) प्रयच्छति (च) (ज्योक्) निरन्तरम् (इत्) (ताभिः) गोभिः। विद्याभिः (सचते) समवैति (गोपतिः) गवां विद्यानां स्वामी। वाचस्पतिः (सह) सहितः ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -5096,6 +5299,31 @@ These are ne'er lost, no robber ever injures them: no evil-minded foe attempts t
 <details><summary>Geldner</summary>
 
 Nicht sollen sie verloren gehen, kein Räuber soll sie überrumpeln, kein Feindseliger soll es wagen sie den falschen Weg zu führen. Wer mit ihnen den Göttern opfert und den Sängern schenkt, der bleibt als ihr Besitzer recht lange mit ihnen zusammen.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+3. They shall not be lost; no thief shall harm \[them\]; no hostile  
+\[person\] shall dare attack their track (?); with whom he both  
+sacrifices to the gods and gives, long verily with them does the  
+kine-lord go in company.
+
+###### Notes
+Both the other texts\* accent *vyáthis* in **b**, as does one of our  
+mss. (O.), and one of SPP's. Before this word TB. has *nāí ’nā amitró*.  
+The comm. explains *vyathis* as *vyathājanakam āyudham*. The pāda is  
+very obscure as it stands. ⌊An earlier draft of the translator's ms.  
+reads: "*Naśanti*, by its association, and its difference from  
+*naśyanti*, must be meant as subjunctive (aor.), notwithstanding its  
+ending." I am tempted to suggest *ná tā́ naśan; tā́* (acc. pl. fem.) *ná  
+dabhāti táskaras.*—BR., vi. 1438, take *vyáthis* as 'unbemerkt von,'  
+with genitive, *āsām*. But see Geldner's discussion of the combinations  
+of *vyáthis* with *ā-dhṛṣ*, *Ved. Stud.* ii. 29.—Note that TB's *ămitró*  
+(both ed's read so in the text and both have *ă-* in the comm.) is  
+neither *amítro* nor *āmitró*. \*⌊In TB., the *pratīkas* of vss. 3 and 4  
+stand in RV. order at ii. 8. 8¹¹; but the vss. are given in full at ii.  
+4. 6⁹.⌋
 </details>
 
 <details><summary>Grassmann</summary>
@@ -5276,10 +5504,21 @@ yájvanaḥ ← yájvan- (nominal stem)
 उ॒रु॒गा॒यमभ॑यं॒ तस्य॒ ता अनु॒ गावो॒ मर्त॑स्य॒ वि च॑रन्ति॒ यज्व॑नः ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+न ता अर्वा॑ रे॒णुक॑काटोऽश्नुते॒ न सं॑स्कृत॒त्रमुप॑ यन्ति॒ ता अ॒भि।  
+उ॑रुगा॒यमभ॑यं॒ तस्य॒ ता अनु॒ गावो॒ मर्त॑स्य॒ वि च॑रन्ति॒ यज्व॑नः ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 न । ताः । अर्वा॑ । रे॒णुऽक॑काटः । अ॒श्नु॒ते॒ । न । सं॒स्कृ॒त॒ऽत्रम् । उप॑ । य॒न्ति॒ । ताः । अ॒भि ।  
 उ॒रु॒ऽगा॒यम् । अभ॑यम् । तस्य॑ । ताः । अनु॑ । गावः॑ । मर्त॑स्य । वि । च॒र॒न्ति॒ । यज्व॑नः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+न। ताः। अर्वा॑। रे॒णुक॑ऽकाटः। अ॒श्नु॒ते॒। न। सं॒स्कृ॒त॒त्रम्। उप॑। य॒न्ति॒। ताः। अ॒भि। उ॒रु॒ऽगा॒यम्। अभ॑यम्। तस्य॑। ताः। अनु॑। गावः॑। मर्त॑स्य। वि। च॒र॒न्ति॒। यज्व॑नः। २१.४।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -5449,6 +5688,34 @@ ___________________
 - **[198_5]** D मर्त्यस्य
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- गोसमूहः
+- ब्रह्मा
+- जगती
+- गोसमूह सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+विद्या के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (न) न तो (अर्वा) घोड़े के समान विषयासक्त, अथवा हिंसक पुरुष, और (न) न (रेणुककाटः) धूलि के कुएँ के समान गिर जानेवाला मनुष्य (ताः) जन [विद्याओं] को (अश्नुते) पाता है। (ताः) वे विद्याएँ (संस्कृतत्रम्) संस्कृत [शुद्ध] विद्याओं के रक्षक जन को (अभि) सब ओर से (उप यन्ति) आती हैं। (ताः गावः) वे विद्याएँ (तस्य) उस (यज्वनः) देवताओं के पूजनेवाले (मर्त्तस्य) मनुष्य के (उरुगायम्) बड़े प्रशंसनीय (अभयम्) निर्भय राज्य में (अनु) अनुकूलता से (विचरन्ति) विचरती हैं ॥४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  विषयी, अदृढ़स्वभाव, दुष्ट जन विद्या के उत्तम फल को नहीं पा सकते हैं। जितेन्द्रिय, विद्वानों के सत्कार करनेवाले राजा सुरक्षित राज्य में अनेक उत्तम विद्याएँ उन्नति को प्राप्त होती हैं ॥४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ४−(न) निषेधे (ताः) गाः। वाचः। विद्याः (अर्वा) अवद्यावमाधमार्वरेफाः कुत्सिते। उ० ५।५४। इति ऋ गतौ हिंसायां च-वन्। अर्वा, अश्वनाम-निघ० १।१४। अर्वेरणवान्-निरु० १०।३१। निकृष्टप्रतिकृष्टार्वरेफ०। इत्यमरः−२१।५४। ऋच्छति मार्गम्, ऋणोत्यन्यान्। अश्व इव विषयासक्तो हिंसको वा कुत्सितः पुरुषः (रेणुककाटः) रेणु+क+काटः। अजिवृरीभ्यो निच्च। उ० ३।३८। इति री गतिरेषणयोः-नु। इति रेणुः। कटे वर्षावरणयोः-घञ्। कस्य जलस्य काटो वर्षणं सेचनं यस्मात् स ककाटः कूपः। धूलिकूप इव पतनस्वभावः (अश्नुते) प्राप्नोति (संस्कृतत्रम्) संस्कृत+त्रैङ् रक्षणे-क। संस्कृतानां देववाणीनां शोभनविद्यानां रक्षकम् (उपयन्ति) आगच्छन्ति प्राप्नुवन्ति (अभि) आभिमुख्येन (उरुगावम्) अ० २।१२।१। बहुप्रशंसनीयम् (अभयम्) निर्भयं राज्यम् (तस्य) विद्यारक्षकस्य (ताः) (अनु) अनुकूलतया (गावः) विद्याः (मर्तस्य) हसिमृग्रिण्०। उ० ३।८६। इति मृङ् प्राणत्यागे-तन्। मारयति दोषान् स मर्तः। मनुष्यस्य (विचरन्ति) विविधं गच्छन्ति (यज्वनः) म० २। याजकस्य। देवपूजकस्य ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -5498,6 +5765,28 @@ following the far-striding, fearless [path] of that mortal who sacrifices, the c
 <details><summary>Geldner</summary>
 
 Nicht holt sie das Streitroß mit staubbedecktem Nacken ein, nicht kommen sie zur Schlachtbank. Die Kühe des opfernden Sterblichen weiden auf gefahrloser weiter Trift.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+4. No dust-raising horseman (? *árvan*) reaches them; not unto the  
+slaughter-house (?) do they go; those kine of that sacrificing mortal  
+roam over wide-going fearlessness.
+
+###### Notes
+RV. differs only by retaining the *a* of *aśnute* in **a**, as do one or  
+two of our mss. (O.K.) and half of SPP's; and its *pada*-text divides  
+*saṁskṛta॰tra* in **b**, while the AV. *pada*-mss. (except our Op.)  
+leave the word undivided (by an oversight, the AV. *Index Verborum*  
+gives the RV. form). The comm. explains *arvā* by *hiṅsako vyāghrādiḥ*,  
+and *-kakāṭa* by *udbhedaka;* also *saṁskṛtatra* by *māṅsapācaka*  
+(because *viśasitaṁ trāyate pālayati*), quoting from an unknown source  
+the line *saṁskṛtaḥ syād viśasitaḥ saṁskṛtatraś ca pācakaḥ*. The comment  
+to Prāt. ⌊iv. 58⌋ makes the word come from the root *kṛ*. TB. ⌊also  
+retains the *a* of *aśnute* and it⌋ has in **d** *mártyasya*. In our  
+printed text, the upper accent-mark in *reṇúkakāṭo* is over the wrong  
+*k*.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -5703,10 +5992,21 @@ mánasā ← mánas- (nominal stem)
 इमा᳓ या गा᳓वस्स᳓ जनास इ᳓न्द्र इच्छा᳓मी᳓द्धृदा᳓ म᳓नसा चिदि᳓न्द्रम्
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+गावो॒ भगो॒ गाव॒ इन्द्रो॑ म इछा॒द्गावः॒ सोम॑स्य प्रथ॒मस्य॑ भ॒क्षः।  
+इ॒मा या गावः॒ स ज॑नास॒ इन्द्र॑ इ॒च्छामि॑ हृ॒दा मन॑सा चि॒दिन्द्र॑म् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 गावः॑ । भगः॑ । गावः॑ । इन्द्रः॑ । मे॒ । अ॒च्छा॒न् । गावः॑ । सोम॑स्य । प्र॒थ॒मस्य॑ । भ॒क्षः ।  
 इ॒माः । याः । गावः॑ । सः । ज॒ना॒सः॒ । इन्द्रः॑ । इ॒च्छामि॑ । इत् । हृ॒दा । मन॑सा । चि॒त् । इन्द्र॑म् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+गावः॑। भगः॑। गावः॑। ‍ इन्द्रः॑। मे॒। इ॒च्छा॒त्। गावः॑। सोम॑स्य। प्र॒थ॒मस्य॑। भ॒क्षः। इ॒माः। याः। गावः॑। सः। ज॒ना॒सः॒। इन्द्रः॑। इ॒च्छामि॑। हृ॒दा। मन॑सा। चि॒त्। इन्द्र॑म्। २१.५।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -5886,6 +6186,34 @@ _________
 - **[198_4]** Brl und T1 म (Brl and T1 म)
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- गोसमूहः
+- ब्रह्मा
+- त्रिष्टुप्
+- गोसमूह सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+विद्या के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (गावः) विद्याएँ ही (भगः) धन हैं, (गावः) विद्याएँ (इन्द्रः) परम ऐश्वर्य हैं, (गावः) विद्याएँ (प्रथमस्य) अति श्रेष्ठ (सोमस्य) सोमरस अर्थात् अमृत वा मोक्ष का (भक्षः) सेवन हैं, [इति] (मे इच्छात्) [यह] मेरी इच्छा हो। (जनासः) हे मनुष्यो ! (इमाः) ये (याः) जो (गावः) विद्याएँ हैं, (सः) सो ही (इन्द्रः) परम ऐश्वर्य हैं। (इन्द्रम्) परम ऐश्वर्य की (चित्) ही (हृदा) हृदय अर्थात् आत्मा और (मनसा) विज्ञान के साथ (इच्छामि) मैं चाह करता हूँ ॥५॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य विद्याओं को धन, ऐश्वर्य और मोक्ष का मुख्य साधन जानकर पूर्ण श्रद्धा से प्राप्त करें ॥५॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ५−(गावः) वाचः। विद्याः (भगः) भजनीयं धनम्-निघ० २।१०। (इन्द्रः) परमैश्वर्यं सन्ति (मे) मम (इच्छात्) इषु इच्छायां लेटि आडागमः। इच्छा भवेत्-इति (सोमस्य) ऐश्वर्यवतो अमृतस्य मोक्षस्य (प्रथमस्य) अतिश्रेष्ठस्य (भक्षः) वृतॄवदिवचि०। उ० ३।६२। इति भज सेवने-स। सेवनम्। भोगः (इमाः) (याः) (वाचः) (सः) स एव (इन्द्रः) ऐश्वर्यम् (जनासः) हे जनाः। विद्वांसः (इच्छामि) अहं कामये (हृदा) हृदयेन। आत्मना (मनसा) विज्ञानेन (चित्) अपि। एव (इन्द्रम्) विद्यारूपम् ऐश्वर्यम् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -5927,6 +6255,22 @@ These cows are Indra, O people! With heart, with mind indeed, do I desire Indra.
 <details><summary>Geldner</summary>
 
 Diese Kühe sind mir wie Bhaga, die Kühe wie Indra erschienen, die Kühe wie ein Trunk frischen Soma´s. Diese Kühe, die sind Indra, ihr Leute. Mit Herzen und Gedanken habe ich nach Indra Verlangen.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+5. The kine \[are\] Bhaga; Indra has seemed to me the kine; the kine  
+\[are\] the draught of first soma; these kine—that, O people, \[is\]  
+Indra; with whatever heart \[and\] mind I seek Indra.
+
+###### Notes
+The translation implies in **a** the RV. reading *achān*, of which our  
+*ichāt* seems merely an unintelligent and unintelligible corruption; TB.  
+has instead *acchāt*, and our O.K. give the same. Both the other texts  
+add *íd* after *ichā́mi* in **d**. The comm. translates in **a** "may  
+Indra desire that there be kine for me." ⌊The latter part of **c** is of  
+course the well-known refrain of RV. ii. 12.⌋
 </details>
 
 <details><summary>Grassmann</summary>
@@ -6098,10 +6442,21 @@ váyaḥ ← váyas- 2 (nominal stem)
 भ॒द्रं गृ॒हं कृ॑णुथ भद्रवाचो बृ॒हद्वो॒ वय॑ उच्यते स॒भासु॑ ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+यू॒यं गा॑वो मेदयथा कृ॒शं चि॑दश्री॒रं चि॑त्कृणुथा सु॒प्रती॑कम्।  
+भ॒द्रं गृ॒हं कृ॑णुथ भद्रवाचो बृ॒हद्वो॒ वय॑ उच्यते स॒भासु॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 यू॒यम् । गा॒वः॒ । मे॒द॒य॒थ॒ । कृ॒शम् । चि॒त् । अ॒श्री॒रम् । चि॒त् । कृ॒णु॒थ॒ । सु॒ऽप्रती॑कम् ।  
 भ॒द्रम् । गृ॒हम् । कृ॒णु॒थ॒ । भ॒द्र॒ऽवा॒चः॒ । बृ॒हत् । वः॒ । वयः॑ । उ॒च्य॒ते॒ । स॒भासु॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+यू॒यम्। गा॒वः। मे॒द॒य॒थ॒। कृ॒शन्। चि॒त्। अ॒श्री॒रम्। चि॒त्। कृ॒णु॒थ॒। सु॒ऽप्रती॑कम्। भ॒द्रम्। गृ॒हम्। कृ॒णु॒थ॒। भ॒द्र॒ऽवा॒चः॒। बृ॒हत्। वः॒। वयः॑। उ॒च्य॒ते॒। स॒भासु॑। २१.६।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -6254,6 +6609,34 @@ _________
 हे **गावः** **यूयं** **मेदयथ** स्नेहयथ । आप्यायनं कुरुथेत्यर्थः । तथा **कृशं** **चित्** क्षीणमपि **अश्रीरं** **चित** अश्लीलमपि **सुप्रतीकं** शोभनाङ्गं **कृणुथ** कुरुथ । हे **भद्रवाचः** कल्याणध्वन्युपेता गावः अस्मदीयं **गृहं** **भद्रं** कल्याणं **कृणुथ** । गोभिरुपेतं कुरुथ । **सभासु** यागपरिषत्सु हे गावः युष्माकं **बृहत्** महत् **वयः** अन्नम् **उच्यते** । सर्वैर्दीयत इत्यर्थः ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- गोसमूहः
+- ब्रह्मा
+- त्रिष्टुप्
+- गोसमूह सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+विद्या के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (गावः) हे विद्याओ ! (यूयम्) तुम (कृशम्) दुर्बल से (चित्) भी, (अश्रीरम्) श्रीरहित निर्धन से (चित्) भी (मेदयथ) स्नेह करती हो और (सुप्रतीकम्) बड़ी प्रतीतिवाला वा बड़े रूपवाला (कृणुथ) बना देती हो। (भद्रवाचः) हे कल्याणी विद्याओ ! (गृहम्) घर को (भद्रम्) मङ्गलमय (कृणुथ) कर देती हो, (सभासु) विद्वानों से प्रकाशमान सभाओं में (वः) तुम्हारा ही (वयः) बल (बृहत्) बड़ा (उच्यते) बखाना जाता है ॥६॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  विद्या से दुर्बल मनुष्य सबल, और निर्धन बड़ा विश्वासी और रूपवान् होता है, विद्वानों के घर में सदा आनन्द रहता, और विद्वानों की ही राज सभा और पंचायतों में बड़ाई होती है ॥६॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ६−(यूयम्) (गावः) हे विद्याः (मेदयथ) ञिमिदा स्नेहने-णिच्। स्नेहयथ। आप्याययथ (कृशम्) अनुपसर्गात् फुल्लक्षीबकृशोल्लाघाः। पा० ८।२।५५। इति कृश तनूकरणे-क्तप्रत्ययान्तो निपात्यते। क्षीणं निर्बलम् (चित्) अपि (अश्रीरम्) रो मत्वर्थीयः। अश्रीयुक्तम्। निर्धनम्। अमङ्गलम् (कृणुथ) कुरुथ (सुप्रतीकम्) अलीकादयश्च। उ० ४।२५। इति सु+प्र+इण् गतौ-कीकन्, धातोस्तुट्च। शोभनप्रतीतिवन्तम्। शोभनावयवम्। सुरूपम् (भद्रम्) कल्याणकरम् (गृहम्) गेहम् (भद्रवाचः) हे शोभना वाचो विद्याः (बृहत्) महत् (वः) युष्माकम् (वयः) अ० २।१०।३। यौवनम्। बलम् (उच्यते) प्रशस्यते। (सभासु) सह+भा दीप्तौ-अङ्, टाप्, सहस्य सः। विद्वद्भिः प्रकाशमानासु परिषत्सु ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -6290,6 +6673,20 @@ O Cows, ye fatten e'en the worn and wasted, and make the unlovely beautiful tolo
 <details><summary>Geldner</summary>
 
 Ihr Kühe machet selbst den Mageren fett, selbst den Unschönen machet ihr schön von Aussehen. Ihr machet das gesegnet, ihr mit gesegneter Stimme. Eure hohe Lebensstärkung wird in den Versammlungen verkündet.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+6. Ye, O kine, fatten whoever is lean; the unlovely (*aśrīrá*) one ye  
+make of good aspect; ye make the house excellent, O ye of excellent  
+voice; great is your vigor (*váyas*) called in the assemblies (*sabhā́*).
+
+###### Notes
+The RV. version agrees at all points with ours; TB. accents *kṛ́śam* in  
+**a** and has *aślīlā́m* in **b** (its *kṛṇuthāt* is a misprint, as its  
+commentary shows). The comm. reads *kṛṇuta* in **c**; *sabhāsu* in **d**  
+he paraphrases with *janasamūheṣu*.
 </details>
 
 <details><summary>Grassmann</summary>

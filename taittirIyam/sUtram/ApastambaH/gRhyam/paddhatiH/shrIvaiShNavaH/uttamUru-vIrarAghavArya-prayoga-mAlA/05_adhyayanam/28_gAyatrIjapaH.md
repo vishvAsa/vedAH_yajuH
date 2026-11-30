@@ -15,8 +15,8 @@ title = "२८ गायत्रीजपः"
 इत्युक्त्वा (प्रातर्ध्यायामीति मन्त्रं परित्यज्य), यो देवस्सविताऽस्माकमित्यादिध्यानपर्यन्तं कृत्वा जपं कुर्यात् । जपावसाने त्रिः प्राणान् आयम्य, 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/30_uttame_shikhare.md">
-उत्तमे᳓ [[शि᳓खरे|शिख᳓रे]] देवी᳓  
-भू᳓म्यां [[पर्वतमू᳓र्धनि|पर्वतमूर्ध᳓नि]] ।  
+उत्तमे᳓ शिखरे᳓ देवी᳓  
+भू᳓म्यां पर्वतमूर्ध᳓नि ।  
 ब्राह्मणे᳓भ्यो ह्य् अ᳙नुज्ञा᳓नङ्  
 ग᳓च्छ देवि यथासुख᳓म् । (45)
 </div>  

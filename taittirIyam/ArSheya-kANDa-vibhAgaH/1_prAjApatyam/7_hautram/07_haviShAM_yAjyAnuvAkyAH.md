@@ -1196,6 +1196,20 @@ vayám ← ahám (pronoun)
 व॒यँ स्या॑म॒ पत॑यो रयी॒णाम् ।
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+प्रजा॑पते॒ न त्वदे॒तान्य॒न्यो विश्वा॑ रू॒पाणि॑ परि॒भूर्ज॑जान।  
+यत्का॑मास्ते जुहु॒मस्तन्नो॑ अस्तु व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
++++(PSK 20.31.10)+++प्रजापते न हि त्वद् अन्यो  
+विश्वा रूपाणि महिना जजान ।  
+यत्कामास् ते जुहुमस् तन् नो अस्तु  
+वयं स्याम पतयो रयीणाम् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 प्रजा॑ऽपते । न । त्वत् । ए॒तानि॑ । अ॒न्यः । विश्वा॑ । जा॒तानि॑ । परि॑ । ता । ब॒भू॒व॒ ।  
@@ -1215,6 +1229,37 @@ vayám ← ahám (pronoun)
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
 प्र᳓जा-पते । न᳓ । त्व᳓त् । एता᳓नि । अन्यः᳓ । वि᳓श्वा । जाता᳓नि । प᳓रि । ताः᳓ । बभूव । य᳓त्-कामाः । ते । जुहुमः᳓ । त᳓त् । न । उ । अस्तु । वय᳓म् । स्याम । प᳓तयः । रयीणा᳓म् ।
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+प्रजा॑ऽपते। न। त्वत्। ए॒तानि॑। अ॒न्यः। विश्वा॑। रू॒पाणि॑। प॒रि॒ऽभूः। ज॒जा॒न॒। यत्ऽका॑माः। ते॒। जु॒हु॒मः। तत्। नः॒। अ॒स्तु॒। व॒यम्। स्या॒म॒। पत॑यः। र॒यी॒णाम्। ८५.३।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical AV-7.80.3)
+
+- प्र᳓जा-पते
+- न᳓
+- हि᳓ (*TS*-456, *RV*-662, *TB*-201, *TK*-7, *AV*-155, *SB-M*-2665, *SB-K*-2823, *VS-M*-48, *VS-K*-43, *KS*-58, *MS*-707)
+- त्व᳓त्
+- अन्यः᳓
+- वि᳓श्वा
+- रूपा᳓णि
+- महिना᳓ (*TS*-6, *RV*-38, *AV*-2, *SB-M*-1, *SB-K*-1, *VS-M*-3, *VS-K*-1, *MS*-8)
+- जजान
+- य᳓त्-कामाः
+- ते
+- जुहुमः᳓
+- त᳓त्
+- न᳓ (*TS*-758, *RV*-2095, *TB*-368, *TK*-49, *AV*-649, *SB-M*-2493, *SB-K*-2366, *VS-M*-183, *VS-K*-160, *KS*-91, *MS*-772)
+- उ (अनुदात्तम्, पा॰ ८.१.१८, *TS*-96, *RV*-510, *TB*-105, *TK*-49, *AV*-215, *SB-M*-1842, *SB-K*-2041, *VS-K*-6, *KS*-43, *MS*-180)
+- अस्तु
+- वय᳓म्
+- स्याम
+- प᳓तयः
+- रयीणा᳓म्
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1625,6 +1670,34 @@ ______________
 व्याख्यातेयं 'सोमस्य त्विषिरसि' इत्यत्र इह त्वस्याः प्रतीकं गृह्यते । हे प्रजापते त्वदन्य एतानि विश्वानि जातानि भुवनानि परिबभूव सर्वतो व्याप्नोति । तस्माद्यद्यत्कामयमानास्ते जुहुमो वयं तत्तथैवास्माकमस्तु वयं रयीणां पतयस्स्यामेति ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- प्रजापतिः
+- अथर्वा
+- त्रिष्टुप्
+- पूर्णिमा सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+ईश्वर के गुणों का उपदेश
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (प्रजापते) हे प्रजापालक परमेश्वर ! (त्वत्) तुझ से (अन्यः) दूसरे किसी ने (परिभूः) व्यापक होकर (एतानि) इन (विश्वा) सब (रूपाणि) रूपवाले [आकारवाले] पदार्थों को (न) नहीं (जजान) उत्पन्न किया है। (यत्कामाः) जिस वस्तु की कामनावाले हम (ते) तेरा (जुहुमः) स्वीकार करते हैं, (तत्) वह (नः) हमारे लिये (अस्तु) होवे, (वयम्) हम (रयीणाम्) अनेक धनों के (पतयः) स्वामी (स्याम) बने रहें ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  यह मन्त्र अ० ७।७९।४। में आ चुका है, (अमावास्ये) के स्थान पर यहाँ (प्रजापते) पद है, भावार्थ समान है ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(प्रजापते) हे प्रजापालक। अन्यद्गतम्-अ० ७।७९।४ ॥
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
 फिर उसी विषय को अगले मन्त्र में कहा है ॥
@@ -1706,6 +1779,39 @@ Prajâpati, thou only, etc., as in X. 20.
 <details><summary>Geldner</summary>
 
 Prajapati, kein anderer als du umspannt schützend alle diese Geschöpfe. Mit welchem Wunsche wir dir opfern, der werde uns zuteil! Wir möchten Gebieter von Reichtümern sein!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+3. O Prajāpati, no other than thou, encompassing, gave birth to all  
+these forms; what desiring we make libation to thee, be that ours; may  
+we be lords of wealth.
+
+##### Notes
+⌊Cf. vii. 79. 4.⌋ This verse is RV. x. 121. 10, and is repeated in  
+various other collections: VS. (x. 20 et al.), TS. (i. 8. 14² et al.),  
+TB. (ii. 8. 1³ et al.), MS. (ii. 6. 12; iv. 14. 1), MB. (ii. 5. 9). ⌊Cf.  
+MP. ii. 22. 19.⌋ RV. reads, for **b**, *víśvā jātā́ni pári tā́ babhūva;*  
+and TS.TB.MB. agree with it throughout; VS. differs by giving, with our  
+text, *rūpā́ṇi;* MS. is more independent, having in the second occurrence  
+*nahí tvát tā́ni* (for *ná tvád etā́ni*) in **a**, and in both occurrences  
+*yásmāi káṁ* (for *yátkāmās te*) in **c**. The verse is variously  
+employed by the *sūtras:* in Kāuś., in the *parvan* sacrifice (5. 9), by  
+addition to iv. 39; and by special mention, beside vs. 1, with h. 17  
+etc. (59. 19: see under 17); while it is added by a schol. to the  
+ceremony of acceptance (56. 2, note) of a staff by the Vedic student;—in  
+Vāit. (1. 3) as an introductory formula prescribed by Yuvan Kāuśika ⌊cf.  
+note to Kāuś. i. 6⌋; also (2. 12), in the *parvan* sacrifice, with an  
+offering of fat to Prajāpati; and it is to be had in mind (7. 12) as  
+accompanying an offering in the *agnihotra*. The comm. quotes it further  
+from the Nakṣatra Kalpa (18), as used in a *mahāśānti* called  
+*mārudgaṇī*.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+No one but thou, Prajapati, none beside thee, pervading, gave to all these forms their being. Grant us our hearts' desire when we invoke thee: may we have store of riches in possession.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -3197,24 +3303,67 @@ Der schlägt den Feind und der erlanget Beute, der Indra-Agni, die gewalt'gen, e
 व᳓र्षिष्ठम् ऊत᳓ये भर ।
 </details>
 
-<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/20/070/17_endra_sAnasim.md">
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/008/01_endra_sAnasiM.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Griffith</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-Indra, bring wealth that gives delight, the victor's ever-conquer- ing wealth, Most excellent, to be our aid;
+- देवता - इन्द्रः
+- ऋषिः - मधुच्छन्दा वैश्वामित्रः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>Keith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Hither, O Indra, enduring wealth [3],  
-Victorious, bearing all,  
-Highest for help, do thou bring.
+आ᳓ इन्द्र सानसिं᳓ रयिं᳓  
+सजि᳓त्वानं सदास᳓हम्  
+व᳓र्षिष्ठम् ऊत᳓ये भर
 </details>
 
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>Vedaweb annotation</summary>
 
-Bring here, O Indra, gainful wealth, conquering together, ever-prevailing,  
-highest, for our aid.
+_________
+**Strata**  
+Strophic on metrical evidence alone
+
+_________
+**Pāda-label**  
+genre M;; Oldenberg's gāyatrī-corpus, cf. Oldenberg (1888: 9f.).  
+genre M;; Oldenberg's gāyatrī-corpus, cf. Oldenberg (1888: 9f.).  
+genre M;; Oldenberg's gāyatrī-corpus, cf. Oldenberg (1888: 9f.).
+_________
+**Morph**  
+ā́ ← ā́ (invariable)  
+{}
+
+indra ← índra- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+rayím ← rayí- ~ rāy- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+sānasím ← sānasí- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+sadāsáham ← sadāsáh- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+sajítvānam ← sajítvan- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+bhara ← √bhr̥- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+ūtáye ← ūtí- (nominal stem)  
+{case:DAT, gender:F, number:SG}
+
+várṣiṣṭham ← várṣiṣṭha- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+एन्द्र॑ सान॒सिं र॒यिं स॒जित्वा॑नं सदा॒सह॑म् ।  
+वर्षि॑ष्ठमू॒तये॑ भर ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -3242,7 +3391,13 @@ highest, for our aid.
 व᳓र्षिष्ठमूत᳓ये भर
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+आ । इ॒न्द्र॒ । सा॒न॒सिम् । र॒यिम् । स॒ऽजित्वा॑नम् । स॒दा॒ऽसह॑म् ।  
+वर्षि॑ष्ठम् । ऊ॒तये॑ । भ॒र॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 आ। इ॒न्द्र॒। सा॒न॒सिम्। र॒यिम्। स॒ऽजित्वा॑नम्। स॒दा॒सऽह॑म्। वर्षि॑ष्ठम्। ऊ॒तये॑। भ॒र॒। ७०.१७।
 </details>
@@ -3254,7 +3409,7 @@ highest, for our aid.
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-20.70.17)
+(Non-differing pada-s from the almost identical RV-1.8.1)
 
 - ए᳓न्द्र (*MS*-1, *TS*-1, *TB*-1)
 - सानसि᳓म्
@@ -3266,7 +3421,81 @@ highest, for our aid.
 - भर
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *endra* ← *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *endra* ← *indra*
+- \[noun\], vocative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *sānasiṃ* ← *sānasim* ← *sānasi*
+- \[noun\], accusative, singular, masculine
+- “victorious.”
+
+_________
+
+- *rayiṃ* ← *rayim* ← *rayi*
+- \[noun\], accusative, singular, masculine
+- “wealth; property.”
+
+_________
+
+- *sajitvānaṃ* ← *sa*
+- \[adverb\]
+- “with; little; together.”
+
+_________
+
+- *sajitvānaṃ* ← *jitvānam* ← *jitvan*
+- \[noun\], accusative, singular, masculine
+- “victorious.”
+
+_________
+
+- *sadāsaham* ← *sadāsah*
+- \[noun\], accusative, singular, masculine
+
+_________
+
+- *varṣiṣṭham* ← *varṣiṣṭha*
+- \[noun\], accusative, singular, masculine
+- “highest.”
+
+_________
+
+- *ūtaye* ← *ūti*
+- \[noun\], dative, singular, feminine
+- “aid; favor; ūti \[word\].”
+
+_________
+
+- *bhara* ← *bhṛ*
+- \[verb\], singular, Present imperative
+- “bring; hold; fill; support; wear; possess; carry; nourish; keep;
+    hire; have; satiate; follow; bear.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+इन्द्र। ऊतये- रक्षायै। सानसिम्- संभजनीयम्। षण संभक्तौ। सजित्वानम्- सहैव  तिष्ठन्  आत्मावरणकार्ये सक्तानि वृत्राणि जयन्तम्। सदासहम्- सदा वृत्रबलं सहमानं युद्ध्यन्तम्।  वर्षिष्ठम्- वर्षन्तम्। रयिम्। आ भर- धारय॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **इन्द्र** **ऊतये** अस्मद्रक्षार्थं **रयिं** धनम् **आ** **भर** आहर । कीदृशं रयिम् । **सानसिं** संभजनीयम् । **सजित्वानं** समानशत्रुजयशीलम् । धनेन हि शूरान् भृत्यान् संपाद्य शत्रवो जीयन्ते । **सदासहं** सर्वदा शत्रूणामभिभवहेतुम् । **वर्षिष्ठम्** अतिशयेन वृद्धं प्रभूतमित्यर्थः ॥ सानसिम् । ‘वन षण संभक्तौ ' इत्यस्मात् असिप्रत्ययो वृद्धिः अन्तोदात्तत्वं च ' सानसिधर्णसि° ' ( उ. सू. ४. ५४७ ) इत्यादिना निपात्यते । रयिम् । प्रातिपदिकस्वरेणान्तोदात्तः । सजित्वानम् । समानान् अरीन् जेतुं शीलमस्य ।  ‘ अन्येभ्योऽपि दृश्यन्ते ' ( पा. सू. ३. २. ७५ ) इति क्वनिप् । उपपदसमासः । समानस्य च्छन्दस्यमूर्धप्रभृत्युदर्केषु ' ( पा. सू. ६. ३.८४ ) इति समानस्य सभावः । कृदुत्तरपदप्रकृतिस्वरेण धातुस्वर एव शिष्यते । वर्षिष्ठम् । वृद्धशब्दात् “ अतिशायने तमबिष्ठनौ '( पा. सू. ५. ३. ५५ ) इति इष्ठन् ।  ‘ प्रियस्थिर ' (पा. सू. ६. ४. १५७ ) इत्यादिना वृद्धशब्दस्य वर्षादेशः । इष्ठनो नित्त्वादाद्युदात्तत्वम् । ऊतये । उदात्तः' इत्यनुवृत्तौ ‘ ऊतियूतिजूतिसाति° ' इत्यादिना क्तिन् उदात्तो निपातितः । भर।  ‘ हृग्रहोर्भश्छन्दसि ' ( पा. सू. ८. २. ३२. १ ) इति हकारस्य भकारः । ते प्राग्धातोः ' ( पा. सू. १. ४. ८०) इति धातोः प्राक् प्रयोक्तव्यस्य आङः ‘व्यवहिताश्च' (पा. सू. १. ४.८२ ) इति छन्दसि व्यवहितप्रयोगः ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - इन्द्रः
 - मधुच्छन्दाः
@@ -3309,6 +3538,113 @@ highest, for our aid.
 <details><summary>Schroeder - टिप्पणी</summary>
 
 - **[104_8]** Ch und D सनसिं (Ch and D read सनसिं)
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“**Indra**, bring for our protection riches, most abundant, enjoyable, the source of victory, the humbler of our foes. \[”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Indra, bring for our protection riches, most abundant, enjoyable, the source of victory, the humbler of our foes. \[
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+O Indra, bring wealth here—winning, conquering, ever overpowering, highest—for our help—
+</details>
+
+<details><summary>Griffith</summary>
+
+INDRA, bring wealth that gives delight, the victor's ever-conquering wealth,  
+     Most excellent, to be our aid;
+</details>
+
+<details><summary>Geldner</summary>
+
+Indra! Bring uns den einträglichen, allbesiegenden, allezeit überlegenen, höchsten Schatz zu unserem Schutze,
+</details>
+
+<details><summary>Keith</summary>
+
+Hither, O Indra, enduring wealth [3],  
+Victorious, bearing all,  
+Highest for help, do thou bring.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Bring here, O Indra, gainful wealth, conquering together, ever-prevailing,  
+highest, for our aid.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Bring, Indra, segensreichen Schatz, der stets gewinnt und siegreich ist, Den reichsten zum Genuss herbei,
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+О Индра, даруй (нам) в поддержку  
+Богатство, приносящее добычу, победоносное,  
+Всегда одерживающее верх, высшее,
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- मधुच्छन्दाः वैश्वामित्रः
+- निचृद्गायत्री
+- षड्जः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अब अष्टमसूक्त के प्रथम मन्त्र में यह उपदेश है कि ईश्वर के अनुग्रह और अपने पुरुषार्थ से कैसा धन प्राप्त करना चाहिये-
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (इन्द्र) परमेश्वर ! आप कृपा करके हमारी (ऊतये) रक्षा पुष्टि और सब सुखों की प्राप्ति के लिये (वर्षिष्ठम्) जो अच्छी प्रकार वृद्धि करनेवाला (सानसिम्) निरन्तर सेवने के योग्य (सदासहम्) दुष्ट शत्रु तथा हानि वा दुःखों के सहने का मुख्य हेतु (सजित्वानम्) और तुल्य शत्रुओं का जितानेवाला (रयिम्) धन है, उस को (आभर) अच्छी प्रकार दीजिये॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  सब मनुष्यों को सर्वशक्तिमान् अन्तर्यामी ईश्वर का आश्रय लेकर अपने पूर्ण पुरुषार्थ के साथ चक्रवर्त्ति राज्य के आनन्द को बढ़ानेवाली विद्या की उन्नति सुवर्ण आदि धन और सेना आदि बल सब प्रकार से रखना चाहिये, जिससे अपने आप को और सब प्राणियों को सुख हो॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे इन्द्र ! कृपयाऽस्मदूतये वर्षिष्ठं सानसिं सदासहं सजित्वानं रयिमाभर॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+तत्र कीदृशं धनमीश्वरानुग्रहेण स्वपुरुषार्थेन च प्रापणीयमित्युपदिश्यते।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (आ) समन्तात् (इन्द्र) परमधनप्रदेश्वर ! (सानसिम्) सम्भजनीयम्। सानसिवर्णसि० (उणा०४.१०७) अनेनायं ‘सन’ धातोरसिप्रत्ययान्तो निपातितः। (रयिम्) धनम् (सजित्वानम्) समानानां शत्रूणां विजयकारकम्। अत्र अन्येभ्योऽपि दृश्यते। (अष्टा०३.२.७५) अनेन ‘जि’ धातोः क्वनिप्प्रत्ययः। (सदासहम्) सर्वदा दुष्टानां शत्रूणां हानिकारकदुःखानां च सहनहेतुम् (वर्षिष्ठम्) अतिशयेन वृद्धं वृद्धिकारकम्। अत्र वृद्धशब्दादिष्ठन् वर्षिरादेशश्च। (ऊतये) रक्षणाद्याय पुष्टये (भर) धारय॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्यैः सर्वशक्तिमन्तमन्तर्यामिनमीश्वरमाश्रित्य परमपुरुषार्थेन च सर्वोपकाराय चक्रवर्त्तिराज्यानन्दकारकं विद्याबलं सर्वोत्कृष्टं सुवर्णसेनादिकं बलं च सर्वथा सम्पादनीयम्। यतः स्वस्य सर्वेषां च सुखं स्यादिति॥१॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - विषयः</summary>
+
+याप्रमाणे जी माणसे ईश्वराची उपासना व वेदोक्त कर्म करणारी आहेत, ती ईश्वराची आश्रित बनून वेदविद्येने आत्म्याचे सुख व उत्तम क्रिया करून शारीरिक सुख प्राप्त करतात. त्यांनी परमेश्वराचीच प्रशंसा करावी, या अभिप्रायाने या आठव्या सूक्ताच्या अर्थाची पूर्वोक्त सातव्या सूत्राच्या अर्थाबरोबर संगती जाणावी.
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  सर्व माणसांनी सर्वशक्तिमान, अंतर्यामी ईश्वराचा आश्रय घेऊन आपल्या पूर्ण पुरुषार्थाने सर्वांवर उपकार करण्यासाठी, चक्रवर्ती आनंददायक राज्य होण्यासाठी, विद्यावृद्धी, सुवर्ण इत्यादी धन व सेना इत्यादी बल बाळगले पाहिजे. ज्यामुळे स्वतःला व सर्व प्राण्यांना सुख मिळेल. ॥ १ ॥
 </details>
 </details>
 </div>
@@ -3787,6 +4123,12 @@ vāvr̥dhe ← √vr̥dh- (root)
 स्तो᳓मैर्वत्स᳓स्य वावृधे
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+म॒हाँ इन्द्रो॒ य ओज॑सा प॒र्जन्यो॑ वृष्टि॒माँ इ॑व।  
+स्तोमै॑र्व॒त्सस्य॑ वावृधे ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 म॒हान् । इन्द्रः॑ । यः । ओज॑सा । प॒र्जन्यः॑ । वृ॒ष्टि॒मान्ऽइ॑व ।  
@@ -3812,6 +4154,11 @@ vāvr̥dhe ← √vr̥dh- (root)
 - स्तो᳓मैः
 - वत्स᳓स्य
 - वावृधे
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+म॒हान्। इन्द्रः॑। यः। ओज॑सा। प॒र्जन्यः॑। वृ॒ष्टि॒मान्ऽइ॑व। स्तोमैः॑। व॒त्सस्य॑। व॒वृ॒धे॒। १३८.१।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -3905,6 +4252,34 @@ _________
 माहेन्द्री गायत्री भरद्-वाजः ।  
 यः ओजसा बलेन महान् इन्द्रः पर्जन्यः वृष्टिमान् इव ।  
 यथा वृष्टिमान् [[वृष्टयभिमानी|वृष्ट्यभिमानी]] देवः पर्जन्यः वर्ष-धाराभिर् अपरिच्छिन्न-संख्यः [[वृष्ट-युत्सर्ग-कारण-शक्ती-नाम संख्यावत्त्वेन|वृष्ट्युत्सर्ग-कारण-शक्तीनाम् असंख्यावत्त्वेन]] [[तथाऽयम- प्योजसा|तथाऽयम् अप्य् ओजसा]] असंख्या[त]-महाभाग्यत्वेन [[स्तोमः|स्तोमैः]] स्तुतिभिः स्तूयमानः वत्सस्य वसन-शीलस्य यजमानस्य यज्ञः [["वावधे|वावृधे]] वर्धताम् ।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- वत्सः
+- गायत्री
+- सूक्त १३८
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा और प्रजा के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यः) जो (महान्) महान् [पूजनीय] (इन्द्रः) इन्द्र [बड़े ऐश्वर्यवाला राजा] (ओजसा) अपने बल से (वृष्टिमान्) मेहवाले (पर्जन्यः इव) बादल के समान है, [वह] (वत्सस्य) शास्त्रों के कहनेवाले [आचार्य आदि] के (स्तोमैः) उत्तम गुणों के व्याख्यानों से (वावृधे) बढ़ा है ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य गुरुजनों से शिक्षा पाकर बरसनेवाले बादल के समान उपकार करके पूजनीय होवे ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   यह तृच ऋग्वेद में है-८।६।१।-३, सामवेद-उ० ।२। तृच १० मन्त्र १ यजु० ७।४० ॥  १−(महान्) पूजनीयः (इन्द्रः) परमैश्वर्यवान् राजा (यः) (ओजसा) बलेन (पर्जन्यः) मेघः (वृष्टिमान्) वृष्ट्या युक्तः (इव) यथा (स्तोमैः) स्तुत्यगुणानां व्याख्यानैः (वत्सस्य) वृतॄवदिवचिवसि०। उ० ३।६२। वद व्यक्तायां वाचि-सप्रत्ययः। शास्त्राणां कथनशीलस्य (वावृधे) वृद्धिं गतः ॥
 </details>
 
 <details><summary>Wilson</summary>

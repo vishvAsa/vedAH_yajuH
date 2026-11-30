@@ -658,6 +658,14 @@ vidádhat ← √dhā- 1 (root)
 वि᳓श्वान्य् अन्यो᳓ भु᳓वना विच᳓ष्ट ऋतूँ᳓र् अन्यो᳓ विद᳓धज् जायते पु᳓नः
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+पू॑र्वाप॒रं च॑रतो मा॒ययै॒तौ शिशू॒ क्रीड॑न्तौ॒ परि॑ यातोऽर्ण॒वम्।  
+विश्वा॒न्यो भुव॑ना वि॒चष्ट॑ ऋ॒तूँर॒न्यो वि॒दध॑ज्जायसे॒ नवः॑ ॥  
+पू॑र्वाप॒रंच॑रतो मा॒ययैतौ शिशू॒ क्रीड॑न्तौ॒ परि॑ यातोऽर्ण॒वम्।  
+विश्वा॒न्यो भुव॑नावि॒चष्ट॑ ऋ॒तूँर॒न्यो वि॒दध॑ज्जायसे॒ नवः॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 पू॒र्व॒ऽअ॒प॒रम् । च॒र॒तः॒ । मा॒यया॑ । ए॒तौ । शिशू॒ इति॑ । क्रीळ॑न्तौ । परि॑ । या॒तः॒ । अ॒ध्व॒रम् ।  
@@ -692,6 +700,11 @@ vidádhat ← √dhā- 1 (root)
 - वि-द᳓धत्
 - जायते
 - पु᳓नः
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+पू॒र्व॒ऽअ॒प॒रम्। च॒र॒तः॒। मा॒यया॑। ए॒तौ। शिशू॒ इति॑। क्रीड॑न्तौ। परि॑। या॒तः॒। अ॒र्ण॒वम्। विश्वा॑। अ॒न्यः। भुव॑ना। वि॒ऽचष्टे॑। ऋ॒तून्। अ॒न्यः। वि॒ऽदध॑त्। जा॒य॒से॒। नवः॑। ८६.१।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -849,6 +862,42 @@ _________
 एतौ सूर्याचन्द्रमोरूपौ मातृस्थनीयाया दिवः शिशू बालकौ पूर्वभागमपरभागं च प्रति संचरतः । उदयाय पूर्वभागोऽस्तमयाय पश्चिमभागः । एवंविधसंचारे पारमेश्वरी मायैव साधनम् । सा हि पारमेश्वरी शक्तिः सूर्याचन्द्रमसौ निर्माय स्वस्वव्यापारे स्थापितवती । तौ च शिशू स्वकीयलीलया क्रीडन्तावस्मदीयमध्वरं परियातः प्राप्नुतः । तयोर्मध्येऽन्यः सूर्यो विश्वानि भुवनानि सर्वान् लोकानभिचष्टे सर्वतः प्रकाशयति । अन्यश्चन्द्रमाः ऋतून्वसन्तादीन्विदधत् निष्पादयन्पुनर्जायते तत्तच्छुक्लप्रतिपदि पुनः पुनरुत्पद्यते । एवंविधचन्द्ररूपोऽयं मन्थिग्रहः । तथाच श्रुतम् - 'असौ वा आदित्यः शुक्रश्चन्द्रमा मन्थी' इति ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- सावित्री, सूर्यः, चन्द्रमाः
+- अथर्वा
+- त्रिष्टुप्
+- सूर्य-चन्द्र सूक्त  
+- बृहती गर्भा त्रिष्टुप्
+- सोमार्क
+- सवित्री, सूर्या
+- विवाह प्रकरण सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+सूर्य, चन्द्रमा के लक्षणों का उपदेश।  
+विवाह संस्कार का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (एतौ) यह दोनों [सूर्य, चन्द्रमा] (पूर्वापरम्) आगे-पीछे (मायया) बुद्धि से [ईश्वरनियम से] (चरतः) विचरते हैं, (क्रीडन्तौ) खेलते हुए (शिशू) [माता-पिता के दुःख हटानेवाले] दो बालक [जैसे] (अर्णवम्) अन्तरिक्ष में (परि) चारों ओर (यातः) चलते हैं। (अन्यः) एक [सूर्य] (विश्वा) सब (भुवना) भुवनों को (विचष्टे) देखता है, (अन्यः) दूसरा तू [चन्द्रमा] (ऋतून्) ऋतुओं को [अपनी गति से] (विदधत्) बनाता हुआ [शुक्ल पक्ष में] (नवः) नवीन (जायसे) प्रगट होता है ॥१॥  
+पदार्थान्वयभाषाः -  (एतौ) यह दोनों [सूर्य, चन्द्रमा] (पूर्वापरम्) आगे-पीछे (मायया) बुद्धि से [ईश्वरनियम से] (चरतः) विचरते हैं, (क्रीडन्तौ) खेलते हुए (शिशू) दो बालक [जैसे] (अर्णवम्)अन्तरिक्ष में (परि) सब ओर (यातः) चलते हैं। (अन्यः) एक [सूर्य] (विश्वा) सब (भुवना) भुवनों को (विचष्टे) देखता है, (अन्यः) दूसरा तू [चन्द्रमा] (ऋतून्)ऋतुओं को [अपनी गति से] (विदधत्) बनाता हुआ [शुक्ल पक्ष में] (नवः) नवीन (जायसे)प्रकट होता है ॥२३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  सूर्य और चन्द्रमा ईश्वरनियम से आकाश में घूमते हैं और सूर्य, चन्द्र आदि लोकों को प्रकाश पहुँचाता है। चन्द्रमा शुक्लपक्ष के आरम्भ से एक-एक कला बढ़कर वसन्त आदि ऋतुओं को बनाता है ॥१॥ मन्त्र १, २ कुछ भेद से ऋग्वेद में हैं-म० १०।८५।१८, १९ ॥  
+भावार्थभाषाः -  सूर्य और चन्द्रमाआकाश में घूमते हैं। चन्द्र आदि लोकों को सूर्य प्रकाश पहुँचाता है। चन्द्रमाशुक्लपक्ष में एक-एक कला बढ़ता और वसन्त आदि ऋतुओं को बनाता है। हे स्त्री-पुरुषो ! जैसे यह सूर्य-चन्द्रमा ईश्वरनियम पर चलकर संसार का उपकार करते हैं, वैसे ही तुम दोनों उपकार करो ॥२३॥मन्त्र २३, २४ कुछ भेद से ऋग्वेद में हैं−१०।८५।१८, १९ और ऊपर आ चुके हैं-अ० ७।८१।१, २, तथा मन्त्र २३ के तीन पद फिर आयेहैं-अ० १३।२।११ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १−(पूर्वापरम्) यथा तथा, पूर्वापरपर्य्यायेण (चरतः) विचरतः (मायया) ईश्वरप्रज्ञया (एतौ) सूर्य्याचन्द्रमसौ (शिशू) शिशुः शंसनीयो भवति शिशीतेर्वा स्याद् दानकर्मणश्चिरलब्धो गर्भो भवति-निरु० १०।३९। शः कित् सन्वच्च। उ० १।२०। शो तनूकरणे-उ प्रत्ययः, श्यति पित्रोर्दुखानीति शिशुः। बालकौ यथा (क्रीडन्तौ) विहरन्तौ (परि) सर्वतः (यातः) गच्छतः (अर्णवम्) अ० १।१०।४। समुद्रम्। अन्तरिक्षम् (विश्वा) सर्वाणि (अन्यः) सूर्यः (भुवना) चन्द्रादिलोकान् (विचष्टे) विविधं पश्यति। प्रकाशयति (ऋतून्) वसन्तादिकालान् (अन्यः) चन्द्रमाः (विदधत्) कुर्वन् (जायसे) प्रादुर्भवसि (नवः) नवीनः शुक्लपक्षे ॥  
+टिप्पणी:   २३−अयं मन्त्रोव्याख्यातः-अ० ७।८१।१ ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -884,6 +933,45 @@ These two speed on with mystic power alternately; Like playful children they go 
 <details><summary>Geldner</summary>
 
 Bald voraus, bald hinterdrein wandeln abwechselnd diese beiden durch ein Kunststück; zwei spielende Jungen umwandeln sie das Opfer. Der eine beschaut alle Geschöpfe, der andere wird wieder geboren, indem er die Zeiten ordnet.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+1. These two move on one after the other by magic (*māyā́*); two playing  
+young ones (*śíśu*), they go about the sea; the one looks abroad upon  
+all beings; thou, the other, disposing the seasons art born new.
+
+###### Notes
+  
+  
+  
+  
+  
+Said of the sun and moon. This and the next following verse are RV. x.  
+85. 18, 19, and are also found in MS. iv. 12. 2; this one, further, in  
+TB. ii. 7. 12² (repeated in ii. 8. 93): all read *adhvarám* (for  
+*‘rṇavám*) at end of **b**; they have, for **c**, *víśvāny anyó bhúvanā  
+’bhi-* (but MS. *vi-*) *cáṣṭe*, and, at end of **d**, *jāyate* (the  
+comm. also has *jāyate*) *púnaḥ;* and TB. combines *ṛtū́n an-*. Repeated  
+below as xiv. i. 23 and (**a, b, c**) xiii. 2. 11 ⌊on the latter verse  
+Henry has an elaborate comment, *Les Hymnes Rohitas*, p. 38-40⌋. ⌊As for  
+the thrice occurring haplography, *víśvānyó* for *víśvānyanyó*, cf. iv.  
+5. 5, note.⌋ Too irregular (11 + 12: 9 + 12 = 44) to be passed simply as  
+*triṣṭubh*. ⌊The other texts suggest the true rectification of the meter  
+of **c**.⌋  
+###### Translation
+23. These two move on one after the other by magic; two sporting young  
+ones go about the ocean; the one looks abroad upon all beings; thou, the  
+other, disposing the seasons art born new.
+
+###### Notes
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Forward and backward by their wondrous power move these two youths, disporting, round the ocean. One views all living things, and thou, the other, art born again arranging times and seasons.  
+Moving by magic power from east to westward, these children twain go sporting round the ocean. The one beholds all creatures: thou, the other, art born anew, duly arranging seasons.
 </details>
 
 <details><summary>Grassmann</summary>

@@ -1066,11 +1066,67 @@ Toward \[us\], O god, you strive to win
 स᳓म् अग्नि᳓र् इध्यते वृ᳓षा ।
 </details>
 
-<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/20/102/01_Ilenyo_namasyastirastamAMsi.md">
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/027/13_ILenyo_namasyastirastamAMsi.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Griffith</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-Meet to be lauded and adored, showing in beauty through the= dark, Agni the Bull is kindled well,
+- देवता - अग्निः
+- ऋषिः - गाथिनो विश्वामित्रः
+- छन्दः - गायत्री
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+ईळे᳓नियो नमसि᳓यस्  
+तिर᳓स् त᳓मांसि दर्शतः᳓  
+स᳓म् अग्नि᳓र् इध्यते वृ᳓षा
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Strophic on metrical evidence alone
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+īḷényaḥ ← īḷénya- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+namasyàḥ ← namasyà- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+darśatáḥ ← darśatá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+támāṁsi ← támas- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+tirás ← tirás (invariable)  
+{}
+
+agníḥ ← agní- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+idhyate ← √idh- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:PASS}
+
+sám ← sám (invariable)  
+{}
+
+vŕ̥ṣā ← vŕ̥ṣan- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+ई॒ळेन्यो॑ नम॒स्य॑स्ति॒रस्तमां॑सि दर्श॒तः ।  
+सम॒ग्निरि॑ध्यते॒ वृषा॑ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -1086,17 +1142,88 @@ Meet to be lauded and adored, showing in beauty through the= dark, Agni the Bull
 सम॒ग्निरि॑ध्यते॒ वृषा॑ ।
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+ई॒ळेन्यः॑ । न॒म॒स्यः॑ । ति॒रः । तमां॑सि । द॒र्श॒तः ।  
+सम् । अ॒ग्निः । इ॒ध्य॒ते॒ । वृषा॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 ई॒लेन्यः॑। न॒म॒स्यः॑। ति॒रः। तमां॑सि। द॒र्श॒तः। सम्। अ॒ग्निः। इ॒ध्य॒ते॒। वृषा॑। १०२.१।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+<details><summary>Hellwig Grammar</summary>
 
-ईडे᳓न्यः । नमस्यः᳙ । तिरः᳓ । त᳓मांसि । दर्शतः᳓ । स᳓म् । अग्निः᳓ । इध्यते । वृ᳓षा ।
+-   *īḍenyo* ← *īḍenyaḥ* ← *īḍ*
+- \[verb noun\], nominative, singular
+- “praise; invite; raise.”
+
+_________
+
+- *namasyas* ← *namasyaḥ* ← *namasya*
+- \[noun\], nominative, singular, masculine
+- “honorable; august; respectful; esteemed.”
+
+_________
+
+- *tiras*
+- \[adverb\]
+- “tiras \[word\]; away; secretly.”
+
+_________
+
+- *tamāṃsi* ← *tamas*
+- \[noun\], accusative, plural, neuter
+- “dark; darkness; Tamas; tamas \[word\]; faint; tamas; gloom;
+    ignorance.”
+
+_________
+
+- *darśataḥ* ← *darśata*
+- \[noun\], nominative, singular, masculine
+- “beautiful; visible; beautiful.”
+
+_________
+
+- *sam*
+- \[adverb\]
+- “sam; together; together; saṃ.”
+
+_________
+
+- *agnir* ← *agniḥ* ← *agni*
+- \[noun\], nominative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *idhyate* ← *indh*
+- \[verb\], singular, Indikativ Pr￤s. Passiv
+- “kindle; ignite; set ablaze.”
+
+_________
+
+- *vṛṣā* ← *vṛṣan*
+- \[noun\], nominative, singular, masculine
+- “bull; Indra; stallion; Vṛṣan; man.”
+
+_________
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>रङ्गनाथः</summary>
+
+ईळेन्यः- स्तुत्यः। नमस्यः- नमस्कार्यः। दर्शतः- सुदर्शनः। तमांसि- अन्धकारान्। तिरः-  तिरस्कृत्य। वृषा- वर्षकः। अग्निः। समिध्यते- सम्यगुद्दीप्यते॥१३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**ईळेन्यः** स्तोतृभिरीड्यः अत एव **नमस्यः** सर्वैर्नमस्कार्यः **तमांसि** **तिरः** ध्वान्तानि स्वप्रभाभिस्तिरस्कुर्वन् **दर्शतः** कमनीयतया सर्वैर्दर्शनीयः । तादृशः **अग्निः** **वृषा** यजमानस्य कामानां वर्षिता **सम्** **इध्यते** आहुतिप्रक्षेपेण प्रज्वाल्यते । उक्तार्थे वाजसनेयकम्-- ईडेन्यो ह्येष नमस्यो ह्येष तिरस्तमांसि ददृशे समिद्धः' इति । ईळेन्यः । ‘ ईड स्तुतौ ' । ‘ कृत्यार्थे तवैकेन्केन्यत्वनः' इति केन्यः । प्रत्ययस्वरः । नमस्यः । नमस्यतेः ‘अचो यत्' इति यत् । अतोलोपयलोपौ ।' तित्स्वरितः ' इति स्वरितः । दर्शतः । ‘ दृशिर् प्रेक्षणे ' । अस्मात्० ‘ भृमृदृशि° ' इत्यादिना कर्मणि अतच्प्रत्ययः । चित्स्वरः । वृषा । ' वृषु सेचने ' इत्यस्मात् 'कनिन्युवृषि° ' इत्यादिना कनिन् । कित्त्वादगुणः । नित्त्वादाद्युदात्तः ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अग्निः
 - विश्वामित्रः
@@ -1140,6 +1267,96 @@ Meet to be lauded and adored, showing in beauty through the= dark, Agni the Bull
 इति।  
 अयम् अग्निः सम्यग् इध्यते। कीदृशः, ईडेन्यः स्तोतुं योग्यः, नमस्यो नमस्कार-योग्यः, तमांसि तिरस्कुर्वन् दर्शतः पदार्थानाम् आर्दशयिता, वृषा कामानां वर्धयिता।
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“**Agni**, who is to be worshipped with praise and with prostration, the dispeller of darkness, the beautiful, the showerer (of benefits) is kindled.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+As the one to be summoned, to be revered, visible throughout the  darkness,  
+the bull Agni is kindled.
+</details>
+
+<details><summary>Griffith</summary>
+
+Meet to be lauded and adored, showing in beauty through the dark,  
+     Agni, the Strong, is kindled well.
+</details>
+
+<details><summary>Oldenberg</summary>
+
+He who should be magnified and adored, who is visible through the darkness, Agni, the manly, is kindled 1.
+</details>
+
+<details><summary>Geldner</summary>
+
+Anzurufen, zu verehren, durch das Dunkel sichtbar, wird Agni, der Bulle entzündet.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Der preisenswerth, verehrungswerth, hin durch das Dunkel sichtbar ist, Agni, der Stier, wird hell entflammt.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Достойный призывов, достойный поклонений,  
+Видимый сквозь мрак  
+Воспламеняется Агни-бык.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- विश्वामित्रः
+- विराड्गायत्री
+- षड्जः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर उसी विषय को अगले मन्त्र में कहा है।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! (तमांसि) रात्रियों के (तिरः) तिरस्कार करनेवाले (अग्निः) अग्नि के सदृश प्रकाशमान (वृषा) वृष्टिकर्त्ता (दर्शतः) देखने (ईडेन्यः) स्तुति करने और (नमस्यः) सत्कार करने योग्य पुरुष (सम्) उत्तम प्रकार (इध्यते) प्रकाशित किया जाता है, उसका आप निरन्तर आदर करो ॥१३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। जैसे सूर्य्य अन्धकार को दूर कर प्रकाश उत्पन्न करता है, वैसे ही यथार्थवक्ता विद्वान् लोग अविद्या का नाश और विद्या का प्रकाश करते हैं ॥१३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे मनुष्यास्तमांसि तिरः तिरस्कुर्वन्नग्निरिव वृषा दर्शत ईळेन्यो नमस्यः समिध्यते तं यूयं सततं भजत ॥१३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनस्तमेव विषयमाह।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (ईळेन्यः) ईळितुं स्तोतुमर्हः (नमस्यः) सत्कर्त्तुं योग्यः (तिरः) तिरस्कुर्वन् (तमांसि) रात्रीः (दर्शतः) द्रष्टुं योग्यः (सम्) सम्यक् (अग्निः) अग्निरिव प्रकाशमानः (इध्यते) प्रदीप्यते (वृषा) वर्षकः ॥१३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। यथा सूर्य्यस्तमो निहत्य प्रकाशं जनयति तथैवाप्ता विद्वांसोऽविद्यां हत्वा विद्यां प्रकाशयन्ति ॥१३॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जसा सूर्य अंधकार दूर करून प्रकाश उत्पन्न करतो, तसेच आप्त विद्वान लोक अविद्येचा नाश करून विद्येचा प्रकाश करतात. ॥ १३ ॥
+</details>
 </details>
 </div>
 
@@ -1160,11 +1377,73 @@ through the darknesses, lovely to behold.
 तँ᳓ हवि᳓ष्मन्त ईडते ।
 </details>
 
-<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/20/102/02_vRSho_agniH.md">
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/027/14_vRSho_agniH.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Griffith</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-Agni is kindled as a Bull, like a horse bearer of the Gods; Men with oblations worship him.
+- देवता - अग्निः
+- ऋषिः - गाथिनो विश्वामित्रः
+- छन्दः - गायत्री
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+वृ᳓षो अग्निः᳓ स᳓म् इध्यते  
+अ᳓श्वो न᳓ देववा᳓हनः  
+तं᳓ हवि᳓ष्मन्त ईळते
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Strophic on metrical evidence alone
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+agníḥ ← agní- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+idhyate ← √idh- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:PASS}
+
+sám ← sám (invariable)  
+{}
+
+u ← u (invariable)  
+{}
+
+vŕ̥ṣā ← vŕ̥ṣan- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+áśvaḥ ← áśva- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+devavā́hanaḥ ← devavā́hana- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ná ← ná (invariable)  
+{}
+
+havíṣmantaḥ ← havíṣmant- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+īḷate ← √īḍ- ~ √īḷ- (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:MED}
+
+tám ← sá- ~ tá- (pronoun)  
+{case:ACC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+वृषो॑ अ॒ग्निः समि॑ध्य॒तेऽश्वो॒ न दे॑व॒वाह॑नः ।  
+तं ह॒विष्म॑न्त ईळते ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -1180,12 +1459,104 @@ Agni is kindled as a Bull, like a horse bearer of the Gods; Men with oblations w
 तँ ह॒विष्म॑न्त ईडते ।
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+वृषो॒ इति॑ । अ॒ग्निः । सम् । इ॒ध्य॒ते॒ । अश्वः॑ । न । दे॒व॒ऽवाह॑नः ।  
+तम् । ह॒विष्म॑न्तः । ई॒ळ॒ते॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 वृषो॒ इति॑। अ॒ग्निः। सम्। इ॒ध्य॒ते॒। अश्वः॑। न। दे॒व॒ऽवाह॑नः। तम्। ह॒विष्म॑न्तः। ई॒ल॒ते॒। १०२.२।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *vṛṣo* ← *vṛṣaḥ* ← *vṛṣa*
+- \[noun\], nominative, singular, masculine
+- “bull; vṛṣa \[word\]; vṛṣ; Justicia gendarussa Burm.F.; bull;
+    Taurus; bull.”
+
+_________
+
+- *agniḥ* ← *agni*
+- \[noun\], nominative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *sam*
+- \[adverb\]
+- “sam; together; together; saṃ.”
+
+_________
+
+- *idhyate* ← *indh*
+- \[verb\], singular, Indikativ Pr￤s. Passiv
+- “kindle; ignite; set ablaze.”
+
+_________
+
+- *'śvo* ← *aśvaḥ* ← *aśva*
+- \[noun\], nominative, singular, masculine
+- “horse; aśva \[word\]; Aśva; stallion.”
+
+_________
+
+- *na*
+- \[adverb\]
+- “not; like; no; na \[word\].”
+
+_________
+
+- *devavāhanaḥ* ← *deva*
+- \[noun\], masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *devavāhanaḥ* ← *vāhanaḥ* ← *vāhana*
+- \[noun\], nominative, singular, masculine
+- “bringing; carrying.”
+
+_________
+
+- *taṃ* ← *tam* ← *tad*
+- \[noun\], accusative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *haviṣmanta* ← *haviṣmantaḥ* ← *haviṣmat*
+- \[noun\], nominative, plural, masculine
+- “sacrificing.”
+
+_________
+
+- *īḍate* ← *īḍ*
+- \[verb\], plural, Present indikative
+- “praise; invite; raise.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+वृषः- वर्षकः। अग्निः। समिध्यते- सम्यगुद्दीपितो भवति। अश्वः- तुरगः। न- इव। देववाहनः-  देवानां वोढा। तम्। हविष्मन्तः- चरुपुरोडाशध्यानभावनादिहव्ययुक्ताः। ईळते- स्तुवन्ति॥१४॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**वृषो** वृषेव कामानां वर्षिता **देववाहनः** । देवान् हवींषि वाहयति प्रापयतीति देववाहनः । तत्र दृष्टान्तः । **अश्वो** **न** इति । यथाश्वो राजानं वाहयति स्वपुरं प्रापयतीति । वाहनमश्वः । तद्वत्  वाहनभूतो यः **अग्निः** **समिध्यते** आज्याहुतिप्रदानेन सम्यक् दीप्यते **तं** तादृशमग्निं **हविष्मन्तः**
+संभृतहविष्का यजमानाः **ईळते** कर्मसिद्ध्यर्थं स्तुवन्ति ॥ वृषा उ। गुणः । उञमवलम्ब्य प्रगृह्यसंज्ञा । देववाहनः । वह प्रापणे ' इत्यस्माण्ण्यन्तात्कर्तरि ल्युः । लित्स्वरः । समासे कृदुत्तरपदस्वरः ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अग्निः
 - विश्वामित्रः
@@ -1228,6 +1599,96 @@ Agni is kindled as a Bull, like a horse bearer of the Gods; Men with oblations w
 
 इति।  
 अयम् अग्निः सम्यग् इध्यते। कीदृशः। वृषः कामानां वर्षयिता। अश्वो न देव-वाहनो ऽश्व इव देवार्थस्य हविषो वोढा। तम् इमम् अग्निं हविष्मन्तो यजमानाः स्तुवते।
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“The offerers of oblations glorify that **Agni** who is the showerer (of benefits) and is the bearer of the offerings to the gods as a horse (bears his rider to his home).”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The bull Agni is kindled, conveying the gods like a horse.  
+Bearing offerings, they summon him.
+</details>
+
+<details><summary>Griffith</summary>
+
+Agni is kindled as a bull, like a horsebearer of the Gods:  
+     Men with oblations worship him.
+</details>
+
+<details><summary>Oldenberg</summary>
+
+Agni, the manly, is kindled, he who draws hither the gods like a horse. The (worshippers) rich in offerings magnify him.
+</details>
+
+<details><summary>Geldner</summary>
+
+Der Bulle Agni wird entzündet, der wie ein Roß die Götter fährt. Ihn berufen sie mit den Opfergaben.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Agni, der Stier, wird hell entflammt, gleich wie ein Ross, das Götter fährt, Ihn ehren wir mit Opfertrank.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Бык-Агни воспламеняется,  
+(Он,) словно конь, везущий богов.  
+(Люди) с жертвенными возлияниями призывают его.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- विश्वामित्रः
+- निचृद्गायत्री
+- षड्जः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर मनुष्य क्या करें, इस विषय को अगले मन्त्र में कहा है।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  जो (वृषः) वृष्टिकर्त्ता (देववाहनः) उत्तम वेग आदि गुणों को प्राप्त करानेवाला (अग्निः) अग्नि (अश्वः) शीघ्र चलनेवाले घोड़े के (न) सदृश (सम्) (इध्यते) प्रकाशित किया जाता है (तम्) उसकी (हविष्मन्तः) बहुत शीघ्र ग्रहण करने योग्य वस्तुओं से युक्त पुरुष (ईळते) स्तुति करते हैं ॥१४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे मनुष्यो ! जैसे बल और वेग से युक्त घोड़े वाहन को शीघ्र ले चलते हैं, वैसे ही अग्नि को भी समझना चाहिये और जैसे इस अग्नि के गुणों को विद्वान् लोग जानते हैं, वैसे आप लोग भी जानिये ॥१४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  यो वृषो देववाहनोऽग्निरश्वो न समिध्यते तं हविष्मन्त ईळते ॥१४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनर्मनुष्याः किं कुर्युरित्याह।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वृषः) वर्षकः (अग्निः) पावकः (सम्, इध्यते) सम्यक् प्रकाश्यते (अश्वः) आशुगामी तुरङ्गः (न) इव (देववाहनः) यो देवान् दिव्यान् वेगादिगुणान् वाहयति प्रापयति सः (तम्) (हविष्मन्तः) बहूनि हवींष्यादानानि येषान्ते (ईळते) स्तुवन्ति ॥१४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे मनुष्या यथा बलिष्ठा वेगवन्तोऽश्वा यानं सद्यो गमयन्ति तथैवाऽग्निरस्तीति वेद्यम्। यथाऽस्य गुणान् विद्वांसो जानन्ति तथैव यूयमपि जानीत ॥१४॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे माणसांनो! जसे बलवान व वेगवान घोडे वाहन शीघ्र चालवितात, तसेच अग्नीलाही समजावे व जसे या अग्नीच्या गुणांना विद्वान लोक जाणतात तसे तुम्हीही जाणा. ॥ १४ ॥
 </details>
 </details>
 </div>

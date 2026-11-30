@@ -155,6 +155,20 @@ yamáḥ ← yamá- (nominal stem)
 ए॒ताँ स्थूणां॑ पि॒तरो॑ धारयन्तु॒ तेऽत्रा॑ य॒मस्साद॑नात्ते मिनोतु ।
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+उत्ते॑ स्तभ्नामिपृथि॒वीं त्वत्परी॒मं लो॒गं नि॒दध॒न्मो अ॒हं रि॑षम्।  
+ए॒तां स्थूणां॑ पि॒तरो॑धारयन्ति ते॒ तत्र॑ य॒मः साद॑ना ते कृणोतु ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+उत् ते स्तभ्नाति पृथिवीं त्वत् परि-  
+-इमं लोकं विदधन् मो अहर्षम् ।  
+एतां स्थूणां पितरो धारयन्त्व्  
+अत्रा यमः सदना ते कृणोतु ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 उत् । ते॒ । स्त॒भ्ना॒मि॒ । पृ॒थि॒वीम् । त्वत् । परि॑ । इ॒मम् । लो॒गम् । नि॒ऽदध॑त् । मो इति॑ । अ॒हम् । रि॒ष॒म् ।  
@@ -188,6 +202,36 @@ yamáḥ ← yamá- (nominal stem)
 - सा᳓दनात् (*TS*-0/1, *RV*-0/6, *SB-M*-0/5, *SB-K*-0/4, *KS*-0/1, प्रातिपदिकम् सा᳓दन (*MW*))
 - ते
 - मिनोतु
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+उत्। ते॒। स्त॒भ्ना॒मि॒। पृ॒थि॒वीम्। त्वत्। परि॑। इ॒मम्। लो॒गम्। नि॒ऽदध॑त्। मो इति॑। अ॒हम्। रि॒ष॒म्। ए॒ताम्। स्थूणा॑म्। पि॒तरः॑। धा॒र॒य॒न्ति॒। ते॒। तत्र॑। य॒मः। सद॑ना। ते॒। कृ॒णो॒तु॒। ३.५२।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.18.13)
+
+- उ᳓त्
+- ते
+- स्तभ्नाति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *SB-M*-3, *SB-K*-3)
+- पृथिवी᳓म्
+- त्व᳓त्
+- प᳓रीमन् (*Whitney*, *SB-M*-2, *SB-K*-2)
+- लोक᳓म् (*TS*-207/676, *RV*-23/31, *TB*-99/379, *TK*-69/122, *AV*-71/191, *SB-M*-276/1217, *SB-K*-278/1171, *VS-M*-15/48, *VS-K*-13/40, *KS*-20/41, *MS*-146/479)
+- वि-द᳓धत् (*RV*-3, *AV*-2, *SB-M*-3, *SB-K*-3, *VS-M*-1, *VS-K*-1, *MS*-2)
+- मो᳓ (*TS*-2, *RV*-23, *TB*-2, *AV*-19, *SB-M*-3, *SB-K*-4, *VS-M*-4, *VS-K*-3, *KS*-2, *MS*-3)
+- अहर्षम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- एता᳓म्
+- स्थू᳓णाम्
+- पित᳓रः
+- धारयन्तु
+- अ᳓त्रा (*TS*-3, *RV*-0/1, *SB-M*-1, *SB-K*-4/8, *VS-K*-1, *KS*-1, *MS*-1/3)
+- यमः᳓
+- स᳓दना
+- ते
+- कृणोतु
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -361,6 +405,34 @@ I make the earth firm for you; may I not be violated putting this world (clod) u
 हे लोष्ट, ते त्वद्-अर्थं पृथिवीम् उत् तभ्नोमि, उत्कर्षेण स्तब्धां करोमि। हे पृथिवि, त्वत् परि तवोपरीमं लोकं लोक्यते दृश्यत इति लोको लोष्टस् तं निदधत् स्थापयन्न् अहं मो रिषं तव हिंसां मा करोमि। एतां लोष्ट-रूपां स्थूणां स्तम्भं ते तव भारो यथा न भवति तथा पितरो धारयन्तु। अत्रास्मिन् देशे यमो देवो हे लोष्ट, ते तव सादनात् स्थापन-निमित्तं मिनोतु स्थानं करोतु।
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- भुरिक् त्रिष्टुप्
+- यम, मन्त्रोक्त
+- अथर्वा
+- पितृमेध सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+पितरों और सन्तानों के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे मनुष्य !] (ते)तेरे लिये (पृथिवीम्) पृथिवी को (उत्) उत्तमता से (स्तभ्नामि) मैं [गृहस्थ]थाँभता हूँ, (त्वत् परि) तेरे सब ओर (इमम्) इस (लोगम्) निवासस्थान को (निदधत्)दृढ़ जमाता हुआ (अहम्) मैं (मो रिषम्) कभी न दुःख पाऊँ। (एताम्) इस (स्थूणाम्)नीव [घर की मूल] को (पितरः) पितर [रक्षक महात्मा लोग] (ते) तेरे लिये (धारयन्ति)धरते हैं, (तत्र) उस [नीव] पर (यमः) संयमी [शिल्पी जन] (ते) तेरे लिये (सदना)घरों को (कृणोतु) बनावे ॥५२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  सब मनुष्य भूमि कोसुथरी सुडौल बनाकर बड़े लोगों के हाथों से नींव जमवा कर अच्छे-अच्छे शिल्पियोंसे दृढ़ स्थान बनवावें, जिससे रहनेवाले सदा सुखी रहें ॥५२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ५२−(उत्) उत्तमतया (ते)तुभ्यम् (स्तभ्नामि) ष्टभि गतिप्रतिबन्धे−श्ना। धारयामि। स्थापयामि (पृथिवीम्)भूमिम् (त्वत् परि) तव परितः (इमम्) (लोगम्) लुज लुजि हिंसाबलादाननिकेतनेषु-घञ्।चजोः कु घिण्यतोः। पा० ७।२।५२। इति कुत्वं घिति प्रत्यये। निवासस्थानम् (निदधत्)दृढं धारयन् (अहम्) गृहस्थः (मो रिषम्) मैव हिंसितो भूवम् (एताम्) (स्थूणाम्)रास्नासास्नास्थूणावीणाः। उ० ३।१५। ष्ठा गतिनिवृत्तौ-न प्रत्ययः, आकारस्य ऊइत्यादेशः। तिष्ठति गृहं यस्यां ताम्। गृहमूलम् (पितरः) पालका महात्मानः (धारयन्ति) धरन्ति (ते) तुभ्यम् (तत्र) गृहमूले (यमः) संयमी। शिल्पी (सदना)गृहाणि (ते) तुभ्यम् (कृणोतु) करोतु ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -389,6 +461,33 @@ For thee I now prop up the earth around thee here; In lowering this clod may I r
 <details><summary>Geldner</summary>
 
 Ich stemme die Erde über dir empor. Wenn ich diese Scholle niederlege, möchte ich keinen Schaden nehmen. Diese Säule sollen die Väter dir festhalten. Yama soll dir dort eine Wohnstätte errichten!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+52. I brace up (*ut-stabh*) the earth from about thee; setting down this  
+clod (? *logá*), let me take no harm; this pillar do the Fathers  
+maintain for thee; let Yama there make seats for thee.
+
+##### Notes
+The corresponding RV. verse (x. 18. 13) reads in **c-d** *dhārayantu té  
+‘trā* ⌊p. *te átra*⌋, and ends with *minotu*. The TA. (in vi. 7. 1)  
+reads *tabhnomi* in **a** ⌊despite the interposition of *te:* an  
+interesting variant; cf. *Gram.* §185 c, *aty aṣṭhāt* etc.⌋; in **b**,  
+it substitutes, as do two or three mss. (including our O.) and the  
+comm., *lokám* ⌊surd⌋ for *logám* ⌊sonant: cf. note to ii. 13. 3⌋; at  
+the juncture of **c** and **d** it agrees with RV. ⌊*-yantu té ‘trā*⌋;  
+and ends with *sā́danāt te minotu*. ⌊As to *sā́danāt te*, cf. the contrary  
+blunders at xv. 10. 2; xviii. 2. 3, note.⌋ Nearly all the mss. (all save  
+our R. and one of SPP's) have *riṣan* at end of **b**; but both editions  
+emend to *riṣam* ⌊as RV. reads⌋. Our mss. vary in accent between  
+*sthūṇā́m* and *sthū́ṇāṁ;* in explanation of *etāṁ sthūṇām*, the comm.  
+says *etām prasiddhāṁ sthūṇāṁ tava gṛhanirmāṇāya*. As a *triṣṭubh*, the  
+verse has really three syllables in excess instead of one. Kāuś. quotes  
+it (86. 8) in the ceremony of interment of the bones, with the direction  
+*logān yathāparu*, doubtless '\[laying\] clods for each several joint';  
+the comm. does not notice this.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -644,6 +743,12 @@ viśvā́hā ← viśvā́hā (invariable)
 ते गृ॒हासो॑ मधु॒श्चुतो॒ विश्वाहा॑स्मै शर॒णास्स॒न्त्वत्र॑ ।
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+उच्छ्वञ्च॑मानापृथि॒वी सु ति॑ष्ठतु स॒हस्रं॒ मित॒ उप॒ हि श्रय॑न्ताम्।  
+ते गृ॒हासो॑घृत॒श्चुतः॑ स्यो॒ना वि॒श्वाहा॑स्मै शर॒णाः स॒न्त्वत्र॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 उ॒त्ऽश्वञ्च॑माना । पृ॒थि॒वी । सु । ति॒ष्ठ॒तु॒ । स॒हस्र॑म् । मितः॑ । उप॑ । हि । श्रय॑न्ताम् ।  
@@ -671,6 +776,11 @@ viśvā́hā ← viśvā́hā (invariable)
 - शरणाः᳓
 - सन्तु
 - अ᳓त्र
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+उ॒त्ऽश्वञ्च॑माना। पृ॒थि॒वी। तु। ति॒ष्ठ॒तु॒। स॒हस्र॑म्। मितः॑। उप॑। हि। श्रय॑न्ताम्। ते। गृ॒हासः॑। घृ॒त॒ऽश्चुतः॑। स्यो॒नाः। वि॒श्वाहा॑। अ॒स्मै॒। श॒र॒णाः। स॒न्तु॒। अत्र॑। ३.५१।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -824,6 +934,34 @@ O earth, you are comfort-giving one, may thousand measured ones (sugars) depend 
 हे पृथिवि, हि यस्माद् उच्छ्वञ्चमानोत्कर्षेण सुखं कुर्वाणा तिष्ठसि। तस्मात् कारणान् मितो मीयमानाः सहस्रं लोष्टा उपश्रयन्तां त्वाम् आश्रयन्तु। एतं वा मुख्यं लोष्टम् आश्रयन्तु। ते सर्वे लोष्टा मधुश्चुतो माधुर्य-रस-स्राविणो गृहा भूत्वा विश्वाहा सर्वेष्व् अप्य् अहःस्वस्मै स्थाप्यमान-लोष्टाय शरणा अत्र रक्षितारः सन्तु।
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- त्रिष्टुप्
+- यम, मन्त्रोक्त
+- अथर्वा
+- पितृमेध सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+पितरों और सन्तानों के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (उच्छ्वञ्चमाना) फूलतीहुई (पृथिवी) पृथिवी (सु) अच्छे प्रकार (तिष्ठतु) ठहरी रहे, (सहस्रम्) सहस्रप्रकार से (मितः) फैले हुए स्थान [दुर्ग आदि] (हि) अवश्य (उप श्रयन्ताम्) आश्रयलेवें। (ते) यह (गृहासः) घर (घृतश्चुतः) घी से सींचनेवाले, (स्योनाः) सुख करनेहारे और (शरणाः) शरण देनेवाले (विश्वाहा) सब दिन (अत्र) यहाँ पर (अस्मै) इसपुरुष के लिये (सन्तु) होवें ॥५१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्यों को योग्य हैकि पृथिवी को भले प्रकार उपकारी करके अच्छे-अच्छे दृढ़ सुखदायक स्थान बनावें॥५१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ५१−(उच्छ्वञ्चमाना) म० ५०। पुलकितावयवा (पृथिवी) (सु) (तिष्ठतु) (सहस्रम्)सहस्रप्रकारेण (मितः) डुमिञ् प्रक्षेपणे-क्विप्, तुक्। प्रक्षिप्ता विस्तृतादुर्गादिनिवासाः (हि) निश्चयेन (उपश्रयन्ताम्) आश्रिता भवन्तु (ते) दृश्यमानाः (गृहासः) गृहाः (घृतश्चुतः) श्चुतिर् क्षरणे-क्विप्। घृतेन क्षारयितारः।सेक्तारः (स्योनाः) सुखकराः (विश्वाहा) सर्वाण्यहानि (अस्मै) पुरुषाय (शरणाः)शरण-अर्शआद्यच्। आश्रयभूताः (सन्तु) (अत्र) अस्मिंल्लोके ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -858,6 +996,27 @@ Now opening wide may here the earth stand steadfast, May here a thousand columns
 <details><summary>Geldner</summary>
 
 Sich aufwölbend soll die Erde recht feststehen, denn tausend Pfosten sollen angebracht werden. Diese Wohnung soll schmalztriefend sein und allezeit ihm dort eine Zuflucht gewähren.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+51. Let the earth kindly remain swelling up, for let a thousand props  
+support (*upa-śri*) it; let these houses, dripping with ghee, pleasant,  
+be forever a refuge for him there (*átra*).
+
+##### Notes
+⌊As to *uchváñc-*, see note to vs. 50.⌋ The verse is RV. x. 18. 12,  
+which in **c** reads *bhavantu* for *syonā́s*. TA. (in vi. 7. 1) has in  
+**a** *úchmáñc-* ⌊so Calc. ed.: Poona has *ucchmáñc-*⌋ and *hí*  
+⌊*tíṣṭhasi*⌋ for *sú* ⌊*tiṣṭhatu*⌋; in **b** it leaves *śrayantām*  
+unaccented (if it be not a misprint); ⌊so Calc.: Poona has it rightly  
+*śráy-*;⌋ in **c** it ⌊has *madhuścúto* for *ghṛtaścúto*, and⌋ omits  
+*syonā́s* (or *bhavantu*); ⌊and begins **d** with *víśvā́hā:* so accented  
+in both ed's, as if it were two words, as in RV. i. 52. 11; 130. 2 (*áhā  
+víśvā*); iii. 54. 22⌋. The comm. reads in **b** *mithas*, but explains  
+it as if *mitas* (*mīyamānā oṣadhayaḥ*). The Anukr. takes no notice of  
+the extra syllable in **a**.
 </details>
 
 <details><summary>Grassmann</summary>

@@ -6671,42 +6671,87 @@ Er schlingt sich um den Arm wie eine Schlange, der Sehne Anprall um ihn her verw
 गो᳓भिस्स᳓न्नद्धो असि वीड᳓यस्वास्थाता᳓ ते जयतु जे᳓त्वानि ।
 </details>
 
-<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/125_vIrasya_rathaH/01_vanaspate_vIDvango.md">
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/26_vanaspate_vIDvango.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-वन॑स्पते वी॒ड्वऽङ्गो॒ हि भू॒या अ॒स्मत्स॑खा प्र॒तर॑णः सु॒वीरः॑ ।  
-गोभिः॒ संन॑द्धो असि वी॒डय॑स्वास्था॒ता ते॑ जयतु॒ जेत्वा॑नि ॥१॥
+- देवता - रथः
+- ऋषिः - गर्गः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Mayst thou, O Tree, be firm indeed in body, our friend that furthers us, a goodly hero. Put forth thy strength, compact with thongs of leather, and let thy rider win all spoils of battle.
+व᳓नस्पते वीडु᳓अङ्गो हि᳓ भूया᳓  
+अस्म᳓त्सखा प्रत᳓रणः सुवी᳓रः  
+गो᳓भिः सं᳓नद्धो असि वीळ᳓यस्व  
+आस्थाता᳓ ते जयतु जे᳓तुवानि
 </details>
 
-<details><summary>Keith</summary>
+<details><summary>Vedaweb annotation</summary>
 
-O lord of the forest, be strong of limb,  
-Our comrade, efficacious, of great strength;  
-Thou art tied with cowhide, be thou strong;  
-Let him that mounteth thee conquer what is to be conquered.
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+bhūyā́ḥ ← √bhū- (root)  
+{number:SG, person:2, mood:OPT, tense:AOR, voice:ACT}
+
+hí ← hí (invariable)  
+{}
+
+vánaspate ← vánaspáti- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+vīḍvàṅgaḥ ← vīḍvàṅga- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+asmátsakhā ← asmátsakhi- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+pratáraṇaḥ ← pratáraṇa- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+suvī́raḥ ← suvī́ra- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+asi ← √as- 1 (root)  
+{number:SG, person:2, mood:IND, tense:PRS, voice:ACT}
+
+góbhiḥ ← gáv- ~ gó- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+sáṁnaddhaḥ ← √nah- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+vīḷáyasva ← √vīḍ- ~ √vīḷ- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:MED}
+
+āsthātā́ ← āsthātár- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+jayatu ← √ji- 1 (root)  
+{number:SG, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+jétvāni ← jétva- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+te ← tvám (pronoun)  
+{case:DAT, number:SG}
 </details>
 
-<details><summary>Griffith (माध्यन्दिनम्)</summary>
+<details><summary>मूलम् - शाकलम्</summary>
 
-Lord of the Wood, be firm and strong in body: be, bearing us, a brave victorious hero. Show forth thy strength, compact with straps of leather, and let thy rider win all spoils of battle.
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-O Lord of the Forest, be firm of limb, our friend, carrying us through, with good heroes;  
-you are bound together with cow-[hides]; be strong! May your driver conquer what is to be conquered!
-</details>
-
-<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
-
-O lord of the forest, be firm of limb, our friend, saving us, having good heroes!  
-You are bound with leather-thongs; make yourself firm! May he who mounts you conquer what is to be won!
+वन॑स्पते वी॒ड्व॑ङ्गो॒ हि भू॒या अ॒स्मत्स॑खा प्र॒तर॑णः सु॒वीरः॑ ।  
+गोभिः॒ सन्न॑द्धो असि वी॒ळय॑स्वास्था॒ता ते॑ जयतु॒ जेत्वा॑नि ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -6753,7 +6798,13 @@ You are bound with leather-thongs; make yourself firm! May he who mounts you con
 -आस्थाता ते जयतु जेत्वानि ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+वन॑स्पते । वी॒ळुऽअ॑ङ्गः । हि । भू॒याः । अ॒स्मत्ऽस॑खा । प्र॒ऽतर॑णः । सु॒ऽवीरः॑ ।  
+गोभिः॑ । सम्ऽन॑द्धः । अ॒सि॒ । वी॒ळय॑स्व । आ॒ऽस्था॒ता । ते॒ । ज॒य॒तु॒ । जेत्वा॑नि ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 वन॑स्पते। वी॒डुऽअ॑ङ्गः। हि। भू॒याः। अ॒स्मत्ऽस॑खा। प्र॒ऽतर॑णः। सु॒ऽवीरः॑। गोभिः॑। सम्ऽन॑ध्दः। अ॒सि॒। वी॒डय॑स्व। आ॒ऽस्था॒ता। ते॒। ज॒य॒तु॒। जेत्वा॑नि। १२५.१।
 </details>
@@ -6773,30 +6824,9 @@ You are bound with leather-thongs; make yourself firm! May he who mounts you con
 वन॑स्पते । वी॒ड्व॑ङ्ग॒ इति॑ वी॒डु-अ॒ङ्गः॒ । हि । भू॒याः । अ॒स्मत्स॒खेत्य॒स्मत्-स॒खा॒ । प्र॒तर॑ण॒ इति॑ प्र-तर॑णः । सु॒वीर॒ इति॑ सु-वीरः॑ ॥ गोभिः॑ । सन्न॑द्ध॒ इति॒ सम्-न॒द्धः॒ । अ॒सि॒ । वी॒डय॑स्व । आ॒स्था॒तेत्या॑-स्था॒ता । ते॒ । ज॒य॒तु॒ । जेत्वा॑नि ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-(Non-differing pada-s from the almost identical AV-6.125.1)
-
-- व᳓नस्पते
-- वीड्व᳙ङ्गः (*MS*-1, *TS*-1, *SB-M*-2, *SB-K*-2, *VS-K*-1)
-- हि᳓
-- भूयाः᳓
-- अस्म᳓त्-सखा
-- प्र-त᳓रणः
-- सु-वी᳓रः
-- गो᳓भिः
-- स᳓म्-नद्धः
-- असि
-- वीड᳓यस्व
-- आ-स्थाता᳓
-- ते
-- जयतु
-- जे᳓त्वानि
-</details>
-
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-6.125.1)
+(Non-differing pada-s from the almost identical RV-6.47.26)
 
 - व᳓नस्पते
 - वीड्व᳙ङ्गः (*TS*-1, *SB-M*-2, *SB-K*-2, *VS-K*-1, *MS*-1)
@@ -6815,7 +6845,136 @@ You are bound with leather-thongs; make yourself firm! May he who mounts you con
 - जे᳓त्वानि
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *vanaspate* ← *vanaspati*
+- \[noun\], vocative, singular, masculine
+- “tree; banyan; vanaspati \[word\]; vanaspativarga; vaṭādi.”
+
+_________
+
+- *vīḍvaṅgo* ← *vīḍu*
+- \[noun\]
+- “hard; firm.”
+
+_________
+
+- *vīḍvaṅgo* ← *aṅgaḥ* ← *aṅga*
+- \[noun\], nominative, singular, masculine
+- “body part; body; part; limb; extremity; Vedāṅga; section; root;
+    army unit; aṅga \[word\]; subsection; aṅgamantra; part; body;
+    ingredient.”
+
+_________
+
+- *hi*
+- \[adverb\]
+- “because; indeed; for; therefore; hi \[word\].”
+
+_________
+
+- *bhūyā* ← *bhūyāḥ* ← *bhū*
+- \[verb\], singular, Prekativ
+- “become; be; originate; transform; happen; result; exist; be born;
+    be; be; come to life; grow; elapse; come to mind; thrive; become;
+    impend; show; conceive; understand; stand; constitute; serve; apply;
+    behave.”
+
+_________
+
+- *asmatsakhā* ← *asmad* ← *mad*
+- \[noun\]
+- “I; mine.”
+
+_________
+
+- *asmatsakhā* ← *sakhā* ← *sakhi*
+- \[noun\], nominative, singular, masculine
+- “friend; companion; sakhi \[word\].”
+
+_________
+
+- *prataraṇaḥ* ← *prataraṇa*
+- \[noun\], nominative, singular, masculine
+- “prolonging; beneficial.”
+
+_________
+
+- *suvīraḥ* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *suvīraḥ* ← *vīraḥ* ← *vīra*
+- \[noun\], nominative, singular, masculine
+- “hero; man; Vīra; vīra; vīra \[word\]; Vīra.”
+
+_________
+
+- *gobhiḥ* ← *go*
+- \[noun\], instrumental, plural, masculine
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *saṃnaddho* ← *saṃnaddhaḥ* ← *saṃnah* ← *√nah*
+- \[verb noun\], nominative, singular
+- “arm; bind; prepare.”
+
+_________
+
+- *asi* ← *as*
+- \[verb\], singular, Present indikative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *vīﾱayasvāsthātā* ← *vīḍayasva* ← *vīḍay* ← *√vīḍ*
+- \[verb\], singular, Present imperative
+- “solidify; strengthen.”
+
+_________
+
+- *vīﾱayasvāsthātā* ← *āsthātā* ← *āsthātṛ*
+- \[noun\], nominative, singular, masculine
+
+_________
+
+- *te* ← *tvad*
+- \[noun\], genitive, singular
+- “you.”
+
+_________
+
+- *jayatu* ← *ji*
+- \[verb\], singular, Present imperative
+- “overcome; cure; win; conquer; control; win; succeed; remove; beat;
+    govern; surpass; suppress.”
+
+_________
+
+- *jetvāni* ← *ji*
+- \[verb noun\], accusative, plural
+- “overcome; cure; win; conquer; control; win; succeed; remove; beat;
+    govern; surpass; suppress.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+वनस्पते। वीड्वङ्गः- दृढाङ्गः। हि- खलु। भूयाः- भव। अस्मत्सखा- अस्माकं मित्रभूतः।  प्रतरणः- तारकः। सुवीरः। गोभिः- तेजोभिः। सन्नद्धः। असि- भवसि। वीळयस्व- दृढीकुरु। ते-  तव। आस्थाता- उपासकः। जेत्वानि- जेतव्यानि। जयतु॥२६॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **वनस्पते** वनस्पतिविकार रथ त्वं वीड्वङ्गः दृढावयवः **भूयाः** भव । **अस्मत्सखा** वयं सखायो यस्य स तादृशश्च भव । **प्रतरणः** प्रवर्धयिता **सुवीरः** शोभनैर्वीरैः शूरभटैः पुत्रादिभिर्वा युक्तश्च भव । अपि च त्वं **गोभिः** गोविकारैश्चर्मभिः **संनद्धो** **असि** सम्यक् बद्धो भवसि । तादृशस्त्वं **वीळयस्व** अस्मान् दृढीकुरु । **ते** तव **आस्थाता** त्वयि अवस्थितो रथी च **जेत्वानि** जेतव्यानि शत्रुसैन्यानि **जयतु** ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - वनस्पतिः
 - अथर्वा
@@ -6925,6 +7084,144 @@ You are bound with leather-thongs; make yourself firm! May he who mounts you con
 <details><summary>Schroeder - टिप्पणी</summary>
 
 - **[637_13]** Ch स्थातां; vgl. RV 6, 47, 26. (Ch स्थातां; cf. RV 6, 47, 26.)
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“(Chariot made of the) forest lord, be strong of fabric; be our friend; be our protector, and be manned by warriors; you are wrapped with cow-hides; keep us steady; and may he who rides in you be victorious over conquered (foes).”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Be manned by warriors: suvīro **bhava** = śūrabhaṭt.aiḥ putrādibhir vā **yuktaḥ**, joined with warriors, or with sons and the rest; you are wrapped with cow-hides: **gobhiḥ** sannaddhosi = you are bound together by cow; govikāraiḥ, by what are formed from cattle; in the next ṛca, gobhirāvṛtam = carmabhiḥ parita aveṣṭitam, encompassed round with hides, as if the exterior of the war-chariot especially were so strengthened; or, encompassed with rays of light, or with splendours, gobhiḥ, tejobhiḥ
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+O tree, because you should become firm-limbed, a comrade to us,  furthering (us), affording good heroes,  
+you are knotted together with cows [=leather (straps)]. Be firm! Let the  one who mounts you win what is to be won.
+</details>
+
+<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/26-31.md">
+<details><summary><h2>26-31 ...{Loading}...</h2></summary>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+These vss. are repeated in the Aśvamedha section of several early Vedic ritual texts, directly after the 1st 14 vss. of the weapon hymn VI.75 (e.g., VS XXIX.52-57, TS IV.6.6.
+</details>
+
+</details>
+</div>
+
+<details><summary>Griffith</summary>
+
+Lord of the wood, be firm and strong in body: be, bearing us, a brave victorious hero  
+     Show forth thy strength, compact with straps of leather, and let thy rider win all spoils of battle.
+</details>
+
+<details><summary>Geldner</summary>
+
+So mögest du denn, o Baum, fest an Gliedern sein, unser Kamerad, der weiterhilft, ein guter Held. Du bist mit Rindsleder zusammengebunden; halte fest! Dein Wagenlenker soll die Beute ersiegen.
+</details>
+
+<details><summary>Whitney</summary>
+
+वन॑स्पते वी॒ड्वऽङ्गो॒ हि भू॒या अ॒स्मत्स॑खा प्र॒तर॑णः सु॒वीरः॑ ।  
+गोभिः॒ संन॑द्धो असि वी॒डय॑स्वास्था॒ता ते॑ जयतु॒ जेत्वा॑नि ॥१॥
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Mayst thou, O Tree, be firm indeed in body, our friend that furthers us, a goodly hero. Put forth thy strength, compact with thongs of leather, and let thy rider win all spoils of battle.
+</details>
+
+<details><summary>Keith</summary>
+
+O lord of the forest, be strong of limb,  
+Our comrade, efficacious, of great strength;  
+Thou art tied with cowhide, be thou strong;  
+Let him that mounteth thee conquer what is to be conquered.
+</details>
+
+<details><summary>Griffith (माध्यन्दिनम्)</summary>
+
+Lord of the Wood, be firm and strong in body: be, bearing us, a brave victorious hero. Show forth thy strength, compact with straps of leather, and let thy rider win all spoils of battle.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Lord of the Forest, be firm of limb, our friend, carrying us through, with good heroes;  
+you are bound together with cow-[hides]; be strong! May your driver conquer what is to be conquered!
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+O lord of the forest, be firm of limb, our friend, saving us, having good heroes!  
+You are bound with leather-thongs; make yourself firm! May he who mounts you conquer what is to be won!
+</details>
+
+<details><summary>Grassmann</summary>
+
+O Wagengestell, sei fest an deinen Gliedern, uns ein Gefährte, vordringend, heldenfahrend; mit Riemen bist du geschnürt, zeige dich fest; der auf dir steht, möge erbeuten, was zu erbeuten ist.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+О дерево, будь же крепко членами,  
+Наш товарищ, выручающий (нас) добрый герой!  
+Ты связано коровьими (ремнями) – держись крепко!  
+Взошедший на тебя пусть завоюет добычу!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- रथः
+- गर्गः
+- भुरिक्पङ्क्ति
+- पञ्चमः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर वह राजा कैसे मित्रों की इच्छा करे, इस विषय को कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (वनस्पते) किरणों के पालन करनेवाले सूर्य्य के समान वर्त्तमान (हि) जिससे (वीङ्वङ्गः) बलिष्ठ अङ्ग जिसके वह (प्रतरणः) पार करनेवाले (सुवीरः) अच्छे प्रकार वीरों से युक्त (गोभिः) उत्तम प्रकार शिक्षित वाणियों के साथ (सन्नद्धः) अच्छे प्रकार तैयार हुए आप (असि) हो इससे (अस्मत्सखा) हम लोगों के मित्र (भूयाः) हूजिये और (आस्थाता) स्थिति से युक्त हुए हम लोगों को (वीळयस्व) दृढ़ कराइये (ते) आपकी सेना (जेत्वानि) जीतने योग्य शत्रुओं की सेनाओं को (जयतु) जीते ॥२६॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्यों को चाहिये कि धार्मिक बलवान् के साथ मित्रता करें, जिससे सर्वदा विजय हो ॥२६॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे वनस्पते ! हि यतो वीङ्वङ्गः प्रतरणः सुवीरो गोभिस्सह सन्नद्धस्त्वमसि तस्मादस्मत्सखा भूयाः। आस्थाता सन्नस्मान् वीळयस्व ते सेना जेत्वानि जयतु ॥२६॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनः स राजा कीदृशान् सुहृद इच्छेदित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वनस्पते) वनानां किरणानां पालकः सूर्य इव (वीड्वङ्गः) वीळूनि बलिष्ठान्यङ्गानि यस्य सः (हि) यतः (भूयाः) (अस्मत्सखा) अस्माकं मित्रम् (प्रतरणः) प्रतारकः (सुवीरः) सुष्ठु वीरयुक्तः (गोभिः) सुशिक्षिताभिर्वाग्भिः (सन्नद्धः) सम्यक् सज्जः (असि) (वीळयस्व) दृढान् कारय (आस्थाता) आस्थायुक्तः (ते) तव (जयतु) (जेत्वानि) जेतुं योग्यानि शत्रुसैन्यानि ॥२६॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्यैर्धार्मिकेन बलवता मित्रता कार्या येन सर्वदा विजयः स्यात् ॥२६॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  माणसांनी धार्मिक बलवानांबरोबर मैत्री करावी ज्यामुळे नेहमी विजय प्राप्त व्हावा. ॥ २६ ॥
 </details>
 </details>
 </div>
@@ -7102,6 +7399,12 @@ ratha ← rátha- (nominal stem)
 देव रथ प्रति हव्या गृभाय ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इन्द्र॒स्यौजो॑ म॒रुता॒मनी॑कं मि॒त्रस्य॒ गर्भो॒ वरु॑णस्य॒ नाभिः॑।  
+स इ॒मां नो॑ ह॒व्यदा॑तिं जुषा॒णो देव॑ रथ॒ प्रति॑ ह॒व्या गृ॑भाय ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इन्द्र॑स्य । वज्रः॑ । म॒रुता॑म् । अनी॑कम् । मि॒त्रस्य॑ । गर्भः॑ । वरु॑णस्य । नाभिः॑ ।  
@@ -7116,6 +7419,11 @@ ratha ← rátha- (nominal stem)
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 इन्द्र॑स्य । वज्रः॑ । म॒रुता॑म् । अनी॑कम् । मि॒त्रस्य॑ । गर्भः॑ । वरु॑णस्य । नाभिः॑ ॥ सः । इ॒माम् । नः॒ । ह॒व्यदा॑ति॒मिति॑ ह॒व्य-दा॒ति॒म् । जु॒षा॒णः । देव॑ । र॒थ॒ । प्रतीति॑ । ह॒व्या । गृ॒भा॒य॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इन्द्र॑स्य। ओजः॑। म॒रुता॑म्। अनी॑कम्। मि॒त्रस्य॑। गर्भः॑। वरु॑णस्य। नाभिः॑। सः। इ॒माम्। नः॒। ह॒व्यऽदा॑तिम्। जु॒षा॒णः। देव॑। र॒थ॒। प्रति॑। ह॒व्या। गृ॒भा॒य॒। १२५३।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -7283,6 +7591,34 @@ _________
 यथेन्द्रस्य वज्रोऽत्यन्तं दृढः, यथा च मरुतामनीकं सैन्यं बहुभिर्मटैरुपेतं, यथा मित्रस्य गर्भोऽत्यन्तं सुरक्षितः, यथा वरुणस्य नाभिः केनापि तिरस्कर्तुमशक्यस्तथाविधैर्गुणैरुपेत हे देव रथ नोऽस्मदीयामिमां हव्यदातिं हविर्दानं जुषाणो हव्याऽस्मद्दत्तानि हव्यानि प्रति गृभाय प्रत्येकं गृहाण।
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- वनस्पतिः
+- अथर्वा
+- त्रिष्टुप्
+- वीर रथ सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+सेना और सेनापति के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे राजन् ! यहाँ पर] (मरुताम्) शूरों का (अनीकम्) सेनादल, (इन्द्रस्य) बिजुली का (ओजः) बल, (मित्रस्य) प्राण [चढ़नेवाले वायु] का (गर्भः) गर्भ [अधिष्ठान] और (वरुणस्य) अपान [उतरनेवाले वायु] का (नाभिः) नाभि [मध्यस्थान] है। (सः) सो तू (देव) हे प्रकाशमान ! (रथ) रमणीयस्वरूप विद्वान् ! (नः) हमारे लिये (इमाम्) इस (हव्यदातिम्) देने योग्य पदार्थों की दान क्रिया को (जुषाणः) सेवता हुआ (हव्या) ग्राह्य वस्तुओं को (प्रति) प्रतीति के साथ (गृभाय) ग्रहण कर ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जिस सेना में शूर वीर सैनिक बिजुली की शक्ति और वायु के चढ़ाव-उतार क्रियाओं में कुशल होते है, वे सेनापति और सेनादल परस्पर सहाय करके विजयी होते हैं ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(इन्द्रस्य) विद्युतः (ओजः) बलम् (मरुताम्) अ० १।२०।१। शूराणाम्, (अनीकम्) सैन्यम् (मित्रस्य) प्राणस्य (गर्भः) आधारः (वरुणस्य) अपानस्य (नाभिः) बन्धनम्। मध्यस्थानम् (सः) स त्वम् (नः) अस्मभ्यम् (हव्यदातिम्) दातव्यदानक्रियाम् (जुषाणः) सेवमानः (देव) हे दिव्यविद्य (रथ) रमणीयस्वरूप (प्रति) प्रतीत्या (हव्या) ग्राह्यवस्तूनि (गृभाय) गृहाण ॥
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
 
 फिर उसी विषय को अगले मन्त्र में कहा है ॥
@@ -7376,6 +7712,21 @@ enjoying this our oblation-gift, O divine chariot, accept the offerings!
 <details><summary>Geldner</summary>
 
 Des Indra Donnerkeil, die Heeresspitze der Marut, das Kind des Mitra, des Varuna Nabel bist du. Laß dir diesen Opferanteil von uns gefallen; nimm, du göttlicher Wagen, die Opfergaben an!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+3. Indra's force, the Maruts' front (*ánīka*), Mitra's embryo, Varuṇa's  
+navel—do thou, enjoying this oblation-giving of ours, O divine chariot,  
+accept the oblations.
+
+##### Notes
+All the other versions have *vájras* for *ójas* in '**a**, and Ppp.  
+agrees with them. All, too (not Ppp.), combine *sé ’mā́m* at beginning of  
+**c**, against the requirement of the meter. The GB. quotes (i. 2. 21)  
+the *pratīka* of this verse in its form as given by our text. ⌊Ppp. has  
+*dharuṇasya* for *vár-* in **b**.⌋
 </details>
 
 <details><summary>Grassmann</summary>
@@ -7584,6 +7935,12 @@ sedha ← √sidh- (root)
 दूराद् दवीयो अप सेध शत्रून् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+उप॑ श्वासय पृथि॒वीमु॒त द्यां पु॑रु॒त्रा ते॑ वन्वतां॒ विष्ठि॑तं॒ जग॑त्।  
+स दु॑न्दुभे स॒जूरिन्द्रे॑ण दे॒वैर्दू॒राद्दवी॑यो॒ अप॑ सेध॒ शत्रू॑न् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 उप॑ । श्वा॒स॒य॒ । पृ॒थि॒वीम् । उ॒त । द्याम् । पु॒रु॒ऽत्रा । ते॒ । म॒नु॒ता॒म् । विऽस्थि॑तम् । जग॑त् ।  
@@ -7629,6 +7986,11 @@ sedha ← √sidh- (root)
 - अ᳓प
 - सेध
 - श᳓त्रून्
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+उप॑। श्वा॒स॒य॒। पृ॒थि॒वीम्। उ॒त। द्याम्। पु॒रु॒ऽत्रा। ते॒। व॒न्व॒ता॒म्। विऽस्थि॑तम्। जग॑त्। सः। दु॒न्दु॒भे॒। स॒ऽजूः। इन्द्रे॑ण। दे॒वैः। दू॒रात्। दवी॑यः। अप॑। से॒ध॒। शत्रू॑न्। १२६.१।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -7816,6 +8178,34 @@ _________
 - **[638_2]** So corr. Ch विष्टितां; vgl. RV 6, 47, 29; MS3, 16, 3 u. s. w. (Thus emended; Ch reads विष्टितां; cf. RV 6, 47, 29; MS3, 16, 3, etc.)
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- दुन्दुभिः
+- अथर्वा
+- भुरिक्त्रिष्टुप्
+- दुन्दुभि सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा और सेना के कर्तव्यों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे राजन्] (पृथिवीम्) भूमि वा अन्तरिक्ष को (उत) और (द्याम्) सूर्य वा बिजुली में (उप) उपयोग के साथ (श्वासय) जीवन डाल, (पुरुत्रा) अनेक पदार्थों में (ते) तेरे लिये (विष्ठितम्) व्याप्त (जगत्) जगत् की (वन्वताम्) वे [वीर लोग] याचना करें। (दुन्दुभे) हे दुन्दुभि [ढोल] के सदृश गर्जनेवाले वीर ! (सः) सो तू (इन्द्रेण) ऐश्वर्य व बिजुली के अस्त्र समूह से और (देवैः) विजयी वीरों से (सजूः) प्रीति करता हुआ (दूरात्) दूर से (दवीयः) अति दूर (शत्रून्) शत्रुओं को (अपसेध) हटा दे ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  राजा वीरों द्वारा बिजुली आदि के अस्त्र-शस्त्रों से शत्रुओं को हटा कर चक्रवर्ती राज्य करके आकाश और भूमि पर शान्ति करे ॥१॥   मन्त्र १, ३ कुछ भेद से ऋग्वेद में है−म० ६।४७।२९, ३१, यजु० २९।५५।५७। इन मन्त्रों का अर्थ भगवान् दयानन्द सरस्वती के आधार पर किया गया है ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १−(उप) उपयोगेन (श्वासय) प्राणय। आश्रय (पृथिवीम्) भूमिमन्तरिक्षं वा (उत) अपि (द्याम्) सूर्यं विद्युतं वा (पुरुत्रा) बहुषु पदार्थेषु (ते) तुभ्यम् (वन्वताम्) वनु याचने। याचन्तां वीराः (विष्ठितम्) व्याप्तम् (जगत्) जगद्राज्यम् (सः) स त्वम् (दुन्दुभे) अ० ५।२०।१। दुन्दुभिरिव गर्जक (सजूः) अ० ६।३५।२। प्रीतिसहितः (इन्द्रेण) विद्युदस्त्रेण (देवैः) विजिगीषुभिर्वीरैः (दूरात्) (दवीयः) दूर−ईयसुन्। स्थूलदूरयुव० पा० ६।४।१५६। इति रलोपः पूर्वस्य च गुणः। अदूरतरम् (अपसेध) अपनय (शत्रून्) ॥
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
 
 फिर उसी विषय को अगले मन्त्र में कहा है ॥
@@ -7905,6 +8295,21 @@ O drum, united with Indra, with the gods, drive the enemies far away, farther th
 <details><summary>Geldner</summary>
 
 Mach die Erde und den Himmel erdröhnen! Die vielerorts verbreitete Kreatur soll deiner gedenken. Im Verein mit Indra und den Göttern vertreibe du Pauke die Feinde in fernste Ferne!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+1. Blast thou unto heaven and earth; in many places let them win for  
+thee the scattered living creatures (*jágat*); do thou, O drum, allied  
+with Indra \[and\] the gods, drive away our foes further than far.
+
+##### Notes
+The second pāda is translated according to the reading of our text,  
+whose *vanvatām*, however, can hardly be otherwise than a corruption of  
+the *manutām* of the other texts; Ppp. has instead *sunutām*, which is  
+yet worse; the comm. has *vanutām*. MS. has, in **d**, *ārā́t for*  
+dūrā́t*.*
 </details>
 
 <details><summary>Grassmann</summary>
@@ -8111,6 +8516,12 @@ vīḷáyasva ← √vīḍ- ~ √vīḷ- (root)
 अपप्रोथ दुन्दुभे दुच्छुना इत इन्द्रस्य मुष्टिरसि वीडयस्व
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+आ क्र॑न्दय॒ बल॒मोजो॑ न॒ आ धा॑ अ॒भि ष्टन दुरि॒ता बाध॑मानः।  
+अप॑ सेध दुन्दुभे दु॒च्छुना॑मि॒त इन्द्र॑स्य मु॒ष्टिर॑सि वी॒डय॑स्व ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 आ । क्र॒न्द॒य॒ । बल॑म् । ओजः॑ । नः॒ । आ । धाः॒ । निः । स्त॒नि॒हि॒ । दुः॒ऽइ॒ता । बाध॑मानः ।  
@@ -8151,6 +8562,11 @@ vīḷáyasva ← √vīḍ- ~ √vīḷ- (root)
 - असि
 - वि (तिङि चोदात्तवति पा॰ ८.१.७१, *TB*-45, *TK*-3, *AV*-1, *SB-M*-424, *SB-K*-339, *VS-M*-2, *VS-K*-2, *KS*-33)
 - ईड᳓यस्व (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, णिच् पा॰ ३.१.३)
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+आ। क्र॒न्द॒य॒। बल॑म्। ओजः॑। नः॒। आ। धाः॒। अ॒भि। स्त॒न॒। दुः॒ऽइ॒ता। बाध॑मानः। अप॑। से॒ध॒। दु॒न्दु॒भे॒। दु॒च्छुना॑म्। इ॒तः। इन्द्र॑स्य। मु॒ष्टिः। अ॒सि॒। वी॒डय॑स्व। १२६.२।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -8323,6 +8739,34 @@ _________
 हे दुन्दुभे बलं परकीयसैन्यं प्रत्याक्रन्दयाऽऽक्रोशं कुरु।   अमुं जह्यमुं प्रहरेत्यत्यन्तभीतिहेतुं शब्दं कुरु।   नोऽस्माकप्रोजो बलमाधा आधेहि सम्यक्संपादय।   दुरिता बाधमानोऽस्मदीयानि दुरितानि विनाशयन्निष्टनिहि गर्जनसमानमस्मदुत्साहहेतुं शब्दं कुरु।   दुच्छुनान्दुष्टचित्तान्पुरुषानितोऽस्मादपप्रो  २२०६ थापसारय।   त्वमिन्द्रस्य मुष्टिरसि वज्रधारमकुष्टिसमानोस्यतो वडियस्व दृढी भव।   ईद्रृशैर्द्रुन्द्रुभिध्वनिभिः सहितोऽयं रथः प्रवर्तत इति तात्पर्यार्थः॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- दुन्दुभिः
+- अथर्वा
+- भुरिक्त्रिष्टुप्
+- दुन्दुभि सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा और सेना के कर्तव्यों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे राजन् !] (बलम्) बल और (ओजः) पराक्रम (नः) हमें (आ धाः) अच्छे प्रकार दे, [शत्रुओं को] (आ क्रन्दय) सब ओर से .... और (दुरिता) कष्टों को (बाधमानः) हटाता हुआ (अभि) सब ओर (स्तन) मेघध्वनि कर। (दुन्दुभे) हे दुन्दुभी [के समान गरजनेवाले !] (इतः) यहाँ से (दुच्छुनाम्) दुष्ट गति को (अप सेध) हटा दे, तू (इन्द्रस्य) बिजुली की (मुष्टिः) मूँठ [के समान दुष्टों को मारनेवाला] (असि) है, [राज्य को] (वीडयस्व) दृढ कर ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जैसे राजा बलवान् होकर यथावत् अस्त्र-शस्त्रों से शत्रुओं को जीतकर प्रजापालन करता है, वैसे ही मनुष्य आत्मदोष मिटा कर धर्मिष्ठ होवें ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(आ) समन्तात् (क्रन्दय) रोदय शत्रून् (बलम्) (ओजः) पराक्रमम् (नः) अस्मभ्यम् (आ) (धा) धेहि (अभि) सर्वतः (स्तन) स्तन मेघशब्दे। मेघध्वनिं कुरु (दुरिता) कष्टानि (बाधमानः) निवारयन् (अप सेध) अपगमय (दुन्दुभे) दुन्दुभिरिव शब्दायमान (दुच्छुनाम्) अ० ५।१७।४। दुर्गतिम् (इतः) अस्माद् देशात् (इन्द्रस्य) विद्युतः (मुष्टिः) मुष्टिरिव दुष्टानां हन्ता (असि) (वीडयस्व) बलयस्व राज्यम् ॥
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
 
 राजपुरुषों को क्या करना चाहिए, इस विषय को अगले मन्त्र में कहा है ॥
@@ -8408,6 +8852,19 @@ snort away misfortunes from here, O drum! You are Indra's fist; be strong!
 <details><summary>Geldner</summary>
 
 Brülle uns Stärke zu, verleih uns Kraft, donnere los, die Gefahren bannend! Schnaube die bösen Absichten von hier weg, o Pauke! Du bist des Indra Faust, bleibe fest!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+2. Resound thou at \[them\]; mayest thou assign strength \[and\] force  
+to us; thunder against \[them\], forcing off difficulties; drive, O  
+drum, misfortune away from here; Indra's fist art thou; be stout.
+
+##### Notes
+The other texts have, in **b**, *níḥ ṣṭanihi* for *abhi ṣṭana*, and, in  
+**c**, *protha* for *sedha*, and the plural *duchúnās* (save TS., which  
+gives -*nāṅ*, in *pada*-text *-nān*).
 </details>
 
 <details><summary>Grassmann</summary>

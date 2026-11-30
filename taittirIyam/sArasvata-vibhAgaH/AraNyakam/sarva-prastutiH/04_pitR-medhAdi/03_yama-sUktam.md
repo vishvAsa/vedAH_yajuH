@@ -38,36 +38,113 @@ Ceremonies after cremation.
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/03_yama-sUktam/01_pra_ketunA_bRhatA.md">
+प्र᳓ केतु᳓ना बृहता᳓ भात्य् अग्नि᳓र्  
+आवि᳓र् वि᳓श्वानि वृषभो᳓ रोरवीति ।  
+दिव᳓श् चिद् अ᳓न्ताद् उपमा᳓म्+++(भास्कर-सायणौ "माम् उप")+++ उ᳓दानड्  
+अपा᳓म् उप᳓स्थे महिषो᳓ ववर्ध ।
 </div>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/003_pitRmedhaH/65_pra_ketunAbRhatA.md">
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/008/01_pra_ketunA.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-65. Agni shines forth with great show (*ketú*); the bull roars loudly  
-unto the two firmaments (*ródasī*); ⌊even⌋ from the end of heaven he  
-hath attained unto me (?); in the lap of the waters the buffalo  
-increased.
-
-##### Notes
-The verse corresponds to RV. x. 8. 1, and is also found as SV. i. 71 and  
-in TA. vi. 3. 1. RV. and SV. read in **a** *yāti;* in **b** ⌊which  
-occurs again as RV. vi. 73. 1 **d** also⌋, TA. has *āvír víśvāni* (for  
-*ā́ ródasī*); in **c**, RV. has the far more acceptable reading *ántāṅ  
-upamā́ṅ*, while SV. gives *ántād upamā́m* and TA. *ántād úpa mā́m;*  
-⌊moreover, TA. accents *udā́naḍ*⌋. The AV. mss. are at variance in **c**;  
-all read *ántāt* save our K., which gives *ántām;* the *saṁhitā*-mss.  
-generally have *upamā́m* (K. -mā́n), and Bp. *upa॰mā́m;* but some (Op.D.,  
-also T.) and two of SPP's *pada*-mss. have *úpa: mā́m*, with TA., and  
-with the comm.; and this last is implied by the translation, though both  
-editions adopt *upamā́m*, with SV. ⌊Pischel, *Göttingische Gelehrte  
-Anzeigen*, 1897, p. 811, renders the verse.⌋
+- देवता - अग्निः
+- ऋषिः - त्रिशिरास्त्वाष्ट्रः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Agni is shining forth with lofty banner: the Bull is bellowing to earth and heaven. From the sky's limit even hath he stretched near us: the Steer hath waxen in the waters' bosom.
+प्र᳓ केतु᳓ना बृहता᳓ याति अग्नि᳓र्  
+आ᳓ रो᳓दसी वृषभो᳓ रोरवीति  
+दिव᳓श् चिद् अ᳓न्ताँ उपमाँ᳓ उ᳓द् आनळ्  
+अपा᳓म् उप᳓स्थे महिषो᳓ ववर्ध
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M;; repeated line  
+genre M  
+genre M
+_________
+**Morph**  
+agníḥ ← agní- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+br̥hatā́ ← br̥hánt- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+ketúnā ← ketú- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+prá ← prá (invariable)  
+{}
+
+yāti ← √yā- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+ā́ ← ā́ (invariable)  
+{}
+
+ródasī ← ródasī- (nominal stem)  
+{case:NOM, gender:F, number:DU}
+
+roravīti ← √rū- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+vr̥ṣabháḥ ← vr̥ṣabhá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ānaṭ ← √naś- 1 (root)  
+{number:SG, person:3, mood:IND, tense:AOR, voice:ACT}
+
+ántān ← ánta- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+cit ← cit (invariable)  
+{}
+
+diváḥ ← dyú- ~ div- (nominal stem)  
+{case:ABL, gender:M, number:SG}
+
+upamā́n ← upamá- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+út ← út (invariable)  
+{}
+
+apā́m ← áp- (nominal stem)  
+{case:GEN, gender:F, number:PL}
+
+mahiṣáḥ ← mahiṣá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+upásthe ← upástha- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+vavardha ← √vr̥dh- (root)  
+{number:SG, person:3, mood:IND, tense:PRF, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+प्र के॒तुना॑ बृह॒ता या॑त्य॒ग्निरा रोद॑सी वृष॒भो रो॑रवीति ।  
+दि॒वश्चि॒दन्ताँ॑ उप॒माँ उदा॑नळ॒पामु॒पस्थे॑ महि॒षो व॑वर्ध ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+प्र केतुन बृहता भात्य् अग्निर्  
+आ रोदसी वृषभो रोरवीति ।  
+दिवश् चिद् अन्ताँ उपमाँ उद् आनड्  
+अपाम् उपस्थे महिषो ववर्ध ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -82,12 +159,44 @@ Agni is shining forth with lofty banner: the Bull is bellowing to earth and heav
 दि॒वश्चि॒दन्ता॒दुप॒ मामु॒दान॑ड॒पामु॒पस्थे॑ महि॒षो व॑वर्ध ।
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+प्र । के॒तुना॑ । बृ॒ह॒ता । या॒ति॒ । अ॒ग्निः । आ । रोद॑सी॒ इति॑ । वृ॒ष॒भः । रो॒र॒वी॒ति॒ ।  
+दि॒वः । चि॒त् । अन्ता॑न् । उ॒प॒ऽमान् । उत् । आ॒न॒ट् । अ॒पाम् । उ॒पऽस्थे॑ । म॒हि॒षः । व॒व॒र्ध॒ ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.8.1)
+
+- प्र᳓
+- केतु᳓ (*Whitney*, *TS*-10/13, *RV*-57/82, *TB*-3/4, *TK*-4, *AV*-13/27, *SB-M*-3/11, *SB-K*-1/11, *VS-M*-4/15, *VS-K*-5/13, *KS*-2/4, *MS*-5/11)
+- न᳓ (*TS*-758, *RV*-2095, *TB*-368, *TK*-49, *AV*-649, *SB-M*-2493, *SB-K*-2366, *VS-M*-183, *VS-K*-160, *KS*-91, *MS*-772)
+- बृहता᳓
+- भाति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-12, *RV*-22, *TB*-1, *TK*-1, *AV*-6, *SB-M*-9, *SB-K*-9, *VS-K*-1, *KS*-1, *MS*-15)
+- अग्निः᳓
+- आ᳓
+- रो᳓दसी (*TS*-14/18, *RV*-186/207, *TB*-3, *TK*-1, *AV*-28, *SB-M*-8/9, *SB-K*-8/9, *VS-M*-13/15, *VS-K*-13/16, *KS*-4, *MS*-17/20)
+- वृषभः᳓
+- रोरवीति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-4, *AV*-2, *VS-K*-1, *MS*-1)
+- दिवः᳓
+- चित्
+- अ᳓न्तान्
+- उप-मा᳓म् (*TS*-0/2, *RV*-1/30, *AV*-1/8, *SB-M*-0/3, *SB-K*-1/6, *VS-M*-0/1, *VS-K*-0/3, *MS*-0/2)
+- उ᳓त्
+- आनट्
+- अपा᳓म्
+- उप᳓-स्थे
+- महिषः᳓
+- ववर्ध
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 प्र। के॒तुना॑। बृ॒ह॒ता। भा॒ति॒। अ॒ग्निः। आ। रोद॑सी॒ इति॑। वृ॒ष॒भः। रो॒र॒वी॒ति॒। दि॒वः। चि॒त्। अन्ता॑त्। उ॒प॒ऽमाम्। उत्। आ॒न॒ट्। अ॒पाम्। उ॒पऽस्थे॑। म॒हि॒षः। व॒व॒र्ध॒। ३.६५।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम् - 2/20 व्यत्यस्त-स्वराः)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम् - 3/19 व्यत्यस्त-स्वराः)</summary>
 
 (Non-differing pada-s from the almost identical AV-18.3.65)
 
@@ -103,8 +212,7 @@ Agni is shining forth with lofty banner: the Bull is bellowing to earth and heav
 - दिवः᳓
 - चित्
 - अ᳓न्तात्
-- उ᳓प (*TS*-723, *RV*-487, *TB*-32, *TK*-7, *SB-K*-1332, *VS-K*-42, *KS*-116, *MS*-488; भास्करः "माम् उप उदानट्", मूले उ᳓प मा᳓म् भिन्नपदम्, *AV-18.3.65* उ॒प॒ऽमाम्)
-- मा᳓म् (*TS*-31/565, *RV*-50/1308, *TB*-8/114, *AV*-47/1252, *SB-M*-42/723, *SB-K*-47/728, *VS-M*-4/127, *VS-K*-6/178, *KS*-12/242, *MS*-37/641; *AV-18.3.65* उ॒प॒ऽमाम्)
+- उ᳓प-मा᳓म् → **उप-मा᳓म्** (*RV-10.8.1* उ॒प॒ऽमान्, *AV-18.3.65* उ॒प॒ऽमाम्; अनेकोदात्त-दोषः पा॰ ६.१.१५८; भास्कर-सायणौ "उ᳓प मा᳓म्")
 - उत् → **उ᳓त्** (*TS*-274, *RV*-293, *SB-K*-667, *KS*-81, *MS*-339)
 - आ᳓नट् → **आनट्** (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-15, *KS*-1, *MS*-3)
 - अपा᳓म्
@@ -113,7 +221,143 @@ Agni is shining forth with lofty banner: the Bull is bellowing to earth and heav
 - ववर्ध
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *ketunā* ← *ketu*
+- \[noun\], instrumental, singular, masculine
+- “banner; ketu; sunbeam; enemy; sign; Premna spinosa Roxb.; comet;
+    signal; signal; luminosity.”
+
+_________
+
+- *bṛhatā* ← *bṛhat*
+- \[noun\], instrumental, singular, masculine
+- “large; great; loud; high; much(a); exalted; abundant; intensive;
+    strong; huge.”
+
+_________
+
+- *yāty* ← *yāti* ← *yā*
+- \[verb\], singular, Present indikative
+- “go; enter (a state); travel; disappear; reach; come; campaign;
+    elapse; arrive; drive; reach; leave; run; depart; ride.”
+
+_________
+
+- *agnir* ← *agniḥ* ← *agni*
+- \[noun\], nominative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *rodasī* ← *rodas*
+- \[noun\], accusative, dual, neuter
+- “heaven and earth; Earth.”
+
+_________
+
+- *vṛṣabho* ← *vṛṣabhaḥ* ← *vṛṣabha*
+- \[noun\], nominative, singular, masculine
+- “bull; Vṛṣabha; Vṛṣabha; best.”
+
+_________
+
+- *roravīti* ← *roro* ← *√ru*
+- \[verb\], singular, Present indikative
+- “bellow.”
+
+_________
+
+- *divaś* ← *divaḥ* ← *div*
+- \[noun\], genitive, singular
+- “sky; Svarga; day; div \[word\]; heaven and earth; day; dawn.”
+
+_________
+
+- *cid* ← *cit*
+- \[adverb\]
+- “even; indeed.”
+
+_________
+
+- *antāṃ* ← *anta*
+- \[noun\], accusative, plural, masculine
+- “end; last syllable; end; end; boundary; inside; border; death; anta
+    \[word\]; edge; end; shore; limit; region; outskirt; destruction;
+    boundary; limit; anta; termination; corner; conclusion; hem; end;
+    ant; edge.”
+
+_________
+
+- *upamāṃ* ← *upama*
+- \[noun\], accusative, plural, masculine
+- “best; topmost.”
+
+_________
+
+- *ud*
+- \[adverb\]
+- “up.”
+
+_________
+
+- *ānaḍ* ← *ānaṭ* ← *naś*
+- \[verb\], singular, Root aorist (Ind.)
+- “reach; achieve; enter (a state); reach.”
+
+_________
+
+- *apām* ← *ap*
+- \[noun\], genitive, plural, masculine
+- “water; body of water; water; ap \[word\]; juice; jala.”
+
+_________
+
+- *upasthe* ← *upastha*
+- \[noun\], locative, singular, masculine
+- “genitalia; lap; sexual desire; anus.”
+
+_________
+
+- *mahiṣo* ← *mahiṣaḥ* ← *mahiṣa*
+- \[noun\], nominative, singular, masculine
+- “Old World buffalo; Mahiṣa; Mahiṣa.”
+
+_________
+
+- *vavardha* ← *vṛdh*
+- \[verb\], singular, Perfect indicative
+- “increase; grow; vṛdh; increase; succeed; strengthen; grow up;
+    spread.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+बृहता- महत्या। केतुना- प्रज्ञया। अग्निः- सर्वभूतहितक्रतुप्रतीकपावकः। प्र- प्रकर्षेण। याति-  गच्छति। वृषभः- वर्षकः सन्। रोदसी- द्यावापृथिव्यौ। रोरवीति- गर्जति। दिवः- नभसः।  अन्तान्- अवसानान्। उपमान्- समीपान्। उदानट्- व्याप्नोति। महिषः- महात्मा। अपामुपस्थे-  मूलशक्तिधारासु। ववर्ध॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**अग्निः** **बृहता** महता **केतुना** प्रज्ञानेन युक्तः सन् **आ** इदानीं **रोदसी** द्यावापृथिव्यौ **प्र** **याति** प्रकर्षेण गच्छति । किंच देवानामाह्वानकाले **वृषभः** इव **रोरवीति** अत्यर्थं शब्दं करोति । **दिवश्चित्** द्युलोकस्यापि **अन्तान्** अवसानान् **उपमान्** समीपांश्च प्रदेशान् ज्वलनात्मनादित्यात्मना वा स्थितः **उदानट्** ऊर्ध्वं व्याप्नोति । **अपां** वृष्टिलक्षणानामुदकानाम् **उपस्थे** उपस्थानेऽन्तरिक्षे वैद्युतात्मना **महिषः** महान् ववर्ध वर्धते ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - त्रिष्टुप्
 - यम, मन्त्रोक्त
@@ -155,10 +399,118 @@ This Fire is burning with great flames; he sounds all the worlds being born as a
 
 अयम् अग्निर् बृहता प्रौढेन केतुना ध्वज-स्थानीयेन ज्वाला-विशेषेण प्र भाति प्रकर्षेण भासते। स चाविर्भूतो वृषभः कामानां वर्षकः सन् विश्वानि फलान्य् उद्दिश्य रोरवीत्य् अतिशयेन ध्वनिं करोति। दिवो ऽन्ताच् चित् स्वर्गस्यावसान-देशाद् अप्य् उपेत्य मां मदीयं यजमानं प्रेतम् उदानट्, उत्कर्षेण व्याप्तवान्। स्वर्गस्योपरि स्वयं पूर्वम् अवस्थितो ऽपि मदीयं प्रेतम् अनुग्रहीतुम् एवात्रागतवान् इत्य् अर्थः। स चाग्निर् अपां प्राप्तव्यानां फलानाम् उपस्थे समीपे महिषो ववर्धात्यधिको यथा भवति तथा वृद्धिं प्राप्तवान्।
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“**Agni** traverses heaven and earth with a vast banner; he roars (like) a bull; he spreads aloft over theremote and proximate (regions) of the sky; mighty, he increases in the lap of the water.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Agni traverses: as thelightning in the firmament
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+With his lofty beacon Agni drives forth; the bull keeps bellowing to the  two world-halves.  
+He has reached up even to the farthest ends of heaven; the buffalo has  grown strong in the lap of the waters.
+</details>
+
+<details><summary>Griffith</summary>
+
+AGNI advances with his lofty banner: the Bull is bellowing to the earth and heavens.  
+     He hath attained the sky's supremest limits. the Steer hath waxen in the lap of waters.
+</details>
+
+<details><summary>Geldner</summary>
+
+Mit hohem Banner geht Agni voran; der Bulle brüllt beide Welten an. Er reicht hinauf selbst bis zu den äußersten Enden des Himmels. Im Schoße der Gewässer ist der Büffel groß geworden.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+65. Agni shines forth with great show (*ketú*); the bull roars loudly  
+unto the two firmaments (*ródasī*); ⌊even⌋ from the end of heaven he  
+hath attained unto me (?); in the lap of the waters the buffalo  
+increased.
+
+##### Notes
+The verse corresponds to RV. x. 8. 1, and is also found as SV. i. 71 and  
+in TA. vi. 3. 1. RV. and SV. read in **a** *yāti;* in **b** ⌊which  
+occurs again as RV. vi. 73. 1 **d** also⌋, TA. has *āvír víśvāni* (for  
+*ā́ ródasī*); in **c**, RV. has the far more acceptable reading *ántāṅ  
+upamā́ṅ*, while SV. gives *ántād upamā́m* and TA. *ántād úpa mā́m;*  
+⌊moreover, TA. accents *udā́naḍ*⌋. The AV. mss. are at variance in **c**;  
+all read *ántāt* save our K., which gives *ántām;* the *saṁhitā*-mss.  
+generally have *upamā́m* (K. -mā́n), and Bp. *upa॰mā́m;* but some (Op.D.,  
+also T.) and two of SPP's *pada*-mss. have *úpa: mā́m*, with TA., and  
+with the comm.; and this last is implied by the translation, though both  
+editions adopt *upamā́m*, with SV. ⌊Pischel, *Göttingische Gelehrte  
+Anzeigen*, 1897, p. 811, renders the verse.⌋
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Agni is shining forth with lofty banner: the Bull is bellowing to earth and heaven. From the sky's limit even hath he stretched near us: the Steer hath waxen in the waters' bosom.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Es schreitet Agni vor mit hohem Banner, und Erd' und Himmel brüllet laut der Stier an; Auch zu des Himmels höchsten Enden drang er, im Schooss der Wasser wurde gross der Büffel.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+С высоким знаменем Агни идет вперед.  
+Громким ревом бык оглашает две половины мироздания.  
+Он достиг крайних пределов самого неба.  
+Бык возрос в лоне вод.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- त्रिशिरास्त्वाष्ट्रः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+इस सूक्त में तीनों लोकों में वर्तमान अग्नितत्त्व का वर्णन किया जाता है और इन्द्र शब्द से परमात्मा उपासनीय वर्णित किया है।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अग्निः)महान् अग्नि (बृहता केतुना) महान् ज्ञापक प्रकाश से (रोदसी) घावापृथिवीमय जगत् के प्रति (प्रयाति) प्राप्त हो रहा है। विभाग से कहते हैं−(वृषभः-रोरवीति) पृथिवी पर अग्निरूप से जलता हुआ वायुयोग से वृषभसमान शब्द करता है (दिवः-अन्तान्-उपमान्-चित्) द्युलोक के प्रान्तभागों को भी तथा उपाश्रित पिण्डों को भी (उदानट्) ऊपर होता हुआ सूर्यरूप से व्याप्त होता है (अपाम्-उपस्थे) जलों के ऊपर स्थान-अन्तरिक्ष में विद्युद्रूप से (महिषः-ववर्ध) महान् त्रिविध अग्नि वृद्धि को प्राप्त होता है ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  महान् अग्नि द्यावापृथिवीमय जगत् में प्राप्त है, पृथिवी पर अग्निरूप में जलता हुआ-शब्द करता हुआ, द्युलोक में समस्त पिण्डों प्रान्तभागों को प्रकाश देता हुआ सूर्यरूप में, अन्तरिक्ष में मेघस्थ हुआ विद्युद्रूप में मिलता है। ऐसे ही विद्वान् या राजा की बल-ज्ञान-गुणख्याति विद्वन्मण्डल एवं साधारण जनों में हो जाया करती है ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+अस्मिन् सूक्तेऽग्निशब्देन लोकत्रये वर्तमानस्याग्नितत्त्वस्य वर्णनं क्रियते। इन्द्रशब्देन च परमात्मोपास्यत्वेन वर्ण्यते।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अग्निः) महान्-अग्निः (बृहता केतुना) महता ज्ञापकेन प्रकाशेन (रोदसी) द्यावापृथिव्यौ-द्यावापृथिवीमयं जगत् प्रति (प्र याति) प्रगच्छति-प्राप्नोति, तत्र विभाग उच्यते (वृषभः-रोरवीति) पृथिव्यामग्निरूपेण प्रज्वलन् सन् वृषभ इव भृशं शब्दयति वायुमिश्रितः (दिवः-अन्तान्-उपमान्-चित्) द्युलोके सूर्यरूपेण द्युलोकस्य प्रान्तभागानुपाश्रितान् पिण्डरूपान् खल्वपि (उदानट्) उपरि सन् व्याप्नोति (अपाम्-उपस्थे) अन्तरिक्षस्य“आपोऽन्तरिक्षनाम” [निघ० १।३]मध्ये यद्वा-अपां जलानामुपरिस्थाने-अन्तरिक्षे विद्युद्रूपेण (महिषः-ववर्ध) एवं महान् सन् वृद्धिमाप्तोऽस्ति ॥१॥
+</details>
 </details>
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/03_yama-sUktam/02_idan_ta_ekam.md">
+इद᳓न् त ए᳓कं पर᳓ ऊत ए᳓कन्  
+तृती᳓येन ज्यो᳓तिषा सं᳓विशस्व ।  
+सव्ँवे᳓शनस् तनु᳓वै चा᳓रुर् एधि  
+प्रियो᳓ देवा᳓नां परमे᳓ सध᳓स्थे ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/003_pitRmedhaH/07_idaM_taekam.md">
@@ -452,6 +804,12 @@ yónau ← yóni- (nominal stem)
 यमस्य योनौ शकुनं भुरण्यम् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+नाके॑सुप॒र्णमुप॒ यत्पत॑न्तं॒ हृ॒दा वेन॑न्तो अ॒भ्यच॑क्षत त्वा।  
+हिर॑ण्यपक्षं॒वरु॑णस्य दू॒तं य॒मस्य॒ योनौ॑ शकु॒नं भु॑र॒ण्युम् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 नाके॑ । सु॒ऽप॒र्णम् । उप॑ । यत् । पत॑न्तम् । हृ॒दा । वेन॑न्तः । अ॒भि । अच॑क्षत । त्वा॒ ।  
@@ -479,6 +837,11 @@ yónau ← yóni- (nominal stem)
 - यो᳓नौ
 - शकुन᳓म्
 - भुरण्य᳓म् (*RV*-1, *AV*-1)
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+नाके॑। सु॒ऽप॒र्णम्। उप॑। यत्। पत॑न्तम्। हृ॒दा। वेन॑न्तः। अ॒भि॒ऽअच॑क्षत। त्वा॒। हिर॑ण्यऽयक्षम्। वरु॑णस्य। दू॒तम। य॒मस्य॑। योनौ॑। श॒कु॒नम्। भु॒र॒ण्यम्। ३.६६।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -629,6 +992,34 @@ _________
 हे अग्ने, त्वाम् ऋत्विजो हृदा स्वकीयेन मनसा वेनन्तः कामयमाना यद् यदाभ्यचक्षताभितः ख्यापितवन्तः, तदा त्वं तुष्टो भवेति शेषः। कीदृशं त्वाम् - नाके स्वर्गे उपपतन्तं समीपे प्रतिगच्छन्तम्। अत एव सुपर्णं शोभन-पक्षोपेतम्। हिरण्य-पक्षं सुवर्णमय-पक्षोपेतम्। वरुणस्य दूतं वरुणेन प्रेर्यमाणम्। यमस्य योनौ स्थान-विशेषे भुरण्युं भरण-शीलं भोग-संपादकम् इत्य् अर्थः। शकुनं पक्ष्याकारम्।
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अनुष्टुप्
+- यम, मन्त्रोक्त
+- अथर्वा
+- पितृमेध सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा के कर्त्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे राजन् !] (यत्)जैसे (नाके) आकाश में (उपपतन्तम्) उड़ते हुए (सुपर्णम्) सुन्दर पंखवाले [गरुड़आदि] पक्षी को, [वैसे ही] (हिरण्यपक्षम्) तेज ग्रहण करनेवाले, (वरुणस्य) श्रेष्ठगुण के (दूतम्) पहुँचानेवाले, (यमस्य) न्याय के (योनौ) घर में (शकुनम्)शक्तिमान् और (भुरण्युम्) पालन करनेवाले (त्वा) तुझको (हृदा) हृदय से (वेनन्तः)चाहनेवाले पुरुष (अभ्यचक्षत) सब ओर से देखते हैं ॥६६॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जो राजा महाप्रतापी, श्रेष्ठ गुणी, न्यायकारी और प्रजापालक होता है, मनुष्य उस वेगवान् तीव्रबुद्धिको ऐसी प्रीति से देखते हैं, जैसे आकाश में ऊँचे उड़ते हुए गरुड़ आदि को चावसे देखते हैं ॥६६॥यह मन्त्र ऋग्वेद में है−१०।१२३।५। और सामवेद में−पू० ४।३।८तथा उ० ९।२।१३ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ६६−(नाके) पिनाकादयश्च। उ० ४।१५। णीञ् प्रापणे-आकप्रत्ययः, टिलोपः। लोकानां नेतरि आकाशे (सुपर्णम्) शोभनपक्षोपेतं गरुडादिविहङ्गम् (यत्)यथा (उप पतन्तम्) उड्डीयमानम् (हृदा) हृदयेन (वेनन्तः) वेनतिः कान्तिकर्मा-निघ०२।६। कामयमानाः (अभ्यचक्षत) सर्वतः पश्यन्ति (त्वा) त्वां राजानम् (हिरण्यपक्षम्) पक्ष परिग्रहे-अच्। तेजसो ग्रहीतारम् (वरुणस्य) श्रेष्ठगुणस्य (दूतम्) दुतनिभ्यां दीर्घश्च। उ० ३।९०। दुगतौ-क्त। प्रापकम् (यमस्य) न्यायस्य (योनौ) गृहे (शकुनम्) शकेरुनोन्तोन्त्युनयः। उ० ३।४९। शक्लृ शक्तौ-उन प्रत्ययः।शक्तम्। समर्थम् (भुरण्युम्) यजिमनिशुन्धि० उ० ३।२०। भुरण धारणपोषणयोः-युच्।भर्तारम् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -652,6 +1043,31 @@ They gaze on thee with longing in their spirit, as on a strong-winged bird that 
 <details><summary>Geldner</summary>
 
 Als sie dich als Vogel zum Himmel fliegen sahen mit dem Herzen schauend, des Varuna goldbeschwingten Boten, im Sitze des Yama den eiligen Vogel;
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+66. As, longing with the heart, they looked upon thee, flying up\*  
+\[as\] an eagle in the firmament (*nā́ka*), golden-winged messenger of  
+Varuṇa, busy (*bhuraṇyú*) bird (*śakuná*) in the lair of Yama.
+
+##### Notes
+The RV. has the verse (x. 123. 6), and it is found also in SV. (i. 320  
+and ii. 1196), TB. (in ii. 5. 8⁵), and TA. (vi. 3. 1); all read alike  
+throughout, save that the RV. (not the SV.) pada-text has the bad  
+division and accent *abhí: ácakṣata*. Our P.M.O. have at the end  
+*bhuraṇyám*. It is noteworthy that vss. 65 and 66, which have no  
+apparent connection with funeral rites, and are not used by Kāuś. save  
+in the group 61-67, are found almost together (separated only by our 3.  
+7) also in the funeral collection of TA. \*⌊W's "up" for *úpa* may be an  
+oversight: render perhaps 'they looked upon thee, flying onward (*úpa*)  
+\[as\] an eagle'? Our comm., taking 'thee' as the dead man, construes,  
+'flying unto the eagle'; but is not the verse addressed rather to Agni?  
+cf. Griffith and comm. on TA.—Sāyaṇa, commenting on the RV. vs., says  
+*he vena;* but in his comm. on TB. he says *he pravargyasvāmin:* an  
+interesting diversity of opinion! Perhaps RV. ix. 85. 11 may throw light  
+on our verse.⌋
 </details>
 
 <details><summary>Grassmann</summary>
@@ -1200,32 +1616,96 @@ O king Yama, who are your two dogs, having four eyes, protectors of the ways, fa
 पु᳓नर्-दत्ता व᳓सुम् अद्ये᳓ह᳓ भद्र᳓म् ।
 </details>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/002_pitRmedhaH/13_urUNasAvasutRpAvudumbalau_yamasya.md">
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/014/12_urUNasAvasutRpA_udumbalau.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-13. Broad-nosed, feeding on lives (? *asutṛ́p*), copper-colored, Yama's  
-two messengers go about after men (*jána*); let them give us back here  
-today excellent life (*ásu*), to see the sun.
-
-##### Notes
-The corresponding verse in RV. (x. 14. 12) differs only by combining in  
-**a** *-tṛ́pā ud-* (p. *-tṛ́pāu: ud-*). TA. has the verse in vi. 3. 2: it  
-reads in **a** *-pāv ulumbalāú* ⌊which seems to answer phonetically to a  
-form beginning *uḍum-* and is glossed by *prabhūtabalayuktāu*, as if  
-*ulum-*\* were = *urum-*?⌋; in **b**, instead of *jánāṅ*, it reads  
-*‘váśāṅ* ⌊i.e. *aváśān:* glossed by *asvādhīnān prāṇinaḥ* and in **d**,  
-for *dātām*, it has *dattāv* ⌊accentless, and glossed by  
-*prayacchatām!*⌋. Ppp. has the first half-verse, in book xix., reading  
-*udumbarāu* and *caratāu*. \*⌊For the confusion between the sounds of  
-*ḍ* and *ḷ* and *d* and *l*, see Kuhn's *Pāli-gram.*, p. 37, and cf.  
-below, at 3. 1, *-pāláyantī*, *-pād-*.⌋
+- देवता - श्वानौ
+- ऋषिः - यमः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Dark-hued, insatiate, with distended nostrils, Yama's two envoys roam among the people. May they restore to us a fair existence here and to-day that we may see the sunlight.
+उरूणसा᳓व् असुतृ᳓पा उदुम्बलउ᳓  
+यम᳓स्य दूतउ᳓ चरतो ज᳓नाँ अ᳓नु  
+ता᳓व् अस्म᳓भ्यं दृश᳓ये सू᳓रियाय  
+पु᳓नर् दाताम् अ᳓सुम् अद्ये᳓ह᳓ भद्र᳓म्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+asutŕ̥pau ← asutŕ̥p- (nominal stem)  
+{case:NOM, gender:M, number:DU}
+
+udumbalaú ← udumbalá- (nominal stem)  
+{case:NOM, gender:M, number:DU}
+
+urūṇasaú ← urūṇasá- (nominal stem)  
+{case:NOM, gender:M, number:DU}
+
+ánu ← ánu (invariable)  
+{}
+
+carataḥ ← √carⁱ- (root)  
+{number:DU, person:3, mood:IND, tense:PRS, voice:ACT}
+
+dūtaú ← dūtá- (nominal stem)  
+{case:NOM, gender:M, number:DU}
+
+jánān ← jána- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+yamásya ← yamá- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+asmábhyam ← ahám (pronoun)  
+{case:DAT, number:PL}
+
+dr̥śáye ← √dr̥ś- (root)  
+{case:DAT, number:SG}
+
+sū́ryāya ← sū́rya- (nominal stem)  
+{case:DAT, gender:M, number:SG}
+
+taú ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:DU}
+
+adyá ← adyá (invariable)  
+{}
+
+ásum ← ásu- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+bhadrám ← bhadrá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+dātām ← √dā- 1 (root)  
+{number:DU, person:3, mood:INJ, tense:AOR, voice:ACT}
+
+ihá ← ihá (invariable)  
+{}
+
+púnar ← púnar (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+उ॒रू॒ण॒साव॑सु॒तृपा॑ उदुम्ब॒लौ य॒मस्य॑ दू॒तौ च॑रतो॒ जनाँ॒ अनु॑ ।  
+ताव॒स्मभ्यं॑ दृ॒शये॒ सूर्या॑य॒ पुन॑र्दाता॒मसु॑म॒द्येह भ॒द्रम् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -1240,14 +1720,20 @@ Dark-hued, insatiate, with distended nostrils, Yama's two envoys roam among the 
 ताव॒स्मभ्य॑न्दृ॒शये॒ सूर्या॑य॒ पुन॑र्दत्ता॒ वसु॑म॒द्येह भ॒द्रम् ।
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+उ॒रु॒ऽन॒सौ । अ॒सु॒ऽतृपौ॑ । उ॒दु॒म्ब॒लौ । य॒मस्य॑ । दू॒तौ । च॒र॒तः॒ । जना॑न् । अनु॑ ।  
+तौ । अ॒स्मभ्य॑म् । दृ॒शये॑ । सूर्या॑य । पुनः॑ । दा॒ता॒म् । असु॑म् । अ॒द्य । इ॒ह । भ॒द्रम् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 उ॒रु॒ऽन॒सौ। अ॒सु॒ऽतृपौ॑। उ॒दु॒म्ब॒लौ। य॒मस्य॑। दू॒तौ। च॒र॒तः॒। जना॑न्। अनु॑। तौ। अ॒स्मभ्य॑म्। दृ॒शये॑। सूर्या॑य। पुनः॑। दा॒ता॒म्। असु॑म्। अ॒द्य। इ॒ह। भ॒द्रम्। २.१३।
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-18.2.13)
+(Non-differing pada-s from the almost identical RV-10.14.12)
 
 - उरु-नसौ᳓
 - असु-तृ᳓पौ
@@ -1269,7 +1755,139 @@ Dark-hued, insatiate, with distended nostrils, Yama's two envoys roam among the 
 - भद्र᳓म्
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *urūṇasāv* ← *urūṇasau* ← *urūṇasa*
+- \[noun\], nominative, dual, masculine
+- “platyrrhine.”
+
+_________
+
+- *asutṛpā* ← *asutṛpau* ← *asutṛp*
+- \[noun\], nominative, dual, masculine
+
+_________
+
+- *udumbalau* ← *udumbala*
+- \[noun\], nominative, dual, masculine
+
+_________
+
+- *yamasya* ← *yama*
+- \[noun\], genitive, singular, masculine
+- “Yama; yama; twin; yam; Yama; two; bridle; yama \[word\]; Asvins.”
+
+_________
+
+- *dūtau* ← *dūta*
+- \[noun\], nominative, dual, masculine
+- “messenger; emissary; dūta \[word\].”
+
+_________
+
+- *carato* ← *carataḥ* ← *car*
+- \[verb\], dual, Present indikative
+- “car; wander; perform; travel; bore; produce; make; dwell; dig; act;
+    observe; enter (a state); observe; cause; crop; behave; practice;
+    heed; process; administer.”
+
+_________
+
+- *janāṃ* ← *jana*
+- \[noun\], accusative, plural, masculine
+- “people; national; man; relative; jan; Janaloka; person; jana
+    \[word\]; man; attendant; Jana; foreigner; inhabitant; group.”
+
+_________
+
+- *anu*
+- \[adverb\]
+- “subsequently; behind; along; towards; because.”
+
+_________
+
+- *tāv* ← *tau* ← *tad*
+- \[noun\], nominative, dual, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *asmabhyaṃ* ← *asmabhyam* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *dṛśaye* ← *dṛś*
+- \[verb noun\]
+- “see; observe; view; visit; look; learn; meet; read; teach; examine;
+    watch; see; notice; perceive; diagnose; travel to; show; detect;
+    know; know; understand; understand; follow.”
+
+_________
+
+- *sūryāya* ← *sūrya*
+- \[noun\], dative, singular, masculine
+- “sun; Surya; sūrya \[word\]; right nostril; twelve; Calotropis
+    gigantea Beng.; sūryakānta; sunlight; best.”
+
+_________
+
+- *punar*
+- \[adverb\]
+- “again; further; now; over and over; subsequently; repeatedly;
+    however; besides.”
+
+_________
+
+- *dātām* ← *dā*
+- \[verb\], dual, Aorist imperative
+- “give; add; perform; put; administer; fill into; give; ignite; put
+    on; offer; use; fuel; pour; grant; feed; teach; construct; insert;
+    drip; wrap; pay; hand over; lend; inflict; concentrate; sacrifice;
+    splint; poultice; create.”
+
+_________
+
+- *asum* ← *asu*
+- \[noun\], accusative, singular, masculine
+- “life.”
+
+_________
+
+- *adyeha* ← *adya*
+- \[adverb\]
+- “now; today; then; nowadays; adya \[word\].”
+
+_________
+
+- *adyeha* ← *iha*
+- \[adverb\]
+- “here; now; in this world; now; below; there; here; just.”
+
+_________
+
+- *bhadram* ← *bhadra*
+- \[noun\], accusative, singular, masculine
+- “auspicious; lovely; good; happy; bhadra \[word\]; lucky;
+    fine-looking; beautiful.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+उरूणसौ- दीर्घनासिकोपलक्षितदीर्घप्राणोपासनयुक्तौ। असुतृपौ- प्राणे तृप्तौ। उदुम्बलौ- प्राणेन  विस्तीर्णबलयुक्तौ। जनान् अनु- मनुष्याननुसृत्य। यमस्य- नियमाधिदैवतस्य। दूतौ- दूतभूतौ  प्रश्नान्वेषणजिज्ञासाप्रतीकौ शुनकौ। चरतः। तौ। अस्मभ्यम्- नः। सूर्याय दृशये- सूर्यस्यात्मनो  दर्शनाय। अद्य- इदानीम्। इह- अत्र। भद्रम्- मङ्गळम्। असुम्- प्राणम्। पुनः। दाताम्-  अदत्ताम्॥१२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**यमस्य** संबन्धिनौ **दूतौ** श्वानौ **जनाँ** **अनु** प्राणिनो लक्षीकृत्य सर्वत्र **चरतः** । कीदृशौ । **उरूणसौ** दीर्धनासिकायुक्तौ **असुतृपौ** परकीयान् प्राणान् स्वीकृत्य तैस् तृप्यन्तौ **उदुम्बलौ** उरुबलौ विस्तीर्णबलौ। **तौ** उभौ दूतौ **सूर्याय** **दृशये** सूर्यस्य दर्शनार्थम् **अद्य** दिने **इह** कर्मणि **भद्रम्** **असुं** समीचीनं प्राणं **पुनः** **अस्मभ्यं** **दाताम्** अदत्ताम् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - जगती
 - यम, मन्त्रोक्त
@@ -1312,6 +1930,98 @@ Envoys of Yama, moving everywhere around the fettered men, having long noses and
 अथ षष्ठीम् आह -
 
 हे यम-संबन्धिनौ दूताव् अवशान् स्वाधीनान् प्राणिनो ऽनुपलक्ष्य सर्वत्र चरतः। कीदृशौ, उरु-णसौ दीर्घ-नासिकायुक्तौ, असु-तृपौ प्राणिनाम् असून् स्वीकृत्य तैस् तृप्यन्तौ। उलुम्बलौ प्रभूत-बल-युक्तौ ताव् उभौ दूतौ सूर्याय दृशये सूर्यस्य दर्शनार्थम् अद्य दिन इह कर्मणि भद्रम् असुं समीचीनं प्राणं पुनर् अप्य् अस्मभ्यं दत्तौ प्रयच्छताम्।
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“The messengers of **Yama**, broad-nosed, and of exceeding strength, and satiating themselves with thelife (of mortals), hunt mankind; may they allow us this day a prosperous existence here, that we may look uponthe sun.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+May they allow...the sun: or, may they now restore to us that fair life to look upon the sun (still speakingof the departed worshipper)
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The two broad-nosed, reddish-brown messengers of Yama, stealers of  lives, pursue the peoples.  
+Let these two here today grant a fortunate life again to us, to see  the sun.
+</details>
+
+<details><summary>Griffith</summary>
+
+Dark-hued, insatiate, with distended nostrils, Yama's two envoys roam among the People;  
+     May they restore to us a fair existence here and to-day, that we may see the sunlight.
+</details>
+
+<details><summary>Macdonell</summary>
+
+Broad-nosed and brown the messengers of Yama, Greedy of lives they rove among the people. May they give back to us a life propitious Here and to-day, that we may see the sunlight.
+</details>
+
+<details><summary>Geldner</summary>
+
+Die zwei breitnasigen Lebensräuber, die ..................., gehen als Yama´s Boten unter den Menschen um. Diese sollen uns heute hier das schöne Leben wiedergeben, auf daß wir die Sonne sehen können!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+13. Broad-nosed, feeding on lives (? *asutṛ́p*), copper-colored, Yama's  
+two messengers go about after men (*jána*); let them give us back here  
+today excellent life (*ásu*), to see the sun.
+
+##### Notes
+The corresponding verse in RV. (x. 14. 12) differs only by combining in  
+**a** *-tṛ́pā ud-* (p. *-tṛ́pāu: ud-*). TA. has the verse in vi. 3. 2: it  
+reads in **a** *-pāv ulumbalāú* ⌊which seems to answer phonetically to a  
+form beginning *uḍum-* and is glossed by *prabhūtabalayuktāu*, as if  
+*ulum-*\* were = *urum-*?⌋; in **b**, instead of *jánāṅ*, it reads  
+*‘váśāṅ* ⌊i.e. *aváśān:* glossed by *asvādhīnān prāṇinaḥ* and in **d**,  
+for *dātām*, it has *dattāv* ⌊accentless, and glossed by  
+*prayacchatām!*⌋. Ppp. has the first half-verse, in book xix., reading  
+*udumbarāu* and *caratāu*. \*⌊For the confusion between the sounds of  
+*ḍ* and *ḷ* and *d* and *l*, see Kuhn's *Pāli-gram.*, p. 37, and cf.  
+below, at 3. 1, *-pāláyantī*, *-pād-*.⌋
+</details>
+
+<details><summary>Grassmann</summary>
+
+Des Jama Boten, braun, mit breiten Nasen, das Leben nehmend wandern durch die Völker; Sie mögen lang' die Sonn' uns schauen lassen, und diesem holdes Leben wieder schenken.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Два похитителя жизни, с широкими ноздрями, рыжеватые (?),  
+Два вестника Ямы, бродят они среди людей.  
+Пусть они снова сегодня здесь дадут нам  
+Счастливую жизнь, чтобы мы увидели солнце!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- श्वानौ
+- यमः
+- भुरिक्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यमस्य दूतौ-उरूणसौ-असुतृपौ-उदुम्बलौ जनान्-अनु चरतः) वे दिन और रात काल के दूत बने हुए बड़े कुटिल कठोर स्वभाव के, प्राणों से तृप्त होनेवाले महाबली (यह आलङ्कारिक कथन है) उत्पन्न हुए सभी जीवों में साथ-साथ चलते हैं (इह-अस्मम्यं भद्रम्-असु पुनः-दाताम्) वे दिन और रात बारम्बार सूर्यदर्शन के लिये आज इस लोक में हमारे लिये सुखदायक जीवनधारण करने को दूसरा जन्म फिर देवें ॥१२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  दिन और रात आयुरूप जीवनकाल के दूत बन कर बारम्बार सूर्यदर्शन कराते हुए जीव को अन्तिम काल तक ले जाते हैं एवं पुनर्जन्म भी धारण कराते हैं ॥१२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यमस्य दूतौ उरूणसौ-असुतृपौ-उदुम्बलौ जनान्-अनु चरतः) यमस्य दूतौ महाकुटिलौ [णस कौटिल्ये भ्वादि०] ततोऽच् असुतृपौ-प्राणैस्तृप्यन्तौ, इत्यालङ्कारिकत्वम्, उरुबलौ महाबलौ जनान्-जायमानानुत्पद्यमानाननु चरतो गतिं कुरुतः (तौ सूर्याय दृशये-अद्य-इह-अस्मभ्यं भद्रम्-असुं पुनः-दाताम्) तावहोरात्रौ सूर्याय दृशये पुनः पुनः सूर्यं दर्शयितुमद्येहास्मिन् लोकेऽस्मभ्यं सुखकरं प्राणं परजन्म धारयितुं पुनर्दत्तः ॥१२॥
 </details>
 </details>
 </div>
@@ -1424,6 +2134,12 @@ tā́n ← sá- ~ tá- (pronoun)
 तांश् चिद् एवापि गच्छतात् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+सोम॒ एके॑भ्यःपवते घृ॒तमेक॒ उपा॑सते।  
+येभ्यो॒ मधु॑ प्र॒धाव॑ति॒ तांश्चि॑दे॒वापि॑ गच्छतात्॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 सोमः॑ । एके॑भ्यः । प॒व॒ते॒ । घृ॒तम् । एके॑ । उप॑ । आ॒स॒ते॒ ।  
@@ -1449,6 +2165,11 @@ tā́n ← sá- ~ tá- (pronoun)
 - एव᳓
 - अ᳓पि
 - गच्छतात्
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+सोमः॑। एके॑भ्यः। प॒व॒ते॒। घृ॒तम्। एके॑। उप॑। आ॒स॒ते॒। येभ्यः॑। मधु॑। प्र॒ऽधाव॑ति। तान्। चि॒त्। ए॒व। अपि॑। ग॒च्छ॒ता॒त्। २.१४।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1576,6 +2297,34 @@ Soma is purified by some and some worship the ghee, (for these gods and) for tho
 एकेभ्यः केषांचिद् यजमानानाम् अर्थे सोमः पवते वस्त्रेण शोधितः पूतो भवति। एके ऽन्ये केचिद् यजमाना घृतम् उपासते घृत-द्रव्योपलक्षितं हविर्-यज्ञम् अनुतिष्ठन्ति। येभ्यो येषाम् अर्थे मधु प्रधावति "असौ वा आदित्यो देव-मधु" इत्यादिका मधु-विद्या प्रवर्तते, यद् "अथर्वाङ्गिरसो मधोः कूल्या" इत्यादि-मधु-प्राप्ति-फलको ब्रह्म-यज्ञो येषाम् अर्थे प्रवर्तते, तांश् चित् सर्वान् अप्य् अयं प्रेतो ऽपि गच्छताद् एव सर्वथा प्राप्नोत्य् एव। सोम-याजिनां दर्श-पूर्णमास-याजिनां ब्रह्म-यज्ञ-मधु-विद्याद्य्-अनुष्ठातॄणां यः पुण्य-लोकः सो ऽयम् अस्य भवत्व् इत्य् अर्थः।
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अनुष्टुप्
+- यम, मन्त्रोक्त
+- अथर्वा
+- पितृमेध सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+विद्वानों के सत्सङ्ग से बढ़ती का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सोमः) ऐश्वर्य (एकेभ्यः) किन्हीं-किन्हीं [विद्वानों] को (पवते) मिलता है, (घृतम्) सार पदार्थको (एके) कोई-कोई [विद्वान्] (उप आसते) सेवते हैं। (येभ्यः) जिन [विद्वानों] को (मधु) विज्ञान (प्रधावति) शीघ्र प्राप्त होता है, (तान्) उन [सब महात्माओं] को (चित्) सत्कार से (एव) ही (अपि) अवश्य (गच्छतात्) तू प्राप्त हो ॥१४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य ऐश्वर्यवान्, तत्त्ववेत्ता, विज्ञानी पुरुषों को प्राप्त होकर उन्नति करें ॥१४॥मन्त्र १४-१८कुछ भेद वा अभेद से ऋग्वेद में हैं−१०।१५४।१, ४, २, ३, ५। और मन्त्र१४-१७ऋग्वेदपाठ से महर्षिदयानन्दकृत संस्कारविधि अन्त्येष्टिप्रकरण मेंउद्धृत हैं ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १४−(सोमः) ऐश्वर्यम् (एकेभ्यः) केभ्यश्चिद् विद्वद्भ्यः (पवते)पवतेर्गतिकर्मा-निघ० २।१४। गच्छति। प्राप्नोति (घृतम्) सारपदार्थम् (एके)केचिद् विद्वांसः (उपासते) उपभुञ्जते। सेवन्ते (येभ्यः) (मधु) विज्ञानम् (प्रधावति) प्रकर्षेण शीघ्रं गच्छति (तान्) विदुषः पुरुषान् (चित्) सत्कारे (एव)निश्चयेन (अपि) अवश्यम् (गच्छतात्) गच्छ। प्राप्नुहि ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -1604,6 +2353,27 @@ FOR some is Soma purified, some sit by sacrificial oil:
 <details><summary>Geldner</summary>
 
 Für die einen wird Soma geläutert, andere sitzen bei dem Schmalz. Für die der Met rinnt, auch zu diesem soll er gelangen.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+14. Soma purifies itself for some; some wait upon (*upa-ās*) ghee; for  
+whom honey runs forward (?), unto them do thou go.
+
+##### Notes
+The 'go' in these verses is *gachatāt*, imperative of remoter or after  
+action. The translation implies restoration in **c** of the RV. (x. 154.  
+1) reading *pradhā́vati*, of which our *pradhā́v* (p. *pra॰dhāú*) *ádhi*  
+seems only a blundering and unintelligible corruption. Some of our mss.  
+(and one of SPP's) accent *pradhā́vadhi*. The comm. agrees with RV., and  
+SPP. is not to be blamed for adopting, though against all the  
+authorities save the comm., *pradhā́vati* in his text. TA. (which has our  
+vss. 14, 17, and 16 following immediately after our 11-13, little as the  
+two sets appear to have to do with each other) reads (in vi. 3. 2) with  
+RV.  
+  
+⌊See p. xcii.⌋
 </details>
 
 <details><summary>Grassmann</summary>
@@ -1756,6 +2526,12 @@ tā́n ← sá- ~ tá- (pronoun)
 तंश् चिद् एवापि गच्छतात् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+ये युध्य॑न्तेप्र॒धने॑षु॒ शूरा॑सो॒ ये तनू॒त्यजः॑।  
+ये वा॑ स॒हस्र॑दक्षिणा॒स्तांश्चि॑दे॒वापि॑ गच्छतात् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 ये । युध्य॑न्ते । प्र॒ऽधने॑षु । शूरा॑सः । ये । त॒नू॒ऽत्यजः॑ ।  
@@ -1800,6 +2576,11 @@ tā́n ← sá- ~ tá- (pronoun)
 - एव᳓
 - अ᳓पि
 - गच्छतात्
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+ये। युध्य॑न्ते। प्र॒ऽधने॑षु। धूरा॑सः। ये। त॒नू॒ऽत्यजः॑। ये। वा॒। स॒हस्र॑ऽदक्षिणाः। तान्। चि॒त्। ए॒व। अपि॑। ग॒च्छ॒ता॒त्। २.१७।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1938,6 +2719,34 @@ May this go to those, verily, who leave their bodies fighting in the battles or 
 इति च।
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अनुष्टुप्
+- यम, मन्त्रोक्त
+- अथर्वा
+- पितृमेध सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+विद्वानों के सत्सङ्ग से बढ़ती का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (ये) जो [वीर] (प्रधनेषु) संग्रामों में (युध्यन्ते) युद्ध करते हैं, और (ये) जो (शूरासः) शूर (तनूत्यजः) शरीर का बलिदान करनेवाले [वा उपकार का दान करनेवाले] हैं। (वा) और (ये) जो (सहस्रदक्षिणाः) सहस्रों प्रकार की दक्षिणा देनेवाले हैं, (तान्) उन [महात्माओं] को (चित्) सत्कार से (एव) ही (अपि) अवश्य (गच्छतात्) तू प्राप्त हो॥१७॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जैसे शूरवीर पुरुषधर्मयुद्ध में अपने को बलिदान करके संसार में शान्ति स्थापित करते हैं, वैसे हीमनुष्यों को दुष्कर्मियों के दण्ड देने में सदा उद्यत रहना चाहिये ॥१७॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १७−(ये)वीराः (युध्यन्ते) शस्त्राणि संप्रहरन्ति (प्रधनेषु) संग्रामेषु (शूरासः) शूराःपराक्रमिणः (ये) (तनूत्यजः) तनु विस्तारे तन उपकारे च-ऊ+त्यज हानौ दानेच-क्विप्। शरीराणां त्यक्तारः। उपकारस्य दातारः (ये) (वा) चार्थे (सहस्रदक्षिणाः) सहस्राणि दक्षिणाः प्रतिष्ठापदानि दत्तानि यैस्ते। अन्यत्पूर्ववत्-म० १४ ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -1961,6 +2770,19 @@ The heroes who contend in war and boldly cast their lives away,
 <details><summary>Geldner</summary>
 
 Die in den Kämpfen als Helden streiten, die ihr Leben opfern, oder die Tausend als Daksina schenken, auch zu diesem soll er gelangen.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+17. They who fight in the contests (*pradhána*), who are  
+self-sacrificing (*tanūtyáj*) heroes, or who give thousand-fold  
+sacrificial gifts, unto them do thou go.
+
+##### Notes
+The corresponding RV. verse (x. 154. 3) has no variant; TA. (in vi. 3.  
+2) has *tanuty* in **b**. Ppp. has the verse, in book xx., and reads for  
+**c**, *tās tvaṁ sahasradakṣiṇāḥ*, and in **d** *gachatām*.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -2002,6 +2824,10 @@ Die kämpfen in so mancher Schlacht, ihr Leben lassen, Helden kühn, Die Opfer l
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/03_yama-sUktam/09_tapasA_ye_anAdhRShyAs.md">
+त᳓पसा ये᳓ अनाधृष्या᳓स्  
+त᳓पसा ये᳓ सु᳓वर् गताः᳓ ।  
+त᳓पो ये᳓ चक्रिरे᳓ मह᳓त्   
+ताँ᳓श् चिद् एवा᳓पि गच्छतात् ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/154/02_tapasA_ye.md">
@@ -2096,6 +2922,12 @@ tā́n ← sá- ~ tá- (pronoun)
 तपो॒ ये च॑क्रि॒रे म॒हत्ताँश्चि॑दे॒वापि॑ गच्छतात् ।
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+तप॑सा॒ येअ॑नाधृ॒ष्यास्तप॑सा॒ ये स्व᳡र्य॒युः।  
+तपो॒ ये च॑क्रि॒रे मह॒स्तांश्चि॑दे॒वापि॑गच्छतात् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 तप॑सा । ये । अ॒ना॒धृ॒ष्याः । तप॑सा । ये । स्वः॑ । य॒युः ।  
@@ -2122,6 +2954,11 @@ tā́n ← sá- ~ tá- (pronoun)
 - एव᳓
 - अ᳓पि
 - गच्छतात्
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+तप॑सा। ये। अ॒ना॒धृ॒ष्याः। तप॑सा। ये। स्वः᳡। य॒युः। तपः॑। ये। च॒क्रि॒रे। महः॑। तान्। चि॒त्। ए॒व। अपि॑। ग॒च्छ॒ता॒त्। २.१६।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -2268,6 +3105,34 @@ May this go to them who are not injurable on account of their austerity, who hav
 ये पुरुषा अस्मिल्ँ लोके तपसा युक्ताः सन्तो ऽनाधृष्याः केनाप्य् अतिरस्कार्या वर्तन्ते। ये चान्ये स्वानुष्ठितेन तपसा स्वर्गं गताः। ये चान्ये महत् तपश् चक्रिरे। अनेन तपस्वित्व-मात्रम् उक्तम्। अनाधृष्या इत्य् अनेनाणिमादि-सिद्धि-पर्यन्तं तपो विवक्षितम्। तांश् चिद् इत्यादि पूर्ववत्।
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अनुष्टुप्
+- यम, मन्त्रोक्त
+- अथर्वा
+- पितृमेध सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+विद्वानों के सत्सङ्ग से बढ़ती का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (ये) जो [विद्वान्] (तपसा) तप [ब्रह्मचर्यसेवन और वेदाध्ययन] से (अनाधृष्याः) नहीं दबनेवाले हैं और (ये) जिन्होंने (तपसा) तप से (स्वः) स्वर्ग [आनन्द पद] (ययुः) पाया है। और (ये)जिन्होंने (तपः) तप [ब्रह्मचर्यसेवन और वेदाध्ययन] को (महः) अपना महत्त्व (चक्रिरे) बनाया है, (तान्) उन [महात्माओं] को (चित्) सत्कार से (एव) ही (अपि)अवश्य (गच्छतात्) तू प्राप्त हो ॥१६॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जो महर्षि ब्रह्मचर्यसेवन और वेदाध्ययन को अपना महत्त्व समझ कर आनन्द पाते हैं, मनुष्य उन से शिक्षालेकर ब्रह्मचर्यसेवन और वेदाध्ययन से महान् होकर सुखी होवें ॥१६॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १६−(तपसा)ब्रह्मचर्यसेवनेन वेदाध्ययनेन च (ये) महात्मानः (अनाधृष्याः) धर्षितुमशक्याः।दुर्धर्षाः। अहिंसनीयाः (तपसा) (ये) (स्वः) सुखपदम् (ययुः) प्रापुः (तपः)ब्रह्मचर्यसेवनं वेदाध्ययनं च (ये) (चक्रिरे) कृतवन्तः (महः) स्वमहत्त्वम्।अन्यत् पूर्ववत्-म० १४ ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -2291,6 +3156,25 @@ Invincible through Fervour, those whom Fervour hath advanced to heaven,
 <details><summary>Geldner</summary>
 
 Die durch Kasteiung unbezwingbar waren, die durch Kasteiung zum Sonnenlicht gegangen sind, die die Kasteiung zu ihrer Herrlichkeit gemacht haben, auch zu diesem soll er gelangen.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+16. They who by fervor are unassailable, who by fervor have gone to  
+heaven (*svàr*), who made fervor their greatness, unto them do thou go.
+
+##### Notes
+The corresponding RV. verse (x. 154. 2) has no variant; in TA. (vi. 3.  
+2), however, we find *gatā́s* for *yayús* in **b**, and *mahát* for  
+*máhas* in **c**: this latter reading the comm. appears to have in mind  
+when he explains *mahas* as signifying *mahat*.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+तप॑सा॒ ये अ॑नाधृ॒ष्यास्तप॑सा॒ ये स्वऽर्य॒युः ।  
+तपो॒ ये च॑क्रि॒रे मह॒स्तांश्चि॑दे॒वापि॑ गच्छतात्॥१६॥
 </details>
 
 <details><summary>Grassmann</summary>
@@ -2360,9 +3244,57 @@ Addresses to relatives to take bath in the three pits dug in the north of the cr
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/03_yama-sUktam/10_ashmanvatI_revatIs.md">
+अ᳓श्मन्वती रेव᳓तीस् सँ᳓-रभध्वम्  
+उ᳓त्तिष्ठत प्र᳓तरता सखायः ।  
+अ᳓त्रा जहाम ये᳓ अ᳓सन्न् अ᳓शेवाश्  
+शिवा᳓न् वय᳓म् अभि᳓ वा᳓जान् उ᳓त्तरेम । (7)
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/04_pitR-medhAdi/03_yama-sUktam/10_ashmanvatI_revatIs.md">
+<details><summary>त्रिभुवनः</summary>
+
+Friends, stand up, enter and swim the (three pits) having stones and wealth (waters); we leave all the troubles here; and may we pass to the auspicious vigours (2).
+</details>
+
+<details><summary>मूलम्</summary>
+
+अश्म॑न्वती रेवती॒स्सँ र॑भध्व॒ मुत्ति॑ष्ठत॒ प्रत॑रता सखायः ।  
+अत्रा॑ जहाम॒ ये अस॒न्नशे॑वाश्शि॒वान् व॒यम॒भि वाजा॒नुत्त॑रेम । (7)
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - 1/20 व्यत्यस्त-स्वराः)</summary>
+
+- अ᳓श्मन्वती (*RV*-1, *AV*-2, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
+- रेवतीः → **रेव᳓तीः** (प्रथमाद्वितीयाबहुवचने रेव᳓तीः मध्योदात्ता श्रेयसी, *RV*-4 १०.१८.७, *TS*-6, *TB*-3, *KS*-2, *MS*-8; पादादावामन्त्रिते रे᳓वतीः पा॰ ६.१.१९८, *TS*-6/11)
+- स᳓म् (*TS*-547, *RV*-608, *TB*-22, *SB-K*-1517, *VS-K*-82, *KS*-174, *MS*-668)
+- रभध्वम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-2, *SB-K*-1, *KS*-3, *MS*-3)
+- उ᳓त् (*TS*-274, *RV*-293, *SB-K*-667, *KS*-81, *MS*-339)
+- तिष्ठत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-4, *SB-K*-1, *MS*-1)
+- प्र᳓ (*TS*-780, *RV*-1193, *SB-K*-1602, *VS-K*-60, *KS*-205, *MS*-829)
+- तरता (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-1)
+- सखायः (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-2, *MS*-2)
+- अ᳓त्र (*TS*-20, *RV*-120, *TB*-4, *SB-K*-440, *VS-K*-8, *KS*-15, *MS*-59)
+- जहाम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-1)
+- ये᳓ (*TS*-213/3383, *RV*-445/4011, *TB*-55/728, *TK*-14/66, *AV*-448/3120, *SB-M*-316/8327, *SB-K*-319/8438, *VS-M*-71/244, *VS-K*-84/456, *KS*-66/818, *MS*-201/3763)
+- अ᳓सन् (*TS*-1, *RV*-7, *SB-K*-6, *KS*-1, *MS*-1; यद्वृत्तान्नित्यम्, पा॰ ८.१.६६)
+- अ᳓शेवाः (*RV*-1/2)
+- शिवा᳓न् (*TS*-0/59, *RV*-1/50, *TB*-0/21, *AV*-2/83, *SB-M*-1/52, *SB-K*-1/49, *VS-M*-2/41, *VS-K*-2/44, *KS*-1/26, *MS*-1/68)
+- वय᳓म् (*TS*-88/565, *RV*-297/1308, *TB*-37/114, *AV*-196/1252, *SB-M*-112/723, *SB-K*-104/728, *VS-M*-56/127, *VS-K*-60/178, *KS*-46/242, *MS*-120/641)
+- अभि᳓ (*TS*-345, *RV*-754, *TB*-32, *TK*-5, *SB-K*-595, *VS-K*-28, *KS*-76, *MS*-346)
+- वा᳓जान् (*TS*-1/92, *RV*-36/350, *TB*-0/23, *AV*-5/49, *SB-M*-3/73, *SB-K*-4/71, *VS-M*-2/48, *VS-K*-2/56, *KS*-1/53, *MS*-3/115)
+- उ᳓त् (*TS*-274, *RV*-293, *SB-K*-667, *KS*-81, *MS*-339)
+- तरेम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-16, *SB-K*-1, *KS*-2, *MS*-1)
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+अश्मभिः पाषाणैः सिकताभिश्च तद्वतीः रेवतीर् उदकाख्येन धनेन तद्वतीः। 'रयेर्मतौ बहुलम्' इति सम्प्रसारणम् । एवम्भूताः कः संरभध्वम् उत्तिष्ठत प्रतरत च कर्षूर् हे सखायः! समानख्यातयो ज्ञातयः! अत्र कर्षूः श्मशाने वा जहाम परित्यजामः । ये अस्माकम् अशेवा असुखाः । शेवमिति सुखनाम । असन् । अस्तेः पञ्चमो लकारः । स्युर् यान्यस्माकमसुखानि तान्यत्रैव जहाम । शिवांस्तु वाजान् अभि । वाजानित्यन्ननाम । शिवान्यन्नानि प्रत्य् उत्तरेम कर्षूभ्यः ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+कर्षूः कुल्याः, तत्रत्यास्व् अप्स्व् अवगाहनाय ज्ञातयः परस्परं संबोध्यन्ते - हे सखायो, ऽश्मन्वतीः पाषाण-युक्ता रेवतीर् धन-हेतु-भूता अपः संरभध्वं प्रविशत। उत्तिष्ठतोत्साह-वन्तः सन्तः प्रत्युद्गच्छत। अनेन क्रमेण प्रतरत कुल्या-त्रयं प्रकर्षेण तरत। अत्रास्मिन् दहन-देशे ऽशेवाः सेवितुम् अशक्या दुःख-विशेषा ये केचिद् असं पूर्वम् आसंस् तान् सर्वान् जहीम परित्यजाम। शिवान् सुख-हेतून् वाजान् गति-विशेषान् अन्न-विशेषान् वाभिलक्ष्य वयम् उत्तरेमोत्तीर्णा भवाम।
+</details>
 </div>
 
 ## सर्पणम्
@@ -2391,9 +3323,55 @@ Mantra for passing through two Palasa sticks planted over the pits.
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/03_yama-sUktam/11_yad_vai_devasya.md">
+य᳓द् वै᳓ देव᳓स्य सवितुः᳓ पवि᳓त्रँ  
+सह᳓स्रधारव्ँ वि᳓ततम् अन्त᳓रिक्षे ।  
+ये᳓ना᳓पुनाद् इ᳓न्द्रम् अ᳓नार्तम् आ᳓र्त्यै  
+ते᳓नाहं᳓ माँ᳓ सर्व᳓तनुं पुनामि ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/04_pitR-medhAdi/03_yama-sUktam/11_yad_vai_devasya.md">
+<details><summary>त्रिभुवनः</summary>
+
+What is, verily, thousand-streamed, purifying (ray) of the divine Savitr, spread in the mid-region, by which he purified Indra making him trouble-less from the trouble; I purify all limbs of myself by that.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यद्वै दे॒वस्य॑ सवि॒तुः प॒वित्रँ॑ स॒हस्र॑धारव्ँ॒ वित॑तम॒न्तरि॑क्षे ।  
+येनापु॑ना॒दिन्द्र॒मना॑र्त॒मार्त्यै॒ तेना॒हं माँ स॒र्वत॑नुं पुनामि ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- य᳓त् (*TS*-1461/3383, *RV*-1325/4011, *TB*-102/728, *TK*-6/66, *AV*-726/3120, *SB-M*-4454/8327, *SB-K*-4555/8438, *VS-M*-5/244, *VS-K*-37/456, *KS*-257/818, *MS*-1830/3763)
+- वै᳓ (*TS*-2126, *RV*-26, *TB*-670, *TK*-82, *SB-K*-7309, *KS*-314, *MS*-3722)
+- देव᳓स्य (*TS*-39/1025, *RV*-61/1342, *TB*-11/242, *AV*-42/707, *SB-M*-50/2031, *SB-K*-47/1945, *VS-M*-38/257, *VS-K*-44/350, *KS*-22/317, *MS*-54/1216)
+- सवितुः᳓ (*TS*-37/120, *RV*-33/157, *TB*-3/40, *AV*-7/96, *SB-M*-43/225, *SB-K*-43/198, *VS-M*-30/88, *VS-K*-31/92, *KS*-22/41, *MS*-46/155)
+- पवि᳓त्रम् (*TS*-13/20, *RV*-37/101, *TB*-8/22, *AV*-2/11, *SB-M*-23/64, *SB-K*-28/63, *VS-M*-0/15, *VS-K*-3/19, *KS*-5/13, *MS*-23/45)
+- सह᳓स्र-धारम् (*TS*-1, *RV*-4/19, *TB*-1, *AV*-4/7, *SB-M*-2, *SB-K*-1, *VS-M*-1, *VS-K*-1, *KS*-1/2, *MS*-1)
+- वि᳓-ततम् (*TS*-0/5, *RV*-7/12, *TB*-0/1, *AV*-10/16, *SB-M*-2/4, *SB-K*-2/5, *VS-M*-1/3, *VS-K*-2/3, *KS*-1/2, *MS*-3/5)
+- अन्त᳓रिक्षे (*TS*-28/180, *RV*-23/94, *TB*-2/25, *TK*-1/2, *AV*-28/143, *SB-M*-37/263, *SB-K*-37/257, *VS-M*-2/5, *VS-K*-14/32, *KS*-10/57, *MS*-37/193)
+- ये᳓न (*TS*-36/3383, *RV*-119/4011, *TB*-12/728, *TK*-3/66, *AV*-103/3120, *SB-M*-101/8327, *SB-K*-96/8438, *VS-M*-14/244, *VS-K*-14/456, *KS*-9/818, *MS*-36/3763)
+- अ᳓पुनात् (यद्वृत्तान्नित्यम्, पा॰ ८.१.६६)
+- इ᳓न्द्रम् (*TS*-101/497, *RV*-359/1345, *TB*-21/160, *AV*-125/606, *SB-M*-47/535, *SB-K*-38/509, *VS-M*-7/44, *VS-K*-32/196, *KS*-41/189, *MS*-118/711)
+- अ᳓नार्तम् (*TS*-0/3, *TB*-0/1, *SB-M*-6/16, *SB-K*-6/12, ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, उणादिप्रत्ययस्वरः)
+- आ᳓र्त्यै (*TS*-0/54, *TB*-1/8, *AV*-0/4, *SB-M*-0/39, *SB-K*-0/24, *VS-K*-1, *KS*-0/5, *MS*-0/21)
+- ते᳓न (*TS*-295/4763, *RV*-62/3136, *TB*-101/1327, *TK*-10/135, *AV*-217/3165, *SB-M*-616/20457, *SB-K*-684/20018, *VS-M*-24/268, *VS-K*-25/395, *KS*-80/1225, *MS*-494/5550)
+- अह᳓म् (*TS*-162/565, *RV*-198/1308, *TB*-18/114, *AV*-254/1252, *SB-M*-268/723, *SB-K*-254/728, *VS-M*-4/127, *VS-K*-15/178, *KS*-58/242, *MS*-160/641)
+- मा᳓म् (*TS*-31/565, *RV*-50/1308, *TB*-8/114, *AV*-47/1252, *SB-M*-42/723, *SB-K*-47/728, *VS-M*-4/127, *VS-K*-6/178, *KS*-12/242, *MS*-37/641)
+- सर्व᳓-तनुम् (स᳓र्व (*MW*) + तनु᳓ (*MW*), बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- पुनामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-2, *SB-K*-5, *MS*-4)
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+वै प्रसिद्धौ । देवस्य सवितुः सम्बन्धि यत् पवित्रं सर्वशोधयितृसहस्रधारं सहस्रसङ्ख्याकम् अन्तरिक्षे विततं रश्मिजालम् । येन रश्मिजालेन इन्द्रमनार्तं कर्तुम् आर्त्यै आर्त्या अपुनात् शोधितवान् कः? सवितैव तेनाहं मां सर्वतनुं समस्तावयवयुक्तम् अन्तर्बहिश्च पुनामि शोधयामि ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+सवितुः प्रेरकस्य सूर्यस्य देवस्य संबन्धि पवित्रं शुद्धि-कारणं यद् वै यद् एव शुल्बं सहस्र-धारं बहु-सन्धिकम् अन्तरिक्षे विततं प्रसृतं, येन सूर्य-रूपेण शुल्बेन पुरा आर्त्या आर्तेः सकाशाद् इन्द्रम् अनार्तम् अपुनाद् आर्तो यथा न भवति तथा शोधितवान्। तेन शुल्बेनाहं प्रेतस्य ज्ञातिं मां मद्-रूपां सर्व-तनुं कृत्स्न-शरीरं पुनामि शोधयामि।
+</details>
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2419,9 +3397,57 @@ Mantra for plucking out the sticks.
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/03_yama-sUktam/12_yA_rAShTrAt_pannAd.md">
+या᳓ राष्ट्रा᳓त् पन्ना᳓द् अप य᳓न्ति शा᳓खा  
+अभि᳓मृता नृप᳓तिम् इच्छ᳓मानाः ।  
+धातु᳓स् ता᳓स् स᳓र्वाः प᳓वनेन पूताः᳓  
+प्रज᳓या ऽस्मा᳓न् रय्या᳓ व᳓र्चसा सँ᳓सृजाथ ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/04_pitR-medhAdi/03_yama-sUktam/12_yA_rAShTrAt_pannAd.md">
+<details><summary>त्रिभुवनः</summary>
+
+May those branches, being purified by the wind of the disposer (sun) make us full with offspring, wealth and brilliance; which are being plucked out by the relative ones of the dead one, desirous of a king (master) from this obtained nation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+या रा॒ष्ट्रात्प॒न्नादप॒ यन्ति॒ शाखा॑ अ॒भिमृ॑ता नृ॒पति॑मि॒च्छमा॑नाः ।  
+धा॒तुस्तास्सर्वाः॒ पव॑नेन पू॒ताः प्र॒जया॒स्मान्र॒य्या वर्च॑सा॒ सँसृ॑जाथ ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- या᳓ (*TS*-96/3383, *RV*-159/4011, *TB*-45/728, *TK*-5/66, *AV*-105/3120, *SB-M*-260/8327, *SB-K*-228/8438, *VS-M*-34/244, *VS-K*-44/456, *KS*-83/818, *MS*-177/3763)
+- राष्ट्रा᳓त् (*TS*-1/54, *RV*-0/10, *TB*-0/27, *AV*-0/53, *SB-M*-5/102, *SB-K*-5/103, *VS-M*-0/19, *VS-K*-0/18, *KS*-0/14, *MS*-0/43)
+- पन्ना᳓त् (*AV*-0/1, *SB-M*-1, *SB-K*-1, *MS*-0/2, निष्ठा क्तः पा॰ ३.२.१०२, प्रत्ययस्वरः पा॰ ३.१.३)
+- अप (तिङि चोदात्तवति पा॰ ८.१.७१, *TS*-136, *RV*-226, *TB*-23, *TK*-3, *SB-K*-329, *VS-K*-10, *KS*-54, *MS*-172)
+- य᳓न्ति (*TS*-13, *RV*-19, *TB*-5, *SB-K*-89, *VS-K*-1, *KS*-1, *MS*-36; यद्वृत्तान्नित्यम्, पा॰ ८.१.६६)
+- शा᳓खाः (*TS*-0/3, *RV*-1/3, *AV*-1/7, *SB-M*-6/16, *SB-K*-6/9, *VS-M*-0/1, *VS-K*-0/1, *KS*-0/1, *MS*-0/2)
+- अभि᳓मृताः (*MS*-0/1, प्रत्ययस्वरः पा॰ ३.१.३, फि॰ १.१)
+- नृप᳓तिम् (*TS*-1, *RV*-4/6, *AV*-1/2, *VS-M*-1, *VS-K*-1, *MS*-1/2)
+- इच्छ᳓मानाः (*TS*-1/6, *RV*-5/17, *TB*-1/4, *AV*-0/5, *SB-M*-0/4, *SB-K*-0/4, *VS-K*-0/1, *KS*-0/2)
+- धातुः᳓ (*TS*-11/76, *RV*-3/16, *TB*-0/12, *AV*-2/38, *SB-M*-2/15, *SB-K*-2/14, *VS-M*-0/7, *VS-K*-0/13, *KS*-1/7, *MS*-4/33)
+- ताः᳓ (*TS*-136/4763, *RV*-70/3136, *TB*-7/1327, *AV*-100/3165, *SB-M*-692/20457, *SB-K*-661/20018, *VS-M*-3/268, *VS-K*-3/395, *KS*-61/1225, *MS*-302/5550)
+- स᳓र्वाः (*TS*-51/287, *RV*-12/68, *TB*-0/109, *AV*-67/444, *SB-M*-143/2264, *SB-K*-143/2224, *VS-M*-9/39, *VS-K*-8/41, *KS*-11/43, *MS*-101/419)
+- प᳓वनेन (*AV*-1/2, प्रातिपदिकम् प᳓वन (*MW*))
+- पूताः᳓ (*TS*-1/14, *RV*-4/15, *TB*-0/4, *TK*-1, *AV*-6/14, *SB-M*-3/24, *SB-K*-3/22, *VS-M*-0/6, *VS-K*-0/8, *KS*-0/1, *MS*-2/19)
+- प्रज᳓या (*TS*-59/482, *RV*-11/70, *TB*-35/208, *TK*-1/10, *AV*-37/164, *SB-M*-40/595, *SB-K*-42/626, *VS-M*-8/53, *VS-K*-11/62, *KS*-10/82, *MS*-44/407)
+- अस्मा᳓न् (*TS*-46/565, *RV*-93/1308, *TB*-3/114, *TK*-1/15, *AV*-119/1252, *SB-M*-51/723, *SB-K*-56/728, *VS-M*-0/127, *VS-K*-5/178, *KS*-17/242, *MS*-50/641)
+- रय्या᳓ (*TS*-9/11, *RV*-1, *TB*-1, *AV*-2, *SB-M*-3/5, *SB-K*-3/5, *VS-M*-2, *VS-K*-3, *KS*-2, *MS*-17)
+- व᳓र्चसा (*TS*-15/57, *RV*-4/12, *TB*-5/15, *AV*-57/120, *SB-M*-13/67, *SB-K*-10/61, *VS-M*-8/33, *VS-K*-9/37, *KS*-16/33, *MS*-19/59)
+- स᳓म् (*TS*-547, *RV*-608, *SB-K*-1517, *VS-K*-82, *KS*-174, *MS*-668)
+- सृजाथ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+येषु जीवत्स्वन्यो म्रियते ते अभिमृता ज्ञातयः नृपतिं स्वामिनम् इच्छमाना इच्छन्तः राष्ट्राद् राष्ट्रस्थानीयाद् अस्मदमात्यसङ्घातात् पन्नात् स्वामिनाशेन विपन्नान् निस्सृत्य याश्शाखाः । व्यत्ययेन द्वयोर्बहुवचनम् । ये शाखे अपयन्त्य् अन्तरागच्छन्ति । ता यूयं सर्वाः शाखा धातुर् आदित्यस्य पवनेन रश्मिजालेन पूता अस्मान् प्रजया पुत्रादिकया रय्या धनेन वर्चसा दीप्तया संसृनाथ । पञ्चमो लकारः । संसृष्टान् कुरुत । सर्वत्र जात्यपेक्षं [वा] बहुवचनम् ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+शुल्बस्याधस्ताद् ये ज्ञातयो निर्गच्छन्ति तेषां मध्ये पश्चान् निर्गच्छन् दहन-कर्ता पुरुषः शाखा-द्वयम् अनेन मन्त्रेण व्युदस्येत्। अभिमृता अनुक्रमेण पूर्वं मृताः पुरुषा नृपतिम् इच्छमाना मनुष्याणां पालकं स्वामिनम् इच्छन्तः पन्नात् प्राप्ताद् राष्ट्राद् याः शाखा अपयन्त्य् अपसारयन्ति, ताः सर्वाः शाखा धातुः-संबन्धिना पवनेन शुद्धि-हेतुना पूताः शोधिताः। तादृश्यो हे शाखा, अस्मान् प्रजादिभिः संसृजाथ संयोजयत।
+</details>
 </div>
 
 ## अवगाहान्तम्

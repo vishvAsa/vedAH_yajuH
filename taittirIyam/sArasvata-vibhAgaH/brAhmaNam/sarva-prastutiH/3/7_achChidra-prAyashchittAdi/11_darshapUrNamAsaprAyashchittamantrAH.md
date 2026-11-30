@@ -929,6 +929,12 @@ ví ← ví (invariable)
 वि द्विषो वि मृधो जहि ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+यत॑ इन्द्र॒ भया॑महे॒ ततो॑ नो॒ अभ॑यं कृधि।  
+मघ॑वञ्छ॒ग्धि तव॒ त्वं न॑ ऊ॒तिभि॒र्वि द्विषो॒ वि मृधो॑ जहि ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 यतः॑ । इ॒न्द्र॒ । भया॑महे । ततः॑ । नः॒ । अभ॑यम् । कृ॒धि॒ ।  
@@ -958,6 +964,11 @@ ví ← ví (invariable)
 - वि᳓
 - मृ᳓धः
 - जहि
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+यतः॑। इ॒न्द्र॒। भया॑महे। ततः॑। नः॒। अभ॑यम्। कृ॒धि॒। मघ॑ऽवन्। श॒ग्धि। तव॑। त्वम्। नः॒। ऊ॒तिऽभिः॑। वि। द्विषः॑। वि। मृधः॑। ज॒हि॒। १५.१।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1109,6 +1120,34 @@ _________
 किंचास्माकं द्विषः शत्रून्विजहि विनाशय, मृधः सङ्ग्राम्आंश्च विजहि ।
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- अथर्वा
+- पथ्या बृहती
+- अभय सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा के कर्त्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्र) हे इन्द्र ! [बड़े ऐश्वर्यवाले राजन्] (यतः) जिससे (भयामहे) हम डरते हैं, (ततः) उससे (नः) हमें (अभयम्) अभय (कृधि) करदे। (मघवन्) हे महाधनी ! (त्वम्) तू (तव) अपनी (ऊतिभिः) रक्षाओं से (नः) हमें (शग्धि) शक्ति दे, (द्विषः) द्वेषियों को और (मृधः) सङ्ग्रामों को (वि) विशेष करके (विजहि) विनाश करदे ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  राजा को चाहिये कि प्रजा को जिन शत्रुओं से भय हो, उनको नाश करके प्रजा में शान्ति स्थापित करे ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   यह मन्त्र ऋग्वेद में है-८।६१ [वा सायणभाष्य ५०]।१३, साम० पू०३।९।२ तथा उ०५।२।१५॥१−(यतः) यस्मात् कारणात् (इन्द्र) हे परमैश्वर्यवन् राजन् (भयामहे) बिभीमः (ततः) तस्मात् कारणात् (नः) अस्मभ्यम् (अभयम्) भयराहित्यम् (कृधि) कुरु (मघवन्) हे बहुधनवन् (शग्धि) शकेर्लोट् शक्तिं देहि (तव) स्वकीयाभिः (त्वम्) (नः) अस्मभ्यम् (ऊतिभिः) रक्षाभिः (वि) विशेषेण (द्विषः) द्वेष्टॄन्। द्रोहिणः (मृधः) संग्रामान्-निघ०२।१७। (वि जहि) विनाशय ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -1139,6 +1178,27 @@ Indra, give us security from that whereof we are afraid.
 <details><summary>Geldner</summary>
 
 Wovor wir uns fürchten, Indra, davor nimm uns die Furcht! Mache, du Gabenreicher, dies durch deine Hilfen für uns möglich; vertreibe die Feinde, die Verächter!
+</details>
+
+<details><summary>Whitney</summary>
+
+#### Translation
+1. What we fear, O Indra, make thou fearlessness for us of it; O  
+bounteous one, help (*śak*) that for us by thy aids; smite away haters,  
+away scorners.
+
+#### Notes
+  
+  
+  
+  
+  
+The verse is RV. viii. 50 (61). 13, without variant; also SV. i. 274;  
+ii. 671, which reads *ūtáye* in **c**. Most of the mss. give *tvám*  
+instead of *tát* in **c**, but two of ours (P.M.) have *tán na ū-*, and  
+on the authority of these and of RV.SV. our text gives the same; SPP.  
+reads *tvám*, and so does the comm., and it is probably to be regarded  
+as the true Atharvan version.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -1279,10 +1339,21 @@ somapā́ḥ ← somapā́- (nominal stem)
 वृषेन्द्रः॑ पु॒र ए॑तु नः सोम॒पा अ॑भयङ्क॒रः ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+स्व॑स्ति॒दा वि॒शां पति॑र्वृत्र॒हा वि॑मृ॒धो व॒शी।  
+वृषेन्द्रः॑ पु॒र ए॑तु॒ नः सो॑म॒पा अ॑भयंक॒रः ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 स्व॒स्ति॒ऽदाः । वि॒शः । पतिः॑ । वृ॒त्र॒ऽहा । वि॒ऽमृ॒धः । व॒शी ।  
 वृषा॑ । इन्द्रः॑ । पु॒रः । ए॒तु॒ । नः॒ । सो॒म॒ऽपाः । अ॒भ॒य॒म्ऽक॒रः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+स्व॒स्ति॒ऽदाः। वि॒शाम्। पतिः॑। वृ॒त्र॒ऽहा। वि॒ऽमृ॒धः। व॒शी। वृषा॑। इन्द्रः॑। पु॒रः। ए॒तु॒। नः॒। सो॒म॒ऽपाः। अ॒भ॒य॒म्ऽक॒रः।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1416,6 +1487,34 @@ _________
 अभयंकरो भयनिवृत्तेः कर्ता ।
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- अथर्वा
+- अनुष्टुप्
+- शत्रुनिवारण सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजनीति और शान्तिस्थापन का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (स्वस्तिदाः) मङ्गल का देनहारा, (विशाम्) प्रजाओं का (पतिः) पालनेहारा (वृत्रहा) अन्धकार मिटानेहारा (विमृधः) शत्रुओं को (वशी) वश में करनेहारा (वृषा) महा बलवान् (सोमपाः) अमृत रस का पीनेहारा (अभयंकरः) अभय दान करनेहारा (इन्द्रः) बड़े ऐश्वर्यवाला राजा (नः) हमारे (पुरः) आगे-आगे (एतु) चले ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जो मनुष्य उपर्युक्त गुणों से युक्त राजा को अपना अगुआ बनाते हैं, वे अपने सब कामों में विजय पाते हैं। २−वह जगदीश्वर सब राजा-महाराजाओं का लोकाधिपति है, उसको अपना अगुआ समझकर सब मनुष्य जितेन्द्रिय हों ॥१॥  इस सूक्त में ऋग्वेद १०।१५२। मन्त्र−२-५ कुछ भेद के साथ हैं।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १−स्वस्तिदाः। सावसेः। उ० ४।१८१। इति सु+अस सत्तायाम् ति प्रत्ययः। ततः। क्विप् च। पा० ३।२।७६। इति डुदाञ् दाने−क्विप्। समासस्य। पा० ६।१।२२३। इति अन्तोदात्तः। क्षेमप्रदः। विशाम्। विश प्रवेशे−क्विप्। विशः, मनुष्याः−निघ० २।३। प्रजानाम् मनुष्याणाम्। पतिः। १।१।१। पालकः, स्वामी। वृत्र-हा। स्फायितञ्चिवञ्चि०। उ० २।१३। इति वृत वर्तने-रक्। इति वृत्रः, अन्धकारः। शत्रुः। ब्रह्मभ्रूणवृत्रेषु क्विप्। पा० ३।२।८७। इति हन हिंसागत्योः−क्विप्। शत्रुनाशकः। अन्धकारनिवारकः। वि-मृधः। वि+मृध हिंसायाम्−क्विप्। विशेषेण हिंसकान्। शत्रून्। अकेनोर्भविष्यदाधमर्ण्ययोः। पा० २।३।७०। इति (वशी) शब्देन सह द्वितीया, यथा (मां कामिन्यसः) १।३४।५। वशी। वशोऽस्त्यस्य। अत इनिठनौ। पा० ५।२।११५। इति वश आयत्तत्वे, स्पृहायाम्−इनि। वशयिता। वृषा। १।१२।१। सुखस्य वर्षयिता, महाबली। इन्द्रः। १।७।३। परमेश्वरः। राजा। जीवः। पुरः। पुरस्तात्, अग्रे। एतु। इण्−गतौ। गच्छतु, अग्रगामी भवतु। सोम-पाः। आतो मनिन्क्वनिब्वनिपश्च। पा० ३।२।७४। सोम+पा पाने-विच्। सोमस्य अमृतरसस्य पानशीलः। अभयम्-करः। मेघर्त्तिभयेषु कृञः। पा० ३।२।४३। उपपदविधौ भयादिग्रहणं तदन्तविधिं प्रयोजयति। इति वार्त्तिकेन। अभय+कृञ्-खच्। अरुर्द्विषदजन्तस्य मुम्। पा० ६।३।६७। इति मुम् आगमः। अभयस्य रक्षणस्य जयस्य कर्ता ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -1441,6 +1540,27 @@ Lord of the clan, who brings us bliss, Strong, Warrior, Slayer of the fiend,
 <details><summary>Geldner</summary>
 
 Der heilspendende Clanherr, der Vritratöter, der die Verächter vertreibt, der Gebieter, der Bulle Indra soll uns vorangehen, der Somatrinker, der Sicherheit schafft.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+1. Giver of well-being, lord of the people (*víś*), Vṛtra-slayer,  
+remover of scorners, controlling, let the bull Indra go before us,  
+soma-drinker, producing fearlessness.
+
+###### Notes
+The comm. renders *vimṛdhás* by *viśeṣeṇa mardhayitā śatrūṇām*, although  
+he explains *mṛ́dhas* in vss. 2, 3 by *saṁgrāmān;* the word is plainly a  
+possessive compound ⌊accent! no genitive⌋, expressing in form of epithet  
+the action of 2 **a** and 3 **a**. RV. reads in a *viśás pátis*. The  
+verse occurs further in TB. (iii. 7. 11⁴) and TA. (x. 1. 9); both have  
+*viśás*, and, in **d**, *svastidā́s* for *somapā́s*.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Lord of the clans, giver of bliss, fiend-slayer, mighty o'er the foe, May Indra, Soma-drinker, go before us, Bull, who brings us peace.
 </details>
 
 <details><summary>Grassmann</summary>
