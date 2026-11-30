@@ -51,9 +51,19 @@ unicode_script = "devanagari"
 Unwavering, fill the regions, the quarters of the earth;
 </details>
 
+<details><summary>Griffith</summary>
+
+Not trembling on the earth fill thou the regions, fill the Quarters full.
+</details>
+
 <details><summary>मूलम् - काठकम्</summary>
 
 अव्यथमाना पृथिव्यामाशा दिश आपृण।
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+अव्य॑थमाना पृथि॒व्यामाशा॒ दिश॒ऽआपृ॑ण ॥६३ ॥
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
@@ -64,4 +74,23 @@ Unwavering, fill the regions, the quarters of the earth;
 - दि᳓शः (*MS*-70, *TS*-66, *RV*-10, *TB*-41, *TK*-8, *AV*-36, *SB-M*-206, *SB-K*-196, *VS-M*-24, *VS-K*-25)
 - आ᳓ (*MS*-1274, *TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-464, *VS-K*-414)
 - पृण (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-18, *TS*-13, *RV*-8, *TK*-4, *AV*-1, *SB-M*-7, *SB-K*-7, *VS-M*-9, *VS-K*-5)
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+अव्य॑थमाना। पृ॒थि॒व्याम्। आशाः॑। दिशः॑। आ। पृ॒ण॒। ६३।
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+उद्वपतीत्य् अनुवर्तते।  
+त्वं च सवित्रा उद्वप्ता सती अव्यथमाना अचलन्ती।  
+पृथिव्याम् आस्थिता आशा दिशो विदिशश् च आ पृण आपूरय आहुति-रसेन॥ ६३॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+श्रपणम् अपाकृत्याषाढां बहिर् निष्काश्योखाम् उत्तानाम् ऊर्ध्व-मुखीं करोतीति सूत्रार्थः।  
+हे उखे, सवित्रा उदुप्ता सती अव्यथमाना अचलन्ती व्यथाम् अनाप्नुवन्ती पृथिव्यां स्थिता सती त्वम् आशाः प्राच्यादि-दिशः आग्नेय्यादि-विदिशश् च आपृण आपूरय।  
+आहुति-रसेनेति शेषः॥ ६३॥
 </details>

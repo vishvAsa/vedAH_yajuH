@@ -12,7 +12,7 @@ to him have the gods spoken favor,
 and this Brahmaṇaspati.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 इन्द्र॑ एणमदीधरत् ।
 ध्रु॒वन्ध्रु॒वेण॑ ह॒विषा॑ ।
@@ -25,4 +25,12 @@ and this Brahmaṇaspati.
 24इन्द्र एणमिति ॥ **इन्द्र एनं** राजानं **अदिधरत्** धारयतु । छान्दसं सांहितिकं णत्वम् । **ध्रुवं** अविचलितैश्वर्यं कृत्वा **ध्रुवेण** नित्येन **हविषा** । किं च - **तस्मै** अस्भै **देवाः अधिब्रवन्** अधिब्रुवन्तु उपरिवदन्तु पक्षपातेन वदन्तु । अयं च ब्रह्मणः कर्मणः पतिरिन्द्रश्च अस्मानधिब्रवीतु ॥
 
 इत्युपहोमभाष्ये द्वितीयोऽनुवाकः ॥
+</details>
+
+<details><summary>English</summary>
+
+Indra Bear this king!  
+Firm with firm offerings.  
+Gods speak in his favor!  
+Him too, the brahmaNas-pati!
 </details>

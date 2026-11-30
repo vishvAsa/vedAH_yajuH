@@ -11,7 +11,7 @@ let your enemies be beneath \[you\];
 stand like Indra, the slayer of Vṛtra,
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 अ॒भिति॑ष्ठ पृतन्य॒तः ।
 अध॑रे सन्तु॒ शत्र॑वः ।
@@ -22,4 +22,12 @@ stand like Indra, the slayer of Vṛtra,
 <details><summary>सायण-टीका</summary>
 
 23अभितिष्ठेति । । पृतन्यतः संग्रामं कर्तुमिच्छतः 'कव्यध्वरपृतनस्यर्चि लोपः' 'शतुरनुमः' इति विभक्तेरुदात्तत्वम् । शत्रवोऽधरे त्वत्तो निकृष्टैश्वर्यबलास्सन्तु । **वृत्रहा** वृत्रस्य हन्ता **इन्द्र इव पृतन्यतोऽभितिष्ठ** । यथा **शत्रूणां अपः** कर्माणि **क्षेत्राणि संजयन्** **वृत्रहेव** शत्रूनाक्राम ॥
+</details>
+
+<details><summary>English</summary>
+
+Outflank the assailants.  
+Down be the enemies.  
+Stand like Indra vRtra-killer.  
+Thoroughly winning (their) deeds and lands.
 </details>
