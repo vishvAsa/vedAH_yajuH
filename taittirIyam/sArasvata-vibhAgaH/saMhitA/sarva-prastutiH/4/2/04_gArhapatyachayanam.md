@@ -502,6 +502,22 @@ let your soul be united in affection, united in affection my bodies.
 
 - **[75_8]** Brl स᳓म्प्रियः᳓
 </details>
+
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+“ सं या वः ” इति मन्त्रस्य संहितायामाम्नातत्वात्प्रतीकमात्रं सूत्रे दर्शितम् ।  
+इह तु सर्वोऽप्येवमाम्नातः —  
+सं या वः॑ प्रि॒यास्त॒नुव॑ः ।  
+सं प्रि॒या हृद॑यानि वः ।  
+आत्मा व अस्तु सं प्रियः ।  
+सं प्रियास्तनुवो म॒म ( १७ ), इति ।  
+हे वानस्पत्यसंभारा वो युष्माकं याः प्रियास्तनुवस्ताः संसृज्यन्तामेकस्मिन्नेव कार्ये प्रवर्तन्ताम् ।  
+तथा वो युष्माकं प्रियाणि हृदयानि च संसृज्यन्ताम् ।  
+तथा वो युष्माकं प्रिय आत्मा जीवश्च संसृज्यताम् ।  
+तथा मम प्रियास्तनुवोऽपि संसृज्यन्ताम् ।  
+एकस्मिन्कार्ये प्रवर्तन्ताम् ।  
+ऋत्विग्भिः सह शरीरे बहुत्वम् ।
+</details>
 </details>
 </div>
 
@@ -517,10 +533,459 @@ let your soul be united in affection, united in affection my bodies.
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 अयँ᳓ सो᳓ अग्नि᳓र्य᳓स्मिन्त्सो᳓ममि᳓न्द्रस्सुत᳓न्दधे᳓ जठ᳓रे वावशानः᳓ ।  
-सहस्रि᳓यव्ँवा᳓जम᳓त्यन्न᳓ स᳓प्तिँ ससवा᳓न्त्स᳓न्त्स्तूयसे जातवेदः ।  
+सहस्रि᳓यव्ँवा᳓जम᳓त्यन्न᳓ स᳓प्तिँ ससवा᳓न्त्स᳓न्त्स्तूयसे जातवेदः ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/022/01_ayaM_so.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - अग्निः
+- ऋषिः - गाथी कौशिकः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+अयं᳓ सो᳓ अग्नि᳓र् य᳓स्मिन् सो᳓मम् इ᳓न्द्रः  
+सुतं᳓ दधे᳓ जठ᳓रे वावशानः᳓  
+सहस्रि᳓णं वा᳓जम् अ᳓त्यं न᳓ स᳓प्तिं  
+ससवा᳓न् स᳓न् स्तूयसे जातवेदः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Normal
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+agníḥ ← agní- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ayám ← ayám (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+índraḥ ← índra- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+sáḥ ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+sómam ← sóma- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+yásmin ← yá- (pronoun)  
+{case:LOC, gender:M, number:SG}
+
+dadhé ← √dhā- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:MED}
+
+jaṭháre ← jaṭhára- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+sutám ← √su- (root)  
+{case:ACC, gender:M, number:SG, non-finite:PPP}
+
+vāvaśānáḥ ← √vaś- (root)  
+{case:NOM, gender:M, number:SG, tense:PRF, voice:MED}
+
+átyam ← átya- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+ná ← ná (invariable)  
+{}
+
+sahasríṇam ← sahasrín- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+sáptim ← sápti- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+vā́jam ← vā́ja- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+jātavedaḥ ← jātávedas- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+sán ← √as- 1 (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:ACT}
+
+sasavā́n ← √sanⁱ- (root)  
+{case:NOM, gender:M, number:SG, tense:PRF, voice:ACT}
+
+stūyase ← √stu- (root)  
+{number:SG, person:2, mood:IND, tense:PRS, voice:PASS}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अ॒यं सो अ॒ग्निर्यस्मि॒न्त्सोम॒मिन्द्रः॑ सु॒तं द॒धे ज॒ठरे॑ वावशा॒नः ।  
+स॒ह॒स्रिणं॒ वाज॒मत्यं॒ न सप्तिं॑ सस॒वान्त्सन्त्स्तू॑यसे जातवेदः ॥
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+अ॒यँसोऽअ॒ग्निर्यस्मि॒न्त्सोम॒मिन्द्रः॑ सु॒तं द॒धे ज॒ठरे॑ वावशा॒नः।  
+स॒ह॒स्रियं॒ वाज॒मत्यं॒ न सप्तिँ॑ सस॒वान्त्सन्त्स्तू॑यसे जातवेदः ॥४७ ॥
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+अयँ᳓ सो᳓ अग्नि᳓र् य᳓स्मिन्त् सो᳓मम् इ᳓न्द्रः सुतं᳓ दधे᳓ जठ᳓रे वावशानः᳓  
+सहस्रि᳓यँ वा᳓जम् अ᳓त्यं न᳓ स᳓प्तिँ ससवा᳓न्त् सँ᳓स्तूयसे जातवेदः
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+अयँ सो अग्निर्यस्मिन्सोममिन्द्रस्सुतं दधे जठरे वावशानः।  
+सहस्रिणं वाजमत्यं न सप्तिँ ससवान्सन्स्तूयसे जातवेदः
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+अ॒यँ सो अ॒ग्निर्यस्मि॒न्त्सोम॒मिन्द्र॑स्सु॒तन्द॒धे ज॒ठरे॑ वावशा॒नः ।  
+स॒ह॒स्रियव्ँ॒वाज॒मत्य॒न्न सप्तिँ॑ सस॒वान्त्सन्त्स्तू॑यसे जातवेदः ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+अ॒यम् । सः । अ॒ग्निः । यस्मि॑न् । सोम॑म् । इन्द्रः॑ । सु॒तम् । द॒धे । ज॒ठरे॑ । वा॒व॒शा॒नः ।  
+स॒ह॒स्रिण॑म् । वाज॑म् । अत्य॑म् । न । सप्ति॑म् । स॒स॒वान् । सन् । स्तू॒य॒से॒ । जा॒त॒ऽवे॒दः॒ ॥
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+अ॒यम्। सः। अ॒ग्निः। यस्मि॑न्। सोम॑म्। इन्द्रः॑। सु॒तम्। द॒धे॒। ज॒ठरे॑। वा॒व॒शा॒नः। स॒ह॒स्रिय॑म्। वाज॑म्। अत्य॑म्। न। सप्ति॑म्। स॒स॒वानिति॑ सस॒ऽवान्। सन्। स्तू॒य॒से॒। जा॒त॒वे॒द॒ इति॑ जातऽवेदः। ४७।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+अ॒यम्। सः। अ॒ग्निः। यस्मि॑न्। सोम॑म्। इन्द्रः॑। सु॒तम्। द॒धे॒। ज॒ठरे॑। वा॒व॒शा॒नः। स॒ह॒स्रिय॑म्। वाज॑म्। अत्य॑म्। न। सप्ति॑म्। स॒स॒वानिति॑ सस॒ऽवान्। सन्। स्तू॒य॒से॒। जा॒त॒वे॒द॒ इति॑ जातऽवेदः। ३।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
+
+(Non-differing pada-s from the almost identical VS-M-12.47)
+
+- अय᳓म्
+- सः᳓
+- अग्निः᳓
+- य᳓स्मिन्
+- सो᳓मम्
+- इ᳓न्द्रः
+- सुत᳓म्
+- दधे᳓ (*TS*-1/2, *RV*-17, *TB*-1, *AV*-1, *SB-M*-10, *SB-K*-12, *VS-M*-2, *VS-K*-2, *KS*-1)
+- जठ᳓रे
+- वावशानः᳓
+- सहस्रि᳓यम्
+- वा᳓जम्
+- अ᳓त्यम्
+- न᳓
+- स᳓प्तिम्
+- सस-वा᳓न् (*TS*-1, *RV*-6, *AV*-2, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1/2)
+- स᳓म् (*TS*-547, *RV*-608, *TB*-367, *TK*-14, *AV*-562, *SB-M*-1536, *SB-K*-1517, *VS-M*-187, *VS-K*-137, *KS*-174)
+- स्तूयसे
+- जात-वेदः
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+अ॒यम् । सः । अ॒ग्निः । यस्मि॑न् । सोम॑म् । इन्द्रः॑ । सु॒तम् । द॒धे । ज॒ठरे॑ । वा॒व॒शा॒नः ॥ स॒ह॒स्रिय॑म् । वाज॑म् । अत्य॑म् । न । सप्ति॑म् । स॒स॒वान् । सन् । स्तू॒य॒से॒ । जा॒त॒वे॒द॒ इति॑ जात-वे॒दः॒ ॥
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *ayaṃ* ← *ayam* ← *idam*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *so* ← *saḥ* ← *tad*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *agnir* ← *agniḥ* ← *agni*
+- \[noun\], nominative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *yasmin* ← *yad*
+- \[noun\], locative, singular, masculine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *somam* ← *soma*
+- \[noun\], accusative, singular, masculine
+- “Soma; moon; soma \[word\]; Candra.”
+
+_________
+
+- *indraḥ* ← *indra*
+- \[noun\], nominative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *sutaṃ* ← *sutam* ← *su*
+- \[verb noun\], accusative, singular
+- “press out; su.”
+
+_________
+
+- *dadhe* ← *dhā*
+- \[verb\], singular, Perfect indicative
+- “put; give; cause; get; hold; make; provide; lend; wear; install;
+    have; enter (a state); supply; hold; take; show.”
+
+_________
+
+- *jaṭhare* ← *jaṭhara*
+- \[noun\], locative, singular, neuter
+- “abdomen; udara; Jaṭhara; edema; garbha; inside; stomach; belly.”
+
+_________
+
+- *vāvaśānaḥ* ← *vaś*
+- \[verb noun\], nominative, singular
+- “desire; agree; call; care; like; love.”
+
+_________
+
+- *sahasriṇaṃ* ← *sahasriṇam* ← *sahasrin*
+- \[noun\], accusative, singular, masculine
+- “thousandfold.”
+
+_________
+
+- *vājam* ← *vāja*
+- \[noun\], accusative, singular, masculine
+- “prize; Vāja; reward; reward; Ribhus; vigor; strength; contest.”
+
+_________
+
+- *atyaṃ* ← *atyam* ← *atya*
+- \[noun\], accusative, singular, masculine
+- “horse; steed.”
+
+_________
+
+- *na*
+- \[adverb\]
+- “not; like; no; na \[word\].”
+
+_________
+
+- *saptiṃ* ← *saptim* ← *sapti*
+- \[noun\], accusative, singular, masculine
+- “horse.”
+
+_________
+
+- *sasavān* ← *san*
+- \[verb noun\], nominative, singular
+- “win; get; gain.”
+
+_________
+
+- *san* ← *as*
+- \[verb noun\], nominative, singular
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *stūyase* ← *stu*
+- \[verb\], singular, Indikativ Pr￤s. Passiv
+- “laud; praise; declare; stu.”
+
+_________
+
+- *jātavedaḥ* ← *jātavedas*
+- \[noun\], vocative, singular, masculine
+- “Agni; fire.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+यस्मिन्- यन्निमित्ते। इन्द्रः- ईशनाधिदेवः। वावशानः- कामयमानः। सुतम्- निष्पादितम्।  सोमम्- रसम्। जठरे- स्वोदरे स्वहृदये। सीदन् वनस्य जठरे पुनानः, भीमस्य वृष्णो जठरादभिश्वसो  दिवे दिवे सहुरिः स्तन्नबाधित इत्यादिषु मन्त्रेषु जठरशब्दस्य मध्यभाग इति लक्षणया सारः स्वरूपं  हृदयमिति वार्थः। हूयमानः- अस्माभिराहूतः। दधे- धृतवान्। अयम्- एषः। सः- असौ। अग्निः।  जातवेदः- जातविद्य। सहस्रिणम्- प्रभूतम्। वाजम्- शोभनगतिम्। अत्यं न सप्तिम्- तुरगमिव  स्थितम्। ससवान् सन्- सम्भजन्। स्तूयसे- उपासकैः स्तुतोसि॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+गाथी ब्रूते । अयम् उत्तरवेद्यामाहुत्यधिकरणभूताहवनीयरूपतया दृश्यमानः **अग्निः** **सः** तथाविधः खलु **वावशानः** सोमं कामयमानः **इन्द्रः** **यस्मिन्** अग्नौ **सुतम्** अभिषवादिसंस्कारोपेतं **सोमं** **जठरे** स्वोदरे **दधे** दधार । तस्मात् तादृशमहिमोपेतः सोऽग्निरिति पूर्वेणान्वयः । किंच हे **जातवेदः** **सहस्रिणम्** । सहस्रं नानारूपतां युद्धे यो भजति स सहस्री। तम् **अत्यं** वेगवशात अतनशीलं **सप्तिं** **न** अश्वमिव **वाजम्** आज्यौषधिसोमाद्यनेकप्रकारं हविर्लक्षणमन्नं **ससवान** भेजिवान् **सन्** त्वं **स्तूयसे** स्तोतृभिरस्माभिः स्तूयमानो वर्तसे ॥ दधे । दधातेर्लिटि  ‘ लिटस्तझयोरेशिरेच् ' इति तप्रत्ययस्य एश् इत्यादेशः । यद्वृत्तयोगादनिघातः । प्रत्ययस्वरः । वावशानः ।  ‘ वश कान्तौ ' इत्यस्य यङ्लुकि ' दीर्घोऽकितः' इत्यभ्यासस्य दीर्घः । व्यत्ययेन शानच् । चित्स्वरः । ससवान् ।' षण संभक्तौ । क्वसाविडभावः । नलोपः । प्रत्ययस्वरः । स्तूयसे ।  ‘ ष्टुञ् स्तुतौ ' । कर्मणि यक् ।' अकृत्सार्वधातुकयोः° ' इति दीर्घः । निघातः ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+गार्हपत्य इष्टकाभिश् चीयते।  
+अयं सो अग्निः षड्-अर्चम् आग्नेयं त्रैष्टुभम्।  
+चतुर्थी-षष्ठ्यौ अनुष्टुभौ।  
+इष्टकोपधानं कुर्वन्न् अभिनयेन दर्शयति।  
+अयं सः गार्हपत्यो ऽग्निश् चीयते।  
+यस्मिंश् चिते सति अभिषुतं सोमम् [[इन्दुः|इन्द्रः]] दधे धारयति।  
+जठरे उदरे वावशानः कामयमानः। कथं-भूतं सोमं दधे। सहस्रियं सहस्रार्हम्। वाजम् अन्न-भूतं सर्वस्य जगतः। अत्यं न सप्तिम्। नकारः संप्रत्यर्थे। अनन्तरं भक्षणाद् एव मुद-करम्। सप्तिं शरणं तृप्ति-करम्।  
+न केवलं यस्मिंश् चिते इन्द्रः सोमं जठरे धारयति।  
+किं तर्हि।  
+त्वम् अपि ससवान् सन् स्तूयसे जात-वेदः।  
+ससवान् सन् हवींषि संभजमानः सन् स्तूयसे ऋत्विग्-यजमानैः।  
+हे जात-वेदः, अयं तावद् अस्य मन्त्रस्य [[प्रगुणोऽर्थ|प्रगुणो ऽर्थः]] श्रुतिस् तु आहुति-परिणामाभिप्रायेण व्याचष्टे।  
+अयं [[वो|वै]] लोको गार्हपत्य आपः सोमः सुतो ऽस्मिंल् लोके य इन्द्रो धत्ते जठरे वावशान इति।  
+मध्यं वै जठरम् इत्य् आदि अयं स लोको गार्हपत्याग्निर् यस्मिंल् लोके अभियुजः सोम-परिणाम-भूता अपः इन्द्रस्य जठरे मध्ये दधे स्थापयति।  
+सहस्रियं वाजम् अत्यन् न सप्तिम् इति।  
+आपो वै सहस्रियो वाजः अपां विशेषणानि।  
+ससवान् सन् स्तूयसे जात-वेद इति व्याचष्टे।  
+चितः संश् चीयसे जात-वेद इति गार्हपत्य-रूपेण चितः सन् चीयसे।  
+आहवनीय-रूपेणेति वा अर्थान्तर-निवृत्तित्वम्॥ ४७॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+‘मध्ये’ ततो ऽध्वर्युर् मण्डलाद् दक्षिणे उदङ्-मुख उपविश्य मध्ये चतस्रो ऽर्ध-बृहती-संज्ञा इष्टकाः प्राचीः प्राग्-लक्षणा दक्षिणोत्तर-पंक्त्योत्तरम् आरभ्योपदधाति अभ्यात्मं चयनम् इत्य् उक्तेः।  
+ऋक्-चतुष्केणैकैकाम्।  
+हस्त-दीर्घास् तद्-अर्धायामाः पद्या लोक-द्वय-व्यापिन्य इष्टका अर्ध-बृहत्य उच्यन्त इति सूत्रार्थः।  
+पञ्च ऋचो विश्वामित्र-दृष्टा आग्नेय्यस् त्रिष्टुभश् चतुर्थ्य् अनुष्टुप्।  
+इष्टकोपघातं कुर्वन्न् अभिनयेन दर्शयति।  
+अयं गार्हपत्यः सः अग्निर् इष्टकाभिश् चीयत इति शेषः।  
+यस्मिन्न् अग्नौ चिते सति इन्द्रः सुतम् अभिषुतं सोमं जठरे स्वोदरे दधे धारयति।  
+वर्तमाने लिट्।  
+किं-भूत इन्द्रः।  
+वावशानः वष्टीति वावशानः ‘बहुलं छन्दसि’ (पा॰ २। ४। ७६) इति शपः श्लौ सति द्वित्वे ऽभ्यास-दीर्घे शानचि रूपम्।  
+कामयमानः। कीदृशं सोमम्। सहस्रियं सहस्रार्हम्।  
+वाजम् अन्नं बहूनां तृप्ति-करम् इत्य् अर्थः।  
+अत्यं न। नकारः संप्रत्य्-अर्थः। भक्षणाद् एव मद-करम्। सप्तिं शरणं तृप्ति-करम्।  
+अग्नौ चिते न केवलम् इन्द्र एव सोमं जठरे धत्ते किं तु हे जातवेदः, जातं वेदो धनं यस्मात् हे अग्ने, त्वम् अपि ससवान् हवींषि संभजमानः [[सनृत्विग्यजमानैः|सन्न् ऋत्विग्-यजमानैः]] [[स्तूयसे ऽषण संभक्तो’|स्तूयसे। ‘षण संभक्तौ’]] क्वसु-प्रत्ययः।  
+उत्तरार्धस्यायं वार्थः।  
+हे जातवेदः, सप्तिं शरणं गमन-कुशलम् अत्यं न अश्वम् इव सहस्रियं सहस्र-संख्याकेन धनेन संमितं वाजम् अन्नं ससवान् दत्तवान् सन् यजमानैस् त्वं [[स्तूयसे ऽसहस्रेण|स्तूयसे। ‘सहस्रेण]] संमितौ घः’ (पा॰ ४। ४। १३५) इति घ-प्रत्ययः।  
+‘षणु दाने’ क्वसुः ससवान्॥ ४७॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+गार्हपत्यस्य मध्य-प्रदेशे दक्षिणम् आरभ्य उत्तरापवर्गाः [[प्रागप्राश्वत|प्रागग्राश् चतस्त्र]] इष्टका दक्षिणतः स्थित्वा उदङ्मुखः सन् 'अयं सो [[ऽभिः इत्यादिभिश्चतसृभिर्ऋग्भिः|अग्निः' इत्यादिभिश्चतसृभिर् ऋग्भिः]] क्रमेणोपदध्यात् ।  
+तत्र प्रथमा — '[[अय|अयं]] सो अग्निर् यस्मिन्त्सोमम् इन्द्रः सुतं दधे जठरे वावशानः ।  
+[[सहस्त्रियं|सहस्रियं]] वाजम् अत्यं न [[सप्ति ससवान्त्सन्स्तूयसे जात वेदः|सप्तिं ससवान्त्सं स्तूयसे जात-वेदः]]' इति ।  
+यस्मिन् गार्हपत्य-चिति-रूपे ऽसौ सति 'वावशानः कामयमानः 'इन्द्रः सुतम् अभिषुतं सोमं जठरे दधे स्वोदरे धारयति सः तादृशः 'अयम् '[[अभिः इदानीमिष्टका भिश्चीयते|अग्निः इदानीम् इष्टका-भिश्चीयते]] इति शेषः ।  
+हे 'जात-वेदः अग्ने, त्वम् 'अत्यं न सप्तिं सतत-गमन-कुशलम् अश्वम् इव सहस्रियं [[सहस्त्र संख्याकेन|सहस्र-संख्याकेन]] धनेन संमितं 'वाजम् अन्नं 'ससवान् दत्तवान् 'सन् [[यजमानः|यजमानैः]] 'स्तूयसे ॥ ३ ॥  
+उल्बा इति श्रुतेः (१६)
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+गार्हपत्य इष्टकाभिश् चीयते - '[[अय|अयं]] सः' इति ।  
+षळर्चम् आग्नेयं त्रैष्टुभम् । विश्वामित्रः । चतुर्थी षष्ठी च अनुष्टुभौ ।  
+इष्टकोपधानं कुर्वन् अभिनयेन दर्शयति ।  
+अथ गार्ह-पत्यो ऽग्निश् चीयते, "यस्मिन् चिते सति सुतम् अभिषुतं 'सोमं वावशानः कामयमानः इन्द्रः परमैश्वर्य-युक्तः 'जठरे उदरे दधे धारयति । कथं-भूतं सोमं दध इति । सहस्रियं वाजम् अन्नम् "अत्यं सर्वस्य जगतः ।  
+अत सातत्य-गमने ।  
+संततम् अवगम्यमानम् ।  
+"न, नकारः संप्रत्य्-अर्थे, अनन्तरम् । भक्षणाद् एव मद-करं सप्तिं सरणं तृप्ति-करम् । न केवलम् अस्मिन् चिते इन्द्रः सोमं जठरे धारयति, किं तर्हि ! त्वम् अपि ससवान् । वन षण संभक्तौ । हवींषि संभजमानः सन् । हे जात-वेदः, [[ऋस्विग्यज- मानादिभिः|ऋत्विग्-यजमानादिभिः]] स्तूयसे इति ॥ ३ ॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[230_9]** So corr. Ch वावसानः; D वारसानः (Thus emended; Ch reads वावसानः; D reads वारसानः)
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+यस्मिन्गार्हपत्यचितिरूपेऽऽनौ वावशानः कामयमान इन्द्रः सुतमभिषुतं सोमं जठरे दधे स्वोदरे धारयति स तादृशोऽयमग्निरिदानी मिष्टकाभिश्चीयत इति शेषः ।   हे जातवेदोऽत्यं सप्तिं न सत्वरगमनकुशलमश्वमिव सहस्रियं सहस्रसंख्या-केन धनेन संमितं वाजमन्नं ससवान्दत्तवान्सन्यजमानैः स्तूयसे।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+मनुष्यों को उत्तम आचरणों के अनुसार वर्त्तना चाहिये, यह विषय अगले मन्त्र में कहा है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (जातवेदः) विज्ञान को प्राप्त हुए विद्वन् ! जैसे (ससवान्) दान देते (सन्) हुए आप (स्तूयसे) प्रशंसा के योग्य हो, (अयम्) यह (अग्निः) अग्नि और (इन्द्रः) सूर्य्य (यस्मिन्) जिसमें (सोमम्) सब ओषधियों के रस को धारण करता है, जिस (सुतम्) सिद्ध हुए पदार्थ को (जठरे) पेट में मैं (दधे) धारण करता हूँ, (सः) वह मैं (वावशानः) शीघ्र कामना करता हुआ (सहस्रियम्) साथ वर्त्तमान अपनी स्त्री को धारण करता हूँ, आप के साथ (वाजम्) अन्न आदि पदार्थों को (अत्यम्) व्याप्त होने योग्य के (न) समान (सप्तिम्) घोड़े को (दधे) धारण करता हूँ, वैसा ही तू भी हो ॥४७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार और उपमालङ्कार हैं। जैसे बिजुली और सूर्य, सब रसों का ग्रहण कर जगत् को रसयुक्त करते हैं वा जैसे पति के साथ स्त्री और स्त्री के साथ पति आनन्द भोगते हैं, वैसे मैं इस सब को धारण करता हूँ। जैसे श्रेष्ठ गुणों से युक्त आप प्रशंसा के योग्य हो, वैसें मैं भी प्रशंसा के योग्य होऊँ ॥४७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+मनुष्यैरुत्तमाचरणानुकरणं कार्य्यमित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे जातवेदः ! यथा ससवान्सँस्त्वं स्तूयसेऽयमग्निरिन्द्रश्च यस्मिन् सोमं दधाति, यं सुतं जठरेऽहं दधे, सोऽहं वावशानः सन् सहस्रियं दधे। त्वया सह वाजमत्यं न सप्तिं दधे, तादृशस्त्वं भव ॥४७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्रोपमावाचकलुप्तोपमालङ्कारौ। यथा विद्युत्सूर्यौ सर्वान् रसान् गृहीत्वा जगद्रसयतो यथा पत्या सह स्त्री स्त्रिया सह पतिश्चानन्दं भुङ्क्ते, तथाऽहमेतद्दधे। यथा सद्गुणैर्युक्तस्त्वं स्तूयसे, तथाऽहमपि प्रशंसितो भवेयम् ॥४७ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार व उपमालंकार आहेत. जसे विद्युत व सूर्य सर्व रसांचे ग्रहण करून जगाला रसयुक्त बनवितात किंवा जसे पती-पत्नी एकमेकांसोबत आनंद उपभोगतात तसे मी या सर्व गोष्टींचा अंगीकार करतो. जसे श्रेष्ठ गुणांनी युक्त विद्वान प्रशंसा करण्यायोग्य असतात तसे मीही (जिज्ञासू माणसाने) प्रशंसायोग्य बनावे.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“This is that **Agni** in whom **Indra**, desirous (of the oblation), plural ced the effused **Soma** for (his own) belly; you are praised by us, **Jātavedas**, enjoying the sacrificial food of many sorts like a rapid courser (enjoying many plural asures in battle).”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Pañcacitirūpā agnayo **devatā**: each hymn is separately recited as the **adhvaryu** constructs a pit or an altar, **iṣṭakā**, for collecting cayana or **citi** a sacrificial fire; cf. **Yajus**. 12.47.51; plural ced: dadhe jaṭhare svodare d_dhāra: one verb is also applied to yasmin, the fire in which the Soma was plural ced; sahasriṇam vājam atyam na saptim sasavān = enjoying a thousandfold food like a quick-going horse; i.e. like a horse that enjoys various properties in battle, sahasram nānārūpatām yuddhe yo bhajati sa **sahasri** tam aśvamiva; another interpretation: sahasriṇam is related to **somam**, worthy or fit for a thousand libations, somam saharārham; atyam and saptim to vājam food, exhilarating, modakaram, and satisfying tṛptikaram na, meaning 'now' **samprati**
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Here is Agni, in whom the bellowing Indra has received the pressed soma  in his belly.  
+As (we praise) a steed, a team-horse, (that has won) the prize of a  
+thousand, you are praised, Jātavedas, since you are victorious.
+</details>
+
+<details><summary>Griffith</summary>
+
+THIS is that Agni whence the longing Indra took the pressed Soma deep within his body.  
+     Winner of spoils in thousands, like a courser, with praise art thou exalted, Jatavedas.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+This is that Agni in whom Indra placed the pressed Soma in his belly, yearning for it.  
+Having won thousandfold booty like a swift courser, you are praised together, O Jātavedas.
+</details>
+
+<details><summary>Oldenberg</summary>
+
+This is that Agni with whom the desiring Indra took the pressed Soma into his body. Having obtained thousandfold strength like a horse, a racer 1, thou art praised, O Gâtavedas!
+</details>
+
+<details><summary>Geldner</summary>
+
+Dies ist der Agni, durch den Indra den ausgepreßten Soma voll Verlangen in seinem Bauch aufgenommen hat. Wie ein Renngespann, das tausendfältigen Preis gewonnen hat, wirst du als der Gewinner gelobt, o Jatavedas.
+</details>
 
 <details><summary>Keith</summary>
 
@@ -530,22 +995,33 @@ Thou art praised, O all-knower, for winning
 Booty a thousandfold, like a swift steed.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Grassmann</summary>
 
-अ॒यँ सो अ॒ग्निर्यस्मि॒न्त्सोम॒मिन्द्र॑स्सु॒तन्द॒धे ज॒ठरे॑ वावशा॒नः ।  
-स॒ह॒स्रियव्ँ॒वाज॒मत्य॒न्न सप्तिँ॑ सस॒वान्त्सन्त्स्तू॑यसे जातवेदः ।  
+Dies Feuer ist's aus welchem Indra gierig den ausgepressten Soma in den Leib nimmt, Die tausendfache Speis', o Wesenkenner, gleich schnellem Ross ergreifend wirst gelobt du.
 </details>
 
-<details><summary>पद-पाठः</summary>
+<details><summary>Elizarenkova</summary>
 
-अ॒यम् । सः । अ॒ग्निः । यस्मि॑न् । सोम॑म् । इन्द्रः॑ । सु॒तम् । द॒धे । ज॒ठरे॑ । वा॒व॒शा॒नः ॥ स॒ह॒स्रिय॑म् । वाज॑म् । अत्य॑म् । न । सप्ति॑म् । स॒स॒वान् । सन् । स्तू॒य॒से॒ । जा॒त॒वे॒द॒ इति॑ जात-वे॒दः॒ ॥
+Вот этот Агни, в котором Индра, страстно желающий,  
+Принял в живот выжатого сому.  
+Как (восхваляют) скаковую упряжку, завоевавшую  
+Тысячную награду, (так) восхваляют тебя, о Джатаведас.
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>अधिमन्त्रम् (VC)</summary>
 
-यस्मिन्गार्हपत्यचितिरूपेऽऽनौ वावशानः कामयमान इन्द्रः सुतमभिषुतं सोमं जठरे दधे स्वोदरे धारयति स तादृशोऽयमग्निरिदानी मिष्टकाभिश्चीयत इति शेषः ।   हे जातवेदोऽत्यं सप्तिं न सत्वरगमनकुशलमश्वमिव सहस्रियं सहस्रसंख्या-केन धनेन संमितं वाजमन्नं ससवान्दत्तवान्सन्यजमानैः स्तूयसे।   
+- पुरीष्या अग्नयः
+- गाथी कौशिकः
+- त्रिष्टुप्
+- धैवतः
+
+- अग्निर्देवता
+- विश्वामित्र ऋषिः
+- आर्षी त्रिष्टुप्
+- धैवतः
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1599,22 +2075,115 @@ enjoy the offered oblation, healthy, great refreshments!
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/04_gArhapatyachayanam/11_iDAmagne_puruda.Nsa.N_saningoshshashvatt.md">
+इ᳓डामग्ने पुरुदँ᳓सँ सनि᳓ङ्गो᳓श्शश्वत्तमँ᳓ ह᳓वमानाय साध ।  
+स्या᳓न्नस्सुनु᳓स्त᳓नयो विजा᳓वा᳓ग्ने सा᳓ ते सुमति᳓र्भूत्वस्मे᳓ ।
 </div>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/04_gArhapatyachayanam/11_iDAmagne_puruda.Nsa.N_saningoshshashvatt.md">
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/001/23_iLAmagne_purudaMsaM.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Keith</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-As food, O Agni, accord to the sacrificer  
-The gain of a cow, wondrous enduring;  
-Be to us a son, a scion, full of life;  
-This, O Agni, be thy lovingkindness towards us.
+- देवता - अग्निः
+- ऋषिः - गाथिनो विश्वामित्रः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Accomplish for the invoker, o Agni, rich refreshment, full of wonders, gain of cattle, never-failing;  
-may there be to us a son, an offspring, propagating; o Agni, let that goodwill of yours be ours!
+इ᳓ळाम् अग्ने पुरुदं᳓सं सनिं᳓ गोः᳓  
+शश्वत्तमं᳓ ह᳓वमानाय साध  
+सिया᳓न् नः सूनु᳓स् त᳓नयो विजा᳓वा  
+अ᳓ग्ने सा᳓ ते सुमति᳓र् भूतु अस्मे᳓
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Normal
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+agne ← agní- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+góḥ ← gáv- ~ gó- (nominal stem)  
+{case:GEN, gender:F, number:SG}
+
+íḷām ← íḷā- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+purudáṁsam ← purudáṁsa- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+saním ← saní- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+hávamānāya ← √hū- (root)  
+{case:DAT, gender:M, number:SG, tense:PRS, voice:MED}
+
+sādha ← √sādh- ~ sidh- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+śaśvattamám ← śaśvattamá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+sūnúḥ ← sūnú- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+syā́t ← √as- 1 (root)  
+{number:SG, person:3, mood:OPT, tense:PRS, voice:ACT}
+
+tánayaḥ ← tánaya- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+vijā́vā ← vijā́van- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ágne ← agní- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+asmé ← ahám (pronoun)  
+{case:DAT, number:PL}
+
+bhūtu ← √bhū- (root)  
+{number:SG, person:3, mood:IMP, tense:AOR, voice:ACT}
+
+sā́ ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:F, number:SG}
+
+sumatíḥ ← sumatí- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+te ← tvám (pronoun)  
+{case:DAT, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+इळा॑मग्ने पुरु॒दंसं॑ स॒निं गोः श॑श्वत्त॒मं हव॑मानाय साध ।  
+स्यान्नः॑ सू॒नुस्तन॑यो वि॒जावाग्ने॒ सा ते॑ सुम॒तिर्भू॑त्व॒स्मे ॥
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+इडा॑मग्ने पुरु॒दँसँ॑स॒निं गोः श॑श्वत्त॒मँ हव॑मानाय साध।  
+स्यान्नः॑ सू॒नुस्तन॑यो वि॒जावाऽग्ने॒ सा ते॑ सुम॒तिर्भू॑त्व॒स्मे ॥५१ ॥
+</details>
+
+<details><summary>मूलम् - काण्वम्</summary>
+
+इळा॑मग्ने पुरु॒दँसँ॑ स॒निं गोः श॑श्वत्त॒मँ हव॑मानाय साध । 
+स्यान्नः॑ सू॒नुस्तन॑यो वि॒जावाग्ने॒ सा ते॑ सुम॒तिर्भू॑त्व॒स्मे ॥७॥ ५२
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -1636,30 +2205,41 @@ may there be to us a son, an offspring, propagating; o Agni, let that goodwill o
 
 <details><summary>पद-पाठः</summary>
 
+इळा॑म् । अ॒ग्ने॒ । पु॒रु॒ऽदंस॑म् । स॒निम् । गोः । श॒श्व॒त्ऽत॒मम् । हव॑मानाय । सा॒ध॒ ।  
+स्यात् । नः॒ । सू॒नुः । तन॑यः । वि॒जाऽवा॑ । अ॒ग्ने॒ । सा । ते॒ । सु॒ऽम॒तिः । भू॒तु॒ । अ॒स्मे इति॑ ॥
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+इडा॑म्। अ॒ग्ने॒। पु॒रु॒दँस॒मिति॑ पुरु॒ऽदँस॑म्। स॒निम्। गोः। श॒श्व॒त्त॒ममिति॑ शश्वत्ऽत॒मम्। हव॑मानाय। सा॒ध॒। स्यात्। नः॒। सु॒नुः। तन॑यः। वि॒जावेति॑ वि॒जाऽवा॑। अग्ने॑। सा। ते॒। सु॒म॒तिरिति॑ सुऽम॒तिः। भू॒तु॒। अ॒स्मेऽइत्य॒स्मे। ५१।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
 इडा॑म् । अ॒ग्ने॒ । पु॒रु॒दँस॒मिति॑ पुरु-दँस॑म् । स॒निम् । गोः । श॒श्व॒त्त॒ममिति॑ शश्वत्-त॒मम् । हव॑मानाय । सा॒ध॒ ॥ स्यात् । नः॒ । सू॒नुः । तन॑यः । वि॒जावेति॑ वि-जावा॑ । अग्ने॑ । सा । ते॒ । सु॒म॒तिरिति॑ सु-म॒तिः । भू॒तु॒ । अ॒स्मे इति॑ ॥
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS-4.2.4.11)
+(Non-differing pada-s from the almost identical RV-3.1.23)
 
 - इ᳓डाम्
 - अग्ने
 - पुरु-दं᳓सम्
 - सनि᳓म्
 - गोः᳓
-- शश्वत्तम᳓म् (*MS*-1, *TS*-1, *RV*-12/15, *SB-M*-1, *SB-K*-1, *VS-M*-2, *VS-K*-1)
+- शश्वत्तम᳓म्
 - ह᳓वमानाय
 - साध
 - स्या᳓त्
 - नः
 - सूनुः᳓
 - त᳓नयः
-- विजा᳓-वा (*TS*-1, *RV*-7, *VS-M*-1, *MS*-1)
-- अग्ने (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-180/193, *TS*-157, *RV*-265, *TB*-44/45, *TK*-3, *AV*-59, *SB-M*-87/88, *SB-K*-80, *VS-M*-93, *VS-K*-105/107)
+- विजा᳓-वा
+- अग्ने
 - सा᳓
 - ते
-- सु-मतिः᳓ (*MS*-5/23, *TS*-5/23, *RV*-28/102, *TB*-0/8, *TK*-0/1, *AV*-2/35, *SB-M*-2/6, *SB-K*-2/4, *VS-M*-5/14, *VS-K*-6/15)
+- सु-मतिः᳓
 - भूतु
 - अस्मे᳓
 </details>
@@ -1670,6 +2250,203 @@ may there be to us a son, an offspring, propagating; o Agni, let that goodwill o
 - अग्ने (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-122, *MS*-210)
 </details>
 
+<details><summary>Hellwig Grammar</summary>
+
+-   *iḍām* ← *iḍā*
+- \[noun\], accusative, singular, feminine
+- “refreshment; iḍā \[word\]; comfort; cow.”
+
+_________
+
+- *agne* ← *agni*
+- \[noun\], vocative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *purudaṃsaṃ* ← *purudaṃsam* ← *purudaṃsa*
+- \[noun\], accusative, singular, masculine
+
+_________
+
+- *saniṃ* ← *sanim* ← *sani*
+- \[noun\], accusative, singular, masculine
+- “gain.”
+
+_________
+
+- *goḥ* ← *go*
+- \[noun\], genitive, singular, masculine
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *śaśvattamaṃ* ← *śaśvattamam* ← *śaśvattama*
+- \[noun\], accusative, singular, neuter
+- “frequent.”
+
+_________
+
+- *havamānāya* ← *hvā*
+- \[verb noun\], dative, singular
+- “raise; call on; call; summon.”
+
+_________
+
+- *sādha* ← *sādh*
+- \[verb\], singular, Present imperative
+- “promote; succeed.”
+
+_________
+
+- *syān* ← *syāt* ← *as*
+- \[verb\], singular, Present optative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], genitive, plural
+- “I; mine.”
+
+_________
+
+- *sūnus* ← *sūnuḥ* ← *sūnu*
+- \[noun\], nominative, singular, masculine
+- “son; offspring.”
+
+_________
+
+- *tanayo* ← *tanayaḥ* ← *tanaya*
+- \[noun\], nominative, singular, masculine
+- “biological.”
+
+_________
+
+- *vijāvāgne* ← *vijāvā* ← *vijāvan*
+- \[noun\], nominative, singular, masculine
+- “biological.”
+
+_________
+
+- *vijāvāgne* ← *agne* ← *agni*
+- \[noun\], vocative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *sā* ← *tad*
+- \[noun\], nominative, singular, feminine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *te* ← *tvad*
+- \[noun\], genitive, singular
+- “you.”
+
+_________
+
+- *sumatir* ← *sumatiḥ* ← *sumati*
+- \[noun\], nominative, singular, feminine
+- “benevolence; favor; Sumati.”
+
+_________
+
+- *bhūtv* ← *bhūtu* ← *bhū*
+- \[verb\], singular, Aorist imperative
+- “become; be; originate; transform; happen; result; exist; be born;
+    be; be; come to life; grow; elapse; come to mind; thrive; become;
+    impend; show; conceive; understand; stand; constitute; serve; apply;
+    behave.”
+
+_________
+
+- *asme* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अग्ने- पावक सर्वभूतहितक्रतो। पुरुदंसम्- बहुदर्शनयुक्ताम्। गोः- चिद्रश्मेः। सनिम्- प्रदात्रीम्।  शश्वत्तमम्- नित्याम्। इळाम्- वाचम्। हवमानाय- देवाह्वात्रे। साध- साधय। नः- अस्माकम्।  सूनुस्तनयः- सन्ततिः। अग्ने। विजावा- विशेषेण जाता। स्यात्- भूयात्। अस्मे- अस्मासु। सा।  ते- तव। सुमतिः- हितकारिणी मतिः। भूतु- भवतु॥२३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+इयंसर्वेषाम्पशूनाम्पशुपुरोडाशस्यस्विष्टकृतः पुरोनुवाक्या सूत्र्यतेहि—इळामग्नेपुरुदंसंसनिङ्गो र्होतायक्षदग्निम्पुरोळाशस्यस्वदस्वहव्यासमिषोदिदीहीतिपुरोळाशस्विष्टकृतइति । हेअग्नेपुरुदंसम्बहु कर्माणं गोः गवांसनिम्प्रदात्रीं इळाम्भूमिंहवमानायस्तुवते मह्यंशश्वत्तमं चिरकालं यथा भवतित था साध साधय नोस्माकंसूनुःपुत्रः तनयः सन्तानस्यविस्तारयिता विजावापुत्रपौत्रादिरूपेणस्व यंविजायतइतिविजावास्यात् हेअग्ने साप्रसिद्धातेसुमतिः त्वदीयाअनुग्रहबुद्धिः अस्मेअस्मासु भूतु भवतु ॥ २३ ॥वैश्वानरायेतिपञ्चदशर्चन्द्वितीयंसूक्तं तथाचानुक्रान्तं—वैश्वानरायपञ्चोनावैश्वानरीयन्तुजागतं त्विति विश्वामित्रऋषिः जगतीछन्दः वैश्वानरोग्निर्देवता पृष्ठ्याभिप्लविकयोस्तृतीयेहन्याग्निमा रुतेवैश्वानरायधिषणामितिवैशानरनिविद्धानीयंसूक्तं तृतीयस्येतिखण्डेसूत्रितम्—वैश्वानरायधिष णान्धारावरामरुतइति ।
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+इडाम् अन्नं हे अग्ने, पुरु-दंसं बहु-कर्म-साधन-भूतम्।  
+यत् तु श्रुत्योक्तम् ‘पशवो वा इडा’ इति तद् बलीवर्दैर् उत्पाद्यत इत्य् अनेन हेतुना।  
+सनिं गोः गोः [[संबधिनी|संबन्धिनी]] च सनिं दानं पयो-दधि-घृतादिकम्।  
+शश्वत्तमं शाश्वतिकतमं शाश्वतिक-कर्म अनपायि हवमानाय यजमानाय।  
+स हि देवान् आह्वयति। साध प्रसाधय। एतद् उक्तं भवति।  
+अन्नं सोपसेचनं शाश्वतिकतमं यजमानाय देहि।  
+किं च।  
+स्यान् नः सूनुस् तनयः भवेच् चास्माकं पुत्र औरसः।  
+विजावा [[प्रज्ञातिमान्|प्रजातिमान्]]।  
+यद्वा विजय-शीलः।  
+पितरं वा योजयति वीर्येण यया सुमत्या त्वम् एतत् करोषि सा ते भूतु अस्मे अस्मासु॥५१॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+इडाम् अग्न इति ऋग्-द्वयेन प्रति-मन्त्रं पश्चिमे द्वे पाद-मात्र्यौ पद्ये तिरश्च्यौ उदग्-लक्षणे [[उपदध्यातुत्तरतो|उपदध्याद् उत्तरतो]] ऽवस्थितो दक्षिणा-मुखः इडाम् इति दक्षिणाम् अयं त इत्य् उत्तराम् इति सूत्रार्थः।  
+द्वे आग्नेय्यौ त्रिष्टुब्-अनुष्टुभौ।  
+हे अग्ने, हवमानाय यजमानाय साध साधय संपादय ‘छन्दस्य् उभयथा’ (पा॰ ३। ४। ११७) इडाम् अन्नम्।  
+शप आर्धधातुकष् टि-लोपः।  
+यत् तु श्रुत्योक्तं ‘पशवो वा इडा’ (७.१.१.२७) इति तद् बलीवर्दैर् अन्नस्योत्पाद्यमानत्वात्।  
+किं-भूताम् इडाम्।  
+पुरु-दंसं दंस इति कर्म-नामसु पठितम्।  
+पुरूणि बहूनि दंसांसि कर्माणि यया सा पुरु-दंसाः तां पुरु-दंससम् इति प्राप्ते टि-लोपश् छान्दसः।  
+बहु-कर्म-साधन-भूतम् अन्नं देहीत्य् अर्थः।  
+तथा शश्वत्तमम् अत्यन्तम् अविच्छेदेन वर्तमानम् अनपायिनं गोः सनिं धेनु-संबन्धि दानं पयो-दधि-घृतादिकं सर्वदा देहीत्य् अर्थः।  
+किं च नो ऽस्माकं यजमानानां सूनुः पुत्रः स्याद् अस्तु।  
+कीदृशः सूनुः।  
+तनयः औरसः पुत्रस्य सूनु-शब्देनोक्तत्वाद् दत्त-पुत्रादि-व्यावृत्त्यै तनय-शब्दः।  
+यद् वा तनोत्य् अग्निहोत्रादि-कर्माणीति तनयः।  
+तथा विजावा विविधं जायते, पुत्रादि-द्वारेति विजावा प्रजावान् ‘विड्वनोरनुनासिकस्यात्’ (पा॰ ६। ४। ४१) इति धातोर् आकारः।  
+हे अग्ने, ते तव सान्न-गो-पुत्र-दान-विषया सुमतिः - शोभना बुद्धिर् अनुग्रहेणास्मे अस्मासु भूतु भवतु।  
+यजमानेभ्यस् तयान्नादि देयम् इति भावः।  
+व्यत्ययेन शपो लुक्।  
+अस्मे विभक्तेः शे-आदेशे त्यद्-आद्य्-अत्वम्॥ ५१॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+स्वयम् उत्तरतः स्थित्वा गार्हपत्यस्य पश्चिम-भागे 'इळाम् अग्ने', 'अयं ते योनिः' इत्येताभ्यां द्वाभ्याम् ऋग्भ्यां द्वे इष्टके उपदध्याद् इति शेषः ।  
+तत्र प्रथमायाः पाठः — 'इळाम् अग्ने [[पुरुदश्स|पुरु-दँसँ]] सनिं गोः [[शश्वत्तमः|शश्वत्तमं]] हवमानाय साध ।  
+स्यान् नः सूनुस् तनयो विजावाग्ने सा ते सुमतिर् भूत्व् अस्मे' इति ।  
+हे [[अझे|अग्ने]], 'हवमानाय होतुं प्रवृत्ताय यजमानाय 'गोः 'सनिं गवादि-पशूनां दातारं साध संपादय ।  
+कीदृशं दातारम् ?  
+'इळां सर्वैर् ईड्यं प्रशंसनीयं पुरु-दंसं बहुधा दर्शनीयं बहु-कर्म-साधनी-भूतं वा शश्वत्तमम् अत्यन्तम् अविच्छेदेन वर्तमानम् ।  
+किं च — त्वत्-प्रसादात् नः अस्माकं सूनुः स्यात् पुत्रो भवतु ।  
+कीदृशः ?  
+'तनयः औरस इत्य् अर्थः ।  
+पुत्र-सामान्यस्य सूनु-शब्देनोक्तत्वात् दत्त-पुत्रादि-व्यावृत्तये विशेष-विवक्षया तनय-शब्दः प्रयुज्यते ।  
+'विजावा विविधानां जनयिता हे अग्ने, ते तव सा सुमतिः तथा-विधा अनुग्रह-बुद्धिः 'अस्मे भूतु अस्मासु भवतु ॥ ७ ॥  
+"अग्ने,
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+हे श्रीभगवन् अग्ने, पुरु-दंसं बहु-कर्म-साधन-भूताम् "इळां सुखात्मिकाम् । यत् [[तक्तं|उक्तं]] श्रुत्या " पशवो वा इळा " ( शब्रा ७-१-१-२७ ) इति तद् बलीवर्देनोत्पाद्यत इत्य् अनेन हेतुना । ' सनिं गोः शश्वत्तमम् ' । 'सनिं दानं गोः सनिं गोः संबन्धितया पयो-घृतादिकं शाश्वतिकं शश्वत्तमम् । अत्र लिङ्ग-व्यत्ययः । शश्वत्तमाम् अनपायिनीं गोः सनिम् । हवमानाय स हि देवान् आह्वयतीति हवमानः, देवानाम् आह्वान-कर्ता, तस्मै हवमानाय होमं कुर्वते यजमानाय साध साधय । एतद् उक्तं भवति - सोपसेचनं शाश्वतिकं यजमानाय साधयेति ॥  
+किंच- ' स्यान् नः सूनुस् तनयो विजावाग्ने' । हे श्रीभगवन् 'अग्ने, 'नः अस्माकं तनयः औरसः पुत्रः, स च सुनोतीति सूनुः सोमाभिषव-कर्त्ता, [[तत्कर्तु|तत् कर्तुं]] योग्य इति एवं गुणवान् विजावा च । विजा प्रजातिः, तद्वान् विजावा । यद् वा - विजय-शीलः पितरं स्व-वीर्येणोपजयतीति विजा, तद्वान् विजावा । — अग्ने सा ते सुमतिर् भूत्व् अस्मे ' । हे श्रीभगवन् अग्ने, यया सुमत्या त्वम् एतत् करोषि 'सा 'सुमतिः अस्मे अस्मासु "भूतु भूयात् ॥ ७ ॥
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 हेऽग्ने हवमानाय होतुं प्रवृत्ताय यजमानाय गोः सनिं गवादिपशूनां दातारं साध संपादय।   कीदृशं सनिम्।   इडां सर्वैरीड्यं प्रशंसनीयम्।   पुरुदंसं बहुधा दर्शनीयम्।   शश्वत्तममत्यन्तमविच्छेदेन वर्तमानम।   किंच त्वत्प्रसादान्ने-ऽस्माकं सूनुः स्यात्पुत्रोऽस्तु ।   कीदृशः, तनयः, औरस इत्यर्थः।   पुत्रसामान्यस्य सुनुशब्देनोक्तत्वाद्दत्तपुत्रादिन्यावृत्तये विशेषविवक्षया तनयशब्दः प्रयुज्यते ।   विजावा विविधानां जनयिता।   हेऽग्ने ते तव सा सुमतिः तथाविधाऽनुग्रहबुद्धिरस्मे भूत्वस्मासु भवतु ।
@@ -1678,6 +2455,156 @@ may there be to us a son, an offspring, propagating; o Agni, let that goodwill o
 <details><summary>हरदत्तः</summary>
 
 इडामग्न इति । इडां अन्नं हे अग्ने । पुरुदंसं बहुदर्शनीयं अत्यन्तश्लाघ्यं गोस्सनिं गवां दानं च शश्वत्तमं दीर्घकालस्थायिनं हवमानाय त्वामाह्वयते मह्यं साध साधय देहि । किञ्च - स्यान्न स्सूनुस्तनयश्च पौत्रो दृढकायाः तनयः । किदृशः? विजावा विजननस्वभावः जनसनखनक्रमगमो विट् विड्वनोरनुनासिकस्यात् इत्यात्वम् । किं बहुना? हे अग्ने । सा ते प्रसिद्धा सुमतिः भक्तेष्वनुग्रहात्मिका बुद्धिः अस्मे अस्मासु भूतु भवतु ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
+
+मनुष्य गर्भाधानादि संस्कारो से बालकों का संस्कार करें, इस विषय का उपदेश अगले मन्त्र में किया है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (अग्ने) विद्वन् ! (ते) आपकी (सा) वह (सुमतिः) सुन्दर बुद्धि (अस्मे) हम लोगों के लिये (भूतु) होवे, जिससे आपका (नः) और हमारा जो (विजावा) विविध प्रकार के ऐश्वर्यों का उत्पादक (सूनुः) उत्पन्न होनेवाला (तनयः) पुत्र (स्यात्) होवे, उस बुद्धि से उस (हवमानाय) विद्या ग्रहण करते हुए के लिये (इडाम्) स्तुति के योग्य वाणी को (गौः) वाणी के सम्बन्ध (शश्वत्तमम्) अनादि रूप अत्यन्त वेदज्ञान को और (पुरुदंसम्) बहुत कर्म जिससे सिद्ध हों, ऐसे (सनिम्) ऋग्वेदादि वेदविभाग को (साध) सिद्ध कीजिये और (अग्ने) हे अध्यापक ! हम लोग भी सिद्ध करें ॥५१ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - भावार्थः</summary>
+
+भावार्थभाषाः -  माता-पिता और आचार्य्य को चाहिये कि सावधानी से गर्भाधान आदि संस्कारों की रीति के अनुकूल अच्छे सन्तान उत्पन्न करके उन में वेद, ईश्वर और विद्यायुक्त बुद्धि उत्पन्न करें, क्योंकि ऐसा अन्यधर्म अपत्यसुख का हितकारी कोई नहीं है, ऐसा निश्चय रखना चाहिये ॥५१ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+मनुष्यैर्गर्भाधानादिसंस्कारैरपत्यानि संस्कर्तव्यानीत्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे अग्ने ! ते सा सुमतिरस्मे भूतु यया ते नोऽस्माकं च यो विजावा सूनुस्तनयः स्यात्। तया त्वं तस्मै हवमानायेडां गोः शश्वत्तमं पुरुदंसं सनिं साधाग्ने वयं च साध्नुयाम ॥५१ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  मातापितृभ्यामाचार्य्येण च सावधानतया गर्भाधानादिसंस्काररीत्या सुसन्तानानुत्पाद्य वेदेश्वरविद्यायुक्ता धीरुत्पाद्या। नहीदृशोऽन्यो धर्मोऽपत्यसुखनिधिर्वर्त्तत इति निश्चेतव्यम् ॥५१ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  माता-पिता यांनी अतिदक्षतेने गर्भाधान इत्यादी संस्कारानुसार चांगली संताने उत्पन्न करावीत, तसेच आचार्य आणि माता-पिता यांनी त्यांच्यामध्ये वेद व ईश्वराला जाणणारी विद्यायुक्त बुद्धी उत्पन्न करावी. कारण अपत्याला सुख देणारा यापेक्षा वेगळा कोणताही कल्याणकारी धर्म नाही हे निश्चयपूर्वक जाणावे.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Grant, **Agni**, to the offerer of the oblation, the earth, the bestower of cattle, the means of many (pious rites), such that it may be perpetual; may there be to us sons and grandsons born in our race, and may your good-will ever be upon us.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+This hymn is the refrain of several subsequent **sūktas**; this hymn also occurs in the **Sāmaveda**
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+– Make the milk-libation, the very wondrous winning of the cow,  succeed, o Agni, for him who invokes you most constantly.  
+There should be for us a son and a lineage that proliferates. Agni, let  this your favor be for us.
+</details>
+
+<details><summary>Griffith</summary>
+
+As holy food, Agni, to thine'invoker give wealth in cattle, lasting, rich in marvels.  
+     To us he born a son, and spreading offspring. Agni, be this thy gracious will to us-ward.
+</details>
+
+<details><summary>Oldenberg</summary>
+
+Procure, O Agni, for ever, to him who implores thee, (the gift of) nourishment 1, the wonderful acquiring of the cow. May a son be ours, offspring that continues our race. Agni, may this favour of thine abide with us!
+</details>
+
+<details><summary>Geldner</summary>
+
+Erziel, o Agni, Segen, den vielwirkenden Lohn einer Kuh für den am häufigsten rufenden Sänger! Ein leiblicher Sohn, der das Geschlecht fortpflanzt, soll uns werden. Agni, diese Gnade von dir soll uns zuteil werden!
+</details>
+
+<details><summary>Keith</summary>
+
+As food, O Agni, accord to the sacrificer  
+The gain of a cow, wondrous enduring;  
+Be to us a son, a scion, full of life;  
+This, O Agni, be thy lovingkindness towards us.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Accomplish for the invoker, o Agni, rich refreshment, full of wonders, gain of cattle, never-failing;  
+may there be to us a son, an offspring, propagating; o Agni, let that goodwill of yours be ours!
+</details>
+
+<details><summary>Grassmann</summary>
+
+Dem Beter schaff als Labung wunderreichen Besitz an Rindern fort und fort, o Agni, Ein eigner Sohn sei uns und Stammvermehrung, das sei uns, Agni, deine Gunsterweisung.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Приведи прямо к цели, о Агни, жертвенный напиток (и) многообещающую награду  
+В виде коровы для того. кто постоянно призывает (богов)!  
+Пусть будет нам сын, продолжающий род, плоть от плоти!  
+О Агни, да будет нам твое благоволение!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- गाथिनो विश्वामित्रः
+- स्वराट्पङ्क्ति
+- पञ्चमः
+
+- अग्निर्देवता
+- विश्वामित्र ऋषिः
+- भुरिगार्षी पङ्क्तिः
+- पञ्चमः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर उसी विषय को अगले मन्त्र में कहा है।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (अग्ने) विद्वान् ! (गोः) वाणी का (शश्वत्तमम्) अनादि भूत शब्दार्थ सम्बन्ध (हवमानाय) आनन्द के लिये (पुरुदंसम्) जिससे बहुत कर्म बनते हैं (सनिम्) अलग-अलग किई हुई (इळाम्) स्तुति करनेवाली वाणी को आप (साध) सिद्ध कीजिये। हे (अग्ने) विद्वान् ! जो (ते) तुम्हारी (सुमतिः) उत्तम बुद्धि होती है (सा) वह (अस्मे) हम लोगों के लिये (भूतु) हो जिसमे (नः) हमारे (विजावा) विशेष करके उत्पन्न भया हो ऐसा (तनयः) विस्तीर्ण बुद्धिवाला (सूनुः) पुत्र (स्यात्) हो ॥२३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  विद्वानों की यही योग्यता है कि सब कुमार और कुमारियों को पण्डित पण्डिता बनावें, जिससे सब विद्या के फल को प्राप्त होकर सुमति हों ॥२३॥ इस सूक्त में विद्वान् स्त्री पुरुष और विद्या जन्म की प्रशंसा करने से इस सूक्त के अर्थ की पिछले सूक्तार्थ के साथ संगति है, यह जानना चाहिये ॥ यह तीसरे मण्डल में प्रथम सूक्त और सोलहवाँ वर्ग समाप्त हुआ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे अग्ने गोः शश्वत्तमं हवमानाय पुरुदंसं सनिमिळां त्वं साध। हे अग्ने या ते सुमतिर्भवति साऽस्मे भूतु यया नो विजावा तनयः सूनुः स्यात् ॥२३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनस्तमेव विषयमाह।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इळाम्) स्तुत्यां वाचम् (अग्ने) विद्वन् (पुरुदंसम्) पुरूणि दंसांसि कर्माणि भवन्ति यस्यास्ताम् (सनिम्) विभक्ताम् (गोः) वाचः (शश्वत्तमम्) अनादिभूतं शब्दार्थसम्बन्धम् (हवमानाय) आनन्दाय (साध) साध्नुहि। अत्र विकरणव्यत्ययेन शप्। (स्यात्) (नः) अस्माकम् (सूनुः) पुत्रः (तनयः) विस्तीर्णबुद्धिः (विजावा) विशेषण प्रादुर्भूतः (अग्ने) विद्वन् (सा) (ते) (सुमतिः) उत्तमा प्रज्ञा (भूतु) भवतु (अस्मे) अस्मभ्यम् ॥२३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  विदुषामियमेव योग्यतास्ति सर्वान्कुमारान् कुमारीश्च विदुषीः संपादयेत् यतः सर्वे विद्यायाः फलं प्राप्य सुमतयः स्युरिति ॥२३॥ अत्र विद्वत्स्त्रीपुरुषविद्याजन्मप्रशंसाकरणादेतदर्थस्य पूर्वसूक्तार्थेन सह सङ्गतिर्वेद्या ॥ इति तृतीयमण्डले प्रथमं सूक्तं षोडशो वर्गश्च समाप्तः ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  विद्वानांनी सर्व कुमार व कुमारींना पंडित व पंडिता बनवावे. ज्यामुळे सर्व विद्येचे फळ मिळून सुमती प्राप्त व्हावी. ॥ २३ ॥
 </details>
 </details>
 </div>

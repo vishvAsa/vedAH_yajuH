@@ -299,6 +299,12 @@ With these discomfit hosts that fight against us, and check the opponent's wrath
 Mit diesen Hilfen uns vor Schaden bewahrend bring die streitenden Gegner, des Feindes Eifer ins Wanken, Indra! Mit diesen treib alle Angriffe auseinander, unterwirf dem Arier die dasischen Stämme.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+confound the fury of the enemy, O Indra; with these, scatter all the assailants in all directions;  
+cast down the Dāsa clans for the Ārya.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Mit diesen stürze hin die nah'nden Feinde, des Hassers Zorn, o Indra, ohne Säumen; Mit diesen mache dienstbar alle Gegner, dem Arjer rings die Stämme der Barbaren.
@@ -361,15 +367,6 @@ Mit diesen stürze hin die nah'nden Feinde, des Hassers Zorn, o Indra, ohne Säu
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-confound the fury of the enemy, O Indra; with these, scatter all the assailants in all directions;  
-cast down the Dāsa clans for the Ārya.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

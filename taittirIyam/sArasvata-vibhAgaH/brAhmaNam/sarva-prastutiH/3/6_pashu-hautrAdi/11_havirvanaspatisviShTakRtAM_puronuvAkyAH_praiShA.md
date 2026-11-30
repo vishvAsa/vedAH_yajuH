@@ -284,6 +284,21 @@ _________
 हे इन्द्राग्नी! वज्रबाहू! सायुधपाणी! आभरतं सामर्थ्याद्धनमाहरतं आहृत्य तत् शिक्षतं संस्कुरुतं, अतः तत्प्रदानेन अस्मानवतं रक्षतम् । शचीभिः कर्मभिः यैः विश्वं रक्षतः । किञ्च - ये च इमे ते जगत्प्रसिद्धाः रक्षकत्वेन सर्वस्य रश्मयः येभिः यैः सपित्वं समवेतत्वं एकत्वम् । षच समवाये, 'इन् सर्वधातुभ्यः' इति इन् । नः अस्माकं पितरः पूर्वपुरुषाः आयन् गताः तैश्च सह अस्मानवतमिति ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ एकादशोऽनुवाकः ।  
+दशमे मनोतासूक्तमभिहितम् ।  
+पाठस्तु आर्भरत‍ शिक्षतं वज्रबाहू ।  
+अस्मा इन्द्राग्नी अवतः शचीभिः ।  
+इमे नु ते रश्मयः सूर्यस्य ।  
+येभिः सपित्वं पितरों न आर्यन, इति ।  
+हे वज्रबाहू वज्रायुधपाणी इन्द्राग्नी आभरतं धनमाहरतम् ।  
+आहृत्य च शिक्षतं संस्कुरुतम् ।  
+शचीभिः स्वकीय शक्तिभिरवतमस्मात्रक्षतम् ।  
+नोऽस्माकं पितरो येभिर्यैः सूर्यस्य रश्मिभिः सपित्वमायन्संबन्धित्वं प्राप्तास्ते सूर्यस्य रश्मय इमे नु इम एव भवदधीना वर्तन्ते ।  
+अतः पितॄनिवास्मान्पालयतम् ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -319,6 +334,14 @@ Bring wealth and give it, ye whose arms wield thunder: Indra and Agni, with your
 <details><summary>Geldner</summary>
 
 Bringt mit, strengt euch an, ihr mit der Keule im Arm; stehet uns nach Kräften bei, Indra und Agni! Diese sind noch dieselben Strahlen der Sonne, mit denen unsere Väter gleichzeitig waren.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Bring \[wealth\], give \[it\], you two with vajras in your arms;  
+protect us, O Indra-Agni, with your aids.  
+These now are those rays of the sun,  
+by which our fathers came to communion.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -383,32 +406,6 @@ O bringt herbei und schenket, blitzbewehrte, mit euren Kräften helft uns, Indra
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Bring \[wealth\], give \[it\], you two with vajras in your arms;  
-protect us, O Indra-Agni, with your aids.  
-These now are those rays of the sun,  
-by which our fathers came to communion.
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ एकादशोऽनुवाकः ।  
-दशमे मनोतासूक्तमभिहितम् ।  
-पाठस्तु आर्भरत‍ शिक्षतं वज्रबाहू ।  
-अस्मा इन्द्राग्नी अवतः शचीभिः ।  
-इमे नु ते रश्मयः सूर्यस्य ।  
-येभिः सपित्वं पितरों न आर्यन, इति ।  
-हे वज्रबाहू वज्रायुधपाणी इन्द्राग्नी आभरतं धनमाहरतम् ।  
-आहृत्य च शिक्षतं संस्कुरुतम् ।  
-शचीभिः स्वकीय शक्तिभिरवतमस्मात्रक्षतम् ।  
-नोऽस्माकं पितरो येभिर्यैः सूर्यस्य रश्मिभिः सपित्वमायन्संबन्धित्वं प्राप्तास्ते सूर्यस्य रश्मय इमे नु इम एव भवदधीना वर्तन्ते ।  
-अतः पितॄनिवास्मान्पालयतम् ।
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1248,6 +1245,16 @@ _________
 - **[279_6]** Ch यजेहि
 </details>
 
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+विद्या ऋतू ऋतुपते यजेह ।  
+ये दैव्य ऋत्विजस् तेभि॑र् अ॒ग्ने ।  
+त्वं होर्तॄणाम् अ॒स्याऽऽय॑जिष्ठः, इति ।  
+हे यविष्ठ युवतमान युवतमानः, उशतः कामयमानान् देवान् पिप्रीहि अतिशयेन प्रीणय ।  
+हे ऋतुपते सूर्यात्मना कालपरिपालक, त्वम् ऋतुन् कालविशेषान् विद्वाञ् जानन् वर्तसे, तस्माद् इहोचिते काले यज ।  
+देवेषु भवा ये दैव्या ऋत्विजः सन्ति "अग्निहोता ऽश्विना ऽध्वर्यू त्वष्टा ऽनीत्" इत्यादिना ऽऽन्नातास्, तेभिस् तैर् देवैः सह त्वम् अस्य यजमानस्य संबन्धिनां होतॄणाम् ऋत्विजां मध्ये आयजिष्ठः सर्वतो यष्टृतमो ऽसि ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -1341,19 +1348,6 @@ Erfreu, o jüngster, die begier'gen Götter, der Zeiten kundig opfre, Herr der Z
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-विद्या ऋतू ऋतुपते यजेह ।  
-ये दैव्य ऋत्विजस् तेभि॑र् अ॒ग्ने ।  
-त्वं होर्तॄणाम् अ॒स्याऽऽय॑जिष्ठः, इति ।  
-हे यविष्ठ युवतमान युवतमानः, उशतः कामयमानान् देवान् पिप्रीहि अतिशयेन प्रीणय ।  
-हे ऋतुपते सूर्यात्मना कालपरिपालक, त्वम् ऋतुन् कालविशेषान् विद्वाञ् जानन् वर्तसे, तस्माद् इहोचिते काले यज ।  
-देवेषु भवा ये दैव्या ऋत्विजः सन्ति "अग्निहोता ऽश्विना ऽध्वर्यू त्वष्टा ऽनीत्" इत्यादिना ऽऽन्नातास्, तेभिस् तैर् देवैः सह त्वम् अस्य यजमानस्य संबन्धिनां होतॄणाम् ऋत्विजां मध्ये आयजिष्ठः सर्वतो यष्टृतमो ऽसि ।
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

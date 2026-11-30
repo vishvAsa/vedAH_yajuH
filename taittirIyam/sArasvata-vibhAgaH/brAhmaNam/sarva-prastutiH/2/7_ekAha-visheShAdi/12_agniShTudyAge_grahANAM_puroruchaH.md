@@ -422,6 +422,13 @@ His are the fires, eternal, purifying, that make the houses move, whose smoke is
 Seine alterlosen Feuer, die Ruder der Häuser, sind rauchsingend, lauter, weißlich, anschwellend, geschäftig, im Holze sitzend wie die Winde, wie die Somasäfte.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+His unaging, destructive fires in the house,  
+with blazing smoke, are purifying,  
+white-gleaming, invigorating, active,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Sein sind der Häuser ewig junge Feuer, die treibenden, mit hellem Rauche flammend, Die wirbelnden, die kräftigen, die lichten, im Holze wohnend, eilend wie die Winde.
@@ -464,16 +471,6 @@ Sein sind der Häuser ewig junge Feuer, die treibenden, mit hellem Rauche flamme
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-His unaging, destructive fires in the house,  
-with blazing smoke, are purifying,  
-white-gleaming, invigorating, active,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -784,6 +781,12 @@ Sacrifice for us to Mitra and Varuna. Sacrifice to the gods, (a sacrifice confor
 Verehre für uns Mitra und Varuna, verehre die Götter, das hohe Gesetz! Agni, verehre dein eigenes Haus!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+dwelling in the woods, like winds, like soma draughts.  
+Sacrifice for us to Mitra and Varuṇa,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Verehr' uns, Mitra-Varuna, die Götter und das hehre Recht, O Agni, ehr' dein eignes Haus.
@@ -850,15 +853,6 @@ Verehr' uns, Mitra-Varuna, die Götter und das hehre Recht, O Agni, ehr' dein ei
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-dwelling in the woods, like winds, like soma draughts.  
-Sacrifice for us to Mitra and Varuṇa,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1055,6 +1049,15 @@ Drink ye the meath, O Asvins bright with flames, whose acts are pure, who with
 Ihr Asvin von lauterem Wandel, denen das Feuer leuchtet, trinkt nach der Zeit den Süßtrank, durch das Opfer angezogen!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+sacrifice to the gods, to the great truth;  
+Agni, sacrifice in your own house!  
+Aśvins, drink the pressed \[soma\],  
+you two whose fires shine, whose vows are pure,  
+carrying the sacrifice in due season!
+</details>
+
 <details><summary>Grassmann</summary>
 
 O Ritter, trinkt den süssen Trank, ihr hellentflammten, reingesinnt, Und nehmt das Opfer nach dem Brauch.
@@ -1076,18 +1079,6 @@ O Ritter, trinkt den süssen Trank, ihr hellentflammten, reingesinnt, Und nehmt 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-sacrifice to the gods, to the great truth;  
-Agni, sacrifice in your own house!  
-Aśvins, drink the pressed \[soma\],  
-you two whose fires shine, whose vows are pure,  
-carrying the sacrifice in due season!
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1550,6 +1541,14 @@ Two (sisters) of different shapes wander along, pursuing a good aim. The one and
 Zwei ungleiche Kühe wandeln, einem schönen Ziele folgend; eine um die andere säugen sie ihr Kalb. Während es bei der einen goldgelb ist, seinem eigenen Triebe folgend, erscheint es bei der anderen hell in schönem Glanze.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Two of different forms wander with a single purpose;  
+each in turn suckles the calf.  
+The tawny one is in the one, possessing the customary offering;  
+the clear, bright-lustered one is seen in the other.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Zwei ungleichfarb'ge gehn zu schönem Ziele, ihr Junges säugend, eine um die andre; Selbstherrlich golden glänzt es bei der einen, mit weisser Flamme strahlt es bei der andern.
@@ -1622,17 +1621,6 @@ Zwei ungleichfarb'ge gehn zu schönem Ziele, ihr Junges säugend, eine um die an
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Two of different forms wander with a single purpose;  
-each in turn suckles the calf.  
-The tawny one is in the one, possessing the customary offering;  
-the clear, bright-lustered one is seen in the other.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2123,10 +2111,396 @@ Nacheinander umwandern mit ihrer Zaubermacht diese beiden munteren Kinder [Sonne
 त्री᳓णि शता᳓ त्री᳓षह᳓स्राण्यग्नि᳓म् ।  
 त्रिँश᳓च्च देवा᳓ न᳓व चाऽसपर्यन्न् ॥36॥  
 औ᳓क्षन्घृतै᳓रा᳓स्तृणन्बर्हि᳓रस्मै ।  
-आ᳓दि᳓द्धो᳓तारन्न्य᳙षादयन्त ।  
+आ᳓दि᳓द्धो᳓तारन्न्य᳙षादयन्त ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/052/06_trINi_shatA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - विश्वेदेवाः
+- ऋषिः - अग्निः सौचीकः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+त्री᳓णि शता᳓ त्री᳓ सह᳓स्राणि अग्निं᳓  
+त्रिंश᳓च् च देवा᳓ न᳓व चासपर्यन्  
+अउ᳓क्षन् घृतइ᳓र् अ᳓स्तृणन् बर्हि᳓र् अस्मा  
+आ᳓द् इ᳓द् धो᳓तारं नि᳓ असादयन्त
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; repeated line  
+popular;; repeated line  
+popular;; repeated line  
+popular;; repeated line
+_________
+**Morph**  
+agním ← agní- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+sahásrāṇi ← sahásra- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+śatā́ ← śatá- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+trī́ ← trí- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+trī́ṇi ← trí- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+asaparyan ← √sapary- (root)  
+{number:PL, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+ca ← ca (invariable)  
+{}
+
+ca ← ca (invariable)  
+{}
+
+devā́ḥ ← devá- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+náva ← náva- 1 (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+triṁśát ← triṁśát- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+asmai ← ayám (pronoun)  
+{case:DAT, gender:M, number:SG}
+
+ástr̥ṇan ← √str̥̄- (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:ACT}
+
+aúkṣan ← √ukṣ- (root)  
+{number:PL, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+barhíḥ ← barhís- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+ghr̥taíḥ ← ghr̥tá- (nominal stem)  
+{case:INS, gender:N, number:PL}
+
+asādayanta ← √sad- (root)  
+{number:PL, person:3, mood:IND, tense:IPRF, voice:MED}
+
+ā́t ← ā́t (invariable)  
+{}
+
+hótāram ← hótar- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+ít ← ít (invariable)  
+{}
+
+ní ← ní (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+त्रीणि॑ श॒ता त्री स॒हस्रा॑ण्य॒ग्निं त्रिं॒शच्च॑ दे॒वा नव॑ चासपर्यन् ।  
+औक्ष॑न्घृ॒तैरस्तृ॑णन्ब॒र्हिर॑स्मा॒ आदिद्धोता॑रं॒ न्य॑सादयन्त ॥
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+त्रीणि॑ श॒ता त्री स॒हस्रा॑ण्य॒ग्निं त्रिँ॒शच्च॑ दे॒वा नव॑ चासपर्यन्।  
+औक्ष॑न् घृ॒तैरस्तृ॑णन् ब॒र्हिर॑स्मा॒ऽआदिद्धोता॑रं॒ न्य᳖सादयन्त ॥७ ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+त्रीणि॑ श॒ता त्रीष॒हस्रा॑ण्य॒ग्निम् ।  
+त्रिँ॒शच्च॑ दे॒वा नव॑ चाऽसपर्यन्न् ॥36॥  
+औक्ष॑न्घृ॒तैरास्तृ॑णन्ब॒र्हिर॑स्मै ।  
+आदिद्धोता॑र॒न्न्य॑षादयन्त ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+त्रीणि॑ । श॒ता । त्री । स॒हस्रा॑णि । अ॒ग्निम् । त्रिं॒शत् । च॒ । दे॒वाः । नव॑ । च॒ । अ॒स॒प॒र्य॒न् ।  
+औक्ष॑न् । घृ॒तैः । अस्तृ॑णन् । ब॒र्हिः । अ॒स्मै॒ । आत् । इत् । होता॑रम् । नि । अ॒सा॒द॒य॒न्त॒ ॥
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+त्रीणि॑। श॒ता। त्री। स॒हस्रा॑णि। अ॒ग्निम्। त्रिँ॒शत्। च॒। दे॒वाः। नव॑। च॒। अ॒स॒प॒र्य॒न्। औक्ष॑न। घृ॒तैः। अस्तृ॑णन्। ब॒र्हिः। अ॒स्मै॒। आत्। इत्। होता॑रम्। नि। अ॒सा॒द॒य॒न्त॒। ७।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+त्रीणि॑। श॒ता। त्री। स॒हस्रा॑णि। अ॒ग्निम्। त्रिँ॒शत्। च॒। दे॒वाः। नव॑। च॒। अ॒स॒प॒र्य॒न्। औक्ष॑न। घृ॒तैः। अस्तृ॑णन्। ब॒र्हिः। अ॒स्मै॒। आत्। इत्। होता॑रम्। नि। अ॒सा॒द॒य॒न्त॒। ७।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+
+त्री᳓णि । शता᳓ । त्री᳓ । इष । ह᳓स्राणि । अग्नि᳓म् । त्रिंश᳓त् । च । देवाः᳓ । न᳓व । चा । असपर्यन्न् । औ᳓क्षन् । घृतैः᳓ । आ᳓ । अस्तृणन् । बर्हिः᳓ । अस्मै । आ᳓दि᳓त् । हो᳓तारम् । नि᳓ । अषादयन्त ।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *trīṇi* ← *tri*
+- \[noun\], nominative, plural, neuter
+- “three; tri/tisṛ \[word\].”
+
+_________
+
+- *śatā* ← *śata*
+- \[noun\], nominative, plural, neuter
+- “hundred; one-hundredth; śata \[word\].”
+
+_________
+
+- *trī* ← *tri*
+- \[noun\], nominative, plural, neuter
+- “three; tri/tisṛ \[word\].”
+
+_________
+
+- *sahasrāṇy* ← *sahasrāṇi* ← *sahasra*
+- \[noun\], nominative, plural, neuter
+- “thousand; one-thousandth; sahasra \[word\].”
+
+_________
+
+- *agniṃ* ← *agnim* ← *agni*
+- \[noun\], accusative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *triṃśac* ← *triṃśat*
+- \[noun\], nominative, singular, feminine
+- “thirty; triṃśat \[word\].”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *devā* ← *devāḥ* ← *deva*
+- \[noun\], nominative, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *nava* ← *navan*
+- \[noun\], nominative, singular, neuter
+- “nine.”
+
+_________
+
+- *cāsaparyan* ← *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *cāsaparyan* ← *asaparyan* ← *sapary*
+- \[verb\], plural, Imperfect
+- “worship.”
+
+_________
+
+- *aukṣan* ← *ukṣ*
+- \[verb\], plural, Imperfect
+- “sprinkle; wet.”
+
+_________
+
+- *ghṛtair* ← *ghṛtaiḥ* ← *ghṛta*
+- \[noun\], instrumental, plural, neuter
+- “ghee; fat.”
+
+_________
+
+- *astṛṇan* ← *stṛ*
+- \[verb\], plural, Imperfect
+- “spread; kill; lay; cover.”
+
+_________
+
+- *barhir* ← *barhiḥ* ← *barhis*
+- \[noun\], accusative, singular, neuter
+- “Barhis; barhis \[word\].”
+
+_________
+
+- *asmā* ← *asmai* ← *idam*
+- \[noun\], dative, singular, masculine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *ād* ← *āt*
+- \[adverb\]
+- “then.”
+
+_________
+
+- *id*
+- \[adverb\]
+- “indeed; assuredly; entirely.”
+
+_________
+
+- *dhotāraṃ* ← *hotāram* ← *hotṛ*
+- \[noun\], accusative, singular, masculine
+- “Hotṛ.”
+
+_________
+
+- *ny* ← *ni*
+- \[adverb\]
+- “back; down.”
+
+_________
+
+- *asādayanta* ← *sāday* ← *√sad*
+- \[verb\], plural, Imperfect
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+त्रीणि शता त्री सहस्राणि त्रिंशच्च नव- प्रभूताः। देवाः- देवताः। अग्निम्। असपर्यन्- परिचरन्ति।  घृतैः- पूतनवनीतोपलक्षितपूतधीभिः। औक्षन्- सिक्तवन्तः। अस्मै- अग्नये। बर्हिः- दर्भासनं  चित्तासनम्। अस्तृणन्- विस्तृतवन्तः। आत् इत्- अनन्तरमेव। होतारम्- देवाह्वातारमग्निम्।  न्यसादयन्त- नियमेन प्रपन्नाः॥६॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**त्रीणि** **शता** शतानि त्रीणि **सहस्राणि** **त्रिंशच्च** **नव** **च** एतत्संख्याकाः **देवाः** **अग्निं** माम् **असपर्यन्** पर्यचरन् । परिचर्याप्रकार उच्यते । **घृतैः** क्षरद्भिराज्यैः **औक्षन्** सिक्तवन्तः । **अस्मै** अग्नये मह्यं **बर्हिः** **अस्तृणन्** आस्तृतवन्तः। **आदित्** आस्तरणानन्तरं **होतारम्** आह्वातारं **न्यसादयन्त** नियमेनासादितवन्तः ॥ ॥ १२ ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+त्रीणि शता शतानि त्री त्रीणि सहस्राणि त्रिंशत् नव च।  
+देवाः असपर्यन्। सपर्यतिः। परिचरण-कर्मा। परिचरितवन्तः। [[कथमितिचेत् औक्षनसिञ्चनग्निम्|कथम् इति चेत्। औक्षन् असिञ्चन् अग्निम्]] घृतैः।  
+अस्तृणन् बर्हिश् च अस्मै अग्नये।  
+आत् इत् अथ एव अनन्तरम् एव।
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+विश्वामित्र-दृष्टा त्रिष्टुप् विश्व-देव-देवतस्याग्रयण-ग्रहस्य पुरोरुक्।  
+ये देवास (७। १९) इति स्थाने।  
+त्रीणि शता।  
+त्रीणि शतानि त्री त्रीणि सहस्राणि त्रिंशत् नव च देवाः यथा ३३३९।  
+एते वस्व्-आदि-गणा देवा अग्निम् असपर्यन् परिचरन्ति।  
+सपर्यतिः परिचरण-कर्मा।  
+यद् वागमोक्ता देवाः ‘नवैवाङ्गास् त्रिवृद्धाः स्युर् देवानां दशकैर् गणैः। ते ब्रह्म-विष्णु-रुद्राणां शक्तीनां वर्ण-भेदतः’ इति।  
+ते च ३३३ ३३३ ३३३ एतावन्तो भवन्ति।  
+कथं परिचरन्ति तद् आह। ते घृतैर् अग्निम् [[औक्षनसिञ्चयन्|औक्षन् असिञ्चयन्]]। ‘उक्ष सेचने’ लुङ्।  
+अस्मै अग्नये बर्हिर् [[अस्तृणनाच्छादयन्|अस्तृणन् आच्छादयन्]]।  
+[[आतितनन्तरमेव|आत् इत् अनन्तरम् एव]] होतारं वृत्वा हौत्रे कर्मणि न्यसादयन्त नियुक्तवन्तः।  
+घृत-सेचन-बर्हिः-स्तरण-होतृ-वरणम् एवाग्नि-परिचर्येति [[भावः ७|भावः॥ ७॥]]
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+वैश्वदेवस्य पुरोरुक् । त्रिष्टुप् । ऋषिर् विश्वामित्रः । त्रीणि शता त्रीणि शतानि ।  
+त्री त्रीणि सहस्राणि त्रिंशच् च नव च ।  
+एवम् एकोन-चत्वारिंशद्-उत्तर-त्रिशताधिक-त्रि-सहस्र-देवाः ।  
+अग्निम् असपर्यन् ।  
+सपर्यति पूजा-कर्मा [निघ॰ ३।५] ।  
+[[४|??]] [[अग्नि|अग्निं]] पूजयन्ति ।  
+कथम् इति ?  
+[[औक्षन्मृतैः|औक्षन् घृतैः]] ।  
+'उक्ष सेचने' [६५७ भ्वादिः] ।  
+[[अग्नि|अग्निं]] घृतैः औक्षन् सेचितवन्तः ।  
+[[अस्तृणम्बर्हिर्|अस्तृणन् बर्हिर्]] [[अस्मा|अस्मै]] ।  
+अस्मै अग्नये अग्न्य्-अर्थम् ।  
+[[बहिंरास्तृणन्|बर्हिर् आस्तृणन्]] । आत् समन्ततः । इत् एव । होतारम् अग्निम् एव ।  
+देवा न्यसादयन्त आसादितवन्तः ॥ ७ ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+यद्यपि हविर्भुजस्त्रयस्त्रिंशद्देवास्तथाऽपि योगैश्वर्यकल्पितलीलाविग्रहभेदाच्छतत्रयं सहस्रत्रयं त्रिंशन्नव चेत्येतावन्तो देवा भवन्ति । ते च देवा अग्निमसपर्यन् परिचितवन्तः । त्रयस्त्रिंशत्संख्याकानामेव मुख्यदेवतानामितरे लीलाविग्रहाः । इत्यमुमर्थं वाजसनेयिनः साकल्यब्राह्मणे समामनन्ति - 'महिमान एवैषां ये ते त्रयस्त्रिंशत्त्वेव देवाः' इति । ते देवाः कथं परिचरन्तीति तदुच्यते - घूरतैराज्यैरौक्षन्नुपरि सिञ्चन्ति जुह्वतीत्यर्थः । अस्मै अग्न्यर्थं बर्हिः आस्तृणन् वेद्यां बर्हिरास्तृणन्ति । आदित् अनन्तरमेवैनमग्निं होतारमनुमन्यमाना न्यषादयन्त निषण्णं कुर्वन्ति ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+कारीगर विद्वान् क्या करें, इस विषय को अगले मन्त्र में कहा है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! जैसे (त्रिंशत्) पृथिवी आदि तीस (च) और (नव) नव प्रकार के (च) ये सब और (देवाः) विद्वान् लोग (त्रीणि) तीन (शता) सौ (त्री) तीन (सहस्राणि) हजार कोश मार्ग में (अग्निम्) अग्नि को (असपर्य्यन्) सेवन करें, (घृतैः) घी वा जलों से (औक्षन्) सीचें, (बर्हिः) अन्तरिक्ष को (अस्तृणन्) आच्छादित करें, (अस्मै) इस अग्नि के अर्थ (होतारम्) हवन करनेवाले को (आत्, इत्) सब ओर से ही (नि, असादयन्त) निरन्तर स्थापित करें, वैसे तुम लोग भी करो ॥७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। जो शिल्पी विद्वान् लोग अग्नि, जलादि पदार्थों को यानों में संयुक्त कर उत्तम, मध्यम, निकृष्ट वेगों से अनेक सैकड़ों, हजारों कोस मार्ग को जा सकें, वे आकाश में भी जा-आ सकते हैं ॥७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+शिल्पिनो विद्वांसः किं कुर्युरित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्याः ! यथा त्रिंशच्च नव च देवास्त्रीणि शता त्री सहस्राण्यग्निमसपर्यन्, घृतैरौक्षन् बर्हिरस्तृणन्नस्मै होतारमादिन्न्यसादयन्त तथा यूयमपि कुरुत ॥७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। ये शिल्पिनो विद्वांसोऽग्निजलादिपदार्थान् यानेषु संप्रयोज्योत्तममध्यमनिकृष्टवेगैरनेकानि शतानि सहस्राणि क्रोशान्मार्गं गन्तुं शक्नुयुस्तेऽन्तरिक्षेऽपि यातुं समर्था जायन्ते ॥७ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जे कारागीर अग्नी, जल इत्यादी पदार्थांना यानांमध्ये संयुक्त करून कमी, मध्यम व अधिक वेगपूर्ण रीतीने शेकडो, हजारो कोसांचा (मैलांचा) मार्ग आक्रमू शकतात ते आकाशात ही जा ये करू शकतात.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Three thousand three hundred and thirty-and-nine deities worshipped **Agni**, they sprinkled (me) withbutter, they strewed the sacred grass, and then made the invoker of the gods sit down.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+[Poet:] Three hundred, three thousand, and thirty-nine gods revered Agni. They sprinkled him with ghee; they strewed the ritual grass for him. Just  after that they installed him as Hotar.
+</details>
+
+<details><summary>Griffith</summary>
+
+The Deities three hundred and thirty-nine, have served and honoured Agni,  
+     Strewn sacred grass, anointed him with butter, and seated him as Priest, the Gods' Invoker.
+</details>
+
+<details><summary>Griffith (माध्यन्दिनम्)</summary>
+
+Three times a hundred Gods, and thrice a thousand, and three times ten, and nine have worshipped Agni, For him spread sacred grass, balmed him with butter, and stablished him as Priest and Sacrificer.
+</details>
+
+<details><summary>Geldner</summary>
+
+Dreihundert, dreitausend und neununddreißig Götter ehrten den Agni. Sie besprengten ihn mit Schmalz, legten das Barhis aus und setzten ihn als Hotri ein.
+</details>
 
 <details><summary>Gemini 3.8 Flash</summary>
 
@@ -2137,24 +2511,48 @@ They sprinkled \[him\] with clarified butter, they spread the sacrificial grass 
 then they seated him as the Hotṛ priest.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Grassmann</summary>
 
-त्रीणि॑ श॒ता त्रीष॒हस्रा॑ण्य॒ग्निम् ।  
-त्रिँ॒शच्च॑ दे॒वा नव॑ चाऽसपर्यन्न् ॥36॥  
-औक्ष॑न्घृ॒तैरास्तृ॑णन्ब॒र्हिर॑स्मै ।  
-आदिद्धोता॑र॒न्न्य॑षादयन्त ।  
+Den Agni haben hochgeehrt die Götter, dreitausend und dreihundertneununddreissig, Mit Fett ihn netzend und ihm Streu bereitend, dann setzten sie ihn als den Priester nieder.
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+<details><summary>Elizarenkova</summary>
 
-त्री᳓णि । शता᳓ । त्री᳓ । इष । ह᳓स्राणि । अग्नि᳓म् । त्रिंश᳓त् । च । देवाः᳓ । न᳓व । चा । असपर्यन्न् । औ᳓क्षन् । घृतैः᳓ । आ᳓ । अस्तृणन् । बर्हिः᳓ । अस्मै । आ᳓दि᳓त् । हो᳓तारम् । नि᳓ । अषादयन्त ।
+Три сотни, три тысячи и тридцать  
+Девять богов почтили Агни.  
+Они окропили (его) жиром, расстелили ему жертвенную солому  
+И усадили его хотаром.
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>अधिमन्त्रम् (VC)</summary>
 
-यद्यपि हविर्भुजस्त्रयस्त्रिंशद्देवास्तथाऽपि योगैश्वर्यकल्पितलीलाविग्रहभेदाच्छतत्रयं सहस्रत्रयं त्रिंशन्नव चेत्येतावन्तो देवा भवन्ति । ते च देवा अग्निमसपर्यन् परिचितवन्तः । त्रयस्त्रिंशत्संख्याकानामेव मुख्यदेवतानामितरे लीलाविग्रहाः । इत्यमुमर्थं वाजसनेयिनः साकल्यब्राह्मणे समामनन्ति - 'महिमान एवैषां ये ते त्रयस्त्रिंशत्त्वेव देवाः' इति । ते देवाः कथं परिचरन्तीति तदुच्यते - घूरतैराज्यैरौक्षन्नुपरि सिञ्चन्ति जुह्वतीत्यर्थः । अस्मै अग्न्यर्थं बर्हिः आस्तृणन् वेद्यां बर्हिरास्तृणन्ति । आदित् अनन्तरमेवैनमग्निं होतारमनुमन्यमाना न्यषादयन्त निषण्णं कुर्वन्ति ॥
+- देवाः
+- अग्निः सौचीकः
+- विराट्त्रिष्टुप्
+- धैवतः
+
+- विद्वांसो देवता
+- विश्वामित्र ऋषिः
+- स्वराट्पङ्क्तिः
+- पञ्चमः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (त्री सहस्राणि त्रीणि शता त्रिंशत् च नव च देवाः) तीनसहस्रतीन सौ तीस और नौ (३३३९) दिव्यशक्तियों या प्रधान नाडियाँ हैं अथवा बाहर के दिव्य पदार्थ हैं (असपर्यन्) वे आत्मा की परिचर्या करते हैं-परिरक्षण करते हैं (अस्मै घृतैः-औक्षन्-बर्हिः-अस्तृणन्) इस आत्मा के लिए तेजोमय सूक्ष्म रसों के द्वारा सिञ्चन करते हैं,बर्हणीय स्तर-फ़ैलाने योग्य स्तर को प्रसारित करते हैं (आत्-इत्-होतारं-न्यसादयन्त) अनन्तर रसादि के ग्रहण करनेवाले आत्मा को शरीर के अन्दर बिठाते हैं-स्थिर करते हैं ॥६॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  तीन सहस्र तीन सौ उनतालीस शक्तियाँ, नाड़ियाँ या बाहरी दिव्य पदार्थ आत्मा की रक्षा करनेवाले हैं। भोजन के सूक्ष्म रसों के द्वारा आत्मा को तृप्त करते हैं। शरीर के अन्दर मांसादि के स्तर को फैलाते हैं-बढ़ाते हैं तथा आत्मा को स्थिर करते हैं ॥६॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (त्री सहस्राणि त्रीणि शता त्रिंशत् च नव च देवाः) त्रीणि सहस्राणि त्रीणि शतानि त्रिंशत् नव च देवाः-दिव्यशक्तयः प्रधाननाडीतन्तवो वा यद्वा बाह्यदिव्या देवाः (असपर्यन्) परिचरन्ति परिरक्षन्ति (अस्मै घृतैः-औक्षन्-बर्हिः-अस्तृणन्) अस्मै-आत्मने घृतैः सूक्ष्मै रसैस्तेजोमयैः सिञ्चन्ति बर्हणीयं स्तरं प्रसारयन्ति (आत्-इत्-होतारं-न्यसादयन्त) अनन्तरं रसादेर्ग्रहीतारमात्मानं निसादयन्ति नियतं कुर्वन्ति ॥६॥
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2786,6 +3184,17 @@ The Maruts who possess the beauty of Agni 1, belong to all races of men. We impl
 Die allbekannten Marut, durch Agni verschönt, - wir bitten um ihren heftigen, gewaltigen Beistand - die brausenden Rudrasöhne, die in Regen gekleideten, wie Löwen mutgetrieben, die Gabenschönen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The Maruts, of fiery splendor, belonging to all peoples,  
+we ask for their brilliant, mighty favor.
+
+They are masters, Rudra's sons, rain-attired,  
+like lions, of roaring strength, very generous.  
+Whether, O Maruts, O fortunate ones dwelling in heaven,  
+you are in the highest, the middle,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wie Feuer glänzt die menschenholde Marutschar, wir wünschen ihre schnelle, starke Hülfe uns; Sie, tobend, glänzend, sind gehüllt in Regenschmuck, wie Löwen mächtig brüllend, reich an jedem Gut.
@@ -2848,20 +3257,6 @@ Wie Feuer glänzt die menschenholde Marutschar, wir wünschen ihre schnelle, sta
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-The Maruts, of fiery splendor, belonging to all peoples,  
-we ask for their brilliant, mighty favor.
-
-They are masters, Rudra's sons, rain-attired,  
-like lions, of roaring strength, very generous.  
-Whether, O Maruts, O fortunate ones dwelling in heaven,  
-you are in the highest, the middle,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3202,6 +3597,12 @@ Whether, O blessed Maruts, ye be dwelling in highest, midmost, or in lowest heav
 Ob ihr im höchsten oder im mittleren oder im untersten Himmel seid, ihr glücklichen Marut, so nehmet von dort, ihr Rudrasöhne oder du, Agni, Kunde davon, von der Opferspende, die wir weihen wollen!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+or the lowest,  
+from there, O Rudras, or also from here,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wenn ihr, o reiche Maruts, seid im höchsten, im mittlern oder auch im tiefsten Himmel, Von dort, o Rudra's, kommt, und du auch Agni beachte diese Speise, die wir opfern.
@@ -3265,15 +3666,6 @@ Wenn ihr, o reiche Maruts, seid im höchsten, im mittlern oder auch im tiefsten 
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-or the lowest,  
-from there, O Rudras, or also from here,
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -3287,12 +3679,402 @@ from there, O Rudras, or also from here,
 ई᳓डे अग्निँ᳓ स्व᳓वसन्न᳓मोभिः ।  
 इह᳓ प्रसप्तो᳓ वि᳓ च यत्कृत᳓न्नः ।  
 र᳓थैरिव प्र᳓भरे वाजय᳓द्भिः ।  
-प्रदक्षिणि᳓न्मरु᳓ताँ स्तो᳓ममृद्ध्याम् ॥38॥  
+प्रदक्षिणि᳓न्मरु᳓ताँ स्तो᳓ममृद्ध्याम् ॥38॥
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/060/01_ILe_agniM.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - मरुतो मरुतो वाग्निश्च
+- ऋषिः - श्यावाश्व आत्रेयः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+ई᳓ळे अग्निं᳓ सुअ᳓वसं न᳓मोभिर्  
+इह᳓ प्रसत्तो᳓ वि᳓ चयत् कृतं᳓ नः  
+र᳓थैर् इव प्र᳓ भरे वाजय᳓द्भिः  
+प्रदक्षिणि᳓न् मरु᳓तां स्तो᳓मम् ऋध्याम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+agním ← agní- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+ī́ḷe ← √īḍ- ~ √īḷ- (root)  
+{number:SG, person:1, mood:IND, tense:PRS, voice:MED}
+
+námobhiḥ ← námas- (nominal stem)  
+{case:INS, gender:N, number:PL}
+
+svávasam ← svávas- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+cayat ← √ci- 1 (root)  
+{number:SG, person:3, mood:SBJV, tense:AOR, voice:ACT}
+
+ihá ← ihá (invariable)  
+{}
+
+kr̥tám ← √kr̥- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+prasattáḥ ← √sad- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+ví ← ví (invariable)  
+{}
+
+bhare ← √bhr̥- (root)  
+{number:SG, person:1, mood:IND, tense:PRS, voice:MED}
+
+iva ← iva (invariable)  
+{}
+
+prá ← prá (invariable)  
+{}
+
+ráthaiḥ ← rátha- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+vājayádbhiḥ ← √vājay- 2 (root)  
+{case:INS, gender:M, number:PL, tense:PRS, voice:ACT}
+
+marútām ← marút- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+pradakṣiṇít ← pradakṣiṇít (invariable)  
+{}
+
+r̥dhyām ← √r̥dh- (root)  
+{number:SG, person:1, mood:OPT, tense:AOR, voice:ACT}
+
+stómam ← stóma- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+ईळे॑ अ॒ग्निं स्वव॑सं॒ नमो॑भिरि॒ह प्र॑स॒त्तो वि च॑यत्कृ॒तं नः॑ ।  
+रथै॑रिव॒ प्र भ॑रे वाज॒यद्भिः॑ प्रदक्षि॒णिन्म॒रुतां॒ स्तोम॑मृध्याम् ॥
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+ई᳓डे अग्निँ᳓ स्व᳓वसं न᳓मोभिर् इह᳓ प्रसत्तो᳓ वि᳓चयत् कृतं᳓ नः  
+र᳓थैर् इव प्र᳓भरे वाजय᳓द्भिः प्रदक्षिणि᳓न् मरु᳓ताँ स्तो᳓मम् अश्याम्
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+ईडे॑ अ॒ग्निं स्वाव॑सुं॒ नमो॑भिरि॒ह प्र॑स॒क्तो वि च॑यत्कृ॒तं नः॑।  
+रथै॑रिव॒ प्र भ॑रे वा॒जय॑द्भिः प्रदक्षि॒णं म॒रुतां॒ स्तोम॑मृध्याम् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+ईडे॑ अ॒ग्निँ स्वव॑स॒न्नमो॑भिः ।  
+इ॒ह प्र॑स॒प्तो वि च॑ यत्कृ॒तन्नः॑ ।  
+रथै॑रिव॒ प्रभ॑रे वाज॒यद्भिः॑ ।  
+प्र॒द॒क्षि॒णिन्म॒रुताँ॒ स्तोम॑मृद्ध्याम् ॥38॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+ईळे॑ । अ॒ग्निम् । सु॒ऽअव॑सम् । नमः॑ऽभिः । इ॒ह । प्र॒ऽस॒त्तः । वि । च॒य॒त् । कृ॒तम् । नः॒ ।  
+रथैः॑ऽइव । प्र । भ॒रे॒ । वा॒ज॒यत्ऽभिः॑ । प्र॒ऽद॒क्षि॒णित् । म॒रुता॑म् । स्तोम॑म् । ऋ॒ध्या॒म् ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-5.60.1)
+
+- ई᳓डे
+- अग्नि᳓म्
+- स्व᳓वसम् (*TB*-1)
+- न᳓मोभिः (*TS*-3/315, *RV*-45/182, *TB*-5/60, *TK*-0/4, *AV*-4/248, *SB-M*-3/105, *SB-K*-2/102, *VS-M*-4/244, *VS-K*-3/167, *KS*-7/305)
+- इह᳓
+- प्र-सत्तः᳓
+- वि᳓
+- चयत्
+- कृत᳓म्
+- नः
+- र᳓थैः (*TS*-1/36, *RV*-2/393, *TB*-1/36, *TK*-0/3, *AV*-0/57, *SB-M*-0/50, *SB-K*-0/53, *VS-M*-0/16, *VS-K*-0/12, *KS*-0/12)
+- इव (अनुदात्तम्, पा॰ ८.१.१८, *TS*-205, *RV*-1, *TB*-93, *TK*-3, *AV*-2, *SB-M*-810, *SB-K*-741, *VS-M*-2, *VS-K*-2, *KS*-68)
+- प्र᳓
+- भरे
+- वाजय᳓द्भिः (*RV*-1, *TB*-1)
+- प्र-दक्षिणि᳓त्
+- मरु᳓ताम्
+- स्तो᳓मम्
+- अश्याम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-11, *TB*-3, *KS*-1)
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+ईडे॑। अ॒ग्निम्। स्वऽव॑सुम्। नमः॑ऽभिः। इ॒ह। प्र॒ऽस॒क्तः। वि। च॒य॒त्। कृ॒तम्। नः॒। रथैः॑ऽइव। प्र। भ॒रे॒। वा॒जय॑त्ऽभिः। प्र॒ऽद॒क्षि॒णम्। म॒रुता॑म्। स्तोम॑म्। ऋ॒ध्या॒म्। ५२.३।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+
+ई᳓डे । अग्नि᳓म् । स्व᳓वसम् । न᳓मोभिः । इह᳓ । प्र । सप्तो᳓ । वि᳓ । च । यत् । कृत᳓म् । नः । र᳓थैरिव । प्र᳓ । भरे । वाजय᳓द्भिः । प्र-दक्षिणि᳓त् । मरु᳓ताम् । स्तो᳓मम् । ऋद्ध्याम् ।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *īﾱe* ← *īḍ*
+- \[verb\], singular, Present indikative
+- “praise; invite; raise.”
+
+_________
+
+- *agniṃ* ← *agnim* ← *agni*
+- \[noun\], accusative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *svavasaṃ* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *svavasaṃ* ← *avasam* ← *avas*
+- \[noun\], accusative, singular, masculine
+- “aid; favor; protection.”
+
+_________
+
+- *namobhir* ← *namobhiḥ* ← *namas*
+- \[noun\], instrumental, plural, neuter
+- “adoration; court; namas \[word\]; bow; salute.”
+
+_________
+
+- *iha*
+- \[adverb\]
+- “here; now; in this world; now; below; there; here; just.”
+
+_________
+
+- *prasatto* ← *prasattaḥ* ← *prasad* ← *√sad*
+- \[verb noun\], nominative, singular
+- “calm; clear up; forgive; feel for.”
+
+_________
+
+- *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *cayat* ← *ci*
+- \[verb\], singular, Aorist inj. (proh.)
+- “cover; accumulate; pile up; pick; cover.”
+
+_________
+
+- *kṛtaṃ* ← *kṛtam* ← *kṛta*
+- \[noun\], accusative, singular, neuter
+- “Kṛta; action; throw; work; production; work; kindness; four; kṛta
+    \[word\].”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *rathair* ← *rathaiḥ* ← *ratha*
+- \[noun\], instrumental, plural, masculine
+- “chariot; warrior; ratha \[word\]; Dalbergia oojeinensis; rattan.”
+
+_________
+
+- *iva*
+- \[adverb\]
+- “like; as it were; somehow; just so.”
+
+_________
+
+- *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *bhare* ← *bhṛ*
+- \[verb\], singular, Present indikative
+- “bring; hold; fill; support; wear; possess; carry; nourish; keep;
+    hire; have; satiate; follow; bear.”
+
+_________
+
+- *vājayadbhiḥ* ← *vājay* ← *√vaj*
+- \[verb noun\], instrumental, plural
+- “incite.”
+
+_________
+
+- *pradakṣiṇin* ← *pradakṣiṇit*
+- \[adverb\]
+
+_________
+
+- *marutāṃ* ← *marutām* ← *marut*
+- \[noun\], genitive, plural, masculine
+- “Marut; vāta; wind; Vayu.”
+
+_________
+
+- *stomam* ← *stoma*
+- \[noun\], accusative, singular, masculine
+- “hymn; Stoma; stoma \[word\].”
+
+_________
+
+- *ṛdhyām* ← *ṛdh*
+- \[verb\], singular, Aorist optative
+- “boom; stick to.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+प्रसक्तः- भवदासक्तियुक्तः सन्। इह- अत्र। नमोभिः- वन्दनैः। स्ववसम्- शोभनरक्षकम्।  अग्निम्। ईळे- स्तौमि। नः- अस्माकम्। कृतम्- रचितं यज्ञम्। वि- विशेषेण। चयत्- जानातु।  रथैरिव। वाजयद्भिः- सद्गतिकामैर्भावनैः। प्र- प्रकर्षेण। भरे- सम्पादयामि। प्रदक्षिणित्-  प्रादक्षिण्येन। मरुताम्- प्राणविशेषणानाम्। स्तोमम्- मन्त्रम्। ऋध्याम्- सम्पन्नं करोमि॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+अहं श्यावाश्वः **अग्निं** **स्ववसं** स्वायत्तरक्षणं **नमोभिः** स्तोत्रैः **ईळे** स्तौमि । तत्स्तोत्रं **कृतम्** **इह** इदानीं **प्रसत्तः** प्रसन्नः प्रकर्षेण यज्ञं प्राप्तो वा सन् **नः** अस्मदर्थं **वि** **चयत्** विजानातु । **वाजयद्भिः** अन्नमिच्छद्भिः स्तोत्रैः **रथैरिव** रथैर्यथाभिमतं प्राप्नुवन्ति तद्वद्रंहणसाधनैः **प्र** **भरे** प्रकर्षेण संपादयाम्यभिमतम् । प्रदक्षिणित् प्रादक्षिण्येन गच्छन् **मरुतां** **स्तोमं** स्तोत्रम् **ऋध्यां** वर्धयेयम् ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+स्ववसं सुष्ठु रक्षकमग्निं नमोभिः नमस्कारैस्सह ईडे स्तुतिं कुर्वे । सोऽग्निरिह कर्मणि प्रसप्तः प्रकर्षेण समागतस्सम् नः अस्माभिः यत्कृतं कर्म तत् विचयत् विचिनुयात् । वाजयद्भिः अन्नमिच्छद्भिः ऋत्विग्भिस्सहितोऽहं रथैरिव प्रभरे यथा रथैर्युद्धसाधनानि प्रकर्षेण हरन्ति एवमहं हवींषि प्रकर्षेण हरामि । प्रदक्षिणिन् प्रदक्षिणयन्भक्त्या प्रदक्षिणं कुर्वन्नहं मरुतां संबन्धिनं स्तोमं स्तोत्रयुक्तं यज्ञं ऋध्या समृद्धं कुर्याम् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- अङ्गिराः
+- त्रिष्टुप्
+- विजय सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+मनुष्यों के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (स्ववसुम्) बन्धुओं को धन देनेवाले (अग्निम्) विद्वान् राजा को (नमोभिः) सत्कारों के साथ (ईडे) मैं ढूँढ़ता हूँ, (प्रसक्तः) सन्तुष्ट वह (इह) यहाँ पर (नः) हमारे (कृतम्) कर्म का (वि चयत्) विवेचन करे। (प्रदक्षिणम्) उसकी प्रदक्षिणा [आदर से पूज्य को दाहिनी ओर रखकर घूमना] (प्र) अच्छे प्रकार (भरे) मैं धारण करता हूँ (इव) जैसे (वाजयद्भिः) शीघ्र चलनेवाले (रथैः) रथों से, [जिससे] (महताम्) शूरवीरों में (स्तोमम्) स्तुति को (ऋध्याम्) मैं बढ़ाऊँ ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  प्रजागण विद्वानों के सत्कार करनेवाले विवेकी राजा के अधीन रह कर आदरपूर्वक उसकी आज्ञा मानकर शूरवीरों में अपना यश बढ़ावें ॥३॥ यह मन्त्र कुछ भेद से ऋग्वेद में है−५।६०।१ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(ईडे) अन्विच्छामि। ईडिरध्येषणकर्मा पूजाकर्मा वा-निरु० ७।१५। (अग्निम्) विद्वांसं राजानम् (स्ववसुम्) स्वेभ्यो बन्धुभ्यो धनं यस्य तम् (नमोभिः) सत्कारैः (इह) अत्र (प्रसक्तः) षञ्ज सङ्गे-क्त। सन्तुष्टः (विचयत्) विचिनुयात्। विवेकेन प्राप्नुयात् (कृतम्) कर्म (नः) अस्माकम् (रथैः) (इव) यथा (प्र) प्रकर्षेण (भरे) धरामि (वाजयद्भिः) वाजशब्दात् करोत्यर्थे णिच्। वाजं वेगं कुर्वद्भिः (प्रदक्षिणम्) तिष्ठद्गुप्रभृतीनि च। पा० २।१।१७। इत्यव्ययीभावसमासः। प्रगतं दक्षिणमिति। दक्षिणावर्त्तेन पूज्यमुद्दिश्य भ्रमणम् (मरुताम्) शूराणां मध्ये-अ० १।२०।१। (स्तोमम्) स्तुतिम् (ऋध्याम्) अर्धयेयम्। वर्धयेयम् ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“I adore the protecting **Agni** with hymns; may he, propitiated on this occasion, approve of our acts; offer (worship with praises), intended to obtain food; as if (proceeding) with cars (to the goal), circumambulating (the fire); may I exalt the praise of the **maruts**.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+I solemnly invoke helpful Agni with reverences. Seated in front, he will  pull out a perfect (“hand” of dice) for us.  
+I press forward as if with chariots seeking prizes. With respectful  
+circumambulation (of Agni) might I bring to fulfillment the praise of  the Maruts.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+The opening of the hymn, ī́ḷe agním, is a flipping of the opening of the first hymn in the RV, I.1.1 agním īḷe, but this phrase, in both orders, is found a number of times in the RV. However, it’s worth noting that this is the only other place where it opens a hymn. This is the only occurrence of the ppl. prasattá- ‘seated to the fore/in front’, and it here seems a substitute for the standard puróhita- ‘placed in front’, of Agni as the offering fire on the ritual ground. If ī́ḷe agním is a conscious evocation of RV I.1.1 (or a templatic Agni hymn), then prasattáḥ could be evoking the third word of I.1.1 (agním īḷe) puróhitam.
+
+However, the gambling phrase that follows goes off in a very different direction; as is recognized by all standard tr., the phrase ví cayat kṛtám is dicing vocabulary. For the VP see I.132.1 and Falk (1986, Bruderschaft und Würfelspiel, pp.
+
+126-28).
+</details>
+
+<details><summary>Griffith</summary>
+
+I LAUD with reverence the gracious Agni: here may he sit and part our meed among us.  
+     As with spoil-seeking cars I bring oblation: turned rightward I will swell the Marut's, praise-song.
+</details>
 
 <details><summary>Gemini 3.8 Flash</summary>
+
+I praise Agni possessing good aid with reverent words; seated here, may he attend to our deed.  
+As with prize-winning chariots I bring forth; may I, circumambulating, attain the praise of the Maruts!
+</details>
+
+<details><summary>Geldner</summary>
+
+Agni, den gnädigen, rufe ich unter Verbeugungen an. Hierher gesetzt möge er für uns den großen Wurf treffen. Wie mit wettkämpfenden Wagen eile ich voraus; mit ihm zu meiner Rechten will ich das Loblied auf die Marut recht machen.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+3. I praise Agni, who owns good things, with acts of homage; here,  
+attached, may he divide (*vi-ci*) our winnings; I am borne forward as it  
+were by booty-winning chariots; forward to the right may I further the  
+praise of the Maruts.
+
+##### Notes
+The verse is RV. v. 60. 1, found also in TB. (ii. 7. 12⁴) and MS. (iv.  
+14. 11). All these texts give *sv-ávasam* in **a**, of which our reading  
+seems an awkward corruption; in **b** they have *prasattás* (but TB.  
+*prasaptás*); in **c** they accent *vājayádbhis;* in **d** they (also  
+Ppp.) read *pradakṣiṇít;* at the end MS. has *aśyām*. Some of our mss.  
+(Bp.R.T.) give *ṛndhyām*. The comm. explains *ví cayat* as simply =  
+*karotu* ⌊*karotu* itself may be used technically; cf. *Ved. Stud.* i.  
+119⌋. *Kṛtam* he understands throughout as the winning die  
+(*kṛtaśabdavācyaṁ lābhahetumayam*). The verse is brought in here only on  
+account of the comparison in **b**.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+I pray to Agni, him who guards his treasure: here, won by homage, may he pile our winnings. As 'twere with racing cars I bring my presents: duly with reverence, let me laud the Maruts.
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
 
 know our oblation, O Agni, when we sacrifice!  
 I praise Agni of great aid with homages;  
@@ -3301,24 +4083,73 @@ As if on swift-footed chariots, I offer \[praise\];
 circling to the right, may I succeed with the chant of the Maruts.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Grassmann</summary>
 
-ईडे॑ अ॒ग्निँ स्वव॑स॒न्नमो॑भिः ।  
-इ॒ह प्र॑स॒प्तो वि च॑ यत्कृ॒तन्नः॑ ।  
-रथै॑रिव॒ प्रभ॑रे वाज॒यद्भिः॑ ।  
-प्र॒द॒क्षि॒णिन्म॒रुताँ॒ स्तोम॑मृद्ध्याम् ॥38॥  
+Den güt'gen Agni preis' ich mit Verehrung, hierher gesetzt vertheil er unser Opfer; Ich spende wie mit gutbeladnem Wagen; der Maruts Lob vollführ ich rechtsgewendet.
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+<details><summary>Elizarenkova</summary>
 
-ई᳓डे । अग्नि᳓म् । स्व᳓वसम् । न᳓मोभिः । इह᳓ । प्र । सप्तो᳓ । वि᳓ । च । यत् । कृत᳓म् । नः । र᳓थैरिव । प्र᳓ । भरे । वाजय᳓द्भिः । प्र-दक्षिणि᳓त् । मरु᳓ताम् । स्तो᳓मम् । ऋद्ध्याम् ।
+Я призываю Агни, удачно помогающего, с поклонениями.  
+Усевшись здесь, пусть он различит счастливый бросок для нас!  
+Я отправляюсь, словно на колесницах, стремящихся к добыче.  
+(С Агни) с правой стороны я хочу дать процветание хвале Марутов!
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>अधिमन्त्रम् (VC)</summary>
 
-स्ववसं सुष्ठु रक्षकमग्निं नमोभिः नमस्कारैस्सह ईडे स्तुतिं कुर्वे । सोऽग्निरिह कर्मणि प्रसप्तः प्रकर्षेण समागतस्सम् नः अस्माभिः यत्कृतं कर्म तत् विचयत् विचिनुयात् । वाजयद्भिः अन्नमिच्छद्भिः ऋत्विग्भिस्सहितोऽहं रथैरिव प्रभरे यथा रथैर्युद्धसाधनानि प्रकर्षेण हरन्ति एवमहं हवींषि प्रकर्षेण हरामि । प्रदक्षिणिन् प्रदक्षिणयन्भक्त्या प्रदक्षिणं कुर्वन्नहं मरुतां संबन्धिनं स्तोमं स्तोत्रयुक्तं यज्ञं ऋध्या समृद्धं कुर्याम् ॥
+- मरुतः
+- श्यावाश्व आत्रेयः
+- स्वराट्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अब मनुष्यों को क्या करना चाहिये, इस विषय को कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  जैसे (प्रसत्तः) प्रसन्न (इह) इस संसार में मैं (नमोभिः) सत्कारों से हूँ वैसे सत्कारों से (स्ववसम्) उत्तम रक्षण जिससे उस (अग्निम्) बिजुली की (ईळे) अधिक इच्छा करता और (कृतम्) किये काम को (वि, चयत्) विवेक करता हूँ और जो (मरुताम्) मनुष्यों के समूह (वाजयद्भिः) वेगवाले (रथैरिव) वाहनों के सदृश पदार्थों से (नः) हम लोगों को पहुँचाते हैं उनको मैं (प्र, भरे) धारण करता हूँ और (प्रदक्षिणित्) प्रदक्षिणा को प्राप्त करानेवाला मैं मनुष्यों की (स्तोमम्) प्रशंसा को (ऋध्याम्) बढ़ाऊँ ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में उपमालङ्कार है । विद्वान् जन को चाहिये कि विद्वानों के सङ्ग से अग्नि आदि विद्या को प्रकट करा के प्रसन्नता सम्पादित करे ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  यथा प्रसत्त इहाहं नमोभिरस्मि तथा नमोभिः स्ववसमग्निमीळे कृतं वि चयत्। ये मरुतां गणा वाजयद्भी रथैरिव नोऽस्मान् वहन्ति तानहं प्र भरे प्रदक्षिणिदहं मरुतां स्तोममृध्याम् ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अथ मनुष्यैः किं साधनीयमित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (ईळे) अधीच्छामि (अग्निम्) विद्युतम् (स्ववसम्) सुष्ठ्ववो रक्षणं यस्मात्तम् (नमोभिः) सत्कारैः (इह) अस्मिन् संसारे (प्रसत्तः) प्रसन्नः (वि) (चयत्) विचिनोमि (कृतम्) (नः) अस्मान् (रथैरिव) (प्र) (भरे) (वाजयद्भिः) वेगवद्भिः (प्रदक्षिणित्) यः प्रदक्षिणां नयति (मरुताम्) मनुष्याणाम् (स्तोमम्) श्लाघाम् (ऋध्याम्) वर्धयेयम् ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्रोपमालङ्कारः । विदुषा विदुषां सङ्गेनाग्न्यादिविद्यामाविर्भाव्य प्रसन्नता सम्पादनीया ॥१॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - विषयः</summary>
+
+या सूक्तात वायू, अग्नी व विद्वानांच्या गुणांचे वर्णन असल्यामुळे या सूक्ताच्या अर्थाची पूर्वसूक्तार्थाबरोबर संगती जाणावी.
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. विद्वान लोकांनी विद्वानांच्या संगतीने अग्नी इत्यादी विद्या प्रकट करून प्रसन्नतेने राहावे. ॥ १ ॥
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3667,6 +4498,15 @@ Agni with thy attentive ears, hear me, together with the gods driven (on their c
 Höre hörenden Ohres mit den zu Wagen fahrenden Göttern, den Mitkommenden, o Agni ! Auf das Barhis soll sie sich setzen, Mitra, Aryaman, am Morgen zum Opfer kommend.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Listen, O keen-eared one, along with the conveyers,  
+the gods, Agni, who travel with you!  
+Let them sit on the sacrificial grass:  
+Mitra, Varuṇa, Aryaman,  
+who go early in the morning to the sacrificial rite.
+</details>
+
 <details><summary>Grassmann</summary>
 
 O Agni hör, erhörender, begleitet von dem Götterzug; Lass auf die Streu sich setzen Mitra, Arjaman, die früh erscheinen zu dem Fest.
@@ -3734,18 +4574,6 @@ O Agni hör, erhörender, begleitet von dem Götterzug; Lass auf die Streu sich 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Listen, O keen-eared one, along with the conveyers,  
-the gods, Agni, who travel with you!  
-Let them sit on the sacrificial grass:  
-Mitra, Varuṇa, Aryaman,  
-who go early in the morning to the sacrificial rite.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -4113,6 +4941,13 @@ Imploring favour from thee, O Agni, the worshipful (gods) have won glory in the 
 Indem sie von dir, Agni, sich die Gunst ausbitten, haben die Opferwürdigen im Himmel Ruhm erworben. Sie haben Nacht und Morgen, die ungleichen, geschaffen, die dunkle und die rötliche Farbe aneinander gefügt.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+the worshipful ones have established renown in heaven,  
+and have made Night and Dawn of different forms,  
+and have set together the black and the ruddy color.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Von dir, o Agni, holden Sinn erbittend, erlangten Ruhm im Himmel die verehrten; Sie machten ungleichfarbig Nacht und Morgen, die rothe Farbe an die schwarze fügend.
@@ -4136,16 +4971,6 @@ Von dir, o Agni, holden Sinn erbittend, erlangten Ruhm im Himmel die verehrten; 
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-the worshipful ones have established renown in heaven,  
-and have made Night and Dawn of different forms,  
-and have set together the black and the ruddy color.
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -4159,10 +4984,286 @@ and have set together the black and the ruddy color.
 त्वा᳓मग्न आदित्या᳓स आस्य᳙म् ।  
 त्वा᳓ञ्जिह्वाँ᳓ शु᳓चयश्चक्रिरे कवे ।  
 त्वाँ᳓ रातिषा᳓चो अध्वरे᳓षु सश्चिरे ।   
-त्वे᳓ देवा᳓ हवि᳓रदन्त्या᳓हुतम् ।  
+त्वे᳓ देवा᳓ हवि᳓रदन्त्या᳓हुतम् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/02/001/13_tvAmagna_AdityAsa.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - अग्निः
+- ऋषिः - गृत्समद (आङ्गिरसः शौनहोत्रः पश्चाद्) भार्गवः शौनकः
+- छन्दः - जगती
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+तुवा᳓म् अग्न आदितिया᳓स आसि᳓यं  
+तुवां᳓ जिह्वां᳓ शु᳓चयश् चक्रिरे कवे  
+त्वां᳓ रातिषा᳓चो अध्वरे᳓षु सश्चिरे  
+तुवे᳓ देवा᳓ हवि᳓र् अदन्ति आ᳓हुतम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Normal
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M;; repeated line
+_________
+**Morph**  
+ādityā́saḥ ← ādityá- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+agne ← agní- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+āsyàm ← āsyà- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+tvā́m ← tvám (pronoun)  
+{case:ACC, number:SG}
+
+cakrire ← √kr̥- (root)  
+{number:PL, person:3, mood:IND, tense:PRF, voice:MED}
+
+jihvā́m ← jihvā́- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+kave ← kaví- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+śúcayaḥ ← śúci- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+tvā́m ← tvám (pronoun)  
+{case:ACC, number:SG}
+
+adhvaréṣu ← adhvará- (nominal stem)  
+{case:LOC, gender:M, number:PL}
+
+rātiṣā́caḥ ← rātiṣác- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+saścire ← √sac- 1 (root)  
+{number:PL, person:3, mood:IND, tense:PRF, voice:MED}
+
+tvā́m ← tvám (pronoun)  
+{case:ACC, number:SG}
+
+adanti ← √ad- (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:ACT}
+
+ā́hutam ← √hu- (root)  
+{case:NOM, gender:N, number:SG, non-finite:PPP}
+
+devā́ḥ ← devá- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+havíḥ ← havís- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+tvé ← tvám (pronoun)  
+{case:LOC, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+त्वाम॑ग्न आदि॒त्यास॑ आ॒स्यं१॒॑ त्वां जि॒ह्वां शुच॑यश्चक्रिरे कवे ।  
+त्वां रा॑ति॒षाचो॑ अध्व॒रेषु॑ सश्चिरे॒ त्वे दे॒वा ह॒विर॑द॒न्त्याहु॑तम् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+त्वाम॑ग्न आदि॒त्यास॑ आ॒स्य॑म् ।  
+त्वाञ्जि॒ह्वाँ शुच॑यश्चक्रिरे कवे ।  
+त्वाँ रा॑ति॒षाचो॑ अध्व॒रेषु॑ सश्चिरे ।   
+त्वे दे॒वा ह॒विर॑द॒न्त्याहु॑तम् ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+त्वाम् । अ॒ग्ने॒ । आ॒दि॒त्यासः॑ । आ॒स्य॑म् । त्वाम् । जि॒ह्वाम् । शुच॑यः । च॒क्रि॒रे॒ । क॒वे॒ ।  
+त्वाम् । रा॒ति॒ऽसाचः॑ । अ॒ध्व॒रेषु॑ । स॒श्चि॒रे॒ । त्वे इति॑ । दे॒वाः । ह॒विः । अ॒द॒न्ति॒ । आऽहु॑तम् ॥
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *tvām* ← *tvad*
+- \[noun\], accusative, singular
+- “you.”
+
+_________
+
+- *agna* ← *agne* ← *agni*
+- \[noun\], vocative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *ādityāsa* ← *ādityāsaḥ* ← *āditya*
+- \[noun\], nominative, plural, masculine
+- “sun; Aditya; Surya; āditya \[word\].”
+
+_________
+
+- *āsyaṃ* ← *āsyam* ← *āsya*
+- \[noun\], accusative, singular, neuter
+- “mouth; mouth; aperture; face; mukha; jaw; point.”
+
+_________
+
+- *tvāṃ* ← *tvām* ← *tvad*
+- \[noun\], accusative, singular
+- “you.”
+
+_________
+
+- *jihvāṃ* ← *jihvām* ← *jihvā*
+- \[noun\], accusative, singular, feminine
+- “tongue; tongue; jihvā \[word\]; fire.”
+
+_________
+
+- *śucayaś* ← *śucayaḥ* ← *śuci*
+- \[noun\], nominative, plural, masculine
+- “clean; clean; pure; bright; clear; honest; śuci \[word\]; clear;
+    impeccant.”
+
+_________
+
+- *cakrire* ← *kṛ*
+- \[verb\], plural, Perfect indicative
+- “make; perform; cause; produce; shape; construct; do; put; fill
+    into; use; fuel; transform; bore; act; write; create; prepare;
+    administer; dig; prepare; treat; take effect; add; trace; put on;
+    process; treat; heed; hire; act; produce; assume; eat; ignite; chop;
+    treat; obey; manufacture; appoint; evacuate; choose; understand;
+    insert; happen; envelop; weigh; observe; practice; lend; bring;
+    duplicate; plant; kṛ; concentrate; mix; knot; join; take; provide;
+    utter; compose.”
+
+_________
+
+- *kave* ← *kavi*
+- \[noun\], vocative, singular, masculine
+- “poet; wise man; bard; Venus; Uśanas; kavi \[word\]; Kavi; prophet;
+    guru; Brahma.”
+
+_________
+
+- *tvāṃ* ← *tvām* ← *tvad*
+- \[noun\], accusative, singular
+- “you.”
+
+_________
+
+- *rātiṣāco* ← *rātiṣācaḥ* ← *rātiṣāc*
+- \[noun\], nominative, plural, masculine
+
+_________
+
+- *adhvareṣu* ← *adhvara*
+- \[noun\], locative, plural, masculine
+- “yajña; ceremony; adhvara \[word\].”
+
+_________
+
+- *saścire* ← *sac*
+- \[verb\], plural, Perfect indicative
+- “accompany; follow; company; obey; participate; enter.”
+
+_________
+
+- *tve* ← *tvad*
+- \[noun\], locative, singular
+- “you.”
+
+_________
+
+- *devā* ← *devāḥ* ← *deva*
+- \[noun\], nominative, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *havir* ← *haviḥ* ← *havis*
+- \[noun\], accusative, singular, neuter
+- “Havya; offering; ghee; havis \[word\].”
+
+_________
+
+- *adanty* ← *adanti* ← *ad*
+- \[verb\], plural, Present indikative
+- “eat; devour.”
+
+_________
+
+- *āhutam* ← *āhu* ← *√hu*
+- \[verb noun\], accusative, singular
+- “sacrifice; sprinkle.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+कवे- क्रान्तदर्शिन्। अग्ने। शुचयः- परिशुद्धाः। अदित्यासः- अखण्डप्रकृतिजा देवाः। त्वाम्।  आस्यं जिह्वाम्- हव्यभक्षणाय मुखम्। चक्रिरे- अकुर्वन्। त्वाम्। रातिषाचः- दानयुक्ता देवाः।  अध्वरेषु- ध्वररहितकर्मसु। सश्चिरे- सेवन्ते। त्वे- त्वयि। देवाः। आहुतम्- समर्पितम्। हविः-  चरुपुरोडाशध्यानभावनादिहव्यम्। अदन्ति- अनुभवन्ति॥१३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हेअग्ने त्वांआदित्यासः अदितेःपुत्राइन्द्रादयः आस्यंस्वकीयम्मुखम्भक्षणपानादिसाधनं चक्रिरइतिव- क्ष्यमाणेनसम्बन्धः तथा हेकवे क्रान्तप्रज्ञ त्वामेवशुचयः शुद्धादीप्तावादेवाजिह्वांस्वकीयजिह्वास्था- नीयमास्वादनसाधनञ्चक्रिरे त्वन्मुखेनैवभक्षयन्ति त्वज्जिह्वयैवास्वादयन्तीत्यर्थः तथा त्वामेवराति- षाचः रातिर्दानन्दत्तंहविरादिधनंवा तेनसमवेताः देवाः अध्वरेषुयज्ञेषुसश्चिरे सेवन्ते त्वामेवप्रतीक्षन्ते विनात्वयास्वेषांहविर्भक्षणायोगात् एवङ्कृत्वात्वेत्वयिदेवाः सर्वे आहुतंसर्वतोदत्तंहविरदन्तिभक्षयन्ति एवंसर्वदेवोपकारिणम्महानुभावं स्तौमीत्यर्थः ॥ १३ ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+हेऽग्ने, आदित्यासः एते आदित्याः त्वामास्यं मुखं चक्रिरे त्वयि हुतस्य भक्षणात् । हे कवे विद्वन्नग्ने शुचयः शुद्धा अन्येऽपि देवास्त्वां स्वकीयजिह्वां चक्रिरे । रातिं फलदानं सचन्ते समवनयन्तीति रातिषाचः फलप्राप्तिकामा इत्यर्थः । तादृशा यजमानास्त्वामग्निमध्वरेषु यागेषु सश्चिरे फलदानाय प्राप्तवन्तः । देवाः सर्वेऽपि त्वे त्वयि आहुतं सर्वतो हुतं हविरिदमदन्ति ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“The **Ādityas** have made you, **Agni**, their mouth; the pure (deities) have made you, **Kavi**, their tongue; the (gods), the givers of wealth, depdn upon you at sacrifices; they eat the offered oblation through you.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+You, Agni, did the Ādityas make their mouth; you did the pure ones  make their tongue, o poet.  
+You do the Gift-Escorts escort in the ceremonies; in you do the gods  eat the poured oblation.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+The relevant construction in d is probably tvé … ā́hutam “poured into you,” as it is in the even further distracted identical phrase in 14ab. The tr. of 13d should be corrected to “the gods eat the oblation poured into you.”
+</details>
+
+<details><summary>Griffith</summary>
+
+Thee, Agni, have the Adityas taken as their mouth; the Bright Ones have made thee, O Sage, to be their tongue.  
+     They who love offerings cling to thee at solemn rites: by thee the Gods devour the duly offered food.
+</details>
+
+<details><summary>Oldenberg</summary>
+
+The Âdityas have made thee, O Agni, their mouth; the bright ones have made thee their tongue, O Sage. The Râti-sâk gods (i. e. the 'bounteous' gods) accompany thee at the sacrifices. In thee the gods eat the offering which is offered to them.
+</details>
+
+<details><summary>Geldner</summary>
+
+Dich, Agni, haben die Aditya´s zu ihrem Munde, dich die lauteren zu ihrer Zunge gemacht, o Seher. Dir folgen die von Gaben Begleiteten zum Opfer; in dir verzehren die Götter die geopferte Spende.
+</details>
 
 <details><summary>Gemini 3.8 Flash</summary>
 
@@ -4172,24 +5273,68 @@ you, the bestowers of gifts, attended at the sacrificial rites;
 in you the gods eat the offered oblation.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Grassmann</summary>
 
-त्वाम॑ग्न आदि॒त्यास॑ आ॒स्य॑म् ।  
-त्वाञ्जि॒ह्वाँ शुच॑यश्चक्रिरे कवे ।  
-त्वाँ रा॑ति॒षाचो॑ अध्व॒रेषु॑ सश्चिरे ।   
-त्वे दे॒वा ह॒विर॑द॒न्त्याहु॑तम् ।  
+Zu ihrem Munde machten die Aditja's dich, die glänzenden zur Zunge, weiser Agni, dich; Die Spendegötter folgten bei den Opfern dir; in dir geniessen Götter den geweihten Trank.
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+<details><summary>Elizarenkova</summary>
 
-त्वा᳓म् । अग्ने । आदित्या᳓सः । आस्य᳙म् । त्वा᳓म् । जिह्वा᳓म् । शु᳓चयः । चक्रिरे । कवे । त्वा᳓म् । राति-षा᳓चः । अध्वरे᳓षु । सश्चिरे । त्वे᳓ । देवाः᳓ । हविः᳓ । अदन्ति । आ᳓-हुतम् ।
+Тебя, о Агни, Адитьи (сделали своими) устами,  
+Тебя чистые сделали (своим) языком, о поэт.  
+Тебя сопровождали сопровождаемые дарами (боги) на обрядах.  
+В тебе боги вкушают возлитое жертвенное возлияние.
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>अधिमन्त्रम् (VC)</summary>
 
-हेऽग्ने, आदित्यासः एते आदित्याः त्वामास्यं मुखं चक्रिरे त्वयि हुतस्य भक्षणात् । हे कवे विद्वन्नग्ने शुचयः शुद्धा अन्येऽपि देवास्त्वां स्वकीयजिह्वां चक्रिरे । रातिं फलदानं सचन्ते समवनयन्तीति रातिषाचः फलप्राप्तिकामा इत्यर्थः । तादृशा यजमानास्त्वामग्निमध्वरेषु यागेषु सश्चिरे फलदानाय प्राप्तवन्तः । देवाः सर्वेऽपि त्वे त्वयि आहुतं सर्वतो हुतं हविरिदमदन्ति ॥
+- अग्निः
+- आङ्गिरसः शौनहोत्रो भार्गवो गृत्समदः
+- स्वराट्पङ्क्ति
+- पञ्चमः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर उसी विषय को अगले मन्त्र में कहा है ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (कवे) समस्त साङ्गोपाङ्ग वेद के जाननेवाले (अग्ने) अग्नि के समान वर्त्तमान विद्वन् ! (आदित्यासः) बारह महीना जैसे सूर्य्य को वैसे विद्यार्थी जन जिन (त्वाम्) आपको (आस्यम्) मुख के समान अग्रगन्ता और (शुचयः) पवित्र शुद्धात्मा जन (त्वाम्) आपको (जिह्वाम्) वाणीरूप (चक्रिरे) कर रहे मान रहे हैं। तथा (अध्वरेषु) न नष्ट करने योग्य व्यवहारों में (रातिषाचः) दान के सेवनेवाले जन (त्वाम्) आपको (सश्चिरे) सम्यक् प्रकार से मिलते हैं। (त्वे) तुम्हारे होते (देवाः) विद्वान् जन ! (आहुतम्) सब ओर से ग्रहण किये हुए (हविः) भक्षण करने योग्य पदार्थ को (अदन्ति) खाते हैं। सो आप हमारे अध्यापक हूजिये ॥१३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। जैसे संवत्सर का आश्रय लेकर महीने मुख का आश्रय लेकर शरीर की पुष्टि जिह्वा के आश्रय से रस का विज्ञान यज्ञ को प्राप्त हो विद्वानों के सत्कार और उत्तम अन्न को पाकर रुचि होती है, वैसे आप्तशास्त्रज्ञ धर्मात्मा विद्वानों को प्राप्त होकर मनुष्य शुभगुणलक्षणयुक्त होते हैं ॥१३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे कवेऽग्ने सूर्यमादित्यास इव यं त्वामास्यं शुचयस्त्वां जिह्वामिव चक्रिरेऽध्वरेषु रातिषाचस्त्वां सश्चिरे यस्मिन् त्वे वर्त्तमाना देवा आहुतं हविरदन्ति स त्वमस्माकमध्यापको भव ॥१३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनस्तमेव विषयमाह।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (त्वाम्) (अग्ने) अग्निवद्वर्त्तमान आप्त विद्वन् (आदित्यासः) द्वादश मासाइव विद्यार्थिनः (आस्यम्) मुखमिव प्रमुखम् (त्वाम्) (जिह्वाम्) वाणीम् (शुचयः) पवित्राः (चक्रिरे) कुर्वन्ति (कवे) सकलसाङोगपाङ्गवेदवित् (त्वाम्) (रातिषाचः) दानं सेवमानाः (अध्वेरेषु) अहिंसनीयेषु व्यवहारेषु (सश्चिरे) समवयन्ति (त्वे) त्वयि (देवाः) विद्वांसः (हविः) अत्तुमर्हम् (अदन्ति) आहुतम् समन्ताद्गृहीतम् ॥१३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। यथा संवत्सरमाश्रित्य मासा मुखमाश्रित्य देहपुष्टिर्जिह्वां समाश्रित्य रसविज्ञानं यज्ञं प्राप्य विद्वत्सत्कार उत्तममन्नं प्राप्य रुचिश्च जायते तथाप्तानध्यापकानाश्रित्य मनुष्याः शुभगुणलक्षणा जायन्ते ॥१३॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जसे संवत्सराच्या आश्रयाने महिने, मुखाच्या आश्रयाने शरीराची पुष्टी, जिह्वेच्या आश्रयाने रसविज्ञान, यज्ञामुळे विद्वानांचा सत्कार व उत्तम अन्नप्राप्तीने रुची निर्माण होते, तसे शास्त्रज्ञ, धर्मात्मा, विद्वानांच्या आश्रयाने माणसे शुभगुणयुक्त होतात. ॥ १३ ॥
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -4446,6 +5591,14 @@ O Agni, let us put thee down (on the altar) as Manus did, O god, to be the perfo
 Wir setzen dich ein, Agni, als Ausrichter des Opfers, als Hotri-Priester, o Gott, wie man getan hat, dich den Klugen, den flinken Boten, den unsterblichen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+We install you, the accomplisher of sacrifice,  
+Agni, the Hotṛ, the ṛtvij priest,  
+zealously, O god, we set you, the wise,  
+the swift messenger, the immortal!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wie Manus setzen wir, o Gott, dich als den Opferfördrer ein, Als Priester, Agni, und als rechten Opferer, als schnellen, ew'gen Boten dich.
@@ -4508,17 +5661,6 @@ Wie Manus setzen wir, o Gott, dich als den Opferfördrer ein, Als Priester, Agni
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-We install you, the accomplisher of sacrifice,  
-Agni, the Hotṛ, the ṛtvij priest,  
-zealously, O god, we set you, the wise,  
-the swift messenger, the immortal!
-</details>
-</details>
 
 <details><summary>विनियोगसङ्ग्रहः</summary>
 

@@ -77,9 +77,41 @@ yonder in that other world.
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/06_aiShTikayAjamAnamantrAH/02_bhUpate_bhuvanapate_mahato.md">
+भू᳓पते भु᳓वनपते ।  
+महतो᳓ भूत᳓स्य पते ।  
+ब्रह्मा᳓णन्त्वा वृणीमहे ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/06_aiShTikayAjamAnamantrAH/02_bhUpate_bhuvanapate_mahato.md">
+<details><summary>Gemini 3.8 Flash</summary>
+
+O lord of the earth, lord of the world,  
+lord of the great being,  
+we choose you as the brahman-priest.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भूप॑ते॒ भुव॑नपते ।  
+म॒ह॒तो भू॒तस्य॑ पते ।  
+ब्र॒ह्माण॑न्त्वा वृणीमहे ।  
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+भू᳓-पते । भु᳓वन-पते । महतः᳓ । भूत᳓स्य । पते । ब्रह्मा᳓णम् । त्वा । वृणीमहे ।
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+आद्या वा गायत्री ॥ हे भूपते! यागद्वारेण पृथिव्याः पालयितः! भुवनपते! भवनस्य अन्तरिक्षस्य पालयितः! महतो भूतस्य द्युलोकस्य च पालयितः! । यद्वा - सर्वत्र ब्रह्मणा अभेदेनोच्यते । भुवां पते! सर्वस्य भूतजातस्य पते! भुवनानां लोकानां पते! महतो भूतस्य आकाशादेरपि पते! तादृशं त्वां ब्रह्माणं वयं वृणीमहे ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+अथ ब्रह्मणो वरणे मन्त्रमाह भूप॑ते॒ भुव॑नपते । महतो भू॒तस्य॑ पते । त्वा वृणीमहे, इति । ब्रह्माणं हे भूपते भूमेः पालक भुवनपतेऽन्तरिक्षपालक महतो भूतस्य पते द्युलोकस्यापि पालक त्वां वृणीमहे ।  
+अथ वृतस्य ब्रह्मणो जप्यं मन्त्रमाह अहं भूपतिरहं भुवनपतिः ।
+</details>
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2027,6 +2059,13 @@ May Brhaspati extend it;
 May the All-gods rejoice herein.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+May mind, the light, relish the clarified butter;  
+may it put together this broken sacrifice;  
+may Bṛhaspati extend this \[sacrifice\] of ours;
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 मनो॒ ज्योति॑र्जुषता॒माज्यव्ँ॒विच्छि॑न्नय्ँ य॒ज्ञँ समि॒मन्द॑धातु ।  
@@ -2081,19 +2120,8 @@ May the All-gods rejoice herein.
 
   -   टीका7अग्निहोत्रमन्त्रावुपस्थानार्थौ - तत्र प्रथमा मन इति विराट् ॥ हे अग्ने तव ज्योतिः कीदृशं मननीयम् । यद्वा - मनश्शेषमुद्वासितेन पीडितं यन्मननीयमेवासीत् नान्यत्वे[त्र]विद्यते तदिदमाज्यं जुषतां सेवतां अनेन कर्मणा पूर्ववत्समृद्धमस्तु । यद्वा - मनस्सदा मननीयं मनोहरं अग्न्याख्यं ज्योतिः उद्वासनापराधं चेतस्यकृत्वा जुषतामाज्यमिति । ततो विच्छिन्नमुद्वासने तव यज्ञमिमं सन्दधातु । बृहस्पतिश्च नः अस्माकमिमं यज्ञं तनुतां विश्वे देवाश्च इहास्मिन्कर्मणि मादयन्तां मोद(य)न्ताम् । मद तृप्तियोगे चुरादिः । बृहस्पतिशब्दश्च पारस्करादिः, वनस्पत्यादिश्च । तेन सुडागमः, पूर्वोत्तरपदयोर्युगपत्प्रकृतिस्वरत्वं च ॥
 </details>
-</details>
-</div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-May mind, the light, relish the clarified butter;  
-may it put together this broken sacrifice;  
-may Bṛhaspati extend this \[sacrifice\] of ours;
-</details>
-
-<details><summary>सायण-टीका</summary>
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
 
 अथेदाभक्षणाङ्गमार्जने मत्रमाह—  
 मनो॒ ज्योति॑र्जुषतामाज्य॑म् ।  
@@ -2106,6 +2134,7 @@ may Bṛhaspati extend this \[sacrifice\] of ours;
 विश्वे देवाह कर्मणि मादयन्तामस्मान्हर्षयन्तु ।
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2826,9 +2855,49 @@ all those I offer in the fire, well-sacrificed, well-poured.
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/06_aiShTikayAjamAnamantrAH/55_udyannadyamitra_mahaH.md">
+उद्य᳓न्नद्य᳓मित्र महः ।  
+सप᳓त्नान्मे अनीनशः ।  
+दि᳓वैनान् विद्यु᳓ता जहि ।  
+निम्रो᳓चन्न᳓धरान्कृधि ॥75॥
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/06_aiShTikayAjamAnamantrAH/55_udyannadyamitra_mahaH.md">
+<details><summary>Gemini 3.8 Flash</summary>
+
+Rising today, O Mitra of vast might,  
+destroy my rivals;  
+strike them with lightning from heaven;  
+setting, make them low.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उ॒द्यन्न॒द्यमि॑त्र महः ।  
+स॒पत्ना॑न्मे अनीनशः ।  
+दिवै॑नान् वि॒द्युता॑ जहि ।  
+नि॒म्रोच॒न्नध॑रान्कृधि ॥75॥  
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+उत्-य᳓न् । अद्य᳓ । मित्र । महः । सप᳓त्नान् । मे । अनीनशः । दि᳓वा । एनान् । वि-द्यु᳓ता । जहि । नि-म्रो᳓चन् । अ᳓धरान् । कृधि ।
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+हे आदित्य! मित्रमहः! दुःखात्त्रायकतेजः! त्वं उद्यन् उदयं गच्छन् अद्यैवाहनि मम सपत्नान् शत्रून् अनीनशः नाशय 'छान्दसो लुङ् । तत्क्रममाह - एनान् सपत्नान् दिवा अहनि विद्युता विद्योतमानया भासा जहि नाशय । हन्तेर्जः । अथ निम्रोचन् अस्तं गच्छन् अधरान् निकष्टान् कृधि कुरु रात्रौ तमसैव पीडितान् कुरु । 'श्रुशृणुपॄकृवृभ्यः' इति धिभावश्छान्दसः । शपो लुक् ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+अथाऽऽदित्योपस्थानार्थाः षण्मन्त्राः ।  
+तत्र प्रथमम् आह —  
+उद्यन्नद्य मित्रमहः । सपत्नान्मे अनीनशः । दिवैनान्विद्युता जहि । निम्रोचन्नधरान्कृधि (२१), इति ।  
+हे मित्रमहो ऽनुकूलतेजोयुक्ताऽऽदित्य त्वम् उद्यन्-उदयम् गच्छन्न् अवाऽह्र मे सपत्नान्-शत्रूननीनशो नाशय ।  
+तत्प्रकार उच्यते —  
+दिवा विद्युता विद्योतमानया तीक्ष्णया भासैनाञ्-शत्रूहि नाशय ।  
+अथ निम्रोचनस्तम् गच्छन्नधरान्निकृष्टाः कृधि कुरु रात्रौ तमसैव पीडितान्कुरु ।
+</details>
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ५४ उद्यन्नद्य वि</summary>
@@ -3076,6 +3145,13 @@ _________
 40उद्यन्निति ॥ हे सूर्य! मित्रमहः! उत्तरां दिवं दिवो मध्यं आरोहन् अद्यैव मे हृद्रोगं मानसीं पीडां हरिमाणं हरिततां शोकप्रभवं वैवर्ण्यं कामिलादीन्वा व्याधीन् नाशय ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ तृतीयम् आह —  
+उद्यन्नद्य मित्रमहः । आरोहन्नुत्तरां दिवम् । हृद्रोगं मर्म सूर्य । हरिमाणं च नाशय, इति ।  
+मित्रमहो ऽनुकूलतेजोयुक्त हे सूर्याद्यास्मिन्दिन उद्यन्नुदयं गच्छन्नुत्तरामतिशयेनोत्कृष्टां दिवम् आरोहन् मम हृद्रोगं मानसीं पीडां हरिमाणं च हरितताशोकप्रभवं वैवर्ण्यं व्याधिप्रभवं विरूपत्वं च नाशय ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -3106,6 +3182,14 @@ Rising this day, O rich in friends, ascending to the loftier heaven,
 <details><summary>Geldner</summary>
 
 Wenn Du heute aufgehst, du als Freund Geehrter, und am Himmel höher steigst, so vertreibe, o Surya, meine Herzkrankheit und Gelbsucht!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Rising today, O Mitra of vast might,  
+mounting the higher heaven,  
+my heart disease, O Sūrya,  
+and the jaundice make vanish.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -3170,24 +3254,6 @@ Aufgehend heute, o Freunderfreuer, aufsteigend zum höchsten Himmel, o Sonnengot
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Rising today, O Mitra of vast might,  
-mounting the higher heaven,  
-my heart disease, O Sūrya,  
-and the jaundice make vanish.
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ तृतीयम् आह —  
-उद्यन्नद्य मित्रमहः । आरोहन्नुत्तरां दिवम् । हृद्रोगं मर्म सूर्य । हरिमाणं च नाशय, इति ।  
-मित्रमहो ऽनुकूलतेजोयुक्त हे सूर्याद्यास्मिन्दिन उद्यन्नुदयं गच्छन्नुत्तरामतिशयेनोत्कृष्टां दिवम् आरोहन् मम हृद्रोगं मानसीं पीडां हरिमाणं च हरितताशोकप्रभवं वैवर्ण्यं व्याधिप्रभवं विरूपत्वं च नाशय ।
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ५६ शुकेषु मे</summary>
 
@@ -3406,6 +3472,15 @@ _________
 41शुकेष्विति ॥ हे सूर्य! मम हरिमाणं हरिततां हृद्रोगनिमित्तां शुकेषु रोपणाकासु शुकशारिकासु च दध्मसि स्थापयामः ये हरिमाणं प्रार्थयन्ते । अथो अपि हारिद्रवेषु हरितालद्रुमेषु मम हरिमाणं निदध्मसि निभृतं स्थापयामः तत्र सुखमास्तां मा मां बाधिष्ट ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ चतुर्थम् आह —  
+शुकेषु मे हरिमाणं । रोपणाकासु दध्मसि (२२) । अथाथो हारिद्रवेषु मे । हरिमाणं निदध्मसि इति ।  
+मे मदीयं हरिमाणं हरितवर्णं शुकेषु पक्षिविशेषेषु तत्रापि रोपणाकासु स्त्रीजातिषु दध्मसि स्थापयामः ।  
+ते हि हरिमाणं प्रार्थयन्ते ।  
+अथो अपि च हारिद्रवेषु हरितालद्रुमेषु मे मम हरिमाणं निदध्मसि नितरां स्थापयामः ।
+</details>
+
 <details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - हृद्रोगः
@@ -3491,6 +3566,15 @@ a yellow water-wagtail. ⌊Ppp. has in **b** *prapaṇākāśa*.⌋
 अथो॒ हारि॑द्रवेषु ते हरि॒माणं॒ नि द॑ध्मसि ॥४॥
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+My jaundice to the parrots  
+and to the starlings we transfer;
+
+and also to the yellow wagtails  
+we deposit my jaundice.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Auf die Papageien und die Drosseln legen wir meine Gelbsucht, auf die gelbfüssigen Vögel legen wir meine Gelbsucht nieder.
@@ -3553,27 +3637,6 @@ Auf die Papageien und die Drosseln legen wir meine Gelbsucht, auf die gelbfüssi
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-My jaundice to the parrots  
-and to the starlings we transfer;
-
-and also to the yellow wagtails  
-we deposit my jaundice.
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ चतुर्थम् आह —  
-शुकेषु मे हरिमाणं । रोपणाकासु दध्मसि (२२) । अथाथो हारिद्रवेषु मे । हरिमाणं निदध्मसि इति ।  
-मे मदीयं हरिमाणं हरितवर्णं शुकेषु पक्षिविशेषेषु तत्रापि रोपणाकासु स्त्रीजातिषु दध्मसि स्थापयामः ।  
-ते हि हरिमाणं प्रार्थयन्ते ।  
-अथो अपि च हारिद्रवेषु हरितालद्रुमेषु मे मम हरिमाणं निदध्मसि नितरां स्थापयामः ।
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ५७ उदगादयमादित्यः</summary>
 
@@ -3794,6 +3857,15 @@ _________
 42उदगादिति ॥ अयं आदित्यः विश्वेन सहसा बलेन सह उदगात् उदेति । किं कुर्वन्? मम द्विषन्तं शत्रुं रन्धयन् हिंसन् उदेति । रध हिंसायां, 'रधिजभोरचि' इति नुम् । यस्मात् अयं एवं कुर्वन् उदेति तस्मात् अस्य प्रसादात् अहं मो मैव द्विषतः रधं द्वेषम् । निग्रहक्लेशानुभवो नातःपरं मे भवितेति । उकारोऽवधारणे । रधेः पुषादित्वादङ् ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ पञ्चमम् आह —  
+उदगादयम् आदित्यः । विश्वेन सहसा सह । द्विषन्तं मम रन्धन् । मो अहं द्विषतो रवम्, इति ।  
+अयम् आदित्यो विश्वेन सहसा सर्वेणापि बलेन सहोदगाद्-उदयं प्राप्तवान् ।  
+किं कुर्वन् मम द्विषन्तं शत्रुं रन्धयन्-हिंसयन् ।  
+यस्मादयम् एवम् कुर्वन्-उदेति तस्मादस्य प्रसादाद्-अहं द्विषतः सकाशान्-मो रथम् मा एव हिंसां मामवानि ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -3819,6 +3891,14 @@ With all his conquering vigour this Aditya hath gone up on high,
 <details><summary>Geldner</summary>
 
 Dieser Aditya ist mit voller Macht aufgegangen und unterwirft mir den Feind; nicht möge ich dem Feind unterliegen.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Up has risen this Āditya  
+together with all victorious power,  
+subduing my hater;  
+may I not yield to the hater.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -3883,26 +3963,6 @@ Dieser Aditja ist aufgegangen mit aller seiner überwältigenden Macht, den Hass
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Up has risen this Āditya  
-together with all victorious power,  
-subduing my hater;  
-may I not yield to the hater.
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ पञ्चमम् आह —  
-उदगादयम् आदित्यः । विश्वेन सहसा सह । द्विषन्तं मम रन्धन् । मो अहं द्विषतो रवम्, इति ।  
-अयम् आदित्यो विश्वेन सहसा सर्वेणापि बलेन सहोदगाद्-उदयं प्राप्तवान् ।  
-किं कुर्वन् मम द्विषन्तं शत्रुं रन्धयन्-हिंसयन् ।  
-यस्मादयम् एवम् कुर्वन्-उदेति तस्मादस्य प्रसादाद्-अहं द्विषतः सकाशान्-मो रथम् मा एव हिंसां मामवानि ।
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
@@ -4037,6 +4097,14 @@ Go to our foes, and enter [4] them;
 Not one of them do thou spare.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Loosed, fly far away,  
+O arrow sharpened by brahman;  
+go, enter the enemies,  
+leave not any of them remaining.
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 अव॑सृष्टा॒ परा॑ पत॒ शर॑व्ये॒ ब्रह्म॑सँशिता ।  
@@ -4077,20 +4145,8 @@ Not one of them do thou spare.
 
 इति तैत्तिरीयब्राह्मणे तृतीये सप्तमे अच्छिद्रेषु षष्ठोऽनुवाकः ॥
 </details>
-</details>
-</div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Loosed, fly far away,  
-O arrow sharpened by brahman;  
-go, enter the enemies,  
-leave not any of them remaining.
-</details>
-
-<details><summary>सायण-टीका</summary>
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
 
 शरो ब्रह्मसंशितः ।  
 गच्छामित्रान्प्रविंश मैषां कंचनोच्छिंषः ( २३ ), इति ॥  
@@ -4114,3 +4170,4 @@ leave not any of them remaining.
 यो नः पूर्वाग्न्युपस्थानमुपवेषं त्यजेदव ॥ ८ ॥
 </details>
 </details>
+</div>

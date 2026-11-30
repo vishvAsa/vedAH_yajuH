@@ -187,12 +187,12 @@ title = "२९ सूर्यसक्रांतिव्यतीपात�
  ॥ १ ॥ 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/4_upahomAdi/3">
-<details open><summary>विश्वास-प्रस्तुतिः - १८ अषाढय्ँ युत्सु</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ अषाढय्ँ युत्सु - ऋक्</summary>
 
 अ᳓षाढय्ँ युत्सु᳓ पृ᳓तनासु प᳓प्रिम् ।  
 सुवर्षा᳓मप्स्वाव्ँ᳓ वृज᳓नस्य गोपा᳓म् ।  
 भरेषुजाँ᳓ सुक्षितिँ᳓ सुश्र᳓वसम् ।  
-ज᳓यन्तन्त्वा᳓म᳓नुमदेम सोम ।  
+ज᳓यन्तन्त्वा᳓म᳓नुमदेम सोम ।
 </details>
 </div>
 

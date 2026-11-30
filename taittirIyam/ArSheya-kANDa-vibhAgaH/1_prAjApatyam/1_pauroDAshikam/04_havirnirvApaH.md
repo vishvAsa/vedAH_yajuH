@@ -93,34 +93,54 @@ ____
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/02_barhirAstaraNam/pratyuShTam.md">
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/01/34_pratyuShTa.N_raxaH_pratyuShTA.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्र᳓त्युष्टँ र᳓क्षᳶ, प्र᳓त्युष्टा अ᳓रातयः+++(=अदातारः)+++।
+प्र᳓त्युष्टँ र᳓क्षः प्र᳓त्युष्टा अ᳓रातयः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Scorched are the fiends, scorched the malignant beings.
+</details>
+
 <details><summary>Keith</summary>
 
 The Raksas is burned up, the evil spirits are burned up.
-
-</details>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-प्रत्यु॑ष्टँ॒ रक्ष॒ᳶ प्रत्यु॑ष्टा॒ अरा॑तयः
 </details>
 
 <details><summary>मूलम्</summary>
 
-प्रत्यु॑ष्टँ॒ रक्षः॑ ।  
-प्रत्यु॑ष्टा॒ अरा॑तयः ।
+प्रत्यु॑ष्टँ॒रक्षः॒ प्रत्यु॑ष्टा॒ऽअरा॑तयः
 </details>
 
-<details><summary>पद-पाठः</summary>
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+प्रत्यु॑ष्ट॒मिति॒ प्रति॑ऽउष्टम्। रक्षः॑। प्रत्यु॑ष्टा॒ इति॒ प्रति॑ऽउष्टाः। अरा॑तयः।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 प्रत्यु॑ष्ट॒मिति॒ प्रति॑-उ॒ष्ट॒म् । रक्षः॑ । प्रत्यु॑ष्टा॒ इति॒ प्रति॑-उ॒ष्टाः॒ । अरा॑तयः ।
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+प्रतपति।  
+प्रत्युष्टं ‘उष दाहे’।  
+प्रतिज्ञाय दग्धं रक्षः प्रतिज्ञाय च दग्धा अरातयः।  
+न विद्यते रातिर् दानं येषां ते अरातयः।
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+रक्षः राक्षस-जातिः।  
+प्रत्युष्टं प्रत्येकं दग्धम्।  
+‘उष दाहे’।  
+अनेनाग्निहोत्र-हवणी-शूर्पयोः प्रतपनेनात्र स्थिता राक्षसा दग्धा इत्य् अर्थः।  
+अरातयो ऽपि प्रत्युष्टाः प्रत्येकं दग्धाः।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -854,7 +874,7 @@ ____
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उ॒र्व् अ᳙न्तरि॑क्ष॒म् अन्वि॑हि ।  
+उर्व् अ᳙न्त᳓रिक्षम् अ᳓न्विहि ।  
 +++(महान् पन्थाः, सुखेन गच्छेति भावः ॥)+++
 </details>
 

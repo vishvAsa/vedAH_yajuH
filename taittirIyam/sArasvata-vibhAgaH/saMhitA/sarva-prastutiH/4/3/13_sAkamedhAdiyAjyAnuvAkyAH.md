@@ -3406,10 +3406,30 @@ Slay him with your most burning heat.
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 सव्ँवत्सरी᳓णा मरु᳓तस्स्वर्का᳓ उरुक्ष᳓यास्स᳓गणा मा᳓नुषेषु ।  
-ते᳙ऽस्मत्पाशान्प्र᳓ मुञ्चन्त्वँ᳓हसस्सान्तपना᳓ मदिरा᳓ मादयिष्ण᳓वः ।  
+ते᳙ऽस्मत्पाशान्प्र᳓ मुञ्चन्त्वँ᳓हसस्सान्तपना᳓ मदिरा᳓ मादयिष्ण᳓वः ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/077_shatrunAshanam/03_saMvatsarINA_marutaH.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>Whitney</summary>
+
+##### Translation
+3. The Maruts, of the year, well-singing, wide-dwelling, troop-attended,  
+humane (*mā́nuṣa*)—let them release from us the fetters of sin, they the  
+much-heating, jovial, reveling.
+
+##### Notes
+T.S., in **b**, accents *urukṣáyās* and reads *mā́nuṣeṣu* (which is  
+better); in **c** it combines *tè ‘smát* and reads *āṅhasas* (for  
+*énasas*); in **d** it has *madirā́s* (for *matsarā́s*). Ppp. gives, in  
+**c**, *pāśān prati muñcantu sarvān*. The comm. explains *saṁvatsarīnās*  
+by *varṣevarṣe prādurbhaviṣyantaḥ*. This "*jagatī*" is half *triṣṭubh*.
+</details>
+
+<details><summary>Griffith</summary>
+
+Each year come, friends to man, the tuneful Maruts, dwelling in spacious mansions, trooped together. Exhilarating, gladdening full of fiery heat, may they deliver us from binding bonds of sin.
+</details>
 
 <details><summary>Keith</summary>
 
@@ -3420,15 +3440,83 @@ May they from us unloosen the bonds of tribulation,
 Those that burn, delighting, granting delight,
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् - शौनकम्</summary>
 
-सव्ँ॒व॒त्स॒रीणा॑ म॒रुत॑स्स्व॒र्का उ॑रु॒क्षया॒स्सग॑णा॒ मानु॑षेषु ।  
-ते॑ऽस्मत्पाशा॒न्प्र मु॑ञ्च॒न्त्वँह॑सस्सान्तप॒ना म॑दि॒रा मा॑दयि॒ष्णवः॑ ।  
+सं॒व॒त्स॒रीणा॑ म॒रुतः॑ स्व॒र्का उ॒रुक्ष॑याः॒ सग॑णा॒ मानु॑षासः।  
+ते अ॒स्मत्पाशा॒न्प्र मु॑ञ्च॒न्त्वेन॑सः सांतप॒ना म॑त्स॒रा मा॑दयि॒ष्णवः॑ ॥
 </details>
 
-<details><summary>पद-पाठः</summary>
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
++++(PSK 20.31.6)+++संवत्सरीणा मरुतः स्वर्का  
+उरुक्षयाः सगणा मानुषेभ्यः ।  
+ते अस्मत् पाशान् प्र मुञ्चन्तु सर्वान्  
+सांतपना मत्सरा मादयिष्णवः ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+सव्ँ॒व॒त्स॒रीणा॑ म॒रुत॑स्स्व॒र्का उ॑रु॒क्षया॒स्सग॑णा॒ मानु॑षेषु ।  
+ते॑ऽस्मत्पाशा॒न्प्र मु॑ञ्च॒न्त्वँह॑सस्सान्तप॒ना म॑दि॒रा मा॑दयि॒ष्णवः॑ ।
+</details>
+
+<details><summary>पदपाठः</summary>
+
+स॒म्ऽव॒त्स॒रीणाः॑। म॒रुतः॑। सु॒ऽअ॒र्काः। उ॒रुऽक्ष॑याः। सऽग॑णाः। मानु॑षासः। ते। अ॒स्मत्। पाशा॑न्। प्र। मु॒ञ्च॒न्तु॒। एन॑सः। सा॒म्ऽत॒प॒नाः। म॒त्स॒राः। मा॒द॒यि॒ष्णवः॑। ८२.३।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical AV-7.77.3)
+
+- सम्-वत्सरी᳓णाः
+- मरु᳓तः
+- स्वर्काः᳓ (*TS*-1, *SB-K*-1, *VS-K*-2, *MS*-2)
+- उरु᳓-क्षयाः
+- स᳓गणाः
+- मा᳓नुषेभ्यः (*TS*-0/8, *RV*-1/68, *TB*-3/8, *AV*-0/11, *SB-M*-5/16, *SB-K*-6/21, *VS-M*-1/7, *VS-K*-1/6, *MS*-2/12)
+- ते᳓
+- अस्म᳓त्
+- पा᳓शान्
+- प्र᳓
+- मुञ्चन्तु
+- स᳓र्वान् (*TS*-15/287, *RV*-4/68, *TB*-8/156, *TK*-13/114, *AV*-97/444, *SB-M*-98/2265, *SB-K*-97/2286, *VS-M*-1/55, *VS-K*-1/43, *KS*-3/34, *MS*-25/410)
+- सान्-तपनाः᳓ (*TS*-1/2, *SB-M*-2/6, *SB-K*-2, *VS-K*-0/3, *MS*-3)
+- मत्सराः᳓
+- मादयिष्ण᳓वः
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 सव्ँ॒व॒त्स॒रीणा॒ इति॑ सम्-व॒त्स॒रीणाः॑ । म॒रुतः॑ । स्व॒र्का इति॑ सु-अ॒र्काः । उ॒रु॒क्षया॒ इत्यु॑रु-क्षयाः॑ । सग॑णा॒ इति॒ स-ग॒णाः॒ । मानु॑षेषु ॥ ते । अ॒स्मत् । पाशान्॑ । प्रेति॑ । मु॒ञ्च॒न्तु॒ । अँह॑सः । सा॒न्त॒प॒ना इति॑ साम्-त॒प॒नाः । म॒दि॒राः । मा॒द॒यि॒ष्णवः॑ ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- मरुद्गणः
+- अङ्गिराः
+- जगती
+- शत्रुनाशन सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+वीरों के कर्त्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (संवत्सरीणाः) पूरे निवास काल तक [जीवन भर] प्रार्थना किये गये, (स्वर्काः) बड़े वज्रोंवाले (उरुक्षयाः) बड़े घरोंवाले, (सगणाः) सेनाओंवाले, (मानुषासः) मननशील (मरुतः) शूर पुरुष हैं। (ते) वे (सांतपनाः) बड़े ऐश्वर्यवाले, (मत्सराः) प्रसन्न रहनेवाले, (मादयिष्णवः) प्रसन्न रखनेवाले पुरुष (अस्मत्) हम से (एनसः) पाप के (पाशान्) फन्दों को (प्र मुञ्चन्तु) छुड़ा देवें ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  वे शूर वीर पुरुष धन्य हैं, जो प्रसन्नता से पुरुषार्थ करके सबको क्लेशों से छुड़ा कर सुखी करते हैं ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(संवत्सरीणाः) संपूर्वाच्चित्। उ० ३।७२। सम्+वस निवासे-सरन्। सः स्यार्धधातुके। पा० ७।४।४९। सस्य तत्वम्। संपरिपूर्वात् ख च। पा० ५।१।९२। संवत्सर-ख, अधीष्टार्थे। सम्वत्सरं सम्यग् निवासकालमधीष्टाः प्रार्थिताः (मरुतः)-म० १। शूराः (स्वर्काः) अ० ७।२४।१। सुवज्रिणः (उरुक्षयाः) क्षि निवासगत्योरैश्वर्ये च विस्तीर्णगृहाः (सगणाः) सैन्यैः सहिताः (मानुषासः) अ० ४।१४।५। असुक्। मनुर्मननं येषां ते (ते) मरुतः (अस्मत्) अस्मत्तः (पाशान्) बन्धान् (प्र) (मुञ्चन्तु) मोचयन्तु (एनसः) पापस्य (सांतपनाः)-म० १। पूर्णैश्वर्यवन्तः (मत्सराः) अ० ४।२५।६। मदी हर्षे-सरन्। हृष्टाः। प्रसन्नाः (मादयिष्णवः) णेश्छन्दसि। पा० ३।२।१३७। मादयतेः-इष्णुच्। हर्षकराः ॥
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -3442,6 +3530,7 @@ Those that burn, delighting, granting delight,
 सांतपनाः सम्यक्-शत्रूणां ताप-कारिणः, मदिराः स्वयं हृष्टाः, मादयिष्णवो ऽस्मान् अपि हर्षयन्तः।
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3811,6 +3900,16 @@ _________
 - **[279_5]** So D; Ch ऋतूनृत्तमते (Thus D; Ch reads ऋतूनृत्तमते)
 
 - **[279_6]** Ch यजेहि
+</details>
+
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+विद्या ऋतू ऋतुपते यजेह ।  
+ये दैव्य ऋत्विजस् तेभि॑र् अ॒ग्ने ।  
+त्वं होर्तॄणाम् अ॒स्याऽऽय॑जिष्ठः, इति ।  
+हे यविष्ठ युवतमान युवतमानः, उशतः कामयमानान् देवान् पिप्रीहि अतिशयेन प्रीणय ।  
+हे ऋतुपते सूर्यात्मना कालपरिपालक, त्वम् ऋतुन् कालविशेषान् विद्वाञ् जानन् वर्तसे, तस्माद् इहोचिते काले यज ।  
+देवेषु भवा ये दैव्या ऋत्विजः सन्ति "अग्निहोता ऽश्विना ऽध्वर्यू त्वष्टा ऽनीत्" इत्यादिना ऽऽन्नातास्, तेभिस् तैर् देवैः सह त्वम् अस्य यजमानस्य संबन्धिनां होतॄणाम् ऋत्विजां मध्ये आयजिष्ठः सर्वतो यष्टृतमो ऽसि ।
 </details>
 
 <details><summary>Wilson</summary>
@@ -4236,6 +4335,16 @@ _________
 इति तैत्तिरीयब्राह्मणे तृतीये पञ्चमे सप्तमोऽनुवाकः ॥
 </details>
 
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+अग्ने॑ यद॒द्य वि॒शो अ॑ध्व- रस्य होतः ।  
+पार्वक शोचे वेष्व‍ हि.  
+यज्वा ।  
+ऋता य॑जासि महिना वि यद्भूः ।  
+ह॒व्या व॑ह यविष्ठ या ते॑ अ॒द्य ( २ ), इति ॥  
+धामानि भूरेकं च ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -4279,6 +4388,21 @@ O Agni, whatever to-day, O offering Hotr of the people, O pure [4] and radiant o
 <details><summary>Geldner</summary>
 
 Agni! Da du heute der Opferpriester des Stammes zu sein begehrst, du Hotri des Gottesdienstes, du Reinflammiger - denn du bist der Opfernde - so mögest du die rechten Opfer vollziehen, wenn du dich in voller Größe entfaltest. Fahre die Opferspenden, du Jüngster, die dir heute geopfert werden!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Agni, Hotṛ of the settlement, Hotṛ of the sacrificial rite today,  
+of purifying flame, enjoy \[it\], for you are the sacrificer.  
+Sacrifice with truth, since you have become wide through greatness!  
+Bear the oblations today, O youngest one, which are yours!
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+you of purifying glow proceed—for you are the sacrificer—  
+sacrifice according to truth, since in your greatness you expand;  
+carry the oblations today, O youngest one, which are yours.
 </details>
 
 <details><summary>Grassmann</summary>

@@ -2033,6 +2033,18 @@ Death, go by another way, which is your own, other than the way of the gods; I s
 हे मृत्यो, देवयानाद् इतरो यः पन्थास् ते स्वस् तव स्व-भूतस् तं परं पन्थां देवयानाद् इतरं तं मार्गम् अनु परेहि अनुक्रमेण प्राप्नुहि। चक्षुष्मते साधु-दर्शिने शृण्वते ऽस्मद्-विज्ञप्तीनां श्रोत्रे ते तुभ्यम् एकं वचनं ब्रवीमि। नो ऽस्मदीयां प्रजां पुत्रादि-रूपां मा रीरिषो मा विनाशय। उतापि च वीरान् शूरान् भृत्यान् अपि मा रीरिषः।
 </details>
 
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+अथ दक्षिणानौ होममत्रमाह परं मृत्यो अनुपरेहि पन्था॑म् ।  
+यस्ते स्व इत॑रो दे॒व॒याना॑न् ।  
+चक्षु॑ष्मते शृण्वते तें ब्रवीमि ।  
+मा नः प्रजाः रीरिषो मोत वीरान् इति ।  
+हे मृत्यो परं पन्थास्मान्मार्गादिन्यं मार्गमनुपरेहि, अनुक्रमेण पुनरावृत्तिर्-हितो गच्छ ।  
+देवयानात्स्वर्गलोकमार्गादितरो यो मार्गस्ते तव स्वः स्वकीय्-स्तमनुपरेहीति पूर्वत्रान्वयः ।  
+चक्षुष्मतेऽस्मास्वनुग्रहकारिदृष्टियुक्ताय शृण्वतेऽ- स्मद्विज्ञापनमादरेण स्वीकुर्वते ते तुभ्यमिदं ब्रवीमि ।  
+नोऽस्माकं प्रजां पुत्रा- दिकां मा रीरिषो मा हिंसीः, उतापि च वीरान्भृत्यानपि मा रीरिषः ्।
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
 फिर मनुष्यों को क्या करना चाहिये, इस विषय को अगले मन्त्र में कहा है ॥
@@ -2101,6 +2113,15 @@ Depart, O Death, along the farthest pathway, Which is thine own, not that by mor
 <details><summary>Geldner</summary>
 
 Zieh, Tod, die andere Straße weiter, die deine eigene ist, verschieden von der gottbegangenen! Dir, der Augen hat und hört, sage ich: Schädige weder unsere Kinder noch die Mannen!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+may wealth fall upon us!  
+May the lord of might attend us!  
+Depart, O Death, along a further path,  
+which is your own, other than that traveled by the gods.  
+I speak to you who have sight and who hear:
 </details>
 
 <details><summary>Grassmann</summary>

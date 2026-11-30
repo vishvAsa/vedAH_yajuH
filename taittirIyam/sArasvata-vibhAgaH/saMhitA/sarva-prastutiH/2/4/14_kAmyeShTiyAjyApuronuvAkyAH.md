@@ -173,6 +173,31 @@ tirate ← √tr̥̄- 1 (root)
 नवः॑ऽनवः। भ॒व॒सि॒। जाय॑मानः। अह्ना॑म्। के॒तुः। उ॒षसा॑म्। ए॒षि॒। अग्र॑म्। भा॒गम्। दे॒वेभ्यः॑। वि। द॒धा॒सि॒। आ॒ऽयन्। प्र। च॒न्द्र॒मः॒। ति॒र॒से॒। दी॒र्घम्। आयुः॑। ८६.२।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम् - 1/19 व्यत्यस्त-स्वराः)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.85.19)
+
+- न᳓वः-नवः
+- भवति
+- जा᳓यमानः
+- अह्नाम् → **अ᳓ह्नाम्** (स्वर-लोपः, *TS*-11, *RV*-28, *AV*-8, *SB-M*-7, *SB-K*-6, *VS-M*-2)
+- केतुः᳓
+- उष᳓साम्
+- एति
+- अ᳓ग्रम्
+- भाग᳓म्
+- देवे᳓भ्यः
+- वि᳓
+- दधाति
+- आ-य᳓न्
+- प्र᳓
+- चन्द्र᳓माः
+- तिरते
+- दीर्घ᳓म्
+- आ᳓ (*TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-461, *VS-K*-379)
+- अयुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *TB*-60, *TK*-8, *SB-M*-25, *SB-K*-97)
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *navo* ← *navaḥ* ← *nava*
@@ -6362,6 +6387,12 @@ Sit on this strew and rejoice.
 <details><summary>Geldner</summary>
 
 Alle Götter, erhöret diesen Ruf von mir, die ihr in der Luft, die ihr am Himmel seid, die ihr den Agni zur Zunge habt, oder die ihr sonst opferwürdig seid, nehmet Platz auf diesem Barhis und ergötzet euch!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+you whose tongue is Agni, and who are worthy of worship;  
+seated on this barhis-grass, rejoice!
 </details>
 
 <details><summary>Grassmann</summary>

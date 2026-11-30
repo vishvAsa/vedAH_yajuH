@@ -3,6 +3,7 @@ title: ०२ वाजपेयस्य विधिः
 unicode_script: devanagari
 
 ---
+
 ## वाजपेयब्राह्मणम्  
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1043,39 +1044,103 @@ he speaks speech rich in drink.
 </details>
 </details>
 
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/brAhmaNam/sarva-prastutiH/2/6/03_AgneyapuroDAshavidhiH/01_prajApatir_devebhyo_yajnAn.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रजा᳓पतिर् देवे᳓भ्यो यज्ञा᳓न् व्या᳓दिशत् ।
+प्रजा᳓पतिर् देवे᳓भ्यो यज्ञा᳓न् **व्या᳓दिशत्** ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Keith</summary>
+
+Prajapati assigned the sacrifices to the gods.
+</details>
+
+<details><summary>Eggeling</summary>
+
+1. Prajāpati assigned the sacrifices to the gods; the Aśvamedha he kept for himself.
+</details>
 
 <details><summary>Gemini 3.8 Flash</summary>
 
 Prajāpati assigned the sacrifices to the gods.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
 
-प्र॒जाप॑तिर् दे॒वेभ्यो॑ य॒ज्ञान् व्यादि॑शत् ।
+Prajāpati assigned the sacrifices to the gods.  
+He kept the horse sacrifice for himself.
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+<details><summary>मूलम्</summary>
 
-प्रजा᳓-पतिः । देवे᳓भ्यः । यज्ञा᳓न् । वि᳓ । आ । अदिशत् ।
+प्र॒जाप॑तिर्दे॒वेभ्यो॑ य॒ज्ञान्व्यादि॑शत् ।
+</details>
+
+<details><summary>मूलम् - श्रीधरादि</summary>
+
+प्प्रजा᳘पतिर्द्देवे᳘भ्यो यज्ञान्व्या᳘दिशत्॥
+</details>
+
+<details><summary>मूलम् - Weber</summary>
+
+प्रजा᳘पतिर्देवे᳘भ्यो यज्ञान्व्या᳘दिशत्॥
+</details>
+
+<details><summary>मूलम् - विस्वरम् (माध्यन्दिन-ब्राह्मणम्)</summary>
+
+**अथान्नहोमब्राह्मणम् ।**
+ 
+प्रजापतिर्देवेभ्यो यज्ञान् व्यादिशत् ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+प्र॒जाप॑ति॒रिति॑ प्र॒जा-प॒तिः॒ । दे॒वेभ्यः॑ । य॒ज्ञान् । व्यादि॑श॒दिति॑ वि-आदि॑शत् ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - माध्यन्दिन-ब्राह्मणम्)</summary>
+
+- प्रजा᳓-पतिः (*TS*-172/437, *RV*-5, *TB*-165/248, *TK*-30/46, *AV*-50/76, *SB-K*-529/769, *VS-M*-23/44, *VS-K*-13/42, *KS*-34/48, *MS*-190/297)
+- देवे᳓भ्यः (*TS*-101/1025, *RV*-60/1342, *TB*-58/582, *TK*-2/32, *AV*-40/707, *SB-K*-210/1945, *VS-M*-64/517, *VS-K*-59/350, *KS*-40/317, *MS*-138/1216)
+- यज्ञा᳓न् (*TS*-5/863, *RV*-1/448, *TB*-3/399, *TK*-0/21, *AV*-1/231, *SB-K*-8/1754, *VS-M*-0/223, *VS-K*-0/173, *KS*-2/171, *MS*-4/933)
+- वि (गतिर्गतौ पा॰ ८.१.७०, *TB*-45, *TK*-3, *AV*-1, *KS*-33, *MS*-130)
+- आ᳓ (*RV*-2810, *TS*-1105, *AV*-1040, *TB*-641, *TK*-36, *KS*-316, *MS*-1274)
+- अदिशत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TB*-2)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
 
+1प्रजापतिर्देवेभ्य इत्यादि ॥ यजनसाधनानि हवींषि यज्ञाः तान् देवेभ्यो विविधमादिश्य आज्यमात्मन्येवाधत्त आज्यव्यतिरिक्तमेव देवेभ्यो ददौ ।
+</details>
+
+<details><summary>भट्टभास्कर-टीका (ब्राह्मणम्)</summary>
+
 6 प्रजापतिर्देवेभ्य इत्यादि ॥  
-व्यादिशत् पृथक्पृथक् दत्तवान् ।
+व्यादिशत् पृथक्पृथक् दत्तवान् ।  
+1प्रजापपतिर्देवेभ्य इत्यादि ॥  
+पत्नी संयाजनान्तेऽहन्यग्निष्टोमे तु संस्थिते ।  
+प्रजापतिसमे गीतवीणागणकिभिर्नृपे ॥  
+अस्तंगते सहस्रांशौ वारुण्या त्वर्थनिर्मिताः ।  
+षट्त्रिंशतमथासन्दीस्तावन्तोऽध्वर्यवो वृताः ॥  
+अप्राकृताः स्रुवैर्दीर्घदण्डैः खदिरसम्भवैः ।  
+सर्वां तां रात्रिमन्नानि दशाज्यादीनि जुह्वति ॥  
+इदमिदानीं विदधाति ।  
+अश्वमेधव्यतिरिक्तान् यज्ञान् व्यादिश्य पृथक्पृथक् विभज्य अश्वमेधं आत्मन्येव स्थापितवान् ।
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
 
-एकादशानुवाकगतानामुज्जितिमन्त्राणां पाठं विधातुं प्रस्तौति — प्र॒जाप॑तिर्दे॒वेभ्यो॑ य॒ज्ञान्व्यादि॑शत् ।
+एकादशानुवाकगतानामुज्जितिमन्त्राणां पाठं विधातुं प्रस्तौति — प्र॒जाप॑तिर्दे॒वेभ्यो॑ य॒ज्ञान्व्यादि॑शत् ।  
+अथ चतुर्दशोऽनुवाकः ।  
+त्रयोदश उखाग्न्युपस्थानमन्त्रा व्याख्याताः ।  
+चतुर्दशेऽन्नहोमा उच्यन्ते ।  
+तानेतानन्नहोमान्विधत्ते—  
+प्र॒जाप॑तिर्दे॒वेभ्यो॑ य॒ज्ञान्व्यादिशत् ।
 </details>
 </details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 

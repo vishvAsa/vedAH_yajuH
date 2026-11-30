@@ -666,6 +666,7 @@ Kindled, O Agni, shine for me;
 </details>
 </details>
 
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/brAhmaNam/sarva-prastutiH/1/6_aiShTika-yAjamAnAdi/06_AhavanIyopasthAnAdimantrAH/14_sameddhA_te_agne.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समेद्धा᳓+++(=सन्दीपयिता)+++ ते अग्ने दीद्यासम् ।
@@ -685,7 +686,12 @@ kindling thee, O Agni, may I shine.
 
 <details><summary>पद-पाठः</summary>
 
-स॒मे॒द्धेति॑ सम्-ए॒द्धा । ते॒ । अ॒ग्ने॒ । दी॒द्या॒स॒म् । 
+स॒मे॒द्धेति॑ सम्-ए॒द्धा । ते॒ । अ॒ग्ने॒ । दी॒द्या॒स॒म् ।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+स॒मे॒द्धेति॑ स॒म् ऽर॒द्धा। ते॒। अग्ने। दास॒म्। ८।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -695,9 +701,26 @@ kindling thee, O Agni, may I shine.
 
 <details><summary>सायण-टीका</summary>
 
-हेऽग्नेऽनया समिधा प्रदीप्तस्त्वं मे मदर्थं दीदिहि दीप्यस्व। तव दीपयिताऽहमपि त्वत्प्रसादाद्दीप्तो भूयासम्।  
+हेऽग्नेऽनया समिधा प्रदीप्तस्त्वं मे मदर्थं दीदिहि दीप्यस्व। तव दीपयिताऽहमपि त्वत्प्रसादाद्दीप्तो भूयासम्।
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+[[दीघी|दीधी]] दीप्ति-देवनयोः ।  
+हे 'अग्ने, [["ते|'ते]] [[तद|तव]] [["समेखा|'समेद्धा]] सम्यक् दीपयिता ऽहं 'दीद्यासम् ।  
+त्वत्-प्रसादाद् अतिशयेन दीप्तो भूयासम् ॥८॥
+
+(२) इति तृतीये ऽध्याये द्वितीयो ऽनुवाकः ॥
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+अतिशयेन [[दीप्यख|दीप्यस्व]] ।  
+[[द्दे|हे]] श्री-भगवन् अग्ने, ते तव त्वत्-प्रसादात् समेद्धा सम्यग्-अभिवर्धमानो ऽहं दीद्यासम् ।  
+[[पुत्रपश्वन् नादिभिः|पुत्र-पश्व्-अन्नादिभिः]] सह ब्रह्म-तेजोभिः दीप्तो भवेयम् इति यजमानाशीः ॥ ८ ॥
 </details>
 </details>
+</div>
 
 _______
 <details><summary>सर्वा अवतारिकाः</summary>

@@ -241,7 +241,7 @@ title = "११ मृत्युञ्जयकल्पः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/1/11_chitrAdiyAjyApuronuvAkyAH">
-<details open><summary>विश्वास-प्रस्तुतिः - १२ ये ते</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ ये ते - ऋक्</summary>
 
 ये᳓ ते सरस्व ऊर्म᳓यो म᳓धुमन्तो घृतश्चु᳓तः ।  
 ते᳓षान्ते सुम्न᳓मीमहे ।

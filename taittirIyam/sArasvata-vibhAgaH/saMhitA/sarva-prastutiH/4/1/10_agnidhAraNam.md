@@ -2961,6 +2961,28 @@ between heaven and earth the gold disk shines; the wealth-giving gods have susta
 - द्रविणः-दाः᳓ (*TS*-7/9, *RV*-14/23, *TK*-1, *AV*-2/3, *SB-K*-2, *VS-M*-5, *VS-K*-5, *MS*-8/11)
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम् - 1/16 व्यत्यस्त-स्वराः)</summary>
+
+(Non-differing pada-s from the almost identical VS-M-12.2)
+
+- न᳓क्तोषा᳓सा
+- स᳓मनसा
+- वि᳓-रूपे
+- धाप᳓येते
+- शिशुम् → **शि᳓शुम्** (स्वर-लोपः, *TS*-6, *RV*-26, *AV*-1, *SB-M*-4, *SB-K*-4, *VS-M*-5)
+- ए᳓कम्
+- सम्-ईची᳓ (*TS*-3, *RV*-10/14, *SB-M*-1/5, *SB-K*-1/5, *VS-M*-2, *VS-K*-3)
+- द्या᳓वा-क्षा᳓मा
+- रुक्मः᳓
+- अन्तः᳓
+- वि᳓
+- भाति
+- देवाः᳓
+- अग्नि᳓म्
+- धारयन्
+- द्रविणः-दाः᳓ (*TS*-7/9, *RV*-14/23, *TK*-1, *AV*-2/3, *SB-K*-2, *VS-M*-5, *VS-K*-5)
+</details>
+
 <details><summary>उवट-टीका</summary>
 
 द्वाभ्यां परिगृह्णाति।  

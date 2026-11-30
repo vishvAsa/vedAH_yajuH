@@ -3984,6 +3984,14 @@ Desire entered the One in the beginning: It was the earliest seed, of thought th
 Über dieses kam am Anfang das Liebesverlangen, was des Denkens erster Same war. - Im Herzen forschend machten die Weisen durch Nachdenken das Band des Seins im Nichtsein ausfindig.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+controlling all, he sends forth the seasons.  
+Desire arose in the beginning upon that,  
+which was the first seed of mind;  
+sages seeking in their heart with wisdom
+</details>
+
 <details><summary>Grassmann</summary>
 
 Da regte sich zuerst in ihm Begierde, als sich des Geistes erster Same zeigte; Es fanden da das Band des Seins im Nichtsein die Weisen suchend mit des Herzens Einsicht.
@@ -7304,6 +7312,14 @@ unlengthened final in **b**, and VS. no with unlingualized nasal in
 **c**.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Bhaga, guide; O Bhaga, of true bounty;  
+O Bhaga, favor this prayer of ours, giving to us!  
+O Bhaga, propagate us with cattle, with horses;  
+O Bhaga, through men may we be rich in men!
+</details>
+
 <details><summary>Grassmann</summary>
 
 O Bhaga, Führer, Bhaga, wahrhaft reicher, begünst'ge, Bhaga, dieses Lied, uns spendend, O Bhaga, mach uns reich an Ross und Rindern, und lass, o Bhaga, uns an Helden reich sein.
@@ -8377,6 +8393,15 @@ RV. (with VS. and TB.) leaves the final of *téna* unlengthened at
 beginning of **b**; and RV. and VS. make the sense of **c** better by  
 reading *johavīti;* all the three have at the end of **a** the voc.  
 *devās.* ⌊Comm. to TB. makes *johavīmi = āhvayati!*⌋
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May Bhaga indeed be fortunate, O gods;  
+through him may we be fortunate!
+
+On you, that Bhaga, do I, one and all, repeatedly call:  
+O Bhaga, be our leader here!
 </details>
 
 <details><summary>Grassmann</summary>

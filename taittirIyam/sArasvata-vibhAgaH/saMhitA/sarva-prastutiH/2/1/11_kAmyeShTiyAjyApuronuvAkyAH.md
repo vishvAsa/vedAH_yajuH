@@ -197,6 +197,14 @@ The protection which ye.
 In contests we invoke Indra, swift to hear, The divine folk working good, freeing from distress, Agni, Mitra, Varuna, for gain, Bhaga, Sky and earth, the Maruts for welfare.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+the deliverer from distress, the well-acting divine race,  
+Agni, Mitra, Varuṇa, Bhaga for gain,  
+heaven and earth, the Maruts for well-being.  
+Having found a wide domain and much delight,
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 भरे॒ष्विन्द्रँ॑ सु॒हवँ॑ हवामहेऽँहो॒मुचँ॑ सु॒कृत॒न्दैव्य॒ञ्जन॑म् ।   

@@ -331,11 +331,12 @@ ________
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/2_somayAgArambhaH/12_uttara-vedI-saMskAraH/yatte.md">
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 य᳓त् ते᳓ ऽनाधृष्टन् ना᳓म यज्ञि᳓यन् +++(नभ इत्यादि)+++ ते᳓न त्वा᳓ ऽऽदधे ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -363,7 +364,7 @@ Whatsoever unapproached, holy name is thine, [1] therewith I take thee up.
 
 यत् तवानाधृष्टं केनाप्य् अतिरस्कृतं नाम यज्ञ-संबद्धं तेन नाम्ना व्यवहृत्य त्वाम् उत्तर-वेद्याम् आदधे।
 </details>
-
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -432,11 +433,12 @@ May Agni, named Nabhas, know (thee), Agni Angiras, thou who art in the second ea
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/2_somayAgArambhaH/12_uttara-vedI-saMskAraH/yatte.md">
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 य᳓त् ते᳓ ऽनाधृष्टन् ना᳓म यज्ञि᳓यन् +++(नभ इत्यादि)+++ ते᳓न त्वा᳓ ऽऽदधे ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -464,7 +466,7 @@ Whatsoever unapproached, holy name is thine, [1] therewith I take thee up.
 
 यत् तवानाधृष्टं केनाप्य् अतिरस्कृतं नाम यज्ञ-संबद्धं तेन नाम्ना व्यवहृत्य त्वाम् उत्तर-वेद्याम् आदधे।
 </details>
-
+</details>
 </div>  
 
 ________
@@ -514,11 +516,12 @@ May Agni, named Nabhas, know (thee), Agni Angiras, thou who art in the third ear
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/2_somayAgArambhaH/12_uttara-vedI-saMskAraH/yatte.md">
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 य᳓त् ते᳓ ऽनाधृष्टन् ना᳓म यज्ञि᳓यन् +++(नभ इत्यादि)+++ ते᳓न त्वा᳓ ऽऽदधे ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -546,7 +549,7 @@ Whatsoever unapproached, holy name is thine, [1] therewith I take thee up.
 
 यत् तवानाधृष्टं केनाप्य् अतिरस्कृतं नाम यज्ञ-संबद्धं तेन नाम्ना व्यवहृत्य त्वाम् उत्तर-वेद्याम् आदधे।
 </details>
-
+</details>
 </div>  
 
 ________
@@ -635,12 +638,13 @@ ________
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/08_saMvApAdiH/uru.md">
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उरु᳓ प्रथस्व ।  
 उरु᳓ ते यज्ञ᳓पतिᳶ प्रथताम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -672,7 +676,7 @@ Be extended wide, let the lord of the sacrifice be extended wide.
 
 प्रथस्व प्रसर। 
 </details>
-
+</details>
 </div>  
 
 ________
@@ -824,12 +828,18 @@ ________
 </details>
 </details>
 
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/05/59_indraghoShastvA_vasubhiH_purastAt.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-+++(स्तनयित्नुः)+++ इन्द्र-घोष᳓स् त्वा व᳓सुभिᳶ +++(सह)+++ पुर᳓स्तात् पातु ।
+इन्द्रघोष᳓स्त्वा व᳓सुभिः पुर᳓स्तात् पातु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Indra's shout guard thee in the front with Vasus.
+</details>
 
 <details><summary>Keith</summary>
 
@@ -838,12 +848,31 @@ May the cry of Indra guard thee in front with the Vasus;
 
 <details><summary>मूलम्</summary>
 
-इ॒न्द्र॒घो॒षस्त्वा॒ वसु॑भिᳶ पु॒रस्ता॑त्पातु ।
+इ॒न्द्र॒घो॒षस्त्वा॒ वसु॑भिः पु॒रस्ता॑त् पातु॒
 </details>
 
-<details><summary>पद-पाठः</summary>
+<details><summary>पदपाठः - दयानन्दादि</summary>
 
-इ॒न्द्र॒घो॒ष इती॑न्द्र-घो॒षः । त्वा॒ । वसु॑भि॒रिति॒ वसु॑-भिः॒ । पु॒रस्ता॑त् । पा॒तु॒ । 
+इ॒न्द्र॒घो॒ष इती॑न्द्रघो॒षः। त्वा॒ वसु॑भि॒रिति॒ वसु॑ऽभिः। पु॒रस्ता॑त्। पा॒तु॒।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+इ॒न्द्र॒घो॒ष इती॑न्द्र-घो॒षः । त्वा॒ । वसु॑भि॒रिति॒ वसु॑-भिः॒ । पु॒रस्ता॑त् । पा॒तु॒ ।
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+इन्द्र-घोषः।  
+घोष इति वाङ्-नामसु पठितम्।  
+इन्द्रस् त्वां वसुभिः सहितः पुरस्ताद् गोपायतु।
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+चतुर्णां यजुषाम् उत्तर-वेदिर् देवता।  
+इन्द्र इति शब्देन घुष्यते विस्पष्टं कथ्यते।  
+यो देवः सो ऽयम् इन्द्र-घोषः वसुभिः अष्ट-संख्याकैर् गण-देवैर् युक्तः सन् हे उत्तर-वेदे, त्वा त्वां पुरस्तात् पूर्वस्यां दिशि पातु रक्षतु।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -851,11 +880,12 @@ May the cry of Indra guard thee in front with the Vasus;
 इन्द्रस्य घोष इन्द्रघोषः स्तनयित्नुः स वसुभिस्सह त्वां पुरस्तात्पूर्वस्यां दिशि पातु रक्षतु । अनेन प्रोक्षणेन हे उत्तरवेदे त्वदीयं पूर्वभागं पातु ॥
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>सायण-टीका (तैत्तिरीया)</summary>
 
 इन्द्रघोषादि-नामका देवाः परिवृढास् तद्-अनुचरा वस्वादि-गणास् तैर् गणैः सहितास् ते देवाः पान्तु।
 </details>
 </details>
+</div>
 
 ________
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -940,12 +970,18 @@ ________
 </details>
 </details>
 
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/05/62_vishva_karmA_tvAdityair.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-+++(त्वष्टा)+++ विश्व᳓कर्मा त्वा ऽऽदित्यै᳓र्  +++(सह)+++  उत्तरतᳶ᳓ पातु ।
+विश्व᳓-कर्मा त्वादित्यै᳓र् उत्तरतः᳓ पातु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Omnific guard thee, leftward, with Âdityas.
+</details>
 
 <details><summary>Keith</summary>
 
@@ -954,12 +990,31 @@ may Viçvakarman guard thee on the left with the Adityas.
 
 <details><summary>मूलम्</summary>
 
-वि॒श्वक॑र्मा त्वाऽऽदि॒त्यैरु॑त्तर॒तᳶ पा॑तु ।
+वि॒श्वक॑र्मा त्वादि॒त्यैरु॑त्तर॒तः पा॑तु
 </details>
 
-<details><summary>पद-पाठः</summary>
+<details><summary>पदपाठः - दयानन्दादि</summary>
 
-वि॒श्वक॒र्मेति॑ वि॒श्व-क॒र्मा॒ । त्वा॒ । आ॒दि॒त्यैः । उ॒त्त॒र॒त इत्यु॑त्-त॒र॒तः । पा॒तु॒ । 
+वि॒श्वक॒र्मेति॑ वि॒श्वऽक॑र्मा। त्वा॒। आ॒दि॒त्यैः। उ॒त्त॒र॒तः। पा॒तु॒।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+वि॒श्वक॒र्मेति॑ वि॒श्व-क॒र्मा॒ । त्वा॒ । आ॒दि॒त्यैः । उ॒त्त॒र॒त इत्यु॑त्-त॒र॒तः । पा॒तु॒ ।
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+विश्व-कर्मा।  
+विश्व-कर्मेति निगद-व्याख्यातो मन्त्रः।
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+विश्व-कर्मा विश्वानि कर्माणि जगद्-उत्पत्त्य्-आदीनि यस्य स विश्व-कर्मा [[आदित्यैः|आदित्यैर्]] द्वादश-संख्यैर् गण-देवैः सहित उत्तरतः उत्तरस्यां दिशि त्वां पातु।  
+एकदा असुरा देवान् हन्तुम् आगतास् तदा देव-सेनाधिपतय इन्द्र-घोषादयश् चतसृषु दिक्षु तान् असुरान् अपाकुर्वन्।  
+तस्माद् एतैर् मन्त्रैर् दिक्-चतुष्टये रक्षा प्रार्थनीया।  
+तद् आह तित्तिरिः ‘असुरा वज्रम् उद्यम्य देवान् अभ्यायन्त तान् इन्द्र-घोषो वसुभिः पुरस्ताद् अपानुदत्’ इत्यादि।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -967,6 +1022,7 @@ may Viçvakarman guard thee on the left with the Adityas.
 विश्वानि कर्माण्यस्मिन्निति विश्वकर्मा त्वष्टा, लोकपालाधिकाराद्वैश्रवणो वा । 'बहुव्रीहौ विश्वं संज्ञायाम्' इति पूर्वपदान्तोदात्तत्वम् । स आदित्यैस्सह त्वामुत्तरतः पातु तवोत्तरभागं पातु । 'असुरा वज्रमुद्यत्य देवानभ्यायन्त' इत्यादि ब्राह्मणम् ॥
 </details>
 </details>
+</div>
 
 ## व्याघारादिकम्
 ________

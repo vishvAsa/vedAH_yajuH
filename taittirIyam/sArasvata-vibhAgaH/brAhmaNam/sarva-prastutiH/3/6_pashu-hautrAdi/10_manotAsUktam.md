@@ -289,6 +289,22 @@ _________
 त्रैष्टुभः सर्वोऽनुवाकः । हे अग्ने! त्वमेव प्रथमः मुख्यः मनोता मनसा ऊता प्रार्थिता रक्षिता वा देवैः मनसा प्रार्थिता अजा मनोता तदर्थिनां प्रथमः त्वं तद्वद्भिरभेद उपचर्यते । स त्वं अस्याः धियः कर्मणः होता साधु यष्टा अभवः भव, त्वच्छेषः अन्यैः भुज्यते हे दस्म! दंसयितः! तत्तत्कर्मकुशल! । किञ्च - हे वृषन्! कामानां वर्षितः! त्वमेव दुष्टरीतु दुःखेन तरितव्यं निर्वर्त्यं कर्म अकृणोः सीं सर्वतः साकल्येन, अवधारणे वा, त्वमेवाकृणोरिति । तरतेस्तुः, छान्दस ईडागमः । दुस्तरं वा जगत् त्वमेव यागद्वारेण करोषि । त्वं हि सहः बलं विश्वस्मै सहसे अभिभवित्रे बलाय सहध्यै अभिभवितुं यद्विश्वमभिभवति तस्याभिभावुकं बलं त्वमसि । तुमर्थे अध्यैप्रत्ययः । तस्मात् त्वमेव होता भवेति ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ दशमोऽनुवाकः ।  
+नवमे वपापुरोडाशस्विष्टकृतां याज्या उक्ताः ।  
+अथ दशमे मनोतासूक्तम् अभिधीयते ।  
+तत्र प्रथमामृचमाह - त्वं ह्य॑ग्ने प्र॑थ॒मो म॑नो॒ता ।  
+अ॒स्या धियः॑ अ॒भवो॑ द॒स्म हो॒ता ।  
+वृ॒षन्त् स नृप॑न्नकृणोर् दुष्ट॒रीतु॑ ।  
+स॒हो विश्वा॑स्मै॒ सह॑से॒ सह॑ध्यै, इति ।  
+त्वं मुख्यस्त्वं हि त्वमेव मनोता मनसोता रक्षिता सर्वैर्देवैः प्रार्थिता देवता ।  
+हे दस्म दंसयितः कर्मकुशल, अस्या धियः कर्मानुष्ठानविषयाया एतस्या अस्मद्बुद्धेरनुसारेण होता त्वमेवाभवः ।  
+हे वृषन् कामानां वर्षितस्त्वं सः त्वमेव दुष्टरीतु दुस्तरमिदं जगदकृणोर्यागद्वारेण करोषि ।  
+विश्वस्मै सहसे सर्वस्मादपि बलात्सहोऽधिकं बलं त्वमेवासीति शेषः ।  
+किमर्थं सहध्यै शत्रूनभिभवितुम् ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -402,25 +418,6 @@ Du, Agni, warst Erreger dieser Andacht, der erste Priester, o du wunderbarer; Du
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-अथ दशमोऽनुवाकः ।  
-नवमे वपापुरोडाशस्विष्टकृतां याज्या उक्ताः ।  
-अथ दशमे मनोतासूक्तम् अभिधीयते ।  
-तत्र प्रथमामृचमाह - त्वं ह्य॑ग्ने प्र॑थ॒मो म॑नो॒ता ।  
-अ॒स्या धियः॑ अ॒भवो॑ द॒स्म हो॒ता ।  
-वृ॒षन्त् स नृप॑न्नकृणोर् दुष्ट॒रीतु॑ ।  
-स॒हो विश्वा॑स्मै॒ सह॑से॒ सह॑ध्यै, इति ।  
-त्वं मुख्यस्त्वं हि त्वमेव मनोता मनसोता रक्षिता सर्वैर्देवैः प्रार्थिता देवता ।  
-हे दस्म दंसयितः कर्मकुशल, अस्या धियः कर्मानुष्ठानविषयाया एतस्या अस्मद्बुद्धेरनुसारेण होता त्वमेवाभवः ।  
-हे वृषन् कामानां वर्षितस्त्वं सः त्वमेव दुष्टरीतु दुस्तरमिदं जगदकृणोर्यागद्वारेण करोषि ।  
-विश्वस्मै सहसे सर्वस्मादपि बलात्सहोऽधिकं बलं त्वमेवासीति शेषः ।  
-किमर्थं सहध्यै शत्रूनभिभवितुम् ।
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -768,6 +765,18 @@ _________
 - **[277_11]** Brl रायो᳓; D रये
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ द्वितीयामृचमाह - अधा होता न्य॑सीदो यजी॑यान् ।  
+इ॒ळस्प॒दे इ॒षय॒न्निळ्यो॒ सन् ।  
+तं त्वा॒ नरो॑ प्र॒थ॒मं दे॑वयन्तः॑ ।  
+म॒हो राये चि॒ितय॑न्तो अ॑नु॒ग्मन्, इति ।  
+अधेत्यानन्तर्यार्थः ।  
+हेऽग्ने त्वमेवेषयन्निषमन्नं सर्वस्य कुर्वनीयः स्तुत्यः सन् यजीयान्यष्टृतमो होता भूत्वेडस्पदेऽन्नस्य प्रापके यागस्थाने न्यसीदो नियमेनोपविष्टवानसि ।  
+नरो मनुष्या ऋत्विग्यजमाना देवयन्तो देवानिच्छन्तो महो राये महते धनाय चितयन्तश्चिन्तयमानाः प्रथमं मुख्यं तं त्वामनुग्मन्ननु गताः सेवन्त इत्यर्थः ।  
+अथ तृतीयामृचमाह - व्रा॒तेन॒ यन्तं॑ बहुभि॑र्वस॒व्यैः ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -884,51 +893,301 @@ Dann setztest du am Andachtsort dich nieder, als bester Opfrer, preisenswerth, e
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-अथ द्वितीयामृचमाह - अधा होता न्य॑सीदो यजी॑यान् ।  
-इ॒ळस्प॒दे इ॒षय॒न्निळ्यो॒ सन् ।  
-तं त्वा॒ नरो॑ प्र॒थ॒मं दे॑वयन्तः॑ ।  
-म॒हो राये चि॒ितय॑न्तो अ॑नु॒ग्मन्, इति ।  
-अधेत्यानन्तर्यार्थः ।  
-हेऽग्ने त्वमेवेषयन्निषमन्नं सर्वस्य कुर्वनीयः स्तुत्यः सन् यजीयान्यष्टृतमो होता भूत्वेडस्पदेऽन्नस्य प्रापके यागस्थाने न्यसीदो नियमेनोपविष्टवानसि ।  
-नरो मनुष्या ऋत्विग्यजमाना देवयन्तो देवानिच्छन्तो महो राये महते धनाय चितयन्तश्चिन्तयमानाः प्रथमं मुख्यं तं त्वामनुग्मन्ननु गताः सेवन्त इत्यर्थः ।  
-अथ तृतीयामृचमाह - व्रा॒तेन॒ यन्तं॑ बहुभि॑र्वस॒व्यैः ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 वृते᳓व य᳓न्तम्बहु᳓भिर्वसव्यैः᳙ ।   
 त्वे᳓ रयि᳓ञ्जागृवाँ᳓सो अ᳓नुग्मन्न् ॥22॥  
 रु᳓शन्तमग्नि᳓न्दर्शत᳓म्बृह᳓न्तम् ।   
-वपा᳓वन्तव्ँ विश्व᳓हा दीदिवाँ᳓सम् ।   
+वपा᳓वन्तव्ँ विश्व᳓हा दीदिवाँ᳓सम् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/001/03_vRteva_yantaM.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-<details><summary>Gemini 3.8 Flash</summary>
-
-paying attention \[to you\] for great wealth.  
-As if encompassed by many treasures,  
-the vigilant followed the wealth in you.
-
-Agni, bright, visible, vast,
+- देवता - अग्निः
+- ऋषिः - भरद्वाजो बार्हस्पत्यः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Thomson & Solcum</summary>
+
+वृते᳓व य᳓न्तम् बहु᳓भिर् वसव्यइ᳙स्  
+तुवे᳓ रयिं᳓ जागृवां᳓सो अ᳓नु ग्मन्  
+रु᳓शन्तम् अग्निं᳓ दर्शत᳓म् बृह᳓न्तं  
+वपा᳓वन्तं विश्व᳓हा दीदिवां᳓सम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+bahúbhiḥ ← bahú- (nominal stem)  
+{case:INS, gender:N, number:PL}
+
+iva ← iva (invariable)  
+{}
+
+vasavyaìḥ ← vasavyà- (nominal stem)  
+{case:INS, gender:N, number:PL}
+
+vr̥tā́ ← vŕ̥t- (nominal stem)  
+{case:INS, gender:F, number:SG}
+
+yántam ← √i- 1 (root)  
+{case:ACC, gender:M, number:SG, tense:PRS, voice:ACT}
+
+ánu ← ánu (invariable)  
+{}
+
+gman ← √gam- (root)  
+{number:PL, person:3, mood:INJ, tense:AOR, voice:ACT}
+
+jāgr̥vā́ṁsaḥ ← √gr̥- (root)  
+{case:NOM, gender:M, number:PL, tense:PRF, voice:ACT}
+
+rayím ← rayí- ~ rāy- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+tvé ← tvám (pronoun)  
+{case:LOC, number:SG}
+
+agním ← agní- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+br̥hántam ← br̥hánt- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+darśatám ← darśatá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+rúśantam ← rúśant- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+dīdivā́ṁsam ← √dī- 1 (root)  
+{case:ACC, gender:M, number:SG, tense:PRF, voice:ACT}
+
+vapā́vantam ← vapā́vant- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+viśváhā ← viśváhā (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+वृ॒तेव॒ यन्तं॑ ब॒हुभि॑र्वस॒व्यै॒३॒॑स्त्वे र॒यिं जा॑गृ॒वांसो॒ अनु॑ ग्मन् ।  
+रुश॑न्तम॒ग्निं द॑र्श॒तं बृ॒हन्तं॑ व॒पाव॑न्तं वि॒श्वहा॑ दीदि॒वांस॑म् ॥
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+वृते᳓व य᳓न्तं बहु᳓भिर् व᳓सव्यै᳙स् त्वे᳓ रयिं᳓ जागृवाँ᳓सो अ᳓नुग्मन्  
+रु᳓शन्तम् अग्निं᳓ दर्शतं᳓ बृह᳓न्तँ वपा᳓वन्तँ विश्व᳓हा दीदिवाँ᳓सम्
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+वृते᳓व य᳓न्तं बहु᳓भिर्वसव्यै᳙स्त्वे᳓ रयिं᳓ जागृवाँ᳓सो अ᳓नुग्मन्।  
+रू᳓शन्तमग्निं᳓ दर्शतं᳓ बृह᳓न्तं वपा᳓वन्तं विश्व᳓हा दीदिवाँ᳓सम्
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 वृ॒तेव॒ यन्त॑म्ब॒हुभि॑र्वस॒व्यैः॑ ।   
 त्वे र॒यिञ्जा॑गृ॒वाँसो॒ अनु॑ग्मन्न् ॥22॥  
 रुश॑न्तम॒ग्निन्द॑र्श॒तम्बृ॒हन्त॑म् ।   
-व॒पाव॑न्तव्ँ वि॒श्वहा॑ दीदि॒वाँस॑म् ।   
+व॒पाव॑न्तव्ँ वि॒श्वहा॑ दीदि॒वाँस॑म् ।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+<details><summary>पद-पाठः</summary>
+
+वृ॒ताऽइ॑व । यन्त॑म् । ब॒हुऽभिः॑ । व॒स॒व्यैः॑ । त्वे इति॑ । र॒यिम् । जा॒गृ॒ऽवांसः॑ । अनु॑ । ग्म॒न् ।  
+रुश॑न्तम् । अ॒ग्निम् । द॒र्श॒तम् । बृ॒हन्त॑म् । व॒पाऽव॑न्तम् । वि॒श्वहा॑ । दी॒दि॒ऽवांस॑म् ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-6.1.3)
+
+- वृता᳓ (*RV*-1)
+- इव (अनुदात्तम्, पा॰ ८.१.१८, *RV*-1, *TS*-205)
+- य᳓न्तम्
+- बहु᳓भिः
+- वसव्यैः᳙
+- त्वे᳓ (*MS*-6/301, *TS*-8/261, *RV*-72/980, *TB*-7/122, *TK*-0/14, *AV*-10/458, *SB-M*-8/270, *SB-K*-15/273, *VS-M*-5/167, *VS-K*-5/142)
+- रयि᳓म्
+- जागृ-वां᳓सः
+- अ᳓नु
+- ग्मन्
+- रु᳓शन्तम्
+- अग्नि᳓म्
+- दर्शत᳓म्
+- बृह᳓न्तम्
+- वपा᳓वन्तम्
+- विश्व᳓-हा
+- दीदि-वां᳓सम्
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
 वृत् । ए᳓व । य᳓न्तम् । बहु᳓भिः । वसव्यैः᳙ । त्वे᳓ । रयि᳓म् । जागृ-वां᳓सः । अ᳓नुग्मन्न् । रु᳓शन्तम् । अग्नि᳓म् । दर्शत᳓म् । बृह᳓न्तम् । वपा᳓वन्तम् । विश्व᳓-हा । दीदि-वां᳓सम् ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम् - 1/16 व्यत्यस्त-स्वराः)</summary>
+
+(Non-differing pada-s from the almost identical RV-6.1.3)
+
+- वृत् (*TS*-5, *RV*-3, *TB*-1, *AV*-1, *SB-M*-23, *SB-K*-24)
+- ए᳓व (*TS*-2, *RV*-31, *TB*-27, *AV*-1, *SB-M*-29, *SB-K*-271, *VS-M*-2, *VS-K*-1)
+- य᳓न्तम्
+- बहु᳓भिः
+- व᳓सव्यैः᳙ → **वसव्यैः᳙** (अनेकोदात्त-दोषः पा॰ ६.१.१५८, *TS*-1, *RV*-3, *TB*-1, *AV*-1)
+- त्वे᳓ (*TS*-8/261, *RV*-72/980, *TB*-7/122, *TK*-0/14, *AV*-10/458, *SB-M*-8/270, *SB-K*-15/273, *VS-M*-5/166, *VS-K*-5/134)
+- रयि᳓म्
+- जागृ-वां᳓सः
+- अ᳓नु-ग्मन् (*TB*-1)
+- रु᳓शन्तम्
+- अग्नि᳓म्
+- दर्शत᳓म्
+- बृह᳓न्तम्
+- वपा᳓वन्तम्
+- विश्व᳓-हा
+- दीदि-वां᳓सम्
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *vṛteva* ← *vṛtā* ← *vṛt*
+- \[noun\], instrumental, singular, feminine
+
+_________
+
+- *vṛteva* ← *iva*
+- \[adverb\]
+- “like; as it were; somehow; just so.”
+
+_________
+
+- *yantam* ← *i*
+- \[verb noun\], accusative, singular
+- “go; travel; enter (a state); return; walk; continue; reach; ask.”
+
+_________
+
+- *bahubhir* ← *bahubhiḥ* ← *bahu*
+- \[noun\], instrumental, plural, neuter
+- “many; much(a); bahu \[word\]; abundant; long; large; abounding
+    in(p); perennial.”
+
+_________
+
+- *vasavyais* ← *vasavyaiḥ* ← *vasavya*
+- \[noun\], instrumental, plural, neuter
+- “wealth; wealth.”
+
+_________
+
+- *tve* ← *tvad*
+- \[noun\], locative, singular
+- “you.”
+
+_________
+
+- *rayiṃ* ← *rayim* ← *rayi*
+- \[noun\], accusative, singular, masculine
+- “wealth; property.”
+
+_________
+
+- *jāgṛvāṃso* ← *jāgṛvāṃsaḥ* ← *jāgṛ*
+- \[verb noun\], nominative, plural
+- “wake; watch; awaken; wake up; oversee.”
+
+_________
+
+- *anu*
+- \[adverb\]
+- “subsequently; behind; along; towards; because.”
+
+_________
+
+- *gman* ← *gam*
+- \[verb\], plural, Aorist inj. (proh.)
+- “go; situate; enter (a state); travel; disappear; \[in\]; elapse;
+    leave; reach; vanish; love; walk; approach; issue; hop on; gasify;
+    get; come; die; drain; spread; transform; happen; discharge; ride;
+    to be located; run; detect; refer; go; shall; drive.”
+
+_________
+
+- *ruśantam* ← *ruśat*
+- \[noun\], accusative, singular, masculine
+- “white; bright; bright.”
+
+_________
+
+- *agniṃ* ← *agnim* ← *agni*
+- \[noun\], accusative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *darśatam* ← *darśata*
+- \[noun\], accusative, singular, masculine
+- “beautiful; visible; beautiful.”
+
+_________
+
+- *bṛhantaṃ* ← *bṛhantam* ← *bṛhat*
+- \[noun\], accusative, singular, masculine
+- “large; great; loud; high; much(a); exalted; abundant; intensive;
+    strong; huge.”
+
+_________
+
+- *vapāvantaṃ* ← *vapāvantam* ← *vapāvat*
+- \[noun\], accusative, singular, masculine
+
+_________
+
+- *viśvahā*
+- \[adverb\]
+
+_________
+
+- *dīdivāṃsam* ← *dīdī*
+- \[verb noun\], accusative, singular
+- “shine; glitter.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+वृतेव- सन्मार्गेण। बहुभिः- बह्वीभिः। वसव्यैः- सम्पद्भिः। यन्तम्- गच्छन्तम्। रुशन्तम्-  दीप्तिमन्तम्। दर्शतम्- दर्शनीयम्। बृहन्तम्- महान्तम्। वपावन्तम्- बीजसन्तानयुक्तम्। वप् २    बीजसन्ताने। विश्वहा- सर्वकालेषु। दीदिवांसम्- दीप्यन्तम्। त्वे- त्वयि। रयिम्- दानयोग्यधनम्।  जागृवांसः- जागरणशीलाः। अनु ग्मन्- अन्वगच्छन्॥३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**वृतेव** मार्गेण । इवेति संप्रत्यर्थे । लोकद्वयमध्यगतेन मार्गेण बहुभिः अनेकैः **वसव्यैः** वसुभिः ॥ स्वार्थिकस्तद्धितप्रत्ययः । यजमानानां निवासयोग्यैर्वा सार्धं यन्तं गच्छन्तं त्वाम् अनु **ग्मन्** अनुगच्छन्ति । संभजन्ते यजमानाः । कीदृशास्ते । **त्वे** त्वयि देवे **रयिं** धनं **जागृवांसः** प्रयच्छन्त इत्यर्थः । कीदृशं त्वामित्युच्यते । रुशन्तं दीप्तवर्णम् अग्निम् अङ्गनादिगुणविशिष्टं दर्शतं दर्शनीयं **बृहन्तं** महान्तं **वपावन्तं** **विश्वहा** सर्वेषु कालेषु दीदिवांसं दीप्यमानम् ॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[277_12]** D अन्वग्मन्
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -951,7 +1210,123 @@ Agni, bright, visible, vast,
 वपावन्तं वपाभिर्हविर्भिर्युक्तम् ।  
 विश्वहा सर्वेष्वहःसु दीदिवांसं दीप्यमानम् ।
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Those who are assiduous in (worshipping) you for riches follow you, going with many **Vasus** by the path (of the firmament); you, the radiant **Agni**, of goodly aspect, mighty, fed with burnt-offerings, and blazing every day.”
 </details>
+
+<details><summary>Jamison Brereton</summary>
+
+The wakeful ones have followed (you) when you come with many goods  as if with a troop, (and they follow) the wealth nearby you—  
+gleaming Agni, lovely to see, lofty, who receives the omentum (of the  sacrificial beast as offering), shining through all the days.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+The first hemistich of this vs. presents some difficulties. One of the problems is that the acc. yántam in the first pāda most naturally invites Agni as referent, since the main verb of the clause, ánu gman, is the same as in 2cd, where Agni was definitely the acc. complement. But in pāda b Agni is represented by a loc. tvé and there is a different acc. rayím. One solution has been to construe rayím loosely (or not so loosely) with the pf. part. jāgṛvā́ṃsaḥ, leaving yántam in pāda a as the only acc. with ánu gman. This is the solution Oldenberg favors (ZDMG 55.271-72 = KlSch 730- 31: “bei dir Reichtum erwachend”), but √gṛ ‘be awake’ does not otherwise take an acc. Both Geldner and Renou supply a parenthetical non-finite verb more or less dependent on jāgṛvā́ṃsaḥ to govern ‘wealth’: “das sie bei dir Reichtum (erwartend) gewacht haben” and “… vigilants, (pour atteindre) en toi la richesse.” Since I prefer not to supply anything I don’t have to, I’ve tried another tack -- making yántam (with Agni as referent) and rayím conjoined goals of ánu gman. In other words, the wakeful men (presumably the priests alert at the sacrifice) pursue both Agni as he comes with goods and the goods themselves that are nearby him after he has deposited them on the ritual ground. I don’t, however, find this very satisfactory -- though I don’t find the other possibilities satisfying either (and I simply don’t understand Ludwig’s interpr., as reported by Oldenberg, 271-72 = 730-31). Somewhat in favor of my interpr. is Renou’s comment that tvé rayím … ánu gman is a “variation inorganique” (whatever he means by that adj.) of tvā .. rāyé … ánu gman. I would rephrase it slightly to say that my “they follow you and wealth”(3ab) is a variant (inorganic or not) of “they follow you for wealth” (2cd).
+
+In any case, the string of accusatives in cd all clearly refer to Agni, and we are back on firm ground.
+</details>
+
+<details><summary>Griffith</summary>
+
+In thee, still watching, they have followed riches, who goest with much wealth as with an army,  
+     The radiant Agni, lofty, fair to look on, worshipped with marrow, evermore resplendent.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Following you who go with many treasures as if surrounded [by them], the watchful followed the wealth in you:  
+Agni, gleaming, lovely to look upon, lofty, rich in omentum, shining everywhere.
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+As toward a chosen leader going with many riches, waking they followed after wealth in you,  
+Agni shining, lovely to look at, tall, possessing fat, shining every day.
+</details>
+
+<details><summary>Geldner</summary>
+
+Ihm, der mit vielen Schätzen wie ein Häuptling mit seinem Gefolge auszog, sind sie nachgegangen, da sie bei dir Reichtum erwartend gewacht haben, dem hellen Agni, dem gerngesehenen, hohen, der mit einer Netzhaut versehen allezeit leuchtet.
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+paying attention \[to you\] for great wealth.  
+As if encompassed by many treasures,  
+the vigilant followed the wealth in you.
+
+Agni, bright, visible, vast,
+</details>
+
+<details><summary>Grassmann</summary>
+
+Die, welche Gaben brachten, flehn den Gott an, der wie umschart von vielen Gütern herkommt, Den lichten, grossen, sehenswerthen Agni, den fettumhüllten, welcher stetig leuchtet.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+За (тобою,) движущимся словно с войском, в сопровождении  
+огромных богатств,  
+Последовали они, бдительные в отношении богатства (, которое) в тебе,  
+За сверкающим Агни, приятным на вид, высоким,  
+Покрытым пленкой (жира?), все дни сияющим.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- भरद्वाजो बार्हस्पत्यः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर विद्वान् जन क्या जानें, इस विषय को कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे विद्वन् ! (जागृवांसः) विद्या से जागृत विद्वान् जन जिसको (बहुभिः) बहुत (वसव्यैः) पृथिवी आदिकों में हुए पदार्थों के साथ (वृतेव) वर्त्तमान होते हैं, जिसमें उस मार्ग से (यन्तम्) जाते (रुशन्तम्) हिंसा करते (दर्शतम्) देखनेवाले वा देखने योग्य (बृहन्तम्) बड़े (वपावन्तम्) बहुत कार्य्यों के संस्कार जमाने के अधिकरण विद्यमान जिसमें उस (विश्वहा) सब दिनों वा सब दिनों की (दीदिवांसम्) प्रकाशमान वा प्रकाश करते हुए (अग्निम्) अग्नि के सदृश विद्यादिरूप के (अनु ग्मन्) पीछे चलते हैं और जो (त्वे) आप में (रयिम्) धन को धारण करे, उसको आप पश्चात् जानिये ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो निरन्तर सर्वत्र चलते हुए सब के प्रकाशक और सम्पूर्ण पदार्थों में व्यापक और पदार्थों के जलानेवाले बिजुली आदि स्वरूप अग्नि को जानकर कार्य्यों में उपयुक्त करते हैं, वे अत्यन्त लक्ष्मी को प्राप्त होते हैं ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे विद्वन् ! जागृवांसो विद्वांसो यं बहुभिर्वसव्यैः सह वृतेव यन्तं रुशन्तं दर्शतं बृहन्तं वपावन्तं विश्वहा दीदिवांसमग्निमनु ग्मन् यस्त्वे रयिं दधाति तं त्वमनुविद्धि ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनर्विद्वांसः किं जानीयुरित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वृतेव) वर्त्तन्ते यस्मिँस्तेन मार्गेण (यन्तम्) गच्छतम् (बहुभिः) (वसव्यैः) वसुषु पृथिव्यादिषु भवैः पदार्थैः (त्वे) त्वयि (रयिम्) धनम् (जागृवांसः) जागरूकाः (अनु) (ग्मन्) अनुगच्छन्ति (रुशन्तम्) हिंसन्तम् (अग्निम्) विद्यादिरूपम् (दर्शतम्) दर्शकं द्रष्टव्यं वा (बृहन्तम्) महान्तम् (वपावन्तम्) बहूनि वपनाधिकरणानि विद्यन्ते यस्मिँस्तम् (विश्वहा) सर्वाणि दिनानि (दीदिवांसम्) प्रकाशमानं प्रकाशयन्तं वा ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  ये सततं सर्वत्र गच्छन्तं सर्वस्य प्रकाशकं सर्वेषु पदार्थेषु व्यापकं विच्छेदकं विद्युदादिस्वरूपं पावकं विदित्वा कार्य्येष्वनुनयन्ति ते पुष्कलां श्रियं लभन्ते ॥३॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  निरंतर सर्वत्र चलायमान, सर्वांचा प्रकाशक, संपूर्ण पदार्थांमध्ये व्यापक व पदार्थाचे दहन करणाऱ्या विद्युतरूपी अग्नीला जाणून जे कार्यात त्याचा उपयोग करतात ते अत्यंत श्रीमंत होतात. ॥ ३ ॥
+</details>
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1201,6 +1576,19 @@ _________
 - **[277_15]** Ch सन्मृष्टौ
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ चतुर्थीमृचमाह - प॒दं दे॒वस्य॒ नम॑सा वि॒यन्त॑ः ।  
+श्रव॑स्यवः श्रव॑ आपन्नमृ॑क्तम् ।  
+ना॒मानि॒ चिद् द॑धिरे य॒ज्ञिया॑णि ।  
+भ॒द्रायां॑ ते रणयन्त संदृष्टौ, इति ।  
+देवस्य तव पदं नमसा नमस्कारेण वियन्तो विशेषेण प्रामुवन्तः श्रवस्यवः श्रवोऽन्नं यशो वा तदिच्छन्तो यजमानाः श्रव आपन्न प्रातवन्तः ।  
+कीदृश श्रवोऽमृक्तममृदितमविनश्वरमित्यर्थः ।  
+यज्ञियानि यज्ञार्हाणि त्वदीयानि नामानि चिदधिरे यजमाना धारयन्ति ।  
+ते यजमानास्ते तव भद्रायां कल्याण्यां संदृष्टावनुग्रहदृष्टौ रणयन्त रमन्ते ।  
+किमु वक्तव्यमनुष्ठातारो रमन्त इत्यभिप्रायः ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -1310,22 +1698,6 @@ Mit Ehrfurcht eilend zu des Gottes Stätte, erlangten sichern Schatz die Schatzb
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-अथ चतुर्थीमृचमाह - प॒दं दे॒वस्य॒ नम॑सा वि॒यन्त॑ः ।  
-श्रव॑स्यवः श्रव॑ आपन्नमृ॑क्तम् ।  
-ना॒मानि॒ चिद् द॑धिरे य॒ज्ञिया॑णि ।  
-भ॒द्रायां॑ ते रणयन्त संदृष्टौ, इति ।  
-देवस्य तव पदं नमसा नमस्कारेण वियन्तो विशेषेण प्रामुवन्तः श्रवस्यवः श्रवोऽन्नं यशो वा तदिच्छन्तो यजमानाः श्रव आपन्न प्रातवन्तः ।  
-कीदृश श्रवोऽमृक्तममृदितमविनश्वरमित्यर्थः ।  
-यज्ञियानि यज्ञार्हाणि त्वदीयानि नामानि चिदधिरे यजमाना धारयन्ति ।  
-ते यजमानास्ते तव भद्रायां कल्याण्यां संदृष्टावनुग्रहदृष्टौ रणयन्त रमन्ते ।  
-किमु वक्तव्यमनुष्ठातारो रमन्त इत्यभिप्रायः ।
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1617,6 +1989,18 @@ _________
 - **[277_17]** Ch त्वाँ.
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ पञ्चमीमृचमाह त्वां व॑र्धन्ति क्षितयः पृथिव्याम् ।  
+वराय उ॒भय॑सो जना॑नाम् ।  
+त्वं त्राता तरणे चेत्योऽभूः ।  
+पिता माता सदमिन्मानु॑षाणाम् ( २ ) , इति ।  
+पृथिव्यां भूमौ क्षितयो निवसन्तो यजमानास्त्वां वर्धन्ति स्तुतिभिः विभिर्वा त्वां परितोषयन्ति ।  
+जनानां सर्वेषां त्वमुभयासो रायस्त्वमेव द्विविधानि धनानि दिव्यानि पार्थिवानि च तत्संपादक इत्यर्थः ।  
+हे तरणे दुरितानां तरणकुशल त्वं त्राता त्वमेवास्माकं रक्षिता चेत्यः सर्वदाऽस्माभिः स्मर्तव्योऽभूभर्वसि ।  
+तथा मानुषाणां सर्वेषां सदमित्सर्वदैव पिता माता तदुभयसदृशः पालकस्त्वमेवासि  ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -1720,21 +2104,6 @@ Dich laben alle Völker auf der Erde, dich Lied und Opfer, die die Menschen sche
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-अथ पञ्चमीमृचमाह त्वां व॑र्धन्ति क्षितयः पृथिव्याम् ।  
-वराय उ॒भय॑सो जना॑नाम् ।  
-त्वं त्राता तरणे चेत्योऽभूः ।  
-पिता माता सदमिन्मानु॑षाणाम् ( २ ) , इति ।  
-पृथिव्यां भूमौ क्षितयो निवसन्तो यजमानास्त्वां वर्धन्ति स्तुतिभिः विभिर्वा त्वां परितोषयन्ति ।  
-जनानां सर्वेषां त्वमुभयासो रायस्त्वमेव द्विविधानि धनानि दिव्यानि पार्थिवानि च तत्संपादक इत्यर्थः ।  
-हे तरणे दुरितानां तरणकुशल त्वं त्राता त्वमेवास्माकं रक्षिता चेत्यः सर्वदाऽस्माभिः स्मर्तव्योऽभूभर्वसि ।  
-तथा मानुषाणां सर्वेषां सदमित्सर्वदैव पिता माता तदुभयसदृशः पालकस्त्वमेवासि  ॥
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2019,6 +2388,16 @@ _________
 - **[277_20]** Ch मदेम.
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ षष्ठीमृचमाह स पर्येण्यः सप्रियो विक्ष्वग्निः ।  
+होता॑ मन्द्रो निर्षसादा यजीयान् ।  
+तं त्वा॑ व॒यं दम जा दी॑दि॒वास॑म् ।  
+उप॑नु॒ बाधा॒ नम॑सा सदेम , इति ।  
+योऽग्निः स पर्येण्यः परितो मन्तव्यः स एवाग्निर्विक्ष प्रजासु सर्वासु प्रियः तथा होता देवानामाहाता मन्द्रो हर्षहेतुर्यजीयान्यष्टृतमः सन्निषसाद नियमेनोपविवेश ।  
+दमे यज्ञगृहे दीदिवांसं दीप्यमानमुपजूपज्ञातं सुप्रसिद्धं तं त्वा तादृशमग्निं त्वां वाधः संसारेण बाध्यमाना वयं नमसा नमस्कारेणाऽऽसदेम भजामहे  ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -2136,19 +2515,6 @@ Der flehenswerthe, liebe Agni setzte sich in die Häuser hold als bester Opfrer;
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-अथ षष्ठीमृचमाह स पर्येण्यः सप्रियो विक्ष्वग्निः ।  
-होता॑ मन्द्रो निर्षसादा यजीयान् ।  
-तं त्वा॑ व॒यं दम जा दी॑दि॒वास॑म् ।  
-उप॑नु॒ बाधा॒ नम॑सा सदेम , इति ।  
-योऽग्निः स पर्येण्यः परितो मन्तव्यः स एवाग्निर्विक्ष प्रजासु सर्वासु प्रियः तथा होता देवानामाहाता मन्द्रो हर्षहेतुर्यजीयान्यष्टृतमः सन्निषसाद नियमेनोपविवेश ।  
-दमे यज्ञगृहे दीदिवांसं दीप्यमानमुपजूपज्ञातं सुप्रसिद्धं तं त्वा तादृशमग्निं त्वां वाधः संसारेण बाध्यमाना वयं नमसा नमस्कारेणाऽऽसदेम भजामहे  ॥
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2423,6 +2789,16 @@ _________
 7तं त्वा वयमिति ॥ हे अग्ने! तादृशं त्वां नव्यं स्तुत्यं नवं वा वयं सुधियः शोभनप्रज्ञाः शोभनकर्माणो वा सुम्नायवः सुखमिच्छन्तः तदर्थं देवान् प्राप्तुमिच्छन्तः ईमहे याचामहे भजामहे वा । त्वं खलु दीद्यानः विशः मनुष्यान् अनयः नयसि प्रापयसि दिवः द्युलोकान् इष्टान् । छान्दसो लङ् । हे अग्ने! अङ्गनादिगुण रोचनेन दीप्त्या इत्थंभूतः ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ सप्तमी मृचमाह तं त्वा॑ व॒यः सु॒धियो॒ नव्य॑मग्ने ।  
+सुम्ना- यवं ईमहे देवयन्तः ।  
+त्वं विशो॑ अनयोः तृतीयकाण्डेदीद्या॑नः ।  
+दि॒वो अ॑ग्ने बृह॒ता रो॑च॒नेन॑ इति ।  
+एष सुधियः शोभनबुद्धियुक्ताः सुम्नायवः सुखमिच्छन्तो देवयन्तो देवानिच्छन्तो वयं नव्यं सर्वदा नूतनं तं त्वा तादृशमानं त्वामीमहे प्रामुमो भजाम इत्यर्थः ।  
+हेने बृहता रोचनेन महता प्रकाशेन दीद्यानः प्रकाशमानस्त्वं विशः सर्वाः प्रजा दिवो द्योतमानान्स्वर्गादिलोकांश्चानयो नयसि प्रापयसि  ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -2543,51 +2919,215 @@ Drum kommen wir zu dir voll Andacht, Agni, dem neu erzeugten, fromm und gotterge
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-अथ सप्तमी मृचमाह तं त्वा॑ व॒यः सु॒धियो॒ नव्य॑मग्ने ।  
-सुम्ना- यवं ईमहे देवयन्तः ।  
-त्वं विशो॑ अनयोः तृतीयकाण्डेदीद्या॑नः ।  
-दि॒वो अ॑ग्ने बृह॒ता रो॑च॒नेन॑ इति ।  
-एष सुधियः शोभनबुद्धियुक्ताः सुम्नायवः सुखमिच्छन्तो देवयन्तो देवानिच्छन्तो वयं नव्यं सर्वदा नूतनं तं त्वा तादृशमानं त्वामीमहे प्रामुमो भजाम इत्यर्थः ।  
-हेने बृहता रोचनेन महता प्रकाशेन दीद्यानः प्रकाशमानस्त्वं विशः सर्वाः प्रजा दिवो द्योतमानान्स्वर्गादिलोकांश्चानयो नयसि प्रापयसि  ॥
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 विशा᳓ङ्कविव्ँ᳓ विश्प᳓तिँ श᳓श्वतीनाम् ।   
 नितो᳓शनव्ँ वृषभ᳓ञ्चर्षणीना᳓म् ॥24॥  
 प्रे᳓तीषणि मिष᳓यन्तम्पावक᳓म् ।   
-रा᳓जन्तमग्निय्ँ᳓यजतँ᳓ रयीणा᳓म् ।   
+रा᳓जन्तमग्निय्ँ᳓यजतँ᳓ रयीणा᳓म् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/001/08_vishAM_kaviM.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-<details><summary>Gemini 3.8 Flash</summary>
-
-O Agni, through the great luminous sphere of heaven,  
-the poet of the clans, the lord of perpetual clans,  
-the conqueror, the bull of peoples.
-
-The impetuous, refreshing, purifying,  
-radiant, worshipful Agni of riches—  
-that mortal has sacrificed and striven, O Agni,
+- देवता - अग्निः
+- ऋषिः - भरद्वाजो बार्हस्पत्यः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Thomson & Solcum</summary>
+
+विशां᳓ कविं᳓ विश्प᳓तिं श᳓श्वतीनां  
+नितो᳓शनं वृषभं᳓ चर्षणीना᳓म्  
+प्रे᳓तीषणिम् इष᳓यन्तम् पवाकं᳓+  
+रा᳓जन्तम् अग्निं᳓ यजतं᳓ रयीणा᳓म्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+kavím ← kaví- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+śáśvatīnām ← śáśvant- (nominal stem)  
+{case:GEN, gender:F, number:PL}
+
+viśā́m ← víś- (nominal stem)  
+{case:GEN, gender:F, number:PL}
+
+viśpátim ← viśpáti- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+carṣaṇīnā́m ← carṣaṇí- (nominal stem)  
+{case:GEN, gender:F, number:PL}
+
+nitóśanam ← nitóśana- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+vr̥ṣabhám ← vr̥ṣabhá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+iṣáyantam ← √iṣ- 1 (root)  
+{case:ACC, gender:M, number:SG, tense:PRS, voice:ACT}
+
+pāvakám ← pāvaká- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+prétīṣaṇim ← prétīṣaṇi- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+agním ← agní- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+rā́jantam ← √rāj- (root)  
+{case:ACC, gender:M, number:SG, tense:PRS, voice:ACT}
+
+rayīṇā́m ← rayí- ~ rāy- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+yajatám ← yajatá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+वि॒शां क॒विं वि॒श्पतिं॒ शश्व॑तीनां नि॒तोश॑नं वृष॒भं च॑र्षणी॒नाम् ।  
+प्रेती॑षणिमि॒षय॑न्तं पाव॒कं राज॑न्तम॒ग्निं य॑ज॒तं र॑यी॒णाम् ॥
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+विशां᳓ कविं᳓ विश्प᳓तिँ श᳓श्वतीनां नितो᳓शनं वृषभं᳓ चर्षणीना᳓म्।  
+प्रे᳓तीषणिमिष᳓यन्तं पावकं᳓ रा᳓जन्तमग्निं᳓ यजतं᳓ रयीणा᳓म्
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 वि॒शाङ्क॒विव्ँ वि॒श्पतिँ॒ शश्व॑तीनाम् ।   
 नि॒तोश॑नव्ँ वृष॒भञ्च॑र्षणी॒नाम् ॥24॥  
 प्रेती॑षणि मि॒षय॑न्तम्पाव॒कम् ।   
-राज॑न्तम॒ग्निय्ँय॑ज॒तँ र॑यी॒णाम् ।   
+राज॑न्तम॒ग्निय्ँय॑ज॒तँ र॑यी॒णाम् ।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+<details><summary>पद-पाठः</summary>
 
-विशा᳓म् । कवि᳓म् । विश्प᳓तिम् । श᳓श्वतीनाम् । नि-तो᳓शनम् । वृषभ᳓म् । चर्षणीना᳓म् । प्रे᳓तीषणि । मिष᳓ । यन्तम् । पावक᳓म् । रा᳓जन्तम् । अग्नि᳓म् । यजत᳓म् । रयीणा᳓म् ।
+वि॒शाम् । क॒विम् । वि॒श्पति॑म् । शश्व॑तीनाम् । नि॒ऽतोश॑नम् । वृ॒ष॒भम् । च॒र्ष॒णी॒नाम् ।  
+प्रेति॑ऽइषणिम् । इ॒षय॑न्तम् । पा॒व॒कम् । राज॑न्तम् । अ॒ग्निम् । य॒ज॒तम् । र॒यी॒णाम् ॥
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *viśāṃ* ← *viśām* ← *viś*
+- \[noun\], genitive, plural, feminine
+- “people; tribe; Vaisya; national; viś; real property; Vaisya.”
+
+_________
+
+- *kaviṃ* ← *kavim* ← *kavi*
+- \[noun\], accusative, singular, masculine
+- “poet; wise man; bard; Venus; Uśanas; kavi \[word\]; Kavi; prophet;
+    guru; Brahma.”
+
+_________
+
+- *viśpatiṃ* ← *viśpatim* ← *viśpati*
+- \[noun\], accusative, singular, masculine
+- “overlord; head.”
+
+_________
+
+- *śaśvatīnāṃ* ← *śaśvatīnām* ← *śaśvat*
+- \[noun\], genitive, plural, feminine
+- “all(a).”
+
+_________
+
+- *nitośanaṃ* ← *nitośanam* ← *nitośana*
+- \[noun\], accusative, singular, masculine
+
+_________
+
+- *vṛṣabhaṃ* ← *vṛṣabham* ← *vṛṣabha*
+- \[noun\], accusative, singular, masculine
+- “bull; Vṛṣabha; Vṛṣabha; best.”
+
+_________
+
+- *carṣaṇīnām* ← *carṣaṇi*
+- \[noun\], genitive, plural, feminine
+- “people.”
+
+_________
+
+- *pretīṣaṇim* ← *pretīṣaṇi*
+- \[noun\], accusative, singular, masculine
+
+_________
+
+- *iṣayantam* ← *iṣay* ← *√iṣ*
+- \[verb noun\], accusative, singular
+
+_________
+
+- *pāvakaṃ* ← *pāvakam* ← *pāvaka*
+- \[noun\], accusative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; Plumbago zeylanica;
+    vahni.”
+
+_________
+
+- *rājantam* ← *rāj*
+- \[verb noun\], accusative, singular
+- “govern; shine; glitter; direct.”
+
+_________
+
+- *agniṃ* ← *agnim* ← *agni*
+- \[noun\], accusative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *yajataṃ* ← *yajatam* ← *yajata*
+- \[noun\], accusative, singular, masculine
+- “holy; august; sacrificial.”
+
+_________
+
+- *rayīṇām* ← *rayi*
+- \[noun\], genitive, plural, masculine
+- “wealth; property.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+शश्वतीनाम्- नित्यासु। विशाम्- प्रजासु। कविम्- क्रान्तदर्शिनम्। विश्पतिम्- प्रजापतिम्।  नितोशनम्- सोमरसनिष्पादकम्। चर्षणीनाम्- मनुष्येभ्यः। वृषभम्- वर्षकम्। प्रेतीषणिम्-  प्राप्तगमनम्। इषयन्तम्- कामयमानम्। पावकम्- शोधकम्। राजन्तम्- दीप्तिमन्तम्। रयीणाम्-  सम्पदाम्। यजतम्- दानशीलम्। अग्निमुपास्महे॥८॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**शश्वतीनां** नित्यानां विशाम् ऋत्विग्यजमानलक्षणानां विश्पतिं स्वामिनं कविं क्रान्तदर्शिनं **नितोशनं** शत्रूणां हिंसकं वृषभं कामानां वर्षकं चर्षणीनां स्तोतॄणां मनुष्याणां प्रेतीषणिं प्राप्तगमनम् इषयन्तम् अन्नं कुर्वन्तं पावकं शोधकं **राजन्तं** दीप्यमानं दीपयन्तं वा रयीणां लाभाय यजतं यष्टव्यम् **अग्निं** स्तुम इति शेषः ॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[278_1]** Ch and D यजतँ
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -2615,7 +3155,117 @@ that mortal has sacrificed and striven, O Agni,
 यजतं यजनीयम् ।  
 रयीणां धनानां दातारमिति शेषः  ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“(We glorify) the lord of men of ever-existing men; the wise, the destroyer (of foes) the showerer (of benefits) on mankind, the moving, the bestower of food, the purifier, the resplendent, **Agni**, who is worshipped for (the sake of) riches.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+The lord of men: viśpatim viśām śaśvatīnām: the epithet is explained, nityānām ṛtvig **yajamāna** lakṣaṇānām, i.e., their regular and perpetual observance of religious instrumental tutes
 </details>
+
+<details><summary>Jamison Brereton</summary>
+
+(You do we implore), the sage poet, the clanlord of each and every clan,  the lavishly overflowing bull of the settled domains,  
+impelling the forward progress (of the sacrifice), prospering, pure—Agni  who deserves the sacrifice, who rules over riches.774 VI.2
+</details>
+
+<details><summary>Griffith</summary>
+
+Sage of mankind, all peoples' Lord and Master, the Bull of men, the sender down of blessings,  
+     Still pressing on, promoting, purifying, Agni the Holy One, the Lord of riches.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Shining, you led the clans by heaven's lofty radiance, O Agni.  
+The sage of the clans, the lord of ongoing clans, shattering, the bull of peoples,  
+swiftly speeding, invigorating, purifying, Agni ruling, worshipful with riches.
+</details>
+
+<details><summary>Geldner</summary>
+
+Den weisen Herrn aller Clane, den mit Gaben überschüttenden Bullen der Völker, der das Auftreten des Opferpriesters wünscht, den Opfer genießenden, lauteren, über Reichtümer gebietenden, opferwürdigen Agni.
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+O Agni, through the great luminous sphere of heaven,  
+the poet of the clans, the lord of perpetual clans,  
+the conqueror, the bull of peoples.
+
+The impetuous, refreshing, purifying,  
+radiant, worshipful Agni of riches—  
+that mortal has sacrificed and striven, O Agni,
+</details>
+
+<details><summary>Grassmann</summary>
+
+Zum Menschenhort, dem Herrn der Menschenstämme, zum spendereichen Fürsten der Lebend'gen; Der vorwärts strebt, dem eilenden Entflammer, dem hehren Agni, der der Schätze waltet.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+(Мы обращаемся) к поэту, к господину (всех) сменявших друг друга племен,  
+К изливающему (дары), быку народов,  
+Желающему продвижения вперед, освежающемуся (жертвой), очищающему,  
+К Агни, повелевающему богатствами, к достойному жертв!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- भरद्वाजो बार्हस्पत्यः
+- त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर मनुष्य किस को प्राप्त होवें, इस विषय को कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! जैसे हम लोग (शश्वतीनाम्) अनादिभूत (विशाम्) प्रजाओं के मध्य में (कविम्) तेजयुक्त दर्शन जिसका ऐसे (विश्पतिम्) प्रजा के पालनेवाले (नितोशनम्) पदार्थों के नाश करनेवाले (वृषभम्) बलिष्ठ और (चर्षणीनाम्) मनुष्यों और (रयीणाम्) धनों और (प्रेतीषणिम्) अच्छे प्रकार से प्राप्त हुओं को प्राप्त होनेवाले (इषयन्तम्) प्राप्त कराते हुए और (यजतम्) प्राप्त होने योग्य (राजन्तम्) प्रकाशित होते हुए (पावकम्) पवित्र करनेवाले (अग्निम्) अग्नि को उत्तम प्रकार कार्य्यों में युक्त करें, वैसे आप लोग भी संप्रयुक्त करो ॥८॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो मनुष्य अग्नि का शरीर के सदृश सेवन करते हैं, वे प्रजा के स्वामी होते हैं ॥८॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे मनुष्या ! यथा वयं शश्वतीनां विशां मध्ये कविं विश्पतिं नितोशनं वृषभं चर्षणीनां रयीणां प्रेतीषणिमिषयन्तं यजतं राजन्तं पावकमग्निं सम्प्रयुञ्ज्महि तथा यूयमपि सम्प्रयुङ्ध्वम् ॥८॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनर्मनुष्याः किं प्राप्नुयुरित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (विशाम्) प्रजानाम् (कविम्) क्रान्तदर्शनम् (विश्पतिम्) प्रजापालकम् (शश्वतीनाम्) अनादिभूतानाम् (नितोशनम्) पदार्थानां हिंसकम् (वृषभम्) बलिष्ठम् (चर्षणीनाम्) मनुष्याणाम् (प्रेतीषणिम्) प्रकर्षेण प्राप्तानामेषितारम् (इषयन्तम्) प्रापयन्तम् (पावकम्) (राजन्तम्) (अग्निम्) (यजतम्) सङ्गन्तव्यम् (रयीणाम्) धनानाम् ॥८॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  ये मनुष्या अग्निं शरीरवत्सेवन्ते ते प्रजापतयो जायन्ते ॥८॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जी माणसे अग्नीचा शरीराप्रमाणे वापर करतात ती प्रजेचे स्वामी बनतात. ॥ ८ ॥
+</details>
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2922,6 +3572,19 @@ _________
 - **[278_2]** Ch वम
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ नवमीमृचमाह सोऽग्नि ईजे शशमे च मर्तः ।  
+यस्त आनंद् समिर्धा हव्यदा॑तिम् ।  
+य आहु॑तिं परिवेदा नमो॑भिः ।  
+विश्वेत्स वा॒मा द॑धते॒ त्वत॑ः , इति ।  
+यो मर्तो मनुष्यो यजमानः समिधा सह हव्यदातिं हविर्दानमानट् , व्यामोति हविर्ददातीत्यर्थः ।  
+स यजमान ईजे यजति शशमे च यागफलभूतां शान्तिमपि प्रामोति ।  
+शान्तिः सुखम् ।  
+यो यजमानो नमोभिर्नमस्कारैः सहाऽऽहुतिं परिवेदा ददातीत्यर्थः ।  
+स यजमानस्त्वोतस्त्वया रक्षितो विश्वे द्विश्वान्येव वामा वननीयानि धनानि दधते धत्ते प्राप्नोतीत्यर्थः  ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -3026,22 +3689,6 @@ Der Mensch, o Agni, hat gewirkt, geopfert, der dir mit Brennholz Opfergabe weiht
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-अथ नवमीमृचमाह सोऽग्नि ईजे शशमे च मर्तः ।  
-यस्त आनंद् समिर्धा हव्यदा॑तिम् ।  
-य आहु॑तिं परिवेदा नमो॑भिः ।  
-विश्वेत्स वा॒मा द॑धते॒ त्वत॑ः , इति ।  
-यो मर्तो मनुष्यो यजमानः समिधा सह हव्यदातिं हविर्दानमानट् , व्यामोति हविर्ददातीत्यर्थः ।  
-स यजमान ईजे यजति शशमे च यागफलभूतां शान्तिमपि प्रामोति ।  
-शान्तिः सुखम् ।  
-यो यजमानो नमोभिर्नमस्कारैः सहाऽऽहुतिं परिवेदा ददातीत्यर्थः ।  
-स यजमानस्त्वोतस्त्वया रक्षितो विश्वे द्विश्वान्येव वामा वननीयानि धनानि दधते धत्ते प्राप्नोतीत्यर्थः  ॥
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3330,6 +3977,17 @@ _________
 - **[278_3]** Ch क्तैरा
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ दशमीमृचमाह अस्मा उ ते हि महे विधेम ।  
+नमोभिर समिधोत हव्यैः ।  
+वेदीं सूनो सहसो गीर्भिरुक्थैः ।  
+आ ते भद्रायाः सुमतौ यतेम ( ४ ) इति ।  
+एषे महे महते अस्मा उ अस्मा एव ते तुभ्यं नमोभिर्नमस्कारैरु तापि च समिधा हव्यैश्च महि विधेम पूजां करवाम ।  
+हे सहसः सूनो मथन-जन्यत्वेन वलस्य पुत्र वेदी वेद्यामस्यां गीर्भिः स्तोत्ररूपैः उक्थैः शस्त्ररूपैश्च वाक्समूहैर्भद्रायां कल्याण्यां ते तव सुमतौ अनुग्रहात्मिकायां बुद्धौ आयतेम सर्वतः प्रयतामहे ।  
+त्वदनुग्रहनिमित्तं प्रयत्नं कुर्मः ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -3438,20 +4096,6 @@ Drum wollen wir den hohen hoch dich ehren mit Brennholz, Agni, mit Gebet und Opf
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-अथ दशमीमृचमाह अस्मा उ ते हि महे विधेम ।  
-नमोभिर समिधोत हव्यैः ।  
-वेदीं सूनो सहसो गीर्भिरुक्थैः ।  
-आ ते भद्रायाः सुमतौ यतेम ( ४ ) इति ।  
-एषे महे महते अस्मा उ अस्मा एव ते तुभ्यं नमोभिर्नमस्कारैरु तापि च समिधा हव्यैश्च महि विधेम पूजां करवाम ।  
-हे सहसः सूनो मथन-जन्यत्वेन वलस्य पुत्र वेदी वेद्यामस्यां गीर्भिः स्तोत्ररूपैः उक्थैः शस्त्ररूपैश्च वाक्समूहैर्भद्रायां कल्याण्यां ते तव सुमतौ अनुग्रहात्मिकायां बुद्धौ आयतेम सर्वतः प्रयतामहे ।  
-त्वदनुग्रहनिमित्तं प्रयत्नं कुर्मः ।
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3717,6 +4361,17 @@ _________
 - **[278_5]** Ch श्रवस्य°
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ एकादशीमृचमाह आ यस्ततन्थ रोदसी वि भासा ।  
+श्रवोभिश्च श्रवस्य स्तरुत्रः ।  
+बृहद्विर्वाजैः स्थविरेभिरस्मे ।  
+रेवरिणे वितरं विभाहि इति ।  
+स यस्त्वं भासा स्वकीयया दीप्त्या रोदसी द्यावापृथिव्यौ व्याततन्य व्याप्नोषि तथा श्रवोभिरन्नैश्च व्याप्नोषि ।  
+स त्वं श्रवस्यः प्रजार्थं श्रवोऽन्नम् इच्छ्रुस्तरुत्रो दुःखेभ्यः स्वारयिता च असि ।  
+तास्त्वं रेवद्भिर्धनयुक्तैः स्थविरेभिश्चिरंतनैर्बृहद्भिर्वाजैर्महद्भिरन्नैः युक्तो अस्मे अस्मासु वितरम् अत्यन्तविशिष्टं मनुग्रहं कुर्वन्निमाहि विशेषेण दीप्यस्व ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -3816,20 +4471,6 @@ Der Erd' und Himmel überstrahlt mit Lichtschein, mit Herrlichkeit, der herrlich
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-अथ एकादशीमृचमाह आ यस्ततन्थ रोदसी वि भासा ।  
-श्रवोभिश्च श्रवस्य स्तरुत्रः ।  
-बृहद्विर्वाजैः स्थविरेभिरस्मे ।  
-रेवरिणे वितरं विभाहि इति ।  
-स यस्त्वं भासा स्वकीयया दीप्त्या रोदसी द्यावापृथिव्यौ व्याततन्य व्याप्नोषि तथा श्रवोभिरन्नैश्च व्याप्नोषि ।  
-स त्वं श्रवस्यः प्रजार्थं श्रवोऽन्नम् इच्छ्रुस्तरुत्रो दुःखेभ्यः स्वारयिता च असि ।  
-तास्त्वं रेवद्भिर्धनयुक्तैः स्थविरेभिश्चिरंतनैर्बृहद्भिर्वाजैर्महद्भिरन्नैः युक्तो अस्मे अस्मासु वितरम् अत्यन्तविशिष्टं मनुग्रहं कुर्वन्निमाहि विशेषेण दीप्यस्व ।
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4111,6 +4752,18 @@ _________
 - **[278_6]** Brl अस्मि᳓
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ द्वादशीमृचमाह नृवदसो सदमिद्धे ह्यास्मे ।  
+भूरि तोकाय तनयाय पश्वः ।  
+पूर्वीरीषां बृहतीरारे घाः ।  
+अस्मे भद्रा सौश्रवसानि सन्तु इति ।  
+हे बसो जगन्निवासहेतो वह्ने नृवनृभिर्भृत्यैर्युक्तं भूरि प्रभूतं धनं सदमि त्सर्वदैवास्मे अस्मासु धेहि संपादय ।  
+तोकाय अस्मत्पुत्राय तनयाय तदीयपुत्राय च पश्वः पशून्संपादय ।  
+किंच पूर्वीचिरंतनाः पूर्वपुरुषोचिता बृहतीः प्रभूता इषोऽन्नान्यारे अस्मत्समीपेऽघाः क्षारय संपादयेत्यर्थः ।  
+अस्मे अस्मासु भद्रा कल्याणरूपाणि सौश्रवसान्यतिशोभनकीर्त्यादीनि सन्तु ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -4215,21 +4868,6 @@ O guter, gib uns stets an Helden Fülle, und viel des Viehs für Kinder und für
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-अथ द्वादशीमृचमाह नृवदसो सदमिद्धे ह्यास्मे ।  
-भूरि तोकाय तनयाय पश्वः ।  
-पूर्वीरीषां बृहतीरारे घाः ।  
-अस्मे भद्रा सौश्रवसानि सन्तु इति ।  
-हे बसो जगन्निवासहेतो वह्ने नृवनृभिर्भृत्यैर्युक्तं भूरि प्रभूतं धनं सदमि त्सर्वदैवास्मे अस्मासु धेहि संपादय ।  
-तोकाय अस्मत्पुत्राय तनयाय तदीयपुत्राय च पश्वः पशून्संपादय ।  
-किंच पूर्वीचिरंतनाः पूर्वपुरुषोचिता बृहतीः प्रभूता इषोऽन्नान्यारे अस्मत्समीपेऽघाः क्षारय संपादयेत्यर्थः ।  
-अस्मे अस्मासु भद्रा कल्याणरूपाणि सौश्रवसान्यतिशोभनकीर्त्यादीनि सन्तु ।
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4513,6 +5151,19 @@ _________
 **समानान्तराणि:** cf. RV. 6, 1; Mâitr. S. 4, 13, 6.
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ त्रयोदशीमृचमाह पु॒रूण्य॑ग्ने पुरु॒धा वा॒या । वसूनि राजन् व॒स्रुता॑ते अश्याम् । पु॒रूणि हि त्वे युरुवार सन्ति । अग्ने वसुं विधत्ते राज॑नि॒ त्वे (५) इति ॥ जा॒ग॒वासो अनु॑ग्मन्मानु॑षाणां चर्षणीनां येतेमाश्यां द्वे च ॥  
+हे वसुताते धनस्य विस्तारयितर्फे राजन् दीप्यमानाने त्वाया त्वया निमि-भूयतेन पुरुधा बहुप्रकाराणि पुरूणि प्रभूतानि वसूनि धनानि अश्यां व्यामु याम ।  
+हे पुरुवार बहुभिर्वरणीयाने त्वे त्वयि हि यस्मात्कारणात्पुरूणि बहूनि धनानि सन्ति तस्मात्कारणाद्विधत्ते परिचरते यजमानाय वसु धनं राजनि त्वे त्वयि प्रामुयामिति शेषः ।  
+अत्र मीमांसा ।  
+दशमाध्यायस्य चतुर्थपादे चिन्तितम्मनोतामत्र ऊहोऽस्ति वायव्ये नास्ति वाऽस्त्यसौ ।  
+आग्नेय्ये वेति वचनं प्रकृतौ सार्थकं यतः ॥  
+अग्नीषोमानिनैव लक्षेतां वचनं विना ।  
+अनर्थकात्तत्र वाक्याद्विकृतावूहवारणम् ।  
+त्वर ने प्रथमो मनोता " इत्ययं मनोतामत्रोऽग्रीषोमीयपशौ पठितः । वायव्यपशावप्ययं चोदकप्राप्तः । तत्र त्वं हि वायो प्रथमः इत्येवमूहोऽस्ति । यत्तु वचनं यद्यप्यन्यदेवत्यः पशुराग्नेय्येव मनोता कार्येति तत्प्रकृतौ पठितं तत्रैव च सार्थकम् । द्विदेवत्यपशावेकदेवत्य मन्त्रस्य प्रकरणपठितस्या- अप्ययोग्यत्वशङ्कायाम् पुनर्विधानार्थत्वात् । मैवम् । छत्रिणो गच्छन्तीत्यादिवन्म- श्रगतस्याग्निशब्दस्यानीषोमलक्षकत्वेना योग्यत्वशङ्कायाम् अनुदयात् । अतः प्रकृतावनर्थकं तद्वाक्यं विकृतावूहनिवारणेन चरितार्थ भवति । तस्मादूहो नास्ति ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -4618,19 +5269,3 @@ Lass viele Güter reichlich mich erlangen, durch deine Huld und Güte, König Ag
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-अथ त्रयोदशीमृचमाह पु॒रूण्य॑ग्ने पुरु॒धा वा॒या । वसूनि राजन् व॒स्रुता॑ते अश्याम् । पु॒रूणि हि त्वे युरुवार सन्ति । अग्ने वसुं विधत्ते राज॑नि॒ त्वे (५) इति ॥ जा॒ग॒वासो अनु॑ग्मन्मानु॑षाणां चर्षणीनां येतेमाश्यां द्वे च ॥  
-हे वसुताते धनस्य विस्तारयितर्फे राजन् दीप्यमानाने त्वाया त्वया निमि-भूयतेन पुरुधा बहुप्रकाराणि पुरूणि प्रभूतानि वसूनि धनानि अश्यां व्यामु याम ।  
-हे पुरुवार बहुभिर्वरणीयाने त्वे त्वयि हि यस्मात्कारणात्पुरूणि बहूनि धनानि सन्ति तस्मात्कारणाद्विधत्ते परिचरते यजमानाय वसु धनं राजनि त्वे त्वयि प्रामुयामिति शेषः ।  
-अत्र मीमांसा ।  
-दशमाध्यायस्य चतुर्थपादे चिन्तितम्मनोतामत्र ऊहोऽस्ति वायव्ये नास्ति वाऽस्त्यसौ ।  
-आग्नेय्ये वेति वचनं प्रकृतौ सार्थकं यतः ॥  
-अग्नीषोमानिनैव लक्षेतां वचनं विना ।  
-अनर्थकात्तत्र वाक्याद्विकृतावूहवारणम् ।  
-त्वर ने प्रथमो मनोता " इत्ययं मनोतामत्रोऽग्रीषोमीयपशौ पठितः । वायव्यपशावप्ययं चोदकप्राप्तः । तत्र त्वं हि वायो प्रथमः इत्येवमूहोऽस्ति । यत्तु वचनं यद्यप्यन्यदेवत्यः पशुराग्नेय्येव मनोता कार्येति तत्प्रकृतौ पठितं तत्रैव च सार्थकम् । द्विदेवत्यपशावेकदेवत्य मन्त्रस्य प्रकरणपठितस्या- अप्ययोग्यत्वशङ्कायाम् पुनर्विधानार्थत्वात् । मैवम् । छत्रिणो गच्छन्तीत्यादिवन्म- श्रगतस्याग्निशब्दस्यानीषोमलक्षकत्वेना योग्यत्वशङ्कायाम् अनुदयात् । अतः प्रकृतावनर्थकं तद्वाक्यं विकृतावूहनिवारणेन चरितार्थ भवति । तस्मादूहो नास्ति ।
-</details>
-</details>

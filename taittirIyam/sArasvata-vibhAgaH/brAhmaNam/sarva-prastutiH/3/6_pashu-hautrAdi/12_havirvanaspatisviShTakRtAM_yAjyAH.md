@@ -286,6 +286,21 @@ _________
 विदथं यज्ञं उपोह यज्ञस्य समीपत एव गूः गच्छन्तः, क्विपि 'ऊञ्चगमादीनाम्' इत्यूकारः, 'सुपां सुलुक्' इति जसः स्वादेशः । वाजिनः अन्नवन्तः हविष्मन्तः गीर्भिः स्तुतिभिः इत्थंभूता प्रमतिं प्रकृष्टं मन्तव्यं फलं इच्छमानाः प्राप्तुमिच्छन्तः विप्राः मेधाविनः ऋत्विजः यत् ये प्रकृष्टफलार्थिनः यज्ञसमीपं गच्छन्तीत्यर्थः । पूर्ववत् जसो लुक् । ते तथाकुर्वन्तो नरः नेतारो मनुष्याः ऋत्विजः इन्द्राग्नी एव जोहुवतो भृशं होमेनाराधयन्तः अर्वन्तोन अश्वा इव काष्ठा नक्षमाणाः व्याप्तुमिच्छन्तः णशेः गतिकर्मणः अभ्यासस्य लोपादिकं छान्दसम् । ते नरा इन्द्राग्नी एव जुहुवतो भवन्ति ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ षष्ठे द्वादशोऽनुवाकः ।  
+अथ द्वादशे तेषां याज्या उच्यन्ते ।  
+पाठस्तु उपोह यद्विदर्थं वाजिनो गूः ।  
+गीर्भिर्विप्राः प्रम॑तिमिच्छमा॑नाः।  
+अर्वन्तो न काष्ठां नक्ष- माणाः ।  
+इन्द्राग्नी जोहु॑वतो नरस्ते, इति ।  
+यद्ये विप्रा ऋत्विज उपोह समीप एव विदथं गूर्यज्ञं गच्छन्तो वर्तन्ते ।  
+कीदृशा विमा वाजिनो वाजेनान्नेन हविर्भक्षणेन युक्ताः ।  
+गीर्भिः स्तुतिभिः प्रमतिं प्रकृष्टां मतिं देवताद्दानविषयां मतिमिच्छमानाः ।  
+काष्ठां कर्मसमाप्ति नक्षमाणा गच्छन्तः ।  
+तत्र दृष्टान्तः - अर्वन्तो नाश्वा यथा स्वकीयां गमनस- माप्तिं मामुवन्ति तद्वत् ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -328,6 +343,15 @@ Yea when the strong have entered our assembly, and singers seeking with their hy
 Wenn die Preiskämpfer zum Opfer schreiten, die redekundigen, mit ihren Gedanken eure Fürsorge sich wünschend, wie Rennpferde, die in die Schranken kommen, diese Herren, die Indra und Agni anrufen,-
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+When the prize-winners have approached the assembly,  
+the inspired poets seeking guidance with songs,  
+like steeds reaching the goal,  
+those men calling aloud upon Indra-Agni.  
+O tree, having bound with a cord,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wenn opferreich zum Feste gehn die Sänger, mit frommen Bitten eure Huld erflehend; Wie Rosse, die des Rennens Preis erstreben, sind dann die Männer, Indra-Agni rufend.
@@ -365,33 +389,6 @@ Wenn opferreich zum Feste gehn die Sänger, mit frommen Bitten eure Huld erflehe
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-When the prize-winners have approached the assembly,  
-the inspired poets seeking guidance with songs,  
-like steeds reaching the goal,  
-those men calling aloud upon Indra-Agni.  
-O tree, having bound with a cord,
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ षष्ठे द्वादशोऽनुवाकः ।  
-अथ द्वादशे तेषां याज्या उच्यन्ते ।  
-पाठस्तु उपोह यद्विदर्थं वाजिनो गूः ।  
-गीर्भिर्विप्राः प्रम॑तिमिच्छमा॑नाः।  
-अर्वन्तो न काष्ठां नक्ष- माणाः ।  
-इन्द्राग्नी जोहु॑वतो नरस्ते, इति ।  
-यद्ये विप्रा ऋत्विज उपोह समीप एव विदथं गूर्यज्ञं गच्छन्तो वर्तन्ते ।  
-कीदृशा विमा वाजिनो वाजेनान्नेन हविर्भक्षणेन युक्ताः ।  
-गीर्भिः स्तुतिभिः प्रमतिं प्रकृष्टां मतिं देवताद्दानविषयां मतिमिच्छमानाः ।  
-काष्ठां कर्मसमाप्ति नक्षमाणा गच्छन्तः ।  
-तत्र दृष्टान्तः - अर्वन्तो नाश्वा यथा स्वकीयां गमनस- माप्तिं मामुवन्ति तद्वत् ।
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -927,6 +924,16 @@ _________
 इति तैत्तिरीयब्राह्मणे तृतीये पञ्चमे सप्तमोऽनुवाकः ॥
 </details>
 
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+अग्ने॑ यद॒द्य वि॒शो अ॑ध्व- रस्य होतः ।  
+पार्वक शोचे वेष्व‍ हि.  
+यज्वा ।  
+ऋता य॑जासि महिना वि यद्भूः ।  
+ह॒व्या व॑ह यविष्ठ या ते॑ अ॒द्य ( २ ), इति ॥  
+धामानि भूरेकं च ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -970,6 +977,21 @@ O Agni, whatever to-day, O offering Hotr of the people, O pure [4] and radiant o
 <details><summary>Geldner</summary>
 
 Agni! Da du heute der Opferpriester des Stammes zu sein begehrst, du Hotri des Gottesdienstes, du Reinflammiger - denn du bist der Opfernde - so mögest du die rechten Opfer vollziehen, wenn du dich in voller Größe entfaltest. Fahre die Opferspenden, du Jüngster, die dir heute geopfert werden!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Agni, Hotṛ of the settlement, Hotṛ of the sacrificial rite today,  
+of purifying flame, enjoy \[it\], for you are the sacrificer.  
+Sacrifice with truth, since you have become wide through greatness!  
+Bear the oblations today, O youngest one, which are yours!
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+you of purifying glow proceed—for you are the sacrificer—  
+sacrifice according to truth, since in your greatness you expand;  
+carry the oblations today, O youngest one, which are yours.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -1034,23 +1056,3 @@ Wenn zu den Menschen heut, o Opferpriester, mit hellem Licht du kommst – denn 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-you of purifying glow proceed—for you are the sacrificer—  
-sacrifice according to truth, since in your greatness you expand;  
-carry the oblations today, O youngest one, which are yours.
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अग्ने॑ यद॒द्य वि॒शो अ॑ध्व- रस्य होतः ।  
-पार्वक शोचे वेष्व‍ हि.  
-यज्वा ।  
-ऋता य॑जासि महिना वि यद्भूः ।  
-ह॒व्या व॑ह यविष्ठ या ते॑ अ॒द्य ( २ ), इति ॥  
-धामानि भूरेकं च ॥
-</details>
-</details>

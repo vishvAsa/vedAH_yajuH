@@ -2720,21 +2720,205 @@ Ihm, diesem Indra, geben wir zum Mord des grossen Vritra Kraft; Der Held erweise
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/1/5_nAxatrAdi/08_atharva-shira-iShTakAH_indro_dadhIcho/205_indras_sa.md">
+<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/093/08_indraH_sa.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-Indra, be made to give;  
-he is most splendorous in might, established in strength,  
-resplendent, renowned, related to Soma;
+- देवता - इन्द्रः
+- ऋषिः - सुकक्षः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Thomson & Solcum</summary>
+
+इ᳓न्द्रः स᳓ दा᳓मने कृत᳓  
+ओ᳓जिष्ठः स᳓ म᳓दे हितः᳓  
+द्युम्नी᳓ श्लोकी᳓ स᳓ सोमियः᳓
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Strophic
+
+_________
+**Pāda-label**  
+genre M;; Oldenberg's gāyatrī-corpus, cf. Oldenberg (1888: 9f.).  
+genre M;; Oldenberg's gāyatrī-corpus, cf. Oldenberg (1888: 9f.).  
+genre M;; Oldenberg's gāyatrī-corpus, cf. Oldenberg (1888: 9f.).
+_________
+**Morph**  
+dā́mane ← dā́man- 2 (nominal stem)  
+{case:DAT, gender:N, number:SG}
+
+índraḥ ← índra- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+kr̥táḥ ← √kr̥- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+sá ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+hitáḥ ← √dhā- 1 (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+máde ← máda- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+ójiṣṭhaḥ ← ójiṣṭha- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+sá ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+dyumnī́ ← dyumnín- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+sá ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+ślokī́ ← ślokín- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+somyáḥ ← somyá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+इन्द्रः॒ स दाम॑ने कृ॒त ओजि॑ष्ठः॒ स मदे॑ हि॒तः ।  
+द्यु॒म्नी श्लो॒की स सो॒म्यः ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+इन्द्रः॒ स दाम॑ने कृ॒त ओजि॑ष्ठः॒ स मदे॑ हि॒तः।  
+द्यु॒म्नी श्लो॒की स सो॒म्यः ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 इन्द्र॒स् स दाम॑ने कृ॒तः ।   
 ओजि॑ष्ठ॒स् स बले॑ हि॒तः ।  
 द्यु॒म्नी श्लो॒की स सौ॒म्यः॑ ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+इन्द्रः॑ । सः । दाम॑ने । कृ॒तः । ओजि॑ष्ठः । सः । मदे॑ । हि॒तः ।  
+द्यु॒म्नी । श्लो॒की । सः । सो॒म्यः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इन्द्रः॑। सः। दाम॑ने। कृ॒तः। ओजि॑ष्ठः। सः। मदे॑। हि॒तः। द्यु॒म्नी। श्लो॒की। सः। सो॒म्यः। ४७.२।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *indraḥ* ← *indra*
+- \[noun\], nominative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *sa* ← *tad*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *dāmane* ← *dā*
+- \[verb noun\]
+- “give; add; perform; put; administer; fill into; give; ignite; put
+    on; offer; use; fuel; pour; grant; feed; teach; construct; insert;
+    drip; wrap; pay; hand over; lend; inflict; concentrate; sacrifice;
+    splint; poultice; create.”
+
+_________
+
+- *kṛta* ← *kṛtaḥ* ← *kṛ*
+- \[verb noun\], nominative, singular
+- “make; perform; cause; produce; shape; construct; do; put; fill
+    into; use; fuel; transform; bore; act; write; create; prepare;
+    administer; dig; prepare; treat; take effect; add; trace; put on;
+    process; treat; heed; hire; act; produce; assume; eat; ignite; chop;
+    treat; obey; manufacture; appoint; evacuate; choose; understand;
+    insert; happen; envelop; weigh; observe; practice; lend; bring;
+    duplicate; plant; kṛ; concentrate; mix; knot; join; take; provide;
+    utter; compose.”
+
+_________
+
+- *ojiṣṭhaḥ* ← *ojiṣṭha*
+- \[noun\], nominative, singular, masculine
+- “powerful.”
+
+_________
+
+- *sa* ← *tad*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *made* ← *mada*
+- \[noun\], locative, singular, masculine
+- “drunkenness; mada; estrus; excitement; sexual arousal; alcohol;
+    musth; mad; mada; ecstasy; pride; drink; joy; arrogance;
+    vivification.”
+
+_________
+
+- *hitaḥ* ← *dhā*
+- \[verb noun\], nominative, singular
+- “put; give; cause; get; hold; make; provide; lend; wear; install;
+    have; enter (a state); supply; hold; take; show.”
+
+_________
+
+- *dyumnī* ← *dyumnin*
+- \[noun\], nominative, singular, masculine
+- “powerful; imperial.”
+
+_________
+
+- *ślokī* ← *ślokin*
+- \[noun\], nominative, singular, masculine
+
+_________
+
+- *sa* ← *tad*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *somyaḥ* ← *somya*
+- \[noun\], nominative, singular, masculine
+- “saumya.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+इन्द्रः- परमेश्वरः। सः- असौ। दामने- हृदयगतप्रेमपाशे। कृतः- बद्धः। ओजिष्ठः- बलिष्ठः। सः।  मदे- हर्षे। हितः- हितकरः। द्युम्नी- दीप्तः। श्लोकी- मन्त्रस्तुतः। सोम्यः- रसानुभवकरः॥८॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**सः** **इन्द्रः** **दामने** स्तोतृभ्यो धनादिदानायैव **कृतः** प्रजापतिना सृष्टः । किंच **ओजिष्ठः** ओजस्वितमः **सः** एवेन्द्रः **मदे**। माद्यन्त्यनेनेति" मदः सोमः । तस्मिंश्च प्रजापतिना सृष्टिकाले **हितः** । सोमपानार्थं च निहित इत्यर्थः । **द्युम्नी** । 'द्युम्नं द्योततेर्यशो वान्नं वा' इति । यशस्व्यन्नवान् वा अत एव **श्लोकी** । श्लोकः स्तुतिः । तद्वान् **सः** इन्द्रः **सोम्यः** सोमार्हो भवति ।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -2752,6 +2936,95 @@ resplendent, renowned, related to Soma;
 स च इन्द्रो द्युम्नी धनवान् ।  
 श्लोकी कीर्तिमान् ।  
 सौम्यो रमणीयः ।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- सुकक्षः
+- गायत्री
+- सूक्त-४७
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा और प्रजा के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सः) वह (इन्द्रः) इन्द्र [बड़े ऐश्वर्यवाला राजा] (दामने) दान करने के लिये और (सः) वह (मदे) आनन्द देने के लिये (ओजिष्ठः) महाबली और (हितः) हितकारी (कृतः) बनाया गया है, (सः) वह (द्युम्नी) अन्नवाला और (श्लोकी) कीर्तिवाला पुरुष (सोम्यः) ऐश्वर्य के योग्य है ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  प्रजागण प्रतापी, गुणी पुरुष को इसलिये राजा बनावें कि वह प्रजा के उपकार के लिये दान करके प्रयत्न करे और अन्न आदि पदार्थ बढ़ाकर कीर्ति पावे ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(इन्द्रः) परमैश्वर्यवान् राजा (सः) (दामने) सर्वधातुभ्यो मनिन्। उ० ४।१४। ददातेः-मनिन्। दानाय (कृतः) स्वीकृतः (ओजिष्ठः) ओजस्वितमः (सः) (मदे) आनन्ददानाय (हितः) हितकरः (द्युम्नी) अन्नवान् (श्लोकी) कीर्तिमान् (सः) (सोम्यः) ऐश्वर्ययोग्यः ॥  
+टिप्पणी:   १२-१४−एते मन्त्रा व्याख्याताः-अथ० २०।४७।१-३ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“**Indra** was created for giving; he, the most mighty was set over the exhilarating **Soma**; he, the gloriousone the lord of praise, is worthy of the Soma.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Made = bale; Indra was created: by **Prajāpati** at the time ofcreation
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Indra is the one made for giving. Strongest is he when ensconced in  exhilaration;  
+brilliant is he who, deserving of soma, receives the (invitatory) call.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+Unusual syntactically, in having three non-initial sá's; what special effect is being aimed at is not entirely clear.
+</details>
+
+<details><summary>Griffith</summary>
+
+Indra was made for giving, set, most mighty, o'er the joyous draught.  
+     Bright, meet for Soma, famed in song.
+</details>
+
+<details><summary>Geldner</summary>
+
+Dieser Indra ist zum Schenken geschaffen, der Stärkste ist für den Rausch bestimmt; er ist der Glanzvolle, Berühmte, Somawürdige.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Indra was made for giving, most powerful, friendly in carouse, Bright, meet for Soma, famed in song.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Indra, be made to give;  
+he is most splendorous in might, established in strength,  
+resplendent, renowned, related to Soma;
+</details>
+
+<details><summary>Grassmann</summary>
+
+Zur Gab' ist Indra angethan, der stärkste ist in Rausch versetzt, Er, licht und laut, dem Soma hold.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- सुकक्षः
+- गायत्री
+- षड्जः
 </details>
 </details>
 
@@ -2785,6 +3058,12 @@ resplendent, renowned, related to Soma;
 ववक्ष उग्रो अस्तृतः
 </details>
 
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+गिरा᳓ व᳓ज्रो न᳓ सं᳓भृतः स᳓बलो अ᳓नपच्युतः  
+ववक्ष᳓ उग्रो᳓ अ᳓स्तृतः
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
 - गिरा᳓ (*MS*-9/14, *TS*-5/7, *RV*-68/74, *TB*-2/3, *AV*-5/9, *SB-M*-3/6, *SB-K*-3/5, *VS-M*-5/8, *VS-K*-5/7)
@@ -2796,6 +3075,19 @@ resplendent, renowned, related to Soma;
 - ववक्षे᳓ (वाक्यादिः तिङन्तम्, पा॰ ८.१.१८, *Whitney*, *MW*, *MS*-2, *TS*-1, *RV*-4, *AV*-3)
 - उग्रः᳓ (*MS*-23/40, *TS*-14/33, *RV*-50/153, *TB*-9/21, *TK*-1/2, *AV*-38/99, *SB-M*-4/10, *SB-K*-3/9, *VS-M*-8/23, *VS-K*-8/18)
 - अ᳓स्तृतः (*MS*-1/2, *TS*-0/2, *RV*-5/12, *AV*-10/13, *SB-M*-0/1, *SB-K*-0/1)
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
+
+- गिरा᳓ (*TS*-5/7, *RV*-68/74, *TB*-2/3, *AV*-5/9, *SB-M*-3/6, *SB-K*-3/5, *VS-M*-5/8, *VS-K*-5/7)
+- व᳓ज्रः (*TS*-46/120, *RV*-25/137, *TB*-17/37, *TK*-1/2, *AV*-15/54, *SB-M*-155/292, *SB-K*-149/267, *VS-M*-4/7, *VS-K*-2/3)
+- न᳓ (*TS*-758, *RV*-2095, *TB*-429, *TK*-53, *AV*-649, *SB-M*-2493, *SB-K*-2328, *VS-M*-179, *VS-K*-153)
+- स᳓म्-भृतः (*TS*-0/6, *RV*-1/11, *TB*-1/2, *AV*-4/18, *SB-M*-14/19, *SB-K*-8/19, *VS-M*-3/6, *VS-K*-1/3)
+- स᳓बलः (*RV*-1, *AV*-2/4)
+- अ᳓नप-च्युतः (*RV*-4/11, *AV*-2)
+- ववक्षे᳓ (*TS*-1, *RV*-4, *AV*-3)
+- उग्रः᳓ (*TS*-14/33, *RV*-50/153, *TB*-9/21, *TK*-1/2, *AV*-38/99, *SB-M*-4/10, *SB-K*-3/9, *VS-M*-8/23, *VS-K*-8/18)
+- अ᳓स्तृतः (*TS*-0/2, *RV*-5/12, *AV*-10/13, *SB-M*-0/1, *SB-K*-0/1)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

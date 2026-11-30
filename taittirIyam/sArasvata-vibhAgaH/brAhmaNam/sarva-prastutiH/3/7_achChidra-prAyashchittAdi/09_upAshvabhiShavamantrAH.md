@@ -833,6 +833,15 @@ May speech, finding pleasure, be satisfied with the soma!
 Than whom there is none other born more mighty, who hath pervaded all existing creatures— Prajâpati, rejoicing in his offspring, he, Shodasî, maintains the three great lustres.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Than whom none other was born higher,  
+who entered all worlds,  
+Prajāpati, agreeing with offspring,  
+accompanies the three lights, being the sixteenfold.  
+This is the seasonal priest,
+</details>
+
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
 
 यस्मा॒न्न जा॒तः परो॑ऽअ॒न्योऽअस्ति॒ यऽआ॑वि॒वेश॒ भुव॑नानि॒ विश्वा॑।  
@@ -906,6 +915,24 @@ Than whom there is none other born more mighty, who hath pervaded all existing c
 यस्मात् परः प्रकृष्टो जातः जन्मवान् अन्यो नास्ति । यश्च भुवनानि भूतजातानि सर्वाणि आविवेश स्थित्यर्थं अनुप्रविवेश । सः प्रजापतिः प्रजया सर्वया संविदानः ऐकमत्यं प्रतिपाद्यमानः सर्वदा अनुकूलस्वभावः त्रीणि ज्योतींषि अग्न्यादीनि सचते समवैति तदात्मना द्योत्यते । स एव प्रजापतिरेव षोडशी ग्रहः । यद्वा - त्रीणि ज्योतींषि ज्योतिष्मन्ति सवनानि एष षोडशिग्रहः सचते त्रिष्वपि सवनेषु ग्रहणात् ॥
 </details>
 
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+अथ षोडशिग्रहस्याभिमन्त्रणे मत्रमाह मन्त्रम् आह—यस्मान्न जातः परोऽन्यो अन्यो अस्ति ।  
+य आविवेश भुव॑नानि॒ विश्वा॑ ।  
+प्र॒जाप॑तिः प्र॒जया॑ संविदा॒नः ।  
+I  
+त्रीणि ज्योतीशषे सचते स षोडशी, इति ।  
+(सचते स षोडशी, इति ।|सत्य् इत्य् आदि ।  
+यस्मात् प्रजापतेरन्यः पुरुषः कश्चिदपि पर उत्कृष्टो जातो नास्ति ।  
+यश्च प्रजापतिर्विश्वा भुवनानि सर्वभूतजातान्याविवेश ।  
+अत एवोपनिषद्याम्नायते — "तत्सृष्ट्वा तदेवानुप्राविशत्" इति ।  
+स एव प्रजापतिः प्रजया स्वसृष्टया सह संविदान ऐकमत्यं गतः सर्वानुकूलस्वभावः सन् षोडश्येतन्नामकग्रहो भूत्वा त्रीणि ज्योतींष्यग्निविद्युदादित्यरूपाणि सवनत्रयरूपाणि वो|वा सचते समवैति ।  
+तस्मिन्नेवाभिमत्रणे अभिमत्रणे|अभिमन्त्रणे द्वितीयं मन्त्रमाह—  
+एष ब्रह्मा य ऋत्विर्यः ।  
+इन्द्रो नाम॑ श्रु॒तो ग॒णे ( ५ ), इति ।  
+एष षोडशी ग्रहः स्वयं ब्रह्मा प्रजापतिरूपो यो ग्रह ऋत्वियो वसन्ता वसन्ता - तुकाले|वसन्तातुकाले प्राप्तो गणे सर्वस्मिन्ग्रहसमूह इन्द्रो नामैश्वर्ययोगादिन्द्र इत्येवं नाम धृत्वा श्रुतो वेदेऽवगतः स एष ब्रह्मेति पूर्वत्रान्वयः ।
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - परमेश्वरो देवता
@@ -950,36 +977,6 @@ Than whom there is none other born more mighty, who hath pervaded all existing c
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Than whom none other was born higher,  
-who entered all worlds,  
-Prajāpati, agreeing with offspring,  
-accompanies the three lights, being the sixteenfold.  
-This is the seasonal priest,
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ षोडशिग्रहस्याभिमन्त्रणे मत्रमाह मन्त्रम् आह—यस्मान्न जातः परोऽन्यो अन्यो अस्ति ।  
-य आविवेश भुव॑नानि॒ विश्वा॑ ।  
-प्र॒जाप॑तिः प्र॒जया॑ संविदा॒नः ।  
-I  
-त्रीणि ज्योतीशषे सचते स षोडशी, इति ।  
-(सचते स षोडशी, इति ।|सत्य् इत्य् आदि ।  
-यस्मात् प्रजापतेरन्यः पुरुषः कश्चिदपि पर उत्कृष्टो जातो नास्ति ।  
-यश्च प्रजापतिर्विश्वा भुवनानि सर्वभूतजातान्याविवेश ।  
-अत एवोपनिषद्याम्नायते — "तत्सृष्ट्वा तदेवानुप्राविशत्" इति ।  
-स एव प्रजापतिः प्रजया स्वसृष्टया सह संविदान ऐकमत्यं गतः सर्वानुकूलस्वभावः सन् षोडश्येतन्नामकग्रहो भूत्वा त्रीणि ज्योतींष्यग्निविद्युदादित्यरूपाणि सवनत्रयरूपाणि वो|वा सचते समवैति ।  
-तस्मिन्नेवाभिमत्रणे अभिमत्रणे|अभिमन्त्रणे द्वितीयं मन्त्रमाह—  
-एष ब्रह्मा य ऋत्विर्यः ।  
-इन्द्रो नाम॑ श्रु॒तो ग॒णे ( ५ ), इति ।  
-एष षोडशी ग्रहः स्वयं ब्रह्मा प्रजापतिरूपो यो ग्रह ऋत्वियो वसन्ता वसन्ता - तुकाले|वसन्तातुकाले प्राप्तो गणे सर्वस्मिन्ग्रहसमूह इन्द्रो नामैश्वर्ययोगादिन्द्र इत्येवं नाम धृत्वा श्रुतो वेदेऽवगतः स एष ब्रह्मेति पूर्वत्रान्वयः ।
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
@@ -1276,9 +1273,60 @@ O lord of the homestead, find a homestead for me.
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/09_upAshvabhiShavamantrAH/25_namo_rudrAya.md">
+न᳓मो रुद्रा᳓य वास्तोष्प᳓तये ।  
+आ᳓यने विद्र᳓वणे ॥102॥  
+उद्या᳓ने य᳓त्परा᳓यणे ।  
+आव᳓र्तने विव᳓र्तने ।  
+यो᳓ गोपाय᳓ति तँ᳓ हुवे ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/09_upAshvabhiShavamantrAH/25_namo_rudrAya.md">
+<details><summary>Gemini 3.8 Flash</summary>
+
+Homage to Rudra, lord of the homestead,  
+in coming, in running away;
+
+in setting forth, in departing,  
+in turning towards, in turning away,  
+whoever watches over, him I call.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नमो॑ रु॒द्राय॑ वास्तो॒ष्पत॑ये ।  
+आय॑ने वि॒द्रव॑णे ॥102॥  
+उ॒द्याने॒ यत्प॒राय॑णे ।  
+आ॒वर्त॑ने वि॒वर्त॑ने ।  
+यो गो॑पा॒यति॒ तँ हु॑वे ।  
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+न᳓मः । रुद्रा᳓य । वास्तोष्प᳓तये । आ᳓यने । विद्र᳓वणे । उद्-या᳓ने । य᳓त् । परा᳓यणे । आव᳓र्तने । वि-व᳓र्तने । यः᳓ । गोपाय᳓ति । त᳓म् । हुवे ।
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+नमः रुद्राय देवाय वास्तोष्पतये गृहग्रामादिस्वामिने आयने वास्तौ वस्तुं आगमने प्रवेशने विद्रवणे वास्तोरन्यत्र गमने उद्याने उत्थाने अन्यत्र वासार्थं वास्तोः त्यागे परायणे मृत्वा वास्तोः त्यागे च यत् यः गोपायति । 'सुपां सुलुक्' इति लुक् । यश्च आवर्तने गत्वा पुनरागमने विवर्तने वास्तौ विविधं वर्तने च वास्तव्यान् गोपायति रक्षति तं हुवे आह्वयामि आराधयितुं तस्मै वा इदं जुहोमि । शपो लुक् ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+अथावभृथगमनकाले होममन्त्रम् आह—  
+नमो रुद्रायं वास्तोष्पत॑ये ।  
+आज्यने विद्रणे ( ७ ) ।  
+उद्याने यत्परायणे ।  
+आवर्तने विवर्तने ।  
+यो गोपायति त हुंबे, इति ।  
+वास्तोष्पतये गृहग्रामादिभूमिस्वामिने रुद्राय नमोऽस्तु ।  
+आयने वास्तुं प्रत्यागमने प्रवेशावसरे विद्रवणे वास्तोः सकाशादन्यत्र गमनावसर उद्यानेऽ- न्यत्र वासार्थं वास्तोः परित्यागे परायणे मरणेन वास्तोः परित्यागे यत्र यो रुद्रो गोपायति ।  
+आवर्तनं कुत्रचित्वा पुनर्वास्तुं प्रत्यागमनमावर्तनम् ।  
+तस्मिन्-एव वास्तौ विविधं वर्तनं विवर्तनम् ।  
+तत्रोभयत्र च यो रुद्रो गोपायति तं रुद्रं हुवे, आराधयितुमाह्वयामि ।  
+अथ यस्त्रिविधः सक्तहोमस्तत्र प्रथमो मन्त्रो "विश्वलोपविश्वदावस्य" इत्य् असौ संहितायामेवाऽऽन्नातः ।  
+अत्र द्वितीयमन्त्रम् आह—  
+यान्य॑पामित्या-न्यप्र॑तीतान्यस्मिं ।
+</details>
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1381,6 +1429,15 @@ combines *anṛṇā ’smin* in **a**, and has the readings of TB. etc. in
 May we be free in this world and that yonder, in the third world may we be unindebted. May we, debt-free, abide in all the pathways, in all the worlds which Gods and Fathers visit.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+may we be debt-free in the third world!  
+The paths that are of the gods and that are of the ancestors,
+
+debt-free may we dwell along all the paths!  
+We have just now come to this better homestead;
+</details>
+
 <details><summary>मूलम् - शौनकम्</summary>
 
 अ॑नृ॒णा अ॒स्मिन्न॑नृ॒णाः पर॑स्मिन्तृ॒तीये॑ लो॒के अ॑नृ॒णाः स्या॑म।  
@@ -1467,19 +1524,6 @@ May we be free in this world and that yonder, in the third world may we be unind
 
 अस्मिन् मनुष्यलोके परस्मिन् प्रेत्य भोक्तव्ये लोके तृतीये द्युलोके च अनृणाः स्याम । ततश्च ये देवयानाः पन्थानः यैः देवाः प्राप्यन्ते ये च पितृयाणाः तान् सर्वानपि अनृणाः आक्षीयेम आभिमुख्येन प्रतिबन्धरहिताः गच्छेम ॥
 </details>
-</details>
-</div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-may we be debt-free in the third world!  
-The paths that are of the gods and that are of the ancestors,
-
-debt-free may we dwell along all the paths!  
-We have just now come to this better homestead;
-</details>
 
 <details><summary>सायण-टीका</summary>
 
@@ -1495,6 +1539,7 @@ We have just now come to this better homestead;
 यद्वा मन्त्रद्वय- मिदमवभृथादागमने द्रष्टव्यम्।
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

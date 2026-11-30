@@ -1210,10 +1210,62 @@ title = "०४ होमः"
 
 मन्त्रः -- 
 
-<div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/02_barhirAstaraNam/pratyuShTam.md">
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/01/34_pratyuShTa.N_raxaH_pratyuShTA.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्र᳓त्युष्टँ र᳓क्षᳶ, प्र᳓त्युष्टा अ᳓रातयः+++(=अदातारः)+++।
+प्र᳓त्युष्टँ र᳓क्षः प्र᳓त्युष्टा अ᳓रातयः
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Scorched are the fiends, scorched the malignant beings.
+</details>
+
+<details><summary>Keith</summary>
+
+The Raksas is burned up, the evil spirits are burned up.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रत्यु॑ष्टँ॒रक्षः॒ प्रत्यु॑ष्टा॒ऽअरा॑तयः
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+प्रत्यु॑ष्ट॒मिति॒ प्रति॑ऽउष्टम्। रक्षः॑। प्रत्यु॑ष्टा॒ इति॒ प्रति॑ऽउष्टाः। अरा॑तयः।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+प्रत्यु॑ष्ट॒मिति॒ प्रति॑-उ॒ष्ट॒म् । रक्षः॑ । प्रत्यु॑ष्टा॒ इति॒ प्रति॑-उ॒ष्टाः॒ । अरा॑तयः ।
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+प्रतपति।  
+प्रत्युष्टं ‘उष दाहे’।  
+प्रतिज्ञाय दग्धं रक्षः प्रतिज्ञाय च दग्धा अरातयः।  
+न विद्यते रातिर् दानं येषां ते अरातयः।
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+रक्षः राक्षस-जातिः।  
+प्रत्युष्टं प्रत्येकं दग्धम्।  
+‘उष दाहे’।  
+अनेनाग्निहोत्र-हवणी-शूर्पयोः प्रतपनेनात्र स्थिता राक्षसा दग्धा इत्य् अर्थः।  
+अरातयो ऽपि प्रत्युष्टाः प्रत्येकं दग्धाः।
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+2गार्हपत्ये प्रतितपति - प्रत्युष्टमिति ॥ केचित्तु - 'प्रत्युष्टा अरातयः' इति गायत्र्येकपदा यजुरादिकेत्याहुः । रक्षेरसुनि अर्थविपर्यासः । 'क्षर मूर्छने' इत्यस्य वर्णविपर्यासो वा । यदत्र छिद्रान्वेषि रक्षस्तदनेन प्रतितपनेन प्रत्युष्टं प्रतिमुखीकृत्य दग्धमस्तु । उष दाहे । 'आदितश्च' (पा.सू. 7.2.16) इति चकारादाश्वस्तादिवदिट्प्रतिषेधः । 'गतिरनन्तरः' (पा.सू. 6.2.49) इति पूर्वपदप्रकृतिस्वरत्वम् ।
+
+किञ्च, अरातयोपि प्रत्युष्टास्सन्तु । रातयो धनस्य दातारस्सुहृदः । 'कृत्यल्युटो बहुळम्' (पा.सू. 3.3.113) इति बहुलवचनात्कर्तरि क्तिन् । अतोन्येऽरातयः । अव्ययपूर्वपदप्रकृतिस्वरत्वम् (पा.सू. 6.2.2) ॥
+</details>
 </details>
 </div>
 
@@ -1755,7 +1807,7 @@ title = "०४ होमः"
 )॥१३॥
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/3/1/11_chitrAdiyAjyApuronuvAkyAH">
-<details open><summary>विश्वास-प्रस्तुतिः - १६ या सुपाणिस्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ या सुपाणिस् - ऋक्</summary>
 
 या᳓ सुपाणि᳓स् स्वङ्गुरि᳓स्  
 सु-षू᳓मा+++(←सू)+++ बहु-सू᳓वरी+++(←सू)+++ ।   

@@ -3185,6 +3185,14 @@ THY right hand have we grasped in ours, O Indra, longing for treasure, Treasure-
 Wir haben deine rechte Hand erfaßt, Indra, nach Gut begehrend, du Herr der Güter, denn wir kennen dich als Herrn der Rinder, o Tapferer. - Gib uns den ansehnlichen bullenhaften Schatz;
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+seeking goods, O lord of goods of all goods!  
+For we know you, O hero, as lord of cattle of cows;  
+give us wondrous, fecund wealth!  
+Yours is all this around that has cattle,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wir haben deine rechte Hand ergriffen, nach Schätzen lüstern, Indra, Herr der Schätze. Wir kennen dich, o Held, als Herrn der Heerden; drum gib uns Reichthum, mannichfachen, starken.
@@ -3232,17 +3240,6 @@ Wir haben deine rechte Hand ergriffen, nach Schätzen lüstern, Indra, Herr der 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-seeking goods, O lord of goods of all goods!  
-For we know you, O hero, as lord of cattle of cows;  
-give us wondrous, fecund wealth!  
-Yours is all this around that has cattle,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3572,6 +3569,14 @@ Thine is this world of flocks and herds around thee, which with the eye of Surya
 Dir gehört der ganze Viehreichtum allenthalben, den du durch der Sonne Auge siehst. Du bist der einzige Herr der Rinder, Indra. Wir möchten an deinem verschenkten Gute Anteil haben.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+whatever you behold through the eye of the sun;  
+you alone, O Indra, are the lord of cows of the cattle;  
+may we partake of your offered treasure!  
+Unite us with wisdom, O Indra, with cows,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Dein Eigenthum ist rings der Welten Heerde, die mit der Sonne Auge du beschauest; Du Indra bist allein der Herr der Rinder, mach theilhaft uns des Gutes, das du bietest.
@@ -3620,17 +3625,6 @@ Dein Eigenthum ist rings der Welten Heerde, die mit der Sonne Auge du beschauest
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-whatever you behold through the eye of the sun;  
-you alone, O Indra, are the lord of cows of the cattle;  
-may we partake of your offered treasure!  
-Unite us with wisdom, O Indra, with cows,
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -3655,6 +3649,14 @@ O Indra, unite us in heart, with cattle,
 O bountiful one, with generous ones, with prosperity;  
 With the holy power that is made by the gods,  
 With loving kindness of the gods to whom sacrifice is made.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+unite us with the patron-singers, O bounteous one, unite us with well-being,  
+unite us with brahman, whatever is made by the gods,
+
+unite us with the favor of the gods worthy of sacrifice!
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -3689,17 +3691,6 @@ With loving kindness of the gods to whom sacrifice is made.
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-unite us with the patron-singers, O bounteous one, unite us with well-being,  
-unite us with brahman, whatever is made by the gods,
-
-unite us with the favor of the gods worthy of sacrifice!
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -4281,6 +4272,12 @@ ví ← ví (invariable)
 
 बृ᳓हस्प᳓तिः प्रथमं᳓ जा᳓यमानो महो᳓ ज्यो᳓तिषः परमे᳓ व्यो᳙मन्।  
 सप्ता᳓स्यस्तुविजातो᳓ र᳓वेण वि᳓ सप्त᳓रश्मिरधमत्त᳓मँसि
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+बृ᳓हस्प᳓तिः प्रथमं᳓ जा᳓यमानो महो᳓ ज्यो᳓तिषः परमे᳓ व्यो᳙मन्  
+सप्ता᳓स्यस् तुविजातो᳓ र᳓वेण वि᳓ सप्त᳓रश्मिर् अधमत् त᳓माँसि
 </details>
 
 <details><summary>पद-पाठः</summary>

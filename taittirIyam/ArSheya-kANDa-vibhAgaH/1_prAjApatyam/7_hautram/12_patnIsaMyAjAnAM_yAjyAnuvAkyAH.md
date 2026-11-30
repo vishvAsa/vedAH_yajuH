@@ -491,6 +491,14 @@ vocative. The comm. reads *yacchatu* at the end; he explains *tujáye* by
 May the Gods' Consorts aid us of their own free will, help us to offspring and the winning of the spoil. May Goddesses who quickly listen shelter us, both those on earth and they within the waters' realm.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+may the wives of the gods, longing, favor us;  
+may they favor us for offspring and the winning of booty.  
+Those that are of the earth and those that are in the realm of waters,  
+let those goddesses, easily invoked, grant us protection!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der Götter Frauen mögen gern uns hülfreich sein, zu Kinderschar und reichem Gut verhelfen uns; Die ihr auf Erden und im Dienst der Wasser steht, o schenkt uns Schutz, Göttinnen, die ihr gern erhört.
@@ -553,17 +561,6 @@ Der Götter Frauen mögen gern uns hülfreich sein, zu Kinderschar und reichem G
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-may the wives of the gods, longing, favor us;  
-may they favor us for offspring and the winning of booty.  
-Those that are of the earth and those that are in the realm of waters,  
-let those goddesses, easily invoked, grant us protection!
-</details>
-</details>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/05/046/08_uta_gnA.md">
 
@@ -1237,6 +1234,15 @@ Agni, the Priest, is King, Lord of the homestead, he, Jatayedas, knows all gener
 Agni ist der Hotri, der Hausherr, er der König. Als Jatavedas kennt er alle Geschlechter; der unter Göttern und Menschen der beste Opferer ist, er soll ordungsgemäß opfern.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Agni is the Hotṛ, the master of the house, he the king;  
+he knows all births, Jātavedas;  
+of the gods and of mortals,  
+as the best sacrificer, true to cosmic order, may he sacrifice!  
+And we, O Agni, master of the house of the people,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Agni ist Priester, Hausgebieter, König; der Wesenkenner kennet alle Wesen; Der unter Göttern, und der unter Menschen am besten opfert, opfre nun, der heil'ge.
@@ -1299,18 +1305,6 @@ Agni ist Priester, Hausgebieter, König; der Wesenkenner kennet alle Wesen; Der 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Agni is the Hotṛ, the master of the house, he the king;  
-he knows all births, Jātavedas;  
-of the gods and of mortals,  
-as the best sacrificer, true to cosmic order, may he sacrifice!  
-And we, O Agni, master of the house of the people,
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1597,6 +1591,13 @@ O Agni, Lord and Master of men's homesteads, with kindled fuel we have made thee
 Wir haben dich, du Hausherr der Menschen, Agni, mach uns scharf mit schneidiger Kraft!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+have made you great with kindling wood;  
+unflagging may our household fires be;  
+sharpen us with sharp fiery energy!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wir haben dich, o Agni, Hausherr der Menschen, gross gemacht durch Brennholz; vielspannig sei auch unsre Hausherrschaft, o schärfe uns mit heisser Flammenschärfe.
@@ -1659,15 +1660,5 @@ Wir haben dich, o Agni, Hausherr der Menschen, gross gemacht durch Brennholz; vi
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-have made you great with kindling wood;  
-unflagging may our household fires be;  
-sharpen us with sharp fiery energy!
-</details>
-</details>
 </details>
 </div>

@@ -1033,6 +1033,33 @@ víśvasya ← víśva- (nominal stem)
 - वध-स्नैः᳓
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम् - 1/21 व्यत्यस्त-स्वराः)</summary>
+
+(Non-differing pada-s from the almost identical RV-1.165.6)
+
+- क्व᳙
+- स्या᳓
+- वः
+- मरुतः
+- स्व-धा᳓
+- आसीत्
+- य᳓त्
+- माम् → **मा᳓म्** (स्वर-लोपः, *TS*-31, *RV*-50, *TB*-24, *TK*-16, *AV*-47, *SB-M*-42)
+- ए᳓कम्
+- सम् (तिङि चोदात्तवति पा॰ ८.१.७१, *TS*-4, *RV*-1, *TB*-68, *TK*-29, *AV*-1, *SB-M*-507, *SB-K*-470, *VS-K*-2)
+- अ᳓धत्त (*RV*-1, *TB*-8, *SB-M*-8, *SB-K*-6)
+- अहि-ह᳓त्ये
+- अह᳓म्
+- हि᳓
+- उग्रः᳓
+- तविषः᳓
+- तु᳓विष्मान्
+- वि᳓श्वस्य
+- श᳓त्रोः
+- अ᳓नमम्
+- वध-स्नैः᳓
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *kva*
@@ -1614,6 +1641,15 @@ Flying in terror from the snort of Vrtra, all Deities who were thy friends forso
 Vor dem Schnauben des Vritra weichend verließen dich alle Götter, deine Kameraden. Mit den Marut sollst du Freundschaft halten, Indra, dann wirst du alle diese Kämpfe siegreich bestehen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Fleeing from the snorting of Vṛtra,  
+all the gods, who were your companions, abandoned you;  
+with the Maruts let your friendship be, O Indra.
+
+Then you will conquer all these armies.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Vor Vritra's Schnaufen fliehend hatten alle verbundnen Götter, Indra, dich verlassen, Du mögest mit den Maruts dich verbünden, dann wirst du diese Feinde all' besiegen.
@@ -1628,18 +1664,6 @@ Vor Vritra's Schnaufen fliehend hatten alle verbundnen Götter, Indra, dich verl
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Fleeing from the snorting of Vṛtra,  
-all the gods, who were your companions, abandoned you;  
-with the Maruts let your friendship be, O Indra.
-
-Then you will conquer all these armies.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2303,6 +2327,14 @@ MAY he who hath his home with strength, the Mighty, the King supreme of earth an
 Der Bulle, der mit Bullenkräften gepaart der Allkönig über den großen Himmel und die Erde ist, dem die Soldaten treu sind, der in den Schlachten zu rufende.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+He who is the bull, sharing a common dwelling with bull-like powers,  
+sovereign of great heaven and earth,  
+of true nature, to be invoked in battles—  
+may Indra, accompanied by the Maruts, be present for our aid.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Er, der ein Stier ist, reich an Stiereskräften des grossen Himmels und der Erde Allherr, Der wahrhaft tapfre, anzuflehn in Schlachten, er mög' uns helfen, Indra mit den Maruts.
@@ -2370,14 +2402,3 @@ Er, der ein Stier ist, reich an Stiereskräften des grossen Himmels und der Erde
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-He who is the bull, sharing a common dwelling with bull-like powers,  
-sovereign of great heaven and earth,  
-of true nature, to be invoked in battles—  
-may Indra, accompanied by the Maruts, be present for our aid.
-</details>
-</details>

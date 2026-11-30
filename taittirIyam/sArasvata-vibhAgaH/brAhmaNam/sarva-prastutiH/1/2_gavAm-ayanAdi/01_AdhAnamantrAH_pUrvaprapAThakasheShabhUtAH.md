@@ -2166,6 +2166,13 @@ Dem Agni dient mit Flammenholz, erweckt den Gast durch Opferschmalz, Ihm giesst 
 Rich in oblations, dropping oil, to thee, sweet Agni, let them go. Accept with favour these my brands.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+pour oblations into him.  
+Towards you, Agni, let the oblation-bearing  
+ladles dripping with clarified butter approach, o desired one;
+</details>
+
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
 
 उप॑ त्वाग्ने ह॒विष्म॑तीर्घृ॒ताची॑र्यन्तु हर्यत।  
@@ -2226,6 +2233,14 @@ Rich in oblations, dropping oil, to thee, sweet Agni, let them go. Accept with f
 हे अग्ने त्वां हविष्मतीः हविष्मत्यः ब्रह्मौदनसम्पृक्ताः घृताचीः घृताच्यः घृताञ्चनाः घृतसम्पृक्ताः। उभयत्रापि 'वा छन्दसि' इति पूर्वसवर्णदीर्घत्वम् । ईदृश्यः समिधः उपयन्तु उपगच्छन्तु । त्वं च ताः हर्यत हर्य प्रतिगृहाण । हर्य गतौ, वचनव्यत्ययः । यद्वा - हे हर्यत! भजनीय! । औणादिकोऽतच्प्रत्ययः । ता मय मदीयाः समिधो जुषस्व सेवस्व प्रीत्या वा स्वीकुरु ॥
 </details>
 
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+अथ द्वितीयमाह—  
+उप त्वाऽग्ने हविष्मतीः । घृताचीर्यन्तु हर्यंत । जु॒षस्य॑ स॒मिधो मर्म, इति ।  
+हे हर्यत भजनीय वह्ने हविष्मतीर्ब्रह्मादनाख्यहविष्मत्यो घृताचीर्-घृताच्यो घृतसंपृक्ता एताः समिधस्त्वामुपयन्तु ।  
+मम समिधो जुपस्व प्रीत्या सेवस्त्र ।
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - अग्निर्देवता
@@ -2271,24 +2286,6 @@ Rich in oblations, dropping oil, to thee, sweet Agni, let them go. Accept with f
 </details>
 
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-pour oblations into him.  
-Towards you, Agni, let the oblation-bearing  
-ladles dripping with clarified butter approach, o desired one;
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ द्वितीयमाह—  
-उप त्वाऽग्ने हविष्मतीः । घृताचीर्यन्तु हर्यंत । जु॒षस्य॑ स॒मिधो मर्म, इति ।  
-हे हर्यत भजनीय वह्ने हविष्मतीर्ब्रह्मादनाख्यहविष्मत्यो घृताचीर्-घृताच्यो घृतसंपृक्ता एताः समिधस्त्वामुपयन्तु ।  
-मम समिधो जुपस्व प्रीत्या सेवस्त्र ।
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2542,6 +2539,16 @@ _________
 हे ऽङ्गिरो ऽग्ने तं त्वा तादृशं देवानाम् आह्वातारं त्वां समिद्भिर् घृतेन च वर्धयामः। हे यविष्ठ्य युवतम बृहज्ज्वालाधिक्यं यथा भवति तथा शोच दीप्यस्व।
 </details>
 
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+अथ तृतीयमाह—  
+तं त्वा॑ समिद्भिरङ्गिरः ।  
+घृ॒तेन॑ वर्धयामसि ।  
+बृहच्छोंचा यविष्ठ्य, इति ।  
+हेऽङ्गिरोऽङ्गसौष्ठवयुक्त वह्ने तं तादृशं सर्वकर्मसु प्रसिद्धं त्वां समिद्भिर्घृतेन च वर्धयामसि वयं वर्धयामः ।  
+हे यविष्ठ्य युवतमाने बृहच्छांचा महत्त्रं यथा भवति तथा दीप्यस्व ।
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
 
 मनुष्यों को उक्त अग्नि की नित्य वृद्धि करनी चाहिये, इस विषय का उपदेश अगले मन्त्र में किया है ॥
@@ -2604,6 +2611,21 @@ Thee, such, O Angiras, with brands and sacred oil we magnify, O very brilliant, 
 <details><summary>Geldner</summary>
 
 Wir machen dich groß, o Angiras, mit Brennhölzern, mit Schmalz. Flamme hoch, du Jüngster!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+enjoy my fuel-sticks.  
+Thee, Agni, with fuel, o Aṅgiras,  
+with clarified butter we magnify,  
+shine brightly, youngest one.
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+sit down as Hotṛ upon the strew.  
+As such, O Aṅgiras, with firesticks  
+and with ghee we magnify you;
 </details>
 
 <details><summary>Grassmann</summary>
@@ -2673,27 +2695,6 @@ Dich, Angiras, verherrlichen mit Brennholz und mit Butter wir, Erstrahle hell, o
 </details>
 
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-enjoy my fuel-sticks.  
-Thee, Agni, with fuel, o Aṅgiras,  
-with clarified butter we magnify,  
-shine brightly, youngest one.
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-अथ तृतीयमाह—  
-तं त्वा॑ समिद्भिरङ्गिरः ।  
-घृ॒तेन॑ वर्धयामसि ।  
-बृहच्छोंचा यविष्ठ्य, इति ।  
-हेऽङ्गिरोऽङ्गसौष्ठवयुक्त वह्ने तं तादृशं सर्वकर्मसु प्रसिद्धं त्वां समिद्भिर्घृतेन च वर्धयामसि वयं वर्धयामः ।  
-हे यविष्ठ्य युवतमाने बृहच्छांचा महत्त्रं यथा भवति तथा दीप्यस्व ।
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2942,6 +2943,21 @@ _________
 अयं अग्निः समिध्यमानः दीप्यमानः प्रथमः आद्यः प्रथमानो वा नु क्षिप्रं पादपूरणे वा धर्मो धारयिता विश्वस्य विश्ववारः विश्वं वरणीयं यस्य सः सर्ववरिष्ठः विश्वे वाराः काला वा यस्य स विश्ववारः नित्यः । शोचिष्केशः शोचींषि ज्वालाः केशस्थानीया यस्य । घृतनिर्णिक् घृतरूपः घृताधीनरूपसमृद्धिः घृताधीनशुद्धिर्वा । णिजिर् शौचपोषणयोः, भावे क्विप् । पावकः सर्वस्य सुयज्ञः शोभमानो यज्ञो येन । 'नञ् सुभ्याम्'इत्युत्तरपदान्तोदात्तत्वम् । ईदृशोऽयं देवान् यजथाय देवानां यागाय । कर्मणि षष्ठी व्यत्ययेन न प्रवर्तते । अक्तुभिः व्यक्तिहेतुभिस्स्वतेजोभिः समज्यते सम्यगक्तः क्रियते, महाप्रकाशः क्रियत इति यावत् ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+यदुक्तं ब्राह्मणे - “त्रिष्टुम्भी राजन्यस्य " इति, तत्र प्रथममाह—  
+समिध्यमा॑नः प्रथमो नु धर्मः । सम॒क्तुर्भिर- ज्यते विश्ववारः (१०) । शोचिष्कैशो घृतनिर्णि- क् पावकः । सुय॒ज्ञो अ॒ग्निर्य॒जथा॑य दे॒वान्, इति ।  
+अयमग्निर्देवान्यजथाय यष्टुमभिर्धृताक्ताभिः समिद्भिः समज्यते सम्यग-भिव्यज्यते दीप्यते ।  
+कीदृशोऽग्निः सर्वैर्यजमानैः सर्वत्र समिध्यमानः प्रथमो नु सर्वासां देवतानां मध्येऽवश्यं प्रथमभावी ।  
+अत एवान्यत्राऽऽम्नातम् “ अनिग्निः प्रथमो देवतानाम् " इति ।  
+धर्मो विश्वस्य धारयिता ।  
+विश्ववारोऽ-अनिष्टं सर्व निवारयितुं समर्थः ।  
+शोचींषि ज्वाला : केशस्थानीया यस्यासौ शोचिष्केशः ।  
+घृतेन निर्णिज्यते निःशेषेण वोध्यते धूमरहितज्वालायुक्तः क्रियत इति घृतनिर्णिक् ।  
+पावकः सर्वस्य शोधकः ।  
+सुयज्ञः शोभनज्योतिष्टोमा-दियज्ञहेतुः ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -2976,6 +2992,19 @@ He who is inflamed after the primitive ordinances, is anointed with ointments 1,
 <details><summary>Geldner</summary>
 
 Den ersten Bestimmungen gemäß entzündet, wird er mit Salben gesalbt, allbegehrt, flammenhaarig, in Schmalz festlich gekleidet, der lautere gutopfernde Agni, um den Göttern zu opfern.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Being kindled, the first ordinance now,  
+anointed with unguents, possessing all boons,
+
+hair of flames, robed in clarified butter, purifying,  
+sacrificial Agni, for sacrificing to the gods.  
+Having clarified butter as womb is Agni;  
+kindled with clarified butter, clarified butter is his food;  
+streams dripping with clarified butter bear you;  
+drinking clarified butter, sacrificer of good sacrifices, sacrifice to the gods.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -3046,37 +3075,6 @@ Entzündet nach althergebrachten Bräuchen wird er der reiche nun gesalbt mit Sa
 </details>
 
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Being kindled, the first ordinance now,  
-anointed with unguents, possessing all boons,
-
-hair of flames, robed in clarified butter, purifying,  
-sacrificial Agni, for sacrificing to the gods.  
-Having clarified butter as womb is Agni;  
-kindled with clarified butter, clarified butter is his food;  
-streams dripping with clarified butter bear you;  
-drinking clarified butter, sacrificer of good sacrifices, sacrifice to the gods.
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-यदुक्तं ब्राह्मणे - “त्रिष्टुम्भी राजन्यस्य " इति, तत्र प्रथममाह—  
-समिध्यमा॑नः प्रथमो नु धर्मः । सम॒क्तुर्भिर- ज्यते विश्ववारः (१०) । शोचिष्कैशो घृतनिर्णि- क् पावकः । सुय॒ज्ञो अ॒ग्निर्य॒जथा॑य दे॒वान्, इति ।  
-अयमग्निर्देवान्यजथाय यष्टुमभिर्धृताक्ताभिः समिद्भिः समज्यते सम्यग-भिव्यज्यते दीप्यते ।  
-कीदृशोऽग्निः सर्वैर्यजमानैः सर्वत्र समिध्यमानः प्रथमो नु सर्वासां देवतानां मध्येऽवश्यं प्रथमभावी ।  
-अत एवान्यत्राऽऽम्नातम् “ अनिग्निः प्रथमो देवतानाम् " इति ।  
-धर्मो विश्वस्य धारयिता ।  
-विश्ववारोऽ-अनिष्टं सर्व निवारयितुं समर्थः ।  
-शोचींषि ज्वाला : केशस्थानीया यस्यासौ शोचिष्केशः ।  
-घृतेन निर्णिज्यते निःशेषेण वोध्यते धूमरहितज्वालायुक्तः क्रियत इति घृतनिर्णिक् ।  
-पावकः सर्वस्य शोधकः ।  
-सुयज्ञः शोभनज्योतिष्टोमा-दियज्ञहेतुः ।
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3168,6 +3166,13 @@ Having drunk the ghee, the sweet, the delightful product of the cow,
 As a father his son [4], do thou protect him.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+the gods made the messenger, the oblation-bearer;  
+of wide course, having clarified butter as womb, offered unto,  
+a dazzling sight they placed in the urging \[offering\].
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 आ॒यु॒र्दा अ॑ग्ने ह॒विषो॑ जुषा॒णो घृ॒तप्र॑तीको घृ॒तयो॑निरेधि ।  
@@ -3243,20 +3248,8 @@ As a father his son [4], do thou protect him.
 
 हविषो जुषाण आज्यं सेवमानः । घृतप्रतीको घृतोपक्रमः, आघारादीनां घृतेन हूयमानत्वात् । अवसानेऽपि घृतमेव योनिर्ज्वालोत्पत्तिकारणं यस्यासौ घृतयोनिः, तादृशस्त्वम् । मधु स्वादुतमं चारु शोधितत्वेन निर्मलं गव्यं गोसंबन्धि घृतं पीत्वा पिता पुत्रमिवेमं यजमानमभितो रक्ष ।
 </details>
-</details>
 
-</div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-the gods made the messenger, the oblation-bearer;  
-of wide course, having clarified butter as womb, offered unto,  
-a dazzling sight they placed in the urging \[offering\].
-</details>
-
-<details><summary>सायण-टीका</summary>
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
 
 पितेव पुत्रमभिरक्षतादिमम् (११), इति ।  
 ष हविषो जुषाणो हवींषि सेवमानो घृतप्रतीको घृतयोनिः सन्नायुर्दा एधि, अस्माकमायुष्प्रदो भव ।  
@@ -3264,6 +3257,8 @@ a dazzling sight they placed in the urging \[offering\].
 यथा पिता पुत्रं रक्षति तद्वत् ।
 </details>
 </details>
+
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3525,6 +3520,17 @@ _________
 हे अग्ने! त्वां समिधानं संदीप्यमानम् । 'बहुलं छन्दसि'इति शपो लुक् । हे 'यविष्ठ! युवतम! मिश्रयितृतम! वा हविषां देवैः । देवा द्युलोकनिवासिनः ऋत्विजो वा दूतं कार्याणां निर्वोढारं हव्यवाहं हविषो वोढारं चक्रिरे । उरुज्रयसं उरूणां महतामप्यभिभवितारं उरूणि वा ज्रयांसि अभिभवनानि यस्य । जृ अभिभवे, 'परादिश्छन्दसि' इत्युत्तरपदाद्युदात्तत्वम् । घृतयोनिं घृतयोनिकं उदकस्य कारणं वा त्वेषं दीप्यमानं, कदा आहुतं आहुत्याराधितं ईदृशं त्वां चक्षुर्दधिरे देवाः चक्षुस्स्थानीयं कृतवन्तः, क्व चोदयन्वति चोदकः विधिः तद्वति चोदिते कर्मणि । चोदयद्वतीति वक्तव्ये नकारश्छान्दसः, लुप्तायामपि वा विभक्तौ 'उगिदचाम्'इति सुप् प्रवर्तते । यद्वा - चोदयतेरौणादिकेऽप्रत्यये चोदयशब्दान्मतुपि नलोपे 'अनो नुट्'इति नुट् । यद्बा - पचाद्यजन्ताच्चोदयशब्दात् मतुपि नकारोपजनः । यद्वा - देवास्त्वां दूतं चक्रिरे चक्षुस्स्थानीयं दधिरे च, क्व उदयन्वति उदयवति फलवति कर्मणि । पर्वूवन्नकारोपजनः ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+– यदुक्तं ब्राह्मणे — "जगतीभिर्वैश्यस्य" इति, तत्र प्रथममाह—  
+त्वामग्ने समिधानं यविष्ठ ।  
+देवा दूतं चक्रिरे हव्यवाहम् ।  
+उरुज्रयसं घृतयोनिमाहुतम् ।  
+त्वेषं चक्षुर्दधिरे चोदयन्वति, इति ।  
+हे यविष्ठ युवतमा समिध्यमानं सम्यक्प्रकाशमानं त्वां देवाः सर्वे हव्यवाहं हविषां वोढारं दूतं चक्रिरे ।  
+अत एवान्यत्राऽम्नातम् — "अग्निर्देवानां दूत आसीत्" इति ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -3553,6 +3559,13 @@ Thee, O Agni, when kindled, O youngest one, the gods have made their messenger a
 <details><summary>Geldner</summary>
 
 Dich, den Entzündeten, du jüngster Agni, haben die Götter zu ihrem Boten und Opferfahrer gemacht. Den Breitbahnigen, Schmalzgebetteten, mit Schmalz Begossenen haben sie zum funkelnden Auge, das die Gedanken weckt, gemacht.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Thee, Agni, offered unto with clarified butter from of old,  
+desiring favor, with good fuel they kindled;  
+he, grown great, sprinkled by the plants,
 </details>
 
 <details><summary>Grassmann</summary>
@@ -3618,27 +3631,6 @@ Dich, den entflammten, machte sich die Götterschar zum Boten, jüngster Agni, d
 </details>
 
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Thee, Agni, offered unto with clarified butter from of old,  
-desiring favor, with good fuel they kindled;  
-he, grown great, sprinkled by the plants,
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-– यदुक्तं ब्राह्मणे — "जगतीभिर्वैश्यस्य" इति, तत्र प्रथममाह—  
-त्वामग्ने समिधानं यविष्ठ ।  
-देवा दूतं चक्रिरे हव्यवाहम् ।  
-उरुज्रयसं घृतयोनिमाहुतम् ।  
-त्वेषं चक्षुर्दधिरे चोदयन्वति, इति ।  
-हे यविष्ठ युवतमा समिध्यमानं सम्यक्प्रकाशमानं त्वां देवाः सर्वे हव्यवाहं हविषां वोढारं दूतं चक्रिरे ।  
-अत एवान्यत्राऽम्नातम् — "अग्निर्देवानां दूत आसीत्" इति ।
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3902,6 +3894,22 @@ _________
 हे अग्ने! प्रदिवः प्राचीने काले । प्रदिव इत्यकारान्त इत्येके । यद्वा - प्रगतं द्यौः प्रदिवं तत्र प्रदिवे काले । 'अच्'इति योगविभागादचि समासान्ते 'परादिश्छन्दसि'इत्युत्तरपदान्तोदात्तत्वम् । सर्वया पुराणमर्थमाचष्टे । घृतेन सुषमिधा सुसमिन्धनेन आहुतं आहवनेन तर्पितं समीधिरे संदीपयन्ति । के सुम्नायवः सुम्नं सुखं धनं वा आत्मन इच्छन्तः । 'क्याच्छन्दसि'इत्युप्रत्ययः, 'देवसुम्नयोर्यजुषि'इति दीर्घत्वम् । स त्वं ओषधीभिर्वावृधानः वर्धमानः 'बहुलं छन्दसि'इति शपः श्लुः; 'तुजादीनाम्'इत्यभ्यासस्य दीर्घत्वम् । उक्षितः आहुत्यादिभिस्सिक्तः तर्पितो वा । उरुज्रयांसि महाभिभवशक्तीनि पार्थिवानि पृथिव्यां भवानि रक्षांसि वितिष्ठसे वितिष्ठस्व अधितिष्ठ विशिष्टानि वा स्थापय । 'समवप्रविभ्यस्स्थः'इत्यात्मनेपदम् । अथ स्वरानुरोधादन्यथा व्याख्यायते - ज्रयांसि बाधकानि पार्थिवानि उरूणि महान्ति वितिष्ठस्व । 'सुपां सुलुक्'इति विभक्तेर्लुक् क्रियाविशेषणं वा ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+उरुज्रयसमुरूणि ज्रयांसि वैरिणामभिभवनानि यस्यासावुर्ज्रयास्तादृशं घृतयोनिं घृतेनोत्पन्नज्वालमाहुतमाहुतिभिराराधितं त्वेषं दीप्यमानं त्वां चोदयन्वति विधायकवाक्ययुक्ते कर्मणि चक्षुर्दधिरे चक्षुः-स्थानीयम् कृतवन्तो देवाः ।  
+यथा लोके चक्षुषा रूपं स्पष्टं प्रकाश्यते तथा त्वया विधिवाक्योक्तानि कर्माणि संपाद्यन्त इत्यर्थः ।  
+अथ द्वितीयमाह—  
+त्वमग्ने दिव आहुतं घृतेनेति [[पाठः]] ।  
+सुम्नायवः सुषमिधा समधिरे ।  
+स वावृधान ओषधीभिरुक्षितः ।  
+उरु ज्रयांसि पार्थिवा वितिष्ठसे, इति ।  
+सुम्नं सुखमात्मन इच्छतीति सुम्नायव ऋत्विजस्ते दिवे प्रकृष्ट-स्वर्गार्थं यद्वा मदिवः प्रकृष्ट-स्वर्गान्-निमित्त-भूतात् ।  
+हे त्वां घृतेनाऽऽहुतं सर्वत आराधितं सुषमिधा शोभनया समिधा समीधिरे सम्यगुद्दीपितवन्तः ।  
+स त्वमोषधीभिरोषध्युपलक्षिताभिर्वावृधानोऽत्यन्तं वर्धमान उक्षितो घृतेन सिक्तः ।  
+पार्थिवा पार्थिवानियांसि बाधकान्युरु वितिष्ठसेऽत्यन्तविश्लिष्टानि स्थापय ।  
+अथ तृतीयम् आह—
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -3937,6 +3945,12 @@ Thee, O Agni, on whom offerings of ghee are poured, (men) desirous of thy favour
 <details><summary>Geldner</summary>
 
 Dich, Agni, den seit langem mit Schmalz Begossenen haben sie um Gunst bittend mit gutem Brennholz angezündet. Erstarkt, durch die Pflanzen groß geworden, verbreitest du dich über die irdischen Bahnen.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+spreadest over the wide terrestrial realms.  
+Having clarified butter for face and seated at the helm of cosmic order,
 </details>
 
 <details><summary>Grassmann</summary>
@@ -4002,31 +4016,6 @@ Dich Agni haben huldbegier'ge einst entflammt, mit schönem Brennholz und mit Bu
 </details>
 
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-spreadest over the wide terrestrial realms.  
-Having clarified butter for face and seated at the helm of cosmic order,
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-उरुज्रयसमुरूणि ज्रयांसि वैरिणामभिभवनानि यस्यासावुर्ज्रयास्तादृशं घृतयोनिं घृतेनोत्पन्नज्वालमाहुतमाहुतिभिराराधितं त्वेषं दीप्यमानं त्वां चोदयन्वति विधायकवाक्ययुक्ते कर्मणि चक्षुर्दधिरे चक्षुः-स्थानीयम् कृतवन्तो देवाः ।  
-यथा लोके चक्षुषा रूपं स्पष्टं प्रकाश्यते तथा त्वया विधिवाक्योक्तानि कर्माणि संपाद्यन्त इत्यर्थः ।  
-अथ द्वितीयमाह—  
-त्वमग्ने दिव आहुतं घृतेनेति [[पाठः]] ।  
-सुम्नायवः सुषमिधा समधिरे ।  
-स वावृधान ओषधीभिरुक्षितः ।  
-उरु ज्रयांसि पार्थिवा वितिष्ठसे, इति ।  
-सुम्नं सुखमात्मन इच्छतीति सुम्नायव ऋत्विजस्ते दिवे प्रकृष्ट-स्वर्गार्थं यद्वा मदिवः प्रकृष्ट-स्वर्गान्-निमित्त-भूतात् ।  
-हे त्वां घृतेनाऽऽहुतं सर्वत आराधितं सुषमिधा शोभनया समिधा समीधिरे सम्यगुद्दीपितवन्तः ।  
-स त्वमोषधीभिरोषध्युपलक्षिताभिर्वावृधानोऽत्यन्तं वर्धमान उक्षितो घृतेन सिक्तः ।  
-पार्थिवा पार्थिवानियांसि बाधकान्युरु वितिष्ठसेऽत्यन्तविश्लिष्टानि स्थापय ।  
-अथ तृतीयम् आह—
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -4300,6 +4289,12 @@ _________
 घृतप्रतीकं घृतारम्भं ऋतस्य वज्रस्य यज्ञस्य सत्यस्य वा धूर्षदं धुरि सीदन्तं निर्वोढृतया अग्निं मित्रंन मित्रमिव समिधानः संदीपयन् ऋञ्जते अलङ्करोति । ऋज भर्जने भौवादिकः । व इति ऋत्विग्यजमानावुच्येते युष्माकमृतस्येति, युष्माकं वा मध्ये कश्चित् समिधान इति । स चाग्निः इन्धानः अस्माकं धियं दीपयन् अक्रः कैश्चिदप्यनपक्रान्तः । क्रमेः कर्मणि छान्दसो डः, उञ्छादिर्द्रष्टव्यः । विदथेषु यज्ञेषु दीद्यत् दीप्यमानः । दीद्यतिर्दीप्तिकर्मा । शुक्रवर्णो शुक्लवर्णां निर्मलरूपां धियं प्रजां कर्म वा नः अस्माकं उद्यसते उद्यच्छते । 'समुदाञ्भ्यः'इत्यात्मनेपदं 'सिब्बहुलं लेटि'इति सिप् । उकारोऽवधारणार्थः शुक्रवर्णमेवेति ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+घृ॒तप्र॑तीकं च ऋ॒तस्य॑ पू॒षद॑म् । अ॒ग्निं मि॒त्रं न स॑मि-धान ऋते (१२) । इन्धा॑नो अक्रो विदर्थेषु दीद्य॑त् । शुक्रव॑र्णामुदु॑ नो यश्सते॒ यच्छते धिय॑म् इति ।  
+हे ऋत्विग्यजमानाः, युष्मत्संबन्धिन ऋतस्य यज्ञस्य धूर्षदं धुरि सीदन्तं निर्वाहकमित्यर्थः, तादृशं घृतप्रतीकमग्निं समिधानो दीपयन् अयम् अध्वर्युः मित्रं न मित्रम् इव ऋञ्जते ऽलं करोति । इन्धानः स्वयं दीप्यमानः अक्रः केनापि नाऽऽक्रान्तः ऽयमग्निः विदथेषु दीद्यत् अस्मान् प्रकाशयन् नः अस्मादीकां अस्मादीयां शुक्रवर्णां निर्मलरूपां धियं प्रज्ञाम् उदुयंसते ऽत्यन्तम् उद्यच्छते ऽभिवर्धयतीत्यर्थः ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -4339,6 +4334,15 @@ Who kindles Agni, butter-faced, that draws aloft Your sacrifice, he strives to w
 <details><summary>Geldner</summary>
 
 Eurem Agni, dem Schmalzgesicht, der auf der Deichsel des rechten Werkes sitzt, läßt der Anzündende den Vortritt wie einem verbündeten Freund. Entflammt bei den Opfern leuchtend möge er wie ein Elefant unser lichtfarbenes Gedicht emporheben.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+men adorn Agni as a friend when kindled.
+
+Kindled, the swift horse shining at assemblies,  
+will lift up our bright-hued prayer.  
+Make the offspring dwell together, Agni,
 </details>
 
 <details><summary>Grassmann</summary>
@@ -4404,24 +4408,6 @@ Der, Fett im Antlitz, eures Opfers Deichsel zieht, zu Agni wie zum Freunde streb
 </details>
 
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-men adorn Agni as a friend when kindled.
-
-Kindled, the swift horse shining at assemblies,  
-will lift up our bright-hued prayer.  
-Make the offspring dwell together, Agni,
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-घृ॒तप्र॑तीकं च ऋ॒तस्य॑ पू॒षद॑म् । अ॒ग्निं मि॒त्रं न स॑मि-धान ऋते (१२) । इन्धा॑नो अक्रो विदर्थेषु दीद्य॑त् । शुक्रव॑र्णामुदु॑ नो यश्सते॒ यच्छते धिय॑म् इति ।  
-हे ऋत्विग्यजमानाः, युष्मत्संबन्धिन ऋतस्य यज्ञस्य धूर्षदं धुरि सीदन्तं निर्वाहकमित्यर्थः, तादृशं घृतप्रतीकमग्निं समिधानो दीपयन् अयम् अध्वर्युः मित्रं न मित्रम् इव ऋञ्जते ऽलं करोति । इन्धानः स्वयं दीप्यमानः अक्रः केनापि नाऽऽक्रान्तः ऽयमग्निः विदथेषु दीद्यत् अस्मान् प्रकाशयन् नः अस्मादीकां अस्मादीयां शुक्रवर्णां निर्मलरूपां धियं प्रज्ञाम् उदुयंसते ऽत्यन्तम् उद्यच्छते ऽभिवर्धयतीत्यर्थः ।
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -5412,6 +5398,10 @@ _______
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/2_gavAm-ayanAdi/01_AdhAnamantrAH_pUrvaprapAThakasheShabhUtAH/41_apeta_vIta_vi.md">
+अ᳓पेत वी᳓त वि᳓ च सर्पता᳓तः ।   
+ये᳓ ऽत्र स्थ᳓ पुराणा᳓ ये᳓ च नू᳓तनाः ।  
+अ᳓दादिदय्ँ᳓ यमो᳙ ऽवसा᳓नम् पृथिव्याः᳓ ।  
+अ᳓क्रन्न् इम᳓म् पित᳓रो लोक᳓म् अस्मै ॥16॥
 </div>
 
 <div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/45_apeta_vIta.md">
@@ -5946,13 +5936,8 @@ let your soul be united in affection, united in affection my bodies.
 
 - **[75_8]** Brl स᳓म्प्रियः᳓
 </details>
-</details>
 
-</div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
 
 “ सं या वः ” इति मन्त्रस्य संहितायामाम्नातत्वात्प्रतीकमात्रं सूत्रे दर्शितम् ।  
 इह तु सर्वोऽप्येवमाम्नातः —  
@@ -5968,6 +5953,8 @@ let your soul be united in affection, united in affection my bodies.
 ऋत्विग्भिः सह शरीरे बहुत्वम् ।
 </details>
 </details>
+
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -6114,17 +6101,14 @@ may the fires separately, sharing my vow, be shaped for my preeminence.
 
 - यथा कुड्यस्यान्तर्दार्ढ्यार्थं काष्ठपाशाणादयः श्लिष्यन्ते तद्वान्मप्राग्निं चिन्वतो यजमानस्य ज्यैष्ठ्यायोत्कर्षार्थमिमे द्यावापृथिव्यौ कल्पेतां स्वोचितमुपकारं संपादयताम् ।  समानं व्रतं कर्म येषां ते सव्रता एकस्मिकर्मण्यवस्थिता आवहनीयाद्यग्नयोऽपि पृथक्कल्पतां स्वस्वोचितव्यापारं संपादयन्तु ।
 </details>
-</details>
 
-</div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
 
 द्यावापृथिव्यादयः सर्वे मम ज्यैष्ठयायोत्तमफलसिद्धये सवता सवितृ बलेन कर्मणा युक्ताः सन्तः स्वस्वव्यापारक्षमा भवन्तु ।
 </details>
 </details>
+
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -6250,13 +6234,8 @@ fitting with these two spring seasons, may they enter into [me] like the gods in
   “उवाच ह विश्वामित्रोऽददित्स ब्रह्मणाऽन्नं यस्यैता उपधीयान्तै य उ चैना एवं वेददिति” (सं. का. ५ प्र. ४ अ. २) इति।  
   यस्य यजमानस्यावकायुक्ता ऋतव्या उप धीयन्ते, योऽप्येता जानाति स उपधाता च ब्रह्मणा मुख्यया ब्राह्मणवृत्त्याऽन्नमददित्सर्वथाऽप्यन्नं भक्षयत्येवेति विश्वामित्रः स हायमुवाच ।   तस्मादेताः स्तुत्या इत्यर्थः ।
 </details>
-</details>
 
-</div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
 
 सामनस्यभिधायिकाया ऋचः पाठस्तु—  
 अग्नयः सम॑नसः ।  
@@ -6267,6 +6246,8 @@ fitting with these two spring seasons, may they enter into [me] like the gods in
 यथा देवा इन्द्रमभिसंविशन्ति तद्वत् ।
 </details>
 </details>
+
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -7031,6 +7012,29 @@ shining through all the quarters, beam out; bestow nourishment upon our two-foot
 - **[78_1]** Ch ग्निरग्ने
 </details>
 
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+अथाऽऽहवनीयदेशं प्रति गमनमन्त्रमाह—  
+प्राचीमनुप्रदिशं प्रहि विद्वान् ।  
+अग्ने पुरो धि ।  
+विश्वा आशा दीदीद्यानो विभा हि ।  
+ऊर्जे नो धेहि द्विपदे चतु॑ष्पदे ( १ ), इति ।  
+तत् त्वं विद्वान्मार्गं जानन्प्राचीं प्रदिशमनु प्रागाख्यां प्रकृष्टां दिशमनु- लक्ष्य प्रेहि प्रकर्षेण गच्छ ।  
+गत्वा चेहाऽऽयतने प्रथममाहितस्य गार्हपत्य- स्याऽग्रतोऽग्निः पूर्वदिग्वर्ती वह्निर्भव ।  
+ततो दीदीदीनः प्रकाशमानो विश्वा आशाः सर्वा दिशो विभाहि विशेषेण प्रकाशय नोऽस्मदीयाय द्विपदे मनुष्याय चतुष्पदे पशवे चोर्जं धेहि अन्नरसं संपादय ।  
+तत्र प्रथममाह—  
+प्राचीम् अनुंप्रदिशं प्रेहि विद्वान् ।  
+अमेरंगे पुरो अग्निर्भवेह२२- ।  
+विश्वा आशा दीर्घानो विभोहि (२२) ।  
+उजै नो हि द्विपदे चतु॑ष्पदे, इति ।  
+हे प्राचीं पूर्वी प्रदिशं प्रकृष्टां दिशम् अनुलक्ष्य विद्वान् मार्गाभिज्ञः प्रेहि प्रक-र्षेण गच्छ ।  
+अग्नेर् गार्हपत्यस्येह पुरो ऽग्निर् भव अस्मिन् देवयजने पूर्वदिग्वर्ती वह्निर् भव ।  
+दीद्यानः स्वयं प्रकाशमानो विश्वा आशा विभाहि सर्वा दिशः प्रकाशय ।  
+नो ऽस्मदीयाय द्विपदे मनुष्याय चतुष्पदे पशवे चोर्ज रसं धेहि संपादय ।  
+अयं मत्रोमन्त्रो " धर्मः शिरः " इत्य् अनुवाके ऽपि समान्नातः ।  
+प्रयोजनं तु द्विरानातस्य सूत्रान्तरे द्रष्टव्यम् ।
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
 
 पदार्थान्वयभाषाः -  हे (अग्ने) शत्रुओं के जलानेहारे सभापति ! तू (प्राचीम्) पूर्व (प्रदिशम्) दिशा की ओर को (अनु, प्र, इहि) अनुकूलता से प्राप्त हो, (इह) इस राज्यकर्म में (अग्नेः) आग्नेय अस्त्र आदि के योग से (पुरोऽअग्निः) अग्नि के तुल्य अग्रगामी (विद्वान्) कार्य्य के जाननेवाले विद्वान् (भव) होओ (विश्वाः) समस्त (आशाः) दिशाओं को (दीद्यानः) निरन्तर प्रकाशित करते हुए सूर्य्य के समान (नः) हम लोगों के (द्विपदे) मनुष्यादि और (चतुष्पदे) गौ आदि पशुओं के लिये (ऊर्ज्जम्) अन्नादि पदार्थ को (धेहि) धारण कर तथा विद्या, विनय और पराक्रम से अभय का (वि, भाहि) प्रकाश कर ॥६६ ॥
@@ -7063,24 +7067,6 @@ shining through all the quarters, beam out; bestow nourishment upon our two-foot
 </details>
 
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-तत्र प्रथममाह—  
-प्राचीम् अनुंप्रदिशं प्रेहि विद्वान् ।  
-अमेरंगे पुरो अग्निर्भवेह२२- ।  
-विश्वा आशा दीर्घानो विभोहि (२२) ।  
-उजै नो हि द्विपदे चतु॑ष्पदे, इति ।  
-हे प्राचीं पूर्वी प्रदिशं प्रकृष्टां दिशम् अनुलक्ष्य विद्वान् मार्गाभिज्ञः प्रेहि प्रक-र्षेण गच्छ ।  
-अग्नेर् गार्हपत्यस्येह पुरो ऽग्निर् भव अस्मिन् देवयजने पूर्वदिग्वर्ती वह्निर् भव ।  
-दीद्यानः स्वयं प्रकाशमानो विश्वा आशा विभाहि सर्वा दिशः प्रकाशय ।  
-नो ऽस्मदीयाय द्विपदे मनुष्याय चतुष्पदे पशवे चोर्ज रसं धेहि संपादय ।  
-अयं मत्रोमन्त्रो " धर्मः शिरः " इत्य् अनुवाके ऽपि समान्नातः ।  
-प्रयोजनं तु द्विरानातस्य सूत्रान्तरे द्रष्टव्यम् ।
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

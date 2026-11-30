@@ -826,31 +826,68 @@ Who carouse in company with Yama.
 पितृणा᳓ञ् +++(←६.४.५ छन्दस्युभयथा)+++ च म᳓न्मभिः+++(=मननीयैः)+++  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/03/53_mano_nvAhvAmahe.md">
+<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/057/03_mano_nvA.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
-<details><summary>Griffith</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-We call the spirit hither with a hero-celebrating strain, Yea, with the Fathers’ holy hymns.
+- देवता - विश्वेदेवाः
+- ऋषिः - बन्धुः श्रुतबन्धुर्विप्रबन्धुर्गौपायनाः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>Keith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Mind let us summon hither  
-With the praise of Naraśansa  
-And the reverence of the Pitrs.
+म᳓नो नु᳓ आ᳓ हुवामहे  
+नाराशंसे᳓न सो᳓मेन  
+पितॄणां᳐᳓ च म᳓न्मभिः
 </details>
 
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>Vedaweb annotation</summary>
 
-We call back the mind with the nārāśaṃsa stoma,  
-and with the thoughts of the Fathers.
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular;; repeated line
+_________
+**Morph**  
+ā́ ← ā́ (invariable)  
+{}
+
+huvāmahe ← √hū- (root)  
+{number:PL, person:1, mood:IND, tense:PRS, voice:MED}
+
+mánaḥ ← mánas- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+nú ← nú (invariable)  
+{}
+
+nārāśaṁséna ← nārāśaṁsá- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+sómena ← sóma- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+ca ← ca (invariable)  
+{}
+
+mánmabhiḥ ← mánman- (nominal stem)  
+{case:INS, gender:N, number:PL}
+
+pitr̥̄ṇā́m ← pitár- (nominal stem)  
+{case:GEN, gender:M, number:PL}
 </details>
 
-<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+<details><summary>मूलम् - शाकलम्</summary>
 
-We call back the mind now with a song of praise honoring men,  
-and with the thoughts of the Fathers.
+मनो॒ न्वा हु॑वामहे नाराशं॒सेन॒ सोमे॑न ।  
+पि॒तॄ॒णां च॒ मन्म॑भिः ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -905,6 +942,12 @@ and with the thoughts of the Fathers.
 पितॄणां च मन्मभिः ॥
 </details>
 
+<details><summary>पद-पाठः</summary>
+
+मनः॑ । नु । आ । हु॒वा॒म॒हे॒ । ना॒रा॒शं॒सेन॑ । सोमे॑न ।  
+पि॒तॄ॒णाम् । च॒ । मन्म॑ऽभिः ॥
+</details>
+
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 मनः॑। नु। आ। ह्वा॒म॒हे॒। ना॒रा॒शँ॒सेन॑। स्तोमे॑न। पि॒तॄ॒णाम्। च॒। मन्म॑भि॒रिति॒ मन्म॑ऽभिः। ५३।
@@ -922,7 +965,7 @@ and with the thoughts of the Fathers.
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS-1.8.5)
+(Non-differing pada-s from the almost identical TS)
 
 - म᳓नः
 - वि᳓ (*TS*-379, *RV*-952, *TB*-188, *TK*-7, *AV*-458, *SB-M*-591, *SB-K*-637, *VS-M*-142, *VS-K*-118, *KS*-135)
@@ -961,6 +1004,74 @@ and with the thoughts of the Fathers.
 - पितॄणा᳓म्
 - च
 - म᳓न्मभिः
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *mano* ← *manaḥ* ← *manas*
+- \[noun\], accusative, singular, neuter
+- “mind; Manas; purpose; idea; attention; heart; decision; manas
+    \[word\]; manas \[indecl.\]; spirit; temper; intelligence.”
+
+_________
+
+- *nv* ← *nu*
+- \[adverb\]
+- “now; already.”
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *huvāmahe* ← *hvā*
+- \[verb\], plural, Present indikative
+- “raise; call on; call; summon.”
+
+_________
+
+- *nārāśaṃsena* ← *nārāśaṃsa*
+- \[noun\], instrumental, singular, masculine
+
+_________
+
+- *somena* ← *soma*
+- \[noun\], instrumental, singular, masculine
+- “Soma; moon; soma \[word\]; Candra.”
+
+_________
+
+- *pitṝṇāṃ* ← *pitṝṇām* ← *pitṛ*
+- \[noun\], genitive, plural, masculine
+- “father; Pitṛ; ancestor; parent; paternal ancestor; pitṛ \[word\];
+    forefather.”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *manmabhiḥ* ← *manman*
+- \[noun\], instrumental, plural, neuter
+- “hymn; idea; purpose.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+नराशंसेन सोमेन- पुण्यश्लोकस्तुतिरसेन। पितॄणां च- पूर्वपुरुषाणां च। मन्मभिः- मननैः। मनः-  सद्भावनम्। नु- क्षिप्रम्। हुवामहे- आह्वयामः॥३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+वयं बन्धुश्रुतबन्ध्वादयः **मनः** सुबन्धोः संबन्धि मायाविभिरपहृतं **नु** क्षिप्रम् **आ** **हुवामहे** आह्वयामहे । केन साधनेनेति तदुच्यते । **नाराशंसेन** नराशंसचमसगतेन **सोमेन** । नरैः शस्यन्त इति नराशंसाः पितरः । तेषां चमसानां कम्पनमेव होमः । तथाविधेन सोमेन **पितॄणाम्** अङ्गिरसां **मन्मभिः** **च** मननीयैः स्तोत्रैश्च ॥
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -1035,7 +1146,7 @@ and with the thoughts of the Fathers.
 तेषामयमर्थः- तत्र प्रथमा **मनो** न्विति । अस्मदीयं 'मनः' 'नु' क्षिप्रम् 'आह्वामहे' । केन साधनेन ? 'नाराशंसेन स्तोमेन' नरैः शंसनीयेन स्तोत्रेण, 'पितॄणां' सम्बन्धिभिः 'मन्मभिः' मननैश्च ॥
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>अधिमन्त्रम् (VC - माध्यन्दिनम्)</summary>
 
 - मनो देवता
 - बन्धुर्ऋषिः
@@ -1076,6 +1187,90 @@ and with the thoughts of the Fathers.
 <details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
 
 भावार्थभाषाः -  मनुष्य जन्म सफल व्हावा, यासाठी माणसांनी आपले मन, विद्या इत्यादी गुणांनीयुक्त करावे. जसे ऋतू आपले गुणधर्म क्रमाक्रमाने प्रकट करतात व विद्वानही क्रमाने अनेक प्रकारच्या विद्यांचा साक्षात्कार करतात तसे सर्व माणसांनी सतत पुरुषार्थाने विद्येची व प्रकाशाची प्राप्ती करून घ्यावी.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“We call upon the spirit (of **Subandhu**) with the **Soma** appropriated to the progenitors, with the praisesepithet of the Soma. **Yajus**. 3.53 reads stomena: praise is of to kinds, that of gods and men, the latter isnārāśamsaḥ, whence the epithet narāśaṃsa means, suited to man; that is, to deified men or **pitṛs**\].”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+We now call mind hither, with soma dedicated to Naraśaṃsa  
+and with the composed thoughts of our forefathers.
+</details>
+
+<details><summary>Griffith</summary>
+
+We call the spirit hither with the Soma of our parted sires,  
+     Yea, with the Fathers' holy hymns.
+</details>
+
+<details><summary>Geldner</summary>
+
+Nun rufen wir den Geist durch den dem Narasamsa geweihten Soma her und mit den Gebeten der Väter.
+</details>
+
+<details><summary>Griffith (माध्यन्दिनम्)</summary>
+
+We call the spirit hither with a hero-celebrating strain, Yea, with the Fathers’ holy hymns.
+</details>
+
+<details><summary>Keith</summary>
+
+Mind let us summon hither  
+With the praise of Naraśansa  
+And the reverence of the Pitrs.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+We call back the mind with the nārāśaṃsa stoma,  
+and with the thoughts of the Fathers.
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+We call back the mind now with a song of praise honoring men,  
+and with the thoughts of the Fathers.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Den Geist nun rufen wir herbei durch Loblied, das die Männer ehrt, Und durch der Väter Andachtslied.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Сейчас мы вызываем дух  
+С помощью сомы, посвященного Нарашансе,  
+И молитв отцов.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- बन्धुः सुबन्धुः श्रुतबन्धुर्विप्रबन्धुश्च गौपयाना लौपयाना वा
+- निचृद्गायत्री
+- षड्जः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (नाराशंसेन सोमेन) मनुष्यों की प्रशंसा करनेवाले वेदज्ञान के द्वारा, तथा (पितॄणां मन्मभिः-च) पालक ऋषियों के मननीय विचारों-अनुभवों से (मनः-नु-आ हुवामहे) मन-अन्तःकरण को शीघ्र अच्छा बनावें ॥३॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्यों के व्यवहार को बतानेवाले परमात्मा से प्रकाशित वेदज्ञान द्वारा तथा पालक ऋषियों के अनुभवों द्वारा मानसिक स्तर को ऊँचा बनाना चाहिए ॥३॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (नाराशंसेन सोमेन) नराणां प्रशंसाकारकेण परमात्मज्ञानेन वेदेन “येन नराः प्रशस्यन्ते स नाराशंसः” [निरु० ९।१०] तथा (पितॄणां मन्मभिः-च) पालकर्षीणां च मननीयैर्ज्ञानैरनुभवैश्च (मनः नु-आ हुवामहे) मनोऽन्तःकरणं शीघ्रं सुसम्पादयामः ॥३॥
 </details>
 </details>
 
@@ -1612,7 +1807,43 @@ Den Geist, o Väter, gebe uns zurück das göttliche Geschlecht, Lasst bei den L
 </details>
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/8_rAjasUyAdi/05_chAturmAsyeShu_sAkamedha-parva-mahApitR-yajnaH/10_yad_antarixam.md">
+य᳓द् अन्त᳓रिक्षम् पृथिवी᳓म् उत᳓ द्याय्ँ᳓  
+य᳓न् मात᳓रम् पित᳓रव्ँ वा **जिहिँसिम᳓**  ॥    
+अग्नि᳓र् मा त᳓स्माद् ए᳓नसो ..   
+गा᳓र्हपत्यᳶ **प्र᳓ मुञ्चतु** ..  
+दुरिता᳓ या᳓नि **चकृम᳓** ..  
+**करो᳓तु** मा᳓म् अनेन᳓सम् ॥
 </div>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/8_rAjasUyAdi/05_chAturmAsyeShu_sAkamedha-parva-mahApitR-yajnaH/10_yad_antarixam.md">
+<details><summary>Keith</summary>
+
+Whatever hurt we have done to atmosphere, to earth, to sky,  
+To mother or to father,  
+May Agni of the house free me from this sin;  
+May he make me blameless  
+In respect of all the ill we have wrought.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यद॒न्तरि॑क्षम्पृथि॒वीमु॒त द्याँ ...  
+य्यन्मा॒तर॑म्पि॒तरव्ँ॑वा जिहिँसि॒म  ॥    
+अ॒ग्निर्मा॒ तस्मा॒देन॑सो॒ ..   
+गार्ह॑पत्य॒ᳶ प्र मु॑ञ्चतु ..  
+दुरि॒ता यानि॑ चकृ॒म ..  
+क॒रोतु॒ माम॑ने॒नस॑म् ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+यत् । अ॒न्तरि॑क्षम् । पृ॒थि॒वीम् । उ॒त । द्याम् । यत् । मा॒तर॑म् । पि॒तर॑म् । वा॒ । जि॒हिँ॒सि॒म ॥ अ॒ग्निः । मा॒ । तस्मा॑त् । एन॑सः । गार्ह॑पत्य॒ इति॒ गार्ह॑-प॒त्यः॒ । प्रेति॑ । मु॒ञ्च॒तु॒ । दु॒रि॒तेति॑ दुः-इ॒ता । यानि॑ । च॒कृ॒म । क॒रोतु॑ । माम् । अ॒ने॒नस॑म् ॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+यत् यस्मिन् कर्मणि येन प्रतिषिद्धकरणेन कर्मलोपेन वा यदन्तरिक्षं पृथिवीं अपि च द्यां द्युलोकञ्च जिहिंसिम, येन वा मातरं पितरं वा जिहिंसिम हिंसितवन्तः हिंसितारस्तेषां सम्भवेम । छान्दसो लिट् । अयमग्निर्गार्हपत्यः तस्मात्तन्निमित्तादेनसः पापात्प्रमुञ्चतु । आत्माधीनत्वात्सर्वासामात्मन्येक वचनम् । यानि चान्यानि अज्ञातस्वरूपाणि दुश्चरितानि दुःखादिसाधनानि पापानि वयं चकृम यैर्वयं सर्वस्य लोकस्य हिंसितारस्सम्भवाम ; तस्माच्चैनसो मामग्निः प्रमुञ्चत्वेव । 'शेश्छन्दसि बहुलम्' इति शेर्लोपः । एवं सर्वप्रकाराणां मया मदीयैश्च कृतानां पापानां विमोचनेन मामननेसं करोत्वयमग्निरिति ॥
+
+इत्यष्टमे पञ्चमोनुवाकः ॥
+</details>
 </div>

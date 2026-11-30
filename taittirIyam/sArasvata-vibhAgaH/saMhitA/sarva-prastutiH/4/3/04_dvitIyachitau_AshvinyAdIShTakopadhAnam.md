@@ -26,8 +26,8 @@ title = "०४ द्वितीयचितौ आश्विन्याद
 उ᳓ख्यस्य केतु᳓म्प्रथम᳓म्पुर᳓स्तादश्वि᳓नाध्वर्यू᳓ सादयतामिह᳓ त्वा ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/3/04_dvitIyachitau_AshvinyAdIShTakopadhAnam/01_ddhruvaxitirddhruvayonirddhruvAsi.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Keith</summary>
 
 Firm is thy dwelling, thy place of birth, firm art thou  
@@ -95,6 +95,7 @@ Enjoying the first beacon of the cooking-pot, may the two Aśvins as Adhvaryus s
 तदेव स्थानं विशष्यतेउख्यस्योखायां स्थितस्याग्नेः केतुं ज्ञापक्तं प्रथममिष्टकोपधानात्पूर्वमवे निष्पन्नम् ।  अतो हे इष्टके इहास्मिन्नग्निक्षेत्रे पुरस्तात्पूर्वस्यां दिशि देवनामध्वर्यू उभावश्विनौ त्वां सादयतां स्थापयताम् ।
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

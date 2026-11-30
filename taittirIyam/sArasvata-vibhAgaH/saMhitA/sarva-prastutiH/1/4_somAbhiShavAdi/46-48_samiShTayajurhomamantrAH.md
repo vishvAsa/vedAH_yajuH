@@ -171,6 +171,14 @@ With the holy power that is made by the gods,
 With loving kindness of the gods to whom sacrifice is made.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+unite us with the patron-singers, O bounteous one, unite us with well-being,  
+unite us with brahman, whatever is made by the gods,
+
+unite us with the favor of the gods worthy of sacrifice!
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 समि॑न्द्र णो॒ मन॑सा नेषि॒ गोभि॒स्सँ सू॒रिभि॑र्मघव॒न्त्सँ स्व॒स्त्या ।  
@@ -222,7 +230,34 @@ _______
 **अ᳓नु मार्ष्टु** तनु᳓वो य᳓द् **वि᳓लिष्टम्**+++(→विरिष्टम् इति शौनके)+++ ॥
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/053_sarvato_raxaNam/03_saM_varchasA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>Whitney</summary>
+
+##### Translation
+3. We have become united with splendor, with fatness (*páyas*), with  
+bodies (*tanū́*), with propitious mind; let Tvashṭar make for us here  
+wider room; let him smooth down what of our body is torn apart.
+
+##### Notes
+This verse is found also in many other texts, its first half generally  
+without variation; only PB. (i. 3. 9: this half-verse alone) has  
+*tapobhis* for *tanūbhis* at end of **a**. VS. (ii. 24 et al.) has for  
+**c, d**: *tváṣṭā sudátro vi dadhātu rā́yó ‘nu mārṣṭu tanvò yád  
+víliṣṭam*, and the rest follow this rather than our text; only TA. (ii.  
+4. 1) has *no átra* in **c**, and TS. (i. 4. 44) *no átra várivaḥ  
+kṛṇotu;* MS. (i. 3. 38 et al.) and śśS. (iv. 11. 6) add *nas* (like AV.)  
+after *ánu* in **d**, and MS. ends with *víriṣṭam* (TS., of course, has  
+*tanúvas*). Ppp. has, in **c**, *sudatro varivaṣ kṛ-*, differing from  
+all. The comm. renders *anu mārṣṭu* by *hastena śodhayatu*. ⌊Cf. von  
+Schroeder's *Tübinger Kaṭha-hss.*, p. 72.⌋
+</details>
+
+<details><summary>Griffith</summary>
+
+We are again united with our bodies, with happy mind, with spirit, strength, and splendour. May Tvashtar here make room for us, and freedom and smooth whate'er is injured in our bodies.
+</details>
+
 <details><summary>Keith</summary>
 
 With glory, with milk, with ourselves,  
@@ -231,15 +266,54 @@ May Tvastr make fortune for us [1];
 May he set right whatever is amiss in our bodies.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् - शौनकम्</summary>
+
+सं वर्च॑सा॒ पय॑सा॒ सं त॒नूभि॒रग॑न्महि॒ मन॑सा॒ सं शि॒वेन॑।  
+त्वष्टा॑ नो॒ अत्र॒ वरी॑यः कृणो॒त्वनु॑ नो मार्ष्टु त॒न्वो॒३॒॑ यद्विरि॑ष्टम् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 सव्ँवर्च॑सा॒ पय॑सा॒ सन्त॒नूभि॒रग॑न्महि॒ मन॑सा॒ सँ शि॒वेन॑ ।  
 त्वष्टा॑ नो॒ अत्र॒ वरि॑वᳵ कृणोतु [46] अनु॑ मार्ष्टु त॒नुवो॒ यद्विलि॑ष्टम् ॥
 </details>
 
-<details><summary>पद-पाठः</summary>
+<details><summary>पदपाठः</summary>
+
+सम्। वर्च॑सा। पय॑सा। सम्। त॒नूभिः॑। अग॑न्महि। मन॑सा। सम्। शि॒वेन॑। त्वष्टा॑। नः॒। अत्र॑। वरी॑यः। कृ॒णो॒तु॒। अनु॑। नः॒। मा॒र्ष्टु॒। त॒न्वः᳡। यत्। विऽरि॑ष्टम्। ५३.३।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 समिति॑ । वर्च॑सा । पय॑सा । समिति॑ । त॒नूभिः॑ । अग॑न्महि । मन॑सा । समिति॑ । शि॒वेन॑ ॥ त्वष्टा॑ । नः॒ । अत्र॑ । वरि॑वः । कृ॒णो॒तु॒ । अन्विति॑ । मा॒र्ष्टु॒ । त॒नुवः॑ । यत् । विलि॑ष्ट॒मिति॒ वि-लि॒ष्ट॒म् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- त्वष्टा
+- बृहच्छुक्र
+- त्रिष्टुप्
+- सर्वतोरक्षण सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+स्वास्थ्य की रक्षा का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वर्चसा) अन्न के साथ, (पयसा) विज्ञान के साथ (सम्) यथावत्, (तनूभिः) शरीरों के साथ (सम्) यथाविधि, और (शिवेन) मङ्गलकारी (मनसा) मन के साथ (सम् अगन्महि) हम संगत हुए हैं। (त्वष्टा) विश्वकर्मा परमेश्वर (नः) हमारे लिये (अत्र) यहाँ पर (वरीयः) अति विस्तीर्ण धन (कृणोतु) करे और (नः) हमारे (तन्वः) शरीर का (यत्) जो (विरिष्टम्) विविध कष्ट है, उसे (अनु मार्ष्टु) शुद्ध करता रहे ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  परमेश्वर ने कृपा करके हमें अन्न, विद्या, और मननशक्ति पहिले से दी है, हम उन सब से यथावत् उपकार लेकर अपने सब कष्ट दूर करें ॥३॥   यह मन्त्र कुछ भेद से यजुर्वेद में है−अ० २।२४ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(सम्) सम्यक् (वर्चसा) अन्नेन−निघ० २।७। (पयसा) पय गतौ−असुन्। विज्ञानेन (सम्) यथाविधि (तनूभिः) शरीरैः (सम् अगन्महि) समो गम्यृच्छिभ्याम्। पा० १।३।२९। इत्यात्मनेपदम्। संगता अभूम (मनसा) अन्तःकरणेन (शिवेन) कल्याणकरेण (त्वष्टा) अ० २।५।६। त्वष्टा त्विषेर्वा स्याद् दीप्तिकर्मणस्त्वक्षतेर्वा स्यात्करोतिकर्मणः−निरु० ८।१३। विश्वकर्मा परमात्मा (नः) अस्मभ्यम् (अत्र) अस्मिन् गृहे (वरीयः) अ० १।२।२। उरुतरम्। विस्तीर्णतरं धनम् (कृणोतु) करोतु (अनु) अनन्तरम् (न) अस्माकम् (मार्ष्टु) मृजूष् शुद्धौ। शोधयतु (तन्वः) शरीरस्य (यत्) यावत् (विरिष्टम्) रिष हिंसायाम्−भावे क्तः। विहिंसनम्। विविधं दुःखम् ॥
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -247,6 +321,7 @@ May he set right whatever is amiss in our bodies.
 सं वर्चसेति त्रिष्टुप् ॥ वर्चसा बलेन पयसा पालकेन, क्षीरादिना वा वयं समगन्महि सङ्गता भूयास्म । छान्दसो लुङ् । 'मन्त्रे घस' इति च्लेर्लुक्, 'समो गमृच्छि' इत्यात्मनेपदम् । लङि वा ' बहुलं छन्दसि' इति शपो लुक् । तनूभिश्शरीरैश्च शोभनैस्समगन्महि । शिवेन च कल्याणेन च मनसा समगन्महि । त्वष्टा च देवो नः अस्माकं अत्र अस्मिन्कर्मणि अस्मिन्नेव वा जन्मनि वरिवः वरणीयं धनं कृणोतु करोतु । किञ्च - अनुमार्ष्टु शोधयतु च अस्माकं तनुवः शरीरात् यद्विलिष्टं विलग्नं विगुणीकृतकर्मनिमित्तं पापं तत्सर्वं विशोधयतु । लिशेर्विशेर्वा [लिशेर्विपूर्वात्] निष्ठायां 'गतिरनन्तरः' इति गतेः प्रकृतिस्वरत्वम् ॥
 </details>
 </details>
+</div>
 
 _______
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -524,15 +599,51 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 य᳓ज्ञ यज्ञ᳓ङ् गच्छ।  
 यज्ञ᳓पतिङ् गच्छ ।  
 स्वाय्ँ᳓ यो᳓निङ् गच्छ ।  
-स्वा᳓हा  ।  
+स्वा᳓हा  ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/05_yajna_yajnam.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>Whitney</summary>
+
+##### Translation
+5. O sacrifice, go to the sacrifice; go to the lord of sacrifice; go to  
+\[thine\] own source (*yóni*): hail!
+
+##### Notes
+⌊Prose.⌋ The same formula is found, without variant, as VS. viii. 22 a,  
+and in TS. i. 4. 44³\* and MS. i. 3. 38. The *saṁhitā*-mss. add a stroke  
+of punctuation before *svā́ṁ* which is wanting in the other texts, and  
+which our edition also omits; SPP. retains it. The comm. explains Vishṇu  
+as intended by *yajñam*. \*⌊Also vi. 6. 22.⌋
+</details>
+
+<details><summary>Griffith</summary>
+
+Go to the sacrifiee, go to its master, Sacrifice! To thy birth- place go with Svaha.
+</details>
+
+<details><summary>Griffith (माध्यन्दिनम्)</summary>
+
+Go, Sacrifice, to the sacrifice: seek thou the sacrifice's lord, seek thine own home. All-hail!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+O sacrifice, go to the sacrifice!  
+Go to the lord of the sacrifice!  
+Go to your own womb, svāhā!
+</details>
+
+<details><summary>Eggeling</summary>
+
+14. [The eighth with Vāj. S. VIII, 22], 'O sacrifice, go to the sacrifice, go to the lord of the sacrifice, go to thine own womb, Hail!'
+</details>
 
 <details><summary>Keith</summary>
 
@@ -542,17 +653,178 @@ go to thine own birthplace;
 hail!
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् - शौनकम्</summary>
+
+यज्ञ॑ य॒ज्ञं ग॑च्छ य॒ज्ञप॑तिं गच्छ।  
+स्वां योनिं॑ गच्छ॒ स्वाहा॑ ॥
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+य᳓ज्ञ यज्ञं᳓ गच्छ यज्ञ᳓पतिं गच्छ स्वं᳓ यो᳓निं गच्छ स्वा᳓ह
+</details>
+
+<details><summary>मूलम् - श्रीधरादि</summary>
+
+य᳘ज्ञ यज्ञं᳘ गच्छ॥  
+यज्ञ᳘पतिं गच्छ स्वां यो᳘निं गच्छ स्वाहे᳘ति
+</details>
+
+<details><summary>मूलम् - Weber</summary>
+
+य᳘ज्ञ यज्ञं᳘ गछ॥  
+यज्ञ᳘पतिं गछ स्वां यो᳘निं घछ स्वाहे᳘ति
+</details>
+
+<details><summary>मूलम् - विस्वरम् (माध्यन्दिन-ब्राह्मणम्)</summary>
+
+(८) **"यज्ञ यज्ञं गच्छ यज्ञपतिं गच्छ स्वां योनिं गच्छ स्वाहा"**- (वा. सं. ८ । २२) इति ।
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 यज्ञ॑ य॒ज्ञङ्ग॑च्छ।  
 य॒ज्ञप॑तिङ्गच्छ ।  
 स्वाय्ँयोनि॑ङ्गच्छ ।  
-स्वाहा॑  ।  
+स्वाहा॑  ।
 </details>
 
-<details><summary>पद-पाठः</summary>
+<details><summary>पदपाठः</summary>
+
+यज्ञ॑। य॒ज्ञम्। ग॒च्छ॒। य॒ज्ञऽप॑तिम्। ग॒च्छ॒। स्वाम्। योनि॑म्। ग॒च्छ॒। स्वाहा॑। १०२.५।
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+यज्ञ॑। य॒ज्ञम्। ग॒च्छ॒। य॒ज्ञप॑ति॒मिति॑ य॒ज्ञऽप॑तिम्। ग॒च्छ॒। स्वाम्। योनि॑म्। ग॒च्छ॒। स्वाहा॑।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+यज्ञ॑। य॒ज्ञम्। ग॒च्छ॒। य॒ज्ञप॑ति॒मिति॑ य॒ज्ञऽप॑तिम्। ग॒च्छ॒। स्वाम्। योनि॑म्। ग॒च्छ॒। स्वाहा॑।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+
+(Non-differing pada-s from the almost identical AV-7.97.5)
+
+- य᳓ज्ञ
+- यज्ञ᳓म्
+- गच्छ
+- यज्ञ᳓-पतिम्
+- गच्छ
+- स्व᳓म् (*MS*-30/260, *TS*-20/250, *RV*-21/227, *TB*-18/80, *TK*-3/16, *AV*-16/149, *SB-M*-50/306, *SB-K*-46/301, *VS-M*-5/67, *VS-K*-10/72)
+- यो᳓निम्
+- गच्छ
+- सु᳓ (*MS*-29, *TS*-24, *RV*-265, *TB*-7, *AV*-42, *SB-M*-15, *SB-K*-31, *VS-M*-20, *VS-K*-21)
+- आ᳓ह (*MS*-86, *TS*-4, *RV*-9, *TB*-13, *TK*-6, *AV*-12, *SB-M*-223, *SB-K*-232, *VS-M*-1, *VS-K*-1)
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - माध्यन्दिन-ब्राह्मणम्)</summary>
+
+- य᳓ज्ञ (*TS*-3, *TB*-1, *AV*-1, *SB-K*-3, *VS-M*-2, *VS-K*-2, *KS*-1, *MS*-1)
+- यज्ञ᳓म् (*TS*-263/863, *RV*-186/448, *TB*-111/399, *TK*-3/21, *AV*-81/231, *SB-K*-413/1754, *VS-M*-88/223, *VS-K*-71/173, *KS*-53/171, *MS*-297/933)
+- गच्छ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-41, *AV*-19, *RV*-5, *TB*-5, *KS*-19)
+- यज्ञ᳓-पतिम् (*TS*-24/40, *RV*-0/1, *TB*-2/12, *AV*-3/4, *SB-K*-14/25, *VS-M*-16/22, *VS-K*-16/17, *KS*-5/6, *MS*-17/43)
+- गच्छ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-41, *AV*-19, *RV*-5, *TB*-5, *KS*-19)
+- स्वा᳓म् (*TS*-18/250, *RV*-9/227, *TB*-7/80, *TK*-0/16, *AV*-7/149, *SB-K*-17/301, *VS-M*-2/67, *VS-K*-3/26, *KS*-3/60, *MS*-20/260)
+- यो᳓निम् (*TS*-34/170, *RV*-62/110, *TB*-7/38, *TK*-1/6, *AV*-26/45, *SB-K*-33/261, *VS-M*-17/93, *VS-K*-5/23, *KS*-13/61, *MS*-24/208)
+- गच्छ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-41, *AV*-19, *RV*-5, *TB*-5, *KS*-19)
+- स्वा᳓हा (*Whitney*, *TS*-875, *VS-M*-591, *TB*-411, *AV*-171, *RV*-19, *TK*-98, *KS*-116, *MS*-536)
+- इ᳓ति (*Whitney*, *TS*-1796, *AV*-1303, *TB*-1138, *RV*-83, *TK*-117, *VS-M*-2, *KS*-159, *MS*-1797)
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 यज्ञ॑ । य॒ज्ञम् । ग॒च्छ॒ । य॒ज्ञप॑ति॒मिति॑ य॒ज्ञ-प॒ति॒म् । ग॒च्छ॒ । स्वाम् । योनि॑म् । ग॒च्छ॒ । स्वाहा॑ ।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्राग्नी
+- अथर्वा
+- त्रिपदार्ची भुरिग्गायत्री
+- यज्ञ सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+मनुष्य धर्म का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यज्ञ) हे पूजनीय पुरुष ! (यज्ञम्) पूजनीय व्यवहार को (गच्छ) प्राप्त हो, (यज्ञपतिम्) पूजनीय व्यवहार के पालनेवाले को (गच्छ) प्राप्त हो। और (स्वाहा) सुन्दर वाणी [वेदवाणी] के साथ (स्वाम्) अपने (योनिम्) स्वभाव को (गच्छ) प्राप्त हो ॥५॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य उत्तम व्यवहार और उत्तम मनुष्यों के साथ से अपने मनुष्य धर्म का कर्त्तव्य करता रहे ॥५॥ यह मन्त्र यजुर्वेद में है−८।२२ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ५−(यज्ञ) पूजनीय पुरुष (यज्ञम्) पूजनीयं व्यवहारम् (यज्ञपतिम्) पूजनीयव्यवहारस्य पालकम् (गच्छ) (स्वाम्) स्वकीयाम् (योनिम्) प्रकृतिम्। स्वभावम् (गच्छ) (स्वाहा) अ० २।१६।१। सुवाण्या। वेदवाचा ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+यज्ञं विसृजति। यज्ञ यज्ञं गच्छ। हे यज्ञ, यज्ञम् एव त्वं गच्छ।  
+न हि त्वत्तो ऽन्यद् अस्ति सर्वात्मा हि त्वम् इत्य् अभिप्रायः।  
+यज्ञ-पतिं यजमानं गच्छ स्वां च योनिं गच्छ।  
+द्रव्यं देवता हि यज्ञस्य स्वा योनिः।  
+एष ते यज्ञः।  
+अयं तव शरीर-भूतो यज्ञः संस्कृतः ऋत्विग्भिः।
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+अथाष्टमः। यज्ञ-दैवतं यजुः। यज्ञं विसृजति।  
+हे यज्ञ, त्वं यज्ञं गच्छ स्व-प्रतिष्ठार्थं यज्ञ-नामकं विष्णुं गच्छ।  
+यज्ञ-पतिं यजमानं गच्छ।  
+फल-प्रदानेन यजमानं प्राप्नुहीत्य् अर्थः।  
+स्वां योनिं गच्छ।  
+स्व-निष्पत्त्य्-अर्थं स्वां योनिं स्व-कारण-भूतां वायोः क्रिया-शक्तिं गच्छ।  
+द्रव्यं देवता च यज्ञस्य योनिः सर्वात्मा त्वम् इति भावः।  
+स्वाहा सुहुतम् अस्तु। अथ नवमः समिष्ट-यजुर्-मन्त्रः। यज्ञ-पति-दैवतम्।  
+हे यज्ञ-पते यजमान, एषो ऽनुष्ठीयमानो यज्ञस् ते तव त्वदीयो ऽस्ति।
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+अथाष्टमः—  
+"यज्ञ यज्ञं गच्छ यज्ञपतिं गच्छ स्वां योनिं गच्छ स्वाहा" इति ।  
+हे यज्ञ, स्व-प्रतिष्ठार्थं यज्ञ-नामकं विष्णुं गच्छ ।  
+[[फल प्रदानार्थ|फल-प्रदानार्थं]] यज्ञ-पतिं यजमानं गच्छ ।  
+स्व-निष्पत्त्य्-अर्थं स्वां योनिं स्व-कारण-भूतां वायोः [[क्रियाशक्ति|क्रिया-शक्तिं]] गच्छ ।  
+स्वाहा सुहुतम् अस्तु ॥
+
+अथ नवमः—  
+"एष ते यज्ञो यज्ञपते सह-सूक्त-वाकः सर्व-वीरस् तं जुषस्व स्वाहा" इति ।  
+हे यजमान, एषः अनुष्ठीयमानः ते त्वदीयः यज्ञः सह-सूक्त-वाकः सूक्त-वाकैः स्तोत्रैः सहितः ।  
+सर्व-वीरः ।  
+सोम-पशु-सवनीय-चरु-पुरोडाशा वीरा इत्य्-उच्यन्ते ।  
+तादृशाः सर्वे वीरा यस्य स तथोक्तः ।  
+एवं-भूतस् त्वं तं यज्ञं जुषस्व सेवस्व ।  
+स्वाहा सुहुतम् अस्तु ॥ ८ ॥
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+' यज्ञ यज्ञम् ' इति ।  
+' यज्ञ यज्ञम् ', ' एष ते ' इति द्वे लिङ्गोक्त-देवत्ये यजुषी ।  
+हे "यज्ञ, त्वं "यज्ञं श्री-भगवन्तं विष्णुम् एव गच्छ ।  
+विष्णुर् हि [[यज्ञस्मात्मा|यज्ञस्यात्मा]] ।
+</details>
+
+<details><summary>सायणः (माध्यन्दिन-ब्राह्मणम्)</summary>
+
+[[टीका न लब्धा।]]
+</details>
+
+<details><summary>हरिस्वामी</summary>
+
+[व्याख्यानं सप्तमे]
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -560,6 +832,7 @@ hail!
 हे यज्ञ यज्ञं परमात्मानं विष्णुं गच्छ येन त्वं प्रतिष्ठितस्याः । अनन्तरं यज्ञपतिं यज्ञपालयितारं यजमानं गच्छ फलप्रदानेन । अनन्तरं च स्वात्मात्मीयां योनिं गच्छ, योनिः कारणं सर्वपरिस्पन्दहेतुर्वार्ताख्या परमेश्वरस्य क्रियाशक्तिः । यथा - 'वाताद्वा अध्वर्युर्यज्ञं प्रयुङ्क्ते' इति । तां गच्छ । स्वाहा स्वाहुतमिदमाज्यमग्नयेस्त्विति ॥
 </details>
 </details>
+</div>
 
 _______
 <details><summary>सर्वा अवतारिकाः</summary>

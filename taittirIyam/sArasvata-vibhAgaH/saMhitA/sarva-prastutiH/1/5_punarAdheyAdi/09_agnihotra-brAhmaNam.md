@@ -724,7 +724,7 @@ for vows are mingled at night, the bad and the good are on the same level, the f
 ### उपस्थेयता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-"उ᳓पस्थे᳓यो ऽग्नी᳓३र् नो᳓पस्थे᳓या᳓३"+++(प्लुतिर् विचारार्था)+++ इ᳓त्याहुः।
+"उपस्थे᳓यो ऽग्नी᳓३र् नोपस्थे᳓या᳓३"+++(प्लुतिर् विचारार्था)+++ इ᳓त्याहुः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

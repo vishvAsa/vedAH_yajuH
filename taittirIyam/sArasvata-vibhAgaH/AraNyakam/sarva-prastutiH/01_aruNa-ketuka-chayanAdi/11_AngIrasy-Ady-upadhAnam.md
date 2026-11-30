@@ -2253,6 +2253,11 @@ may we meditate that ray worth choosing of the impelling god (Savitr); which may
 Dieses vorzügliche Licht des Gottes Savitri empfingen wir, der unsere Gedanken anregen soll.
 </details>
 
+<details><summary>Griffith (माध्यन्दिनम्)</summary>
+
+May we attain that excellent, etc., as in III. 33.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Dass wir des Gottes Savitar begehrtes Licht erlangten doch, Der unsre Bitten fördere.

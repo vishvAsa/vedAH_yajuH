@@ -278,6 +278,12 @@ _________
 हे वृत्रहणा! वृत्रस्य पापादेः हन्तारौ! हे इन्द्र! हे अग्ने! युवां आयातं आगच्छतं अर्वाक् अस्मदाभिमुख्येन नमोभिः अस्मदीयैर्नमस्कारैः हविर्लक्षणै अन्नैर्वा हेतुभिः आयातं, वृत्रहभिः पापादिहननसमर्थैः शुष्मैः बलैः इत्थंभूतौ युवाम् । किञ्च - हे इन्द्र! हे अग्ने! युवं युवां राधोभिः अस्मभ्यं देयैः अन्नैः अस्मे अस्मासु भवतम् । कीदृशैरिति चेत्? अकवेभिः अकुत्सितैः कुत्सितवाचि शब्दान्तरमेवेदं, उत्तमेभिः उतमैः इत्थंभूतौ भवतम् । मा भूतं निकृष्टैः देयैः । उत्तमशब्दः उञ्छादित्वादन्तोदात्तः ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथाष्टमोऽनुवाकः ।  
+सप्तमे स्तोकविषयं मैत्रावरुणानुवचनमुक्तम् ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -378,15 +384,6 @@ Mit siegverleihnden Kräften, Feindbesieger, o Indra-Agni, naht euch durch Gebet
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>सायण-टीका</summary>
-
-अथाष्टमोऽनुवाकः ।  
-सप्तमे स्तोकविषयं मैत्रावरुणानुवचनमुक्तम् ।
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -751,6 +748,18 @@ _________
 3वि ह्यख्यदिति ॥ हे इन्द्राग्नी! यो हि मनसा वस्यः वसीयः वरिष्ठं धनमिच्छन् भवति उत वा अपि वा यः सजातान् समानजन्मनो बन्धून् इच्छन् मनसा भवति, स हि युवाभ्यामेव व्यख्यत् विचष्टे प्रकाशयति अभिप्रायं नान्यस्मै कस्मैचित् । छान्दसे लुङि 'अस्यति' इत्यादिना अङ्, 'हि च' इति निघाताभावः । तद्युवयोः महाभाग्यमपि ज्ञासे जाने । लेटि उत्तमैकवचने, शपो लुक्, 'सिब्बहुळं लेटि' इति सिप् । यस्मादेवं तस्मात् युवत् युवाभ्यां अन्या मह्यं मम प्रमतिः प्रकृष्टो मन्तव्यो नास्ति । कर्मणि क्तिनि 'क्तादौ च' इति गतेः प्रकृतिस्वरत्वम् । युवामेव प्रकृष्टौ मन्ये । सः अहं तथा जानन् तथैव च मन्यमानः वां युवयोरेव सकाशात् वाजयन्तीं अन्नमिच्छन्तीं धियं प्रज्ञां कर्म अतक्षं तक्षामि संस्कृत्योत्पादयामि । यद्वा - युवयोरर्थाय धियं वाजयन्तीं हविर्लक्षणं अन्नं इच्छन्तीं अतक्षं सदा उत्पादयेयम् । वाजशब्दात् क्यचि 'न छन्दस्यपुत्रस्य' इतीत्वाभावः ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+इन्द्रा॑ग्नी ज्ञास उ॒त वा॑ जा॒तान् (१) ।  
+नान्या युवत्प्रमतिरस्ति मह्य॑म् ।  
+स वा॒ धियं॑ वाज॒यन्त मतक्षम्, इति ।  
+यो यजमानो मनसा वस्यो वसीयः श्रेष्ठं धनमिच्छन्वर्तते ।  
+उत वाऽथवा सजातान्बन्धूनिच्छन्वर्तते ।  
+हे इन्द्राग्नी स हि यजमानो युवामेव व्यख्यद्विशे- पेण प्रकाशयतीति ज्ञास एवं वृत्तान्तमहं जाने ।  
+मह्यं युवदन्या युवाभ्यामन्यः कश्चिदपि प्रमतिः प्रकर्षेण मन्तव्यो नास्ति ।  
+सोऽहं वां युवयोधियं बुद्धि वाजयन्तीमस्मदर्थमन्नमिच्छन्तीमतक्षं भजामि संस्कृत्योत्पादयामि ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -785,6 +794,15 @@ LONGING for weal I looked around, in spirit, for kinsmen, Indra-Agni, or for bro
 <details><summary>Geldner</summary>
 
 Ich habe zwar nach Verwandten oder Standesgenossen im Geiste Umschau gehalten, mein Heil suchend, o Indra und Agni. Es gibt für mich keine andere Zuversicht als euch beide; darum habe ich auf euch ein lohnbringendes Loblied gedichtet.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+For I looked around in mind, wishing for wealth,  
+O Indra and Agni, to kinsmen or relatives;
+
+no other care than yours is mine:  
+so have I fashioned a thought winning prizes for you.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -854,30 +872,6 @@ Ich schaute aus im Geiste Gut begehrend, Indrāgni, nach Bekannten und Verwandte
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-For I looked around in mind, wishing for wealth,  
-O Indra and Agni, to kinsmen or relatives;
-
-no other care than yours is mine:  
-so have I fashioned a thought winning prizes for you.
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-इन्द्रा॑ग्नी ज्ञास उ॒त वा॑ जा॒तान् (१) ।  
-नान्या युवत्प्रमतिरस्ति मह्य॑म् ।  
-स वा॒ धियं॑ वाज॒यन्त मतक्षम्, इति ।  
-यो यजमानो मनसा वस्यो वसीयः श्रेष्ठं धनमिच्छन्वर्तते ।  
-उत वाऽथवा सजातान्बन्धूनिच्छन्वर्तते ।  
-हे इन्द्राग्नी स हि यजमानो युवामेव व्यख्यद्विशे- पेण प्रकाशयतीति ज्ञास एवं वृत्तान्तमहं जाने ।  
-मह्यं युवदन्या युवाभ्यामन्यः कश्चिदपि प्रमतिः प्रकर्षेण मन्तव्यो नास्ति ।  
-सोऽहं वां युवयोधियं बुद्धि वाजयन्तीमस्मदर्थमन्नमिच्छन्तीमतक्षं भजामि संस्कृत्योत्पादयामि ।
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1187,6 +1181,15 @@ _________
 4त्वामीडत इति त्रिष्टुम् ॥ हे अग्ने! त्वां अजिरं अजरकुशलं गमनागमनसमर्थं ईडते स्तुवन्ति याचन्ते वा सर्वे मानुषासः मानुषा अपि हविष्मन्तस्सन्तः सदमित् सदैव दूत्याय दुतकर्मणे भवत्ययं देवाह्वाता । 'दूतवणिग्भ्यां' इति यः । अभीष्टोऽर्थः तर्ह्युच्यतामिति चेत्? श्रूयताम् - हे अग्ने! यस्य यजमानस्य बर्हिः यज्ञं देवैस्सह त्वं आसदः आसीदसि अधितिष्ठसि । छान्दसे लुङि ऌदितादङ् । अस्मै यजमानाय अहानि दिनानि सुदिना शोभनदिनानि सुप्रातस्त्ववन्ति सम्यक् निर्वर्तितयागानि भवन्तु ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+ह॒विष्म॑न्त॒ः सद॒मिन्मानु॑षासः ।  
+यस्य॑ दे॒वैरास॑दो ब॒र्हि र॑ग्ने॒ ।  
+अहा॑न्यस्मै॑ सु॒दिना॑ भवन्तु, इति ।  
+हविष्मन्तो हविर्युक्ता मानुषासो मनुष्या यजमानाः तदमित्सर्वदैव दूत्याय देवान्प्रत्याह्नानादिदूतकर्मार्थमनेऽजरं गमनागमनसमर्थ त्वामीडते स्तुवन्ति ।  
+त्वं देवैः सह यस्य यजमानस्य बहिर्यज्ञमासद आसीदस्यधितिष्ठसि अस्मै यजमानायादानि सर्वाणि सुदिना सुदिनानि भवन्तु ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -1210,6 +1213,14 @@ Men with oblations evermore entreat thee, the swift, to undertake an envoy's dut
 <details><summary>Geldner</summary>
 
 Dich Flinken berufen stets die opfernden Menschen zum Botenamt. Dem werden glückliche Tage zuteil, auf dessen Barhis du, Agni, dich mit den Göttern niedergelassen hast.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+To you, the swift one, they pray for messengership,  
+mortals always possessing oblations.  
+On whose sacrificial grass you have sat down with the gods, O Agni,  
+may the days be fair days for him.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -1274,26 +1285,6 @@ Dich fordern stets, die Opferspeisen bringend, den emsigen, die Menschen auf zur
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-To you, the swift one, they pray for messengership,  
-mortals always possessing oblations.  
-On whose sacrificial grass you have sat down with the gods, O Agni,  
-may the days be fair days for him.
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-ह॒विष्म॑न्त॒ः सद॒मिन्मानु॑षासः ।  
-यस्य॑ दे॒वैरास॑दो ब॒र्हि र॑ग्ने॒ ।  
-अहा॑न्यस्मै॑ सु॒दिना॑ भवन्तु, इति ।  
-हविष्मन्तो हविर्युक्ता मानुषासो मनुष्या यजमानाः तदमित्सर्वदैव दूत्याय देवान्प्रत्याह्नानादिदूतकर्मार्थमनेऽजरं गमनागमनसमर्थ त्वामीडते स्तुवन्ति ।  
-त्वं देवैः सह यस्य यजमानस्य बहिर्यज्ञमासद आसीदस्यधितिष्ठसि अस्मै यजमानायादानि सर्वाणि सुदिना सुदिनानि भवन्तु ।
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 

@@ -1,7 +1,8 @@
 +++
 title = "०४ वैसर्जनहोमः, अग्नीषोमप्रणयनम्"
 +++
- - अग्नीषोमीयपश्वभिधानायाग्नीषोमप्रणयनार्थं वैसर्जनहोमः
+
+- अग्नीषोमीयपश्वभिधानायाग्नीषोमप्रणयनार्थं वैसर्जनहोमः
  १-५ गायत्री,
  ३ त्रिष्टुप्
  ४ अनुष्टुप्
@@ -371,6 +372,7 @@ _______
 </details>
 </details>
 
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/04_vaisarjanahomaH_agnIShomapraNayanam/03_juShANo_aptur_Ajyasya.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जुषाणो᳓ अप्तु᳓र्+++(=बिन्दुः)+++ आ᳓ज्यस्य वेतु।  
@@ -384,6 +386,16 @@ _______
 May the active one gladly partake of the ghee.
 </details>
 
+<details><summary>Griffith</summary>
+
+Let the Swift graciously enjoy the butter. All-hail!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Delighted, swift in water, may he partake of the ghee. Svāhā!
+</details>
+
 <details><summary>मूलम्</summary>
 
 जु॒षा॒णो अ॒प्तुराज्य॑स्य वेतु।  
@@ -393,7 +405,12 @@ May the active one gladly partake of the ghee.
 <details><summary>पद-पाठः</summary>
 
 जु॒षा॒णः । अ॒प्तुः । आज्य॑स्य । वे॒तु॒ ।   
-स्वाहा॑ । 
+स्वाहा॑ ।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+जु॒षा॒णः। अ॒प्तुः। आज्य॑स्य। वे॒तु॒। स्वाहा॑। १।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -401,14 +418,15 @@ May the active one gladly partake of the ghee.
 **अप्तुः** बिन्दुः । विभक्तिव्यत्ययः । आज्यस्याप्तुं वेतु पिबतु । कः - जुषाणः प्रीयमाणः । ताच्छीलिकश्चानश्, 'भहुलं छन्दसि' इति शं बाबित्वा शपो लुक्, लसार्वधातुकानुदात्तत्वाभावात् 'चितः इत्यन्तोदात्तत्वम् । यद्वा - आप्तव्योप्तुः । `आप्नोतेर्ह्रस्वश्च' इत्याप्तोतेस्तुप्रत्ययः । आप्तव्योयं सोमः प्रीयमाण आज्यस्य वेतु पिबतु । 'क्रियाग्रहणं कर्तव्यम्' इत्याज्यस्य सम्प्रदानत्वम्, 'चतुर्थ्यर्थे बहुलं छन्दसि' इति षष्ठी । 'देवान्वै सुवर्गं लोकं यतो रक्षांस्यजिघासन्' इत्यादि ब्राह्मणम् ।  
 स्वाहेति पूर्ववत् ॥  
 
-  - [ईदृशाय तुभ्यं स्वाहा सुहुतमिदमस्त्विति प्रदानार्थो निपातः ।]+++(कुतः??)+++  
+  - [ईदृशाय तुभ्यं स्वाहा सुहुतमिदमस्त्विति प्रदानार्थो निपातः ।]+++(कुतः??)+++
 </details>
 
 <details><summary>सायण-टीका</summary>
 
-अप्तुं प्रस्कन्दयतीत्य् अत्राप्तु-शब्द आज्य-बिन्दु-वाची मन्त्रे त्व् अल्प-देह-वाची। हे सोम त्वं जुषाणो ऽस्मासु प्रीतिमान् रक्षसाम् अदर्शनायाप्तुर् अल्प-देहः सन्न् आज्यस्य बिन्दुं वेतु पिब, तवेदं हुतम् अस्तु। 
+अप्तुं प्रस्कन्दयतीत्य् अत्राप्तु-शब्द आज्य-बिन्दु-वाची मन्त्रे त्व् अल्प-देह-वाची। हे सोम त्वं जुषाणो ऽस्मासु प्रीतिमान् रक्षसाम् अदर्शनायाप्तुर् अल्प-देहः सन्न् आज्यस्य बिन्दुं वेतु पिब, तवेदं हुतम् अस्तु।
 </details>
 </details>
+</div>
 
 _______
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1187,12 +1205,14 @@ So, O Soma, god to the gods, hast thou gone, and I here man to man, with offspri
 स॒ह प्र॒जया॑ स॒ह रा॒यस्पोषे॑ण।
 </details>
 
+
 <details><summary>पद-पाठः</summary>
 
 ए॒तत् । त्वम् । सो॒म॒ । दे॒वः । दे॒वान् । उपेति॑ । अ॒गाः॒ ।   
 इ॒दम् । अ॒हम् । म॒नु॒ष्यः॑ । म॒नु॒ष्या॑न् ।    
 स॒ह । प्र॒जयेति॑ प्र-जया॑ । स॒ह । रा॒यः । पोषे॑ण । 
 </details>
+
 
 <details><summary>भट्टभास्कर-टीका</summary>
 
@@ -1509,4 +1529,4 @@ Be aright the vows, O vow-lord, of both of us votaries.
 </details>
 </details>
 
-इति तृतीये चतुर्थोनुवाकः ॥  
+इति तृतीये चतुर्थोनुवाकः ॥

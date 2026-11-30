@@ -1505,7 +1505,7 @@ title = "३० उपनयनम्"
  (अग्नये व्रतपतय इदं॰) ॥ 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - २६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/4_upahomAdi/1">
-<details open><summary>विश्वास-प्रस्तुतिः - २६ व्रतानुबिभ्रद्व्रतपा</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ व्रतानुबिभ्रद्व्रतपा - ऋक्</summary>
 
 व्रता᳓नु᳓बि᳓भ्रद्व्रतपा᳓ अ᳓दाभ्यः ।  
 य᳓जा नो देवाँ᳓ अज᳓रस्सुवी᳓रः ।  

@@ -34,6 +34,14 @@ May that convey us beyond our foes,
 O Agni Vaiśvanara, hail!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The bright light that was born  
+on the far shore of the mist,  
+may that carry us across our haters!  
+O Agni Vaiśvānara, svāhā!
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 यद॒स्य पा॒रे रज॑सश्शु॒क्रञ्ज्योति॒रजा॑यत ।  
@@ -67,20 +75,8 @@ O Agni Vaiśvanara, hail!
 
 1पशोरुपाकृतस्य वाशनादिषु होमः । तत्र सर्वस्यादौ - यदस्य पारे इति ॥ ततः 'यस्माद्भीषा' इत्यादयो नैमित्तिकविशेषाः मध्ये भवन्ति । ततः 'य इदमकः' इति सर्वत्रान्ते भवति । तत्र प्रथमास्तिस्रोऽनुष्टुभः । 'उदस्र' इति त्रिष्टुप् । ततः 'यस्मात्' इत पङ्क्तिः चतुष्पदा । प्रथमः पादो विवृद्धः । वेपनपलायनसंज्ञानेषु तिस्रोऽनुष्टुभ एके । 'य इदमकः' इति प्रथमं यजुरेके । तत्र 'यदस्य पार' इति व्याख्याता 'समितम्' इत्यत्र ॥
 </details>
-</details>
-</div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-The bright light that was born  
-on the far shore of the mist,  
-may that carry us across our haters!  
-O Agni Vaiśvānara, svāhā!
-</details>
-
-<details><summary>सायण-टीका</summary>
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
 
 अथ अष्टमो ऽनुवाकः ।  
 हे वैश्वानर सर्वमनुष्यहितकारिन् अग्ने ऽस्य रजसो रजोगुणयुक्तस्य संसारस्य पारे परतीरे रजोगुणास्पृष्टे स्थाने शुक्रं निर्मलं त्वदीयं यद् ज्योतिर् अजायत तद् ज्योतिर् नो ऽस्माकं द्विषः शत्रून अतिपर्षद् अतिशयेन विनाशयतु, स्वाहेदं च स्वाहुतमस्तु ।  
@@ -89,6 +85,7 @@ O Agni Vaiśvānara, svāhā!
 यस्माद् भीषा ऽवशिष्टाः ।
 </details>
 </details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 

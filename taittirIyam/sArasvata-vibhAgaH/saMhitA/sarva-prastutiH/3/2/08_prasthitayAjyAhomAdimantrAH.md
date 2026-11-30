@@ -374,7 +374,44 @@ Him set free, O Viśvakarman [2], for safety.
 स्वि᳓ष्टिन्नस्ता᳓ङ्कृणोतु विश्व᳓कर्मा ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/01_ye_bhaxayanto.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>Whitney</summary>
+
+##### Translation
+1. They who, partaking \[of soma\] (*bhakṣ*), did not prosper (*ṛdh*) in  
+good things, whom the fires of the sacrificial hearth were distressed  
+about (*anu-tapya-*)—what was the expiation (*avayá*) of their  
+ill-sacrifice, may Viśvakarman ('the all-worker') make that for us a  
+good sacrifice.
+
+##### Notes
+The translation implies emendation of *dúriṣṭis* in **c** to *-ṭes*, and  
+of *tā́n* in **d** to *tā́m;* *tā́m* is read by the comm., as well as by  
+TS. and MS., and SPP. even admits it into his text, though nearly all  
+his mss., as well as ours, read *tā́n*. Our P. and M. read *āvṛdhús* at  
+end of **a**; TS. has *ānṛhús*, MS. *ānaśús.* TS. elides the *a* of  
+*anu* in **b**; it begins **c** with *iyám* for *yā́*, and ends it with  
+*dúriṣṭyāi*, thus supporting our emendation. Both TS. and MS. give  
+*kṛṇotu* in **d**, and MS. puts it after *viśvákarmā.* The *pada-*mss.  
+read in **c** *ava॰yā́*, but SPP. alters his *pada*-text to *ava-yā́ḥ*, on  
+the authority of the comm.; it is a matter of indifference, as the  
+concluding element, in spite of the native grammarians, is doubtless the  
+root *yā.* Ppp. gives *duriṣṭā sviṣṭam* in **c, d**. The various  
+readings, here and in the following verses, are in good part of the kind  
+which show that the text-makers were fumbling over matter which they did  
+not understand. The comm. is no better off. Here, in **a**, he is  
+uncertain whether to take *ná* as 'as if' or 'not,' and to make *vásūni*  
+object of *bhakṣáyantas* or of *ānṛdhús* (= *vardhitavantas*, which is  
+not bad). ⌊The fires, pāda **b**, are personified in like fashion at  
+AGS. iv. 1. 2, 3.⌋ The verse (12 + 12: 9 + 11 = 44) is much more  
+irregular than the definition of the Anukr. admits.
+</details>
+
+<details><summary>Griffith</summary>
+
+We who enjoying it have grown no richer, for whom the sacred altar-fires have sorrowed, We who compounded with deficient worship,--may Visvakarman make our service prosper.
+</details>
 
 <details><summary>Keith</summary>
 
@@ -384,7 +421,13 @@ That is their offering to expiate the ill sacrifice
 A good sacrifice for us may Viśvakarman make it.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् - शौनकम्</summary>
+
+ये भ॒क्षय॑न्तो॒ न वसू॑न्यानृ॒धुर्यान॒ग्नयो॑ अ॒न्वत॑प्यन्त॒ धिष्ण्याः॑।  
+या तेषा॑मव॒या दुरि॑ष्टिः॒ स्वि॑ष्टिं न॒स्तां कृ॑णवद्वि॒श्वक॑र्मा ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 ये भ॒क्षय॑न्तो॒ न वसू॑न्यानृ॒हुः ।  
 यान॒ग्नयो॒ऽन्वत॑प्यन्त॒ धिष्णि॑याः ।  
@@ -392,9 +435,42 @@ A good sacrifice for us may Viśvakarman make it.
 स्वि॑ष्टिन्न॒स्ताङ्कृ॑णोतु वि॒श्वक॑र्मा ।
 </details>
 
-<details><summary>पद-पाठः</summary>
+<details><summary>पदपाठः</summary>
+
+ये। भ॒क्षय॑न्तः। न। वसू॑नि। आ॒नृ॒धुः। यान्। अ॒ग्नयः॑। अ॒नु॒ऽअत॑प्यन्त। धिष्ण्याः॑। या। तेषा॑म्। अ॒व॒ऽयाः। दुःऽइ॑ष्टिः। सुऽइ॑ष्टिम्। नः॒। ताम्। कृ॒ण॒व॒त्। वि॒श्वऽक॑र्मा। ३५.१।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 ये । भ॒क्षय॑न्तः । न । वसू॑नि । आ॒नृ॒हुः ॥ यान् । अ॒ग्नयः॑ । अ॒न्वत॑प्य॒न्तेत्य॑नु-अत॑प्यन्त । धिष्णि॑याः । इ॒यम् । तेषा॑म् । अ॒व॒या । दुरि॑ष्ट्या॒ इति॒ दुः-इ॒ष्ट्यै॒ । स्वि॑ष्टि॒मिति॒ सु-इ॒ष्टि॒म्॒ । नः॒ । ताम् । कृ॒णो॒तु॒ । वि॒श्वक॒र्मेति॑ वि॒श्व-क॒र्मा॒ ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वकर्मा
+- अङ्गिराः
+- बृहतीगर्भा त्रिष्टुप्
+- विश्वकर्मा सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+पाप के त्याग से सुखलाभ है, इसका उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (ये) जिन मनुष्यों ने (भक्षयन्तः) पेट भरते हुए (वसूनि) धनों को (न) नहीं (आनृधुः) बढ़ाया और (यान्) जिन पर (धिष्ण्याः) बोलने, वा कम वा बुद्धि में चतुर (अग्नयः) गतिशील ज्ञानी [वा अग्निसमान तेजस्वी] पुरुषों ने (अन्वतप्यन्त) अनुताप किया है [शोक माना है], (तेषाम्) उन [कंजूसों] की (या) जो (अवयाः) विनाशहेतु (दुरिष्टिः) खोटी सङ्गति है, (विश्वकर्मा) सब कर्मों में चतुर [वा संसार का रचनेवाला] परमेश्वर (ताम्) उस [कुसंगति] को (नः) हमारेलिये (स्विष्टिम्) उत्तम फलदायक (कृणवत्) करे ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जो स्वार्थी मनुष्य केवल अपना पेट भरना जानते हैं और जो धन एकत्र करके उपकार नहीं करते, उनकी दशा उदारशील महात्माओं को शोचनीय होती है, सर्वकर्मकुशल [परमेश्वर] सुमति दे कि उनका मन स्वार्थपन छोड़कर जगत् की भलाई में लगे। सब मनुष्य (विश्वकर्मा) विहित कर्मों में कुशल होकर और कुसंगति का दुष्ट फल देखकर दुष्कर्मों से बचें और सदा आनन्द से रहें ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १–भक्षयन्तः। भक्ष–शतृ। भक्षकाः। उदरपोषकाः। न। निषेधे। वसूनि। धनानि। आनृधुः। ऋधु वृद्धौ–लिट्। अत आदेः। पा० ७।४।७०। इत्यभ्यासदीर्घत्वे। तस्मान्नुड् द्विहलः। पा० ७।४।७१। इति नुडागमः। वर्धितवन्तः। यान्। स्वार्थिनः पुरुषान्। अग्नयः। अगि गतौ–नि। गतिशीलाः। ज्ञानिनः। अग्निवत्तेजस्विनः पुरुषाः। अन्वतप्यन्त। अनुतापं पश्चात्तापं कृतवन्तः। धिष्ण्याः। सानसिवर्णसिपर्णसि०। उ० ४।१०७। इति धिष शब्दे–ण्य प्रत्ययः। शब्दकुशलाः। विद्वांसः। यद्वा। धीङ् आधारे, ध्यै चिन्तने–क्विप्। धीः, कर्मनाम–निघ० २।१। प्रजानाम–निघ० ९।९। इषु इच्छायाम्–ण्य प्रत्ययः पूर्ववत्, निपातनाद् रूपसिद्धिः। धियः कर्माणि प्रज्ञा वा इच्छन्ति ते धिष्ण्याः। कर्मकुशलाः। धीराः। अवयाः। अवे यजः। पा० ३।२।७२। अव+यज–ण्विन्। अवयाः श्वेतवाः पुरोडाश्च। पा० ८।२।६७। इति निपातितः। अवयजामहे=विनाशयामः–इति महीधरः, यजु० ३।४५। विनाशहेतुः। दुरिष्टिः। दुर्+इष वाञ्छे, यज यागे वा–क्तिन्। दुष्टक्रिया। कुसंगतिः। स्विष्टिम्। सु+इष्टिम्। शोभनाम् इष्टसाधिकाम्। नः। अस्मदर्थम्। कृणवत्। अ० २।९।५। करोतु। विश्वकर्मा। अ० २।३४।३। सर्वकर्ता परमेश्वरः ॥
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -402,6 +478,7 @@ A good sacrifice for us may Viśvakarman make it.
 ये वयं भक्षयन्तो न भक्षयन्त इव अदन्त इव वसूनि धनानि आनृहुः पूजितवन्तः न तैरिष्टवन्तः, अपि तु कुक्षिस्थानीयायां पृथिव्यां संचित्य निहितवन्तः । यद्वा - वसूनि भक्षयन्तः यागार्थेन व्ययेन नाशं युञ्जन्तः नानृहुः यागार्थं न संगृहीतवन्तः अर्हा न बभूवुः वसूनाम् । 'अपस्पृधेथाम् ' इत्यादौ अर्हेः निपात्यते । यांश्चास्मान् धिष्णिया अग्नयः अन्वतप्यन्त अस्मद्विषये अनुतापं कृतवन्तः अहो शोच्या एते मिथ्याकारिण इति । एवं ये अयष्टारः दुर्यष्टारश्च तेषामस्माकं संभाव्यमानप्रमादानां संबन्धिनी इयमिष्टिर्यागः अवया विनाशयित्री । कस्य? द्वुरिष्ट्यै दुरिष्ट्याः । षष्ठ्यर्थे चतुर्थी । उपलक्षणत्वादयागस्य च । अयागनिमित्तस्य दुरिष्टिनिमित्तस्य च एनसो विनाशायायं यागः क्रियते इति । 'अवे यजः' इति ण्विन्प्रत्ययः । 'सुपां सुलुक्' इति सोर्डादेशः, उत्तरपदस्यानच्त्वान्नोपहन्यते । यथा प्राची प्रतीची । स्विष्टिमिति वक्ष्यमाणत्वादियमितीष्टिरुच्यते इति गम्यते । तामिमामस्माकमिष्टिं अनिष्टिदुरिष्टिपरिहाराय कृतां स्विष्टिं शोभनामिष्टिं कृणोतु करोतु विश्वकर्मा विश्वकृद्देवः । अनिष्टिदुरिष्टिनिवारणसामर्थ्यं शोभनत्वमिष्टेः । प्रत्ययान्तविशेषणत्वे सोर्गतित्वाभावादव्ययपूर्वपदप्रकृतिस्वरत्वम्, धात्वर्थविशेषणत्वेऽपि गतित्वात् 'गतिरनन्तरः' इति गतेः प्रकृतिस्वरत्वम्, 'उदात्तस्वरितयोर्यणः' इति संहितायां ततः पर इकारस्स्वर्यते ॥
 </details>
 </details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
@@ -543,9 +620,37 @@ in that he offers the libations to Viśvakarman, he thus delights those who are 
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/2/08_prasthitayAjyAhomAdimantrAH/17_asme_devAso_vapuShe.md">
+अस्मे᳓ देवासो व᳓पुषे चिकित्सत य᳓माशि᳓रा द᳓म्पती वाम᳓मश्ञुतः᳓ ।  
+पु᳓मान्पुत्रो᳓ जायते विन्द᳓ते व᳓सु  
+अथ वि᳓श्वे अरपा᳓ एधते गृहः᳓ ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/2/08_prasthitayAjyAhomAdimantrAH/17_asme_devAso_vapuShe.md">
+<details><summary>Keith</summary>
+
+Ye gods, have regard to this wonder,  
+The good thing which the husband and wife win with the milk admixture;  
+A male child is born, be findeth riches,  
+And all the house prospereth unhurt.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अ॒स्मे दे॑वासो॒ वपु॑षे चिकित्सत॒ यमा॒शिरा॒ दम्प॑ती वा॒मम॑श्ञु॒तः ।  
+पुमा॑न्पु॒त्रो जा॑यते वि॒न्दते॒ वसु॑  
+अथ॒ विश्वे॑ अर॒पा ए॑धते गृ॒हः ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+अ॒स्मे इति॑ । दे॒वा॒सः॒ । वपु॑षे । चि॒कि॒त्स॒त॒ । यम् । आ॒शिरा॑ । दम्प॑ती॒ इति॑ । वा॒मम् । अ॒श्ञु॒तः ॥ पुमान्॑ । पु॒त्रः । जा॒य॒ते॒ । वि॒न्दते॑ । वसु॑ । अथ॑ । विश्वे॑ । अ॒र॒पाः । ए॒ध॒ते॒ । गृ॒हः ॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+अत्र द्वे जगत्यौ द्वे त्रिष्टुभौ । तत्र प्रथमा - 'वसु' इति तृतीयपादान्तः ॥ हे देवासः देवाः । 'आज्जसेरसुक्' । वपुषे शोभनाय रूपाय अस्मे अस्मान् चिकित्सत निर्दोषान् कुरुत । 'गुप्तिज्किद्भ्यस्सन्' व्यत्ययेव परस्मैपदम् ।    
+कीदृशायेत्याह - यमिति । लिङ्गव्यत्ययः । वामं कमनीयं कल्याणं आशिरा अवनीयमानया दम्पती जायापती पत्नीयजमानौ । दासीभारादिः । अश्नुतः । व्यत्ययेन परस्मैपदम् । तादृशाय वपुषे अस्मान् चिकित्सत अस्माकं वपुषे चिकित्सया गुणोत्कर्षं कुरुत । कीदृशं यत् वामं वननीयं आशिरा दम्पती अश्नुत इति । घोळा नाम दधिविशेषः आशीः दोहनपात्रस्थमेव घनीभवति । न शीर्यत इत्याशीः । 'अपस्पृधेथाम्' इत्यादौ निपात्यते । किं च - युष्मच्चिकित्सया अस्माकं पुमान् पुत्रो जायते जायताम् । द्वयोरुपादानं प्रशंसार्थम् । वसु चास्मान्विन्दते विन्दतां प्राप्नोतु । अथ अनन्तरं विश्वे । व्यत्ययेन बहुवचनम् । विश्वोपि गृहः गृहवासी जनः अरपाः अपापः एधते वर्धताम् । यद्वा - अथशब्दो यथेत्यस्यार्थे । यथा चिकित्सिते दम्पती वाममश्नुतः, पुमान्पुत्रो जायते, वसु च विन्दते, गृहजनश्चापाप एधते तथा चिकित्सतेति ॥
+</details>
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -557,9 +662,33 @@ in that he offers the libations to Viśvakarman, he thus delights those who are 
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/2/08_prasthitayAjyAhomAdimantrAH/18_AshIrdAyA_dampatI.md">
+आशीर्दाया᳓ द᳓म्पती वाम᳓मश्ञुताम᳓रिष्टो रा᳓यस्सचताँ स᳓मोकसा ।  
+य᳓ आ᳓सिचत्स᳓न्दुग्धङ्कुम्भ्या᳓ सहे᳓ष्टे᳓न या᳓मन्न᳓मतिञ्जहातु सः᳓ ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/2/08_prasthitayAjyAhomAdimantrAH/18_AshIrdAyA_dampatI.md">
+<details><summary>Keith</summary>
+
+May the husband and wife who give the milk admixture win good;  
+May wealth unharmed attend them dwelling in harmony;  
+May he, who poureth that which hath been milked together with the pot (of Soma), By the sacrifice leave misfortune on his way.
+</details>
+
+<details><summary>मूलम्</summary>
+
+आ॒शी॒र्दा॒या दम्प॑ती वा॒मम॑श्ञुता॒मरि॑ष्टो॒ राय॑स्सचताँ॒ समो॑कसा ।  
+य आसि॑च॒त्सन्दु॑ग्धङ्कु॒म्भ्या स॒हेष्टेन॒ याम॒न्नम॑तिञ्जहातु॒ सः ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+आ॒शी॒र्दा॒येत्या॑शीः-दा॒या । दम्प॑ती॒ इति॑ । वा॒मम् । अ॒श्ञु॒ता॒म्॒ । अरि॑ष्टः । रायः॑ । स॒च॒ता॒म्॒ । समो॑क॒सेति॒ सम्-ओ॒क॒सा॒ ॥ यः । एति॑ । असि॑चत् । सन्दु॑ग्ध॒मिति॒ सम्-दु॒ग्ध॒म्॒ । कु॒म्भ्या । स॒ह । इ॒ष्टेन॑ । याम॑न् । अम॑तिम् । ज॒हा॒तु॒ । सः ॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+'सह' इति तृतीयपादान्तः । आशीर्दाया आशिरं दत्त इत्याशीर्दाया दम्पती पत्नीयजमानौ वामं कल्याणं अश्नुताम् । दय दानगतिरक्षणेषु; 'कर्मण्यण्', 'सुपां सुलुक्' इत्यकारः । दधातेरेव वा विजन्तात्तेनैव सूत्रेण याजादेशः । दानं चावनयनमेव । यज्ञो वा आशिरा लक्ष्यते । किं च - अरिष्टः अहिंसितः रायो धनम् । रातेर्घञ्, रायः । बहुवचनं, व्यत्ययो वा । सचतां दम्पती समोकसा एकगृहौ अवियुक्तौ । किं च - योयं यजमान आसिचत् आसिक्तवान् संदुग्धं एकत्र सहितं दुग्धं आशीराख्यम् । पूर्ववद्गतिस्वरः । कुम्भ्या आसिचत् प्रभूतमित्यर्थः । सहेष्टेन संपद्यमानेन यागेन सहासिचत् । क्व यामन् यामनि सारभूते सोमे य आसिचत् । 'लिपि सिचि ह्वश्च' इत्यङ् । सः अमतिं शरीरमरोगम् । अमेरतिप्रत्ययः, मतिविपर्यासो वा अमतिः, तां जहातु त्यजतु अरोगशरीरो यागकृतबुद्धिर्वा भवत्वित्यर्थः ॥
+</details>
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -571,9 +700,34 @@ in that he offers the libations to Viśvakarman, he thus delights those who are 
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/2/08_prasthitayAjyAhomAdimantrAH/19_sarpirgrIvI.md">
+सर्पिर्ग्रीवी᳓ [32]  पी᳓वर्यस्य जाया᳓ पी᳓वानᳶ पुत्रा᳓ अ᳓कृशासो अस्य ।  
+सह᳓जानिर्य᳓स्सुमखस्य᳓मान इ᳓न्द्रायाशि᳓रँ सह᳓ कुम्भ्या᳓दात् ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/2/08_prasthitayAjyAhomAdimantrAH/19_sarpirgrIvI.md">
+<details><summary>Keith</summary>
+
+Butter-necked [4], fat is his wife;  
+Fat his sons and not meagre,  
+Who with his wife eager to offer a good sacrifice  
+Hath given to Indra the milk admixture together with the pot (of Soma).
+</details>
+
+<details><summary>मूलम्</summary>
+
+स॒र्पि॒र्ग्री॒वी [32]  पीव॑र्यस्य जा॒या पीवा॑नᳶ पु॒त्रा अकृ॑शासो अस्य ।  
+स॒हजा॑नि॒र्यस्सु॑मख॒स्यमा॑न॒ इन्द्रा॑या॒शिरँ॑ स॒ह कु॒म्भ्यादा॑त् ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+स॒र्पि॒र्ग्री॒वीति॑ सर्पिः-ग्री॒वी । पीव॑री । अ॒स्य॒ । जा॒या । पीवा॑नः । पु॒त्राः । अकृ॑शासः । अ॒स्य॒ ॥ स॒हजा॑नि॒रिति॑ स॒ह-जा॒निः॒ । यः । सु॒म॒ख॒स्यमा॑न॒ इति॑ सु-म॒ख॒स्यमा॑नः । इन्द्रा॑य । आ॒शिर॑म् । स॒ह । कु॒म्भ्या । अदा॑त् ॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+अस्य यजमानस्य सर्पिर्ग्रीवी स्निग्धकण्ठी मृष्टभोजना वा जाया भवति । 'स्वाङ्गाच्चोपसर्जनात्' इति ङीप् । पीवरी प्यायनशीला अकृपणाङ्गी । प्यायतेः 'अन्येभ्योपि दृश्यते' इति क्वनिप्, 'प्यायः पी' इति पीभावः, 'वनो र च' इति ङीब्रेफौ । पुत्राश्च पीवानः प्यायनशीलाः पुष्टाङ्गाः अकृशासः विद्याधनादिभिरकृशाः अस्य भवन्ति । 'आज्जेसरसुक्' । कस्येत्याह - यो यजमानः सहजानिः सभार्यः । जायाया निङादेशः । सुमखस्यमानः शोभनं यज्ञं आत्मन इच्छन् । असुगागमश्छान्दसः, व्यत्ययेनात्मनेपदम्, भृशादिर्वा द्रष्टव्यः । सुमखो भवतीति क्यङ् । इन्द्रायाशिरं कुम्भ्या सहादात् प्रभूतं ददाति दास्यति । छान्दसो लुङ्, 'गातिस्था' इति सिचो लुक् ॥
+</details>
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -585,6 +739,8 @@ in that he offers the libations to Viśvakarman, he thus delights those who are 
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/2/08_prasthitayAjyAhomAdimantrAH/20_AshIrma_Urjamuta.md">
+आशी᳓र्म ऊ᳓र्जमुत᳓ सुप्रजास्त्व᳓मि᳓षन्दधातु द्र᳓विणँ स᳓वर्चसम् ।  
+सञ्ज᳓यन्क्षे᳓त्राणि स᳓हसाह᳓मिन्द्र कृण्वानो᳓ अन्याँ᳓ अ᳓धरान्त्सप᳓त्नान् ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/2/08_prasthitayAjyAhomAdimantrAH/20_AshIrma_Urjamuta.md">

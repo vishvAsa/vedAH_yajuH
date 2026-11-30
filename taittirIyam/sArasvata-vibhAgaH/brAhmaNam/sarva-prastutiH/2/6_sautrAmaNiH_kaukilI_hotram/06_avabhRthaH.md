@@ -718,6 +718,15 @@ May the waters, the plants, be friendly to us;
 As one unfastened from a stake, or cleansed by bathing after toil, As butter which the sieve hath purged, let water clean me from my sin.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+may they be unfriendly to him  
+who hates us  
+and whom we hate.  
+As one released from the wooden post,  
+as one sweating \[cleansed\] from dirt after bathing,
+</details>
+
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
 
 द्रु॒प॒दादि॑व मुमुचा॒नः स्वि॒न्नः स्ना॒तो मला॑दिव।  
@@ -846,18 +855,6 @@ As one unfastened from a stake, or cleansed by bathing after toil, As butter whi
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-may they be unfriendly to him  
-who hates us  
-and whom we hate.  
-As one released from the wooden post,  
-as one sweating \[cleansed\] from dirt after bathing,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1109,6 +1106,15 @@ you are fiery energy: place fiery energy in me!
 The waters I this day have sought, and to their essence have we come. Agni, come hither rich in milk, splendour and brilliancy bestow on me, and progeny and wealth.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+I have followed after the waters;  
+we have united with the sap.  
+Endowed with milk, O Agni, I have come;  
+unite me with luster,  
+with offspring, and with wealth.
+</details>
+
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
 
 अ॒पोऽअ॒द्यान्व॑चारिषँ॒ रसे॑न॒ सम॑सृक्ष्महि।  
@@ -1207,18 +1213,6 @@ The waters I this day have sought, and to their essence have we come. Agni, come
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-I have followed after the waters;  
-we have united with the sap.  
-Endowed with milk, O Agni, I have come;  
-unite me with luster,  
-with offspring, and with wealth.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

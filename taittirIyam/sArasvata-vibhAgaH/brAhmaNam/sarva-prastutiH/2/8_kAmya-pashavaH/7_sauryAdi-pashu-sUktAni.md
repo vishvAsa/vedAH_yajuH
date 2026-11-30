@@ -719,6 +719,14 @@ The brilliant steeds, bay coursers of the sun-god. Refulgent, dappled, meet for 
 Die glückbringenden falben Stuten des Surya, die prangenden Etagva´s haben von Jubel begrüßt, sich beugend den Rücken des Himmels erstiegen. In einem Tag umwandeln sie Himmel und Erde.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Auspicious are the tawny mares of the sun,  
+bright, swift, praiseworthy;  
+receiving homage, they mounted the back of heaven;  
+in a single day they traverse heaven and earth.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Die schönen, goldnen, lichten Sonnenrosse, die schimmernden, begrüsst von Jubelliedern, Sie stiegen andachtsvoll zur Himmelshöhe und gehn in einem Tag' um Erd' und Himmel.
@@ -781,17 +789,6 @@ Die schönen, goldnen, lichten Sonnenrosse, die schimmernden, begrüsst von Jube
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Auspicious are the tawny mares of the sun,  
-bright, swift, praiseworthy;  
-receiving homage, they mounted the back of heaven;  
-in a single day they traverse heaven and earth.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1271,6 +1268,15 @@ This is the Sun's divinity, his greatness: In midst of action he withdraws the d
 Das ist die Göttlichkeit, das die Macht des Surya: Mitten in der Arbeit hat er ihr ausgespanntes Gewebe zusammengelegt. Sobald er die Falbinnen von ihrem Platze geschirrt hat, spannt die Nacht für ihn selbst ihr Gewand aus.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+That is the godhead of the sun, that is his greatness:  
+in the middle of his work he gathered up what was outspread.
+
+When he unyoked his tawny mares from their stand,  
+then Night spreads her garment over everyone.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Das ist des Sonnengottes Macht und Gottheit, im Wirken rollt den Aufzug er zusammen; Hat er vom Wagen losgeschirrt die Stuten, so streckt die Nacht den Schleier über alles.
@@ -1333,18 +1339,6 @@ Das ist des Sonnengottes Macht und Gottheit, im Wirken rollt den Aufzug er zusam
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-That is the godhead of the sun, that is his greatness:  
-in the middle of his work he gathered up what was outspread.
-
-When he unyoked his tawny mares from their stand,  
-then Night spreads her garment over everyone.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1813,6 +1807,15 @@ This form the Sun takes in the lap of heaven, That Varuṇa and Mitra may regard
 Diese Farbe des Mitra, des Varuna lässt Surya im Schoße des Himmels schauen. Endlos weiß ist seine eine Erscheinung; die andere, schwarze legen die falben Stuten zusammen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+That the sun displays for Mitra and Varuṇa to see,  
+his form in the lap of heaven;  
+one bright, radiant splendor of his is endless,  
+the other, dark, his tawny mares gather together.  
+Today, O gods, at the rising of the sun,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Vor Varuna's und Mitra's Aug' entfaltet im Himmelsschooss die Sonne ihre Schönheit; Ohn' Ende führen bald den lichten Schimmer, und bald den dunklen ihre Stuten aufwärts.
@@ -1875,18 +1878,6 @@ Vor Varuna's und Mitra's Aug' entfaltet im Himmelsschooss die Sonne ihre Schönh
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-That the sun displays for Mitra and Varuṇa to see,  
-his form in the lap of heaven;  
-one bright, radiant splendor of his is endless,  
-the other, dark, his tawny mares gather together.  
-Today, O gods, at the rising of the sun,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3738,6 +3729,14 @@ The ten unwearied 1 young women 2 have brought forth this widely-spread germ of 
 Zehn Finger erzeugten diesen Sprössling des Tvastri, die unermüdlichen Jungfrauen das Tragekind. Ihn, der ein scharfes Angesicht hat, bei den Menschen von selbst Ansehen genießt, den strahlenden führen sie herum.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+a foster-child;  
+sharp-faced, self-renowned among people,  
+shining brightly, they lead him round.  
+Becoming manifest, lovely among them, he grows,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Zehn Jungfraun, nie ermattend, zeugten diesen, des Tvaschtar Spross, der weithin sich verbreitet; Sie führen ihn, dess Schneide scharf ist, rings um, ihn, der bei Menschen strahlt in eignem Glanze.
@@ -3800,17 +3799,6 @@ Zehn Jungfraun, nie ermattend, zeugten diesen, des Tvaschtar Spross, der weithin
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-a foster-child;  
-sharp-faced, self-renowned among people,  
-shining brightly, they lead him round.  
-Becoming manifest, lovely among them, he grows,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -4128,6 +4116,14 @@ Visible, fair, he grows in native brightness uplifted in the lap of waving water
 Sichtbar geworden wächst der Liebling in ihnen, aufrecht stehend im Schoße der Querliegenden, der von uns selbst zu ansehen kommt. Beide Welten haben Furcht vor dem Sproß des Tvastri. Dem Löwen sich zuwendend kommen beide ihm freundlich entgegen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+standing erect, self-renowned, in the lap of the crooked \[fire-sticks\].
+
+Both \[worlds\] feared Tvaṣṭṛ's \[child\] as he was being born;  
+facing him, they welcome the lion.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der schöne wächst in ihnen sich enthüllend, selbstherrlich aufrecht in dem Schooss der schrägen, Vor dem gebornen bebt des Tvaschtar Weltpaar, und schmeichelnd wenden beide sich zum Löwen.
@@ -4190,17 +4186,6 @@ Der schöne wächst in ihnen sich enthüllend, selbstherrlich aufrecht in dem Sc
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-standing erect, self-renowned, in the lap of the crooked \[fire-sticks\].
-
-Both \[worlds\] feared Tvaṣṭṛ's \[child\] as he was being born;  
-facing him, they welcome the lion.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -4522,6 +4507,13 @@ This Mitra, worshipped and most propitious, Is born to wield fair sway, a king, 
 Dieser verehrungswürdige, freundliche Mitra ist als gutregierender König geboren, als Meister. An dieses Opferwürdigen Gunst, an seinem glückbringenden Wohlwollen möchten wir teilnehmen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+this Mitra is worthy of worship, very gracious,  
+the king with good regal power, the ordainer, has been born.  
+In the benevolence of that worshipful one, even in his auspicious favor may we be,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Sehr lieb ist dieser Mitra, hoch zu ehren, als holder Fürst geboren, wohlregierend; In seiner Gunst, des hehren, seien stets wir theilhaftig hohen, segensreichen Glückes.
@@ -4584,16 +4576,6 @@ Sehr lieb ist dieser Mitra, hoch zu ehren, als holder Fürst geboren, wohlregier
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-this Mitra is worthy of worship, very gracious,  
-the king with good regal power, the ordainer, has been born.  
-In the benevolence of that worshipful one, even in his auspicious favor may we be,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -4843,6 +4825,16 @@ Free from disease, in sacred food delighting. With knees set firm upon the earth
 Frei von Krankheit, an der Opferspeise uns gütlich tuend, mit aufgestemmten Knieen, soweit die Erde reicht, dem Gelübde des Aditisohn nachzukommen suchend, möchten wir in der Gunst des Mitra stehen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+unailing, rejoicing with refreshing drink,  
+firm-footed on the expanse of the earth,  
+abiding by the ordinance of the Āditya.
+
+May we be in the benevolence of Mitra!  
+Mitra to us, with work, possessing cattle among cows,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Von Krankheit frei, uns frischer Kraft erfreuend, und starken Knies auf dem Rund der Erde, Die Satzung des Aditja treu befolgend, so mögen sein wir in der Huld des Mitra.
@@ -4906,19 +4898,6 @@ Von Krankheit frei, uns frischer Kraft erfreuend, und starken Knies auf dem Rund
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-unailing, rejoicing with refreshing drink,  
-firm-footed on the expanse of the earth,  
-abiding by the ordinance of the Āditya.
-
-May we be in the benevolence of Mitra!  
-Mitra to us, with work, possessing cattle among cows,
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -4934,7 +4913,295 @@ Mitra to us, with work, possessing cattle among cows,
 प्र᳓ति प्रियय्ँ᳓यजत᳓ञ्जनु᳓षाम᳓वः ।
 </div>
 
-<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/7_sauryAdi-pashu-sUktAni/16_mitranna_I.N_shimyA.md">
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/151/01_mitraM_na.md">
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - मित्रः
+- ऋषिः - दीर्घतमा औचथ्यः
+- छन्दः - जगती
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+मित्रं᳓ न᳓ यं᳓ शि᳓मिया गो᳓षु गव्य᳓वः  
+सुआधि᳓यो विद᳓थे अप्सु᳓ जी᳓जनन्  
+अ᳓रेजेतां रो᳓दसी पा᳓जसा गिरा᳓  
+प्र᳓ति प्रियं᳓ यजतं᳓ जनु᳓षाम् अ᳓वः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Strophic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+gavyávaḥ ← gavyú- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+góṣu ← gáv- ~ gó- (nominal stem)  
+{case:LOC, gender:M, number:PL}
+
+mitrám ← mitrá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+ná ← ná (invariable)  
+{}
+
+śímyā ← śímī- (nominal stem)  
+{case:INS, gender:F, number:SG}
+
+yám ← yá- (pronoun)  
+{case:ACC, gender:M, number:SG}
+
+apsú ← áp- (nominal stem)  
+{case:LOC, gender:F, number:PL}
+
+jī́janan ← √janⁱ- (root)  
+{number:PL, person:3, mood:INJ, tense:AOR, voice:ACT}
+
+svādhyàḥ ← svādhī́- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+vidáthe ← vidátha- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+árejetām ← √rej- (root)  
+{number:DU, person:3, mood:IND, tense:IPRF, voice:MED}
+
+girā́ ← gír- ~ gīr- (nominal stem)  
+{case:INS, gender:F, number:SG}
+
+pā́jasā ← pā́jas- (nominal stem)  
+{case:INS, gender:N, number:SG}
+
+ródasī ← ródasī- (nominal stem)  
+{case:NOM, gender:F, number:DU}
+
+ávaḥ ← ávas- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+janúṣām ← janúṣ- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+práti ← práti (invariable)  
+{}
+
+priyám ← priyá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+yajatám ← yajatá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+मि॒त्रं न यं शिम्या॒ गोषु॑ ग॒व्यवः॑ स्वा॒ध्यो॑ वि॒दथे॑ अ॒प्सु जीज॑नन् ।  
+अरे॑जेतां॒ रोद॑सी॒ पाज॑सा गि॒रा प्रति॑ प्रि॒यं य॑ज॒तं ज॒नुषा॒मवः॑ ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+मि॒त्रन्न ईँ शिम्या॒ गोषु॑ ग॒व्यव॑त् ।  
+स्वा॒धियो॑ वि॒दथे॑ अ॒प्स्वजी॑जनन् ।   
+अरे॑जयताँ॒ रोद॑सी॒ पाज॑सा गि॒रा ।  
+प्रति॑ प्रि॒यय्ँय॑ज॒तञ्ज॒नुषा॒मवः॑ ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+मि॒त्रम् । न । यम् । शिम्या॑ । गोषु॑ । ग॒व्यवः॑ । सु॒ऽआ॒ध्यः॑ । वि॒दथे॑ । अ॒प्ऽसु । जीज॑नन् ।  
+अरे॑जेताम् । रोद॑सी॒ इति॑ । पाज॑सा । गि॒रा । प्रति॑ । प्रि॒यम् । य॒ज॒तम् । ज॒नुषा॑म् । अवः॑ ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+
+मित्र᳓म् । नः᳓ । ई᳓म् । शि᳓म्या । गो᳓षु । गवि । अ᳓वत् । स्वा । धि᳓यः । विद᳓थे । अप्सु᳓ । अ᳓जीजनन् । अ᳓-रे । जयताम् । रो᳓दसी । पा᳓जसा । गिरा᳓ । प्र᳓ति । प्रिय᳓म् । यजत᳓म् । जनु᳓षाम् । अ᳓वः ।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *mitraṃ* ← *mitram* ← *mitra*
+- \[noun\], accusative, singular, masculine
+- “friend; Mitra; mitra \[word\]; sun; ally.”
+
+_________
+
+- *na*
+- \[adverb\]
+- “not; like; no; na \[word\].”
+
+_________
+
+- *yaṃ* ← *yam* ← *yad*
+- \[noun\], accusative, singular, masculine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *śimyā* ← *śimī*
+- \[noun\], instrumental, singular, feminine
+
+_________
+
+- *goṣu* ← *go*
+- \[noun\], locative, plural, masculine
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *gavyavaḥ* ← *gavyu*
+- \[noun\], nominative, plural, masculine
+
+_________
+
+- *svādhyo* ← *svādhyaḥ* ← *svādhī*
+- \[noun\], nominative, plural, masculine
+- “devout; heedful; prudent.”
+
+_________
+
+- *vidathe* ← *vidatha*
+- \[noun\], locative, singular, neuter
+- “meeting; wisdom; council.”
+
+_________
+
+- *apsu* ← *ap*
+- \[noun\], locative, plural, feminine
+- “water; body of water; water; ap \[word\]; juice; jala.”
+
+_________
+
+- *jījanan* ← *jan*
+- \[verb\], plural, Aorist inj. (proh.)
+- “become; originate; be born; transform; happen; result; grow; beget;
+    produce; create; conceive; separate; cause; give birth; grow;
+    produce; generate; be; become; arise; come on.”
+
+_________
+
+- *arejetāṃ* ← *arejetām* ← *rej*
+- \[verb\], dual, Imperfect
+- “tremor; flicker.”
+
+_________
+
+- *rodasī* ← *rodas*
+- \[noun\], nominative, dual, neuter
+- “heaven and earth; Earth.”
+
+_________
+
+- *pājasā* ← *pājas*
+- \[noun\], instrumental, singular, neuter
+- “luminosity; look.”
+
+_________
+
+- *girā* ← *gir*
+- \[noun\], instrumental, singular, feminine
+- “hymn; praise; voice; words; invocation; command; statement; cry;
+    language.”
+
+_________
+
+- *prati*
+- \[adverb\]
+- “towards; per; regarding; respectively; according to; until.”
+
+_________
+
+- *priyaṃ* ← *priyam* ← *priya*
+- \[noun\], accusative, singular, masculine
+- “beloved; pleasant; dear; fond(p); wanted; priya \[word\]; favorite;
+    good; liked; suitable; proper.”
+
+_________
+
+- *yajataṃ* ← *yajatam* ← *yajata*
+- \[noun\], accusative, singular, masculine
+- “holy; august; sacrificial.”
+
+_________
+
+- *januṣām* ← *janus*
+- \[noun\], genitive, plural, masculine
+- “birth.”
+
+_________
+
+- *avaḥ* ← *avas*
+- \[noun\], nominative, singular, neuter
+- “aid; favor; protection.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+शिम्या- कर्मणा। शिमीशब्दः कर्मनामसु पठितः। गोषु- चिद्रश्मिषु। गव्यवः- ज्ञानमिच्छन्तः।  स्वाध्यः- शोभनध्यानपरायणाः। मित्रं न- सखायमिव। प्रियम्- प्रेममयम्। यजतम्-  पूजार्हमग्निम्। जनुषाम्- जीवानाम्। अवः- रक्षणम्। प्रति। विदथे- उपासने।  यैर्विदन्त्यात्मानमिति विदथाः। अप्सु- जीवोदकेषु। जीजनन्- उत्पादयामासुः। पाजसा- शत्तया।  गिरा- मन्त्रेण। रोदसी- द्यावापृथिव्यौ। अरेजेताम्- अकम्पयेताम्॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**यम्** अग्निं **शिम्या** । कर्मनामैतत्, ‘शिमी शक्तिः' (नि. २.१.२४) इति तन्नामसूक्तत्वात् । प्रकाशवृष्ट्युत्पादनादिकर्मणा **मित्रं** **न** मित्रमिव स्थितम् । यद्वा । शिम्या इत्येतत् क्रियया सह संबध्यते । **गोषु** बह्वीषु निमित्तभूतासु **गव्यवः** गा आत्मन इच्छन्तः । अत्र यद्यपि गव्यवः इत्येवालं न गोष्विति, तथापि गव्यव इत्यत्र गोस्वामित्वं प्रतिपाद्यते। तच्चैकया द्वित्राभिरपि स्यात् । अतः स्पृहणीया बह्वय इत्यवगमयितुं गोष्विति पदम् । यथा ‘गवामसि गोपतिः' (ऋ. सं. ७, ९८.६ ), गणानां त्वा गणपतिम् ' (ऋ. सं. २.२३.१ )। तथा **स्वाध्यः** सुष्ठु अध्यातारः फलस्योत्पादयितारः शोभनध्वाना वा **विदथे** यागे **अप्सु** अन्तरिक्षे वैद्युतरूपेण वर्तमानम् । आप इत्यन्तरिक्षनाम, आपः पृथिवी ' (नि. १. ३.८) इति तन्नामसूक्तत्वात्। अग्नेरन्तरिक्षोत्पत्तिः यदग्ने दिविजा अस्यप्सुजा वा' (ऋ. सं. ८.४३. २८),  ‘ अप्स्वग्ने सधिष्टव' (ऋ. सं. ८. ४३. ९) इत्यादिमन्त्रान्तरेषु प्रसिद्धा। **प्रियं** सर्वेषां प्रियतमं प्रीणयितारं वा **यजतं** यष्टव्यमग्निं **जनुषां** जन्मवतां प्राणिनाम् **अवः** **प्रति** रक्षणं निमित्तीकृत्य शिम्या मथनादिकर्मणा **जीजनन्** जनयन्ति यजमानाः । यद्वा । अप्सु निमित्तभूतासु जीजनन् सर्वप्राणिनामुपकाराय वृष्ट्यर्थं चेत्यर्थः । एवमुत्पन्नस्याग्नेः **पाजसा** बलेन **गिरा** भयंकरशब्देन च **रोदसी** द्यावापृथिव्यौ **अरेजेताम्** अकम्पेताम् । अग्नेः सकाशात् कम्पनम्  ‘ अरेजेतां रोदसी होतृवूर्ये' (ऋ. सं. १. ३१.३ ) इत्यादिश्रुतिषु प्रसिद्धम् । न च सर्वरक्षणार्थम् उत्पादितोऽग्निः लोकद्वयस्य भीतिमजनयत् किमेतदिति वाच्यं निन्दास्तुतित्वात् । यथा लोकौ बिभीतस्तथा प्रवृद्धोऽभवत् इति स्तुतौ पर्यवसानात् । यद्यप्यत्राग्निरेव प्रतिपाद्यते मित्रस्तु परं दृष्टान्तित एव तथापि द्युस्थानस्याग्नेरेव मित्रत्वात् मन्त्रस्य मैत्रत्वमविरुद्धम् । यद्वा । मित्रं न सखायमिव स्थितं मित्रनामकं देवं यज्ञेऽन्तरिक्षे च ऋत्विजः प्रादुर्भावयन्ति । शिष्टम् एतद्विशेषेण तथैव योजनीयम् ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+स्वाधियः स्वतन्त्रबुद्धयः ऋत्विजः न: अस्मदीये ईं विदथे अस्मिन्यज्ञे शिम्या अनुष्ठानेन जनयितव्यासु अप्सु निमित्तभूतामु सतीषु मित्रं देवं अजीजनम् उत्पादितवन्तः अस्मिन्कर्मण्याहुतवन्त इत्यर्थः । तत्र दृष्टान्तः - गोषु गव्यवत्, यथा गोषु गव्यं क्षीरादिकं जनयन्ति तथाऽस्मिन्कर्मणि मित्रं हविर्भोक्तृत्वेनोत्पादितवन्तः । रोदसी द्याव्यापृथिव्यौ पाजसा मित्रस्य बलेन अरेजयतां अकम्पतां मित्रस्याज्ञया वर्तेते इत्यर्थः । यजतं यजनीयं प्रियं मित्रं प्रति जनुषां जन्मवतामस्माकं अदः रक्षणं गिरा वाचा प्रार्थयामह इति शेषः ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Heaven and earth have been terrified by the strength and the noise (of him), whom pious worshippers, desirous of acquiring cattle, have genitive rated by their (sacred) acts, amidst the waters (of the firmament), at the sacrifice, as a friend for the preservation of living beings, the benefactor (of man), and entitled to adoration.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+As a friend: mitram na: **Agni** is compared to a friend; Mitram is identified with Agni of the firmament, or lightning\].
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Whom [=Agni] like an ally [/Mitra] those very attentive ones, seeking  cattle, begot with energy at the ceremony amid the cows and the  
+waters—  
+the two world-halves trembled by reason of his dimensions and his song,  in confronting him, the dear help of (all) the races, worthy of the  
+sacrifice.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+For the ritual application of the various portions of this vs. see published introduction.
+
+Most tr. take góṣu and also perhaps apsú as the desired objects of battle (e.g., Geldner “(im Kampf) um die Rinder”), but these seem to me to refer rather to the accoutrements of the soma sacrifice. The cows and the waters reappear in ritual context (at least in my view) in 4d and 5b respectively.
+
+The standard tr. also supply a verb with pāda d, but this seems unnecessary.
+</details>
+
+<details><summary>Griffith</summary>
+
+HEAVEN and earth trembled at the might and voice of him, whom, loved and Holy One, helper of all mankind,  
+     The wise who longed for spoil in fight for kine brought forth with power, a Friend, mid waters, at the sacrifice.
+</details>
+
+<details><summary>Geldner</summary>
+
+Den wie einen Freund die Rinderbegehrenden mit Eifer im Kampf um die Rinder, in guter Absicht unter weiser Rede im Wasser erzeugten - es erbebten beide Welten über seine Erscheinung, seine Stimme; sie kamen dem lieben, opferwürdigen Hort der Geschöpfe freundlich entgegen.
+</details>
+
 <details><summary>Gemini 3.8 Flash</summary>
 
 the devout brought \[him\] forth in the sacred gathering, in the waters;  
@@ -4942,22 +5209,70 @@ with his radiance, with praise, they made the two world-halves tremble;
 toward the dear, worshipful help of the born.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Grassmann</summary>
 
-मि॒त्रन्न ईँ शिम्या॒ गोषु॑ ग॒व्यव॑त् ।  
-स्वा॒धियो॑ वि॒दथे॑ अ॒प्स्वजी॑जनन् ।   
-अरे॑जयताँ॒ रोद॑सी॒ पाज॑सा गि॒रा ।  
-प्रति॑ प्रि॒यय्ँय॑ज॒तञ्ज॒नुषा॒मवः॑ ।  
+Den durch ihr Werk wie einen Freund die eifrigen beim Fest nach Kühen strebend zeugten in der Luft, Vor seinem Glanz und Rauschen bebt das Weltenpaar, des lieben, heil'gen, der der Wesen Schützer ist.
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+<details><summary>Elizarenkova</summary>
 
-मित्र᳓म् । नः᳓ । ई᳓म् । शि᳓म्या । गो᳓षु । गवि । अ᳓वत् । स्वा । धि᳓यः । विद᳓थे । अप्सु᳓ । अ᳓जीजनन् । अ᳓-रे । जयताम् । रो᳓दसी । पा᳓जसा । गिरा᳓ । प्र᳓ति । प्रिय᳓म् । यजत᳓म् । जनु᳓षाम् । अ᳓वः ।
+Кого, как друга, (люди,) ищущие коров (в битвах) за коров,  
+Доброжелательные, породили с усердием на месте жертвенной раздачи, в водах, –  
+Два мира сотряслись от (его) стати, от (его) голоса,  
+(Когда они вышли) навстречу любимому, достойному жертв, прибежищу существ.
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>अधिमन्त्रम् (VC)</summary>
 
-स्वाधियः स्वतन्त्रबुद्धयः ऋत्विजः न: अस्मदीये ईं विदथे अस्मिन्यज्ञे शिम्या अनुष्ठानेन जनयितव्यासु अप्सु निमित्तभूतामु सतीषु मित्रं देवं अजीजनम् उत्पादितवन्तः अस्मिन्कर्मण्याहुतवन्त इत्यर्थः । तत्र दृष्टान्तः - गोषु गव्यवत्, यथा गोषु गव्यं क्षीरादिकं जनयन्ति तथाऽस्मिन्कर्मणि मित्रं हविर्भोक्तृत्वेनोत्पादितवन्तः । रोदसी द्याव्यापृथिव्यौ पाजसा मित्रस्य बलेन अरेजयतां अकम्पतां मित्रस्याज्ञया वर्तेते इत्यर्थः । यजतं यजनीयं प्रियं मित्रं प्रति जनुषां जन्मवतामस्माकं अदः रक्षणं गिरा वाचा प्रार्थयामह इति शेषः ॥
+- मित्रावरुणौ
+- दीर्घतमा औचथ्यः
+- भुरिक्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अब नव ऋचावाले एकसौ इक्कानवें सूक्त का आरम्भ है। उसके प्रथम मन्त्र में मित्रावरुण के विशेष लक्षणों को कहते हैं ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (प्रियम्) जो प्रसन्न करता वा (यजतम्) सङ्ग करने योग्य (यम्) जिस अग्नि को (जनुषाम्) मनुष्यों के (अवः) रक्षा आदि के (प्रति) प्रति वा (स्वाध्यः) जिनकी उत्तम धीरबुद्धि वे (गोषु) गौओं में (गव्यवः) गौओं की इच्छा करनेवाले जन (मित्रं, न) मित्र के समान (विदथे) यज्ञ में (शिम्या) कर्म से (अप्सु) प्राणियों के प्राणों में (जीजनन्) उत्पन्न कराते अर्थात् उस यज्ञ कर्म द्वारा वर्षा और वर्षा से अन्न होते और अन्नों से प्राणियों के जठराग्नि को बढ़ाते हैं, उस अग्नि के (पाजसा) बल (गिरा) रूप उत्तम शिक्षित वाणी से (रोदसी) सूर्यमण्डल और पृथिवीमण्डल (अरेजेताम्) कम्पायमान होते हैं ॥ १ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो विद्वान् प्रजापालना किया चाहते हैं, वे मित्रता कर समस्त जगत् की अपने आत्मा के समान रक्षा करें ॥ १ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  प्रियं यजतं यमग्निं जनुषामवः प्रति स्वाध्यो गोषु गव्यवो मित्रं न विदथे शिम्याऽप्सु जीजनन्तस्याग्नेः पाजसा गिरा रोदसी अरेजेताम् ॥ १ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अथ मित्रावरुणयोर्लक्षणविशेषानाह ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (मित्रम्) सखायम् (न) इव (यम्) (शिम्या) कर्मणा। शिमीति कर्मना। निघं० २। १। (गोषु) धेनुषु (गव्यवः) गा इच्छवः (स्वाध्यः) सुष्ठु आधीर्येषान्ते (विदथे) यज्ञे (अप्सु) प्राणेषु (जीजनन्) जनयेयुः। अत्राडभावः। (अरेजेताम्) कम्पेताम् (रोदसी) द्यावापृथिव्यौ (पाजसा) बलेन (गिरा) सुशिक्षितया वाण्या (प्रति) (प्रियम्) यः प्रीणाति तम् (यजतम्) सङ्गन्तव्यम् (जनुषाम्) जनानाम् (अवः) रक्षणम् ॥ १ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  ये विद्वांसः प्रजापालनमिच्छवस्ते मित्रभावं कृत्वा सर्वं जगत् स्वात्मवत् रक्षेयुः ॥ १ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - विषयः</summary>
+
+या सूक्तात मित्र वरुणाचे लक्षण मित्र वरुण शब्दाने लक्षित अध्यापक व उपदेशक इत्यादींचे वर्णन केलेले आहे, त्यामुळे या सूक्ताच्या अर्थाची मागच्या सूक्ताच्या अर्थाबरोबर संगती जाणली पाहिजे. ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जे विद्वान प्रजापालन करू इच्छितात त्यांनी मित्रत्वाने संपूर्ण जगाचे रक्षण करावे. ॥ १ ॥
 </details>
 </div>
 
@@ -5240,6 +5555,14 @@ The great Āditya to be served with homage, Who stirs mankind, to singers most p
 Dem großen Aditisohn soll man mit Verneigung nahen. Er eint die Menschen, ist dem Sänger freundlich. Diesem hochgeschätzten Mitra opfert diese erwünschte Spende ins Feuer!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The great Āditya is to be approached with reverence,  
+who sets peoples in order, very gracious to the singer;  
+for him, most praiseworthy, offer into the fire  
+an agreeable oblation to Mitra!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Ja, gross ist Mitra, demuthsvoll zu ehren, die Menschen eint er und ist hold dem Sänger; So giesst denn diesem herrlichsten Aditja das angenehme Opfer in das Feuer.
@@ -5302,17 +5625,6 @@ Ja, gross ist Mitra, demuthsvoll zu ehren, die Menschen eint er und ist hold dem
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-The great Āditya is to be approached with reverence,  
-who sets peoples in order, very gracious to the singer;  
-for him, most praiseworthy, offer into the fire  
-an agreeable oblation to Mitra!
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -5582,6 +5894,15 @@ MAY your gold chariot, drawn by vigorous horses, come to us, blocking up the ear
 Euer Wagen, der beide Welten beengt, der goldene soll kommen mit den bullenhaften Rossen, schmalzspurig, glänzend durch die Radreifen, als Bringer der Labsale, reich an Siegesgewinn wie ein Fürst.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+May your chariot, pressing on the two world-halves,
+
+golden, come with bull-strong horses,  
+whose path is clarified butter, shining with rims,  
+bearer of refreshments, lord of men, rich in prize-horses;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Mit starken Hengsten nahe euer Wagen, der goldne, der an Erd' und Himmel anstösst, Dess Schienen glänzen, dessen Spur von Fett trieft, der Labung fährt, an Speisen reich, o Fürsten.
@@ -5629,18 +5950,6 @@ Mit starken Hengsten nahe euer Wagen, der goldne, der an Erd' und Himmel anstös
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-May your chariot, pressing on the two world-halves,
-
-golden, come with bull-strong horses,  
-whose path is clarified butter, shining with rims,  
-bearer of refreshments, lord of men, rich in prize-horses;
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -5940,6 +6249,14 @@ Let it approach, yoked by thewill, three-seated, extending far and wide o'er fiv
 Über die fünf Erdteile sich verbreitend soll der dreisitzige Wagen , durch bloßen Gedanken geschirrt, herkommen, auf dem ihr zu den gottergebenen Stämmen kommt, eure Fahrt wohin ihr wollt, richtend, ihr Asvin.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+spreading itself out, \[it has encompassed\] the five realms of earth.  
+May it come three-seated, yoked by thought,  
+by which you two go to the clans that seek the gods;  
+making your journey somewhere, O Aśvins,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der weit sich ausdehnt über alle Lande, drei Sitze trägt, der geistgeschirrte komme, Auf dem ihr fahret zu den frommen Stämmen, ringshin, o Ritter, eure Fahrten lenkend.
@@ -5977,17 +6294,6 @@ Der weit sich ausdehnt über alle Lande, drei Sitze trägt, der geistgeschirrte 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-spreading itself out, \[it has encompassed\] the five realms of earth.  
-May it come three-seated, yoked by thought,  
-by which you two go to the clans that seek the gods;  
-making your journey somewhere, O Aśvins,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -6270,6 +6576,15 @@ Renowned, with noble horses, come ye hither: drink, Wondrous Pair, the cup that 
 Wohlberitten, angesehen kommt heran; ihr Meister sollt die süße Auftischung trinken! Euer Wagen, der von der jungen Frau begleitet wird, drängt durch beide Radspuren die Enden des Himmels auseinander.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+with good horses, come hither with fame!  
+O wonder-workers, you shall drink the sweet store;  
+your chariot, parting \[the darkness\], accompanied by the bride,
+
+presses upon the ends of heaven with its rims.
+</details>
+
 <details><summary>Grassmann</summary>
 
 O kommt herbei auf schönen Rossen herrlich, geniesst das süsse Mahl, ihr wunderthät'gen; Der Wagen, der mit eurer Gattin hinfährt, berührt des Himmels Enden mit den Rädern.
@@ -6307,18 +6622,6 @@ O kommt herbei auf schönen Rossen herrlich, geniesst das süsse Mahl, ihr wunde
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-with good horses, come hither with fame!  
-O wonder-workers, you shall drink the sweet store;  
-your chariot, parting \[the darkness\], accompanied by the bride,
-
-presses upon the ends of heaven with its rims.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -6599,6 +6902,14 @@ When night was turning to the grey of morning the Maiden, Surya's Daughter, chos
 Eure Schönheit erkürte die Maid, die Tochter des Surya, in der Entscheidungsstunde. Wenn ihr dem Gottergebenen mit euren Künsten helft, so entgeht durch eure Schutzmittel seine Lebenskraft der Glut.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The maiden chose your beauty,  
+the sun's daughter, at the circling \[contest\].  
+When you protect the godly man with your wondrous powers,  
+the burning heat is yours, your mind, your vigor, the cow;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Die junge Maid erwählte eure Schönheit, der Sonne Tochter, in des Morgens Dunkel; Wenn ihr dem Frommen helft mit Wunderkräften, entgeht der Glut er, kommt durch euch zur Labung.
@@ -6636,17 +6947,6 @@ Die junge Maid erwählte eure Schönheit, der Sonne Tochter, in des Morgens Dunk
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-The maiden chose your beauty,  
-the sun's daughter, at the circling \[contest\].  
-When you protect the godly man with your wondrous powers,  
-the burning heat is yours, your mind, your vigor, the cow;
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -6966,6 +7266,15 @@ Bhujyu, abandoned in the midst of ocean, ye raised from out the water with your 
 Ihr holtet den ins Meer gestoßenen Bhujyu aus der Flut mit euren Flügelrossen, den nie fehlgehenden, unermüdlichen, nie sich verirrenden, ihn durch eure Künste errettend, o Asvin.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+You two \[saved\] Bhujyu cast into the ocean;
+
+you brought him up from the surging wave with unfailing,  
+winged, unwearied, untroubled \[steeds\],  
+with wondrous deeds, O Aśvins, may they bring across!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Den Bhudschju fuhrt ihr, den ins Meer gestossnen, aus Flut empor mit euren Flügelrossen, Die fehl nicht gehn, nicht wanken, noch ermüden, ihn übersetzend wunderbar, o Ritter.
@@ -7004,18 +7313,6 @@ Den Bhudschju fuhrt ihr, den ins Meer gestossnen, aus Flut empor mit euren Flüg
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-You two \[saved\] Bhujyu cast into the ocean;
-
-you brought him up from the surging wave with unfailing,  
-winged, unwearied, untroubled \[steeds\],  
-with wondrous deeds, O Aśvins, may they bring across!
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -7024,15 +7321,254 @@ with wondrous deeds, O Aśvins, may they bring across!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २३ अग्नीषोमा यो</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ अग्नीषोमा यो - ऋक्</summary>
 
 अ᳓ग्नीषोमा यो᳓ अद्य᳓ वाम् ।   
 इदव्ँ᳓व᳓चस्सपर्य᳓ति ।  
 त᳓स्मै धत्तँ सुवी᳓र्यम् ।   
-ग᳓वाम्पो᳓षँ स्व᳓श्वियम् ।   
+ग᳓वाम्पो᳓षँ स्व᳓श्वियम् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/093/02_agnIShomA_yo.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - अग्नीषोमौ
+- ऋषिः - गोतमो राहूगणः
+- छन्दः - अनुष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+अ᳓ग्नीषोमा यो᳓ अद्य᳓ वाम्  
+इदं᳓ व᳓चः सपर्य᳓ति  
+त᳓स्मै धत्तं सुवी᳓रियं  
+ग᳓वाम् पो᳓षं सुअ᳓श्वियम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for non-linguistic reasons
+
+_________
+**Pāda-label**  
+genre D;; epic anuṣṭubh (424)  
+genre D;; epic anuṣṭubh (424)  
+genre D;; epic anuṣṭubh (424)  
+genre D;; epic anuṣṭubh (424)
+_________
+**Morph**  
+adyá ← adyá (invariable)  
+{}
+
+ágnīṣomā ← agnī́-ṣóma- (nominal stem)  
+{case:VOC, gender:M, number:DU}
+
+vām ← tvám (pronoun)  
+{case:ACC, number:DU}
+
+yáḥ ← yá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+idám ← ayám (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+saparyáti ← √sapary- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+vácaḥ ← vácas- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+dhattam ← √dhā- 1 (root)  
+{number:DU, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+suvī́ryam ← suvī́rya- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+tásmai ← sá- ~ tá- (pronoun)  
+{case:DAT, gender:M, number:SG}
+
+gávām ← gáv- ~ gó- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+póṣam ← póṣa- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+sváśvyam ← sváśvya- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अग्नी॑षोमा॒ यो अ॒द्य वा॑मि॒दं वचः॑ सप॒र्यति॑ ।  
+तस्मै॑ धत्तं सु॒वीर्यं॒ गवां॒ पोषं॒ स्वश्व्य॑म् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+अग्नी॑षोमा॒ यो अ॒द्य वा॑म् ।   
+इ॒दव्ँवच॑स्सप॒र्यति॑ ।  
+तस्मै॑ धत्तँ सु॒वीर्य॑म् ।   
+गवा॒म्पोषँ॒ स्वश्वि॑यम् ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+अग्नी॑षोमा । यः । अ॒द्य । वा॒म् । इ॒दम् । वचः॑ । स॒प॒र्यति॑ ।  
+तस्मै॑ । ध॒त्त॒म् । सु॒ऽवीर्य॑म् । गवा॑म् । पोष॑म् । सु॒ऽअश्व्य॑म् ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+
+अ᳓ग्नी-सोमा । यः᳓ । अद्य᳓ । वाम् । इद᳓म् । व᳓चः । सपर्य᳓ति । त᳓स्मै । धत्तम् । सु-वी᳓र्यम् । ग᳓वाम् । पो᳓षम् । सु᳓ । अ᳓श्वियम् ।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *agnīṣomā* ← *agnīṣoma*
+- \[noun\], vocative, dual, masculine
+- “Soma; Agni; agnīṣoma \[word\].”
+
+_________
+
+- *yo* ← *yaḥ* ← *yad*
+- \[noun\], nominative, singular, masculine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *adya*
+- \[adverb\]
+- “now; today; then; nowadays; adya \[word\].”
+
+_________
+
+- *vām* ← *tvad*
+- \[noun\], dative, dual
+- “you.”
+
+_________
+
+- *idaṃ* ← *idam*
+- \[noun\], accusative, singular, neuter
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *vacaḥ* ← *vacas*
+- \[noun\], accusative, singular, neuter
+- “statement; command; speech; words; advice; word; voice.”
+
+_________
+
+- *saparyati* ← *sapary*
+- \[verb\], singular, Present indikative
+- “worship.”
+
+_________
+
+- *tasmai* ← *tad*
+- \[noun\], dative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *dhattaṃ* ← *dhattam* ← *dhā*
+- \[verb\], dual, Present imperative
+- “put; give; cause; get; hold; make; provide; lend; wear; install;
+    have; enter (a state); supply; hold; take; show.”
+
+_________
+
+- *suvīryaṃ* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *suvīryaṃ* ← *vīryam* ← *vīrya*
+- \[noun\], accusative, singular, neuter
+- “potency; vīrya; heroism; potency; strength; semen; power; deed;
+    active agent; efficacy; vīryapāramitā; gold; vigor; vīrya \[word\];
+    virility; manfulness; jewel; force.”
+
+_________
+
+- *gavām* ← *go*
+- \[noun\], genitive, plural, masculine
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *poṣaṃ* ← *poṣam* ← *poṣa*
+- \[noun\], accusative, singular, masculine
+- “prosperity; poṣa \[word\].”
+
+_________
+
+- *svaśvyam* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *svaśvyam* ← *aśvyam* ← *aśvya*
+- \[noun\], accusative, singular, neuter
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अग्नीषोमा। यः। अद्य- इदानीम्। वांम्- युवयोः। इदम्- एतत्। वचः- वाक्यम्। सपर्यति- पूजितं  करोति। तस्मै। सुवीर्यं- शोभनवीर्यम्। गवाम्- चिद्रश्मीनाम्। पोषम्- पुष्टिम्। स्वश्व्यम्-  शोभनप्राणम्। धत्तम्- धारयतम्॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे अग्नीषोमौ **यः** यजमानः **अद्य** अस्मिन् कर्मणि **वां** युवाभ्यां युष्मदर्थम् **इदं** स्तुतिलक्षणं **वचः** वाक्यं **सपर्यंति** पूजितं करोति **तस्मै** यजमानाय **गवां** पशूनां **पोषम्** अभिवृद्धिं **धत्तं** प्रयच्छतम् । कीदृशं पोषम् । **सुवीर्यं** शोभनेन वीर्येण सामर्थ्येनोपेतं **स्वश्व्यं** शोभनैरश्वैर्युक्तम् ॥ गवाम् । ‘सावेकाचः' इति प्राप्तस्य विभक्त्युदात्तत्वस्य ‘न गोश्वन्साववर्ण ' इति प्रतिषेधः ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+हे अग्नीषोमौ योऽयं यजमानोऽस्मिन्कर्मणि वां युवां इदं वचः अनेन वचसा प्रयुज्यमानेन मन्त्रेण सपर्यति परिचरति, तस्मै यजमानाय सुवीर्यं शोभनसामर्थ्यं गवां पोषं गोसमृद्धिं स्वश्वियं शोभनाश्वसमूहं च धत्त संपादयतम् ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+#### English translation:
+
+“**Agni** and **Soma**, grant to him who addresses this prayer to you both, store of cattle with sound strength and good horses.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Agni and Soma, whoever today renders this speech as service for  you two,  
+for him establish an abundance of heroes, the thriving of cattle, an  
+abundance of horses.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+yásmai √yaj presents the classic parasmaipada configuration: “sacrifice for someone else,” but āyájase is resolutely middle. I do not have a good explanation for this beyond the fact that the functional distinction between act. yájati and mid. yájate is not well developed in the RV, esp. with preverb ā́, and also that Agni, the subject, is essentially sacrificing to himself.
+
+Although act. sā́dhati can be transitive (and Witzel Gotō so tr. it), it also has intransitive/absolute uses (cf. the same tag in VI.70.3). Moreover, in this hymn sādháyati (3a, 4c) serves as the transitive counterpart; the poet seems to have constructed an -ati /-áyati Grundverb/Kaus. relationship.
+</details>
+
+<details><summary>Griffith</summary>
+
+The man who honours you to-day, Agni and Soma, with this hymn,  
+     Bestow on him heroic strength, increase of kine, and noble steeds.
+</details>
+
+<details><summary>Geldner</summary>
+
+Agni und Soma! Der euch heute diese Rede weiht, dem bringet die Meisterschaft, Gedeihen der Rinder, Besitz guter Rosse!
+</details>
 
 <details><summary>Gemini 3.8 Flash</summary>
 
@@ -7042,24 +7578,68 @@ to him grant heroic power,
 abundance of cows, good horsemen!
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Grassmann</summary>
 
-अग्नी॑षोमा॒ यो अ॒द्य वा॑म् ।   
-इ॒दव्ँवच॑स्सप॒र्यति॑ ।  
-तस्मै॑ धत्तँ सु॒वीर्य॑म् ।   
-गवा॒म्पोषँ॒ स्वश्वि॑यम् ।   
+O Agni-Soma, dem der heut mit diesem Liede euch verehrt, Dem reicht der Rinder Mehrung dar und reiche Schar an Ross und Mann.
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+<details><summary>Elizarenkova</summary>
 
-अ᳓ग्नी-सोमा । यः᳓ । अद्य᳓ । वाम् । इद᳓म् । व᳓चः । सपर्य᳓ति । त᳓स्मै । धत्तम् । सु-वी᳓र्यम् । ग᳓वाम् । पो᳓षम् । सु᳓ । अ᳓श्वियम् ।
+О Агни и Сома, кто сегодня вам  
+Эту речь почтительно преподносит,  
+Того наделите прекрасными мужами,  
+Изобилием коров, обладанием прекрасными конями!
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>अधिमन्त्रम् (VC)</summary>
 
-हे अग्नीषोमौ योऽयं यजमानोऽस्मिन्कर्मणि वां युवां इदं वचः अनेन वचसा प्रयुज्यमानेन मन्त्रेण सपर्यति परिचरति, तस्मै यजमानाय सुवीर्यं शोभनसामर्थ्यं गवां पोषं गोसमृद्धिं स्वश्वियं शोभनाश्वसमूहं च धत्त संपादयतम् ॥
+- अग्नीषोमौ
+- गोतमो राहूगणपुत्रः
+- भुरिगुष्णिक्
+- ऋषभः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर वे कैसे हैं, यह विषय अगले मन्त्र में कहा है ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (अग्नीषोमा) पढ़ाने और परीक्षा लेनेवाले विद्वानो ! (यः) जो पढ़नेवाला (अद्य) आज (वाम्) तुम्हारे (इदम्) इस (वचः) विद्या के वचन को (सपर्यति) सेवे (तस्मै) उसके लिये (स्वश्व्यम्) जो अच्छे-अच्छे घोड़ों से युक्त (सुवीर्य्यम्) उत्तम-उत्तम बल जिस विद्याभ्यास से हों, उस (गवाम्) इन्द्रिय और गाय आदि पशुओं के (पोषम्) सर्वथा शरीर और आत्मा की पुष्टि करनेहारे सुख को (धत्तम्) दीजिये ॥ २ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो ब्रह्मचारी विद्या के लिये पढ़ाने और परीक्षा करनेवालों के प्रति उत्तम प्रीति को करके और उनकी नित्य सेवा करता है, वही बड़ा विद्वान् होकर सब सुखों को पाता है ॥ २ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे अग्नीषोमावध्यापकसुपरीक्षकौ योऽद्य वामिदं वचः सपर्यति तस्मै स्वश्व्यं सुवीर्य्यं गवां पोषं च धत्तम् ॥ २ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनस्तौ कीदृशावित्युपदिश्यते ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अग्नीषोमा) अध्यापकसुपरीक्षकौ। अत्र सुपां सुलुगित्याकारादेशः। (यः) अध्येता (अद्य) (वाम्) युवयोः (इदम्) (वचः) वचनम् (सपर्य्यति) (तस्मै) (धत्तम्) प्रयच्छतम् (सूवीर्यम्) शोभनानि वीर्य्याणि यस्माद्विद्याभ्यासात्तम् (गवाम्) इन्द्रियाणां पशूनां वा (पोषम्) शरीरात्मपुष्टिकारकम् (स्वश्व्यम्) शोभनेष्वश्वेषु साधुम् ॥ २ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  यो ब्रह्मचारी विद्यार्थमध्यापकपरीक्षकौ प्रति सुप्रीतिं कृत्वैनौ नित्यं सेवते स एव महाविद्वान् भूत्वा सर्वाणि सुखानि लभते ॥ २ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो ब्रह्मचारी विद्येसाठी अध्यापक व परीक्षक यांचे उत्तम प्रेम संपादन करून त्यांची सदैव सेवा करतो तोच मोठा विद्वान बनून सर्व सुख प्राप्त करतो. ॥ २ ॥
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -7343,6 +7923,16 @@ Whoso with oil and poured oblation honours, with God-devoted heart, Agni and Som
 Wer Agni und Soma mit Opfer ehrt, wer mit gottgerichtetem Denken, wer mit Schmalz, dessen Dienst nehmet beide in Obhut; schützet ihn vor Not, gewähret dem Clane, dem Volk euren mächtigen Schutz!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Agni and Soma, whoever would serve with oblation,  
+with mind turned toward the gods, who \[serves\] with clarified butter,  
+protect his ordinance, protect \[him\] from distress!
+
+Grant great protection to the settlement, to the people!  
+O Agni and Soma, whoever \[offers\] an oblation,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wer euch mit Trank, o Agni-Soma, ehret, mit gottergebnem Herzen, wer mit Butter, Ja, dessen Werk beschirmt ihr, schützt ihn vor Gefahr, dem Haus, den Leuten reichet grossen Schutz ihr dar.
@@ -7365,19 +7955,6 @@ Wer euch mit Trank, o Agni-Soma, ehret, mit gottergebnem Herzen, wer mit Butter,
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-O Agni and Soma, whoever would serve with oblation,  
-with mind turned toward the gods, who \[serves\] with clarified butter,  
-protect his ordinance, protect \[him\] from distress!
-
-Grant great protection to the settlement, to the people!  
-O Agni and Soma, whoever \[offers\] an oblation,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

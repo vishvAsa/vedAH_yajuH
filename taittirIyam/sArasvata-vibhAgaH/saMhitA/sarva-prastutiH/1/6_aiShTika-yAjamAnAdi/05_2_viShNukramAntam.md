@@ -12,12 +12,23 @@ _______
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/12/11_viShNoH_kramo.asy.md">
+<details open><summary>विश्वास-प्रस्तुतिः - यजुः</summary>
 
-वि᳓ष्णोᳵ क्र᳓मोऽस्य् - अभिमातिहा᳓।
+वि᳓ष्णोः क्र᳓मो ऽस्य् अभिमाति-हा᳓
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou art the foe-destroying stride of Vishnu.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+You are the stride of Viṣṇu that slays the adversary:
+</details>
 
 <details><summary>Keith</summary>
 
@@ -26,12 +37,23 @@ Thou art the step of Visnu, smiting enmity;
 
 <details><summary>मूलम्</summary>
 
-विष्णो॒ᳵ क्रमो॑ऽस्यभिमाति॒हा ।
+विष्णोः॒ क्रमो॑ऽस्यभिमाति॒हा
 </details>
 
-<details><summary>पद-पाठः</summary>
+<details><summary>पदपाठः - दयानन्दादि</summary>
 
-विष्णोः॑ । क्रमः॑ । अ॒सि॒ । अ॒भि॒मा॒ति॒हेत्य॑भिमाति-हा । 
+विष्णोः॑। क्रमः॑। अ॒सि॒। अ॒भि॒मा॒ति॒हेत्य॑भिमाति॒ऽहा।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+विष्णोः॑ । क्रमः॑ । अ॒सि॒ । अ॒भि॒मा॒ति॒हेत्य॑भिमाति-हा ।
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+एवम् उत्तरेष्व् अपि मन्त्रेषु योज्यम्।  
+हे द्वितीय पाद-न्यास, त्वं विष्णोः क्रमो ऽसि अभिमाति-हा अभिमातिर् घातकः पाप्मा वा तं हन्तीति।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -43,6 +65,7 @@ Thou art the step of Visnu, smiting enmity;
 यद्वा - यो **विष्णोः क्रमोस्यभिमातिहा** त्रिविक्रमरूपस्य भगवतः विष्णोः सर्वलोकाक्रमणक्षमः क्रमः पदविक्षेपः सर्वानिष्टहन्ता स एव त्वम् **असि** यो मदीयः क्रमः; 'अतस्तादृशेन त्वयानुक्रमेण विक्रमणेनाभिजयामि सर्वमप्रतिबन्धेन । 'वृत्तिसर्गतायनेषु क्रमः' इत्यात्मनेपदम् ।
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -219,6 +242,11 @@ ascend the jāgata metre;
 stride along the sky!
 </details>
 
+<details><summary>Griffith</summary>
+
+Thou art the traitor-slaying stride of Vishnu. Mount the Jagatî metre: stride along the sky. Mount the Gâyatra metre: stride along the earth.
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 विष्णो॒ᳵ क्रमो॑ऽस्यरातीय॒तो ह॒न्ता जाग॑तेन॒ छन्द॑सा॒ दिव॒मनु॒ वि क्र॑मे।
@@ -229,6 +257,12 @@ stride along the sky!
 वि᳓ष्णोः क्र᳓मो ऽस्य् अरातीयतो᳓ हन्ता᳓  
 जा᳓गतं छ᳓न्दा आ᳓रोह  
 दि᳓वम् अनुवि᳓क्रमस्व
+</details>
+
+<details><summary>मूलम् - काण्वम्</summary>
+
+विष्णोः॒ क्रमो॑ऽस्यरातीय॒तो ह॒न्ता जाग॑तं॒ छन्द॒ आरो॑ह ।  
+दिव॒मनु॒ विक्र॑मस्व ।
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -259,6 +293,17 @@ stride along the sky!
 
 अरातीयतः अरातित्वमस्माकमिच्छतः, अरातिं वात्मन इच्छतः हन्ता हन्तुमर्हः । 'अर्हे कृत्यतृचश्च' इति तृच् । 'शतुरनुमः' इति षष्ठ्या उदात्तत्वम् । हननशीलो वा हन्ता । ताच्च्छीलिकस्तृन् छान्दसमन्तोदातत्वम् ।
 अरातीयत इति द्वितीयाबहुवचनम् ।
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+विष्णोः क्रमो [[s|ऽ]]स्य् अरातीयतो हन्ता जागतं छन्द आ रोह ।  
+दिवम् अनु विक्रमस्व ।
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+तद् आरुह्य च 'अनु पश्चात् 'अन्तरिक्षं 'विक्रमस्व । एवं "विष्णोः क्रमः 'असि । अतः 'अरातीयतः । अरातिः अरातीयतः । अरातिः शत्रुः, अरातिर् इवाचरन्ति [[अरातीयन्तीत्य- रातीयन्तस्तान्|अरातीयन्तीत्य् अरातीयन्तस् तान्]] शत्रून् हन्ता । अतः 'जागतं 'छन्दः 'आरोह । तद् आरुह्य अनन्तरं दिवम् [[अनु । ।|अनु]] 'विक्रमस्व । एवं विष्णोः क्रमः ' असि । "शत्रूयतः शत्रुवद् आचरन्ति शत्रूयन्तीति शत्रूयन्तस् तान् "हन्ता घातकः । अतः अनुष्टुप्-छन्दः 'आरोह । ततो ऽनन्तरं दिशः "अनु "विक्रमस्व ॥६॥
 </details>
 </details>
 </div>

@@ -20,7 +20,8 @@ unicode_script: devanagari
 अ᳓पि भद्रे᳓ सौमनसे᳓ स्याम ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/4_abhimAtihendrAdi-pashu-sUktAni/01_indrastarasvAnabhimAtihograH.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 इन्द्र॒स्तर॑स्वानभिमाति॒होग्रः ।  
@@ -70,6 +71,7 @@ Indra is swift, slayer of foes, fierce, golden-colored, vigorous, sun-winning.
 May we be in the favor of him who is worthy of sacrifice, also in his auspicious goodwill.
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -87,7 +89,8 @@ May we be in the favor of him who is worthy of sacrifice, also in his auspicious
 यूय᳓म्पात स्वस्ति᳓भिस्स᳓दा नः ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/4_abhimAtihendrAdi-pashu-sUktAni/02_hiraNyavarNo_abhayankRNotu.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 हिर॑ण्यवर्णो॒ अभ॑यङ्कृणोतु ।  
@@ -140,6 +143,7 @@ May golden-colored Indra, slayer of foes, victorious in battles, grant safety!
 May he extend to us three-layered shelter; do you always protect us with well-being!
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -157,7 +161,8 @@ May he extend to us three-layered shelter; do you always protect us with well-be
 अ᳓था᳓भयङ्कृणुहि विश्व᳓तो नः ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/4_abhimAtihendrAdi-pashu-sUktAni/03_indra.N_stuhi_vajriNa.N.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 इन्द्रँ॑ स्तुहि व॒ज्रिणँ॒ स्तोम॑पृष्ठम् ।   
@@ -209,6 +214,7 @@ Praise Indra, possessor of the thunderbolt, whose back is Soma; may he enjoy our
 Having slain foes and armies, O forceful one, then create safety for us on all sides!
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -271,7 +277,8 @@ to that Indra offer the oblation!
 अस्म᳓भ्यञ्चित्रव्ँ᳓ वृ᳓षणँ रयि᳓न्दात् ॥ 24 ॥
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/4_abhimAtihendrAdi-pashu-sUktAni/05_indro_devAnAmadhipA_purohitaH.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 इन्द्रो॑ दे॒वाना॑मधि॒पाᳶ पु॒रोहि॑तः ।  
@@ -322,6 +329,7 @@ Indra became the sovereign of the gods, the household priest, the lord of the cl
 Slayer of foes, powerful, mighty—may he give us wondrous, bull-like wealth!
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -339,7 +347,8 @@ Slayer of foes, powerful, mighty—may he give us wondrous, bull-like wealth!
 देवा᳓नान्देवो᳓ निधिपा᳓ नो अव्यात् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/4_abhimAtihendrAdi-pashu-sUktAni/06_ya_ime_dyAvApRthivI.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 य इ॒मे द्यावा॑पृथि॒वी म॑हि॒त्वा ।  
@@ -395,6 +404,7 @@ He who made firm these heaven and earth by his greatness, by his strength, Indra
 may he accept our oblation for giving; may the god of gods, our guardian of treasures, help us!
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -811,6 +821,14 @@ Indra is king of all that's fixed and moving, Of tame and horned beasts, the thu
 Indra ist König über den Fahrenden, den Rastenden, über Zahmes und Gehörntes, der die Keule im Arm trägt. Er gebietet als König über die Völker; wie der Radkranz die Speichen umfaßt er das alles.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Indra is king of what moves and of what rests,  
+and of the horned and hornless, with the vajra in arm.  
+He indeed dwells as king of the peoples;  
+like a felly around the spokes, he has encompassed them.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Was geht und steht, beherrscht als König Indra, das arbeitsame Vieh und das gehörnte, Den Blitz im Arm beherrscht er alle Menschen, umfasst sie wie des Rades Kranz die Speichen.
@@ -873,17 +891,6 @@ Was geht und steht, beherrscht als König Indra, das arbeitsame Vieh und das geh
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Indra is king of what moves and of what rests,  
-and of the horned and hornless, with the vajra in arm.  
-He indeed dwells as king of the peoples;  
-like a felly around the spokes, he has encompassed them.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1188,6 +1195,14 @@ Fierce on his enemies fell Indra's weapon: with. his sharp bull he rent their fo
 Erfolgreich ging er auf seine Feinde los, mit dem spitzhörnigen Bullen zerbrach er die Burgen. Indra ließ den Vritra seine Keule fühlen. In seinem Selbstvertrauen steigerte er die hohe Meinung von sich.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The swift one advanced against his enemies;  
+with his sharp bull he burst the strongholds.  
+Indra joined battle with Vṛtra with his vajra;  
+displaying his might, he advanced his own resolve.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Auf seine Feinde ging er graden Laufes, zerschmetterte mit scharfem Blitz die Burgen, Den Vritra traf er mit dem Donnerkeile; siegreich vollführte seinen Willen Indra.
@@ -1251,17 +1266,6 @@ Auf seine Feinde ging er graden Laufes, zerschmetterte mit scharfem Blitz die Bu
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-The swift one advanced against his enemies;  
-with his sharp bull he burst the strongholds.  
-Indra joined battle with Vṛtra with his vajra;  
-displaying his might, he advanced his own resolve.
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -1278,7 +1282,8 @@ displaying his might, he advanced his own resolve.
 प्रजा᳓वदस्मे᳓ द्र᳓विणेह᳓ धत्तम् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/4_abhimAtihendrAdi-pashu-sUktAni/11_viShNundevav.NvaruNamUtaye_bhagam_medasA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 विष्णु॑न्दे॒वव्ँवरु॑णमू॒तये॒ भग॑म् ।   
@@ -1332,6 +1337,7 @@ Sacrifice with fat, with the omentum, O gods, to the god Viṣṇu, to Varuṇa,
 O you two who yield milk for all, come to our sacrifice; place here among us wealth accompanied by offspring!
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1349,7 +1355,8 @@ O you two who yield milk for all, come to our sacrifice; place here among us wea
 इमय्ँ᳓ यज्ञ᳓ञ्जुष᳓माणावु᳓पे᳓तम् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/4_abhimAtihendrAdi-pashu-sUktAni/12_medasA_devA_vapayA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 मेद॑सा दे॒वा व॒पया॑ यजध्वम् ।  
@@ -1403,6 +1410,7 @@ Sacrifice with fat, with the omentum, O gods, to the god Viṣṇu and to Varu�
 Driving away sickness from us, enjoying this sacrifice, approach!
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1420,7 +1428,8 @@ Driving away sickness from us, enjoying this sacrifice, approach!
 ज्यो᳓तिषा᳓ऽरातीर्दहतन्त᳓माँसि ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/4_abhimAtihendrAdi-pashu-sUktAni/13_viShNUvaruNA_yuvamadhvarAya_naH.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 विष्णू॑वरुणा यु॒वम॑ध्व॒राय॑ नः ।  
@@ -1471,6 +1480,7 @@ O Viṣṇu and Varuṇa, grant great protection to our sacrifice, to the people
 You who offer long sacrifices, growing through the oblation, burn away the foes, the darknesses, with your light!
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1488,7 +1498,8 @@ You who offer long sacrifices, growing through the oblation, burn away the foes,
 वि᳓ष्णू अगन्व᳓रुणा पूर्व᳓हूतौ ॥ 27 ॥
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/4_abhimAtihendrAdi-pashu-sUktAni/14_yayorojasA_skabhitA_rajA.Nsi.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 ययो॒रोज॑सा स्कभि॒ता रजाँ॑सि ।   
@@ -1538,6 +1549,7 @@ By whose might the spaces of air were propped up, who among heroes are the most 
 who rule unopposed through their powers—Viṣṇu and Varuṇa have reached the early invocation.
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1555,7 +1567,8 @@ who rule unopposed through their powers—Viṣṇu and Varuṇa have reached th
 अ᳓थाधत्तय्ँय᳓जमानाय शय्ँ᳓ योः᳓ ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/4_abhimAtihendrAdi-pashu-sUktAni/15_viShNUvaruNAvabhishastipAvAm_devA_yajant.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 विष्णू॑वरुणावभिशस्ति॒पावा॑म् ।  
@@ -1606,6 +1619,7 @@ O Viṣṇu and Varuṇa, protectors from curse, the gods sacrificed [to you] wi
 drive away sickness and the demons, and then bestow well-being and blessing on the sacrificer!
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1623,7 +1637,8 @@ drive away sickness and the demons, and then bestow well-being and blessing on t
 इद᳓न्न᳓रा प्र᳓यतमूत᳓ये हविः᳓ ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/4_abhimAtihendrAdi-pashu-sUktAni/16_a.NhomuchA_vRShabhA_supratUrtI.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 अँ॒हो॒मुचा॑ वृष॒भा सु॒प्रतू॑र्ती ।  
@@ -1674,6 +1689,7 @@ Freeing from distress, two bulls, moving swiftly forward, most divine among the 
 O Viṣṇu and Varuṇa, O men, accept with delight this oblation of ours extended for aid!
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2321,6 +2337,14 @@ Great is your protection.
 Lasset den beiden Erstgeborenen, den Eltern, den beiden Sitzen der Wahrheit mit euren neuesten Lobreden den Vortritt! Kommet zu uns, Himmel und Erde, mit dem göttlichen Volke! Groß ist euer beider Schutz.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+as an axle for men, with far-extended courses,  
+bring forward the two primeval parents  
+with newest songs in the seat of truth!  
+Come to us, O heaven and earth, with the divine
+</details>
+
 <details><summary>Grassmann</summary>
 
 Macht, Sänger, euch geneigt durch neue Lieder, im heil'gen Sitz die urgebornen Aeltern, O Erd' und Himmel mit dem Stamm der Götter kommt her zu uns; denn gross ist eure Schutzwehr.
@@ -2383,17 +2407,6 @@ Macht, Sänger, euch geneigt durch neue Lieder, im heil'gen Sitz die urgebornen 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-as an axle for men, with far-extended courses,  
-bring forward the two primeval parents  
-with newest songs in the seat of truth!  
-Come to us, O heaven and earth, with the divine
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2689,6 +2702,14 @@ Sure in the worlds he was a skilful Craftsman, he who produced these Twain the E
 Der war unter den Wesen ein Künstler, der diesen beiden, Himmel und Erde erzeugt hat. Die weiten, tiefen, festgegründeten Welten fügte der Meister in dem balkenlosen Raume mit Kunst zusammen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+folk; great is your protection.  
+He indeed was of skillful work among the creatures,  
+who generated these two, heaven and earth;  
+the two wide, deep, well-founded mid-regions,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der war fürwahr ein Künstler unter Göttern, der diese beiden, Erd' und Himmel, zeugte; Im Balkenlosen schuf der Weise kräftig die beiden weiten, tiefen, reichen Räume.
@@ -2711,17 +2732,6 @@ Der war fürwahr ein Künstler unter Göttern, der diese beiden, Erd' und Himmel
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-folk; great is your protection.  
-He indeed was of skillful work among the creatures,  
-who generated these two, heaven and earth;  
-the two wide, deep, well-founded mid-regions,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3070,6 +3080,14 @@ May this my prayer come true, O Earth and Heaven, With which I here address you,
 Dies soll wahr werden, Himmel und Erde, worum ich euch hier bitte, Vater und Mutter! Seid die nächsten der Götter mit euren Hilfen! - Wir möchten einen gastfreien Opferbündler kennen lernen, der rasch schenkt.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+nourish that truth-speaking one, O heaven and earth!  
+May this be true, O heaven and earth,  
+what I speak here to you two, father and mother:  
+be present at the lowest \[station\] of the gods with your protections!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Dies werde wahr nun, Himmel du und Erde, was ich zu euch, o Vater, Mutter, rede, Seid unter Göttern uns durch Huld die nächsten. Gebt Labung uns und wasserreiche Fluren.
@@ -3132,17 +3150,6 @@ Dies werde wahr nun, Himmel du und Erde, was ich zu euch, o Vater, Mutter, rede,
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-nourish that truth-speaking one, O heaven and earth!  
-May this be true, O heaven and earth,  
-what I speak here to you two, father and mother:  
-be present at the lowest \[station\] of the gods with your protections!
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

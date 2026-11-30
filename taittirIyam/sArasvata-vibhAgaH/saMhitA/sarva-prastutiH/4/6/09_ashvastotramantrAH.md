@@ -1164,10 +1164,465 @@ Welches der Prüfstab ist des Fleisch kochenden Topfes, welches die Trinkgefäss
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 निक्र᳓मणन्निष᳓दनव्ँविव᳓र्तनय्ँय᳓च्च प᳓ड्बीशम᳓र्वतः ।  
-य᳓च्च पपौ᳓ य᳓च्च घासि᳓म् [43]  जघा᳓स स᳓र्वा ता᳓ ते अ᳓पि देवे᳓ष्वस्तु ।  
+य᳓च्च पपौ᳓ य᳓च्च घासि᳓म् [43]  जघा᳓स स᳓र्वा ता᳓ ते अ᳓पि देवे᳓ष्वस्तु ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/162/14_nikramaNaM_niShadanaM.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - अश्वः
+- ऋषिः - दीर्घतमा औचथ्यः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+निक्र᳓मणं निष᳓दनं विव᳓र्तनं  
+य᳓च् च प᳓ड्बीशम् अ᳓र्वतः  
+य᳓च् च पपउ᳓ य᳓च् च घासिं᳓ जघा᳓स  
+स᳓र्वा ता᳓ ते अ᳓पि देवे᳓षु अस्तु
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular;; repeated line
+_________
+**Morph**  
+nikrámaṇam ← nikrámaṇa- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+niṣádanam ← niṣádana- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+vivártanam ← vivártana- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+árvataḥ ← árvant- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+ca ← ca (invariable)  
+{}
+
+páḍbīśam ← páḍbīśa- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+yát ← yá- (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+ca ← ca (invariable)  
+{}
+
+ca ← ca (invariable)  
+{}
+
+ghāsím ← ghāsí- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+jaghā́sa ← √ghas- (root)  
+{number:SG, person:3, mood:IND, tense:PRF, voice:ACT}
+
+papaú ← √pā- 2 (root)  
+{number:SG, person:3, mood:IND, tense:PRF, voice:ACT}
+
+yát ← yá- (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+yát ← yá- (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+ápi ← ápi (invariable)  
+{}
+
+astu ← √as- 1 (root)  
+{number:SG, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+devéṣu ← devá- (nominal stem)  
+{case:LOC, gender:M, number:PL}
+
+sárvā ← sárva- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+tā́ ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:N, number:PL}
+
+te ← tvám (pronoun)  
+{case:DAT, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+नि॒क्रम॑णं नि॒षद॑नं वि॒वर्त॑नं॒ यच्च॒ पड्बी॑श॒मर्व॑तः ।  
+यच्च॑ प॒पौ यच्च॑ घा॒सिं ज॒घास॒ सर्वा॒ ता ते॒ अपि॑ दे॒वेष्व॑स्तु ॥
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+नि॒क्रम॑णं नि॒षद॑नं वि॒वर्त्त॑नं॒ यच्च॒ पड्वी॑श॒मर्व॑तः।  
+यच्च॑ प॒पौ यच्च॑ घा॒सिं ज॒घास॒ सर्वा॒ ता ते॒ऽअपि॑ दे॒वेष्व॑स्तु ॥३८ ॥
+</details>
+
+<details><summary>मूलम् - काण्वम्</summary>
+
+नि॒क्रम॑णं नि॒षद॑नं वि॒वर्त॑नं॒ यच्च॒ पड्वी॑श॒मर्व॑तः । 
+यच्च॑ पपौ॒ यच्च॑ घा॒सिं ज॒घास॒ सर्वा॒ ता ते॒ अपि॑ दे॒वेष्व॑स्तु ॥७॥ (१३) ४२ ॥
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+निक्रमणं निषदनं विवर्तनं यच्च पड्वीशमर्वतः।  
+यच्च पपौ यच्च घासिं जघास सर्वा ता ते अपि देवेष्वस्तु
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+नि॒क्रम॑णन्नि॒षद॑नव्ँवि॒वर्त॑नय्ँ॒यच्च॒ पड्बी॑श॒मर्व॑तः ।  
+यच्च॑ प॒पौ यच्च॑ घा॒सिम् [43]  ज॒घास॒ सर्वा॒ ता ते॒ अपि॑ दे॒वेष्व॑स्तु ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+नि॒ऽक्रम॑णम् । नि॒ऽसद॑नम् । वि॒ऽवर्त॑नम् । यत् । च॒ । पड्बी॑शम् । अर्व॑तः ।  
+यत् । च॒ । प॒पौ । यत् । च॒ । घा॒सिम् । ज॒घास॑ । सर्वा॑ । ता । ते॒ । अपि॑ । दे॒वेषु॑ । अ॒स्तु॒ ॥
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+नि॒क्रम॑ण॒मिति॑ नि॒ऽक्रम॑णम्। नि॒षद॑नम्। नि॒सद॑नमिति॑ नि॒ऽसद॑नम्। वि॒वर्त्त॑न॒मिति॑ वि॒ऽवर्त्त॑नम्। यत्। च॒। पड्वी॑शम्। अर्व॑तः। यत्। च॒। प॒पौ। यत्। च॒। घा॒सिम्। ज॒घास॑। सर्वा॑। ता। ते॒। अपि॑। दे॒वेषु॑। अ॒स्तु॒। ३८।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+नि॒क्रम॑ण॒मिति॑ नि॒ऽक्रम॑णम्। नि॒षद॑नम्। नि॒सद॑नमिति॑ नि॒ऽसद॑नम्। वि॒वर्त्त॑न॒मिति॑ वि॒ऽवर्त्त॑नम्। यत्। च॒। पड्वी॑शम्। अर्व॑तः। यत्। च॒। प॒पौ। यत्। च॒। घा॒सिम्। ज॒घास॑। सर्वा॑। ता। ते॒। अपि॑। दे॒वेषु॑। अ॒स्तु॒। ७।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+नि॒क्रम॑ण॒मिति॑ नि-क्रम॑णम् । नि॒षद॑न॒मिति॑ नि-सद॑नम् । वि॒वर्त॑न॒मिति॑ वि-वर्त॑नम् । यत् । च॒ । पड्बी॑शम् । अर्व॑तः ॥ यत् । च॒ । प॒पौ । यत् । च॒ । घा॒सिम् । ज॒घास॑ । सर्वा॑ । ता । ते॒ । अपीति॑ । दे॒वेषु॑ । अ॒स्तु॒ ॥
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *nikramaṇaṃ* ← *nikramaṇam* ← *nikramaṇa*
+- \[noun\], nominative, singular, neuter
+
+_________
+
+- *niṣadanaṃ* ← *niṣadanam* ← *niṣadana*
+- \[noun\], nominative, singular, neuter
+
+_________
+
+- *vivartanaṃ* ← *vivartanam* ← *vivartana*
+- \[noun\], nominative, singular, neuter
+- “transformation.”
+
+_________
+
+- *yac* ← *yat* ← *yad*
+- \[noun\], nominative, singular, neuter
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *paḍbīśam* ← *paḍvīśa*
+- \[noun\], nominative, singular, neuter
+
+_________
+
+- *arvataḥ* ← *arvant*
+- \[noun\], genitive, singular, masculine
+- “horse.”
+
+_________
+
+- *yac* ← *yat* ← *yad*
+- \[noun\], nominative, singular, neuter
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *papau* ← *pā*
+- \[verb\], singular, Perfect indicative
+- “drink; gulp; soak; drink; suck; inhale.”
+
+_________
+
+- *yac* ← *yat* ← *yad*
+- \[noun\], accusative, singular, neuter
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *ghāsiṃ* ← *ghāsim* ← *ghāsi*
+- \[noun\], accusative, singular, masculine
+
+_________
+
+- *jaghāsa* ← *ghas*
+- \[verb\], singular, Perfect indicative
+- “eat.”
+
+_________
+
+- *sarvā* ← *sarva*
+- \[noun\], nominative, plural, neuter
+- “all(a); whole; complete; sarva \[word\]; every(a); each(a); all;
+    entire; sāṃnipātika; manifold; complete; all the(a); different;
+    overall.”
+
+_________
+
+- *tā* ← *tad*
+- \[noun\], nominative, plural, neuter
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *te* ← *tvad*
+- \[noun\], genitive, singular
+- “you.”
+
+_________
+
+- *api*
+- \[adverb\]
+- “besides; even; surely; though; furthermore; among; contrastingly;
+    assuredly.”
+
+_________
+
+- *deveṣv* ← *deveṣu* ← *deva*
+- \[noun\], locative, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *astu* ← *as*
+- \[verb\], singular, Present imperative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अर्वतः- प्राणस्याश्वोपलक्षितस्य। ते- भवतः। निक्रमणम्- गतिः। निषदनम्- स्थितिः।  विवर्तनम्- नानाविधभूतिः। पड्बीशम्- गतिबन्धनम्। यच्च पपौ- यदुदकमपिबत्। यच्च घासिं  जघास- यदन्नं बभक्ष। यदनुभूतमिति भावः। सर्वा ता- सर्वं तत्। अपि। देवेषु- देवतासु। अस्तु-  भवतु॥१४॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+यत् **निक्रमणम्** । नितरां क्रमते यत्र तन्निक्रमणं स्थानम् । नितरां सीदत्यत्रेति **निषदनम्** । **विवर्तनं** विविधवर्तनम् इतस्ततो लुण्ठनं यत्र तत् ॥ सर्वत्राधिकरणे ल्युट् ॥ **यच्च** **अर्वतः** **अश्वस्य** **पडबीशं** पदबन्धनम् । यद्वा । बन्धनं पट् तद्वान् प्रदेशः। अत्र सर्वत्र देवार्थस्याश्वस्य रोमादीनामपि निरर्थकत्वाभावाय तत्स्थानमपि स्वीक्रियते । यद्वा । क्रियापरावगन्तव्या । आलम्भसमये निग्रहेण या निक्रमणादयश्चेष्टाः सन्ति ता इत्यर्थः । **यच्च** **पपौ** यदुदकमपिबत् । **यच्च** **घासिम्** अदनीयं तृणादिकं **जघास** अभक्षयत् । हे अश्व **ते** तव **ता** तानि सर्वाणि निक्रमणादीनि **देवेष्वस्तु** सन्तु देवेषु व्याप्नोतु तान्यपि निरर्थकानि मा भूवन्नित्यर्थः ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+निक्रमणं निषदनम् निक्रमणं गमनं वसति-स्थानात्।  
+निषदनं तत्रैव स्थितिः। विवर्तनं [[भ्रमणम्। ।|भ्रमणम्।]] यान्य् एतानि चेष्टितानि। यच् च पड्वीशम्।  
+पादेषु विशतीति पड्विशं पाद-बन्धनम् उच्यते अर्वतः अश्वस्य।  
+यच् च पपौ पीतवान् उदकम्। यच् च घासिं यवसं जघास। ‘घस्लृ अदने’ भक्षितवान्।  
+सर्वाणि तानि निक्रमणादीनि ते तव हे अश्व, अपि देवेषु अपि प्रजापतये अस्तु सन्तु।  
+तान्य् अपि निरर्थकानि मा भूवन्न् इत्य् आशयः॥ ३८॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+यत् निक्रमणं नितरां क्रमते यत्र तत् निष्क्रमण-स्थानम्।  
+निषदनं नितरां सीदत्य् अस्मिन्न् इति निषदनम् उपवेशन-स्थानम्।  
+विवर्तनं विविधं वर्तते यत्र [[ततितस्ततो|तद् इतस् ततो]] लुण्ठन-स्थानम्।  
+सर्वत्राधिकरणे ल्युट्।  
+यच् चार्वतो ऽश्वस्य पड्वीशम् पदेषु विशति पड्वीशं पाद-बन्धनम्।  
+क्रिया-परा वा निक्रमणादयः शब्दाः।  
+आलम्भ-समये यानि अश्वस्य निक्रमणादीनि चेष्टितानि।  
+किंच यच् च पपौ यज् जलं पीतवान् यच् च घासिम् [[अदनीयं।|अदनीयं]] तृणादिकं जघास भक्षितवान् ‘घस्लृ अदने’ लिट्।  
+हे अश्व, ता तानि सर्वाणि ते तव निक्रमणादीनि देवेषु अस्तु सन्तु॥  
+देवार्थस्याश्वस्य रोमादीनाम् अपि निरर्थकत्वं मास्त्व् इत्य् अर्थः॥ ३८॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+अथ पञ्चदशी--  
+[[निक्रमेण|नि-क्रमणं]] [[त्रिपदं|नि-षदनं]] [[नॅव्य|वि-वर्त्तनं]] [[वर्त्तनैय्यच्च|यच् च]] [[पड-वीशम्|पड्वीशम्]] अर्वतः यत् ।  
+च । पपौ । यत् । च । घासिम् । [[जधास|जघास]] । सर्वा । ता । ते । अपि । देवेषु ।  
+अस्तु ॥ ४२ ॥
+
+निक्रमणम् अश्वस्य पाद-प्रक्षेप-स्थानम्, निषदनम्, विवर्त्तनम्, परिवर्तन-स्थानम् यद् अस्ति, यद् अपि अर्वतः अश्वस्य, पड्वीशं पाद-बन्धन-स्थानं पाद-क्षुण्ण-रजो वास्ति, यच् च यद् अपि उदकं पपौ, यच् च घासि तृणादिक-घासं भक्षितवान्, ते त्वदीयं सर्वा ता तत् सर्वं देवेषु अपि अस्तु, देवेषु एव समर्पितं भवतु ।
+
+अथ षोडशी--  
+इति त्रयोदशो ऽनुवाकः ।
+
+[ चतुर्दशो ऽनुवाकः ४३ ]
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+'निक्रमणं निषदनम्' ।  
+स्थानात् निष्क्रमणम् ।  
+'क्रमु पाद-विक्षेपे' ।  
+नितरां निष्क्रमणम् ।  
+अर्वतः अश्वस्य पाद-विन्यास-चालने ।  
+निषदनं तत्रैव निवासः ।  
+विवर्तनं तत्रापि भ्रमणम् ।  
+यत् च '[[पड्डीशम्|पड्वीशम्]] ।  
+पाद-बन्धनम् ।  
+यत् च पपौ ।  
+उदकं यत् पीतवान् ।  
+'यच् च घासिं जघास' ।  
+'घासिं घासं कवलं जघास ।  
+घस्लृ अदने ।  
+कवलं भक्षितवान् ।  
+'सर्वा ता ते अपि देवेष्व् अस्तु' ।  
+'ता तानि सर्वा सर्वाणि हे अश्व, ते तव संबन्धीनि अपि देवेषु देवेभ्यः 'अस्तु सन्तु ॥ ४० ॥
+</details>
+
+<details><summary>अनन्ताचार्य-टीका</summary>
+
+‘निक्रमणं निषदनम् ।' यत् "निक्रमणं नितरां क्रमणं यद् वा - नितरां क्रमते यत्र तत् निक्रमण- स्थानम् ।
+
+एवम् अग्रे ऽपि ।
+
+निषदनम् सम्यग्-उपवेशनम्।
+
+तत्-स्थानं वा ।
+
+विवर्तनं विविधं वर्तनं लुंठनम् तत् स्थानं वा ।
+
+भावे अधिकरणे च सर्वत्र ल्युट् ।
+
+यत् च 'अर्वतः अश्वस्य पड्डीशम् ।
+
+पादेषु विशति तत्
+पड्डीशम् पाद-बन्धन-सूत्रम् ।
+
+वर्ण-व्यत्ययश् छान्दसः ।
+
+किं च - अयम् अश्वः 'यत् च जलादि पपौ ।
+
+यत् च घासिं घासम् ।
+
+अकारस्येकारः आर्षः ।
+
+अदनीयं तृणादिकं "जघास भक्षितवान् ।
+
+'घस्लृ अदने लिट् ।
+
+हे अश्व, सर्वा ता ते सर्वाणि तव तानि क्रमणादीनि "देवेषु अस्तु सन्तु ।
+
+देवार्थस्यास्याश्वस्य रोमादीनाम् अपि निरर्थकत्वं माऽस्तु इति
+भावः ॥७॥
+
+इति ( सप्त-विंशे) त्रयो-दशो ऽनुवाकः ॥ १३॥
+(चतुर्-दशो ऽनुवाकः ।)
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[642_4]** So corr. Ch यश्च पड्वोश॰ ; vgl. RV 1, 162, 14; MS 3, 16, 1; TS 4, 6, 9, 1; VS 25, 38. (Thus emended; Ch reads यश्च पड्वोश॰; cf. RV 1, 162, 14; MS 3, 16, 1; TS 4, 6, 9, 1; VS 25, 38)
+
+- **[642_5]** So corr. Ch यश्व पापी यश्च; vgl. RV 1, 162, 14; MS3, 16, 1; TS 4, 6, 9, 1; VS 25, 38. (Thus emended; Ch reads यश्व पापी यश्च; cf. RV 1, 162, 14; MS3, 16, 1; TS 4, 6, 9, 1; VS 25, 38)
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+निष्क्रमणमश्वस्य पादप्रक्षेपस्थानं निषदनं निवासस्थानं विवर्तनं परिवर्तनस्थानं च यदस्ति, यदप्यर्वतोऽश्वस्य पड्बीशं पादबन्धनस्थानं पादक्षुण्णरजो वाऽस्ति, यदप्युदकं पपौ, यच्च घासिं तृणादिकं जघास भक्षितवान्, ते त्वदीयं सर्वा ता तत्सर्वं देवेष्यप्यस्तु देवेष्वेव समर्पितं भवतु ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे विद्वान् ! जो (ते) तेरे (अर्वतः) घोड़े का (निक्रमणम्) निकलना (निषदनम्) बैठना (विवर्त्तनम्) विशेष कर वर्त्ताव वर्त्तना (च) और (यत्) जो (पड्वीशम्) पछाड़ी (यत्, च) और जो यह (पपौ) पीता (यत्, च) और जो (घासिम्) घास (जघास) खाता (ता) वे (सर्वा) सब काम युक्ति के साथ हों और यह सब (देवेषु) दिव्य उत्तम गुणवालों में (अपि) भी (अस्तु) होवे ॥३८ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे मनुष्यो ! आप घोड़े आदि पशुओं को अच्छी शिक्षा तथा खान-पान के देने से अपने सब कामों को सिद्ध किया करो ॥३८ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+पुनस्तमेव विषयमाह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे विद्वन् ! यत्तेऽर्वतो निक्रमणं निषदनं विवर्त्तनं यच्च पड्वीशं यच्चायं पपौ यच्च घासिं जघास, ताः सर्वा युक्त्या सन्तु तद्देवेष्वप्यस्तु ॥३८ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे मनुष्या ! भवन्तोऽश्वादीनां सुशिक्षणेन भक्ष्यपेयदानेन सर्वाणि कार्याणि साध्नुवन्तु ॥३८ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे माणसांनो ! तुम्ही घोडे इत्यादी पशूंना प्रशिक्षित करून चारा अन्न-पाणी द्या व त्यांच्याकडून आपले काम करून घ्या.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May the plural ce of going forth, of tarrying, of rolling on the ground; the foot-fastening of the horse, (the water) that he has drunk, the grass that he has eaten; may all these be thine among the gods.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+(The gear) that made him set his stride, come to a halt, and turn aside,  and the foot-fetter of the steed,  
+and what he drank and what fodder he ate—let all this of yours be also  among the gods.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+The -ana-suffix on the nominals in pāda a marks them as transitive/causative in sense; I take these neut. singulars as referring to the tack that produce the various movements of the horse.
+</details>
+
+<details><summary>Griffith</summary>
+
+The starting-place, his place of rest and rolling, the ropes wherewith the Charger's feet were fastened,  
+     The water that he drank, the food he tasted,--among the Gods, too, may all these attend thee.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+The stepping, the sitting down, the rolling, and what is the hobble of the courser,  
+and what he drank, and what grass he ate—may all that of yours be among the gods!
+</details>
+
+<details><summary>Geldner</summary>
+
+Worauf es schreitet, sich niederläßt, sich wälzt, und die Fußfessel des Rennpferdes, was es getrunken und an Futter gefressen hat, all das soll von dir bei den Göttern sein.
+</details>
 
 <details><summary>Keith</summary>
 
@@ -1177,22 +1632,73 @@ What it hath drunk, what it hath eaten as fodder [1],
 May all these of thine be with the gods.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Grassmann</summary>
 
-नि॒क्रम॑णन्नि॒षद॑नव्ँवि॒वर्त॑नय्ँ॒यच्च॒ पड्बी॑श॒मर्व॑तः ।  
-यच्च॑ प॒पौ यच्च॑ घा॒सिम् [43]  ज॒घास॒ सर्वा॒ ता ते॒ अपि॑ दे॒वेष्व॑स्तु ।  
+Worauf der Renner getreten, worauf er sich gelagert und herumgewälzt hat, und was seines Fusses Fessel war; was er[453] getrunken, und das Futter, was er verzehrt hat, das alles sei dein eigen bei den Göttern.
 </details>
 
-<details><summary>पद-पाठः</summary>
+<details><summary>Elizarenkova</summary>
 
-नि॒क्रम॑ण॒मिति॑ नि-क्रम॑णम् । नि॒षद॑न॒मिति॑ नि-सद॑नम् । वि॒वर्त॑न॒मिति॑ वि-वर्त॑नम् । यत् । च॒ । पड्बी॑शम् । अर्व॑तः ॥ यत् । च॒ । प॒पौ । यत् । च॒ । घा॒सिम् । ज॒घास॑ । सर्वा॑ । ता । ते॒ । अपीति॑ । दे॒वेषु॑ । अ॒स्तु॒ ॥
+На что он ступает, на что опускается, на чем катается,  
+И что ножные путы скакуна,  
+И что он выпил, и трава, что он съел, –  
+Все это твое пусть будет среди богов!
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>अधिमन्त्रम् (VC)</summary>
 
-निष्क्रमणमश्वस्य पादप्रक्षेपस्थानं निषदनं निवासस्थानं विवर्तनं परिवर्तनस्थानं च यदस्ति, यदप्यर्वतोऽश्वस्य पड्बीशं पादबन्धनस्थानं पादक्षुण्णरजो वाऽस्ति, यदप्युदकं पपौ, यच्च घासिं तृणादिकं जघास भक्षितवान्, ते त्वदीयं सर्वा ता तत्सर्वं देवेष्यप्यस्तु देवेष्वेव समर्पितं भवतु ।  
+- मित्रादयो लिङ्गोक्ताः
+- दीर्घतमा औचथ्यः
+- भुरिक्पङ्क्ति
+- पञ्चमः
+
+- यज्ञो देवता
+- गोतम ऋषिः
+- विराट्पङ्क्तिः
+- पञ्चमः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर उसी विषय को अगले मन्त्र में कहा है ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे घोड़े के सिखानेवाले ! (अर्वतः) शीघ्र जानेवाले घोड़े का (यत्) जो (निक्रमणम्) निश्चित चलना, (निषदनम्) निश्चित बैठना, (विवर्त्तनम्) नाना प्रकार से चलाना-फिराना (पड्वीशम्, च) और पिछाड़ी बाँधना तथा उसको उढ़ाना है और यह घोड़ा (यत्, च) जो (पपौ) पीता (यत्, घासिम्, च) और जो घास को (जघास) खाता है (ता) वे (सर्वा) समस्त उक्त काम (ते) तुम्हारे हों और यह समस्त (देवेषु) विद्वानों में (अपि) भी (अस्तु) हो ॥ १४ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जैसे सुन्दर सिखाये हुए घोड़े सुशील अच्छी चाल चलनेवाले होते हैं, वैसे विद्वानों की शिक्षा पाये हुए जन सभ्य होते हैं। जैसे घोड़े आहार भर पी खाके पचाते हैं, वैसे विचक्षण बुद्धि विद्या से तीव्र पुरुष भी हों ॥ १४ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे अश्वशिक्षक अर्वतो यन्निक्रमणं निषदनं विवर्त्तनं पड्वीशं चास्ति। अयं यच्च पपौ यद् घासिं च जघास ता सर्वा ते सन्तु एतत्सर्वं देवेष्वप्यस्तु ॥ १४ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनस्तमेव विषयमाह ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (निक्रमणम्) निश्चितं पादविहरणम् (निषदनम्) निश्चितमासनम् (विवर्त्तनम्) विविधं वर्त्तनम् (यत्) (च) (पड्वीशम्) पादबन्धनमाच्छादनं वा (अर्वतः) शीघ्रं गन्तुरश्वस्य (यत्) (च) (पपौ) पिबति (यत्) (च) (घासिम्) अदनम् (जघास) अत्ति (सर्वा) सर्वाणि (ता) तानि (ते) तव (अपि) (देवेषु) (अस्तु) ॥ १४ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  यथा सुशिक्षिता अश्वाः सुशीलाः सुगतयो भवन्ति तथा विद्वच्छिक्षिता जनाः सभ्या जायन्ते यथाश्वा मितं पीत्वा भुक्त्वा जरयन्ति तथा विचक्षणा जना अपि स्युः ॥ १४ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जसे प्रशिक्षित घोडे उत्तम चालीने चालतात, तसे विद्वानांकडून शिक्षण घेतलेले लोक सभ्य असतात. जसे घोडे आहार, खाणे-पिणे पचवितात तसे विशेष बुद्धीने माणसांनी विद्या प्राप्त करावी. ॥ १४ ॥
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1783,31 +2289,87 @@ Nicht möge dich das nach Rauch riechende Feuer einhüllen, noch der kochende sp
 सन्दा᳓नम᳓र्वन्तम्प᳓ड्बीशम्प्रिया᳓ देवे᳓ष्वा᳓ यामयन्ति ।
 </details>
 
-<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/25/39_yadashvAya_vAsa-upastRNantyadhIvAsam.md">
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/162/16_yadashvAya_vAsa.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Griffith</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-The robe they spread upon the Horse to clothe him, the upper covering and the golden trappings, The halters which restrain the Steed, the heel-ropes,—all these, as grateful to the Gods, they offer.
+- देवता - अश्वः
+- ऋषिः - दीर्घतमा औचथ्यः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Keith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-The garment they spread for the horse,  
-The upper garment, the golden (trappings),  
-The bond of the steed, the hobble,  
-As dear to the gods they offer.
+य᳓द् अ᳓श्वाय वा᳓स उपस्तृण᳓न्ति  
+अधीवासं᳓ या᳓ हि᳓रण्यानि अस्मै  
+संदा᳓नम् अ᳓र्वन्तम् प᳓ड्बीशम्  
+प्रिया᳓ देवे᳓षु आ᳓ यामयन्ति
 </details>
 
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>Vedaweb annotation</summary>
 
-The cloth they spread under the horse, the upper garment, the gold pieces [given] to him,  
-the halter, the steed, the foot-fetter: as dear things they extend them among the gods.
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+áśvāya ← áśva- (nominal stem)  
+{case:DAT, gender:M, number:SG}
+
+upastr̥ṇánti ← √str̥̄- (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:ACT}
+
+vā́saḥ ← vā́sas- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+yát ← yá- (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+adhīvāsám ← adhīvāsá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+asmai ← ayám (pronoun)  
+{case:DAT, gender:M, number:SG}
+
+híraṇyāni ← híraṇya- (nominal stem)  
+{case:ACC, gender:N, number:PL}
+
+yā́ ← yá- (pronoun)  
+{case:ACC, gender:N, number:PL}
+
+árvantam ← árvant- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+páḍbīśam ← páḍbīśa- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+saṁdā́nam ← saṁdā́na- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+ā́ ← ā́ (invariable)  
+{}
+
+devéṣu ← devá- (nominal stem)  
+{case:LOC, gender:M, number:PL}
+
+priyā́ ← priyá- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+yāmayanti ← √yam- (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:ACT}
 </details>
 
-<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+<details><summary>मूलम् - शाकलम्</summary>
 
-What cloth they spread under the horse, what upper garment, what gold ornaments for him,  
-the halter, the courser's hobble—[these] dear things they stretch out among the gods.
+यदश्वा॑य॒ वास॑ उपस्तृ॒णन्त्य॑धीवा॒सं या हिर॑ण्यान्यस्मै ।  
+सं॒दान॒मर्व॑न्तं॒ पड्बी॑शं प्रि॒या दे॒वेष्वा या॑मयन्ति ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -1832,6 +2394,12 @@ the halter, the courser's hobble—[these] dear things they stretch out among th
 
 य᳓द् अ᳓श्वाय वा᳓स उपस्तृण᳓न्त्य् अधिवासँ᳓ या᳓ हि᳓रण्यान्य् अस्मै  
 संदा᳓नम् अ᳓र्वन्तं प᳓ड्वीशं प्रिया᳓ देवे᳓ष्व् आ᳓यामयन्ति
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+यत् । अश्वा॑य । वासः॑ । उ॒प॒ऽस्तृ॒णन्ति॑ । अ॒धी॒वा॒सम् । या । हिर॑ण्यानि । अ॒स्मै॒ ।  
+स॒म्ऽदान॑म् । अर्व॑न्तम् । पड्बी॑शम् । प्रि॒या । दे॒वेषु॑ । आ । य॒म॒य॒न्ति॒ ॥
 </details>
 
 <details><summary>पदपाठः - दयानन्दादि</summary>
@@ -1869,6 +2437,108 @@ the halter, the courser's hobble—[these] dear things they stretch out among th
 - देवे᳓षु
 - आ᳓
 - यामयन्ति
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *yad* ← *yat* ← *yad*
+- \[noun\], accusative, singular, neuter
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *aśvāya* ← *aśva*
+- \[noun\], dative, singular, masculine
+- “horse; aśva \[word\]; Aśva; stallion.”
+
+_________
+
+- *vāsa* ← *vāsaḥ* ← *vāsas*
+- \[noun\], accusative, singular, neuter
+- “clothing; fabric; garment; feather; dress; envelope.”
+
+_________
+
+- *upastṛṇanty* ← *upastṛṇanti* ← *upastṛ* ← *√stṛ*
+- \[verb\], plural, Present indikative
+
+_________
+
+- *adhīvāsaṃ* ← *adhīvāsam* ← *adhīvāsa*
+- \[noun\], accusative, singular, masculine
+
+_________
+
+- *yā* ← *yad*
+- \[noun\], accusative, plural, neuter
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *hiraṇyāny* ← *hiraṇyāni* ← *hiraṇya*
+- \[noun\], accusative, plural, neuter
+- “aureate; gold.”
+
+_________
+
+- *asmai* ← *idam*
+- \[noun\], dative, singular, masculine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *saṃdānam* ← *saṃdāna*
+- \[noun\], nominative, singular, neuter
+- “tying.”
+
+_________
+
+- *arvantam* ← *arvant*
+- \[noun\], accusative, singular, masculine
+- “horse.”
+
+_________
+
+- *paḍbīśam* ← *paḍvīśa*
+- \[noun\], nominative, singular, neuter
+
+_________
+
+- *priyā* ← *priya*
+- \[noun\], nominative, plural, neuter
+- “beloved; pleasant; dear; fond(p); wanted; priya \[word\]; favorite;
+    good; liked; suitable; proper.”
+
+_________
+
+- *deveṣv* ← *deveṣu* ← *deva*
+- \[noun\], locative, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *yāmayanti* ← *yāmay* ← *√yam*
+- \[verb\], plural, Present indikative
+- “unfold.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+यत्। अश्वाय- तुरगाय। अधीवासम्- उपर्याच्छादकम्। वासः- वस्त्रम्। उपस्तृणन्ति-  आच्छादयन्ति। स्तॄञ् आच्छादने। अस्मै- एतस्मै अश्वाय। या- यानि। हिरण्यानि- सुवर्णानि  सन्ति। प्राणमण्डनभूतानि सात्त्विकभावनानीति भावः। अर्वन्तम्- अश्वसंबन्धिनम्। संदानम्-  शिरोबन्धम्। पड्बीशम्- पादबन्धम्। प्राणापानेशने। प्रिया- एतानि प्रियाणि। देवेषु- देवतासु।  आ यामयन्ति- प्रापयन्ति॥१६॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**अश्वाय** संज्ञप्यमानाय **अधीवासम्** उपर्याच्छादनयोग्यं यत् **वासः** **उपस्तृणन्ति** सर्वतः आच्छादयन्ति ॥ ' स्तृञ् आच्छादने' । क्रैयादिकः ॥ तथा **अस्मै** अश्वाय **या** यानि **हिरण्यानि** सौवर्णराजतकांस्यानि कल्पयन्ति । तथा **अर्वन्तम्** ॥ षष्य्ार्थे द्वितीया ॥ अर्वतोऽश्वस्य **संदानं** शिरोबन्धनं पड्बीशं पादेषु प्रविष्टं पदबन्धनम् । एतानि **प्रिया** देवानां प्रियतराणि चात्वाले बद्ध्वा स्थापितानि **देवेषु** **आ** **यामयन्ति** प्रापयन्ति ॥
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -1972,7 +2642,7 @@ the halter, the courser's hobble—[these] dear things they stretch out among th
 यद्वासोऽश्वार्थमुपस्तृणन्त्यधः प्रसारयन्ति, यच्चाधि (धी)वासमुपर्याच्छदयन्ति, यानि चान्यानि हिरण्यमण्यादीन्यस्मा अश्वार्थं संपादितानि, अर्वन्तमर्वतोऽश्वस्य यत्संदानं बन्धनसाधनं दाम, यच्च पड्बीशं पादबन्धनस्थानगता रज्जुस्तानि सर्वाणि देवेषु प्रिया प्रियाणि भूत्वाऽऽयामयन्ति सर्वतः प्रसारयन्तु ।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>अधिमन्त्रम् (VC - माध्यन्दिनम्)</summary>
 
 - विद्वांसो देवता
 - गोतम ऋषिः
@@ -1980,17 +2650,12 @@ the halter, the courser's hobble—[these] dear things they stretch out among th
 - पञ्चमः
 </details>
 
-<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
-
-फिर उसी विषय को अगले मन्त्र में कहा है ॥
-</details>
-
-<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - पदार्थः</summary>
 
 पदार्थान्वयभाषाः -  हे मनुष्यो ! आप (अस्मै) इस (अश्वाय) घोड़े के लिए (यत्) जो (वासः) वस्त्र (अधीवासम्) चारजामा (सन्दानम्) मुहेरा आदि और (या) जिन (हिरण्यानि) सुवर्ण के बनाये हुए आभूषणों को (उपस्तृणन्ति) ढापते वा जिस (पड्वीशम्) पैरों से प्रवेश करते और (अर्वन्तम्) जाते हुए घोड़े को (आ, यामयन्ति) अच्छे प्रकार नियम में रखते हैं, वे सब पदार्थ और काम (देवेषु) विद्वानों में (प्रिया) प्रीति देनेवाले हों ॥३९ ॥
 </details>
 
-<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - भावार्थः</summary>
 
 भावार्थभाषाः -  जो मनुष्य घोड़े आदि पशुओं की यथावत् रक्षा करके उपकार लेवें तो बहुत कार्यों की सिद्धि से उपकारयुक्त हों ॥३९ ॥
 </details>
@@ -2013,6 +2678,122 @@ the halter, the courser's hobble—[these] dear things they stretch out among th
 <details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
 
 भावार्थभाषाः -  जी माणसे घोडे वगैरे पशूंचे रक्षण करून त्यांचा उपयोग करून घेतात ती खूप कार्य करतात म्हणून उपकारक असतात.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“The cloth which they spread as a covering for the horse; the golden (trappings with which they decorate him), the head-ropes, the foot-ropes, all these they offer as acceptable to the gods.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+As a covering for the horse: at the time of putting the horse to death, the **adhīvāsa** (cf. **Kātyāyana** **Sūtra** 145), a curtain is held,behind which the principal **queen** lies through the night by the side of the horse
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The mantel they spread out for the horse, the over-mantel, and the gold  (trappings) that are for him,  
+the harness, and the foot-fetter—(all these), his own dear things, hold  the steed fast among the gods.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+The placement of árvantam amid the pieces of tackle associated with him seems strange at first, but in fact it can be seen as iconic: these various items hold him, and so he’s surrounded by them. It’s also clever that the various things are in the neuter, and so it is not till the verb appears (ā́yāmayanti at the very end of the vs.) that it becomes clear that they are the subjects of the verb and therefore nominative, while árvantam is clearly accusative.
+</details>
+
+<details><summary>Griffith</summary>
+
+The robe they spread upon the Horse to clothe him, the upper covering and the golden trappings,  
+     The halters which restrain the Steed, the heel-ropes,--all these, as grateful to the Gods, they offer.
+</details>
+
+<details><summary>Geldner</summary>
+
+Das Gewand das sie dem Pferde unterlegen, das Obergewand, die Goldsachen, die sie ihm unterlegen, die Fessel, die Fußfessel, diese lieben Sachen sollen den Renner bei den Göttern festhalten.
+</details>
+
+<details><summary>Keith</summary>
+
+The garment they spread for the horse,  
+The upper garment, the golden (trappings),  
+The bond of the steed, the hobble,  
+As dear to the gods they offer.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+The cloth they spread under the horse, the upper garment, the gold pieces [given] to him,  
+the halter, the steed, the foot-fetter: as dear things they extend them among the gods.
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+What cloth they spread under the horse, what upper garment, what gold ornaments for him,  
+the halter, the courser's hobble—[these] dear things they stretch out among the gods.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Welche Decke sie über das Pferd breiten, welcher Ueberwurf, welchen Goldschmuck, welche Halfter, welches Fussband des Rosses, all dies liebe lenken sie zu den Göttern hin.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Тот убор, который расстилают для коня,  
+Верхнее покрывало, те золотые вещи (что кладут) для него,  
+Узда, конские ножные путы- (вся) принадлежащая (ему сбруя),  
+Пусть удержат его у богов!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- मित्रादयो लिङ्गोक्ताः
+- दीर्घतमा औचथ्यः
+- विराट्पङ्क्ति
+- पञ्चमः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर उसी विषय को अगले मन्त्र में कहा है ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  जो विद्वान् जन (अस्मै) इस (अश्वाय) अग्नि के लिये (यत्) जिस (वासः) ओढ़ने के वस्त्र को (उपस्तृणन्ति) उठाते वा जिस (अधीवासम्) ऐसे चारजामा आदि को कि जिस के ऊपर ढापने का वस्त्र पड़ता वा (संदानम्) समीचीन जिससे दान बनता उस यज्ञ आदि को (अर्वन्तम्) प्राप्त करते हुए (पड्वीशम्) प्राप्त पदार्थ को बाँटने छिन्न-भिन्न करनेहारे अग्नि को उठाते ढापते कलाघरों में लगाते हैं और उससे (या) जिस (प्रिया) प्रिय मनोहर (हिरण्यानि) प्रकाशमय पदार्थों को (देवेषु) विद्वानों में (आ, यामयन्ति) विस्तारते हैं व उन पदार्थों को पाकर श्रीमान् होते हैं ॥ १६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो मनुष्य बिजुली आदि रूपवाले अग्नि के उपयोग करने और उसको बढ़ाने को जानें तो बहुत सुखों को प्राप्त हों ॥ १६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  ये विद्वांसोऽस्मा अश्वाय यद्वास उपस्तृणन्ति यमधीवासं संदानमर्वन्तं पड्वीशमुपस्तृणन्ति तेन या प्रिया हिरण्यानि देवेष्वा यामयन्ति ते तानि प्राप्य श्रीमन्तो भवन्ति ॥ १६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनस्तमेव विषयमाह ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यत्) (अश्वाय) अग्नये (वासः) आच्छादनम् (उपस्तृणन्ति) (अधीवासम्) अधि उपरि वास आच्छादने यस्य तम् (या) यानि (हिरण्यानि) ज्योतिर्मयानि (अस्मै) (संदानम्) समीचीनं दानं यस्मात्तम् (अर्वन्तम्) गमयन्तम् (पड्वीशम्) प्राप्तानां पदार्थानां विभाजकम् (प्रिया) प्रियाणि कमनीयानि (देवेषु) विद्वत्सु (आ) (यामयन्ति) ॥ १६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  यदि मनुष्या विद्युदादिस्वरूपमग्निमुपयोक्तुं वर्द्धयितुं जानीयुस्तर्हि बहूनि सुखान्याप्नुयुः ॥ १६ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जी माणसे विद्युत इत्यादी स्वरूपाच्या अग्नीचा उपयोग करून त्याची वृद्धी करणे जाणतात ती अत्यंत सुखी होतात. ॥ १६ ॥
 </details>
 </details>
 </div>
@@ -4569,17 +5350,111 @@ Fürwahr nicht stirbst du hier, nicht leidest du Schaden; nein, zu den Göttern 
 अनागास्त्व᳓न्नो अ᳓दितिᳵ कृणोतु क्षत्र᳓न्नो अ᳓श्वो वनताँ हवि᳓ष्मान् ॥ [46]
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/162/22_sugavyaM_no.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-<details><summary>Keith</summary>
-
-Wealth of kine for us, may the strong one (grant), wealth in horses,  
-Men and sons, and every form of prosperity;  
-May Aditi confer on us sinlessness;  
-Kingship for us may the horse rich in offering gain.
+- देवता - अश्वः
+- ऋषिः - दीर्घतमा औचथ्यः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Thomson & Solcum</summary>
+
+सुग᳓वियं नो वाजी᳓ सुअ᳓श्वियम्  
+पुंसः᳓ पुत्राँ᳓ उत᳓ विश्वापु᳓षं रयि᳓म्  
+अनागास्त्वं᳓ नो अ᳓दितिः कृणोतु  
+क्षत्रं᳓ नो अ᳓श्वो वनतां हवि᳓ष्मान्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; 11 = 4+7, ending HLX  
+popular  
+popular  
+popular
+_________
+**Morph**  
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+sugávyam ← sugávya- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+sváśvyam ← sváśvya- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+vājī́ ← vājín- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+puṁsáḥ ← púmaṁs- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+putrā́n ← putrá- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+rayím ← rayí- ~ rāy- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+utá ← utá (invariable)  
+{}
+
+viśvāpúṣam ← viśvāpúṣ- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+áditiḥ ← áditi- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+anāgāstvám ← anāgāstvá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+kr̥ṇotu ← √kr̥- (root)  
+{number:SG, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+áśvaḥ ← áśva- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+havíṣmān ← havíṣmant- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+kṣatrám ← kṣatrá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+vanatām ← √vanⁱ- (root)  
+{number:SG, person:3, mood:IMP, tense:AOR, voice:MED}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+सु॒गव्यं॑ नो वा॒जी स्वश्व्यं॑ पुं॒सः पु॒त्राँ उ॒त वि॑श्वा॒पुषं॑ र॒यिम् ।  
+अ॒ना॒गा॒स्त्वं नो॒ अदि॑तिः कृणोतु क्ष॒त्रं नो॒ अश्वो॑ वनतां ह॒विष्मा॑न् ॥
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+सु॒गव्यं॑ नो वा॒जी स्वश्व्यं॑ पुँ॒सः पु॒त्राँ२ऽउ॒त वि॑श्वा॒पुषँ॑ र॒यिम्।  
+अ॒ना॒गा॒स्त्वं नो॒ऽअदि॑तिः कृणोतु क्ष॒त्रं नो॒ऽअश्वो॑ वनताँ ह॒विष्मा॑न् ॥४५ ॥
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+सुगव्यं नो वाजी स्वश्व्यं पुँसः पुत्राँ उत विश्वपुषं रयिम्।  
+अनागास्त्वं नो अदितिः कृणोतु क्षत्रं नो अश्वो वनते हविष्मान्
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 सु॒गव्य॑न्नो वा॒जी स्वश्वि॑यम्पुँ॒सᳶ पु॒त्राँ उ॒त वि॑श्वा॒पुषँ॑ र॒यिम् ।  
 अ॒ना॒गा॒स्त्वन्नो॒ अदि॑तिᳵ कृणोतु क्ष॒त्रन्नो॒ अश्वो॑ वनताँ ह॒विष्मा॑न् ॥ [46]
@@ -4587,7 +5462,231 @@ Kingship for us may the horse rich in offering gain.
 
 <details><summary>पद-पाठः</summary>
 
+सु॒ऽगव्य॑म् । नः॒ । वा॒जी । सु॒ऽअश्व्य॑म् । पुं॒सः । पु॒त्रान् । उ॒त । वि॒श्व॒ऽपुष॑म् । र॒यिम् ।  
+अ॒ना॒गाः॒ऽत्वम् । नः॒ । अदि॑तिः । कृ॒णो॒तु॒ । क्ष॒त्रम् । नः॒ । अश्वः॑ । व॒न॒ता॒म् । ह॒विष्मा॑न् ॥
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+सु॒गव्य॒मिति॑ सु॒ऽगव्य॑म्। नः॒। वा॒जी। स्वश्व्य॒मिति॑ सु॒ऽअश्व्य॑म्। पुं॒सः। पु॒त्रान्। उ॒त। वि॒श्वा॒पुष॑म्। वि॒श्वु॒पुष॒मिति॑ विश्व॒ऽपुष॑म्। र॒यिम्। अ॒ना॒गा॒स्त्वमित्य॑नागः॒ऽत्वम्। नः॒। अदि॑तिः। कृ॒णो॒तु॒। क्ष॒त्रम्। नः॒। अश्वः॑। व॒न॒ता॒म्। ह॒विष्मा॑न्। ४५।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-1.162.22)
+
+- सु-ग᳓व्यम्
+- नः
+- वाजी᳓
+- स्व᳓श्व्यम् (*MS*-1)
+- पुंसः᳓
+- पुत्रा᳓न्
+- उत᳓
+- विश्व-पु᳓षम्
+- रयि᳓म्
+- अनागास्त्व᳓म् (*MS*-0/1, *TS*-1/2, *RV*-3)
+- नः
+- अ᳓दितिः
+- कृणोतु
+- क्षत्र᳓म्
+- नः
+- अ᳓श्वः
+- व᳓नते (*Whitney*, *TS*-1, *RV*-4/6, *TB*-1)
+- हवि᳓ष्मान्
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
 सु॒गव्य॒मिति॑ सु-गव्य॑म् । नः॒ । वा॒जी । स्वश्वि॑य॒मिति॑ सु-अश्वि॑यम् । पुँ॒सः । पु॒त्रान् । उ॒त । वि॒श्वा॒पुष॒मिति॑ विश्व-पुष॑म् । र॒यिम् ॥ अ॒ना॒गा॒स्त्वमित्य॑नागाः-त्वम् । नः॒ । अदि॑तिः । कृ॒णो॒तु॒ । क्ष॒त्रम् । नः॒ । अश्वः॑ । व॒न॒ता॒म् । ह॒विष्मान्॑ ॥
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *sugavyaṃ* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *sugavyaṃ* ← *gavyam* ← *gavyā*
+- \[noun\], accusative, singular, neuter
+
+_________
+
+- *no* ← *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *vājī* ← *vājin*
+- \[noun\], nominative, singular, masculine
+- “horse; bird; seven; hero; achiever; aphrodisiac.”
+
+_________
+
+- *svaśvyam* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *svaśvyam* ← *aśvyam* ← *aśvya*
+- \[noun\], accusative, singular, neuter
+
+_________
+
+- *puṃsaḥ* ← *puṃs*
+- \[noun\], accusative, plural, masculine
+- “man; masculine; man; puṃvajra; puruṣa; son; puṃs \[word\].”
+
+_________
+
+- *putrāṃ* ← *putra*
+- \[noun\], accusative, plural, masculine
+- “son; putra \[word\]; male child; Putra; Bodhisattva.”
+
+_________
+
+- *uta*
+- \[adverb\]
+- “and; besides; uta \[indecl.\]; similarly; alike; even.”
+
+_________
+
+- *viśvāpuṣaṃ* ← *viśvāpuṣam* ← *viśvāpuṣ*
+- \[noun\], accusative, singular, masculine
+
+_________
+
+- *rayim* ← *rayi*
+- \[noun\], accusative, singular, masculine
+- “wealth; property.”
+
+_________
+
+- *anāgāstvaṃ* ← *anāgāstvam* ← *anāgāstva*
+- \[noun\], accusative, singular, neuter
+- “blamelessness; purity.”
+
+_________
+
+- *no* ← *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *aditiḥ* ← *aditi*
+- \[noun\], nominative, singular, feminine
+- “Aditi; aditi \[word\].”
+
+_________
+
+- *kṛṇotu* ← *kṛ*
+- \[verb\], singular, Present imperative
+- “make; perform; cause; produce; shape; construct; do; put; fill
+    into; use; fuel; transform; bore; act; write; create; prepare;
+    administer; dig; prepare; treat; take effect; add; trace; put on;
+    process; treat; heed; hire; act; produce; assume; eat; ignite; chop;
+    treat; obey; manufacture; appoint; evacuate; choose; understand;
+    insert; happen; envelop; weigh; observe; practice; lend; bring;
+    duplicate; plant; kṛ; concentrate; mix; knot; join; take; provide;
+    utter; compose.”
+
+_________
+
+- *kṣatraṃ* ← *kṣatram* ← *kṣatra*
+- \[noun\], accusative, singular, neuter
+- “Kshatriya; dominion; Kshatriya; kṣatra \[word\]; power.”
+
+_________
+
+- *no* ← *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *aśvo* ← *aśvaḥ* ← *aśva*
+- \[noun\], nominative, singular, masculine
+- “horse; aśva \[word\]; Aśva; stallion.”
+
+_________
+
+- *vanatāṃ* ← *vanatām* ← *van*
+- \[verb\], singular, Present imperative
+- “obtain; gain; desire; get; like; love; overcome.”
+
+_________
+
+- *haviṣmān* ← *haviṣmat*
+- \[noun\], nominative, singular, masculine
+- “sacrificing.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+वाजी- अश्वः प्राणो देवसमर्पितः। नः- अस्मभ्यम्। सुगव्यम्- शोभनचित्किरणयुक्तम्। स्वश्व्यम्-  शोभनप्राणयुक्तम्। विश्वापुषम्- विश्वपोषकम्। रयिम्- दानयोग्यधनम्। पुंसः- मनुष्यान्। पुत्रान्-  सुतान्। कृणोतु- करोतु। त्वम्। नः- अस्माकम्। अनागाः- अदोषा। अदितिः-  अखण्डप्रकृतिरसि। नः- अस्माकम्। क्षत्रम्- क्षत्रियधर्मम्। अश्वः- अस्मत्प्राणो देवसमर्पितः।  हविष्मान्- ध्यानभावनादिहव्ययुक्तः। वनताम्- सम्भजतु॥२२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**वाजी** अश्वः आलभ्यमानः **नः** अस्माकं **सुगव्यं** शोभनेन गोसमूहेन युक्तं **विश्वापुषं** **रयिं** विश्वस्य पोषकं धनं **कृणोतु** करोतु ॥ ‘खलगोरथात्' (पा. सू. ४. २. ५०) इति समूहार्थे यत् । छान्दसमुत्तरपदाद्युदात्तत्वम् । यद्वा । सामूहिकस्याणः प्रसङ्गे ‘सर्वत्र गोरजादिप्रत्ययप्रसङ्गे' (का. ४. ३. १६०) इति यत् । तदन्तस्य ' आद्युदात्तं द्व्यच्छन्दसि' इत्युत्तरपदाद्युदात्तत्वम् ॥ तथा स्वश्व्यं शोभनाश्वसमूहयुक्तम् । तथा **पुंसः** **पुत्रान्** । पुत्रशब्दः स्त्रीपुमपत्यसाधारणः । अतः पुमपत्यानीत्यर्थः । यद्वा। पुंसो वध्वादीन् पुत्रान् पुरुरक्षकान् आत्मजान्। स्त्र्यपत्यानि" पुमपत्यानि च इत्यर्थः । **उत** अपि च विश्वापुषं रयिं विश्वपोषणसमर्थं धनम्। किंच **नः** अस्मान् **अदितिः** अदीनः अश्वः **अनागास्त्वं** कृणोतु सर्वतो निष्पापत्वं करोतु । उक्तानां फलानां न्यूनातिरेकजनितपापक्षयाभावे असंभवात् अपापत्वं प्रार्थ्यते । किंच 'हविष्मान् हविर्भूतावयवोपेतः **अश्वः** नः अस्माकं **क्षत्रं** बलं क्षात्रं तेजः **वनतां** संभजतां कुरुताम् ॥ ॥ १० ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+इदानीं याञ्चा।  
+सुगव्यं नः।  
+शोभन-गव्यं नो ऽस्माकं वाजी कृणोतु करोतु।  
+स्वश्व्यं शोभनाश्वं च करोतु पुंसः पुत्रान् करोतु।  
+दुहितरः पुत्राश् च पुत्र-शब्देनोच्यन्ते इत्य् अतो विशेषणं पुंस इति।  
+उत अपि च विश्वापुषम् सर्वस्य पोषकं रयिं धनं करोतु।  
+किं च अनागाः अनपराधम् त्वं च।  
+नो ऽस्माकम् अदितिर् देव-माता च करोतु।  
+[[नघंटुको|नैघण्टुको]] वा अदिति-शब्दः।  
+अनागास्त्वं नः अदितिः अदीनो ऽश्वः करोतु।  
+किं च। क्षत्रं नो ऽस्माकं वनताम्। करोत्य् अर्थे वनतिः।  
+करोतु हविष्मान् अश्वः सर्वे अश्वावयवाः हवींषि॥ ४५॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+इदानीं याञ्चा क्रियते।  
+वाजी देवत्वं प्राप्तो ऽश्वः नो ऽस्माकं सुगव्यं शोभनं गो-समूहं कृणोतु।  
+गवां समूहो गव्यम्।  
+‘खलगोरथात्’ (पा॰ ४। २। ५०) इति यत्-प्रत्ययः।  
+शोभनं गव्यं सुगव्यम्।  
+तथा स्वश्व्यं कृणोतु अश्वानां समूहः अश्व्यम् ‘केशाश्व-’ (पा॰ ४। २। ४८) इति विकल्पात् पक्षे यत्।  
+शोभनम् अश्व्यं [[स्वश्यम्|स्वश्व्यम्]]।  
+तथा पुंसः पुत्रान् करोतु।  
+पुत्र-शब्दो ऽपत्य-वाचक इति पुंस इति विशेषणम्।  
+यद् वा पुंसः पुरुषार्थ-साधकान् पुत्रान् करोतु।  
+उतापि च रयिं धनं करोतु।  
+कीदृशं रयिम्।  
+विश्वपुषम् पुष्णातीति पुषः ‘इगुपध-’ (पा॰ ३। १। १३५) इति क-प्रत्ययः।  
+विश्वस्य सर्वस्य पुषस् तम् सर्व-जन-पोषण-समर्थं धनं करोत्व् इत्य् अर्थः।  
+संहितायां विश्व-शब्दस्य दीर्घः।  
+किं च नो ऽस्माकम् अनागास्त्वं करोतु नास्ति आगः अपराधः पाप-रूपो यस्य सो ऽनागाः तस्य [[भावोऽनागस्वम्|भावो ऽनागस्त्वम्]] [[दीर्घैछान्दसः|दीर्घश् छान्दसः]]।  
+[[निष्पापलं|निष्पापत्वं]] करोतु पाप-सद्-भावे उक्त-फलाप्राप्तेः।  
+किं च अश्वो नो ऽस्माकं क्षत्रं क्षत-त्राणं परवालंभनाद् रक्षणं वा करोतु।  
+कीदृशो ऽश्वः।  
+अदितिः नास्ति दितिः खण्डनं [[देन्यं|दैन्यं]] वा यस्य सः।  
+हविष्मान् हविर् अस्यास्तीति [[हविष्मान|हविष्मान्]] ‘तदस्यास्ति-’ (पा॰ ५। २। ९४) इति मतुप्।  
+हविर्-भूतावयवः।  
+यद् वा देवत्वाप्त्या हविष्मान्।  
+ईदृशो ऽश्वो नः क्षत्रं वनतां करोतु।  
+वनतिः करोत्य् अर्थः॥ ४५॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[643_2]** So corr. Ch अनगस्त्वन्नो; vgl. RV 1, 162, 22; TS 4, 6, 9, 4; VS 25, 45. (Thus emended; Ch reads अनगस्त्वन्नो; cf. RV 1, 162, 22; TS 4, 6, 9, 4; VS 25, 45)
+
+- **[643_3]** So Ch; dagegen वनतां RV 1, 162, 22; TS 4, 6, 9, 4; VS 25, 45. (Thus Ch; on the other hand वनतां RV 1, 162, 22; TS 4, 6, 9, 4; VS 25, 45.)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -4597,9 +5696,157 @@ Kingship for us may the horse rich in offering gain.
 हविष्मान्हविःस्वरूपेण निष्पन्नोऽयमश्वो नोऽस्माकं क्षत्त्रं बलं वनतां संपादयतु।  
 तदेवमेतेषु त्रिष्वनुवाकेषु अश्वस्तोत्रप्रतिपादकत्वेनाश्वस्तोमीया मन्त्राः पञ्चत्रिंशदाम्नाताः ।  
 अवशिष्टा तु पञ्चमकाण्डे समाम्नास्यते ।  
-तथा च सूत्रकार आह– “क्रमैरत्यक्रमीदित्येतां षट्त्रिंशीम्” इति।  
+तथा च सूत्रकार आह– “क्रमैरत्यक्रमीदित्येतां षट्त्रिंशीम्” इति।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
+
+किन से राज्य की उन्नति होवे, इस विषय को अगले मन्त्र में कहा है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  जो (नः) हमारा (वाजी) घोड़ा (सुगव्यम्) सुन्दर गौओं के लिये सुखस्वरूप (स्वश्व्यम्) अच्छे घोड़ों में प्रसिद्ध हुए काम को करता है वा जो विद्वान् (पुंसः) पुरुषपन से युक्त पुरुषार्थी (पुत्रान्) पुत्रों (उत) और (विश्वापुषम्) समग्र पुष्टि करनेवाले (रयिम्) धन को प्राप्त होता वा जैसे (अदितिः) कारणरूप से अविनाशी भूमि (नः) हमारे लिये (अनागास्त्वम्) अपराधरहित होने को करती है, वैसे आप (कृणोतु) करें वा जैसे (हविष्मान्) प्रशंसित सुख देने जिस में हैं, वह (अश्वः) व्याप्तिशील प्राणी (नः) हम लोगों के (क्षत्रम्) राज्य को (वनताम्) सेवे, वैसे आप सेवा किया करो ॥४५ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। जो जितेन्द्रिय और ब्रह्मचर्य से वीर्यवान् घोड़े के समान अमोघवीर्य्य पुरुषार्थ से धन पाये हुए न्याय से राज्य को उन्नति देवें, वे सुखी होवें ॥४५ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+कै राज्योन्नतिः स्यादित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  यो नो वाजी सुगव्यं स्वश्व्यङ्करोति, यो विद्वान् पुंसः पुत्रानुत विश्वापुषं रयिञ्च प्राप्नोति, यथाऽदितिर्नोऽनागास्त्वङ्करोति, तथा भवान् कृणोतु। यथा हविष्मानश्वो नः क्षत्रं वनतान्तथा त्वं सेवस्व ॥४५ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। ये जितेन्द्रिया ब्रह्मचर्येण वीर्यवन्तोऽश्व इवाऽमोघवीर्याः पुरुषार्थेन धनं प्राप्नुवन्तो न्यायेन राज्यमुन्नयेयुस्ते सुखिनः स्युः ॥४५ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जे जितेंद्रिय व ब्रह्मचारी असून घोड्यांप्रमाणे बलवान असतात व पुरुषार्थाने धन कमावून न्यायीपणाने राज्याची उन्नती करतात ते सुखी होतात.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May this horse bring to us all-sustaining wealth, with abundance of cows of excellent horses, and of **male** offspring; may the spirited steed bring us exemption from wickedness; may this horse, offered in oblation, procure for us bodily vigour.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+The spirited steed;
+
+**Aditi** = not poor or mean, **adīna**, as an epithet of **aśva**
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+(Let) the prizewinner (win) for us a mass of good cattle and good  horses, male children, and all-prospering wealth.  
+Let Aditi make guiltlessness for us. Let the horse, accompanied by our  oblations, win sovereignty for us.
+</details>
+
+<details><summary>Griffith</summary>
+
+May this Steed bring us all-sustaining riches, wealth in good kine, good horses, manly offspring.  
+     Freedom from sin may Aditi vouchsafe us: the Steed with our oblations gain us lordship!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May the prize-winner [bring] us good cattle, good horses, male sons, and all-nourishing wealth;  
+may Aditi grant us sinlessness; the horse with the oblation gains rule for us.
+</details>
+
+<details><summary>Geldner</summary>
+
+Schöne Rinder und schöne Rosse, männliche Kinder und allnährenden Besitz soll uns das siegesgewohnte Roß bringen. Schuldlosigkeit soll uns Aditi erwirken. Die Herrschaft soll uns das von Opfergaben begleitete Roß erringen!
+</details>
+
+<details><summary>Keith</summary>
+
+Wealth of kine for us, may the strong one (grant), wealth in horses,  
+Men and sons, and every form of prosperity;  
+May Aditi confer on us sinlessness;  
+Kingship for us may the horse rich in offering gain.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Reichthum an Rindern und Rossen schaffe uns das Ross, Helden und Söhne und allnährenden Reichthum; Aditi schaffe uns Schuldlosigkeit, und das opferreiche Pferd verleihe uns Herrschaft.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Пусть боевой конь (принесет) нам прекрасных коров, прекрасных коней,  
+Детей мужского пола, а также богатство, кормящее всех!  
+Пусть Адити создаст нам безгрешность!  
+Пусть конь, сопровождаемый жертвенным возлиянием, добудет нам власть!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- मित्रादयो लिङ्गोक्ताः
+- दीर्घतमा औचथ्यः
+- स्वराट्पङ्क्ति
+- पञ्चमः
+
+- प्रजा देवता
+- गोतम ऋषिः
+- स्वराट्पङ्क्तिः
+- पञ्चमः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर उसी विषय को अगले मन्त्र में कहा है ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  जैसे यह (वाजी) वेगवान् अग्नि (नः) हमारे (सुगव्यम्) सुन्दर गौओं में हुए पदार्थ जिसमें हैं उसको (स्वश्व्यम्) सुन्दर घोड़ों में उत्पन्न हुए को (पुंसः) पुरुषत्ववाले (पुत्रान्) पुत्रों (उत) और (विश्वापुषम्) सबकी पुष्टि देनेवाले (रयिम्) धन को (कृणोत्) करे सो (अदितिः) अखण्डित न नाश को प्राप्त हुआ (नः) हमको (अनागास्त्वम्) पापपने से रहित (क्षत्रम्) राज्य को प्राप्त करे सो (हविष्मान्) मिले हैं होम योग्य पदार्थ जिसमें वह (अश्वः) व्याप्तिशील अग्नि (नः) हम लोगों को (वनताम्) सेवे, वैसे हम लोग इसको सिद्ध करें ॥ २२ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। जो पृथिवी आदि कि विद्या से गौ, घोड़े और पुरुष सन्तानों की पूरी पुष्टि और धन को संचित करके शीघ्रगामी अश्वरूप अग्नि की विद्या से राज्य को बढ़ाके निष्पाप होके सुखी होंवे औरों को भी ऐसे ही करें ॥ २२ ॥इस सूक्त में अश्वरूप अग्नि की विद्या का प्रतिपादन करने से इस सूक्त के अर्थ की पिछले सूक्त के अर्थ के साथ सङ्गति है, यह जानना चाहिये ॥यह एकसौ बासठवाँ सूक्त और दशवाँ वर्ग समाप्त हुआ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  यथाऽयं वाजी नः सुगव्यं स्वश्व्यं पुंसः पुत्रानुतापि विश्वापुषं रयिं कृणोतु सोऽदितिर्नोऽनागास्त्वं क्षत्रं कृणोतु स हविष्मानश्वो नो वनतां तथा वयमेनं साध्नुयाम ॥ २२ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनस्तमेव विषयमाह ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सुगव्यम्) सुष्ठु गोषु भवानि यस्मिंस्तत् (नः) अस्माकम् (वाजी) वेगवान् (स्वश्व्यम्) शोभनेष्वश्वेषु भवम् (पुंसः) (पुत्रान्) (उत) (विश्वापुषम्) सर्वपुष्टिप्रदम् (रयिम्) श्रियम् (अनागास्त्वम्) निष्पापस्य भावम् (नः) अस्माकम् (अदितिः) अखण्डितः (कृणोतु) करोतु (क्षत्रम्) राज्यम् (नः) अस्मान् (अश्वः) व्याप्तिशीलोऽग्निः (वनताम्) सेवताम् (हविष्मान्) संबद्धानि हवींषि यस्मिन् सः ॥ २२ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। ये पृथिव्यादिविद्यया गवामश्वानां पुसां पुत्राणां च पूर्णां पुष्टिं श्रियं च कृत्वाऽश्वाग्निद्यया राज्यं वर्द्धयित्वा निष्पापा भूत्वा सुखिनः स्युस्तेऽन्यानप्येवं कुर्युरिति ॥ २२ ॥अत्राश्वाग्निविद्याप्रतिपादनादेतत्सूक्तार्थस्य पूर्वसूक्तार्थेन सह सङ्गतिरस्तीति वेद्यम् इति द्विषष्ट्युत्तरं शततमं सूक्तं दशमो वर्गश्च समाप्तः ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोमालंकार आहे. पृथ्वी इत्यादीची विद्या जाणून गाई, घोडे व संतान यांची पुष्टी करून, धन संचित करून, शीघ्रगामी अश्वरूपी अग्निविद्येने राज्याची वृद्धी करून निष्पाप बनावे व सुखी व्हावे आणि इतरांनाही सुखी करावे. ॥ २२ ॥
 </details>
 </details>
+</div>
 
 <details><summary>विनियोगसङ्ग्रहः</summary>
 

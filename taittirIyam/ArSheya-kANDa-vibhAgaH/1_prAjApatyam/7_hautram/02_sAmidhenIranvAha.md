@@ -871,6 +871,16 @@ _________
 हे ऽङ्गिरो ऽग्ने तं त्वा तादृशं देवानाम् आह्वातारं त्वां समिद्भिर् घृतेन च वर्धयामः। हे यविष्ठ्य युवतम बृहज्ज्वालाधिक्यं यथा भवति तथा शोच दीप्यस्व।
 </details>
 
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+अथ तृतीयमाह—  
+तं त्वा॑ समिद्भिरङ्गिरः ।  
+घृ॒तेन॑ वर्धयामसि ।  
+बृहच्छोंचा यविष्ठ्य, इति ।  
+हेऽङ्गिरोऽङ्गसौष्ठवयुक्त वह्ने तं तादृशं सर्वकर्मसु प्रसिद्धं त्वां समिद्भिर्घृतेन च वर्धयामसि वयं वर्धयामः ।  
+हे यविष्ठ्य युवतमाने बृहच्छांचा महत्त्रं यथा भवति तथा दीप्यस्व ।
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
 
 मनुष्यों को उक्त अग्नि की नित्य वृद्धि करनी चाहिये, इस विषय का उपदेश अगले मन्त्र में किया है ॥
@@ -933,6 +943,21 @@ Thee, such, O Angiras, with brands and sacred oil we magnify, O very brilliant, 
 <details><summary>Geldner</summary>
 
 Wir machen dich groß, o Angiras, mit Brennhölzern, mit Schmalz. Flamme hoch, du Jüngster!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+enjoy my fuel-sticks.  
+Thee, Agni, with fuel, o Aṅgiras,  
+with clarified butter we magnify,  
+shine brightly, youngest one.
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+sit down as Hotṛ upon the strew.  
+As such, O Aṅgiras, with firesticks  
+and with ghee we magnify you;
 </details>
 
 <details><summary>Grassmann</summary>
@@ -1002,43 +1027,177 @@ Dich, Angiras, verherrlichen mit Brennholz und mit Butter wir, Erstrahle hell, o
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-sit down as Hotṛ upon the strew.  
-As such, O Aṅgiras, with firesticks  
-and with ghee we magnify you;
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 स᳓ नᳶ पृथु᳓श् श्रवा᳓य्यम् ॥2॥  
 अ᳓च्छा देव विवाससि ।  
-बृह᳓द् अग्ने सुवी᳓र्यम् ।  
+बृह᳓द् अग्ने सुवी᳓र्यम् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/016/12_sa_naH.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-<details><summary>Gemini 3.8 Flash</summary>
-
-glow greatly, O youngest one!  
-May he \[bring\] us broad, renowned \[wealth\].
-
-Toward \[us\], O god, you strive to win
+- देवता - अग्निः
+- ऋषिः - भरद्वाजो बार्हस्पत्यः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Thomson & Solcum</summary>
+
+स᳓ नः पृथु᳓ श्रवा᳓यियम्  
+अ᳓छा देव विवाससि  
+बृह᳓द् अग्ने सुवी᳓रियम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Archaic
+
+_________
+**Pāda-label**  
+genre M;; Oldenberg's gāyatrī-corpus, cf. Oldenberg (1888: 9f.).  
+genre M;; Oldenberg's gāyatrī-corpus, cf. Oldenberg (1888: 9f.).  
+genre M;; Oldenberg's gāyatrī-corpus, cf. Oldenberg (1888: 9f.).
+_________
+**Morph**  
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+pr̥thú ← pr̥thú- (nominal stem)  
+{case:ACC, gender:N, number:SG}
+
+sá ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+śravā́yyam ← śravā́yya- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+ácha ← ácha (invariable)  
+{}
+
+deva ← devá- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+vivāsasi ← √vanⁱ- (root)  
+{number:SG, person:2, mood:IND, tense:PRS, voice:ACT, mood:DES}
+
+agne ← agní- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+br̥hát ← br̥hánt- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+suvī́ryam ← suvī́rya- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+स नः॑ पृ॒थु श्र॒वाय्य॒मच्छा॑ देव विवाससि ।  
+बृ॒हद॑ग्ने सु॒वीर्य॑म् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 स न॑ᳶ पृ॒थुश्श्र॒वाय्य॑म् ॥2॥
 अच्छा॑ देव विवाससि ।  
-बृ॒हद॑ग्ने सु॒वीर्य॑म् ।  
+बृ॒हद॑ग्ने सु॒वीर्य॑म् ।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+<details><summary>पद-पाठः</summary>
 
-सः᳓ । नः । पृथुः᳓ । श्रवा᳓य्यम् । अ᳓च्छा । देव । विवाससि । बृह᳓त् । अग्ने । सु-वी᳓र्यम् ।
+सः । नः॒ । पृ॒थु । श्र॒वाय्य॑म् । अच्छ॑ । दे॒व॒ । वि॒वा॒स॒सि॒ ।  
+बृ॒हत् । अ॒ग्ने॒ । सु॒ऽवीर्य॑म् ॥
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *sa* ← *tad*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *pṛthu*
+- \[noun\], accusative, singular, neuter
+- “broad; wide; great; flat; pṛthu \[word\]; far.”
+
+_________
+
+- *śravāyyam* ← *śravāyya*
+- \[noun\], accusative, singular, neuter
+- “celebrated.”
+
+_________
+
+- *acchā*
+- \[adverb\]
+- “towards; accha \[prefix\].”
+
+_________
+
+- *deva*
+- \[noun\], vocative, singular, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *vivāsasi* ← *vivās* ← *√van*
+- \[verb\], singular, Present indikative
+- “invite; endeavor; try for.”
+
+_________
+
+- *bṛhad* ← *bṛhat*
+- \[noun\], accusative, singular, neuter
+- “large; great; loud; high; much(a); exalted; abundant; intensive;
+    strong; huge.”
+
+_________
+
+- *agne* ← *agni*
+- \[noun\], vocative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *suvīryam* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *suvīryam* ← *vīryam* ← *vīrya*
+- \[noun\], accusative, singular, neuter
+- “potency; vīrya; heroism; potency; strength; semen; power; deed;
+    active agent; efficacy; vīryapāramitā; gold; vigor; vīrya \[word\];
+    virility; manfulness; jewel; force.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+३    देव। सः- असौ त्वम्। नः- अस्मान्। पृथु- विस्तीर्णम्। श्रवाय्यम्- श्रुतिप्रसिद्धम्। बृहत्- महत्।  सुवीर्यम्। अच्छ- अभिलक्ष्य। विवाससि- अभिगमय॥१२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **देव** द्योतमानाग्ने **सः** पूर्वोक्तगुणस्त्वं **पृथु** विस्तीर्णं **श्रवाय्यं** श्रवणीयं प्रशस्यं **बृहत्** महत् **सुवीर्यं** शोभनवीर्योपेतं धनं **नः** अस्मान् **अच्छ** **विवाससि** अभिगमय । अत्र वाजसनेयकम् -- ‘ अच्छा देव विवाससीति तन्नो गमयेत्येवैतदाह ' (श. ब्रा. १. ४. १. २७ ) इति ॥
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1055,9 +1214,108 @@ Toward \[us\], O god, you strive to win
 > बृहद् अग्ने सुवीर्यम्’ (ब्रा. का. ३ प्र. ५ अ. २) 
 
 इति।  
-हे ऽग्ने देव स त्वं नो ऽस्मद्-अर्थं पृथु विस्तीर्णं श्रवाय्यं देवैः श्रोतुं योग्यम् इदं कर्माच्छाभिमुखीकृत्य बृहत्-सुवीर्यं च यथा भवति तथा विवाससि विभातं कुरु। प्रकाशयेत्य् अर्थः। बृहच्छब्देन ज्वालाधिक्यं विवक्षितम्। सुवीर्य-शब्देन हूयमानस्य हविषः सम्यग्-दहन-सामर्थ्यम् उच्यते।   
+हे ऽग्ने देव स त्वं नो ऽस्मद्-अर्थं पृथु विस्तीर्णं श्रवाय्यं देवैः श्रोतुं योग्यम् इदं कर्माच्छाभिमुखीकृत्य बृहत्-सुवीर्यं च यथा भवति तथा विवाससि विभातं कुरु। प्रकाशयेत्य् अर्थः। बृहच्छब्देन ज्वालाधिक्यं विवक्षितम्। सुवीर्य-शब्देन हूयमानस्य हविषः सम्यग्-दहन-सामर्थ्यम् उच्यते।
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Divine **Agni**, bestow upon us (wealth), excellent, great and (comprehending) worthy **male** descendants.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+**Suvīra** = **suvīrya**, male descendants
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+You seek to win for us here a broad, praiseworthy,  
+lofty mass of heroes, god Agni.
+</details>
+
+<details><summary>Griffith</summary>
+
+For us thou winnest, Agni, God, heroic strength exceeding great,  
+     Far-spreading and of high renown.
+</details>
+
+<details><summary>Geldner</summary>
+
+Du, o Gott Agni, erbittest für uns eine breite, ruhmgewinnende, hohe Meisterschar.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+glow greatly, O youngest one!  
+May he \[bring\] us broad, renowned \[wealth\].
+
+Toward \[us\], O god, you strive to win
+</details>
+
+<details><summary>Grassmann</summary>
+
+Drum schenk, o Gott, uns Heldenkraft, die weithin reicht, des Rühmens werth, O Agni, und erhaben ist.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Ты для нас стремишься получить,  
+О бог, широкое, достойное славы,  
+Высокое обилие прекрасных мужей, о Агни.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- भरद्वाजो बार्हस्पत्यः
+- साम्नीत्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर मनुष्यों को परस्पर कैसा वर्त्ताव करना चाहिये, इस विषय को कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (देव) विद्या के देनेवाले (अग्ने) अग्नि के समान कार्य्य के साधक ! जैसे अग्नि वैसे जिस कारण से आप (नः) हम लोगों के लिये (पृथु) विस्तारयुक्त (श्रवाय्यम्) सुनने योग्य (बृहत्) बड़े (सुवीर्य्यम्) श्रेष्ठ बलयुक्त (अच्छा) अच्छे प्रकार (विवाससि) सेवा करते हो, इससे (सः) वह आप सत्कार करने योग्य हो ॥१२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। जो जिसका उपकार करते हैं, वे उनके सत्कार करने योग्य होते हैं ॥१२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे देवोऽग्नेऽग्निरिव यतस्त्वं नः पृथु श्रवाय्यं बृहत्सुवीर्य्यमच्छा विवाससि तस्मात् स त्वं सत्कर्त्तव्योऽसि ॥१२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनर्मनुष्यैः परस्परं कथं वर्त्तितव्यमित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सः) (नः) अस्मभ्यम् (पृथु) विस्तीर्णम् (श्रवाय्यम्) श्रोतुमर्हम् (अच्छा) अत्र संहितायामिति दीर्घः। (देव) विद्यादातः (विवाससि) परिचरसि (बृहत्) (अग्ने) अग्निरिव कार्य्यसाधक (सुवीर्य्यम्) सुबलम् ॥१२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। ये यस्योपकारं कुर्वन्ति ते तस्य सत्कर्त्तव्या भवन्ति ॥१२॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जे ज्याच्यावर उपकार करतात ते सत्कार करण्यायोग्य असतात. ॥ १२ ॥
 </details>
 </details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1298,6 +1556,13 @@ He who should be magnified and adored, who is visible through the darkness, Agni
 Anzurufen, zu verehren, durch das Dunkel sichtbar, wird Agni, der Bulle entzündet.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+great, heroic power, O Agni.  
+Worthy of worship, to be reverenced, shining  
+through the darknesses, lovely to behold.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der preisenswerth, verehrungswerth, hin durch das Dunkel sichtbar ist, Agni, der Stier, wird hell entflammt.
@@ -1359,16 +1624,6 @@ Der preisenswerth, verehrungswerth, hin durch das Dunkel sichtbar ist, Agni, der
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-great, heroic power, O Agni.  
-Worthy of worship, to be reverenced, shining  
-through the darknesses, lovely to behold.
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1631,6 +1886,13 @@ Agni, the manly, is kindled, he who draws hither the gods like a horse. The (wor
 Der Bulle Agni wird entzündet, der wie ein Roß die Götter fährt. Ihn berufen sie mit den Opfergaben.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Agni, the bull, is kindled together;  
+the bull Agni is kindled,  
+like a horse that bears the gods;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Agni, der Stier, wird hell entflammt, gleich wie ein Ross, das Götter fährt, Ihn ehren wir mit Opfertrank.
@@ -1693,42 +1955,182 @@ Agni, der Stier, wird hell entflammt, gleich wie ein Ross, das Götter fährt, I
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Agni, the bull, is kindled together;  
-the bull Agni is kindled,  
-like a horse that bears the gods;
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 वृ᳓षणन् त्वा वयव्ँ᳓ वृ᳓षन् ।  
 वृ᳓षाणस् स᳓मिधीमहि ॥3॥  
-अ᳓ग्ने दी᳓द्यतम् बृह᳓त् ।  
+अ᳓ग्ने दी᳓द्यतम् बृह᳓त् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/027/15_vRShaNaM_tvA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-<details><summary>Gemini 3.8 Flash</summary>
-
-those possessing oblations praise him.  
-You, the bull, O bull,  
-we, bulls, would kindle.
+- देवता - अग्निः
+- ऋषिः - गाथिनो विश्वामित्रः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Thomson & Solcum</summary>
+
+वृ᳓षणं त्वा वयं᳓ वृषन्  
+वृ᳓षणः स᳓म् इधीमहि  
+अ᳓ग्ने दी᳓दियतम् बृह᳓त्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Strophic on metrical evidence alone
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+tvā ← tvám (pronoun)  
+{case:ACC, number:SG}
+
+vayám ← ahám (pronoun)  
+{case:NOM, gender:M, number:PL}
+
+vr̥ṣan ← vŕ̥ṣan- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+vŕ̥ṣaṇam ← vŕ̥ṣan- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+idhīmahi ← √idh- 1 (root)  
+{number:PL, person:1, mood:OPT, tense:AOR, voice:MED}
+
+sám ← sám (invariable)  
+{}
+
+vŕ̥ṣaṇaḥ ← vŕ̥ṣan- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+ágne ← agní- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+br̥hát ← br̥hánt- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+dī́dyatam ← √dī- 1 (root)  
+{case:ACC, gender:M, number:SG, tense:PRS, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+वृष॑णं त्वा व॒यं वृ॑ष॒न्वृष॑णः॒ समि॑धीमहि ।  
+अग्ने॒ दीद्य॑तं बृ॒हत् ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+वृष॑णं त्वा व॒यं वृ॑ष॒न्वृष॑णः॒ समि॑धीमहि।  
+अग्ने॒ दीद्य॑तं बृ॒हत् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 वृष॑णन्त्वा व॒यव्ँ वृष॑न् ।  
 वृषा॑ण॒स्समि॑धीमहि ॥3॥  
-अग्ने॒ दीद्य॑तम्बृ॒हत् ।  
+अग्ने॒ दीद्य॑तम्बृ॒हत् ।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+<details><summary>पद-पाठः</summary>
+
+वृष॑णम् । त्वा॒ । व॒यम् । वृ॒ष॒न् । वृष॑णः । सम् । इ॒धी॒म॒हि॒ ।  
+अग्ने॑ । दीद्य॑तम् । बृ॒हत् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+वृष॑णम्। त्वा॒। व॒यम्। वृ॒ष॒न्। वृष॑णः। सम्। इ॒धी॒म॒हि। अग्ने॑। दीद्य॑तम्। बृ॒हत्। १०२.३।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
 वृ᳓षणम् । त्वा । वय᳓म् । वृ᳓षन् । वृ᳓षाणः । स᳓म् । इधीमहि । अ᳓ग्ने । दी᳓द्यतम् । बृह᳓त् ।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *vṛṣaṇaṃ* ← *vṛṣaṇam* ← *vṛṣan*
+- \[noun\], accusative, singular, masculine
+- “bull; Indra; stallion; Vṛṣan; man.”
+
+_________
+
+- *tvā* ← *tvad*
+- \[noun\], accusative, singular
+- “you.”
+
+_________
+
+- *vayaṃ* ← *vayam* ← *mad*
+- \[noun\], nominative, plural
+- “I; mine.”
+
+_________
+
+- *vṛṣan*
+- \[noun\], vocative, singular, masculine
+- “bull; Indra; stallion; Vṛṣan; man.”
+
+_________
+
+- *vṛṣaṇaḥ* ← *vṛṣan*
+- \[noun\], nominative, plural, masculine
+- “bull; Indra; stallion; Vṛṣan; man.”
+
+_________
+
+- *sam*
+- \[adverb\]
+- “sam; together; together; saṃ.”
+
+_________
+
+- *idhīmahi* ← *indh*
+- \[verb\], plural, Present optative
+- “kindle; ignite; set ablaze.”
+
+_________
+
+- *agne* ← *agni*
+- \[noun\], vocative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *dīdyatam* ← *dīdī*
+- \[verb noun\], accusative, singular
+- “shine; glitter.”
+
+_________
+
+- *bṛhat*
+- \[noun\], accusative, singular, neuter
+- “large; great; loud; high; much(a); exalted; abundant; intensive;
+    strong; huge.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अग्ने। बृहत्- महान्तम्। दीद्यतम्- दीप्तम्। वृषणम्- वर्षकम्। त्वा- भवन्तम्। वृषन्वृषणः- वर्षका  वयम्। समिधीमहि- सम्यगुद्दीपयामः॥१५॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**वृषन्** कामानां वर्षितर्हे **अग्ने** **वृषणः** वृषाण: घृताज्याहुतीनां सेक्तारः **वयं** **वृषणम्** आहुतिद्वारा उदकस्य सेक्तारम् । तथा च स्मृतिः- अग्नौ प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठते । आदित्याज्जायते वृष्टिर्वृष्टेरन्नं ततः प्रजाः ' (मनु. ३. ७६)इति । **दीद्यतं** दीप्यमानं **बृहत्** अत एव महान्तं **त्वा** **त्वाम्** अग्निं 'समिधीमहि सम्यग्दीपयामः ॥ इधीमहि । ञिइन्धी दीप्तौ ' इत्यस्य प्रार्थने लिङि नकारलोपश्छान्दसः । निघातः । दीद्यतम् । दीदेतिः दीप्तिकर्मा । तस्य शतरि रूपम् ।' अभ्यस्तानामादिः' इत्याद्युदात्तत्वम् ॥ ॥ ३० ॥
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1745,37 +2147,300 @@ we, bulls, would kindle.
 > अग्ने दीद्यतं बृहत्’ (ब्रा. का. ३ प्र. ५ अ. २) 
 
 इति।  
-हे वृषन् कामानां वर्षकाग्ने वृषणं कामानां वर्षितारं त्वां वृषाणो वयम् आहुति-वृष्टिं कुर्वन्तो वयं समिधीमहि सम्यक् प्रकाशयामः। कीदृशं त्वां, बृहद् दीद्यतं प्रौढ-ज्वालं यथा भवति तथा दीप्यमानम्। 
+हे वृषन् कामानां वर्षकाग्ने वृषणं कामानां वर्षितारं त्वां वृषाणो वयम् आहुति-वृष्टिं कुर्वन्तो वयं समिधीमहि सम्यक् प्रकाशयामः। कीदृशं त्वां, बृहद् दीद्यतं प्रौढ-ज्वालं यथा भवति तथा दीप्यमानम्।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अग्निः
+- विश्वामित्रः
+- गायत्री
+- सूक्त-१०२
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमेश्वर के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वृषन्) हे बलवान् (अग्ने) अग्नि ! [प्रकाशस्वरूप परमेश्वर] (वृषणः) बलवान् होते हुए (वयम्) हम (वृषणम्) बलवान् (बृहत्) बहुत (दीद्यतम्) प्रकाशमान (त्वा) तुझको (सम्) भले प्रकार (इधीमहि) प्रकाशित करें ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य सर्वशक्तिमान् परमात्मा के अनेक उपकारों से बलवान् होकर उसके उत्तम गुणों को खोजते रहें ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(वृषणम्) बलवन्तम् (त्वा) (वयम्) (वृषन्) बलवन् (वृषणः) बलवन्तः सन्तः (सम्) सम्यक् (इधीमहि) प्रकाशयेम (अग्ने) प्रकाशस्वरूप परमेश्वर (दीद्यतम्) दीदयतिर्ज्वलतिकर्मा-निघ० १।१६, शतृ। दीप्यमानम् (बृहत्) बहुप्रकारेण ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Showerer (of benefits) we profusely offering (oblations) kindle you mighty and resplendent **Agni**, who is the sender of showers.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+The sender of showers: **Manu** III.76: (on the property of Agni), the offering that is sacrificed with fire proceeds entirely to the sun, from the sun genitive rated rain, and from rain food; from thence mankind
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+As bulls ourselves, o bull, may we kindle you, the bull,  
+shining aloft, o Agni.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thee will we kindle as a bull, we who are Bulls ourselves, O Bull.  
+     Thee, Agni, shining mightily.
+</details>
+
+<details><summary>Oldenberg</summary>
+
+We the manly ones will kindle thee the manly (god), O manly Agni who shinest mightily.
+</details>
+
+<details><summary>Geldner</summary>
+
+Dich, den Bullen, wollen wir Bullen, o Bulle, entflammen, den hoch aufleuchtenden, o Agni.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+those possessing oblations praise him.  
+You, the bull, O bull,  
+we, bulls, would kindle.
+</details>
+
+<details><summary>Grassmann</summary>
+
+O Stier, dich wollen wir, den Stier, entflammen, die wir Stiere sind, O Agni, dich, der hell erstrahlt.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Тебя, быка, мы, быки,  
+О бык, хотим зажечь,  
+О Агни, (тебя) сверкающего высоко!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- विश्वामित्रः
+- निचृद्गायत्री
+- षड्जः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर पढ़ने-पढ़ाने के विषय को अगले मन्त्र में कहा है।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (वृषन्) बलयुक्त (अग्ने) अग्नि के सदृश प्रकाशकर्त्ता जन ! जैसे आप (बृहत्) बड़े (दीद्यतम्) प्रकाशकर्त्ता विज्ञान को प्रकाशित करते हैं वैसे ही (वयम्) हम लोग (वृषणम्) सुखवृष्टिकारक (त्वा) आप और अन्य जनों को (वृषणः) बलयुक्त (सम्) उत्तम प्रकार (इधीमहि) प्रकाशित करें ॥१५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे पढ़ाने और पढ़नेवाले पुरुषो ! आप लोगों को चाहिये कि विरोध को त्याग और प्रीति को उत्पन्न करके परस्पर की वृद्धि करो, जिससे विद्या आदि उत्तम गुणों के प्रकाश से सम्पूर्ण मनुष्य बलयुक्त और न्यायकारी होवें ॥१५॥ इस सूक्त में अग्नि और विद्वानों के गुणों का वर्णन होने से इस सूक्त में कहे अर्थ की पूर्व सूक्तार्थ के साथ सङ्गति जाननी चाहिये ॥ यह सत्ताईसवाँ सूक्त और तीसवाँ वर्ग समाप्त हुआ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे वृषन्नग्ने यथा त्वं बृहद्दीद्यतं प्रकाशयसि तथैव वयं वृषणं त्वाऽन्यान् वृषणश्च समिधीमहि ॥१५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनरध्ययनाऽध्यापनविषयमाह।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वृषणम्) सुखवर्षयितारम् (त्वा) त्वाम् (वयम्) (वृषन्) बलिष्ठ (वृषणः) बलिष्ठान् (सम्) सम्यक् (इधीमहि) प्रकाशयेम (अग्ने) वह्निवत्प्रकाशक (दीद्यतम्) प्रकाशकं विज्ञानम् (बृहत्) महत् ॥१५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे अध्यापकाऽध्येतारो भवद्भिर्विरोधं विहाय प्रीतिं जनयित्वा परस्परेषामुन्नतिर्विधेया यतो विद्यादिसद्गुणप्रकाशेन सर्वे मनुष्या बलिष्ठा न्यायकारिणश्च स्युरिति ॥१५॥ अत्र वह्निविद्वद्गुणावर्णनादेतदर्थस्य पूर्वसूक्तार्थेन सह सङ्गतिर्वेद्या ॥१५॥ इति सप्तविंशतितमं सूक्तं त्रिंशो वर्गश्च समाप्तः ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे अध्यापक व विद्यार्थ्यांनो! तुम्ही विरोध सोडून द्या व प्रेम उत्पन्न करून परस्पर वृद्धी करा. ज्यामुळे विद्या इत्यादी सद्गुणांच्या प्रकाशाने संपूर्ण माणसे बलवान व न्यायी व्हावीत. ॥ १५ ॥
 </details>
 </details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 अग्नि᳓न् दूतव्ँ᳓ वृणीमहे ।  
 हो᳓तारव्ँ विश्व᳓वेदसम् ।  
-अस्य᳓ यज्ञ᳓स्य सुक्र᳓तुम् ।  
+अस्य᳓ यज्ञ᳓स्य सुक्र᳓तुम् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/012/01_agniM_dUtaM.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-<details><summary>Gemini 3.8 Flash</summary>
-
-O Agni, shining greatly!  
-Agni the messenger we choose,  
-the Hotṛ who knows all,  
-the one of good wisdom for this sacrifice.
+- देवता - अग्निः
+- ऋषिः - मेधातिथिः काण्वः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Thomson & Solcum</summary>
+
+अग्निं᳓ दूतं᳓ वृणीमहे  
+हो᳓तारं विश्व᳓वेदसम्  
+अस्य᳓ यज्ञ᳓स्य सुक्र᳓तुम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Normal
+
+_________
+**Pāda-label**  
+genre M;; Oldenberg's gāyatrī-corpus, cf. Oldenberg (1888: 9f.).  
+genre M;; Oldenberg's gāyatrī-corpus, cf. Oldenberg (1888: 9f.).  
+genre M;; Oldenberg's gāyatrī-corpus, cf. Oldenberg (1888: 9f.).
+_________
+**Morph**  
+agním ← agní- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+dūtám ← dūtá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+vr̥ṇīmahe ← √vr̥- ~ vr̥̄- (root)  
+{number:PL, person:1, mood:IND, tense:PRS, voice:MED}
+
+hótāram ← hótar- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+viśvávedasam ← viśvávedas- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+asyá ← ayám (pronoun)  
+{case:GEN, gender:M, number:SG}
+
+sukrátum ← sukrátu- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+yajñásya ← yajñá- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अ॒ग्निं दू॒तं वृ॑णीमहे॒ होता॑रं वि॒श्ववे॑दसम् ।  
+अ॒स्य य॒ज्ञस्य॑ सु॒क्रतु॑म् ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+अ॒ग्निं दू॒तं वृ॑णीमहे॒ होता॑रं वि॒श्ववे॑दसम्।  
+अ॒स्य य॒ज्ञस्य॑ सु॒क्रतु॑म् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 अ॒ग्निन्दू॒तव्ँ वृ॑णीमहे ।  
 होता॑रव्ँ वि॒श्ववे॑दसम् ।  
-अ॒स्य य॒ज्ञस्य॑ सु॒क्रतु॑म् ।  
+अ॒स्य य॒ज्ञस्य॑ सु॒क्रतु॑म् ।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+<details><summary>पद-पाठः</summary>
 
-अग्नि᳓म् । दूत᳓म् । वृणीमहे । हो᳓तारम् । विश्व᳓-वेदसम् । अस्य᳓ । यज्ञ᳓स्य । सु-क्र᳓तुम् ।
+अ॒ग्निम् । दू॒तम् । वृ॒णी॒म॒हे॒ । होता॑रम् । वि॒श्वऽवे॑दसम् ।  
+अ॒स्य । य॒ज्ञस्य॑ । सु॒ऽक्रतु॑म् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+अ॒ग्निम्। दू॒तम्। वृणी॒म॒हे॒। होता॑रम्। वि॒श्वऽवे॑दसम्। अ॒स्य। य॒ज्ञस्य॑। सु॒क्रतु॑म्। १०१.१।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *agniṃ* ← *agnim* ← *agni*
+- \[noun\], accusative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *dūtaṃ* ← *dūtam* ← *dūta*
+- \[noun\], accusative, singular, masculine
+- “messenger; emissary; dūta \[word\].”
+
+_________
+
+- *vṛṇīmahe* ← *vṛ*
+- \[verb\], plural, Present indikative
+- “choose; ask.”
+
+_________
+
+- *hotāraṃ* ← *hotāram* ← *hotṛ*
+- \[noun\], accusative, singular, masculine
+- “Hotṛ.”
+
+_________
+
+- *viśvavedasam* ← *viśva*
+- \[noun\]
+- “all(a); whole; complete; each(a); viśva \[word\]; completely;
+    wholly.”
+
+_________
+
+- *viśvavedasam* ← *vedasam* ← *vedas*
+- \[noun\], accusative, singular, masculine
+- “knowledge.”
+
+_________
+
+- *asya* ← *idam*
+- \[noun\], genitive, singular, masculine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *yajñasya* ← *yajña*
+- \[noun\], genitive, singular, masculine
+- “yajña; religious ceremony; Vishnu; yajña \[word\]; Yajña; Shiva.”
+
+_________
+
+- *sukratum* ← *sukratu*
+- \[noun\], accusative, singular, masculine
+- “wise.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अस्य- एतस्य। यज्ञस्य- देवपूजायाः सङ्गतिकरणस्य दानस्य वा। सुक्रतुम्- आधारभूतं  सर्वभूतहितरतिभूतसङ्कल्पम्। होतारम्- देवानां द्योतनशक्तीनामाह्वातारम्। विश्ववेदसम्- सर्वज्ञम्।  अग्निम्। दूतम्- अस्मच्चित्तान्तर्गतचिदाकाशस्थद्योतनशक्तीनामाह्वानार्थमाविष्कारार्थं  दूतभूतमाचार्यम्। आचार्यो हि अस्मच्चित्तान्तर्गतचिदाकाशस्थद्योतनशक्तीनां ख्यापयिता। वृणीमहे-  वरयामः॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+अग्नेर्दूतत्वम् एतन्मन्त्रव्याख्याने तैत्तिरीयब्राह्मणे समाम्नायते- अग्निर्देवानां दूत आसीदुशनाः काव्योऽसुराणाम् ' ( तै. सं. २. ५. ८. ५) इति । तादृशं देवदूतम् **अग्निम्** अस्मिन् कर्मणि **वृणीमहे** संभजामः । कीदृशम् । **होतारं** देवानामाह्वातारं **विश्ववेदसं** सर्वधनोपेतम् **अस्य** प्रवर्तमानस्य **यज्ञस्य** निष्पादकत्वेन **सुक्रतुं** शोभनकर्माणं शोभनप्रज्ञं वा । ' मघम्' इत्यादिष्वष्टाविंशतिसंख्याकेषु धननामसु वेदस् शब्दः (नि. २. १०. ४) पठितः । होतारम् । ह्वेञ् स्पर्धायां शब्दे च'। ताच्छील्यादिषु तृन् । 'बहुलं छन्दसि ' ( पा. सू. ६. १. ३४ ) इति संप्रसारणे परपूर्वत्वे गुणः । नित्त्वादाद्युदात्तः। विश्ववेदसम्। ‘बहुव्रीहौ विश्वं संज्ञायाम् ' ( पा. सू. ६. २. १०६ ) इति पूर्वपदान्तोदात्तत्वम् । अस्य । ‘ ऊडिदम् ' ( पा. सू. ६. १. १७१ ) इत्यादिना विभक्तेरुदात्तत्वम् । सुक्रतुम् । ‘क्रत्वादयश्च' (पा. सू. ६. २. ११८) इत्याद्युदात्तत्वम् ॥
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1792,9 +2457,162 @@ the one of good wisdom for this sacrifice.
 > अस्य यज्ञस्य सुक्रतुम्” (ब्रा. का. ३ प्र. ५ अ. २) 
 
 इति।  
-इमम् अग्निं वयं वृणीमहे प्रार्थयामहे। कीदृशं, दूतं देवान् प्रति प्रेषणार्हं, होतारम् आह्वातारं, विश्ववेदसं विश्वान् सर्वान् देवान् वेत्तीति विश्ववेदास् तादृशम्। अस्य यज्ञस्य संबन्धिनं सुक्रतुं शोभन-कर्माणम्। 
+इमम् अग्निं वयं वृणीमहे प्रार्थयामहे। कीदृशं, दूतं देवान् प्रति प्रेषणार्हं, होतारम् आह्वातारं, विश्ववेदसं विश्वान् सर्वान् देवान् वेत्तीति विश्ववेदास् तादृशम्। अस्य यज्ञस्य संबन्धिनं सुक्रतुं शोभन-कर्माणम्।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अग्निः
+- मेध्यातिथिः
+- गायत्री
+- सूक्त-१०१
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+भौतिक अग्नि के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (दूतम्) पदार्थों के पहुँचानेवाले वा तपानेवाले, (होतारम्) वेग आदि देनेवाले, (विश्ववेदसम्) सब धनों के प्राप्त करानेवाले, (अस्य) इस [प्रसिद्ध] (यज्ञस्य) यज्ञ [संयोग-वियोग व्यवहार] के (सुक्रतुम्) सुधारनेवाले (अग्निम्) अग्नि [आग, बिजुली, सूर्य] को (वृणीमहे) हम स्वीकार करते हैं ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्यों को चाहिये कि कला यन्त्र, यान, विमान आदि में वेग से चलाने के लिये और शरीरों में भोजन आदि द्वारा बल बढ़ाने लिये बिजुली आदि अग्नि को काम में लावें ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   यह तृच ऋग्वेद में है-१।१२।१-३, सामवेद उ० २।१। तृच ६ तथा म० १ साम० पू० १।१।३ ॥  १−(अग्निम्) विद्युत्सूर्यपार्थिवाग्निरूपम् (दूतम्) पदार्थानां प्रापकं तापकं वा (वृणीमहे) स्वीकुर्मः (होतारम्) वेगादिदातारम् (विश्ववेदसम्) सर्वधनप्रापकम् (अस्य) प्रसिद्धस्य (यज्ञस्य) संयोगवियोगव्यवहारस्य (सुक्रतुम्) शोभनकर्तारम् ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“We select **Agni**, the messenger of the gods, their invoker, the possessor of all riches, the perfecter of this rite.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Uṣanas, son of **Kavi**, is the messenger of the **asuras**: agnir devānām **dūta** āsīd; uṣanāḥ **kāvya** asurāṇām (**Taittirīya** **Saṃhitā** 2.5.8.5)
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Agni we choose as messenger, the Hotar affording all possessions, very effective for this sacrifice.104 I.13
+</details>
+
+<details><summary>Griffith</summary>
+
+अ॒ग्निं दू॒तं वृ॑णीमहे॒ होता॑रं वि॒श्ववे॑दसम् ।  
+अ॒स्य य॒ज्ञस्य॑ सु॒क्रतु॑म् ॥
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+We choose Agni as messenger, as hotṛ, knowing all,  
+of this sacrifice well-resolving.
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+Agni the messenger we choose, the Hotṛ of all knowledge,  
+of good wisdom for this sacrifice.
+</details>
+
+<details><summary>Oldenberg</summary>
+
+We choose Agni as our messenger, the all-possessor, as the Hotri of this sacrifice, the highly wise.
+</details>
+
+<details><summary>Geldner</summary>
+
+Agni erküren wir zum Boten, zum Hotri dieses Opfer, den Allwissenden, den Klugsinnigen.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Agni we choose, the messenger, the herald, master of all wealth,. Well skilled in this our sacrifice.
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+O Agni, shining greatly!  
+Agni the messenger we choose,  
+the Hotṛ who knows all,  
+the one of good wisdom for this sacrifice.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Agni ersehn als Boten wir, als Priester ihn, der alles weiss, Der dieses Opfer schön vollbringt.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Агни мы выбираем вестником,  
+Хотаром этой жертвы,  
+Всезнающего, очень умного.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- मेधातिथिः काण्वः
+- गायत्री
+- षड्जः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अब बारहवें सूक्त के प्रथम मन्त्र में भौतिक अग्नि के गुणों का उपदेश किया है-
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  क्रिया करने की इच्छा करनेवाले हम मनुष्य लोग (अस्य) प्रत्यक्ष सिद्ध करने योग्य (यज्ञस्य) शिल्पविद्यारूप यज्ञ के (सुक्रतुम्) जिससे उत्तम-उत्तम क्रिया सिद्ध होती हैं, तथा (विश्ववेदसम्) जिससे कारीगरों को सब शिल्प आदि साधनों का लाभ होता है, (होतारम्) यानों में वेग आदि को देने (दूतम्) पदार्थों को एक देश से दूसरे देश को प्राप्त करने (अग्निम्) सब पदार्थों को अपने तेज से छिन्न-भिन्न करनेवाले भौतिक अग्नि को (वृणीमहे) स्वीकार करते हैं॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  ईश्वर सब मनुष्यों को आज्ञा देता है कि-यह प्रत्यक्ष वा अप्रत्यक्ष से विद्वानों ने जिसके गुण प्रसिद्ध किये हैं, तथा पदार्थों को ऊपर नीचे पहुँचाने से दूत स्वभाव तथा शिल्पविद्या से जो कलायन्त्र बनते हैं, उनके चलाने में हेतु और विमान आदि यानों में वेग आदि क्रियाओं का देनेवाला भौतिक अग्नि अच्छी प्रकार विद्या से सब सज्जनों के उपकार के लिये निरन्तर ग्रहण करना चाहिये, जिससे सब उत्तम-उत्तम सुख हों॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  वयं क्रियाचिकीर्षवो मनुष्या अस्य यज्ञस्य सुक्रतुं विश्ववेदसं होतारं दूतमग्निं वृणीमहे॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+तत्रादौ भौतिकगुणा उपदिश्यन्ते।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अग्निम्) सर्वपदार्थच्छेदकम् (दूतम्) यो दावयति देशान्तरं पदार्थान् गमयत्युपतापयति वा तम्। अत्र दुतनिभ्यां दीर्घश्च। (उणा०३.८८) इति क्तः प्रत्ययो दीर्घश्च। (वृणीमहे) स्वीकुर्महे (होतारम्) यानेषु वेगादिगुणदातारम् (विश्ववेदसम्) शिल्पिनो विश्वानि सर्वाणि शिल्पादिसाधनानि विन्दन्ति यस्मात्तम् (अस्य) प्रत्यक्षेण साध्यस्य (यज्ञस्य) शिल्पविद्यामयस्य (सुक्रतुम्) सुष्ठु शोभनाः क्रतवः प्रज्ञाः क्रिया वा भवन्ति यस्मात्तम्॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  ईश्वर आज्ञापयति-मनुष्यैरयं प्रत्यक्षाप्रत्यक्षेण प्रसिद्धाप्रसिद्धगुणद्रव्याणामुपर्य्यधो गमकत्वेन दूतस्वभावः शिल्पविद्यासम्भावितकलायन्त्राणां प्रेरणहेतुर्यानेषु वेगादिक्रियानिमित्तमग्निः सम्यग् विद्यया सर्वोपकाराय संग्राह्यो यतः सर्वाण्युत्तमानि सुखानि सम्भवेयुरिति॥१॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - विषयः</summary>
+
+या बाराव्या सूक्ताच्या अर्थाची अग्नी शब्दाच्या अर्थाच्या योगाने अकराव्या सूक्ताच्या अर्थाबरोबर संगती जाणली पाहिजे.
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  ईश्वर सर्व माणसांना आज्ञा देतो की, प्रत्यक्ष किंवा अप्रत्यक्षपणे विद्वानांनी ज्याचे गुण प्रकट केलेले आहेत व पदार्थांना वर-खाली पोहोचविण्याचा ज्याचा दूताप्रमाणे स्वभाव आहे, तसेच शिल्पविद्येने जी कलायंत्रे बनतात ती चालविण्यासाठी व विमान इत्यादी यानाचा वेग इत्यादी क्रियांचा निमित्त असणारा भौतिक अग्नी सज्जनांच्या उपकारासाठी सम्यक विद्येने निरंतर ग्रहण केला पाहिजे. ज्यामुळे सर्वांना उत्तम उत्तम सुख मिळेल. ॥ १ ॥
 </details>
 </details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1989,6 +2807,13 @@ Agni, inflamed at the sacrifice, the purifier who should be magnified, whose hai
 Bei der Opferhandlung entzündet ist der lautere Agni mit den Flammenhaaren anzurufen - an ihn wenden wir uns.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Being kindled at the sacrificial rite,  
+Agni, the purifier, worthy of worship,  
+with hair of flame, him we beseech.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der helle Agni wird entflammt, beim Opferfest des Preises werth, Den flammenhaar'gen flehn wir an.
@@ -2050,16 +2875,6 @@ Der helle Agni wird entflammt, beim Opferfest des Preises werth, Den flammenhaar
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Being kindled at the sacrificial rite,  
-Agni, the purifier, worthy of worship,  
-with hair of flame, him we beseech.
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2278,6 +3093,13 @@ Being kindled, Agni into whom offerings are poured, sacrifice to the gods, best 
 Entflammt, o Agni, mit Schmalz begossen sollst du die Götter verehren, du Wohlopfernder, denn du bist der Opferfahrer.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Kindled, O Agni, invoked with oblation,  
+sacrifice to the gods, O you of noble rite;  
+for you are the bearer of oblations.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Entflammt, o Agni, opferreich, die Götter ehr beopferter; Du bist's ja, der die Opfer fährt.
@@ -2339,16 +3161,6 @@ Entflammt, o Agni, opferreich, die Götter ehr beopferter; Du bist's ja, der die
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Kindled, O Agni, invoked with oblation,  
-sacrifice to the gods, O you of noble rite;  
-for you are the bearer of oblations.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2558,6 +3370,13 @@ Sacrifice into (Agni); exalt Agni, while the sacrifice is going on. Choose him f
 Opfert ihm, ehret Agni, wenn das Opfer vor sich geht; erwählet ihn zum Opferfahrer!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Offer oblation, pay worship  
+to Agni as the sacrificial rite proceeds;  
+choose the bearer of oblations.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Begiesst den Agni und beschenkt bei vorgeschrittner Feier ihn, Zum Opferfahrer wählt ihn euch.
@@ -2619,16 +3438,6 @@ Begiesst den Agni und beschenkt bei vorgeschrittner Feier ihn, Zum Opferfahrer w
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Offer oblation, pay worship  
-to Agni as the sacrificial rite proceeds;  
-choose the bearer of oblations.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2908,6 +3717,44 @@ _________
 इति तैत्तिरीये ब्राह्मणे तृतीये पशुहौत्रे प्रथमोऽनुवाकः ॥
 </details>
 
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+पाठस्तु—  
+त्वं वरुण उत मित्रो अ॑ग्ने । त्वां वर्धन्ति मति-भिर् वसि॑ष्ठाः । त्वे वसुं सुषणनानि सन्तु । यूयं पात स्वस्तिभिः सदा नः (३) – इति ॥  
+सुवीरं दुवः स्वहुतो ऽष्टौ च॑ ॥  
+त्वम् अनिष्टनिवारकत्वाद्वरुणो ऽसि ।  
+उतापि चेष्ट-प्रापकत्वान्मित्रो ऽसि ।  
+वसिष्ठा वसिष्ठ-गोत्रोत्पन्नाः पुरुषा मतिभिर् मननीयाभिः स्तुतिभिस् त्वां पोषयन्ति ।  
+सुषणनानि सुष्ठु दान-योग्यानि वसूनि धनानि त्वे त्वयि सन्तु ।  
+यूयं सपरिवाराः स्वस्तिभिः क्षेमैर् नो ऽस्मान् सदा पात ।  
+अत्र विनियोग-संग्रहः—  
+हौत्रे तु पाशुके ऽञ्जन्ति यूपस्याभ्यञ्जने वदेत् ।  
+उच्छ्रेति पञ्चच्छ्रयणे परिव्याने युवास्-विति ॥  
+पृथु धाय्ये उभे त्वं च परिधानीयका भवेत् ॥ १ ॥  
+यूपस्योच्छ्रयणे करणभूत एष मन्त्रो ऽध्वर्युणा पठ्यते—  
+" उद् दिवः स्तभान्तरिक्षं पृण पृथिवीम् उपरेण दृह " – इति ।  
+उच्छ्रीयमाणाय यूपाय प्रेषितेन होत्रा ऽयं मन्त्रः पठ्यते—  
+" उच्छ्रयस्व वनस्पते । वर्ष्मन् पृथिव्या अधि " – इति ।  
+अनयोर्मन्त्रयोर् यूपोच्छ्रयण-स्मारणम् एकमेव कार्यम् ।  
+तस्माद् विकल्प इति चेत् ।  
+मैवम् ।  
+करणमन्त्र उच्छ्रयणं करोमीत्येवं स्मारयति ।  
+हौत्रस्तु क्रियमाणम् उच्छ्रयणम् अनुवदन्-अध्वर्योर् यूपोच्छ्रयणं कर्तव्यम् इत्येवंविधां स्मृतिं जनयति ।  
+तत्र स्मार्यस्योच्छ्रयणस्यैकत्वे ऽपि कर्तव्यम् इत्यस्य करोमीत्यस्य च स्मृति-प्रकारस्यान्यत्वात् कार्यैक्याभावेन समुच्चयः ।  
+तत्रैवान्यच् चिन्तितम्—  
+उच्छ्रयस्व समिद्धस्येत्यादीनां किं विकल्पनम् ।  
+समुच्चयो वा कार्यैक्याद् आद्यो ऽनुस्यूतये ऽन्तिमः ॥  
+" उच्छ्रयस्व " इत्यृग् एका ।  
+" समिद्धस्य श्रयमाणः " इति द्वितीया ।  
+" ऊर्ध्व ऊ षु णः " इति तृतीया ।  
+" ऊर्ध्वो नः पाहि " इति चतुर्थी ।  
+ता एताः क्रियमाणम् अनुवदन्त्यो होत्रा पठ्यन्ते ।  
+तासां यूपोच्छ्रयण-कर्तव्यता-स्मारणस्य कार्यस्यैकत्वाद् विकल्प इति चेत् ।  
+मैवम् ।  
+प्रथमं मन्त्रेणोत्पन्नायाः स्मृतेर् उत्तरोत्तरम् अनुस्यूतेः पृथक्-प्रयोजनत्वात् ।  
+तस्मात् समुच्चयः ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -2931,6 +3778,22 @@ O Agni, thou art Varuna and Mitra: Vasisthas with their holy hymns exalt thee.
 <details><summary>Geldner</summary>
 
 Du, Agni, bist Varuna und Mitra; dich stärken die Vasistha´s mit Gebeten. Bei dir sollen Schätze leicht zu gewinnen sein. - Behütet ihr uns immerdar mit eurem Segen!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+You are Varuṇa and Mitra, O Agni;  
+the Vasiṣṭhas magnify you with prayers.  
+In you let there be treasures easily gained;  
+do you \[gods\] always protect us with blessings!
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+You are Varuṇa and Mitra, O Agni;  
+the Vasiṣṭhas magnify you with their thoughts;  
+in you let there be goods easily won;  
+protect us always with your blessings.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -2995,16 +3858,5 @@ Tы – Варуна, а также Митра, о Агни.
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-You are Varuṇa and Mitra, O Agni;  
-the Vasiṣṭhas magnify you with prayers.  
-In you let there be treasures easily gained;  
-do you \[gods\] always protect us with blessings!
-</details>
-</details>
 </details>
 </div>

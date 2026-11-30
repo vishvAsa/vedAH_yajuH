@@ -961,24 +961,82 @@ of a thousandfold strength [2] art thou; do thou inspirit me.
 </details>
 </div>
 
-<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/09_svayamAtRNNAdyupadhAnam/15_madhu_vAtA_RtAyate.md">
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/090/06_madhu_vAtA.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Keith</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-To the pious the winds pour honey,  
-The streams honey;  
-Be sweet to us the plants.
+- देवता - विश्वेदेवाः
+- ऋषिः - गोतमो राहूगणः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>Thomson & Solcum</summary>
 
-clothing yourself in loose earth, to the world of good deeds!
+म᳓धु वा᳓ता ऋतायते᳓  
+म᳓धु क्षरन्ति सि᳓न्धवः  
+मा᳓ध्वीर् नः सन्तु ओ᳓षधीः
 </details>
 
-<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+<details><summary>Vedaweb annotation</summary>
 
-Sweetly the winds blow for him who lives by truth, sweetly flow the rivers;  
-sweet to us be the plants!
+_________
+**Strata**  
+Normal on metrical evidence alone
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+mádhu ← mádhu- (nominal stem)  
+{case:ACC, gender:N, number:SG}
+
+r̥tāyaté ← √r̥tāy- (root)  
+{case:DAT, gender:M, number:SG, tense:PRS, voice:ACT}
+
+vā́tāḥ ← vā́ta- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+kṣaranti ← √kṣar- (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:ACT}
+
+mádhu ← mádhu- (nominal stem)  
+{case:ACC, gender:N, number:SG}
+
+síndhavaḥ ← síndhu- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+mā́dhvīḥ ← mā́dhvī- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+óṣadhīḥ ← óṣadhī- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+santu ← √as- 1 (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+मधु॒ वाता॑ ऋताय॒ते मधु॑ क्षरन्ति॒ सिन्ध॑वः ।  
+माध्वी॑र्नः स॒न्त्वोष॑धीः ॥
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+मधु॒ वाता॑ऽ ऋताय॒ते मधु॑ क्षरन्ति॒ सिन्ध॑वः।  
+माध्वी॑र्नः स॒न्त्वोष॑धीः ॥२७ ॥
+</details>
+
+<details><summary>मूलम् - काण्वम्</summary>
+
+मधु॒ वाता॑ ऋ॒ताय॒ते मधु॑ क्षरन्ति॒ सिन्ध॑वः ।  
+माध्वी॑र्नः स॒न्त्वोष॑धीः ॥१॥ २९
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -994,18 +1052,40 @@ sweet to us be the plants!
 माद्ध्वी॑र् नस् स॒न्त्व् ओष॑धीः ॥
 </details>
 
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+म᳓धु वा᳓ता ऋतायते᳓ म᳓धु क्षरन्ति सि᳓न्धवः  
+मा᳓ध्वीर् नः सन्त्व् ओ᳓षधीः
+</details>
+
 <details><summary>पद-पाठः</summary>
+
+मधु॑ । वाताः॑ । ऋ॒त॒ऽय॒ते । मधु॑ । क्ष॒र॒न्ति॒ । सिन्ध॑वः ।  
+माध्वीः॑ । नः॒ । स॒न्तु॒ । ओष॑धीः ॥
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+मधु॑। वाताः॑। ऋ॒ता॒य॒ते। ऋ॒त॒य॒त इत्यृ॑तऽय॒ते। मधु॑। क्ष॒र॒न्ति॒। सिन्ध॑वः। माध्वीः॑। नः॒। स॒न्तु॒। ओष॑धीः। २७।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+मधु॑। वाताः॑। ऋ॒तय॒ते। ऋ॒तय॒त। इत्य॑त॒ऽय॒ते। मधु॑। क्ष॒र॒न्ति॒ि। माध्वीः॑। नः॒। स॒न्तु॒। ओष॑धीः। १।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 मधु॑ । वाताः॑ । ऋ॒ता॒य॒त इत्यृ॑त-य॒ते । मधु॑ । क्ष॒र॒न्ति॒ । सिन्ध॑वः ॥ माध्वीः॑ । नः॒ । स॒न्तु॒ । ओष॑धीः ॥
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS-4.2.9.15)
+(Non-differing pada-s from the almost identical VS-M-13.27)
 
 - म᳓धु
 - वा᳓ताः
-- ऋतायते᳓ (*TS*-2, *TB*-1, *VS-M*-1)
+- ऋतायते᳓
 - म᳓धु
 - क्षरन्ति
 - सि᳓न्धवः
@@ -1013,6 +1093,126 @@ sweet to us be the plants!
 - नः
 - सन्तु
 - ओ᳓षधीः
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *madhu*
+- \[noun\], accusative, singular, neuter
+- “honey; alcohol; sweet; nectar; madhu \[word\].”
+
+_________
+
+- *vātā* ← *vātāḥ* ← *vāta*
+- \[noun\], nominative, plural, masculine
+- “vāta; wind; fart; Vayu; air; draft; vāta \[word\]; Vāta;
+    rheumatism; Marut.”
+
+_________
+
+- *ṛtāyate* ← *ṛtāy*
+- \[verb noun\], dative, singular
+
+_________
+
+- *madhu*
+- \[noun\], accusative, singular, neuter
+- “honey; alcohol; sweet; nectar; madhu \[word\].”
+
+_________
+
+- *kṣaranti* ← *kṣar*
+- \[verb\], plural, Present indikative
+- “run; melt.”
+
+_________
+
+- *sindhavaḥ* ← *sindhu*
+- \[noun\], nominative, plural, masculine
+- “river; Indus; sindhu \[word\].”
+
+_________
+
+- *mādhvīr* ← *mādhvīḥ* ← *mādhvī*
+- \[noun\], nominative, plural, feminine
+- “Mādhvī; sweet; mādhvī \[word\]; Hiptage benghalensis.”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *santv* ← *santu* ← *as*
+- \[verb\], plural, Present imperative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *oṣadhīḥ* ← *oṣadhī*
+- \[noun\], nominative, plural, feminine
+- “herb; plant; drug; herb.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+ऋतायते- सत्येच्छवे। वाताः- वायवः प्राणा वा। मधु- माधुर्यम्। क्षरन्ति- वर्षन्ति। सिन्धवः-  नद्यः चित्ताधारशक्तिधारा वा। मधु क्षरन्ति। ओषधीः- ओषध्यः चित्तपरिपाकधारिण्यो वृत्तयो वा।  ओषः पाकः आसु धीयते इति ओषधयः। नः- अस्माकम्। माध्वीः- मधुराः। सन्तु- भवन्तु॥६॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**ऋतायते** ऋतं यज्ञमात्मन इच्छते यजमानाय **वाताः** वायवः **मधु** माधुर्योपेतं कर्मफलं **क्षरन्ति** वर्षन्ति प्रयच्छन्तीत्यर्थः । तथा **सिन्धवः** स्यन्दनशीला नद्यः समुद्रा वा **मधु** माधुर्योपेतं स्वकीयं रसं क्षरन्ति । एवं **नः** अस्मभ्यम् **ओषधीः** फलपाकान्ता ओषधयस्ताश्च **माध्वीः** माधुर्योपेताः **सन्तु** भवन्तु ॥ मधु । अस्मादुत्तरस्य मत्वर्थीयस्य: लुगकारेकाररेफाश्च वक्तव्याः । ( पा. सू. ४, ४. १२८. २ ) इति लुक् । ऋतायते । ऋतमात्मन इच्छति । 'सुप आत्मनः क्यच् । न च्छन्दस्यपुत्रस्य' इति ईत्वदीर्घयोर्निषेधः । अन्येषामपि संहितायां दीर्घत्वम् । क्यजन्तात् लटः  शतृ ।  ‘ शतुरनुमः' इति विभक्तेरुदात्तत्वम् । माध्वीः । मधोरञ् च ‘ ( पा. सू. ४. ४. १२९) इति मत्वर्थीयः अञ्प्रत्ययः ।  ‘ ऋत्व्यवास्त्व्य ' इत्यादौ अञि यणादेशो निपात्यते ।  ‘ वा छन्दसि । इति पूर्वसवर्णदीर्घत्वम् । ओषधीः । ओषः पाकः आसु धीयते इति ओषधयः ।  ‘ कर्मण्यधिकरणे च " इति किप्रत्ययः ।  ‘ कृदिकारादक्तिनः' इति ङीष् । जसि पूर्ववत् पूर्वसवर्णदीर्घः । दासीभारादिषु पठितत्वात् पूर्वपदप्रकृतिस्वरत्वम् । तच्च घञन्तमाद्युदात्तम् ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+कूर्मं दधि-मधु-घृतैर् अभ्यनक्ति। मधु वाताः। गायत्रस् त्रिचो वैश्वदेव्यः।  
+मधुमन्तो वा रसवन्तो वाता वान्त्व् इति शेषः।  
+कस्मै।  
+ऋतायते यज्ञम् इच्छते।  
+मधु क्षरन्ति सिन्धवः मधु उदकं क्षरन्तु सिन्धवः स्यन्दमाना नद्यः।  
+माध्वीर् नः।  
+मधुमत्यो ऽस्माकं सन्तु भवन्तु ओषधयः॥ २७॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+मिश्रितैर् दधि-मधु-घृतैर् ऋक्-त्रयेण कच्छपम् अनक्ति गोतम-दृष्टा विश्व-देव-देवत्यास् तिस्रो गायत्र्य ऋतं यज्ञम् इच्छतीति ऋतयन् तस्मै ऋतयते यजमानाय वाता वायवो मधु मधुमन्तो रसवन्तो वान्त्व् इति शेषः।  
+ऋतयतीत्य् अत्र ‘क्यचि च’ (पा॰ ७। ४। ३३) इति प्राप्तस्येत्वस्य ‘न छन्दस्यपुत्रस्य’ (पा॰ ७। ४। ३५) इत्य् अभावः।  
+‘अश्वाघस्यात्’ (पा॰ ७। ४। ३७) इत्य् अश्वाघयोर् एव क्यच्य् आत्व-विधानात् ‘अकृत्सार्वधातुकयोः’ (पा॰ ७। ४। २५) इत्य् आत्वम् अपि न।  
+संहितायां तु छान्दसो दीर्घः।  
+मधु मधुमान् इत्य् अग्रे [२८] मतुप्-प्रत्यय-दर्शनात् सर्वत्र मधु-शब्दाग्रे मतुब् ज्ञेयः।  
+सिन्धवः स्यन्दमाना नद्यः समुद्रा वा मधु मधुमत् [[रसवतुदकं|रसवद् उदकं]] क्षरन्ति स्रवन्त्व् इत्य् अर्थः।  
+‘तिङां तिङः’ (पा॰ ७। १। ३९) इति लोटो लडादेशः।  
+ओषधीः ओषधयः नो ऽस्माकं माध्वीः मधुर-रसोपेताः सन्तु॥ २७॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+कात्यायनः — "कूर्मं दधि-मधु-घृतैर् अनक्ति मधु वाता इति" ([[काश्रौ १७०४०१७|काश्रौ १७.४.१७]]) इति।  
+'मधु वाताः' इति मन्त्र-त्रयेण दध्यादिभिः कूर्मम् अञ्ज्यात्।  
+तत्र प्रथम-मन्त्र-पाठस् तु — 'मधु वाता ऋतायते मधु क्षरन्ति सिन्धवः। माध्वीर् नः [[सम्वोषधीः|सन्त्वोषधीः]]' इति।  
+ऋतं यज्ञम् आत्मन इच्छन्तीति ऋतायत्, तस्मै ऋतायते।  
+दीर्घश् छान्दसः।  
+यजमानाय।  
+'वाताः' वायवः मधु क्षरन्ति मधुर-रसं स्त्रावयन्ति।  
+सिन्धवः [[समुद्राच मधुर रसं|समुद्राश् च मधुर-रसं]] स्त्रावयन्ति।  
+"ओषधीः" ओषधयो ऽपि नः अस्मद्-अर्थं "माध्वीः" मधुरसोपेताः सन्तु ॥ १ ॥
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+कूर्मं दधि-मधु-घृतैर् अनक्ति - 'मधु वाताः' इत्यादि [[वृचं|तृचं]] वैश्वदेवं गायत्रं गौतमार्षम् ।  
+मधु वाताः वायवः [[मधुम् अन्तः|मधुमन्तः]] ऋतायते । छान्दसो दीर्घः । ऋतयते ऋतं यज्ञं कर्तुम् इच्छते यजमानाय । मधु छान्दसं पदम् । मधूनि । वाताः वायवः मधुमन्तो रसवन्तो वाताः [[वान्त्वति|वान्त्व् इति]] शेषः । मधु क्षरन्ति सिन्धवः स्यन्दमानाः नद्यः ।  
+क्षर क्षरणे ।  
+मधु-धाराः प्रवाहान् स्रवन्तु ।  
+'माध्वीर् नः सन्त्व् ओषधीः' ।  
+नः अस्माकम् ओषधीः ओषधयः माध्वीः मधुवत्यो रसवत्यः सन्तु ॥ १ ॥
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1038,6 +1238,157 @@ May the winds be honeyful for us, who wish the settled order; may the rivers pou
 <details><summary>सायण-टीका (आरण्यकी)</summary>
 
 ऋतायत ऋतं परं ब्रह्म तदिच्छते मह्यं वाता वायवो मधु माधुर्योपलक्षितं सुखं यथा भवति तथा वान्त्विति शेषः। प्रबले तु वायौ रोगोत्पत्त्या तत्त्वज्ञानविघ्नः संपद्यते। अतः स मा भूदिति वायोरानुकूल्यं प्रार्थ्यते। एवमुत्तरत्रापि तत्तदानुकूल्यं द्रष्टव्यम्। सिन्धवो नद्यो मधु क्षरन्ति मधुरमारोग्यकरमुदकं संपादयन्त्वित्यर्थः। ओषधीर्व्रीहियवादयोऽपि नोऽस्माकं माध्वीर्मधुराः पथ्यरूपाः सन्तु।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
+
+आगे के मन्त्र में वसन्त ऋतु के अन्य गुणों का वर्णन किया है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! जैसे वसन्त ऋतु में (नः) हम लोगों के लिये (वातः) वायु (मधु) मधुरता के साथ (ऋतायते) जल के समान चलते हैं, (सिन्धवः) नदियाँ वा समुद्र (मधु) कोमलतापूर्वक (क्षरन्ति) वर्षते हैं और (ओषधीः) ओषधियाँ (माध्वीः) मधुर रस के गुणों से युक्त (सन्तु) होवें, वैसा प्रयत्न हम किया करें ॥२७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। जब वसन्त ऋतु आता है, तब पुष्प आदि के सुगन्धों से युक्त वायु आदि पदार्थ होते हैं, उस ऋतु में घूमना-डोलना पथ्य होता है, ऐसा निश्चित जानना चाहिये ॥२७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+अथ वसन्तर्तोर्गुणान्तरानाह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्याः ! यथा वाता वसन्ते नो मधु ऋतायते सिन्धवो मधु क्षरन्ति ओषधीर्नो माध्वीः सन्तु, तथा वयमनुतिष्ठेम ॥२७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। यदा वसन्त आगच्छति, तदा पुष्पादिसुगन्धयुक्ता वाय्वादयः पदार्था भवन्ति, तस्मिन् भ्रमणं पथ्यं वर्त्तत इति वेद्यम् ॥२७ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जेव्हा वसंत ऋतू येतो तेव्हा वायू फुलांच्या सुगंधानी युक्त होतो तेव्हा त्या ऋतूमध्ये हिंडणे-फिरणे आरोग्य वर्धक असते हे निश्चित जाणा.
+</details>
+
+<details><summary>Wilson</summary>
+
+#### English translation:
+
+“The winds bring sweet (rewards) to the sacrificer; the rivers bring sweet (waters); may the herbs yield sweetness to us.”
+
+#### Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+
+Evayavaḥ, the winds, i.e. the troops of **Maruts**, because of ther going with horses, evaiḥ
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Honey do the winds (blow) to the one who follows truth; honey do the  rivers stream.  
+Honeyed be the plants for us.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+Supplying ‘blow’ as the verb of pāda a not only conforms to universal good sense, but is suppored by vs. 4a of the previous hymn (I.89) vā́taḥ ... vā́tu.
+</details>
+
+<details><summary>Griffith</summary>
+
+The winds waft sweets, the rivers pour sweets for the man who keeps the Law  
+     So may the plants be sweet for us.
+</details>
+
+<details><summary>Geldner</summary>
+
+Süßigkeit wehen die Winde für den Gesetzestreuen, Süßigkeit strömen die Flüsse. Voll Süßigkeit sollen uns die Pflanzen sein!
+</details>
+
+<details><summary>Keith</summary>
+
+To the pious the winds pour honey,  
+The streams honey;  
+Be sweet to us the plants.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+clothing yourself in loose earth, to the world of good deeds!
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+Sweetly the winds blow for him who lives by truth, sweetly flow the rivers;  
+sweet to us be the plants!
+</details>
+
+<details><summary>Grassmann</summary>
+
+Dem frommen Mann ergiessen Meth die Winde, und die Ströme Meth, Uns sein die Kräuter reich an Meth.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Мед (навевают) ветры благочестивому,  
+Мед струят реки.  
+Медовыми для нас да будут растения!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- गोतमो राहूगणः
+- निचृद्गायत्री
+- षड्जः
+
+- विश्वेदेवा देवताः
+- गोतम ऋषिः
+- निचृद्गायत्री
+- षड्जः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+विद्या से क्या उत्पन्न होता है, यह विषय अगले मन्त्र में कहा है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे पूर्ण विद्यावाले विद्वानो ! जैसे तुम्हारे लिये और (ऋतायते) अपने को सत्य व्यवहार चाहनेवाले पुरुष के लिये (वाताः) वायु (मधु) मधुरता और (सिन्धवः) समुद्र वा नदियाँ (मधु) मधुर गुण को (क्षरन्ति) वर्षा करती हैं, वैसे (नः) हमारे लिये (ओषधीः) सोमलता आदि ओषधि (माध्वीः) मधुरगुण के विशेष ज्ञान करानेवाली (सन्तु) हों ॥ ६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे पढ़ाने वालो ! तुम और हम ऐसा अच्छा यत्न करें कि जिससे सृष्टि के पदार्थों से समग्र आनन्द के लिये विद्या करके उपकारों को ग्रहण कर सकें ॥ ६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे पूर्णविद्य ! यथा युष्मभ्यमृतायते च वाता मधु सिन्धवश्च मधु क्षरन्ति तथा न ओषधीर्माध्वीः सन्तु ॥ ६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+विद्यया किं जायत इत्युपदिश्यते ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (मधु) मधुरं ज्ञानम् (वाताः) पवनाः (ऋतायते) ऋतमात्मन इच्छवे। वा च्छन्दसि सर्वे विधयो भवन्तीति क्यचीत्वं न। (मधु) मधुताम् (क्षरन्ति) वर्षन्ति (सिन्धवः) समुद्रा नद्यो वा (माध्वीः) मधुविज्ञाननिमित्तं विद्यते यासु ताः। मधोर्ञ च। (अष्टा०४.४.१२९) अनेन मधुशब्दाञ् ञः। ऋत्व्यवास्त्व्य० इति यणादेशनिपातनम्। वाच्छन्दसीति पूर्वसवर्णादेशः। (नः) अस्मभ्यम् (सन्तु) (ओषधीः) सोमलतादय ओषध्यः। अत्रापि पूर्ववत्पूर्वसवर्णदीर्घः ॥ ६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे अध्यापका ! यूयं वयं चैवं प्रयतेमहि यतः सर्वेभ्यः पदार्थेभ्योऽखिलानन्दाय विद्ययोपकारान् ग्रहीतुं शक्नुयाम ॥ ६ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे अध्यापकानो! तुम्ही व आम्ही मिळून संपूर्ण आनंदासाठी असा प्रयत्न करावा की, ज्यामुळे सृष्टीच्या पदार्थांपासून विद्येद्वारे उपकार ग्रहण करता यावेत. ॥ ६ ॥
 </details>
 </details>
 </div>
@@ -3332,25 +3683,73 @@ The brilliant [4] bore the light, the shining bore the light, the self-resplende
 </details>
 </div>
 
-<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/09_svayamAtRNNAdyupadhAnam/24_agne_yuxvA_hi.md">
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/016/43_agne_yuxvA.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
-<details><summary>Keith</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-O Agni, yoke,  
-O god, thy good steeds,  
-The swift that readily bear.
+- देवता - अग्निः
+- ऋषिः - भरद्वाजो बार्हस्पत्यः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Yoke, O Agni, those horses of yours that are good, god,  
-that, swift, bear sufficiently!
+अ᳓ग्ने युक्ष्वा᳓ हि᳓ ये᳓ त᳓व  
+अ᳓श्वासो देव साध᳓वः  
+अ᳓रं व᳓हन्ति मन्य᳓वे
 </details>
 
-<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+<details><summary>Vedaweb annotation</summary>
 
-For yoke, O god Agni, those horses of yours that are good  
-and swift, that carry effectively!
+_________
+**Strata**  
+Archaic
+
+_________
+**Pāda-label**  
+genre M;; Oldenberg's gāyatrī-corpus, cf. Oldenberg (1888: 9f.).  
+genre M;; Oldenberg's gāyatrī-corpus, cf. Oldenberg (1888: 9f.).  
+genre M;; Oldenberg's gāyatrī-corpus, cf. Oldenberg (1888: 9f.).
+_________
+**Morph**  
+ágne ← agní- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+hí ← hí (invariable)  
+{}
+
+táva ← tvám (pronoun)  
+{case:GEN, number:SG}
+
+yé ← yá- (pronoun)  
+{}
+
+yukṣvá ← √yuj- (root)  
+{number:SG, person:2, mood:IMP, tense:AOR, voice:MED}
+
+áśvāsaḥ ← áśva- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+deva ← devá- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+sādhávaḥ ← sādhú- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+áram ← áram (invariable)  
+{}
+
+manyáve ← manyú- (nominal stem)  
+{case:DAT, gender:M, number:SG}
+
+váhanti ← √vah- (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अग्ने॑ यु॒क्ष्वा हि ये तवाश्वा॑सो देव सा॒धवः॑ ।  
+अरं॒ वह॑न्ति म॒न्यवे॑ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -3366,6 +3765,22 @@ and swift, that carry effectively!
 </details>
 
 <details><summary>पद-पाठः</summary>
+
+अग्ने॑ । यु॒क्ष्व । हि । ये । तव॑ । अश्वा॑सः । दे॒व॒ । सा॒धवः॑ ।  
+अर॑म् । वह॑न्ति । म॒न्यवे॑ ॥
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+अग्ने॑। यु॒क्ष्व। हि। ये। तव॑। अश्वा॑सः। दे॒व॒। सा॒धवः॑। अर॑म्। वह॑न्ति। म॒न्यवे॑। ३६।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+अग्ने॑। यु॒क्ष्व। हि। ये। तव॑। अश्वा॑सः। दे॒व॒। सा॒धवः॑। अर॑म्। वह॑न्ति। म॒न्यवे॑। १०।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 अग्ने॑ । यु॒क्ष्व । हि । ये । तव॑ । अश्वा॑सः । दे॒व॒ । सा॒धवः॑ ॥ अर॑म् । वह॑न्ति । आ॒शवः॑ ॥
 </details>
@@ -3388,9 +3803,291 @@ and swift, that carry effectively!
 - आश᳓वः
 </details>
 
+<details><summary>Hellwig Grammar</summary>
+
+-   *agne* ← *agni*
+- \[noun\], vocative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *yukṣvā* ← *yuj*
+- \[verb\], singular, Aorist imperative
+- “mix; use; endow; yoke; accompany; to practice Yoga; connect; hire;
+    administer; compound; affect; add; concentrate; unite; join;
+    prosecute; combine; supply; compound; attach to; appoint; fill;
+    process; mobilize; mount; complement; eat; join; treat; coincide;
+    affect; challenge.”
+
+_________
+
+- *hi*
+- \[adverb\]
+- “because; indeed; for; therefore; hi \[word\].”
+
+_________
+
+- *ye* ← *yad*
+- \[noun\], nominative, plural, masculine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *tavāśvāso* ← *tava* ← *tvad*
+- \[noun\], genitive, singular
+- “you.”
+
+_________
+
+- *tavāśvāso* ← *āśvāsaḥ* ← *āśvāsa*
+- \[noun\], nominative, singular, masculine
+- “convalescence; consolation.”
+
+_________
+
+- *deva*
+- \[noun\], vocative, singular, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *sādhavaḥ* ← *sādhu*
+- \[noun\], vocative, plural, masculine
+- “good; good; correct; correct; sādhu \[word\]; excellent;
+    efficient.”
+
+_________
+
+- *araṃ* ← *aram*
+- \[adverb\]
+
+_________
+
+- *vahanti* ← *vah*
+- \[verb\], plural, Present indikative
+- “transport; bring; marry; run; drive; vāhay; drive; run; pull;
+    nirvāpay; blow; transport; discharge; assume; remove.”
+
+_________
+
+- *manyave* ← *manyu*
+- \[noun\], dative, singular, masculine
+- “anger; fury; rage; wrath.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+देव अग्ने। ये। तव- ते। साधवः। अश्वासः- प्राणतुरगाः। तान्। युक्ष्व- योजय। मन्यवे-  अस्मन्मननाय। अरम्- पर्याप्तम्। वहन्ति ते॥४३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **देव** द्योतमान **अग्ने** तानश्वान् **युक्ष्व** आत्मीये रथे योजय। **ये** **तव** त्वदीयाः **साधवः** साधकाः सुशीला वा **अश्वासः** अश्वाः **अरम्** अलं पर्याप्तं **वहन्ति** । किमर्थम् । **मन्यवे** । मन्यते यष्टव्यत्वेन देवानत्रेति मन्युर्यागः । तदर्थं तानश्वान् रथे युक्ष्वेत्यर्थः । **हि** खलु ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+[[अग्ने ऽयुक्ष्व|अग्ने युक्ष्व]]।  
+हि-शब्दः पाद-पूरणः।  
+ये तव स्व-भूताः अश्वासः अश्वा एव अश्वासः आज्जसेरसुक्।  
+हे देव दानादि-गुण-युक्त, साधवः जाति-गुण-समन्विताः प्रशस्ताः।  
+अलं पर्याप्तं वहन्ति।  
+मन्यवे दीप्तये क्रोधाय वा॥ ३६॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+अग्नि-देवत्ये द्वे गायत्र्यौ आद्या भरद्वाज-दृष्टा द्वितीया विरूप-दृष्टा।  
+हे देव दीप्यमान, हे अग्ने, ये साधवः दान्तास् ते तवाश्वासः हया अरम् अलम् अत्यर्थं मन्यवे यज्ञाय वहन्ति प्रापयन्ति देवान् इति शेषः।  
+तान् अश्वान् युक्ष्व हि योजय।  
+हि पाद-पूरणः॥ ३६॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+कात्यायनः —  
+"[[अने|अग्ने]] युक्ष्वा हीति प्रत्यृचं [[खुवाहुती|स्रुवाहुती]] जुहोति" ([[काश्रौ १७.५०५|काश्रौ १७.५.५]]) इति ।  
+'अग्ने [[युवा|युक्ष्वा]] हि' इति मन्त्र-द्वयेन [[सुवेण|स्रुवेण]] द्वे आहुती जुहुयात् ।  
+तत्र प्रथम-मन्त्र-पाठस् तु —  
+'[[अने|अग्ने]] युक्ष्वा हि ये तवाश्वासो देव साधवः । अरं वहन्ति मन्यवे' इति ।  
+हे [[अने|अग्ने]] देव, तव संबन्धिनः ये केचित् अश्वासः अश्वाः साधवः दान्ताः सन्तः मन्यवे यज्ञार्थम् अरं वहन्ति सुष्ठु वहन्तीत्य् अर्थः ।  
+तान् अश्वान् युक्ष्व इह योजय ॥ १७ ॥
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+जुहोति - 'अग्ने [[युवा|युक्ष्व]] हि ये तवाश्वासो देव साधवः' ।  
+हे भगवन् अग्ने, "देव देवनादि-गुण-युक्त तव त्वत्-संबन्धिनः "ये अश्वासः ।  
+अश्वा एव अश्वासः ।  
+साधवः जाति-गुण-समन्विताः प्रशस्ताः ये अश्वाः तान् 'युक्ष्व । 'अरं वहन्ति मन्यवे' ।  
+'मन्यवे यज्ञाय यज्ञार्थम् "अरम् अलं "वहन्ति हि ॥ १० ॥  
+कृपाविव
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 हेऽग्ने देव तव संबन्धिनो येऽश्वासो ये केचिदश्वाः साधवो दान्ताः  स त आशवः शीघ्रगामिनो[णो] भूत्वा रमलं वहन्ति सुष्टु वहन्तीत्यर्थः ।   तानश्वान्युक्ष्व योजय ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
+
+अब शत्रुओं को कैसे जीतना चाहिये, यह विषय अगले मन्त्र में कहा है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (देव) श्रेष्ठविद्यावाले (अग्ने) तेजस्वी विद्वान् ! (ये) जो (तव) आपके (साधवः) अभीष्ट साधनेवाले (अश्वासः) शिक्षित घोड़े (मन्यवे) शत्रुओं के ऊपर क्रोध के लिये (अरम्) सामर्थ्य के साथ (वहन्ति) रथ आदि यानों को पहुँचाते हैं, उनको (हि) निश्चय कर के (युक्ष्व) संयुक्त कीजिये ॥३६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - भावार्थः</summary>
+
+भावार्थभाषाः -  राजादि मनुष्यों को चाहिये कि वसन्त ऋतु में पहिले घोड़ों को शिक्षा दें और रथियों को रथों पर नियुक्त कर के शत्रुओं के जीतने के लिये यात्रा करें ॥३६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+अथ शत्रुविजयः कथं कर्त्तव्य इत्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे देवाऽग्ने ! ये तव साधवोऽश्वासो मन्यवेऽरं वहन्ति, तान् हि त्वं युक्ष्व ॥३६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  राजमनुष्यैर्वसन्ते प्रथममश्वान् सुशिक्ष्य सारथींश्च रथेषु नियोज्य शत्रुविजयाय गन्तव्यम् ॥३६ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  राजा वगैरे लोकांनी वसंत ऋतूमध्ये प्रथम घोड्यांना प्रशिक्षित करावे. रथांवर सारथी नियुक्त करून शत्रूंना जिंकण्यासाठी निघावे.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Harness, divine **Agni**, your well-trained horses, who bear you quickly to the sacrifice.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Manyave = yajñaya, manyur yāhaḥ; **Yajus**. 13.36
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+God Agni, yoke (them) then!—those horses of yours that go straight to  their goal,  
+that convey (the gods) in accord with your fervor.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+The hí in the impv. clause is somewhat disturbing, since there is no following impv. in this vs. to which the hí impv. clause could serve as basis.
+
+However, 44a contains two impvs. that logically follow the yukṣvā́‘yoke!’ -- namely yāhi ā́vaha “drive and convey here!” and so the usual use of hí in impv. clauses can be seen here, across two vss.
+</details>
+
+<details><summary>Griffith</summary>
+
+Harness, O Agni, O thou God, thy steeds which are most excellent:  
+     They bear thee as thy spirit wills.
+</details>
+
+<details><summary>Geldner</summary>
+
+So schirre denn deine trefflichen Rosse an, Gott Agni, die deiner Absicht gemäß fahren!
+</details>
+
+<details><summary>Keith</summary>
+
+O Agni, yoke,  
+O god, thy good steeds,  
+The swift that readily bear.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Yoke, O Agni, those horses of yours that are good, god,  
+that, swift, bear sufficiently!
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+For yoke, O god Agni, those horses of yours that are good  
+and swift, that carry effectively!
+</details>
+
+<details><summary>Grassmann</summary>
+
+O Agni, schirr die Rosse an, die dein sind, Gott, die richtig gehn, Sie fahren deinem Sinn gemäss.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+О Агни, запрягай же своих  
+Коней, о бог, которые мчатся прямо к цели,  
+(И) везут (жертвы) в соответствии с рвением (жертвователей)!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- भरद्वाजो बार्हस्पत्यः
+- निचृत्त्रिष्टुप्
+- धैवतः
+
+- अग्निर्देवता
+- भरद्वाज ऋषिः
+- निचृद्गायत्री
+- षड्जः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर उसी को कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (देव) श्रेष्ठ सुख के देने और (अग्ने) शिल्प क्रिया की कुशलता को जाननेवाले विद्वन् ! (ये) जो (साधवः) श्रेष्ठ गमनवाले (तव) आपके (अश्वासः) वेग आदि गुण (मन्यवे) क्रोध के लिये (अरम्) समर्थ को (वहन्ति) प्राप्त होते हैं उनको (हि) ही आप वाहनों में (युक्ष्वा) संयुक्त करिये ॥४३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो विद्वान् जन अग्नि आदि का योजन वाहनों में करते हैं, वे पूर्ण मनोरथवाले होते हैं ॥४३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे देवाग्ने ! ये साधवस्तवाश्वासो मन्यवेऽरं वहन्ति तान् हि त्वं यानेषु युक्ष्वा ॥४३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनस्तमेव विषयमाह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अग्ने) शिल्पविद्याविद्विद्वन् (युक्ष्वा) संयोजय। अत्र द्व्यचोऽतस्तिङ इति दीर्घः। (हि) (ये) (तव) (अश्वासः) वेगादयो गुणाः (देव) दिव्यसुखप्रद (साधवः) साधुगतयः (अरम्) अलम् (वहन्ति) प्राप्नुवन्ति (मन्यवे) क्रोधाय ॥४३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  ये विद्वांसोऽग्न्यादियोजनं यानेषु कुर्वन्ति ते पूर्णकामा भवन्ति ॥४३॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जे विद्वान लोक अग्नी इत्यादींना वाहनात वापरतात त्यांचे मनोरथ पूर्ण होतात. ॥ ४३ ॥
 </details>
 </details>
 </div>

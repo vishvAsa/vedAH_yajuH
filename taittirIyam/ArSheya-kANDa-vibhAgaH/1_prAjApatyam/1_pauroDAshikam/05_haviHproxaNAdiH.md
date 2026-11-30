@@ -379,7 +379,7 @@ The Raksas is shaken off, the evil spirits are shaken off.
 
 6कृष्णाजिनमवधूनोति - अवधूतमिति यजुरादिकयैकपदया गायत्र्या ॥ अवधूतं विनाशितम् । शिष्टं व्यख्यातं प्रत्युष्टादि मन्त्रेण (तै.सं. 1.1.2) । 'गतिरनन्तरः' (पा.सू. 6.2.49) इति पूर्वपदप्रकृतिस्वरत्वम् ॥
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/bhaTTa-bhAskara-TIkA/1/2_somayAgArambhaH/02_barhirAstaraNam/raxorAtI.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/bhaTTa-bhAskara-TIkA/1/2_somayAgArambhaH/02_barhirAstaraNam/raxorAtI.md">
 
 रक्षेर् असुनि अर्थविपर्यासः । 'क्षर मूर्छने' इत्यस्य वर्णविपर्यासो वा ।
 
@@ -856,12 +856,29 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १२ प्रति त्वा</summary>
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/01/81_prati_tvA_varSha.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्र᳓ति त्वा वर्ष᳓वृद्धव्ँ वेत्तु ।
+प्र᳓ति त्वा वर्ष᳓-वृद्धं वेत्तु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+May the rain-grown receive thee.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+may the rain-grown receive you!
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+May we conquer host upon host!  
+You are grown by rain;
+</details>
 
 <details><summary>Keith</summary>
 
@@ -870,12 +887,30 @@ May that which is increased by the rain recognize thee.
 
 <details><summary>मूलम्</summary>
 
-प्रति॑ त्वा व॒र्षवृ॑द्धव्ँवेत्तु ।
+प्रति॑ त्वा व॒र्षवृ॑द्धं वेत्तु॒
 </details>
 
-<details><summary>पद-पाठः</summary>
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+प्रति। त्वा॒। व॒र्षवृ॑द्ध॒मिति व॒र्षऽवृ॑द्धम्। वे॒त्तु॒।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 प्रतीति॑ । त्वा॒ । व॒र्षवृ॑द्ध॒मिति॑ व॒र्ष-वृ॒द्ध॒म् । वे॒त्तु॒ ।
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+हविर् उद्वपति।  
+प्रति त्वा वर्ष-वृद्धं वेत्तु प्रतिवेत्तु प्रतिजानातु।  
+त्वां वृष्ट्या वृद्धं हे हविः।  
+समान-जन्मत्वाद् धविः-शूर्पयोर् भ्रातृत्वार्थं वचनम्।
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+हे हविः, वर्ष-वृद्धं शूर्पं त्वा त्वां प्रतिवेत्तु स्वकीयत्वेन जानातु।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -883,6 +918,7 @@ May that which is increased by the rain recognize thee.
 हे पुरोडाशीयसमूह वर्षवृद्धं त्वां शूर्पः प्रतिवेत्तु अनुजानातु आत्मोपरि तव प्रक्षेपणं क्षमताम् ॥
 </details>
 </details>
+</div>
 
 ____
 
@@ -894,15 +930,18 @@ ____
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १३ परापूतँ रक्ष</summary>
-
-प᳓रापूतँ र᳓क्षᳶ  
-प᳓रापूता अ᳓रातयः  ।
-
-+++('यज्ञँ रक्षाँस्यनुप्राविशन्' (तै.ब्रा. 3.2.5) इति ब्राह्मणम् ॥)+++
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/vishvAsa-prastutiH/01/82_parApUta.N_raxaH_parApUtA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+प᳓रापूतँ र᳓क्षः प᳓रापूता अ᳓रातयः
 </details>
+</div>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/01/82_parApUta.N_raxaH_parApUtA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>Griffith</summary>
+
+Cleared off are fiends, cleared off are evil beings.
+</details>
 
 <details><summary>Keith</summary>
 
@@ -911,12 +950,32 @@ The Raksas is cleared away, the evil spirits are cleared away.
 
 <details><summary>मूलम्</summary>
 
-परा॑पूतँ॒ रक्ष॒ᳶ परा॑पूता॒ अरा॑तयः  ।
+परा॑पूतँ॒ रक्षः॒ परा॑पूता॒ अरा॑तयः
 </details>
 
-<details><summary>पद-पाठः</summary>
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+परा॑पूत॒मिति॒। परा॑ऽपूतम्। रक्षः॑। परा॑पूता॒ इति॒ परा॑ऽपूताः। अरा॑तयः।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 परा॑पूत॒मिति॒ परा॑-पू॒त॒म् । रक्षः॑ । परा॑पूता॒ इति॒ परा॑-पू॒ताः॒ । अरा॑तयः ।
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+निष्पुनाति।  
+परापूतं रक्षः पराक्षिप्तं रक्षः।  
+परापूताः पराक्षिप्ताश् च अरातयः अदान-शीलाः पुरुषाः।
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+व्रीहि-शूर्पयोर् वर्ष-वृद्धत्वाद् [[भातृत्वम्|भ्रातृत्वम्]]।  
+रक्षः परापूतं निराकृतम्।  
+शूर्पेण तुषेषु परापूतेषु तद्-गतं रक्षो ऽपि तैः सह भूमौ पातितम्।  
+अरातयः हविः-प्रतिकूलाः आलस्यादि-शत्रवश् च परापूता निराकृताः।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -924,6 +983,7 @@ The Raksas is cleared away, the evil spirits are cleared away.
 परापूतं परास्तम् । शिष्टं प्रत्युष्टादिना व्याख्यातम् (तै.सं. 1.1.2) । 'गतिरनन्तरः' (पा.सू. 6.2.49) इति पूर्वपदप्रकृतिस्वरत्वम् । 'यज्ञँ रक्षाँस्यनुप्राविशन्' (तै.ब्रा. 3.2.5) इति ब्राह्मणम् ॥
 </details>
 </details>
+</div>
 
 ____
 

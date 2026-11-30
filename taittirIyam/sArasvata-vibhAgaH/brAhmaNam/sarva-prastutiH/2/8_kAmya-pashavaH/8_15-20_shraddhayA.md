@@ -11,6 +11,10 @@ title = "८ १५-२० श्रद्धया"
 </details>
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_15-20_shraddhayA/01_shraddhayA-gnissamidhyate.md">
+श्रद्ध᳓याऽग्नि᳓स्स᳓मिध्यते ।  
+श्रद्ध᳓या विन्दते हविः᳓ ।   
+श्रद्धा᳓म्भ᳓गस्य मूर्ध᳓नि ।  
+व᳓चसा᳓ ऽऽवेदयामसि ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="5" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/151/01_shraddhayAgniH_samidhyate.md">
@@ -1029,6 +1033,15 @@ Guarded by Vayu, Gods and men who sacrifice draw near to Faith.
 Den Glauben ehren die opfernden Götter unter Vayu´s Hut, den Glauben mit herzlichem Vorsatz; durch den Glauben gewinnt man Gut.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+so among the generous sacrificers  
+make our \[wish\] fulfilled!  
+The gods who sacrifice, guarded by Vāyu,  
+revere Faith.  
+Faith with the intention of the heart,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Den Glauben ehren andachtsvoll die Götter, die der Wind beschirmt; Der Glaube wird durch Herzens Trieb, durch Glauben wird das Gut erlangt.
@@ -1066,18 +1079,6 @@ Den Glauben ehren andachtsvoll die Götter, die der Wind beschirmt; Der Glaube w
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-so among the generous sacrificers  
-make our \[wish\] fulfilled!  
-The gods who sacrifice, guarded by Vāyu,  
-revere Faith.  
-Faith with the intention of the heart,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

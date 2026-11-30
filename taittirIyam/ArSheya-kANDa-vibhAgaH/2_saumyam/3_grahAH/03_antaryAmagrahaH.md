@@ -96,7 +96,14 @@ in unison with the gods, the lower and the higher,
 O bounteous one, do thou rejoice in the Antaryama (cup).
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+Restrain within, O Maghavan! Protect the Soma! Defend wealth! Sacrifice the refreshments together!  
+Within you I place Heaven and Earth; within I place the wide intermediate space.  
+In harmony with the lower and higher gods, revel, O Maghavan, in the Antaryāma [cup]!
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 अ॒न्तर्य॑च्छ  मघवन्पा॒हि सोम॑म् ..   
 उरु॒ष्य राय॒स्समिषो॑ यजस्व ।  
@@ -105,9 +112,47 @@ O bounteous one, do thou rejoice in the Antaryama (cup).
 स॒जोषा॑ दे॒वैरव॑रै॒ᳶ परै॑श्चान्त॒र्या॒मे म॑घवन् मादयस्व
 </details>
 
+<details><summary>मूलम् - काठकम्</summary>
+
+अन्त᳓र्यच्छ मघवन्पाहि᳓ सो᳓ममुरुष्य᳓ रा᳓यस्स᳓मि᳓षो यजस्व।  
+अन्त᳓स्ते द्या᳓वापृथिवी᳓ दधाम्यन्त᳓र्दधाम्युर्व᳙न्त᳓रिक्षम्।  
+सजो᳓षा देवैर᳓वरैः प᳓रैश्चान्तर्यामे᳓ मघवन्मादयस्व
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 अ॒न्तः । य॒च्छ॒ । म॒घ॒व॒न्निति॑ मघ-व॒न् । पा॒हि । सोम॑म् । उ॒रु॒ष्य । रायः॑ । समिति॑ । इषः॑ । य॒ज॒स्व॒ । अ॒न्तः । ते॒ । द॒धा॒मि॒ । द्यावा॑पृथि॒वी इति॒ द्यावा॑-पृ॒थि॒वी । अ॒न्तः । उ॒रु । अ॒न्तरि॑क्षम् । स॒जोषा॒ इति॑ स-जोषाः॑ । दे॒वैः । अव॑रैः । परैः॑ । च॒ । अ॒न्त॒र्या॒म इत्य॑न्तः-या॒मे । म॒घ॒व॒न्निति॑ मघ-व॒न् । मा॒द॒य॒स्व॒ ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 2/25 व्यत्यस्त-स्वराः)</summary>
+
+(Non-differing pada-s from the almost identical TS-1.4.3.2)
+
+- अन्तः᳓
+- यच्छ
+- मघ-वन्
+- पाहि᳓
+- सो᳓मम्
+- उरुष्य᳓
+- रा᳓यः
+- स᳓म्-इ᳓षः → **सम्-इ᳓षः** (अनेकोदात्त-दोषः पा॰ ६.१.१५८, *RV*-1, *AV*-1)
+- यजस्व
+- अन्तः᳓
+- ते
+- द्या᳓वा-पृथिवी᳓ (*MS*-61/70, *TS*-43/52, *RV*-65, *TB*-26/29, *AV*-63/68, *SB-M*-64/88, *SB-K*-42/63, *VS-M*-37/46, *VS-K*-29/37)
+- दधामि
+- अन्तः᳓
+- दधामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-23, *TS*-23, *RV*-6, *TB*-3, *AV*-20, *SB-M*-20, *SB-K*-30, *VS-M*-13, *VS-K*-6)
+- उरु᳓
+- अन्त᳓रिक्षम्
+- सजो᳓षाः
+- देवैः → **देवैः᳓** (स्वर-लोपः, *MS*-25/1216, *TS*-23/1023, *RV*-38/1342, *TB*-15/582, *TK*-1/32, *AV*-21/707, *SB-M*-39/2031, *SB-K*-45/1945, *VS-M*-24/528, *VS-K*-24/523)
+- अ᳓वरैः
+- प᳓रैः
+- च
+- अन्तः-यामे᳓ (*MS*-2/11, *TS*-2/9, *SB-M*-1/16, *SB-K*-1/16, *VS-M*-1/3, *VS-K*-0/3)
+- मघ-वन्
+- मादयस्व
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

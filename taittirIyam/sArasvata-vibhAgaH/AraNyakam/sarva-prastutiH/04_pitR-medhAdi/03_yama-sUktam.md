@@ -1070,6 +1070,14 @@ interesting diversity of opinion! Perhaps RV. ix. 85. 11 may throw light
 on our verse.⌋
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+When longing in their heart they looked upon you,  
+the fair-winged bird flying in the firmament,  
+the golden-winged messenger of Varuṇa,  
+the soaring bird in the womb of Yama.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Als dich den Adler, der am Himmel hinflog, die Menschen sahn mit Sehnsucht in dem Herzen, Varuna's Boten dich mit goldnen Flügeln den Vogel, der zum Sitz des Jama hinflog,

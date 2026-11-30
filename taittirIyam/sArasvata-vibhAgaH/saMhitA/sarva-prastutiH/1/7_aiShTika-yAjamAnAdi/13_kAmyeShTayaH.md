@@ -1756,6 +1756,32 @@ viṣvadryàk ← viṣvadryàñc- (nominal stem)
 एति॑ । ते॒ । म॒हः । इ॒न्द्र॒ । ऊ॒ती । उ॒ग्र॒ । सम॑न्यव॒ इति॒ स-म॒न्य॒वः॒ । यत् । स॒मर॒न्तेति॑ सम्-अर॑न्त । सेनाः॑ ॥ पता॑ति । दि॒द्युत् । नर्य॑स्य । बा॒हु॒वोः । मा । ते॒ । मनः॑ । वि॒ष्व॒द्रिय॒गिति॑ विष्व-द्रिय॑क् । वीति॑ । चा॒री॒त् ॥
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम् - 1/20 व्यत्यस्त-स्वराः)</summary>
+
+(Non-differing pada-s from the almost identical RV-7.25.1)
+
+- आ᳓
+- ते
+- महः᳓
+- इन्द्रः → **इ᳓न्द्रः** (स्वर-लोपः, *TS*-179, *RV*-564, *TB*-103, *TK*-5, *AV*-306, *SB-M*-291)
+- अति (तिङि चोदात्तवति पा॰ ८.१.७१, *TS*-1, *TB*-37, *TK*-3, *SB-M*-111, *SB-K*-110)
+- उग्र
+- स᳓मन्यवः
+- य᳓त्
+- सम्-अ᳓रन्त
+- से᳓नाः
+- प᳓ताति
+- दिद्यु᳓त्
+- न᳓र्यस्य
+- बाह्वोः᳓
+- मा᳓
+- ते
+- म᳓नः
+- विष्वद्र्य᳙क्
+- वि᳓
+- चारीत्
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *ā*
@@ -4998,6 +5024,17 @@ Slayer of foes in the contests
 Be thou our comforter;  
 Let the feeble bowstrings  
 Of the others break on their bows.
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+Advance toward him, in front of the chariot;  
+sing of fury to Indra!
+
+Even in close combat he creates wide space,  
+in clashes, in battles, slayer of Vṛtra;  
+be aware of us as an instigator.  
+May the bowstrings on the bows
 </details>
 
 <details><summary>Grassmann</summary>

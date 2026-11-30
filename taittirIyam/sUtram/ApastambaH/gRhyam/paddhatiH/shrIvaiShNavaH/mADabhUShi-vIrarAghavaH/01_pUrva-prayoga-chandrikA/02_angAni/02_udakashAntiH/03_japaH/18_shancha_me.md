@@ -78,7 +78,7 @@ title = "१८ 'शञ्च मे’,"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जीवा᳓तुश्च मे दीर्घायुत्व᳓ञ्च मे
+जीवा᳓तुश् च मे दीर्घायुत्वं᳓ च मे
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>

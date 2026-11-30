@@ -138,6 +138,21 @@ sutám ← √su- (root)
 - सुत᳓म्
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-1.3.7)
+
+- ओ᳓मासः
+- चर्षणि-धृतः
+- वि᳓श्वे
+- देवा (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-32, *RV*-13, *TB*-17, *TK*-1, *AV*-1, *SB-M*-12, *SB-K*-17, *VS-M*-19, *VS-K*-10)
+- साः (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- आ᳓-गत (*TS*-2/7, *RV*-1/5, *TB*-2/3, *AV*-2/7, *SB-M*-1/22, *SB-K*-1/25, *VS-M*-3, *VS-K*-1/3)
+- दाश्वां᳓सः
+- दाशु᳓षः
+- सुत᳓म्
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *omāsaś* ← *omāsaḥ* ← *oma*

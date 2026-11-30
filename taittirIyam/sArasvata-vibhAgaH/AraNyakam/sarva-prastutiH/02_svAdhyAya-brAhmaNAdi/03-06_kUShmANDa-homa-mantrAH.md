@@ -1493,6 +1493,13 @@ Having drunk the ghee, the sweet, the delightful product of the cow,
 As a father his son [4], do thou protect him.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+the gods made the messenger, the oblation-bearer;  
+of wide course, having clarified butter as womb, offered unto,  
+a dazzling sight they placed in the urging \[offering\].
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 आ॒यु॒र्दा अ॑ग्ने ह॒विषो॑ जुषा॒णो घृ॒तप्र॑तीको घृ॒तयो॑निरेधि ।  
@@ -1567,6 +1574,14 @@ As a father his son [4], do thou protect him.
 कीदृशस्त्वम् -
 
 हविषो जुषाण आज्यं सेवमानः । घृतप्रतीको घृतोपक्रमः, आघारादीनां घृतेन हूयमानत्वात् । अवसानेऽपि घृतमेव योनिर्ज्वालोत्पत्तिकारणं यस्यासौ घृतयोनिः, तादृशस्त्वम् । मधु स्वादुतमं चारु शोधितत्वेन निर्मलं गव्यं गोसंबन्धि घृतं पीत्वा पिता पुत्रमिवेमं यजमानमभितो रक्ष ।
+</details>
+
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+पितेव पुत्रमभिरक्षतादिमम् (११), इति ।  
+ष हविषो जुषाणो हवींषि सेवमानो घृतप्रतीको घृतयोनिः सन्नायुर्दा एधि, अस्माकमायुष्प्रदो भव ।  
+तथा मधु मधुरं चारु गव्यं रमणीयं गोसम्बन्धिरसं घृतं पीत्वेमं यजमानमभिरक्षतात्सर्वतो रक्ष ।  
+यथा पिता पुत्रं रक्षति तद्वत् ।
 </details>
 </details>
 </div>

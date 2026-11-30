@@ -500,6 +500,14 @@ Desire entered the One in the beginning: It was the earliest seed, of thought th
 Über dieses kam am Anfang das Liebesverlangen, was des Denkens erster Same war. - Im Herzen forschend machten die Weisen durch Nachdenken das Band des Seins im Nichtsein ausfindig.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+controlling all, he sends forth the seasons.  
+Desire arose in the beginning upon that,  
+which was the first seed of mind;  
+sages seeking in their heart with wisdom
+</details>
+
 <details><summary>Grassmann</summary>
 
 Da regte sich zuerst in ihm Begierde, als sich des Geistes erster Same zeigte; Es fanden da das Band des Seins im Nichtsein die Weisen suchend mit des Herzens Einsicht.

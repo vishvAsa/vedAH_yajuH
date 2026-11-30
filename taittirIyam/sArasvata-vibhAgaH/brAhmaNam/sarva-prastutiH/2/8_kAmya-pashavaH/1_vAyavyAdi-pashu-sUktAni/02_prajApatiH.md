@@ -766,6 +766,22 @@ from the Nakṣatra Kalpa (18), as used in a *mahāśānti* called
 No one but thou, Prajapati, none beside thee, pervading, gave to all these forms their being. Grant us our hearts' desire when we invoke thee: may we have store of riches in possession.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+May we be masters of wealth!  
+The lord of wealth, the adorable, the great,  
+the most heroic in this contest for winning spoils,  
+Prajāpati, the firstborn of truth (ṛta),
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+you made your tongue the bearer of oblations, O Agni.  
+O Prajāpati, none other than you  
+has encompassed all these beings born;  
+with whatever desire we sacrifice to you, let that be ours.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Pradschāpati, kein anderer als du nur hält alle diese Wesen hier umschlungen, Um was wir heischend flehn, das mög' uns werden; wir mögen sein die Herren reicher Schätze.
@@ -1561,6 +1577,22 @@ from the Nakṣatra Kalpa (18), as used in a *mahāśānti* called
 No one but thou, Prajapati, none beside thee, pervading, gave to all these forms their being. Grant us our hearts' desire when we invoke thee: may we have store of riches in possession.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+May we be masters of wealth!  
+The lord of wealth, the adorable, the great,  
+the most heroic in this contest for winning spoils,  
+Prajāpati, the firstborn of truth (ṛta),
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+you made your tongue the bearer of oblations, O Agni.  
+O Prajāpati, none other than you  
+has encompassed all these beings born;  
+with whatever desire we sacrifice to you, let that be ours.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Pradschāpati, kein anderer als du nur hält alle diese Wesen hier umschlungen, Um was wir heischend flehn, das mög' uns werden; wir mögen sein die Herren reicher Schätze.
@@ -1603,17 +1635,6 @@ Pradschāpati, kein anderer als du nur hält alle diese Wesen hier umschlungen, 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-May we be masters of wealth!  
-The lord of wealth, the adorable, the great,  
-the most heroic in this contest for winning spoils,  
-Prajāpati, the firstborn of truth (ṛta),
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

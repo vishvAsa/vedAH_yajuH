@@ -57,33 +57,54 @@ ____
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/02_barhirAstaraNam/pratyuShTam.md">
-
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/01/34_pratyuShTa.N_raxaH_pratyuShTA.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्र᳓त्युष्टँ र᳓क्षᳶ, प्र᳓त्युष्टा अ᳓रातयः+++(=अदातारः)+++।
+प्र᳓त्युष्टँ र᳓क्षः प्र᳓त्युष्टा अ᳓रातयः
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Scorched are the fiends, scorched the malignant beings.
 </details>
 
 <details><summary>Keith</summary>
 
 The Raksas is burned up, the evil spirits are burned up.
-
-</details>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-प्रत्यु॑ष्टँ॒ रक्ष॒ᳶ प्रत्यु॑ष्टा॒ अरा॑तयः
 </details>
 
 <details><summary>मूलम्</summary>
 
-प्रत्यु॑ष्टँ॒ रक्षः॑ ।  
-प्रत्यु॑ष्टा॒ अरा॑तयः ।
+प्रत्यु॑ष्टँ॒रक्षः॒ प्रत्यु॑ष्टा॒ऽअरा॑तयः
 </details>
 
-<details><summary>पद-पाठः</summary>
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+प्रत्यु॑ष्ट॒मिति॒ प्रति॑ऽउष्टम्। रक्षः॑। प्रत्यु॑ष्टा॒ इति॒ प्रति॑ऽउष्टाः। अरा॑तयः।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 प्रत्यु॑ष्ट॒मिति॒ प्रति॑-उ॒ष्ट॒म् । रक्षः॑ । प्रत्यु॑ष्टा॒ इति॒ प्रति॑-उ॒ष्टाः॒ । अरा॑तयः ।
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+प्रतपति।  
+प्रत्युष्टं ‘उष दाहे’।  
+प्रतिज्ञाय दग्धं रक्षः प्रतिज्ञाय च दग्धा अरातयः।  
+न विद्यते रातिर् दानं येषां ते अरातयः।
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+रक्षः राक्षस-जातिः।  
+प्रत्युष्टं प्रत्येकं दग्धम्।  
+‘उष दाहे’।  
+अनेनाग्निहोत्र-हवणी-शूर्पयोः प्रतपनेनात्र स्थिता राक्षसा दग्धा इत्य् अर्थः।  
+अरातयो ऽपि प्रत्युष्टाः प्रत्येकं दग्धाः।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -92,7 +113,7 @@ The Raksas is burned up, the evil spirits are burned up.
 
 किञ्च, अरातयोपि प्रत्युष्टास्सन्तु । रातयो धनस्य दातारस्सुहृदः । 'कृत्यल्युटो बहुळम्' (पा.सू. 3.3.113) इति बहुलवचनात्कर्तरि क्तिन् । अतोन्येऽरातयः । अव्ययपूर्वपदप्रकृतिस्वरत्वम् (पा.सू. 6.2.2) ॥
 </details>
-
+</details>
 </div>  
 
 ____
@@ -149,10 +170,12 @@ The delightful straw for the gods to sit on here.
 दे॒वेभ्यः॑ । जुष्ट॑म् । इ॒ह । ब॒ऱ्हिः । आ॒सद॒ इत्या॑-सदे॑ ।
 </details>
 
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 **इयम्** अश्वपर्शुः **प्रागात्** प्राचीं गच्छति ।  
 'छन्दसि लुङ्लङ्लिटः' (पा.सू. 3.4.6) इति लुङ् । 
+
 
 (किंविशिष्टा?)  
 **धिषणा** धृष्टा लवने समर्था ।  
@@ -230,11 +253,12 @@ ____
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/02_barhirAstaraNam/varSha-vRddham.md">
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वर्ष᳓-वृद्धम् असि।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -255,7 +279,7 @@ Thou art made to grow by the rains.
 
 वर्षेण वर्धितमसि । पूर्ववण्णिलुक् (उ.सू. 190) । 'तृतीया कर्मणि' (पा.सू. 6.2.48) इति पूर्वपदप्रकृतिस्वरत्वम् । वर्षशब्द उञ्छादित्वादन्तोदात्तः (पा.सू. 6.1.160) ॥
 </details>
-
+</details>
 </div>  
 
 ____
@@ -406,11 +430,12 @@ O divine straw, rise with a hundred shoots,
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/02_barhirAstaraNam/sahasra-valshAH.md">
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सह᳓स्र-वल्शाः+++(=प्ररोहाः)+++ वि᳓ वयँ᳓ रुहेम ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -432,7 +457,7 @@ Let us rise with a thousand shoots.
 9आत्मानं प्रत्यभिमृशति - सहस्रवल्शा इति त्रिष्टुभैकपदया ॥   
 वयमपि सहस्रवल्शाः पुत्रपौत्राद्यनेकप्ररोहवन्तो विरुहेम विरूढा भूयास्म । 'लिङ्याशिष्यङ्' (पा.सू. 3.1.86) इत्यङ्प्रत्ययः । यासुडादि (पा.सू. 3.4.103) । 'छन्दस्युभयथा' (पा.सू. 3.4.117) इति सार्वधातुकत्वादिय् । यस्य लोपः (पा.सू. 6.1.66) ॥
 </details>
-
+</details>
 </div>  
 
 ____
@@ -446,11 +471,12 @@ ____
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/02_barhirAstaraNam/pRthivyAH.md">
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पृथिव्या᳓स् सम्पृ᳓चᳶ पाहि ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -471,7 +497,7 @@ Guard from the contact of earth.
 
 ङीष उदात्तत्वात् 'उदात्तयणो हल्पूर्वात्' (पा.सू. 6.1.174) इति विभक्तेरुदात्तत्वम् । संपृचन्तीति संपृचः । 'क्विप्च' (पा.सू. 3.2.76) इति क्विप् । कृदुत्तरपदप्रकृतिस्वरत्वम् (पा.सू. 6.2.139) । नित्यसमासत्वाद्विभक्तिस्वराभावः । पृथिवीसम्पृक्तानस्मान्पाहि । दिविष्ठस्त्वम्, उपरि निधानात् ॥
 </details>
-
+</details>
 </div>
 
 ____
@@ -752,17 +778,21 @@ ____
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/02_barhirAstaraNam/urvantarixam.md">
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>भास्करोक्त-विनियोगः</summary>
 
 16एति - उर्वन्तरिक्षमन्विहीति ॥ व्याख्यातमेव ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उ॒र्व् अ᳙न्तरि॑क्ष॒म् अन्वि॑हि ।  
+उर्व् अ᳙न्त᳓रिक्षम् अ᳓न्विहि ।  
 +++(महान् पन्थाः, सुखेन गच्छेति भावः ॥)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -798,7 +828,7 @@ Fare along the wide atmosphere.
 
 इति।
 </details>
-
+</details>
 </div>  
 
 ____

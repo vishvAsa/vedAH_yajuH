@@ -284,6 +284,12 @@ To Rudra bring these songs, whose bow is firm and strong, the self-dependent God
 Dem Rudra mit festem Bogen und schnellem Pfeile bringet diese Lobrede dar, dem eigenmächtigen Gotte, dem unbezwungenen Bezwinger, dem Meister mit der spitzen Waffe: er soll uns erhören!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+These songs to Rudra of the firm bow,  
+of swift arrows, the self-ruling god,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Dem Gott mit starkem Bogen, schnellen Pfeilen bringt, dem unumschränkten Herrscher Rudra dieses Lied, Dem unbesiegten Führer, der den Sieg gewinnt, und scharfe Waffen führt; er höre uns.
@@ -353,15 +359,6 @@ Dem Gott mit starkem Bogen, schnellen Pfeilen bringt, dem unumschränkten Herrsc
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-These songs to Rudra of the firm bow,  
-of swift arrows, the self-ruling god,
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -370,39 +367,338 @@ of swift arrows, the self-ruling god,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 
 त्वा᳓दत्तेभी+++(←"त्वा" इति दत्तं यस्य तत्?)+++ रुद्र श᳓न्तमेभिः ।   
 शतँ᳓ हि᳓मा **अशीय** भेषजे᳓भिः ।  
 व्य् अ᳓स्म᳓द्-द्वे᳓षो वि-तरव्ँ᳓+++(←तरप्)+++, व्यँ᳓हः ।   
-व्य् अ᳓मीवाँश्+++(=रोगान्)+++ **चातयस्वा** वि᳓षूचीः+++(=विविधगतियुक्तान्)+++ ॥ 47 ॥  
+व्य् अ᳓मीवाँश्+++(=रोगान्)+++ **चातयस्वा** वि᳓षूचीः+++(=विविधगतियुक्तान्)+++ ॥ 47 ॥
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/02/033/02_tvAdattebhI_rudra.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-<details><summary>Gemini 3.8 Flash</summary>
-
-unconquerable, overpowering, the bountiful,
+- देवता - रुद्रः
+- ऋषिः - गृत्समद (आङ्गिरसः शौनहोत्रः पश्चाद्) भार्गवः शौनकः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Thomson & Solcum</summary>
+
+त्वा᳓दत्तेभी रुदर+ शं᳓तमेभिः  
+शतं᳓ हि᳓मा अशीय भेषजे᳓भिः  
+वि᳓ अस्म᳓द् द्वे᳓षो वितरं᳓ वि᳓ अं᳓हो  
+वि᳓ अ᳓मीवाश् चातयस्वा वि᳓षूचीः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Normal
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+rudra ← rudrá- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+śáṁtamebhiḥ ← śáṁtama- (nominal stem)  
+{case:INS, gender:N, number:PL}
+
+tvā́dattebhiḥ ← tvā́datta- (nominal stem)  
+{case:INS, gender:N, number:PL}
+
+aśīya ← √naś- 1 (root)  
+{number:SG, person:1, mood:OPT, tense:AOR, voice:MED}
+
+bheṣajébhiḥ ← bheṣajá- (nominal stem)  
+{case:INS, gender:N, number:PL}
+
+hímāḥ ← hímā- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+śatám ← śatá- (nominal stem)  
+{case:ACC, gender:N, number:SG}
+
+áṁhaḥ ← áṁhas- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+asmát ← ahám (pronoun)  
+{case:ABL, number:PL}
+
+dvéṣaḥ ← dvéṣas- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+ví ← ví (invariable)  
+{}
+
+ví ← ví (invariable)  
+{}
+
+vitarám ← vitarám (invariable)  
+{}
+
+ámīvāḥ ← ámīvā- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+cātayasva ← √cat- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:MED}
+
+ví ← ví (invariable)  
+{}
+
+víṣūcīḥ ← víṣvañc- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+त्वाद॑त्तेभी रुद्र॒ शन्त॑मेभिः श॒तं हिमा॑ अशीय भेष॒जेभिः॑ ।  
+व्य१॒॑स्मद्द्वेषो॑ वित॒रं व्यंहो॒ व्यमी॑वाश्चातयस्वा॒ विषू॑चीः ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 त्वाद॑त्तेभी रुद्र॒ शन्त॑मेभिः ।   
 श॒तँ हिमा॑ अशीय भेष॒जेभिः॑ ।  
 व्य॑स्मद्द्वेषो॑ वित॒रव्व्यँँहः॑ ।   
-व्यमी॑वाँश्चातयस्वा॒ विषू॑चीः ॥ 47 ॥  
+व्यमी॑वाँश्चातयस्वा॒ विषू॑चीः ॥ 47 ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+<details><summary>पद-पाठः</summary>
+
+त्वाऽद॑त्तेभिः । रु॒द्र॒ । शम्ऽत॑मेभिः । श॒तम् । हिमाः॑ । अ॒शी॒य॒ । भे॒ष॒जेभिः॑ ।  
+वि । अ॒स्मत् । द्वेषः॑ । वि॒ऽत॒रम् । वि । अंहः॑ । वि । अमी॑वाः । चा॒त॒य॒स्व॒ । विषू॑चीः ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
 त्वा᳓दत्ते । अभी । रुद्र । श᳓न्तम् । एभिः । शत᳓म् । हि᳓माः । अशीय । भेषजे᳓भिः । वि᳓ । अस्म᳓त् । द्वे᳓षः । वितर᳓व्व्यं᳓म् । हः । वि᳓ । अ᳓मीवान् । चातयस् । वा । वि᳓षूचीः ।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *tvādattebhī* ← *tvādattebhiḥ* ← *tvādatta*
+- \[noun\], instrumental, plural, neuter
+
+_________
+
+- *rudra*
+- \[noun\], vocative, singular, masculine
+- “Shiva; Rudra; eleven; rudra \[word\]; eleventh.”
+
+_________
+
+- *śantamebhiḥ* ← *śaṃtama*
+- \[noun\], instrumental, plural, neuter
+- “beneficent.”
+
+_________
+
+- *śataṃ* ← *śatam* ← *śata*
+- \[noun\], accusative, singular, neuter
+- “hundred; one-hundredth; śata \[word\].”
+
+_________
+
+- *himā* ← *hima*
+- \[noun\], accusative, plural, neuter
+- “snow; frost; hima \[word\]; winter; tin; silver; pearl;
+    sauvīrāñjana; year; ague; Himalayas; coldness.”
+
+_________
+
+- *aśīya* ← *aś*
+- \[verb\], singular, Aorist optative
+- “get; reach; enter (a state).”
+
+_________
+
+- *bheṣajebhiḥ* ← *bheṣaja*
+- \[noun\], instrumental, plural, neuter
+- “drug; medicine; herb; bheṣaja \[word\]; remedy; reagent.”
+
+_________
+
+- *vy* ← *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *asmad* ← *asmat* ← *mad*
+- \[noun\], ablative, plural
+- “I; mine.”
+
+_________
+
+- *dveṣo* ← *dveṣaḥ* ← *dveṣas*
+- \[noun\], accusative, singular, neuter
+- “hostility; enemy.”
+
+_________
+
+- *vitaraṃ* ← *vitaram*
+- \[adverb\]
+
+_________
+
+- *vy* ← *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *aṃho* ← *aṃhaḥ* ← *aṃhas*
+- \[noun\], accusative, singular, neuter
+- “trouble; sin.”
+
+_________
+
+- *vy* ← *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *amīvāś* ← *amīvāḥ* ← *amīvā*
+- \[noun\], accusative, plural, feminine
+- “disease; affliction.”
+
+_________
+
+- *cātayasvā* ← *cātay* ← *√cat*
+- \[verb\], singular, Present imperative
+- “chase away.”
+
+_________
+
+- *viṣūcīḥ* ← *viṣvañc*
+- \[noun\], accusative, plural, feminine
+- “dispersed; viṣvañc \[word\].”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+रुद्र- वेगाधिदैवत। त्वादत्तेभिः- त्वद्दत्तैः। शंतमेभिः- शिवैः। भेषजेभिः- भैषज्यैः। शतं हिमाः-  शतसंवत्सरम्। अशीय- आयुषं भुञ्जेयम्। अस्मत्- अस्मत्तः। द्वेषः- द्वेषभावनम्। वितरम्-  नाशय। अंहः- अघम्। वि- पृथक्कुरु। अमीवाः- रोगान्। चातयस्व- नाशय। विषूचीः-  नानाकुत्सितगतीः। चातयस्व॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हेरुद्र त्वादत्तेभिः त्वयादत्तैः शन्तमेभिः अतिशयेनसुखकरैर्भेषजेभिः भेषजैरौषधैः शतं हिमाः शतंहेमन्तान् शतंसंवत्सरान् अशीय व्याप्नुयाम् अश्नोतेर्लिङि छान्दसोविकरणस्यलुक् अपिच अस्म- दस्मत्तः द्वेषोद्वेष्टृन् विचातयस्व विनाशय तथा अंहः पापंवितरमत्यन्तं विचातयस्व अमीवाः रोगान् विषूचीः विषुनानाअञ्चतीः क्रुत्स्नशरीरव्यापकान् रोगान् विचातयस्व अस्मत्तः पृथक् कृत्यविना- शय ॥ २ ॥
 </details>
 
 <details><summary>सायण-टीका</summary>
 
 हे रुद्र **त्वा दत्तेभिः** त्वयाऽस्मभ्यं दत्तैः शंतमेभिः सुखतमैः **भेषजेभिः** ओषधैः **शतं हिमाः** शतसंख्याकान् संवत्सरान् **अशीय** प्राप्नुयाम् । **द्वेषः** द्वेषिणः शत्रून् अस्मद्विचातयस्व **अस्मत्तो** वियोजयस्व । नात्र वियोगमात्रं किंतु वितरं अतिशयेन वियोगं कुरु । अंहः पापं विचातयस्व । अमीवान् रोगान् विषूचीर् विविधगतियुक्तान् कृत्वा विचातयस्व ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Nourished by the curative vegetables which are bestowed by you, may I live a hundred winters; extirpate mine enemies, my exceeding sin, and my manifold infirmities.”
 </details>
+
+<details><summary>Jamison Brereton</summary>
+
+Through the remedies given by you that bring best luck, Rudra, might  I reach a hundred winters.  
+Banish hatred away from us, very far away, distress away, and afflictions  away, widely scattered.
+</details>
+
+<details><summary>Griffith</summary>
+
+With the most saving medicines which thou givest, Rudra, may I attain a hundred winters.  
+     Far from us banish enmity and hatred, and to all quarters maladies and trouble.
+</details>
+
+<details><summary>Macdonell</summary>
+
+By thy most wholesome remedies, O Rudra, Thy gifts, I would attain a hundred autumns. Drive far away from us distress and hatred, Drive far away, wide-scattered, all diseases.
+</details>
+
+<details><summary>Geldner</summary>
+
+Durch deine heilsamsten Arzeneien, die du gibst, o Rudra, möchte ich hundert Winter erleben. Jage die Anfeindungen, die Not weit weg von uns, treib die Krankheiten auseinander!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+unconquerable, overpowering, the bountiful,
+</details>
+
+<details><summary>Grassmann</summary>
+
+Lass mich durch deine besten Arzeneien, o Rudra, hundert Jahre noch erleben; Vertreib weit von uns hinweg die Feindschaft, nach allen Seiten Siechthum und Bedrängniss.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+С помощью данных тобою самых целебных лекарств, о Рудра,  
+Я хочу прожить сто зим!  
+Прочь от нас подальше ненависть, прочь нужду,  
+Прочь болезни разгони во все стороны!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- रुद्रः
+- गृत्समदः शौनकः
+- पङ्क्तिः
+- पञ्चमः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर वैद्य विषय को अगले मन्त्र में कहा है।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (रुद्र) सर्वरोग दोषों के निवारनेवाले वैद्यराज ! आप हम लोगों को (वि,चातयस्व) विशेष कर जाँचें (त्वादत्तेभिः) आपसे दी हुई (शंतमेभिः) अतीव सुख करनेवाली (भेषजेभिः) औषधों से (विषूचीः) समग्र शरीर में व्याप्त (अमीवाः) रोगों को दूर करो, और आप (अस्मत्) हमसे हमारे (द्वेषः) वैरियों को वा ईर्ष्या आदि दोषों को और (वितरम्) विशेषता से उल्लंघन करने योग्य (अंहः) पाप भरे हुए कर्म वा कुपथ्यादि कर्म को दूर करें जिससे मैं (शतम्) सौ (हिमाः) संवत्सर आनन्द को (वि,अशीय) विशेष कर प्राप्त होऊँ ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे वैद्य लोगो ! तुम अत्युत्तम ओषधियों से सब के बड़े-बड़े रोगों को निवारण करके रागद्वेषों को और उन्माद आदि दोषों को अलग कर शतवर्ष आयु जिनकी ऐसे मनुष्यों को सिद्ध करो ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे रुद्र वैद्यराज त्वमस्मान्वि चातयस्व त्वादत्तेभिश्शंतमेभिर्भेषजिभिर्विषूचीरमीवा वियोजयेर्दूरे कुर्याः। त्वमस्मद्द्वेषो वितरमंहश्च वियोजय यतोऽहं शतं हिमा आनन्दं व्यशीय ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनर्वैद्यविषयमाह।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (त्वादत्तेभिः) त्वया दत्तेभिः (रुद्र) सर्वरोगदोषनिवारक (शन्तमेभिः) अतिशयेन सुखकारकैः (शतम्) (हिमाः) संवत्सरान् (अशीय) प्राप्नुयाम् (भेजषेभिः) औषधैः (वि) (अस्मत्) अस्माकं सकाशात् (द्वेषः) द्वेष्टॄन् ईर्ष्यादीन् दोषान् वा (वितरम्) विशेषेण तरणीयमुल्लङ्घनीयम् (वि) (अंहः) पापात्मकं कर्म कुपथ्यादिकं वा (वि) (अमीवाः) रोगान् (चातयस्व) याचयस्व। अत्रान्येषामपीति दीर्घः (विषूचीः) समग्रशरीरव्यापकान् रोगान् ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे वैद्या यूयं अत्युत्तमैरौषधैः सर्वेषां महतो रोगान्निवार्य्य रागद्वेषोन्मादादिदोषाँश्च वियोज्य शतवार्षिकान्प्रायो जनान् कुरुत ॥२॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे वैद्यांनो! तुम्ही अत्युत्तम औषधीने सर्वात मोठमोठ्या रोगांचे निवारण करून रागद्वेषांना व उन्माद इत्यादी दोषांना दूर करून ज्यांचे आयुष्य शंभर वर्षे राहील अशी माणसे तयार करा. ॥ २ ॥
+</details>
+</details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1335,6 +1631,12 @@ Let thy goodwill, O father of the Maruts, Light on us: part us not from Sūrya's
 Deine Huld soll kommen, du Vater der Marut, verwehr uns nicht den Anblick der Sonne ! Es möge unser Kriegsmann zu Roß verschont bleiben. Wir möchten uns durch deine Kinder fortpflanzen, o Rudra.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+May your favor come, O father of the Maruts!  
+Do not separate us from the sight of the sun!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Es nahe deine Huld, o Marut-Vater, nicht halte fern uns von der Sonne Anblick; Der Held sei huldreich unsern schnellen Rossen, lass fort uns leben, Rudra, in den Kindern.
@@ -1402,15 +1704,6 @@ Es nahe deine Huld, o Marut-Vater, nicht halte fern uns von der Sonne Anblick; D
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-May your favor come, O father of the Maruts!  
-Do not separate us from the sight of the sun!
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1733,6 +2026,11 @@ So brown-hued, mighty Rudra, widely famous, Here to our invocations be attentive
 So sei es, du rotbrauner, staunenerregender Bulle, daß du weder zürnest noch tötest, o Gott. Sei hier, o Rudra, ein Ruferhörer ! Wir möchten das große Wort führen als die Meister in der weisen Rede.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+May our hero hold his own upon his steed!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Als solcher dich, o brauner Stier, erweisend, der nicht, o Gott, du zürnest, noch vertilgest, Sei unsres Rufs Erhörer hier, o Rudra; lasst laut im Chore bei dem Fest uns singen.
@@ -1795,11 +2093,3 @@ Als solcher dich, o brauner Stier, erweisend, der nicht, o Gott, du zürnest, no
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-May our hero hold his own upon his steed!
-</details>
-</details>

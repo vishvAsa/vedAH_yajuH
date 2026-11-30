@@ -431,6 +431,14 @@ every point through the hymn). ⌊Ppp. *parāśarī*, as at 66. 2.⌋
 Forth from his dwelling drive that man, the foeman who assaileth us: Through the Expellent sacrifice hath Indra rent and mangled him.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+'Thrust that one out of his home,  
+the rival who fights against \[us\]!  
+With the repelling oblation  
+Indra shattered him.
+</details>
+
 <details><summary>मूलम् - शौनकम्</summary>
 
 निर॒मुं नु॑द॒ ओक॑सः स॒पत्नो॒ यः पृ॑त॒न्यति॑।  
@@ -525,17 +533,6 @@ Forth from his dwelling drive that man, the foeman who assaileth us: Through the
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-'Thrust that one out of his home,  
-the rival who fights against \[us\]!  
-With the repelling oblation  
-Indra shattered him.
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
 

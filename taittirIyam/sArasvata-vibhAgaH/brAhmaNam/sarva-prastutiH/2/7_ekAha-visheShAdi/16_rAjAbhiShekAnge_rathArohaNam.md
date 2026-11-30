@@ -141,6 +141,14 @@ The far-darting, powerful one, the winged one,
 The fires which are furtherers, further us.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The two hooks and nooks on both sides of the chariot,  
+moving along through the darkness, following the front of the wind,  
+far-darting, possessing sensory power, winged—  
+may those Agnis, fulfilling, bear us across.
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 अ॒ङ्कौ न्य॒ङ्काव॒भितो॒ रथय्ँ॒यौ   
@@ -192,17 +200,6 @@ The fires which are furtherers, further us.
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-The two hooks and nooks on both sides of the chariot,  
-moving along through the darkness, following the front of the wind,  
-far-darting, possessing sensory power, winged—  
-may those Agnis, fulfilling, bear us across.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -607,6 +604,23 @@ Best charioteer of charioteers,
 True lord and lord of strength.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+so may Savitṛ make you.  
+All songs have magnified Indra,  
+expansive as the sea,  
+the best chariot-fighter of chariot-fighters,  
+the true lord, master of spoils.
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+All songs have magnified Indra,  
+wide as the sea,  
+the greatest charioteer among charioteers,  
+the true lord, the master of prizes.
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 इन्द्रव्ँ॒विश्वा॑ अवीवृधन्त्समु॒द्रव्य॑चस॒ङ्गिरः॑ ।  
@@ -647,17 +661,6 @@ True lord and lord of strength.
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-All songs have magnified Indra,  
-wide as the sea,  
-the greatest charioteer among charioteers,  
-the true lord, the master of prizes.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -846,6 +849,15 @@ also, most ungrammatically, takes *enā́* at the beginning as ends "those
 These, compassing the tiger, rouse the lion to great joy and bliss. As strong floods purify the standing ocean, so men adorn the leopard in the waters
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+hear that, O Aśvins, you two who bring good fortune!  
+\[I have removed\] your wrath; lift up the highest \[plank\].  
+Clasping the tiger with this \[formula\],  
+they urge the lion toward great good fortune;  
+like the easily invoked sea standing firm,
+</details>
+
 <details><summary>मूलम् - शौनकम्</summary>
 
 ए॒ना व्या॒घ्रं प॑रिषस्वजा॒नाः सिं॒हं हि॑न्वन्ति मह॒ते सौभ॑गाय।  
@@ -934,18 +946,6 @@ These, compassing the tiger, rouse the lion to great joy and bliss. As strong fl
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-hear that, O Aśvins, you two who bring good fortune!  
-\[I have removed\] your wrath; lift up the highest \[plank\].  
-Clasping the tiger with this \[formula\],  
-they urge the lion toward great good fortune;  
-like the easily invoked sea standing firm,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

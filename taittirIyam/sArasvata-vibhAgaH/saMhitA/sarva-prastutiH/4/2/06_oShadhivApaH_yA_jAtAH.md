@@ -1342,21 +1342,82 @@ Von Feigenholz ist euer Bett, das Nestchen ist vom Bohnenbaum; Ihr wäret mir vi
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/06_oShadhivApaH_yA_jAtAH/07_yad_ahav.N.md">
+<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/11_yadimA_vAjayannahamoShadhIrhasta.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
-<details><summary>Keith</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-In that in strength I seize  
-These plants in my hand,  
-The soul of the disease perisheth,  
-As before one that taketh alive.
+- देवता - ओषधीस्तुतिः
+- ऋषिः - भिषगाथर्वः
+- छन्दः - अनुष्टुप्
 </details>
 
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>Thomson & Solcum</summary>
 
-When I, seeking prize, take these plants in hand,  
-the self of the consumption perishes, as before one who seizes alive.
+य᳓द् इमा᳓ वाज᳓यन्न् अह᳓म्  
+ओ᳓षधीर् ह᳓स्त आदधे᳓  
+आत्मा᳓ य᳓क्ष्मस्य नश्यति  
+पुरा᳓ जीवगृ᳓भो यथा
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; epic anuṣṭubh (292)  
+popular;; epic anuṣṭubh (292)  
+popular;; epic anuṣṭubh (292)  
+popular;; epic anuṣṭubh (292)
+_________
+**Morph**  
+ahám ← ahám (pronoun)  
+{case:NOM, number:SG}
+
+imā́ḥ ← ayám (pronoun)  
+{case:NOM, gender:F, number:PL}
+
+vājáyan ← √vājay- 2 (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:ACT}
+
+yát ← yá- (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+ādadhé ← √dhā- 1 (root)  
+{number:SG, person:1, mood:IND, tense:PRS, voice:MED}
+
+háste ← hásta- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+óṣadhīḥ ← óṣadhī- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+ātmā́ ← ātmán- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+naśyati ← √naś- 2 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+yákṣmasya ← yákṣma- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+jīvagŕ̥bhaḥ ← jīvagŕ̥bh- (nominal stem)  
+{case:ABL, gender:F, number:SG}
+
+purā́ ← purā́ (invariable)  
+{}
+
+yathā ← yathā (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+यदि॒मा वा॒जय॑न्न॒हमोष॑धी॒र्हस्त॑ आद॒धे ।  
+आ॒त्मा यक्ष्म॑स्य नश्यति पु॒रा जी॑व॒गृभो॑ यथा ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -1380,6 +1441,22 @@ the self of the consumption perishes, as before one who seizes alive.
 </details>
 
 <details><summary>पद-पाठः</summary>
+
+यत् । इ॒माः । वा॒जय॑न् । अ॒हम् । ओष॑धीः । हस्ते॑ । आ॒ऽद॒धे ।  
+आ॒त्मा । यक्ष्म॑स्य । न॒श्य॒ति॒ । पु॒रा । जी॒व॒ऽगृभः॑ । य॒था॒ ॥
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+यत्। इ॒माः। वा॒जय॑न्। अ॒हम्। ओष॑धीः। हस्ते॑। आ॒द॒ध इत्या॑ऽद॒धे। आ॒त्मा। यक्ष्म॑स्य। न॒श्य॒ति॒। पु॒रा। जी॒व॒गृभ॒ इति॑ जीव॒ऽगृभः॑। य॒था॒। ८५।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+यत्। इ॒माः। वा॒जय॑न्। अ॒हम्। ओष॑धीः। हस्ते॑। आ॒द॒ध। इत्या॑ऽद॒धे। आ॒त्मा। यक्ष्म॑स्य। न॒श्य॒ति॒। पु॒रा। जी॒व॒गृभ॒ इति॑ जीव॒ऽगृभः॑। य॒था॒। ११।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 यत् । अ॒हम् । वा॒जय॑न् । इ॒माः । ओष॑धीः । हस्ते॑ । आ॒द॒ध इत्या॑-द॒धे ॥ आ॒त्मा । यक्ष्म॑स्य । न॒श्य॒ति॒ । पु॒रा । जी॒व॒गृभ॒ इति॑ जीव-गृभः॑ । य॒था॒ ॥
 </details>
@@ -1423,10 +1500,256 @@ the self of the consumption perishes, as before one who seizes alive.
 - यथा
 </details>
 
+<details><summary>Hellwig Grammar</summary>
+
+-   *yad* ← *yat*
+- \[adverb\]
+- “once \[when\]; because; that; if; how.”
+
+_________
+
+- *imā* ← *imāḥ* ← *idam*
+- \[noun\], accusative, plural, feminine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *vājayann* ← *vājayan* ← *vājay* ← *√vaj*
+- \[verb noun\], nominative, singular
+- “incite.”
+
+_________
+
+- *aham* ← *mad*
+- \[noun\], nominative, singular
+- “I; mine.”
+
+_________
+
+- *oṣadhīr* ← *oṣadhīḥ* ← *oṣadhī*
+- \[noun\], accusative, plural, feminine
+- “herb; plant; drug; herb.”
+
+_________
+
+- *hasta* ← *haste* ← *hasta*
+- \[noun\], locative, singular, masculine
+- “hand; hand; proboscis; hasta \[word\]; autograph.”
+
+_________
+
+- *ādadhe* ← *ādhā* ← *√dhā*
+- \[verb\], singular, Present indikative
+- “put; conceive; ignite; keep; effect; fuel; lend; cover; direct.”
+
+_________
+
+- *ātmā* ← *ātman*
+- \[noun\], nominative, singular, masculine
+- “self; nature; Ātman; mind; soul; self; body; character; ātman
+    \[word\]; person; life; peculiarity.”
+
+_________
+
+- *yakṣmasya* ← *yakṣma*
+- \[noun\], genitive, singular, masculine
+- “tuberculosis; disease; pulmonary tuberculosis.”
+
+_________
+
+- *naśyati* ← *naś*
+- \[verb\], singular, Present indikative
+- “disappear; vanish; gasify; fail; perish; lose; bhasmībhū.”
+
+_________
+
+- *purā*
+- \[adverb\]
+- “once; earlier; first; purā \[indecl.\].”
+
+_________
+
+- *jīvagṛbho* ← *jīvagṛbhaḥ* ← *jīvagṛbh*
+- \[noun\], genitive, singular, masculine
+
+_________
+
+- *yathā*
+- \[adverb\]
+- “equally; as; so that; like; how; yathā \[word\]; that; wherein.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+४    यत्- यदा। वाजयन्- बलमुत्पादयन्। इमाः- एताः। ओषधीः। हस्ते। आदधे- धृतवानस्मि।  तदा। पुरा। जीवगृभः- जीवग्राहिणः। यथेन्द्रायुधाद्विनश्यन्ति तथा। यक्ष्मस्य- रोगस्य। आत्मा-  मूलम्। नश्यति॥११॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**अहं** **यत्** यदि **इमाः** ओषधीः **हस्त** **आदधे** आधारयामि । किं कुर्वन् । **वाजयन्** रुग्णं बलिनं कुर्वन् । ततः **पुरा** **यक्ष्मस्य** रोगस्य **आत्मा** **नश्यति** नष्टो भवति **जीवगृभो** **यथा** । जीवानां शकुन्यादीनां ग्राहकाद्व्याधाद्यथा जीवा नश्यन्ति तद्वत् । यद्वा । जीवगृभो मृत्योः सकाशाज्जीवोऽपह्रियते तद्वत् ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+यद् इमाः।  
+यदैव इमा वाजयन् [[पूजयनहमोषधीः|पूजयन्न् अहम् ओषधीः]] हस्ते आदधे आस्थापयामि।  
+अथानन्तरम् एव।  
+आत्मा यक्ष्मस्य व्याधेः नश्यति।  
+कथम् इव।  
+पुरा जीवगृभो यथा।  
+जीवन्न् एव हिंसार्थं यो गृह्यते पशुर् वान्यो वा मनुष्यादिः स जीवगृप् तस्य जीवगृभः प्राग् एव वध्यासं इति विषादान् मृतो ऽहम् इति मन्यमानस्य यथात्मा [[नश्येतेवं|नश्येद् एवं]] व्याधेर् आत्मा नश्यति यदाहम् ओषधीर् हस्त आदध इति संबन्धः॥ ८५॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+यत् यदा इमा ओषधीः वाजयन् पूजयन् मानयन् [[सन् ’|सन्]] अहं हस्ते स्व-करे आदधे स्थापयामि तदैव यक्ष्मस्य व्याधेर् आत्मा स्वरूपं पुरा भक्षणात् प्राग् एव नश्यति किं पुनर् भक्षणेनेति भावः।  
+तत्र दृष्टान्तः।  
+जीव-गृभो यथा जीवन् सन्न् एव यो हिंसार्थं गृह्यते आघात-स्थानं नीयते स जीव-गृप् तस्य जीव-गृभो वधात् प्राग् [[एवातिविषदान्|एवाति-विषादान्]] मृतो ऽहम् इति मन्यमानस्य मनुष्यस्यात्मा यथा नश्यति नष्ट-प्रायो भवति तथौषधौ हस्ते धृतायां व्याधेर् आत्मा नश्यतीत्य् अर्थः॥ ८५॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+अथैकादशी 'यद् इमा वाजयन्न् अहम् ओषधीर् हस्त आदधे । आत्मा यक्ष्मस्य नश्यति पुरा जीव-गृभो यथा ' इति ।  
+यत् यदा 'अहं वाजयन् अन्नम् इच्छन् 'इमाः ओषधीः 'हस्ते आदधामि, तदानीम् एव यक्ष्मस्य क्षुद्-आदि-रोगस्य आत्मा स्वरूपं पुरा नश्यति भोजनात् प्राग् एव नष्टम् अवश्यं भवति ।  
+तत्र दृष्टान्तः- यथा लोके धीवरैर् जीवस्य [[शशादेर्यहणात्|शशादेर् ग्रहणात्]] पुरा भीतः शशः कर्णाभ्यां नेत्रे पिधाय [[भूमि|भूमिं]] संश्लिष्टो मृत इव तिष्ठति तद्वत् ॥११॥
+
+आ 'यद् इमा वाजयन् ' [ इति ] ।  
+इमाः ओषधयः यत् यं वाजयन् अवाजयन् ।  
+वाजि पूजार्थः ।  
+अपूजयन् ।  
+सः अहम् ओषधीः 'हस्ते 'आदधे आस्थापयामि ।  
+ततो ऽनन्तरम् "आत्मा यक्ष्मस्य व्याधेः आत्मा स्वरूपं नश्यति ।  
+'पुरा जीव-गृभो यथा ' ।  
+जीवन्न् एव हिंसार्थं यो गृह्यते पशुर् वा अन्यो वा मनुष्यादिः स [[जीवगृम्|जीव-गृप्]] ।  
+तस्य 'जीव-गृभः वधात् प्राग् एव अतिविषादात् मृतो ऽहम् इति मन्यमानः स्वयम् आत्मा यथा नश्येत् एवं व्याधेर् आत्मापि स्वयं नश्यति ॥ ११ ॥
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 यद्यदाऽहं वाजयन्नन्नमिच्छन्निमा ओषधीर्हस्त आदधामि तदानीमेव यक्ष्मस्य क्षुधादिरोगस्याऽऽत्मा स्वरूपं पुरा नश्यति भोजनात्प्रगेव नष्टसदृशो भवति ।  
 तत्र दृष्टान्तः—यथा लोके जीवगृभो धीवरैर्जीवस्य शशादेर्ग्रहणात्पुरा भीतः शशः कर्णाभ्यां नेत्रे पिधाय भूमिसंश्लिष्टो मृत इव तिष्ठति तद्वत्।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर भी उसी विषय को अगले मन्त्र में कहा है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! (यथा) जिस प्रकार (पुरा) पूर्व (वाजयन्) प्राप्त करता हुआ (अहम्) मैं (यत्) जो (इमाः) इन (ओषधीः) ओषधियों को (हस्ते) हाथ में (आदधे) धारण करता हूँ, जिनसे (जीवगृभः) जीव के ग्राहक व्याधि और (यक्ष्मस्य) क्षय=राजरोग का (आत्मा) मूलतत्त्व (नश्यति) नष्ट हो जाता है, उन ओषधियों को श्रेष्ठ युक्तियों से उपयोग में लाओ ॥८५ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। मनुष्यों को चाहिये कि सुन्दर हस्तक्रिया से ओषधियों को सिद्ध कर ठीक-ठीक क्रम से उपयोग में ला और क्षय आदि बड़े रोगों को निवृत्त करके आनन्द के लिये प्रयत्न करें ॥८५ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+पुनस्तमेव विषयमाह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्याः ! यथा पुरा वाजयन्नहं ओषधीर्हस्त आदधे याभ्यो जीवगृभो यक्ष्मस्यात्मा नश्यति, ताः सद्युक्त्योपयुञ्जताम् ॥८५ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। मनुष्यैः सुहस्तक्रिययौषधीः संसाध्य यथाक्रममुपयोज्य यक्ष्मादिरोगान्निवार्य्य नित्यमानन्दाय प्रयतितव्यम् ॥८५ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. माणसांनी स्वतः औषध तयार करून योग्य रीतीने उपयोगात आणावे व क्षयरोग इत्यादी भयंकर रोगांना नष्ट करून सदैव आनंद प्राप्त करण्याचा प्रयत्न करावा.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“As soon as I take these plural nts in my **hand** making (the sick man) strong, the **soul** of the maladyperishes before (their application) as (life is driven away from the presence) of the seizer of life.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Seizer of life: or,as (lives are destroyed) from the seizing of lives, i.e., from the hunting of birds etc.
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+When I take these plants in my hand, invigorating them,  
+the very self of the sickness perishes, as if before being captured alive.
+</details>
+
+<details><summary>Griffith</summary>
+
+When, bringing back the vanished strength, I hold these herbs within my hand,  
+     The spirit of disease departs ere he can seize upon the life.
+</details>
+
+<details><summary>Geldner</summary>
+
+Wenn ich nach dem Siegerpreis, dem Gewinn verlangend die Kräuter in die Hand nehme, so entweicht der Lebensgeist der Schwindsucht wie vor dem, der lebendig einfängt.
+</details>
+
+<details><summary>Keith</summary>
+
+In that in strength I seize  
+These plants in my hand,  
+The soul of the disease perisheth,  
+As before one that taketh alive.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+When I, seeking prize, take these plants in hand,  
+the self of the consumption perishes, as before one who seizes alive.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Wenn ich, ihr Arzeneien, euch in meine Hände drohend fass', So macht das Siechthum sich davon, es bangt ihm vor des Häschers Griff.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Когда я, стремясь к победе,  
+Беру в руку эти растения,  
+Жизненный дух чахотки исчезает,  
+Как перед ловчим живых.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- औषधीस्तुतिः
+- भिषगाथर्वणः
+- अनुष्टुप्
+- गान्धारः
+
+- वैद्यो देवता
+- भिषगृषिः
+- अनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यत्) जब (अहम्) मैं (वाजयन्) रोगी के लिये स्वास्थ्यबल को देता हुआ-देने के हेतु (इमाः)इन (ओषधीः) ओषधियों को (हस्ते) हाथ में (आदधे) चिकित्सा के लिए लेता हूँ-ग्रहण करता हूँ, तो (यक्ष्मस्य) रोग का (आत्मा) आत्मा-स्वरूप या मूल्य (पुरा) पूर्व ही (नश्यति) नष्ट हो जाता है (जीवगृभः-यथा) जीवों के ग्रहण करनेवाले पकड़नेवाले के पास से जीव जैसे भाग जाते हैं ॥११॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  वैद्य चिकित्सा करने में ऐसे कुशल हों तथा प्रसिद्ध हों कि जैसे ही ओषधियों को चिकित्सा के लिए प्रयोग करें, रोगी को यह अनुभव हो कि ओषधी सेवन से पहले ही मेरा रोग भाग रहा है तथा वैद्य भी ओषधी देने के साथ-साथ उसे आश्वासन दे कि तेरा रोग तो अब जा रहा है ॥११॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यत्-अहं वाजयन्) यदाऽहं रोगिणे बलं स्वास्थ्यबलं प्रयच्छन् (इमाः-ओषधीः-हस्ते-आदधे) एना ओषधीः स्वहस्ते गृह्णामि (तदा यक्ष्मस्य-आत्मा पुरा नश्यति) रोगस्य स्वरूपं मूलं पूर्वमेव नष्टं भवति (जीवगृभः-यथा) जीवानां ग्रहीतुः सकाशाद् जीवाः पलायन्ते तथा ॥११॥
 </details>
 </details>
 
@@ -1590,15 +1913,97 @@ Remove whatever is unwell.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/06_oShadhivApaH_yA_jAtAH/10_anyA_vo.md">
+<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/14_anyA_vo.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
-<details><summary>Keith</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-Let one of you aid another,  
-Let one be of assistance to another;  
-All the plants in unison  
-Do ye further this speech of mine.
+- देवता - ओषधीस्तुतिः
+- ऋषिः - भिषगाथर्वः
+- छन्दः - अनुष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+अन्या᳓ वो अन्या᳓म् अवतु  
+अन्या᳓न्य᳓स्या उ᳓पावत  
+ताः᳓ स᳓र्वाः संविदाना᳓  
+इद᳓म् मे प्रा᳓वता व᳓चः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; epic anuṣṭubh (292)  
+popular;; epic anuṣṭubh (292)  
+popular;; epic anuṣṭubh (292)  
+popular;; epic anuṣṭubh (292)
+_________
+**Morph**  
+anyā́ ← anyá- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+anyā́m ← anyá- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+avatu ← √avⁱ- (root)  
+{number:SG, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+vaḥ ← tvám (pronoun)  
+{case:ACC, number:PL}
+
+anyā́ ← anyá- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+anyásyai ← anyá- (nominal stem)  
+{case:DAT, gender:F, number:SG}
+
+avata ← √avⁱ- (root)  
+{number:PL, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+úpa ← úpa (invariable)  
+{}
+
+saṁvidānā́ḥ ← √vid- 2 (root)  
+{case:NOM, gender:F, number:PL, tense:PRF, voice:MED}
+
+sárvāḥ ← sárva- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+tā́ḥ ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:F, number:PL}
+
+avata ← √avⁱ- (root)  
+{number:PL, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+idám ← ayám (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+me ← ahám (pronoun)  
+{case:DAT, number:SG}
+
+prá ← prá (invariable)  
+{}
+
+vácaḥ ← vácas- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अ॒न्या वो॑ अ॒न्याम॑वत्व॒न्यान्यस्या॒ उपा॑वत ।  
+ताः सर्वाः॑ संविदा॒ना इ॒दं मे॒ प्राव॑ता॒ वचः॑ ॥
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+अन्या᳓ वो अन्या᳓मवत्त्वन्यान्यस्या उपावत।  
+ता᳓स्स᳓र्वास्संविदाना᳓ इदं᳓ मे प्रा᳓वता व᳓चः
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -1616,6 +2021,22 @@ Do ye further this speech of mine.
 </details>
 
 <details><summary>पद-पाठः</summary>
+
+अ॒न्या । वः॒ । अ॒न्याम् । अ॒व॒तु॒ । अ॒न्या । अ॒न्यस्याः॑ । उप॑ । अ॒व॒त॒ ।  
+ताः । सर्वाः॑ । स॒म्ऽवि॒दा॒नाः । इ॒दम् । मे॒ । प्र । अ॒व॒त॒ । वचः॑ ॥
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+अ॒न्या। वः॒। अ॒न्याम्। अ॒व॒तु॒। अ॒न्या। अ॒न्यस्याः॑। उप॑। अ॒व॒त॒। ताः। सर्वाः॑। सं॒वि॒दा॒ना इति॑ सम्ऽवि॒दा॒नाः। इ॒दम्। मे॒। प्र। अ॒व॒त॒। वचः॑। ८८।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+अ॒न्या। वः॒। अ॒न्याम्। अ॒व॒तु॒। अ॒न्या। अ॒न्यस्याः॑। उप॑। अ॒व॒त॒। ताः। सर्वाः॑। सं॒वि॒दा॒ना इति॑ सम्ऽवि॒दा॒नाः। इ॒दम्। मे॒। प्र। अ॒व॒त॒। वचः॑। १४।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 अ॒न्या । वः॒ । अ॒न्याम् । अ॒व॒तु॒ । अ॒न्या । अ॒न्यस्याः॑ । उपेति॑ । अ॒व॒त॒ ॥ ताः । सर्वाः॑ । ओष॑धयः । सव्ँ॒वि॒दा॒ना इति॑ सम्-वि॒दा॒नाः । इ॒दम् । मे॒ । प्रेति॑ । अ॒व॒त॒ । वचः॑ ॥
 </details>
@@ -1640,9 +2061,267 @@ Do ye further this speech of mine.
 - व᳓चः
 </details>
 
+<details><summary>Hellwig Grammar</summary>
+
+-   *anyā* ← *anya*
+- \[noun\], nominative, singular, feminine
+- “other; another(a); remaining; different; anya \[word\]; other than;
+    more(a); fresh; any(a).”
+
+_________
+
+- *vo* ← *vaḥ* ← *tvad*
+- \[noun\], genitive, plural
+- “you.”
+
+_________
+
+- *anyām* ← *anya*
+- \[noun\], accusative, singular, feminine
+- “other; another(a); remaining; different; anya \[word\]; other than;
+    more(a); fresh; any(a).”
+
+_________
+
+- *avatv* ← *avatu* ← *av*
+- \[verb\], singular, Present imperative
+- “support; help; prefer; prefer; like.”
+
+_________
+
+- *anyānyasyā* ← *anyā* ← *anya*
+- \[noun\], nominative, singular, feminine
+- “other; another(a); remaining; different; anya \[word\]; other than;
+    more(a); fresh; any(a).”
+
+_________
+
+- *anyānyasyā* ← *anyasyāḥ* ← *anya*
+- \[noun\], genitive, singular, feminine
+- “other; another(a); remaining; different; anya \[word\]; other than;
+    more(a); fresh; any(a).”
+
+_________
+
+- *upāvata* ← *upāv* ← *√av*
+- \[verb\], plural, Present imperative
+- “help.”
+
+_________
+
+- *tāḥ* ← *tad*
+- \[noun\], nominative, plural, feminine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *sarvāḥ* ← *sarva*
+- \[noun\], nominative, plural, feminine
+- “all(a); whole; complete; sarva \[word\]; every(a); each(a); all;
+    entire; sāṃnipātika; manifold; complete; all the(a); different;
+    overall.”
+
+_________
+
+- *saṃvidānā* ← *saṃvidānāḥ* ← *saṃvid* ← *√vid*
+- \[verb noun\], nominative, plural
+- “agree; know; match; recognize.”
+
+_________
+
+- *idam*
+- \[noun\], accusative, singular, neuter
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *me* ← *mad*
+- \[noun\], genitive, singular
+- “I; mine.”
+
+_________
+
+- *prāvatā* ← *prāv* ← *√av*
+- \[verb\], plural, Present imperative
+- “help; promote.”
+
+_________
+
+- *vacaḥ* ← *vacas*
+- \[noun\], accusative, singular, neuter
+- “statement; command; speech; words; advice; word; voice.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+वः- युष्मासु। अन्या- एका। अन्याम्। अवतु- प्राप्नोतु। अन्या- एका। अन्यस्याः। उपावतु-  उपगच्छतु। युगपदेव ओषधीनामुत्पत्तिसमये एकया अन्यस्या बाधा मा भवत्विति भावः। ताः  सर्वाः। संविदानाः- ऐकमत्यं गताः। मे- मम। वचः- मन्त्रम्। इदम्- इमम्। प्रावत- रक्षत॥१४॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे ओषधयः **वः** युष्माकं मध्ये **अन्या** ओषधिः **अन्याम्** ओषधिम् अवतु प्राप्नोतु । अवतिरत्र गत्यर्थः । तथा अन्यान्यस्याः समीपम् **उपावत** उपगच्छत । एवं याः सन्ति क्षित्यामोषधयः **ता:** **सर्वाः** संविदानाः परस्परमैकमत्यं प्राप्ताः सत्यः **इदं** **मे** मदीयं **वचः** प्रार्थनालक्षणं वचनं **प्रावत** प्ररक्षत ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+शतम् ६००॥  
+अन्या वः।  
+हे ओषधयः, अन्या ओषधिः वः युष्माकम् अन्याम् ओषधिम् अवतु पालयतु।  
+अन्या च ओषधिः अन्यस्याः ओषध्याः प्रभावम् उपावत पुरुष-वचन-व्यत्ययः।  
+उपावतु उपगम्य पालयतु।  
+ता यूयम् एव सर्वाः संविदानाः संगच्छमानाः इदं मे मम प्रावत प्रपालयत।  
+वचः वचनम् आर्षम्॥ ८८॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+हे ओषधयः, वो युष्माकं मध्ये अन्या काचिद् ओषधि-व्यक्तिर् अन्याम् ओषधि-व्यक्तिम् अवतु।  
+तथा रक्षिता अन्यापि अन्यस्या रक्षिकाया उपावत उपावतु उप समीपम् आगत्य पालयतु।  
+पुरुष-वचन-व्यत्ययः।  
+अन्यान्यस्याः प्रभावम् अवतु वा।  
+ताः सर्वास् तथा-विधा ओषधयो यूयं संविदानाः परस्परैकमत्यं गताः सत्यो मे ममेदं वचो वाक्यं प्रार्थना-रूपं प्रावत प्रकर्षेण रक्षत॥ ८८॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+प्रावत प्रकर्षेण रक्षत ॥१४॥
+
+आ ' अन्या वः ' इति ।  
+'वः युष्मान् ओषधीः हे 'अन्या हे ओषधयः, उपावत ।  
+अन्य-पक्षे ऽपि विशेषम् आह - ' अन्याम् अवत्व् अन्या ऽन्यस्याः ।  
+'अन्यस्याः प्रभाववत्याः ओषध्याः "अन्यां [[शक्ति|शक्तिं]] प्रभावं सामर्थ्यम् अन्या काचिद् ओषधिः अवतु रक्षतु ।  
+एवं च सति ताः सर्वाः ओषधयो यूयं "संविदानाः संगम्यमानाः परस्परं संवादं कुर्वाणाश् च ।  
+' इदं मे प्रावता वचः ' ।  
+'मे इदम् उपलभ्यमानं वचः [[आषं|आर्षं]] वचः वचनं वाक्यं यूयं प्रावत इति संबन्धः ॥ १४ ॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[234_9]** Kleine Lücke in T 1, daher unaccentuirt (Small lacuna in T 1, hence unaccented)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 हे ओषधयो वो युष्माकं मध्येऽन्या काचिदोषधिव्यक्तिर-न्यामितरामोषधिव्यक्तिमवतु रक्षतु ।   तथा रक्षिता साऽन्याऽप्यन्यस्या रक्षिकाया उपावत समीपमागत्य तामप्यवतु ।   संभूयकारित्वात्परल्पररक्षकत्वमुचितम् ।   तथाविधाः सर्वा हे ओषधयः संविदानाः परस्परमैकमत्यं गता इदं मे मदीयं वचो वाक्यं प्रार्थनारूपं प्रावत प्रकर्षेण रक्षत ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+युक्ति से मिलाई हुई ओषधियाँ रोगों को नष्ट करती हैं, यह विषय अगले मन्त्र में कहा है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे स्त्रियो ! (संविदानाः) आपस में संवाद करती हुई तुम लोग (मे) मेरे (इदम्) इस (वचः) वचन को (प्रावत) पालन करो, (ताः) उन (सर्वाः) सब ओषधियों की (अन्या) दूसरी (अन्यस्याः) दूसरी की रक्षा के समान (उपावत) समीप से रक्षा करो। जैसे (अन्या) एक (अन्याम्) दूसरी की रक्षा करती है, वैसे (वः) तुम लोगों को पढ़ाने हारी स्त्री (अवतु) तुम्हारी रक्षा करे ॥८८ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। जैसे श्रेष्ठ नियमवाली स्त्री एक-दूसरे की रक्षा करती हैं, वैसे ही अनुकूलता से मिलाई हुई ओषधी सब रोगों से रक्षा करती हैं। हे स्त्रियो ! तुम लोग ओषधिविद्या के लिये परस्पर संवाद करो ॥८८ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+युक्त्या संमेलिता ओषधयो रोगनाशिका जायन्त इत्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे स्त्रियः ! संविदाना यूयमिदं मे वचः प्रावत, तास्सर्वा ओषधीरन्या अन्यस्या इवोपावत। यथाऽन्याऽन्यां रक्षति, तथा वोऽध्यापिकाऽवतु ॥८८ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। यथा सद्वृत्ताः स्त्रियोऽन्या अन्यस्या रक्षणं कुर्वन्ति, तथैवानुकूल्येन संमिलिता ओषधयः सर्वेभ्यो रोगेभ्यो रक्षन्ति। हे स्त्रियः ! यूयमोषधिविद्यायै परस्परं संवदध्वम् ॥८८ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. ज्याप्रमाणे चांगले नियम पाळणारी स्त्री इतरांचे रक्षण करते त्याप्रमाणे योग्य प्रमाणात मिसळलेले औषध सर्व रोगांपासून बचाव करते. हे स्त्रियांनो ! तुम्ही औषधाविद्या जाणण्यासाठी परस्पर संवाद साधून विचार विनिमय करा.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Let each of you, plural nts, go to the other, approach the one (to the vicinity) of the other; thus being allmutually joined together, attend to this my speech.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Let one of you help the other. Give help to one another.  
+All of you, being in agreement—help this speech of mine.
+</details>
+
+<details><summary>Griffith</summary>
+
+Help every one the other, lend assistance each of you to each,  
+     All of you be accordant, give furtherance to this speech of mine.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Let one of you help the other, help one another!  
+All of you agreeing together, further this speech of mine!
+</details>
+
+<details><summary>Geldner</summary>
+
+Eins von euch soll dem anderen helfen, stehet eines dem anderen bei! Helfet ihr alle einträchtig diesem Wort von mir zum Erfolg!
+</details>
+
+<details><summary>Keith</summary>
+
+Let one of you aid another,  
+Let one be of assistance to another;  
+All the plants in unison  
+Do ye further this speech of mine.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Von euch sei eins dem andern hold und jedes helf dem andern aus; Seid eines Sinnes allzumal und folget diesem meinem Wort.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Пусть одно из вас поддерживает другое!  
+Помогайте друг другу!  
+Все вы, обьединенные,  
+Добейтесь успеха этой речи моей!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- औषधीस्तुतिः
+- भिषगाथर्वणः
+- विराडनुष्टुप्
+- गान्धारः
+
+- वैद्या देवताः
+- भिषगृषिः
+- विराडनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अन्यः)एक (अन्याम्) एक दूसरी ओषधि को (अवतु) सुरक्षित करे परस्परगुणयोग से (अन्या) एक ओषधि (अन्यस्याम्) दी हुई एक ओषधि के (उप-अवत) ऊपर रहे (ताः) वे (सर्वाः) सब ओषधियाँ (संविदानाः) सम्मिलित हुई (मे) मेरे (इदं वचः) इस वचन को (प्र अवत) परिपालित करें ॥१४ ॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  वैद्य ऐसे युक्ति का विचारकर चिकित्सा करें कि एक दी हुई ओषधि दूसरी दी हुई ओषधि के प्रतिकूल न जावे, अपितु गुणवृद्धि करे तथा एक ओषधि से अधिक गुणकारी हो, सब ओषधियाँ मिलाकर दी जानेवाली रोगी अच्छा करने में वैद्य की प्रसिद्धि का निमित्त बनें ॥१४॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अन्या-अन्याम्-अवतु) एका खल्वेकामोषधिं रक्षतु परस्परगुणयोगेन (अन्या-अन्यस्याः-उप-अवत) अन्या काचिदो-षधिरन्यस्या दीयमानाया ओषधेरुपरि तिष्ठेत् ‘लकारवचन-व्यत्ययश्छान्दसः’ (ताः सर्वाः संविदानाः) ताः सर्वा ओषधयः सम्मिलिताः (मे-इदं वचः प्र अवत) ममेदं रोगिणं प्रत्युक्तं यत्स्वस्थं करिष्यामि तत्परिपालयत ॥१४॥
 </details>
 </details>
 
@@ -2687,18 +3366,94 @@ let them thrust away your consumption, like a fierce arbiter in the midst.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/06_oShadhivApaH_yA_jAtAH/14_sAkay.N_yakhShma.md">
+<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/13_sAkaM_yaxma.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
-<details><summary>Keith</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-O disease, do thou fly forth  
-With the eagle, the blue jay (kikidivi)  
-With the rush of the wind,  
-With the whirlwind do thou disappear.
+- देवता - ओषधीस्तुतिः
+- ऋषिः - भिषगाथर्वः
+- छन्दः - अनुष्टुप्
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Thomson & Solcum</summary>
+
+साकं᳓ यक्ष्म प्र᳓ पत  
+चा᳓षेण किकिदीवि᳓ना  
+साकं᳓ वा᳓तस्य ध्रा᳓जिया  
+साकं᳓ नश्य निहा᳓कया
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; epic anuṣṭubh (292)  
+popular;; epic anuṣṭubh (292)  
+popular;; epic anuṣṭubh (292)  
+popular;; epic anuṣṭubh (292)
+_________
+**Morph**  
+pata ← √pat- 1 (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+prá ← prá (invariable)  
+{}
+
+sākám ← sākám (invariable)  
+{}
+
+yakṣma ← yákṣma- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+cā́ṣeṇa ← cā́ṣa- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+kikidīvínā ← kikidīví- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+dhrā́jyā ← dhrā́ji- (nominal stem)  
+{case:INS, gender:F, number:SG}
+
+sākám ← sākám (invariable)  
+{}
+
+vā́tasya ← vā́ta- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+naśya ← √naś- 2 (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+nihā́kayā ← nihā́kā- (nominal stem)  
+{case:INS, gender:F, number:SG}
+
+sākám ← sākám (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+सा॒कं य॑क्ष्म॒ प्र प॑त॒ चाषे॑ण किकिदी॒विना॑ ।  
+सा॒कं वात॑स्य॒ ध्राज्या॑ सा॒कं न॑श्य नि॒हाक॑या ॥
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+साकँ᳓ यक्ष्म प्र᳓पत चा᳓षेण किकिदीव्या᳙  
+साकँ᳓ वा᳓तस्य ध्रा᳓ज्या साकं᳓ नश्य निहा᳓कया
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+साकं᳓ यक्ष्म प्र᳓पत चा᳓षेण किकिदीवि᳓ना।  
+साक वा᳓तस्य ध्रा᳓ज्या साकं᳓ नश्य निहा᳓कया
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 सा॒कय्ँय॑क्ष्म॒ प्र प॑त श्ये॒नेन॑ किकिदी॒विना॑ ।  
 सा॒कव्ँवात॑स्य॒ ध्राज्या॑ सा॒कन्न॑श्य नि॒हाक॑या ।
@@ -2706,7 +3461,192 @@ With the whirlwind do thou disappear.
 
 <details><summary>पद-पाठः</summary>
 
+सा॒कम् । य॒क्ष्म॒ । प्र । प॒त॒ । चाषे॑ण । कि॒कि॒दी॒विना॑ ।  
+सा॒कम् । वात॑स्य । ध्राज्या॑ । सा॒कम् । न॒श्य॒ । नि॒ऽहाक॑या ॥
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+सा॒कम्। य॒क्ष्म॒। प्र। प॒त॒। चाषे॑ण। कि॒कि॒दी॒विना॑। सा॒कम्। वात॑स्य। ध्राज्या॑। सा॒कम्। न॒श्य॒। नि॒हाक॒येति॑ नि॒ऽहाक॑या। ८७।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+सा॒कम्। य॒क्ष्म॒। प्र। प॒त॒। चाषे॑ण। कि॒कि॒दी॒विना॑। सा॒कम्। वात॑स्य। ध्राज्या॑। सा॒कम्। न॒श्य॒। नि॒हाक॒येति॑ नि॒ऽहाक॑या। १३।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.97.13)
+
+- साक᳓म्
+- यक्ष्म
+- प्र᳓
+- पत
+- चा᳓षेण
+- किकि-दीव्या᳙ (*TS*-0/2, *RV*-0/1, *TB*-0/1, *VS-M*-0/1, *VS-K*-0/1, *KS*-0/1)
+- साक᳓म्
+- वा᳓तस्य
+- ध्रा᳓ज्या
+- साक᳓म्
+- नश्य
+- नि-हा᳓कया
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
 सा॒कम् । य॒क्ष्म॒ । प्रेति॑ । प॒त॒ । श्ये॒नेन॑ । कि॒कि॒दी॒विना॑ ॥ सा॒कम् । वात॑स्य । ध्राज्या॑ । सा॒कम् । न॒श्य॒ । नि॒हाक॒येति॑ नि-हाक॑या ॥
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *sākaṃ* ← *sākam*
+- \[adverb\]
+- “together; jointly; simultaneously.”
+
+_________
+
+- *yakṣma*
+- \[noun\], vocative, singular, masculine
+- “tuberculosis; disease; pulmonary tuberculosis.”
+
+_________
+
+- *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *pata* ← *pat*
+- \[verb\], singular, Present imperative
+- “fall down; drop; fly; issue; fall; fall; decay; hang down; banish;
+    throw; lodge; disappear.”
+
+_________
+
+- *cāṣeṇa* ← *cāṣa*
+- \[noun\], instrumental, singular, masculine
+- “blue jay.”
+
+_________
+
+- *kikidīvinā* ← *kikidīvi*
+- \[noun\], instrumental, singular, masculine
+
+_________
+
+- *sākaṃ* ← *sākam*
+- \[adverb\]
+- “together; jointly; simultaneously.”
+
+_________
+
+- *vātasya* ← *vāta*
+- \[noun\], genitive, singular, masculine
+- “vāta; wind; fart; Vayu; air; draft; vāta \[word\]; Vāta;
+    rheumatism; Marut.”
+
+_________
+
+- *dhrājyā* ← *dhrāji*
+- \[noun\], instrumental, singular, feminine
+- “rush; gust; feeling.”
+
+_________
+
+- *sākaṃ* ← *sākam*
+- \[adverb\]
+- “together; jointly; simultaneously.”
+
+_________
+
+- *naśya* ← *naś*
+- \[verb\], singular, Present imperative
+- “disappear; vanish; gasify; fail; perish; lose; bhasmībhū.”
+
+_________
+
+- *nihākayā* ← *nihākā*
+- \[noun\], instrumental, singular, feminine
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+यक्ष्म- रोग। चाषेण किकिदीविना साकम्- पक्षिवेगेन। ध्राज्या वातस्य साकम्- वायुवेगेन। प्र  पत- अस्मत्तो गच्छ। निहाकया- नियतं त्यागशीलया चित्तार्त्त्या। साकम्। नश्य- नाशं  प्राप्नुहि॥१३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे अस्मदीयस्य पुरुषस्य शरीराधिष्ठायिन् **यक्ष्म** व्याधे त्वं **साकं** सहैव **प्र** **पत** प्रकर्षेण शीघ्रं गच्छ। केन साकमिति । उच्यते । **चाषेण** अतिशीघ्रं पतता चाषाख्येन पक्षिणा सह । तथा **किकिदीविना** पक्षिणा च सह । तथा **वातस्य** शीघ्रं गच्छतो वायोः **ध्राज्या**।'ध्रज गतौ' । गत्या वेगेन सह गच्छ। तथा **निहाकया** गोधिकया **साकं** **नश्य** नाशं प्राप्नुहि ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+साकं यक्ष्म साकं सहेत्य् अर्थः। हे यक्ष्म, सह प्रपत प्रणश्य। चाषेण पक्षिणा किकिदीविना। शब्दानुकरणम् एतत्।  
+किकि एवं यो दीव्यति तेन सह प्रपत।  
+स हि तव सार्थ उचितः।  
+साकं वातस्य ध्राज्या गत्या प्रपत।  
+साकं नश्य प्रपलाहि।  
+निहाकया निहन्ति कायम् इति निहाका निरृतिः कृच्छ्रापत्तिः तया कृच्छ्रापत्त्या सह नश्य हे यक्ष्म, यद्वा शब्दानुकरणम् एतत्।  
+हा कष्टं निर्गतो ऽहं कया ओषध्या एवं-रूपया शब्दानुकरण-भक्त्या सह नश्य हे यक्ष्म, अपुनर्-आगमनाय॥ ८७॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+हे यक्ष्म-रोग, त्वं चाषेण पक्षिणा साकं सह प्रपत प्रकर्षेण गच्छ।  
+किं-भूतेन चाषेण। किकिदीविना। किकीति शब्दानुकरणम्।  
+किकीति शब्देन दीव्यति क्रीडतीति किकी-दीविस् तेन।  
+चाषस् तवोचितः सार्थः।  
+वातस्य ध्राज्या गत्या साकं प्रपत वात-गतिवत् पलायस्वेत्य् अर्थः।  
+किं च निहाकया साकं नश्य नष्टो भव।  
+निहन्ति कायम् इति निहाका निरृतिः कृच्छ्रापत्तिस् तया सह नश्य।  
+यद् वा शब्दानुकरणम् इदं।  
+हा कष्टं कया ओषध्या निहतो ऽहम् इति शब्दं कुर्वन् हे यक्ष्म, त्वं नश्य।  
+अर्थान्तरं वा।  
+कफावरुद्ध-कण्ठोत्थ-ध्वनेर् अनुकरणार्थः किकि-शब्दः।  
+किकिना कण्ठ-ध्वनिना दीव्यतीति [[किकीदिविः|किकी-दीविः]] श्लेष्म-रोगः।  
+‘चष वधे’ चषति व्याकुलं कृत्वा हन्ति चाषः पित्त-रोगः।  
+वातस्य ध्राजिर् वात-रोगः।  
+हे यक्ष्म रोग-राज, त्वं कफ-पित्त-वात-रोगैः सह प्रपत गच्छ।  
+यया पीडया कया रुजा निहतो ऽस्मि हा कष्टम् इति शब्दं करोति सा निहाका सर्वाङ्ग-वेदना तया साकं हे यक्ष्म, त्वं नश्य॥ ८७॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+अथ त्रयोदशी - ' साकं यक्ष्म प्र पत चाषेण किकि-दीविना । साकं वातस्य [[प्राज्या|ध्राज्या]] साकं नश्य निहाकया ' इति ।  
+[[श्लेष्मात्र-रुद्ध कण्ठ-जन्य-ध्वनेर्|श्लेष्मावरुद्ध-कण्ठ-जन्य-ध्वनेर्]] अनुकरणार्थो ऽयं किकि-शब्दः ।  
+किकिना ध्वनि-विशेषेण दीव्यति व्यवहरतीति रोग-विशेषः किकि-दीविः, स च श्लेष्म-जन्यः ।  
+चाषः कश्चित् पक्षि-विशेषस् तद्वत् [[तत्वात्|तत्त्वात्]] पित्त-जन्यो रोग-[[वाषः|चाषः]] ।  
+हे यक्ष्म राज-यक्ष्मादि-रोग, त्वं श्लेष्म-जन्येन पित्त-जन्येन च बाधेन साकं प्रपत प्रकर्षेण नष्टो भव ।  
+तथा वातस्य [[भाज्या|ध्राज्या]] वात-रोगस्य गत्या व्याध्या सह नश्य नष्टो भव ।  
+तथा यया पीडया निहतो ऽस्मि हा कष्टम् इति शब्दं करोति सा निहाका ।  
+तया साकं नश्य नष्टो भव ॥ १३ ॥
+
+आ साकं यक्ष्म ' इति ।  
+'साकं सह हे यो दीव्यति देवनं करोति विहरति स किकि-दीविः यक्ष्म ।  
+किकीत्य् एवं शब्दानुकारं कुर्वन् पक्षी ।  
+तेन किकि-दीविना चाषेण पक्षिणा साकं सह प्रपत निपत ।  
+आशु-पतनार्थं चाषेण साकम् इत्य् अभिहितम् ।  
+' साकं वातस्य ध्राज्या ' ।  
+वायोर् [[गल्या|गत्या]] सह वेगेन प्रपत ।  
+प्रपत्य च साकं नश्य " निहाकया ।  
+निहन्ति कायम् इति निहाका निर्गतिः कृच्छ्रापतिः ।  
+तथा कृच्छ्रापत्या सह नश्य, हे यक्ष्म, नष्टो भव ।  
+यद् वा - शब्दानुकरणम् एतत्।  
+हा हा कष्टं निहतो ऽहं कया ओषध्या !  
+एवं-रूपया शब्दानुकरण-भक्त्या हे सह [[है|हे]] यक्ष्म नश्य ॥१३॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[234_6]** W1 कोकिदोविना
+
+- **[234_7]** Ch प्राज्या
+
+- **[234_8]** D साकत्रास्य
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -2715,6 +3655,126 @@ With the whirlwind do thou disappear.
 स च श्लेष्म-जन्यः श्येनवत् तीव्रतरत्वात् पित्तजान्यो रोगः श्येनः ।   
 हे यक्ष्म राजयक्ष्मादिरोग त्वं पित्त-जन्येन श्लेष्मजन्येन च रोगेण साकं प्रपत प्रकर्षेज नष्टो भव ।   
 तथा यया पीडया निह-तोऽस्मि हा कष्टमिति शब्दं करोमि सा निहाका तया सह नष्टो भव ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+कैसे-कैसे रोगों को नष्ट करें, इस विषय का उपदेश अगले मन्त्र में किया है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे वैद्य विद्वन् पुरुष ! (किकिदीविना) ज्ञान बढ़ाने हारे (चाषेण) आहार से (साकम्) ओषधियुक्त पदार्थों के साथ (यक्ष्म) राजरोग (प्रपत) हट जाता है, जैसे उस (वातस्य) वायु की (ध्राज्या) गति के (साकम्) साथ (नश्य) नष्ट हो और (निहाकया) निरन्तर छोड़ने योग्य पीड़ा के (साकम्) साथ दूर हो, वैसा प्रयत्न कर ॥८७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्यों को चाहिये कि ओषधियों का सेवन योगाभ्यास और व्यायाम के सेवन से रोगों को नष्ट कर सुख से वर्त्तें ॥८७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+कथं कथं रोगा निहन्तव्या इत्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे चिकित्सक विद्वन् ! किकिदीविना चाषेण साकं यक्ष्म प्रपत, यथा तस्य वातस्य ध्राज्या साकमयं नश्य, निहाकया साकं दूरीभवेत्, तदर्थं प्रयतस्व ॥८७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्यैरौषधसेवनप्राणायामव्यायामै रोगान् निहत्य सुखेन वर्त्तिव्यम् ॥८७ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  माणसांनी औषधांचे सेवन, प्राणायाम व व्यायाम करून रोग नष्ट करावेत आणि सुखी व्हावे.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Fly forth, sickness, with the jay, with the blue jay, with the velocity of the wind, perish along with theiguana.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Iguana: kikidīvinā: an epithet of cāṣeṇa, making these **kiki**; perhaps, an allusion to the severaldiseases arising from vitiated **bile**, phlegm and wind (**Yajuṣ**)
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Fly forth, o sickness, together with the cāṣa-bird and the kikidīví-bird. Perish together with the swoop of the wind and together with the  
+blizzard [?].
+</details>
+
+<details><summary>Griffith</summary>
+
+Fly, Spirit of Disease, begone, with the blue jay and kingfisher.  
+     Fly with the wind's impetuousspeed, vanish together with the storm.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Fly away together, O consumption, with the blue jay, with the woodpecker!  
+Together with the rush of the wind, perish together with the whirlwind!
+</details>
+
+<details><summary>Geldner</summary>
+
+Fliege fort, Schwindsucht, zugleich mit dem Holzhäher, dem Holzschreier; mit des Windes Sausen verschwinde, zusammen mit dem Regenschauer!
+</details>
+
+<details><summary>Keith</summary>
+
+O disease, do thou fly forth  
+With the eagle, the blue jay (kikidivi)  
+With the rush of the wind,  
+With the whirlwind do thou disappear.
+</details>
+
+<details><summary>Grassmann</summary>
+
+So fliege Krankheit, flieg davon, mit Elstern, mit den Hähern flieg, Auf Windes Schwinge fahre hin dahin fahr mit dem Wirbelwind.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Улетай, чахотка, вместе  
+С сойкой, с синей сойкой!  
+Исчезни с порывом ветра,  
+Вместе с бурей!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- औषधीस्तुतिः
+- भिषगाथर्वणः
+- विराडनुष्टुप्
+- गान्धारः
+
+- वैद्यो देवता
+- भिषगृषिः
+- विराडनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यक्ष्म) राजरोग ! (चाषेण साकम्) ओषधियों के भक्षण के साथ-वमनरीति से (प्र पत) शरीर से बाहर गिर-निकल (किकिदीविना) क्या-क्या ऐसे कड़वे स्वादरूप कुरले से बाहर निकल (वातस्य ध्राज्या साकम्) अपानवायु के वेग के साथ (नश्य) नष्ट हो (निहाकया साकम्) खङ्खङ्कार थूकने क्रिया के साथ नष्ट हो ॥१३॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  राजयक्ष्मा रोग को नष्ट करने के लिये वमन लानेवाली ओषधि खिलाकर या कड़वी ओषधि खिला-पिलाकर कुरले कराकर या अपानवायु लाकर या खङ्खङ्कार थूकने-लानेवाली ओषधि खिलाकर दूर करना चाहिये ॥१३॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यक्ष्म) हे राजरोग ! त्वम् (चाषेण साकं प्र पत) ओषधीनां भक्षणेन सहैव “चष भक्षणे” [भ्वादि०] शरीराद् बहिः प्रपतनं कुरु वमनरीत्या (किकिदीविना) किं किमिति कटुकगण्डूषेण सह प्रपतनं कुरु (वातस्य ध्राज्या साकं नश्य) अपानवायोर्वेगेन सह नष्टो भव (निहाकया साकम्) नितरां खङ्खङ्कारष्ठीवनक्रियया सह नष्टो भव ॥१३॥
 </details>
 </details>
 

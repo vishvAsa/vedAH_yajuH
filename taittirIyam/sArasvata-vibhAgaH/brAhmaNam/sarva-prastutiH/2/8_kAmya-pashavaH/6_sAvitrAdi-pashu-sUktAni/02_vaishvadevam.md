@@ -806,6 +806,14 @@ indrādayaḥ; abhiṣā́cas, yajñam abhitaḥ samavayanto devāḥ;* and
 belonging to the *viśve devāḥ*. Ppp. reads at the end *āpyāḥ*.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+may Sarasvatī together with prayers bring peace.
+
+Peace from those who attend \[us\], peace from the bestowers of gifts!  
+Peace to us from the heavenly, the earthly, and the watery!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Uns sein zum Heil der Götterallheit Götter, Sarasvati mit Göttinnen der Andacht, Zum Heil die Spender und die Spenderinnen im Himmel und auf Erden und in Wassern.
@@ -868,17 +876,6 @@ Uns sein zum Heil der Götterallheit Götter, Sarasvati mit Göttinnen der Andac
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-may Sarasvatī together with prayers bring peace.
-
-Peace from those who attend \[us\], peace from the bestowers of gifts!  
-Peace to us from the heavenly, the earthly, and the watery!
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1164,6 +1161,14 @@ All ye, the Gods whom Savitar the Father of truth, and Varuna and Mitra govern,
 Alle Götter, soweit sie unter dem Gebot des Savitri, dessen Anweisung erfüllt wird, unter dem Gebote von Mitra und Varuna stehen, bringet ihr uns das glückliche Los, das in Söhnen besteht, Lohn in Rindern und blinkendem Reichtum!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Those all-gods who are in the ordinance of Savitṛ of true impulsion,  
+of Mitra, and of Varuṇa,  
+do you place in us good fortune, possessions rich in heroes and cattle,  
+and diverse wealth!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Ihr Götter alle, die ihr in dem Gesetz des wahrhaft belebenden Savitar und des Mitra und Varuna wandert, gebt uns heldenreiches Glück, Besitz an Rindern und mannichfachen Reichthum.
@@ -1201,17 +1206,6 @@ Ihr Götter alle, die ihr in dem Gesetz des wahrhaft belebenden Savitar und des 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Those all-gods who are in the ordinance of Savitṛ of true impulsion,  
-of Mitra, and of Varuṇa,  
-do you place in us good fortune, possessions rich in heroes and cattle,  
-and diverse wealth!
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1504,6 +1498,14 @@ Go on thy message to the Gods, and fail not, O Agni, with their band who pray an
 Agni! Geh deinen Botengang - versieh dich nicht! - zu den Göttern von der erbauenden Sängerschar gesandt! Opfere der Sarasvati, den Marut, den Asvin, den Gewässern, allen Göttern, daß sie Belohnung spenden.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Agni, go as an envoy, you who are worthy to be chosen,  
+toward the gods with the host that performs the brahman!  
+Worship Sarasvatī, the Maruts, the Aśvins, the Waters,  
+and all the gods, for the bestowing of treasures!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Geh aus auf Botschaft, Agni, säume nimmer, hin zu den Göttern mit der Schar der Beter; Sarasvati, die Maruts, Ritter, Wasser, die Götter alle ehr, dass Gut sie schenken.
@@ -1566,17 +1568,6 @@ Geh aus auf Botschaft, Agni, säume nimmer, hin zu den Göttern mit der Schar de
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-O Agni, go as an envoy, you who are worthy to be chosen,  
-toward the gods with the host that performs the brahman!  
-Worship Sarasvatī, the Maruts, the Aśvins, the Waters,  
-and all the gods, for the bestowing of treasures!
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1871,6 +1862,16 @@ O Heaven our Father, Earth our guileless Mother, O Brother Agni, and ye Vasus, b
 Vater Himmel, truglose Mutter Erde, Bruder Agni, ihr Götter, seid uns gnädig! Ihr Aditya´s alle und Aditi im Bunde, gewähret uns ausgedehnten Schutz!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Father Heaven, O Mother Earth, who do not deceive,  
+O brother Agni, O Vasus, be gracious to us!  
+All you Ādityas, harmonious with Aditi,  
+extend abundant protection to us!  
+O all-gods, hear this call of mine,  
+you who are in the midspace and you who abide in heaven,
+</details>
+
 <details><summary>Grassmann</summary>
 
 O Vater Himmel, treue Mutter Erde, o Bruder Agni, seid uns hold, ihr guten, Aditja's ihr und Aditi vereinigt, o reichet alle ausgedehnten Schutz uns.
@@ -1933,19 +1934,6 @@ O Vater Himmel, treue Mutter Erde, o Bruder Agni, seid uns hold, ihr guten, Adit
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-O Father Heaven, O Mother Earth, who do not deceive,  
-O brother Agni, O Vasus, be gracious to us!  
-All you Ādityas, harmonious with Aditi,  
-extend abundant protection to us!  
-O all-gods, hear this call of mine,  
-you who are in the midspace and you who abide in heaven,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2409,6 +2397,12 @@ Sit on this strew and rejoice.
 Alle Götter, erhöret diesen Ruf von mir, die ihr in der Luft, die ihr am Himmel seid, die ihr den Agni zur Zunge habt, oder die ihr sonst opferwürdig seid, nehmet Platz auf diesem Barhis und ergötzet euch!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+you whose tongue is Agni, and who are worthy of worship;  
+seated on this barhis-grass, rejoice!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Ihr Götter alle, höret hier mein Rufen, die ihr im Himmel und in weiter Luft seid, Die, hehre, ihr mit Agni's Zunge trinket, berauscht euch hier, auf diese Streu euch setzend.
@@ -2476,12 +2470,3 @@ Ihr Götter alle, höret hier mein Rufen, die ihr im Himmel und in weiter Luft s
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-you whose tongue is Agni, and who are worthy of worship;  
-seated on this barhis-grass, rejoice!
-</details>
-</details>

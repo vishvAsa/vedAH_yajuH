@@ -897,6 +897,14 @@ The far-darting, powerful one, the winged one,
 The fires which are furtherers, further us.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The two hooks and nooks on both sides of the chariot,  
+moving along through the darkness, following the front of the wind,  
+far-darting, possessing sensory power, winged—  
+may those Agnis, fulfilling, bear us across.
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 अ॒ङ्कौ न्य॒ङ्काव॒भितो॒ रथय्ँ॒यौ   

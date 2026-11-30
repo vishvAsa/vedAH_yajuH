@@ -2063,6 +2063,23 @@ Best charioteer of charioteers,
 True lord and lord of strength.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+so may Savitṛ make you.  
+All songs have magnified Indra,  
+expansive as the sea,  
+the best chariot-fighter of chariot-fighters,  
+the true lord, master of spoils.
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+All songs have magnified Indra,  
+wide as the sea,  
+the greatest charioteer among charioteers,  
+the true lord, the master of prizes.
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 इन्द्रव्ँ॒विश्वा॑ अवीवृधन्त्समु॒द्रव्य॑चस॒ङ्गिरः॑ ।  
@@ -2156,8 +2173,8 @@ the gods.
 वा᳓जस्य मा प्रसवे᳓नोद्ग्राभे᳓णो᳓दग्रभीत् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/03_agnipraNayanam/14_vAjasya_mA_prasavenodgrAbheNodagrabhIt.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
 <details><summary>Keith</summary>
 
 With the impulse of strength,  
@@ -2201,6 +2218,7 @@ With the impulsion of invigorating food, with uplifting power [he] lifted me up;
 इन्द्रः परमैश्वर्ययुक्तोऽग्निर्वाजस्यान्नस्य प्रसूतिनिमित्तेनोद्ग्रामेणोद्ग्रहणसामर्थ्येन मां यजमानमुदग्रभीदुत्कर्ष प्रापितवान्।
 </details>
 </details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 

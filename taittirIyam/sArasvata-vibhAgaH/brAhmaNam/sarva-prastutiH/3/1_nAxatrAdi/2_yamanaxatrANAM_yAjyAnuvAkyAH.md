@@ -2361,8 +2361,30 @@ ________________
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/10_naxatreShTakopadhAnam/29_yatte_devA_adadhurbhAgadheyamamAvAsye.md">
+<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/01_yatte_devA.md">
 <details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary>Whitney</summary>
+
+#### Translation
+1. What portion (*bhāgadhéya*) the gods made for thee, O Amāvāsyā,  
+dwelling together with might, therewith fill our offering, O thou of all  
+choice things; assign to us, O fortunate one, wealth rich in heroes.
+
+#### Notes
+The verse occurs in TS. (iii. 5. 1¹), with *ádadhus* for *ákṛṇvan* in  
+**a**, and ⌊rectifying the meter⌋ *sā́* for *ténā* in **c**. Ppp.  
+combines *devā ’kṛṇvan* in **a**, and has *saṁvadantas* in **b**, and  
+*sa imaṁ y-* at beginning of **c**. *Saṁ-vas* plays upon the equivalent  
+*amā-vas*, which gives name to the day and its goddess. The verse has no  
+*jagatī* character. ⌊We had the second half-verse above at 20. 4 **c,  
+d**.⌋
+</details>
+
+<details><summary>Griffith</summary>
+
+Night of the New-born Moon, whatever fortune the Gods who dwell with greatness have assigned thee, Therewith fulfil our sacrifice, all-baunteous! Blessed One, grant us wealth with manly offspring.
+</details>
+
 <details><summary>Keith</summary>
 
 What the gods placed.
@@ -2376,7 +2398,21 @@ In greatness bestowed on thee, O new moon,
 Grant us wealth of good heroes, O fortunate one.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् - शौनकम्</summary>
+
+यत्ते॑ दे॒वा अकृ॑ण्वन्भाग॒धेय॒ममा॑वास्ये सं॒वस॑न्तो महि॒त्वा।  
+तेना॑ नो य॒ज्ञं पि॑पृहि विश्ववारे र॒यिं नो॑ धेहि सुभगे सु॒वीर॑म् ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
++++(PSK 20.32.1)+++यत् ते देवा अकृण्वन् भागधेयम्  
+अमावास्ये संवसन्तो महित्वा ।  
+सेमं यज्ञं पिपृहि विश्ववारे  
+रयिं नो धेहि सुभगे सुवीरम् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 यत्ते॑ दे॒वा अद॑धुः ॥   [28]
 </details>
@@ -2389,7 +2425,36 @@ ________________
 यत्ते॑ दे॒वा अद॑धुः ॥23॥
 </details>
 
-<details><summary>पद-पाठः</summary>
+<details><summary>पदपाठः</summary>
+
+यत्। ते॒। दे॒वाः। अकृ॑ण्वन्। भा॒ग॒ऽधेय॑म्। अमा॑ऽवास्ये। स॒म्ऽवस॑न्तः। म॒हि॒ऽत्वा। तेन॑। नः॒। य॒ज्ञम्। पि॒पृ॒हि॒। वि॒श्व॒ऽवा॒रे॒। र॒यिम्। नः॒। धे॒हि॒। सु॒ऽभ॒गे॒। सु॒ऽवीर॑म्। ८४.१।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical AV-7.79.1)
+
+- य᳓त्
+- ते
+- देवाः᳓
+- अ᳓कृण्वन्
+- भाग-धे᳓यम्
+- अ᳓मा-वास्ये
+- सं-व᳓सन्तः (*TS*-2, *AV*-2)
+- महि-त्वा᳓
+- सा᳓ (*TS*-167/4765, *RV*-89/3136, *TB*-109/2598, *TK*-6/357, *AV*-179/3165, *SB-M*-701/20461, *SB-K*-649/20301, *VS-M*-30/780, *VS-K*-28/650, *KS*-60/996, *MS*-268/5417)
+- इम᳓म् (*TS*-107/965, *RV*-136/1247, *TB*-41/513, *TK*-3/56, *AV*-148/1259, *SB-M*-204/5242, *SB-K*-219/5669, *VS-M*-46/319, *VS-K*-53/301, *KS*-18/218, *MS*-109/1325)
+- यज्ञ᳓म्
+- पिपृहि
+- विश्व-वारे
+- रयि᳓म्
+- नः
+- धेहि
+- सु-भगे
+- सु-वी᳓रम्
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 यत् । ते॒ । दे॒वाः । अद॑धुः ॥
 </details>
@@ -2397,6 +2462,34 @@ ________________
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
 यत् । ते॒ । दे॒वाः । अद॑धुः । भा॒ग॒धेय॒मिति॑ भाग-धेय॑म् । अमा॑वास्य॒ इत्यमा॑-वा॒स्ये॒ । सव्ँ॒वस॑न्त॒ इति॑ सं-वस॑न्तः । म॒हि॒त्वेति॑ महि-त्वा ॥ सा । नः॒ । य॒ज्ञम् । पि॒पृ॒हि॒ । वि॒श्व॒वा॒र॒ इति॑ विश्व-वा॒रे॒ । र॒यिम् । नः॒ । धे॒हि॒ । सु॒भ॒ग॒ इति॑ सु-भ॒गे॒ । सु॒वीर॒मिति॑ सु-वीर॑म् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अमावस्या
+- अथर्वा
+- जगती
+- अमावस्य सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमेश्वर के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अमावास्ये) हे अमावास्या ! [सबके साथ बसी हुई शक्ति परमेश्वर !] (यत्) जिस कारण से (ते) तेरी (महित्वा) महिमा से (संवसन्तः) यथावत् बसते हुए (देवाः) विद्वानों ने (भागधेयम्) अपना सेवनीय काम (अकृण्वन्) किया है। (तेन) उसीसे, (विश्ववारे) हे सब से स्वीकार करने योग्य शक्ति ! (नः) हमारे (यज्ञम्) यज्ञ [पूजनीय व्यवहार] को (पिपृहि) पूरा कर, (सुभगे) हे बड़े ऐश्वर्यवाली ! (नः) हमें (सुवीरम्) बड़े वीरोंवाला (रयिम्) धन (धेहि) दान कर ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में (अमावास्ये, संवसन्तः) पद [वस-रहना, ढाँकना] धातु से बने हैं। विद्वान् लोग सर्वान्तर्यामी, परमेश्वर में आश्रय लेकर सृष्टि के सब पदार्थों से उपकार करके सबको वीर, पुरुषार्थी और धनी बनावें ॥१॥ इस मन्त्र का उत्तरार्द्ध आ चुका-अ० ७।२०।४ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १−(यत्) यस्मात्कारणात् (ते) तव (देवाः) विद्वांसः (अकृण्वन्) कृवि हिंसाकरणयोः-लङ्। अकुर्वन् (भागधेयम्) सेवनीयं व्यवहारम् (अमावास्ये) अमावस्यदन्यतरस्याम्। पा० ३।१।१२२। अमा+वस आच्छादने निवासे च-ण्यत्, टाप्। अमा सर्वैः सह वसति सा अमावास्या तत्सम्बुद्धौ। हे सर्वैः सह निवासशीले शक्ते परमात्मन् (संवसन्तः) वस-शतृ। सम्यग् निवसन्तः (महित्वा) अ० ४।२।२। महत्त्वेन। अन्यद्गतम्-अ० ७।२०।४ ॥
 </details>
 
 <details><summary>सायण-टीका</summary>

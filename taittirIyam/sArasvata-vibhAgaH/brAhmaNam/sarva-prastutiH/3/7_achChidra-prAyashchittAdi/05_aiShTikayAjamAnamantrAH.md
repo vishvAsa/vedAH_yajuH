@@ -1445,9 +1445,44 @@ there is nothing here for the non-Brahmin.
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/05_aiShTikayAjamAnamantrAH/29_samanktAmbarhirhaviShA.md">
+स᳓मङ्क्ताम्बर्हि᳓र्हवि᳓षा घृते᳓न ।  
+स᳓मादित्यै᳓र्व᳓सुभिस्स᳓म्मरु᳓द्भिः ।  
+स᳓मि᳓न्द्रेण वि᳓श्वेभिर्देवे᳓भिरङ्क्ताम् ।  
+- {दिव्य᳓न्न᳓भो गच्छतु य᳓त्स्वा᳓हा ।}
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/05_aiShTikayAjamAnamantrAH/29_samanktAmbarhirhaviShA.md">
+<details><summary>Gemini 3.8 Flash</summary>
+
+May the sacrificial grass be anointed with the oblation, with ghee,  
+together with the Ādityas, the Vasus, and the Maruts.  
+Let it be anointed with Indra, with the All-Gods;
+</details>
+
+<details><summary>मूलम्</summary>
+
+सम॑ङ्क्ताम्ब॒र्हिर्ह॒विषा॑ घृ॒तेन॑ ।  
+समा॑दि॒त्यैर्वसु॑भि॒स्सम्म॒रुद्भिः॑ ।  
+समिन्द्रे॑ण॒ विश्वे॑भिर्दे॒वेभि॑रङ्क्ताम् ।  
+- {दि॒व्यन्नभो॑ गच्छतु॒ यत्स्वाहा॑ ।}
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+स᳓म् । अङ्क्ताम् । बर्हिः᳓ । हवि᳓षा । घृते᳓न । स᳓म् । आदित्यैः᳓ । व᳓सुभिः । स᳓म् । मरु᳓द्भिः । स᳓म् । इ᳓न्द्रेण । वि᳓श्वेभिः । देवे᳓भिः । अङ्क्ताम् । दिव्य᳓म् । न᳓भः । गच्छतु । य᳓त् । स्वा᳓हा ।
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+अनेन घृतेन हविषा समङ्क्तां एकीकृत्याक्तमस्तु । अनेन समक्तं आदित्यैः वसुभिः मरुद्भिः इन्द्रेण विश्वैर्देवैश्च समक्तमस्तु तत्सम्बन्धार्हमस्तु ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+समदि॒त्यैर्वसु॑भिः॒ सं म॒रुद्भि॑ः ।  
+समि-  
+न्द्रे॑ण॒ विश्वे॑भिर्दे॒वेभि॑रक्ताम् ।
+</details>
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1793,6 +1828,16 @@ anything originally to do with them.
 May it glide harmless by in this our sacrifice, O Soma, God! Maruts, be gracious unto us. Let not disaster, let not malison find us out; let not abominable guiles discover us.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Be not evasive, O divine Soma;  
+in this sacrifice, O Maruts, be gracious to us.  
+May anger and curses not overtake us;
+
+may hatred and treacherous plots not overtake us.  
+We sacrifice to the vigorous bull,
+</details>
+
 <details><summary>मूलम् - शौनकम्</summary>
 
 अदा॑रसृद्भवतु देव सोमा॒स्मिन्य॒ज्ञे म॑रुतो मृ॒डता॑ नः।  
@@ -1885,20 +1930,6 @@ May it glide harmless by in this our sacrifice, O Soma, God! Maruts, be gracious
 
 27अदारसृदिति ॥ हे देव! सोम! त्वं अदारसृत् भवत भव अस्माकं दाराणां पत्नीनां अस्रंसयिता, दारेभ्यो वा अस्रंसयिता, दारेभ्यो वा रेतसोऽस्रंसयिता अदारसृत् 'सोमो वै रेतोधाः' प्रजासमृद्धिं अस्मात् प्रार्थयते । व्यत्ययेन बहुवचनम् । हे मरुतः! यूयमपि अस्मिन् यज्ञे वर्तमानान् नः अस्मान् मृडत सुखयत । ततः युष्मत्प्रसादभाजः नः अस्मान् भामः क्रोधः माऽभिविदत् आभिमुख्येन मा प्रापत् शत्रूणां क्रोधफलं अस्मासु सङ्क्रान्तं माभूदिति यावत् । विन्दतिर्ल्वादिः, ऌदित्वादङ् । भाम क्रोधे । अशस्तिः अकीर्तिश्च अस्मान् माऽभिविददित्येव । मा चास्मान् विदत् वृजना वृजिनं पापं वर्जनीयं वा कर्म । 'सुपां सुलुक्' इत्याकारः । यद्वा - वृजना, वृजिनानि । शेर्लोपः । विदत् इति व्यत्ययेनैकवचनम् । यानि चान्यानि द्वेष्याणि तान्यपि मा अस्मान् विदन् ॥
 </details>
-</details>
-</div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Be not evasive, O divine Soma;  
-in this sacrifice, O Maruts, be gracious to us.  
-May anger and curses not overtake us;
-
-may hatred and treacherous plots not overtake us.  
-We sacrifice to the vigorous bull,
-</details>
 
 <details><summary>सायण-टीका</summary>
 
@@ -1915,6 +1946,7 @@ We sacrifice to the vigorous bull,
 द्वेष्या वृजना द्वेष्यमन्यदपि पापं यदस्ति तन्मा प्राप्नोतु ।
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1930,15 +1962,110 @@ We sacrifice to the vigorous bull,
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/05_aiShTikayAjamAnamantrAH/37_RShabhav.N_vAjinav.Nvayam.md">
+ऋषभव्ँ᳓ वाजि᳓नव्ँवय᳓म् ।  
+पूर्ण᳓मासय्ँयजामहे ।  
+स᳓ नो दोहताँ सुवी᳓र्यम् ।  
+राय᳓स्पो᳓षँ सहस्रि᳓णम् ।  
+प्राणा᳓य सुरा᳓धसे ।  
+पूर्ण᳓मासाय स्वा᳓हा ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/05_aiShTikayAjamAnamantrAH/37_RShabhav.N_vAjinav.Nvayam.md">
+<details><summary>Gemini 3.8 Flash</summary>
+
+the full moon.  
+May he yield for us noble heroic power,  
+thousandfold increase of wealth,  
+for exhalation rich in bounties.  
+Svāhā to the full moon!  
+The auspicious, very benevolent new moon,
+</details>
+
+<details><summary>मूलम्</summary>
+
+ऋ॒ष॒भव्ँ वा॒जिनव्ँ॑व॒यम् ।  
+पू॒र्णमा॑सय्ँयजामहे ।  
+स नो॑ दोहताँ सु॒वीर्य॑म् ।  
+रा॒यस्पोषँ॑ सह॒स्रिण॑म् ।  
+प्रा॒णाय॑ सु॒राध॑से ।  
+पू॒र्णमा॑साय॒ स्वाहा॑ ।  
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+ऋषभ᳓म् । वाजि᳓नम् । वय᳓म् । पूर्ण᳓-मासम् । यजामहे । सः᳓ । नः । दोहताम् । सु-वी᳓र्यम् । राय᳓स्-पो᳓षम् । सहस्रि᳓णम् । प्राणा᳓य । सु-रा᳓धसे । पूर्ण᳓-मासाय । स्वा᳓हा ।
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+प्रथमा पञ्चपदा पङ्क्तिर्यजुरन्ता पौर्णमास्याः । द्वितीया जगती यजुरन्ता त्रिष्टुप्चामावास्यायाः ॥ ऋषभं प्रधानं वाजिनं अन्नवन्तं अन्नसाधनत्वात्, हविर्वा । तद्वन्तं वयं पूर्णमासं पर्व पूर्णो माश्चन्द्रोऽस्मिन्निति पूर्णमासः । यजामहे अनयाऽऽहुत्या । स चास्माभिः इष्टः पूर्णमासः नः अस्माकं सुवीर्यं शोभनवीर्ययुक्तं रायस्पोषं धनपुष्टिं सहस्रिणं बहुत्ववन्तं, 'तपस्सहस्राभ्यां विनीनी' । दोहतां दुग्धाम्, ददातु । व्यत्ययेन शप् । प्राणाय सुराधसे शोभनधनहेतवे ईदृशप्राणस्थित्यर्थं रायस्पोषं दुग्धां, स्वाहा स्वाहुतं च इदमस्तु तस्मै पूर्णमासाय । यद्वा - प्राणस्थितिहेतवे सुराधसे पूर्णमासाय स्वाहुतमिदमस्त्विति । 'सोर्मनसि' इत्युत्तरपदाद्युदात्तत्वम् ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+पूर्णमासं यजामहे ।  
+स नः दोहतां सुवीर्यम् ।  
+रायस्पोषः सहस्रिणम् ।  
+प्राणाय॑ सु॒राध॑से ।  
+पूर्णमा॑साय स्वाहा॑ इति ।  
+ऋषभं श्रेष्ठं वाजिनम्-अन्नवन्तं पूर्णमासम्-एतन्नामकं देवं वयं यजामहे ।  
+स च देवः सुराधसे शोभनधन-हेतवे प्राणाय प्राणवृत्ति-स्थित्यर्थं नः अस्माकं सुवीर्यं शोभनापत्य-युक्तं सहस्रिणं सहस्रसंख्या-युक्तं रायस्पोषं धन-पुष्टिं दोहतां दोग्धां संपादयतु इति अर्थः ।  
+पूर्णमासाय देवाय स्वाहा इदं हविः स्वाहुतम्-अस्तु ।
+</details>
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/05_aiShTikayAjamAnamantrAH/38_amAvAsyA_subhagA_sushevA.md">
+अमावास्या᳙ सुभ᳓गा सुशे᳓वा ।  
+धेनु᳓रिव भू᳓य आप्या᳓यमाना ।  
+सा᳓ नो दोहताँ सुवी᳓र्यम् ।  
+राय᳓स्पो᳓षँ सहस्रि᳓णम् ।  
+अपाना᳓य सुरा᳓धसे ।  
+अमावास्या᳙यै स्वा᳓हा ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/05_aiShTikayAjamAnamantrAH/38_amAvAsyA_subhagA_sushevA.md">
+<details><summary>Gemini 3.8 Flash</summary>
+
+swelling ever more like a milk cow,  
+may she yield for us noble heroic power,  
+thousandfold increase of wealth,  
+for inhalation rich in bounties.  
+Svāhā to the new moon!
+</details>
+
+<details><summary>मूलम्</summary>
+
+अ॒मा॒वा॒स्या॑ सु॒भगा॑ सु॒शेवा॑ ।  
+धे॒नुरि॑व॒ भूय॑ आ॒प्याय॑माना ।  
+सा नो॑ दोहताँ सु॒वीर्य॑म् ।  
+रा॒यस्पोषँ॑ सह॒स्रिण॑म् ।  
+अ॒पा॒नाय॑ सु॒राध॑से ।  
+अ॒मा॒वा॒स्या॑यै॒ स्वाहा॑ ।  
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अमा-वास्या᳙ । सु-भ᳓गा । सु-शे᳓वा । धेनु᳓रिव । भू᳓यः । आ-अप्या᳓यमाना । सा᳓ । नः । दोहताम् । सु-वी᳓र्यम् । राय᳓स्-पो᳓षम् । सहस्रि᳓णम् । अपाना᳓य । सु-रा᳓धसे । अमा-वास्या᳙यै । स्वा᳓हा ।
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+29अमावास्येति ॥ अमा सहवसतः सूर्याचन्द्रमसौ अस्यां इत्यमावास्या । 'अमावस्यदन्यतरस्याम्' पक्षे ण्यत् । सुभगा शोभनधना सुशेवा सुसुखा । उभयत्रापि 'द्व्यचश्छन्दसि' इत्युत्तरपदाद्युदात्तत्वम् । दुग्धा धेनुः यथा भूयोऽप्याप्यायते एवं पुनःपुनः आप्यायमाना वर्धमाना वर्धमानधना । सा न इत्यादि तुल्यम् । अपानहेतुत्वात्तेन ताच्छब्द्यम् । अमावास्याया इति विशेषः ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+अमावास्यायां पार्वणहोम-मंत्रम्-आह — अ॒मा॒व॒स्या॑ सु॒भगा॑ सु॒शेवः॑ ।  
+धे॒नुरि॑व॒ भूय॑ आ॒प्याय॑माना ।  
+सा नो॑ दोहताः सुवीर्य॑म् ।  
+रायस्पोष॑ सह॒स्रिण॑म् ।  
+अपा॒नाय॑ सु॒राध॑से ।  
+अमावास्या॑यै॒ अमावास्यांयै स्वाहा॑ां इति ।  
+इयम्-अमावास्या देवता सुभगा सौभाग्य-युक्ता सुशेवा सुष्ठु सेवितुं योग्या ।  
+यथा धेनुः प्रतिदिनं क्षीरं प्रयच्छति पुनः पुनर्-आप्याययति, एवम्-इयम्-अमावास्या प्रतिमासं भूयो देवान्-आप्याययति ।  
+सा नः इति-आदि पूर्ववत् ।  
+अपानाय आपानवृत्ति-स्थित्यर्थम् ।
+</details>
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

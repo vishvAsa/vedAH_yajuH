@@ -561,6 +561,15 @@ On the liberal patrons who have given me fifty horses for my song of praise 1, b
 Der freigebigen Herren, die mir fünfzig Rosse geschenkt haben unter einstimmigen Lobe, deren Ruhm mach glänzend, groß, hoch, o Agni, männerreich, du Unsterblicher!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+“They who gave me fifty  
+horses in joint praise,  
+brilliant, O Agni, great renown,  
+lofty, make for the generous patrons,  
+heroic, O immortal, for men.”
+</details>
+
 <details><summary>Grassmann</summary>
 
 Die fünfzig Rosse mir verliehn, für den vereinten Preisgesang, Den Reichen schaffe hohen Ruhm, o Agni schönen, glänzenden; Und sei in Schlachten uns zum Heil.
@@ -624,15 +633,3 @@ Die fünfzig Rosse mir verliehn, für den vereinten Preisgesang, Den Reichen sch
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-“They who gave me fifty  
-horses in joint praise,  
-brilliant, O Agni, great renown,  
-lofty, make for the generous patrons,  
-heroic, O immortal, for men.”
-</details>
-</details>

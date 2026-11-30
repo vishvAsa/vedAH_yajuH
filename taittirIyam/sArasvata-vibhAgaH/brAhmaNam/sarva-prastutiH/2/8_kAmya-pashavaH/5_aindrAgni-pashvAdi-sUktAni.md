@@ -457,6 +457,14 @@ O Brahmanaspati, be thou controller of this our hymn and prosper thou our childr
 O Brahmanaspati, sei du der Lenker dieses Liedes und erwecke Nachkommenschaft! Alles das ist löblich, was die Götter begünstigen. - Wir möchten das große Wort führen als Meister in weiser Rede.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Brahmaṇaspati, be the driver of this  
+well-spoken hymn, and quicken our lineage!  
+All that is auspicious which the gods favor:  
+may we, possessing good heroes, speak loudly at the assembly!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Gebetes Herr, sei dieses Liedes Lenker, und Kindeskinder mögest du uns schaffen; voll Heil ist alles, was die Götter segnen; lasst laut im Chore bei dem Fest uns singen.
@@ -520,17 +528,6 @@ Gebetes Herr, sei dieses Liedes Lenker, und Kindeskinder mögest du uns schaffen
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-O Brahmaṇaspati, be the driver of this  
-well-spoken hymn, and quicken our lineage!  
-All that is auspicious which the gods favor:  
-may we, possessing good heroes, speak loudly at the assembly!
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -547,7 +544,312 @@ may we, possessing good heroes, speak loudly at the assembly!
 घर्म᳓स्वेदेभिर्द्र᳓विणव्ँ  व्या᳙नट् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/067/07_sa_IM.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - बृहस्पतिः
+- ऋषिः - अयास्यः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+स᳓ ईं सत्ये᳓भिः स᳓खिभिः शुच᳓द्भिर्  
+गो᳓धायसं वि᳓ धनसइ᳓र् अदर्दः  
+ब्र᳓ह्मणस् प᳓तिर् वृ᳓षभिर् वरा᳓हैर्  
+घर्म᳓स्वेदेभिर् द्र᳓विणं वि᳓ आनट्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+īm ← īm (invariable)  
+{}
+
+sáḥ ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+sákhibhiḥ ← sákhi- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+satyébhiḥ ← satyá- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+śucádbhiḥ ← √śuc- (root)  
+{case:INS, gender:M, number:PL, tense:AOR, voice:ACT}
+
+adardar ← √dr̥- ~ dr̥̄- (root)  
+{number:SG, person:2, mood:IND, tense:IPRF, voice:ACT}
+
+dhanasaíḥ ← dhanasá- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+gódhāyasam ← gódhāyas- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+ví ← ví (invariable)  
+{}
+
+bráhmaṇaḥ ← bráhman- (nominal stem)  
+{case:GEN, gender:N, number:SG}
+
+pátiḥ ← páti- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+varā́haiḥ ← varā́ha- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+vŕ̥ṣabhiḥ ← vŕ̥ṣan- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+ānaṭ ← √naś- 1 (root)  
+{number:SG, person:3, mood:IND, tense:AOR, voice:ACT}
+
+dráviṇam ← dráviṇa- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+gharmásvedebhiḥ ← gharmásveda- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+ví ← ví (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+स ईं॑ स॒त्येभिः॒ सखि॑भिः शु॒चद्भि॒र्गोधा॑यसं॒ वि ध॑न॒सैर॑दर्दः ।  
+ब्रह्म॑ण॒स्पति॒र्वृष॑भिर्व॒राहै॑र्घ॒र्मस्वे॑देभि॒र्द्रवि॑णं॒ व्या॑नट् ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+स ईं॑ स॒त्येभिः॒ सखि॑भिः शु॒चद्भि॒र्गोधा॑यसं॒ वि ध॑न॒सैर॑दर्दः।  
+ब्रह्म॑ण॒स्पति॒र्वृष॑भिर्व॒राहै॑र्घ॒र्मस्वे॑देभि॒र्द्रवि॑णं॒ व्या᳡नट् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+स ईँ॑ स॒त्येभि॒स्सखि॑भिश्शु॒चद्भिः॑ ।       
+गोधा॑यसव्ँ॒विध॑न॒सैर॑तर्दत् ।    
+ब्रह्म॑ण॒स्पति॒र्वृष॑भिर्व॒राहैः॑ ॥ 31 ॥  
+घ॒र्मस्वे॑देभि॒र्द्रवि॑णव्ँ॒  व्या॑नट् ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+सः । ई॒म् । स॒त्येभिः॑ । सखि॑ऽभिः । शु॒चत्ऽभिः॑ । गोऽधा॑यसम् । वि । ध॒न॒ऽसैः । अ॒द॒र्द॒रित्य॑दर्दः ।  
+ब्रह्म॑णः । पतिः॑ । वृष॑ऽभिः । व॒राहैः॑ । घ॒र्मऽस्वे॑देभिः । द्रवि॑णम् । वि । आ॒न॒ट् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+सः। ई॒म्। स॒त्येभिः॑। सखि॑ऽभिः। शु॒चत्ऽभिः॒। गोऽधा॑यसम्। वि। ध॒न॒ऽसैः। अ॒द॒र्द॒रित्य॑दर्दः। ब्रह्म॑णः। पतिः॑। वृष॑ऽभिः। व॒राहैः॑। घ॒र्मऽस्वे॑देभिः। द्रवि॑णम्। वि। आ॒न॒ट्। ९१.७।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+
+सः᳓ । ईम् । सत्ये᳓भिः । स᳓खिभिः । शुच᳓द्भिः । गो᳓-धायसम् । वि᳓ । धन-सैः᳓ । अतर्दत् । ब्र᳓ह्मणस्प᳓तिः । वृ᳓षभिः । वरा᳓हैः । घर्म᳓-स्वेदेभिः । द्र᳓विणम् । व्या᳙नट् ।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *sa* ← *saḥ* ← *tad*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *īṃ* ← *īm* ← *īṃ*
+- \[adverb\]
+
+_________
+
+- *satyebhiḥ* ← *satya*
+- \[noun\], instrumental, plural, masculine
+- “true; real; real; faithful; good.”
+
+_________
+
+- *sakhibhiḥ* ← *sakhi*
+- \[noun\], instrumental, plural, masculine
+- “friend; companion; sakhi \[word\].”
+
+_________
+
+- *śucadbhir* ← *śucadbhiḥ* ← *śuc*
+- \[verb noun\], instrumental, plural
+- “mourn; grieve; flame; glow; burn; repent.”
+
+_________
+
+- *godhāyasaṃ* ← *go*
+- \[noun\]
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *godhāyasaṃ* ← *dhāyasam* ← *dhāyas*
+- \[noun\], accusative, singular, masculine
+- “alimentary; sustaining.”
+
+_________
+
+- *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *dhanasair* ← *dhanasaiḥ* ← *dhanasā*
+- \[noun\], instrumental, plural, masculine
+
+_________
+
+- *adardaḥ* ← *adardar* ← *dardar* ← *√dṛ*
+- \[verb\], singular, Imperfect
+- “cleave.”
+
+_________
+
+- *brahmaṇaspatir* ← *brahmaṇaspatiḥ* ← *brahmaṇaspati*
+- \[noun\], nominative, singular, masculine
+- “Brahmaṇaspati.”
+
+_________
+
+- *vṛṣabhir* ← *vṛṣabhiḥ* ← *vṛṣan*
+- \[noun\], instrumental, plural, masculine
+- “bull; Indra; stallion; Vṛṣan; man.”
+
+_________
+
+- *varāhair* ← *varāhaiḥ* ← *varāha*
+- \[noun\], instrumental, plural, masculine
+- “hog; wild boar; boar; Varaha; vārāhapuṭa; varāha \[word\]; Varāha;
+    Varāha.”
+
+_________
+
+- *gharmasvedebhir* ← *gharma*
+- \[noun\], masculine
+- “sunlight; heat; summer; Gharma; Gharma; boiler; perspiration;
+    caldron.”
+
+_________
+
+- *gharmasvedebhir* ← *svedebhiḥ* ← *sveda*
+- \[noun\], instrumental, plural, masculine
+- “perspiring; drudging.”
+
+_________
+
+- *draviṇaṃ* ← *draviṇam* ← *draviṇa*
+- \[noun\], accusative, singular, neuter
+- “wealth; property; money; jewel.”
+
+_________
+
+- *vy* ← *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *ānaṭ* ← *naś*
+- \[verb\], singular, Root aorist (Ind.)
+- “reach; achieve; enter (a state); reach.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+सः- असौ बृहस्पतिः। सत्येभिः- सत्यैः। शुचद्भिः- दीप्तैः। धनसैः- धनसम्भक्तृभिः। सखिभिः-  मित्रैर्मरुद्भिः प्राणविशेषैः। ईम्- एनम्। गोधायसम्- चिद्रश्मिबन्धकम्। वि अदर्दः- व्यदारयत्। ब्रह्मणस्पतिः- मेधाधिदेवता। वृषभिः- वर्षकैः। वराहैः- श्रेष्टाहर्तृभिः। घर्मस्वेदेभिः-  कठिनकर्मसाधकैर्मरुद्भिः। द्रविणम्- चिद्रश्मिसम्पदम्। व्यानट्- व्याप्नोति॥७॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**सः** बृहस्पतिः सत्येभिः यथार्थबलैः **सखिभिः** सखिभूतैः **शुचद्भिः** दीप्यमानैः **धनसैः** धनस्य संभक्तृभिर्मरुद्भिः सह **गोधायसं** गवां धारकम् **ईम्** एनं वलं **वि** **अदर्दः** व्यदारयत्। ततः **ब्रह्मणः** ऋग्यजुःसामलक्षणस्य स्तोत्रस्य **पतिः** अधिपतिः सः **वृषभिः** वर्षितृभिः **वराहैः** वराहारैर्वरस्य वरणीयस्योदकस्याहर्तृभिः **घर्मस्वेदेभिः** दीप्तागमनैः । यद्वा क्षरदुदकैः । अथवा घर्मो यज्ञः । तं प्रति गन्तृभिः मरुद्भिः **द्रविण** गोलक्षणं धनं **व्यानट्** व्याप्नोत् ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+स ईं स एव ब्रह्मणस्पतिः गोधायसं गोर्भूमेर्धारकं प्रतिपक्षिणं राजानं व्यतर्दत् विशेषेण हिंसितवान् । कैः सहितः? सखिभिः स्नेहयुक्तैः । कीदृशैः सखिभिः? सत्येभिः सत्यवादिभिः शुचद्भिः शुद्धियुक्तैः धनसैः हविर्लक्षणस्य धनस्य दातृभिः । इदृशै ऋत्विग्भिः पूजितो ब्रह्मणस्पतिर्विरोधिनो विनाशयतीत्यर्थः । न केवलमनिष्टं निवारयति किंत्विष्टमपि प्रापयति । कथमिति तदुच्यते - अयं ब्रह्मणस्पतिर्वृषभिः वर्षणशीलैः घर्मस्वेदेभिः घर्मनिमित्तस्वेदयुक्तपुरुषसदृशैः वरोहैर्मेघैर्द्रविणं सस्यनिष्पत्तिरूपं धनं व्यानट् विशेषेण व्याप्तवान् । वारिवाहशब्दस्य वर्णव्यत्ययेन वराह इति प्रयोगः । यथा घर्मसन्तप्ताः पुरुषाः स्विद्यन्ति तथा मेघदेहा ब्रह्मणस्पतिना प्रेरिता जलं स्रावयन्तीत्यर्थः ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- बृहस्पतिः
+- अयास्यः
+- त्रिष्टुप्
+- सूक्त-९१
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमात्मा के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सः) उस (ब्रह्मणः) ब्रह्माण्ड के (पतिः) स्वामी [परमेश्वर] ने (सत्येभिः) सत्य (सखिभिः) मित्ररूप, (शुचद्भिः) प्रकाशमान, (धनसैः) धन देनेवाले, (वृषभिः) बलवान्, (वराहैः) उत्तम आहार [भोजनादि] देनेवाले, (घर्मस्वेदेभिः) ताप और भाप रखनेवाले गुणों से (ईम्) प्राप्त हुए (गोधायसम्) वज्र रखनेवाले [शत्रु] को (अदर्दः) फाड़ डाला और (द्रविणम्) धन को (वि आनट्) प्राप्त किया है ॥७॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  परमात्मा अपने सत्य आदि गुणों से सब क्लेशों को हटाकर हमें धन आदि देकर आनन्द देता है ॥७॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ७−(सः) (ईम्) प्राप्तम् (सत्येभिः) सत्यशीलैः (सखिभिः) मित्रभूतैः (शुचद्भिः) दीप्यमानैः (गोधायसम्) गतिकारकोपपदयोः पूर्वपदप्रकृतिस्वरत्वञ्च। उ० ४।२२७। गो+दधातेः-असि, णित्। गोर्वज्रस्य धारकं शत्रुम् (धनसैः) षणु दाने-उ। धनदातृभिः (अदर्दः) दॄ विदारणे-यङ्लुगन्ताल्लङि रूपम्। भृशं विदारितवान् (ब्रह्मणः) प्रवृद्धस्य ब्रह्माण्डस्य (पतिः) स्वामी (वृषभिः) बलवद्भिः (वराहैः) अ० ८।७।२३। अन्येष्वपि दृश्यते। पा० ३।२।१०१। वर+आङ्+हृञ् हरणे-डप्रत्ययः। वरः श्रेष्ठ आहारो भोजनादिकं योग्यस्तैः। वराहारदातृभिः (घर्मस्वेदेभिः) घर्मस्तापः स्वेदो वाष्पश्च येभ्यस्तादृशगुणैः (द्रविणम्) धनम् (वि) विविधम् (आनट्) अ० १८।३।९। आनशे। प्राप्तवान् ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Together with his true brilliant wealth-winning friendly (**Maruts**) he destroyed the detainer of the cows;**Brahmaṇaspati**, with the showerers (of benefits), the conveyers of desirable (water), the frequenters of sacrifice,acquired wealth.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Brahmaṇaspati: lord of praise, i.e., of the three **Vedas**, the Ṛk, **Yajus**. and **Sāman**;frequenters of sacrifice: or, those who go in lustre; or, dripping water
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+With his trusty comrades blazing, with the winners of spoils, he cleaved  apart the cow-nurturer.  
+The Lord of the Sacred Formulation reached through to the treasure  with his bulls, his boars, with their hot sweat [/sweating over the  
+gharma pot].
+</details>
+
+<details><summary>Griffith</summary>
+
+He with bright faithful Friends, winners of booty, hath rent the milker of the cows asunder.  
+     Brhaspati with wild boars strong and mighty, sweating with heat, hath gained a rich possession.
+</details>
+
+<details><summary>Geldner</summary>
+
+Mit seinen wahrhaften Freunden, den Erglühenden, den Schätzegewinnern hat er den Vala gesprengt, der von den Rindern sich nährte. Brahmanaspati gelangte mit den Bullen, den Ebern, den vor Hitze Schwitzenden, in den Besitz des Reichtums.
+</details>
 
 <details><summary>Gemini 3.8 Flash</summary>
 
@@ -558,24 +860,43 @@ Brahmaṇaspati, with the boar-like bulls.
 With the sweat of the cauldron, he attained wealth;
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Grassmann</summary>
 
-स ईँ॑ स॒त्येभि॒स्सखि॑भिश्शु॒चद्भिः॑ ।       
-गोधा॑यसव्ँ॒विध॑न॒सैर॑तर्दत् ।    
-ब्रह्म॑ण॒स्पति॒र्वृष॑भिर्व॒राहैः॑ ॥ 31 ॥  
-घ॒र्मस्वे॑देभि॒र्द्रवि॑णव्ँ॒  व्या॑नट् ।
+Auch dieser Brahmanaspati zerspaltete mit den tapfern, leuchtenden, Beute gewinnenden Genossen den Verschliesser der Kühe; mit den kräftigen von der Glut schwitzenden Ebern erlangte er den Schatz.
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+<details><summary>Elizarenkova</summary>
 
-सः᳓ । ईम् । सत्ये᳓भिः । स᳓खिभिः । शुच᳓द्भिः । गो᳓-धायसम् । वि᳓ । धन-सैः᳓ । अतर्दत् । ब्र᳓ह्मणस्प᳓तिः । वृ᳓षभिः । वरा᳓हैः । घर्म᳓-स्वेदेभिः । द्र᳓विणम् । व्या᳙नट् ।
+Со своими верными друзьями, пылающими (Ангирасами),  
+Захватывающими богатство, он взорвал (Валу,) сосущего молоко коров.  
+Брахманаспати вместе с быками, кабанами,  
+Потными от горячего молока, овладел богатством.
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>अधिमन्त्रम् (VC)</summary>
 
-स ईं स एव ब्रह्मणस्पतिः गोधायसं गोर्भूमेर्धारकं प्रतिपक्षिणं राजानं व्यतर्दत् विशेषेण हिंसितवान् । कैः सहितः? सखिभिः स्नेहयुक्तैः । कीदृशैः सखिभिः? सत्येभिः सत्यवादिभिः शुचद्भिः शुद्धियुक्तैः धनसैः हविर्लक्षणस्य धनस्य दातृभिः । इदृशै ऋत्विग्भिः पूजितो ब्रह्मणस्पतिर्विरोधिनो विनाशयतीत्यर्थः । न केवलमनिष्टं निवारयति किंत्विष्टमपि प्रापयति । कथमिति तदुच्यते - अयं ब्रह्मणस्पतिर्वृषभिः वर्षणशीलैः घर्मस्वेदेभिः घर्मनिमित्तस्वेदयुक्तपुरुषसदृशैः वरोहैर्मेघैर्द्रविणं सस्यनिष्पत्तिरूपं धनं व्यानट् विशेषेण व्याप्तवान् । वारिवाहशब्दस्य वर्णव्यत्ययेन वराह इति प्रयोगः । यथा घर्मसन्तप्ताः पुरुषाः स्विद्यन्ति तथा मेघदेहा ब्रह्मणस्पतिना प्रेरिता जलं स्रावयन्तीत्यर्थः ॥
+- बृहस्पतिः
+- अयास्यः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सः-ब्रह्मणः-पति) वह महान् राष्ट्र का पालक राजा (सत्येभिः-सखिभिः) सत्य आचरणवान्, समान धर्मवाले (शुचद्भिः-धनसैः) पवित्र मनवाले, धनपूर्ण प्रजाजनों के साथ (गोधायसं वि-अदर्दः) दूसरे के पृथिव्यादि पदार्थ के हड़पनेवाले चोर को नष्ट करता है (वृषभिः-वराहैः) सुखवर्षक वरणीय आहार के उपायों से प्राप्त आहार से युक्त (घर्मस्वेदिभिः) श्रम से प्राप्त करनेवालों के द्वारा दिये हुए (द्रविणं व्यानट् ) धन को जो प्राप्त करता है, वही शासक होने योग्य है ॥७॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  जो राजा गुणवान्, पवित्र मनवाले सच्चे, प्रतिष्ठित, प्रमुख राष्ट्रिय जनों के सहयोग से अपहरणकर्त्ता को दण्ड देता है तथा पवित्र कार्य करनेवाले श्रेष्ठ अर्थात् सच्चाई से कमानेवालों के उपहाररूप में दिये धन को स्वीकार करता है, वह राजा होने योग्य है ॥७॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सः-ब्रह्मणः-पतिः) स महतो राष्ट्रस्य पालकः (सत्येभिः-सखिभिः-शुचद्भिः-धनसैः) सत्याचरणवद्भिः समानधर्मकैः पवित्रमनस्कैर्धन-सम्भक्तैर्धनपूर्णैः सह (गोधायसं वि-अदर्दः) अन्यस्य पृथिव्यादिपदार्थस्य धारकं ग्रहीतारं चौरं विदारयति नाशयति (वृषभिः वराहैः-घर्मस्वेदिभिः-द्रविणं व्यानट्) सुखवर्षकैर्वरणीया-हारोपायप्राप्ताहारयुक्तैः “वराहः-वराहारः” [निरु० ५।४] श्रमेण सुप्राप्तकर्तृभिर्दत्तं धनं प्राप्नुयात् स शासकः ॥७॥
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -914,6 +1235,13 @@ The wrath of Brahmanaspati according to his will had full effect when he would d
 Des Brahmanaspati Eifer ging ganz nach Wunsch in Erfüllung, wenn er ein großes Werk vollbringen wollte, der die Kühe heraustrieb, und er teilte sie der Himmelswelt aus. Mächtig wie ein großer Strom lief die Herde auseinander.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+it became according to the desire of Brahmaṇaspati.  
+True was the wrath of him who was about to do a great deed;  
+he who drove out the cows divided them
+</details>
+
 <details><summary>Grassmann</summary>
 
 Ihm, dem Gebets Herrn, ward nach Wunsch der Zorn zur That als er zu thun das grosse Werk sich rüstete; Die Kühe trieb er aus und gab dem Himmel sie, der grosse Strom ergoss sich da ringsum mit Kraft.
@@ -936,16 +1264,6 @@ Ihm, dem Gebets Herrn, ward nach Wunsch der Zorn zur That als er zu thun das gro
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-it became according to the desire of Brahmaṇaspati.  
-True was the wrath of him who was about to do a great deed;  
-he who drove out the cows divided them
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1272,6 +1590,15 @@ HE lighting up the flame shall conquer enemies: strong shall he be who offers pr
 Wer das Opferfeuer entzündet, wird die Neider überwinden. Wer den Göttern Erbauung schafft und Opfer spendet, wird die Übermacht haben. Der überdauert den Sohn von seinem Sohne, wen immer Brahmanaspati zu seinem Verbündeten macht.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+for heaven.  
+Like a great stream, he rushed apart with power;  
+kindling the fire, he will conquer those who attack;  
+having performed the sacred rite, he has prospered, he whose oblation is offered.  
+What is born leaps beyond what is born, he advances beyond:
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wer Agni zeugt, wird über Feinde siegreich sein, gedeihen, wer Gebete spricht und Opfer bringt; Und dessen Stamm wächst über andern Stamm hinaus, wen der Gebets Herr je sich zum Genossen macht.
@@ -1339,18 +1666,6 @@ x
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-for heaven.  
-Like a great stream, he rushed apart with power;  
-kindling the fire, he will conquer those who attack;  
-having performed the sacred rite, he has prospered, he whose oblation is offered.  
-What is born leaps beyond what is born, he advances beyond:
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1647,6 +1962,15 @@ O Brahmanaspati, may we be evermore masters of wealth well-guided, full of vital
 O Brahmanaspati, wir wollen allezeit die Lenker eines leicht zu regierenden Besitzes sein. Häufe du uns Söhne auf Söhne, wenn du, durch Zauberwort mächtig, meinem Rufe nachkommst!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+whomever Brahmaṇaspati makes his ally.  
+O Brahmaṇaspati, may we always \[be masters\] of easy-to-control \[wealth\]—
+
+may we be the charioteers of the wealth of Vivasvant!  
+Unite us, as heroes among heroes,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Brihaspati, wir seien Wagenlenker stets des schöngelenkten Schatzes, der an Labung reich; O führe Helden uns auf Helden reichlich zu, wenn durch Gebet gebietend meinem Ruf du nahst.
@@ -1709,18 +2033,6 @@ Brihaspati, wir seien Wagenlenker stets des schöngelenkten Schatzes, der an Lab
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-whomever Brahmaṇaspati makes his ally.  
-O Brahmaṇaspati, may we always \[be masters\] of easy-to-control \[wealth\]—
-
-may we be the charioteers of the wealth of Vivasvant!  
-Unite us, as heroes among heroes,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2058,6 +2370,15 @@ He shall win booty and prizes with tribe, With clan, with family, with sons, wit
 Der trägt mit seinem Volke, der mit seinem Stamme, der mit seinem Geschlecht, der mit seinen Söhnen den Sieg, mit seinen Mannen die Beute davon, wer gläubigen Sinnes den Vater der Götter, den Brahmanaspati mit Opfer zu gewinnen sucht.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+when, as ruler through brahman, you attend to my call!  
+He indeed with his folk, with his clan, with his race,  
+with his sons, wins booty and wealth with men—  
+he who seeks to win the father of the gods,  
+Brahmaṇaspati, with oblation and a trusting mind.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Durch Volk, Geschlecht, Verwandte, durch der Söhne Schar erlanget Preis und Beute durch die Männer der, Wer ihn den Vater aller Götter freundlich stimmt, mit gläub'gem Sinn durch Opfer den Gebetes Herrn.
@@ -2120,18 +2441,6 @@ Durch Volk, Geschlecht, Verwandte, durch der Söhne Schar erlanget Preis und Beu
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-when, as ruler through brahman, you attend to my call!  
-He indeed with his folk, with his clan, with his race,  
-with his sons, wins booty and wealth with men—  
-he who seeks to win the father of the gods,  
-Brahmaṇaspati, with oblation and a trusting mind.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2554,6 +2863,13 @@ The verse is, without variation, RV. x. 17. 6 (also TB. ii. 8. 5³, and
 MS. iv. 14. 16, the latter with *ájaniṣṭa* accented).
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+towards both most beloved dwelling-places  
+he travels to and fro, knowing well:  
+Pūṣan, the good kinsman of heaven and earth,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Erzeugt ist Puschan auf der Bahn der Pfade auf Himmels Bahn und auf der Bahn der Erde, Zu beiden Stätten, zu den liebsten Sitzen geht hin er und zurück, des Weges kundig.
@@ -2592,16 +2908,6 @@ Erzeugt ist Puschan auf der Bahn der Pfade auf Himmels Bahn und auf der Bahn der
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-towards both most beloved dwelling-places  
-he travels to and fro, knowing well:  
-Pūṣan, the good kinsman of heaven and earth,
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -2615,10 +2921,299 @@ Pūṣan, the good kinsman of heaven and earth,
 पूषा᳓ सुब᳓न्धुर्दिव᳓ आ᳓ पृथिव्याः᳓ ।  
 इड᳓स्प᳓तिर्मघ᳓वा दस्म᳓वर्चाः ।  
 त᳓न्देवा᳓सो अ᳓ददुस्सूर्या᳓यै ।  
-का᳓मेन कृत᳓न्तव᳓सँ स्व᳓ञ्चम् ।  
+का᳓मेन कृत᳓न्तव᳓सँ स्व᳓ञ्चम् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/058/04_pUShA_subandhurdiva.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - पूषा
+- ऋषिः - भरद्वाजो बार्हस्पत्यः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+पूषा᳓ सुब᳓न्धुर् दिव᳓ आ᳓ पृथिव्या᳓  
+इळ᳓स् प᳓तिर् मघ᳓वा दस्म᳓वर्चाः  
+यं᳓ देवा᳓सो अ᳓ददुः सूरिया᳓यै  
+का᳓मेन कृतं᳓ तव᳓सं सुअ᳓ञ्चम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+ā́ ← ā́ (invariable)  
+{}
+
+diváḥ ← dyú- ~ div- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+pr̥thivyā́ḥ ← pr̥thivī́- (nominal stem)  
+{case:GEN, gender:F, number:SG}
+
+pūṣā́ ← pūṣán- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+subándhuḥ ← subándhu- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+dasmávarcāḥ ← dasmávarcas- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+iḷáḥ ← íḍ- (nominal stem)  
+{case:GEN, gender:F, number:SG}
+
+maghávā ← maghávan- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+pátiḥ ← páti- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ádaduḥ ← √dā- 1 (root)  
+{number:PL, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+devā́saḥ ← devá- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+sūryā́yai ← sūryā́- (nominal stem)  
+{case:DAT, gender:F, number:SG}
+
+yám ← yá- (pronoun)  
+{case:ACC, gender:M, number:SG}
+
+kā́mena ← kā́ma- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+kr̥tám ← √kr̥- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+sváñcam ← sváñc- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+tavásam ← tavás- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+पू॒षा सु॒बन्धु॑र्दि॒व आ पृ॑थि॒व्या इ॒ळस्पति॑र्म॒घवा॑ द॒स्मव॑र्चाः ।  
+यं दे॒वासो॒ अद॑दुः सू॒र्यायै॒ कामे॑न कृ॒तं त॒वसं॒ स्वञ्च॑म् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+पू॒षा सु॒बन्धु॑र्दि॒व आ पृ॑थि॒व्याः ।  
+इ॒डस्पति॑र्म॒घवा॑ द॒स्मव॑र्चाः ।  
+तन्दे॒वासो॒ अद॑दुस्सू॒र्यायै॑ ।  
+कामे॑न कृ॒तन्त॒वसँ॒ स्वञ्च॑म् ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+पू॒षा । सु॒ऽबन्धुः॑ । दि॒वः । आ । पृ॒थि॒व्याः । इ॒ळः । पतिः॑ । म॒घऽवा॑ । द॒स्मऽव॑र्चाः ।  
+यम् । दे॒वासः॑ । अद॑दुः । सू॒र्यायै॑ । कामे॑न । कृ॒तम् । त॒वस॑म् । सु॒ऽअञ्च॑म् ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+
+पूषा᳓ । सु-ब᳓न्धुः । दिवः᳓ । आ᳓ । पृथिव्याः᳓ । इडः᳓ । प᳓तिः । मघ᳓-वा । दस्म᳓-वर्चाः । त᳓म् । देवा᳓सः । अ᳓ददुः । सूर्या᳓यै । का᳓मेन । कृत᳓म् । तव᳓सम् । स्व᳓ञ्चम् ।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *pūṣā* ← *pūṣan*
+- \[noun\], nominative, singular, masculine
+- “Pushan; pūṣan \[word\]; sun.”
+
+_________
+
+- *subandhur* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *subandhur* ← *bandhuḥ* ← *bandhu*
+- \[noun\], nominative, singular, masculine
+- “relative; bandhu \[word\]; association; friend; kin.”
+
+_________
+
+- *diva* ← *divaḥ* ← *div*
+- \[noun\], genitive, singular, masculine
+- “sky; Svarga; day; div \[word\]; heaven and earth; day; dawn.”
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *pṛthivyā* ← *pṛthivyāḥ* ← *pṛthivī*
+- \[noun\], genitive, singular, feminine
+- “Earth; pṛthivī; floor; Earth; earth; pṛthivī \[word\]; land.”
+
+_________
+
+- *iﾱas* ← *iḍ*
+- \[noun\], genitive, singular, feminine
+- “refreshment; libation.”
+
+_________
+
+- *patir* ← *patiḥ* ← *pati*
+- \[noun\], nominative, singular, masculine
+- “husband; overlord; king; deity; īśvara; ruler; pati \[word\];
+    commanding officer; leader; owner; mayor; lord.”
+
+_________
+
+- *maghavā* ← *maghavan*
+- \[noun\], nominative, singular, masculine
+- “big.”
+
+_________
+
+- *dasmavarcāḥ* ← *dasma*
+- \[noun\], masculine
+- “overlord.”
+
+_________
+
+- *dasmavarcāḥ* ← *varcāḥ* ← *varcas*
+- \[noun\], nominative, singular, masculine
+- “shininess; vigor; fecal matter; glare; magnificence; energy;
+    prestige; energy; glory; luster; light; varcas \[word\]; glory; body
+    waste; droppings; color.”
+
+_________
+
+- *yaṃ* ← *yam* ← *yad*
+- \[noun\], accusative, singular, masculine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *devāso* ← *devāsaḥ* ← *deva*
+- \[noun\], nominative, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *adaduḥ* ← *dā*
+- \[verb\], plural, Imperfect
+- “give; add; perform; put; administer; fill into; give; ignite; put
+    on; offer; use; fuel; pour; grant; feed; teach; construct; insert;
+    drip; wrap; pay; hand over; lend; inflict; concentrate; sacrifice;
+    splint; poultice; create.”
+
+_________
+
+- *sūryāyai* ← *sūryā*
+- \[noun\], dative, singular, feminine
+- “Citrullus colocynthis Schrad..”
+
+_________
+
+- *kāmena* ← *kāma*
+- \[noun\], instrumental, singular, masculine
+- “wish; desire; sexual love; sexual desire; desire; Kama; sensuality;
+    love; purpose; sexual arousal; pleasure; enjoyment; licentiousness;
+    kāma \[word\]; sexual intercourse; thorn apple; wish.”
+
+_________
+
+- *kṛtaṃ* ← *kṛtam* ← *kṛ*
+- \[verb noun\], accusative, singular
+- “make; perform; cause; produce; shape; construct; do; put; fill
+    into; use; fuel; transform; bore; act; write; create; prepare;
+    administer; dig; prepare; treat; take effect; add; trace; put on;
+    process; treat; heed; hire; act; produce; assume; eat; ignite; chop;
+    treat; obey; manufacture; appoint; evacuate; choose; understand;
+    insert; happen; envelop; weigh; observe; practice; lend; bring;
+    duplicate; plant; kṛ; concentrate; mix; knot; join; take; provide;
+    utter; compose.”
+
+_________
+
+- *tavasaṃ* ← *tavasam* ← *tavas*
+- \[noun\], accusative, singular, masculine
+- “strong; energetic.”
+
+_________
+
+- *svañcam* ← *svañc*
+- \[noun\], accusative, singular, masculine
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+पूषा- पोषकः। दिव आ पृथिव्याः- द्यावापृथिव्योः। सुबन्धुः- सहायकः। इळस्पतिः-  वाक्पतिरन्नपालको वा। मघवा- सम्पद्वान्। दस्मवर्चाः- दर्शनीयवर्चाः। यम्। कामेन कृतम्-  यजमानस्य कामेन स्थापितम्। सत्सङ्कल्पभूतम्। तवसम्- बलिनम्। स्वञ्चम्- शोभनरूपम्।  सूर्यायै- उषसे। देवासः- देवाः। अददुः- अयच्छन्॥४॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**पूषा** पोषको देवः **दिव** **आ** द्युलोकस्य च **पृथिव्याः** च **सुबन्धुः** शोभनो बन्धुर्भवति । तथा **इळस्पतिः** इळाया अन्नस्य पतिः **मघवा** । मघमिति धननाम् । तद्वान् । यद्वा । मंहतेर्दानकर्मणो भावसाधनो मघशब्दः । दानवान् **दस्मवर्चाः** । वर्च इति रूपनाम । दस्मं दर्शनीयं वर्चो यस्य तादृशः । **यं** पूषणं **देवासः** सर्वे देवाः **सूर्यायै** सूर्यस्य पत्न्यै यद्वा सावित्र्यै सूर्याख्यायै अश्विनोर्वरणाय **अददुः** दत्तवन्तः । पुत्रः पितराववृणीत पूषा' ( ऋ. सं. १०. ८५. १४ ) इति हि श्रूयते । कीदृशं पूषणम् । **कामेन** पश्वादिविषयेण **कृतं** स्तोतृभिर्वशीकृतं **तवसं** बलवन्तं प्रवृद्धं वा **स्वञ्चं** स्वञ्चनं सुष्ठु गच्छन्तम् । एवंविधं यं पूषणमददुः स पूषा सुबन्धुरित्यन्वयः ॥ ॥ २४ ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+अयं पूषा दिवः द्युलोकवर्तिनो जनस्य बन्धुः । आपृथिव्याः पृथिवीलोकवर्तिनश्च जनस्य बन्धुः । इडस्पतिः अन्नस्य पालकः । मघवा धनवान् । दस्मवर्चाः दर्शनीयतेजाः । तं पूषणं देवासः इन्द्रादयस्सर्वे देवाः सूर्यायै विवाहदेवतायै अददुः दत्तवन्तः । सूर्या च देवता विवाहप्रकरणे - 'सूर्यां यः प्रत्यक्षम्' इत्यादिमन्त्रेषु प्रसिद्धा । कीदृशं पूषणं? कामेन कृतं भोगेच्छया प्रेरितं, तवसं महान्तं, स्वञ्चं शोभनगतिम् ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“**Pūṣan** is the kind kinsman of heaven and earth, the lord of food, the possessor of opulence, of goodly form; whom the gods gave to **Sūrya**, vigorous, well-moving, propitiated by (that which is) willingly offered.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Propitiated: kāmena **kṛtaḥ**: paśvādiṣayena stotṛbhir vaśīkṛtaḥ, you are subjected or propitiated by worshippers by means of the **paśu** and other offerings
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Pūṣan has good lineage from Heaven and from Earth, lord of  
+refreshment, bounteous, of wondrous luster,  
+whom the gods gave to Sūryā, him prompted by desire, powerful, of  lovely outlook.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+Pūṣan’s “good lineage (subándhuḥ) from Heaven and from Earth” directly recalls X.71.6 cited above ad vs. 1 prápathe pathā́ m ajaniṣṭa pūṣā́, prápathe diváḥ prápathe prthivy ̥ ā́ ḥ “On the forward path of paths was Pūṣan born, on the forward path of heaven, on the forward path of earth.” On the Sūryā story, see, inter alia, my 2001 “The Rigvedic svayaṃvara? Formulaic evidence” (Fs. Asko Parpola) and 2003 “Vedic vrā́: Evidence for the svayaṃvara in the Rig Veda?” (Fs. H.-P. Schmidt). It is very telling that Puṣan is given to Sūryā here (yáṃ devā́so ádadhuḥ sūryā́yai) rather than the reverse: the ordinary description of marriage, at least later, is kanyā-dāna- ‘the gift of a maiden’, but here she receives rather than being given, presumably a nod to her active role in the Svayaṃvara. Note the much more conventional depiction of Sūryā’s wedding (to a different bridegroom) in the wedding hymn, X.85.9 sūryā́ṃ yát pátye … savitā́dadāt “when Savitar gave Sūryā to her husband.”
+</details>
+
+<details><summary>Griffith</summary>
+
+Near kinsman of the heaven and earth is Pusan, liberal, Lord of food, of wondrous iustre,  
+     Whom strong and vigorous and swiftlymoving, subdued by love, the Deities gave to Surya.
+</details>
+
+<details><summary>Geldner</summary>
+
+Pusan ist der gute Freund von Himmel und Erde, der Herr des Segens, der Freigebige, mit dem Ansehen eines Meisters, er, den die Götter der Surya gegeben haben, den Verliebten, Starken von schönem Gange.
+</details>
 
 <details><summary>Gemini 3.8 Flash</summary>
 
@@ -2627,24 +3222,28 @@ Him the gods gave to Sūryā,
 made according to desire, strong, moving well,
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Grassmann</summary>
 
-पू॒षा सु॒बन्धु॑र्दि॒व आ पृ॑थि॒व्याः ।  
-इ॒डस्पति॑र्म॒घवा॑ द॒स्मव॑र्चाः ।  
-तन्दे॒वासो॒ अद॑दुस्सू॒र्यायै॑ ।  
-कामे॑न कृ॒तन्त॒वसँ॒ स्वञ्च॑म् ।  
+Verwandt dem Himmel und der Erd' ist Puschan, der Labung Herr, gewaltig, herrlich glänzend, Den Götter zum Gemahl der Surja gaben, den starken, hellen, von Begier getriebnen.
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+<details><summary>Elizarenkova</summary>
 
-पूषा᳓ । सु-ब᳓न्धुः । दिवः᳓ । आ᳓ । पृथिव्याः᳓ । इडः᳓ । प᳓तिः । मघ᳓-वा । दस्म᳓-वर्चाः । त᳓म् । देवा᳓सः । अ᳓ददुः । सूर्या᳓यै । का᳓मेन । कृत᳓म् । तव᳓सम् । स्व᳓ञ्चम् ।
+Пушан – близкая родня неба и земли,  
+Господин жертвенного напитка, щедрый, с удивительным блеском,  
+Тот, кого боги отдали Сурье,  
+Сотворенного любовью, сильного, легко устремляющегося вперед.
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>अधिमन्त्रम् (VC)</summary>
 
-अयं पूषा दिवः द्युलोकवर्तिनो जनस्य बन्धुः । आपृथिव्याः पृथिवीलोकवर्तिनश्च जनस्य बन्धुः । इडस्पतिः अन्नस्य पालकः । मघवा धनवान् । दस्मवर्चाः दर्शनीयतेजाः । तं पूषणं देवासः इन्द्रादयस्सर्वे देवाः सूर्यायै विवाहदेवतायै अददुः दत्तवन्तः । सूर्या च देवता विवाहप्रकरणे - 'सूर्यां यः प्रत्यक्षम्' इत्यादिमन्त्रेषु प्रसिद्धा । कीदृशं पूषणं? कामेन कृतं भोगेच्छया प्रेरितं, तवसं महान्तं, स्वञ्चं शोभनगतिम् ॥
+- पूषा
+- भरद्वाजो बार्हस्पत्यः
+- विराट्त्रिष्टुप्
+- धैवतः
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2659,10 +3258,276 @@ made according to desire, strong, moving well,
 अजा᳓ऽश्वᳶ पशुपा᳓ वा᳓जबस्त्यः ।  
 धियञ्जिन्वो᳓ वि᳓श्वे भु᳓वने अ᳓र्पितः ।   
 अ᳓ष्ट्राम्पूषा᳓ शिथिरा᳓मुद्व᳓रीवृजत् ॥ 34 ॥  
-सञ्च᳓क्षाणो भु᳓वना देव᳓ ईयते ।  
+सञ्च᳓क्षाणो भु᳓वना देव᳓ ईयते ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/058/02_ajAshvaH_pashupA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - पूषा
+- ऋषिः - भरद्वाजो बार्हस्पत्यः
+- छन्दः - जगती
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+अजा᳓शुवः पशुपा᳓ वा᳓जपस्तियो  
+धियंजिन्वो᳓ भु᳓वने वि᳓श्वे अ᳓र्पितः  
+अ᳓ष्ट्राम् पूषा᳓ शिथिरा᳓म् उद्व᳓रीवृजत्  
+संच᳓क्षाणो भु᳓वना देव᳓ ईयते
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+ajā́śvaḥ ← ajā́śva- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+paśupā́ḥ ← paśupā́- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+vā́japastyaḥ ← vā́japastya- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+árpitaḥ ← √r̥- 1 (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+bhúvane ← bhúvana- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+dhiyaṁjinváḥ ← dhiyaṁjinvá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+víśve ← víśva- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+áṣṭrām ← áṣṭrā- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+pūṣā́ ← pūṣán- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+śithirā́m ← śithirá- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+udvárīvr̥jat ← √vr̥j- 1 (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:ACT}
+
+bhúvanā ← bhúvana- (nominal stem)  
+{case:ACC, gender:N, number:PL}
+
+deváḥ ← devá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+īyate ← √i- 2 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:MED}
+
+saṁcákṣāṇaḥ ← √cakṣ- (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:MED}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अ॒जाश्वः॑ पशु॒पा वाज॑पस्त्यो धियंजि॒न्वो भुव॑ने॒ विश्वे॒ अर्पि॑तः ।  
+अष्ट्रां॑ पू॒षा शि॑थि॒रामु॒द्वरी॑वृजत्सं॒चक्षा॑णो॒ भुव॑ना दे॒व ई॑यते ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+अ॒जाऽश्व॑ᳶ पशु॒पा वाज॑बस्त्यः ।  
+धि॒य॒ञ्जि॒न्वो विश्वे॒ भुव॑ने॒ अर्पि॑तः ।   
+अष्ट्रा॑म्पू॒षा शि॑थि॒रामु॒द्वरी॑वृजत् ॥ 34 ॥  
+स॒ञ्चक्षा॑णो॒ भुव॑ना दे॒व ई॑यते ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+अ॒जऽअ॑श्वः । प॒शु॒ऽपाः । वाज॑ऽपस्त्यः । धि॒य॒म्ऽजि॒न्वः । भुव॑ने । विश्वे॑ । अर्पि॑तः ।  
+अष्ट्रा॑म् । पू॒षा । शि॒थि॒राम् । उ॒त्ऽवरी॑वृजत् । स॒म्ऽचक्षा॑णः । भुव॑ना । दे॒वः । ई॒य॒ते॒ ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+
+अजा᳓ । अ᳓श्वः । पशु-पाः᳓ । वा᳓ज-बस्त्यः । धियं-जिन्वः᳓ । वि᳓श्वे । भु᳓वने । अ᳓र्पितः । अ᳓ष्ट्राम् । पूषा᳓ । शिथिरा᳓म् । उत् । व᳓रीवृजत् । सम्-च᳓क्षाणः । भु᳓वना । देवः᳓ । ईयते ।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *ajāśvaḥ* ← *aja*
+- \[noun\], masculine
+- “goat; Vishnu; Brahma; Shiva; Aja; aja \[word\]; Aja; aj; Ocimum
+    gratissimum; Puruṣa.”
+
+_________
+
+- *ajāśvaḥ* ← *aśvaḥ* ← *aśva*
+- \[noun\], nominative, singular, masculine
+- “horse; aśva \[word\]; Aśva; stallion.”
+
+_________
+
+- *paśupā* ← *paśu*
+- \[noun\], masculine
+- “domestic animal; sacrificial animal; animal; cattle; Paśu; stupid;
+    Paśu; herd; goat.”
+
+_________
+
+- *paśupā* ← *pāḥ* ← *pā*
+- \[noun\], nominative, singular, masculine
+- “protecting.”
+
+_________
+
+- *vājapastyo* ← *vāja*
+- \[noun\], masculine
+- “prize; Vāja; reward; reward; Ribhus; vigor; strength; contest.”
+
+_________
+
+- *vājapastyo* ← *pastyaḥ* ← *pastyā*
+- \[noun\], nominative, singular, masculine
+- “river; dwelling.”
+
+_________
+
+- *dhiyañjinvo* ← *dhiyañjinvaḥ* ← *dhiyaṃjinva*
+- \[noun\], nominative, singular, masculine
+
+_________
+
+- *bhuvane* ← *bhuvana*
+- \[noun\], accusative, dual, neuter
+- “Earth; being; world; bhuvana \[word\].”
+
+_________
+
+- *viśve* ← *viśva*
+- \[noun\], accusative, dual, neuter
+- “all(a); whole; complete; each(a); viśva \[word\]; completely;
+    wholly.”
+
+_________
+
+- *arpitaḥ* ← *arpay*
+- \[verb noun\], nominative, singular
+- “shoot; give; direct; hide; put; insert.”
+
+_________
+
+- *aṣṭrām* ← *aṣṭrā*
+- \[noun\], accusative, singular, feminine
+- “prod.”
+
+_________
+
+- *pūṣā* ← *pūṣan*
+- \[noun\], nominative, singular, masculine
+- “Pushan; pūṣan \[word\]; sun.”
+
+_________
+
+- *śithirām* ← *śithira*
+- \[noun\], accusative, singular, feminine
+- “flexible; flexible.”
+
+_________
+
+- *udvarīvṛjat* ← *udvarīvṛj* ← *√vṛj*
+- \[verb\], singular, Present injunctive
+
+_________
+
+- *saṃcakṣāṇo* ← *saṃcakṣāṇaḥ* ← *saṃcakṣ* ← *√cakṣ*
+- \[verb noun\], nominative, singular
+
+_________
+
+- *bhuvanā* ← *bhuvana*
+- \[noun\], accusative, plural, neuter
+- “Earth; being; world; bhuvana \[word\].”
+
+_________
+
+- *deva* ← *devaḥ* ← *deva*
+- \[noun\], nominative, singular, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *īyate* ← *i*
+- \[verb\], singular, Indikativ Pr￤s. Passiv
+- “go; travel; enter (a state); return; walk; continue; reach; ask.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अजाश्वः- गतिशीलप्राणतुरगसम्पन्नः। पशुपाः- गोपालः। वाजपस्त्यः- सम्पद्युक्तगृहसम्पन्नः।  धियंजिन्वः- बुद्धिप्रीणयिता। विश्वे- सर्वे। भुवने- जगति। अर्पितः- व्याप्तः। पूषा- पोषकः सूर्यः।  अष्ट्राम्- आराम्। शिथिराम्- शिथिलाम्। उद्वरीवृजत्- उद्यच्छन्। भुवना- लोकान्। सञ्चक्षाणः-  सम्यक् पश्यन्। देवः- द्योतनशीलः। ईयते- गच्छति॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**अजाश्वः** छागवाहनः **पशुपाः** पशूनां पालयिता **वाजपस्त्यः** । वाजा अन्नानि पस्त्ये गृहे यस्य तादृशः । **धियंजिन्वः**। धियः स्तोतारः कर्माणि वा । तेषां प्रीणयिता **विश्वे** विश्वस्मिन् सर्वस्मिन् **भुवने** लोके **अर्पितः** प्रजापतिना पोषकत्वेन स्थापितः। अत एवंभूतः **पूषा** पोषको **देवः** **अष्ट्राम्** आरां स्वहस्तगतां **शिथिरां** शिथिलां सतीम् **उद्वरीवृजत्** उद्यच्छन् **भुवना** भुवनानि सर्वान् लोकान् भूतजातानि वा **संचक्षाणः** संपश्यन् सूर्यात्मना प्रकाशयन् **ईयते** नभसि गच्छति ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+यः पूषा सोऽयं अजाश्वः अश्वस्थाने रथे बध्यत इत्यर्थः । पशुपा पशूनां पालयिता । वस्त्रं गृहम्, वाजेनान्नेन संपूर्णं गृहं यस्यासौ वाजबस्त्यः । धियं प्राणिनां बुद्धिं जिन्वति प्रीणयतीति धियंजिन्वः । विश्वे भुवने सर्वस्मिन् लोकेऽर्पितोऽवस्थितः । तादृशः पूषा अष्ट्रां स्वहस्तेऽवस्थितामायुधविशेषरूपामारां शिथिरां शिथिलां कृत्वा उद्वरीवृजत् उद्धृत्य वर्जितवान् परित्यक्तवान् । मदमत्तानां गजानां निवारिका येयं दीर्घदण्डा सेयमारा । सा च पूष्णो हस्ते वर्तते । तथा च बह्वृचा आमनन्ति - 'यां पूषन्ब्रह्मचोदनीमारां बिभर्ष्याघृणः' इति । 'या ते अष्ट्रा' इति मन्त्रान्तरे समाम्नानादारैवाष्ट्रा अस्मदनुग्रहार्थं भयहेतुमारां वर्जितवानित्यर्थः । स देवः पूषा भुवना संचक्षाणो लोकान्सम्यक्प्रकाशयन्नीयते चेष्टते ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“The rider of the goat, the protector of animals, in whose dwelling good is abundant, the propitiated by sacred rites, who has been plural ced over the whole (world), the divine **Pūṣan**, brandishing his loosened goad, proceeds (in the sky), contemplating all beings.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Plural ced over the whole world: plural ced so by **Prajāpati**, in his capacity of nourishing all things, poṣakatvena; proceeds in the sky: as identical with the sun
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Having goats as his horses, protecting livestock, granting a house full of  prizes, quickening poetic vision, fitted into all creation,  
+Pūṣan the god, always brandishing his pliant goad, goes speeding, as he  surveys the creatures.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+Most of the contents of this vs. conform to the characteristics of Pūṣan elsewhere in this cycle, even dhiyaṃjinvá- ‘quickening poetic vision’ (see esp.
+
+VI.53), but “fitted into all creation” (bhúvane víśve arpitaḥ) and “surveying the creatures” (saṃcákṣāṇo bhúvanā) attribute to him a more cosmic role than usual. His speeding (īyate) may be a reference to his travels between earth and heaven referred to above, ad vs. 1.
+
+víśve is one of two loc. sg. to this stem with the noun ending -e (the other being IV.16.9), but the pronomina víśvasmin is also only found twice, both times in X.
+</details>
+
+<details><summary>Griffith</summary>
+
+Goat-borne, the guard of cattle, he whose home is strength, inspirer of the hymn, set over all the world;  
+     Brandishing here and there his lightly. moving goad, beholding every creature, Pusan, God, goes forth.
+</details>
+
+<details><summary>Geldner</summary>
+
+Mit Ziegenböcken fahrend, das Vieh behütend, das Haus voll von Schätzen, fromme Gedanken weckend, über die ganze Welt eingesetzt, die biegsame Gerte schwingend fährt Gott Pusan, die Welten überschauend.
+</details>
 
 <details><summary>Gemini 3.8 Flash</summary>
 
@@ -2673,24 +3538,68 @@ Pūṣan brandishes his loose goad.
 Beholding all creatures, the god moves.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Grassmann</summary>
 
-अ॒जाऽश्व॑ᳶ पशु॒पा वाज॑बस्त्यः ।  
-धि॒य॒ञ्जि॒न्वो विश्वे॒ भुव॑ने॒ अर्पि॑तः ।   
-अष्ट्रा॑म्पू॒षा शि॑थि॒रामु॒द्वरी॑वृजत् ॥ 34 ॥  
-स॒ञ्चक्षा॑णो॒ भुव॑ना दे॒व ई॑यते ।  
+Der Schatz ins Haus bringt, Heerden schirmt, mit Ziegen fährt, der Andachtwecker, jedem Wesen eingefügt, Den Treibestachel strecket Puschan weit hinaus; die Wesen alle rings beschauend eilt der Gott.
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+<details><summary>Elizarenkova</summary>
 
-अजा᳓ । अ᳓श्वः । पशु-पाः᳓ । वा᳓ज-बस्त्यः । धियं-जिन्वः᳓ । वि᳓श्वे । भु᳓वने । अ᳓र्पितः । अ᳓ष्ट्राम् । पूषा᳓ । शिथिरा᳓म् । उत् । व᳓रीवृजत् । सम्-च᳓क्षाणः । भु᳓वना । देवः᳓ । ईयते ।
+Кто ездит на козлах вместо коней, охраняет скот, у кого дом полон наград,  
+Кто возбуждает мысль, поставлен надо всем миром, –  
+Бог Пушан, размахивающий гибким стрекалом,  
+Движется, озирая все существа.
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>अधिमन्त्रम् (VC)</summary>
 
-यः पूषा सोऽयं अजाश्वः अश्वस्थाने रथे बध्यत इत्यर्थः । पशुपा पशूनां पालयिता । वस्त्रं गृहम्, वाजेनान्नेन संपूर्णं गृहं यस्यासौ वाजबस्त्यः । धियं प्राणिनां बुद्धिं जिन्वति प्रीणयतीति धियंजिन्वः । विश्वे भुवने सर्वस्मिन् लोकेऽर्पितोऽवस्थितः । तादृशः पूषा अष्ट्रां स्वहस्तेऽवस्थितामायुधविशेषरूपामारां शिथिरां शिथिलां कृत्वा उद्वरीवृजत् उद्धृत्य वर्जितवान् परित्यक्तवान् । मदमत्तानां गजानां निवारिका येयं दीर्घदण्डा सेयमारा । सा च पूष्णो हस्ते वर्तते । तथा च बह्वृचा आमनन्ति - 'यां पूषन्ब्रह्मचोदनीमारां बिभर्ष्याघृणः' इति । 'या ते अष्ट्रा' इति मन्त्रान्तरे समाम्नानादारैवाष्ट्रा अस्मदनुग्रहार्थं भयहेतुमारां वर्जितवानित्यर्थः । स देवः पूषा भुवना संचक्षाणो लोकान्सम्यक्प्रकाशयन्नीयते चेष्टते ॥
+- पूषा
+- भरद्वाजो बार्हस्पत्यः
+- विराट्त्रिष्टुप्
+- निषादः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर विद्वान् जन क्या करे, इस विषय को कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! जो (अजाश्वः) भेड़ बकरी और घोड़ों को रखनेवाला (पशुपाः) जो पशुओं की रक्षा करनेवाला तथा (वाजपस्त्यः) घर में अन्नों को रखनेवाला (धियंजिन्वः) बुद्धि को तृप्त करता है वह (विश्वे) समग्र (भुवने) संसार में (अर्पितः) स्थापन किया हुआ (पूषा) पुष्टि करनेवाला (शिथिराम्) शिथिल और (अष्ट्राम्) पदार्थों में व्याप्त बुद्धि और (भुवना) गृहों की (सञ्चक्षाणः) अच्छे प्रकार कामना वा उनका उपदेश करता हुआ (देवः) विद्वान् (ईयते) प्राप्त होता वा जाता है तथा (उद्वरीवृजत्) उत्तमता से वर्जता है, उसका तुम लोग सेवन करो ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो मनुष्य भुवनस्थ सब पदार्थों को मिले वा मिले जान कर कार्य्यों को करते हैं, वे बुद्धिमान् होते हैं ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे मनुष्या ! योऽजाश्वः पशुपा वाजपस्त्यो धियंजिन्वो विश्वे भुवनेऽर्पितः पूषा शिथिरामष्ट्रां भुवना च सञ्चक्षाणो देव ईयत उद्वरीवृजत्तं यूयं सेवध्वम् ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनर्विद्वान् किं कुर्य्यादित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अजाश्वः) अजा अश्वाश्च यस्य सः। (पशुपाः) यः पशून् पाति रक्षति (वाजपस्त्यः) वाजान्यन्नानि पस्त्ये गृहे यस्य सः (धियंजिन्वः) यो धियं जिन्वति प्रीणाति सः (भुवने) संसारे (विश्वे) समग्रे (अर्पितः) स्थापितः (अष्ट्राम्) व्याप्ताम् (पूषा) पोषकः (शिथिराम्) शिथिलाम् (उद्वरीवृजत्) भृशं वर्जयति (सञ्चक्षाणः) सम्यक् कामयन्नुपदिशन् वा (भुवना) गृहाणि (देवः) विद्वान् (ईयते) प्राप्नोति गच्छति वा ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  ये मनुष्या भुवनस्थान् सर्वान् पदार्थान् संयुक्तान् वियुक्तांश्च विज्ञाय कार्य्याणि कुर्वन्ति ते धीमन्तो भवन्ति ॥२॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जी माणसे जगातील पदार्थ मिळो वा न मिळो, याची अपेक्षा न करता कार्य करतात ती बुद्धिमान असतात. ॥ २ ॥
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3677,6 +4586,15 @@ Your rings, O Maruts, rest upon your shoulders, and chains of gold are twined up
 Auf euren Schultern, ihr Marut, sind Spangen, an eurer Brust ist Goldschmuck angesteckt. Sie glänzen wie Blitze im Regen, mit den Waffen ihrer Eigenart entsprechend.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+On your shoulders, O Maruts, are the rings;
+
+on your chests are golden breastplates resting,  
+gleaming like lightnings through the downpours of rain,  
+striving according to their custom with weapons!
+</details>
+
 <details><summary>Grassmann</summary>
 
 An euren Schultern, Maruts, glänzen Spangen, mit Goldschmuck habt ihr eure Brust bekleidet, Wie helle Blitze unter Regen funkelnd, nach eigner Weise eure Waffen schwingend.
@@ -3739,18 +4657,6 @@ An euren Schultern, Maruts, glänzen Spangen, mit Goldschmuck habt ihr eure Brus
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-On your shoulders, O Maruts, are the rings;
-
-on your chests are golden breastplates resting,  
-gleaming like lightnings through the downpours of rain,  
-striving according to their custom with weapons!
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -5691,6 +6597,15 @@ Grant, Indra Maghavan, invoked of many, to these my friends the strength which t
 Was dein Ungestüm ist, gabenreicher Indra, den suche den Genossen, du Vielgerufener, den Herren begreiflich zu machen! Du, der Kluge, entdecktest ja die verschlossenen Schätze, o Gabenreicher. Erschließe die Gabe wie etwas Verschlossenes!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+What vigor is yours, O Indra, O bounteous one—
+
+Give generously to your friends, to the men, O much-invoked one!  
+For you, O bounteous one, are wise \[and open\] the strongholds.  
+Uncover the treasure like an enclosure!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Mit aller Kraft, die dein ist, mächt'ger Indra, gerühmter, hilf den Männern, deinen Freunden; Erschliesse denn, o mächtiger, die Festen, o weiser, und den eingeschlossnen Reichthum.
@@ -5753,18 +6668,6 @@ Mit aller Kraft, die dein ist, mächt'ger Indra, gerühmter, hilf den Männern, 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-What vigor is yours, O Indra, O bounteous one—
-
-Give generously to your friends, to the men, O much-invoked one!  
-For you, O bounteous one, are wise \[and open\] the strongholds.  
-Uncover the treasure like an enclosure!
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -6106,6 +7009,15 @@ praised, urge (*cud*) hitherward bestowal (*rā́dhas*).
 ##### Notes
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Indra is king of the moving world, of the peoples,  
+of whatever of varied form is upon the earth.  
+From that let him give riches to the worshiper;  
+praised, let him impel treasure toward us.  
+Praise him, whose might is overpowering,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der Menschen, des Lebend'gen Fürst ist Indra, des vielgestalt'gen auf der Erde Boden; Von dort her schenke Güter er dem Frommen und schaffe Reichthum her, der hochgelobte.
@@ -6168,18 +7080,6 @@ Der Menschen, des Lebend'gen Fürst ist Indra, des vielgestalt'gen auf der Erde 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Indra is king of the moving world, of the peoples,  
-of whatever of varied form is upon the earth.  
-From that let him give riches to the worshiper;  
-praised, let him impel treasure toward us.  
-Praise him, whose might is overpowering,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -6480,6 +7380,14 @@ GLORIFY him whose might is all-surpassing, Indra the much-invoked who fights uni
 Ihn preise, der von überlegener Stärke, der unbesiegte Sieger, der der vielgerufene Indra ist. Den Unbezwungenen, Gewaltigen, Bezwingenden erbaue mit diesen Lobreden, den Bullen der Völker!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+who wins without being assailed, Indra, the much-invoked!  
+With these songs exalt the unconquerable, the fierce, the conquering bull of the peoples!  
+He who rules over solid, great wealth,  
+that Indra let us praise in the assemblies!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Den Indra preise, der von hoher Kraft ist, und ungefährdet siegreich, vielgerufen, Den unbesiegten Sieger, den gewalt'gen, mit diesen Liedern stärk den Herrn der Menschen.
@@ -6547,17 +7455,6 @@ Den Indra preise, der von hoher Kraft ist, und ungefährdet siegreich, vielgeruf
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-who wins without being assailed, Indra, the much-invoked!  
-With these songs exalt the unconquerable, the fierce, the conquering bull of the peoples!  
-He who rules over solid, great wealth,  
-that Indra let us praise in the assemblies!
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -6855,6 +7752,13 @@ That Indra will we laud in our assemblies, him who is Lord of great and lasting 
 Der über gediegenen Reichtum gebeut, den Indra wollen wir in weisen Reden preisen, der mit Vayu an den Gomatiflüssen siegt und mutig vorwärts zum Glück führt.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+He who with Vāyu wins in the contests for cattle,  
+leads boldly toward greater wealth.  
+Let your bull-like fury come from behind,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Den Indra lasst uns preisen bei den Festen, der über grosses, starkes Gut gebietet, Mit Vaju siegreich kämpft um Rinderheerden, mit Kühnheit führet herrlicheres Gut her.
@@ -6917,16 +7821,6 @@ Den Indra lasst uns preisen bei den Festen, der über grosses, starkes Gut gebie
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-He who with Vāyu wins in the contests for cattle,  
-leads boldly toward greater wealth.  
-Let your bull-like fury come from behind,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -7103,6 +7997,33 @@ svàrvat ← svàrvant- (nominal stem)
 - इन्द्र (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-22/25, *TS*-19/20, *RV*-226/237, *TB*-19/25, *TK*-1, *AV*-95, *SB-M*-9, *SB-K*-8, *VS-M*-19, *VS-K*-28/30)
 - द्युम्न᳓ (*MS*-11, *TS*-8, *RV*-36, *TB*-2, *TK*-1, *AV*-7, *SB-M*-9, *SB-K*-7, *VS-M*-8, *VS-K*-1/3)
 - स्व᳙र्वत् (*MS*-1, *RV*-5)
+- धेहि
+- अस्मे᳓
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम् - 1/21 व्यत्यस्त-स्वराः)</summary>
+
+(Non-differing pada-s from the almost identical RV-6.19.9)
+
+- आ᳓
+- ते
+- शु᳓ष्मः
+- वृषभः᳓
+- एतु
+- पश्चा᳓त्
+- ओ᳓त्तरा᳓त् → **ओ᳓त्तरात्** (अनेकोदात्त-दोषः पा॰ ६.१.१५८)
+- अधरा᳓त्
+- आ᳓
+- पुर᳓स्तात्
+- आ᳓
+- विश्व᳓तः
+- अभि᳓
+- स᳓म्
+- एतु
+- अर्वा᳓ङ्
+- इन्द्र (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-19/20, *RV*-226/237, *TB*-19/25, *TK*-1, *AV*-95, *SB-M*-9, *SB-K*-8, *VS-M*-19, *VS-K*-24/26)
+- द्युम्न᳓म्
+- स्व᳙र्वत् (*RV*-5)
 - धेहि
 - अस्मे᳓
 </details>

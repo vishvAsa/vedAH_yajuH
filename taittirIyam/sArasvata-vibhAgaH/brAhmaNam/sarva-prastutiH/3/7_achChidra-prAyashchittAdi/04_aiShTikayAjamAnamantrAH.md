@@ -800,6 +800,14 @@ With the milk of the milk of the waters,
 O Indra, do thou unite me.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+who have Indra as their chief.  
+Here I announce the sacrifice to the Ādityas,  
+who have Varuṇa as their chief.  
+Rich in milk are the plants;
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 पय॑स्वती॒रोष॑धयः॒ [44] पय॑स्वद्वी॒रुधा॒म्पयः॑ ।    
@@ -842,21 +850,8 @@ O Indra, do thou unite me.
 
   -  टीका 7अतः परमिष्टियाजमानकाण्डं प्राजापत्यम् । तत्राप आचामति - पयस्वतीरित्यनुष्टुभा ॥ पयस्वतीः पयस्वत्यः क्षीरवत्यस्सारवत्यो वा । पानरसेन तद्वत्य ओषधय ओषध्यः फलपाकान्ताः । 'वा छन्दसि' पूर्वसवर्णदीर्घत्वम् । वीरुधां तु पयः पयस्वत् ओषधीनां पयोपि पयस्वत् सारवत् पेयत्वगुणवत् । विविधं रोहन्तीति वीरुधः लतादयः । पृषोदरादिः । अपां वा सम्बन्धि यत्पयः ईदृशं पयसोपि पयः, यत्किञ्चित्पय ओषधीनां वीरुधां वा तस्यापि पयस्ततोपि सारवत् । तेन मां संसृज योजय हे इन्द्र । एतदुक्तं भवति - ओषधयो न केवलं पयस्वत्यः वीरुधान्तु पयोपि पयस्वत्, अपान्तु ततोपि पयस्वत्पय इति ॥
 </details>
-</details>
 
-</div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-who have Indra as their chief.  
-Here I announce the sacrifice to the Ādityas,  
-who have Varuṇa as their chief.  
-Rich in milk are the plants;
-</details>
-
-<details><summary>सायण-टीका</summary>
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
 
 पाठस्तु —  
 पर्यस्वतीरोष॑धयः ।  
@@ -869,6 +864,8 @@ Rich in milk are the plants;
 अपां मध्ये यत्पयः सारं यच्च पयसः गवादिक्षीरस्य पयः सारं तेन सारेण सर्वेण हे इन्द्र मां संसृज योजय ।
 </details>
 </details>
+
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

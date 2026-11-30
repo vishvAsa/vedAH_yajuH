@@ -1060,7 +1060,304 @@ Drei Kräfte hast du, Agni, drei der Sitze, drei reichgefüllte Zungen, Rechtent
 जुषे᳓थाय्ँ यज्ञ᳓न्द्र᳓विणञ्च धत्तम᳓रिष्टैर्नᳶ पथि᳓भिᳶ पार᳓यन्ता ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/069/01_saM_vAM.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - इन्द्राविष्णू
+- ऋषिः - भरद्वाजो बार्हस्पत्यः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+सं᳓ वां क᳓र्मणा स᳓म् इषा᳓ हिनोमि  
+इ᳓न्द्राविष्णू अ᳓पसस् पारे᳓ अस्य᳓  
+जुषे᳓थां यज्ञं᳓ द्र᳓विणं च धत्तम्  
+अ᳓रिष्टैर् नः पथि᳓भिः पार᳓यन्ता
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+hinomi ← √hi- (root)  
+{number:SG, person:1, mood:IND, tense:PRS, voice:ACT}
+
+iṣā́ ← íṣ- (nominal stem)  
+{case:INS, gender:F, number:SG}
+
+kármaṇā ← kárman- (nominal stem)  
+{case:INS, gender:N, number:SG}
+
+sám ← sám (invariable)  
+{}
+
+sám ← sám (invariable)  
+{}
+
+vām ← tvám (pronoun)  
+{case:ACC, number:DU}
+
+ápasaḥ ← ápas- (nominal stem)  
+{case:GEN, gender:N, number:SG}
+
+asyá ← ayám (pronoun)  
+{case:GEN, gender:M, number:SG}
+
+índrāviṣṇū ← índrāvíṣṇu- (nominal stem)  
+{case:VOC, gender:M, number:DU}
+
+pāré ← pārá- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+ca ← ca (invariable)  
+{}
+
+dhattam ← √dhā- 1 (root)  
+{number:DU, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+dráviṇam ← dráviṇa- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+juṣéthām ← √juṣ- (root)  
+{number:DU, person:2, mood:IMP, tense:AOR, voice:MED}
+
+yajñám ← yajñá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+áriṣṭaiḥ ← áriṣṭa- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+pāráyantā ← √pr̥- (root)  
+{case:NOM, gender:M, number:DU, tense:PRS, voice:ACT}
+
+pathíbhiḥ ← pánthā- ~ path- (nominal stem)  
+{case:INS, gender:M, number:PL}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+सं वां॒ कर्म॑णा॒ समि॒षा हि॑नो॒मीन्द्रा॑विष्णू॒ अप॑सस्पा॒रे अ॒स्य ।  
+जु॒षेथां॑ य॒ज्ञं द्रवि॑णं च धत्त॒मरि॑ष्टैर्नः प॒थिभिः॑ पा॒रय॑न्ता ॥
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+सँ᳓ वां क᳓र्मणा स᳓म् इषा᳓ हिनोमी᳓न्द्राविष्णू अ᳓पसस् पारे᳓ अस्य᳓  
+जुषे᳓थाँ यज्ञं᳓ द्र᳓विणं च धत्तम् अ᳓रिष्टैर् नः पथि᳓भिः पार᳓यन्ता
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+सं᳓ वां क᳓र्मणा स᳓मिषा᳓ हिनोमी᳓न्द्राविष्णु अ᳓पसस्पारे᳓ अस्य।  
+जुषे᳓थां यज्ञं᳓ द्र᳓विणं च धत्तम᳓रिष्टैर्नः पथि᳓भिः पार᳓यन्ता
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+सव्ँवा॒ङ्कर्म॑णा॒ समि॒षा [44]  हि॒नो॒मीन्द्रा॑विष्णू॒ अप॑सस्पा॒रे अ॒स्य ।  
+जु॒षेथाय्ँ॑ य॒ज्ञन्द्रवि॑णञ्च धत्त॒मरि॑ष्टैर्नᳶ प॒थिभिᳶ॑ पा॒रय॑न्ता ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+सम् । वा॒म् । कर्म॑णा । सम् । इ॒षा । हि॒नो॒मि॒ । इन्द्रा॑विष्णू॒ इति॑ । अप॑सः । पा॒रे । अ॒स्य ।  
+जु॒षेथा॑म् । य॒ज्ञम् । द्रवि॑णम् । च॒ । ध॒त्त॒म् । अरि॑ष्टैः । नः॒ । प॒थिऽभिः॑ । पा॒रय॑न्ता ॥
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+समिति॑ । वा॒म्॒ । कर्म॑णा । समिति॑ । इ॒षा । हि॒नो॒मि॒ । इन्द्रा॑विष्णू॒ इतीन्द्रा॑-वि॒ष्णू॒ । अप॑सः । पा॒रे । अ॒स्य ॥ जु॒षेथा॑म् । य॒ज्ञम् । द्रवि॑णम् । च॒ । ध॒त्त॒म्॒ । अरि॑ष्टैः । नः॒ । प॒थिभि॒रिति॑ प॒थि-भिः॒ । पा॒रय॑न्ता ॥
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *saṃ* ← *sam*
+- \[adverb\]
+- “sam; together; together; saṃ.”
+
+_________
+
+- *vāṃ* ← *vām* ← *tvad*
+- \[noun\], accusative, dual
+- “you.”
+
+_________
+
+- *karmaṇā* ← *karman*
+- \[noun\], instrumental, singular, neuter
+- “action; saṃskāra; ritual; procedure; karman; treatment; object;
+    function; production; job; operation; karman \[word\]; act; job;
+    passive voice; activity; consequence; function; yajña; pañcakarman;
+    cooking; occupation; profession; construction; duty; method; natural
+    process; duty; therapy.”
+
+_________
+
+- *sam*
+- \[adverb\]
+- “sam; together; together; saṃ.”
+
+_________
+
+- *iṣā* ← *iṣ*
+- \[noun\], instrumental, singular, feminine
+- “refreshment; enjoyment; stores.”
+
+_________
+
+- *hinomīndrāviṣṇū* ← *hinomi* ← *hi*
+- \[verb\], singular, Present indikative
+- “impel; send; spur; stimulate; urge.”
+
+_________
+
+- *hinomīndrāviṣṇū* ← *indrāviṣṇū* ← *indrāviṣṇu*
+- \[noun\], vocative, dual, masculine
+
+_________
+
+- *apasas* ← *apasaḥ* ← *apas*
+- \[noun\], genitive, singular, neuter
+- “work; deed.”
+
+_________
+
+- *pāre* ← *pāra*
+- \[noun\], locative, singular, masculine
+- “shore; pāra \[word\]; end; excellence.”
+
+_________
+
+- *asya* ← *idam*
+- \[noun\], genitive, singular, neuter
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *juṣethāṃ* ← *juṣethām* ← *juṣ*
+- \[verb\], dual, Present imperative
+- “enjoy; endow; possess; frequent; accompany; induce; consume;
+    approve; affect; attend; befit; blend; contract.”
+
+_________
+
+- *yajñaṃ* ← *yajñam* ← *yajña*
+- \[noun\], accusative, singular, masculine
+- “yajña; religious ceremony; Vishnu; yajña \[word\]; Yajña; Shiva.”
+
+_________
+
+- *draviṇaṃ* ← *draviṇam* ← *draviṇa*
+- \[noun\], accusative, singular, neuter
+- “wealth; property; money; jewel.”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *dhattam* ← *dhā*
+- \[verb\], dual, Present imperative
+- “put; give; cause; get; hold; make; provide; lend; wear; install;
+    have; enter (a state); supply; hold; take; show.”
+
+_________
+
+- *ariṣṭair* ← *ariṣṭaiḥ* ← *ariṣṭa*
+- \[noun\], instrumental, plural, masculine
+- “safe; unharmed.”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], accusative, plural
+- “I; mine.”
+
+_________
+
+- *pathibhiḥ* ← *pathin*
+- \[noun\], instrumental, plural, masculine
+- “way; road; path \[word\]; journey; method.”
+
+_________
+
+- *pārayantā* ← *pāray* ← *√pṛ*
+- \[verb noun\], nominative, dual
+- “rescue; keep alive; satisfy; save; resist; endure.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+इन्द्रश्चित्तस्थवृत्तीनामिन्द्रियाणामीशनाधिदेवता। विष्णुः सर्वव्यापी सर्वात्मा। विष्लृ व्याप्तौ। विश  प्रवेशने। तयोरियं स्तुतिः। अस्य- एतस्य। अपसः- कर्मणः। पारे। इषा- सदेषणया। कर्मणा-  तदनुस्यूतक्रियया। इन्द्राविष्णू। वाम्- युवाम्। सम्- सम्यक्। हिनोमि- प्रेरयामि। अरिष्टैः-  अहिंसकैः। पथिभिः- मार्गैः। नः- अस्माकम्। पारयन्तौ- तारकौ। यज्ञम्- उपासनम्। जुषेथाम्-  सेवेथाम्। द्रविणम्- धनम्। च। धत्तम्- यच्छतम्॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **इन्द्राविष्णू** **वां** युवां **कर्मणा** स्तोत्रेण **इषा** हविषा च **सं** **हिनोमि** सम्यक् प्रेरयामि । **अपसः** कर्मणः **अस्य** उक्थस्य **पारे** समाप्तौ **यज्ञं** **जुषेथां** सेवेथाम् । किंच **अरिष्टैः** अनुपद्रवैः **पथिभिः** मार्गैः **नः** अस्मान् **पारयन्ता** पारं नयन्तौ युवां **द्रविणं** धनं **धत्तम्** अस्मभ्यं दत्तम् ॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[176_4]** Brl पारे अस्य᳓
+
+- **[176_5]** Brl दत्तमं°; D धत्थम°
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+हे इन्द्राविष्णू कर्मणा शारीरेण प्रणिपातादिना मानसेन भक्त्यादिना वाचिकेन स्तुतिलक्षणेन वां युवां संहिनोमि संगच्छामि । हि गतौ, यद्वा - संप्रीणयामि । हिवि प्रीणने, व्यत्ययेन प्रत्ययः, अकारश्चान्तादेशः । इषा अन्नेन हविर्लक्षणेन संहिनोमीत्येव । किमर्थम् । अस्यापसः कर्मणः पारे पारनिमित्तं, पारस्समाप्तिः, अविघ्नसमाप्त्यर्थम् । 'षष्ठ्याः पतिपुत्र' इत्यादिना सत्वम् । युवामपि यज्ञमिमं जुषेथां सेवेथाम् । सेवित्वा च द्रविणं धनमस्माकं धत्तम् । अरिष्टैः अनुपहिंसितैः पथिभिर्मार्गैः नः अस्मान् पारयन्ता पारयन्तौ कर्मणः पारं प्रापयन्तौ । 'सुपां सुलुक्' इत्याकारः, पार तीर कर्मसमाप्तौ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“I earnestly propitiate you, **Indra** and **Viṣṇu**, by worship and (sacrificial) food; upon the completion of the ite, accept the sacrifice, and grant us wealth, conducting us by safe path.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+With ritual action and with refreshment I propel both of you together, o  Indra and Viṣṇu, to the far shore of this labor.  
+Enjoy the sacrifice and confer wealth, causing us to cross on paths free  of harm.
+</details>
+
+<details><summary>Griffith</summary>
+
+INDRA and Visnu, at my task's completion I urge you on with food and sacred service.  
+     Accept the sacrifice and grant us riches, leading us on by unobstructed pathways.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Together with ritual work, together with nourishment do I impel you two, O Indra and Viṣṇu, at the completion of this rite.  
+Enjoy the sacrifice and grant wealth, carrying us across on safe paths!
+</details>
+
+<details><summary>Geldner</summary>
+
+Durch Dienst und genußreiche Gabe treibe ich euch beide gemeinsam zur Eile, Indra und Vishnu, am Schluß dieses Opferwerks. Freuet euch des Opfers und bringet Reichtum, führet uns auf heilen Wegen zu gutem Ende!
+</details>
 
 <details><summary>Keith</summary>
 
@@ -1070,22 +1367,73 @@ Rejoice in the sacrifice and bestow wealth,
 Furthering us with safe ways.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Grassmann</summary>
 
-सव्ँवा॒ङ्कर्म॑णा॒ समि॒षा [44]  हि॒नो॒मीन्द्रा॑विष्णू॒ अप॑सस्पा॒रे अ॒स्य ।  
-जु॒षेथाय्ँ॑ य॒ज्ञन्द्रवि॑णञ्च धत्त॒मरि॑ष्टैर्नᳶ प॒थिभिᳶ॑ पा॒रय॑न्ता ।
+Euch, Indra-Vischnu, ehr' ich durch mein Wirken mit Labetrunk am Ziele dieser Arbeit; Geniesst das Opfer und verleiht uns Reichthum, auf sichern Wegen uns hinüberführend.
 </details>
 
-<details><summary>पद-पाठः</summary>
+<details><summary>Elizarenkova</summary>
 
-समिति॑ । वा॒म्॒ । कर्म॑णा । समिति॑ । इ॒षा । हि॒नो॒मि॒ । इन्द्रा॑विष्णू॒ इतीन्द्रा॑-वि॒ष्णू॒ । अप॑सः । पा॒रे । अ॒स्य ॥ जु॒षेथा॑म् । य॒ज्ञम् । द्रवि॑णम् । च॒ । ध॒त्त॒म्॒ । अरि॑ष्टैः । नः॒ । प॒थिभि॒रिति॑ प॒थि-भिः॒ । पा॒रय॑न्ता ॥
+Вместе вас двоих действием, вместе жертвенной усладой я поторапливаю,  
+О Индра-Вишну, при переправе через этот (жертвенный) труд.  
+Наслаждайтесь жертвой и наделите (нас) имуществом,  
+Переправляя нас (к цели) безопасными путями!
 </details>
 
-<details><summary>भट्टभास्कर-टीका</summary>
+<details><summary>अधिमन्त्रम् (VC)</summary>
 
-हे इन्द्राविष्णू कर्मणा शारीरेण प्रणिपातादिना मानसेन भक्त्यादिना वाचिकेन स्तुतिलक्षणेन वां युवां संहिनोमि संगच्छामि । हि गतौ, यद्वा - संप्रीणयामि । हिवि प्रीणने, व्यत्ययेन प्रत्ययः, अकारश्चान्तादेशः । इषा अन्नेन हविर्लक्षणेन संहिनोमीत्येव । किमर्थम् । अस्यापसः कर्मणः पारे पारनिमित्तं, पारस्समाप्तिः, अविघ्नसमाप्त्यर्थम् । 'षष्ठ्याः पतिपुत्र' इत्यादिना सत्वम् । युवामपि यज्ञमिमं जुषेथां सेवेथाम् । सेवित्वा च द्रविणं धनमस्माकं धत्तम् । अरिष्टैः अनुपहिंसितैः पथिभिर्मार्गैः नः अस्मान् पारयन्ता पारयन्तौ कर्मणः पारं प्रापयन्तौ । 'सुपां सुलुक्' इत्याकारः, पार तीर कर्मसमाप्तौ ॥
+- इन्द्राविष्णू
+- भरद्वाजो बार्हस्पत्यः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अब आठ ऋचावाले उनहत्तरवें सूक्त का आरम्भ है, उसके प्रथम मन्त्र में राजा और शिल्पी जन क्या करके क्या करें, इस विषय को कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (इन्द्राविष्णू) सूर्य्य और बिजुली के समान वर्त्तमान महाराज और शिल्पीजनो ! जिन (वाम्) तुम दोनों को मैं (कर्मणा) अतीव चाहे हुए काम से (सम्, हिनोमि) अच्छे प्रकार बढ़ाता हूँ (अस्य) इस (अपसः) काम के (पारे) पार में (इषा) अन्नादि पदार्थों से (सम्) अच्छे प्रकार बढ़ाता हूँ वे (अरिष्टैः) हिंसकरहित (पथिभिः) मार्गों से (नः) हम लोगों को (पारयन्ता) पार करते हुए हम तुम (यज्ञम्) सङ्गतिकरण कार्य (द्रविणम्, च) और धन वा यश को (जुषेथाम्) सेवो और हम लोगों के लिये (धत्तम्) धारण करो ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। हे अध्यापक और उपदेशको ! जैसे वायु और बिजुली विमानादिकों में अच्छे प्रकार जोड़े हुए गतिरूप कर्म के विषय को स्थान से पार पहुँचाते हैं, वैसे उनकी विद्या में तुमको प्रेरणा देकर जिस प्रकार हम लोग बढ़ावें उस प्रकार बढ़कर निर्विघ्न मार्गों से हम लोगों को लेजाके धन और यश की प्राप्ति निरन्तर कराइये, उन आप लोगों की सेवा हम लोग निरन्तर करें ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे इन्द्राविष्णू इव वर्त्तमानौ महाराजशिल्पिनौ ! यौ वामहं कर्मणा सं हिनोमि। अस्यापसः पार इषा संहिनोमि तावरिष्टैः पथिभिर्नः पारयन्ता युवां यज्ञं द्रविणं च जुषेथां नोऽस्मभ्यं धत्तम् ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अथ राजशिल्पिनौ किं कृत्वा किं कुर्यातामित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सम्) सम्यक् (वाम्) युवाम् (कर्मणा) ईप्सिततमेन व्यापारेण (सम्) सम्यक् (इषा) अन्नादिना (हिनोमि) वर्धयामि (इन्द्राविष्णू) सूर्यविद्युतौ (अपसः) कर्मणः (पारे) (अस्य) (जुषेथाम्) सेवेथाम् (यज्ञम्) सङ्गतिकरणम् (द्रविणम्) धनं यशो वा (च) (धत्तम्) (अरिष्टैः) अहिंसितैर्हिंसकरहितैः (नः) अस्मानस्मभ्यं वा (पथिभिः) मार्गैः (पारयन्ता) पारं गमयन्तौ ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। हे अध्यापकोपदेशकौ ! यथा वायुविद्युतौ यानेषु सम्प्रयोजितौ गमनरूपस्य कर्मणो विषयं स्थानात्पारे गमयतस्तथा तयोर्विद्यायां युष्मान् संप्रेर्य यथा वर्द्धयेम तथा वृद्धा भूत्वा निर्विघ्नैर्मार्गैरस्मान् पारं गमयित्वा धनं यशश्च सततं प्रापयतं तौ वयं सततं सेवेमहि ॥१॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - विषयः</summary>
+
+या सूक्तात इंद्र व विष्णूप्रमाणे सभा व सेनाधीशाच्या कामाचे वर्णन असल्यामुळे या सूक्ताच्या अर्थाची पूर्व सूक्तार्थाबरोबर संगती जाणावी.
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. हे अध्यापक व उपदेशकांनो! जसे वायू व विद्युत यांना यानामध्ये वापरून गमन करता येते तसे त्या विद्येच्या प्रेरणेने ज्या प्रकारे आम्ही तुम्हाला वर्धित करतो तशा प्रकारे वृद्धी करून आम्हाला निर्विघ्न मार्गाने न्यावे व धन आणि यशाची प्राप्ती करवावी. आम्हीही तुमची निरंतर सेवा करावी. ॥ १ ॥
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2093,7 +2441,267 @@ Let the others all be rent asunder.
 शतव्ँ᳓वर्चि᳓नस्सह᳓स्रञ्च साकँ᳓ हथो᳓ अप्रत्य᳓सुरस्य वीरा᳓न् ।
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/099/05_indrAviShNU_dRMhitAH.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - इन्द्राविष्णू
+- ऋषिः - वसिष्ठः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+इ᳓न्द्राविष्णू दृंहिताः᳓ श᳓म्बरस्य  
+न᳓व पु᳓रो नवतिं᳓ च श्नथिष्टम्  
+शतं᳓ वर्चि᳓नः सह᳓स्रं च साकं᳓  
+हथो᳓ अप्रति᳓ अ᳓सुरस्य वीरा᳓न्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Strophic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+dr̥ṁhitā́ḥ ← √dr̥h- (root)  
+{case:ACC, gender:F, number:PL, non-finite:PPP}
+
+índrāviṣṇū ← índrāvíṣṇu- (nominal stem)  
+{case:VOC, gender:M, number:DU}
+
+śámbarasya ← śámbara- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+ca ← ca (invariable)  
+{}
+
+náva ← náva- 1 (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+navatím ← navatí- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+púraḥ ← púr- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+śnathiṣṭam ← √śnathⁱ- (root)  
+{number:DU, person:3, mood:INJ, tense:AOR, voice:ACT}
+
+ca ← ca (invariable)  
+{}
+
+sahásram ← sahásra- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+sākám ← sākám (invariable)  
+{}
+
+śatám ← śatá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+varcínaḥ ← varcín- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+apratí ← apratí- (nominal stem)  
+{case:ACC, gender:N, number:PL}
+
+ásurasya ← ásura- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+hatháḥ ← √han- (root)  
+{number:DU, person:2, mood:IND, tense:PRS, voice:ACT}
+
+vīrā́n ← vīrá- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+इन्द्रा॑विष्णू दृंहि॒ताः शम्ब॑रस्य॒ नव॒ पुरो॑ नव॒तिं च॑ श्नथिष्टम् ।  
+श॒तं व॒र्चिनः॑ स॒हस्रं॑ च सा॒कं ह॒थो अ॑प्र॒त्यसु॑रस्य वी॒रान् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+इन्द्रा॑विष्णू दृँहि॒ताश्शम्ब॑रस्य॒ नव॒ पुरो॑ नव॒तिञ्च॑ श्ञथिष्टम् ।   
+श॒तव्ँव॒र्चिन॑स्स॒हस्र॑ञ्च सा॒कँ ह॒थो अ॑प्र॒त्यसु॑रस्य वी॒रान् ।
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+इन्द्रा॑विष्णू॒ इति॑ । दृं॒हि॒ताः । शम्ब॑रस्य । नव॑ । पुरः॑ । न॒व॒तिम् । च॒ । श्न॒थि॒ष्ट॒म् ।  
+श॒तम् । व॒र्चिनः॑ । स॒हस्र॑म् । च॒ । सा॒कम् । ह॒थः । अ॒प्र॒ति । असु॑रस्य । वी॒रान् ॥
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+इन्द्रा॑विष्णू॒ इतीन्द्रा॑-वि॒ष्णू॒ । दृँ॒हि॒ताः । शम्ब॑रस्य । नव॑ । पुरः॑ । न॒व॒तिम् । च॒ । श्ञ॒थि॒ष्ट॒म्॒ ॥ श॒तम् । व॒र्चिनः॑ । स॒हस्र॑म् । च॒ । सा॒कम् । ह॒थः । अ॒प्र॒ति । असु॑रस्य । वी॒रान् ॥
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *indrāviṣṇū* ← *indrāviṣṇu*
+- \[noun\], vocative, dual, masculine
+
+_________
+
+- *dṛṃhitāḥ* ← *dṛṃhay* ← *√dṛh*
+- \[verb noun\], accusative, plural
+
+_________
+
+- *śambarasya* ← *śambara*
+- \[noun\], genitive, singular, masculine
+- “Śambara; Śambara.”
+
+_________
+
+- *nava* ← *navan*
+- \[noun\], accusative, singular, neuter
+- “nine.”
+
+_________
+
+- *puro* ← *puraḥ* ← *pur*
+- \[noun\], accusative, plural, feminine
+- “fortress; pur \[word\]; town; purā \[indecl.\]; mahant.”
+
+_________
+
+- *navatiṃ* ← *navatim* ← *navati*
+- \[noun\], accusative, singular, feminine
+- “ninety; navati \[word\].”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *śnathiṣṭam* ← *śnath*
+- \[verb\], dual, Aorist imperative
+- “pierce; kill.”
+
+_________
+
+- *śataṃ* ← *śatam* ← *śata*
+- \[noun\], accusative, singular, neuter
+- “hundred; one-hundredth; śata \[word\].”
+
+_________
+
+- *varcinaḥ* ← *varcin*
+- \[noun\], genitive, singular, masculine
+
+_________
+
+- *sahasraṃ* ← *sahasram* ← *sahasra*
+- \[noun\], accusative, singular, neuter
+- “thousand; one-thousandth; sahasra \[word\].”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *sākaṃ* ← *sākam*
+- \[adverb\]
+- “together; jointly; simultaneously.”
+
+_________
+
+- *hatho* ← *hathaḥ* ← *han*
+- \[verb\], dual, Present indikative
+- “kill; cure; māray; remove; destroy; hit; injure; damage; destroy;
+    paralyze; hurt; forge; beat; cut off; stop; overwhelm; kick; hunt;
+    affect; strike; hammer; love; obstruct; shoot.”
+
+_________
+
+- *apraty* ← *aprati*
+- \[noun\], accusative, singular, neuter
+- “irresistible.”
+
+_________
+
+- *asurasya* ← *asura*
+- \[noun\], genitive, singular, masculine
+- “Asura; lord; asura \[word\]; sulfur.”
+
+_________
+
+- *vīrān* ← *vīra*
+- \[noun\], accusative, plural, masculine
+- “hero; man; Vīra; vīra; vīra \[word\]; Vīra.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+इन्द्राविष्णू। शम्बरस्य- मेघस्य जडप्रतीकस्य। दृंहिताः- दृढीकृतानि। नव नवतिं च- बहूनि।  पुरः- बन्धनानि। श्नथिष्टम्- अबाधेथाम्। श्नथ हिंसायाम्। शतं सहस्रम्- अनन्तान्। वर्चिनः-  बलिनः। असुरस्य वीरान्- शत्रून्। अप्रति- अप्रतिगतान्। साकम्- युगपदेव। हथः-  नाशितवन्तौ॥५॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **इन्द्राविष्णू** **दृंहिताः** दृढीकृताः **नव** **नवतिं** **च** नवोत्तरनवतिसंख्याकाः **पुरः** पुराणि **शम्बरस्य** स्वभूतानि **श्नथिष्टम्** अहिंसिष्टम्। 'श्नथ हिंसायाम्। अपि च **शतं** **सहस्रं** **च** **वर्चिनः** **असुरस्य** **वीरान्** **अप्रति** प्रतिद्वन्द्विनो यथा न भवन्ति तथा **साकं** सह संघश एव **हथः** अहिंसिष्टम् । 'यो वर्चिनः शतमिन्द्रः सहस्रम् '। (ऋ. सं. २. १४. ६) इति हि निगमान्तरम् ॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+हे इन्द्राविष्णू युवां शम्बरस्य असुरस्य नव नवतिं च पुरः नगरीः दृंहिताः दृढाः श्नथिष्टं नाशितवन्तौ । श्नथ हिंसायां, लुङि 'बहुलं छन्दसि' इत्यडभावः । किञ्च - तासु वर्चिनः दीप्तिशीलान् शतं सहस्रं च असुरस्य शम्बरस्य वीरान् प्रधानभूतान् साकं एकेन प्रहारेण हथः नाशितवन्तौ युवाम्, अप्रति अप्रतिपक्षौ यथा भवति तथा । 'नञ्सुभ्याम् इत्युत्तरपदान्तोदात्तत्वम् । एवं महाप्रभावौ युवां अस्मदभिप्रेतं साधयतमिति ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“**Indra** and **Viṣṇu**, you have demolished the ninety-nine strong cities of **Śambara**; you have slain atonce, without resistance, the hundred thousand heroes of the **Asura** Varcin.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Varcin: cf. RV. 2.146.6
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+O Indra and Viṣṇu, you pierced the nine and ninety fortified strongholds  of Śambara.  
+At one blow you smite the hundred and thousand heroes of the lord  Varcin without opposition.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+Both Śambara and Varcin are Indra’s targets elsewhere, with no involvement of Viṣṇu. They are conjoined objects (varcínaṃ śambaraṃ ca) of Indra’s smiting (áhan) in VI.47.21. 129 There is numerical play between the two hemistichs: in c the numbers are raised both by a digit (9 à 10) and by a factor of 10 (9 [/10] à 100; 90 [/100] à 1000). The connection is emphasized by the parallel structure of the numerical expression: b: #náva X navatíṃ ca / c: #śatám X sahásraṃ ca. Varcin is credited elsewhere with the same number of forces: II.14.6, IV.30.15.
+
+I do not know why the verb is in the present in the second hemistich (hatháḥ) but aorist in the first (śnathiṣṭam). In the passages containing the other three occurrences of Varcin (II.14.6, IV.30.15, VI.47.21) the verbs are all preterital.
+</details>
+
+<details><summary>Griffith</summary>
+
+Ye have destroyed, thou, Indra, and thou Visnu, Sambara's nine-and-ninety fenced castles.  
+     Ye Twain smote down a hundred times a thousand resistless heroes of the royal Varcin.
+</details>
+
+<details><summary>Geldner</summary>
+
+Indra und Vishnu, ihr habt die neunundneunzig Burgen des Sambara eingestoßen. Die hundert und tausend Mannen des Zwingherren Varcin erschlaget ihr ohne Widerstand auf einmal.
+</details>
 
 <details><summary>Keith</summary>
 
@@ -2103,22 +2711,43 @@ Of Varcin, the Asura, a hundred and a thousand heroes
 Do ye slay irresistibly.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Grassmann</summary>
 
-इन्द्रा॑विष्णू दृँहि॒ताश्शम्ब॑रस्य॒ नव॒ पुरो॑ नव॒तिञ्च॑ श्ञथिष्टम् ।   
-श॒तव्ँव॒र्चिन॑स्स॒हस्र॑ञ्च सा॒कँ ह॒थो अ॑प्र॒त्यसु॑रस्य वी॒रान् ।
+Ihr bracht die Burgen ab, o Indra, Vischnu, des Çambara, die neunundneunzig Festen, Ihr schlugt auf einmal hunderttausend Mannen unwiderstehlich des Asuren Vartschin.
 </details>
 
-<details><summary>पद-पाठः</summary>
+<details><summary>Elizarenkova</summary>
 
-इन्द्रा॑विष्णू॒ इतीन्द्रा॑-वि॒ष्णू॒ । दृँ॒हि॒ताः । शम्ब॑रस्य । नव॑ । पुरः॑ । न॒व॒तिम् । च॒ । श्ञ॒थि॒ष्ट॒म्॒ ॥ श॒तम् । व॒र्चिनः॑ । स॒हस्र॑म् । च॒ । सा॒कम् । ह॒थः । अ॒प्र॒ति । असु॑रस्य । वी॒रान् ॥
+О Индра-Вишну, вы разрушили девяносто девять  
+Прочных крепостей Шамбары.  
+Сотню и тысячу мужей асуры Варчина  
+Вы убили сразу, без сопротивления.
 </details>
 
-<details><summary>भट्टभास्कर-टीका</summary>
+<details><summary>अधिमन्त्रम् (VC)</summary>
 
-हे इन्द्राविष्णू युवां शम्बरस्य असुरस्य नव नवतिं च पुरः नगरीः दृंहिताः दृढाः श्नथिष्टं नाशितवन्तौ । श्नथ हिंसायां, लुङि 'बहुलं छन्दसि' इत्यडभावः । किञ्च - तासु वर्चिनः दीप्तिशीलान् शतं सहस्रं च असुरस्य शम्बरस्य वीरान् प्रधानभूतान् साकं एकेन प्रहारेण हथः नाशितवन्तौ युवाम्, अप्रति अप्रतिपक्षौ यथा भवति तथा । 'नञ्सुभ्याम् इत्युत्तरपदान्तोदात्तत्वम् । एवं महाप्रभावौ युवां अस्मदभिप्रेतं साधयतमिति ॥
+- इन्द्राविष्णू
+- वसिष्ठः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>आर्यमुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्राविष्णू) हे न्याय और वज्ररूप शक्तिवाले परमात्मन् ! आप (दृंहिताः) दृढ़ से दृढ़ (शम्बरस्य) मेघ के समान फैले हुए शत्रु के (नवनवतिं) निन्यानवे (च) और उस (वर्चिनः) मायावी पुरुष के (शतं) सैकड़ों (च) और (सहस्रं) हजारों (पुरीः) दुर्गों को (श्नथिष्टं) नाश करें तथा (साकं) शीघ्र ही (अप्रत्यसुरस्य) उसके उभरने से प्रथम ही उसके (वीरान्) सैनिकों को (हथः) हनन करो॥५॥
+</details>
+
+<details><summary>आर्यमुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  मायावी शत्रु को दमन करने के लिये न्यायशील पुरुषों को परमात्मा उपदेश करते हैं कि तुम लोग अन्यायकारी शत्रुओं के सैकड़ों हजारों दुर्गों से मत डरो, क्योंकि (माया) अन्याय से जीतने की इच्छा करनेवाला असुर स्वयं अपने पाप से आप मारा जाता है और उसके लिये आकाश से वज्रपात होता है, जैसा कि अन्यत्र भी कहा है कि “प्र वर्तय दिवो अश्मानमिन्द्र” ॥ मं. ७।१०४ मं, १९॥ परमात्मा ! तुम अन्यायकारी मायावी के लिये आकाश से वज्रपात करो। इस प्रकार न्याय की रक्षा के लिये वीर पुरुषों के प्रति यहाँ परमात्मा का उपदेश है ॥५॥
+</details>
+
+<details><summary>आर्यमुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्राविष्णू) हे न्यायशक्तिमन् ! व्यापकशक्तिमँश्च परमात्मन् ! भवान् (दृंहिताः) सर्वत्र वृद्धिमाप्नुवानः (शम्बरस्य) मेघवत्प्रसृतस्य शत्रोः (नव, नवतिम्) नवनवतिं तथा (वर्चिनः) मायाविनस्तस्य (शतम्) शतसङ्ख्याकानि (च) च पुनः (सहस्रम्) सहस्रसङ्ख्याकानि (पुरः) दुर्गाणि (श्नथिष्टम्) ध्वंसयतु, तथा (साकम्) शत्रूनपि युगपदेव नाशयत (अप्रत्यसुरस्य) तस्य च अप्रतिद्वन्द्विनः (वीरान्) सैनिकान् (हथः) हिनस्तु ॥५॥
 </details>
 </details>
+</div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2134,17 +2763,105 @@ Do ye slay irresistibly.
 अ᳓थाब्रवीद्वृत्र᳓मि᳓न्द्रो हनिष्य᳓न्त्स᳓खे विष्णो वितरव्ँ᳓वि᳓ क्रमस्व ॥ [46]
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/018/11_uta_mAtA.md">
+<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-<details><summary>Keith</summary>
-
-Then did his mother seek to persuade him,  
-'O son, these gods are abandoning thee.'  
-Then said Indra, about to slay Vrtra,  
-'O friend Visnu, step thou more widely.'
+- देवता - इन्द्रः
+- ऋषिः - गर्भिणी वामदेवस्य माता
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Thomson & Solcum</summary>
+
+उत᳓ माता᳓ महिष᳓म् अ᳓न्व् अवेनद्  
+अमी᳓ तुवा जहति पुत्र देवाः᳓  
+अ᳓थाब्रवीद् वृत्र᳓म् इ᳓न्द्रो हनिष्य᳓न्  
+स᳓खे विष्णो वितरं᳓ वि᳓ क्रमस्व
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+ánu ← ánu (invariable)  
+{}
+
+avenat ← √ven- (root)  
+{number:SG, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+mahiṣám ← mahiṣá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+mātā́ ← mātár- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+utá ← utá (invariable)  
+{}
+
+amī́ ← asaú (pronoun)  
+{case:NOM, gender:M, number:PL}
+
+devā́ḥ ← devá- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+jahati ← √hā- 2 (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:ACT}
+
+putra ← putrá- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+tvā ← tvám (pronoun)  
+{case:ACC, number:SG}
+
+abravīt ← √brū- (root)  
+{number:SG, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+átha ← átha (invariable)  
+{}
+
+haniṣyán ← √han- (root)  
+{case:NOM, gender:M, number:SG, tense:FUT, voice:ACT}
+
+índraḥ ← índra- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+vr̥trám ← vr̥trá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+kramasva ← √kramⁱ- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:MED}
+
+sákhe ← sákhi- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+ví ← ví (invariable)  
+{}
+
+viṣṇo ← víṣṇu- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+vitarám ← vitarám (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+उ॒त मा॒ता म॑हि॒षमन्व॑वेनद॒मी त्वा॑ जहति पुत्र दे॒वाः ।  
+अथा॑ब्रवीद्वृ॒त्रमिन्द्रो॑ हनि॒ष्यन्त्सखे॑ विष्णो वित॒रं वि क्र॑मस्व ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 उ॒त मा॒ता म॑हि॒षमन्व॑वेनद॒मी त्वा॑ जहति पुत्र दे॒वाः ।   
 अथा॑ब्रवीद्वृ॒त्रमिन्द्रो॑ हनि॒ष्यन्त्सखे॑ विष्णो वित॒रव्ँवि क्र॑मस्व ॥ [46]
@@ -2152,7 +2869,154 @@ Then said Indra, about to slay Vrtra,
 
 <details><summary>पद-पाठः</summary>
 
+उ॒त । मा॒ता । म॒हि॒षम् । अनु॑ । अ॒वे॒न॒त् । अ॒मी इति॑ । त्वा॒ । ज॒ह॒ति॒ । पु॒त्र॒ । दे॒वाः ।  
+अथ॑ । अ॒ब्र॒वी॒त् । वृ॒त्रम् । इन्द्रः॑ । ह॒नि॒ष्यन् । सखे॑ । वि॒ष्णो॒ इति॑ । वि॒ऽत॒रम् । वि । क्र॒म॒स्व॒ ॥
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
 उ॒त । मा॒ता । म॒हि॒षम् । अन्विति॑ । अ॒वे॒न॒त्॒ । अ॒मी इति॑ । त्वा॒ । ज॒ह॒ति॒ । पु॒त्र॒ । दे॒वाः ॥ अथ॑ । अ॒ब्र॒वी॒त्॒ । वृ॒त्रम् । इन्द्रः॑ । ह॒नि॒ष्यन् । सखे॑ । वि॒ष्णो॒ इति॑ । वि॒त॒रमिति॑ वि-त॒रम् । वीति॑ । क्र॒म॒स्व॒ ॥
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *uta*
+- \[adverb\]
+- “and; besides; uta \[indecl.\]; similarly; alike; even.”
+
+_________
+
+- *mātā* ← *mātṛ*
+- \[noun\], nominative, singular, feminine
+- “mother; mātṛkā; mātṛ \[word\]; parent; Salvinia cucullata Roxb.;
+    Citrullus colocynthis Schrad.; cow.”
+
+_________
+
+- *mahiṣam* ← *mahiṣa*
+- \[noun\], accusative, singular, masculine
+- “Old World buffalo; Mahiṣa; Mahiṣa.”
+
+_________
+
+- *anv* ← *anu*
+- \[adverb\]
+- “subsequently; behind; along; towards; because.”
+
+_________
+
+- *avenad* ← *avenat* ← *ven*
+- \[verb\], singular, Imperfect
+- “circulate.”
+
+_________
+
+- *amī* ← *adas*
+- \[noun\], nominative, plural, masculine
+- “that; John Doe; yonder; from here.”
+
+_________
+
+- *tvā* ← *tvad*
+- \[noun\], accusative, singular
+- “you.”
+
+_________
+
+- *jahati* ← *hā*
+- \[verb\], plural, Present indikative
+- “abandon; decrease; want; kill; deteriorate; get rid of; exclude;
+    lose; avoid; remove; leave; abandon; neglect; leave; discard;
+    apostatize; discontinue; weaken; abandon; assail; subtract;
+    foreswear; pour away; withdraw; depart; reduce.”
+
+_________
+
+- *putra*
+- \[noun\], vocative, singular, masculine
+- “son; putra \[word\]; male child; Putra; Bodhisattva.”
+
+_________
+
+- *devāḥ* ← *deva*
+- \[noun\], nominative, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *athābravīd* ← *athā* ← *atha*
+- \[adverb\]
+- “now; then; furthermore; now; then.”
+
+_________
+
+- *athābravīd* ← *bravīt* ← *brū*
+- \[verb\], singular, Imperfect
+- “say; tell; describe; speak; state; answer; call; explain; address;
+    proclaim; talk; talk; choose.”
+
+_________
+
+- *vṛtram* ← *vṛtra*
+- \[noun\], accusative, singular, masculine
+- “Vṛtra; vṛtra \[word\].”
+
+_________
+
+- *indro* ← *indraḥ* ← *indra*
+- \[noun\], nominative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *haniṣyan* ← *han*
+- \[verb noun\], nominative, singular
+- “kill; cure; māray; remove; destroy; hit; injure; damage; destroy;
+    paralyze; hurt; forge; beat; cut off; stop; overwhelm; kick; hunt;
+    affect; strike; hammer; love; obstruct; shoot.”
+
+_________
+
+- *sakhe* ← *sakhi*
+- \[noun\], vocative, singular, masculine
+- “friend; companion; sakhi \[word\].”
+
+_________
+
+- *viṣṇo* ← *viṣṇu*
+- \[noun\], vocative, singular, masculine
+- “Vishnu; Krishna; Viṣṇu; Om; Shiva.”
+
+_________
+
+- *vitaraṃ* ← *vitaram*
+- \[adverb\]
+
+_________
+
+- *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *kramasva* ← *kram*
+- \[verb\], singular, Present imperative
+- “kram; step; go; continue; proceed; traverse; heat.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+उत- अपि च। माता- जननी। महिषम्- महात्मानम्। अन्ववेनत्- अयाचत। अमी देवाः-  द्योतकानि इन्द्रियाणि। पुत्र- वत्स। त्वा- त्वाम्। जहति- त्यजन्ति। अथ- अनन्तरम्। इन्द्रः।  वृत्रम्- आवरणमिति भावः। हनिष्यन्- हन्तुमिच्छन्। अब्रवीत्- अवदत्। सखे- सहायक।  विष्णो- व्यापनशील परमात्मन्। वितरं वि क्रमस्व- सर्वत्र स्वव्याप्तिं प्रदर्शयेति भावः॥११॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**उत** अपि च हे मदीय **पुत्र** इन्द्र **अमी** वह्नयादयः **देवाः** **त्वा** त्वां **जहति** त्यजन्ति । इत्युक्तवतीन्द्रस्य **माता** अदितिः इन्द्रं **महिषं** महान्तम् । महिष इति महन्नामैतत् । **अन्ववेनत्** अयाचत । **अथ** अनन्तरं हे **विष्णो** व्यापनशील हे **सखे** मित्रभूत हरे त्वं **वृत्रं** **हनिष्यन्** हन्तुम् इच्छन् **वितरं** **वि** **क्रमस्व** अतिपराक्रमी भव इति **इन्द्रः** विष्णुम् 'अब्रवीत उवाच ॥
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -2163,4 +3027,105 @@ Then said Indra, about to slay Vrtra,
 
 समाप्तश्च प्रपाठकः ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“His mother inquired of the mighty **Indra**, have these deities deserted you, my son? then Indra and **Viṣṇu**, my friend (if you) purpose slaying **Vṛtra** exert your greatest prowess.”
 </details>
+
+<details><summary>Jamison Brereton</summary>
+
+And his mother followed the track of the buffalo, (thinking,) “Yonder  gods are abandoning you, my son.”  
+Then Indra said as he was about to smash Vr̥tra: “Viṣṇu, my  
+companion, stride out widely.”
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+The plot gets a bit murky here. His mother, having sent him off alone in vs. 10, now follows him, with the fear that the gods are abandoning him. This seems to happen much later, just before the Vṛtra battle and long after the birth and her own abandonment of the baby. But, despite her fears about the other gods, Indra finds a companion on his own -- Viṣṇu, who is not usually a party to the Vṛtra battle.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then to her mighty Child the Mother turned her, saying, My son, these Deities forsake thee.  
+     Then Indra said, about to slaughter Vrtra, O my friend Vrtra, stride full boldly forward.
+</details>
+
+<details><summary>Geldner</summary>
+
+Und die Mutter blickte dem Büffel nach: "Mein Sohn, jene Götter lassen dich im Stich." Da sprach Indra, im Begriff den Vritra zu erschlagen: "Freund Vishnu, schreite so weit als möglich aus!
+</details>
+
+<details><summary>Keith</summary>
+
+Then did his mother seek to persuade him,  
+'O son, these gods are abandoning thee.'  
+Then said Indra, about to slay Vrtra,  
+'O friend Visnu, step thou more widely.'
+</details>
+
+<details><summary>Grassmann</summary>
+
+Dann wandte sich zum hohen Sohn die Mutter: »Mein Sohn, die Götter lassen dich im Stiche.« Und Indra sprach, den Streich nach Vritra führend, »o Vischnu, Freund, geh etwas doch zur Seite.«
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+И мать оглянулась на буйвола:  
+Те боги, о сын, тебя подводят.  
+Тогда сказал Индра, собираясь убить Вритру:  
+О друг Вишну, шагни пошире!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्रादिती
+- वामदेवो गौतमः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अब सन्तान शिक्षा से विद्वानों के विषय को अगले मन्त्र में कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (सखे) मित्र (विष्णो) सम्पूर्ण विद्याओं में व्यापक (पुत्र) दुःख से रक्षा करनेवाले ! आप (इन्द्रः) अत्यन्त ऐश्वर्यवान् सूर्य्य के सदृश पालनकर्त्ता (वृत्रम्) मेघ के समान अविद्या का (हनिष्यन्) नाश करनेवाले हुए (वितरम्) विविध प्रकार तरने योग्य को (वि, क्रमस्व) पुरुषार्थी हूजिये (अथ) इसके अनन्तर (माता) माता (त्वा) आपको (महिषम्) बड़ा (अवेनत्) माँगती है, जो इस प्रकार (उत) भी जैसे पिता (अब्रवीत्) कहता है, वैसे नहीं करे तो (अमी) यह (देवाः) विद्वान् लोग आपका (अनु, जहति) त्याग करते हैं ॥११॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। सन्तानों की योग्यता है कि जैसे विद्वान् माता पिता ब्रह्मचर्य आदि से विद्या का ग्रहण और शरीर के सुख के वर्धन का उपदेश करें, वैसे ही करना चाहिये और जो उत्तम शीलयुक्त पुत्र होते हैं, उन्हीं पर यथार्थवक्ता अध्यापक लोग कृपा करते और दुर्व्यसनियों का त्याग करते हैं ॥११॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे सखे विष्णो पुत्र ! त्वमिन्द्रो वृत्रमिवाऽविद्यां हनिष्यन् वितरं वि क्रमस्वाथ माता त्वा महिषमवेनदेवमुतापि यथा पिताऽब्रवीत्तथा न कुर्य्याश्चेत्तर्ह्यमी देवास्त्वाऽनुजहति ॥११॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अथ सन्तानशिक्षणेन विद्वद्विषयमाह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (उत) (माता) जननी (महिषम्) महान्तम् (अनु) (अवेनत्) याचते (अमी) (त्वा) त्वाम् (जहति) (पुत्र) दुःखात्त्रातः (देवाः) विद्वांसः (अथ) (अब्रवीत्) ब्रूते (वृत्रम्) मेघमिवाऽविद्याम् (इन्द्रः) परमैश्वर्यवान्त्सूर्य्य इव पिता (हनिष्यन्) हननं करिष्यन् (सखे) मित्र (विष्णो) सकलविद्याव्यापिन् (वितरम्) विविधप्रकारेण तरितुं योग्यम् (वि) (क्रमस्व) पुरुषार्थी भव ॥११॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। सन्तानानां योग्यतास्ति यथा विद्वांसौ मातापितरौ ब्रह्मचर्य्यादिना विद्याग्रहणं शरीरसुखवर्धनमुपदिशेतां तथैवाऽनुष्ठेयं यानि सुशीलान्यपत्यानि भवन्ति तान्येवाऽऽप्ताऽध्यापका अनुगृह्णन्ति दुर्व्यसनानि त्यजन्ति ॥११॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. विद्वान माता-पिता ब्रह्मचर्याचे पालन करून विद्येचे ग्रहण व शरीराच्या सुखाचा, वर्धनाचा उपदेश करतात तसे संतानांनी वागावे. जे उत्तम शीलयुक्त पुत्र असतात त्यांच्यावरच विद्वान, अध्यापक लोक कृपा करतात व दुर्व्यसनी लोकांचा त्याग करतात. ॥ ११ ॥
+</details>
+</details>
+</div>

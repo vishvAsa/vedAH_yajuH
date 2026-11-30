@@ -306,6 +306,14 @@ MOUNT the Bay Horses to thy chariot harnessed, and come to us like Vayu with his
 Besteige das an den Wagen geschirrte Falbenpaar; komm zu uns, wie Vayu die Niyutgespanne besteigend! Im Galopp kommend sollst du bei uns den Trank trinken. Indra! Wohl bekomm´s! Wir haben ihn dir zum Rausche gespendet.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Mount the two bay steeds being harnessed to your chariot, and drive forth;  
+like Vāyu with his teams, come toward us.  
+Drink this pressed juice, sent forth for us;  
+O Indra, Svāhā! We have offered it for your exhilaration.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Besteig die Füchse, die den Wagen ziehen, komm zu uns wie der Wind mit seinen Rossen, Zu uns hinschiessend trinke dann den Soma, o Indra, Heil! wir spendeten zum Rausch dir.
@@ -373,17 +381,6 @@ Besteig die Füchse, die den Wagen ziehen, komm zu uns wie der Wind mit seinen R
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Mount the two bay steeds being harnessed to your chariot, and drive forth;  
-like Vāyu with his teams, come toward us.  
-Drink this pressed juice, sent forth for us;  
-O Indra, Svāhā! We have offered it for your exhilaration.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -832,6 +829,13 @@ In mighty battle we invoke Indra, Indra in lesser fight,
 Indra rufen wir im großen Kampf, Indra im kleinen zum Bundesgenossen in der Feindeschlacht den Keulenträger.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Indra in the great contest,  
+Indra in the small do we invoke,  
+as an ally against the foes, the wielder of the vajra.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Im grossen Kampfe rufen wir den Indra und im kleinen auch, den Freund, der auf die Feinde blitzt.
@@ -893,16 +897,6 @@ Im grossen Kampfe rufen wir den Indra und im kleinen auch, den Freund, der auf d
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Indra in the great contest,  
-Indra in the small do we invoke,  
-as an ally against the foes, the wielder of the vajra.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1132,6 +1126,14 @@ Known as best Vrtra-slayer erst, as Indra Satakratu, come
 Der doppelt, als der Erzfeindetöter und als der ratreiche Indra, bekannt ist, komm mit den Falben zu unserem Soma!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Indra of a hundred resolves,  
+who is indeed the best slayer of Vṛtra,  
+knows our pressed \[soma\]; \[come\] with your two bay steeds.  
+That sun, generating light, \[found\] Indra;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der als der Feind vertilgende sich, Indra, reich an Thaten zeigt, Mit Füchsen komm zu unserm Trank.
@@ -1147,17 +1149,6 @@ Der als der Feind vertilgende sich, Indra, reich an Thaten zeigt, Mit Füchsen k
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Indra of a hundred resolves,  
-who is indeed the best slayer of Vṛtra,  
-knows our pressed \[soma\]; \[come\] with your two bay steeds.  
-That sun, generating light, \[found\] Indra;
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -1167,6 +1158,9 @@ That sun, generating light, \[found\] Indra;
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/7_ekAha-visheShAdi/13_indrastudyAge_grahANAM_puroruchaH/05_sa_sUra.md">
+स᳓ सू᳓र आ᳓जन᳓यञ्ज्यो᳓तिरि᳓न्द्रम् ।  
+अया᳓ धिया᳓ तर᳓णिर᳓द्रिबर्हाः ।  
+ऋते᳓न शुष्मी᳓ न᳓वमानो अर्कैः᳓ ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/7_ekAha-visheShAdi/13_indrastudyAge_grahANAM_puroruchaH/05_sa_sUra.md">
@@ -1264,6 +1258,14 @@ In battles we invoke Indra, easily invoked,
 In contests we invoke Indra, swift to hear, The divine folk working good, freeing from distress, Agni, Mitra, Varuna, for gain, Bhaga, Sky and earth, the Maruts for welfare.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+the deliverer from distress, the well-acting divine race,  
+Agni, Mitra, Varuṇa, Bhaga for gain,  
+heaven and earth, the Maruts for well-being.  
+Having found a wide domain and much delight,
+</details>
+
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
 
 भरे॒ष्विन्द्रँ॑ सु॒हवँ॑ हवामहेऽँहो॒मुचँ॑ सु॒कृत॒न्दैव्य॒ञ्जन॑म् ।   
@@ -1294,17 +1296,6 @@ In contests we invoke Indra, swift to hear, The divine folk working good, freein
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-the deliverer from distress, the well-acting divine race,  
-Agni, Mitra, Varuṇa, Bhaga for gain,  
-heaven and earth, the Maruts for well-being.  
-Having found a wide domain and much delight,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1608,6 +1599,14 @@ He, having found great, splendid, rich dominion, sent life and motion to his fri
 Er gewann ein großes Land, viel Gold und stellte den Freunden den beweglichen Besitz wieder her. Indra, von den Männern entflammt, erzeugte miteinander Sonne, Morgenröte, den Gang des Himmels, das Feuer.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+straightway he sped the chariot onward for his companions;  
+Indra, shining forth, generated with the men all at once  
+the sun, the dawn, a path, and Agni.  
+Knowing \[the way\], you guide us to a broad world,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Einen grossen, sehr glänzenden Grundbesitz ertheilend, beförderte er den Freunden recht den Fortgang; Indra erzeugte mit den Männern strahlend zugleich die Sonne, die Morgenröthe, Wohlfahrt, Feuer.
@@ -1670,17 +1669,6 @@ Einen grossen, sehr glänzenden Grundbesitz ertheilend, beförderte er den Freun
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-straightway he sped the chariot onward for his companions;  
-Indra, shining forth, generated with the men all at once  
-the sun, the dawn, a path, and Agni.  
-Knowing \[the way\], you guide us to a broad world,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1978,6 +1966,14 @@ Lead us to ample room, O thou who knowest, to happiness, security, and sunlight.
 Führ uns kundig in ein weites Gefilde zum sonnenhaften Licht, zur Sicherheit, zum Heile! Hoch sind deine Arme, des Stämmigen, o Indra. In diesen schützenden, großen Armen möchten wir Zuflucht finden.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+light endowed with the heavenly realm, freedom from fear, and well-being.
+
+Lofty are your two arms, O ancient Indra;  
+may we take shelter under their broad protection.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Zu weitem Raume leite uns, du weiser, zu hellem Glanze und zu sicherm Wohlsein; Hoch ragen, starker Indra, deine Arme, lass uns zu festen Zufluchtsstätten kommen.
@@ -2040,17 +2036,6 @@ Zu weitem Raume leite uns, du weiser, zu hellem Glanze und zu sicherm Wohlsein; 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-light endowed with the heavenly realm, freedom from fear, and well-being.
-
-Lofty are your two arms, O ancient Indra;  
-may we take shelter under their broad protection.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2684,6 +2669,13 @@ For Indra Thunder-armed the kine have yielded mingled milk and meath,
 Für Indra haben die Kühe die Milch gespendet, für den Keulenträger ihre Süßigkeit, da er sie im Schoße des Berges fand.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+placing virile power in us, O Indra.  
+For Indra, the cows have milked  
+the sweet milk admixture for the wielder of the vajra,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Die Kühe strömten süsse Milch dem Indra zu, dem blitzenden, Dass er sie find' im Becher-Schooss.
@@ -2714,16 +2706,6 @@ Die Kühe strömten süsse Milch dem Indra zu, dem blitzenden, Dass er sie find'
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-placing virile power in us, O Indra.  
-For Indra, the cows have milked  
-the sweet milk admixture for the wielder of the vajra,
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -2733,6 +2715,10 @@ the sweet milk admixture for the wielder of the vajra,
 </details>
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/7_ekAha-visheShAdi/13_indrastudyAge_grahANAM_puroruchaH/12_tAste_vajrindhenavo.md">
+ता᳓स्ते वज्रिन्धेन᳓वो जोजयुर्नः ॥44॥  
+ग᳓भस्तयो नियु᳓तो विश्व᳓वाराः ।  
+अ᳓हरहर्भू᳓य इ᳓ज्जो᳓गुवानाः ।  
+पूर्णा᳓ इन्द्र क्षुम᳓तो भो᳓जनस्य ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/7_ekAha-visheShAdi/13_indrastudyAge_grahANAM_puroruchaH/12_tAste_vajrindhenavo.md">
@@ -3230,6 +3216,14 @@ To thee the Mighty One I bring this mighty hymn, for thy desire hath been gratif
 Diese Dichtung trage ich dir vor, auf den Hohen die hohe, da in dem Loblied dieses Sängers deine Tatkraft herausgestrichen wird. Dem Indra, der bei Kampffest und Wettrennen der Sieger ist, jubelten die Götter mächtig zu.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+To the great one I bring forth this great prayer,  
+since the sacred word has anointed itself in praise of him;  
+in the festival and in the contest, Indra the conqueror,  
+him the gods cheered following his might.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Dir trag' ich dieses grosse Lied des grossen vor, wenn dir der Becher festlich winkt bei meinem Lob; Dem Indra jauchzten voller Kraft die Götter zu, der siegreich Thaten unternimmt und weiter führt.
@@ -3302,17 +3296,6 @@ Dir trag' ich dieses grosse Lied des grossen vor, wenn dir der Becher festlich w
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-To the great one I bring forth this great prayer,  
-since the sacred word has anointed itself in praise of him;  
-in the festival and in the contest, Indra the conqueror,  
-him the gods cheered following his might.
-</details>
-</details>
 
 <details><summary>विनियोगसङ्ग्रहः</summary>
 

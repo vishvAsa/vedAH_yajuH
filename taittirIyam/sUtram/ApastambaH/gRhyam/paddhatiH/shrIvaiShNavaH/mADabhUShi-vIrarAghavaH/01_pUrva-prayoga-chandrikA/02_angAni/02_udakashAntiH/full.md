@@ -279,6 +279,7 @@ title = "+०२ उदकशान्तिः (पूर्णपाठः)"
 
 
 
+
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="../03_japaH">
 
 </div>
@@ -1900,6 +1901,7 @@ title = "+०२ उदकशान्तिः (पूर्णपाठः)"
 
 
 
+
 <div class="js_include" includetitle="false" newlevelforh1="6" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/7/03_vasordhArA_shaM_cha_me/">
 <details open><summary><h4>०३ वसोर्धारा होममन्त्राः ...{Loading}...</h4></summary>
 
@@ -1975,7 +1977,7 @@ title = "+०२ उदकशान्तिः (पूर्णपाठः)"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जीवा᳓तुश्च मे दीर्घायुत्व᳓ञ्च मे
+जीवा᳓तुश् च मे दीर्घायुत्वं᳓ च मे
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2000,6 +2002,7 @@ title = "+०२ उदकशान्तिः (पूर्णपाठः)"
 <div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../03_japaH/19_mamAgne">
 
 ### १९ ‘ममाग्ने’, …{Loading}…
+
 
 
 
@@ -2065,7 +2068,7 @@ title = "+०२ उदकशान्तिः (पूर्णपाठः)"
 म᳓ह्यय्ँ **यजन्तु** म᳓म या᳓नि हव्या᳓  
 ऽऽकूतिस् **सत्या᳓** म᳓नसो मे **अस्तु** ।   
 ए᳓नो **मा᳓ नि᳓ गाङ्** कतम᳓च्चन᳓+अहव्ँ᳓  
-वि᳓श्वे देवासो अ᳓धि **वोचता** मे ।   
+वि᳓श्वे देवासो अ᳓धि **वोचता** मे ।
 </details>
 
 <details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>

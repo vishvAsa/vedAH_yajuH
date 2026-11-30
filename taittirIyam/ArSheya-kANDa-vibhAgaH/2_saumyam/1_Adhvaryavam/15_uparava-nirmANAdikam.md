@@ -69,10 +69,12 @@ _______
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/02_uparava-nirmANAdikam/idam_aham.md">
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>मूलम् (संयुक्तम्)</summary>
 
 इदम॒हन्तव्ँव॑ल॒गमुद्व॑पामि॒ यन्न॑स्समा॒नो यमस॑मानो निच॒खाने॒दमे॑न॒मध॑रङ्करोमि॒ यो न॑स्समा॒नो योऽस॑मानोऽराती॒यति॑ 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -81,6 +83,8 @@ _______
 य᳓न् नस् समानो᳓  
 य᳓म् अ᳓समानो निचखा᳓न।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -102,6 +106,7 @@ Here do I cast out the spell which an equal or an unequal hath buried against us
 
 2पांसूनुद्वपति - इदमहमिति ॥ इदमिति क्रियाविशेषणम् । तं वलगमहमिदमुद्वपामि उद्धृत्य बहिः प्रक्षिपामि । कमित्याह – नः अस्माकं समानस्तुल्यः यं वलगं निचखान । 'तिङि चोदात्तवति' इति गतेरनुदात्तत्वम् । उदात्तवता तिङा' इति समासः । यश्चास्माकमसमानः अतुल्यः ऊनः उत्कृष्टो वा वलग निचखान, तमुद्वपामीति । 'द्वौ वाव पुरुषौ यश्चैव समानो यश्चासमानः' इत्यादि ब्राह्मणम् ।
 </details>
+</details>
 
 ________
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +116,8 @@ ________
 यो᳓ऽसमानो ऽरातीय᳓ति  
 …
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -140,7 +147,7 @@ Here do I overthrow him who equal or unequal is ill-disposed to us.
 अत्र विश्वासप्रस्तुतौ मूले पि वाक्यविभागे दोषः भाति। निचखानेदम् इदं पूर्ववाक्यम् समाप्तमासीत् । इदम् इति पदम् अग्रिमवाक्यान्वयि । 
 किञ्च – एनमहमधरं अधोगतिं करोमि । इदमिति पूर्ववत्क्रियाविशेषणम् । इति टीका । अतः व्यत्यासः कृतः
 </details>
-
+</details>
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -536,13 +543,14 @@ _______
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/3_agniShToma-pashv-Adi/01_maNDapa-nirmANam/yavosi.md">
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 य᳓वोऽसि।  
 यव᳓य+++(=अपनय)+++ +अस्म᳓द्-द्वे᳓षः ।    
 यव᳓य +अ᳓रातीः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Keith</summary>
 
@@ -590,7 +598,7 @@ bar evil spirits.
 
 हे धान्य त्वं यवो ऽसि अमिश्री-कर्ता ऽसि। अतो द्वेषिणो राक्षसान् इतरान् अपि शत्रून् अस्मत्तो वियोजय।
 </details>
-
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -615,6 +623,7 @@ _______
 </details>
 </details>
 
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/brAhmaNam/sarva-prastutiH/1/3_agniShToma-pashv-Adi/02_uparava-nirmANAdikam/15_raxohaNo_valagahano-va_stRNAmi.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रक्षोह᳓णो वलगह᳓नो᳓ऽव स्तृणामि वैष्णवा᳓न् ।
@@ -627,6 +636,11 @@ _______
 I bestrew those which slay the Raksas, which slay the spell, and which are of Visnu.
 </details>
 
+<details><summary>Griffith</summary>
+
+I scatter you whom Vishnu loves, killers of fiends and wicked charms.
+</details>
+
 <details><summary>मूलम्</summary>
 
 र॒क्षो॒हणो॑ वलग॒हनोऽव॑ स्तृणामि वैष्ण॒वान् ।
@@ -634,14 +648,28 @@ I bestrew those which slay the Raksas, which slay the spell, and which are of Vi
 
 <details><summary>पद-पाठः</summary>
 
-र॒क्षो॒हण॒ इति॑ रक्षः-हनः॑ । व॒ल॒ग॒हन॒ इति॑ वलग-हनः॑ । अवेति॑ । स्तृ॒णा॒मि॒ । वै॒ष्ण॒वान् । 
+र॒क्षो॒हण॒ इति॑ रक्षः-हनः॑ । व॒ल॒ग॒हन॒ इति॑ वलग-हनः॑ । अवेति॑ । स्तृ॒णा॒मि॒ । वै॒ष्ण॒वान् ।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+र॒क्षो॒हणः॑। र॒क्षो॒हन॒ इति॑ रक्षः॒ऽहनः॑। वः॒। ब॒ल॒ग॒हन॒ इति॑ बलग॒ऽहनः॑। अव॑। स्तृ॒णा॒मि॒। वै॒ष्ण॒वान्। ४।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
 
 युष्मानवस्तृणामीत्यधस्ताच्छादयामीत्यर्थः । शिष्टं स्पष्टम् । 'तस्माल्लोमशा अन्तरतः प्राणाः' `इति ब्राह्मणम् ॥
 </details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+वैष्णवान् विष्णु-देवत्यान् युष्मान् प्रोक्षामि ।  
+अवनयति ।  
+[["रक्षोहणः|रक्षो-हणः]] [['वाहनः|वलग-हनः]] वैष्णवान् रक्षो-घ्नीर् [[वलघ्नी|वलग-घ्नीर्]] वैष्णवीः आपः अवनयामि [[अत्राचीन|अवाचीनाः]] प्रापयामि ।  
+अवस्तृणामि रक्षो-हणः वलग-हनः वैष्णवान् वो युष्मान् दर्भान् अवाचीनान् स्तृणामि ॥४॥
 </details>
+</details>
+</div>
 
 _______
 <details><summary>सर्वा अवतारिकाः</summary>

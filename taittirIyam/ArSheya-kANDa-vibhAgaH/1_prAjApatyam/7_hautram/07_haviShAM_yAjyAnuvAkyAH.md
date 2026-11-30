@@ -1814,6 +1814,22 @@ from the Nakṣatra Kalpa (18), as used in a *mahāśānti* called
 No one but thou, Prajapati, none beside thee, pervading, gave to all these forms their being. Grant us our hearts' desire when we invoke thee: may we have store of riches in possession.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+May we be masters of wealth!  
+The lord of wealth, the adorable, the great,  
+the most heroic in this contest for winning spoils,  
+Prajāpati, the firstborn of truth (ṛta),
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+you made your tongue the bearer of oblations, O Agni.  
+O Prajāpati, none other than you  
+has encompassed all these beings born;  
+with whatever desire we sacrifice to you, let that be ours.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Pradschāpati, kein anderer als du nur hält alle diese Wesen hier umschlungen, Um was wir heischend flehn, das mög' uns werden; wir mögen sein die Herren reicher Schätze.
@@ -1857,17 +1873,6 @@ Pradschāpati, kein anderer als du nur hält alle diese Wesen hier umschlungen, 
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-you made your tongue the bearer of oblations, O Agni.  
-O Prajāpati, none other than you  
-has encompassed all these beings born;  
-with whatever desire we sacrifice to you, let that be ours.
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ स वेद</summary>
 
 स᳓ वेद पुत्रᳶ᳓ पित᳓रँ, स᳓ मात᳓रम् ।  
@@ -1881,6 +1886,13 @@ with whatever desire we sacrifice to you, let that be ours.
 <details><summary>Keith</summary>
 
 He as a son knoweth the father, he the mother, He is a son, he is of generous returns; He hath enveloped the sky, the atmosphere, he the heaven; He hath become all the worlds, he hath come to be.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May we be lords of riches!  
+He knows the father, he the mother, as the son;  
+he shall become the son, he shall become repeatedly giving gifts;
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -1919,16 +1931,6 @@ He as a son knoweth the father, he the mother, He is a son, he is of generous re
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-May we be lords of riches!  
-He knows the father, he the mother, as the son;  
-he shall become the son, he shall become repeatedly giving gifts;
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ अग्नीषोमा</summary>
 
@@ -2148,6 +2150,12 @@ O Agni and Soma, united, With common offering, accept our prayers, Ye were born 
 Agni und Soma, die ihr Besitz und Anrufung gemeinsam habt, nehmet die Lobrede gut auf! An göttlichem Rang stehet ihr gleich.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+he covered the sky, the intermediate space, and the light of heaven;  
+he became all existences, he came into being.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Zugleich gerufen, gleich an Gut seid, Agni-Soma, hold dem Lied, Zugleich seid bei den Göttern ihr.
@@ -2169,15 +2177,6 @@ Zugleich gerufen, gleich an Gut seid, Agni-Soma, hold dem Lied, Zugleich seid be
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-he covered the sky, the intermediate space, and the light of heaven;  
-he became all existences, he came into being.
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ युवम् एतानि</summary>
 
@@ -5271,6 +5270,16 @@ _________
 - **[279_6]** Ch यजेहि
 </details>
 
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+विद्या ऋतू ऋतुपते यजेह ।  
+ये दैव्य ऋत्विजस् तेभि॑र् अ॒ग्ने ।  
+त्वं होर्तॄणाम् अ॒स्याऽऽय॑जिष्ठः, इति ।  
+हे यविष्ठ युवतमान युवतमानः, उशतः कामयमानान् देवान् पिप्रीहि अतिशयेन प्रीणय ।  
+हे ऋतुपते सूर्यात्मना कालपरिपालक, त्वम् ऋतुन् कालविशेषान् विद्वाञ् जानन् वर्तसे, तस्माद् इहोचिते काले यज ।  
+देवेषु भवा ये दैव्या ऋत्विजः सन्ति "अग्निहोता ऽश्विना ऽध्वर्यू त्वष्टा ऽनीत्" इत्यादिना ऽऽन्नातास्, तेभिस् तैर् देवैः सह त्वम् अस्य यजमानस्य संबन्धिनां होतॄणाम् ऋत्विजां मध्ये आयजिष्ठः सर्वतो यष्टृतमो ऽसि ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -5837,6 +5846,16 @@ _________
 इति तैत्तिरीयब्राह्मणे तृतीये पञ्चमे सप्तमोऽनुवाकः ॥
 </details>
 
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+अग्ने॑ यद॒द्य वि॒शो अ॑ध्व- रस्य होतः ।  
+पार्वक शोचे वेष्व‍ हि.  
+यज्वा ।  
+ऋता य॑जासि महिना वि यद्भूः ।  
+ह॒व्या व॑ह यविष्ठ या ते॑ अ॒द्य ( २ ), इति ॥  
+धामानि भूरेकं च ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -5880,6 +5899,21 @@ O Agni, whatever to-day, O offering Hotr of the people, O pure [4] and radiant o
 <details><summary>Geldner</summary>
 
 Agni! Da du heute der Opferpriester des Stammes zu sein begehrst, du Hotri des Gottesdienstes, du Reinflammiger - denn du bist der Opfernde - so mögest du die rechten Opfer vollziehen, wenn du dich in voller Größe entfaltest. Fahre die Opferspenden, du Jüngster, die dir heute geopfert werden!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Agni, Hotṛ of the settlement, Hotṛ of the sacrificial rite today,  
+of purifying flame, enjoy \[it\], for you are the sacrificer.  
+Sacrifice with truth, since you have become wide through greatness!  
+Bear the oblations today, O youngest one, which are yours!
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+you of purifying glow proceed—for you are the sacrificer—  
+sacrifice according to truth, since in your greatness you expand;  
+carry the oblations today, O youngest one, which are yours.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -5944,16 +5978,5 @@ Wenn zu den Menschen heut, o Opferpriester, mit hellem Licht du kommst – denn 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-O Agni, Hotṛ of the settlement, Hotṛ of the sacrificial rite today,  
-of purifying flame, enjoy \[it\], for you are the sacrificer.  
-Sacrifice with truth, since you have become wide through greatness!  
-Bear the oblations today, O youngest one, which are yours!
-</details>
-</details>
 </details>
 </div>
