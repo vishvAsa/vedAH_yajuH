@@ -97,11 +97,12 @@ title = "११ वास्तुहोम-विधिः"
 
 (वरुणायेदम्) ।
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १२(?:\s|$).*" url="/vedAH_Rk/shAkalam/khilam/2/06_shrI-sUktam_hiraNya-varNAm/01_drAviDapAThaH">
-<details open><summary>विश्वास-प्रस्तुतिः - १२ आपः सृजन्तु</summary>
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १२(?:\s|$).*" url="/vedAH_Rk/AshvalAyanI/shAkala-bhedaH/adhika-mantrAH/sarva-prastutiH/05/088_shrI-sUktam_hiraNya-varNAm">
+<details open><summary>विश्वास-प्रस्तुतिः - १२ ऋक् (1/15 व्यत्यस्त-स्वराः)</summary>
 
-आपः॑ सृ॒जन्तु॑ स्निग्धा॒नि चिक्ली॒त व॑स मे॒ गृहे।  
-नि च॑ दे॒वीं मा॒तरं॒ श्रियं॑ वा॒सय॑ मे कु॒ले॥
+आ᳓पः सृजन्तु स्नि᳓ग्धानि  
+चि᳓क्लीत व᳓स मे गृहे᳓ ।  
+नि᳓ च देवीं᳓ मात᳓रं श्रि᳓यं वासय मे [[कुले᳓|कु᳓ले]] ॥ १२ ॥
 </details>
 </div>
 

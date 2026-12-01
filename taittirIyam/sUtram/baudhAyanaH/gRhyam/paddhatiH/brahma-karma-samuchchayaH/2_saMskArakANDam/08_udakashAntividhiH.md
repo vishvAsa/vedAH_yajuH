@@ -2447,7 +2447,7 @@ Ta
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०१(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantrAdi/AyuShya-ghRta-sUktam__yo_brahmA">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०[१-८](?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantrAdi/AyuShya-ghRta-sUktam__yo_brahmA">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ यो ब्रह्मा (यन्त्र-स्वरः)</summary>
 
 यो᳓ +++(बृंहणाद्)+++ ब्रह्मा᳓ +++(रुद्रः)+++ **ब्रह्म᳓ण +++(→प्राणैः/ शिरः)+++ उज्जहा᳓र**  
@@ -2455,9 +2455,7 @@ Ta
 ई᳓शानो देवः᳓ स᳓ न आ᳓युर् **दधातु**  
 त᳓स्मै **जुहोमि** हवि᳓षा घृते᳓न ॥ १ ॥
 </details>
-</div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantrAdi/AyuShya-ghRta-sUktam__yo_brahmA">
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ विभ्राजमानः (यन्त्र-स्वरः)</summary>
 
 +++(आर्द्रा-रूपेण)+++ **विभ्रा᳓जमानः** सरिर᳓स्य+++(=सलिलस्य [आकाशगङ्गायाः])+++ म᳓ध्याद्  
@@ -2465,9 +2463,7 @@ Ta
 स᳓ मृत्यु-पाशा᳓न् **अपनु᳓द्य** घोरा᳓न्  
 इहा᳓युषेणो घृत᳓म् **अत्तु** देवः᳓ ॥ २ ॥
 </details>
-</div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०३(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantrAdi/AyuShya-ghRta-sUktam__yo_brahmA">
 <details open><summary>विश्वास-प्रस्तुतिः - ०३ ब्रह्मज्योतिर् (यन्त्र-स्वरः)</summary>
 
 ब्र᳓ह्म-ज्योतिर् +++(→सुब्रह्मण्यं)+++ ब्र᳓ह्म-पत्नीषु ग᳓र्भं  
@@ -2475,9 +2471,7 @@ Ta
 +++(कृत्तिकास्थाग्नि-)+++सुवर्ण-रम्भ-ग्रह᳓म् अर्क᳓म् **अर्च्यं᳙**  
 त᳓म् आ᳓युषे **वर्धयामो** घृते᳓न ॥ ३ ॥
 </details>
-</div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantrAdi/AyuShya-ghRta-sUktam__yo_brahmA">
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ श्रियम् (यन्त्र-स्वरः)</summary>
 
 +++(विष्णु-पत्नीं)+++ श्रि᳓यं लक्ष्मी᳓म्, +++(रुद्र-पत्नीं)+++ औपला᳓म्+++(=शैल-सम्बन्धिनीम् ←उपल शिला)+++ अ᳓म्बिकां, +++(ब्रह्म-पत्नीं)+++ गां᳓,  
@@ -2485,9 +2479,7 @@ Ta
 तां᳓ +++(ब्रह्म-पत्नीं)+++ विद्यां᳓ ब्र᳓ह्म-योनिँ स᳓रूपाम्  
 इहा᳓युषे **तर्पयामो** घृते᳓न ॥ ४ ॥
 </details>
-</div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०५(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantrAdi/AyuShya-ghRta-sUktam__yo_brahmA">
 <details open><summary>विश्वास-प्रस्तुतिः - ०५ दाक्षायण्यः (यन्त्र-स्वरः)</summary>
 
 +++(प्रजापति-जनिताः)+++ दाक्षायण्यः᳙ +++(→नक्षत्राणि→ ताराः)+++ स᳓र्व-योन्यः स᳓-योन्यः  
@@ -2495,9 +2487,7 @@ Ta
 स᳓-सूनवः स᳓-पतयः स᳓-यूथ्या  
 आ᳓युषेणो घृत᳓म् इदं᳓ **जुषन्ताम्** ॥ ५ ॥
 </details>
-</div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०६(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantrAdi/AyuShya-ghRta-sUktam__yo_brahmA">
 <details open><summary>विश्वास-प्रस्तुतिः - ०६ दिव्या गणा (यन्त्र-स्वरः)</summary>
 
 दिव्या᳓ गणा᳓ बहु-रूपाः᳓ पुराणा᳓  
@@ -2505,9 +2495,7 @@ Ta
 ते᳓भ्यो **जुहोमि** बहुधा᳓ घृते᳓न  
 **मा᳓** नः प्रजाँ᳓ **रीरिषो** मो᳓त᳓ वीरा᳓न् ॥ ६ ॥
 </details>
-</div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०७(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantrAdi/AyuShya-ghRta-sUktam__yo_brahmA">
 <details open><summary>विश्वास-प्रस्तुतिः - ०७ एकः पुरस्तात् (यन्त्र-स्वरः)</summary>
 
 ए᳓कः पुर᳓स्तात् य᳓ इदं᳓ **बभू᳓व**  
@@ -2515,9 +2503,7 @@ Ta
 य᳓म् अप्य् **ए᳓ति** भु᳓वनँ **साम्पराये᳓**  
 स᳓ नो हवि᳓र् घृत᳓म् इहा᳓युषे **ऽत्तु** देवः᳓ ॥ ७ ॥
 </details>
-</div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/mantrAdi/AyuShya-ghRta-sUktam__yo_brahmA">
 <details open><summary>विश्वास-प्रस्तुतिः - ०८ वसून् रुद्रान् (यन्त्र-स्वरः)</summary>
 
 व᳓सून् रुद्रा᳓न् आदित्या᳓न् मरु᳓तो᳓ऽथ साध्या᳓न्  

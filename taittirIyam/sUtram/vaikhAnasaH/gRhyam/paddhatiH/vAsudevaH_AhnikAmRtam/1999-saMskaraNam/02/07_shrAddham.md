@@ -348,11 +348,11 @@ title = "०७ श्राद्धम्"
 
 इति तेषां करे पूर्वोक्त-यवोदकम् अर्घ्य-पात्रं नोद्धरेदित्युक्तत्वात् उद्धरिण्या गृहीत्वा दत्वा "प्राप्नोतु भवान्" प्र। "ॐ तथा प्राप्नुवानि"। प्राचीनावीति। गोत्रस्य........ शर्मणः श्राद्धे वसु-रुद्रादित्य-स्वरूप-पितृ-पितामह-प्रपितामहान् गन्धाद्यैर् अभ्यर्च्य। 
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०९(?:\s|$).*" url="/vedAH_Rk/shAkalam/khilam/2/06_shrI-sUktam_hiraNya-varNAm/01_drAviDapAThaH">
-<details open><summary>विश्वास-प्रस्तुतिः - ०९ गन्धद्वाराम्</summary>
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०९(?:\s|$).*" url="/vedAH_Rk/AshvalAyanI/shAkala-bhedaH/adhika-mantrAH/sarva-prastutiH/05/088_shrI-sUktam_hiraNya-varNAm">
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ ऋक् (1/11 व्यत्यस्त-स्वराः)</summary>
 
-गन्ध॑द्वा॒रां+++(स्वरः?)+++ दु॑राध॒र्षां नि॒त्यपु॑ष्टां करी॒षिणी॑म्।  
-ई॒श्वरीं॑ सर्व॑भूतानां॒ ताम् इ॒होप॑ह्वये॒ श्रिय॑म्॥
+गन्ध᳓-द्वारां दुराध᳓र्षां [[नित्य᳓-पुष्टां|नि᳓त्य-पुष्टां]] करीषि᳓णीम् ।  
+ईश्व᳓रीं स᳓र्व-भूतानां ता᳓म् इहो᳓प ह्वये श्रि᳓यम् ॥ ९ ॥
 </details>
 </div>
 

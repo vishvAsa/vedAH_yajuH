@@ -1001,15 +1001,99 @@ script: grantha
 
 ### श्रीसूक्तम्
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/khilam/2/06_shrI-sUktam_hiraNya-varNAm">
-<details><summary>मानसतरङ्गिणीकृत्-परिचयः</summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०[१-९]|१[०-५])(?:\s|$).*" url="/vedAH_Rk/AshvalAyanI/shAkala-bhedaH/adhika-mantrAH/sarva-prastutiH/05/088_shrI-sUktam_hiraNya-varNAm">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ ऋक्</summary>
 
-The celebrated shrI sUkta has spread widely beyond its original role in the vedic gR^ihya liturgy and prayoga-s of the vedic vidhAna-s. Its earliest occurrences are seen in the khila of the R^igveda and the bodhAyana and vaikhAnasa mantra pATha-s of the kR^iShNa yajur veda. It is also related to the ShaShThI sUkta of the mAnava gR^ihya sUtra. The tantric literature also mentions it—the most prominent mention is in the lakShmI tantra (LT 36.121-140 and LT 50.1-237). LT50.1-2367 gives a detailed account of the pA~ncharatric prayoga of the shrI sUkta in worshiping lakShmI. The lakShmI-ratna kosha is another text providing its deployment in the worship of shrI. In the kAdividyA stream of shrI-kula tradition a saMpuTikaraNa of the sUkta and the pa~nchadashI (and other bIja-s like mAya, shrI, kAma, vANI and tripurashekharAnta) is a favored mode of deployment. The shrI sUkta has even been retained by the bauddha nAstika-s and this tradition was until recently alive in Nepal and Bhutan.
+हि᳓रण्य-वर्णां ह᳓रिणीं सुवर्ण-रजत᳓-स्रजाम् ।  
+चन्द्रां᳓ हिरण्म᳓यीं लक्ष्मीं᳓  
+जा᳓तवेदो म᳓मा᳓ वह ॥ १ ॥
+</details>
 
-The pure vedic form of both the yajurvedic and R^igvedic traditions are no longer commonly practiced, especially in South India. Instead, what one has is a vulgate that is widely used in the drAviDa, Andhra and karnATa countries. It may be recited in a pseudo-yajurvedic form without following the rules of yajurvedic phonetics (e.g. hirANyavarNAM harinIM suvarNa … instead of the correct yajuSh form: hirANyavarNA{\m+} harinI{\m+} suvarNa … as is specified, for example, in the bodhAyana mantra pATha) or in a form typical of R^igvedic recitation.
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ ऋक्</summary>
 
-Original R^ivedic version is often termed the kAshmIra-pATha because it appears to have been retained in those regions.
+तां᳓ म आ᳓ वह जात-वेदो लक्ष्मी᳓म᳓नपगामिनीम् ।  
+य᳓स्यां हि᳓रण्यं विन्दे᳓यं गा᳓म᳓श्वं पु᳓रुषान् अह᳓म् ॥ २ ॥
+</details>
 
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ ऋक्</summary>
+
+अश्व-पूर्वां᳓ रथ-मध्यां᳓ हस्ति-नाद-प्रमोदि᳓नीम् ।  
+श्रि᳓यं देवी᳓म् उ᳓प ह्वये श्री᳓र् मा देवी᳓ जुषताम् ॥ ३ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ ऋक्</summary>
+
+कां᳓ सोस्मितां᳓ हि᳓रण्य-प्राकाराम् आर्द्रां᳓ ज्व᳓लन्तीं तृप्तां᳓ तर्प᳓यन्तीम् ।  
+पद्मे-स्थितां᳓ प᳓द्म-वर्णां ता᳓म् इहो᳓प ह्वये श्रि᳓यम् ॥ ४ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ ऋक् (1/18 व्यत्यस्त-स्वराः)</summary>
+
+चन्द्रां᳓ प्रभासां᳓ यश᳓सा ज्व᳓लन्तीं श्रि᳓यं लोके᳓ देव᳓-जुष्टाम् उदारा᳓म् ।  
+तां᳓ प᳓द्मनेमिं [[श᳓रणं|शरणं᳓]] प्र᳓ पद्ये᳓ ऽलक्ष्मीर्मे नश्यतां त्वां᳓ वृणोमि ॥ ५ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ ऋक् (1/20 व्यत्यस्त-स्वराः)</summary>
+
+आ᳓दित्य-वर्णे त᳓पसो᳓ ऽधि जातो᳓ व᳓नस्प᳓तिस् त᳓व वृक्षो᳓ ऽथ बिल्वः᳓ ।  
+त᳓स्य फ᳓लानि त᳓पसा᳓ नुदन्तु माया᳓न्तरा या᳓श्च [[बाह्या᳓|बा᳓ह्या]] अ᳓लक्ष्मीः ॥ ६ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ ऋक्</summary>
+
+उ᳓पैतु मां᳓ देव-सखः᳓ कीर्ति᳓श् च मणि᳓ना सह᳓ ।  
+प्रादु᳓र्-भूतो᳓ ऽस्मि [[रा᳓ष्ट्र्|रा᳓ष्ट्रे]] ऽस्मि᳓न् कीर्तिं᳓ वृद्धिं᳓ ददातु मे ॥ ७ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ ऋक्</summary>
+
+क्षुत्-पिपासा-मलां᳓ ज्येष्ठा᳓म् अ᳓लक्ष्मीं नाशयाम्य् अ᳓हम् ।  
+अ᳓भूतिम् अ᳓समृद्धिं च स᳓र्वां नि᳓र् णुद मे गृ᳓हात् ॥ ८ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ ऋक् (1/11 व्यत्यस्त-स्वराः)</summary>
+
+गन्ध᳓-द्वारां दुराध᳓र्षां [[नित्य᳓-पुष्टां|नि᳓त्य-पुष्टां]] करीषि᳓णीम् ।  
+ईश्व᳓रीं स᳓र्व-भूतानां ता᳓म् इहो᳓प ह्वये श्रि᳓यम् ॥ ९ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १० ऋक्</summary>
+
+म᳓नसः का᳓ममा᳓कूतिं वाचः᳓ सत्य᳓मशीमहि ।  
+पशूनां᳓ रूप᳓म् अ᳓न्नस्य म᳓यि श्रीः᳓ श्रयतां य᳓शः ॥ १० ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ११ ऋक् (1/13 व्यत्यस्त-स्वराः)</summary>
+
+कर्द᳓मेन प्रजा᳓ भूता᳓ म᳓यि सं᳓ भव [[कर्द᳓म᳓|कर्दम]] ।  
+श्रि᳓यं वासय मे गृहे᳓ मात᳓रं पद्ममालि᳓नीम् ॥ ११ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १२ ऋक् (1/15 व्यत्यस्त-स्वराः)</summary>
+
+आ᳓पः सृजन्तु स्नि᳓ग्धानि  
+चि᳓क्लीत व᳓स मे गृहे᳓ ।  
+नि᳓ च देवीं᳓ मात᳓रं श्रि᳓यं वासय मे [[कुले᳓|कु᳓ले]] ॥ १२ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १३ ऋक् (1/12 व्यत्यस्त-स्वराः)</summary>
+
+आर्द्रां᳓ पुष्करि᳓णीं यष्टिं᳓ सुव᳓र्णां हेम-मालि᳓नीम् ।  
+सूर्यां᳙ [[हिरण्म᳙यीं|हिरण्म᳓यीं]] लक्ष्मीं᳓  
+जा᳓तवेदो म᳓मा᳓ वह ॥ १३ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १४ ऋक् (1/12 व्यत्यस्त-स्वराः)</summary>
+
+आर्द्रां᳓ पुष्करि᳓णीं पुष्टां᳓ पिङ्गलां᳓ पद्म-मालि᳓नीम् ।  
+चन्द्रां᳓ हिरण्म᳓यीं लक्ष्मीं᳓  
+जा᳓तवेदो म᳓मा᳓ वह ॥ १४ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १५ ऋक्</summary>
+
+तां᳓ म आ᳓ वह जात-वेदो लक्ष्मी᳓म् अ᳓नप-गामिनीम् ।  
+य᳓स्यां हि᳓रण्यं प्र᳓भूतं गा᳓वो दास्यो᳓ ऽश्वान् विन्दे᳓यं पु᳓रुषान् अह᳓म् ॥ १५ ॥
 </details>
 </div>
 

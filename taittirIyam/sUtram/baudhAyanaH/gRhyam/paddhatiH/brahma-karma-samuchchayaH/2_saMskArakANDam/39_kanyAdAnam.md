@@ -165,11 +165,11 @@ title = "३९ कन्यादानम्"
 >
 > प्रजापतिः स्त्रियां यशः । मुष्कयोरदधात्सपम् । कामस्य तृप्तिमानन्दम् । तस्याग्ने भाजयेह मा । मोदः प्रमोदा आनन्दः । मुष्कयोर्निहितः सपः । सृत्वेव कामस्य तृप्याणि । दक्षिणानां प्रतिग्रहे । मनसश्चित्तमाकूतिम् । वाचस्सत्यमशीमहि । पशूनाँ रूपमन्नस्य ॥ 
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १०(?:\s|$).*" url="/vedAH_Rk/shAkalam/khilam/2/06_shrI-sUktam_hiraNya-varNAm/01_drAviDapAThaH">
-<details open><summary>विश्वास-प्रस्तुतिः - १० मनसः कामम्</summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - १०(?:\s|$).*" url="/vedAH_Rk/AshvalAyanI/shAkala-bhedaH/adhika-mantrAH/sarva-prastutiH/05/088_shrI-sUktam_hiraNya-varNAm">
+<details open><summary>विश्वास-प्रस्तुतिः - १० ऋक्</summary>
 
-मन॑सः॒ काम॒म् आकू॑तिं वा॒चः स॒त्यम् अ॑शीमहि।  
-प॒शू॒नां रूप॑म् अन्न॒स्य मयि॒ श्रीः श्र॑यतां॒ यशः॑॥
+म᳓नसः का᳓ममा᳓कूतिं वाचः᳓ सत्य᳓मशीमहि ।  
+पशूनां᳓ रूप᳓म् अ᳓न्नस्य म᳓यि श्रीः᳓ श्रयतां य᳓शः ॥ १० ॥
 </details>
 </div>
 
