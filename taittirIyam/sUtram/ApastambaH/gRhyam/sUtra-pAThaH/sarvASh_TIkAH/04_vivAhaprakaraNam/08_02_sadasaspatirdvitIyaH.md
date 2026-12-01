@@ -108,13 +108,13 @@ title = "०८ ०२ सदसस्पतिर्द्वितीयः"
 "चौलोपनयनं, चत्वारि वेदव्रतानि", (गौ. ध. ८-१५.) इति गौतमवचनाच् च ॥
 
 ## प्रयोगः
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/sudarshana-sUriH/adhyayana-vratAni">
-<details open><summary><h5>अध्ययन-व्रतानि ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="1" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/sudarshana-sUriH/adhyayana-vratAni">
+<details open><summary><h1>अध्ययन-व्रतानि ...{Loading}...</h1></summary>
 
 तथा विषयशुध्यर्थम् एव प्रयोग-भाष्यम् अल्प-भेदम् एव लिख्यते ।  
 आपस्तम्ब-दर्शनानुगतोपदेशेनाध्यायोपाकरणादीनां कर्मोच्यते ।
 
-###### अध्यायोपाकरणस्य
+## अध्यायोपाकरणस्य
 तत्र तावद् अध्यायोपाकरणस्य - 
 
 श्रावण्यां पौर्णमास्यां आचार्यश् शिष्यैस् सह कृत-प्राणायामो "ऽध्यायमुपाकरिष्य" इति सङ्कल्प्य महा-नद्यां विधिवत् स्नात्वा पवित्रपाणिः नव ऋषीन् तर्पयेत्– 
@@ -154,22 +154,22 @@ title = "०८ ०२ सदसस्पतिर्द्वितीयः"
 वेदस्यादितश् चतुरो ऽवरार्ध्यान् अनुवाकान् अधीयीरन् ।  
 अथ जयादि, परिषेचनान्ते ब्राह्मण-तर्पणम् ।
 
-###### उत्सर्गः
+## उत्सर्गः
 एवम् एवोत्सर्गो,  
 न ततोऽधिकं स्मृत्य्-अन्तरोपसंहारेणापि, किन्तु यथापस्तम्बीयं सूत्रम् ।  
 
 तथा नादितो वेदस्यानुवाकानाम् अध्ययनम् ।  
 जयादयस् तु भवन्ति ।
 
-###### सौम्ये विशेषः
+## सौम्ये विशेषः
 सौम्याद् ऋते काण्डोपाकरण-समापनयोश् च  
 न सूक्तोपहोम-देवतोपस्थान-जयादयः ।  
 सौम्यस्यैव सूक्त-जयादयः ।
 एवम् आपस्तम्ब-मत एवावस्थिताः  
 केचित् कुर्वते यथोक्तम् ॥
 
-###### प्राजापत्य-व्रतम्
-###### आरम्भः
+## प्राजापत्य-व्रतम्
+### आरम्भः
 अथ प्राजापत्ये व्रते  
 पूर्ववत् स्नात्वा  
 सोमाग्नि-विश्वेदेव-वर्जानां तर्पणम् ।  
@@ -182,7 +182,7 @@ title = "०८ ०२ सदसस्पतिर्द्वितीयः"
 "प्रजापते न त्वदेतान्यन्यः" ( तै. ब्रा. २-८-१-२.)  
 इति सूक्तेन प्रत्यृचं षडाहुतीः,  
 
-<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH" unfilled newLevelForH1="6" includeTitle="false">
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH" unfilled newLevelForH1="5" includeTitle="false">
 <details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 प्र᳓जापते न᳓ त्व᳓द् +++(विश्वा जातानि→)+++ एता᳓न्य् अन्यो᳓  
@@ -249,11 +249,11 @@ title = "०८ ०२ सदसस्पतिर्द्वितीयः"
 साँहितीभ्य इत्यादिभिर् एव,  
 "सदसस्पतिम्" इत्य् एतयैव सदसस्पतिं च ।
 
-<div class="js_include" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/mantrAdi/sAMhitI-yAjnikI-vAruNI-brahma-sadasaspatayaH.md" unfilled newLevelForH1="6" includeTitle="false">
+<div class="js_include" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/mantrAdi/sAMhitI-yAjnikI-vAruNI-brahma-sadasaspatayaH.md" unfilled newLevelForH1="5" includeTitle="false">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सांहि᳓तीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्यः स्वा᳓हा  
-(सांहि᳓तीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्य इद᳓न्, न᳓ म᳓म)  
+(सांहि᳓तीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्य इद᳓न् न᳓ म᳓म)  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -274,7 +274,7 @@ title = "०८ ०२ सदसस्पतिर्द्वितीयः"
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 याज्ञि᳓कीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्यः स्वा᳓हा  
-(याज्ञि᳓कीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्य इद᳓न्, न᳓ म᳓म)  
+(याज्ञि᳓कीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्य इद᳓न् न᳓ म᳓म)  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -295,7 +295,7 @@ title = "०८ ०२ सदसस्पतिर्द्वितीयः"
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वारु᳓णीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्यः स्वा᳓हा  
-(वारु᳓णीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्यः इद᳓न्, न᳓ म᳓म)   
+(वारु᳓णीभ्यो देव᳓ताभ्य उपनिष᳓द्भ्य इद᳓न् न᳓ म᳓म)   
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -316,7 +316,7 @@ title = "०८ ०२ सदसस्पतिर्द्वितीयः"
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्र᳓ह्मणे स्वयम्भु᳓वे स्वा᳓हा ।  
-(ब्र᳓ह्मणे स्वयम्भु᳓वे, इद᳓न्, न᳓ म᳓म)
+(ब्र᳓ह्मणे स्वयम्भु᳓व इद᳓न् न᳓ म᳓म)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -346,7 +346,7 @@ title = "०८ ०२ सदसस्पतिर्द्वितीयः"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(स᳓दसस्-प᳓तये इद᳓न्, न᳓ म᳓म॥)
+(स᳓दसस्-प᳓तय इद᳓न् न᳓ म᳓म॥)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -366,7 +366,7 @@ title = "०८ ०२ सदसस्पतिर्द्वितीयः"
 {वायो व्रतपते, आदित्य व्रतपते, व्रतानां व्रतपते} -  
 > काण्डऋषिभ्यः {प्राजापत्यं} व्रतं चरिष्यामि, तच् छकेयं, तन् मे राध्यताम्," (तै.आ. ४-४१-३.) 
 
-<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/07_pravargyAdi/84_agne_vratapate" unfilled newLevelForH1="6" includeTitle="false">
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/07_pravargyAdi/84_agne_vratapate" unfilled newLevelForH1="5" includeTitle="false">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ अग्ने व्रतपते!</summary>
 
 अ᳓ग्ने व्रतपते!
@@ -420,7 +420,7 @@ title = "०८ ०२ सदसस्पतिर्द्वितीयः"
 
 ततो जयादि, ब्राह्मण-तर्पणं च ।  
 
-###### समाप्तिः
+### समाप्तिः
 एवम् एव समापने प्रयोगः - संवत्सरे संवत्सरे पर्यवेते+++(=समाप्ते)+++ ।  
 तत्रोपस्थान-मन्त्रेषु "अचारिषम् अशकम् अराधीति" विशेषः ।
 
@@ -429,16 +429,16 @@ title = "०८ ०२ सदसस्पतिर्द्वितीयः"
 
 एवम् एवाग्नेये वाश्वदेवे च ।
 
-###### आग्नेयम्
+## आग्नेयम्
 अग्नये काण्डऋषये स्वाहा;  
 "अग्ने नय" (तै.ब्रा.२-८-३.) इति षडृचं सूक्तम्;  
 "अग्ने व्रतपते काण्ड-ऋषिभ्यः {आग्नेयं} व्रतं चरिष्यामि" इत्य् आग्नेये विशेषः ।
 
-###### वैश्वदेवम्
+## वैश्वदेवम्
 विश्वेभ्यो देवेभ्यः काण्डऋषिभ्यः स्वाहा ; "आ नो विश्वे अस्क्रागमन्तु" (तै. ब्रा.२-८-६-३.) इति षडृचं सूक्तम् ;
 "वैशवदेवं व्रतं चरिष्यामी"ति वैश्वदेवव्रते विशेषः ॥
 
-<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/6_sAvitrAdi-pashu-sUktAni/02_vaishvadevam" unfilled newLevelForH1="6" includeTitle="false">
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/6_sAvitrAdi-pashu-sUktAni/02_vaishvadevam" unfilled newLevelForH1="5" includeTitle="false">
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ आ नो</summary>
 
 आ᳓ नो वि᳓श्वे +++(अभि=)+++अ᳓स्क्रा **ऽऽगमन्तु** देवाः᳓ ।  
@@ -488,8 +488,8 @@ title = "०८ ०२ सदसस्पतिर्द्वितीयः"
 </details>
 </div>
 
-###### सौम्यम् - शुक्रियम्
-###### उपाकर्म
+## सौम्यम् - शुक्रियम्
+### उपाकर्म
 सोमस्य काण्डोपाकरण-समापने शुक्रिय-कल्पोक्ते ।
 अत्राप्युक्तं यत्तदुच्यते– पूर्ववद् उपाकृत्याग्नेर् उपसमाधानाद्य्-अग्निमुखान्ते, "सोमाय काण्डऋषये स्वाहा" ।  
 "सोमो धेनुम्" (तै.ब्रा.३-९-३-१.) इति षडृचं सूक्तम् ।
@@ -515,7 +515,7 @@ title = "०८ ०२ सदसस्पतिर्द्वितीयः"
 
 अथास्य स्वाध्यायविधिः शुक्रिय-कल्प एवोक्तः ।
 
-###### समाप्तिः
+### समाप्तिः
 एवं समापने ।  
 विशेषस्तु "द्यौस् समिद् आदित्य व्रतपते" (TA.4.41.2,4) इत्याद्य्-आवृत्ताः समिदाधानोपस्थान-मन्त्राः ।
 उत्तमेनानुवाकेन शान्तिं कृत्वा गुरवे वरं दत्वा केशश्मश्रु वापयित्वा ब्राह्मणभोजनम् ।
