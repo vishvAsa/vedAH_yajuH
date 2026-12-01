@@ -480,12 +480,13 @@ Von den zugleich erzeugten [Jahreszeiten] nennen sie die siebente [den Schaltmon
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक् (3/11 व्यत्यस्त-स्वराः)</summary>
-
-को᳓ नु᳓ मर्या अ᳓मिथितः ।  
-स᳓खा स᳓खायमब्रवीत् ।  
-[[ज᳓हाको|जहा᳓ को᳓]]+++(भास्कर-सायणौ "जहाकः")+++ अस्म᳓दीषते ।
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/08/045/37_ko_nu.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+को᳓ नु᳓ मर्या अ᳓मिथितः  
+स᳓खा स᳓खायम् अब्रवीत्  
+जहा᳓ को᳓ अस्म᳓द् ईषते
 </details>
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/045/37_ko_nu.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -789,13 +790,14 @@ Wer, o ihr Männer, sagte je als Freund vom Freunde ungereizt: Verschmähend lä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक् (1/20 व्यत्यस्त-स्वराः)</summary>
-
-य᳓स्तित्या᳓ज सखिवि᳓दँ स᳓खायम् ।  
-न᳓ त᳓स्य वाच्य᳓पि भागो᳓ अस्ति ।  
-य᳓दीँ शृणो᳓त्यल᳓कँ शृणोति । [8]  
-[[न᳓ हि᳓|नहि᳓]] प्रवे᳓द सुकृत᳓स्य प᳓न्थामि᳓ति ।
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/071/06_yastityAja_sachividaM.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+य᳓स् तित्या᳓ज सचिवि᳓दं स᳓खायं  
+न᳓ त᳓स्य वाचि᳓ अ᳓पि भागो᳓ अस्ति  
+य᳓द् ईं शृणो᳓ति अ᳓लकं शृणोति  
+नहि᳓ प्रवे᳓द सुकृत᳓स्य प᳓न्थाम्
 </details>
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/071/06_yastityAja_sachividaM.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
