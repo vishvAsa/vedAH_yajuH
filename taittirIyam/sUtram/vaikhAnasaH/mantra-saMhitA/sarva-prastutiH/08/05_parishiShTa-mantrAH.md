@@ -18,6 +18,12 @@ title = "०५ परिशिष्टमन्त्राः"
 तन्नो॑ विष्णु॑ग्ं प्रचो॒दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+नारायणाय विद्महे वासुदेवाय धीमहि  
+तन्नो विस्णुः प्रचोदयात्
+</details>
+
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/03_nArAyaNAya_vidmahe.md">
 <details><summary>त्रिभुवनः</summary>
 
@@ -72,6 +78,12 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 तन्नो॑लक्ष्मीग्ं प्रचो॒दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+महादेव्यै च विद्महे विष्णुपत्न्यै च धीमहि  
+तन्नो लक्ष्मीः प्रचोदयात्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 2/12 व्यत्यस्त-स्वराः)</summary>
 
 - महादेव्यै᳓ (समासस्य पा॰ ६.१.२२३)
@@ -103,6 +115,15 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 
 ध॒नु॒र्ध॒रायै॑ वि॒द्महे॑ सर्व सि॒द्ध्यैच॑ धीमहि ।  
 तन्नो॑धरा प्रचो॒दया॑त् ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+धनुर्धरायै विद्महे सर्वसिद्ध्यै च धीमहि  
+तन्नो धरा प्रचोदयात्
+
+- *Resnick n.940:* Text: thanur-
+- *Resnick n.941:* cf. VMP 6.10.6
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
@@ -138,6 +159,14 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 तन्नो॑नीळाग्रं प्रचो॒दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+श्रीभूसख्यै च विद्महे विष्णुपत्न्यै च धीमहि  
+तन्नो नीलाः प्रचोदयात्
+
+- *Resnick n.942:* Text: nīḷāḥ
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 3/12 व्यत्यस्त-स्वराः)</summary>
 
 - श्रीभूसख्यै᳙च (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
@@ -169,6 +198,12 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 
 लोका॒ध्य॒क्षाय॑ वि॒द्महे॑ धराध्य॒क्षाय॑ धीमहि ।  
 तन्नः॑कूर्मग्ं प्रचो॒दया॑त् ॥ १९०॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+लोकाध्यक्षाय विद्महे धराध्यक्षाय धीमहि  
+तन्नः कूर्मः प्रचोदयात्
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 1/12 व्यत्यस्त-स्वराः)</summary>
@@ -204,6 +239,12 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 तन्न॑ᳵक्रोडᳶ प्रचो॒दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+भूवराहाय विद्महे हिरण्यगर्भाय धीमहि  
+तन्नः क्रोडः प्रचोदयात्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 1/10 व्यत्यस्त-स्वराः)</summary>
 
 - भू᳓वराहा᳓य → **भू᳓वराहाय** (अनेकोदात्त-दोषः पा॰ ६.१.१५८)
@@ -233,6 +274,12 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 
 व॒ज्र॒नखाय॑ वि॒द्महे॑ तीक्ष्ण द॒ग्ं॒ष्ट्राय॑ धी॒महि ।  
 तन्नो॑नारसिंहः प्रचो॒दया॑त् ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+वज्रनखाय विद्महे तीक्ष्णदँष्ट्राय धीमहि  
+तन्नो नारसिँहः प्रचोदयात्
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 3/11 व्यत्यस्त-स्वराः)</summary>
@@ -265,6 +312,12 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 
 वा॒गीश्व राय॑ वि॒द्महे॑ हयग्री॒वाय॑ धीमहि ।  
 तन्नो॑हंसग्ं प्रचो॒द॑ या॑त् ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+वाग्ईश्वराय विद्महे हयग्रीवाय धीमहि  
+तन्नो हँसः प्रचोदयात्
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 1/13 व्यत्यस्त-स्वराः)</summary>
@@ -301,6 +354,12 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 तन्नो॑ हयग्रीवः॒ प्रचो॒दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+वेदान्तांगाय विद्महे हयग्रीवाय धीमहि  
+तन्नो हयग्रीवः प्रचोदयात्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 2/11 व्यत्यस्त-स्वराः)</summary>
 
 - वेदान्ताम् → **वेदा᳓न्ताम्** (*MW*, *SB-M*-0/5, *SB-K*-0/5)
@@ -331,6 +390,12 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 
 हं॒स॒हं॒साय॑ वि॒द्महे॑ प॒रमहं॒ सा॑य धी॒महि ।  
 तन्नो॑हंसᳶ प्रचो॒दया॑त् ॥ १९१॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+हंसहंसाय विद्महे परमहंषाय धीमहि  
+तन्नो हंसः प्रचोदयात्
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 5/14 व्यत्यस्त-स्वराः)</summary>
@@ -368,6 +433,14 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 तन्नो॑रामः प्रचो॒दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+दाशरथाय विद्महे सीतावल्लभाय धीमहि  
+तन्नो रामः प्रचोदयात्
+
+- *Resnick n.943:* Text: dāśaradhāya
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
 - दाशरथा᳓य (फिषोऽन्त उदात्तः फि॰ १.१)
@@ -395,6 +468,12 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 <details><summary>मूलम् - १९४५</summary>
 
 ध॒नु॒र्धराय॑ वि॒द्महे॑ रामभ॒द्राय॑ धीमहि तन्नो॑रामः प्रचो॒ दया॑त् ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+धनुर्धराय विद्महे रामभद्राय धीमहि  
+तन्नो रामः प्रचोदयात्
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/10 व्यत्यस्त-स्वराः)</summary>
@@ -426,6 +505,12 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 
 सु॒द॒र्श॒नाय॑ वि॒द्महे॑ हेतिरा॒जाय॑ धीमहि ।  
 तन्न॑ श्चक्रᳶ प्रचो॒दया॑त् ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+सुदर्शनाय विद्महे हेतिराजाय धीमहि  
+तन्नश्चक्रः प्रचोदयात्
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/11 व्यत्यस्त-स्वराः)</summary>
@@ -460,6 +545,12 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 तन्न॑श्चक्रः प्रचो॒दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+ज्वालाचक्राय विद्महे महाचक्राय धीमहि  
+तन्नश्चक्रः प्रचोदयात्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
 
 - ज्वाला (*MS*-1)
@@ -490,6 +581,12 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 
 दा॒मो॒द॒राय॑ वि॒द्महे वा॑सुदे॒वाय॑ धीमहि ।  
 तन्नः॑कृष्णः प्रचो॒दया॑त् ॥ १९३॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+दामोदराय विद्महे वासुदेवाय धीमहि  
+तन्नः कृष्णः प्रचोदयात्
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/10 व्यत्यस्त-स्वराः)</summary>
@@ -560,6 +657,12 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 तन्नो॑गरुडᳶ प्रचो॒द यात् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+तत्पुरुषाय विद्महे सुपर्णपक्षाय धीमहि  
+तन्नो गरुडः प्रचोदयात्
+</details>
+
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_05/11_tat_puruShAya.md">
 <details><summary>त्रिभुवनः</summary>
 
@@ -615,6 +718,12 @@ May we know and meditate the form of the person, having golden feathers; may tha
 तन्न॑ श्शान्तᳶ प्रचो॒दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+विष्वक्सेनाय विद्महे वेत्रहस्ताय धीमहि  
+तन्नश्शान्तः प्रचोदयात्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 1/10 व्यत्यस्त-स्वराः)</summary>
 
 - विष्वक्सेना᳓य (क्तः, प्रत्ययस्वरः पा॰ ३.१.३)
@@ -644,6 +753,12 @@ May we know and meditate the form of the person, having golden feathers; may tha
 
 वे॒दा॒त्म॒नाय॑ वि॒द्महे॑ हिरण्यग॒र्भाय॑ धीमहि ।  
 तन्नो॑ब्रह्म प्रचो॒दया॑त् ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+वेदात्मनाय विद्महे हिरण्यगर्भाय धीमहि  
+तन्नो ब्रह्म प्रचोदयात्
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
@@ -676,6 +791,87 @@ May we know and meditate the form of the person, having golden feathers; may tha
 तत्पुरु॑षाय वि॒द्महे॑ महादे॒वाय॑ धीमहि ।  
 तन्नो॑रुद्रः प्रचो॒दया॑त् ।
 </details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+तत्पुरुषाय विद्महे महादेवाय धीमहि  
+तन्नो रुद्रः प्रचोदयात्
+</details>
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/maitrAyaNIyam/saMhitA/Rk/sarvASh_TIkAH/2/09/01/03_tat_puruShAya_vidmahe.md">
+<details><summary>Gemini 3.8 Flash</summary>
+
+We know that Puruṣa; we meditate upon Mahādeva;  
+may that Rudra impel us.
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+त᳓त् पु᳓रुषाय विद्महे महादेवा᳓य धीमहि  
+त᳓न् नो रुद्रः᳓ प्रचोद᳓यात्
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
+
+तत्पुरु॑षाय  वि॒द्महे॑  
+महादे॒वाय॑ धीमहि ।  
+तन्नो॑ रुद्रः प्रचो॒दया॑त् ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-612/2709, *TK*-43/363, *AV*-391/3165, *SB-M*-6428/20457, *SB-K*-6056/20018, *VS-M*-111/768, *VS-K*-78/624, *KS*-156/1225)
+- पु᳓रुषाय (*TS*-1/92, *RV*-0/14, *TB*-0/62, *TK*-0/3, *AV*-2/106, *SB-M*-2/496, *SB-K*-1/498, *VS-M*-1/24, *VS-K*-1/17, *KS*-2/30)
+- वित् (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TB*-2, *KS*-1)
+- महे (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-1, *RV*-1, *KS*-1)
+- महा-देवा᳓य (*TS*-0/1, *AV*-0/7, *SB-M*-1, *SB-K*-1, *VS-M*-0/2, *VS-K*-0/2, *KS*-1)
+- धीमहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-6, *RV*-23, *TB*-1, *TK*-1, *AV*-4, *SB-M*-3, *SB-K*-3, *VS-M*-7, *VS-K*-6, *KS*-4)
+- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-612/2709, *TK*-43/363, *AV*-391/3165, *SB-M*-6428/20457, *SB-K*-6056/20018, *VS-M*-111/768, *VS-K*-78/624, *KS*-156/1225)
+- नः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-587, *RV*-2404, *TB*-203, *TK*-14, *AV*-1014, *SB-M*-517, *SB-K*-533, *VS-M*-428, *VS-K*-348, *KS*-252)
+- रुद्रः᳓ (*TS*-46/162, *RV*-14/99, *TB*-23/78, *TK*-2, *AV*-12/44, *SB-M*-31/110, *SB-K*-37/118, *VS-M*-6/53, *VS-K*-7/59, *KS*-12/54)
+- प्र (तिङि चोदात्तवति पा॰ ८.१.७१, *TS*-5, *TB*-67, *TK*-6, *AV*-2, *SB-M*-335, *SB-K*-369, *VS-M*-5, *VS-K*-5, *KS*-40)
+- चोद᳓यात् (*RV*-0/4, *AV*-0/1, *SB-M*-2, *SB-K*-2, *KS*-1)
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम् - 4/10 व्यत्यस्त-स्वराः)</summary>
+
+- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-135/1327, *TK*-6/135, *AV*-391/3165, *SB-M*-6429/20457, *SB-K*-6056/20018, *VS-M*-94/468, *VS-K*-2/395, *KS*-156/1225, *MS*-1125/5550; चतुर्थ्या लुक् पा॰ ७.१.३९, 'तदिति चतुर्थ्या लुक् । तस्मै प्रसिद्धैश्वर्याय' इति भास्करः, *MS*-229/4172 २.९.१ त᳓त्)
+- पु᳓रुषाय (*TS*-1/92, *RV*-0/14, *TB*-0/40, *AV*-2/106, *SB-M*-2/496, *SB-K*-0/467, *VS-M*-1/22, *VS-K*-1/13, *MS*-4/124 २.९.१ पु᳓रुषाय)
+- विद्म᳓हे → **विद्महे** (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- महा-देवा᳓य (*TS*-0/1, *AV*-0/7, *SB-M*-1, *SB-K*-1, *VS-K*-0/2, *KS*-1, *MS*-1/3, कर्मधारयः समासस्य पा॰ ६.१.२२३; *MS*-1/3 २.९.१ महादेवा᳓य)
+- धीमहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-6, *RV*-23, *SB-K*-3, *VS-K*-5, *KS*-4, *MS*-16)
+- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-135/1327, *TK*-6/135, *AV*-391/3165, *SB-M*-6429/20457, *SB-K*-6056/20018, *VS-M*-94/468, *VS-K*-2/395, *KS*-156/1225, *MS*-1125/5550)
+- नः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-587, *RV*-2404, *AV*-1014, *SB-K*-533, *VS-K*-111, *KS*-252, *MS*-616)
+- रुद्रः → **रुद्रः᳓** (*TS*-46/162, *RV*-14/99, *TB*-11/42, *AV*-12/44, *SB-M*-31/110, *SB-K*-37/118, *VS-M*-1/20, *VS-K*-5/35, *KS*-12/54, *MS*-45/168)
+- प्र → **प्र᳓** (*TS*-780, *RV*-1193, *TB*-63, *SB-K*-1602, *VS-K*-60, *KS*-205, *MS*-829)
+- चोद᳓यात् → **चोदयात्** (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
+<details><summary>त्रिभुवनः</summary>
+
+May we know and meditate the form of the person, the great god (Mahadeva); may that Rudra impel us.
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+तदिति चतुर्थ्या लुक् । तस्मै प्रसिद्धैश्वर्याय । नतापतयानेत्येके(?) । क्विप् । अनुनासिकलोपे तुगागमः ॥
+</details>
+
+<details><summary>सायण-टीका (आरण्यकी)</summary>
+
+तमागमप्रसिद्धं पुरुषाकारं महादेवं जानीमो ध्यायाम च। तत्तस्मिन्ध्यानेऽ- स्मान्‍रुद्रः प्ररेयतु।
+</details>
+
+<details><summary>त्रिभुवनः - अनुवाक ४६</summary>
+
+May we know and meditate the form of Purusa, Mahadeva; may that Rudra impell us.
+</details>
+
+<details><summary>भट्टभास्कर-टीका - अनुवाक ४६</summary>
+
+तत्पुरुषायेति व्याख्यातं 'अम्भस्यपारे' इत्यत्र । अत्रापि पुरुषेश्वर रुद्रव्यापको देवांशः कश्चित्प्रतिपाद्यः । आद्यं पदद्वयं तस्य नाम ॥
+</details>
+</div>
 </details>
 
 ## २० तत्पुरुषाय विद्महे वक्रतुंडायधीमहि
@@ -692,6 +888,14 @@ May we know and meditate the form of the person, having golden feathers; may tha
 
 तत्पुरु॑षाय विद्महे॑ वक्रतुं॒डाय॑धीमहि ।  
 तंनो॑दन्तिः प्रचो॒दया॑त् ॥ १९४॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+तत्पुरुषाय विद्महे वक्रतुण्डाय धीमहि  
+तं नो दन्तिः प्रचोदयात्
+
+- *Resnick n.944:* MahānU (US): dantī; TA, MahānU (SV): dantiḥ
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_05/09_tatpuruShAya_vidmahe.md">
@@ -749,6 +953,14 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 तन्नः॑षण्मुखः प्रचो॒ दया॑त् ॥
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+तत्पुरुषाय विद्महे महासेनाय धीमहि  
+तन्नष्षण्मुखः प्रचोदयात्
+
+- *Resnick n.945:* MahānU (US): ṣaṣṭaḥ (SV): ṣaṇ-mukhaḥ
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
 
 - त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-590/2574, *TK*-43/357, *AV*-391/3166, *SB-M*-6436/20476, *SB-K*-6143/20296, *VS-M*-119/778, *VS-K*-88/628, *KS*-124/1001, *MS*-1095/5316)
@@ -779,6 +991,15 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 
 भा॒स्कराय॑ वि॒द्महे॑ महद्युतिक॒ राय॑ धीमहि ।  
 तन्नो॑ आदित्यᳶ प्रचो॒दया॑त् ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+भास्कराय विद्महे महद्द्युतिकराय धीमहि  
+तन्नो आदित्यः प्रचोदयात्
+
+- *Resnick n.946:* VMP: maha-dyuti-karāya; MahānU (SV): mahad-dyuti-karāya; (US): divākarāya
+- *Resnick n.947:* MahānU (US): sūryaḥ
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 3/14 व्यत्यस्त-स्वराः)</summary>
@@ -816,6 +1037,14 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 त॑न्नोअग्निᳶ प्रचो॒दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+वैश्वानराय विद्महे लालीलाय धीमहे  
+तं नो अग्निः प्रचोदयात्
+
+- *Resnick n.948:* MahānU (US): lālelāya
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 1/8 व्यत्यस्त-स्वराः)</summary>
 
 - वै᳓श्वानरा᳓य → **वैश्वानरा᳓य** (अनेकोदात्त-दोषः पा॰ ६.१.१५८, *TS*-7/104, *RV*-6/42, *TB*-0/20, *TK*-0/3, *AV*-1/31, *SB-M*-8/147, *SB-K*-8/140, *VS-M*-14/36, *VS-K*-11/33, *KS*-5/16, *MS*-26/107)
@@ -843,6 +1072,15 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 
 का॒त्या॒य॒नाय॑ वि॒द्महे॑ कन्यकुमा॒रि धीम॑हि ।  
 तन्नो॑दुर्गिᳶप्रचो॒दयात् ॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+कात्यायनाय विद्महे कन्यकुमारि धीमहि  
+तन्नो दुर्गिः प्रचोदयात्
+
+- *Resnick n.949:* MahānU (US): kātyāyanyai; (SV): kātyāyānāya
+- *Resnick n.950:* MahānU (US): kanyā-kumāryai
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/01_kAtyAyanAya_vidmahe.md">
@@ -897,6 +1135,12 @@ May we know and meditate the form of Katyayana, Kanyakumari; may that Durgi impe
 
 तथ्स॑वितु॒र्वरेण्यं॑ भ॒र्गोदेव॑स्य॒ धी॑महि ।  
 धियो॒योनः॑ प्रचो॒दया॑त् ॥ १९५॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि  
+धियो यो नः प्रचोदयात्
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/062/10_tatsaviturvareNyaM_bhargo.md">
@@ -1773,7 +2017,7 @@ Might we make our own that desirable effulgence of god Savitar, who will rouse f
 </details>
 
 <div class="js_include" includetitle="true" newlevelforh1="5" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/03/062/10-12.md">
-<details><summary><h2>10-12 ...{Loading}...</h2></summary>
+<details><summary><h5>10-12 ...{Loading}...</h5></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -2052,6 +2296,12 @@ The structure and the emanations of the Sāvitrī as per the Atharvan tradition
 तंनो॑हनुमत्प्रचो॒दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+शब्दराशाय विद्महे वायुपुत्राय धीमहि  
+तं नो हनुमत्प्रचोदयात्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 2/12 व्यत्यस्त-स्वराः)</summary>
 
 - शब्द (*SB-M*-8, *SB-K*-8)
@@ -2083,6 +2333,12 @@ The structure and the emanations of the Sāvitrī as per the Atharvan tradition
 
 तत्पुरु॑ षाय॑ वि॒द्महे॑ चक्रतु॒ण्डाय॑ धीमहि ।  
 तन्नो॑नन्दिᳶ प्रचो॒दया॑त् ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+तत्पुरुषाय विद्महे चक्रतुण्डाय धीमहि  
+तं नो नन्दिः प्रचोदयात्
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_05/09_tatpuruShAya_vidmahe.md">
@@ -2140,6 +2396,12 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 तन्न॑श्शङ्खᳶ प्र॒चो॒दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+वार्धिजाताय विद्महे महाशङ्खाय धीमहि  
+तन्नश्शङ्खः प्रचोदयात्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
 
 - वा᳓र्धि (तद्धितः ञित्/नित् आद्युदात्तम् पा॰ ६.१.१९७)
@@ -2170,6 +2432,12 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 
 ओ॒जो॒ब॒लाय॑ वि॒द्महे॑ अत्यु॒च्छ्रयाय॑ धीमहि ।  
 तन्नो॑ध्वजः प्रचो॒ दया॑त् ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+ओजोबलाय विद्महे अत्युच्छ्रयाय धीमहि  
+तं नो ध्वजः प्रचोदयात्
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/12 व्यत्यस्त-स्वराः)</summary>
@@ -2205,6 +2473,12 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 तन्न॑श्श्री भूतᳶ प्रचो॒दया॑त् ॥ १९६॥
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+महाभूताय विद्महे विष्णुभक्ताय धीमहि  
+तन्नश्श्रीभूतः प्रचोदयात्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 2/11 व्यत्यस्त-स्वराः)</summary>
 
 - महाभूता᳓य (क्तः, प्रत्ययस्वरः पा॰ ३.१.३)
@@ -2237,6 +2511,12 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 तन्नश्शक्रᳶ प्रचो॒दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+देवराजाय विद्महे वज्रहस्ताय धीमहि  
+तन्नश्शक्रः प्रचोदयात्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 2/10 व्यत्यस्त-स्वराः)</summary>
 
 - देव-राजा᳓य (*TB*-0/1, *MS*-0/2)
@@ -2266,6 +2546,12 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 
 रु॒द्र॒ने॒त्राय॑ वि॒द्महे॑ शक्तिह॒स्ता य॑ धीमहि ।  
 तन्नो॑वह्निः प्रचो॒दया॑त् ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+रुदनेत्राय विद्महे शक्तिहस्ताय धीमहि  
+तन्नो वह्निः प्रचोदयात्
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/12 व्यत्यस्त-स्वराः)</summary>
@@ -2301,6 +2587,12 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 तन्नो॑यमः प्रचो॒दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+वैवस्वताय विद्महे दण्डहस्ताय धीमहि  
+तन्नो यमः प्रचोदयात्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
 - वैवस्वता᳓य (*RV*-0/5, *TB*-0/1, *AV*-0/5, *SB-M*-0/2, *SB-K*-0/2, *MS*-0/2)
@@ -2332,6 +2624,12 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 तन्नो॑निर् ऋतिᳶ प्रचो॒दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+निशाचराय विद्महे खड्गहस्ताय धीमहि  
+तन्नो निरृतिः प्रचोदयात्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>
 
 - निशाचरा᳓य (समासस्य पा॰ ६.१.२२३)
@@ -2360,6 +2658,12 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 <details><summary>मूलम् - १९४५</summary>
 
 सु॒धी॒ श्वरा॒य॑ वि॒द्महे॑ पाशह॒स्ताय॑ धीमहि तन्नो॑वरुणः प्रचो॒दया॑त् ॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+सुधीश्वराय विद्महे पाशहस्ताय धीमहि  
+तन्नो वरुणः प्रचोदयात्
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/12 व्यत्यस्त-स्वराः)</summary>
@@ -2395,6 +2699,12 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 तन्नो॑ वायुः प्रचो॒ दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+जगत्प्राणाय विद्महे यष्टिहस्ताय धीमहि  
+तन्नो वायुः प्रचोदयात्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 1/12 व्यत्यस्त-स्वराः)</summary>
 
 - ज᳓गत् (*TS*-6/16, *RV*-16/40, *TB*-1/3, *TK*-0/1, *AV*-7/20, *SB-M*-6/9, *SB-K*-5/12, *VS-M*-7/14, *VS-K*-5/15, *KS*-1/3, *MS*-5/18)
@@ -2428,6 +2738,12 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 तन्न॑ स्सोमᳶ प्रचो॒दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+राजराजाय विद्महे धनाध्यक्ष्याय धीमहि  
+तन्नस्सोमः प्रचोदयात्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 1/10 व्यत्यस्त-स्वराः)</summary>
 
 - राजराजा᳓य (फिषोऽन्त उदात्तः फि॰ १.१)
@@ -2459,6 +2775,12 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 तन्न॑ᳵ कुबेरः प्रचो॒दया॑त् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+रुदसखाय विद्महे वैश्रवणाय धीमहि  
+तन्नः कुबेरः प्रचोदयात्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 1/10 व्यत्यस्त-स्वराः)</summary>
 
 - रुद्रसखा᳓य (फिषोऽन्त उदात्तः फि॰ १.१)
@@ -2488,6 +2810,14 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 
 य॒क्षे॒श्वराय॑ वि॒द्महे॑ गदाह॒स्ताय॑ धीम हि तन्नो॑यक्षᳶ प्रचो॒दया॑त् ।  
 १९७ ॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+यक्षेश्वराय विद्महे गदाहस्ताय धीमहि  
+तन्नो यक्षः प्रचोदयात्
+
+- *Resnick n.951:* mahā-devāya vidmahe śūla-hastāya dhīmahi tan naś śivaḥ pracodayāt
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/11 व्यत्यस्त-स्वराः)</summary>
@@ -2572,6 +2902,13 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 ॐशान्ति॒ श्शान्ति॒ श्शान्तिः॑ ॥ १९८॥
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+**8.1.198.1** नमो ब्रह्मणे नमो अस्त्वग्नये नमः पृथिव्यै नम ओषधीभ्यः  
+नमो वाचे नमो वाचस्पतये नमो विष्णवे बृहते करोमि  
+**8.1.198.2** ओं शान्तिश्शान्तिश्शान्तिः
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 3/21 व्यत्यस्त-स्वराः)</summary>
 
 - न᳓मः (*TS*-291/315, *RV*-49/182, *TB*-45/47, *TK*-3, *AV*-230/248, *SB-M*-102/105, *SB-K*-100/102, *VS-M*-235/244, *VS-K*-146/167, *KS*-262/263, *MS*-237/249)
@@ -2637,6 +2974,19 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 
 तच्छं॒यो रावृ॑णीमहे । गा॒तुं य॒ज्ञाय॑ । गा॒तुं य॒ज्ञप॑तये ।
 </details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+तच्छं योर् आ वृणीमहे गातुं यज्ञाय गातुं यज्ञपतये दैवी स्वस्तिरस्तु नः स्वस्तिर्मानुषेभ्यः  
+ऊर्ध्वं जिगातु भेषजम्, शं नो अस्तु द्विपदे शं चतुस्पदे, ओं शान्तिश्शान्तिश्शान्तिः
+
+- *Resnick n.952:* RVKh: chaṃyyor
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+त᳓त् । शम्-योः᳓ । आ᳓-वृणीमहे । गातु᳓म् । यज्ञा᳓य । गातु᳓म् । यज्ञ᳓-पतये ।
+</details>
 </details>
 
 ## ४४ दैवी स्वस्तिरस्तुनः स्वस्तिमानुषेभ्यः
@@ -2655,6 +3005,11 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 
 दैवी॑ स्व॒स्तिर॑स्तुनः ।  
 स्व॒स्तिमानुषे॑भ्यः ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+दै᳓वी । स्वस्तिः᳓ । अस्तु । नः । स्वस्तिः᳓ । मा᳓नुषेभ्यः ।
 </details>
 </details>
 
@@ -2700,6 +3055,12 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 <details><summary>मूलम् - १९४५</summary>
 
 नमो॑वा॒चे याचो॑दि॒ता याचानू॑दिता॒ तस्यै॑वा॒चे नमो॒ नमो॑वा॒चे नमो॑वा॒चस्पत॑ये॒ नम॒ऋषि॑भ्यो म॒न्त्र॒कृद्भ्यो॒ मन्त्र॑ पतिभ्यो॒ मामामृष॑यो मन्त्र॒कृतो॑ मन्त्र॒पत॑यः॒ परा॑दु॒र्मा ह मृषी॑न्मन्त्र॒कृतो॑ मन्त्र॒पती॒ स्परा॑दां वैश्वदे॒वीं वाच॑मुद्या सग्ं शि॒वामद॑स्तां॒ जुष्टां॑ दे॒वेभ्य॒ श्शर्म॑मे॒द्या श्शर्म॑पृथिवी॒ शर्म॒ विश्व॑ मि॒दंजग॑त् ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+नमो वाचे या चोदिता या चानूदिता तस्यै वाचे नमो नमो वाचे नमो वाचस्पतये नम ऋषिभ्यो मन्त्रकृद्भ्यो मन्त्रपतिभ्यो मा मामृषयो मन्त्रकृतो मन्त्रपतयः परादुर्माहमृषीन्मन्त्रकृतो मन्त्रपतीस्परादां वैश्वदेवीं वाचमुद्यासँ शिवामदस्तां जुष्टां देवेभ्यश्शर्म मे द्यौश्शर्म पृथिवी शर्म विश्वमिदं जगत्  
+शर्म चन्द्रश्च सूर्यश्च शर्म ब्रह्मप्रजापती
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 4/50 व्यत्यस्त-स्वराः)</summary>
@@ -2796,6 +3157,11 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 <details><summary>मूलम् - १९४५</summary>
 
 भू॒तंव॑दिष्ये॒ भुव॑नंवदिष्ये॒ तेजो॑वदिष्ये॒यशो॑वदिष्ये॒ तपो॑वदिष्ये॒ ब्रह्म॑वदिष्ये॒ स॒त्यंव॑दिष्ये॒ तस्मा॑अ॒हमि॒द मु॑पस्तर॑ण॒ मुप॑स्तृण उप॒स्तर॑णंमे प्र॒जायै॑ पशू॒नांभू॑यादुप॒स्त॒र॑ण म॒हंप्र॒ जायै॑ पशू॒नां भू॑यासं॒ प्राणा॑पानौ मृ॒त्योर्मा॑पातं॒ प्राणा॑ पानौ॒ मामा॑हासिष्टं॒ मधु॑मनिष्ये॒ मधु॑जनिष्ये॒ मधु॑वक्ष्या॒मि मधु॑वदिष्यामि॒ मधु॑मतीं दे॒वेभ्यो॒ वाच॑मुद्यासग्ं शुश्रू॒ षेण्यां॑ मनु॒ष्ये॑भ्य॒ स्तंमा॑दे॒वा अ॑वन्तु शो॒भायै॑ पि॒तरोऽनु॑ मदन्तु॒ ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+भूतं वदिष्ये भुवनं वदिष्ये तेजो वदिष्ये यशो वदिश्ये तपो वदिष्ये ब्रह्म वदिष्ये सत्यं वदिष्ये तस्मा अहमिदमुपस्तरणमुपस्तृण उपस्तरणं मे प्रजायै पशूनां भूयादुपस्तरणमहं प्रजायै पशूनां भूयासं प्राणापानौ मृत्योर्मा पातं प्राणापानौ मा मा हासिष्टं मधु मनिष्ये मधु जनिष्ये मधु वक्ष्यामि मधु वदिष्यामि मधुमतीं देवेभ्यो वाचमुद्यासँ शुश्रूषेण्यां मनुष्येभ्यस्तं मा देवा अवन्तु शोभायै पितरो इनु मदन्तु ओं शान्तिश्शान्तिश्शान्तिः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 4/62 व्यत्यस्त-स्वराः)</summary>
@@ -2902,6 +3268,12 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 <details><summary>मूलम् - १९४५</summary>
 
 शंनो॑मित्रश्शं वरु॑णः । शंनो॑भव त्वर्य॒मा । शंन॒इन्द्र॒ बृह॒स्पतिः॑ । शंनो॒विष्णु॑ रुरुक्र॒मः ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+शं नो मित्रश्शं वरुणः शं नो भवत्वर्यमा  
+शं न इन्द्रो बृहस्पतिः शं नो विष्णुरुरुक्रमः
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/090/09_shaM_no.md">
@@ -3377,6 +3749,11 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 नमो॒ ब्रह्म॑णे ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+नमो ब्रह्मणे
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
 - न᳓मः (*TS*-291/315, *RV*-49/182, *TB*-45/47, *TK*-3, *AV*-230/248, *SB-M*-102/105, *SB-K*-100/102, *VS-M*-235/244, *VS-K*-146/167, *KS*-262/263, *MS*-237/249)
@@ -3396,6 +3773,11 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 <details><summary>मूलम् - १९४५</summary>
 
 नम॑स्ते वायो ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+नमस्ते वायो
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
@@ -3418,6 +3800,12 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 <details><summary>मूलम् - १९४५</summary>
 
 त्वमे॒व प्र॒त्यक्षं॒ ब्रह्मा॑सि त्वामे॒व प्र॒त्यक्षं॒ ब्रह्म॑ वदिष्यामि ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+**8.1.201.4** त्वमेव प्रत्यक्षं ब्रह्मासि  
+**8.1.201.5** त्वामेव प्रत्यक्षं ब्रह्म वदिष्यामि
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
@@ -3449,6 +3837,11 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 ऋतं॒ व॑दिष्यामि ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+ऋतं वदिष्यामि
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 1/2 व्यत्यस्त-स्वराः)</summary>
 
 - ऋ᳓तम् (*TS*-3/4, *RV*-0/9, *TB*-1/2, *SB-M*-0/9, *SB-K*-3/9, *MS*-0/4)
@@ -3468,6 +3861,11 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 <details><summary>मूलम् - १९४५</summary>
 
 स॒त्यं व॑दिष्यामि ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+सत्यं वदिष्यामि
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
@@ -3491,6 +3889,11 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 तन्मा म॑वतु ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+तन्मामवतु
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
 - त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-590/2574, *TK*-43/357, *AV*-391/3166, *SB-M*-6436/20476, *SB-K*-6143/20296, *VS-M*-119/778, *VS-K*-88/628, *KS*-124/1001, *MS*-1095/5316)
@@ -3511,6 +3914,11 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 <details><summary>मूलम् - १९४५</summary>
 
 तद्व॒क्तार॑ म वतु ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+तद्वक्तारमवतु
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
@@ -3537,6 +3945,11 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 अव॑तु॒ माम् ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+अवतु माम्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
 - अ᳓वतु (*TS*-1, *RV*-1, *MS*-1)
@@ -3558,6 +3971,12 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 
 अव॑तु व॒क्तार॑म् ।  
 ॐशान्ति॒ श्शान्ति॒ श्शान्तिः॑ ॥ २०१॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+**8.1.201.11** अवतु वक्तारम्  
+**8.1.201.12** ओं शान्तिश्शन्तिश्शान्तिः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 1/6 व्यत्यस्त-स्वराः)</summary>
@@ -3585,6 +4004,14 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 
 शंनो॒ वातः॑पवतां मात॒रिश्वा॒ शंन॑ स्तपतु॒ सूर्यः॑ ।  
 अहा॑ नि॒शं भ॑वन्तुन॒ श्शग्ंरात्रिᳶ॒ प्रति॑धीयताम् ॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+**8.1.202.1** शं नो वातः पवतां मातरिश्वा शं नस्तपतु सूर्यः  
+**8.1.202.2** अहानि शं भवन्तु नश्शँ रात्रिः प्रति धीयताम्
+
+- *Resnick n.953:* VS omits
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 1/19 व्यत्यस्त-स्वराः)</summary>
@@ -3627,6 +4054,13 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 शि॒वान॒ श्शन्त॑माभव सुमृडी॒का सर॑स्वती ॥
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+**8.1.202.3** शमुषा नो व्युच्छतु शमादित्य उदेतु नः  
+**8.1.202.4** शिवा नश्शन्तमा भव सुमृडीका सरस्वती  
+मा ते व्योम संदृशि
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
 - श᳓म् (*TS*-33, *RV*-159, *TB*-12, *TK*-1, *AV*-185, *SB-M*-27, *SB-K*-29, *VS-M*-39, *VS-K*-22, *KS*-6, *MS*-36)
@@ -3662,6 +4096,11 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 
 माते॒व्यो॑म सं॒दृशि॑ ।  
 इडा॑यै॒ वास्त्व॑सि वास्तु॒म द्वा॑स्तु॒मन्तो॑ भूयास्म॒ मावास्तो॑ श्चिथ्स्मह्य वा॒स्तुस्सभू॑या॒ द्यो॑ऽस्मा द्वेष्टि॒ यञ्च॑ व॒यंद्वि॒ष्मः ॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+इडायै वास्त्वसि वास्तुमद्वास्तुमन्तो भूयास्म मा वास्तोश्चित्स्म ह्यवास्तुस्स भुयाद्योऽस्मान् द्वेष्टि यञ्च वयं द्विष्मः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 3/26 व्यत्यस्त-स्वराः)</summary>
@@ -3711,6 +4150,11 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 अवा॑तवाहि भेष॒जं विवा॑तवाहि॒ यद्रपः॑ ॥
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+प्रतिष्ठासि प्रतिष्ठावन्तो भूयास्म मा प्रतिष्ठायाश्चित्स्म ह्यप्रतिष्ठस्स भूयाद्योऽस्मान् द्वेष्टि यञ्च वयं द्विष्मः
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 2/25 व्यत्यस्त-स्वराः)</summary>
 
 - प्रति-ष्ठा᳓ (*TS*-21/68, *TB*-11/27, *TK*-20/21, *SB-M*-158/276, *SB-K*-149/194, *VS-M*-1/5, *VS-K*-2/4, *KS*-2/3, *MS*-11/20)
@@ -3757,6 +4201,12 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 द्वावि॒मौ वातौ॑ वातआ॒सिन्धो॑ राप॑रा॒वतः॑ ॥ २०२॥
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+आ वात वाहि भेषजं वि वात वाहि यद्रपः  
+त्वँ हि विश्वभेषजो देवानां दूत ईयसे
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 1/12 व्यत्यस्त-स्वराः)</summary>
 
 - त्व᳓म् (*TS*-158/313, *RV*-678/1488, *TB*-59/98, *TK*-5/31, *AV*-336/628, *SB-M*-193/388, *SB-K*-174/387, *VS-M*-111/215, *VS-K*-77/167, *KS*-30/65, *MS*-166/271)
@@ -3788,6 +4238,15 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 
 दक्षं॑मे अ॒न्यआ॒वातु॒ परा॒न्यो वा॑तु॒ यद्रपः ।  
 यद॒धो वा॑त तेगृ॒हे॑ ऽमृत॑स्यनि॒धिर् हि॒तः ॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+द्वाविमौ वातौ वात आ सिन्धोरा परावतः  
+दक्षं मे अन्य आ वातु परान्यो वातु यद्रपः
+
+- *Resnick n.954:* RV: te
+- *Resnick n.955:* VMP divides this verse making the second line the first line of chapter 203. The numbering is adjusted so that the complete verse comes at the end of chapter 202.
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/16 व्यत्यस्त-स्वराः)</summary>
@@ -3827,6 +4286,12 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 ततो॑नो॒ मह॒आव॑ह॒ वात॒आवा॑तु भेष॒जम् ॥
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+यददो वात ते गृहेऽमृतस्य निधिर्हितः  
+ततो नो देहि जीवसे ततो नो धेहि भेषजम्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 2/13 व्यत्यस्त-स्वराः)</summary>
 
 - त᳓तः (*TS*-131, *RV*-23, *TB*-125, *TK*-22, *AV*-76, *SB-M*-425, *SB-K*-388, *VS-M*-22, *VS-K*-18, *KS*-27, *MS*-167)
@@ -3859,6 +4324,12 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 
 शं॒भूर्म॑यो॒ भूर्नो॑हृ॒दे प्रण॒आयू ग्ं॑षि तारिषत् ।  
 इन्द्र॑स्य गृ॒हो॑सि॒ तंत्वा॒प्रप॑द्ये॒ सगु॒स्सा॑श्वः ॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+ततो नो मह आवह वात आ वातु भेषजम्  
+शंभूर्मयोभूर्नो हृदे प्र ण आयूँषि तारिषत्
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/17 व्यत्यस्त-स्वराः)</summary>
@@ -3897,6 +4368,13 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 
 स॒हयन्मे॒ अस्ति॒ तेन॑ ।  
 भूःप्रप॑द्ये॒ भुवः॒प्रप॑द्ये॒ सुवः॒प्रप॑द्ये॒ भूर्भुव॒स्सुव॒र् प्रप॑द्ये वा॒युंप्रप॒द्ये॒ ऽना॑र्तां दे॒वतां॒ प्रप॒द्ये ऽश्मा॑नमाख॒णं प्रप॑द्ये प्र॒जाप॑ते र्ब्रह्मको॒शं ब्रह्म॒प्रपद्ये॑ ॐप्रपद्ये॑ ॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+**8.1.203.3** इन्द्रस्य गृहोऽसि तं त्वा प्रपद्ये सगुस्साश्वः  
+सह यन्मे अस्ति तेन  
+**8.1.203.4** भूः प्रपद्ये भुवः प्रपद्ये सुवः प्रपद्ये भूर्भुवस्सुवः प्रपद्ये वायुं प्रपद्ये इनार्तां देवतां प्रपद्येऽश्मानमाखणं प्रपद्ये प्रजापतेर्ब्रह्मकोशं ब्रह्म प्रपद्य ओं प्रपद्ये
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/38 व्यत्यस्त-स्वराः)</summary>
@@ -3956,6 +4434,11 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 अ॒न्तरि॑क्षमु उ॒र्व॑न्तरं॑ बृ॒हद॒ग्नयᳶ॒ पर्व॑ता॒श्च यया॒वात॑ स्स्व॒स्त्या स्वस्तिमा॑न्त॒या स्वस्त्या॑स्व॒स्ति मा॑नसा॑नि ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+अन्तरिक्षं म उर्वन्तरं बृहदग्नयः पर्वताश्च यया वातस्स्वस्त्या स्वस्तिमान् तया स्वस्त्या स्वस्तिमानसानि
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 4/15 व्यत्यस्त-स्वराः)</summary>
 
 - अन्त᳓रिक्षम् (*TS*-105/181, *RV*-45/94, *TB*-28/49, *TK*-7/10, *AV*-79/143, *SB-M*-178/264, *SB-K*-173/257, *VS-M*-42/76, *VS-K*-35/64, *KS*-22/48, *MS*-107/173)
@@ -3988,6 +4471,14 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 <details><summary>मूलम् - १९४५</summary>
 
 प्राणा॑पानौ मृ॒त्योर्मा॑पातं॒ प्राणा॑पानौ॒ मामा॑हासिष्टं॒ मयि॑ मेधां॒ मयि॑प्र॒जां मय्य॒ग्नि स्तेजो॑दधातु॒ मयि॑मे॒धां मयि॑ प्र॒जां मयीन्द्र॑ इंद्रि॒यं द॑धातु॒ मयि॑ मे॒धां मयि॑प्र॒जां मयि॒सूर्यो॒ भ्राजो॑दधातु ॥ २०३॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+**8.1.203.6** प्राणापानौ मृत्योर्मा पातं प्राणापानौ मा मा हासिष्टं  
+**8.1.203.7** मयि मेधां मयि प्रजां मय्यग्निस्तेजो दधातु मयि मेधां मयि प्रजां मयीन्द्र इन्द्रियं दधातु मयि मेधां मयि प्रजां मयि सूर्यो भ्राजो दधातु
+
+- *Resnick n.956:* TS omits
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 1/33 व्यत्यस्त-स्वराः)</summary>
@@ -4043,6 +4534,12 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 
 द्यु॒भिर॒क्तुभिः॒ परि॑पातम॒स्मा नरिष्टे॑भिरश्विना॒ सौभ॑गेभिः ।  
 तन्नो॑मि॒त्रो वरु॑णो मामहन्ता॒ मदि॑ति॒ सिन्धुᳶ॑ पृथि॒वी उ॒तद्यौः ॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+द्युभिरक्तुभिः परि पातमस्मानरिष्टेभिरश्विना सौभगेभिः  
+तन्नो मित्रो वरुणो मामहन्तामदितिस्सिन्धुः पृथिवी उत द्यौः
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/112/25_dyubhiraktubhiH_pari.md">
@@ -4512,6 +5009,12 @@ Beschützt uns rings bei Tag und Nacht, o Açvinen, mit unverletzlichen Segnunge
 
 कया॑न॒श्चित्र आभु॑व दू॒ती स॒दावृ॑ध॒स्सखा॑ ।  
 कया॒श चि॑ष्ठया वृ॒ता ॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+कया नश्चित्र आ भुवदूती सदावृधस्सखा  
+कया शचिष्ठयावृता
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/031/01_kayA_nashchitra.md">
@@ -5017,6 +5520,14 @@ Mit welcher Hülfe steht uns bei der lichte Freund, der stets erquickt? Mit welc
 
 कस्त्वा॑स॒त्यो मदा॑नां॒ मग्ंहि॑ष्ठो मथ्स॒ दन्धसः॑ ।  
 दृ॒ढाचि॑ दा॒रुजे॒वसु॑ ॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+कस्त्वा सत्यो मदानां मँहिष्ठो मत्सद् अन्धसः  
+दृढा चिदारुजे वसु
+
+- *Resnick n.957:* RV: matsad
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/031/02_kastvA_satyo.md">
@@ -5570,11 +6081,12 @@ Welch wahrer und erfreuendster der Tränke wird berauschen dich, Dass du auch fe
 
 ## ७४ अभिषुण स्सखीना मविता
 
-<details open><summary>विश्वास-प्रस्तुतिः - ७४ अभिषुण स्सखीना मविता (1/9 व्यत्यस्त-स्वराः)</summary>
-
-अभि᳓षु᳓णः स᳓खीना मविता᳓ जरितॄणा᳓म् ।  
-[[शतं᳓भवा|शतं᳓भ᳓वा]] स्यूति᳓भिः ॥
-</details>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७४ अभिषुण स्सखीना मविता" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/031/03_abhI_Shu.md">
+अभी᳓ षु᳓ णः स᳓खीनाम्  
+**अविता᳓** जरितॄणा᳓म् +++(=स्तोतॄणाम्)+++।  
+शतं᳓ **भवास्य्** ऊति᳓भिः +++(=रक्षाभिः)+++३  
++++(अभिभवसि = सम्मुखो भवसि)+++
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -5584,27 +6096,491 @@ Welch wahrer und erfreuendster der Tränke wird berauschen dich, Dass du auch fe
 श॒तंभ॑वा स्यू॒तिभिः॑ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - 1/9 व्यत्यस्त-स्वराः)</summary>
+<details><summary>मूलम् - Resnick</summary>
 
-- अभि᳓ (*TS*-345, *RV*-754, *TB*-250, *TK*-15, *AV*-270, *SB-M*-605, *SB-K*-604, *VS-M*-97, *VS-K*-108, *KS*-42, *MS*-312)
-- षु᳓णः (मूल-पाठः)
-- स᳓खीन् (*TS*-2/31, *RV*-5/225, *TB*-0/7, *AV*-1/65, *SB-M*-1/20, *SB-K*-1/19, *VS-M*-1/26, *VS-K*-1/30, *KS*-1/4, *MS*-2/25)
-- आ (तिङि चोदात्तवति पा॰ ८.१.७१, *TS*-6, *TB*-195, *TK*-32, *AV*-2, *SB-M*-601, *SB-K*-556, *VS-M*-6, *VS-K*-10, *KS*-99, *MS*-421)
-- मविता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
-- जरितॄणा᳓म् (*TS*-0/2, *RV*-3/112, *AV*-2/11, *VS-M*-2/6, *VS-K*-2/5, *MS*-1/4)
-- शत᳓म् (*TS*-24/76, *RV*-83/100, *TB*-7/14, *TK*-2, *AV*-77/94, *SB-M*-62/148, *SB-K*-56/136, *VS-M*-22/31, *VS-K*-18/24, *KS*-3/4, *MS*-24/31)
-- भवा → **भ᳓वा** (*TS*-1/7, *RV*-0/38, *AV*-0/4, *SB-M*-14, *SB-K*-13, *VS-M*-1/8, *VS-K*-1/8, *MS*-2)
-- स्यूति᳓भिः (समासस्य पा॰ ६.१.२२३)
+अभी षु णस्सखीनामविता जरितॄणाम्  
+शतं भवास्यूतिभिः
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/031/03_abhI_Shu.md">
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - इन्द्रः
+- ऋषिः - वामदेवो गौतमः
+- छन्दः - पादनिचृत्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+अभी᳓ षु᳓ णः स᳓खीना᳐म्  
+अविता᳓ जरितॄणा᳐᳓म्  
+शत᳓म् भवासि ऊति᳓भिः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Strophic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+abhí ← abhí (invariable)  
+{}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+sákhīnām ← sákhi- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+sú ← sú (invariable)  
+{}
+
+avitā́ ← avitár- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+jaritr̥̄ṇā́m ← jaritár- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+bhavāsi ← √bhū- (root)  
+{number:SG, person:2, mood:SBJV, tense:PRS, voice:ACT}
+
+śatám ← śatá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+ūtíbhiḥ ← ūtí- (nominal stem)  
+{case:INS, gender:F, number:PL}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अ॒भी षु णः॒ सखी॑नामवि॒ता ज॑रितॄ॒णाम् ।  
+श॒तं भ॑वास्यू॒तिभिः॑ ॥
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+अ॒भी षु णः॒ सखी॑नामवि॒ता ज॑रितॄ॒णाम्।  
+श॒तं भ॑वास्यू॒तये॑ ॥४१ ॥
+</details>
+
+<details><summary>मूलम् - काण्वम्</summary>
+
+अ॒भी षु णः॒ सखी॑नामवि॒ता ज॑रितॄ॒णाम् ।  
+श॒तं भ॑वास्यू॒तिभिः॥६॥ ६
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+अभी᳓ षु᳓ णः स᳓खीनाम् अविता᳓ जरितॄणा᳓म्  
+शतं᳓ भवास्य् ऊति᳓भिः
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+अ॒भी षु णः॒ सखी॑नामवि॒ता ज॑रितॄ॒णाम्।  
+श॒तं भ॑वास्यू॒तिभिः॑ ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+अ॒भि । सु । नः॒ । सखी॑नाम् । अ॒वि॒ता । ज॒रि॒तॄ॒णाम् ।  
+श॒तम् । भ॒वा॒सि॒ । ऊ॒तिऽभिः॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
+- सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- स᳓खीनाम्
+- अविता᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- जरितॄणा᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
+- शत᳓म्
+- भवासि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- ऊति᳓-भिः
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+अ॒भि। सु। नः॒। सखी॑नाम्। अ॒वि॒ता। ज॒रि॒तॄणाम्। श॒तम्। भ॒वा॒सि॒। ऊ॒तये॑। ४१।
+
+अ॒भी। सु। नः॒। सखी॑नाम्। अ॒वि॒ता। ज॒रि॒तॄ॒णाम्। श॒तम्। भ॒वा॒सि॒। ऊ॒तिभिः॑६।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- ऊत᳓ये
+- अभी᳓
+- ऊति᳓भिः
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+अ॒भि। सु। नः॒। सखी॑नाम्। अ॒वि॒ता। ज॒रि॒तॄणाम्। श॒तम्। भ॒वा॒सि॒। ऊ॒तये॑। १०।
+
+अ॒भी। सु। नः॒। सखी॑नाम्। अ॒वि॒ता। ज॒रि॒तॄ॒णाम्। श॒तम्। भ॒वा॒सि॒। ऊ॒तिभिः॑६। ६।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- ऊत᳓ये
+- अभी᳓
+- ऊति᳓भिः
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+अ॒भि। सु। नः॒। सखी॑नाम्। अ॒वि॒ता। ज॒रि॒तॄ॒णाम्। श॒तम्। भ॒वा॒सि॒। ऊ॒तिऽभिः॑। १२४.३।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *abhī* ← *abhi*
+- \[adverb\]
+- “towards; on.”
+
+_________
+
+- *ṣu* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *ṇaḥ* ← *naḥ* ← *mad*
+- \[noun\], genitive, plural
+- “I; mine.”
+
+_________
+
+- *sakhīnām* ← *sakhi*
+- \[noun\], genitive, plural, masculine
+- “friend; companion; sakhi \[word\].”
+
+_________
+
+- *avitā* ← *av*
+- \[verb\], singular, periphrast. future
+- “support; help; prefer; prefer; like.”
+
+_________
+
+- *jaritṝṇām* ← *jaritṛ*
+- \[noun\], genitive, plural, masculine
+- “singer.”
+
+_________
+
+- *śatam* ← *śata*
+- \[noun\], nominative, singular, neuter
+- “hundred; one-hundredth; śata \[word\].”
+
+_________
+
+- *bhavāsy* ← *bhavāsi* ← *bhū*
+- \[verb\], singular, Present conjunctive (subjunctive)
+- “become; be; originate; transform; happen; result; exist; be born;
+    be; be; come to life; grow; elapse; come to mind; thrive; become;
+    impend; show; conceive; understand; stand; constitute; serve; apply;
+    behave.”
+
+_________
+
+- *ūtibhiḥ* ← *ūti*
+- \[noun\], instrumental, plural, feminine
+- “aid; favor; ūti \[word\].”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+नः- अस्माकम्। सखीनाम्- मित्राणाम्। जरितॄणाम्- रसनिष्पादकानाम्। अविता- रक्षकः।  अभि- आभिमुख्येन। सु- सुष्ठु। भव। शतम्- बह्वीभिः। ऊतिभिः- रक्षाभिः। भवासि- भव॥३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे इन्द्र त्वं **सखीनां** समानख्यातीनां **जरितॄणां** स्तोतॄणाम् **अविता** रक्षिता त्वं **शतं** शतेन बह्वीभिः **ऊतिभिः** रक्षाभिः सह **नः** अस्माकं **सु** सुष्ठु **अभि** **भवासि** अभिमुखो भव ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+अभी षु णः आभिमुख्येन सुष्ठु च नः अस्माकं सखीनाम् अविता पालयिता।  
+जरितॄणां स्तोतॄणां च अस्माकं पालयिता।  
+किंच।  
+शतं भवासि शतधा भवसि।  
+हे इन्द्र, ऊतये अवनाय रक्षणाय।  
+प्रकृतत्वाद् अस्माकम् एव सखीनां जरितॄणां च॥ ४१॥  
+(अस्याः कण्डिकाया व्याख्या ३-कण्डिकया सहिता द्रष्टव्या।)
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+हे इन्द्र, त्वम् ऊतये ऽवनाय पालनाय सु सुष्ठु [[सम्यकभि|सम्यग् अभि]] आभिमुख्येन शतं भवासि भवसि।  
+आड्-आगमः।  
+शत-शब्दो बहु-वाची।  
+बहु-रूपो भवसि।  
+पालनाय नाना-रूपाणि दधासीत्य् अर्थः।  
+कीदृशस् त्वम्।  
+सखीनां मित्राणां जरितॄणां स्तोतॄणां नो ऽस्माकम् ऋत्विजाम् अविता पालयिता।  
+संहितायाम् अभीत्य् अस्य दीर्घः।  
+[[‘सुनः’।|‘सुञः’]] [[(पा॰ ८.३। १०७)|(पा॰ ८। ३। १०७)]] सु-शब्दस्य षत्वम्।  
+‘नश् च धातु-स्थोरु-षुभ्यः’ (पा॰ ८। ४। २७) इति षु-शब्दात् परस्य नः इत्यस्य णत्वम्॥ ४१॥
+
+भूर् भुवः स्वः त्रीणि यजूंषि ।  
+तत् सवितुः, कया नः, कस् त्वा, अभी षु णः, एताश् चतस्र ऋचो व्याख्याताः [३, ३५ । २७, ३९-४१]  
+अभी षु ण इत्य् अस्याम् ऋचि शतं भवास्य् ऊतिभिर् इति बहु-वचनम् ।  
+पूर्वम् ऊतय इत्य् एव पाठः ।  
+ऊतिभिः अवनैर् हेतुभिः शतम् असंख्य-रूपो भवसीत्य् अर्थः ॥ ३ ॥ ४ ॥५॥६॥
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+'अभी षु णः' ।  
+अभि आभिमुख्येन सुष्ठु च नः अस्माकं सखीनां सह-स्थान-धर्म-युक्तानां 'जरितॄणां' स्तोतॄणाम् अविता पालयिता ।  
+भवेति वाक्य-शेषः ।  
+त्वम् ऊतये अवनाय शतं [[Vभवासि|भवासि]] शतधा भवासि ॥ ४५ ॥  
+‘एते मन्त्रा व्याख्याताः [ ३।४३; २६।४४-४६ ] । अत्र - 'शतं भवास्य् ऊतिभिः' इति पाठः । ऊतिभिः अवनैः ॥ ३-६ ॥
+</details>
+
+<details><summary>अनन्ताचार्य-टीका</summary>
+
+'अभी षुणः ' ।
+
+हे इन्द्र, त्वम् ऊतये अस्मद्-अवनाय रक्षणाय 'सुसम्यक् "अभि आभिमुख्येन "शतं भवासि भवसि “। लेटो ऽडाटौ” (पा ३.४.९४) ।
+
+शत-शब्दो बहु-वाची ।
+
+पालनाय अनेक-रूपो भवसीत्यर्थः ।
+
+कीदृशस्त्वम् ।
+
+सखीनां जरितॄणां स्तोतॄणां नः अस्माकम् ऋत्विग्-यजमानानाम् अविता पालयिता ।
+
+संहितायां "इकः सुञि" (पा ६.३.१३४) इति अभीत्य् अस्य दीर्घः ।
+
+“सुञः” (पा ८.३.१०७) इति सुशब्दस्य षत्वम् ।
+
+जरितेति स्तोतृ-नाम ॥१०॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[593_5]** Brl भवस्यू॰: hier bricht Brl ab. (Brl भवस्यू॰: here Brl breaks off.)
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- वामदेवः
+- पादनिचृद्गायत्री
+- सूक्त-१२४
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा और प्रजा के धर्म का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे राजन् !] (सखीनाम्) [अपने] सखाओं और (जरितॄणाम्) स्तुति करनेवाले (नः) हम लोगों का (सु) उत्तम (अविता) रक्षक होकर तू (शतम्) सौ प्रकार से (ऊतिभिः) रक्षाओं के साथ (अभि) सामने (भवासि) होवे ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जिस प्रकार प्रजागण राजा के हित के लिये प्रयत्न करें, वैसे ही राजा भी उनका हित करे ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(अभि) अभिमुखम् (सु) (नः) अस्माकम् (सखीनाम्) सुहृदाम् (अविता) रक्षकः (जरितॄणाम्) स्तोतॄणाम्। सद्गुणविदाम् (शतम्) बहुप्रकारेण (भवासि) लेटि रूपम्। भवेः (ऊतिभिः) रक्षाभिः ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं, मा.) - विषयः</summary>
+
+पुनस्तमेव विषयमाह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं, मा.) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे जगदीश्वर ! यतस्त्वं शतं दददभ्यूतिभिर्नः सखीनां जरितॄणामविता सुभवासि, तस्मादस्माभिः सत्कर्त्तव्योऽसि ॥६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं, मा.) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे मनुष्याः ! यो रागद्वेषरहितानामजातशत्रूणां सर्वेषां सुहृदां मनुष्याणामसंख्यमैश्वर्यमतुलं विज्ञानं च प्रदाय सर्वतोऽभिरक्षति, तमेव परमेश्वरं नित्यं सेवध्वम् ॥६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
+
+कैसे जन धन को प्राप्त होते हैं, इस विषय को अगले मन्त्र में कहा है।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे विद्वन् ! जो आप (नः) हमारे (सखीनाम्) मित्रों तथा (जरितॄणाम्) स्तुति करनेवाले जनों के (अविता) रक्षक (ऊतये) प्रीति आदि के अर्थ (शतम्) सैकड़ों प्रकार से (सु, भवासि) सुन्दर रीति कर के हूजिये सो आप (अभि) सब ओर से सत्कार के योग्य हों ॥४१ ॥
+
+पदार्थान्वयभाषाः -  हे जगदीश्वर ! आप (शतम्) असंख्य ऐश्वर्य देते हुए (अभि, ऊतिभिः) सब ओर से प्रवृत्त रक्षादि क्रियाओं से (नः) हमारे (सखीनाम्) मित्रों और (जरितॄणाम्) सत्य स्तुति करनेवालों के (अविता) रक्षा करनेवाले (सु, भवासि) सुन्दर प्रकार हूजिये, इससे आप हमको सत्कार करने योग्य हैं ॥६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो मनुष्य अपने मित्रों के रक्षक, असंख्य प्रकार का सुख देने हारे, अनाथों की रक्षा में प्रयत्न करते हैं, वे असंख्य धन को प्राप्त होते हैं ॥४१ ॥
+
+भावार्थभाषाः -  हे मनुष्यो ! जो रागद्वेष रहित, किन्हीं से वैरभाव न रखने अर्थात् सबसे मित्रता रखनेवाला, सब मित्र मनुष्यों को असंख्य ऐश्वर्य और अधिकतर विज्ञान देके सब ओर से रक्षा करता है, उसी परमेश्वर की नित्य सेवा किया करो ॥६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+कीदृशा जना धनं लभन्त इत्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे विद्वन् ! यस्त्वं नः सखीनां जरितॄणां चावितोतये शतं सु भवासि सोऽभिपूज्यः स्याः ॥४१ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  ये मनुष्याः सुहृदां रक्षका असंख्यसुखप्रदा अनाथानां रक्षणे प्रवर्त्तन्ते, तेऽसंख्यं धनं लभन्ते ॥४१ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जी माणसे आपल्या मित्रांचे रक्षक, अत्यंत सुखदायक, अनाथांचे पालक असतात त्यांना खूप धन प्राप्त होते.
+
+भावार्थभाषाः -  हे माणसांनो ! जो रोग द्वेष रहित आहे, कुणाशीही वैरभाव ठेवत नाही, सर्वांशी मित्रत्वाच्या भावनेने वागतो, आपल्या भक्तांना ऐश्वर्याने व विज्ञानाने युक्त करून सर्व प्रकारे रक्षण करतो त्याच परमेश्वराची नित्य भक्ती करा.
+</details>
+
+<details><summary>Wilson</summary>
+
+**English translation:**
+
+“Do you, the protector of us your friends and praisers, be present with a hundred protections.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+As the helper of us, your comrades and your singers,  
+you will prevail by your hundred means of help.
+</details>
+
+<details><summary>Griffith</summary>
+
+Do thou who art Protector of us thy friends who praise thee  
+     With hundred aids approach us.
+</details>
+
+<details><summary>Griffith (माध्यन्दिनम्)</summary>
+
+Do thou who art, etc., as in XXVII. 41.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Favorably be the protector of us, your friends, your singers,  
+a hundredfold with your aids.
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+Truly be a helper of us, your friends and praisers,  
+with a hundred aids.
+</details>
+
+<details><summary>Geldner</summary>
+
+Nimm uns fein, als Gönner deiner Freunde, der Sänger, mit deinen hundert Hilfen in Obhut.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Bald komme als Beschützer du der Freunde, der lobsingenden, Mit hundert Hülfen zu uns her.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Пусть обратишься ты в нашу сторону  
+Как помощник (твоих) друзей-певцов  
+С сотней (твоих) поддержек!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- वामदेवो गौतमः
+- त्रिपाद्गायत्री
+- षड्जः
+
+- इन्द्रो देवता
+- वामदेव ऋषिः
+- पादनिचृद्गायत्री
+- षड्जः
+
+- इन्द्रो देवता
+- वामदेव ऋषिः
+- पादनिचृद्गायत्री
+- षड्जः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर उसी विषय को अगले मन्त्र में कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे राजन् ! जो आप (ऊतिभिः) रक्षणादिकों से (जरितॄणाम्) श्रेष्ठ विद्याओं के जाननेवाले (सखीनाम्) सब के मित्र (नः) हम लोगों के (शतम्) सैकड़े (भवासि) होते हो इससे (अभि) सम्मुख (सु) उत्तम प्रकार (अविता) रक्षक हूजिये ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो मनुष्य अपने आत्मा के सदृश सुख-दुःख, हानि और लाभ को औरों के भी जानकर दूसरे के प्रिय के लिये वर्त्ताव करें, उनमें अन्य जन भी मित्रता करें ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे राजन् ! यस्त्वमूतिभिर्जरितॄणां सखीनां नश्शतं भवासि तस्मादभि स्वविता भव ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनस्तमेव विषयमाह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अभि) आभिमुख्ये। अत्र संहितायामिति दीर्घः। (सु) (नः) अस्माकम् (सखीनाम्) सर्वसुहृदाम् (अविता) रक्षकः (जरितॄणाम्) सद्विद्याविदाम् (शतम्) (भवासि) (ऊतिभिः) रक्षणादिभिः ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  ये मनुष्याः स्वात्मवत्सुखदुःखहानिलाभानन्येषामपि विज्ञाय परप्रियाय वर्त्तेरंस्तेष्वन्येऽपि मैत्रीं कुर्य्युः ॥३॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जी माणसे आपल्या आत्म्याप्रमाणे इतरांचेही सुख-दुःख हानी-लाभ जाणतात व त्यांच्याशी प्रिय व्यवहार करतात त्यांच्याशी इतरांनीही मैत्री करावी. ॥ ३ ॥
+</details>
+</div>
 </details>
 
 ## ७५ वयस्सुपर्णा उपसेदुरिन्द्रं प्रियमेधा
 
-<details open><summary>विश्वास-प्रस्तुतिः - ७५ वयस्सुपर्णा उपसेदुरिन्द्रं प्रियमेधा (3/18 व्यत्यस्त-स्वराः)</summary>
-
-व᳓यस्सुपर्णा᳓ उ᳓पसेदुरि᳙न्द्रं प्रिय᳓मेधा [[ऋ᳓ष᳓यो|ऋ᳓षयो]] ना᳓धमानाः ।  
-अ᳓पध्वान्त᳓ मूर्णुहि पूर्धि᳓ [[च᳓क्षुर्मुमुग्ध्य᳓स्मा᳓न्नि᳓ध᳓ये᳓ऽव᳓|च᳓क्षुर्मुमुग्ध्यस्मा᳓न्निध᳓येऽव᳓]] बद्धाः᳓ ॥ २०४॥
-</details>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७५ वयस्सुपर्णा उपसेदुरिन्द्रं प्रियमेधा" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/073/11_vayaH_suparNA.md">
+व᳓यः सुपर्णा᳓ उ᳓प सेदुर् इ᳓न्द्रम्  
+प्रिय᳓मेधा ऋ᳓षयो ना᳓धमानाः  
+अ᳓प ध्वान्त᳓म् ऊर्णुहि᳓ पूर्धि᳓ च᳓क्षुर्  
+मुमुग्धि᳓ अस्मा᳓न् निध᳓येव बद्धा᳓न्
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -5614,27 +6590,353 @@ Welch wahrer und erfreuendster der Tränke wird berauschen dich, Dass du auch fe
 अप॑ध्वा॒न्त मू॑र्णुहि पू॒र्धि चक्षु॑ र्मुमु॒ग्ध्यस्मा न्निधयेऽव ब॒द्धाः ॥ २०४॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - 3/18 व्यत्यस्त-स्वराः)</summary>
+<details><summary>मूलम् - Resnick</summary>
 
-- व᳓यः (*TS*-45/66, *RV*-112/124, *TB*-30/32, *TK*-0/3, *AV*-26/37, *SB-M*-45/124, *SB-K*-48/124, *VS-M*-69/73, *VS-K*-48/54, *KS*-8/10, *MS*-49/62)
-- सु-पर्णाः᳓ (*TS*-2/17, *RV*-7/29, *TB*-0/1, *AV*-13/33, *SB-M*-0/21, *SB-K*-0/22, *VS-M*-0/11, *VS-K*-0/10, *KS*-0/2, *MS*-1/13)
-- उ᳓प (*TS*-723, *RV*-487, *TB*-203, *TK*-39, *AV*-248, *SB-M*-1427, *SB-K*-1365, *VS-M*-68, *VS-K*-60, *KS*-93, *MS*-468)
-- सेदुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-9, *AV*-3, *SB-M*-4, *SB-K*-8)
-- इ᳓न्द्रम् (*TS*-101/497, *RV*-359/1345, *TB*-85/273, *TK*-1/8, *AV*-125/607, *SB-M*-47/536, *SB-K*-38/509, *VS-M*-98/390, *VS-K*-96/370, *KS*-15/109, *MS*-95/617)
-- प्रिय᳓-मेधाः (*RV*-4/9, *AV*-0/3)
-- ऋ᳓ष᳓यः → **ऋ᳓षयः** (अनेकोदात्त-दोषः पा॰ ६.१.१५८, *TS*-21/56, *RV*-24/101, *TB*-2/3, *TK*-2/8, *AV*-42/70, *SB-M*-45/125, *SB-K*-54/130, *VS-M*-15/32, *VS-K*-15/33, *KS*-0/7, *MS*-19/46)
-- ना᳓धमानाः (*RV*-4/16, *AV*-2/4)
-- अ᳓प (*TS*-136, *RV*-226, *TB*-116, *TK*-11, *AV*-161, *SB-M*-336, *SB-K*-330, *VS-M*-37, *VS-K*-28, *KS*-46, *MS*-159)
-- ध्वान्त᳓ (*TS*-1, *RV*-2)
-- मूर्णुहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-- पूर्धि᳓ (*RV*-3)
-- च᳓क्षुः (*TS*-63/116, *RV*-37/44, *TB*-22/33, *TK*-3/4, *AV*-52/86, *SB-M*-123/213, *SB-K*-113/191, *VS-M*-29/45, *VS-K*-28/56, *KS*-15/20, *MS*-71/115)
-- मुमुग्धि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-5, *TB*-1, *AV*-1, *VS-M*-1, *VS-K*-1, *MS*-1)
-- अ᳓स्मा᳓न् → **अस्मा᳓न्** (अनेकोदात्त-दोषः पा॰ ६.१.१५८, *TS*-46/566, *RV*-93/1308, *TB*-9/200, *TK*-2/66, *AV*-119/1252, *SB-M*-51/723, *SB-K*-68/758, *VS-M*-32/315, *VS-K*-23/266, *KS*-9/132, *MS*-38/506)
-- नि᳓-ध᳓ये᳓ → **नि-ध᳓ये** (अनेकोदात्त-दोषः पा॰ ६.१.१५८, *TS*-0/3, *RV*-0/15, *TB*-0/1, *AV*-0/14, *SB-M*-1/5, *SB-K*-1/5, *VS-M*-0/3, *VS-K*-0/4, *MS*-0/6)
-- अव᳓ (*TS*-7, *RV*-15, *TB*-5, *AV*-6, *SB-M*-5, *SB-K*-1, *VS-M*-1, *VS-K*-1, *KS*-1, *MS*-2)
-- बद्धाः᳓ (*TS*-0/7, *RV*-0/10, *TB*-2/3, *AV*-0/1, *SB-M*-1/6, *SB-K*-2/6, *VS-M*-0/2, *VS-K*-0/2, *KS*-0/2, *MS*-0/9)
+वयस्सुपर्णा उप सेदुरिन्द्रं प्रियमेधा ऋषयो नाधमानाः  
+अप ध्वान्तमूर्णुहि पूर्धि चक्षुर्मुमुग्ध्यस्मान्निधयेव बद्धान्
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/073/11_vayaH_suparNA.md">
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - इन्द्रः (मरुतः)
+- ऋषिः - गौरवीतिः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+व᳓यः सुपर्णा᳓ उ᳓प सेदुर् इ᳓न्द्रम्  
+प्रिय᳓मेधा ऋ᳓षयो ना᳓धमानाः  
+अ᳓प ध्वान्त᳓म् ऊर्णुहि᳓ पूर्धि᳓ च᳓क्षुर्  
+मुमुग्धि᳓ अस्मा᳓न् निध᳓येव बद्धा᳓न्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Archaic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+índram ← índra- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+seduḥ ← √sad- (root)  
+{number:PL, person:3, mood:IND, tense:PRF, voice:ACT}
+
+suparṇā́ḥ ← suparṇá- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+úpa ← úpa (invariable)  
+{}
+
+váyaḥ ← ví- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+nā́dhamānāḥ ← √nādh- (root)  
+{case:NOM, gender:M, number:PL, tense:PRS, voice:MED}
+
+priyámedhāḥ ← priyámedha- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+ŕ̥ṣayaḥ ← ŕ̥ṣi- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+ápa ← ápa (invariable)  
+{}
+
+cákṣuḥ ← cákṣus- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+dhvāntám ← √dhvanⁱ- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+pūrdhí ← √pr̥̄- 2 (root)  
+{number:SG, person:2, mood:IMP, tense:AOR, voice:ACT}
+
+ūrṇuhí ← √vr̥- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+asmā́n ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+baddhā́n ← √bandh- (root)  
+{case:ACC, gender:M, number:PL, non-finite:PPP}
+
+iva ← iva (invariable)  
+{}
+
+mumugdhí ← √muc- (root)  
+{number:SG, person:2, mood:IMP, tense:PRF, voice:ACT}
+
+nidháyā ← nidhā́- (nominal stem)  
+{case:INS, gender:F, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+वयः॑ सुप॒र्णा उप॑ सेदु॒रिन्द्रं॑ प्रि॒यमे॑धा॒ ऋष॑यो॒ नाध॑मानाः ।  
+अप॑ ध्वा॒न्तमू॑र्णु॒हि पू॒र्धि चक्षु॑र्मुमु॒ग्ध्य१॒॑स्मान्नि॒धये॑व ब॒द्धान् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+वय॑स्सुप॒र्णा उप॑सेदु॒रिन्द्र॑म् ।  
+प्रि॒यमे॑धा॒ ऋष॑यो॒ नाध॑मानाः ।  
+अप॑ ध्वा॒न्तमू॑र्णु॒हि पू॒र्धि चक्षुः॑ ।  
+मु॒मु॒ग्ध्य॑स्मान्नि॒धये॑ऽव ब॒द्धान् ।
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+व᳓यस्सुपर्णा᳓ उ᳓पसेदुरि᳓न्द्रं प्रिय᳓मेधा ऋ᳓षयो ना᳓धमानाः।  
+अ᳓प ध्वान्त᳓मूर्णुहि᳓ पूर्धि᳓ च᳓क्षुर्मुमुग्ध्य्रस्मान्निध᳓येव बद्धा᳓न्
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
++++(PSK 20.52.8)+++वयः सुपर्णा उप सेदुर् इन्द्रं  
+प्रियमेधा ऋषयो नाधमानाः ।  
+अप ध्वान्तम् ऊर्णुहि पूर्धि चक्षुर्  
+मुमुग्ध्य् अस्मान् निधयेव बद्धान् ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+वयः॑ । सु॒ऽप॒र्णाः । उप॑ । से॒दुः॒ । इन्द्र॑म् । प्रि॒यऽमे॑धाः । ऋष॑यः । नाध॑मानाः ।  
+अप॑ । ध्वा॒न्तम् । ऊ॒र्णु॒हि । पू॒र्धि । चक्षुः॑ । मु॒मु॒ग्धि । अ॒स्मान् । नि॒धया॑ऽइव । ब॒द्धान् ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓यः
+- सु-पर्णाः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
+- उ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- सेदुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- इ᳓न्द्रम् (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- प्रिय᳓-मेधाः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- ऋ᳓षयः
+- ना᳓धमानाः (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
+- अ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- ध्वान्त᳓म्
+- ऊर्णुहि᳓ (पा॰ ३.१.३)
+- पूर्धि᳓
+- च᳓क्षुः (नब्विषयस्यानिसन्तस्य फि॰ २.३)
+- मुमुग्धि᳓
+- अस्मा᳓न्
+- निध᳓या-इव (इव अनुदात्तम् पा॰ ८.१.१८)
+- बद्धा᳓न् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *vayaḥ* ← *vi*
+- \[noun\], nominative, plural, masculine
+- “vi; bird; vi.”
+
+_________
+
+- *suparṇā* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *suparṇā* ← *parṇāḥ* ← *parṇa*
+- \[noun\], nominative, plural, masculine
+- “leaf; feather; parṇa \[word\]; leaf; wing.”
+
+_________
+
+- *upa*
+- \[adverb\]
+- “towards; on; next.”
+
+_________
+
+- *sedur* ← *seduḥ* ← *sad*
+- \[verb\], plural, Perfect indicative
+- “sit down; break down; slow; sink; crumble; fracture; perish; ride;
+    stop; besiege; tire.”
+
+_________
+
+- *indram* ← *indra*
+- \[noun\], accusative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *priyamedhā* ← *priyamedhāḥ* ← *priyamedha*
+- \[noun\], nominative, plural, masculine
+
+_________
+
+- *ṛṣayo* ← *ṛṣayaḥ* ← *ṛṣi*
+- \[noun\], nominative, plural, masculine
+- “Ṛṣi; spiritual teacher; ascetic; Mantra.”
+
+_________
+
+- *nādhamānāḥ* ← *nādh*
+- \[verb noun\], nominative, plural
+- “suffer.”
+
+_________
+
+- *apa*
+- \[adverb\]
+- “away.”
+
+_________
+
+- *dhvāntam* ← *dhvānta*
+- \[noun\], accusative, singular, neuter
+- “dark; dhvānta \[word\]; night; night.”
+
+_________
+
+- *ūrṇuhi* ← *vṛ*
+- \[verb\], singular, Present imperative
+- “surround; accompany; cover; cover; obstruct; check; spread;
+    envelop.”
+
+_________
+
+- *pūrdhi* ← *pṛ*
+- \[verb\], singular, Aorist imperative
+- “fill; elapse; pull back; fill; satisfy; bestow; meet; stuff; load;
+    mix; complete.”
+
+_________
+
+- *cakṣur* ← *cakṣuḥ* ← *cakṣus*
+- \[noun\], accusative, singular, neuter
+- “eye; look; visual perception; cakṣus \[word\]; sight.”
+
+_________
+
+- *mumugdhy* ← *mumugdhi* ← *muc*
+- \[verb\], singular, Perfect imperative
+- “liberate; emit; get rid of; shoot; release; put; tousle; secrete;
+    fill into; shoot; spill; lose; ejaculate; exclude; free; remove;
+    loosen; let go of; add; shed; want; save; defecate; heal; fart;
+    open; abandon; discard; precipitate; reject; lay; unleash; exhale;
+    discharge.”
+
+_________
+
+- *asmān* ← *mad*
+- \[noun\], accusative, plural
+- “I; mine.”
+
+_________
+
+- *nidhayeva* ← *nidhayā* ← *nidhā*
+- \[noun\], instrumental, singular, feminine
+- “snare.”
+
+_________
+
+- *nidhayeva* ← *iva*
+- \[adverb\]
+- “like; as it were; somehow; just so.”
+
+_________
+
+- *baddhān* ← *bandh*
+- \[verb noun\], accusative, plural
+- “bandh; tie; envelop; close; dress; wrap; bind; constipate; fixate;
+    shape; paralyze; construct; bandage; compress; beset; oblige; strap;
+    restrain; bind; gesticulate; wear; bar; bandh; connect; stud; mix;
+    obstruct; write; restrain; bind; persecute; enclose; ligature; fill
+    into; fasten.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+सुपर्णाः- शोभनपतनाः। वयः- पक्षिणः। मुमुक्षव इत्यर्थः। पक्षी मुमुक्षामोक्षादिप्रतीकः।  प्रियमेधाः- प्रेमयुक्तमेधासम्पन्नाः। नाधमानाः- याचमानाः। ऋषयः- सूक्ष्मदर्शिनः। इन्द्रम्- परमेश्वरम्। उप सेदुः- प्रपन्नाः। ध्वान्तम्- अन्धकारम्। अप ऊर्णुहि- अपगमय। चक्षुः- दृष्टिम्।  पूर्धि- पूरय। निधयेव- पाशेनेव। बद्धान्। अस्मान्- नः। मुमुग्धि- मोचय॥११॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**वयः** गन्तारः **सुपर्णाः** सुपतना आदित्यरश्मयः **इन्द्रम्** . **उप** **सेदुः** उपसन्ना अभवन् । कीदृशाः । **प्रियमेधाः** प्रिययज्ञाः **ऋषयः** दृष्टारः **नाधमानाः** प्रज्ञां याचमानाः । याचनप्रकार उच्यते। हे इन्द्र **ध्वान्तम्** अन्धकारम् **अप** **ऊर्णुहि** परिहर पूर्धि पूरय च **चक्षुः** तेजः । **मुमुग्धि** मोचय च **अस्मान्** **निधयेव** **बद्धान्**। निधा पाश्यो भवति । पाश्या पाशसमूहः । पाशसमूहेन बद्धान् यथा मुञ्चन्ति तद्वत् । अत्र वयो वेर्बहुवचनम्' (निरु. ४. ३) इत्यादि निरुक्तं द्रष्टव्यम् ॥ ॥ ४ ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+7सप्तमीमाह - केचिदृषयः इन्द्रमुपसेदुः कार्यप्राप्त्यर्थमुपासते ॥ कीदृशा ऋषयः? अवयः पक्षिमूर्तिधारिणः अत एव सुपर्णाः शोभनपक्षोपेताः ॥ प्रियमेधाः - अधीतस्य ग्रन्थस्य धारणशक्तिर्मेधा तस्यां प्रीतियुक्ताः नाधमानाः किंचित्कार्यं याचमानाः ॥ स एव याच्ञाप्रकारः स्पष्टीक्रियते - हे इन्द्र! ध्वान्तं अज्ञानलक्षणमन्धकारं अपोर्णुहि अपसारय ॥ चक्षुः ज्ञानलक्षणां दृष्टिं पूर्धि पूरय ॥ निधयेव शृङ्खलयेव अज्ञानेन बद्धानस्मान् मुमुग्धि तस्मादज्ञानबन्धान्मोचय ॥ अस्य मन्त्रस्य सोमक्रयादूर्ध्वमंसाच्छादकवस्त्रापनयने विनियोगमापस्तम्ब आह - "अत्र यजमानोऽपोर्णुते 'वयस्सुपर्णाः' इति" ॥॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[124_11]** Brl बद्धाः᳓
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“The swift-moving well-flying (rays of the sun), living sacrifices, discerning (the future), deservingknowledge, invested **Indra**, dissipate the darkness, fill out the light; release us like men bound with a net.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The fine-feathered birds have flocked to Indra—the Priyamedhas, seers  in need.  
+Open up the dark (place); fill our eye. Free us who are bound as if by  a snare.
+</details>
+
+<details><summary>Griffith</summary>
+
+Like birds of beauteous wing the Priyamedhas, Rsis, imploring, have come nigh to Indra:  
+     Dispel the darkness and fill full our vision deliver us as men whom snares entangle.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+The birds of good flight, the Priyamedha Ṛṣis, approached Indra imploring:  
+"Dispel the darkness, fill our eyesight, release us who are bound as if in a snare!"  
+Just as indeed that,
+</details>
+
+<details><summary>Geldner</summary>
+
+Schöngeflügelte Vögel sind dem Indra genaht: Schutzsuchend die Priyamedha´s, die Rishi´s. Deck die Finsternis auf, erfülle das Auge mit Licht! Befreie uns wie die in einer Schlinge Gefangenen!
+</details>
+
+<details><summary>Grassmann</summary>
+
+Als schön geflügelte Vögel umsassen den Indra die flehenden Sänger, die Prijamedha's; die Finsterniss enthülle, schenke klaren Blick; löse uns, die wir wie von einer Schlinge umstrickt sind.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Птицы прекраснокрылые приблизились к Индре,  
+Риши Приямедха, просящие о помощи.  
+Раскрой тьму! Наполни глаз (светом)!  
+Освободи нас, как (освобождают) связанных петлей!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- गौरिवीतिः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+</div>
 </details>
 
 ## ७६ शंनो देवीर भिष्टय
@@ -5652,6 +6954,437 @@ Welch wahrer und erfreuendster der Tränke wird berauschen dich, Dass du auch fe
 शंनो॑ देवीर भिष्ट॑य॒ आपो॑भवन्तु पी॒तये॑ ।  
 शंयोर॒भिस्र॑वन्तुनः ॥
 </details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+शं नो देवीरभिष्टय आपो भवन्तु पीतये  
+शं योरभि स्रवन्तु नः
+</details>
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/04_shaM_no.md">
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - आपः
+- ऋषिः - त्रिशिरास्त्वाष्ट्रः सिन्धुद्वीपो वांबरीषः
+- छन्दः - गायत्री
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+शं᳓ नो देवी᳓र् अभि᳓ष्टय  
+आ᳓पो भवन्तु पीत᳓ये  
+शं᳓ यो᳓र् अभि᳓ स्रवन्तु नः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+abhíṣṭaye ← abhíṣṭi- (nominal stem)  
+{case:DAT, gender:F, number:SG}
+
+devī́ḥ ← devī́- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+śám ← śám (invariable)  
+{}
+
+ā́paḥ ← áp- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+bhavantu ← √bhū- (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+pītáye ← pītí- (nominal stem)  
+{case:DAT, gender:F, number:SG}
+
+abhí ← abhí (invariable)  
+{}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+śám ← śám (invariable)  
+{}
+
+sravantu ← √sru- (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+yós ← yós (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+शं नो॑ दे॒वीर॒भिष्ट॑य॒ आपो॑ भवन्तु पी॒तये॑ ।  
+शं योर॒भि स्र॑वन्तु नः ॥
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+शन्नो॑ दे॒वीर॒भिष्ट॑य॒ऽआपो॑ भवन्तु पी॒तये॑।  
+शंयोर॒भि स्र॑वन्तु नः ॥१२ ॥
+</details>
+
+<details><summary>मूलम् - काण्वम्</summary>
+
+शं नो॑ दे॒वीर॒भिष्ट॑य॒ आपो॑ भवन्तु पी॒तये॑ ।  
+शं योर॒भि स्र॑वन्तु नः ॥१२॥ १२
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+शन् नो॑ दे॒वीर् अ॒भिष्ट॑ये ।  
+आपो॑ भवन्तु पी॒तये॑ ।  
+शय्ँयोर् अ॒भि स्र॑वन्तु नः ।
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+शं नो॑ दे॒वीर॒भिष्ट॑य॒ आपो॑ भवन्तु पी॒तये॑।  
+शं योर॒भि स्र॑वन्तु नः ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+शम् । नः॒ । दे॒वीः । अ॒भिष्ट॑ये । आपः॑ । भ॒व॒न्तु॒ । पी॒तये॑ ।  
+शम् । योः । अ॒भि । स्र॒व॒न्तु॒ । नः॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- श᳓म्
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- देवीः᳓
+- अभि᳓ष्टये
+- आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- भवन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- पीत᳓ये
+- श᳓म्
+- योः᳓
+- अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
+- स्रवन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+शम्। नः॒। दे॒वीः। अ॒भिष्ट॑ये। आपः॑। भ॒व॒न्तु॒। पी॒तये॑। शंयोः। अ॒भि। स्र॒व॒न्तु॒। नः॒। १२।
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+शम्। नः॒। दे॒वीः। अ॒भिष्ट॑ये। आपः॑। भ॒व॒न्तु॒। पी॒तये॑। शम्। योः। अ॒भि। स्र॒व॒न्तु॒। नः॒।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *śaṃ* ← *śam*
+- \[noun\], nominative, singular, neuter
+- “luck; well-being; fortune.”
+
+_________
+
+- *no* ← *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *devīr* ← *devīḥ* ← *devī*
+- \[noun\], nominative, plural, feminine
+- “Parvati; queen; goddess; Devi.”
+
+_________
+
+- *abhiṣṭaya* ← *abhiṣṭaye* ← *abhiṣṭi*
+- \[noun\], dative, singular, feminine
+- “prevalence; protection.”
+
+_________
+
+- *āpo* ← *āpaḥ* ← *ap*
+- \[noun\], nominative, plural, neuter
+- “water; body of water; water; ap \[word\]; juice; jala.”
+
+_________
+
+- *bhavantu* ← *bhū*
+- \[verb\], plural, Present imperative
+- “become; be; originate; transform; happen; result; exist; be born;
+    be; be; come to life; grow; elapse; come to mind; thrive; become;
+    impend; show; conceive; understand; stand; constitute; serve; apply;
+    behave.”
+
+_________
+
+- *pītaye* ← *pīti*
+- \[noun\], dative, singular, feminine
+- “drinking; haritāla.”
+
+_________
+
+- *śaṃ* ← *śam*
+- \[noun\], accusative, singular, neuter
+- “luck; well-being; fortune.”
+
+_________
+
+- *yor* ← *yoḥ* ← *yos*
+- \[noun\], accusative, singular
+- “fortune.”
+
+_________
+
+- *abhi*
+- \[adverb\]
+- “towards; on.”
+
+_________
+
+- *sravantu* ← *sru*
+- \[verb\], plural, Present imperative
+- “discharge; issue; run; filter; discharge; liquefy; ejaculate; fail;
+    disappear; leak; fester.”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+देवीः- देव्य आपः आधारशक्तिधाराः। नः- अस्माकम्। अभिष्टये- सदिच्छायै। इष इच्छायाम्।  शम्- मङ्गळकारिण्यः। पीतये- अनुभूतये च। भवन्तु- सन्तु। शम्- चित्तशान्तिम्। योः- यावनं  चित्तवृत्तिभ्यः पृथक्करणम्। कुर्वन्। नः- अस्मान्। अभि स्रवन्तु- प्रवहन्तु॥४॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**नः** अस्माकं पापापनोदद्वारेण **शं** सुखं **भवन्तु** **देवीः** देव्यः **आपः**। **अभिष्टये** अस्मद्यज्ञाय भवन्तु । यज्ञाङ्गभावाय च भवन्त्वित्यर्थः । **पीतये** पानाय च भवन्तु । तथा **शम्** उत्पन्नानां रोगाणां शमनं **योः** यावनमनुत्पन्नानां पृथक्करणं च कुर्वन्तु । अपि च **नः** अस्माकम् **अभि** उपरि **स्रवन्तु** शुद्ध्यर्थं सिञ्चन्तु ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+शं नो देवीः।  
+अब्-देवत्या गायत्री।  
+सुख-रूपा अस्माकम् देवीः देव्यः अभिष्टये अभिषेकाय अभीष्टाय वा।  
+आपः भवन्तु पीतये पानाय च।  
+शं योः शमनाय रोगाणां पृथक्-करणाय भयानां वा।  
+अभिस्रवन्तु नः अस्माकम्॥ १२॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+अब्-देवत्या गायत्री।  
+देवीः देव्यो दीप्यमाना अपो नो ऽस्माकम् अभिष्टये अभिषेकायाभीष्टाय वा पीतये पानाय च शं सुख-रूपा भवन्तु।  
+अस्माकं स्नाने पाने चापः सुखयित्र्यो भवन्तु।  
+आपः शं योः रोगाणां शमनं भयानां यवनं पृथक्-करणं च अभिस्रवन्तु।  
+नो ऽस्माकं भय-रोग-नाशं कुर्वन्त्व् इत्य् [[अर्थः १२|अर्थः॥ १२॥]]
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+[[शँय्योर भिस्रवन्तु|शँय्योर् अभिस्रवन्तु]] नः [[॥ 1|॥]]  
+देवीः देव्यः देवन-शीला आपः नः अस्माकं पीतये पानाय अभिष्टये अभ्येषणाय [[इष्टार्थाभि- गमनाय|इष्टार्थाभिगमनाय]] च शं सुखं यथा भवति तथा भवन्तु ।  
+अपि च नः अस्माकं शंयोः रोगाणां शमनाय भयानां पृथक्-करणाय च अभिस्रवन्तु अभितः प्रवहन्तु ।
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+शं नो देवीर् अभिष्टय आपो भवन्तु पीतये ।
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+देवीः देव्यः 'वा छन्दसि' इति पूर्वसवर्णदीर्घत्वम् । नः अस्माकं आपः शं सुखहेतवो भवन्तु । अभिष्टये आभिमुख्येन देवान् यष्टुम् । यजेरिच्छतेर्वा क्तिन् । अभीष्टफलसिद्धये । पररूपं कतन्तवत् । किञ्च - पीतये पानाय च भवन्तु । किञ्च - उपजीव्याश्च भवन्तु लोकस्य । किञ्च - शं आगतानां रोगभयादीनां शमनम् । शाम्यतेः क्विप् । योः यावयितृता पृथक्करणमनागतानां तेषामुत्पत्तिनिरोधः । यौतेरसुनि गुणे अडभावश्छान्दसः । तदुभयमापः नः अस्माकं अभिस्रवन्तु आभिमुख्येन प्रसृतमुत्पादयन्तु ॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[197_11]** Ch एवेद्धेने
+
+- **[580_11]** Vgl. AV 1, 6, 1. (Cf. AV 1, 6, 1)
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+कैसे मनुष्य सुखों से युक्त होते हैं, इस विषय को अगले मन्त्र में कहा है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे जगदीश्वर वा विद्वन् ! जैसे (अभिष्टये) इष्ट सुख की सिद्धि के लिये (पीतये) पीने के अर्थ (देवीः) दिव्य उत्तम (आपः) जल (नः) हमको (शम्) सुखकारी (भवन्तु) होवें (नः) हमारे लिये (शंयोः) सुख की वृष्टि (अभि, स्रवन्तु) सब ओर से करें, वैसे उपदेश करो ॥१२ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो मनुष्य यज्ञादि से शुद्ध जलादि पदार्थों का सेवन करते हैं, उन पर सुखरूप अमृत की वर्षा निरन्तर होती है ॥१२ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+कीदृशा जनाः सुखसम्पन्ना भवन्तीत्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे जगदीश्वर विद्वन्वा ! यथाऽभिष्टये पीतये देवीरापो नः शं भवन्तु, नः शंयोर्वृष्टिमभिस्रवन्तु, तथोपदिशतम् ॥१२ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  ये यज्ञादिना शुद्धान् जलादिपदार्थान् सेवन्ते, तेषामुपरि सुखामृतस्य वृष्टिः सततं भवति ॥१२ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जी माणसे यज्ञ करून जल वगैरे पदार्थ शुद्ध करून त्यांचा स्वीकार करतात. त्यांच्यावर सदैव सुखरूपी अमृताची वृष्टी होते.
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+तत्र शंयोर् इत्यत्रोदात्तद्वयम् - तेन पदद्वयम् प्रतीयते। किञ्च, दयानन्दार्येण +एकपदम् इव व्याख्यातम्। कथम् इदम् उपपन्नम्?
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अपांनपात् सोम आपश्च देवताः
+- सिन्धुद्वीपं कृतिः, अथवा अथर्वा
+- गायत्री
+- जल चिकित्सा सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+आरोग्यता के लिये उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (देवीः) दिव्य गुणवाले (आपः) जल [जल के समान उपकारी पुरुष] (नः) हमारे (अभिष्टये) अभीष्ट सिद्धि के लिये और (पीतये) पान वा रक्षा के लिये (शम्) सुखदायक (भवन्तु) होवें। और (नः) हमारे (शम्) रोग की शान्ति के लिये और (योः) भय दूर करने के लिये (अभि) सब ओर से (स्रवन्तु) वर्षा करें ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  वृष्टि से जल के समान उपकारी पुरुष सबके दुःख की निवृत्ति और सुख की प्रवृत्ति में प्रयत्न करते रहें ॥१॥ मन्त्र १, यजुर्वेद ३६।१२। मन्त्र १-३ ऋग्वेद म० १० सू० ९ म० ४, ६, ७। तथा मन्त्र २, ३ ऋग्वेद म० १ सू० २३ म० २०, २१ हैं ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १−शम्। १।३।१। सुखं, सुखकारिण्यः। देवीः। १।४।३। वा छन्दसि। पा० ६।१।१०६। इति जसि पूर्वसवर्णदीर्घः। देव्यः। दिव्याः। अभिष्टये। अभि+इष वाञ्छायाम्-क्तिन्। शकन्ध्वादिषु पररूपं वक्तव्यम्। वा० पा० ६।१।९४। इति पररूपम्। अभीष्टसिद्धये। आपः। १।४।३। जलानि, जलवद् गुणिनः पुरुषाः। पीतये। घुमास्थागापाजहातिसां हलि। पा० ६।४।६६। इति पा पाने-क्तिनि प्रत्यये ईत्वम्। यद्वा। पा रक्षणे, ओप्यायी, प्यैङ् वृद्धौ वा-क्तिन्, क्तिच् वा। यथा। पः किच्च। उ० १।७१। इति पा-तु प्रत्ययः। पिबति पाति वा स पीतुः। कित्वाद् ईकारः। पानाय, रक्षणाय, वृद्धये। शम्। १।३।१। रोगशमनाय। योः। अन्येभ्योऽपि दृश्यन्ते। पा० ३।२।७५। इति यु मिश्रणामिश्रणयोः-विच्, सकारश्छान्दसः यद्वा। यु-डोस्। शंयोः....... शमनं च रोगाणां यावनं च भयानाम्, इति निरु०। ४।२१। भयपृथक्कारणाय। अभि। सर्वतः। स्रवन्तु। स्रु प्रस्रवणे। वर्पन्तु ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May the divine water be propitious to our worship, (may they be good) for our drinking; may they flowround us, and be our health and safety.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+This and previous three ṛcas are repeated at the daily ablutions of thebrāhmaṇas
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Let the goddesses, the Waters, be luck for us to prevail, for us to drink. Let them flow to us for luck and life.
+</details>
+
+<details><summary>Griffith</summary>
+
+The Waters. be to us for drink, Goddesses for our aid and bliss:  
+     Let them stream to us health and strength.
+</details>
+
+<details><summary>Griffith (माध्यन्दिनम्)</summary>
+
+May the celestial Waters, our helpers, be sweet for us to drink, And flow with health and strength to us.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May the divine Waters be for our aid, for our drinking;  
+may they stream blessing and well-being upon us!
+</details>
+
+<details><summary>Geldner</summary>
+
+Die Göttinnen sollen uns zu recht naher Hilfe, die Gewässer zum Trunke sein; Wohl und Heil sollen sie uns zuströmen.
+</details>
+
+<details><summary>Whitney</summary>
+
+**Translation**
+1. Be the divine waters weal for us in order to assistance, to drink;  
+weal \[and\] health flow they unto us.
+
+**Notes**
+The verse occurs further, without variants, in VS. (xxxvi. 12), TB. (i.  
+2. 1¹ et al.), TA. (iv. 42. 4), and Āp. (v. 4. 1); in SV. (i. 33) is  
+repeated *śáṁ nas* (instead of *ā́pas*) at beginning of **b**. The comm.  
+explains abhiṣṭi by abhiyajana!  
+  
+As to the prefixion of this verse to the whole text in a part of our  
+mss., see p. cxvi.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Zur Hülfe seien heilvoll uns die Himmelswasser und zum Trunk, Von ihnen ström' uns Segen zu.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+На счастье пусть будут нам богини (и) в помощь,  
+Воды (пусть будут нам) для питья!  
+Счастье и благо пусть струят они нам!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- आपः
+- त्रिशिरास्त्वाष्ट्रः सिन्धुद्वीपो वाम्बरीषः
+- गायत्री
+- षड्जः
+
+- आपो देवताः
+- दध्यङ्ङाथर्वण ऋषिः
+- गायत्री
+- षड्जः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (देवीः-आपः) दिव्यगुणवाले दृश्यमान स्नानयोग्य तथा पानयोग्य शरीर के अन्दर व्यापने योग्य जल (नः) हमारी (अभिष्टये) स्नानक्रिया के लिए और (पीतये) पानक्रिया के लिए (शं भवन्तु) कल्याणकारी होवें। वे जल (शंयोः-अभिस्रवन्तु) वर्तमान रोगों का शमन और भावी रोगों के भयों का पृथक्करण करें-उन्हें बाहर भीतर दोनों ओर से रिसावें-बहावें ॥४॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  जल का स्नान और पान करने से शरीर में वर्तमान रोगों का शमन और भावी रोगभयों का पृथक्करण हो जाता है तथा दोनों ही प्रकार स्नान और पान सुख-शान्ति को प्राप्त कराते हैं। इसी प्रकार आपजनों केसङ्गसे बाहरी पापसंस्पर्श का अभाव और भीतरी पापताप की उपशान्ति होती है। अध्यात्म से आपः-व्यापक परमात्मा के जगत् में प्रत्यक्षीकरण और अन्तरात्मा में साक्षात् अनुभव से सच्चा सुख और शान्ति की प्राप्ति होती है-अमृत की वर्षा होती है ॥४॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (देवीः-आपः) दिव्यगुणवत्यो दृश्यमानाः-स्नानार्हाः पानार्हा आपः (नः) अस्माकं (अभिष्टये) स्नानक्रियायै ‘अभिपूर्वात्ष्टै वेष्टने [भ्वादिः]ततः किः प्रत्ययः’। (पीतये) पानक्रियायै (शं भवन्तु) कल्याणरूपाः कल्याणकारिण्यो भवन्तु,ताः आपः (शंयोः) रोगाणां शमनं भयानां यावनं पृथक्करणं“शमनं च रोगाणां यावनं च भयानाम्” [निरु० ४।२१](../../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/अभिस्रवन्तु) अभितः-उभयतः स्रावयन्तु वाहयन्तु ॥४॥
+</details>
+</div>
 </details>
 
 ## ७७ ईशाना वार्या णां
@@ -5668,6 +7401,12 @@ Welch wahrer und erfreuendster der Tränke wird berauschen dich, Dass du auch fe
 
 ईशा॑ना॒ वार्या॑ णां॒ क्षय॑न्तीश्चर्षणीना॒म् ।  
 अ॒पोया॑चामि भेष॒जम् ॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+ईशाना वार्याणां क्षयन्तीश्चर्षणीनाम्  
+अपो याचामि भेषजम्
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/05_IshAnA_vAryANAM.md">
@@ -5936,6 +7675,16 @@ Die herrschen über schönes Gut, gebieten über alles Volk, Sie fleh' um Arzene
 
 सु॒मि॒त्रान॒ आप॒ओष॑धयस्सन्तु दुर्मि॒त्रा स्तस्मै॑भूयासु॒ र्यो॑ऽस्मान्द्वेष्टि॒ यंच॑ व॒यं॒द्विष्मः ।
 </details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+सुमित्रा न आप ओषधयस्सन्तु दुर्मित्रास्तस्मै भूयासुर्योऽस्मान् द्वेष्टि यं च वयं द्विष्मः
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+सु-मित्राः᳓ । नः । आ᳓पः । ओ᳓षधयः । सन्तु । दुः-मित्राः᳓ । त᳓स्मै । भूयासुः । यः᳓ । अस्मा᳓न् । द्वे᳓ष्टि । य᳓म् । च । वय᳓म् । द्विष्मः᳓ ।
+</details>
 </details>
 
 ## ७९ आपोहिष्ठाम योभुव स्तानऊर्जे
@@ -5951,6 +7700,12 @@ Die herrschen über schönes Gut, gebieten über alles Volk, Sie fleh' um Arzene
 <details><summary>मूलम् - १९४५</summary>
 
 आपो॒हिष्ठा॑म यो॒भुव॒ स्तान॑ऊ॒र्जे द॑धातन ॥ म॒हेरणा॑य॒ चक्ष॑से ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+आपो हि ष्ठा मयोभुवस्ता न ऊर्जे दधातन  
+महे रणाय चक्षसे
 </details>
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/01_Apo_hi.md">
@@ -6543,6 +8298,495 @@ Ihr Wasser seid erquickend ja, drum führet uns zu frischer Kraft, Damit wir hoh
 
 योव॑श्शि॒वत॑ मो॒रस॒ स्तस्य॑भाजय ते॒हनः॑ ॥ उ॒श॒तीरि॑व मा॒तरः॑ ।
 </details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+यो वश्शिवतमो रसस्तस्य भाजयतेह नः  
+उशतीरिव मातरः
+</details>
+
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/02_yo_vaH.md">
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - आपः
+- ऋषिः - त्रिशिरास्त्वाष्ट्रः सिन्धुद्वीपो वांबरीषः
+- छन्दः - गायत्री
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+यो᳓ वः शिव᳓तमो र᳓सस्  
+त᳓स्य भाजयतेह᳓ नः  
+उशती᳓र् इव मात᳓रः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+rásaḥ ← rása- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+śivátamaḥ ← śivátama- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+vaḥ ← tvám (pronoun)  
+{case:ACC, number:PL}
+
+yáḥ ← yá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+bhājayata ← √bhaj- (root)  
+{number:PL, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+ihá ← ihá (invariable)  
+{}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+tásya ← sá- ~ tá- (pronoun)  
+{case:GEN, gender:M, number:SG}
+
+iva ← iva (invariable)  
+{}
+
+mātáraḥ ← mātár- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+uśatī́ḥ ← √vaś- (root)  
+{case:NOM, gender:F, number:PL, tense:PRS, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+यो वः॑ शि॒वत॑मो॒ रस॒स्तस्य॑ भाजयते॒ह नः॑ ।  
+उ॒श॒तीरि॑व मा॒तरः॑ ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+यो व॑श्शि॒वत॑मो॒ रस॒स्तस्य॑ भाजयते॒ह नः॑ ।  
+उ॒श॒तीरि॑व मा॒तरः॑ ।
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+यो वः॑ शि॒वत॑मो॒ रस॒स्तस्य॑ भाजयते॒ह नः॑।  
+उ॑श॒तीरि॑व मा॒तरः॑ ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+यः । वः॒ । शि॒वऽत॑मः । रसः॑ । तस्य॑ । भा॒ज॒य॒त॒ । इ॒ह । नः॒ ।  
+उ॒श॒तीःऽइ॑व । मा॒तरः॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- यः᳓
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- शिव᳓-तमः (तमप् पित् अनुदात्तः पा॰ ३.१.४)
+- र᳓सः
+- त᳓स्य
+- भाजयत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- इह᳓
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- उशतीः᳓-इव (इव अनुदात्तम् पा॰ ८.१.१८)
+- मात᳓रः
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+यः। वः॒। शि॒वत॑म॒ इति॑ शि॒वऽत॑मः। रसः॑। तस्य॑। भा॒ज॒य॒त॒। इ॒ह। नः॒। उ॒श॒तीरि॒वेत्यु॑श॒तीःऽइ॑व। मा॒तरः॑। ५१।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+यः। वः। शि॒वत॑म॒ इति॑ शि॒वत॑मः। रसः॑। तस्य॑। भा॒जयत। इ॒ह। नः॒। उ॒श॒तीरि॒वेत्यु॑श॒तीःऽइ॑व। मा॒तरः॑। २।
+
+उ॒श॒तीरिवेत्यु॑श॒तीःऽइ॑व। मा॒तरः॑। १५।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- शिव᳓तमः (तमप् पित् अनुदात्तः पा॰ ३.१.४)
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+यः । वः॒ । शि॒वत॑म॒ इति॑ शि॒व-त॒मः॒ । रसः॑ । तस्य॑ । भा॒ज॒य॒त॒ । इ॒ह । नः॒ ॥ उ॒श॒तीः । इ॒व॒ । मा॒तरः॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- उशतीः᳓
+- इव (अनुदात्तम्, पा॰ ८.१.१८)
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+यः। वः॒। शि॒वऽत॑मः। रसः॑। तस्य॑। भा॒ज॒य॒त॒। इ॒ह। नः॒। उ॒श॒तीःऽइ॑व। मा॒तरः॑।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *yo* ← *yaḥ* ← *yad*
+- \[noun\], nominative, singular, masculine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *vaḥ* ← *tvad*
+- \[noun\], genitive, plural
+- “you.”
+
+_________
+
+- *śivatamo* ← *śivatamaḥ* ← *śivatama*
+- \[noun\], nominative, singular, masculine
+
+_________
+
+- *rasas* ← *rasaḥ* ← *rasa*
+- \[noun\], nominative, singular, masculine
+- “mercury; juice; medicine; rasa; alchemy; liquid; Rasa; mahārasa;
+    taste; broth; elixir; resin; rasa; essence; six; water; soup; liquid
+    body substance; rasa; formulation; myrrh; rasa \[word\]; amṛta;
+    purpose; delight; solution; milk; beverage; alcohol; sap; nectar;
+    Rasātala.”
+
+_________
+
+- *tasya* ← *tad*
+- \[noun\], genitive, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *bhājayateha* ← *bhājayata* ← *bhājay* ← *√bhaj*
+- \[verb\], plural, Present imperative
+- “distribute.”
+
+_________
+
+- *bhājayateha* ← *iha*
+- \[adverb\]
+- “here; now; in this world; now; below; there; here; just.”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *uśatīr* ← *uśatīḥ* ← *vaś*
+- \[verb noun\], nominative, plural
+- “desire; agree; call; care; like; love.”
+
+_________
+
+- *iva*
+- \[adverb\]
+- “like; as it were; somehow; just so.”
+
+_________
+
+- *mātaraḥ* ← *mātṛ*
+- \[noun\], nominative, plural, feminine
+- “mother; mātṛkā; mātṛ \[word\]; parent; Salvinia cucullata Roxb.;
+    Citrullus colocynthis Schrad.; cow.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+वः- युष्माकम्। यः। शिवतमः- मङ्गळमयः। रसः। तस्य। नः- अस्मान्। इह- अत्र। भाजयत-  सेवां कारयत। उशतीः- कामयमानाः। मातरः- अम्बाः। इव भवथ॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे आपः **वः** युष्माकं स्वभूतः **यः** **रसः** **शिवतमः** सुखतमः **इह** अस्मिल्ँलोके **तस्य** तं रसं **नः** अस्मान् **भाजयत** सेवयत । उपयोजयतेत्यर्थः। तत्र दृष्टान्तः । **उशतीरिव** उशत्य इव पुत्रसमृद्धिं कामयमानाः **मातरः** स्तन्यरसं यथा भाजयन्ति प्रापयन्ति तद्वत् ॥
+
+________________
+यो युष्माक्रं शिवतमः शान्ततमः सुखैकहेतुर्यो रसोऽस्ति, इहास्मिन्कर्मणि नोऽस्मांस्तस्य भाजयत (तं) रसं प्रापयत।   तत्र दृष्टान्तः—उशतीरिव मातर इति।   कामयमानाः प्रीतियुक्ता मातरो यथा वत्सान्स्वकीयस्तन्यरसं प्रापयन्ति तद्वत्।
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+12यो वः युष्माकं शिवतमो रसः तं अस्मात् भाजयत इह कर्मणि । तस्य वा एकदेशमस्मान् प्रापयत उशतीव कामयमाना मातर इवेति द्वितीया ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+यो वः यश् च वः युष्माकं शिवतमः शान्ततमः रसः।  
+तस्य भाजयत भागिनः कुरुत।  
+इहैव स्थितान् नः अस्मान् उशतीर् इव।  
+‘वश कान्तौ’। कृत-संप्रसारणस्यैतद् रूपम्। कामयमाना इव मातरः। मातृ-शब्दः संबन्ध-वचनः।  
+यथा कामयमाना मातरः पुत्रस्य कल्याणं तैस् तैर् अर्थैर् भाजयेयुः एवं भाजयत॥५१॥  
+आपो हि ष्ठेति तिस्रश् च व्याख्याताः॥ १४॥॥ १५॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+हे आपः, वो युष्माकं यः शिवतमः शान्ततमः सुखैक-हेतू रसो ऽस्ति इहास्मिन् कर्मणि इह लोके वा स्थितान् नो ऽस्मान् तस्य रसस्य भाजयत भागिनः कुरुत।  
+तं रसं प्रापयतेति भावः। कर्मणि षष्ठी। तत्र दृष्टान्तः।  
+उशतीर् मातर इव उशन्ति ता उशत्यः ‘वा छन्दसि’ (पा॰ ६। १। १०६) इति दीर्घः।  
+‘वश कान्तौ’ इत्य् अस्माच् छतृ-प्रत्ययान्तात् ‘उगितश्च’ [[(पा॰ ४। १.६)|(पा॰ ४। १। ६)]] इति ङीप्।  
+उशत्यः कामयमानाः प्रीति-युक्ता मातरो यथा स्वकीय-स्तन्य-रसं बालं पाययन्ति ।  
+तद्वत्॥५१॥
+
+आपो हि ष्टा तृचो व्याख्यातः [अ॰ ११ । क॰ ५०-५२] ॥ १४ ॥ १५ ॥ १६ ॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+अथ द्वितीयः यो वः शिवतमो रसस् तस्य भाजयतेह नः ।  
+उशतीर् इव मातरः ' इति ।  
+'वः युष्माकं शिवतमः सुखैक-हेतुः 'यः 'रसः अस्ति सः इह अस्मिन् कर्मणि नः अस्मान् तस्य भाजयत तं रसं प्रापयत ।  
+तत्र दृष्टान्तः - 'उशतीः 'इव 'मातरः कामयमानाः प्रीति-युक्ता मातरो यथा [[स्वकी यस्तन्यरसं|स्वकीय-स्तन्य-रसं]] पाययन्ति तद्वत् ॥ २ ॥
+
+पालाश-त्वग्भिः क्वथितम् उदकं हे आपः, वः युष्माकं यः रसः शिवतमः अतिशयेन सुख-प्रदः तस्य रसस्य “क्रिया-ग्रहणं वक्तव्यम्" इति कर्मणः सम्प्रदानत्वात् चतुर्थ्य्-अर्थे षष्ठी ।  
+तं रसं नः अस्मान् इह अस्मिन् यज्ञे [[भाज- यत|भाजयत]] प्रापयत ।  
+तत्र दृष्टान्तः - उशत्यः कामयमानाः पुत्रेषु स्नेहं कुर्वाणाः मातर इव ।  
+ताः यथा शिशुं स्तन्यं पाययन्ति एवम् एव युष्माकं स्तन्य-भूतं रसम् अस्मान् पाययन्तु इति भावः ।
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+'यो वः शिवतमो रसः' इति ।  
+वः युष्माकं यः शिवतमः शिवो रसः, शिवतरो रसः, शिवतमो रसः, शान्ततमः रसः ।  
+तस्य भाजयत तस्य रसस्य भागिनः कुरुत ।  
+इह नः इहैव जीवतः स्थितान् नः अस्मान् तद् भाग-संपन्नान् कुरुत ।  
+'उशतीर् इव मातरः' । वश कान्तौ । कृद्-असंप्रसारणस्यैतद् रूपम् ।  
+'उशतीः कामयमानाः मातरः इव [[पुत्र स्थ|पुत्रस्य]] हितं कामयमानाः मातर इव ।  
+यथा पुत्रस्य हितं मातरः स्वयम् एव कामयन्त्यः [[तत्तःप्राप्ति-साधनानि|तत्-तत्-प्राप्ति-साधनानि]] संपादयन्ति तथा ऽस्माकम् अपि सर्वं सुख-साधनं यूयम् एव संपादयतेति भावः ॥ २ ॥  
+भवताम् ॥ १२ ॥  
+शं नो देवीर् अभिष्टय आपो भवन्तु पीतये ।
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+यो युष्माक्रं शिवतमः शान्ततमः सुखैकहेतुर्यो रसोऽस्ति, इहास्मिन्कर्मणि नोऽस्मांस्तस्य भाजयत (तं) रसं प्रापयत।   तत्र दृष्टान्तः—उशतीरिव मातर इति।   कामयमानाः प्रीतियुक्ता मातरो यथा वत्सान्स्वकीयस्तन्यरसं प्रापयन्ति तद्वत्।
+</details>
+
+<details><summary>भट्टभास्कर-टीका (तैत्तिरीया)</summary>
+
+युष्माकं शिवतमो रसः तमस्मान् सेवयत । इहास्मिन्कर्मणि कामयमानाः स्नेहवत्यो मातर इव ।
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[519_11]** Dieser und der folgende Vers fehlen in W1ß ganz; cf. RV 10,9, 2 and 3. (This and the following verse are completely missing in W1ß; cf. RV 10,9, 2 and 3.)
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे श्रेष्ठ स्त्रियो ! (यः) जो (वः) तुम्हारा (शिवतमः) अतिशय कल्याणकारी (रसः) आनन्दवर्द्धक स्नेहरूप रस है (तस्य) उसका (इह) इस जगत् में (नः) हमको (उशतीरिव, मातरः) पुत्रों की कामना करनेवाली माताओं के तुल्य (भाजयत) सेवा कराओ ॥१५ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में उपमालङ्कार है। जो होम आदि से जल शुद्ध किये जावें तो ये माता जैसे सन्तानों वा पतिव्रता स्त्रियाँ अपने पतियों को सुखी करती हैं, वैसे सब प्राणियों को सुखी करते हैं ॥१५ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं, मा.) - भावार्थः</summary>
+
+भावार्थभाषाः -  यदि होमादिनाऽऽपः शुद्धाः क्रियेरँस्तर्ह्येता मातरोऽपत्यानीव पतिव्रता पतीनिव सर्वान् प्राणिनस्सुखयन्ति ॥१५ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर भी वही उक्त विषय अगले मन्त्र में कहा है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे स्त्रियो ! (वः) तुम्हारा और (नः) हमारा (इह) इस गृहाश्रम में (यः) जो (शिवतमः) अत्यन्त सुखकारी (रसः) कर्त्तव्य आनन्द है (तस्य) उस का (मातरः) (उशतीरिव) जैसे कामयमान माता अपने पुत्रों को सेवन करती है, वैसे (भाजयत) सेवन करो ॥५१ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  स्त्रियों को चाहिये कि जैसे माता-पिता अपने पुत्रों का सेवन करते हैं, वैसे अपने-अपने पतियों की प्रीतिपूर्वक सेवा करें, ऐसे ही अपनी-अपनी स्त्रियों की पति भी सेवा करें। जैसे प्यासे प्राणियों को जल तृप्त करता है, वैसे अच्छे स्वभाव के आनन्द से स्त्री-पुरुष भी परस्पर प्रसन्न रहें ॥५१ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+पुनस्तमेव विषयमाह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे स्त्रियः ! वो न इह यः शिवतमो रसोऽस्ति तस्य मातरः पुत्रानुशतीरिव भाजयत ॥५१ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  स्त्रीभिर्मातापितरौ पुत्रानिव स्वं स्वं पतिं स्वा स्वा पत्नी प्रीत्या सेवताम्। एवमेव स्वां स्वां स्त्रियं पतिश्च। यथा जलानि तृषातुरान् प्राणिनस्तृप्यन्ति, तथैव सुशीलतयानन्देन तृप्ताः सन्तु ॥५१ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  ज्याप्रमाणे आई-वडील आपल्या संतानांशी प्रेमाने वागतात त्याप्रमाणेच स्त्रियांनी आपल्या पतींशी वागून त्यांची सेवा करावी. पतींनीही आपापल्या पत्नींची सेवा करावी. ज्याप्रमाणे तृषार्त प्राण्यांना जल तृप्त करते त्याप्रमाणे चांगल्या स्वभावाच्या स्त्री-पुरुषांनी परस्पर प्रसन्न व आनंदी राहावे.
+
+भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. जसे माता आपल्या संतानांना किंवा पतिव्रता स्रिया आपल्या पतींना सुखी करतात तसे जे लोक होम वगैरे करून जलशुद्धी करतात ते सर्व प्राण्यांना सुखी करतात.
+</details>
+
+<details><summary>हरदत्तः</summary>
+
+य इति ॥ वः युष्माकं सम्बन्धी यश्शिवतमो रसः तस्य तृतीयार्थे षष्ठी, तेन रसेन नः अस्मान् भाजयत सः यथा अस्मान्भजते तथा कुरुत इह लोके उशतीः कामयमाना इव मातरो यथा मातरोवत्सला भूत्वा स्तन्यं प्रापयन्ति तद्वत् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अपांनपात् सोम आपश्च देवताः
+- सिन्धुद्वीपम्
+- गायत्री
+- जल चिकित्सा सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+बल की प्राप्ति के लिये उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे मनुष्यो !] (यः) जो (वः) तुम्हारा (शिवतमः) अत्यन्त सुखकारी (रसः) रस है, (इह) यहाँ [संसार में] (नः) हमको (तस्य) उसका (भाजयत) भागी करो, (इव) जैसे (उशतीः) प्रीति करती हुई (मातरः) माताएँ ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जैसे माताएँ प्रीति के साथ सन्तानों को सुख देती हैं और जैसे जल संसार में उपकारी पदार्थ है, वैसे ही सब मनुष्य परस्पर उपकारी बन कर लाभ उठावें और आनन्द भोगें ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−शिव-तमः। अतिशायने तमबिष्ठनौ। पा० ५।३।५५। इति तमप्। अतिशयेन कल्याणकरः। रसः। रस आस्वादे−अच्। सारः। भाजयतम्। हेतुमति च। पा० ३।१।२६। इति भज सेवायां−णिच्-लोट्। भागिनः कुरुत। सेवयत। उशतीः। वश कान्तौ=अभिलाषे-शतृ। उगितश्च। पा० ४।१।६। इति ङीप्। वा छन्दसि। पा० ६।१।१०६। इति जसि पूर्वसवर्णदीर्घः। उशत्यः, कामयमानाः, प्रीतियुक्ताः। मातरः। १।२।१। जनन्यः ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Give us to partake in this world of your most auspicious **Soma**, like affectionate mothers.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Your most beneficent juice—make us have a share in that here,  
+like eager mothers (their milk).
+</details>
+
+<details><summary>Griffith</summary>
+
+Give us a portion of the sap, the most auspicious that ye have,  
+     Like mothers in their longing love.
+</details>
+
+<details><summary>Keith</summary>
+
+The most auspicious flavour that is yours,  
+Accord to us here,  
+Like eager mothers.
+</details>
+
+<details><summary>Griffith (माध्यन्दिनम्)</summary>
+
+Give us a portion, etc., as in XI. 51.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Whatever is your most auspicious essence, share it with us here,  
+like loving mothers.
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+Whatever most auspicious sap is yours, make us partake of it here,  
+like loving mothers!
+</details>
+
+<details><summary>Geldner</summary>
+
+Was euer angenehmstes Naß ist, des machet uns hier teilhaftig wie die liebevollen Mütter ihrer Milch!
+</details>
+
+<details><summary>Whitney</summary>
+
+**Translation**
+2. What is your most propitious savor (*rása*), of that make us share  
+here, like zealous mothers.
+
+**Notes**
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Here grant to us a share of dew, that most auspicious dew of yours, Like mothers in their longing love.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Welch segenreichster Saft euch ist, an dem lasst Theil uns haben hier, Den liebevollen Müttern gleich.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Какая у вас самая целительная влага,  
+Наделите нас ею здесь,  
+Как любящие матери!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- आपः
+- त्रिशिरास्त्वाष्ट्रः सिन्धुद्वीपो वाम्बरीषः
+- गायत्री
+- षड्जः
+
+- आपो देवताः
+- सिन्धुद्वीप ऋषिः
+- गायत्री
+- षड्जः
+
+- आपो देवताः
+- सिन्धुद्वीप ऋषिः
+- गायत्री
+- षड्जः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वः) हे जलों ! तुम्हारा (यः) जो (शिवतमः-रसः) अत्यन्त कल्याणसाधक रस है-स्वाद है (तस्य नः) उसे हमें (इह) इस शरीर में (भाजयत) सेवन कराओ (उशतीः-मातरः-इव) पुत्रसमृद्धि को चाहती हुई माताओं के समान, वे जैसेअपना दूध पुत्र को सेवन कराती हैं-पिलाती हैं ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  जलों के अन्दर तृप्तिकर स्वाद है, जोकि सुख देनेवाला है और भोजन को रस में परिणत करता है। इसी प्रकार आप विद्वान् जनों का ज्ञानरस आत्मा को सुख वा जीवन देता है। उनके उपदेशों का श्रवण करना चाहिये ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वः) हे आपः ! युष्माकं (यः) यः खलु (शिवतमः-रसः) कल्याणतमोऽतिकल्याणसाधको रसोऽस्ति (तस्य नः) तम् “व्यत्ययेन षष्ठी” नोऽस्मान् (इह) अस्मिन् शरीरे (भाजयत) सेवयत (उशतीः-मातरः-इव) पुत्रसमृद्धिं कामयमाना मातर इव, यथा ताः स्वस्तन्यं रसं दुग्धं पुत्रं भाजयन्ति पाययन्ति तद्वत् ॥२॥
+</details>
+</div>
 </details>
 
 ## ८१ तस्मा अरंगमामवो यस्यक्ष
@@ -6557,6 +8801,14 @@ Ihr Wasser seid erquickend ja, drum führet uns zu frischer Kraft, Damit wir hoh
 <details><summary>मूलम् - १९४५</summary>
 
 तस्मा॒ अरं॑गमामवो॒ यस्य॒क्ष या॑य॒जिन्व॑थ॒ ॥ २०५॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+तस्मा अरं गमाम वो यस्य क्षयाय जिन्वथ  
+आपो जनयथा च नः
+
+- *Resnick n.958:* VMP divides this verse making the second line the first line of chapter 206. The numbering is adjusted so that the complete verse comes at the end of chapter 205.
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
@@ -6585,6 +8837,12 @@ Ihr Wasser seid erquickend ja, drum führet uns zu frischer Kraft, Damit wir hoh
 
 आपो॑ ज॒नय॑ थाचनः ।  
 पृ॒थिवी॒शा॒न्ता साग्निना॑शा॒न्ता सामे॑ शा॒न्ता शुचग्ं॑ शमयतु ॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+पृथिवी शान्ता साग्निना शान्ता सा मे शान्ता शुचँ शमयतु  
+अन्तरिक्षँ शान्तं तद्वायुना शान्तं तन्मे शान्तँ शुचँ शमयतु
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/13 व्यत्यस्त-स्वराः)</summary>
@@ -6619,6 +8877,11 @@ Ihr Wasser seid erquickend ja, drum führet uns zu frischer Kraft, Damit wir hoh
 
 अ॒न्तरि॑क्षग्ं शा॒न्तंतद्वा॒युना॑शा॒न्तं तन्मे॑शा॒न्तग्ं शुचग्ं॑ शमयतु ।  
 द्याश्शा॒न्तासा ऽऽदित्ये॒न॑ शा॒न्ता सामे॑शा॒न्ता शुचग्ं॑ शमयतु ॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+द्यौश्शान्ता सादित्येन शान्ता सा मे शान्ता शुचँ शमयतु
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/21 व्यत्यस्त-स्वराः)</summary>
@@ -6659,6 +8922,14 @@ Ihr Wasser seid erquickend ja, drum führet uns zu frischer Kraft, Damit wir hoh
 <details><summary>मूलम् - १९४५</summary>
 
 पृ॒थिवी॒शान्ति॑ र॒न्तरि॑क्ष॒ग्ं॒ शा॒न्ति र्यौश्शान्ति॒ र्दिश॒श्शान्ति॑ रवान्तरदि॒शाश्शान्ति॑ र॒ग्निश्शान्ति॑ र्वा॒युश्शान्ति॑ रादि॒त्यश्शान्ति॑ श्च॒न्द्रमा॒श्शान्ति॒ र्नक्ष॑त्राणि॒शान्ति॒ राप॒श्शान्ति॒ रोष॑ धय॒श्शान्ति॒ र्वन॒स्पत॑य॒श्शान्ति॒ गौश्शान्ति॑ र॒जाश्शा॒न्ति रश्व॒श्शान्ति॒ पुरु॑ष॒श्शान्ति॒ र्ब्रह्म॒शान्ति॑ र्ब्राह्म॒णश्शान्ति॒ श्शान्ति॑ रे॒वशान्ति॒ श्शा न्ति॑र्मेअस्तु॒ शान्तिः॑ ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+**8.1.206.3** पृथिवी शान्तिरन्तरिक्षँ शान्तिर्द्यौश्शान्तिर्  
+**8.1.206.4** दिशश्शान्तिरवान्तरदिशाश्शान्तिरग्निश्शान्तिर्वायुश्शान्तिरादित्यश्शान्तिश्चन्द्रमाश्शान्तिर्नक्षत्राणि शान्तिर्  
+**8.1.206.5** आपश्शान्तिरोषधयश्शान्तिर्वनस्पतयश्शान्तिर्  
+**8.1.206.6** गौश्शान्तिरजा शान्तिरश्वश्शान्तिः पुरुषश्शान्तिर्ब्रह्मा शान्तिर्ब्राह्मनश्शान्तिश्शान्तिरेव शान्तिश्शान्तिर्मे अस्तु शान्तिः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/52 व्यत्यस्त-स्वराः)</summary>
@@ -6732,6 +9003,11 @@ Ihr Wasser seid erquickend ja, drum führet uns zu frischer Kraft, Damit wir hoh
 तया॒ऽहग्ं शा॒न्त्या स॑र्वशा॒न्त्या मह्यं॑द्वि॒पदे॒ चतु॑ष्पदेच॒ शान्तिं॑ करोमि॒ शान्ति॑र्मेअस्तु॒ शान्तिः॑ ॥
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+तयाहँ शान्त्या सर्वशान्त्या मह्यं द्विपदे चतुष्पदे च शान्तिं करोमि शान्तिर्मे अस्तु शान्तिः
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 1/16 व्यत्यस्त-स्वराः)</summary>
 
 - त᳓या (*TS*-59/4763, *RV*-10/3136, *TB*-22/2574, *TK*-36/357, *AV*-29/3166, *SB-M*-83/20476, *SB-K*-95/20296, *VS-M*-23/778, *VS-K*-20/628, *KS*-17/1001, *MS*-67/5316)
@@ -6765,6 +9041,11 @@ Ihr Wasser seid erquickend ja, drum führet uns zu frischer Kraft, Damit wir hoh
 <details><summary>मूलम् - १९४५</summary>
 
 एह॒श्रीश्च॒ ह्रीश्च॒ धृतिश्च॑ तपो॑मे॒धा प्रति॑ष्ठा श्र॒द्धास॒त्यं धर्म॑श्चै॒तानि॒ मोत्ति॑ष्ठन्त॒ मनू ति॑ष्ठन्तु॒ मा॒मा॒ग्ं॒ श्रीश्चह्री॒श्च धृ॑ति॒श्च तपो॑मे॒धा प्र॑ति॒ष्ठा श्र॒द्धा॒सत्यं धर्म॑श्चै॒तानि॑ मा॒माहा॑सिषुः ।
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+एह श्रीश्च ह्रीश्च धृतिश्च तपो मेधा प्रतिष्ठा श्रद्धा सत्यं धर्मश्चैतानि मोत्तिष्ठन्तमनूत्तिष्ठन्तु मा माँ श्रीश्च ह्रीश्च धृतिश्च तपो मेधा प्रतिष्ठा श्रद्धा सत्यं धर्मश्चैतानि मा मा हासिषुः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 9/39 व्यत्यस्त-स्वराः)</summary>
@@ -6823,6 +9104,11 @@ Ihr Wasser seid erquickend ja, drum führet uns zu frischer Kraft, Damit wir hoh
 <details><summary>मूलम् - १९४५</summary>
 
 उदायु॑षा स्वा॒युषो दोष॑धीना॒ग्ं॒ रसे॒नो त्प॒र्जन्य॑स्य॒ शुष्मे॒णोद॑स्था म॒मृता॒ग्ं अनु॑ ॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+उदायुषा स्वायुषोदोषधीनाँ रसेनोत्पर्जन्यस्य शुष्मेणोदस्थाममृता(ग्)मनु
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 3/14 व्यत्यस्त-स्वराः)</summary>
@@ -6934,6 +9220,14 @@ Up have I arisen along with the immortals.
 पश्ये॑म श॒रद॑श्श॒तं जीवे॑म श॒रद॑श्श॒तं नन्दा॑म श॒रद॑श्श॒तं मोदा॑म श॒रद॑श्श॒तं भवा॑म श॒रद॑श्श॒तग्ं शृ॒णवा॑म श॒रद॑श्श॒तं प्रब्र॑वाम श॒रद॑श्श॒त मजी॑ता स्स्याम श॒रद॑श्श॒तं ज्योक्च॒ सूर्यं॑दृ॒शे ॥
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+तच्चक्षुर्देवहितं पुरस्ताच् छुक्रमुच्चरत्  
+पश्येम शरदश्शतं जीवेम शरदश्शतं नन्दाम शरदश्शतं मोदाम शरदश्शतं भवाम शरदश्शतँ शृणवाम शरदश्शतं प्रब्रवाम शरदश्शतमजीतास्स्याम शरदश्शतं ज्योक्च सूर्यं दृशे
+
+- *Resnick n.959:* RV omits
+</details>
+
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_05/12_tachchaxurdevahitam_purastAchChukramuchcharat.md">
 <details><summary>मूलम्</summary>
 
@@ -7010,6 +9304,11 @@ Up have I arisen along with the immortals.
 यउद॑गा न्मह॒तो ऽर्णवा॑ द्वि॒भ्राज॑मान स्सरि॒रस्य॒मध्या॒ थ्समा॑वृष॒भो लो॑हिता॒क्ष स्सूर्यो॑विप॒श्चि न्मन॑सा पुनातु ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+य उदगान्महतोऽर्णवाद्विभ्राजमानस्सरिरस्य मध्यात्स मा वृषभो लोहिताक्षस्सूर्यो विपश्चिन्मनसा पुनातु
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 4/12 व्यत्यस्त-स्वराः)</summary>
 
 - य᳓उ᳓दगान्महतो᳓ → **य᳓उदगान्महतो** (अनेकोदात्त-दोषः पा॰ ६.१.१५८)
@@ -7039,6 +9338,13 @@ Up have I arisen along with the immortals.
 <details><summary>मूलम् - १९४५</summary>
 
 ब्रह्म॑ण॒ श्चोत॑न्यसि॒ ब्रह्म॑ण आणी॒स्थो॒ ब्रह्म॑ण आ॒वप॑नमसि धारि॒तेयं पृ॑थि॒वी ब्रह्म॑णाम॒ही धा॑रि॒ तमे॑नेन म॒हद॒न्तरि॑क्षं॒ दिवं॑दाधार पृथिवी॒ग्ं सदे॑वां॒ यद॒हं वेद॒ तद॒हं धा॑रयाणि॒ मामद्वेदोऽधि॒ विस्र॑सत् ॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+ब्रह्मणश्श्चोतन्य् असि ब्रह्मण आणी स्थो ब्रह्मण आवपनमसि धारितेयं पृथिवी ब्रह्मणा मही धारितमेनेन महदन्तरिक्षं दिवं दाधार पृथिवीँ सदेवां यदहं वेद तदहं धारयाणि मा मद्वेदोऽधि विस्रसत्
+
+- *Resnick n.960:* VMP: brahmaṇa ścotany
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 1/35 व्यत्यस्त-स्वराः)</summary>
@@ -7097,6 +9403,11 @@ Up have I arisen along with the immortals.
 आ॒भिर्गी॒र्भि र्यदतो॑नऊ॒न माप्या॑य यहरिवो॒ वर्ध॑मानः ॥
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+मेधामनीषे माविशताँ समीची भूतस्य भव्यस्यावरुद्ध्यै सर्वमायुरयाणि सर्वमायुरयाणि
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - 2/25 व्यत्यस्त-स्वराः)</summary>
 
 - मेधा᳓ (*TS*-3, *RV*-2, *AV*-1, *SB-M*-2, *SB-K*-2, *VS-M*-7, *VS-K*-3)
@@ -7141,6 +9452,12 @@ Up have I arisen along with the immortals.
 य॒दास्तो॒तृभ्यो॒ म॑हिगो॒त्रा रु॒जासि॑ भूयि ष्ठ॒भाजो॒ अध॑ तेस्याम ।
 </details>
 
+<details><summary>मूलम् - Resnick</summary>
+
+आभिर्गीर्भिर्यदतो न ऊनमाप्यायय हरिवो वर्धमानः  
+यदा स्तोतृभ्यो महि गोत्रा रुजासि भूयिष्ठभाजो अध ते स्याम
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
 - यदा᳓ (*TS*-16, *RV*-40, *TB*-21, *AV*-23, *SB-M*-219, *SB-K*-194, *VS-M*-4, *VS-K*-4, *KS*-12, *MS*-47)
@@ -7171,6 +9488,12 @@ Up have I arisen along with the immortals.
 
 ब्रह्म॒ प्रावा॑दिष्म॒ तन्नो॒ माहा॑सीत् ।  
 ॐ शान्ति॒ शान्ति॒ शान्तिः॑ ॥ २०६॥
+</details>
+
+<details><summary>मूलम् - Resnick</summary>
+
+ब्रह्म प्रावादिष्म तन्नो मा हासीत्  
+ओं शान्तिश्शान्तिश्शान्तिः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - 1/11 व्यत्यस्त-स्वराः)</summary>

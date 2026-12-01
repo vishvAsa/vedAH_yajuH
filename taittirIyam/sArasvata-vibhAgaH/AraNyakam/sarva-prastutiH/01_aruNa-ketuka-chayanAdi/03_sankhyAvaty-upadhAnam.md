@@ -482,7 +482,7 @@ Von den zugleich erzeugten [Jahreszeiten] nennen sie die siebente [den Schaltmon
 
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक् (3/11 व्यत्यस्त-स्वराः)</summary>
 
-को᳓ [[नु|नु᳓]] मर्या अ᳓मिथितः ।  
+को᳓ नु᳓ मर्या अ᳓मिथितः ।  
 स᳓खा स᳓खायमब्रवीत् ।  
 [[ज᳓हाको|जहा᳓ को᳓]]+++(भास्कर-सायणौ "जहाकः")+++ अस्म᳓दीषते ।
 </details>
