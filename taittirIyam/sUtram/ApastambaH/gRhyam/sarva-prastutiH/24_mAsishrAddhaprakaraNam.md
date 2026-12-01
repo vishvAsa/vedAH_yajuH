@@ -6,9 +6,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 ## २१ ०१ मासिश्राद्धस्यापरपक्षे
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_01_mAsishrAddhasyAparapaxe.md">
-
-मासि श्राद्धस्यापरपक्षे यथोपदेशं कालाः १  
-
+मासि श्राद्धस्यापरपक्षे यथोपदेशं कालाः १
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_01_mAsishrAddhasyAparapaxe.md">
@@ -17,6 +15,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 <details><summary>Oldenberg</summary>
 
 1. [^1]  The times for the monthly Śrāddha are in the second fortnight (of the month), as they are stated.
+
 
 [^1]:  21, 1. Comp. Dharmaśāstra II, 7, 16, 8 seq.; Sacred Books, vol. ii, p. 139. Comp. Professor Bühler's remarks, vol. ii, p. xiv.
 </details>
@@ -80,9 +79,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 ## २१ ०२ शुचीन् मन्त्रवतो
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_02_shuchIn_mantravato.md">
-
-शुचीन् मन्त्रवतो योनि-गोत्र-मन्त्रासम्बन्धान् अयुग्माँस् त्र्यवरान् अनर्थावेक्षो भोजयेत् २  
-
+शुचीन् मन्त्रवतो योनि-गोत्र-मन्त्रासम्बन्धान् अयुग्माँस् त्र्यवरान् अनर्थावेक्षो भोजयेत् २
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_02_shuchIn_mantravato.md">
@@ -194,11 +191,11 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 ## २१ ०३ अन्नस्योत्तराभिर्जुहोति 
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_03_annasyottarAbhirjuhoti.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_03_annasyottarAbhirjuhoti.md">
 अन्नस्योत्तराभिर् जुहोति ३  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/01_yanme_mAtA.md">
-<details open><summary><h2>०१ यन्मे माता ...{Loading}...</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/01_yanme_mAtA.md">
+<details open><summary>०१ यन्मे माता ...{Loading}...</summary>
 
 यन् मे॑ मा॒ता प्रलु॑लोभ॒ चर॒त्य् अन॑नुव्रता,  
 तन् मे॒ रेतः॑ पि॒ता वृ॑ङ्क्ताम्+++(=आच्छिद्य स्वीकरोतु)+++।  
@@ -207,8 +204,8 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 </details>
 </div>
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/02_yAstiShThanti_yA.md">
-<details open><summary><h2>०२ यास्तिष्ठन्ति या ...{Loading}...</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/02_yAstiShThanti_yA.md">
+<details open><summary>०२ यास्तिष्ठन्ति या ...{Loading}...</summary>
 
 यास् तिष्ठ॑न्ति॒, या धाव॑न्ति॒,  
 या आ॑र्द्रो॒घ्नीः+++(=कूलादिघ्नीः)+++ परि॑त॒स्थुषीः॑ ।  
@@ -219,9 +216,9 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 </details>
 </div>
 
-###### पितामहाय
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/03_yanme_pitAmahI.md">
-<details open><summary><h2>०३ यन्मे पितामही ...{Loading}...</h2></summary>
+**पितामहाय**
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/03_yanme_pitAmahI.md">
+<details open><summary>०३ यन्मे पितामही ...{Loading}...</summary>
 
 यन् मे॑ पिताम॒ही प्रलु॑लोभ॒ चर॒त्य् अन॑नुव्रता,  
 तन् मे॒ रेतः॑ पिताम॒हो वृ॑ङ्क्ताम्+++(=आच्छिद्य स्वीकरोतु)+++।  
@@ -230,8 +227,8 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 </details>
 </div>
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/04_antardadhe_parvatairantarmahyA.md">
-<details open><summary><h2>०४ अन्तर्दधे पर्वतैरन्तर्मह्या ...{Loading}...</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/04_antardadhe_parvatairantarmahyA.md">
+<details open><summary>०४ अन्तर्दधे पर्वतैरन्तर्मह्या ...{Loading}...</summary>
 
 अन्त᳓र् दधे प᳓र्वतैर्  
 अन्त᳓र् [[म᳓ह्या|मह्या᳓]] पृथिव्या᳓ ।  
@@ -242,9 +239,9 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 </details>
 </div>
 
-###### प्रपितामहाय
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/05_yanme_prapitAmahI.md">
-<details open><summary><h2>०५ यन्मे प्रपितामही ...{Loading}...</h2></summary>
+**प्रपितामहाय**
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/05_yanme_prapitAmahI.md">
+<details open><summary>०५ यन्मे प्रपितामही ...{Loading}...</summary>
 
 यन् मे॑ प्रपिताम॒ही प्रलु॑लोभ॒ चर॒त्य् अन॑नुव्रता,  
 तन् मे॒ रेतः॑ प्रपिताम॒हो वृ॑ङ्क्ताम्+++(=आच्छिद्य स्वीकरोतु)+++।  
@@ -253,8 +250,8 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 </details>
 </div>
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/06_antardadha_RtubhirahorAtraishcha.md">
-<details open><summary><h2>०६ अन्तर्दध ऋतुभिरहोरात्रैश्च ...{Loading}...</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/06_antardadha_RtubhirahorAtraishcha.md">
+<details open><summary>०६ अन्तर्दध ऋतुभिरहोरात्रैश्च ...{Loading}...</summary>
 
 अ॒न्तर्द॑ध ऋ॒तुभि॑र्  
 अहोरा॒त्रैश् च॑ +++(काल)+++स॒न्धिभिः॑ ।  
@@ -265,9 +262,9 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 </details>
 </div>
 
-###### अन्येभ्यः
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/07_ye_cheha.md">
-<details open><summary><h2>०७ ये चेह ...{Loading}...</h2></summary>
+**अन्येभ्यः**
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/07_ye_cheha.md">
+<details open><summary>०७ ये चेह ...{Loading}...</summary>
 
 ये᳓ चेह᳓ पित᳓रो ये᳓ च ने᳓ह᳓  
 याँ᳓श् च विद्म᳓ याँ᳓ उ च न᳓ प्र विद्म᳓ ।  
@@ -354,45 +351,43 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 ## २१ ०४ आज्याहुतीरुत्तराः
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_04_AjyAhutIruttarAH.md">
-
 आज्याहुतीरुत्तराः ४  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/08_svAhA_pitre.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/08_svAhA_pitre.md">
 
 स्वा᳓हा पित्रे᳓
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/09_pitre_svAhA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/09_pitre_svAhA.md">
 
 पित्रे᳓ स्वा᳓हा
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/10_svAhA_pitre.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/10_svAhA_pitre.md">
 
 स्वा᳓हा पित्रे᳓
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/11_pitre_svAhA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/11_pitre_svAhA.md">
 
 पित्रे᳓ स्वा᳓हा ।
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/12_svadhA_svAhA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/12_svadhA_svAhA.md">
 
 स्वधा᳓ स्वा᳓हा
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/13_agnaye_kavyavAhanAya.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/13_agnaye_kavyavAhanAya.md">
 
 अग्न᳓ये कव्यवा᳓हनाय स्वधा᳓ स्वा᳓हा ।
 
 </div>
-
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_04_AjyAhutIruttarAH.md">
@@ -437,9 +432,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 ## २१ ०५ एतद्वा विपरीतम्
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_05_etadvA_viparItam.md">
-
-एतद्वा विपरीतम् ५  
-
+एतद्वा विपरीतम् ५
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_05_etadvA_viparItam.md">
@@ -533,10 +526,11 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 ## २१ ०६ सर्वमुत्तरैरभिमृशेत् 
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_06_sarvamuttarairabhimRshet.md">
-
 सर्वमुत्तरैरभिमृशेत् ६  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/16_eSha_te.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/16_eSha_te.md">
+<details open><summary><h4>१६ एष ते ...{Loading}...</h4></summary>
+
 एष᳓ ते तत +++(स्वधासमुद्रः)+++  
 म᳓धुमाँ ऊर्मि᳓स् स᳓रस्वान्।  
 या᳓वान् अग्नि᳓श् च पृथिवी᳓ च  
@@ -561,8 +555,9 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 य᳓था ऽऽदित्यो᳓ ऽक्षितो᳓ ऽनुपदस्त+++(=उपक्षयरहितः)+++,  
 एवं᳓ म᳓ह्यं प्रपितामहा᳓या᳓ऽक्षितो᳓ऽनुपदस्तः स्वधा᳓ भव।  
 तां᳓ त्वँ᳓ स्वधां᳓ तै᳓स् सहो᳓पजीव, य᳓जूँषि ते महिमा᳓ ॥ (19)
-</div>
 
+</details>
+</div>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_06_sarvamuttarairabhimRshet.md">
@@ -605,9 +600,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 ## २१ ०७ कॢप्तान्वा प्रतिपूरुषम्
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_07_kLLiptAnvA_pratipUruSham.md">
-
-कॢप्तान्वा प्रतिपूरुषम् ७  
-
+कॢप्तान्वा प्रतिपूरुषम् ७
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_07_kLLiptAnvA_pratipUruSham.md">
@@ -646,22 +639,23 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 ## २१ ०८ उत्तरेण यजुषोपस्पर्शयित्वा
 
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_08_uttareNa_yajuShopasparshayitvA.md">
-
 उत्तरेण यजुषोपस्पर्शयित्वा ८  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/01_pRthivI_te.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/01_pRthivI_te.md">
+<details open><summary><h4>०१ पृथिवी ते ...{Loading}...</h4></summary>
 
-+++(हे अन्न -)+++ पृथिवी᳓ ते पा᳓त्रं,   
-द्यौ᳓र् अपिधा᳓नम्।   
-ब्र᳓ह्मणस् त्वा मु᳓खे जुहोमि।  
-ब्राह्मणा᳓नान् त्वा प्राणापान᳓योर् जुहोमि।  
++++(हे अन्न -)+++ पृ॒थि॒वी ते॒ पात्रं॒,   
+द्यौर् अ॑पि॒धानम्।   
+ब्रह्म॑णस् त्वा॒ मुखे॑ जुहोमि।  
+ब्राह्म॒णाना॑न् त्वा प्राणापा॒नयो॑र् जुहोमि।  
 
-+++(भुक्तवतो ऽनुव्रज्य प्रदक्षिणीकृत्य, द्वैधं दक्षिणाग्रान् दर्भान् संस्तीर्य)+++  
-+++(भुञ्जानानामपि तृप्तिरस्त्वित्याह -)+++ अ᳓क्षितम् असि।  
-मै᳓षां क्षेष्ठा+++(←क्षी क्षये)+++ अमु᳓त्रा+++(→परलोके)+++ऽमु᳓ष्मिल्ँ लोके᳓ +++(च ब्राह्मणानाम्)+++ ।
+भुक्तवतो ऽनुव्रज्य प्रदक्षिणीकृत्य  
+द्वैधं दक्षिणाग्रान् दर्भान् संस्तीर्य  
++++(भुञ्जानानामपि तृप्तिरस्त्वित्याह -)+++ अक्षि॑तम् असि॒।  
+मैषां॑ क्षेष्ठा+++(←क्षी क्षये)+++ अ॒मुत्रा॒+++(→परलोके)+++ऽमुष्मि॑ल्ँ लो॒के +++(च ब्राह्मणानाम्)+++ ।
 
+</details>
 </div>
-
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_08_uttareNa_yajuShopasparshayitvA.md">
@@ -721,165 +715,164 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 ## २१ ०९ भुक्तवतोऽनुव्रज्य
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_09_bhuktavato-nuvrajya.md">
-
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_09_bhuktavato-nuvrajya.md">
 तेषूत्तरैरपो दत्त्वा  
 
 +++(दर्भेष्व् अपो ददाति)+++  
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/02_mArjayantAm_mama_pitaraH.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/02_mArjayantAm_mama_pitaraH.md">
 
 मार्ज᳓यन्तां म᳓म पित᳓रो,
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/03_mArjayantAm_mama_pitAmahAH.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/03_mArjayantAm_mama_pitAmahAH.md">
 
 मार्ज᳓यन्तां म᳓म पितामहा᳓
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/04_mArjayantAm_mama_prapitAmahAH.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/04_mArjayantAm_mama_prapitAmahAH.md">
 
 मार्ज᳓यन्तां म᳓म प्रपितामहाः᳓ ।
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/05_mArjayantAm_mama_mAtaraH.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/05_mArjayantAm_mama_mAtaraH.md">
 
 मार्ज᳓यन्तां म᳓म मात᳓रो,
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/06_mArjayantAm_mama_pitAmahyaH.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/06_mArjayantAm_mama_pitAmahyaH.md">
 
 मार्ज᳓यन्तां म᳓म पितामह्यो᳙,
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/07_mArjayantAm_mama_prapitAmahyaH.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/07_mArjayantAm_mama_prapitAmahyaH.md">
 
 मार्ज᳓यन्तां म᳓म प्रपितामह्यः᳙ ।
 
 </div>
 
-##### उत्तरैर्दक्षिणापवर्गान् पिण्डान्दत्वा  
+**उत्तरैर्दक्षिणापवर्गान् पिण्डान्दत्वा**
 उत्तरैर् दक्षिणापवर्गान् पिण्डान्दत्त्वा  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/08_etatte_tatAsau.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/08_etatte_tatAsau.md">
 
 एत᳓त्ते तताऽसौ+++(←नामनिर्देशः)+++, ये᳓ च त्वा᳓म् अ᳓नु +++(जीवन्ति)+++।
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/09_etatte_pitAmahAsau.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/09_etatte_pitAmahAsau.md">
 
 एत᳓त्ते पितामहाऽसौ+++(←नामनिर्देशः)+++, ये᳓ च त्वा᳓म् अ᳓नु +++(जीवन्ति)+++।
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/10_etatte_prapitAmahAsau.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/10_etatte_prapitAmahAsau.md">
 
 एत᳓त्ते प्रपितामहाऽसौ+++(←नामनिर्देशः)+++, ये᳓ च त्वा᳓म् अ᳓नु +++(जीवन्ति)+++।
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/11_etatte_mAtarasau.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/11_etatte_mAtarasau.md">
 
 एत᳓त्ते मातर् असौ+++(←नामनिर्देशः)+++, या᳓श् च त्वा᳓म् अ᳓नु +++(जीवन्ति)+++।
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/12_etatte_pitAmahyasau.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/12_etatte_pitAmahyasau.md">
 
 एत᳓त्ते पितामह्य् असौ+++(←नामनिर्देशः)+++, या᳓श् च त्वा᳓म् अ᳓नु +++(जीवन्ति)+++।
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/13_etatte_prapitAmahyasau.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/13_etatte_prapitAmahyasau.md">
 
 एत᳓त्ते प्रपितामह्य् असौ+++(←नामनिर्देशः)+++, या᳓श् च त्वा᳓म् अ᳓नु +++(जीवन्ति)+++।
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/14_mArjayantAm_mama_pitaraH.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/14_mArjayantAm_mama_pitaraH.md">
 
 मार्ज᳓यन्तां म᳓म पित᳓रो,
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/15_mArjayantAm_mama_pitAmahAH.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/15_mArjayantAm_mama_pitAmahAH.md">
 
 मार्ज᳓यन्तां म᳓म पितामहा᳓
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/16_mArjayantAm_mama_prapitAmahAH.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/16_mArjayantAm_mama_prapitAmahAH.md">
 
 मार्ज᳓यन्तां म᳓म प्रपितामहाः᳓ ।
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/17_mArjayantAm_mama_mAtaraH.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/17_mArjayantAm_mama_mAtaraH.md">
 
 मार्ज᳓यन्तां म᳓म मात᳓रो,
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/18_mArjayantAm_mama_pitAmahyaH.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/18_mArjayantAm_mama_pitAmahyaH.md">
 
 मार्ज᳓यन्तां म᳓म पितामह्यो᳙,
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/19_mArjayantAm_mama_prapitAmahyaH.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/19_mArjayantAm_mama_prapitAmahyaH.md">
 
 मार्ज᳓यन्तां म᳓म प्रपितामह्यः᳙ ।
 
 </div>
 
-##### उत्तरैरुपस्थानम्  
+**उत्तरैरुपस्थानम्**
 पूर्ववदुत्तरैरपो दत्त्वा  
 उत्तरैरुपस्थाय  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/20_ye_cha_votra.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/20_ye_cha_votra.md">
 ये᳓ च वो᳓ +++(पितरः)+++ ऽत्र,  
 ये᳓ चास्मा᳓स्व् [[आ᳓शँसन्ते|आशँ᳓सन्ते]]+++(→प्रार्थयन्ते स्वधाम्)+++
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/21_yAsh_cha_votra.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/21_yAsh_cha_votra.md">
 या᳓श् च वो᳓ ऽत्र  
 या᳓श् चास्मा᳓स्व् [[आ᳓शँसन्ते|आशँ᳓सन्ते]],
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/22_te_cha_vahantAm.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/22_te_cha_vahantAm.md">
 
 ते᳓ च +++(स्वधां)+++ वहन्तां,
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/23_tAsh_cha_vahantAm.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/23_tAsh_cha_vahantAm.md">
 
 ता᳓श् च +++(स्वधां)+++ वहन्ताम्।
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/24_tRpyantu_bhavantaH.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/24_tRpyantu_bhavantaH.md">
 तृ᳓प्यन्तु [[भवन्तः|भ᳓वन्तः]],
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/25_tRpyantu_bhavatyaH.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/25_tRpyantu_bhavatyaH.md">
 तृ᳓प्यन्तु [[भवत्यः|भवत्यः᳓]]।
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/26_tRpyata_tRpyata.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/26_tRpyata_tRpyata.md">
 तृ᳓प्यत [[तृ᳓प्यत|तृप्यत]] [[तृ᳓प्यत|तृप्यत]] ।
 </div>
 
-##### उभयान् पिण्डान् परिषिञ्चति  
+**उभयान् पिण्डान् परिषिञ्चति**
 उत्तरयोदपात्रेण त्रिः प्रसव्यं परिषिच्य  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/27_putrAnpautrAnabhi_tarpayantI.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/27_putrAnpautrAnabhi_tarpayantI.md">
 
 पुत्रा᳓न् पौ᳓त्रान् अभि᳓ तर्प᳓यन्तीर्  
 आ᳓पो म᳓धुमतीर् इमाः᳓  
@@ -888,11 +881,11 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/28_tRpyata_tRpyata.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/28_tRpyata_tRpyata.md">
 तृ᳓प्यत [[तृ᳓प्यत|तृप्यत]] [[तृ᳓प्यत|तृप्यत]] ।
 </div>
 
-#### शेष-प्राशनम्  
+**शेष-प्राशनम्**
 
 न्युब्ज्य पात्राण्य्  
 उत्तरं यजुरनवानं त्र्यवरार्ध्यमावर्तयित्वा  
@@ -900,12 +893,11 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 द्वन्द्वमभ्युदाहृत्य  
 सर्वतस् समवदायोत्तरेण यजुषाशेषस्य ग्रासवरार्ध्यं प्राश्नीयात् ।  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/29_prANe_niviShTo-mRtam.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/29_prANe_niviShTo-mRtam.md">
 
 प्राणे᳓ नि᳓विष्टो ऽमृ᳓तं+++(→अमरणहेतुमन्नं)+++ जुहोमि, ब्र᳓ह्मणि म आत्मा᳓ऽमृतत्वा᳓य ।  
 
 </div>
-
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_09_bhuktavato-nuvrajya.md">
@@ -1005,13 +997,14 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 इदं च प्राशनं भोजनेच्छायामसत्यामपि ग्रासवरार्ध्यमवश्यं प्राश्यं;  कर्माङ्गत्वात् ।
 एवं प्राश्य, ततश्शुद्ध्यर्थं यज्ञोपवीत्याचामेत् ॥
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/sudarshana-sUriH/shrAddham">
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/sudarshana-sUriH/shrAddham">
+<details open><summary><h4>श्राद्धम् ...{Loading}...</h4></summary>
 
 अथात्र सूत्राणाम् अपूर्णत्वाद्  
 अन्यतस् सिद्धान् अपि पदार्थान् उपसंहृत्य  
 यथा-प्रतिभासं प्रयोग उच्यते॥
 
-###### पूर्वेद्युः
+##### पूर्वेद्युः
 पूर्वेद्युस् सायम् औपासन-होमं हुत्वा  
 प्राचीनावीती कृतप्राणायामः  
 "श्वो मासिश्राद्धं कर्तास्मी"ति सङ्कल्प्य  
@@ -1031,7 +1024,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 "पितृपितामहप्रपितामहार्थे क्षणः कर्तव्यः" इति  
 मातामहश्राद्धकारी चेत्, ऊहेन "मातामहार्थे क्षणः" इत्यादिना निवेदयेत् ।
 
-###### उपवीत-नियमः
+##### उपवीत-नियमः
 तत्र चाघारयोस्, तद्-अर्थ-समिधोर्, आज्य-भागयोर्, अग्निमुखाहुतौ, स्वविष्टकृति, प्रायश्चित्ताहुतौ च  
 तथा विश्वेदेवार्थेषु सर्वेषु पदार्थेषु च  
 प्रदक्षिणानुव्रजनयोश् च  
@@ -1043,7 +1036,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 ब्रह्मचर्यादि-व्रतचर्या +अनशनं च भवति ।  
 भोक्तॄणाम् अपि मनूक्तो ऽक्रोधत्वादिः ।  
 
-###### होमात् पूर्वम्
+##### होमात् पूर्वम्
 अथापरेद्युः प्रातस्  
 तान् ब्राह्मणान् गृहम् आनीय  
 आचान्तान् आसनेषूपवेश्य  
@@ -1116,7 +1109,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 भाष्यकारेणानुक्तत्वात्,  
 उदीच्य-वृत्तिर् इत्यस्य समासस्य उदीच्यानां वृत्तिर् उदीच्येषु वृत्तिरित्युभयथापि विग्रहाभ्युपगमाच्च ।
 
-###### होमः
+##### होमः
 अथ ब्राह्मणभोजनार्थाद् अन्नात् हविष्यम् ओदनापूपादिकम्  
 एकस्मिन् पात्रे समुद्धृत्य  
 अहविष्यं क्षारादि-संसृष्टम् अन्यस्मिन् पात्रे उद्धृत्य  
@@ -1130,7 +1123,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 ऽथ "लेपयोः" इत्यादि तन्त्रशेषं समाप्य  
 
-###### भोजनम्
+##### भोजनम्
 ###### अभिमर्शादि
 ततः "एष ते तत" इत्यादिभिस् सर्वम् अन्नम् अभिमृश्य  
 
@@ -1256,7 +1249,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 "द्वैधं दक्षिणाग्रान्" इत्यादि,  
 "शेषस्य ग्रासवरार्ध्यं प्राश्नीयात्" इत्य्-एवम्-अन्तं यथासूत्रं करोति ॥
 
-###### प्राधान्यम्
+##### प्राधान्यम्
 अत्र चेदं वक्तव्यं–  
 ब्राह्मण-भोजनं होमः पिण्ड-दानं च  
 त्रीण्य् अपि मासिश्राद्धे प्रधानानि -  
@@ -1270,7 +1263,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 अनर्थावेक्षो भोजयेद् इति प्रकृत्य  
 तयोर् विधानात् इति ।
 
-###### आमश्राद्धम्
+##### आमश्राद्धम्
 अथास्य मुख्यकल्पासम्भवे  
 आमश्राद्ध-विधिर् अनुकल्पतयोच्यते—
 
@@ -1321,7 +1314,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 ततः पिण्ड-दानम् आमेन,  
 गृहाद् आहृतेन पक्वेन वेति ।
 
-###### हिरण्यदानम्
+##### हिरण्यदानम्
 अत्यन्तापदि तु  
 "अपि ह वा हिरण्येन प्रदान-मात्रं",  
 अपि वा मूलफलैः प्रदान-मात्रम्,  
@@ -1331,7 +1324,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 एवं सर्वथापि श्राद्धम् अवश्यं कर्तव्यम् ।  
 न तु कस्यांचिद् अप्य् अवस्थायां लोपः ।+++(5)+++
 
-###### उपसंहारः
+##### उपसंहारः
 अत्र च श्राद्ध-विषये यद्य् अपि,
 
 > वसवः पितरो ज्ञेयाः  
@@ -1342,6 +1335,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 इत्यादि-शास्त्रान्तर-सिद्धं बहु वक्तव्यम् अस्ति ;  
 तथापि विस्तर-भयाद् उपरम्यते ॥९॥
 
+</details>
 </div>
 </details>
 </details>

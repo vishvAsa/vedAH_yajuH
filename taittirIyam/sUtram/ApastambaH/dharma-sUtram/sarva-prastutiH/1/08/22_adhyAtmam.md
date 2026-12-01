@@ -2,9 +2,9 @@
 title = "२२ अध्यात्मम्"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/08/22/01_adhyAtmikAnyogAnanutiShThennyAyasaMhitAnanaishchArikAn.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/08/22/01_adhyAtmikAnyogAnanutiShThennyAyasaMhitAnanaishchArikAn.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अध्यात्मिकान् योगान् अनुतिष्ठेन् न्याय-संहितान् अनैश्चारिकान् १
 </details>
@@ -16,9 +16,10 @@ title = "२२ अध्यात्मम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-1. He shall employ the means which tend to the acquisition of (the knowledge of) the Ātman, which are attended by the consequent (destruction of the passions, and) which prevent the wandering (of the mind from its object, and fix it on the contemplation of the Ātman). [^1] 
+1. He shall employ the means which tend to the acquisition of (the knowledge of) the Ātman, which are attended by the consequent (destruction of the passions, and) which prevent the wandering (of the mind from its object, and fix it on the contemplation of the Ātman). [1] 
 
-[^1]:  22. The knowledge of the Vedānta and the means which prepare men for the knowledge of the Ātman, the 'Self, the universal soul,' are placed in this Paṭala at the head of the penances, because they are most efficacious for the removal of all sin. The means are absence of anger &c., which are enumerated I, 8, 23, 6.
+
+[1]:  22. The knowledge of the Vedānta and the means which prepare men for the knowledge of the Ātman, the 'Self, the universal soul,' are placed in this Paṭala at the head of the penances, because they are most efficacious for the removal of all sin. The means are absence of anger &c., which are enumerated I, 8, 23, 6.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -28,17 +29,18 @@ title = "२२ अध्यात्मम्"
 
 **टीका**  
 उक्तानि पतनीयान्यशुचिकराणि च कर्माणि । तेषां प्रायश्चित्तानि वक्ष्यन्नादित आत्मज्ञानं तदुपयोगिनश्च योगानधिकुरुते । तस्यापि सर्वपापहरत्वेन मुख्यप्रायश्चित्तत्वात् । श्रूयते हि—  
-[^२]भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः।
+[२]भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः।
 क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरे ॥ इति ।  
-[^३] 'तद्यथेषीकातूलमग्नौ प्रोतं प्रदूयेतेवं हाऽस्य सर्वे पाप्मानः प्रदूयन्त' इति च । याज्ञवल्क्योऽप्याह —  
-[^४]इज्याचारदमाहिंसादानस्वाध्यायकर्मणाम् ।  
+[३] 'तद्यथेषीकातूलमग्नौ प्रोतं प्रदूयेतेवं हाऽस्य सर्वे पाप्मानः प्रदूयन्त' इति च । याज्ञवल्क्योऽप्याह —  
+[४]इज्याचारदमाहिंसादानस्वाध्यायकर्मणाम् ।  
 अयं तु परमो धर्मो यद्योगनाऽऽत्मदर्शनम् ॥ इति ॥  
 
-[^२]: मुण्डकोप० २.२. ८  
+[२]: मुण्डकोप० २.२. ८  
 
-[^३]: छा० उ० ५. २४, ३  
+[३]: छा० उ० ५. २४, ३  
 
-[^४]: या० स्म०. १.८.
+[४]: या० स्म०. १.८.
+
 
 अध्यात्मनि भवानध्यात्मिकान् । छान्दसो वृद्ध्यभावः । आत्मनो लम्भयितॄन् । योगान् चित्तसमाधानहेतून् वक्ष्यमाणानक्रोधादीनुपायान् । अनुतिष्ठेत् सेवेत न्यायसंहितान् उपपत्तिसमन्वितान् , उपपद्यन्ते हि ते न्यायतः क्रोधादीनां दोषाणां निर्घाते । अनैश्चारिकान् निश्चारश्चित्तस्य बहिर्विक्षेपः, तस्मै ये प्रभवन्ति क्रोधादयो वक्ष्यमाणाःते नैश्चारिकाः तत्प्रतिपक्षभूतान् । अक्रोधादिषु सत्सु चित्तमनिश्चरणशीलमात्मालम्बनं निश्चलं तिष्ठति तस्मात्ताननुतिष्ठेत् । आत्मानं लब्धुमक्रोधादिलक्षणं चित्तसमाधानं कुर्यादिति ॥१॥
 </details>
@@ -67,6 +69,7 @@ title = "२२ अध्यात्मम्"
 
 (१. अत्र पटलशब्दो नपुसकलिङ्गः प्रयुक्तः । 'समूहे पटलं न ना' ( अमरको. ३. ३. २००) इत्यमरकोशात्तु समूहवाचिनः पटलशब्दस्यैव क्लीबत्वम् । 'तिलके च परिच्छेदे पटलः' इति शेषकोशात् परिच्छेदवाचकस्य पटलशब्दस्य तु पुंल्लिागतैवेत्यवगम्यते । अत एव च सर्वे ग्रन्थकाराः 'इति प्रथमः पटलः, इत्येव लिखन्ति । अतोऽत्रापि पुलिंङ्गेनैव भाव्यं यद्यपि पटलशब्देन तथापि भेदाविवक्षया प्रयोगः कृत इति भाति ॥)  
 
+
 ननु वर्णाश्रमविहितानां कर्मणामफलहेतुन्वात् तत्क्षयो नेष्ट इति, न, "सर्ववर्णानां स्वधर्मानुष्ठाने परमपरिमितं सुखम्” ( २. २. २.)
 इत्यादिश्रवणात् । अपरिमितवचनात् क्षेमप्राप्तिरेवेति चेन्न, 'तत्परिवृत्तौ कर्मफलशेषेण' (२.२.३.) इत्यादिश्रवणात् । गौतमश्च—  
 (२) वर्णाः आश्रमाश्च स्वकर्मनिष्ठाः प्रेत्य कर्मफलमनुभय" इत्यादि ना संसारगमनमेव दर्शयति कर्मणां फलम् । सर्वाश्रमाणां हि दोषनिर्घातलक्षणानि समयपदानि विधिनाऽनुतिष्ठन् सार्वगामी भवति, न तु स्वधर्मानुष्ठानात् । वक्ष्यति च—  
@@ -84,11 +87,14 @@ title = "२२ अध्यात्मम्"
 - २. बृ. उ., ४. २.४.
 - ३. 'चेष्टन्' इति शत्रन्तः प्रयोगस्साधुरिति न प्रतीमः।
 
+
+
 योऽयं कर्मविधिपरैः केवलज्ञानपक्षस्य सर्वसन्न्यासस्य विप्रतिषेधो विरोधः, स नैव ज्ञानकार्यमविद्यादोषक्षयं वारयति (१)'भिद्यते हृदयग्रन्थिः' (२) 'तस्य तावदेव चिरम्' (३) 'मृत्युमुखात् प्रमुच्यते' इत्येवमादिश्रुतिस्मृतिशतसिद्धम्, कर्मविधिपरत्वात् प्रवृत्तिशास्त्रस्य । न च (तत्) ज्ञानस्वरूपं ब्रह्मात्मैकत्वविषयं वारयति, सर्वोपनिषदामप्रामाण्यानर्थक्यप्रसङ्गात, 'पूः प्राणिनः'(२२ ४.) 'आत्मा वै देवता' इत्यादिस्मृतीनां च । तस्माद्यद्यपि बहुभिः प्रवृत्तिशास्त्रैर्विप्रतिषिद्धं केवलज्ञानशास्त्रमात्मैकत्वविषयमल्पं, तथापि सकार्यस्य ज्ञानस्य बलवत्तरत्वान्न केनचिद्वारयितुं शक्यम्।
 
 - १. मु.उ. २. २. ८.
 - २. छा. उ. ६.१४. ..
 - ३. कठो. २, ३ १५,
+
 
 जीवतो दुःखानिवतर्कत्वाज्ञानस्याऽनैकान्तिकं क्षेमप्रापकत्वमिति चेत्, न, 'भिद्यते हृदयग्रन्थिः' 'ब्रह्मविदाप्नोति परम्', 'निचाय्य तं मृत्युमुखात् प्रमुच्यते' (४) ब्रह्म वेद ब्रह्मैव भवति' इत्यादिश्रुतिस्मृतिन्यायेभ्यः । बहुभिर्विप्रतिषिद्धत्वात् सर्वत्यागशास्त्रस्य लोकवत् त्याज्यत्वमिति चेन्न, तुल्यप्रमाणत्वात् । मानसान्तानि सर्वाणि कर्माण्युक्त्वा । (५)"तानि वा एतान्यवराणि तपांसि न्यास एवात्यरेचयत्" इति तपःशब्दवाच्यानां कर्मणामवरत्वेन संसाराविषयत्वमुक्त्वा न्यासशब्दवाच्यस्य ज्ञानस्य केवलस्य न्यास एवात्यरेचयत्' (६) त्यागेनैके अमृतत्वमानशुः' इत्यमृतत्वफलं दर्शयति शास्त्रम् ।  
 (७)"तस्यैव विदुषो यज्ञस्याऽऽत्मा यजमानः" इत्यादिना च विदुषः सर्वक(र्म?र्मा) भावं दर्शयति;
@@ -100,11 +106,13 @@ title = "२२ अध्यात्मम्"
 - ६. नारा.उ.३.
 - ७. नारा.उ. ८०
 
+
 अविद्वद्विषयस्य कर्मणः स्तुत्यर्थत्वोपपत्तेः । मन्दबुद्धयो हि लोकेऽदृष्टप्रयोजनाः प्ररोचनेन प्रवर्तयितव्याः कर्मसु । न दृष्टप्रयोजना विद्वांसः। परनिन्दा हि परस्तुतिरिति केवलज्ञाननिन्दया कर्मस्तुतिपरमाचार्यवचनम् ।  
 यत्तु "बुद्धे चेत् क्षेमप्रापणम् , इहैव न दुःखमुपलभेत” (२.२१.१६) इति ज्ञानस्य साधनत्वानैकान्तिकवचनं, तद् (१) 'ब्रह्मविदाप्नोति परम्' इत्यादिवाक्येभ्यः प्रत्युक्तम्, आचार्यान्तरवचनाच्च 'त्यज धर्ममधर्मं च' 'न तत्र क्रमते बुद्धिः' 'नैष्कर्म्यमाचरेत्' 'तस्मात्
 कर्म न कुर्वन्ति' इत्यादेः । तस्मात् केवलादेव ज्ञानात् क्षेमप्राप्तिः॥  
 
 - १. तै.उ. २. १.
+
 
 अध्यात्मिकान् योगानिति । अध्यात्मं भवन्तीत्यध्यात्मिकाः । छान्दसं स्वत्वम् । के ते अध्यात्मिका योगाः ? वक्ष्यमाणा अक्रोधादयः । ते हि चित्तलमाधानहेतुत्वाद् योगाः । बाह्यनिमित्तनिरपेक्षत्वाच्चाध्यात्मिकाः । तानध्यात्मिकान् योगान् । न्यायसहितान् उपपत्तिसमन्वितान् । ते हि क्रोधादिषु दोषनिर्घातं प्रति समर्था उपपद्यन्ते न्यायतः । अनैश्चारिकान् निश्चारयन्ति मनोऽन्तःस्थं बहिर्विषयेभ्य इति नैश्चारिकाः क्रोधादयो दोषाः, तत्प्रतिपक्षभूता ह्येते ऽनैश्चारिकाः । अक्रोधादिषु हि सत्सु चित्तमनिश्चरणस्वरूपं प्रसन्नमात्मावलम्बनं तिष्ठति । अतस्ताननुतिष्ठेत् सेवेत । अक्रोधादिलक्षणं चित्तसमाधानं कुर्यादित्यर्थः। तथा हि परः स्व आत्मा लभ्यते । क्रोधादिदोषापहृतचेतस्तया हि स्वोऽपि पर आत्माऽविज्ञातोऽलब्ध इव सर्वस्य यतः, अतस्तल्लाभाय योगानुष्ठानं कुर्यात् ॥ १ ॥
 </details>
@@ -112,9 +120,9 @@ title = "२२ अध्यात्मम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/08/22/02_AtmalAbhAnna_paraM_vidyate.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/08/22/02_AtmalAbhAnna_paraM_vidyate.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आत्म-लाभान् न परं विद्यते २
 </details>
@@ -126,9 +134,10 @@ title = "२२ अध्यात्मम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-2. There is no higher (object) than the attainment of (the knowledge of the) Ātman. [^2] 
+2. There is no higher (object) than the attainment of (the knowledge of the) Ātman. [2] 
 
-[^2]:  Haradatta gives in his commentary a lengthy discussion on the Ātman, which corresponds nearly to Śaṅkara's Introduction to and Commentary on the first Sūtra of Bādarāyaṇa.
+
+[2]:  Haradatta gives in his commentary a lengthy discussion on the Ātman, which corresponds nearly to Śaṅkara's Introduction to and Commentary on the first Sūtra of Bādarāyaṇa.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -143,13 +152,15 @@ title = "२२ अध्यात्मम्"
 आत्मलाभात्परमुत्कृष्टं लाभान्तरं नास्ति । तस्मात्तस्य लाभाय यत्न आस्थेय इति । का पुनरसावात्मा ? प्रत्यगात्मा । नन्वसौ नित्यलब्धः। न हि स्वयमेव स्वस्याऽलब्धो भवति । सत्यम्, प्रकृतिमेलनात्तधर्मतामुपगतो विनष्टस्वरूप इव भवति । प्रकृत्या हि नित्यसम्बद्धः पुरुषः । तथाविधश्च सम्बन्धो यथा परस्परं विवेको न ज्ञायते । अन्योन्यधर्मश्चान्योऽन्यत्राऽध्यस्यन्ते । यथा क्षीरोदके सम्पृक्ते न ज्ञायते विवेकः-इयत् क्षीरमियदुदकमिति, अमुष्मिन्नवकाशे क्षीरममुश्मिन्नवकाश उदकमिति । यथा वा अग्न्ययोगोलकयोरभिसम्बद्धयोर्ये अग्निधर्मा उष्णत्वभास्वरत्वादयः ते अयोगोलकेऽध्यस्यन्ते। ये वा अयोगोलकधर्माः काठिन्यादैर्घ्यादयः ते ऽग्नावध्यस्यन्ते । एवं हि तत्र 'प्रतिपत्तिः एकं वस्तु उष्णं दीर्घं भास्वरं कठिनमिति । तद्वदिहापि पुरुषधर्माश्चैत न्यादयः प्रकृतावध्यस्यन्ते । प्रकृतिधर्माश्च सुखदुःखमोहपरिणामादयः पुरुषे । ततश्च एकं वस्तु चेतनं सुखादिकलिल परिणामीति व्यवहारः।
 वस्ततस्तु तस्मिन् सङ्घाते अचेतनांशः परिणामी । चेतनांशस्तु तमनुधावति । येन येन रूपेण परिणमति तेन तेनाऽभेदाध्यासमापद्यते।
 
-यथा क्षीरावस्थागतं घृतं क्षीरे दध्यात्मना परिणमति तामप्यवस्थामनुप्रविशति तद्वदिहापि । तदिदमुच्यते-[^१] तत्सृष्ट्वा तदेवानुप्राविश'दिति । सर्गेऽप्यात्मनः कर्तृत्वमिदमेव-यदुत भोक्तृतया निमित्तत्वम् । तदेवं स्वभावतः स्वच्छोऽप्यात्मा प्रकृत्या सहाभेदमापन्नः तद्धर्मा भवति। एवं तद्विकारेण महता तद्विकारेणाऽहङ्कारेण, इत्याशरीराद्द्रष्टव्यम् । स्थूलोऽहं कृशोऽहं देवोऽहं मनुष्योऽहं तिर्यगहमिति । तस्यैवंगतस्यापेक्षितव्यस्स्वरूपलाभः नीचैरिव वर्धितस्य राजपुत्रस्य । तद्यथा शबरादिभिर्बाल्यात्प्रभृति स्वसुतैस्सह संवर्धितो राजपुत्रस्तज्जातीयमात्मानमवगमयन्मात्रा स्वरूपे कथिते लब्धस्वरूप इव भवति । तथा प्रकृत्या[^२]वेश्ययेव स्वरूपान्तरं नीत आत्मा मातृस्थानीयया[^३] "तत्त्वमसी'ति श्रुत्या स्वभाव नीयते-यदेवंविधं परिशुद्धं वस्तु तदेव त्वमसि, यथा मन्यसे 'मनुष्योऽहं दुःख्यह'मित्यादि न तथेति । यथा य एवंभूतो राजा स त्वमसीति राजपुत्रः ।  
 
-[^१]: तै. उ. २. ६.  
 
-[^२]: वश्यया. इति. ख. पु   
+यथा क्षीरावस्थागतं घृतं क्षीरे दध्यात्मना परिणमति तामप्यवस्थामनुप्रविशति तद्वदिहापि । तदिदमुच्यते-[१] तत्सृष्ट्वा तदेवानुप्राविश'दिति । सर्गेऽप्यात्मनः कर्तृत्वमिदमेव-यदुत भोक्तृतया निमित्तत्वम् । तदेवं स्वभावतः स्वच्छोऽप्यात्मा प्रकृत्या सहाभेदमापन्नः तद्धर्मा भवति। एवं तद्विकारेण महता तद्विकारेणाऽहङ्कारेण, इत्याशरीराद्द्रष्टव्यम् । स्थूलोऽहं कृशोऽहं देवोऽहं मनुष्योऽहं तिर्यगहमिति । तस्यैवंगतस्यापेक्षितव्यस्स्वरूपलाभः नीचैरिव वर्धितस्य राजपुत्रस्य । तद्यथा शबरादिभिर्बाल्यात्प्रभृति स्वसुतैस्सह संवर्धितो राजपुत्रस्तज्जातीयमात्मानमवगमयन्मात्रा स्वरूपे कथिते लब्धस्वरूप इव भवति । तथा प्रकृत्या[२]वेश्ययेव स्वरूपान्तरं नीत आत्मा मातृस्थानीयया[३] "तत्त्वमसी'ति श्रुत्या स्वभाव नीयते-यदेवंविधं परिशुद्धं वस्तु तदेव त्वमसि, यथा मन्यसे 'मनुष्योऽहं दुःख्यह'मित्यादि न तथेति । यथा य एवंभूतो राजा स त्वमसीति राजपुत्रः ।  
 
-[^३]: छा. उ, ६. ९. ३   
+[१]: तै. उ. २. ६.  
+
+[२]: वश्यया. इति. ख. पु   
+
+[३]: छा. उ, ६. ९. ३   
 
 ननु तत्त्वमसीति ब्रह्मणा तादात्म्यमुच्यते। को ब्रूते ? नेति । ब्रह्माऽपि नान्यदात्मनः । किं पुनरयमात्मा एक ? आहो स्विन्नाना? किमनेन ज्ञानेन ? त्वं तावदेवंविधश्चिदेकरसो नित्यनिर्मलः संसर्गात्कलुषतामिव गतः। तद्वियोगश्च ते मोक्षः । त्वयि मुक्ते यद्यन्ये सन्ति ते संसरिष्यन्ति । का ते क्षतिः ? अथ न सन्ति तथापि कस्ते लाभ इत्यलमियता । महत्येषा कथा । तदप्येते श्लोका भवन्ति —  
 
@@ -159,7 +170,7 @@ title = "२२ अध्यात्मम्"
 स्वात्मानं सुखदुःखमोहकलिलं मिथ्यैव धिङ्मन्यते ॥१॥   
 दाता भोगपरः समग्रविभवो यः शासिता दुष्कृतां  
 राजा स त्वमसीति मातृमुखतः श्रुत्वा यथावत्स तु ।  
-राजीभ्य[^४] जयार्थमेव यतते तद्वत्पुमान् बोधितः  
+राजीभ्य[४] जयार्थमेव यतते तद्वत्पुमान् बोधितः  
 श्रुत्या तत्त्वमसीत्यपास्य दुरितं ब्रह्मैव सम्पद्यते ॥२॥  
 इत्येवं बहवोऽपि राजतनयाः प्राप्ता दशामीदृशीं  
 नैवान्योन्यभिदामपस्य सहसा सर्वे भजन्त्येकताम् ।  
@@ -169,7 +180,7 @@ title = "२२ अध्यात्मम्"
 नान्येन क्षतिरस्य यत्किल परे सत्यन्यथा च स्थिता ॥  
 यद्वान्ये न भवेयुरेवमपि को लाभोऽस्य तद्वद्गतिः   पुंसामित्याभिदां भिदां च न वयं निर्बद्ध्य निश्चिन्महे॥४॥  इति॥   
 
-[^४]: यथार्थमेव क. पु.
+[४]: यथार्थमेव क. पु.
 </details>
 
 <details><summary>शङ्कराचार्य-विवरणम्</summary>
@@ -187,9 +198,9 @@ title = "२२ अध्यात्मम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/08/22/03_tatrAtmalAbhIyA~nshlokAnudAhariShyAmaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/08/22/03_tatrAtmalAbhIyA~nshlokAnudAhariShyAmaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तत्रात्मलाभीयाञ् श्लोकान् उदाहरिष्यामः ३
 </details>
@@ -201,9 +212,10 @@ title = "२२ अध्यात्मम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-3. We shall quote the verses (from the Veda) [^3]  which refer to the attainment of (the knowledge of) the Ātman.
+3. We shall quote the verses (from the Veda) [3]  which refer to the attainment of (the knowledge of) the Ātman.
 
-[^3]:  According to Haradatta, the following verses are taken from an Upaniṣad.
+
+[3]:  According to Haradatta, the following verses are taken from an Upaniṣad.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -212,12 +224,12 @@ title = "२२ अध्यात्मम्"
 तत्राऽऽत्मलाभीयाञ्च्छ्लोकानुदाहरिष्यामः ॥ ३ ॥
 
 **टीका**  
-तदिहापेक्षितमात्मज्ञानमुपदिश्यते । तच्च त्रिविधम्- श्रुतं मननं निदिध्यासनमिति । [^२]श्रोतव्यो मन्तव्यो निदिध्यासितव्य' इति श्रवणात् । तत्र श्रुतमुपनिषदादिशब्दजन्यं ज्ञानम् । मननमुपपत्तिभिर्निरूपणम् । एवं श्रुते मते चात्मनि साक्षात्कारहेतुरविक्षिप्तेन चेतसा निरन्तरं भावना[^३]निदिध्यासनम्। तत्राऽऽत्मसिद्धये श्रोतं ज्ञानं तावदाह—  
+तदिहापेक्षितमात्मज्ञानमुपदिश्यते । तच्च त्रिविधम्- श्रुतं मननं निदिध्यासनमिति । [२]श्रोतव्यो मन्तव्यो निदिध्यासितव्य' इति श्रवणात् । तत्र श्रुतमुपनिषदादिशब्दजन्यं ज्ञानम् । मननमुपपत्तिभिर्निरूपणम् । एवं श्रुते मते चात्मनि साक्षात्कारहेतुरविक्षिप्तेन चेतसा निरन्तरं भावना[३]निदिध्यासनम्। तत्राऽऽत्मसिद्धये श्रोतं ज्ञानं तावदाह—  
 तत्रेति वाक्योपन्यासे । आत्मलाभीयानात्मलाभप्रयोजनान् । अनुप्रवचनादिषु दर्शनाच्छप्रत्ययः । श्लोकान् पादबद्धानोपनिषदान् मन्त्रान् । उदाहरिष्यामः उद्धृत्याहरिष्यामः ग्रन्थे निवेशयिष्यामः ॥३॥  
 
-[^२]: बृ०उ० २. ४.५  
+[२]: बृ०उ० २. ४.५  
 
-[^३]: ध्यानमिति. ख. च. पु.
+[३]: ध्यानमिति. ख. च. पु.
 </details>
 
 <details><summary>शङ्कराचार्य-विवरणम्</summary>
@@ -232,9 +244,9 @@ title = "२२ अध्यात्मम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/08/22/04_pUH_prANinaH_sarva.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/08/22/04_pUH_prANinaH_sarva.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पूः प्राणिनः सर्व एव गुहाशयस्य । अहन्यमानस्य विकल्मषस्य ।  
 अचलं चलनिकेतं येऽनुतिष्ठन्ति तेऽमृताः ४
@@ -247,9 +259,10 @@ title = "२२ अध्यात्मम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-4. All living creatures are the dwelling of him who lies enveloped in matter, who is immortal and who is spotless. Those become immortal who worship him who is immovable and lives in a movable dwelling. [^4] 
+4. All living creatures are the dwelling of him who lies enveloped in matter, who is immortal and who is spotless. Those become immortal who worship him who is immovable and lives in a movable dwelling. [4] 
 
-[^4]:  The spotless one &c. is the Paramātman. The spots are merit and demerit which, residing in the Manas, the internal organ of perception, are only falsely attributed to the Ātman, 'the soul.' To become immortal means 'to obtain final liberation.'
+
+[4]:  The spotless one &c. is the Paramātman. The spots are merit and demerit which, residing in the Manas, the internal organ of perception, are only falsely attributed to the Ātman, 'the soul.' To become immortal means 'to obtain final liberation.'
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -260,25 +273,26 @@ title = "२२ अध्यात्मम्"
 **टीका**  
 गुहेति प्रकृतिनाम।  
 'यत्तस्मृतं कारणमप्रमेयं ब्रह्म प्रधान प्रकृतिप्रसूतिः।  
-आत्मा गुहा योनि[^६]रनाद्यनन्त क्षेत्रं तथैवामृतमक्षरं च ॥इति  
+आत्मा गुहा योनि[६]रनाद्यनन्त क्षेत्रं तथैवामृतमक्षरं च ॥इति  
 पुराणे दर्शनात् । तस्यां शेते तया सहाऽऽविभागमापन्नास्तिष्ठतीति गुहाशय आत्मा ।  
 
-[^६]:  
+[६]:  
 
     अनाद्यनन्त इति. ख. पुस्तके  
 
-[^१] अजामेकां लोहितशुक्लकृष्णां बह्वीं प्रजां जनयन्तीं सरूपाम् ।  
-अजो ह्येको जुषमाणोऽनुशेते जहात्येनां भुक्तभोगामजोऽन्यः, इति च मन्त्रान्तरम् । अहन्यमानस्य न ह्यसौ शरीरे हन्यमानेऽपि हन्यते [^२]तथा चोक्तं भगवता-[^३] न हन्यते हन्यमाने शरीर' इति । विकल्मषस्य निर्लेपस्य। सर्व एव हि धर्माधर्मादिरन्तःकरणस्य धर्मः, आत्मनि त्वध्यस्तः। एवंभूतस्यात्मनः सर्व एव प्राणिनः ब्रह्माद्यास्तिर्यगन्ताः प्राणादिमन्तः संघाता पूः पुरं उपभोगस्थानम् । यथा राजा पुरमधिवसन् सचिवैरानीतान् भोगानुपभुङ्क्ते, तथाऽयं देवादिशरीरमधिवसन् करणैः रुपस्थापितान् भोगानुपभुङ्क्ते । तमेव भूतमचलं सर्वगतत्वेन निश्चलम् । चलनिकेतं निकेतं स्वस्थान शरीरं तद्यस्य चलं तं येऽनुतिष्ठन्ति उपासते एवंभूतोऽहमिति प्रतिपद्यन्ते, तेऽमृताः मुक्ता भवन्तीति ।' ४॥  
+[१] अजामेकां लोहितशुक्लकृष्णां बह्वीं प्रजां जनयन्तीं सरूपाम् ।  
+अजो ह्येको जुषमाणोऽनुशेते जहात्येनां भुक्तभोगामजोऽन्यः, इति च मन्त्रान्तरम् । अहन्यमानस्य न ह्यसौ शरीरे हन्यमानेऽपि हन्यते [२]तथा चोक्तं भगवता-[३] न हन्यते हन्यमाने शरीर' इति । विकल्मषस्य निर्लेपस्य। सर्व एव हि धर्माधर्मादिरन्तःकरणस्य धर्मः, आत्मनि त्वध्यस्तः। एवंभूतस्यात्मनः सर्व एव प्राणिनः ब्रह्माद्यास्तिर्यगन्ताः प्राणादिमन्तः संघाता पूः पुरं उपभोगस्थानम् । यथा राजा पुरमधिवसन् सचिवैरानीतान् भोगानुपभुङ्क्ते, तथाऽयं देवादिशरीरमधिवसन् करणैः रुपस्थापितान् भोगानुपभुङ्क्ते । तमेव भूतमचलं सर्वगतत्वेन निश्चलम् । चलनिकेतं निकेतं स्वस्थान शरीरं तद्यस्य चलं तं येऽनुतिष्ठन्ति उपासते एवंभूतोऽहमिति प्रतिपद्यन्ते, तेऽमृताः मुक्ता भवन्तीति ।' ४॥  
 
-[^१]:
+
+[१]:
 
     तै०आ० ( नारायणोपनिषदि)१०. १.  
 
-[^२]:
+[२]:
 
     'तथा चोक्तं भगवता न हन्यते हन्यमाने शरीरे । इति नास्ति क. पुस्तके.
 
-[^३]: भगवद्गी० २. २०.
+[३]: भगवद्गी० २. २०.
 </details>
 
 <details><summary>शङ्कराचार्य-विवरणम्</summary>
@@ -300,9 +314,9 @@ title = "२२ अध्यात्मम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/08/22/05_yadidamidihediha_loke_viShayamuchyate.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/08/22/05_yadidamidihediha_loke_viShayamuchyate.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यदिदमिदिहेदिह लोके विषयमुच्यते । विधूय कविरेतदनुतिष्ठेद्गुहाशयम् ५
 </details>
@@ -314,9 +328,10 @@ title = "२२ अध्यात्मम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-5. Despising all that which in this world is called an object (of the senses) a wise man shall strive after the (knowledge of the) Ātman. [^5] 
+5. Despising all that which in this world is called an object (of the senses) a wise man shall strive after the (knowledge of the) Ātman. [5] 
 
-[^5]:  It seems to me that Haradatta's explanation of the words 'idam idi ha idi ha' is wrong. They ought to be divided thus, 'idamid, iha id, iha loke.' The general sense remains the same, and there is no necessity to assume very curious and otherwise unknown Vedic forms.
+
+[5]:  It seems to me that Haradatta's explanation of the words 'idam idi ha idi ha' is wrong. They ought to be divided thus, 'idamid, iha id, iha loke.' The general sense remains the same, and there is no necessity to assume very curious and otherwise unknown Vedic forms.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -348,9 +363,9 @@ title = "२२ अध्यात्मम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/08/22/06_Atmann_evAhamalabdhvaitaddhitaM_sevasva.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/08/22/06_Atmann_evAhamalabdhvaitaddhitaM_sevasva.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आत्मन्न् एवाहमलब्ध्वैतद्धितं सेवस्व नाहितम् । अथान्येषु प्रतीच्छामि साधुष्ठानमनपेक्षया । महान्तं तेजसस्कायं सर्वत्र निहितं प्रभुम् ६
 </details>
@@ -362,9 +377,10 @@ title = "२२ अध्यात्मम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-6. O pupil, I, who had not recognised in my own self the great self-luminous, universal, (absolutely) free Ātman, which must be obtained without the mediation of anything else, desired (to find) it in others (the senses). (But now as I have obtained the pure knowledge, I do so no more.) Therefore follow thou also this good road that leads to welfare (salvation), and not the one that leads into misfortune (new births). [^6] 
+6. O pupil, I, who had not recognised in my own self the great self-luminous, universal, (absolutely) free Ātman, which must be obtained without the mediation of anything else, desired (to find) it in others (the senses). (But now as I have obtained the pure knowledge, I do so no more.) Therefore follow thou also this good road that leads to welfare (salvation), and not the one that leads into misfortune (new births). [6] 
 
-[^6]:  The verse is addressed by a teacher to his pupil. My translation strictly follows Haradatta's gloss. But his interpretation is open to many doubts. However, I am unable to suggest anything better.
+
+[6]:  The verse is addressed by a teacher to his pupil. My translation strictly follows Haradatta's gloss. But his interpretation is open to many doubts. However, I am unable to suggest anything better.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -378,9 +394,9 @@ title = "२२ अध्यात्मम्"
 विषयत्यागे हेतुमाह—  
 
 **टीका**  
-शिष्यं प्रत्याचार्यस्य वचनमेतत्। द्वौ चात्र हेतू विषयाणां त्यागे-पराधीनत्वमाहितत्वं च । महान्त गुणतः। तेजसस्कायं तेजसश्शरीरं तेजोराशिं स्वयंप्रकाशम् । [^१] 'आत्मज्योतिः सम्राडिति होवाचे'ति बृहदारण्यकम्। सर्वत्र निहितं सर्वगतम् । प्रभुं स्वतन्त्रम् । एवंभूतं गुहाशयं एतावन्तं कालं अहमात्मन् , सप्तम्येकवचनस्य लुक्, आत्मनि । अस्मिन् मदीये सङ्घाते अन्यानपेक्षयैव लब्धुं योग्यमलब्ध्वा अथाऽन्येषु इन्द्रियादिषु तं तं विषयं प्रतीच्छामि लङथै लट्, प्रत्यैच्छम् । इदानीं तु तं लब्ध्वा न तथाविधोऽस्मि । त्वमप्येतदेव हितं साधुष्ठानं साधुमार्गं सेवस्व नाहितं विषयानुधावनमिति ॥ ६॥   
+शिष्यं प्रत्याचार्यस्य वचनमेतत्। द्वौ चात्र हेतू विषयाणां त्यागे-पराधीनत्वमाहितत्वं च । महान्त गुणतः। तेजसस्कायं तेजसश्शरीरं तेजोराशिं स्वयंप्रकाशम् । [१] 'आत्मज्योतिः सम्राडिति होवाचे'ति बृहदारण्यकम्। सर्वत्र निहितं सर्वगतम् । प्रभुं स्वतन्त्रम् । एवंभूतं गुहाशयं एतावन्तं कालं अहमात्मन् , सप्तम्येकवचनस्य लुक्, आत्मनि । अस्मिन् मदीये सङ्घाते अन्यानपेक्षयैव लब्धुं योग्यमलब्ध्वा अथाऽन्येषु इन्द्रियादिषु तं तं विषयं प्रतीच्छामि लङथै लट्, प्रत्यैच्छम् । इदानीं तु तं लब्ध्वा न तथाविधोऽस्मि । त्वमप्येतदेव हितं साधुष्ठानं साधुमार्गं सेवस्व नाहितं विषयानुधावनमिति ॥ ६॥   
 
-[^१]: बृह० उ० ४. ३. ६. अत्र पाठभेदो दृश्यते।
+[१]: बृह० उ० ४. ३. ६. अत्र पाठभेदो दृश्यते।
 </details>
 
 <details><summary>शङ्कराचार्य-विवरणम्</summary>
@@ -403,9 +419,9 @@ title = "२२ अध्यात्मम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/08/22/07_sarvabhUteShu_yo_nityo.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/08/22/07_sarvabhUteShu_yo_nityo.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सर्वभूतेषु यो नित्यो विपश्चिदमृतो ध्रुवः । अनङ्गो ऽशब्दोऽशरीरोऽस्पर्शश्च महाञ्शुचिः । स सर्वं परमा काष्ठा स वैषुवतं स वै वैभाजनं पुरम् ७
 </details>
@@ -417,9 +433,10 @@ title = "२२ अध्यात्मम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-7. It is he who is the eternal part in all creatures, whose essence is wisdom, who is immortal, unchangeable, destitute of limbs, of voice, of the (subtle) body, [^7]  (even) of touch, exceedingly pure; he is the universe, he is the highest goal; (he dwells in the middle of the body as) the Vishuvat day is (the middle of a Sattra-sacrifice); he, indeed, is (accessible to all) like a town intersected by many streets.
+7. It is he who is the eternal part in all creatures, whose essence is wisdom, who is immortal, unchangeable, destitute of limbs, of voice, of the (subtle) body, [7]  (even) of touch, exceedingly pure; he is the universe, he is the highest goal; (he dwells in the middle of the body as) the Vishuvat day is (the middle of a Sattra-sacrifice); he, indeed, is (accessible to all) like a town intersected by many streets.
 
-[^7]:  The Sutra contains a further description of the Paramātman.
+
+[7]:  The Sutra contains a further description of the Paramātman.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -434,9 +451,9 @@ title = "२२ अध्यात्मम्"
 
 **टीका**  
 सर्वभूतेषु मनुष्यादिषु सङ्घातेषु यो नित्यः विनश्यत्स्वपि न विनश्यति विपश्चित् मेधावी चित्स्वरूपः। अमृतः नित्यत्वादेवाऽमरणधर्मा । अतः ध्रुवः एकरूपः, विकाररहितः । न प्रधानवाद्विकारिणस्सतो धार्मरूपेणाऽस्य नित्यत्वमित्यर्थः । अनङ्गः करचरणाद्यङ्गरहितः । अशब्दोऽस्पर्श इति भूतगुणानामुपलक्षणम् । शब्दादिगुणरहितः अशरीरः सूक्ष्मशरीरेणाऽपि वर्जितः। महाञ्च्छुचिः महत्त्वं शौचस्य विशेषणम् । परमार्थतोऽत्यन्तशुद्धः। स सर्वं प्रकृत्यभेदद्वारेण । स एव परमा काष्ठा, ततः परं गन्तव्याभावाद । स वैषुवतं विषुवान्नाम गवामयनस्य मध्ये भवमहः । 'एकविंशमेतदहरुपयन्ति विषुवन्तं मध्ये सम्वत्सरस्ये'ति दर्शनात् । विषुवानेव वैषुवतम् ।  
-तद्यथा सम्वत्सरस्य मध्ये भवति एवमङ्गानामेष मध्ये । [^१] मध्यं ह्येषामङ्गानामात्मेति बह्वृचब्राह्मणम् । स एव च वैभाजनं पुरं विविधैर्मार्गैर्भजनीयं विभजनम् । तदेव वैभाजनं प्रज्ञादिरनुशतिकादिश्च । यथा समृद्धं पुरं सर्वैरर्थिभिः प्राप्यमेवमयमपीति ॥७॥  
+तद्यथा सम्वत्सरस्य मध्ये भवति एवमङ्गानामेष मध्ये । [१] मध्यं ह्येषामङ्गानामात्मेति बह्वृचब्राह्मणम् । स एव च वैभाजनं पुरं विविधैर्मार्गैर्भजनीयं विभजनम् । तदेव वैभाजनं प्रज्ञादिरनुशतिकादिश्च । यथा समृद्धं पुरं सर्वैरर्थिभिः प्राप्यमेवमयमपीति ॥७॥  
 
-[^१]: ऐ० ब्रा० ६. प. ८. ख.
+[१]: ऐ० ब्रा० ६. प. ८. ख.
 </details>
 
 <details><summary>शङ्कराचार्य-विवरणम्</summary>
@@ -458,9 +475,9 @@ title = "२२ अध्यात्मम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/08/22/08_taM_yo-nutiShThetsarvatra_prAdhva~n.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/08/22/08_taM_yo-nutiShThetsarvatra_prAdhva~n.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तं योऽनुतिष्ठेत्सर्वत्र प्राध्वं चास्य सदाचरेत् । दुर्दर्शं निपुणं युक्तो यः पश्येत्स मोदेत विष्टपे ८
 </details>
@@ -472,9 +489,10 @@ title = "२२ अध्यात्मम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-8. He who meditates on him, and everywhere and always lives according to his (commandments), and who, full of devotion, sees him who is difficult to be seen and subtle, will rejoice in (his) heaven. [^8] 
+8. He who meditates on him, and everywhere and always lives according to his (commandments), and who, full of devotion, sees him who is difficult to be seen and subtle, will rejoice in (his) heaven. [8] 
 
-[^8]:  Haradatta explains the word viṣṭap, 'heaven,' by 'pain-freed greatness,' apparently misled by a bad etymology. The heaven of the Ātman is, of course, liberation, that state where the individual soul becomes merged in the Brahman or Paramātman, which is pure essence, intelligence and joy.
+
+[8]:  Haradatta explains the word viṣṭap, 'heaven,' by 'pain-freed greatness,' apparently misled by a bad etymology. The heaven of the Ātman is, of course, liberation, that state where the individual soul becomes merged in the Brahman or Paramātman, which is pure essence, intelligence and joy.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -484,9 +502,10 @@ title = "२२ अध्यात्मम्"
 दुर्दर्शं निपुणं युक्तो यः पश्येत्स मोदेत विष्टपे ॥८॥  
 
 **टीका**  
-तमेवंभूतमात्मानं योऽनुतिष्ठेदुपासीत यश्चाऽस्य सर्वत्र सर्वास्ववस्थासु सदा प्राध्वमानुकूल्यमाचरेत् । आनुकूल्य प्रतिषिद्धवर्जनं नित्यनैमित्तिककर्मानुष्ठानं च। यश्च दुर्दशं निपुणं[^२] सूक्ष्मतः युक्तः समाहितो भूत्वा पश्येत् साक्षात्कुर्यात् । सः विष्टपे विगततापे स्वे महिम्नि स्थितो मोदेत सर्वदुःखवर्जितो भवति । संसारदशायां वा तिरोहितं निरतिशयं स्वमानन्दमनुभवतीति ॥८॥  
+तमेवंभूतमात्मानं योऽनुतिष्ठेदुपासीत यश्चाऽस्य सर्वत्र सर्वास्ववस्थासु सदा प्राध्वमानुकूल्यमाचरेत् । आनुकूल्य प्रतिषिद्धवर्जनं नित्यनैमित्तिककर्मानुष्ठानं च। यश्च दुर्दशं निपुणं[२] सूक्ष्मतः युक्तः समाहितो भूत्वा पश्येत् साक्षात्कुर्यात् । सः विष्टपे विगततापे स्वे महिम्नि स्थितो मोदेत सर्वदुःखवर्जितो भवति । संसारदशायां वा तिरोहितं निरतिशयं स्वमानन्दमनुभवतीति ॥८॥  
 
-[^२]: सूक्ष्ममेतत् इति क. ख. पु.  
+[२]: सूक्ष्ममेतत् इति क. ख. पु.  
+
 
 ॥ इत्यापस्तम्बसुत्रवृत्तावुज्जलायां द्वाविंशी कण्डिका ॥ २२ ॥
 </details>

@@ -2,9 +2,9 @@
 title = "२५ राजधर्माः"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/01_vyAkhyAtAH_sarvavarNAnAM_sAdhAraNavaisheShikA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/01_vyAkhyAtAH_sarvavarNAnAM_sAdhAraNavaisheShikA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 व्याख्याताः सर्ववर्णानां साधारणवैशेषिका धर्माः । राज्ञस्तु विशेषाद्वक्ष्यामः १
 </details>
@@ -31,9 +31,9 @@ title = "२५ राजधर्माः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/02_daxiNAdvAraM_veshma_pura~n.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/02_daxiNAdvAraM_veshma_pura~n.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दक्षिणाद्वारं वेश्म पुरं च मापयेत् २
 </details>
@@ -60,9 +60,9 @@ title = "२५ राजधर्माः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/03_antarasyAm_puri_veshma.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/03_antarasyAm_puri_veshma.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अन्तरस्यां पुरि वेश्म ३
 </details>
@@ -74,9 +74,10 @@ title = "२५ राजधर्माः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-3. The palace (shall stand) in the heart of the town. [^1] 
+3. The palace (shall stand) in the heart of the town. [1] 
 
-[^1]:  25. 'In the heart of the town, i.e. in that town which is surrounded by all the walls.'--Haradatta. Compare Manu VII, 76.
+
+[1]:  25. 'In the heart of the town, i.e. in that town which is surrounded by all the walls.'--Haradatta. Compare Manu VII, 76.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -91,9 +92,9 @@ title = "२५ राजधर्माः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/04_tasya_purastAdAvasathastadAmantraNamityAchaxate.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/04_tasya_purastAdAvasathastadAmantraNamityAchaxate.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तस्य पुरस्तादावसथस्तदामन्त्रणमित्याचक्षते ४
 </details>
@@ -114,17 +115,17 @@ title = "२५ राजधर्माः"
 तस्य पुरस्तादावसथस्तदामन्त्रणमित्याचक्षते ॥ ४॥  
 
 **टीका**  
-तस्य वेश्मनः पुरस्तादावसथः कारयितव्यः । एत्य वसन्त्यस्मिन्नित्यावसथः आस्थानमण्डपः। तस्यामन्त्रणमिति संज्ञा[^१] ॥४॥  
+तस्य वेश्मनः पुरस्तादावसथः कारयितव्यः । एत्य वसन्त्यस्मिन्नित्यावसथः आस्थानमण्डपः। तस्यामन्त्रणमिति संज्ञा[१] ॥४॥  
 
-[^१]: तत्र ह्यतिथय आमन्त्र्यन्ते इत्यधिकः पाठः च. पु.
+[१]: तत्र ह्यतिथय आमन्त्र्यन्ते इत्यधिकः पाठः च. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/05_daxiNena_puraM_sabhA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/05_daxiNena_puraM_sabhA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दक्षिणेन पुरं सभा दक्षिणोदग्द्वारा यथोभयं संदृश्येत बहिरन्तरं चेति ५
 </details>
@@ -145,18 +146,19 @@ title = "२५ राजधर्माः"
 दक्षिणेन पुरं सभा दक्षिणोदग्द्वारा यथोभयं सन्दृश्येत बहिरन्तरं चेति ॥५॥  
 
 **टीका**  
-दक्षिणेनेत्येनबन्तम् । पुरमिति[^२] 'एनपा द्वितीये'ति द्वितीयान्तम् । पुरस्य दक्षिणतः अदूरे सभा कारयितव्या। दक्षिणोदग्द्वारा दक्षिणस्यामुत्तरस्यां च दिशि द्वारं यस्यास्सा तथोक्ता। किमर्थमुभयत्र द्वारमिति चेत् । यद्बहिर्वृत्तं यच्चाऽभ्यन्तर तदुभयमपि यथा सन्दश्येतेत्येवमर्थमिति । सैषा द्यूतसभा । तस्यां धूतार्थिनः प्रविशन्तीति तदायस्थानं
+दक्षिणेनेत्येनबन्तम् । पुरमिति[२] 'एनपा द्वितीये'ति द्वितीयान्तम् । पुरस्य दक्षिणतः अदूरे सभा कारयितव्या। दक्षिणोदग्द्वारा दक्षिणस्यामुत्तरस्यां च दिशि द्वारं यस्यास्सा तथोक्ता। किमर्थमुभयत्र द्वारमिति चेत् । यद्बहिर्वृत्तं यच्चाऽभ्यन्तर तदुभयमपि यथा सन्दश्येतेत्येवमर्थमिति । सैषा द्यूतसभा । तस्यां धूतार्थिनः प्रविशन्तीति तदायस्थानं
 राज्ञः ॥ ५॥  
 
-[^२]: पा०सू० १.३.३१.
+
+[२]: पा०सू० १.३.३१.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/06_sarveShvevAjasrA_agnayaH_syuH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/06_sarveShvevAjasrA_agnayaH_syuH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सर्वेष्वेवाजस्रा अग्नयः स्युः ६
 </details>
@@ -168,9 +170,10 @@ title = "२५ राजधर्माः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-6. In all (these three places) fires shall burn constantly. [^2] 
+6. In all (these three places) fires shall burn constantly. [2] 
 
-[^2]:  According to Haradatta, the fires are to be common, not consecrated ones.
+
+[2]:  According to Haradatta, the fires are to be common, not consecrated ones.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -185,9 +188,9 @@ title = "२५ राजधर्माः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/07_agnipUjA_cha_nityA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/07_agnipUjA_cha_nityA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अग्निपूजा च नित्या यथा गृहमेधे ७
 </details>
@@ -199,9 +202,10 @@ title = "२५ राजधर्माः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-7. And oblations must be offered in these fires daily, just as at the daily sacrifice of a householder. [^3] 
+7. And oblations must be offered in these fires daily, just as at the daily sacrifice of a householder. [3] 
 
-[^3]:  Manu VII, 78; Yājñ. I, 313.
+
+[3]:  Manu VII, 78; Yājñ. I, 313.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -216,9 +220,9 @@ title = "२५ राजधर्माः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/08_Avasathe_shrotriyAvarArdhyAnatithInvAsayet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/08_Avasathe_shrotriyAvarArdhyAnatithInvAsayet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आवसथे श्रोत्रियावरार्ध्यानतिथीन्वासयेत् ८
 </details>
@@ -230,9 +234,10 @@ title = "२५ राजधर्माः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-8. In the hall he shall put up his guests, at least those who are learned in the Vedas. [^4] 
+8. In the hall he shall put up his guests, at least those who are learned in the Vedas. [4] 
 
-[^4]:  Manu VII, 82 seq.
+
+[4]:  Manu VII, 82 seq.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -248,9 +253,9 @@ title = "२५ राजधर्माः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/09_teShAM_yathAguNamAvasathAH_shayyAnnapAna~n.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/09_teShAM_yathAguNamAvasathAH_shayyAnnapAna~n.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तेषां यथागुणमावसथाः शय्यान्नपानं च विदेयम् ९
 </details>
@@ -271,7 +276,7 @@ title = "२५ राजधर्माः"
 तेषां यथागुणमावसथाः शय्याऽन्नपानं च विदेयम् ॥९॥  
 
 **टीका**  
-तेषामतिथीनां यथागुणं विद्यावृत्तानुगुणमावसथादि विदेयं विशेषेण देयम् । आवसथा अपवरकादयः । शय्या खट्वादयः । अन्नमोदनादि। पान[^१] तक्रादि ॥९॥  
+तेषामतिथीनां यथागुणं विद्यावृत्तानुगुणमावसथादि विदेयं विशेषेण देयम् । आवसथा अपवरकादयः । शय्या खट्वादयः । अन्नमोदनादि। पान[१] तक्रादि ॥९॥  
 
 १. तक्रसूपादि इति च. पु. तक्रादिसूपादि इति क. पु.
 </details>
@@ -279,9 +284,9 @@ title = "२५ राजधर्माः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/10_gurUnamAtyAMshcha_nAtijIvet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/10_gurUnamAtyAMshcha_nAtijIvet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 गुरूनमात्यांश्च नातिजीवेत् १०
 </details>
@@ -293,9 +298,10 @@ title = "२५ राजधर्माः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-10. Let him not live better than his Gurus or ministers. [^5] 
+10. Let him not live better than his Gurus or ministers. [5] 
 
-[^5]:  'The Gurus are the father and other (venerable relations).'--Haradatta.
+
+[5]:  'The Gurus are the father and other (venerable relations).'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -310,9 +316,9 @@ title = "२५ राजधर्माः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/11_na_chAsya_viShaye.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/11_na_chAsya_viShaye.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न चास्य विषये क्षुधा रोगेण हिमातपाभ्यां वावसीदेदभावाद्बुद्धिपूर्वं वा कश्चित् ११
 </details>
@@ -324,9 +330,10 @@ title = "२५ राजधर्माः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-11. And in his realm no (Brāhmaṇa) should suffer hunger, sickness, cold, or heat, be it through want, or intentionally. [^6] 
+11. And in his realm no (Brāhmaṇa) should suffer hunger, sickness, cold, or heat, be it through want, or intentionally. [6] 
 
-[^6]:  Manu VII, 134. 'Or intentionally; with reference to that the following example may be given. If anybody is to be made to pay his debts or taxes, then he is to be exposed to cold or heat, or to be made to fast (until he pays). The king shall punish (every one) who acts thus.'--Haradatta.
+
+[6]:  Manu VII, 134. 'Or intentionally; with reference to that the following example may be given. If anybody is to be made to pay his debts or taxes, then he is to be exposed to cold or heat, or to be made to fast (until he pays). The king shall punish (every one) who acts thus.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -341,9 +348,9 @@ title = "२५ राजधर्माः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/12_sabhAyA_madhye.adhidevanamuddhatyA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/12_sabhAyA_madhye.adhidevanamuddhatyA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सभाया मध्ये ऽधिदेवनमुद्धत्या ऽऽवोक्ष्या ऽऽक्षान् निवपेद् युग्मान् वैभीतकान्यथार्थान् १२
 </details>
@@ -370,9 +377,9 @@ title = "२५ राजधर्माः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/13_AryAH_shuchayaH_satyashIlA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/13_AryAH_shuchayaH_satyashIlA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आर्याः शुचयः सत्यशीला दीवितारः स्युः १३
 </details>
@@ -384,9 +391,10 @@ title = "२५ राजधर्माः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-13. Men of the first three castes, who are pure and truthful, may be allowed to play there. [^7] 
+13. Men of the first three castes, who are pure and truthful, may be allowed to play there. [7] 
 
-[^7]:  Having played there, they shall give a fixed sum to the gambling-house keeper and go away. The latter shall, every day or every month or every year, give that gain to the king. And the king shall punish those who play elsewhere or quarrel in the assembly-house.'--Haradatta.
+
+[7]:  Having played there, they shall give a fixed sum to the gambling-house keeper and go away. The latter shall, every day or every month or every year, give that gain to the king. And the king shall punish those who play elsewhere or quarrel in the assembly-house.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -395,23 +403,23 @@ title = "२५ राजधर्माः"
 आर्याः शुचयस्सत्यशीला दीवितारस्स्युः ॥ १३॥  
 
 **टीका**  
-आर्याः द्विजातयः । [^१]शुचयोऽर्थशुद्धाः । सत्यशीलास्सत्यवादिनः । एवंभूता एव पुरुषास्तत्र दीवितारः देवितारः स्युः। त एव तत्र दीव्येयुरित्यर्थः । ते च तत्र देवित्वा यथाभाषितं पणं सभिकाय दत्वा गच्छेयुः। स च राज्ञे तमायमहरहः प्रतिमासं प्रतिसंवत्सरं वा दद्यात् । स एव च स्थानान्तरे दीव्यतो दण्डयेत्, सभास्थाने च कलहकारान् । तत्र याज्ञवल्क्यः—  
-[^२] 'ग्लहे शतिकवृद्धस्तु सभिकः पञ्चकं शतम् ।  
+आर्याः द्विजातयः । [१]शुचयोऽर्थशुद्धाः । सत्यशीलास्सत्यवादिनः । एवंभूता एव पुरुषास्तत्र दीवितारः देवितारः स्युः। त एव तत्र दीव्येयुरित्यर्थः । ते च तत्र देवित्वा यथाभाषितं पणं सभिकाय दत्वा गच्छेयुः। स च राज्ञे तमायमहरहः प्रतिमासं प्रतिसंवत्सरं वा दद्यात् । स एव च स्थानान्तरे दीव्यतो दण्डयेत्, सभास्थाने च कलहकारान् । तत्र याज्ञवल्क्यः—  
+[२] 'ग्लहे शतिकवृद्धस्तु सभिकः पञ्चकं शतम् ।  
 गृह्णीयाद्धूर्तकितवादितराद्दशकं शतम् ॥  
 स सम्यक्पालितो दद्याद्राज्ञे भागं यथाकृतम् ।  
 जितमुद्ग्राहयेज्जैत्रं दद्यात्सत्यं वचः क्षमी ॥ इति ॥ १३॥   
 
-[^१]: शुचयो धर्मशुद्धाः इति च. पु.  
+[१]: शुचयो धर्मशुद्धाः इति च. पु.  
 
-[^२]: या०स्मृ० २. १९९; २००
+[२]: या०स्मृ० २. १९९; २००
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/14_AyudhagrahaNan_nRttagItavAditrANIti_rAjAdhInebhyo-nyatra.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/14_AyudhagrahaNan_nRttagItavAditrANIti_rAjAdhInebhyo-nyatra.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आयुधग्रहणं नृत्तगीतवादित्राणीति राजाधीनेभ्योऽन्यत्र न विद्येरन् १४
 </details>
@@ -423,9 +431,10 @@ title = "२५ राजधर्माः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-14. Assaults of arms, dancing, singing, music, and the like (performances) shall be held only (in the houses) of the king's servants. [^8] 
+14. Assaults of arms, dancing, singing, music, and the like (performances) shall be held only (in the houses) of the king's servants. [8] 
 
-[^8]:  'At festivals and the like occasions (these performances) take place also elsewhere, that is the custom.'--Haradatta.
+
+[8]:  'At festivals and the like occasions (these performances) take place also elsewhere, that is the custom.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -440,9 +449,9 @@ title = "२५ राजधर्माः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/15_xemakRdrAjA_yasya_viShaye.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/25/15_xemakRdrAjA_yasya_viShaye.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 क्षेमकृद्राजा यस्य विषये ग्रामेऽरण्ये वा तस्करभयं न विद्यते १५
 </details>
@@ -454,9 +463,10 @@ title = "२५ राजधर्माः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-15. That king only takes care of the welfare of his subjects in whose dominions, be it in villages or forests, there is no danger from thieves. [^9] 
+15. That king only takes care of the welfare of his subjects in whose dominions, be it in villages or forests, there is no danger from thieves. [9] 
 
-[^9]:  Manu VII, I 43, and passim; Yājñ. 1, 335.
+
+[9]:  Manu VII, I 43, and passim; Yājñ. 1, 335.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>

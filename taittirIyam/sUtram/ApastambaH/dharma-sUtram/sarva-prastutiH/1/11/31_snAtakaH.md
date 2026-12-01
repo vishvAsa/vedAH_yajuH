@@ -2,9 +2,9 @@
 title = "३१ स्नातकः"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/01_prA~Nmukho-nnAni_bhunjIta_uchchareddaxiNAmukhaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/01_prA~Nmukho-nnAni_bhunjIta_uchchareddaxiNAmukhaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 > प्राङ्-मुखो ऽन्नानि भुञ्जीत   
 > उच्चरेद् दक्षिणा-मुखः ।  
@@ -32,25 +32,25 @@ title = "३१ स्नातकः"
 
 **टीका**  
 उच्चारः पुरीषकर्म । पादावनेजनं पादप्रक्षालनम् । भोजनादिषु चतस्रो नियम्यन्ते । मनुस्तु—  
-[^१] 'आयुष्यं प्राङ्मुखो भुक्ते यशस्यं दक्षिणामुखः ।  
-श्रियं प्रत्यङ्मुखो भुङ्क्त[^२] ऋतं भुङ्क्ते उदङ्मुखः' ॥ इति।   
+[१] 'आयुष्यं प्राङ्मुखो भुक्ते यशस्यं दक्षिणामुखः ।  
+श्रियं प्रत्यङ्मुखो भुङ्क्त[२] ऋतं भुङ्क्ते उदङ्मुखः' ॥ इति।   
 याज्ञल्क्वश्च —  
-[^३] 'दिवा सन्ध्यासु कर्णस्थब्रह्मसूत्र उदङ्मुखः।  
+[३] 'दिवा सन्ध्यासु कर्णस्थब्रह्मसूत्र उदङ्मुखः।  
 कुर्यान्मूत्रपुरीषे तु रात्री चेद्दक्षिणामुखः ॥' इति ॥ १॥  
 
-[^१]: म० स्मृ० २. ५२.  
+[१]: म० स्मृ० २. ५२.  
 
-[^२]: ऋतं सत्यं, तत्फलमिच्छन् ।  
+[२]: ऋतं सत्यं, तत्फलमिच्छन् ।  
 
-[^३]: या० स्मृ० १. १६.
+[३]: या० स्मृ० १. १६.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/02_ArAchchAvasathAnmUtrapurIShe_kuryAddaxiNAn_dishan.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/02_ArAchchAvasathAnmUtrapurIShe_kuryAddaxiNAn_dishan.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आराच् चावसथान् मूत्रपुरीषे कुर्याद्, दक्षिणां दिशं दक्षिणापरां वा २
 </details>
@@ -62,9 +62,10 @@ title = "३१ स्नातकः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-2. He shall void excrements far from his house, having gone towards the south or south-west. [^1] 
+2. He shall void excrements far from his house, having gone towards the south or south-west. [1] 
 
-[^1]:  31. Manu IV, 151; Yājñ. I, 16.
+
+[1]:  31. Manu IV, 151; Yājñ. I, 16.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -79,9 +80,9 @@ title = "३१ स्नातकः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/03_astamite_cha_bahirgrAmAdArAdAvasathAdvA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/03_astamite_cha_bahirgrAmAdArAdAvasathAdvA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अस्तम् इते च  
 बहिर् ग्रामाद्,  
@@ -110,9 +111,9 @@ title = "३१ स्नातकः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/04_devatAbhidhAna~n_chAprayataH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/04_devatAbhidhAna~n_chAprayataH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 देवताभिधानं चाप्रयतः ४
 </details>
@@ -133,9 +134,9 @@ title = "३१ स्नातकः"
 देवताभिधानं चाऽप्रयतः॥ ४ ॥  
 
 **टीका**  
-देवतानामन्यादीनामभिधानं चाऽप्रयतस्मन् वर्जयेत् । [^१]अपिधानमित्यपि पाठे एष एवार्थः ॥ ४॥  
+देवतानामन्यादीनामभिधानं चाऽप्रयतस्मन् वर्जयेत् । [१]अपिधानमित्यपि पाठे एष एवार्थः ॥ ४॥  
 
-[^१]:
+[१]:
 
     अपिधानमित्यपाठः । एष एवार्थ इति ख. ग. पु.
 </details>
@@ -143,9 +144,9 @@ title = "३१ स्नातकः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/05_paruSha~n_chobhayor_devatAnAM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/05_paruSha~n_chobhayor_devatAnAM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 परुषं +++(वचनं)+++ चोभयोर् देवतानां राज्ञश् च +++(वर्जयेत्)+++ ५
 </details>
@@ -157,9 +158,10 @@ title = "३१ स्नातकः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-5. And he shall not speak evil of the gods or of the king. [^2] 
+5. And he shall not speak evil of the gods or of the king. [2] 
 
-[^2]:  Manu IV, 163.
+
+[2]:  Manu IV, 163.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -174,9 +176,9 @@ title = "३१ स्नातकः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/06_brAhmaNasya_goriti_padopasparshanaM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/06_brAhmaNasya_goriti_padopasparshanaM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ब्राह्मणस्य गोर् इति पदोपस्पर्शनं वर्जयेत् ६
 </details>
@@ -203,9 +205,9 @@ title = "३१ स्नातकः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/07_hastena_chAkAraNAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/07_hastena_chAkAraNAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 हस्तेन चाकारणात् ७
 </details>
@@ -232,9 +234,9 @@ title = "३१ स्नातकः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/08_gordaxiNAnA~N_kumAryAshcha_parIvAdAn.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/08_gordaxiNAnA~N_kumAryAshcha_parIvAdAn.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 गोर्, दक्षिणानां, कुमार्याश् च परीवादान् वर्जयेत् ८
 </details>
@@ -246,9 +248,10 @@ title = "३१ स्नातकः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-8. He shall not mention the blemishes of a cow, of sacrificial presents, or of a girl. [^3] 
+8. He shall not mention the blemishes of a cow, of sacrificial presents, or of a girl. [3] 
 
-[^3]:  'In the section on transcendental knowledge (I, 8, 23, 5), "speaking evil" has been forbidden, in connection with the means of salvation. And below (Sūtra 25) the (author) will declare that the sins which destroy the creatures are to be avoided. But this precept (is given in order to indicate that) in the case of cows and the rest an extra penance must be performed.'--Haradatta.
+
+[3]:  'In the section on transcendental knowledge (I, 8, 23, 5), "speaking evil" has been forbidden, in connection with the means of salvation. And below (Sūtra 25) the (author) will declare that the sins which destroy the creatures are to be avoided. But this precept (is given in order to indicate that) in the case of cows and the rest an extra penance must be performed.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -257,17 +260,17 @@ title = "३१ स्नातकः"
 गोर्दक्षिणानां कुमार्याश्च परीवादान्वर्जयेत् ॥ ८ ॥  
 
 **टीका**  
-गोरदक्षिणाया अपि दक्षिणानामगवामपि हिरण्यादीनां कुमार्याः कन्यायाश्च दोषान् सतोऽपि न कथयेत् । अध्यात्मप्रकरणे योगाङ्गतया परीवादः प्रतिषिद्धः । अनन्तरं च वक्ष्यति[^२] 'क्रोधादींश्च भूतदाहीयान् वर्जयेदिति । इदं तु वचनं गवादिषु प्रायश्चित्तातिरेकार्थम् ॥ ८ ॥  
+गोरदक्षिणाया अपि दक्षिणानामगवामपि हिरण्यादीनां कुमार्याः कन्यायाश्च दोषान् सतोऽपि न कथयेत् । अध्यात्मप्रकरणे योगाङ्गतया परीवादः प्रतिषिद्धः । अनन्तरं च वक्ष्यति[२] 'क्रोधादींश्च भूतदाहीयान् वर्जयेदिति । इदं तु वचनं गवादिषु प्रायश्चित्तातिरेकार्थम् ॥ ८ ॥  
 
-[^२]: आप०ध० ३१.२३.
+[२]: आप०ध० ३१.२३.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/09_spRhatI~n_cha_gAn.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/09_spRhatI~n_cha_gAn.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 +++(सस्यधान्यादिकं भक्षयन्तीं←)+++ स्पृहतीं च गां नाचक्षीत +++(तत्स्वामिने)+++ ९
 </details>
@@ -294,9 +297,9 @@ title = "३१ स्नातकः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/10_saMsRShTA~n_cha_vatsenAnimitte.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/10_saMsRShTA~n_cha_vatsenAnimitte.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 संसृष्टां +++(गां)+++ च वत्सेनानिमित्ते +++(नाचक्षीत तत्स्वामिने)+++१०
 </details>
@@ -317,17 +320,17 @@ title = "३१ स्नातकः"
 संसृष्टां च वत्सेनाऽनिमित्ते ॥१०॥
 
 **टीका**  
-या च गौर्वत्सेन संसृजते तामपि न ब्रूयादनिमित्ते-इयं ते गौर्वत्सेन पीयत इति । 'अनिमित्ते' इति वचनात्[^१] 'यस्य हविषे वत्सा अपाकृता धयेयुरि'त्यादिके निमित्ते सति वक्तुर्नास्ति दोषः ॥ १०॥  
+या च गौर्वत्सेन संसृजते तामपि न ब्रूयादनिमित्ते-इयं ते गौर्वत्सेन पीयत इति । 'अनिमित्ते' इति वचनात्[१] 'यस्य हविषे वत्सा अपाकृता धयेयुरि'त्यादिके निमित्ते सति वक्तुर्नास्ति दोषः ॥ १०॥  
 
-[^१]: आप० श्रौ० ९. १. २३.
+[१]: आप० श्रौ० ९. १. २३.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/11_nAdhenumadhenuriti_brUyAt_dhenubhavyetyeva.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/11_nAdhenumadhenuriti_brUyAt_dhenubhavyetyeva.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नाधेनुम् अधेनुर् इति ब्रूयात् - "धेनुभव्ये"त्य् एव ब्रूयात्  ११
 </details>
@@ -357,9 +360,9 @@ title = "३१ स्नातकः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/12_na_bhadrambhadramiti_brUyAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/12_na_bhadrambhadramiti_brUyAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न भद्रम् "भद्रम्" इति ब्रूयात् । +++(तत्-स्थाने)+++ "पुण्यं प्रशास्तम्" इत्येव ब्रूयात् १२
 </details>
@@ -371,20 +374,21 @@ title = "३१ स्नातकः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-12. He shall not call 'lucky' that which is lucky. He shall call it 'a mercy, a blessing.' [^4] 
+12. He shall not call 'lucky' that which is lucky. He shall call it 'a mercy, a blessing.' [4] 
 
-[^4]:  Manu IV, 139.
+
+[4]:  Manu IV, 139.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-[^२] न भद्रं भद्रमिति ब्रूयात् ॥ १३ ॥  
+[२] न भद्रं भद्रमिति ब्रूयात् ॥ १३ ॥  
 
 **टीका**  
 यत् भद्रं तत् भद्रमिति न ब्रूयात् ॥ १३ ॥  
 
-[^२]: म० स्मृ० ४. १३९.  
+[२]: म० स्मृ० ४. १३९.  
 
 **सूत्रम्**  
 पुण्यं प्रशास्तमित्येव ब्रूयात् ॥१४॥  
@@ -399,9 +403,9 @@ title = "३१ स्नातकः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/13_vatsatantI~n_cha_nopari.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/13_vatsatantI~n_cha_nopari.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 वत्स-तन्तीं च नोपरि गच्छेत् १३
 </details>
@@ -413,28 +417,29 @@ title = "३१ स्नातकः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-13. He shall not step over a rope to which a calf (or cow) is tied. [^5] 
+13. He shall not step over a rope to which a calf (or cow) is tied. [5] 
 
-[^5]:  Manu IV, 38.
+
+[5]:  Manu IV, 38.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-[^३] वत्सतन्ती च नोपरि गच्छेत् ॥ १५ ॥  
+[३] वत्सतन्ती च नोपरि गच्छेत् ॥ १५ ॥  
 
 **टीका**  
 वत्सानां बन्धरज्जुर्वत्सतन्ती । तस्या उपरि न गच्छेत् तां न लङ्घयेत् । वत्सग्रहणं गोजातेरुपलक्षणम् ॥ १५॥  
 
-[^३]: म० स्मृ० ४. ३८.
+[३]: म० स्मृ० ४. ३८.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/14_prenkhAvantareNa_DolAstambhau_cha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/14_prenkhAvantareNa_DolAstambhau_cha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 प्रेङ्खाव्+++(=डोलास्तम्भौ)+++ अन्तरेण च नातीयात् १४
 </details>
@@ -446,9 +451,10 @@ title = "३१ स्नातकः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-14. He shall not pass between the posts from which a swing is suspended. [^6] 
+14. He shall not pass between the posts from which a swing is suspended. [6] 
 
-[^6]:  'Or according to others, " He shall not pass between pillars supporting an arch."'--Haradatta.
+
+[6]:  'Or according to others, " He shall not pass between pillars supporting an arch."'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -463,9 +469,9 @@ title = "३१ स्नातकः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/15_nAsau_me_sapatna.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/15_nAsau_me_sapatna.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न "+असौ मे सपत्न" ब्रूयात् । यद्यसौ मे सपत्न इति ब्रूयाद्, द्विषन्तं भ्रातृव्यं जनयेत् १५
 </details>
@@ -492,9 +498,9 @@ title = "३१ स्नातकः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/16_nendradhanuriti_parasmai_prabrUyAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/16_nendradhanuriti_parasmai_prabrUyAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नेन्द्र-धनुर् इति परस्मै प्रब्रूयात् १६
 </details>
@@ -506,9 +512,10 @@ title = "३१ स्नातकः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-16. If he sees a rainbow, he must not say to others, 'Here is Indra's bow.' [^7] 
+16. If he sees a rainbow, he must not say to others, 'Here is Indra's bow.' [7] 
 
-[^7]:  Manu IV, 59.
+
+[7]:  Manu IV, 59.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -517,17 +524,17 @@ title = "३१ स्नातकः"
 नेन्द्रधनुरिति परस्मै प्रब्रूयात् ॥ १८ ॥  
 
 **टीका**  
-इन्द्रधनुराकाशे पश्यन् परस्मै तेन शब्देन न ब्रूयात् । यद्यवश्यं वक्तव्यं मणिधनुरिति ब्रूयात् । गौतमीये [^१] दर्शनात् ॥ १८ ॥  
+इन्द्रधनुराकाशे पश्यन् परस्मै तेन शब्देन न ब्रूयात् । यद्यवश्यं वक्तव्यं मणिधनुरिति ब्रूयात् । गौतमीये [१] दर्शनात् ॥ १८ ॥  
 
-[^१]: गौ० ध० ९. २२.
+[१]: गौ० ध० ९. २२.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/17_na_patataH_sanchaxItaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/17_na_patataH_sanchaxItaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न पततः +++(=पक्षिणः/ asteroids)+++ संचक्षीतः+++(=गणयेत्)+++ १७
 </details>
@@ -539,9 +546,10 @@ title = "३१ स्नातकः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-17. He shall not count (a flock of) birds. [^8] 
+17. He shall not count (a flock of) birds. [8] 
 
-[^8]:  Others explain (the Sūtra thus): He shall not announce it to others, if he sees (the souls of) good men falling from heaven on account of the expenditure of their merit, (i.e.) he shall not call attention to shooting-stars.'--Haradatta.
+
+[8]:  Others explain (the Sūtra thus): He shall not announce it to others, if he sees (the souls of) good men falling from heaven on account of the expenditure of their merit, (i.e.) he shall not call attention to shooting-stars.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -556,9 +564,9 @@ title = "३१ स्नातकः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/18_udyantamastaM_yanta~n_chAdityan.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/18_udyantamastaM_yanta~n_chAdityan.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 उद्यन्तम् अस्तं यन्तं चादित्यं दर्शने वर्जयेत् १८
 </details>
@@ -570,9 +578,10 @@ title = "३१ स्नातकः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-18. He shall avoid to look at the sun when he rises or sets. [^9] 
+18. He shall avoid to look at the sun when he rises or sets. [9] 
 
-[^9]:  Manu IV, 37. 19. Manu IV, 153.
+
+[9]:  Manu IV, 37. 19. Manu IV, 153.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -582,7 +591,7 @@ title = "३१ स्नातकः"
 
 **टीका**  
 उदयसमये अस्तमयसमये वा आदित्यं न पश्येत् ।  
-[^२]मनुस्तु —  
+[२]मनुस्तु —  
 
 > नेक्षेतोद्यन्तम् आदित्यं  
 > नाऽस्तं यन्तं कदाचन ।  
@@ -591,15 +600,15 @@ title = "३१ स्नातकः"
 
 इति ॥ २० ॥  
 
-[^२]: म० स्मृ० ४. ३६.
+[२]: म० स्मृ० ४. ३६.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/19_divAdityaH_sattvAni_gopAyati.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/19_divAdityaH_sattvAni_gopAyati.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दिवादित्यः सत्त्वानि गोपायति,  
 नक्तं चन्द्रमास्,  
@@ -636,9 +645,9 @@ title = "३१ स्नातकः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/20_saha_hyetAM_rAtriM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/20_saha_hyetAM_rAtriM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सह ह्य् एतां रात्रिं सूर्याचन्द्रमसौ वसतः २०
 </details>
@@ -668,9 +677,9 @@ title = "३१ स्नातकः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/21_na_kusRtyA_grAmam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/21_na_kusRtyA_grAmam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न कुसृत्या ग्रामं प्रविशेत् ।  
 यदि प्रविशेन् "नमो रुद्राय वास्तोष्पतय" इत्येताम् ऋचं जपेद् अन्यां वा रौद्रीम् २१
@@ -683,9 +692,10 @@ title = "३१ स्नातकः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-21. He shall not enter the village by a by path. If he enters it thus, he shall mutter this Ṛk-verse, 'Praise be to Rudra, the lord of the dwelling,' or some other (verse) addressed to Rudra. [^10] 
+21. He shall not enter the village by a by path. If he enters it thus, he shall mutter this Ṛk-verse, 'Praise be to Rudra, the lord of the dwelling,' or some other (verse) addressed to Rudra. [10] 
 
-[^10]:  Manu IV, 73; Yājñ. I, 140.
+
+[10]:  Manu IV, 73; Yājñ. I, 140.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -700,25 +710,28 @@ title = "३१ स्नातकः"
 यदि प्रविशे'न्नमो रुद्राय वास्तोष्पत्तय' इत्येतामृचं जपेदन्यां वा रौद्रीम् ॥ २४ ॥  
 
 **टीका**  
-यदि गत्यन्तराभावात् प्रविशेत[^१] 'नमो रुद्राये'त्यादिकामृचं जपेत् । अन्यां वा रौद्रीम्[^२] 'इमां रुद्राय तवस'इत्यादिकाम् । अत्र वाजसनेयगृह्ये— [^३] वनं प्रवेक्ष्यन्ननुमन्त्रयते 'नमो रुद्राय वनसदे स्वस्ति मा सम्पारये'ति । पन्थानमारोक्ष्यन्ननुमन्त्रयते 'नमो रुद्राय पथिपदे स्वस्ति मा सम्पारये'ति । अपः प्रवेक्ष्यन्ननुमन्त्रयते— 'नमो रुद्रायाऽप्सुषदे स्वस्ति मा सम्पारयेति । तस्माद्यत्किञ्चन कर्म कुर्वन् स्यात् सर्वं 'नमो रुद्राये'त्येव कुर्यात् 'सर्वो ह्येष रुद्र' इति श्रुतेरिति । भारद्वाजगृह्येऽप्यस्मिन्विषये कियानेव भेदः ॥२४॥  
+यदि गत्यन्तराभावात् प्रविशेत[१] 'नमो रुद्राये'त्यादिकामृचं जपेत् । अन्यां वा रौद्रीम्[२] 'इमां रुद्राय तवस'इत्यादिकाम् । अत्र वाजसनेयगृह्ये— [३] वनं प्रवेक्ष्यन्ननुमन्त्रयते 'नमो रुद्राय वनसदे स्वस्ति मा सम्पारये'ति । पन्थानमारोक्ष्यन्ननुमन्त्रयते 'नमो रुद्राय पथिपदे स्वस्ति मा सम्पारये'ति । अपः प्रवेक्ष्यन्ननुमन्त्रयते— 'नमो रुद्रायाऽप्सुषदे स्वस्ति मा सम्पारयेति । तस्माद्यत्किञ्चन कर्म कुर्वन् स्यात् सर्वं 'नमो रुद्राये'त्येव कुर्यात् 'सर्वो ह्येष रुद्र' इति श्रुतेरिति । भारद्वाजगृह्येऽप्यस्मिन्विषये कियानेव भेदः ॥२४॥  
 
-[^१]:
+
+
+[१]:
 
     ब्रा. ३.७. ९ नमो रुद्राय वास्तोष्पतये । आयने विद्रवणे । उद्यायने यत्परायणे । आवर्तने निवर्तने । यो गोपायति तँ हुवे ॥ इति समग्रा ऋक् ॥  
 
-[^२]:
+
+[२]:
 
     'इमा रुद्राय तवसे कपर्दिने क्षयद्वीराय' इति रुद्राध्यायगता (तै० सं०४ ५.१०)  
 
-[^३]: पार० गृ० ३. १५. ११.
+[३]: पार० गृ० ३. १५. ११.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/22_nAbrAhmaNAyochChiShTam_prayachChet_yadi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/22_nAbrAhmaNAyochChiShTam_prayachChet_yadi.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नाब्राह्मणायोच्छिष्टं प्रयच्छेत् ।  
 यदि प्रयच्छेद् - दन्तान् स्कुप्त्वा, तस्मिन्न् अवधाय प्रयच्छेत् २२
@@ -731,9 +744,10 @@ title = "३१ स्नातकः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-22. He shall not (ordinarily) give the residue of his food to a person who is not a Brāhmaṇa. When he gives it (to such a one), he shall clean his teeth and give (the food) after having placed in it (the dirt from his teeth). [^11] 
+22. He shall not (ordinarily) give the residue of his food to a person who is not a Brāhmaṇa. When he gives it (to such a one), he shall clean his teeth and give (the food) after having placed in it (the dirt from his teeth). [11] 
 
-[^11]:  Manu IV, 80. 'This prohibition (given in the first part of the Sūtra) refers to Śūdras who are not dependents; to dependents the following (exception applies).'--Haradatta.
+
+[11]:  Manu IV, 80. 'This prohibition (given in the first part of the Sūtra) refers to Śūdras who are not dependents; to dependents the following (exception applies).'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -742,9 +756,10 @@ title = "३१ स्नातकः"
 नाऽब्राह्मणायोच्छिष्टं प्रयच्छेत् ॥ २५ ॥  
 
 **टीका**  
-अब्राह्मणः शुद्रः । [^४] 'न शूद्रायोच्छिष्टमनुच्छिष्टं वा दद्या'दिति वासिष्ठे दर्शनात् । तस्मा उच्छिष्टं न प्रयच्छे'दित्यनाश्रितविषयम् ॥ २५ ॥  
+अब्राह्मणः शुद्रः । [४] 'न शूद्रायोच्छिष्टमनुच्छिष्टं वा दद्या'दिति वासिष्ठे दर्शनात् । तस्मा उच्छिष्टं न प्रयच्छे'दित्यनाश्रितविषयम् ॥ २५ ॥  
 
-[^४]: व० ध० १८ १४.  
+[४]: व० ध० १८ १४.  
+
 
 **सूत्रम्**  
 यदि प्रयच्छेद्दन्तान् स्कुप्त्वा तस्मिन्नवधाय प्रयच्छेत् ॥२६॥  
@@ -756,9 +771,9 @@ title = "३१ स्नातकः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/23_krodhAdIMshcha_bhUtadAhIyAndoShAnvarjayet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/11/31/23_krodhAdIMshcha_bhUtadAhIyAndoShAnvarjayet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 क्रोधादींश् च भूत-दाहीयान् दोषान् वर्जयेत् २३
 </details>
@@ -770,9 +785,10 @@ title = "३१ स्नातकः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-23. And let him avoid the faults that destroy the creatures, such as anger and the like. [^12] 
+23. And let him avoid the faults that destroy the creatures, such as anger and the like. [12] 
 
-[^12]:  See above, I, 6, 23, 4 and 5, and Manu IV, 163.
+
+[12]:  See above, I, 6, 23, 4 and 5, and Manu IV, 163.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -782,6 +798,7 @@ title = "३१ स्नातकः"
 
 **टीका**  
 **क्रोधादयो** भूतदाहीया अध्यात्मपटले(२२.५) व्याख्याताः । तद्वचनं योगिविषयमित्ययोगिनोऽपि स्नातकस्य क्रोधादिनिवृत्त्यर्थमिदं वचनम् । इदमेव तर्ह्युभयार्थमस्तु-योग्यर्थमयोग्यर्थं च । एवं सिद्धे तद्वचनं क्रोधादिवर्जनस्य योगाङ्गत्वप्रतिपादनार्थम् । तेन क्रोधाद्यनुष्ठाने योगसिद्धिर्न भवति । न पुनः स्नातकव्रतलोपप्रायश्चितमिति ॥२७॥  
+
 
 ॥ इत्यापस्तम्बधर्मसूत्रवृत्तौ प्रथमप्रश्ने एकत्रिंशी कण्डिका ॥ ३१ ॥
 </details>

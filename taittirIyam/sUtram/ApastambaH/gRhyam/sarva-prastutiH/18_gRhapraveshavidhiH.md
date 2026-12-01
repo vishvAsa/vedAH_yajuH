@@ -5,11 +5,11 @@ title = "१८ गृहप्रवेशविधिः"
 
 ## १७ ०७ पालाशं शमीमयम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_07_pAlAshaM_shamImayam.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_07_pAlAshaM_shamImayam.md">
 पालाशं शमीमयं वेध्मम् +++(पाकाग्वाव्)+++ आदीप्योत्तरयर्चा +++("उद्ध्रियमाण"इत्येतया पञ्चपादया)+++ ऽग्निम् उद्धृत्य  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/12_uddhriyamANa_uddhara.md">
-<details open><summary><h2>१२ उद्ध्रियमाण उद्धर ...{Loading}...</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/12_uddhriyamANa_uddhara.md">
+<details open><summary>१२ उद्ध्रियमाण उद्धर ...{Loading}...</summary>
 
 **उद्ध्रिय᳓माण उ᳓द्धर** पाप्म᳓नो मा  
 य᳓द् अ᳓विद्वान् य᳓च् च विद्वाँ᳓श् **चका᳓र** ।  
@@ -21,11 +21,11 @@ title = "१८ गृहप्रवेशविधिः"
 </div>
 
 __________________
-###### अगारप्रतिपादनम्
+**अगारप्रतिपादनम्**
 उत्तरेण यजुषा +++("इन्द्र स्य गृहा वसुमन्तो वरूथिनः")+++ ऽगारं प्रपाद्य  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/13_indrasya_gRhA.md">
-<details open><summary><h2>१३ इन्द्रस्य गृहा ...{Loading}...</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/13_indrasya_gRhA.md">
+<details open><summary>१३ इन्द्रस्य गृहा ...{Loading}...</summary>
 
 इन्द्र॑स्य +++(मम)+++ गृ॒हा वसु॑मन्तो वरू॒थिन॒स्+++(=गृह[+अवयवा])+++ -  
 तान् अ॒हँ सु॒मन॑सः॒ प्रप॑द्ये ।  
@@ -34,11 +34,11 @@ __________________
 </div>
 
 __________________
-###### प्रतिष्ठापनम्
+**प्रतिष्ठापनम्**
 उत्तरपूर्वदेशे ऽगारस्योत्तरया +++("अमृताहुति"मित्यनया)+++ ऽग्निं प्रतिष्ठापयति ७
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/14_amRtAhutimamRtAyAnjuhomyagnim_pRthivyAmamRtasya.md">
-<details open><summary><h2>१४ अमृताहुतिममृतायाञ्जुहोम्यग्निम् पृथिव्याममृतस्य ...{Loading}...</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/14_amRtAhutimamRtAyAnjuhomyagnim_pRthivyAmamRtasya.md">
+<details open><summary>१४ अमृताहुतिममृतायाञ्जुहोम्यग्निम् पृथिव्याममृतस्य ...{Loading}...</summary>
 
 अ॒मृ॒ता॒हु॒तिम् अ॒मृता॑याञ् जुहोम्य्+++(→स्थापयामि)+++  
 अ॒ग्निं पृ॑थि॒व्याम् अ॒मृत॑स्य॒ जित्यै॑ ।  
@@ -178,7 +178,7 @@ ________________________
 तस्मिन् विषूचीन् आग्रान्+++(=सर्वतो-दिक्कान्)+++ दर्भान् संस्तीर्य तेषूत्तरया +++("अन्नपत"इत्येतया)+++ व्रीहियवान् न्युप्य तत्रोदधानं प्रतिष्ठापयति ९  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/15_annapate-nnasya_no.md">
-<details open><summary><h2>१५ अन्नपतेऽन्नस्य नो ...{Loading}...</h2></summary>
+<details open><summary><h4>१५ अन्नपतेऽन्नस्य नो ...{Loading}...</h4></summary>
 
 अन्न॑प॒ते ऽन्न॑स्य नो देहि।  
 अ॒न॒मी॒वस्य॑+++(=आरोग्यकरस्य)+++ शु॒ष्मिणः॑+++(=बलिनः)+++ ।  
@@ -217,7 +217,7 @@ ________________________
 तस्मिन्न् उत्तरेण यजुषा+++("अरिष्टा अस्माक"मित्यनेन)+++ चतुर उद-कुम्भान् आनयति १०  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/16_ariShTA_asmAkam.md">
-<details open><summary><h2>१६ अरिष्टा अस्माकम् ...{Loading}...</h2></summary>
+<details open><summary><h4>१६ अरिष्टा अस्माकम् ...{Loading}...</h4></summary>
 
 अरि॑ष्टा अ॒स्माकं॑ वी॒रास् स॑न्तु॒  
 मा परा॑ सेचि मे॒ धन॑म् ।+++(र४)+++  
@@ -258,7 +258,7 @@ ________________________
 +++(यदि उदधानं दीर्णम्,)+++ दीर्णम् उत्तरया +++("भूमिर्भूमिम् अगात्"इत्येतया)+++ ऽनुमन्त्रयते ११  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/17_bhUmirbhUmimagAnmAtA_mAtaramapyagAt.md">
-<details open><summary><h2>१७ भूमिर्भूमिमगान्माता मातरमप्यगात् ...{Loading}...</h2></summary>
+<details open><summary><h4>१७ भूमिर्भूमिमगान्माता मातरमप्यगात् ...{Loading}...</h4></summary>
 
 भूमि॒र् भूमि॑म् अगान्  
 मा॒ता मा॒तर॒म् अप्य् अ॑गात् ।  
@@ -299,7 +299,7 @@ ________________________
 अग्नेर् उपसमाधानाद्य्-आज्यभागान्ते उत्तरा आहुतीर् +++("वास्तोष्पते प्रतिजानीहि, वास्तोष्पते शग्मया, वास्तोष्पते प्रतरणो न एधि, अमीवहा वास्तोष्पत")+++ हुत्वा जयादि प्रतिपद्यते १२  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/054/01_vAstoShpate_prati.md">
-<details open><summary><h2>१८ वास्तोष्पते प्रति ...{Loading}...</h2></summary>
+<details open><summary><h4>१८ वास्तोष्पते प्रति ...{Loading}...</h4></summary>
 वा᳓स्तोष्पते प्र᳓ति जानीह्य् अस्मा᳓न्त्  
 स्व्-आवेशो᳓+++(=सुगमो)+++ अनमीवो᳓+++(=आरोग्यकरः)+++ भवा नः ।  
 य᳓त् त्वे᳓महे प्र᳓ति त᳓न् नो जुषस्व  
@@ -307,7 +307,7 @@ ________________________
 </details>
 </div>
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/054/03_vAstoShpate_shagmayA.md">
-<details open><summary><h2>१९ वास्तोष्पते शग्मया ...{Loading}...</h2></summary>
+<details open><summary><h4>१९ वास्तोष्पते शग्मया ...{Loading}...</h4></summary>
 वा᳓स्तोष्पते शग्म᳓या+++(=सुखया)+++ सँस᳓दा ते  
 सक्षीम᳓हि+++(←सच समवाये)+++ रण्व᳓या+++(=रममाणया)+++ गातुम᳓त्या+++(=गामिन्या)+++) ।  
 आ᳓वः क्षे᳓म+++(य्=लब्धस्य रक्षणे)+++ उत᳓ यो᳓गे+++(=अलब्धस्य लाभे)+++ व᳓रं नो  
@@ -315,7 +315,7 @@ ________________________
 </details>
 </div>
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/054/02_vAstoShpate_prataraNo.md">
-<details open><summary><h2>२० वास्तोष्पते प्रतरणो ...{Loading}...</h2></summary>
+<details open><summary><h4>२० वास्तोष्पते प्रतरणो ...{Loading}...</h4></summary>
 वा᳓स्तोष्पते प्रत᳓रणो न एधि  
 गो᳓भिर् अ᳓श्वेभिर् इन्दो+++(←इन्दिर् ऐश्वर्यकर्मा/ उदिर्वा क्लेदकर्मा)+++ ।  
 अज᳓रासस् ते सख्ये᳓ स्याम  
@@ -368,21 +368,21 @@ ________________________
 
 ## १७ १३ परिषेचनान्तङ् कृत्वोत्तरेण
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_13_pariShechanAnta~N_kRtvottareNa.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_13_pariShechanAnta~N_kRtvottareNa.md">
 परिषेचनान्तं कृत्वोत्तरेण +++("शिवं शिव"मित्यनेन)+++ यजुषोदकुम्भेन +++(न हस्तेन)+++ त्रिः प्रदक्षिणम् अन्तरतो+++(=न बहिः)+++ ऽगारं निवेशनं+++(=शयनदेशः)+++ वा परिषिच्य
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/22_shivaM_shivam.md">
-<details open><summary><h2>२२ शिवं शिवम् ...{Loading}...</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/22_shivaM_shivam.md">
+<details open><summary>२२ शिवं शिवम् ...{Loading}...</summary>
 
 शिवँ᳓+++(~~शिवम्~~)+++, [[शिव᳓म्|शिवम्]] ॥
 
 </details>
 </div>
 
-#### अग्न्यन्तरानयनम्
+**अग्न्यन्तरानयनम्**
 +++(ततो ऽग्न्यन्तराण्य् अप्य् औपासनादीन्य् आनयति।)+++
 
-#### ब्राह्मणभोजनम्
+**ब्राह्मणभोजनम्**
 ब्राह्मणान् भोजयेद् अपूपैस् सक्तुभिर् ओदनेनेति १३
 </div>
 

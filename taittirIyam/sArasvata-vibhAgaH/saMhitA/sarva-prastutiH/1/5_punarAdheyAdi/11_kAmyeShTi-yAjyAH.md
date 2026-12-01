@@ -3858,12 +3858,12 @@ Löse die oberste Schlinge von uns, o Varuna, löse die unterste ab, löse die m
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 3. Loosen up the uppermost fetter from us, O Varuṇa, \[loosen\] down the  
 lowest, off the midmost; then may we, O Āditya, in thy sphere (*vratá*),  
 be guiltless unto Aditi.
 
-###### Notes
+**Notes**
 The verse is RV. i. 24. 15, and found also as VS. xii. 12, and in TS.  
 (i. 5. 11³ et al.), MS. (i. 2. 18 et al.), SV. i. 589 (Nāigeya appendix  
 i. 4), and MB. (i. 7. 10). All agree in reading *áthā* at beginning of  
@@ -3871,12 +3871,12 @@ i. 4), and MB. (i. 7. 10). All agree in reading *áthā* at beginning of
 further put *vayam* after *vraté* in **c**, while SV. accents *anāgásas*  
 in **d**. ⌊Knauer, Index to MGS., p. 148, cites many occurrences of the  
 verse.⌋ ⌊Repeated below as xviii. 4. 69.⌋  
-###### Translation
+**Translation**
 69. Loosen up the uppermost fetter from us, O Varuṇa, \[loosen\] down  
 the lowest, off the midmost; then may we in thy sphere, O Āditya, be  
 guiltless unto Aditi.
 
-###### Notes
+**Notes**
 The verse ⌊which is RV. i. 24. 15, etc.⌋ occurred above as vii. 83. 3  
 ⌊which see⌋; among our mss., only O.R. write it out in full. The comm.  
 notices the repetition, yet goes on to give a full explication. In Kāuś.  
@@ -7247,9 +7247,9 @@ _______
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="2" open title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/3/11_aditirna_uruShyatu.md">
+<div class="js_include" newlevelforh1="3" open title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/3/11_aditirna_uruShyatu.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 अ᳓दितिर् न उरुष्यत्व्  
 अ᳓दितिश् श᳓र्म यच्छतु ।  
@@ -7259,8 +7259,8 @@ _______
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/3/11_aditirna_uruShyatu.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/3/11_aditirna_uruShyatu.md">
+<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
 Let Aditi save us,  
@@ -7296,9 +7296,9 @@ _______
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/5_punarAdheyAdi/11_kAmyeShTi-yAjyAH/mahImU_Shu.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/5_punarAdheyAdi/11_kAmyeShTi-yAjyAH/mahImU_Shu.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 मही᳓म् ऊ षु᳓ मात᳓रँ सुव्रता᳓नाम्  
 ऋत᳓स्य प᳓त्नीम् अ᳓वसे **हुवेम** ।  
@@ -7309,17 +7309,17 @@ _______
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/02_mahImU_Shu.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/02_mahImU_Shu.md">
+<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Whitney</summary>
 
-#### Translation
+##### Translation
 2. We call for aid verily on the great mother of them of good courses,  
 the spouse of righteousness (*ṛtá*), on her of mighty authority, not  
 growing old, wide-spreading, on the well-sheltering, well-conducting  
 Aditi.
 
-#### Notes
+##### Notes
 The verse is also VS. xxi. 5, and is found further in TS. (i. 5. 11⁵),  
 MS. (iv. 10. 1), K. (xxx. 4, 5), (śśS. (ii. 2. 14), their only variant  
 being (in all) *huvema* for *havāmahe* at end of **b**; and Ppp. has the  
@@ -7403,9 +7403,37 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 म॒हीम्। ऊं॒ इति॑। सु। मा॒तर॑म्। सु॒ऽव्र॒ताना॑म्। ऋ॒तस्य॑। पत्नी॑म्। अव॑से। ह॒वा॒म॒हे॒। तु॒वि॒ऽक्ष॒त्राम्। अ॒जर॑न्तीम्। ऊ॒रू॒चीम्। सु॒ऽशर्मा॑णम्। अदि॑तिम्। सु॒ऽप्रनी॑तिम्। ६.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मही᳓म्
+- ऊं᳓
+- सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- मात᳓रम्
+- सु-व्रता᳓नाम् (नञ्सुभ्याम् पा॰ ६.२.१७२)
+- ऋत᳓स्य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- प᳓त्नीम्
+- अ᳓वसे (शप् अनुदात्त पा॰ ३.१.४)
+- हवामहे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- तुवि-क्षत्रा᳓म् (समासस्य पा॰ ६.१.२२३)
+- अज᳓रन्तीम्
+- ऊरूची᳓म्
+- सु-श᳓र्माणम् (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
+- अ᳓दितिम्
+- सु-प्र᳓नीतिम्
+</details>
+
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 म॒हीम्। ऊँ॒ऽइत्यूँ॑। सु। मा॒तर॑म्। सु॒व्र॒ताना॑म्। ऋ॒तस्य॑। पत्नी॑म्। अव॑से। हु॒वे॒म॒। तु॒वि॒क्ष॒त्रामिति॑ तुविऽक्ष॒त्राम्। अ॒जर॑न्तीम्। उ॒रू॒चीम्। सु॒शर्मा॑ण॒मिति॑ सु॒ऽशर्मा॑णम्। अदि॑तिम्। सु॒प्रणी॑तिम्। सु॒प्रनी॑ति॒मिति॑ सु॒ऽप्रनी॑तिम्। ५।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- ऊँ-इ᳓त्यूँ
+- सुव्रता᳓नाम्
+- हुवेम
+- उरूची᳓म्
+- सुप्र᳓णीतिम्
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -7413,9 +7441,24 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 म॒हीम्। इत्यै॑। सु। मा॒तर॑म्। सुव्र॒ताना॒मति॑। सु॒ऽत्र॒ताना॑म्। ऋ॒तस्य॑। पत्नी॑म्। अव॑से। हुवेम। ५ तुविक्ष॒त्रामिति॑ि तुवि॑ऽक्ष॒त्राम्। अ॒जर॑न्तीम्। उ॒रू॒चीम्। सु॒शर्म॑ण॒मिति॑ सु॒ऽशर्म॑णम्। अदि॑तिम्। सुप्रणी॑तम्। सु॒ऽप्रनी॑ति॒मति॑ सु॒ऽप्रनी॑तम्। क्षु॒म्। ५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- इ᳓त्यै (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- सु-त्रता᳓नाम् (नञ्सुभ्याम् पा॰ ६.२.१७२)
+- उरूची᳓म्
+- क्षुम्
+</details>
+
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 म॒हीम् । उ॒ । स्विति॑ । मा॒तर॑म् । सु॒व्र॒ताना॒मिति॑ सु-व्र॒ताना॑म् । ऋ॒तस्य॑ । पत्नी॑म् । अव॑से । हु॒वे॒म॒ ॥ तु॒वि॒क्ष॒त्रामिति॑ तुवि-क्ष॒त्राम् । अ॒जर॑न्तीम् । उ॒रू॒चीम् । सु॒शर्मा॑ण॒मिति॑ सु-शर्मा॑णम् । अदि॑तिम् । सु॒प्रणी॑ति॒मिति॑ सु-प्रणी॑तिम् ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- उ (अनुदात्तम्, पा॰ ८.१.१८)
+- हुवेम
+- उरूची᳓म्
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -7451,7 +7494,7 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 टिप्पणी:   २−(महीम्) महतीम् (उ) अवधारणे (सु) सुष्ठु। सत्कारेण (मातरम्) मातृसमानहिताम् (सुव्रतानाम्) शोभनकर्मवताम् (ऋतस्य) सत्यधर्मस्य (पत्नीम्) पालयित्रीम् (अवसे) रक्षणाय (हवामहे) आह्वयामः (तुविक्षत्राम्) बहुबलां बहुधनाम् (अजरन्तीम्) अजराम् (उरूचीम्) अ० ३।३।१। बहुविस्तारगताम् (सुशर्म्माणम्) उत्तमगृहयुक्ताम्। बहुसुखवतीम् (अदितिम्) अ० २।२८।४। अदीनां पृथिवीम्-निघ० १।१। (सुप्रणीतिम्) सुष्ठु प्रकृष्टनीतियुक्ताम् ॥
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="3" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/02_mahImU_Shu.md"> </div>
+<div class="js_include" includetitle="false" newlevelforh1="4" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/02_mahImU_Shu.md"> </div>
 
 <details><summary>उवट-टीका</summary>
 

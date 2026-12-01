@@ -250,7 +250,6 @@ y los medios de alcanzarlo).
 अस्मि᳓न् यज्ञे᳓ स्वध᳓या म᳓दन्तो᳓  
 ऽधि ब्रुवन्तु ते᳙ऽवन्त्व् अस्मा᳓न् ॥
 </details>
-
 </div>
 
 > .... गोत्रान् .... शर्मणः वसुरूपान् अस्मत्पितॄन् स्वधा नमस्तर्ययामि । 
@@ -296,7 +295,7 @@ y los medios de alcanzarlo).
 ये᳓ चेह᳓ पित᳓रो ये᳓ च ने᳓ह᳓  
 याँ᳓श् च विद्म᳓ याँ᳓ उ च न᳓ प्र विद्म᳓ ।  
 अ᳓ग्ने ता᳓न् वेत्थ  
-य᳓दि ते᳓ जातवेदस् त᳓या+++(→स्वधया)+++ [[प्रत्तँ᳓|प्र᳓त्तँ]]+++(→प्रत्तया = प्रदत्तया)+++ स्वध᳓या मदन्तु  
+य᳓दि ते᳓ जातवेदस् त᳓या+++(→स्वधया)+++ प्र᳓त्तँ+++(→प्रत्तया = प्रदत्तया)+++ स्वध᳓या मदन्तु  
 स्वा᳓हा ।  
 
 </details>
@@ -389,7 +388,6 @@ y los medios de alcanzarlo).
 अस्मि᳓न् यज्ञे᳓ स्वध᳓या म᳓दन्तो᳓  
 ऽधि ब्रुवन्तु ते᳙ऽवन्त्व् अस्मा᳓न् ॥
 </details>
-
 </div>
 
 > ...गोत्रान् ... शर्मणः वसुरूपान् अस्मन्मातुःपितॄन् स्वधा नमस्तर्ययामि । 
@@ -430,14 +428,14 @@ y los medios de alcanzarlo).
 
 इति पूर्ववत् ॥
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/07_ye_cheha.md">
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/07_ye_cheha.md">
 
-<details open><summary><h2>०७ ये चेह …{Loading}…</h2></summary>
+<details open><summary><h3>०७ ये चेह …{Loading}…</h3></summary>
 
 ये᳓ चेह᳓ पित᳓रो ये᳓ च ने᳓ह᳓  
 याँ᳓श् च विद्म᳓ याँ᳓ उ च न᳓ प्र विद्म᳓ ।  
 अ᳓ग्ने ता᳓न् वेत्थ  
-य᳓दि ते᳓ जातवेदस् त᳓या+++(→स्वधया)+++ [[प्रत्तँ᳓|प्र᳓त्तँ]]+++(→प्रत्तया = प्रदत्तया)+++ स्वध᳓या मदन्तु  
+य᳓दि ते᳓ जातवेदस् त᳓या+++(→स्वधया)+++ प्र᳓त्तँ+++(→प्रत्तया = प्रदत्तया)+++ स्वध᳓या मदन्तु  
 स्वा᳓हा ।  
 
 </details>

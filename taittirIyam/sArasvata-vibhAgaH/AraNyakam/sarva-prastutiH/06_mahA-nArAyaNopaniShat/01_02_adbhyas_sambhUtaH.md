@@ -28,10 +28,10 @@ title = "०१ ०२"
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH">
 - सायणो [ऽत्र](https://archive.org/stream/Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series/ASS_036_Taittiriya_Aranyakam_With_Sayana_Bhashya_Part_1_-_Babasastri_Phadke_1898#page/n197/mode/1up) ।
 
-###### ॥ उत्तरनारायणम् ॥
+**॥ उत्तरनारायणम् ॥**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -59,9 +59,9 @@ Concluding portion of the Puruṣa-Sūkta. (From 1 to 5).
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/02_adbhyaH_sambhUtaH.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/02_adbhyaH_sambhUtaH.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अद्भ्यः᳓ सं᳓भूतः पृथिव्यै᳓+++(व्याः)+++ र᳓साच् च +++(विराट् ब्रह्माण्डरूपः)+++।  
 विश्व᳓-कर्मणः+++(=परिपूर्णपुरुषात् पुरुषसूक्तोक्तात्)+++ स᳓मवर्तता᳓धि ।  
@@ -72,9 +72,9 @@ Concluding portion of the Puruṣa-Sūkta. (From 1 to 5).
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/02_adbhyaH_sambhUtaH.md">
+<div class="js_include" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/02_adbhyaH_sambhUtaH.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>त्रिभुवनः</summary>
 
 He was born of the waters and the elixirs of the earth; he moved round in the rule of Viśvakarman (causer of the world); Tvaṣṭṛ makes the forms of him; I know that (greatness) of the Puruṣa (person) first.
@@ -135,9 +135,9 @@ He was born of the waters and the elixirs of the earth; he moved round in the ru
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/03_vedAham_etam.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/03_vedAham_etam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 वे᳓दाह᳓म् एतं᳓ पु᳓रुषं महा᳓न्तम् ।  
 आदित्य᳓-वर्णं त᳓मसः पर᳓स्तात् ।  
@@ -148,9 +148,9 @@ He was born of the waters and the elixirs of the earth; he moved round in the ru
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/31/18_vedAhametaM_puruSham.md">
+<div class="js_include" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/31/18_vedAhametaM_puruSham.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Griffith</summary>
 
 I know this mighty Purusha whose colour is like the Sun, beyond the reach of darkness. He only who knows him leaves Death behind him. There is no path save this alone to travel.
@@ -358,9 +358,9 @@ I know this great Puruṣa of the colour of the sun, out of the darkness; he, wh
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/04_prajApatish_charati.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/04_prajApatish_charati.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 +++(त्रिपात्)+++ प्रजा᳓पतिश् **चरति** ग᳓र्भे अन्तः᳓ ।  
 **अ᳓जायमानो**+++(←माध्यन्दिन-स्वरः)+++ बहुधा᳓ **वि᳓जायते** +++(सहस्रशीर्षा!)+++।  
@@ -371,9 +371,9 @@ I know this great Puruṣa of the colour of the sun, out of the darkness; he, wh
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/04_prajApatish_charati.md">
+<div class="js_include" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/04_prajApatish_charati.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>त्रिभुवनः</summary>
 
 Prajāpati moves in the womb of the creation; he becomes born in various forms, (though really) being unborn (1). The wise ones know the cause of that; the sages wish the foot of the rays.
@@ -433,9 +433,9 @@ Prajāpati moves in the womb of the creation; he becomes born in various forms, 
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/05_yo_devebhya.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/05_yo_devebhya.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 यो᳓ देवे᳓भ्य आत᳓पति+++(=काशते, माध्यन्दिनतः)+++ ।  
 यो᳓ देवा᳓नां पुरो᳓हितः ।  
@@ -446,9 +446,9 @@ Prajāpati moves in the womb of the creation; he becomes born in various forms, 
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/31/20_yo_devebhya-Atapati.md">
+<div class="js_include" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/31/20_yo_devebhya-Atapati.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Griffith</summary>
 
 He who gives light and heat to Gods, first, foremost Agent of the Gods, Born ere the Gods—to him the bright, the holy One, be reverence
@@ -633,9 +633,9 @@ Salutation to that shining Brahman, who shines for the sake of the gods, who is 
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/06_ruchaM_brAhmam.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/06_ruchaM_brAhmam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 रु᳓चं ब्राह्म᳓म् **जन᳓यन्तः** +++(विद्यया)+++।  
 देवा᳓ अ᳓ग्रे त᳓द् अब्रुवन् ।  
@@ -646,9 +646,9 @@ Salutation to that shining Brahman, who shines for the sake of the gods, who is 
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/31/21_ruchaM_brAhmam.md">
+<div class="js_include" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/31/21_ruchaM_brAhmam.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Griffith</summary>
 
 Thus spake the Gods at first, as they begat the bright and holy One: The Brahman who may know thee thus shall have the Gods in his control.
@@ -825,7 +825,7 @@ The gods, while producing the lights of the Brahman (consciousness), said in the
 
 </div>
 
-###### परिपूर्णपुरुषध्यानम्
+**परिपूर्णपुरुषध्यानम्**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

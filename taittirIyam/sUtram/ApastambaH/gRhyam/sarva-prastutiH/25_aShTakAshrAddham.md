@@ -207,7 +207,7 @@ title = "२५ अष्टकाश्राद्धम्"
 पार्वणवदाज्यभागान्ते ऽञ्जलिनोत्तरया ऽपूपाज्जुहोति १  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/30_yA~n_janAH.md">
-<details open><summary><h2>३० याञ् जनाः ...{Loading}...</h2></summary>
+<details open><summary><h4>३० याञ् जनाः ...{Loading}...</h4></summary>
 
 यां जनाः॑ प्रति॒-नन्द॑न्ति॒  
 रात्रिं॑ धे॒नुम् इ॑वाय॒तीम् ।  
@@ -360,14 +360,14 @@ title = "२५ अष्टकाश्राद्धम्"
 
 ## २२ ०४ तूष्णीम् पञ्चाज्याहुतीर्हुत्वा
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/25_aShTakAshrAddham/22_04_tUShNIm_panchAjyAhutIrhutvA.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/25_aShTakAshrAddham/22_04_tUShNIm_panchAjyAhutIrhutvA.md">
 तूष्णीं पञ्चाज्याहुतीर् हुत्वा  
 
-#### श्वोभूते वपाहोममन्त्रः
+**श्वोभूते वपाहोममन्त्रः**
 तस्यै वपां श्रपयित्वोपस्तीर्णाभिघारितां मध्यमेनान्तमेन वा पलाशपर्णेनोत्तरया जुहोति ४  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/31_vaha_vapAm.md">
-<details open><summary><h2>३१ वह वपाम् ...{Loading}...</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/31_vaha_vapAm.md">
+<details open><summary>३१ वह वपाम् ...{Loading}...</summary>
 
 **व᳓ह** वपां᳓ जातवेदः पितृ᳓भ्यो  
 य᳓त्रैनान् **[[वे᳓त्थ|वेत्थ]] नि᳓हितान्** पराके᳓+++(=दूरे)+++ ।  
@@ -435,7 +435,7 @@ title = "२५ अष्टकाश्राद्धम्"
 माँसोदनमुत्तराभिः ५  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/32_yA~n_janAH.md">
-<details open><summary><h2>३२ याञ् जनाः ...{Loading}...</h2></summary>
+<details open><summary><h4>३२ याञ् जनाः ...{Loading}...</h4></summary>
 
 यां जनाः॑ प्रति॒-नन्द॑न्ति॒  
 रात्रिं॑ धे॒नुम् इ॑वाय॒तीम् ।  
@@ -445,7 +445,7 @@ title = "२५ अष्टकाश्राद्धम्"
 </details>
 </div>
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/33_iyameva_sA.md">
-<details open><summary><h2>३३ इयमेव सा ...{Loading}...</h2></summary>
+<details open><summary><h4>३३ इयमेव सा ...{Loading}...</h4></summary>
 
 इ॒यम् +++(उषाः)+++ ए॒व सा या प्र॑थ॒मा व्यौच्छ॑द्+++(←उछीँ विवासे)+++  
 अ॒न्तर् अ॒स्याञ् +++(पृथिव्यां)+++ च॑रति॒ +++(आदित्यम्)+++ प्रवि॑ष्टा ।  
@@ -457,7 +457,7 @@ title = "२५ अष्टकाश्राद्धम्"
 
 +++(मध्यमस्थाना द्युस्थाना चेति द्वे उषसौ)+++  
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/34_ChandasvatI_uShasA.md">
-<details open><summary><h2>३४ छन्दस्वती उषसा ...{Loading}...</h2></summary>
+<details open><summary><h4>३४ छन्दस्वती उषसा ...{Loading}...</h4></summary>
 
 छन्द॑स्वती उ॒षसा॒+++(सौ)+++ पेपि॑शाने+++(=दीप्यमाने)+++  
 समा॒नय्ँ योनि॒म् +++(आदित्यं)+++ अनु॑ स॒ञ्चर॑न्ती ।  
@@ -467,7 +467,7 @@ title = "२५ अष्टकाश्राद्धम्"
 </details>
 </div>
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/35_Rtasya_panthAmanu.md">
-<details open><summary><h2>३५ ऋतस्य पन्थामनु ...{Loading}...</h2></summary>
+<details open><summary><h4>३५ ऋतस्य पन्थामनु ...{Loading}...</h4></summary>
 
 ऋत᳓स्य प᳓न्थाम् अ᳓नु +++(कार्यभेदात्)+++ तिस्र᳓ आ᳓गुस्  
 त्र᳓यो घर्मा᳓सो अ᳓नु [[ज्यो᳓तिषा᳓|ज्यो᳓तिषा]] ऽऽगुः ।  
@@ -477,7 +477,7 @@ title = "२५ अष्टकाश्राद्धम्"
 </details>
 </div>
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/36_ekAShTakAm_pashyata.md">
-<details open><summary><h2>३६ एकाष्टकाम् पश्यत ...{Loading}...</h2></summary>
+<details open><summary><h4>३६ एकाष्टकाम् पश्यत ...{Loading}...</h4></summary>
 
 ए॒का॒ष्ट॒कां प॑श्यत॒ दोह॑माना॒म्  
 अन्नं॑ माँ॒सव॑द् घृ॒तव॑त् स्व॒धाव॑त् ।  
@@ -488,7 +488,7 @@ title = "२५ अष्टकाश्राद्धम्"
 </details>
 </div>
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/37_aulUkhalA_grAvANo.md">
-<details open><summary><h2>३७ औलूखला ग्रावाणो ...{Loading}...</h2></summary>
+<details open><summary><h4>३७ औलूखला ग्रावाणो ...{Loading}...</h4></summary>
 
 औलूखला᳓+++(=उलूखलाः)+++ ग्रा᳓वाणो घो᳓षम् अक्रत  
 हविः᳓ कृण्व᳓न्तः परिवत्सरी᳓णम् ।  
@@ -498,7 +498,7 @@ title = "२५ अष्टकाश्राद्धम्"
 </details>
 </div>
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/38_ekAShTakA_tapasA.md">
-<details open><summary><h2>३८ एकाष्टका तपसा ...{Loading}...</h2></summary>
+<details open><summary><h4>३८ एकाष्टका तपसा ...{Loading}...</h4></summary>
 
 ए॒का॒ष्ट॒का तप॑सा॒ तप्य॑माना  
 संवत्स॒रस्य॒ पत्नी॑ दुदुहे॒ प्रपी॑ना ।+++(४)+++  
@@ -565,7 +565,7 @@ title = "२५ अष्टकाश्राद्धम्"
 पिष्टान्नमुत्तरया ६  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/01_ukthyashchAsyatirAtrashcha.md">
-<details open><summary><h2>०१ उक्थ्यश्चास्यतिरात्रश्च ...{Loading}...</h2></summary>
+<details open><summary><h4>०१ उक्थ्यश्चास्यतिरात्रश्च ...{Loading}...</h4></summary>
 
 +++(एकाष्टके!)+++ उक्थ्य᳙श् चास्य् अतिरात्र᳓श् च  
 साद्यस्क्री᳓श्+++(=सद्यस्क्र-क्रतुः)+++ छ᳓न्दसा सह᳓ ।  

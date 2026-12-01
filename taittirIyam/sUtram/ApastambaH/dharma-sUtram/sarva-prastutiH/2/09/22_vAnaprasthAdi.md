@@ -2,9 +2,9 @@
 title = "२२ वानप्रस्थादि"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/01_tasyAraNyamAchChAdanaM_vihitam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/01_tasyAraNyamAchChAdanaM_vihitam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तस्यारण्यम् आच्छादनं विहितम् १
 </details>
@@ -16,9 +16,10 @@ title = "२२ वानप्रस्थादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-1. A dress of materials procured in the woods (skins or bark) is ordained for him. [^1] 
+1. A dress of materials procured in the woods (skins or bark) is ordained for him. [1] 
 
-[^1]:  22. Manu VI, 6.
+
+[1]:  22. Manu VI, 6.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -33,9 +34,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/02_tato_mUlaiH_phalaiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/02_tato_mUlaiH_phalaiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ततो मूलैः फलैः पर्णैस् तृणैर् इति वर्तयंश् चरेत् २
 </details>
@@ -47,9 +48,10 @@ title = "२२ वानप्रस्थादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-2. Then he shall wander about, sustaining his life by roots, fruits, leaves, and grass. [^2] 
+2. Then he shall wander about, sustaining his life by roots, fruits, leaves, and grass. [2] 
 
-[^2]:  Manu VI, 5, 21; Yājñ. III, 46.
+
+[2]:  Manu VI, 5, 21; Yājñ. III, 46.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -64,9 +66,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/03_antataH_pravRttAni.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/03_antataH_pravRttAni.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अन्ततः प्रवृत्तानि +++(= स्वयम् पतितानि)+++ ३
 </details>
@@ -93,9 +95,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/04_tato-po_vAyumAkAshamityabhinishrayet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/04_tato-po_vAyumAkAshamityabhinishrayet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ततोऽपो वायुम् आकाशम् इत्य् अभिनिश्रयेत् ४
 </details>
@@ -107,9 +109,10 @@ title = "२२ वानप्रस्थादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-4. Next he shall live on water, (then) on air, then on ether. [^3] 
+4. Next he shall live on water, (then) on air, then on ether. [3] 
 
-[^3]:  'Then he shall live on ether, i.e. eat nothing at all.'--Haradatta. Manu VI, 31; Yājñ. III, 55.
+
+[3]:  'Then he shall live on ether, i.e. eat nothing at all.'--Haradatta. Manu VI, 31; Yājñ. III, 55.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -124,9 +127,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/05_teShAmuttara_uttaraH_saMyogaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/05_teShAmuttara_uttaraH_saMyogaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तेषाम् उत्तर उत्तरः संयोगः फलतो विशिष्टः ५
 </details>
@@ -153,9 +156,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/06_atha_vAnaprasthasyaivAnupUrvyameka_upadishanti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/06_atha_vAnaprasthasyaivAnupUrvyameka_upadishanti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अथ वानप्रस्थस्यैवानुपूर्व्यम् एक उपदिशन्ति ६
 </details>
@@ -167,9 +170,10 @@ title = "२२ वानप्रस्थादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-6. Now some (teachers) enjoin for the hermit the successive performance (of the acts prescribed for the several orders). [^4] 
+6. Now some (teachers) enjoin for the hermit the successive performance (of the acts prescribed for the several orders). [4] 
 
-[^4]:  'The word atha, "now," introduces a different opinion. Above, it has been declared that the life in the woods (may be begun) after the studentship only. But some teachers enjoin just for that hermit a successive performance of the acts.
+
+[4]:  'The word atha, "now," introduces a different opinion. Above, it has been declared that the life in the woods (may be begun) after the studentship only. But some teachers enjoin just for that hermit a successive performance of the acts.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -184,9 +188,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/07_vidyAM_samApya_dAra~N.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/07_vidyAM_samApya_dAra~N.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 विद्यां समाप्य  
 दारं कृत्वाग्नीन् आधाय  
@@ -218,9 +222,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/08_gRhAnkRtvA_sadAraH_saprajaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/08_gRhAnkRtvA_sadAraH_saprajaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 गृहान् कृत्वा सदारः सप्रजः सहाग्निभिर् बहिर्ग्रामाद् वसेत् ८
 </details>
@@ -232,9 +236,10 @@ title = "२२ वानप्रस्थादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-8. (Afterwards) he shall build a dwelling, and dwell outside the village with his wife, his children, and his fires, [^5] 
+8. (Afterwards) he shall build a dwelling, and dwell outside the village with his wife, his children, and his fires, [5] 
 
-[^5]:  Manu VI, 3 seq.; Yājñ. III, 45.
+
+[5]:  Manu VI, 3 seq.; Yājñ. III, 45.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -249,9 +254,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/09_eko_vA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/09_eko_vA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 एको वा ९
 </details>
@@ -278,9 +283,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/10_shilonChena_vartayet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/10_shilonChena_vartayet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 शिलोञ्छेन+++(=उपात्तशस्यात् क्षेत्रात् शेषावचयनेन)+++ वर्तयेत् १०
 </details>
@@ -292,9 +297,10 @@ title = "२२ वानप्रस्थादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-10. He shall support himself by gleaning corn. [^6] 
+10. He shall support himself by gleaning corn. [6] 
 
-[^6]:  Haradatta thinks that this rule refers both to the hermit who lives with his family and to him who lives alone. Others refer it to the latter only.
+
+[6]:  Haradatta thinks that this rule refers both to the hermit who lives with his family and to him who lives alone. Others refer it to the latter only.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -310,9 +316,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/11_na_chAta_Urdhvam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/11_na_chAta_Urdhvam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न चात ऊर्ध्वं प्रतिगृह्णीयात् ११
 </details>
@@ -339,9 +345,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/12_abhiShiktashcha_juhuyAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/12_abhiShiktashcha_juhuyAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अभिषिक्तश् च जुहुयात् १२
 </details>
@@ -368,9 +374,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/13_shanairapo-bhyaveyAdabhighnann_abhimukhamAdityamudakamupaspRshet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/13_shanairapo-bhyaveyAdabhighnann_abhimukhamAdityamudakamupaspRshet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 शनैर् अपोऽभ्यवेयाद्  
 अभिघ्नन्न्  
@@ -400,9 +406,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/14_iti_sarvatrodakopasparshanavidhiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/14_iti_sarvatrodakopasparshanavidhiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 इति सर्वत्रोदकोपस्पर्शन-विधिः १४
 </details>
@@ -420,20 +426,20 @@ title = "२२ वानप्रस्थादि"
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-[^१]इति सर्वत्रोदकोपस्पर्शनविधिः ॥ १४ ॥  
+[१]इति सर्वत्रोदकोपस्पर्शनविधिः ॥ १४ ॥  
 
 **टीका**  
 सर्ववर्णाश्रमसाधारणमेतत् । तथाचोत्तरत्र तस्य ग्रहणम् ॥ १४ ॥  
 
-[^१]: 'इति विधिः' इत्येव सूत्रम् च्छ. पु.
+[१]: 'इति विधिः' इत्येव सूत्रम् च्छ. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/15_tasya_dvandvan_dra.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/15_tasya_dvandvan_dra.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तस्य द्वन्द्वं द्रव्याणाम् एक उपदिशन्ति -  
 पाकार्थ-भोजनार्थ-  
@@ -447,9 +453,10 @@ title = "२२ वानप्रस्थादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-15. Some enjoin (that he shall prepare) two sets of utensils for cooking and eating, (and) of choppers, hatchets, sickles, and mallets. [^7] 
+15. Some enjoin (that he shall prepare) two sets of utensils for cooking and eating, (and) of choppers, hatchets, sickles, and mallets. [7] 
 
-[^7]:  According to Haradatta, the word kāja appears to designate a 'mallet;' in the passage from the Rāmāyaṇa quoted in the Petersburg Dict. the commentator explains it by peṭaka, 'basket.'
+
+[7]:  According to Haradatta, the word kāja appears to designate a 'mallet;' in the passage from the Rāmāyaṇa quoted in the Petersburg Dict. the commentator explains it by peṭaka, 'basket.'
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -458,17 +465,17 @@ title = "२२ वानप्रस्थादि"
 तस्य द्वन्द्वद्रव्याणामेक उपदिशन्ति पाकार्थं भोजनार्थ वासिपरशुदात्रकाजानाम् ॥ १५ ॥  
 
 **टीका**  
-यानि पाकार्थानि ताम्रभाण्डादीनि । यानि च भोजनार्थानि कांस्यादीनि । वासिर्दर्व्यादि । तेषां सर्वेषां वास्यादीनां चतुर्णा[^२]मेकैकस्य द्वे द्वे द्रव्ये उत्पाद्ये इत्येक उपदिशन्ति । काजमपि वास्यादिवदुपकरणविशेषो दारुमयः ॥ १५॥  
+यानि पाकार्थानि ताम्रभाण्डादीनि । यानि च भोजनार्थानि कांस्यादीनि । वासिर्दर्व्यादि । तेषां सर्वेषां वास्यादीनां चतुर्णा[२]मेकैकस्य द्वे द्वे द्रव्ये उत्पाद्ये इत्येक उपदिशन्ति । काजमपि वास्यादिवदुपकरणविशेषो दारुमयः ॥ १५॥  
 
-[^२]: एकैकस्यां विधायां इति च पु.
+[२]: एकैकस्यां विधायां इति च पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/16_dvandvAnAmekaikamAdAyetarANi_datvAraNyamavatiShTheta.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/16_dvandvAnAmekaikamAdAyetarANi_datvAraNyamavatiShTheta.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 द्वंद्वानाम् एकैकम् आदायेतराणि +++(भार्यायै)+++ दत्वा ऽरण्यम् अवतिष्ठेत १६
 </details>
@@ -495,9 +502,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/17_tasyAraNyenaivAta_UrdhvaM_homo.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/17_tasyAraNyenaivAta_UrdhvaM_homo.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तस्यारण्येनैवात ऊर्ध्वं होमो, वृत्तिः, +++(अतिथि-)+++प्रतीक्षा, ऽऽच्छादनं च १७
 </details>
@@ -509,9 +516,10 @@ title = "२२ वानप्रस्थादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-17. After that time (he shall perform) the burnt-oblations, (sustain) his life, (feed) his guests, and (prepare) his clothes with materials produced in the forest. [^8] 
+17. After that time (he shall perform) the burnt-oblations, (sustain) his life, (feed) his guests, and (prepare) his clothes with materials produced in the forest. [8] 
 
-[^8]:  Yājñ. III, 46.
+
+[8]:  Yājñ. III, 46.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -526,9 +534,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/18_yeShu_karmasu_puroDAshAshcharavasteShu.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/18_yeShu_karmasu_puroDAshAshcharavasteShu.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 येषु कर्मसु पुरोडाशाश् चरवस्  
 तेषु कार्याः १८
@@ -550,17 +558,17 @@ title = "२२ वानप्रस्थादि"
 येषु कर्मसु पुरोडाशाश्चरवस्तेषु कार्याः ॥१८॥  
 
 **टीका**  
-येषु दर्शपूर्णमासादिषु पुरोडाशा विहिताः गृहस्थस्य, तेष्वस्य तत्स्थाने [^१]चरवः कार्याः ॥ १८ ॥  
+येषु दर्शपूर्णमासादिषु पुरोडाशा विहिताः गृहस्थस्य, तेष्वस्य तत्स्थाने [१]चरवः कार्याः ॥ १८ ॥  
 
-[^१]: अनवस्नावितान्तरूष्मपक्वतण्डुलप्रकृतिकश्चरुः।
+[१]: अनवस्नावितान्तरूष्मपक्वतण्डुलप्रकृतिकश्चरुः।
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/19_sarva~n_chopAMshu_saha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/19_sarva~n_chopAMshu_saha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सर्वं चोपांशु - सह स्वाध्यायेन १९
 </details>
@@ -581,15 +589,17 @@ title = "२२ वानप्रस्थादि"
 सर्वं चोपांशु सह स्वाध्यायेन ॥ १९ ॥  
 
 **टीका**  
-सर्वं च कर्मकाण्डं साङ्गं प्रधानमुपांशु भवति पारायणब्रह्मयज्ञाध्ययनेन सह । तदप्युपांशु कर्तव्यमिति ॥ १९ ॥
+सर्वं च कर्मकाण्डं साङ्गं प्रधानम् उपांशु भवति  
+पारायण--ब्रह्म-यज्ञाध्ययनेन सह ।  
+तदप्युपांशु कर्तव्यमिति ॥ १९ ॥
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/20_nAraNyamabhyAshrAvayet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/20_nAraNyamabhyAshrAvayet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नारण्यम् अभ्याश्रावयेत् २०
 </details>
@@ -601,9 +611,10 @@ title = "२२ वानप्रस्थादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-20. He shall not make the inhabitants of the forest hear (his recitation). [^9] 
+20. He shall not make the inhabitants of the forest hear (his recitation). [9] 
 
-[^9]:  This Sūtra explains the word upāṃśu, 'inaudibly.'
+
+[9]:  This Sūtra explains the word upāṃśu, 'inaudibly.'
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -618,9 +629,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/21_agnyarthaM_sharaNam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/21_agnyarthaM_sharaNam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अग्न्य्-अर्थं शरणम् +++(=गृहम्)+++ २१
 </details>
@@ -647,9 +658,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/22_AkAshe_svayam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/22_AkAshe_svayam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आकाशे स्वयम् +++(न गृहे)+++ २२
 </details>
@@ -676,9 +687,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/23_anupastIrNe_shayyAsane.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/23_anupastIrNe_shayyAsane.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अनुपस्तीर्णे शय्य्-आसने
 </details>
@@ -705,9 +716,9 @@ title = "२२ वानप्रस्थादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/24_nave_sasye_prApte.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/22/24_nave_sasye_prApte.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नवे सस्ये प्राप्ते पुराणम् अनुजानीयात् +++(विसर्जनाय)+++ २४
 </details>
@@ -719,9 +730,10 @@ title = "२२ वानप्रस्थादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-24. If he obtains fresh grain, he shall throw away the old (store). [^10] 
+24. If he obtains fresh grain, he shall throw away the old (store). [10] 
 
-[^10]:  Manu VI, 15; Yājñ. III, 47.
+
+[10]:  Manu VI, 15; Yājñ. III, 47.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -731,10 +743,10 @@ title = "२२ वानप्रस्थादि"
 
 **टीका**  
 नवे धान्ये श्यामाकनीवारादौ प्राप्ते जाते पुराणं पूर्वसञ्चितं सस्यमनुजानीयात् परित्यजेत् । तत्र मनुः —  
-[^२] 'त्यजेदाश्वयुजे मासि मुन्यन्नं पूर्वसञ्चितम् ।  
+[२] 'त्यजेदाश्वयुजे मासि मुन्यन्नं पूर्वसञ्चितम् ।  
 जीर्णानि चैव वासांसि पुष्पमूलफलानि च ॥' इति ॥ २४ ॥  
 
-[^२]: म० स्मृ० ६.२५.
+[२]: म० स्मृ० ६.२५.
 इत्यापस्तम्बधर्मसूत्रवृत्तौ द्वितीयप्रश्ने द्वाविंशी कण्डिका ॥ २२ ॥
 </details>
 </details>

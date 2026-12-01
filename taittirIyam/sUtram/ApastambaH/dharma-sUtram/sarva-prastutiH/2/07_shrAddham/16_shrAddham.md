@@ -2,9 +2,9 @@
 title = "१६ श्राद्धम्"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/01_saha_devamanuShyA_asmiMl.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/01_saha_devamanuShyA_asmiMl.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सह देवमनुष्या अस्मिंल् लोके पुरा बभूवुः ।  
 अथ देवाः कर्मभिर् दिवं जग्मुर्,  
@@ -21,18 +21,19 @@ title = "१६ श्राद्धम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-1. Formerly men and gods lived together in this world. Then the gods in reward of their sacrifices went to heaven, but men were left behind. Those men who perform sacrifices in the same manner as the gods did, dwell (after death) with the gods and Brahman in heaven. Now (seeing men left behind), Manu revealed this ceremony, which is designated by the word Śrāddha (a funeral-oblation). [^1] 
+1. Formerly men and gods lived together in this world. Then the gods in reward of their sacrifices went to heaven, but men were left behind. Those men who perform sacrifices in the same manner as the gods did, dwell (after death) with the gods and Brahman in heaven. Now (seeing men left behind), Manu revealed this ceremony, which is designated by the word Śrāddha (a funeral-oblation). [1] 
 
-[^1]:  16. 'Intending to give the rules regarding the monthly Śrāddha, he premises this explanatory statement in order to praise that sacrifice.'--Haradatta.
+
+[1]:  16. 'Intending to give the rules regarding the monthly Śrāddha, he premises this explanatory statement in order to praise that sacrifice.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-सह देवमनुष्या अस्मिंल्लोके पुरा बभूवुः । अथ देवाः कर्मभिर्दिवं जग्मुरहीयन्त मनुष्याः । तेषां ये तथा कर्माण्यारभन्ते सह देवैर्ब्रह्मणा चाऽमुष्मिन् लोके भवन्ति । अथैतन्मनुः श्राद्धशब्दं कर्म प्रोवाच । [^१]प्रजानिश्श्रेयसाय च ॥ १ ॥  
+सह देवमनुष्या अस्मिंल्लोके पुरा बभूवुः । अथ देवाः कर्मभिर्दिवं जग्मुरहीयन्त मनुष्याः । तेषां ये तथा कर्माण्यारभन्ते सह देवैर्ब्रह्मणा चाऽमुष्मिन् लोके भवन्ति । अथैतन्मनुः श्राद्धशब्दं कर्म प्रोवाच । [१]प्रजानिश्श्रेयसाय च ॥ १ ॥  
 
 **टीका**  
-[^२]श्राद्धविधित्सया तस्य प्ररोचनार्थोऽयमर्थवादः ।  
+[२]श्राद्धविधित्सया तस्य प्ररोचनार्थोऽयमर्थवादः ।  
 पुरा किल देवाश्च मनुष्याश्चाऽस्मिन्नेव लोके सहैव बभूवुः ।  
 अथ तं सहभावम् असहमाना **देवाः**  
 **कर्मभिः** श्रौतैस् स्मार्तैर् गार्ह्यैश् च  
@@ -45,7 +46,7 @@ title = "१६ श्राद्धम्"
 अत इदानीम् अपि  
 **तेषां** मनुष्याणां मध्ये **ये तथा कर्माण्य् आरभन्ते** कुर्वन्ति  
 यथारभन्त देवाः,  
-**ते देवैः ब्रह्मणा च सहामुष्मिन् लोके भवन्ति** त्रिविष्टपे मोदन्ते[^३] । 
+**ते देवैः ब्रह्मणा च सहामुष्मिन् लोके भवन्ति** त्रिविष्टपे मोदन्ते[३] । 
 
 अथैवं हीनान् मनुष्यान् दृष्ट्वा  
 **मनुर् वैवस्वतः श्राद्ध-शब्दं** श्राद्धम् इति शब्द्यमानम् एतत् कर्म प्रोवाच ।  
@@ -57,19 +58,19 @@ title = "१६ श्राद्धम्"
 अपर आह- छान्दसो लिङ्गव्यत्ययः ।  
 प्रजा-निश्श्रेयसं चाऽस्य कर्मणः फलम् इति ॥१॥  
 
-[^१]: प्रजानिःश्रेयसाय च इति पृथकसूत्रं च. पु.  
+[१]: प्रजानिःश्रेयसाय च इति पृथकसूत्रं च. पु.  
 
-[^२]: मासि श्राद्धविधित्सया इति ड. पु.  
+[२]: मासि श्राद्धविधित्सया इति ड. पु.  
 
-[^३]: एवंविधान् इति ख. पुस्तके टिप्पणीपाठः। एवं हीयमानान् इति च. पु.
+[३]: एवंविधान् इति ख. पुस्तके टिप्पणीपाठः। एवं हीयमानान् इति च. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/02_prajAniHshreyasA_cha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/02_prajAniHshreyasA_cha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 प्रजानिःश्रेयसाय+++(~~च~~)+++  २
 </details>
@@ -81,15 +82,16 @@ title = "१६ श्राद्धम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-2. And (thus this rite has been revealed) for the salvation of mankind. [^2] 
+2. And (thus this rite has been revealed) for the salvation of mankind. [2] 
 
-[^2]:  The reading 'niḥśreyasā ka' apparently has given great trouble to the commentators. Their explanations are, however, grammatically impossible. The right one is to take 'niḥśreyasā as a Vedic instrumental, for niḥśreyasena, which may designate the 'reason'. If the dative is read, the sense remains the same.
+
+[2]:  The reading 'niḥśreyasā ka' apparently has given great trouble to the commentators. Their explanations are, however, grammatically impossible. The right one is to take 'niḥśreyasā as a Vedic instrumental, for niḥśreyasena, which may designate the 'reason'. If the dative is read, the sense remains the same.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-[^१]प्रजानिश्श्रेयसाय च ॥ १ ॥  
+[१]प्रजानिश्श्रेयसाय च ॥ १ ॥  
 
 **टीका**  
 +++(पूर्वसूत्रे व्याख्यातम् ।)+++
@@ -98,9 +100,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/03_tatra_pitaro_devatA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/03_tatra_pitaro_devatA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तत्र पितरो देवता  
 ब्राह्मणास् त्वाहवनीयार्थे ३
@@ -113,9 +115,10 @@ title = "१६ श्राद्धम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-3. At that (rite) the Manes (of one's father, grandfather, and great-grand father) are the deities (to whom the sacrifice is offered). But the Brāhmaṇas, (who are fed,) represent the Āhavanīya-fire. [^3] 
+3. At that (rite) the Manes (of one's father, grandfather, and great-grand father) are the deities (to whom the sacrifice is offered). But the Brāhmaṇas, (who are fed,) represent the Āhavanīya-fire. [3] 
 
-[^3]:  'The comparison of the Brāhmaṇas with the Āhavanīya indicates that to feed Brāhmaṇas is the chief act at a Śrāddha.'--Haradatta.
+
+[3]:  'The comparison of the Brāhmaṇas with the Āhavanīya indicates that to feed Brāhmaṇas is the chief act at a Śrāddha.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -128,17 +131,17 @@ title = "१६ श्राद्धम्"
 **पितरः** पितृपितामहप्रपितामहाः **देवताः** ।  
 **ब्राह्मणास् तु** भुञ्जाना **आहवनीयार्थे** आहवनीयकृत्ये वेदितव्याः।  
 त्रीणि श्राद्ध-करणानि- होमो, ब्राह्मण-भोजनं, पिण्ड-दानं चेति ।  
-अत्र भोजनस्य[^४] प्रधानत्व-ख्यापनार्थो ऽयम् अर्थवादः ॥ २ ॥  
+अत्र भोजनस्य[४] प्रधानत्व-ख्यापनार्थो ऽयम् अर्थवादः ॥ २ ॥  
 
-[^४]: 'प्रधानतमत्व' इति च पु.
+[४]: 'प्रधानतमत्व' इति च पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/04_mAsi_mAsi_kAryam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/04_mAsi_mAsi_kAryam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 मासि मासि कार्यम् +++(यावज्जीवम्)+++ ४
 </details>
@@ -150,9 +153,10 @@ title = "१६ श्राद्धम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-4. That rite must be performed in each month. [^4] 
+4. That rite must be performed in each month. [4] 
 
-[^4]:  Manu III, 122, 123; Yājñ. I, 217.
+
+[4]:  Manu III, 122, 123; Yājñ. I, 217.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -169,9 +173,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/05_aparapaxasyAparAhnaH_shreyAn.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/05_aparapaxasyAparAhnaH_shreyAn.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अपर-पक्षस्यापराह्नः श्रेयान् ५
 </details>
@@ -183,9 +187,10 @@ title = "१६ श्राद्धम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-5. The afternoon of (a day of) the latter half is preferable (for it). [^5] 
+5. The afternoon of (a day of) the latter half is preferable (for it). [5] 
 
-[^5]:  Manu III, 255, 278.
+
+[5]:  Manu III, 255, 278.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -201,9 +206,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/06_tathAparapaxasya_jaghanyAnyahAni.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/06_tathAparapaxasya_jaghanyAnyahAni.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तथा ऽपरपक्षस्य जघन्यान्य् अहानि ६
 </details>
@@ -224,18 +229,18 @@ title = "१६ श्राद्धम्"
 तथाऽपरपक्षस्य जघन्यान्यहानि ॥ ५ ॥  
 
 **टीका**  
-यस्यैव पक्षस्य यान्य् अहानि पञ्चदश[^१]  
+यस्यैव पक्षस्य यान्य् अहानि पञ्चदश[१]  
 तेषाम् उत्तरम् उत्तरं प्रशस्ततरम् ॥ ५॥  
 
-[^१]: तेषां यथोत्तरं श्रेयस्वम्' इति ड.च. पु.
+[१]: तेषां यथोत्तरं श्रेयस्वम्' इति ड.च. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/07_sarveShvevAparapaxasyAhassu_kriyamANe_pitRRnprINAti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/07_sarveShvevAparapaxasyAhassu_kriyamANe_pitRRnprINAti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सर्वेष्व् एवापर-पक्षस्याहस्सु क्रियमाणे  
 **पितॄन् प्रीणाति** ।  
@@ -249,9 +254,10 @@ title = "१६ श्राद्धम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-7. (A funeral-oblation) offered on any day of the latter half of the month gladdens the Manes. But it procures different rewards for the sacrificer according to the time observed. [^6] 
+7. (A funeral-oblation) offered on any day of the latter half of the month gladdens the Manes. But it procures different rewards for the sacrificer according to the time observed. [6] 
 
-[^6]:  Manu III, 277; Yājñ. I, 264, 265.
+
+[6]:  Manu III, 277; Yājñ. I, 264, 265.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -269,9 +275,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/08_prathame-hani_kriyamANe_strIprAyamapatye.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/08_prathame-hani_kriyamANe_strIprAyamapatye.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 प्रथमेऽहनि क्रियमाणे स्त्री-प्रायम् अपत्ये जायते ८
 </details>
@@ -303,9 +309,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/09_dvitIye.astenAH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/09_dvitIye.astenAH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 द्वितीये ऽस्तेनाः ९
 </details>
@@ -332,9 +338,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/10_tRtIye_brahmavarchasinaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/10_tRtIye_brahmavarchasinaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तृतीये ब्रह्मवर्चसिनः १०
 </details>
@@ -352,14 +358,14 @@ title = "१६ श्राद्धम्"
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-[^२]तृतीये ब्रह्मवर्चसिनः ॥ ९ ॥  
+[२]तृतीये ब्रह्मवर्चसिनः ॥ ९ ॥  
 
 **टीका**  
-[^३]व्रताध्ययन-सम्पत्तिर् **ब्रह्म-वर्चसम्** ॥ ९ ॥  
+[३]व्रताध्ययन-सम्पत्तिर् **ब्रह्म-वर्चसम्** ॥ ९ ॥  
 
-[^२]: तृतीये क्षुद्रपशुमान् कर्ता भवति ॥ चतुर्थे ब्रह्मवर्चसिनः ।  
+[२]: तृतीये क्षुद्रपशुमान् कर्ता भवति ॥ चतुर्थे ब्रह्मवर्चसिनः ।  
 
-[^३]:  
+[३]:  
 
     व्रताध्ययनसम्पत्तिर्ब्रह्मवर्चसम् । आपस्तम्बस्तु तृतीयचतुर्थयोर्विपरीतफलमाह—  
     तृतीये ब्रह्मवर्चसिनः । चतुर्थे क्षुद्रपशुमान् ॥ इति पाठो घ पुस्तके ।
@@ -368,9 +374,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/11_chaturthe_xudra_pashumAn.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/11_chaturthe_xudra_pashumAn.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 चतुर्थे क्षुद्र-पशुमान् ११
 </details>
@@ -391,17 +397,17 @@ title = "१६ श्राद्धम्"
 चतुर्थे क्षुद्रपशुमान् ॥१०॥  
 
 **टीका**  
-क्षुद्राः पशवोऽजाव्यादयः तद्वान् कर्ता भवति । उत्तरत्राप्येकवचने[^४] कर्तुर्वादो द्रष्टव्यः ॥ १०॥  
+क्षुद्राः पशवोऽजाव्यादयः तद्वान् कर्ता भवति । उत्तरत्राप्येकवचने[४] कर्तुर्वादो द्रष्टव्यः ॥ १०॥  
 
-[^४]: कर्तुरनुवादः, इति घ. पु ।
+[४]: कर्तुरनुवादः, इति घ. पु ।
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/12_panchame_pumAMsaH_bahvapatyo.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/12_panchame_pumAMsaH_bahvapatyo.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पञ्चमे पुमांसः ।  
 बह्व्-अपत्यो,  
@@ -415,9 +421,10 @@ title = "१६ श्राद्धम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-12. (If he performs it) on the fifth day, sons (will be born to him). He will have numerous and distinguished offspring, and he will not die childless. [^7] 
+12. (If he performs it) on the fifth day, sons (will be born to him). He will have numerous and distinguished offspring, and he will not die childless. [7] 
 
-[^7]:  The translation follows the corrected reading given in the Addenda to the Critical Notes.
+
+[7]:  The translation follows the corrected reading given in the Addenda to the Critical Notes.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -426,17 +433,17 @@ title = "१६ श्राद्धम्"
 पञ्चमे पुमांसो बह्वपत्यो न चाऽनपत्यः प्रमीयते ॥११॥  
 
 **टीका**  
-पुमास एव भवन्ति, [^१] बहवश्च भवन्ति, न चाऽनपत्यः प्रमीयते जीवत्स्वेव पुत्रेषु सन्निहितेषु च स्वयं म्रियते । न तेषु मृतेषु, न देशान्तरं गतेषु, नाऽपि स्वयं देशान्तरं गत इति ॥ ११ ॥  
+पुमास एव भवन्ति, [१] बहवश्च भवन्ति, न चाऽनपत्यः प्रमीयते जीवत्स्वेव पुत्रेषु सन्निहितेषु च स्वयं म्रियते । न तेषु मृतेषु, न देशान्तरं गतेषु, नाऽपि स्वयं देशान्तरं गत इति ॥ ११ ॥  
 
-[^१]: बहवश्च भवन्ति, भव्याः रूपविद्यादिभिश्शोभमाना भवन्ति, इति घ. द.
+[१]: बहवश्च भवन्ति, भव्याः रूपविद्यादिभिश्शोभमाना भवन्ति, इति घ. द.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/13_ShaShThe-dhvashIlo-xashIlashcha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/13_ShaShThe-dhvashIlo-xashIlashcha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 षष्ठे ऽध्व-शीलो ऽक्ष-शीलश् च १३
 </details>
@@ -463,9 +470,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/14_saptame_karShe_rAddhiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/14_saptame_karShe_rAddhiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सप्तमे +++(भू-)+++कर्षे राद्धिः+++(=सिद्धिः)+++ १४
 </details>
@@ -492,9 +499,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/15_aShTame_puShTiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/15_aShTame_puShTiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अष्टमे पुष्टिः १५
 </details>
@@ -521,9 +528,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/16_navama_ekakhurAH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/16_navama_ekakhurAH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नवम एक-खुराः +++(अश्वादयः)+++ १६
 </details>
@@ -550,9 +557,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/17_dashame_vyavahAre_rAddhiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/17_dashame_vyavahAre_rAddhiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दशमे व्यवहारे राद्धिः+++(=सिद्धिः)+++ १७
 </details>
@@ -579,9 +586,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/18_ekAdashe_kRShNAyasan_trapusIsam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/18_ekAdashe_kRShNAyasan_trapusIsam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 एकादशे कृष्णायसं त्रपु-सीसम् १८
 </details>
@@ -608,9 +615,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/19_dvAdashe_pashumAn.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/19_dvAdashe_pashumAn.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 द्वादशे पशु-मान् १९
 </details>
@@ -637,9 +644,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/20_trayodashe_bahuputro_bahumitro.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/20_trayodashe_bahuputro_bahumitro.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 त्रयोदशे बहु-पुत्रो बहु-मित्रो दर्शनीयापत्यः । युव-मारिणस् तु भवन्ति २०
 </details>
@@ -651,9 +658,10 @@ title = "१६ श्राद्धम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-20. (If he performs it) on the thirteenth day, he will have many sons (and) many friends, (and) his offspring will be beautiful. But his (sons) will die young. [^8] 
+20. (If he performs it) on the thirteenth day, he will have many sons (and) many friends, (and) his offspring will be beautiful. But his (sons) will die young. [8] 
 
-[^8]:  Others read the last part of the Sūtra, ayuvamārmas-tu bhavanti, 'they will not die young'--Haradatta. If the two halves of the Sūtra are joined and Darśanīyāpatyoyuvamāriṇaḥ is read, the Sandhi may be dissolved in either manner.
+
+[8]:  Others read the last part of the Sūtra, ayuvamārmas-tu bhavanti, 'they will not die young'--Haradatta. If the two halves of the Sūtra are joined and Darśanīyāpatyoyuvamāriṇaḥ is read, the Sandhi may be dissolved in either manner.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -662,17 +670,17 @@ title = "१६ श्राद्धम्"
 त्रयोदशे बहुपुत्रो बहुमित्रो दर्शनीयापत्यो युवमारिणस्तु भवन्ति ॥ १९ ॥  
 
 **टीका**  
-त्रयोदश्यां बहवः पुत्रा मित्राणि च भवन्ति । अपत्यानि च दर्शनीयानि भवन्ति । किं तु ते पुत्रा युवमारिणः युवान एव म्रियन्ते[^२] ॥ १९ ॥  
+त्रयोदश्यां बहवः पुत्रा मित्राणि च भवन्ति । अपत्यानि च दर्शनीयानि भवन्ति । किं तु ते पुत्रा युवमारिणः युवान एव म्रियन्ते[२] ॥ १९ ॥  
 
-[^२]: 'अयुवमारिण' इत्यन्ये इत्यधिकं ख.ड. पु. ।
+[२]: 'अयुवमारिण' इत्यन्ये इत्यधिकं ख.ड. पु. ।
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/21_chaturdasha_Ayudhe_rAddhiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/21_chaturdasha_Ayudhe_rAddhiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 चतुर्दश आयुधे राद्धिः+++(=सिद्धिः)+++ २१
 </details>
@@ -684,9 +692,10 @@ title = "१६ श्राद्धम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-21. (If he performs it) on the fourteenth day (its reward is) success in battle. [^9] 
+21. (If he performs it) on the fourteenth day (its reward is) success in battle. [9] 
 
-[^9]:  Manu III, 276, and Yājñ. I, 263, declare the fourteenth day to be unfit for a Śrāddha, and the latter adds that Śrāddhas for men killed in battle may be offered on that day. This latter statement explains why Āpastamba declares its reward to be 'success in battle.' The nature of the reward shows that on that day Kṣatriyas, not Brāhmaṇas, should offer their Śrāddhas.
+
+[9]:  Manu III, 276, and Yājñ. I, 263, declare the fourteenth day to be unfit for a Śrāddha, and the latter adds that Śrāddhas for men killed in battle may be offered on that day. This latter statement explains why Āpastamba declares its reward to be 'success in battle.' The nature of the reward shows that on that day Kṣatriyas, not Brāhmaṇas, should offer their Śrāddhas.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -701,9 +710,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/22_panchadashe_puShTiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/22_panchadashe_puShTiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पञ्चदशे पुष्टिः २२
 </details>
@@ -730,9 +739,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/23_tatra_dravyANi_tilamAShA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/23_tatra_dravyANi_tilamAShA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तत्र द्रव्याणि तिल-माषा व्रीहि-यवा आपो मूल-फलानि २३
 </details>
@@ -744,9 +753,10 @@ title = "१६ श्राद्धम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-23. The substances (to be offered) at these (sacrifices) are sesamum, māṣa, rice, yava, water, roots, and fruits. [^10] 
+23. The substances (to be offered) at these (sacrifices) are sesamum, māṣa, rice, yava, water, roots, and fruits. [10] 
 
-[^10]:  Manu III, 267; Yājñ. I, 257.
+
+[10]:  Manu III, 267; Yājñ. I, 257.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -761,9 +771,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/24_snehavati_tvevAnne_tIvratarA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/24_snehavati_tvevAnne_tIvratarA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 स्नेहवति त्व् एवान्ने तीव्रतरा पितॄणां प्रीतिर्द्राघीयांसं च कालम् २४
 </details>
@@ -790,9 +800,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/25_tathA_dharmAhRtena_dravyeNa.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/25_tathA_dharmAhRtena_dravyeNa.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तथा धर्माहृतेन द्रव्येण तीर्थे +++(=सत्पात्रे)+++ प्रतिपन्नेन २५
 </details>
@@ -819,9 +829,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/26_saMvatsara~N_gavyena_prItiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/26_saMvatsara~N_gavyena_prItiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 संवत्सरं गव्येन +++(मांसेन)+++ प्रीतिः २६
 </details>
@@ -833,9 +843,10 @@ title = "१६ श्राद्धम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-26. Beef satisfies (the Manes) for a year, [^11] 
+26. Beef satisfies (the Manes) for a year, [11] 
 
-[^11]:  Manu III, 271.
+
+[11]:  Manu III, 271.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -851,9 +862,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/27_bhUyAMsamato_mAhiSheNa.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/27_bhUyAMsamato_mAhiSheNa.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 भूयांसम् अतो माहिषेण २७
 </details>
@@ -880,9 +891,9 @@ title = "१६ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/28_etena_grAmyAraNyAnAm_pashUnAm.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/16/28_etena_grAmyAraNyAnAm_pashUnAm.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 एतेन +++(माहिष-शब्देन)+++ ग्राम्यारण्यानां पशूनां मांसं +++(श्राद्धे)+++ मेध्यं व्याख्यातम् २८
 </details>
@@ -906,6 +917,7 @@ title = "१६ श्राद्धम्"
 एतेन माहिषेण मांसेनाऽन्येषामपि **ग्राम्याणाम्** अजादीनामारण्यानां च  
 शशादीनां मांसं **मेध्यं** व्याख्यातम्-  
 पितॄणां प्रीतिकरमिति । **मेध्य**-ग्रहणं प्रतिषिद्धानां मा भूदिति ॥ २७ ॥  
+
 
 इत्यापस्तम्बधर्मसुत्रवृत्तौ द्वितीयप्रश्ने षोडशी कण्डिका ॥ १६ ॥
 </details>

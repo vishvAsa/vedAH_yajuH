@@ -49,10 +49,10 @@ title = "१० श्रावणोपाकर्मविधिः"
  (सदसस्पतय इदम्)। 
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/sarva-prastutiH/07_pAramAtmikopaniShat/06">
-<details open><summary>विश्वास-प्रस्तुतिः - ०८ प्रजापते न</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ प्रजापते न (1/22 व्यत्यस्त-स्वराः)</summary>
 
-प्र᳓जापते न᳓ त्वदेता᳓न्यन्यो᳓ वि᳓श्वा जाता᳓नि प᳓रिता᳓ बभूव ।  
-य᳓त्कामास्ते जुहुम᳓स्त᳓न्नो अस्तु वय᳓ग्ग्ꣳ᳓ स्याम प᳓तयो रयीणा᳓ग्ꣳ᳓ स्वा᳓हा ॥६.८॥
+प्र᳓जापते न᳓ त्वदेता᳓न्यन्यो᳓ वि᳓श्वा जाता᳓नि प᳓रि ता᳓ बभूव ।  
+य᳓त्कामास्ते [[जुहुम᳓स्त᳓न्नो|जुहुम᳓स्त᳓न्नो᳓]] अस्तु वय᳓ग्ग्ꣳ᳓ स्याम प᳓तयो रयीणा᳓ग्ꣳ᳓ स्वा᳓हा ॥६.८॥
 </details>
 </div>
 

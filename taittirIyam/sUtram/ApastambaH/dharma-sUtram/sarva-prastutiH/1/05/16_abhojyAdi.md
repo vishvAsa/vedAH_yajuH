@@ -2,9 +2,9 @@
 title = "१६ अभोज्यादि"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/01_tiShThannaAchAmetprahvo_vA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/01_tiShThannaAchAmetprahvo_vA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तिष्ठन्न+आचामेत्प्रह्वो वा १
 </details>
@@ -17,6 +17,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 1. He shall not drink water standing or bent forwards. [1] 
+
 
 [1]:  16. Haradatta takes ācam here to mean 'to drink water,' and thinks that it is forbidden to do this standing or in a bent position. Others refer the prohibition to 'sipping water for the sake of purification,' and translate, 'He shall not sip water standing or in a bent position (except in case of necessity),' i.e. if the bank of the river is so high that he cannot reach the water sitting down, and in this case he shall enter it up to his thighs or up to his navel.
 </details>
@@ -40,9 +41,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/02_AsInastrirAchAmeddhRdayangamAbhiradbhiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/02_AsInastrirAchAmeddhRdayangamAbhiradbhiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आसीनस्त्रिराचामेद्धृदयङ्गमाभिरद्भिः २
 </details>
@@ -55,6 +56,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 2. Sitting he shall sip water (for purification) thrice, the water penetrating to his heart. [2] 
+
 
 [2]:  Manu II, 60 and 62; V, 139; and Yājñ. I, 20 and 27; Weber. Ind. Stud. X, 165. Haradatta observes, that the further particulars regarding purification by sipping water must be supplied from other Smṛtis. The rule quoted by him is as follows: 'The performer should be sitting in a pure place, not on a seat, except when sipping water after dinner, and should sip thrice from his hand water which is free from bubbles and foam, and which he has attentively regarded, in such a quantity as would cover a Māṣa-bean. p. 58 The water sipped by a Brahman should reach his heart, that sipped by a Kṣatriya the throat, and that sipped by a Vaiśya the palate. A Śūdra sips once as much as to wet his tongue.'
 </details>
@@ -77,9 +79,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/03_triroShThau_parimRjet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/03_triroShThau_parimRjet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 त्रिरोष्ठौ परिमृजेत् ३
 </details>
@@ -110,9 +112,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/04_dvirityeke.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/04_dvirityeke.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 द्विरित्येके ४
 </details>
@@ -139,9 +141,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/05_sakRdupaspRshet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/05_sakRdupaspRshet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सकृदुपस्पृशेत् ५
 </details>
@@ -168,9 +170,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/06_dvirityeke.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/06_dvirityeke.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 द्विरित्येके ६
 </details>
@@ -197,9 +199,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/07_daxiNena_pANinA_savyam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/07_daxiNena_pANinA_savyam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दक्षिणेन पाणिना सव्यं प्रोक्ष्य, पादौ शिरश्चेन्द्रियाण्युपस्पृशेच् चक्षुषी नासिके श्रोत्रे च ७
 </details>
@@ -212,6 +214,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 7. Having sprinkled water on his left hand with his right, he shall touch both his feet, and his head and (the following three) organs, the eyes, the nose, and the ears. [3] 
+
 
 [3]:  The eyes are to be touched with the thumb and the fourth finger, either at once, or one after the other, the nostrils with the thumb and the second finger, the ears with the thumb and the small finger.
 </details>
@@ -232,9 +235,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/08_athApa_upaspRshet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/08_athApa_upaspRshet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अथाप उपस्पृशेत् ८
 </details>
@@ -261,9 +264,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/09_bhoxyamANastu_prayato-pi_dvirAchAmeddviH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/09_bhoxyamANastu_prayato-pi_dvirAchAmeddviH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 भोक्ष्यमाणस्तु प्रयतोऽपि द्विराचामेद्द्विः परिमृजेत्सकृदुपस्पृशेत् ९
 </details>
@@ -276,6 +279,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 9. But if he is going to eat he shall, though pure, twice sip water, twice wipe (his mouth), and once touch (his lips). [4] 
+
 
 [4]:  Manu V, 138.
 </details>
@@ -295,9 +299,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/10_shyAvAntaparyantAv_oShThAv_upaspRshyAchAmet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/10_shyAvAntaparyantAv_oShThAv_upaspRshyAchAmet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 श्यावान्तपर्यन्ताव् ओष्ठाव् उपस्पृश्याचामेत् १०
 </details>
@@ -328,9 +332,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/11_na_shmashrubhir_uchChiShTo.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/11_na_shmashrubhir_uchChiShTo.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 - न श्मश्रुभिर् उच्छिष्टो भवत्य् अन्तरास्ये सद्भिर् यावन् न हस्तेनोपस्पृशति ११
 </details>
@@ -343,6 +347,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 11. He does not become impure by the hair (of his moustaches) getting into his mouth, as long as he does not touch them with his hand. [5] 
+
 
 [5]:  Haradatta observes that this Sūtra shows, that every other foreign substance brought with the food into the mouth, makes the food 'leavings' and the eater impure. Manu V, 141.
 </details>
@@ -365,9 +370,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/12_ya_AsyAdbindavaH_patanta.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/12_ya_AsyAdbindavaH_patanta.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 - य आस्याद्बिन्दवः पतन्त उपलभ्यन्ते तेष्वाचमनं विहितम् १२
 </details>
@@ -380,6 +385,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 12. If (in talking), drops (of saliva) are perceived to fall from his mouth, then he shall sip water. [6] 
+
 
 [6]:  Manu V, 141 declares sipping to be unnecessary in this case.
 </details>
@@ -400,9 +406,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/13_ye_bhUmau_na.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/13_ye_bhUmau_na.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ये भूमौ न तेष्वाचामेदित्येके १३
 </details>
@@ -429,9 +435,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/14_svapne_xavathau_shRnkhANikA-.ashrvAlambhe.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/14_svapne_xavathau_shRnkhANikA-.ashrvAlambhe.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 - स्वप्ने क्षवथौ शृङ्खाणिका+++(=नासामलम्)+++-ऽऽश्र्व्-आलम्भे, लोहितस्य केशानाम्, अग्नेर्, गवां, ब्राह्मणस्य, स्त्रियाश् चालम्भे, महापथं च गत्वा ऽमेध्यं चोपस्पृश्याप्रयतं च मनुष्यं, नीवीं च परिधाय +अप उपस्पृशेत् १४
 </details>
@@ -444,6 +450,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 14. On touching during sleep or in sternutation the effluvia of the nose or of the eyes, on touching blood, hair, fire, kine, a Brāhmaṇa, or a woman, and after having walked on the high road, and after having touched an (thing or man), and after having put on his lower garment, he shall either bathe or sip or merely touch water (until he considers himself clean). [7] 
+
 
 [7]:  Manu V, 145.
 </details>
@@ -466,9 +473,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/15_ArdraM_vA_shakRd.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/15_ArdraM_vA_shakRd.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आर्द्रं वा शकृद् ओषधीर् भूमिं वा १५
 </details>
@@ -503,9 +510,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/16_hiMsArthenAsinA_mAMsa~n_Chinnamabhojyam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/16_hiMsArthenAsinA_mAMsa~n_Chinnamabhojyam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 हिंसार्थेनासिना मांसं छिन्नमभोज्यम् १६
 </details>
@@ -537,9 +544,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/17_dadbhirapUpasya_nApachChindyAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/17_dadbhirapUpasya_nApachChindyAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दद्भिरपूपस्य नापच्छिन्द्यात् १७
 </details>
@@ -566,9 +573,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/18_yasya_kule_mriyeta.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/18_yasya_kule_mriyeta.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यस्य कुले म्रियेत न तत्रानिर्दशे भोक्तव्यम् १८
 </details>
@@ -581,6 +588,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 18. He shall not eat in the house of a (relation within six degrees) where a person has died, before the ten days (of impurity) have elapsed. [8] 
+
 
 [8]:  The term "ten days" is used in order to indicate the time of impurity generally. In some cases, as that of a Kṣatriya, this lasts longer. In other cases, where the impurity lasts thirty-six hours only, (the abstention from dining in such houses is shorter.)'--Haradatta. Manu IV, 217.
 </details>
@@ -601,9 +609,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/19_tathAnutthitAyAM_sUtikAyAm.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/19_tathAnutthitAyAM_sUtikAyAm.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तथानुत्थितायां सूतिकायाम् १९
 </details>
@@ -616,6 +624,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 19. (Nor shall he eat in a house) where a lying-in woman has not (yet) come out (of the lying-in chamber), [9] 
+
 
 [9]:  A lying-in woman is impure, and must not be touched during the first ten days after her confinement. During this time, she exclusively occupies the Sūtikāgṛha, or lying-in chamber. Manu IV, 217.
 </details>
@@ -637,9 +646,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/20_antaHshave_cha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/20_antaHshave_cha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अन्तःशवे च २०
 </details>
@@ -652,6 +661,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 20. (Nor in a house) where a corpse lies. [10] 
+
 
 [10]:  Haradatta remarks that in the case of the death of a person who is not a relation, it is customary to place at the distance of 'one hundred bows' a lamp and water-vessel, and to eat (beyond that distance).
 </details>
@@ -674,9 +684,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/21_aprayatopahatamannamaprayatan_na_tvabhojyam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/21_aprayatopahatamannamaprayatan_na_tvabhojyam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अप्रयतोपहतम् अन्नम् अप्रयतं, न त्व् अभोज्यम् २१
 
@@ -690,6 +700,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 21. Food touched by a (Brāhmaṇa or other high-caste person) who is impure, becomes impure, but not unfit for eating. [11] 
+
 
 [11]:  'Food which is simply impure, may be purified by putting it on the fire, sprinkling it with water, touching it with ashes or earth, and praising it.'--Haradatta.
 </details>
@@ -728,9 +739,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/22_aprayatena_tu_shUdreNopahRtamabhojyam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/22_aprayatena_tu_shUdreNopahRtamabhojyam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अप्रयतेन तु शूद्रेणोपहृतम् अभोज्यम् २२
 </details>
@@ -743,6 +754,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 22. But what has been brought (be it touched or not) by an impure Śūdra, must not be eaten, [12] 
+
 
 [12]:  Others say, that the food becomes unfit for eating, only, if in bringing it, the Śūdra has touched it.--Haradatta.
 </details>
@@ -760,9 +772,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/23_yasmiMshchAnne_keshaH_syAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/23_yasmiMshchAnne_keshaH_syAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यस्मिंश् चान्ने केशः स्यात् +++(पाकावस्थायां सति भिन्ना वार्ता)+++ २३
 </details>
@@ -775,6 +787,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 23. Nor that food in which there is a hair, [13] 
+
 
 [13]:  Manu IV, 207; Yājñ. I, 167. 'But this rule holds good only if the hair had been cooked with the food. If a hair falls into it at dinner, then it is to be purified by an addition of clarified butter, and may be eaten.'--Haradatta.
 </details>
@@ -795,9 +808,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/24_anyadvAmedhyam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/24_anyadvAmedhyam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अन्यद् वामेध्यम् २४
 </details>
@@ -810,6 +823,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 24. Or any other unclean substance. [14] 
+
 
 [14]:  Haradatta quotes a passage from Baudhāyana, which enumerates as 'unclean things' here intended, 'hair, worms or beetles, nail-parings, excrements of rats.' The rule must be understood as the preceding, i.e. in case these things have been cooked with the food.
 </details>
@@ -832,9 +846,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/25_amedhyairavamRShTam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/25_amedhyairavamRShTam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अमेध्यैर् अवमृष्टम् २५
 </details>
@@ -861,9 +875,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/26_kITo_vAmedhyasevI.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/26_kITo_vAmedhyasevI.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 कीटो वामेध्य-सेवी २६
 </details>
@@ -876,6 +890,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 26. Nor (that in which) an insect living on impure substances (is found), [15] 
+
 
 [15]:  Manu IV, 207: Yājñ. I, 167, 168. This Sūtra must be read with Sūtra 23 above.
 </details>
@@ -892,9 +907,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/27_mUShakalAngaM_vA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/27_mUShakalAngaM_vA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 मूषकलाङ्गं वा २७
 </details>
@@ -921,9 +936,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/28_padA_vopahatam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/28_padA_vopahatam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पदा वोपहतम् २८
 </details>
@@ -950,9 +965,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/29_sichA_vA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/29_sichA_vA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सिचा +++(वस्त्राञ्चलेन)+++ वा २९
 </details>
@@ -979,9 +994,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/30_shunA_vApapAtreNa_vA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/30_shunA_vApapAtreNa_vA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 शुना वापपात्रेण वा दृष्टम् ३०
 </details>
@@ -994,6 +1009,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 30. Nor that which has been looked at by a dog or an Apapātra, [16] 
+
 
 [16]:  Manu IV, 208; Yājñ. I, 167. Apapātras are persons whom one must not allow to eat from one's dishes, e.g. Caṇḍālas, Patitas, a woman in her courses or during the ten days of impurity after confinement. See also above, I, 1, 3, 25.
 </details>
@@ -1010,9 +1026,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/31_sichA_vopahRtam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/31_sichA_vopahRtam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सिचा वोपहृतम् ३१
 </details>
@@ -1039,9 +1055,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/32_dAsyA_vA_naktamAhRtam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/32_dAsyA_vA_naktamAhRtam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दास्या वा नक्तमाहृतम् ३२
 </details>
@@ -1054,6 +1070,7 @@ title = "१६ अभोज्यादि"
 <details><summary>Bühler</summary>
 
 32. Nor what has been brought at night by a female slave. [17] 
+
 
 [17]:  Haradatta thinks, that as the Sūtra has the feminine gender, dāsī, it does not matter if a male slave brings the food. But others forbid also this.
 </details>
@@ -1070,9 +1087,9 @@ title = "१६ अभोज्यादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/33_bhunjAnaM_vA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/05/16/33_bhunjAnaM_vA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 भुञ्जानं वा ३३
 </details>
@@ -1093,6 +1110,7 @@ title = "१६ अभोज्यादि"
 भुञ्जानं वा ॥ ३३ ॥  
 
 **टीका**  
+
 
 ॥ इत्यापस्तम्बधर्मसूत्रवृत्तौ षोडशी कण्डिका ॥
 </details>

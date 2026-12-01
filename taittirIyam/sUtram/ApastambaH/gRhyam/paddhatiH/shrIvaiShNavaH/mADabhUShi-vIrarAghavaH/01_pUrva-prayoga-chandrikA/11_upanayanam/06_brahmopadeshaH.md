@@ -6,7 +6,7 @@ title = "०६ ब्रह्मोपदेशः"
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/shrIvaiShNavaH/mantrAdi/namas_sadase_sabhAM_gopAya/">
 <div class="js_include" includetitle="false" newlevelforh1="6" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/2/04_sphyAdyupasthAnamantrAH_vidhishcha/namas_sadase.md">
-<details open><summary><h5>नमस् सदसे ...{Loading}...</h5></summary>
+<details open><summary><h6>नमस् सदसे ...{Loading}...</h6></summary>
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न᳓मस् स᳓दसे॥  
@@ -18,7 +18,7 @@ title = "०६ ब्रह्मोपदेशः"
 </details>
 </div>
 <div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/2_gavAm-ayanAdi/1/267_sapratha_sabhAm.md">
-<details open><summary><h4>267 सप्रथ सभाम् ...{Loading}...</h4></summary>
+<details open><summary><h6>267 सप्रथ सभाम् ...{Loading}...</h6></summary>
 
 स᳓प्रथ सभा᳓म् मे गोपाय ।  
 ये᳓ च स᳓भ्यास् सभास᳓दः ।  
@@ -59,29 +59,29 @@ title = "०६ ब्रह्मोपदेशः"
 गायत्रीं तस्य दक्षिणे कर्णे जपित्वा  
 तथैव तं वाचयित्वा 
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/11_11_vyAhRtIrvihRtAH.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/11_11_vyAhRtIrvihRtAH.md">
 व्याहृतीर् विहृताः - पादादिष्व् अन्तेषु वा, तथार्धर्चयोर्, उत्तमां कृत्स्नायाम् ११
 
 (आद्युच्चारणपक्षे)
 
-###### पादशः
+**पादशः**
 ओ᳓म् भू᳓स् त᳓त् सवितु᳓र्व᳓रेण्य+++(णिय)+++म्।  
 ओ᳓म् भु᳓वर् +++(पापादि)+++भ᳓र्गो+++(=भर्जनम्)+++ देव᳓स्य धीमहि+++(←ध्यै ध्याने / धी आराधने)+++ ।  
 ओ᳓म् सु᳓वर् धि᳓यो यो᳓ नः प्रचोद᳓यात् ॥  
 
-###### अर्धशः पूर्णश्श्च
+**अर्धशः पूर्णश्श्च**
 ओ᳓म् भू᳓स् त᳓त् सवितु᳓र्व᳓रेण्य+++(णिय)+++म् +++(पापादि)+++भ᳓र्गो+++(=भर्जनम्)+++ देव᳓स्य धीमहि+++(←ध्यै ध्याने / धी आराधने)+++ ।  
 ओ᳓म् भु᳓वर् धि᳓यो यो᳓ नः प्रचोद᳓यात् ॥  
 
 ओ᳓म् सु᳓वस्
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
 </div>
 
-###### पुनः पूर्णोच्यते कैश्चित्
+**पुनः पूर्णोच्यते कैश्चित्**
 ॐ भू᳓र् भु᳓वस् सु᳓वस्
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
 </div>
 </div>   
 
@@ -91,9 +91,7 @@ title = "०६ ब्रह्मोपदेशः"
 नात्र अदश्शब्दे शर्म-निर्देशः । 
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_04/14_avRdhamasau_saumya.md">
-+++(सावित्रीग्रहणात्)+++ अ᳓वृधम् [[असौ᳓|असौ]]+++(←प्राण-सम्बोधने)+++ सौम्य [[प्राण᳓|प्राण]], स्वं᳓ मे गोपाय ।+++(५)+++
-
-+++(सम्बोधने स्वरः कथम्??)+++
++++(सावित्रीग्रहणात्)+++ अ᳓वृधम् असौ+++(←प्राण-सम्बोधने)+++ सौम्य प्राण, स्वं᳓ मे गोपाय ।+++(५)+++
 </div>
 
 ## कर्ण-स्पर्शः

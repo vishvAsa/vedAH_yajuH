@@ -2,9 +2,9 @@
 title = "०६ अतिथिः"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/01_jAtyAchArasaMshaye_dharmArthamAgatamagnimupasamAdhAya_jAtimAchAra~n.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/01_jAtyAchArasaMshaye_dharmArthamAgatamagnimupasamAdhAya_jAtimAchAra~n.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 जात्याचारसंशये धर्मार्थमागतमग्निमुपसमाधाय जातिमाचारं च पृच्छेत् १
 </details>
@@ -16,9 +16,10 @@ title = "०६ अतिथिः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-1. If he has any doubts regarding the caste and conduct of a person who has come to him in order to fulfil his duty (of learning the Veda), he shall kindle a fire (with the ceremonies prescribed for kindling the sacrificial fire) and ask him about his caste and conduct. [^1] 
+1. If he has any doubts regarding the caste and conduct of a person who has come to him in order to fulfil his duty (of learning the Veda), he shall kindle a fire (with the ceremonies prescribed for kindling the sacrificial fire) and ask him about his caste and conduct. [1] 
 
-[^1]:  
+
+[1]:  
 
     6. The person desirous to study addresses his teacher elect with the following Mantra:
     
@@ -44,13 +45,14 @@ title = "०६ अतिथिः"
 > 'उपसन्नोऽस्मि भगवन्,  
 > मैत्रेण चक्षुषा पश्य,  
 > शिवेन मनसाऽनुगृहाण,  
-> प्रसीद मामध्यापय
+> प्रसीद माम् अध्यापय
 
 इति ।  
 तस्य **जात्याचार-संशये** सति,  
 **अग्निम् उपसमाधाय** 
 
-'यत्र क्वचाग्निमित्याद्यन्यदुपदध्याद्'(२.२.१३,१४.) इत्य्-अन्तं कृत्वा  
+'यत्र क्वचाग्निम् इत्य्-आद्य् अन्यद् उपदध्याद्'(२.२.१३,१४.)  
+इत्य्-अन्तं कृत्वा  
 तत्-सन्निधौ जातिम् आचारं च पृच्छेत्-  
 'किंगोत्रोऽसि सौम्य, किमाचारश् चासी'ति ॥१॥
 </details>
@@ -58,9 +60,9 @@ title = "०६ अतिथिः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/02_sAdhutA~n_chetpratijAnIte-gnirupadra_ShTA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/02_sAdhutA~n_chetpratijAnIte-gnirupadra_ShTA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 साधुतां चेत्प्रतिजानीतेऽग्निरुपद्र ष्टा वायुरुपश्रोतादित्योऽनुख्याता साधुतां प्रतिजानीते साध्वस्मा अस्तु वितथ एष एनस इत्युक्त्वा शास्तुं प्रतिपद्येत २
 </details>
@@ -93,24 +95,24 @@ Then he shall begin to teach him.
 > ऽमुष्य पौत्रो  
 > ऽमुष्य नप्ता  
 > साध्वाचारश् चास्मि,  
-> पित्रैवोपानेषि[^१], शिक्षिताचारश् चाम्मि,  
+> पित्रैवोपानेषि[१], शिक्षिताचारश् चाम्मि,  
 > सम्यक् चावर्तिषि, 
 
-विधिबलेन तु बाल्य एव[^२] स दिष्टां गतिं गतः,  
+विधिबलेन तु बाल्य एव[२] स दिष्टां गतिं गतः,  
 एतस्मात् केवलम् अनधीत-वेद इति, ततो ऽ'ग्निरुपद्रष्टे'त्य्-आदिकं मन्त्रम् उक्त्वा  
 **शास्तुं** शालितुम् अध्यापयितुं धर्मांश् चोपदेष्टुं **प्रतिपद्येत** उपक्रमेत ॥२॥  
 
-[^१]: उपनायिषि इति घ. ड. पु.  
+[१]: उपनायिषि इति घ. ड. पु.  
 
-[^२]: सर्वे'"गता इति क. च. पु.
+[२]: सर्वे'"गता इति क. च. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/03_agniriva_jvalann_atithirabhyAgachChati.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/03_agniriva_jvalann_atithirabhyAgachChati.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अग्निरिव ज्वलन्न् अतिथिरभ्यागच्छति ३
 </details>
@@ -122,9 +124,10 @@ Then he shall begin to teach him.
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-3. A guest comes to the house resembling a burning fire. [^2] 
+3. A guest comes to the house resembling a burning fire. [2] 
 
-[^2]:  The object of this Sūtra is to show the absolute necessity of feeding a guest. For, if offended, he might burn the house with the flames of his anger.
+
+[2]:  The object of this Sūtra is to show the absolute necessity of feeding a guest. For, if offended, he might burn the house with the flames of his anger.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -142,9 +145,9 @@ Then he shall begin to teach him.
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/04_dharmeNa_vedAnAmekaikAM_shAkhAmadhItya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/04_dharmeNa_vedAnAmekaikAM_shAkhAmadhItya.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 धर्मेण वेदानामेकैकां शाखामधीत्य श्रोत्रियो भवति ४
 </details>
@@ -156,9 +159,10 @@ Then he shall begin to teach him.
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-4. He is called a Śrotriya who, observing the law (of studentship), has learned one recension of the Veda (which may be current in his family). [^3] 
+4. He is called a Śrotriya who, observing the law (of studentship), has learned one recension of the Veda (which may be current in his family). [3] 
 
-[^3]:  The object of this Sūtra is to complete the definition of the term 'guest' to be given in the following Sūtra. In my translation I have followed Haradatta's gloss. The literal sense of Āpastamba's words is,. 'He who, observing the law, has studied one recension of each (of the four) Vedas, becomes a Śrotriya.' Haradatta says this definition would be contrary to the current acceptation of the term. That argument proves, however, nothing for Āpastamba's times.
+
+[3]:  The object of this Sūtra is to complete the definition of the term 'guest' to be given in the following Sūtra. In my translation I have followed Haradatta's gloss. The literal sense of Āpastamba's words is,. 'He who, observing the law, has studied one recension of each (of the four) Vedas, becomes a Śrotriya.' Haradatta says this definition would be contrary to the current acceptation of the term. That argument proves, however, nothing for Āpastamba's times.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -170,15 +174,23 @@ Then he shall begin to teach him.
 इदानीमतिथिलक्षणं वक्तुं तदुपयोगिश्रोत्रियलक्षणमाह —  
 
 **टीका**  
-विद्यार्थस्य यो नियमः स धर्मः । तेन वेदानां यां काञ्चन शाखामधीत्य श्रोत्रियो भवति। पुरुषस्य हि प्रतिवेदमकैका शाखा भवति। या पूर्वैः परिगृहीताध्ययनानुष्ठानाभ्यां सा प्रतिवेदं स्वशाखा । तामधीत्य श्रोत्रियो भवति, न तु प्रतिवेदमैकेकामधीत्य श्रोत्रियो भवतीति। लोकविरोधात् । लोके हि यां कांचनैकां शाखामधीयानः श्रोत्रिय इति प्रसिद्धः।
+विद्यार्थस्य यो नियमः स धर्मः ।  
+तेन वेदानां यां काञ्चन शाखाम् अधीत्य श्रोत्रियो भवति।  
+पुरुषस्य हि प्रतिवेदम् एकैका शाखा भवति।  
+या पूर्वैः परिगृहीताध्ययनानुष्ठानाभ्यां  
+सा प्रतिवेदं स्वशाखा ।  
+तामधीत्य श्रोत्रियो भवति,  
+न तु प्रतिवेदम् एकेकाम् अधीत्य श्रोत्रियो भवतीति।  
+लोक-विरोधात् ।  
+लोके हि यां कांचनैकां शाखाम् अधीयानः श्रोत्रिय इति प्रसिद्धः।
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/05_svadharmayukta~N_kuTumbinamabhyAgachChati_dharmapuraskAro.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/05_svadharmayukta~N_kuTumbinamabhyAgachChati_dharmapuraskAro.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 स्वधर्मयुक्तं कुटुम्बिनमभ्यागच्छति धर्मपुरस्कारो नान्यप्रयोजनः सोऽतिथिर्भवति ५
 </details>
@@ -190,38 +202,39 @@ Then he shall begin to teach him.
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-5. He is called a guest (who, being a Śrotriya), approaches solely for the fulfilment of his religious duties, and with no other object, a householder who lives intent on the fulfilment of his duties. [^4] 
+5. He is called a guest (who, being a Śrotriya), approaches solely for the fulfilment of his religious duties, and with no other object, a householder who lives intent on the fulfilment of his duties. [4] 
 
-[^4]:  Manu III, 102, 103; Yājñ. I, 111.
+
+[4]:  Manu III, 102, 103; Yājñ. I, 111.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-[^१]स्वधर्मयुक्तं कुटुम्बिनमभ्यागच्छति धर्मपुरस्कारो
-[^२]नाऽन्यप्रयोजनः सोऽतिथिर्भवति ॥५॥
+[१]स्वधर्मयुक्तं कुटुम्बिनमभ्यागच्छति धर्मपुरस्कारो
+[२]नाऽन्यप्रयोजनः सोऽतिथिर्भवति ॥५॥
 
 **प्रस्तावः**  
 अतिथिलक्षणमाह —  
 
 **टीका**  
-आदितो यच्छब्दो द्रष्टव्यः । अन्ते स इति दर्शनात् । मध्ये च श्रोत्रियलक्षणोपदेशात् । तदुपजीवनेन सूत्रं योज्यम् । यः श्रोत्रियः स्वधर्मयुक्तं स्वधर्मनिरतं कुटुम्बिनं भार्यया सह वसन्तं गृहस्थम् । आश्रमान्तरनिरासार्थमिदमुक्तम् । न हि ते पचमाना भवन्ति । भिक्षवो हि ते । अभ्यागच्छति उद्दिश्याऽऽगच्छति । धर्मपुरस्कारः [^३]आचार्याद्यर्थं भिक्षणं धर्मः तं पुरस्करोतीति धर्मपुरस्कारः । कर्मण्यण् । धर्मप्रयोजनः नान्यप्रयोजनः । य एवंभूत एवंभूतमुद्दिष्याऽगच्छति नाऽन्येच्छया सोऽतिथिरिति । [^४]बौधायनस्तु श्रान्तोऽदृष्टपूर्वः केवलमन्नार्थी नाऽन्यप्रयोजनस्सोतिथिर्भवति । अथ वा सर्ववर्णानामन्यतमः काले यथोपपन्नः सर्वेषामतिथीनां श्रेष्ठोऽतिथिर्भवती"ति ॥ ५॥  
+आदितो यच्छब्दो द्रष्टव्यः । अन्ते स इति दर्शनात् । मध्ये च श्रोत्रियलक्षणोपदेशात् । तदुपजीवनेन सूत्रं योज्यम् । यः श्रोत्रियः स्वधर्मयुक्तं स्वधर्मनिरतं कुटुम्बिनं भार्यया सह वसन्तं गृहस्थम् । आश्रमान्तरनिरासार्थमिदमुक्तम् । न हि ते पचमाना भवन्ति । भिक्षवो हि ते । अभ्यागच्छति उद्दिश्याऽऽगच्छति । धर्मपुरस्कारः [३]आचार्याद्यर्थं भिक्षणं धर्मः तं पुरस्करोतीति धर्मपुरस्कारः । कर्मण्यण् । धर्मप्रयोजनः नान्यप्रयोजनः । य एवंभूत एवंभूतमुद्दिष्याऽगच्छति नाऽन्येच्छया सोऽतिथिरिति । [४]बौधायनस्तु श्रान्तोऽदृष्टपूर्वः केवलमन्नार्थी नाऽन्यप्रयोजनस्सोतिथिर्भवति । अथ वा सर्ववर्णानामन्यतमः काले यथोपपन्नः सर्वेषामतिथीनां श्रेष्ठोऽतिथिर्भवती"ति ॥ ५॥  
 
-[^१]: एतदादि ११ सूत्रार्ध यावदेकीकृतम् छ. पु  
+[१]: एतदादि ११ सूत्रार्ध यावदेकीकृतम् छ. पु  
 
-[^२]: नान्नप्रयोजनः इति क पु.  
+[२]: नान्नप्रयोजनः इति क पु.  
 
-[^३]: आचार्यस्यार्थे इति. घ. ड.पु.  
+[३]: आचार्यस्यार्थे इति. घ. ड.पु.  
 
-[^४]: एतदादि ११ सूत्रे निवेशितं छ. पु.
+[४]: एतदादि ११ सूत्रे निवेशितं छ. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/06_tasya_pUjAyAM_shAntiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/06_tasya_pUjAyAM_shAntiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तस्य पूजायां शान्तिः स्वर्गश्च ६
 </details>
@@ -233,9 +246,10 @@ Then he shall begin to teach him.
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-6. The reward for honouring (such a guest) is immunity from misfortunes, and heavenly bliss. [^5] 
+6. The reward for honouring (such a guest) is immunity from misfortunes, and heavenly bliss. [5] 
 
-[^5]:  Yājñ. I, 109; Manu III, 101.
+
+[5]:  Yājñ. I, 109; Manu III, 101.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -250,9 +264,9 @@ Then he shall begin to teach him.
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/07_tamabhimukho-bhyAgamya_yathAvayaH_sametya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/07_tamabhimukho-bhyAgamya_yathAvayaH_sametya.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तमभिमुखोऽभ्यागम्य यथावयः समेत्य तस्यासनमाहारयेत् ७
 </details>
@@ -279,9 +293,9 @@ Then he shall begin to teach him.
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/08_shaktiviShaye_nAbahupAdamAsanam_bhavatItyeke.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/08_shaktiviShaye_nAbahupAdamAsanam_bhavatItyeke.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 शक्तिविषये नाबहुपादमासनं भवतीत्येके ८
 </details>
@@ -293,9 +307,10 @@ Then he shall begin to teach him.
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-8. Some declare that, if possible, the seat should have many feet. [^6] 
+8. Some declare that, if possible, the seat should have many feet. [6] 
 
-[^6]:  Haradatta states that this is also Āpastamba's opinion.
+
+[6]:  Haradatta states that this is also Āpastamba's opinion.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -304,17 +319,17 @@ Then he shall begin to teach him.
 शक्तिविषये नाऽबहुपादमासनं भवतीत्येक ॥ ८॥
 
 **टीका**  
-शक्तौ सत्यां अबहुपादमासनं न देयम् । किं तु बहुपादमेव पीठादिकमित्येके मन्यन्ते । [^१]स्वमतं त्वबहुपादमपीति ॥ ८ ॥  
+शक्तौ सत्यां अबहुपादमासनं न देयम् । किं तु बहुपादमेव पीठादिकमित्येके मन्यन्ते । [१]स्वमतं त्वबहुपादमपीति ॥ ८ ॥  
 
-[^१]: स्वयं त्वबहुपामप्यनुमन्यते इति च. पु.
+[१]: स्वयं त्वबहुपामप्यनुमन्यते इति च. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/09_tasya_pAdau_praxAlayet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/09_tasya_pAdau_praxAlayet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तस्य पादौ प्रक्षालयेत् । शूद्र मिथुनावित्येके ९
 </details>
@@ -341,9 +356,9 @@ Then he shall begin to teach him.
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/10_anyataro-bhiShechane_syAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/10_anyataro-bhiShechane_syAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अन्यतरोऽभिषेचने स्यात् १०
 </details>
@@ -373,9 +388,9 @@ Then he shall begin to teach him.
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/11_tasyodakamAhArayenmRnmayenetyeke.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/11_tasyodakamAhArayenmRnmayenetyeke.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तस्योदकमाहारयेन्मृन्मयेनेत्येके ११
 </details>
@@ -387,9 +402,10 @@ Then he shall begin to teach him.
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-11. Some declare that the water for the (guest) shall be brought in an earthen vessel. [^7] 
+11. Some declare that the water for the (guest) shall be brought in an earthen vessel. [7] 
 
-[^7]:  According to Haradatta, Āpastamba is of opinion that it should be brought in a pot made of metal.
+
+[7]:  According to Haradatta, Āpastamba is of opinion that it should be brought in a pot made of metal.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -398,17 +414,17 @@ Then he shall begin to teach him.
 तस्योदकमाहारयेन्मृण्मयेनेत्येके ॥ ११ ॥  
 
 **टीका**  
-मृण्मयेन पात्रेण तस्योदकमाहर्तव्यमित्येके मन्यन्ते । [^२]स्वमतं तु तैजसेन ॥ ११ ॥  
+मृण्मयेन पात्रेण तस्योदकमाहर्तव्यमित्येके मन्यन्ते । [२]स्वमतं तु तैजसेन ॥ ११ ॥  
 
-[^२]: स्वयं तु ड.च. पु.
+[२]: स्वयं तु ड.च. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/12_nodakamAchArayed_asamAvRttaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/12_nodakamAchArayed_asamAvRttaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नोदकमाचारयेद् असमावृत्तः १२
 </details>
@@ -420,9 +436,10 @@ Then he shall begin to teach him.
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-12. But (a guest) who has not yet returned home from his teacher shall not be a cause for fetching water. [^8] 
+12. But (a guest) who has not yet returned home from his teacher shall not be a cause for fetching water. [8] 
 
-[^8]:  I.e. it is unnecessary to offer water for washing the feet to a student.
+
+[8]:  I.e. it is unnecessary to offer water for washing the feet to a student.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -437,9 +454,9 @@ Then he shall begin to teach him.
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/13_adhyayanasAMvRttishchAtrAdhikA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/13_adhyayanasAMvRttishchAtrAdhikA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अध्ययनसांवृत्तिश्चात्राधिका १३
 </details>
@@ -460,15 +477,21 @@ Then he shall begin to teach him.
 अध्ययनसांवृत्तिश्चात्राधिका ॥ १३ ॥  
 
 **टीका**  
-अत्र असमावृत्तेऽतिथौ अध्ययनसंवृत्तिश्चाधिका इतरस्मादतिथेः । अध्ययनस्य सह निष्पादनमध्ययनसंवृत्तिः। यः प्रदेशस्तस्याऽऽगच्छति स तेन सह कियन्तञ्चित्कालं वक्तव्य इति । प्रसिद्धे तु पाठे पूर्वपदान्तस्य समोऽकारस्य छान्दसो दीर्घः ॥ १३॥
+अत्र असमावृत्ते ऽतिथौ  
+अध्ययन-संवृत्तिश् चाधिका इतरस्माद् अतिथेः ।  
+अध्ययनस्य सह निष्पादनम् अध्ययन-संवृत्तिः।  
+यः प्रदेशस् तस्याऽऽगच्छति  
+स तेन सह कियन्तञ्चित् कालं वक्तव्य इति ।  
+प्रसिद्धे तु पाठे  
+पूर्व-पदान्तस्य समो ऽकारस्य छान्दसो दीर्घः ॥ १३॥
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/14_sAntvayitvA_tarpayedrasairbhaxyairadbhiravarArdhyeneti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/14_sAntvayitvA_tarpayedrasairbhaxyairadbhiravarArdhyeneti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सान्त्वयित्वा तर्पयेद्रसैर्भक्ष्यैरद्भिरवरार्ध्येनेति १४
 </details>
@@ -489,15 +512,20 @@ Then he shall begin to teach him.
 सान्त्वयित्वा तर्पयेद्रसैर्भक्ष्यैरद्भिरवरार्ध्येनेति ॥१४॥  
 
 **टीका**  
-ततः पादप्रक्षालनस्य समध्ययनस्य वाऽनन्तरमतिथिं प्रियवचनेन सान्त्वयेत् । सान्त्वयित्वा गव्यादिभीरसैः फलादिभिश्च भक्ष्यैरन्ततोऽद्भिरपि तावत्तर्पयेत् तृप्तिं कुर्यात् । 'अवरार्थेने'ति जघन्यकल्पतां सूचयति । अप्यन्तत इत्यर्थः । इतिशब्दादेवमादिभिरन्यैरपि ॥ १४॥
+ततः पाद-प्रक्षालनस्य समध्ययनस्य वा ऽनन्तरम्  
+अतिथिं प्रियवचनेन सान्त्वयेत् ।  
+सान्त्वयित्वा गव्यादिभी रसैः फलादिभिश् च भक्ष्यैर् अन्ततोऽद्भिरपि तावत् तर्पयेत् तृप्तिं कुर्यात् ।  
+'अवरार्थेने'ति जघन्यकल्पतां सूचयति ।  
+अप्यन्तत इत्यर्थः ।  
+इतिशब्दादेवमादिभिरन्यैरपि ॥ १४॥
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/15_Avasathan_dadyAduparishayyAmupastaraNamupadhAnaM_sAvastaraNamabhyanjana~n.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/15_Avasathan_dadyAduparishayyAmupastaraNamupadhAnaM_sAvastaraNamabhyanjana~n.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आवसथं दद्यादुपरिशय्यामुपस्तरणमुपधानं सावस्तरणमभ्यञ्जनं चेति १५
 </details>
@@ -509,9 +537,10 @@ Then he shall begin to teach him.
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-15. He shall offer to his guest a room, a bed, a mattress, a pillow with a cover, and ointment, and what else (may be necessary). [^9] 
+15. He shall offer to his guest a room, a bed, a mattress, a pillow with a cover, and ointment, and what else (may be necessary). [9] 
 
-[^9]:  'Ointment, (i.e.) oil or clarified butter for anointing the feet.'--Haradatta. Manu III, 107.
+
+[9]:  'Ointment, (i.e.) oil or clarified butter for anointing the feet.'--Haradatta. Manu III, 107.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -526,9 +555,9 @@ Then he shall begin to teach him.
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/16_annasaMskartAramAhUya_vrIhInyavAnvA_tadarthAnnirvapet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/16_annasaMskartAramAhUya_vrIhInyavAnvA_tadarthAnnirvapet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अन्नसंस्कर्तारमाहूय व्रीहीन्यवान्वा तदर्थान्निर्वपेत् १६
 </details>
@@ -540,9 +569,10 @@ Then he shall begin to teach him.
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-16. (If the dinner has been finished before the arrival of the guest), he shall call his cook and give him rice or yava for (preparing a fresh meal for) the guest. [^10] 
+16. (If the dinner has been finished before the arrival of the guest), he shall call his cook and give him rice or yava for (preparing a fresh meal for) the guest. [10] 
 
-[^10]:  Manu III, 108.
+
+[10]:  Manu III, 108.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -557,9 +587,9 @@ Then he shall begin to teach him.
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/17_uddhRtAnyannAnyavexetedam_bhUyA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/17_uddhRtAnyannAnyavexetedam_bhUyA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 उद्धृतान्यन्नान्यवेक्षेतेदं भूया १७
 </details>
@@ -583,19 +613,19 @@ Then he shall begin to teach him.
 भोजनकाले त्वाह —  
 
 **टीका**  
-यावन्तो भोक्तारस्तावद्वा अन्नान्युद्धृत्य पृथक्पात्रेषु कृत्वा स्वयं संविभागं कृत्वा तान्यन्नान्यवेक्षेत-किमिदं भूयः प्रभूतमिदं वेति । विचारे प्लुतः । [^१]पूर्वं तु भाषायामित्येतदुपेक्षितं छान्दसोऽयं [^२]प्रयोग इति ॥ १७॥  
+यावन्तो भोक्तारस्तावद्वा अन्नान्युद्धृत्य पृथक्पात्रेषु कृत्वा स्वयं संविभागं कृत्वा तान्यन्नान्यवेक्षेत-किमिदं भूयः प्रभूतमिदं वेति । विचारे प्लुतः । [१]पूर्वं तु भाषायामित्येतदुपेक्षितं छान्दसोऽयं [२]प्रयोग इति ॥ १७॥  
 
-[^१]: पा० सू० ८. २. ९७.  
+[१]: पा० सू० ८. २. ९७.  
 
-[^२]: प्लुतप्रयोगः इति च. पु..
+[२]: प्लुतप्रयोगः इति च. पु..
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/18_idA3miti_bhUya_uddharetyeva.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/18_idA3miti_bhUya_uddharetyeva.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 इदा३मिति भूय उद्धरेत्येव ब्रूयात् १८
 </details>
@@ -622,9 +652,9 @@ Then he shall begin to teach him.
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/19_dviShandviShato_vA_nAnnamashnIyAddoSheNa.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/19_dviShandviShato_vA_nAnnamashnIyAddoSheNa.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 द्विषन्द्विषतो वा नान्नमश्नीयाद्दोषेण वा मीमांसमानस्य मीमांसितस्य वा १९
 </details>
@@ -636,9 +666,10 @@ Then he shall begin to teach him.
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-19. A guest who is at enmity (with his host) shall not eat his food, nor (shall he eat the food of a host) who hates him or accuses him of a crime, or of one who is suspected of a crime. [^11] 
+19. A guest who is at enmity (with his host) shall not eat his food, nor (shall he eat the food of a host) who hates him or accuses him of a crime, or of one who is suspected of a crime. [11] 
 
-[^11]:  Manu IV, 213; Yājñ. I, 162.
+
+[11]:  Manu IV, 213; Yājñ. I, 162.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -653,9 +684,9 @@ Then he shall begin to teach him.
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/20_pApmAnaM_hi_sa.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/03/06/20_pApmAnaM_hi_sa.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पाप्मानं हि स तस्य भक्षयतीति विज्ञायते २०
 </details>
@@ -677,6 +708,7 @@ Then he shall begin to teach him.
 
 **टीका**  
 यः एवंविधस्याऽन्नमश्नाति, स तस्य पाप्मानमेव भक्षयतीति विज्ञायते ॥ २० ॥  
+
 
 इत्यापस्तम्बधर्मसूत्रवृत्तौ द्वितीयप्रश्ने षष्ठी कण्डिका ॥ ६ ॥
 </details>

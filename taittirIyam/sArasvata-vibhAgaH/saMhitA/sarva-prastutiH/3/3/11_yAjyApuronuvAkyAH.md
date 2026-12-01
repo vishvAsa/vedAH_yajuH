@@ -1254,12 +1254,12 @@ Brihaspati soll uns von hinten und von oben, von unten vor dem Übelwollenden sc
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. Let Brihaspati protect us round about from behind, also from above,  
 from below, against the malignant one; let Indra from in front and from  
 midway make wide space for us, a companion for companions.
 
-###### Notes
+**Notes**
 The directions admit also of being understood as from west, north,  
 south, and east. RV. (and TS.) reads *várivas* in **d**, and so does  
 Ppp. (*varivaṣ kṛṇotu*).  
@@ -2096,9 +2096,9 @@ Dich, Agni, der du Beute machst und Schätze schenkst, dich Opferkenner preist d
 
 ## धाता
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/2/4/05_pashukAmasya_chitrAkhyo_yAgaH/03_dhAtA_dadAtu_no.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/2/4/05_pashukAmasya_chitrAkhyo_yAgaH/03_dhAtA_dadAtu_no.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 धाता᳓ ददातु नो रयि᳓मी᳓शानो ज᳓गतस्प᳓तिः ।  
 स᳓ नᳶ पूर्णे᳓न वावनत् ॥
@@ -2205,9 +2205,9 @@ may he favor us with fullness!
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_11/02_dhAtA_prajAyA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_11/02_dhAtA_prajAyA.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 धाता᳓ प्रजा᳓या उत᳓ राय᳓ **ईशे** +++(=ईष्टे)+++   
 धाते᳓दं᳓ वि᳓श्वम् भु᳓वनं **जजान** ।   
@@ -2281,9 +2281,9 @@ To him let us offer the oblation rich in ghee.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_11/03_dhAtA_dadAtu.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_11/03_dhAtA_dadAtu.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 धाता᳓ **ददातु** नो रयि᳓म्  
 प्रा᳓चीं जीवा᳓तुम् अ᳓क्षिताम् ।  
@@ -2366,9 +2366,9 @@ Of the god whose gifts are true.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_11/04_dhAtA_dadAtu.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_11/04_dhAtA_dadAtu.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 धाता᳓ **ददातु** दाशु᳓षे व᳓सूनि  
 प्रजा᳓कामाय **मीढु᳓षे** +++(=सेक्त्रे)+++ दुरोणे᳓ +++(=दारेषु)+++ ।  
@@ -2829,7 +2829,7 @@ Impel us to purpose, to skill; may he prolong our lifespans.
 </div>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/3/11_yAjyApuronuvAkyAH/13_anu_manyatAm_anumanyamAnA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>Keith</summary>
 
 May she favouring, favour (us)  
@@ -3358,13 +3358,13 @@ Ich rufe die leicht zu rufende Raka mit schönem Loblied; die Holde soll uns erh
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. Rākā I call with good call, with good praise; let the fortunate one  
 hear us; let her willingly note; let her sew the work with a needle that  
 does not come apart; let her give a hero of hundred-fold value, worthy  
 of praise.
 
-###### Notes
+**Notes**
 The other texts agree throughout,\* and differ from ours only by reading  
 in **a** *suhávām*, which Ppp. also has, and the comm. The latter  
 explains Rākā as *sampūrṇacandrā pāurṇamāsi*. ⌊Our **d** repeats 47. 1  
@@ -3859,12 +3859,12 @@ Deine ausgezeichneten Gnaden, o Raka, mit denen du dem Opferspendenden Schätze 
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 2. The well-adorned favors that are thine, O Rākā, wherewith thou givest  
 good things to thy worshiper,—with them do thou come to us today  
 favoring, granting, O fortunate one, thousand-fold prosperity.
 
-###### Notes
+**Notes**
 The other texts agree throughout and differ from ours only by reading in  
 **d** *sahasrapoṣám*, which is given also by the comm., and by three of  
 SPP's (ten) authorities. The meter is mixed *triṣṭubh* and *jagatī*.
@@ -4383,11 +4383,11 @@ Sinivali mit breitem Zopfe, die du Schwester der Götter bist, genieße die geop
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. O Sinīvālī, of the broad braids, that art sister of the gods! enjoy  
 thou the offered oblation; appoint us progeny, O goddess.
 
-###### Notes
+**Notes**
 Some of the mss. (including our Bp.P.) wrongly leave *ási* unaccented in  
 **b**. Most of our mss. read *didiḍhḍhi* in **d**, but SPP. reports  
 nothing of the kind from his authorities; Ppp. gives *didiḍhi*. The  

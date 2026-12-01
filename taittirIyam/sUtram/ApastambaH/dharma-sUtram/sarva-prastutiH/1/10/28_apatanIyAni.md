@@ -2,9 +2,9 @@
 title = "२८ अपतनीयानि"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/01_yathA_kathA_cha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/01_yathA_kathA_cha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यथा कथा च परपरिग्रहम् अभिमन्यते - स्तेनो ह भवतीति कौत्स-हारीतौ, तथा कण्व-पुष्करसादी १
 </details>
@@ -25,13 +25,13 @@ title = "२८ अपतनीयानि"
 यथा कथा च परपरिग्रहमभिमन्यते स्तेनो ह भवतीति कौत्सहरीतौ तथा काण्वपुष्करसादी ॥१॥  
 
 **टीका**  
-[^१]यथा कथा च आपद्यनापदि वा भूयांसमल्पं वा, परपरिग्रहं परस्वमभिमन्यते-ममेदमस्त्विति बुद्धौ कुरुते[^२] सर्वथा स्तेन एव भवतीति कौत्सादयो मन्यन्ते ॥१॥  
+[१]यथा कथा च आपद्यनापदि वा भूयांसमल्पं वा, परपरिग्रहं परस्वमभिमन्यते-ममेदमस्त्विति बुद्धौ कुरुते[२] सर्वथा स्तेन एव भवतीति कौत्सादयो मन्यन्ते ॥१॥  
 
-[^१]:
+[१]:
 
     'कथा' इति छान्दसं रूपं कथमित्यर्थः । दृष्टं च "तमब्रुवन् कथा हास्थाः"(तै०सं० २.६.३.) "कथा मा निरभागिति" (तै०सं० ३.१.९) इत्यादौ ।  
 
-[^२]:
+[२]:
 
    बुद्धौ कृत्वाऽऽदत्त इत्यर्थ , इत्यधिक क. छ. पु.
 </details>
@@ -39,9 +39,9 @@ title = "२८ अपतनीयानि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/02_santyapavAdAH_parigraheShviti_vArShyAyaNiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/02_santyapavAdAH_parigraheShviti_vArShyAyaNiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सन्त्य् अपवादाः परिग्रहेष्व् इति वार्ष्यायणिः २
 </details>
@@ -68,9 +68,9 @@ title = "२८ अपतनीयानि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/03_shamyoShA_yugyaghAso_na.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/03_shamyoShA_yugyaghAso_na.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 शम्योषा युग्यघासो न स्वामिनः प्रतिषेधयन्ति ३
 </details>
@@ -82,9 +82,10 @@ title = "२८ अपतनीयानि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-3. (E.g.) seeds ripening in the pod, food for a draught-ox; (if these are taken), the owners (ought) not (to) forbid it. [^1] 
+3. (E.g.) seeds ripening in the pod, food for a draught-ox; (if these are taken), the owners (ought) not (to) forbid it. [1] 
 
-[^1]:  28. The same rule Manu emphatically ascribes to himself, Manu VIII, 339, But see also VIII, 331.
+
+[1]:  28. The same rule Manu emphatically ascribes to himself, Manu VIII, 339, But see also VIII, 331.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -111,18 +112,18 @@ title = "२८ अपतनीयानि"
 > मुष्टिर् एकाऽध्वनि स्थितैः ॥'  
 
 मनुस्तु—  
-[^३] द्विजोऽध्वगः क्षीणवृत्तिर्द्वाविक्षू द्वे च मूलके ।  
+[३] द्विजोऽध्वगः क्षीणवृत्तिर्द्वाविक्षू द्वे च मूलके ।  
 आददानः परक्षेत्रान्न दण्डं दातुमर्हति ॥ ३ ॥  
 
-[^३]: म० स्मृ० ८. ३४१.
+[३]: म० स्मृ० ८. ३४१.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/04_ativyapahAro_vyRddho_bhavati.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/04_ativyapahAro_vyRddho_bhavati.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अतिव्यपहारो व्यृद्धो भवति ४
 </details>
@@ -149,9 +150,9 @@ title = "२८ अपतनीयानि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/05_sarvatrAnumatipUrvamiti_hArItaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/05_sarvatrAnumatipUrvamiti_hArItaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सर्वत्रानुमतिपूर्वमिति हारीतः ५
 </details>
@@ -178,9 +179,9 @@ title = "२८ अपतनीयानि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/06_na_patitamAchArya~n_jnAtiM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/06_na_patitamAchArya~n_jnAtiM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न पतितमाचार्यं ज्ञातिं वा दर्शनार्थो गच्छेत् ६
 </details>
@@ -207,9 +208,9 @@ title = "२८ अपतनीयानि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/07_na_chAsmAdbhogAnupayunjIta.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/07_na_chAsmAdbhogAnupayunjIta.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न चास्माद्भोगानुपयुञ्जीत ७
 </details>
@@ -221,9 +222,10 @@ title = "२८ अपतनीयानि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-7. Nor shall he accept the (means for procuring) enjoyments from such a person. [^2] 
+7. Nor shall he accept the (means for procuring) enjoyments from such a person. [2] 
 
-[^2]:  Haradatta remarks, that this Sūtra implicitly forbids to accept the heritage of an outcast.
+
+[2]:  Haradatta remarks, that this Sūtra implicitly forbids to accept the heritage of an outcast.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -238,9 +240,9 @@ title = "२८ अपतनीयानि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/08_yadRchChAsannipAta_upasangRhya_tUShNIM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/08_yadRchChAsannipAta_upasangRhya_tUShNIM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यदृच्छासंनिपात उपसंगृह्य तूष्णीं व्यतिव्रजेत् ८
 </details>
@@ -267,9 +269,9 @@ title = "२८ अपतनीयानि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/09_mAtA_putratvasya_bhUyAMsi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/09_mAtA_putratvasya_bhUyAMsi.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 माता पुत्रत्वस्य भूयांसि कर्माण्यारभते तस्यां शुश्रूषा नित्या पतितायामपि ९
 </details>
@@ -296,9 +298,9 @@ title = "२८ अपतनीयानि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/10_na_tu_dharmasannipAtaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/10_na_tu_dharmasannipAtaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न तु धर्मसंनिपातः स्यात् १०
 </details>
@@ -319,9 +321,10 @@ title = "२८ अपतनीयानि"
 न तु धर्मसन्निवापः स्यात् ॥ १० ॥  
 
 **टीका**  
-एकस्मिन् धर्मे सहाऽन्वयो धर्मसन्निवापः । स पतितया मात्रा सह न कर्तव्यः। नामसुब्रह्मण्यायां मातुर्नामग्रहणम् । वरुणप्रघासेषु [^१]यावन्तो यजमानस्याऽमात्याः सस्त्रीकास्तावन्त्येकातिरिक्तानी'त्येवमादिकमुदाहरणम् । किं पुनरेवमादिषु मातुरन्वयः शुश्रूषा ? ओमित्याह । अन्विता हि सा सम्मता मन्यते । निरस्ता तु विमता। वैश्वदेवार्थे च पाके सा न भोजयितव्या । मृतायास्तु तस्याः संस्कारादिकाः क्रियाः कर्तव्याः नेति विप्रतिपन्नाः ॥१०॥  
+एकस्मिन् धर्मे सहाऽन्वयो धर्मसन्निवापः । स पतितया मात्रा सह न कर्तव्यः। नामसुब्रह्मण्यायां मातुर्नामग्रहणम् । वरुणप्रघासेषु [१]यावन्तो यजमानस्याऽमात्याः सस्त्रीकास्तावन्त्येकातिरिक्तानी'त्येवमादिकमुदाहरणम् । किं पुनरेवमादिषु मातुरन्वयः शुश्रूषा ? ओमित्याह । अन्विता हि सा सम्मता मन्यते । निरस्ता तु विमता। वैश्वदेवार्थे च पाके सा न भोजयितव्या । मृतायास्तु तस्याः संस्कारादिकाः क्रियाः कर्तव्याः नेति विप्रतिपन्नाः ॥१०॥  
 
-[^१]:
+
+[१]:
 
     आप० श्रौ० ८. ५. ४१, करम्भपात्रनिर्माणे संख्याविधिरयम् ।
 </details>
@@ -329,9 +332,9 @@ title = "२८ अपतनीयानि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/11_adharmAhRtAnbhogAnanujnAya_na_vaya~n.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/11_adharmAhRtAnbhogAnanujnAya_na_vaya~n.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अधर्माहृतान् भोगान् अनुज्ञाय  
 न वयं चाधर्मश् चेत्य् अभिव्याहृत्या  
@@ -348,9 +351,10 @@ title = "२८ अपतनीयानि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-11. Enjoyments taken unrighteously he shall give up; he shall say, 'I and sin (do not dwell together).' Clothing himself with a garment reaching from the navel down to the knee, bathing daily, morn, noon, and evening, eating food which contains neither milk nor pungent condiments, nor salt, he shall not enter a house for twelve years. [^3] 
+11. Enjoyments taken unrighteously he shall give up; he shall say, 'I and sin (do not dwell together).' Clothing himself with a garment reaching from the navel down to the knee, bathing daily, morn, noon, and evening, eating food which contains neither milk nor pungent condiments, nor salt, he shall not enter a house for twelve years. [3] 
 
-[^3]:  A similar but easier penance is prescribed, Manu XI, 19 4.
+
+[3]:  A similar but easier penance is prescribed, Manu XI, 19 4.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -360,20 +364,20 @@ title = "२८ अपतनीयानि"
 
 **टीका**  
 ब्राह्मणस्वहरणम्,  
-[^१]चण्डालान्त्यस्त्रियो गत्वा भुक्त्वा च प्रतिगृह्य च ।  
+[१]चण्डालान्त्यस्त्रियो गत्वा भुक्त्वा च प्रतिगृह्य च ।  
 पतत्यज्ञानतो विप्रो ज्ञानात्साम्य तु गच्छति ॥  
 
 इत्येवमादिकमुदाहरणम्। ये अधर्माहृता भोगास्ताननुज्ञाय परित्यज्य 'न वयं चाऽधर्मश्चेति प्रैषं ब्रूयात् । तस्यार्थः— वयं चाऽधर्मश्च सह न वर्तामह इति । अधो नाभीत्यादि (२४.११.)गतम् । नात्राऽर्धशाणीपक्षो भिक्षाचर्यं वा ॥ ११ ॥  
 
-[^१]: म० स्मृ० ११ १७६.
+[१]: म० स्मृ० ११ १७६.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/12_tataH_siddhiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/12_tataH_siddhiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ततः सिद्धिः १२
 </details>
@@ -400,9 +404,9 @@ title = "२८ अपतनीयानि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/13_atha_samprayogaH_syAdAryaiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/13_atha_samprayogaH_syAdAryaiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अथ संप्रयोगः स्याद् आर्यैः १३
 </details>
@@ -429,9 +433,9 @@ title = "२८ अपतनीयानि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/14_etadevAnyeShAmapi_patanIyAnAm.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/14_etadevAnyeShAmapi_patanIyAnAm.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 एतद् एवान्येषाम् अपि पतनीयानाम् १४
 </details>
@@ -452,17 +456,17 @@ title = "२८ अपतनीयानि"
 एतदेवाऽन्येषामपि पतनीयानाम् ॥ १४ ॥  
 
 **टीका**  
-उक्तव्यतिरिक्तानि यानि पतनीयानि पूर्वमुक्तानि तेषु यत्राऽऽहत्य प्रायश्चित्तं [^२]नोक्तं तेषामप्येतदनन्तरोक्तमेव प्रायश्चित्तं वेदितव्यम् । उक्तविषये विकल्प इत्यन्ये । तत्र ज्ञानाज्ञानकृतो विकल्पः ॥१४॥  
+उक्तव्यतिरिक्तानि यानि पतनीयानि पूर्वमुक्तानि तेषु यत्राऽऽहत्य प्रायश्चित्तं [२]नोक्तं तेषामप्येतदनन्तरोक्तमेव प्रायश्चित्तं वेदितव्यम् । उक्तविषये विकल्प इत्यन्ये । तत्र ज्ञानाज्ञानकृतो विकल्पः ॥१४॥  
 
-[^२]: अनुक्तं० इति. क. ख. पु.
+[२]: अनुक्तं० इति. क. ख. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/15_gurutalpagAmI_tu_suShirAM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/15_gurutalpagAmI_tu_suShirAM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 गुरुतल्पगामी तु सुषिरां सूर्मिं प्रविश्योभयत आदीप्याभिदहेदात्मानम् १५
 </details>
@@ -474,9 +478,10 @@ title = "२८ अपतनीयानि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-15. But the violator of a Guru's bed shall enter a hollow iron image and, having caused a fire to be lit on both sides, he shall burn himself. [^4] 
+15. But the violator of a Guru's bed shall enter a hollow iron image and, having caused a fire to be lit on both sides, he shall burn himself. [4] 
 
-[^4]:  '(This penance, which had been prescribed above, I, 9, 25, 1), is enjoined (once more), in order to show that it is not optional (as might be expected according to Sūtra 14).'--Haradatta.
+
+[4]:  '(This penance, which had been prescribed above, I, 9, 25, 1), is enjoined (once more), in order to show that it is not optional (as might be expected according to Sūtra 14).'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -486,17 +491,17 @@ title = "२८ अपतनीयानि"
 
 **टीका**  
 
-यस्तु गुरुतल्पगामी सोऽन्तःप्रवेशयोग्यां सुषिरां सूर्मिं कृत्वा प्रविशेत प्रविश्योभयतः पार्श्वयो[^३]र्वह्निमादीपयेत् । आदीप्याऽऽत्मानमभिदहेत् । “ज्वलितां वा सूर्मिं परिष्वज्य समाप्नुया (२५.२.)" दित्यत्रैव कियानपि विशेषः । अनन्तरोक्तस्य वैकल्पिकस्य निवृत्त्यर्थं वचनम् ॥ १५ ॥  
+यस्तु गुरुतल्पगामी सोऽन्तःप्रवेशयोग्यां सुषिरां सूर्मिं कृत्वा प्रविशेत प्रविश्योभयतः पार्श्वयो[३]र्वह्निमादीपयेत् । आदीप्याऽऽत्मानमभिदहेत् । “ज्वलितां वा सूर्मिं परिष्वज्य समाप्नुया (२५.२.)" दित्यत्रैव कियानपि विशेषः । अनन्तरोक्तस्य वैकल्पिकस्य निवृत्त्यर्थं वचनम् ॥ १५ ॥  
 
-[^३]: वह्निमिति नास्ति क. छ. पु.
+[३]: वह्निमिति नास्ति क. छ. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/16_mithyaitaditi_hArItaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/16_mithyaitaditi_hArItaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 मिथ्यैतदिति हारीतः १६
 </details>
@@ -523,9 +528,9 @@ title = "२८ अपतनीयानि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/17_yo_hyAtmAnam_paraM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/17_yo_hyAtmAnam_paraM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यो ह्यात्मानं परं वाभिमन्यते +++(=हन्ति)+++ ऽभिशस्त एव स भवति १७
 </details>
@@ -549,15 +554,15 @@ title = "२८ अपतनीयानि"
 कुत इत्यत आह—
 
 **टीका**  
-हिशब्दो हेतौ । यस्मात् य आत्मन परं वाऽभिमन्यते मारयति सोऽभिशस्त एव भवति ब्रह्महैव भवति । [^१]न च पतनीयापनोदनं चिकीर्षुरन्यत् पतनीयं कर्तुमर्हतीति । हेत्वभिधानादभिशस्तवचनाच्चाऽन्येषामपि मरणान्तिकानां ब्राह्मणविषये निवृत्तिः ॥ १७॥
+हिशब्दो हेतौ । यस्मात् य आत्मन परं वाऽभिमन्यते मारयति सोऽभिशस्त एव भवति ब्रह्महैव भवति । [१]न च पतनीयापनोदनं चिकीर्षुरन्यत् पतनीयं कर्तुमर्हतीति । हेत्वभिधानादभिशस्तवचनाच्चाऽन्येषामपि मरणान्तिकानां ब्राह्मणविषये निवृत्तिः ॥ १७॥
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/18_etenaiva_vidhinottamAduchChvAsAchcharet_nAsyAsmiMl.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/18_etenaiva_vidhinottamAduchChvAsAchcharet_nAsyAsmiMl.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 एतेनैव विधिनोत्तमादुच्छ्वासाच्चरेत् । नास्यास्मिंल् लोके प्रत्यापत्तिर्विद्यते । कल्मषं तु निर्हण्यते १८
 </details>
@@ -578,12 +583,12 @@ title = "२८ अपतनीयानि"
 एतेनैव विधिनोत्तमादुज्छासाचरेनाऽस्याऽस्मिल्लोके प्रत्यापत्तिर्विद्यते कल्पषं तु निहण्यते ॥ १८ ॥  
 
 **प्रस्तावः**  
-किं तर्हि तस्य प्रायश्चित्तमिति [^१] आह—  
+किं तर्हि तस्य प्रायश्चित्तमिति [१] आह—  
 
 **टीका**  
 'अधोनाभ्युपरिजान्वि'(२८.११.)त्यादि यदनन्तरोक्तमेतेनैव विधिना । शिष्टं गतम् ॥ १८॥  
 
-[^१]:
+[१]:
 
     न च महापातकस्य ब्रह्महत्या प्रायश्चित्त भवितुमर्हतीति, क. पुस्तके.
 </details>
@@ -591,9 +596,9 @@ title = "२८ अपतनीयानि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/19_dAravyatikramI_kharAjinam_bahirloma.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/19_dAravyatikramI_kharAjinam_bahirloma.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दारव्यतिक्रमी खराजिनं बहिर्लोम परिधाय दारव्यतिक्रमिणे भिक्षामिति सप्तागाराणि चरेत् । सा वृत्तिः षण्मासान् १९
 </details>
@@ -614,17 +619,18 @@ title = "२८ अपतनीयानि"
 दारव्यतिक्रमी खराजिनं बहिर्लोम परिधाय 'दारव्यतिक्रमिणे भिक्षा'मिति सप्ताऽगाराणि चरेत् । सा वृत्तिः षण्मासान् ॥ १९ ॥  
 
 **टीका**  
-[^२] यस्तु अन्तरेणैव निमित्तं कौमारान् दारान् परित्यजति स दारव्यतिक्रमी । खरस्य, गर्दभस्याऽजिनं बहिर्लोम परिधाय वसित्वा दारव्यतिक्रमिणे भिक्षां दत्तेति सप्तागाराणि भिक्षां चरेत् । [^३]कौमारदारपरित्यागिने भिक्षां दत्ते'ति वासिष्ठे । [^४]सा वृत्तिः षण्मासान् । ततः सिद्धिः ॥ १९ ॥  
+[२] यस्तु अन्तरेणैव निमित्तं कौमारान् दारान् परित्यजति स दारव्यतिक्रमी । खरस्य, गर्दभस्याऽजिनं बहिर्लोम परिधाय वसित्वा दारव्यतिक्रमिणे भिक्षां दत्तेति सप्तागाराणि भिक्षां चरेत् । [३]कौमारदारपरित्यागिने भिक्षां दत्ते'ति वासिष्ठे । [४]सा वृत्तिः षण्मासान् । ततः सिद्धिः ॥ १९ ॥  
 
-[^२]:
+
+[२]:
 
     धर्मप्रजादिकमन्तरेण कौमारान् दारान्' इति क. ख. पु.  
 
-[^३]:
+[३]:
 
     व.ध, कौमारदारव्यतिक्रमिणे. इति. ख. पु. कौमारदारपरित्यागिने इति, क. पु.  
 
-[^४]:
+[४]:
 
     षण्मासादूर्ध्वं शुद्धः, इति. ग. पु. 'सा वृत्ति'रित्यादि पृथक्सूत्रं च ॥
 </details>
@@ -632,9 +638,9 @@ title = "२८ अपतनीयानि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/20_striyAstu_bhartRvyatikrame_kRchChradvAdasharAtrAbhyAsastAvanta~N.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/20_striyAstu_bhartRvyatikrame_kRchChradvAdasharAtrAbhyAsastAvanta~N.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 स्त्रियास्तु भर्तृव्यतिक्रमे कृच्छ्रद्वादशरात्राभ्यासस्तावन्तं कालम् २०
 </details>
@@ -661,9 +667,9 @@ title = "२८ अपतनीयानि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/21_atha_bhrUNahA_shvAjina~N.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/28/21_atha_bhrUNahA_shvAjina~N.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अथ भ्रूणहा श्वाजिनं खराजिनं वा बहिर्लोम परिधाय पुरुषशिरः प्रतीपानार्थमादाय २१
 </details>

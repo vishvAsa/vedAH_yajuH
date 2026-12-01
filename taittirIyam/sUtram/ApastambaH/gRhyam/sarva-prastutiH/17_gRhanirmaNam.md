@@ -9,7 +9,7 @@ title = "१७ गृहनिर्मणम्"
 दक्षिणा-प्रत्यक्+++(=पश्चिम)+++-प्रवणम्+++(=निम्नम्)+++ अगरावकाशम् +++(खनित्रेण)+++ उद्धत्य, पालाशेन शमीमयेन वोदूहेनैतामेव दिशम् उत्तरया+++(="यद्भूमेः क्रूर"मित्येतया)+++ +उदूहति ॥
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/01_yadbhUmeH_krUram.md">
-<details open><summary><h2>०१ यद्भूमेः क्रूरम् ...{Loading}...</h2></summary>
+<details open><summary><h4>०१ यद्भूमेः क्रूरम् ...{Loading}...</h4></summary>
 
 यद् भूमेः॑ क्रू॒रं तद् इ॒तो ह॑रामि॒,  
 परा॑ची॒न् निर्ऋ॑तिं॒ निर्वा॑हयामि ।  
@@ -120,23 +120,23 @@ title = "१७ गृहनिर्मणम्"
 
 ## १७ ०३ कॢप्तमुत्तरयाभिमृश्य
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/17_gRhyanirmaNam/17_03_kLLiptamuttarayAbhimRshya.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/17_gRhyanirmaNam/17_03_kLLiptamuttarayAbhimRshya.md">
 +++(समं यथा तथा)+++ कॢप्तम् उत्तरय+++("स्योना पृथिवी")+++ +अभिमृश्य  
 प्रदक्षिणं स्थूणागर्तान् खानयित्वा+++(नकारस्छान्दसः)+++  
 ऽभ्यन्तरं+++(=बहिरारभ्य मध्ये यथा समाप्यत इति हरदत्तः, विपरीतम् इति सुदर्शनसूरिः)+++ पाँसून् उदुप्य +++(=उद्धत्य)+++  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/15_syonA_pRthivi.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/15_syonA_pRthivi.md">
 स्योना᳓+++(=सुखरूपा)+++ पृथिवि भव+  
 अनृक्षरा᳓+++(=कण्टकादिरहिता)+++ निवे᳓शनी ।  
 य᳓च्छा नश् श᳓र्म सप्र᳓थाः+++(=सकीर्तिः)+++ ।
 </div>   
 
-###### मन्त्रः - द्वारस्थूणामन्त्रणम्
+**मन्त्रः - द्वारस्थूणामन्त्रणम्**
 उत्तराभ्यां+++(=इहैव तिष्ठे)+++ दक्षिणं द्वारस्थूणाम् अवदधाति ३  
 
 __________________
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/03_ihaiva_tiShTha.md">
-<details open><summary><h2>०३ इहैव तिष्ठ ...{Loading}...</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/03_ihaiva_tiShTha.md">
+<details open><summary>०३ इहैव तिष्ठ ...{Loading}...</summary>
 
 इ॒हैव ति॑ष्ठ॒ निमि॑ता॒+++(=निखाता)+++  
 +++(तक्षकृत-)+++तिल्व॑ला+++(=तिलकवती)+++ स्या॒द् इरा॑+++(=अन्न)+++वती ।  
@@ -145,8 +145,8 @@ __________________
 
 </details>
 </div>
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/04_A_tvA.md">
-<details open><summary><h2>०४ आ त्वा ...{Loading}...</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/04_A_tvA.md">
+<details open><summary>०४ आ त्वा ...{Loading}...</summary>
 
 आ᳓ त्वा कुमार᳓स् त᳓रुण  
 आ᳓ वत्सो᳓ ज᳓गता सह᳓ ।  
@@ -220,7 +220,7 @@ __________________
 वँशम् आधीयमानम् उत्तरेण यजुषा +++(="ऋतेन स्थूणौ")+++ ऽभिमन्त्रयते ५
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/05_Rtena_sthUNAvadhiroha.md">
-<details open><summary><h2>०५ ऋतेन स्थूणावधिरोह ...{Loading}...</h2></summary>
+<details open><summary><h4>०५ ऋतेन स्थूणावधिरोह ...{Loading}...</h4></summary>
 
 ऋते᳓न स्थू᳓णाव्+++(=स्तम्भम्)+++ **[[अधि᳓रोह|अ᳓धिरोह]]** [[वँशो᳓|वँशो]]  
 ऽग्रो᳓ **विरा᳓जन्न् अ᳓पसेध** [[शत्रू᳓न्|श᳓त्रून्]] ।  

@@ -2,9 +2,9 @@
 title = "०३ ब्रह्मचर्यम्"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/01_mAnjiShThaM_rAjanyasya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/01_mAnjiShThaM_rAjanyasya.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 माञ्जिष्ठं+++(=madder-red-dyed)+++ राजन्यस्य १
 </details>
@@ -31,9 +31,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/02_hAridram_vaishyasya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/02_hAridram_vaishyasya.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 हारिद्रं वैश्यस्य। +++(तेन कार्पासे धृते वर्णविकल्पो नास्ति।)+++ २
 </details>
@@ -60,9 +60,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/03_hAriNam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/03_hAriNam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 हारिणम्+++(=मृगजम्)+++, ऐणेयं+++(=मृगीजम्)+++ वा +++(blackbuck-जात्या, न वर्णेन)+++ कृष्णं ब्राह्मणस्य +++(अजिनम्, न श्वेतैणेयम्)+++ ३
 </details>
@@ -74,9 +74,10 @@ title = "०३ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-3. (The skin),worn by a Brāhmaṇa shall be that of a common deer or of a black doe. [^1] 
+3. (The skin),worn by a Brāhmaṇa shall be that of a common deer or of a black doe. [1] 
 
-[^1]:  3. Manu II, 41; Yājñ. I, 29; Āśv. Gṛ. Sū. I, 19, 10.
+
+[1]:  3. Manu II, 41; Yājñ. I, 29; Āśv. Gṛ. Sū. I, 19, 10.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -85,19 +86,19 @@ title = "०३ ब्रह्मचर्यम्"
 हारिणमैणयं वा कृष्णं ब्राह्मणस्य ॥ ३ ॥
 
 **टीका**  
-एनान्युत्तरीयाणि । 'बस्ताजिन'मिति वक्ष्यमाणत्वात् इहाप्यजिनमिति गम्यते । [^१]अजिनमुत्तरमुत्तरये'त्युपनयने यदजिनमुक्तं धार्यं तद्धारिण ब्राह्मणस्य; हरिणो मृगस्तस्य विकारः हारिणम् । ऐणेयं वा कृष्णम् । एणी मृगी तस्या विकार ऐणेयम् । [^२]एण्या ढञ् । द्विविधा एण्यः कृष्णाश्च गौराश्च । अतो विशेष्यते-कृष्णमैणेयमिति ॥३॥  
+एनान्युत्तरीयाणि । 'बस्ताजिन'मिति वक्ष्यमाणत्वात् इहाप्यजिनमिति गम्यते । [१]अजिनमुत्तरमुत्तरये'त्युपनयने यदजिनमुक्तं धार्यं तद्धारिण ब्राह्मणस्य; हरिणो मृगस्तस्य विकारः हारिणम् । ऐणेयं वा कृष्णम् । एणी मृगी तस्या विकार ऐणेयम् । [२]एण्या ढञ् । द्विविधा एण्यः कृष्णाश्च गौराश्च । अतो विशेष्यते-कृष्णमैणेयमिति ॥३॥  
 
-[^१]: आप० गृ० ११ ११.  
+[१]: आप० गृ० ११ ११.  
 
-[^२]: पा० सू० ४. ३. ५९
+[२]: पा० सू० ४. ३. ५९
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/04_kRShNa~n_ched_anupastIrNAsanashAyI.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/04_kRShNa~n_ched_anupastIrNAsanashAyI.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 +++(ऐणेयं)+++ कृष्णं चेद् अनुपस्तीर्णासन-शायी स्यात् ४
 </details>
@@ -121,17 +122,17 @@ title = "०३ ब्रह्मचर्यम्"
 अस्मिन् पक्षे विशेषमाह—  
 
 **टीका**  
-कृष्णं चेद्विभृयात् न हारिणं ततस्तस्मिन्नुपस्तीर्णे नासीत, न च शयीत । अयं तावदर्थः। शब्दनिर्वाह[^३] त्वधासनशायी'त्यत्र कृतः ॥४॥  
+कृष्णं चेद्विभृयात् न हारिणं ततस्तस्मिन्नुपस्तीर्णे नासीत, न च शयीत । अयं तावदर्थः। शब्दनिर्वाह[३] त्वधासनशायी'त्यत्र कृतः ॥४॥  
 
-[^३]: आप० ध० १. २, २१.
+[३]: आप० ध० १. २, २१.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/05_rauravM_rAjanyasya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/05_rauravM_rAjanyasya.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 रौरवं+++(→ रौतीति - barasingha? Chital?)+++ राजन्यस्य ५   
 </details>
@@ -158,9 +159,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/06_bastAjinaM_vaishyasya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/06_bastAjinaM_vaishyasya.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 बस्ताजिनं वैश्यस्य ॥ ६ ॥
 
@@ -188,9 +189,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/07_AvikaM_sArvavarNikam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/07_AvikaM_sArvavarNikam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आविकं सार्ववर्णिकम् ॥ ७ ॥  
 
@@ -218,9 +219,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/08_kambalashcha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/08_kambalashcha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 कम्बलश् च +++(आविकः)+++ ॥८॥
 
@@ -248,9 +249,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/09_brahmavRuddhimicchan.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/09_brahmavRuddhimicchan.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ब्रह्मवृद्धिमिच्छन्न् अजिनान्य् एव वसीत,  
 क्षत्रवृद्धिम् इच्छन् वस्त्राण्य् एव,  
@@ -265,15 +266,16 @@ title = "०३ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-9. He who wishes the increase of Brāhmaṇa power shall wear skins only; he who wishes the increase of Kṣatriya power shall wear cloth only; he who wishes the increase of both shall wear both (skin and cloth). Thus says a Brāhmaṇa. [^2] 
+9. He who wishes the increase of Brāhmaṇa power shall wear skins only; he who wishes the increase of Kṣatriya power shall wear cloth only; he who wishes the increase of both shall wear both (skin and cloth). Thus says a Brāhmaṇa. [2] 
 
-[^2]:  See also Gopatha-brāhmaṇa I, 2, 4.
+
+[2]:  See also Gopatha-brāhmaṇa I, 2, 4.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-ब्रह्मवृद्धिमिच्छन्नजिनान्येव वसीत, क्षत्रवृद्धिमिच्छन् वस्त्राण्येव, उभयवृद्धिमिच्छन्नुभयमिति हि[^१] ब्राह्मणम् ॥ ९॥  
+ब्रह्मवृद्धिमिच्छन्नजिनान्येव वसीत, क्षत्रवृद्धिमिच्छन् वस्त्राण्येव, उभयवृद्धिमिच्छन्नुभयमिति हि[१] ब्राह्मणम् ॥ ९॥  
 
 **प्रस्तावः**  
 'काषायं चैके वस्त्रमुपदिशन्ती' त्यारभ्य वासांस्यजिनानि च विहितानि । तत्र कामवशेन विशेषमाह—  
@@ -281,7 +283,7 @@ title = "०३ ब्रह्मचर्यम्"
 **टीका**  
 ब्रह्मवृद्धिः ब्राह्मणवृद्धिः क्षत्रवृद्धिः क्षत्रियवृद्धिः ॥ ९॥  
 
-[^१]:
+[१]:
 
     अत्र गोपथब्राह्मणस्य प्रथमप्रपाठकस्य द्वितीया कण्डिका द्रष्टव्या ।
 </details>
@@ -289,9 +291,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/10_ajinan_tvevottaran_dhArayet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/10_ajinan_tvevottaran_dhArayet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अजिनं त्वेवोत्तरं +++(→उत्तरीयरूपेण)+++ धारयेत् +++(इत्य् आपस्तम्बपक्षः)+++ १०
 </details>
@@ -303,9 +305,10 @@ title = "०३ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-10. But (I, Āpastamba, say), let him wear a skin only as his upper garment. [^3] 
+10. But (I, Āpastamba, say), let him wear a skin only as his upper garment. [3] 
 
-[^3]:  According to I, 1, 2, 39-I, 1, 3, 10, the rule of dress for students is the following:--According to Āpastamba, a student shall wear a piece of cloth to cover his nakedness (langoṭī), and a skin as upper garment. Other teachers allow, besides, an upper dress of cloth, coloured differently for the different castes, with or without the addition of a deer-skin.
+
+[3]:  According to I, 1, 2, 39-I, 1, 3, 10, the rule of dress for students is the following:--According to Āpastamba, a student shall wear a piece of cloth to cover his nakedness (langoṭī), and a skin as upper garment. Other teachers allow, besides, an upper dress of cloth, coloured differently for the different castes, with or without the addition of a deer-skin.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -323,9 +326,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/11_anRttadarshI.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/11_anRttadarshI.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अ-नृत्त-दर्शी ११
 </details>
@@ -337,20 +340,22 @@ title = "०३ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-11. Let him not look at dancing. [^4] 
+11. Let him not look at dancing. [4] 
 
-[^4]:  Manu II, 178.
+
+[4]:  Manu II, 178.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-[^२]अनृत्तदर्शी ॥ ११ ॥
+[२]अनृत्तदर्शी ॥ ११ ॥
 
 **टीका**  
 नृत्तं न पश्येत् ॥ ११ ॥  
 
-[^२]:
+
+[२]:
 
     इमे नियमा गोपथब्राह्मणे विहिताः
 
@@ -367,9 +372,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/12_sabhAH_samAjAMsh_chAgantA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/12_sabhAH_samAjAMsh_chAgantA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सभाः समाजांश् चागन्ता १२
 </details>
@@ -381,9 +386,10 @@ title = "०३ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-12. Let him not go to assemblies (for gambling, &c.), nor to crowds (assembled at festivals). [^5] 
+12. Let him not go to assemblies (for gambling, &c.), nor to crowds (assembled at festivals). [5] 
 
-[^5]:  -13. Manu III, 179; Yājñ. I, 33.
+
+[5]:  -13. Manu III, 179; Yājñ. I, 33.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -398,9 +404,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/13_ajanavAdashIlaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/13_ajanavAdashIlaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अजन-वाद-शीलः १३
 </details>
@@ -427,9 +433,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/14_rahashshIlaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/14_rahashshIlaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 रहश्-शीलः १४
 </details>
@@ -456,9 +462,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/15_guror_udAchAreShv_akartA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/15_guror_udAchAreShv_akartA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 गुरोर् उदाचारेष्व् अकर्ता स्वैरि-कर्माणि १५
 </details>
@@ -470,9 +476,10 @@ title = "०३ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-15. Let him not do anything for his own pleasure in places which his teacher frequents. [^6] 
+15. Let him not do anything for his own pleasure in places which his teacher frequents. [6] 
 
-[^6]:  'Anything for his own pleasure,' i.e. keeping conversations with friends, making his toilet, &c.
+
+[6]:  'Anything for his own pleasure,' i.e. keeping conversations with friends, making his toilet, &c.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -487,9 +494,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/16_strIbhir_yAvadarthasambhAShI.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/16_strIbhir_yAvadarthasambhAShI.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 स्त्रीभिर् यावद्-अर्थ-संभाषी १६
 </details>
@@ -510,19 +517,19 @@ title = "०३ ब्रह्मचर्यम्"
 स्त्रीभिर्यावदर्थसम्भाषी ॥ १६ ॥
 
 **टीका**  
-स्त्रीभिस्सह[^१]यावत्प्रयोजनं तावदेव सम्भाषेत । न प्रसक्तानुप्रसक्तमतिचिरम् । [^२] 'बलवानिन्द्रियग्रामो विद्वांसमपि कर्षती'ति । अतिबालाभिरतिवृद्धाभिश्च न दोषः ॥ १६ ॥  
+स्त्रीभिस्सह[१]यावत्प्रयोजनं तावदेव सम्भाषेत । न प्रसक्तानुप्रसक्तमतिचिरम् । [२] 'बलवानिन्द्रियग्रामो विद्वांसमपि कर्षती'ति । अतिबालाभिरतिवृद्धाभिश्च न दोषः ॥ १६ ॥  
 
-[^१]: यावत्प्रयोजनमेव  
+[१]: यावत्प्रयोजनमेव  
 
-[^२]: मनु० स्मृ० २. २१५.
+[२]: मनु० स्मृ० २. २१५.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/17_mRduH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/17_mRduH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 मृदुः १७
 </details>
@@ -549,9 +556,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/18_shAntaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/18_shAntaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 शान्तः १८
 </details>
@@ -578,9 +585,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/19_dAntaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/19_dAntaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दान्तः १९
 </details>
@@ -592,9 +599,10 @@ title = "०३ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-19. Let him be untired in fulfilling his duties; [^7] 
+19. Let him be untired in fulfilling his duties; [7] 
 
-[^7]:  The explanations of the last two terms, śānta (Sūtra 18) and dānta (Sūtra 19), are different from those given usually. Śama is usually explained as 'the exclusive direction of the mind towards God,' and dama as 'the restraining of the senses.'
+
+[7]:  The explanations of the last two terms, śānta (Sūtra 18) and dānta (Sūtra 19), are different from those given usually. Śama is usually explained as 'the exclusive direction of the mind towards God,' and dama as 'the restraining of the senses.'
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -609,9 +617,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/20_hrImAn.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/20_hrImAn.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ह्रीमान् २०
 </details>
@@ -638,9 +646,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/21_dRDhadhRtiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/21_dRDhadhRtiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दृढधृतिः २१
 </details>
@@ -667,9 +675,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/22_aglAMsnuH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/22_aglAMsnuH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अग्लांस्नुः २२
 </details>
@@ -690,17 +698,17 @@ title = "०३ ब्रह्मचर्यम्"
 अग्लाँस्नुः ॥ २२ ॥
 
 **टीका**  
-उत्साहसम्पन्नः । [^३]"ग्लाजिस्थश्च ग्स्नुः” । अत्रानुस्वारः छान्दसोऽपपाठो वा ॥ २२ ॥  
+उत्साहसम्पन्नः । [३]"ग्लाजिस्थश्च ग्स्नुः” । अत्रानुस्वारः छान्दसोऽपपाठो वा ॥ २२ ॥  
 
-[^३]: पा० सू० ३. २. १३९.
+[३]: पा० सू० ३. २. १३९.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/23_akrodhanaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/23_akrodhanaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अक्रोधनः २३
 </details>
@@ -712,9 +720,10 @@ title = "०३ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-23. Free from anger; [^8] 
+23. Free from anger; [8] 
 
-[^8]:  Manu II, 178.
+
+[8]:  Manu II, 178.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -729,9 +738,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/24_anasUyuH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/24_anasUyuH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अनसूयुः २४
 </details>
@@ -758,9 +767,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/25_sarvaM_lAbhamAharangurave_sAyam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/25_sarvaM_lAbhamAharangurave_sAyam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सर्वं लाभमाहरन्गुरवे सायं प्रातरमन्त्रेण भिक्षाचर्यं चरेद् भिक्षमाणोऽन्यत्रापपात्रेभ्योऽभिशस्ताच्च २५
 </details>
@@ -772,9 +781,10 @@ title = "०३ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-25. Bringing all he obtains to his teacher, he shall go begging with a vessel in the morning and in the evening, (and he may) beg (from everybody) except low-caste people unfit for association (with Āryas) and Abhiśastas. [^9]  
+25. Bringing all he obtains to his teacher, he shall go begging with a vessel in the morning and in the evening, (and he may) beg (from everybody) except low-caste people unfit for association (with Āryas) and Abhiśastas. [9]  
 
-[^9]:  Regarding the explanation of the term Abhiśasta, see below, I, 7, 21, 17. Haradatta: 'Apapātras are called those born from a high-caste mother and a low-caste father, such as washermen. For their cooking vessels &c. are unfit for the use of the four castes. . . . Since Āpastamba says, In the evening and in the morning, food obtained in the evening must not be used for the morning meal, nor food obtained in the morning for the evening meal."' Manu II, 182, 183, 185; Āśv. Gṛ. Sū. I, 22, 4. See also Gopatha-brāhmaṇa I, 2, 6.
+
+[9]:  Regarding the explanation of the term Abhiśasta, see below, I, 7, 21, 17. Haradatta: 'Apapātras are called those born from a high-caste mother and a low-caste father, such as washermen. For their cooking vessels &c. are unfit for the use of the four castes. . . . Since Āpastamba says, In the evening and in the morning, food obtained in the evening must not be used for the morning meal, nor food obtained in the morning for the evening meal."' Manu II, 182, 183, 185; Āśv. Gṛ. Sū. I, 22, 4. See also Gopatha-brāhmaṇa I, 2, 6.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -784,9 +794,9 @@ title = "०३ ब्रह्मचर्यम्"
 चरेद्भिक्षमाणोऽन्यत्राऽपपात्रेभ्योऽभिशस्ताच्च ॥२५॥  
 
 **टीका**  
-अपपात्राः प्रतिलोमजा रजकादयः। अपगतानि हि तेषां पात्राणि पाकाद्यर्थानि चतुभिर्वर्णैसह । अभिशस्तान् वक्ष्यति 'अथ पतनीयानी'त्यादिना । तानुभयान् वर्जयित्वा अन्यत्र भिक्षेत । तत्र भिक्षमाणस्सर्वं लाभं यञ्च यावञ्च लब्धं गोहिरण्यादि तत्सर्व[^१]ममायया गुरवे आहरेत् । एवमहरहः कुर्वन् सायं प्रातरमत्रेण न हस्तादिना भिक्षाचर्यं भिक्षाचरणं चरेत् कुर्यात् । 'सायं प्रात'रिति वचनान्न सायं गृहीतेन प्रातराशः, नापि प्रातर्गृहीतेन सायमाशः ॥ २५ ॥  
+अपपात्राः प्रतिलोमजा रजकादयः। अपगतानि हि तेषां पात्राणि पाकाद्यर्थानि चतुभिर्वर्णैसह । अभिशस्तान् वक्ष्यति 'अथ पतनीयानी'त्यादिना । तानुभयान् वर्जयित्वा अन्यत्र भिक्षेत । तत्र भिक्षमाणस्सर्वं लाभं यञ्च यावञ्च लब्धं गोहिरण्यादि तत्सर्व[१]ममायया गुरवे आहरेत् । एवमहरहः कुर्वन् सायं प्रातरमत्रेण न हस्तादिना भिक्षाचर्यं भिक्षाचरणं चरेत् कुर्यात् । 'सायं प्रात'रिति वचनान्न सायं गृहीतेन प्रातराशः, नापि प्रातर्गृहीतेन सायमाशः ॥ २५ ॥  
 
-[^१]:
+[१]:
 
     अमाययेति. नास्ति क. पु. सर्वमादाय इति ग. पु.
 </details>
@@ -794,9 +804,9 @@ title = "०३ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/26_strINAm_pratyAchaxANAnAM_samAhito.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/26_strINAm_pratyAchaxANAnAM_samAhito.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 स्त्रीणां प्रत्याचक्षाणानां समाहितो ब्रह्मचारीष्टं दत्तं हुतं प्रजां पशून्ब्रह्मवर्चसमन्नाद्यं वृङ्क्ते २६-१   
 
@@ -817,19 +827,20 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-स्त्रीणां प्रत्याचक्षाणानां समाहितो ब्रह्मचारीष्टं दत्तं हुतं प्रजां पशून ब्रह्मवर्चसमन्नाद्यं वृङ्क्ते । तस्मादु ह वै ब्रह्मचारिसङ्घं चरन्तं न प्रत्याचक्षीतापि हैष्वेवंविध एवंव्रतः स्थादिति हि[^२] ब्राह्मणम् ॥ २६ ॥  
+स्त्रीणां प्रत्याचक्षाणानां समाहितो ब्रह्मचारीष्टं दत्तं हुतं प्रजां पशून ब्रह्मवर्चसमन्नाद्यं वृङ्क्ते । तस्मादु ह वै ब्रह्मचारिसङ्घं चरन्तं न प्रत्याचक्षीतापि हैष्वेवंविध एवंव्रतः स्थादिति हि[२] ब्राह्मणम् ॥ २६ ॥  
 
-[^२]:
+[२]:
 
     "ते देवा अब्रुवन् ब्राह्मणो वा अयं ब्रह्मचर्यं चरिष्यति ब्रूतास्मै भिक्षा इति गृहपतिर्ब्रूत बहुचारी गृहपत्न्या इति किमस्या वृञ्जीताददत्या इति, इष्टापूर्तसुकृतद्रविणमवरुन्ध्यादिति, तस्मात् ब्रह्मचारिणेऽहरहर्भिक्षां गृहिणीमामेयुरिष्टापूर्तसुकृतद्रविणमवन्ध्यादिति" इति गोपथब्राह्मणम् । (गो० ब्रा० १, २, ६)  
+
 
 **प्रस्तावः**  
 अथ भिक्षाप्रत्याख्यानं निन्दितुं ब्राह्मणमाकृष्यते—  
 
 **टीका**  
-व्याख्यातः समाहितः। समाहितो ब्रह्मचारी याभिः स्त्रीभिः भिक्षमाणः प्रत्याख्यायते तासां प्रत्याचक्षाणानां स्त्रीणामिष्टं यागैरार्जितं धर्मं, दत्तं दानेनार्जितं हुतं दर्विहोमैश्च गार्ह्यैरार्जितं सर्वमेव धर्मं वृङ्क्ते आच्छिनत्ति; यस्मादेवं तस्मात् ब्रह्मचारिसङ्घं चरन्तं न प्रत्याचक्षीत । उ ह वा इति निपाता वाक्यालङ्कारार्थाः । अपिहशब्दो कदाचिदित्येतमर्थं द्योतयतः । एषु सङ्घीभूतेषु ब्रह्मचारिषु कदाचिदेवंविध समाहित एवव्रतः अथ ब्रह्मचर्याविधि'रित्यारभ्य यान्युक्तानि तद्वान् ब्रह्मचारी स्यात् । [^३]सम्भावने लिङ् । सम्भवेत् । तस्मान्न प्रत्याचक्षीतेत्येवं ब्राह्मण भवतीति ॥२६॥  
+व्याख्यातः समाहितः। समाहितो ब्रह्मचारी याभिः स्त्रीभिः भिक्षमाणः प्रत्याख्यायते तासां प्रत्याचक्षाणानां स्त्रीणामिष्टं यागैरार्जितं धर्मं, दत्तं दानेनार्जितं हुतं दर्विहोमैश्च गार्ह्यैरार्जितं सर्वमेव धर्मं वृङ्क्ते आच्छिनत्ति; यस्मादेवं तस्मात् ब्रह्मचारिसङ्घं चरन्तं न प्रत्याचक्षीत । उ ह वा इति निपाता वाक्यालङ्कारार्थाः । अपिहशब्दो कदाचिदित्येतमर्थं द्योतयतः । एषु सङ्घीभूतेषु ब्रह्मचारिषु कदाचिदेवंविध समाहित एवव्रतः अथ ब्रह्मचर्याविधि'रित्यारभ्य यान्युक्तानि तद्वान् ब्रह्मचारी स्यात् । [३]सम्भावने लिङ् । सम्भवेत् । तस्मान्न प्रत्याचक्षीतेत्येवं ब्राह्मण भवतीति ॥२६॥  
 
-[^३]: 
+[३]: 
 
     सम्भावनाया लिड्. इति. ख. पु.
 </details>
@@ -837,9 +848,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/27_nAnumAnena_bhaixam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/27_nAnumAnena_bhaixam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नानुमानेन भेक्षम् उच्छिष्टं - दृष्टश्रुताभ्यां तु २७
 </details>
@@ -851,9 +862,10 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-27. Alms (shall) not (be considered) leavings (and be rejected) by inference from their appearance), but on the strength of ocular or oral testimony (only). [^10] 
+27. Alms (shall) not (be considered) leavings (and be rejected) by inference from their appearance), but on the strength of ocular or oral testimony (only). [10] 
 
-[^10]:  To eat the residue of the meal of any person except that left by the teacher and other Gurus, is not permitted to a student; see also below, I, 1, 4, 1 seq.; Manu II, 56; Yājñ. I, 33.
+
+[10]:  To eat the residue of the meal of any person except that left by the teacher and other Gurus, is not permitted to a student; see also below, I, 1, 4, 1 seq.; Manu II, 56; Yājñ. I, 33.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -862,9 +874,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 नानुमानेन भैक्षमुच्छिष्टं दृष्टश्रुताभ्यां तु ॥ २७ ॥  
 
 **टीका**  
-भिक्षाणां समूहो भैक्षम् । न तल्लिङ्गाभासेनोच्छिष्टं मन्तव्यम् । किं तु दृष्टश्रुताभ्यामेव । दृष्टमात्मनः प्रत्यक्षम् । श्रुतमाप्तोपदेशः। ताभ्यामेव तदुच्छिष्टमवगन्तव्यम् । अयमंशः प्राप्तानुवादोऽपूर्वमंशं विधातुम् । यथा[^१] नानुवषट्करोति, अपि वोपांश्वनुवषट्कुर्यात्' इति ॥ २७ ॥  
+भिक्षाणां समूहो भैक्षम् । न तल्लिङ्गाभासेनोच्छिष्टं मन्तव्यम् । किं तु दृष्टश्रुताभ्यामेव । दृष्टमात्मनः प्रत्यक्षम् । श्रुतमाप्तोपदेशः। ताभ्यामेव तदुच्छिष्टमवगन्तव्यम् । अयमंशः प्राप्तानुवादोऽपूर्वमंशं विधातुम् । यथा[१] नानुवषट्करोति, अपि वोपांश्वनुवषट्कुर्यात्' इति ॥ २७ ॥  
 
-[^१]:  
+[१]:  
 
     आप० श्रौ० १३. १४. ९, १० सोमयागे पात्नीवतग्रहे प्राप्तस्याप्यनुवषट्कारनिषेधस्य उपांश्वनुवषट्कारविधानार्थं नानुवषट्करोतीत्यनुवादः ।
 </details>
@@ -872,9 +884,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/28_bhavatpUrvayA_brAhmaNo_bhixeta.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/28_bhavatpUrvayA_brAhmaNo_bhixeta.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 भवत्पूर्वया ब्राह्मणो भिक्षेत २८
 </details>
@@ -886,28 +898,29 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-28. A Brāhmaṇa shall beg, prefacing (his request) by the word 'Lady'; [^11] 
+28. A Brāhmaṇa shall beg, prefacing (his request) by the word 'Lady'; [11] 
 
-[^11]:  The formula to be used by a Brāhmaṇa is, 'Lady, give alms;' that to be used by a Kṣatriya, 'Give, lady, alms;' and that used by a Vaiśya, 'Give alms, lady.' Manu II, 49; Yājñ. I, 30; Āśv. Gṛ. Sū. I, 22, 8.
+
+[11]:  The formula to be used by a Brāhmaṇa is, 'Lady, give alms;' that to be used by a Kṣatriya, 'Give, lady, alms;' and that used by a Vaiśya, 'Give alms, lady.' Manu II, 49; Yājñ. I, 30; Āśv. Gṛ. Sū. I, 22, 8.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-[^२]भवत्पूर्वया ब्राह्मणो भिक्षेत ॥ २८ ॥  
+[२]भवत्पूर्वया ब्राह्मणो भिक्षेत ॥ २८ ॥  
 
 **टीका**  
 ब्राह्मणो ब्रह्मचारी भवत्पूर्वया वाचा भिक्षेत भिक्षां याचेत- 'भवति भिक्षां देही'ति॥२८॥  
 
-[^२]: इतः सूत्रत्रयमेकीकृतं ग. पुस्तके ।
+[२]: इतः सूत्रत्रयमेकीकृतं ग. पुस्तके ।
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/29_bhavadmadhyayA_rAjanyaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/29_bhavadmadhyayA_rAjanyaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 भवद्मध्यया राजन्यः २९
 </details>
@@ -934,9 +947,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/30_bhavadantyayA_vaishyaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/30_bhavadantyayA_vaishyaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 भवदन्त्यया वैश्यः ३०
 </details>
@@ -963,9 +976,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/31_tatsamAhRtyopanidhAyAchAryAya_prabrUyAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/31_tatsamAhRtyopanidhAyAchAryAya_prabrUyAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तत्समाहृत्योपनिधायाचार्याय प्रब्रूयात् ३१
 </details>
@@ -977,9 +990,10 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-31. (The pupil) having taken those (alms) shall place them before his teacher and offer them to him. [^12] 
+31. (The pupil) having taken those (alms) shall place them before his teacher and offer them to him. [12] 
 
-[^12]:  The words with which be announces the alms are, Idam ittham āhṛtam, 'this much have I received.' Manu II, 51; Yājñ. I, 2, 7; Āśv. Gṛ. Sū. I, 22, 10.
+
+[12]:  The words with which be announces the alms are, Idam ittham āhṛtam, 'this much have I received.' Manu II, 51; Yājñ. I, 2, 7; Āśv. Gṛ. Sū. I, 22, 10.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -997,9 +1011,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/32_tena_pradiShTam_bhunjIta.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/32_tena_pradiShTam_bhunjIta.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तेन प्रदिष्टं भुञ्जीत ३२
 </details>
@@ -1011,9 +1025,10 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-32. He may eat (the food) after having been ordered to do so by his teacher. [^13] 
+32. He may eat (the food) after having been ordered to do so by his teacher. [13] 
 
-[^13]:  The answer of the teacher is, Saumya tvameva bhuṅkṣva, 'friend, eat thou.'
+
+[13]:  The answer of the teacher is, Saumya tvameva bhuṅkṣva, 'friend, eat thou.'
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -1028,9 +1043,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/33_vipravAse_gurorAchAryakulAya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/33_vipravAse_gurorAchAryakulAya.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 विप्रवासे गुरोराचार्यकुलाय ३३
 </details>
@@ -1057,9 +1072,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/34_tairvipravAse-nyebhyo-pi_shrotriyebhyaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/34_tairvipravAse-nyebhyo-pi_shrotriyebhyaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तैर्विप्रवासेऽन्येभ्योऽपि श्रोत्रियेभ्यः ३४
 </details>
@@ -1071,9 +1086,10 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-34. If the (family of the teacher) is (also) absent, the pupil (may offer the food) to other learned Brāhmaṇas (Śrotriyas) also (and receive from them the permission to eat). [^14] 
+34. If the (family of the teacher) is (also) absent, the pupil (may offer the food) to other learned Brāhmaṇas (Śrotriyas) also (and receive from them the permission to eat). [14] 
 
-[^14]:  Regarding the term Śrotriya, see below, II, 3, 6. 4.
+
+[14]:  Regarding the term Śrotriya, see below, II, 3, 6. 4.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -1082,13 +1098,13 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 तैर्विप्रवासेऽन्येभ्योऽपि श्रोत्रियेभ्यः ॥ ३४ ॥  
 
 **टीका**  
-तैस्स्वकुल्यैस्सह गुरोः विप्रवासे अन्येभ्योऽपि "[^३]श्रोत्रियेभ्यः प्रब्रूयात् । तैः प्रदिष्टं भुञ्जीतेति विपरिणामेनान्वयः । गौतमोऽप्याह[^४] "असन्निधौ तद्भार्यापुत्रसब्रह्मचारिभ्यः' इति ॥ ३४॥  
+तैस्स्वकुल्यैस्सह गुरोः विप्रवासे अन्येभ्योऽपि "[३]श्रोत्रियेभ्यः प्रब्रूयात् । तैः प्रदिष्टं भुञ्जीतेति विपरिणामेनान्वयः । गौतमोऽप्याह[४] "असन्निधौ तद्भार्यापुत्रसब्रह्मचारिभ्यः' इति ॥ ३४॥  
 
-[^३]:
+[३]:
 
     श्रोत्रियपदार्थः आप० ध० २. ४. ६ सूत्रे द्रष्टव्यः ।  
 
-[^४]:
+[४]:
 
     गौ० ध० २. ४०.
 </details>
@@ -1096,9 +1112,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/35_nAtmaprayojanashcharet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/35_nAtmaprayojanashcharet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नात्मप्रयोजनश्चरेत् ३५
 </details>
@@ -1110,9 +1126,10 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-35. He shall not beg for his own sake (alone). [^15] 
+35. He shall not beg for his own sake (alone). [15] 
 
-[^15]:  'The meaning of this Sūtra is, that the rule given, Sūtra 42 (below), for a pupil who is on a journey, shall hold good also for a pupil who is at home, if (in the absence of his teacher) no Śrotriyas are to be found (from whom he can receive the permission to eat).'--Haradatta.
+
+[15]:  'The meaning of this Sūtra is, that the rule given, Sūtra 42 (below), for a pupil who is on a journey, shall hold good also for a pupil who is at home, if (in the absence of his teacher) no Śrotriyas are to be found (from whom he can receive the permission to eat).'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -1121,17 +1138,17 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 नाऽऽत्मप्रयोजनश्चरेत् ॥ ३५ ॥
 
 **टीका**  
-आत्मा प्रयोजनं प्रयोजकः यस्य स आत्मप्रयोजन । एवंभूतो भिक्षां न चरेत् आत्मार्थं नचरेदित्यर्थः । अन्य प्रयोजनं यदा श्रोत्रिया अपि न लभ्यन्ते तदा[^१] प्रोषितो भैक्षादग्नौ कृत्वा भुञ्जीतेति वक्ष्यमाणमप्रोषितेऽपि यथा स्यादिति ॥ ३ ॥  
+आत्मा प्रयोजनं प्रयोजकः यस्य स आत्मप्रयोजन । एवंभूतो भिक्षां न चरेत् आत्मार्थं नचरेदित्यर्थः । अन्य प्रयोजनं यदा श्रोत्रिया अपि न लभ्यन्ते तदा[१] प्रोषितो भैक्षादग्नौ कृत्वा भुञ्जीतेति वक्ष्यमाणमप्रोषितेऽपि यथा स्यादिति ॥ ३ ॥  
 
-[^१]: आप० ध० १. ३. ४२
+[१]: आप० ध० १. ३. ४२
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/36_bhuktvA_svayam_amatram.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/36_bhuktvA_svayam_amatram.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 भुक्त्वा स्वयम् अमत्रं प्रक्षालयीत ३६
 </details>
@@ -1143,9 +1160,10 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-36. After he has eaten, he himself shall clean his dish. [^16] 
+36. After he has eaten, he himself shall clean his dish. [16] 
 
-[^16]:  'He commits no sin, if he has the alms-pot cleaned by somebody else. Some say that the Sūtra refers to both vessels (the alms-pot and his own dish).'
+
+[16]:  'He commits no sin, if he has the alms-pot cleaned by somebody else. Some say that the Sūtra refers to both vessels (the alms-pot and his own dish).'
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -1160,9 +1178,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/37_na_chochChiShTa~N_kuryAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/37_na_chochChiShTa~N_kuryAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न चोच्छिष्टं कुर्यात् ३७
 </details>
@@ -1189,9 +1207,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/38_ashaktau_bhUmau_nikhanet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/38_ashaktau_bhUmau_nikhanet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अशक्तौ भूमौ निखनेत् ३८
 </details>
@@ -1218,9 +1236,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/39_apsu_vA_praveshayet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/39_apsu_vA_praveshayet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अप्सु वा प्रवेशयेत् ३९
 </details>
@@ -1247,9 +1265,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/40_AryAya_vA_paryavadadhyAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/40_AryAya_vA_paryavadadhyAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आर्याय वा पर्यवदध्यात् ४०
 </details>
@@ -1261,9 +1279,10 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-40. Or he may place (all that remains in a pot), and put it down near an (uninitiated) Ārya; [^17] 
+40. Or he may place (all that remains in a pot), and put it down near an (uninitiated) Ārya; [17] 
 
-[^17]:  An Ārya is a person belonging to one of the first three castes (see below). The Ārya must be a boy who is not initiated, because children are kāmabhakṣāḥ, i.e. allowed to eat what they like, even leavings.
+
+[17]:  An Ārya is a person belonging to one of the first three castes (see below). The Ārya must be a boy who is not initiated, because children are kāmabhakṣāḥ, i.e. allowed to eat what they like, even leavings.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -1278,9 +1297,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/41_antardhine_vA_shUdrA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/41_antardhine_vA_shUdrA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अन्तर्धिने वा शूद्रा य ४१
 </details>
@@ -1307,9 +1326,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/42_proShito_bhaixAd_agnau.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/42_proShito_bhaixAd_agnau.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 प्रोषितो भैक्षाद् अग्नौ कृत्वा भुञ्जीत ४२
 </details>
@@ -1321,9 +1340,10 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-42. If (the pupil) is on a journey, he shall throw [^18]  a part of the alms into the fire and eat (the remainder).
+42. If (the pupil) is on a journey, he shall throw [18]  a part of the alms into the fire and eat (the remainder).
 
-[^18]:  This rule holds good if no Śrotriyas are near. If Śrotriyas are to be found, Sūtra 34 applies. Agni, the god of fire, is considered to be of the Brahminical caste, and hence he takes the place of the teacher or of the Śrotriyas. See also Manu II, 247, p. 14 248, and the passages collected from the Brāhmaṇas, by Prof. Weber, Ind. Stud. IX, 39.
+
+[18]:  This rule holds good if no Śrotriyas are near. If Śrotriyas are to be found, Sūtra 34 applies. Agni, the god of fire, is considered to be of the Brahminical caste, and hence he takes the place of the teacher or of the Śrotriyas. See also Manu II, 247, p. 14 248, and the passages collected from the Brāhmaṇas, by Prof. Weber, Ind. Stud. IX, 39.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -1332,9 +1352,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 प्रोषितो भैक्षादग्नौ कृत्वा भुज्जीत ॥ ४२ ॥  
 
 **टीका**  
-यदि शिष्य आचार्यार्थमात्मार्थं वा प्रोषितः स्यात् तदा भैक्षात् किञ्चिदादायाग्नौ कृत्वा प्रक्षिप्य शेषं भुञ्जीत श्रोत्रियाणां सद्भावे असद्भावे च ।   'अन्येभ्योऽपि श्रोत्रियेभ्य'[^२] इत्येतन्न भवति । यदि स्यात्तत्रैवायं ब्रूया'त्तदभावेऽग्नौ कृत्वा भुञ्जीते'ति । यद्यपि तत्राचार्यस्य प्रवासः प्रकृतः, तथापि न्यायसाम्याच्छिष्यस्यापि विप्रवासे भविष्यति ॥ ४२ ॥  
+यदि शिष्य आचार्यार्थमात्मार्थं वा प्रोषितः स्यात् तदा भैक्षात् किञ्चिदादायाग्नौ कृत्वा प्रक्षिप्य शेषं भुञ्जीत श्रोत्रियाणां सद्भावे असद्भावे च ।   'अन्येभ्योऽपि श्रोत्रियेभ्य'[२] इत्येतन्न भवति । यदि स्यात्तत्रैवायं ब्रूया'त्तदभावेऽग्नौ कृत्वा भुञ्जीते'ति । यद्यपि तत्राचार्यस्य प्रवासः प्रकृतः, तथापि न्यायसाम्याच्छिष्यस्यापि विप्रवासे भविष्यति ॥ ४२ ॥  
 
-[^२]:
+[२]:
 
     इत्येतत्वत्र न भवति, इति ख. पु.
 </details>
@@ -1342,9 +1362,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/43_bhaixaM_haviShA_saMstutan.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/43_bhaixaM_haviShA_saMstutan.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 भैक्षं हविषा संस्तुतं तत्राचार्यो देवतार्थे ४३
 </details>
@@ -1374,9 +1394,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/44_AhavanIyArthe_cha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/44_AhavanIyArthe_cha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आहवनीयार्थे च ४४
 </details>
@@ -1388,9 +1408,10 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-44. And (the teacher holds also the place which) the Āhavanīya fire occupies (at a sacrifice, because a portion of the alms is offered in the fire of his stomach). [^19] 
+44. And (the teacher holds also the place which) the Āhavanīya fire occupies (at a sacrifice, because a portion of the alms is offered in the fire of his stomach). [19] 
 
-[^19]:  Manu II, 231.
+
+[19]:  Manu II, 231.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -1405,9 +1426,9 @@ A Brāhmaṇa declares: Since a devout student takes away from women, who refuse
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/45_tam_bhojayitvA_yaduchChiShTam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/03/45_tam_bhojayitvA_yaduchChiShTam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तं भोजयित्वा यदुच्छिष्टम् ४५
 </details>

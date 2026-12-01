@@ -2661,9 +2661,9 @@ _______
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 त᳓त् सवितु᳓र् व᳓रेण्य+++(णिय)+++म्  
 भ᳓र्गो+++(=भर्जनम्)+++ देव᳓स्य धीमहि+++(←धा धारणे/ ध्यै ध्याने / धी आराधने)+++ ।  
@@ -2673,8 +2673,8 @@ _______
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/062/10_tatsaviturvareNyaM_bhargo.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सविता
@@ -3547,8 +3547,8 @@ Savitā = the **soul**, as one with the soul of the world, **Brahma**; when we m
 Might we make our own that desirable effulgence of god Savitar, who will rouse forth our insights.
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="3" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/03/062/10-12.md">
-<details><summary><h2>10-12 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/03/062/10-12.md">
+<details><summary><h4>10-12 ...{Loading}...</h4></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -5388,12 +5388,12 @@ Als einen Burgwall wollen wir dich, den Redekundigen, du übermächtiger Agni um
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. Thee, the devout ⌊*vípra*⌋, O Agni, powerful one, would we fain put  
 about us \[as\] a stronghold, \[thee\] of daring color, day by day,  
 slayer of the destructive one.
 
-###### Notes
+**Notes**
 The verse is RV. x. 87. 22, which has at the end the plural (*-vatām*);  
 further found in VS. (xi. 26) and MS. (ii. 7. 2), both of which agree  
 with RV., and in TS. (i. 5. 6⁴ et al.), which has for **d** *bhettā́ram  
@@ -5408,12 +5408,12 @@ means 'Found in Pāipp. xix., cited' \[from its previous occurrence in
 xvi., where, according to R's Collation for viii. 3. 22, the variants  
 are *sahasva* and *bhan̄gurāvatām*\]. R. in his Notes says expressly that  
 Ppp. too "has *vipram* for the correct *vapram*."⌋  
-###### Translation
+**Translation**
 22. Thee the devout, O Agni, powerful one, would we fain put about us  
 \[as\] a stronghold, \[thee\] of daring color, day by day, slayer of the  
 destructive one.
 
-###### Notes
+**Notes**
 We have had this verse above, as vii. 71. 1; for its different  
 correspondences and variants, see the note at that place; ⌊but Ppp. here  
 ends with *bhan̄gurāvatām*⌋. The comm., though he notes it as 'explained  

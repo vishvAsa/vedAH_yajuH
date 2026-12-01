@@ -2,9 +2,9 @@
 title = "१४ अभिवादनादि"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/01_agnihotramatithayaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/01_agnihotramatithayaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अग्निहोत्रमतिथयः १
 </details>
@@ -16,41 +16,42 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-1. (That is to say) the Agnihotra, hospitality, [^1] 
+1. (That is to say) the Agnihotra, hospitality, [1] 
 
-[^1]:  14. The Agnihotra, i.e. certain daily oblations of clarified butter.
+
+[1]:  14. The Agnihotra, i.e. certain daily oblations of clarified butter.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-[^२]अग्निहोत्रमतिथयो यच्चान्यदेवं युक्तम् ॥ १ ॥  
+[२]अग्निहोत्रमतिथयो यच्चान्यदेवं युक्तम् ॥ १ ॥  
 
 **प्रस्तावः**  
 कानि पुस्तकानि ?
 
 **टीका**  
 अग्निहोत्रम्, अतिथयः अतिथिपूजा ।  
-[^३] यथा मातरमाश्रित्य सर्व जीवन्ति जन्तवः ।  
-एवं गृहस्थमाश्रित्य सर्वे जीवन्ति भिक्षवः ॥ इति ।   यच्चान्यदेव युक्तं एवंविधं श्राद्धसन्ध्योपासनादि । एवमेतैः कर्मभि रहरहराक्रान्तस्य न [^४]शरीरकण्डूयनेष्वप्यवसरो भवति । स कथं द्वौद्वौ मासौ गुरुकुले वसेदिति ॥ १ ॥
+[३] यथा मातरमाश्रित्य सर्व जीवन्ति जन्तवः ।  
+एवं गृहस्थमाश्रित्य सर्वे जीवन्ति भिक्षवः ॥ इति ।   यच्चान्यदेव युक्तं एवंविधं श्राद्धसन्ध्योपासनादि । एवमेतैः कर्मभि रहरहराक्रान्तस्य न [४]शरीरकण्डूयनेष्वप्यवसरो भवति । स कथं द्वौद्वौ मासौ गुरुकुले वसेदिति ॥ १ ॥
 
-[^२]:
+[२]:
 
     अग्निहोत्रमतिथयः । यच्चान्यदेवं युक्तम् । इति सूत्रद्वयत्वेन परिगणित ख. च. पुस्तकयोः ।  
 
-[^३]:
+[३]:
 
     वसि० स्मृ० ८. १६. वचनमिद स्मृतिमुक्ताफले 'दक्षः' —इत्यारभ्य पठितेषु वचनेषु मध्ये पठितम् । इदानीमुपलभ्यमानमुद्रितदक्षस्मृतिपुस्तके तु नोपलभ्यते । वसिष्ठ स्मृतावेवोपलभ्यते ।  
 
-[^४]: शिरःकण्डुयने इति ख. पु.
+[४]: शिरःकण्डुयने इति ख. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/02_yachchAnyadevaM_yuktam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/02_yachchAnyadevaM_yuktam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यच्चान्यदेवं युक्तम् २
 </details>
@@ -77,9 +78,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/03_adhyayanArthena_ya~n_chodayenna.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/03_adhyayanArthena_ya~n_chodayenna.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अध्ययनार्थेन यं चोदयेन्न चैनं प्रत्याचक्षीत ३
 </details>
@@ -91,9 +92,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-3. He whom (a student) asks for instruction, shall certainly not refuse it; [^2] 
+3. He whom (a student) asks for instruction, shall certainly not refuse it; [2] 
 
-[^2]:  Manu II, 109-115.
+
+[2]:  Manu II, 109-115.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -102,15 +104,20 @@ title = "१४ अभिवादनादि"
 अध्ययनार्थेन यं चोदयेन्न चैनं प्रत्याचक्षीत ॥ २ ॥  
 
 **टीका**  
-यमाचार्यं माणवकोऽध्ययनं प्रयोजनमुद्दिश्य चोदयेत्-'शिष्यस्तेऽहं शाधि मां त्वां प्रपन्न'मिति, स एनं माणवकं नैव प्रत्याचक्षीत । चशब्दोऽवधारणे ॥२॥
+यमाचार्यं माणवकोऽध्ययनं प्रयोजनमुद्दिश्य चोदयेत् -  
+
+> 'शिष्यस् तेऽहं  
+शाधि मां त्वां प्रपन्नम्' 
+
+इति, स एनं माणवकं नैव प्रत्याचक्षीत । च-शब्दोऽवधारणे ॥२॥
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/04_na_chAsmindoSham_pashyet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/04_na_chAsmindoSham_pashyet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न चास्मिन्दोषं पश्येत् ४
 </details>
@@ -134,19 +141,19 @@ title = "१४ अभिवादनादि"
 किमविशेषेण ? नेत्याह—  
 
 **टीका**  
-चणिति निपातोऽस्ति-[^१]'निपातैर्यद्यदिहन्तकुविनेच्चेश्चणकञ्चिद्यत्रयुक्त'मिति । स चेदर्थे वर्तते। [^२] 'इन्द्रश्च मृडयाति न' इत्यादौ दर्शनात् । तस्यायं प्रयोगः- न चेदस्मिन् माणवके दोषमनध्याप्यताहेतुं पश्येत् ॥ ३॥  
+चणिति निपातोऽस्ति-[१]'निपातैर्यद्यदिहन्तकुविनेच्चेश्चणकञ्चिद्यत्रयुक्त'मिति । स चेदर्थे वर्तते। [२] 'इन्द्रश्च मृडयाति न' इत्यादौ दर्शनात् । तस्यायं प्रयोगः- न चेदस्मिन् माणवके दोषमनध्याप्यताहेतुं पश्येत् ॥ ३॥  
 
-[^१]: पा० सू० ८. ३.१०.  
+[१]: पा० सू० ८. ३.१०.  
 
-[^२]: ऋ० सं० २.४१.११.
+[२]: ऋ० सं० २.४१.११.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/05_yadRchChAyAmasaMvRttau_gatireva_tasmin.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/05_yadRchChAyAmasaMvRttau_gatireva_tasmin.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यदृच्छायामसंवृत्तौ गतिरेव तस्मिन् ५
 </details>
@@ -158,9 +165,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-5. If by chance (through the pupil's stupidity the teaching) is not completed, obedience towards the (teacher is the pupil's only refuge). [^3] 
+5. If by chance (through the pupil's stupidity the teaching) is not completed, obedience towards the (teacher is the pupil's only refuge). [3] 
 
-[^3]:  Manu II, 218.
+
+[3]:  Manu II, 218.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -169,22 +177,33 @@ title = "१४ अभिवादनादि"
 यदृच्छायामसंवृत्तौ गतिरेव तस्मिन् ॥ ४॥  
 
 **टीका**  
-समानमधीयानेषु माणवकेषु यदि कस्यचिद्यदृच्छया दृष्टहेतुमन्तरेण बुद्धिमान्द्यादिनाऽध्ययनस्या [^३]संवृत्तिस्स्यात् अधीतो भागो माणवकान्तरवन्नागच्छेत् तदा तस्यां यहच्छायामसंवृत्तौ तस्मिन्नाचार्ये गतिरेव शुश्रूषैव माणवकस्य शरणम् । तथा च मनुः—  
-[^४] यथा खनन् खनित्रेण नरो वार्यधिगच्छति ।  
-तथा गुरुगतां विद्यां शुश्रूधुरधिगच्छति ॥ इति ।  
-अधिकं शुश्रूषितो हि गुरुस्सर्वात्मना तं शिक्षयेदिति ॥ ४ ॥  
+समानम् अधीयानेषु माणवकेषु  
+यदि कस्यचिद् यदृच्छया दृष्ट-हेतुम् अन्तरेण बुद्धिमान्द्यादिना ऽध्ययनस्यासंवृत्तिस्स्यात् [३]  
+अधीतो भागो माणवकान्तरवन् नागच्छेत्  
+तदा तस्यां यहच्छायाम्?? असंवृत्तौ  
+तस्मिन्नाचार्ये गतिर् एव शुश्रूषैव माणवकस्य शरणम् ।  
+तथा च मनुः—  
 
-[^३]: समावृत्तिः इति क.पु.  
+> [४] यथा खनन् खनित्रेण  
+नरो वार्यधिगच्छति ।  
+तथा गुरुगतां विद्यां  
+शुश्रूधुर् अधिगच्छति ॥ 
 
-[^४]: म० स्मृ० २. २१८
+इति ।  
+अधिकं शुश्रूषितो हि गुरुस्  
+सर्वात्मना तं शिक्षयेदिति ॥ ४ ॥  
+
+[३]: समावृत्तिः इति क.पु.  
+
+[४]: म० स्मृ० २. २१८
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/06_mAtari_pitaryAchAryavachChushrUShA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/06_mAtari_pitaryAchAryavachChushrUShA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 मातरि पितर्याचार्यवच्छुश्रूषा ६
 </details>
@@ -196,9 +215,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-6. Towards a mother (grandmother and great-grandmother) and a father (grandfather and great-grandfather) the same obedience must be shown as towards a teacher. [^4] 
+6. Towards a mother (grandmother and great-grandmother) and a father (grandfather and great-grandfather) the same obedience must be shown as towards a teacher. [4] 
 
-[^4]:  Manu II, 228, 215.
+
+[4]:  Manu II, 228, 215.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -213,9 +233,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/07_samAvRttena_sarve_gurava.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/07_samAvRttena_sarve_gurava.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 समावृत्तेन सर्वे गुरव उपसंग्राह्याः ७
 </details>
@@ -227,9 +247,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-7. The feet of all Gurus must be embraced (every day) by a student who has returned home; [^5] 
+7. The feet of all Gurus must be embraced (every day) by a student who has returned home; [5] 
 
-[^5]:  The word Gurus, 'venerable persons,' includes besides the teacher and persons mentioned in the preceding Sūtra, an elder brother, a maternal uncle, and all others who are one's betters or elders. See above, I, 2, 6, 29-35.
+
+[5]:  The word Gurus, 'venerable persons,' includes besides the teacher and persons mentioned in the preceding Sūtra, an elder brother, a maternal uncle, and all others who are one's betters or elders. See above, I, 2, 6, 29-35.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -244,9 +265,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/08_proShya_cha_samAgame.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/08_proShya_cha_samAgame.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 प्रोष्य च समागमे ८
 </details>
@@ -258,9 +279,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-8. And also on meeting them, after returning from a journey. [^6] 
+8. And also on meeting them, after returning from a journey. [6] 
 
-[^6]:  'That is to say, whether he himself or "the venerable persons" undertook the journey.'--Haradatta.
+
+[6]:  'That is to say, whether he himself or "the venerable persons" undertook the journey.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -275,9 +297,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/09_bhrAtRShu_bhaginIShu_cha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/09_bhrAtRShu_bhaginIShu_cha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 भ्रातृषु भगिनीषु च यथापूर्वमुपसंग्रहणम् ९
 </details>
@@ -289,9 +311,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-9. The feet of (elder) brothers and sisters must be embraced, according to the order of their seniority. [^7] 
+9. The feet of (elder) brothers and sisters must be embraced, according to the order of their seniority. [7] 
 
-[^7]:  Manu II, 133.
+
+[7]:  Manu II, 133.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -306,9 +329,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/10_nityA_cha_pUjA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/10_nityA_cha_pUjA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नित्या च पूजा यथोपदेशम् १०
 </details>
@@ -320,9 +343,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-10. And respect (must) always (be shown to one's elders and betters), according to the injunction [^8]  (given above and according to the order of their seniority).
+10. And respect (must) always (be shown to one's elders and betters), according to the injunction [8]  (given above and according to the order of their seniority).
 
-[^8]:  See above, I, 4, 13, 2.
+
+[8]:  See above, I, 4, 13, 2.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -331,17 +355,17 @@ title = "१४ अभिवादनादि"
 नित्या च पूजा यथोपदेशम् ॥ ९ ॥  
 
 **टीका**  
-[^१] 'पूजा वर्णज्यायसां कार्या, वृद्धतराणां चे'त्युपदेशानुरोधेन या नित्या पूजा सा यथापूर्वं वृद्धक्रमेण ॥ ९ ॥  
+[१] 'पूजा वर्णज्यायसां कार्या, वृद्धतराणां चे'त्युपदेशानुरोधेन या नित्या पूजा सा यथापूर्वं वृद्धक्रमेण ॥ ९ ॥  
 
-[^१]: आप० ध० १. १३ २, ३
+[१]: आप० ध० १. १३ २, ३
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/11_RtvikshvashurapitRvyamAtulAnavaravayasaH_pratyutthAyAbhivadet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/11_RtvikshvashurapitRvyamAtulAnavaravayasaH_pratyutthAyAbhivadet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ऋत्विक्श्वशुरपितृव्यमातुलानवरवयसः प्रत्युत्थायाभिवदेत् ११
 </details>
@@ -353,9 +377,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-11. He shall salute an officiating priest, a father-in-law, a father's brother, and a mother's. brother, (though they may be) younger than he himself, and (when saluting) rise to meet them. [^9] 
+11. He shall salute an officiating priest, a father-in-law, a father's brother, and a mother's. brother, (though they may be) younger than he himself, and (when saluting) rise to meet them. [9] 
 
-[^9]:  Manu II, 130.
+
+[9]:  Manu II, 130.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -364,17 +389,17 @@ title = "१४ अभिवादनादि"
 ऋत्विक्श्वशुरपितृव्यमातुलानवरवयसः प्रत्युत्थायाऽभिवदेत् ॥ १० ॥  
 
 **टीका**  
-[^२]'त्रिवर्षपूर्वः श्रोत्रियोऽभिवादनमर्हती'ति वक्ष्यति । तेनावरवयस ऋत्विगादयोऽप्यभिवादयन्ते । तानभिवादयमानान् प्रत्युत्थायाभिवदेत् । नान्येष्विव सुखमासीनोऽभिवदति। वयस्त उत्कृष्टानां तेषामियमेव पूजा ॥१०॥  
+[२]'त्रिवर्षपूर्वः श्रोत्रियोऽभिवादनमर्हती'ति वक्ष्यति । तेनावरवयस ऋत्विगादयोऽप्यभिवादयन्ते । तानभिवादयमानान् प्रत्युत्थायाभिवदेत् । नान्येष्विव सुखमासीनोऽभिवदति। वयस्त उत्कृष्टानां तेषामियमेव पूजा ॥१०॥  
 
-[^२]: आप० ध० १. १४. १३
+[२]: आप० ध० १. १४. १३
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/12_tUShNIM_vopasangRhNIyAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/12_tUShNIM_vopasangRhNIyAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तूष्णीं वोपसंगृह्णीयात् १२
 </details>
@@ -386,9 +411,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-12. Or he may silently embrace their feet. [^10] 
+12. Or he may silently embrace their feet. [10] 
 
-[^10]:  The commentator adds that the mode of salutation must depend on their learning and virtue,
+
+[10]:  The commentator adds that the mode of salutation must depend on their learning and virtue,
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -403,9 +429,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/13_dashavarSham_paurasakhyam_panchavarShan.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/13_dashavarSham_paurasakhyam_panchavarShan.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दशवर्षं पौरसख्यं पञ्चवर्षं तु चारणम् । त्रिवर्षपूर्वः श्रोत्रियः अभिवादनमर्हति १३
 </details>
@@ -417,9 +443,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-13. A friendship kept for ten years with fellow citizens (is a reason for giving a salutation, and so is) a friendship, contracted at school, which has lasted for five years. But a learned Brāhmaṇa (known) for less than three years, must be saluted. [^11] 
+13. A friendship kept for ten years with fellow citizens (is a reason for giving a salutation, and so is) a friendship, contracted at school, which has lasted for five years. But a learned Brāhmaṇa (known) for less than three years, must be saluted. [11] 
 
-[^11]:  Manu II, 134.
+
+[11]:  Manu II, 134.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -432,17 +459,17 @@ title = "१४ अभिवादनादि"
 अथाभिवाद्या उच्यन्ते—  
 
 **टीका**  
-पुरेभवं पौरम् । पौरं च तत्सख्यं च पौरसख्यं सेवादिनिबन्धनं बान्धवं तदभिवादनस्य निमित्तम् । कीदृशम् ? दशवर्षान्तरालं, दशवर्षाधिकः पौरस्सखा अश्रोत्रियोऽप्यभिवाद्य इति विवक्षितम्। पञ्चवर्षं तु चारणम् । सख्यमित्युपसमस्तमप्यपेक्ष्यते। चारणशब्दः शाखाध्यायिषु रूढः । तेषां सख्यं पञ्चवर्षमभिवादनस्य निमित्तम् । [^३]श्रोत्रियं वक्ष्यति । त्रिवर्षपूर्वः श्रोतियोऽभिवादनमर्हति । स त्रिवर्षपूर्वतामात्रेणाभिवादनमर्हति, न पूर्वसंस्तवमपेक्षते ॥ १२॥
+पुरेभवं पौरम् । पौरं च तत्सख्यं च पौरसख्यं सेवादिनिबन्धनं बान्धवं तदभिवादनस्य निमित्तम् । कीदृशम् ? दशवर्षान्तरालं, दशवर्षाधिकः पौरस्सखा अश्रोत्रियोऽप्यभिवाद्य इति विवक्षितम्। पञ्चवर्षं तु चारणम् । सख्यमित्युपसमस्तमप्यपेक्ष्यते। चारणशब्दः शाखाध्यायिषु रूढः । तेषां सख्यं पञ्चवर्षमभिवादनस्य निमित्तम् । [३]श्रोत्रियं वक्ष्यति । त्रिवर्षपूर्वः श्रोतियोऽभिवादनमर्हति । स त्रिवर्षपूर्वतामात्रेणाभिवादनमर्हति, न पूर्वसंस्तवमपेक्षते ॥ १२॥
 
-[^३]: आप० ध० २.६.४.
+[३]: आप० ध० २.६.४.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/14_jnAyamAne_vayovisheShe_vRddhatarAyAbhivAdyam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/14_jnAyamAne_vayovisheShe_vRddhatarAyAbhivAdyam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ज्ञायमाने वयोविशेषे वृद्धतरायाभिवाद्यम् १४
 </details>
@@ -463,17 +490,17 @@ title = "१४ अभिवादनादि"
 ज्ञायमाने वयोविशेषे वृद्धतरायाऽभिवाद्यम् ॥ १३ ॥  
 
 **टीका**  
-क्रमार्थमिदम्[^१] वयोविशेषे ज्ञायमाने पूर्वं वृद्धतरायाऽभिवाद्यम् अभिवादनं कर्तव्यम् ! पश्चाद्वृद्धायेति ॥ १३ ॥  
+क्रमार्थमिदम्[१] वयोविशेषे ज्ञायमाने पूर्वं वृद्धतरायाऽभिवाद्यम् अभिवादनं कर्तव्यम् ! पश्चाद्वृद्धायेति ॥ १३ ॥  
 
-[^१]: 'वचन'मित्यधिकं ख. पु.
+[१]: 'वचन'मित्यधिकं ख. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/15_viShamagatAyAgurave_nAbhivAdyam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/15_viShamagatAyAgurave_nAbhivAdyam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 विषमगतायागुरवे नाभिवाद्यम् १५
 </details>
@@ -500,9 +527,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/16_anvAruhya_vAbhivAdayIta.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/16_anvAruhya_vAbhivAdayIta.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अन्वारुह्य वाभिवादयीत १६
 </details>
@@ -514,9 +541,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-16. Or he may descend or ascend (to the place where such a person stands) and salute him. [^12] 
+16. Or he may descend or ascend (to the place where such a person stands) and salute him. [12] 
 
-[^12]:  This Sūtra, like the preceding, refers to those who are not 'Gurus.'
+
+[12]:  This Sūtra, like the preceding, refers to those who are not 'Gurus.'
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -531,9 +559,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/17_sarvatra_tu_pratyutthAyAbhivAdanam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/17_sarvatra_tu_pratyutthAyAbhivAdanam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सर्वत्र तु प्रत्युत्थायाभिवादनम् १७
 </details>
@@ -545,9 +573,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-17. But every one (Gurus and others) he shall salute, after having risen (from his seat). [^13] 
+17. But every one (Gurus and others) he shall salute, after having risen (from his seat). [13] 
 
-[^13]:  Manu II, 120.
+
+[13]:  Manu II, 120.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -562,9 +591,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/18_aprayatena_nAbhivAdyam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/18_aprayatena_nAbhivAdyam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अप्रयतेन नाभिवाद्यम् १८
 </details>
@@ -576,15 +605,16 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-18. If he is impure, he shall not salute (anybody); [^14] 
+18. If he is impure, he shall not salute (anybody); [14] 
 
-[^14]:  'Impure,' i.e. unfit for associating with others on account of the death of relations or through other causes, see below, I, 5, 15, 7 seq.
+
+[14]:  'Impure,' i.e. unfit for associating with others on account of the death of relations or through other causes, see below, I, 5, 15, 7 seq.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-[^२]अप्रयतेन नाभिवाद्यं, तथाऽप्रयतायाऽप्रयतश्च न प्रत्यभिवदेत् ॥ १७ ॥  
+[२]अप्रयतेन नाभिवाद्यं, तथाऽप्रयतायाऽप्रयतश्च न प्रत्यभिवदेत् ॥ १७ ॥  
 
 **प्रस्तावः**  
 उत्तरे द्वे सूत्रे निगदसिद्धे ॥
@@ -592,7 +622,8 @@ title = "१४ अभिवादनादि"
 **टीका**  
 यद्यज्ञानादप्रयताय कश्चिदभिवादयेत् तथापि सोऽप्रयतो न प्रत्यभिवदेत् ॥ १७ ॥
 
-[^२]:
+
+[२]:
 
     इदं सूत्रं त्रिधा विभक्तं ख. च. पु.
 </details>
@@ -600,9 +631,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/19_tathAprayatAya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/19_tathAprayatAya.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तथाप्रयताय १९
 </details>
@@ -629,9 +660,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/20_aprayatashcha_na_pratyabhivadet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/20_aprayatashcha_na_pratyabhivadet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अप्रयतश्च न प्रत्यभिवदेत् २०
 </details>
@@ -658,9 +689,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/21_pativayasaH_striyaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/21_pativayasaH_striyaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पतिवयसः स्त्रियः २१
 </details>
@@ -687,9 +718,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/22_na_sopAnahveShTitashirA_avahitapANirvAbhivAdayIta.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/22_na_sopAnahveShTitashirA_avahitapANirvAbhivAdayIta.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न सोपानह्वेष्टितशिरा अवहितपाणिर्वाभिवादयीत २२
 </details>
@@ -716,9 +747,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/23_sarvanAmnA_striyo_rAjanyavaishyau.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/23_sarvanAmnA_striyo_rAjanyavaishyau.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सर्वनाम्ना स्त्रियो राजन्यवैश्यौ च न नाम्ना २३
 </details>
@@ -730,24 +761,25 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-23. In saluting women, a Kṣatriya or a Vaiśya he shall use a pronoun, not his name. [^15] 
+23. In saluting women, a Kṣatriya or a Vaiśya he shall use a pronoun, not his name. [15] 
 
-[^15]:  He shall say, 'I salute,' not 'I, N. N., salute.' Manu II, 123.
+
+[15]:  He shall say, 'I salute,' not 'I, N. N., salute.' Manu II, 123.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-सर्वनाम्ना स्त्रियो राजन्यवैश्यो च[^३]न नाम्ना ॥ २० ॥  
+सर्वनाम्ना स्त्रियो राजन्यवैश्यो च[३]न नाम्ना ॥ २० ॥  
 
 **टीका**  
-स्त्रिय सर्वनाम्नैवाभिवादयीत अभिवादयेऽहमिति न नाम्ना[^१] ऽसाधारणेन देवदत्तोऽहमभिवादय इति । एवं राजन्यवैश्यौ च ॥ २० ॥  
+स्त्रिय सर्वनाम्नैवाभिवादयीत अभिवादयेऽहमिति न नाम्ना[१] ऽसाधारणेन देवदत्तोऽहमभिवादय इति । एवं राजन्यवैश्यौ च ॥ २० ॥  
 
-[^३]:
+[३]:
 
     'न नाम्ना' इति पृथक् सूत्रं कृतं क. पु  
 
-[^१]:
+[१]:
 
     असाधारणेन 'देवदत्तोऽहमभिवादये' इति क पुस्तके नास्ति।
 </details>
@@ -755,9 +787,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/24_mAtaramAchAryadAra~n_chetyeke.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/24_mAtaramAchAryadAra~n_chetyeke.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 मातरमाचार्यदारं चेत्येके २४
 </details>
@@ -769,9 +801,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-24. Some (declare, that he shall salute in this manner even) his mother and the wife of his teacher. [^16] 
+24. Some (declare, that he shall salute in this manner even) his mother and the wife of his teacher. [16] 
 
-[^16]:  Āpastamba, of course, holds the contrary opinion. Manu II, 216.
+
+[16]:  Āpastamba, of course, holds the contrary opinion. Manu II, 216.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -786,9 +819,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/25_dashavarShashcha_brAhmaNaH_shatavarShashcha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/25_dashavarShashcha_brAhmaNaH_shatavarShashcha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दशवर्षश्च ब्राह्मणः शतवर्षश्च क्षत्रियः । पितापुत्रौ स्म तौ विद्धि तयोस्तु ब्राह्मणः पिता २५
 </details>
@@ -800,9 +833,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-25. Know that a Brāhmaṇa of ten years and a Kṣatriya of a hundred years stand to each other in the relation of father and son. But between those two the Brāhmaṇa is the father. [^17] 
+25. Know that a Brāhmaṇa of ten years and a Kṣatriya of a hundred years stand to each other in the relation of father and son. But between those two the Brāhmaṇa is the father. [17] 
 
-[^17]:  This verse, which is found with slight variations in most Smṛtis contains, according to Haradatta, an instruction given by a teacher to his pupil. Manu II, 135.
+
+[17]:  This verse, which is found with slight variations in most Smṛtis contains, according to Haradatta, an instruction given by a teacher to his pupil. Manu II, 135.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -814,17 +848,17 @@ title = "१४ अभिवादनादि"
 वयोविशेषणाभिवादनं हीनवर्णे नास्तीत्याह—  
 
 **टीका**  
-शिष्य प्रत्याचार्यस्याऽयमुपदेशः । स्मशब्दः श्लोकपूरणो निपातः । ब्राह्मणः क्षत्रिय इत्युपलक्षणमुत्तमाधमवर्णानाम् । विद्धि जानीहि । [^२]शिष्टं स्पष्टम् ॥२२॥  
+शिष्य प्रत्याचार्यस्याऽयमुपदेशः । स्मशब्दः श्लोकपूरणो निपातः । ब्राह्मणः क्षत्रिय इत्युपलक्षणमुत्तमाधमवर्णानाम् । विद्धि जानीहि । [२]शिष्टं स्पष्टम् ॥२२॥  
 
-[^२]: स्पष्टमन्य'दिति क, ख. च. पु.
+[२]: स्पष्टमन्य'दिति क, ख. च. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/26_kushalamavaravayasaM_vayasyaM_vA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/26_kushalamavaravayasaM_vayasyaM_vA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 कुशलमवरवयसं वयस्यं वा पृच्छेत् २६
 </details>
@@ -836,9 +870,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-26. A younger person or one of equal age he shall ask, about his well-being (employing the word kuśala). [^18] 
+26. A younger person or one of equal age he shall ask, about his well-being (employing the word kuśala). [18] 
 
-[^18]:  Of course. in case the person addressed is a Brahman. Manu II, 127. Kullūka quotes under this verse the above and the following Sūtras. But his quotation has only a faint resemblance to our text.
+
+[18]:  Of course. in case the person addressed is a Brahman. Manu II, 127. Kullūka quotes under this verse the above and the following Sūtras. But his quotation has only a faint resemblance to our text.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -847,17 +882,17 @@ title = "१४ अभिवादनादि"
 कुशलमवरवयसं वयस्यं वा पृच्छेत् ॥ २३ ॥  
 
 **टीका**  
-ब्राह्मणविषयमिदम् । [^३]क्षत्रियादिषु विशेषस्य वक्ष्यमाणत्वात् । वयसा तुल्यो वयस्यः । अवरवयस वयस्य वा ब्राह्मणं पथ्यादिषु सङ्गतं कुशलं पृच्छेत्-'अपि कुशल'मिति ॥ २३ ॥  
+ब्राह्मणविषयमिदम् । [३]क्षत्रियादिषु विशेषस्य वक्ष्यमाणत्वात् । वयसा तुल्यो वयस्यः । अवरवयस वयस्य वा ब्राह्मणं पथ्यादिषु सङ्गतं कुशलं पृच्छेत्-'अपि कुशल'मिति ॥ २३ ॥  
 
-[^३]: इतरेषु इति क. पु.
+[३]: इतरेषु इति क. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/27_anAmaya~N_xatriyam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/27_anAmaya~N_xatriyam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अनामयं क्षत्रियम् २७
 </details>
@@ -884,9 +919,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/28_anaShTaM_vaishyam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/28_anaShTaM_vaishyam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अनष्टं वैश्यम् २८
 </details>
@@ -898,9 +933,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-28. A Vaiśya if he has lost anything (employing the word anaṣṭa). [^19] 
+28. A Vaiśya if he has lost anything (employing the word anaṣṭa). [19] 
 
-[^19]:  That is to say in these terms I hope you have not lost any cattle or other property!'--Haradatta.
+
+[19]:  That is to say in these terms I hope you have not lost any cattle or other property!'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -915,9 +951,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/29_ArogyaM_shUdra_m.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/29_ArogyaM_shUdra_m.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आरोग्यं शूद्र म् २९
 </details>
@@ -944,9 +980,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/30_nAsambhAShya_shrotriyaM_vyativrajet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/30_nAsambhAShya_shrotriyaM_vyativrajet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नासंभाष्य श्रोत्रियं व्यतिव्रजेत् ३०
 </details>
@@ -973,9 +1009,9 @@ title = "१४ अभिवादनादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/31_araNye_cha_striyam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/14/31_araNye_cha_striyam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अरण्ये च स्त्रियम् ३१
 </details>
@@ -987,9 +1023,10 @@ title = "१४ अभिवादनादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-31. Nor an (unprotected) woman in a forest (or any other lonely place). [^20] 
+31. Nor an (unprotected) woman in a forest (or any other lonely place). [20] 
 
-[^20]:  He shall address a woman in order to re-assure her, and do it in these terms: 'Mother, or sister, what can I do for you? Don't be afraid!' &c.--Haradatta.
+
+[20]:  He shall address a woman in order to re-assure her, and do it in these terms: 'Mother, or sister, what can I do for you? Don't be afraid!' &c.--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -998,11 +1035,12 @@ title = "१४ अभिवादनादि"
 अरण्ये च स्त्रियम् ॥ २८ ॥  
 
 **टीका**  
-अरण्यग्रहणं [^१]सभयस्य देशस्योपलक्षणम् । तत्र स्त्रियमेकाकिनीं दृष्ट्वा असम्भाष्य न व्यतिव्रजेत् । सम्भाषणं च मातृवद्भगिनीवच्च-'भगिनि किं ते करवाणि न भेतव्यम्' इति ॥ २८ ॥  
+अरण्यग्रहणं [१]सभयस्य देशस्योपलक्षणम् । तत्र स्त्रियमेकाकिनीं दृष्ट्वा असम्भाष्य न व्यतिव्रजेत् । सम्भाषणं च मातृवद्भगिनीवच्च-'भगिनि किं ते करवाणि न भेतव्यम्' इति ॥ २८ ॥  
 
-[^१]:
+[१]:
 
     सहायरहितस्य इति पाठान्तरम् । इति ख पुस्तकटिप्पण्याम् ।
+
 
 इत्यापस्तम्बधर्मसूत्रवृत्तौ चतुर्दशी कण्डिका ॥  
 

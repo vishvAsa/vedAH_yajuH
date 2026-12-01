@@ -2,9 +2,9 @@
 title = "०५ गृहस्थः"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/01_sarvavidyAnAm_apy_upaniShadAm.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/01_sarvavidyAnAm_apy_upaniShadAm.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सर्व-विद्यानाम् अप्य् उपनिषदाम् उपाकृत्या ऽनध्ययनं तद्-अहः १
 </details>
@@ -16,9 +16,10 @@ title = "०५ गृहस्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-1. On the day on which, beginning the study of the whole sacred science, the Upaniṣads (and the rest, he performs the Upākarma in the morning) he shall not study (at night). [^1] 
+1. On the day on which, beginning the study of the whole sacred science, the Upaniṣads (and the rest, he performs the Upākarma in the morning) he shall not study (at night). [1] 
 
-[^1]:  5. This rule refers to the Upākarma, to be performed yearly by householders. In our days, too, the custom is observed, and the whole Brahminical community change on this occasion their Jenvīs or sacrificial cords in the month of Srāvaṇa. The adherents of the various Śākhās of the Vedas, however, perform the ceremony on different days. According to Haradatta, the Upaniṣads are named, in order to show that they are of the highest importance. See also Śatapatha-brāhmaṇa X, 3, 5, 12.
+
+[1]:  5. This rule refers to the Upākarma, to be performed yearly by householders. In our days, too, the custom is observed, and the whole Brahminical community change on this occasion their Jenvīs or sacrificial cords in the month of Srāvaṇa. The adherents of the various Śākhās of the Vedas, however, perform the ceremony on different days. According to Haradatta, the Upaniṣads are named, in order to show that they are of the highest importance. See also Śatapatha-brāhmaṇa X, 3, 5, 12.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -27,15 +28,19 @@ title = "०५ गृहस्थः"
 सर्वविद्यानामप्युपनिषदामुपाकृत्याऽनध्ययनं तदहः ॥१॥  
 
 **टीका**  
-कर्मणि षष्ठी । सर्वविद्या अङ्गविद्या अप्युपनिषद उपाकृत्याध्येतुमारभ्य वदहरनध्ययनं तस्मिन्नहन्यध्ययनं न कर्तव्यम् । उपनिषद्ग्रहणं प्राधान्यख्यापनार्थम । ब्राह्मणा आयाता, वसिष्ठोऽध्यायात इतिवत् ॥१॥
+कर्मणि षष्ठी ।  
+सर्वविद्या अङ्गविद्या अप्य् उपनिषद उपाकृत्याध्येतुम् आरभ्य  
+तद्-अहर् अनध्ययनं तस्मिन्न् अहन्य् अध्ययनं न कर्तव्यम् ।  
+उपनिषद्-ग्रहणं प्राधान्य-ख्यापनार्थम ।  
+ब्राह्मणा आयाता, वसिष्ठोऽप्यायात इतिवत् ॥१॥
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/02_adhItya_chAvikramaNaM_sadyaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/02_adhItya_chAvikramaNaM_sadyaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अधीत्य चाविक्रमणं सद्यः २
 </details>
@@ -47,9 +52,10 @@ title = "०५ गृहस्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-2. And he shall not leave his teacher at once after having studied (the Veda and having returned home) [^2] 
+2. And he shall not leave his teacher at once after having studied (the Veda and having returned home) [2] 
 
-[^2]:  Others consider that this Sūtra refers to the annual Upākarma of the householder. In that case the translation would be, 'And after having performed the Upākarma,' &c. Probably Āpastamba means to give a general rule, applicable both to householders and to students who have returned home.
+
+[2]:  Others consider that this Sūtra refers to the annual Upākarma of the householder. In that case the translation would be, 'And after having performed the Upākarma,' &c. Probably Āpastamba means to give a general rule, applicable both to householders and to students who have returned home.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -58,20 +64,20 @@ title = "०५ गृहस्थः"
 अधीत्य चाऽविप्रक्रमणं सद्यः ॥२॥  
 
 **टीका**  
-अधीत्य[^२] 'वेदमधीत्य स्नास्य'न्नित्यवसरे आचार्यसकाशात् सद्यो विप्रक्रमणं न कर्तव्यं नाऽपगन्तव्यम् । प्रायेण मकारात्परमिकारमधीयते ।
-तत्राप्येष एवार्थः । इकारस्तु छान्दसोऽपपाठो वा[^३] ॥२॥  
+अधीत्य[२] 'वेदमधीत्य स्नास्य'न्नित्यवसरे आचार्यसकाशात् सद्यो विप्रक्रमणं न कर्तव्यं नाऽपगन्तव्यम् । प्रायेण मकारात्परमिकारमधीयते ।
+तत्राप्येष एवार्थः । इकारस्तु छान्दसोऽपपाठो वा[३] ॥२॥  
 
-[^२]: आप०गृ० १२. १.  
+[२]: आप०गृ० १२. १.  
 
-[^३]: एतदनन्तरं 'उपाकरणात् परमित्यन्ये' इति क. पुस्तकेऽधिकः पाठः ।
+[३]: एतदनन्तरं 'उपाकरणात् परमित्यन्ये' इति क. पुस्तकेऽधिकः पाठः ।
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/03_yadi_tvareta_guroH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/03_yadi_tvareta_guroH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यदि त्वरेत - गुरोः समीक्षायां स्वाध्यायम् अधीत्य कामं गच्छेत् । एवम् उभयोः शिवं भवति ३
 </details>
@@ -98,9 +104,9 @@ title = "०५ गृहस्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/04_samAvRtta~n_chedAchAryo-bhyAgachChettamabhimukho.abhyAgamya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/04_samAvRtta~n_chedAchAryo-bhyAgachChettamabhimukho.abhyAgamya.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 समावृत्तं चेदाचार्योऽभ्यागच्छेत्तमभिमुखो ऽभ्यागम्य तस्योपसंगृह्य न बीभत्समान उदकमुपस्पृशेत्पुरस्कृत्योपस्थाप्य यथोपदेशं पूजयेत् ४
 </details>
@@ -112,9 +118,10 @@ title = "०५ गृहस्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-4. If the (former) teacher visits him after he has returned home, he shall go out to meet him, embrace his (feet), and he shall not wash himself (after that act), showing disgust. He then shall let him pass first into the house, fetch (the materials necessary for a hospitable reception), and honour him according to the rule. [^3] 
+4. If the (former) teacher visits him after he has returned home, he shall go out to meet him, embrace his (feet), and he shall not wash himself (after that act), showing disgust. He then shall let him pass first into the house, fetch (the materials necessary for a hospitable reception), and honour him according to the rule. [3] 
 
-[^3]:  'Though he may suspect that the teacher had been defiled by the touch of a Cāṇḍāla or the like, still he shall not show disgust nor wash himself.'--Haradatta. Regarding the rule of receiving guests, see below, II, 4, 8, 6 seq.
+
+[3]:  'Though he may suspect that the teacher had been defiled by the touch of a Cāṇḍāla or the like, still he shall not show disgust nor wash himself.'--Haradatta. Regarding the rule of receiving guests, see below, II, 4, 8, 6 seq.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -129,9 +136,9 @@ title = "०५ गृहस्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/05_Asane_shayane_bhaxye.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/05_Asane_shayane_bhaxye.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आसने शयने भक्ष्ये भोज्ये वाससि वा संनिहिते निहीनतरवृत्तिः स्यात् ५
 </details>
@@ -161,9 +168,9 @@ title = "०५ गृहस्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/06_tiShThansavyena_pANinAnugRhyAchAryamAchamayet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/06_tiShThansavyena_pANinAnugRhyAchAryamAchamayet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तिष्ठन्सव्येन पाणिनानुगृह्याचार्यमाचमयेत् ६
 </details>
@@ -175,30 +182,31 @@ title = "०५ गृहस्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-6. Standing (with his body bent), he shall place his left hand (under the water-vessel, and bending with his other hand its mouth downwards), he shall offer to his teacher water for sipping. [^4] 
+6. Standing (with his body bent), he shall place his left hand (under the water-vessel, and bending with his other hand its mouth downwards), he shall offer to his teacher water for sipping. [4] 
 
-[^4]:  According to Haradatta, the repetition of the word ācāryam, 'the teacher,' in this Sūtra, indicates that the rule holds good not only when the teacher comes as a guest to his former pupil, but on every occasion when he receives water for sipping.
+
+[4]:  According to Haradatta, the repetition of the word ācāryam, 'the teacher,' in this Sūtra, indicates that the rule holds good not only when the teacher comes as a guest to his former pupil, but on every occasion when he receives water for sipping.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-तिष्ठन् सव्येन पाणिनाऽनुगृह्याऽऽचार्य[^१]माचमयेत् ॥६॥  
+तिष्ठन् सव्येन पाणिनाऽनुगृह्याऽऽचार्य[१]माचमयेत् ॥६॥  
 
 **टीका**  
-तिष्ठन्निति प्रह्व उच्यते, स्थानयोगात् । न हि साक्षात्तिष्ठन्नाचमयितुं प्रभवति । सव्येन पाणिना करकादिकमनुगृह्याऽधस्ताद्गृहीत्वा इतरेण द्वारमवमृश्येत्यर्थसिद्धत्वादनुक्तम् । एवं कृत्वाऽऽचार्यमाचमयेत् स्वयमेव शिष्यः। एवं हि स[^२] सम्मतो भवति । आचार्ये प्रकृते पुनराचार्य ग्रहणमातिथ्यादन्यत्राप्याचार्यमाचमयन्नेवमेवाऽऽचमयेदिति ॥ ६॥  
+तिष्ठन्निति प्रह्व उच्यते, स्थानयोगात् । न हि साक्षात्तिष्ठन्नाचमयितुं प्रभवति । सव्येन पाणिना करकादिकमनुगृह्याऽधस्ताद्गृहीत्वा इतरेण द्वारमवमृश्येत्यर्थसिद्धत्वादनुक्तम् । एवं कृत्वाऽऽचार्यमाचमयेत् स्वयमेव शिष्यः। एवं हि स[२] सम्मतो भवति । आचार्ये प्रकृते पुनराचार्य ग्रहणमातिथ्यादन्यत्राप्याचार्यमाचमयन्नेवमेवाऽऽचमयेदिति ॥ ६॥  
 
-[^१]: आचामयेत् इति क. पु.  
+[१]: आचामयेत् इति क. पु.  
 
-[^२]: धर्मयुत इति, घ. पु. धर्मतो भवति. इति, ड. पु.
+[२]: धर्मयुत इति, घ. पु. धर्मतो भवति. इति, ड. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/07_anyaM_vA_samudetam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/07_anyaM_vA_samudetam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अन्यं वा समुदेतम् ७
 </details>
@@ -210,9 +218,10 @@ title = "०५ गृहस्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-7. And (he shall offer water for sipping in this manner) to other guests also who possess all (good qualities) together. [^5] 
+7. And (he shall offer water for sipping in this manner) to other guests also who possess all (good qualities) together. [5] 
 
-[^5]:  'He is called samudeta, "possessed of all (good qualities) together," who is endowed with (good) birth, disposition, behaviour, (great) learning, and a (venerable) age.'--Haradatta.
+
+[5]:  'He is called samudeta, "possessed of all (good qualities) together," who is endowed with (good) birth, disposition, behaviour, (great) learning, and a (venerable) age.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -227,9 +236,9 @@ title = "०५ गृहस्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/08_sthAnAsanachankramaNasmiteShvanuchikIrShan.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/08_sthAnAsanachankramaNasmiteShvanuchikIrShan.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 स्थानासनचङ्क्रमणस्मितेष्वनुचिकीर्षन् ८
 </details>
@@ -241,9 +250,10 @@ title = "०५ गृहस्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-8. He shall imitate (his teacher) in rising, sitting, walking, about, and smiling. [^6] 
+8. He shall imitate (his teacher) in rising, sitting, walking, about, and smiling. [6] 
 
-[^6]:  The word syāt is to be understood from Sūtra 5.
+
+[6]:  The word syāt is to be understood from Sūtra 5.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -258,9 +268,9 @@ title = "०५ गृहस्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/09_sannihite_mUtrApurIShavAtakarmochchairbhAShAhAsaShThevanadantaskavananiHshRnkhaNabhruxepaNatAlananiShThyAnIti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/09_sannihite_mUtrApurIShavAtakarmochchairbhAShAhAsaShThevanadantaskavananiHshRnkhaNabhruxepaNatAlananiShThyAnIti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 संनिहिते मूत्रापुरीषवातकर्मोच्चैर्भाषाहासष्ठेवनदन्तस्कवननिःशृङ्खणभ्रुक्षेपणतालननिष्ठ्यानीति ९
 </details>
@@ -278,20 +288,20 @@ title = "०५ गृहस्थः"
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-सन्निहिते मूत्रपुरीषवातकर्मोच्चैर्भाषाहास[^३]ष्ठीवनदन्तस्कवननिःशृङ्खणभ्रुक्षेपणतालननिष्ठयानीति ॥ ९ ॥  
+सन्निहिते मूत्रपुरीषवातकर्मोच्चैर्भाषाहास[३]ष्ठीवनदन्तस्कवननिःशृङ्खणभ्रुक्षेपणतालननिष्ठयानीति ॥ ९ ॥  
 
 **टीका**  
 वातकर्म अपानवायोरुत्सर्गः । उच्चैर्भाषा महता स्वनेन सम्भाषणं केनाऽपि । ह्रासो हसनम् । ष्ठीवनं श्लेष्मादिनिरसनम् । दन्तस्खलनं दन्तमलापकर्षणम् । परस्परघट्टनमित्यन्ये । निःशृङ्खणं नालिकामलनिस्सारणम् । भ्रुक्षेपणं भ्रूविक्षेपः । छान्दसो ह्रस्वः । तालनं हस्तयोरास्फालनम् । निष्ठ्यमङ्गुलिस्फोटनम् । इतिशब्दादन्यदपि स्वैरासनादिकम् । वर्जयेदित्यपेक्ष्यते । एतानि मूत्रकर्मादीन्याचार्यस्य सन्निधौ न कुर्यादिति ॥९॥  
 
-[^३]: ष्ठेवन इति. क. पु.
+[३]: ष्ठेवन इति. क. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/10_dAre_prajAyA~n_chopasparshanabhAShA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/10_dAre_prajAyA~n_chopasparshanabhAShA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दारे प्रजायां चोपस्पर्शनभाषा विस्रम्भपूर्वाः परिवर्जयेत् १०
 </details>
@@ -312,17 +322,17 @@ title = "०५ गृहस्थः"
 दारे प्रजायां चोपस्पर्शनभाषा विस्रम्भपूर्वाः परिवर्जयेत् ॥ १० ॥  
 
 **टीका**  
-उपस्पर्शनमालिङ्गनाघ्राणादि । भाषाः सम्भाषाश्चाटुप्रभृतयः । एता अध्याचार्ये सन्निहिते[^१] दारप्रजाविषये विस्रब्धं न कुर्यात् । ज्वरादिपरीक्षायां न दोषः ॥ १०॥  
+उपस्पर्शनमालिङ्गनाघ्राणादि । भाषाः सम्भाषाश्चाटुप्रभृतयः । एता अध्याचार्ये सन्निहिते[१] दारप्रजाविषये विस्रब्धं न कुर्यात् । ज्वरादिपरीक्षायां न दोषः ॥ १०॥  
 
-[^१]: 'दारे प्रजाविषयेऽपि' इति  क. छ पु.
+[१]: 'दारे प्रजाविषयेऽपि' इति  क. छ पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/11_vAkyena_vAkyasya_pratIghAtamAchAryasya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/11_vAkyena_vAkyasya_pratIghAtamAchAryasya.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 वाक्येन वाक्यस्य प्रतीघातमाचार्यस्य वर्जयेत् ११
 </details>
@@ -349,9 +359,9 @@ title = "०५ गृहस्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/12_shreyasA~n_cha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/12_shreyasA~n_cha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 श्रेयसां च १२
 </details>
@@ -378,9 +388,9 @@ title = "०५ गृहस्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/13_sarvabhUtaparIvAdAkroshAMshcha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/13_sarvabhUtaparIvAdAkroshAMshcha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सर्वभूतपरीवादाक्रोशांश्च १३
 </details>
@@ -392,9 +402,10 @@ title = "०५ गृहस्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-13. (He shall not) blame or revile any creature. [^7] 
+13. (He shall not) blame or revile any creature. [7] 
 
-[^7]:  Haradatta states that 'speaking evil' is forbidden here once more in order that it should be particularly avoided.
+
+[7]:  Haradatta states that 'speaking evil' is forbidden here once more in order that it should be particularly avoided.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -409,9 +420,9 @@ title = "०५ गृहस्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/14_vidyayA_cha_vidyAnAm.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/14_vidyayA_cha_vidyAnAm.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 विद्यया च विद्यानाम् १४
 </details>
@@ -423,9 +434,10 @@ title = "०५ गृहस्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-14. (He shall not revile one branch of) sacred learning by (invidiously comparing it with) another. [^8] 
+14. (He shall not revile one branch of) sacred learning by (invidiously comparing it with) another. [8] 
 
-[^8]:  'For example, he shall not say, "The Ṛj-veda is sweet to the ear, the other Vedas grate on the ear," or "the Taittirīya-veda is a Śākhā consisting of leavings," or "the Brāhmaṇa proclaimed by Yājñavalkya is of modern origin."'--Haradatta. The second sentence refers to the story that Yājñavalkya vomited the Black Yajur-veda, and his fellow-students, becoming partridges, picked it up. Regarding the third sentence, see Vārttika on Pāṇini IV, 3, 105, and Max Müller's History of Ancient Sanskrit Literature, P. 363.
+
+[8]:  'For example, he shall not say, "The Ṛj-veda is sweet to the ear, the other Vedas grate on the ear," or "the Taittirīya-veda is a Śākhā consisting of leavings," or "the Brāhmaṇa proclaimed by Yājñavalkya is of modern origin."'--Haradatta. The second sentence refers to the story that Yājñavalkya vomited the Black Yajur-veda, and his fellow-students, becoming partridges, picked it up. Regarding the third sentence, see Vārttika on Pāṇini IV, 3, 105, and Max Müller's History of Ancient Sanskrit Literature, P. 363.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -434,17 +446,17 @@ title = "०५ गृहस्थः"
 विद्यया च विद्यानाम् ॥ १३ ॥  
 
 **टीका**  
-विद्यया च विद्यानां परीवादाक्रोशान् वर्जयेत् । ऋग्वेद एव श्रोत्रसुखः, अन्ये श्रवणकटुका इति परीवादाः । तैत्तिरीयकमुच्छिष्टशाखा, [^२]याज्ञवल्क्यादीनि ब्राह्मणानीदानींतनानि इत्याद्याक्रोश ॥ १३ ॥  
+विद्यया च विद्यानां परीवादाक्रोशान् वर्जयेत् । ऋग्वेद एव श्रोत्रसुखः, अन्ये श्रवणकटुका इति परीवादाः । तैत्तिरीयकमुच्छिष्टशाखा, [२]याज्ञवल्क्यादीनि ब्राह्मणानीदानींतनानि इत्याद्याक्रोश ॥ १३ ॥  
 
-[^२]: याज्ञवल्क्यादि ब्राह्मणनीदानींतनम् इति, क. छ. पु.
+[२]: याज्ञवल्क्यादि ब्राह्मणनीदानींतनम् इति, क. छ. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/15_yayA_vidyayA_na.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/15_yayA_vidyayA_na.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यया विद्यया न विरोचेत पुनराचार्यमुपेत्य नियमेन साधयेत् १५
 </details>
@@ -465,17 +477,17 @@ title = "०५ गृहस्थः"
 यया विद्यया न विरोचेत् पुनराचार्यमुपेत्य नियमेन साधयेत् ॥ १४ ॥
 
 **टीका**  
-यया विद्ययाऽधीतया श्रुतया वा न विरोचेत न यशस्वी स्यात् , तामित्यर्थाद्गम्यते । तां विद्यां पुनस्साधयेत् । यथा सम्यक् सिद्धा भवति तथा कुर्यात् । कथम् ? आचार्य तमेवा[^१]न्यं वा उपेत्य उपसद्य । नियमेनाऽपूर्वाधिगमे विद्यार्थस्य यो नियम उक्तः तेन शुश्रूषादिना ॥१४॥  
+यया विद्ययाऽधीतया श्रुतया वा न विरोचेत न यशस्वी स्यात् , तामित्यर्थाद्गम्यते । तां विद्यां पुनस्साधयेत् । यथा सम्यक् सिद्धा भवति तथा कुर्यात् । कथम् ? आचार्य तमेवा[१]न्यं वा उपेत्य उपसद्य । नियमेनाऽपूर्वाधिगमे विद्यार्थस्य यो नियम उक्तः तेन शुश्रूषादिना ॥१४॥  
 
-[^१]: अन्य वा इति नास्ति च. पु.
+[१]: अन्य वा इति नास्ति च. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/16_upAkaraNAdotsarjanAdadhyApayiturniyamaH_lomasaMharaNam_mAMsaM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/16_upAkaraNAdotsarjanAdadhyApayiturniyamaH_lomasaMharaNam_mAMsaM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 उपाकरणादोत्सर्जनादध्यापयितुर्नियमः। लोमसंहरणं मांसं श्राद्धं मैथुनमिति च वर्जयेत् १६
 </details>
@@ -487,9 +499,10 @@ title = "०५ गृहस्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-16. The restrictions (to be kept) by the teacher from the beginning of the course of teaching to its end are, to avoid cutting the hair on the body, partaking of meat or of oblations to the Manes, and connection (with a woman). [^9] 
+16. The restrictions (to be kept) by the teacher from the beginning of the course of teaching to its end are, to avoid cutting the hair on the body, partaking of meat or of oblations to the Manes, and connection (with a woman). [9] 
 
-[^9]:  Weber, Ind. Stud. X, 42.
+
+[9]:  Weber, Ind. Stud. X, 42.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -501,17 +514,17 @@ title = "०५ गृहस्थः"
 अस्मिन्विषयेऽध्यापयितुर्नियमः —  
 
 **टीका**  
-लोमसहरणं लोमवापनम् । इदमनाहिताग्निविषयम् । आहिताग्नेस्तु "[^२]अप्यल्पशो लोमानि वापयत इति वाजसनेयकम्” इति ॥ १५ ॥  
+लोमसहरणं लोमवापनम् । इदमनाहिताग्निविषयम् । आहिताग्नेस्तु "[२]अप्यल्पशो लोमानि वापयत इति वाजसनेयकम्” इति ॥ १५ ॥  
 
-[^२]: आप०श्रौ० ४. १. ५.
+[२]: आप०श्रौ० ४. १. ५.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/17_Rtve_vA_jAyAm.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/17_Rtve_vA_jAyAm.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ऋत्वे वा जायाम् १७
 </details>
@@ -532,21 +545,21 @@ title = "०५ गृहस्थः"
 ऋत्वे वा जायाम् ॥ १६ ॥  
 
 **टीका**  
-ऋतुकाले वा जायामुपेयात् । स्त्रीणामृतुदिनानि षोडश । तत्रभवः काल ऋत्व्यः। [^३]भवे छन्दसीति यत्प्रत्यये[^४] 'ऋत्व्यवास्त्व्ये'ति सूत्रेण यणादेशो निपातितः । ऋत्व्य इति रूपसिद्धिः । अत्र यलोपश्छान्दसः। चातुर्मास्येषु प्रयुक्तम्-[^५] ऋत्वे वा जायाम्, नोपर्यास्ते' इति यथा ॥१६॥  
+ऋतुकाले वा जायामुपेयात् । स्त्रीणामृतुदिनानि षोडश । तत्रभवः काल ऋत्व्यः। [३]भवे छन्दसीति यत्प्रत्यये[४] 'ऋत्व्यवास्त्व्ये'ति सूत्रेण यणादेशो निपातितः । ऋत्व्य इति रूपसिद्धिः । अत्र यलोपश्छान्दसः। चातुर्मास्येषु प्रयुक्तम्-[५] ऋत्वे वा जायाम्, नोपर्यास्ते' इति यथा ॥१६॥  
 
-[^३]:पा०सू० ४. ४. ११.  
+[३]:पा०सू० ४. ४. ११.  
 
-[^४]: पा०सू० ६.१.१७५.  
+[४]: पा०सू० ६.१.१७५.  
 
-[^५]: आप० श्रौ० ८. ४.६, ७.
+[५]: आप० श्रौ० ८. ४.६, ७.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/18_yathAgamaM_shiShyebhyo_vidyAsampradAne.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/18_yathAgamaM_shiShyebhyo_vidyAsampradAne.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यथागमं शिष्येभ्यो विद्यासंप्रदाने नियमेषु च युक्तः स्यात् । एवं वर्तमानः पूर्वापरान्संबन्धानात्मानं च क्षेमे युनक्ति १८
 </details>
@@ -567,17 +580,17 @@ title = "०५ गृहस्थः"
 यथागमं शिष्येभ्यो विद्यासम्प्रदाने नियमेषु च युक्तः स्पादेवं वर्तमानः पूर्वापरान् सम्बन्धानात्मानं च क्षेमे युनक्ति ॥ १७ ॥  
 
 **टीका**  
-येन प्रकारेणाऽऽगमः पाठार्थयोः तथैव शिष्येभ्यो निर्मत्सरेण विद्या सम्प्रदेया। एवंभूते विद्यासम्प्रदाने युक्तो[^६]वहितः स्यात् । ये च गृहस्थस्य नियमोऽध्यापने ऽन्यत्र च, तेष्वपि युक्तः स्यात् । एवं युको वर्तमानः पूर्वान् पितृपितामहप्रपितामहान् । अपरांश्च पुत्रपौत्रनप्तॄन् । सम्बन्धान् । कर्मणि घञ् । सम्बन्धिनः पुरुषान् । आत्मानं च क्षेमे अभये स्थाने नाकस्य पृष्ठे । युनक्ति स्थापयति ॥ १७ ॥  
+येन प्रकारेणाऽऽगमः पाठार्थयोः तथैव शिष्येभ्यो निर्मत्सरेण विद्या सम्प्रदेया। एवंभूते विद्यासम्प्रदाने युक्तो[६]वहितः स्यात् । ये च गृहस्थस्य नियमोऽध्यापने ऽन्यत्र च, तेष्वपि युक्तः स्यात् । एवं युको वर्तमानः पूर्वान् पितृपितामहप्रपितामहान् । अपरांश्च पुत्रपौत्रनप्तॄन् । सम्बन्धान् । कर्मणि घञ् । सम्बन्धिनः पुरुषान् । आत्मानं च क्षेमे अभये स्थाने नाकस्य पृष्ठे । युनक्ति स्थापयति ॥ १७ ॥  
 
-[^६]: विहितः इति क. ड. पु.
+[६]: विहितः इति क. ड. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/19_manasA_vAchA_prANena.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/05/19_manasA_vAchA_prANena.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 मनसा वाचा प्राणेन चक्षुषा श्रोत्रेण त्वक्शिश्नोदरारम्भनणानास्रावान्परिवृञ्जानो ऽमृतत्वाय कल्पते १९
 </details>
@@ -598,11 +611,12 @@ title = "०५ गृहस्थः"
 मनसा वाचा प्राणेन चक्षुषा श्रोत्रेण त्वक्छिश्नोदरारम्भणानास्रावान् परीवृञ्जानोऽमृतत्वाय कल्पते ॥१८॥   
 
 **टीका**  
-यैः पुरुष आस्राव्यते बहिराकृष्यते । ते आस्रावाः शब्दादयो विषयाः। ते विशेष्यन्ते त्वक्छिश्नोदरारम्भणान् आरभ्यन्ते[^१] आलम्ब्यन्त इत्यारम्भणाः । तत्र त्वगालम्बना स्रकचन्दनादयः शिश्नालम्बनाः स्त्र्युपभोगादयः । उदरालम्बना [^२]भक्ष्यभोज्यादयः। उपलक्षणं त्वगादिग्रहणम् । एवंभूतानास्रावान् मनआदिभिः पञ्चभिरिन्द्रियैः परिवृञ्जानस्सर्वतो वर्जयन् अमृतत्वाय मोक्षाय कल्पते। तत्र वागिति रसनेन्द्रियमाह । प्राण इति घ्राणम् ॥ १८॥  
+यैः पुरुष आस्राव्यते बहिराकृष्यते । ते आस्रावाः शब्दादयो विषयाः। ते विशेष्यन्ते त्वक्छिश्नोदरारम्भणान् आरभ्यन्ते[१] आलम्ब्यन्त इत्यारम्भणाः । तत्र त्वगालम्बना स्रकचन्दनादयः शिश्नालम्बनाः स्त्र्युपभोगादयः । उदरालम्बना [२]भक्ष्यभोज्यादयः। उपलक्षणं त्वगादिग्रहणम् । एवंभूतानास्रावान् मनआदिभिः पञ्चभिरिन्द्रियैः परिवृञ्जानस्सर्वतो वर्जयन् अमृतत्वाय मोक्षाय कल्पते। तत्र वागिति रसनेन्द्रियमाह । प्राण इति घ्राणम् ॥ १८॥  
 
-[^१]: आलभ्यन्ते इति च. पु.
+[१]: आलभ्यन्ते इति च. पु.
 
-[^२]: अभक्ष्या अभोज्यादयः इति. क. च. पु.  
+[२]: अभक्ष्या अभोज्यादयः इति. क. च. पु.  
+
 
 इत्यापस्तम्बधर्मसूत्रवृत्तौ द्वितीयप्रश्ने पञ्चमी कण्डिका ॥५॥  
 

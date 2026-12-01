@@ -2,12 +2,12 @@
 title = "आनन्दवल्ली"
 +++
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/05_taittirIyopaniShat/23-42_vAruNy-upaniShat/23-32_Ananda-vallI_brahmavid_Apnoti">
-###### मङ्गलम्
+<div class="js_include" includetitle="false" newlevelforh1="1" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/05_taittirIyopaniShat/23-42_vAruNy-upaniShat/23-32_Ananda-vallI_brahmavid_Apnoti">
+## मङ्गलम्
 
-<div class="js_include" includetitle="true" newlevelforh1="6" unfilled url="../../../../../sarva-prastutiH/05_taittirIyopaniShat/23-42_vAruNy-upaniShat/23_sahanAvavatu">
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../../../../../sarva-prastutiH/05_taittirIyopaniShat/23-42_vAruNy-upaniShat/23_sahanAvavatu">
 
-<details open><summary><h2>२३ सहनाववतु …{Loading}…</h2></summary>
+<details open><summary><h3>२३ सहनाववतु …{Loading}…</h3></summary>
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सह᳓ नाव् अवतु ।
@@ -29,9 +29,9 @@ Harih Om. May (Brahman) protect us both together.[P282_2]
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- सह᳓ (*TS*-97, *RV*-59, *TB*-28, *SB-K*-159, *VS-K*-29)
-- नौ (अनुदात्तम्, पा॰ ८.१.१८, *TS*-9, *RV*-9, *SB-K*-32, *VS-K*-2)
-- अवतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-14, *RV*-14, *SB-K*-8, *VS-K*-1)
+- सह᳓ (*TS*-97, *RV*-59, *TB*-28, *SB-K*-159, *VS-K*-29, *KS*-38, *MS*-105)
+- नौ (अनुदात्तम्, पा॰ ८.१.१८, *TS*-9, *RV*-9, *SB-K*-32, *VS-K*-2, *KS*-5, *MS*-13)
+- अवतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-14, *RV*-14, *SB-K*-8, *VS-K*-1, *KS*-5, *MS*-13)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -59,8 +59,8 @@ May (He) nourish us both together.
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- सह᳓ (*TS*-97, *RV*-59, *TB*-28, *SB-K*-159, *VS-K*-29)
-- नौ (अनुदात्तम्, पा॰ ८.१.१८, *TS*-9, *RV*-9, *SB-K*-32, *VS-K*-2)
+- सह᳓ (*TS*-97, *RV*-59, *TB*-28, *SB-K*-159, *VS-K*-29, *KS*-38, *MS*-105)
+- नौ (अनुदात्तम्, पा॰ ८.१.१८, *TS*-9, *RV*-9, *SB-K*-32, *VS-K*-2, *KS*-5, *MS*-13)
 - भुनक्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -89,8 +89,8 @@ May we both show strength together.
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- सह᳓ (*TS*-97, *RV*-59, *TB*-28, *SB-K*-159, *VS-K*-29)
-- वीर्य᳙म् (*TS*-99, *RV*-25, *TB*-26, *TK*-1, *AV*-20, *SB-M*-2, *SB-K*-221, *VS-M*-9, *VS-K*-8)
+- सह᳓ (*TS*-97, *RV*-59, *TB*-28, *SB-K*-159, *VS-K*-29, *KS*-38, *MS*-105)
+- वीर्य᳙म् (*TS*-99, *RV*-25, *TB*-26, *TK*-1, *AV*-20, *SB-M*-2, *SB-K*-221, *VS-M*-9, *VS-K*-8, *KS*-12, *MS*-146)
 - करवावहै (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -121,12 +121,12 @@ May the learning of us both be brilliant. May we not hate each other.
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/7 व्यत्यस्त-स्वराः)</summary>
 
-- तेजस्वि᳓ (*TS*-0/12, *TB*-1/6, *SB-M*-0/1, *SB-K*-0/7)
-- नौ (अनुदात्तम्, पा॰ ८.१.१८, *TS*-9, *RV*-9, *SB-K*-32, *VS-K*-2)
+- तेजस्वि᳓ (*TS*-0/12, *TB*-1/6, *SB-M*-0/1, *SB-K*-0/7, *MS*-0/13)
+- नौ (अनुदात्तम्, पा॰ ८.१.१८, *TS*-9, *RV*-9, *SB-K*-32, *VS-K*-2, *KS*-5, *MS*-13)
 - अ᳓धीतम् (*TK*-2, ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, उणादिप्रत्ययस्वरः)
-- अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-65, *RV*-170, *SB-K*-62, *VS-K*-32)
-- मा᳓ (*TS*-205, *RV*-389, *TB*-66, *TK*-4, *SB-K*-183, *VS-K*-98)
-- वि → **वि᳓** (*TS*-379, *RV*-952, *TB*-35, *TK*-2, *SB-K*-637, *VS-K*-49)
+- अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-65, *RV*-170, *SB-K*-62, *VS-K*-32, *KS*-52, *MS*-111)
+- मा᳓ (*TS*-205, *RV*-389, *TB*-66, *TK*-4, *SB-K*-183, *VS-K*-98, *KS*-78, *MS*-238)
+- वि → **वि᳓** (*TS*-379, *RV*-952, *TB*-35, *TK*-2, *SB-K*-637, *VS-K*-49, *KS*-135, *MS*-527)
 - द्विषाव᳓है → **द्विषावहै** (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -155,8 +155,8 @@ Om. Peace, peace, peace.
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/4 व्यत्यस्त-स्वराः)</summary>
 
-- ओ᳓म् (*TK*-1, *SB-K*-28, *VS-K*-1)
-- शा᳓न्तिः (*TS*-6/43, *TB*-2/15, *AV*-13/16, *SB-M*-0/14, *SB-K*-20/45, *VS-M*-5/6, *VS-K*-4/7)
+- ओ᳓म् (*TK*-1, *SB-K*-28, *VS-K*-1, *MS*-2)
+- शा᳓न्तिः (*TS*-6/43, *TB*-2/15, *AV*-13/16, *SB-M*-0/14, *SB-K*-20/45, *VS-M*-5/6, *VS-K*-4/7, *KS*-2/8, *MS*-21/40)
 - शा᳓न्तिः → **शान्तिः** (द्विर्वचने परस्यानुदात्तत्वम्, पा॰ ८.१.३)
 - शा᳓न्तिः → **शान्तिः** (द्विर्वचने परस्यानुदात्तत्वम्, पा॰ ८.१.३)
 </details>
@@ -170,7 +170,7 @@ Om. Peace, peace, peace.
 
 </div>
 
-###### ब्रह्मविद् आप्नोति
+## ब्रह्मविद् आप्नोति
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -563,7 +563,7 @@ Real, Knowledge, Infinite is Brahman; he who knows (That) set down in the cave (
 </details>
 </details>
 
-###### अन्नरसमयः पुरुषः
+## अन्नरसमयः पुरुषः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -814,7 +814,7 @@ Thus, indeed, is his head; this, the right side; this, the tail; this, the left 
 </details>
 </details>
 
-###### अन्नमहिमा
+### अन्नमहिमा
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०९ तद् अप्य् (3/5 व्यत्यस्त-स्वराः)</summary>
 
@@ -1134,7 +1134,7 @@ It is eaten and it eats beings; thence it is called food.
 </details>
 </details>
 
-###### प्राणमयपुरुषः
+## प्राणमयपुरुषः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -1684,7 +1684,7 @@ Of that, of the former, this one, verily, is the self embodied.
 </details>
 </details>
 
-###### मनोमयः
+## मनोमयः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -2097,7 +2097,7 @@ Of that, of the former, this is the self embodied.
 </details>
 </details>
 
-###### विज्ञानमयः
+## विज्ञानमयः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -2583,7 +2583,7 @@ Of that, of the former, this is the self embodied.
 </details>
 </details>
 
-###### आनन्दमयः
+## आनन्दमयः
 
 <details open><summary>विश्वास-प्रस्तुतिः - ४६ तस्माद् वा (8/11 व्यत्यस्त-स्वराः)</summary>
 
@@ -2886,7 +2886,7 @@ Of that, of the former, this is the self embodied.
 </details>
 </details>
 
-###### अनुप्रश्नाः प्राप्तौ
+## अनुप्रश्नाः प्राप्तौ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -2992,8 +2992,8 @@ Or does anyone, who knows, obtain the yonder world after departure (from this wo
 </details>
 </details>
 
-###### विद्याऽपेक्षिता
-###### सृष्टिः
+## विद्याऽपेक्षिता
+### सृष्टिः
 
 <details open><summary>विश्वास-प्रस्तुतिः - ५२ सोऽकामयत बहु</summary>
 
@@ -3545,7 +3545,7 @@ therefore it is called the well-done (or self-done).
 </details>
 </details>
 
-###### रसानन्दौ
+### रसानन्दौ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -4015,7 +4015,7 @@ Through fear of Him the wind (vāyu) blows; through fear the sun (sūrya) rises;
 </details>
 </details>
 
-###### आनन्दमीमांसा
+### आनन्दमीमांसा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -4898,7 +4898,7 @@ Such hundred blisses of Prajāpati are one bliss of Brahman as well as of one we
 </details>
 </details>
 
-###### सूर्येऽनुसन्धानम्
+### सूर्येऽनुसन्धानम्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -4998,7 +4998,7 @@ He who is in the man and who is in the sun—he is one.
 </details>
 </details>
 
-###### फल-प्राप्तौ निर्णयः
+## फल-प्राप्तौ निर्णयः
 
 <details><summary>सर्वाष् टीकाः</summary>
 

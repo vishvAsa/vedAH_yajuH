@@ -4,9 +4,9 @@ title = "+०१-२२ सांहितोपनिषत् शिक्ष�
 
 ## प्रवेशः
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="01_shanno_mitraH_prArambhe">
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="01_shanno_mitraH_prArambhe">
 
-<details open><summary><h2>०१ शन्नो मित्रः प्रारम्भे …{Loading}…</h2></summary>
+<details open><summary><h3>०१ शन्नो मित्रः प्रारम्भे …{Loading}…</h3></summary>
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>त्रिभुवनः - विनियोगः</summary>
@@ -25,7 +25,7 @@ title = "+०१-२२ सांहितोपनिषत् शिक्ष�
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/05_taittirIyopaniShat/shanno_mitraH.md">
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/05_taittirIyopaniShat/shanno_mitraH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श᳓न् नो मित्र᳓श्, शव्ँ᳓ व᳓रुणः ।  
@@ -930,9 +930,9 @@ He who knows these great combinations thus explained, is conjoined with progeny,
 
 ## प्रकीर्णम्
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/05_taittirIyopaniShat/01-22_sAMhitopaniShat_shixA-vallI/07_yash_ChandasAm">
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/05_taittirIyopaniShat/01-22_sAMhitopaniShat_shixA-vallI/07_yash_ChandasAm">
 
-<details open><summary><h2>०७ यश् छन्दसाम् …{Loading}…</h2></summary>
+<details open><summary><h3>०७ यश् छन्दसाम् …{Loading}…</h3></summary>
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>भास्करोक्त-विनियोगः</summary>
@@ -1127,7 +1127,7 @@ You are the sheath of Brahman, veiled by intelligence. Protect that which I have
 कुर्वाणा᳓ ची᳓रम् आत्म᳓नः ।  
 वा᳓साँसि म᳓म गा᳓वश् च,,  
 अन्नपाने᳓ च सर्वदा᳓ ।  
-त᳓तो मे श्रि᳓यम् आ᳓वह,,  
+त᳓तो मे श्रि᳓यम् आ᳓वह,  
 लोमशां᳓ पशु᳓भिस् सह᳓  
 स्वा᳓हा ।
 
@@ -3151,9 +3151,9 @@ I am the mover of the tree (worldly illusion); (my) fame (is) like the mountain'
 </details>
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="18-21_veda-sAraH/">
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="18-21_veda-sAraH/">
 
-<details open><summary><h2>१८-२१ वेद-सारः …{Loading}…</h2></summary>
+<details open><summary><h3>१८-२१ वेद-सारः …{Loading}…</h3></summary>
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
@@ -4151,9 +4151,9 @@ Thus, indeed, (you) should worship. (4)
 
 </div>
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="22_shanno_mitraH_samApanam/">
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="22_shanno_mitraH_samApanam/">
 
-<details open><summary><h2>२२ शन्नो मित्रः समापनम् …{Loading}…</h2></summary>
+<details open><summary><h3>२२ शन्नो मित्रः समापनम् …{Loading}…</h3></summary>
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>त्रिभुवनः - अवतारिका</summary>
@@ -4167,7 +4167,7 @@ Thus, indeed, (you) should worship. (4)
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/05_taittirIyopaniShat/shanno_mitraH.md">
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/05_taittirIyopaniShat/shanno_mitraH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श᳓न् नो मित्र᳓श्, शव्ँ᳓ व᳓रुणः ।  
@@ -4246,10 +4246,10 @@ I declared you, indeed, the perceptible Brahman;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- त्वा᳓म् (*TS*-36/313, *RV*-179/1488, *TB*-2/46, *AV*-69/627, *SB-M*-3/116, *SB-K*-19/387, *VS-M*-6/95, *VS-K*-7/114)
-- एव᳓ (*TS*-3243, *RV*-173, *TB*-507, *TK*-18, *SB-K*-8573, *VS-K*-5)
-- प्रत्य᳓क्षम् (*TS*-10, *SB-M*-22, *SB-K*-65/74)
-- ब्र᳓ह्म (*TS*-70/157, *RV*-96/237, *TB*-32/72, *AV*-133/266, *SB-M*-138/203, *SB-K*-285/434, *VS-M*-22/37, *VS-K*-26/44)
+- त्वा᳓म् (*TS*-36/313, *RV*-179/1488, *TB*-2/46, *AV*-69/627, *SB-M*-3/116, *SB-K*-19/387, *VS-M*-6/95, *VS-K*-7/114, *KS*-14/165, *MS*-33/382)
+- एव᳓ (*TS*-3243, *RV*-173, *TB*-507, *TK*-18, *SB-K*-8573, *VS-K*-5, *KS*-434, *MS*-2376)
+- प्रत्य᳓क्षम् (*TS*-10, *SB-M*-22, *SB-K*-65/74, *KS*-3, *MS*-8)
+- ब्र᳓ह्म (*TS*-70/157, *RV*-96/237, *TB*-32/72, *AV*-133/266, *SB-M*-138/203, *SB-K*-285/434, *VS-M*-22/37, *VS-K*-26/44, *KS*-25/53, *MS*-115/230)
 - अवादिषम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -4278,7 +4278,7 @@ I declared (you) settled order,
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- ऋत᳓म् (*TS*-21/80, *RV*-78/361, *TB*-7/31, *AV*-48/106, *SB-M*-3/11, *SB-K*-16/74, *VS-M*-2/15, *VS-K*-5/19)
+- ऋत᳓म् (*TS*-21/80, *RV*-78/361, *TB*-7/31, *AV*-48/106, *SB-M*-3/11, *SB-K*-16/74, *VS-M*-2/15, *VS-K*-5/19, *KS*-3/25, *MS*-21/93)
 - अवादिषम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
@@ -4302,7 +4302,7 @@ I declared (you) truth.
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- सत्य᳓म् (*TS*-20/77, *RV*-52/133, *TB*-15/26, *TK*-14/28, *AV*-33/70, *SB-M*-30/51, *SB-K*-129/184, *VS-M*-4/17, *VS-K*-3/18)
+- सत्य᳓म् (*TS*-20/77, *RV*-52/133, *TB*-15/26, *TK*-14/28, *AV*-33/70, *SB-M*-30/51, *SB-K*-129/184, *VS-M*-4/17, *VS-K*-3/18, *KS*-13/24, *MS*-64/103)
 - अवादिषम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
@@ -4326,9 +4326,9 @@ That protected me,
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-135/1327, *TK*-6/135, *AV*-391/3163, *SB-M*-47/2303, *SB-K*-6056/20018, *VS-M*-1/268, *VS-K*-2/395)
-- मा᳓म् (*TS*-31/565, *RV*-50/1306, *TB*-8/114, *AV*-47/1248, *SB-M*-9/174, *SB-K*-47/728, *VS-M*-4/127, *VS-K*-6/178)
-- आवीत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-2, *VS-K*-1)
+- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-135/1327, *TK*-6/135, *AV*-391/3163, *SB-M*-47/2303, *SB-K*-6056/20018, *VS-M*-1/268, *VS-K*-2/395, *KS*-156/1225, *MS*-1125/5550)
+- मा᳓म् (*TS*-31/565, *RV*-50/1306, *TB*-8/114, *AV*-47/1248, *SB-M*-9/174, *SB-K*-47/728, *VS-M*-4/127, *VS-K*-6/178, *KS*-12/242, *MS*-37/641)
+- आवीत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-2, *VS-K*-1, *KS*-2, *MS*-2)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -4356,9 +4356,9 @@ That protected the speaker;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-135/1327, *TK*-6/135, *AV*-391/3163, *SB-M*-47/2303, *SB-K*-6056/20018, *VS-M*-1/268, *VS-K*-2/395)
+- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-135/1327, *TK*-6/135, *AV*-391/3163, *SB-M*-47/2303, *SB-K*-6056/20018, *VS-M*-1/268, *VS-K*-2/395, *KS*-156/1225, *MS*-1125/5550)
 - वक्ता᳓रम् (*RV*-0/4, *AV*-0/2, *SB-K*-0/1, प्रातिपदिकम् वक्तृ᳓ (*MW*))
-- आवीत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-2, *VS-K*-1)
+- आवीत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-2, *VS-K*-1, *KS*-2, *MS*-2)
 </details>
 </details>
 
@@ -4382,7 +4382,7 @@ That protected me,
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
 - आ᳓वीत् (आडजादीनाम् पा॰ ६.४.७२, उदात्तश्च पा॰ ६.४.७१; पादादौ पा॰ ८.१.१८)
-- मा᳓म् (*TS*-31/565, *RV*-50/1306, *TB*-8/114, *AV*-47/1248, *SB-M*-9/174, *SB-K*-47/728, *VS-M*-4/127, *VS-K*-6/178)
+- मा᳓म् (*TS*-31/565, *RV*-50/1306, *TB*-8/114, *AV*-47/1248, *SB-M*-9/174, *SB-K*-47/728, *VS-M*-4/127, *VS-K*-6/178, *KS*-12/242, *MS*-37/641)
 </details>
 </details>
 
@@ -4437,8 +4437,8 @@ Om. Peace, peace, peace.
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/4 व्यत्यस्त-स्वराः)</summary>
 
-- ओ᳓म् (*TK*-1, *SB-K*-28, *VS-K*-1)
-- शा᳓न्तिः (*TS*-6/43, *TB*-2/15, *AV*-13/16, *SB-M*-0/14, *SB-K*-20/45, *VS-M*-5/6, *VS-K*-4/7)
+- ओ᳓म् (*TK*-1, *SB-K*-28, *VS-K*-1, *MS*-2)
+- शा᳓न्तिः (*TS*-6/43, *TB*-2/15, *AV*-13/16, *SB-M*-0/14, *SB-K*-20/45, *VS-M*-5/6, *VS-K*-4/7, *KS*-2/8, *MS*-21/40)
 - शा᳓न्तिः → **शान्तिः** (द्विर्वचने परस्यानुदात्तत्वम्, पा॰ ८.१.३)
 - शा᳓न्तिः → **शान्तिः** (द्विर्वचने परस्यानुदात्तत्वम्, पा॰ ८.१.३)
 </details>

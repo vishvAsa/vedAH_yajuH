@@ -73,12 +73,12 @@ script: grantha
 
 >  शान्त्यर्थं चेद्दिवा कुर्याद्रात्रौ चेत् कर्मशुद्धये॥
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="../upAngam/kumbha-kAryam/">
-<details open><summary><h5>कुम्भ-कार्यम् ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="../upAngam/kumbha-kAryam/">
+<details open><summary><h2>कुम्भ-कार्यम् ...{Loading}...</h2></summary>
 
 शुचौ समे देशे गोमयेन गोचर्ममात्रं चतुरश्रं स्थण्डिलमुपलिप्य, सैकतवद्द्रोणपरिमित-व्रीहिभिः स्थण्डिलं कृत्वा, तदुपरि तण्डुलराशिं निक्षिप्य,
 
-###### उल्लेखनम्
+### उल्लेखनम्
 
 तस्मिन् प्रादेशमात्रं चतुरश्रं दर्भैस्त्रिः प्राचीनमुल्लेखेत्।
 
@@ -97,8 +97,8 @@ script: grantha
 हि᳓रण्यपक्षं व᳓रुणस्य दूतं᳓ यम᳓स्य यो᳓नौ शकुनं᳓ भुरण्यु᳓म् ॥)
 
 (उत्तरतः)  
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/031/04_A_pyAyasva.md">
-<details open><summary><h4>०४ आ प्यायस्व ...{Loading}...</h4></summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/031/04_A_pyAyasva.md">
+<details open><summary><h5>०४ आ प्यायस्व ...{Loading}...</h5></summary>
 
 **आ᳓ प्यायस्व स᳓मेतु** ते  
 विश्व᳓तः सोम वृ᳓ष्ण्यम् ।  
@@ -129,11 +129,11 @@ script: grantha
 
 दर्भान्निरस्य, अप उपस्पृश्य 
   
-###### कुम्भस्थापनम्
+### कुम्भस्थापनम्
 
 दूर्वाक्षतफलैरवकीर्य, गन्धोदकेनाभ्युक्ष्य, पुष्पैरवकीर्य, प्रागग्रान् दर्भान् संस्तीर्य, तन्तुवेष्टितं सुधूपितं कुम्भमद्भिः प्रोक्ष्य, ब्र᳓ह्म जज्ञा᳓नम् इत्यृचा स्थण्डिले कुम्भं निधाय, तस्मिन् गायत्र्या तिरःपवित्रमुदगग्रं निधाय, व्याहृतीभिः शुद्धोदकैः पूरयित्वा,
 
-###### अभिमन्त्रणम्
+### अभिमन्त्रणम्
 
 आ᳓पो वा᳓ इदँ᳓ स᳓र्वं वि᳓श्वा भूता᳓न्य् आ᳓पः प्राणा᳓ वा᳓ आ᳓पः पश᳓व आ᳓पो ऽन्न᳓म् आ᳓पो ऽमृ᳓तम् आ᳓पः सम्रा᳓ड् आ᳓पो विरा᳓ड् आ᳓पः
 स्वरा᳓ड् आ᳓पश् छ᳓न्दाँस्य् आ᳓पो ज्यो᳓तीँष्य् आ᳓पो य᳓जूँष्य् आ᳓पस् सत्य᳓म् आ᳓पस् स᳓र्वा देव᳓ता आ᳓पो भू᳓र् भु᳓वस् सु᳓वर् आ᳓प ओ᳓म् ॥

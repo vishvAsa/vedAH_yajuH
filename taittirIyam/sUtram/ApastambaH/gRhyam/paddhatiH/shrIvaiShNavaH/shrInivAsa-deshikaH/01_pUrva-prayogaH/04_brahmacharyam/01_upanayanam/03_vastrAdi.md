@@ -182,7 +182,7 @@ title = "०३ वस्त्रादि"
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/09_iyan_duruktAtparibAdhamAnA.md">
 <details open><summary><h2>०९ इयन् दुरुक्तात्परिबाधमाना ...{Loading}...</h2></summary>
 
-इयं᳓ [[दु᳓रुक्तात्|दुरुक्ता᳓त्]] **परिबा᳓धमाना**  
+इयं᳓ दुरुक्ता᳓त् **परिबा᳓धमाना**  
 श᳓र्म व᳓रूथं+++(=वरणीयं)+++ **पुनती᳓** न **आ᳓गात्** ।  
 प्राणापाना᳓भ्यां ब᳓लम् **आभ᳓रन्ती**  
 प्रिया᳓ देवा᳓नाँ सुभ᳓गा मे᳓खलेय᳓म् ।  
@@ -225,10 +225,10 @@ title = "०३ वस्त्रादि"
 ## अजिनम्
 (सू - अजिनम् उत्तरमुत्तरया) 
 
-<div class="js_include bg-light-yellow" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/11_mitrasya_chaxurdharuNam.md">
-<details open><summary><h2>११ मित्रस्य चक्षुर्धरुणम् ...{Loading}...</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/11_mitrasya_chaxurdharuNam.md">
+<details open><summary><h3>११ मित्रस्य चक्षुर्धरुणम् ...{Loading}...</h3></summary>
 
-मित्र᳓स्य च᳓क्षुर्, [[ध᳓रुणं|धरु᳓णं]] ब᳓लीयस्  
+मित्र᳓स्य च᳓क्षुर्, धरु᳓णं ब᳓लीयस्  
 ते᳓जो यशस्वि᳓ स्थ᳓विरँ स᳓मिद्धम् ।  
 अनाहनस्यं᳓+++(=अधूर्तयोग्यं)+++ व᳓सनञ् जरिष्णु᳓  
 प᳓रीदं᳓ वाज्य्+++(=अन्नवत्)+++ अ᳓जि᳓नन् **दधे** ऽह᳓म् ॥ (२)

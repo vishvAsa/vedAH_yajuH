@@ -2,9 +2,9 @@
 title = "०६ ब्रह्मचर्यम्"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/01_sadA_nishAyA~N_guruM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/01_sadA_nishAyA~N_guruM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सदा निशायां गुरुं संवेशयेत्तस्य पादौ प्रक्षाल्य संवाह्य १
 </details>
@@ -16,9 +16,10 @@ title = "०६ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-1. Every day he shall put his teacher to bed after having washed his (teacher's) feet and after having rubbed him. [^1] 
+1. Every day he shall put his teacher to bed after having washed his (teacher's) feet and after having rubbed him. [1] 
 
-[^1]:  6. Manu II, 209.
+
+[1]:  6. Manu II, 209.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -33,9 +34,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/02_anujnAtaH_saMvishet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/02_anujnAtaH_saMvishet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अनुज्ञातः संविशेत् २
 </details>
@@ -47,9 +48,10 @@ title = "०६ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-2. He shall retire to rest after having received (the teacher's permission). [^2] 
+2. He shall retire to rest after having received (the teacher's permission). [2] 
 
-[^2]:  Manu II, 194.
+
+[2]:  Manu II, 194.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -58,17 +60,17 @@ title = "०६ ब्रह्मचर्यम्"
 अनुज्ञातः संविशेत् ॥ २ ॥
 
 **टीका**  
-[^१]गुरुणाऽनुज्ञातस्तु स्वयं संविशेत् शयीत ॥२॥  
+[१]गुरुणाऽनुज्ञातस्तु स्वयं संविशेत् शयीत ॥२॥  
 
-[^१]: पश्चाद्गुरुणा इति ख. पु
+[१]: पश्चाद्गुरुणा इति ख. पु
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/03_na_chainamabhiprasArayIta.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/03_na_chainamabhiprasArayIta.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न चैनमभिप्रसारयीत ३
 </details>
@@ -95,9 +97,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/04_na_khaTvAyAM_sato-bhiprasAraNamastItyeke.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/04_na_khaTvAyAM_sato-bhiprasAraNamastItyeke.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न खट्वायां सतोऽभिप्रसारणमस्तीत्येके ४
 </details>
@@ -109,9 +111,10 @@ title = "०६ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-4. Some say, that it is not (sinful) to stretch out the feet (towards the teacher), if he be lying on a bed. [^3] 
+4. Some say, that it is not (sinful) to stretch out the feet (towards the teacher), if he be lying on a bed. [3] 
 
-[^3]:  'But, in Āpastamba's opinion, it is sinful even in this case.'--Haradatta.
+
+[3]:  'But, in Āpastamba's opinion, it is sinful even in this case.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -126,9 +129,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/05_na_chAsya_sakAshe.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/05_na_chAsya_sakAshe.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न चास्य सकाशे संविष्टो भाषेत् ५
 </details>
@@ -140,9 +143,10 @@ title = "०६ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-5. And he shall not address (the teacher), whilst he himself is in a reclining position. [^4] 
+5. And he shall not address (the teacher), whilst he himself is in a reclining position. [4] 
 
-[^4]:  Manu II, 195.
+
+[4]:  Manu II, 195.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -157,9 +161,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/06_abhibhAShitastvAsInaH_pratibrUyAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/06_abhibhAShitastvAsInaH_pratibrUyAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अभिभाषितस्त्वासीनः प्रतिब्रूयात् ६
 </details>
@@ -171,9 +175,10 @@ title = "०६ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-6. But he may answer (the teacher) sitting (if the teacher himself is sitting or lying down). [^5] 
+6. But he may answer (the teacher) sitting (if the teacher himself is sitting or lying down). [5] 
 
-[^5]:  Manu II, 196.
+
+[5]:  Manu II, 196.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -182,17 +187,17 @@ title = "०६ ब्रह्मचर्यम्"
 अभिभाषितस्त्वासीनः प्रतियात् ॥ ६॥ .
 
 **टीका**  
-आचार्येणा[^२]भिभाषितस्त्वासीनः प्रतिब्रूयात् । एतदाचार्य आसीने शयाने वा ॥६॥
+आचार्येणा[२]भिभाषितस्त्वासीनः प्रतिब्रूयात् । एतदाचार्य आसीने शयाने वा ॥६॥
 
-[^२]: अभिभाषितस्तन् इति ख. पु.
+[२]: अभिभाषितस्तन् इति ख. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/07_anUtthAya_tiShThantam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/07_anUtthAya_tiShThantam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अनूत्थाय तिष्ठन्तम् ७
 </details>
@@ -219,9 +224,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/08_gachChantamanugachChet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/08_gachChantamanugachChet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 गच्छन्तमनुगच्छेत् ८
 </details>
@@ -248,9 +253,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/09_dhAvantamanudhAvet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/09_dhAvantamanudhAvet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 धावन्तमनुधावेत् ९
 </details>
@@ -277,9 +282,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/10_na_sopAnaHveShTitashirA_avahitapANirvAsIdet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/10_na_sopAnaHveShTitashirA_avahitapANirvAsIdet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न सोपानःवेष्टितशिरा अवहितपाणिर्वासीदेत् १०
 </details>
@@ -310,9 +315,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/11_adhvApannastu_karmayuktovAsIdet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/11_adhvApannastu_karmayuktovAsIdet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अध्वापन्नस् तु कर्म-युक्तो ऽवासीदेत् ११
 </details>
@@ -339,9 +344,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/12_na_chedupasIdet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/12_na_chedupasIdet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न चेद् उपसीदेत् १२
 </details>
@@ -362,19 +367,20 @@ title = "०६ ब्रह्मचर्यम्"
 न चेदुपसीदेत् ॥ १२॥
 
 **टीका**  
-[^१] न चेदाचार्यस्समीपे, उपसीदेत् उपविशेत् । यदि तूपविशेदध्वापन्नः कर्मयुक्तो वा तदोपानत्प्रभृतीनि विहायोपविशेत् ॥ १२ ॥  
+[१] न चेदाचार्यस्समीपे, उपसीदेत् उपविशेत् । यदि तूपविशेदध्वापन्नः कर्मयुक्तो वा तदोपानत्प्रभृतीनि विहायोपविशेत् ॥ १२ ॥  
 
-[^१]: न चेदाचार्यसमीपे उपसीदेत् उपविशेत् इति ख, पु.
+[१]: न चेदाचार्यसमीपे उपसीदेत् उपविशेत् इति ख, पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/13_devamivAchAryamupAsItAvikathayann_avimanA_vAchaM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/13_devamivAchAryamupAsItAvikathayann_avimanA_vAchaM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
-देवम् इवाचार्यम् उपासीताविकथयन्न् अविमना वाचं शुश्रूषमाणोऽस्य १३
+देवम् इवाचार्यम् उपासीताविकथयन्न्  
+अविमना वाचं शुश्रूषमाणोऽस्य १३
 </details>
 
 </div>
@@ -394,20 +400,20 @@ title = "०६ ब्रह्मचर्यम्"
 वाचं शुश्रूषमाणोऽस्य ॥ १३ ॥
 
 **टीका**  
-यो यं देवं भजते स तद्भावनया तमिवाऽऽचार्यमुपासीत । अविकथयन् [^२]व्यर्थां कथामकुर्वन् । अविमनाः अविक्षिप्तमनाः । अस्याऽऽचार्यस्य वाचं
+यो यं देवं भजते स तद्भावनया तमिवाऽऽचार्यमुपासीत । अविकथयन् [२]व्यर्थां कथामकुर्वन् । अविमनाः अविक्षिप्तमनाः । अस्याऽऽचार्यस्य वाचं
 शुश्रषमाणः ॥ १३ ॥  
 
-[^२]: व्यर्था कथा विकथा तामकुर्वन् इति. ख. पु.
+[२]: व्यर्था कथा विकथा तामकुर्वन् इति. ख. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/14_anupasthakRtaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/14_anupasthakRtaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
-अनुपस्थकृतः १४
+अन्-उपस्थ-कृतः +++(→न सुखासनेन दर्शितोपस्थः, प्रत्युत सिद्धासन-स्वस्तिकासनार्धपद्मासनादिः)+++ १४
 </details>
 
 </div>
@@ -426,19 +432,40 @@ title = "०६ ब्रह्मचर्यम्"
 अनुपस्थकृतः ॥१४॥
 
 **टीका**  
-[^३]उपस्थकरणं प्रसिद्धम् । तत्कृत्वा नोपासीत ॥ १४॥  
+[३]उपस्थकरणं प्रसिद्धम् । तत्कृत्वा नोपासीत ॥ १४॥  
 
-[^३]: आकुञ्चितस्य सव्यजानुन उपरिदक्षिणं पादं प्रक्षिप्योपवेशनमुपस्थकरणम् ।
+[३]: आकुञ्चितस्य सव्यजानुन उपरि दक्षिणं पादं प्रक्षिप्योपवेशनम् उपस्थकरणम् ।
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+आकुञ्चितस्य सव्यजानुन उपरि दक्षिणं पादं प्रक्षिप्योपवेशनय् उपस्थो दृश्यते।  
+सुखासनम् इदम् उच्यते, यस्मिन् जना विश्रान्ता भुग्न-मेरु-दण्डा दृश्यन्ते।  
+नैतावता सर्वदा कुक्कुटासनं विहितं मन्येत।  
+दीर्घकालं भुग्न-मेरु-दण्डो नाध्ययनाय योग्यः।  
+तथा नोपविश्य, दक्षिणं पादम् ऊरु-पार्श्वे तन्-मूले वा प्रक्षिप्योपवेशने  
+न ह्य् उपस्थो दृश्यते ।  
+नेदं सुखासनम् - सिद्धासन-स्वस्तिकासनार्धपद्मासनेष्व् अन्यतमं सिध्यति। 
+तदा सावधानेन +ऋजु-मेरु-दण्डेन पाठ आदेशो वा शक्यो गृहीतुम्।  
+
+अन्यत्र चैवं निषेधमात्रं व्याख्यातम् - 
+
+> “अनुपस्थकृतः” इतर-चरण-व्यत्यासेनानुपविष्टः ।
+
+इति लक्ष्मीधरः कृत्यकल्पतरौ।  
+उपसर्गार्थ-चन्द्रिकायां च - 
+
+> 'अनुपस्थकृतः' (सत्या० श्रौ० २६।२।३७)। **आकुञ्चितस्य सव्यजानुन उपरि दक्षिणपादप्रक्षेपं कृत्वा यत् सुखेनावस्थानं तदुपस्थकरणम् उच्यते।**
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/15_anuvAti_vItaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/15_anuvAti_vItaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
-अनुवाति वीतः १५
++++(आचार्यं प्रत्य्)+++ अनुवाति वीतः+++(=विगतः)+++ १५
 </details>
 
 </div>
@@ -448,31 +475,32 @@ title = "०६ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-15. If (on sitting down) the wind blows from the pupil towards the master, he shall change his place. [^6] 
+15. If (on sitting down) the wind blows from the pupil towards the master, he shall change his place. [6] 
 
-[^6]:  Manu II, 203.
+
+[6]:  Manu II, 203.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-अनुवाति[^४] वाते वीतः ॥१५॥  
+अनुवाति[४] वाते वीतः ॥१५॥  
 
 **टीका**  
 वाते अनुवाति सति वीतः विपर्ययेणेतः उपासीत । प्रतिवातं तु वक्ष्यमाणेन प्रतिषिध्यते । मनुरप्याह—
-[^५] प्रतिवातेऽनुवाते च नासीत गुरुणा सहेति ॥ १५ ॥   
+[५] प्रतिवातेऽनुवाते च नासीत गुरुणा सहेति ॥ १५ ॥   
 
-[^४]: 'वाते' इति नास्ति ख. पु.   
+[४]: 'वाते' इति नास्ति ख. पु.   
 
-[^५]: मनु० स्मृ० २. २०३.
+[५]: मनु० स्मृ० २. २०३.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/16_apratiShTabdhaH_pANinA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/16_apratiShTabdhaH_pANinA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अप्रतिष्टब्धः पाणिना १६
 </details>
@@ -499,9 +527,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/17_anapashrito-nyatra.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/17_anapashrito-nyatra.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अनपश्रितोऽन्यत्र १७
 </details>
@@ -528,9 +556,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/18_yajnopavItI_dvivastraH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/18_yajnopavItI_dvivastraH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यज्ञोपवीती द्विवस्त्रः १८
 </details>
@@ -542,9 +570,10 @@ title = "०६ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-18. If the pupil wears two garments, he shall wear the upper one after the fashion of the sacred thread at the sacrifices. [^7] 
+18. If the pupil wears two garments, he shall wear the upper one after the fashion of the sacred thread at the sacrifices. [7] 
 
-[^7]:  At sacrifices the sacred thread passes over the left shoulder and under the right arm. Manu II, 63, and Taitt. Ār. II, 1, 3.
+
+[7]:  At sacrifices the sacred thread passes over the left shoulder and under the right arm. Manu II, 63, and Taitt. Ār. II, 1, 3.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -553,17 +582,17 @@ title = "०६ ब्रह्मचर्यम्"
 यज्ञोपवीती द्विवस्त्रः॥ १८ ॥
 
 **टीका**  
-यदा द्विवस्त्रस्तदा वाससाऽन्यतरेण यज्ञोपवीती स्यात् । [^१] "अपि वा सूत्रमेवोपवीतार्थ" इत्येष कल्पस्तदा न भवति ॥१८॥
+यदा द्विवस्त्रस्तदा वाससाऽन्यतरेण यज्ञोपवीती स्यात् । [१] "अपि वा सूत्रमेवोपवीतार्थ" इत्येष कल्पस्तदा न भवति ॥१८॥
 
-[^१]: आप० ध० २. ४. २२.
+[१]: आप० ध० २. ४. २२.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/19_adhonivItastvekavastraH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/19_adhonivItastvekavastraH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अधोनिवीतस्त्वेकवस्त्रः १९
 </details>
@@ -590,9 +619,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/20_abhimukho-nabhimukham.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/20_abhimukho-nabhimukham.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अभिमुखोऽनभिमुखम् २०
 </details>
@@ -604,9 +633,10 @@ title = "०६ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-20. He shall turn his face towards his teacher though the latter does not turn his towards him. [^8] 
+20. He shall turn his face towards his teacher though the latter does not turn his towards him. [8] 
 
-[^8]:  Manu II, 197.
+
+[8]:  Manu II, 197.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -615,17 +645,17 @@ title = "०६ ब्रह्मचर्यम्"
 अभिमुखोऽनभिमुखम् ॥ २० ॥
 
 **टीका**  
-स्वयमाचार्याभिमुखः आत्मानं प्रत्यनभिमुखमाचार्यमुपासीत । [^२]स्वयमाचार्यमपश्यन् आचार्यस्य पुरत आर्जवे नाऽऽसीत ॥ २० ॥  
+स्वयमाचार्याभिमुखः आत्मानं प्रत्यनभिमुखमाचार्यमुपासीत । [२]स्वयमाचार्यमपश्यन् आचार्यस्य पुरत आर्जवे नाऽऽसीत ॥ २० ॥  
 
-[^२]: स्वयमाचार्यमेव पश्यन् इति. ख. पु.
+[२]: स्वयमाचार्यमेव पश्यन् इति. ख. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/21_anAsanno-natidUre.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/21_anAsanno-natidUre.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अनासन्नोऽनतिदूरे २१
 </details>
@@ -643,20 +673,20 @@ title = "०६ ब्रह्मचर्यम्"
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-अनासन्नोऽनतिदूरे[^३] च ॥ २१ ॥  
+अनासन्नोऽनतिदूरे[३] च ॥ २१ ॥  
 
 **टीका**  
 अत्यासन्नो न स्यादतिदूरे च न स्यात् ॥ २१ ॥
 
-[^३]: चकारो नास्ति ख. पुस्तके
+[३]: चकारो नास्ति ख. पुस्तके
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/22_yAvadAsIno_bAhubhyAmprApnuyAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/22_yAvadAsIno_bAhubhyAmprApnuyAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यावदासीनो बाहुभ्याम्प्राप्नुयात् २२
 </details>
@@ -683,9 +713,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/23_aprativAtam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/23_aprativAtam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अप्रतिवातम् २३
 </details>
@@ -697,9 +727,10 @@ title = "०६ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-23. (He shall not sit in such a position) that the wind blows from the teacher, towards himself. [^9] 
+23. (He shall not sit in such a position) that the wind blows from the teacher, towards himself. [9] 
 
-[^9]:  See Sūtra 15 and Manu quoted there.
+
+[9]:  See Sūtra 15 and Manu quoted there.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -708,17 +739,17 @@ title = "०६ ब्रह्मचर्यम्"
 अप्रतिवातम् ॥ २३ ॥  
 
 **टीका**  
-आचार्यस्य [^४]प्रतिवाते नाऽऽसीत् ॥ २३ ॥  
+आचार्यस्य [४]प्रतिवाते नाऽऽसीत् ॥ २३ ॥  
 
-[^४]: प्रतिवातं इति ख. पु
+[४]: प्रतिवातं इति ख. पु
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/24_ekAdhyAyI_daxiNam_bAhum.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/24_ekAdhyAyI_daxiNam_bAhum.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 एकाध्यायी दक्षिणं बाहुं प्रत्युपसीदेत् २४
 </details>
@@ -745,9 +776,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/25_yathAvakAsham_bahavaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/25_yathAvakAsham_bahavaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यथावकाशं बहवः २५
 </details>
@@ -774,9 +805,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/26_tiShThati_cha_nAsItAnAsanayogavihite.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/26_tiShThati_cha_nAsItAnAsanayogavihite.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तिष्ठति च नासीतानासनयोगविहिते २६
 </details>
@@ -803,9 +834,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/27_AsIne_cha_na.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/27_AsIne_cha_na.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आसीने च न संविशेत् २७
 </details>
@@ -826,17 +857,18 @@ title = "०६ ब्रह्मचर्यम्"
 आसीने च न संविशेत् ॥ २७ ॥  
 
 **टीका**  
-[^१] 'अशयनयोगविहिते' इति पूर्वानुसारेण गम्यते । शयनयोगेनासम्भावित आचार्ये आसीने स्वयं न संविशेत् न शयीत ॥ २७ ॥
+[१] 'अशयनयोगविहिते' इति पूर्वानुसारेण गम्यते । शयनयोगेनासम्भावित आचार्ये आसीने स्वयं न संविशेत् न शयीत ॥ २७ ॥
 
-[^१]: आसनयोग इति क० पु०
+
+[१]: आसनयोग इति क० पु०
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/28_cheShTati_cha_chikIrShantachChaktiviShaye.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/28_cheShTati_cha_chikIrShantachChaktiviShaye.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 चेष्टति च चिकीर्षन्तच्छक्तिविषये २८
 </details>
@@ -863,9 +895,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/29_na_chAsya_sakAshe-nvaksthAninamupasangRhNIyAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/29_na_chAsya_sakAshe-nvaksthAninamupasangRhNIyAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न चास्य सकाशेऽन्वक्स्थानिनमुपसंगृह्णीयात् २९
 </details>
@@ -877,9 +909,10 @@ title = "०६ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-29. And, if his teacher is near, he shall not embrace (the feet of) another Guru who is inferior (in dignity), [^10] 
+29. And, if his teacher is near, he shall not embrace (the feet of) another Guru who is inferior (in dignity), [10] 
 
-[^10]:  The term Guru includes a father, maternal uncle, &c. (see above), and these are inferior to the teacher. Manu II, 205.
+
+[10]:  The term Guru includes a father, maternal uncle, &c. (see above), and these are inferior to the teacher. Manu II, 205.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -894,9 +927,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/30_gotreNa_vA_kIrtayet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/30_gotreNa_vA_kIrtayet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 गोत्रेण वा कीर्तयेत् ३०
 </details>
@@ -923,9 +956,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/31_na_chainam_pratyuttiShThedanUttiShThedvA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/31_na_chainam_pratyuttiShThedanUttiShThedvA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न चैनं प्रत्युत्तिष्ठेदनूत्तिष्ठेद्वा ३१
 </details>
@@ -937,35 +970,36 @@ title = "०६ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-31. Nor, shall he rise to meet such an (inferior Guru) or rise after him, [^11] 
+31. Nor, shall he rise to meet such an (inferior Guru) or rise after him, [11] 
 
-[^11]:  -32. 'The pupil is not to show the mentioned marks of respect to any of his own inferior Gurus, even if the person is the Guru, e.g. the maternal uncle, of his teacher.'--Haradatta.
+
+[11]:  -32. 'The pupil is not to show the mentioned marks of respect to any of his own inferior Gurus, even if the person is the Guru, e.g. the maternal uncle, of his teacher.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-न चैनं प्रत्युत्तिष्ठेदनुत्तिष्ठेवा[^२]पि चेत्तस्य -
+न चैनं प्रत्युत्तिष्ठेदनुत्तिष्ठेवा[२]पि चेत्तस्य -
 गुरुः स्यात् ॥ ३१ ॥  
 
-[^२]: अपि चेत्यादि सूत्रान्तरं, ख, च. पु ।  
+[२]: अपि चेत्यादि सूत्रान्तरं, ख, च. पु ।  
 
 **टीका**  
-प्रत्युत्थानमप्यस्य न कर्तव्यमाचार्यस्य सकाशे । यदा पुनरसावाचार्यसकाशे त्वासित्वा गमनायोत्तिष्ठति तदाऽनूत्थानमपि न कर्तव्यम् । यद्यप्यसौ तस्य[^२१]आचार्यस्य मातुलादिः गुरुः स्यात् । [^२२] आचार्य-प्राचार्यसन्निपात' इति वक्ष्यति। तेनैव ग्यायेन[^२३]मातुलादिष्वपि प्रसङ्गे इदमुक्तम् ॥ ३१ ॥
+प्रत्युत्थानमप्यस्य न कर्तव्यमाचार्यस्य सकाशे । यदा पुनरसावाचार्यसकाशे त्वासित्वा गमनायोत्तिष्ठति तदाऽनूत्थानमपि न कर्तव्यम् । यद्यप्यसौ तस्य[२१]आचार्यस्य मातुलादिः गुरुः स्यात् । [२२] आचार्य-प्राचार्यसन्निपात' इति वक्ष्यति। तेनैव ग्यायेन[२३]मातुलादिष्वपि प्रसङ्गे इदमुक्तम् ॥ ३१ ॥
 
-[^२१]: माणवकस्य इति क. पु.  
+[२१]: माणवकस्य इति क. पु.  
 
-[^२२]: आप० ध० १.८, १९ पूजां वक्ष्यतीति ख. पु.  
+[२२]: आप० ध० १.८, १९ पूजां वक्ष्यतीति ख. पु.  
 
-[^२३]: मातुलादिप्रसङ्गे इति क० पु०
+[२३]: मातुलादिप्रसङ्गे इति क० पु०
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/32_api_chettasya_guruH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/32_api_chettasya_guruH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अपि चेत्तस्य गुरुः स्यात् ३२
 </details>
@@ -986,21 +1020,22 @@ title = "०६ ब्रह्मचर्यम्"
 अपि चेत्तस्य गुरुः स्यात् ॥ ३२ ॥  
 
 **टीका**  
-यद्यप्यसौ तस्य[^१]आचार्यस्य मातुलादिः गुरुः स्यात् । [^२] आचार्य-प्राचार्यसन्निपात' इति वक्ष्यति। तेनैव ग्यायेन[^३]मातुलादिष्वपि प्रसङ्गे इदमुक्तम् ॥ ३१ ॥
+यद्यप्यसौ तस्य[१]आचार्यस्य मातुलादिः गुरुः स्यात् । [२] आचार्य-प्राचार्यसन्निपात' इति वक्ष्यति। तेनैव ग्यायेन[३]मातुलादिष्वपि प्रसङ्गे इदमुक्तम् ॥ ३१ ॥
 
-[^१]: माणवकस्य इति क. पु.
 
-[^२]: आप० ध० १.८, १९ पूजां वक्ष्यतीति ख. पु.  
+[१]: माणवकस्य इति क. पु.
 
-[^३]: मातुलादिप्रसङ्गे इति क० पु०
+[२]: आप० ध० १.८, १९ पूजां वक्ष्यतीति ख. पु.  
+
+[३]: मातुलादिप्रसङ्गे इति क० पु०
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/33_deshAttvAsanAchcha_saMsarpet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/33_deshAttvAsanAchcha_saMsarpet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 देशात्त्वासनाच्च संसर्पेत् ३३
 </details>
@@ -1027,9 +1062,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/34_nAmnA_tadantevAsina~N_gurumapyAtmana.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/34_nAmnA_tadantevAsina~N_gurumapyAtmana.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नाम्ना तदन्तेवासिनं गुरुमप्यात्मन इत्येके ३४
 </details>
@@ -1041,9 +1076,10 @@ title = "०६ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-34. Some say, that (he may address) a pupil of his teacher by (pronouncing) his name, if he is also one of his (the pupil's) own Gurus. [^12] 
+34. Some say, that (he may address) a pupil of his teacher by (pronouncing) his name, if he is also one of his (the pupil's) own Gurus. [12] 
 
-[^12]:  'But Āpastamba's own opinion is that he ought not to address by name a (maternal uncle or other) Guru (who visits his teacher).'--Haradatta.
+
+[12]:  'But Āpastamba's own opinion is that he ought not to address by name a (maternal uncle or other) Guru (who visits his teacher).'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -1058,9 +1094,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/35_yasmiMstvanAchAryasambandhAdgauravaM_vRttistasminn_anvaksthAnIye.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/35_yasmiMstvanAchAryasambandhAdgauravaM_vRttistasminn_anvaksthAnIye.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यस्मिंस्त्वनाचार्यसंबन्धाद्गौरवं वृत्तिस्तस्मिन्न् अन्वक्स्थानीये ऽप्याचार्यस्य ३५
 </details>
@@ -1087,9 +1123,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/36_bhuktvAchAryasya_sakAshe_nAnUtthAyochChiShTam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/36_bhuktvAchAryasya_sakAshe_nAnUtthAyochChiShTam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 भुक्त्वाचार्यस्य सकाशे नानूत्थायोच्छिष्टं प्रयच्छेत् ३६
 </details>
@@ -1101,9 +1137,10 @@ title = "०६ ब्रह्मचर्यम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-36. After having eaten in his (teacher's) presence, he shall not give away the remainder of the food without rising. [^13] 
+36. After having eaten in his (teacher's) presence, he shall not give away the remainder of the food without rising. [13] 
 
-[^13]:  According to I, 1, 3, 40 seq., a student shall give what he is unable to eat to a child, or to a slave. If he has eaten in the presence of his teacher, he shall not give the food away without rising for the purpose.
+
+[13]:  According to I, 1, 3, 40 seq., a student shall give what he is unable to eat to a child, or to a slave. If he has eaten in the presence of his teacher, he shall not give the food away without rising for the purpose.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -1112,17 +1149,17 @@ title = "०६ ब्रह्मचर्यम्"
 भुक्त्वा चास्य सकाशे नानूत्थायोच्छिष्टं प्रयच्छेत् ॥ ३५ ॥  
 
 **टीका**  
-आचार्यस्य भुञानस्याऽभुञ्जानस्य वा सकाशे भुक्त्वा अनूत्थाय छान्दसो दीर्घः। उत्थानमकृत्वा उच्छिष्टं न प्रयच्छेत् [^४] आर्याय वा पर्यवदध्यादिति यद्विहितम् ॥ ३५ ॥  
+आचार्यस्य भुञानस्याऽभुञ्जानस्य वा सकाशे भुक्त्वा अनूत्थाय छान्दसो दीर्घः। उत्थानमकृत्वा उच्छिष्टं न प्रयच्छेत् [४] आर्याय वा पर्यवदध्यादिति यद्विहितम् ॥ ३५ ॥  
 
-[^४]: आप० ध० १.३.४०
+[४]: आप० ध० १.३.४०
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/37_AchAmedvA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/37_AchAmedvA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आचामेद्वा ३७
 </details>
@@ -1149,9 +1186,9 @@ title = "०६ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/38_ki~N_karavANIty_Amantrya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/02/06/38_ki~N_karavANIty_Amantrya.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 किं करवाणीत्य् आमन्त्र्य ३८
 </details>

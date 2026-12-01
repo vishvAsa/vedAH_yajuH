@@ -2,9 +2,9 @@
 title = "२३ गृहस्थ-श्रेष्ठता"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/01_bhUyAMsaM_vA_niyamamichChann.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/01_bhUyAMsaM_vA_niyamamichChann.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 भूयांसं वा नियमम् इच्छन्न्  
 अन्वहम् एव पात्रेण सायं प्रातर् अर्थम् आहरेत् १
@@ -17,9 +17,10 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-1. If he desires (to perform) very great austerities, he (shall not make a hoard of grain, but) collect food every day only, morning and evening, in his vessel. [^1] 
+1. If he desires (to perform) very great austerities, he (shall not make a hoard of grain, but) collect food every day only, morning and evening, in his vessel. [1] 
 
-[^1]:  23. The following rules apply to a solitary hermit.
+
+[1]:  23. The following rules apply to a solitary hermit.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -34,9 +35,9 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/02_tato_mUlaiH_phalaiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/02_tato_mUlaiH_phalaiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ततो मूलैः फलैः पर्णैस् तृणैर् इति वर्तयंश् चरेद्  
 अन्ततः प्रवृत्तानि +++(=स्वयम्पतितानि)+++,  
@@ -52,9 +53,10 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-2. Afterwards he shall wander about, sustaining his life with roots, fruits, leaves, and grass (which he [^2]  collects). Finally (he shall content himself with) what has become detached spontaneously. Then he shall live on water, then on air, (and finally) upon ether. Each succeeding mode of subsistence procures greater rewards.
+2. Afterwards he shall wander about, sustaining his life with roots, fruits, leaves, and grass (which he [2]  collects). Finally (he shall content himself with) what has become detached spontaneously. Then he shall live on water, then on air, (and finally) upon ether. Each succeeding mode of subsistence procures greater rewards.
 
-[^2]:  These Sūtras are repeated in order to show that, according to, the opinion of those who allow hermits to live with their families, the end should be the same.
+
+[2]:  These Sūtras are repeated in order to show that, according to, the opinion of those who allow hermits to live with their families, the end should be the same.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -72,9 +74,9 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/03_atha_purANe_shlokAvudAharanti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/03_atha_purANe_shlokAvudAharanti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अथ पुराणे श्लोकाव् उदाहरन्ति ३
 </details>
@@ -86,9 +88,10 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-3. Now they quote (the following) two verses from a Purāṇa: [^3] 
+3. Now they quote (the following) two verses from a Purāṇa: [3] 
 
-[^3]:  'The "orders" have been described. Now, giving conflicting opinions, he discusses which of them is the most important.'--Haradatta.
+
+[3]:  'The "orders" have been described. Now, giving conflicting opinions, he discusses which of them is the most important.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -102,17 +105,17 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 निरूपिता आश्रमाः। अथेदानीं पक्षप्रतिपक्षरूपेण तेषामेव प्राधान्यमप्राधान्यं च निरूप्यते—  
 
 **टीका**  
-अष्टाशीतिसहस्राणि ये गृहस्था ऋषयः प्रजामीषिरे प्रजातिमभ्यनन्दन् ते अर्यम्णो यो दक्षिणेन पन्थाः दक्षिणायनमार्गः तं प्राप्य छान्दोग्योक्तेन [^१]धूमादिमार्गेण गत्वा पुनरपि सम्भूय श्मशानानि भेजिरे मरणं प्रतिपेदिरे। जायस्व म्रियस्वेत्याजीवं जीवभावमापेदिर इति गृहस्थानां निन्दा ॥३॥  
+अष्टाशीतिसहस्राणि ये गृहस्था ऋषयः प्रजामीषिरे प्रजातिमभ्यनन्दन् ते अर्यम्णो यो दक्षिणेन पन्थाः दक्षिणायनमार्गः तं प्राप्य छान्दोग्योक्तेन [१]धूमादिमार्गेण गत्वा पुनरपि सम्भूय श्मशानानि भेजिरे मरणं प्रतिपेदिरे। जायस्व म्रियस्वेत्याजीवं जीवभावमापेदिर इति गृहस्थानां निन्दा ॥३॥  
 
-[^१]: छा० उ० ५. १०. ३-६
+[१]: छा० उ० ५. १०. ३-६
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/04_aShTAshItisahasrANi_ye_prajAmIshira.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/04_aShTAshItisahasrANi_ye_prajAmIshira.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अष्टाशीति-सहस्राणि ये  
 प्रजाम् ईशिर +++(=अभ्यनन्दन्)+++ ऋर्षयः ।  
@@ -127,9 +130,10 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-4. Those eighty thousand sages who desired offspring passed to the south by Aryaman's road and obtained burial-grounds. [^4] 
+4. Those eighty thousand sages who desired offspring passed to the south by Aryaman's road and obtained burial-grounds. [4] 
 
-[^4]:  This verse and the next are intended to disparage the order of householders. Haradatta explains 'burial-grounds' by 'new births which lead to new deaths;' but see below, Sūtra 10. See also Yājñ. III, 186-187.
+
+[4]:  This verse and the next are intended to disparage the order of householders. Haradatta explains 'burial-grounds' by 'new births which lead to new deaths;' but see below, Sūtra 10. See also Yājñ. III, 186-187.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -139,19 +143,19 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 उत्तरेणाऽर्यम्णः पन्थानं तेऽमृतत्वं हि कल्पते ॥ ४॥  
 
 **टीका**  
-ये[^२]तु प्रजातिं नाभ्यनन्दन् ते उत्तरायणमार्गेण[^३] अर्चिरादिमार्गेण गत्वा अमृतत्त्वं विभक्तिव्यत्ययः, अमृतत्वाय कल्पते वचनव्यत्ययः कल्पन्ते समर्थास्सम्पद्यन्ते ॥४॥  
+ये[२]तु प्रजातिं नाभ्यनन्दन् ते उत्तरायणमार्गेण[३] अर्चिरादिमार्गेण गत्वा अमृतत्त्वं विभक्तिव्यत्ययः, अमृतत्वाय कल्पते वचनव्यत्ययः कल्पन्ते समर्थास्सम्पद्यन्ते ॥४॥  
 
-[^२]: प्रजा. इति च.पु.  
+[२]: प्रजा. इति च.पु.  
 
-[^३]: छा० उ० ५.१०.१,२
+[३]: छा० उ० ५.१०.१,२
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/05_aShTAshItisahasrANi_ye_prajAn.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/05_aShTAshItisahasrANi_ye_prajAn.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अष्टाशीतिसहस्राणि ये प्रजां नेषिरर्षयः ।  
 उत्तरेणार्यम्णः पन्थानं तेऽमृतत्वं हि कल्पते ५
@@ -179,9 +183,9 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/06_ityUrdhvaretasAm_prashaMsA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/06_ityUrdhvaretasAm_prashaMsA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 इत्यूर्ध्वरेतसां +++(=गृहस्थेतरेषाम्)+++ प्रशंसा ६
 </details>
@@ -208,9 +212,9 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/07_athApi_sankalpasiddhayo_bhavanti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/07_athApi_sankalpasiddhayo_bhavanti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अथापि संकल्प-सिद्धयो +++(=सङ्कल्पत एव सिद्धिः)+++ भवन्ति ७
 </details>
@@ -240,9 +244,9 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/08_yathA_varSham_prajAdAnan.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/08_yathA_varSham_prajAdAnan.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यथा वर्षं, प्रजा-दानं,  
 दूरे दर्शनं, मनो-जवता,  
@@ -268,19 +272,19 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 तत्रोदाहरणम् -
 
 **टीका**  
-यदि महत्यामनावृष्टौ[^१] सत्यां 'वर्षतु देव' इति ते कामयेरन् तदा कामवर्षी पर्जन्यो भवति । यदि वा कश्चिदपुत्रमनुगृह्णीयुः-पुत्रोऽस्य जायतामिति स पुत्रवानेव भवति । यदि वा [^२]चोलेष्ववस्थितास्तदैव हिमवन्तं दिदृक्षेरन् तथैव तद्भवति। मनस इव जवो येषां ते मनोजवा तेषां भावो मनोजवता । यदि कामयेरन् अमुं देशमियत्यामेव कालकलायां प्राप्नुयामेति, ततो यावता कालेन मनस्तं देशं प्राप्नोति तावता तं देशं प्राप्नुयुरिति । यच्चान्यदेवंयुक्तम् रोगिणामारोग्यादि तदपि सङ्कल्पादेव तथा भवति ॥ ७॥  
+यदि महत्यामनावृष्टौ[१] सत्यां 'वर्षतु देव' इति ते कामयेरन् तदा कामवर्षी पर्जन्यो भवति । यदि वा कश्चिदपुत्रमनुगृह्णीयुः-पुत्रोऽस्य जायतामिति स पुत्रवानेव भवति । यदि वा [२]चोलेष्ववस्थितास्तदैव हिमवन्तं दिदृक्षेरन् तथैव तद्भवति। मनस इव जवो येषां ते मनोजवा तेषां भावो मनोजवता । यदि कामयेरन् अमुं देशमियत्यामेव कालकलायां प्राप्नुयामेति, ततो यावता कालेन मनस्तं देशं प्राप्नोति तावता तं देशं प्राप्नुयुरिति । यच्चान्यदेवंयुक्तम् रोगिणामारोग्यादि तदपि सङ्कल्पादेव तथा भवति ॥ ७॥  
 
-[^१]: सत्यां इति नास्ति च. पु.  
+[१]: सत्यां इति नास्ति च. पु.  
 
-[^२]: 'दूरेषु' इति. छ. पु.
+[२]: 'दूरेषु' इति. छ. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/09_tasmAchChrutitaH_pratyaxaphalatvAchcha_vishiShTAnAshramAnetAneke.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/09_tasmAchChrutitaH_pratyaxaphalatvAchcha_vishiShTAnAshramAnetAneke.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तस्माच् छ्रुतितः, प्रत्यक्ष-फलत्वाच् च  
 विशिष्टान् आश्रमान् एतान् एके ब्रुवते ९
@@ -309,9 +313,9 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/10_traividyavRddhAnAn_tu_vedAH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/10_traividyavRddhAnAn_tu_vedAH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 त्रैविद्य-वृद्धानां तु  
 वेदाः प्रमाणम्  
@@ -344,26 +348,26 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 त्र्यवयवा विद्या **त्रिविद्या** त्रयो वेदाः ।  
 तां ये पाठतश्चाऽर्थतश्च विदन्ति ते **त्रैविद्याः**।  
 तेषु पक्व-ज्ञानास् **त्रेविद्यवृद्धाः** ।  
-तेषां [^१]वेदशास्त्रविदां वेदा एव **प्रमाणम्** अतीन्द्रियेऽर्थ **इति, निष्ठा** निर्णयः ।  
-यथाह भगवान् जैमिनिः— [^२]'चोदनालक्षणोऽर्थो धर्मः, इति[^३] प्रत्यक्षमनिमित्तमि'ति च ।  
+तेषां [१]वेदशास्त्रविदां वेदा एव **प्रमाणम्** अतीन्द्रियेऽर्थ **इति, निष्ठा** निर्णयः ।  
+यथाह भगवान् जैमिनिः— [२]'चोदनालक्षणोऽर्थो धर्मः, इति[३] प्रत्यक्षमनिमित्तमि'ति च ।  
 ततश् च **तत्र** वेदे **यानि** कर्माणि श्रूयन्ते,  
 किंलक्षणानि ? व्रीहियवादिभिस् सम्बद्धानि  
 "उच्चैः ऋचा क्रियते, उपांशु यजुषे"त्येवंप्रकाराणि  
 **तैर् विरुद्ध आचारः** प्रमाणं न भवतीति मन्यन्ते ।  
-एतदुक्तं भवति— सर्वेषु वेदेषु सर्वासु च शाखासु अग्निहोत्रादीनि[^४] विश्वसृजामयनपर्यन्तानि  
+एतदुक्तं भवति— सर्वेषु वेदेषु सर्वासु च शाखासु अग्निहोत्रादीनि[४] विश्वसृजामयनपर्यन्तानि  
 कर्माण्येव तात्पर्यतया विधीयन्ते ।  
 अतो गार्हस्थ्यम् एव श्रेष्ठम् ।  
 ऊध्वरेतसां त्वाश्रमास् तद्विरुद्धा  
 नैवाऽऽश्रयणीयाः यदि वेदाः प्रमाणम् इति ।  
 तथा च गौतमः-'ऐकाश्रम्यं त्वाचार्याः प्रत्यक्षविधानात् गार्हस्थ्यस्ये'ति । एवं गार्हस्थ्यं प्रशस्यते ॥९॥  
 
-[^१]: वेदशास्त्रार्थविदा इति छ. पु.  
+[१]: वेदशास्त्रार्थविदा इति छ. पु.  
 
-[^२]: जै० सू० १. १. २.  
+[२]: जै० सू० १. १. २.  
 
-[^३]: जै० सू० १. १. ४.  
+[३]: जै० सू० १. १. ४.  
 
-[^४]:
+[४]:
 
     सहस्रवत्सरसाध्यं सत्रं विश्वसृजामयनम् । अत्र संवत्सरशब्दो दिनपर इति मीमांसकाः । पू.मी. ६. ७.१३
 </details>
@@ -371,9 +375,9 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/11_yattu_shmashAnamuchyate_nAnAkarmaNAmeSho-nte.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/11_yattu_shmashAnamuchyate_nAnAkarmaNAmeSho-nte.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यत् तु श्मशानम् उच्यते  
 +++("दक्षिणेनार्यम्णः पन्थानं ते श्मशानानि भेजिरे" इत्यस्मिन्)+++  
@@ -387,9 +391,10 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-11. But by the term burial-ground (in the text above given) it is intended to ordain the last rites for those who have performed many sacrifices, (and not to mean that dead householders become demons and haunt burial-grounds.) [^5] 
+11. But by the term burial-ground (in the text above given) it is intended to ordain the last rites for those who have performed many sacrifices, (and not to mean that dead householders become demons and haunt burial-grounds.) [5] 
 
-[^5]:  The Sūtra is intended to remove the blame thrown on the order of householders by the verse quoted. Haradatta seems to have forgotten his former explanation of Śmaśānāni.
+
+[5]:  The Sūtra is intended to remove the blame thrown on the order of householders by the verse quoted. Haradatta seems to have forgotten his former explanation of Śmaśānāni.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -407,9 +412,9 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/12_tataH_paramanantyam_phalaM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/09/23/12_tataH_paramanantyam_phalaM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ततः परम् अनन्त्यं फलं स्वर्ग्य-शब्दं श्रूयते १२
 </details>
@@ -433,9 +438,9 @@ title = "२३ गृहस्थ-श्रेष्ठता"
 कुत इत्याह—   
 
 **टीका**  
-ततः परं श्मशानकर्मणोऽनन्तरम्, अनन्त्यमपरिमितं स्वर्गशब्दवाच्यं फलं श्रूयते-'स एष यज्ञायुधी यजमानोऽञ्जसा स्वर्गं लोकमेती'ति । अनन्त्यं स्वर्ग्यमिति[^५] यकारश्छान्दसः उपजनः अपपाठो वा ॥१२॥  
+ततः परं श्मशानकर्मणोऽनन्तरम्, अनन्त्यमपरिमितं स्वर्गशब्दवाच्यं फलं श्रूयते-'स एष यज्ञायुधी यजमानोऽञ्जसा स्वर्गं लोकमेती'ति । अनन्त्यं स्वर्ग्यमिति[५] यकारश्छान्दसः उपजनः अपपाठो वा ॥१२॥  
 
-[^५]: यकारोपजनच्छान्दसः इति भवितुं युक्तम् ।  
+[५]: यकारोपजनच्छान्दसः इति भवितुं युक्तम् ।  
 
 इत्यापस्तम्बधर्ममूत्रवृत्तौ द्वितीयप्रश्ने त्रयोविंशी कण्डिका ॥२३॥
 </details>

@@ -119,9 +119,9 @@ The identity of the Sādhyas (in vss. 7 and 16) is not clear. Their name means  
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/01_sahasrashIrShA_puruShaH.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/01_sahasrashIrShA_puruShaH.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 +++(बहु-देवता-सङ्ग्रहात्)+++ सह᳓स्र+++(~अनन्त)+++शीर्षा **पु᳓रुषः**।  
 सहस्राक्षः᳓ सह᳓स्रपात् ।  
@@ -133,9 +133,9 @@ The identity of the Sādhyas (in vss. 7 and 16) is not clear. Their name means  
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/01_sahasrashIrShA_puruShaH.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/01_sahasrashIrShA_puruShaH.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 devataa : पुरुषः
 
 RShiH : नारायणः
@@ -686,9 +686,9 @@ Tausendköpfig war der Urmensch, tausendäugig, tausendfüssig; nachdem er die E
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/02_puruSha_evedaM.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/02_puruSha_evedaM.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 +++(स्व-शरीरैकदेशेन)+++ **पु᳓रुष** एवे᳓दँ᳓ **स᳓र्वम्** ।  
 य᳓द् भूतं᳓ य᳓च् च भ᳓व्यम्।   
@@ -699,9 +699,9 @@ Tausendköpfig war der Urmensch, tausendäugig, tausendfüssig; nachdem er die E
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/02_puruSha_evedaM.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/02_puruSha_evedaM.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 devataa : पुरुषः
 
 RShiH : नारायणः
@@ -1169,9 +1169,9 @@ Der Urmensch ist alles dies, was gewesen ist, und was sein wird; er gebietet üb
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/03_etAvAnasya_mahimAto.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/03_etAvAnasya_mahimAto.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 एता᳓वान् +++(ब्रह्माण्डम् इति)+++ अस्य महिमा᳓ ।  
 अ᳓तो+++(→ततोऽपि)+++ ज्या᳓याँश् च पू᳓रुषः ।   
@@ -1182,9 +1182,9 @@ Der Urmensch ist alles dies, was gewesen ist, und was sein wird; er gebietet üb
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/03_etAvAnasya_mahimAto.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/03_etAvAnasya_mahimAto.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 devataa : पुरुषः
 
 RShiH : नारायणः
@@ -1610,12 +1610,12 @@ Solches ist seine Größe und noch gewaltiger als dies ist Purusa. Ein Viertel v
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. So many are his greatnesses; and Purusha is superior (*jyā́jān*) to  
 that; a foot of him is all beings (*bhūtá*); three feet of him are what  
 is immortal in the sky.
 
-##### Notes
+**Notes**
 ⌊RV. x. 90. 3; VS. xxxi. 3; SV. i. 621; TA. iii. 12. 1; ChU. iii. 12.  
 6.⌋ RV. reads in **a, b**: *etā́vān asya mahimā́ ’to jy-*; VS.TA. agree  
 with RV. (but TA. ⌊in the Calc. ed. only⌋ shortens the *ū* of *pū́ruṣaḥ*  
@@ -1725,9 +1725,9 @@ So bedeutend ist seine Grösse, und noch grösser ist der Urmensch; ein Viertel 
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/04_tripAdUrdhva_udaitpuruShaH.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/04_tripAdUrdhva_udaitpuruShaH.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 +++(सो ऽयं)+++ **त्रिपा᳓द्**+++(→त्रिविक्रम-सूचना)+++ ऊर्ध्व᳓ **उ᳓दैत्** पु᳓रुषः +++(शिष्टस्यापेक्षया)+++।  
 +++(पूर्वोक्त-)+++**पा᳓दो ऽस्येहा᳓ऽऽभवात्** पु᳓नः +++(पुनःपुनः)+++ ।  
@@ -1738,9 +1738,9 @@ So bedeutend ist seine Grösse, und noch grösser ist der Urmensch; ein Viertel 
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/04_tripAdUrdhva_udaitpuruShaH.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/04_tripAdUrdhva_udaitpuruShaH.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 devataa : पुरुषः
 
 RShiH : नारायणः
@@ -2228,9 +2228,9 @@ Mit drei Vierteln ging der Urmensch oben hinauf, ein Viertel von ihm erschien wi
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/05_tasmAdvirALajAyata_virAjo.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/05_tasmAdvirALajAyata_virAjo.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 +++(पादांशात्)+++ त᳓स्माद् **विरा᳓ड्**+++(→पुरुष-मेध-ब्राह्मणे छन्दोऽपि)+++ +++(ब्रह्माण्ड-शरीरम्)+++ **अजायत** ।  
 +++(तस्माद्)+++ विरा᳓जो अ᳓धि पू᳓रुषः +++(ऋतात्मना /पुरुषमेध-कर्मरूपेण अजायत)+++ ।  
@@ -2241,9 +2241,9 @@ Mit drei Vierteln ging der Urmensch oben hinauf, ein Viertel von ihm erschien wi
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/05_tasmAdvirALajAyata_virAjo.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/05_tasmAdvirALajAyata_virAjo.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 devataa : पुरुषः
 
 RShiH : नारायणः
@@ -2581,9 +2581,9 @@ Von ihm ward der Allherrscher [virâj] geboren und vom Allherrscher der Urmensch
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/06_yatpuruSheNa_haviShA.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/06_yatpuruSheNa_haviShA.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 य᳓त् +++(वक्ष्यमाणेन कालभागेन)+++ पु᳓रुषेण हवि᳓षा ।  
 +++(त्रिपादङ्गभूता)+++ देवा᳓ यज्ञ᳓म् **अ᳓तन्वत** ।  
@@ -2594,9 +2594,9 @@ Von ihm ward der Allherrscher [virâj] geboren und vom Allherrscher der Urmensch
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/06_yatpuruSheNa_haviShA.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/06_yatpuruSheNa_haviShA.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 devataa : पुरुषः
 
 RShiH : नारायणः
@@ -2870,11 +2870,11 @@ Als die Götter mit Purusa das Opfer vollzogen, da war der Frühling dessen Schm
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 10. When, with Purusha as oblation, the gods extended the sacrifice,  
 spring was its sacrificial butter, summer its fuel, autumn its oblation.
 
-##### Notes
+**Notes**
 ⌊RV. x. 90. 6; VS. xxxi. 14; TA. iii. 12. 3.⌋ ⌊The first half-verse is  
 our vii. 5. 4 **a, b**, where, however, *devā́s* follows *yajñám*.⌋ Of  
 the other three texts, the only variant is *vasantò ‘sy-* in VS.
@@ -3075,9 +3075,9 @@ Als die Götter ihr Opfer mit dem Urmenschen als dem Opfertrank kunstvoll bereit
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/07_saptAsyAsanparidhayastriH_sapta.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/07_saptAsyAsanparidhayastriH_sapta.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 **सप्ता᳓ऽस्याऽऽसन्** परिध᳓यः ।  
 त्रिः᳓ सप्त᳓ +++(२१!)+++ समि᳓धः **कृताः᳓** +++(इध्म-सन्नाहः!)+++।  
@@ -3088,9 +3088,9 @@ Als die Götter ihr Opfer mit dem Urmenschen als dem Opfertrank kunstvoll bereit
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/07_saptAsyAsanparidhayastriH_sapta.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/07_saptAsyAsanparidhayastriH_sapta.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 devataa : पुरुषः
 
 RShiH : नारायणः
@@ -3385,12 +3385,12 @@ Ihn besprengten, weihten sie als Opfer auf dem Barhis, den am Anfang geborenen P
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 15. Seven were made its enclosing sticks (*paridhí*), thrice seven its  
 pieces of fuel, when the gods, extending the sacrifice, bound Purusha as  
 victim.
 
-##### Notes
+**Notes**
 ⌊RV. x. 90. 15; VS. xxxi. 15; TA. iii. 12. 3.⌋ The other three texts  
 offer no variant. In connection with the 'seven,' the comm. of course  
 thinks of the meters; of the 'twenty-one' he gives more than one  
@@ -3568,9 +3568,9 @@ Diesen zuerst geborenen Urmenschen benetzten sie als ihr Opfer auf der heiligen 
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/08_taM_yajnaM.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/08_taM_yajnaM.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 तं᳓ यज्ञं᳓+++(\~तत्साधनभूतं पशुं)+++ बर्हि᳓षि **प्रौ᳓क्षन्** ।  
 पु᳓रुषं **जात᳓म्** अग्रतः᳓ ।  
@@ -3581,9 +3581,9 @@ Diesen zuerst geborenen Urmenschen benetzten sie als ihr Opfer auf der heiligen 
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/08_taM_yajnaM.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/08_taM_yajnaM.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 devataa : पुरुषः
 
 RShiH : नारायणः
@@ -4008,9 +4008,9 @@ Aus diesem vollständig dargebrachten Opfer sammelte sich das triefende Opfersch
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/09_tasmAdyajnAtsarvahutaH_sambhRtaM.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/09_tasmAdyajnAtsarvahutaH_sambhRtaM.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 त᳓स्माद् यज्ञा᳓त् सर्वहु᳓तः ।  
 +++(पशुनिर्माणाय तज्-जातकर्मणे वापि)+++ **सं᳓भृतं** +++(हविश्शेषं घनीभवद् दधिमिश्रं वा)+++ पृषद्+++(=बिन्द्व्)+++-आज्य᳓म् ।  
@@ -4021,9 +4021,9 @@ Aus diesem vollständig dargebrachten Opfer sammelte sich das triefende Opfersch
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/09_tasmAdyajnAtsarvahutaH_sambhRtaM.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/09_tasmAdyajnAtsarvahutaH_sambhRtaM.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 devataa : पुरुषः
 
 RShiH : नारायणः
@@ -4509,12 +4509,12 @@ Aus diesem vollständig geopferten Opfer entstanden die Verse und Sangesweisen, 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 14. From that all-sacrificing sacrifice was collected the speckled  
 butter (*pṛṣadājyá*); it made those cattle belonging to Vāyu—those that  
 are of the forest and of the village.
 
-##### Notes
+**Notes**
 That is, the wild and the tame. ⌊The verse is RV. x. 90. 8; VS. xxxi. 6;  
 TA. iii. 12. 4.⌋ RV. alone combines in **c** *paśū́n tā́-*; in **d**, RV.  
 and TA. read *āraṇyā́n*. SPP. unaccountably accents at end of **b**  
@@ -4615,9 +4615,9 @@ Aus diesem vollständig dargebrachten Opfer entsprangen die Hymnen [des Rig-Veda
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/10_tasmAdyajnAtsarvahuta_RchaH.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/10_tasmAdyajnAtsarvahuta_RchaH.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 त᳓स्माद् यज्ञा᳓त् सर्वहु᳓त  
 ऋ᳓चः सा᳓मानि जज्ञिरे  
@@ -4627,9 +4627,9 @@ Aus diesem vollständig dargebrachten Opfer entsprangen die Hymnen [des Rig-Veda
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/10_tasmAdyajnAtsarvahuta_RchaH.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/10_tasmAdyajnAtsarvahuta_RchaH.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 devataa : पुरुषः
 
 RShiH : नारायणः
@@ -5042,12 +5042,12 @@ Aus ihm entstanden die Rosse und alle Tiere mit doppelter Zahnreihe, aus ihm ent
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 13. From that all-sacrificing sacrifice were born the verses (*ṛ́c*), the  
 chants (*sā́man*); meter ⌊sic!⌋ were born from that; sacrificial formula  
 was born from that.
 
-##### Notes
+**Notes**
 ⌊RV. x. 90. 9; VS. xxxi. 7; TA. iii. 12. 4.⌋ The other texts have at  
 beginning of **c** *chándāṅsi*, and our edition gives the same; but the  
 mss., except one of ours p. m. and two of SPP's, read instead *chándo  
@@ -5135,9 +5135,9 @@ Aus ihm entsprangen die Rosse und alle mit zwei Zahnreihen versehenen Thiere; au
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/11_tasmAdashvA_ajAyanta.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/11_tasmAdashvA_ajAyanta.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 त᳓स्माद् अ᳓श्वा **अजायन्त** ।  
 ये᳓ के᳓ चोभया᳓दतः+++(=दन्तावलिद्वयाः)+++ ।  
@@ -5148,9 +5148,9 @@ Aus ihm entsprangen die Rosse und alle mit zwei Zahnreihen versehenen Thiere; au
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/11_tasmAdashvA_ajAyanta.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/11_tasmAdashvA_ajAyanta.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 devataa : पुरुषः
 
 RShiH : नारायणः
@@ -5524,12 +5524,12 @@ Als sie den Purusa auseinander legten, in wie viele Teile teilten sie ihn? Was w
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 12. From that were born horses, and whatever \[animals\] have teeth in  
 both jaws; kine were born from that; from that \[are\] born goats and  
 sheep.
 
-##### Notes
+**Notes**
   
   
   
@@ -5618,9 +5618,9 @@ Als sie den Urmenschen umgestalteten, wie vielfach wandelten sie ihn um? Was war
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/12_yatpuruShaM_vyadadhuH.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/12_yatpuruShaM_vyadadhuH.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 +++(देवाः)+++ य᳓त् +++(एकपात्)+++पु᳓रुषं +++(पशुं)+++ **व्य᳙दधुः** +++(बलौ)+++।  
 कतिधा᳓ **व्य᳙कल्पयन्** ?  
@@ -5631,9 +5631,9 @@ Als sie den Urmenschen umgestalteten, wie vielfach wandelten sie ihn um? Was war
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/12_yatpuruShaM_vyadadhuH.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/12_yatpuruShaM_vyadadhuH.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 devataa : पुरुषः
 
 RShiH : नारायणः
@@ -5966,12 +5966,12 @@ Sein Mund ward zum Brahmanen, seine beiden Arme wurden zum Rajanya gemacht, sein
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. When they separated (*vi-dhā*) Purusha, in how many parts did they  
 distribute (*vi-kḷp*) him? what was his face? what his (two) arms? what  
 are called his (two) thighs \[and\] feet?
 
-##### Notes
+**Notes**
 ⌊RV. x. 90. 11; VS. xxxi. 10; TA. iii. 12. 5.⌋ The mss. vary between  
 *vyádadhus* and *vy àdadhus;* the *pada*-mss., between *ví: ad-* and  
 *ví: ád-*: the latter is (without any good reason: cf. my *Skt. Gr.*²  
@@ -6144,9 +6144,9 @@ Sein Mund ward zum Brahmanen, seine Arme zum Rādschanja, seine Schenkel zum Vai
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/13_brAhmaNo_asya_mukhamAsIdbAhU.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/13_brAhmaNo_asya_mukhamAsIdbAhU.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 ब्राह्मणो᳙ ऽस्य मु᳓खम् आसीद्  
 बाहू᳓ राजनि᳓यः कृतः᳓  
@@ -6156,9 +6156,9 @@ Sein Mund ward zum Brahmanen, seine Arme zum Rādschanja, seine Schenkel zum Vai
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/13_brAhmaNo_asya_mukhamAsIdbAhU.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/13_brAhmaNo_asya_mukhamAsIdbAhU.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 devataa : पुरुषः
 
 RShiH : नारायणः
@@ -6582,9 +6582,9 @@ Aus seinem Geiste entsprang der Mond, aus seinem Auge die Sonne, aus seinem Mund
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/14_chandramA_manaso.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/14_chandramA_manaso.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 चन्द्र᳓मा म᳓नसो **जातः᳓** ।  
 च᳓क्षोः+++(=चक्षुषः)+++ सू᳓र्यो **अजायत** ।  
@@ -6595,9 +6595,9 @@ Aus seinem Geiste entsprang der Mond, aus seinem Auge die Sonne, aus seinem Mund
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/14_chandramA_manaso.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/14_chandramA_manaso.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 devataa : पुरुषः
 
 RShiH : नारायणः
@@ -6861,11 +6861,11 @@ Aus dem Nabel ward der Luftraum, aus dem Haupte ging der Himmel hervor, aus den 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. The moon \[is\] born from his mind; from his eye the sun was born;  
 from his mouth both Indra and Agni; from his breath Vāyu was born.
 
-##### Notes
+**Notes**
 ⌊RV. x. 90. 13; VS. xxxi. 12; TA. iii. 12. 6.⌋ RV.TA. have no variant  
 from our text; VS. reads for the second line *śrótrād vāyúś ca prāṇáś ca  
 múkhād agnír ajāyata*. ⌊KaṭhaB. has for **b** the much better *cákṣuṣor  
@@ -6961,9 +6961,9 @@ Aus seinem Nabel ward die Luft, aus seinem Kopf entstand der Himmel, aus seinen 
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/15_nAbhyA_AsIdantarixaM.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/15_nAbhyA_AsIdantarixaM.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 ना᳓भ्या **आसीद्** अन्त᳓रिक्षम् ।  
 शीर्ष्णो᳓+++(=मूर्ध्ना)+++ द्यौः᳓ **स᳓मवर्तत** ।  
@@ -6974,9 +6974,9 @@ Aus seinem Nabel ward die Luft, aus seinem Kopf entstand der Himmel, aus seinen 
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/15_nAbhyA_AsIdantarixaM.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/15_nAbhyA_AsIdantarixaM.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 devataa : पुरुषः
 
 RShiH : नारायणः
@@ -7311,12 +7311,12 @@ Sieben waren seine Umleghölzer, dreimal sieben Brennhölzer wurden gemacht, als
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 8. From his navel was the atmosphere; from his head the sky came into  
 being (*sam-vṛt*); from his (two) feet the earth, the quarters from his  
 ear (*śrótra*): so shaped they the worlds.
 
-##### Notes
+**Notes**
 ⌊RV. x. 90. 14; VS. xxxi. 13; TA. iii. 12. 6.⌋ The three other texts  
 agree with ours throughout.
 </details>
@@ -7784,9 +7784,9 @@ The gods performed the sacrifice by the sacrifice (sacrificial person); these we
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/16_yajnena_yajnamayajanta.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/16_yajnena_yajnamayajanta.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 +++(सर्वहुद्-)+++यज्ञे᳓न यज्ञ᳓म् **अयजन्त** देवाः᳓ ।  
 ता᳓नि ध᳓र्माणि प्रथमा᳓न्य् **आसन्** ।  
@@ -7797,9 +7797,9 @@ The gods performed the sacrifice by the sacrifice (sacrificial person); these we
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/16_yajnena_yajnamayajanta.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/16_yajnena_yajnamayajanta.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 devataa : पुरुषः
 
 RShiH : नारायणः

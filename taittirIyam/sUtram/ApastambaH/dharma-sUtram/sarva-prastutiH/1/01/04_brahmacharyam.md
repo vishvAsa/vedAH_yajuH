@@ -2,9 +2,9 @@
 title = "०४ ब्रह्मचर्यम्"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/01_yaduchChiShTam_prAshnAti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/01_yaduchChiShTam_prAshnAti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यदुच्छिष्टं प्राश्नाति १
 </details>
@@ -31,9 +31,9 @@ title = "०४ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/02_haviruchChiShTameva_tat.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/02_haviruchChiShTameva_tat.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 हविरुच्छिष्टमेव तत् २
 </details>
@@ -60,9 +60,9 @@ title = "०४ ब्रह्मचर्यम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/03_yadanyAni_dra_vyANi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/03_yadanyAni_dra_vyANi.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यदन्यानि द्रव्याणि यथालाभमुपहरति दक्षिणा एव ताः ३
 </details>
@@ -89,9 +89,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/04_sa_eSha_brahmachAriNo.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/04_sa_eSha_brahmachAriNo.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 स एष ब्रह्मचारिणो यज्ञो नित्यप्रततः ४
 </details>
@@ -118,9 +118,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/05_na_chAsmai_shrutivipratiShiddham.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/05_na_chAsmai_shrutivipratiShiddham.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न चास्मै श्रुति-विप्रतिषिद्धम् उच्छिष्टं दद्यात् ५
 </details>
@@ -147,9 +147,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/06_yathA_xAralavaNamadhumAMsAnIti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/06_yathA_xAralavaNamadhumAMsAnIti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यथा क्षार-लवण-मधु-मांसानीति ६
 </details>
@@ -161,9 +161,10 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-6. Such as pungent condiments, salt, honey, or meat (and the like). [^1] 
+6. Such as pungent condiments, salt, honey, or meat (and the like). [1] 
 
-[^1]:  4. See above, I, 1, 2, 23.
+
+[1]:  4. See above, I, 1, 2, 23.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -181,9 +182,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/07_etenAnye_niyamA_vyAkhyAtAH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/07_etenAnye_niyamA_vyAkhyAtAH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 एतेनान्ये नियमा व्याख्याताः ७
 </details>
@@ -195,9 +196,10 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-7. By this (last Sūtra it is) explained (that) the other restrictions (imposed upon a student, such as abstinence from perfumes, ointments, &c., are likewise not to be broken). [^2] 
+7. By this (last Sūtra it is) explained (that) the other restrictions (imposed upon a student, such as abstinence from perfumes, ointments, &c., are likewise not to be broken). [2] 
 
-[^2]:  See above, I, 1, 2, 24 seq.:--According to Haradatta, teachers were in the habit of giving ointments and the like forbidden substances to their pupils, and Āpastamba gives this rule in order to show his dissent from the practice.
+
+[2]:  See above, I, 1, 2, 24 seq.:--According to Haradatta, teachers were in the habit of giving ointments and the like forbidden substances to their pupils, and Āpastamba gives this rule in order to show his dissent from the practice.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -212,9 +214,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/08_shrutirhi_balIyasyAnumAnikAdAchArAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/08_shrutirhi_balIyasyAnumAnikAdAchArAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 श्रुतिर्हि बलीयस्यानुमानिकादाचारात् ८
 </details>
@@ -226,9 +228,10 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-8. For (explicit) revealed texts have greater force than custom from which (the existence of a permissive passage of the revelation) may be inferred. [^3] 
+8. For (explicit) revealed texts have greater force than custom from which (the existence of a permissive passage of the revelation) may be inferred. [3] 
 
-[^3]:  'Ānumānika' means "proper to be inferred from." For the existence of a text of the revelation or tradition (Smṛti) is inferred from custom. A visible text of the revelation is (however) of greater weight than a custom from which the existence of a text may be inferred. It is impossible to infer (the existence of a text) which is opposed to such (a visible text), on account of the maxim "an inference (can be made only, if it is) not opposed (by ocular proof)." (Āpastamba), by speaking thus, ("For revealed texts," &c.,) shows that the rule forbidding a student to eat pungent condiments, salt &c. is based on the existing text of a Brāhmaṇa.' --Haradatta.
+
+[3]:  'Ānumānika' means "proper to be inferred from." For the existence of a text of the revelation or tradition (Smṛti) is inferred from custom. A visible text of the revelation is (however) of greater weight than a custom from which the existence of a text may be inferred. It is impossible to infer (the existence of a text) which is opposed to such (a visible text), on account of the maxim "an inference (can be made only, if it is) not opposed (by ocular proof)." (Āpastamba), by speaking thus, ("For revealed texts," &c.,) shows that the rule forbidding a student to eat pungent condiments, salt &c. is based on the existing text of a Brāhmaṇa.' --Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -241,9 +244,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 आचारः प्रमाणमिति वदन्तः । तानिराकरोति—  
 
 **टीका**  
-अनुमानाय प्रभवतीत्यानुमानिकः । आचाराद्धि श्रुतिः स्मृतिर्वाऽनुमीयते । तस्मादानुमानिकादाचारात्प्रत्यक्षश्रुतिर्बलीयसी । तद्विरोधे तु नानुमातुं शक्यते,[^१] 'अनुमानमबाधितम्' इति न्यायात् । एवं च ब्रुवता ब्रह्मचारिणः क्षारलवणादिप्रतिषेधः प्रत्यक्षब्राह्मणमूल इति दर्शितं भवति । यद्यपि क्षारादिप्रतिषेधश्रुतेरुच्छिष्टव्यतिरिक्तो विषयः सम्भवति तथापि सङ्कोचोऽपि तस्या अविशेषप्रवृत्ताया आनुमानिकादाचारादयुक्तः॥ ८॥  
+अनुमानाय प्रभवतीत्यानुमानिकः । आचाराद्धि श्रुतिः स्मृतिर्वाऽनुमीयते । तस्मादानुमानिकादाचारात्प्रत्यक्षश्रुतिर्बलीयसी । तद्विरोधे तु नानुमातुं शक्यते,[१] 'अनुमानमबाधितम्' इति न्यायात् । एवं च ब्रुवता ब्रह्मचारिणः क्षारलवणादिप्रतिषेधः प्रत्यक्षब्राह्मणमूल इति दर्शितं भवति । यद्यपि क्षारादिप्रतिषेधश्रुतेरुच्छिष्टव्यतिरिक्तो विषयः सम्भवति तथापि सङ्कोचोऽपि तस्या अविशेषप्रवृत्ताया आनुमानिकादाचारादयुक्तः॥ ८॥  
 
-[^१]:
+[१]:
 
     अनुमानबाधित इति न्यायात्, इति. क. पु
 </details>
@@ -251,9 +254,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/09_dRshyate_chApi_pravRttikAraNam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/09_dRshyate_chApi_pravRttikAraNam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दृश्यते चापि प्रवृत्तिकारणम् ९
 </details>
@@ -265,9 +268,10 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-9. Besides (in this particular case) a (worldly) motive for the practice is apparent. [^4] 
+9. Besides (in this particular case) a (worldly) motive for the practice is apparent. [4] 
 
-[^4]:  'Though the text forbidding the use of pungent condiments salt, and the like refers to such substances if they are not leavings, still it is improper to assert, on the ground of the custom from which a permissive text may be inferred, that it (the existing text), which is general, must be restricted (to those cases only) where the forbidden substances are not leavings given by the teacher. (If an opponent should answer that) certainly there are also texts which contradict each other, such as "he takes" and "he does not take," and that therefore there is no reason why a text restricted (to the case in which forbidden substances are leavings of the teacher) should not be inferred. In order to answer (that plea), he (Āpastamba) says (Sūtra 9), "True, that would be right if no motive whatever could be discovered for that custom (to eat forbidden food which is given by the teacher). But a reason for this course of action exists."'--Haradatta.
+
+[4]:  'Though the text forbidding the use of pungent condiments salt, and the like refers to such substances if they are not leavings, still it is improper to assert, on the ground of the custom from which a permissive text may be inferred, that it (the existing text), which is general, must be restricted (to those cases only) where the forbidden substances are not leavings given by the teacher. (If an opponent should answer that) certainly there are also texts which contradict each other, such as "he takes" and "he does not take," and that therefore there is no reason why a text restricted (to the case in which forbidden substances are leavings of the teacher) should not be inferred. In order to answer (that plea), he (Āpastamba) says (Sūtra 9), "True, that would be right if no motive whatever could be discovered for that custom (to eat forbidden food which is given by the teacher). But a reason for this course of action exists."'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -276,12 +280,12 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 दृश्यते चापि प्रवृत्तिकारणम् ॥९॥  
 
 **प्रस्तावः**  
-ननु परस्परविरुद्धा अपि श्रुतय उपलभ्यन्ते [^२] 'गृह्णाति, न गृह्णाती'ति । तत्किमाचारात् सङ्कोचिका श्रुतिर्नानुमीयते ? अत आह—  
+ननु परस्परविरुद्धा अपि श्रुतय उपलभ्यन्ते [२] 'गृह्णाति, न गृह्णाती'ति । तत्किमाचारात् सङ्कोचिका श्रुतिर्नानुमीयते ? अत आह—  
 
 **टीका**  
 स्यादेव यद्ययमाचारोऽगृह्यमाणकारणः स्यात् । गृह्यते तु तत्र कारणम् ॥९॥  
 
-[^२]:  
+[२]:  
 
     अतिरात्रे षोडशिनं गृह्णाति, नातिरात्रे षोडशिनं गृह्णाति, इति श्रुतिभ्यामेकस्मिन्नेवातिरात्रसंस्थाके ज्योतिष्टोमे षोडशिसंज्ञस्य प्रहस्य ग्रहणाग्रहणयोः परस्परविरुद्धयोर्विधानात् तयोरपि श्रुत्योः परस्परं विरोधादिति भावः । उलूखलाकार उपर्यासेचनवान् पात्रविशेषो ग्रहः । खदिरवृक्षनिर्मितो ग्रहविशेषष्षोडशी। तस्य सोमरसेन पूरणं ग्रहणम् ।
 </details>
@@ -289,9 +293,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/10_prItirhy_upalabhyate.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/10_prItirhy_upalabhyate.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 प्रीतिर्ह्य् उपलभ्यते १०
 </details>
@@ -303,9 +307,10 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-10. For pleasure is obtained (by eating or using the forbidden substances). [^5] 
+10. For pleasure is obtained (by eating or using the forbidden substances). [5] 
 
-[^5]:  'What is that (reason)? [Sūtra 10] For to eat pungent condiments, salt, &c. gives pleasure to the eater, and therefore according to the maxim, I, 4, 12, 11, "That in case a custom has pleasure for its motive, there is no text of the holy law to authorise it," no text restricting (the prohibition of forbidden substances to the case in which a Brahmacārin does not receive them as leavings from his teacher) can be inferred (from the practice of eating such leavings).'--Haradatta.
+
+[5]:  'What is that (reason)? [Sūtra 10] For to eat pungent condiments, salt, &c. gives pleasure to the eater, and therefore according to the maxim, I, 4, 12, 11, "That in case a custom has pleasure for its motive, there is no text of the holy law to authorise it," no text restricting (the prohibition of forbidden substances to the case in which a Brahmacārin does not receive them as leavings from his teacher) can be inferred (from the practice of eating such leavings).'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -323,9 +328,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/11_pitur_jyeShThasya_cha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/11_pitur_jyeShThasya_cha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पितुर् ज्येष्ठस्य च भ्रातुर् उच्छिष्टं भोक्तव्यम् ११
 </details>
@@ -346,17 +351,17 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 पितुर्ज्येष्ठस्य च भ्रातुरुच्छिष्टं भोक्तव्यम् ॥ ११ ॥
 
 **टीका**  
-[^१]स्पष्टम् ॥ ११ ॥  
+[१]स्पष्टम् ॥ ११ ॥  
 
-[^१]: स्पष्टोऽर्थः इति० ग० पु.
+[१]: स्पष्टोऽर्थः इति० ग० पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/12_dharmavipratipattAv_abhojyam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/12_dharmavipratipattAv_abhojyam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 धर्म-विप्रतिपत्ताव् अभोज्यम् १२
 </details>
@@ -368,9 +373,10 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-12. If they act contrary to the law, he must not eat (their leavings). [^6] 
+12. If they act contrary to the law, he must not eat (their leavings). [6] 
 
-[^6]:  Another explanation of this Sūtra is given by Haradatta: 'If by eating their leavings he should commit a sin (because the food contains salt &c.), he shall not do it.'
+
+[6]:  Another explanation of this Sūtra is given by Haradatta: 'If by eating their leavings he should commit a sin (because the food contains salt &c.), he shall not do it.'
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -385,9 +391,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/13_sAyam_prAtar_udakumbham.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/13_sAyam_prAtar_udakumbham.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सायं प्रातर् उदकुम्भम् आहरेत् १३
 </details>
@@ -399,9 +405,10 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-13. In the evening and in the morning he shall fetch water in a vessel (for the use of his teacher). [^7] 
+13. In the evening and in the morning he shall fetch water in a vessel (for the use of his teacher). [7] 
 
-[^7]:  Manu II, 182.
+
+[7]:  Manu II, 182.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -416,9 +423,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/14_sadAraNyAd_edhAn_AhRtyAdho.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/14_sadAraNyAd_edhAn_AhRtyAdho.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सदारण्याद् एधान् आहृत्याधो निदध्यात् १४
 </details>
@@ -430,40 +437,41 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-14. Daily he shall fetch fuel from the forest, and place it on the floor (in his teacher's house). [^8] 
+14. Daily he shall fetch fuel from the forest, and place it on the floor (in his teacher's house). [8] 
 
-[^8]:  The reason for placing the fuel on the ground is, according to Haradatta, the fear lest, if placed on some shelf or the like, it should tumble down and injure the teacher's children. Others however, are of opinion that the wood which the pupil fetches daily, is not to be used by the teacher for cooking, but for the performance of the pupil's daily fire-offering. The reason for this interpretation is, that in the Gṛhya-sūtra, II, 24, the daily offering of fuel is enjoined with the same words. See Weber, Ind. Stud. X, 123; Manu II, 186.
+
+[8]:  The reason for placing the fuel on the ground is, according to Haradatta, the fear lest, if placed on some shelf or the like, it should tumble down and injure the teacher's children. Others however, are of opinion that the wood which the pupil fetches daily, is not to be used by the teacher for cooking, but for the performance of the pupil's daily fire-offering. The reason for this interpretation is, that in the Gṛhya-sūtra, II, 24, the daily offering of fuel is enjoined with the same words. See Weber, Ind. Stud. X, 123; Manu II, 186.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-[^२]सदाऽरण्यादेवानाहत्याऽधो निदध्यात् ॥१४॥  
+[२]सदाऽरण्यादेवानाहत्याऽधो निदध्यात् ॥१४॥  
 
 **टीका**  
 **सदा** प्रत्यहम् **अरण्यात्** न पित्रादि-गृहाद् **एधान्** काष्ठानि आचार्यगृहे पाकाद्यर्थम् आहरेत्, आहृत्य चाऽधो **निदध्यात्** अधोनिधानमाचार्यपुत्रादिषु बालेषु पतनशङ्कया।  
 
 अपर आह-  
-आत्मनस् समिदाधानार्थम्[^३] एधाहरणम् इति ।  
-उक्तं गृह्ये-[^४] एवम् अन्यस्मिन्न् अपि सदाऽरण्याद् एधानाहृत्य । इति। तद्-अनुवादेनाधोनिधानं विधीयते दृष्टार्थमदृष्टार्थं वेति ॥१४॥  
+आत्मनस् समिदाधानार्थम्[३] एधाहरणम् इति ।  
+उक्तं गृह्ये-[४] एवम् अन्यस्मिन्न् अपि सदाऽरण्याद् एधानाहृत्य । इति। तद्-अनुवादेनाधोनिधानं विधीयते दृष्टार्थमदृष्टार्थं वेति ॥१४॥  
 
-[^२]:
+[२]:
 
     "तस्मात् ब्रह्मचार्यहरहस्समिध आहृत्य सायं प्रातरग्निं परिचरेत्, नोपर्युपसादयेत्, अधः प्रतिष्ठापयेत्” (गोप १ २.६.) इति गोपथब्राह्मणम् ॥  
 
-[^३]:
+[३]:
 
     इध्माहरणं इति क, ख. पु.  
 
-[^४]: आप० गृ० ११. २२.
+[४]: आप० गृ० ११. २२.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/15_nAstam_ite_samiddhAro.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/15_nAstam_ite_samiddhAro.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नास्तम् इते समिद्धारो गच्छेत् १५
 </details>
@@ -484,17 +492,18 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 नास्तमिते समिद्धारो गच्छेत् ॥ १५ ॥  
 
 **टीका**  
-अस्तमित आदित्ये समिध आहर्तुं न गच्छेत् ; चोरव्याघ्रादिसम्भवात् । 'समिद्धार' इति [^५] 'अण् कर्मणि चे'ति तुमर्थेऽण्प्रत्ययः ॥ १५ ॥  
+अस्तमित आदित्ये समिध आहर्तुं न गच्छेत् ; चोरव्याघ्रादिसम्भवात् । 'समिद्धार' इति [५] 'अण् कर्मणि चे'ति तुमर्थेऽण्प्रत्ययः ॥ १५ ॥  
 
-[^५]: पा० सू० ३. ३. १२.
+
+[५]: पा० सू० ३. ३. १२.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/16_agnim_iddhvA_parisamUhya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/16_agnim_iddhvA_parisamUhya.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अग्निम् **इद्ध्वा**  
 परिसमूह्य +++(मार्जयित्वा)+++  
@@ -509,9 +518,10 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-16. After having kindled the fire, and having swept the ground around (the altar), he shall place [^9]  the sacred fuel on the fire every morning and evening, according to the prescription (of the Gṛhya-sūtra).
+16. After having kindled the fire, and having swept the ground around (the altar), he shall place [9]  the sacred fuel on the fire every morning and evening, according to the prescription (of the Gṛhya-sūtra).
 
-[^9]:  Some explain, instead of 'after having swept the ground around the altar,' &c., 'after having raked the scattered brands into a heap.'--Haradatta.
+
+[9]:  Some explain, instead of 'after having swept the ground around the altar,' &c., 'after having raked the scattered brands into a heap.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -520,17 +530,17 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 अग्निमिध्वा परिसमूह्य समिध आदध्यात्सायंप्रातर्यथोपदेशम् ॥ १६ ॥  
 
 **टीका**  
-परिसमूहनं परितो मार्जनम् । विप्रकीर्णस्याग्ने[^६]रेकीकरणमित्यन्ये । यथोपदेशं यथा गृह्य उक्तं तथा समिध आदध्यात् । गृह्ये विहितमपि समिदाधानं विधीयते सर्वाचरणार्थम् । सायं प्रातरित्यादिकान्विशेषाः न वक्ष्यामीति च ॥ १६ ॥  
+परिसमूहनं परितो मार्जनम् । विप्रकीर्णस्याग्ने[६]रेकीकरणमित्यन्ये । यथोपदेशं यथा गृह्य उक्तं तथा समिध आदध्यात् । गृह्ये विहितमपि समिदाधानं विधीयते सर्वाचरणार्थम् । सायं प्रातरित्यादिकान्विशेषाः न वक्ष्यामीति च ॥ १६ ॥  
 
-[^६]: राशीकरणमित्यन्ये इति ख० ग० पु.
+[६]: राशीकरणमित्यन्ये इति ख० ग० पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/17_sAyam_evAgnipUjety_eke.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/17_sAyam_evAgnipUjety_eke.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सायम् एवाग्नि-पूजेत्य् एके १७
 </details>
@@ -557,9 +567,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/18_samiddham_agnim_pANinA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/18_samiddham_agnim_pANinA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 समिद्धम् अग्निं  
 पाणिना परिसमूहेन् - न समूहन्या १८
@@ -572,9 +582,10 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-18. He shall sweep the place around the fire after it has been made to burn (by the addition of fuel), with his hand, and not with the broom (of Kuśa grass). [^10] 
+18. He shall sweep the place around the fire after it has been made to burn (by the addition of fuel), with his hand, and not with the broom (of Kuśa grass). [10] 
 
-[^10]:  Āp. Gṛ. Sū. II, 22.
+
+[10]:  Āp. Gṛ. Sū. II, 22.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -589,9 +600,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/19_prAk_tu_yAthAkAmI.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/19_prAk_tu_yAthAkAmI.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 प्राक् तु याथाकामी १९
 </details>
@@ -618,9 +629,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/20_nAgnyudakasheSheNa_vRthAkarmANi_kurvItA-.achAmed.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/20_nAgnyudakasheSheNa_vRthAkarmANi_kurvItA-.achAmed.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नाग्न्य्-उदक-शेषेण वृथा-कर्माणि कुर्वीताऽऽचामेद् वा २०
 </details>
@@ -632,9 +643,10 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-20. He shall not perform non-religious acts with the residue of the water employed for the fire-worship, nor sip it. [^11] 
+20. He shall not perform non-religious acts with the residue of the water employed for the fire-worship, nor sip it. [11] 
 
-[^11]:  During the fire-worship water is wanted for sprinkling the altar in various ways.
+
+[11]:  During the fire-worship water is wanted for sprinkling the altar in various ways.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -649,9 +661,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/21_pANisanxubdhenodakenaikapANyA-.avarjitena_cha_nAchAmet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/21_pANisanxubdhenodakenaikapANyA-.avarjitena_cha_nAchAmet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पाणि-संक्षुब्धेनोदकेनैक-पाण्याऽऽवर्जितेन च नाचामेत् २१
 </details>
@@ -672,9 +684,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 पाणिसंक्षुब्धेनोदकेनैकपाण्यावर्जितेन च नाऽऽचामेत् ॥ २१ ॥  
 
 **टीका**  
-पाणिसंक्षुब्धं [^१]पाणिना संक्षोभितं तेनोदकेन नाऽऽचामेत् । इदं तटाकादिषु स्वयमाचमने । यदा पर आचामयति, तदैकेन पाणिना यदावर्जितं तेन नाऽऽचामेत्। किं तु उभाभ्यां हस्ताभ्यां करकादि गृहीत्वा यदावर्जितमुदकं, तेनैवाऽऽचामेत् । एवं च स्वयं वामहस्तावर्जितेनापि नाचामेत् । ( अलाबुपात्रेण नालिकेरजेन वैणवेन चर्ममयेन ताम्रमयेन वा पात्रेण स्वयमाचमनमाचरन्ति शिष्टाः) ॥ २१ ॥  
+पाणिसंक्षुब्धं [१]पाणिना संक्षोभितं तेनोदकेन नाऽऽचामेत् । इदं तटाकादिषु स्वयमाचमने । यदा पर आचामयति, तदैकेन पाणिना यदावर्जितं तेन नाऽऽचामेत्। किं तु उभाभ्यां हस्ताभ्यां करकादि गृहीत्वा यदावर्जितमुदकं, तेनैवाऽऽचामेत् । एवं च स्वयं वामहस्तावर्जितेनापि नाचामेत् । ( अलाबुपात्रेण नालिकेरजेन वैणवेन चर्ममयेन ताम्रमयेन वा पात्रेण स्वयमाचमनमाचरन्ति शिष्टाः) ॥ २१ ॥  
 
-[^१]:  
+[१]:  
 
     कुम्भादिगतमित्यधिकं ध. पु. () एतच्चिन्हान्तर्गतो भागः ख. पुस्तके नास्ति।
 </details>
@@ -682,9 +694,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/22_svapna~n_cha_varjayet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/22_svapna~n_cha_varjayet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 स्वप्नं च वर्जयेत् २२
 </details>
@@ -705,9 +717,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 स्वप्नं च वर्जयेत् ॥ २२ ॥  
 
 **टीका**  
-पूर्व'मदिवास्वापी'(१. २. २८)त्यनेन [^२]दिवास्वापः प्रतिषिद्धः। अनेन रात्रावपि यावदाचार्यों न स्वपिति, तावन्तं कालं स्वापः प्रतिषिध्यते।  स्वप्नकथनं वर्जयेदित्येके ॥ २२ ॥  
+पूर्व'मदिवास्वापी'(१. २. २८)त्यनेन [२]दिवास्वापः प्रतिषिद्धः। अनेन रात्रावपि यावदाचार्यों न स्वपिति, तावन्तं कालं स्वापः प्रतिषिध्यते।  स्वप्नकथनं वर्जयेदित्येके ॥ २२ ॥  
 
-[^२]:  
+[२]:  
 
     दिवास्वापप्रतिषेधः इति, क. पु.
 </details>
@@ -715,9 +727,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/23_athAharaharAchArya~N_gopAyed_dharmArthayuktaiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/23_athAharaharAchArya~N_gopAyed_dharmArthayuktaiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अथाहरहराचार्यं गोपायेद् धर्मार्थयुक्तैः कर्मभिः २३
 </details>
@@ -729,9 +741,10 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-23. Then (after having risen) he shall assist his teacher daily by acts tending to the acquisition of spiritual merit and of wealth. [^12] 
+23. Then (after having risen) he shall assist his teacher daily by acts tending to the acquisition of spiritual merit and of wealth. [12] 
 
-[^12]:  Acts tending to the acquisition of merit are here--collecting sacred fuel, Kuśa grass, and flowers for sacrifices. Acts tending to the acquisition of wealth are--gathering fuel for cooking, &c. Manu II, 182; Weber, Ind. Stud. X, 123 and 124.
+
+[12]:  Acts tending to the acquisition of merit are here--collecting sacred fuel, Kuśa grass, and flowers for sacrifices. Acts tending to the acquisition of wealth are--gathering fuel for cooking, &c. Manu II, 182; Weber, Ind. Stud. X, 123 and 124.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -740,9 +753,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 अथाऽहरहराचार्यं गोपायेद्धार्थयुक्तः कर्मभिः ॥ २३ ॥  
 
 **टीका**  
-अथ स्वप्नस्य प्रकृतत्वात् स्वप्नानन्तरं ब्राह्मे मुहूर्त उत्थायेत्यर्थः । अहरहः नित्यमाचार्यं गोपायेत् रक्षेत् । किं दण्डादि गृहीत्वा ? नेत्याह— धर्मार्थयुक्तैः कर्मभिः । धर्मयुक्तानि कर्माणि समित्कुशपुष्पाहरणादीनि, अर्थयुक्तानि [^१]युग्यघासाहरणादीनि ॥ २३ ॥  
+अथ स्वप्नस्य प्रकृतत्वात् स्वप्नानन्तरं ब्राह्मे मुहूर्त उत्थायेत्यर्थः । अहरहः नित्यमाचार्यं गोपायेत् रक्षेत् । किं दण्डादि गृहीत्वा ? नेत्याह— धर्मार्थयुक्तैः कर्मभिः । धर्मयुक्तानि कर्माणि समित्कुशपुष्पाहरणादीनि, अर्थयुक्तानि [१]युग्यघासाहरणादीनि ॥ २३ ॥  
 
-[^१]:
+[१]:
 
     एधसां हरणादीनि इति घ. पु.
 </details>
@@ -750,9 +763,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/24_sa_guptvA_saMvishanbrUyAddharmagopAyamAjUgupamahamiti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/24_sa_guptvA_saMvishanbrUyAddharmagopAyamAjUgupamahamiti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 स गुप्त्वा संविशन्ब्रूयाद्धर्मगोपायमाजूगुपमहमिति २४
 </details>
@@ -764,38 +777,40 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-24. Having served (his teacher during the day in this manner, he shall say when going to bed): I have protected the protector of the law (my teacher). [^13] 
+24. Having served (his teacher during the day in this manner, he shall say when going to bed): I have protected the protector of the law (my teacher). [13] 
 
-[^13]:  Another explanation of the words spoken by the student is, 'O law, I have protected him; protect thou me.' See also Gopatha-brāhmaṇa, 1, 2, 4.
+
+[13]:  Another explanation of the words spoken by the student is, 'O law, I have protected him; protect thou me.' See also Gopatha-brāhmaṇa, 1, 2, 4.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-[^२] स गुप्त्वा संविशन् ब्रूया'द्धर्म गोपाय
+[२] स गुप्त्वा संविशन् ब्रूया'द्धर्म गोपाय
 माजूगुपमह'मिति ॥ २४ ॥  
 
 **टीका**  
-स[^३]ब्रह्मचारी धर्मार्थयुक्तैः कर्मभिर्यावदुत्थानात् यावदस्य संवेशनात् एवमाचार्यं गुप्त्वा सविशन् शयनं भजन् [^४] 'धर्मगोपायमाजूगुपमह'मितीमं मन्त्रं ब्रूयात् । धर्मं गोपायतीति धर्मगोपाय । आचार्यः तमहमाजूगुपमाभिमूख्येन रक्षितवानस्मि, इदानीं तु संविशामीति मन्त्रार्थः ।  
+स[३]ब्रह्मचारी धर्मार्थयुक्तैः कर्मभिर्यावदुत्थानात् यावदस्य संवेशनात् एवमाचार्यं गुप्त्वा सविशन् शयनं भजन् [४] 'धर्मगोपायमाजूगुपमह'मितीमं मन्त्रं ब्रूयात् । धर्मं गोपायतीति धर्मगोपाय । आचार्यः तमहमाजूगुपमाभिमूख्येन रक्षितवानस्मि, इदानीं तु संविशामीति मन्त्रार्थः ।  
 अपर आह- हे धर्म मा मां गोपाय रक्ष यस्मादहं आजूगुपमहमाचार्यमेतावन्तं कालमिति ॥ २४॥  
 
-[^२]:
+
+[२]:
 
     "स यदहरहराचार्यकुलेऽनुष्ठिते सोऽनुष्ठाय ब्रूयात-धर्मगुप्तो मा गोपायेति धर्मो हैनं गुप्तो गोपायेति" इति गोपथब्राह्मणम् ( गो० ब्रा० १. २, ४.)  
 
-[^३]:
+[३]:
 
     न्याय्यादुत्थानान्न्याय्याच्च संवेशनात्, इति क. ख.   पु. अन्यायात्....."दन्याय्याच...* *इति. ड पु.   
 
-[^४]: यावदुपात्त एवायं मन्त्रः।
+[४]: यावदुपात्त एवायं मन्त्रः।
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/25_pramAdAdAchAryasya_buddhipUrvaM_vA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/25_pramAdAdAchAryasya_buddhipUrvaM_vA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 प्रमादादाचार्यस्य बुद्धिपूर्वं वा नियमातिक्रमं रहसि बोधयेत् २५
 </details>
@@ -822,9 +837,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/26_anivRttau_svaya~N_karmANyArabheta.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/26_anivRttau_svaya~N_karmANyArabheta.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अनिवृत्तौ स्वयं कर्माण्यारभेत २६
 </details>
@@ -836,9 +851,10 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-26. If (the teacher) does not cease (to transgress), he himself shall perform the religious acts (which ought to be performed by the former); [^14] 
+26. If (the teacher) does not cease (to transgress), he himself shall perform the religious acts (which ought to be performed by the former); [14] 
 
-[^14]:  Compare above, I, 1, 1, 13.
+
+[14]:  Compare above, I, 1, 1, 13.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -853,9 +869,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/27_nivartayedvA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/27_nivartayedvA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 निवर्तयेद्वा २७
 </details>
@@ -882,9 +898,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/28_atha_yaH_pUrvotthAyI.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/28_atha_yaH_pUrvotthAyI.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अथ यः पूर्वोत्थायी जघन्यसंवेशी तमाहुर्न स्वपितीति २८
 </details>
@@ -912,9 +928,9 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/29_sa_ya_evam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/01/04/29_sa_ya_evam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 स य एवं प्रणिहितात्मा ब्रह्मचार्यत्रैवास्य सर्वाणि कर्माणि फलवन्त्यवाप्तानि भवन्ति यान्यपि गृहमेधे २९
 </details>
@@ -926,9 +942,10 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-29. The student who thus entirely fixes his mind there (in the teacher's family), has thereby performed all acts which yield rewards (such as the Jyotiṣṭoma), and also those which must be performed by a householder. [^15] 
+29. The student who thus entirely fixes his mind there (in the teacher's family), has thereby performed all acts which yield rewards (such as the Jyotiṣṭoma), and also those which must be performed by a householder. [15] 
 
-[^15]:  The Sūtra refers to a naiṣṭhika brahmacārin or professed student, who never leaves his teacher's family, and never enters any other order; and it declares his merit to be equal to that of one who becomes a householder. Manu II, 243, 244; Yājñ. I, 49, 50.
+
+[15]:  The Sūtra refers to a naiṣṭhika brahmacārin or professed student, who never leaves his teacher's family, and never enters any other order; and it declares his merit to be equal to that of one who becomes a householder. Manu II, 243, 244; Yājñ. I, 49, 50.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -937,19 +954,21 @@ If he obtains other things (besides food, such as cattle or fuel, and gives them
 स य एवं प्रणिहितात्मा ब्रह्मचार्यत्रैवास्थ सर्वाणि कर्माणि फलवन्त्यवाप्तानि भवन्ति यान्यपि गृहमेधे ॥२९॥  
 
 **टीका**  
-'आचार्याधीनः स्या'दित्यारभ्य यस्य नियमा उक्ताः, स ब्रह्मचारी, एवमुक्तेन प्रकारेण, प्रणिहितात्मा प्रकर्षेण निहित आचार्यकुले स्थापित आत्मा येन स तथोक्तः । प्रकर्षश्च[^१]आत्मनस्तत्रैव शरीरन्यासः । वक्ष्यति [^२]आचार्यकुले शरीरन्यासः" इति । अस्यैवंविधस्य ब्रह्म चारिणः अत्रैव ब्रह्मचर्याश्रमे सर्वाणि फलवन्ति ज्योतिष्टोमादीनि कर्माण्यवाप्तानि भवन्ति । तत्फलावाप्तिरेव तदवाप्तिः । यान्यपि कर्माणि गृहमेधे गृह्यशास्त्रे विवाहाद्यष्टकान्तानि, तान्यवाप्तानि भवन्ति । तदेवं नैष्ठिकब्रह्मचारिविषयमिदं सूत्रम् ॥ २९ ॥   
+'आचार्याधीनः स्या'दित्यारभ्य यस्य नियमा उक्ताः, स ब्रह्मचारी, एवमुक्तेन प्रकारेण, प्रणिहितात्मा प्रकर्षेण निहित आचार्यकुले स्थापित आत्मा येन स तथोक्तः । प्रकर्षश्च[१]आत्मनस्तत्रैव शरीरन्यासः । वक्ष्यति [२]आचार्यकुले शरीरन्यासः" इति । अस्यैवंविधस्य ब्रह्म चारिणः अत्रैव ब्रह्मचर्याश्रमे सर्वाणि फलवन्ति ज्योतिष्टोमादीनि कर्माण्यवाप्तानि भवन्ति । तत्फलावाप्तिरेव तदवाप्तिः । यान्यपि कर्माणि गृहमेधे गृह्यशास्त्रे विवाहाद्यष्टकान्तानि, तान्यवाप्तानि भवन्ति । तदेवं नैष्ठिकब्रह्मचारिविषयमिदं सूत्रम् ॥ २९ ॥   
 
-[^१]:
+
+[१]:
 
     आन्तात्तत्रैव शरीरन्यासः इति ख. पु. अन्ततस्तत्रैव, इति, घ. पु.  
 
-[^२]: आप० ध० २. २१. ६.  
+[२]: आप० ध० २. २१. ६.  
+
 
 इत्यापस्तम्बीये धर्मसूत्रे चतुर्थी कण्डिका ॥४॥  
 ----  
-इत्यापस्तम्बधर्मसूत्रवृत्तौ[^३] हरदत्तविरचितायामुज्वलायां
+इत्यापस्तम्बधर्मसूत्रवृत्तौ[३] हरदत्तविरचितायामुज्वलायां
 प्रथमप्रश्ने प्रथमः पटलः ॥ १ ॥  
-[^३]: हरदत्तमिश्रविरचितायां इति क. पु.
+[३]: हरदत्तमिश्रविरचितायां इति क. पु.
 </details>
 </details>
 

@@ -36,7 +36,7 @@ unicode_script: devanagari
 ## व्याख्या
 - बोधायनीय-गृह्य-शेषे [अत्र](https://archive.org/stream/bodhayana/bodhayana%20grihya%20sutra#page/n143/mode/2up)।
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/gRhya-sheSha-sUtrANi/1/10_puNyAhaH">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/gRhya-sheSha-sUtrANi/1/10_puNyAhaH">
 अथ प्रथमप्रश्ने दशमोऽध्यायः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -52,7 +52,7 @@ unicode_script: devanagari
 </details>
 </details>
 
-###### स्थितिः
+### स्थितिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शुचौ समे देशे दर्भन् दूर्वां धारयमाणाः  
@@ -86,7 +86,7 @@ unicode_script: devanagari
 </details>
 </details>
 
-###### कुम्भार्चनादि
+### कुम्भार्चनादि
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -104,7 +104,7 @@ unicode_script: devanagari
 </details>
 </details>
 
-###### विप्रार्चनम्
+### विप्रार्चनम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -191,7 +191,7 @@ unicode_script: devanagari
 </details>
 </details>
 
-###### अभिमन्त्रणम्
+### अभिमन्त्रणम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -259,7 +259,7 @@ unicode_script: devanagari
 </details>
 </details>
 
-###### वाचनम्
+### वाचनम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -382,7 +382,7 @@ unicode_script: devanagari
 </details>
 </details>
 
-###### प्रोक्षणान्तम्
+### प्रोक्षणान्तम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ व्याहृतिभिर् भूमौ जलं विसृज्योपविश्य  

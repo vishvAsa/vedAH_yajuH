@@ -2,9 +2,9 @@
 title = "१९ पुष्ट्यर्थः"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/01_gaurasarShapANA~n_chUrNAni_kArayitvA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/01_gaurasarShapANA~n_chUrNAni_kArayitvA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 गौर-सर्षपाणां चूर्णानि कारयित्वा  
 तैः पाणि-पादं प्रक्षाल्य  
@@ -21,9 +21,10 @@ title = "१९ पुष्ट्यर्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-1. Shall cause to be prepared powder of white mustard-seeds, cause his hands, feet, ears, and mouth to be rubbed with that, and shall eat (the remainder). If the wind does not blow too violently, he shall eat sitting, silent and his face turned towards the south, on a seat (facing the) same (direction)the first alternative is the skin of a he-goat. [^1] 
+1. Shall cause to be prepared powder of white mustard-seeds, cause his hands, feet, ears, and mouth to be rubbed with that, and shall eat (the remainder). If the wind does not blow too violently, he shall eat sitting, silent and his face turned towards the south, on a seat (facing the) same (direction)the first alternative is the skin of a he-goat. [1] 
 
-[^1]:  19. The ceremony which is here described, may also be performed daily. If the reading prāsya is adopted, the translation must run thus: 'and he shall scatter (the remainder of the powder). If the wind,' &c.
+
+[1]:  19. The ceremony which is here described, may also be performed daily. If the reading prāsya is adopted, the translation must run thus: 'and he shall scatter (the remainder of the powder). If the wind,' &c.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -32,17 +33,17 @@ title = "१९ पुष्ट्यर्थः"
 गौरसर्षपाणां चूर्णानि कारयित्वा तैः पाणिपादं प्रक्षाल्य मुखं कर्णौ प्राश्य च यद्वातो नातिवाति तदा सनोऽजिनं वस्तस्य प्रथमः कल्पो वाग्यतो दक्षिणामुखो भुञ्जीत ॥ १॥  
 
 **टीका**  
-पुष्टिकामः पुरुषो वक्ष्यमाणं प्रयोगं कुर्यात् । तिष्येण[^१] "नक्षत्रे च लुपी"त्यधिकरणे तृतीया । तिष्ये नक्षत्रे गौराणां सर्षपाणां चूर्णानि कर्मकरैः कारयेत् । कारयित्वा तच्चूर्णैः पाणी पादौ प्रक्षाल्य मुखं कर्णौ च प्रक्षाल्य चूर्णशेषं प्राश्नीयात् । प्रास्येदिति पाठे प्रास्येत् विकिरेत् । एतावत् प्रतितिष्यं विशेषकृत्यम् । परं तु प्रत्यहं कर्तव्यम् । प्राश्य च यदासनं वातो नातिवाति अधो नातीत्य वाति तदासनस्तादृशासनः भुञ्जीतेति वक्ष्यमाणेन सम्बन्धः। तत्र वस्ताजिनमासनं स्यादिति मुख्य कल्पः । वाग्यतो दक्षिणां दिशमभिमुखो भुञ्जीत ॥ १॥  
+पुष्टिकामः पुरुषो वक्ष्यमाणं प्रयोगं कुर्यात् । तिष्येण[१] "नक्षत्रे च लुपी"त्यधिकरणे तृतीया । तिष्ये नक्षत्रे गौराणां सर्षपाणां चूर्णानि कर्मकरैः कारयेत् । कारयित्वा तच्चूर्णैः पाणी पादौ प्रक्षाल्य मुखं कर्णौ च प्रक्षाल्य चूर्णशेषं प्राश्नीयात् । प्रास्येदिति पाठे प्रास्येत् विकिरेत् । एतावत् प्रतितिष्यं विशेषकृत्यम् । परं तु प्रत्यहं कर्तव्यम् । प्राश्य च यदासनं वातो नातिवाति अधो नातीत्य वाति तदासनस्तादृशासनः भुञ्जीतेति वक्ष्यमाणेन सम्बन्धः। तत्र वस्ताजिनमासनं स्यादिति मुख्य कल्पः । वाग्यतो दक्षिणां दिशमभिमुखो भुञ्जीत ॥ १॥  
 
-[^१]: पा०सू० २. ३.४५,
+[१]: पा०सू० २. ३.४५,
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/02_anAyuShyan_tvevammukhasya_bhojanam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/02_anAyuShyan_tvevammukhasya_bhojanam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 > अनायुष्यं त्व् एवं-मुखस्य भोजनं मातुर्  
 
@@ -56,9 +57,10 @@ title = "१९ पुष्ट्यर्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-2. But they declare, that the life of the mother of that person who eats at this ceremony, his face turned in that direction, will be shortened. [^2] 
+2. But they declare, that the life of the mother of that person who eats at this ceremony, his face turned in that direction, will be shortened. [2] 
 
-[^2]:  'Therefore those whose mothers are alive should not perform this ceremony.'--Haradatta.
+
+[2]:  'Therefore those whose mothers are alive should not perform this ceremony.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -73,9 +75,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/03_audumbarashchamasaH_suvarNanAbhaH_prashAstaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/03_audumbarashchamasaH_suvarNanAbhaH_prashAstaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 औदुम्बरश् चमसः सुवर्ण-नाभः प्रशास्तः ३
 </details>
@@ -102,9 +104,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/04_na_chAnyenApi_bhoktavyaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/04_na_chAnyenApi_bhoktavyaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न चान्येनापि भोक्तव्यः ४
 </details>
@@ -116,9 +118,10 @@ title = "१९ पुष्ट्यर्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-4. And nobody else shall eat out of that vessel. [^3] 
+4. And nobody else shall eat out of that vessel. [3] 
 
-[^3]:  If the masculine bhoktavyaḥ is used instead of bhoktavyam, the participle must be construed with camasaḥ.
+
+[3]:  If the masculine bhoktavyaḥ is used instead of bhoktavyam, the participle must be construed with camasaḥ.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -133,9 +136,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/05_yAvadgrAsaM_sannayan.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/05_yAvadgrAsaM_sannayan.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यावद्-ग्रासं संनयन् ५
 </details>
@@ -147,9 +150,10 @@ title = "१९ पुष्ट्यर्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-5. He shall make a lump of as much (food) as he can swallow (at once). [^4] 
+5. He shall make a lump of as much (food) as he can swallow (at once). [4] 
 
-[^4]:  The verbum finitum, which according to the Sanskrit text ought to be taken with the participle saṃnayan, is grasīta, Sūtra 9.
+
+[4]:  The verbum finitum, which according to the Sanskrit text ought to be taken with the participle saṃnayan, is grasīta, Sūtra 9.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -164,9 +168,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/06_askandayan.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/06_askandayan.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अस्कन्दयन् ६
 </details>
@@ -193,9 +197,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/07_nApajahIta.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/07_nApajahIta.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नापजहीत +++(सव्य-पाणिना पात्रम्)+++ ७
 </details>
@@ -222,9 +226,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/08_apajahIta_vA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/08_apajahIta_vA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अपजहीत वा +++(प्राणाहुत्य्-ऊर्ध्वम्)+++८
 </details>
@@ -236,9 +240,10 @@ title = "१९ पुष्ट्यर्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-8. Or he may let it go. [^5] 
+8. Or he may let it go. [5] 
 
-[^5]:  'Why is this second alternative mentioned, as (the first Sūtra) suffices? True. But according to the maxim that "restrictions are made on account of the continuance of an action once begun," the meaning of this second Sūtra is that he shall p. 150 continue to the end to handle the vessel (in that manner in which) he has handled it when eating for the first time.'--Haradatta.
+
+[5]:  'Why is this second alternative mentioned, as (the first Sūtra) suffices? True. But according to the maxim that "restrictions are made on account of the continuance of an action once begun," the meaning of this second Sūtra is that he shall p. 150 continue to the end to handle the vessel (in that manner in which) he has handled it when eating for the first time.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -253,9 +258,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/09_kRtsna~N_grAsa~N_grasIta.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/09_kRtsna~N_grAsa~N_grasIta.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 कृत्स्नं ग्रासं ग्रसीत सहाङ्गुष्ठम् ९
 </details>
@@ -283,9 +288,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/10_na_cha_mukhashabda~N.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/10_na_cha_mukhashabda~N.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न च मुख-शब्दं कुर्यात् १०
 </details>
@@ -312,9 +317,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/11_pANi~n_cha_nAvadhUnuyAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/11_pANi~n_cha_nAvadhUnuyAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पाणिं च नावधूनुयात् ११
 </details>
@@ -341,9 +346,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/12_Achamya_chordhvau_pANI.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/12_Achamya_chordhvau_pANI.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आचम्य चोर्ध्वौ पाणी धारयेद् आ प्रोदकी-भावात् +++(=शुष्कभावात्)+++ १२
 </details>
@@ -370,9 +375,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/13_tato.agnimupaspRshet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/13_tato.agnimupaspRshet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ततो ऽग्निम् उपस्पृशेत् १३
 </details>
@@ -399,9 +404,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/14_divA_cha_na.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/14_divA_cha_na.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दिवा च न भुञ्जीतान्यन् मूलफलेभ्यः १४
 </details>
@@ -428,9 +433,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/15_sthAlIpAkAnudeshyAni_cha_varjayet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/15_sthAlIpAkAnudeshyAni_cha_varjayet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 स्थालीपाक+++(दान-)++++अनुदेश्यानि +++(=देवपितृभ्यः सङ्कल्पितानि)+++ च वर्जयेत् १५
 </details>
@@ -451,7 +456,7 @@ title = "१९ पुष्ट्यर्थः"
 स्थालीपाकानुदेश्यानि च वर्जयेत् ॥ ११ ॥  
 
 **टीका**  
-[^१]'तेन सर्पिष्मता ब्राह्मणं भोजये'दित्यादौ ब्राह्मणो भूत्वा न भुञ्जीत अनुदेश्यानि च पितृभ्यो देवताभ्यश्च सङ्कलिपनानि च न भुञ्जीत  ॥११॥  
+[१]'तेन सर्पिष्मता ब्राह्मणं भोजये'दित्यादौ ब्राह्मणो भूत्वा न भुञ्जीत अनुदेश्यानि च पितृभ्यो देवताभ्यश्च सङ्कलिपनानि च न भुञ्जीत  ॥११॥  
 
 १. आप०गृ० ७. १५.
 </details>
@@ -459,9 +464,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/16_sottarAchChAdanashchaiva_yajnopavItI_bhunjIta.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/16_sottarAchChAdanashchaiva_yajnopavItI_bhunjIta.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सोत्तराच्छादनश् चैव यज्ञोपवीती +++(=उत्तरीयं यज्ञोपवीतवत् कृत्वा)+++ भुञ्जीत १६
 </details>
@@ -473,9 +478,10 @@ title = "१९ पुष्ट्यर्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-16. He shall eat wearing his upper garment over his left shoulder and under his right arm. [^6] 
+16. He shall eat wearing his upper garment over his left shoulder and under his right arm. [6] 
 
-[^6]:  Haradatta remarks that some allow, according to II, 2, 4, 22, the sacred thread to be substituted, and others think that both the thread and the garment should be worn over the left shoulder and under the right arm.
+
+[6]:  Haradatta remarks that some allow, according to II, 2, 4, 22, the sacred thread to be substituted, and others think that both the thread and the garment should be worn over the left shoulder and under the right arm.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -490,9 +496,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/17_naiyyamikan_tu_shrAddhaM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/17_naiyyamikan_tu_shrAddhaM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नैय्यमिकं +++(→मासि मासि क्रियमाणं)+++ तु श्राद्धं स्नेहवद्  
 एव दद्यात् १७
@@ -520,9 +526,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/18_sarpirmAMsamiti_prathamaH_kalpaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/18_sarpirmAMsamiti_prathamaH_kalpaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सर्पिर् मांसम् इति प्रथमः कल्पः १८
 </details>
@@ -552,9 +558,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/19_abhAve_tailaM_shAkamiti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/19_abhAve_tailaM_shAkamiti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अभावे तैलं शाकम् इति १९
 </details>
@@ -581,9 +587,9 @@ title = "१९ पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/20_maghAsu_chAdhikaM_shrAddhakalpena.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/19/20_maghAsu_chAdhikaM_shrAddhakalpena.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 मघासु चाधिकं श्राद्ध-कल्पेन  
 सर्पिर् ब्राह्मणान् भोजयेत् २०

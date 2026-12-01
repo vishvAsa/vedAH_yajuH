@@ -163,8 +163,8 @@ Having undertaken and led forward the sacrifice, he proceeds.
 </details>
 
 ## अपाम् प्रणयनम्
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/brAhmaNam/sarva-prastutiH/3/2_darsha-pUrNa-mAsAdi/04_havir-nirvApaH/apaH_praNayati.md">
-<details open><summary><h2>अपः प्रणयति …{Loading}…</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/brAhmaNam/sarva-prastutiH/3/2_darsha-pUrNa-mAsAdi/04_havir-nirvApaH/apaH_praNayati.md">
+<details open><summary><h3>अपः प्रणयति …{Loading}…</h3></summary>
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपᳶ᳓ प्र᳓णयति ।

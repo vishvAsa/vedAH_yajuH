@@ -383,9 +383,9 @@ Yajus (Om) is the representative of knowledge of the three Vedas; this is the sp
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/164/39_Rcho_axare.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/164/39_Rcho_axare.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 ऋचो᳓ अक्ष᳓रे परमे᳓ वि᳓ओमन्  
 य᳓स्मिन् देवा᳓ अ᳓धि वि᳓श्वे निषेदुः᳓  
@@ -395,9 +395,9 @@ Yajus (Om) is the representative of knowledge of the three Vedas; this is the sp
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/39_Rcho_axare.md">
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/39_Rcho_axare.md">
 
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -821,12 +821,12 @@ Wer die Silbe Ric nicht kennt, auf der im höchsten Raum alle Götter ihren Sitz
 
 <details><summary>Whitney</summary>
 
-#### Translation
+**Translation**
 18. In the syllable of the verse (*ṛ́c*) in the highest firmament, on  
 which all the gods sat down: he who knoweth not that, what will he do  
 with the verse? they who know that sit together yonder.
 
-#### Notes
+**Notes**
 RV. ⌊vs. 39⌋ reads *imé* instead of *amī́* in **d**. O. combines *vidúṣ  
 ṭé* just before it. The verse is found also in TB. iii. 10. 9¹⁴ and TA.  
 ii. 11. 1—in both, with the RV. reading. Its *pratīka* occurs also in  
@@ -1287,9 +1287,9 @@ at the evening is the finishing of that sacrifice (Brahma-Yajna), begun in the m
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/02_svAdhyAya-brAhmaNAdi/namo_brahmaNe.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/02_svAdhyAya-brAhmaNAdi/namo_brahmaNe.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 (ॐ)  
 न᳓मो ब्र᳓ह्मणे+++(=वेदाय)+++, न᳓मो अस्त्वग्न᳓ये  
@@ -1486,8 +1486,8 @@ As to that this has been said:—
 "चित्र᳓न्देवा᳓नामु᳓दगाद् अ᳓नीकञ् च᳓क्षुर् मित्र᳓स्य व᳓रुणस्याग्नेः᳓ । आ᳓प्रा द्या᳓वापृथिवी᳓ अन्त᳓रिक्षँ सू᳓र्य आत्मा᳓ ज᳓गतस् तस्थु᳓षश्" चे᳓ति।
 </details>
 
-<div class="js_include collapsed" newlevelforh1="2" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/115/01_chitraM_devAnAmudagAdanIkaM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/115/01_chitraM_devAnAmudagAdanIkaM.md">
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सूर्यः
@@ -2001,13 +2001,13 @@ Prangend ist das Antlitz der Götter aufgegangen, das Auge von Mitra, Varuna, Ag
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 35. The wondrous front of the gods hath arisen, the eye of Mitra, of  
 Varuṇa, of Agni; he hath filled heaven-and-earth, the atmosphere; the  
 sun is the soul of the moving creation (*jágat*) and of the stationary  
 (*tasthivā́ṅs*).
 
-##### Notes
+**Notes**
 The verse is RV. i. 115. 1 (only variant *ā́: aprāḥ* in **c**), and it is  
 found almost everywhere else: thus, in SV. (i. 630: Nāigeya appendix),  
 VS. (vii. 42; xiii. 46), TS. (1. 4. 43¹; ii. 4. 14⁴), TB. (ii. 8. 7³),  

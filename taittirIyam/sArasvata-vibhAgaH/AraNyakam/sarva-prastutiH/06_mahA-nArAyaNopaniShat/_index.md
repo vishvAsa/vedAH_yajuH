@@ -59,8 +59,8 @@ Peace!
 
 ## 01.04
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="01_04">
-###### प्रजापतिः
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="01_04">
+### प्रजापतिः
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>भट्टभास्करः - अवतारिका</summary>
@@ -74,9 +74,9 @@ Peace!
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_04_guNa-kIrtanam/01_eSha_hi.md">
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_04_guNa-kIrtanam/01_eSha_hi.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 एष᳓ हि᳓ देवः᳓ प्रदि᳓शो᳓ ऽनु स᳓र्वाः  
 पू᳓र्वो हि᳓ जात᳓स्स᳓ उ ग᳓र्भे अन्तः᳓ ।  
@@ -87,9 +87,9 @@ Peace!
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/32/04_eSho_ha.md">
+<div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/32/04_eSho_ha.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>Griffith</summary>
 
 This very God pervadeth all the regions; yea, born aforetime, in the womb he dwelleth. He verily born and to be born hereafter meeteth his offspring, facing all directions.
@@ -329,9 +329,9 @@ This God is, verily, in all the quarters; He was born before and even he is in t
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_04_guNa-kIrtanam/02_vishvatash_chaxuruta.md">
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_04_guNa-kIrtanam/02_vishvatash_chaxuruta.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 विश्व᳓तश्-चक्षुर् उत᳓ विश्व᳓तो-मुखो  
 विश्व᳓तो-हस्त  उत᳓ विश्व᳓तस्-पात् ।  
@@ -342,9 +342,9 @@ This God is, verily, in all the quarters; He was born before and even he is in t
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/kAThakam/kaTha-kapiShTalAH/saMhitA/Rk/sarvASh_TIkAH/1_iThimikA/18_chamA/02/03_yo_vishvachaxuruta_vishvatomukho.md">
+<div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/kAThakam/kaTha-kapiShTalAH/saMhitA/Rk/sarvASh_TIkAH/1_iThimikA/18_chamA/02/03_yo_vishvachaxuruta_vishvatomukho.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 He who is all-seeing and facing all directions, with hands on all sides and feet on all sides,  
@@ -435,9 +435,9 @@ He has eyes all round, mouth all round, hands all round, feet all round; He bend
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_04_guNa-kIrtanam/03_venas_tat.md">
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_04_guNa-kIrtanam/03_venas_tat.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 वेन᳓स् त᳓त् **प᳓श्यन्** वि᳓श्वा भु᳓वनानि   
 **विद्वा᳓न्** य᳓त्र वि᳓श्वं **भ᳓वत्य्** ए᳓क-नीळम् ।  
@@ -448,9 +448,9 @@ He has eyes all round, mouth all round, hands all round, feet all round; He bend
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_04_guNa-kIrtanam/03_venas_tat.md">
+<div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_04_guNa-kIrtanam/03_venas_tat.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Learned Vena, the learned Gandharva observing all the worlds and that, where all the worlds rest as in a nest, in which this all is born and in which this all vanishes; in which this all is woven, which is pervading in the subjects
@@ -513,9 +513,9 @@ Learned Vena, the learned Gandharva observing all the worlds and that, where all
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_04/01_pra_tadvoche.md">
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_04/01_pra_tadvoche.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 प्र᳓ त᳓द् **वोचे** अमृ᳓तन् नु᳓ विद्वा᳓न्  
 गन्धर्वो᳓ ना᳓म **नि᳓हितङ्** गु᳓हासु । (3)  
@@ -526,9 +526,9 @@ Learned Vena, the learned Gandharva observing all the worlds and that, where all
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_04/01_pra_tadvoche.md">
+<div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_04/01_pra_tadvoche.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 taught that nectar and the three feet (rising, dreaming and sleeping conditions) which are put in the minds; he, who knows that, becomes even the father of his producer (father).
@@ -592,9 +592,9 @@ taught that nectar and the three feet (rising, dreaming and sleeping conditions)
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_04/03_sa_no.md">
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_04/03_sa_no.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 स᳓ नो **ब᳓न्धुर्, जनिता᳓** स᳓ **विधाता᳓**  
 धा᳓मानि **वेद** भु᳓वनानि  वि᳓श्वा ।  
@@ -605,9 +605,9 @@ taught that nectar and the three feet (rising, dreaming and sleeping conditions)
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/32/10_sa_no.md">
+<div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/32/10_sa_no.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>Griffith</summary>
 
 He is our kin, our Father and Begetter: he knows all beings and all Ordinances, In whom the Gods obtaining life eternal have risen upward to the third high station.
@@ -848,9 +848,9 @@ That (god) is our brother, father, disposer; He knows all the places, where, in 
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_04/05_pari_dyAvApRthivI.md">
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_04/05_pari_dyAvApRthivI.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 **प᳓रि** द्या᳓वापृथिवी᳓ **यन्ति** सद्यः᳓  
 प᳓रि लोका᳓न्, प᳓रि दि᳓शः, प᳓रि सु᳓वः ।  
@@ -861,9 +861,9 @@ That (god) is our brother, father, disposer; He knows all the places, where, in 
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_04/05_pari_dyAvApRthivI.md">
+<div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_04/05_pari_dyAvApRthivI.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 (who know Him) they pervade the heaven and the earth soon, the worlds, the quarter and the paradise; who knows the line of the Ṛta (Settled Order = God) discriminatingly, he becomes That among the subjects.
@@ -926,9 +926,9 @@ That (god) is our brother, father, disposer; He knows all the places, where, in 
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_04/07_parItya_lokAn.md">
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_04/07_parItya_lokAn.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 **परी᳓त्य** लोका᳓न् **परी᳓त्य** भूता᳓नि  
 **परी᳓त्य**  स᳓र्वाः प्रदि᳓शो दि᳓शश्च ।  
@@ -938,9 +938,9 @@ That (god) is our brother, father, disposer; He knows all the places, where, in 
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_04/07_parItya_lokAn.md">
+<div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_04/07_parItya_lokAn.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Prajapati, the first born of the Ṛta (God) pervading the worlds, pervading the beings, pervading all the great quarters and the sub-quarters obtained the Self by himself.
@@ -987,7 +987,7 @@ Prajapati, the first born of the Ṛta (God) pervading the worlds, pervading the
 
 </div>
 
-###### सदसस्पतिः
+### सदसस्पतिः
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>भास्करोक्त-विनियोगः</summary>
@@ -1001,9 +1001,9 @@ Prajapati, the first born of the Ṛta (God) pervading the worlds, pervading the
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/018/06_sadasaspatimadbhutaM_priyamindrasya.md">
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/018/06_sadasaspatimadbhutaM_priyamindrasya.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
 स᳓दसस्प᳓तिम् अ᳓द्भुतं  
 प्रिय᳓म् इ᳓न्द्रस्य का᳓म्यम् ।  
@@ -1013,8 +1013,8 @@ Prajapati, the first born of the Ṛta (God) pervading the worlds, pervading the
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/018/06_sadasaspatimadbhutaM_priyamindrasya.md">
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<div class="js_include collapsed" newlevelforh1="4" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/018/06_sadasaspatimadbhutaM_priyamindrasya.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सदसस्पतिः
@@ -1280,7 +1280,7 @@ Den wunderbaren Wohnungsherrn, des Indra wünschenswerthen Freund, Hab' ich um W
 
 (4)
 
-###### अग्निः
+### अग्निः
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>भास्करोक्त-विनियोगः</summary>
@@ -1294,9 +1294,9 @@ Den wunderbaren Wohnungsherrn, des Indra wünschenswerthen Freund, Hab' ich um W
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_09/09_uddIpyasva_jAtavedo-paghnannirRtim.md">
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_09/09_uddIpyasva_jAtavedo-paghnannirRtim.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 **उ᳓द्दीप्यस्व** जातवेदो  
 **अपघ्न᳓न्** नि᳓रृतिं म᳓म ।  
@@ -1307,9 +1307,9 @@ Den wunderbaren Wohnungsherrn, des Indra wünschenswerthen Freund, Hab' ich um W
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_09/09_uddIpyasva_jAtavedo-paghnannirRtim.md">
+<div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_09/09_uddIpyasva_jAtavedo-paghnannirRtim.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>मूलम्</summary>
 
 उद्दी॑प्यस्व जातवेदोऽप॒घ्नन्निर्ऋ॑तिं॒ मम॑ ।  
@@ -1379,9 +1379,9 @@ O fire, be shining up destroying my poverty; bring for me cattle and life from a
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/03_mA_no.md">
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/03_mA_no.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 **मा᳓** नो **हिँसीज्** जातवेदो  
 गा᳓म् अ᳓श्वं पु᳓रुषञ् ज᳓गत् । 
@@ -1392,9 +1392,9 @@ O fire, be shining up destroying my poverty; bring for me cattle and life from a
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_09/10_mA_no.md">
+<div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_09/10_mA_no.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>
 
 मा नो॑ हिँसीज्जातवेदो॒ गामश्वं॒ पुरु॑ष॒ञ्जग॑त् ।  
@@ -1494,7 +1494,7 @@ O fire, do not kill our cow, horse, man and the moving ones; O fire, come forget
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/05_puruShasya_vidma.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 पु᳓रुषस्य विद्म सहस्राक्ष᳓स्य  
 महा-देव᳓स्य **धीमहि** ।  
@@ -1506,7 +1506,7 @@ O fire, do not kill our cow, horse, man and the moving ones; O fire, come forget
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_05/05_puruShasya_vidma.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May we know and meditate the form of the person, having thousand eyes, the great God (Mahadeva); may that Rudra impel us.
@@ -1561,7 +1561,7 @@ May we know and meditate the form of the person, having thousand eyes, the great
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/07_tatpuruShAya_vidmahe.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 त᳓त् पु᳓रुषाय **विद्महे**  
 महादेवा᳓य धीमहि ।  
@@ -1573,7 +1573,7 @@ May we know and meditate the form of the person, having thousand eyes, the great
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/maitrAyaNIyam/saMhitA/Rk/sarvASh_TIkAH/2/09/01/03_tat_puruShAya_vidmahe.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 We know that Puruṣa; we meditate upon Mahādeva;  
@@ -1665,7 +1665,7 @@ May we know and meditate the form of Purusa, Mahadeva; may that Rudra impell us.
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/09_tatpuruShAya_vidmahe.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 त᳓त् पु᳓रुषाय **विद्महे**  
 वक्र-तुण्डा᳓य **धीमहि** ।  
@@ -1677,7 +1677,7 @@ May we know and meditate the form of Purusa, Mahadeva; may that Rudra impell us.
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_05/09_tatpuruShAya_vidmahe.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May we know and meditate the form of Vakratunda; may that Danti impel us.
@@ -1732,7 +1732,7 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/11_tat_puruShAya.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 त᳓त् पु᳓रुषाय **विद्महे**  
 सुवर्ण-पक्षा᳓य **धीमहि** । (5)  
@@ -1744,7 +1744,7 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_05/11_tat_puruShAya.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May we know and meditate the form of the person, having golden feathers; may that Garuda impel us.
@@ -1799,7 +1799,7 @@ May we know and meditate the form of the person, having golden feathers; may tha
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_06/01_kAtyAyanAya_vidmahe.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 कात्यायना᳓य **विद्महे**  
 कन्यकुमा᳓रि **धीमहि** ।  
@@ -1811,7 +1811,7 @@ May we know and meditate the form of the person, having golden feathers; may tha
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/01_kAtyAyanAya_vidmahe.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May we know and meditate the form of Katyayana, Kanyakumari; may that Durgi impel us.
@@ -1865,7 +1865,7 @@ May we know and meditate the form of Katyayana, Kanyakumari; may that Durgi impe
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_06/03_nArAyaNAya_vidmahe.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 नारायणा᳓य **विद्महे**  
 वासुदेवा᳓य **धीमहि** ।  
@@ -1877,7 +1877,7 @@ May we know and meditate the form of Katyayana, Kanyakumari; may that Durgi impe
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/03_nArAyaNAya_vidmahe.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
@@ -1940,7 +1940,7 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_06/05_sahasraparamA_devI.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 सहस्र-प᳓रमा देवी᳓  
 शत᳓-मूला शता᳓ङ्कुरा ।  
@@ -1953,7 +1953,7 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/05_sahasraparamA_devI.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May the Durva-grass, the goddess, better than thousands, having hundred roots, the destroyer of the bad dreams destroy our all sin.
@@ -2014,7 +2014,7 @@ May the Durva-grass, the goddess, better than thousands, having hundred roots, t
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः (स्वराः पूर्याः)" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_06/07_ashvakrAnte_rathakrAnte.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः (स्वराः पूर्याः) …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः (स्वराः पूर्याः) …{Loading}…</h6></summary>
 
 अ᳓श्व-क्रान्ते रथ-क्रान्ते  
 वि᳓ष्णु-क्रान्ते वसु᳓न्धरा ।  
@@ -2027,7 +2027,7 @@ May the Durva-grass, the goddess, better than thousands, having hundred roots, t
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/07_ashvakrAnte_rathakrAnte.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 O earth, trodden by the horse, trodden by the chariot, trodden by Visnu protect us at every step being put on my head (by me).
@@ -2079,7 +2079,7 @@ O earth, trodden by the horse, trodden by the chariot, trodden by Visnu protect 
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः (स्वराः पूर्याः)" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_06/09_uddhRtAsi_varAheNa.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः (स्वराः पूर्याः) …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः (स्वराः पूर्याः) …{Loading}…</h6></summary>
 
 **उ᳓द्धृतासि** वराहे᳓ण  
 कृष्णे᳓न शत᳓बाहुना । (6)
@@ -2091,7 +2091,7 @@ O earth, trodden by the horse, trodden by the chariot, trodden by Visnu protect 
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/09_uddhRtAsi_varAheNa.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 You have been raised up by the Black Boar, having hundred arms; you are the earth, the cow, the holder (of the plants etc.) and the holder of the beings.
@@ -2144,7 +2144,7 @@ You have been raised up by the Black Boar, having hundred arms; you are the eart
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः (स्वराः पूर्याः)" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_07_mRttike/01_mRttike_hana.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः (स्वराः पूर्याः) …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः (स्वराः पूर्याः) …{Loading}…</h6></summary>
 
 मृत्तिके **हन** मे पापय्ँ  
 यन् मया दुष्-कृतङ् **कृतम्** ।  
@@ -2157,7 +2157,7 @@ You have been raised up by the Black Boar, having hundred arms; you are the eart
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_07_mRttike/01_mRttike_hana.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 O earth, destroy my sin and whatever bad deed I have done; may I live hundred autumns, my sins being destroyed by you.
@@ -2212,7 +2212,7 @@ O earth, destroy my sin and whatever bad deed I have done; may I live hundred au
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः (स्वराः पूर्याः)" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_07_mRttike/03_mRttike_dehi.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः (स्वराः पूर्याः) …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः (स्वराः पूर्याः) …{Loading}…</h6></summary>
 
 मृ᳓त्तिके [[दे᳓हि|देहि᳓]] मे पु᳓ष्टिन्  
 त्व᳓यि स᳓र्वं प्र᳓तिष्ठितम् ॥
@@ -2223,7 +2223,7 @@ O earth, destroy my sin and whatever bad deed I have done; may I live hundred au
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_07_mRttike/03_mRttike_dehi.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 O earth, give me nourishing; everything stands firm in you.
@@ -2274,7 +2274,7 @@ O earth, give me nourishing; everything stands firm in you.
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः (स्वराः पूर्याः)" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_07_mRttike/05_gandhadvArAn_durAdharShAn.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः (स्वराः पूर्याः) …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः (स्वराः पूर्याः) …{Loading}…</h6></summary>
 
 गन्ध᳓द्वारान् दुराधर्षा᳓न्  
 नित्य᳓-पुष्टाङ् करीषि᳓णीम् ।  
@@ -2287,7 +2287,7 @@ O earth, give me nourishing; everything stands firm in you.
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_07_mRttike/05_gandhadvArAn_durAdharShAn.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 I invite that prosperity (earth), which has the doors of the perfume, non-injurable, always satisfied, full of dung, the lord of all the beings.
@@ -2728,7 +2728,7 @@ ______________
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/11_yadapA~N_krUray.N.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 य᳓द् अपा᳓ङ् क्रूरय्ँ᳓,  
 य᳓द् अमेद्ध्यय्ँ᳓  
@@ -2741,7 +2741,7 @@ ______________
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/11_yadapA~N_krUray.N.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 What is cruel, impure and peaceless of the waters; may that go away.
@@ -2808,7 +2808,7 @@ ______________
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/14_atyAshanAd_atIpAnAd.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 अत्याशना᳓द् अतीपाना᳓द्  
 य᳓च् च उग्रा᳓त् प्रतिग्र᳓हात् ।  
@@ -2821,7 +2821,7 @@ ______________
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/14_atyAshanAd_atIpAnAd.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May Varuna take away by his hand whatever sin I have done by eating much, drinking much, taking gifts cruelly;
@@ -2865,7 +2865,7 @@ May Varuna take away by his hand whatever sin I have done by eating much, drinki
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः (स्वराः पूर्याः)" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/16_so-ham_apApo.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः (स्वराः पूर्याः) …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः (स्वराः पूर्याः) …{Loading}…</h6></summary>
 
 सो᳙ऽह᳓म् अपापो᳓ वि᳓रजो  
 नि᳓र्मुक्तो मुक्त᳓-किल्बिषः ।  
@@ -2878,7 +2878,7 @@ May Varuna take away by his hand whatever sin I have done by eating much, drinki
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/16_so-ham_apApo.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 may that I, becoming sinless, without dust, free, free from the fault, ascending the back of the heaven go to the eternal Brahman.
@@ -2939,7 +2939,7 @@ _________________
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/19_imaM_me.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 इमं᳓ मे गङ्गे यमुने सरस्वति  
 शु᳓तुद्रि स्तो᳓मँ **सचता** प᳓रुष्णिया᳓ ।  
@@ -2952,7 +2952,7 @@ _________________
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/075/05_imaM_me.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - नद्यः
@@ -3305,7 +3305,7 @@ Empfangt mein Loblied, Çutudri, Sarasvati, o Ganga du und Jamuna, Paruschni auc
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarva-prastutiH/10/190_Rtam_cha_satyaM_cha/">
 <div class="js_include" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/190/_index.md">
 
-<details open><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details open><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>सायण-भाष्यम्</summary>
 
 ‘ऋतम्' इति तृचमेकोनचत्वारिंशं सूक्तं मधुच्छन्दसः पुत्रस्याघमर्षणस्यार्षमानुष्टुभम् । रात्र्यादीनां भावानां सृष्ट्यादिप्रतिपादकत्वात्तादृग्रूप एवार्थो देवता । तथा चानुक्रान्तम्----ऋतं माधुच्छन्दसोऽघमर्षणो भाववृत्तमानुष्टुभं तु' इति । लिङ्गाद्विनियोगोऽवगन्तव्यः ॥
@@ -3332,7 +3332,7 @@ This hymn presents a cosmogony with tápas “ascetic heat, fervor” as the ult
 ### 01 ऋतं च - अनुष्टुप्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/190/01_RtaM_cha.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 ऋतं᳓ च सत्यं᳓ चाभी᳙द्धात्  
 त᳓पसो᳓ ऽध्यजायत ।  
@@ -3345,7 +3345,7 @@ This hymn presents a cosmogony with tápas “ascetic heat, fervor” as the ult
 
 <div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/190/01_RtaM_cha.md">
 
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 devataa : भाववृत्तं
 
 RShiH : अघमर्षणो माधुच्छन्दसः
@@ -3674,7 +3674,7 @@ Genaht ist dieser bunte Stier; zum Vater und zur Mutter hat Er sich gesetzt beim
 ### 02 समुद्रादर्णवादधि संवत्सरो - अनुष्टुप्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/190/02_samudrAdarNavAdadhi_saMvatsaro.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 समुद्रा᳓द् अर्णवा᳓द्+++(←अर्णः = जलम्)+++ अ᳓धि  
 संवत्सरो᳓ अजायत ।  
@@ -3687,7 +3687,7 @@ Genaht ist dieser bunte Stier; zum Vater und zur Mutter hat Er sich gesetzt beim
 
 <div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/190/02_samudrAdarNavAdadhi_saMvatsaro.md">
 
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 devataa : भाववृत्तं
 
 RShiH : अघमर्षणो माधुच्छन्दसः
@@ -3947,7 +3947,7 @@ Er wandelt in des Lichtes Raum, vor seinem Hauch erlischt das Roth, Der starke h
 ### 03 सूर्याचन्द्रमसौ धाता - अनुष्टुप्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/190/03_sUryAchandramasau_dhAtA.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 सूर्या-चन्द्रम᳓सौ धाता᳓  
 यथा-पूर्व᳓म् अकल्पयत् ।  
@@ -3959,7 +3959,7 @@ Er wandelt in des Lichtes Raum, vor seinem Hauch erlischt das Roth, Der starke h
 
 <div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/190/03_sUryAchandramasau_dhAtA.md">
 
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 devataa : भाववृत्तं
 
 RShiH : अघमर्षणो माधुच्छन्दसः
@@ -4396,7 +4396,7 @@ __________________
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_10_ArdraM_jvalati/02_Ardra~n_jvalati.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 आ᳓र्द्रञ् **ज्व᳓लति** ज्यो᳓तिर् अह᳓म् **अस्मि** ।  
 ज्यो᳓तिर् **ज्व᳓लति** ब्र᳓ह्मा ऽह᳓म् अस्मि ।  
@@ -4409,7 +4409,7 @@ __________________
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_10_ArdraM_jvalati/02_Ardra~n_jvalati.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 The wet (water) is shining; I am the light. The light is shining; I am Brahman. Whoever am I, I am Brahman. I am Brahman, I am. I am I; I sacrifice for me.
@@ -4488,7 +4488,7 @@ __________________
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_10_ArdraM_jvalati/05_akAryakAry_avakIrNI.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 अ-कार्य-कार्य᳙वकीर्णी᳓  
 स्तेनो᳓ भ्रूणहा᳓ [[गुरु-तल्प᳓-गः᳓|गुरु-तल्प-गः᳓]] ।  
@@ -4501,7 +4501,7 @@ __________________
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_10_ArdraM_jvalati/05_akAryakAry_avakIrNI.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Performer of improper deeds, one who has split his semen virile, the thief, the killer of the embryo, one who sleeps on the bed of his teacher (these are the great sinners); Varuna, the lord of the waters is the destroyer of the sins; one becomes released from that sin.
@@ -4931,7 +4931,7 @@ The bull in the filter, on the sheep’s back, Soma has grown loftily, the  drop
 </details>
 
 <div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/09/097/40-42.md">
-<details><summary><h2>40-42 ...{Loading}...</h2></summary>
+<details><summary><h4>40-42 ...{Loading}...</h4></summary>
 
 No particular unity detectable in the tṛca, though the 2nd two vss. do focus on Soma’s role in strengthening and exhilarating the gods.
 
@@ -5015,7 +5015,7 @@ Das Meer erbrauste in dem ersten Himmel, des Weltalls König, die Geschöpfe zeu
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/099/01_jAtavedase_sunavAma.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 जात᳓वेदसे+++(=जातज्ञानाय)+++ **सुनवाम** सो᳓मम्  
 अरातीयतो᳓+++(=शत्रुकामाय)+++ **नि᳓दहाति** वे᳓दः+++(=वेत्तीति)+++।  
@@ -5028,7 +5028,7 @@ Das Meer erbrauste in dem ersten Himmel, des Weltalls König, die Geschöpfe zeu
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/099/01_jAtavedase_sunavAma.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निर्जातवेदा वा
@@ -5411,7 +5411,7 @@ Dem Wesenkenner lasst uns Soma brauen, des Bösen Reichthum möge er verbrennen,
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/04_tAm_agnivarNAm.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 ता᳓म् अग्नि᳓वर्णां त᳓पसा ज्व᳓लन्तीं  
 वैरोचनीं᳓ कर्मफले᳓षु जु᳓ष्टाम्।  
@@ -5424,7 +5424,7 @@ Dem Wesenkenner lasst uns Soma brauen, des Bösen Reichthum möge er verbrennen,
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/04_tAm_agnivarNAm.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 I obtain the shelter of the goddess Durga, the fire-coloured one, shining by the austerity, brilliant, standing in the fruits of the works; O good-crossing one, salutation to you, who make across.
@@ -5481,7 +5481,7 @@ I obtain the shelter of the goddess Durga, the fire-coloured one, shining by the
 
 <div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/189/02_agne_tvaM.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 अ᳓ग्ने त्वं᳓ पारया न᳓व्यो+++(=स्तोतव्यः/ नवः)+++ अस्मा᳓न्त्  
 स्वस्ति᳓भिर् अ᳓ति दुर्गा᳓णि वि᳓श्वा।  
@@ -5494,7 +5494,7 @@ I obtain the shelter of the goddess Durga, the fire-coloured one, shining by the
 
 <div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/189/02_agne_tvaM.md">
 
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -5933,7 +5933,7 @@ O führ aufs neue Agni uns hinüber durch deinen Segen über alle Leiden; Sei ei
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/05/004/09_vishvAni_no.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 वि᳓श्वानि नो दुर्ग᳓हा जातवेदः  
 सि᳓न्धुं न᳓ नावा᳓ दुरिता᳓ति पर्षि  
@@ -5945,7 +5945,7 @@ O führ aufs neue Agni uns hinüber durch deinen Segen über alle Leiden; Sei ei
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/004/09_vishvAni_no.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -6375,7 +6375,7 @@ O Wesenkenner fahr uns über alle Gefahr und Noth wie übers Meer mit Schiffen; 
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/09_pRtanAjitaM_sahamAnam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 पृतनाजि᳓तँ स᳓हमानम् उग्र᳓म्  
 अग्निँ᳓ **हुवेम** परमा᳓त् सध᳓स्थात्+++(=सहवासाद् [देशात्])+++।  
@@ -6388,7 +6388,7 @@ O Wesenkenner fahr uns über alle Gefahr und Noth wie übers Meer mit Schiffen; 
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/063_duritanAshanam/01_pRtanAjitaM_sahamAnamagnimukthyairhavAmahe.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -6583,7 +6583,7 @@ We sacrifice from the high place of seat for the fire, the winner of the armies,
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/12_pratnoShi_kam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 प्रत्नो᳓ऽषि+++(=प्रत्नः असि; भास्कर-सायणौ "प्रतनोषि")+++ कम्+++(=सुखं)+++ ई᳓ड्यो अध्वरे᳓षु  
 सना᳓च्+++(=दातृत्वाच्)+++ च हो᳓ता न᳓व्यश् +++(=स्तुत्यः)+++ च **स᳓त्सि**।  
@@ -6595,7 +6595,7 @@ We sacrifice from the high place of seat for the fire, the winner of the armies,
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/011/10_pratno_hi.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -7090,7 +7090,7 @@ Denn als uralter Priester bei den Festen setz' nieder dich, zu preisen jetzt wie
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/14_gobhir_juShTam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 गो᳓भिर् जु᳓ष्टम् +++(उद्दिश्य)+++, +++(पापेन)+++ अयु᳓जो, नि᳓षिक्तं +++(चोद्दिश्य)+++  
 त᳓वेन्द्र+++(←स्वरः परिष्कृतः)+++ वि᳓ष्णोर्+++(=व्यापकस्य)+++ अ᳓नु स᳓ञ्चरेम।  
@@ -7103,7 +7103,7 @@ Denn als uralter Priester bei den Festen setz' nieder dich, zu preisen jetzt wie
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/14_gobhir_juShTam.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>मूलम्</summary>
 
 गोभि॒र् जुष्ट॑म्, अ॒युजो॒, निषि॑क्तं॒
@@ -8024,7 +8024,7 @@ As on the hanging sword upon a well (one) thinks "if I go on the sword I shall b
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_1/01_aNoraNIyAnmahato_mahIyAn.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 अ᳓णोर᳓णीयान्महतो᳓ म᳓हीयान्  
 आत्मा᳓ गु᳓हायान् नि᳓हितोऽस्य जन्तोः᳓ ।  
@@ -8037,7 +8037,7 @@ As on the hanging sword upon a well (one) thinks "if I go on the sword I shall b
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/10_1/01_aNoraNIyAnmahato_mahIyAn.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 The Self (Atman), less than an atom, greater than the great has been put in the cave (heart) of this being, by the delight of the disposer one, who is sorrowless, sees that lord, the greatness, which has no desires.
@@ -8100,7 +8100,7 @@ The Self (Atman), less than an atom, greater than the great has been put in the 
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_1/03_sapta_prANAH.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 सप्त᳓ प्राणाः᳓ प्र᳓भवन्ति त᳓स्मात्  
 सप्ता᳓र्चिषस् समि᳓धस् सप्त᳓ जिह्वाः᳓ ।  
@@ -8113,7 +8113,7 @@ The Self (Atman), less than an atom, greater than the great has been put in the 
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/10_1/03_sapta_prANAH.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Seven breaths are born of him; seven rays, fuels and seven tongues (seven flames of the fire), these seven worlds in which the beings move all these sevenfold ones are established by that soul, put in the cave (heart).
@@ -8177,7 +8177,7 @@ Seven breaths are born of him; seven rays, fuels and seven tongues (seven flames
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_1/05_atas_samudrA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 अ᳓तस् समुद्रा᳓ गिर᳓यश् च स᳓र्वे  
 ऽस्मा᳓त् स्यन्दन्ते सि᳓न्धवस् स᳓र्वरूपाः ।  
@@ -8190,7 +8190,7 @@ Seven breaths are born of him; seven rays, fuels and seven tongues (seven flames
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/10_1/05_atas_samudrA.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 All the seas and the mountains are born of him; various formed rivers flow from that; from him came forth all the plants and the elixirs, connected with which this inner soul lives.
@@ -8251,7 +8251,7 @@ All the seas and the mountains are born of him; various formed rivers flow from 
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/096/06_brahmA_devAnAM.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 ब्रह्मा᳓ देवा᳓नां, पदवीः᳓+++(=पद्धति-कृत्)+++ कवीना᳓म्  
 ऋ᳓षिर्वि᳓प्राणां महिषो᳓ मृगा᳓णाम् ।  
@@ -8264,7 +8264,7 @@ All the seas and the mountains are born of him; various formed rivers flow from 
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/09/096/06_brahmA_devAnAM.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पवमानः सोमः
@@ -8660,7 +8660,7 @@ Der Götter Beter und der Priester Führer, der Sänger Dichter und der Stier de
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_1/07_ajAm_ekAl.N.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 अजा᳓म् ए᳓काल्ँ लोहित-शुक्लकृष्णां᳓  
 बह्वीं᳓  प्रजा᳓ञ् जन᳓यन्तीँ स᳓रूपाम् ।  
@@ -8673,7 +8673,7 @@ Der Götter Beter und der Priester Führer, der Sänger Dichter und der Stier de
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/10_1/07_ajAm_ekAl.N.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 One unborn (Atman) pleasantly enjoys the unborn (Nature), having red, white and black forms (Rajas, Sattva and Tamas qualities) and generating many offsprings of the same form; and the next unborn (Atman) leaves that (Nature) after enjoyment.
@@ -8745,7 +8745,7 @@ One unborn (Atman) pleasantly enjoys the unborn (Nature), having red, white and 
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_2/01_haMsash_shuchiShad.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 +++(अहं)+++ हँस᳓श् शुचि-ष᳓द्, व᳓सुर् अन्तरिक्ष-स᳓द्,  
 हो᳓ता वेदि-ष᳓द्, अ᳓तिथिर् दुरोण-स᳓त् ।  
@@ -8758,7 +8758,7 @@ One unborn (Atman) pleasantly enjoys the unborn (Nature), having red, white and 
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/10/24_haMsaH_shuchiShad.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Griffith</summary>
 
 The Hamsa throned in light, the Vasu in mid-air, the Priest beside the altar, Guest within the house, Dwelling in noblest place, mid men, in truth, in sky, born of flood, kine, truth, mountain, be is mighty Law.
@@ -9055,7 +9055,7 @@ The swan (is) seated in purity; Vasu (bright one), seated in the mid-region; the
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_2/03_yasmAj_jAtA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 य᳓स्माज् जाता᳓ न᳓ परा᳓ नै᳓व᳓ कि᳓ञ्चना᳓स  
 य᳓ आविवे᳓श भु᳓वनानि वि᳓श्वा ।  
@@ -9068,7 +9068,7 @@ The swan (is) seated in purity; Vasu (bright one), seated in the mid-region; the
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/10_2/03_yasmAj_jAtA.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 From whom all have been born, except whom there is no other, who entered all the worlds; that Prajapati, being concordant with progeny, is accompanied with three lights (worlds) having sixteen (kalās).
@@ -9135,7 +9135,7 @@ From whom all have been born, except whom there is no other, who entered all the
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_2/05_vidhartAraM_havAmahe.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 विधर्ता᳓रँ हवामहे  
 व᳓सोः  कुवि᳓द् वना᳓ति नः ।  
@@ -9147,7 +9147,7 @@ From whom all have been born, except whom there is no other, who entered all the
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/10_2/05_vidhartAraM_havAmahe.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 We invoke the good disposer, impelling one and observer of the men; he gives us plenty of wealth.
@@ -9195,7 +9195,7 @@ We invoke the good disposer, impelling one and observer of the men; he gives us 
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/05/082/04_adyA_no.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 अद्या᳓ नो देव सवितः  
 प्रजा᳓वत् **सावीः** सौ᳓भगम् ।  
@@ -9206,7 +9206,7 @@ We invoke the good disposer, impelling one and observer of the men; he gives us 
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/082/04_adyA_no.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सविता
@@ -9491,7 +9491,7 @@ O schaffe heut, Gott Savitar, uns kinderreichen Segen her; Fort schaffe böses T
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/05/082/05_vishvAni_deva.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 वि᳓श्वानि देव सवितर्  
 दुरिता᳓नि प᳓रा सुव  
@@ -9501,7 +9501,7 @@ O schaffe heut, Gott Savitar, uns kinderreichen Segen her; Fort schaffe böses T
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/082/05_vishvAni_deva.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सविता
@@ -9909,7 +9909,7 @@ O schaffe alles Ungemach von uns hinweg, Gott Savitar; Was heilsam ist, das scha
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_3/01_madhu_vAtA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 म᳓धु वा᳓ता ऋतायते᳓  
 म᳓धु क्षरन्ति सि᳓न्धवः ।  
@@ -9921,7 +9921,7 @@ O schaffe alles Ungemach von uns hinweg, Gott Savitar; Was heilsam ist, das scha
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/090/06_madhu_vAtA.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -10392,7 +10392,7 @@ Dem frommen Mann ergiessen Meth die Winde, und die Ströme Meth, Uns sein die Kr
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_3/03_madhu_naktam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 म᳓धु न᳓क्तम् उतो᳓ष᳓सि  
 म᳓धुमत् पा᳓र्थिवँ र᳓जः ।   
@@ -10404,7 +10404,7 @@ Dem frommen Mann ergiessen Meth die Winde, und die Ströme Meth, Uns sein die Kr
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/090/07_madhu_naktamutoShaso.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -10876,7 +10876,7 @@ Die Nacht sei Meth, die Morgen Meth, und reich an Meth der Erde Raum, Der Himmel
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_3/05_madhumAn_no.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 म᳓धुमान् नो व᳓नस्प᳓तिर्  
 म᳓धुमाँ अस्तु सू᳓र्यः ।  
@@ -10888,7 +10888,7 @@ Die Nacht sei Meth, die Morgen Meth, und reich an Meth der Erde Raum, Der Himmel
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/090/08_madhumAnno_vanaspatirmadhumA_N.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -11358,7 +11358,7 @@ Uns sei der Waldbaum reich an Meth, und reich an Meth die Sonne uns, Die Kühe r
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_3/07_ghRtaM_mimixe.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 घृतं᳓ मिमिक्षे  घृत᳓मस्य यो᳓निर्  
 घृते᳓ श्रितो᳓ घृत᳓म् उवस्य धा᳓म ।  
@@ -11371,7 +11371,7 @@ Uns sei der Waldbaum reich an Meth, und reich an Meth die Sonne uns, Die Kühe r
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/02/003/11_ghRtaM_mimixe.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - स्वाहाकृतयः
@@ -11940,7 +11940,7 @@ Es strömt die Butter, Butter ist sein Ruhsitz, in Butter weilt er, Butter ist s
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_3/09_samudrAd_UrmimadhumAm.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 समुद्रा᳓द् ऊर्मि᳓म᳓धुमाँ उ᳓दारद्  
 उपाँशु᳓ना स᳓ममृतत्व᳓म् आनट् ।  
@@ -11953,7 +11953,7 @@ Es strömt die Butter, Butter ist sein Ruhsitz, in Butter weilt er, Butter ist s
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/058/01_samudrAdUrmirmadhumA_N_udAradupAMshunA.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः सूर्यो वापो वा गावो वा घृतं वा
@@ -12596,7 +12596,7 @@ Dort aus dem Meer entsprang die süsse Welle, durch Somasaft drang sie zu ew'gem
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_4/01_vayannAma_prabravAmA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 वय᳓न्ना᳓म प्र᳓ब्रवामा घृते᳓नास्मि᳓न् यज्ञे᳓ धारयामा न᳓मोभिः ।  
 उ᳓प ब्रह्मा᳓शृणवच् छस्य᳓मानञ् च᳓तुश्शृङ्गोवमीद्गौर᳓ एत᳓त् ॥
@@ -12607,7 +12607,7 @@ Dort aus dem Meer entsprang die süsse Welle, durch Somasaft drang sie zu ew'gem
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/058/02_vayaM_nAma.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः सूर्यो वापो वा गावो वा घृतं वा
@@ -13221,7 +13221,7 @@ Wir wollen nun der Butter Wesen preisen, bei diesem Opfer demuthsvoU es hegen; D
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/058/03_chatvAri_shRngA.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 चत्वा᳓रि शृ᳓ङ्गा त्र᳓यो अस्य पा᳓दा  
 दुवे᳓ शीर्षे᳓ सप्त᳓ ह᳓स्तासो अस्य  
@@ -13232,7 +13232,7 @@ Wir wollen nun der Butter Wesen preisen, bei diesem Opfer demuthsvoU es hegen; D
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/058/03_chatvAri_shRngA.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः सूर्यो वापो वा गावो वा घृतं वा
@@ -13817,7 +13817,7 @@ Vier Hörner hat er, auf drei Füssen steht er, zwei Köpfe sind ihm und der Hä
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/058/04_tridhA_hitaM.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 त्रि᳓धा +++(क्षीर-दध्य्-आज्य-भेदेन)+++ हितं᳓ पणि᳓भिर् गुह्य᳓मानं  
 ग᳓वि देवा᳓सो घृत᳓म् अ᳓न्वविन्दन् ।  
@@ -13829,7 +13829,7 @@ Vier Hörner hat er, auf drei Füssen steht er, zwei Köpfe sind ihm und der Hä
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/058/04_tridhA_hitaM.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः सूर्यो वापो वा गावो वा घृतं वा
@@ -14385,7 +14385,7 @@ Die dreigetheilt versteckt war von den Pani's, die Butter fanden in der Kuh die 
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_4/03_yo_devAnAm.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 यो᳓ देवा᳓नां प्रथमं᳓ +++(इतरेभ्यो देवेभ्यः)+++ पुर᳓स्ताद् +++(हिरण्य-गर्भात् प्रथमं जातः)+++  
 विश्वाधिको᳓ रुद्रो᳓ मह᳓र्षिः ।  
@@ -14398,7 +14398,7 @@ Die dreigetheilt versteckt war von den Pani's, die Butter fanden in der Kuh die 
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/10_4/03_yo_devAnAm.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May that god join us with the auspicious memory, who is more than all, Rudra, the great seer, who was first and before the gods and who saw Hiranyagarbha while being born.
@@ -14487,7 +14487,7 @@ May that god join us with the auspicious memory, who is more than all, Rudra, th
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_4/05_yasmAt_paran.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 य᳓स्मात् प᳓रन् ना᳓परम् अ᳓स्ति कि᳓ञ्चिद्  
 य᳓स्मान् ना᳓णीयो न᳓ ज्या᳓यो᳓ऽस्ति क᳓श्चित् ।  
@@ -14500,7 +14500,7 @@ May that god join us with the auspicious memory, who is more than all, Rudra, th
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/10_4/05_yasmAt_paran.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Than whom there is none better or worse, less or greater, who stands firm in heaven like a tree; by that person this all is full.
@@ -14576,7 +14576,7 @@ Than whom there is none better or worse, less or greater, who stands firm in hea
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_5/01_na_karmaNA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 न᳓ क᳓र्मणा न प्रज᳓या ध᳓नेन  
 त्या᳓गेनैके अमृतत्व᳓म् आनशुः᳓ ।  
@@ -14589,7 +14589,7 @@ Than whom there is none better or worse, less or greater, who stands firm in hea
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/10_5/01_na_karmaNA.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Neither by deed, nor by offspring nor by wealth, but by renunciation one obtains the nectar, which is shining, laid down in the cave above the heaven, where the sages enter.
@@ -14666,7 +14666,7 @@ Neither by deed, nor by offspring nor by wealth, but by renunciation one obtains
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_5/03_vedAntavijnAnasunishchitArthAs_sannyAsayogAd.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 वेदान्तविज्ञा᳓न-सु᳓निश्चितार्था᳓स्  
 स᳓न्न्यास-योगा᳓द् य᳓तयश् शुद्धस᳓त्वाः ।  
@@ -14679,7 +14679,7 @@ Neither by deed, nor by offspring nor by wealth, but by renunciation one obtains
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/10_5/03_vedAntavijnAnasunishchitArthAs_sannyAsayogAd.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 By the deciding knowledge of the Vedanta and Vijnana (great knowledge), by joining Samnyasa (fourth stage of life, asceticism) whose hearts become pure, those sages, in the world of Brahman, in the last time become liberated by immortality.
@@ -14740,7 +14740,7 @@ By the deciding knowledge of the Vedanta and Vijnana (great knowledge), by joini
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_5/05_dahrav.N_vipApmam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 [[दह्रव्ँ|दह्रव्ँ᳓]] [[विपाप्मं᳓|वि᳓पाप्मं]] [[पर᳓वेश्म-भूतय्ँ|परवेश्म-भूतय्ँ᳓]]  
 य᳓त् पुण्डरीकं᳓ [[पुर᳓मद्ध्य-सँस्थ᳓म्|पुरमद्ध्य-सँस्थ᳓म्]] ।  
@@ -14753,7 +14753,7 @@ By the deciding knowledge of the Vedanta and Vijnana (great knowledge), by joini
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/10_5/05_dahrav.N_vipApmam.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Which is this little sinless lotus, being the good home, in the middle of the Pura (body), in that little one there is also ether, sorrowless; in the midst of that which lives, that is to be worshipped.
@@ -14815,7 +14815,7 @@ Which is this little sinless lotus, being the good home, in the middle of the Pu
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः (स्वराः पूर्याः)" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_5/07_yad_vedAdau.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः (स्वराः पूर्याः) …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः (स्वराः पूर्याः) …{Loading}…</h6></summary>
 
 यद् वेदादौ स्वरः प्रोक्तो  
 वेदान्ते च प्रतिष्ठितः ।  
@@ -14828,7 +14828,7 @@ Which is this little sinless lotus, being the good home, in the middle of the Pu
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/10_5/07_yad_vedAdau.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Which accent (Om) has been spoken in the beginning of the Veda and which is firm in the end of the Veda, then that (Om), being mingled in the Nature, who is greater, he is the great lord (Mahesvara).
@@ -14892,7 +14892,7 @@ Which accent (Om) has been spoken in the beginning of the Veda and which is firm
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/02_sahasrashIrShan_devav.N.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 सहस्र-शी᳙र्षन् देवव्ँ  
 विश्वा᳓क्षव्ँ विश्व᳓-शं-भुवम् ।  
@@ -14905,7 +14905,7 @@ Which accent (Om) has been spoken in the beginning of the Veda and which is firm
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/02_sahasrashIrShan_devav.N.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 (All beings are dependant) upon the god having hundred heads, all over eyes, producer of all propitiation, all, Narayana, immortal and great lord.
@@ -14981,7 +14981,7 @@ _____________________________________________________
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/03_vishvataH_paraman.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 विश्व᳓तः प᳓रमन् नित्यव्ँ  
 विश्व᳓न् नारायणँ᳓ हरिम् ।  
@@ -14994,7 +14994,7 @@ _____________________________________________________
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/03_vishvataH_paraman.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Purusa (Person) is all this; all beings are dependant upon him, who is better than all, eternal, all, Narayana and Hari.
@@ -15043,7 +15043,7 @@ Purusa (Person) is all this; all beings are dependant upon him, who is better th
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/04_pativ.N_vishvasyAtmeshvaram.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 प᳓तिव्ँ [[वि᳓श्वस्यात्मे᳓श्वरँ|वि᳓श्वस्यात्मेश्वरँ᳓]]  
 [[शा᳓श्वतँ|शाश्वतँ᳓]] शिव᳓म् [[अच्युतम्|अ᳓च्युतम्]] ।  
@@ -15056,7 +15056,7 @@ Purusa (Person) is all this; all beings are dependant upon him, who is better th
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/04_pativ.N_vishvasyAtmeshvaram.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 (All beings are dependant) upon the lord of all, Atman, lord, eternal, auspicious, non-movable, Narayana, great knowledge, Atman of all, having great home (Parayana).
@@ -15100,7 +15100,7 @@ Purusa (Person) is all this; all beings are dependant upon him, who is better th
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/05_nArAyaNaparaM_brahma.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 [[नारा᳓यण᳓-परं|नारायण᳓-परं]] [[ब्रह्म-|ब्र᳓ह्म-]]  
 तत्व᳓न् नारायणः᳓ [[परः|परः᳓]] ।  
@@ -15113,7 +15113,7 @@ Purusa (Person) is all this; all beings are dependant upon him, who is better th
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/05_nArAyaNaparaM_brahma.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Narayana is great Brahman; Narayana is great essence; Narayana is great light, Narayana is great Atman.
@@ -15164,7 +15164,7 @@ _____________________________________________________
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/06_yachcha_kinchij.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 य᳓च् च कि᳓ञ्चिज् ज᳓गत्य् अस्मिन्  
 दृश्य᳓ते श्रूयतेऽ᳓पि वा ।  
@@ -15177,7 +15177,7 @@ _____________________________________________________
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/06_yachcha_kinchij.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Whatever world is seen or heard, Narayana stands pervading that all inwardly and outwardly.
@@ -15243,7 +15243,7 @@ Whatever world is seen or heard, Narayana stands pervading that all inwardly and
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/07_anantam_avyaya~N.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 अनन्त᳓म् अ᳓व्ययङ् कविँ᳓  
 समुद्रे᳓ ऽन्तव्ँ विश्व᳓-शंभुवम् ।  
@@ -15256,7 +15256,7 @@ Whatever world is seen or heard, Narayana stands pervading that all inwardly and
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/07_anantam_avyaya~N.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 (Worship that) infinite, non-decreasing, poet, (living) in the middle of the sea, producing all propitiation, like the sheath of the lotus, the heart having its mouth belowward.
@@ -15315,7 +15315,7 @@ Whatever world is seen or heard, Narayana stands pervading that all inwardly and
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/08_adho_niShTyA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 अधो᳓ निष्ट्या᳓+++(=ग्रीवा-बन्धः)+++ वि᳓तस्त्यान्+++(←१२-आङ्गुल्याम् [नाभिं यावत्])+++ तु᳓  
 ना᳓भ्याम् उप᳓रि +++(मध्ये)+++ **तिष्ठति** ।  
@@ -15328,7 +15328,7 @@ Whatever world is seen or heard, Narayana stands pervading that all inwardly and
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/08_adho_niShTyA.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Which stands below the gland of the throat, above the navel, crossing the distance of twelve fingers, that should be known as the heart, the great home of the all (world).
@@ -15390,7 +15390,7 @@ _____________________________________________________
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/09_santataM_sirAbhis.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 स᳓न्ततँ सिरा᳓भिस्+++(=नाडीभिस्)+++ तु᳓  
 **ल᳓म्बत्य्** आ-+++(पूर्वोक्त-पद्म)+++कोश-स᳓न्निभम् ।  
@@ -15403,7 +15403,7 @@ _____________________________________________________
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/09_santataM_sirAbhis.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Which hangs by the nerves like the unblown lotus; in the middle of that there is a minute hole; in that everything has been established.
@@ -15454,7 +15454,7 @@ Which hangs by the nerves like the unblown lotus; in the middle of that there is
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/10_tasya_maddhye.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 त᳓स्य +++(→सुषुम्ना-नाड्या)+++ म᳓द्ध्ये महा᳓न् अग्नि᳓र् +++(पाचको वैश्वानरः)+++  
 विश्वा᳓र्चिर् विश्व᳓तोमुखः ।  
@@ -15467,7 +15467,7 @@ Which hangs by the nerves like the unblown lotus; in the middle of that there is
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/10_tasya_maddhye.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 In the middle of that is that great fire, having all rays, all round mouth, the first eater, the distributer of the food.
@@ -15534,7 +15534,7 @@ _____________________________________________________
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/11_santApayati_svan.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 **स᳓न्तापयति** स्व᳓न् देह᳓म्  
 आ᳓पाद-तल-मस्तकम् ।  
@@ -15547,7 +15547,7 @@ _____________________________________________________
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/11_santApayati_svan.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 That heats his own body from the foot to the head; in the middle of that there is the flame of the fire, like an atom and having its face above.
@@ -15591,7 +15591,7 @@ That heats his own body from the foot to the head; in the middle of that there i
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/12_nIlatoyadamadhyasthA_vidyullekheva.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 नील-तोय-द-मध्य-स्था᳓  
 विद्यु᳓ल्-लेखेव भास्वरा᳓ ।  
@@ -15604,7 +15604,7 @@ That heats his own body from the foot to the head; in the middle of that there i
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/12_nIlatoyadamadhyasthA_vidyullekheva.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 That is shining like the line of the lightning among the blue clouds, that is least like the tail of the Nivara corn, yellow, shining and the simile for an atom.
@@ -15658,7 +15658,7 @@ That is shining like the line of the lightning among the blue clouds, that is le
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/13_tasyAsh_shikhAyA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 त᳓स्याश् शि᳓खाया म᳓द्ध्ये  
 परमात्मा᳓ व्य᳓वस्थितः ।  
@@ -15671,7 +15671,7 @@ That is shining like the line of the lightning among the blue clouds, that is le
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/13_tasyAsh_shikhAyA.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 In the middle of that flame the God resides; He is Brahma, He is Siva, He is Indra, He is Aksara (non-destroyable) the Great Self-King.
@@ -15796,7 +15796,7 @@ ________________________
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/14_RtaM_satyam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 ऋतँ᳓ सत्यं᳓ प᳓रं ब्र᳓ह्म  
 पु᳓रुषं कृष्णपि᳓ङ्गलम् ।  
@@ -15809,7 +15809,7 @@ ________________________
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/14_RtaM_satyam.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Salutation to Ṛta (settled order), truth, great Brahma, Purusa, yellow and black, having semen above, having irregular eye and having all forms.
@@ -15867,8 +15867,8 @@ ________________________
 
 ## 13-15
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="13-15_AdityaH">
-###### १३
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="13-15_AdityaH">
+### १३
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -15993,7 +15993,7 @@ that is this three knowledge shining there, who is this golden Person shining in
 </details>
 </details>
 
-###### १४
+### १४
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -16143,7 +16143,7 @@ This is the Upanisat (mystic knowledge).
 </details>
 </details>
 
-###### १५
+### १५
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -16247,8 +16247,8 @@ For that Aditya one performs worship, austerity, truth, he sprinkles honey. That
 
 ## 16-19
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="16-19_raudram">
-###### 16
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="16-19_raudram">
+### 16
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -16418,7 +16418,7 @@ whatever is all, matter, world, wonderful, various born, to be born; that all is
 </details>
 </details>
 
-###### 17
+### 17
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -16435,7 +16435,7 @@ whatever is all, matter, world, wonderful, various born, to be born; that all is
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/17_kad_rudrAya.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 क᳓द्रुद्रा᳓य प्र᳓चेतसे  
 मीढु᳓ष्टमाय त᳓व्यसे ।  
@@ -16470,7 +16470,7 @@ whatever is all, matter, world, wonderful, various born, to be born; that all is
 </details>
 </details>
 
-###### 18
+### 18
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -16524,7 +16524,7 @@ Salutation to (Rudra), gold-armed one, lord of the gold, husband of Ambika, husb
 </details>
 </details>
 
-###### 19
+### 19
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -16668,9 +16668,9 @@ that is the true and the immortal, such says Vasistha.
 
 ## 22
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="22_Apo_vA_idam/">
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="22_Apo_vA_idam/">
 
-<details open><summary><h2>२२ आपो वा इदम् …{Loading}…</h2></summary>
+<details open><summary><h3>२२ आपो वा इदम् …{Loading}…</h3></summary>
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>भट्टभास्करः - अवतारिका</summary>
@@ -16937,7 +16937,7 @@ the waters are Bhuh, Bhuvah, Suvah, Om.
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/23_ApaH_punantu/01_ApaH_punantu.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 आ᳓पः पुनन्तु पृथिवीं᳓  
 पृथिवी᳓ पूता᳓ पुनातु मा᳓म् ।  
@@ -16949,7 +16949,7 @@ the waters are Bhuh, Bhuvah, Suvah, Om.
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/23_ApaH_punantu/01_ApaH_punantu.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May the waters purify the earth, may the purified earth purify me; may Brahmanaspati purify; may purified Brahma purify me;
@@ -17002,7 +17002,7 @@ May the waters purify the earth, may the purified earth purify me; may Brahmanas
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/23_ApaH_punantu/03_yaduchChiShTam_abhojyay.N.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 य᳓द् उ᳓च्छिष्टम् अ᳓भोज्यय्ँ  
 य᳓द् वा दु᳓श्-चरितं +++(~~दुश्च᳓रितं~~)+++ म᳓म ।  
@@ -17015,7 +17015,7 @@ May the waters purify the earth, may the purified earth purify me; may Brahmanas
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/23_ApaH_punantu/03_yaduchChiShTam_abhojyay.N.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 may the waters purify that all, whatever left food or the non-eatable food (I have eaten) or whatever misdeed has been done by me and whatever gift (I have taken) from the wicked ones.
@@ -17368,9 +17368,9 @@ and whatever sin is in me; this I sacrifice myself in the seat of the immortalit
 
 ## 26
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="26_AyAtu_varadA/">
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="26_AyAtu_varadA/">
 
-<details open><summary><h2>२६ आयातु वरदा …{Loading}…</h2></summary>
+<details open><summary><h3>२६ आयातु वरदा …{Loading}…</h3></summary>
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>भास्करोक्त-विनियोगः</summary>
@@ -17384,9 +17384,9 @@ and whatever sin is in me; this I sacrifice myself in the seat of the immortalit
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/26_AyAtu_varadA/01_AyAtu_varadA.md">
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/26_AyAtu_varadA/01_AyAtu_varadA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 +++(आरण्यक-स्वर-विकारम् उपेक्षते विश्वासः।)+++
 
@@ -17399,9 +17399,9 @@ and whatever sin is in me; this I sacrifice myself in the seat of the immortalit
 
 </div>
 
-<div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/26_AyAtu_varadA/01_AyAtu_varadA.md">
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/26_AyAtu_varadA/01_AyAtu_varadA.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May Gayatri, the boon-giving goddess, the mother of the metres come to me, the immortal one like Brahman; may that speak then Brahman (sacred knowledge) to us;
@@ -17646,9 +17646,9 @@ winner, Om, I invoke Gayatri.
 
 ## 27
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="27_sashiro_gAyatrI">
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="27_sashiro_gAyatrI">
 
-<details open><summary><h2>२७ सशिरो गायत्री …{Loading}…</h2></summary>
+<details open><summary><h3>२७ सशिरो गायत्री …{Loading}…</h3></summary>
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>भास्करोक्त-विनियोगः</summary>
@@ -17714,9 +17714,9 @@ Om Bhuh, Om Bhuvah, Om Suvah, Om Mahah, Om Janah, Om austerity, Om truth; Om
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 त᳓त् सवितु᳓र् व᳓रेण्य+++(णिय)+++म्  
 भ᳓र्गो+++(=भर्जनम्)+++ देव᳓स्य धीमहि+++(←धा धारणे/ ध्यै ध्याने / धी आराधने)+++ ।  
@@ -17726,8 +17726,8 @@ Om Bhuh, Om Bhuvah, Om Suvah, Om Mahah, Om Janah, Om austerity, Om truth; Om
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="4" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/062/10_tatsaviturvareNyaM_bhargo.md">
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<div class="js_include collapsed" newlevelforh1="5" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सविता
@@ -18600,8 +18600,8 @@ Savitā = the **soul**, as one with the soul of the world, **Brahma**; when we m
 Might we make our own that desirable effulgence of god Savitar, who will rouse forth our insights.
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="5" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/03/062/10-12.md">
-<details><summary><h2>10-12 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/03/062/10-12.md">
+<details><summary><h4>10-12 ...{Loading}...</h4></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -19094,9 +19094,9 @@ Om, that is the Pura (body), salutation!
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः (स्वराः पूर्याः)" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/30_uttame_shikhare.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः (स्वराः पूर्याः)" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/30_uttame_shikhare.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः (स्वराः पूर्याः) …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः (स्वराः पूर्याः) …{Loading}…</h3></summary>
 
 उत्तमे᳓ शिखरे᳓ देवी᳓  
 भू᳓म्यां पर्वतमूर्ध᳓नि ।  
@@ -19211,9 +19211,9 @@ you are the sacrifice, you are Visnu, you are Vasat-making, you are Rudra, you a
 
 ## 32
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH">
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH">
 
-<details open><summary><h2>३२-३६ प्राणे निविष्टः …{Loading}…</h2></summary>
+<details open><summary><h3>३२-३६ प्राणे निविष्टः …{Loading}…</h3></summary>
 <div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/32-36_prANe_niviShTaH/01_amRtopastaraNam.md">
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -20113,7 +20113,7 @@ The Purusa (Person) is of the length of the thumb; that is put in the thumb (the
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/02_medhA_devI.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 मेधा᳓ देवी᳓ **जुष᳓माणा** न **आ᳓गाद्**  
 **विश्वा᳓ची**+++(=विश्वम् अनक्तीति)+++ भद्रा᳓ **सुमनस्य᳓माना** +++(=सुमनः कामयन्ती)+++ ।  
@@ -20125,7 +20125,7 @@ The Purusa (Person) is of the length of the thumb; that is put in the thumb (the
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/02_medhA_devI.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May the intellect, the goddess come to us being pleased; pervading all, auspicious and pleasant-minded. May we, having good sons, being accompanied with you (intellect), though speaking the bad words (not of Vedas) proclaim the great (Brahman), being praised in the assemblies.
@@ -20190,7 +20190,7 @@ May the intellect, the goddess come to us being pleased; pervading all, auspicio
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/04_tvayA_juShTa.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 त्व᳓या **जु᳓ष्ट** ऋ᳓षिर्+++(~~ऋषि᳓र्~~)+++ **भवति** देवि  
 त्व᳓या ब्र᳓ह्मा+++(←स्वरः??)+++ गत᳓-श्रीर्+++(←स्वरः??)+++ उत᳓ त्व᳓या ।  
@@ -20203,7 +20203,7 @@ May the intellect, the goddess come to us being pleased; pervading all, auspicio
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/04_tvayA_juShTa.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 O goddess, one becomes the seer being accompanied with you; one becomes Brahman and also full of prosperity being accompanied with you; one obtains the wonderful wealth; O Intellect, be accompanied with me taking wealth.
@@ -20273,7 +20273,7 @@ O goddess, one becomes the seer being accompanied with you; one becomes Brahman 
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/06_medhAM_ma.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 मेधां᳓ म इ᳓न्द्रो **ददातु**  
 मेधा᳓न् देवी᳓ स᳓रस्वती ।  
@@ -20285,7 +20285,7 @@ O goddess, one becomes the seer being accompanied with you; one becomes Brahman 
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/06_medhAM_ma.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May Indra grant us intellect, may the goddess Sarasvati grant us intellect; may Asvines, both gods, having the garland of the lotus-flowers grant us intellect.
@@ -20346,7 +20346,7 @@ May Indra grant us intellect, may the goddess Sarasvati grant us intellect; may 
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/08_apsarAsu_yA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 अप्सरा᳓सु [च] या᳓ मेधा᳓  
 गन्धर्वे᳓षु च य᳓न् म᳓नः ।  
@@ -20358,7 +20358,7 @@ May Indra grant us intellect, may the goddess Sarasvati grant us intellect; may 
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/08_apsarAsu_yA.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May that good-perfuming intellect be accompanied with me, which is in the Apsarases as intellect, in the Gandharvas as the mind, which is the divine intellect and which is the manly intellect.
@@ -20422,7 +20422,7 @@ May that good-perfuming intellect be accompanied with me, which is in the Apsara
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/10_A_mAm.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 आ᳓ मां᳓ मेधा᳓ सुरभि᳓र् विश्व᳓रूपा  
 हि᳓रण्यवर्णा ज᳓गती **जगम्या᳓**+++(=??)+++ ।  
@@ -20434,7 +20434,7 @@ May that good-perfuming intellect be accompanied with me, which is in the Apsara
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/10_A_mAm.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May that intellect be accompanied with me which is good-perfuming, all-formed, gold-coloured, moving, obtainable, full of vigour, pleasing with the milk and of good appearance.
@@ -20499,9 +20499,9 @@ Five Mantras addressed to the five faces of Mahesvara (From Anuvaka XLIII to XLV
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/43_sadyojAtam_prapadyAmi.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/43_sadyojAtam_prapadyAmi.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 सद्योजातं᳓ प्र᳓पद्यामि  
 सद्योजाता᳓य वै᳓ न᳓मः ।  
@@ -20737,9 +20737,9 @@ The more common 11, 9, and 8 name variants probably emerged early and existed si
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/45_aghorebhyo_atha.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/45_aghorebhyo_atha.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 अ᳓घोरेभ्यो᳓ऽथ घोरे᳓भ्यो  
 घोर घोर᳓तरेभ्यः ।+++(एकाक्षरनैयून्यम्।)+++   
@@ -20895,9 +20895,9 @@ bahurUpI was archaic but popular para-vedic mantra used outside of core saMhitA 
 
 ## 46
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/07_tatpuruShAya_vidmahe.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/07_tatpuruShAya_vidmahe.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 त᳓त् पु᳓रुषाय **विद्महे**  
 महादेवा᳓य धीमहि ।  
@@ -20907,8 +20907,8 @@ bahurUpI was archaic but popular para-vedic mantra used outside of core saMhitA 
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/maitrAyaNIyam/saMhitA/Rk/sarvASh_TIkAH/2/09/01/03_tat_puruShAya_vidmahe.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/maitrAyaNIyam/saMhitA/Rk/sarvASh_TIkAH/2/09/01/03_tat_puruShAya_vidmahe.md">
+<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 We know that Puruṣa; we meditate upon Mahādeva;  
@@ -21049,8 +21049,8 @@ May that Sadasiva (Rudra) be auspicious to us, who is the master of all the lear
 
 ## 48-50
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="48-50_brahmam_etu_trisuparNAH">
-###### 48
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="48-50_brahmam_etu_trisuparNAH">
+### 48
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -21229,9 +21229,9 @@ One should give this Trisuparna-Mantra to the Brahmana even being not asked; the
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 ये᳓ ब्राह्मणा᳓स्त्रि᳓सुपर्णं प᳓ठन्ति ।  
 ते᳓ सो᳓मं प्रा᳓प्नुवन्ति ।  
@@ -21241,9 +21241,9 @@ One should give this Trisuparna-Mantra to the Brahmana even being not asked; the
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
+<div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Brahmanas, who read the Trisuparna Mantra, they obtain soma and purify the line of thousand (Brahmanas eating together), Om.
@@ -21285,7 +21285,7 @@ Brahmanas, who read the Trisuparna Mantra, they obtain soma and purify the line 
 
 </div>
 
-###### 49
+### 49
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -21363,7 +21363,7 @@ O god Savitr, impell today for us prosperity with offspring; destroy away the ef
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/05/082/04_adyA_no.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 अद्या᳓ नो देव सवितः  
 प्रजा᳓वत् **सावीः** सौ᳓भगम् ।  
@@ -21374,7 +21374,7 @@ O god Savitr, impell today for us prosperity with offspring; destroy away the ef
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/082/04_adyA_no.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सविता
@@ -21651,7 +21651,7 @@ O schaffe heut, Gott Savitar, uns kinderreichen Segen her; Fort schaffe böses T
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/05/082/05_vishvAni_deva.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 वि᳓श्वानि देव सवितर्  
 दुरिता᳓नि प᳓रा सुव  
@@ -21682,7 +21682,7 @@ May the wind be honeyful for us, who wish the settled order, may the rivers flow
 </details>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/082/05_vishvAni_deva.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सविता
@@ -22073,7 +22073,7 @@ O schaffe alles Ungemach von uns hinweg, Gott Savitar; Was heilsam ist, das scha
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_3/03_madhu_naktam.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 म᳓धु न᳓क्तम् उतो᳓ष᳓सि  
 म᳓धुमत् पा᳓र्थिवँ र᳓जः ।   
@@ -22084,7 +22084,7 @@ O schaffe alles Ungemach von uns hinweg, Gott Savitar; Was heilsam ist, das scha
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/090/07_madhu_naktamutoShaso.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -22599,7 +22599,7 @@ They who give this Trisuparna Mantra to Brahmana, being not asked for that, they
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_3/05_madhumAn_no.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 म᳓धुमान् नो व᳓नस्प᳓तिर्  
 म᳓धुमाँ अस्तु सू᳓र्यः ।  
@@ -22610,7 +22610,7 @@ They who give this Trisuparna Mantra to Brahmana, being not asked for that, they
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/090/08_madhumAnno_vanaspatirmadhumA_N.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -23062,9 +23062,9 @@ Uns sei der Waldbaum reich an Meth, und reich an Meth die Sonne uns, Die Kühe r
 </details>
 </div>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 ये᳓ ब्राह्मणा᳓स्त्रि᳓सुपर्णं प᳓ठन्ति ।  
 ते᳓ सो᳓मं प्रा᳓प्नुवन्ति ।  
@@ -23074,9 +23074,9 @@ Uns sei der Waldbaum reich an Meth, und reich an Meth die Sonne uns, Die Kühe r
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
+<div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Brahmanas, who read the Trisuparna Mantra, they obtain soma and purify the line of thousand (Brahmanas eating together), Om.
@@ -23118,7 +23118,7 @@ Brahmanas, who read the Trisuparna Mantra, they obtain soma and purify the line 
 
 </div>
 
-###### 50
+### 50
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -23196,7 +23196,7 @@ That Atman (Self) is Brahman among the gods, knowledge of word among the poets, 
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/096/06_brahmA_devAnAM.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 ब्रह्मा᳓ देवा᳓नां, पदवीः᳓+++(=पद्धति-कृत्)+++ कवीना᳓म्  
 ऋ᳓षिर्वि᳓प्राणां महिषो᳓ मृगा᳓णाम् ।  
@@ -23209,7 +23209,7 @@ That Atman (Self) is Brahman among the gods, knowledge of word among the poets, 
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/09/096/06_brahmA_devAnAM.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पवमानः सोमः
@@ -23613,7 +23613,7 @@ That (is) the swan seated in purity, the bright one seated in the mid-region, th
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_2/01_haMsash_shuchiShad.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 +++(अहं)+++ हँस᳓श् शुचि-ष᳓द्, व᳓सुर् अन्तरिक्ष-स᳓द्,  
 हो᳓ता वेदि-ष᳓द्, अ᳓तिथिर् दुरोण-स᳓त् ।  
@@ -23625,7 +23625,7 @@ That (is) the swan seated in purity, the bright one seated in the mid-region, th
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/10/24_haMsaH_shuchiShad.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Griffith</summary>
 
 The Hamsa throned in light, the Vasu in mid-air, the Priest beside the altar, Guest within the house, Dwelling in noblest place, mid men, in truth, in sky, born of flood, kine, truth, mountain, be is mighty Law.
@@ -23968,9 +23968,9 @@ They, who give this Trisuparna Mantra to Brahmana, they destroy the sin of killi
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 ये᳓ ब्राह्मणा᳓स्त्रि᳓सुपर्णं प᳓ठन्ति ।  
 ते᳓ सो᳓मं प्रा᳓प्नुवन्ति ।  
@@ -23980,9 +23980,9 @@ They, who give this Trisuparna Mantra to Brahmana, they destroy the sin of killi
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
+<div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Brahmanas, who read the Trisuparna Mantra, they obtain soma and purify the line of thousand (Brahmanas eating together), Om.
@@ -24027,8 +24027,8 @@ Brahmanas, who read the Trisuparna Mantra, they obtain soma and purify the line 
 
 ## 51-57
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="51-57_virajA_vipApmA">
-###### 51
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="51-57_virajA_vipApmA">
+### 51
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -24096,7 +24096,7 @@ May my Prana, Apana, Vyana, Udana and Samana breaths be purified, may I become t
 </details>
 </details>
 
-###### 52
+### 52
 
 <details open><summary>विश्वास-प्रस्तुतिः (2/9 व्यत्यस्त-स्वराः)</summary>
 
@@ -24141,7 +24141,7 @@ May my speech, mind, eye, ear, tongue, nose, semen, wisdom, purpose and will be 
 </details>
 </details>
 
-###### 53
+### 53
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -24199,7 +24199,7 @@ May my head, hand, foot, side, back, thigh, generating organ, urine-organ and th
 </details>
 </details>
 
-###### 54
+### 54
 
 <details open><summary>विश्वास-प्रस्तुतिः (2/9 व्यत्यस्त-स्वराः)</summary>
 
@@ -24248,7 +24248,7 @@ May my skin, leather, flesh, blood, feet, marrow, sinew and bone be purified; ma
 </details>
 </details>
 
-###### 55
+### 55
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -24300,7 +24300,7 @@ May my word, touch, form, taste and perfume be purified; may I become the light,
 </details>
 </details>
 
-###### 56
+### 56
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -24352,7 +24352,7 @@ May my earth, water, light, wind and ether be purified; may I become the light, 
 </details>
 </details>
 
-###### 57
+### 57
 
 <details open><summary>विश्वास-प्रस्तुतिः (2/9 व्यत्यस्त-स्वराः)</summary>
 

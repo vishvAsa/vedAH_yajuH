@@ -21,12 +21,12 @@ unicode_script: devanagari
 
 ## प्राक्तन-कर्माणि
 +++(अधो यथापेक्षं लिङ्गपरिवर्तनं स्यात्।)+++  
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../digvapanam">
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../digvapanam">
 
-<details open><summary><h2>दिग्वपनम् …{Loading}…</h2></summary>
+<details open><summary><h3>दिग्वपनम् …{Loading}…</h3></summary>
 
-### शिरस उन्दनम्
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/10_05_brAhmaNAn_bhojayitvAshiSho.md">
+#### शिरस उन्दनम्
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/10_05_brAhmaNAn_bhojayitvAshiSho.md">
 
 ब्राह्मणान् भोजयित्वाशिषो वाचयित्वा कुमारं भोजयित्वा  
 +++(उपनयने - एवमन्तं पित्रादेः कर्म । अथाचार्यः उष्णाश्शीताश्चापः संसृजति।)+++  
@@ -35,14 +35,14 @@ unicode_script: devanagari
 
 हरदत्तो [ऽत्र](https://archive.org/stream/EKAGNIKANDABHASHYAMSAMSKRUTHAM/EKAGNIKANDA%20BHASHYAM%20SAMSKRUTHAM#page/n89/mode/2up)।
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/01_uShNena_vAyavudakenehyaditiH.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/01_uShNena_vAyavudakenehyaditiH.md">
 
 +++(उष्णा आपः शीतास्वानयति)+++ उ॒ष्णेन॑ वायवुद॒केनेह्य्, अदि॑तिः॒ केशान्॑ **वपतु** ।
 
 </div>
 
 उत्तरया +++(आप उन्दन्त्विऽत्येतया)+++ शिर उनत्ति ५  
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/02_Apa_undantu.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/02_Apa_undantu.md">
 
 +++(शिरस उन्दनम् = आर्द्रीकरणम्)+++ आप॑ **उन्दन्तु** जी॒वसे॑  
 दीर्घायु॒त्वाय॒ वर्च॑से ।  
@@ -54,12 +54,12 @@ unicode_script: devanagari
 
 +++(तत्राचार्यस्संसर्जनोन्दने कृत्वा क्षुरं नापितादपादाय प्रतिदिशं प्रवाप्य पुनस्तस्मै प्रदाय तं च वपन्तमुत्तरयानुमन्त्रयते । इति स्नातकसंस्कारे हरदत्तः। नाचार्यः - अन्योऽपि ब्राह्मण इति सुदर्शनसूरिः।)+++
 
-### प्रवपनम्
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/10_06_trIMstrIn.md">
+#### प्रवपनम्
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/10_06_trIMstrIn.md">
 
 त्रींस्त्रीन् दर्भान् अन्तर्धायोत्तराभिश् चतसृभिः +++("येनावपत्"इत्यादिभिः)+++ प्रतिमन्त्रं प्रतिदिशं प्रवपति ६  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/03_yenAvapatsavitA_xureNa.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/03_yenAvapatsavitA_xureNa.md">
 +++(प्राच्यान्दिशि)+++ **ये᳓ना᳓वपत्** सविता᳓ क्षुरे᳓ण  
 सो᳓मस्य रा᳓ज्ञो व᳓रुणस्य विद्वा᳓न् ।  
 ते᳓न [[ब्रह्माणो|ब्रह्मा᳓णो]]! **वपतेद᳓म्** अस्या᳓-  
@@ -67,7 +67,7 @@ unicode_script: devanagari
 असौ᳓ +++(←अत्रोहः)+++।
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/04_yena_pUShA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/04_yena_pUShA.md">
 
 +++(दक्षिणतः)+++ येन॑ पू॒षा बृह॒स्पते॑र् अ॒ग्नेर्  
 इन्द्र॑स्य॒ चाऽऽयु॒षे **ऽव॑पत्** ।  
@@ -76,7 +76,7 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/05_yena_bhUyashcharAtyayanjyokcha.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/05_yena_bhUyashcharAtyayanjyokcha.md">
 
 +++(पश्चात्)+++ येन॒ भूय॒श् **चरा॑त्य्** अ॒यञ्,  
 ज्योक् च॒ **पश्या॑ति॒** सूर्य॑म् ।  
@@ -85,7 +85,7 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/06_yena_pUShA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/06_yena_pUShA.md">
 
 +++(उत्तरे)+++ येन॑ पू॒षा बृह॒स्पते॑र् अ॒ग्नेर्  
 इन्द्र॑स्य॒ चाऽऽयु॒षे **ऽव॑पत्** ।  
@@ -96,12 +96,12 @@ unicode_script: devanagari
 
 </div>
 
-### क्षुर-शोधन-मन्त्रणम्
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/10_07_vapantamuttarayAnumantrayate.md">
+#### क्षुर-शोधन-मन्त्रणम्
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/10_07_vapantamuttarayAnumantrayate.md">
 
 वपन्तम् उत्तरया +++("यत् क्षुरेण" इत्य् एतया)+++ ऽनुमन्त्रयते दक्षिणतो माता ब्रह्मचारी वा ७  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/07_yatxureNa_marchayatA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/07_yatxureNa_marchayatA.md">
 +++(नापितम् अनुमन्त्रयति-)+++ य᳓त् क्षुरे᳓ण मर्च᳓यता +++(=तीक्ष्णेन)+++  
 [[सुपेश᳓सा|सुपे᳓शसा]] [[व᳓प्त्रा|वप्त्रा᳓]] **व᳓पसि** के᳓शान् ।  
 **शु᳓न्धि** शि᳓रो, मा᳓स्या᳓युः **प्र᳓मोषीः** ।
@@ -109,12 +109,12 @@ unicode_script: devanagari
 
 </div>
 
-### केश-दर्भ-निक्षेपः
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/10_08_AnaDuhe_shakRtpiNDe.md">
+#### केश-दर्भ-निक्षेपः
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/10_08_AnaDuhe_shakRtpiNDe.md">
 
 आनडुहे शकृत्पिण्डे यवान् निधाय तस्मिन् केशान् उपयम्योत्तरया +++("उप्त्वाय केशा"नित्येतया)+++ उम्बर-मूले दर्भ-स्तम्बे वा निदधाति ८  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/08_uptvAya_keshAn.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/08_uptvAya_keshAn.md">
 
 **उ॒प्त्वास्य॒** केशा॒न् वरु॑णस्य॒ राज्ञो॒,  
 बृह॒स्पति॑स् सवि॒ता सोमो॑ अ॒ग्निः ।  
@@ -156,7 +156,7 @@ unicode_script: devanagari
 पालाशीं समिधम् उत्तरया +++("आयुर्दा देव"इत्येतया ऽऽचार्योक्तया)+++ ऽऽधाप्य  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/01_AyurdA_deva.md">
-<details open><summary><h2>०१ आयुर्दा देव ...{Loading}...</h2></summary>
+<details open><summary><h3>०१ आयुर्दा देव ...{Loading}...</h3></summary>
 
 आ॒यु॒र्दा दे॑व ज॒रसं॑ गृणा॒नो  
 घृ॒त+++(√ क्षरणदीप्त्यो)+++-प्र॑तीको+++(=अवयवो)+++ घृ॒त-पृ॑ष्ठो अग्ने ।  
@@ -170,9 +170,9 @@ unicode_script: devanagari
 +++(तत्रैव चावस्थापनं यावत् तिष्ठति। )+++
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/02_AtiShThemamashmAnamashmeva_tva2m.md">
-<details open><summary><h2>०२ आतिष्ठेममश्मानमश्मेव त्व२म् ...{Loading}...</h2></summary>
+<details open><summary><h3>०२ आतिष्ठेममश्मानमश्मेव त्व२म् ...{Loading}...</h3></summary>
 <div class="js_include" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_05/01_AtiShThemamashmAnamashmeva_tva2m.md">
-<details open><summary><h4>०१ आतिष्ठेममश्मानमश्मेव त्व२म् ...{Loading}...</h4></summary>
+<details open><summary><h5>०१ आतिष्ठेममश्मानमश्मेव त्व२म् ...{Loading}...</h5></summary>
 
 आति॑ष्ठे॒मम् अश्मा॑न॒म्  
 अश्मे॑व॒ त्वँ स्थि॒रा+++(रो पुंसि)+++ भ॑व ।  
@@ -192,7 +192,7 @@ unicode_script: devanagari
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/03_revatIstvA_vyaxNan.md">
 
-<details open><summary><h2>०३ रेवतीस्त्वा व्यक्ष्णन् …{Loading}…</h2></summary>
+<details open><summary><h3>०३ रेवतीस्त्वा व्यक्ष्णन् …{Loading}…</h3></summary>
 
 +++(नक्षत्रेषु)+++ रेव᳓तीस् त्वा **व्य᳙क्ष्णन्**+++(=व्यध्वंसयन् [मेषादिभ्यः])+++  
 कृ᳓त्तिकाश् **[[चा᳓कृन्तँस्|चाकृन्तँस्]]** त्वा ।  
@@ -205,7 +205,7 @@ unicode_script: devanagari
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/04_devIrddevAya_paridhI.md">
 
-<details open><summary><h2>०४ देवीर्देवाय परिधी सवित्रे …{Loading}…</h2></summary>
+<details open><summary><h3>०४ देवीर्देवाय परिधी सवित्रे …{Loading}…</h3></summary>
 
 देवी᳓र् देवा᳓य +++(वस्त्र)+++परिधी᳓+++(धौ)+++ सवित्रे᳓ ।  
 मह᳓त् त᳓द् आसाम् **अभवन्** महित्वन᳓म्+++(=महत्वम्)+++ ।+++(र४)+++
@@ -219,7 +219,7 @@ unicode_script: devanagari
 
 +++(पूर्वमन्त्रस्योल्लेखो ऽत्र)+++  
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/05_yA_akRntannavayan.md">
-<details open><summary><h2>०५ या अकृन्तन्नवयन् ...{Loading}...</h2></summary>
+<details open><summary><h3>०५ या अकृन्तन्नवयन् ...{Loading}...</h3></summary>
 
 या᳓ **अ᳓कृन्तन्न् अ᳓वयन्** या᳓ **अ᳓तन्वत**  
 या᳓श् च देवी᳓र् +++(वस्त्रस्य)+++ अ᳓न्तान् [[अभि᳓तो|अभि᳓तो᳓]] **ऽददन्त**+++(←दद् दाने)+++ ।  
@@ -230,7 +230,7 @@ unicode_script: devanagari
 </div>
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/06_paridhatta_dhatta.md">
-<details open><summary><h2>०६ परिधत्त धत्त ...{Loading}...</h2></summary>
+<details open><summary><h3>०६ परिधत्त धत्त ...{Loading}...</h3></summary>
 
 **परि॑धत्त धत्त॒** वास॑सैनँ  
 श॒तायु॑षं **कृणुत** दी॒र्घम् आयुः॑ ।  
@@ -241,7 +241,7 @@ unicode_script: devanagari
 </div>
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/07_jarA~N_gachChAsi.md">
-<details open><summary><h2>०७ जराङ् गच्छासि ...{Loading}...</h2></summary>
+<details open><summary><h3>०७ जराङ् गच्छासि ...{Loading}...</h3></summary>
 
 ज॒रां **ग॑च्छासि॒, परि॑धत्स्व॒** वासो॒  
 **भवा॑** कृष्टी॒नाम्+++(=मनुष्याणां)+++ अ॑भिशस्ति॒-पावा॑+++(ता)+++ ।  
@@ -255,7 +255,7 @@ unicode_script: devanagari
 
 +++(परिहितवन्तं कुमारम् उत्तरयानुमन्त्रयते)+++  
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/08_parIdaM_vAso.md">
-<details open><summary><h2>०८ परीदं वासो ...{Loading}...</h2></summary>
+<details open><summary><h3>०८ परीदं वासो ...{Loading}...</h3></summary>
 
 प᳓रीदं᳓ वा᳓सो **अ᳓धि+++(+अ)+++धास्** स्वस्त᳓ये  
 +**[[अ᳓भूर्|अभूर्]]** आपीना᳓म्+++(=आप्तानां)+++ अभिशस्ति-पा᳓वा+++(ता!)+++ ।  
@@ -271,7 +271,7 @@ unicode_script: devanagari
 मौञ्जीं मेखलां त्रिवृतां+++(तं)+++ त्रिःप्रदक्षिणम् उत्तराभ्यां +++("इयं दुरुक्ता"दित्येताभ्यां कुमारोक्ताभ्यां)+++ परिवीय  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/09_iyan_duruktAtparibAdhamAnA.md">
-<details open><summary><h2>०९ इयन् दुरुक्तात्परिबाधमाना ...{Loading}...</h2></summary>
+<details open><summary><h3>०९ इयन् दुरुक्तात्परिबाधमाना ...{Loading}...</h3></summary>
 
 इयं᳓ [[दु᳓रुक्तात्|दुरुक्ता᳓त्]] **परिबा᳓धमाना**  
 श᳓र्म व᳓रूथं+++(=वरणीयं)+++ **पुनती᳓** न **आ᳓गात्** ।  
@@ -281,7 +281,7 @@ unicode_script: devanagari
 </details>
 </div>
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/10_Rtasya_goptrI.md">
-<details open><summary><h2>१० ऋतस्य गोप्त्री ...{Loading}...</h2></summary>
+<details open><summary><h3>१० ऋतस्य गोप्त्री ...{Loading}...</h3></summary>
 
 ऋ॒तस्य॑ **गो॒प्त्री**, तप॑सः **पर॒स्+++(=प्र)+++पी**+++(=पात्री)+++  
 घ्न॒ती रक्ष॒स् **सह॑माना॒** अरा॑तीः ।  
@@ -297,7 +297,7 @@ unicode_script: devanagari
 +++(धर्मसूत्रेषु - "क्षत्र-वृद्धिम् इच्छन् वस्त्राण्य्, एवोभय-वृद्धिम् इच्छन्न् उभयमिति हि ब्राह्मणम् ९" इत्यादि विकल्पा उक्ताः। तस्मिन् पक्षे ऽजिनप्रतिनिधित्वेन प्रायेण ग्राह्यं वस्त्रम्। )+++
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/11_mitrasya_chaxurdharuNam.md">
-<details open><summary><h2>११ मित्रस्य चक्षुर्धरुणम् ...{Loading}...</h2></summary>
+<details open><summary><h3>११ मित्रस्य चक्षुर्धरुणम् ...{Loading}...</h3></summary>
 
 मित्र᳓स्य च᳓क्षुर्, [[ध᳓रुणं|धरु᳓णं]] ब᳓लीयस्  
 ते᳓जो यशस्वि᳓ स्थ᳓विरँ स᳓मिद्धम् ।  
@@ -314,12 +314,12 @@ unicode_script: devanagari
 </div>
 
 ### प्रोक्षणम्
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/10_12_uttareNAgnin_darbhAn.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/10_12_uttareNAgnin_darbhAn.md">
 उदकाञ्जलिम् अस्मा अञ्जलाव् +++(प्रोक्षणार्थम्)+++ आनीयोत्तरया +++("समुद्रादूर्मि"रित्येतया)+++ त्रिः प्रोक्ष्य  +++(कुमार-कृत्यम् एतत्। आचार्यः प्रोक्षति तत इति विश्वासः। सकृत् मन्त्रेण, द्विस्तूष्णीम् ।)+++
 
 +++(प्रोक्षणमन्त्रः)+++  
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/02_samudrAdUrmirmadhumAM_udAradupAMshunA.md">
-<details open><summary><h2>०२ समुद्रादूर्मिर्मधुमां उदारदुपांशुना ...{Loading}...</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/02_samudrAdUrmirmadhumAM_udAradupAMshunA.md">
+<details open><summary>०२ समुद्रादूर्मिर्मधुमां उदारदुपांशुना ...{Loading}...</summary>
 
 स॒मु॒द्राद् ऊ॒र्मिर् मधु॑माँ॒ **उदा॑रद्** +++(=उदागमद् [एतैः प्रोक्षणबिन्दुभिः])+++  
 उपाँ॒शुना॒+++(=उपांशैः →अंशुनिभैः)+++ सम् अ॑मृत॒त्वम् **अ॑श्याम्** ।  
@@ -331,83 +331,83 @@ unicode_script: devanagari
 
 +++(यैः रश्मिभिस् सह वामदेवस्य पितरो सोमपानं कृतवन्तः , तत्कारणका बिन्दवो मयि पतिताः )+++
 
-#### हस्तग्रहणम्
+**हस्तग्रहणम्**
 उत्तरैर् +++(अग्निष्टे हस्तमग्रमीदित्यादिभिः)+++ दक्षिणे हस्ते गृहीत्वा +++(- प्रतिमन्त्रं ग्रहणावृत्तिः)+++  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/03_agniShTe_hastamagrabhIt.md">
-<details open><summary><h2>०३ अग्निष्टे हस्तमग्रभीत् …{Loading}…</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/03_agniShTe_hastamagrabhIt.md">
+<details open><summary>०३ अग्निष्टे हस्तमग्रभीत् …{Loading}…</summary>
 
 अग्नि᳓ष् टे ह᳓स्तम् **अग्रभी+++(ही)+++त्**।
 
 </details>
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/04_somaSte_hastamagrabhIt.md">
-<details open><summary><h2>०४ सोमस्ते हस्तमग्रभीत् …{Loading}…</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/04_somaSte_hastamagrabhIt.md">
+<details open><summary>०४ सोमस्ते हस्तमग्रभीत् …{Loading}…</summary>
 
 सो᳓मस् ते ह᳓स्तम् **अग्रभीत्**।
 
 </details>
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/05_savitA_te_hastamagrabhIt.md">
-<details open><summary><h2>०५ सविता ते हस्तमग्रभीत् …{Loading}…</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/05_savitA_te_hastamagrabhIt.md">
+<details open><summary>०५ सविता ते हस्तमग्रभीत् …{Loading}…</summary>
 
 सविता᳓ ते ह᳓स्तम् **अग्रभीत्।**
 
 </details>
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/06_sarasvatI_te_hastamagrabhIt.md">
-<details open><summary><h2>०६ सरस्वती ते हस्तमग्रभीत् …{Loading}…</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/06_sarasvatI_te_hastamagrabhIt.md">
+<details open><summary>०६ सरस्वती ते हस्तमग्रभीत् …{Loading}…</summary>
 
 स᳓रस्वती ते ह᳓स्तम् **अग्रभीत्।**
 
 </details>
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/07_pUShA_te_hastamagrabhIt.md">
-<details open><summary><h2>०७ पूषा ते हस्तमग्रभीत् …{Loading}…</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/07_pUShA_te_hastamagrabhIt.md">
+<details open><summary>०७ पूषा ते हस्तमग्रभीत् …{Loading}…</summary>
 
 पूषा᳓ ते ह᳓स्तम् **अग्रभीत्।**
 
 </details>
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/08_aryamA_te_hastamagrabhIt.md">
-<details open><summary><h2>०८ अर्यमा ते हस्तमग्रभीत् …{Loading}…</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/08_aryamA_te_hastamagrabhIt.md">
+<details open><summary>०८ अर्यमा ते हस्तमग्रभीत् …{Loading}…</summary>
 
 अर्यमा᳓ ते ह᳓स्तम् **अग्रभीत्।**
 
 </details>
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/09_aMshuste_hastamagrabhIt.md">
-<details open><summary><h2>०९ अँशुस्ते हस्तमग्रभीत् …{Loading}…</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/09_aMshuste_hastamagrabhIt.md">
+<details open><summary>०९ अँशुस्ते हस्तमग्रभीत् …{Loading}…</summary>
 
 [[अँ᳓शुस्|अँशु᳓स्]] ते ह᳓स्तम् **अग्रभीत्।**
 
 </details>
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/10_bhagaste_hastamagrabhIt.md">
-<details open><summary><h2>१० भगस्ते हस्तमग्रभीत् …{Loading}…</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/10_bhagaste_hastamagrabhIt.md">
+<details open><summary>१० भगस्ते हस्तमग्रभीत् …{Loading}…</summary>
 
 भ᳓गस् ते ह᳓स्तम् **अग्रभीत्।**
 
 </details>
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/11_mitraste_hastamagrabhIt.md">
-<details open><summary><h2>११ मित्रस्ते हस्तमग्रभीत् …{Loading}…</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/11_mitraste_hastamagrabhIt.md">
+<details open><summary>११ मित्रस्ते हस्तमग्रभीत् …{Loading}…</summary>
 
 मित्र᳓स् ते ह᳓स्तम् **अग्रभीत्।**
 
 </details>
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/12_mitrastvamasi_dharmaNA.md">
-<details open><summary><h2>१२ मित्रस्त्वमसि धर्मणा …{Loading}…</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/12_mitrastvamasi_dharmaNA.md">
+<details open><summary>१२ मित्रस्त्वमसि धर्मणा …{Loading}…</summary>
 
 मित्र᳓स् त्व᳓म् **असि** ध᳓र्मणा,  
 ऽग्नि᳓र् [[आचार्य᳓स्|आचा᳓र्यस्]] त᳓व ।+++(५)+++
@@ -417,13 +417,13 @@ unicode_script: devanagari
 
 +++(कीदृशश्च सः? मित्रं देवा अब्रुवन्त - सोमं राजानं हनामेति। सो ऽब्रवीन् - नाहं सर्वस्य वा अहं मित्रम् अस्मि ।)+++
 
-#### परिदानम्
+**परिदानम्**
 उत्तरैर् +++("अग्नये त्वा परिददामी"त्यादिभिः)+++ देवताभ्यः परीदाय  
 
 +++(असौशब्दस्य स्थाने माणवकस्य नाम निर्देशः संबुद्ध्या ॥)+++  
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/13_agnaye_tvA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/13_agnaye_tvA.md">
 
-<details open><summary><h2>१३ अग्नये त्वा …{Loading}…</h2></summary>
+<details open><summary>१३ अग्नये त्वा …{Loading}…</summary>
 
 +++(असौशब्दस्य स्थाने माणवकस्य नाम निर्देशः संबुद्ध्या, स्वरं विना ॥)+++
 
@@ -433,9 +433,9 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/14_somAya_tvA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/14_somAya_tvA.md">
 
-<details open><summary><h2>१४ सोमाय त्वा …{Loading}…</h2></summary>
+<details open><summary>१४ सोमाय त्वा …{Loading}…</summary>
 
 सो᳓माय त्वा प᳓रिददाम्य् असौ।
 
@@ -443,9 +443,9 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/15_savitre_tvA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/15_savitre_tvA.md">
 
-<details open><summary><h2>१५ सवित्रे त्वा …{Loading}…</h2></summary>
+<details open><summary>१५ सवित्रे त्वा …{Loading}…</summary>
 
 सवित्रे᳓ त्वा प᳓रिददाम्य् असौ।
 
@@ -453,9 +453,9 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/16_sarasvatyai_tvA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/16_sarasvatyai_tvA.md">
 
-<details open><summary><h2>१६ सरस्वत्यै त्वा …{Loading}…</h2></summary>
+<details open><summary>१६ सरस्वत्यै त्वा …{Loading}…</summary>
 
 स᳓रस्वत्यै त्वा प᳓रिददाम्य् असौ।
 
@@ -463,9 +463,9 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/17_mRtyave_tvA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/17_mRtyave_tvA.md">
 
-<details open><summary><h2>१७ मृत्यवे त्वा …{Loading}…</h2></summary>
+<details open><summary>१७ मृत्यवे त्वा …{Loading}…</summary>
 
 मृत्य᳓वे त्वा प᳓रिददाम्य् असौ।
 
@@ -473,9 +473,9 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/18_yamAya_tvA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/18_yamAya_tvA.md">
 
-<details open><summary><h2>१८ यमाय त्वा …{Loading}…</h2></summary>
+<details open><summary>१८ यमाय त्वा …{Loading}…</summary>
 
 यमा᳓य त्वा प᳓रिददाम्य् असौ।
 
@@ -483,9 +483,9 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/19_gadAya_tvA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/19_gadAya_tvA.md">
 
-<details open><summary><h2>१९ गदाय त्वा …{Loading}…</h2></summary>
+<details open><summary>१९ गदाय त्वा …{Loading}…</summary>
 
 गदा᳓य त्वा प᳓रिददाम्य् असौ।
 
@@ -493,9 +493,9 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/20_antakAya_tvA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/20_antakAya_tvA.md">
 
-<details open><summary><h2>२० अन्तकाय त्वा …{Loading}…</h2></summary>
+<details open><summary>२० अन्तकाय त्वा …{Loading}…</summary>
 
 अ᳓न्तकाय त्वा प᳓रिददाम्य् असौ।
 
@@ -503,9 +503,9 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/21_adbhyaste_tvA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/21_adbhyaste_tvA.md">
 
-<details open><summary><h2>२१ अद्भ्यस्त्वा …{Loading}…</h2></summary>
+<details open><summary>२१ अद्भ्यस्त्वा …{Loading}…</summary>
 
 अद्भ्य᳓स् त्वा प᳓रिददाम्य् असौ।
 
@@ -513,9 +513,9 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/22_oShadhIbhyaste_tvA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/22_oShadhIbhyaste_tvA.md">
 
-<details open><summary><h2>२२ ओषधीभ्यस्त्वा …{Loading}…</h2></summary>
+<details open><summary>२२ ओषधीभ्यस्त्वा …{Loading}…</summary>
 
 ओ᳓षधीभ्यस् त्वा प᳓रिददाम्य् असौ।
 
@@ -523,9 +523,9 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/23_pRthivyai_tvA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/23_pRthivyai_tvA.md">
 
-<details open><summary><h2>२३ पृथिव्यै त्वा …{Loading}…</h2></summary>
+<details open><summary>२३ पृथिव्यै त्वा …{Loading}…</summary>
 
 पृथिव्यै᳓ त्वा [[स᳓वैश्वानरा᳓यै|स᳓वैश्वानरायै]] प᳓रिददाम्य् असौ ।
 
@@ -533,11 +533,11 @@ unicode_script: devanagari
 
 </div>
 
-### उपनयनम्
+**उपनयनम्**
 उत्तरेण यजुषा +++("देवस्य त्वा सवितुः" इत्येतेन स्वसमीपं)+++ +उपनीय  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/24_devasya_tvA.md">
-<details open><summary><h2>२४ देवस्य त्वा ...{Loading}...</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/24_devasya_tvA.md">
+<details open><summary>२४ देवस्य त्वा ...{Loading}...</summary>
 
 दे॒वस्य॑ त्वा सवि॒तुः प्र॑स॒व+++(=अनुज्ञायाम्)+++ उप॑नये॒ ऽसौ +++(←नामनिर्देशः पूर्ववत् । केचित्तु - अन्तोदात्तस्य पाठात् आचार्यस्य नाम्नः प्रथमया निर्देशं मन्यन्ते ॥ )+++ ।  
 
@@ -547,8 +547,8 @@ unicode_script: devanagari
 सुप्रजा इति +++("सुपोषः पोषै"रित्येवमन्तम्)+++ दक्षिणे कर्णे जपति १२  
 
 +++(कर्णे जपः)+++
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/25_suprajAH_prajayA.md">
-<details open><summary><h2>२५ सुप्रजाः प्रजया ...{Loading}...</h2></summary>
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/25_suprajAH_prajayA.md">
+<details open><summary>२५ सुप्रजाः प्रजया ...{Loading}...</summary>
 
 सु॒प्र॒जाः प्र॒जया॑ **भूयास्**,  
 सु॒वीरो॑ वी॒रैस्,  
@@ -566,7 +566,7 @@ unicode_script: devanagari
 
 +++(कुमारस्य मन्त्रः)+++  
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/26_brahmacharyamAgAmupa_mAnayasva.md">
-<details open><summary><h2>२६ ब्रह्मचर्यमागामुप मानयस्व ...{Loading}...</h2></summary>
+<details open><summary><h3>२६ ब्रह्मचर्यमागामुप मानयस्व ...{Loading}...</h3></summary>
 
 ब्र॒ह्म॒चर्य॒म् आगा॒म्, उप॒ माऽऽन॑यस्व, दे॒वेन॑ सवि॒त्रा प्रसू॑तः+++(=अनुज्ञातः)+++ ।  
 
@@ -581,7 +581,7 @@ unicode_script: devanagari
 प्रष्टं परस्य प्रतिवचनं कुमारस्य २  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/27_ko_nAmAsi.md">
-<details open><summary><h2>२७ को नामासि ...{Loading}...</h2></summary>
+<details open><summary><h3>२७ को नामासि ...{Loading}...</h3></summary>
 
 +++(आचार्यः-)+++ को नामा॑सि?  
 +++(ब्रह्मचारी-)+++ अ॒सौ+++(←नामनिर्देशः प्रथमया)+++ नामा॑ऽस्मि।  
@@ -596,7 +596,7 @@ unicode_script: devanagari
 शेषं +++("एष ते देव सूर्ये")+++ परो +++(आचार्यः)+++ जपति ३  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/28_eSha_te.md">
-<details open><summary><h2>२८ एष ते ...{Loading}...</h2></summary>
+<details open><summary><h3>२८ एष ते ...{Loading}...</h3></summary>
 
 +++(आचार्यः-)+++ एष᳓ ते देव सूर्य ब्रह्मचारी᳓।  
 तं᳓ गोपाय, स᳓ मा᳓ मृत।  
@@ -613,7 +613,7 @@ unicode_script: devanagari
 प्रत्यगाशिषं +++(आत्मगाम्याशीःफलं यस्मिन्मन्त्रे,अध्वनामित्यारभ्य आ उपनयनसमाप्तेर्ये प्रत्यगाशिषो मन्त्राः"योगे"इत्यादयः )+++ चैनं वाचयति ४  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/29_addhvanAmaddhvapate_shreShThasyAddhvanaH.md">
-<details open><summary><h2>२९ अद्ध्वनामद्ध्वपते श्रेष्ठस्याद्ध्वनः ...{Loading}...</h2></summary>
+<details open><summary><h3>२९ अद्ध्वनामद्ध्वपते श्रेष्ठस्याद्ध्वनः ...{Loading}...</h3></summary>
 
 +++(ब्रह्मचारी सूर्यम् प्रति-)+++ अध्व॑नाम् अध्वपते॒ +++(सूर्य)+++ श्रेष्ठ॒स्याऽध्व॑नः॒ +++(ब्रह्मचर्यामार्गस्य)+++ पा॒रम् अ॑शीय ॥ (3)
 
@@ -745,7 +745,7 @@ unicode_script: devanagari
 तस्मिन्न् उत्तरेण +++("राष्ट्रभृदसि"इत्यनेन)+++ यजुषोपनेता +++(आचार्यः)+++ +उपविशति ७  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_04/12_rAShTrabhRdasyAchAryAsandI_mA.md">
-<details open><summary><h2>१२ राष्ट्रभृदस्याचार्यासन्दी मा ...{Loading}...</h2></summary>
+<details open><summary><h3>१२ राष्ट्रभृदस्याचार्यासन्दी मा ...{Loading}...</h3></summary>
 
 +++(हे कूर्च!)+++ राष्ट्रभृ᳓द् अस्य् आचार्याऽऽसन्दी᳓,  
 [[मा᳓|मा]] त्व᳓द्+++(तः)+++ योषम्+++(←यौतिः पृथग्भावे)+++ । 
@@ -762,7 +762,7 @@ unicode_script: devanagari
 तस्मा अन्वाह - "तत् सवितुर्" इति ९  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
-<details open><summary><h2>१३ तत्सवितुर्वरेण्यमित्येषा ...{Loading}...</h2></summary>
+<details open><summary><h3>१३ तत्सवितुर्वरेण्यमित्येषा ...{Loading}...</h3></summary>
 त᳓त् सवितु᳓र् व᳓रेण्य+++(णिय)+++म्  
 भ᳓र्गो+++(=भर्जनम्)+++ देव᳓स्य धीमहि+++(←धा धारणे/ ध्यै ध्याने / धी आराधने)+++ ।  
 धि᳓यो यो᳓ नः प्रचोद᳓यात् ॥
@@ -774,29 +774,29 @@ unicode_script: devanagari
 पच्छो ऽर्धर्चशस् ततस् सर्वाम् १०
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/11_11_vyAhRtIrvihRtAH.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/11_11_vyAhRtIrvihRtAH.md">
 व्याहृतीर् विहृताः - पादादिष्व् अन्तेषु वा, तथार्धर्चयोर्, उत्तमां कृत्स्नायाम् ११
 
 (आद्युच्चारणपक्षे)
 
-###### पादशः
+**पादशः**
 ओ᳓म् भू᳓स् त᳓त् सवितु᳓र्व᳓रेण्य+++(णिय)+++म्।  
 ओ᳓म् भु᳓वर् +++(पापादि)+++भ᳓र्गो+++(=भर्जनम्)+++ देव᳓स्य धीमहि+++(←ध्यै ध्याने / धी आराधने)+++ ।  
 ओ᳓म् सु᳓वर् धि᳓यो यो᳓ नः प्रचोद᳓यात् ॥  
 
-###### अर्धशः पूर्णश्श्च
+**अर्धशः पूर्णश्श्च**
 ओ᳓म् भू᳓स् त᳓त् सवितु᳓र्व᳓रेण्य+++(णिय)+++म् +++(पापादि)+++भ᳓र्गो+++(=भर्जनम्)+++ देव᳓स्य धीमहि+++(←ध्यै ध्याने / धी आराधने)+++ ।  
 ओ᳓म् भु᳓वर् धि᳓यो यो᳓ नः प्रचोद᳓यात् ॥  
 
 ओ᳓म् सु᳓वस्
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
 </div>
 
-###### पुनः पूर्णोच्यते कैश्चित्
+**पुनः पूर्णोच्यते कैश्चित्**
 ॐ भू᳓र् भु᳓वस् सु᳓वस्
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
 </div>
 </div>   
 
@@ -805,7 +805,7 @@ unicode_script: devanagari
 कुमार उत्तरेण +++("वृधमसौ सोभ्ये"त्यनेन, असावित्यनेन प्राणोऽभिधीयते)+++ मन्त्रेणोत्तरमोष्ठम् उपस्पृशते १२  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_04/14_avRdhamasau_saumya.md">
-<details open><summary><h2>१४ अवृधमसौ सौम्य ...{Loading}...</h2></summary>
+<details open><summary><h3>१४ अवृधमसौ सौम्य ...{Loading}...</h3></summary>
 
 +++(सावित्रीग्रहणात्)+++ अ᳓वृधम् [[असौ᳓|असौ]]+++(←प्राण-सम्बोधने)+++ सौम्य [[प्राण᳓|प्राण]], स्वं᳓ मे गोपाय ।+++(५)+++
 
@@ -820,7 +820,7 @@ unicode_script: devanagari
 कर्णावुत्तरेण +++("ब्रह्मण आणी स्थ"इत्यनेन)+++ १३  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_04/15_brahmaNa_ANI.md">
-<details open><summary><h2>१५ ब्रह्मण आणी ...{Loading}...</h2></summary>
+<details open><summary><h3>१५ ब्रह्मण आणी ...{Loading}...</h3></summary>
 
 +++(सावित्री)+++ब्रह्म॑ण+++(=मन्त्रस्य)+++ आ॒णी+++(=कीले)+++ स्थः॑ ॥+++(५)+++
 
@@ -833,7 +833,7 @@ unicode_script: devanagari
 +++(पलाश-)+++दण्डमुत्तरेणाऽऽदत्ते +++("सुश्रवस्सुश्रवस"मित्यनेन)+++१४  
 
  <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_05/01_sushravassushravasam_mA.md">
-<details open><summary><h2>०१ सुश्रवस्सुश्रवसम् मा ...{Loading}...</h2></summary>
+<details open><summary><h3>०१ सुश्रवस्सुश्रवसम् मा ...{Loading}...</h3></summary>
 
 सु᳓श्रवस् +++(पलाश! ~~सुश्र᳓वस्~~)+++ सुश्र᳓वसं मा कुरु।+++(५)+++  
 य᳓था त्वँ᳓ सुश्रवस् +++(~~सुश्र᳓वस्~~)+++ सुश्र᳓वा [[अस्य्|अ᳓स्य्]],  
@@ -862,7 +862,7 @@ unicode_script: devanagari
 "स्मृतं च म" इत्य् एतद्वाचयित्वा
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_05/02_smRtaM_cha_me.md">
-<details open><summary><h2>०२ स्मृतञ्च मे …{Loading}…</h2></summary>
+<details open><summary><h3>०२ स्मृतञ्च मे …{Loading}…</h3></summary>
 
 स्मृत᳓ञ् च मे, अ᳓स्मृतञ् च मे - त᳓न् म उभ᳓यं व्रत᳓म्,
 
@@ -870,7 +870,7 @@ unicode_script: devanagari
 </div>
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_05/03_nindA_cha_me.md">
-<details open><summary><h2>०३ निन्दा च मे …{Loading}…</h2></summary>
+<details open><summary><h3>०३ निन्दा च मे …{Loading}…</h3></summary>
 
 निन्दा᳓ च मे, अ᳓निन्दा च मे - त᳓न् म उभ᳓यं व्रत᳓म्,
 
@@ -878,7 +878,7 @@ unicode_script: devanagari
 </div>
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_05/04_shraddhA_cha_me.md">
-<details open><summary><h2>०४ श्रद्धा च मे …{Loading}…</h2></summary>
+<details open><summary><h3>०४ श्रद्धा च मे …{Loading}…</h3></summary>
 
 श्रद्धा᳓ च मे, अ᳓श्रद्धा च मे - त᳓न् म उभ᳓यं व्रत᳓म्,
 
@@ -886,7 +886,7 @@ unicode_script: devanagari
 </div>
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_05/05_vidyA_cha_me.md">
-<details open><summary><h2>०५ विद्या च मे …{Loading}…</h2></summary>
+<details open><summary><h3>०५ विद्या च मे …{Loading}…</h3></summary>
 
 विद्या᳓ च मे, अ᳓विद्या च मे - त᳓न् म उभ᳓यं व्रत᳓म्,
 
@@ -894,7 +894,7 @@ unicode_script: devanagari
 </div>
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_05/06_shrutaM_cha_me.md">
-<details open><summary><h2>०६ श्रुतञ्च मे …{Loading}…</h2></summary>
+<details open><summary><h3>०६ श्रुतञ्च मे …{Loading}…</h3></summary>
 
 श्रुत᳓ञ् च मे, अ᳓श्रुतञ्च मे - त᳓न् म उभ᳓यं व्रत᳓म्,
 
@@ -902,7 +902,7 @@ unicode_script: devanagari
 </div>
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_05/07_satyaM_cha_me.md">
-<details open><summary><h2>०७ सत्यञ्च मे …{Loading}…</h2></summary>
+<details open><summary><h3>०७ सत्यञ्च मे …{Loading}…</h3></summary>
 
 सत्य᳓ञ् च मे, अ᳓नृतञ्च मे - त᳓न् म उभ᳓यं व्रत᳓म्,
 
@@ -910,7 +910,7 @@ unicode_script: devanagari
 </div>
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_05/08_tapaShcha_me.md">
-<details open><summary><h2>०८ तपश्च मे …{Loading}…</h2></summary>
+<details open><summary><h3>०८ तपश्च मे …{Loading}…</h3></summary>
 
 त᳓पश् च मे, अ᳓तपश्च मे - त᳓न् म उभ᳓यं व्रत᳓म्,
 
@@ -918,7 +918,7 @@ unicode_script: devanagari
 </div>
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_05/09_vrataM_cha_me.md">
-<details open><summary><h2>०९ व्रतञ्च मे …{Loading}…</h2></summary>
+<details open><summary><h3>०९ व्रतञ्च मे …{Loading}…</h3></summary>
 
 व्रत᳓ञ् च मे, अ᳓व्रतञ्च मे - त᳓न् म उभ᳓यं व्रत᳓म्,
 
@@ -927,7 +927,7 @@ unicode_script: devanagari
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_05/10_yadbrAhmaNAnAM_brahmaNi.md">
 
-<details open><summary><h2>१० यद्ब्राह्मणानां ब्रह्मणि व्रतम् …{Loading}…</h2></summary>
+<details open><summary><h3>१० यद्ब्राह्मणानां ब्रह्मणि व्रतम् …{Loading}…</h3></summary>
 
 य᳓द् ब्राह्मणा᳓नां ब्र᳓ह्मणि+++(=वेदविषये)+++ व्रत᳓म्,  
 य᳓द् अग्ने᳓स् +++(→यातृत्वं)+++ से᳓न्द्रस्य +++(→प्राधान्यम्)+++ स᳓प्रजापतिकस्य +++(→स्रष्टृत्वं)+++  
@@ -951,7 +951,7 @@ unicode_script: devanagari
 +++(कुमारो वदति -)+++  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_05/11_udAyuShA_svAyuShodoShadhInAm.md">
-<details open><summary><h2>११ उदायुषा स्वायुषोदोषधीनाम् ...{Loading}...</h2></summary>
+<details open><summary><h3>११ उदायुषा स्वायुषोदोषधीनाम् ...{Loading}...</h3></summary>
 
 उद् आयु॑षा स्वा॒युषा,  
 +उद् ओष॑धीनाँ॒ रसे॑न॒+,  
@@ -966,7 +966,7 @@ unicode_script: devanagari
 उत्तरैर् +++("तच्चक्षुर्देव हितम्")+++ आदित्यम् उपतिष्ठते १७  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_05/12_tachchaxurdevahitam_purastAchChukramuchcharat.md">
-<details open><summary><h2>१२ तच्चक्षुर्देवहितम् पुरस्ताच्छुक्रमुच्चरत् ...{Loading}...</h2></summary>
+<details open><summary><h3>१२ तच्चक्षुर्देवहितम् पुरस्ताच्छुक्रमुच्चरत् ...{Loading}...</h3></summary>
 
 +++(सूर्यस्)+++ तच् चक्षु॑र् दे॒व+++(नि)+++हि॑तं पु॒रस्ता॑च् छु॒क्र+++(द्ध)+++म् उ॒च्चर॑त् -  
 पश्ये॑म श॒रद॑श् श॒तं  
@@ -988,7 +988,7 @@ unicode_script: devanagari
 यं कामयेत +++(मत्)+++ नायमाच्छिद्येतेति, तम् उत्तरया +++("यस्मिन् भूतमि"त्येतया)+++ दक्षिणे हस्ते गृह्णीयात् १८  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_05/13_yasminbhUtancha_bhavyancha.md">
-<details open><summary><h2>१३ यस्मिन्भूतञ्च भव्यञ्च ...{Loading}...</h2></summary>
+<details open><summary><h3>१३ यस्मिन्भूतञ्च भव्यञ्च ...{Loading}...</h3></summary>
 
 य᳓स्मिन् भूत᳓ञ् च भ᳓व्यञ् च  
 स᳓र्वे लोका᳓स् समा᳓हिताः ।  
@@ -1009,25 +1009,25 @@ unicode_script: devanagari
 +++(त्र्यहम्)+++ क्षार-लवण-वर्जनं च २०
 </div>
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../samidAdhAnam">
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../samidAdhAnam">
 
-<details open><summary><h2>समिदाधानम् …{Loading}…</h2></summary>
+<details open><summary><h3>समिदाधानम् …{Loading}…</h3></summary>
 
-### परिमार्जनम्  
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/11_21_paritve_ti.md">
+#### परिमार्जनम्  
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/11_21_paritve_ti.md">
 
 परि त्वेति परिमृज्य  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/01_pari_tvA-gne.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/01_pari_tvA-gne.md">
 प᳓रि त्वाऽग्ने प᳓रिमृजाम्य् आ᳓युषा च ध᳓नेन च ।  
 सुप्रजाः᳓ प्रज᳓या भूयासँ,  
 सुवी᳓रो वीरै᳓स्, सुव᳓र्चा व᳓र्चसा, सुपो᳓षः पो᳓षैस्, [[सुगृ᳓हो|सुगृहो᳓]] गृहै᳓स्, सुप᳓तिः प᳓त्या+++(→आचार्येण)+++, सुमेधा᳓ मेध᳓या, सुब्र᳓ह्मा +++(स)+++ब्रह्मचारि᳓भिः ।
 </div>
 
-#### समिदाधानम्
+##### समिदाधानम्
 तस्मिन्न् उत्तरैर् मन्त्रैस् +++("अग्नये समिध"मित्यादिभिः द्वादशभिः प्रतिमन्त्रं)+++ समिध आदध्यात् २१  
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/02_agnaye_samidhamAhArSham.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/02_agnaye_samidhamAhArSham.md">
 
 अग्न᳓ये समि᳓धम् आ᳓हार्षं  
 बृहते᳓ जात᳓-वेदसे ।  
@@ -1037,58 +1037,58 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/03_edho-syedhiShImahi_svAhA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/03_edho-syedhiShImahi_svAhA.md">
 
 +++(हे समित्, अग्नेर्)+++ ए᳓धो+++(←इन्धी दीप्तौ)+++ ऽस्य्,  
 एधिषीम᳓हि स्वा᳓हा ।  
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/04_samidasi_samedhiShImahi.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/04_samidasi_samedhiShImahi.md">
 समि᳓द् असि,  
 [[समेधिषीम᳓हि|स᳓मेधिषीमहि]] +++(अग्निं)+++ स्वा᳓हा ।
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/05_tejosi_tejo.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/05_tejosi_tejo.md">
 
 ते᳓जोसि,  
 ते᳓जो म᳓यि धेहि स्वा᳓हा ।+++(५)+++ 
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/06_apo_adyAnvachAriSham.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/06_apo_adyAnvachAriSham.md">
 **अ᳓पो**+++(=कर्म)+++ अद्य᳓ +**अ᳓न्वचारिषँ**  
 +++(श्रद्धा)+++**र᳓सेन स᳓मसृक्ष्महि**+++(=संसृष्टो भवेयम्। समगन्महीति शाकले)+++ ।  
 प᳓यस्वाँ+++(→हविष्मान्)+++ अग्न आ᳓गमन्  
 तं᳓ [[मा|मा᳓]] सँ᳓सृज व᳓र्चसा स्वा᳓हा ।
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/07_sam_mA-gne.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/07_sam_mA-gne.md">
 
 सं᳓ माऽग्ने व᳓र्चसा सृज  
 प्रज᳓या च ध᳓नेन च स्वा᳓हा ।  
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/08_vidyunme_asya.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/08_vidyunme_asya.md">
 **विद्यु᳓न्**+++(र्)+++ मे अस्य देवा᳓  
 इ᳓न्द्रो **[[विद्या᳓त्|विद्यात्]]** सह᳓र्षिभिः स्वा᳓हा ।+++(५)+++
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/09_agnaye_bRhate.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/09_agnaye_bRhate.md">
 
 अग्न᳓ये बृहते᳓ ना᳓काय स्वा᳓हा ।  
 +++(दिविनाको नामाग्निः इति ब्राह्मणम् ।)+++
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/10_dyAvApRthivIbhyAM_svAhA.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/10_dyAvApRthivIbhyAM_svAhA.md">
 
 द्या᳓वापृथिवी᳓भ्याँ स्वा᳓हा ।  
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/11_eShA_te.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/11_eShA_te.md">
 
 एषा᳓ ते अग्ने समि᳓त्,  
 त᳓या व᳓र्द्धस्व चा᳓प्यायस्व च,  
@@ -1096,14 +1096,14 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/12_yo_mA-gne.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/12_yo_mA-gne.md">
 यो᳓ माऽग्ने भागि᳓नँ [[सन्त᳓म्|स᳓न्तम्]]  
 अ᳓थाभाग᳓ञ् चि᳓कीर्षति ।  
 अभाग᳓म्+++(←"नञ्सुभ्याम्")+++ अग्ने तं᳓ कुरु  
 मा᳓म् अग्ने भागि᳓नं कुरु स्वा᳓हा ।+++(५)+++
 </div>
 
-<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/13_samidhamAdhAyAgne_sarvavrato.md">
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/13_samidhamAdhAyAgne_sarvavrato.md">
 
 समि᳓धम् आधा᳓याग्ने  
 स᳓र्वव्रतो भूयासँ स्वा᳓हा ।  
@@ -1112,7 +1112,7 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/11_22_evamanyasminnapi.md">
+<div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/07_upanayanaprakaraNam/11_22_evamanyasminnapi.md">
 
 एवम् अन्यस्मिन्न् अपि +++(अग्नौ, तस्मिन्न् एव वा धार्यमाणे -)+++ सदा ऽरण्याद् +++(न ग्राम्यात् फलवतः)+++ एधान् आहृत्य +++(समिदाधानं कुर्यात्)+++२२ +++(नात्र पलाशनियमः!)+++ 
 
@@ -1127,7 +1127,7 @@ unicode_script: devanagari
 उत्तरया +++("ब्रह्मचार्यसी"त्येतया)+++ सँशास्ति २३ +++(बाढमिति प्रतिवचनम् ।)+++  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/14_brahmachAryasy_apo-shAna.md">
-<details open><summary><h2>१४ ब्रह्मचार्यस्य्, अपोऽशान ...{Loading}...</h2></summary>
+<details open><summary><h3>१४ ब्रह्मचार्यस्य्, अपोऽशान ...{Loading}...</h3></summary>
 
 ब्रह्मचार्य् अ᳙सि।   
 (वटुः - बाढ᳓म्।) 
@@ -1160,7 +1160,7 @@ unicode_script: devanagari
 +++(त्र्यहं मन्त्रवत्-परिहितमेव)+++ वासश् चतुर्थीम्+++(चतुर्थाहोरात्रे अहन्येव)+++ उत्तरया +++("यस्य ते प्रथमवास्य"मित्येतया)+++ ऽऽदत्ते +++(=स्वीकरोति)+++  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_06/15_yasya_te.md">
-<details open><summary><h2>१५ यस्य ते ...{Loading}...</h2></summary>
+<details open><summary><h3>१५ यस्य ते ...{Loading}...</h3></summary>
 
 यस्य॑ ते प्रथमवा॒स्यँ॑+++(=प्रथमाच्छादितं)+++ हरा॑म॒स्  
 तं त्वा॒ विश्वे॑ अवन्तु दे॒वाः ।  

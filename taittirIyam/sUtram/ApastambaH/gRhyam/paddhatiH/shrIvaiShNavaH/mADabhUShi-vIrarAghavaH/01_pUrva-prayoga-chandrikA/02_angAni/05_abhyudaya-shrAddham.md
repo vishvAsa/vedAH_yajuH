@@ -57,13 +57,13 @@ title = "०५ अभ्युदयश्राद्धम्"
 ‘मधु वाता' इत्यृचां स्थाने  
 'उपास्मै गायतानरः' इति मधुमतीः पञ्च श्रावयेत् ।  
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/011_1-5_upAsmai_madhumatIH">
-<details open><summary><h5>०११ ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/011_1-5_upAsmai_madhumatIH">
+<details open><summary>०११ ...{Loading}...</summary>
 
-###### 01 उपास्मै गायता - गायत्री
-<div class="js_include" newlevelforh1="6" includetitle="false" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/011/01_upAsmai_gAyatA.md">
+**01 उपास्मै गायता - गायत्री**
+<div class="js_include" newlevelforh1="b[]" includetitle="false" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/011/01_upAsmai_gAyatA.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 उ᳓पास्मै गायता नरः  
 प᳓वमानाय इ᳓न्दवे  
@@ -71,10 +71,10 @@ title = "०५ अभ्युदयश्राद्धम्"
 </details>
 
 </div>
-###### 02 अभि ते - गायत्री
-<div class="js_include" newlevelforh1="6" includetitle="false" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/011/02_abhi_te.md">
+**02 अभि ते - गायत्री**
+<div class="js_include" newlevelforh1="b[]" includetitle="false" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/011/02_abhi_te.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अभि᳓ ते म᳓धुना प᳓यो᳓  
 ऽथर्वाणो **अशिश्रयुः** +++(=मिश्रितवन्तः)+++।  
@@ -83,10 +83,10 @@ title = "०५ अभ्युदयश्राद्धम्"
 </details>
 
 </div>
-###### 03 स नः - गायत्री
-<div class="js_include" newlevelforh1="6" includetitle="false" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/011/03_sa_naH.md">
+**03 स नः - गायत्री**
+<div class="js_include" newlevelforh1="b[]" includetitle="false" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/011/03_sa_naH.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 स᳓ नः **पवस्व** शं᳓ ग᳓वे  
 शं᳓ ज᳓नाय श᳓म् अ᳓र्वते+++(=वाजिने)+++ ।  
@@ -95,10 +95,10 @@ title = "०५ अभ्युदयश्राद्धम्"
 </details>
 
 </div>
-###### 04 बभ्रवे नु - गायत्री
-<div class="js_include" newlevelforh1="6" includetitle="false" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/011/04_babhrave_nu.md">
+**04 बभ्रवे नु - गायत्री**
+<div class="js_include" newlevelforh1="b[]" includetitle="false" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/011/04_babhrave_nu.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 बभ्र᳓वे नु᳓ स्व᳓-तवसे+++(=बलाय)+++  
 ऽरुणा᳓य दिवि-स्पृ᳓शे ।  
@@ -107,10 +107,10 @@ title = "०५ अभ्युदयश्राद्धम्"
 </details>
 
 </div>
-###### 05 हस्तच्युतेभिरद्रिभिः सुतम् - गायत्री
-<div class="js_include" newlevelforh1="6" includetitle="false" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/011/05_hastachyutebhiradribhiH_sutaM.md">
+**05 हस्तच्युतेभिरद्रिभिः सुतम् - गायत्री**
+<div class="js_include" newlevelforh1="b[]" includetitle="false" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/011/05_hastachyutebhiradribhiH_sutaM.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 ह᳓स्त-च्युतेभिर् अ᳓द्रिभिः  
 सुतं᳓ सो᳓मं **पुनीतन** ।  

@@ -509,24 +509,24 @@ Immer wieder wird er neu geboren, als das Wahrzeichen der Tage geht er der Usas 
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 2. Ever new art thou, being born; sign (*ketú*) of the days, thou goest  
 to the apex (*ágra*) of the dawns; thou disposest their share to the  
 gods as thou comest; thou stretchest out, O moon, a long life-time.
 
-###### Notes
+**Notes**
 In RV. and MS. (as above), and TS. ii. 4. 14¹, the four verbs are in the  
 third person, and we have *candrámās* nom. in **d**. Further, TS. reads  
 *ágre* at end of **b**, and *tirati* in **d**. The application of **b**  
 to the moon is obscure. The absence of any allusion to the asterisms is  
 not without significance. ⌊Over "stretchest" W. interlines "extendest."⌋  
 ⌊Vss. 1-2 are repeated below as xiv. i. 23-24.⌋  
-###### Translation
+**Translation**
 24. Ever new art thou, being born; sign of the days, thou goest to the  
 apex of the dawns; thou disposest to the gods their share as thou  
 comest; thou extendest, O moon, a long life-time.
 
-###### Notes
+**Notes**
 These two verses are repeated here from vii. 81. 1, 2; ⌊see the notes to  
 those verses: also the Anukr. extracts at p. 739, ¶4. which refer vs. 23  
 to sun and moon and vs. 24 to the moon⌋. Most of verse 23 we had also as  
@@ -769,9 +769,9 @@ increasing day and night with oblation,
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="2" open unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/3/05_pratyuvadRshyAyatI_24.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="3" open unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/3/05_pratyuvadRshyAyatI_24.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 प्र᳓त्युवदृश्यायती᳓ ॥24॥  
 व्युच्छ᳓न्ती दुहिता᳓ दिवः᳓ ।  
@@ -823,9 +823,9 @@ Lo, she has been seen approaching,
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="2" open unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/3/06_tamo_jyotiShkRNoti.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="3" open unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/3/06_tamo_jyotiShkRNoti.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 त᳓मो ज्यो᳓तिष्कृणोति सून᳓री ।  
 उ᳓दुस्रि᳓यास्सचते सू᳓र्यः ।  
@@ -1427,11 +1427,11 @@ Dort fahren den Gott Jatavedas seine Strahlen herauf, auf daß die ganze Welt de
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 16. This heavenly Jātavedas the lights (*ketú*) draw (*vah*) up, for  
 every one to see the sun.
 
-###### Notes
+**Notes**
 Or *sū́ryam* may be in apposition with *jātávedasam*. 'Draw,' i.e. as  
 horses do. This verse, with the eight that follow, constitute RV. i. 50.  
 1-9, in the same order of verses, and with few variants; they are also  
@@ -2076,13 +2076,13 @@ Prangend ist das Antlitz der Götter aufgegangen, das Auge von Mitra, Varuna, Ag
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 35. The wondrous front of the gods hath arisen, the eye of Mitra, of  
 Varuṇa, of Agni; he hath filled heaven-and-earth, the atmosphere; the  
 sun is the soul of the moving creation (*jágat*) and of the stationary  
 (*tasthivā́ṅs*).
 
-###### Notes
+**Notes**
 The verse is RV. i. 115. 1 (only variant *ā́: aprāḥ* in **c**), and it is  
 found almost everywhere else: thus, in SV. (i. 630: Nāigeya appendix),  
 VS. (vii. 42; xiii. 46), TS. (1. 4. 43¹; ii. 4. 14⁴), TB. (ii. 8. 7³),  
@@ -2193,9 +2193,9 @@ _______
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="2" open unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/3/11_aditirna_uruShyatu.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="3" open unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/3/11_aditirna_uruShyatu.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 अ᳓दितिर् न उरुष्यत्व्  
 अ᳓दितिश् श᳓र्म यच्छतु ।  
@@ -2205,8 +2205,8 @@ _______
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/3/11_aditirna_uruShyatu.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/3/11_aditirna_uruShyatu.md">
+<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
 Let Aditi save us,  
@@ -2233,9 +2233,9 @@ the brilliant fiery energy rising up,
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/5_punarAdheyAdi/11_kAmyeShTi-yAjyAH/mahImU_Shu.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/5_punarAdheyAdi/11_kAmyeShTi-yAjyAH/mahImU_Shu.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 मही᳓म् ऊ षु᳓ मात᳓रँ सुव्रता᳓नाम्  
 ऋत᳓स्य प᳓त्नीम् अ᳓वसे **हुवेम** ।  
@@ -2246,17 +2246,17 @@ the brilliant fiery energy rising up,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/02_mahImU_Shu.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/02_mahImU_Shu.md">
+<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Whitney</summary>
 
-#### Translation
+##### Translation
 2. We call for aid verily on the great mother of them of good courses,  
 the spouse of righteousness (*ṛtá*), on her of mighty authority, not  
 growing old, wide-spreading, on the well-sheltering, well-conducting  
 Aditi.
 
-#### Notes
+##### Notes
 The verse is also VS. xxi. 5, and is found further in TS. (i. 5. 11⁵),  
 MS. (iv. 10. 1), K. (xxx. 4, 5), (śśS. (ii. 2. 14), their only variant  
 being (in all) *huvema* for *havāmahe* at end of **b**; and Ppp. has the  
@@ -2340,9 +2340,37 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 म॒हीम्। ऊं॒ इति॑। सु। मा॒तर॑म्। सु॒ऽव्र॒ताना॑म्। ऋ॒तस्य॑। पत्नी॑म्। अव॑से। ह॒वा॒म॒हे॒। तु॒वि॒ऽक्ष॒त्राम्। अ॒जर॑न्तीम्। ऊ॒रू॒चीम्। सु॒ऽशर्मा॑णम्। अदि॑तिम्। सु॒ऽप्रनी॑तिम्। ६.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मही᳓म्
+- ऊं᳓
+- सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- मात᳓रम्
+- सु-व्रता᳓नाम् (नञ्सुभ्याम् पा॰ ६.२.१७२)
+- ऋत᳓स्य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- प᳓त्नीम्
+- अ᳓वसे (शप् अनुदात्त पा॰ ३.१.४)
+- हवामहे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- तुवि-क्षत्रा᳓म् (समासस्य पा॰ ६.१.२२३)
+- अज᳓रन्तीम्
+- ऊरूची᳓म्
+- सु-श᳓र्माणम् (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
+- अ᳓दितिम्
+- सु-प्र᳓नीतिम्
+</details>
+
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 म॒हीम्। ऊँ॒ऽइत्यूँ॑। सु। मा॒तर॑म्। सु॒व्र॒ताना॑म्। ऋ॒तस्य॑। पत्नी॑म्। अव॑से। हु॒वे॒म॒। तु॒वि॒क्ष॒त्रामिति॑ तुविऽक्ष॒त्राम्। अ॒जर॑न्तीम्। उ॒रू॒चीम्। सु॒शर्मा॑ण॒मिति॑ सु॒ऽशर्मा॑णम्। अदि॑तिम्। सु॒प्रणी॑तिम्। सु॒प्रनी॑ति॒मिति॑ सु॒ऽप्रनी॑तिम्। ५।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- ऊँ-इ᳓त्यूँ
+- सुव्रता᳓नाम्
+- हुवेम
+- उरूची᳓म्
+- सुप्र᳓णीतिम्
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -2350,9 +2378,24 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 म॒हीम्। इत्यै॑। सु। मा॒तर॑म्। सुव्र॒ताना॒मति॑। सु॒ऽत्र॒ताना॑म्। ऋ॒तस्य॑। पत्नी॑म्। अव॑से। हुवेम। ५ तुविक्ष॒त्रामिति॑ि तुवि॑ऽक्ष॒त्राम्। अ॒जर॑न्तीम्। उ॒रू॒चीम्। सु॒शर्म॑ण॒मिति॑ सु॒ऽशर्म॑णम्। अदि॑तिम्। सुप्रणी॑तम्। सु॒ऽप्रनी॑ति॒मति॑ सु॒ऽप्रनी॑तम्। क्षु॒म्। ५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- इ᳓त्यै (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- सु-त्रता᳓नाम् (नञ्सुभ्याम् पा॰ ६.२.१७२)
+- उरूची᳓म्
+- क्षुम्
+</details>
+
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 म॒हीम् । उ॒ । स्विति॑ । मा॒तर॑म् । सु॒व्र॒ताना॒मिति॑ सु-व्र॒ताना॑म् । ऋ॒तस्य॑ । पत्नी॑म् । अव॑से । हु॒वे॒म॒ ॥ तु॒वि॒क्ष॒त्रामिति॑ तुवि-क्ष॒त्राम् । अ॒जर॑न्तीम् । उ॒रू॒चीम् । सु॒शर्मा॑ण॒मिति॑ सु-शर्मा॑णम् । अदि॑तिम् । सु॒प्रणी॑ति॒मिति॑ सु-प्रणी॑तिम् ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- उ (अनुदात्तम्, पा॰ ८.१.१८)
+- हुवेम
+- उरूची᳓म्
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -2388,7 +2431,7 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 टिप्पणी:   २−(महीम्) महतीम् (उ) अवधारणे (सु) सुष्ठु। सत्कारेण (मातरम्) मातृसमानहिताम् (सुव्रतानाम्) शोभनकर्मवताम् (ऋतस्य) सत्यधर्मस्य (पत्नीम्) पालयित्रीम् (अवसे) रक्षणाय (हवामहे) आह्वयामः (तुविक्षत्राम्) बहुबलां बहुधनाम् (अजरन्तीम्) अजराम् (उरूचीम्) अ० ३।३।१। बहुविस्तारगताम् (सुशर्म्माणम्) उत्तमगृहयुक्ताम्। बहुसुखवतीम् (अदितिम्) अ० २।२८।४। अदीनां पृथिवीम्-निघ० १।१। (सुप्रणीतिम्) सुष्ठु प्रकृष्टनीतियुक्ताम् ॥
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="3" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/02_mahImU_Shu.md"> </div>
+<div class="js_include" includetitle="false" newlevelforh1="4" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/02_mahImU_Shu.md"> </div>
 
 <details><summary>उवट-टीका</summary>
 
@@ -2561,9 +2604,9 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/17_idaM_viShNurvi.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/17_idaM_viShNurvi.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 इद᳓व्ँ वि᳓ष्णुर् +++(अग्नि-विद्युत्-सूर्यात्मना)+++ **वि᳓ चक्रमे**  
 +++(पृथिव्याम् अन्तरिक्षे दिवि च)+++ त्रेधा᳓ **नि᳓ दधे** पद᳓म् ।  
@@ -2573,8 +2616,8 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="2" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/022/17_idaM_viShNurvi.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/022/17_idaM_viShNurvi.md">
+<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विष्णुः
@@ -2878,11 +2921,11 @@ Vishnu hat dieses All ausgeschritten, dreimal hat er seine Spur hinterlassen. In
 
 <details><summary>Whitney</summary>
 
-#### Translation
+**Translation**
 4. Here Vishṇu strode out; thrice he set down his steps; \[it is\]  
 collected in his dust.
 
-#### Notes
+**Notes**
 This and the three following verses form one connected passage also in  
 RV. (i. 22. 17-20) and SV. (ii. 1019-22), but not in the other texts in  
 which they are, in part or all, found. In this verse, RV.SV. read  

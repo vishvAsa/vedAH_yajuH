@@ -2,9 +2,9 @@
 title = "२० पुष्ट्यर्थः"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/01_mAsishrAddhe_tilAnAn_droNan.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/01_mAsishrAddhe_tilAnAn_droNan.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 मासि-श्राद्धे  
 तिलानां द्रोणं द्रोणं येनोपायेन +++(= अभ्यङ्ग-पाकादौ)+++ शक्नुयात्  
@@ -18,9 +18,10 @@ title = "२० पुष्ट्यर्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-1. At every monthly Śrāddha he shall use, in whatever manner he may be able, one droṇa of sesamum. [^1] 
+1. At every monthly Śrāddha he shall use, in whatever manner he may be able, one droṇa of sesamum. [1] 
 
-[^1]:  20. A droṇa equals 128 seers or śeras. The latter is variously reckoned at 1-3 lbs.
+
+[1]:  20. A droṇa equals 128 seers or śeras. The latter is variously reckoned at 1-3 lbs.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -35,9 +36,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/02_samudetAMshcha_bhojayenna_chAtadguNAyochChiShTan.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/02_samudetAMshcha_bhojayenna_chAtadguNAyochChiShTan.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 समुदेतांश्च भोजयेन्, न चातद्गुणायोच्छिष्टं दद्युः २
 </details>
@@ -64,9 +65,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/03_udagayana_ApUryamANapaxasyaikarAtramavarArdhyamupoShya_tiShyeNa.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/03_udagayana_ApUryamANapaxasyaikarAtramavarArdhyamupoShya_tiShyeNa.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 उदगयन आपूर्यमाण-पक्षस्यैकरात्रम् अवरार्ध्यम् उपोष्य  
 तिष्येण पुष्टिकामः स्थालीपाकं श्रपयित्वा  
@@ -82,9 +83,10 @@ title = "२० पुष्ट्यर्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-3. He who desires prosperity shall fast in the half of the year when the sun goes to the north, under the constellation Tiṣya, in the first half of the month, for (a day and) a night at least, prepare a Sthālīpāka-offering, offer burnt-oblations to Kubera (the god of riches), feed a Brāhmaṇa with that (food prepared for the Sthālīpāka) mixed with clarified butter, and make him wish prosperity with (a Mantra) implying prosperity. [^2] 
+3. He who desires prosperity shall fast in the half of the year when the sun goes to the north, under the constellation Tiṣya, in the first half of the month, for (a day and) a night at least, prepare a Sthālīpāka-offering, offer burnt-oblations to Kubera (the god of riches), feed a Brāhmaṇa with that (food prepared for the Sthālīpāka) mixed with clarified butter, and make him wish prosperity with (a Mantra) implying prosperity. [2] 
 
-[^2]:  The reason why the constellation Tiṣya has been chosen for this rite seems to be that Tiṣya has another name, Puṣya, i.e. 'prosperous'. This sacrifice is to begin on the Tiṣya-day of the month called Taiṣa or Pauṣa (December-January), and to continue for one year.
+
+[2]:  The reason why the constellation Tiṣya has been chosen for this rite seems to be that Tiṣya has another name, Puṣya, i.e. 'prosperous'. This sacrifice is to begin on the Tiṣya-day of the month called Taiṣa or Pauṣa (December-January), and to continue for one year.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -96,9 +98,9 @@ title = "२० पुष्ट्यर्थः"
 अथ पुष्टिकामस्यैवाऽपरः प्रयोग आ पटलसमाप्तेः —  
 
 **टीका**  
-पुष्टिकामः पुरुष एकरात्रावरमुपवासं कृत्वा उदगयनं आपूर्यमाणपक्षस्य पूर्वपक्षस्य सम्बन्धिना तिष्येण तस्मिन्नक्षत्रे स्थालीपाकं श्रपयित्वा [^१]महाराजं वैश्रवणं यजेत । आज्यभागान्ते महाराजाय स्वाहेति प्रधानहोमः । स्विष्टकृदादिजयादयः । परिषेचनान्ते तेन सर्पिष्मता स्थालीपाकेन ब्राह्मणं भोजयेत् । उत्तरविवक्षयेदं वचनम् । भोजयित्वा सिद्धिं वाचयीत पुष्टिरस्त्विति ॥ ३ ॥  
+पुष्टिकामः पुरुष एकरात्रावरमुपवासं कृत्वा उदगयनं आपूर्यमाणपक्षस्य पूर्वपक्षस्य सम्बन्धिना तिष्येण तस्मिन्नक्षत्रे स्थालीपाकं श्रपयित्वा [१]महाराजं वैश्रवणं यजेत । आज्यभागान्ते महाराजाय स्वाहेति प्रधानहोमः । स्विष्टकृदादिजयादयः । परिषेचनान्ते तेन सर्पिष्मता स्थालीपाकेन ब्राह्मणं भोजयेत् । उत्तरविवक्षयेदं वचनम् । भोजयित्वा सिद्धिं वाचयीत पुष्टिरस्त्विति ॥ ३ ॥  
 
-[^१]:
+[१]:
 
     कुबेराय वैश्रवणाय । महाराजाय नमः । (तै० आर० १. ३१. ) इति मन्त्रे वैश्रवणस्य महाराजपदेन सामानाधिकरण्यात् ॥
 </details>
@@ -106,9 +108,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/04_evamaharaharA_parasmAttiShyAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/04_evamaharaharA_parasmAttiShyAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 एवम् अहर् अहर् आ परस्मात् तिष्यात् ४
 </details>
@@ -135,9 +137,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/05_dvau_dvitIye.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/05_dvau_dvitIye.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 द्वौ द्वितीये ५
 </details>
@@ -164,9 +166,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/06_trIMstRtIye.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/06_trIMstRtIye.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 त्रींस्तृतीये ६
 </details>
@@ -193,9 +195,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/07_evaM_saMvatsaramabhyuchchayena.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/07_evaM_saMvatsaramabhyuchchayena.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 एवं संवत्सरम् अभ्युच्चयेन ७
 </details>
@@ -222,9 +224,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/08_mahAntam_poSham_puShyati.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/08_mahAntam_poSham_puShyati.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 महान्तं पोषं पुष्यति ८
 </details>
@@ -254,9 +256,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/09_Adita_evopavAsaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/09_Adita_evopavAsaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आदित एवोपवासः ९
 </details>
@@ -283,9 +285,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/10_AttatejasAm_bhojanaM_varjayet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/10_AttatejasAm_bhojanaM_varjayet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आत्त-तेजसां भोजनं वर्जयेत् १०
 </details>
@@ -312,9 +314,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/11_bhasmatuShAdhiShThAnam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/11_bhasmatuShAdhiShThAnam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 भस्म-तुषाधिष्ठानम् ११
 </details>
@@ -326,9 +328,10 @@ title = "२० पुष्ट्यर्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-11. He shall avoid to tread on ashes or husks of grain. [^3] 
+11. He shall avoid to tread on ashes or husks of grain. [3] 
 
-[^3]:  Manu IV, 7 8.
+
+[3]:  Manu IV, 7 8.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -343,9 +346,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/12_padA_pAdasya_praxAlanamadhiShThAna~n.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/12_padA_pAdasya_praxAlanamadhiShThAna~n.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पदा पादस्य प्रक्षालनम् अधिष्ठानं च वर्जयेत् १२
 </details>
@@ -372,9 +375,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/13_prenkholana~n_cha_pAdayoH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/13_prenkholana~n_cha_pAdayoH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 प्रेङ्खोलनं च पादयोः १३
 </details>
@@ -401,9 +404,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/14_jAnuni_chAtyAdhAna~n_janghAyAH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/14_jAnuni_chAtyAdhAna~n_janghAyAH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 जानुनि चात्याधानं जङ्घायाः १४
 </details>
@@ -430,9 +433,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/15_nakhaishcha_nakhavAdanam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/15_nakhaishcha_nakhavAdanam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नखैश् च नखवादनम् १५
 </details>
@@ -459,9 +462,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/16_sphoTanAni_chAkAraNAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/16_sphoTanAni_chAkAraNAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 स्फोटनानि चाकारणात् १६
 </details>
@@ -473,9 +476,10 @@ title = "२० पुष्ट्यर्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-16. Or to make (his finger-joints) crack without a (good) reason, [^4] 
+16. Or to make (his finger-joints) crack without a (good) reason, [4] 
 
-[^4]:  'Good reasons for cracking the joints are fatigue or rheumatism.'--Haradatta.
+
+[4]:  'Good reasons for cracking the joints are fatigue or rheumatism.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -490,9 +494,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/17_yachchAnyatparichaxate.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/17_yachchAnyatparichaxate.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यच् चान्यत् परिचक्षते १७
 </details>
@@ -519,9 +523,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/18_yoktA_cha_dharmayukteShu.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/18_yoktA_cha_dharmayukteShu.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 योक्ता च धर्म-युक्तेषु द्रव्य-परिग्रहेषु च १८
 </details>
@@ -548,9 +552,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/19_pratipAdayitA_cha_tIrthe.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/19_pratipAdayitA_cha_tIrthe.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 प्रतिपादयिता च तीर्थे १९
 </details>
@@ -562,9 +566,10 @@ title = "२० पुष्ट्यर्थः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-19. And let him spend money on worthy (persons or objects). [^5] 
+19. And let him spend money on worthy (persons or objects). [5] 
 
-[^5]:  Manu XI, 6, and passim.
+
+[5]:  Manu XI, 6, and passim.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -579,9 +584,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/20_yantA_chAtIrthe_yato.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/20_yantA_chAtIrthe_yato.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 +++(दानस्य नि)+++यन्ता चातीर्थे - यतो न भयं स्यात् २०
 </details>
@@ -608,9 +613,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/21_sangrahItA_cha_manuShyAn.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/21_sangrahItA_cha_manuShyAn.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 संग्रहीता च मनुष्यान् +++(हितवचनादिभिः)+++ २१
 </details>
@@ -637,9 +642,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/22_bhoktA_cha_dharmAvipratiShiddhAnbhogAn.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/22_bhoktA_cha_dharmAvipratiShiddhAnbhogAn.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 भोक्ता च धर्माविप्रतिषिद्धान् भोगान् +++(5)+++२२
 </details>
@@ -666,9 +671,9 @@ title = "२० पुष्ट्यर्थः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/23_evamubhau_lokA_vabhijayati.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/08/20/23_evamubhau_lokA_vabhijayati.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 एवम् उभौ लोका वभिजयति २३
 </details>
@@ -690,6 +695,7 @@ title = "२० पुष्ट्यर्थः"
 
 **टीका**  
 एवं महत्या पुष्टया युक्त उक्तप्रकारमनुतिष्ठन्नुभौ लोकावभिजयति भोगेनेमं लोकं, तीर्थे प्रतिपादनेन चाऽमुं लोकमिति ॥ २३ ॥  
+
 
 इत्यापस्तम्बधर्मसूत्रे द्वितीयप्रश्ने विंशी कण्डिका ॥ २० ॥   
 

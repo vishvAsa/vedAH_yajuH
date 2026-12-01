@@ -2,9 +2,9 @@
 title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/01_devebhyaH_svAhAkAra_A.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/01_devebhyaH_svAhAkAra_A.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 देवेभ्यः स्वाहाकार आ काष्ठात्, पितृभ्यः स्वधाकार ओदपात्रात्, स्वाध्याय इति १
 </details>
@@ -16,9 +16,10 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-1. The oblation to the gods accompanied by the exclamation Svāhā, which may consist even of a piece of wood only; the offering to the Manes accompanied by the exclamation Svadhā, which may consist even of a vessel with water only; the daily recitation. [^1] 
+1. The oblation to the gods accompanied by the exclamation Svāhā, which may consist even of a piece of wood only; the offering to the Manes accompanied by the exclamation Svadhā, which may consist even of a vessel with water only; the daily recitation. [1] 
 
-[^1]:  13. Taitt. Ār. II, 10, 2 and 3, and Śatapatha-br. loc. cit. 2. Haradatta observes, that some consider the Devayajña, mentioned in the Sūtra, to be different from the Vaiśvadeva, but that he holds it to be the same. Further he mentions, that some prescribe this Vaiśvadeva to be performed even if one has nothing to eat.
+
+[1]:  13. Taitt. Ār. II, 10, 2 and 3, and Śatapatha-br. loc. cit. 2. Haradatta observes, that some consider the Devayajña, mentioned in the Sūtra, to be different from the Vaiśvadeva, but that he holds it to be the same. Further he mentions, that some prescribe this Vaiśvadeva to be performed even if one has nothing to eat.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -27,18 +28,19 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 देवेभ्यः स्वाहाकार आ काष्ठात् पितृभ्यः स्वधाकार ओदपात्रात् स्वाध्याय इति ॥१॥  
 
 **टीका**  
-देवेभ्यः स्वाहाकारेण प्रदानम् आकाष्ठात् अशनीयाभावे काष्ठमपि तावद्देयम् । वैश्वदेवोक्तप्रकारेणैवैष देवयज्ञः । केचिद्वैश्वदेवाहुतीभ्यः पृथग्भूतामिमामाहुतिं मन्यन्ते । 'देवेभ्यः स्वाहे'ति च मन्त्रमिच्छन्ति । 'देवयज्ञेन यक्ष्य' इति सङ्कल्पमिच्छन्ति । वयं तु न तथेति[^३] गृह्य एवाऽवोचाम । केचिदाहुः—'आकाष्ठा'दिति वचनादशनीयाभावेन भोजनलोपेऽपि यथाकञ्चित् वैश्वदेवं कर्तव्यम्, पुरुषसंस्कारत्वादिति ।  
+देवेभ्यः स्वाहाकारेण प्रदानम् आकाष्ठात् अशनीयाभावे काष्ठमपि तावद्देयम् । वैश्वदेवोक्तप्रकारेणैवैष देवयज्ञः । केचिद्वैश्वदेवाहुतीभ्यः पृथग्भूतामिमामाहुतिं मन्यन्ते । 'देवेभ्यः स्वाहे'ति च मन्त्रमिच्छन्ति । 'देवयज्ञेन यक्ष्य' इति सङ्कल्पमिच्छन्ति । वयं तु न तथेति[३] गृह्य एवाऽवोचाम । केचिदाहुः—'आकाष्ठा'दिति वचनादशनीयाभावेन भोजनलोपेऽपि यथाकञ्चित् वैश्वदेवं कर्तव्यम्, पुरुषसंस्कारत्वादिति ।  
 
-[^३]:
+[३]:
 
     आपस्तम्बगृह्यसूत्रस्यानाकुलातात्पर्यदर्शनसहितस्य चौखम्बामुद्रणालयमुद्रितस्य पुस्तकस्य १०४ पृष्ठे द्रष्टव्यम्।
 
+
 अपरे तु-अशनीयसंस्कार इति वदन्तो भोजनलोपे वैश्वदेवं न कर्तव्यमिति स्थिताः।  
-पितृभ्यः स्वधाकारेण प्रदानम् आरपात्रात् अन्नाद्यभावे उदपात्रमपि स्वधाकारेण तावद्देयम् । पात्रग्रहणात् सह पात्रेण देयम् । एष पितृयज्ञः । स्वाध्याय [^१] 'तस्य विधिरित्यारभ्योक्तो नित्यस्वाध्यायः । स तु ब्रह्मयज्ञः। इतिः समाप्तौ । इत्येते महायज्ञा इति । न चायमुपदेशक्रमोऽनुष्ठान उपयुज्यते । अनुष्ठानं तु—[^२]ब्रह्मयज्ञो, देवयज्ञः, पितृयज्ञो, भूतयज्ञो, मनुष्ययज्ञ इति ॥ १॥  
+पितृभ्यः स्वधाकारेण प्रदानम् आरपात्रात् अन्नाद्यभावे उदपात्रमपि स्वधाकारेण तावद्देयम् । पात्रग्रहणात् सह पात्रेण देयम् । एष पितृयज्ञः । स्वाध्याय [१] 'तस्य विधिरित्यारभ्योक्तो नित्यस्वाध्यायः । स तु ब्रह्मयज्ञः। इतिः समाप्तौ । इत्येते महायज्ञा इति । न चायमुपदेशक्रमोऽनुष्ठान उपयुज्यते । अनुष्ठानं तु—[२]ब्रह्मयज्ञो, देवयज्ञः, पितृयज्ञो, भूतयज्ञो, मनुष्ययज्ञ इति ॥ १॥  
 
-[^१]: आ० ध० ११ २२,  
+[१]: आ० ध० ११ २२,  
 
-[^२]:
+[२]:
 
     शिष्टाचारोऽपि ब्रह्मयज्ञो देवयज्ञः, पितृयज्ञो. भूतयज्ञो, मनुष्ययज्ञ, इत्येवम् । न तु ब्राह्मणोक्तेनैव क्रमेणानुष्ठानम्। च. पुस्तके देवयज्ञो, भूतयज्ञः, इति पाठक्रमः ।
 </details>
@@ -46,9 +48,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/02_pUjA_varNajyAyasA~N_kAryA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/02_pUjA_varNajyAyasA~N_kAryA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पूजा वर्णज्यायसां कार्या २
 </details>
@@ -60,9 +62,10 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-2. Respect must be shown to those who are superior by caste, [^2] 
+2. Respect must be shown to those who are superior by caste, [2] 
 
-[^2]:  'Namely, by allowing them to walk in front on the road and by giving them perfumed garlands and the like at festive occasions.'--Haradatta.
+
+[2]:  'Namely, by allowing them to walk in front on the road and by giving them perfumed garlands and the like at festive occasions.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -74,9 +77,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 पूजां प्रसङ्गादाह—  
 
 **टीका**  
-वर्णतो[^३] ये ज्यायांसः प्रशस्ततरा भवन्ति तेषामवरेण वर्णेन कार्या पूजा अध्वन्यनुगमनादिका उत्सवादिषु च गन्धलेपादिका ॥२॥  
+वर्णतो[३] ये ज्यायांसः प्रशस्ततरा भवन्ति तेषामवरेण वर्णेन कार्या पूजा अध्वन्यनुगमनादिका उत्सवादिषु च गन्धलेपादिका ॥२॥  
 
-[^३]:  
+[३]:  
 
     अत्र प्रथमान्तस्सर्वोऽप्येकवचनान्ततया पठ्यते क. पु.
 </details>
@@ -84,9 +87,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/03_vRddhatarANA~n_cha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/03_vRddhatarANA~n_cha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 वृद्धतराणां च ३
 </details>
@@ -107,14 +110,14 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 वृद्धतराणां च ॥३॥  
 
 **टीका**  
-सजातीनामपि पूजा कार्या । तरपो निर्देशात्[^४] विद्यावयःकर्मभिर्वृद्धानां ग्रहणम् । हीनानामपीत्येके । तथा च मनुः—  
-[^५]'शद्रोऽपि दशमी गत' इति ॥३॥  
+सजातीनामपि पूजा कार्या । तरपो निर्देशात्[४] विद्यावयःकर्मभिर्वृद्धानां ग्रहणम् । हीनानामपीत्येके । तथा च मनुः—  
+[५]'शद्रोऽपि दशमी गत' इति ॥३॥  
 
-[^४]:
+[४]:
 
     वित्त बन्धुर्वयः कर्म विद्या भवति पञ्चमी । एतानि मान्यस्थानानि गरीयो यद्यदुत्तरम् ॥ इति मनूक्तैर्विद्यादिभिर्वृद्धानामित्यर्थः ॥  
 
-[^५]:
+[५]:
 
     म० स्मृ० २. १३७. दशमीं गतः नवत्यधिकां अवस्थां गत इत्यर्थः । वर्षाणां शतस्य दशधा विभागे दशम्यवस्था नवत्यधिका भवति ।
 </details>
@@ -122,9 +125,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/04_hRShTo_darpati_dRpto.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/04_hRShTo_darpati_dRpto.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 हृष्टो दर्पति दृप्तो धर्ममतिक्रामति धर्मातिक्रमे खलु पुनर्नरकः ४
 </details>
@@ -148,21 +151,21 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 पूजा कार्येत्युक्तम् । तद्विरोधी हर्षो वर्ज्य इत्याह—  
 
 **टीका**  
-अभिमतलाभादिनिमित्तश्चित्तविकारो हर्षः । तद्युक्तो हृष्टः । स दर्पति दृप्यति। दर्पो गर्वोऽभिमानः। दृप्तो धर्ममतिक्रामति, पूज्यपूजनादिकं प्रति स्तब्धत्वात् । खलुपुनश्शब्दो वाक्यालङ्कारे । धर्मातिक्रमे खलु पुनर्नरको भवति निरय प्रतिपद्यते । तस्माद्धर्मातिक्रममूलभूतो हर्षो न कर्तव्यः । यद्यपि भूतदाहीयेषु [^१]दोषेषु वर्जनीयेषु हर्षोऽपि, [^२]वक्ष्यते । तथापीह विशेषेण हर्षस्य वर्जनार्थोऽयमारम्भः ! योगाङ्गात्वाद्वक्ष्यमाणस्य ॥ ४॥  
+अभिमतलाभादिनिमित्तश्चित्तविकारो हर्षः । तद्युक्तो हृष्टः । स दर्पति दृप्यति। दर्पो गर्वोऽभिमानः। दृप्तो धर्ममतिक्रामति, पूज्यपूजनादिकं प्रति स्तब्धत्वात् । खलुपुनश्शब्दो वाक्यालङ्कारे । धर्मातिक्रमे खलु पुनर्नरको भवति निरय प्रतिपद्यते । तस्माद्धर्मातिक्रममूलभूतो हर्षो न कर्तव्यः । यद्यपि भूतदाहीयेषु [१]दोषेषु वर्जनीयेषु हर्षोऽपि, [२]वक्ष्यते । तथापीह विशेषेण हर्षस्य वर्जनार्थोऽयमारम्भः ! योगाङ्गात्वाद्वक्ष्यमाणस्य ॥ ४॥  
 
-[^१]:
+[१]:
 
     दोषषु वर्जनीयषु इति नास्ति ख. पु.   
 
-[^२]: आप० ध० १. २३. ६.
+[२]: आप० ध० १. २३. ६.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/05_na_samAvRtte_samAdesho.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/05_na_samAvRtte_samAdesho.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न समावृत्ते समादेशो विद्यते ५
 </details>
@@ -174,9 +177,10 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-5. It has not been declared, that orders (may be addressed by the teacher) to a pupil who has returned home. [^3] 
+5. It has not been declared, that orders (may be addressed by the teacher) to a pupil who has returned home. [3] 
 
-[^3]:  Haradatta gives as an example the order to fetch water, and adds that a voluntary act on a former pupil's part ought not to be forbidden.
+
+[3]:  Haradatta gives as an example the order to fetch water, and adds that a voluntary act on a former pupil's part ought not to be forbidden.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -191,9 +195,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/06_OMkAraH_svargadvAran_tasmAdbrahmAdhyeShyamANa.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/06_OMkAraH_svargadvAran_tasmAdbrahmAdhyeShyamANa.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ॐकारः स्वर्गद्वारं तस्माद्ब्रह्माध्येष्यमाण एतदादि प्रतिपद्येत ६
 </details>
@@ -205,9 +209,10 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-6. The syllable 'Om' is the door of heaven. [^4]  Therefore he who is about to study the Veda, shall begin (his lesson) by (pronouncing) it.
+6. The syllable 'Om' is the door of heaven. [4]  Therefore he who is about to study the Veda, shall begin (his lesson) by (pronouncing) it.
 
-[^4]:  Compare also Taitt. Ār. I, 2, 4, and Manu II, 74.
+
+[4]:  Compare also Taitt. Ār. I, 2, 4, and Manu II, 74.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -222,9 +227,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/07_vikathA~n_chAnyA~N_kRtvaivaM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/07_vikathA~n_chAnyA~N_kRtvaivaM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 विकथां चान्यां कृत्वैवं लौकिक्या वाचा व्यावर्तते ब्रह्म ७
 </details>
@@ -246,15 +251,17 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 
 **टीका**  
 अध्ययने ऽनुपयुक्ता कथा विकथा ।  
-तां चान्यां कृत्वा एतदादि प्रतिपद्येत । एवं सति ब्रह्म वेदः लौकिक्या वाचा व्यावर्तते तया मिश्रितं न भवति ॥७॥
+तां चान्यां कृत्वा एतदादि प्रतिपद्येत ।  
+एवं सति ब्रह्म वेदः लौकिक्या वाचा व्यावर्तते  
+तया मिश्रितं न भवति ॥७॥
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/08_yajneShu_chaitadAdayaH_prasavAH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/08_yajneShu_chaitadAdayaH_prasavAH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यज्ञेषु चैतदादयः प्रसवाः ८
 </details>
@@ -278,9 +285,10 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 पुनरप्योङ्कारमेव स्तौति—  
 
 **टीका**  
-यज्ञेषु दर्शपूर्णमासादिषु एतदादयः ओङ्कारादयः प्रसवा अनुज्ञावाक्यानि भवन्ति ब्रह्मादीनाम्-ॐ प्रणय, ॐ निर्वप, ॐ [^३]स्तुध्वमिति ॥ ८॥  
+यज्ञेषु दर्शपूर्णमासादिषु एतदादयः ओङ्कारादयः प्रसवा अनुज्ञावाक्यानि भवन्ति ब्रह्मादीनाम्-ॐ प्रणय, ॐ निर्वप, ॐ [३]स्तुध्वमिति ॥ ८॥  
 
-[^३]:
+
+[३]:
 
     सोमयागे उद्गातृप्रस्तोतृप्रतिहर्ताख्यान् छन्दोगान् प्रति गुणिनिष्ठगुणाभिधानरूपस्तोत्रारम्भार्थध्वर्युणाऽनुज्ञादानमिदम् ।
 </details>
@@ -288,9 +296,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/09_loke_cha_bhUtikarmasvetadAdInyeva.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/09_loke_cha_bhUtikarmasvetadAdInyeva.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 लोके च भूतिकर्मस्वेतदादीन्येव वाक्यानि स्युर्यथा पुण्याहं स्वस्त्यृद्धिमिति ९
 </details>
@@ -302,9 +310,10 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-9. And in common life, at the occasion of ceremonies performed for the sake of welfare, the sentences shall be headed by this word, as, for instance, '(Om) an auspicious day,' '(Om) welfare,' '(Om) prosperity.' [^5] 
+9. And in common life, at the occasion of ceremonies performed for the sake of welfare, the sentences shall be headed by this word, as, for instance, '(Om) an auspicious day,' '(Om) welfare,' '(Om) prosperity.' [5] 
 
-[^5]:  The example given in the Sūtra is that of the Puṇyāhavācana, which precedes every Gṛhya ceremony, and at which the sacrificer requests a number of invited Brāhmaṇas to wish him success. The complete sentences are, The sacrificer: Oṃ karmaṇaḥ puṇyāham bhavanto bruvantviti, 'Om, wish that the day may be auspicious for the performance of the ceremony.' The Brāhmaṇas: Om puṇyāhaṃ karmaṇa itī, 'Om, may the day be auspicious for the ceremony.' In the same manner the Brāhmaṇas afterwards wish 'welfare,' svasti, 'prosperity,' vṛddhi, to the sacrificer.
+
+[5]:  The example given in the Sūtra is that of the Puṇyāhavācana, which precedes every Gṛhya ceremony, and at which the sacrificer requests a number of invited Brāhmaṇas to wish him success. The complete sentences are, The sacrificer: Oṃ karmaṇaḥ puṇyāham bhavanto bruvantviti, 'Om, wish that the day may be auspicious for the performance of the ceremony.' The Brāhmaṇas: Om puṇyāhaṃ karmaṇa itī, 'Om, may the day be auspicious for the ceremony.' In the same manner the Brāhmaṇas afterwards wish 'welfare,' svasti, 'prosperity,' vṛddhi, to the sacrificer.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -313,17 +322,18 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 लोके च भूतिकर्मस्वेतदादीन्येव वाक्यानि स्युर्यथा पुण्याहं स्वस्त्यृद्धिमिति ॥९॥  
 
 **टीका**  
-यथा यज्ञेष्वोङ्कारादयः प्रसवाः, लोके च भूतिकर्मसु पाणिग्रहणादिषु एतदादीन्येव वाक्यानि स्युः । तान्युदाहरति— यथेति । पुण्याहवाचने ॐ कर्मणः पुण्याहं भवन्तो ब्रुवन्वि'ति वाचयिता वदति । [^१] 'ॐ पुण्याहं कर्मणोऽस्तु' इति प्रतिवक्तारः । [^२] ॐ कर्मणे स्वस्ति भवन्तो अवन्तु' इति वाचयिता। 'ॐ कर्मणे स्वस्ति' इतीतरे। [^३] ॐ कर्मण ऋद्धि भवन्तो ब्रुवन्तु" इति वाचयिता । 'ॐ कर्मर्घ्यतामितीतरे । तस्मादेवं प्रशस्त ॐकार इति ॥ ९॥  
+यथा यज्ञेष्वोङ्कारादयः प्रसवाः, लोके च भूतिकर्मसु पाणिग्रहणादिषु एतदादीन्येव वाक्यानि स्युः । तान्युदाहरति— यथेति । पुण्याहवाचने ॐ कर्मणः पुण्याहं भवन्तो ब्रुवन्वि'ति वाचयिता वदति । [१] 'ॐ पुण्याहं कर्मणोऽस्तु' इति प्रतिवक्तारः । [२] ॐ कर्मणे स्वस्ति भवन्तो अवन्तु' इति वाचयिता। 'ॐ कर्मणे स्वस्ति' इतीतरे। [३] ॐ कर्मण ऋद्धि भवन्तो ब्रुवन्तु" इति वाचयिता । 'ॐ कर्मर्घ्यतामितीतरे । तस्मादेवं प्रशस्त ॐकार इति ॥ ९॥  
 
-[^१]:
+
+[१]:
 
     ॐ पुण्याहं इति क.पु.  
 
-[^२]:
+[२]:
 
     ॐ कर्मणे स्वस्ति इति वाचयिता इति क. पु.  
 
-[^३]:
+[३]:
 
     ॐ कर्मण ऋद्धिं इति क. पु
 </details>
@@ -331,9 +341,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/10_nAsamayena_kRchChra~N_kurvIta.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/10_nAsamayena_kRchChra~N_kurvIta.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नासमयेन कृच्छ्रं कुर्वीत त्रिःश्रावणं त्रिःसहवचनमिति परिहाप्य १०
 </details>
@@ -345,31 +355,46 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-10. Without a vow of obedience (a pupil) shall not study (nor a teacher teach) a difficult (new book) with the exception of (the texts called) Triḥsrāvaṇa and Tr.ihsahavacana. [^6] 
+10. Without a vow of obedience (a pupil) shall not study (nor a teacher teach) a difficult (new book) with the exception of (the texts called) Triḥsrāvaṇa and Triḥsahavacana. [6] 
 
-[^6]:  Manu II, 112.
+
+[6]:  Manu II, 112.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-नाऽसमयेन कृच्छं कुर्वीत त्रिःश्रावणं त्रिस्सहवचनमिति परिहाप्य ॥१०॥  
+नाऽसमयेन कृच्छ्रं कुर्वीत त्रिःश्रावणं त्रिस्सहवचनमिति परिहाप्य ॥१०॥  
 
 **टीका**  
-समयः शुश्रूषा, तेन विना कृच्छ्रं दुःखं दुरवधारणं अपूर्वं ग्रन्थं न कुर्वीत । क्रियासामान्यवचनः करोतिरध्ययनेऽध्यापने च वर्तते । समयेन विना शिष्योऽपि कृच्छ्रं ग्रन्थं नाऽधीयीत । आवार्योऽपि नाध्यापयेत् । तथा च मनुः—  
-[^४] धर्मार्थौ यत्र न स्यातां शुश्रूषा वापि तद्विधा ।  
-न तत्र विद्या वप्तव्या शुभं बीजमिवोषरे' ॥ इति ।   किमविशेषेण ? नेत्याह-त्रिःश्रावणमात्रे त्रिस्सहवचनमिति परिहाप्य वर्जयित्वा । त्रिःश्रावणमात्रे त्रिस्सहवचनमात्रे चान्यतरापेक्षया क्रियमाणे
-शुश्रूषा नाऽपेक्ष्या । ततोऽधिके सर्वत्रापेक्ष्यति ॥१०॥  
+समयः शुश्रूषा,  
+तेन विना कृच्छ्रं दुःखं दुरवधारणं अपूर्वं ग्रन्थं न कुर्वीत ।  
+क्रियासामान्य-वचनः करोतिरध्ययनेऽध्यापने च वर्तते ।  
+समयेन विना शिष्योऽपि कृच्छ्रं ग्रन्थं नाऽधीयीत ।  
+आवार्योऽपि नाध्यापयेत् ।  
+तथा च मनुः—  
 
-[^४]: म० स्मृ० २. ११२.
+> [४] धर्मार्थौ यत्र न स्यातां  
+शुश्रूषा वापि तद्विधा ।  
+न तत्र विद्या वप्तव्या  
+शुभं बीजमिवोषरे' ॥ 
+
+इति ।   
+किमविशेषेण ?  
+नेत्याह-त्रिःश्रावण-मात्रे त्रिस्-सह-वचनम् इति परिहाप्य वर्जयित्वा ।  
+त्रिःश्रावणमात्रे त्रिस्सहवचनमात्रे चान्यतरापेक्षया क्रियमाणे
+शुश्रूषा नाऽपेक्ष्या ।  
+ततोऽधिके सर्वत्रापेक्ष्येति ॥१०॥  
+
+[४]: म० स्मृ० २. ११२.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/11_avichikitsA_yAvadbrahma_nigantavyamiti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/11_avichikitsA_yAvadbrahma_nigantavyamiti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अविचिकित्सा यावद् ब्रह्म निगन्तव्यम् इति हारीतः ११ +++(????)+++
 
@@ -382,9 +407,10 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-11. Hārita declares, that the (whole) Veda must be studied under a vow of obedience until there is no doubt (regarding it in the mind of the pupil). [^7] 
+11. Hārita declares, that the (whole) Veda must be studied under a vow of obedience until there is no doubt (regarding it in the mind of the pupil). [7] 
 
-[^7]:  The meaning of Hārita is, that the vow of obedience is required for the Triḥsrāvaṇa and Tr.ihsahavacana, which Āpastamba exempted in the preceding Sūtra. It follows from this rule that the Aṅgas or works explanatory of the Veda need not be studied under a vow of obedience.
+
+[7]:  The meaning of Hārita is, that the vow of obedience is required for the Triḥsrāvaṇa and Tr.ihsahavacana, which Āpastamba exempted in the preceding Sūtra. It follows from this rule that the Aṅgas or works explanatory of the Veda need not be studied under a vow of obedience.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -399,9 +425,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/12_na_bahirvede_gatirvidyate.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/12_na_bahirvede_gatirvidyate.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न बहिर्वेदे गतिर्विद्यते १२
 </details>
@@ -428,9 +454,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/13_samAdiShTamadhyApayantaM_yAvadadhyayanamupasangRhNIyAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/13_samAdiShTamadhyApayantaM_yAvadadhyayanamupasangRhNIyAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 समादिष्टमध्यापयन्तं यावदध्ययनमुपसंगृह्णीयात् १३
 </details>
@@ -442,9 +468,10 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-13. (A student) shall embrace the feet of a person, who teaches him at the request of his (regular teacher), as long as the instruction lasts. [^8] 
+13. (A student) shall embrace the feet of a person, who teaches him at the request of his (regular teacher), as long as the instruction lasts. [8] 
 
-[^8]:  This rule is a Supplement to I, 2, 7, 29.
+
+[8]:  This rule is a Supplement to I, 2, 7, 29.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -453,21 +480,27 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 समादिष्टमध्यापयन्तं यावदध्ययनमुपसंगृह्णीयात् ॥ १३ ॥  
 
 **टीका**  
-य आचार्येण समादिष्टोऽध्यापयति तं यावदध्ययनं यावदसावध्यापयते तावदुपसंगृह्णीयात् । तथा [^१] 'समादिष्टेऽध्यापयती'त्यत्राऽऽचार्यवद्वृत्तिरुक्ता । तत्र [^२]चा'न्यत्रोपसङ्ग्रहणादि'ति वर्तते । [^३]अत उपसङ्ग्रहणार्थोऽयमारम्भः ॥ १३ ॥  
+य आचार्येण समादिष्टोऽध्यापयति  
+तं यावद् अध्ययनं  
+यावद् असाव् अध्यापयते  
+तावद् उपसंगृह्णीयात् ।  
+तथा [१] 'समादिष्टेऽध्यापयती'त्य्-अत्राऽऽचार्यवद् वृत्तिरुक्ता ।  
+तत्र [२]चा'न्यत्रोपसङ्ग्रहणादि'ति वर्तते ।  
+[३]अत उपसङ्ग्रहणार्थोऽयमारम्भः ॥ १३ ॥  
 
-[^१]: आप० ध० १.७ २८.  
+[१]: आप० ध० १.७ २८.  
 
-[^२]: आप० ध० १७. २७  
+[२]: आप० ध० १७. २७  
 
-[^३]: तत इति क.पु.
+[३]: तत इति क.पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/14_nityamarhantamityeke.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/14_nityamarhantamityeke.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नित्यमर्हन्तमित्येके १४
 </details>
@@ -479,9 +512,10 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-14. Some (declare, that he shall also) always, (if the substitute is) a worthy person. [^9] 
+14. Some (declare, that he shall also) always, (if the substitute is) a worthy person. [9] 
 
-[^9]:  '"A worthy person," i.e. on account of his learning, or character.'-- Haradatta.
+
+[9]:  '"A worthy person," i.e. on account of his learning, or character.'-- Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -490,9 +524,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 नित्यमर्हन्तमित्येके ॥ १४ ॥  
 
 **टीका**  
-स चेत्समादिष्टोऽर्हन् भवति[^४] विद्यासदाचारादिना । ततो नित्यमुपसंगृह्णीयात्, इत्येके मन्यन्ते । स्वमते तु यावदध्ययनमिति ॥ १४ ॥  
+स चेत्समादिष्टोऽर्हन् भवति[४] विद्यासदाचारादिना । ततो नित्यमुपसंगृह्णीयात्, इत्येके मन्यन्ते । स्वमते तु यावदध्ययनमिति ॥ १४ ॥  
 
-[^४]:  
+[४]:  
 
     विद्यासदाचारादिना इति नास्ति ख. पु
 </details>
@@ -500,9 +534,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/15_na_gatir_vidyate.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/15_na_gatir_vidyate.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न गतिर् +++(=शुश्रूषा)+++ विद्यते १५
 </details>
@@ -529,9 +563,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/16_vRddhAnAn_tu.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/16_vRddhAnAn_tu.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 वृद्धानां तु १६
 </details>
@@ -543,9 +577,10 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-16. And (pupils) older (than their teacher need not show him obedience). [^10] 
+16. And (pupils) older (than their teacher need not show him obedience). [10] 
 
-[^10]:  'According to some, this rule refers only to the time after instruction has been completed; according to others, to the time of studentship.'--Haradatta. But see Manu II, 151 seq.
+
+[10]:  'According to some, this rule refers only to the time after instruction has been completed; according to others, to the time of studentship.'--Haradatta. But see Manu II, 151 seq.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -554,15 +589,21 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 वृद्धानां तु ॥१६॥  
 
 **टीका**  
-तुश्चार्थे । वृद्धानां चान्तेवासिनां न गतिर्विद्यते । पूर्ववयसाऽन्ते वासिना अवरवया आचार्यो न शुश्रूषितव्यः। अध्ययनादूर्ध्वमित्येके । अध्ययनकालेऽपीत्यन्ये । केचिदवरवयसाऽप्यन्तेवासिना न वार्धके गतिः कर्तव्येत्याहुः ॥ १६ ॥
+तुश्चार्थे । वृद्धानां चान्तेवासिनां न गतिर्विद्यते ।  
+पूर्ववयसा ऽन्तेवासिना  
+अवरवया आचार्यो न शुश्रूषितव्यः।  
+अध्ययनाद् ऊर्ध्वम् इत्य् एके ।  
+अध्ययनकालेऽपीत्यन्ये ।  
+केचिद् अवर-वयसा ऽप्य् अन्तेवासिना  
+न वार्धके गतिः कर्तव्येत्याहुः ॥ १६ ॥
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/17_brahmaNi_mitho_viniyoge.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/17_brahmaNi_mitho_viniyoge.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ब्रह्मणि मिथो विनियोगे न गतिर्विद्यते १७
 </details>
@@ -589,9 +630,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/18_brahma_vardhata_ityupadishanti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/18_brahma_vardhata_ityupadishanti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ब्रह्म वर्धत इत्युपदिशन्ति १८
 </details>
@@ -621,9 +662,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/19_niveshe_vRtte_saMvatsare.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/19_niveshe_vRtte_saMvatsare.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 निवेशे वृत्ते संवत्सरे संवत्सरे द्वौ द्वौ मासौ समाहित आचार्यकुले वसेद्भूयः श्रुतमिच्छन्न् इति श्वेतकेतुः १९
 </details>
@@ -650,9 +691,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/20_etena_hyahaM_yogena.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/20_etena_hyahaM_yogena.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 एतेन ह्यहं योगेन भूयः पूर्वस्मात्कालाच्छ्रुतमकुर्वीति २०
 </details>
@@ -676,17 +717,17 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 अत्र हेतुत्वेन श्वेतकेतोरेव शिष्यान्प्रति वचनम् —  
 
 **टीका**  
-एतेनानन्तरोक्तेन योगेनोपायेन अहं पूर्वस्मात् ब्रह्मचर्यकालात् भूयः [^१]बहुतरं श्रुतमकुर्वीति कृतवानस्मि । अतो यूयमपि तथा कुरुध्वमिति ॥  
+एतेनानन्तरोक्तेन योगेनोपायेन अहं पूर्वस्मात् ब्रह्मचर्यकालात् भूयः [१]बहुतरं श्रुतमकुर्वीति कृतवानस्मि । अतो यूयमपि तथा कुरुध्वमिति ॥  
 
-[^१]: अधिकतर इति ख. पु.
+[१]: अधिकतर इति ख. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/21_tachChAstrairvipratiShiddham.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/21_tachChAstrairvipratiShiddham.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तच्छास्त्रैर्विप्रतिषिद्धम् २१
 </details>
@@ -713,9 +754,9 @@ title = "१३ पञ्च-महा-यज्ञाः, ॐ"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/22_niveshe_hi_vRtte.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/04/13/22_niveshe_hi_vRtte.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 निवेशे हि वृत्ते नैयमिकानि श्रूयन्ते २२
 </details>

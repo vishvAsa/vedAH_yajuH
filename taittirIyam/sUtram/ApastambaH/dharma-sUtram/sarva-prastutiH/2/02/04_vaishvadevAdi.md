@@ -2,9 +2,9 @@
 title = "०४ वैश्वदेवादि"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/01_shayyAdeshe_kAmalingena.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/01_shayyAdeshe_kAmalingena.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 शय्यादेशे कामलिङ्गेन १
 </details>
@@ -31,17 +31,19 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/02_dehalyAmantarixalingena.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/02_dehalyAmantarixalingena.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 देहल्यामन्तरिक्षलिङ्गेन २
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/16_kAmaya_svAhA.md">
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/16_kAmaya_svAhA.md">
+<details open><summary><h3>१६ कामय स्वाहा ...{Loading}...</h3></summary>
 
-- का᳓मय स्वा᳓हा । +++(शय्यादेशे कामलिङ्गेन)+++  
-- अन्त᳓रिक्षाय स्वा᳓हा । +++(देहल्यामन्तरिक्षलिङ्गेन २)+++  
+- काम॑य॒ स्वाहा॑ । +++(शय्यादेशे कामलिङ्गेन)+++  
+- अ॒न्तरि॑क्षाय॒ स्वाहा॑ । +++(देहल्यामन्तरिक्षलिङ्गेन २)+++  
 
+</details>
 </div>
 </details>
 
@@ -52,33 +54,39 @@ title = "०४ वैश्वदेवादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-2. On the door-sill (a Bali must be placed) with (a Mantra) addressed to Antarikṣa (the air). [^1] 
+2. On the door-sill (a Bali must be placed) with (a Mantra) addressed to Antarikṣa (the air). [1] 
 
-[^1]:  4. 'Others explain dehalī', "the door-sill," to mean "the door-case."'--Haradatta.
+
+[1]:  4. 'Others explain dehalī', "the door-sill," to mean "the door-case."'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-[^१]देहल्यामन्तरिक्षलिङ्गेन ॥२॥  
+[१]देहल्यामन्तरिक्षलिङ्गेन ॥२॥  
 
 **टीका**  
 देहली द्वारस्थाऽधस्ताद्दारु । तस्याऽधोवेदिकेत्यन्ये । अन्तर्द्वारस्य च ग्रहणम् । तत्राऽन्तरिक्षलिङ्गेन 'अन्तरिक्षाय स्वाहे'त्यनेन ॥२॥  
 
-[^१]: देहिन्यामिति पाठः क. पुस्तके ।
+
+[१]: देहिन्यामिति पाठः क. पुस्तके ।
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/03_uttareNApidhAnyAm.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/03_uttareNApidhAnyAm.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 उत्तरेणापिधान्याम् ३
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/17_yadejati_jagati.md">
-य᳓द् [[ए᳓जति᳓|ए᳓जति]]+++(=कम्पते)+++ ज᳓गति [[यच्|य᳓च्]] च [[चे᳓ष्टति᳓|चे᳓ष्टति]], ना᳓म्नो भागो᳓ ऽयं᳓, ना᳓म्ने स्वा᳓हा। +++(उत्तरेणापिधान्याम् (अर्गले)३)+++
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/17_yadejati_jagati.md">
+<details open><summary><h3>१७ यदेजति जगति ...{Loading}...</h3></summary>
+
+य᳓द् [[ए᳓जति᳓|ए᳓जति]]+++(=कम्पते)+++ ज᳓गति [[यच्|य᳓च्]] च [[चे᳓ष्टति᳓|चे᳓ष्टति]], ना᳓म्नो भागो᳓ ऽयं᳓, ना᳓म्ने स्वा᳓हा। +++(उत्तरेणापिधान्याम् (अर्गले)३)+++  
+
+</details>
 </div>
 </details>
 
@@ -89,9 +97,10 @@ title = "०४ वैश्वदेवादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-3. With (the Mantra) that follows (in the Upaniṣad, he offers a Bali) near the door. [^2] 
+3. With (the Mantra) that follows (in the Upaniṣad, he offers a Bali) near the door. [2] 
 
-[^2]:  'Others explain apidhāna, "the panels of the door;" to mean "the bolt of the door."'--Haradatta. The offering is made to Nāma, 'the name, or essence of things.'
+
+[2]:  'Others explain apidhāna, "the panels of the door;" to mean "the bolt of the door."'--Haradatta. The offering is made to Nāma, 'the name, or essence of things.'
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -106,19 +115,21 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/04_uttarairbrahmasadane.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/04_uttarairbrahmasadane.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 उत्तरैर्ब्रह्मसदने ४  
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/18_pRthivyai_svAhA.md">
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/18_pRthivyai_svAhA.md">
+<details open><summary><h3>१८ पृथिव्यै स्वाहा ...{Loading}...</h3></summary>
 
 +++(उत्तरैर्ब्रह्मसदने)+++  
-- पृथिव्यै᳓ स्वा᳓हा। अन्त᳓रिक्षाय स्वा᳓हा। दिवे᳓ स्वा᳓हा ।  
-- सू᳓र्याय स्वा᳓हा । चन्द्र᳓मसे स्वा᳓हा । न᳓क्षत्रेभ्यस् स्वा᳓हा ।  
-- इ᳓न्द्राय स्वा᳓हा । बृ᳓हस्प᳓तये स्वा᳓हा । प्रजा᳓पतये स्वा᳓हा । ब्र᳓ह्मणे स्वा᳓हा।  
+- पृ॒थि॒व्यै स्वाहा॑। अ॒न्तरि॑क्षाय॒ स्वाहा॑। दि॒वे स्वाहा॑ ।  
+- सूर्या॑य॒ स्वाहा॑ । च॒न्द्रम॑से॒ स्वाहा॑ । नक्ष॑त्रेभ्य॒स् स्वाहा॑ ।  
+- इन्द्रा॑य॒ स्वाहा॑ । बृह॒स्पत॑ये॒ स्वाहा॑ । प्र॒जाप॑तये॒ स्वाहा॑ । ब्रह्म॑णे॒ स्वाहा॑।  
 
+</details>
 </div>
 </details>
 
@@ -129,9 +140,10 @@ title = "०४ वैश्वदेवादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-4. With the following (ten Mantras, addressed to Earth, Air, Heaven, Sun, Moon, the Constellations, Indra, Bṛhaspati, Prajāpati, and Brahman, he offers ten Balis, each following one to the east of the preceding one), in (the part of the house called) the seat of Brahma. [^3] 
+4. With the following (ten Mantras, addressed to Earth, Air, Heaven, Sun, Moon, the Constellations, Indra, Bṛhaspati, Prajāpati, and Brahman, he offers ten Balis, each following one to the east of the preceding one), in (the part of the house called) the seat of Brahma. [3] 
 
-[^3]:  Haradatta gives two explanations of the word Brahmasadana, 'the seat of Brahman.' According to some, it is an architectural term, designating the centre of the house; according to others, it denotes the place where, at the time of the burnt-oblations, the Brahman or superintending priest is seated, i.e. a spot to the south of the sacred fire.
+
+[3]:  Haradatta gives two explanations of the word Brahmasadana, 'the seat of Brahman.' According to some, it is an architectural term, designating the centre of the house; according to others, it denotes the place where, at the time of the burnt-oblations, the Brahman or superintending priest is seated, i.e. a spot to the south of the sacred fire.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -140,25 +152,28 @@ title = "०४ वैश्वदेवादि"
 उत्तरैर्ब्रह्मसदने ॥४॥  
 
 **टीका**  
-अगारस्येत्यनुवृत्तेः । तत्र यो ब्रह्मसदनाख्यो देशः वास्तुविद्याप्रसिद्धो [^२]मध्येऽगारस्य । तत्रोत्तरैर्दशभिः 'पृथिव्यै स्वाहा, अन्तरिक्षाय स्वाहा, दिवे स्वाहा, सूर्याय स्वाहा, चन्द्रमसे स्वाहा, नक्षत्रेभ्यः स्वाहा, इन्द्राय स्वाहा, बृहस्पतये स्वाहा, प्रजापतये स्वाहा, ब्रह्मणे स्वाहेत्येतैः प्रागपवर्गमित्येव ।  
+अगारस्येत्यनुवृत्तेः । तत्र यो ब्रह्मसदनाख्यो देशः वास्तुविद्याप्रसिद्धो [२]मध्येऽगारस्य । तत्रोत्तरैर्दशभिः 'पृथिव्यै स्वाहा, अन्तरिक्षाय स्वाहा, दिवे स्वाहा, सूर्याय स्वाहा, चन्द्रमसे स्वाहा, नक्षत्रेभ्यः स्वाहा, इन्द्राय स्वाहा, बृहस्पतये स्वाहा, प्रजापतये स्वाहा, ब्रह्मणे स्वाहेत्येतैः प्रागपवर्गमित्येव ।  
 अपर आाह- ब्रह्मा यत्र सीदति गार्ह्येषु कर्मसु अग्नेर्दक्षिणतो ब्रह्मसदनं तत्रेति ॥४॥   
 
-[^२]: मध्येऽगारस्येत्यतः तस्य देशस्योपयुक्तत्वात् इत्यधिकः पाठः ख. पुस्तके ।
+
+[२]: मध्येऽगारस्येत्यतः तस्य देशस्योपयुक्तत्वात् इत्यधिकः पाठः ख. पुस्तके ।
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/05_daxiNataH_pitRlingena_prAchInAvItyavAchInapANiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/05_daxiNataH_pitRlingena_prAchInAvItyavAchInapANiH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दक्षिणतः पितृलिङ्गेन प्राचीनावीत्यवाचीनपाणिः कुर्यात् ५
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/19_svadhA_pitRbhyas.md">
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/19_svadhA_pitRbhyas.md">
+<details open><summary><h3>१९ स्वधा पितृभ्यस् ...{Loading}...</h3></summary>
 
-- स्वधा᳓ पितृ᳓भ्यस् स्वा᳓हा। +++( दक्षिणतः पितृलिङ्गेन प्राचीनावीत्य् अवाचीन-पाणिः कुर्यात् ५)+++  
+- स्व॒धा पि॒तृभ्य॒स् स्वाहा॑। +++( दक्षिणतः पितृलिङ्गेन प्राचीनावीत्य् अवाचीन-पाणिः कुर्यात् ५)+++  
 
+</details>
 </div>
 </details>
 
@@ -169,9 +184,10 @@ title = "०४ वैश्वदेवादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-5. He shall offer to the south (of the Balis offered before, a Bali) with a Mantra addressed to the Manes; his sacrificial cord shall be suspended over the right shoulder, and the (palm of his right hand shall be turned upwards and) inclined to the right. [^4] 
+5. He shall offer to the south (of the Balis offered before, a Bali) with a Mantra addressed to the Manes; his sacrificial cord shall be suspended over the right shoulder, and the (palm of his right hand shall be turned upwards and) inclined to the right. [4] 
 
-[^4]:  Balis and water for the Manes are placed or poured into the palm of the hand and thrown out between the thumb and forefinger. That part of the palm is, therefore, sometimes called 'the tīrtha sacred to the Manes.' See Manu II, 39.
+
+[4]:  Balis and water for the Manes are placed or poured into the palm of the hand and thrown out between the thumb and forefinger. That part of the palm is, therefore, sometimes called 'the tīrtha sacred to the Manes.' See Manu II, 39.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -186,16 +202,18 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/06_raudra_uttaro_yathA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/06_raudra_uttaro_yathA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 रौद्र उत्तरो यथा देवताभ्यः ६
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/20_namo_rudrAya.md">
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/20_namo_rudrAya.md">
+<details open><summary><h3>२० नमो रुद्राय ...{Loading}...</h3></summary>
 
-- न᳓मो रुद्रा᳓य पशुप᳓तये स्वा᳓हा। +++(रौद्र उत्तरो यथा देवताभ्यः ६ तयोर् नाना परिषेचनं धर्म-भेदात् ७)+++  
+- नमो॑ रु॒द्राय॑ पशु॒पत॑ये॒ स्वाहा॑। +++(रौद्र उत्तरो यथा देवताभ्यः ६ तयोर् नाना परिषेचनं धर्म-भेदात् ७)+++  
 
+</details>
 </div>
 </details>
 
@@ -206,9 +224,10 @@ title = "०४ वैश्वदेवादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-6. To the north (of the Bali given to the Manes, a Bali shall be offered) to Rudra, in the same manner as to the (other) gods. [^5] 
+6. To the north (of the Bali given to the Manes, a Bali shall be offered) to Rudra, in the same manner as to the (other) gods. [5] 
 
-[^5]:  'That is to say, the sacrificial cord shall not be suspended over the right shoulder, nor shall the Bali be thrown out between the thumb and forefinger.'--Haradatta
+
+[5]:  'That is to say, the sacrificial cord shall not be suspended over the right shoulder, nor shall the Bali be thrown out between the thumb and forefinger.'--Haradatta
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -223,9 +242,9 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/07_tayornAnA_pariShechanan_dharmabhedAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/07_tayornAnA_pariShechanan_dharmabhedAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तयोर्नाना परिषेचनं धर्मभेदात् ७
 </details>
@@ -237,9 +256,10 @@ title = "०४ वैश्वदेवादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-7. The sprinkling with water (which precedes and follows the oblation) of these two (Balis, takes place) separately, on account of the difference of the rule (for each case). [^6] 
+7. The sprinkling with water (which precedes and follows the oblation) of these two (Balis, takes place) separately, on account of the difference of the rule (for each case). [6] 
 
-[^6]:  In sprinkling around an offering to the gods, the sacrificer turns his right hand towards the oblation and pours out the water, beginning in the south and ending in the east. In sprinkling around an offering to the Manes, exactly the opposite order is to be followed.
+
+[6]:  In sprinkling around an offering to the gods, the sacrificer turns his right hand towards the oblation and pours out the water, beginning in the south and ending in the east. In sprinkling around an offering to the Manes, exactly the opposite order is to be followed.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -254,17 +274,21 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/08_naktamevottamena_vaihAyasam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/08_naktamevottamena_vaihAyasam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नक्तमेवोत्तमेन वैहायसम् ८
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/21_ye_bhUtAH.md">
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/21_ye_bhUtAH.md">
+<details open><summary><h3>२१ ये भूताः ...{Loading}...</h3></summary>
+
 ये᳓ भूताः᳓ प्रच᳓रन्ति [[दिवा|दि᳓वा]] /न᳓क्तं    
 [[ब᳓लिम्|बलि᳓म्]] इच्छ᳓न्तो वितु᳓दस्य प्रे᳓ष्याः ।  
 ते᳓भ्यो बलिं᳓ [[पुष्टिका᳓मो|पु᳓ष्टिकामो]] हरामि  
-म᳓यि पु᳓ष्टिं [[पु᳓ष्टिपतिर्|पुष्टिप᳓तिर्]] दधातु स्वा᳓हा॥ +++(नक्तमेवोत्तमेन वैहायसम् ८)+++
+म᳓यि पु᳓ष्टिं [[पु᳓ष्टिपतिर्|पुष्टिप᳓तिर्]] दधातु स्वा᳓हा॥ +++(नक्तमेवोत्तमेन वैहायसम् ८)+++  
+
+</details>
 </div>
 </details>
 
@@ -275,9 +299,10 @@ title = "०४ वैश्वदेवादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-8. At night only he shall offer (the Bali to the Goblins), throwing it in the air and reciting the last (Mantra). [^7] 
+8. At night only he shall offer (the Bali to the Goblins), throwing it in the air and reciting the last (Mantra). [7] 
 
-[^7]:  At night, i. e. before the evening meal. The Mantra is, 'To those beings which, being servants of Vituda, roam about day and night, desiring a Bali-offering, I offer this Bali, desirous of prosperity. May the Lord of prosperity grant me prosperity, svāhā. Haradatta adds, that according to another commentator, no other Bali but this is to be offered in the evening, and that some modify the Mantra for each occasion, offering the Bali in the morning to the Bhūtas that roam about during the day,' and in the evening 'to the night-walkers.' Compare for the whole section Manu III, 90-92; Yājñ. I, 102-104.
+
+[7]:  At night, i. e. before the evening meal. The Mantra is, 'To those beings which, being servants of Vituda, roam about day and night, desiring a Bali-offering, I offer this Bali, desirous of prosperity. May the Lord of prosperity grant me prosperity, svāhā. Haradatta adds, that according to another commentator, no other Bali but this is to be offered in the evening, and that some modify the Mantra for each occasion, offering the Bali in the morning to the Bhūtas that roam about during the day,' and in the evening 'to the night-walkers.' Compare for the whole section Manu III, 90-92; Yājñ. I, 102-104.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -286,30 +311,31 @@ title = "०४ वैश्वदेवादि"
 नक्तमेवोत्तमेन वैहायसम् ॥ ८॥  
 
 **टीका**  
-उत्तमेन 'ये भूताः प्रचरन्ति नक्तं बलिमिच्छन्तो वितुदस्य प्रेष्याः । तेभ्यो बलिं पुष्टिकामो हरामि मयि पुष्टिं पुष्टिपतिर्दधातु स्वाहे'[^१]त्यनेन वैहायसं बलिं दद्यात् । तच्च नक्तमेव । 'वैहायसमि'ति वचनादाकाश एव बलिरुत्क्षेप्यः, न छदिकृते देशे । तथाच बौधायनः— [^२] 'अथाऽऽकाश उत्क्षिपति ये भूताःप्रचरन्ती'ति ।  
+उत्तमेन 'ये भूताः प्रचरन्ति नक्तं बलिमिच्छन्तो वितुदस्य प्रेष्याः । तेभ्यो बलिं पुष्टिकामो हरामि मयि पुष्टिं पुष्टिपतिर्दधातु स्वाहे'[१]त्यनेन वैहायसं बलिं दद्यात् । तच्च नक्तमेव । 'वैहायसमि'ति वचनादाकाश एव बलिरुत्क्षेप्यः, न छदिकृते देशे । तथाच बौधायनः— [२] 'अथाऽऽकाश उत्क्षिपति ये भूताःप्रचरन्ती'ति ।  
 
 अपर आह- एवकारो भिन्नक्रमः । नक्तमुत्तमेनैव बलिरिति तत्र बल्यन्तराणां रात्रौ निवृत्तिः । अन्ये तु- ऊहेन दिवा बलिं हरन्ति 'दिवा बलमिच्छन्त' इति ।   
 
-[^१]:
+[१]:
 
     अत्र "अग्नये स्वाहा” इत्यादिकाः 'ये भूताः प्रचरन्ति' इत्यन्ताः मन्त्राः एकाग्निकाण्डाख्यतैत्तिरीयमन्त्रपाठस्याऽऽदौ महानारायणोपनिषदि च पठिताः। (महाना.६७)  
 
-[^२]: बौ०गृ० १.८.  
+[२]: बौ०गृ० १.८.  
 
-आश्वलायनके तथा दर्शनात्[^१] दिवाचारिभ्य ने दिवा । नक्तंचारिभ्य इति (बलिमाकाशे उत्क्षिपे)न्नक्तमिति । तथा
+
+आश्वलायनके तथा दर्शनात्[१] दिवाचारिभ्य ने दिवा । नक्तंचारिभ्य इति (बलिमाकाशे उत्क्षिपे)न्नक्तमिति । तथा
 मनुः—  
-[^२] दिवाचरेभ्यो भूतेभ्यो नक्तंचारिभ्य एव च ।' इति ॥ ८॥   
+[२] दिवाचरेभ्यो भूतेभ्यो नक्तंचारिभ्य एव च ।' इति ॥ ८॥   
 
-[^१]: आश्व.गृ. १. २. २.  
-[^२]: म.स्मृ. ३.९०
+[१]: आश्व.गृ. १. २. २.  
+[२]: म.स्मृ. ३.९०
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/09_ya_etAnavyagro_yathopadesha~N.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/09_ya_etAnavyagro_yathopadesha~N.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 य एतानव्यग्रो यथोपदेशं कुरुते नित्यः स्वर्गः पुष्टिश्च ९
 </details>
@@ -336,9 +362,9 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/10_agra~n_cha_deyam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/10_agra~n_cha_deyam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अग्रं च देयम् १०
 </details>
@@ -350,9 +376,10 @@ title = "०४ वैश्वदेवादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-10. And (after the Balis have been performed, a portion of the food) must first be given as alms. [^8] 
+10. And (after the Balis have been performed, a portion of the food) must first be given as alms. [8] 
 
-[^8]:  Manu III, 94 seq.
+
+[8]:  Manu III, 94 seq.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -367,9 +394,9 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/11_atithInevAgre_bhojayet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/11_atithInevAgre_bhojayet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अतिथीनेवाग्रे भोजयेत् ११
 </details>
@@ -381,9 +408,10 @@ title = "०४ वैश्वदेवादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-11. He shall give food to his guests first, [^9] 
+11. He shall give food to his guests first, [9] 
 
-[^9]:  Manu III, 115; Yājñ. I, 105.
+
+[9]:  Manu III, 115; Yājñ. I, 105.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -398,9 +426,9 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/12_balAn_vRddhAn_rogasambandhAn.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/12_balAn_vRddhAn_rogasambandhAn.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 बालान् वृद्धान् रोग-संबन्धान् स्त्रीश् चान्तर्वत्नीः १२
 </details>
@@ -412,9 +440,10 @@ title = "०४ वैश्वदेवादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-12. And to infants, old or sick people, female (relations, and) pregnant women. [^10] 
+12. And to infants, old or sick people, female (relations, and) pregnant women. [10] 
 
-[^10]:  Manu III, 114; Yājñ. I, 105.
+
+[10]:  Manu III, 114; Yājñ. I, 105.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -423,18 +452,18 @@ title = "०४ वैश्वदेवादि"
 बालान्वृद्धान्रोगसम्बन्धास्त्रीश्चान्तर्वत्नीः ॥१२॥  
 
 **टीका**  
-ये च गृहवर्तिनो बालादयः तानप्यग्र एव भोजयेत् । अन्तर्वत्नीरित्येव सिद्धे स्त्रीग्रहणं स्वस्रादीनामपि ग्रहणार्थम् । अन्तर्वत्नीग्रहणं [^३]सर्वत्र
+ये च गृहवर्तिनो बालादयः तानप्यग्र एव भोजयेत् । अन्तर्वत्नीरित्येव सिद्धे स्त्रीग्रहणं स्वस्रादीनामपि ग्रहणार्थम् । अन्तर्वत्नीग्रहणं [३]सर्वत्र
 पूजार्थम् ॥ १२॥  
 
-[^३]: सर्वपूर्वार्थं इति घ, च. पु.
+[३]: सर्वपूर्वार्थं इति घ, च. पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/13_kAle_svAminAvannArthinan_na.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/13_kAle_svAminAvannArthinan_na.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 काले स्वामिनावन्नार्थिनं न प्रत्याचक्षीयाताम् १३
 </details>
@@ -461,9 +490,9 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/14_abhAve_bhUmirudakan_tRNAni.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/14_abhAve_bhUmirudakan_tRNAni.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अभावे भूमिरुदकं तृणानि कल्याणी वाग् इति । एतानि वै सतोऽगारे न क्षीयन्ते कदाचनेति १४
 </details>
@@ -475,15 +504,16 @@ title = "०४ वैश्वदेवादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-14. If there is no food, earth, water, grass, and a kind word, indeed, never fall in the house of a good man. Thus (say those who know the law). [^11] 
+14. If there is no food, earth, water, grass, and a kind word, indeed, never fall in the house of a good man. Thus (say those who know the law). [11] 
 
-[^11]:  Manu III, 101 Yājñ. I, 107. As read in the text, the first line of the verse has one syllable in excess. This irregularity would disappear if tṛṇā, the Vedic form of the nom. ace. plural, were read for tṛṇāni, and it seems to me not improbable that tṛṇāni is a correction made by a Pandit who valued grammatical correctness higher than correctness of metre.
+
+[11]:  Manu III, 101 Yājñ. I, 107. As read in the text, the first line of the verse has one syllable in excess. This irregularity would disappear if tṛṇā, the Vedic form of the nom. ace. plural, were read for tṛṇāni, and it seems to me not improbable that tṛṇāni is a correction made by a Pandit who valued grammatical correctness higher than correctness of metre.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-[^४]अभावे भूमिरुदकं तृणानि कल्याणी वागित्येतानि वै सतोऽगारे न क्षीयन्ते कदाचनेति ॥१४॥  
+[४]अभावे भूमिरुदकं तृणानि कल्याणी वागित्येतानि वै सतोऽगारे न क्षीयन्ते कदाचनेति ॥१४॥  
 
 **प्रस्तावः**  
 अभावे किं कर्तव्यम् ? तत्राह —  
@@ -491,7 +521,7 @@ title = "०४ वैश्वदेवादि"
 **टीका**  
 भूमिरुपवेशनयोग्या । उदकं पादप्रक्षालनादियोग्यम् । तृणानि शयनासनयोग्यानि । कल्याणी वाक् स्वागतमायुष्मते, इहाऽऽस्यतामित्यादिका । एतानि भूम्यादीनि । सतोऽगारे सतस्सत्पुरुषस्य निर्धनस्याऽपि गृहे कदाचिदपि न क्षीयन्ते । वैशब्दः प्रसिद्धौ । अत एव तैरुपचारः कर्तव्यः । इतिशब्दप्रयोगादेवं धर्मज्ञा उपदिशन्तीति ॥ १४॥  
 
-[^४]:
+[४]:
 
     >तृणानि भूमिरुदकं वाक् चतुर्थी च सूनृता ।  
     >एतान्यपि सतां गेहे नोच्छिद्यन्ते कदाचन ॥ इति मनुः ॥
@@ -500,9 +530,9 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/15_evaMvRttAvanantalokau_bhavataH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/15_evaMvRttAvanantalokau_bhavataH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 एवंवृत्तावनन्तलोकौ भवतः १५
 </details>
@@ -529,9 +559,9 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/16_brAhmaNAyAnadhIyAnAyAsanamudakamannamiti_deyam_na.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/16_brAhmaNAyAnadhIyAnAyAsanamudakamannamiti_deyam_na.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ब्राह्मणायानधीयानायासनमुदकमन्नमिति देयम् । न प्रत्युत्तिष्ठेत् १६
 </details>
@@ -543,9 +573,10 @@ title = "०४ वैश्वदेवादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-16. To a Brāhmaṇa who has not studied the Veda, a seat, water, and food must be given. But (the giver) shall not rise (to do him honour). [^12] 
+16. To a Brāhmaṇa who has not studied the Veda, a seat, water, and food must be given. But (the giver) shall not rise (to do him honour). [12] 
 
-[^12]:  Manu III, 99.
+
+[12]:  Manu III, 99.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -560,9 +591,9 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/17_abhivAdanAyaivottiShThedabhivAdyashchet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/17_abhivAdanAyaivottiShThedabhivAdyashchet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अभिवादनायैवोत्तिष्ठेदभिवाद्यश्चेत् १७
 </details>
@@ -589,9 +620,9 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/18_rAjanyavaishyau_cha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/18_rAjanyavaishyau_cha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 राजन्यवैश्यौ च १८
 </details>
@@ -603,9 +634,10 @@ title = "०४ वैश्वदेवादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-18. Nor (shall a Brāhmaṇa rise to receive) a Kṣatriya or Vaiśya (though they may be learned). [^13] 
+18. Nor (shall a Brāhmaṇa rise to receive) a Kṣatriya or Vaiśya (though they may be learned). [13] 
 
-[^13]:  Manu III, 110-112; Yājñ. I, 107.
+
+[13]:  Manu III, 110-112; Yājñ. I, 107.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -620,9 +652,9 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/19_shUdramabhyAgata~N_karmaNi_niyunjyAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/19_shUdramabhyAgata~N_karmaNi_niyunjyAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 शूद्रमभ्यागतं कर्मणि नियुञ्ज्यात् । अथास्मै दद्यात् १९
 </details>
@@ -634,20 +666,21 @@ title = "०४ वैश्वदेवादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-19. If a Śūdra comes as a guest (to a Brāhmaṇa), he shall give him some work to do. He may feed him, after (that has been performed). [^14] 
+19. If a Śūdra comes as a guest (to a Brāhmaṇa), he shall give him some work to do. He may feed him, after (that has been performed). [14] 
 
-[^14]:  Manu loc. cit.
+
+[14]:  Manu loc. cit.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-[^१]शद्रमभ्यागतं कर्मणि नियुज्यात् ॥१९॥  
+[१]शद्रमभ्यागतं कर्मणि नियुज्यात् ॥१९॥  
 
 **टीका**  
 यदि शद्रो द्विजाति प्रत्यतिथिरागच्छति तदा तमुदकाहरणादौ कर्मणि नियुञ्ज्यात् नियुञ्जीत ॥ १९ ॥  
 
-[^१]: इदमग्रिमं च सूत्रमेकीकृतं घ. पुस्तके ।   
+[१]: इदमग्रिमं च सूत्रमेकीकृतं घ. पुस्तके ।   
 
 **सूत्रम्**  
 अथाऽस्मै दद्यात् ॥ २०॥  
@@ -659,9 +692,9 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/20_dAsA_vA_rAjakulAdAhRtyAtithivach.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/20_dAsA_vA_rAjakulAdAhRtyAtithivach.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दासा वा राजकुलादाहृत्यातिथिवच् छूद्रम् पूजयेयुः २०
 </details>
@@ -673,9 +706,10 @@ title = "०४ वैश्वदेवादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-20. Or the slaves (of the Brāhmaṇa householder) shall fetch (rice) from the royal stores, and honour the Śūdra as a guest. [^15] 
+20. Or the slaves (of the Brāhmaṇa householder) shall fetch (rice) from the royal stores, and honour the Śūdra as a guest. [15] 
 
-[^15]:  'Hence it is known that the king ought to keep stores of rice and the like in every village, in order to show hospitality to Śūdra guests.'--Haradatta.
+
+[15]:  'Hence it is known that the king ought to keep stores of rice and the like in every village, in order to show hospitality to Śūdra guests.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -690,9 +724,9 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/21_nityamuttaraM_vAsaH_kAryam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/21_nityamuttaraM_vAsaH_kAryam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 +++(गृहस्थेन)+++ नित्यमुत्तरं वासः कार्यम् २१
 </details>
@@ -719,9 +753,9 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/22_api_vA_sUtramevopavItArthe.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/22_api_vA_sUtramevopavItArthe.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अपि वा सूत्रमेवोपवीतार्थे २२
 </details>
@@ -743,19 +777,19 @@ title = "०४ वैश्वदेवादि"
 
 **टीका**  
 अपि वा सूत्रमेव सर्वेषामुपवीतकृत्ये भवति, न वास एवेति नियमः। तथा च मनुः—   
-[^१] कार्पासमुपवीतं स्याद्विप्रस्योर्ध्ववृतं त्रिवृ'दिति[^२] ॥ २३ ॥  
+[१] कार्पासमुपवीतं स्याद्विप्रस्योर्ध्ववृतं त्रिवृ'दिति[२] ॥ २३ ॥  
 
-[^१]: म०स्मृ० २. ४४.  
+[१]: म०स्मृ० २. ४४.  
 
-[^२]: एतदनन्तरं बौधायनस्तु- कौशं सूत्रं वा त्रिस्त्रिविद्यज्ञोपवीतम् इति, (१.८.५) इत्यधिक पाठः च. पु.।
+[२]: एतदनन्तरं बौधायनस्तु- कौशं सूत्रं वा त्रिस्त्रिविद्यज्ञोपवीतम् इति, (१.८.५) इत्यधिक पाठः च. पु.।
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/23_yatra_bhujyate_tatsamUhya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/23_yatra_bhujyate_tatsamUhya.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यत्र भुज्यते तत्समूह्य निर्हृत्यावोक्ष्य तं देशम्, अमत्रेभ्यो +++(=पात्रेभ्यो)+++ लेपान्संकृष्याद्भिः संसृज्योत्तरतः शुचौ देशे रुद्राय निनयेत् । एवं वास्तु शिवं भवति २३
 </details>
@@ -782,9 +816,9 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/24_brAhmaNa_AchAryaH_smaryate.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/24_brAhmaNa_AchAryaH_smaryate.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 ब्राह्मण आचार्यः स्मर्यते तु २४
 </details>
@@ -796,9 +830,10 @@ title = "०४ वैश्वदेवादि"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-24. It is declared in the Smṛtis that a Brāhmaṇa alone should be chosen as teacher (or spiritual guide). [^16] 
+24. It is declared in the Smṛtis that a Brāhmaṇa alone should be chosen as teacher (or spiritual guide). [16] 
 
-[^16]:  Manu II, 241, 242. From here down to II, 3, 6, 2, Āpastamba again treats of the duties of students and teachers, a subject which appears to have in his eyes a greater importance than any other. The rules given now apply chiefly to householders. It would seem that they have been inserted in this particular place, because the reception of a former teacher is to be described II, 3, 5, 4-11, and that of a 'learned guest' II, 3, 6, 3 seq.
+
+[16]:  Manu II, 241, 242. From here down to II, 3, 6, 2, Āpastamba again treats of the duties of students and teachers, a subject which appears to have in his eyes a greater importance than any other. The rules given now apply chiefly to householders. It would seem that they have been inserted in this particular place, because the reception of a former teacher is to be described II, 3, 5, 4-11, and that of a 'learned guest' II, 3, 6, 3 seq.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -814,9 +849,9 @@ title = "०४ वैश्वदेवादि"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/25_Apadi_brAhmaNena_rAjanye.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/25_Apadi_brAhmaNena_rAjanye.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आपदि ब्राह्मणेन राजन्ये वैश्ये वाध्ययनम् २५
 </details>
@@ -840,15 +875,19 @@ title = "०४ वैश्वदेवादि"
 तदाह—  
 
 **टीका**  
-कर्तव्यमित्यध्याहार्थम् । ब्राह्मणस्याऽध्यापयितुरलाभ आपत् । तत्राऽऽपदि ब्राह्मणेन राजन्ये वैश्ये वाऽध्ययनं कर्तव्यम् । न त्वनधीयानेन स्थातव्यम्। 'ब्राह्मणेने'ति वचनाद्राजन्यवैश्ययोर्नाऽयमनुकल्पः ॥ २६ ॥
+कर्तव्यम् इत्य् अध्याहार्थम् ।  
+ब्राह्मणस्याध्यापयितुर् अलाभ आपत् ।  
+तत्राऽऽपदि ब्राह्मणेन राजन्ये वैश्ये वाऽध्ययनं कर्तव्यम् ।  
+न त्व् अनधीयानेन स्थातव्यम्।  
+'ब्राह्मणेने'ति वचनाद् राजन्य-वैश्ययोर् नायम् अनुकल्पः ॥ २६ ॥+++(5)+++
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/26_anugamana~n_cha_pashchAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/26_anugamana~n_cha_pashchAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अनुगमनं च पश्चात् २६
 </details>
@@ -869,17 +908,22 @@ title = "०४ वैश्वदेवादि"
 अनुगमनं च पश्चात् ॥ २७ ॥  
 
 **टीका**  
-अनुगमनं च पृष्ठतः कर्तव्यं यावदध्ययनम् । पश्चाद्ग्रहणं लज्जादिना कियत्यपि पार्श्वे गतिर्मा भूदिति । सर्वशुश्रूषाप्रसङ्गे नियमः —   ब्राह्मणस्याऽनुगमनमेव शुश्रूषेति । तथा च गौतमः-[^१] 'अनुगमनं शुश्रूषे'ति ॥ २७॥  
+अनुगमनं च पृष्ठतः कर्तव्यं यावदध्ययनम् ।  
+पश्चाद्ग्रहणं लज्जादिना कियत्य् अपि  
+पार्श्वे गतिर् मा भूदिति ।  
+सर्वशुश्रूषाप्रसङ्गे नियमः —    
+ब्राह्मणस्याऽनुगमनम् एव शुश्रूषेति ।  
+तथा च गौतमः-[१] 'अनुगमनं शुश्रूषे'ति ॥ २७॥  
 
-[^१]: गौ०ध० ७. २.
+[१]: गौ०ध० ७. २.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/27_tata_Urdhvam_brAhmaNa.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/02/04/27_tata_Urdhvam_brAhmaNa.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तत ऊर्ध्वं ब्राह्मण एवाग्रे गतौ स्यात् २७
 </details>
@@ -900,7 +944,8 @@ title = "०४ वैश्वदेवादि"
 तत ऊर्ध्वं ब्राह्मण एवाऽग्रे गतौ स्यात् ॥ २८ ॥  
 
 **टीका**  
-ततोऽध्ययनादूर्ध्वं समाप्तेऽध्ययने ब्राह्मण एवाग्रतो गच्छेत् ॥ २८ ॥  
+ततोऽध्ययनाद् ऊर्ध्वं समाप्तेऽध्ययने  
+ब्राह्मण एवाग्रतो गच्छेत् ॥ २८ ॥  
 
 इत्यापस्तम्बधर्मसूत्रवृत्तावुज्वलायां द्वितीयप्रश्ने चतुर्थी कण्डिका ॥४॥
 </details>

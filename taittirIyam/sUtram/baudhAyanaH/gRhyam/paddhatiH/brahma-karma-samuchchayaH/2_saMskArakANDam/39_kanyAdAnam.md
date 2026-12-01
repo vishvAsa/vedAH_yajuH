@@ -71,12 +71,14 @@ title = "३९ कन्यादानम्"
 इत्येवं त्रिवारमुक्त्वा “कन्यां प्रतिगृह्णातु भवान्” इति वरहस्ते सकुशाक्षतजलं क्षिपन् "प्रजापतिः प्रीयताम्" इति मनसा स्मरेत् ॥ वरः “ॐ स्वस्ति” इति ब्रूयात् ॥ अथ वधूवरावञ्जलिस्थानक्षतानन्योन्यं शिरस्यारोपयतः ॥ ततो वरो दक्षिणेंऽसे कन्यामभिमृश्य 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
 +++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
 पूष्णो᳓ ह᳓स्ताभ्याम्…
 </details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 

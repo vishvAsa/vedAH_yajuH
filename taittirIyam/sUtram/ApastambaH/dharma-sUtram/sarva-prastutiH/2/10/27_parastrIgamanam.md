@@ -2,9 +2,9 @@
 title = "२७ परस्त्रीगमनम्"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/01_charite_yathApuraM_dharmAddhi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/01_charite_yathApuraM_dharmAddhi.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 चरिते यथापुरं, +++(यतः)+++ धर्माद्धि संबन्धः १
 </details>
@@ -31,9 +31,9 @@ title = "२७ परस्त्रीगमनम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/02_sagotrasthAnIyAn_na_parebhyaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/02_sagotrasthAnIyAn_na_parebhyaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सगोत्रस्थानीयां न परेभ्यः समाचक्षीत २
 </details>
@@ -45,9 +45,10 @@ title = "२७ परस्त्रीगमनम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-2. (A husband) shall not make over his (wife), who occupies the position of a 'gentilis,' to others (than to his 'gentiles'), in order to cause children to be begot for himself. [^1] 
+2. (A husband) shall not make over his (wife), who occupies the position of a 'gentilis,' to others (than to his 'gentiles'), in order to cause children to be begot for himself. [1] 
 
-[^1]:  27. This Sūtra refers to the begetting of a Kṣetraja son, and gives the usual rule, that only the Sagotras in the order of the grade of relationship, a brother-in-law, a Sapiṇḍa, &c., shall be employed for this purpose.
+
+[1]:  27. This Sūtra refers to the begetting of a Kṣetraja son, and gives the usual rule, that only the Sagotras in the order of the grade of relationship, a brother-in-law, a Sapiṇḍa, &c., shall be employed for this purpose.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -59,21 +60,21 @@ title = "२७ परस्त्रीगमनम्"
 परदारप्रसङ्गादुच्यते—  
 
 **टीका**  
-योऽनपत्यः आत्मनश्शक्त्यभावं निश्चित्य क्षेत्रजं पुत्रमिच्छन् भार्यां [^१]परत्र नियुङ्क्ते, मृते वा तस्मिन् तत्पित्रादयस्सन्तानकाङ्क्षिणः, तद्विषयमेतत । कुलान्तरप्रविष्टा सगोत्रस्थानीया। सा हि पूर्वं पितृगोत्रा सती[^२] भर्तृगोत्रधर्मैरधिक्रियेत । अतः भर्तृपक्ष्याणां सगोत्रस्थानीया भवति । भर्ता तु साक्षात्सगोत्रः। तां सगोत्रस्थानीयां न परेभ्योऽसगोत्रेभ्यस्समाचक्षीत-इयमनपत्या, अस्यामपत्यमुत्पाद्यतामिति । सगोत्रायैव तु समाचक्षीत, तत्रापि देवराय, तदभाव[^३] सपिण्डेभ्यः॥  
+योऽनपत्यः आत्मनश्शक्त्यभावं निश्चित्य क्षेत्रजं पुत्रमिच्छन् भार्यां [१]परत्र नियुङ्क्ते, मृते वा तस्मिन् तत्पित्रादयस्सन्तानकाङ्क्षिणः, तद्विषयमेतत । कुलान्तरप्रविष्टा सगोत्रस्थानीया। सा हि पूर्वं पितृगोत्रा सती[२] भर्तृगोत्रधर्मैरधिक्रियेत । अतः भर्तृपक्ष्याणां सगोत्रस्थानीया भवति । भर्ता तु साक्षात्सगोत्रः। तां सगोत्रस्थानीयां न परेभ्योऽसगोत्रेभ्यस्समाचक्षीत-इयमनपत्या, अस्यामपत्यमुत्पाद्यतामिति । सगोत्रायैव तु समाचक्षीत, तत्रापि देवराय, तदभाव[३] सपिण्डेभ्यः॥  
 
-[^१]: परस्मै इति. क. पु.  
+[१]: परस्मै इति. क. पु.  
 
-[^२]: भर्तृगोत्रधर्मेधिक्रियते ।  
+[२]: भर्तृगोत्रधर्मेधिक्रियते ।  
 
-[^३]: सपिण्डाय. इति. च पु.
+[३]: सपिण्डाय. इति. च पु.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/03_kulAya_hi_strI.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/03_kulAya_hi_strI.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 कुलाय हि स्त्री प्रदीयत इत्युपदिशन्ति ३
 </details>
@@ -97,9 +98,10 @@ title = "२७ परस्त्रीगमनम्"
 कः पुनस्सगोत्रस्य विशेषः ? तमाह—  
 
 **टीका**  
-हि यस्मात् स्त्री कन्या प्रदीयमाना कुलायैव प्रदीयत इत्युपदिशन्ति धर्मज्ञाः । तस्मात् सगोत्रायैव समाचक्षीतति[^१] ॥३॥  
+हि यस्मात् स्त्री कन्या प्रदीयमाना कुलायैव प्रदीयत इत्युपदिशन्ति धर्मज्ञाः । तस्मात् सगोत्रायैव समाचक्षीतति[१] ॥३॥  
 
-[^१]:
+
+[१]:
 
     "कुलाय कन्या क्वचिद्देशेषु दीयते । गोत्रजे न केनचिदप्यनुभूयते । उक्तं च बृहस्पतिना— अभर्तृका भ्रातृभार्या ग्रहणं चातिदूषितम् । कुले कन्या प्रदानं च देशेष्वन्येषु दृश्यते इति" इत्यधिकः पाठः घ. पु.
 </details>
@@ -107,9 +109,9 @@ title = "२७ परस्त्रीगमनम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/04_tadindri_yadaurbalyAdvipratipannam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/04_tadindri_yadaurbalyAdvipratipannam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तदिन्द्रि यदौर्बल्याद्विप्रतिपन्नम् ४
 </details>
@@ -121,9 +123,10 @@ title = "२७ परस्त्रीगमनम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-4. That is (at present) forbidden on account of the weakness of (men's) senses. [^2] 
+4. That is (at present) forbidden on account of the weakness of (men's) senses. [2] 
 
-[^2]:  'For now-a-days the senses of men are and therefore the peculiar (law formerly) in force regarding gentiles is no longer, lest husbands should be set aside under the pretended sanction of the Śāstras.'--Haradatta.
+
+[2]:  'For now-a-days the senses of men are and therefore the peculiar (law formerly) in force regarding gentiles is no longer, lest husbands should be set aside under the pretended sanction of the Śāstras.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -141,9 +144,9 @@ title = "२७ परस्त्रीगमनम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/05_avishiShTaM_hi_paratvam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/05_avishiShTaM_hi_paratvam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अविशिष्टं हि परत्वं पाणेः ५
 </details>
@@ -173,9 +176,9 @@ title = "२७ परस्त्रीगमनम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/06_tadvyatikrame_khalu_punarubhayornarakaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/06_tadvyatikrame_khalu_punarubhayornarakaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तद्व्यतिक्रमे खलु पुनरुभयोर्नरकः ६
 </details>
@@ -205,9 +208,9 @@ title = "२७ परस्त्रीगमनम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/07_niyamArambhaNo_hi_varShIyAn.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/07_niyamArambhaNo_hi_varShIyAn.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नियमारम्भणो हि वर्षीयान् +++(=गरीयान्)+++ अभ्युदय एवमारम्भणादपत्यात् ७
 </details>
@@ -234,9 +237,9 @@ title = "२७ परस्त्रीगमनम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/08_nAshya_AryaH_shUdrAyAm.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/08_nAshya_AryaH_shUdrAyAm.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नाश्य आर्यः शूद्रायाम् ८
 </details>
@@ -263,9 +266,9 @@ title = "२७ परस्त्रीगमनम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/09_vadhyaH_shUdra_AryAyAm.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/09_vadhyaH_shUdra_AryAyAm.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 वध्यः शूद्र आर्यायाम् ९
 </details>
@@ -277,9 +280,10 @@ title = "२७ परस्त्रीगमनम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-9. A Śūdra (who commits adultery) with a woman of one of the first three castes shall suffer capital punishment. [^3] 
+9. A Śūdra (who commits adultery) with a woman of one of the first three castes shall suffer capital punishment. [3] 
 
-[^3]:  Manu VIII, 374; Yājñ. II, 286. According to Haradatta, this refers to a Śūdra servant who seduces a woman committed to his charge. In other cases the punishment prescribed, II, 10, 26,10, is to take effect. The same opinion is expressed by Gautama.
+
+[3]:  Manu VIII, 374; Yājñ. II, 286. According to Haradatta, this refers to a Śūdra servant who seduces a woman committed to his charge. In other cases the punishment prescribed, II, 10, 26,10, is to take effect. The same opinion is expressed by Gautama.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -288,26 +292,26 @@ title = "२७ परस्त्रीगमनम्"
 वध्यश्शुद्र आर्यायाम् ॥ ९ ॥  
 
 **टीका**  
-शूद्रस्तु त्रैवर्णिकस्त्रियां प्रसक्तो वध्यः । एतच्च योऽन्तःपुरादिष्वधिकृतो रक्षकस्सन् स्वयं गच्छति, तस्य भवति । अन्यस्य तु पूर्वोक्तं शिश्नच्छेदनमेव । तथा च शूद्राधिकारे गौतमः[^१]— 'आर्यस्त्र्यभिगमने लिङ्गोद्धारः स्वहरणं च । गोप्ता चेद्वधोऽधिक' इति । याज्ञवल्क्येन प्रातिलोम्येन गमनमात्रे वध उक्तः —  
+शूद्रस्तु त्रैवर्णिकस्त्रियां प्रसक्तो वध्यः । एतच्च योऽन्तःपुरादिष्वधिकृतो रक्षकस्सन् स्वयं गच्छति, तस्य भवति । अन्यस्य तु पूर्वोक्तं शिश्नच्छेदनमेव । तथा च शूद्राधिकारे गौतमः[१]— 'आर्यस्त्र्यभिगमने लिङ्गोद्धारः स्वहरणं च । गोप्ता चेद्वधोऽधिक' इति । याज्ञवल्क्येन प्रातिलोम्येन गमनमात्रे वध उक्तः —  
 
-"[^२]सजातावुत्तमो दण्डः आनुलोम्ये तु मध्यमः ।  
-प्रातिलोम्ये वधः[^३] पुंसां स्त्रीणां नासादिकृन्तनम् ॥ इति ।  
+"[२]सजातावुत्तमो दण्डः आनुलोम्ये तु मध्यमः ।  
+प्रातिलोम्ये वधः[३] पुंसां स्त्रीणां नासादिकृन्तनम् ॥ इति ।  
 
 सोऽनुबन्धाभ्यासाद्यपेक्षो द्रष्टव्यः । तथा 'नाश्य आर्यश्शूद्रायामि' त्याचार्यवचनमप्यभ्यासापेक्षम्, ब्राह्मणादेः क्रमविवाहे या शूद्रा, तद्विषयं वा द्रष्टव्यम् ॥९॥  
 
-[^१]: गौ०ध० १२. २. ३.  
+[१]: गौ०ध० १२. २. ३.  
 
-[^२]: या०स्मृ० २. २८६.  
+[२]: या०स्मृ० २. २८६.  
 
-[^३]: पुंसो नार्याः कर्णादिकर्तनम् इति विज्ञानेश्वरादृतः पाठः ।
+[३]: पुंसो नार्याः कर्णादिकर्तनम् इति विज्ञानेश्वरादृतः पाठः ।
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/10_dAra~n_chAsya_karshayet.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/10_dAra~n_chAsya_karshayet.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दारं चास्य कर्शयेत् १०
 </details>
@@ -329,18 +333,18 @@ title = "२७ परस्त्रीगमनम्"
 
 **टीका**  
 अस्य शूद्रस्य या दारभूता तेन भुक्ता त्रैवर्णिकस्त्री तां च कर्शयेत व्रतनियमोपवासैः । या प्रजाता न भवति तद्विषयमेतत् ।  
-[^४] "ब्राह्मणक्षत्रियविशां स्त्रियः शूद्रेण सङ्गताः।  
+[४] "ब्राह्मणक्षत्रियविशां स्त्रियः शूद्रेण सङ्गताः।  
 अप्रजाता विशुध्यन्ति प्रायश्चित्तेन नेतराः ॥" इति स्मरणात् ॥ १०॥  
 
-[^४]: श्लोकोऽयं मानवे एकादशाध्याये १७८ श्लोकानन्तरं प्रक्षिप्ततया पठितः।
+[४]: श्लोकोऽयं मानवे एकादशाध्याये १७८ श्लोकानन्तरं प्रक्षिप्ततया पठितः।
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/11_savarNAyAmanyapUrvAyAM_sakRtsannipAte_pAdaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/11_savarNAyAmanyapUrvAyAM_sakRtsannipAte_pAdaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सवर्णायामन्यपूर्वायां सकृत्संनिपाते पादः पततीत्युपदिशन्ति +++(अतः पतितप्रायश्चित्तस्य पादस् तस्मै)+++ ११
 </details>
@@ -352,9 +356,10 @@ title = "२७ परस्त्रीगमनम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-11. They declare, that (a Brāhmaṇa) who has [^4]  once committed adultery with a married woman of equal class, she perform one-fourth of the penance prescribed for an outcast.
+11. They declare, that (a Brāhmaṇa) who has [4]  once committed adultery with a married woman of equal class, she perform one-fourth of the penance prescribed for an outcast.
 
-[^4]:  This refers to the wife of a Śrotriya, as Haradatta states according to Gautama. The penance is three years' chastity.
+
+[4]:  This refers to the wife of a Śrotriya, as Haradatta states according to Gautama. The penance is three years' chastity.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -363,19 +368,19 @@ title = "२७ परस्त्रीगमनम्"
 सवर्णायामन्यपूर्वायां सकृत्सन्निपाते पादः पततीत्युपदिशन्ति ॥ ११ ॥  
 
 **टीका**  
-अन्यः पूर्वः पतिः यस्यास्सा अन्यपूर्वा परभार्या, तस्यां सवर्णायां सकृद्गमने पादः पतति । पतितस्य द्वादशवार्षिकं प्रायश्चित्तम् । तस्य तुर्योंऽशस्त्रीणि वर्षाणि प्राकृतं ब्रह्मचर्यमस्य प्रायश्चित्तम् । एतच्च श्रोत्रियभार्यायामृतुकाले कामतः प्रथम[^५]दूषकस्य । तत्र गौतमः[^६]-'द्वे परदारे । त्रीणि श्रोत्रियस्ये'ति ॥ ११ ॥  
+अन्यः पूर्वः पतिः यस्यास्सा अन्यपूर्वा परभार्या, तस्यां सवर्णायां सकृद्गमने पादः पतति । पतितस्य द्वादशवार्षिकं प्रायश्चित्तम् । तस्य तुर्योंऽशस्त्रीणि वर्षाणि प्राकृतं ब्रह्मचर्यमस्य प्रायश्चित्तम् । एतच्च श्रोत्रियभार्यायामृतुकाले कामतः प्रथम[५]दूषकस्य । तत्र गौतमः[६]-'द्वे परदारे । त्रीणि श्रोत्रियस्ये'ति ॥ ११ ॥  
 
-[^५]: दूषकस्य ब्राह्मणस्य. इति घ. च. पु  
+[५]: दूषकस्य ब्राह्मणस्य. इति घ. च. पु  
 
-[^६]: गौ०ध० २२, २९, ३७.
+[६]: गौ०ध० २२, २९, ३७.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/12_evamabhyAse_pAdaH_pAdaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/12_evamabhyAse_pAdaH_pAdaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 एवमभ्यासे पादः पादः १२
 </details>
@@ -402,9 +407,9 @@ title = "२७ परस्त्रीगमनम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/13_chaturthe_sarvam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/13_chaturthe_sarvam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 चतुर्थे सर्वम् १३
 </details>
@@ -426,17 +431,17 @@ title = "२७ परस्त्रीगमनम्"
 
 **टीका**  
 अतः- चतुर्थे सन्निपाते सर्वमेव पतति । ततश्च पूर्णद्वादशवार्षिकं कर्तव्यम् । तृतीयं नव वर्षाणि । द्वितीये षड्वर्षाणि । एतच प्रतियोगं स्त्रीभेदेन प्रथमदूषकस्य । एकस्यामेव त्वभ्यासे कल्प्यम् । तत्र—  
-[^१] यत् पुंसः परदारेषु तच्चैनां चारयेद्व्रतम् , इति स्मरणात् स्त्रिया अपि प्रतियोगं पादः पादः पतति । तदनुरोधेन कल्प्यम् ॥ १३ ॥  
+[१] यत् पुंसः परदारेषु तच्चैनां चारयेद्व्रतम् , इति स्मरणात् स्त्रिया अपि प्रतियोगं पादः पादः पतति । तदनुरोधेन कल्प्यम् ॥ १३ ॥  
 
-[^१]: म० स्मृ० ११. १७७.
+[१]: म० स्मृ० ११. १७७.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/14_jihvAchChedanaM_shUdra_syAryan.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/14_jihvAchChedanaM_shUdra_syAryan.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 जिह्वाच्छेदनं शूद्र स्यार्यं धार्मिकमाक्रोशतः १४
 </details>
@@ -457,25 +462,25 @@ title = "२७ परस्त्रीगमनम्"
 जिह्वाच्छेदनं शुद्रस्याऽऽर्यं धार्मिकमाक्रोशतः ॥१४॥  
 
 **टीका**  
-शूद्रो द्विजातीनामन्यतमं धार्मिके[^२]स्वकर्मस्थं यद्याक्रोशति निन्दति गर्हते, तदा तस्य जिह्वा छेत्तव्येति । मनुस्तु सामान्येनाह—  
-[^३] येनाङ्गेनावरो वर्णो ब्राह्मणस्याऽपराध्नुयात् ।  
+शूद्रो द्विजातीनामन्यतमं धार्मिके[२]स्वकर्मस्थं यद्याक्रोशति निन्दति गर्हते, तदा तस्य जिह्वा छेत्तव्येति । मनुस्तु सामान्येनाह—  
+[३] येनाङ्गेनावरो वर्णो ब्राह्मणस्याऽपराध्नुयात् ।  
 तदा तस्य छेत्तव्यं तन्मनोरनुशासनम् इति ॥  
 
-गौतमस्तु—[^४] 'शूद्रो द्विजातीनतिसन्धायाऽभिहत्य च वाग्दण्डपारुष्याभ्यामङ्गं मोच्यो येनोपहन्या'दिति ॥१४॥  
+गौतमस्तु—[४] 'शूद्रो द्विजातीनतिसन्धायाऽभिहत्य च वाग्दण्डपारुष्याभ्यामङ्गं मोच्यो येनोपहन्या'दिति ॥१४॥  
 
-[^२]: स्वधर्मस्थ. इति च, पु  
+[२]: स्वधर्मस्थ. इति च, पु  
 
-[^३]: म०स्मृ० ८. १७९.  
+[३]: म०स्मृ० ८. १७९.  
 
-[^४]: गौ० १२. १.
+[४]: गौ० १२. १.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/15_vAchi_pathi_shayyAyAmAsana.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/15_vAchi_pathi_shayyAyAmAsana.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 वाचि पथि शय्यायाम् आसन इति समीभवतो दण्डताडनम् +++(शूद्रस्य)+++१५   
 
@@ -489,9 +494,10 @@ title = "२७ परस्त्रीगमनम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-15. A Śūdra who assumes a position equal (to that of a member of one of the first three castes), in conversation, on the road, on a couch, in sitting (and on similar occasions), shall be flogged. [^5] 
+15. A Śūdra who assumes a position equal (to that of a member of one of the first three castes), in conversation, on the road, on a couch, in sitting (and on similar occasions), shall be flogged. [5] 
 
-[^5]:  In conversation, i.e. addressing Āryas familiarly, with tvam, thou,' &c.
+
+[5]:  In conversation, i.e. addressing Āryas familiarly, with tvam, thou,' &c.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -506,9 +512,9 @@ title = "२७ परस्त्रीगमनम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/16_puruShavadhe_steye.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/16_puruShavadhe_steye.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पुरुषवधे स्तेये भूम्यादान इति स्वान्यादाय वध्यः १६
 </details>
@@ -535,9 +541,9 @@ title = "२७ परस्त्रीगमनम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/17_chaxunirodhastveteShu_brAhmaNasya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/17_chaxunirodhastveteShu_brAhmaNasya.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 चक्षुनिरोधस्त्वेतेषु ब्राह्मणस्य १७
 </details>
@@ -549,9 +555,10 @@ title = "२७ परस्त्रीगमनम्"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-17. But if these (offences be committed) by a Brāhmaṇa, he shall be made blind (by tying a cloth over his eyes). [^6] 
+17. But if these (offences be committed) by a Brāhmaṇa, he shall be made blind (by tying a cloth over his eyes). [6] 
 
-[^6]:  Haradatta states expressly that the eyes of a Brāhmaṇa must not be put out by any sharp instrument. He should be kept blindfold all his life.
+
+[6]:  Haradatta states expressly that the eyes of a Brāhmaṇa must not be put out by any sharp instrument. He should be kept blindfold all his life.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -560,17 +567,17 @@ title = "२७ परस्त्रीगमनम्"
 चक्षुनिरोधस्त्वेतेषु ब्राह्मणस्य ॥ १७ ॥  
 
 **टीका**  
-ब्राह्मणस्य त्वेतेषु निमित्तेषु चक्षुषो निरोधः कर्तव्यः । पट्टबन्धादिना चक्षुषी निरोद्धव्ये, यथा यावज्जीवं न पश्यति । न तूत्पाटयितव्ये [^५]'न शारीरो ब्राह्मणदण्डः। अक्षतो ब्राह्मणो व्रजे'दिति स्मरणात् । 'चक्षुनिरोध' इति रेफलोपश्छान्दसः ॥ १७ ॥  
+ब्राह्मणस्य त्वेतेषु निमित्तेषु चक्षुषो निरोधः कर्तव्यः । पट्टबन्धादिना चक्षुषी निरोद्धव्ये, यथा यावज्जीवं न पश्यति । न तूत्पाटयितव्ये [५]'न शारीरो ब्राह्मणदण्डः। अक्षतो ब्राह्मणो व्रजे'दिति स्मरणात् । 'चक्षुनिरोध' इति रेफलोपश्छान्दसः ॥ १७ ॥  
 
-[^५]: गौ०ध० १२. ४६.
+[५]: गौ०ध० १२. ४६.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/18_niyamAtikramaNamanyaM_vA_rahasi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/18_niyamAtikramaNamanyaM_vA_rahasi.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नियमातिक्रमणमन्यं वा रहसि बन्धयेत् १८
 </details>
@@ -597,9 +604,9 @@ title = "२७ परस्त्रीगमनम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/19_A_samApatteH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/19_A_samApatteH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आ समापत्तेः १९
 </details>
@@ -626,9 +633,9 @@ until (he promises) amendment.
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/20_asamApattau_nAshyaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/20_asamApattau_nAshyaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 असमापत्तौ नाश्यः २०
 </details>
@@ -655,9 +662,9 @@ until (he promises) amendment.
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/21_AchArya_Rtvik_snAtako.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/10/27/21_AchArya_Rtvik_snAtako.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आचार्य, ऋत्विक्, स्नातको, राजेति त्राणं +++(=दण्डन-ह्रासनम् "अहं वारयामीमम्" इति)+++ स्युर् - अन्यत्र वध्यात् २१
 </details>
@@ -669,9 +676,10 @@ until (he promises) amendment.
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-20. A spiritual teacher, an officiating priest, a [^7]  Snātaka, and a prince shall be able to protect (a criminal from punishment by their intercession), except in case of a capital offence.
+20. A spiritual teacher, an officiating priest, a [7]  Snātaka, and a prince shall be able to protect (a criminal from punishment by their intercession), except in case of a capital offence.
 
-[^7]:  The intercession is to take effect in this manner: that mutilation is commuted to a fine, a fine to a flogging, a flogging to a reprimand.'--Haradatta.
+
+[7]:  The intercession is to take effect in this manner: that mutilation is commuted to a fine, a fine to a flogging, a flogging to a reprimand.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -696,7 +704,9 @@ until (he promises) amendment.
 
 तेऽप्य् **अन्यत्र वध्यात्** यस्य वधानुगुणो ऽपराधः, न तस्याऽचार्यादयो ऽपि त्राणम् ; हन्तव्य एव स इति ॥ २१ ॥  
 
+
 इत्यापस्तम्बधर्मसूत्रवृत्तौ द्वितीयप्रश्ने सप्तविंशी कण्डिका ॥ २७ ॥  
+
 
 इति चाऽऽपस्तम्बधर्मसूत्रवृत्तौ हरदत्तमिश्रविरचितायामुज्ज्वलायां द्वितीयप्रश्ने दशमः पटलः ॥१०॥
 </details>

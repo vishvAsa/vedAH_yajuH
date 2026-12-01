@@ -1786,10 +1786,10 @@ The Raksas is burned up, the evil spirits are burned up.
 )॥१०॥
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०४(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/sarva-prastutiH/07_pAramAtmikopaniShat/07">
-<details open><summary>विश्वास-प्रस्तुतिः - ०४ राकामह्म्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ राकामहं (3/19 व्यत्यस्त-स्वराः)</summary>
 
-राका᳓मह्ꣳ᳓ सुह᳓वा᳓ग्ꣳ सुष्टुती᳓ हुवे शृणो᳓तु न स्सुभ᳓गा बो᳓धतुत्म᳓नान् ।  
-सी᳓व्य᳓त्व᳓प᳓स्सू᳓च्या᳓ऽ च्छिद्यमानया द᳓दातु वीर᳓ग्ꣳ᳓ शत᳓दाय मुक्थ्य᳓ग्ग्ꣳ᳓ स्वा᳓हा ॥७.४॥
+राका᳓महं᳓ [[सुह᳓वा᳓ग्|सुह᳓वाग्]]ꣳ सुष्टुती᳓ हुवे शृणो᳓तु नः सुभ᳓गा बो᳓धतुत्म᳓ना ।  
+[[सी᳓व्य᳓त्व᳓प᳓स्सू᳓च्या᳓ऽच्छिद्यमानया|सीव्यत्वप᳓स्सू᳓च्या᳓ऽच्छिद्यमानया]] द᳓दातु वीर᳓ग्ꣳ᳓ शत᳓दायमुक्थ्य᳓ग्ग्ꣳ᳓ स्वा᳓हा ॥७.४॥
 </details>
 </div>
 
@@ -1909,10 +1909,10 @@ The Raksas is burned up, the evil spirits are burned up.
 अथ मूल-होमः॥
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ०८(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sUtram/vaikhAnasaH/mantra-saMhitA/sarva-prastutiH/07_pAramAtmikopaniShat/06">
-<details open><summary>विश्वास-प्रस्तुतिः - ०८ प्रजापते न</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ प्रजापते न (1/22 व्यत्यस्त-स्वराः)</summary>
 
-प्र᳓जापते न᳓ त्वदेता᳓न्यन्यो᳓ वि᳓श्वा जाता᳓नि प᳓रिता᳓ बभूव ।  
-य᳓त्कामास्ते जुहुम᳓स्त᳓न्नो अस्तु वय᳓ग्ग्ꣳ᳓ स्याम प᳓तयो रयीणा᳓ग्ꣳ᳓ स्वा᳓हा ॥६.८॥
+प्र᳓जापते न᳓ त्वदेता᳓न्यन्यो᳓ वि᳓श्वा जाता᳓नि प᳓रि ता᳓ बभूव ।  
+य᳓त्कामास्ते [[जुहुम᳓स्त᳓न्नो|जुहुम᳓स्त᳓न्नो᳓]] अस्तु वय᳓ग्ग्ꣳ᳓ स्याम प᳓तयो रयीणा᳓ग्ꣳ᳓ स्वा᳓हा ॥६.८॥
 </details>
 </div>
 

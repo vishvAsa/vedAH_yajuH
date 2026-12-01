@@ -1,9 +1,9 @@
 +++
 title = "२९ पतित-धर्मः"
 +++
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/01_khaTvAngan_daNDArthe_karmanAmadheyam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/01_khaTvAngan_daNDArthe_karmanAmadheyam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 खट्वाङ्गं दण्डार्थे कर्मनामधेयं प्रब्रुवाणश्चङ्क्रम्येत को भ्रूणघ्ने भिक्षामिति । ग्रामे प्राणवृत्तिं प्रतिलभ्य शून्यागारं वृक्षमूलं वाभ्युपाश्रयेन्न हि म आर्यैः संप्रयोगो विद्यते १-१
 
@@ -26,13 +26,13 @@ title = "२९ पतित-धर्मः"
 खटाङ्गं दण्डार्थे कर्मनामधेयं प्रब्रुवाणश्चङ्क्रम्येत को भ्रूणघ्ने भिक्षामिति । ग्रामे प्राणवृत्तिं प्रतिलभ्य शून्यागारं वृक्षमूलं वाऽभ्युपाश्रये'न्न हिम आर्यैः सह सम्प्रयोगो विद्यते । एतेनैव विधिनोत्तमादुच्छ्वासाच्चरेत् । नाऽस्यास्मिंल्लोके प्रत्यापत्तिर्विद्यते । कल्मषं तु निर्हण्यते॥ १ ॥  
 
 **टीका**  
-षडङ्गस्य वेदस्याऽध्येता, तदर्थवित्, प्रगोगशास्त्रस्य सव्याख्यस्यार्थवित् कर्मणामनुष्ठाताऽनुष्ठापयिता च ब्राह्मणो भ्रूणः । तथा च बौधायनः— [^१]'वेदानां किञ्चिदधीत्य ब्राह्मणः । एका शाखामधीत्य श्रोत्रियः । अङ्गाध्याय्यनूचानः । कल्पाध्याय्यृषिकल्पः। सूत्रप्रवचनाप्यायी भ्रूणः' इति । तं यो हतवान् स भ्रूणहा । स शुनः खरस्य वाऽजिनं वहिर्लोमपरिधाय पुरुषस्य यस्य कस्यचिन्मृतस्य शिरः, प्रतीपानार्थम् । प्रतिर्धात्वानुवादः [^२] 'उपसर्गस्य घञ्यमनुष्ये बहुल'मिति बाहुलको दीर्घः । पानमेव प्रतीपानम् । पानग्रहणमुपलक्षणम् । भोजनमपि तत्रैव । खटाङ्गं दण्डार्थे, खट्वाया अङ्गं खट्वाङ्गमीषादि तण्द्दण्डकृत्ये आदाय । “भ्रणहाऽस्मीत्येवं कर्मनिबन्धनमात्मनो नामधेयं प्रब्रुवाणश्चक्रम्येत इतस्ततश्चरेत् । कापालिकतन्त्रप्रसिद्धस्य खट्वाङ्गस्य वा ग्रहणम् । भिक्षाचरणकाले च को भ्रूणघ्ने भिक्षा ददातीति चरेत् । चरित्वा प्रामे प्राणवृत्तिं प्राणयात्रामात्रं प्रतिलभ्य शून्यागारं वृक्षमूलं वा निवासार्थमभ्युपाश्रयेत्- 'न हि म आर्यैः सह सम्प्रयोगो विद्यत' इत्येवं मन्यमानः । कियन्तं कालमेवं चरितव्यमित्यत आह— एतेनैवेत्यादि । गतम् ।
+षडङ्गस्य वेदस्याऽध्येता, तदर्थवित्, प्रगोगशास्त्रस्य सव्याख्यस्यार्थवित् कर्मणामनुष्ठाताऽनुष्ठापयिता च ब्राह्मणो भ्रूणः । तथा च बौधायनः— [१]'वेदानां किञ्चिदधीत्य ब्राह्मणः । एका शाखामधीत्य श्रोत्रियः । अङ्गाध्याय्यनूचानः । कल्पाध्याय्यृषिकल्पः। सूत्रप्रवचनाप्यायी भ्रूणः' इति । तं यो हतवान् स भ्रूणहा । स शुनः खरस्य वाऽजिनं वहिर्लोमपरिधाय पुरुषस्य यस्य कस्यचिन्मृतस्य शिरः, प्रतीपानार्थम् । प्रतिर्धात्वानुवादः [२] 'उपसर्गस्य घञ्यमनुष्ये बहुल'मिति बाहुलको दीर्घः । पानमेव प्रतीपानम् । पानग्रहणमुपलक्षणम् । भोजनमपि तत्रैव । खटाङ्गं दण्डार्थे, खट्वाया अङ्गं खट्वाङ्गमीषादि तण्द्दण्डकृत्ये आदाय । “भ्रणहाऽस्मीत्येवं कर्मनिबन्धनमात्मनो नामधेयं प्रब्रुवाणश्चक्रम्येत इतस्ततश्चरेत् । कापालिकतन्त्रप्रसिद्धस्य खट्वाङ्गस्य वा ग्रहणम् । भिक्षाचरणकाले च को भ्रूणघ्ने भिक्षा ददातीति चरेत् । चरित्वा प्रामे प्राणवृत्तिं प्राणयात्रामात्रं प्रतिलभ्य शून्यागारं वृक्षमूलं वा निवासार्थमभ्युपाश्रयेत्- 'न हि म आर्यैः सह सम्प्रयोगो विद्यत' इत्येवं मन्यमानः । कियन्तं कालमेवं चरितव्यमित्यत आह— एतेनैवेत्यादि । गतम् ।
 
-[^१]: बौधा० गृ० १. ११.  
+[१]: बौधा० गृ० १. ११.  
 
-[^२]: पा० सू० ६. ३  
+[२]: पा० सू० ६. ३  
 
-'श्रोत्रियं वा कर्मसमाप्त(२४.२४.) मित्यत्र यः श्रोत्रियः [^२१]ग्रन्थधारी अर्थज्ञश्च न भवति अनुष्ठापयिता च न भवति तस्य प्रहणम् ॥२॥  
+'श्रोत्रियं वा कर्मसमाप्त(२४.२४.) मित्यत्र यः श्रोत्रियः [२१]ग्रन्थधारी अर्थज्ञश्च न भवति अनुष्ठापयिता च न भवति तस्य प्रहणम् ॥२॥  
 
 **सूत्रम्**  
 यः प्रमत्तो हन्ति प्राप्तं दोषफलम् ॥ २॥  
@@ -40,15 +40,15 @@ title = "२९ पतित-धर्मः"
 **टीका**  
 'क्षत्रियं हत्वे'त्येवमादिकेऽनुक्रान्तेऽपि विषये यः प्रमत्तो हन्ति प्रमादे नाऽबुद्धिपूर्वं हन्ति तस्याऽपि दोषफलं प्राप्तमेव । न तु प्रमादकृतमिति दोषाभावः ॥२॥
 
-[^२१]: श्रुतिधारी इति क० पु०
+[२१]: श्रुतिधारी इति क० पु०
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/02_yaH_pramatto.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/02_yaH_pramatto.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यः प्रमत्तो हन्ति, प्राप्तं दोषफलम् २
 </details>
@@ -75,9 +75,9 @@ title = "२९ पतित-धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/03_saha_sankalpena_bhUyaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/03_saha_sankalpena_bhUyaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सह संकल्पेन भूयः ३
 </details>
@@ -104,9 +104,9 @@ title = "२९ पतित-धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/04_evamanyeShvapi_doShavatsu_karmasu.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/04_evamanyeShvapi_doShavatsu_karmasu.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 एवमन्येष्वपि दोषवत्सु कर्मसु ४
 </details>
@@ -133,9 +133,9 @@ title = "२९ पतित-धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/05_tathA_puNyakriyAsu.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/05_tathA_puNyakriyAsu.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तथा पुण्यक्रियासु ५
 </details>
@@ -147,9 +147,10 @@ title = "२९ पतित-धर्मः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-5. And also to good works. [^1] 
+5. And also to good works. [1] 
 
-[^1]:  29. Haradatta gives, as an example, the case where a warrior saves the property of a traveller from thieves. If the traveller turns out to be a Brāhmaṇa, and the warrior did not know his caste before rescuing his property, his merit will be less than if he had rescued knowingly the property of a Brāhmaṇa.
+
+[1]:  29. Haradatta gives, as an example, the case where a warrior saves the property of a traveller from thieves. If the traveller turns out to be a Brāhmaṇa, and the warrior did not know his caste before rescuing his property, his merit will be less than if he had rescued knowingly the property of a Brāhmaṇa.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -164,9 +165,9 @@ title = "२९ पतित-धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/06_parIxArtho-pi_brAhmaNa_Ayudhan.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/06_parIxArtho-pi_brAhmaNa_Ayudhan.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 परीक्षार्थोऽपि ब्राह्मण आयुधं नाददीत ६
 </details>
@@ -193,9 +194,9 @@ title = "२९ पतित-धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/07_yo_hiMsArthamabhikrAntaM_hanti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/07_yo_hiMsArthamabhikrAntaM_hanti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यो हिंसार्थमभिक्रान्तं हन्ति मन्युरेव मन्युं स्पृशति न तस्मिन्दोष इति पुराणे ७
 </details>
@@ -221,40 +222,40 @@ title = "२९ पतित-धर्मः"
 **टीका**  
 यस्तु हिंसार्थं मारणार्थमभिक्रान्तमभिपतितं हन्ति न तस्मिन् दोषो विद्यत इति पुराणे श्रुतम् । दोषाभावे हेतुः-यस्मान्मन्युरेव मन्युं स्पृशति न पुनः पुरुषः पुरुषम् । अत्र वसिष्ठबौधायनौ—  
 
-[^१]स्वाध्यायिनं कुले जातं यो हन्यादाततायिनम् ।  
+[१]स्वाध्यायिनं कुले जातं यो हन्यादाततायिनम् ।  
 न तेन भ्रूणहा स स्यान्मन्युस्तं मन्युमृच्छति ॥ इति ॥  
 मनुस्तु—  
 
-[^२]शस्त्रं द्विजातिभिर्ग्राह्यं धर्मो यत्रोपरुद्ध्यते ।
+[२]शस्त्रं द्विजातिभिर्ग्राह्यं धर्मो यत्रोपरुद्ध्यते ।
 द्विजातीनां च वर्णानां विप्लवे कालकारिते ॥  
 आत्मनश्च परित्राणे दक्षिणानां च सङ्गरे ।  
 स्त्रीविप्राभ्यवपत्तौ च घ्नन् धर्मेण न दुष्यति ॥ इति ॥  
 
-गौतमः- [^३]'प्राणसंशये ब्राह्मणोऽपि शस्त्रमाददीते'ति ॥  
+गौतमः- [३]'प्राणसंशये ब्राह्मणोऽपि शस्त्रमाददीते'ति ॥  
 
 वसिष्ठः—
-[^४]अग्निदो गरदश्चैव शस्त्रपाणिर्धनापहः ।  
+[४]अग्निदो गरदश्चैव शस्त्रपाणिर्धनापहः ।  
 क्षेत्रदारहरश्चैव षडेते ह्याततायिनः ॥  
 आततायिनमायान्तमपि वेदान्तपारगम् ।  
 जिघांसन्तं जिघांसीयान्न तेन भ्रूणहा भवेत् ॥' इति ॥७॥  
 
-[^१]:
+[१]:
 
     व. ध. ३. १८. बौ० १. १० १२   
 
-[^३]: गौ० ध० ७ २५ आप० ध० २१   
+[३]: गौ० ध० ७ २५ आप० ध० २१   
 
-[^२]: म० स्मृ० ८ ३४८, ३४९.  
+[२]: म० स्मृ० ८ ३४८, ३४९.  
 
-[^४]: व० ध० ३. १६, १७,
+[४]: व० ध० ३. १६, १७,
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/08_athAbhishastAH_samavasAya_patitaputreShu.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/08_athAbhishastAH_samavasAya_patitaputreShu.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अथाभिशस्ताः समवसाय  
 पतित-पुत्रेषु चरेयुर् धार्म्यम् इति  
@@ -286,9 +287,9 @@ title = "२९ पतित-धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/09_putrAnsanniShpAdya_brUyurvipra_vrajatatAsmadevaM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/09_putrAnsanniShpAdya_brUyurvipra_vrajatatAsmadevaM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पुत्रान्संनिष्पाद्य ब्रूयुर् -  
 "विप्रव्रजततास्मद् -  
@@ -302,9 +303,10 @@ title = "२९ पतित-धर्मः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-9. If they have begot sons, let them. say to them: 'Go out from amongst us, for thus the Āryas, (throwing the guilt) upon us, will receive you (amongst their number).' [^2] 
+9. If they have begot sons, let them. say to them: 'Go out from amongst us, for thus the Āryas, (throwing the guilt) upon us, will receive you (amongst their number).' [2] 
 
-[^2]:  It is impossible to agree with Haradatta's explanation of the words to be addressed by Abhiśastas to their children. No Vedic license can excuse the use of the second person plural instead of the third. I propose the following: 'Go out from among us; for thus (leaving the guilt) to us, you will be received (as) Āryas.' it is, however, not improbable that our text is disfigured by several very old corruptions, compare Baudhāyana II, 1, 2, 18.
+
+[2]:  It is impossible to agree with Haradatta's explanation of the words to be addressed by Abhiśastas to their children. No Vedic license can excuse the use of the second person plural instead of the third. I propose the following: 'Go out from among us; for thus (leaving the guilt) to us, you will be received (as) Āryas.' it is, however, not improbable that our text is disfigured by several very old corruptions, compare Baudhāyana II, 1, 2, 18.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -314,19 +316,19 @@ title = "२९ पतित-धर्मः"
 
 **टीका**  
 अथ ते पुत्रान् सन्निष्पाद्य ब्रूयुः हे पुत्राः अस्मत् अस्मत्तः। विप्रव्रजत विविधं प्रकर्षेण च स्नेहमुत्सृज्याऽऽर्यसमीपं गच्छत ।  
-एवं ह्यस्मासु अस्मास्व् आर्याः शिष्टाः सम्प्रत्यपत्स्यत । [^१]  
+एवं ह्यस्मासु अस्मास्व् आर्याः शिष्टाः सम्प्रत्यपत्स्यत । [१]  
 'आशंसायां भूतवच्चेति' भविष्यति लुङ् । सकारात्परो यकारोऽपपाठश्छान्दसो वा ।  
 सम्प्रतिपत्तिं करिष्यन्ति । आर्याणामप्येतदभिप्रेतं भविष्यति । यस्मादस्माभिरेव पतनीयं कर्माऽनुष्ठितं न भवद्भिः । न च पतितेनोत्पादितस्य पातित्यम्, अन्यत्वात् ॥९॥  
 
-[^१]: पा० सू० ३. ३. १३२.
+[१]: पा० सू० ३. ३. १३२.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/10_athApi_na_sendri.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/10_athApi_na_sendri.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अथापि न सेन्द्रि यः पतति १०
 </details>
@@ -356,9 +358,9 @@ title = "२९ पतित-धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/11_tadetena_veditavyam_angahIno.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/11_tadetena_veditavyam_angahIno.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तदेतेन वेदितव्यम् । अङ्गहीनो हि साङ्गं जनयति ११
 </details>
@@ -370,9 +372,10 @@ title = "२९ पतित-धर्मः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-11. (The truth of) that may be learned from this (parallel case); a man deficient in limbs begets a son who possesses the full number of limbs. [^3] 
+11. (The truth of) that may be learned from this (parallel case); a man deficient in limbs begets a son who possesses the full number of limbs. [3] 
 
-[^3]:  'In like manner a man who has lost his rights, (can) beget a son, who possesses the rights (of his caste). For the wife is also a cause (of the birth of the son), and she is guiltless.'--Haradatta.
+
+[3]:  'In like manner a man who has lost his rights, (can) beget a son, who possesses the rights (of his caste). For the wife is also a cause (of the birth of the son), and she is guiltless.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -390,9 +393,9 @@ title = "२९ पतित-धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/12_mithyaitaditi_hArItaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/12_mithyaitaditi_hArItaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 मिथ्यैतदिति हारीतः १२
 </details>
@@ -422,9 +425,9 @@ title = "२९ पतित-धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/13_dadhidhAnIsadharmA_strI_bhavati.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/13_dadhidhAnIsadharmA_strI_bhavati.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 दधिधानीसधर्मा स्त्री भवति १३
 </details>
@@ -436,9 +439,10 @@ title = "२९ पतित-धर्मः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-13. A wife is similar to the vessel which contains the curds (for the sacrifice). [^4] 
+13. A wife is similar to the vessel which contains the curds (for the sacrifice). [4] 
 
-[^4]:  The statements now following are those with which Āpastamba agrees. Those contained in Sūtras 8-11 are merely the pūrvapakṣa.
+
+[4]:  The statements now following are those with which Āpastamba agrees. Those contained in Sūtras 8-11 are merely the pūrvapakṣa.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -456,9 +460,9 @@ title = "२९ पतित-धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/14_yo_hi_dadhidhAnyAmaprayatam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/14_yo_hi_dadhidhAnyAmaprayatam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यो हि दधिधान्यामप्रयतं पय आतच्य मन्थति न तेन धर्मकृत्यं क्रियते । एवमशुचि शुक्लं यन्निवर्तते न तेन सह संप्रयोगो विद्यते १४
 </details>
@@ -484,17 +488,17 @@ title = "२९ पतित-धर्मः"
 **टीका**  
 यो हि पुरुषः दधिधान्यां स्थाल्याम्, अप्रयतं श्वााद्युपहतम् , पय आतञ्च्य तक्राद्यातञ्चनेन संस्कृत्य मन्थति न तेन तदुत्पन्नेन घृतादिना धर्मकृत्यं यागादिकं क्रियते। एवं पतितसम्बन्धेनाऽशुचि शुक्लं स्त्रियां निषितं शोणितेनाकं यन्निवर्तते येन रूपेण निष्पद्यते न तेन सह सम्प्रयोगो विद्यते शिष्टानाम् । अत्र चा'शुचि शुक्ल'मित्येत'दथापि न सेन्द्रिय पतती'त्यस्य दूषणम् । न हि वाचनिकेऽर्थे युक्तय क्रमन्ते । तथा च समानायामप्युत्पत्तौ पुत्र एव पतति न दुहिता । यथाऽऽह वसिष्ठः—  
 
-[^१] 'पतितोत्पन्नः पतितो भवत्यन्यत्र स्त्रियाः । सा हि परगामिनी तामरिक्थामुपेयात्' । इति ॥ १४ ॥  
+[१] 'पतितोत्पन्नः पतितो भवत्यन्यत्र स्त्रियाः । सा हि परगामिनी तामरिक्थामुपेयात्' । इति ॥ १४ ॥  
 
-[^१]: व. ध. ३.
+[१]: व. ध. ३.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/15_abhIchArAnuvyAhArAvashuchikarAvapatanIyau.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/15_abhIchArAnuvyAhArAvashuchikarAvapatanIyau.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अभीचारानुव्याहारावशुचिकरावपतनीयौ १५
 </details>
@@ -512,22 +516,22 @@ title = "२९ पतित-धर्मः"
 <details><summary>हरदत्त-टीका</summary>
 
 **सूत्रम्**  
-अभीचारा[^२]नुव्याहारावशुचिकरावपतनीयौ ॥ १५ ॥  
+अभीचारा[२]नुव्याहारावशुचिकरावपतनीयौ ॥ १५ ॥  
 
 **टीका**  
-अभिचारः एवाऽभीचार । [^३] 'उपसर्गस्य धञी'ति दीर्घः । अभीचारः श्येनादिः । अनुव्याहारः शापः । तौ ब्राह्मणविषयेऽपि क्रियमाणावशुचिः करावेव, न तु पतनीयौ ॥ १५ ॥  
+अभिचारः एवाऽभीचार । [३] 'उपसर्गस्य धञी'ति दीर्घः । अभीचारः श्येनादिः । अनुव्याहारः शापः । तौ ब्राह्मणविषयेऽपि क्रियमाणावशुचिः करावेव, न तु पतनीयौ ॥ १५ ॥  
 
-[^२]: अनुव्यवहार इति. क  
+[२]: अनुव्यवहार इति. क  
 
-[^३]: पा० सू० ६.३ ११२.
+[३]: पा० सू० ६.३ ११२.
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/16_patanIyAviti_hArItaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/16_patanIyAviti_hArItaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पतनीयाविति हारीतः १६
 </details>
@@ -554,9 +558,9 @@ title = "२९ पतित-धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/17_patanIyavRttistvashuchikarANAn_dvAdasha_mAsAndvAdashArdhamAsAndvAdasha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/17_patanIyavRttistvashuchikarANAn_dvAdasha_mAsAndvAdashArdhamAsAndvAdasha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पतनीयवृत्तिस्त्वशुचिकराणां द्वादश मासान्द्वादशार्धमासान्द्वादश द्वादशाहान्द्वादश सप्ताहान्द्वादश त्र्यहान्द्वादशाहं सप्ताहं त्र्यहमेकाहम् १७
 </details>
@@ -583,9 +587,9 @@ title = "२९ पतित-धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/18_ityashuchikaranirveSho_yathA_karmAbhyAsaH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/1/10/29/18_ityashuchikaranirveSho_yathA_karmAbhyAsaH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 इत्यशुचिकरनिर्वेषो यथा कर्माभ्यासः १८
 </details>

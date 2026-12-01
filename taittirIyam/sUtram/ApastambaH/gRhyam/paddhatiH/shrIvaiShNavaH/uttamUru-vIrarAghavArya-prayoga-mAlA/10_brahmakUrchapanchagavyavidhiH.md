@@ -53,12 +53,10 @@ title = "१० ब्रह्मकूर्चपञ्चगव्यवि�
 गोमूत्रे – 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/16_yajnena_yajnamayajanta.md">
-
 +++(सर्वहुद्-)+++यज्ञे᳓न यज्ञ᳓म् **अयजन्त** देवाः᳓ ।  
 ता᳓नि ध᳓र्माणि प्रथमा᳓न्य् **आसन्** ।  
 +++(य एवं विदुः)+++ ते᳓ ह ना᳓कं +++(यज्ञैः)+++ **महिमा᳓नः**+++(=पूजयन्तः)+++ **सचन्त**+++(=प्राप्नुवन्ति, तैत्तिरीये - "सचन्ते" )+++,,  
 य᳓त्र पू᳓र्वे +++(नानापात्रेषु पश्चात्)+++ साध्याः᳓ **स᳓न्ति** देवाः᳓ । १८
-
 </div>  
 
 (इति मन्त्रेण) यज्ञदेवताम् आवाहयामि ।
@@ -66,13 +64,11 @@ title = "१० ब्रह्मकूर्चपञ्चगव्यवि�
 गोमये – 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/01_sahasrashIrShA_puruShaH.md">
-
 +++(बहु-देवता-सङ्ग्रहात्)+++ सह᳓स्र+++(~अनन्त)+++शीर्षा **पु᳓रुषः**।  
 सहस्राक्षः᳓ सह᳓स्रपात् ।  
 स᳓ +++(वक्ष्यमाणां विराजं)+++ भू᳓मिं विश्व᳓तो **वृत्वा᳓** ।  
 **अ᳓त्यतिष्ठद् दशाङ्गुल᳓म्** । १  
 +++(मुख-मूर्ध्नोर् अन्तरं दशाङ्गुलम्, वाचिक+अव्यक्त-कल्पनयोश् चेति केचित्।)+++
-
 </div>  
 
 (इति मन्त्रेण) विष्णुम् आवाहयामि ।
@@ -89,12 +85,10 @@ title = "१० ब्रह्मकूर्चपञ्चगव्यवि�
 क्षीरे – 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/091/20_somo_dhenuM.md">
-
 सो᳓मो धेनुं᳓, सो᳓मो अ᳓र्वन्तम् आशुं᳓  
 सो᳓मो वीरं᳓ कर्मण्यं᳙ **ददाति** ।  
 सादन्यं᳙+++(←सदन)+++ विदथ्यं᳙ सभे᳓यं  
 पितृ-श्र᳓वणं यो᳓ **द᳓दाशद्**+++(=दद्यात्)+++ अस्मै +++(यजमानाय)+++ ॥
-
 </div>
 
 (इति मन्त्रेण) सोमम् आवाहयामि ।
@@ -115,12 +109,10 @@ title = "१० ब्रह्मकूर्चपञ्चगव्यवि�
 घृते – 
 
 <div class="js_include" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/7/15_ashvamedha-yAjyAnuvAkyAH_mRgAram_agner_manve/20_vAyos_savitur.md">
-
 वायो᳓स् सवितु᳓र् विद᳓थानि᳓+++(=वेदनानि)+++ **म᳓न्म᳓हे᳓**  
 या᳓व् आत्मन्व᳓द् **बिभृतो᳓** यौ᳓ च **र᳓क्षतः** ।  
 यौ᳓ वि᳓श्वस्य **परिभू᳓ बभू᳓व᳓तु᳓स्**  
 तौ᳓ नो **मुञ्चतम्** आ᳓गसः ॥
-
 </div>
 
 (इति मन्त्रेण) वायुम् आवाहयामि । 
@@ -128,20 +120,16 @@ title = "१० ब्रह्मकूर्चपञ्चगव्यवि�
 शुद्धोदके – 
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/025/19_imaM_me.md">
-
 इमं᳓ मे वरुण **श्रुधी** +++(=श्रुणु)+++  
 ह᳓वम्+++(=आह्वानम्)+++ अद्या᳓ च **मृळय** +++(=सुखय)+++।  
-त्वा᳓म् अवस्यु᳓र् आ᳓ **चके** +++(=अवदन्)+++॥  
-
+त्वा᳓म् अवस्यु᳓र् आ᳓ **चके** +++(=अवदन्)+++॥
 </div>
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/024/11_tattvA_yAmi.md">
-
 त᳓त् त्वा **यामि** ब्र᳓ह्मणा **व᳓न्दमानस्**  
 त᳓द् **आ᳓ शास्ते** य᳓जमानो हवि᳓र्भिः ।  
 अ᳓हेळमानो +++(=अक्रुध्यन्)+++ वरुणेह᳓ **बोध्य्** उ᳓रुशंस  
 मा᳓ न आ᳓युः **प्र᳓ मोषीः** ॥
-
 </div>
 
 इति मन्त्रेण वरुणं च आवाह्य, आसनादि-नैवेद्यवीटिकासमर्पणान्तैः उपचारैः सम्पूज्य, तद्दक्षिणतः स्वसूत्रोक्तविधानेन अग्निं प्रतिष्ठाप्य (उल्लेखनम्, अवोक्षणं, निरसनम्, अप उपस्पृश्य, भूर्भुवस्सुवरोम् इति अग्निं प्रतिष्ठाप्य, प्राक्तोयम्, अग्निम् इध्वा, प्रज्वाल्य, परिसमूह्य, परिस्तीर्य, दक्षिणानुत्तरान् उत्तरानधरान्, उत्तरेणाग्निं पात्रसादनम्) पात्रसादने दर्व्याज्यपात्रस्थाने सपालाशं कूर्चे पञ्चगव्यसंमेलनपात्रं च निधाय, प्रोक्षणीम्, इतरदर्वीं च सादयित्वा, प्रोक्ष्य, पवित्रान्तर्हिते पञ्चगव्यसमेलनपात्रे पञ्चगव्यसंमेलनं कुर्यात् ॥ 
@@ -172,27 +160,23 @@ title = "१० ब्रह्मकूर्चपञ्चगव्यवि�
 <div class="js_include" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_07_mRttike/05_gandhadvArAn_durAdharShAn.md">
 गन्ध᳓द्वारान् दुराधर्षा᳓न्  
 नित्य᳓-पुष्टाङ् करीषि᳓णीम् ।  
-[[ईश्व᳓रीँ|ईश्वरीँ᳓]] स᳓र्व-भूतानान्  
+ईश्वरीँ᳓ स᳓र्व-भूतानान्  
 त्वा᳓म् **इहो᳓पह्वये** श्रि᳓यम् ॥
 </div>
 
 ### क्षीरम्
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/031/04_A_pyAyasva.md">
-
 **आ᳓ प्यायस्व स᳓मेतु** ते  
 विश्व᳓तः सोम वृ᳓ष्ण्यम् ।  
 **भ᳓वा** वा᳓जस्य **सङ्गथे᳓**+++(=संगमने)+++ ॥
-
 </div>  
 
 ### दधि
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/039/06_dadhikrAvNo_akAriShaM.md">
-
 +++(pegasus-प्रोष्ठपदासु)+++ दधि-क्रा᳓व्णो **अकारिषं**  
 जिष्णो᳓र् अ᳓श्वस्य वाजि᳓नः ।  
 **सुरभि᳓** नो मु᳓खा **करत्**  
 प्र᳓ ण **आ᳓यूँषि तारिषत्** ।
-
 </div>
 
 ### आज्यम्
@@ -211,12 +195,10 @@ title = "१० ब्रह्मकूर्चपञ्चगव्यवि�
 उदीचोऽङ्गरान् निरूह्य, पञ्चगव्यात्मकमाज्यं तेष्वधिश्रित्य, ज्वलता तृणेनावद्योत्य, द्वे दर्भाग्रे प्रच्छिद्य प्रक्षाल्य प्रत्यस्य, त्रिः पर्यग्निकृत्वा, उदगुद्वास्य, अङ्गारानग्नौ प्रत्यूह्य, उदगग्राभ्यां पवित्राभ्यां पुनराहारं पञ्चगव्यं त्रिरुत्पूय, पवित्रग्रन्थिं विस्रस्य, अप उपस्पृश्य, प्रागग्रमग्नौ प्रहरति । येन जुहोति, तदग्नौ प्रतितप्य, दर्भैस्सम्मृज्य, पुनः प्रतितप्य, प्रोक्ष्य, दर्व्यौ निधाय, दर्भान् अद्भिस्संस्पृश्य अग्नौ प्रहरति । 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/189/01_agne_naya.md">
-
 अ᳓ग्ने **न᳓य** सुप᳓था **राये᳓** अस्मा᳓न्  
 वि᳓श्वानि देव वयु᳓नानि+++(=ज्ञानानि)+++ विद्वा᳓न् ।  
 **युयोध्य्**+++(=अपनय)+++ अ᳙स्मज्-जुहुराण᳓म्+++(=कुटिलकारि)+++ ए᳓नो  
 भू᳓यिष्ठान् ते **न᳓म-उक्तिव्ँ विधेम** ॥
-
 </div>
 
 इति परिषिच्य,
@@ -254,12 +236,12 @@ title = "१० ब्रह्मकूर्चपञ्चगव्यवि�
 
 स्वा᳓हा ॥ (अद्भ्य इदं न मम)
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/059/12_tryambakaM_yajAmahe.md">
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/059/12_tryambakaM_yajAmahe.md">
 
-<details open><summary><h2>१२ त्र्यम्बकं यजामहे …{Loading}…</h2></summary>
+<details open><summary><h3>१२ त्र्यम्बकं यजामहे …{Loading}…</h3></summary>
 
 त्रि᳓यम्बकं यजामहे  
-सुग᳓न्धिम् पुष्टि-व᳓र्धनम् +++(&lt;"गतिकारकोपपदात् कृत्")+++।  
+सुग᳓न्धिम् पुष्टि-व᳓र्धनम् +++(<"गतिकारकोपपदात् कृत्")+++।  
 उर्वारुक᳓म् +++(स्थूलफलम्)+++ [इ]व ब᳓न्धनान्  
 मृत्यो᳓र् मुक्षीय, मा᳓ ऽमृ᳓तात्॥
 
@@ -284,9 +266,9 @@ title = "१० ब्रह्मकूर्चपञ्चगव्यवि�
 
 (धेन्वा इदम्) 
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/17_idaM_viShNurvi.md">
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/17_idaM_viShNurvi.md">
 
-<details open><summary><h2>१७ इदं विष्णुर्वि …{Loading}…</h2></summary>
+<details open><summary><h3>१७ इदं विष्णुर्वि …{Loading}…</h3></summary>
 
 इद᳓व्ँ वि᳓ष्णुर् +++(अग्नि-विद्युत्-सूर्यात्मना)+++ **वि᳓ चक्रमे**  
 +++(पृथिव्याम् अन्तरिक्षे दिवि च)+++ त्रेधा᳓ **नि᳓ दधे** पद᳓म् ।  
@@ -301,12 +283,10 @@ title = "१० ब्रह्मकूर्चपञ्चगव्यवि�
 [[50]]
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/5_rudra-homa-mantrAH/10_drApe_andhasas-pate/07_mA_nas.md">
-
 मा᳓ नस् तोके᳓+++(=अपत्यमात्रे)+++ त᳓नये मा᳓ न आ᳓युषि  
 मा᳓ नो गो᳓षु **मा᳓** नो अ᳓श्वेषु **रीरिषः** ।   
 वीरा᳓न् **मा᳓** नो रुद्र **भामितो᳓+++(=क्रुद्धः)+++ वधीर्**  
 **हवि᳓ष्मन्तो न᳓मसा विधेम** ते ।
-
 </div>
 
 (मन्त्रोक्तदेवताभ्य (रुद्राय) इदम्) 
@@ -314,12 +294,10 @@ title = "१० ब्रह्मकूर्चपञ्चगव्यवि�
 अप उपस्पृश्य,
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/121/10_prajApate_na.md">
-
 प्र᳓जापते न᳓ त्व᳓द् +++(विश्वा जातानि→)+++ एता᳓न्य् अन्यो᳓  
 वि᳓श्वा जाता᳓नि **प᳓रि** ता᳓ **बभूव** ।  
 य᳓त्-कामास् ते जुहुम᳓स् त᳓न् नो **अस्तु**  
 वयँ᳓ **स्याम** प᳓तयो रयीणा᳓म्॥
-
 </div>
 
 <div class="js_include" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/vishvAsa-prastutiH/03/35_tat_saviturvareNyam.md">
@@ -996,45 +974,36 @@ title = "१० ब्रह्मकूर्चपञ्चगव्यवि�
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11/35_anAjnAtay.NyadAjnAtam_yajnasya.md">
-
 अ᳓नाज्ञातय्ँ य᳓द् आ᳓ज्ञातम् ।  
 यज्ञ᳓स्य **क्रिय᳓ते** मि᳓थु ।  
 अ᳓ग्ने त᳓दस्य **कल्पय** ।  
 त्वँ᳓ हि᳓ **वे᳓त्थ** यथातथ᳓म् ।
-
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11/38_puruShasammito_yajnaH.md">
-
 पु᳓रुषसम्मितो यज्ञः᳓ ।  
 यज्ञᳶ᳓ पु᳓रुषसम्मितः ।  
 अ᳓ग्ने त᳓दस्य **कल्पय** ।  
 त्वँ᳓ हि᳓ **वे᳓त्थ** यथातथ᳓म् ।
-
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/11/41_yatpAkatrA_manasA.md">
-
 य᳓त्पाकत्रा᳓ म᳓नसा दीन᳓दक्षा न᳓ ।  
 यज्ञ᳓स्य मन्व᳓ते म᳓र्तासः ।  
 अग्नि᳓ष्ट᳓द्धो᳓ता क्रतु-वि᳓द् **विजान᳓न्** ।  
 य᳓जिष्ठो देवाँ᳓ ऋतुशो᳓ **यजाति** ॥115॥
-
 </div>
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/001/04_tvaM_no.md">
-
 त्व᳓न् नो अग्ने व᳓रुणस्य विद्वा᳓न्  
 देव᳓स्य हे᳓डो᳓+++(=क्रोधो )+++ ऽव यासिसीष्ठाः+++(=यक्षीष्ठाः)+++ ।  
 य᳓जिष्ठो +++(हविर्)+++व᳓ह्नितमश् शो᳓शुचानो+++(=देदीप्यमानः)+++  
 वि᳓श्वा द्वे᳓षाँसि प्र᳓ मुमुग्ध्य् अस्म᳓त् ।
 
 +++(अग्नीवरुणाभ्याम् इदं न मम)+++
-
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/001/05_sa_tvaM.md">
-
 स᳓ त्व᳓न् नो अग्ने ऽवमो᳓+++(=मूलभूतो)+++ **भव**+ऊती᳓+++(त्या)+++  
 +++(“अग्निरवमो देवतानां विष्णुः परमः” इति ब्राह्मणम्)+++  
 ने᳓दिष्ठो+++(=अन्तिकतमो)+++ अस्या᳓ उष᳓सो व्यु᳙ष्टौ+++(=व्युष्टायाम्)+++ ।  
@@ -1042,7 +1011,6 @@ title = "१० ब्रह्मकूर्चपञ्चगव्यवि�
 **वीहि᳓**+++(=खाद)+++ मृडीकँ᳓+++(=सुखयितारं [हविः])+++ सुह᳓वो न **एधि** ।
 
 +++(अग्नीवरुणाभ्याम् इदं न मम)+++
-
 </div>
 
 [[55]]
@@ -1071,7 +1039,6 @@ title = "१० ब्रह्मकूर्चपञ्चगव्यवि�
 प्राणायामम् । परिषेचनम् । 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/12_adite-nvama.NsthAH_anumate-nvama.NsthAH.md">
-
 अ᳓दिते᳓ऽन्वमँस्थाः। +++(इति दक्षिणतः, प्राचीनम्)+++ 
 
 अ᳓नुमते᳓ऽन्वमँस्थाः।  +++(इति पश्चिमाद् उदीचीनम्)+++
@@ -1079,16 +1046,13 @@ title = "१० ब्रह्मकूर्चपञ्चगव्यवि�
 स᳓रस्वते᳓ ऽन्वमँस्थाः।  +++(इति उत्तरतः प्राचीनम्)+++
 
 दे᳓व सवितः प्रा᳓सावीः।  +++(इति प्रागारम्भं प्रदक्षिणं)+++
-
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/189/01_agne_naya.md">
-
 अ᳓ग्ने **न᳓य** सुप᳓था **राये᳓** अस्मा᳓न्  
 वि᳓श्वानि देव वयु᳓नानि+++(=ज्ञानानि)+++ विद्वा᳓न् ।  
 **युयोध्य्**+++(=अपनय)+++ अ᳙स्मज्-जुहुराण᳓म्+++(=कुटिलकारि)+++ ए᳓नो  
 भू᳓यिष्ठान् ते **न᳓म-उक्तिव्ँ विधेम** ॥
-
 </div>
 
 इति अग्न्युपस्थानम्

@@ -2,9 +2,9 @@
 title = "२९ साक्ष्यम्, धर्मः"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/01_prayojayitA_mantA_karteti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/01_prayojayitA_mantA_karteti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 प्रयोजयिता मन्ता कर्तेति स्वर्गनरकफलेषु कर्मसु भागिनः १
 </details>
@@ -25,9 +25,9 @@ title = "२९ साक्ष्यम्, धर्मः"
 प्रयोजयिता मन्ता कर्तेति स्वर्गनरकफलेषु कर्मसु भागिनः ॥१॥  
 
 **प्रस्तावः**  
-ननु[^१] शास्त्रफलं प्रयोक्तरि, तत्कथमन्यकृतमेनोऽन्यं स्पृशतीति, बहुविधत्वात् कर्तृभेदस्येत्याह—  
+ननु[१] शास्त्रफलं प्रयोक्तरि, तत्कथमन्यकृतमेनोऽन्यं स्पृशतीति, बहुविधत्वात् कर्तृभेदस्येत्याह—  
 
-[^१]: पूर्वमीमांसासूत्रस्या (जै० सू० ३. ७.१८.)नुवादोऽयम् ।
+[१]: पूर्वमीमांसासूत्रस्या (जै० सू० ३. ७.१८.)नुवादोऽयम् ।
 
 **टीका**  
 धर्ममधर्मं वा प्रकुर्वाणं यः प्रयुंक्ते-इदमित्थं कुर्विति, स प्रयोजयिता । स चाऽनेकप्रकारः-आज्ञापकोऽभ्यर्थयिता अनुग्राहक इति । भृत्यादेर्निकृष्टस्य प्रवर्तना आज्ञा । गुर्वादेराराध्यस्य प्रवर्तनाऽभ्यर्थना । अनुग्रहो द्विविधा-उपदेशस्तत्सधर्माचरणं चेति । तत्र य इत्थमर्थमुपदिशति त्वं शत्रुमित्थं व्यापादय, धर्मार्जनेऽयं तेऽभ्युपाय इति स उपदेष्टा । यः पुनः केनचिज्जिघांसितं पलायमानं वा निरुणद्धि निरुद्धश्च हन्यते स निरोद्धाऽनुग्राहकः । मन्ता अनुमन्ता यस्याऽनुमतिमन्तरेणार्थो न निवर्तते स राजादिको धर्माधर्मयोरनुमन्ता । कर्ता साक्षाक्रियाया निर्वर्तकः । एते त्रयोऽपि स्वर्गफलेषु नरकफलेषु च कर्मसु धर्मेष्वधर्मेषु च भागिनः फलस्यांशभागिनः अंशभाजः । सर्वेषां च यथाकथंचित् कर्तृत्वम् ॥ १॥
@@ -36,9 +36,9 @@ title = "२९ साक्ष्यम्, धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/02_yo_bhUya_Arabhate.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/02_yo_bhUya_Arabhate.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यो भूय आरभते तस्मिन्फलविशेषः २
 </details>
@@ -65,9 +65,9 @@ title = "२९ साक्ष्यम्, धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/03_kuTumbinau_dhanasyeshate.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/03_kuTumbinau_dhanasyeshate.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 कुटुम्बिनौ धनस्येशते ३
 </details>
@@ -79,9 +79,10 @@ title = "२९ साक्ष्यम्, धर्मः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-3. Both the wife and the husband have power over (their) common property. [^1] 
+3. Both the wife and the husband have power over (their) common property. [1] 
 
-[^1]:  29. 'Though this is so, still the wife cannot spend (money) without the permission of her husband, but the husband can do (so without the consent of his wife). That may be known by Sūtra II, 6, 14, 11, "They do not declare it to be a theft if the wife spends money for a good reason during the absence of her husband."'--Haradatta.
+
+[1]:  29. 'Though this is so, still the wife cannot spend (money) without the permission of her husband, but the husband can do (so without the consent of his wife). That may be known by Sūtra II, 6, 14, 11, "They do not declare it to be a theft if the wife spends money for a good reason during the absence of her husband."'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -99,9 +100,9 @@ title = "२९ साक्ष्यम्, धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/04_tayoranumate-nye-pi_taddhiteShu_varteran.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/04_tayoranumate-nye-pi_taddhiteShu_varteran.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तयोरनुमतेऽन्येऽपि तद्धितेषु वर्तेरन् ४
 </details>
@@ -113,9 +114,10 @@ title = "२९ साक्ष्यम्, धर्मः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-4. By their permission, others also may act for their good (in this and the next world, even by spending money). [^2] 
+4. By their permission, others also may act for their good (in this and the next world, even by spending money). [2] 
 
-[^2]:  'Others, i.e. the sons and the rest.'--Haradatta.
+
+[2]:  'Others, i.e. the sons and the rest.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -130,9 +132,9 @@ title = "२९ साक्ष्यम्, धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/05_vivAde_vidyAbhijanasampannA_vRddhA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/05_vivAde_vidyAbhijanasampannA_vRddhA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 विवादे विद्याभिजनसंपन्ना वृद्धा मेधाविनो धर्मेष्वविनिपातिनः ५
 </details>
@@ -144,9 +146,10 @@ title = "२९ साक्ष्यम्, धर्मः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-5. Men of learning and pure descent, who are aged, clever in reasoning, and careful in fulfilling the duties (of their caste and order, shall be the judges) in lawsuits. [^3] 
+5. Men of learning and pure descent, who are aged, clever in reasoning, and careful in fulfilling the duties (of their caste and order, shall be the judges) in lawsuits. [3] 
 
-[^3]:  Yājñ. II, 2.
+
+[3]:  Yājñ. II, 2.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -161,9 +164,9 @@ title = "२९ साक्ष्यम्, धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/06_sandehe_lingato_daiveneti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/06_sandehe_lingato_daiveneti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 संदेहे लिङ्गतो +++(=अनुमानेन)+++ दैवेनेति विचित्य ६
 </details>
@@ -175,9 +178,10 @@ title = "२९ साक्ष्यम्, धर्मः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-6. In doubtful cases (they shall give their decision) after having ascertained (the truth) by inference, ordeals, and the like (means). [^4] 
+6. In doubtful cases (they shall give their decision) after having ascertained (the truth) by inference, ordeals, and the like (means). [4] 
 
-[^4]:  'And the like, i.e. by cross-examination, &c.'--Haradatta.
+
+[4]:  'And the like, i.e. by cross-examination, &c.'--Haradatta.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -192,9 +196,9 @@ title = "२९ साक्ष्यम्, धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/07_puNyAhe_prAtaragnAviddhe.apAmante.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/07_puNyAhe_prAtaragnAviddhe.apAmante.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पुण्याहे प्रातरग्नाविद्धे ऽपामन्ते राजवत्य् उभयतः +++(उभयपक्षाभ्याम्)+++ समाख्याप्य सर्वानुमते मुख्यः सत्यं प्रश्नं ब्रूयात् ७
 </details>
@@ -206,9 +210,10 @@ title = "२९ साक्ष्यम्, धर्मः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-7. A person who is possessed of good qualities (may be called as a witness, and) shall answer the questions put to him according to the truth on an auspicious day, in the morning, before a kindled fire, standing near (a jar full of) water, in the presence of the king, and with the consent of all (of both parties and of the assessors), after having been exhorted (by the judge) to be fair to both sides. [^5] 
+7. A person who is possessed of good qualities (may be called as a witness, and) shall answer the questions put to him according to the truth on an auspicious day, in the morning, before a kindled fire, standing near (a jar full of) water, in the presence of the king, and with the consent of all (of both parties and of the assessors), after having been exhorted (by the judge) to be fair to both sides. [5] 
 
-[^5]:  Manu VIII, 87 seq.; Yājñ. II, 68-75.
+
+[5]:  Manu VIII, 87 seq.; Yājñ. II, 68-75.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -222,9 +227,9 @@ title = "२९ साक्ष्यम्, धर्मः"
 **टीका**  
 पुण्याहो देवनक्षत्रम् , प्रातर्मध्याह्नादिषु अग्नाविद्धे अग्निमिध्वा तत्समीपे अपामन्ते उदकमुपनिधाय तत्समीपे राजवति राजाधिष्ठिते सदसि । राजग्रहणं प्राड्विवाकादेरुपलक्षणम् । उभयत उभयोरर्थिप्रत्यर्थिनोस्समाख्याप्य किमहं युवयोः प्रमाणभूतः साक्षीत्यात्मानं ख्यापयित्वा । यदि वा उभयतः उभयोरपि पक्षयोस्सत्यवचने च असत्यवचने च साक्षिणो यद्भावि फलं तत्—  
 सत्यं ब्रूह्यनृतं त्यक्त्वा सत्येन स्वर्गमेष्यसि ।  
-[^१]अनृतेन महाघोरं नरकं प्रतिपस्यसे ॥  
+[१]अनृतेन महाघोरं नरकं प्रतिपस्यसे ॥  
 
-[^१]: उक्त्वाऽनृतं. इति. च. पु.  
+[१]: उक्त्वाऽनृतं. इति. च. पु.  
 
 इत्यादिना प्रकारेण समाख्याप्य प्राड्विवाकादिभिः पृष्ट इति शेषः । सर्वानुमते अर्थिप्रत्यर्थिनोस्सभ्यानां चाऽनुमतौ सत्यां सभ्यो मुख्यः साक्षिगुणैरुपेतो दोषैश्च वर्जितस्साक्षी प्रश्नं पृष्टमर्थ सत्यं यथाऽऽत्मना ज्ञातं तथा ब्रूयात् ॥ ७ ॥
 </details>
@@ -232,9 +237,9 @@ title = "२९ साक्ष्यम्, धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/08_anRte_rAjA_daNDam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/08_anRte_rAjA_daNDam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अनृते राजा दण्डं प्रणयेत् ८
 </details>
@@ -246,9 +251,10 @@ title = "२९ साक्ष्यम्, धर्मः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-8. If (he is found out speaking) an untruth, the king shall punish him. [^6] 
+8. If (he is found out speaking) an untruth, the king shall punish him. [6] 
 
-[^6]:  Manu VIII, 119 seq.
+
+[6]:  Manu VIII, 119 seq.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -257,27 +263,27 @@ title = "२९ साक्ष्यम्, धर्मः"
 अनृते राजा दण्डं प्रणयेत् ॥ ८॥  
 
 **टीका**  
-साक्षिणाऽनृतमुक्तमिति प्रतिपन्ने राजा[^१] दण्डं प्रणयेत् ।  
+साक्षिणाऽनृतमुक्तमिति प्रतिपन्ने राजा[१] दण्डं प्रणयेत् ।  
 
 अत्र मनुः—  
-"[^२]यस्य दृश्येत् सप्ताहा[^३]दुक्तसाक्ष्यस्य साक्षिणः ।  
-रोगोऽग्निर्ज्ञातिमरणं [^४]दाप्यो दण्ड च तत्समम् ॥” इति ॥ ८॥  
+"[२]यस्य दृश्येत् सप्ताहा[३]दुक्तसाक्ष्यस्य साक्षिणः ।  
+रोगोऽग्निर्ज्ञातिमरणं [४]दाप्यो दण्ड च तत्समम् ॥” इति ॥ ८॥  
 
-[^१]: तं दण्डयेत् इति क. पु.  
+[१]: तं दण्डयेत् इति क. पु.  
 
-[^२]: म०स्मृ० ८. १०८,  
+[२]: म०स्मृ० ८. १०८,  
 
-[^३]: उक्तवाक्यस्य इति च पु.  
+[३]: उक्तवाक्यस्य इति च पु.  
 
-[^४]: ऋणं दाप्यो दम च सः इति च.पु. मुद्रितपुस्तकेषु च।
+[४]: ऋणं दाप्यो दम च सः इति च.पु. मुद्रितपुस्तकेषु च।
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/09_narakashchAtrAdhikaH_sAmparAye.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/09_narakashchAtrAdhikaH_sAmparAye.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 नरकश्चात्राधिकः सांपराये ९
 </details>
@@ -289,9 +295,10 @@ title = "२९ साक्ष्यम्, धर्मः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-9. Besides, in that case, after death, hell (will be his punishment). [^7] 
+9. Besides, in that case, after death, hell (will be his punishment). [7] 
 
-[^7]:  Manu VIII, 89 seq.
+
+[7]:  Manu VIII, 89 seq.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -304,19 +311,19 @@ title = "२९ साक्ष्यम्, धर्मः"
 
 **टीका**  
 साम्परायः परलोकः, तत्र नरकश्च भवति, न तु,  
-[^५] राजभिर्धृतदण्डास्तु कृत्वा पापानि मानवाः ।  
+[५] राजभिर्धृतदण्डास्तु कृत्वा पापानि मानवाः ।  
 निर्मलास्स्वर्गमायान्ति सन्तस्सुकृतिनो यथा ॥  
 इत्यस्यायं विषय इति ॥९॥  
 
-[^५]: म० स्मृ० ८. ३१८,
+[५]: म० स्मृ० ८. ३१८,
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/10_satye_svargaH_sarvabhUtaprashaMsA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/10_satye_svargaH_sarvabhUtaprashaMsA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सत्ये स्वर्गः सर्वभूतप्रशंसा च १०
 </details>
@@ -328,9 +335,10 @@ title = "२९ साक्ष्यम्, धर्मः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-10. If he speaks the truth, (his reward will be) heaven and the approbation of all created beings. [^8] 
+10. If he speaks the truth, (his reward will be) heaven and the approbation of all created beings. [8] 
 
-[^8]:  Manu VIII, 81 seq.
+
+[8]:  Manu VIII, 81 seq.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -345,9 +353,9 @@ title = "२९ साक्ष्यम्, धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/11_sA_niShThA_yA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/11_sA_niShThA_yA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 सा निष्ठा या विद्या स्त्रीषु शूद्रेषु च ११
 </details>
@@ -359,9 +367,10 @@ title = "२९ साक्ष्यम्, धर्मः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-11. The knowledge which Śūdras and women possess is the completion (of all study). [^9] 
+11. The knowledge which Śūdras and women possess is the completion (of all study). [9] 
 
-[^9]:  Manu II, 223. The meaning of the Sūtra is, that men ought not to study solely or at first such Śāstras as women or Śūdras also learn, but that at first they must study the Veda. See Manu II, 168. The knowledge which women and Śūdras possess is dancing, music, and other branches of the Arthaśāstra.
+
+[9]:  Manu II, 223. The meaning of the Sūtra is, that men ought not to study solely or at first such Śāstras as women or Śūdras also learn, but that at first they must study the Veda. See Manu II, 168. The knowledge which women and Śūdras possess is dancing, music, and other branches of the Arthaśāstra.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -376,9 +385,9 @@ title = "२९ साक्ष्यम्, धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/12_AtharvaNasya_vedasya_sheSha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/12_AtharvaNasya_vedasya_sheSha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आथर्वणस्य वेदस्य शेष इत्युपदिशन्ति १२
 </details>
@@ -405,9 +414,9 @@ title = "२९ साक्ष्यम्, धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/13_kRchChrA_dharmasamAptiH_samAmnAtena.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/13_kRchChrA_dharmasamAptiH_samAmnAtena.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 कृच्छ्रा धर्मसमाप्तिः समाम्नातेन । लक्षणकर्मणात्तु समाप्यते १३
 </details>
@@ -434,9 +443,9 @@ title = "२९ साक्ष्यम्, धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/14_tatra_laxaNam_sarvajanapadeShvekAntasamAhitamAryANAM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/14_tatra_laxaNam_sarvajanapadeShvekAntasamAhitamAryANAM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तत्र लक्षणम् । सर्वजनपदेष्वेकान्तसमाहितमार्याणां वृत्तं सम्यग्विनीतानां वृद्धानामात्मवतामलोलुपानामदाम्भिकानां वृत्तसादृश्यं भजेत । एवमुभौ लोकावभिजयति १४
 </details>
@@ -448,9 +457,10 @@ title = "२९ साक्ष्यम्, धर्मः"
 <details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Bühler</summary>
 
-14. The indications for these (doubtful cases are), 'He shall regulate his course of action according to the conduct which is unanimously recognised in all countries by men of the three twice-born castes, who have been properly obedient (to their teachers), who are aged, of subdued senses, neither given to avarice, nor hypocrites. Acting thus he will gain both worlds.' [^10] 
+14. The indications for these (doubtful cases are), 'He shall regulate his course of action according to the conduct which is unanimously recognised in all countries by men of the three twice-born castes, who have been properly obedient (to their teachers), who are aged, of subdued senses, neither given to avarice, nor hypocrites. Acting thus he will gain both worlds.' [10] 
 
-[^10]:  See above, I, 7, 20, 8 and 9.
+
+[10]:  See above, I, 7, 20, 8 and 9.
 </details>
 
 <details><summary>हरदत्त-टीका</summary>
@@ -469,9 +479,9 @@ title = "२९ साक्ष्यम्, धर्मः"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/15_strIbhyaH_sarvavarNebhyashcha_dharmasheShAnpratIyAdityeka.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/11/29/15_strIbhyaH_sarvavarNebhyashcha_dharmasheShAnpratIyAdityeka.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 स्त्रीभ्यः सर्ववर्णेभ्यश्च धर्मशेषान्प्रतीयादित्येक इत्येके १५
 </details>

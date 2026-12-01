@@ -2,9 +2,9 @@
 title = "१७ श्राद्धम्"
 +++
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/01_khaDgopastaraNe_khaDgamAMsenAnantya~N_kAlam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/01_khaDgopastaraNe_khaDgamAMsenAnantya~N_kAlam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 खड्गोपस्तरणे खड्ग-मांसेनानन्त्यं कालम् +++(पितृप्रीतिः)+++ १
 </details>
@@ -17,6 +17,7 @@ title = "१७ श्राद्धम्"
 <details><summary>Bühler</summary>
 
 1. (If) rhinoceros' meat (is given to Brāhmaṇas seated) on (seats covered with) the skin of a rhinoceros, (the Manes are satisfied) for a very long time. [1] 
+
 
 [1]:  17. Manu III, 272; Yājñ. I, 259.
 </details>
@@ -33,9 +34,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/02_tathA_shatabalermatsyasya_mAMsena.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/02_tathA_shatabalermatsyasya_mAMsena.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तथा शत-बलेर्+++(=बहु-शल्यस्य रोहितस्य)+++ मत्स्यस्य मांसेन २
 </details>
@@ -48,6 +49,7 @@ title = "१७ श्राद्धम्"
 <details><summary>Bühler</summary>
 
 2. (The same effect is obtained) by (offering the) flesh (of the fish called) Śatabali, [2] 
+
 
 [2]:  Manu V, 16, where Rohita is explained by Śatabali.
 </details>
@@ -64,9 +66,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/03_vArdhrANasasya_cha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/03_vArdhrANasasya_cha.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 वार्ध्राणसस्य +++(क्रौञ्चनिभस्य)+++ च ३
 </details>
@@ -93,9 +95,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/04_prayataH_prasannamanAH_sRShTo.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/04_prayataH_prasannamanAH_sRShTo.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 प्रयतः प्रसन्न-मनाः सृष्टो+++(=उत्साहवान्)+++ भोजयेद्  
 ब्राह्मणान् ब्रह्म-विदो योनि-गोत्र-मन्त्रान्तेवास्य्-असंबन्धान् ४
@@ -109,6 +111,7 @@ title = "१७ श्राद्धम्"
 <details><summary>Bühler</summary>
 
 4. Pure, with composed mind and full of ardour, he shall feed Brāhmaṇas who know the Vedas, and who are not connected with him by marriage, blood relationship, by the relationship of sacrificial priest and sacrificer, or by the relationship of (teacher and) pupil. [3] 
+
 
 [3]:  Manu III, 128-138, and 149, 188; Yājñ. I, 225.
 </details>
@@ -129,9 +132,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/05_guNahAnyAn_tu_pareShAM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/05_guNahAnyAn_tu_pareShAM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 गुणहान्यां तु  
 परेषां समुदेतः सोदर्योऽपि भोजयितव्यः ५
@@ -159,9 +162,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/06_etenAntevAsino_vyAkhyAtAH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/06_etenAntevAsino_vyAkhyAtAH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 एतेनान्तेवासिनो व्याख्याताः +++(अन्यालाभे भोजनीया इति)+++ ६
 </details>
@@ -190,6 +193,7 @@ title = "१७ श्राद्धम्"
 
 [३]: म०स्मृ० ३. १४७.  
 
+
 [१]मातामहं मातुलं च  
 स्वस्रीयं श्वशुरं गुरुम् ।  
 दौहित्रं[२] विट्पतिं बन्धुम्  
@@ -205,9 +209,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/07_athApyudAharanti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/07_athApyudAharanti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अथाप्य् उदाहरन्ति … ७
 </details>
@@ -234,9 +238,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/08_sambhojanI_nAma_pishAchabhixA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/08_sambhojanI_nAma_pishAchabhixA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 संभोजनी +++(=परस्पर-धर्म-भोजनम्)+++ नाम पिशाच-भिक्षा  
 नैषा पितॄन् गच्छति नोत देवान् ।  
@@ -252,6 +256,7 @@ title = "१७ श्राद्धम्"
 <details><summary>Bühler</summary>
 
 8. The food eaten (at a sacrifice) by persons related to the giver is, indeed, a gift offered to the goblins. It reaches neither the Manes nor the [4]  gods. Losing its power (to procure heaven), it errs about in this world as a cow that has lost its calf runs into a strange stable.
+
 
 [4]:  See Manu III, 141, where this Tṛṣṭubh has been turned into an Anuṣṭubh.
 </details>
@@ -271,9 +276,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/09_ihaiva_sambhunjatI_daxiNA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/09_ihaiva_sambhunjatI_daxiNA.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 "इहैव संभुञ्जती दक्षिणा कुलात् कुलं विनश्यती"ति ९
 </details>
@@ -303,9 +308,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/10_tulyaguNeShu_vayovRddhaH_shreyAn.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/10_tulyaguNeShu_vayovRddhaH_shreyAn.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तुल्य-गुणेषु वयो-वृद्धः श्रेयान्,  
 द्रव्य-कृशश् चेप्सन् १०
@@ -338,9 +343,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/11_pUrvedyurnivedanam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/11_pUrvedyurnivedanam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 पूर्वेद्युर् निवेदनम् ११
 </details>
@@ -353,6 +358,7 @@ title = "१७ श्राद्धम्"
 <details><summary>Bühler</summary>
 
 11. On the day before (the ceremony) the (first) invitation (must be issued). [5] 
+
 
 [5]:  Manu III, 187; Yājñ. I, 225. According to Haradatta the formula of invitation is, Śvaḥ śrāddham bhavitā, tatrāhavanīyārthe bhavadbhiḥ prasāde kartavya iti, 'to-morrow a Śrāddha will take place. Do me the favour to take at that the place of the Āhavanīya-fire.'
 </details>
@@ -369,9 +375,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/12_aparedyurdvitIyam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/12_aparedyurdvitIyam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अपरेद्युर् द्वितीयम् १२
 </details>
@@ -384,6 +390,7 @@ title = "१७ श्राद्धम्"
 <details><summary>Bühler</summary>
 
 12. On the following day the second invitation takes place. [6] 
+
 
 [6]:  The formula is, Adya śrāddham, 'to-day the Śrāddha takes place.'
 </details>
@@ -400,9 +407,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/13_tRtIyamAmantraNam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/13_tRtIyamAmantraNam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 तृतीयम् आमन्त्रणम् +++(= अगारं प्रत्यानयनम्)+++ १३
 </details>
@@ -415,6 +422,7 @@ title = "१७ श्राद्धम्"
 <details><summary>Bühler</summary>
 
 13. (On the same day also takes place) the third invitation (which consists in the call to dinner). [7] 
+
 
 [7]:  The call to dinner is, Siddham āgamyatim, 'the food is ready; come.'
 </details>
@@ -431,9 +439,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/14_triHprAyameke_shrAddhamupadishanti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/14_triHprAyameke_shrAddhamupadishanti.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 त्रिःप्रायम् एके श्राद्धम् उपदिशन्ति … १४
 </details>
@@ -460,9 +468,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/15_yathA_prathamamevan_dvitIyan.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/15_yathA_prathamamevan_dvitIyan.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 यथा प्रथमम्, एवं द्वितीयं, तृतीयं च १५
 </details>
@@ -489,9 +497,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/16_sarveShu_vRtteShu_sarvataH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/16_sarveShu_vRtteShu_sarvataH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 +++(उक्तेषु त्रिषु)+++ सर्वेषु वृत्तेषु,  
 सर्वतः समवदाय  
@@ -507,6 +515,7 @@ title = "१७ श्राद्धम्"
 
 16. When all (the three oblations) have been [8]  offered, he shall take a portion of the food of all (three), and shall eat a small mouthful of the remainder in the manner described (in the Gṛhya-sūtra).
 
+
 [8]:  Āpastamba Gṛhya-sūtra VIII, 2 1, 9. 'He shall eat it pronouncing the Mantra, "Prāṇe niviṣṭosmṛtaṃ juhomi."' Taitt. Ār. X, 34, 1.
 </details>
 
@@ -518,6 +527,7 @@ title = "१७ श्राद्धम्"
 **टीका**  
 सर्वेषु श्राद्धेषु त्रिष्वपि वृत्तेषु समाप्तेषु सर्वतस्त्रयाणां श्राद्धानां य ओदनशेषस्ततस्समवदाय ग्रासवरार्ध्यं प्राश्नीयात् यथोकं गृह्ये[१] 'उत्तरेण यजुषा शेषस्य ग्रासवरार्ध्यं प्राश्नीया'दिति। तत्र प्रयोगः[२]पूर्वेद्युर्निवेदनम् । तद्वत् परेद्युः प्रातर्भोजनकाले आमन्त्रणं-सिद्धमागम्यतामिति । ततो होमादिपिण्डनिधानान्तमेकैकमपवृज्य ततः सर्वतस्समवदाय ग्रासावरार्ध्यस्य[३] प्राणे निविष्टे'ति प्राशनमिति ॥ १६॥  
 
+
 [१]: आप० गृ० २१. ९.  
 
 [२]: पूर्वेद्युर्नवावरेभ्यो निवेदनं, इति च. पु. ।  
@@ -528,9 +538,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/17_udIchyavRttistvAsanagatAnAM_hasteShUdapAtrAnayanam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/17_udIchyavRttistvAsanagatAnAM_hasteShUdapAtrAnayanam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 उदीच्य-वृत्तिस् त्व् - 
 आसन-गतानां हस्तेषूदपात्रानयनम् +++("अर्घ्यम्" इति)+++ १७
@@ -544,6 +554,7 @@ title = "१७ श्राद्धम्"
 <details><summary>Bühler</summary>
 
 17. But the custom of the Northerners is to pour into the hands of the Brāhmaṇas, when they are seated on their seats, (water which has been taken from the water-vessel.) [9] 
+
 
 [9]:  The North of India begins to the north of the river Sarāvati. The rule alluded to is given by Yājñ. I. 226, 229, Manu III, 2 10.
 </details>
@@ -566,9 +577,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/18_uddhriyatAmagnau_cha_kriyatAmityAmantrayate.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/18_uddhriyatAmagnau_cha_kriyatAmityAmantrayate.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 "उद्ध्रियताम् अग्नौ च क्रियताम्"  
 इत्य् आमन्त्रयते १८
@@ -582,6 +593,7 @@ title = "१७ श्राद्धम्"
 <details><summary>Bühler</summary>
 
 18. (At the time of the burnt-offering which is offered at the beginning of the dinner) he addresses the Brāhmaṇas with this Mantra: 'Let it be taken out, and let it be offered in the fire.' [10] 
+
 
 [10]:  Yājñ. I, 235. 20. Manu III. 239.
 </details>
@@ -600,9 +612,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/19_kAmamuddhriyatA~N_kAmamagnau_kriyatAmityattisRShTa.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/19_kAmamuddhriyatA~N_kAmamagnau_kriyatAmityattisRShTa.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 > कामम् उद्ध्रियतां,  
 कामम् अग्नौ क्रियताम्  
@@ -633,9 +645,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/20_shvabhirapapAtraishcha_shrAddhasya_darshanam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/20_shvabhirapapAtraishcha_shrAddhasya_darshanam.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 श्वभिर् अपपात्रैश् च  
 श्राद्धस्य दर्शनं परिचक्षते २०
@@ -668,9 +680,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/21_shvitraH_shipiviShTaH_paratalpagAmyAyudhIyaputraH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/21_shvitraH_shipiviShTaH_paratalpagAmyAyudhIyaputraH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 श्वित्रः +++(=श्वेतकुष्टः)+++ शिपि-विष्टः+++(=खल्वाटः)+++ परतल्प-गाम्य् आयुधीय-पुत्रः, शूद्रोत्पन्नो ब्राह्मण्याम्  
 
@@ -686,6 +698,7 @@ title = "१७ श्राद्धम्"
 <details><summary>Bühler</summary>
 
 21. The following persons defile the company if they are invited to a funeral-sacrifice, viz. a leper, a bald man, the violator of another man's bed, the son of a Brāhmaṇa who follows the profession of a Kṣatriya, and the son of (a Brāhmaṇa who by marrying first a Śūdra wife had himself become) a Śūdra, born from a Brāhmaṇa woman. [11] 
+
 
 [11]:  Manu III, 152-166, and particularly 153 and 154 Yājñ. I. 222-224. Haradatta's explanation of the word 'Śūdra' by 'a Brāhmaṇa who has become a Śūdra' is probably not because the son of a real Śūdra and of a Brāhmaṇa female is a Kaṇḍāla, and has been disposed of by the preceding Sūtra.
 </details>
@@ -706,6 +719,7 @@ title = "१७ श्राद्धम्"
 
 [५]: या० स्मृ० १. ५७. ।  
 
+
 [१]एते श्वित्र्यादयः श्राद्धे भुञ्जानाः पङ्क्तिं दूषयन्ति । अतस्ते न भोज्या इति ॥ २१ ॥  
 
 [१]:
@@ -716,9 +730,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/22_trimadhustrisuparNastriNAchiketashchaturmedhaH_panchAgnirjyeShThasAmago_vedAdhyAyyanUchAnaputraH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/22_trimadhustrisuparNastriNAchiketashchaturmedhaH_panchAgnirjyeShThasAmago_vedAdhyAyyanUchAnaputraH.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 त्रिमधुस् त्रिसुपर्णस् त्रिणाचिकेतश् चतुर्मेधः पञ्चाग्निर् ज्येष्ठसामिको वेदाध्याय्य् अनूचानपुत्रः श्रोत्रिय इत्येते  
 श्राद्धे भुञ्जानाः पङ्क्ति-पावना भवन्ति  २२
@@ -732,6 +746,7 @@ title = "१७ श्राद्धम्"
 <details><summary>Bühler</summary>
 
 22. The following persons sanctify the company if they eat at a funeral-sacrifice, viz. one who has studied the three verses of the Veda containing the word 'Madhu,' each three times; one who has studied the part of the Veda containing the word 'Suparṇa' three times; a Triṇāciketa; one who has studied the Mantras required for the four sacrifices (called Aśvamedha, Puruṣamedha, Sarvamedha, and Pitṛmedha); one who keeps five fires; one who knows the Sāman called Jyeṣṭha; one who fulfils the duty of daily study; the son of one who has studied and is able to teach the whole Veda with its Aṅgas, and a Śrotriya. [12] 
+
 
 [12]:  Compare Manu III, 185, 186; Yājñ. I, 219-221. The three verses to be known by a Trimadhu are, Madhu vātā ṛtāyate, &c., which occur both in the Taitt. Saṃh. and in the Taitt. Ār. The explanation of Trisuparṇa is not certain. Haradatta thinks that it may mean either a person who knows the three verses Catushkapardā yuvatiḥ supeśā, &c., Taittirīya-brāhmaṇa I, 2, 1, 27, &c., or one who knows the three Anuvākas from the Taittirīya Āraṇyaka X, 48-50, beginning, Brahmametu mām, &c. The word 'Triṇāciketa' has three explanations:--a. A person who knows the Nāciketa-fire according to the Taittirīyaka, Kaṭhavallī, and the Śatapatha, i.e. has studied the portions on the Nāciketa-fire in these three books. b. A person who has thrice kindled the Nāciketa-fire. c. A person who has studied the Anuvāka, called Virajas. Caturmedha may also mean 'one who has performed the four sacrifices' enumerated above.
 </details>
@@ -757,6 +772,8 @@ title = "१७ श्राद्धम्"
 
 [७]: प्राणापानव्योनादानसमाना मे शुध्यन्तां ज्योतिरह विरजा विपाप्मा भूयासं स्वाहा. (तै०आ० ( महाना.) ९५ ) इत्यादिः विरजानुवाकः ।
 
+
+
 पञ्चाग्निः सभ्यावसभ्याभ्यां सह । [२१]पञ्चानां काठकाग्नीनामध्येता वा ज्येष्ठसाम तलवकारिणां प्रसिद्धं उदु त्यं, चित्रमित्येतयोर्गीतम् । तद्गायतीति ज्येष्ठसमागः । ज्येष्ठसामिक इति पाठे व्रीह्यादित्वात् ठन् । वेदाध्यायी स्वाध्यायपरः । अनूचानपुत्रः त्रैविद्यपुत्रः । श्रोत्रिय इत्यपि पठन्ति । तदादरार्थं द्रष्टव्यम् । एते श्राद्धे भुञ्जानाः पङ्क्तिं शोधयन्ति । वेदाध्यायीत्यस्याऽनन्तरमितिशब्दं पठन्ति । सोऽपपाठः । एतेन पञ्चाग्नीत्यविभक्तिकपाठो व्याख्यातः ॥२२॥  
 
 [२१]:
@@ -767,9 +784,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/23_na_cha_naktaM.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/23_na_cha_naktaM.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 न च नक्तं श्राद्धं कुर्वीत २३
 </details>
@@ -782,6 +799,7 @@ title = "१७ श्राद्धम्"
 <details><summary>Bühler</summary>
 
 23. He shall not perform (any part of) a funeral sacrifice at night. [13] 
+
 
 [13]:  Manu III, 280.
 </details>
@@ -798,9 +816,9 @@ title = "१७ श्राद्धम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/24_Arabdhe_chAbhojanamA_samApanAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/24_Arabdhe_chAbhojanamA_samApanAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 आरब्धे चाभोजनम्  - आ समापनात् २४
 </details>
@@ -813,6 +831,7 @@ title = "१७ श्राद्धम्"
 <details><summary>Bühler</summary>
 
 24. After having begun (a funeral-sacrifice), he shall not eat until he has finished it. [14] 
+
 
 [14]:  'The Śrāddha is stated to begin with the first invitation to the Brahmans.'--Haradatta.
 </details>
@@ -834,15 +853,16 @@ title = "१७ श्राद्धम्"
 
 इत्यापस्तम्बधर्मसूत्रवृत्तौ द्वितीयप्रश्ने सप्तदशी कण्डिका ॥ १७ ॥  
 
+
 इति चापस्तम्बधर्मसूत्रवृत्तौ हरदत्तमिश्रविरचितायामुज्ज्वलायां द्वितीयप्रश्ने सप्तमः पटलः ॥७॥
 </details>
 </details>
 
 </div>
 
-<div class="js_include" newlevelforh1="0" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/25_anyatra_rAhudarshanAt.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/vishvAsa-prastutiH/2/07/17/25_anyatra_rAhudarshanAt.md">
 
-<details open><summary><h0>विश्वास-प्रस्तुतिः …{Loading}…</h0></summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 अन्यत्र राहु-दर्शनात् +++(यदा नक्तम् अपि कुर्वीत)+++ २५
 
@@ -856,6 +876,7 @@ title = "१७ श्राद्धम्"
 <details><summary>Bühler</summary>
 
 25. (He shall not perform a funeral-sacrifice at [15]  night), except if an eclipse of the moon takes place.
+
 
 [15]:  'The Northerners do not generally receive this Sūtra, and therefore former commentators have not explained it.'--Haradatta.
 </details>
