@@ -35,6 +35,8 @@ may I be in his favor as you [are]; let not one of you drive past another!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓नानु-जाम्
+- अनु-जा᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - मा᳓म्
 - अकर्त
 - सत्य᳓म्
@@ -44,6 +46,7 @@ may I be in his favor as you [are]; let not one of you drive past another!
 - एत᳓त्
 - भूया᳓सम्
 - अस्य (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
+- सु-मतौ᳓ (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - य᳓था (निपाता आद्युदात्ताः फि॰ ४.१२)
 - यूय᳓म्
 - अन्या᳓

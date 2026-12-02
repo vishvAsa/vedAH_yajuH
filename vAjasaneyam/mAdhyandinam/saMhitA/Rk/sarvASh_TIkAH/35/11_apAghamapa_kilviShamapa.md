@@ -24,6 +24,7 @@ Drive away evil, drive away fault, sorcery, and guiltiness. Do thou, O Apâmârg
 - कि᳓ल्विषम्
 - अ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - कृत्या᳓म् (क्तिच् चितः पा॰ ६.१.१६३)
+- अ᳓पोः
 - र᳓पः
 - अ᳓पामार्ग
 - अ᳓प-मार्ग (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
@@ -31,6 +32,7 @@ Drive away evil, drive away fault, sorcery, and guiltiness. Do thou, O Apâmârg
 - अस्म᳓त्
 - अ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - दुःष्व᳓प्न्यम्
+- दुः-स्व᳓प्न्यम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - सुव (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 <details><summary>उवट-टीका</summary>

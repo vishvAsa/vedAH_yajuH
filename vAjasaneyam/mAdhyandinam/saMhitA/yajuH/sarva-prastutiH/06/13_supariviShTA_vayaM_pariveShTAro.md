@@ -25,6 +25,7 @@ May we become providers well-provided.
 
 - सु᳓-परिविष्टाः (गतिरनन्तरः पा॰ ६.२.४९)
 - वय᳓म्
+- परि-वेष्टा᳓रः
 - भूयास्म (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>

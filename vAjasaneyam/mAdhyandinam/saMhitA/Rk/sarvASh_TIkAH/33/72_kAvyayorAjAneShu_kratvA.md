@@ -19,6 +19,7 @@ Come ye foe-slayers to the place of meeting, to the birth-places of the two grea
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - का᳓व्ययोः
+- आ-जा᳓नेषु (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - क्र᳓त्वा
 - द᳓क्षस्य (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - दुरोणे᳓

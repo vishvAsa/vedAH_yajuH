@@ -28,6 +28,7 @@ On Aditi's head I sprinkle thee, on the earth's place of sacrifice.
 - मूर्द्ध᳓न्
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - जिघ᳓र्मि
+- देव-य᳓जने
 - पृथिव्याः᳓
 </details>
 <details><summary>पदपाठः - काण्वः</summary>

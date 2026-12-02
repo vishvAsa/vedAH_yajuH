@@ -39,6 +39,7 @@ making it soft with both hands, let Sinīvālī form it.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- स᳓म्-सृष्टाम् (गतिरनन्तरः पा॰ ६.२.४९)
 - व᳓सु-भिः
 - रुद्रैः᳓
 - धी᳓रैः

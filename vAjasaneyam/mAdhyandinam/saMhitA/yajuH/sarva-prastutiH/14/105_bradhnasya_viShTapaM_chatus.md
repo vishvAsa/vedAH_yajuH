@@ -39,6 +39,7 @@ the summit of the ruddy sun is the thirty-four-fold;
 
 - ब्रध्न᳓स्य
 - विष्ट᳓पम्
+- चतुः-त्रिँशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>पदपाठः - तैत्तिरीयः</summary>

@@ -32,6 +32,7 @@ for Indra and Agni, curlews;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- इन्द्राग्नि᳓-भ्याम्
 - क्रु᳓ञ्चान् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 

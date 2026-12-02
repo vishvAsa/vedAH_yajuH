@@ -27,6 +27,7 @@ Let the Hotar worship Vanaspatî the Immolator, the Lord of Hundred Powers, and 
 - यक्षत्
 - व᳓नस्प᳓तिम्
 - शमिता᳓रम् (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
+- शत᳓-क्रतुम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - भीम᳓म्
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - मन्यु᳓म्
@@ -42,6 +43,7 @@ Let the Hotar worship Vanaspatî the Immolator, the Lord of Hundred Powers, and 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - शमििता᳓रम्
+- शत᳓क्रतुम्
 - रा᳓जानम् (उणा॰ १.१५४ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अश्वि᳓ना
 - भा᳓मम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)

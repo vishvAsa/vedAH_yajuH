@@ -23,6 +23,7 @@ Taken upon a base art thou. For Indra Visvakarman thee. This is thy home. For In
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उपयाम᳓-गृहीतः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
@@ -43,6 +44,7 @@ Taken upon a base art thou. For Indra Visvakarman thee. This is thy home. For In
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
+- विश्वकर्मणे
 - विश्व᳓कर्मणे
 - स᳓
 - नो᳓

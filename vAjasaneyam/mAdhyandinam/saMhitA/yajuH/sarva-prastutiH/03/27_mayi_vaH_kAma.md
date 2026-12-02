@@ -24,6 +24,7 @@ From you may I obtain my heart's desire.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - म᳓यि वः
+- काम-ध᳓रणम्
 - भूयात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>

@@ -39,7 +39,9 @@ Thou art the bird of fair feathers;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सु-पर्णः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- गरु᳓त्मान् (मतुप् प्रत्ययस्वरः पा॰ ३.१.३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -83,6 +85,7 @@ thy head the Trivrt (Stoma), thy eye the Gayatra, thy breath the Stoma, thy body
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- त्रि-वृ᳓त् (समासस्य पा॰ ६.१.२२३)
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - शि᳓रः
 - गायत्र᳓म्
@@ -92,6 +95,8 @@ thy head the Trivrt (Stoma), thy eye the Gayatra, thy breath the Stoma, thy body
 - सा᳓म (उणा॰ ४.१५२ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - तनूः᳓ (उणा॰ १.७ उ, प्रत्ययस्वरः पा॰ ३.१.३)
+- वाम-देव्य᳓म् (समासस्य पा॰ ६.१.२२३)
+- बृहत्-रथन्तरे᳓ (समासस्य पा॰ ६.१.२२३)
 - पक्षौ᳓
 - यज्ञायज्ञि᳓यम्
 - पु᳓च्छम्
@@ -142,7 +147,9 @@ Thou art the bird of fair feathers;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सु-पर्णः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- गरु᳓त्मान् (मतुप् प्रत्ययस्वरः पा॰ ३.१.३)
 </details>
 
 <details><summary>सायण-टीका</summary>

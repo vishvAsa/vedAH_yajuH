@@ -52,6 +52,7 @@ may he, exultant, conquer the enemies; may he conquer booty in the contest for b
 - मृ᳓धः
 - पुरः᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
 - एतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- प्र-भिन्द᳓न्न् (समासस्य पा॰ ६.१.२२३)
 - अय᳓म्
 - श᳓त्रून्
 - जयतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -59,6 +60,7 @@ may he, exultant, conquer the enemies; may he conquer booty in the contest for b
 - अय᳓म्
 - वा᳓जम्
 - जयतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- वा᳓ज-सातौ (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/18 व्यत्यस्त-स्वराः)</summary>

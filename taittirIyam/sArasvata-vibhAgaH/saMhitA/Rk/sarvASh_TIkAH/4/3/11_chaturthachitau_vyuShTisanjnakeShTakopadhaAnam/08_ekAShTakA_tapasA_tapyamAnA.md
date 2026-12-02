@@ -36,6 +36,7 @@ by him the gods overcame the Dasyus; by his powers he became the slayer of the A
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- एक-अष्टका᳓ (समासस्य पा॰ ६.१.२२३)
 - त᳓पसा
 - त᳓प्यमाना (दिवादिभ्यः श्यन् पा॰ ३.१.६९, पा॰ ६.१.१९७)
 - जजा᳓न
@@ -43,6 +44,7 @@ by him the gods overcame the Dasyus; by his powers he became the slayer of the A
 - महिमा᳓नम्
 - इ᳓न्द्रम् (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - ते᳓न
+- द᳓स्यून्
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - असहन्त (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - देवाः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)

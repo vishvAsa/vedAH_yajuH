@@ -34,7 +34,9 @@ The Raksas is shaken off, the evil spirits are shaken off.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓व-धूतम् (गतिरनन्तरः पा॰ ६.२.४९)
 - र᳓क्षः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- अ᳓व-धूताः (गतिरनन्तरः पा॰ ६.२.४९)
 - अ᳓रातयः
 </details>
 

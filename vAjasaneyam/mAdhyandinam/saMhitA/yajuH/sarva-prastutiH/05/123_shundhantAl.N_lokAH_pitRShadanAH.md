@@ -35,6 +35,7 @@ May the worlds, seats of the fathers, be cleansed!
 - शु᳓न्धन्ताम्
 - लोकाः᳓
 - पितृष᳓दनाः
+- पितृ-स᳓दनाः
 </details>
 
 <details><summary>उवट-टीका</summary>

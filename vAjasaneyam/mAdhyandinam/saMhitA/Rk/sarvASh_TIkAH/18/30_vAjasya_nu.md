@@ -67,6 +67,7 @@ into whom this whole world has entered, upon her may the god Savitṛ impel our 
 
 - वा᳓जस्य
 - नु᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- प्र-सवे᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - मात᳓रम्
 - मही᳓म्
 - अ᳓दितिम्
@@ -105,6 +106,7 @@ into whom this whole world has entered, upon her may the god Savitṛ impel our 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - करामहे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- आ-विवे᳓श (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>

@@ -58,6 +58,7 @@ O Agni, harm not in the highest heaven.
 - मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - हिँसीः
 - परमे᳓
+- वि᳓-ओमन् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>

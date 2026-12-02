@@ -70,6 +70,7 @@ with which they sprinkled Mitra and Varuṇa, with which they led Indra across h
 - म᳓धु-मतीः (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - अगृभ्णन्
 - ऊ᳓र्जस्वतीः (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- राज-स्वः᳙
 - चि᳓तानाः
 - या᳓भिः
 - मित्रा᳓व᳓रुणौ
@@ -90,7 +91,6 @@ with which they sprinkled Mitra and Varuṇa, with which they led Indra across h
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - म᳓धुमतीः (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
-- राज-स्वः᳙
 </details>
 
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
@@ -102,7 +102,9 @@ with which they sprinkled Mitra and Varuṇa, with which they led Indra across h
 
 - देवीः᳓
 - अगृह्णन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-- मित्रा᳓व᳓रुणावि᳓ति मित्रा᳓-व᳓रुणौ
+- राज-सू᳓याय
+- मित्रा᳓-व᳓रुणौ (देवताद्वन्द्वे च पा॰ ६.२.१४१)
+- अभि-अ᳓सिञ्चन् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१, पा॰ ६.४.७१)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>

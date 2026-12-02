@@ -77,7 +77,7 @@ Let us two barter, as it were for a price, refreshment and nourishment, O Śatak
 - क्रीणावहै (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - इ᳓षम्
 - ऊ᳓र्जम्
-- शतक्रतो-इ᳓ति शत-क्रतो
+- शत-क्रतो (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>

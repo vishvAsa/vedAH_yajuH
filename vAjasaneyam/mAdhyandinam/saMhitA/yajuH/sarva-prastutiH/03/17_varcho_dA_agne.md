@@ -32,6 +32,7 @@ Thou art giver of radiance, O Agni; give me radiance.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- वर्च्चः-दाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - अग्ने
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - व᳓र्च्चः
@@ -51,6 +52,7 @@ Thou art giver of radiance, O Agni; give me radiance.
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- वर्चः-दाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - व᳓र्चः
 </details>
 

@@ -46,6 +46,7 @@ Tvaṣṭṛ generated all these beings; sacrifice here, O Hotṛ, to the maker 
 
 - त्व᳓ष्टा (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - वीर᳓म्
+- देव᳓-कामम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - जजान (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त्व᳓ष्टुः (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अ᳓र्वा (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -61,6 +62,7 @@ Tvaṣṭṛ generated all these beings; sacrifice here, O Hotṛ, to the maker 
 - कर्त्ता᳓रम् (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
 - इह᳓
 - यक्षि
+- होतः
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -76,7 +78,6 @@ Tvaṣṭṛ generated all these beings; sacrifice here, O Hotṛ, to the maker 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - कर्ता᳓रम् (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
-- होतः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>

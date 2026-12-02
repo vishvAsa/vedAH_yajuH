@@ -29,6 +29,7 @@ Thou art a healing medicine, a balm for cow and horse and man, a happiness to ra
 - अ᳓श्वाय (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - पु᳓रुषाय
 - भेषज᳓म्
+- सु-ख᳓म् (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - मेषा᳓य
 - मेष्यै᳓
 </details>

@@ -50,6 +50,7 @@ having made all quarters kind, sit here in your own womb!
 - भूत्वा᳓ (क्त्वा पा॰ ३.१.३)
 - म᳓ह्यम् (ङयि च पा॰ ६.१.२१२)
 - अग्ने
+- अ᳓थो (निपाता आद्युदात्ताः फि॰ ४.१२)
 - सीद (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - शिवः᳓
 - त्व᳓म्
@@ -76,7 +77,6 @@ having made all quarters kind, sit here in your own womb!
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
-- अ᳓थो (निपाता आद्युदात्ताः फि॰ ४.१२)
 - स्वा᳓म्
 </details>
 

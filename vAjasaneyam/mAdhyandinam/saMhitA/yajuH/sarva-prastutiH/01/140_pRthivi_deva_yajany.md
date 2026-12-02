@@ -43,6 +43,7 @@ O earth whereon sacrifice is offered to the gods, let me harm not the root of th
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - पृ᳓थिवि
+- देव-यजनि (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - ओ᳓षध्याः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - मू᳓लम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)

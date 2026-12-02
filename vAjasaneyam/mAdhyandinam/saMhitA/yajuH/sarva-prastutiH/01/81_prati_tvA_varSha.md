@@ -44,6 +44,7 @@ May that which is increased by the rain recognize thee.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- वर्ष᳓-वृद्धम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - वेत्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 

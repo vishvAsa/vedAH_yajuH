@@ -31,7 +31,7 @@ AGNI is That; the Sun is That; Vâyu and Chandramâs are That. The Bright is Tha
 - त᳓त्
 - वायुः᳓ (यासुट् परस्मैपदेषूदात्तो ङिच्च पा॰ ३.४.१०३)
 - त᳓त्
-- ऊँ इ᳓त्यूँ
+- ऊँ
 - चन्द्र᳓माः
 - त᳓त्
 - एव᳓ (एवादीनामन्तः फि॰ ४.१४)

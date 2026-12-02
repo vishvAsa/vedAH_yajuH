@@ -53,6 +53,7 @@ the Gāyatrī metre, faculty, the three-year-old bull, [and] vitality have besto
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- स᳓म्-इद्धः (गतिरनन्तरः पा॰ ६.२.४९)
 - सम्-इ᳓धा
 - सु᳓-समिद्धः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - व᳓रेण्यः

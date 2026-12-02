@@ -36,6 +36,7 @@ For the Aśvins were the two Adhvaryu priests of the gods.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अश्वि᳓नोः
+- बाहु᳓-भ्याम्
 - इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - आह (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अश्वि᳓नौ

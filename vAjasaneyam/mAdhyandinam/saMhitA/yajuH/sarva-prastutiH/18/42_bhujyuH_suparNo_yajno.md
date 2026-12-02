@@ -24,6 +24,7 @@ The Protecting, Strong-winged, Sacrifice is the Gandharva.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - भुज्युः᳓
+- सु-पर्णः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - यज्ञः᳓ (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
 - गन्धर्वः᳓
 </details>

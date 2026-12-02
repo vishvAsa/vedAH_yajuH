@@ -57,6 +57,7 @@ do not scorch her with flame, nor with heat; shine brightly inside her with clea
 - त्व᳓म्
 - मातुः᳓
 - अस्याः᳓
+- उप᳓-स्थे
 - वि᳓श्वानि (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अग्ने
 - वयु᳓नानि
@@ -78,11 +79,6 @@ do not scorch her with flame, nor with heat; shine brightly inside her with clea
 <details><summary>पदपाठः - काण्वः</summary>
 
 सीद॑। त्वम्। मा॒तुः। अ॒स्याः। उ॒पस्थे॒। इत्यु॒पऽस्थे॑। विश्वा॑नि। अ॒ग्ने॒। व॒युना॑नि। वि॒द्वान्। मा। ए॒ना॒म्। तप॑सा। मा। अ॒र्चिषा॑। अ॒भि। शो॒चीः॒। अ॒न्तः। अ॒स्या॒म्। शु॒क्रज्यो॑ति॒रिति॑ शु॒क्रऽज्यो॑तिः। वि। भा॒हि॒। १६।
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
-
-- उप᳓स्थे
 </details>
 
 <details><summary>पदपाठः - तैत्तिरीयः</summary>

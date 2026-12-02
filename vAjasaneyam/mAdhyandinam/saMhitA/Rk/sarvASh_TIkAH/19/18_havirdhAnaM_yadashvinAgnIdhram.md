@@ -18,6 +18,7 @@ The Asvins are the Soma store, Sarasvatî the sacred hearth. For Indra formed is
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- हविः-धा᳓नम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 - य᳓त्
 - अश्वि᳓ना
 - आ᳓ग्नीध्रम्
@@ -27,6 +28,7 @@ The Asvins are the Soma store, Sarasvatî the sacred hearth. For Indra formed is
 - ऐन्द्र᳓म्
 - स᳓दः
 - कृत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- पत्नी-शा᳓लम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 - गा᳓र्ह-पत्यः
 </details>
 <details><summary>पदपाठः - काण्वः</summary>

@@ -68,6 +68,7 @@ like the sap with the foaming liquor, the dark red [blood], the yeast, like a he
 - दर्शत᳓म्
 - व᳓पुः
 - र᳓सम्
+- परि-स्रु᳓ता
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - रो᳓हितम्
 - नग्न᳓हुः

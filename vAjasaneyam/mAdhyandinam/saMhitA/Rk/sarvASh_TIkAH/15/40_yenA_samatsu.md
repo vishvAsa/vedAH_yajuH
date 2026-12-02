@@ -19,6 +19,7 @@ Wherewith thou conquerest in fights. Bring down the many firm hopes of our enemi
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - ये᳓न
+- सम᳓त्-सु
 - सास᳓हः
 - सस᳓हः
 - अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
@@ -28,6 +29,7 @@ Wherewith thou conquerest in fights. Bring down the many firm hopes of our enemi
 - श᳓र्धताम् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; शप् अनुदात्त पा॰ ३.१.४)
 - वने᳓म
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
+- अभि᳓ष्टि-भिः
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

@@ -32,6 +32,7 @@ and what ripens cultivated for me, and what ripens uncultivated for me,
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अकृष्ट-पच्याः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>

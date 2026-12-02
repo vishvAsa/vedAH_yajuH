@@ -18,6 +18,8 @@ Bringing to him, with care unceasing, fodder day after day as to a stabled cours
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓हः-अहः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- अ᳓प्र-यावम्
 - भ᳓रन्तः (शतृ पा॰ ३.१.४ / ६.१.१९७)
 - अ᳓श्वाय-इव (इव अनुदात्तम् पा॰ ८.१.१८)
 - ति᳓ष्ठते (शप् अनुदात्त पा॰ ३.१.४)

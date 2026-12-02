@@ -74,6 +74,7 @@ whoever in the thickets are evil-minded, those I place between your jaws.
 - ये᳓
 - क᳓क्षेषु
 - अघाय᳓वः
+- अघ-य᳓वः
 - ता᳓न्
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - दधामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -83,11 +84,6 @@ whoever in the thickets are evil-minded, those I place between your jaws.
 <details><summary>पदपाठः - काण्वः</summary>
 
 ये। जने॑षु। म॒लिम्ल॑वः। स्ते॒नासः॑। तस्क॑राः। वने॑। ये। कक्षे॑षु। अ॒घा॒यवः॑। अ॒घ॒यव॒। इत्य॑घ॒ऽयवः॑। तान्। ते॒। द॒धा॒मि॒। जम्भ॑योः। १४।
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
-
-- अघय᳓व
 </details>
 
 <details><summary>पदपाठः - तैत्तिरीयः</summary>

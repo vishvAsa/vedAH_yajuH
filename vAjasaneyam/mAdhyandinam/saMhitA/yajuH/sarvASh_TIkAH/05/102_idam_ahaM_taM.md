@@ -51,6 +51,7 @@ Here I cast out that charm of magic power which stranger or housemate for me hat
 - नि᳓ष्ट्यः
 - य᳓म्
 - अमा᳓त्यः
+- नि-चखा᳓न (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - माध्यन्दिन-ब्राह्मणम्)</summary>

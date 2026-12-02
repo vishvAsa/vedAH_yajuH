@@ -32,6 +32,7 @@ The head of Namuchi hath been cast from me.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- प्र᳓ति-अस्तम् (गतिरनन्तरः पा॰ ६.२.४९)
 - न᳓मुचेः
 - शि᳓रः
 </details>

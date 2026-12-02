@@ -44,6 +44,8 @@ All-hail to the Fathers who are above the grass, who drink the Gharma!
 
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 - पितृ᳓-भ्यः
+- ऊर्ध्व᳓-बर्हिः-भ्यः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- घर्म-पा᳓वभ्यः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - माध्यन्दिन-ब्राह्मणम्)</summary>

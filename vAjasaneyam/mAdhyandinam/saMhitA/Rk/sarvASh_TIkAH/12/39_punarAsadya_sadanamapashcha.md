@@ -51,6 +51,7 @@ you lie as if in the lap of a mother, inside her, most auspicious.
 - शे᳓षे (पा॰ ६.१.१८६)
 - मातुः᳓
 - य᳓था (निपाता आद्युदात्ताः फि॰ ४.१२)
+- उप᳓-स्थे
 - अन्तः᳓
 - अस्याम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
 - शिव᳓-तमः (तमप् पित् अनुदात्तः पा॰ ३.१.४)
@@ -63,7 +64,7 @@ you lie as if in the lap of a mother, inside her, most auspicious.
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- उप᳓स्थ
+- उप᳓स्थे
 </details>
 
 <details><summary>पदपाठः - तैत्तिरीयः</summary>

@@ -41,6 +41,7 @@ Go to the fold where the cattle are.
 
 - व्रज᳓म्
 - गच्छ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- गो-स्था᳓नम्
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -145,6 +146,7 @@ O god Savitr, bind thou in the furthest distance with a hundred fetters him who 
 - देव (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - सवितः
 - परम᳓स्याम्
+- परा-व᳓ति (मतुप् प्रत्ययस्वरः पा॰ ३.१.३)
 - शते᳓न
 - पा᳓शैः
 - यः᳓

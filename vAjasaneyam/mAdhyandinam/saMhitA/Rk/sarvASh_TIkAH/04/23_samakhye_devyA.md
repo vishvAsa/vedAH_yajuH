@@ -36,6 +36,7 @@ I with my thought have commerced with divine far-sighted Dakshinâ. Steal not my
 - आ᳓युः (पा॰ ६.४.७१)
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - मोषीः
+- मो᳓
 - अह᳓म्
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - वीर᳓म्
@@ -53,7 +54,6 @@ I with my thought have commerced with divine far-sighted Dakshinâ. Steal not my
 
 - अख्ये᳓
 - मोषः᳓
-- मो᳓
 - वीरा᳓न्
 - सम्-दृ᳓श (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 </details>

@@ -26,6 +26,7 @@ Friend of the Gods, I ask, for information, if thou in spirit hast obtained the 
 - पृच्छा᳓मि (पादादावनिघातः पा॰ ८.१.२८; तुदादिभ्यः शः पा॰ ३.१.७७)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - चित᳓ये
+- देव-सख
 - य᳓दि (निपाता आद्युदात्ताः फि॰ ४.१२)
 - त्व᳓म्
 - अ᳓त्र (निपाता आद्युदात्ताः फि॰ ४.१२)
@@ -35,6 +36,7 @@ Friend of the Gods, I ask, for information, if thou in spirit hast obtained the 
 - वि᳓ष्णुः
 - त्रिषु᳓
 - पदे᳓षु
+- आ᳓-इष्टः (गतिरनन्तरः पा॰ ६.२.४९)
 - ते᳓षु
 - वि᳓श्वम् (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - भु᳓वनम्
@@ -44,11 +46,6 @@ Friend of the Gods, I ask, for information, if thou in spirit hast obtained the 
 <details><summary>पदपाठः - काण्वः</summary>
 
 पृ॒च्छामि॑। त्वा॒। चि॒तये॑। दे॒व॒स॒खेति॑ देवऽसख। यदि॑। त्वम्। अत्र॑। मन॑सा। ज॒गन्थ॑। येषु॑। विष्णुः॑। त्रि॒षु। प॒देषु॑। आइ॑ष्ट॒। इत्याऽइ॑ष्टः। तेषु॑। विश्व॑म्। भुव॑नम्। आ। वि॒वे॒श॒। ५।
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
-
-- आ᳓इष्ट
 </details>
 <details><summary>उवट-टीका</summary>
 

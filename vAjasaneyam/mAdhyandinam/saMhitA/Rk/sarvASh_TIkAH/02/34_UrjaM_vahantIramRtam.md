@@ -29,6 +29,7 @@ Bearers of vigour and immortal fatness, milk and sweet beverage and foaming liqu
 - घृत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - प᳓यः
 - कीला᳓लम्
+- परि-स्रु᳓तम्
 - स्वधाः᳓
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - तर्प᳓यत (णिच् पा॰ ३.१.३)

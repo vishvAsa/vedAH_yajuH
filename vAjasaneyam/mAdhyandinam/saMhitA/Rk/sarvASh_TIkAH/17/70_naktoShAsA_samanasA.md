@@ -24,10 +24,13 @@ Night and Dawn, different in hue, accordant, etc., as in XII. 2.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓क्तोषा᳓सा
+- न᳓क्तोष᳓सा
 - स᳓-मनसा (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१, सहस्य सः पा॰ ६.३.८२)
 - वि᳓-रूपे (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- धाप᳓येते (णिच् पा॰ ३.१.३)
 - शि᳓शुम्
 - ए᳓कम् (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- सम्-ईची᳓ (समासस्य पा॰ ६.१.२२३)
 - द्या᳓वाक्षा᳓मा
 - रुक्मः᳓
 - अन्तः᳓
@@ -36,6 +39,7 @@ Night and Dawn, different in hue, accordant, etc., as in XII. 2.
 - देवाः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - अग्नि᳓म् (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - धारयन्
+- द्रविणः-दाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/02_naktoShAsA_samanasA.md">
 

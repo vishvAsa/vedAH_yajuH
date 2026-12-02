@@ -41,6 +41,7 @@ Here do I cast out the spell which an equal or an unequal hath buried against us
 - इद᳓म्
 - अह᳓म्
 - त᳓म्
+- वल-ग᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - वपामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - य᳓म्
@@ -48,6 +49,7 @@ Here do I cast out the spell which an equal or an unequal hath buried against us
 - समानः᳓
 - य᳓म्
 - अ᳓समानः (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
+- नि-चखा᳓न (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

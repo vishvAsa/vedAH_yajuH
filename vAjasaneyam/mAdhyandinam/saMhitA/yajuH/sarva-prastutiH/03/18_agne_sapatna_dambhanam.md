@@ -24,6 +24,7 @@ We, never injured, Agni, thee uninjured injurer of foes.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अ᳓ग्ने
+- सपत्न-द᳓म्भनम्
 - अ᳓दब्धासः
 - अ᳓दाभ्यम्
 </details>

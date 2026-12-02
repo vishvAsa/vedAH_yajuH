@@ -30,7 +30,7 @@ With life, with radiance, with gain, with wisdom, with offspring, with wealth.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अ᳓ग्ने
-- अभ्यावर्तिन्नि᳓त्यभि-आवर्तिन्
+- अभि-आवर्तिन् (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
@@ -39,6 +39,7 @@ With life, with radiance, with gain, with wisdom, with offspring, with wealth.
 - व᳓र्चसा
 - सन्या᳓
 - मेध᳓या
+- प्र-ज᳓या (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - ध᳓नेन
 </details>
 

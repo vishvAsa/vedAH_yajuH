@@ -23,7 +23,9 @@ Givers of splendor, grow ye pure for splendour for my orbs of sight.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- च᳓क्षुः-भ्याम्
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
+- वर्चः-द᳓सौ
 - व᳓र्चसे (शप् अनुदात्त पा॰ ३.१.४)
 - पवेथाम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

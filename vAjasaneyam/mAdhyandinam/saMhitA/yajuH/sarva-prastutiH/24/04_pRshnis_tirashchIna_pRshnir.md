@@ -33,6 +33,8 @@ A dappled, a transversely dappled, an upward-dappled: these belong to the Maruts
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - पृ᳓श्निः (वर्णानां तणतिनितान्तानाम् फि॰ २.१०)
+- तिरश्ची᳓न-पृश्निः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- ऊर्ध्व᳓-पृश्निः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - ते᳓
 - मारुताः᳓
 </details>

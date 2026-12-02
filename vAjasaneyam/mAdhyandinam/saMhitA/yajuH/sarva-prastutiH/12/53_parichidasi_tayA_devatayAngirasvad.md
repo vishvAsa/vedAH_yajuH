@@ -23,6 +23,7 @@ Ranker-round art thou: Angiras-like sit steady with that Deity.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- परि-चि᳓त् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त᳓या (वृषादीनां च पा॰ ६.१.२०३)
 - देव᳓तया

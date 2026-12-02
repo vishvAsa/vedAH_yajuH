@@ -47,6 +47,7 @@ having blunted the points of your arrowheads, become auspicious and of good chee
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अव-त᳓त्य (लिति पा॰ ६.१.१९३)
 - ध᳓नुः
 - त्व᳓म्
 - स᳓हस्र-अक्ष

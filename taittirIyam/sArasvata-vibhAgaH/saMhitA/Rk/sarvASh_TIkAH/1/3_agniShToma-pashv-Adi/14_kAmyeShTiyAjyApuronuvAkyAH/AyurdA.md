@@ -45,6 +45,7 @@ a dazzling sight they placed in the urging \[offering\].
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- आयुः-दाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - अग्ने
 - हवि᳓षः
 - जुषाणः᳓

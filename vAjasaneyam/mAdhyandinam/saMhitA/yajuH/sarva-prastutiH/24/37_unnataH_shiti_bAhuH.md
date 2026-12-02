@@ -32,6 +32,9 @@ An elevated one, one with white fore-legs, one with a white back: these belong t
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उत्-नतः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
+- शिति-बाहुः᳓ (समासस्य पा॰ ६.१.२२३)
+- शिति-पृष्ठः᳓ (समासस्य पा॰ ६.१.२२३)
 - ते᳓
 - ऐन्द्राबार्हस्पत्याः᳓
 </details>

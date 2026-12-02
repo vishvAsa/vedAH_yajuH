@@ -33,5 +33,7 @@ from the Triṇava and Trayastriṃśa, the Śākvara and Raivata [sāmans];
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त्रिणवत्रयस्त्रिँशा᳓भ्याम्
+- त्रिनवत्रयस्त्रिँशा᳓भ्याम्
+- शाक्वर-रैवते᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 </details>

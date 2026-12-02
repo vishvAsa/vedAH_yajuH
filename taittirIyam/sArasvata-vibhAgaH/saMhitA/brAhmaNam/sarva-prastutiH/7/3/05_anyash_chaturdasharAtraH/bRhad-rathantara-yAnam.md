@@ -36,6 +36,7 @@ They proceed with the Brhat and the Rathantara (Samans).
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- बृहत्-रथन्तरा᳓भ्याम् (समासस्य पा॰ ६.१.२२३)
 - यन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
@@ -65,6 +66,7 @@ The Rathantara is this (earth), the Brhat yonder (sky);
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - इय᳓म्
+- रथम्-तर᳓म् (समासस्य पा॰ ६.१.२२३)
 - असौ᳓
 - बृह᳓त्
 </details>
@@ -159,6 +161,7 @@ These indeed are the quick paths of the sacrifice;
 - एते᳓ (क्त प्रत्ययस्वरः पा॰ ३.१.३)
 - वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - यज्ञ᳓स्य (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- अञ्जसा-अ᳓यनी
 - स्रुती᳓ (क्तिच् चितः पा॰ ६.१.१६३)
 </details>
 </details>
@@ -189,6 +192,7 @@ verily by them do they proceed to the world of heaven.
 
 - ता᳓भ्याम्
 - एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- सुवः-ग᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - लोक᳓म्
 - यन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

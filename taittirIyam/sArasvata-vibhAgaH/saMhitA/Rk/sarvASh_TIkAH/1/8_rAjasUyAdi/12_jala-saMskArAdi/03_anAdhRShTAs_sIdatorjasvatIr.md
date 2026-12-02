@@ -45,6 +45,7 @@ Sit, unassailable, full of strength, bestowing great splendor upon the kṣatriy
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓ना-धृष्टाः
 - सीदत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - ऊ᳓र्जस्वतीः (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - म᳓हि (उणा॰ १.१५७ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)

@@ -35,6 +35,7 @@ the lizard, the Kalaka, the woodpecker, these are for the trees;
 - गोधा᳓
 - का᳓लका
 - दार्वाघाटः᳓
+- दारु-आघातः᳓ (समासस्य पा॰ ६.१.२२३)
 - ते᳓
 - व᳓नस्प᳓तीनाम्
 </details>

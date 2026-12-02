@@ -37,11 +37,12 @@ Let us not, Indra, conqueror of the mighty, unfit through lack of prayer fail to
 - र᳓थम्
 - अ᳓धि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - य᳓म्
-- वज्रहस्तेति᳓ वज्र-हस्त
+- वज्र-हस्त (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - रश्मी᳓न्
 - देव (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - यमसे
+- सु-अ᳓श्वान् (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 
@@ -55,7 +56,6 @@ Let us not, Indra, conqueror of the mighty, unfit through lack of prayer fail to
 - दसा᳓
 - य᳓त्
 - युव᳓से
-- सु-अ᳓श्वान् (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
 </details>
 <details><summary>उवट-टीका</summary>
 

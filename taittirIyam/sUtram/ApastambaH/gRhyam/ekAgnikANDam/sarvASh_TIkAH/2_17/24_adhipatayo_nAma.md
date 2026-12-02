@@ -21,6 +21,7 @@ Ye are overlords by name; your houses are above; your arrows are the rain; the h
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓धि-पतयः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - ना᳓म (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - ते᳓षाम्

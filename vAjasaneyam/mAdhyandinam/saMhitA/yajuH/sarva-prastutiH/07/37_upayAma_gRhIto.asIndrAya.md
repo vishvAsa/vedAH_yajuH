@@ -23,6 +23,7 @@ Taken, etc. For Indra girt by Maruts thee. This is thy home. For Indra girt by M
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उपयाम᳓-गृहीतः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
@@ -37,11 +38,6 @@ Taken, etc. For Indra girt by Maruts thee. This is thy home. For Indra girt by M
 <details><summary>पदपाठः - काण्वः</summary>
 
 उ॒प॒या॒मगृ॑हीत॒। इत्यु॑पया॒मऽगृ॑हीतः। अ॒सि॒। इन्द्रा॑य। त्वा॒। म॒रुत्व॑ते। ए॒षः। ते॒। योनिः॑। इन्द्रा॑य। त्वा॒। म॒रुत्व॑ते। १।
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
-
-- उपयाम᳓गृहीत (पादादावनिघातः पा॰ ८.१.२८)
 </details>
 <details><summary>महीधर-टीका</summary>
 

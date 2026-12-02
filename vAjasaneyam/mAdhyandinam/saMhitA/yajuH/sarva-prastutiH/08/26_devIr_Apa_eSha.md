@@ -29,6 +29,8 @@ This, O celestial Waters, is your offspring. Support him dearly loved and gently
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
 - ग᳓र्भः
 - त᳓म्
+- सु᳓-प्रीतम् (गतिरनन्तरः पा॰ ६.२.४९)
+- सु᳓-भृतम् (गतिरनन्तरः पा॰ ६.२.४९)
 - बिभृत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>

@@ -65,6 +65,7 @@ seizing the firmament in the world of the well-done, on the third back, upon the
 - हि᳓रण्यैः (उशीरादिः आद्युदात्तः फि॰ ३.१८)
 - ना᳓कम्
 - गृभ्णानाः᳓
+- सु-कृत᳓स्य (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - लोके᳓
 - तृती᳓ये
 - पृष्ठे᳓

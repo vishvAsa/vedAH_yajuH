@@ -35,6 +35,7 @@ For our prosperity we touch the ox the son of Surabhi. Be bearer and deliverer t
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अनड्वा᳓हम्
+- अनु-आ᳓रभामहे (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१, शप् अनुदात्त पा॰ ३.१.४)
 - सौ᳓रभेयम्
 - स्वस्त᳓ये (उणा॰ ४.१८० ति, प्रत्ययस्वरः पा॰ ३.१.३)
 - सः᳓

@@ -29,15 +29,11 @@ From the east let Sûrya keep thee secure from every imprecation.
 - पातु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - क᳓स्याः
 - चित् (अनुदात्तम्, पा॰ ८.१.१८)
+- अभि᳓-शस्त्यै (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 
 सूर्य्यः॑। त्वा॒। पु॒रस्ता॑त्। पा॒तु॒। कस्याः॑। चि॒त्। अ॒भिश॑स्त्या॒। इत्य॒भिऽश॑स्त्यै।
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
-
-- अभि᳓शस्त्या
 </details>
 <details><summary>उवट-टीका</summary>
 

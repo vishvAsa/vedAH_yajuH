@@ -32,6 +32,7 @@ For the plants with good berries thee!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सु-पिप्पला᳓भ्यः (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - ओ᳓षधीभ्यः
 </details>
@@ -39,6 +40,11 @@ For the plants with good berries thee!
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 सु॒पि॒प्प॒लाभ्य॒ इति॑ सु-पि॒प्प॒लाभ्यः॑ । त्वा॒ । ओष॑धीभ्य॒ इत्योष॑धि-भ्यः॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- ओ᳓षधि-भ्यः
 </details>
 
 <details><summary>उवट-टीका</summary>

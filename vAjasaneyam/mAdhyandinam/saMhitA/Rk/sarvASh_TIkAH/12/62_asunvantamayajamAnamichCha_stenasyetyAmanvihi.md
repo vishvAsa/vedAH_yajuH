@@ -67,6 +67,7 @@ Seek another than us; that is your path; homage, o goddess Nirṛti, be to you!
 - इत्या᳓ (क्तिच् चितः पा॰ ६.१.१६३)
 - न᳓मः
 - देवि
+- निः-ऋते (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - तु᳓भ्यम् (ङयि च पा॰ ६.१.२१२)
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -84,7 +85,6 @@ Seek another than us; that is your path; homage, o goddess Nirṛti, be to you!
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - एषि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-- निः᳓-ऋते (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>

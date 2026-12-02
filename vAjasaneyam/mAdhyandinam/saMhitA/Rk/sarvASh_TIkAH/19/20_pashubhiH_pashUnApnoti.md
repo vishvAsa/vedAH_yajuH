@@ -30,7 +30,9 @@ By victims he gains victims, by ground rice-cakes sacrificial food, By metres ki
 - हवीँ᳓षि
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - छ᳓न्दः-भिः
+- साम्-इधेनीः᳓ (समासस्य पा॰ ६.१.२२३)
 - याज्या᳙भिः (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- वषट्-कारा᳓न् (समासस्य पा॰ ६.१.२२३)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

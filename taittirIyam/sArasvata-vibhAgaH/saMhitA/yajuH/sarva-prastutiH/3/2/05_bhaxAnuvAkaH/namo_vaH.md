@@ -150,6 +150,7 @@ homage to your [5] custom, O fathers;
 - न᳓मः
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
 - पितरः
+- स्व-धा᳓यै
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

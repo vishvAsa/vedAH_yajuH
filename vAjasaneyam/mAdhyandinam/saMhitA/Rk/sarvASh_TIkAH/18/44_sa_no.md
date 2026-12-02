@@ -27,6 +27,7 @@ Lord of the World, Prajâpati, whose are the homes above and here, Give great pr
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - भुवनस्य
 - पते
+- प्रजा-पते (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - य᳓स्य
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - उप᳓रि

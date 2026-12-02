@@ -64,6 +64,7 @@ the third was the father, begetter of plants; he distributed the embryo of the w
 - ग᳓र्भम्
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - अदधात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- पुरु-त्रा᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>

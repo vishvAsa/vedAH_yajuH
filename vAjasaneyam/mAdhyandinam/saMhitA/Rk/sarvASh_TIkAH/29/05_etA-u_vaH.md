@@ -63,7 +63,7 @@ sublime, wise, adorning themselves, may the divine doors be easy of passage!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - एताः᳓ (क्त प्रत्ययस्वरः पा॰ ३.१.३)
-- उँ-इ᳓त्यूँ
+- ऊँ
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
 - सु-भ᳓गाः (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
 - विश्व᳓-रूपाः (बहुव्रीहौ विश्वं संज्ञायाम् पा॰ ६.२.१०६)
@@ -79,6 +79,7 @@ sublime, wise, adorning themselves, may the divine doors be easy of passage!
 - द्वा᳓रः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - देवीः᳓
 - सुप्रायणाः᳓
+- सु-प्रायनाः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - भवन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -96,6 +97,7 @@ sublime, wise, adorning themselves, may the divine doors be easy of passage!
 
 - उ (अनुदात्तम्, पा॰ ८.१.१८)
 - कव᳓षः
+- सु-प्रायणाः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>

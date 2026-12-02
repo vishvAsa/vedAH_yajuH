@@ -35,6 +35,8 @@ There is an Agnistoma characterized by the Trivrt (Stoma);
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- त्रि-वृ᳓त् (समासस्य पा॰ ६.१.२२३)
+- अग्नि-स्तोमः᳓ (समासस्य पा॰ ६.१.२२३)
 - भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -99,6 +101,7 @@ There is a Pañcadaśa (Stoma);
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- पञ्च-दशः᳓ (समासस्य पा॰ ६.१.२२३)
 - भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -166,7 +169,10 @@ There is a Saptadaśa (Stoma), for the obtainment of food;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सप्त-दशः᳓ (समासस्य पा॰ ६.१.२२३)
 - भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- अन्न-अ᳓द्यस्य
+- अ᳓व-रुद्ध्यै (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

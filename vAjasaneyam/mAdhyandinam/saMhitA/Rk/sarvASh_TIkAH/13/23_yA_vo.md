@@ -78,7 +78,7 @@ with all of them, o Indra and Agni, o Bṛhaspati, bestow splendor on us!
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
-- इ᳓न्द्राग्नी इ᳓ती᳓न्द्र-अग्नी
+- इ᳓न्द्र-अग्नी (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>उवट-टीका</summary>

@@ -27,6 +27,7 @@ my torso is nobility, my chest [dominion].
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- बाहू᳓
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 - ब᳓लम्
 - इन्द्रिय᳓म्

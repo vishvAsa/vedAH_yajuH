@@ -49,6 +49,8 @@ with the verse lead this sacrifice of ours to heaven, to go to the gods!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- प्र-स्तरे᳓ण (समासस्य पा॰ ६.१.२२३)
+- परि-धि᳓ना
 - स्रुचा᳓
 - वे᳓द्या (यत् यतोऽनावः पा॰ ६.१.२१३)
 - च (अनुदात्तम्, पा॰ ८.१.१८)

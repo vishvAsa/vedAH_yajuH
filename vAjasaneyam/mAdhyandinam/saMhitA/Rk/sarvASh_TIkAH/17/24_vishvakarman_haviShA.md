@@ -66,6 +66,7 @@ to him many clans bowed down, that he might be fierce, to be invoked by many.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- वि᳓श्व-कर्मन् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - हवि᳓षा
 - व᳓र्द्धनेन
 - त्राता᳓रम् (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
@@ -97,6 +98,7 @@ to him many clans bowed down, that he might be fierce, to be invoked by many.
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - व᳓र्धनेन
+- वि-हव्यः᳙ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यत् तित्स्वरितम् पा॰ ६.१.१८५))
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम् - 1/17 व्यत्यस्त-स्वराः)</summary>

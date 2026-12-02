@@ -28,6 +28,7 @@ O Brahmanaspati, be thou controller of this our hymn, and prosper thou our child
 - त्व᳓म्
 - अस्य᳓
 - यन्ता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
+- सु-उक्त᳓स्य (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - बोधि
 - त᳓नयम्
 - च (अनुदात्तम्, पा॰ ८.१.१८)

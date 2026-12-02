@@ -61,6 +61,7 @@ be broad, easy to sit upon, bearer of Agni's soil.
 - त्व᳓म्
 - अग्नेः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - पुरीषवा᳓हणः
+- पुरीष-वा᳓हनः
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>

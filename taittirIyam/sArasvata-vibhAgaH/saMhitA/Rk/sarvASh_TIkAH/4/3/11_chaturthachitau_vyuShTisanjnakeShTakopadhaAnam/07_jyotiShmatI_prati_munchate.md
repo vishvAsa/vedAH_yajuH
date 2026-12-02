@@ -63,6 +63,7 @@ the cattle, being born manifold in form, look out from the lap of this mother.
 - ना᳓ना-रूपाः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - मातुः᳓
 - अस्याः (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
+- उप᳓-स्थे
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>

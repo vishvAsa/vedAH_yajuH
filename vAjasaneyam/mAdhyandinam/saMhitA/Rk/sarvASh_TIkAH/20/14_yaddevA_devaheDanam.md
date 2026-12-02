@@ -43,6 +43,7 @@ may Agni release me from that sin, from every distress!
 
 - य᳓त्
 - देवाः
+- देव-हे᳓डनम्
 - दे᳓वासः
 - चकृम᳓
 - वय᳓म्

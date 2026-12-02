@@ -37,6 +37,7 @@ Thought art thou, mind, intelligence, the Guerdon, royal, worshipful, Aditi with
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अ᳓दितिः
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- उभयतः-शीर्ष्णी᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

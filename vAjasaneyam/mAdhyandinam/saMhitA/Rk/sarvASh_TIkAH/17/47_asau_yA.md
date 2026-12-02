@@ -39,6 +39,7 @@ That army of our enemies, O Maruts, that comes against us with its might, conten
 - त᳓मसा
 - अ᳓प-व्रतेन (गतिरनन्तरः पा॰ ६.२.४९)
 - य᳓था (निपाता आद्युदात्ताः फि॰ ४.१२)
+- अमी᳓
 - अन्यः᳓
 - अन्य᳓म्
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)

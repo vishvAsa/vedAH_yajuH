@@ -33,7 +33,7 @@ Five rivers flowing on their way speed onward to Sarasvatî, But then became Sar
 - तु᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - पञ्चधा᳓
 - सा᳓
-- उँ इ᳓त्यूँ
+- ऊँ
 - देशे᳓
 - अभवत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - सरि᳓त्

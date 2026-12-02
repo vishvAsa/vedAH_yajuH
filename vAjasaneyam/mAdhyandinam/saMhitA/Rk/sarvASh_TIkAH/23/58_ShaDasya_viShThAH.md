@@ -40,6 +40,7 @@ Sixfold its form, its syllables a hundred, eighty burnt-offerings, just three br
 - ब्रवीमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - सप्त᳓
 - हो᳓तारः (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- ऋतु-शः᳓ (समासस्य पा॰ ६.१.२२३)
 - यजन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>

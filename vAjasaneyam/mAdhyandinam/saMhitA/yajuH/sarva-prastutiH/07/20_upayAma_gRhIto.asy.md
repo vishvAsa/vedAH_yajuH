@@ -23,6 +23,7 @@ Taken upon a base art thou. Thou art Âgrayana, good first libation.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उपयाम᳓-गृहीतः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - आग्रयणः᳓
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -30,11 +31,6 @@ Taken upon a base art thou. Thou art Âgrayana, good first libation.
 <details><summary>पदपाठः - काण्वः</summary>
 
 उ॒प॒या॒मगृ॑हीत॒। इत्यु॑पया॒मऽगृ॑हीतः। अ॒सि॒। आ॒ग्र॒य॒णः। अ॒सि॒। स्वा॑ग्रयण॒ इति॒ सुऽआग्रयणः।
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
-
-- उपयाम᳓गृहीत (पादादावनिघातः पा॰ ८.१.२८)
 </details>
 <details><summary>उवट-टीका</summary>
 

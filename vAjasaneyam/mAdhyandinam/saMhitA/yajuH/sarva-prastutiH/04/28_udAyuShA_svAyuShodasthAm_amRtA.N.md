@@ -25,6 +25,7 @@ I, following Immortals, have arisen with longer life, with a good life before me
 
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - आ᳓युषा
+- सु-आयु᳓षा
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - अस्थाम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अमृ᳓तान्

@@ -35,6 +35,8 @@ There is an Agnistoma with the Pañcadaśa (Stoma), for the gaining of Prajapati
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- पञ्च-विँशः᳓ (समासस्य पा॰ ६.१.२२३)
+- अग्नि-स्तोमः᳓ (समासस्य पा॰ ६.१.२२३)
 - भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - प्रजा᳓-पतेः (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - आ᳓प्त्यै (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -66,6 +68,13 @@ There is an Agnistoma with the Pañcadaśa (Stoma), for the gaining of Prajapati
 <details><summary>पद-पाठः</summary>
 
 म॒हा॒व्र॒तवा॒निति॑ महाव्र॒त-वा॒न् । अ॒न्नाद्य॒स्येत्य॑न्न-अद्य॑स्य । अव॑रुद्ध्या॒ इत्यव॑-रु॒द्ध्यै॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- महाव्रत᳓-वान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- अन्न-अ᳓द्यस्य
+- अ᳓व-रुद्ध्यै (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

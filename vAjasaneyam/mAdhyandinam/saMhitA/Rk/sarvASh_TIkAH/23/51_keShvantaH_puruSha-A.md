@@ -19,10 +19,12 @@ What are the things which Purusha hath entered? What things hath Purusha contain
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - के᳓षु
+- अन्तः᳓
 - पु᳓रुषः
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - विवेश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - का᳓नि
+- अन्तः᳓
 - पु᳓रुषे
 - अ᳓र्पितानि (जुष्टार्पिते च छन्दसि पा॰ ६.१.२०९)
 - एत᳓त्

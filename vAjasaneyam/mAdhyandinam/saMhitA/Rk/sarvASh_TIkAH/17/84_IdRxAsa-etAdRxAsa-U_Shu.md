@@ -43,7 +43,7 @@ measured and commensurate, to our aid, all-bringing Maruts, to this sacrifice!
 
 - ईदृ᳓क्षासः
 - एतादृ᳓क्षासः
-- ऊँ-इ᳓त्यूँ
+- ऊँ
 - सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - स-दृ᳓क्षासः

@@ -23,7 +23,10 @@ Tryambaka we worship, sweet augmenter of prosperity.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- त्रि᳓-अम्बकम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - यजामहे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- सु-गन्धि᳓म् (नञ्सुभ्याम् पा॰ ६.२.१७२)
+- पुष्टि-व᳓र्धनम्
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

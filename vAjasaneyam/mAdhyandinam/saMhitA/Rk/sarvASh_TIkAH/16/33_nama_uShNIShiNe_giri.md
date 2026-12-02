@@ -27,6 +27,7 @@ Homage to the turbaned wanderer on the mountains, to the lord of pluckers homage
 
 - न᳓मः
 - उष्णीषि᳓णे
+- गिरि-चरा᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३))
 - कुलुञ्चा᳓नाम्
 - प᳓तये (णिच् पा॰ ३.१.३)
 - न᳓मः

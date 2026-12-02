@@ -42,6 +42,7 @@ may you be steadfast and manifold for this master of cattle!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- गो᳓-पतौ (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - स्यात (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - बह्वीः᳓
 </details>

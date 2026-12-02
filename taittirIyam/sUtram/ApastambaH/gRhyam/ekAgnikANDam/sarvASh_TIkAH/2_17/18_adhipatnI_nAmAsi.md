@@ -30,6 +30,7 @@ Thou art the great quarter, the lady paramount by name; of thee as such Brhaspat
 - त᳓स्याः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - बृ᳓हस्प᳓तिः
+- अ᳓धि-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - श्वित्रः᳓
 </details>
 

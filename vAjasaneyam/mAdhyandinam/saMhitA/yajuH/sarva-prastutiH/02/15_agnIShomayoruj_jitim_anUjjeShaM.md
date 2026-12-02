@@ -24,6 +24,7 @@ After the victory of Agni Soma may I obtain the victory. By impulse of sacrifici
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अग्नी᳓षो᳓मयोः
+- उ᳓त्-जितिम् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - जेषम्

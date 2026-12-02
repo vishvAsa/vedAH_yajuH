@@ -33,6 +33,7 @@ To the grandfathers entitled to the svadhā, svadhā, homage!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - पितामहे᳓भ्यः
+- स्वधायि᳓-भ्यः
 - स्वधा᳓
 - न᳓मः
 </details>

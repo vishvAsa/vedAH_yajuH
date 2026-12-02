@@ -24,6 +24,7 @@ Drink, Asvins, with your daily helps, the Gharma, strengthener of hearts. To him
 - हा᳓र्द्वानम्
 - अ᳓हः (उणा॰ १.१५६ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - दिवा᳓भिः
+- ऊति᳓-भिः
 - तन्त्रायि᳓णे
 - न᳓मः
 - द्या᳓वापृथिवी᳓भ्याम्

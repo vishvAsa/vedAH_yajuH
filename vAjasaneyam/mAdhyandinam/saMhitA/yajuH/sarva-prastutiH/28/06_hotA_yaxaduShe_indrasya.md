@@ -25,8 +25,12 @@ Let the Priest sacrifice to Night and Morning, the teeming Cows of Indra, Mighty
 
 - हो᳓ता (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - यक्षत्
+- उषे᳓
 - इ᳓न्द्रस्य (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- धेनू᳓
+- सु-दु᳓घे (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
 - मात᳓रा
+- मही᳓
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

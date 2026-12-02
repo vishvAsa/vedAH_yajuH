@@ -40,6 +40,7 @@ to him who hates us, whom we hate, unfriendly.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- दुःमित्रियाः᳓ (पादादावनिघातः पा॰ ८.१.२८)
 - त᳓स्मै
 - सन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - यः᳓

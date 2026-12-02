@@ -25,6 +25,7 @@ Surely the furtherance of strength pervaded all these existing worlds in all dir
 
 - वा᳓जस्य
 - नु᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- प्र-सवः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - बभूव (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - इमा᳓
@@ -37,8 +38,10 @@ Surely the furtherance of strength pervaded all these existing worlds in all dir
 - प᳓रि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - याति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - विद्वा᳓न्
+- प्र-जा᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - पु᳓ष्टिम् (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - वर्ध᳓यमानः
+- अस्मे᳓
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
@@ -49,11 +52,9 @@ Surely the furtherance of strength pervaded all these existing worlds in all dir
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - इद᳓म्
-- प्र-सवः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - बभव
 - य᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - रयि᳓म्
-- अस्मे᳓
 </details>
 <details><summary>उवट-टीका</summary>
 

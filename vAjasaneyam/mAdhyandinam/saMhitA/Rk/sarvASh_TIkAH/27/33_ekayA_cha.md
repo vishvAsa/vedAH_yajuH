@@ -39,7 +39,7 @@ Come thou with one, and ten, O Self-Existent! with two unto the sacrifice, and t
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - दश᳓-भिः
 - च (अनुदात्तम्, पा॰ ८.१.१८)
-- स्वभूत-इ᳓ति स्व-भूते
+- स्व-भूते (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - द्वा᳓भ्याम्
 - इष्ट᳓ये
 - विँशती᳓
@@ -50,6 +50,7 @@ Come thou with one, and ten, O Self-Existent! with two unto the sacrifice, and t
 - त्रिँश᳓ता
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - नियु᳓त्-भिः
+- वायो
 - इह᳓
 - ता᳓
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)

@@ -24,6 +24,8 @@ Go, both of you, by Svâhâ consecrated, to Ûrdhvanabhas, offspring of the Maru
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+- स्वा᳓हा-कृते (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- ऊर्ध्व᳓नभसम्
 - मारुत᳓म्
 - गच्छतम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

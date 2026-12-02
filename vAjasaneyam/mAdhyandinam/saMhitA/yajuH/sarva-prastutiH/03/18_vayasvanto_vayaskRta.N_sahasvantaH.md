@@ -25,8 +25,10 @@ We healthy, thee who givest health; we strong, thee author of our strength;
 
 - व᳓यस्वन्तः
 - वयस्कृ᳓तम्
+- वयः-कृ᳓तम्
 - स᳓हस्वन्तः
 - सहस्कृ᳓तम्
+- सहः-कृ᳓तम्
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

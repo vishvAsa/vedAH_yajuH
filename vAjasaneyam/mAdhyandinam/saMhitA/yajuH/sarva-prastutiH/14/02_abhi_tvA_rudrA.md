@@ -33,6 +33,7 @@ Let Rudras, Vasus welcome thee with praises: fill full these prayers for our pro
 - पीपिहि
 - सौ᳓भगाय
 - अश्वि᳓ना
+- अध्वर्यू᳓
 - सादयताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - इह᳓
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)

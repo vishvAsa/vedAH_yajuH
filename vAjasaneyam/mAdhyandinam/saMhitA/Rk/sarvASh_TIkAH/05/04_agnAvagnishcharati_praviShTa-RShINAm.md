@@ -28,6 +28,7 @@ Preserver from the curse, Son of the Rishis, Agni is active having entered Agni.
 - चरति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - ऋ᳓षीणाम्
 - पुत्रः᳓
+- अभिशस्ति-पा᳓वा
 - सः᳓
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - स्योनः᳓
@@ -37,6 +38,7 @@ Preserver from the curse, Son of the Rishis, Agni is active having entered Agni.
 - देवे᳓भ्यः (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - हव्य᳓म्
 - स᳓दम्
+- अ᳓प्र-युच्छन्
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>

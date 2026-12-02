@@ -36,6 +36,7 @@ the plava-bird, the cormorant, the fish: those belong to the lord of streams;
 - मद्गुः᳓ (उणा॰ १.७ उ, प्रत्ययस्वरः पा॰ ३.१.३)
 - म᳓त्स्यः
 - ते᳓
+- नदी-पत᳓ये
 </details>
 
 <details><summary>उवट-टीका</summary>

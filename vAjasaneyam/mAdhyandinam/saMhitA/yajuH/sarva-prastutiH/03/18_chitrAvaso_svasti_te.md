@@ -33,6 +33,7 @@ O you whose wealth is wondrous, may I attain your far shore in safety.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - चि᳓त्रावसो
+- चि᳓त्र-वसो
 - स्वस्ति᳓ (उणा॰ ४.१८० ति, प्रत्ययस्वरः पा॰ ३.१.३)
 - ते᳓
 - पार᳓म्

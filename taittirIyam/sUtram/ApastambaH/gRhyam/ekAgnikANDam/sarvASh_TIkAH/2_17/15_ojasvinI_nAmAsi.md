@@ -30,6 +30,7 @@ Thou art the southern quarter, the mighty by name; of thee as such Indra is the 
 - त᳓स्याः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- अ᳓धि-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - पृ᳓दाकुः
 </details>
 

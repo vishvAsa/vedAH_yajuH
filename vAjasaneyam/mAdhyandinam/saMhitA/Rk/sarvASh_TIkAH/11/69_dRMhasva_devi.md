@@ -80,6 +80,7 @@ may this offering be pleasing to the gods; uninjured, rise up in this sacrifice.
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- स्व-ध᳓या (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - देवा᳓नाम् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - अस्मि᳓न्न्
 </details>

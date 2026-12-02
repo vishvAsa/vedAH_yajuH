@@ -34,6 +34,7 @@ Who knoweth this world's central point? Who knoweth the heaven, the earth, and t
 - कः᳓
 - वेद (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - चन्द्र᳓मसम्
+- यतः-जाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

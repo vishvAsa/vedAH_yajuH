@@ -47,6 +47,11 @@ For Agni with the frontline, a red-streaked draft-ox;
 अ॒ग्नये॑ । अनी॑कवत॒ इत्यनी॑क-व॒ते॒ । रोहि॑ताञ्जि॒रिति॒ रोहि॑त-अ॒ञ्जिः॒ । अ॒न॒ड्वान् ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- अ᳓नीक-वते (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+</details>
+
 <details><summary>उवट-टीका</summary>
 
 अग्नये इति स्पष्टार्थः॥ ५९॥

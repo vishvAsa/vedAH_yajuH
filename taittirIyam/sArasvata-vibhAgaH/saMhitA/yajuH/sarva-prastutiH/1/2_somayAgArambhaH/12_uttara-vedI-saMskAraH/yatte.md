@@ -30,6 +30,7 @@ Whatsoever unapproached, holy name is thine, [1] therewith I take thee up.
 
 - य᳓त्
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
+- अ᳓ना-धृष्टम्
 - ना᳓म (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - यज्ञि᳓यम्
 - ते᳓न

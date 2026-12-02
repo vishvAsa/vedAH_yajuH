@@ -45,6 +45,7 @@ The god Savitr the giver of brightness.
 - देवः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - सविता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
 - व᳓सोः
+- वसु-दा᳓वा
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

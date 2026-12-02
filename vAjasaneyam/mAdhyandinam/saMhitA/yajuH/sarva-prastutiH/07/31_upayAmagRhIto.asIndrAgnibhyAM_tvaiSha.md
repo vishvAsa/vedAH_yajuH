@@ -23,6 +23,7 @@ Taken upon a base art thou. For Indra-Agni thee. This is thy dwelling. Thee for 
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उपयाम᳓गृहीतः
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - एषः᳓
@@ -39,7 +40,9 @@ Taken upon a base art thou. For Indra-Agni thee. This is thy dwelling. Thee for 
 
 - अस्य᳓
 - पात᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- इन्द्राग्नि᳓-भ्याम्
 - ते᳓
+- इन्द्राग्नि᳓-भ्याम्
 </details>
 <details><summary>उवट-टीका</summary>
 

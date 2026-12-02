@@ -46,7 +46,11 @@ Thee that art winner of Brahmans, winner of nobles, winner of fair offspring, wi
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- ब्रह्म-व᳓निम्
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- क्षत्र-व᳓निम्
+- सुप्रजा-व᳓निम्
+- रायस्पोष-व᳓निम्
 - प᳓रि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - ऊहामि
 </details>

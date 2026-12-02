@@ -81,6 +81,7 @@ may Tvaṣṭṛ, the good giver, distribute wealth; may he wipe smooth whatever
 - मार्ष्टु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - तन्वः᳙
 - य᳓त्
+- वि᳓-लिष्टम् (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>

@@ -116,6 +116,7 @@ For strength to go to the heaven.
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- सुवः-गे᳓याय
 - श᳓क्त्यै (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 

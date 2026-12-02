@@ -39,6 +39,7 @@ Idâ, delightful, worshipful, loveable, splendid, shining One, Inviolable, full 
 - ना᳓मानि (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - देवे᳓भ्यः (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - मा (अनुदात्तम्, पा॰ ८.१.२३)
+- सु-कृ᳓तम्
 - ब्रूतात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
@@ -51,7 +52,6 @@ Idâ, delightful, worshipful, loveable, splendid, shining One, Inviolable, full 
 - इळ᳓ॆ
 - अध्ये
 - देवे᳓षु (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
-- सु-कृ᳓तम्
 - व्रतात्
 </details>
 <details><summary>उवट-टीका</summary>

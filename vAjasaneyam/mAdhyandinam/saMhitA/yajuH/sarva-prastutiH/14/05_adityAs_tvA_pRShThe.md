@@ -31,6 +31,7 @@ Upon the back of Aditi I lay thee the sky's supporter, pillar of the Quarters, Q
 - धर्त्री᳓म् (उदात्तयणो हल्पूर्वात् पा॰ ६.१.१७४)
 - विष्ट᳓म्भनीम्
 - दिशा᳓म् (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+- अ᳓धि-पत्नीम् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - भु᳓वनानाम्
 </details>
 <details><summary>पदपाठः - काण्वः</summary>

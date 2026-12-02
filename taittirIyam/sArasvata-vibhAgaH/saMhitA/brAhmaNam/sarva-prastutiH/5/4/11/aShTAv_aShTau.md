@@ -71,6 +71,7 @@ cattle have eight half-hooves;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अष्ट-श᳓फाः
 - पश᳓वः
 </details>
 </details>

@@ -34,7 +34,7 @@ Bestowing splendour, length of life, increase of wealth, and conquering power, T
 - जै᳓त्राय
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - विशतात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-- ऊँ-इ᳓त्यूँ
+- ऊँ
 - मा᳓म्
 </details>
 <details><summary>पदपाठः - काण्वः</summary>

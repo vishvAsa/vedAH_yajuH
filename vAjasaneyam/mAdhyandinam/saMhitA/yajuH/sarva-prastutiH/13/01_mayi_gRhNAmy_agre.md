@@ -38,6 +38,7 @@ In me I take first Agni, For increase of wealth, for good offspring with noble h
 - अग्नि᳓म् (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - रायः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - पो᳓षाय (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- सुप्रजाः-त्वा᳓य (त्व प्रत्ययस्वरः पा॰ ३.१.३)
 - सु-वी᳓र्य्याय
 </details>
 
@@ -49,6 +50,11 @@ In me I take first Agni, For increase of wealth, for good offspring with noble h
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 मयि॑ । गृ॒ह्णा॒मि॒ । अग्रे॑ । अ॒ग्निम् । रा॒यः । पोषा॑य । सु॒प्र॒जा॒स्त्वायेति॑ सुप्रजाः-त्वाय॑ । सु॒वीर्या॒येति॑ सु-वीर्या॑य ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- सु-वी᳓र्याय
 </details>
 
 <details><summary>उवट-टीका</summary>

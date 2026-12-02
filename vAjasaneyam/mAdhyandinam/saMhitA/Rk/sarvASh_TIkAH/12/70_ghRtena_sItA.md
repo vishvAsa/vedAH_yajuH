@@ -91,6 +91,7 @@ swelling with honey, with milk, a share of nourishment, turn toward us, o furrow
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - स᳓म्-अक्ता (गतिरनन्तरः पा॰ ६.२.४९)
+- अभि-आ᳓ववृत्स्व (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>

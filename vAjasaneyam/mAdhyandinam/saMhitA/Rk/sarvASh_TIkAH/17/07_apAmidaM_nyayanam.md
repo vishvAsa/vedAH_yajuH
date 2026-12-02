@@ -55,7 +55,9 @@ let your missiles burn others than us; purifier, be auspicious to us.
 
 - अपा᳓म् (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - इद᳓म्
+- नि-अ᳓यनम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - समुद्र᳓स्य
+- नि-वे᳓शनम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - अन्या᳓न्
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - अस्म᳓त्
@@ -80,6 +82,7 @@ let your missiles burn others than us; purifier, be auspicious to us.
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - अन्य᳓म्
+- अस्म᳓-भ्यम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>

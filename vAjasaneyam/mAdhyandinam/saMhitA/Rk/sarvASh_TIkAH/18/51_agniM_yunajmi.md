@@ -58,6 +58,7 @@ by him may we fly to the summit of the ruddy one, ascending light in the highest
 - श᳓वसा
 - घृते᳓न (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - दिव्य᳓म्
+- सु-पर्ण᳓म् (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - व᳓यसा
 - बृह᳓न्तम्
 - ते᳓न
@@ -87,6 +88,7 @@ by him may we fly to the summit of the ruddy one, ascending light in the highest
 - पतेम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - सु᳓वः (पा॰ ६.१.१८६)
 - ना᳓के
+- उत्-तमे᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>

@@ -55,7 +55,7 @@ Invoked, the carrier [praising] with reverence Agni, while the ladles proceed at
 
 - अ᳓च्छ
 - अय᳓म्
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - श᳓वसा
 - घृते᳓न (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - ईडानः᳓
@@ -63,6 +63,7 @@ Invoked, the carrier [praising] with reverence Agni, while the ladles proceed at
 - अग्नि᳓म् (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - स्रु᳓चः
 - अध्वरे᳓षु
+- प्रय᳓त्-सु
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>

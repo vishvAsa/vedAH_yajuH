@@ -29,6 +29,7 @@ Pure be the world where the Pitrs sit.
 
 - शु᳓न्धताम् (पादादावनिघातः पा॰ ८.१.२८; शप् अनुदात्त पा॰ ३.१.४)
 - लोकः᳓
+- पितृ-स᳓दनः
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

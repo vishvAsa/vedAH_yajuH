@@ -66,14 +66,17 @@ He, fashioning himself according to the limbs, according to the seasons—do not
 - भुरण्यु᳓म्
 - अग्नि᳓म् (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - ईडे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- पूर्व᳓-चित्तिम्
 - न᳓मः-भिः
 - सः᳓
 - प᳓र्व-भिः (उनर्वन्नन्तानाम् फि॰ २.९)
+- ऋतु-शः᳓ (समासस्य पा॰ ६.१.२२३)
 - क᳓ल्पमानः (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
 - गा᳓म्
 - मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - हिँसीः
 - अ᳓दितिम्
+- वि-रा᳓जम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -87,7 +90,7 @@ He, fashioning himself according to the limbs, according to the seasons—do not
 - इ᳓न्द्रम् (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - इळ᳓ॆ
 - न᳓म-भिः
-- ऋतुश᳓
+- अतु-शः᳓ (समासस्य पा॰ ६.१.२२३)
 - विरा᳓जम्
 </details>
 
@@ -98,6 +101,7 @@ He, fashioning himself according to the limbs, according to the seasons—do not
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- पूर्व᳓-चित्तौ
 - मा (अनुदात्तम्, पा॰ ८.१.२३)
 </details>
 

@@ -28,6 +28,7 @@ Be thou for us a liberal Prince, Giver and Lord of precious things.
 - सूरिः᳓
 - मघ᳓-वा (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - व᳓सु-पते (पत्यावैश्वर्ये पा॰ ६.२.१८)
+- व᳓सु-दावन् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

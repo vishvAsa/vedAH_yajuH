@@ -23,6 +23,7 @@ Thee luminous, bright with eyes, thee who illumest the sky, the earth, and air's
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- रश्मि-व᳓तीम् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - भा᳓स्वतीम् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - या᳓

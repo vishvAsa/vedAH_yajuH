@@ -25,6 +25,7 @@ The Sovran Lord of living things, he upon whom the worlds depend, Mighty, the mi
 
 - यः᳓
 - भूता᳓नाम् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- अ᳓धि-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - य᳓स्मिन्
 - लोकाः᳓
 - अ᳓धि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)

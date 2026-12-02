@@ -32,6 +32,7 @@ as a gourd from its stem, may I be freed from death, not from immortality.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उर्वारुक᳓म्-इव (इव अनुदात्तम् पा॰ ८.१.१८)
 - ब᳓न्धनात्
 - मृत्योः᳓ (क्तिच् चितः पा॰ ६.१.१६३)
 - मुक्षीय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)

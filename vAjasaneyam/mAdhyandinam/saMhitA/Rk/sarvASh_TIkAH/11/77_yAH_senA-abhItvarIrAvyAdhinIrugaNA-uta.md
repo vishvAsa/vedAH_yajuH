@@ -51,6 +51,8 @@ and whoever are thieves, whoever are robbers, those I place into your mouth, o A
 
 - याः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
 - से᳓नाः
+- अभि-इ᳓त्वरीः
+- आ-व्याधि᳓नीः
 - उ᳓गणाः
 - उत᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - ये᳓

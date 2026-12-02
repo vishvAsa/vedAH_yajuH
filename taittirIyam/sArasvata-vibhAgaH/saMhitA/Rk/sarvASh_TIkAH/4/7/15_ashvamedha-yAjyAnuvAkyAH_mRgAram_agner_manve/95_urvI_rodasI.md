@@ -37,9 +37,11 @@ Distressed, I praise Heaven and Earth, I call upon [them] repeatedly: do ye two 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - उ᳓र्वी
+- रोदसी
 - व᳓रिवः
 - कृणोतम्
 - क्षे᳓त्रस्य
+- पत्नी
 - अ᳓धि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - ब्रूयातम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)

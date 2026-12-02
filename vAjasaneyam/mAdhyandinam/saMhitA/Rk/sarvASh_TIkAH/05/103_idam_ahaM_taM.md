@@ -53,6 +53,7 @@ Here I cast out the charm of magic power buried for me by equal or unequal.
 - समानः᳓
 - य᳓म्
 - अ᳓समानः (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
+- नि-चखा᳓न (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - माध्यन्दिन-ब्राह्मणम्)</summary>

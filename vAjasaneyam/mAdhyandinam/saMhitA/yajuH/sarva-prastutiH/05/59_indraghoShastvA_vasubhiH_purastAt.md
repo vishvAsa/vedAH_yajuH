@@ -32,6 +32,7 @@ May the cry of Indra guard thee in front with the Vasus;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- इन्द्रघोषः᳓
 - पुर᳓स्तात्
 - पातु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -43,6 +44,7 @@ May the cry of Indra guard thee in front with the Vasus;
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- इन्द्र-घोषः᳓ (समासस्य पा॰ ६.१.२२३)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - व᳓सु-भिः
 </details>

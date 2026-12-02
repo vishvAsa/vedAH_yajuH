@@ -20,6 +20,7 @@ That man is lord of endless strength whom thou protectest in the fight, Agni, or
 
 - य᳓म्
 - अग्ने
+- पृत्-सु᳓
 - म᳓र्त्यम्
 - अ᳓वाः
 - वा᳓जेषु

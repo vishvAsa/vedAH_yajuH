@@ -57,6 +57,7 @@ in that firmament I deposit Agni, whom the Manus called 'having strewn grass'.
 - य᳓म्
 - आहुः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ३.१.३)
 - म᳓नवः
+- स्तीर्ण᳓-बर्हिषम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>

@@ -37,6 +37,7 @@ May Sky, Earth, Air, and Wind supply each failing and defect of thine: May Sûry
 - सह᳓ (एवादीनामन्तः फि॰ ४.१४)
 - लोक᳓म्
 - कृणोतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- साधु-या᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

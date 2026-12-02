@@ -42,7 +42,9 @@ Taken upon a base art thou. Thee for the Asvins. Thee for Sarasvatî, and thee f
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उपयाम-गृ᳓हीतः
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- अश्वि᳓-भ्याम्
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - स᳓रस्वत्यै
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
@@ -69,7 +71,7 @@ Taken upon a base art thou. Thee for the Asvins. Thee for Sarasvatî, and thee f
 - वि-पिपाना᳓ (समासस्य पा॰ ६.१.२२३)
 - शभः᳓
 - इ᳓न्द्रम् (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
-- क᳓र्मस्तिि
+- क᳓र्मस्ति
 - क᳓र्म-सु
 - पुत्र᳓म्-इव (इव अनुदात्तम् पा॰ ८.१.१८)
 - पित᳓रो
@@ -81,6 +83,7 @@ Taken upon a base art thou. Thee for the Asvins. Thee for Sarasvatî, and thee f
 - त्रि᳓
 - अ᳓पिबः (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.४.७१)
 - स᳓रस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- मघवन्
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - माध्यन्दिन-ब्राह्मणम्)</summary>

@@ -44,6 +44,7 @@ Under thy guidance, in thy keeping, Hero! the singers serve, skilled in fair sac
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - विवासन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - कव᳓यः
+- सु-यज्ञाः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - माध्यन्दिन-ब्राह्मणम्)</summary>

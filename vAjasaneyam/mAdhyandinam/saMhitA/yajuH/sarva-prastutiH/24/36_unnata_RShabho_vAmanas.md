@@ -32,6 +32,7 @@ an elevated one, a bull, a dwarf: these belong to Indra and Viṣṇu;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उत्-नतः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
 - ऋषभः᳓
 - वामनः᳓
 - ते᳓

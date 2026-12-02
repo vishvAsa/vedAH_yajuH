@@ -53,6 +53,7 @@ with mead she shall convey the realms, the faculty for Indra by the paths.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- तनू-पा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - भिष᳓जा
 - सुते᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - अश्वि᳓ना
@@ -69,11 +70,6 @@ with mead she shall convey the realms, the faculty for Indra by the paths.
 <details><summary>पदपाठः - काण्वः</summary>
 
 त॒न॒पेति॑ त॒नू॒ऽपा। भि॒षजा॑। सु॒ते। अ॒श्विना॑। उ॒भा। सर॑स्वती। मध्वा॑। रजाँ॑सि। इ॒न्द्रि॒यम्। इन्द्रा॑य। प॒थिभि॒रिति॑ प॒थिऽभिः॑। व॒हा॒न्। २।
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
-
-- तनू-पा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>

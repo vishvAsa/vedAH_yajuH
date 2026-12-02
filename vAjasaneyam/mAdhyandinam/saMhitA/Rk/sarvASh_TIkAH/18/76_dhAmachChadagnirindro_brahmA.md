@@ -18,6 +18,7 @@ Home-hider Agni, Indra, and Brahma, and bright Brihaspati— May the All Gods, o
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- धाम-छ᳓त् (समासस्य पा॰ ६.१.२२३)
 - अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - ब्रह्मा᳓

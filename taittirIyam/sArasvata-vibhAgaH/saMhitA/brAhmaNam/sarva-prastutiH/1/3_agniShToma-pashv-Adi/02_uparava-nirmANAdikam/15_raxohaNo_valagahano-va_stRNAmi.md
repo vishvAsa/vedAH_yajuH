@@ -32,6 +32,8 @@ I scatter you whom Vishnu loves, killers of fiends and wicked charms.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- रक्षः-ह᳓नः
+- वलग-ह᳓नः
 - अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - स्तृणामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वैष्णवा᳓न् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
@@ -46,6 +48,7 @@ I scatter you whom Vishnu loves, killers of fiends and wicked charms.
 
 - रक्षोह᳓णः
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
+- बलग-ह᳓नः
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

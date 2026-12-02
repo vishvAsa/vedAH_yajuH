@@ -47,6 +47,7 @@ To Tvaṣṭṛ of manifold forms, svāhā!
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- पुरु-रू᳓पाय
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 

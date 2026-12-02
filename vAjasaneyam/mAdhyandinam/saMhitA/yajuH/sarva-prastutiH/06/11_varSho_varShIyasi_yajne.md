@@ -23,7 +23,9 @@ O Great One, lead the sacrifice's master on to a sacrifice of loftier order.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- व᳓र्षो
 - यज्ञे᳓ (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- यज्ञ᳓-पतिम् (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - धाः
 </details>
 <details><summary>पदपाठः - काण्वः</summary>

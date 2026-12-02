@@ -42,6 +42,7 @@ fire is the remedy for cold; the earth is the great receptacle."
 - हिम᳓स्य
 - भेषज᳓म्
 - भू᳓मिः
+- आव᳓पनम्
 - मह᳓त्
 </details>
 

@@ -20,6 +20,7 @@ O Agni Kavyavâhana, cause us to praise before the Gods, As our associate meet f
 
 - य᳓म्
 - अग्ने
+- कव्य-वाहन (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - त्व᳓म्
 - चित् (अनुदात्तम्, पा॰ ८.१.१८)
 - म᳓न्यसे (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; दिवादिभ्यः श्यन् पा॰ ३.१.६९, पा॰ ६.१.१९७)
@@ -28,6 +29,7 @@ O Agni Kavyavâhana, cause us to praise before the Gods, As our associate meet f
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - गीः-भिः᳓
 - श्रवा᳓य्यम्
+- देव-त्रा᳓ (समासस्य पा॰ ६.१.२२३)
 - पनय
 - यु᳓जम्
 </details>

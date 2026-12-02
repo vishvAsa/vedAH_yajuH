@@ -30,6 +30,7 @@ When the fourth sacrifice reaches the oblation, accepted offering which hath bee
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - त᳓तः (निपाता आद्युदात्ताः फि॰ ४.१२)
 - वाकाः᳓
+- आ-शि᳓षः
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - जुषन्ताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

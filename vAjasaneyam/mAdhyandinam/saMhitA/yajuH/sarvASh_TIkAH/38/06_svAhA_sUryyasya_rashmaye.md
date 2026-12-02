@@ -45,6 +45,7 @@ All-hail to the rain-winning beam of the Sun!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 - सू᳓र्यस्य
 - रश्म᳓ये (मयट् प्रत्ययस्वरः पा॰ ३.१.३)
+- वृष्टि-व᳓नये
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>

@@ -53,9 +53,11 @@ his arrows have vanished, an empty sheath is his quiver.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- वि᳓-ज्यम् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - ध᳓नुः
 - कपर्द्दि᳓नः
 - वि᳓-शल्यः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- बा᳓ण-वान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - उत᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - अ᳓नेशन् (पा॰ ६.४.७१)
 - अस्य (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
@@ -63,6 +65,7 @@ his arrows have vanished, an empty sheath is his quiver.
 - इ᳓षवः
 - आभुः᳓
 - अस्य (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
+- निषङ्ग-धिः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -78,6 +81,7 @@ his arrows have vanished, an empty sheath is his quiver.
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - कपर्दि᳓नः
+- नि-सङ्ग᳓थिः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>

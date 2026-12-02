@@ -92,6 +92,7 @@ Here let the Asvins, the Adhvaryus, seat thee.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अश्वि᳓ना
+- अध्वर्यू᳓
 - सादयताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - इह᳓
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)

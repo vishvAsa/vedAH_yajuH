@@ -69,6 +69,7 @@ and whatever arrows are in your hand, O lord, cast them away.
 - इ᳓षवः
 - प᳓रा (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - ताः᳓
+- भगवः
 - वप (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -85,6 +86,7 @@ and whatever arrows are in your hand, O lord, cast them away.
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - आ᳓र्त्नियोः
+- भग-वः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>

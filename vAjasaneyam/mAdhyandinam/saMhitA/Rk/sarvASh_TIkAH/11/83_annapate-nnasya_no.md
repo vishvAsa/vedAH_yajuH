@@ -74,6 +74,7 @@ advance the giver further and further; bestow nourishment upon our two-footed an
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓न्न-पते (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - अ᳓न्नस्य
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - देहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -97,7 +98,6 @@ advance the giver further and further; bestow nourishment upon our two-footed an
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- अ᳓न्नपत (पादादावनिघातः पा॰ ८.१.२८)
 - विश्व᳓-कर्मणे (बहुव्रीहौ विश्वं संज्ञायाम् पा॰ ६.२.१०६)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
@@ -110,6 +110,7 @@ advance the giver further and further; bestow nourishment upon our two-footed an
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- प्र-दाता᳓रम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (तृच् प्रत्ययस्वरः पा॰ ३.१.३))
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>

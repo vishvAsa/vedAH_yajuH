@@ -38,6 +38,7 @@ Indra and Bṛhaspati with the two thighs,
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - इ᳓न्द्राबृ᳓हस्प᳓ती इ᳓ती᳓न्द्राबृ᳓हस्प᳓ती
+- ऊरु᳓-भ्याम्
 </details>
 
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
@@ -47,7 +48,7 @@ Indra and Bṛhaspati with the two thighs,
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
-- इ᳓न्द्राबृ᳓हस्प᳓ती इ᳓ती᳓न्द्रा-बृहस्प᳓ती
+- इ᳓न्द्रा-बृहस्प᳓ती (देवताद्वन्द्वे च पा॰ ६.२.१४१)
 </details>
 
 <details><summary>उवट-टीका</summary>

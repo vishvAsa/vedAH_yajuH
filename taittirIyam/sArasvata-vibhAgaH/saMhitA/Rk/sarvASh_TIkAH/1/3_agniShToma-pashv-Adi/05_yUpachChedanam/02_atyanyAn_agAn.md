@@ -43,6 +43,7 @@ So I welcome thee, that art of Visnu, for the sacrifice to the gods.
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - जुषे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वैष्णव᳓म्
+- देव-यज्या᳓यै
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

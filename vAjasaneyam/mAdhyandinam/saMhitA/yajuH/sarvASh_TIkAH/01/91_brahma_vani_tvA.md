@@ -41,6 +41,8 @@ He adds: 'Thee, devoted to the Brahman, devoted to the kshatra, devoted to the (
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- क्षत्र-व᳓नि
+- सजात-व᳓नि
 - उ᳓प-दधामि (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 

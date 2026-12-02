@@ -62,6 +62,11 @@ become purifying and auspicious to us!
 हि॒मस्य॑ । त्वा॒ । ज॒रायु॑णा । अग्ने॑ । परीति॑ । व्य॒या॒म॒सि॒ ॥ पा॒व॒कः । अ॒स्मभ्य॒मित्य॒स्म-भ्य॒म् । शि॒वः । भ॒व॒ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- अस्म᳓-भ्यम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
 (Non-differing pada-s from the almost identical VS-M-17.5)

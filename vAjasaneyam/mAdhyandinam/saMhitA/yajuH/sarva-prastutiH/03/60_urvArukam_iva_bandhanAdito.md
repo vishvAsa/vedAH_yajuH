@@ -23,6 +23,7 @@ As from its stem a cucumber, hence and not thence may I be loosed.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उर्वारुक᳓म्-इव (इव अनुदात्तम् पा॰ ८.१.१८)
 - ब᳓न्धनात्
 - इतः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - मुक्षीय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)

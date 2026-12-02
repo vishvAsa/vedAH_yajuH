@@ -28,6 +28,7 @@ Thee on Gods’ sacrificial ground with stallion's dung I fumigate.
 - वृ᳓ष्णः (उणा॰ १.१५४ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - शक्ना᳓
 - धूपयामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- देव-य᳓जने
 - पृथिव्याः᳓
 </details>
 <details><summary>पदपाठः - काण्वः</summary>

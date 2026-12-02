@@ -23,6 +23,7 @@ Thou art the goodly-pinioned Bird: go skyward, soar to heavenly light.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सु-पर्णः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - गरु᳓त्मान् (मतुप् प्रत्ययस्वरः पा॰ ३.१.३)
 - दि᳓वम्

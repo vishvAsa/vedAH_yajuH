@@ -27,6 +27,7 @@ Conquer mine enemies, the men who challenge me do thou subdue. Conquer thou all 
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 - अ᳓रातीः
 - स᳓हस्व (शप् अनुदात्त पा॰ ३.१.४)
+- पृतना-यतः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (शतुरनुमो नद्यजादी पा॰ ६.१.१७३))
 - स᳓हस्व (शप् अनुदात्त पा॰ ३.१.४)
 - स᳓र्वम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - पाप्मा᳓नम्
@@ -42,6 +43,7 @@ Conquer mine enemies, the men who challenge me do thou subdue. Conquer thou all 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - इमाः᳓
+- अभि᳓मातीः
 - ओ᳓षधे
 </details>
 <details><summary>उवट-टीका</summary>

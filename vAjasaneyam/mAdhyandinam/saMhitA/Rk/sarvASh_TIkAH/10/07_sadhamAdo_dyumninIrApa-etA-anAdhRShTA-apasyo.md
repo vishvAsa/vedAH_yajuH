@@ -65,6 +65,7 @@ Varuṇa made a dwelling in the rivers, the child of the waters, within the most
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सध-मा᳓दः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 - द्युम्नि᳓नीः
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - एताः᳓ (क्त प्रत्ययस्वरः पा॰ ३.१.३)
@@ -74,8 +75,11 @@ Varuṇa made a dwelling in the rivers, the child of the waters, within the most
 - पस्त्या᳙सु
 - चक्रे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - व᳓रुणः (उनर्वन्नन्तानाम् फि॰ २.९)
+- सध᳓-स्थम्
 - अपा᳓म् (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - शि᳓शुः
+- मातृ᳓-तमासु (तमप् पित् अनुदात्तः पा॰ ३.१.४)
+- अन्तः᳓
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -91,9 +95,9 @@ Varuṇa made a dwelling in the rivers, the child of the waters, within the most
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - ऊ᳓र्जः
+- अ᳓नि-भृष्टाः
 - अपस्यु᳓वः
 - व᳓सानः
-- अन्तः᳓
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>

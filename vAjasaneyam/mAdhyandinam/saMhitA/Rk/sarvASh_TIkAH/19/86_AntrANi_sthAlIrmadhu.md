@@ -73,6 +73,7 @@ the spleen is like a falcon's wing through their wondrous powers; the chair is t
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - प्लीहा᳓
 - श᳓चीभिः
+- आ-सन्दी᳓ (समासस्य पा॰ ६.१.२२३)
 - ना᳓भिः
 - उद᳓रम्
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)

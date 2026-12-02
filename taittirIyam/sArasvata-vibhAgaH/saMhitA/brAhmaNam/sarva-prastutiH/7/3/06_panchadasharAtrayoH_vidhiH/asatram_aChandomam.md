@@ -35,9 +35,11 @@ There can be no Sattra where there is no Chandoma;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ-सत्त्रम्
 - वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - एत᳓त्
 - य᳓त्
+- अ-छन्दोम᳓म् (नञ्सुभ्याम् पा॰ ६.२.१७२)
 </details>
 </details>
 

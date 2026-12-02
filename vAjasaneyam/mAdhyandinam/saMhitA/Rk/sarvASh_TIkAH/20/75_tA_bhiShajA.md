@@ -48,6 +48,7 @@ and that slayer of Vṛtra with hundredfold resource, placed faculty in Indra.
 - सु-दु᳓घा (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
 - स᳓रस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - सः᳓
+- वृत्र-हा᳓ (समासस्य पा॰ ६.१.२२३)
 - शत᳓क्रतुः
 - इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - दधुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -61,7 +62,6 @@ and that slayer of Vṛtra with hundredfold resource, placed faculty in Indra.
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- वृत्र-हा᳓ (समासस्य पा॰ ६.१.२२३)
 - दधुः᳓
 </details>
 

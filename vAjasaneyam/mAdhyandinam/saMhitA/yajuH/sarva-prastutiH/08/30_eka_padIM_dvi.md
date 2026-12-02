@@ -23,7 +23,12 @@ Let the worlds praise her uniped and biped, three-footed and four-footed and eig
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- ए᳓क-पदीम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- द्वि-प᳓दीम्
+- त्रि-प᳓दीम्
 - च᳓तुष्पदीम्
+- च᳓तुः-पदीम्
+- अष्टा᳓-पदीम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - भु᳓वना
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - प्रथन्ताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -36,7 +41,6 @@ Let the worlds praise her uniped and biped, three-footed and four-footed and eig
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- त्रि-प᳓दीम्
 - च᳓तुष्पदम्
 - च᳓तु
 - प्रायन्ताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)

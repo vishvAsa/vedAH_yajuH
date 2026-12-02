@@ -25,6 +25,7 @@ To him of mighty wealth we pray.
 
 - त᳓म्
 - ईमहे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- महा-गय᳓म् (समासस्य पा॰ ६.१.२२३)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

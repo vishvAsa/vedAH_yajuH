@@ -59,6 +59,7 @@ the eyelashes are woven with wheat and jujubes; they put on the white and black 
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अश्वि᳓-भ्याम्
 - च᳓क्षुः
 - अमृ᳓तम्
 - ग्र᳓हाभ्याम् (वृषादीनां च पा॰ ६.१.२०३)
@@ -74,7 +75,7 @@ the eyelashes are woven with wheat and jujubes; they put on the white and black 
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - शुक्र᳓म्
 - अ᳓सितम्
-- वसाते-इ᳓ति वसाते
+- वसाते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>

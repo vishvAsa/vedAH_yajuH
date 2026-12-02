@@ -36,9 +36,12 @@ You two whom Vishnu loves, who kill fiends and ill charms do I lay down.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - रक्षोह᳓णौ
+- रक्षः-ह᳓नौ
 - वाम् (अनुदात्तम्, पा॰ ८.१.२०)
+- बलग-ह᳓नौ
 - उ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - दधामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- वैष्णवी᳓
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - माध्यन्दिन-ब्राह्मणम्)</summary>

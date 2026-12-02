@@ -48,7 +48,7 @@ That body of yours, to be striven for, O Indra and Varuna, with that do ye free 
 
 - या᳓
 - वाम् (अनुदात्तम्, पा॰ ८.१.२०)
-- इ᳓न्द्रा-वरुणा (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- इन्द्रा-वरुणा
 - यतव्या᳙ (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - तनूः᳓ (उणा॰ १.७ उ, प्रत्ययस्वरः पा॰ ३.१.३)
 - त᳓या (वृषादीनां च पा॰ ६.१.२०३)
@@ -90,7 +90,7 @@ that strong [body of yours, O Indra and Varuna, with that do ye free him from tr
 
 - या᳓
 - वाम् (अनुदात्तम्, पा॰ ८.१.२०)
-- इ᳓न्द्रा-वरुणा (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- इन्द्रा-वरुणा
 - सहस्या᳙ (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - तनूः᳓ (उणा॰ १.७ उ, प्रत्ययस्वरः पा॰ ३.१.३)
 - त᳓या (वृषादीनां च पा॰ ६.१.२०३)
@@ -131,7 +131,7 @@ that strong [body of yours, O Indra and Varuna, with that do ye free him from tr
 
 - या᳓
 - वाम् (अनुदात्तम्, पा॰ ८.१.२०)
-- इ᳓न्द्रा-वरुणा (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- इन्द्रा-वरुणा
 - रक्षस्या᳙ (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - तनूः᳓ (उणा॰ १.७ उ, प्रत्ययस्वरः पा॰ ३.१.३)
 - त᳓या (वृषादीनां च पा॰ ६.१.२०३)
@@ -172,7 +172,7 @@ that strong [body of yours, O Indra and Varuna, with that do ye free him from tr
 
 - या᳓
 - वाम् (अनुदात्तम्, पा॰ ८.१.२०)
-- इ᳓न्द्रा-वरुणा (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- इन्द्रा-वरुणा
 - तेजस्या᳙ (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - तनूः᳓ (उणा॰ १.७ उ, प्रत्ययस्वरः पा॰ ३.१.३)
 - त᳓या (वृषादीनां च पा॰ ६.१.२०३)
@@ -227,7 +227,7 @@ That disease of yours, O Indra and Varuna, that is in the fire, that of yours I 
 
 - यः᳓
 - वाम् (अनुदात्तम्, पा॰ ८.१.२०)
-- इन्द्रावरुणावि᳓तीन्द्रा-वरुणौ
+- इन्द्रा-वरुणौ
 - अग्नौ᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - स्रा᳓मः
 - त᳓म्
@@ -269,7 +269,8 @@ that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [th
 
 - यः᳓
 - वाम् (अनुदात्तम्, पा॰ ८.१.२०)
-- इ᳓न्द्रा-वरुणा (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- इन्द्रा-वरुणा
+- द्विपा᳓त्-सु
 - पशु᳓षु
 </details>
 
@@ -301,6 +302,11 @@ that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [th
 चतु॑ष्पा॒त्स्विति॒ चतु॑ष्पात्-सु॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च᳓तुष्पात्-सु
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 'यश्चतुष्पात्सु पशुषु स्रामः' इति तृतीये । स्वरवर्जं पूर्ववत् । गवादयः चतुष्पादः ।
@@ -327,6 +333,11 @@ that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [th
 <details><summary>पद-पाठः</summary>
 
 गो॒ष्ठ इति॑ गो-स्थे ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- गो-स्थे᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -392,7 +403,7 @@ that disease of yours, O Indra and Varuna, that is in the two-footed cattle, [th
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
-- अप्स्वि᳓त्यप्-सु
+- अप्-सु᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

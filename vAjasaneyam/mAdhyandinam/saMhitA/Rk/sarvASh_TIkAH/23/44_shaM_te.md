@@ -31,8 +31,10 @@ Well be it with thine upper parts, well be it with the parts below! Well he it w
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अ᳓वरेभ्यः (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 - श᳓म्
+- अस्थ᳓-भ्यः
 - मज्ज᳓-भ्यः
 - श᳓म्
+- ऊँ
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - तन्वै᳓ (उदात्तयणो हल्पूर्वात् पा॰ ६.१.१७४)
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
@@ -45,7 +47,6 @@ Well be it with thine upper parts, well be it with the parts below! Well he it w
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - गात्रे᳓भ्यः
-- अस्थ᳓भ्य
 - तन्व᳙म्
 </details>
 <details><summary>उवट-टीका</summary>

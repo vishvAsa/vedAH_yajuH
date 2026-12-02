@@ -30,6 +30,7 @@ Be ye pure for the divine rite, the sacrifice to the gods.
 - शु᳓न्धध्वम् (पादादावनिघातः पा॰ ८.१.२८)
 - दै᳓व्याय
 - क᳓र्मणे
+- देव-यज्या᳓यै
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

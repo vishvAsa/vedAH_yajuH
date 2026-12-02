@@ -28,6 +28,7 @@ On the air's back may Visvakarman set thee luminous.
 - सादयतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अन्त᳓रिक्षस्य
 - पृष्ठे᳓
+- ज्यो᳓तिः-मतीम् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

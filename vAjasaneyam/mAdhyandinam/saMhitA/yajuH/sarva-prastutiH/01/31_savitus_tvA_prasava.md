@@ -24,6 +24,7 @@ By Savitar's impulsion do I cleanse thee, with flawless strainer, with the rays 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - सवितुः᳓ त्वा
+- प्र-सवे᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - पुनामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अ᳓च्छिद्रेण

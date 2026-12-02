@@ -46,6 +46,7 @@ Enkindled we enkindle thee through hundred winters, thee the bright;
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - शत᳓म्
 - हि᳓माः
+- द्यु-म᳓न्तम् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - इधीमहि
 </details>

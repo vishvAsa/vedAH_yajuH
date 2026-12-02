@@ -36,6 +36,7 @@ Different is the fruit, they say, of Science and of Nescience. Thus from the sag
 - ये᳓
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - त᳓त्
+- वि-चचक्षिरे᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

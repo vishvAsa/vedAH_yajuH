@@ -23,6 +23,7 @@ Multiform, rich in wondrous operation, the strong juice hath enrobed itself with
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- पुरु-दस्मः᳓ (समासस्य पा॰ ६.१.२२३)
 - वि᳓षु-रूपः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - इ᳓न्दुः
 - अन्तः᳓

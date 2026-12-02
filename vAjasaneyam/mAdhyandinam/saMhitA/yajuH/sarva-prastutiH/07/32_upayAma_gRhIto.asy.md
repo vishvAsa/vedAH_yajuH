@@ -23,6 +23,7 @@ Taken upon a base art thou. For Indra-Agni thee. This is thy dwelling. Thee for 
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उपयाम᳓-गृहीतः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अग्नीन्द्रा᳓भ्याम्
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)

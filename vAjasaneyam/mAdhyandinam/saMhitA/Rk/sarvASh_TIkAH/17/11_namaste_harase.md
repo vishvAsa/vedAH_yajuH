@@ -79,6 +79,7 @@ let your missiles burn others than us; purifier, be auspicious to us.
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - अन्य᳓म्
+- अस्म᳓-भ्यम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>

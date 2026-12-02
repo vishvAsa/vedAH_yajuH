@@ -26,6 +26,7 @@ Skilled in thy task, O Agni, pour lustre and hero strength on us,
 - अ᳓ग्ने
 - प᳓वस्व (शप् अनुदात्त पा॰ ३.१.४)
 - सु-अ᳓पाः (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
+- अस्मे᳓
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

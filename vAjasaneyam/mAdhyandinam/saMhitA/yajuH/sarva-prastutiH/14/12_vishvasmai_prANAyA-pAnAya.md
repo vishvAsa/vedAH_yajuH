@@ -37,7 +37,11 @@ For all breath, out-breath, through-breath, upward breathing, for high position,
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
+- अप-आना᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- वि-आना᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- उत्-आना᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - प्रतिष्ठा᳓यै
+- प्रति-स्था᳓यै (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 </details>
 <details><summary>महीधर-टीका</summary>
 

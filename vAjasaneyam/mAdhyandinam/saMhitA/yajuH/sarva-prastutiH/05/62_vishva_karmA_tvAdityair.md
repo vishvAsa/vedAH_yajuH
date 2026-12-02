@@ -44,6 +44,11 @@ may Viçvakarman guard thee on the left with the Adityas.
 वि॒श्वक॒र्मेति॑ वि॒श्व-क॒र्मा॒ । त्वा॒ । आ॒दि॒त्यैः । उ॒त्त॒र॒त इत्यु॑त्-त॒र॒तः । पा॒तु॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- उत्-तरतः᳓ (समासस्य पा॰ ६.१.२२३)
+</details>
+
 <details><summary>उवट-टीका</summary>
 
 विश्व-कर्मा।  

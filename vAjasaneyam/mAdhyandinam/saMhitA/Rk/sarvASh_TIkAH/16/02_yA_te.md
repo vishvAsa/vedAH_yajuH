@@ -102,6 +102,7 @@ with that body, most beneficent, look upon us, O dweller on the mountain.
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - तनु᳓वा
+- गिरि-शन्त (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>

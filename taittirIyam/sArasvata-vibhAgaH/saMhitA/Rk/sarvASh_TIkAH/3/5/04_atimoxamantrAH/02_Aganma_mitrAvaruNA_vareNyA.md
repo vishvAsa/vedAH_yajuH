@@ -50,7 +50,7 @@ seizing the vault in the world of the righteous on the third back above the ligh
 
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - अगन्म
-- मि᳓त्रा᳓-वरुणा (देवताद्वन्द्वे च पा॰ ६.२.१४१)
+- मित्रा-वरुणा
 - वरेण्या
 - रा᳓त्रीणाम् (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - भागः᳓
@@ -59,6 +59,7 @@ seizing the vault in the world of the righteous on the third back above the ligh
 - अ᳓स्ति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.१.१८६)
 - ना᳓कम्
 - गृह्णानाः᳓
+- सु-कृत᳓स्य (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - लोके᳓
 - तृती᳓ये
 - पृष्ठे᳓

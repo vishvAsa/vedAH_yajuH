@@ -33,6 +33,7 @@ Let the Priest sacrifice to three well-decorated Goddesses, gold-decked, great, 
 - महीः᳓
 - प᳓तिम्
 - इ᳓न्द्रम् (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- वयः-ध᳓सम्
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

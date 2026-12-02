@@ -22,6 +22,7 @@ Thou art the northern quarter, the stable by name; of thee as such Varuna is ove
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अव-स्था᳓वा (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - ना᳓म (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - उ᳓दीची
@@ -29,6 +30,7 @@ Thou art the northern quarter, the stable by name; of thee as such Varuna is ove
 - त᳓स्याः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - व᳓रुणः (उनर्वन्नन्तानाम् फि॰ २.९)
+- अ᳓धि-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - तिर᳓श्च-राजिः
 </details>
 

@@ -27,6 +27,7 @@ Thou art taken with a support/ foundation.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उपयाम᳓-गृहीतः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 

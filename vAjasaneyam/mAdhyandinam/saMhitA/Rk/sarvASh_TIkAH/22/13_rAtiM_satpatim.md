@@ -24,6 +24,8 @@ I invocate the heroes’ Lord, free-giving Savitar, and call The Cheerer to the 
 - सविता᳓रम् (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
 - उ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - ह्व᳓ये (शप् अनुदात्त पा॰ ३.१.४)
+- आ-सव᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- देव᳓वीतये
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

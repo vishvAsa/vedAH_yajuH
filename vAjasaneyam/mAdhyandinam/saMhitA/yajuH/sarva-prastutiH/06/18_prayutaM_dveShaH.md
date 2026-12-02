@@ -23,6 +23,7 @@ From heated vapour may it reel and totter,—the disconcerted hatred of our foem
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- प्र᳓-युतम् (गतिरनन्तरः पा॰ ६.२.४९)
 - द्वे᳓षः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>

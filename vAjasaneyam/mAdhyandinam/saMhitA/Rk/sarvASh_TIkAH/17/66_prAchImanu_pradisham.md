@@ -65,6 +65,7 @@ shining through all the quarters, beam out; bestow nourishment upon our two-foot
 
 - प्रा᳓चीम्
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- प्र-दि᳓शम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पा॰ ३.२.५९, प्रत्ययस्वरः पा॰ ३.१.३))
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - इहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - विद्वान्
@@ -97,7 +98,9 @@ shining through all the quarters, beam out; bestow nourishment upon our two-foot
 - अग्ने᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - ऊ᳓र्जम्
 - धेह
+- द्विपदे
 - च᳓तुष्पदे
+- च᳓तुद् इति चतुःपदे
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>

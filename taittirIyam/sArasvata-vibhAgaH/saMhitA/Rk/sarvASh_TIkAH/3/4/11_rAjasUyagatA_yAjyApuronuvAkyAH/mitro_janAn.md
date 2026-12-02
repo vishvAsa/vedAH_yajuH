@@ -45,7 +45,9 @@ Mitra watches the peoples with unwinking eye; to Mitra let us offer an oblation 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - मित्रः᳓
+- ज᳓नान् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - यातयति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- प्र-जान᳓न् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - मित्रः᳓
 - दाधार
 - पृथिवी᳓म्
@@ -58,6 +60,7 @@ Mitra watches the peoples with unwinking eye; to Mitra let us offer an oblation 
 - चष्टे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - सत्या᳓य
 - हव्य᳓म्
+- घृत᳓-वत् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - विधेम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 

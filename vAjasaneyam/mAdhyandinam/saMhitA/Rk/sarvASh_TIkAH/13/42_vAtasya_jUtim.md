@@ -70,10 +70,12 @@ O Agni, harm him not [1] in the highest heaven.
 - शि᳓शुम्
 - नदी᳓नाम्
 - ह᳓रिम्
+- अ᳓द्रिबुध्नम्
 - अ᳓ग्ने
 - मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - हिँसीः
 - परमे᳓
+- वि᳓-ओमन् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -112,6 +114,7 @@ O Agni, harm him not [1] in the highest heaven.
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - ध्रा᳓जिम्
+- अ᳓द्रि-बुद्धम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>उवट-टीका</summary>

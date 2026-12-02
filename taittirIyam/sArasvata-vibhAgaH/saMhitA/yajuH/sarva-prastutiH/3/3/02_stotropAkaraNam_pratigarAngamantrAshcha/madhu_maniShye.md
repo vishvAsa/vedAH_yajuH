@@ -83,6 +83,7 @@ may I speak the honeyful (sweet) speech for the gods, well-hearing for the men (
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- म᳓धु-मतीम् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - देवे᳓भ्यः (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - वा᳓चम्
 - उद्यासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)

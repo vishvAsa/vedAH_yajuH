@@ -27,6 +27,7 @@ The Sun moves singly, etc., as in verse 10.
 - हिम᳓स्य
 - भेषज᳓म्
 - भू᳓मिः
+- आ-व᳓पनम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - मह᳓त्
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
@@ -37,6 +38,7 @@ The Sun moves singly, etc., as in verse 10.
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - सू᳓र्यः
+- आव᳓पनम्
 </details>
 <details><summary>उवट-टीका</summary>
 

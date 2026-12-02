@@ -23,6 +23,7 @@ Fathers, bestow on me a babe, a boy enwreathed with lotuses, so that there may b
 - पितरः
 - ग᳓र्भम्
 - कुमार᳓म्
+- पु᳓ष्कर-स्रजम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - य᳓था (निपाता आद्युदात्ताः फि॰ ४.१२)
 - इह᳓
 - पु᳓रुषः

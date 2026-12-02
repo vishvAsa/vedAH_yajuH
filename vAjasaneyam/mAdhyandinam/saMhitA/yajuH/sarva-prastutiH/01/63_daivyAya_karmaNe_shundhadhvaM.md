@@ -30,6 +30,7 @@ Pure for the work divine be ye, and holy, pure for the sacrifice to Gods.
 - दै᳓व्याय
 - क᳓र्मणे
 - शुन्धध्वम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- देव-यज्या᳓यै
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>

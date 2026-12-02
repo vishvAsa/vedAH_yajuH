@@ -38,6 +38,7 @@ Waters that we have drunk! become refreshing, become auspicious draughts within 
 - देवीः᳓
 - अमृ᳓ताः
 - ऋतावृ᳓धः
+- ऋत-वृ᳓धः
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

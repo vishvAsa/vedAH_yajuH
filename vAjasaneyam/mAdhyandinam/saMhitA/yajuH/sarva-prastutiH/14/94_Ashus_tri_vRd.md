@@ -34,7 +34,9 @@ the shining is the fifteenfold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - आशुः᳓
+- त्रि-वृ᳓त् (समासस्य पा॰ ६.१.२२३)
 - भान्तः᳓
+- पञ्च-दशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>Schroeder - टिप्पणी</summary>

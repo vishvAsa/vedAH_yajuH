@@ -53,8 +53,10 @@ O Śunāsīra, pleasing with the oblation, make the plants bear good fruit for u
 - शु᳓नासीरा
 - हवि᳓षा
 - तो᳓शमाना
+- सु-पिप्पलाः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - ओ᳓षधीः
 - कर्त्तन (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- अस्मे᳓
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>

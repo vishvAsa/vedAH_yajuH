@@ -33,6 +33,7 @@ white bright-shining ones to the Ādityas;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - श्वेताः᳓
+- अव-रोकि᳓णः
 - आदित्या᳓नाम्
 </details>
 

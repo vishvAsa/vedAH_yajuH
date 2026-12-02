@@ -40,7 +40,10 @@ my two thighs, two cubits, two knees are the clans, my limbs on all sides.
 - अँ᳓सौ (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 - ग्रीवाः᳓
 - च (अनुदात्तम्, पा॰ ८.१.१८)
+- श्रो᳓णी
+- ऊरू᳓
 - अरत्नी᳓
+- जा᳓नुनी
 - वि᳓शः
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 - अ᳓ङ्गानि (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -54,8 +57,7 @@ my two thighs, two cubits, two knees are the clans, my limbs on all sides.
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- ऊरू᳓
-- जा᳓नुनी
+- उरू᳓
 - सत्रे᳓तः
 </details>
 

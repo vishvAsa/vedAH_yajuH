@@ -32,8 +32,10 @@ for the highest firmament, a server of meals.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अभि-सेक्ता᳓रम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (तृच् प्रत्ययस्वरः पा॰ ३.१.३))
 - व᳓र्षिष्ठाय
 - ना᳓काय
+- परि-वेष्टा᳓रम्
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

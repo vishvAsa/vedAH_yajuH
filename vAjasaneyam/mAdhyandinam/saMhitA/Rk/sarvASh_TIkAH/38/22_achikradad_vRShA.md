@@ -28,6 +28,7 @@ Loudly the tawny Stallion neighed, mighty, like Mitra fair to see. Together with
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - सू᳓र्य्येण
 - दिद्युतत्
+- उद-धिः᳓ (समासस्य पा॰ ६.१.२२३)
 - नि-धिः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 <details><summary>पदपाठः - काण्वः</summary>

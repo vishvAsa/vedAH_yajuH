@@ -28,6 +28,7 @@ So, for the worship of the Gods, with gladness we welcome thee God, Sovran of th
 - जुषामहे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - देव (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वनस्पते
+- देव-यज्या᳓यै
 </details>
 <details><summary>पदपाठः - काण्वः</summary>
 

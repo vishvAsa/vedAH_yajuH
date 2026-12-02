@@ -50,7 +50,7 @@ Wherewith thou rearest all things that are choicest,—bring that, Sarasvatî, t
 - त᳓म्
 - इह᳓
 - धा᳓तवे (उणा॰ १.६९ तुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
-- अकरि᳓त्यकः
+- अकः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - माध्यन्दिन-ब्राह्मणम्)</summary>

@@ -68,6 +68,7 @@ Bṛhaspati, Savitṛ, Indra have said that; may Pūṣan place me in the world 
 - पूषा᳓
 - मा (अनुदात्तम्, पा॰ ८.१.२३)
 - अधात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- सु-कृत᳓स्य (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - लोके᳓
 </details>
 

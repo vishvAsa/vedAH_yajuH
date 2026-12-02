@@ -32,6 +32,8 @@ The gods that sit in the east, led by Agni;
 
 - ये᳓
 - देवाः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- पुरः-स᳓दः
+- अग्नि᳓-नेत्राः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>मूलम् (संयुक्तम्)</summary>
@@ -75,6 +77,7 @@ that sit in the south, led by Yama;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- दक्षिण-स᳓दः
 - यम᳓-नेत्राः
 </details>
 
@@ -108,6 +111,12 @@ that sit in the west, led by Savitr;
 <details><summary>पद-पाठः</summary>
 
 प॒श्चा॒त्सद॒ इति॑ पश्चात्-सदः॑ । स॒वि॒तृने॑त्रा॒ इति॑ सवि॒तृ-ने॒त्राः॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पश्चात्-स᳓दः
+- सवितृ᳓-नेत्राः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -144,6 +153,7 @@ that sit in the north, led by Varuna;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उत्तर-स᳓दः
 - व᳓रुण-नेत्राः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
@@ -181,7 +191,9 @@ that sit above, led by Brhaspati; that slay the Raksases; may they protect us, m
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उपरि-स᳓दः
 - बृ᳓हस्प᳓ति-नेत्राः (उभे वनस्पत्यादिषु युगपत् पा॰ ६.२.१४०)
+- रक्षः-ह᳓नः
 - ते᳓
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - पान्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
