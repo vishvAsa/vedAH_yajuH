@@ -1,6 +1,7 @@
 +++
 title = "+१ पूर्वः"
 unicode_script = "devanagari"
+proofreader = [ "Claude Sonnet 5.5", "Gemini 4 Hydrogen",]
 +++
 
 Source: [TW](https://archive.org/details/baudhayanaprayogaratnamalaofvenkateshabhattatippanisuriramachandrasastrisirsipri)
