@@ -28,6 +28,7 @@ To Agni he offers on eight potsherds;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - आग्नेय᳓म्
+- अष्टा᳓-कपालम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - निः᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - वपति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -92,6 +93,7 @@ to Savitr on twelve potsherds;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - सावित्र᳓म्
+- द्वा᳓दश-कपालम्
 </details>
 </details>
 
@@ -149,6 +151,7 @@ to Tvastr on eight potsherds;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त्वाष्ट्र᳓म्
+- अष्टा᳓-कपालम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 </details>
 
@@ -181,7 +184,9 @@ to (Agni) Vaiśvanara on twelve potsherds; the sacrificial fee is the southern d
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - वैश्वानर᳓म्
+- द्वा᳓दश-कपालम्
 - द᳓क्षिणः (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- रथवाहन-वाहः᳓ (समासस्य पा॰ ६.१.२२३)
 - द᳓क्षिणा (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 </details>
 
@@ -347,6 +352,7 @@ to the lord of the fields an oblation;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- क्षैत्र-पत्य᳓म् (समासस्य पा॰ ६.१.२२३)
 - चरु᳓म्
 </details>
 </details>
@@ -404,6 +410,8 @@ the sacrificial fee is the northern drawer of the chariot stand.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उ᳓त्-तरः (तरप् पित् अनुदात्तः पा॰ ३.१.४)
+- रथवाहन-वाहः᳓ (समासस्य पा॰ ६.१.२२३)
 - द᳓क्षिणा (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 </details>
 

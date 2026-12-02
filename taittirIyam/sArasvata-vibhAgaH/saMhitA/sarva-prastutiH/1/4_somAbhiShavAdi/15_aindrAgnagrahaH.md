@@ -488,6 +488,7 @@ to Indra and Agni thee!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- इन्द्राग्नि᳓-भ्याम्
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 </details>
 </details>
@@ -528,6 +529,7 @@ This is thy birthplace; to Indra and Agni thee!
 - एषः᳓
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - यो᳓निः
+- इन्द्राग्नि᳓-भ्याम्
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 </details>
 </details>

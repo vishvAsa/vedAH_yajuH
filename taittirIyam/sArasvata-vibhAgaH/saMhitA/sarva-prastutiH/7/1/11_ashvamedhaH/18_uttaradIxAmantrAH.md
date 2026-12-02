@@ -391,6 +391,7 @@ With the Angirases, the gods, as deity, with the Pankti metre, I yoke thee;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓ङ्गिरः-भिः
 - देवे᳓भिः
 - देव᳓तया
 - पा᳓ङ्क्तेन
@@ -424,6 +425,7 @@ with the winter and cool seasons as oblation I consecrate thee.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- हेमन्त-शिशिरा᳓भ्याम् (समासस्य पा॰ ६.१.२२३)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - ऋतु᳓ना (उणा॰ १.७१ तु, प्रत्ययस्वरः पा॰ ३.१.३)
 - हवि᳓षा

@@ -37,8 +37,10 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- ब्रह्म-वादि᳓नः
 - वदन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - कि᳓म्
+- द्वादश-अह᳓स्य (समासस्य पा॰ ६.१.२२३)
 - प्रथमे᳓न
 - अ᳓ह्ना
 - ऋत्वि᳓जाम् (पा॰ ३.२.५९, गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
@@ -139,6 +141,8 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- प्र-अना᳓न् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- अन्न-अ᳓द्यम्
 - इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 </details>
@@ -323,6 +327,7 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- प᳓ञ्च-अक्षराम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - पङ्क्ति᳓म् (क्तिच् चितः पा॰ ६.१.१६३)
 - इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
@@ -447,6 +452,7 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सप्त᳓-पदाम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - श᳓क्वरीम्
 - इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
@@ -506,6 +512,7 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अष्टा᳓-अक्षराम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - गायत्री᳓म्
 - इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
@@ -565,6 +572,7 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- त्रि-वृ᳓तम्
 - स्तो᳓मम् (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
@@ -624,6 +632,8 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- द᳓श-अक्षराम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- वि-रा᳓जम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 </details>
@@ -682,6 +692,7 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- ए᳓कादश-अक्षराम्
 - त्रिष्टु᳓भम्
 - इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
@@ -741,6 +752,7 @@ The theologians say, 'By the first day of the twelve-day rite what is it that th
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- द्वा᳓दश-अक्षराम्
 - ज᳓गतीम्
 - इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>

@@ -318,6 +318,7 @@ Araru is smitten away from the earth.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓प-हतः (गतिरनन्तरः पा॰ ६.२.४९)
 - अर᳓रुः
 - पृथिव्यै᳓
 </details>
@@ -524,8 +525,10 @@ Araru is smitten away from the earth, the place of sacrifice.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓प-हतः (गतिरनन्तरः पा॰ ६.२.४९)
 - अर᳓रुः
 - पृथिव्यै᳓
+- देव-य᳓जन्यै
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -906,8 +909,10 @@ Araru is smitten away from the earth, he that sacrifices not to the gods.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓प-हतः (गतिरनन्तरः पा॰ ६.२.४९)
 - अर᳓रुः
 - पृथिव्याः᳓
+- अ᳓देव-यजनः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1348,7 +1353,9 @@ Thou art the right, thou art the seat of right, thou art the glory of right.
 
 - ऋत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- ऋत-स᳓दनम्
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- ऋत-श्रीः᳓ (समासस्य पा॰ ६.१.२२३)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -1401,6 +1408,7 @@ Thou art the holder, thou art the self-holder.
 
 - धाः᳓
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- स्व-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 

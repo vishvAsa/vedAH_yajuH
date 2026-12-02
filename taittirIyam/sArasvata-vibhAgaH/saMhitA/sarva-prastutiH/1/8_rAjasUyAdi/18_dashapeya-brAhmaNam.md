@@ -152,6 +152,7 @@ There is a drink for ten.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- दश-पे᳓यः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यत् यतोऽनावः पा॰ ६.१.२१३))
 - भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -222,6 +223,7 @@ The Stotra is the Saptadaśa.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सप्त-दश᳓म् (समासस्य पा॰ ६.१.२२३)
 - स्तोत्र᳓म्
 - भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -292,6 +294,7 @@ the garland to the Udgatr,
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - स्र᳓जम् (पा॰ ३.२.५९, प्रत्ययस्वरः पा॰ ३.१.३)
+- उत्-गात्रे᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -359,6 +362,7 @@ a horse to the Prastotr and Pratihartr,
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अ᳓श्वम् (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- प्रस्तोतृप्रतिहर्तृ᳓-भ्याम्
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -427,6 +431,7 @@ a cow to the Maitravaruna,
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - वशा᳓म्
+- मैत्रा-वरुणा᳓य (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -494,6 +499,7 @@ garments to the Nestr and Potr,
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - वा᳓ससी
+- नेष्टापोतृ᳓-भ्याम्
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -527,6 +533,7 @@ a wagon drawn by one ox laden with barley to the Achavaka,
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - स्थू᳓रि
+- यव-आचित᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
 - अच्छावाका᳓य
 </details>
 
@@ -561,6 +568,7 @@ a draught ox to the Agnidh.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अनड्वा᳓हम्
+- अग्नि-इ᳓धे
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -629,6 +637,7 @@ the Saman of the Brahman is the Śrayantiya;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - श्रायन्ती᳓यम्
+- ब्रह्म-साम᳓म् (समासस्य पा॰ ६.१.२२३)
 - भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -658,6 +667,12 @@ the Agnistoma Saman is the Varavantiya.
 <details><summary>पद-पाठः</summary>
 
 वा॒र॒व॒न्तीय॒मिति॑ वार-व॒न्तीय॑म् । अ॒ग्नि॒ष्टो॒म॒सा॒ममित्य॑ग्निष्टोम-सा॒मम् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वार-वन्ती᳓यम्
+- अग्निष्टोम-साम᳓म् (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

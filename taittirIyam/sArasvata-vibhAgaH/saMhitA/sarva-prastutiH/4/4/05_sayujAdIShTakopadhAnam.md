@@ -45,7 +45,9 @@ I yoke thee in bonds of fellowship with Indra and Agni,
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- इन्द्राग्नि᳓-भ्याम्
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- स-यु᳓जा
 - युजा᳓
 - युनज्मि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -80,6 +82,11 @@ with the ghee sprinklings,
 <details><summary>पद-पाठः</summary>
 
 आ॒घा॒राभ्या॒मित्या॑-घा॒राभ्या॑म् ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आ-घारा᳓भ्याम् (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -279,8 +286,11 @@ for the increase of wealth, for pre-eminence among thy fellows; I yoke thee in b
 
 - रय्यै᳓
 - पो᳓षाय (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- स-जाता᳓नाम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
+- मध्यम-स्थे᳓याय
 - म᳓या (वृषादीनां च पा॰ ६.१.२०३)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- स-यु᳓जा
 - युजा᳓
 - युनज्मि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -349,6 +359,7 @@ Amba, Dula, Nitatni, Abhrayanti, Meghayanti, Varsayanti, Cupunika, art thou by n
 
 - अम्बा᳓
 - दुला᳓
+- नि-तत्निः᳓ (समासस्य पा॰ ६.१.२२३)
 - अभ्र᳓यन्ती
 - मेघ᳓यन्ती
 - वर्ष᳓यन्ती
@@ -451,6 +462,7 @@ The earth penetrated by food, a reservoir of water (thou art), men are thy guard
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - पृथिवी᳓
+- उद-पुर᳓म् (समासस्य पा॰ ६.१.२२३)
 - अ᳓न्नेन
 - विष्टा᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - मनुष्याः᳙ (यत् तित्स्वरितम् पा॰ ६.१.१८५)
@@ -578,6 +590,7 @@ The over-sky penetrated by holy power, the atmosphere (thou art);
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓धि-द्यौः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - अन्त᳓रिक्षम्
 - ब्र᳓ह्मणा (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - विष्टा᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)

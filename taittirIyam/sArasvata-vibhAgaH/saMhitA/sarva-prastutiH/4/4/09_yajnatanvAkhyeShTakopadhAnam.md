@@ -49,6 +49,7 @@ title = "०९ यज्ञतन्वाख्येष्टकोपधा�
 - प्रजा᳓-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - म᳓नसा
 - अ᳓न्धः
+- अ᳓च्छ-इतः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -158,6 +159,7 @@ Pusan in the cow for the purchase of the Soma;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - पूषा᳓
+- सोम-क्र᳓यण्याम्
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -191,6 +193,7 @@ Varuna when bound (in the cloth);
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - व᳓रुणः (उनर्वन्नन्तानाम् फि॰ २.९)
+- उ᳓प-नद्धः (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -289,6 +292,12 @@ Mitra when purchased;
 शि॒पि॒वि॒ष्ट इति॑ शिपि-वि॒ष्टः । आसा॑दित॒ इत्या-सा॒दि॒तः॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शिपि-विष्टः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
+- आ᳓-सादितः (गतिरनन्तरः पा॰ ६.२.४९)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 आसादितो यजमानस्योरौ यः स्थापितः सोमं सोऽयं शिपिविष्टो विष्णुसमानविग्रहो यज्ञः ।   
@@ -320,6 +329,7 @@ delighter of men when being carried forward;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - नर᳓न्धिषः
+- प्र-उह्य᳓मानः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यक् पा॰ ३.१.६७, पा॰ ३.१.३))
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -348,6 +358,12 @@ the overlord when arrived;
 <details><summary>पद-पाठः</summary>
 
 अधि॑पति॒रित्यधि॑-प॒तिः॒ । आग॑त॒ इत्या-ग॒तः॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓धि-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
+- आ᳓-गतः (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -381,6 +397,7 @@ Prajapati being carried forward;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - प्रजा᳓-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
+- प्र-नीय᳓मानः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यक् पा॰ ३.१.६७, पा॰ ३.१.३))
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -414,6 +431,7 @@ Agni in the Agnidh's altar;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- आ᳓ग्नि-इध्रे (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -448,6 +466,8 @@ Brhaspati being carried forward from the Agnidh's altar;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - बृ᳓हस्प᳓तिः
+- आ᳓ग्नि-इध्रात् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- प्र-नीय᳓मानः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यक् पा॰ ३.१.६७, पा॰ ३.१.३))
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -481,6 +501,7 @@ Indra in the oblation-holder;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- हविः-धा᳓ने (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -514,6 +535,7 @@ Aditi when put in place;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अ᳓दितिः
+- आ᳓-सादितः (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -547,6 +569,7 @@ Visnu when being taken down;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - वि᳓ष्णुः
+- उप-अवह्रिय᳓माणः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यक् पा॰ ३.१.६७, पा॰ ३.१.३))
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -580,6 +603,7 @@ Atharvan when produced;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अ᳓थर्वा
+- उ᳓प-उत्तः (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -613,6 +637,7 @@ Yama when pressed;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - यमः᳓
+- अभि᳓-सुतः (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -641,6 +666,12 @@ unpurified drinker when being cleansed;
 <details><summary>पद-पाठः</summary>
 
 अ॒पू॒त॒पा इत्य॑पूत-पाः । आ॒धू॒यमा॑न॒ इत्या॑-धू॒यमा॑नः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अपूत-पाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
+- आ-धूय᳓मानः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यक् पा॰ ३.१.६७, पा॰ ३.१.३))
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -708,6 +739,7 @@ Mitra when mixed with milk;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - मित्रः᳓
+- क्षीर-श्रीः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -741,6 +773,7 @@ the Manthin when mixed with meal;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - मन्थी᳓
+- सक्तु-श्रीः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -769,6 +802,12 @@ the All-gods when taken out;
 <details><summary>पद-पाठः</summary>
 
 वै॒श्व॒दे॒व इति॑ वैश्व-दे॒वः । उन्नी॑त॒ इत्युत्-नी॒तः॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वैश्व-देवः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३))
+- उ᳓त्-नीतः (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -802,6 +841,7 @@ Rudra when offered;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - रुद्रः᳓
+- आ᳓-हुतः (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -835,6 +875,7 @@ Vayu when revolving;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - वायुः᳓ (पादादावनिघातः पा॰ ८.१.२८; यासुट् परस्मैपदेषूदात्तो ङिच्च पा॰ ३.४.१०३)
+- आ᳓-वृत्तः (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -867,6 +908,7 @@ the watcher of men when looked at;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- नृ-च᳓क्षाः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 - प्र᳓ति-ख्यातः (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
@@ -901,6 +943,7 @@ the consumer when arrived;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - भक्षः᳓
+- आ᳓-गतः (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1004,7 +1047,10 @@ the ocean at the final bath;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - सि᳓न्धुः
+- अव-भृथ᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- अव-प्रय᳓न् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - समुद्रः᳓
+- अ᳓व-गतः (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1106,6 +1152,7 @@ heaven when gone to the goal.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उत्-ऋ᳓चम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - गतः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 </details>
 

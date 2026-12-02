@@ -269,6 +269,7 @@ Thou art the good luck of the sacrificer.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - य᳓जमानस्य (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
+- स्वस्ति-अ᳓यनी
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -1460,6 +1461,7 @@ Varuna's noose is loosened.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उ᳓त्-मुक्तः (गतिरनन्तरः पा॰ ६.२.४९)
 - व᳓रुणस्य (उनर्वन्नन्तानाम् फि॰ २.९)
 - पा᳓शः
 </details>

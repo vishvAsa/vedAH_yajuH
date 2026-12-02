@@ -333,12 +333,14 @@ The compact, possessing all the Samans, the sun is the Gandharva, his Apsarases 
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सं-हितः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
 - विश्व᳓-सामा (बहुव्रीहौ विश्वं संज्ञायाम् पा॰ ६.२.१०६)
 - सू᳓र्यः
 - गन्धर्वः᳓
 - त᳓स्य
 - म᳓रीचयः
 - अप्सर᳓सः
+- आ-यु᳓वः (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१, पा॰ ६.१.१८६)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -381,6 +383,7 @@ The all-blessed, sun-rayed Candramas is the Gandharva;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सु-सुम्नः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - सू᳓र्य-रश्मिः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - चन्द्र᳓माः
 - गन्धर्वः᳓
@@ -475,6 +478,7 @@ The active, the winged sacrifice is the Gandharva, his Apsarases are the sacrifi
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - भुज्युः᳓
+- सु-पर्णः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - यज्ञः᳓ (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
 - गन्धर्वः᳓
 - त᳓स्य
@@ -558,6 +562,7 @@ his Apsarases are the Rc and Saman verses, (called) hymns, &c.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त᳓स्य
+- ऋक्-सामा᳓नि (समासस्य पा॰ ६.१.२२३)
 - अप्सर᳓सः
 - व᳓ह्नयः
 </details>
@@ -735,6 +740,8 @@ O lord of the world, thou who hast houses above and here, do thou give us increa
 - अ᳓ज्यानिम्
 - रायः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - पो᳓षम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- सु-वी᳓र्यम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यत् यतोऽनावः पा॰ ६.१.२१३))
+- सं-वत्सरी᳓णाम्
 - स्वस्ति᳓म् (उणा॰ ४.१८० ति, प्रत्ययस्वरः पा॰ ३.१.३)
 </details>
 
@@ -781,6 +788,7 @@ The supreme ruler, the overlord, death is the Gandharva;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - परमेष्ठी᳓
+- अ᳓धि-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - मृत्युः᳓
 - गन्धर्वः᳓
 </details>
@@ -859,7 +867,10 @@ With fair abode, fair wealth, doer of good deeds, holding the light, Parjanya is
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सु-क्षितिः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - सु᳓-भूतिः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- भद्र-कृ᳓त् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
+- सु᳓वः-वान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - पर्ज᳓न्यः
 - गन्धर्वः᳓
 </details>
@@ -895,6 +906,7 @@ his Apsarases are the lightnings, (called) the radiant, &c.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त᳓स्य
+- वि-द्यु᳓तः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - अप्सर᳓सः
 - रु᳓चः
 </details>
@@ -974,6 +986,7 @@ the Apsarases are his offspring, (called) the timid, &c.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त᳓स्य
+- प्र-जाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - अप्सर᳓सः
 - भीरु᳓वः
 </details>
@@ -1017,6 +1030,7 @@ The dear one, looking with desire, love is the Gandharva;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - चा᳓रुः
+- कृपण-काशी᳓ (समासस्य पा॰ ६.१.२२३)
 - का᳓मः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - गन्धर्वः᳓
 </details>
@@ -1052,6 +1066,7 @@ his Apsarases are thoughts, (called) the burning;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त᳓स्य
+- आ-ध᳓यः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - अप्सर᳓सः
 - शोच᳓यन्तीः
 - ना᳓म (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)

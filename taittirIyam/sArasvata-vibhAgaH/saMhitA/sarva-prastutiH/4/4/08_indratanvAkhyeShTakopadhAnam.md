@@ -80,6 +80,7 @@ self-ruling through the sun;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - सू᳓र्येण
+- स्व-रा᳓ट् (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -188,6 +189,7 @@ bountiful through the sacrifice;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- मघ᳓-वान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -221,6 +223,7 @@ heavenly through the sacrificial fee;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - द᳓क्षिणया (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- सुवः-गः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -254,6 +257,7 @@ slayer of enemies through rage;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - मन्यु᳓ना
+- वृत्र-हा᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -287,6 +291,7 @@ supporter of the body through kindliness;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - सौ᳓हार्द्येन
+- तनू-धाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -385,6 +390,12 @@ through the earth he hath won;
 ऋ॒ग्भिरित्यृ॑क्-भिः । अ॒न्ना॒द इत्य॑न्न-अ॒दः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऋक्-भिः᳓
+- अन्न-अदः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 ऋग्भिर्मन्त्रविशेषैः सहितोऽन्नादो हविर्लक्षणस्यान्नस्य भोक्तेनद्रः ।  
@@ -415,6 +426,7 @@ increased by the Vasat cry;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- वषट्-कारे᳓ण (समासस्य पा॰ ६.१.२२३)
 - ऋद्धः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 </details>
 
@@ -449,6 +461,7 @@ protector of the body through the Saman;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - सा᳓म्ना (उणा॰ ४.१५२ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- तनू-पाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -481,6 +494,7 @@ full of light with the Viraj;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- वि-रा᳓जा (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - ज्यो᳓तिष्मान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 </details>
 
@@ -515,6 +529,7 @@ drinker of Soma through the holy power;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - ब्र᳓ह्मणा (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- सोम-पाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -553,7 +568,7 @@ with cows he supporteth the sacrifice;
 - यज्ञ᳓म् (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
 - दाधार
 - क्षत्रे᳓ण
-- मनुष्या᳓न्
+- मनुष्या᳙न् (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -629,6 +644,12 @@ lord with the seasons;
 ऋ॒तुभि॒रित्यृ॒तु-भिः॒ । प्र॒भुरिति॑ प्र-भुः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऋतु᳓-भिः (उणा॰ १.७१ तु, प्रत्ययस्वरः पा॰ ३.१.३)
+- प्र-भुः᳓ (समासस्य पा॰ ६.१.२२३)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 ऋतुभिर्वसन्तादिभिः सह प्रभुः फलदानसमर्थ इन्द्रः ।
@@ -655,6 +676,12 @@ enclosing with the year;
 <details><summary>पद-पाठः</summary>
 
 सव्ँ॒व॒त्स॒रेणेति॑ सम्-व॒त्स॒रेण॑ । प॒रि॒भूरिति॑ परि-भूः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सम्-वत्सरे᳓ण (मतुप् प्रत्ययस्वरः पा॰ ३.१.३)
+- परि-भूः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -688,6 +715,7 @@ unassailable through penance;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त᳓पसा
+- अ᳓ना-धृष्टः
 </details>
 
 <details><summary>सायण-टीका</summary>

@@ -40,6 +40,7 @@ Homage to you that wound,
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- आ-व्याधि᳓नीभ्यः
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -75,6 +76,7 @@ and to you that pierce homage!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- वि-वि᳓ध्यन्तीभ्यः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (दिवादिभ्यः श्यन् पा॰ ३.१.६९, पा॰ ६.१.१९७))
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
 - न᳓मः
@@ -495,6 +497,7 @@ Homage to you chariots, and to you, lords of chariots, homage! Homage to you hos
 - न᳓मः
 - न᳓मः
 - से᳓नाभ्यः
+- सेनानि᳓-भ्यः
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
 - न᳓मः
@@ -537,6 +540,7 @@ Homage to you, doorkeepers, and to you, charioteers, homage!
 
 - न᳓मः
 - क्षत्तृ᳓-भ्यः
+- सङ्ग्रहीतृ᳓-भ्यः (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
 - न᳓मः
@@ -579,6 +583,7 @@ Homage to you, carpenters, and to you, makers of chariots, homage!
 
 - न᳓मः
 - त᳓क्ष-भ्यः (उणा॰ १.१५४ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- रथ-कारे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
 - न᳓मः
@@ -748,6 +753,8 @@ Homage to you, makers of arrows, and to you, makers of bows, homage!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- इषुकृ᳓त्-भ्यः
+- धन्वकृ᳓त्-द्भ्यः
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
 - न᳓मः
@@ -789,6 +796,7 @@ Homage to you, hunters, and to you, dog-leaders, homage!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- मृगयु᳓-भ्यः
 - श्वनि᳓-भ्यः
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - वः (अनुदात्तम्, पा॰ ८.१.२१)

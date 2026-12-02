@@ -39,6 +39,7 @@ To Agni he offers on eight potsherds; the sacrificial fee is gold.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - आग्नेय᳓म्
+- अष्टा᳓-कपालम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - निः᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - वपति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - हि᳓रण्यम् (उशीरादिः आद्युदात्तः फि॰ ३.१८)
@@ -78,6 +79,7 @@ To Indra (he offers) on eleven potsherds; the sacrificial fee is a bull.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - ऐन्द्र᳓म्
+- ए᳓कादश-कपालम्
 - ऋषभः᳓
 - द᳓क्षिणा (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 </details>
@@ -109,6 +111,7 @@ To the All-gods (he offers) an oblation; the sacrificial fee is a tawny heifer.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- वैश्व-देव᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३))
 - चरु᳓म्
 - पिश᳓ङ्गी
 - पष्ठौही᳓
@@ -142,6 +145,7 @@ To Mitra and Varuna (he offers) clotted curds; the sacrificial fee is a cow.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- मैत्रा-वरुणी᳓म् (समासस्य पा॰ ६.१.२२३)
 - आमि᳓क्षाम्
 - वशा᳓
 - द᳓क्षिणा (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
@@ -176,6 +180,7 @@ To Brhaspati (he offers) an oblation; the sacrificial fee is a white-backed (ox)
 
 - बार्हस्पत्य᳓म्
 - चरु᳓म्
+- शिति-पृष्ठः᳓ (समासस्य पा॰ ६.१.२२३)
 - द᳓क्षिणा (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 </details>
 </details>
@@ -245,8 +250,10 @@ To the Aśvins and Pusan he offers a cake on twelve potsherds;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अश्वि᳓-भ्याम्
 - पूष्णे᳓
 - पुरोडा᳓शम्
+- द्वा᳓दश-कपालम्
 - निः᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - वपति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -282,6 +289,7 @@ to Sarasvati of true speech an oblation;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - स᳓रस्वते (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- सत्य-वा᳓चे
 - चरु᳓म्
 </details>
 
@@ -324,6 +332,9 @@ the sacrificial fee is a dry skin bag and a bow with three arrows.
 - सवित्रे᳓ (उदात्तयणो हल्पूर्वात् पा॰ ६.१.१७४)
 - सत्य᳓-प्रसवाय (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - पुरोडा᳓शम्
+- द्वा᳓दश-कपालम्
+- तिसृ-धन्व᳓म् (समासस्य पा॰ ६.१.२२३)
+- शुष्क-दृतिः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तिच् चितः पा॰ ६.१.१६३))
 - द᳓क्षिणा (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 </details>
 

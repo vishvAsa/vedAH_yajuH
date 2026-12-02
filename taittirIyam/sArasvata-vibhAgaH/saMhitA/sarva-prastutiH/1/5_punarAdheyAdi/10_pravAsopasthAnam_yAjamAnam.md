@@ -718,6 +718,7 @@ O Agni, lord of vows, I shall perform this vow;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अ᳓ग्ने
+- व्रत-पते (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - व्रत᳓म्
 - चरिष्यामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

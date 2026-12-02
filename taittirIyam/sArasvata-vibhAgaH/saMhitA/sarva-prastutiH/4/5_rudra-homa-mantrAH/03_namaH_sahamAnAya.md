@@ -47,6 +47,8 @@ Homage to the strong, the piercing, to the lord of assailers homage!
 
 - न᳓मः
 - स᳓हमानाय (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
+- नि-व्याधि᳓ने
+- आ-व्याधि᳓नीनाम्
 - प᳓तये (णिच् पा॰ ३.१.३)
 - न᳓मः
 </details>
@@ -87,6 +89,7 @@ Homage to the leader, the holder of the quiver, to the lord of thieves homage!
 
 - न᳓मः
 - ककुभा᳓य
+- नि-सङ्गि᳓ने
 - स्तेना᳓नाम्
 - प᳓तये (णिच् पा॰ ३.१.३)
 - न᳓मः
@@ -138,6 +141,8 @@ Homage to the holder of the quiver, to the owner of the quiver, to the lord of r
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- नि-सङ्गि᳓ने
+- इषुधि-म᳓ते (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - त᳓स्कराणाम्
 - प᳓तये (णिच् पा॰ ३.१.३)
 - न᳓मः
@@ -236,6 +241,8 @@ Homage to the glider, to the wanderer around, to the lord of the forests homage!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- नि-चेर᳓वे
+- परि-चरा᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३))
 - अ᳓रण्यानाम् (उशीरादिः आद्युदात्तः फि॰ ३.१८)
 - प᳓तये (णिच् पा॰ ३.१.३)
 - न᳓मः
@@ -278,6 +285,7 @@ Homage to the bolt-armed destructive ones, to the lord of pilferers homage!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- सृकावि᳓-भ्यः
 - जि᳓घाँसत्-भ्यः
 - मुष्णता᳓म्
 - प᳓तये (णिच् पा॰ ३.१.३)
@@ -321,8 +329,10 @@ Homage to the bearers of the sword, the night wanderers, to the lord of cut-purs
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- असिम᳓त्-भ्यः
 - न᳓क्तम् (निपाता आद्युदात्ताः फि॰ ४.१२)
 - च᳓रत्-भ्यः
+- प्र-कृन्ता᳓नाम् (समासस्य पा॰ ६.१.२२३)
 - प᳓तये (णिच् पा॰ ३.१.३)
 - न᳓मः
 </details>
@@ -430,6 +440,8 @@ Homage to you, bearers of arrows, and to you, bowmen, homage!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- इ᳓षुमत्-भ्यः
+- धन्वावि᳓-भ्यः
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
 - न᳓मः
@@ -470,6 +482,8 @@ Homage to you that string (the bow), and to you that place (on the arrow), homag
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- आ-तन्वाने᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- प्रति-द᳓धानेभ्यः
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
 - न᳓मः
@@ -508,6 +522,8 @@ Homage to you that bend (the bow), and to you that let go (the arrow) homage!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- आय᳓च्छत्-भ्यः
+- विसृज᳓त्-भ्यः
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
 - न᳓मः
@@ -546,6 +562,7 @@ Homage to you that hurl, and to you that pierce homage!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- अ᳓स्यत्-भ्यः
 - वि᳓ध्यत्-भ्यः
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
@@ -723,6 +740,7 @@ Homage to you horses, and to you, lords of horses, homage!
 
 - न᳓मः
 - अ᳓श्वेभ्यः (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- अ᳓श्वपति-भ्यः
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
 - न᳓मः

@@ -180,6 +180,7 @@ May breath for me (prosper through the sacrifice);
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- प्र-अनः᳓ (समासस्य पा॰ ६.१.२२३)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
@@ -214,6 +215,7 @@ May the horse sacrifice for me (prosper through the sacrifice);
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अश्व-मेधः᳓ (समासस्य पा॰ ६.१.२२३)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
@@ -622,7 +624,7 @@ May (prosperity come) through the rain of day and night;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
-- अहोरात्र᳓योरि᳓त्यहः-रात्र᳓योः
+- अहः-रात्र᳓योः (समासस्य पा॰ ६.१.२२३)
 - वृष्ट्या᳓ (क्तिच् चितः पा॰ ६.१.१६३)
 </details>
 
@@ -656,6 +658,7 @@ May the Brhat and Rathantara prosper for me through the sacrifice.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- बृहत्-रथन्तरे᳓ (समासस्य पा॰ ६.१.२२३)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 - यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)

@@ -762,6 +762,7 @@ with securest foundation of those which are secure.
 - ध्रुवा᳓णाम्
 - ध्रुव᳓-तमः (तमप् पित् अनुदात्तः पा॰ ३.१.४)
 - अ᳓च्युतानाम्
+- अच्युतक्षि᳓त्-तमः (तमप् पित् अनुदात्तः पा॰ ३.१.४)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

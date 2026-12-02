@@ -66,6 +66,7 @@ Ye are active,
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अर्थ-इ᳓तः
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -394,6 +395,7 @@ Ye are active,
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अर्थ-इ᳓तः
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
@@ -2051,6 +2053,7 @@ thou art the male host,
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- वृष-सेनः᳓ (समासस्य पा॰ ६.१.२२३)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -2378,6 +2381,7 @@ thou art the male host,
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- वृष-सेनः᳓ (समासस्य पा॰ ६.१.२२३)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
@@ -2709,6 +2713,7 @@ ye are the pen-dwellers,
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- व्रज-क्षि᳓तः
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -3036,6 +3041,7 @@ ye are the pen-dwellers,
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- व्रज-क्षि᳓तः
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
@@ -7329,6 +7335,7 @@ ye are all supporters,
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- विश्व-भृ᳓तः
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -7656,6 +7663,7 @@ ye are all supporters,
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- विश्व-भृ᳓तः
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
@@ -7987,6 +7995,7 @@ ye are supporters of men,
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- जन-भृ᳓तः
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -8314,6 +8323,7 @@ ye are supporters of men,
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- जन-भृ᳓तः
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>

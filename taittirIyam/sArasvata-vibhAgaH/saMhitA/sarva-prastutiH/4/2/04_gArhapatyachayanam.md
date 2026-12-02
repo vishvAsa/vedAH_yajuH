@@ -409,6 +409,7 @@ Thou art accord,
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सम्-ज्ञा᳓नम्
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -446,8 +447,10 @@ fulfilling love; in me be the fulfilling of thy love.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- काम-ध᳓रणम्
 - म᳓यि
 - ते᳓
+- काम-ध᳓रणम्
 - भूयात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -3520,6 +3523,7 @@ Thou art a piler round; in the manner of Angiras be firm with that deity.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- परि-चि᳓त् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त᳓या (वृषादीनां च पा॰ ६.१.२०३)
 - देव᳓तया

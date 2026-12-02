@@ -79,6 +79,7 @@ May for me overlordship (prosper through the sacrifice);
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- आ᳓धि-पत्यम्
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
@@ -539,6 +540,7 @@ May for me faith (prosper through the sacrifice);
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- श्रत्-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
@@ -853,6 +855,7 @@ May for me good words (prosper through the sacrifice);
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सु-उक्त᳓म् (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
@@ -887,6 +890,7 @@ May for me good deeds (prosper through the sacrifice);
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सु-कृत᳓म् (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
@@ -1061,6 +1065,7 @@ May for me easy road (prosper through the sacrifice);
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सु-ग᳓म् (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
@@ -1095,6 +1100,7 @@ May for me good way (prosper through the sacrifice);
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सु-प᳓थम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
@@ -1304,6 +1310,7 @@ May for me good thought prosper through the sacrifice.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सु-मतिः᳓ (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>

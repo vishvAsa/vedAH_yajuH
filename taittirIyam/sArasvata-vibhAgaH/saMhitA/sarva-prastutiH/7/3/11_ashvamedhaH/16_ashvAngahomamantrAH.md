@@ -40,6 +40,7 @@ To the teeth hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- दत्-भ्यः᳓
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -73,6 +74,7 @@ To the jaws hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- ह᳓नु-भ्याम्
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -791,6 +793,7 @@ To the upper forefeet hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- दोष᳓-भ्याम्
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -826,6 +829,7 @@ To the lower forefeet hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- बाहु᳓-भ्याम्
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
@@ -888,6 +892,7 @@ To the hips hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- श्रो᳓णि-भ्याम्
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
@@ -916,6 +921,7 @@ To the thighs hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- ऊरु᳓-भ्याम्
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
@@ -944,6 +950,7 @@ To the knees hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अष्ठीव᳓त्-भ्याम्
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
@@ -1069,6 +1076,7 @@ To the tail hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- वाल-धा᳓नाय (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -1194,6 +1202,7 @@ To offspring hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- प्र-जा᳓भ्यः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
@@ -1222,6 +1231,7 @@ To begetting hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- प्र-ज᳓ननाय (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -1255,6 +1265,7 @@ To the feet hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- पत्-भ्यः᳓
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -1464,6 +1475,7 @@ To the bones hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अस्थ᳓-भ्यः
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>

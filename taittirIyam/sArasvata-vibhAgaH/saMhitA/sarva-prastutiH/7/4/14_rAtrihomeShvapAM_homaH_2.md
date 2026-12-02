@@ -39,6 +39,7 @@ To waters hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अत्-भ्यः᳓
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -103,6 +104,7 @@ To those that flow around hail
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- परि-व᳓हन्तीभ्यः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (शतृ पा॰ ३.१.४ / ६.१.१९७))
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -136,6 +138,7 @@ To those that flow all about hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सम्-अन्त᳓म् (समासस्य पा॰ ६.१.२२३)
 - व᳓हन्तीभ्यः (शतृ पा॰ ३.१.४ / ६.१.१९७)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
@@ -306,6 +309,7 @@ To the waters of earth hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓म्भः-भ्यः
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>

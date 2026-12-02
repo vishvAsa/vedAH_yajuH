@@ -42,7 +42,9 @@ Thou givest good protection, and art well established.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सु-श᳓र्मा (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- सु-प्रतिष्ठानः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

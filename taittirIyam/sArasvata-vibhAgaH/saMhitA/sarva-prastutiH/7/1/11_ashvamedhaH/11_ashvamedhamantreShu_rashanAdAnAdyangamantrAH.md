@@ -745,6 +745,7 @@ For the waters thee!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अत्-भ्यः᳓
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 </details>
 </details>
@@ -773,6 +774,7 @@ For the plants thee!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- ओ᳓षधि-भ्यः
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 </details>
 </details>

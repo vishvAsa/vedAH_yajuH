@@ -39,6 +39,8 @@ I dig those which slay the Raksas, which slay the spell, which are of Visnu.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- रक्षः-ह᳓नः
+- वलग-ह᳓नः
 - वैष्णवा᳓न् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - खनामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -248,6 +250,12 @@ The spell is overcome.
 अव॑बाढ॒ इत्यव॑-बा॒ढः॒ । व॒ल॒ग इति॑ वल-गः । 
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓व-बाढः (गतिरनन्तरः पा॰ ६.२.४९)
+- वल-गः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 यजमानस्य पादयोर् अधस्तात् **बाढो** बद्धो **वलगो** ऽस्तु । बाहृ प्रयत्ने, 'क्षुब्धस्वान्त' इत्यत्र निपातितः, 'गतिरनन्तरः' इति पूर्वपदप्रकृतिस्वरत्वम् ॥
@@ -417,7 +425,9 @@ Thou art Viraj, slaying our rivals;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- वि-रा᳓ट् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- सपत्न-हा᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -451,7 +461,9 @@ thou art Samraj, slaying our foes;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सम्-रा᳓ट् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- भ्रातृव्य-हा᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -485,8 +497,9 @@ thou art Svaraj, slaying the enemy;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- स्व-रा᳓ट् (समासस्य पा॰ ६.१.२२३)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-- अ᳓भिमाति-हा
+- अभिमाति-हा᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -520,6 +533,7 @@ thou art Viśvaraj, slayer of all destructive things [1].
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- विश्व-रा᳓ट् (समासस्य पा॰ ६.१.२२३)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वि᳓श्वासाम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - नाष्ट्रा᳓णाम्
@@ -566,6 +580,7 @@ I sprinkle those which slay the Raksas, which slay the spell, and which are of V
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- वलग-ह᳓नः
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - उक्षामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वैष्णवा᳓न् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
@@ -610,6 +625,8 @@ I pour down those which slay the Raksas, which slay the spell, and which are of 
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- रक्षः-ह᳓नः
+- वलग-ह᳓नः
 - अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - नयामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वैष्णवा᳓न् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
@@ -821,6 +838,8 @@ I pour the libation over those which slay the Raksas, which slay the spell, and 
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- रक्षः-ह᳓नः
+- वलग-ह᳓नः
 - अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
 - जुहोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वैष्णवा᳓न् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
@@ -865,6 +884,8 @@ I lay down the two Which slay the Raksas, which slay the spell, and which are of
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- रक्षः-ह᳓नौ
+- वलग-ह᳓नौ
 - उ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - दधामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वैष्णवी᳓
@@ -909,6 +930,8 @@ I surround the two which slay the Raksas, which slay the spell, and which are of
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- रक्षः-ह᳓नौ
+- वलग-ह᳓नौ
 - प᳓रि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - ऊहामि
 - वैष्णवी᳓
@@ -953,6 +976,7 @@ I bestrew the two which slay the Raksas, which slay the spell, and which are of 
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- वलग-ह᳓नौ
 - प᳓रि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - स्तृणामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वैष्णवी᳓
@@ -997,6 +1021,8 @@ The two which slay the Raksas, which slay the spell, and which are of Visnu.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- रक्षः-ह᳓नौ
+- वलग-ह᳓नौ
 - वैष्णवी᳓
 </details>
 </details>

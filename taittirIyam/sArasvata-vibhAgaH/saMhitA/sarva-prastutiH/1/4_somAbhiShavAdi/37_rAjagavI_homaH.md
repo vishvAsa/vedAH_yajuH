@@ -37,6 +37,7 @@ title = "३७ राजगवी-होमः"
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - चित्त᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- सम्-ताने᳓न (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>Keith</summary>
@@ -153,6 +154,12 @@ for Paśupati (lord of cattle) by the fat heart,
 <details><summary>पद-पाठः</summary>
 
 प॒शु॒पति॒मिति॑ पशु-पति॑म् । स्थू॒ल॒हृ॒द॒येनेति॑ स्थूल-हृ॒द॒येन॑ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पशु-प᳓तिम्
+- स्थूल-हृदये᳓न (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -307,6 +314,7 @@ for Mahādeva (great god) by the inner sides,
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- महा-देव᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३))
 - अन्तः᳓-पार्श्वेन (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 
@@ -341,6 +349,12 @@ for Osiṣṭhahana by fleshes (named Śiṃśinikā, i.e., the parts of singing
 <details><summary>पद-पाठः</summary>
 
 ओ॒षि॒ष्ठ॒हन॒मित्यो॑षिष्ठ-हन॑म् । शि॒ङ्गी॒नि॒को॒श्या॑भ्या॒मिति॑ शिङ्गी-नि॒को॒श्या॑भ्याम् ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ओषिष्ठ-ह᳓नम्
+- शिङ्गी-निकोश्या᳙भ्याम्
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

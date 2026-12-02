@@ -42,7 +42,8 @@ O Agni and Visnu, may these songs gladden you in unison; come ye with radiance a
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
-- अ᳓ग्नाविष्णू इ᳓त्य᳓ग्ना-विष्णू
+- अ᳓ग्ना-विष्णू
+- स-जो᳓षसा
 - इमाः᳓
 - वर्धन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वाम् (अनुदात्तम्, पा॰ ८.१.२०)
@@ -137,6 +138,7 @@ May for me instigation (prosper through the sacrifice);
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- प्र-सवः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
@@ -525,10 +527,13 @@ May for me expiration, inspiration, cross-breathing (prosper through the sacrifi
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- प्र-अनः᳓ (समासस्य पा॰ ६.१.२२३)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
+- अप-अनः᳓ (समासस्य पा॰ ६.१.२२३)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
+- वि-अनः᳓ (समासस्य पा॰ ६.१.२२३)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
@@ -634,6 +639,7 @@ May for me learning (prosper through the sacrifice);
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- आ᳓-धीतम् (गतिरनन्तरः पा॰ ६.२.४९)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 </details>

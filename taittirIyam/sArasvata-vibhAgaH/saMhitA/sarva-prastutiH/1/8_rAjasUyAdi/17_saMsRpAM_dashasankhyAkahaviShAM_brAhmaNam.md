@@ -39,6 +39,7 @@ He offers to Agni on eight potsherds; the sacrificial fee is gold.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - आग्नेय᳓म्
+- अष्टा᳓-कपालम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - निः᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - वपति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - हि᳓रण्यम् (उशीरादिः आद्युदात्तः फि॰ ३.१८)
@@ -118,6 +119,8 @@ To Savitr (he offers) on twelve potsherds; the sacrificial fee is a speckled (ox
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - सावित्र᳓म्
+- द्वा᳓दश-कपालम्
+- उप-ध्वस्तः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
 - द᳓क्षिणा (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 </details>
 
@@ -193,6 +196,7 @@ To Brhaspati (he offers) an oblation; the sacrificial fee is a white-backed (ox)
 
 - बार्हस्पत्य᳓म्
 - चरु᳓म्
+- शिति-पृष्ठः᳓ (समासस्य पा॰ ६.१.२२३)
 - द᳓क्षिणा (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 </details>
 
@@ -229,6 +233,7 @@ To Indra (he offers) on eleven potsherds; the sacrificial fee is a bull.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - ऐन्द्र᳓म्
+- ए᳓कादश-कपालम्
 - ऋषभः᳓
 - द᳓क्षिणा (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 </details>
@@ -266,6 +271,7 @@ To Varuna (he offers) on ten potsherds; the sacrificial fee is a great castrated
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - वारुण᳓म्
+- द᳓श-कपालम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - महा᳓-निरष्टः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - द᳓क्षिणा (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 </details>
@@ -341,6 +347,7 @@ To Tvastr (he offers) on eight potsherds; the sacrificial fee is a white (ox)
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त्वाष्ट्र᳓म्
+- अष्टा᳓-कपालम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - शुण्ठः᳓
 - द᳓क्षिणा (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 </details>
@@ -378,6 +385,7 @@ To Vishnu (he offers) on three potsherds; the sacrificial fee is a dwarf (ox).
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - वैष्णव᳓म्
+- त्रि-कपाल᳓म् (समासस्य पा॰ ६.१.२२३)
 - वामनः᳓
 - द᳓क्षिणा (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 </details>

@@ -2475,6 +2475,7 @@ The highest.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- उत्-तम᳓म् (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>

@@ -476,6 +476,7 @@ To the fair-shaped hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सु-रूपा᳓य (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -728,6 +729,7 @@ To the speckled-thighed hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- पृश्ञि-सक्था᳓य (समासस्य पा॰ ६.१.२२३)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 

@@ -233,6 +233,7 @@ Homage to the brown one, to the piercer, to the lord of food homage!
 
 - न᳓मः
 - बभ्लुशा᳓य
+- वि-व्याधि᳓ने
 - अ᳓न्नानाम्
 - प᳓तये (णिच् पा॰ ३.१.३)
 - न᳓मः
@@ -278,6 +279,7 @@ Homage to the green-haired, wearer of the cord, to the lord of prosperity homage
 
 - न᳓मः
 - ह᳓रि-केशाय (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- उप-वीति᳓ने (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - पुष्टा᳓नाम् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - प᳓तये (णिच् पा॰ ३.१.३)
 - न᳓मः
@@ -357,6 +359,7 @@ Homage to Rudra, with bent bow, to the lord of fields homage!
 
 - न᳓मः
 - रुद्रा᳓य
+- आ-ततावि᳓ने
 - क्षे᳓त्राणाम्
 - प᳓तये (णिच् पा॰ ३.१.३)
 - न᳓मः
@@ -548,6 +551,7 @@ Homage to the extender of the world, the offspring of the maker of room, to the 
 
 - न᳓मः
 - भुवन्त᳓ये
+- वारिवः-कृता᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
 - ओ᳓षधीनाम्
 - प᳓तये (णिच् पा॰ ३.१.३)
 - न᳓मः
@@ -706,6 +710,7 @@ Homage to the wholly covered, to the running, to the lord of warriors homage!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- कृत्स्न-वीता᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
 - धा᳓वते (शप् अनुदात्त पा॰ ३.१.४)
 - स᳓त्वनाम्
 - प᳓तये (णिच् पा॰ ३.१.३)

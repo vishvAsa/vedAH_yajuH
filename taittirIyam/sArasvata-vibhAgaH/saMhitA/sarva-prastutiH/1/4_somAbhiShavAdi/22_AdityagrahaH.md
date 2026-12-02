@@ -2130,6 +2130,7 @@ Delight in it, have gladness in it; may we that gladden thee have gladness;
 - आदित्य
 - एषः᳓
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
+- सोम-पीथः᳓ (समासस्य पा॰ ६.१.२२३)
 - ते᳓न
 - मन्दस्व (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - ते᳓न

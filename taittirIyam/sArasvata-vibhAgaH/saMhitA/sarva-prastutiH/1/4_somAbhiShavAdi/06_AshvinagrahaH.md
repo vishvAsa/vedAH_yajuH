@@ -361,6 +361,7 @@ to the Aśvins thee!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अश्वि᳓-भ्याम्
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 </details>
 </details>

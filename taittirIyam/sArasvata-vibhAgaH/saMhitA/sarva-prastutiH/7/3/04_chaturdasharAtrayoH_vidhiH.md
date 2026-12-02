@@ -81,6 +81,7 @@ They saw this (rite) of fourteen nights;
 
 - ते᳓
 - एत᳓म् (क्त प्रत्ययस्वरः पा॰ ३.१.३)
+- चतुर्दश-रात्र᳓म् (समासस्य पा॰ ६.१.२२३)
 - अपश्यन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
@@ -184,6 +185,7 @@ Those, who knowing thus perform (the rite) of fourteen nights, prosper in both w
 - ये᳓
 - एव᳓म् (एवादीनामन्तः फि॰ ४.१४)
 - विद्वाँ᳓सः
+- चतुर्दश-रात्र᳓म् (समासस्य पा॰ ६.१.२२३)
 - आ᳓सत (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.४.७१)
 - उभ᳓योः
 - एव᳓ (एवादीनामन्तः फि॰ ४.१४)
@@ -222,6 +224,7 @@ Those, who knowing thus perform (the rite) of fourteen nights, prosper in both w
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- चतुर्दश-रात्रः᳓ (समासस्य पा॰ ६.१.२२३)
 - भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - सप्त᳓
 - ग्राम्याः᳓
@@ -256,6 +259,7 @@ Those, who knowing thus perform (the rite) of fourteen nights, prosper in both w
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - उभ᳓यीषाम्
+- अ᳓व-रुद्ध्यै (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -390,6 +394,7 @@ There are two Trayastrinśa Stomas in the middle;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- त्रयः-त्रिँशौ᳓ (समासस्य पा॰ ६.१.२२३)
 - मध्यतः᳓
 - स्तो᳓मौ (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - भवतः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -425,6 +430,7 @@ verily they attain sovereignty.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सा᳓म्-राज्यम्
 - एव᳓ (एवादीनामन्तः फि॰ ४.१४)
 - गच्छन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -459,6 +465,7 @@ verily they attain sovereignty.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अधि-राजौ᳓ (समासस्य पा॰ ६.१.२२३)
 - भवतः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
@@ -487,6 +494,7 @@ verily they become overlords of their peers.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अधि-राजाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - एव᳓ (एवादीनामन्तः फि॰ ४.१४)
 - समाना᳓नाम् (कानच् चितः पा॰ ६.१.१६३)
 - भवन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -522,6 +530,7 @@ There are Atiratras on either side, for security.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अति-रात्रौ᳓ (समासस्य पा॰ ६.१.२२३)
 - अभि᳓तः (तसिल् लिति पा॰ ६.१.१९३)
 - भवतः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - प᳓रि-गृहीत्यै (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)

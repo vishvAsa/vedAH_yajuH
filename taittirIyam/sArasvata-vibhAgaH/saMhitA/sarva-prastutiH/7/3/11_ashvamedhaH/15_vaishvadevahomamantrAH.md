@@ -42,6 +42,7 @@ Hail! (To) meditation (I offer).
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+- आ-धि᳓म् (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -115,6 +116,7 @@ Hail! (To) that which we meditate on (I offer).
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+- आ᳓-धीतम् (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 </details>
 
@@ -403,6 +405,7 @@ To Aditi the gentle hail!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अ᳓दित्यै
+- सु-मृडीका᳓यै
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
@@ -560,6 +563,7 @@ To Pusan guardian of travellers hail!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - पूष्णे᳓
+- प्र-पथ्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -777,6 +781,7 @@ To Visnu the Nikhuryapa hail!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - वि᳓ष्णवे
+- निखुर्य-पा᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -811,6 +816,7 @@ To Visnu the Nibhuyapa hail!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - वि᳓ष्णवे
+- निभूय-पा᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 

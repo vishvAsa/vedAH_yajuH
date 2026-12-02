@@ -46,6 +46,7 @@ title = "०८ चतुर्थचितौ स्तोमीख्येष
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - आशुः᳓
+- त्रि-वृ᳓त् (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -91,6 +92,7 @@ the shining, the fifteenfold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - भान्तः᳓
+- पञ्च-दशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -124,6 +126,7 @@ the sky, the seventeenfold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - वि᳓-ओम (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- सप्त-दशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -157,6 +160,7 @@ speed, the eighteenfold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - प्र᳓-तूर्तिः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- अष्टा-दशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -191,6 +195,7 @@ fervour, the nineteenfold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त᳓पः
+- नव-दशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -219,6 +224,12 @@ attack, the twentyfold;
 <details><summary>पद-पाठः</summary>
 
 अ॒भि॒व॒र्त इत्य॑भि-व॒र्तः । स॒विँ॒श इति॑ स-विँ॒शः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अभि-वर्तः᳓ (समासस्य पा॰ ६.१.२२३)
+- स-विँशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -253,6 +264,7 @@ support, the twenty-onefold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - धरु᳓णः
+- एक-विँशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -317,6 +329,12 @@ maintenance, the twenty-threefold;
 स॒म्भर॑ण॒ इति॑ सम्-भर॑णः । त्र॒यो॒विँ॒श इति॑ त्रयः-विँ॒शः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सम्-भ᳓रणः
+- त्रयः-विँशः᳓ (समासस्य पा॰ ६.१.२२३)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 संभरणः सम्यक्पोषकः ।   
@@ -348,6 +366,7 @@ the womb, the twenty-fourfold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - यो᳓निः
+- चतुः-विँशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -381,6 +400,7 @@ the embryo, the twenty-fivefold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - ग᳓र्भाः
+- पञ्च-विँशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -414,6 +434,7 @@ might, the twenty-sevenfold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - ओ᳓जः (उणा॰ ४.१९१ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्रि-नवः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -447,6 +468,7 @@ inspiration, the thirty-onefold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - क्र᳓तुः
+- एक-त्रिँशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -475,6 +497,12 @@ support, the thirty-threefold;
 <details><summary>पद-पाठः</summary>
 
 प्र॒ति॒ष्ठेति॑ प्रति-स्था । त्र॒य॒स्त्रिँ॒श इति॑ त्रयः-त्रिँ॒शः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्रति-स्था᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
+- त्रयः-त्रिँशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -578,6 +606,7 @@ the vault, the thirty-sixfold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - ना᳓कः
+- षट्-त्रिँशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -606,6 +635,12 @@ the revolving, the forty-eightfold;
 <details><summary>पद-पाठः</summary>
 
 वि॒व॒र्त इति॑ वि-व॒र्तः । अ॒ष्टा॒च॒त्वा॒रिँ॒श इत्य॑ष्टा-च॒त्वा॒रिँ॒शः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि-वर्तः᳓ (समासस्य पा॰ ६.१.२२३)
+- अष्टा-चत्वारिँशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -641,6 +676,7 @@ the support, the fourfold Stoma.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - धर्त्रः᳓
+- चतुः-स्तोमः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -707,6 +743,7 @@ the shining, the fifteenfold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - भान्तः᳓
+- पञ्च-दशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -751,7 +788,9 @@ the sky, the seventeenfold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - वि᳓-ओम (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- सप्त-दशः᳓ (समासस्य पा॰ ६.१.२२३)
 - प्र᳓-तूर्तिः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- अष्टा-दशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -789,6 +828,12 @@ attack, the twentyfold;
 <details><summary>पद-पाठः</summary>
 
 अ॒भि॒व॒र्त इत्य॑भि-व॒र्तः । स॒विँ॒श इति॑ स-विँ॒शः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अभि-वर्तः᳓ (समासस्य पा॰ ६.१.२२३)
+- स-विँशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -835,6 +880,7 @@ support, the twenty-onefold; radiance, the twenty-twofold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - धरु᳓णः
+- एक-विँशः᳓ (समासस्य पा॰ ६.१.२२३)
 - व᳓र्चः
 - द्वाविँशः᳓
 </details>
@@ -880,6 +926,7 @@ fervour, the nineteenfold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त᳓पः
+- नव-दशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -922,6 +969,7 @@ the womb, the twenty-fourfold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - यो᳓निः
+- चतुः-विँशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -963,6 +1011,7 @@ the embryo, the twenty-fivefold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - ग᳓र्भाः
+- पञ्च-विँशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1004,6 +1053,7 @@ might, the twenty-sevenfold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - ओ᳓जः (उणा॰ ४.१९१ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्रि-नवः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1040,6 +1090,12 @@ maintenance, the twenty-threefold;
 <details><summary>पद-पाठः</summary>
 
 स॒म्भर॑ण॒ इति॑ सम्-भर॑णः । त्र॒यो॒विँ॒श इति॑ त्रयः-विँ॒शः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सम्-भ᳓रणः
+- त्रयः-विँशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1082,6 +1138,7 @@ inspiration, the thirty-onefold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - क्र᳓तुः
+- एक-त्रिँशः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1200,6 +1257,12 @@ support, the thirty-threefold;
 प्र॒ति॒ष्ठेति॑ प्रति-स्था । त्र॒य॒स्त्रिँ॒श इति॑ त्रयः-त्रिँ॒शः ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्रति-स्था᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
+- त्रयः-त्रिँशः᳓ (समासस्य पा॰ ६.१.२२३)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 मन्त्रगतेनैव प्रतिष्ठाशब्देन प्रतिष्टा सूचिता ।   
@@ -1243,7 +1306,11 @@ the vault, the thirty-sixfold;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - ना᳓कः
+- षट्-त्रिँशः᳓ (समासस्य पा॰ ६.१.२२३)
+- वि-वर्तः᳓ (समासस्य पा॰ ६.१.२२३)
+- अष्टा-चत्वारिँशः᳓ (समासस्य पा॰ ६.१.२२३)
 - धर्त्रः᳓
+- चतुः-स्तोमः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>

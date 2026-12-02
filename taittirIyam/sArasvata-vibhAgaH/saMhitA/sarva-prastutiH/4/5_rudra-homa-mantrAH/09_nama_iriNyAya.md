@@ -76,6 +76,7 @@ and to him in the distance.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- प्र-पथ्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
@@ -460,6 +461,7 @@ and to him of the abyss.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- गह्वरे-स्था᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
@@ -537,6 +539,7 @@ and to him of the whirlpool.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- नि-वेष्प्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
@@ -922,6 +925,7 @@ and to him of the leaf-fall.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- पर्ण-शद्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
@@ -965,6 +969,7 @@ Homage to him who growleth,
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- अप-गुर᳓माणाय
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
@@ -998,6 +1003,7 @@ and to him who smiteth away.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अभि-घ्नते᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
@@ -1040,6 +1046,7 @@ Homage to him who draggeth,
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- आ-खिदते᳓ (समासस्य पा॰ ६.१.२२३)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
@@ -1073,6 +1080,7 @@ and to him who repelleth.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- प्र-खिदते᳓ (समासस्य पा॰ ६.१.२२३)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 </details>
 
@@ -1144,6 +1152,7 @@ Homage to the destroyed.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- वि-क्षीणके᳓भ्यः (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1177,6 +1186,7 @@ Homage to the intelligent.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- वि-चिन्वत्के᳓भ्यः (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1210,6 +1220,7 @@ Homage to the unconquerable.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- आनिः-हते᳓भ्यः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1243,6 +1254,7 @@ Homage to the destroyers.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- आ-मीवत्के᳓भ्यः (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>सायण-टीका</summary>

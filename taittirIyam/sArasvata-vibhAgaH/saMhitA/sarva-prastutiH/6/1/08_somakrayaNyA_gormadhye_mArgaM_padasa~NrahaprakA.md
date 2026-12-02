@@ -77,6 +77,7 @@ Speech does not speak beyond the sixth day.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- षट्-अह᳓म् (समासस्य पा॰ ६.१.२२३)
 - वा᳓क्
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - अ᳓ति (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
@@ -109,6 +110,7 @@ He wins speech in the size in which she is found in the path of the year.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - उत᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- सम्-वत्सर᳓स्य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - अ᳓यने
 - या᳓वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - एव᳓ (एवादीनामन्तः फि॰ ४.१४)
@@ -190,6 +192,7 @@ The Śakvari has seven feet, the Śakvari is cattle;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सप्त-पदा
 - श᳓क्वरी
 - पश᳓वः
 - श᳓क्वरी
@@ -270,6 +273,7 @@ There are seven domesticated animals, and seven wild; there are seven metres to 
 - सप्त᳓
 - छ᳓न्दाँसि
 - उभ᳓यस्य
+- अ᳓व-रुद्ध्यै (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -358,6 +362,7 @@ verily thus by her form he expounds her greatness [1].
 - अस्याः (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
 - एत᳓त्
 - महिमा᳓नम्
+- वि-आ᳓चष्टे (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (गतिरनन्तरः पा॰ ६.२.४९))
 </details>
 </details>
 
@@ -506,6 +511,7 @@ verily by means of the holy power be wins cattle for him.
 - चिकेतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - आह (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- आ᳓-वृत्त्यै (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -558,6 +564,7 @@ verily by means of the holy power be wins cattle for him.
 - मूर्ध᳓न्
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - जिघर्मि
+- देव-य᳓जने
 - इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - आह (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -601,6 +608,7 @@ for the place of sacrifice is the head of the earth.
 - एषः᳓
 - मूर्धा᳓
 - य᳓त्
+- देव-य᳓जनम्
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -676,6 +684,7 @@ for the foot of the cow by which the Soma is bought is the abode of the offering
 - एत᳓त्
 - पद᳓म्
 - य᳓त्
+- सोम-क्र᳓यण्यै
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -799,6 +808,7 @@ If the Adhvaryu were to offer a libation where there were no fire, the Adhvaryu 
 - य᳓त्
 - अध्वर्युः᳓
 - अनग्नौ᳓
+- आ᳓-हुतिम् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - जुहुया᳓त् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; यासुट् परस्मैपदेषूदात्तो ङिच्च पा॰ ३.४.१०३)
 - अन्धः᳓
 - अध्वर्युः᳓
@@ -841,7 +851,9 @@ He offers after putting down the gold; verily he offers in that which has fire,
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - हि᳓रण्यम् (उशीरादिः आद्युदात्तः फि॰ ३.१८)
+- उप-अ᳓स्य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - जुहोति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- अग्नि-व᳓ति (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - एव᳓ (एवादीनामन्तः फि॰ ४.१४)
 - जुहोति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -947,6 +959,7 @@ As each part is performed, the Raksases are fain to injure the sacrifice.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- प᳓रि-लिखितम् (गतिरनन्तरः पा॰ ६.२.४९)
 - र᳓क्षः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 
@@ -993,6 +1006,7 @@ As each part is performed, the Raksases are fain to injure the sacrifice.
 - इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - आह (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - र᳓क्षसाम्
+- अ᳓प-हत्यै (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 </details>
 
@@ -1122,6 +1136,7 @@ verily successively he cuts their necks.
 
 - त᳓योः
 - एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- अ᳓नन्तः-आयम्
 - ग्रीवाः᳓
 - कृन्तति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -1179,6 +1194,7 @@ The foot of the cow with which the Soma is bought is cattle;
 
 - पश᳓वः
 - वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- सोम-क्र᳓यण्यै
 - पद᳓म्
 </details>
 
@@ -1212,6 +1228,7 @@ he pours (the dust of the footprint) so far as it is mixed with the ghee;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- यावत्-त्मूत᳓म् (समासस्य पा॰ ६.१.२२३)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - वपति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -1315,7 +1332,7 @@ verily the Adhvaryu [4] does not deprive himself of cattle.
 - पशु᳓-भ्यः
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - अन्तः᳓
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 </details>
 </details>
 
@@ -1428,6 +1445,7 @@ For a wife is the half of oneself, and to do so is as it were to deposit it in o
 - प᳓त्नी
 - य᳓था (निपाता आद्युदात्ताः फि॰ ४.१२)
 - गृहे᳓षु
+- नि-धत्ते᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१, पा॰ ३.१.३)
 - तादृ᳓क्
 - एव᳓ (एवादीनामन्तः फि॰ ४.१४)
 - त᳓त्
@@ -1514,6 +1532,7 @@ Tvastr is the maker of the forms of offspring, of pairings;
 - वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - पशूना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
 - मिथुना᳓नाम्
+- रूप-कृ᳓त् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 </details>
 
@@ -1588,6 +1607,7 @@ For this world the Garhapatya fire is piled up; for yonder world the Ahavaniya.
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - धीयते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अमु᳓ष्मै
+- आ-हवनी᳓यः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (अनीयर् उपोत्तमं रिति पा॰ ६.१.२१७))
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1625,12 +1645,16 @@ If he were to cast it on the Garhapatya fire, he would be rich in cattle in this
 
 - य᳓त्
 - गा᳓र्ह-पत्ये
+- उप-व᳓पेत् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१, शप् अनुदात्त पा॰ ३.१.४)
 - अस्मि᳓न्
 - लोके᳓
+- पशु-मा᳓न् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - स्यात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - य᳓त्
+- आ-हवनी᳓ये (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (अनीयर् उपोत्तमं रिति पा॰ ६.१.२१७))
 - अमु᳓ष्मिन्
 - लोके᳓
+- पशु-मा᳓न् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - स्यात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -1698,6 +1722,7 @@ verily he makes him rich in cattle in both worlds.
 - एव᳓ (एवादीनामन्तः फि॰ ४.१४)
 - एनम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४)
 - लोक᳓योः
+- पशु-म᳓न्तम् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - करोति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 

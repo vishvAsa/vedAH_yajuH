@@ -39,6 +39,7 @@ To the plants hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- ओ᳓षधि-भ्यः
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -326,6 +327,7 @@ To those that have fallen off hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓व-पन्नेभ्यः (गतिरनन्तरः पा॰ ६.२.४९)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 

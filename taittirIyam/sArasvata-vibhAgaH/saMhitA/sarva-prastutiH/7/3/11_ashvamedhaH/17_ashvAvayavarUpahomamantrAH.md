@@ -39,6 +39,7 @@ To the glossy and variegated one hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अञ्जि-एता᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्त प्रत्ययस्वरः पा॰ ३.१.३))
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -74,6 +75,7 @@ To the glossy-thighed one hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अञ्जि-सक्था᳓य (समासस्य पा॰ ६.१.२२३)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -109,6 +111,7 @@ To the white-footed hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- शिति-प᳓दे
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -176,6 +179,7 @@ To the one with white openings hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- शिति-र᳓न्ध्राय
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
@@ -204,6 +208,7 @@ To the white-backed one hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- शिति-पृष्ठा᳓य (समासस्य पा॰ ६.१.२२३)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
@@ -232,6 +237,7 @@ To the white-shouldered one hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- शिति-अँ᳓साय
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
@@ -260,6 +266,7 @@ To the flower-cared one hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- पुष्प-क᳓र्णाय
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -293,6 +300,7 @@ To the white-lipped one hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- शिति-ओ᳓ष्ठाय
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
@@ -321,6 +329,7 @@ To the white-browed one hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- शिति-भ्र᳓वे
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
@@ -487,6 +496,7 @@ To the black-kneed hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓सित-ज्ञवे (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -520,6 +530,7 @@ To the black-speckled hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- कृष्ण-एता᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्त प्रत्ययस्वरः पा॰ ३.१.३))
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -553,6 +564,7 @@ To the red-speckled hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- रोहित-एता᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्त प्रत्ययस्वरः पा॰ ३.१.३))
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
@@ -581,6 +593,7 @@ To the ruddy-speckled hail!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अरुण-एता᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्त प्रत्ययस्वरः पा॰ ३.१.३))
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 </details>
