@@ -4,10 +4,11 @@ title = "२१ आग्रयणस्थालीपाकः"
 
 ## १९ ०६ अनाहिताग्नेराग्रयणम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/21_AgrayaNasthAlIpAkaH/19_06_anAhitAgnerAgrayaNam.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १९.०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/21_AgrayaNasthAlIpAkaH/19_06_anAhitAgnerAgrayaNam.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १९.०६ …{Loading}…</h3></summary>
 
-अनाहिताग्नेर्+++(←कर्मधारयो ऽस्तु, सशेषाहिताग्नेश् चापि विवक्षया)+++ आग्रयणम् +++(यथार्तु पर्वणि)+++।  
-
+अनाहिताग्नेर्+++(←कर्मधारयो ऽस्तु, सशेषाहिताग्नेश् चापि विवक्षया)+++ आग्रयणम् +++(यथार्तु पर्वणि)+++।
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/21_AgrayaNasthAlIpAkaH/19_06_anAhitAgnerAgrayaNam.md">
@@ -68,7 +69,9 @@ title = "२१ आग्रयणस्थालीपाकः"
 
 ## १९ ०७ नवानाँ स्थालीपाकँ
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/21_AgrayaNasthAlIpAkaH/19_07_navAnA.N_sthAlIpAka.N.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १९.०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/21_AgrayaNasthAlIpAkaH/19_07_navAnA.N_sthAlIpAka.N.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १९.०७ …{Loading}…</h3></summary>
+
 नवानां +++(धान्यानां)+++ स्थालीपाकं श्रपयित्वाग्रयणदेवताभ्यः +++(→ इन्द्राग्निभ्यां, विश्वेभ्यो देवेभ्यः, द्यावापृथिवीभ्याम्)+++ स्विष्टकृच्चतुर्थाभ्यो हुत्वा +++(साधारणस्थालीपाकतन्त्रं वर्तते।)+++  
 तण्डुलानां+++(→पुलाकानां)+++ मुखं पूरयित्वा  
 गीर्त्वा +++(जलम् पीत्वा)+++ ऽऽचम्य  
@@ -83,6 +86,7 @@ title = "२१ आग्रयणस्थालीपाकः"
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/21_AgrayaNasthAlIpAkaH/19_07_navAnA.N_sthAlIpAka.N.md">

@@ -5,7 +5,9 @@ title = "१२ पुंसुवनम्"
 
 ## १४ ०९ पुँसवनं व्यक्ते
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/12_puMsuvanam/14_09_pu.NsavanaM_vyakte.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १४.०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/12_puMsuvanam/14_09_pu.NsavanaM_vyakte.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १४.०९ …{Loading}…</h3></summary>
+
 पुँसवनं व्यक्ते गर्भे तिष्येण ।
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_11/14_puMsuvanamasi.md">
@@ -15,6 +17,7 @@ title = "१२ पुंसुवनम्"
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/12_puMsuvanam/14_09_pu.NsavanaM_vyakte.md">
@@ -67,8 +70,11 @@ title = "१२ पुंसुवनम्"
 
 ## १४ १० न्यग्रोधस्य या
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/12_puMsuvanam/14_10_nyagrodhasya_yA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १४.१०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/12_puMsuvanam/14_10_nyagrodhasya_yA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १४.१० …{Loading}…</h3></summary>
+
 न्यग्रोधस्य या प्राच्युदीचीं वा शाखा ततस्सवृषणां शुङ्गामाहृत्य सीमन्तवदग्नेरुपसमाधानादि ॥
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/12_puMsuvanam/14_10_nyagrodhasya_yA.md">
@@ -112,8 +118,11 @@ title = "१२ पुंसुवनम्"
 
 ## १४ ११ अनवस्नातया कुमार्या
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/12_puMsuvanam/14_11_anavasnAtayA_kumAryA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १४.११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/12_puMsuvanam/14_11_anavasnAtayA_kumAryA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १४.११ …{Loading}…</h3></summary>
+
 अनवस्नातया कुमार्या दृषत्पुत्रे दृषत्पुत्रेण पेषयित्वा परिप्लाव्यापेरणाग्निं प्राचीमुत्तानां निपात्योत्तरेण यजुषाऽङ्गुष्ठेन दक्षिणे नासिकाच्छिद्रेऽपि नयति ।
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/12_puMsuvanam/14_11_anavasnAtayA_kumAryA.md">
@@ -154,8 +163,11 @@ title = "१२ पुंसुवनम्"
 
 ## १४ १२ पुमाँसञ् जनयति
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/12_puMsuvanam/14_12_pumA.Nsa~n_janayati.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १४.१२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/12_puMsuvanam/14_12_pumA.Nsa~n_janayati.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १४.१२ …{Loading}…</h3></summary>
+
 पुमाँसं जनयति ।
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/12_puMsuvanam/14_12_pumA.Nsa~n_janayati.md">
@@ -205,8 +217,11 @@ title = "१२ पुंसुवनम्"
 
 ## १४ १३ क्षिप्रँ सुवनम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/12_puMsuvanam/14_13_xipra.N_suvanam.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १४.१३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/12_puMsuvanam/14_13_xipra.N_suvanam.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १४.१३ …{Loading}…</h3></summary>
+
 क्षिप्रँ सुवनम् ।
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/12_puMsuvanam/14_13_xipra.N_suvanam.md">
@@ -232,7 +247,9 @@ title = "१२ पुंसुवनम्"
 
 ## १४ १४ अनाप्रीतेन
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/12_puMsuvanam/14_14_anAprItena.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १४.१४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/12_puMsuvanam/14_14_anAprItena.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १४.१४ …{Loading}…</h3></summary>
+
 अनाप्रीतेन शरावेणानुस्रोतसम् उदकम् आहृत्य, पत्तस् +++(=पादयोः)+++ तूर्यन्तीं +++(=ओषधिविशेषं)+++ निधाय, मूर्धञ् +शोष्यन्तीम् उत्तरेण यजुषा+++(आभिष्ट्वाहं दशभिरभिमृशामि)+++ ऽऽभिमृश्य+, एताभिर् अद्भिरुत्तराभिर्+++(यथैव सोमः पवते)+++ अवोक्षेत् ॥
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_11/15_AbhiShTvAhan_dashabhirabhimRshAmi.md">
@@ -274,6 +291,7 @@ title = "१२ पुंसुवनम्"
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/12_puMsuvanam/14_14_anAprItena.md">
@@ -329,7 +347,9 @@ title = "१२ पुंसुवनम्"
 
 ## १४ १५ यदि जरायु
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/12_puMsuvanam/14_15_yadi_jarAyu.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १४.१५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/12_puMsuvanam/14_15_yadi_jarAyu.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १४.१५ …{Loading}…</h3></summary>
+
 यदि जरायु न पतेदेवंविहिताभिरेवाद्भिरुत्तराभ्यामवोक्षेत् ।
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_11/19_tilade-vapadyasva_na.md">
@@ -349,6 +369,7 @@ title = "१२ पुंसुवनम्"
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/12_puMsuvanam/14_15_yadi_jarAyu.md">

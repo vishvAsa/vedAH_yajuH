@@ -5,8 +5,11 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०१ १२ अग्निमिध्वा
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_12_agnimidhvA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_12_agnimidhvA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.१२ …{Loading}…</h3></summary>
+
 परिस्तरणम् - +++(क्रमो ऽन्यत्रोक्तः।)+++ अग्निमिध्वा प्रागग्रैर्दर्भैरग्निं परिस्तृणाति १२
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_12_agnimidhvA.md">
@@ -46,8 +49,11 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०१ १३ प्रागुदगग्रैर्वा उक्ताः
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_13_prAgudagagrairvA_uktAH.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_13_prAgudagagrairvA_uktAH.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.१३ …{Loading}…</h3></summary>
+
 प्रागुदगग्रैर्वा।
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_13_prAgudagagrairvA_uktAH.md">
@@ -141,8 +147,11 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०१ १४ दक्षिणाग्रैः पित्र्येषु
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_14_daxiNAgraiH_pitryeShu.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_14_daxiNAgraiH_pitryeShu.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.१४ …{Loading}…</h3></summary>
+
 दक्षिणाग्रैः पित्र्येषु।
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_14_daxiNAgraiH_pitryeShu.md">
@@ -178,8 +187,11 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०१ १५ दक्षिणाप्रागग्रैर्वा तत्र
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_15_daxiNAprAgagrairvA_tatra.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_15_daxiNAprAgagrairvA_tatra.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.१५ …{Loading}…</h3></summary>
+
 दक्षिणाप्रागग्रैर्वा।
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_15_daxiNAprAgagrairvA_tatra.md">
@@ -218,7 +230,9 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०१ १६ उत्तरेणाग्निन्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_16_uttareNAgnin.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_16_uttareNAgnin.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.१६ …{Loading}…</h3></summary>
+
 उत्तरेणाग्निं दर्भान् संस्तीर्य तेष्व् एनम् उत्तरया +++("आगन्त्रा समगन्मही"त्येतया)+++ ऽवस्थाप्य  
 
 +++(उत्तरेणाग्निं दर्भेषु अवस्थापनमन्त्रः)+++  
@@ -232,6 +246,7 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_16_uttareNAgnin.md">
@@ -294,8 +309,11 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०१ १७ सकृदेव मनुष्यसंयुक्तानि
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_17_sakRdeva_manuShyasaMyuktAni.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_17_sakRdeva_manuShyasaMyuktAni.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.१७ …{Loading}…</h3></summary>
+
 सकृदेव मनुष्यसंयुक्तानि।
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_17_sakRdeva_manuShyasaMyuktAni.md">
@@ -342,8 +360,11 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०१ १८ एकैकशः पितृसंयुक्तानि
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_18_ekaikashaH_pitRsaMyuktAni.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_18_ekaikashaH_pitRsaMyuktAni.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.१८ …{Loading}…</h3></summary>
+
 एकैकशः पितृसंयुक्तानि।
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_18_ekaikashaH_pitRsaMyuktAni.md">
@@ -379,11 +400,14 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०१ १९ पवित्रयोस्सँस्कार आयामतः
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_19_pavitrayossa.NskAra_AyAmataH.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_19_pavitrayossa.NskAra_AyAmataH.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.१९ …{Loading}…</h3></summary>
+
 (पवित्रसृष्टिः -) 
 
 पवित्रयोस् संस्कारः, आयामतः +++(=दीर्घ्यतः [प्रादेशमात्रं])+++ परीमाणम्,  
 … इति दर्शपूर्णमासवत्तूष्णीम्।
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_19_pavitrayossa.NskAra_AyAmataH.md">
@@ -467,9 +491,12 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०१ २० अपरेणाग्निम् पवित्रान्तर्हिते
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_20_apareNAgnim_pavitrAntarhite.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.२०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_20_apareNAgnim_pavitrAntarhite.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.२० …{Loading}…</h3></summary>
+
 अपरेणाग्निं पवित्रान्तर्हिते पात्रेऽप आनीयोदगग्राभ्यां पवित्राभ्यां त्रिर् उत्पूय,  
 समं प्राणैर् हृत्वोत्तरेणाग्निं दर्भेषु सादयित्वा, दर्भैः प्रच्छाद्य २०
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_20_apareNAgnim_pavitrAntarhite.md">
@@ -522,8 +549,11 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०१ २१ ब्राह्मणन् दक्षिणतो
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_21_brAhmaNan_daxiNato.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.२१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_21_brAhmaNan_daxiNato.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.२१ …{Loading}…</h3></summary>
+
 ब्रह्म-वरणम् - ब्राह्मणं दक्षिणतो दर्भेषु निषाद्य २१
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_21_brAhmaNan_daxiNato.md">
@@ -574,8 +604,11 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०१ २२ आज्यं विलाप्यापरेणाग्निम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_22_AjyaM_vilApyApareNAgnim.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.२२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_22_AjyaM_vilApyApareNAgnim.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.२२ …{Loading}…</h3></summary>
+
 आज्य-संस्कारः - आज्यं विलाप्य, अपरेणाग्निं पवित्रान्तर्हितायाम् आज्यस्थाल्याम् आज्यं निरुप्य, उदीचोऽङ्गारान्निरूह्य, तेष्वधिश्रित्य, ज्वलताऽवद्युत्य, द्वे दर्भाग्रे प्रत्यस्य +++(अनेन वज्रनिभाभ्यां रक्षोनाशः)+++, त्रिः पर्यग्नि कृत्वा +++(अनेन देवेभ्यः प्रतिजानति द्रव्यम्)+++, उदगुद्वास्याङ्गारान् प्रत्यूह्य, उदगग्राभ्यां पवित्राभ्यां पुनराहारं त्रिरुत्पूय +++(अनेन शोधनम्)+++, पवित्रे अनुप्रहृत्य २२
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_22_AjyaM_vilApyApareNAgnim.md">
@@ -652,8 +685,11 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०२ ०१ येन जुहोति
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_01_yena_juhoti.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_01_yena_juhoti.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०२.०१ …{Loading}…</h3></summary>
+
 दर्वी-संस्कारः - येन जुहोति, तदग्नौ प्रतितप्य, दर्भैः संमृज्य, पुनः प्रतितप्य, प्रोक्ष्य, निधाय, दर्भान् अद्भिस्संस्पृश्याग्नौ प्रहरति १
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_01_yena_juhoti.md">
@@ -728,8 +764,11 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०२ ०२ शम्याः परिध्यर्थे
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_02_shamyAH_paridhyarthe.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_02_shamyAH_paridhyarthe.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०२.०२ …{Loading}…</h3></summary>
+
 शम्याः+++(=युगकीलाः)+++ परिध्यर्थे विवाह+उपनयन-समावर्तन-सीमन्त-चौल-गोदान-प्रायश्चित्तेषु २ +++(अथ परिधीन् परिदधाति। तत आघारसमिधौ।)+++
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_02_shamyAH_paridhyarthe.md">
@@ -789,7 +828,9 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०२ ०३ अग्निम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_03_agnim.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_03_agnim.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०२.०३ …{Loading}…</h3></summary>
+
 परिषेचनम् - अग्निं परिषिञ्चत्य् - अदितेऽनुमन्यस्वेति दक्षिणतः प्राचीनम्, अनुमते ऽमुमन्यस्वेति पश्चादुदीचीनं, सरस्वतेऽनुमन्यस्वेत्युत्तरतः प्राचीनं, देव सवितः प्रसुवेति समन्तम् ३  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/01_adite-nu_manyasva.md">
@@ -820,6 +861,7 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_03_agnim.md">
@@ -875,8 +917,11 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०२ ०४ पैतृकेषु समन्तमेव
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_04_paitRkeShu_samantameva.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_04_paitRkeShu_samantameva.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०२.०४ …{Loading}…</h3></summary>
+
 पैतृकेषु समन्तमेव तूष्णीम्।
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_04_paitRkeShu_samantameva.md">
@@ -914,8 +959,11 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०२ ०५ इध्ममाधायाघारावाघारयति
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_05_idhmamAdhAyAghArAvAghArayati.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_05_idhmamAdhAyAghArAvAghArayati.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०२.०५ …{Loading}…</h3></summary>
+
 इध्मः, आघारः - इध्ममाधाय +++(एकविंशतिदारुमिध्मम् [आप.१५.६])+++, आघाराव् +++(आघारनामकौ होमौ द्वौ)+++ आघारयति +++(= दीर्घधारया जुहोति)+++ दर्शपूर्णमासवत्तृष्णीम् ५ +++(उत्तरं परिधिसन्धिमन्ववहृत्य... दक्षिणाप्राञ्चं ऋजुं सन्ततं ज्योतिष्मत्याघारमाघारयन् सर्वाणीध्मकाष्ठानि संस्पर्शयक्ति [आप.श्रौ.२१२७]। दक्षिणं परिधिसन्धिमन्ववहृत्य प्राञ्चमुदञ्चम्ऽ[आप.श्रौ.२१४१] ऋजू प्राञ्चौ होतव्यौ तिर्यञ्चौ वा व्यतिषक्तावव्यातिषक्तौ वाऽ[आप.श्रौ.२१२८]। गार्ह्यपरिभाषामनुसृत्य प्रागपवर्गाभ्यामुदगपवर्गाभ्यां वा दीर्घधाराभ्यां जुहोति, न तु कोणदिगपवर्गाभ्याम् इति तु केचित्।)+++ +++(यत्तूष्णीम् तत्प्राजापत्यम् । (तै.ब्रा.२१४)+++ दर्शपूर्णमासवत्प्रथमस्य प्रजापतिः, द्वितीयस्येन्द्र इति केचित्। )
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_05_idhmamAdhAyAghArAvAghArayati.md">
@@ -1000,8 +1048,11 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०२ ०६ अथाज्यभागौ जुहोत्यग्नये
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_06_athAjyabhAgau_juhotyagnaye.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_06_athAjyabhAgau_juhotyagnaye.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०२.०६ …{Loading}…</h3></summary>
+
 आज्यभागौ - अथाज्यभागौ जुहोत्य् अग्नये स्वाहेत्युत्तरार्धपूर्वार्धे, सोमाय स्वाहेति दक्षिणार्धपूर्वार्धे, समं पूर्वेण +++(=आघारहोमसममात्रा ऽऽज्य)+++ ६
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_06_athAjyabhAgau_juhotyagnaye.md">
@@ -1055,7 +1106,9 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०२ ०७ यथोपदेशम् प्रधानाहुतीर्हुत्वा
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_07_yathopadesham_pradhAnAhutIrhutvA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_07_yathopadesham_pradhAnAhutIrhutvA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०२.०७ …{Loading}…</h3></summary>
+
 यथोपदेशं प्रधानाहुतीर् हुत्वा,  
 +++(उपहोमाः -)+++  
 जयाभ्यातानान्,  
@@ -1087,6 +1140,7 @@ title = "०२ अग्निमुखनिरूपणम्"
 </div>
 
 +इति ७
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_07_yathopadesham_pradhAnAhutIrhutvA.md">
@@ -1197,8 +1251,11 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०२ ०८ पूर्ववत् परिषेचनमन्वमँस्थाः
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_08_pUrvavat_pariShechanamanvama.NsthAH.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_08_pUrvavat_pariShechanamanvama.NsthAH.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०२.०८ …{Loading}…</h3></summary>
+
 अग्नेरुत्तरं परिषेचनम् - पूर्ववत्परिषेचनमन्वमंस्थाः प्रासावीरिति मन्त्रसन्नामः ॥ +++(अत्र श्रौतवत्प्रणीता विमुञ्चति तूष्णीम् - कृतकार्याणामासां प्रतिपत्त्यपेक्षत्वात्। ब्राह्मणश्च यथाशक्ति दानमानादिना सत्कृतो गच्छेत् ॥)+++
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_08_pUrvavat_pariShechanamanvama.NsthAH.md">
@@ -1270,10 +1327,13 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०२ ०९ लौकिकानाम् पाकयज्ञशब्दः
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_09_laukikAnAm_pAkayajnashabdaH.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_09_laukikAnAm_pAkayajnashabdaH.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०२.०९ …{Loading}…</h3></summary>
+
 लौकिकानां पाकयज्ञशब्दः ॥  
 +++(लोकशब्देन शिष्टा उच्यन्ते ।  
 केचित् - पाकयज्ञ इति विवाहादीनां संज्ञा विधीयते । पाकशब्दोऽल्पवचनः, यथाक्षिप्रं यजेत पाको देव (आप.गृ.२०१५) इति ।  पाकगुणको यज्ञः पाकयज्ञ इति निर्वचने आज्यहोमेषु संज्ञा न स्यात् । )+++  +++(अपरे -  सप्तानां औपासनहोमादीनां<पाकयज्ञशब्दः> संज्ञात्वेन प्रसिद्धः, नतु श्रौतानां विवाहादीनां च, तत्र लोकानामप्रयोगात् । )+++
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_09_laukikAnAm_pAkayajnashabdaH.md">
@@ -1326,10 +1386,13 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०२ १० तत्र ब्राह्मणावेक्षो
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_10_tatra_brAhmaNAvexo.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.१०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_10_tatra_brAhmaNAvexo.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०२.१० …{Loading}…</h3></summary>
+
 तत्र ब्राह्मणावेक्षो विधिः। 
 
 +++(वैकल्पिकः।)+++ १० +++(अत्र न दर्शपूर्णमासप्रकृतिः। अग्निहोत्रप्रकृतिः।)+++
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_10_tatra_brAhmaNAvexo.md">
@@ -1368,8 +1431,11 @@ title = "०२ अग्निमुखनिरूपणम्"
 
 ## ०२ ११ द्विर्जुहोति द्विर्निमार्ष्टि
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_11_dvirjuhoti_dvirnimArShTi.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_11_dvirjuhoti_dvirnimArShTi.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०२.११ …{Loading}…</h3></summary>
+
 द्विर्जुहोति +++(=अग्निहोत्राहुत्योरुभयोर्धमः पाकयज्ञेषु प्रधानाहुतिं स्विष्टकृतं चाधिकृत्य विहितः)+++ द्विर्निमार्ष्टि +++(=अग्निहोत्रवल्लेपनिमार्जनम्)+++  द्विः प्राश्नात्य् +++(=अङ्गुलिप्राशनम्, ततः प्रक्षालनम् )+++ उत्सृत्याचामति +++(= यत्तत्रतृतीयं प्राशनं बर्हिषोपयम्योदङ्ङावृत्योत्सृप्याचामतीति तच्चोदितम्)+++ निर्लेढीति +++(=द्विःस्रुचं निर्लेह्य)+++ ११
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_11_dvirjuhoti_dvirnimArShTi.md">

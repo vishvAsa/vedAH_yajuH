@@ -59,7 +59,9 @@ Many through thy dam, powerful through thy sire,
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/20_ashvo-si_hayo-syatyo-si.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/20_ashvo-si_hayo-syatyo-si.md">
+<details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
+
 +++(अश्वस्य दक्षिणे कर्णे यजमानम् अश्वनामानि वाचयति)+++  
 अ᳓श्वो+++(=व्यापकः)+++ ऽसि । ह᳓यो+++(←हि गतौ)+++ **ऽस्य्**, अ᳓त्यो+++(←अत सातत्य-गमने)+++ **ऽसि**,  
 न᳓रो+++(=नेता)+++ ऽस्य्, अ᳓र्वा+++(←ऋ गतौ)+++ऽसि, स᳓प्तिर्+++(←सर्पतेः)+++ असि, वाज्य्+++(=वेगवान्)+++ अ᳙सि, वृ᳓षा ऽसि।  
@@ -72,6 +74,7 @@ Many through thy dam, powerful through thy sire,
 <details><summary>Keith</summary>
 
 thou art a horse, thou art a steed, thou art a runner, thou art a male, thou art a strong horse, thou art a racer, thou art powerful, thou art a stallion, thou art heroic hearted; 'goer' is thy name;
+</details>
 </details>
 </div>
 

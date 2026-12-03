@@ -5,10 +5,11 @@ title = "०५ ऋतुसमवेशनम्"
 
 ## ०८ १३ रजसः प्रादुर्भावात्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/05_Rtusamaveshanam/08_13_rajasaH_prAdurbhAvAt.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०८.१३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/05_Rtusamaveshanam/08_13_rajasaH_prAdurbhAvAt.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०८.१३ …{Loading}…</h3></summary>
 
 रजसः प्रादुर्भावात्स्नातामृतुसमावेशने उत्तराभिरभिमन्त्रयेत +++(=ऽविष्णुर्योनिऽमित्यादिभिः त्रयोदशभिः)+++ १३
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/05_Rtusamaveshanam/08_13_rajasaH_prAdurbhAvAt.md">
@@ -54,10 +55,11 @@ title = "०५ ऋतुसमवेशनम्"
 
 ## ०९ ०१ चतुर्थीप्रभृत्याषोडशीमुत्तरामुत्तरां
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/05_Rtusamaveshanam/09_01_chaturthIprabhRtyAShoDashImuttarAmuttarAM.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०९.०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/05_Rtusamaveshanam/09_01_chaturthIprabhRtyAShoDashImuttarAmuttarAM.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०९.०१ …{Loading}…</h3></summary>
 
 चतुर्थीप्रभृत्याषोडशीमुत्तरामुत्तरां युग्मां प्रजानिःश्रेयसमृतुगमन इत्युपदिशन्ति १
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/05_Rtusamaveshanam/09_01_chaturthIprabhRtyAShoDashImuttarAmuttarAM.md">

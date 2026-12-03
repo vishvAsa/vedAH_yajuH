@@ -5,10 +5,11 @@ title = "०१ सामान्यपरिभाषाः"
 
 ## ०१ ०१ अथ कर्माण्य्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_01_atha_karmANy.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_01_atha_karmANy.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.०१ …{Loading}…</h3></summary>
 
 अथ कर्माण्य् आचाराद् यानि गृह्यन्ते।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/01_sAmAnyaparibhAShAH/01_01_atha_karmANy.md">
@@ -87,10 +88,11 @@ title = "०१ सामान्यपरिभाषाः"
 
 ## ०१ ०२ उदगयन-पूर्वपक्षाहः-पुण्याहेषु
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_02_udagayana-pUrvapaxAhaH-puNyAheShu.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_02_udagayana-pUrvapaxAhaH-puNyAheShu.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.०२ …{Loading}…</h3></summary>
 
 उदगयन-पूर्वपक्षाहः-पुण्याहेषु कार्याणि।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/01_sAmAnyaparibhAShAH/01_02_udagayana-pUrvapaxAhaH-puNyAheShu.md">
@@ -144,10 +146,11 @@ title = "०१ सामान्यपरिभाषाः"
 
 ## ०१ ०३ यज्ञोपवीतिना कार्याणि
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_03_yajnopavItinA_kAryANi.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_03_yajnopavItinA_kAryANi.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.०३ …{Loading}…</h3></summary>
 
 +++(देवकर्मसु)+++ यज्ञोपवीतिना ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/01_sAmAnyaparibhAShAH/01_03_yajnopavItinA_kAryANi.md">
@@ -181,10 +184,11 @@ title = "०१ सामान्यपरिभाषाः"
 
 ## ०१ ०४ प्रदक्षिणम् प्रदक्षिणम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_04_pradaxiNam_pradaxiNam.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_04_pradaxiNam_pradaxiNam.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.०४ …{Loading}…</h3></summary>
 
 प्रदक्षिणम्।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/01_sAmAnyaparibhAShAH/01_04_pradaxiNam_pradaxiNam.md">
@@ -219,10 +223,11 @@ title = "०१ सामान्यपरिभाषाः"
 
 ## ०१ ०५ पुरस्तादुदग्वोपक्रमः अनियमे
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_05_purastAdudagvopakramaH_aniyame.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_05_purastAdudagvopakramaH_aniyame.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.०५ …{Loading}…</h3></summary>
 
 +++(देवकर्मसु)+++ पुरस्तादुदग्वोपक्रमः
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/01_sAmAnyaparibhAShAH/01_05_purastAdudagvopakramaH_aniyame.md">
@@ -255,10 +260,11 @@ title = "०१ सामान्यपरिभाषाः"
 
 ## ०१ ०६ तथाऽपवर्गः तेषामपवर्गोऽपि
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_06_tathA-pavargaH_teShAmapavargo-pi.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_06_tathA-pavargaH_teShAmapavargo-pi.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.०६ …{Loading}…</h3></summary>
 
 तथाऽपवर्गः।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/01_sAmAnyaparibhAShAH/01_06_tathA-pavargaH_teShAmapavargo-pi.md">
@@ -302,10 +308,11 @@ title = "०१ सामान्यपरिभाषाः"
 
 ## ०१ ०७ अपरपक्षे पित्र्याणि
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_07_aparapaxe_pitryANi.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_07_aparapaxe_pitryANi.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.०७ …{Loading}…</h3></summary>
 
 अपरपक्षे पित्र्याणि।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/01_sAmAnyaparibhAShAH/01_07_aparapaxe_pitryANi.md">
@@ -337,10 +344,11 @@ title = "०१ सामान्यपरिभाषाः"
 
 ## ०१ ०८ प्राचीनावीतिना
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_08_prAchInAvItinA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_08_prAchInAvItinA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.०८ …{Loading}…</h3></summary>
 
 +++(पित्र्येषु)+++ प्राचीनावीतिना ८
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/01_sAmAnyaparibhAShAH/01_08_prAchInAvItinA.md">
@@ -370,10 +378,11 @@ title = "०१ सामान्यपरिभाषाः"
 
 ## ०१ ०९ प्रसव्यम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_09_prasavyam.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_09_prasavyam.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.०९ …{Loading}…</h3></summary>
 
 +++(पित्र्येषु)+++ प्रसव्यम् ९
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/01_sAmAnyaparibhAShAH/01_09_prasavyam.md">
@@ -403,10 +412,11 @@ title = "०१ सामान्यपरिभाषाः"
 
 ## ०१ १० दक्षिणतोऽपवर्गः
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_10_daxiNato-pavargaH.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_10_daxiNato-pavargaH.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.१० …{Loading}…</h3></summary>
 
 दक्षिणतोऽपवर्गः।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/01_sAmAnyaparibhAShAH/01_10_daxiNato-pavargaH.md">
@@ -519,10 +529,11 @@ title = "०१ सामान्यपरिभाषाः"
 
 ## ०१ ११ निमित्तावेक्षाणि नैमित्तिकानि
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_11_nimittAvexANi_naimittikAni.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/01_sAmAnyaparibhAShAH/01_11_nimittAvexANi_naimittikAni.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१.११ …{Loading}…</h3></summary>
 
 निमित्तावेक्षाणि नैमित्तिकानि।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/01_sAmAnyaparibhAShAH/01_11_nimittAvexANi_naimittikAni.md">

@@ -5,10 +5,11 @@ title = "०६ कर्मान्तराणि"
 
 ## ०९ ०२ अर्थप्राध्वस्य परिक्षवे
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_02_arthaprAdhvasya_parixave.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०९.०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_02_arthaprAdhvasya_parixave.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०९.०२ …{Loading}…</h3></summary>
 
-अर्थप्राध्वस्य +++(अर्थाय प्रस्थितस्य)+++ परिक्षवे परिकासने चाप उपस्पृश्योत्तरे +++(अनुहवं परिहवं)+++ यथालिङ्गं +++(अनुहवे = अन्वाह्वाने, परिहवे, दुःस्वप्ने … ऽपीति हरदत्तः)+++ जपेत् ॥  
-
+अर्थप्राध्वस्य +++(अर्थाय प्रस्थितस्य)+++ परिक्षवे परिकासने चाप उपस्पृश्योत्तरे +++(अनुहवं परिहवं)+++ यथालिङ्गं +++(अनुहवे = अन्वाह्वाने, परिहवे, दुःस्वप्ने … ऽपीति हरदत्तः)+++ जपेत् ॥
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/06_karmAntarANi/09_02_arthaprAdhvasya_parixave.md">
@@ -80,10 +81,11 @@ title = "०६ कर्मान्तराणि"
 
 ## ०९ ०३ एवमुत्तरैर्यथालिङ्गञ्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_03_evamuttarairyathAlinga~n.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०९.०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_03_evamuttarairyathAlinga~n.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०९.०३ …{Loading}…</h3></summary>
 
 एवम् +++(अर्थप्राध्वस्य दुर्निमित्ते ऽप उपस्पृश्य)+++ उत्तरैर्यथालिङ्गं +++(=अग्निरस्त्विति चित्रियपक्षे, सिग्वाते सिगसिनसि, शकुनौ "उद्गातेव शकुने", "आरात्ते अग्निः" इति वनस्पतौ, "नमश्शकृत्सदे" इति शकृद्रीतौ)+++ चित्रियं+++(=अश्वत्थविशेषं)+++ वनस्पतिं+++(पुष्पैर्विना फलवन्तम्)+++ शकृद्रीति सिग्वातं+++(=सिचो वस्त्रस्य वातम्)+++ शकुनिम् +++(=सुवचनम्। अशुभवचनम् इति सुदर्शनः।)+++ इति ॥
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/06_karmAntarANi/09_03_evamuttarairyathAlinga~n.md">
@@ -133,10 +135,11 @@ title = "०६ कर्मान्तराणि"
 
 ## ०९ ०४ उभयोर्हृदयसंसर्गेऽप्सुस्त्रिरात्रावरम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_04_ubhayorhRdayasaMsarge-psustrirAtrAvaram.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०९.०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_04_ubhayorhRdayasaMsarge-psustrirAtrAvaram.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०९.०४ …{Loading}…</h3></summary>
 
 उभयोर् हृदय-संसर्गेप्सुस् त्रिरात्रावरं ब्रह्मचर्यं चरित्वा, +++(पुनर्वस्वोः)+++ स्थालीपाकं श्रपयित्वा ऽऽग्नेरुपसमाधानाद्याज्यभागान्ते ऽन्वारब्धायाँ स्थालीपाकादुत्तरा आहुतीर् +++(सप्त प्रधानाहुतयः प्रातरग्निमित्येवमाद्याः)+++ हुत्वा, जयादि प्रतिपद्यते, परिषेचनान्तं कृत्वा, तेन +++(स्थालीपाकेन)+++ सर्पिष्मता युग्मान् द्व्यवरान् ब्राह्मणान् भोजयित्वा सिद्धिं वाचयीत।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/06_karmAntarANi/09_04_ubhayorhRdayasaMsarge-psustrirAtrAvaram.md">
@@ -189,11 +192,12 @@ title = "०६ कर्मान्तराणि"
 
 ## ०९ ०५ श्वस्तिष्येणेति
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_05_shvastiShyeNeti.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०९.०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_05_shvastiShyeNeti.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०९.०५ …{Loading}…</h3></summary>
 
 +++(विवाहप्रकरणे तूपदेशात्सकृत्पात्रप्रयोगः शम्याश्च ।)+++  
 श्वस्तिष्येणेति त्रिस्सप्तैर्+++(=२१)+++ यवैः पाठां+++(=ओषधिविशेषम्)+++ परिकिरति - "यदि वारुण्यसि वरुणात्त्वा निष्क्रीणामि यदि सौम्यसि सोमात्त्वा निष्क्रीणामि" इति ५
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/06_karmAntarANi/09_05_shvastiShyeNeti.md">
@@ -229,13 +233,14 @@ title = "०६ कर्मान्तराणि"
 
 ## ०९ ०६ श्वोभूते
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_06_shvobhUte.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०९.०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_06_shvobhUte.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०९.०६ …{Loading}…</h3></summary>
 
 +++(उपोष्य)+++ श्वोभूते +++(पाठाम्)+++ उत्तरया +++("इमां खनीमि")+++ +उत्थाप्य +++(उत्खाय खनित्रेण)+++  
 +उत्तराभिस् तिसृभिर् +++("उत्तानपर्णे")+++ अभिमन्त्र्य  
 उत्तरया +++("अहमस्मी"ति)+++ प्रतिच्छन्नां +++(छित्त्वा)+++ हस्तयोराबध्य  
 शय्याकाले बाहुभ्यां भर्तारं परिगृह्णीयाद् उपधानलिङ्गया +++("उपतेऽधा")+++ ६
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/06_karmAntarANi/09_06_shvobhUte.md">
@@ -275,10 +280,11 @@ title = "०६ कर्मान्तराणि"
 
 ## ०९ ०७ वश्यो भवति
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_07_vashyo_bhavati.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०९.०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_07_vashyo_bhavati.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०९.०७ …{Loading}…</h3></summary>
 
 वश्यो भवति ७
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/06_karmAntarANi/09_07_vashyo_bhavati.md">
@@ -306,10 +312,11 @@ title = "०६ कर्मान्तराणि"
 
 ## ०९ ०८ सपत्नीबाधनञ्च 
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_08_sapatnIbAdhanancha.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०९.०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_08_sapatnIbAdhanancha.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०९.०८ …{Loading}…</h3></summary>
 
-सपत्नीबाधनं च।  
-
+सपत्नीबाधनं च।
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/06_karmAntarANi/09_08_sapatnIbAdhanancha.md">
@@ -349,10 +356,11 @@ title = "०६ कर्मान्तराणि"
 
 ## ०९ ०९ एतेनैव कामेनोत्तरेणानुवाकेन
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_09_etenaiva_kAmenottareNAnuvAkena.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०९.०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_09_etenaiva_kAmenottareNAnuvAkena.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०९.०९ …{Loading}…</h3></summary>
 
 एतेनैव कामेनोत्तरेणानुवाकेन +++("उदसौ सूर्यो अगात्")+++ सदादित्यमुपतिष्ठते ९
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/06_karmAntarANi/09_09_etenaiva_kAmenottareNAnuvAkena.md">
@@ -390,10 +398,11 @@ title = "०६ कर्मान्तराणि"
 
 ## ०९ १० यक्ष्मगृहीतामन्यां वा
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_10_yaxmagRhItAmanyAM_vA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०९.१०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_10_yaxmagRhItAmanyAM_vA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०९.१० …{Loading}…</h3></summary>
 
-यक्ष्मगृहीतामन्यां +++(मातृप्रभृतिं)+++ वा ब्रह्मचर्ययुक्तः पुष्करसंवर्तमूलैरुत्तरैर् +++("अक्षीभ्यां ते नासिकाभ्यां")+++ यथालिङ्गमङ्गानि संमृश्य प्रतीचीनं निरस्येत् +++(प्रतिमन्त्रं सम्मर्शनं निरसनं च ।)+++ १०   
-
+यक्ष्मगृहीतामन्यां +++(मातृप्रभृतिं)+++ वा ब्रह्मचर्ययुक्तः पुष्करसंवर्तमूलैरुत्तरैर् +++("अक्षीभ्यां ते नासिकाभ्यां")+++ यथालिङ्गमङ्गानि संमृश्य प्रतीचीनं निरस्येत् +++(प्रतिमन्त्रं सम्मर्शनं निरसनं च ।)+++ १०
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/06_karmAntarANi/09_10_yaxmagRhItAmanyAM_vA.md">
@@ -436,10 +445,11 @@ title = "०६ कर्मान्तराणि"
 
 ## ०९ ११ वधूवास उत्तराभिरेतद्विदे
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_11_vadhUvAsa_uttarAbhiretadvide.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०९.११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/06_karmAntarANi/09_11_vadhUvAsa_uttarAbhiretadvide.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०९.११ …{Loading}…</h3></summary>
 
 वधूवास उत्तराभिर् +++("परा देही"त्यादयश्चतस्रः)+++ एतद्+++(मन्त्रकर्म-)+++विदे दद्यात् ११
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/06_karmAntarANi/09_11_vadhUvAsa_uttarAbhiretadvide.md">

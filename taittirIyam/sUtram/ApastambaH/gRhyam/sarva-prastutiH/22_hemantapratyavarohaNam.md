@@ -5,8 +5,11 @@ title = "२२ हेमन्तप्रत्यवरोहणम्"
 
 ## १९ ०८ हेमन्तप्रत्यवरोहणम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/22_hemantapratyavarohaNam/19_08_hemantapratyavarohaNam.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १९.०८" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/22_hemantapratyavarohaNam/19_08_hemantapratyavarohaNam.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १९.०८ …{Loading}…</h3></summary>
+
 हेमन्तप्रत्यवरोहणम् +++(खट्वायाः)+++८
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/22_hemantapratyavarohaNam/19_08_hemantapratyavarohaNam.md">
@@ -35,7 +38,9 @@ title = "२२ हेमन्तप्रत्यवरोहणम्"
 
 ## १९ ०९ उत्तरेण यजुषा
 
-<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/22_hemantapratyavarohaNam/19_09_uttareNa_yajuShA.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः - १९.०९" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/22_hemantapratyavarohaNam/19_09_uttareNa_yajuShA.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - १९.०९ …{Loading}…</h4></summary>
+
 उत्तरेण यजुषा +++("प्रत्यवरूढो नो हेमन्तः"इत्यनेन)+++ प्रत्यवरुह्य  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/02_pratyavarUDho_no.md">
@@ -89,6 +94,7 @@ title = "२२ हेमन्तप्रत्यवरोहणम्"
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/22_hemantapratyavarohaNam/19_09_uttareNa_yajuShA.md">
@@ -129,8 +135,11 @@ title = "२२ हेमन्तप्रत्यवरोहणम्"
 
 ## १९ १० दक्षिणतः पितोत्तरा
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/22_hemantapratyavarohaNam/19_10_daxiNataH_pitottarA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १९.१०" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/22_hemantapratyavarohaNam/19_10_daxiNataH_pitottarA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १९.१० …{Loading}…</h3></summary>
+
 दक्षिणतः पितोत्तरा मातैवम् अवशिष्टानां ज्येष्ठो ज्येष्ठो ऽनन्तरः १०
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/22_hemantapratyavarohaNam/19_10_daxiNataH_pitottarA.md">
@@ -171,7 +180,9 @@ title = "२२ हेमन्तप्रत्यवरोहणम्"
 
 ## १९ ११ सँहायोत्तराभ्याम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/22_hemantapratyavarohaNam/19_11_sa.NhAyottarAbhyAm.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १९.११" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/22_hemantapratyavarohaNam/19_11_sa.NhAyottarAbhyAm.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १९.११ …{Loading}…</h3></summary>
+
 +++(किञ्चित्सुप्त्वा)+++ सं-हाय  
 उत्तराभ्यां +++("स्योना पृथिवि" "बडित्थे"त्येताभ्यां)+++ पृथिवीमभिमृशन्ति ११  
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/15_syonA_pRthivi.md">
@@ -190,6 +201,7 @@ title = "२२ हेमन्तप्रत्यवरोहणम्"
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/22_hemantapratyavarohaNam/19_11_sa.NhAyottarAbhyAm.md">
@@ -217,8 +229,11 @@ title = "२२ हेमन्तप्रत्यवरोहणम्"
 
 ## १९ १२ एवं संवेशनादि
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/22_hemantapratyavarohaNam/19_12_evaM_saMveshanAdi.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १९.१२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/22_hemantapratyavarohaNam/19_12_evaM_saMveshanAdi.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १९.१२ …{Loading}…</h3></summary>
+
 एवं संवेशनादि त्रिः १२
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/22_hemantapratyavarohaNam/19_12_evaM_saMveshanAdi.md">

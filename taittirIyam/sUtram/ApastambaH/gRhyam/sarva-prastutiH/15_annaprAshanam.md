@@ -5,7 +5,8 @@ title = "१५ अन्नप्राशनम्"
 
 ## १६ ०१ जन्मनोऽधि षष्ठे
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/15_annaprAshanam/16_01_janmano-dhi_ShaShThe.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६.०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/15_annaprAshanam/16_01_janmano-dhi_ShaShThe.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६.०१ …{Loading}…</h3></summary>
 
 जन्मनोऽधि षष्ठे मासि ब्राह्मणान् भोजयित्वाऽऽशिषो वाचयित्वा दधि मधु घृतमोदनमिति सँसृज्योत्तरैर्मन्त्रैः कुमारं प्राशयेत् ।
 
@@ -31,8 +32,7 @@ title = "१५ अन्नप्राशनम्"
 भू᳓र्भु᳓वस्सु᳓वरपां᳓ …।  
 
 </div>
-
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/15_annaprAshanam/16_01_janmano-dhi_ShaShThe.md">
@@ -93,10 +93,11 @@ title = "१५ अन्नप्राशनम्"
 
 ## १६ ०२ तैत्तिरेण माँसेनेत्येके
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/15_annaprAshanam/16_02_taittireNa_mA.Nsenetyeke.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६.०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/15_annaprAshanam/16_02_taittireNa_mA.Nsenetyeke.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६.०२ …{Loading}…</h3></summary>
 
 तैत्तिरेण माँसेनेत्येके।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/15_annaprAshanam/16_02_taittireNa_mA.Nsenetyeke.md">

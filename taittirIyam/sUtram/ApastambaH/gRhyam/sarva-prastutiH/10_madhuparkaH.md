@@ -5,10 +5,11 @@ title = "१० मधुपर्कः"
 
 ## १३ ०१ अथैतदपरन् तूष्णीमेव
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_01_athaitadaparan_tUShNImeva.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_01_athaitadaparan_tUShNImeva.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.०१ …{Loading}…</h3></summary>
 
 अथैतदपरं तूष्णीमेव तीर्थे स्नात्वा तूष्णीं समिधमादधाति ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_01_athaitadaparan_tUShNImeva.md">
@@ -63,10 +64,11 @@ title = "१० मधुपर्कः"
 
 ## १३ ०२ यत्रास्मा अपचितिम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_02_yatrAsmA_apachitim.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_02_yatrAsmA_apachitim.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.०२ …{Loading}…</h3></summary>
 
 यत्रास्मा अपचितिं कुर्वन्ति तत्कूर्च उपविशति यथापुरस्तात्।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_02_yatrAsmA_apachitim.md">
@@ -108,10 +110,11 @@ title = "१० मधुपर्कः"
 
 ## १३ ०३ एवमुत्तराभ्यां यथालिङ्गम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_03_evamuttarAbhyAM_yathAlingam.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_03_evamuttarAbhyAM_yathAlingam.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.०३ …{Loading}…</h3></summary>
 
 एवमुत्तराभ्यां यथालिङ्गं राजा स्थपतिश्च ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_03_evamuttarAbhyAM_yathAlingam.md">
@@ -160,10 +163,11 @@ title = "१० मधुपर्कः"
 
 ## १३ ०४ आपः पाद्या
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_04_ApaH_pAdyA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_04_ApaH_pAdyA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.०४ …{Loading}…</h3></summary>
 
 आपः पाद्या इति प्राह ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_04_ApaH_pAdyA.md">
@@ -195,10 +199,11 @@ title = "१० मधुपर्कः"
 
 ## १३ ०५ उत्तरयाऽभिमन्त्र्य दक्षिणम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_05_uttarayA-bhimantrya_daxiNam.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_05_uttarayA-bhimantrya_daxiNam.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.०५ …{Loading}…</h3></summary>
 
 उत्तरयाऽभिमन्त्र्य दक्षिणं पादं पूर्वं ब्राह्मणाय प्रयच्छेत्सव्यँ शूद्राय।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_05_uttarayA-bhimantrya_daxiNam.md">
@@ -241,10 +246,11 @@ title = "१० मधुपर्कः"
 
 ## १३ ०६ प्रक्षालयितारमुपस्पृश्योत्तरेण
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_06_praxAlayitAramupaspRshyottareNa.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_06_praxAlayitAramupaspRshyottareNa.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.०६ …{Loading}…</h3></summary>
 
 प्रक्षालयितारमुपस्पृश्योत्तरेण यजुषाऽऽत्मानं प्रत्यभिमृशेत् ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_06_praxAlayitAramupaspRshyottareNa.md">
@@ -278,10 +284,11 @@ title = "१० मधुपर्कः"
 
 ## १३ ०७ कूर्चाभ्याम् परिगृह्य
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_07_kUrchAbhyAm_parigRhya.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_07_kUrchAbhyAm_parigRhya.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.०७ …{Loading}…</h3></summary>
 
 कूर्चाभ्यां परिगृह्य मृन्मयेना'र्हणीया आप' इति प्राह ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_07_kUrchAbhyAm_parigRhya.md">
@@ -312,10 +319,11 @@ title = "१० मधुपर्कः"
 
 ## १३ ०८ उत्तरयाऽभिमन्त्र्याञ्जलावेकदेश
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_08_uttarayA-bhimantryAnjalAvekadesha.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_08_uttarayA-bhimantryAnjalAvekadesha.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.०८ …{Loading}…</h3></summary>
 
 उत्तरयाऽभिमन्त्र्याञ्जलावेकदेश आनीयमान उत्तरं यजुर्जपेत् ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_08_uttarayA-bhimantryAnjalAvekadesha.md">
@@ -348,10 +356,11 @@ title = "१० मधुपर्कः"
 
 ## १३ ०९ शेषम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_09_sheSham.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_09_sheSham.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.०९ …{Loading}…</h3></summary>
 
 शेषं पुरस्तान्निनीयमानमुत्तरयाऽनुमन्त्रयते ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_09_sheSham.md">
@@ -387,10 +396,11 @@ title = "१० मधुपर्कः"
 
 ## १३ १० दधि मध्विति
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_10_dadhi_madhviti.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.१०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_10_dadhi_madhviti.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.१० …{Loading}…</h3></summary>
 
 दधि मध्विति संसृज्य कांस्येन वर्षीयसा पिधाय कूर्चाभ्यां परिगृह्य "मधुपर्क" इति प्राह ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_10_dadhi_madhviti.md">
@@ -425,10 +435,11 @@ title = "१० मधुपर्कः"
 
 ## १३ ११ त्रिवृतमेके घृतम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_11_trivRtameke_ghRtam.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_11_trivRtameke_ghRtam.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.११ …{Loading}…</h3></summary>
 
 त्रिवृतमेके घृतं च ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_11_trivRtameke_ghRtam.md">
@@ -460,10 +471,11 @@ title = "१० मधुपर्कः"
 
 ## १३ १२ पाङ्क्तमेके धानास्सक्तूंश्च
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_12_pAnktameke_dhAnAssaktUMshcha.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.१२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_12_pAnktameke_dhAnAssaktUMshcha.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.१२ …{Loading}…</h3></summary>
 
 पाङ्क्तमेके धानास्सक्तूंश्च।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_12_pAnktameke_dhAnAssaktUMshcha.md">
@@ -495,10 +507,11 @@ title = "१० मधुपर्कः"
 
 ## १३ १३ उत्तराभ्यामभिमन्त्र्य
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_13_uttarAbhyAmabhimantrya.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.१३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_13_uttarAbhyAmabhimantrya.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.१३ …{Loading}…</h3></summary>
 
 उत्तराभ्यामभिमन्त्र्य यजुर्भ्यामप आचामति पुरस्तादुपरिष्टाच्चोत्तरया त्रिः प्राश्यानुकम्प्याय प्रयच्छेत् ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_13_uttarAbhyAmabhimantrya.md">
@@ -559,10 +572,11 @@ title = "१० मधुपर्कः"
 
 ## १३ १४ प्रतिगृह्यैव राजा
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_14_pratigRhyaiva_rAjA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.१४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_14_pratigRhyaiva_rAjA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.१४ …{Loading}…</h3></summary>
 
 प्रतिगृह्यैव राजा स्थपतिर्वा पुरोहिताय ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_14_pratigRhyaiva_rAjA.md">
@@ -596,10 +610,11 @@ title = "१० मधुपर्कः"
 
 ## १३ १५ गौरिति गाम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_15_gauriti_gAm.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.१५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_15_gauriti_gAm.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.१५ …{Loading}…</h3></summary>
 
 गौरिति गां प्राह ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_15_gauriti_gAm.md">
@@ -637,10 +652,11 @@ title = "१० मधुपर्कः"
 
 ## १३ १६ उत्तरयाभिमन्त्र्य तस्यै
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_16_uttarayAbhimantrya_tasyai.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.१६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_16_uttarayAbhimantrya_tasyai.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.१६ …{Loading}…</h3></summary>
 
 उत्तरयाभिमन्त्र्य तस्यै वपाँ श्रपयित्वोपस्तीर्णाभिघारितां मध्यमेनान्तमेन वा पलाशपर्णेनोत्तरया जुहोति ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_16_uttarayAbhimantrya_tasyai.md">
@@ -691,10 +707,11 @@ title = "१० मधुपर्कः"
 
 ## १३ १७ यद्युत्सृजेदुपांशूत्तराञ्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_17_yadyutsRjedupAMshUttarA~n.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.१७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_17_yadyutsRjedupAMshUttarA~n.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.१७ …{Loading}…</h3></summary>
 
 यद्युत्सृजेदुपांशूत्तरां जपित्वोमुत्सृजतेत्युच्चैः ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_17_yadyutsRjedupAMshUttarA~n.md">
@@ -738,10 +755,11 @@ title = "१० मधुपर्कः"
 
 ## १३ १८ अन्नम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_18_annam.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.१८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_18_annam.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.१८ …{Loading}…</h3></summary>
 
 अन्नं प्रोक्तमुपांशूत्तरैरभिमन्त्र्यों कल्पयतेत्युच्चैः ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_18_annam.md">
@@ -782,10 +800,11 @@ title = "१० मधुपर्कः"
 
 ## १३ १९ आचार्यायर्त्विजे श्वशुराय
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_19_AchAryAyartvije_shvashurAya.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.१९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_19_AchAryAyartvije_shvashurAya.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.१९ …{Loading}…</h3></summary>
 
 आचार्यायर्त्विजे श्वशुराय राज्ञ इति परिसंवत्सरादुपतिष्ठद्भ्य एतत्कार्यम् ।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_19_AchAryAyartvije_shvashurAya.md">
@@ -834,10 +853,11 @@ title = "१० मधुपर्कः"
 
 ## १३ २० सकृत्प्रवक्त्रे चित्राय
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_20_sakRtpravaktre_chitrAya.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १३.२०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/10_madhuparkaH/13_20_sakRtpravaktre_chitrAya.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १३.२० …{Loading}…</h3></summary>
 
 सकृत्प्रवक्त्रे चित्राय।
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/10_madhuparkaH/13_20_sakRtpravaktre_chitrAya.md">

@@ -5,7 +5,8 @@ title = "१९ बालग्रहगृहीतस्य कुमारस
 
 ## १८ ०१ श्वग्रहगृहीतङ् कुमारम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/19_bAlagrahagRhItasya_kumArasya_tannivartakaM_karma/18_01_shvagrahagRhIta~N_kumAram.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १८.०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/19_bAlagrahagRhItasya_kumArasya_tannivartakaM_karma/18_01_shvagrahagRhIta~N_kumAram.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १८.०१ …{Loading}…</h3></summary>
 
 श्वग्रह+++(=श्वेव नदति, श्ववद्वा चेष्टते)+++गृहीतं कुमारं  
 तपोयुक्तो+++(=यावन्मनस्तोषमनशनादियुक्तः)+++ जालेन प्रच्छाद्य कंसं किङ्किणिं+++(=लोहघण्टां)+++ वा ह्रादयन्न्+++(=पुरुषान्तरेण ध्वानयन्)+++  
@@ -13,8 +14,8 @@ title = "१९ बालग्रहगृहीतस्य कुमारस
 सभाया मध्ये ऽधिदेवनम्+++(=दीवनं यत्र कुर्वन्ति कितवः)+++ उद्धत्य+अवोक्ष्य  
 +अक्षान्+++(=विभीतकफलानि, केचित्शारा इति)+++ न्युप्य  
 अक्षेषूत्तानं +++(=शयानम्)+++ निपात्य  
-दध्ना लवणमिश्रेणाञ्जलिनोत्तरैर् +++("कूर्कुरस्सुकूर्कुर"इत्यादिभिः"श्वानमिच्छ्वादन्न पुरुषं छत्"इत्यन्तैः)+++ अवोक्षेत् प्रातर्मध्यन्दिने सायम् १  
-
+दध्ना लवणमिश्रेणाञ्जलिनोत्तरैर् +++("कूर्कुरस्सुकूर्कुर"इत्यादिभिः"श्वानमिच्छ्वादन्न पुरुषं छत्"इत्यन्तैः)+++ अवोक्षेत् प्रातर्मध्यन्दिने सायम् १
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/19_bAlagrahagRhItasya_kumArasya_tannivartakaM_karma/18_01_shvagrahagRhIta~N_kumAram.md">
@@ -86,10 +87,11 @@ title = "१९ बालग्रहगृहीतस्य कुमारस
 
 ## १८ ०२ अगदो भवति
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/19_bAlagrahagRhItasya_kumArasya_tannivartakaM_karma/18_02_agado_bhavati.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १८.०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/19_bAlagrahagRhItasya_kumArasya_tannivartakaM_karma/18_02_agado_bhavati.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १८.०२ …{Loading}…</h3></summary>
 
 अगदो+++(=अरोगो)+++ भवति २
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/19_bAlagrahagRhItasya_kumArasya_tannivartakaM_karma/18_02_agado_bhavati.md">
@@ -127,13 +129,14 @@ title = "१९ बालग्रहगृहीतस्य कुमारस
 
 ## १८ ०३ शङ्खिनङ् कुमारम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/19_bAlagrahagRhItasya_kumArasya_tannivartakaM_karma/18_03_shankhina~N_kumAram.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १८.०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/19_bAlagrahagRhItasya_kumArasya_tannivartakaM_karma/18_03_shankhina~N_kumAram.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १८.०३ …{Loading}…</h3></summary>
 
 शङ्खिनं+++(=शङ्खवन्नदतं)+++ कुमारं तपोयुक्त+++(=यावन्मनस्तोषमनशनादियुक्तः)+++  
 उत्तराभ्याम् +++("एते ते प्रतिदृश्येते"इत्येताभ्यां)+++ अभिमन्त्र्य  
 +++("ऋषिर्बोधः प्रबोधः"इत्येतया)+++ उत्तरयोदकुम्भेन शिरस्तो ऽवनयेत्  
-प्रातर् मध्यन्दिने सायम् ३  
-
+प्रातर् मध्यन्दिने सायम् ३
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/19_bAlagrahagRhItasya_kumArasya_tannivartakaM_karma/18_03_shankhina~N_kumAram.md">
@@ -168,10 +171,11 @@ title = "१९ बालग्रहगृहीतस्य कुमारस
 
 ## १८ ०४ अगदो भवति
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/19_bAlagrahagRhItasya_kumArasya_tannivartakaM_karma/18_04_agado_bhavati.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १८.०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/19_bAlagrahagRhItasya_kumArasya_tannivartakaM_karma/18_04_agado_bhavati.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १८.०४ …{Loading}…</h3></summary>
 
 अगदो+++(=अरोगो)+++ भवति ४
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/19_bAlagrahagRhItasya_kumArasya_tannivartakaM_karma/18_04_agado_bhavati.md">

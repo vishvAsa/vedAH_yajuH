@@ -5,8 +5,11 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 ## २१ ०१ मासिश्राद्धस्यापरपक्षे
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_01_mAsishrAddhasyAparapaxe.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - २१.०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_01_mAsishrAddhasyAparapaxe.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - २१.०१ …{Loading}…</h3></summary>
+
 मासि श्राद्धस्यापरपक्षे यथोपदेशं कालाः १
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_01_mAsishrAddhasyAparapaxe.md">
@@ -78,8 +81,11 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 ## २१ ०२ शुचीन् मन्त्रवतो
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_02_shuchIn_mantravato.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - २१.०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_02_shuchIn_mantravato.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - २१.०२ …{Loading}…</h3></summary>
+
 शुचीन् मन्त्रवतो योनि-गोत्र-मन्त्रासम्बन्धान् अयुग्माँस् त्र्यवरान् अनर्थावेक्षो भोजयेत् २
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_02_shuchIn_mantravato.md">
@@ -191,7 +197,9 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 ## २१ ०३ अन्नस्योत्तराभिर्जुहोति 
 
-<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_03_annasyottarAbhirjuhoti.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः - २१.०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_03_annasyottarAbhirjuhoti.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - २१.०३ …{Loading}…</h4></summary>
+
 अन्नस्योत्तराभिर् जुहोति ३  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/01_yanme_mAtA.md">
@@ -274,6 +282,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_03_annasyottarAbhirjuhoti.md">
@@ -350,7 +359,9 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 ## २१ ०४ आज्याहुतीरुत्तराः
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_04_AjyAhutIruttarAH.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - २१.०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_04_AjyAhutIruttarAH.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - २१.०४ …{Loading}…</h3></summary>
+
 आज्याहुतीरुत्तराः ४  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/08_svAhA_pitre.md">
@@ -388,6 +399,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 अग्न᳓ये कव्यवा᳓हनाय स्वधा᳓ स्वा᳓हा ।
 
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_04_AjyAhutIruttarAH.md">
@@ -431,8 +443,11 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 ## २१ ०५ एतद्वा विपरीतम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_05_etadvA_viparItam.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - २१.०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_05_etadvA_viparItam.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - २१.०५ …{Loading}…</h3></summary>
+
 एतद्वा विपरीतम् ५
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_05_etadvA_viparItam.md">
@@ -525,7 +540,9 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 ## २१ ०६ सर्वमुत्तरैरभिमृशेत् 
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_06_sarvamuttarairabhimRshet.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - २१.०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_06_sarvamuttarairabhimRshet.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - २१.०६ …{Loading}…</h3></summary>
+
 सर्वमुत्तरैरभिमृशेत् ६  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_19/16_eSha_te.md">
@@ -558,6 +575,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_06_sarvamuttarairabhimRshet.md">
@@ -599,8 +617,11 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 ## २१ ०७ कॢप्तान्वा प्रतिपूरुषम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_07_kLLiptAnvA_pratipUruSham.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - २१.०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_07_kLLiptAnvA_pratipUruSham.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - २१.०७ …{Loading}…</h3></summary>
+
 कॢप्तान्वा प्रतिपूरुषम् ७
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_07_kLLiptAnvA_pratipUruSham.md">
@@ -638,7 +659,9 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 ## २१ ०८ उत्तरेण यजुषोपस्पर्शयित्वा
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_08_uttareNa_yajuShopasparshayitvA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - २१.०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_08_uttareNa_yajuShopasparshayitvA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - २१.०८ …{Loading}…</h3></summary>
+
 उत्तरेण यजुषोपस्पर्शयित्वा ८  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_20/01_pRthivI_te.md">
@@ -656,6 +679,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_08_uttareNa_yajuShopasparshayitvA.md">
@@ -715,7 +739,9 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 
 ## २१ ०९ भुक्तवतोऽनुव्रज्य
 
-<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_09_bhuktavato-nuvrajya.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः - २१.०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/24_mAsishrAddhaprakaraNam/21_09_bhuktavato-nuvrajya.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - २१.०९ …{Loading}…</h4></summary>
+
 तेषूत्तरैरपो दत्त्वा  
 
 +++(दर्भेष्व् अपो ददाति)+++  
@@ -898,6 +924,7 @@ title = "२४ मासिश्राद्धप्रकरणम्"
 प्राणे᳓ नि᳓विष्टो ऽमृ᳓तं+++(→अमरणहेतुमन्नं)+++ जुहोमि, ब्र᳓ह्मणि म आत्मा᳓ऽमृतत्वा᳓य ।  
 
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/24_mAsishrAddhaprakaraNam/21_09_bhuktavato-nuvrajya.md">

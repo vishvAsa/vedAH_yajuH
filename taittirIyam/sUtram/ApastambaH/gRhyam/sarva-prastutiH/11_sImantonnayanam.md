@@ -5,8 +5,11 @@ title = "११ सीमन्तोन्नयनम्"
 
 ## १४ ०१ सीमन्तोन्नयनम् प्रथमे
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/11_sImantonnayanam/14_01_sImantonnayanam_prathame.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १४.०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/11_sImantonnayanam/14_01_sImantonnayanam_prathame.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १४.०१ …{Loading}…</h3></summary>
+
 सीमन्तोन्नयनं प्रथमे गर्भे चतुर्थे मासि ॥ आपस्तम्बगृह्यसूत्र १४.१ ॥
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/11_sImantonnayanam/14_01_sImantonnayanam_prathame.md">
@@ -53,7 +56,9 @@ title = "११ सीमन्तोन्नयनम्"
 
 ## १४ ०२ ब्राह्मणान् भोजयित्वाऽऽशिषो
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/11_sImantonnayanam/14_02_brAhmaNAn_bhojayitvA-.ashiSho.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १४.०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/11_sImantonnayanam/14_02_brAhmaNAn_bhojayitvA-.ashiSho.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १४.०२ …{Loading}…</h3></summary>
+
 ब्राह्मणान् भोजयित्वा ऽशिषो वाचयित्वा,  
 अग्नेर् उपसमाधानाद्य्-आज्यभागान्ते  
 ऽन्वारब्धायाम् +++(चौले - अन्वारब्धे)+++  
@@ -131,6 +136,7 @@ title = "११ सीमन्तोन्नयनम्"
 समान᳓-दक्षा +++(=समानबलाः)+++ अ᳓वसे ह᳓वन्ते ।
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/11_sImantonnayanam/14_02_brAhmaNAn_bhojayitvA-.ashiSho.md">
@@ -162,8 +168,11 @@ title = "११ सीमन्तोन्नयनम्"
 
 ## १४ ०३ परिषेचनान्तङ् कृत्वा
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/11_sImantonnayanam/14_03_pariShechanAnta~N_kRtvA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १४.०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/11_sImantonnayanam/14_03_pariShechanAnta~N_kRtvA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १४.०३ …{Loading}…</h3></summary>
+
 परिषेचनान्तं कृत्वा ऽपरेणाग्निं प्राचीम् उपवेश्य त्रेण्या शलल्या त्रिभिर् दर्भ-पुञ्जीलैश् शलालु-ग्लप्सेनेत्य् +++(→उदुम्बर-फल-सङ्घातेन)+++ ऊर्ध्वं सीमन्तम् उन्नयति व्याहृतीभिर् उत्तराभ्यां च ।
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/11_sImantonnayanam/14_03_pariShechanAnta~N_kRtvA.md">
@@ -224,8 +233,11 @@ title = "११ सीमन्तोन्नयनम्"
 
 ## १४ ०४ 'गायतम्' इति
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/11_sImantonnayanam/14_04_gAyatam_iti.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १४.०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/11_sImantonnayanam/14_04_gAyatam_iti.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १४.०४ …{Loading}…</h3></summary>
+
 गायतम् इति वीणा-गाथिनौ संशास्ति ॥
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/11_sImantonnayanam/14_04_gAyatam_iti.md">
@@ -256,7 +268,9 @@ title = "११ सीमन्तोन्नयनम्"
 
 ## १४ ०५ उत्तरयोः पूर्वा
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/11_sImantonnayanam/14_05_uttarayoH_pUrvA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १४.०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/11_sImantonnayanam/14_05_uttarayoH_pUrvA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १४.०५ …{Loading}…</h3></summary>
+
 उत्तरयोः पूर्वा साल्वानां ब्राह्मणानामितरा ।
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_11/12_yaugandharireva_no.md">
@@ -267,6 +281,7 @@ title = "११ सीमन्तोन्नयनम्"
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/11_sImantonnayanam/14_05_uttarayoH_pUrvA.md">
@@ -306,7 +321,9 @@ title = "११ सीमन्तोन्नयनम्"
 
 ## १४ ०६ नदीनिर्देशश्च यस्याम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/11_sImantonnayanam/14_06_nadInirdeshashcha_yasyAm.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १४.०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/11_sImantonnayanam/14_06_nadInirdeshashcha_yasyAm.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १४.०६ …{Loading}…</h3></summary>
+
 +++(अन्येषाम् - "सोम एव नो राजा" इत्येषा।)+++ नदी-निर्देशश्च यस्यां वसन्ति ॥  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_11/13_soma_eva.md">
@@ -319,6 +336,7 @@ title = "११ सीमन्तोन्नयनम्"
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/11_sImantonnayanam/14_06_nadInirdeshashcha_yasyAm.md">
@@ -355,9 +373,12 @@ title = "११ सीमन्तोन्नयनम्"
 
 ## १४ ०७ यवान् विरूढानाबध्य
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/11_sImantonnayanam/14_07_yavAn_virUDhAnAbadhya.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १४.०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/11_sImantonnayanam/14_07_yavAn_virUDhAnAbadhya.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १४.०७ …{Loading}…</h3></summary>
+
 +++(पूर्वमेवैतदर्थम् उप्तान्)+++ यवान् विरूढान् +++(शिरसि वध्वाः)+++ आबध्य,  
 +++(वधूर्)+++ वाचं यच्छत्य् आनक्षत्रेभ्यः ॥
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/11_sImantonnayanam/14_07_yavAn_virUDhAnAbadhya.md">
@@ -390,11 +411,14 @@ title = "११ सीमन्तोन्नयनम्"
 
 ## १४ ०८ उदितेषु नक्षत्रेषु
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/11_sImantonnayanam/14_08_uditeShu_naxatreShu.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १४.०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/11_sImantonnayanam/14_08_uditeShu_naxatreShu.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १४.०८ …{Loading}…</h3></summary>
+
 उदितेषु नक्षत्रेषु प्राचीम् उदीचीं वा दिशम् उपनिष्क्रम्य  
 वत्सम् अन्वारभ्य  
 व्याहृतीश् च जपित्वा  
 वाचं विसृजेत् ॥
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/11_sImantonnayanam/14_08_uditeShu_naxatreShu.md">

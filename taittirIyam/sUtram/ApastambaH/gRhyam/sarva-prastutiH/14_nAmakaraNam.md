@@ -5,8 +5,11 @@ title = "१४ नामकरणम्"
 
 ## १५ ०८ दशम्यामुत्थितायां स्नातायाम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/14_nAmakaraNam/15_08_dashamyAmutthitAyAM_snAtAyAm.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १५.०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/14_nAmakaraNam/15_08_dashamyAmutthitAyAM_snAtAyAm.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १५.०८ …{Loading}…</h3></summary>
+
 दशम्यामुत्थितायां स्नातायां पुत्रस्य नाम दधाति पिता मातेति ८
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/14_nAmakaraNam/15_08_dashamyAmutthitAyAM_snAtAyAm.md">
@@ -54,11 +57,14 @@ title = "१४ नामकरणम्"
 
 ## १५ ०९ द्व्यक्षरञ् चतुरक्षरम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/14_nAmakaraNam/15_09_dvyaxara~n_chaturaxaram.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १५.०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/14_nAmakaraNam/15_09_dvyaxara~n_chaturaxaram.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १५.०९ …{Loading}…</h3></summary>
+
 द्व्यक्षरं चतुरक्षरं वा नामपूर्वमाख्यातोत्तरं +++(=क्विबन्तोत्तरम्)+++ दीर्घाभिनिष्ठानान्तं +++(=दीर्घात्परोऽभिनिष्ठानो विसर्जनीयोऽन्ते यस्य तत्)+++ घोषवदाद्यन्तरन्तस्थम् +++(यरलवा अन्तस्थाः।)+++  
 +++(हरदत्तोदाहरणानि - गाः श्रयते इति गोश्रिः । गां प्रीणतीति गोप्रीः । हिरण्यः ददातीति हिरण्यदाः भूरिदाः हरदत्त इत्यादीन्युदाहरणानि ।  
 सुदर्शनसूर्युदाहरणानि - द्व्यक्षरस्योदाहरणं - वाः उदकं ददातीति वार्दाः, गिरं ददातीति गीर्दाः इत्यादि । चतुरक्षरस्य तु भाष्योक्तं "द्रविणोदाः वरिवोदाः" इति । एतद्द्वयमपि छान्दसम् । अन्यदपि हिरण्यदा युवतिदाइत्यादि ॥)+++
 ९
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/14_nAmakaraNam/15_09_dvyaxara~n_chaturaxaram.md">
@@ -114,8 +120,11 @@ title = "१४ नामकरणम्"
 
 ## १५ १० अपि वा
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/14_nAmakaraNam/15_10_api_vA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १५.१०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/14_nAmakaraNam/15_10_api_vA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १५.१० …{Loading}…</h3></summary>
+
 अपि वा यस्मिन्स्वित्युपसर्गस्स्यात् तद्धि प्रतिष्ठितमिति हि ब्राह्मणम् +++(सुभद्रस्सुमुख इत्याद्युदाहरणम् । सुजातः सुदर्शन इत्यादि ।)+++ १०
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/14_nAmakaraNam/15_10_api_vA.md">
@@ -158,8 +167,11 @@ title = "१४ नामकरणम्"
 
 ## १५ ११ अयुजाक्षरङ् कुमार्याः
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/14_nAmakaraNam/15_11_ayujAxara~N_kumAryAH.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १५.११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/14_nAmakaraNam/15_11_ayujAxara~N_kumAryAH.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १५.११ …{Loading}…</h3></summary>
+
 अयुजाक्षरं कुमार्याः ११
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/14_nAmakaraNam/15_11_ayujAxara~N_kumAryAH.md">
@@ -196,7 +208,9 @@ title = "१४ नामकरणम्"
 
 ## १५ १२ प्रवासादेत्य
 
-<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/14_nAmakaraNam/15_12_pravAsAdetya.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः - १५.१२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/14_nAmakaraNam/15_12_pravAsAdetya.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - १५.१२ …{Loading}…</h4></summary>
+
 प्रवासादेत्य पुत्रस्योत्तराभ्यामभिमन्त्रणं +++(=अङ्गादङ्गात्)+++  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/03_angAdangAtsambhavasi_hRdayAdadhi.md">
@@ -260,6 +274,7 @@ title = "१४ नामकरणम्"
 +++(हे यजमान)+++ देवा᳓ आ᳓युष्मन्तः।  
 ते᳙ऽमृ᳓तेन [+आ᳓युष्मन्तः]  [ते᳓न त्वा᳓ ऽऽयुषा᳓ ऽऽयुष्मन्तङ् करोमि ।]
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/14_nAmakaraNam/15_12_pravAsAdetya.md">
@@ -312,7 +327,9 @@ title = "१४ नामकरणम्"
 
 ## १५ १३ कुमारीमुत्तरेण
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/14_nAmakaraNam/15_13_kumArImuttareNa.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १५.१३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/14_nAmakaraNam/15_13_kumArImuttareNa.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १५.१३ …{Loading}…</h3></summary>
+
 कुमारीमुत्तरेण यजुषा +++("स᳓र्वस्माद् आत्म᳓नस् सं᳓भूताऽसि, सा᳓ जीव शर᳓दश् शत᳓म् । ")+++ ऽभिमन्त्रयते १३  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/10_sarvasmAdAtmanassambhUtA-si_sA.md">
@@ -323,6 +340,7 @@ title = "१४ नामकरणम्"
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/14_nAmakaraNam/15_13_kumArImuttareNa.md">

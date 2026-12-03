@@ -4,10 +4,13 @@ title = "०५ परिशिष्टमन्त्राः"
 
 ## ०१ नारायणाय विद्महे वासुदेवाय
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१ नारायणाय विद्महे वासुदेवाय" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_06/03_nArAyaNAya_vidmahe.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_06/03_nArAyaNAya_vidmahe.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h3></summary>
+
 नारायणा᳓य **विद्महे**  
 वासुदेवा᳓य **धीमहि** ।  
 त᳓न्नो वि᳓ष्णुः **प्र᳓चोदयात्** ॥
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -643,10 +646,13 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 
 ## १६ तत्पुरु षाय विद्महे
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६ तत्पुरु षाय विद्महे" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/11_tat_puruShAya.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/11_tat_puruShAya.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६ …{Loading}…</h3></summary>
+
 त᳓त् पु᳓रुषाय **विद्महे**  
 सुवर्ण-पक्षा᳓य **धीमहि** । (5)  
 त᳓न् नो गरुडः᳓ प्र᳓चोदयात् ॥
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -778,10 +784,13 @@ May we know and meditate the form of the person, having golden feathers; may tha
 
 ## १९ तत्पुरुषाय विद्महे महादेवाय
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १९ तत्पुरुषाय विद्महे महादेवाय" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/07_tatpuruShAya_vidmahe.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १९" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/07_tatpuruShAya_vidmahe.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १९ …{Loading}…</h3></summary>
+
 त᳓त् पु᳓रुषाय **विद्महे**  
 महादेवा᳓य धीमहि ।  
 त᳓न्नो रुद्रः᳓ **प्र᳓चोदयात्** ॥
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -876,10 +885,13 @@ May we know and meditate the form of Purusa, Mahadeva; may that Rudra impell us.
 
 ## २० तत्पुरुषाय विद्महे वक्रतुंडायधीमहि
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - २० तत्पुरुषाय विद्महे वक्रतुंडायधीमहि" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/09_tatpuruShAya_vidmahe.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - २०" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/09_tatpuruShAya_vidmahe.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - २० …{Loading}…</h3></summary>
+
 त᳓त् पु᳓रुषाय **विद्महे**  
 वक्र-तुण्डा᳓य **धीमहि** ।  
 त᳓न्नो दन्तिः᳓ प्र᳓चोदयात् ॥
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1060,10 +1072,13 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 
 ## २४ कात्यायनाय विद्महे कन्यकुमारि
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - २४ कात्यायनाय विद्महे कन्यकुमारि" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_06/01_kAtyAyanAya_vidmahe.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - २४" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_06/01_kAtyAyanAya_vidmahe.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - २४ …{Loading}…</h3></summary>
+
 कात्यायना᳓य **विद्महे**  
 कन्यकुमा᳓रि **धीमहि** ।  
 त᳓न् नो दुर्गिः᳓ **प्र᳓चोदयात्** ॥
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1123,10 +1138,13 @@ May we know and meditate the form of Katyayana, Kanyakumari; may that Durgi impe
 
 ## २५ तथ्सवितुर्वरेण्यं भर्गोदेवस्य धीमहि
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - २५ तथ्सवितुर्वरेण्यं भर्गोदेवस्य धीमहि" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - २५" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - २५ …{Loading}…</h3></summary>
+
 त᳓त् सवितु᳓र् व᳓रेण्य+++(णिय)+++म्  
 भ᳓र्गो+++(=भर्जनम्)+++ देव᳓स्य धीमहि+++(←धा धारणे/ ध्यै ध्याने / धी आराधने)+++ ।  
 धि᳓यो यो᳓ नः प्रचोद᳓यात् ॥
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2321,10 +2339,13 @@ The structure and the emanations of the Sāvitrī as per the Atharvan tradition
 
 ## २७ तत्पुरु षाय विद्महे
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - २७ तत्पुरु षाय विद्महे" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/09_tatpuruShAya_vidmahe.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - २७" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_05/09_tatpuruShAya_vidmahe.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - २७ …{Loading}…</h3></summary>
+
 त᳓त् पु᳓रुषाय **विद्महे**  
 वक्र-तुण्डा᳓य **धीमहि** ।  
 त᳓न्नो दन्तिः᳓ प्र᳓चोदयात् ॥
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3256,11 +3277,14 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 
 ## ५० शंनोमित्रश्शं वरुणः शंनोभव
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ५० शंनोमित्रश्शं वरुणः शंनोभव" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/090/09_shaM_no.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ५०" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/090/09_shaM_no.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ५० …{Loading}…</h3></summary>
+
 शं᳓ नो मित्रः᳓ शं᳓ व᳓रुणः  
 शं᳓ नो भवतु अर्यमा᳓  
 शं᳓ न इ᳓न्द्रो बृ᳓हस्प᳓तिः  
 शं᳓ नो वि᳓ष्णुर् उरुक्रमः᳓
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4521,11 +4545,14 @@ Zum Heile sei uns Mitra, zum Heile Varuna, zum Heile uns Arjaman, zum Heil uns I
 
 ## ७१ द्युभिरक्तुभिः परिपातमस्मा नरिष्टेभिरश्विन
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७१ द्युभिरक्तुभिः परिपातमस्मा नरिष्टेभिरश्विन" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/112/25_dyubhiraktubhiH_pari.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७१" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/112/25_dyubhiraktubhiH_pari.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ७१ …{Loading}…</h3></summary>
+
 द्यु᳓भिर् अक्तु᳓भिः प᳓रि पातम् अस्मा᳓न्  
 अ᳓रिष्टेभिर् अश्विना सउ᳓भगेभिः  
 त᳓न् नो मित्रो᳓ व᳓रुणो मामहन्ताम्  
 अ᳓दितिः सि᳓न्धुः पृथिवी᳓ उत᳓ द्यउः᳓
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4997,10 +5024,13 @@ Beschützt uns rings bei Tag und Nacht, o Açvinen, mit unverletzlichen Segnunge
 
 ## ७२ कयानश्चित्र आभुव दूती
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७२ कयानश्चित्र आभुव दूती" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/031/01_kayA_nashchitra.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७२" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/031/01_kayA_nashchitra.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ७२ …{Loading}…</h3></summary>
+
 क᳓या नश् चित्र᳓ +++(→इन्द्रः)+++ **आ᳓ भुवद्**  
 **ऊती᳓** +++(=रक्षणम्/ तर्पणम् [तेन])+++, सदा᳓-वृधः +++(=वर्धमानः)+++ स᳓खा ।  
 क᳓या श᳓चिष्ठया +++(=प्रज्ञावता)+++ वृता᳓ +++(=वर्तनेन)+++ १
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5508,10 +5538,13 @@ Mit welcher Hülfe steht uns bei der lichte Freund, der stets erquickt? Mit welc
 
 ## ७३ कस्त्वासत्यो मदानां मग्ंहिष्ठो
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७३ कस्त्वासत्यो मदानां मग्ंहिष्ठो" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/031/02_kastvA_satyo.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७३" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/031/02_kastvA_satyo.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ७३ …{Loading}…</h3></summary>
+
 क᳓स् त्वा सत्यो᳓ म᳓दानां  
 मं᳓हिष्ठो +++(=पूज्यः)+++ **मत्सद्** +++(=मादयेद्)+++ अ᳓न्धसः+++(= भोज्यः (→[सोमः])+++) ।  
 दृळ्हा᳓ +++(=ढम्)+++ चिद् **आरु᳓जे** +++(=सम्भङ्क्तुम्)+++ व᳓सु २
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6081,11 +6114,14 @@ Welch wahrer und erfreuendster der Tränke wird berauschen dich, Dass du auch fe
 
 ## ७४ अभिषुण स्सखीना मविता
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७४ अभिषुण स्सखीना मविता" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/031/03_abhI_Shu.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७४" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/031/03_abhI_Shu.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ७४ …{Loading}…</h3></summary>
+
 अभी᳓ षु᳓ णः स᳓खीनाम्  
 **अविता᳓** जरितॄणा᳓म् +++(=स्तोतॄणाम्)+++।  
 शतं᳓ **भवास्य्** ऊति᳓भिः +++(=रक्षाभिः)+++३  
 +++(अभिभवसि = सम्मुखो भवसि)+++
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6575,11 +6611,14 @@ Bald komme als Beschützer du der Freunde, der lobsingenden, Mit hundert Hülfen
 
 ## ७५ वयस्सुपर्णा उपसेदुरिन्द्रं प्रियमेधा
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७५ वयस्सुपर्णा उपसेदुरिन्द्रं प्रियमेधा" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/073/11_vayaH_suparNA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७५" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/073/11_vayaH_suparNA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ७५ …{Loading}…</h3></summary>
+
 व᳓यः सुपर्णा᳓ उ᳓प सेदुर् इ᳓न्द्रम्  
 प्रिय᳓मेधा ऋ᳓षयो ना᳓धमानाः  
 अ᳓प ध्वान्त᳓म् ऊर्णुहि᳓ पूर्धि᳓ च᳓क्षुर्  
 मुमुग्धि᳓ अस्मा᳓न् निध᳓येव बद्धा᳓न्
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6941,10 +6980,13 @@ Als schön geflügelte Vögel umsassen den Indra die flehenden Sänger, die Prij
 
 ## ७६ शंनो देवीर भिष्टय
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७६ शंनो देवीर भिष्टय" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/2_gavAm-ayanAdi/1/06_shan_no.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७६" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/1/2_gavAm-ayanAdi/1/06_shan_no.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ७६ …{Loading}…</h3></summary>
+
 श᳓न् नो देवी᳓र् अभि᳓ष्टये ।  
 आ᳓पो भवन्तु पीत᳓ये ।  
 शय्ँ᳓यो᳓र् अभि᳓ स्रवन्तु नः ।
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7389,10 +7431,13 @@ Zur Hülfe seien heilvoll uns die Himmelswasser und zum Trunk, Von ihnen ström'
 
 ## ७७ ईशाना वार्या णां
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७७ ईशाना वार्या णां" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/05_IshAnA_vAryANAM.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७७" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/05_IshAnA_vAryANAM.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ७७ …{Loading}…</h3></summary>
+
 ई᳓शाना वा᳓र्याणां+++(=वारिप्रभवानां)+++  
 क्ष᳓यन्तीश्+++(=निवासयित्रीः)+++ चर्षणीना᳓म्+++(=चलनशीलानाम्)+++ ।  
 अपो᳓ याचामि भेषज᳓म् ॥ ०५॥
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7689,10 +7734,13 @@ Die herrschen über schönes Gut, gebieten über alles Volk, Sie fleh' um Arzene
 
 ## ७९ आपोहिष्ठाम योभुव स्तानऊर्जे
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७९ आपोहिष्ठाम योभुव स्तानऊर्जे" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/01_Apo_hi.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ७९" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/01_Apo_hi.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ७९ …{Loading}…</h3></summary>
+
 आ᳓पो हि᳓ ष्ठा᳓ मयो-भु᳓वस्  
 ता᳓ न ऊर्जे᳓+++(जाः)+++ दधातन ।  
 महे᳓ र᳓णाय+++(=रमणीयाय)+++ च᳓क्षसे+++(=दर्शनाय)+++ ॥
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -9199,7 +9247,9 @@ Up have I arisen along with the immortals.
 
 ## ८८ तच्चक्षु र्देवहितं पुरस्ता
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ८८ तच्चक्षु र्देवहितं पुरस्ता" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_05/12_tachchaxurdevahitam_purastAchChukramuchcharat.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ८८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_05/12_tachchaxurdevahitam_purastAchChukramuchcharat.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ८८ …{Loading}…</h3></summary>
+
 +++(सूर्यस्)+++ त᳓च् च᳓क्षुर् देव᳓+++(नि)+++हितं पुर᳓स्ताच् छुक्र᳓+++(द्ध)+++म् उच्च᳓रत् -  
 प᳓श्येम शर᳓दश् शतं᳓  
 जी᳓वेम शर᳓दश् शतं᳓  
@@ -9210,6 +9260,7 @@ Up have I arisen along with the immortals.
 प्र᳓ब्रवाम शर᳓दश् शत᳓म्  
 अ᳓जीताः स्याम शर᳓दश् शतं᳓  
 ज्यो᳓क्+++(=दीर्घकालं)+++ च सू᳓र्यन् दृशे᳓ ।
+</details>
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>

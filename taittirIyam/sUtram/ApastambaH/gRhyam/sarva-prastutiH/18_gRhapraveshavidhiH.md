@@ -5,7 +5,9 @@ title = "१८ गृहप्रवेशविधिः"
 
 ## १७ ०७ पालाशं शमीमयम्
 
-<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_07_pAlAshaM_shamImayam.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः - १७.०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_07_pAlAshaM_shamImayam.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - १७.०७ …{Loading}…</h4></summary>
+
 पालाशं शमीमयं वेध्मम् +++(पाकाग्वाव्)+++ आदीप्योत्तरयर्चा +++("उद्ध्रियमाण"इत्येतया पञ्चपादया)+++ ऽग्निम् उद्धृत्य  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/12_uddhriyamANa_uddhara.md">
@@ -49,6 +51,7 @@ __________________
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/18_gRhapraveshavidhiH/17_07_pAlAshaM_shamImayam.md">
@@ -145,8 +148,11 @@ ________________________
 
 ## १७ ०८ तस्माद्दक्षिणमुदधानायतनम् भवति
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_08_tasmAddaxiNamudadhAnAyatanam_bhavati.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १७.०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_08_tasmAddaxiNamudadhAnAyatanam_bhavati.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १७.०८ …{Loading}…</h3></summary>
+
 तस्माद् दक्षिणम् उदधानायतनं भवति ८
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/18_gRhapraveshavidhiH/17_08_tasmAddaxiNamudadhAnAyatanam_bhavati.md">
@@ -174,7 +180,9 @@ ________________________
 
 ## १७ ०९ तस्मिन्विषूचीनाग्रान् दर्भान्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_09_tasminviShUchInAgrAn_darbhAn.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १७.०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_09_tasminviShUchInAgrAn_darbhAn.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १७.०९ …{Loading}…</h3></summary>
+
 तस्मिन् विषूचीन् आग्रान्+++(=सर्वतो-दिक्कान्)+++ दर्भान् संस्तीर्य तेषूत्तरया +++("अन्नपत"इत्येतया)+++ व्रीहियवान् न्युप्य तत्रोदधानं प्रतिष्ठापयति ९  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/15_annapate-nnasya_no.md">
@@ -187,6 +195,7 @@ ________________________
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/18_gRhapraveshavidhiH/17_09_tasminviShUchInAgrAn_darbhAn.md">
@@ -213,7 +222,9 @@ ________________________
 
 ## १७ १० तस्मिन्नुत्तरेण यजुषा
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_10_tasminnuttareNa_yajuShA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १७.१०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_10_tasminnuttareNa_yajuShA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १७.१० …{Loading}…</h3></summary>
+
 तस्मिन्न् उत्तरेण यजुषा+++("अरिष्टा अस्माक"मित्यनेन)+++ चतुर उद-कुम्भान् आनयति १०  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/16_ariShTA_asmAkam.md">
@@ -224,6 +235,7 @@ ________________________
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/18_gRhapraveshavidhiH/17_10_tasminnuttareNa_yajuShA.md">
@@ -254,7 +266,9 @@ ________________________
 
 ## १७ ११ दीर्घमुत्तरयाऽनुमन्त्रयते अथ
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_11_dIrghamuttarayA-numantrayate_atha.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १७.११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_11_dIrghamuttarayA-numantrayate_atha.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १७.११ …{Loading}…</h3></summary>
+
 +++(यदि उदधानं दीर्णम्,)+++ दीर्णम् उत्तरया +++("भूमिर्भूमिम् अगात्"इत्येतया)+++ ऽनुमन्त्रयते ११  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/17_bhUmirbhUmimagAnmAtA_mAtaramapyagAt.md">
@@ -267,6 +281,7 @@ ________________________
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/18_gRhapraveshavidhiH/17_11_dIrghamuttarayA-numantrayate_atha.md">
@@ -295,7 +310,9 @@ ________________________
 
 ## १७ १२ अग्नेरुपसमाधानाद्याज्यभागान्ते
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_12_agnerupasamAdhAnAdyAjyabhAgAnte.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १७.१२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_12_agnerupasamAdhAnAdyAjyabhAgAnte.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १७.१२ …{Loading}…</h3></summary>
+
 अग्नेर् उपसमाधानाद्य्-आज्यभागान्ते उत्तरा आहुतीर् +++("वास्तोष्पते प्रतिजानीहि, वास्तोष्पते शग्मया, वास्तोष्पते प्रतरणो न एधि, अमीवहा वास्तोष्पत")+++ हुत्वा जयादि प्रतिपद्यते १२  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/054/01_vAstoShpate_prati.md">
@@ -327,6 +344,7 @@ ________________________
 वि᳓श्वा रूपा᳓ण्य् आ **विश᳓न्** ।  
 स᳓खा सुशे᳓व+++(फ)+++ **एधि** नः ।
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/18_gRhapraveshavidhiH/17_12_agnerupasamAdhAnAdyAjyabhAgAnte.md">
@@ -368,7 +386,9 @@ ________________________
 
 ## १७ १३ परिषेचनान्तङ् कृत्वोत्तरेण
 
-<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_13_pariShechanAnta~N_kRtvottareNa.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः - १७.१३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/18_gRhapraveshavidhiH/17_13_pariShechanAnta~N_kRtvottareNa.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - १७.१३ …{Loading}…</h4></summary>
+
 परिषेचनान्तं कृत्वोत्तरेण +++("शिवं शिव"मित्यनेन)+++ यजुषोदकुम्भेन +++(न हस्तेन)+++ त्रिः प्रदक्षिणम् अन्तरतो+++(=न बहिः)+++ ऽगारं निवेशनं+++(=शयनदेशः)+++ वा परिषिच्य
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_15/22_shivaM_shivam.md">
@@ -384,6 +404,7 @@ ________________________
 
 **ब्राह्मणभोजनम्**
 ब्राह्मणान् भोजयेद् अपूपैस् सक्तुभिर् ओदनेनेति १३
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/18_gRhapraveshavidhiH/17_13_pariShechanAnta~N_kRtvottareNa.md">

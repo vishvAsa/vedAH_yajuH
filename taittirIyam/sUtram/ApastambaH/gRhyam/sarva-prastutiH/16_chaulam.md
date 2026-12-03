@@ -5,10 +5,11 @@ title = "१६ चौलम्"
 
 ## १६ ०३ जन्मनोऽधि तृतीये
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_03_janmano-dhi_tRtIye.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६.०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_03_janmano-dhi_tRtIye.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६.०३ …{Loading}…</h3></summary>
 
 जन्मनोऽधि तृतीये वर्षे चौलं पुनर्वस्वोः ॥ १६.३ ॥
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/16_chaulam/16_03_janmano-dhi_tRtIye.md">
@@ -50,13 +51,14 @@ title = "१६ चौलम्"
 
 ## १६ ०४ ब्राह्मणानाम् भोजनम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_04_brAhmaNAnAm_bhojanam.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६.०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_04_brAhmaNAnAm_bhojanam.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६.०४ …{Loading}…</h3></summary>
 
 ब्राह्मणानां भोजनम् +++(इत्यादिकम्)+++ उपायनवत्॥  
 +++(ब्राह्मणान् भोजयित्वा  
 ऽशिषो वाचयित्वा  
 कुमारं भोजयित्वेत्य् एतावद् इह द्रष्टव्यम् ।)+++
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/16_chaulam/16_04_brAhmaNAnAm_bhojanam.md">
@@ -92,10 +94,11 @@ title = "१६ चौलम्"
 
 ## १६ ०५ सीमन्तवद् अग्नेर्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_05_sImantavad_agner.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६.०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_05_sImantavad_agner.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६.०५ …{Loading}…</h3></summary>
 
-[सीमन्तवद्](../../../../../../../static/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/sImantonnayanam) अग्नेर् उपसमाधानादि ॥  
-
+[सीमन्तवद्](../../../../../../../static/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/sImantonnayanam) अग्नेर् उपसमाधानादि ॥
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/16_chaulam/16_05_sImantavad_agner.md">
@@ -135,12 +138,13 @@ title = "१६ चौलम्"
 
 ## १६ ०६ अपरेणाग्निम् प्राञ्चमुपवेश्य
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_06_apareNAgnim_prAnchamupaveshya.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६.०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_06_apareNAgnim_prAnchamupaveshya.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६.०६ …{Loading}…</h3></summary>
 
 अपरेणाग्निं प्राञ्चम् उपवेश्य  
 त्रेण्या शलल्या+++(=शल्यक-सूचयः)+++, त्रिभिर् दर्भ-पुञ्जीलैः+++(=सविशाखा नाडीभिः)+++, शलालु+++(=अपक्वोदुम्बर)+++-ग्लप्सेन+++(=गुच्छेन)+++ +इति  
-तूष्णीं केशान् विनीय यथर्षि शिखा निदधाति।  
-
+तूष्णीं केशान् विनीय यथर्षि शिखा निदधाति।
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/16_chaulam/16_06_apareNAgnim_prAnchamupaveshya.md">
@@ -180,10 +184,11 @@ title = "१६ चौलम्"
 
 ## १६ ०७ यथा वैषाम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_07_yathA_vaiShAm.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६.०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_07_yathA_vaiShAm.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६.०७ …{Loading}…</h3></summary>
 
 यथा वैषां कुल-धर्मः स्यात् ॥
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/16_chaulam/16_07_yathA_vaiShAm.md">
@@ -217,10 +222,11 @@ title = "१६ चौलम्"
 
 ## १६ ०८ अपाँ
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_08_apA.N.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६.०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_08_apA.N.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६.०८ …{Loading}…</h3></summary>
 
-उपनयनवद् दिग्-वपनाद्य् अपां संसर्जनाद्य्-आ-केश-निधानात् समानम् ॥ १६.८ ॥  
-
+उपनयनवद् दिग्-वपनाद्य् अपां संसर्जनाद्य्-आ-केश-निधानात् समानम् ॥ १६.८ ॥
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/16_chaulam/16_08_apA.N.md">
@@ -254,10 +260,11 @@ title = "१६ चौलम्"
 
 ## १६ ०९ क्षुरँ प्रक्षाल्य
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_09_xura.N_praxAlya.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६.०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_09_xura.N_praxAlya.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६.०९ …{Loading}…</h3></summary>
 
-क्षुरं प्रक्षाल्य निदधाति ॥  
-
+क्षुरं प्रक्षाल्य निदधाति ॥
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/16_chaulam/16_09_xura.N_praxAlya.md">
@@ -289,10 +296,11 @@ title = "१६ चौलम्"
 
 ## १६ १० तेन त्र्यहम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_10_tena_tryaham.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६.१०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_10_tena_tryaham.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६.१० …{Loading}…</h3></summary>
 
 तेन त्र्य्-अहं कर्म-निवृत्तिः ॥
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/16_chaulam/16_10_tena_tryaham.md">
@@ -324,10 +332,11 @@ title = "१६ चौलम्"
 
 ## १६ ११ वरन् ददाति
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_11_varan_dadAti.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६.११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_11_varan_dadAti.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६.११ …{Loading}…</h3></summary>
 
-वरं ददाति ॥ 
-
+वरं ददाति ॥
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/16_chaulam/16_11_varan_dadAti.md">
@@ -359,10 +368,11 @@ title = "१६ चौलम्"
 
 ## १६ १२ एवङ् गोदानम्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_12_eva~N_godAnam.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६.१२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_12_eva~N_godAnam.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६.१२ …{Loading}…</h3></summary>
 
-एवं +++(=[चौलवत्](../../../../../../../static/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/chaulam))+++ गोदानम् अन्यस्मिन्न् अपि नक्षत्रे षोडशे वर्षे ॥ 
-
+एवं +++(=[चौलवत्](../../../../../../../static/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/chaulam))+++ गोदानम् अन्यस्मिन्न् अपि नक्षत्रे षोडशे वर्षे ॥
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/16_chaulam/16_12_eva~N_godAnam.md">
@@ -400,10 +410,11 @@ title = "१६ चौलम्"
 
 ## १६ १३ अग्निगोदानो वा
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_13_agnigodAno_vA.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६.१३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_13_agnigodAno_vA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६.१३ …{Loading}…</h3></summary>
 
-अग्नि-गोदानो +++(ब्रह्मचारी)+++ वा स्यात् ॥  
-
+अग्नि-गोदानो +++(ब्रह्मचारी)+++ वा स्यात् ॥
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/16_chaulam/16_13_agnigodAno_vA.md">
@@ -473,10 +484,11 @@ title = "१६ चौलम्"
 
 ## १६ १४ संवत्सरङ् गोदानव्रत(२)मेक
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_14_saMvatsara~N_godAnavrata2meka.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६.१४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_14_saMvatsara~N_godAnavrata2meka.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६.१४ …{Loading}…</h3></summary>
 
 संवत्सरं गोदानव्रतमे+++(मित्ये)+++क उपदिशन्ति ॥ १६.१४ ॥
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/16_chaulam/16_14_saMvatsara~N_godAnavrata2meka.md">
@@ -510,10 +522,11 @@ title = "१६ चौलम्"
 
 ## १६ १५ एतावन्नाना सर्वान्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_15_etAvannAnA_sarvAn.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६.१५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_15_etAvannAnA_sarvAn.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६.१५ …{Loading}…</h3></summary>
 
-एतावन् नाना+++(=भेदः)+++ - सर्वान् केशान् +++(शिखाम् अपीति केचित्)+++ वापयते +++(आचार्येण, वरदानञ् चाचार्यायैव ।)+++ ॥ 
-
+एतावन् नाना+++(=भेदः)+++ - सर्वान् केशान् +++(शिखाम् अपीति केचित्)+++ वापयते +++(आचार्येण, वरदानञ् चाचार्यायैव ।)+++ ॥
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/16_chaulam/16_15_etAvannAnA_sarvAn.md">
@@ -562,10 +575,11 @@ title = "१६ चौलम्"
 
 ## १६ १६ उदकोपस्पर्शनमिति छन्दोगाः
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_16_udakopasparshanamiti_ChandogAH.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १६.१६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/16_16_udakopasparshanamiti_ChandogAH.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १६.१६ …{Loading}…</h3></summary>
 
 +++(अहरहर्)+++ उदकोपस्पर्शनम् इति छन्दोगाः १६
-
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/16_chaulam/16_16_udakopasparshanamiti_ChandogAH.md">

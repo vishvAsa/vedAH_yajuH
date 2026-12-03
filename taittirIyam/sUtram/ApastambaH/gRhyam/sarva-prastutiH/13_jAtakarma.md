@@ -4,7 +4,9 @@ title = "१३ जातकर्म"
 
 ## १५ ०१ जातं वात्सप्रेणाभिमृश्योत्तरेण
 
-<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/13_jAtakarma/15_01_jAtaM_vAtsapreNAbhimRshyottareNa.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः - १५.०१" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/13_jAtakarma/15_01_jAtaM_vAtsapreNAbhimRshyottareNa.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - १५.०१ …{Loading}…</h4></summary>
+
 जातं +++(=जातमात्रम्, "प्राङ्नाभिवर्धनात्पुंसो जातकर्म विधीयते")+++ वात्सप्रेण +++(=दिवसस्परीत्येषः)+++ +अभिमृश्य,  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/045/01_divaspari_prathamaM.md">
@@ -146,6 +148,7 @@ title = "१३ जातकर्म"
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/13_jAtakarma/15_01_jAtaM_vAtsapreNAbhimRshyottareNa.md">
@@ -202,8 +205,11 @@ title = "१३ जातकर्म"
 
 ## १५ ०२ नक्षत्रनाम च
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/13_jAtakarma/15_02_naxatranAma_cha.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १५.०२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/13_jAtakarma/15_02_naxatranAma_cha.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १५.०२ …{Loading}…</h3></summary>
+
 +++("अभिजिघ्राम्यसौ")+++ नक्षत्रनाम च निर्दिशति २
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/13_jAtakarma/15_02_naxatranAma_cha.md">
@@ -261,8 +267,11 @@ title = "१३ जातकर्म"
 
 ## १५ ०३ तद्रहस्यम् भवति
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/13_jAtakarma/15_03_tadrahasyam_bhavati.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १५.०३" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/13_jAtakarma/15_03_tadrahasyam_bhavati.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १५.०३ …{Loading}…</h3></summary>
+
 तद्रहस्यं भवति +++(सूक्र्तवाकाभिवादनादिष्वपि!)+++३
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/13_jAtakarma/15_03_tadrahasyam_bhavati.md">
@@ -289,7 +298,9 @@ title = "१३ जातकर्म"
 
 ## १५ ०४ मधु घृतमिति
 
-<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/13_jAtakarma/15_04_madhu_ghRtamiti.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः - १५.०४" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/13_jAtakarma/15_04_madhu_ghRtamiti.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - १५.०४ …{Loading}…</h4></summary>
+
 मधु घृतम् इति संसृज्य  
 तस्मिन् दर्भेण हिरण्यं निष्टर्क्य +++(= शिखाबन्धनवत्सरन्ध्रेण ग्रन्थिना)+++,  
 बध्वा  
@@ -388,6 +399,7 @@ title = "१३ जातकर्म"
 भू᳓स् स्वा᳓हा, भु᳓वस् स्वा᳓हा, सु᳓वस् [[स्वा᳓हा᳓|स्वा᳓हा]]। ॐ᳓ स्वा᳓हा ॥  
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/13_jAtakarma/15_04_madhu_ghRtamiti.md">
@@ -435,7 +447,9 @@ title = "१३ जातकर्म"
 
 ## १५ ०५ उत्तरया मातुरुपस्थ
 
-<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/13_jAtakarma/15_05_uttarayA_mAturupastha.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः - १५.०५" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/13_jAtakarma/15_05_uttarayA_mAturupastha.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - १५.०५ …{Loading}…</h4></summary>
+
 उत्तरया +++(="मा ते कुमारम्")+++ मातुरुपस्थ आधाय,  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_13/01_mA_te.md">
@@ -496,6 +510,7 @@ title = "१३ जातकर्म"
 
 </details>
 </div>
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/13_jAtakarma/15_05_uttarayA_mAturupastha.md">
@@ -537,7 +552,9 @@ title = "१३ जातकर्म"
 
 ## १५ ०६ उत्तरेण यजुषा
 
-<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/13_jAtakarma/15_06_uttareNa_yajuShA.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः - १५.०६" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/13_jAtakarma/15_06_uttareNa_yajuShA.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - १५.०६ …{Loading}…</h4></summary>
+
 उत्तरेण यजुषा शिरस्य् उदकुम्भं निधाय,  
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_13/06_ApassupteShu_jAgrata.md">
@@ -643,6 +660,7 @@ title = "१३ जातकर्म"
 </div>
 
 +++(पिता)+++ संशास्ति- "प्रविष्टे प्रविष्ट एव तूष्णीमग्नावावपते"ति ६
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/13_jAtakarma/15_06_uttareNa_yajuShA.md">
@@ -695,8 +713,11 @@ title = "१३ जातकर्म"
 
 ## १५ ०७ एवमहरहरानिर्दशतायाः
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/13_jAtakarma/15_07_evamaharaharAnirdashatAyAH.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - १५.०७" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/13_jAtakarma/15_07_evamaharaharAnirdashatAyAH.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - १५.०७ …{Loading}…</h3></summary>
+
 एवमहरहरानिर्दशतायाः +++(="निर्दशा"निर्गता दशभ्योऽहोरात्रेभ्यो या रात्रिस्सा)+++७
+</details>
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/13_jAtakarma/15_07_evamaharaharAnirdashatAyAH.md">
