@@ -5,8 +5,8 @@ title = "०८ उपाकर्मोत्सर्जनप्रकरण�
 
 ## ११उ ०१
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_01.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११उ.०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_01.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ११उ.०१ …{Loading}…</h3></summary>
 
 अथात उपाकरणोत्सर्जने व्याख्यास्यामः १
 </details>
@@ -40,8 +40,8 @@ title = "०८ उपाकर्मोत्सर्जनप्रकरण�
 
 ## ११उ ०२
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_02.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११उ.०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_02.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ११उ.०२ …{Loading}…</h3></summary>
 
 +++(आर्तव)+++श्रवणा+++(पूर्व)+++पक्ष  
 ओषधीषु जातासु  
@@ -84,8 +84,8 @@ title = "०८ उपाकर्मोत्सर्जनप्रकरण�
 
 ## ११उ ०३
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_03.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११उ.०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_03.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ११उ.०३ …{Loading}…</h3></summary>
 
 +++(शिष्टाचारानुसारेण मध्याह्नात् परं)+++  
 अग्नेर् उपसमाधानाद्य्-आज्यभागान्ते  
@@ -148,8 +148,8 @@ title = "०८ उपाकर्मोत्सर्जनप्रकरण�
 
 ## ११उ ०४
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_04.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११उ.०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_04.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ११उ.०४ …{Loading}…</h3></summary>
 
 परिषेचनान्तं कृत्वा  
 
@@ -183,8 +183,8 @@ title = "०८ उपाकर्मोत्सर्जनप्रकरण�
 
 ## ११उ ०५
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_05.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११उ.०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_05.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ११उ.०५ …{Loading}…</h3></summary>
 
 प्रथमोत्तमाव् अनुवाकौ वा ५
 </details>
@@ -213,8 +213,8 @@ title = "०८ उपाकर्मोत्सर्जनप्रकरण�
 
 ## ११उ ०६
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_06.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११उ.०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_06.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ११उ.०६ …{Loading}…</h3></summary>
 
 त्र्यहम् एकाहं वा क्षम्याधीयीरन् ६
 </details>
@@ -249,8 +249,8 @@ title = "०८ उपाकर्मोत्सर्जनप्रकरण�
 
 ## ११उ ०७
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_07.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११उ.०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_07.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ११उ.०७ …{Loading}…</h3></summary>
 
 यथोपाकरणमध्यायः +++(नाम त्रीनध्यायान् अधीयीरन्, प्रथमोत्तमौ वा)+++ ७
 </details>
@@ -283,8 +283,8 @@ title = "०८ उपाकर्मोत्सर्जनप्रकरण�
 
 ## ११उ ०८
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_08.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११उ.०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_08.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ११उ.०८ …{Loading}…</h3></summary>
 
 तैषी+++(=पौष)+++-पक्षस्य रोहिण्यां पौर्णमास्यां वोत्सर्गः ८
 </details>
@@ -323,8 +323,8 @@ title = "०८ उपाकर्मोत्सर्जनप्रकरण�
 
 ## ११उ ०९
 
-<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_09.md">
-<details open><summary><h4>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः - ११उ.०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_09.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - ११उ.०९ …{Loading}…</h4></summary>
 
 प्राचीमुदीचीं वा सगणो दिशम् **उपनिष्क्रम्य**  
 यत्रापः पुरस्तात् सुखाः सुखावगाहा अवकिन्यः +++(=तीरतृणवत्यः)+++ शङ्खिन्यः, तासाम् **अन्तं गत्वा**
@@ -698,8 +698,8 @@ _____________________________
 
 ## ११उ १०
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_10.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११उ.१०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_10.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ११उ.१० …{Loading}…</h3></summary>
 
 ब्रह्मणे, प्रजा-पतये, बृहस्-पतये,  
 ऽग्नये, वायवे, सूर्याय,  
@@ -743,8 +743,8 @@ _____________________________
 
 ## ११उ ११
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_11.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११उ.११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_11.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ११उ.११ …{Loading}…</h3></summary>
 
 अथर्षयः -  
 विश्वामित्रो जमदग्निर् भरद्वाजो गौतमो ऽत्रिर् वसिष्ठः +++(अरुन्धत्याः कल्पान्तर-दर्शनात्)+++ कश्यप इत्य् एते **सप्तर्षयः**।  
@@ -775,8 +775,8 @@ _____________________________
 
 ## ११उ १२
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_12.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११उ.१२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_12.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ११उ.१२ …{Loading}…</h3></summary>
 
 +++(निवीतिन उत्तरत उदीचीनप्रवण उदगग्रैर्दर्भैः प्राग्-अपवर्गाण्य् आसनानि)+++  
 ततो यावद् +++(सप्तर्षिभिः)+++ एक-वैद्य्-अन्तैः कल्पयन्ति १२
@@ -835,8 +835,8 @@ _____________________________
 
 ## ११उ १३
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_13.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११उ.१३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_13.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ११उ.१३ …{Loading}…</h3></summary>
 
 प्राचीनावीतानि कृत्वा  
 +++(देवानाम् अगस्त्यस्य च दक्षिणा-प्रवणदेशे दक्षिणाग्रैः प्रत्यग्-अपवर्गम्)+++ दक्षिणतो  
@@ -872,8 +872,8 @@ _____________________________
 
 ## ११उ १४
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_14.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११उ.१४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_14.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ११उ.१४ …{Loading}…</h3></summary>
 
 अथ यथास्वं +++(=जीवपितृकत्वं परिगणय्य)+++ पितृभ्यः कल्पयन्ति  
 मातामहेभ्यश् च पृथक् १४
@@ -907,8 +907,8 @@ _____________________________
 
 ## ११उ १५
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_15.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११उ.१५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_15.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ११उ.१५ …{Loading}…</h3></summary>
 
 यज्ञोपवीतानि कृत्वा  
 तेष्व् एव देशेषु, तथैवानुपूर्व्या, तैर् एव नामभिर्,  
@@ -941,8 +941,8 @@ _____________________________
 
 ## ११उ १६
 
-<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_16.md">
-<details open><summary><h4>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११उ.१६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_16.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - ११उ.१६ …{Loading}…</h4></summary>
 
 अभिप्यन्ते +++(=प्रार्थयन्ते [स्नानादिकं सहैव कर्तुं])+++ वान्योन्यम् १६
 </details>
@@ -978,8 +978,8 @@ _____________________________
 
 ## ११उ १७
 
-<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_17.md">
-<details open><summary><h4>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११उ.१७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_17.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - ११उ.१७ …{Loading}…</h4></summary>
 
 यज्ञोपवीतानि कृत्वा त्रीनादितोऽनुवाकानधीयीरन् १७
 </details>
@@ -1008,8 +1008,8 @@ _____________________________
 
 ## ११उ १८
 
-<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_18.md">
-<details open><summary><h4>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११उ.१८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_18.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - ११उ.१८ …{Loading}…</h4></summary>
 
 काण्डादीन्प्रथमोत्तमौ वा १८
 </details>
@@ -1038,8 +1038,8 @@ _____________________________
 
 ## ११उ १९
 
-<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_19.md">
-<details open><summary><h4>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११उ.१९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_19.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - ११उ.१९ …{Loading}…</h4></summary>
 
 "काण्डात् काण्डात् प्ररोहन्ती"ति द्वाभ्यामुपोदके दूर्वा रोपयन्ति ॥१९॥
 
@@ -1081,8 +1081,8 @@ _____________________________
 
 ## ११उ २०
 
-<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_20.md">
-<details open><summary><h4>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११उ.२०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_20.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - ११उ.२० …{Loading}…</h4></summary>
 
 अपः प्रगाह्योदधिं कुर्वन्ति +++(=क्षोभयन्ति)+++ २०
 </details>
@@ -1112,8 +1112,8 @@ _____________________________
 
 ## ११उ २१
 
-<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_21.md">
-<details open><summary><h4>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११उ.२१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_21.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - ११उ.२१ …{Loading}…</h4></summary>
 
 सर्वतः परिवार्योर्मिमन्तः कुर्वन्ति २१
 </details>
@@ -1143,8 +1143,8 @@ _____________________________
 
 ## ११उ २२
 
-<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_22.md">
-<details open><summary><h4>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११उ.२२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_22.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - ११उ.२२ …{Loading}…</h4></summary>
 
 उद्गाह्य +आतमितोर् +++(=श्रमं यावत्)+++ आजिं +++(प्राचीमुदीचीं वा)+++ धावन्ति २२
 </details>
@@ -1175,8 +1175,8 @@ _____________________________
 
 ## ११उ २३
 
-<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_23.md">
-<details open><summary><h4>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११उ.२३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_23.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - ११उ.२३ …{Loading}…</h4></summary>
 
 **प्रत्येत्य**  
 +अभिदानानि+++(=??)+++ सक्तुभिर् ओदनेनेति  
@@ -1208,8 +1208,8 @@ _____________________________
 
 ## ११उ २४
 
-<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_24.md">
-<details open><summary><h4>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः - ११उ.२४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_24.md">
+<details open><summary><h4>विश्वास-प्रस्तुतिः - ११उ.२४ …{Loading}…</h4></summary>
 
 एवं पारायण+++(=यथारुच्यध्ययनमिति केचित्)+++समाप्तौ च -  
 काण्डादि+++(-अध्ययन)+++-दूर्वारोपणोदधि-धावनवर्जम् २४
@@ -1249,8 +1249,8 @@ _____________________________
 
 ## ११उ २५
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_25.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११उ.२५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_25.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ११उ.२५ …{Loading}…</h3></summary>
 
 +++(पारायण-समाप्तौ)+++ प्रत्येत्य ब्राह्मण-भोजनादि कर्म प्रतिपद्यते २५
 </details>
@@ -1279,8 +1279,8 @@ MISSING??
 
 ## ११उ २६
 
-<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११u" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_26.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः - ११u …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ११उ.२६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/08_upAkarmotsarjanaprakaraNam/11u_26.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः - ११उ.२६ …{Loading}…</h3></summary>
 
 एवम् एवाद्भिर् +++(एवासनादिवर्जम्)+++ अहरहर् देवान् ऋषीन् पितॄंश् च **तर्पयेत्** ॥२६॥
 </details>
