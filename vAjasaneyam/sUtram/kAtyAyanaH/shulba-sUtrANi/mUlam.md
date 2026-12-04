@@ -1,5 +1,5 @@
 +++
-title = "सर्व-प्रस्तुतिः"
+title = "मूलम्"
 unicode_script = "devanagari"
 +++
 
