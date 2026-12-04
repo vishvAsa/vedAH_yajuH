@@ -1,18 +1,23 @@
 +++
 title = "२.०१ चौलम् (उष्णेन वायो)"
-
 +++
 द्वितीय प्रश्न प्रारम्भः
 
+## शिरस उन्दनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/01_uShNena_vAyavudakenehyaditiH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 +++(उष्णा आपः शीतास्वानयति)+++ उष्णे᳓न वायव् उदके᳓ने᳓ह्य्,  
 अ᳓दितिः के᳓शान् **वपतु** ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/01_uShNena_vAyavudakenehyaditiH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/01_uShNena_vAyavudakenehyaditiH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -36,8 +41,11 @@ title = "२.०१ चौलम् (उष्णेन वायो)"
 अथोपनयनमन्त्राः । तत्र उष्णा अपः शीतास्वानयति उष्णेनेति ॥ हे वायो । उष्णेन उदकेन उष्णमुदकं गृहीत्वा एहि आगच्छ । किमर्थे? अदितिः केशान्वपतु अदित्याः वपने अनुग्रह कर्तृत्वं एवं वायोरुदकानयने ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/02_Apa_undantu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 +++(शिरस उन्दनम् = आर्द्रीकरणम्)+++ आ᳓प **उन्दन्तु** जीव᳓से  
@@ -45,8 +53,11 @@ title = "२.०१ चौलम् (उष्णेन वायो)"
 ज्यो᳓क् च सू᳓र्यं दृशे᳓ ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/02_Apa_undantu.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/02_Apa_undantu.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -72,8 +83,13 @@ title = "२.०१ चौलम् (उष्णेन वायो)"
 उत्तरया शिर उनत्ति - आप उन्दन्त्विति ॥ माणवकस्यास्य शिरः आपः उन्दन्तु क्लेदयन्तु जीवसे जीवितुं जीवनाय । कियन्तं कालं? दीर्घायुत्वाय षोडशवर्षयुतं शतं दीर्घमायुः वर्चसे दीप्तये ज्योक् दीर्घकालं सूर्यं दृशे द्रष्टुं यथा अयं दीर्घकालं जीवेत्, तावन्तं कालं चक्षुष्मान्भवति वर्चस्वी च तथोन्दन्तु ॥
 </details>
 </details>
+
 </div>
+
+## प्रवपनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/03_yenAvapatsavitA_xureNa.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 +++(प्राच्यान्दिशि)+++ **ये᳓ना᳓वपत्** सविता᳓ क्षुरे᳓ण  
@@ -83,8 +99,11 @@ title = "२.०१ चौलम् (उष्णेन वायो)"
 असौ᳓ +++(←अत्रोहः)+++।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/03_yenAvapatsavitA_xureNa.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/03_yenAvapatsavitA_xureNa.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -120,8 +139,11 @@ title = "२.०१ चौलम् (उष्णेन वायो)"
 उत्तराभिः प्रतिदिशं प्रवपत्याचार्यः । तत्र प्राच्यां दिशि - येनावपदिति ॥ येन क्षुरेण सविता सोमस्य राज्ञः वरुणस्य शिर अवपत् विद्वान् नापितकर्मणि कुशलः तेन क्षुरेण जातिद्वारेणैक्यं तादृशेन वा क्षुरेण हे ब्रह्माणः । ब्राह्मणाः पुण्याहवाचनस्य कर्तारः इदं अस्य माणवकस्य शिरः वपत वपने मां प्रयुङ्ध्वमित्यर्थः । युष्मदनुज्ञयाहं प्रवपामीति यावत् । यथा वपने सति अयं माणवकः असौ यज्ञशर्मा आयुष्मन् जरदष्टिः जीर्णाशनश्च असत् स्यात् तथा वपत । असावित्यत्र माणवकस्य नामनिर्देशः प्रथमया ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/04_yena_pUShA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 +++(दक्षिणतः)+++ ये᳓न पूषा᳓ बृ᳓हस्प᳓तेर् अग्ने᳓र्  
@@ -130,8 +152,11 @@ title = "२.०१ चौलम् (उष्णेन वायो)"
 सौ᳓श्लोक्याय स्वस्त᳓ये ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/04_yena_pUShA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/04_yena_pUShA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -162,8 +187,11 @@ title = "२.०१ चौलम् (उष्णेन वायो)"
 अथ दक्षिणतः - येन पूषेति ॥ येन क्षुरेणेति गतम् । तेन क्षुरेण अस्य शिरः आयुषे वप शरीरात्मानं प्रत्यन्तरात्मनः प्रैषः, हे मदीयशरीरात्मन् । वप सौश्लोक्याय सुश्लोकः सुकीर्तिः तस्य भावः सौश्लोक्यं यथा अयं सुकीर्तिः स्यात् तथेत्यर्थः । स्वस्तये अवि नाशाय च ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/05_yena_bhUyashcharAtyayanjyokcha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 +++(पश्चात्)+++ ये᳓न भू᳓यश् **च᳓रात्य्** अय᳓ञ्,  
@@ -172,8 +200,11 @@ title = "२.०१ चौलम् (उष्णेन वायो)"
 सौ᳓श्लोक्याय स्वस्त᳓ये ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/05_yena_bhUyashcharAtyayanjyokcha.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/05_yena_bhUyashcharAtyayanjyokcha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -204,8 +235,11 @@ title = "२.०१ चौलम् (उष्णेन वायो)"
 अथ पश्चात् - येन भूय इति ॥ येन क्षुरेण उप्तः अयं माणवकः भूयश्चराति । पञ्चमो लकारः । भूयिष्ठं चरेत् सर्वानतीत्य चरेत्, ज्योक् दीर्घकालं च सूर्यं पश्याति पश्येत् । छान्दस उभयत्र दीर्घः । तेनेत्यादि गतम् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/06_yena_pUShA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 +++(उत्तरे)+++ ये᳓न पूषा᳓ बृ᳓हस्प᳓तेर् अग्ने᳓र्  
@@ -214,8 +248,11 @@ title = "२.०१ चौलम् (उष्णेन वायो)"
 आ᳓युषा व᳓र्चसा य᳓था ज्यो᳓क् सुम᳓ना **अ᳓साः** ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/06_yena_pUShA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/06_yena_pUShA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -250,8 +287,13 @@ title = "२.०१ चौलम् (उष्णेन वायो)"
 अथोत्तरतः - येन पूषेति ॥ पूर्वार्धं गतम् । तेन क्षुरेण ते तव शिरो वपामि असौ इति नामनिर्देशः संबुद्ध्या यज्ञशर्मन् ।यथा वपने सति आयुषा वर्चसा च युक्तः ज्योक् दीर्घकालं सुमनाः त्वं असाः अत्रापि पञ्चमो लकारः । स्याः तथा वपामि ॥
 </details>
 </details>
+
 </div>
+
+## क्षुर-शोधन-मन्त्रणम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/07_yatxureNa_marchayatA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 +++(नापितम् अनुमन्त्रयति-)+++ य᳓त् क्षुरे᳓ण मर्च᳓यता +++(=तीक्ष्णेन)+++  
@@ -259,8 +301,11 @@ title = "२.०१ चौलम् (उष्णेन वायो)"
 **शु᳓न्धि** शि᳓रो, मा᳓स्या᳓युः **प्र᳓मोषीः** ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/07_yatxureNa_marchayatA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/07_yatxureNa_marchayatA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -291,8 +336,13 @@ title = "२.०१ चौलम् (उष्णेन वायो)"
 अथ वपन्तं नापितं उत्तरयानुमन्त्रयते आचार्यः यत्क्षुरेणेति ॥ यत् यदा क्षुरेण मर्चयता तीक्ष्णभूतेन सुपेशसा सुरूपेण उज्र्वलेन वप्त्रा करणस्य कर्तृत्वविवक्षा, एवम्भूतेन क्षुरेण यदास्य केशान्वपसि । यदिति वचनात्तदेत्यध्याहार्यम् । तदा अस्य शिरः शुन्धि शुद्धं कुरु यथा केशाः निर्मूला भवन्ति तथेत्यर्थः । आयुस्तु अस्य मा प्रमोषीः वपनस्य स्वतोमङ्गलत्वात् एवं प्रार्थ्यते । तथा च ब्राह्मणम् । रिक्तो वा एषोनपिहितो यन्मुण्डः इति ।।
 </details>
 </details>
+
 </div>
+
+## केश-दर्भ-निक्षेपः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/08_uptvAya_keshAn.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 **उप्त्वा᳓स्य** के᳓शान् व᳓रुणस्य रा᳓ज्ञो,  
@@ -301,8 +351,11 @@ title = "२.०१ चौलम् (उष्णेन वायो)"
 अन्तरा᳓ द्या᳓वापृथिवी᳓ अप᳓स् सु᳓वः ॥  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/08_uptvAya_keshAn.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/08_uptvAya_keshAn.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -335,8 +388,8 @@ title = "२.०१ चौलम् (उष्णेन वायो)"
 
 अथ केशनिधानमन्त्रः उप्त्वाय केशानिति ॥ उप्त्वाय उप्त्वा । क्त्वो यत् । केशान् कस्य? वरुणस्य राज्ञः के? बृहस्पत्यादयः । ते किमकुर्वन्? तेभ्यः तेषां केशानां निधानम् । अधिकरणे ल्युट् । ते यत्र निधीयन्ते तत्स्थानं बहुधा बहुभिः प्रकारैः अन्वविन्दन् अनुक्रयेण लब्धवन्तः । क्वा? अन्तराद्यावापृथिवी द्यावापृथिव्योर्मध्ये अपः अन्तरिक्षे सुवः स्वर्गे लोके, कालभेदेन स्थानभेदः । एवं अहमपि उदुम्बरमूले दर्भस्तम्बे वा निदधामीति योज्यम् ।
 
-
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डमन्त्रव्याख्याने द्वितीयप्रश्ने प्रथमः खण्डः
 </details>
 </details>
+
 </div>

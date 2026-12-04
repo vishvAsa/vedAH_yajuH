@@ -1,9 +1,13 @@
 +++
 title = "२.०३ उपनयनम् - अवस्थापनम् (आगन्त्रा)"
-
 +++
 
+## अवस्थापनादि
+
+### अवस्थापनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/01_AgantrA_samaganmahi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 आगन्त्रा᳓ +++(छात्रेण)+++ **स᳓मगन्महि**  
@@ -12,9 +16,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 +++(ब्रह्मचर्यं)+++ **चरताद्** इह᳓ स्वस्त्य् आ᳓ गृहे᳓भ्यः+++(→आगृहस्थाश्रमम्)+++ ।+++(५)+++  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/01_AgantrA_samaganmahi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/01_AgantrA_samaganmahi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -47,9 +53,13 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 उत्तरेणाग्नि दर्भेषु अवस्थापनमन्त्रः - आगन्त्रेति ॥ **आगन्त्रा** आगन्त्रा आगच्छता आचार्येण समगन्महि सङ्गतास्स्यः । सङ्गतास्स्यः । सङ्गताश्च मृत्युं मरणं **प्रसुयुयोतन** यौतिः पृथग्भावे लोटमध्यमपुरुषबहुवचनस्य तनवादेशः व्यत्ययेन च उत्तमपुरुषस्य स्थाने मध्यमः । प्रकर्षेण सुष्ठु च पृथत्करवाम । अरिष्टाश्च संचरेमहि ॥ आचार्योपि स्वस्ति चरतात् ममापि इह ब्रह्मचर्ये स्वस्ति भवतु आ गृहेभ्यः आ गृहस्थाश्रमप्राप्तेः ॥
 </details>
 </details>
+
 </div>
 
+### प्रोक्षणम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/02_samudrAdUrmirmadhumAM_udAradupAMshunA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 समुद्रा᳓द् ऊर्मि᳓र् म᳓धुमाँ **उ᳓दारद्** +++(=उदागमद् [एतैः प्रोक्षणबिन्दुभिः])+++  
@@ -58,9 +68,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 ये᳓भिस् सपित्वं᳓+++(=समानपानं)+++ पित᳓रो न **आ᳓यन्** ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/02_samudrAdUrmirmadhumAM_udAradupAMshunA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/02_samudrAdUrmirmadhumAM_udAradupAMshunA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -96,90 +108,114 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 प्रोक्षणमन्त्रः - समुद्रादूर्मिरिति ॥ यत्प्रोक्षणबिन्दवः मयि पतन्ति तत् समुद्रादेव मधुमान् ऊर्मिः मां उदारत् उन्मुखं आगमत् । उपेत्यस्य अश्यामित्याख्यातेन सम्बन्धः । अनुदात्तपाठस्तु व्यत्ययेन । बह्वृचास्तु आद्युदात्तमेव अधयिते ।? अंशुना अन्तर्हीतमत्त्वर्थमेतत्, अंशुमता दीप्तिमता तेनोर्मिणा अमृतत्वं समुपाश्यां सम्यगुपाश्नुवीय इमे नु ते नु इत्यनर्थकः यद्यप्यूर्मिरित्येकवचनान्तं प्रकृतं, तथापि रश्मय इत्यनेन सामानाधिकरण्यात् इमे ते इति बहुवचनम् । इमे ते सूर्यस्य रश्मयः योयं ऊर्मिमानुदारत् कार्यकारणयोरभेदोपचारः, आदित्याज्जायते वृष्टिः इति । अपां बिन्दवः सूर्यस्य रश्मयः येभिः यै रश्मिभिः सपित्वं समानपानं नः अस्मकं पितरः अङ्गिरसः आयन् इतवन्तः आङ्गिरसस्य वामदेवस्य वैतद्वचनम् । अङ्गिरसो देवानां सखायः अतो रश्मिभिरन्यैश्च देवैस्सह पानमुपपन्नम् । एतदुक्तं भवति - यैः रश्मिभिस्सहास्मत्पितरो अङ्गिरसः सोमपानं कृतवन्तः तत्कारणका बिन्दवो मयि पतिताः तैश्चामृतत्वमुपाश्नुवीयेति ॥
 </details>
 </details>
+
 </div>
 
+### हस्तग्रहणम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/03_agniShTe_hastamagrabhIt.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 अग्नि᳓ष् टे ह᳓स्तम् **अग्रभी+++(ही)+++त्**।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/04_somaSte_hastamagrabhIt.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 सो᳓मस् ते ह᳓स्तम् **अग्रभीत्**।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/05_savitA_te_hastamagrabhIt.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 सविता᳓ ते ह᳓स्तम् **अग्रभीत्।**
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/06_sarasvatI_te_hastamagrabhIt.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 स᳓रस्वती ते ह᳓स्तम् **अग्रभीत्।**
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/07_pUShA_te_hastamagrabhIt.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 पूषा᳓ ते ह᳓स्तम् **अग्रभीत्।**
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/08_aryamA_te_hastamagrabhIt.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 अर्यमा᳓ ते ह᳓स्तम् **अग्रभीत्।**
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/09_aMshuste_hastamagrabhIt.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 अँशु᳓स् ते ह᳓स्तम् **अग्रभीत्।**
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/10_bhagaste_hastamagrabhIt.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 भ᳓गस् ते ह᳓स्तम् **अग्रभीत्।**
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/11_mitraste_hastamagrabhIt.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
 मित्र᳓स् ते ह᳓स्तम् **अग्रभीत्।**
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/12_mitrastvamasi_dharmaNA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १२ …{Loading}…</h2></summary>
 
 मित्र᳓स् त्व᳓म् **असि** ध᳓र्मणा,  
 ऽग्नि᳓र् आचा᳓र्यस् त᳓व ।+++(५)+++
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/03_agniShTe_hastamagrabhIt.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/03_agniShTe_hastamagrabhIt.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -199,9 +235,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 हस्तग्रहणमन्त्राः - अग्निष्ट इति ॥ यदिदं मया तव हस्तग्रहणं तदग्न्यादिभिरेव ग्रहणमस्त्वित्युपचारः । लोडर्थे लुङ् । अग्रभीत् अग्रहीत् गृह्णातु । अग्निः सोमः सरस्वती च प्रसिद्धाः । सवित्रादयोपि द्वादशादित्यानामन्यतमे । त्वं धर्मणा धर्मेण मित्रोसि यादृशो मित्रो देवः तादृशोसि । कीदृशश्च सः? मित्रं देवा अब्रुवन्तसोमं राजानं हनामेति सोब्रवीन्नाहं सर्वस्य वा अहं मित्रमस्मि । इति । एवंविधः अग्निः तवाचार्यस्थानीयः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/04_somaSte_hastamagrabhIt.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/04_somaSte_hastamagrabhIt.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -216,9 +254,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - अग्रभीत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/05_savitA_te_hastamagrabhIt.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/05_savitA_te_hastamagrabhIt.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -233,9 +273,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - अग्रभीत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/06_sarasvatI_te_hastamagrabhIt.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/06_sarasvatI_te_hastamagrabhIt.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -250,9 +292,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - अग्रभीत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/07_pUShA_te_hastamagrabhIt.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/07_pUShA_te_hastamagrabhIt.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -267,9 +311,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - अग्रभीत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/08_aryamA_te_hastamagrabhIt.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/08_aryamA_te_hastamagrabhIt.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -284,9 +330,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - अग्रभीत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/09_aMshuste_hastamagrabhIt.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/09_aMshuste_hastamagrabhIt.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -301,9 +349,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - अग्रभीत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/10_bhagaste_hastamagrabhIt.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/10_bhagaste_hastamagrabhIt.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -318,9 +368,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - अग्रभीत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/11_mitraste_hastamagrabhIt.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/11_mitraste_hastamagrabhIt.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -335,9 +387,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - अग्रभीत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/12_mitrastvamasi_dharmaNA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/12_mitrastvamasi_dharmaNA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -355,9 +409,13 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - त᳓व (*TS*-50/313, *RV*-256/1488, *TB*-4/46, *AV*-92/627, *SB-M*-13/116, *SB-K*-34/387, *VS-M*-22/95, *VS-K*-24/114, *KS*-41/165, *MS*-53/382)
 </details>
 </details>
+
 </div>
 
+### परिदानम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/13_agnaye_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १३ …{Loading}…</h2></summary>
 
 +++(असौशब्दस्य स्थाने माणवकस्य नाम निर्देशः संबुद्ध्या, स्वरं विना ॥)+++
@@ -365,89 +423,111 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 अग्न᳓ये त्वा प᳓रिददाम्य्+++(→रक्षार्थे दानं परिदानम्)+++ असौ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/14_somAya_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १४ …{Loading}…</h2></summary>
 
 सो᳓माय त्वा प᳓रिददाम्य् असौ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/15_savitre_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १५ …{Loading}…</h2></summary>
 
 सवित्रे᳓ त्वा प᳓रिददाम्य् असौ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/16_sarasvatyai_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १६ …{Loading}…</h2></summary>
 
 स᳓रस्वत्यै त्वा प᳓रिददाम्य् असौ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/17_mRtyave_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १७ …{Loading}…</h2></summary>
 
 मृत्य᳓वे त्वा प᳓रिददाम्य् असौ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/18_yamAya_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १८ …{Loading}…</h2></summary>
 
 यमा᳓य त्वा प᳓रिददाम्य् असौ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/19_gadAya_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १९ …{Loading}…</h2></summary>
 
 गदा᳓य त्वा प᳓रिददाम्य् असौ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/20_antakAya_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २० …{Loading}…</h2></summary>
 
 अ᳓न्तकाय त्वा प᳓रिददाम्य् असौ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/21_adbhyaste_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २१ …{Loading}…</h2></summary>
 
 अद्भ्य᳓स् त्वा प᳓रिददाम्य् असौ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/22_oShadhIbhyaste_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २२ …{Loading}…</h2></summary>
 
 ओ᳓षधीभ्यस् त्वा प᳓रिददाम्य् असौ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/23_pRthivyai_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २३ …{Loading}…</h2></summary>
 
 पृथिव्यै᳓ त्वा स᳓वैश्वानरायै प᳓रिददाम्य् असौ ।
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/13_agnaye_tvA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/13_agnaye_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -468,9 +548,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 उत्तरे परिदानमन्त्राः अग्नये त्वेत्यादयः ॥ रक्षार्थे दानं परिदानम् । सर्वत्र च असौशब्दस्य स्थाने माणवकस्य नाम निर्देशः संबुद्ध्या ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/14_somAya_tvA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/14_somAya_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -486,9 +568,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - असौ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-2, *MS*-1)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/15_savitre_tvA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/15_savitre_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -504,9 +588,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - असौ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-2, *MS*-1)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/16_sarasvatyai_tvA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/16_sarasvatyai_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -522,9 +608,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - असौ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-2, *MS*-1)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/17_mRtyave_tvA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/17_mRtyave_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -540,9 +628,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - असौ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-2, *MS*-1)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/18_yamAya_tvA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/18_yamAya_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -558,9 +648,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - असौ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-2, *MS*-1)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/19_gadAya_tvA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/19_gadAya_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -576,9 +668,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - असौ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-2, *MS*-1)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/20_antakAya_tvA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/20_antakAya_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -594,9 +688,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - असौ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-2, *MS*-1)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/21_adbhyaste_tvA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/21_adbhyaste_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -612,9 +708,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - असौ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-2, *MS*-1)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/22_oShadhIbhyaste_tvA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/22_oShadhIbhyaste_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -630,9 +728,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - असौ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-2, *MS*-1)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/23_pRthivyai_tvA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/23_pRthivyai_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -649,17 +749,23 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 - असौ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-2, *MS*-1)
 </details>
 </details>
+
 </div>
 
+### उपनयनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/24_devasya_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २४ …{Loading}…</h2></summary>
 
 देव᳓स्य त्वा सवितुः᳓ प्रसव᳓+++(=अनुज्ञायाम्)+++ उ᳓पनये ऽसौ᳓ +++(←नामनिर्देशः पूर्ववत् । केचित्तु - अन्तोदात्तस्य पाठात् आचार्यस्य नाम्नः प्रथमया निर्देशं मन्यन्ते ॥ )+++ ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/24_devasya_tvA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/24_devasya_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -682,9 +788,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 अथोपनयनमन्त्रः - देवस्य त्वेति ॥ देवस्य सवितुः प्रसवे अनुज्ञायां सत्यां त्वां अहं उपनये आत्मनः समीपं प्रापयामि वशं नयामीत्यर्थः । नामनिर्देशः पूर्ववत् । केचित्तु - अन्तोदात्तस्य पाठात् आचार्यस्य नाम्नः प्रथमया निर्देशं मन्यन्ते ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/25_suprajAH_prajayA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २५ …{Loading}…</h2></summary>
 
 सुप्रजाः᳓ प्रज᳓या **भूयास्**,  
@@ -694,9 +802,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 +++(→सूपसर्ग-बहुव्रीहाव् उत्तरपदादिर् उदात्तः। )+++  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/25_suprajAH_prajayA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/25_suprajAH_prajayA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -726,17 +836,23 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 **भूया** इति सर्वत्रानुषङ्गः ॥
 </details>
 </details>
+
 </div>
 
+## आचार्य-कुमारयोः प्रश्न-प्रतिवचने
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/26_brahmacharyamAgAmupa_mAnayasva.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २६ …{Loading}…</h2></summary>
 
 ब्रह्मच᳓र्यम् आ᳓गाम्, उ᳓प मा᳓ऽऽनयस्व, देवे᳓न सवित्रा᳓ प्र᳓सूतः+++(=अनुज्ञातः)+++ ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/26_brahmacharyamAgAmupa_mAnayasva.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/26_brahmacharyamAgAmupa_mAnayasva.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -762,9 +878,13 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 अथ कुमारस्य मन्त्रः - ब्रह्मचर्यमिति ॥ ब्रह्म वेदः तदर्थं व्रतं ब्रह्मचर्यं तदहं आगाम् । आशंसायां भूतवच्च इति भविष्यति लुङ् । प्राप्नुवानि, तं मां उपनयस्व देवेन सवित्रा प्रसूतः अनुज्ञातस्त्वम् ॥
 </details>
 </details>
+
 </div>
 
+### सम्भाषणम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/27_ko_nAmAsi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २७ …{Loading}…</h2></summary>
 
 +++(आचार्यः-)+++ को᳓ ना᳓मासि?  
@@ -773,9 +893,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 +++(ब्रह्मचारी-)+++ "प्राण᳓स्य ब्रह्मचार्य् अ᳙स्मि असौ᳓"+++(←स्वनामनिर्देशः प्रथमया)+++।
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/27_ko_nAmAsi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/27_ko_nAmAsi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -808,9 +930,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 कोनामासीति ॥ कोनामासि किंनामधेयोसीत्याचार्यः । असौ नामास्मि इति माणवकः नामनिर्देशः प्रथमया । कस्य ब्रह्मचार्यस्यसौ इत्याचार्यः । नामनिर्देशस्संबुद्ध्य । प्राणस्य ब्राह्म चार्यस्म्यसौ इति माणवकः । नामनिर्देशः प्रथमया । प्राण आत्मा ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/28_eSha_te.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २८ …{Loading}…</h2></summary>
 
 +++(आचार्यः-)+++ एष᳓ ते देव सूर्य ब्रह्मचारी᳓।  
@@ -821,9 +945,11 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 ताँ᳓ स्वस्ति᳓म् अ᳓नु **स᳓ञ्चरासौ**+++(←नामनिर्देशस्संबुद्ध्या)+++ ।
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/28_eSha_te.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/28_eSha_te.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -875,17 +1001,21 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 एष इत्याचार्यः एष । माणवकः हे देव । सूर्य । ते तव ब्रह्मचारी तं गोपाय रक्षस्व । स च मा मृत मरणं मा गमत्, हे सूर्य । ते तव एष पुत्रश्च सुदीर्घायुः भवतु स च मा मृत दीर्घायुषो मध्ये मरणं मा गमत् । यां स्वस्तिं अग्न्यादयः अनुक्रमेण सञ्चरन्ति तां स्वस्ति त्वमपि अनुसञ्चर असौ यज्ञशर्मन् ।
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/29_addhvanAmaddhvapate_shreShThasyAddhvanaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २९ …{Loading}…</h2></summary>
 
 +++(ब्रह्मचारी सूर्यम् प्रति-)+++ अ᳓ध्वनाम् अध्वपते +++(सूर्य)+++ श्रे᳓ष्ठस्या᳓ऽध्वनः +++(ब्रह्मचर्यामार्गस्य)+++ पार᳓म् अशीय ॥ (3)
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/29_addhvanAmaddhvapate_shreShThasyAddhvanaH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_03/29_addhvanAmaddhvapate_shreShThasyAddhvanaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -910,8 +1040,8 @@ title = "२.०३ उपनयनम् - अवस्थापनम् (आ�
 
 अध्वनामिति माणवकः ॥ अध्वपत इत्युक्ते एकस्याध्वनः पतिरित्यपि गम्यते अतः अध्वनामिति पुनर्वचनं, सर्वेषामध्वानां अध्वपते । सूर्य । अहं त्वत्प्रसादात् श्रेष्ठस्य श्रेशस्करस्य अध्वनः ब्रह्मचर्यामार्गस्य पारं पर्यन्तं अशीय अश्नुवीव । ध्वं दुःखं तत् यत्र नास्ति सोऽध्वा तस्य सुखसाधनस्य मार्गस्य पते । इत्यर्थः ॥
 
-
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डव्याख्याने द्वितीयप्रश्ने तृतीयः खण्डः
 </details>
 </details>
+
 </div>

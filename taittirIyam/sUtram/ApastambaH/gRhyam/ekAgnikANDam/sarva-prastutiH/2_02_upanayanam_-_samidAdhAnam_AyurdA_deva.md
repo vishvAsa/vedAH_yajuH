@@ -1,9 +1,11 @@
 +++
 title = "२.०२ उपनयनम् - समिदाधानम् (आयुर्दा देव)"
-
 +++
 
+## समिद्-होमः अश्मन्य् आस्थापनं च
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/01_AyurdA_deva.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 आयुर्दा᳓ देव जर᳓सं **गृणानो᳓**  
@@ -12,9 +14,11 @@ title = "२.०२ उपनयनम् - समिदाधानम् (आ�
 पिते᳓व पुत्र᳓ञ् जर᳓से **नयेम᳓म्** ।
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/01_AyurdA_deva.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/01_AyurdA_deva.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -49,24 +53,26 @@ title = "२.०२ उपनयनम् - समिदाधानम् (आ�
 अथ समिदाधानम् - आयुर्दा देवेति । हे देव । अग्ने । आयुर्दाः त्वं जरसं जरा स्तुतिः तां गृणानः उच्चारणकर्मायमन्यत्र इह तु प्रहणे द्रष्टव्यः स्तुति गृह्णन् इत्यर्थः । घृतप्रतीकः घृ क्षरणदीप्त्यो, प्रतीकमिति अवयवनाम दीप्तावयवः घृतं आज्यं पृष्ठे यस्य सः घृतपृष्ठः घृतं पिबन् । कीदृशं? अमृतं चारु गव्यं अस्मिन्कर्मणि आज्यभागादिरूपेण । एवंभूतस्त्वं इदानीं अनया समिदाहुत्या इमं माणवकं जरसे नय जरां प्रापय यथायं दीर्घमायुः भवति तथा कुरु पितेव पुत्रं यथा सर्व प्रकारेण प्रापयति तद्वत् । एवं तावदाचार्यो मन्त्रस्य वक्तेति पक्षे योजना । माणवकपक्षे तु इमं मां नयेति ।
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/02_AtiShThemamashmAnamashmeva_tva2m.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_05/01_AtiShThemamashmAnamashmeva_tva2m.md">
-<details open><summary><h2>०१ आ᳓ति᳓ष्ठे᳓म᳓म᳓श्मा᳓न᳓म᳓श्मे᳓व᳓ त्व᳓२म् ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_05/01_AtiShThemamashmAnamashmeva_tva2m.md">
 
 आ᳓तिष्ठेम᳓म् अ᳓श्मानम्  
 अ᳓श्मेव त्वँ᳓ स्थिरा᳓+++(रो पुंसि)+++ भव ।  
 अभि᳓तिष्ठ पृतन्यत᳓स्+++(=पृतनाकामान्)+++  
 स᳓हस्व पृतनायतः᳓+++(=पृतनाकामान्)+++ ।+++(र५)+++  
 
-</details>
 </div>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/02_AtiShThemamashmAnamashmeva_tva2m.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/02_AtiShThemamashmAnamashmeva_tva2m.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -97,9 +103,15 @@ title = "२.०२ उपनयनम् - समिदाधानम् (आ�
 अश्मास्थापनम् - अतिष्ठेति ॥ गतम् ॥
 </details>
 </details>
+
 </div>
 
+## वस्त्रादिधापनम्
+
+### वासोऽभिमन्त्रणम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/03_revatIstvA_vyaxNan.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 +++(नक्षत्रेषु)+++ रेव᳓तीस् त्वा **व्य᳙क्ष्णन्**+++(=व्यध्वंसयन् [मेषादिभ्यः])+++  
@@ -108,18 +120,22 @@ title = "२.०२ उपनयनम् - समिदाधानम् (आ�
 सह᳓स्रम् अ᳓न्ताँ+++(=दशासूत्राणि)+++ अभि᳓तो **अयच्छन्** ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/04_devIrddevAya_paridhI.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 देवी᳓र् देवा᳓य +++(वस्त्र)+++परिधी᳓+++(धौ)+++ सवित्रे᳓ ।  
 मह᳓त् त᳓द् आसाम् **अभवन्** महित्वन᳓म्+++(=महत्वम्)+++ ।+++(र४)+++
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/03_revatIstvA_vyaxNan.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/03_revatIstvA_vyaxNan.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -157,9 +173,11 @@ title = "२.०२ उपनयनम् - समिदाधानम् (आ�
 **ग्नाश्** च देवतास् त्वाम् **अवावृञ्जन्** । अन्तरयोर् अच्छिन्दन् । किञ्च - उक्त्ता अन्याश्च सहस्रं देव्यः अन्तान् दशासूत्राणि अभितः उभयोः पार्श्वयोः अयच्छम् दाण् दाने, तस्य यच्छादेशः दत्तवत्यः ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/04_devIrddevAya_paridhI.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/04_devIrddevAya_paridhI.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -185,9 +203,13 @@ title = "२.०२ उपनयनम् - समिदाधानम् (आ�
 देवीः देव्यः सहस्रमित्यनेन पूर्वेण सम्बन्धः । देवाय सवित्रे देवस्य सवितुः परिधी परिधिः परिधानं, सप्तम्येकवचनस्य पूर्वसवर्णः, परिधौ परिधानकाले आसां देवीनां तत् महित्वनं महत्वं महदभवत् एवं नाम ता देव्यो महत्यो यद्देवस्य सवितुः वासः कृतवत्यः एवम्भूतं च त्वमसीत्यभिमन्त्रणार्थः ॥
 </details>
 </details>
+
 </div>
 
+### वासः-परिधापनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/05_yA_akRntannavayan.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 या᳓ **अ᳓कृन्तन्न् अ᳓वयन्** या᳓ **अ᳓तन्वत**  
@@ -196,9 +218,11 @@ title = "२.०२ उपनयनम् - समिदाधानम् (आ�
 आ᳓युष्मान् इदं᳓ **प᳓रिधत्स्व** वा᳓सः ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/05_yA_akRntannavayan.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/05_yA_akRntannavayan.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -237,9 +261,11 @@ title = "२.०२ उपनयनम् - समिदाधानम् (आ�
 उत्तराभिः तिसृमिः परिधापयति - या अकृन्तन्निति ॥ या देव्यः त्वां अकृन्तन् याश्चावयन् याश्चातन्वत विस्तारितवत्यः याश्च अन्तान् दशासूत्राणि अभितः उभयोः पार्श्वयोः अददन्त दत्तवत्यः दद् दाने, तास्त्वा रेवत्यादयो देवीः देव्यः जरसे यथा त्वं जरां प्राप्नुयाः तथा संव्ययन्तु परिधापयन्तु, त्वं च आयुष्मान् भवन् इदं वासः परिधत्स्व परिधेहि ॥ ।
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/06_paridhatta_dhatta.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 **प᳓रिधत्त धत्त** वा᳓ससैनँ  
@@ -248,9 +274,11 @@ title = "२.०२ उपनयनम् - समिदाधानम् (आ�
 सो᳓माय रा᳓ज्ञे **प᳓रिधातवा᳓** उ ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/06_paridhatta_dhatta.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/06_paridhatta_dhatta.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -285,9 +313,11 @@ title = "२.०२ उपनयनम् - समिदाधानम् (आ�
 परिधत्तेति ॥ हे देव्यो । रेवत्यादयः । एनं कुमारं वाससा परिधत्त आच्छादयत धत्त अत्रापि परिरपेक्ष्यते, आदरार्थं पुनर्वचनम् । परिदधत्यश्च शतायुषमेनं कृणुत । दीर्घमायुरिति । अस्योत्तरेण सम्बन्धः कारणे च कार्योपचारः दीर्घस्यायुषो निमित्तभूतं एतद्वासो बृहस्पतिः प्रायच्छत् । कस्मै? सोमाय राज्ञे । किमर्थं? परिधातवै परिधानार्थम् । उ इत्यनर्थकः ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/07_jarA~N_gachChAsi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 जरां᳓ **गच्छासि, प᳓रिधत्स्व** वा᳓सो  
@@ -296,9 +326,11 @@ title = "२.०२ उपनयनम् - समिदाधानम् (आ�
 राय᳓श् च पो᳓षम् उ᳓प **सं᳓व्ययस्व** +++(वासो यथा रायस्पोषं भवति तथा)+++।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/07_jarA~N_gachChAsi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/07_jarA~N_gachChAsi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -334,9 +366,11 @@ title = "२.०२ उपनयनम् - समिदाधानम् (आ�
 जरां गच्छासीति ॥ इदं वासः परिधत्स्व, परिधाय च जरां गच्छासि गच्छे । कृष्टीनां बन्धुमनुष्याणां च याचना अभिशस्तेः पाता रक्षिता भव । जरां गच्छसीत्युक्तमेव विशिष्यते - शतं च जीव शरदः संवत्सरान् सुवर्चा भूत्वा रायश्च पोषं रायो धनस्य च पोषं उप उपेत्ययममेरर्थे, अभिसंव्ययस्व वासो यथा रायस्पोषं भवति तथेत्यर्थः ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/08_parIdaM_vAso.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 प᳓रीदं᳓ वा᳓सो **अ᳓धि+++(+अ)+++धास्** स्वस्त᳓ये  
@@ -345,9 +379,11 @@ title = "२.०२ उपनयनम् - समिदाधानम् (आ�
 व᳓सूनि चार्यो᳓ **वि᳓भजासि+++(~~विभजासि~~)+++ जी᳓वन्** ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/06_parIdaM_vAso.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/06_parIdaM_vAso.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Whitney</summary>
 
@@ -421,7 +457,7 @@ Thou for weal hast clothed thee in this garment: thou hast become our cows' sure
 - अ᳓भूः
 - वापीना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
 - अभिशस्ति-पाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
-- ऊं᳓
+- ऊं
 - शत᳓म्
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - जी᳓व (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -519,9 +555,13 @@ Thou for weal hast clothed thee in this garment: thou hast become our cows' sure
 परिहितवन्तं कुमारमुत्तरयानुमन्त्रयते - परिदं वास इति ॥ त्वं इदं वासः पर्यधिधाः परिहितवानसि । धाञो लुङि रूपमेतत्, यकारस्य धकारश्छान्दसः । किमर्थं? स्वस्तये । परिधाय च आपीनां आप्तानां ज्ञात्यादीनां अभिशस्तिपावा अभिशस्तेः पाता अभूः । शतं च जीव शरदः गतम् । पुरूचीः बहुगतिः वसूनि च आर्यः स्वामी भूत्वा विभजासि विभजेः विभज्य दद्याः जीवन् सम्पन्नस्सन्, लोके हि स जीवतीत्युच्यते यस्सम्पन्नो भवति ॥
 </details>
 </details>
+
 </div>
 
+### मौञ्जी
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/09_iyan_duruktAtparibAdhamAnA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 इयं᳓ दुरुक्ता᳓त् **परिबा᳓धमाना**  
@@ -530,9 +570,11 @@ Thou for weal hast clothed thee in this garment: thou hast become our cows' sure
 प्रिया᳓ देवा᳓नाँ सुभ᳓गा मे᳓खलेय᳓म् ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/09_iyan_duruktAtparibAdhamAnA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/09_iyan_duruktAtparibAdhamAnA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -566,9 +608,11 @@ Thou for weal hast clothed thee in this garment: thou hast become our cows' sure
 मौञ्ज्याः परिव्ययनमन्त्रौ - इयं दुरुक्तादिति ॥ इयं मेखला दुरुक्तात् । शस आदादेशः । दुरुक्तानि तथैव शाबरगृह्यपाठः । परिबाधमाना सर्वतो नाशयन्ती शर्म शरणं गृहं वरूथं वरणीयं पुनती शोधयन्ती नः अस्माकं सम्बन्धि अस्मान्वा आगात् आगतवती प्राणापानाभ्यां चतुर्थ्यन्तमेतत्, ताभ्यां बलमाभरन्ती आहरन्ती प्रिया देवानां एवम्भूता इयं मेखला, अतश्च इयमेव सुभगा ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/10_Rtasya_goptrI.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 ऋत᳓स्य **गोप्त्री᳓**, त᳓पसः **परस्+++(=प्र)+++पी᳓**+++(=पात्री)+++  
@@ -577,9 +621,11 @@ Thou for weal hast clothed thee in this garment: thou hast become our cows' sure
 भर्ता᳓रस्+++(=बिभ्राणाः)+++ ते मेखले मा᳓ रिषाम ।
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/10_Rtasya_goptrI.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/10_Rtasya_goptrI.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -616,9 +662,13 @@ Thou for weal hast clothed thee in this garment: thou hast become our cows' sure
 ऋतस्येति ॥ ऋतस्य सत्यस्य यज्ञस्य वा गोप्त्री तपसः परस्पी, पातेरेतद्रूपं परशब्दः प्रकर्षे, तपसः प्रकर्षेण पात्री रक्षित्री घ्नती रक्षः रक्षसां हननं कुर्वन्ती सहमाना अभिभवन्ती अरातीः शत्रुजातीः, छान्दसः प्रकृतिभावः । या एवंभूता सा त्वं नः अस्मान् समन्तं परितः अनु आनुपूर्व्येण परीहि परिगच्छ, भद्राया त्वया रक्षिता वयं हे मेखले । मा रिषाम रिष्टा मा भूम भर्तारः ते त्वां बिभ्राणाः कर्तृकर्मणोः कृति ॥
 </details>
 </details>
+
 </div>
 
+### अजिनमन्त्रः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/11_mitrasya_chaxurdharuNam.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
 मित्र᳓स्य च᳓क्षुर्, धरु᳓णं ब᳓लीयस्  
@@ -627,9 +677,11 @@ Thou for weal hast clothed thee in this garment: thou hast become our cows' sure
 प᳓रीदं᳓ वाज्य्+++(=अन्नवत्)+++ अ᳓जि᳓नन् **दधे** ऽह᳓म् ॥ (२)
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/11_mitrasya_chaxurdharuNam.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_02/11_mitrasya_chaxurdharuNam.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -662,8 +714,8 @@ Thou for weal hast clothed thee in this garment: thou hast become our cows' sure
 
 अजिनमन्त्रः - मित्रस्येति ॥ मित्रस्य आदित्यस्य चक्षुः प्रकाशकं, अजिनोत्तरीयो हि दीर्घायुर्भवति, स च आदित्यं पश्पति अतः तस्य प्रकाशकं धरुणं धार्यमाणं बलीयः तेजः अत्यन्तं बलिष्ठं तेजः यशस्वि धारयतो यशोनिमित्तत्वात् स्वयमेव यशस्वि स्थविरं प्रवृद्धं समिद्धं सम्यगिद्धं दीप्तिमत् अनाहनस्यं आहनसः धूर्ताः ये ते मदा आहनसः इत्यादौ दर्शानात् । तेषां कर्म आहनस्यं मणितशब्दादि । आहनस्याद्वै रेतस्सिच्यते । हवि बह्वृचब्राह्मणम् । तद्विपरीतं अनाहनस्यं धूर्तानामयोग्यमित्यर्थः । वसनं उपरिवासः अरिष्णु, जीर्यतिस्स्तुत्यर्थः कर्मणि च कर्तृप्रत्ययः, स्तोतव्यं जरायाः प्रापयितृ वा वाजि अन्नवत् अन्नस्य दातृ वा इदं एवम्भूतं अजिनं अहं परिदधे प्रावृणोमि ॥
 
-
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डव्याख्याने द्वितीयप्रश्ने द्वितीयः खण्डः
 </details>
 </details>
+
 </div>

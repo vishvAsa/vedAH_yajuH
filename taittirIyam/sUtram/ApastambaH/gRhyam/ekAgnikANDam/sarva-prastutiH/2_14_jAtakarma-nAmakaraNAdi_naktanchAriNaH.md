@@ -1,9 +1,11 @@
 +++
 title = "२.१४ जातकर्म-नामकरणादि (नक्तञ्चारिणः)"
-
 +++
 
+## सूतकहोमः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/01_naktanchAriNa_uraspeshAnChUlahastAnkapAlapAn.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 नक्तञ्-चारि᳓ण उ᳓रस्पेशाञ्+++(=उरस्युज्ज्वलान्)+++  
@@ -14,8 +16,11 @@ title = "२.१४ जातकर्म-नामकरणादि (नक्
 ग्रा᳓मे विधुर᳓म् **इच्छ᳓न्ती** स्वा᳓हा ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/01_naktanchAriNa_uraspeshAnChUlahastAnkapAlapAn.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/01_naktanchAriNa_uraspeshAnChUlahastAnkapAlapAn.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -50,8 +55,11 @@ title = "२.१४ जातकर्म-नामकरणादि (नक्
 नक्तंचारिण इति ॥ नक्तंचारिणः रात्रिंचरान् उरस्पेशान् उरस्युज्ज्वलान् शूलहस्तान् कपालपान् एतान्यपि ता नग्निः इत्यत्र तानिति निर्दिष्टानामेव विशेषणानि । एषां पिशाचानां पिता पूर्वं एति पुरो गच्छति । छान्दसं पररूपम् । किं कृत्वा? उच्चैश्श्राव्य इमम भक्षयितुमागच्छतेत्येवं पुत्राणां श्रावयित्वा कर्णक इति तस्याभिधानम् । अथवा - अकर्णकः कर्ण रहितस्सन्नपि उच्चैश्श्रावी उच्चैश्श्रोता । तेषां माता जघन्या सर्पति पृष्ठतो गच्छति ग्रामे विधुरं व्याधितं दुर्बलं बालं इच्छन्ती ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/02_nishIthachAriNI_svasA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 निशीथ-चारि᳓णी स्व᳓सा  
@@ -63,8 +71,11 @@ title = "२.१४ जातकर्म-नामकरणादि (नक्
 अ᳓ग्ने अ᳓क्षीणि **नि᳓र्दह** स्वा᳓हा ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/02_nishIthachAriNI_svasA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/02_nishIthachAriNI_svasA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -106,8 +117,13 @@ title = "२.१४ जातकर्म-नामकरणादि (नक्
 निशीथेति ॥ निशीथचारिणी स्वसा एषामेव सन्धिना कवाटच्छिद्रेण प्रेक्षते कुलं अन्तस्थितं जनसमुदायम् । या चान्या स्वपन्तं बोधयति यस्यै यस्याश्च विजातायां प्रसूतायां अस्यां मद्भार्यायां मनः बाधिष्ये इति, तासां त्वं हे कृष्णवर्त्मने । कृष्णवर्त्मन् क्लोमानं हृदयं यकृत् क्लोमादयोऽन्तर्गतमांसविशेषाः । हे अग्ने । तान् अक्षीणि च निर्दह निश्शेषं दह ॥
 </details>
 </details>
+
 </div>
+
+## प्रवासादेत्य जातकर्म
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/03_angAdangAtsambhavasi_hRdayAdadhi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 अ᳓ङ्गाद् अङ्गात् सं᳓भवसि  
@@ -116,8 +132,11 @@ title = "२.१४ जातकर्म-नामकरणादि (नक्
 स᳓ **जीव** शर᳓दश् शत᳓म् ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/03_angAdangAtsambhavasi_hRdayAdadhi.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/03_angAdangAtsambhavasi_hRdayAdadhi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -149,20 +168,25 @@ title = "२.१४ जातकर्म-नामकरणादि (नक्
 प्रवासादेत्य पुत्रस्याभिमन्त्रणम् - अङ्गादङ्गादिति । गतम् । वेदोसि धनमसि । वेदः विद्वान् धर्मसाधनमसि ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/04_ashmA_bhavetyeShA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/01_ashmA_bhava.md">
-<details open><summary><h2>०१ अ᳓श्मा᳓ भ᳓व᳓ ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/01_ashmA_bhava.md">
 
-अ᳓श्मा भव परशु᳓र् भव हि᳓रण्यम् अ᳓स्तृतं भव ।  
-पशूना᳓न्त्वा हिङ्कारे᳓णाभि᳓  जिघ्राम्य् असौ+++(→नामनिर्देशः)+++।
+अ᳓श्मा भव, परशु᳓र् भव  
+हि᳓रण्यम् अ᳓स्तृतं भव ।  
+पशूना᳓न् त्वा हिङ्कारे᳓णाभि᳓ जिघ्राम्य् असौ+++(→नामनिर्देशः)+++।
 
-</details>
 </div>
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/04_ashmA_bhavetyeShA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/04_ashmA_bhavetyeShA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -182,47 +206,67 @@ title = "२.१४ जातकर्म-नामकरणादि (नक्
 मूर्धन्यवघ्राणम् - अश्मा भवेति ॥ गतम् ॥
 </details>
 </details>
-</div>
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/05_agnirAyuShmAn_vanaspatibhiH.md">
-<details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
+</div>
+
+### कर्णे जपः
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/05_agnirAyuShmAn_vanaspatibhiH.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 +++(हे यजमान)+++  
 अग्नि᳓र् आ᳓युष्मान् ,   
 स᳓ व᳓नस्-प᳓तिभिर् आ᳓युष्मान् ,   
 ते᳓न त्वा᳓ ऽऽयुषा᳓ ऽऽयुष्मन्तङ् करोमि ।
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/06_soma_AyuShmAn_oShadhIbhiH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
-
 सो᳓म आ᳓युष्मान् स᳓ ओ᳓षधीभिर् [आ᳓युष्मान् ते᳓न त्वा᳓ ऽऽयुषा᳓ ऽऽयुष्मन्तङ् करोमि ।]
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/07_yajna_AyuShmAn_dakShiNAbhiH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
-
 +++(हे यजमान)+++ यज्ञ᳓ [आ᳓युष्मान्], स᳓ द᳓क्षिणाभिर् आ᳓युष्मान्, [ते᳓न त्वा᳓ ऽऽयुषा᳓ ऽऽयुष्मन्तङ् करोमि ।]
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/08_brahma_AyuShmAn_brAhmaNaiH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
-
 +++(हे यजमान)+++ ब्र᳓ह्मा᳓युष्मत्, त᳓द्ब्राह्मणै᳓रा᳓युष्मत् , [ते᳓न त्वा᳓ ऽऽयुषा᳓ ऽऽयुष्मन्तङ् करोमि ।]
-</details>
-</div>
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/09_devA_AyuShmantaH_amRutena.md">
-<details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/09_devA_AyuShmantaH_amRutena.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 +++(हे यजमान)+++ देवा᳓ आ᳓युष्मन्तः।  
 ते᳙ऽमृ᳓तेन [+आ᳓युष्मन्तः]  [ते᳓न त्वा᳓ ऽऽयुषा᳓ ऽऽयुष्मन्तङ् करोमि ।]  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/05_agnirAyuShmAn_vanaspatibhiH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/05_agnirAyuShmAn_vanaspatibhiH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -258,8 +302,11 @@ Agni is full of life; he is full of life through the trees; with this life I mak
 दक्षिणे कर्णे जापः - अग्निरायुष्मानिति ॥ पञ्च पर्यायः अग्नेः वनस्पतिभिरायुष्मत्त्वं तदन्नत्वात् । सोमस्य ओषधीभिरायुष्मत्त्वं ओषधिरसरूपामृतात्मकत्वात् । मृतो यज्ञस्त्वदक्षिणः इति वचनात् यज्ञस्य दक्षिणाभिरायुष्मत्त्वम् । ब्रह्म वेदः । ब्राह्मणास्तस्य धारयितारः । तेन तैस्तस्यायुष्मत्त्वम् । देवानाममृतेन आयुष्मत्तेन आयुष्मत्त्वं प्रसिद्धम् । तेन त्वेस्यादि सर्वत्रानुषज्यते शिष्टं स्पष्टम् ॥
 </details>
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/06_soma_AyuShmAn_oShadhIbhiH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/06_soma_AyuShmAn_oShadhIbhiH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -281,12 +328,16 @@ Soma is full of life; he is (full) through the plants;
 - सो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - आ᳓युष्मान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - सः᳓
+- ओ᳓षधि-भिः
 - आ᳓युष्मान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - ते᳓न …
 </details>
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/07_yajna_AyuShmAn_dakShiNAbhiH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/07_yajna_AyuShmAn_dakShiNAbhiH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -313,8 +364,11 @@ the sacrifice is full of life; it is (full) through the sacrificial fees;
 - ते᳓न …
 </details>
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/08_brahma_AyuShmAn_brAhmaNaiH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/08_brahma_AyuShmAn_brAhmaNaiH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -341,8 +395,11 @@ the Brahman is full of life; that is full of life through the Brahmans;
 - ते᳓न …
 </details>
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/09_devA_AyuShmantaH_amRutena.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/09_devA_AyuShmantaH_amRutena.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -369,16 +426,24 @@ the gods are full of life; they are (full of life) through the ambrosia;
 - ते᳓न …
 </details>
 </details>
+
 </div>
+
+## कुमार्या अभिमन्त्रणम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/10_sarvasmAdAtmanassambhUtA-si_sA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 स᳓र्वस्माद् आत्म᳓नस् सं᳓भूताऽसि,  
 सा᳓ जीव शर᳓दश् शत᳓म् ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/10_sarvasmAdAtmanassambhUtA-si_sA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/10_sarvasmAdAtmanassambhUtA-si_sA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -402,38 +467,55 @@ the gods are full of life; they are (full of life) through the ambrosia;
 कुमार्या अभिमन्त्रणम् - सर्वस्मादिति ॥ सर्वस्मादात्मनः अङ्गादङ्गादित्यर्थः शिष्टं स्पष्टम् ॥
 </details>
 </details>
-</div>
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/11_bhUrapAm_tvauShadhInAm.md">
-<details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
+</div>
+
+## अन्न-प्राशनम्
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/11_bhUrapAm_tvauShadhInAm.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
 भू᳓र् अपां᳓ त्वौ᳓षधीनाँ र᳓सं प्रा᳓शयामि।  
 शिवा᳓स्त आ᳓प ओ᳓षधयस् सन्त्व्,  
 अनमीवा᳓स् त आ᳓प ओ᳓षधयस् सन्त्व् असौ+++(→नामनिर्देशः)+++ ।  
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/12_bhuvo-pAm_tvauShadhInAm.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १२ …{Loading}…</h2></summary>
 
-
 भु᳓वोऽपाँ᳓ …।  
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/13_suvarapAm_tvauShadhInAm.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १३ …{Loading}…</h2></summary>
 
-
 सु᳓वरपां᳓  …।  
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/14_bhUrbhuvaH_suvarapAm_tvauShadhInAm.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १४ …{Loading}…</h2></summary>
 
-
 भू᳓र्भु᳓वस्सु᳓वरपां᳓ …।  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/11_bhUrapAm_tvauShadhInAm.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/11_bhUrapAm_tvauShadhInAm.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -467,8 +549,11 @@ the gods are full of life; they are (full of life) through the ambrosia;
 अन्नपाशनमन्त्राः - भूरपामिति ॥ व्याहृतयः उच्चारणमात्रेणोपकारकाः । अपामोषधीनां च रसं त्वां प्राशयामि ता आप ओषधयश्च ते शिवास्सन्तु । अनमीवाः अरोगा आरोग्यहेतवश्च ते सन्तु असौ यज्ञशर्मन् । उत्तरेषु त्र्याहतिमात्रं भिद्यते । अन्यत्समानम् ॥
 </details>
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/12_bhuvo-pAm_tvauShadhInAm.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/12_bhuvo-pAm_tvauShadhInAm.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -497,8 +582,11 @@ the gods are full of life; they are (full of life) through the ambrosia;
 - असौ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-2, *MS*-1)
 </details>
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/13_suvarapAm_tvauShadhInAm.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/13_suvarapAm_tvauShadhInAm.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -527,8 +615,11 @@ the gods are full of life; they are (full of life) through the ambrosia;
 - असौ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-2, *MS*-1)
 </details>
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/14_bhUrbhuvaH_suvarapAm_tvauShadhInAm.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/14_bhUrbhuvaH_suvarapAm_tvauShadhInAm.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -559,19 +650,25 @@ the gods are full of life; they are (full of life) through the ambrosia;
 - असौ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *KS*-2, *MS*-1)
 </details>
 </details>
+
 </div>
+
+## चौलम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/15_uShNena_vAyavudakenetyeShaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १५ …{Loading}…</h2></summary>
-<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/01_uShNena_vAyavudakenehyaditiH.md">
-<details open><summary><h2>०१ उष्णेन वायवुदकेनेह्यदितिः ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/01_uShNena_vAyavudakenehyaditiH.md">
+<details open><summary><h3>०१ उष्णेन वायवुदकेनेह्यदितिः …{Loading}…</h3></summary>
 
 +++(उष्णा आपः शीतास्वानयति)+++ उष्णे᳓न वायव् उदके᳓ने᳓ह्य्,  
 अ᳓दितिः के᳓शान् **वपतु** ।
 
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/02_Apa_undantu.md">
-<details open><summary><h2>०२ आप उन्दन्तु ...{Loading}...</h2></summary>
+
+<div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/02_Apa_undantu.md">
+<details open><summary><h3>०२ आप उन्दन्तु …{Loading}…</h3></summary>
 
 +++(शिरस उन्दनम् = आर्द्रीकरणम्)+++ आ᳓प **उन्दन्तु** जीव᳓से  
 दीर्घायुत्वा᳓य व᳓र्चसे ।  
@@ -579,8 +676,9 @@ the gods are full of life; they are (full of life) through the ambrosia;
 
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/03_yenAvapatsavitA_xureNa.md">
-<details open><summary><h2>०३ येनावपत्सविता क्षुरेण ...{Loading}...</h2></summary>
+
+<div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/03_yenAvapatsavitA_xureNa.md">
+<details open><summary><h3>०३ येनावपत्सविता क्षुरेण …{Loading}…</h3></summary>
 
 +++(प्राच्यान्दिशि)+++ **ये᳓ना᳓वपत्** सविता᳓ क्षुरे᳓ण  
 सो᳓मस्य रा᳓ज्ञो व᳓रुणस्य विद्वा᳓न् ।  
@@ -590,8 +688,9 @@ the gods are full of life; they are (full of life) through the ambrosia;
 
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/04_yena_pUShA.md">
-<details open><summary><h2>०४ येन पूषा ...{Loading}...</h2></summary>
+
+<div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/04_yena_pUShA.md">
+<details open><summary><h3>०४ येन पूषा …{Loading}…</h3></summary>
 
 +++(दक्षिणतः)+++ ये᳓न पूषा᳓ बृ᳓हस्प᳓तेर् अग्ने᳓र्  
 इ᳓न्द्रस्य चा᳓ऽऽयुषे᳓ **ऽवपत्** ।  
@@ -600,8 +699,9 @@ the gods are full of life; they are (full of life) through the ambrosia;
 
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/05_yena_bhUyashcharAtyayanjyokcha.md">
-<details open><summary><h2>०५ येन भूयश्चरात्ययञ्ज्योक्च ...{Loading}...</h2></summary>
+
+<div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/05_yena_bhUyashcharAtyayanjyokcha.md">
+<details open><summary><h3>०५ येन भूयश्चरात्ययञ्ज्योक्च …{Loading}…</h3></summary>
 
 +++(पश्चात्)+++ ये᳓न भू᳓यश् **च᳓रात्य्** अय᳓ञ्,  
 ज्यो᳓क् च **प᳓श्याति** सू᳓र्यम् ।  
@@ -610,8 +710,9 @@ the gods are full of life; they are (full of life) through the ambrosia;
 
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/06_yena_pUShA.md">
-<details open><summary><h2>०६ येन पूषा ...{Loading}...</h2></summary>
+
+<div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/06_yena_pUShA.md">
+<details open><summary><h3>०६ येन पूषा …{Loading}…</h3></summary>
 
 +++(उत्तरे)+++ ये᳓न पूषा᳓ बृ᳓हस्प᳓तेर् अग्ने᳓र्  
 इ᳓न्द्रस्य चा᳓ऽऽयुषे᳓ **ऽवपत्** ।  
@@ -620,8 +721,9 @@ the gods are full of life; they are (full of life) through the ambrosia;
 
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/07_yatxureNa_marchayatA.md">
-<details open><summary><h2>०७ यत्क्षुरेण मर्चयता ...{Loading}...</h2></summary>
+
+<div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/07_yatxureNa_marchayatA.md">
+<details open><summary><h3>०७ यत्क्षुरेण मर्चयता …{Loading}…</h3></summary>
 
 +++(नापितम् अनुमन्त्रयति-)+++ य᳓त् क्षुरे᳓ण मर्च᳓यता +++(=तीक्ष्णेन)+++  
 सुपे᳓शसा वप्त्रा᳓ **व᳓पसि** के᳓शान् ।  
@@ -629,19 +731,23 @@ the gods are full of life; they are (full of life) through the ambrosia;
 
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/08_uptvAya_keshAn.md">
-<details open><summary><h2>०८ उप्त्वाय केशान् ...{Loading}...</h2></summary>
+
+<div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/08_uptvAya_keshAn.md">
+<details open><summary><h3>०८ उप्त्वाय केशान् …{Loading}…</h3></summary>
 
 **उप्त्वा᳓स्य** के᳓शान् व᳓रुणस्य रा᳓ज्ञो,  
 बृ᳓हस्प᳓तिस् सविता᳓ सो᳓मो अग्निः᳓ ।  
 ते᳓भ्यो +++(=केशेभ्यः)+++ निधा᳓नं बहुधा᳓ **ऽन्वविन्दन्न्**  
-अन्तरा᳓ द्या᳓वापृथिवी᳓ अप᳓स् सु᳓वः ॥
+अन्तरा᳓ द्या᳓वापृथिवी᳓ अप᳓स् सु᳓वः ॥  
 
 </details>
 </div>
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/15_uShNena_vAyavudakenetyeShaH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/15_uShNena_vAyavudakenetyeShaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -664,4 +770,5 @@ the gods are full of life; they are (full of life) through the ambrosia;
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डव्याख्याने द्वितीयप्रश्ने चतुर्दशः खण्डः
 </details>
 </details>
+
 </div>

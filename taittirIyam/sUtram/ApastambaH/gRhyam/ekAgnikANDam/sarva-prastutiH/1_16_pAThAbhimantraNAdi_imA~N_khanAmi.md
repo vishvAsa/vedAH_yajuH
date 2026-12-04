@@ -1,9 +1,11 @@
 +++
 title = "१.१६ पाठाभिमन्त्रणादि (इमाङ् खनामि)"
-
 +++
 
+## पतिवशीकरणम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_16/01_imA~N_khanAmyoShadhIm.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 इमां᳓ खनाम्य् ओ᳓षधीं  
@@ -12,8 +14,11 @@ title = "१.१६ पाठाभिमन्त्रणादि (इमा�
 य᳓या संविन्द᳓ते प᳓तिम् ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/01_imAM_khanAmyoShadhiM.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/01_imAM_khanAmyoShadhiM.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -289,12 +294,12 @@ Ich grabe dies Kraut, das kräftigste Gewächs, durch das man die Nebenbuhlerin 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. I dig this herb, of plants the strongest, with which one drives off  
 (*bādh*) her rival; with which one wins completely (*sam-vid*) her  
 husband.
 
-##### Notes
+**Notes**
 RV. reads in **b** the accus. *vīrúdham*. For **d**, Ppp. gives *kṛṇute  
 kevalaṁ patim*. The comm. (with our Op.) has *oṣadhīm* in **a**; he  
 understands throughout the herb in question to be the *pāṭhā* (cf. ii.  
@@ -348,8 +353,13 @@ Ich grabe diese Pflanze aus, dies Kraut, das reich an Kräften ist, Durch das di
 पदार्थान्वयभाषाः -  (इमाम्-ओषधिम्) एतां दोषं पिबन्तीम् “ओषधयः-दोषं धयन्तीति वा” [निरु० ९।२७] (बलवत्तमां वीरुधम्) बलिष्ठां विशेषेण रोहणसमर्थाम् (खनामि) निष्पादयामि “खनामि निष्पादयामि” [यजुः-११।२ दयानन्दः] (यया सपत्नीं बाधते) यया-यस्या-अवलम्बनेन सपत्नीं विरोधिनीमनिष्टां कामवासनां बाधते या हि खलूपनिषदोऽध्यात्मविद्यायाः सपत्नी (यया पतिं संविन्दते) यया खलूपनिषदाऽध्यात्मविद्यया विश्वपतिं परमात्मानं प्राप्नोति जनः ॥१॥
 </details>
 </details>
+
 </div>
+
+### पाठाभिमन्त्रणम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_16/02_uttAnaparNe_subhage.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 उ᳓त्तानपर्णे सुभगे  
@@ -358,8 +368,11 @@ Ich grabe diese Pflanze aus, dies Kraut, das reich an Kräften ist, Durch das di
 प᳓तिं मे के᳓वलं **कृधि** ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_16/02_uttAnaparNe_subhage.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_16/02_uttAnaparNe_subhage.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -388,8 +401,11 @@ Ich grabe diese Pflanze aus, dies Kraut, das reich an Kräften ist, Durch das di
 उत्तराभिः तस्याः पाठाया अभिमन्त्रणम् - उत्तानपर्णे इति ॥ उत्तानानि पर्णानि यस्यास्सा उत्तानपर्णा । हे उत्तानपर्णे सुभगे सौभाग्यस्य निमित्तभूते । सहमाने । सह मर्षणे, अभिभवे छन्दसि । सपत्नीं बाधमाने । सहस्वति । अतिबलवति । सपत्नी । मे पराधम मम सपत्नी परागमय पतिं मे केवलं कृधि ममैवासाधारणं कुरु ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_16/03_uttarA-hamuttara_uttareduttarAbhyaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 उ᳓त्तरा ऽह᳓म् +++(हे)+++ **उ᳓त्तर**+++(य्)+++  
@@ -398,8 +414,11 @@ Ich grabe diese Pflanze aus, dies Kraut, das reich an Kräften ist, Durch das di
 अ᳓धरा सा᳓ऽधराभ्यः ।+++(र५)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/03_uttarAhamuttara_uttareduttarAbhyaH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/03_uttarAhamuttara_uttareduttarAbhyaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -686,12 +705,12 @@ Ich sei die Obere, o Oberster, noch über den Obersten, und meine Nebenbuhlerin 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. Superior \[am\] I, O superior one; superior, indeed, to them (f.)  
 that are superior; below \[is\] she that is my rival; lower \[is\] she  
 than they (f.) that are lower.
 
-##### Notes
+**Notes**
 RV. has the better reading *áthā* for *adhás* in **c**, allowing **c**  
 and **d** to be combined into one sentence; and the comm. gives  
 correspondingly *adha*. Ppp. is more discordant and corrupt: *uttarā  
@@ -737,8 +756,11 @@ Ich bin voll Macht, o mächtige, und mächt'ger als die mächtigsten; Ohnmächti
 पदार्थान्वयभाषाः -  (उत्तरे-उत्तरा) हे उत्कृष्टे सोमोषधे ! त्वामोषधिषूत्कृष्टा (अहम्-उत्तराभ्यः-उत्तरा) अहमध्यात्मविद्या सर्वाभ्य उत्कृष्टाभ्यो विद्याभ्य उत्कृष्टाऽस्मि (अथ) अथ च (या मम सपत्नी-अधरा) या मम सपत्नी कामवासना साऽधराऽस्ति (अधराभ्यः-अधरा) निकृष्टाभ्यो निकृष्टाऽस्ति ॥३॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_16/04_na_hyasyai.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 **नह्य᳙स्यै** ना᳓म **गृभ्णा᳓मि**  
@@ -747,8 +769,11 @@ Ich bin voll Macht, o mächtige, und mächt'ger als die mächtigsten; Ohnmächti
 सप᳓त्नीं **नाशयामसि** ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/04_nahyasyA_nAma.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/04_nahyasyA_nAma.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1047,8 +1072,13 @@ Auch ihren Namen nenn ich nicht; sie freut sich dieses Mannes nicht; Weit in die
 पदार्थान्वयभाषाः -  (अस्याः-नाम न हि गृभ्णामि) अस्याः कामवासनायाः खलु नाम नहि ग्राहयामि ‘अन्तर्गतो णिजर्थः’ अहमुपनिषदध्यात्मविद्या (अस्मिन् जने न रमते) यस्मिन् ह्यहमध्यात्मविद्या रमे, अस्मिन्-अध्यात्मविद्यावति शान्ते जने न कामवासना रमतेऽवतिष्ठते (सपत्नीम्) विरोधिनीं कामवासनां (पराम्-एव परावतम्) परामन्यां दिशं हि तथाऽन्यं दूरदेशं (गमयामसि) प्रेरयामसि प्रक्षिपामि “अस्मदो द्वयोश्च” [अष्टा० १।२।५९] ॥४॥
 </details>
 </details>
+
 </div>
+
+### उत्तराङ्गम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_16/05_ahamasmi_sahamAnA-tha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 अह᳓म् अस्मि **स᳓हमाना**+  
@@ -1057,8 +1087,11 @@ Auch ihren Namen nenn ich nicht; sie freut sich dieses Mannes nicht; Weit in die
 सप᳓त्नीं मे सहावहै ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/05_ahamasmi_sahamAnAtha.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/05_ahamasmi_sahamAnAtha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1356,11 +1389,11 @@ Ich bin die Siegende und du bist die Siegerin. Beide siegesstark geworden wollen
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. I am overpowering; likewise art thou very powerful; we both, becoming  
 full of power, will overpower my rival.
 
-##### Notes
+**Notes**
 The verse xix. 32. 5 is a variation on this. RV. reads *átha* for *átho*  
 in **b**, and the older *bhūtvī́* for *bhūtvā́* in **c**.
 </details>
@@ -1401,8 +1434,11 @@ Ich bin es, die den Sieg gewinnt, und du, o Kraut, bist siegreich auch; Wir beid
 पदार्थान्वयभाषाः -  (अहम्-सहमाना-अस्मि) अहमुपनिषदध्यात्मविद्या कामवासना-मभिभवित्री खल्वस्मि (अथ त्वं सासहिः-असि) अथ च हे सोम ! त्वमत्यन्तमभिभविताऽसि (उभे सहस्वती भूत्वी) उभे सहस्वत्यौ बलवत्यौ भूत्वा (मे सपत्नीं सहावहै) मम विरोधिनीं कामवासनामभिभवावहै ॥५॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_16/06_upa_te-dhAm.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 +++(हे भर्तः।)+++ उ᳓प ते **ऽधाँ** स᳓हमानाम् +++(बाहुं)+++  
@@ -1411,8 +1447,11 @@ Ich bin es, die den Sieg gewinnt, und du, o Kraut, bist siegreich auch; Wir beid
 गौ᳓र् इव **धावतु**, पथा᳓ वा᳓रि+++(री)+++व **धावतु** ॥ (16)
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/06_upa_te_adhAM.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/06_upa_te_adhAM.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1691,7 +1730,6 @@ _________
 
 उत्तरया शय्याकाले बाहुभ्यां भर्तारं परिगृहीयात् - उपतेधामिति ॥ भर्तारं प्रतीदमुच्यते । इमां सहमानां ते तव उपाधां अधोधां तामेव त्वा अभ्यधां तवोपर्यधां सहीयसा अतिशयेनाभि भवित्रा मनसा युक्ता । एवंच तथा परिग्रहः कर्तव्यः यथैको हस्तो भर्तुरधो निहितो भवति अपरश्चोपरि । एवं कृते सति मामनु मां प्रति ते मनः प्रधावतु वत्सं गौरिव यथाचिरप्रसूता गौः वत्सं प्रति धावति, तथा पथा वारिव यथा च निम्नेन पथा वारि धावति तद्वत् ॥
 
-
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डमन्त्रव्याख्याने षोडशः खण्डः
 </details>
 
@@ -1757,4 +1795,5 @@ Dir leg' die kräftige ich an, bekränz' dich mit dem stärkeren, Zu mir hin eil
 पदार्थान्वयभाषाः -  (ते) हे-अध्यात्मप्रिय जन ! तुभ्यं (सहमानाम्-उप-अधाम्) कामवासनाया-अभिभवित्रीं सोमौषधिमुपदधामि सहाय्यरूपेण समर्पयामि पानार्थं (त्वा) त्वां (सहीयसा-अभि अधाम्) बलवता सोमेन-अभिधारयामि-उपनिषदि खल्वध्यात्मविद्यायां स्वस्यां धारयामि (ते मनः) तव मनः (माम्-अनु प्र धावतु) मामनुसरन् प्रगच्छतु (गौः-इव वत्सम्) यथा गौर्वत्समनुप्रगच्छति (वाः-पथा धावतु) यथा जलं निम्नमार्गेण प्रगच्छति तथा मामुपनिषद-मध्यात्मविद्यां प्रगच्छ ॥६॥
 </details>
 </details>
+
 </div>

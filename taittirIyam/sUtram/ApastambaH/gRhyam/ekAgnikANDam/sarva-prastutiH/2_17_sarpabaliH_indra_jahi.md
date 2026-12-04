@@ -2,7 +2,10 @@
 title = "२.१७ सर्पबलिः (इन्द्र जहि)"
 +++
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/01_indra_jahi.md">
+## समिद्धोमः
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/01_indra_jahi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 इ᳓न्द्र जहि दन्दशू᳓कं  
@@ -11,9 +14,11 @@ title = "२.१७ सर्पबलिः (इन्द्र जहि)"
 स᳓र्वाँस् ता᳓न् इन्द्र जंभय+++(=स्तम्भय)+++ स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/01_indra_jahi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/01_indra_jahi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -45,9 +50,11 @@ title = "२.१७ सर्पबलिः (इन्द्र जहि)"
 समिद्धोमः - इन्द्रेति ॥ हे इन्द्र । जहि अस्माकं बाधकं दन्दशूकं सर्पं पक्षिणं पक्षाकाराभ्यां पार्श्वाभ्यां युक्तं यस्सरीसृपः सर्पणस्वभावः दंक्ष्णन्तं दंशने प्रवर्तिष्यमाणं दशन्तं प्रवर्तमानं च सर्वांस्तान् एवंविधान् हे इन्द्र । जम्भय स्तम्भय । आख्यातभेदादामन्त्राणभेदः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/02_apsujAta_sarevRddha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/02_apsujAta_sarevRddha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 अप्सु᳓ जात स᳓रे वृद्ध  
@@ -56,9 +63,11 @@ title = "२.१७ सर्पबलिः (इन्द्र जहि)"
 स᳓ नो मा᳓ हिँसीः स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/02_apsujAta_sarevRddha.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/02_apsujAta_sarevRddha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -90,9 +99,11 @@ title = "२.१७ सर्पबलिः (इन्द्र जहि)"
 अप्स्विति ॥ **अप्सु जात** । वैद्युतरूपेण **सरे** सरसि समुद्रे **वृद्ध** बाडव-स्वरूपेण देवानां **हस्त्य** । हस्ते भव अपिः पादपूरणः एवम्भूत । हे **अग्ने** त्वं **इन्द्रप्रेशितः** कर्माणि करोषि । वयं च इन्द्रस्य भक्ताः । स त्वं **नः** अस्मान् **मा हिंसीः** सर्पकृता हिंसा यथा अस्माकं न भवति तथा कुर्वित्यर्थः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/03_trANamasi_paritrANamasi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/03_trANamasi_paritrANamasi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 त्रा᳓णम् असि।  
@@ -101,9 +112,11 @@ title = "२.१७ सर्पबलिः (इन्द्र जहि)"
 अ᳓न्नेन मनुष्याँ᳙स् त्रायसे, तृ᳓णैः पशू᳓न्, ग᳓र्तेन सर्पा᳓न्, यज्ञे᳓न देवा᳓न्त्, स्वध᳓या पितॄ᳓न्त् स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/03_trANamasi_paritrANamasi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/03_trANamasi_paritrANamasi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -138,9 +151,13 @@ title = "२.१७ सर्पबलिः (इन्द्र जहि)"
 त्राणमसीति ॥ न केवलं त्राणं, परित्राणमसि सर्वतस्त्राणमसि परिधिरसि परित्राणाय यस्सर्वतो निधीयते स परिधिः सोऽप्यसि अन्नेन मनुष्यान् त्रायसे बहिस्तावदग्निरन्नं पचति, भुक्तं च जरयति वैश्वानररूपेण । नृणैः पशून् त्रायसे तृणान्यग्निर्जनयति वृष्टेरग्न्यायत्तत्वात् अग्नौ प्रास्ताहुतिः इति दर्शनात् । गर्तेन सर्पान् त्रायसे गर्तो बिलम् । सूर्यांशुसन्तप्ता हि भूमिः बिलानि दर्शयति सूर्यश्चाग्नेर्नातीव भिन्नः, स हि अस्तं गतोऽग्निं प्रविशति । बिलाच्च निर्गतानां सर्पाणां ध्रुवो वधः । अत इदमुच्यते - गर्तेन सर्पास्त्रायस इति । यज्ञेन देवान् त्रायसे हव्यवाहनत्वात् । स्वधया पितॄन् त्रायसे कव्यवाहनत्वात् । तदेवमाग्नेय्येषा ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/04_tatsatyaM_yatte-mAvAsyAyAncha.md">
+## आज्याहुतिः
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/04_tatsatyaM_yatte-mAvAsyAyAncha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 +++(सर्पाधिपते!)+++ त᳓त् सत्यं᳓ य᳓त् ते ऽमावास्या᳙याञ् च पौर्णमास्या᳓ञ् च विषबलिँ᳓+++(←स्वरः शोधितः)+++ ह᳓रन्ति स᳓र्व उदर-सर्पि᳓णः  
@@ -149,9 +166,11 @@ title = "२.१७ सर्पबलिः (इन्द्र जहि)"
 +++(वर्षऋतौ सर्पबाहुल्यम्।)+++
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/04_tatsatyaM_yatte-mAvAsyAyAncha.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/04_tatsatyaM_yatte-mAvAsyAyAncha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -196,17 +215,20 @@ title = "२.१७ सर्पबलिः (इन्द्र जहि)"
 आज्याहुतिमन्त्राः - तत्सत्यमिति ॥ सर्पाणामधिपतिस्तूयते । यत्तेऽमावास्यायां च पौर्णमास्यां च विषबलिं हरन्ति विषभयनिवृत्त्यर्थं बलिं हरन्ति मनुष्याः । सर्वे च उदरसर्पिणः सर्पाः तत् बलिं ते त्वत्तः प्रेरते प्राप्नुवन्ति । प्राप्य च त्वयि संविशन्ति त्वामाश्रित्य वर्तन्त इति यत्तत्सत्यमित्यर्थः । ततश्च **त्वयि नस्सतः** त्वदाश्रयानस्मान् त्वयि सद्भ्यः त्वदाश्रयेभ्यः सर्पेभ्यः रक्षार्थं परिदेहि यथा ते न हिंस्युः वर्षाभ्यश्च परिदेहि वर्षर्तौ सर्पा बहुलीभवन्तीति तस्मै व परिदानम् । ऋतुना वा संवत्सरो लक्ष्यते । वर्षाभ्यः वर्षार्थं, यथा नः अस्मान् संवत्सरे न हिंस्युः तथा सर्वेभ्यः परिदेहि ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled="" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/vishvAsa-prastutiH/13/06_namo-stu_sarpebhyo.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/vishvAsa-prastutiH/13/06_namo-stu_sarpebhyo.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 न᳓मोऽस्तु सर्पे᳓भ्यो ये᳓ के᳓ च पृथिवी᳓म᳓नु। ये᳓ऽ अन्त᳓रिक्षे ये᳓ दिवि᳓ ते᳓भ्यः सर्पे᳓भ्यो न᳓मः ॥६ ॥
-
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/13/06_namo-stu_sarpebhyo.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/13/06_namo-stu_sarpebhyo.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Griffith</summary>
 
@@ -453,9 +475,11 @@ To those serpents homage.
 भावार्थभाषाः -  हे माणसांनो ! जितके दृश्य व अदृश्य गोल आकाश मार्गात आपापल्या कक्षेत नियमाने फिरत असतात त्या सर्व गोलांतील प्राण्यांसाठी ईश्वराने अन्न निर्माण केलेले आहे व त्यावर सर्वांचे जीवन अवलंबून आहे. हे तुम्ही जाणा.
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/06_ye-do_rochane.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 ये᳙ ऽदो᳓, रोचने᳓ दिवो᳓,  
@@ -464,9 +488,11 @@ To those serpents homage.
 ते᳓भ्यः सर्पे᳓भ्यो न᳓मः ॥
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/13/08_ye_vAmI.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/13/08_ye_vAmI.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Griffith</summary>
 
@@ -538,6 +564,7 @@ To those serpents honour.
 
 - ये᳓
 - वा (अनुदात्तम्, पा॰ ८.१.१८)
+- अमी᳓
 - रोचने᳓
 - दिवः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - ये᳓
@@ -545,6 +572,7 @@ To those serpents honour.
 - सू᳓र्य्यस्य
 - रश्मि᳓षु
 - ये᳓षाम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- अप्सु᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - स᳓दः
 - कृत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - ते᳓भ्यः
@@ -712,9 +740,11 @@ To those serpents honour.
 भावार्थभाषाः -  जलात किंवा आकाशात राहणारे जे दुष्ट प्राणी किंवा सर्प असतात त्यांना माणसांनी शस्त्रांनी नष्ट करावे.
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/07_yA_iShavo.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/07_yA_iShavo.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 या᳓ इ᳓षवो यातुधा᳓नानां  
@@ -723,9 +753,11 @@ To those serpents honour.
 ते᳓भ्यः सर्पे᳓भ्यो न᳓मः ॥
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/13/07_yA-iShavo_yAtudhAnAnAm.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/13/07_yA-iShavo_yAtudhAnAnAm.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Griffith</summary>
 
@@ -781,6 +813,7 @@ To those serpents honour.
 
 - याः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
 - इ᳓षवः
+- यातु-धा᳓नानाम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 - ये᳓
 - वा (अनुदात्तम्, पा॰ ८.१.१८)
 - व᳓नस्प᳓तीन्
@@ -913,9 +946,15 @@ To those serpents honour.
 भावार्थभाषाः -  माणसांनी मार्गात व वनात गुप्त व एकांतस्थळी झोपणाऱ्या (लपणाऱ्या) चोर व दुष्ट प्राण्यांना, तसेच डाकू व सर्पांना शस्त्रांनी किंवा औषधांनी मारावे.
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/08_namo_astu.md">
+## बलिनिर्वापः
+
+### बलिहरण-सङ्कल्पः
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/08_namo_astu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 न᳓मो **अस्तु** सर्पे᳓भ्यो  
@@ -924,9 +963,11 @@ To those serpents honour.
 +++(मार्गशीर्ष्यां तु)+++ ते᳓भ्य इमं᳓ बलि᳓म् अहार्षम् ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/08_namo_astu.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/08_namo_astu.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -964,26 +1005,34 @@ To those serpents honour.
 बलिहरणमन्त्रः - नमो अस्त्विति ॥ ये पार्थिवाः पृथिव्यां भवाः ये आन्तरिक्ष्याः अन्तरिक्षे भवाः । भवे छन्दसि इति यत् छान्दसत्वादादिवृद्धिः । ये दिव्याः दिवि भवाः ये दिश्याः दिक्षु च भवाः तेभ्यः सर्पेभ्यः नमो अस्तु इमं बलिं हरिष्यामि एवं आमार्गशीर्ष्याः । मार्गशीर्ष्यां तु तेभ्य इमं बलिं अहार्षमिति हृतवानस्मि ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/09_taxaka_vaishAleya.md">
+### उपस्थानमन्त्राः
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/09_taxaka_vaishAleya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 त᳓क्षक, वै᳓शालेय - धृतराष्ट्रैरावत᳓स् ते जीवा᳓स्,  
 त्व᳓यि नस् सत᳓स्, त्व᳓यि सद्भ्यो᳓ +++(सर्पेभ्यो)+++, वर्षा᳓भ्यो नः प᳓रिदेहि ।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/10_dhRtarAShTra_airAvata.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/10_dhRtarAShTra_airAvata.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 धृ᳓तराष्ट्रैरावत+++(→~~धृत᳓राष्ट्रैरावत~~)+++ त᳓क्षकस् ते+++(←~~ते᳓~~)+++ वैशालेयो᳓ जीवा᳓स् …।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/09_taxaka_vaishAleya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/09_taxaka_vaishAleya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1014,9 +1063,11 @@ To those serpents honour.
 उपस्थानमन्त्राः - तक्षकेति ॥ हे **तक्षक** । तस्यैव विशेषणं **वैशालेय** विशालाया अपत्य, **धृतराष्ट्रश्चासावैरावतश्** चेति धृतराष्ट्रैरावतः एवंनामा सर्पः **ते** तव **जीवाः** प्राणाः, प्राणानां बहुत्वाद् बहुवचनम् । ऐरावताख्यस्सर्पः ते प्राणाः । **त्वयि नस्सत** इति गतम् । **त्वयि सद्भ्यः** जीवेभ्यः इति विशेषः । अन्योन्यस्मै परिदानमुभाभ्यां मन्त्राभ्याम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/10_dhRtarAShTra_airAvata.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/10_dhRtarAShTra_airAvata.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1047,27 +1098,33 @@ To those serpents honour.
 एवं हे धृतराष्ट्रैरावत तक्षक वैशालेयस्ते जीवाः इत्यादि ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/11_ahiMsAtibala.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/11_ahiMsAtibala.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
 अ᳓हिँसातिबल᳓स् ते जीवा᳓स् [त्व᳓यि नस् सत᳓स्, त्व᳓यि सद्भ्यो᳓ +++(सर्पेभ्यो)+++, वर्षा᳓भ्यो नः प᳓रिदेहि । ]  
 +++(व्यस्तप्रयोगे सम्बोधन इह स्वरव्यत्ययः।)+++
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/12_atibalAhiMsa.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/12_atibalAhiMsa.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १२ …{Loading}…</h2></summary>
 
 अ᳓तिबला᳓हिँसस् ते जीवा᳓स्  [त्व᳓यि नस् सत᳓स्, त्व᳓यि सद्भ्यो᳓ +++(सर्पेभ्यो)+++, वर्षा᳓भ्यो नः प᳓रिदेहि । ]  
 +++(व्यस्तप्रयोगे सम्बोधन इह स्वरव्यत्ययः।)+++
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/11_ahiMsAtibala.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/11_ahiMsAtibala.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1097,9 +1154,11 @@ To those serpents honour.
 अहिंसेति ॥ अहिंसोनाम सर्पः । तथा अतिबलः । हे अहिंस अतिबल जीवा इत्यादि । अत्राप्यन्योन्यस्मै परिदानम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/12_atibalAhiMsa.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/12_atibalAhiMsa.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1129,9 +1188,11 @@ To those serpents honour.
 हे अतिबल अहिंसस्ते जीवा इत्यादि च ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १३" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/13_ye_dandashUkAH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/13_ye_dandashUkAH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १३ …{Loading}…</h2></summary>
 
 ये᳓ दन्दशू᳓काः पा᳓र्थिवास्-  
@@ -1142,9 +1203,11 @@ To those serpents honour.
 न्ये᳓द् यूय᳓म् अस्मा᳓न् हि᳓नसात ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/13_ye_dandashUkAH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/13_ye_dandashUkAH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1185,25 +1248,28 @@ To those serpents honour.
 यइति ॥ **ये दन्दशूकाः** सर्पाः **पार्थिवाः** तान् त्वम् । सर्पराजं प्रति वचनम् । इतः अस्मात् गृहात् परोगव्यूति गव्यूतिः क्रोशयुगं ततः परस्तात् निवेशय । सर्वानेव सर्पान् प्रत्याह सन्तीति । वै प्रसिद्धौ । नः अस्माकं गृहे शफिनः शफवन्तो गवादयः सन्ति ये युष्मान् मृद्गीयुः । सन्ति च दण्डिनः दण्डहस्ताः पुरुषः ये युष्मान् प्रहरेयुः । ते शफिनो दण्डहस्ताश्च वः युष्मान् नेत् नैव हिनसात् हिंस्युः । न्येत् नैव । छान्दसो यकारः यूयमस्मान् हिनसात न हिंस्यात । यदि यूयमस्मान् न हिंस्यात तेऽपि युष्मान् न हिंस्युरित्यर्थः । उपसंवादे पञ्चमो लकारः । उपसंवादः परि भाषणं कर्तव्ये पणबन्धः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १४" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/14_samIchI_nAmAsi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/14_samIchI_nAmAsi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १४ …{Loading}…</h2></summary>
 
 समी᳓ची ना᳓मासि प्रा᳓ची दि᳓क्।  
 त᳓स्यास् ते ऽग्नि᳓र् अ᳓धिपतिर्, असितो᳓ रक्षिता᳓।  
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/yash_chAdhipatiH.md">
-<details open><summary><h5>य᳓श् चा᳓धिपतिर् ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/yash_chAdhipatiH.md">
 
 य᳓श् चा᳓धिपतिर्, य᳓श् च गोप्ता᳓ - ता᳓भ्यां न᳓मस्, तौ᳓ नो मृडयताम्।  
 ते᳓ यं᳓ द्विष्मो᳓, य᳓श् च नो द्वे᳓ष्टि - तं᳓ वां जं᳓भे दधामि ।
-</details>
+
 </div>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/14_samIchI_nAmAsi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/14_samIchI_nAmAsi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -1233,10 +1299,12 @@ Thou art the eastern quarter, the favourable by name; of thee as such Agni is th
 - त᳓स्याः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- अ᳓धि-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - असितः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - रक्षिता᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - यः᳓
 - च (अनुदात्तम्, पा॰ ८.१.१८)
+- अ᳓धि-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - यः᳓
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - गोप्ता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
@@ -1263,95 +1331,101 @@ Thou art the eastern quarter, the favourable by name; of thee as such Agni is th
 समीची नाम त्वमसि सम्यग्गमना प्राची दिक् । तस्यास्तेऽग्रिरधिपतिः असितो नाम कृष्णः सर्पो रक्षिता । तस्यास्तव योधिपतिः अग्निः यश्च गोप्ता ताभ्यां अधिपतिरक्षितृभ्यां नमः । तौ नः अस्माकं मृडयतां सुखयताम् । ते वयं यं द्विष्मः यश्च नः अस्मान् द्वेष्टि तं वां जम्भे युवयोरास्ये दधामि भक्षयितुम् । 
 </details>
 
-
 <details><summary>हरदत्तः</summary>
 
 समीची नामेति । समीची नामासि प्राची दिक् या प्राची दिक् सा त्वं समीचीनामासीत्यर्थः । तस्यास्तेऽग्निरधिपतिः अश्रितो नाम सर्पः ते रक्षिता यश्चाधिपतिः अग्निः यश्च गोप्ता असितः ताभ्यां नमः तौ नः अस्मान् मृडयतां सुखयताम् । एतावानंशः परेशकृतः प्रथमपुरुषयोगात् । शेषः प्रत्यक्षकृतः वामिति युष्मच्छब्दयोगात् । ते वयं यं द्विष्मः यश्च नः अस्मान् द्वेष्टि तं पुरुषं वां युवयोः जम्भे । बहुषु एकवचनम् । जम्भेषु दन्तेषु दधामि । वचनव्यत्ययः । दध्मः स्थापयामः भक्षणार्थम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १५" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/15_ojasvinI_nAmAsi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/15_ojasvinI_nAmAsi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १५ …{Loading}…</h2></summary>
 
 ओजस्वि᳓नी ना᳓मासि दक्षिणा᳓ दि᳓क्।  
 त᳓स्यास् त इ᳓न्द्रो᳓ऽधिपतिः, पृ᳓दाकू रक्षिता᳓  
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/yash_chAdhipatiH.md">
-<details open><summary><h5>य᳓श् चा᳓धिपतिर् ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/yash_chAdhipatiH.md">
 
 य᳓श् चा᳓धिपतिर्, य᳓श् च गोप्ता᳓ - ता᳓भ्यां न᳓मस्, तौ᳓ नो मृडयताम्।  
 ते᳓ यं᳓ द्विष्मो᳓, य᳓श् च नो द्वे᳓ष्टि - तं᳓ वां जं᳓भे दधामि ।
-</details>
+
 </div>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १६" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/16_prAchI_nAmAsi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/16_prAchI_nAmAsi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १६ …{Loading}…</h2></summary>
 
 प्रा᳓ची ना᳓मासि प्रती᳓ची दि᳓क्।  
 त᳓स्यास् ते सो᳓मो᳓ऽधिपतिः स्वजो᳓ रक्षिता᳓  
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/yash_chAdhipatiH.md">
-<details open><summary><h5>य᳓श् चा᳓धिपतिर् ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/yash_chAdhipatiH.md">
 
 य᳓श् चा᳓धिपतिर्, य᳓श् च गोप्ता᳓ - ता᳓भ्यां न᳓मस्, तौ᳓ नो मृडयताम्।  
 ते᳓ यं᳓ द्विष्मो᳓, य᳓श् च नो द्वे᳓ष्टि - तं᳓ वां जं᳓भे दधामि ।
-</details>
+
 </div>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १७" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/17_avasthAvA_nAmAsi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/17_avasthAvA_nAmAsi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १७ …{Loading}…</h2></summary>
 
 अवस्था᳓वा ना᳓मास्य् उ᳓दीची दि᳓क्।  
 त᳓स्यास् ते व᳓रुणो᳓ऽधिपतिस् तिर᳓श्चराजी+++(→अथर्ववेदे तिरश्च᳓)+++ रक्षिता᳓  
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/yash_chAdhipatiH.md">
-<details open><summary><h5>य᳓श् चा᳓धिपतिर् ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/yash_chAdhipatiH.md">
 
 य᳓श् चा᳓धिपतिर्, य᳓श् च गोप्ता᳓ - ता᳓भ्यां न᳓मस्, तौ᳓ नो मृडयताम्।  
 ते᳓ यं᳓ द्विष्मो᳓, य᳓श् च नो द्वे᳓ष्टि - तं᳓ वां जं᳓भे दधामि ।
-</details>
+
 </div>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १८" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/18_adhipatnI_nAmAsi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/18_adhipatnI_nAmAsi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १८ …{Loading}…</h2></summary>
 
 अ᳓धिपत्नी ना᳓मासि बृहती᳓ दि᳓क्।  
 त᳓स्यास् ते बृ᳓हस्प᳓तिर् अ᳓धिपतिः श्वित्रो᳓ रक्षिता᳓  
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/yash_chAdhipatiH.md">
-<details open><summary><h5>य᳓श् चा᳓धिपतिर् ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/yash_chAdhipatiH.md">
 
 य᳓श् चा᳓धिपतिर्, य᳓श् च गोप्ता᳓ - ता᳓भ्यां न᳓मस्, तौ᳓ नो मृडयताम्।  
 ते᳓ यं᳓ द्विष्मो᳓, य᳓श् च नो द्वे᳓ष्टि - तं᳓ वां जं᳓भे दधामि ।
-</details>
+
 </div>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १९" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/19_vashinI_nAmAsi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/19_vashinI_nAmAsi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १९ …{Loading}…</h2></summary>
 
 वशि᳓नी ना᳓मासीयं᳓ दि᳓क्।  
 त᳓स्यास् ते यमो᳓ ऽधिपतिः कल्मा᳓ष-ग्रीवो रक्षिता᳓  
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/yash_chAdhipatiH.md">
-<details open><summary><h5>य᳓श् चा᳓धिपतिर् ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/yash_chAdhipatiH.md">
 
 य᳓श् चा᳓धिपतिर्, य᳓श् च गोप्ता᳓ - ता᳓भ्यां न᳓मस्, तौ᳓ नो मृडयताम्।  
 ते᳓ यं᳓ द्विष्मो᳓, य᳓श् च नो द्वे᳓ष्टि - तं᳓ वां जं᳓भे दधामि ।
-</details>
+
 </div>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/15_ojasvinI_nAmAsi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/15_ojasvinI_nAmAsi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -1380,6 +1454,7 @@ Thou art the southern quarter, the mighty by name; of thee as such Indra is the 
 - त᳓स्याः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- अ᳓धि-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - पृ᳓दाकुः
 </details>
 
@@ -1393,9 +1468,11 @@ Thou art the southern quarter, the mighty by name; of thee as such Indra is the 
 ओजस्विनीत्यादि ॥ सर्वत्राधिपतयः प्रसिद्धाः रक्षितारः सर्पाः रक्षिता इत्यादेश्च सर्वेष्वनुषङ्गः । ओजस्विनी पृदाक् रक्षिता । असिता दयो रूढिशब्दाः । यथाकथंचिद्वा योज्याः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/16_prAchI_nAmAsi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/16_prAchI_nAmAsi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -1424,6 +1501,8 @@ Thou art the western quarter, the forward by name; of thee as such [1] Soma is t
 - त᳓स्याः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - सो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- अ᳓धि-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
+- स्व-जः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1436,9 +1515,11 @@ Thou art the western quarter, the forward by name; of thee as such [1] Soma is t
 प्राची - स्वजो रक्षिता ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/17_avasthAvA_nAmAsi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/17_avasthAvA_nAmAsi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -1459,6 +1540,7 @@ Thou art the northern quarter, the stable by name; of thee as such Varuna is ove
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अव-स्था᳓वा (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - ना᳓म (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - उ᳓दीची
@@ -1466,6 +1548,7 @@ Thou art the northern quarter, the stable by name; of thee as such Varuna is ove
 - त᳓स्याः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - व᳓रुणः (उनर्वन्नन्तानाम् फि॰ २.९)
+- अ᳓धि-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - तिर᳓श्च-राजिः
 </details>
 
@@ -1479,9 +1562,11 @@ Thou art the northern quarter, the stable by name; of thee as such Varuna is ove
 अवस्थावा - तिरश्चराजी रक्षिता । अवस्थावेत्यत्र ङीब्रेफौ छान्दसत्वान्न कृतौ ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/18_adhipatnI_nAmAsi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/18_adhipatnI_nAmAsi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -1510,6 +1595,7 @@ Thou art the great quarter, the lady paramount by name; of thee as such Brhaspat
 - त᳓स्याः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - बृ᳓हस्प᳓तिः
+- अ᳓धि-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - श्वित्रः᳓
 </details>
 
@@ -1523,9 +1609,11 @@ Thou art the great quarter, the lady paramount by name; of thee as such Brhaspat
 अधिपत्नी - श्वित्रो रक्षिता । बृहती दिक् ऊर्ध्वा दिक् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/19_vashinI_nAmAsi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/19_vashinI_nAmAsi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -1554,10 +1642,12 @@ Thou art this quarter, the powerful by name; of thee as such Yama is the overlor
 - त᳓स्याः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - यमः᳓
+- अ᳓धि-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - कल्मा᳓ष-ग्रीवः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - रक्षिता᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - यः᳓
 - च (अनुदात्तम्, पा॰ ८.१.१८)
+- अ᳓धि-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - यः᳓
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - गोप्ता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
@@ -1589,385 +1679,147 @@ Thou art this quarter, the powerful by name; of thee as such Yama is the overlor
 वशिनी - कल्माषग्रीवो रक्षिता । इयं दिक् अधो दिक् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २०" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/20_hetayo_nAmastha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/20_hetayo_nAmastha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २० …{Loading}…</h2></summary>
 
 हेत᳓यो ना᳓म स्थ, ते᳓षां वः पुरो᳓ गृहा᳓, अग्नि᳓र् व इ᳓षवः, सलिलो᳓ वात-नाम᳓म्।  
 +++(वाताशिनो हि सर्पाः। तस्य वातस्य नमयिता = उपस्थापयिता। नपुंसकलिङ्गं सामान्यविवक्षायाः।)+++  
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/tebhyo_vo_namaH.md">
-<details open><summary><h5>Tebhyo vo nama H ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/tebhyo_vo_namaH.md">
 
 ते᳓भ्यो वो न᳓मस्, ते᳓ नो मृडयत।
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/te_yaM_dviShmaH.md">
-<details open><summary><h5>ते᳓ यं᳓ द्वि᳓ष्मः᳓ ...{Loading}...</h5></summary>
+<div class="js_include" detailspattern="^विश्वास-प्रस्तुतिः.*" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/te_yaM_dviShmaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते᳓ य᳓न् **द्विष्मो᳓**  
 य᳓श्च नो **द्वे᳓ष्टि**  
 तव्ँ᳓ वो **ज᳓म्भे दधामि** ॥
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-him whom we hate and him who hateth us, I place him within your jaws.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ते यन्द्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ तव्ँवो॒ जम्भे॑ दधामि
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ते । यम् । द्वि॒ष्मः । यः । च॒ । नः॒ । द्वेष्टि॑ । तम् । वः॒ । जम्भे॑ । द॒धा॒मि॒ ॥
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः</summary>
-
-- ते᳓
-- य᳓म्
-- द्विष्मः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ३.१.३)
-- यः᳓
-- च (अनुदात्तम्, पा॰ ८.१.१८)
-- नः (अनुदात्तम्, पा॰ ८.१.२१)
-- द्वे᳓ष्टि (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
-- त᳓म्
-- वः (अनुदात्तम्, पा॰ ८.१.२१)
-- ज᳓म्भे (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
-- दधामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-ते च वयं नगस्कृतरुद्राः सन्तो यं वैरिणं तूष्णीमवस्थितमपि द्विष्मः, यश्च वैरी नोऽस्मांस्तुष्णीमवस्थितानपि द्वेष्टि तमुभयविधं वैरिणं हे रुद्रा वो युष्माकं जम्मे विदारितास्ये दधामि स्थापयामि।
-</details>
-</details>
-</details>
+</div>
 </div>
 </details>
-</div>
-</details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २१" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/21_nilimpA_nAma.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/21_nilimpA_nAma.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २१ …{Loading}…</h2></summary>
 
 निलिम्पा᳓ ना᳓म स्थ, ते᳓षां वो दक्षिणा᳓ गृहा᳓, पित᳓रो व इ᳓षवः, स᳓गरो वात-नाम᳓म्।  
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/tebhyo_vo_namaH.md">
-<details open><summary><h5>Tebhyo vo nama H ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/tebhyo_vo_namaH.md">
 
 ते᳓भ्यो वो न᳓मस्, ते᳓ नो मृडयत।
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/te_yaM_dviShmaH.md">
-<details open><summary><h5>ते᳓ यं᳓ द्वि᳓ष्मः᳓ ...{Loading}...</h5></summary>
+<div class="js_include" detailspattern="^विश्वास-प्रस्तुतिः.*" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/te_yaM_dviShmaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते᳓ य᳓न् **द्विष्मो᳓**  
 य᳓श्च नो **द्वे᳓ष्टि**  
 तव्ँ᳓ वो **ज᳓म्भे दधामि** ॥
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-him whom we hate and him who hateth us, I place him within your jaws.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ते यन्द्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ तव्ँवो॒ जम्भे॑ दधामि
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ते । यम् । द्वि॒ष्मः । यः । च॒ । नः॒ । द्वेष्टि॑ । तम् । वः॒ । जम्भे॑ । द॒धा॒मि॒ ॥
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः</summary>
-
-- ते᳓
-- य᳓म्
-- द्विष्मः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ३.१.३)
-- यः᳓
-- च (अनुदात्तम्, पा॰ ८.१.१८)
-- नः (अनुदात्तम्, पा॰ ८.१.२१)
-- द्वे᳓ष्टि (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
-- त᳓म्
-- वः (अनुदात्तम्, पा॰ ८.१.२१)
-- ज᳓म्भे (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
-- दधामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-ते च वयं नगस्कृतरुद्राः सन्तो यं वैरिणं तूष्णीमवस्थितमपि द्विष्मः, यश्च वैरी नोऽस्मांस्तुष्णीमवस्थितानपि द्वेष्टि तमुभयविधं वैरिणं हे रुद्रा वो युष्माकं जम्मे विदारितास्ये दधामि स्थापयामि।
-</details>
-</details>
-</details>
+</div>
 </div>
 </details>
-</div>
-</details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/22_vajriNo_nAma.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/22_vajriNo_nAma.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २२ …{Loading}…</h2></summary>
 
 वज्रि᳓णो ना᳓म स्थ, ते᳓षां वः पश्चा᳓द् गृहा᳓, स्व᳓प्नो व इ᳓षवो, ग᳓ह्वरो वात-नाम᳓म्।  
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/tebhyo_vo_namaH.md">
-<details open><summary><h5>Tebhyo vo nama H ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/tebhyo_vo_namaH.md">
 
 ते᳓भ्यो वो न᳓मस्, ते᳓ नो मृडयत।
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/te_yaM_dviShmaH.md">
-<details open><summary><h5>ते᳓ यं᳓ द्वि᳓ष्मः᳓ ...{Loading}...</h5></summary>
+<div class="js_include" detailspattern="^विश्वास-प्रस्तुतिः.*" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/te_yaM_dviShmaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते᳓ य᳓न् **द्विष्मो᳓**  
 य᳓श्च नो **द्वे᳓ष्टि**  
 तव्ँ᳓ वो **ज᳓म्भे दधामि** ॥
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-him whom we hate and him who hateth us, I place him within your jaws.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ते यन्द्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ तव्ँवो॒ जम्भे॑ दधामि
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ते । यम् । द्वि॒ष्मः । यः । च॒ । नः॒ । द्वेष्टि॑ । तम् । वः॒ । जम्भे॑ । द॒धा॒मि॒ ॥
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः</summary>
-
-- ते᳓
-- य᳓म्
-- द्विष्मः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ३.१.३)
-- यः᳓
-- च (अनुदात्तम्, पा॰ ८.१.१८)
-- नः (अनुदात्तम्, पा॰ ८.१.२१)
-- द्वे᳓ष्टि (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
-- त᳓म्
-- वः (अनुदात्तम्, पा॰ ८.१.२१)
-- ज᳓म्भे (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
-- दधामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-ते च वयं नगस्कृतरुद्राः सन्तो यं वैरिणं तूष्णीमवस्थितमपि द्विष्मः, यश्च वैरी नोऽस्मांस्तुष्णीमवस्थितानपि द्वेष्टि तमुभयविधं वैरिणं हे रुद्रा वो युष्माकं जम्मे विदारितास्ये दधामि स्थापयामि।
-</details>
-</details>
-</details>
+</div>
 </div>
 </details>
-</div>
-</details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २३" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/23_avasthAvAno_nAma.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/23_avasthAvAno_nAma.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २३ …{Loading}…</h2></summary>
 
 अवस्था᳓वानो ना᳓म स्थ, ते᳓षां व उत्तरा᳓द् गृहा᳓, आ᳓पो व इ᳓षवः, समुद्रो᳓ वातनाम᳓म्।  
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/tebhyo_vo_namaH.md">
-<details open><summary><h5>Tebhyo vo nama H ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/tebhyo_vo_namaH.md">
 
 ते᳓भ्यो वो न᳓मस्, ते᳓ नो मृडयत।
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/te_yaM_dviShmaH.md">
-<details open><summary><h5>ते᳓ यं᳓ द्वि᳓ष्मः᳓ ...{Loading}...</h5></summary>
+<div class="js_include" detailspattern="^विश्वास-प्रस्तुतिः.*" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/te_yaM_dviShmaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते᳓ य᳓न् **द्विष्मो᳓**  
 य᳓श्च नो **द्वे᳓ष्टि**  
 तव्ँ᳓ वो **ज᳓म्भे दधामि** ॥
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-him whom we hate and him who hateth us, I place him within your jaws.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ते यन्द्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ तव्ँवो॒ जम्भे॑ दधामि
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ते । यम् । द्वि॒ष्मः । यः । च॒ । नः॒ । द्वेष्टि॑ । तम् । वः॒ । जम्भे॑ । द॒धा॒मि॒ ॥
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः</summary>
-
-- ते᳓
-- य᳓म्
-- द्विष्मः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ३.१.३)
-- यः᳓
-- च (अनुदात्तम्, पा॰ ८.१.१८)
-- नः (अनुदात्तम्, पा॰ ८.१.२१)
-- द्वे᳓ष्टि (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
-- त᳓म्
-- वः (अनुदात्तम्, पा॰ ८.१.२१)
-- ज᳓म्भे (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
-- दधामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-ते च वयं नगस्कृतरुद्राः सन्तो यं वैरिणं तूष्णीमवस्थितमपि द्विष्मः, यश्च वैरी नोऽस्मांस्तुष्णीमवस्थितानपि द्वेष्टि तमुभयविधं वैरिणं हे रुद्रा वो युष्माकं जम्मे विदारितास्ये दधामि स्थापयामि।
-</details>
-</details>
-</details>
+</div>
 </div>
 </details>
-</div>
-</details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २४" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/24_adhipatayo_nAma.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/24_adhipatayo_nAma.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २४ …{Loading}…</h2></summary>
 
 अ᳓धिपतयो ना᳓म स्थ, ते᳓षां व उप᳓रि गृहा᳓, वर्षं᳓ व इ᳓षवो᳓, ऽवस्वान् वात-नाम᳓म्।  
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/tebhyo_vo_namaH.md">
-<details open><summary><h5>Tebhyo vo nama H ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/tebhyo_vo_namaH.md">
 
 ते᳓भ्यो वो न᳓मस्, ते᳓ नो मृडयत।
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/te_yaM_dviShmaH.md">
-<details open><summary><h5>ते᳓ यं᳓ द्वि᳓ष्मः᳓ ...{Loading}...</h5></summary>
+<div class="js_include" detailspattern="^विश्वास-प्रस्तुतिः.*" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/te_yaM_dviShmaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते᳓ य᳓न् **द्विष्मो᳓**  
 य᳓श्च नो **द्वे᳓ष्टि**  
 तव्ँ᳓ वो **ज᳓म्भे दधामि** ॥
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-him whom we hate and him who hateth us, I place him within your jaws.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ते यन्द्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ तव्ँवो॒ जम्भे॑ दधामि
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ते । यम् । द्वि॒ष्मः । यः । च॒ । नः॒ । द्वेष्टि॑ । तम् । वः॒ । जम्भे॑ । द॒धा॒मि॒ ॥
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः</summary>
-
-- ते᳓
-- य᳓म्
-- द्विष्मः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ३.१.३)
-- यः᳓
-- च (अनुदात्तम्, पा॰ ८.१.१८)
-- नः (अनुदात्तम्, पा॰ ८.१.२१)
-- द्वे᳓ष्टि (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
-- त᳓म्
-- वः (अनुदात्तम्, पा॰ ८.१.२१)
-- ज᳓म्भे (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
-- दधामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-ते च वयं नगस्कृतरुद्राः सन्तो यं वैरिणं तूष्णीमवस्थितमपि द्विष्मः, यश्च वैरी नोऽस्मांस्तुष्णीमवस्थितानपि द्वेष्टि तमुभयविधं वैरिणं हे रुद्रा वो युष्माकं जम्मे विदारितास्ये दधामि स्थापयामि।
-</details>
-</details>
-</details>
+</div>
 </div>
 </details>
-</div>
-</details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २५" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/25_kravyA_nAma.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/25_kravyA_nAma.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २५ …{Loading}…</h2></summary>
 
 क्रव्या᳓ ना᳓म स्थ पा᳓र्थिवास्, ते᳓षां व इह᳓ गृहा᳓, अ᳓न्नं व इ᳓षवो, निमिषो᳓ वातनाम᳓म्।  
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/tebhyo_vo_namaH.md">
-<details open><summary><h5>Tebhyo vo nama H ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/tebhyo_vo_namaH.md">
 
 ते᳓भ्यो वो न᳓मस्, ते᳓ नो मृडयत।
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/te_yaM_dviShmaH.md">
-<details open><summary><h5>ते᳓ यं᳓ द्वि᳓ष्मः᳓ ...{Loading}...</h5></summary>
+<div class="js_include" detailspattern="^विश्वास-प्रस्तुतिः.*" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/4/5_rudra-homa-mantrAH/11_sahasrANi_sahasrashaH/te_yaM_dviShmaH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते᳓ य᳓न् **द्विष्मो᳓**  
 य᳓श्च नो **द्वे᳓ष्टि**  
 तव्ँ᳓ वो **ज᳓म्भे दधामि** ॥
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-him whom we hate and him who hateth us, I place him within your jaws.
-</details>
-
-<details><summary>मूलम्</summary>
-
-ते यन्द्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ तव्ँवो॒ जम्भे॑ दधामि
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-ते । यम् । द्वि॒ष्मः । यः । च॒ । नः॒ । द्वेष्टि॑ । तम् । वः॒ । जम्भे॑ । द॒धा॒मि॒ ॥
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः</summary>
-
-- ते᳓
-- य᳓म्
-- द्विष्मः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ३.१.३)
-- यः᳓
-- च (अनुदात्तम्, पा॰ ८.१.१८)
-- नः (अनुदात्तम्, पा॰ ८.१.२१)
-- द्वे᳓ष्टि (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
-- त᳓म्
-- वः (अनुदात्तम्, पा॰ ८.१.२१)
-- ज᳓म्भे (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
-- दधामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-</details>
-
-<details><summary>सायण-टीका</summary>
-
-ते च वयं नगस्कृतरुद्राः सन्तो यं वैरिणं तूष्णीमवस्थितमपि द्विष्मः, यश्च वैरी नोऽस्मांस्तुष्णीमवस्थितानपि द्वेष्टि तमुभयविधं वैरिणं हे रुद्रा वो युष्माकं जम्मे विदारितास्ये दधामि स्थापयामि।
-</details>
-</details>
-</details>
+</div>
 </div>
 </details>
-</div>
-</details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/20_hetayo_nAmastha.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/20_hetayo_nAmastha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -2011,9 +1863,11 @@ Ye are missiles by name; your houses are in the east; your arrows are Agni; the 
 हेतयो नाम स्थेति ॥ हेतिप्रभृतयः सर्पाः । गन्धर्वा इत्येके । यूयं हेतयो नाम स्थ तेषां वः पुरः पूर्वस्यां दिशि गृहाः अग्निर्व इषवः सलिलो वातनामम् । सलिलः सगरः गह्वरः समुद्रः अवस्वान् निमिष इति षडप्याकाशवाचिनः । व्युत्पत्तिस्तु यथाकथं चित् । वाताशनास्सर्पाः । तस्य वातस्य नामयिता उपस्थापयिता, वातस्य आकाशप्रभवत्वात् । नपुंसकलिङ्गं तु सामान्योपक्रमात्वात् । तेभ्यो वः हेतिभ्यो नमः । ते यूयं नः मृडयत सुखयत । ते वयं यं द्विष्मः यश्च नः अस्मान् द्वेष्टि तं वो युष्माकं जम्भे दन्तेषु दधामि । वचनव्यत्ययः, दध्मः । एतेनोत्तरे पञ्च मन्त्रा व्याख्यताः । वात नामम् इत्यादेश्च सर्वत्रानुषङ्गः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/21_nilimpA_nAma.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/21_nilimpA_nAma.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -2034,6 +1888,7 @@ Ye are smearers by name [3]; your houses are in the south, your arrows are the f
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- नि-लिम्पाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - ना᳓म (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - ते᳓षाम्
@@ -2056,9 +1911,11 @@ Ye are smearers by name [3]; your houses are in the south, your arrows are the f
 निलिम्पा नाम स्थ - सगरो वातनामम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/22_vajriNo_nAma.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/22_vajriNo_nAma.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -2102,9 +1959,11 @@ Ye are the bearers of the bolt by name; your houses are in the west, your arrows
 वज्रिणो नाम स्थ-गह्वरो वातनामम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/23_avasthAvAno_nAma.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/23_avasthAvAno_nAma.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -2125,10 +1984,12 @@ Ye are the stable by name; your houses are in the north; your arrows are the wat
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अव-स्था᳓वानः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - ना᳓म (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - ते᳓षाम्
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
+- उत्-तरा᳓त् (समासस्य पा॰ ६.१.२२३)
 - गृहाः᳓
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
@@ -2146,9 +2007,11 @@ Ye are the stable by name; your houses are in the north; your arrows are the wat
 अवस्थावानो नाम स्थ - समुद्रो वातानामम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/24_adhipatayo_nAma.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/24_adhipatayo_nAma.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -2169,6 +2032,7 @@ Ye are overlords by name; your houses are above; your arrows are the rain; the h
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓धि-पतयः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - ना᳓म (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - ते᳓षाम्
@@ -2191,9 +2055,11 @@ Ye are overlords by name; your houses are above; your arrows are the rain; the h
 अधिपतयो नाम स्थ - अवस्वान् वातनामम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/25_kravyA_nAma.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/25_kravyA_nAma.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -2228,6 +2094,8 @@ Ye are the raw-flesh eaters by name, of the earth; your houses are bore [4]; you
 - अ᳓न्नम्
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
 - इ᳓षवः
+- नि-मिषः᳓ (समासस्य पा॰ ६.१.२२३)
+- वात-नाम᳓म् (समासस्य पा॰ ६.१.२२३)
 - ते᳓भ्यः
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
 - न᳓मः
@@ -2257,9 +2125,13 @@ Ye are the raw-flesh eaters by name, of the earth; your houses are bore [4]; you
 क्रव्या नामस्थ - निमिषो वातनामम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २६" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/26_apashvetapadA_jahi.md">
+### प्रत्येत्य गृहपरिषेचनमन्त्रौ
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/26_apashvetapadA_jahi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २६ …{Loading}…</h2></summary>
 
 अ᳓प श्वेत +++(सर्पाधिपते)+++ पदा᳓+++(वि३)+++ जहि+++(→हन)+++  
@@ -2268,9 +2140,11 @@ Ye are the raw-flesh eaters by name, of the earth; your houses are bore [4]; you
 तिस्र᳓श्च राज᳓बन्धवीः ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/26_apashvetapadA_jahi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/26_apashvetapadA_jahi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2302,9 +2176,11 @@ Ye are the raw-flesh eaters by name, of the earth; your houses are bore [4]; you
 प्रत्येत्य गृहपरिषेचनमन्त्रौ - अप श्वेतेति ॥ श्वेतो नाम सर्पाणामधिपतिः । हे श्वेत पदा पादेन अपजहि क्षोदय । पूर्वेण च पद अपरेण च । गमनदशायामेतदुच्यते, तत्र हि पूर्वापरौ पादौ भवतः । अपहन्तव्यमाह - सप्त च मानुषीरिमाः सर्पजातीः, ब्राह्मणानां तिस्रः वैश्यानां द्वे, शूद्राणां च द्वे । तिस्रश्च राजबन्धवीः राजसम्बन्धिनी तिस्रः इति दश सर्पाजातयः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २७" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/27_na_vai.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/27_na_vai.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २७ …{Loading}…</h2></summary>
 
 न᳓ वै᳓ श्वेत᳓स्याऽध्याचारे᳓+++(=आधिपत्ये)+++  
@@ -2313,9 +2189,11 @@ Ye are the raw-flesh eaters by name, of the earth; your houses are bore [4]; you
 न᳓मः श्वेता᳓य वैदर्वा᳓य ॥ (17)
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/27_na_vai.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_17/27_na_vai.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2348,4 +2226,5 @@ Ye are the raw-flesh eaters by name, of the earth; your houses are bore [4]; you
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डव्याख्याने द्वितीयप्रश्ने सप्तदशः खण्डः
 </details>
 </details>
+
 </div>

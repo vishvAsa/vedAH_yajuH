@@ -2,7 +2,10 @@
 title = "१.११ विवाहः - समीक्षणादि (अपश्यन्त्वा)"
 +++
 
+## परस्परवीक्षणम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_11/01_apashyantvA_manasA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 **अ᳓पश्यन्** त्वा म᳓नसा **चे᳓कितानं**+++(=जानन्तं)+++  
@@ -11,8 +14,11 @@ title = "१.११ विवाहः - समीक्षणादि (अप�
 **प्र᳓जायस्व** प्रज᳓या पुत्रकाम ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/183/01_apashyaM_tvA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/183/01_apashyaM_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -344,8 +350,11 @@ Ich sah dich, der im Geist du überlegtest, der du aus Tugend stammtest und erwu
 पदार्थान्वयभाषाः -  (त्व) हे ब्रह्मचारिन् ! त्वाम् (तपसः-जातं तपसः-विभूतम्) ब्रह्मचर्यरूपात् तपसः सम्पन्नं तथा ब्रह्मचर्यरूपात् तपसः पुष्टिवैभवप्राप्तम् (मनसा चेकितानम्-अपश्यम्) स्वमनसा स्वाभिप्रायं प्रज्ञापयन्तम् “चेकितानः प्रज्ञापयन्” [ऋ० ४।१४।२ दयानन्दः] पश्यामि (पुत्रकाम) हे पुत्रान् कामयमान ! (इह प्रजाम्-इह रयिं रराणः) अत्र गृहाश्रमे सन्ततिमस्मिन् गृहाश्रमे धनं मह्यं प्रयच्छन् (प्रजया प्रजायस्व) प्रजारूपेणोत्पन्नो भव ॥१॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_11/02_apashyantvA_manasA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 **अ᳓पश्यन्** त्वा म᳓नसा **दी᳓ध्यानाँ**+++(=ध्यायन्तीं)+++  
@@ -354,8 +363,11 @@ Ich sah dich, der im Geist du überlegtest, der du aus Tugend stammtest und erwu
 **प्र᳓जायस्व** प्रज᳓या पुत्र-कामे ।+++(४)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/183/02_apashyaM_tvA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/183/02_apashyaM_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -700,17 +712,24 @@ Ich sah dich, die im Geiste du erwogest, für deinen Leib die Fruchtbarkeit erfl
 पदार्थान्वयभाषाः -  (स्वायां तनू-ऋत्व्ये नाधमानाम्) स्वकीये शरीरे ऋतुकाले गार्हस्थ्यं याचमानाम् (मनसा दीध्यानां त्वाम्-अपश्यम्) स्वमनसा दीप्यमानां तेजस्विनीमहं पुरुषः पश्यामि (माम्-उप-उच्चा युवतिः-बभूयाः) माम्-उप, मम समीपं खलूच्चा आदृता युवतिर्भूयाः “श्लुश्छान्दसः” आशिषि लिङि (पुत्रकामे प्रजया प्रजायस्व) सन्ततिं कामयमाने त्वं प्रजारूपेण प्रजनय ॥२॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_11/03_samanjantu_vishve.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
+
 स᳓मञ्जन्तु वि᳓श्वे देवाः᳓  
 स᳓मा᳓पो हृ᳓दयानि नौ ।  
 सं᳓ मातरि᳓श्वा सं᳓ धाता᳓  
 स᳓म् उ दे᳓ष्ट्री+++(=दात्री [फलानाम्])+++ दिदेष्टु नौ ।+++(र५)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_11/03_samanjantu_vishve.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_11/03_samanjantu_vishve.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -744,8 +763,13 @@ Ich sah dich, die im Geiste du erwogest, für deinen Leib die Fruchtbarkeit erfl
 उत्तरयाऽऽज्यशेषेण हृदयदेशौ समनक्ति - समञ्जन्त्विति ॥ नौ आवयोः हदयानि व्यापारबहुत्वात् बहुवचनम् । विश्वे देवाः समञ्जन्तु सस्नेहानि कुर्वन्तु । आपश्च समञ्जन्तु । मातरिश्वा वायुः सोऽपि समनक्तु । धाता समनक्तु समित्यस्य देष्ट्रीत्यनेन सम्बन्धः उकारोनर्थकः संदेष्ट्री अन्तर्भावितण्यर्थोऽयम् । सन्देशस्य कारयित्री । संदेशः परस्परसंभाषणम् । का पुनः संदेष्ट्री? सरस्वती, संभाषणस्य तदायत्तत्वात् । गर्भाधाने च तस्या व्यापारदर्शनात् गर्भंधेहि सरस्वति इति । सा संदेष्ट्री संदिदेष्टु । अयमप्यन्तर्भाषितण्यर्थः । सन्देशं कारयतु नौ आवयोः सम्भोगकालानुरूपं सम्भाषणं सरस्वती कारयत्वित्यर्थः ॥
 </details>
 </details>
+
 </div>
+
+## अथ जपः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_11/04_prajApate_tanvam.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 प्र᳓जापते तन्वं᳙ मे **जुषस्व**  
@@ -754,8 +778,11 @@ Ich sah dich, die im Geiste du erwogest, für deinen Leib die Fruchtbarkeit erfl
 पुँसां᳓ बहूनां᳓ मात᳓रस् स्याम ।+++(र४)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_11/04_prajApate_tanvam.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_11/04_prajApate_tanvam.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -788,18 +815,26 @@ Ich sah dich, die im Geiste du erwogest, für deinen Leib die Fruchtbarkeit erfl
 अथ जपः - हे प्रजापते । त्वं मे तन्वं तनूं शरीरं जुषस्व सेवस्व प्रविश । येनाहं रेतस्सेके समर्थस्स्यां आसिञ्चतु प्रजापतिः इति दर्शनात् । हे त्वष्टः त्वमपि मे तन्वं जुषस्व । देवेभिः देवैः देवाः विष्ण्वादयः विष्णुर्योनिं कल्पयतु २ इत्यादिमन्त्रे निर्दिष्टाः तैस्सह । कीदृशस्त्वम्? सहसामः सहेरसानच्, सहसानः तस्यैव छान्दसो नकारस्य मकारः । रूपनिर्माणे समर्थ इत्यर्थः त्वष्टा रूपाणि पिंशतु इति दर्शनात् । हे इन्द्र । त्वमपि मे तन्दं जुषस्व विश्वैः देवैः तव रातिभिः मित्रभूतैः सह संरराणः सम्यगस्मभ्यं अभिमतं ददत् पुंसां बहूनां मातरः पिता मात्रा इति पितुरेकशेषे प्राप्ते मातुरेकशेषः छान्दसः द्वयोश्च बहुवचनम् । मातरौ मातापितरौ स्याम स्वायं? युष्मत्प्रसादादावां बहुपुत्रौ स्यावेत्यर्थः ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085/43_A_naH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
+
 +++(गृहप्रवेशे - )+++  
 
 आ᳓ नः प्रजा᳓ञ् **जनयतु** प्रजा᳓पतिर्  
 आजरसा᳓य +++(स्नेहाय)+++ **स᳓मनक्त्व्** अर्यमा᳓ ।  
 अ᳓-दुर्-मङ्गलीः पतिलोक᳓म् **आ᳓ विश**  
-श᳓न् नो **भव** द्विप᳓दे श᳓ञ् च᳓तुष्पदे ।
+श᳓न् नो **भव** द्विप᳓दे श᳓ञ् च᳓तुष्पदे ।  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/43_A_naH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/43_A_naH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1133,16 +1168,24 @@ Nachkommenschaft zeuge uns der Herr der Nachkommenschaft, Arjaman statte uns rei
 पदार्थान्वयभाषाः -  (प्रजापतिः-नः प्रजाम्-आ जनयतु) प्रजापालकः परमात्मास्मभ्यं सन्ततिं समन्तादुत्पादयतु (अर्यमा-आजरसाय सम् अनक्तु) आदित्यः-जरावस्थापर्यन्तमावां संयुक्तौ करोतु न वियोजयतु (अदुर्मङ्गलीः पतिलोकम्-आ विश) हे वधु ! त्वं दुर्मङ्गलभावरहिता सुमङ्गलभावसम्पन्ना सती मम पतिभूतस्य कुटुम्बं वंशं समन्तात् समाविश (नः द्विपदे शं चतुष्पदे शं भव) अस्माकं जनमात्राय पशुमात्राय च कल्याणकारिणी भव ॥४३॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085/37_tAM_pUShanChivatamAmerayasva.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
+
 तां᳓ पूषञ् छिव᳓तमाम् **ए᳓रयस्व**  
 य᳓स्यां बी᳓जं मनुष्या᳙ **व᳓पन्ति** ।  
 या᳓ न ऊरू᳓ **उशती᳓**+++(=कामयमाना)+++ **विस्र᳓+++(श्र)+++यातै+++(=विश्लिष्टौ कुर्यात्)+++**  
 य᳓स्याम् **उश᳓न्तः+++(=कामयमानाः)+++ प्र᳓हरेम** शे᳓फम् ॥+++(५)+++ (11)
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/37_tAM_pUShanChivatamAmerayasva.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/37_tAM_pUShanChivatamAmerayasva.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1230,7 +1273,7 @@ yásyām ← yá- (pronoun)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-तां पू॑षञ्छि॒वत॑मा॒मेर॑यस्व॒ यस्यां॒ बीजं॑ मनु॒ष्या॒३॒॑ वप॑न्ति ।  
+तां पू॑षञ्छि॒वत॑मा॒मेर॑यस्व॒ यस्यां॒ बीजं॑ मनु॒ष्या॒३॒॑ वप॑न्ति ।  
 या न॑ ऊ॒रू उ॑श॒ती वि॒श्रया॑ते॒ यस्या॑मु॒शन्तः॑ प्र॒हरा॑म॒ शेप॑म् ॥
 </details>
 
@@ -1465,12 +1508,12 @@ Bringet sie hin, o Pusan, die gar Erfreuliche, in die die Menschen den Samen sä
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 38. Send, O Pūshan, her, most propitious, in whom men scatter seed  
 (*bī́ja*); who, eager, shall part our thighs; in whom we, eager, may  
 insert the member.
 
-##### Notes
+**Notes**
 The verse is RV. x. 85. 37, which, however, reads at end of **c** (with  
 Ppp.) *-śrayāte* ⌊'who, eager, shall part her thighs, for us'⌋, and of  
 **d** *-hárāma śépam*. All our mss. accent *pū́ṣan* in **a**; Bp. begins  
@@ -1521,4 +1564,5 @@ Schaffe uns, o Puschan, diese heilbringendste herbei, in die die Menschen ihren 
 पदार्थान्वयभाषाः -  (पूषन्) हे पोषणकर्त्तः ! परमात्मन् ! (तां शिवतमाम्-ईरयस्व) तां कल्याणकरीं वधूं प्रेरयसि-प्रयच्छसि (यस्यां मनुष्याः-बीजम्-वपन्ति) यस्यां हि पुरुषाः सन्तानबीजं क्षिपन्ति (या-उशती नः-ऊरू विश्रयाते) या कामयमाना सती खल्वस्मभ्यं जङ्घे उभे शिथिलयति विसारयति (यस्याम्-उशन्तः शेपं प्रहरामः) यस्यां वयं कामयमानाः प्रजननसाधनं पुरुषेन्द्रियं प्रक्षिपामः ॥३७॥
 </details>
 </details>
+
 </div>

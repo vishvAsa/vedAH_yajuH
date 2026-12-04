@@ -1,9 +1,9 @@
 +++
 title = "१.१४ गर्भरक्षा-सीमन्तादि (करोमि ते)"
-
 +++
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_14/01_karomi_te.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 करो᳓मि ते प्राजापत्य᳓म्  
@@ -12,8 +12,11 @@ title = "१.१४ गर्भरक्षा-सीमन्तादि (क
 अ᳓श्लोणो᳓ ऽपिशाचधीतः ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/01_karomi_te.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/01_karomi_te.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -43,8 +46,11 @@ title = "१.१४ गर्भरक्षा-सीमन्तादि (क
 करोमीति ॥ ते प्राजापत्यं पजापतिकर्म रेतसः सेचनं “आसिञ्चतु प्रजापतिः” इति दर्शनात् । तत्ते करोमि । ततश्च गर्भः ते तव योनिमेतु । स च अनूनः अन्यूनाङ्गः पूर्णः पूर्णकालः दशमास्यः जायतां अश्लोणः अपङ्गुः अबधिरो वा अपिशाचधीता धीयतेर्ध्वायतेर्वा धीतः यः पिशाचैः धीतः ध्यातो वा स न भवतीति ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_14/02_pumAMste_putro.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 पु᳓माँस् ते पुत्रो᳓ नारि तं᳓  
@@ -53,8 +59,11 @@ title = "१.१४ गर्भरक्षा-सीमन्तादि (क
 ऋषभा᳓ **जनयन्तु** नौ ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/02_pumAMste_putro.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/02_pumAMste_putro.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -85,8 +94,11 @@ title = "१.१४ गर्भरक्षा-सीमन्तादि (क
 पुमानिति ॥ हे नारि । पुमांस्ते पुत्रः जायताम् इति वक्ष्यमाणमपेक्ष्यते प्रथमस्तावद्गर्भः पुमान्भवतु तं च पुमानेव अनुजायतां द्वितीयादयोपि गर्भाः पुमांस एव भवन्त्वित्यर्थः । तानि तादृशानि भद्राणि कल्याणानि अमोघानि वीजानि वीर्याणि ऋषभाः ऋषभवत्सेचनसमर्थाः । के पुनस्ते? प्रजापत्यादयः ओषधयो वा माषादयः वृष्ट्या जनयन्तु नौ आवयोः यथा पुत्रा एव उपर्युपरि जायन्ते तादृशानि वीर्याणि आवयोरुत्पादयन्तु ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_14/03_yAni_bhadrANi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 या᳓नि भद्रा᳓णि बी᳓जान्य्  
@@ -95,8 +107,11 @@ title = "१.१४ गर्भरक्षा-सीमन्तादि (क
 सा᳓ प्रसू᳓र् धेनुका᳓ **भव** ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/04_yAni_bhadrANi.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/04_yAni_bhadrANi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Whitney</summary>
 
@@ -238,8 +253,11 @@ With that auspicious general flow wherewith steers propagate their kind, Do thou
 यानीति ॥ पूर्वोक्ताः ऋषभाः यानि भद्राणि बीजानि नः अस्मदो द्वयोश्च इति बहुवचनम् नौ जनयन्ति तैः बीजैः त्वं पुत्रानेव विन्दस्व सा त्वं प्रसूः प्रसवशीला धेनुका धेनुसदृशी भव । यथा धेनुः वत्सेन पीयते एवं त्वं पुत्रेण नित्यं पीयमाना भव ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_14/04_kAma_pramRddhyatAm.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 कामप्र᳓म् **ऋध्यतां** म᳓ह्यम्  
@@ -248,8 +266,11 @@ With that auspicious general flow wherewith steers propagate their kind, Do thou
 तं᳓ मे वायो **स᳓मर्धय** ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/04_kAma_pramRddhyatAm.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/04_kAma_pramRddhyatAm.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -281,8 +302,13 @@ With that auspicious general flow wherewith steers propagate their kind, Do thou
 कामप्रमिति ॥ प्रा पूरणे कामान्पूरयतीति कामप्रं मह्यं ममेदं कर्म ऋध्यतां ऋद्वमस्तु, अपराजितमेव अमोघमेव मे भवतु । हे देव । वायो । यं कामं कामये पुमांसं जनयेयमिति तं मे कामं समर्धय समृद्धं कुरु । वायुप्रेरितं रेतस्सिच्यत इति स एवं प्रार्थ्यते ॥
 </details>
 </details>
+
 </div>
+
+## प्रासङ्गिक-जपाः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_14/05_anuhavam_parihavam.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 अनुहवं᳓+++(=पृष्ठत आह्वानं)+++ परिहवं᳓+++(=परित आह्वानं)+++  
@@ -291,8 +317,11 @@ With that auspicious general flow wherewith steers propagate their kind, Do thou
 त᳓द् द्विष᳓द्भ्यो **दिशाम्य्** अह᳓म् ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/05_anuhavam_parihavam.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/05_anuhavam_parihavam.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -319,8 +348,11 @@ With that auspicious general flow wherewith steers propagate their kind, Do thou
 अर्थप्राध्वस्य परिक्षवपरिकासनयोः जपः - अनुहवमिति ॥ पृष्ठत आह्वानं अनुहवः सर्वत आह्वानं परिहवः निन्दितो वादः परिवादः छिन्दि भिन्धि इत्यादिः परितः क्षवतुः परिक्षवः मन्त्रे तु छान्दसो वकारस्य पकारः । दुस्स्वप्नः प्रसिद्धः दुरुदितं वैधवेयादिशब्दोच्चारणम् यच्चान्यदेवं दुर्निमित्तं तत् द्विषद्भ्यो दिशाम्यहं अतिसृजामि ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_14/06_anuhUtam_parihUtam.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 अ᳓नुहूतं प᳓रिहूतँ  
@@ -329,8 +361,11 @@ With that auspicious general flow wherewith steers propagate their kind, Do thou
 त᳓द् द्विष᳓द्भ्यो दिशाम्य् अह᳓म् ।    
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/06_anuhUtam_parihUtam.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/06_anuhUtam_parihUtam.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -359,8 +394,11 @@ With that auspicious general flow wherewith steers propagate their kind, Do thou
 अनुति ॥ यत् अनुहूतं यच्च परिहूतं यच्च शकुनेः सम्बन्धि अशाकुनं अनिमित्तभूतं यच्च मृगस्य सृगालादेः अक्ष्णया सृतं तिर्यग्गमनं अपसव्यादि तच्च द्विषद्भ्यो दिशाम्यहम् । शकुनं निमित्तं शाकुनं तत्प्रतिपक्षभूतं अशाकुनं दुर्निमित्तम् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_14/07_ArAtte_agnirastvArAtparashurastu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 आरा᳓त्+++(=दूरतः)+++ ते अग्नि᳓र् **अस्त्व्**  
@@ -370,8 +408,11 @@ With that auspicious general flow wherewith steers propagate their kind, Do thou
 स्वस्ति᳓ मेऽस्तु वनस्पते ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/07_ArAtte_agnirastvArAtparashurastu.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/07_ArAtte_agnirastvArAtparashurastu.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -408,8 +449,11 @@ With that auspicious general flow wherewith steers propagate their kind, Do thou
 चित्रियस्य वनस्पतेरभिमन्त्रणम् - आरात्त इत्यादि ॥ हे वनस्पते । ते तव आरात् दूरतः अग्निरस्तु । एवं परशुरपि ते दूरतोस्तु । वाताभावो निवातः तादृशे निवाते सति देवः त्वा त्वां अभिवर्षतु वाते सति भङ्गप्रसङ्गः, एवं ते स्वस्त्यस्तु वनस्पते । एवं ममापि स्वस्त्यस्तु वनस्पते । त्वदभिमन्त्रणात् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_14/08_namashshakRtsade_rudrAya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 न᳓मश् शकृत्-स᳓दे रुद्रा᳓य  
@@ -417,8 +461,11 @@ With that auspicious general flow wherewith steers propagate their kind, Do thou
 +++(शकृत्!)+++ गोष्ठ᳓म् असि न᳓मस्ते अस्तु, मा᳓ मा हिँसीः।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/08_namashshakRtsade_rudrAya.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/08_namashshakRtsade_rudrAya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -449,16 +496,22 @@ With that auspicious general flow wherewith steers propagate their kind, Do thou
 शकृद्रीतेरुपस्थानम् - नमश्शकृत्सदे इति ॥ शकृति सीदते रुद्राय, आदरार्थं पुनर्वचनम्, नमो रुद्राय शकृत्सदे । हे शकृत् त्वं गोष्ठमसि गवि स्थितमसि नमस्ते अस्तु मा मा हिंसी, गावोपि न किंचिदपि हिंसन्ति, त्वं च गोष्ठमसि ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_14/09_sigasi_nasi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 सि᳓ग्+++(=वस्र-सीमा)+++ असि, न᳓+++(ना)+++सि व᳓ज्रो,  
 न᳓मस् ते अस्तु, मा᳓ मा हिँसीः ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/09_sigasi_nasi.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/09_sigasi_nasi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -485,8 +538,11 @@ With that auspicious general flow wherewith steers propagate their kind, Do thou
 सिग्वातस्याभिमन्त्रणम् - सिगसीति ॥ सिक् वस्रस्य दशा असि सिगेव त्वमसि, नसि वज्रः नासि वज्रः न वज्रस्त्वामसि, छान्दसं पररूपम् । नमस्ते इत्यादि गतम् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_14/10_udgAteva_shakune.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 उद्गाते᳓व शकुने सा᳓म **गायसि**  
@@ -495,8 +551,11 @@ With that auspicious general flow wherewith steers propagate their kind, Do thou
 प्र᳓ति नस् सुम᳓ना **भव** ॥ (14)
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/10_udgAteva_shakune.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_14/10_udgAteva_shakune.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -529,8 +588,8 @@ With that auspicious general flow wherewith steers propagate their kind, Do thou
 
 शकुनेरभिमन्त्रणम् - उद्गातेति ॥ हे शकुने । त्वं उद्गातेव साम गायसि यथा उद्गाता साम गायति तद्वत् त्वं गायसि । किंच शंससि प्रशस्तं वदसि ब्रह्मपुत्र इव सवनेषु ब्रह्मपुत्रः ब्रह्मवर्गोद्भवो ब्राह्मणाच्छंसी, स यथा उक्थ्यादिसंस्थासु त्रिष्वपि सवनेषु शंसति तद्वत् । यज्ञवाची सवनशब्दः । किञ्च - हे शकुने । नः अस्मभ्यं स्वस्त्यस्तु, नः अस्मान् च प्रति त्वं सुमना भव ॥
 
-
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डमन्त्रव्याख्याने चतुर्दशः खण्डः
 </details>
 </details>
+
 </div>

@@ -2,16 +2,21 @@
 title = "२.१८ आग्रयण-प्रत्यवरोहण-ईशानबलिः (परमेष्ठ्यसि)"
 +++
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/01_parameShThyasi_paramAm.md">
+## आग्रयणम्
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/01_parameShThyasi_paramAm.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 +++(अगारस्तूपे स्थितः)+++ परमेष्ठ्य् अ᳓सि।  
 परमां᳓ माँ᳓ श्रि᳓यं गमय ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/01_parameShThyasi_paramAm.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/01_parameShThyasi_paramAm.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -33,17 +38,23 @@ title = "२.१८ आग्रयण-प्रत्यवरोहण-ईश�
 आग्रयणे हुतशेषं पिण्डीकृत्योत्तरेण यजुषाऽगारस्तूपे उद्विद्वेत् परमेष्ट्यसीति ॥ हे ओदनपिण्ड परमेष्ठ्यसि इदानीं परमे स्थाने स्थितोऽसि मां च परमां श्रियं गमय ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/02_pratyavarUDho_no.md">
+## हेमन्तप्रत्यवरोहणम्
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/02_pratyavarUDho_no.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 प्रत्य᳓वरूढो नो हेमन्तः᳓ ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/02_pratyavarUDho_no.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/02_pratyavarUDho_no.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -62,49 +73,63 @@ title = "२.१८ आग्रयण-प्रत्यवरोहण-ईश�
 हेमन्तप्रत्यवरोहणम् - प्रत्यवरूढ इति ॥ नः अस्माभिः हेमन्तः ऋतु प्रत्यवरूढः नवस्वस्तरे संवेष्टुं हेमन्तमृतुं प्रति खटायाः वरोहाम इत्युक्तं भवति ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled="" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH/29_prati_xatre_pratitiShThAmi.md">
+### संवेशनमन्त्राः
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH/29_prati_xatre_pratitiShThAmi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
-प्र᳓ति क्षत्रे᳓ प्र᳓तितिष्ठामि राष्ट्रे᳓ ।  
+प्र᳓ति क्षत्रे᳓ प्र᳓तितिष्ठामि राष्ट्रे᳓ ।
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled="" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH/30_pratyashveShu_pratitiShThAmi_goShu.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH/30_pratyashveShu_pratitiShThAmi_goShu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
-प्र᳓त्य᳓श्वेषु प्र᳓तितिष्ठामि गो᳓षु ।  
+प्र᳓त्य᳓श्वेषु प्र᳓तितिष्ठामि गो᳓षु ।
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/05_pratiprajAyAM_pratitiShThAmi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/05_pratiprajAyAM_pratitiShThAmi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 प्र᳓ति प्रजा᳓यां, प्र᳓तितिष्ठामि भ᳓व्ये+++(=मङ्गले)+++ ।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/06_iha_dhRtiH_vidhRtiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/06_iha_dhRtiH_vidhRtiH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 इह᳓ +++(स्वस्तरे)+++ धृ᳓तिर्, इह᳓ वि᳓धृतिः ।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/07_iha_rantiH_ramatiH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/07_iha_rantiH_ramatiH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 इह᳓ र᳓न्तिर्, इह᳓ र᳓मतिः ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH/29_prati_xatre_pratitiShThAmi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH/29_prati_xatre_pratitiShThAmi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Eggeling</summary>
 
@@ -176,10 +201,17 @@ the king firmly established among the clan.
 [व्याख्यानं नवदशे]
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH/30_pratyashveShu_pratitiShThAmi_goShu.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH/30_pratyashveShu_pratitiShThAmi_goShu.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+In regal power he is established, in the realm;
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रत्यश्वे॑षु॒ प्रति॑तिष्ठामि॒ गोषु॑ ।
@@ -195,9 +227,11 @@ the king firmly established among the clan.
 अश्वादयः प्रसिद्धाः ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/05_pratiprajAyAM_pratitiShThAmi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/05_pratiprajAyAM_pratitiShThAmi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -218,9 +252,11 @@ the king firmly established among the clan.
 भव्यं मङ्गलम् ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/06_iha_dhRtiH_vidhRtiH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/06_iha_dhRtiH_vidhRtiH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -240,9 +276,11 @@ the king firmly established among the clan.
 इह स्वस्तरे धृतिः प्रीतिः विधृतिः स्वधैर्ये रन्ति रतिः रमतिः पुत्रादिभिः क्रीडनम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/07_iha_rantiH_ramatiH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/07_iha_rantiH_ramatiH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -257,17 +295,23 @@ the king firmly established among the clan.
 - र᳓मतिः (*TS*-4/5, *AV*-0/1)
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/15_syonA_pRthivi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/022/15_syonA_pRthivi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
+
 स्योना᳓+++(=सुखरूपा)+++ पृथिवि भव+  
 अनृक्षरा᳓+++(=कण्टकादिरहिता)+++ निवे᳓शनी ।  
 य᳓च्छा नश् श᳓र्म सप्र᳓थाः+++(=सकीर्तिः)+++ ।
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/022/15_syonA_pRthivi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/022/15_syonA_pRthivi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -681,9 +725,11 @@ O Erde, sei uns freudenreich, voll schöner Wohnung, dornenlos, Und reich uns au
 भावार्थभाषाः -  ही भूमी सर्व मूर्तिमान पदार्थ राहण्याचे स्थान असून, अनेक प्रकारचे सुख देणारी व अनेक रत्ने प्राप्त करून देणारी आहे हे माणसांनी जाणावे. ॥ १५ ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/09_baDitthA_parvatAnAnkhidrambibharShi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/09_baDitthA_parvatAnAnkhidrambibharShi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 ब᳓ड् इत्था᳓+++(त्थं)+++ प᳓र्वतानाङ्+++(→मेघानाम्)+++  
@@ -693,9 +739,11 @@ O Erde, sei uns freudenreich, voll schöner Wohnung, dornenlos, Und reich uns au
 +++(अत्र देवप्रीत्या वृष्टिरिति चक्रम् उच्यते।)+++
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/084/01_baLitthA_parvatAnAM.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/084/01_baLitthA_parvatAnAM.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1098,19 +1146,24 @@ Ja du, o Erde, trägst fürwahr der hohen Berge schwere Wucht; Die holde du, an 
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जसे भूमीवर पर्वत स्थिर असतात तसे ज्यांच्या हृदयात धर्म इत्यादी श्रेष्ठ व्यवहार असतात. ते आदरणीय असतात. ॥ १ ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः - ०९" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/09_stomAsas_tvA.md">
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/09_stomAsas_tvA.md">
+
 <details open><summary><h5>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h5></summary>
 
 स्तो᳓मासस्त्वा विचारिणि  
 प्र᳓तिष्टोभन्त्य् अक्तु᳓भिः ।  
 प्र᳓ या᳓ वा᳓जन् न᳓ हे᳓षन्तम्  
 पेरु᳓म् अ᳓स्यस्य् अर्जुनि ।
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="5" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/084/02_stomAsastvA_vichAriNi.md">
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/084/02_stomAsastvA_vichAriNi.md">
+
 <details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1433,9 +1486,15 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 भावार्थभाषाः -  या मंत्रात उपमा व वाचकलुप्तोपमालंकार आहेत. जसे विद्वान लोक स्तुती करण्यायोग्य लोकांची स्तुती करतात. तसेच विदुषी स्त्री प्रशंसा करण्यायोग्याची प्रशंसा करते. ॥ २ ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/10_A_tvA.md">
+## ईशानबलिः
+
+### देवतावाहनम्
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/10_A_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 आ᳓ त्वा वहन्तु ह᳓रयस्+++(=हरितवर्णाश्वाः)+++ स᳓चेतसश्  
@@ -1443,9 +1502,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 वा᳓ताजिरैर्+++(=वातगतिभिः)+++ म᳓म हव्या᳓य शर्व+++(←शॄ हिंसायाम्)+++ ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/10_A_tvA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/10_A_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1477,170 +1538,214 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 अथेशानबलिः । ईशानमावाहयति - आ त्वेति ॥ हरयो हरितवर्णाः अश्वाः त्वा त्वां आवहन्तु सचेतसः अभिप्रायज्ञाः श्वेतैः अश्वैः सह केतुमद्धिः केतुर्ध्वजः तद्युक्तैः वाताजिरैः । अज गति क्षेपणयोः । वातगतिभिः आयाहि । किमर्थं? मम हव्याय मदीयस्य हविष उपभोगाय । हे शर्व ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/11_upaspRshatu_mIDhvAn.md">
+### होमः
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/11_upaspRshatu_mIDhvAn.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
 **उ᳓पस्पृशतु** मीढ्वा᳓न्, मीढु᳓षे स्वा᳓हा।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/12_upaspRshatu_mIDhuShI.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/12_upaspRshatu_mIDhuShI.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १२ …{Loading}…</h2></summary>
 
 **उ᳓पस्पृशतु** मीढु᳓षी मीढु᳓ष्यै स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १३" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/13_jayanta_upaspRsha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/13_jayanta_upaspRsha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १३ …{Loading}…</h2></summary>
 
 ज᳓यन्त **+उपस्पृश** जयन्ता᳓य+++(=स्कन्दाय)+++ स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १४" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/14_bhavAya_devAya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/14_bhavAya_devAya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १४ …{Loading}…</h2></summary>
 
 +++(हवनम्)+++  
 भवा᳓य देवा᳓य स्वा᳓हा।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १५" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/15_sharvAya_devAya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/15_sharvAya_devAya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १५ …{Loading}…</h2></summary>
 
 शर्वा᳓य देवा᳓य स्वा᳓हा।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १६" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/16_IshAnAya_devAya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/16_IshAnAya_devAya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १६ …{Loading}…</h2></summary>
 
 ई᳓शानाय देवा᳓य स्वा᳓हा।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १७" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/17_pashupataye_devAya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/17_pashupataye_devAya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १७ …{Loading}…</h2></summary>
 
 पशुप᳓तये देवा᳓य स्वा᳓हा।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १८" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/18_rudrAya_devAya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/18_rudrAya_devAya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १८ …{Loading}…</h2></summary>
 
 रुद्रा᳓य+++(=रोदयित्रे)+++ देवा᳓य स्वा᳓हा।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १९" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/19_ugrAya_devAya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/19_ugrAya_devAya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १९ …{Loading}…</h2></summary>
 
 उग्रा᳓य देवा᳓य स्वा᳓हा।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २०" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/20_bhImAya_devAya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/20_bhImAya_devAya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २० …{Loading}…</h2></summary>
 
 भीमा᳓य देवा᳓य स्वा᳓हा।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २१" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/21_mahate_devAya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/21_mahate_devAya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २१ …{Loading}…</h2></summary>
 
 महते᳓ देवा᳓य स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/22_bhavasya_devasya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/22_bhavasya_devasya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २२ …{Loading}…</h2></summary>
 
 भव᳓स्य देव᳓स्य प᳓त्न्यै स्वा᳓हा।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २३" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/23_sharvasya_devasya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/23_sharvasya_devasya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २३ …{Loading}…</h2></summary>
 
 शर्व᳓स्य देव᳓स्य प᳓त्न्यै स्वा᳓हा।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २४" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/24_IshAnasya_devasya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/24_IshAnasya_devasya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २४ …{Loading}…</h2></summary>
 
 ई᳓शानस्य देव᳓स्य प᳓त्न्यै स्वा᳓हा।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २५" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/25_pashupater_devasya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/25_pashupater_devasya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २५ …{Loading}…</h2></summary>
 
 पशुप᳓तेर् देव᳓स्य प᳓त्न्यै स्वा᳓हा।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २६" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/26_rudrasya_devasya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/26_rudrasya_devasya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २६ …{Loading}…</h2></summary>
 
 रुद्र᳓स्य देव᳓स्य प᳓त्न्यै स्वा᳓हा।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २७" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/27_ugrasya_devasya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/27_ugrasya_devasya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २७ …{Loading}…</h2></summary>
 
 उग्र᳓स्य देव᳓स्य प᳓त्न्यै स्वा᳓हा।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २८" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/28_bhImasya_devasya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/28_bhImasya_devasya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २८ …{Loading}…</h2></summary>
 
 भीम᳓स्य देव᳓स्य प᳓त्न्यै स्वा᳓हा।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २९" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/29_mahato_devasya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/29_mahato_devasya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २९ …{Loading}…</h2></summary>
 
 महतो᳓ देव᳓स्य प᳓त्न्यै स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३०" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/30_jayantAya_svAhA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/30_jayantAya_svAhA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ३० …{Loading}…</h2></summary>
 
 जयन्ता᳓य स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/11_upaspRshatu_mIDhvAn.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/11_upaspRshatu_mIDhvAn.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1661,9 +1766,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 ओदनमुपस्पर्शयति-उपस्पृशत्विति ॥ उपस्पृशतु स्वीकरोतु मीढ्वान् मध्यमस्थानो रुद्रो वर्षिता इति नैरुक्ताः । जगदुपादाने स्ववीर्यस्य सेक्तेति पौराणिकाः । तस्मै मीढुषे ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/12_upaspRshatu_mIDhuShI.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/12_upaspRshatu_mIDhuShI.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1684,9 +1791,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 मीढुषी मध्यमस्थाना वाक् रुद्रस्य पत्नीति नैरुक्ताः । जगत्प्रतिकृतिरूपेति पौराणिकाः । तस्यै मीढुष्यै ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/13_jayanta_upaspRsha.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/13_jayanta_upaspRsha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1707,9 +1816,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 जयन्तः स्कन्दः तस्मै ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/14_bhavAya_devAya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/14_bhavAya_devAya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1728,9 +1839,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 भवा दयोऽष्टौ भगवतो मूर्तयः । ताश्च- आपो भूर्मातरिश्वाऽग्निस्सूर्थो दीक्षित एव च । आकाशश्चन्द्र इत्येषामधिष्ठात्रयश्च तास्स्मृताः ॥ इत्येषा पुराणप्रकिया । अथवा - भावयतीति भवः । अन्तर्भावि तण्यर्थः । समस्तस्य जगतः कर्ता ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/15_sharvAya_devAya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/15_sharvAya_devAya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1749,9 +1862,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 शर्वः संहर्ता । शॄ हिंसायाम् ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/16_IshAnAya_devAya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/16_IshAnAya_devAya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1770,9 +1885,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 ईशानाः ईश्वरस्सर्वस्य ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/17_pashupataye_devAya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/17_pashupataye_devAya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1791,9 +1908,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 पशुपतिः पशवो द्विपादश्च चतुष्पादश्च तेषां पाता ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/18_rudrAya_devAya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/18_rudrAya_devAya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1812,9 +1931,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 रुद्रो रोदयिता संहारकाले ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/19_ugrAya_devAya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/19_ugrAya_devAya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1833,9 +1954,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 उग्रः अनभिभवनीयः उग्रं हास्य राष्ट्रमव्यथ्यं भवति । इति दर्शनात् ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/20_bhImAya_devAya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/20_bhImAya_devAya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1854,9 +1977,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 बिभ्यत्यस्मात्सर्वाणि भूतानीति भीमः ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/21_mahate_devAya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/21_mahate_devAya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1875,9 +2000,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 महान् सर्वेभ्यः ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/22_bhavasya_devasya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/22_bhavasya_devasya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1897,9 +2024,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 भवस्य देवस्य इत्यादयोऽप्यनेनैव न्यायेन गताः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/23_sharvasya_devasya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/23_sharvasya_devasya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1914,9 +2043,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 - स्वा᳓हा (*TS*-875, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/24_IshAnasya_devasya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/24_IshAnasya_devasya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1931,9 +2062,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 - स्वा᳓हा (*TS*-875, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/25_pashupater_devasya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/25_pashupater_devasya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1948,9 +2081,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 - स्वा᳓हा (*TS*-875, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/26_rudrasya_devasya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/26_rudrasya_devasya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1965,9 +2100,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 - स्वा᳓हा (*TS*-875, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/27_ugrasya_devasya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/27_ugrasya_devasya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1982,9 +2119,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 - स्वा᳓हा (*TS*-875, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/28_bhImasya_devasya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/28_bhImasya_devasya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1999,9 +2138,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 - स्वा᳓हा (*TS*-875, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/29_mahato_devasya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/29_mahato_devasya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2016,9 +2157,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 - स्वा᳓हा (*TS*-875, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/30_jayantAya_svAhA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/30_jayantAya_svAhA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2031,18 +2174,22 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 - स्वा᳓हा (*TS*-875, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३१" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/31_agnaye_sviShTakRte.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/31_agnaye_sviShTakRte.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ३१ …{Loading}…</h2></summary>
 
 अग्न᳓ये स्विष्टकृ᳓ते सु᳓हुतहुत  
 आ᳓हुतीनां का᳓मानाँ समर्धयित्रे᳓ स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/31_agnaye_sviShTakRte.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/31_agnaye_sviShTakRte.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2065,17 +2212,23 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 स्विष्टकृन्मन्त्रः - अग्नय इति ॥ स्विष्टकृते रुद्रोऽग्निस्विष्टकृत् । सुहुतं जुहोति करोतीति सुहुतहुत् तस्मै आहुतीनां कामानां च समर्धयित्रे संवर्धयित्रे प्रापयित्रे वा अग्नये ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/32_svasti_naH.md">
+### उपस्थानम्
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/32_svasti_naH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ३२ …{Loading}…</h2></summary>
 
 स्वस्ति᳓ नः पूर्णमु᳓खः प᳓रिक्रामतु ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/32_svasti_naH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/32_svasti_naH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2096,80 +2249,98 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 उपस्थानम् - स्वस्ति न इति ॥ आहुतिभिः पूर्णामुखो देवः नः यथाऽस्माकं स्वस्ति भवति तथा परिक्रामतु सञ्चरतु ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३३" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/33_gRhapopaspRsha_gRhapAya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/33_gRhapopaspRsha_gRhapAya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ३३ …{Loading}…</h2></summary>
 
 (उत्तरस्याम्)  
 गृ᳓हपो᳓पस्पृश। गृहपा᳓य स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३४" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/34_gRhapyupaspRsha_gRhapyai.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/34_gRhapyupaspRsha_gRhapyai.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ३४ …{Loading}…</h2></summary>
 
 गृ᳓हप्य् उ᳓पस्पृश। गृहप्यै᳓ स्वा᳓हा ।
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३५" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/35_ghoShiNa_upaspRshata.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/35_ghoShiNa_upaspRshata.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ३५ …{Loading}…</h2></summary>
 
 (मध्ये ।)  
 घो᳓षिण उ᳓पस्पृशत। घोषि᳓भ्यः स्वा᳓हा ।
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३६" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/36_shvAsina_upaspRshata.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/36_shvAsina_upaspRshata.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ३६ …{Loading}…</h2></summary>
 
 (दक्षिणस्याम् ।)  
 श्वासि᳓न उ᳓पस्पृशत। श्वासि᳓भ्यः स्वा᳓हा ।
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३७" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/37_vichinvanta_upaspRshata.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/37_vichinvanta_upaspRshata.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ३७ …{Loading}…</h2></summary>
 
 (उत्तरस्याम्)  
 विचिन्व᳓न्त उ᳓पस्पृशत। विचिन्व᳓द्भ्यः स्वा᳓हा ।
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३८" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/38_prapunvanta_upaspRshata.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/38_prapunvanta_upaspRshata.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ३८ …{Loading}…</h2></summary>
 
 (मध्ये ।)  
 प्रपुन्व᳓न्त उ᳓पस्पृशत। प्रपुन्व᳓द्भ्यः स्वा᳓हा ।
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३९" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/39_samashnanta_upaspRshata.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/39_samashnanta_upaspRshata.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ३९ …{Loading}…</h2></summary>
 
 (दक्षिणस्याम् ।)  
 समश्न᳓न्त उ᳓पस्पृशत। समश्न᳓द्भ्यः स्वा᳓हा ।
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४०" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/40_devasenA_upaspRshata.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/40_devasenA_upaspRshata.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ४० …{Loading}…</h2></summary>
 
 (दश देवसेनाभ्यः दश॥)  
 देवसेना᳓ उ᳓पस्पृशत। देवसेना᳓भ्यः स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४१" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/41_yA_AkhyAtA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/41_yA_AkhyAtA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ४१ …{Loading}…</h2></summary>
 
 या᳓ आ᳓ख्याता या᳓श् चा᳓नाख्याता  
@@ -2177,9 +2348,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 देवसेना᳓भ्यः स्वा᳓हा ।
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/33_gRhapopaspRsha_gRhapAya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/33_gRhapopaspRsha_gRhapAya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2200,9 +2373,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 पर्णदानं - गृहपेति ॥ गृहान् पातीति गृहपः देवः नमो रुद्राय वास्तोऽष्पतये इति दर्शनात् । देवस्य वा गृहपो गृहपालः नन्दीश्वरकुमारः । हे गृहप गृहपते उपस्पृश इमं बलिं गृहाण गृहपाय तुभ्यं स्वाहा ददामि ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/34_gRhapyupaspRsha_gRhapyai.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/34_gRhapyupaspRsha_gRhapyai.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2223,9 +2398,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 गृहपी गृहपस्य देवी । हे गृहपि ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/35_ghoShiNa_upaspRshata.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/35_ghoShiNa_upaspRshata.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2246,9 +2423,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 घोषिणो घोषवन्तः
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/36_shvAsina_upaspRshata.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/36_shvAsina_upaspRshata.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2269,9 +2448,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 श्वासिनः श्वासवन्तः ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/37_vichinvanta_upaspRshata.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/37_vichinvanta_upaspRshata.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2292,9 +2473,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 विचिन्वन्तः विपूर्वश्चिनोतिरन्वेषणार्थः । अन्विष्यन्तः ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/38_prapunvanta_upaspRshata.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/38_prapunvanta_upaspRshata.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2315,9 +2498,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 प्रापुन्वन्तः शोधयन्तः ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/39_samashnanta_upaspRshata.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/39_samashnanta_upaspRshata.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2338,9 +2523,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 समश्नन्तः सहाश्नन्तः ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/40_devasenA_upaspRshata.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/40_devasenA_upaspRshata.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2361,9 +2548,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 एते देवस्य सर्वगणाः । हे देवसेनाः उपस्पृशत देवसेनाभ्यो युष्मभ्यं स्वाहा ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/41_yA_AkhyAtA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/41_yA_AkhyAtA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2389,42 +2578,52 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 या । आख्याताः अस्मिन्मन्त्रगणे याश्चानाख्याताः ता यूयं देवसेनाः ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/42_dvArApopaspRsha_dvArApAya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/42_dvArApopaspRsha_dvArApAya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ४२ …{Loading}…</h2></summary>
 
 द्वा᳓रापो᳓पस्पृश। द्वारापा᳓य स्वा᳓हा ।    
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४३" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/43_dvArApyupaspRsha_dvArApyai.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/43_dvArApyupaspRsha_dvArApyai.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ४३ …{Loading}…</h2></summary>
 
 द्वा᳓राप्य् उ᳓पस्पृश द्वाराप्यै᳓ स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४४" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/44_anvAsAriNa_upaspRshata.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/44_anvAsAriNa_upaspRshata.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ४४ …{Loading}…</h2></summary>
 
 +++(देव्या)+++ अन्वासारि᳓ण उ᳓पस्पृशत। अन्वासारि᳓भ्यस् स्वा᳓हा +++(→मध्ये द्वे)+++।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४५" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/45_niShangin_upaspRsha.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/45_niShangin_upaspRsha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ४५ …{Loading}…</h2></summary>
 
 नि᳓षङ्गिन्न् +++(जयन्त!)+++ उ᳓पस्पृश।  
 निषङ्गि᳓णे स्वा᳓हा +++(→दक्षिणस्यां द्वे)+++।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/42_dvArApopaspRsha_dvArApAya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/42_dvArApopaspRsha_dvArApAya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2445,9 +2644,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 द्वारापः देवस्य द्वारपालः
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/43_dvArApyupaspRsha_dvArApyai.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/43_dvArApyupaspRsha_dvArApyai.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2468,9 +2669,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 द्वारापरी देव्याः द्वारापालिनी ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/44_anvAsAriNa_upaspRshata.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/44_anvAsAriNa_upaspRshata.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2491,9 +2694,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 अन्वासारिणोऽपि देव्या एवानुचरा अन्तः पुरेऽधिकृताः
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/45_niShangin_upaspRsha.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/45_niShangin_upaspRsha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2514,17 +2719,21 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 हे निषङ्गिन् इषुधिमन् । जयन्तस्येदमामन्त्रणम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४६" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/46_namo_niShangiNe.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/46_namo_niShangiNe.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ४६ …{Loading}…</h2></summary>
 
 न᳓मो निषङ्गि᳓णे+++(→ इषुव्यतिरिक्तानां शस्त्राणाम् आवासस्थानवते ।)+++ इषुधिम᳓ते
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/46_namo_niShangiNe.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_18/46_namo_niShangiNe.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2543,9 +2752,13 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 शिक्यं वृक्षे आसजति- नमो निषङ्गिण इति ॥ इषुधि निषङ्गशब्दौ पर्यायौ इह तु निषङ्ग इति इषुव्यतिरिक्तानां शस्राणामावासस्थानम् । एतावदेव यजु, न तु रुद्रेषु पठितस्य प्रतीक ग्रहणम् । यदि तथैव स्यात् नमो निषङ्गिण इषुधिमत इत्येतत् इति ब्रूयात् । यथा - आशासानेत्येषा तत्सवितुर्वरेण्यमित्येषा इति । अत्र रुद्रान् जपेत् । रुद्रा अन्यत्र व्याख्याताः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४७" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/47_xetrasya_patinA.md">
+### क्षेत्रस्य पतेर् उपस्थानम्
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/47_xetrasya_patinA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ४७ …{Loading}…</h2></summary>
 
 क्षे᳓त्रस्य प᳓तिना वयँ᳓  
@@ -2554,9 +2767,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 आ᳓ स᳓ नो मृडा+++(=सुखय)+++तीदृ᳓शे +++(कर्मणि)+++।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४८" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/48_xetrasya_pate_madhumantam.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ४८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_18/48_xetrasya_pate_madhumantam.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ४८ …{Loading}…</h2></summary>
 
 क्षे᳓त्रस्य पते म᳓धुमन्तम् +++(गोयूथ-)+++ऊर्मि᳓न् -  
@@ -2565,9 +2780,11 @@ Dich preisen, o durchwanderte, Loblieder in der Tage Glanz, Die, schimmernde, de
 ऋत᳓स्य नᳶ प᳓तयो मृडयन्तु+++(=सुखयन्तु)+++ ।
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/057/01_xetrasya_patinA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/057/01_xetrasya_patinA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -2904,9 +3121,11 @@ Wir mögen durch den Feldesherrn, wie durch einen lieben Freund, Rind und Ross, 
 - गान्धारः
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/057/02_xetrasya_pate.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/057/02_xetrasya_pate.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -3290,4 +3509,5 @@ Feldesherr, lass uns die süsse Welle reichlich strömen, so wie Milch die Milch
 - धैवतः
 </details>
 </details>
+
 </div>

@@ -2,15 +2,23 @@
 title = "१.०६ विवाहः - प्रयाणम् (सत्येनोत्तभिता)"
 +++
 
+## प्रयाणकाले रथस्योत्तम्भनी
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085/01_satyenottabhitA_bhUmiH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
+
 सत्ये᳓नो᳓त्तभिता भू᳓मिस्  
 सू᳓र्येणो᳓त्तभिता द्यौः᳓ ।  
 ऋते᳓नाऽऽदित्या᳓स् ति᳓ष्ठन्ति  
-दिवि᳓ सो᳓मो अ᳓धि श्रितः᳓ ।+++(५)+++
+दिवि᳓ सो᳓मो अ᳓धि श्रितः᳓ ।+++(५)+++  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/01_satyenottabhitA_bhUmiH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/01_satyenottabhitA_bhUmiH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -286,12 +294,12 @@ Durch die Wahrheit wird die Erde emporgehalten, durch die Sonne wird der Himmel 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. By truth is the earth established (*ut-stabh*); by the sun is the sky  
 established; by righteousness the Ādityas stand; Soma is set (*śritá*)  
 upon the sky.
 
-##### Notes
+**Notes**
 The verse is RV. x. 85. 1, without variant. The *pada*-text also reads  
 *úttabhitā*, by Prāt. iv. 62, the *s* being omitted by ii. 18. Kāuś.  
 directs vss. 1 and 23 to be used in preparing the sacrificial fire, at  
@@ -348,15 +356,25 @@ Durch Wahrheit steht die Erde fest, | der Himmel durch den Sonnengott, | durch R
 पदार्थान्वयभाषाः -  (भूमिः सत्येन-उत्तभिता) पृथिवीरूपे भूभक्तिः खल्वग्निना “अग्निमुपदिशन् वाचेदं सत्यमिति” [जै० १।१३] “कल्माषग्रीवो रक्षिता” कठिनीकृता “उत्तम्भनम्-उत्कृष्टं प्रतिबन्धनम्” (यजु० ४।३६ दयानन्दः) (द्यौः सूर्येण उत्तभिता) प्रकाशात्मिका नक्षत्रतारामयी सृष्टिः सूर्येण प्रकाशपिण्डेव खलूद्द्योतिता (आदित्याः-ऋतेन तिष्ठति) आदानशक्तिमन्तः किरणाः “आदित्याः किरणाः” [अथर्व० १४।१।२ भाष्यभूमिका-दयानन्दः] यद्वा मासाः सूर्येण “ऋतेन सूर्येण” [यजु० १४।११ भाष्यभूमिका दयानन्दः] स्थिरीभवन्ति (सोमः-दिवि-अधिश्रितः) सोमः सोम्य उत्पादकधर्मः सूर्येऽधिष्ठितः ॥१॥
 </details>
 </details>
+
 </div>
+
+## वाहाव् उत्तराभ्यां युनक्ति
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/006/01_yunjanti_bradhnamaruShaM.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
+
 युञ्ज᳓न्ति ब्रद्ध्न᳓म्+++(=महान्तम्)+++ अरुष᳓ञ्+++(=गन्तारं)+++  
 च᳓रन्तम् प᳓रि तस्थु᳓षः ।  
-+++(यावद्)+++ रो᳓चन्ते रोचना᳓ दिवि᳓ ।+++(र५)+++
++++(यावद्)+++ रो᳓चन्ते रोचना᳓ दिवि᳓ ।+++(र५)+++  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/006/01_yunjanti_bradhnamaruShaM.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/006/01_yunjanti_bradhnamaruShaM.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -860,15 +878,23 @@ Sie schirren an das rothe Ross, das umläuft um das stehende, Am Himmel glänzt 
 टिप्पणी:   जे युरोप देशवासी मोक्षमूलर साहेब इत्यादींनी या मंत्राचा अर्थ - घोड्याचा रथ जोडण्यासाठी असा केलेला आहे, तो योग्य नाही. याचे खंडन भूमिकेमध्ये लिहिलेले आहे, तेथे पाहावे. ॥ १ ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/030/07_yogeyoge_tavastaraM.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
+
 +++(रथादि)+++यो᳓गेयोगे तव᳓स्+++(=गति[वत्])+++तरव्ँ  
 वा᳓जेवाजे हवामहे ।  
 +++(वयं स्तोतृत्वेन)+++ स᳓खाय+++(ः)+++ इ᳓न्द्रम् ऊत᳓ये ।+++(५)+++
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/030/07_yogeyoge_tavastaraM.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/030/07_yogeyoge_tavastaraM.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1275,11 +1301,11 @@ Indra, der bei jedem Unternehmen der Stärkere ist, bei jedem Entscheidungskampf
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. We, companions, call to aid Indra the very mighty at every  
 conjuncture, in every contest (? *vā́ja*).
 
-##### Notes
+**Notes**
 This verse is, without variant, RV. i. 30.7; also found in SV. (i. 163;  
 ii. 93), VS. (xi. 14), TS. (in iv. 1. 2¹), MS. (in ii. 7. 2), ⌊MP. i. 6.  
 3⌋. *Sákhāyas*, in **c**, which might be either nominative or vocative,  
@@ -1346,16 +1372,25 @@ In jeder Arbeit, jedem Kampf, o Freunde, rufen Indra wir, Den kräftigsten zur H
 भावार्थभाषाः -  या मंत्रात श्लेषालंकार आहे. माणसांनी परस्पर मैत्री करून प्राप्त पदार्थांचे रक्षण करून सर्वत्र विजय मिळविला पाहिजे. परमेश्वर व सेनापती यांचा सदैव आश्रय घेतला पाहिजे व याचे स्मरण केले पाहिजे की वरील आश्रयानेच उत्तम कार्यसिद्धी होते. इतकेच नव्हे तर विद्या व पुरुषार्थ त्यासाठीच केला पाहिजे. ॥
 </details>
 </details>
+
 </div>
+
+## आरोहन्तीम् उत्तराभिर् अभिमन्त्रयते
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_06/04_sukiMshukaM_shalmalim.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
+
 सुकिंशुकं᳓ शल्मलिं᳓ विश्व᳓रूपं  
 हि᳓रण्यवर्णं सुवृ᳓तं सुचक्र᳓म् ।  
 आ᳓ रोह +++(देवि)+++ वध्व् अमृ᳓तस्य लोकं᳓  
 स्योनं᳓ प᳓त्ये वहतुं᳓ कृणुष्व ॥२०
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/20_sukiMshukaM_shalmaliM.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/20_sukiMshukaM_shalmaliM.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1704,8 +1739,11 @@ Besteige, o Suriā, den Wagen, der mit schönen Kimçuka-Blüten geschmückt und
 पदार्थान्वयभाषाः -  (सूर्ये) हे तेजस्विनि वधु ! त्वं (सुकिंशुकं शल्मलिम्) सुकाशकं सुदीप्तं शन्नमलं नष्टमलं यद्वोपमायां सुपुष्पितं पलाशमिव तथा शोभनशरं शोभनशाखादण्डकं शाल्मलिवृक्षमिव (विश्वरूपम्) सर्वरूपवन्तं (हिरण्यवर्णम्) सुवर्णवर्णकं (सुवृतं सुचक्रम्) शोभनवर्तनम्-शोभनगमनागमनवन्तं शोभनचक्रवन्तं गृहस्थरथम् (अमृतस्य लोकम्) अमृतस्य स्थानमिव (स्योनम्) सुखरूपं (वहतुम्) विवाहं गृहस्थाश्रमं (पत्ये कृणुष्व) पत्ये-वराय कुरु-सम्पादय ॥२०॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_06/05_uduttaramArohantI_vyasyantI.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 उ᳓दुत्तर᳓म् आरो᳓हन्ती  
@@ -1714,8 +1752,11 @@ Besteige, o Suriā, den Wagen, der mit schönen Kimçuka-Blüten geschmückt und
 प्रज᳓या च विरा᳓ड् भव ।+++(५)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_06/05_uduttaramArohantI_vyasyantI.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_06/05_uduttaramArohantI_vyasyantI.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1745,16 +1786,24 @@ Besteige, o Suriā, den Wagen, der mit schönen Kimçuka-Blüten geschmückt und
 उदिति । उत्तरं श्रेष्ठं रथं उदारोहन्ती ऊर्ध्वमारोहन्ती पृतन्यतः योद्धुकामान् व्यस्यन्ती विविधं क्षिपन्ती पत्युः मम मूर्धानं आरोह प्रधानभूता भव प्रजया च विराड्भव विराडिति दशाक्षरवतः छन्दसो नाम । तथा हि श्रुतिः “दश संपद्यन्ते दशाक्षरा विराट्” इति । यथाविराट्छन्दो दशाक्षरवद्भवति तथा त्वं दशपुत्रा भवेत्यर्थः विराजमाना वा भव ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085/46_samrAjnI_shvashure.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
+
 सम्रा᳓ज्ञी श्व᳓शुरे भव  
 सम्रा᳓ज्ञी श्वश्रुवां᳓ भव ।  
 न᳓नान्दरि सम्रा᳓ज्ञी भव  
-सम्रा᳓ज्ञी अ᳓धि देवृ᳓षु ।+++(५)+++
+सम्रा᳓ज्ञी अ᳓धि देवृ᳓षु ।+++(५)+++  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/46_samrAjnI_shvashure.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/46_samrAjnI_shvashure.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -2004,8 +2053,11 @@ Sei Oberherrin über den Schwäher, Oberherrin über die Schwieger, Oberherrin �
 पदार्थान्वयभाषाः -  (श्वशुरे सम्राज्ञी भव) हे वधु ! त्वं श्वशुरे मम पितरि तदन्तरे स्वव्यवहारेण सम्राज्ञीव सम्यग्राजमाना भव (श्वश्र्वां सम्राज्ञी भव) मम मातरि-मातुरन्तःकरणेऽपि सम्राज्ञीव विराजमाना भव (ननान्दरि सम्राज्ञी भव) मम स्वसरि स्वसुरन्तरे सम्राज्ञीव राजमाना भव (देवृषु-अधि सम्राज्ञी) मम भ्रातृषु खल्वपि सम्राज्ञीव राजमाना भव ॥४६॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_06/07_snuShANAM_shvashurANAm.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 स्नुषा᳓णाँ श्व᳓शुराणां  
@@ -2014,8 +2066,11 @@ Sei Oberherrin über den Schwäher, Oberherrin über die Schwieger, Oberherrin �
 सजाता᳓नां विरा᳓ड् भव ।+++(५)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_06/07_snuShANAM_shvashurANAm.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_06/07_snuShANAM_shvashurANAm.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2045,8 +2100,13 @@ Sei Oberherrin über den Schwäher, Oberherrin über die Schwieger, Oberherrin �
 एतदेव पुनरुच्यते - स्नुषाणामिति ॥ अस्मद्नृहे यास्स्नुषाः तासां श्वशुराणां श्वशुरस्य तद्भातृणां च प्रजायाश्च तव आगमिन्याः धनस्य च मदीयस्य पतीनां च पत्युर्मम मत्स्थानीयानां च देवृणां च देवराणां च अन्येषां च सजातानां गृहे मया सह जातानां विराट् ईश्वरा भव ॥
 </details>
 </details>
+
 </div>
+
+## सूत्रे वर्त्मनोर् व्यवस्तृणाति
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_06/08_nIlalohite_bhavataH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 नीललोहिते᳓ +++(सूत्रे)+++ भवतः  
@@ -2055,8 +2115,11 @@ Sei Oberherrin über den Schwäher, Oberherrin über die Schwieger, Oberherrin �
 +++(एकतरेण?)+++ प᳓तिर् बन्धे᳓षु बध्यते ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/28_nIlalohitaM_bhavati.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/28_nIlalohitaM_bhavati.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -2354,11 +2417,11 @@ Dunkelblau und rot ist es, der Zauber, die Ansteckung malt sich darin. Es gedeih
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 26. It becomes blue-red; \[as\] witchcraft, infection, it is driven away  
 (?); her relations (*jñātí*) thrive; her husband is bound in bonds.
 
-##### Notes
+**Notes**
 Is RV. X. 85. 28, without variant. *Vy àjyate* is translated as coming  
 from root *aj* instead of *añj*, 'is smeared.' Pāda **a** perhaps refers  
 to the bloody discoloration of the garment; **d** to its ill effects if  
@@ -2403,16 +2466,24 @@ Dunkelroth ist die Farbe, die sich anhängende Hexe wird fortgetrieben; es gedei
 पदार्थान्वयभाषाः -  (नीललोहितं भवति) यदा नीलवर्णयुक्तं रक्तं रजो भवति कन्या रजस्वला भवति, तदा (आसक्तिः कृत्या व्यज्यते) पतिकामवासना क्रिया सफला भवति (अस्याः-ज्ञातयः-वर्धन्ते) अस्या वध्वाः-ज्ञातयः सन्ततयो वर्धन्ते, तदैव (पतिः-बन्धेषु बध्यते) पतिर्बन्धनेषु-कर्तव्यबन्धनेषु बध्यते ॥२८॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085/31_ye_vadhvashchandraM.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
+
 ये᳓ वद्ध्व᳓श् चन्द्रं᳓+++(=आह्लादकं)+++ वहतुं᳓+++(=स्त्रीधनं)+++  
 य᳓क्ष्मा य᳓न्ति ज᳓नाँ अ᳓नु ।  
 पु᳓नस् ता᳓न् यज्ञि᳓या देवा᳓  
-न᳓यन्तु य᳓त आ᳓गताः ।+++(र४)+++
+न᳓यन्तु य᳓त आ᳓गताः ।+++(र४)+++  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/31_ye_vadhvashchandraM.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/31_ye_vadhvashchandraM.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -2716,11 +2787,11 @@ Die Krankheiten, welche dem glänzenden Brautzug der jungen Frau aus der Fremde 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 10. What *yákṣmas* go to the bride's brilliant (*candrá*) car among the  
 people, let the worshipful gods conduct those back whence they came.
 
-##### Notes
+**Notes**
 The verse is RV. x. 85. 31; RV. reads in **b** *jánād ánu*. The Āpast.  
 text (Wint., p. 67 ⌊MP. i. 6. 9⌋) has the same verse. ⌊The Anukr. calls  
 the vs. *yakṣmanāśanī*.⌋
@@ -2747,16 +2818,24 @@ Die Krankheiten, welche von ihrem Stamme her dem glänzenden Zuge der Braut nach
 - गान्धारः
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085/32_mA_vidanparipanthino.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
+
 मा᳓ विदन् परिपन्थि᳓नो  
 य᳓ आसी᳓दन्ति द᳓म्पती ।  
 सुगे᳓भिर् दुर्ग᳓म् +++(तौ)+++ अ᳓तीताम्  
-अ᳓प द्रा+++(द्रव)+++न्त्व् अ᳓रातयः ।
+अ᳓प द्रा+++(द्रव)+++न्त्व् अ᳓रातयः ।  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/32_mA_vidanparipanthino.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/32_mA_vidanparipanthino.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -3050,12 +3129,12 @@ Nicht sollen Wegelagerer, die auflauern, die Ehegatten antreffen. Auf guten Wege
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 11. Let not the waylayers who pursue (*ā-sad*) \[them\] find the two  
 spouses; let them go over what is difficult by an easy \[road\]; let the  
 niggards run away.
 
-##### Notes
+**Notes**
 Is RV. x. 85. 32, whose only variant is *sugébhis* in **c**. We had  
 **a** as xii. 1. 32 **d**, and **d** as vi. 129. 1-3 **d**. MB. (i. 3.  
 12) and Āpast. (Wint., p. 67 ⌊MP. i. 6. 10⌋) have the RV. reading. The  
@@ -3104,8 +3183,11 @@ Nicht mögen Wegelagerer, welche im Hinterhalte liegen, das Ehepaar erreichen, a
 पदार्थान्वयभाषाः -  (दम्पती ये-आसीदन्ति) भार्यापती वधूवरौ प्रति ये-आक्रामन्ति (परिपन्थिनः) पर्यवस्थातारश्चौरा इव रोगाः (मा विदन्) न प्राप्नुयुः (सुगेभिः-दुर्गम्-अतीताम्) सुखप्रदैराचरणैर्दुःखप्रदं कारणं परिगच्छतां (अरातयः-अपद्रान्तु) न दातारोऽपि तु रसरक्तादीनां ग्रहीतारः शोषयितारस्ते रोगा दूरं गच्छन्तु ॥३२॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_06/11_sugam_panthAnamAruxamariShTa2m.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
 सुगं᳓ प᳓न्थानम् आ᳓रुक्ष+++(ह)+++म्  
@@ -3114,8 +3196,11 @@ Nicht mögen Wegelagerer, welche im Hinterhalte liegen, das Ehepaar erreichen, a
 अन्ये᳓षां विन्द᳓ते व᳓सु ॥ (6)
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_06/11_sugam_panthAnamAruxamariShTa2m.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_06/11_sugam_panthAnamAruxamariShTa2m.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3144,8 +3229,8 @@ Nicht mögen Wegelagerer, welche im Hinterhalte liegen, das Ehepaar erreichen, a
 
 सुगमिति ॥ सुखेन गम्यते यस्मिन् पथि तं सुगं पन्थानं आरुक्षं आरूढवानस्मि न विद्यते रेषणं यत्र तं अरिष्टं स्वस्तिवाहनं अविनाशीनि वाहनानि यत्र । यस्मिंश्च पथि वीरः अस्मदीयो रक्षिता न रिष्यति रिष्टो न भवति, न केवलं न रिष्यति किन्तु अन्येषां परिपन्थिनामेव वसु धनं विन्दते तं पन्थानमारुक्षमिति ॥
 
-
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डमन्त्रव्याख्याने षष्ठः खण्डः ॥
 </details>
 </details>
+
 </div>

@@ -2,15 +2,25 @@
 title = "१.१० विवाहः - दण्डोत्थापनम् (उदीर्ष्वातः)"
 +++
 
+## ब्रह्मचर्यम् होमः समावेशनं च
+
+### दण्डोत्थापनमन्त्रः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085/22_udIrShvAto_vishvAvaso.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
+
 उदीर्ष्वा᳓ऽतो विश्वावसो +++(गन्धर्व)+++  
 न᳓मसेडामहे त्वा ।  
 अन्या᳓म् इच्छ प्रफर्व्यँ᳙+++(=प्रथमवयसं)+++  
-सञ्जायां᳓ प᳓त्या सृज ।
+सञ्जायां᳓ प᳓त्या सृज ।  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/22_udIrShvAto_vishvAvaso.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/22_udIrShvAto_vishvAvaso.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -87,7 +97,7 @@ sr̥ja ← √sr̥j- (root)
 <details><summary>मूलम् - शाकलम्</summary>
 
 उदी॒र्ष्वातो॑ विश्वावसो॒ नम॑सेळा महे त्वा ।  
-अ॒न्यामि॑च्छ प्रफ॒र्व्यं१॒॑ सं जा॒यां पत्या॑ सृज ॥
+अ॒न्यामि॑च्छ प्रफ॒र्व्यं१॒॑ सं जा॒यां पत्या॑ सृज ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -101,6 +111,7 @@ sr̥ja ← √sr̥j- (root)
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - ईर्ष्व (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अ᳓तः (निपाता आद्युदात्ताः फि॰ ४.१२)
+- विश्व-वसो (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - न᳓मसा (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - ईळामहे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
@@ -286,17 +297,23 @@ Erhebe dich von hier, o Viçvāvasu, wir verehren dich in Demuth; eine andere ü
 पदार्थान्वयभाषाः -  (विश्वावसो) हे विश्वस्मिन् वसितः ! वर ! (त्वा नमसा-ईळामहे) त्वां सत्कारेण प्रशंसामः-प्रशंसामि (अतः-उत् ईर्ष्व) त्वमतः-उद्गच्छ (अन्यां-प्रफर्व्यं जायाम्-इच्छ) भिन्नगोत्रां सुकुमारीं फरफरं कुर्वतीं मां जायां वाञ्छ (पत्या संसृज) त्वया पत्या सह संसृजामि सङ्गच्छे ‘पुरुषव्यत्ययेन मध्यमः’ ॥२२॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_10/02_udIrShvAtaH_pativatI.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
+
 उ᳓दीर्ष्व+++(=उद्गच्छ)+++ +अ᳓तः प᳓तिवती ह्य्+ए᳙षा᳓  
 विश्वा᳓वसुं न᳓मसा गीर्भि᳓र् **ईट्टे**+++(=याचे)+++ ।  
 अन्या᳓म् **इच्छ** पितृ-ष᳓दं व्य᳙क्तां  
-स᳓ ते भागो᳓ जनु᳓षा त᳓स्य **विद्धि** ॥  
-
+स᳓ ते भागो᳓ जनु᳓षा त᳓स्य **विद्धि** ॥
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/21_udIrShvAtaH_pativatI.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/21_udIrShvAtaH_pativatI.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -390,7 +407,7 @@ viddhi ← √vid- 2 (root)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-उदी॒र्ष्वातः॒ पति॑वती॒ ह्ये॒३॒॑षा वि॒श्वाव॑सुं॒ नम॑सा गी॒र्भिरी॑ळे ।  
+उदी॒र्ष्वातः॒ पति॑वती॒ ह्ये॒३॒॑षा वि॒श्वाव॑सुं॒ नम॑सा गी॒र्भिरी॑ळे ।  
 अ॒न्यामि॑च्छ पितृ॒षदं॒ व्य॑क्तां॒ स ते॑ भा॒गो ज॒नुषा॒ तस्य॑ विद्धि ॥
 </details>
 
@@ -706,8 +723,13 @@ Erhebe dich von hier; denn diese ist vermählt; ich ehre dich, Viçvāvasu, ehrf
 पदार्थान्वयभाषाः -  (विश्वावसुं नमसा गीर्भिः-ईडे) अहं वधूः विश्वस्मिन् मनसि वसितारं त्वां पतिं सत्कारेण प्रशस्तवाग्भिश्च स्तौमि-प्रशंसामि (अतः) अस्मात् स्थानात् (उत् ईर्ष्व) उद्गच्छ स्वगृहे नय माम् (एषा हि पतिवती) एषां ह्यहं पतिवती जाता त्वया सह (अन्याम्-इच्छ) स्वगोत्रभिन्नां मामिच्छ प्रीणीहि (पितृषदं व्यक्ताम्) पितृकुलसभायां व्यक्तां कृत्वा तुभ्यं दत्तास्मि (ते सः-भागः) तव भागः सः (तस्य जनुषा विद्धि) तस्य पत्नीरूपस्य भागस्य द्वितीयेन जन्मना “जनुषा द्वितीयेन जन्मना” [ऋ० ५।१९।१४ दयानन्दः] निजद्वितीय-जन्मरूपपुत्रेण हेतुना जानीहि मां स्वीकुरु ॥२१॥
 </details>
 </details>
+
 </div>
+
+### शेष-होम-मन्त्राः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_10/03_agne_prAyashchitte.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 अ᳓ग्ने प्रायश्+++(=विनाश)+++-चित्ते+++(=सन्धातः)+++!  
@@ -715,10 +737,14 @@ Erhebe dich von hier; denn diese ist vermählt; ich ehre dich, Viçvāvasu, ehrf
 ब्राह्मण᳓स् त्वा नाथ᳓-कामः प्र᳓पद्ये।  
 या᳓ऽस्यां᳓ पतिघ्नी᳓ तनूः᳓  
 प्रजाघ्नी᳓ पशुघ्नी᳓ लक्ष्मिघ्नी᳓,  
-जारघ्नी᳓म् अस्यै ता᳓ङ् कृणोमि स्वा᳓हा ।+++(र५)+++
+जारघ्नी᳓म् अस्यै ता᳓ङ् कृणोमि स्वा᳓हा ।+++(र५)+++  
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_10/04_vAyo_prAyashchitte.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 वा᳓यो प्रायश्चित्ते! त्व᳓न् देवा᳓नां प्रा᳓यश्चित्तिर् असि।  
@@ -726,9 +752,13 @@ Erhebe dich von hier; denn diese ist vermählt; ich ehre dich, Viçvāvasu, ehrf
 या᳓ऽस्यां᳓ पतिघ्नी᳓ तनूः᳓  
 प्रजाघ्नी᳓ पशुघ्नी᳓ लक्ष्मिघ्नी᳓,  
 जारघ्नी᳓म् अस्यै ता᳓ङ् कृणोमि स्वा᳓हा ।+++(र५)+++
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_10/05_Aditya_prAyashchitte.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 आ᳓दित्य प्रायश्चित्ते!  त्व᳓न् देवा᳓नां प्रा᳓यश्चित्तिर् असि।  
@@ -736,19 +766,27 @@ Erhebe dich von hier; denn diese ist vermählt; ich ehre dich, Viçvāvasu, ehrf
 या᳓ऽस्यां᳓ पतिघ्नी᳓ तनूः᳓  
 प्रजाघ्नी᳓ पशुघ्नी᳓ लक्ष्मिघ्नी᳓,  
 जारघ्नी᳓म् अस्यै ता᳓ङ् कृणोमि स्वा᳓हा ।+++(र५)+++
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_10/06_prajApati_prAyashchitte.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 प्र᳓जापते प्रायश्चित्ते!  
 त्व᳓न् देवा᳓नां प्रा᳓यश्चित्तिर् असि।  
 या᳓ऽस्यां᳓ पतिघ्नी᳓ तनूः᳓  
 प्रजाघ्नी᳓ पशुघ्नी᳓ लक्ष्मिघ्नी᳓,  
-जारघ्नी᳓म् अस्यै ता᳓ङ् कृणोमि स्वा᳓हा ।+++(र५)+++
+जारघ्नी᳓म् अस्यै ता᳓ङ् कृणोमि स्वा᳓हा ।+++(र५)+++  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_10/03_agne_prAyashchitte.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_10/03_agne_prAyashchitte.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -787,8 +825,11 @@ Erhebe dich von hier; denn diese ist vermählt; ich ehre dich, Viçvāvasu, ehrf
 अत शेष होममन्त्राः - अग्ने प्रायश्चित्त इति ॥ प्रायो विनाशः चित्तिः सन्धानं हे प्रायश्चिते । विनष्टस्य कर्मणः सन्धातः हे अग्ने । देवानां मध्ये त्वं प्रायश्चित्तिरसि । ततश्च नाथकामः अहं ब्राह्मणः त्वां प्रपद्ये । या अस्यां वध्वां पतिघ्नी तनू पाणिरेखादिः या च प्रजाघ्नी या च पशुघ्नी या च लक्ष्मिघ्नी छान्दसो हृस्वः अस्यै अस्याः तनूं जारघ्नीं कृणोमि करोमि । इदं मे चिकीर्षितं, तेन त्वां प्रपद्ये । एतेन उत्तरास्त्रयो व्याख्याताः । मध्यमयोश्च त्वं देवानाम् इत्यादेरनुषङ्गः ॥
 </details>
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_10/04_vAyo_prAyashchitte.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_10/04_vAyo_prAyashchitte.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -822,8 +863,11 @@ Erhebe dich von hier; denn diese ist vermählt; ich ehre dich, Viçvāvasu, ehrf
 - स्वा᳓हा (*TS*-875, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_10/05_Aditya_prAyashchitte.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_10/05_Aditya_prAyashchitte.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -857,8 +901,11 @@ Erhebe dich von hier; denn diese ist vermählt; ich ehre dich, Viçvāvasu, ehrf
 - स्वा᳓हा (*TS*-875, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_10/06_prajApati_prAyashchitte.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_10/06_prajApati_prAyashchitte.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -892,8 +939,11 @@ Erhebe dich von hier; denn diese ist vermählt; ich ehre dich, Viçvāvasu, ehrf
 - स्वा᳓हा (*TS*-875, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_10/07_prasavashchopayAmashcha_kATashchArNavashcha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 प्रसव᳓श्+++(=अनुज्ञा)+++ चोपयाम᳓श्+++(=पृथिवी)+++ च  
@@ -908,8 +958,11 @@ Erhebe dich von hier; denn diese ist vermählt; ich ehre dich, Viçvāvasu, ehrf
 त᳓म् एषाञ् ज᳓म्भे+++(=दन्ते)+++ दध्मस् स्वा᳓हा ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_10/07_prasavashchopayAmashcha_kATashchArNavashcha.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_10/07_prasavashchopayAmashcha_kATashchArNavashcha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -961,8 +1014,11 @@ Erhebe dich von hier; denn diese ist vermählt; ich ehre dich, Viçvāvasu, ehrf
 प्रसवश्चेति ॥ प्रसवः अनुज्ञा, उपयामः पृथिवी इयं वा उपयामः इति श्रुतेः, काटः लिङ्गरूपः रुद्रः “नमः काट्याय” । इति दर्शनात् अर्णवः उदन्वान् हृदादिः, धर्णासिः गृहं, द्रविणं धनं बलं वा, भगः आदित्यानामन्यतमः सौभाग्यं वा उदयं मामको भगः इति दर्शनात्, अन्तरिक्षं प्रसिद्धं सिन्धुः नदी समुद्रः प्रसिद्धः सरस्वान् देवताविशेषः अन्वारम्भणीयायां दृष्टः पीपिवांसं सरस्वतः दिव्यं सुपर्णम् इति च विश्वव्यचाः इन्द्र इत्याहुः विश्वव्यचसप्रवतं मतीनाम् इति दर्शनात् एतेषां स्वरूपेण अधिष्ठा तृद्वारेण च यथासम्भवं देवतात्वम् । तेशब्दस्यान्वयसिद्ध्यर्थं ये शब्दोऽध्याहार्यः । ये ते अनुक्रान्ताः देवाः एषां जम्भे दन्तनामैतत् जातावे कवचनम्, दन्तेषु भक्षणाय दध्मः प्रक्षिपामः । कम्? यं द्विष्मः यश्च नो द्वेष्टि तम् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_10/08_madhushcha_mAdhavashcha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 म᳓धुश् च मा᳓धवश् च  
@@ -976,8 +1032,11 @@ Erhebe dich von hier; denn diese ist vermählt; ich ehre dich, Viçvāvasu, ehrf
 त᳓म् एषाञ् ज᳓म्भे+++(=दन्ते)+++ दध्मस् स्वा᳓हा ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_10/08_madhushcha_mAdhavashcha.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_10/08_madhushcha_mAdhavashcha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1029,8 +1088,11 @@ Erhebe dich von hier; denn diese ist vermählt; ich ehre dich, Viçvāvasu, ehrf
 मधुश्चेति ॥ वसन्तादीनां षण्णामृतूनां द्वौद्वौ मासौ मध्वादयः । ते इत्यादि पूर्ववत् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_10/09_chittancha_chittishchAkUtanchAkUtishchAdhItanchAdhItishcha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 चित्त᳓ञ् च चि᳓त्तिश् च+  
@@ -1044,8 +1106,11 @@ Erhebe dich von hier; denn diese ist vermählt; ich ehre dich, Viçvāvasu, ehrf
 त᳓म् एषाञ् ज᳓म्भे+++(=दन्ते)+++ दध्मस् स्वा᳓हा ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_10/09_chittancha_chittishchAkUtanchAkUtishchAdhItanchAdhItishcha.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_10/09_chittancha_chittishchAkUtanchAkUtishchAdhItanchAdhItishcha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1098,15 +1163,23 @@ Erhebe dich von hier; denn diese ist vermählt; ich ehre dich, Viçvāvasu, ehrf
 चित्तं चेति । चित्तं अन्तः करणं , चित्तिः तद्व्यापारः आकूतं अभिप्रेतं आकूतिः अभिप्रायः अधीतं अध्यापनं, अधीतिः अध्ययनं विज्ञातविज्ञाने प्रसिद्धे,नाम च क्रतुश्चेति नामरूपे विवक्षिते क्रियत इति क्रतुः । दर्शपूर्णमासौ प्रसिद्वौ । एतेषां देवतात्वं पूर्ववत् । ते इत्यादि च पूर्ववत् ॥
 </details>
 </details>
+
 </div>
+
+### वध्वाश् शिरस्य् आज्यशेषानयनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_10/10_bhUssvAhA_bhuvassvAhA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 भू᳓स् स्वा᳓हा, भु᳓वस् स्वा᳓हा, सु᳓वस् स्वा᳓होँ᳓ स्वा᳓हा ॥ (10)
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_10/10_bhUssvAhA_bhuvassvAhA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_10/10_bhUssvAhA_bhuvassvAhA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1129,8 +1202,8 @@ Erhebe dich von hier; denn diese ist vermählt; ich ehre dich, Viçvāvasu, ehrf
 
 भूस्स्वाहेत्यादिभिः चतुर्भिः वध्वाश्शिरस्याज्यशेषानयनत् - भूस्स्वाहेति ॥ भूरादयः त्रयो लोकाः । ओमिति ब्रह्म ॥
 
-
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डमन्त्र व्याख्याने दशमः खण्डः
 </details>
 </details>
+
 </div>

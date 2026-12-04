@@ -1,9 +1,11 @@
 +++
 title = "२.१६ श्वग्रह-शङ्खग्रहावोक्षणादि (कूर्कुरः)"
-
 +++
 
+## श्वग्रह-गृहीतस्यावोक्षणमन्त्राः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_16/01_kUrkurassukUrkuraH_kUrkuro.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 कूर्कुर᳓स्+++(=श्वा)+++ सुकूर्कुरः᳓  
@@ -12,8 +14,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 +++(कुतः - )+++ तृती᳓यस्या इतो᳓ दिवः᳓ ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/01_kUrkurassukUrkuraH_kUrkuro.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/01_kUrkurassukUrkuraH_kUrkuro.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -40,8 +45,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 श्वग्रहगृहीतस्यावोक्षणमन्त्राः - कूर्कृर इति ॥ कूर्कुरः शुन एतन्नाम । सुकूर्कुरः सुष्ठु कूर्कुर इति शब्दस्य कर्ता । एवम्भूत एकश्श्वा । वालबन्धनश्चापर कूर्कुरः वालेन योऽन्यान् बध्नाति । उपरिष्टात् उपरिलोकात् यत् सुपां सुलुक् इति सोर्लुक् । यः एजाय एतेर्लिटि छान्दसो जकारः एयाय आगच्छति । कुत उपरिष्टात्? तृतीयस्या इतः दिवः अस्य लोकस्य तृतीया द्यौः मध्ये अन्तरिक्षम् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_16/02_aulaba_ittamupAhva.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 औ᳓लब इ᳓त् त᳓म् उपा᳓ह्वयथ-  
@@ -50,8 +58,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 ह धावति समुद्र᳓म्+++(→अन्तरिक्षं)+++ अवचा᳓कशत्+++(=पश्यन्)+++ ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/02_aulaba_ittamupAhva.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/02_aulaba_ittamupAhva.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -84,8 +95,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 औलव इति उलवस्यापत्यं औलवः । प्रत्येकं सम्बन्धादेकवचनम् । इच्छब्दोऽनर्थकः । तं श्वानं उपाह्वयथ । लोडर्थे लट् । उपशब्दोऽपेत्यस्यार्थे । उपाह्वयथ । यथा इतः अपगतो भवति तथा शब्दानुच्चारयत हे परिचारकाः । मदीया इत्यर्थः । आर्जीन् ऊर्जेः पुत्राश्चान्यानु उपाह्वयतेत्येव के पुनस्ते? श्यामः श्यामवर्णः शबलः शबलवर्णः अधोरामः अधोभागे कृष्णवर्णः उलुम्बलः उरुबलः ऋजेः पुत्रा एते चत्वारः तेषामेतानि नामानि अन्वर्थानि । अथ सारमेयः सरमानाम देवशुनी तस्या अपत्पं सारमेयः अपरश्श्वा । हशब्दोऽनर्थकः । धावति आधावति समुद्रं अन्तरिक्षं अवचाकशत् । पश्यन् ।
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_16/03_bibhranniShkancha_rukmancha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 बि᳓भ्रन् निष्क᳓ञ् च रुक्म᳓ञ् च  
@@ -94,8 +108,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 **सृजै᳓कव्रात्य+++(=एकगण्य)+++ सृजच्** छ᳓त्+++(छि →भर्त्सनम्)+++ ।+++(४)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/03_bibhranniShkancha_rukmancha.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/03_bibhranniShkancha_rukmancha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -128,8 +145,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 बिभ्रन्निति ॥ बिभ्रत् धारयन् निष्कं च रुक्मं च आभरणे । शुनामग्रं प्रधानं सुवीरिण इति तस्य नाम । तं प्रत्याह - हे सुबीरिण । सृजसृज इमं बालं विसृज हे शुनक अतिभक्षक सृज विसृज एकव्रात्य एकस्मिन् व्राते गणे शुनां मध्येप्रधान सुवीरिणस्यैवैते विशेषणे । सृज विसृज छत् भर्त्सन शब्दोऽयम् । यथा लोके छि इति ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_16/04_tatsatyaM_yat.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 त᳓त् सत्यं᳓ य᳓त् -
@@ -145,8 +165,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 +++(तथेमम् बाधसे।)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/04_tatsatyaM_yat.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/04_tatsatyaM_yat.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -203,8 +226,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 तत्सत्यमिति ॥ अत्रेतिहासमाचक्षते - असुरा देवगवीरपहृत्य गिरिदुर्गे स्थापयित्वा द्वारमपिदधुः । तत इन्द्रः सरमापुत्रं सुवीरिणमाहूय अब्रवीत् । हे सुवीरिण । गत्वा जानीहि कैरापहृता गावः क्व तिष्ठन्तीति । ज्ञात्वा च अपहर्तृन् बाधयित्वा लब्ध्वैव गा आगच्छेति । स तथाऽकरोत् । तस्मै चागताय वरमदादिन्द्र इति । तदिदमत्रोच्यते- तत्सत्यं यत् त्वामिन्द्रः अब्रवीत् गाः अपहृताः स्पाशयस्व । स्पश बाधनस्पर्शनयोः, इह तु बाधनपूर्वके लाभे द्रष्टव्यः । बाधित्वा लभस्वेति त्वं च ताः स्पाशयित्वा बाधेन लब्ध्वा इन्द्रं प्रत्यागच्छः तं त्वा त्वां इन्द्रः अब्रवीत् अविद । छान्दसो विसर्ज नीयस्य लोपः अविदः लब्धवानसि । हा इति प्रश्नद्योतको निपातः तस्य प्रश्ने प्लुतः । ततस्त्वमिन्द्रमब्रवीः - अविदं हीति । अविदं लब्धवानस्मि । हीति अभ्युपगमं द्योतयति । पुनरिन्द्रोऽब्रवीत् वरं वृणीष्वेति । त्वं च पुरनब्रवीः कुमारमेवाहं वरं वृणे इति । कुमारानहं वा बाधेयेति । तदेतत्स्रर्वं सत्यम्, यदिदानी इमं बालं बाधसे । त्वं हि विगृह्य विकृष्य बहू प्लवसे आगच्छसि आकाश नदीं वा तरीस दिव आगच्छन् । तथा च बह्वृचाः सरमासूक्ते अधीयते - कथं रसाया अतरः पयांसि इति । रसा आकाशनदी । द्यामवचाकशत् आकाशं पश्यन् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_16/05_bibhranniShkancha_rukmancha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 बि᳓भ्रन् निष्क᳓ञ् च रुक्म᳓ञ् च  
@@ -213,8 +239,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 सृजै᳓कव्रात्य+++(=एकगण्य)+++ सृजच् छ᳓त्+++(छि →भर्त्सनम्)+++ ।+++(४)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/05_bibhranniShkancha_rukmancha.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/05_bibhranniShkancha_rukmancha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -247,18 +276,24 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 बिभ्रन्निष्कं चेति ॥ गतम् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_16/06_tatsatyaM_yatte.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 त᳓त् सत्यं᳓ य᳓त् ते सर᳓मा  
 माता᳓ लो᳓हितः पिता᳓ ।  
-  अमी᳓ ए᳓के सरस्यका᳓ अ᳓वधावत  
+अमी᳓ ए᳓के स᳓-रस्यका अ᳓वधावत  
 तृती᳓यस्या इतो᳓ दिवः᳓ ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/06_tatsatyaM_yatte.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/06_tatsatyaM_yatte.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -291,8 +326,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 तत्सत्यमिति ॥ तत् सत्यं यत्ते सरमा नाम माता रोहितो नाम पिता । अथान्ये श्वानः अमी यूयं एके केचित् सरस्यकाः सरसि भवाः रस्येन रसनीयेन मांसादिना वा सहिता अवधावति धावत । लकारस्य व्यत्ययः अधोमुखा आगच्छथ । कुतः? तृतीयस्या इतो दिवः ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_16/07_tekashcha_sasaramataNDashcha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 ते᳓कश् च ससरम-तण्ड᳓श् च  
@@ -303,8 +341,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 स᳓न्+++(→हन्ति)+++ त᳓क्षा हन्ति चक्री᳓ वो, +++(अतो)+++ न᳓ सीसरीदत+++(=उपसर्पत)+++ ।+++(र४)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/07_tekashcha_sasaramataNDashcha.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/07_tekashcha_sasaramataNDashcha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -350,8 +391,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 के पुनस्ते? तेक इति ॥ तेकः ससरमतण्डः तूलः वितूलः अर्जुनः लोहितः इति षट् । वः युष्माकं दुला नाम माता मन्थाकको नाम च पिता । अत्रागतान् वः अस्मत्परिचारकः तक्षा चक्री चक्रवान् आयुधहस्तः संहन्ति सम्यक् हनिष्यति अतश्च न सीसरीदत नोपसर्पत ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_16/08_Chadapehi_sIsarama.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 छ᳓द् अ᳓पेहि सीसरम सारमेय।  
@@ -359,8 +403,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 स᳓म् अ᳓श्वा +++(→~~अश्वा~~)+++ वृ᳓षणः+++(=वर्षणसमर्थाः बलवन्तः)+++ पदो᳓ न᳓+++(=इव)+++ सीसरीदत+++(=अपसर्पत)+++ ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/08_Chadapehi_sIsarama.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/08_Chadapehi_sIsarama.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -392,8 +439,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 इमावपरौ सरमायाः पुत्रौ सीसरमस्सीसरश्च । तौ प्रत्याह -छदपेहीति ॥ हे सीसरम । सारमेय अपेहि अपगच्छ । हे सीसर । सारमेय नमस्ते अस्तु समित्यस्याख्यातेन सम्बन्धः । अश्वाः मदीयाः वृषाणः वर्षणसमर्थाः बलवन्तः पदो न पादा इव संसीसरीदत । पुरुषव्यत्ययः संसर्पन्तु संसर्पतं युवा प्रतियद्यत्तागच्छथः ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_16/09_Chadapehi_sIsarama.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 छ᳓द् अ᳓पेहि सीसरम सारमेय।  
@@ -402,8 +452,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 न᳓ पु᳓रुषञ्+++(~~पुरुषं~~)+++ छ᳓त् ।+++(र५)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/09_Chadapehi_sIsarama.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/09_Chadapehi_sIsarama.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -436,8 +489,13 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 छदपेहीति ॥ गतम् । सर्वानेव शुनः प्रत्याह - श्वानमित् श्वानमेव श्वा यः कश्चिदिहागतः अदत् अत्तु न पुरुषं इमं कुमारम् । छत् भर्त्सनशब्दोऽयम् ॥
 </details>
 </details>
+
 </div>
+
+## शङ्खग्रह-गृहीतस्याभिमन्त्रणम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_16/10_ete_te.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 एते᳓ ते प्र᳓तिदृश्येते  
@@ -446,8 +504,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 मु᳓सलेना᳓ ऽवहन्म्य् उलू᳓खले ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/10_ete_te.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/10_ete_te.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -477,8 +538,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 शङ्खग्रहहगृहीतस्याभिमन्त्रणमन्त्रौ - एते इति ॥ ते प्रसिद्धे एते शङ्खग्रहाणां मातरौ प्रतिदृश्ये ते अवलोक्येते समानवसने सरूपवस्रे उभे, ते अहं उलूखले कृत्वा सारयेण सारमयेन दृढेनं मुसलेन अवहन्मि ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_16/11_hatashshankho_hatashshankhapitA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
 हत᳓श् शङ्खो᳓ हत᳓श् शङ्खपिता᳓  
@@ -486,8 +550,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 अ᳓प्य् एषाँ स्थप᳓तिर्+++(=स्वामी)+++ हतः᳓ ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/11_hatashshankho_hatashshankhapitA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/11_hatashshankho_hatashshankhapitA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -514,8 +581,13 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 हतश्शङ्ख इति ॥ शङ्खः शङ्खग्रहो हतः । शङ्खपिता हतः । शङ्खकुतुर्वकः कुतुर्वको हिंसकः कुत्सितः तुर्वकः, शङ्खश्चासौ कुतुर्वकश्च शङ्खकुतुर्वकः अयं च हतः । अप्येषां शङ्खानां स्थपतिः स्वामी हतः ॥
 </details>
 </details>
+
 </div>
+
+## उदकुम्भेन शिरस्तोऽवनयति
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_16/12_RShirbodhaH_prabodhassvapno.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १२ …{Loading}…</h2></summary>
 
 ऋ᳓षिर् बोधः᳓+++(=बोधायनगोत्रकृत्)+++ प्रबोध᳓स्  
@@ -524,8 +596,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 **मा᳓ भैषीर् न᳓ मरिष्यसि** ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/12_RShirbodhaH_prabodhassvapno.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/12_RShirbodhaH_prabodhassvapno.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -555,29 +630,47 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 उत्तरया उदकुम्भेन शिरस्तोऽवनयति -ऋषिर्बोध इति ॥ यस्य गोत्रं बोधायनः स बोध ऋषिः प्रबोधः प्रबुद्धता स्वप्नः स्वापः मातरिश्वायुः ते एते ते तव प्राणान् स्परिष्यन्ति पालयिष्यन्ति अतश्च न मरिष्यसि ततो मा भैषीः हे कुमार ।
 </details>
 </details>
+
 </div>
+
+## सर्पबलिः
+
+### उपक्रमः
+
+#### किंशुकहोमः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_16/13_jagdho_mashako_vitRuShTiH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १३ …{Loading}…</h2></summary>
 
-
 जग्धो᳓ मश᳓को, जग्धा᳓ वि᳓तृष्टिर्, जग्धो᳓ व्यद्ध्वरः᳓ स्वा᳓हा ।  
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_16/14_jagdho_vyaddhvaro_mashakaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १४ …{Loading}…</h2></summary>
 
-
 जग्धो᳓ व्यद्ध्वरो᳓,  जग्धो᳓ मश᳓को,  जग्धा᳓ वि᳓तृष्टिस् स्वा᳓हा ।  
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_16/15_jagdha_vitRuShTir_mashakaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १५ …{Loading}…</h2></summary>
 
-
 जग्धा᳓ वि᳓तृष्टिर्, जग्धो᳓ व्यद्ध्वरो᳓, जग्धो᳓ मश᳓कस् स्वा᳓हा ॥ +++(र५ विन्यासे ऽत्र सर्पाकृतिः)+++
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/13_jagdho_mashako_vitRuShTiH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/13_jagdho_mashako_vitRuShTiH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -600,8 +693,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 सर्पबलौ किंशुकहोममन्त्राः - जग्ध इति ॥ जग्धः भक्षितः मशकः तन्नामा सर्पः । एवं व्यध्वरः । वितृष्टिः सर्पः स्पष्टमन्यत् ॥
 </details>
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/14_jagdho_vyaddhvaro_mashakaH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/14_jagdho_vyaddhvaro_mashakaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -619,8 +715,11 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 - स्वा᳓हा (*TS*-875, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/15_jagdha_vitRuShTir_mashakaH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_16/15_jagdha_vitRuShTir_mashakaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -643,4 +742,5 @@ title = "२.१६ श्वग्रह-शङ्खग्रहावोक�
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डव्याख्याने द्वितीयप्रश्ने षोडशः खण्डः
 </details>
 </details>
+
 </div>

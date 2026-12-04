@@ -2,16 +2,22 @@
 title = "१.०२ विवाहः - वधूस्नपनादि (हिरण्यवर्णाः)"
 +++
 
+## स्नानम्
+
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarva-prastutiH/1_02_hiraNyavarNAsh_shuchayaH">
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/01/033_ApaH/01_hiraNyavarNAH_shuchayaH.md">
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled="" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/01/033_ApaH/01_hiraNyavarNAH_shuchayaH.md">
 <details open><summary><h6>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h6></summary>
+
 हि᳓रण्य-वर्णाश् शु᳓चयः पावकाः᳓  
 प्र᳓चक्रमुर् ‌हित्वा᳓ ऽवद्य᳓म् आ᳓पः ।  
 शतं᳓ पवि᳓त्रा वि᳓तता ह्य् आ᳙सु +++(अप्सु)+++  
-ता᳓भिष् ट्वा देव᳓स् सविता᳓ पुनातु ।+++(र५)+++
+ता᳓भिष् ट्वा देव᳓स् सविता᳓ पुनातु ।+++(र५)+++ 
+
 </details>
 </div>
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/033_ApaH/01_hiraNyavarNAH_shuchayaH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled="" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/033_ApaH/01_hiraNyavarNAH_shuchayaH.md">
 <details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
@@ -140,7 +146,8 @@ a hundred strainers are spread out in them; with these may god Savitṛ purify m
 </details>
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_02/02_hiraNyavarNAshshuchayaH_pAvakA.md">
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_02/02_hiraNyavarNAshshuchayaH_pAvakA.md">
 <details open><summary><h6>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h6></summary>
 
 हि᳓रण्य-वर्णाश् शु᳓चयः पावका᳓  
@@ -150,7 +157,8 @@ a hundred strainers are spread out in them; with these may god Savitṛ purify m
 
 </details>
 </div>
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/5/6/01_hiraNyavarNAsh_shuchayaH/03_hiraNyavarNAsh_shuchayapH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/5/6/01_hiraNyavarNAsh_shuchayaH/03_hiraNyavarNAsh_shuchayapH.md">
 <details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Keith</summary>
 
@@ -308,15 +316,19 @@ who bore Agni as an embryo, diverse in form—may those waters be peaceful and p
 </details>
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/01/033_ApaH/02_yAsAM_rAjA.md">
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled="" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/01/033_ApaH/02_yAsAM_rAjA.md">
 <details open><summary><h6>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h6></summary>
+
 या᳓साँ रा᳓जा व᳓रुणो **या᳓ति** म᳓द्ध्ये  
 सत्यानृते᳓ **अवप᳓श्यञ्** ज᳓नानाम् ।  
 या᳓ अग्निं᳓ ग᳓र्भं **दधिरे᳓** सुव᳓र्णास्  
-ता᳓स् त आ᳓पश् शँ᳓ स्योना᳓ **भवन्तु** ।+++(५)+++
+ता᳓स् त आ᳓पश् शँ᳓ स्योना᳓ **भवन्तु** ।+++(५)+++ 
+
 </details>
 </div>
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/033_ApaH/02_yAsAM_rAjA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled="" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/033_ApaH/02_yAsAM_rAjA.md">
 <details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
@@ -439,15 +451,19 @@ They in the midst whereof King Varuna moveth, viewing men's righteous and unrigh
 </details>
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_02/04_yAsAn_devA.md">
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_02/04_yAsAn_devA.md">
 <details open><summary><h6>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h6></summary>
+
 या᳓सां देवा᳓ दिवि᳓ कृण्व᳓न्ति भक्षं᳓  
 या᳓ अन्त᳓रिक्षे बहुधा᳓ नि᳓विष्टाः।  
 या᳓ अग्निं᳓ ग᳓र्भं दधिरे᳓ सुव᳓र्णास्  
 ता᳓ न आ᳓पः शं᳓ स्योना᳓ भवन्तु ॥
+
 </details>
 </div>
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/033_ApaH/03_yAsAM_devA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled="" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/033_ApaH/03_yAsAM_devA.md">
 <details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
@@ -577,16 +593,19 @@ Whom the Gods make their beverage in heaven, they who wax manifold in air's mid-
 </details>
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_02/05_shivena_tvA.md">
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_02/05_shivena_tvA.md">
 <details open><summary><h6>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h6></summary>
 
 शिवे᳓न +++(यजमान!)+++ त्वा च᳓क्षुषा पश्यन्त्व् +++(हे)+++ आ᳓पश्!  
 शिव᳓या तन्वा᳓+उ᳓पस्पृशन्तु त्व᳓चन् ते ।  
 घृतश्-चु᳓तश्+++(=दुहन्त्यः)+++ शु᳓चयो याः᳓ पावका᳓स्  
 ता᳓स् त आ᳓पश् शँ᳓ स्योना᳓ भवन्तु ।+++(५)+++
+
 </details>
 </div>
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_02/05_shivena_tvA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_02/05_shivena_tvA.md">
 <details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>मूलम्</summary>
 
@@ -631,16 +650,26 @@ My guess is that some ancient ritualist copied over the AtharvaNa mantra and mod
 </details>
 </details>
 </div>
+
 </div>
+
+## अहतस्य वाससः परिधानम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/010/12_pari_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
+
 प᳓रि त्वा गिर्-वणो+++(=सम्भक्तः)+++  
 गि᳓र इमा᳓ भवन्तु विश्व᳓तः ।  
 वृद्धा᳓युम्+++(=वृद्धगम्)+++ अ᳓नु वृ᳓द्धयो,  
 +++(त्वया)+++ जु᳓ष्टा भवन्तु जु᳓ष्टयः ।+++(र४)+++
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/010/12_pari_tvA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/010/12_pari_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1092,8 +1121,13 @@ Es mögen diese Lieder dich umfangen rings, o Liederfreund, Liebreiche Liebe str
 टिप्पणी:   या मंत्रात सायणाचार्याने ‘परिभवन्तु’ या पदाचा अर्थ केलेला आहे तो हा की - ‘हे सर्व स्थानी प्राप्त व्हावेत’ हे व्याकरण इत्यादी शास्त्राने अशुद्ध आहे, कारण परौ ‘‘भुवोऽव ज्ञाने ’’ व्याकरणाच्या या सूत्राने परिपूर्वक ‘भू’ धातूचा अर्थ तिरस्कार अर्थात अपमान करणे असा होतो. आर्यावर्तवासी सायणाचार्य इत्यादी युरोपखंडदेशवासी साहेबांनी या दहाव्या सूक्ताच्या अर्थाचा अनर्थ केलेला आहे.
 </details>
 </details>
+
 </div>
+
+## योक्त्रबन्धनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_02/07_AshAsAnA_saumanasam.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 आशा᳓साना सौमनसं᳓  
@@ -1102,8 +1136,11 @@ Es mögen diese Lieder dich umfangen rings, o Liederfreund, Liebreiche Liebe str
 +++(तां)+++ सं᳓ नह्ये सुकृता᳓य क᳓म् +++(=सुखम् [यथा])+++।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_02/07_AshAsAnA_saumanasam.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_02/07_AshAsAnA_saumanasam.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -1172,16 +1209,28 @@ I gird my body for good action.
 सन्नह्ये इत्युत्तमपुरुषश्रवणात्पत्नी मन्त्रं ब्रवीति । आशासाना प्रार्थयमाना । अनुदात्तेत्त्वात् लसार्वधातुकानुदात्तत्वम् (पा.सू. 6.1.186), कृदुत्तरपदप्रकृतिस्वरत्वम् (पा.सू. 6.2.139) । किं? सौमनसं शोभनं मनस्सौमनसम् । 'प्रज्ञादिभ्यश्च' (पा.सू. 5.4.38) इति मनश्शब्दात्स्वार्थे विधीयमानोण्प्रत्ययस्तदन्तादपि भवति, छन्दसि दृष्टानुविधानात् (पा.सू. 1.1.6 वा 1) । प्रजामपत्यं (पुत्रादिकाम्) । कृदुत्तरपदप्रकृतिस्वरत्वम् (पा.सू. 6.2.139) । सौभाग्यं भर्तुरिष्टत्वम् । 'सुभग मन्त्रे' (पा.सू. 5.1.129 उद्गात्रादिगणे गणसूत्रम्) इति विधीयमानस्यौद्गात्रादिलक्षणस्याञोऽभावे ष्यञेव क्रियते । ञित्त्वादाद्युदात्तत्वम्, 'हृद्भगसिन्ध्वन्ते पूर्वपदस्य च' (पा.सू. 7.3.19) इत्युभयपदवृद्धिः । तनूं शरीरम् अविनाशाम् । 'कृषिचमितनि' (उ.सू. 84) इत्यादिना ऊप्रत्ययः । अग्नेः परिचरणलक्षणानि यानि व्रतानि तैरनुगता अनुव्रता । 'अवादयः क्रुष्टाद्यर्थे तृतीयया' (पा.भा. 2.2.18 वा 4) इति तत्पुरुषः । 'तत्पुरुषे तुल्यार्थ' (पा.सू. 6.2.2) इत्यादिनाऽव्ययपूर्वपदप्रकृतिस्वरत्वम् । सुकृताय शोभनाय कर्मणे सन्नह्ये बध्ये । शोभनं कर्म सुकृतम् । भावे निष्ठा । 'सूपमानात् क्तः' (पा.सू. 6.2.145) इत्युत्तरपदान्तोदात्तत्वम् । कं सुखं यथा भवति तथा बध्ये । कर्मणि लकारः । यद्वा - कमात्मानं संनह्ये बध्नामि । नह्यतिः स्वरितेत् । 'एतद्वै पत्नियै व्रतोपनयनम्' (तै.ब्रा. 3.3.3) इत्यादि ब्राह्मणम् ॥
 </details>
 </details>
+
 </div>
+
+## होमः
+
+### अग्निम् प्रति नयनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085/26_pUShA_tveto.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
+
 पूषा᳓ त्वा᳓+इतो᳓ नयतु ह᳓स्त-गृ᳓ह्या  
 ऽश्वि᳓नौ त्वा प्र᳓वहताँ र᳓थेन ।  
 +++(मदीयान्)+++ गृहा᳓न् गच्छ गृह᳓पत्नी  
 य᳓था᳓ ऽसो+++(=स्या)+++ वशि᳓नी त्वं᳓ विद᳓थम्+++(=यज्ञं)+++ आ᳓वदासि+++(=आवद)+++ ।। (2)
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/26_pUShA_tveto.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/26_pUShA_tveto.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1537,4 +1586,5 @@ Puschan führe dich von hier, dich an der Hand ergreifend; die beiden Açvinen m
 पदार्थान्वयभाषाः -  (त्वा-इतः) हे वधु ! त्वामितः पितृगृहात् (हस्तगृह्य पूषा नयतु) हस्तः पाणिर्गृह्यो ग्राह्यो यस्य पाणिग्रहणकर्ता “सुपां सुलुक्० [अष्टा० ७।१।३९] इति सुलुक्” पोषकाः पतिः स्वगृहं नयतु-नयति (अश्विना रथेन त्वा प्रवहताम्) गतिशक्तिमन्तौ वाहकौ त्वा रथेनाग्रे पतिगृहे नयतां प्रापयतां (गृहपत्नी गृहान् गच्छ) गृहस्वामिनी सती गृहान् गच्छ (यथा त्वं वशिनी विदथम्-आवदासि) यथा हि त्वं वशकर्त्रीं वेदनीयं सुखवेदनीयं वचनं समन्ताद्वदेस्तथा भव ॥२६॥
 </details>
 </details>
+
 </div>

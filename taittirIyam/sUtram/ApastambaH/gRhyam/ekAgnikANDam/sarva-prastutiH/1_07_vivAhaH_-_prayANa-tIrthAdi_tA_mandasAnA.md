@@ -2,15 +2,25 @@
 title = "१.०७ विवाहः - प्रयाण-तीर्थादि (ता मन्दसाना)"
 +++
 
+## विशेष-स्थानातिक्रमणम्
+
+### तीर्थादिव्यतिक्रमे जपः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/040/13_tA_mandasAnA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
+
 ता᳓+++(=तौ)+++ मन्दसाना᳓+++(=स्तूयमानौ)+++ म᳓नुषो दुरोण᳓+++(=गृहे)+++ आ᳓  
 **धत्तँ᳓** रयिं᳓ दश᳓-वीरं वचस्य᳓वे+++(=वचनवते)+++ ।  
 **कृतं᳓**+++(=कुरुतं)+++ तीर्थँ᳓ सु-प्रपाणँ᳓ **शुभस्-पती** +++(अश्विनौ)+++,  
-स्थाणुं᳓ पथेष्ठा᳓म् अ᳓प दुर्मतिँ᳓ **हतम्** ।
+स्थाणुं᳓ पथेष्ठा᳓म् अ᳓प दुर्मतिँ᳓ **हतम्** ।  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/040/13_tA_mandasAnA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/040/13_tA_mandasAnA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -126,6 +136,7 @@ sthāṇúm ← sthāṇú- (nominal stem)
 - तीर्थ᳓म्
 - सु-प्रपान᳓म् (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - शुभः
+- पती (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - स्थाणु᳓म्
 - पथे-स्था᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - अ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
@@ -350,8 +361,11 @@ So gebt nun, euch in dem Hause des Menschen freuend dem Liederkundigen Reichthum
 पदार्थान्वयभाषाः -  (ता मन्दसाना शुभस्पती) हे तौ मोदयमानौ “मदि स्तुतिमोद ……” [भ्वादिः] ‘ततः असानच् प्रत्ययः-औणादिकः’ कल्याणस्य पती कल्याणप्रदौ (मनुषः दुरोणे) मनुष्यस्य गृहे “दुरोण गृहनाम” [निघ० ३।४] (वचस्यवे) आत्मनो वचः-उपदेशवचनमिच्छवे “वचस्युवम्-आत्मनो वचनमिच्छन्तम्” [ऋ० २।१६।७ दयानन्दः] (सहवीरं रयिम्-आधत्तम्) पुत्रसहितं धनपोषं सम्पादयतम् “रयिं देहि पोषं देहि” [काठ० १।७] (सुप्रपाणं तीर्थं कृतम्) सुन्दरसुखप्रपैव पापतारकं गृहस्थाश्रमं कुरुतम् (पथेष्ठां दुर्मतिं स्थाणुम्-अपहतम्) गृहस्थमार्गे प्राप्तां दुर्वासनां जडतां च दूरी कुरुतम् ॥१३॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_07/02_ayanno_mahyAH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 अय᳓न् नो मह्याः᳓+++(=महत्याः [नद्याः])+++ पारँ᳓  
@@ -360,8 +374,11 @@ So gebt nun, euch in dem Hause des Menschen freuend dem Liederkundigen Reichthum
 दीर्घायुत्वा᳓य व᳓र्चसे ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_07/02_ayanno_mahyAH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_07/02_ayanno_mahyAH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -391,8 +408,11 @@ So gebt nun, euch in dem Hause des Menschen freuend dem Liederkundigen Reichthum
 नावमुत्तरयानुमन्त्रयते - अयं न इति ॥ अयं वनस्पतिः वनस्पतिविकारभूता नौरियं नः अस्मान् मह्याः महत्याः नद्याः पारं तीरं स्वस्ति अविनाशं यथा भवति तथा नेषत् नयतु । सीरा सीरेति नदीनामैतत् सम्बुद्धौ चाकारः । हे सीरे । त्वं नः अस्माकं सुतरा सुखेन तरितुं शक्या भव नदीं प्रत्येतद्वचनम् अथवा सुतरा सुष्ठु तारयित्रीति नाव एवाभिधानं दीर्घायुत्वाय । छन्दस्युकाराऽन्तोप्यायुश्शब्दोस्ति “छन्दसि वा” इति वचनात् । वर्चसे च भव ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_07/03_asya_pAre.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 +++(तीर्त्वा जपः)+++  
@@ -401,8 +421,11 @@ So gebt nun, euch in dem Hause des Menschen freuend dem Liederkundigen Reichthum
 मह्या᳓+++(=महत्यै)+++ इन्द्र+++(~~स्~~)+++ स्वस्त᳓ये +++(ऽस्तु)+++।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_07/03_asya_pAre.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_07/03_asya_pAre.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -428,8 +451,13 @@ So gebt nun, euch in dem Hause des Menschen freuend dem Liederkundigen Reichthum
 तीर्त्वा जपः - अस्य पार इति ॥ अस्य नद्यादेः पारे तीरे निर्ऋतस्य निस्तरितस्य जीवाः जीवन्तः प्राप्ताः ते वयं ज्योतिः अभयं स्थानं अशीमहि प्राप्नुयाम । एवंभूतानमस्माकं इन्द्रश्च मह्यै महत्यै स्वस्तये भवतु ॥
 </details>
 </details>
+
 </div>
+
+### श्मशानादिव्यतिक्रमे होमः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_07/04_yadRtechidabhishriShaH_purA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 य᳓द् ऋते᳓-चिद् **अभिश्रि᳓+++(श्लि)+++षः**  
@@ -438,8 +466,11 @@ So gebt nun, euch in dem Hause des Menschen freuend dem Liederkundigen Reichthum
 **नि᳓ष्+++(=संस्)+++कर्ता वि᳓हृ+++(~~ह्रु~~)+++तं+++(=विनष्टं)+++** पु᳓नः । +++(स्वा᳓हा!)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/001/12_ya_Rte.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/001/12_ya_Rte.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -782,13 +813,13 @@ Der auch ohne Verband, bevor das Geschoß die Schulterknochen durchbohrt, das Ge
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 47. He who, without a clamp (? *abhiśríṣ*), before the piercing of the  
 neck-ropes (? *jatrú*), combines (*sam-dhā*) a combination—he the  
 bountiful, the one of much good—removes again what is spoiled  
 (*víhruta*).
 
-##### Notes
+**Notes**
 ⌊Or 'joins a joining' and 'mends again what is damaged,' as W. suggests  
 in pencil.⌋ This obscure verse is RV. viii. 1 . 12, and is found also in  
 several other texts, as SV. (i. 244), MS. (iv. 9. 12), TA. (iv. 20. 1),  
@@ -878,8 +909,11 @@ Der ohne zu befestigen und Glieder zu beschädigen, Gelenk zusammenfügt, der re
 पदार्थान्वयभाषाः -  (यः) यः परमात्मा (अभिश्रिषः) अभिश्लेषणात् सेनयोः (ऋते, चित्) विनैव (जत्रुभ्यः) स्कन्धसन्धिभ्यः सकाशात् “उपलक्षणमेतत् शरीरावयवानां सर्वेषां” (आतृदः) पीडोत्पादनात् (पुरा) पूर्वमेव (सन्धिं) सन्धानं (सन्धाता) कर्ताऽस्ति स एव (मघवा) ऐश्वर्य्यवान् (पुरुवसुः) बहुविधधनवान् परमात्मा (पुनः) पुनरपि (विह्रुतं) कथंचित् विच्छिन्नशरीरं (इष्कर्ता) संस्कर्तास्ति, ताच्छील्ये तृन् ॥१२॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_07/05_iDAmagna.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 इ᳓डाम्+++(=अन्नम्)+++ अग्ने पुरु=दँ᳓सँ+++(=बहुदर्शनीयं)+++  
@@ -888,8 +922,11 @@ Der ohne zu befestigen und Glieder zu beschädigen, Gelenk zusammenfügt, der re
 ऽग्ने सा᳓ ते सुमति᳓र् **भूत्व्** अस्मे᳓+++(=स्मासु)+++ ।   
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/001/23_iLAmagne_purudaMsaM.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/001/23_iLAmagne_purudaMsaM.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1049,6 +1086,7 @@ te ← tvám (pronoun)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
+- पुरु-दँ᳓सम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 - सुनुः᳓
 - अ᳓ग्ने (आमन्त्रितम् आद्युदात्तम्, पा॰ ६.१.१९८)
 </details>
@@ -1060,6 +1098,8 @@ te ← tvám (pronoun)
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- पुरु-दँ᳓सम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
+- वि-जा᳓वा
 - अ᳓ग्ने (आमन्त्रितम् आद्युदात्तम्, पा॰ ६.१.१९८)
 </details>
 
@@ -1451,8 +1491,11 @@ Dem Beter schaff als Labung wunderreichen Besitz an Rindern fort und fort, o Agn
 भावार्थभाषाः -  विद्वानांनी सर्व कुमार व कुमारींना पंडित व पंडिता बनवावे. ज्यामुळे सर्व विद्येचे फळ मिळून सुमती प्राप्त व्हावी. ॥ २३ ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/025/19_imaM_me.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 इमं᳓ मे वरुण **श्रुधी** +++(=श्रुणु)+++  
@@ -1460,8 +1503,11 @@ Dem Beter schaff als Labung wunderreichen Besitz an Rindern fort und fort, o Agn
 त्वा᳓म् अवस्यु᳓र् आ᳓ **चके** +++(=अवदन्)+++॥  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/025/19_imaM_me.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/025/19_imaM_me.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1890,8 +1936,13 @@ O höre heute meinen Ruf und sei mir gnädig, Varuna; Schutzsuchend sehn' ich mi
 भावार्थभाषाः -  जसा परमात्मा उपासकांद्वारे निश्चयाने, सत्य प्रेमाने केलेली स्तुती आपल्या सर्वज्ञतेने योग्य रीतीने ऐकून अनुकूल स्तुती करणाऱ्यांना सुख देतो तसे विद्वान लोकांनीही धार्मिक माणसांची योग्य प्रशंसा ऐकून त्यांना सुखी करावे. ॥ १९ ॥
 </details>
 </details>
+
 </div>
+
+### क्षीरिवृक्षाद्यतिक्रमे जपः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_07/11_ye_gandharvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
 ये᳓ गन्धर्वा᳓ अप्सर᳓सश् च देवी᳓र्  
@@ -1900,8 +1951,11 @@ O höre heute meinen Ruf und sei mir gnädig, Varuna; Schutzsuchend sehn' ich mi
 **मा᳓ हिँसिषुर्** वहतु᳓म्+++(=स्त्रीधनम्)+++ ऊह्य᳓मानाम् ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_07/11_ye_gandharvA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_07/11_ye_gandharvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1936,8 +1990,13 @@ O höre heute meinen Ruf und sei mir gnädig, Varuna; Schutzsuchend sehn' ich mi
 क्षीरिवृक्षाद्यतिक्रमे जपः - ये गन्धर्वा इति ॥ ये गन्धर्वाः विश्वावसुप्रभृतयः अप्सरसश्च देवीः देव्यः एषु वृक्षेषु वानस्पत्येषु न्यग्रोधोदुम्बराश्वत्थेषु आसते तिष्ठन्ति एते वै गन्धर्वाप्सरसां गृहाः । ते अस्यै वध्व्यै शिवा भवन्तु मा हिंसिषुः वहतुं स्रीधनं ऊह्यमानां इमां च ॥
 </details>
 </details>
+
 </div>
+
+### नद्याद्यतिक्रमे जपः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_07/12_yA_oShadhayo.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १२ …{Loading}…</h2></summary>
 
 या᳓ ओ᳓षधयो या᳓ नद्यो᳙  
@@ -1946,8 +2005,11 @@ O höre heute meinen Ruf und sei mir gnädig, Varuna; Schutzsuchend sehn' ich mi
 प्र᳓ त्वे᳓+++(=त्वां)+++ **मुञ्चन्त्व्** अँ᳓हसः ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_07/12_yA_oShadhayo.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_07/12_yA_oShadhayo.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1980,8 +2042,13 @@ O höre heute meinen Ruf und sei mir gnädig, Varuna; Schutzsuchend sehn' ich mi
 नद्याद्यतिक्रमे जपः - या ओषधयः अस्माभिः अतिक्रान्ताः याश्च नद्यः यानि धन्वानि निरुदकाः प्रदेशाः ये वना यानि वनानि,? ते उक्ताः तत्तदधिष्ठानदेवाः हे वधु त्वा त्वां प्रजावतीं कुर्वन्त्विति शेषः । अंहसश्च त्वे त्वां प्रमुञ्चन्तु ।
 </details>
 </details>
+
 </div>
+
+## गृहप्रवेशः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_07/13_sankAshayAmi_vahatum.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १३ …{Loading}…</h2></summary>
 
 **सं᳓काशयामि**+++(=प्रदर्शयामि)+++ वहतुं᳓+++(=स्त्रीधनं)+++ ब्र᳓ह्मणा  
@@ -1990,8 +2057,11 @@ O höre heute meinen Ruf und sei mir gnädig, Varuna; Schutzsuchend sehn' ich mi
 स्योनं᳓ प᳓तिभ्यस्+++(=पत्यादिभ्यः)+++ सविता᳓ **कृणोतु** त᳓त् ।+++(र४)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/14/002_vivAha-prakaraNam/12_saM_kAshayAmivahatum.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/14/002_vivAha-prakaraNam/12_saM_kAshayAmivahatum.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Whitney</summary>
 
@@ -2140,16 +2210,24 @@ I look upon the house and bride's procession with prayer and with the gentle eye
 गृहानुत्तरया संकाशयति - तत्र वहतुः पूर्वं प्रापयितव्यः मन्त्रलिङ्गात् । सङ्काशयामि प्रदर्शयामि वहतुं अस्याः पितृकुलादानीतं धनं ब्रह्मणा मन्त्रेण गृहैः मदीयैस्सह सङ्काशयामि । अघोरेण अक्रूरेण मैत्रेण सौम्येन चक्षुषा, एषा तावत् एवम्भूतेन चक्षुषा पश्यतु तामहं दर्शयामि । अच्च अस्यां पर्याणद्धं बन्धुभिः सर्वतो नद्धं विश्वरूपं नानारूपं आभरणादिकं तत्सविता पतिभ्यः पत्ये मह्यं सद्भ्रात्रादिभ्यश्च स्योनं सुखं कृणोतु करोतु ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १४" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/040/12_A_vAmagantsumatirvAjinIvasU.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १४ …{Loading}…</h2></summary>
+
 आ᳓ वाम् **अगन्त्** सुमति᳓र्, वाजिनी+++(=अश्वी)+++वसू  
 न्य् +++(हे)+++ अ᳓श्विना, हृत्सु᳓ +++(गृहप्राप्ति)+++का᳓माँ **अयँसत**+++(=नियती कृताः)+++ ।  
 **अ᳓भूतङ्** गोपा᳓ मिथुना᳓ शुभस्-पती  
 प्रिया᳓ अर्यम्णो᳓ दु᳓र्याँ+++(=गृहान्)+++ अशीमहि+++(=प्रविशेम)+++ ।
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/040/12_A_vAmagantsumatirvAjinIvasU.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/040/12_A_vAmagantsumatirvAjinIvasU.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -2270,6 +2348,7 @@ priyā́ḥ ← priyá- (nominal stem)
 - वाम् (अनुदात्तम्, पा॰ ८.१.२०)
 - अगन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - सु-मतिः᳓ (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
+- वाजिनी-वसू (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - नि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - अश्विना (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - हृत्-सु᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
@@ -2279,6 +2358,7 @@ priyā́ḥ ← priyá- (nominal stem)
 - गोपा᳓
 - मिथुना᳓
 - शुभः
+- पती (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - प्रियाः᳓
 - अर्यम्णः᳓
 - दु᳓र्यान्
@@ -2515,13 +2595,13 @@ Eure Gunst ist eingetroffen, ihr Reichbelohnende; die Wünsche sind euch ans Her
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. Your favor hath come, O ye (two) of abundant good things (?  
 *vājínīvasu*); \[our\] desires have rested in \[your\] hearts, O Aśvins;  
 ye have been twin keepers, O lords of beauty; may we, being dear, attain  
 favorers (*aryamán*) of our homes (? *dúrya*).
 
-##### Notes
+**Notes**
 The verse is RV. x. 40. 12, RV., however, reading *ayaṅsata* at end of  
 **b**. ⌊MP. i. 7. 11 follows the RV. text, but with *kāmāṅ* for *kāmās:*  
 cf. Wint., p. 70.⌋ More points than one in the translation are doubtful.
@@ -2568,8 +2648,11 @@ Zu uns ist, o Gabenreiche, euer Wohlwollen gekommen; in euren Herzen, o Açvinen
 पदार्थान्वयभाषाः -  (वाजिनीवसू) हे विज्ञानक्रियाया वासयितारौ “यौ विज्ञानक्रियां वासयतस्तौ” [ऋ० ५।७८।३ दयानन्दः] (गोपा) रक्षकौ (मिथुना) परस्परं सङ्गन्तारौ ! (अश्विना) सुशिक्षितौ स्थविरौ स्त्रीपुरुषौ ! (शुभस्पती-अभूतम्) सुखस्य स्वामिनौ स्थः (वाम्) युवयोः (सुमतिः-आगन्) शुभमतिः सुशिक्षा समन्तात् प्राप्नोति (हृत्सुकामाः-अयंसत) तथा-अस्माकं हृदयेषु कामा नियम्यन्ताम्) उच्छृङ्खला न भवन्तु (प्रियाः) वयं प्रिया वध्वः (अर्यम्णः) स्वामिनः पत्युः (दुर्यान्-अशीमहि) गृहान् “दुर्या गृहनाम” [निघं० ३।४] वाञ्छामः ॥१२॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_07/15_ayanno_devassavitA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १५ …{Loading}…</h2></summary>
 
 +++(वाह!)+++ अय᳓न् नो देव᳓स् सविता᳓ बृ᳓हस्प᳓तिर्  
@@ -2578,8 +2661,11 @@ Zu uns ist, o Gabenreiche, euer Wohlwollen gekommen; in euren Herzen, o Açvinen
 का᳓म+++(य्)+++ **आ᳓यातं** का᳓माय त्वा **वि᳓मुञ्चतु** ॥ (7)
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_07/15_ayanno_devassavitA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_07/15_ayanno_devassavitA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2613,8 +2699,8 @@ Zu uns ist, o Gabenreiche, euer Wohlwollen gekommen; in euren Herzen, o Açvinen
 
 अयमिति ॥ वाहं प्रति वचनमेतत् । हे वाह । नः अस्माकं कामे सति इह आयातं त्वा त्वां कामाय अथेष्टचरणाय विमुञ्चतु । कः? अयं देवस्सविता बृहस्पत्यादयश्च स्वस्तये अविनाशाय प्रजया संरराणः प्रजां सम्यक् ददत् प्रजया वा सम्यग्रममाणः? प्रजाभिः क्रीडन्नित्यर्थः ॥
 
-
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डमन्त्रव्याख्याने सप्तमः खण्डः ॥
 </details>
 </details>
+
 </div>

@@ -1,9 +1,11 @@
 +++
 title = "२.१३ जातकर्म - सूतक-स्तनपानादि (मा ते)"
-
 +++
 
+## मातुर् उपस्थ आधानम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_13/01_mA_te.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 मा᳓ ते कुमारँ᳓ र᳓क्षो ऽवधीन्  
@@ -12,8 +14,11 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 **ए᳓धमाना** स्वे᳓ गृहे᳓ ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/01_mA_te.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/01_mA_te.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -44,8 +49,13 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 मातुरुपस्थे कुमारमादधाति - मा ते कुमारमिति ॥ ते तव कुमारं रक्षो मा वधीत् मा च धेनुः अत्यासारिणी वत्सस्नेहेन अत्यन्तं धावन्ती । धेनुग्रहणं तादृशानामुपलक्षणम् । प्रिया धनस्य पुत्ररूपस्य गवादेर्वा भूयाः एधमाना स्वे गृहे मम स्वभूते गृहे ॥
 </details>
 </details>
+
 </div>
+
+### दक्षिणे स्तने प्रतिधाप्य
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_13/02_aya~N_kumAro.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 अयं᳓ कुमारो᳓ जरां᳓ **धयतु** दीर्घ᳓म् आ᳓युः ।  
@@ -53,8 +63,11 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 +आ᳓युर् व᳓र्चो य᳓शो ब᳓लम् ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/02_aya~N_kumAro.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/02_aya~N_kumAro.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -85,18 +98,26 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 स्तनं धापयति - अयमिति ॥ अयं कुमारः जरां कुमारः जरां दीर्घंचायुः स्तन्यव्याजेन धयतु पिबतु स्तन्यं पिबन् आजरसं जीवत्वित्यर्थः । यस्मै त्वं हे स्तन । प्रप्याय प्रक्षर । किं? आयुर्वर्चो यशो बलं च क्षीरव्याजेन आयुरादि प्रक्षरेत्यर्थः ॥
 </details>
 </details>
+
 </div>
+
+### पृथिव्या अभिमर्शः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_13/03_yadbhUmerhRdayandivi_chandramasi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 य᳓द् भू᳓मेर् हृ᳓दयन् दिवि᳓  
 चन्द्र᳓मसि **श्रित᳓म्** ।  
 त᳓द् उर्वि **पश्यं** +++(=पश्येयम्)+++  
-मा᳓ऽहं᳓ पौ᳓त्रम् अघँ᳓ **रुदम्** ।
+मा᳓ऽहं᳓ पौ᳓त्रम् अघँ᳓ **रुदम्** ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/03_yadbhUmerhRdayandivi_chandramasi.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/03_yadbhUmerhRdayandivi_chandramasi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -127,18 +148,24 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 उत्तराभ्यां पृथिवीमभिमृशति - यद्भूमेरिति ॥ यत् भूमेः तव स्वभूतं हृदयं दिवि आकाशे चन्द्रमसि श्रितं स्थितं कलङ्कत्वेन । भूच्छाया हि चन्द्रमसः कलङ्कः । हे उर्वि । तत्पश्यं पश्येयं, अहं पौत्रं पुत्रनिमित्तं अघं व्यसनमुद्दिश्य मा रुदं त्वदभिमकर्शनात् चक्षुष्मान् भूयासं पुत्रं चोद्दिश्य मा रुदमित्यर्थः ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_13/04_yatte_susIme.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 य᳓त् ते सुसीमे हृ᳓दयं  
 **वे᳓दाहं᳓** त᳓त् प्रजा᳓पतौ +++(=चन्द्रमसि [छायारूपेण])+++ ।  
 वे᳓दाम त᳓स्य ते वयं᳓  
-मा᳓ऽहं᳓ पौ᳓त्रम् अघँ᳓ **रुदम्** ।
+मा᳓ऽहं᳓ पौ᳓त्रम् अघँ᳓ **रुदम्** ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/04_yatte_susIme.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/04_yatte_susIme.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -172,16 +199,24 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 यत्त इति ॥ हे सुसीमे । शोभनसीमे यत्ते हृदयं तदहं प्रजापतौ ओषधिजननद्वारेण प्रजानां पालयितरि चन्द्रमसि स्थितं वेद पुनरपि तवाभिमर्शनात् ते तव स्वभूतस्य तस्य । द्वितीयार्थे षष्ठी । तव स्वभूतं तद्धृदयं वयं वेदाम । अस्मदो द्वयोश्च इत्येकस्मिन् बहुवचनम्, प्रार्थने च लोट् । चिरकालमहं वेदानि । माऽहं पौत्रमित्यादि । गतम् ॥
 </details>
 </details>
+
 </div>
+
+### संविष्टस्याभिमर्शनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_13/05_nAmayati_na.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 **न᳓ +आमयति, न᳓ रुदति,**  
 य᳓त्र वयं᳓ **व᳓दामसि**, य᳓त्र **चाभिमृ᳓शामसि** ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/05_nAmayati_na.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/05_nAmayati_na.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -207,16 +242,26 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 संविष्टं कुमारमभिमृशाति - नामयतीति ॥ यत्र भूप्रदेशे वयं वदमसि मन्त्रमुच्चारयामः यत्र चाभिमृशामसि अभिमर्शनं कुर्मः, तत्र संविष्टोऽयं कुमारः नामयति न व्याधितो भवति, न रुदति । लोडर्थे लट् । नामयतु न रुदत्विति ॥
 </details>
 </details>
+
 </div>
+
+## सूतकम्
+
+### उदकुम्भनिधानम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_13/06_ApassupteShu_jAgrata.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 आ᳓पस् सुप्ते᳓षु **जाग्रत**  
 र᳓क्षाँसि नि᳓र् इतो᳓ **नुदध्वम्** ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/06_ApassupteShu_jAgrata.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/06_ApassupteShu_jAgrata.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -239,8 +284,13 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 शिरस्त उदकुम्भं निदधाति - आपस्सुप्तेष्विति ॥ हे आपः यूयं सुप्तेषु अस्मासु जाग्रत प्रबुद्धा भवत । जागरित्वा च रक्षांसि इतः प्रदेशात् निर्णुदध्वम् आपो वै रक्षोघ्नीः इति दर्शनात् ॥
 </details>
 </details>
+
 </div>
+
+### सूतकहोमः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_13/07_aya~N_kalim.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 अयं᳓ कलिं᳓ पत᳓यन्तँ+++(=प्रतिगच्छन्तम्)+++  
@@ -250,8 +300,11 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 स्वा᳓हा ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/07_aya~N_kalim.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/07_aya~N_kalim.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -281,16 +334,22 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 सर्षपान् फलीकरणमिश्रान् जुहोति - अयमिति ॥ द्वितीयार्थे प्रथमा । इमं कलिं कलिर्भूतविशेषः, येनाधिष्ठितं चतुर्थं युगमश्लीलं भवति । कलये सभास्थाणुम् इति दर्शनात् । तं कलिं पतयन्तं कुमारं प्रति गच्छन्तं उद्वृद्धं उत्कटं बिभक्षयिषुं श्वानभिब? हे मरुतः पर्याध्वम् । अस्यतेरेतद्रूपं, न पुनरासेः । पर्यास्यध्वम् । अजां वाशितमिव । वाशृ शब्दे यथा बहुकृत्वो वाश्यमानाम् अजामन्यतो निरस्यंति तद्वत् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_13/08_shaNDerathashshaNDikera_ulUkhalaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 श᳓ण्डेरथश्+++(→शण्डो रथे यस्य)+++ शण्डिकेर᳓+++(शण्डिकम् बलम् ईरयति)+++ उलू᳓खलः ।  
 च्य᳓वनो **नश्यताद्** इतः᳓ स्वा᳓हा ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/08_shaNDerathashshaNDikera_ulUkhalaH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/08_shaNDerathashshaNDikera_ulUkhalaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -314,8 +373,11 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 शण्डेरथ इति ॥ शण्डश्च मर्कश्चासुरौ यत्रेदं भवति - निरस्तश्शण्डः निरस्तो मर्कः इति । शण्डस्य रथः शण्डो वा रथो यस्य स शण्डेरथः ततोपि प्रबलः कश्चित् । शण्डनेतृकं बलं शण्डिकं तदीरयतीति शण्डिकेरः सोपि कश्चित् । उरुश्च भवति खलश्च भवतीत्युलूखलः तदाभरणो वा, सोऽपि कश्चित् । गर्भादेश्च्यावयिताच्यवनः । एते चत्वारः असुरविशेषा नश्यातात् इतः प्रदेशात् अपसर्पन्तु ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_13/09_ayashshaNDo_marka.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 अ᳓यश् श᳓ण्डो म᳓र्क  
@@ -323,8 +385,11 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 च्य᳓वनो **नश्यताद्** इतः᳓ स्वा᳓हा ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/09_ayashshaNDo_marka.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/09_ayashshaNDo_marka.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -350,8 +415,11 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 अय इति ॥ अयः अयोमुखः यमवेक्ष्य अन्ये वीरा न्यूना भवन्ति स उपवीरः । अन्ये व्याख्याताः । एते षट् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_13/10_keshinIshshvalominIH_khajApo-jopa.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 केशि᳓नीश् श्वलोमि᳓नीः+++(←स्वरः??)+++ ख᳓जापो+++(=खञ्जा =पङ्ग्वयो भूत्वाप्नुवन्ति)+++  
@@ -359,8 +427,11 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 **अ᳓पेत न᳓श्यताद्** इत᳓स् स्वा᳓हा ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/10_keshinIshshvalominIH_khajApo-jopa.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/10_keshinIshshvalominIH_khajApo-jopa.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -386,8 +457,11 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 केशिनिरिति ॥ केशिन्यादयः पिशाच्यः केशिनीः । एकवचनं बहुवचनं वा, निगदादयम्? मत्वर्थीयः । निन्दितकेशा इत्यर्थः । शुन इव लोमानि यासं ताः श्वलेमिन्यः । खंजा भूत्वा या आप्नुवन्ति ताः खजापः । अजा इव या उपकाशन्ते ता - अजोपकाशिन्यः । या एवम्भूताः पिशाच्यः ता यूयं इतः प्रदेशात् अपेत अपसर्पत । अपेत्य च नश्यतात् । नश्यतादिति बहुवचनस्य तादादेशः ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_13/11_mishravAsasaH_kauberakA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
 मिश्र᳓वाससः कौबेरका᳓  
@@ -395,8 +469,11 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 ग्रा᳓मँ स᳓जानयो **गच्छन्तीच्छ᳓न्तो᳓** ऽपरिदाकृतान्थ्+++(→~~ऽपरिदा᳓कृता᳓न्थ्~~ अनुपनीतान् - "अग्नये त्वा परिददामीति" तत्र मन्त्रः)+++ स्वा᳓हा ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/11_mishravAsasaH_kauberakA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/11_mishravAsasaH_kauberakA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -423,8 +500,11 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 मिश्रेति ॥ मिश्रवाससः अन्योन्यम् कौबेरकाः कुबेरस्य भृत्याः कौबेराः ते कुत्सिताः कौबेरकाः तेनैव कुबेरेण रक्षोराजेन प्रेषिताः सजानयः समर्थाः ग्रामं गच्छन्ति इच्छन्तः अपरिदाकृतान् अग्नये त्वा परि ददामि इत्येवमादिभिः मन्त्रैः देवताभ्यो रक्षणार्थं दत्ताः परिदाकृताः उपनीताः ततोऽन्येऽपरिदाकृताः बालाः तानिच्छन्तः एतान् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_13/12_etAnghnataitAngRhNItetyayam.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १२ …{Loading}…</h2></summary>
 
 एता᳓न् घ्नतैता᳓न् गृह्णीते᳓-  
@@ -436,8 +516,11 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 विकेशा᳓न् ल᳓म्बन-स्तनान्त् स्वा᳓हा ॥ (13)  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/12_etAnghnataitAngRhNItetyayam.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_13/12_etAnghnataitAngRhNItetyayam.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -482,4 +565,5 @@ title = "२.१३ जातकर्म - सूतक-स्तनपान�
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डव्याख्याने द्वितीयप्रश्ने त्रयोदशः खण्डः
 </details>
 </details>
+
 </div>

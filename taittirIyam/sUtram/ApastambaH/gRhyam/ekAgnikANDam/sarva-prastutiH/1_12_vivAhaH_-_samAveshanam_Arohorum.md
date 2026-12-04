@@ -1,9 +1,9 @@
 +++
 title = "१.१२ विवाहः - समावेशनम् (आरोहोरुम्)"
-
 +++
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_12/01_Arohorumupabarhasva_bAhum.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 +++(अन्तरात्मन्!)+++ आ᳓रोहोरु᳓म् उ᳓पबर्हस्व बाहुं᳓  
@@ -12,8 +12,11 @@ title = "१.१२ विवाहः - समावेशनम् (आरो�
 बह्वीं᳓ प्रजां᳓ जन᳓यन्तौ स᳓रेतसा ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_12/01_Arohorumupabarhasva_bAhum.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_12/01_Arohorumupabarhasva_bAhum.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -48,18 +51,24 @@ title = "१.१२ विवाहः - समावेशनम् (आरो�
 अथ समावेशनकाले जपः । अन्यो वैनामभिमन्त्रयेत - आरोहोरुमिति ॥ जपपक्षे तावदात्मन एवायमन्तरात्मनः प्रैषः । हे मदीयशरीरात्मन् । अस्या ऊरुं आरोह, आरुह्य च सात्मनो बाहुं बाहू उपबर्हस्व उपबर्हणमालिङ्गनं इह तु तदर्थं प्रसारणम् । आलिङ्गनाय बाहू प्रसारय । प्रसार्य च परिष्वजस्व जायां तस्यां सुमनस्यमानः प्रीयप्राणो भूत्वा तथाहि प्रजा रूपादिसमृद्धा भवति । पुष्यतमित्यादि आयया सहाभिधानम्? । हे जाये मदी यशरीरात्मन् । युवां पुष्यतं पुष्टौ भवतं मिथुनौ मिथुनीभूतौ सयोनी सङ्गतोपस्थेन्द्रियौ बह्वीं प्रजां जनयन्तौ सरेतसा सरेतसौ चिरकालमविच्छिन्नेन्दियौ । एषैवानयोः पुष्टिः । यदुत प्रजासमृद्धिः । अभिमन्त्रणपक्षे तस्यामित्यन्तं पत्युरभिमन्त्रणं, शिष्टं द्वयोः ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_12/02_ArdrayA-raNyA_yatrAmanthatpuruSham.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 आर्द्र᳓या+++(आज्याक्तया)+++ऽर᳓ण्या +++(अग्निम्)+++ य᳓त्रा᳓+++(था)+++ऽमन्थत्,  
 +++(तथा)+++ पु᳓रुषं +++(गर्भम्)+++ पु᳓रुषेण +++(शेफेन)+++ शक्रः᳓ ।  
 त᳓द् एतौ᳓ मिथुनौ᳓ स᳓योनी+++(=सङ्गतोपस्थौ)+++  
-प्रज᳓याऽमृ᳓तेनेह᳓ गच्छतम् ।  +++(5)+++  
+प्रज᳓याऽमृ᳓तेनेह᳓ गच्छतम् ।  +++(5)+++
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_12/02_ArdrayA-raNyA_yatrAmanthatpuruSham.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_12/02_ArdrayA-raNyA_yatrAmanthatpuruSham.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -91,8 +100,11 @@ title = "१.१२ विवाहः - समावेशनम् (आरो�
 आर्द्रयेति । अत्रापि जपपक्षे शरीरान्तरात्मनोभिधानम् । यत्रेति यथार्थे । यथा कश्चित् आर्द्रया आज्याक्तया अरण्या अग्निं अमन्थत् एवं शक्रः इन्द्रः, उपलक्षणमेतत्, पूर्वे विवाहस्य कर्ता इन्द्रादिः पुरुषेष? पुरुषलक्षणेन शेफेन पुरुषं पुमांसं गर्भममन्थत् मंथनसदृशेन व्यापारेण निष्पादितवान् । तत् तद्वत् एतौ मिथुनौ मिथुनीभूतौ युवां सयोनी सङ्गतोपस्थेन्द्रियौ सन्तौ प्रजया अमृतेन प्रजारूपेणामृतेन प्रजामनुप्रजायसे । तदु ते मर्त्यामृतम् इति श्रुतेः । इह गृहस्थाश्रमे स्थितौ गच्छतं केवलोप्ययं गमिः संपूर्वस्थार्थे द्रष्टव्यः सङ्गच्छतं सङ्गतौ भवतम् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_12/03_aha~N_garbhamadadhAmoShadhIShvaham.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 अहं᳓ ग᳓र्भम् अदधाम् ओ᳓षधीष्व्  
@@ -101,8 +113,11 @@ title = "१.१२ विवाहः - समावेशनम् (आरो�
 अहं᳓ ज᳓निभ्यो +++(=जन्याः = वध्वाः)+++ अपरी᳓षु +++(=पश्चात्कालस्नुषासु)+++ पुत्रा᳓न् ।+++(५)+++
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/183/03_ahaM_garbhamadadhAmoShadhIShvahaM.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/183/03_ahaM_garbhamadadhAmoShadhIShvahaM.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -429,8 +444,11 @@ Ich habe Frucht gesetzet in die Kräuter, ich habe Frucht gelegt in alle Wesen; 
 पदार्थान्वयभाषाः -  (अहम्) अहं युवाभ्यां भिन्नः प्रजापतिः परमेश्वरः (ओषधीषु गर्भम्-अदधाम्) ओषधिषु गर्भं गर्भसामर्थ्यं धारयामि (अहम्) अहं परमेश्वरः (विश्वेषु भुवनेषु-अन्तः) सर्वेषु प्राणिषु खल्वन्तर्गर्भसामर्थ्यं संस्थापयामि (अहम्) अहं परमेश्वरः (पृथिव्यां प्रजाम् अजनयम्) प्रथितायां सृष्टौ प्रजामुत्पादयामि (जनिभ्यः) जननयोग्यासु “सप्तम्यर्थे चतुर्थी छान्दसी व्यत्ययेन” (अपरीषु पुत्रान्) अन्यासु योनिषु पुत्रान् जनयामि ॥३॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_12/04_putriNemA_kumAriNA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 पुत्रि᳓णेमा᳓ कुमारि᳓णा  
@@ -439,8 +457,11 @@ Ich habe Frucht gesetzet in die Kräuter, ich habe Frucht gelegt in alle Wesen; 
 वीति᳓+++(=हविर्)+++होत्रा कृत᳓द्वसू +++(=कृतवसू)+++।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_12/04_putriNemA_kumAriNA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_12/04_putriNemA_kumAriNA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -468,16 +489,22 @@ Ich habe Frucht gesetzet in die Kräuter, ich habe Frucht gelegt in alle Wesen; 
 पुत्रिणेमेति ॥ पुत्रिणाविमौ । पुत्रिणेति द्विवचनस्याकारः । पुत्रिणौ इमा इमौ युवां कुमारिणा कुमारिभिः दुहितृभिः तद्वन्तौ विश्वमायुः स ह षोडशं वर्षशतमजीवत् इत्येवं रूपं व्यश्नुतं प्राप्नुतम्, उभा उभौ हिरण्यपेशसः पेश इति रूपनाम, परिशुद्धवर्णौ वीतिहोत्रा वीतिरिति हविर्नाम, हविषा होतारौ कृतद्वसू । दकारः छान्दस उपजनः । कृतवसू कृतधनौ ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_12/05_dashasyantvA-mRtAya_kaMshamUdho.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 दशस्य᳓न्त्वा +++(=दशस्यन्तौ =दातारौ)+++ ऽमृ᳓ताय कँ᳓ +++(पादपूरणे)+++ श᳓+++(स)+++म् ऊ᳓धो  
 रोमशँ᳓ **हथो**+++(=श्लिष्टं कुरुतम्)+++ देवे᳓षु **कृणुतो दु᳓वः** +++(=परिचरणम्)+++।+++(४)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_12/05_dashasyantvA-mRtAya_kaMshamUdho.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_12/05_dashasyantvA-mRtAya_kaMshamUdho.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -503,8 +530,8 @@ Ich habe Frucht gesetzet in die Kräuter, ich habe Frucht gelegt in alle Wesen; 
 
 दशस्यंत्वेति ॥ दशस्यतिः दानकर्मा, वकार उपजनः । बह्वृचास्तु वकारं न पठन्ति । दशस्यंता अर्थिभ्योपेक्षितानि ददतौ अमृताय अमरणाय देवत्वप्राप्तये कं अनर्थकोऽयं निपातः पादपूरणश्छान्दसः शं सं सकारस्य शकारश्छान्दसः बह्वृचास्तु सकारमेव पठन्ति ऊधः ऊधस्थानीयं उभयोः उपस्थेन्द्रियं रोमशं अनेन उप भोगयोग्यता लक्ष्यते, रोमोत्पत्तेः प्राक् अनुपभोग्या हि स्त्रियः । तथा च भावयव्यस्य राज्ञो भार्यूं भावयव्यानीमिन्द्रः पत्युस्सखा परिहसन् उवाच उपभोगयोग्या त्वं न भवसि रोमाणि ते नोत्पन्नानीति । सा तमब्रवीत्- उपोप मे परामृश मा मे दभ्राणि मन्यथाः । सर्वाहमस्मि रोमशा गन्धारिणामिवाविका इति ॥ तद्रोम -समूढः शंहथः । लोडर्थे लट् । संहतं संश्लिष्टं कुरुतामित्यर्वः । किंच देवेषु दुवः परिचरणं कृणुतः कुरुताम् । पूर्ववल्लोडर्थे लट् पुरुषव्यत्ययश्च । कृणुतं देवान्परिचरतमित्यर्थः ॥
 
-
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डमन्त्रव्याख्याने द्वादशः खण्डः।
 </details>
 </details>
+
 </div>

@@ -2,15 +2,22 @@
 title = "२.०४ उपनयनम् - गायत्र्युपदेशादि (योगेयोगे)"
 +++
 
+## प्रधानहोमः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/030/07_yogeyoge_tavastaraM.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
+
 +++(रथादि)+++यो᳓गेयोगे तव᳓स्+++(=गति[वत्])+++तरव्ँ  
 वा᳓जेवाजे हवामहे ।  
 +++(वयं स्तोतृत्वेन)+++ स᳓खाय+++(ः)+++ इ᳓न्द्रम् ऊत᳓ये ।+++(५)+++
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/030/07_yogeyoge_tavastaraM.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/030/07_yogeyoge_tavastaraM.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -417,11 +424,11 @@ Indra, der bei jedem Unternehmen der Stärkere ist, bei jedem Entscheidungskampf
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. We, companions, call to aid Indra the very mighty at every  
 conjuncture, in every contest (? *vā́ja*).
 
-##### Notes
+**Notes**
 This verse is, without variant, RV. i. 30.7; also found in SV. (i. 163;  
 ii. 93), VS. (xi. 14), TS. (in iv. 1. 2¹), MS. (in ii. 7. 2), ⌊MP. i. 6.  
 3⌋. *Sákhāyas*, in **c**, which might be either nominative or vocative,  
@@ -488,9 +495,11 @@ In jeder Arbeit, jedem Kampf, o Freunde, rufen Indra wir, Den kräftigsten zur H
 भावार्थभाषाः -  या मंत्रात श्लेषालंकार आहे. माणसांनी परस्पर मैत्री करून प्राप्त पदार्थांचे रक्षण करून सर्वत्र विजय मिळविला पाहिजे. परमेश्वर व सेनापती यांचा सदैव आश्रय घेतला पाहिजे व याचे स्मरण केले पाहिजे की वरील आश्रयानेच उत्तम कार्यसिद्धी होते. इतकेच नव्हे तर विद्या व पुरुषार्थ त्यासाठीच केला पाहिजे. ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_04/02_imamagna_AyuShe.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 इम᳓म् अग्न आ᳓युषे व᳓र्चसे **कृधि**  
@@ -499,9 +508,11 @@ In jeder Arbeit, jedem Kampf, o Freunde, rufen Indra wir, Den kräftigsten zur H
 वि᳓श्वे देवा ज᳓र-दष्टिर् **य᳓था᳓ऽसत्** ।
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/05_imamagna_AyuShe.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/05_imamagna_AyuShe.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Whitney</summary>
 
@@ -675,20 +686,26 @@ O ye All-gods, that he may win old age.
 अग्नि-वरुण-सोमादिति-विश्वेभ्यः देवेभ्यः इदन्न मम ।
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/089/09_shataminnu_sharado.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
+
 शत᳓म् इ᳓न् नु᳓ शर᳓दो अ᳓न्ति+++(कं)+++ देवा,  
 य᳓त्रा नश् **चक्रा᳓**+++(क्रुः)+++ जर᳓सन् तनू᳓नाम् ।  
 पुत्रा᳓सो य᳓त्र पित᳓रो **भ᳓वन्ति**  
-+++(तादृशे काले)+++ **मा᳓** नो मध्या᳓ **रीरिषता᳓ऽऽयुर्** +++(आ स्वतो)+++ग᳓न्तोः+++(=गमनात्)+++ ।+++(४)+++
++++(तादृशे काले)+++ **मा᳓** नो मध्या᳓ **रीरिषता᳓ऽऽयुर्** +++(आ स्वतो)+++ग᳓न्तोः+++(=गमनात्)+++ ।+++(४)+++  
+
 </details>
+
 </div>
 
 (देवे᳓भ्यः इ᳓दन्न᳓ म᳓म । )
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/089/09_shataminnu_sharado.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/089/09_shataminnu_sharado.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1181,7 +1198,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-#### English translation:
+**English translation:**
 
 “Since a hundred years were appointed (for the life of man), interpose not, gods, in the midst of our passing existence, by inflicting infirmity in our bodies so that our sons become our sires (i.e. let us not become so feeble and firm as to be, infants and to require the paternal care of our own sons\].”
 </details>
@@ -1286,9 +1303,11 @@ Lasst hundert Herbste, Götter, uns bevorstehn, eh ihr dem Leibe Altersschwäche
 भावार्थभाषाः -  ज्या विद्येमुळे बालकही वृद्ध (अनुभवी) होते व ज्या शुभ आचरणाने वृद्धावस्था प्राप्त होते तो सर्व व्यवहार विद्वानांच्या संगतीनेच होऊ शकतो. हा वरील व्यवहार विद्वानांनी सर्वांना प्राप्त करून द्यावा. ॥ ९ ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_04/04_agniShTa_AyuH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 अग्नि᳓ष् ट आ᳓युः प्र+++(कृष्ट)+++तरां᳓ **दधात्व्**  
@@ -1299,9 +1318,11 @@ Lasst hundert Herbste, Götter, uns bevorstehn, eh ihr dem Leibe Altersschwäche
 +++(अग्नीन्द्र-मरुद्-आदित्य-वसुभ्य इदन्न मम ।)+++
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_04/04_agniShTa_AyuH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_04/04_agniShTa_AyuH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1337,9 +1358,11 @@ Lasst hundert Herbste, Götter, uns bevorstehn, eh ihr dem Leibe Altersschwäche
 अग्निष्ट इति ॥ अग्निः ते तव आयुः प्रतरां प्रकृष्टतरं दधातु ददातु स्थापयतु वा । स एवाग्निः ते तव पुष्टि प्रतरां प्रकृष्टतरां कृणोतु । इन्द्रश्च मरुद्भिस्सह ते तव पुष्टिं ऋतुधा ऋतावृतौ कृणोतु । स एवेन्द्रः आदित्यैर्वसुभिस्सह ते पुष्टिं आदधातु । इदमप्याचार्यपक्षे सुगमं, माणवकपक्षे चु अन्तरात्मशरीरात्मभेदेन योज्यम् ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_04/05_medhAm_mahyamangiraso.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 मेधां᳓ म᳓ह्यम् अ᳓ङ्गिरसो  
@@ -1350,9 +1373,11 @@ Lasst hundert Herbste, Götter, uns bevorstehn, eh ihr dem Leibe Altersschwäche
 +++(अङ्गिरस्-सप्तर्षि-प्रजापति+अग्निभ्यः इदन्न मम । )+++
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_04/05_medhAm_mahyamangiraso.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_04/05_medhAm_mahyamangiraso.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1382,9 +1407,11 @@ Lasst hundert Herbste, Götter, uns bevorstehn, eh ihr dem Leibe Altersschwäche
 मेधामिति ॥ स्पष्टोर्थः ॥ ददुः दद्युः ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_04/06_apsarAsu_yA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 अप्सरा᳓सु या᳓ मेधा᳓  
@@ -1395,9 +1422,11 @@ Lasst hundert Herbste, Götter, uns bevorstehn, eh ihr dem Leibe Altersschwäche
 +++(मेधायशोभ्याम् इदन्न मम ।)+++
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_04/06_apsarAsu_yA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_04/06_apsarAsu_yA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1430,9 +1459,11 @@ Lasst hundert Herbste, Götter, uns bevorstehn, eh ihr dem Leibe Altersschwäche
 अप्सरास्विति ॥ अप्सरस्सु । दैवीं । देवेषु भवा । मानुषीं मनुष्येषु भवा या सा मेधा । तच्च यश इत्यपि द्रष्टव्यम् । इह कर्मणि मां सा मेधा आविशतात् ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/025/19_imaM_me.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 इमं᳓ मे वरुण **श्रुधी** +++(=श्रुणु)+++  
@@ -1440,9 +1471,11 @@ Lasst hundert Herbste, Götter, uns bevorstehn, eh ihr dem Leibe Altersschwäche
 त्वा᳓म् अवस्यु᳓र् आ᳓ **चके** +++(=अवदन्)+++॥  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/025/19_imaM_me.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/025/19_imaM_me.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1871,18 +1904,24 @@ O höre heute meinen Ruf und sei mir gnädig, Varuna; Schutzsuchend sehn' ich mi
 भावार्थभाषाः -  जसा परमात्मा उपासकांद्वारे निश्चयाने, सत्य प्रेमाने केलेली स्तुती आपल्या सर्वज्ञतेने योग्य रीतीने ऐकून अनुकूल स्तुती करणाऱ्यांना सुख देतो तसे विद्वान लोकांनीही धार्मिक माणसांची योग्य प्रशंसा ऐकून त्यांना सुखी करावे. ॥ १९ ॥
 </details>
 </details>
+
 </div>
 
+## मन्त्रोपदेशः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_04/12_rAShTrabhRdasyAchAryAsandI_mA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १२ …{Loading}…</h2></summary>
 
 +++(हे कूर्च!)+++ राष्ट्रभृ᳓द् अस्य् आचार्याऽऽसन्दी᳓,  
 मा᳓ त्व᳓द्+++(तः)+++ योषम्+++(←यौतिः पृथग्भावे)+++ । 
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_04/12_rAShTrabhRdasyAchAryAsandI_mA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_04/12_rAShTrabhRdasyAchAryAsandI_mA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1904,17 +1943,23 @@ O höre heute meinen Ruf und sei mir gnädig, Varuna; Schutzsuchend sehn' ich mi
 आचार्यः कूर्चमारोहति - राष्ठ्रभृदिति ॥ हे कूर्च । त्वं राष्ट्रभृदसि राष्ट्रस्य भर्तासि प्रशस्तोसि आचार्यासन्दी आचार्याणामासन्दी, एवम्भूतात् त्वत् त्वत्तः अहं मा योषं यौतिः पृथग्भावे, वियुक्तो मा भूवम् ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १३" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १३ …{Loading}…</h2></summary>
+
 त᳓त् सवितु᳓र् व᳓रेण्य+++(णिय)+++म्  
 भ᳓र्गो+++(=भर्जनम्)+++ देव᳓स्य धीमहि+++(←धा धारणे/ ध्यै ध्याने / धी आराधने)+++ ।  
-धि᳓यो यो᳓ नः प्रचोद᳓यात् ॥
+धि᳓यो यो᳓ नः प्रचोद᳓यात् ॥  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -2207,7 +2252,6 @@ _________
 यद्वा - ‘धीङ् आधारे' । लिङि  ‘ बहुलं छन्दसि ' इति विकरणस्य लुक् ।  
 
 **प्रचोदयात्** । चोदयतेर् लेट्याडागमः । यद्-वृत्त-योगाद् अनिघातः । आगमस्यानुदात्तत्वे णिचः स्वरः ॥ ॥ १० ॥
-
 
 _____________
 
@@ -2788,14 +2832,12 @@ Savitā = the **soul**, as one with the soul of the world, **Brahma**; when we m
 Might we make our own that desirable effulgence of god Savitar, who will rouse forth our insights.
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/03/062/10-12.md">
-<details><summary><h2>10-12 ...{Loading}...</h2></summary>
-
+<div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/03/062/10-12.md">
+<details open><summary><h4>10-12 …{Loading}…</h4></summary>
 <details><summary>Jamison Brereton Notes</summary>
 
 All three vss. in this tṛca contain déva- (…) savitár- (or vice versa).
 </details>
-
 </details>
 </div>
 
@@ -3050,17 +3092,23 @@ The structure and the emanations of the Sāvitrī as per the Atharvan tradition
 भावार्थभाषाः -  जी माणसे सर्वांचा साक्षी, पित्याप्रमाणे असणारा, न्यायी, दयाळू, शुद्ध सनातन, सर्वांच्या आत्म्याचा साक्षी अशा परमेश्वराची स्तुती, प्रार्थना व उपासना करतात त्यांना कृपासागर, सर्वात श्रेष्ठ परमेश्वर, दुष्ट आचरणापासून पृथक करून श्रेष्ठ आचरणामध्ये प्रवृत्त करतो. पवित्र व पुरुषार्थयुक्त करून धर्म, अर्थ, काम, मोक्ष प्राप्त करवितो. ॥ १० ॥
 </details>
 </details>
+
 </div>
 
+### ओष्ठोपस्पर्शनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_04/14_avRdhamasau_saumya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १४ …{Loading}…</h2></summary>
 
 +++(सावित्रीग्रहणात्)+++ अ᳓वृधम् असौ+++(←प्राण-सम्बोधने)+++ सौम्य प्राण, स्वं᳓ मे गोपाय ।+++(५)+++
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_04/14_avRdhamasau_saumya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_04/14_avRdhamasau_saumya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3083,17 +3131,23 @@ The structure and the emanations of the Sāvitrī as per the Atharvan tradition
 ओष्ठोपस्पर्शनम् - अवृधमिति ॥ वृद्धिः श्रीः अहं अवृधं प्रवृद्धः श्रीमान् जातः सावित्रीग्रहणात् ऋचस्सामानि यजूंषि । सा हि श्रीरमृता सताम् । सर्वेभ्यो वै वेदेभ्यः सावित्र्यनूच्यते इति च ब्राह्मणम् । असाविति प्राण उच्यते शरीरसन्निधानात् सौम्येत्यनुकूलाभिधानं, प्राण आत्मा । हे शरीरसन्निहित । प्राण । सौम्य । मदीयान्तरात्मन् । यदिदानीं मे ममान्ताप्रविष्टं सावित्र्याख्यं स्वं धनं तत् गोपाय रक्ष यथा न निर्गच्छेत्तथा कुरु ॥
 </details>
 </details>
+
 </div>
 
+### कर्णोपस्पर्शनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_04/15_brahmaNa_ANI.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १५ …{Loading}…</h2></summary>
 
 +++(सावित्री)+++ब्र᳓ह्मण+++(=मन्त्रस्य)+++ आणी᳓+++(=कीले)+++ स्थः ॥+++(५)+++
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_04/15_brahmaNa_ANI.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_04/15_brahmaNa_ANI.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3111,8 +3165,8 @@ The structure and the emanations of the Sāvitrī as per the Atharvan tradition
 
 कर्णोपस्पर्शनम् - ब्रह्मण इति । ब्रह्मणः सावित्रीलक्षणस्य मन्त्रस्य आणी कीले स्थः । लोडर्थे लट् । स्तं भवतम् ॥
 
-
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डव्याख्याने द्वितीयप्रश्ने चतुर्थः खण्डः॥
 </details>
 </details>
+
 </div>

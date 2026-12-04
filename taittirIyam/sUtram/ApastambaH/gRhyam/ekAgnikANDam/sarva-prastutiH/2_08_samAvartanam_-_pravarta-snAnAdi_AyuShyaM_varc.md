@@ -1,9 +1,11 @@
 +++
 title = "२.०८ समावर्तनम् - प्रवर्त-स्नानादि (आयुष्यं वर्चस्यम्)"
-
 +++
 
+## दशायां प्रवर्तो प्रबध्य जुहोति
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_08/01_AyuShyaM_varchasyam.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 आयुष्यं᳙ वर्चस्यँ᳙ सुवी᳓र्यँ  
@@ -11,8 +13,11 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 इदँ᳓ हि᳓रण्यं +++(जयहेतवे=)+++जै᳓त्र्याया᳓ऽऽविशतान् मा᳓म् ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/01_AyuShyaM_varchasyam.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/01_AyuShyaM_varchasyam.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -40,8 +45,11 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 तस्य दशायां प्रवर्तो प्रबध्य जुहोति - आयुष्यमिति ॥ आयुषो निमित्तं आयुष्यं वर्चसे निमित्तं वर्चस्यं सुवीर्ये सुष्ठु वीर्य युक्तं रायस्पोषं रायो धनस्य पोषयितृ सर्वधनस्य हिरण्यमूलत्वात् औद्भिद्यं उद्भिनत्ति प्रकाशते इति उद्भित् उद्भिदेव औद्भिद्यं यशस्करमित्यर्थः । एवं भूतं इदं हिरण्यं जैत्र्याय जयहेतुः जैत्रं तदेव जैत्र्यं कर्म तस्मै होमाय जयायैव ममाविशतां आविशतु ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_08/02_uchchairvAdi_pRtanAji.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 +++(हिरण्यवन्तो हि उच्चैर्वदन्ति→)+++ उच्चैर्-वादि᳓ पृतनाजि᳓+++(त्)+++  
@@ -50,8 +58,11 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 हि᳓रण्ये ऽस्मि᳓न्त् समा᳓हिताः ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/02_uchchairvAdi_pRtanAji.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/02_uchchairvAdi_pRtanAji.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -78,8 +89,11 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 उच्चैर्वादीति । उच्चैर्वादयतीति उच्चैर्वादि हिरण्यवन्तो हि उच्चैर्वदन्ति । पृतनाजि । छान्दसस्तुगभावः । पृतनाजित् । सत्रासाहं सत्रेत्यव्ययं सत्यनाम सत्यमेवाभिभवितृ शत्रूणां धनञ्जयं धनस्यापि शत्रुसम्बन्धिनो जैत्रं किं बहुना? सर्वा ऋद्धयः कीदृश्यः? समृद्धीः समृद्धयः समृद्धः समग्रा इत्यर्थः तथैव पाठो बह्वृचानाम् । हिरण्येस्मिन् समाहिताः सम्यगाहिताः ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_08/03_shunamahaM_hiraNyasya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 शुन᳓म्+++(=सुखम्)+++ अहँ᳓ हि᳓रण्यस्य  
@@ -88,8 +102,11 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 पूरु᳓षु+++(=बहुषु)+++ प्रियं᳓ **कुरु** ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/03_shunamahaM_hiraNyasya.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/03_shunamahaM_hiraNyasya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -119,8 +136,11 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 शुनमहमिति ॥ शुनमिति सुखनाम । शुनं हिरण्यस्य नाम अहं अग्रभैषं अग्रहीषं पितुरिव यथा पितुर्नाम पुत्रः पुनः पुनः कीर्तयति तद्वत् तं त्वन्नाम कीर्तयन्तं मां हिरण्यवर्चसं हिरण्यवद्दीप्तं कुरु हे हिरण्य किञ्च - पूरुषु पुरु इति बहुनाम तस्यैव छान्दसं दीर्घत्वं, पूरुषु बहुषु, षष्ठ्यर्थे मप्तमी । बहूनां मां प्रियं कुरु यथाहं सर्वेषां प्रियस्स्यां तथा कुरु ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_08/04_priyam_mA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 प्रियं᳓ मा देवे᳓षु **कुरु**  
@@ -129,8 +149,11 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 प्रियँ᳓ रा᳓जसु मा **कुरु** ।+++(५)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/04_priyam_mA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/04_priyam_mA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -162,8 +185,11 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 एतदेव प्रपञ्चयति- प्रियं मा इति । सर्वत्र षष्ठ्यर्थे सप्तमी । ब्रह्मणे ब्राह्मणे । ब्राह्मणाशब्दस्य छान्द सं हृस्वत्वम्, जातावेकवचनम् । विश्येषु वैश्येषु । छान्दस हृस्वत्वम् । राजसु क्षत्रियेषु हे हिरण्य । त्वत्संस्पृष्टाज्यहोमात् देवादीनामेषां प्रियस्स्यामित्यर्थः ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_08/05_yA_tirashchI.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 या᳓ तिर᳓श्ची **निष᳓द्यसे**+++(=शेषे)+++  
@@ -172,8 +198,11 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 **य᳓जे** सँरा᳓धनीम्+++(→भूमिम् / मध्यमावाक्)+++ अह᳓म् ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/05_yA_tirashchI.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/05_yA_tirashchI.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -203,16 +232,22 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 या तिरश्चीति ॥ संराधनी नाम देवता, सा च भूमिरित्येके । मध्यमावस्थाना वागित्यन्ये । हे संराधनि । या त्वं तिरश्ची तिर्यग्भूता निषद्यसे शेषे अहं सर्वस्य भूतस्य विधरणी विधारयित्री इति अनया बुद्ध्येति भूमिपक्षे । वाक्पक्षे तु विधरणं निवारणं होमविघ्नकारिणामहं निवारयित्रीत्यनया बुद्ध्या तेषामप्रवेशाय या त्वं द्वारदेशे तिर्यग्भूता शेष इति, तां त्वा घृतस्य धारया संराधनीमहं यजे ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६-७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_08/06-_7_saMrAdhanyai_devyai.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६-७ …{Loading}…</h2></summary>
 
 सँरा᳓धन्यै देव्यै᳓ स्वा᳓हा ।  
 प्रसा᳓धन्यै देव्यै᳓ स्वा᳓हा ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/06-_7_saMrAdhanyai_devyai.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/06-_7_saMrAdhanyai_devyai.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -235,8 +270,11 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 उत्तरौ स्पष्टौ ॥ प्रसाधन्यपि सैव संराधनी, प्रकर्षेण साधयित्रीति । देवतान्तरं वा ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_08/08_samrAjancha_virAjanchAbhishrIryA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 सम्रा᳓जञ् च विरा᳓जञ् चा-  
@@ -245,8 +283,11 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 त᳓या मा **सँ᳓सृजामसि**+++(→संसृजामि)+++ ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/08_samrAjancha_virAjanchAbhishrIryA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/08_samrAjancha_virAjanchAbhishrIryA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -280,8 +321,13 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 सम्राजं चेति ॥ आद्यपादस्य चतुर्थपादे मेत्यनेन? सम्बन्धः सम्राजं च विराजं च मा मां संसृजामसि । एकस्मिन् बहुवचनम् । संसृजामि । केन? या च नः मम गृहे अभिश्रीः अभिमुखा श्रीः । चकारो वक्ष्यमाणापेक्षया । या च राष्ट्रास्य मुखे लक्ष्मीः तया मा संसृजामसि । सम्यग्दीप्यमानः सम्राट् विविधं दीप्यमानो विराट् ॥
 </details>
 </details>
+
 </div>
+
+## स्रग्बन्धनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_08/09_shubhike_shira.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 शु᳓भिके +++(स्रक्)+++ शि᳓र आ᳓रोह  
@@ -290,8 +336,11 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 भू᳓याँसञ्च भ᳓गं **कुरु** ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/09_shubhike_shira.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/09_shubhike_shira.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -323,8 +372,11 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 उत्तराभ्यां स्रग्बन्धनम् - शुभिके शिर इति ॥ शुभैव शुभिका स्वार्थे कः । हे शुभिके स्रक् मम शिर आरोह मम मुखं शोभयन्ती भूत्वा । आदरार्थें पुनरुच्यते - मुखं हि मम शोभय । हिशब्दः पादपूरणः । भूयांसं भगं सौभाग्यं च कुरु ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_08/10_yAmAharajjamadagnishshraddhAyai_kAmAyAnyai.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 या᳓म् +++(स्रजं)+++ **आ᳓हरज्** जम᳓दग्निश्  
@@ -333,8 +385,11 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 ऽहं᳓ भ᳓गेन सह᳓ व᳓र्चसा ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/10_yAmAharajjamadagnishshraddhAyai_kAmAyAnyai.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/10_yAmAharajjamadagnishshraddhAyai_kAmAyAnyai.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -364,8 +419,13 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 यामाहरदिति ॥ यां स्रजं आहरत् आहृतवान् जमदग्निः । कस्यै? श्रद्धायै देव्यै । कीदृश्यै? कामयान्यै कामयमानायै । इमां ईदृशीं तां स्रजं अहमपि नह्ये शिरसि बध्नामि भगेन वर्चसा सह ॥
 </details>
 </details>
+
 </div>
+
+## आञ्जनमन्त्रः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_08/11_yadAnjanan_traikakudam.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
 +++(हे अक्षिणी-)+++ यदा᳓ञ्जनं त्रैककुदं᳓+++(=त्रिककुत्पर्वतभवं)+++  
@@ -374,8 +434,11 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 व᳓र्चसे भ᳓गाय च ॥ (8)
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/11_yadAnjanan_traikakudam.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_08/11_yadAnjanan_traikakudam.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -408,4 +471,5 @@ title = "२.०८ समावर्तनम् - प्रवर्त-स�
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डव्याख्याने द्वितीयप्रश्ने अष्टमः खण्डः
 </details>
 </details>
+
 </div>

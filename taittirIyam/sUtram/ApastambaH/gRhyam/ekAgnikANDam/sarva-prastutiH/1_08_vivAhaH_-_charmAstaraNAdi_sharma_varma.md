@@ -2,7 +2,10 @@
 title = "१.०८ विवाहः - चर्मास्तरणादि (शर्म वर्म)"
 +++
 
+## गृहप्रवेशः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_08/01_sharma_varmedamAharAsyai.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 श᳓र्म व᳓र्मेद᳓म् आ᳓हरा+  
@@ -11,8 +14,11 @@ title = "१.०८ विवाहः - चर्मास्तरणादि
 इयं᳓ भ᳓गस्य सुमता᳓व् असत् ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/14/002_vivAha-prakaraNam/21_sharma_varmaitadAharAsyai.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/14/002_vivAha-prakaraNam/21_sharma_varmaitadAharAsyai.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Whitney</summary>
 
@@ -157,8 +163,11 @@ Take thou this wrapper as a screen, to be a covering for the bride O Sinivali, l
 चर्मास्तरणम् - शर्म सुखं वर्म तनुत्राणं एवम्भूतं इदं चर्मआहर । किमर्थम्? अस्यै अस्या नार्याः उपस्तिरे उपस्तरणार्थम् । कृत्येऽर्थे केन्प्रत्ययः । दृष्टेन्दुरमावास्या सिनीवाली । हे सिनीवालि इयं वधूः प्रजायतां प्रजावती भूयात् । भगस्य च देवस्य सुमतौ अनुग्रहात्मिकायां बुद्धौ अन्नत्? स्यात् भवतु सोऽपि त्वत्प्रसादात् इमामनु गृह्णात्वित्यर्थः ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_08/02_gRhAnbhadrAntsumanasaH_prapadye-vIraghnI.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 **गृहा᳓न्** भद्रा᳓न्त् सुम᳓नसः **प्र᳓पद्ये**  
@@ -167,8 +176,11 @@ Take thou this wrapper as a screen, to be a covering for the bride O Sinivali, l
 **ते᳓ष्व्** अहँ᳓ सुम᳓नास् **सं᳓ विशामि** ।+++(र५)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_08/02_gRhAnbhadrAntsumanasaH_prapadye-vIraghnI.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_08/02_gRhAnbhadrAntsumanasaH_prapadye-vIraghnI.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -202,8 +214,13 @@ Take thou this wrapper as a screen, to be a covering for the bride O Sinivali, l
 गृहान् प्रपादयन् वधूं वाचयति - गृहान् अहं प्रपद्ये । कीदृशान्? भद्रान् मनोज्ञान् समुनसः गृहेषु अवस्थिताः श्वश्र्वादयः वधूं दृष्ट्वा सुमनसो भवन्तीति गृहास्सुमनस इत्याह । अवीरघ्नी वीराः पुत्राः अतद्धननस्वभावा अहं वीरवतो देवरादिपुत्रैस्तद्वतः सुवीरान् शोभनरक्षकपुरुषयुक्तान् इरां अन्नं वहतो घृतमुक्षमाणाः ब्राह्मणेषु भुञ्जानेषु यत्र घृतमुक्ष्यते तत इतस्सिच्यते ते गृहा उच्यन्ते घृतमुक्षमाणा इति । द्वितीयार्थे प्रथमा । प्रपद्य च तेषु एवम्भूतेषु गृहेषु अहं सुमनाः भूत्वा संविशामा ।
 </details>
 </details>
+
 </div>
+
+## औपासने त्रयोदश होममन्त्राः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_08/03_AgangoShTham_mahiShI.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 **आ᳓गन्** गोष्ठं᳓ म᳓हिषी गो᳓भिर् अ᳓श्वैर्  
@@ -212,8 +229,11 @@ Take thou this wrapper as a screen, to be a covering for the bride O Sinivali, l
 -म᳓म् अग्निँ᳓ शत᳓-हिमास् +++(शतवर्षाणि)+++ **सपर्यात्**+++(=परिचरतु)+++ ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_08/03_AgangoShTham_mahiShI.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_08/03_AgangoShTham_mahiShI.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -247,8 +267,11 @@ Take thou this wrapper as a screen, to be a covering for the bride O Sinivali, l
 अथोत्तरे त्रयोदश होममन्त्राः- आगन्निति ॥ आगन् आगतवती गोष्ठं गृहं महिषी मम वल्लभा भार्या गोभिः अश्वैश्च पितृकुल लब्धैस्सह आयुष्मान्पतिर्यस्याः सा आयुष्मत्पत्नी अनेनात्मन आयुराशास्ते । प्रजया अपत्येन स्वर्वित् स्वर्गस्य लब्ध्री नापुत्रस्य लोकोस्ति इति प्रजयेत्युक्तम् । तत्र विशेषविधिः बह्वीं प्रजां जनयन्ती सुरत्ना । शोभनधना भूत्वा इममग्निं औपासनाग्निं शतहिमाः शतं संवत्सरान् सपर्यात् परिचरतु अत्रेयं योग्या भवत्वित्यर्थः ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_08/04_ayamagnirgRhapatissusaMsatpuShTivarddhanaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 अय᳓म् अग्नि᳓र् गृह᳓-पतिस्+++(!)+++  
@@ -257,8 +280,11 @@ Take thou this wrapper as a screen, to be a covering for the bride O Sinivali, l
 रयिं᳓ पु᳓ष्टिम् अ᳓थो प्रजा᳓म् ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_08/04_ayamagnirgRhapatissusaMsatpuShTivarddhanaH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_08/04_ayamagnirgRhapatissusaMsatpuShTivarddhanaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -288,8 +314,11 @@ Take thou this wrapper as a screen, to be a covering for the bride O Sinivali, l
 अयमग्निः औपासनोऽग्निः गृहपतिः मदीयस्य गृहस्य पालयिता सुसंशत् शोभनसदनः पुष्टिवर्धनः मम पुष्टिवर्धनः मम पुष्टेर्वर्धयिता श्रियमिच्छेद्धुताशनात् इति वचनात् । एवम्भूतोग्निः आभ्यां आवाभ्यां दम्पतिभ्यां रयिं धनं पुष्टिं अधो? प्रजां च ददत् दद्यात् । घोर्लोपो लेटि वा । यथा भगस्य भगाय देवाय दत्तवान् । भगग्रहणमुपलक्षणं यथा देवेभ्य इत्यर्थः । देवानामपि हि कर्मजाः सिद्धयः ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_08/05_prajAyA_AbhyAm.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 प्रजा᳓या आभ्यां᳓ प्रजापत  
@@ -298,8 +327,11 @@ Take thou this wrapper as a screen, to be a covering for the bride O Sinivali, l
 उभ᳓योर् जी᳓वतोः प्रजा᳓ ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_08/05_prajAyA_AbhyAm.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_08/05_prajAyA_AbhyAm.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -329,17 +361,24 @@ Take thou this wrapper as a screen, to be a covering for the bride O Sinivali, l
 प्रजायै आभ्यां अनयोर्दम्पत्योः या प्रजा तस्यै हे प्रजा तस्यै हे प्रजापते । शर्म यच्छ इति विपरिणामेन सम्बन्धः । हे इन्द्राग्नी । युवां च शर्म यच्छतं यथा एनयोः उभयोः जीवतोः सतोः प्रजा न प्रमीयातै न प्रमीयेत तथा शर्म यच्छतम् ।
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/078_dampatyo_rayiprAptaye_prArthanA/01_tena_bhUtena.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 ते᳓न भूते᳓न हवि᳓षा  
 ऽय᳓म् आ᳓प्यायतां पु᳓नः।  
 जायां᳓ या᳓म् अस्मा आ+अ᳓वाक्षुस्  
 तां᳓ र᳓सेनाभि᳓ वर्धताम् ॥
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/01_tena_bhUtena.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/01_tena_bhUtena.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Whitney</summary>
 
@@ -428,8 +467,11 @@ Let this man be again bedewed with this presented sacrifice. And comfort with th
 टिप्पणी:   १−(तेन) प्रसिद्धेन (भूतेन) प्रभूतेन (हविषा) ग्राह्येण, अन्नेन (अयम्) वरः। उपलक्षणेन कन्यापि (आ) समन्तात् (प्यायताम्) वर्धताम् (पुनः) अवधारणे (जायाम्) अ० ३।४।३। जनयति वीरान् तां वीरजननीं पत्नीम् (याम्) (अस्मै) वराय (आवाक्षुः) वह प्रापणे लुङि रूपम्। प्रापितवन्तः, मातापित्राचार्यादयः (ताम्) पत्नीम् (रसेन) अनुरागेण। वीरभावेन (अभि) अभिरभागे। पा० १।४।९१। इति इत्थं भूताख्याने कर्मप्रवचनीयत्वम्। प्रति (वर्धताम्) प्रवृद्धो भवतु ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_08/07_abhivarddhatAm_payasA-bhi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 **अभि᳓वर्धतां** प᳓यसा  
@@ -438,8 +480,11 @@ Let this man be again bedewed with this presented sacrifice. And comfort with th
 इमौ᳓ **स्ताम्** अ᳓नपेक्षितौ ।+++(र४)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/02_abhi_vardhatAm.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/02_abhi_vardhatAm.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Whitney</summary>
 
@@ -546,8 +591,11 @@ With life's sap let him comfort her, and raise her high with princely sway. In w
 अभीति ॥ तथा इयं अभिवर्धतां पयसा, राष्ट्रेण गृहक्षेत्रादिना च अभिवर्धताम् । तथा सहस्रपोषसा बहूनां पोषयित्र्या रय्या धनेन इमौ दम्पती अनपेक्षितौ स्तां यथा अनयोरन्यत्रापेक्षा न भवति तथा धनवृद्धिरस्तु ।
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_08/08_ihaiva_stam.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 इहै᳓व᳓ **स्तं** मा᳓ **वि᳓योष्टं**  
@@ -555,8 +603,11 @@ With life's sap let him comfort her, and raise her high with princely sway. In w
 मह्या᳓+++(य्)+++ इन्द्र+++(~~स्~~)+++ स्वस्त᳓ये +++(ऽस्तु)+++ ।+++(र४)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_08/08_ihaiva_stam.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_08/08_ihaiva_stam.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -586,8 +637,11 @@ With life's sap let him comfort her, and raise her high with princely sway. In w
 इहैषेति ॥ आत्मन एवेदमन्तरात्मानं प्रति वचनम् । हे आवयोरन्तरात्मानौ । इहैव गृहे स्तं भवतं मा वियोष्टं कदाचिदपि वियुक्तौ मा भूतम्, विश्वमायुः स ह षोडशं वर्षशतमजीवत् इति श्रुत्युक्तं व्यश्नुतं प्राप्नुतम् । इन्द्रश्च युवयोः मह्यै महत्यै स्वस्तये भवतु ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_08/09_dhruvaidhi_poShyA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 ध्रुवै᳓धि पो᳓ष्या म᳓यि  
@@ -596,8 +650,11 @@ With life's sap let him comfort her, and raise her high with princely sway. In w
 सं᳓ जीव शर᳓दश् शत᳓म् ।+++(र४)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_08/09_dhruvaidhi_poShyA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_08/09_dhruvaidhi_poShyA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -629,8 +686,11 @@ With life's sap let him comfort her, and raise her high with princely sway. In w
 ध्रुवैवीति ॥ हे वधु । मम पोष्या त्वं मयि ध्रुव निश्चला एधि भव । मह्यं त्वा त्वां अदात् बृहस्पतिः । सा त्वं मया पत्या सह प्रजावती भूत्वा सञ्जीव शरदश्शतं बहून् वत्सरान् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_08/10_tvaShTA_jAyAmajanayat.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 त्व᳓ष्टा जाया᳓म् **अजनयत्**  
@@ -640,8 +700,11 @@ With life's sap let him comfort her, and raise her high with princely sway. In w
 दीर्घ᳓म् आ᳓युः **कृणोतु** वाम् ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/03_tvaShTA_jAyAmajanayattvaShTAsyai.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/03_tvaShTA_jAyAmajanayattvaShTAsyai.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Whitney</summary>
 
@@ -757,8 +820,11 @@ Tvashtar formed her to be thy dame, Tvashtar made thee to be her lord. Long life
 त्वष्टेति । यावच्छो वै रेतसः स्सिक्तस्य त्वष्टा रूपाणि विकरोति त्वष्टा रुपाणि पिंशतु इति च रूपनिर्माणे कर्तृत्वेन श्रुतो यः त्वष्टा स त्वष्टा इमां जायां अजनयत् । तथा अस्यै अस्याः त्वां पतिं च त्वष्टा एवाजनयत् हे मदीयान्तरात्मन् । स एव त्वष्टा वां युवयोः अन्तरात्मनोः सहस्रमायूंषि बहूनि अन्ननि दीर्घमायुश्च कृणोतु करोतु ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/025/19_imaM_me.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
 इमं᳓ मे वरुण **श्रुधी** +++(=श्रुणु)+++  
@@ -766,8 +832,11 @@ Tvashtar formed her to be thy dame, Tvashtar made thee to be her lord. Long life
 त्वा᳓म् अवस्यु᳓र् आ᳓ **चके** +++(=अवदन्)+++॥  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/025/19_imaM_me.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/025/19_imaM_me.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1196,4 +1265,5 @@ O höre heute meinen Ruf und sei mir gnädig, Varuna; Schutzsuchend sehn' ich mi
 भावार्थभाषाः -  जसा परमात्मा उपासकांद्वारे निश्चयाने, सत्य प्रेमाने केलेली स्तुती आपल्या सर्वज्ञतेने योग्य रीतीने ऐकून अनुकूल स्तुती करणाऱ्यांना सुख देतो तसे विद्वान लोकांनीही धार्मिक माणसांची योग्य प्रशंसा ऐकून त्यांना सुखी करावे. ॥ १९ ॥
 </details>
 </details>
+
 </div>

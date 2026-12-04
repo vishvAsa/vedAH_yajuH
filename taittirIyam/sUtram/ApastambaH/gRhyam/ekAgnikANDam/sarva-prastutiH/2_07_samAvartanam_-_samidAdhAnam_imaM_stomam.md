@@ -2,7 +2,10 @@
 title = "२.०७ समावर्तनम् - समिदाधानम् (इमं स्तोमम्)"
 +++
 
+## समिदाधानम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/01_ima2M_stomamarhate.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 इमँ᳓ स्तो᳓मम् अ᳓र्हते+++(=स्तुत्यर्हाय)+++ जात᳓वेदसे  
@@ -11,9 +14,11 @@ title = "२.०७ समावर्तनम् - समिदाधानम
 अ᳓ग्ने सख्ये᳙ मा᳓ रिषामा वयं᳓ त᳓व ।+++(५)+++  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/094/01_imaM_stomamarhate.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/094/01_imaM_stomamarhate.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -465,9 +470,13 @@ Dem Wesenkenner, der's verdient, ihm haben wir dies Lob bereitet kunstvoll einem
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. माणसे जशी शिल्पविद्यासिद्ध होऊन विमाने तयार करून मदत करणाऱ्या मित्रांचा सत्कार करतात, तसा पुरुषार्थाने विद्वानांचाही सत्कार करावा. ज्या ज्या वेळी सभासद जनसभेत बसतात तेव्हा त्यांनी हट्ट, दुराग्रहाचा त्याग करावा. सर्वांना सुख लाभेल असे कार्य करावे, ते सोडू नये. जे जे अग्नी इत्यादी पदार्थात विज्ञान आहे ते ते सर्वांना मित्रत्वभावाने विदित करावे. कारण त्याशिवाय माणसांचे हित साधता येत नाही. ॥ १ ॥
 </details>
 </details>
+
 </div>
 
+## क्षौरकर्म
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/02_tryAyuSha~n_jamadagneH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 त्र्यायुषं᳓+++(=कौमारयौवनस्थाविराणि)+++ जम᳓दग्नेः  
@@ -476,9 +485,11 @@ Dem Wesenkenner, der's verdient, ihm haben wir dies Lob bereitet kunstvoll einem
 त᳓न्मे अस्तु त्र्य्-आयुष᳓म् ।+++(५)+++  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/03/62_tryAyuShaM_jamadagneH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/03/62_tryAyuShaM_jamadagneH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Griffith</summary>
 
@@ -504,13 +515,17 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- त्रि-आयुष᳓म् (समासस्य पा॰ ६.१.२२३)
 - जम᳓त्-अग्नेः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - कश्य᳓पस्य
+- त्रि-आयुष᳓म् (समासस्य पा॰ ६.१.२२३)
 - य᳓त्
 - देवे᳓षु (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- त्रि-आयुष᳓म् (समासस्य पा॰ ६.१.२२३)
 - त᳓त्
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- त्रि-आयुष᳓म् (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - एकाग्निकाण्डम्)</summary>
@@ -596,9 +611,11 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 भावार्थभाषाः -  या मंत्रात सर्व इंद्रियांमध्ये चक्षू उत्तम असतात व सर्व निर्मितीकारांमध्ये परमेश्वर उत्तम आहे, असे म्हटले असून, सर्वांनी ते जाणावे, असा उद्देश आहे. ‘त्र्यायुषम्’ या पदाची चार वेळा आवृत्ती झाल्यामुळे तीनशे ते चारशे वर्षांपर्यंतचे आयुष्य असा अर्थ घेतला पाहिजे व असे आयुष्य प्राप्त होण्यासाठी परमेश्वराची प्रार्थना करून पुरुषार्थ केला पाहिजे. त्यामुळे ही प्रार्थना म्हणावयास हवी - हे जगदीश्वरा ! तुझ्या कृपेने ज्याप्रमाणे विद्वान लोक विद्या, धर्म जाणून व परोपकारी बनून तीनशे वर्षांपर्यंत आनंदाने आयुष्य भोगतात. त्याप्रमाणेच आम्ही त्रिविध तापांपासून सुटका करणारी, शरीर, मन, बुद्धी, चित्त, अहंकाररूपी अंतःकरण, इंद्रिये, प्राण इत्यादींना सुख देणारी विज्ञानयुक्त विद्या जाणून तीनशे ते चारशे वर्षांपर्यंत आयुष्य भोगावे.
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/03_shivo_nAmAsi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 शिवो᳓ ना᳓मासि,  
@@ -608,9 +625,11 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 मा᳓ मा हिँसीः ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/03_shivo_nAmAsi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/03_shivo_nAmAsi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -638,18 +657,22 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 क्षुरं वप्त्रे प्रयच्छति - शिवो नामेति ॥ नामशब्दो निपातोवधारणे । शिव एव त्वमसि स्वधितिः वज्रः वज्रो वै स्वधितिः इति दर्शनात् स ते पिता सर्वशस्त्रेषु तस्य प्रधानत्वात्, नमस्ते अस्तु मा मा हिंसीः ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/01_uShNena_vAyavudakenehyaditiH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 +++(उष्णा आपः शीतास्वानयति)+++ उष्णे᳓न वायव् उदके᳓ने᳓ह्य्,  
 अ᳓दितिः के᳓शान् **वपतु** ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/02_Apa_undantu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 +++(शिरस उन्दनम् = आर्द्रीकरणम्)+++ आ᳓प **उन्दन्तु** जीव᳓से  
@@ -657,9 +680,11 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 ज्यो᳓क् च सू᳓र्यं दृशे᳓ ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/03_yenAvapatsavitA_xureNa.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 +++(प्राच्यान्दिशि)+++ **ये᳓ना᳓वपत्** सविता᳓ क्षुरे᳓ण  
@@ -669,9 +694,11 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 असौ᳓ +++(←अत्रोहः)+++।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/04_yena_pUShA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 +++(दक्षिणतः)+++ ये᳓न पूषा᳓ बृ᳓हस्प᳓तेर् अग्ने᳓र्  
@@ -680,9 +707,11 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 सौ᳓श्लोक्याय स्वस्त᳓ये ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/05_yena_bhUyashcharAtyayanjyokcha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 +++(पश्चात्)+++ ये᳓न भू᳓यश् **च᳓रात्य्** अय᳓ञ्,  
@@ -691,9 +720,11 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 सौ᳓श्लोक्याय स्वस्त᳓ये ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/06_yena_pUShA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 +++(उत्तरे)+++ ये᳓न पूषा᳓ बृ᳓हस्प᳓तेर् अग्ने᳓र्  
@@ -702,9 +733,11 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 आ᳓युषा व᳓र्चसा य᳓था ज्यो᳓क् सुम᳓ना **अ᳓साः** ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/07_yatxureNa_marchayatA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 +++(नापितम् अनुमन्त्रयति-)+++ य᳓त् क्षुरे᳓ण मर्च᳓यता +++(=तीक्ष्णेन)+++  
@@ -712,9 +745,11 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 **शु᳓न्धि** शि᳓रो, मा᳓स्या᳓युः **प्र᳓मोषीः** ।
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_01/08_uptvAya_keshAn.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 **उप्त्वा᳓स्य** के᳓शान् व᳓रुणस्य रा᳓ज्ञो,  
@@ -723,9 +758,11 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 अन्तरा᳓ द्या᳓वापृथिवी᳓ अप᳓स् सु᳓वः ॥  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/01_uShNena_vAyavudakenehyaditiH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/01_uShNena_vAyavudakenehyaditiH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -749,9 +786,11 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 अथोपनयनमन्त्राः । तत्र उष्णा अपः शीतास्वानयति उष्णेनेति ॥ हे वायो । उष्णेन उदकेन उष्णमुदकं गृहीत्वा एहि आगच्छ । किमर्थे? अदितिः केशान्वपतु अदित्याः वपने अनुग्रह कर्तृत्वं एवं वायोरुदकानयने ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/02_Apa_undantu.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/02_Apa_undantu.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -777,9 +816,11 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 उत्तरया शिर उनत्ति - आप उन्दन्त्विति ॥ माणवकस्यास्य शिरः आपः उन्दन्तु क्लेदयन्तु जीवसे जीवितुं जीवनाय । कियन्तं कालं? दीर्घायुत्वाय षोडशवर्षयुतं शतं दीर्घमायुः वर्चसे दीप्तये ज्योक् दीर्घकालं सूर्यं दृशे द्रष्टुं यथा अयं दीर्घकालं जीवेत्, तावन्तं कालं चक्षुष्मान्भवति वर्चस्वी च तथोन्दन्तु ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/03_yenAvapatsavitA_xureNa.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/03_yenAvapatsavitA_xureNa.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -815,9 +856,11 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 उत्तराभिः प्रतिदिशं प्रवपत्याचार्यः । तत्र प्राच्यां दिशि - येनावपदिति ॥ येन क्षुरेण सविता सोमस्य राज्ञः वरुणस्य शिर अवपत् विद्वान् नापितकर्मणि कुशलः तेन क्षुरेण जातिद्वारेणैक्यं तादृशेन वा क्षुरेण हे ब्रह्माणः । ब्राह्मणाः पुण्याहवाचनस्य कर्तारः इदं अस्य माणवकस्य शिरः वपत वपने मां प्रयुङ्ध्वमित्यर्थः । युष्मदनुज्ञयाहं प्रवपामीति यावत् । यथा वपने सति अयं माणवकः असौ यज्ञशर्मा आयुष्मन् जरदष्टिः जीर्णाशनश्च असत् स्यात् तथा वपत । असावित्यत्र माणवकस्य नामनिर्देशः प्रथमया ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/04_yena_pUShA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/04_yena_pUShA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -848,9 +891,11 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 अथ दक्षिणतः - येन पूषेति ॥ येन क्षुरेणेति गतम् । तेन क्षुरेण अस्य शिरः आयुषे वप शरीरात्मानं प्रत्यन्तरात्मनः प्रैषः, हे मदीयशरीरात्मन् । वप सौश्लोक्याय सुश्लोकः सुकीर्तिः तस्य भावः सौश्लोक्यं यथा अयं सुकीर्तिः स्यात् तथेत्यर्थः । स्वस्तये अवि नाशाय च ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/05_yena_bhUyashcharAtyayanjyokcha.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/05_yena_bhUyashcharAtyayanjyokcha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -881,9 +926,11 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 अथ पश्चात् - येन भूय इति ॥ येन क्षुरेण उप्तः अयं माणवकः भूयश्चराति । पञ्चमो लकारः । भूयिष्ठं चरेत् सर्वानतीत्य चरेत्, ज्योक् दीर्घकालं च सूर्यं पश्याति पश्येत् । छान्दस उभयत्र दीर्घः । तेनेत्यादि गतम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/06_yena_pUShA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/06_yena_pUShA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -918,9 +965,11 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 अथोत्तरतः - येन पूषेति ॥ पूर्वार्धं गतम् । तेन क्षुरेण ते तव शिरो वपामि असौ इति नामनिर्देशः संबुद्ध्या यज्ञशर्मन् ।यथा वपने सति आयुषा वर्चसा च युक्तः ज्योक् दीर्घकालं सुमनाः त्वं असाः अत्रापि पञ्चमो लकारः । स्याः तथा वपामि ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/07_yatxureNa_marchayatA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/07_yatxureNa_marchayatA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -951,9 +1000,11 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 अथ वपन्तं नापितं उत्तरयानुमन्त्रयते आचार्यः यत्क्षुरेणेति ॥ यत् यदा क्षुरेण मर्चयता तीक्ष्णभूतेन सुपेशसा सुरूपेण उज्र्वलेन वप्त्रा करणस्य कर्तृत्वविवक्षा, एवम्भूतेन क्षुरेण यदास्य केशान्वपसि । यदिति वचनात्तदेत्यध्याहार्यम् । तदा अस्य शिरः शुन्धि शुद्धं कुरु यथा केशाः निर्मूला भवन्ति तथेत्यर्थः । आयुस्तु अस्य मा प्रमोषीः वपनस्य स्वतोमङ्गलत्वात् एवं प्रार्थ्यते । तथा च ब्राह्मणम् । रिक्तो वा एषोनपिहितो यन्मुण्डः इति ।।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/08_uptvAya_keshAn.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_01/08_uptvAya_keshAn.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -986,22 +1037,27 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 
 अथ केशनिधानमन्त्रः उप्त्वाय केशानिति ॥ उप्त्वाय उप्त्वा । क्त्वो यत् । केशान् कस्य? वरुणस्य राज्ञः के? बृहस्पत्यादयः । ते किमकुर्वन्? तेभ्यः तेषां केशानां निधानम् । अधिकरणे ल्युट् । ते यत्र निधीयन्ते तत्स्थानं बहुधा बहुभिः प्रकारैः अन्वविन्दन् अनुक्रयेण लब्धवन्तः । क्वा? अन्तराद्यावापृथिवी द्यावापृथिव्योर्मध्ये अपः अन्तरिक्षे सुवः स्वर्गे लोके, कालभेदेन स्थानभेदः । एवं अहमपि उदुम्बरमूले दर्भस्तम्बे वा निदधामीति योज्यम् ।
 
-
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डमन्त्रव्याख्याने द्वितीयप्रश्ने प्रथमः खण्डः
 </details>
 </details>
+
 </div>
 
+## मेखलाया उपगूहनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/12_idamahamamuShyAmuShyAyaNasya_pApmAnamupagUhAmyuttaro-sau.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १२ …{Loading}…</h2></summary>
 
 इद᳓म् अह᳓म् अमु᳓ष्याऽऽमुष्यायण᳓स्य+++(←नामनिर्देशः)+++ पाप्मा᳓नम् उ᳓पगूहाम्य्,  
 उ᳓त्तरो ऽसौ᳓+++(←नामनिर्देशः)+++ द्विष᳓द्भ्यः ।+++(५)+++  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/12_idamahamamuShyAmuShyAyaNasya_pApmAnamupagUhAmyuttaro-sau.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/12_idamahamamuShyAmuShyAyaNasya_pApmAnamupagUhAmyuttaro-sau.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1027,17 +1083,25 @@ May Jamadagni's triple life, the triple life of Kasyapa, The triple life of Deit
 मेखलाया उपगूहनम् - इदमहमिति ॥ अमुष्य यज्ञशर्मणः आमुष्यायणस्य वात्स्यस्य वात्स्यायनस्य वा पाप्मानमिदं अहं उपगूहामि उपगूहनं अप्रकाशीकरणम् । सूत्रोक्तमुपगूहनमप्येतदेव । यन्मेखलाया उपगूहनं तत्पाप्मन एव उपगूहनत्वेन निरूप्यते । असौ यज्ञशर्मा द्विषद्भ्यः उत्तरः उधिकोस्तु ॥
 </details>
 </details>
+
 </div>
 
+## स्नानम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १३" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/01_Apo_hi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १३ …{Loading}…</h2></summary>
+
 आ᳓पो हि᳓ ष्ठा᳓ मयो-भु᳓वस्  
 ता᳓ न ऊर्जे᳓+++(जाः)+++ दधातन ।  
 महे᳓ र᳓णाय+++(=रमणीयाय)+++ च᳓क्षसे+++(=दर्शनाय)+++ ॥
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/01_Apo_hi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/01_Apo_hi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1271,7 +1335,6 @@ _________
 <details><summary>सायण-भाष्यम्</summary>
 
 **हि** यस्मात् कारणात् **आपः** या यूयं **मयोभुवः** सुखस्य भावयित्र्यः **स्थ** भवथ **ताः** तादृश्यो यूयं **नः** अस्मान् **ऊर्जे** अन्नाय **दधातन** धत्त । अन्नप्राप्तियोग्यानस्मान् कुरुत । अन्नमस्मभ्यं दत्तेत्यर्थः । **महे** महते **रणाय** रमणीयाय **चक्षसे** दर्शनाय सम्यग्ज्ञानाय च धत्त । अस्मान् सम्यग्ज्ञानं प्रति यौग्यान् कुरुतेत्यर्थः ॥
-
 
 _____________
 
@@ -1542,11 +1605,11 @@ Ihr Gewässer seid ja labend; verhelfet ihr uns zur Kraft, um große Freude zu s
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Since ye are kindly waters, do ye set us unto refreshment (*ū́rj*),  
 unto sight of great joy.
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>
@@ -1609,17 +1672,23 @@ Ihr Wasser seid erquickend ja, drum führet uns zu frischer Kraft, Damit wir hoh
 पदार्थान्वयभाषाः -  (ताः-आपः) ता यूयमापः ! (मयः-भुवः) सुखस्य भावयित्र्यः-सुखसम्पादिका वा“मयः सुखनाम” [निघ० ३।६](हि स्थ) अवश्यं स्थ (नः) अस्मान् (ऊर्जे) जीवनबलाय (महे रणाय चक्षसे) महते रमणीयाय दर्शनाय (दधातन) धारयत ॥१॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १४" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/02_yo_vaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १४ …{Loading}…</h2></summary>
+
 यो᳓ वः शिव᳓तमो र᳓सस्  
 त᳓स्य भाजयतेह᳓ नः ।  
 उशती᳓र्+++(=कामयमाना)+++ इव मात᳓रः ॥
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/02_yo_vaH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/02_yo_vaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -2045,11 +2114,11 @@ Was euer angenehmstes Naß ist, des machet uns hier teilhaftig wie die liebevoll
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. What is your most propitious savor (*rása*), of that make us share  
 here, like zealous mothers.
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>
@@ -2102,18 +2171,24 @@ Welch segenreichster Saft euch ist, an dem lasst Theil uns haben hier, Den liebe
 पदार्थान्वयभाषाः -  (वः) हे आपः ! युष्माकं (यः) यः खलु (शिवतमः-रसः) कल्याणतमोऽतिकल्याणसाधको रसोऽस्ति (तस्य नः) तम् “व्यत्ययेन षष्ठी” नोऽस्मान् (इह) अस्मिन् शरीरे (भाजयत) सेवयत (उशतीः-मातरः-इव) पुत्रसमृद्धिं कामयमाना मातर इव, यथा ताः स्वस्तन्यं रसं दुग्धं पुत्रं भाजयन्ति पाययन्ति तद्वत् ॥२॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १५" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/03_tasmA_araM.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १५ …{Loading}…</h2></summary>
+
 +++(रसाय)+++ त᳓स्मा अ᳓रं+++(=शीघ्रम्)+++ **गमाम** वो  
 य᳓स्य +++(प्रभावेण)+++ **क्ष᳓याय**+++(=निवासाय)+++ **जि᳓न्वथ**+++(=प्रीणयथ)+++ ।  
 आ᳓पो +++(प्रजा)+++ **जन᳓यथा** च नः ॥  
 +++(`चादिषु` च इति न स्वर-निघातः। )+++
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/03_tasmA_araM.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/03_tasmA_araM.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -2607,11 +2682,11 @@ Dem möchten wir euch recht kommen, für dessen Haus ihr uns erfrischet und neug
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. We would satisfy you in order to that to the possession of which ye  
 quicken, O waters, and generate us.
 
-##### Notes
+**Notes**
   
   
   
@@ -2666,36 +2741,50 @@ Für solchen gehn wir euch zur Hand, zu dessen Sitz ihr eilend naht, Ihr Wasser 
 पदार्थान्वयभाषाः -  (यस्य क्षयाय) यस्य रसस्य निवासाय शरीरे सात्म्यकरणाय संस्थापनाय“क्षि निवासगत्योः” [तुदादिः](../../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/आपः-जिन्वथ) हे आपः ! तर्पयथ (तस्मै वः-अरं गमाम) तत्प्राप्तये युष्मान् पूर्णरूपेण सेवेमहि (च) यतश्च (नः-जनयथ) अस्मान् प्रादुर्भावयथ पोषयथ, उक्तं यथा-“वेत्थ यदा पञ्चम्यामाहुतावापः पुरुषवचसो भवन्ति” [छान्दो० ५।३।३] ॥३॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १६" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/5/6/01_hiraNyavarNAsh_shuchayaH/03_hiraNyavarNAsh_shuchayapH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १६ …{Loading}…</h2></summary>
+
 हि᳓रण्य-वर्णाश् शु᳓चयः पावका᳓  
 या᳓सु जातः᳓ कश्य᳓पो या᳓स्व् इ᳓न्द्रः ।  
 अग्नि᳓य्ँ या᳓ ग᳓र्भन् **दधिरे᳓**, वि᳓रूपास् -  
 ता᳓स् त आ᳓पश् शँ᳓ स्योना᳓ +++(=सुखा)+++ भवन्तु ।+++(५)+++
+
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १७" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/5/6/01_hiraNyavarNAsh_shuchayaH/08_yAsAM_rAjA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १७ …{Loading}…</h2></summary>
+
 या᳓साँ रा᳓जा व᳓रुणो **या᳓ति** म᳓ध्ये,  
 सत्यानृते᳓ **अवप᳓श्यञ्** ज᳓नानाम् ।  
 मधुश्-**चु᳓तश्** शु᳓चयो याᳶ᳓ पावका᳓स् -  
 ता᳓ न आ᳓पश् शँ᳓ स्योना᳓ **भवन्तु** ।
+
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १८" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/5/6/01_hiraNyavarNAsh_shuchayaH/12_yAsAn_devA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १८ …{Loading}…</h2></summary>
+
 या᳓सान् देवा᳓ दिवि᳓ **कृण्व᳓न्ति** भक्षय्ँ᳓ -  
 या᳓ अन्त᳓रिक्षे बहुधा᳓ **भ᳓वन्ति** ।  
 याᳶ᳓ पृथिवी᳓म् **प᳓यसोन्द᳓न्ति** शुक्रा᳓स् -  
 ता᳓ न आ᳓पश् शँ᳓ स्योना᳓ **भवन्तु** ।
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/5/6/01_hiraNyavarNAsh_shuchayaH/03_hiraNyavarNAsh_shuchayapH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/5/6/01_hiraNyavarNAsh_shuchayaH/03_hiraNyavarNAsh_shuchayapH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -2852,9 +2941,11 @@ who bore Agni as an embryo, diverse in form—may those waters be peaceful and p
 द्वितीयमन्त्रे कश्यप इत्यादित्यस्याभिधानं - पश्यति सर्वमिति पश्यः पश्य एव पश्यकः तत्राद्यन्तविपर्यासेन कश्यपो भवति । दृश्यते चारण्यके – “कश्यपः पश्यको भवति । यत्सर्वं परिपश्यति” इति । स चाद्भ्यः प्रातरुद्यन् तासु जात इत्युच्यते । अग्नेश्च वैद्युतस्य अप्सु जन्म, धारणं च तस्यैव । सुवर्णाः शोभनवर्णाः ताः आपः ते शं स्योना सुखकराः भवन्तु । स्योनमित्यपि सुखनाम, ऐहिकपारलौकिकसुखस्य भेदादपौनरुक्त्यम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/5/6/01_hiraNyavarNAsh_shuchayaH/08_yAsAM_rAjA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/5/6/01_hiraNyavarNAsh_shuchayaH/08_yAsAM_rAjA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -2895,7 +2986,10 @@ dripping with sweetness, bright, purifying—may those waters be peaceful and pl
 - व᳓रुणः (उनर्वन्नन्तानाम् फि॰ २.९)
 - या᳓ति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.१.१८६)
 - म᳓ध्ये
+- सत्य-अनृते᳓ (समासस्य पा॰ ६.१.२२३)
+- अव-प᳓श्यन् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (शतृ पा॰ ३.१.४ / ६.१.१९७))
 - ज᳓नानाम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- मधु-श्चु᳓तः
 - शु᳓चयः
 - याः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
 - पावकाः᳓
@@ -2936,9 +3030,11 @@ dripping with sweetness, bright, purifying—may those waters be peaceful and pl
 यासां मध्ये वरुणो राजा वरणीयो वा आदित्यो याति सत्यानृते जनानामवपश्यन् अवहितः पश्यन् मधुश्चुतः मधुरसस्य क्षारयित्र्यः शुचय इत्यादि । गतम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/5/6/01_hiraNyavarNAsh_shuchayaH/12_yAsAn_devA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/5/6/01_hiraNyavarNAsh_shuchayaH/12_yAsAn_devA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -2978,6 +3074,7 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 - भक्ष᳓म्
 - याः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
 - अन्त᳓रिक्षे
+- बहु-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - भ᳓वन्ति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; शप् अनुदात्त पा॰ ३.१.४)
 - याः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
 - पृथिवी᳓म्
@@ -3023,9 +3120,13 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 3यासां देवा इत्यादि ॥ तृतीया त्रिष्टुम् । यासामेकदेशममृतं सोमं वा देवा अपि भक्षं कृण्वन्ति । यद्वा - देवा आदित्यरश्मयः दिवि आदित्यमण्डले या भक्षं कुर्वन्ति स्थापयन्ति । कर्मणः संप्रदानत्वाच्चतुर्थ्यर्थे षष्ठी, 'धिन्विकृण्व्योरच' इत्युप्रत्ययः । याश्रान्तरिक्षे बहुधा भवन्ति बहुप्रकारा आविर्भवन्ति वर्षासु ॥ याश्च पृथिवीं पयसा स्वेनेत्यंशेन स्वेनैवांशेन, ओदनेन वा हेतुना उन्दन्ति क्लेदयन्ति शुक्रा निर्मलाः । ता न इत्यादि । गतम् ॥
 </details>
 </details>
+
 </div>
 
+## दन्तधावनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/19_annAdyAya_vyUhaddhvam.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १९ …{Loading}…</h2></summary>
 
 +++(दन्ताः!)+++ अन्ना᳓द्याय व्यू᳙हध्वं+++(=पृथग्भवत)+++  
@@ -3034,9 +3135,11 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 स᳓ मे मु᳓खं प्र᳓वेक्ष्यति भ᳓गेन सह᳓ व᳓र्चसा ।+++(र५)+++  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/19_annAdyAya_vyUhaddhvam.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/19_annAdyAya_vyUhaddhvam.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3073,9 +3176,13 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 दन्तधावनम् - अन्नाद्यायेति ॥ अन्नाद्याय अन्नादनाय व्यूहभ्वं व्यूहः पृथग्भावः पृथग्भवत हे दन्ताः मलेन पृथग्भूता भवत । अहं च युष्माभिः शुद्धैः दीर्घायुः अन्नादश्च भूयासं सोमो राजा यमागमत् दन्तधावनकाष्ठस्य वार्क्षत्वात् वृक्षणां च सोमाधिष्ठितत्वादेवमुच्यते । स चागतः मे मम मुखं प्रवेक्ष्यति भगेन सौभाग्येन वर्चसा दीप्त्या च सह । दन्तशोधने सति मुखमतीव शोभते इत्युच्यते ॥
 </details>
 </details>
+
 </div>
 
+## वासः परिधत्ते
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/20_somasya_tanUrasi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २० …{Loading}…</h2></summary>
 
 सो᳓मस्य तनू᳓र् असि। +++(सौम्यँ वै वासः इति श्रुतेः।)+++  
@@ -3083,9 +3190,11 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 स्वा᳓मा तनू᳓र् आ᳓विश +++(सोमस्य यथा)+++।+++(र५)+++  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/20_somasya_tanUrasi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/20_somasya_tanUrasi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3112,33 +3221,43 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 अनन्तरं वासः परिधत्ते सोमस्य तनूरसीति ॥ हे वासः । त्वं सोमस्य तनूरसि सौम्यँ वै वासः इति श्रुतेः । एवं भूतं त्वं मे तनुवं तनूं पाहि त्वयाच्छादितं शरीरं रक्षितं भवति । न केवलं सोमस्य तनूः । किं तर्हि? ममापि स्वा तनूः शरीरतुल्यत्वादेवमुच्यते । तथा च मन्त्रान्तरं आत्मा पितुस्तनूर्वास ओजोदा अभ्यञ्जनम् इति । एवंभूतं त्वं मामाविश ॥
 </details>
 </details>
+
 </div>
 
+## चन्दनलेपः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/21_namo_grahAya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २१ …{Loading}…</h2></summary>
 
 न᳓मो ग्र᳓हाय चाभिग्रहा᳓य च ।  
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/22_namaH_shAkajaJjabhAbhyAm.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २२ …{Loading}…</h2></summary>
 
 न᳓मश् शाकजञ्जभा᳓भ्याम् ।  
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/23_namas_tAbhyo_devatAbhyaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २३ …{Loading}…</h2></summary>
 
 न᳓मस् ता᳓भ्यो देव᳓ताभ्यो या᳓ अभिग्राहि᳓णीः ।
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/21_namo_grahAya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/21_namo_grahAya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3159,9 +3278,11 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 देवताभ्यः चन्दनप्रदानम् - नम इति ॥ नमआदय स्त्रयो मन्त्राः । देवताश्च मान्त्रवर्णिक्यः ग्रहश्च अभिग्रहश्च शाक जम्भवौ च अभिग्राहिण्यश्च । एताश्च अलङ्कारसमये पुरुषमुपसर्पन्ति ताभ्यश्चन्दनप्रदानम् ।।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/22_namaH_shAkajaJjabhAbhyAm.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/22_namaH_shAkajaJjabhAbhyAm.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3174,9 +3295,11 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 - शाकजञ्जभा᳓भ्याम् (तद्धितप्रत्ययस्वरः पा॰ ३.१.३)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/23_namas_tAbhyo_devatAbhyaH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/23_namas_tAbhyo_devatAbhyaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3192,9 +3315,11 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 - अभिग्राहि᳓णीः (अत इनिठनौ पा॰ ५.२.११५, प्रत्ययस्वरः पा॰ ३.१.३)
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/24_apsarassu_yo.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २४ …{Loading}…</h2></summary>
 
 अप्सर᳓स्सु यो᳓ गन्धो᳓  
@@ -3203,9 +3328,11 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 स᳓ मा गन्ध᳓स् सुरभि᳓र् जुषताम् ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/24_apsarassu_yo.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/24_apsarassu_yo.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3238,9 +3365,11 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 उत्तरया आत्मानमनुलिम्पति - अप्सरसस्स्विति ॥ अप्सरसामुपभोगयोग्यो यो गन्धः गन्धर्वेषु च यद्यशः कीर्तिः प्रसिद्धा गन्धर्वेषु च यः प्रसिद्धो गन्धः यद्योगात्ते गन्धर्वा भवन्ति गन्धवन्तो गन्धर्वा इति, यश्च दैवो गन्धः यश्च मानुषः स सर्वोपि सुरभिर्गन्धः मां जुषतां भजताम् । सुरभिर्घ्राणतर्पणः ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/25_iyamoShadhe_trAyamANA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २५ …{Loading}…</h2></summary>
 
 इय᳓म् +++(पृथिवी पार्थिवसुवर्णे वर्तमाना)+++ ओषधे+++(धीः)+++ त्रा᳓यमाणा  
@@ -3249,9 +3378,11 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 ब्रह्मवर्चसि᳓नं मा करोतु ।
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/25_iyamoShadhe_trAyamANA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/25_iyamoShadhe_trAyamANA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3279,9 +3410,11 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 सौवर्णे मणिं उदपात्रे परिप्लावयति - इयमोषध इति ॥ पार्थिवस्य सुवर्णस्य पृथिवीत्वेन स्तुतिः इयं पृथिवी ओषधे ओषधीः । विभक्तिलोपश्छान्दसः । त्रायमाणा ओषधीनामाधारभूतेत्यर्थः सहमाना सर्वकार्येषु समर्था सहस्वती बलवती एवम्भूता पृथिवी सा मां हिरण्यवर्चसं हिरण्यवद्दीप्तं करोतु ब्रह्मवर्चसिनं ब्रह्मवर्चसयुक्तं च मां करोतु ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/26_apAsho-syuro_me.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २६ …{Loading}…</h2></summary>
 
 अ᳓पाशो ऽस्य् - उ᳓रो मे मा᳓ सँ᳓शारीः+++(=हिंसीः)+++ ।  
@@ -3289,9 +3422,11 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 शतँ᳓ शर᳓द्भ्य आ᳓युषे व᳓र्चसे जीवा᳓त्वै+++(=जीवनाय ~~जीवा᳓त्वै~~)+++ पु᳓ण्याय ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/26_apAsho-syuro_me.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/26_apAsho-syuro_me.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3328,44 +3463,58 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 ग्रीवास्वाबध्नाति - अपाशोसीति ॥ येन चोरादि बध्यते स पाशः स त्वं न भवसि । अतश्च उरः उरस्थलं मे मा संशारीः मा हिंसीः ग्रीवास्वावबद्ध्यमानस्य अवपतनादुरसो बाधशङ्का । शिवो मा उपतिष्ठस्व दीर्घायुत्वाय । कीदृशाय? शतशारदाय शतं शरदो भावि यद्दीर्घायुष्यं तस्मै । शतम् चतुर्थ्यर्थे प्रथमा शताय शरद्भयः शतवर्षार्थमायुषे शतवर्षभावि यदायुः तदर्थम् । वर्चसे जीवात्वै जीवातुः जीवनं तस्मै पुण्याय प्रशस्ताय शिषो मोप तिष्ठस्वेत्येव । आदरार्थं चायुषः पुनर्वचनम् ॥
 </details>
 </details>
+
 </div>
 
+## द्वितीय-वासः-परिधानम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/27_revatIstvA_vyaxNan.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २७ …{Loading}…</h2></summary>
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/03_revatIstvA_vyaxNan.md">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/03_revatIstvA_vyaxNan.md">
+
 +++(नक्षत्रेषु)+++ रेव᳓तीस् त्वा **व्य᳙क्ष्णन्**+++(=व्यध्वंसयन् [मेषादिभ्यः])+++  
-कृ᳓त्तिकाश् **[[चा᳓कृन्तँस्|चाकृन्तँस्]]** त्वा ।  
+कृ᳓त्तिकाश् **चाकृन्तँस्** त्वा ।  
 धि᳓यो **ऽवयन्न्**, अ᳓व ग्ना᳓+++(=देवता)+++ **अवृञ्जन्त्**+++(=अच्छिन्दन्)+++  
 सह᳓स्रम् अ᳓न्ताँ+++(=दशासूत्राणि)+++ अभि᳓तो **अयच्छन्** ।
+
 </div>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/28_devIrddevAya_paridhI.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २८ …{Loading}…</h2></summary>
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/04_devIrddevAya_paridhI.md">
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/04_devIrddevAya_paridhI.md">
 
 देवी᳓र् देवा᳓य +++(वस्त्र)+++परिधी᳓+++(धौ)+++ सवित्रे᳓ ।  
 मह᳓त् त᳓द् आसाम् **अभवन्** महित्वन᳓म्+++(=महत्वम्)+++ ।+++(र४)+++
 
 </div>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/29_yA_akRntannavayan.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २९ …{Loading}…</h2></summary>
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/05_yA_akRntannavayan.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/05_yA_akRntannavayan.md">
+
 या᳓ **अ᳓कृन्तन्न् अ᳓वयन्** या᳓ **अ᳓तन्वत**  
-या᳓श् च देवी᳓र् +++(वस्त्रस्य)+++ अ᳓न्तान् [[अभि᳓तो|अभि᳓तो᳓]] **ऽददन्त**+++(←दद् दाने)+++ ।  
+या᳓श् च देवी᳓र् +++(वस्त्रस्य)+++ अ᳓न्तान् अभि᳓तो᳓ **ऽददन्त**+++(←दद् दाने)+++ ।  
 ता᳓स् त्वा देवी᳓र् जर᳓से **सं᳓व्ययन्त्व्**  
-आ᳓युष्मान् इदं᳓ **प᳓रिधत्स्व** वा᳓सः ।
+आ᳓युष्मान् इदं᳓ **प᳓रिधत्स्व** वा᳓सः ।  
+
 </div>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/30_paridhatta_dhatta.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ३० …{Loading}…</h2></summary>
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/06_paridhatta_dhatta.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/06_paridhatta_dhatta.md">
 
 **प᳓रिधत्त धत्त** वा᳓ससैनँ  
 शता᳓युषं **कृणुत** दीर्घ᳓म् आ᳓युः ।  
@@ -3374,11 +3523,13 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 
 </div>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/31_paridhatta_dhatta.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ३१ …{Loading}…</h2></summary>
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/06_paridhatta_dhatta.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/06_paridhatta_dhatta.md">
 
 **प᳓रिधत्त धत्त** वा᳓ससैनँ  
 शता᳓युषं **कृणुत** दीर्घ᳓म् आ᳓युः ।  
@@ -3387,11 +3538,13 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 
 </div>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ३२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_07/32_jarA~N_gachChAsi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ३२ …{Loading}…</h2></summary>
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/07_jarA~N_gachChAsi.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_02/07_jarA~N_gachChAsi.md">
 
 जरां᳓ **गच्छासि, प᳓रिधत्स्व** वा᳓सो  
 **भ᳓वा** कृष्टीना᳓म्+++(=मनुष्याणां)+++ अभिशस्ति-पा᳓वा+++(ता)+++ ।  
@@ -3400,9 +3553,11 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 
 </div>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/27_revatIstvA_vyaxNan.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/27_revatIstvA_vyaxNan.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3436,9 +3591,11 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 रेवतीस्त्वा व्यक्ष्णन् इत्यदि ॥ गताः । ताभिरेव द्वितीयं वासः परिधत्ते ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/28_devIrddevAya_paridhI.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/28_devIrddevAya_paridhI.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3459,9 +3616,11 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 - महित्वन᳓म् (*RV*-5, *TB*-1, त्वन पा॰ ३.१.३)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/29_yA_akRntannavayan.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/29_yA_akRntannavayan.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3495,9 +3654,11 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 - वा᳓सः (*TS*-15/22, *RV*-8/12, *TB*-6/10, *AV*-26/32, *SB-M*-19/33, *SB-K*-31/47, *VS-M*-1, *VS-K*-3/4, *KS*-5, *MS*-28/30)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/30_paridhatta_dhatta.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/30_paridhatta_dhatta.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3527,9 +3688,11 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 - उ (निपातः अनुदात्तः, पा॰ ८.१.१८, *TS*-95, *RV*-510, *SB-K*-2028, *VS-K*-15, *KS*-77, *MS*-201)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/31_paridhatta_dhatta.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/31_paridhatta_dhatta.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3559,9 +3722,11 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 - उ (निपातः अनुदात्तः, पा॰ ८.१.१८, *TS*-95, *RV*-510, *SB-K*-2028, *VS-K*-15, *KS*-77, *MS*-201)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/32_jarA~N_gachChAsi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_07/32_jarA~N_gachChAsi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -3597,4 +3762,5 @@ who moisten the earth with milk, bright—may those waters be peaceful and pleas
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डव्याख्याने द्वितीयप्रश्ने सप्तमः खण्डः
 </details>
 </details>
+
 </div>

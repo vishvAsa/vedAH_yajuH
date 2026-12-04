@@ -2,7 +2,12 @@
 title = "१.०१ब विवाहः - प्रसुग्मन्ता"
 +++
 
+## कन्यालाभः
+
+### सुहृत्-प्रेषणम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01b/01_prasugmantA_dhiyasAnasya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 प्र᳓ सु᳓ ग्म᳓न्ता+++(हरदत्तः "प्रसुग्मन्ता = प्रकर्षेण सुष्ठु गन्तारः")+++ धियसान᳓स्य+++(=ध्यायमानस्य)+++ सक्ष᳓णि+++(=समाने क्षणे)+++  
@@ -11,8 +16,11 @@ title = "१.०१ब विवाहः - प्रसुग्मन्ता
 य᳓त् +++(यज्ञेषु)+++ सौम्य᳓स्या᳓न्धसो बु᳓बोधति ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/032/01_pra_su.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/032/01_pra_su.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -373,16 +381,24 @@ Rasch eilet vor das Rossepaar des schauenden, der mit den schönen sich zu schö
 पदार्थान्वयभाषाः -  (इन्द्रः) ऐश्वर्यवान् परमात्मा (अस्माकम्-उभयं जुजोषति) अस्माकं खलूभयं श्रेष्ठं कर्म तथा ज्ञानं च प्रीणाति (सोम्यस्य अन्धसः यत्-बुबोधति) उपासनानिष्पन्नस्य आध्यानीयस्वरूपस्य यत् फलं बोधयति प्रापयति “जुजोषति बुबोधति” इत्युभयत्र श्लुश्छान्दसः तस्य (धियसानस्य) ध्यायमानस्य “ध्यै धातोः सिपि सम्प्रसारणं छान्दसम्” (वरेभिः-वरान् अभि प्रसीदतः) श्रेष्ठैः सुखैः श्रेष्ठान् जनान् प्रसादय, अन्तर्गतणिजर्थः (सक्षणि) सङ्गमे (प्र ग्मन्ता) गार्हस्थ्यप्रगतिं कुर्वन्तौ स्त्रीपुरुषौ (प्र सु०) प्रकृष्टं सु प्रसीदतः सुप्रसन्नौ भवतः ॥१॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085/23_anRxarA_RjavaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
+
 अनृक्षरा᳓+++(=कंटकशर्करादिरहिताः)+++ ऋज᳓वस् सन्तु प᳓न्था  
 ये᳓भिस् स᳓खायो य᳓न्ति नो वरेय᳓म्+++(=वरणीयं [कन्यायाः पित्रादिकं प्रति])+++ ।  
 स᳓म् अर्यमा᳓ सं᳓ भ᳓गो नो+++(=आवाम्, अस्मदो द्वयोश्च इति बहुवचनम्)+++ निनीयात्  
-स᳓ञ् जास्पत्यँ᳓+++(=जायापतिभावः)+++ सुय᳓मम् अस्तु देवाः ।+++(र५)+++
+स᳓ञ् जास्पत्यँ᳓+++(=जायापतिभावः)+++ सुय᳓मम् अस्तु देवाः ।+++(र५)+++  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/23_anRxarA_RjavaH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/23_anRxarA_RjavaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -712,8 +728,15 @@ Dornenlos und gerade seien die Pfade, auf denen unsere Freunde zur Vermählung g
 पदार्थान्वयभाषाः -  (देवाः) हे विद्वांसः ! (पन्थाः) पन्थानो मार्गाः (अनृक्षराः-ऋजवः सन्तु) कण्टकरहिता बाधारहिताः “अनृक्षरा ऋक्षरः कण्टकः” [निरु० ९।३०] सरलाः सन्तु (येभिः-नः-वरेयं सखायः-यन्ति) यैर्मार्गैरस्माकमयं वरस्तत्सहायकाः सखायः सम्बन्धिनो गच्छन्ति (नः-अर्यमा सन्निनीयात्-भगः सम्) अस्माकं वृद्धजनो य आशीर्वादं ददाति “अर्यमेति तमाहुर्यो ददाति” [तै० १।१।२।४] सम्यग्नयेत्-भगो भाग्यविधाता पुरोहितो यः सम्यग्नयेत् (जास्पत्यं संसुयमम्-अस्तु) जायापतिकर्म सन्तानोत्पादनं सम्यक् सुनियन्त्रितं भवतु ॥२३॥
 </details>
 </details>
+
 </div>
+
+## कन्या-प्रतिपादनम्
+
+### स्वयं दृष्ट्वा
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01b/03_abhrAtRghnIM_varuNApatighnIm.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 अ᳓भ्रातृ-घ्नीं वरुणा᳓-  
@@ -722,8 +745,11 @@ Dornenlos und gerade seien die Pfade, auf denen unsere Freunde zur Vermählung g
 ता᳓म् अस्यै᳓ सवितस् **सुव** ।+++(र५)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_01b/03_abhrAtRghnIM_varuNApatighnIm.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_01b/03_abhrAtRghnIM_varuNApatighnIm.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -750,8 +776,13 @@ Dornenlos und gerade seien die Pfade, auf denen unsere Freunde zur Vermählung g
 स्वयं दृष्ट्वा तृतीयां जपेत् - अभ्रातृघ्नीमिति । हे वरुण । त्वं अस्यै वध्वै, या अभ्रातृघ्नी लक्ष्मीः, तां लक्ष्म्यम् । वा छन्दसि इति पूर्वसवर्णाभावे यणादेशः । लक्ष्मीं सुव देहि । हे बृहस्पते । त्वं च या अपतिघ्नी लक्ष्मीः, तां लक्ष्म्यं सुव देहि । हे इन्द्र । त्वं या अपुत्रघ्नी लक्ष्मीः तां सुव देहि । हे सवितः । त्वं च सर्वात्मिकां लक्ष्म्यं सुव देहि । यथेयं भ्रात्रादिमरणं न प्राप्नोति तथा कुरुतेत्यर्थः ॥
 </details>
 </details>
+
 </div>
+
+### अवयवशः समीक्षणम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01b/04_aghorachaxurapatighnyedhi_shivA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 अ᳓घोर-चक्षुर् अ᳓पतिघ्न्य् एधि  
@@ -760,8 +791,11 @@ Dornenlos und gerade seien die Pfade, auf denen unsere Freunde zur Vermählung g
 श᳓न् नो भव द्वि-प᳓दे श᳓ञ्-च᳓तुष्पदे ।+++(र५)+++
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_01b/04_aghorachaxurapatighnyedhi_shivA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_01b/04_aghorachaxurapatighnyedhi_shivA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -794,16 +828,24 @@ Dornenlos und gerade seien die Pfade, auf denen unsere Freunde zur Vermählung g
 चतुर्थ्या समीक्षेत- अघोरेति ॥ अवयवशो निरूपणं समीक्षणम् । हे वधु । त्वं अघोरचक्षुः अपतिघ्नी च एधि भव । शिवा पतिभ्यः, देवराद्यपेक्षं बहुवचनम् । मह्यं पत्ये देवरादिभ्यश्च शिवा भव । सुमनाः सुवर्चाश्च भव । या जीवत एव सूते सा जीवसूः । देवान् यष्टव्यत्वेन या कामयते सा देवकामा । स्योना प्रशस्ता । सर्वत्र भवेति संबध्यते । नः अस्माकं सम्बन्धिने द्विपदे शं भव । चतुष्पदे च शं सुखकरी भव ॥
 </details>
 </details>
+
 </div>
+
+### भ्रुवोरन्तरे सम्मार्जनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01b/05_idamahay.N_yA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 इद᳓म् अहय्ँ᳓  
 या᳓ त्व᳓यि पतिघ्न्य् अ᳓लक्ष्मिस्, तां᳓ नि᳓र्दिशामि ।+++(र५)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_01b/05_idamahay.N_yA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_01b/05_idamahay.N_yA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -828,8 +870,13 @@ Dornenlos und gerade seien die Pfade, auf denen unsere Freunde zur Vermählung g
 वध्वाः भ्रुवोरन्तरं संमृज्य प्रतीचीनं निरस्येत् - इदमहमिति ॥ हे वधु । या त्वयि पतिघ्नी पतिहन्त्री अलक्ष्मिः अलक्ष्मीः । छान्दसो ह्रस्वः । तां अहं निर्दिशामि संमृज्य निरस्यामीति । यत् दर्भेण सम्मार्जनम् तदिदमलक्ष्म्या एव निरसनमिति इदं शब्दस्यार्थः, अलक्ष्मीः निरस्यते तथा इदं क्रियते इति ॥
 </details>
 </details>
+
 </div>
+
+### कन्यावियोगकाले बन्धुजनस्य रोदने जपः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01b/06_jIvAM_rudanti.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 +++(हर्षस्थाने)+++ जीवाँ᳓ रुदन्ति वि᳓+++(नि)+++मयन्ते अद्ध्वरे᳓  
@@ -838,8 +885,11 @@ Dornenlos und gerade seien die Pfade, auf denen unsere Freunde zur Vermählung g
 म᳓यः+++(=सुखदं)+++ प᳓तिभ्यो, ज᳓नयः+++(=जन्याः [वध्वाः])+++ परिष्व᳓जे ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/040/10_jIvaM_rudanti.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/040/10_jIvaM_rudanti.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1247,13 +1297,13 @@ Sie beweinen einen Lebenden, sie sind bei dem Opfer fröhlich; die Männer sanne
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 46. They bewail the living one (m.); they lead away the sacrifice  
 (*adhvará*); the men sent their thoughts after ⌊root *dhī...ánu*⌋ a long  
 reach (*prásiti*); what is lovely (*vāmá*) for the Fathers who came  
 together here; joy to the husbands for embracing the wife.
 
-##### Notes
+**Notes**
 This is a literal version of this extremely obscure verse. RV. (x. 40.  
 10) reads in **a** *ví mayante adhvaré*; in **b**, the equivalent  
 *dīdhiyus* ⌊so also Ppp.⌋; in **c**, the equivalent *sameriré;* in  
@@ -1310,8 +1360,15 @@ Sie beweinen den lebenden, gehen hin und her (?) beim Opferfest; die Männer san
 पदार्थान्वयभाषाः -  (जीवं रुदन्ति) पुत्रं तत्प्राप्त्यर्थं गृहस्था रुदन्ति-आर्द्रभावेन ब्रुवन्ति (अध्वरे विमयन्ते) विवाहप्रकरणके विवाहयज्ञे विशिष्टं प्रतिज्ञारूपं शब्दं कुर्वन्ति (दीर्घा प्रसितिम्-अनु नरः-दीधियुः) दीर्घकालिकां स्नेहबन्धनीमनुसृत्य नरा मनुष्याः प्रकाशयन्ति प्रकटयन्ति व्यवहरन्ति (पितृभ्यः-वामम्) स्वपितृभ्यो वननीयम् (ये-इदं मयः समेरिरे) ये खल्विदं सुखं सम्पादयन्ति, अतः (जनयः पतिभ्यः परिष्वजे) जायाः स्वपतिभ्यः परिष्वङ्गं कुर्वन्ति ॥१०॥
 </details>
 </details>
+
 </div>
+
+## स्नापनम्, अहतवस्त्रधारणं, योक्त्रसन्नहनं च
+
+### स्नपन-जलाऽऽनयनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01b/07_vyuxat_krUramudachantvApa.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 व्यु᳙क्षत्+++(=अपगच्छेत्)+++ +++(यदपां)+++ क्रूर᳓म्,  
@@ -1320,8 +1377,11 @@ Sie beweinen den lebenden, gehen hin und her (?) beim Opferfest; die Männer san
 अ᳓-वीर-घ्नीर्+++(!)+++ उ᳓द् अचन्त्व् आ᳓पः ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_01b/07_vyuxat_krUramudachantvApa.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_01b/07_vyuxat_krUramudachantvApa.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1353,16 +1413,24 @@ Sie beweinen den lebenden, gehen hin und her (?) beim Opferfest; die Männer san
 मन्त्रवतोऽद्ध्यः प्रहिणुयात् - व्युक्षदिति । व्युक्षदिति, उक्षतिः सेचनकर्मान्यत्र, इह तु अपगमे द्रष्टव्यः पञ्चमश्च लकारः । यदपां क्रूरं तदपगच्छतात् । आपः उदचन्तु उद्गच्छन्तु । किमर्थमेवं प्रार्थ्यते? अस्यै अस्याः वध्वाः, स्नपनं उदकं आहरन्तु ब्राह्मणाः । अवीरघ्नीः जसि वा छन्दसि इति पूर्वसवर्णः । वीराः पुरुषाः तद्धननस्वभावाः वीरघ्न्यः ततोऽन्याः अवीरघ्न्यः उदचन्त्वापः । अवीरघ्नीरिति विशेषण विवक्षया पुनरिदमुक्तम् ॥
 </details>
 </details>
+
 </div>
+
+### वध्वाः शिरसि दर्भेण्वनिधानम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01b/08_aryamNo_agnim.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 अर्यम्णो᳓ +++(प्रसादात्)+++ अग्निं᳓ प᳓रियन्तु क्षिप्रं᳓  
 प्र᳓तीक्षन्ताँ श्वश्र्वो᳙ देव᳓राश् च ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_01b/08_aryamNo_agnim.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_01b/08_aryamNo_agnim.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1388,8 +1456,11 @@ Sie beweinen den lebenden, gehen hin und her (?) beim Opferfest; die Männer san
 वध्वाः शिरसि दर्भेण्वनिधानम् - अर्यम्ण इति ॥ अर्यमा आदित्यः, तस्य प्रसादात् अग्निं इमं विवाहाग्निं परियन्तु क्षिप्रं परिवेष्ट्य मण्डलीभूताः तिष्ठन्तु, यथेदमिण्वं मण्डलीभूतम्, परीत्य च प्रतीक्षन्तां पश्यन्तु । के? श्वश्र्वः वध्वा मम च मातरः, देवराश्च वध्वा मम च भ्रातरः ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01b/09_khe-nasaH_khe.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 खे᳓+++(=छिन्द्रावकाशे)+++ ऽनसः+++(=शकटस्य)+++, खे᳓ र᳓थः+++(थस्य)+++, खे᳓ युग᳓स्य +++(शोधक्य अपो निस्सार्य प्रसन्न)+++ शचीपते ।  
@@ -1397,8 +1468,11 @@ Sie beweinen den lebenden, gehen hin und her (?) beim Opferfest; die Männer san
 अपाला᳓म् इन्द्र त्रिः᳓ पूर्त्व्य्᳙+++(=पूत्वा)+++ अकरत् सू᳓र्य-वर्चसम् ।+++(र५)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_01b/09_khe-nasaH_khe.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_01b/09_khe-nasaH_khe.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1428,4 +1502,5 @@ Sie beweinen den lebenden, gehen hin und her (?) beim Opferfest; die Männer san
 तस्मिन्निण्वे दक्षिणं युगच्छिद्रं प्रतिष्ठापयति - खेऽनस इति ॥ अत्रेतिहासमाचक्षते - अपाला नाम काचित् कन्या श्वित्रिणी । तां न कश्चिदुपयेमे । तस्याश्च मनसि कामः सदा बभूव, कथमहं इन्द्रं यजे इति । सा कदाचित् स्नानार्थं नद्यामवतीर्णा स्रोतसा ह्रियमाणा, तमेव कामं मनसि दधाना, स्रोतसाऽपनीतं सोममपश्यत् । तं दन्तैः पिष्ट्वा तद्रसं इन्द्राय उपाहरत् । तमिन्द्रः पीत्वा रथस्यानसो युगस्येति त्रयाणां छिद्रेषु अपो निस्सार्य, ताभिः तां त्रिः पूर्त्वा सूर्यवर्चसमकरोत् । तदेतत् “कन्या वारवायती” (ऋग्वेदे) इत्यस्मिन् वर्गे द्रष्टव्यम् । रथ इति षष्ठ्यर्थे प्रथमा । रथादीनां खेषु छिद्रेषु, अपो निस्सार्य त्रिः पूर्त्वी । छान्दसो रेफोपजनः । पूत्वा शोधयित्वा हे शचीपते हे इन्द्र । त्वं अपालां नाम कन्यां सूर्यवर्चसं अकरत् अकरोः । पुरुषव्यत्ययश्छान्दसः । तथैव एनामपि कुर्वित्यर्थः ॥
 </details>
 </details>
+
 </div>

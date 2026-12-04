@@ -2,15 +2,23 @@
 title = "१.१८ यक्ष्मनाशनम् (अक्षीभ्यान्ते)"
 +++
 
+## यक्ष्मवारणम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/163/01_axIbhyAM_te.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
+
 अक्षी᳓भ्यान् ते ना᳓सिकाभ्यां  
 क᳓र्णाभ्यां चु᳓बुकाद् अ᳓धि ।  
 य᳓क्ष्मँ शीर्षण्यं᳙ मस्ति᳓ष्काज्  
 जिह्वा᳓या **वि᳓वृहामि**+++(=संमृज्य निरस्यामि)+++ ते ।
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/01_axIbhyAM_te.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/01_axIbhyAM_te.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -281,11 +289,11 @@ Von deinen Augen, von der Nase, von den Ohren, vom Kinn zieh ich die Auszehrung,
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Forth from thy (two) eyes, (two) nostrils, (two) ears, chin, brain,  
 tongue, I eject (*vi-vṛh*) for thee the *yákṣma* of the head.
 
-##### Notes
+**Notes**
 The verse is RV. x. 163. i, without variant. Two or three of SPP's mss.,  
 with the comm., read in **b** *cúbukāt;* MP. has *cibukāt* ⌊in the Whish  
 ms.⌋; Ppp. substitutes for it *nāsyāt* (i.e. *āsyāt*), has *uta* for  
@@ -338,16 +346,24 @@ Aus deinem Augen, den Nasenlöchern, den Ohren, aus dem Gehirne und der Zunge tr
 पदार्थान्वयभाषाः -  (ते) हे रोगिन् ! तव (अक्षीभ्याम्) नेत्राभ्याम् (नासिकाभ्याम्) नासिकाछिद्राभ्याम् (कर्णाभ्याम्) श्रोत्राभ्याम् (छुबुकात्-अधि) मुखादपि “कः सप्त खानि विततर्द शीर्षणि कर्णाविमौ नासिके चक्षणी मुखम्” [अथर्व० १०।२।६] “छुबुकं मुखम्” [वैद्यक-शब्दसिन्धुः] (मस्तिष्कात्) मस्तकस्याभ्यन्तरात् (जिह्वायाः) रसनायाः (ते) तव (शीर्षण्यं यक्ष्मं विवृहामि) शीर्षगतं रोगं पृथक् करोमि ॥१॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/163/02_grIvAbhyasta_uShNihAbhyaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
+
 ग्रीवा᳓भ्यस्+++(→पर्वभेदेन बहुवचनम्)+++ त उष्णि᳓हाभ्यः+++(=ग्रीवापृष्ठमूलभ्यः)+++  
 की᳓कसाभ्यो+++(=अस्थिभ्यो)+++ ऽनूक्या᳙त्+++(=पृष्ठंवशात्)+++ ।  
 य᳓क्ष्मं दोषण्य᳙म् अँ᳓साभ्यां  
 बाहु᳓भ्यां **वि᳓वृहामि** ते ।
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/02_grIvAbhyasta_uShNihAbhyaH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/02_grIvAbhyasta_uShNihAbhyaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -418,7 +434,7 @@ vr̥hāmi ← √vr̥h- (root)
 <details><summary>मूलम् - शाकलम्</summary>
 
 ग्री॒वाभ्य॑स्त उ॒ष्णिहा॑भ्यः॒ कीक॑साभ्यो अनू॒क्या॑त् ।  
-यक्ष्मं॑ दोष॒ण्य१॒॑मंसा॑भ्यां बा॒हुभ्यां॒ वि वृ॑हामि ते ॥
+यक्ष्मं॑ दोष॒ण्य१॒॑मंसा॑भ्यां बा॒हुभ्यां॒ वि वृ॑हामि ते ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -606,12 +622,12 @@ Von deinem Nacken, von den Halswirbeln, von den Rippen, vom Rückgrat ziehe ich 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. From thy neck (*grīvás*), nape (*uṣṇíhās*), vertebræ (*kī́kasā*),  
 backbone, (two) shoulders, (two) fore-arms, I eject for thee the  
 *yákṣma* of the arms.
 
-##### Notes
+**Notes**
 This, again, is precisely RV. x. 163. 2. Ppp. reads in **b** *anūkyās*,  
 and in **d** *urastas* (for *bāhubhyām*) and *vṛhāmasi.* The pl.  
 *grīvā́s* for 'neck' designates, according to the comm., the 14 small  
@@ -661,16 +677,24 @@ Aus den Halswirbeln, den Nackenwirbeln, aus den Brustrippen, dem Rückgrat, aus 
 पदार्थान्वयभाषाः -  (ते) हे रोगिन् ! तव (ग्रीवाभ्यः) ग्रीवप्रदेशेभ्यः (उष्णिहाभ्यः) कष्ठस्थनाडीभ्यः (कीकसाभ्यः) कण्ठस्यास्थिभ्यः (अनूक्यात्) मेरुदण्डसन्धिसंस्थानात् (अंसाभ्याम्) स्कन्धाभ्याम् (बाहुभ्याम्) भुजाभ्याम् (ते) तव (दोषण्यं यक्ष्मम्) भुजसंस्थानसम्बन्धिनं रोगम् (वि वृहामि) पृथक् करोमि ॥२॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/163/03_Antrebhyaste_gudAbhyo.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
+
 आन्त्रे᳓भ्यस् ते गु᳓दाभ्यो  
 वनिष्ठो᳓र्+++(=वपाया)+++ हृ᳓दयाद् अ᳓धि ।  
 य᳓क्ष्मं म᳓तस्नाभ्यां+++(=फुप्फुसाभ्याम्?)+++ यक्नः᳓+++(=यकृतः)+++  
 प्लाशि᳓भ्यो+++(=पर्शुभ्यः)+++ **वि᳓वृहामि** ते ।
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/03_Antrebhyaste_gudAbhyo.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/03_Antrebhyaste_gudAbhyo.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -931,16 +955,24 @@ Aus deinen Eingeweiden, den Gedärmen, dem Mastdarm, dem Herzen, aus den Lungen,
 पदार्थान्वयभाषाः -  (ते) तव (आन्त्रेभ्यः) पाचनस्थानेभ्यः (गुदाभ्यः) गुदस्थानेभ्यो मलस्थानेभ्यः (वनिष्ठोः) स्थूलान्त्रात् (हृदयात्-अधि) हृदयान्तर्गतात् (मतस्नाभ्याम्) वृक्काभ्याम् (यक्नः) यकृतः (प्लाशिभ्यः) प्लीहस्थानेभ्यः (यक्ष्मं विवृहामि) रोगं पृथक् करोमि ॥३॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/163/04_UrubhyAM_te.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
+
 ऊरु᳓भ्यान् ते ऽष्ठीव᳓द्भ्यां+++(=ऊरुजान्वोः सन्धिभ्याम्)+++  
 ज᳓ङ्घाभ्यां प्र᳓पदाभ्याम् ।  
 य᳓क्ष्मँ श्रो᳓णीभ्यां भास᳓दाद्+++(=गुह्यप्रदेशात्)+++  
-ध्वँस᳓सो+++(=नाभेः/ गुदवलयात्)+++ **वि᳓वृहामि** ते ।
+ध्वँस᳓सो+++(=नाभेः/ गुदवलयात्)+++ **वि᳓वृहामि** ते ।  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/04_UrubhyAM_te.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/04_UrubhyAM_te.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1185,17 +1217,24 @@ Aus deinen Schenkeln, den Kniescheiben, den Fersen, den Fussspitzen, aus den Hü
 पदार्थान्वयभाषाः -  (ते) तव (ऊरुभ्याम्) जङ्घाभ्याम् (अष्ठीवद्भ्याम्) जानुभ्याम् (पार्ष्णिभ्याम्) पादजङ्घासन्धिस्थानाभ्याम् (प्रपदाभ्याम्) पादाग्राभ्याम् (श्रोणिभ्याम्) जङ्घाकटिसन्धिभ्याम् (भासदात्) जङ्घामध्यस्थानात् (भंससः) गुप्तस्थानात् (यक्ष्मं वि वृहामि) रोगं तव निस्सारयामि ॥४॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_18/05_mehanAdvalankaraNAllomabhyaste_nakhebhyaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 मे᳓हनाद्+++(=प्रजननात्)+++ वल+++(न)+++ङ्+++(=वशङ्)+++क᳓रणाल्  
 लो᳓मभ्यस् ते नखे᳓भ्यः ।  
 य᳓क्ष्मँ स᳓र्वस्माद् आत्म᳓नस्  
-त᳓म् इमं᳓ **वि᳓वृहामि** ते ।
+त᳓म् इमं᳓ **वि᳓वृहामि** ते ।  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/05_mehanAdvanaMkaraNAllomabhyaste_nakhebhyaH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/05_mehanAdvanaMkaraNAllomabhyaste_nakhebhyaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1481,17 +1520,24 @@ Aus deiner Scham, deiner Harnröhre, aus Haaren und Nägeln, aus deinem ganzen L
 पदार्थान्वयभाषाः -  (ते) तव (वनंकरणात्-मेहनात्) वननीयशुक्रसम्पादकान्मेहनस्थानात् गुप्तेन्द्रियात् (लोमभ्यः) लोमस्थानेभ्यः (नखेभ्यः) नखस्थानेभ्यः (सर्वस्मात्-आत्मनः) सर्वस्माच्छरीरात् “आत्मा वै तनूः” [श० ६।७।२।६] (तम्-इदं-विवृहामि) तं रोगं दूरीकरोमि ॥५॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_18/06_angAdangAllomnolomno_jAtam.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 अ᳓ङ्गाद्-अङ्गाल् लो᳓म्नो-लोम्नो  
 जातं᳓ प᳓र्वणि-पर्वणि ।  
 य᳓क्ष्मँ स᳓र्वस्माद् आत्म᳓नस्  
-त᳓म् इमं᳓ वि᳓वृहामि ते ।
+त᳓म् इमं᳓ वि᳓वृहामि ते ।  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/06_angAdangAllomnolomno_jAtaM.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/06_angAdangAllomnolomno_jAtaM.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1791,17 +1837,26 @@ Aus jedem Glied, aus jedem Haar, aus jedem Gelenke treibe ich die darin erzeugte
 पदार्थान्वयभाषाः -  (अङ्गात्-अङ्गात्) अङ्गमात्रात् (लोम्नः-लोम्नः) लोमयुक्तस्थानमात्रात् (पर्वणिपर्वणि-जातम्) प्रतिपर्वजातम् (यक्ष्मम्) रोगम् (सर्वस्मात्-आत्मनः) सर्वस्माच्छरीरात् (ते तम्-इदं वि वृहामि) तमिदं रोगं दूरीकरोमि ॥६॥
 </details>
 </details>
+
 </div>
+
+## वधूवासोदानम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_18/07_parAdehi_shAbalyam.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 प᳓रादेहि शाबल्यं᳙  
 ब्रह्म᳓भ्यो वि᳓भजा व᳓सु ।  
 कृत्यै᳓षा᳓ पद्-व᳓ती भूत्वा᳓  
 जाया᳓ऽऽविशते प᳓तिम् ।
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/29_parA_dehi.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/29_parA_dehi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -2152,12 +2207,12 @@ Gib das befleckte Gewand weg, an die Brahmanen verteile Gut! Dieser Zauber, der 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 25. Give thou away the *śāmulyà;* share out goods to the priests  
 (*brahmán*); it, becoming a walking (*padvánt*) witchcraft, enters the  
 husband \[as\] a wife.
 
-##### Notes
+**Notes**
 RV. (x. 85. 29) differs only by reading *bhūtvī́* in **c**; our  
 *pada*-text has *bhūtvā́: ā́: j-*. According to Kāuś. 79. 20, the verse  
 accompanies the giving away of the bride's undergarment, which is  
@@ -2205,8 +2260,11 @@ Gib hinweg das wollene Hemde; den Priestern theile Geschenk aus; diese Hexe hat 
 पदार्थान्वयभाषाः -  (शामुल्यं परा देहि) शमलस्य कर्म शामुल्यम् “अकारस्य छान्दस उकारः” अशुद्धकर्म पराक्षिप-रजोवस्त्रं परे त्यज (ब्रह्मभ्यः वसु विभज) विद्वद्भ्यो धनं विशिष्टतया-श्रद्धया देहि यद्वा विद्वत्सकाशात् खलु ज्ञानधनं विशिष्टतया सेवस्व-गृहाण, शरीरेण मनसा च पवित्रा भव (एषा कृत्या पद्वती) एतया कृत्यया-क्रियया ‘तृतीयार्थे प्रथमा छान्दसी’ फलवती-गर्भवती (जाया भूत्वी) पुत्रजननयोग्या भूत्वा (पतिम्-आ विशते) पतिं समन्तात् प्राप्नोति पत्युर्मनसि प्रविष्टा भवति ॥२९॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_18/08_ashlIlA_tanUrbhava.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 अश्लीला᳓ +++(पति-)+++तनू᳓र् भव  
@@ -2216,8 +2274,11 @@ Gib hinweg das wollene Hemde; den Priestern theile Geschenk aus; diese Hexe hat 
 +++(तस्मात् तन् न परिधेयं मन्त्रविदा ऽपि सता ॥)+++
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/30_ashrIrA_tanUrbhavati.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/30_ashrIrA_tanUrbhavati.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -2291,7 +2352,7 @@ svám ← svá- (pronoun)
 <details><summary>मूलम् - शाकलम्</summary>
 
 अ॒श्री॒रा त॒नूर्भ॑वति॒ रुश॑ती पा॒पया॑मु॒या ।  
-पति॒र्यद्व॒ध्वो॒३॒॑ वास॑सा॒ स्वमङ्ग॑मभि॒धित्स॑ते ॥
+पति॒र्यद्व॒ध्वो॒३॒॑ वास॑सा॒ स्वमङ्ग॑मभि॒धित्स॑ते ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>
@@ -2504,8 +2565,11 @@ Hässlich wird der glänzende Leib [des Gatten], wenn auf jene verkehrte Weise d
 पदार्थान्वयभाषाः -  (अमुया पापया) तया-अशुद्धया-रजस्वलतया (अश्रीरा) अश्लीला ‘अश्रीरम्-अश्लीलम्’ [ऋ० ६।२८।६ दयानन्दः] (रुशती तनूः-भवति) पीडिका तनूर्भवति पत्युः (यत् पतिः) यदा पतिः (वध्वः वाससा) भार्यायाः खलु वस्त्रेण (स्वम्-अङ्गम्-अभिधित्सते) स्वकीयं शरीरमभिधातुं स्प्रष्टुमिच्छति-स्पृशति ॥३०॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_18/09_krUrametat_kaTukametadapAShThavaddviShavannaitadattave.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 क्रूर᳓म् एत᳓त् +++(वासः)+++, क᳓टुकम्+++(=रुजाकारि)+++ एत᳓द्  
@@ -2514,8 +2578,11 @@ Hässlich wird der glänzende Leib [des Gatten], wenn auf jene verkehrte Weise d
 स᳓ एत᳓त् प्र᳓तिगृह्णीयात् ।+++(५)+++  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_18/09_krUrametat_kaTukametadapAShThavaddviShavannaitadattave.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_18/09_krUrametat_kaTukametadapAShThavaddviShavannaitadattave.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2549,8 +2616,11 @@ Hässlich wird der glänzende Leib [des Gatten], wenn auf jene verkehrte Weise d
 पुनरयि वास एव निन्द्यते - क्रूरमिति ॥ क्रूरं विनाशकारि कटुकं रुजाकारि अपाष्ठवत् अपष्ठु विषवत् विषयुक्तं च, एवंनाम निन्दितं एतत् वासः अत्तवे न भवति उपभोक्तुं योग्यं न भवति । कस्य तर्हीदं योग्यमित्याह -सूर्या सूर्या नाम विवाहदेवता तया दृष्टोपि मन्त्रगणः सूर्या प्रसुग्मन्ता इत्यादिरेवमन्त्रः । तां यः प्रत्यक्षं स्पष्टं पदशः स्वरशः अक्षरशः अर्थतो विनियोगतश्च विद्यात् जानीयात् स एतत्प्रतिगृह्णीयात् प्रतिग्रहीतुमर्हति ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_18/10_AshasanaM_vishasanamatho.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 आश᳓सनं+++(=क्षतकरणं)+++ विश᳓सनम्+++(=चर्मणां पृथक्करणं)+++  
@@ -2559,8 +2629,11 @@ Hässlich wird der glänzende Leib [des Gatten], wenn auf jene verkehrte Weise d
 ता᳓नि +++(विद्वान्)+++ ब्रह्मो᳓त᳓ **शँसति** ॥+++(५)+++ (18)
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/35_AshasanaM_vishasanamatho.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/35_AshasanaM_vishasanamatho.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -2851,11 +2924,11 @@ Es ist wie das Schlachten, Zerlegen und Zerschneiden. - Sieh die Farbe der Surya
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 28. Carving on, carving open, also cutting over apart; see the forms of  
 Sūryā; them also the priest (*brahmán*) cleans (*śumbh*).
 
-##### Notes
+**Notes**
 RV. (x. 85. 35) reads at the end *tú śundhati* ⌊cf. BR. vii. 261, top⌋.  
 Weber ⌊p. 190⌋ sees in the verse a comparison of the blood on the  
 bride's garment with that from the sacrificial victim when dismembered,  
@@ -2903,4 +2976,5 @@ Das Ausschlachten, das Zerschneiden, das weitere Zertheilen; – so [blutig wie 
 पदार्थान्वयभाषाः -  (सूर्यायाः-रूपाणि पश्य) तेजस्विन्या नववध्वाः-बाह्यरूपाणि जानीहि (आशसनं विशसनम्-अथ-अधिविकर्तनम्) आशाभावः, निराशाभावः-औदासीन्यम्, रुष्टभावेन पीडनं च (तानि ब्रह्मा तु शुन्धति) यो ब्रह्मज्ञानी विधिना पतिः स तानि शोधयति, नान्यो व्यभिचारी ॥३५॥
 </details>
 </details>
+
 </div>

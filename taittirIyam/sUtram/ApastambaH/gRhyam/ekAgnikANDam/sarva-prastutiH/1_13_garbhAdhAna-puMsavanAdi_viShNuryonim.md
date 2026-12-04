@@ -3,14 +3,19 @@ title = "१.१३ गर्भाधान-पुंसवनादि (वि
 +++
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/184/01_viShNuryoniM_kalpayatu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
+
 वि᳓ष्णुर् यो᳓निं **कल्पयतु**  
 त्व᳓ष्टा रूपा᳓णि **पिंशतु**  
 आ᳓ **सिञ्चतु** प्रजा᳓पतिर्  
 धाता᳓ ग᳓र्भं **दधातु** ते
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/184/01_viShNuryoniM_kalpayatu.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/184/01_viShNuryoniM_kalpayatu.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -336,11 +341,11 @@ Vishnu soll den Mutterschoß bereiten, Tvastri soll die Formen bilden, Prajapati
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. Let Vishṇu prepare the womb (*yóni*); let Tvashṭar adorn the forms;  
 let Prajāpati pour on; let Dhātar place thine embryo.
 
-##### Notes
+**Notes**
 The verse is also found, without variant, as RV. x. 184. 1 and in śB.  
 xiv. 9. 4²⁰, HGS. i. 25. 1, MB. 1. 4. 6, and MP. ⌊i. 12. 1⌋. ⌊Cf. MGS.  
 ii. 18. 2. i and p. 156.⌋
@@ -392,16 +397,23 @@ Es bilde Vischnu deinen Schooss, Gestalten forme Tvaschtar dir, Es ströme dir P
 पदार्थान्वयभाषाः -  (विष्णुः-योनिं कल्पयतु) होमयज्ञः “यज्ञो वै विष्णुः” [श० १।१।२।३] स्त्रीयोनिं विकासयतु (त्वष्टा रूपाणि पिंशतु) सूर्यः “त्वष्ट्रा-छेदकेन प्रतापिना सूर्येण” [यजु० १०।३० दयानन्दः] गर्भस्य रूपाणि भिन्नभिन्नाङ्गानां स्वरूपाणि पृथक् पृथक् करोति “पिंशति-पृथक् करोति” [ऋ० १।१६।१० दयानन्दः] (प्रजापतिः-आसिञ्चतु) मातृगता आपः ‘अप्तत्त्वम्’ “आपो वै प्रजापतिः” [श० ८।२।३।१३] समन्तात् सिञ्चतु (धाता ते गर्भं दधातु) पृथिवी “इयं पृथिवी वै धाता” [तै० २।८।२३।३] तुभ्यं गर्भं धारयतु पोषयतु ॥१॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/184/02_garbhaM_dhehi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
+
 ग᳓र्भं **धेहि** सिनीवालि  
 ग᳓र्भं **धेहि** सरस्वति  
 ग᳓र्भं ते अश्वि᳓नौ देवा᳓व्  
 आ᳓ **धत्ताम्** पु᳓ष्करस्रजा
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/184/02_garbhaM_dhehi.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/184/02_garbhaM_dhehi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -707,11 +719,11 @@ Mache eine Leibesfrucht, Sinivali; mache eine Leibesfrucht, Sarasvati! Die beide
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Place the embryo, O Sinīvālī; place the embryo, O Sarasvatī; let both  
 the Aśvins, garlanded with blue lotus, set thine embryo.
 
-##### Notes
+**Notes**
 The verse is RV. x. 184. 2 and MB. i. 4. 7 and MP. ⌊i. 12. 2⌋, where  
 however is read in **c** *aśvínāu devā́v*. Ppp. reads both times (in  
 **a** and **b**) *dehi*. śB. (xiv. 9. 4¹⁰) follows RV. (but with  
@@ -761,16 +773,23 @@ Gib Frucht ihr, o Sinivali, gib Frucht ihr, o Sarasvati, Das Ritterpaar im Blume
 पदार्थान्वयभाषाः -  (सिनीवालि गर्भं धेहि) हे पूर्वेऽमावास्ये चतुर्दश्यन्तिमे तिथे ! “या पूर्वाऽमावास्या सा सिनीवाली” [मै० सं० ४।३।५] यद्वा प्रेमबद्धे बलकारिणि “सिनीवालि सिनी प्रेमबद्धा बलकारिणी च तत्सम्बुद्धौ” [यजु० ३४।१० दयानन्दः] गर्भं स्थापय धारय वा (सरस्वति गर्भं धेहि) हे उत्तरे अमावास्ये ! “अमावास्या वै-सरस्वती” [मै० १।४।१५] यद्वा प्रशस्तगृहविज्ञानयुक्ते विदुषि ! स्त्रि ! “सरस्वति प्रशस्तगृहविज्ञानयुक्ते” [यजु ३९।२ दयानन्दः] त्वं गर्भं स्थापय यद्वा धारय (ते) तुभ्यम् “पुष्करम्-स्रजा-अश्विनौ देवौ गर्भम्-आधत्ताम्) पुष्करेऽन्तरिक्षे सृष्टौ “पुष्करम्-अन्तरिक्षनाम” [निघ० १।३] सूर्याचन्द्रमसौ “अश्विनौ सूर्याचन्द्रमसावित्येके” [निरु० १२।१] गर्भमाधारयताम् ॥२॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/184/03_hiraNyayI_araNI.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
+
 हिरण्य᳓यी अर᳓णी  
 यं᳓ **निर्म᳓न्थतो** अश्वि᳓ना  
 तं᳓ ते ग᳓र्भं **हवामहे**  
 दशमे᳓ मासि᳓ **सू᳓तवे**
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/184/03_hiraNyayI_araNI.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/184/03_hiraNyayI_araNI.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1020,8 +1039,11 @@ Die Frucht, die dir das Ritterpaar hervorreibt mit dem goldnen Holz, Die wünsch
 पदार्थान्वयभाषाः -  (हिरण्ययी-अरणी) सौवर्णमयी द्वे काष्ठे इव (अश्विनौ यं निर्मन्थतः) सूर्याचन्द्रमसौ स्त्रीपुरुषगतौ वीर्यरजोभूतौ यं गर्भं निष्पादयतः (ते) हे स्त्रि ! तुभ्यम् (तं गर्भं दशमे मासि सूतवे हवामहे) तं गर्भं पुष्टं जातं दशमे मासे प्रसोतुं बहिरागन्तुं हवामहे-आमन्त्रयामहे यतामहे ॥३॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_13/04_yatheyam_pRthivI.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 य᳓थेयं᳓ पृथिवी᳓ मही᳓  
@@ -1030,8 +1052,11 @@ Die Frucht, die dir das Ritterpaar hervorreibt mit dem goldnen Holz, Die wünsch
 दशमे᳓ मासि᳓ सू᳓तवे ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_13/04_yatheyam_pRthivI.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_13/04_yatheyam_pRthivI.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1063,8 +1088,11 @@ Die Frucht, die dir das Ritterpaar hervorreibt mit dem goldnen Holz, Die wünsch
 यथेयमिति ॥ पृथिवी यथा मही महती तिष्ठन्ती यथेयमिदानीं तिष्ठति तथैव तिष्ठन्ती उत्ताना सतीत्यर्थः उत्तानेत्येव बह्वृचानां पाठः । गर्भमादधे द्युलोकतो निषिक्तं वृष्टिलक्षणं रेतो गृहीत्वा सस्य - लक्षणं गर्भं पृथिवी यथा धारयति एवं त्वं गर्भं आधत्स्व धारय । दशमे मासि इति गतम् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_13/05_yathA_pRthivyagnigarbhA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 य᳓था पृथिव्य् अ᳓ग्नि᳓गर्भा  
@@ -1073,8 +1101,11 @@ Die Frucht, die dir das Ritterpaar hervorreibt mit dem goldnen Holz, Die wünsch
 एवं᳓ ग᳓र्भं **दधामि** ते ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_13/05_yathA_pRthivyagnigarbhA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_13/05_yathA_pRthivyagnigarbhA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1106,8 +1137,11 @@ Die Frucht, die dir das Ritterpaar hervorreibt mit dem goldnen Holz, Die wünsch
 यथा पृथिवीति ॥ पार्थिवेषु अरण्यादिषु अग्नेरवस्थानात् पृथिवी अग्निगर्भेत्युच्यते, द्युलोके इन्द्रः प्रधानभूतः सः तस्याः गर्भत्वेन निरूप्यते, वायुश्च दिग्भ्यः प्रभवति, तेनासौ ताप्तां गर्भः यथा आसां एते गर्भाः एवं गर्भं दधामि ते ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_13/06_viShNo_shreShThena.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 वि᳓ष्णो श्रे᳓ष्ठेन रूपे᳓ण  
@@ -1116,8 +1150,11 @@ Die Frucht, die dir das Ritterpaar hervorreibt mit dem goldnen Holz, Die wünsch
 दशमे᳓ मासि᳓ सू᳓तवे ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_13/06_viShNo_shreShThena.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_13/06_viShNo_shreShThena.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1147,8 +1184,11 @@ Die Frucht, die dir das Ritterpaar hervorreibt mit dem goldnen Holz, Die wünsch
 विष्णो इति ॥ हे विष्णो । श्रेष्ठेन रूपेण युक्तं पुमांसं गर्भं अस्या नार्यां आधेहि । कीदृश्यां नार्यां? गवीन्यां कमेरेतद्रूपम् । कमनीयायां काम्यायां कामयितुं योग्यायां ऋतुस्नातायामित्यर्थः । अन्ये तु गविनीति स्त्रीणां वीर्यातिशयस्याभिधानं मन्यन्ते वि ते भिनद्मि तकरीं वि योनिं विगवीन्यौ इति दर्शनात् । अस्यां नार्यां वा गविनी तस्यामित्यर्थः । दशमे मासीति गतम् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_13/07_nejameSha_parA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 ने᳓जमेष प᳓रा **पत**  
@@ -1157,8 +1197,11 @@ Die Frucht, die dir das Ritterpaar hervorreibt mit dem goldnen Holz, Die wünsch
 ग᳓र्भम् **आ᳓ धेहि** यः᳓ पु᳓मान् ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_13/07_nejameSha_parA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_13/07_nejameSha_parA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1190,8 +1233,11 @@ Die Frucht, die dir das Ritterpaar hervorreibt mit dem goldnen Holz, Die wünsch
 नेजमेषेति ॥ स्कन्द ग्रहेष्यन्यतमः नेजमेष इतीतिहास पुराणयोः प्रसिद्धः तथाच वैद्यके कुमारग्रहपीडायां नेजमेशं च पूजयेत् इति पठ्यते । हे नेजमेष । परापत परगच्छ त्वं हि गर्भस्य दूषकः । यद्यवश्यमागन्तव्यं सपुत्रः पुनरापत पुत्रं गृहीत्वा आगच्छ । आगत्य च अस्यै मे मम स्वभूतायां अस्यां पुत्राकामायां गर्भमाधेहि । कीदृशं? यः पुमान् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_13/08_vyasya_yonim.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 व्य᳓स्य यो᳓निं प्र᳓ति रे᳓तो **गृहाण**  
@@ -1200,8 +1246,11 @@ Die Frucht, die dir das Ritterpaar hervorreibt mit dem goldnen Holz, Die wünsch
 स᳓ **जायतां** वीर᳓तमस् स्वा᳓नाम् ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_13/08_vyasya_yonim.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_13/08_vyasya_yonim.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1237,8 +1286,11 @@ Die Frucht, die dir das Ritterpaar hervorreibt mit dem goldnen Holz, Die wünsch
 व्यस्येति ॥ मया निषिच्यमानं रेतः त्वं योनिं व्यस्य विक्षिप्य विवृत्य प्रतिगृहाण । तथा सति ते अन्तः गर्भो धीयतां स च पुमान् पुत्रः धीयताम् । तं च माता त्वं दशमासः । मासशब्दस्य अयं पद्दन् इत्यादिसूत्रेण मासादेशः । दशमासान् बिभर्तु पुरुषव्यत्ययः बिभृहि, स च स्वानां ज्ञातिनां मध्ये वीरतमः भूत्वा जायताम् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_13/09_A_te.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 आ᳓ ते ग᳓र्भो यो᳓निम् **एतु**  
@@ -1247,8 +1299,11 @@ Die Frucht, die dir das Ritterpaar hervorreibt mit dem goldnen Holz, Die wünsch
 पुत्र᳓स् ते द᳓शमास्यः ॥+++(5)+++
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_13/09_A_te.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_13/09_A_te.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1279,8 +1334,8 @@ Die Frucht, die dir das Ritterpaar hervorreibt mit dem goldnen Holz, Die wünsch
 
 आ त इति ॥ ते तव योनिं पूमान् गर्भः ऐतु आगच्छतु क इव? वाण इव इषुधिं इषवो यत्र धीयन्ते तं यथा बाणः प्रविशति तद्वत् । यदा चासौ दशमास्यो भवति दशमासभृतो भवति ततः ते पुत्रः वीरः वीर्ययुक्तो भूत्वा आजायताम् ॥
 
-
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डमन्त्रव्याख्याने त्रयोदशः खण्डः
 </details>
 </details>
+
 </div>

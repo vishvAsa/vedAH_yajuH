@@ -4,14 +4,20 @@ unicode_script = "devanagari"
 +++
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/01/033_ApaH/01_hiraNyavarNAH_shuchayaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
+
 हि᳓रण्य-वर्णाश् शु᳓चयः पावकाः᳓  
 प्र᳓चक्रमुर् ‌हित्वा᳓ ऽवद्य᳓म् आ᳓पः ।  
 शतं᳓ पवि᳓त्रा वि᳓तता ह्य् आ᳙सु +++(अप्सु)+++  
-ता᳓भिष् ट्वा देव᳓स् सविता᳓ पुनातु ।+++(र५)+++
+ता᳓भिष् ट्वा देव᳓स् सविता᳓ पुनातु ।+++(र५)+++ 
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/033_ApaH/01_hiraNyavarNAH_shuchayaH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/033_ApaH/01_hiraNyavarNAH_shuchayaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Whitney</summary>
 
@@ -139,8 +145,11 @@ a hundred strainers are spread out in them; with these may god Savitṛ purify m
 टिप्पणी:   १−हिरण्य-वर्णाः। हर्यतेः कन्यन् हिर च। उ० ४।४४। इति हर्य गति-कान्त्योः−कन्यन्, हिर आदेशश्च, नित्वाद् आद्युदात्तः। कॄवृजॄसिद्रुगुपन्यनिस्वपिभ्यो नित्। उ० ३।१०। इति वृञ् वरणे−न, स च नित्। बहुव्रीहौ प्रकृत्या पूर्वपदम्। पा० ६।२।१। इति पूर्वपदप्रकृतिस्वरत्वेन आद्युदात्तः। कमनीयरूप-युक्ताः, गतिशीलरूपयुक्ताः। प्रकाशस्वरूपाः। शुचयः। इगुपधात् कित्। उ० ४।१२०। इति शुचिर् शौचे=शुद्धौ−इन्, स च कित्। शुद्धस्वभावाः। पावकाः। पूञ् शोधे−घञ्। आतोऽनुपसर्गे कः। पा० ३।२।३। इति कै शब्दे−कः। उपपदमतिङ्। पा० २।२।१९। इति समासः। टाप्। यद्वा। पूञ् ण्वुल्। टाप्। पावकादीनां छन्दःसीति। वा० पा० ७।३।४५। इत्वं निषिद्धम्। पावस्य शुद्धव्यवहारस्य शब्दयित्र्यः, ज्ञापयित्र्यः। पावयित्र्यः, शोधयित्र्यः। यासु। अप्सु। जातः। जनी प्रादुर्भावे−क्त। प्रादुर्भूतः, उत्पन्नः। सविता। १।१८।२। सूर्यः। अग्निः। १।६।२। पार्थिवाग्निः। अग्निम्। वैद्युताग्निम्। गर्भम्। १।११।२। पदार्थेषु गर्भवत् स्थितम्। दधिरे। डुधाञ् धारणपोषणयोः−लिट्। दधुः, स्थायामासुः। सु-वर्णाः। वृञ्−न। शोभनरूपाः। नः। अस्मभ्यम्। आपः। १।५।१। व्यापिकास्तन्मात्राः−इति श्रीमद्दयानन्दभाष्ये, यजु० २७।२५ ॥ शम्। १।३।१। शुभकारिण्यः। स्योनाः। सिवेष्टेर्यू च। उ० ३।९। इति षिवु तन्तुसन्ताने−न प्रत्ययः, टिभागस्य यू इत्यादेशः। स्योनं सुखनाम, निघ० ३।६। अर्शआदिभ्योऽच्, पा० ५।२।१२७। इति मत्वर्थे अच्। सुखवत्यः ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_02/02_hiraNyavarNAshshuchayaH_pAvakA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 हि᳓रण्य-वर्णाश् शु᳓चयः पावका᳓  
@@ -149,8 +158,11 @@ a hundred strainers are spread out in them; with these may god Savitṛ purify m
 ता᳓स् त आ᳓पश् शँ᳓ स्योना᳓ +++(=सुखा)+++ भवन्तु ।+++(५)+++ 
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/5/6/01_hiraNyavarNAsh_shuchayaH/03_hiraNyavarNAsh_shuchayapH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/5/6/01_hiraNyavarNAsh_shuchayaH/03_hiraNyavarNAsh_shuchayapH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -307,16 +319,24 @@ who bore Agni as an embryo, diverse in form—may those waters be peaceful and p
 द्वितीयमन्त्रे कश्यप इत्यादित्यस्याभिधानं - पश्यति सर्वमिति पश्यः पश्य एव पश्यकः तत्राद्यन्तविपर्यासेन कश्यपो भवति । दृश्यते चारण्यके – “कश्यपः पश्यको भवति । यत्सर्वं परिपश्यति” इति । स चाद्भ्यः प्रातरुद्यन् तासु जात इत्युच्यते । अग्नेश्च वैद्युतस्य अप्सु जन्म, धारणं च तस्यैव । सुवर्णाः शोभनवर्णाः ताः आपः ते शं स्योना सुखकराः भवन्तु । स्योनमित्यपि सुखनाम, ऐहिकपारलौकिकसुखस्य भेदादपौनरुक्त्यम् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/01/033_ApaH/02_yAsAM_rAjA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
+
 या᳓साँ रा᳓जा व᳓रुणो **या᳓ति** म᳓द्ध्ये  
 सत्यानृते᳓ **अवप᳓श्यञ्** ज᳓नानाम् ।  
 या᳓ अग्निं᳓ ग᳓र्भं **दधिरे᳓** सुव᳓र्णास्  
-ता᳓स् त आ᳓पश् शँ᳓ स्योना᳓ **भवन्तु** ।+++(५)+++
+ता᳓स् त आ᳓पश् शँ᳓ स्योना᳓ **भवन्तु** ।+++(५)+++ 
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/033_ApaH/02_yAsAM_rAjA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/033_ApaH/02_yAsAM_rAjA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Whitney</summary>
 
@@ -438,16 +458,24 @@ They in the midst whereof King Varuna moveth, viewing men's righteous and unrigh
 टिप्पणी:   २−यासाम्। अपाम् तन्मात्राणाम्। राजा। १।१०।१। ईश्वरः। नियन्ता। वरुणः। १।३।३। वृणोति सर्वं, व्रियते अन्यैरिति वरुणः। सर्व−वरणीयः परमेश्वरः। याति। गच्छति। व्याप्नोति। मध्ये। अघ्न्यादयश्च। उ० ४।११२। इति मन ज्ञाने-यक्, नस्य धः। अन्तर्वर्त्तिनि भागे। सत्य-अनृते। सद्भ्यो हितम्। सत्-यत्। सत्यं, यथार्थं, तथ्यम्। न ऋतम्। अनृतम् असत्यम्, मिथ्याकरणम्, सत्यं च असत्यं च उभे कर्मणी। अव-पश्यन्। दृशिर्-शतृ। अवलोकयन् विजानन्। जनानाम्। १।८।१। जन्मवतां लोकानाम्। अन्यद् गतम् म० १ ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_02/04_yAsAn_devA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
+
 या᳓सां देवा᳓ दिवि᳓ कृण्व᳓न्ति भक्षं᳓  
 या᳓ अन्त᳓रिक्षे बहुधा᳓ नि᳓विष्टाः।  
 या᳓ अग्निं᳓ ग᳓र्भं दधिरे᳓ सुव᳓र्णास्  
 ता᳓ न आ᳓पः शं᳓ स्योना᳓ भवन्तु ॥
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/033_ApaH/03_yAsAM_devA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/033_ApaH/03_yAsAM_devA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Whitney</summary>
 
@@ -576,17 +604,24 @@ Whom the Gods make their beverage in heaven, they who wax manifold in air's mid-
 टिप्पणी:   ३−यासाम्। अपाम्। देवाः। १।७।१। व्यावहारिकपदार्थाः। प्रकाशमयाः किरणाः। दिवि। १।३०।३। व्यवहारयोग्ये आकाशे। जगति। कृण्वन्ति। कृवि हिंसाकरणयोः। कुर्वन्ति। भक्षम्। भक्ष अदने−कर्मणि घञ्। भक्ष्यम्, अन्नम्, पोषणम्। याः। आपः। अन्तरिक्षे। १।३०।३। मध्ये दृश्यमाने आकर्षणसामर्थ्ये। बहु-धा। विभाषा बहोर्धाऽविप्रकृष्टकाले। पा० ५।४।२०। इति बहु+धा। बहुप्रकारेण, अविप्रकृष्टकाले। भवन्ति। वर्तन्ते। अन्यद् व्याख्यातम् म० १ ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_02/05_shivena_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 शिवे᳓न +++(यजमान!)+++ त्वा च᳓क्षुषा पश्यन्त्व् +++(हे)+++ आ᳓पश्!  
 शिव᳓या तन्वा᳓+उ᳓पस्पृशन्तु त्व᳓चन् ते ।  
 घृतश्-चु᳓तश्+++(=दुहन्त्यः)+++ शु᳓चयो याः᳓ पावका᳓स्  
 ता᳓स् त आ᳓पश् शँ᳓ स्योना᳓ भवन्तु ।+++(५)+++
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_02/05_shivena_tvA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_02/05_shivena_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -630,4 +665,5 @@ My guess is that some ancient ritualist copied over the AtharvaNa mantra and mod
 शिवेन त्वेति ॥ हे वधु ।आपः त्वां शिवेन चक्षुषा पश्न्तु शिवया च तन्वा ते त्वचं उपस्पृशन्तु घृतश्चुतः घृतस्सं दुहानाः । शुचयः इत्यादि । गतम् ॥
 </details>
 </details>
+
 </div>

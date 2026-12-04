@@ -1,18 +1,23 @@
 +++
 title = "२.१२ जातकर्म - मूर्धावघ्राणादि (अश्मा भव)"
-
 +++
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/01_ashmA_bhava.md">
+## मूर्धन्यवघ्राणम्
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/01_ashmA_bhava.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 अ᳓श्मा भव, परशु᳓र् भव  
 हि᳓रण्यम् अ᳓स्तृतं भव ।  
 पशूना᳓न् त्वा हिङ्कारे᳓णाभि᳓ जिघ्राम्य् असौ+++(→नामनिर्देशः)+++।
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_12/01_ashmA_bhava.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_12/01_ashmA_bhava.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -42,19 +47,26 @@ title = "२.१२ जातकर्म - मूर्धावघ्राण
 मूर्धन्यवघ्राणं - अश्मा भवेति ॥ अश्मेव स्थिरो भव । परशुर्भव परशुरिव दुरासदो भव । अस्तृतं अनाच्छादितं मलेन हिरण्यं भव तद्रूपो भव । गावो वत्सलाः यादृशेन हिंकारेण वत्सान् अभिजिघ्रन्ति तेन पशूनां हिंङ्कारेण त्वा त्वां अभिजिघ्रामि असौ नक्षत्रनामनिर्देशः संबुद्ध्या, कृत्तिक, रौहिण इत्यादि ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/02_medhAnte_devassavitA.md">
+## दक्षिणकर्णे-जपः
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/02_medhAnte_devassavitA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 मेधा᳓न् ते देव᳓स् सविता᳓  
 मेधा᳓न् देवी᳓ स᳓रस्वती ।  
 मेधा᳓न् ते अश्वि᳓नौ देवा᳓व्  
 **आ᳓धत्तां** पु᳓ष्करस्रजा ।
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_12/02_medhAnte_devassavitA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_12/02_medhAnte_devassavitA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -85,33 +97,46 @@ title = "२.१२ जातकर्म - मूर्धावघ्राण
 दक्षिणे कर्णे जपः - मेधां त इति ॥ मेधां ते देवः सविता दधातु । तथा देवी सरस्वती । अश्विनौ च देवौ आधत्तां स्थापयतां पुष्करस्रजा पुष्करमालिनौ ॥
 </details>
 </details>
+
 </div>
 
+## मधु-घृत-प्राशनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/03_tvayi_medhAm_agniH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 त्व᳓यि मेधां᳓ त्व᳓यि प्रजां᳓  
 त्व᳓य्य् अग्नि᳓स् ते᳓जो **दधातु** ।  
+
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/04_tvayi_medhAm_indraH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 त्व᳓यि मेधां᳓ त्व᳓यि प्रजां᳓  
 त्व᳓यी᳓न्द्र इन्द्रियं᳓ **दधातु** ।  
+
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/05_tvayi_medhAm_sUryaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 त्व᳓यि मेधां᳓ त्व᳓यि प्रजां᳓  
 त्व᳓यि सू᳓र्यो भ्रा᳓जो **दधातु** ।
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_12/03_tvayi_medhAm_agniH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_12/03_tvayi_medhAm_agniH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -135,9 +160,11 @@ title = "२.१२ जातकर्म - मूर्धावघ्राण
 त्वयि मेधामित्यादयः प्राशनमन्त्र निगदसिद्धाः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_12/04_tvayi_medhAm_indraH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_12/04_tvayi_medhAm_indraH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -156,9 +183,11 @@ title = "२.१२ जातकर्म - मूर्धावघ्राण
 - दधातु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-11, *MS*-30)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_12/05_tvayi_medhAm_sUryaH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_12/05_tvayi_medhAm_sUryaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -182,19 +211,28 @@ title = "२.१२ जातकर्म - मूर्धावघ्राण
 भ्राजः दीप्तिः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/06_xetriyai_tvA.md">
+## स्नापनम्
+
+### प्रतिज्ञा
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/06_xetriyai_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 क्षेत्रियै᳓ +++(=अचिकित्स्यव्याधेः)+++ त्वा नि᳓रृत्यै त्वा..  
 द्रुहो᳓ **मुञ्चामि** व᳓रुणस्य पा᳓शात् ।  
 अनाग᳓सं ब्र᳓ह्मणे त्वा **करोमि**  
 शिवे᳓ ते द्या᳓वा-पृथिवी᳓ उभे᳓ इमे᳓ ।
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/6/03_khShetriyai_tvA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/6/03_khShetriyai_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
@@ -248,19 +286,26 @@ I make you guiltless for brahman.
 स्नपनमन्त्राः - क्षेत्रियै त्वेति ॥ क्षेत्री अचिकत्स्यो व्याधिः । पञ्चम्यर्थे चतुर्थी । क्षेत्र्याः रुजः अचिकित्स्यात् व्याधेः त्वां मुञ्चामि । तथा निर्ऋत्यै निर्ऋत्याः त्वा मुञ्चामि । रक्षःपिशाचादीनामधिष्ठात्री देवता निर्ऋतिः । द्रुहः द्रोग्धुश्च पुरुषान्मुञ्चामि । तथा वरुणस्य पाशात् मुञ्चामि । एवं अनागसं अपापं त्वां ब्रह्मणे वेदाय करोमि वेदयोग्यं करोमीत्यर्थः । उभे इमे द्यावापृथिव्यौ ते तव शिवे करोमि ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/07_shante_agnissahAdbhirastu.md">
+### शान्तिवचनम्
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/07_shante_agnissahAdbhirastu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 श᳓न् ते अग्नि᳓स् सहा᳓द्भि᳓र् **अस्तु**  
 शं᳓ द्या᳓वापृथिवी᳓ सहौ᳓षधीभिः ।  
 श᳓म् अन्त᳓रिक्षँ सह᳓ वा᳓तेन ते  
 श᳓न् ते च᳓तस्रः प्रदि᳓शो **भवन्तु**।
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/6/04_shante.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/6/04_shante.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
@@ -318,19 +363,24 @@ The divine four quarters
 शं त इति ॥ अद्भिस्सहाग्निः ते शमस्तु शं करोतु । ओषधीभिस्सह द्यावापृथीवी शं स्ताम् । अन्तरिक्षं च वातेन सह ते शमस्तु । चतस्रश्च प्रधाना दिशः ते शं भवन्तु ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/08_yA_daivIshchatasraH.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/08_yA_daivIshchatasraH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 या᳓ दै᳓वीश् च᳓तस्रः प्रदि᳓शो वा᳓त-पत्नीर्,  
 अभि᳓ सू᳓र्यो **विच᳓ष्टे** +++(=विपश्यति)+++ ।  
 ता᳓सान् त्वा ऽऽजर᳓स **आ᳓ दधामि**।  
 प्र᳓ य᳓क्ष्म एतु नि᳓रृतिं पराचैः᳓ +++(=प्राङ्मुखः)+++ ।
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/6/05_yA_daivIshchatasrapH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/6/05_yA_daivIshchatasrapH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
@@ -386,19 +436,26 @@ He has been released from consumption, from evil, from distress;
 या इति । इन्द्रादीनां देवानां सम्बन्धिनीः दैवीः याश्चतस्राः प्रधाना दिशः वातपत्नीः वातः पतिः पालयिता यासां सूर्योऽभिविचष्टे अभिविपश्यति, तासां दिशां आ जरसः यावता जीर्यन्ति तावन्तं कालं त्वा आदधामि स्थापयामि । एवं स्थापितात् त्वत्तः यक्ष्मः रोगः निर्ऋर्ति प्रैतु तामेव प्रतिगच्छत् पराचैः पराङ्मुखः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/09_amochi_yaxmAdduritAdavartyai.md">
+### अवर्तिनिवारणम्
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/09_amochi_yaxmAdduritAdavartyai.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 **अ᳓मोचि** य᳓क्ष्माद् दुरिता᳓द् अ᳓वर्त्यै +++(=आपत्तः)+++।  
 द्रुहः᳓ पा᳓शान् नि᳓रृत्यै च+उ᳓द् **अमोचि** ।  
 **अ᳓हा** +++(=अहासीत्)+++ अ᳓वर्तिम् +++(=दारिद्र्यम्)+++, **अविदत्** स्योन᳓म् +++(=सुस्वम्)+++।  
 अ᳓प्य् **अभूद्** भद्रे᳓ सुकृत᳓स्य लोके᳓ ।  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/6/06_amochi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/5_upahomAdi/6/06_amochi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
@@ -454,13 +511,16 @@ he has entered into the blessed world of good deeds.
 अमोचीति ॥ अयं कुमारः यक्ष्मात् दुरिताच्चामोचि । तथा अवर्त्यै अवर्त्याः पापात् आपतः । तथा द्रुहः पाशाश्च निर्ऋत्याश्च उदमोचि । अहाः अहासीत् अवर्ति वृत्त्यभावः अवर्तिः दारिद्र्यम् । अविदत् लब्धवान् स्योनं सुखम् । अपि च भद्रे सुकृतस्य पुण्यस्य लोके च अभूत् । य एवं मया स्नाप्यते स प्राप्त एव पुण्यलोकमिति भूतनिर्देशः ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/10_sUryamRtantamaso_grAhyA.md">
+### सूर्यग्रहणमोक्षनिदर्शनम्
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/10_sUryamRtantamaso_grAhyA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 ![/devaH/lokAntaram/images/solar_eclipse_receeding.jpg](/devaH/lokAntaram/images/solar_eclipse_receeding.jpg)
-
 
 सू᳓र्यम् ऋत᳓न् +++(=प्राप्तम्)+++ त᳓मसो ग्रा᳓ह्या  
 य᳓द् देवा᳓ अ᳓मुञ्चन्न् अ᳓सृजन् व्ये᳙नसः +++(=व्यसृजन् एनसः)+++ ।  
@@ -468,10 +528,13 @@ he has entered into the blessed world of good deeds.
 +++(प्रतिज्ञापूर्तिः- )+++  
 एव᳓म् अह᳓म् इमं᳓ क्षेत्रिया᳓ज् +++(=आनुवंशिकाद् [रोगात्])+++ जामिशँसा᳓द् +++(=बन्धूक्ताद्)+++  
 द्रुहो᳓ **मुञ्चामि** व᳓रुणस्य पा᳓शात् ।  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_12/10_sUryamRtantamaso_grAhyA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_12/10_sUryamRtantamaso_grAhyA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -507,16 +570,23 @@ he has entered into the blessed world of good deeds.
 सूर्यमिति ॥ सूर्यं देवं ऋतं प्राप्तं कैः? वक्ष्यमाणैस्तमादिभिः । तमसस्सकाशात् ग्राह्याः ग्रहणीरोगः ग्राहिर्जग्राह यदि वैतदेनम् इति दर्शनात् । तस्याश्च देवाः यत् यथा अमुञ्चन् एनसश्च व्यसृजन् तमेव सूर्यम् । तथा च ब्राह्मणम् - सुवर्भानुरासुरस्सूर्यं तमसा विध्यत्तस्मै देवाः प्रायश्चित्तिमैच्छन् इति एव महमिमं कुमारं क्षेत्रियात् जातिशंसात् जामीनामभिशापात् - जामयो यानि गेहननि शपन्त्यः पतिपूजिताः । तानि कृत्या हतानीव विनश्यन्ति समन्ततः ॥ इत्येवं निन्दितात् द्रुहो द्रुहश्च पुरुषात् वरुणस्य पाशान्मुञ्चामि । सर्वत्र मुचिरन्तर्भावितण्यर्थः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/11_bhUssvAhA_bhuvassvAhA.md">
+## दधि-घृत-प्राशनम्
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_12/11_bhUssvAhA_bhuvassvAhA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
 भू᳓स् स्वा᳓हा, भु᳓वस् स्वा᳓हा, सु᳓वस् स्वा᳓हा। ॐ᳓ स्वा᳓हा ॥  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_12/11_bhUssvAhA_bhuvassvAhA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_12/11_bhUssvAhA_bhuvassvAhA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -539,4 +609,5 @@ he has entered into the blessed world of good deeds.
 ओंकारचतुर्थाभिः व्याहृतीभिः पृषदाज्यप्राशनम् - भूस्स्वाहेति ॥ गताः ॥ इति श्रीहृरदत्तविरचिते एकाग्निकाण्डव्याख्याने द्वितीयप्रश्ने द्वादशः खण्डः
 </details>
 </details>
+
 </div>

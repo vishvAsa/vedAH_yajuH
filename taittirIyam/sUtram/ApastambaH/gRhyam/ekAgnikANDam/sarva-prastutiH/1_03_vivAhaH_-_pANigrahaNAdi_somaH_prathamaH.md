@@ -2,15 +2,23 @@
 title = "१.०३ विवाहः - पाणिग्रहणादि (सोमः प्रथमः)"
 +++
 
+## आज्यभागान्ते उत्तराभ्यामभिमन्त्रणम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085/40_somaH_prathamo.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
+
 सो᳓मः प्रथमो᳓ विविदे +++(लेभे)+++  
 गन्धर्वो᳓ विविद उ᳓त्तरः ।  
 तृती᳓यो अग्नि᳓ष् टे प᳓तिस्  
-तुरी᳓यस्ते मनुष्यजाः᳓ ।+++(र५)+++
+तुरी᳓यस्ते मनुष्यजाः᳓ ।+++(र५)+++  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/40_somaH_prathamo.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/40_somaH_prathamo.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -284,16 +292,23 @@ Soma erhielt dich zuerst; der Gandharve erhielt dich als der zweite, dein dritte
 पदार्थान्वयभाषाः -  (ते) हे कन्ये ! तव (प्रथमः सोमः-विविदे) चन्द्रः सोमधर्मः-रजोधर्मस्त्वां प्राप्नोति (उत्तरः-गन्धर्वः) तदुत्तरः-सूर्योरश्मिधर्मस्त्वां प्राप्नोति (तृतीयः-अग्निः) तृतीयोऽग्निर्यज्ञाग्निर्वैवाहिको यज्ञाग्निस्त्वां प्राप्नोति (तुरीयः-ते मनुष्यजाः) चतुर्थस्ते पतिः-पालको भवति मनुष्यजातः ॥४०॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085/41_somo_dadadgandharvAya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
+
 सो᳓मो ऽददद् गन्धर्वा᳓य  
 गन्धर्वो᳓ ऽददद् अग्न᳓ये  
 रयिं᳓ च पुत्रां᳓श् च अदाद्  
 अग्नि᳓र् म᳓ह्यम् अ᳓थो इमा᳓म्
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/41_somo_dadadgandharvAya.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/41_somo_dadadgandharvAya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -590,11 +605,11 @@ Soma gab sie dem Gandharva, Gandharva gab sie dem Agni. Agni hat jetzt Reichtum 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. Soma gave to the Gandharva; the Gandharva gave to Agni; both wealth  
 and sons hath Agni given to me, likewise this woman.
 
-##### Notes
+**Notes**
 Is RV. x. 85. 41, without variant. Found also in MB. (i. 1. 7) and HGS.  
 (i. 20. 2): in the latter, with very different readings: *soma ‘dadād  
 gajidharvāya gandharva ‘gnaye ‘dadāt: paśūṅś ca mahyam putrāṅś ca ’gnir  
@@ -638,16 +653,26 @@ Wint., p. 48.⌋
 पदार्थान्वयभाषाः -  (सोमः-गन्धर्वाय ददत्) सोमो रजोधर्मः सूर्याय रश्मिधर्माय तेजोधर्माय प्रयच्छति (गन्धर्वः-अग्नये) सूर्यो रश्मिधर्मोऽग्नये वैवाहिकाग्नये ददाति (अग्निः-रयिं च पुत्रान् च-इमां च मह्यम्-अदात्) वैवाहिकाग्निर्मह्यं पत्नीमिमां पुत्रान् तत्पितृधनं ददाति ॥४१॥
 </details>
 </details>
+
 </div>
+
+## पाणिग्रहणम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085/36_gRbhNAmi_te.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
+
 गृभ्णा᳓+++(ह्णा)+++मि ते सुप्रजास्त्वा᳓य ह᳓स्तं  
 म᳓या प᳓त्या जर᳓दष्टिर् य᳓था᳓ ऽसः ।  
 भ᳓गो अर्यमा᳓ सविता᳓ पु᳓रन्धिर् +++(=बहुप्रज्ञा बहुकर्मा वा)+++  
-म᳓ह्यन् त्वा ऽदुर् गा᳓र्हपत्याय+++(=गार्हस्थ्याय)+++ देवाः ।+++(र५)+++
+म᳓ह्यन् त्वा ऽदुर् गा᳓र्हपत्याय+++(=गार्हस्थ्याय)+++ देवाः ।+++(र५)+++   
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/36_gRbhNAmi_te.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/36_gRbhNAmi_te.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -984,12 +1009,12 @@ Ich ergreife deine Hand zum Glücke, auf daß du mit mir als Gatten hohes Alter 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 50. I grasp thy hand in order to good-fortune, that with me as husband  
 thou mayest be long-lived; Bhaga, Aryaman, Savitar, Purandhi  
 ⌊*púraṁdhi*⌋—the gods have given thee to me in order to housewifeship.
 
-##### Notes
+**Notes**
 The verse is RV. x. 85. 36, which varies only by reading at the  
 beginning *gṛbhṇā́mi*. MB. (i. 2. 16) has precisely the RV. form of the  
 verse; HGS. (i. 20. 1) and Āpast. (Wint., p. 49 ⌊MP. i. 3. 3⌋) read in  
@@ -1034,8 +1059,11 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 पदार्थान्वयभाषाः -  (ते हस्तं सौभगत्वाय गृभ्णामि) हे वधु ! तव हस्तं सौभाग्यायाहं गृह्णामि (मया पत्या यथा जरदष्टिः-असः) यथा हि मया पत्या त्वं जरापर्यन्तं सुखभोगिनी भवेः (भगः-अर्यमा सविता पुरन्धिः-देवाः) ऐश्वर्यवान् परमात्मा पुरोहितो जनको नगरधारको राजकर्मचारी देवभूताः (गार्हपत्याय) गृहस्थाश्रमस्य पतिभावाय (त्वा मह्यम्-अदुः) त्वां मह्यं प्रयच्छन्ति ॥३६॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_03/04_te_ha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 ते᳓ +++(भगादयः)+++ ह पू᳓र्वे ज᳓नासो  
@@ -1044,8 +1072,11 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 पू᳓र्वो देवे᳓भ्य **आ᳓ऽतपत्** ।
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_03/04_te_ha.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_03/04_te_ha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1076,8 +1107,11 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 ते हेति ॥ हशब्दो निरर्थकः । ते भगादयः पूर्वे जनासः पूर्वे जनाः पूर्ववहः आदिकाले विवाहस्य कर्तारः यत्र गार्हस्थ्ये हिताः स्थिताः ।यत्र च सौभ्रवो मूर्धन्वान् स्थितः पूर्वे देवेभ्यः देवानां प्रथमः आस्तपत् आ समन्तात् अतपत् । सुभ्रूः अदितिः शोभने भ्रुवौ यस्यास्सा सुभ्रूः तस्याः अपत्यं सौभ्रवः आदित्यः । मूर्धा शिरः तेन प्राधान्यं लक्ष्यते मूर्धन्वान् प्राधान्यवान् । अग्निर्वा सौभ्रवः स च मूर्धन्वान् अग्निर्मूर्धा इत्यस्यामृचि स्तुतः । तथा चाश्वलायनः - अग्निर्मूर्धन्वान्विराजौ संयाज्ये इति । पूर्वो देवेभ्य इति च सुसङ्गतम् । अग्निर्मुखं प्रथमो देवतानाम् इति मन्त्रान्तरे दर्शनात् । ते भगादयः यत्र स्थिताः तस्मै गार्हपत्याय मह्यं त्वामदुः तस्मात्ते इस्तं गृह्णामीति योज्यम् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_03/05_sarasvati_predamava.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 स᳓रस्वति प्रे᳓द᳓म् **अव**  
@@ -1086,8 +1120,11 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 **प्र᳓-गायामस्य्** +++(“इदन्तो मसि”)+++ अग्रतः᳓ ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_03/05_sarasvati_predamava.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_03/05_sarasvati_predamava.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1117,8 +1154,11 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 सरस्वतीति ॥ हे सरस्वति । त्वं च इदं पाणिग्रहणं प्रेध प्रकर्षेण रक्ष । हे सुभगे । वाजिनीवति ।? वाजोस्न्नं तद्वत्क्रियावति । (स्तुतिर्वा वाजिनी तद्वति हविर्भिस्स्तुतिभिश्च तद्वति) । तां त्वा वयं विश्वस्य भूतस्य सर्वेषामेव अग्रतः प्रगायामसि प्रगायामः प्रकर्षेण स्तुमः “इदन्तो मसि” ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_03/06_ya_eti.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 य᳓ **ए᳓ति** प्रदि᳓शस् स᳓र्वा  
@@ -1128,8 +1168,11 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 स᳓ त्वा म᳓न्मनसं+++(!)+++ **कृणोतु** ।   
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_03/06_ya_eti.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_03/06_ya_eti.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1159,44 +1202,73 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 यएतीति ॥ एष एवमानः सर्वा दिशः प्रदिशश्चान्वेति अनुक्रमेणैति हिरण्यहस्तः भक्तेभ्यो देयं हिरण्यं हस्ते यस्य सः हिरण्यहस्तः ऐरंमः इराअन्नं तां मिमीते करोतीतीरंमः अग्निः तस्यायं सखा । ऐरंमः वायुसखा इति ह्यग्निमुपचरन्ति, य एवंभूतो वायुः सः त्वा त्वां मन्मनसं मयि मनो यस्यास्सा मन्मनाः तादृशीं कुणोतु करोतु ॥
 </details>
 </details>
+
 </div>
+
+## सप्तपदीगमनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/41_ekamiShe_viShNustvA-nvetu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 ए᳓कमिषे᳓ वि᳓ष्णुस्त्वा᳓ऽन्वेतु ।
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/42_dve_Urje_viShNustvA-nvetu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 द्वे᳓ ऊर्जे᳓ वि᳓ष्णुस्त्वा᳓ऽन्वेतु ।
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/43_trINi_vratAya_viShNustvA-nvetu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 त्री᳓णि व्रता᳓य वि᳓ष्णुस्त्वा᳓ऽन्वेतु ।
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/44_chatvAri_mAyobhavAya_viShNustvA-nvetu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 चत्वा᳓रि मा᳓योभवाय वि᳓ष्णुस्त्वा᳓ऽन्वेतु ।
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/45_pancha_pashubhyo_viShNustvA-nvetu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
 प᳓ञ्च पशु᳓भ्यो वि᳓ष्णुस्त्वा᳓ऽन्वेतु ।
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/46_ShaDrAyaspoShAya_viShNustvA-nvetu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १२ …{Loading}…</h2></summary>
 
 ष᳓ड्राय᳓स्पो᳓षाय वि᳓ष्णुस्त्वा᳓ऽन्वेतु ।
+
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_03/13_sapta_saptabhyo_hotrAbhyo.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १३ …{Loading}…</h2></summary>
 
 सप्त᳓ - +++(यज्ञेषु)+++ सप्त᳓भ्यो हो᳓त्राभ्यो वि᳓ष्णुस्  त्वा᳓ ऽन्वेतु ।  
@@ -1206,10 +1278,19 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 सख्य᳓न्ते गमेयम् ।
 
 +++(नायम् भागः २००३-तमे पुस्तके ऽस्ति। अध्येतव्यम्??)+++
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/41_ekamiShe_viShNustvA-nvetu.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/41_ekamiShe_viShNustvA-nvetu.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+One: may Viṣṇu follow you for refreshment.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एक॑मि॒षे विष्णु॒स्त्वाऽन्वे॑तु ।
@@ -1230,10 +1311,23 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 अथैनां सप्तपदान्यभिप्रक्रमयति - एकमिष इति? ॥ इटू अन्नं, एकं पदं विष्णुः त्वास्न्वेतु इषे तवान्नं यथा स्यादिति ॥ ऊर्क् बलम् व्रतं कर्म? मयः सुखं तद्भवाय भवतीति मयोभूः तस्या भावो मायोभवं तस्मै, “मायो भव्याय” । इत्याश्वलायनः पच्च पशुभ्यः । षडृतुभ्यः । सप्त सप्तभ्यः । सर्वत्र विष्णुस्त्वान्वेत्वित्यनुषङ्गः ।  
 होता प्रशास्ता ब्राह्मणाच्छंसी पोता नेष्टाच्छावाक आग्नीध्र इत्येतास्सप्त होत्राः । तथा च ब्राह्मणं तस्मात्सौम्यस्याध्वरस्या यज्ञक्रतोः । सप्तहोत्राः “प्राचीवषट्कुर्वन्ति” इति । ताभ्यः ताः यज्ञकर्मणि तव यथास्युरित्येमर्थं विष्णुस्त्वास्न्वेतु ॥
 </details>
+
+<details><summary>सायण-टीका</summary>
+
+तत्र मन्त्रमाह – एक॑मि॒षे विष्णुस्त्वाऽन्वे॑तु॒ ।
 </details>
+</details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/42_dve_Urje_viShNustvA-nvetu.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/42_dve_Urje_viShNustvA-nvetu.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+Two: may Viṣṇu follow you for vigor.
+</details>
+
 <details><summary>मूलम्</summary>
 
 द्वे ऊ॒र्जे विष्णु॒स्त्वाऽन्वे॑तु ।
@@ -1248,10 +1342,23 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 
 अथ द्वे पदे यावत्पदद्वयक्रमणं विष्णुः त्वां अन्वेतु ऊर्जे रसाय क्षीरादिसमृद्धये । एवं सर्वत्र ।
 </details>
+
+<details><summary>सायण-टीका</summary>
+
+द्वे ऊर्जे विष्णुस्त्वाऽन्वे॑तु ।
 </details>
+</details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/43_trINi_vratAya_viShNustvA-nvetu.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/43_trINi_vratAya_viShNustvA-nvetu.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+Three: may Viṣṇu follow you for vow.
+</details>
+
 <details><summary>मूलम्</summary>
 
 त्रीणि॑ व्र॒ताय॒ विष्णु॒स्त्वाऽन्वे॑तु ।
@@ -1266,10 +1373,23 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 
 व्रताय कर्मसमृद्धये ।
 </details>
+
+<details><summary>सायण-टीका</summary>
+
+त्रीणि॑ व्र॒ताय विष्णुस्त्वाऽन्वेंतु ।
 </details>
+</details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/44_chatvAri_mAyobhavAya_viShNustvA-nvetu.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/44_chatvAri_mAyobhavAya_viShNustvA-nvetu.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+Four: may Viṣṇu follow you for delight.
+</details>
+
 <details><summary>मूलम्</summary>
 
 च॒त्वारि॒ मायो॑भवाय॒ विष्णु॒स्त्वाऽन्वे॑तु ।
@@ -1284,10 +1404,23 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 
 मायोभवाय प्राणसमृद्धये मयोभूः वातः तत्सम्बन्धी मायोभवः । उत्सादित्वादञ् ।
 </details>
+
+<details><summary>सायण-टीका</summary>
+
+चत्वारि माय भवाय विष्णुस्त्वाऽन्वे॑तु ।
 </details>
+</details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/45_pancha_pashubhyo_viShNustvA-nvetu.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/45_pancha_pashubhyo_viShNustvA-nvetu.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+Five: may Viṣṇu follow you for domestic animals.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पञ्च॑ प॒शुभ्यो॒ विष्णु॒स्त्वाऽन्वे॑तु ।
@@ -1302,10 +1435,23 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 
 पशुभ्यः द्विपाच्चतुष्पाल्लक्षणेभ्यः ।
 </details>
+
+<details><summary>सायण-टीका</summary>
+
+पञ्च॑ प॒शुभ्यो॒ विष्णुस्त्वाऽन्वे॑तु ।
 </details>
+</details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/46_ShaDrAyaspoShAya_viShNustvA-nvetu.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/07_somAngabhUtamantreShu_dIxAmArabhyAgnIShomIyapas/46_ShaDrAyaspoShAya_viShNustvA-nvetu.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+Six: may Viṣṇu follow you for prosperity of wealth.
+</details>
+
 <details><summary>मूलम्</summary>
 
 षड्रा॒यस्पोषा॑य॒ विष्णु॒स्त्वाऽन्वे॑तु ।
@@ -1320,9 +1466,17 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 
 रायस्पोषाय धनसमृद्ध्यै ।
 </details>
+
+<details><summary>सायण-टीका</summary>
+
+षड्रायस्पोषा॑य॒ विष्णुस्त्वाऽन्वे॑तु ।
 </details>
+</details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_03/13_sapta_saptabhyo_hotrAbhyo.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_03/13_sapta_saptabhyo_hotrAbhyo.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1348,8 +1502,11 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 - गमेयम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_03/14_sakhA_saptapadA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १४ …{Loading}…</h2></summary>
 
 स᳓खा +++(हे)+++ सप्त᳓पदा भव।  
@@ -1384,8 +1541,11 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 ए᳓हि सूनृते+++(=प्रियवाग्वति)+++ ।। (3)
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_03/14_sakhA_saptapadA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_03/14_sakhA_saptapadA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1489,8 +1649,8 @@ iii. 268; and Pischel, *Ved. Stud.* i. 202-216.⌋
 एतदेवादरार्थं पुनरुच्यते ।  
 अमूहमस्मि अमः अहमस्मि सा त्वं ऋक्त्वं यथा ऋक्सामे परस्परं सम्बन्धे एवमावामपीत्यर्थः । द्यौरहं पृथिवी त्वं औत्तराधर्यमात्रं विवक्षितम् । रेतोऽहं कार्यकारणयोरभेदोपचारः । रेतोभृत्त्वं मया निषिक्तस्य रेतसो भर्त्री त्वम् । मनो हमस्मि वाक्त्वं यथा मनसा चिन्तितं वाग्ब्रूते एवमावयोरानुकूल्यमित्यर्थः । सामाहमस्म्यृक्त्वं एवंभूता सा त्वं मां प्रति अनुव्रता अनुकूला भव । किमर्थं? पुंसे पुत्राय वेत्तवै पुमांसं पुत्रं लब्धुं श्रियै पुत्राय वेत्तवे श्रियश्च पुत्रस्य च लाभार्थम् । पुत्रस्य पुनर्वचनमादरार्थम् । एहि आगच्छ प्रिया वाक् सूनृतं तद्योगात् सूनृते । इत्यामन्त्रणम् ॥
 
-
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डमन्त्रव्यास्याने तृतीयः खण्डः।
 </details>
 </details>
+
 </div>

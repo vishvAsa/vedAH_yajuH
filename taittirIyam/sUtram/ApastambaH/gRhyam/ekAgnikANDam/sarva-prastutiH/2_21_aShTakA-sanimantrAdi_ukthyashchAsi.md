@@ -2,7 +2,12 @@
 title = "२.२१ अष्टका-सनिमन्त्रादि (उक्थ्यश्चासि)"
 +++
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/01_ukthyashchAsyatirAtrashcha.md">
+## अष्टका
+
+### पिष्टान्नम् उत्तरया जुहोति
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/01_ukthyashchAsyatirAtrashcha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 +++(एकाष्टके!)+++ उक्थ्य᳙श् चास्य् अतिरात्र᳓श् च  
@@ -13,9 +18,11 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/01_ukthyashchAsyatirAtrashcha.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/01_ukthyashchAsyatirAtrashcha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -46,36 +53,46 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 पिष्टान्नमुत्तरया जुहोति- उक्थ्यश्चेति ॥ हे एकाष्टके त्वमेव उक्थ्यश्चासि अतिरात्रश्च । साद्यस्क्रीः साद्यस्क्रो नाम क्रतुः, तस्य छान्दस ईकारः । छन्दसा सह, छन्दश्शब्देनैकदेशेन छन्दोमा अच्यन्ते । अपूपानां घृतस्य च आहुतिर्यस्यः तस्या आमन्त्रणम् । हे अपूपघृताहुते नमस्ते अस्तु मांसपिप्पले स्वादु फलं पिप्पलं तयोरन्यः पिप्पलं स्वाद्वत्ति इति दर्शनात् । मांसमेव पिप्पलं यस्याः तस्या आमन्त्रणं हे मांसपिप्पले ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/02_bhUH_pRthivyA.md">
+### आज्याहुतीरुत्तराः
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/02_bhUH_pRthivyA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 भूः᳓- पृथिव्य्+++(व्या)+++ अ᳙ग्नि᳓ना+ऋचा᳓  
 ऽमुं᳓ म᳓यि का᳓मं नि᳓युनज्मि स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/03_bhuvo_vAyunA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/03_bhuvo_vAyunA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 भु᳓वो - वायु᳓ना ऽन्त᳓रिक्षेण सा᳓म्ना  
 ऽमुं᳓ म᳓यि का᳓मं नि᳓युनज्मि स्वा᳓हा ।  
 
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/04_svar_divA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 स्व᳙र् - दि᳓वा ऽऽदित्ये᳓न य᳓जुषा  
 ऽमुं᳓ म᳓यि का᳓मं नि᳓युनज्मि स्वा᳓हा ।+++(५)+++  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/02_bhUH_pRthivyA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/02_bhUH_pRthivyA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -101,9 +118,11 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 आज्याहुतीरुत्तराः - भूः पृथिवीति ॥ भूरादिव्याहृतयः उच्चारणमात्रेणोपकारकाः न पदान्तरैः संहत्यार्थमभिदधति ॥ पृथिवी तृतीयैकवचनस्य पूर्वसवर्णः पृथिव्या लोकेन अग्निना देवेन ऋचा देवेन एतैः कारणभूतैः अमुं हृदि स्थितं कामं मयि नियुनज्मि स्थापयामि । एतेनोत्तरे व्याख्याताः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/03_bhuvo_vAyunA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/03_bhuvo_vAyunA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -124,9 +143,11 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 - स्वा᳓हा (*TS*-875, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/04_svar_divA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/04_svar_divA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -147,9 +168,11 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 - स्वा᳓हा (*TS*-875, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/05_janadadbhiratharvAngirobhiramum_mayi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/05_janadadbhiratharvAngirobhiramum_mayi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 जन᳓द्+++(=व्याहृतिविशेषो यस् सामस्वपि श्रूयते। नारायणानुवाके तु जनः इति विसर्जनीयान्तं पठ्यते ॥)+++-  
@@ -157,9 +180,11 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 अमुं᳓ म᳓यि का᳓मं नि᳓युनज्मि स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/05_janadadbhiratharvAngirobhiramum_mayi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/05_janadadbhiratharvAngirobhiramum_mayi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -184,25 +209,31 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 अनदद्भिरिति ॥ जनदिति चतुर्थीं व्याहृतिरथर्ववेदे पठिता । जनत् अद्भिरिति पदच्छेदः । नारायणानुवाके तु जनः इति विसर्जनीयान्तं पठ्यते ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/06_rochanAyAjirAya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/06_rochanAyAjirAya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 रोचना᳓य +अजिरा᳓य+++(←अज गतिक्षेपणयोः)+++ +अग्न᳓ये देव᳓-जातवे+++(=ज्ञात्रे)+++ स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/07_ketave_manave.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/07_ketave_manave.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 केत᳓वे+++(=ज्ञात्रे)+++ म᳓नवे ब्र᳓ह्मणे देव᳓-जातवे+++(=ज्ञात्रे)+++ स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/06_rochanAyAjirAya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/06_rochanAyAjirAya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -223,9 +254,11 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 रोचनायेति ॥ रोचनाय दीप्ताय अजिराय । अजगति क्षेपणयोः गमनस्वभावाय क्षेप्त्रे वा तमसाम्, एवम्भूताय अग्नये देवजातवे देवानां यष्टव्यानां ज्ञात्रे केतवे ज्ञात्रे मन्त्रे मनुनाम्ने वा ऋषये ब्राह्मणे ब्रह्मरूपाय ब्राह्मणानां वा योनिभवाय । आग्नेयो वै ब्राह्मणः इति ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/07_ketave_manave.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/07_ketave_manave.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -241,25 +274,31 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 - स्वा᳓हा (*TS*-875, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/08_svadhA_svAhA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/08_svadhA_svAhA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 स्वधा᳓ स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/09_agnaye_kavyavAhanAya.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/09_agnaye_kavyavAhanAya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 अग्न᳓ये कव्यवा᳓हनाय स्वधा᳓ स्वा᳓हा ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/08_svadhA_svAhA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/08_svadhA_svAhA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -277,9 +316,11 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 स्वधेति ॥ स्वधादयो गताः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/09_agnaye_kavyavAhanAya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/09_agnaye_kavyavAhanAya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -294,49 +335,63 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 - स्वा᳓हा (*TS*-875, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/10_annamiva_te.md">
+## सनिम् इत्वोत्तरां जपेत्
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/10_annamiva_te.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 अ᳓न्नम् +++(दृष्टम्)+++ इव ते दृशे᳓+++(=दर्शने)+++ भूयासम्।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/11_vastramiva_te.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/11_vastramiva_te.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
 व᳓स्त्रम् +++(दृष्टम्)+++ इव ते दृशे᳓+++(=दर्शने)+++ भूयासम्।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/12_vittamiva_te.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/12_vittamiva_te.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १२ …{Loading}…</h2></summary>
 
 वित्त᳓म् +++(दृष्टम्)+++ इव ते दृशे᳓+++(=दर्शने)+++ भूयासम्।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १३" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/13_Asheva_te.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/13_Asheva_te.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १३ …{Loading}…</h2></summary>
 
 आशे᳓व+++(=मनोरथ इव)+++ +++(दृष्टेव)+++ ते दृशे᳓+++(=दर्शने)+++ भूयासम्।  
 
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १४" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/14_shraddheva_te.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/14_shraddheva_te.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १४ …{Loading}…</h2></summary>
 
 श्रद्धे᳓व +++(दृष्टेव)+++ ते दृशे᳓+++(=दर्शने)+++ भूयासम् ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/10_annamiva_te.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/10_annamiva_te.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -357,9 +412,11 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 सनिमित्वोत्तरां जपेत् - अन्नमिवेति ॥ अन्नमिव ते दृशे दृष्ठ्योः भूयासं अन्ने दृष्टे यादृशी प्रीतिः तथा ते मयि भवतु । दातारं प्रत्यात्मनि वचनमेतत् । एवमुत्तरेष्वपि योज्यम् । आशा मनोरथः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/11_vastramiva_te.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/11_vastramiva_te.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -375,9 +432,11 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 - भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-14)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/12_vittamiva_te.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/12_vittamiva_te.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -393,9 +452,11 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 - भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-14)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/13_Asheva_te.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/13_Asheva_te.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -411,9 +472,11 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 - भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-14)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/14_shraddheva_te.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/14_shraddheva_te.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -429,9 +492,11 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 - भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *KS*-8, *MS*-14)
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १५" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/15_sa2Msravantu_disho.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/15_sa2Msravantu_disho.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १५ …{Loading}…</h2></summary>
 
 सँ᳓स्रवन्तु दि᳓शो मही᳓स् +++(देयाः)+++  
@@ -440,9 +505,11 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 अभि᳓ रक्षन्तु मा प्रियाः᳓ ।+++(र४)+++  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/15_sa2Msravantu_disho.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/15_sa2Msravantu_disho.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -477,18 +544,22 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 संस्रवन्त्विति ॥ संस्रवन्तु संगत्य स्रवन्तु दिशो महीः महत्यः सर्वासु दिक्षु तव यद्देयं तन्मामागच्छतु समा वावान्तु सूनृताः प्रिया वाचः स्वागतमित्येवमादयः । सर्वे कामाः प्रियाः मामभियन्तु अभिगच्छन्तु । अभिरक्षन्तु मा प्रियाः स एवार्थः आदरार्थं पुनर्वचनम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १६" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/16_yasho-si_yasho-hantvayi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/16_yasho-si_yasho-hantvayi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १६ …{Loading}…</h2></summary>
 
 य᳓शोऽसि।  
 य᳓शोऽह᳓न् त्व᳓यि भूयासम् असौ+++(←दातुर्नामनिर्देशः)+++ ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/16_yasho-si_yasho-hantvayi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/16_yasho-si_yasho-hantvayi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -511,9 +582,13 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 यशोसीति ॥ यशोसि यशस्व्यसि अहं च त्वयि यशो भूयासम् यशस्वी भूयासं त्वं मे देहीत्यर्थः । एवं हि याचितुर्यशो भवति । असाविति दातुर्नामनिर्देशः संबुद्ध्या हे यज्ञशर्मन् । इति ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १७" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/17_ankau_nyankAvabhito.md">
+## रथलाभे
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/17_ankau_nyankAvabhito.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १७ …{Loading}…</h2></summary>
 
 अङ्कौ᳓+++(→भूतविशेषौ)+++ न्यङ्का᳓व् अभि᳓तो र᳓थय्ँ यौ᳓  
@@ -522,9 +597,11 @@ title = "२.२१ अष्टका-सनिमन्त्रादि (उ
 ते᳓ नो ऽग्न᳓यᳶ+++(←अगिर्गत्यर्थः)+++ प᳓प्रयᳶ+++(←प्रा पूरणे)+++ पारयन्तु ।
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/07_vAjapeyAdhvaryave_rathasaMskArAH/07_ankau_nyankAv.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/07_vAjapeyAdhvaryave_rathasaMskArAH/07_ankau_nyankAv.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -565,12 +642,16 @@ may those Agnis, fulfilling, bear us across.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अङ्कौ᳓
+- नि-अङ्कौ᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - अभि᳓तः (तसिल् लिति पा॰ ६.१.१९३)
 - र᳓थम्
 - यौ᳓
 - ध्वान्त᳓म्
+- वात-अग्र᳓म् (समासस्य पा॰ ६.१.२२३)
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- सम्-च᳓रन्तौ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (शतृ पा॰ ३.१.४ / ६.१.१९७))
 - दूरे᳓-हेतिः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- इन्द्रिय᳓-वान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - पतत्री᳓ (उदात्तयणो हल्पूर्वात् पा॰ ६.१.१७४)
 - ते᳓
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
@@ -586,7 +667,6 @@ may those Agnis, fulfilling, bear us across.
 क्व? **अभितो रथं** रथस्य पार्श्वयोः **यौ** नियतगमनौ । 'नेरनिधाने' इत्युत्तरपदान्तोदात्तत्वम् । **ध्वान्तं** शब्दितं शब्दवत् । णिचि व्यत्ययेनेडभावः । वाताग्रं वातस्य पूर्वभागं अनुसञ्चरन्तौ शीघ्रतया वातमतिलङ्घ्य चरन्तौ तावङ्कौ । दूरेहेतिः, इन्द्रियावान्, पतत्रीत्येतन्नामानस्त्रयो नोस्माकमग्नयः **पप्रयः** पूरयितारः कर्मणाम् । एतावङ्कौ पारयन्तु कर्मणि समर्थौ कुर्वन्तु । यद्वा - नोस्माकं पप्रयः अस्मद्धितार्थं तौ पारयन्तु । प्रा पूरणे, छान्दसस्य लिटः 'आदृगमहन' इति किन्प्रत्ययः । ते इति वा लिङ्गव्यत्ययः ; तावित्यर्थः । पक्षसी वा विशेष्येते ; 'अङ्कसाधने ते पक्षसी पारयन्त्विति । पार तीर कर्मसमाप्तौ ॥
 
 -  टीका 2कल्पः - 'अङ्कौ न्यङ्काविति रथचक्रे अभिमृशति' इति । अङ्क इति दक्षिणचक्रस्य नाम, न्यङ्क इत्युत्तरचक्रस्य । रथमभितः रथस्य पार्श्वयोर्यावङ्कौ यौ च न्यङ्कौ विद्येते । एकैकस्मिन्पार्श्वे चक्रद्वयं रथस्य चक्रचतुष्टयोपेतत्वात् । अथवाऽङ्कशब्दश्चक्रवाची । न्यङ्कशब्दश्चक्रयुक्तपक्षवाची । यावङ्कौ तौ यौ च न्यङ्कौ तौ धवन्तं ध्वनियुक्तं वाताग्रं वायोः पूर्वभागमनुसंचरन्तौ वायोरपि शीघ्रवेगेन गच्छत इत्यर्थः । दूरे हेतिरित्यादिभिस्त्रिभिः शब्दैस्त्रयोऽग्निविशेषा उच्यन्ते । ते त्रयोऽप्यग्नयः पप्रयः गमनं पूरयन्तो नोऽस्मान्पारयन्तु गमनसमाप्तिं प्रापयन्तु ॥
-
 
 इति सप्तमे सप्तमोनुवाकः ॥
 </details>
@@ -608,18 +688,22 @@ may those Agnis, fulfilling, bear us across.
 रथे लब्धे तस्य चक्रे पक्षसी वा अभिमृशति - अङ्काविति ॥ ध्वान्तं । ध्वन शब्दे, छान्दस इडभावः । ध्वनितं वाताग्रम् । अगिर्गत्यर्थः वातवात् गन्तारं एवंभूतं रथं अभितः अनुसञ्चरन्तौ यौ अङ्कौ एवंनामानौ भूतविशेषौ तथा न्यङ्कौ यश्च दूरेहेतिः एवंनामा भूतविशेषः यश्च इन्द्रियावान् बलवान् पतत्री पतनशीलः एते भूतविशोषाः रथस्याधिष्ठातारः ते अग्नयः । अगिर्गत्यर्थः । गन्तारो रथेन सह । पप्रयः प्रा पूरणे कामानां पूरयितारः नः अस्मान् पारयन्तु पारं नयन्तु इष्टदेशं प्रापयन्तु ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १८" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/18_addhvanAmaddhvapate_svasti.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/18_addhvanAmaddhvapate_svasti.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १८ …{Loading}…</h2></summary>
 
 अ᳓ध्वनाम् अध्वपते  
 स्वस्ति᳓ मा सं᳓पारय ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/18_addhvanAmaddhvapate_svasti.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/18_addhvanAmaddhvapate_svasti.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -641,9 +725,11 @@ may those Agnis, fulfilling, bear us across.
 यजुषाऽधिरोहिति-अध्वनामिति ॥ हे रथ । अध्वना मध्वपते अध्वपत इत्येवार्थः । यथा गवां गोपतिरिति । स्वस्थि यथा तथा मा मां संपारय सम्यक्पारं नय ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १९" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/19_ayaM_vAmashvinau.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/19_ayaM_vAmashvinau.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १९ …{Loading}…</h2></summary>
 
 अयं᳓ वाम् अश्विनौ +++(~~अश्वि᳓नौ~~)+++ र᳓थो  
@@ -652,9 +738,11 @@ may those Agnis, fulfilling, bear us across.
 वि᳓ विघ्न᳓न् पृतनायतः᳓+++(~~पृ᳓तनायतः᳓~~)+++ ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/19_ayaM_vAmashvinau.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/19_ayaM_vAmashvinau.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -686,9 +774,13 @@ may those Agnis, fulfilling, bear us across.
 उत्तरयाऽभिप्रयाति - अयमिति ॥ हे अश्विना अश्विनौ अयं रथः वां युवयोः स्वभूतः ततश्च दुःखे सुखे वा अध्वनि मा रिषत् भग्नो मा भूत् । अरिष्ट एव स्वस्ति गच्छतु । विविघ्नन् । छान्दसं विशब्दस्य द्विर्वचनम् । विविधं घ्नम् कान्? पृतनायतः योद्धुकामान् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २०" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/20_ashvo-si_hayo-syatyo-si.md">
+## अश्वे लब्धे आरोहणमन्त्रः
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/20_ashvo-si_hayo-syatyo-si.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २० …{Loading}…</h2></summary>
 
 +++(अश्वस्य दक्षिणे कर्णे यजमानम् अश्वनामानि वाचयति)+++  
@@ -705,9 +797,11 @@ may those Agnis, fulfilling, bear us across.
 thou art a horse, thou art a steed, thou art a runner, thou art a male, thou art a strong horse, thou art a racer, thou art powerful, thou art a stallion, thou art heroic hearted; 'goer' is thy name;
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/20_ashvo-si_hayo-syatyo-si.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/20_ashvo-si_hayo-syatyo-si.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>Keith</summary>
 
@@ -761,7 +855,6 @@ thou art a horse, thou art a steed, thou art a runner, thou art a male, thou art
 अ᳓र्वा । असि । स᳓प्तिः । असि । वाजी᳓ । असि । वृ᳓षा । असि । नृम᳓णा इ᳓ति नृ᳓-म᳓नाः । असि । य᳓युः । ना᳓म । असि । 
 </details>
 
-
 <details><summary>भट्टभास्कर-टीका</summary>
 
 अश्वः व्यापकोसि अध्वनाम् । हयः क्रमणवानसि । हय गतिक्रान्त्योः । पचाद्यजन्तः, वृषादित्वादाद्युदात्तत्वम् । अत्यः सातत्येन गन्तुं समर्थोसि । अततेः 'कृत्यल्युटो बहुलम्' इति कर्तरि यत्,
@@ -773,9 +866,13 @@ thou art a horse, thou art a steed, thou art a runner, thou art a male, thou art
 अश्वे लब्धे आरोहणमन्त्रः - अश्वोसीति ॥ अश्नुतेऽध्वानमिति अश्वः हिनोति हयतीति वा हयः । हि गतौ, हय गतौ गमनशीलः । अत सातत्य गमने, तस्मात् अस्यः । नृत्यतेः नरः । अर्तेः अर्वा । सर्पतेः सप्तिः । वज गतौ, तस्मात् वाजी । वर्षतेः वृषा सेचनसमर्थः । नृषु शत्रृषु मनुष्येषु मनो यस्य हन्मीति च नृमणाः । यातेः ययुः अश्वमेधाश्वः । नाम प्रसिद्धौ । आदित्यानां अदितेः पुत्राणां देवानां पत्वा पतनशीळः एवम्भूतः स त्वं मां अन्विहि अनु गच्छ । मा मां व्यतिक्रमीः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २१" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/21_hastiyashasamasi_hastiyashasI.md">
+## हस्तिनि लब्धे आरोहणमन्त्रः
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/21_hastiyashasamasi_hastiyashasI.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २१ …{Loading}…</h2></summary>
 
 हस्ति-यशस᳓म् असि, हस्ति-यशसी᳓ भूयासम्।  
@@ -783,9 +880,11 @@ thou art a horse, thou art a steed, thou art a runner, thou art a male, thou art
 इ᳓न्द्रस्य त्वा व᳓ज्रेणाभि᳓ नि᳓दधाम्य् असौ+++(←नामनिर्देशः?)+++ ।  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/21_hastiyashasamasi_hastiyashasI.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/21_hastiyashasamasi_hastiyashasI.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -819,9 +918,13 @@ thou art a horse, thou art a steed, thou art a runner, thou art a male, thou art
 हस्तिनी लब्धे आरोहणमन्त्रः - हस्तियशसमसीति ॥ हस्तियशसमसि हस्तिनां त्वं यशोभूतोसि । अहं च त्वया हस्तियपशसी भूयासम् । वह प्रापय मां हे कालवह कालस्कन्धवह मा मां श्रियंप्रभिवह श्रियं प्रापय । इन्द्रस्य वज्रेण तत्सदृशेनाङ्कुशेन त्वा त्वां अभिनिदधामि बध्नामि एवम्भूतमङ्कुशं तव मस्तके स्थापयामीत्यर्थः । असौ हे ऐरावत सुवतीक ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/22_avajihvaka_nijihvakAva.md">
+## संवादः
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/22_avajihvaka_nijihvakAva.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २२ …{Loading}…</h2></summary>
 
 अ᳓वजिह्वक नि+++(→न्यक्)+++जिह्वक+  
@@ -831,9 +934,11 @@ thou art a horse, thou art a steed, thou art a runner, thou art a male, thou art
 स्वा᳓हा ।+++(र५)+++  
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/22_avajihvaka_nijihvakAva.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/22_avajihvaka_nijihvakAva.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -866,9 +971,11 @@ thou art a horse, thou art a steed, thou art a runner, thou art a male, thou art
 संवादमेष्यन् फलीकरणमुष्टिं जुहोति - अवजिह्वकेति ॥ वाचीना जिह्वः यस्य तस्यामन्त्रणम्, हे अवजिह्वक एवं न्यग्भूता जिह्वा यस्य स निजिह्वकः हे निजिह्वक त्वा त्वां अहं हविषा अनेन फलीकरणमुष्टिरूपेण अवयजे यथा त्वमवाचीनो भवसि तथा यजे । तत्सत्यं अस्तु यदहं ब्रवीमि । किं पुनस्तत्? असौ यज्ञशर्मा मत्प्रति योगी मत् मत्तः अध्वरो भूत्वा वदात् वदेत् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २३" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/23_A_te_vAcham.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_21/23_A_te_vAcham.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २३ …{Loading}…</h2></summary>
 
 आ᳓ ते वा᳓चम् आस्या᳙न्+++(=आस्ये भवां)+++ +++(आ)+++दद, आ᳓ मनस्याँ᳓, हृ᳓दयाद् अ᳓धि ।+++(५)+++  
@@ -876,9 +983,11 @@ thou art a horse, thou art a steed, thou art a runner, thou art a male, thou art
 त᳓त् सत्यं᳓ य᳓द् अहं᳓ ब्र᳓वीम्य्, अ᳓धरो म᳓त् पद्यस्वासौ+++(←नामनिर्देशः)+++ ॥ (21)
 
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/23_A_te_vAcham.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_21/23_A_te_vAcham.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -925,4 +1034,5 @@ thou art a horse, thou art a steed, thou art a runner, thou art a male, thou art
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डव्याख्याने द्वितीयप्रश्ने एकविंशः खण्डः
 </details>
 </details>
+
 </div>

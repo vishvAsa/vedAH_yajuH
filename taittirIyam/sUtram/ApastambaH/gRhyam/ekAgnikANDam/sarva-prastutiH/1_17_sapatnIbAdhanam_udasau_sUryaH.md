@@ -2,17 +2,22 @@
 title = "१.१७ सपत्नीबाधनम् (उदसौ सूर्यः)"
 +++
 
+## सपत्नीबाधनार्थम् अहर् अहर् आदित्यम् उपतिष्ठते
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/159/01_udasau_sUryo.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 उ᳓द् असउ᳓ सू᳓रियो **अगाद्**  
 उ᳓द् अय᳓म् मामको᳓ भ᳓गः  
 अहं᳓ त᳓द् विद्वला᳓+++(=विदुषी)+++ प᳓तिम्  
-**अभ्य् अ᳙साक्षि**+++(=अभि+असहे)+++ विषासहिः᳓+++(=विशषेण सहमाना)+++  
-
+**अभ्य् अ᳙साक्षि**+++(=अभि+असहे)+++ विषासहिः᳓+++(=विशषेण सहमाना)+++
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/159/01_udasau_sUryo.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/159/01_udasau_sUryo.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -337,18 +342,23 @@ Dort ist die Sonne aufgetaucht, und aufgegangen ist mein Glück; Ersiegt hab' ic
 पदार्थान्वयभाषाः -  (असौ सूर्यः-उदगात्) स सूर्य-उदेति (अयं मामकः-भगः-उत्) एष मदीयो भगः-सौभाग्यसाधको हि यद्वा सौभाग्यं मामकमुदेति (तत्) तस्मात्खलु (अहं विद्वला) अहं विन्दते-इति वित्-पतिः तद्वती छान्दसो वलच् प्रत्ययो मत्वर्थीयः, यद्वा “विद्लृ लाभे” [तुदादि०] ततः क्विप् भूते विद् लब्धो वरो यया सा विद्वला रेफस्य स्थाने लकारश्छान्दसः लब्धवरा जाता (पतिम्-अभि-असाक्षि) पतिमभिसहे पतिमभिसोढुं समर्था स्वानुकूलं साधयामि (विषासहिः) विशेषेण सहमाना सती ॥१॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/159/02_ahaM_keturahaM.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 अहं᳓ केतु᳓र् अह᳓म् मूर्धा᳓  
 अह᳓म् उग्रा᳓ विवा᳓चनी+++(की)+++  
 म᳓मे᳓द् अ᳓नु क्र᳓तुम् प᳓तिः  
 सेहाना᳓या+++(=सहमायना)+++ उपा᳓चरेत्
-
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/159/02_ahaM_keturahaM.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/159/02_ahaM_keturahaM.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -647,18 +657,23 @@ Ich bin das Licht nun, bin das Haupt, ich bin die strenge Richterin, Nach meinem
 पदार्थान्वयभाषाः -  (अहं केतुः) गृहेऽहं केतयित्री गृहज्ञानस्य सूचयित्री (अहं मूर्धा) अहं परिवारे मूर्धा, मूर्धेव मान्याऽस्मि (अहम्-उग्रा विवाचनी) अहं तेजस्विनी तथा विशिष्टमधुरभाषिणी (मम सेहानायाः-इत्-अनुक्रतुं पतिः-उपाचरेत्) मम सहनशीलायाः साफल्यमनु खल्वेव पतिः-उपाचरति ॥२॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/159/03_mama_putrAH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 म᳓म पुत्राः᳓ शत्रुह᳓णो  
 अ᳓थो मे दुहिता᳓ विरा᳓ट्  
 उता᳓ह᳓म् अस्मि संजया᳓  
-प᳓त्यौ मे +++(श्लाघा)+++श्लो᳓क उत्तमः᳓  
-
+प᳓त्यौ मे +++(श्लाघा)+++श्लो᳓क उत्तमः᳓
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/159/03_mama_putrAH.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/159/03_mama_putrAH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -978,17 +993,24 @@ Feindtilger sind die Söhne mein, und meine Tochter Königin, Ich selbst bin ein
 पदार्थान्वयभाषाः -  (मम पुत्राः शत्रुहणः) मम पुत्राः-बाह्याभ्यन्तरशत्रुनाशकाः सन्ति (अथ-उ) अथ चैव (मे दुहिता विराट्) मम कन्या विराट् विशेषेण राजमाना-यस्मिन् गृहे भविष्यति तत्र स्वप्रभावं पातयित्री ज्योतिरस्ति “विराजा ज्योतिषा सह धर्मो बिभर्ति” [तै० आ० ४।२१।१] (उत) अपि च (अहं सञ्जया-अस्मि) अहं गृहस्थं सम्यग् जेतुं योग्या स्तम्भिनी “पशूनामवरुध्यै सञ्जयं क्रियते” [ता० ३।६।७] (मे पत्यौ-उत्तमः श्लोकः) मम पतिनिमित्तं जनानामुत्तमः प्रशंसाभावः इति सद्गृहस्थवर्णनम् ॥३॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_17/04_yenendro_haviShA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 ये᳓ने᳓न्द्रो हवि᳓षा कृत्य्  
 **अ᳙भवद्** दिव्य् उ᳙त्तमः᳓ ।  
 अह᳓न् त᳓द् **अक्रि**+++(=अकृषि)+++ देवा  
-असपत्ना᳓ कि᳓लाऽभवम् ।
+असपत्ना᳓ कि᳓लाऽभवम् ।  
+
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_17/04_yenendro_haviShA.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_17/04_yenendro_haviShA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1019,8 +1041,11 @@ Feindtilger sind die Söhne mein, und meine Tochter Königin, Ich selbst bin ein
 येनेन्द्र इति ॥ इन्द्रः येन हविषा कृती कृतकृत्यः अभवत् दिवि च उत्तमः अभवत् । अहमपि तत् हविः अक्रि करोतेर्लुडिं मन्त्रे घस इत्यादिसूत्रेण च्लेर्लुकि रूपं अकृषि । हे देवाः । ततश्च असपत्ना किल अभवम्, किल प्रसिद्धौ ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_17/05_asapatnA_sapatnighnI.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 असपत्ना᳓ सपत्निघ्नी᳓  
@@ -1029,8 +1054,11 @@ Feindtilger sind die Söhne mein, und meine Tochter Königin, Ich selbst bin ein
 व᳓र्चो अ᳓स्थेयसाम्+++(=अस्थिराणाम्)+++ इव ।  
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_17/05_asapatnA_sapatnighnI.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/1_17/05_asapatnA_sapatnighnI.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1058,8 +1086,11 @@ Feindtilger sind die Söhne mein, und meine Tochter Königin, Ich selbst bin ein
 असपत्नेति ॥ असपत्नाः अप्रतिपक्षा सपत्निघ्नी छान्दसं हस्वस्त्वम्, सपत्नीनां हन्त्री जयन्ती जयशीला अभिभूवरीः भवतेः क्वनिपि वनो रुच, अभिभवनशीला अवित्सि आच्छिद्य लब्धवत्यस्मि सर्वासां सपत्नीनां राधः धनं वर्चः कान्ति च अस्थेयसामिव स्थेयांसः स्थिरतराः ततोऽन्ये अस्थेयांसः तेषां धनं यथान्ये हरन्ति तद्वत् ॥
 </details>
 </details>
+
 </div>
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_17/06_samajaiShamimA_aham.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 स᳓म् **अजैषम्** इमा᳓ अहँ᳓  
@@ -1068,8 +1099,11 @@ Feindtilger sind die Söhne mein, und meine Tochter Königin, Ich selbst bin ein
 **विरा᳓जामि** ध᳓नस्य च ॥ (17)
 
 </details>
+
 </div>
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/159/06_samajaiShamimA_ahaM.md">
+
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/159/06_samajaiShamimA_ahaM.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1290,7 +1324,6 @@ _________
 
 समिति ॥ इमाः सपत्नीः अहं समजैषं सञ्जयेयं अभिभूवरीः छान्दसः सुलोपाभावः सुमङ्गलीरियम् इतिवत् । अभिभूवर्यहं अभिभूवरी सपत्नीर्वा यथा सञ्जयेयं, तथा सति अहं अस्य वीरस्य पत्युः धनस्य च विराजामि ईश्वरा भवामि ॥
 
-
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डमन्त्रव्याख्याने सप्तदशः खण्डः
 </details>
 
@@ -1355,4 +1388,5 @@ Ich habe alle sie besiegt, die Nebenfrauen übermannt, Damit ich über diesen Ma
 पदार्थान्वयभाषाः -  (अहं सपत्नीः-अभिभूवरी) अहं शत्रुभूता अन्या देवीरभि-भवित्री खल्वस्मि (इमाः समजैषम्) इमा जेष्यामि (अस्य वीरस्य जनस्य च) अस्य वीरस्य पत्युर्जनस्य पारिवारिकजनस्य च मध्ये यथाहं (विराजानि) यथा प्रकारेणाहं विराजमाना भवेयम् ॥६॥
 </details>
 </details>
+
 </div>

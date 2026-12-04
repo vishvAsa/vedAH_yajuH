@@ -2,17 +2,23 @@
 title = "२.२२ क्रोधापनयन-भृत्यरक्षा-प्रकीर्णकाः (या त)"
 +++
 
+## क्रोधापनयनम्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/01_yA_ta.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 या᳓ त एषा᳓ रराट्या᳙+++(=ललाट्या)+++ तनू᳓र्  
 मन्यो᳓र् मृध्र᳓स्य+++(=मृदुत्वस्य)+++ ना᳓शिनी ।  
 ता᳓न् देवा᳓ ब्रह्मचारि᳓णो  
 वि᳓नयन्तु सुमेध᳓सः ।+++(५)+++  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/01_yA_ta.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/01_yA_ta.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -43,19 +49,24 @@ title = "२.२२ क्रोधापनयन-भृत्यरक्ष�
 यस्य क्रोधमपनेतुकामः तमुत्तराभ्यामभिमन्त्रयते - या त इति ॥ या ते एषा रराट्या ललाटे भवा मन्योः तनूः क्रोधस्य वेषः भ्रुकुट्यादिः क्रुध्रस्य । मृदुनामैतत्, भावप्रधानं च ॥ मृदुत्वस्य नासिनी क्रुद्धो हि मृदुत्वं जहाति । तां मन्योस्तनूं देवाः ब्रह्मचारिणः ब्रह्मणि मन्त्रे प्रतिपाद्यत्वेन चरन्तः विनयन्तु अपनयन्तु सुमेधसः सुप्रज्ञाः ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/02_yatta_etanmukhe-matam.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
 
 य᳓त् त एत᳓न् मु᳓खे᳓ ऽमतँ  
 ररा᳓टम्+++(=ललाटम्)+++ उ᳓द् इव वि᳓ध्यति ।  
 वि᳓ ते क्रो᳓धन् नयामसि  
 ग᳓र्भम् अश्वतर्या᳓ इव ।+++(५)+++  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/02_yatta_etanmukhe-matam.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/02_yatta_etanmukhe-matam.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -88,19 +99,26 @@ title = "२.२२ क्रोधापनयन-भृत्यरक्ष�
 यत्त इति ॥ यदेतत् ते तव मुखे अमतं सतामसंमतं रराट मुद्विध्यतीव, क्रुद्धस्य यद्भुवोस्स्पन्दनं ललाटे नाडीनां च स्फुरणं तदभिप्रायमेतत् । यच्छब्दश्रुतेस्तच्छब्दोऽध्याहार्यः । तं ते क्रोधं विनयामसि विनयामः गर्भमश्वतर्या इव अश्वतरीणां गर्भग्रहणं मरणहेतुः । अतो विनेतव्यस्स भवति ॥
 </details>
 </details>
+
 </div>
 
+## असम्भवेप्सुः सम्बाधः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/03_avajyAmiva_dhanvano.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 अ᳓वज्याम् इव ध᳓न्वनो  
 हृदो᳓ मन्युं᳓ **तनोमि** ते ।  
 **इ᳓न्द्रा᳓ऽपास्य**+++(=अपनय)+++ फलिग᳓म्+++(=उपस्थेन्द्रियं)+++ अन्ये᳓भ्यः  
 पु᳓रुषेभ्यो ऽन्य᳓त्र म᳓त् ।+++(५)+++  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/03_avajyAmiva_dhanvano.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/03_avajyAmiva_dhanvano.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -132,19 +150,26 @@ title = "२.२२ क्रोधापनयन-भृत्यरक्ष�
 असम्भवेप्सुः परेषां स्थूलाडारिकाजीवचूर्णानि कारयित्वोत्तरया सुप्तायास्संबाध उपवहेत् - अव ज्यामिवेति ॥ हे स्त्रि । ते तव हृदो हृदयात् मन्युं मन्युशब्देनात्र चित्तविकारत्वसाम्यात्कामो लक्ष्यते । कामं परपुरुषविषयं अवतनोमि अवततं करोमि अपनयामि ज्वामिव धन्वनः यथा धनुः कार्यायोग्यं चिकीर्षन्तोऽवततज्यं कुर्वन्ति तद्वत् । हे इन्द्र । त्वमपि अस्याः पलिगं उपस्थेन्द्रियं अन्येभ्यः पुरुषेभ्यः अपास्य अपनय- यथा ते न प्रविशन्ति तथा कुरु । कुतोऽन्येभ्य इत्यपेक्षायामुच्यते - अन्यत्र मत् । पञ्चम्यन्तात् त्रल् । मत्तोऽन्येभ्यः ॥
 </details>
 </details>
+
 </div>
 
+## सिद्धार्थे
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/04_yadahan_dhanena.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 य᳓द् अहं᳓ ध᳓नेन प्र᳓ पणँ᳓श् च᳓रामि  
 ध᳓नेन देवा ध᳓नम् इच्छ᳓मानः ।+++(५)+++  
 त᳓स्मिन्त् सो᳓मो रु᳓चम् आ᳓ दधात्व्  
 अग्नि᳓र् इ᳓न्द्रो बृ᳓हस्प᳓तिश् च स्वा᳓हा ।+++(र५)+++  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/04_yadahan_dhanena.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/04_yadahan_dhanena.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -181,19 +206,28 @@ title = "२.२२ क्रोधापनयन-भृत्यरक्ष�
 सिद्ध्यर्थे यदस्य गृहे पण्यं स्यात् तत उत्तरया जुहुयात् यदहमिति ॥ हे देवाः धनेन धनं मूल्यभूतं इच्छमानोऽहं यत् । तृतीया वा लुक् । येन धनेन प्रपणन् व्यवहरन् चरामि । तस्मिन् पण्ये सोमो रुचमादधातु अग्न्यादयश्च, यथा तत् क्षिप्रं विक्रीतं भवति ॥
 </details>
 </details>
+
 </div>
 
+## भृत्यपालनम्
+
+### भृत्यरक्षा
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/05_pari_tvA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 प᳓रि त्वा गिरे᳓र् **अमिहं**+++(←मिह सेचने)+++  
 प᳓रि भ्रा᳓तुः प᳓रि ष्व᳓सुः ।  
 प᳓रि स᳓र्वेभ्यो ज्ञाति᳓भ्यः  
 प᳓रि-षीतः+++(=बद्धः)+++ क्वे᳙ष्यसि ।  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/05_pari_tvA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/05_pari_tvA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -224,19 +258,24 @@ title = "२.२२ क्रोधापनयन-भृत्यरक्ष�
 यं कामयेत नायं अविच्छिद्येतेति जीवविषाणे स्वं मूत्रमानीय सुप्तमुत्तराभ्यां त्रिः प्रसव्यं परिषिञ्चेत् - परि त्वेति ॥ हे भृत्य । त्वा त्वां अहं पर्यमिहम् । मिह सेचने । मूत्रेण परिषिञ्चामि गिरेः पञ्चमीश्रुतेरर्वागिति । गम्यते । गिरेरर्वाक् । गिरिग्रहणं देशान्तरोपलक्षणम् । तव देशान्तरप्राप्तेरर्वागित्यर्थः । एवं परिभ्रातुः परिष्वसुः परिसर्वेभ्यो ज्ञातिभ्यः भ्रात्रादि समीपगमनादर्वागित्यर्थः । एवं मया परिषीतः । छान्दसं दीर्घत्वम् । परिषितः मूत्रेण परितो बद्धः त्वं क्व एष्यसि छान्दसं पररूपत्वम् । न त्वया क्वापि गन्तुं शक्यमित्यर्थः ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/06_shashvatparikupitena_sankrAmeNAvichChidA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 श᳓श्वत् प᳓रि-कुपितेन  
 संक्रा᳓मेणाविच्छि᳓दा ।  
 उले᳓न+++(=स्थूलेन)+++ प᳓रि-षीतो+++(=बद्धो)+++ ऽसि  
 प᳓रिषीतोऽस्य् उले᳓न । 
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/06_shashvatparikupitena_sankrAmeNAvichChidA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/06_shashvatparikupitena_sankrAmeNAvichChidA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -263,20 +302,27 @@ title = "२.२२ क्रोधापनयन-भृत्यरक्ष�
 शश्वदिति ॥ शश्वत् दीर्घकालं परिषीतोऽसीत्यनेन सम्बन्धः । परिकुपितेन तवापसरणशङ्कया परिकुपितेन मया संक्रामेण भूमौ संक्रान्तेन अविच्छिदा अविच्छिन्नेन उलेन उलाः स्थूलाः पिपीलिकाः जातावेकवचनम् । उलानां पङ्क्तिसदृशेन मूत्रेण परिषीतोसि परितो बद्धोऽसि परिषीतोऽस्युलेन । दृढार्थं पुनर्वचनम् ॥
 </details>
 </details>
+
 </div>
 
+### पलायितानयनम्
+
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/07_Avartana_vartaya.md">
+
 <details open><summary><h5>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h5></summary>
 
 आ᳓ वर्तन वर्तय नि᳓ निवर्तन वर्तय  
 इ᳓न्द्र नर्द+++(=शब्द)+++बुद+++(=शर)+++।  
 +++("आबुन्दं वृत्रहाऽऽददे इन्द्रो बुन्दम् तुविक्षन्ते सुकृतं सुमयं धनुस्-साधुर् बुन्दो हिरण्मयः" इति दर्शनात्)+++  
 भू᳓म्याश् च᳓तस्रᳶ प्रदि᳓शस्  
-ता᳓भिर् आ᳓ वर्तया पु᳓नः ।+++(५)+++
+ता᳓भिर् आ᳓ वर्तया पु᳓नः ।+++(५)+++  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="5" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/07_Avartana_vartaya.md">
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/07_Avartana_vartaya.md">
+
 <details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>Keith</summary>
 
@@ -304,12 +350,13 @@ Do thou bring near.
 - वर्तन (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वर्तय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - नि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- नि᳓-वर्तन (गतिरनन्तरः पा॰ ६.२.४९)
+- नि-वर्तन (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - वर्तय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - इ᳓न्द्र (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - नर्दबुद
 - भू᳓म्याः (पादादावनिघातः पा॰ ८.१.२८)
 - च᳓तस्रः
+- प्र-दि᳓शः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पा॰ ३.२.५९, प्रत्ययस्वरः पा॰ ३.१.३))
 - ता᳓भिः
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - वर्तय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -326,9 +373,11 @@ Do thou bring near.
 येन पथा दासकर्मकराः पलायेरन् तस्मिन्निण्वान्युप समाधायोत्तरा आहुतीर्जुहुयात् - आवर्तनेति ॥ प्रत्यागमनमावृत्तिः गम नादुपरतिर्निवृत्तिः । आवर्तयतीति आवर्तनः । निवर्तयतीति निवर्तनः आङ आख्यातेन सम्बन्धः अन्य आङध्याहर्तव्यः हे आवर्तन । आवर्तय मदीयान् भृत्यान् । हे निवर्तन । निवर्तय तानेव । हे इन्द्र । नर्दबुद नर्द इति शब्दार्थः बुद इति शरनाम आबुन्दं वृत्रहाददे इन्द्रो बुन्दम् तुविक्षन्ते सुकृतं सुमयं धनुस्साधुर्बुन्दो हिरण्मयः इति दर्शनात् शब्दितशर प्रसिद्धशर इत्यर्थः । भूम्याः सम्बन्धिन्यः चतस्रः प्रदिशः प्रधानदिशः प्राच्याद्याः ताभिः । विभक्तिव्यत्ययः । ताभ्यः पुनरावर्तय ।
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/08_Avartane_nivartana.md">
+
 <details open><summary><h5>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h5></summary>
 
 आ᳓वर्तन वर्तय नि᳓ निवर्तन **वर्तय**  
@@ -337,13 +386,15 @@ Do thou bring near.
 भू᳓म्याश् च᳓तस्रᳶ प्रदि᳓शस्  
 ता᳓भिर् **आ᳓वर्तया** पु᳓नः ।+++(५)+++  
 
-
 आव᳓र्तने निव᳓र्तन  
-आवर्तन-निवर्तना᳓य स्वा᳓हा ।
+आवर्तन-निवर्तना᳓य स्वा᳓हा ।  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="5" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/08_Avartane_nivartana.md">
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/08_Avartane_nivartana.md">
+
 <details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>मूलम्</summary>
 
@@ -385,19 +436,24 @@ Do thou bring near.
 येन पथा आवर्तते स आवर्तनः । यस्मिन्नेव निवर्तते स निवर्तनः । तत्र आवर्तनाय निवर्तनाय च देवाय स्वाहा ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/09_anupo-hvadanuhvayo_nivarto.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 अ᳓नु पो+++(=वो)+++ **ऽह्वद्** अ᳓नुह्वयो+++(=अनुह्वाता)+++  
 नि᳓वर्तो वो **न्य᳓वीवृतत्** ।  
 ऐन्द्रः᳓ परिक्रोशो᳓ वः  
 प᳓रिक्रोशतु सर्व᳓तः ।+++(र४)+++  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/09_anupo-hvadanuhvayo_nivarto.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/09_anupo-hvadanuhvayo_nivarto.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -428,9 +484,11 @@ Do thou bring near.
 अनु पोऽह्वदिति ॥ पः युष्मदादेशस्य वसो वकारस्य छान्दसः पकारः । वः युष्मान अन्वह्वत् अनुह्वयतु पृष्ठतः स्थित्वा आगच्छतेति ब्रवीतु प्रतिकूलं हि तद्गमने अनुह्वयः अनुह्वाता पुरुषः निवर्तयतीति निवर्तः सोपि पः वः न्यवीवृतत् निवर्तयतु । ऐन्द्रः इन्द्रसम्बन्धी देवकृत इत्यर्थः परिक्रोशः निषेधशब्दः गच्छतां प्रति कूलशब्दः वः युष्मान् सर्वतः परिक्रोशतु निषेधतु ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/10_yadi_mAmati.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 य᳓दि मा᳓म् अति **म᳓न्याध्वा+++(ध्वै)+++**  
@@ -438,10 +496,13 @@ Do thou bring near.
 इ᳓न्द्रः पा᳓शेन **सिक्त्वा᳓**+++(←षिञ् बन्धने)+++ वो  
 म᳓ह्यम् इ᳓द् **व᳓शम् आ᳓ नयात्**  
 स्वा᳓हा ।  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/10_yadi_mAmati.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/10_yadi_mAmati.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -474,19 +535,26 @@ Do thou bring near.
 यदीति ॥ यदि यूयं मामति मन्याध्वै अतिक्रम्य मन्यध्वं अदेवाः देवरहिताः देववत्तरं अतिशयेत देवयन्तं मां यद्यतिमन्यध्वं तदा इन्द्रः पाशेन वः युष्मान् सिक्त्वा । षिञ् बन्धने । ककार उपजनः सित्वा बद्ध्वा मह्यमित ममैव वशं आनयतु ॥
 </details>
 </details>
+
 </div>
 
+## यद्येनं वृक्षात् फलमभिनिपतेत् तदङ्गं प्रक्षाळयीत
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/11_yadi_vRxAdyadyantarixAtphalamabhyapatattadu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
 य᳓दि वृक्षा᳓द् य᳓द्य् अन्त᳓रिक्षात्  
 फ᳓लम् **अभ्य᳓पतत्** - त᳓द् उ वायु᳓र् एव᳓ ।  
 **य᳓त्रा᳓स्पृक्षत्** तनु᳓वं य᳓त्र वा᳓स  
 आ᳓पो **बाधन्तां** नि᳓रृतिं पराचैः᳓+++(=पराङ्मुखीं)+++ ।  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/11_yadi_vRxAdyadyantarixAtphalamabhyapatattadu.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/11_yadi_vRxAdyadyantarixAtphalamabhyapatattadu.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -522,19 +590,26 @@ Do thou bring near.
 यद्येनं वृक्षात् फलमभिनिपतेत् तदङ्गं प्रक्षाळयीत - यदीति ॥ यदि वृक्षात् यदि वाऽन्तरिक्षात् फलमभ्यपतत् ममोपरि, तत् वायुरेव । उकारोऽनर्थकः । वायुवशेनैव तदापन्नं न दुर्निमित्तमित्यर्थः । तच्च फलं यत्र प्रदेशे मम तनुवं शरीरं अस्पृशत् वासः वस्रं वा यत्रास्पृशत् । यच्छब्दश्रवणात् तच्छब्दोऽध्याहार्यः । ततः प्रदेशात् निर्ऋतिं तन्निमित्तां कृच्छ्रापत्तिं पराचैः पराङ्मुखीं आपः प्रक्षालनसाधनभूताः बाधन्तां अपनुदन्ताम् ॥
 </details>
 </details>
+
 </div>
 
+## वयो ऽभिविक्षिपति चेत्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/12_ye_paxiNaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १२ …{Loading}…</h2></summary>
 
 ये᳓ पक्षि᳓णः **पत᳓यन्ति**+++(=पतन्ति)+++  
 **बि᳓भ्यतो** नि᳓रृतैस् सह᳓ ।  
 ते᳓ मा शिवे᳓न शग्मे᳓न+++(=सुखेन)+++  
 **ते᳓जसोन्दन्तु**+++(=क्लेदयन्तु)+++ व᳓र्चसा ।  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/12_ye_paxiNaH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/12_ye_paxiNaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -564,19 +639,26 @@ Do thou bring near.
 वयो वाऽभिविक्षिपेत् - य इति ॥ ये विभक्तिव्यत्वयः । यत्र प्रदेशे पक्षिणः पतयन्ति पतन्ति बिभ्यतो मा ममोपरि निर्ऋतैः अमङ्गलैः सह । ते तं प्रदेशं शिवेन शान्तेन शग्मेन सुखेन तेज सोन्दन्तु क्लेदयन्तु वर्चसा च इमा आपः ॥
 </details>
 </details>
+
 </div>
 
+## अवर्षतर्के वा बिन्दुरभिनिपतेत्
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/13_divo_nu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १३ …{Loading}…</h2></summary>
 
 दिवो᳓ नु᳓ मा बृहतो᳓ अन्त᳓रिक्षाद्  
 अपाँ᳓ स्तोको᳓ **अभ्य᳓पतच्** छिवे᳓न ।  
 स᳓म् अह᳓म् इन्द्रिये᳓ण म᳓नसा ऽह᳓म् **आ᳓गां**  
 ब्र᳓ह्मणा+++(=मन्त्रेण)+++ **संपृञ्चान᳓स्** सुकृ᳓ता कृते᳓न+++(=प्रयुक्तेन)+++ ।+++(र४)+++  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/13_divo_nu.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/13_divo_nu.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -614,18 +696,25 @@ Do thou bring near.
 अवर्ष।तर्के वा बिन्दुरभिनिपतेत् - दिवो न्विति ॥ दिवो वा बृहतोऽन्तरिक्षाद्वा अयं अपां स्तोको बिन्दुः मां अभ्यपतत् ममोपरि पतितः, तत्र शिवेत अहमिन्द्रियेण मनसा च समागां संङ्गच्छेयं एतन्निबन्धनं दुर्निमित्तं इन्द्रियाणां बुद्धेर्मा भूत् । ब्रह्मणा मन्त्रेण संपृचानः आद्भिरात्मानं संसृजन् सुकृता सुष्ठु कार्ये करोतीति सुकृत् तेन ब्रह्मणा कृतेन मया प्रयुक्तेन ॥
 </details>
 </details>
+
 </div>
 
+## आगारस्थूणाविरोहणादिषु होमः
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १४" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/025/19_imaM_me.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १४ …{Loading}…</h2></summary>
 
 इमं᳓ मे वरुण **श्रुधी** +++(=श्रुणु)+++  
 ह᳓वम्+++(=आह्वानम्)+++ अद्या᳓ च **मृळय** +++(=सुखय)+++।  
 त्वा᳓म् अवस्यु᳓र् आ᳓ **चके** +++(=अवदन्)+++॥  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/025/19_imaM_me.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/025/19_imaM_me.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1054,9 +1143,11 @@ O höre heute meinen Ruf und sei mir gnädig, Varuna; Schutzsuchend sehn' ich mi
 भावार्थभाषाः -  जसा परमात्मा उपासकांद्वारे निश्चयाने, सत्य प्रेमाने केलेली स्तुती आपल्या सर्वज्ञतेने योग्य रीतीने ऐकून अनुकूल स्तुती करणाऱ्यांना सुख देतो तसे विद्वान लोकांनीही धार्मिक माणसांची योग्य प्रशंसा ऐकून त्यांना सुखी करावे. ॥ १९ ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १९" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/121/10_prajApate_na.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १९ …{Loading}…</h2></summary>
 
 प्र᳓जापते न᳓ त्व᳓द् +++(विश्वा जातानि→)+++ एता᳓न्य् अन्यो᳓  
@@ -1064,9 +1155,11 @@ O höre heute meinen Ruf und sei mir gnädig, Varuna; Schutzsuchend sehn' ich mi
 य᳓त्-कामास् ते जुहुम᳓स् त᳓न् नो **अस्तु**  
 वयँ᳓ **स्याम** प᳓तयो रयीणा᳓म्॥
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/121/10_prajApate_na.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/121/10_prajApate_na.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -1820,12 +1913,12 @@ Prajapati, kein anderer als du umspannt schützend alle diese Geschöpfe. Mit we
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. O Prajāpati, no other than thou, encompassing, gave birth to all  
 these forms; what desiring we make libation to thee, be that ours; may  
 we be lords of wealth.
 
-##### Notes
+**Notes**
 ⌊Cf. vii. 79. 4.⌋ This verse is RV. x. 121. 10, and is repeated in  
 various other collections: VS. (x. 20 et al.), TS. (i. 8. 14² et al.),  
 TB. (ii. 8. 1³ et al.), MS. (ii. 6. 12; iv. 14. 1), MB. (ii. 5. 9). ⌊Cf.  
@@ -1908,24 +2001,26 @@ Pradschāpati, kein anderer als du nur hält alle diese Wesen hier umschlungen, 
 पदार्थान्वयभाषाः -  (प्रजापते) हे प्रजायमानानां पालयितः स्वामिन् ! (त्वत्-अन्यः) त्वत्तो भिन्नः (ता-एतानि विश्वा जातानि न परि बभूव) सर्वाणि खलूत्पन्नानि तानि पूर्वाणि तथेमानि सम्प्रत्युत्पन्नानि वस्तूनि न परि भवति-नाधिकरोति (यत्कामाः-ते जुहुमः) यः कामो येषां ते तुभ्यं स्वात्मभावं समर्पयेम (तत्-नः-अस्तु) तदभीष्टमस्मभ्यं भवतु (वयं रयीणां पतयः स्याम) वयं सर्वविधधनानां स्वामिनो भवेम ॥१०॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/20_samrAjancha.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २० …{Loading}…</h2></summary>
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_08/08_samrAjancha_virAjanchAbhishrIryA.md">
-<details open><summary><h2>०८ स᳓म्रा᳓ज᳓ञ्च᳓ वि᳓रा᳓ज᳓ञ्चा᳓भि᳓श्री᳓र्या᳓ ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_08/08_samrAjancha_virAjanchAbhishrIryA.md">
 
 सम्रा᳓जञ् च विरा᳓जञ् चा-  
 ऽभिश्री᳓र् या᳓ च नो गृहे᳓ ।  
 लक्ष्मी᳓ राष्ट्र᳓स्य या᳓ मु᳓खे  
-त᳓या [[मा|मा᳓]] **सँ᳓सृजामसि**+++(→संसृजामि)+++ ।
+त᳓या मा **सँ᳓सृजामसि**+++(→संसृजामि)+++ ।
 
-</details>
 </div>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/20_samrAjancha.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/20_samrAjancha.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1943,31 +2038,42 @@ Pradschāpati, kein anderer als du nur hält alle diese Wesen hier umschlungen, 
 सम्राजं चेति । गतम् ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/21_bhUH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २१ …{Loading}…</h2></summary>
 
 +++(व्या᳓हृतीर् वि᳓हृताः ।)+++  
 भूः᳓।  
+
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/22_bhuvaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २२ …{Loading}…</h2></summary>
 
 भु᳓वः।  
+
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/23_suvaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २३ …{Loading}…</h2></summary>
 
 सु᳓वः।  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/21_bhUH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/21_bhUH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -1987,9 +2093,11 @@ Pradschāpati, kein anderer als du nur hält alle diese Wesen hier umschlungen, 
 व्याहृतयश्च गताः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/22_bhuvaH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/22_bhuvaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2001,9 +2109,11 @@ Pradschāpati, kein anderer als du nur hält alle diese Wesen hier umschlungen, 
 - भु᳓वः (*TS*-17, *RV*-25, *SB-K*-30, *VS-K*-9, *KS*-2, *MS*-28)
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/23_suvaH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_22/23_suvaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -2015,19 +2125,26 @@ Pradschāpati, kein anderer als du nur hält alle diese Wesen hier umschlungen, 
 - सु᳓वः (*TS*-67, *SB-K*-117, *VS-K*-22, *KS*-39, *MS*-203)
 </details>
 </details>
+
 </div>
 
+## अभिमृतेभ्यो दक्षिणतोऽश्मानं परिधिं दधाति
+
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - २४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_22/24_ima~n_jIvebhyaH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - २४ …{Loading}…</h2></summary>
 
 इमं᳓ +++(अश्मानं)+++ जीवे᳓भ्यः परिधिं᳓ **दधामि**  
 मै᳓षां᳓ नु᳓ **गाद्** अ᳓परो +++(बालः मृत्योर्)+++ अ᳓र्धम् एत᳓म् ।  
 शतं᳓ **जीवन्तु** शर᳓दः पुरूची᳓स्+++(=दीर्घगान्)+++  
 तिरो᳓ मृत्युं᳓ **दधतां** प᳓र्वतेन ॥ (22)
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/018/04_imaM_jIvebhyaH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/018/04_imaM_jIvebhyaH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
@@ -2448,7 +2565,6 @@ _________
 
 अभिमृतेभ्यः उत्तरया दक्षिणतोऽश्मानं परिधिं दधाति इमं जीवेभ्य इति ॥ इमं अश्मानं जीवेभ्यः जीवतामर्थाय परिधिं परिधीयते मृत्युस्तिरोधीयते येन तं परिधिं अश्मानं दधामि स्थापयामि । नः एषां जीवतां मध्ये कश्चिदपि अपरो वालः एतमर्धम् । छान्दसो धकारः एतमर्थं मृत्युलक्षणं मा गात् मा गमत् नु क्षिप्रमकाल एव । किन्तु शतं शरदः पुरूचीः बहून् दिवसान् व्याप्नुवंतीः जीवन्तु । मृत्युंतु अनेन पर्वतेन अश्मना तिरोदधतां तिरोहितं कुर्वन्तु ॥
 
-
 ॐ एकाग्निकाण्डस्समाप्तः ॥
 </details>
 
@@ -2526,12 +2642,12 @@ Diese Schranke setze ich für die Lebenden , nicht möge ein anderer unter ihnen
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 23. I set this enclosure for the living; let not another of them now go  
 to that goal; living a hundred numerous autumns, let them set an  
 obstacle to death with a mountain.
 
-##### Notes
+**Notes**
 The verse is RV. x. 18. 4, and found also in VS. (xxxv. 15), TB. (iii.  
 7. ll³), TA. (vi. 10. 2), and Āp. (ix. 12. 4; xiv. 22. 3). RV. differs  
 from our text only by reading *jīvantu* in **c**, and *antár* (for  
@@ -2589,4 +2705,5 @@ Die Schutzwehr setz' ich hier für die, die leben, dass ihrer keiner lauf nach d
 पदार्थान्वयभाषाः -  (जीवेभ्यः) जीवनवद्भ्यः (इमं परिधिं दधामि) एतं पर्यावारकं प्रबन्धं नियतं करोमि, यत् (एषाम्-अपरः-एतम्-अर्थं नु मा-गात्) अध्यात्ममार्गिणां मुमुक्षूणां कश्चनान्य एतमरमणीयमनिष्टं मृत्युपथं नैव शीघ्रं गच्छेत् (पुरुचीः शतं शरदः-जीवन्तु) बहुसुखं प्राययन्तीः “बहूनि सुखान्यञ्चतीः” [ऋ०३।५८।८ दयानन्दः] शतसंख्याकाः शरदो जीवन्तु ते (पर्वतेन-अन्तर्मृत्युं दधताम्) पर्ववता पूर्णकरणसाधनवता ब्रह्मचर्येण “पर्वतेन ज्ञानेन ब्रह्मचर्येण वा” [यजु०३५।१५ दयानन्दः] मृत्युमन्तर्हितं कुर्वन्तु-क्षयं नाशं कुर्वन्तु “अन्तो वै क्षयः” [कौ०८।१] “अन्तः-नाशः” [ऋ०७।२१।६ दयानन्दः] तिरस्कुर्वन्तु वा “तिरो मृत्युं दधताम्” [अथर्व०१२।२।२३] ॥४॥
 </details>
 </details>
+
 </div>

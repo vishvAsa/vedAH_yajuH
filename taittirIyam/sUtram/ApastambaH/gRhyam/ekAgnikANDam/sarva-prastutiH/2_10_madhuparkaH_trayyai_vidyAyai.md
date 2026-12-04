@@ -1,9 +1,11 @@
 +++
 title = "२.१० मधुपर्कः (त्रय्यै विद्यायै)"
-
 +++
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/01_trayyai_vidyAyai.md">
+## मधुपर्कमभिमन्त्रयते
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०१" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/01_trayyai_vidyAyai.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०१ …{Loading}…</h2></summary>
 
 +++(गोमधुपर्कार्हो वेदाध्यायीति-)+++ त्रय्यै᳓ विद्या᳓यै य᳓शोऽसि।  
@@ -11,10 +13,13 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 ब्र᳓ह्मणो दी᳓प्तिर् असि ।  
 तं᳓ मा प्रियं᳓ प्रजा᳓नां  
 कुर्व्, अ᳓धिपतिं पशूना᳓म् ।  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/01_trayyai_vidyAyai.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/01_trayyai_vidyAyai.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -48,23 +53,26 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 उत्तराभ्यां मधुपर्कमभिमन्त्रयते - त्रय्यै विद्याया इति ॥ त्रयो वेदास्रयी विद्या तस्यै, षष्ठ्यर्ये चतुर्थी । तस्या यशोसि यशः गोमधुपर्कार्हो वेदाध्यायीति । किञ्च - यशसो यशोसि? प्रशंसा परमेतत् । यथा आभरणस्याभरणनिति । ब्रह्मणो वेदस्य दीप्तिरसि । तं मा प्रियमित्यादि गतम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/02_AmAgannityeShA.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/02_AmAgannityeShA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०२ …{Loading}…</h2></summary>
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_09/16_AmA-gan_yashasA.md">
-<details open><summary><h2>१६ आ᳓मा᳓ऽग᳓न् य᳓श᳓सा᳓ ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_09/16_AmA-gan_yashasA.md">
 
-+++(उदक!)+++ आ᳓ मा ऽगन् य᳓शसा व᳓र्चसा  
-सँ᳓सृज प᳓यसा ते᳓जसा च ।  
++++(उदक!)+++ आ᳓ मा **ऽगन्** य᳓शसा व᳓र्चसा  
+**सँ᳓सृज** प᳓यसा ते᳓जसा च ।  
 तं᳓ मा प्रियं᳓ प्रजा᳓नां  
-कुर्व् अ᳓धिपतिं पशूना᳓म् ।  
-</details>
+**कुर्व्** अ᳓धिपतिं पशूना᳓म् ।  
+
 </div>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/02_AmAgannityeShA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/02_AmAgannityeShA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -85,16 +93,23 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 आमा गन्निति ॥ गतम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/03_amRtopastaraNamasi.md">
+## आचमनम् अशने
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/03_amRtopastaraNamasi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०३ …{Loading}…</h2></summary>
 
 अमृतोपस्त᳓रणम् +++(→गतिकारकोपपदात् कृत्)+++ असि +++(यथा हविरादाने)+++।  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/03_amRtopastaraNamasi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/03_amRtopastaraNamasi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -112,16 +127,21 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 अप आचामति - अमृतोपस्तरणमसीति ॥ अमृतस्य अमृतसदृशस्य त्वं उपस्तरणमसि यथा अवदानानामुपस्तरणम् ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/04_amRtApidhAnamasi.md">
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/04_amRtApidhAnamasi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०४ …{Loading}…</h2></summary>
 
 अमृतापिधा᳓नम् असि ।  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/04_amRtApidhAnamasi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/04_amRtApidhAnamasi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -139,9 +159,13 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 उपरिष्टादप आचामति - अमृतापिधानमसीति ॥ अमृतस्य त्वं अपिधानमसि ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/05_yanmadhuno_madhavyam.md">
+## मधुपर्कं प्राश्नाति
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/05_yanmadhuno_madhavyam.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०५ …{Loading}…</h2></summary>
 
 य᳓न् म᳓धुनो मधव्यं᳙  
@@ -149,10 +173,13 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 ते᳓नाहं᳓ म᳓धुनो मधव्ये᳙न  
 परमे᳓णान्ना᳓द्येन वीर्ये᳙ण  
 परमो᳙ऽन्नादो᳓ मधव्यो᳙ ऽसानि ।  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/05_yanmadhuno_madhavyam.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/05_yanmadhuno_madhavyam.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -186,18 +213,25 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 मधुपर्कं प्राश्नाति - यन्मधुन इति ॥ मधुनि भवं मधव्यं मधुनः संवन्धि यत् मधव्यं यथा गवां गापतिः? वसूनां वसुपति रित्यादौ गोपतिर्वसुपतिरित्यतः परमार्थतो नातिरिच्यते अथ चोभयं प्रयुज्यते तथेहापि मधुनो मधव्यमिति । अर्थस्तु मधव्यमित्येतावानेव । किंपुनस्तत्? परममन्नाद्यं इदं हि परमन्नादनं यन्मधुनः प्राशनं वीर्यं वीर्यकरम् । एवम्भूतं यत् मधव्यं तेन मधुनो मधव्येन परमेणान्नाद्येन वीर्येण । पूर्वानुसारेण योज्यम् । अहमपि परमोऽन्नादो मधव्यश्च असानि भूयासम्, मधुपर्कार्हो मधव्यः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/06_gaurasyapahatapApmA-pa_pApmAnanjahi.md">
+## गोकर्म
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०६" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/06_gaurasyapahatapApmA-pa_pApmAnanjahi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०६ …{Loading}…</h2></summary>
 
 गौ᳓र् अस्य् अ᳓पहतपाप्मा।  
 अ᳓प पाप्मा᳓नञ् जहि  
 म᳓म चामु᳓ष्य च ।  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/06_gaurasyapahatapApmA-pa_pApmAnanjahi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/06_gaurasyapahatapApmA-pa_pApmAnanjahi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -223,19 +257,26 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 गां निवेदितामभिमन्त्रयते - गौरसीति ॥ हे गौः । त्वं अपहतपाप्माऽसि ततश्च पाप्मानं अपजहि । कस्य? मम च अमुष्य च दातुः ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/07_agniH_prAshnAtu.md">
+### आलम्भनपक्षे वपाहोममन्त्रः
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०७" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/07_agniH_prAshnAtu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०७ …{Loading}…</h2></summary>
 
 अग्निः᳓ प्रा᳓श्नातु प्रथम᳓स्-  
 स᳓ हि᳓ **वे᳓द** य᳓था हविः᳓ ।  
 अ᳓रिष्टम् अस्मा᳓कं **कृण्व᳓न्**  
 ब्राह्मणो᳓ ब्राह्मणे᳓भ्यः ।+++(र५)+++  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/07_agniH_prAshnAtu.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/07_agniH_prAshnAtu.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -266,19 +307,26 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 आलम्भनपक्षे वपाहोममन्त्रः - अग्निरिति ॥ अयं अग्निः प्रथमः प्राश्नातु किमर्थम्? स हि वेद यथा हविः समीचीनसमसमीचीनं वा । स च प्राश्नन् अनष्टमस्माकं कृण्वन् प्राश्नातु अस्माकमपिशेषयित्वैष प्राश्नातु । कीदृशोऽग्निः? ब्राह्मणेभ्योपि ब्राह्मणः अति शयेन ब्राह्मण इत्यर्थः । अथवा - ब्राह्मणेभ्य इति षष्ठ्यर्थे चतुर्थी । ब्राह्मणानामस्माकमनष्टं कुर्वन्, स्वयं च ब्राह्मण इति ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/08_yajno_varddhatAm.md">
+### उत्सर्गपक्षे जपः
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०८" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/08_yajno_varddhatAm.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०८ …{Loading}…</h2></summary>
 
 यज्ञो᳓ वर्धताम्।  
 यज्ञ᳓स्य वृ᳓द्धिम् अ᳓नु **वर्ध**+++(स्व)+++।  
 अ᳓पचितिर् अस्य्, अ᳓पचितं मा कुरु।  
 अ᳓पचितो ऽहं᳓ मनुष्ये᳙षु भूयासम् ।  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/08_yajno_varddhatAm.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/08_yajno_varddhatAm.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -309,33 +357,44 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 उत्सर्गपक्षे जपः -यज्ञ इति ॥ अयं मनुष्ययज्ञोऽस्मत्पूजालक्षणो वर्धतां उत्सर्गपक्षेऽपि वैकल्यं मा भूत् । तस्य यज्ञस्य वृद्धिमनु वृद्धेः पश्चात् हे गौः त्वमपि वर्ध वर्धस्व अपचितिरसि तत्साधनत्वात् मां च अपचितिं कुरु । कोर्थः? अहं त्वामुत्सृजन् मनुष्येषु अपचितः पूजितः भूयासम् ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ०९" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/09_gaurdhenubhavyA_mAtA.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ०९ …{Loading}…</h2></summary>
 
 गौ᳓र् धेनु-भव्या᳓+++(=धेनुर्भविष्यन्ती)+++, माता᳓ रुद्रा᳓णां, दुहिता᳓ व᳓सूनाँ,  
 स्व᳓साऽऽदित्या᳓नाम्, +++(आज्यादिद्वारेण)+++ अमृ᳓तस्य ना᳓भिः ।  
+
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १०" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/10_praNuvocha~nchikituShe_janAya.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १० …{Loading}…</h2></summary>
 
 प्र᳓ णु᳓ **वोचञ्** चिकितु᳓षे+++(=जानते)+++ ज᳓नाय -  
 **मा᳓ गा᳓म्** अ᳓नागाम्+++(=अनागसं)+++ अ᳓दितिं **वधिष्ट** ।  
+
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - ११" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/11_pibatUdakaM_tRuNAnyattu.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - ११ …{Loading}…</h2></summary>
 
 पि᳓बतूदकं᳓, तृ᳓णान्य् अत्तु ।  
 ओ᳓म् **उ᳓त्सृजत** ।  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/09_gaurdhenubhavyA_mAtA.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/09_gaurdhenubhavyA_mAtA.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -361,9 +420,11 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 गौर्धेनुभव्येति ॥ गोरियं धेनुभव्या धेनुर्भविष्यन्ती, उत्सर्गपक्षे स्तुत्यर्थमिदं उत्सृष्टा हि गौरियं धेनुर्भविष्यति ततश्च महाफला । आलम्भपक्षे तु क्षणिका तृप्तिः । किञ्च - इयं रुद्रादीनां देवानां मात्रादिस्थानीया सर्वेषां यज्ञभागित्वात् तस्य चाज्यादिगव्यसाध्यत्वात् । अमृतस्य अमृतत्वप्राप्तिहेतोर्यज्ञस्य नाभिः प्रधानावयवः आज्यादिद्वारेण एष वाव यज्ञो यदाज्यम् इति श्रुतेः ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/10_praNuvocha~nchikituShe_janAya.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/10_praNuvocha~nchikituShe_janAya.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -389,9 +450,11 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 एवंनाम प्रशस्तेयं अतश्च प्रणुवोचं नुः क्षिप्रार्थे क्षिप्रं प्रकर्षेण च ब्रवीमि ।चिकितुषे कित ज्ञाने, जानते जनाय । कि ब्रवीमि? मा गां अनागां अनागसं इमां गां अदितिं अस्त्रण्डितां मा वधिष्ट ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/11_pibatUdakaM_tRuNAnyattu.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/11_pibatUdakaM_tRuNAnyattu.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -415,17 +478,24 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 एषा कामं उदकं पिबतु तृणानि च अत्तु । ओमुत्सृजत उत्सृजतेति प्रसिद्धेऽर्थे ओमित्यनुज्ञावचनं सर्वैरनुज्ञातामुत्सृजत ॥
 </details>
 </details>
+
 </div>
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/12_bhUtam.md">
+## परिवेषणाज्ञाः
+
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १२" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/12_bhUtam.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १२ …{Loading}…</h2></summary>
 
 भूत᳓म् ।  
 सुभूत᳓म् ।  
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled="" title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/12_bhUtam.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/12_bhUtam.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -444,32 +514,43 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 सिद्धेऽन्ने भूतमित्याह । भूतं सिद्धमित्यर्थः ॥
 </details>
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १३" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/13_sA_virAT.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १३ …{Loading}…</h2></summary>
 
 सा᳓ विरा᳓ट् ।  
+
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १४" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/14_tanmA_kShAyi.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १४ …{Loading}…</h2></summary>
 
 त᳓न् मा᳓ क्षायि ।  
 त᳓स्य +++(~~ते᳓~~→)+++तेऽशीय ।  
+
 </details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः - १५" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_10/15_tanma_UrjaMdhAH.md">
+
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १५ …{Loading}…</h2></summary>
 
 त᳓न् म ऊ᳓र्जं धाः ।  
 ओं᳓ कल्प᳓यत +++(परिचारकाः)+++ ॥ (10)
+
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/13_sA_virAT.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/13_sA_virAT.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -487,9 +568,11 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 तथोक्ते उत्तरान् जपति - सा विराडिती ॥ विराट्-छब्दस्य स्त्रीलिङ्गत्वात् सेत्युक्तम् । तदन्नं विराट् विविधं राजत इति कृत्वा ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/14_tanmA_kShAyi.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/14_tanmA_kShAyi.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -512,9 +595,11 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 तन्मा क्षायि क्षीणं मा भूत् । तस्य ते । द्वितीयार्थे षष्ठी । तत् त्वां अशीय अश्नीयां तत् त्वं मे मह्यं ऊर्जं बलं धाः धेहि देहि ।
 </details>
 </details>
+
 </div>
 
-<div class="js_include collapsed" newlevelforh1="3" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/15_tanma_UrjaMdhAH.md">
+<div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_10/15_tanma_UrjaMdhAH.md">
+
 <details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>मूलम्</summary>
 
@@ -539,4 +624,5 @@ title = "२.१० मधुपर्कः (त्रय्यै विद्
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डव्याख्याने द्वितीयप्रश्ने दशमः खण्डः
 </details>
 </details>
+
 </div>
