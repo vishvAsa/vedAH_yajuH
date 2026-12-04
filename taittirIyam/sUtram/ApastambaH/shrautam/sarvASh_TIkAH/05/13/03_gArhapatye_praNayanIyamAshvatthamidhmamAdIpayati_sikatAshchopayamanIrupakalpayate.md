@@ -10,3 +10,10 @@ title = "03 गार्हपत्ये प्रणयनीयमाश्�
 
 [^1]: Thus a vessel is filled with sand and on it the burning Aśvattha stick is to be kept and then taken to the place of the Āhavanīya.
 </details>
+
+<details><summary>रामाग्निचित् (धूर्तस्वामिभाष्यवृत्तिः)</summary>
+
+(भा) उद्यमनमिध्मगतस्याग्नेः उपरि गार्हपत्यस्य ॥
+
+(भा) ४ उद्धृतस्य सिकताभिर्धारणम् ॥
+</details>

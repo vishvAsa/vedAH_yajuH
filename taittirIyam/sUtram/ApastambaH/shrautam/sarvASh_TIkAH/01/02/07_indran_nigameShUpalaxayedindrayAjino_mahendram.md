@@ -9,3 +9,8 @@ title = "07 इन्द्रन् निगमेषूपलक्षये�
 
 [^1]: See I.14.9-14 where the details about the sacrificer who can offer to Mahendra are given.
 </details>
+
+<details><summary>रामाग्निचित् (धूर्तस्वामिभाष्यवृत्तिः)</summary>
+
+निगमाः- मन्त्राः । उपलक्षणं क्षेपः ॥
+</details>

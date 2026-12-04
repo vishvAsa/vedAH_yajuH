@@ -11,3 +11,12 @@ title = "09 प्रत्याक्रम्य जुह्वामुप�
 
 [^2]: The underlayer of ghee III.18.9 and the portion of ghee poured upon the portion of the bread (II. 19.6) are also to be counted as "portions”. The cut-portions are to be kept in the Juhū.
 </details>
+
+<details><summary>रामाग्निचित् (धूर्तस्वामिभाष्यवृत्तिः)</summary>
+
+[असंभेदादिपदार्थः] (भा) असंभिन्दन्-यथा द्वयोरवदानयोस्सङ्करः । मांससहिताभ्यामिति-मध्यमाङ्गुऌइभ्याम् ॥
+
+(भा) सम्भेदः—सङ्गमः तस्मिन् प्रथमाहुतिः ।
+
+[पञ्चावत्तविषयनियमः] (भा) पञ्चावत्तं सर्वत्र वषट्कारप्रदानेषु ।
+</details>

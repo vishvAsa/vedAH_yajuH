@@ -14,3 +14,10 @@ title = "17 उपसृष्टान् दुह्यमानान् ध
 
 [^3]: The sentence is incomplete; see the next Sūtra.
 </details>
+
+<details><summary>रामाग्निचित् (धूर्तस्वामिभाष्यवृत्तिः)</summary>
+
+(भा) स्पष्टम् ।
+
+(भा) स्पष्टम् ।
+</details>
