@@ -75,7 +75,7 @@ unicode_script: devanagari
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_17/04_tatsatyaM_yatte-mAvAsyAyAncha.md">
 <details open><summary><h3>०४ तत्सत्यं यत्तेऽमावास्यायाञ्च ...{Loading}...</h3></summary>
 
-+++(सर्पाधिपते!)+++ त᳓त् सत्यं᳓ य᳓त् ते ऽमावास्या᳙याञ् च पौर्णमास्या᳓ञ् च विषबलिँ᳓+++(←स्वरः शोधितः)+++ ह᳓रन्ति स᳓र्व उदर-सर्पि᳓णः  
++++(सर्पाधिपते!)+++ त᳓त् सत्यं᳓ य᳓त् ते ऽमावास्या᳙याञ् च पौर्णमास्या᳓ञ् च विषबलिँ᳓ ह᳓रन्ति स᳓र्व उदर-सर्पि᳓णः  
 त᳓त् +++(बलिं)+++ ते प्रे᳓रते+++(=प्राप्नुवन्ति)+++, त्व᳓यि सं᳓विशन्ति।  
 त्व᳓यि नस् सत᳓स्+++(=आश्रितान्)+++, त्व᳓यि सद्भ्यो᳓ +++(सर्पेभ्यो)+++, वर्षा᳓भ्यो नः प᳓रिदेहि ।  
 +++(वर्षऋतौ सर्पबाहुल्यम्।)+++

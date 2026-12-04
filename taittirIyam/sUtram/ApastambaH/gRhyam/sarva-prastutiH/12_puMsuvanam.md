@@ -253,15 +253,15 @@ title = "१२ पुंसुवनम्"
 अनाप्रीतेन शरावेणानुस्रोतसम् उदकम् आहृत्य, पत्तस् +++(=पादयोः)+++ तूर्यन्तीं +++(=ओषधिविशेषं)+++ निधाय, मूर्धञ् +शोष्यन्तीम् उत्तरेण यजुषा+++(आभिष्ट्वाहं दशभिरभिमृशामि)+++ ऽऽभिमृश्य+, एताभिर् अद्भिरुत्तराभिर्+++(यथैव सोमः पवते)+++ अवोक्षेत् ॥
 
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_11/15_AbhiShTvAhan_dashabhirabhimRshAmi.md">
-<details open><summary><h2>१५ आभिष्ट्वाहन् दशभिरभिमृशामि ...{Loading}...</h2></summary>
+<details open><summary><h4>१५ आभिष्ट्वाहन् दशभिरभिमृशामि ...{Loading}...</h4></summary>
 
 +++(अङ्गुलीभिर्)+++ आभि᳓ष् ट्वा ऽहं᳓ दश᳓भिर् अभि᳓मृशामि -  
-[[द᳓श-मा᳓स्याय|द᳓श-मास्याय]] +++(→स्वरः??)+++ सू᳓तवे ।+++(र४)+++  
+द᳓श-मास्याय सू᳓तवे ।+++(र४)+++  
 
 </details>
 </div>
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_11/16_yathaiva_somaH.md">
-<details open><summary><h2>१६ यथैव सोमः ...{Loading}...</h2></summary>
+<details open><summary><h4>१६ यथैव सोमः ...{Loading}...</h4></summary>
 
 य᳓थैव᳓ सो᳓मः **प᳓वते**+++(=कम्पते)+++  
 य᳓था समुद्र᳓ **ए᳓जति** ।    
@@ -272,7 +272,7 @@ title = "१२ पुंसुवनम्"
 </details>
 </div>
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_11/17_dasha_mAsAnChashayAno.md">
-<details open><summary><h2>१७ दश मासाञ्छशयानो ...{Loading}...</h2></summary>
+<details open><summary><h4>१७ दश मासाञ्छशयानो ...{Loading}...</h4></summary>
 
 द᳓श [[मा᳓साञ्|मासा᳓ञ्]] **छ᳓यानो**  
 धात्रा᳓ हि᳓ त᳓था **कृत᳓म्** ।  
@@ -282,7 +282,7 @@ title = "१२ पुंसुवनम्"
 </details>
 </div>
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_11/18_AyamanIryamayata_garbhamApo.md">
-<details open><summary><h2>१८ आयमनीर्यमयत गर्भमापो ...{Loading}...</h2></summary>
+<details open><summary><h4>१८ आयमनीर्यमयत गर्भमापो ...{Loading}...</h4></summary>
 
 आय᳓मनीर् **यमयत** ग᳓र्भम्  
 आ᳓पो [[देवीस्|देवी᳓स्]] स᳓रस्वतीः ।  

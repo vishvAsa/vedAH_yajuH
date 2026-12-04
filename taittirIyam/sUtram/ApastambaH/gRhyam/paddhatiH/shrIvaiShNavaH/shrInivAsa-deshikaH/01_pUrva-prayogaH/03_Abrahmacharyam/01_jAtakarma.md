@@ -326,7 +326,7 @@ title = "०१ जातकर्म"
 इदन्न मम ।
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_13/10_keshinIshshvalominIH_khajApo-jopa.md">
-केशि᳓नीश् श्वलोमि᳓नीः+++(←स्वरः??)+++ ख᳓जापो+++(=खञ्जा =पङ्ग्वयो भूत्वाप्नुवन्ति)+++  
+केशि᳓नीश् श्वलोमि᳓नीः ख᳓जापो+++(=खञ्जा =पङ्ग्वयो भूत्वाप्नुवन्ति)+++  
 ऽजो᳓पकाशिनीः+++(=अजनिभाः)+++ ।  
 **अ᳓पेत न᳓श्यताद्** इत᳓स् स्वा᳓हा ।
 </div>

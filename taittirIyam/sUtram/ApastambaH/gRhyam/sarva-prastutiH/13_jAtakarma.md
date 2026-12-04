@@ -553,7 +553,7 @@ title = "१३ जातकर्म"
 ## १५ ०६ उत्तरेण यजुषा
 
 <div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः - १५.०६" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/13_jAtakarma/15_06_uttareNa_yajuShA.md">
-<details open><summary><h4>विश्वास-प्रस्तुतिः - १५.०६ …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५.०६ …{Loading}…</summary>
 
 उत्तरेण यजुषा शिरस्य् उदकुम्भं निधाय,  
 
@@ -604,7 +604,7 @@ title = "१३ जातकर्म"
 <div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_13/10_keshinIshshvalominIH_khajApo-jopa.md">
 <details open><summary>१० केशिनीश्श्वलोमिनीः खजापोऽजोप ...{Loading}...</summary>
 
-केशि᳓नीश् [[श्व᳓लोमि᳓नीः|श्वलोमि᳓नीः]]+++(←स्वरः??)+++ ख᳓जापो+++(=खञ्जा =पङ्ग्वयो भूत्वाप्नुवन्ति)+++  
+केशि᳓नीश् श्वलोमि᳓नीः ख᳓जापो+++(=खञ्जा =पङ्ग्वयो भूत्वाप्नुवन्ति)+++  
 ऽजो᳓पकाशिनीः+++(=अजनिभाः)+++ ।  
 **अ᳓पेत न᳓श्यताद्** इत᳓स् स्वा᳓हा ।
 

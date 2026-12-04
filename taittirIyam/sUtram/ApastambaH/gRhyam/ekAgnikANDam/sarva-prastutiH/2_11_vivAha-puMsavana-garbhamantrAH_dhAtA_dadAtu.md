@@ -2824,7 +2824,7 @@ Mit reichen Gaben, die dir, Rākā, eigen sind, durch die du Güter dem Verehren
 <details open><summary><h2>विश्वास-प्रस्तुतिः - १५ …{Loading}…</h2></summary>
 
 +++(अङ्गुलीभिर्)+++ आभि᳓ष् ट्वा ऽहं᳓ दश᳓भिर् अभि᳓मृशामि -  
-द᳓श-मास्याय +++(→स्वरः??)+++ सू᳓तवे ।+++(र४)+++  
+द᳓श-मास्याय सू᳓तवे ।+++(र४)+++  
 
 </details>
 
