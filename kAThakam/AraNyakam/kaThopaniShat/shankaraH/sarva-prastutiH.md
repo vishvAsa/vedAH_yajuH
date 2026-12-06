@@ -6,6 +6,13 @@ title = "सर्व-प्रस्तुतिः"
 ## प्रथमोऽध्यायः प्रथमा वल्ली
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_I01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ॐ नमो भगवते वैवस्वताय मृत्यवे ब्रह्मविद्याचार्याय, नचिकेतसे च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Introduction: Salutation to Bhagavānfootnote{One who has knowledge of creation and dissolution, of birth and death of creatures, and of ignorance and knowledge.} Yama (Death), son of the Sun and the imparter of the knowledge of Brahman, and salutation to Naciketā.
@@ -29,10 +36,9 @@ President, Theosophical Society, Adyar, Madras, S,
 *** NOTE! The first two pages are missing in my PDF, therefore this introduction is incomplete. If you own a copy of another PDF or have access to the first two pages in any way, let me know
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 ॐ नमो भगवते वैवस्वताय मृत्यवे ब्रह्मविद्याचार्याय, नचिकेतसे च ।
-
 </details>
 
 <details><summary>आनन्दगिरिः - धर्माधर्माद्यसंसृष्टं कार्यकारणवर्जितम् ।</summary>
@@ -52,12 +58,19 @@ President, Theosophical Society, Adyar, Madras, S,
 अथशब्दो मङ्गलार्थः ।
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_I02)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ काठकोपनिषद्वल्लीनां सुखार्थप्रबोधनार्थमल्पग्रन्था वृत्तिरारभ्यते । सदेर्धातोर्विशरणगत्यवसादनार्थस्योपनिपूर्वस्य क्विप्प्रत्ययान्तस्य रूपमिदम् ‘उपनिषत्’ इति । उपनिषच्छब्देन च व्याचिख्यासितग्रन्थप्रतिपाद्यवेद्यवस्तुविषया विद्या उच्यते । केन पुनरर्थयोगेनोपनिषच्छब्देन विद्योच्यत इति, उच्यते । ये मुमुक्षवो दृष्टानुश्रविकविषयवितृष्णाः सन्तः उपनिषच्छब्दवाच्यां वक्ष्यमाणलक्षणां विद्यामुपसद्योपगम्य तन्निष्ठतया निश्चयेन शीलयन्ति तेषामविद्यादेः संसारबीजस्य विशरणाद्धिंसनाद्विनाशनादित्यनेनार्थयोगेन विद्योपनिषदित्युच्यते । तथा च वक्ष्यति ‘निचाय्य तं मृत्युमुखात्प्रमुच्यते’(क. उ. १ । ३ । १५) इति । पूर्वोक्तविशेषणान्वा मुमुक्षून्परं ब्रह्म गमयतीति च ब्रह्मगमयितृत्वेन योगाद्ब्रह्मविद्या उपनिषत् । तथा च वक्ष्यति ‘ब्रह्म प्राप्तो विरजोऽभूद्विमृत्युः’(क. उ. २ । ३ । १८) इति । लोकादिर्ब्रह्मजज्ञो योऽग्निः, तद्विषयाया विद्याया द्वितीयेन वरेण प्रार्थ्यमानायाः स्वर्गलोकफलप्राप्तिहेतुत्वेन गर्भवासजन्मजराद्युपद्रवबृन्दस्य लोकान्तरे पौनःपुन्येन प्रवृत्तस्यावसादयितृत्वेन शैथिल्यापादनेन धात्वर्थयोगादग्निविद्यापि उपनिषदित्युच्यते । तथा च वक्ष्यति ‘स्वर्गलोका अमृतत्वं भजन्ते’(क. उ. १ । १ । १३) इत्यादि । ननु चोपनिषच्छब्देनाध्येतारो ग्रन्थमप्यभिलपन्ति — उपनिषदमधीमहे उपनिषदमध्यापयाम इति च । नैष दोषः, अविद्यादिसंसारहेतुविशरणादेः सदिधात्वर्थस्य ग्रन्थमात्रेऽसम्भवाद्विद्यायां च सम्भवात् ग्रन्थस्यापि तादर्थ्येन तच्छब्दत्वोपपत्तेः ‘आयुर्वै घृतम्’(तै. सं. २ । ३ । ११) इत्यादिवत् । तस्माद्विद्यायां मुख्यया वृत्त्या उपनिषच्छब्दो वर्तते, ग्रन्थे तु भक्त्येति । एवमुपनिषन्निर्वचनेनैव विशिष्टोऽधिकारी विद्यायाम् उक्तः । विषयश्च विशिष्ट उक्तो विद्यायाः परं ब्रह्म प्रत्यगात्मभूतम् । प्रयोजनं चास्या आत्यन्तिकी संसारनिवृत्तिर्ब्रह्मप्राप्तिलक्षणा । सम्बन्धश्चैवम्भूतप्रयोजनेनोक्तः । अतो यथोक्ताधिकारिविषयप्रयोजनसम्बन्धाया विद्यायाः करतलन्यस्तामलकवत्प्रकाशकत्वेन विशिष्टाधिकारिविषयप्रयोजनसम्बन्धा एता वल्ल्यो भवन्तीति । अतस्ता यथाप्रतिभानं व्याचक्ष्महे ॥
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अथ काठकोपनिषद्वल्लीनां सुखार्थप्रबोधनार्थमल्पग्रन्था वृत्तिरारभ्यते । सदेर्धातोर्विशरणगत्यवसादनार्थस्योपनिपूर्वस्य क्विप्प्रत्ययान्तस्य रूपमिदम् ‘उपनिषत्’ इति । उपनिषच्छब्देन च व्याचिख्यासितग्रन्थप्रतिपाद्यवेद्यवस्तुविषया विद्या उच्यते । केन पुनरर्थयोगेनोपनिषच्छब्देन विद्योच्यत इति, उच्यते । ये मुमुक्षवो दृष्टानुश्रविकविषयवितृष्णाः सन्तः उपनिषच्छब्दवाच्यां वक्ष्यमाणलक्षणां विद्यामुपसद्योपगम्य तन्निष्ठतया निश्चयेन शीलयन्ति तेषामविद्यादेः संसारबीजस्य विशरणाद्धिंसनाद्विनाशनादित्यनेनार्थयोगेन विद्योपनिषदित्युच्यते । तथा च वक्ष्यति ‘निचाय्य तं मृत्युमुखात्प्रमुच्यते’(क. उ. १ । ३ । १५) इति । पूर्वोक्तविशेषणान्वा मुमुक्षून्परं ब्रह्म गमयतीति च ब्रह्मगमयितृत्वेन योगाद्ब्रह्मविद्या उपनिषत् । तथा च वक्ष्यति ‘ब्रह्म प्राप्तो विरजोऽभूद्विमृत्युः’(क. उ. २ । ३ । १८) इति । लोकादिर्ब्रह्मजज्ञो योऽग्निः, तद्विषयाया विद्याया द्वितीयेन वरेण प्रार्थ्यमानायाः स्वर्गलोकफलप्राप्तिहेतुत्वेन गर्भवासजन्मजराद्युपद्रवबृन्दस्य लोकान्तरे पौनःपुन्येन प्रवृत्तस्यावसादयितृत्वेन शैथिल्यापादनेन धात्वर्थयोगादग्निविद्यापि उपनिषदित्युच्यते । तथा च वक्ष्यति ‘स्वर्गलोका अमृतत्वं भजन्ते’(क. उ. १ । १ । १३) इत्यादि । ननु चोपनिषच्छब्देनाध्येतारो ग्रन्थमप्यभिलपन्ति — उपनिषदमधीमहे उपनिषदमध्यापयाम इति च । नैष दोषः, अविद्यादिसंसारहेतुविशरणादेः सदिधात्वर्थस्य ग्रन्थमात्रेऽसम्भवाद्विद्यायां च सम्भवात् ग्रन्थस्यापि तादर्थ्येन तच्छब्दत्वोपपत्तेः ‘आयुर्वै घृतम्’(तै. सं. २ । ३ । ११) इत्यादिवत् । तस्माद्विद्यायां मुख्यया वृत्त्या उपनिषच्छब्दो वर्तते, ग्रन्थे तु भक्त्येति । एवमुपनिषन्निर्वचनेनैव विशिष्टोऽधिकारी विद्यायाम् उक्तः । विषयश्च विशिष्ट उक्तो विद्यायाः परं ब्रह्म प्रत्यगात्मभूतम् । प्रयोजनं चास्या आत्यन्तिकी संसारनिवृत्तिर्ब्रह्मप्राप्तिलक्षणा । सम्बन्धश्चैवम्भूतप्रयोजनेनोक्तः । अतो यथोक्ताधिकारिविषयप्रयोजनसम्बन्धाया विद्यायाः करतलन्यस्तामलकवत्प्रकाशकत्वेन विशिष्टाधिकारिविषयप्रयोजनसम्बन्धा एता वल्ल्यो भवन्तीति । अतस्ता यथाप्रतिभानं व्याचक्ष्महे ॥
 </details>
 
 <details><summary>आनन्दगिरिः - काठकेति ।</summary>
@@ -141,8 +154,17 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 आत्यन्तिकी निदाननिवृत्त्या निवृत्तिर्विवक्षिता । निदानं चान्वयव्यतिरेकशास्त्रन्यायेभ्यः संसारस्याऽऽत्मैकत्वाविद्या । सा च न कर्मणा विनिवर्ततेऽतो विद्यायाः प्रयोजनेन साध्यसाधनलक्षणः सम्बन्ध इत्यर्थः । ‘वश’ कान्तावित्यस्य शत्रन्तं रूपमुशन्निति । श्रवः कीर्तिः । सर्वमेधेन सर्वस्वदक्षिणेनेजे यजनं कृतवानित्यर्थः ॥ १ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V01_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उशन्ह वै वाजश्रवसः सर्ववेदसं ददौ । तस्य ह नचिकेता नाम पुत्र आस ॥ १ ॥
+तत्राख्यायिका विद्यास्तुत्यर्था । उशन् कामयमानः । ह वै इति वृत्तार्थस्मरणार्थौ निपातौ । वाजम् अन्नम् , तद्दानादिनिमित्तं श्रवो यशो यस्य सः वाजश्रवाः, रूढितो वा ; तस्यापत्यं वाजश्रवसः । सः वाजश्रवसः किल विश्वजिता सर्वमेधेनेजे तत्फलं कामयमानः । सः तस्मिन्क्रतौ सर्ववेदसं सर्वस्वं धनं ददौ दत्तवान् । तस्य यजमानस्य ह नचिकेता नाम पुत्रः किल आस बभूव ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Uśan, being desirous of; ha and vai (equivalent to—once upon a time) are two indeclinable particles, recalling to mind what happened before. Vājaśravā is he whose śravaḥ, fame, is consequent on the giving of vāja, food. Or it is a proper name. His son, Vājaśravasa, being desirous of the fruit of the sacrifice, performed the Viśvajit sacrifice in which all is given away. In that sacrifice, he dadau, gave away; sarvavedasam, all (his) wealth. Tasya, of him, of that performer of sacrifice; āsa, there was; ha, as the story goes; naciketā nāma putraḥ, a son named Naciketā.
@@ -156,14 +178,22 @@ Shankara’s Commentary:
 Com.—Ushan, desiring for the fruits of the sacrifice. Ha and vai are two particles which have the force of recalling to mind what had passed. Vajasravasah: vaja means food, srava means fame; the compound, therefore, means one who had attained fame by the giving of food; or, the compound may be a proper name. The son of Vajasrava is Vajasravasah. Vajasravasah, it is said, performed the Visvajit sacrifice (in which all is given away) desirous of its fruits. During the sacrifice he gave away all his wealth. The performer of the sacrifice had a son named Nachiketas.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 उशन्ह वै वाजश्रवसः सर्ववेदसं ददौ । तस्य ह नचिकेता नाम पुत्र आस ॥ १ ॥
 तत्राख्यायिका विद्यास्तुत्यर्था । उशन् कामयमानः । ह वै इति वृत्तार्थस्मरणार्थौ निपातौ । वाजम् अन्नम् , तद्दानादिनिमित्तं श्रवो यशो यस्य सः वाजश्रवाः, रूढितो वा ; तस्यापत्यं वाजश्रवसः । सः वाजश्रवसः किल विश्वजिता सर्वमेधेनेजे तत्फलं कामयमानः । सः तस्मिन्क्रतौ सर्ववेदसं सर्वस्वं धनं ददौ दत्तवान् । तस्य यजमानस्य ह नचिकेता नाम पुत्रः किल आस बभूव ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V02_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तꣳ ह कुमारꣳ सन्तं दक्षिणासु नीयमानासु श्रद्धाविवेश सोऽमन्यत ॥ २ ॥
+तं ह नचिकेतसं कुमारं प्रथमवयसं सन्तम् अप्राप्तप्रजननशक्तिं बालमेव श्रद्धा आस्तिक्यबुद्धिः पितुर्हितकामप्रयुक्ता आविवेश प्रविष्टवती । कस्मिन्काले इति, आह — ऋत्विग्भ्यः सदस्येभ्यश्च दक्षिणासु नीयमानासु विभागेनोपनीयमानासु दक्षिणार्थासु गोषु, सः आविष्टश्रद्धो नचिकेताः अमन्यत ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Tam, into him, into Naciketā; kumāraṁ santam, while still in the prime of life, still not adolescent, still a mere boy; śraddhā, faith (in the verity of the scriptures), induced by a desire to do good to his father; āviveśa, entered. At what time? This is being stated: dakṣiṇāsu nīyamānāsu, when gifts were being carried, when cows meant for presents were being led separately, to the priests and the assembled Brāhmaṇas; saḥ, he, that Naciketā who had an influx of faith; amanyata, thought.
@@ -179,11 +209,10 @@ Shankara’s Commentary:
 Com.—Him, i.e., Nachiketas, though in the prime of life, i.e., young and not possessed of the power of procreating zeal, i.e., faith in the existence of a future state, entered, induced by the desire of good to his father. At what time is explained; when cows were brought to be distributed among the Ritviks and the sadasyas for their rewards; possessed of zeal, Nachiketas thus thought.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 तꣳ ह कुमारꣳ सन्तं दक्षिणासु नीयमानासु श्रद्धाविवेश सोऽमन्यत ॥ २ ॥
 तं ह नचिकेतसं कुमारं प्रथमवयसं सन्तम् अप्राप्तप्रजननशक्तिं बालमेव श्रद्धा आस्तिक्यबुद्धिः पितुर्हितकामप्रयुक्ता आविवेश प्रविष्टवती । कस्मिन्काले इति, आह — ऋत्विग्भ्यः सदस्येभ्यश्च दक्षिणासु नीयमानासु विभागेनोपनीयमानासु दक्षिणार्थासु गोषु, सः आविष्टश्रद्धो नचिकेताः अमन्यत ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - सदसि यज्ञसभायां येऽन्ये मिलिता ब्राह्मणास्तेभ्यश्च ॥</summary>
@@ -191,8 +220,18 @@ Com.—Him, i.e., Nachiketas, though in the prime of life, i.e., young and not p
 सदसि यज्ञसभायां येऽन्ये मिलिता ब्राह्मणास्तेभ्यश्च ॥ २ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V03_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पीतोदका जग्धतृणादुग्धदोहा निरिन्द्रियाः ।
+अनन्दा नाम ते लोकास्तान्स गच्छति ता ददत् ॥ ३ ॥
+कथमिति, उच्यते — पीतोदका इत्यादिना दक्षिणार्था गावो विशेष्यन्ते । पीतमुदकं याभिस्ताः पीतोदकाः । जग्धं भक्षितं तृणं याभिस्ता जग्धतृणाः । दुग्धो दोहः क्षीराख्यो यासां ताः दुग्धदोहाः । निरिन्द्रियाः प्रजननासमर्थाः जीर्णाः, निष्फला गाव इत्यर्थः । यास्ताः एवंभूताः गाः ऋत्विग्भ्यो दक्षिणाबुद्ध्या ददत् प्रयच्छन् अनन्दाः अनानन्दाः असुखा नामेत्येतत् । ये ते लोकाः, तान् सः यजमानः गच्छति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 The cows meant for presents to the Brāhmaṇas are being described: Those by which udakam, water, has been pītam, drunk, are pītodakāḥ;footnote{Water has been drunk earlier only; but later on, even the power to drink water is absent."—A.G. Similarly there is no power to eat grass or give milk.—Ed. 7} those by which tṛṇam, grass, has been jagdham, eaten, are jagdha-tṛṇāḥ; those whose dugdhaḥ, milk, has been dohaḥ, milked, are dugdha-dohāḥ; nirindriyāḥ, those that are devoid of the power of their organs, incapable of bearing calves; that is to say, the cows that are decrepit and barren. Dadat, giving; tāḥ those, the cows that are of this kind; to the priests as rewards for their service; gacchati, (he, the performer of sacrifice) goes; tān, to those (worlds); anandāḥ nāma te lokāḥ, which worlds are known as devoid of happiness, joyless.
@@ -206,15 +245,23 @@ Shankara’s Commentary:
 Com.—How he thought is explained; the epithet Pitodakah and those which follow describe the cows to be given as rewards. Pítodakah, by which all water has been drunk; jagdhatrinah, by which all grass has been eaten. Dugdhadohah, from which all milk has been milched. Nirindriah (?), not capable of breeding. The meaning is—cows old and useless; giving such cows to the Ritviks for their rewards, the person performing the sacrifice attains those worlds which are joyless, i.e., devoid of happiness.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 पीतोदका जग्धतृणादुग्धदोहा निरिन्द्रियाः ।
 अनन्दा नाम ते लोकास्तान्स गच्छति ता ददत् ॥ ३ ॥
 कथमिति, उच्यते — पीतोदका इत्यादिना दक्षिणार्था गावो विशेष्यन्ते । पीतमुदकं याभिस्ताः पीतोदकाः । जग्धं भक्षितं तृणं याभिस्ता जग्धतृणाः । दुग्धो दोहः क्षीराख्यो यासां ताः दुग्धदोहाः । निरिन्द्रियाः प्रजननासमर्थाः जीर्णाः, निष्फला गाव इत्यर्थः । यास्ताः एवंभूताः गाः ऋत्विग्भ्यो दक्षिणाबुद्ध्या ददत् प्रयच्छन् अनन्दाः अनानन्दाः असुखा नामेत्येतत् । ये ते लोकाः, तान् सः यजमानः गच्छति ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V04_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स होवाच पितरं तत कस्मै मां दास्यसीति द्वितीयं तृतीयं तं होवाच मृत्यवे त्वा ददामीति ॥ ४ ॥
+तदेवं क्रत्वसम्पत्तिनिमित्तं पितुरनिष्टं फलं पुत्रेण सता निवारणीयं मया आत्मप्रदानेनापि क्रतुसम्पत्तिं कृत्वेत्येवं मन्यमानः पितरमुपगम्य स होवाच पितरम् — हे तत तात कस्मै ऋत्विग्विशेषाय दक्षिणार्थं मां दास्यसीति प्रयच्छसीत्येतत् । स एवमुक्तेन पित्रा उपेक्ष्यमाणोऽपि द्वितीयं तृतीयमपि उवाच — कस्मै मां दास्यसि कस्मै मां दास्यसीति । नायं कुमारस्वभाव इति क्रुद्धः सन् पिता तं ह पुत्रं किल उवाच मृत्यवे वैवस्वताय त्वा त्वां ददामीति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 "The evil result thus accruing to my father as a consequence of the imperfection of the sacrifice should be warded off by me, who am a good son, by perfecting the sacrifice even through an offering of myself", thinking thus, saḥ, he—approached his father; and uvāca ha, said; pitaram, to the father—"Tata, (is the same as tāta), O father; kasmai, to whom, to which of the priests; māṁ dāsyasi, will you offer me, that is to say, offer me as a present?" iti. Though ignored by his father who was addressed thus, dvitīyam tṛtīyam uvāca, he spoke even a second time and a third time, thus: "To whom will you offer me?" "To whom will you offer me?" Incensed at the thought, "This one is not behaving like a boy", the father uvāca ha, said, tam, to him, to his son—"Mṛtyave, to Death, to the son of the Sun; dadāmi, I give away; tvā, you, being the same as tvām", iti, (this much).
@@ -228,11 +275,10 @@ Shankara’s Commentary:
 Com.—Thinking that, as being the duty of a good son, he should ward off the undesirable consequences, which might befall his father on account of the imperfection in the sacrifice, by even giving himself away and thus perfect the sacrifice, he approached his father and said to him, ‘father, to whom, i.e., to which of the Ritviks will you give me as Dakshina, i.e., reward? though unheeded by his father thus addressed, he repeated the question a second time and a third time ‘to whom will you give me,’ ‘to whom will you give me?’ The father incensed at the thought that that was not like a boy said to the son ‘to Death do I give thee.’
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 स होवाच पितरं तत कस्मै मां दास्यसीति द्वितीयं तृतीयं तं होवाच मृत्यवे त्वा ददामीति ॥ ४ ॥
 तदेवं क्रत्वसम्पत्तिनिमित्तं पितुरनिष्टं फलं पुत्रेण सता निवारणीयं मया आत्मप्रदानेनापि क्रतुसम्पत्तिं कृत्वेत्येवं मन्यमानः पितरमुपगम्य स होवाच पितरम् — हे तत तात कस्मै ऋत्विग्विशेषाय दक्षिणार्थं मां दास्यसीति प्रयच्छसीत्येतत् । स एवमुक्तेन पित्रा उपेक्ष्यमाणोऽपि द्वितीयं तृतीयमपि उवाच — कस्मै मां दास्यसि कस्मै मां दास्यसीति । नायं कुमारस्वभाव इति क्रुद्धः सन् पिता तं ह पुत्रं किल उवाच मृत्यवे वैवस्वताय त्वा त्वां ददामीति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - पीतमुदकं प्रागेव नोत्तरकालं पानशक्तिरप्यस्तीत्यर्थः ॥</summary>
@@ -240,8 +286,18 @@ Com.—Thinking that, as being the duty of a good son, he should ward off the un
 पीतमुदकं प्रागेव नोत्तरकालं पानशक्तिरप्यस्तीत्यर्थः ॥ ३ - ४ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V05_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बहूनामेमि प्रथमो बहूनामेमि मध्यमः ।
+किं स्विद्यमस्य कर्तव्यं यन्मयाद्य करिष्यति ॥ ५ ॥
+स एवमुक्तः पुत्रः एकान्ते परिदेवयाञ्चकार । कथमिति, उच्यते — बहूनां शिष्याणां पुत्राणां वा एमि गच्छामि प्रथमः सन् मुख्यया शिष्यादिवृत्त्येत्यर्थः । मध्यमानां च बहूनां मध्यमः मध्यमयैव वृत्त्या एमि । नाधमया कदाचिदपि । तमेवं विशिष्टगुणमपि पुत्रं माम् ‘मृत्यवे त्वा ददामि’ इत्युक्तवान् पिता । सः किंस्वित् यमस्य कर्तव्यं प्रयोजनं मया प्रदत्तेन करिष्यति यत्कर्तव्यम् अद्य ? नूनं प्रयोजनमनपेक्ष्यैव क्रोधवशादुक्तवान् पिता । तथापि तत्पितुर्वचो मृषा मा भूदिति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 That son, having been spoken to thus, sorrowfully cogitated in a solitary place. How? That is being said:
@@ -259,12 +315,11 @@ Shankara’s Commentary:
 Com.—Thus addressed, the son alone in himself, anxiously reflected; how will be explained; among many, i.e., of disciples or sons, I go the first, i.e., in the matter of doing service as a disciple; of many a middling disciple, I behave like a middling disciple and never as the worst; still, my father has said that he will give me unto Death, though his son is of such good qualities. What is there to be done for Death which can now be done by me thus given? It is plain that my father has spoken under the influence of anger without any end in view; still my father’s words should not be falsified. Thus thinking, and after anxious reflection, he told his father who was full of grief ‘what have I said.’
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 बहूनामेमि प्रथमो बहूनामेमि मध्यमः ।
 किं स्विद्यमस्य कर्तव्यं यन्मयाद्य करिष्यति ॥ ५ ॥
 स एवमुक्तः पुत्रः एकान्ते परिदेवयाञ्चकार । कथमिति, उच्यते — बहूनां शिष्याणां पुत्राणां वा एमि गच्छामि प्रथमः सन् मुख्यया शिष्यादिवृत्त्येत्यर्थः । मध्यमानां च बहूनां मध्यमः मध्यमयैव वृत्त्या एमि । नाधमया कदाचिदपि । तमेवं विशिष्टगुणमपि पुत्रं माम् ‘मृत्यवे त्वा ददामि’ इत्युक्तवान् पिता । सः किंस्वित् यमस्य कर्तव्यं प्रयोजनं मया प्रदत्तेन करिष्यति यत्कर्तव्यम् अद्य ? नूनं प्रयोजनमनपेक्ष्यैव क्रोधवशादुक्तवान् पिता । तथापि तत्पितुर्वचो मृषा मा भूदिति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - नूनमिति ॥ ५ - ६ ॥</summary>
@@ -274,8 +329,18 @@ Com.—Thus addressed, the son alone in himself, anxiously reflected; how will b
 नूनमिति ॥ ५ - ६ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V06_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनुपश्य यथा पूर्वे प्रतिपश्य तथा परे ।
+सस्यमिव मर्त्यः पच्यते सस्यमिवाजायते पुनः ॥ ६ ॥
+एवं मत्वा परिदेवनापूर्वकमाह पितरं शोकाविष्टं किं मयोक्तमिति — अनुपश्य आलोचय विभावयानुक्रमेण यथा येन प्रकारेण वृत्ताः पूर्वे अतिक्रान्ताः पितृपितामहादयस्तव । तान्दृष्ट्वा च तेषां वृत्तमास्थातुमर्हसि । वर्तमानाश्च अपरे साधवो यथा वर्तन्ते तांश्च तथा प्रतिपश्य आलोचय । न च तेषां मृषाकरणं वृत्तं वर्तमानं वा अस्ति । तद्विपरीतमसतां च वृत्तं मृषाकरणम् । न च मृषाभूतं कृत्वा कश्चिदजरामरो भवति ; यतः सस्यमिव मर्त्यः मनुष्यः पच्यते जीर्णो म्रियते, मृत्वा च सस्यमिव आजायते आविर्भवति पुनः ; एवमनित्ये जीवलोके किं मृषाकरणेन ? पालयात्मनः सत्यम् । प्रेषय मां यमायेत्यभिप्रायः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Anupaśya: anu, successively, paśya, consider, have a look at; yathā, how; your, pūrve, forebears, dead father, grandfather, etc. behaved. And seeing them, it behoves you to tread in their footsteps. Tathā, similarly too; as apare, others—other holy men, behave; them also; you pratipaśya, consider. Not that in them there ever was, or is, any falsification. Opposed to that is the behaviour of bad people, which consists of paltering with truth. Besides, not by prevarication can anyone become free from death and decrepitude. For martyaḥ, man; sasyam iva, like corn, pacyate, decays and dies; and after dying, punaḥ, again; sasyam iva ājāyate, reappears (is born) like corn. Thus what does one gain in this impermanent human world by breaking one's own words? Protect your own truth and send me to Death. This is the idea.
@@ -289,15 +354,24 @@ Shankara’s Commentary:
 Com.—Remember and reflect how your deceased ancestor's father, grandfather and the rest conducted themselves; seeing them, it behoves you to travel in their path; see also how others, good men, now behave. There never was or is any falsehood in them; falsifying one’s word is the manner of bad men and none who has broken his word can ever become undecaying and immortal. What is there gained by breaking one’s word, seeing that man decays and dies like corn and is again born like corn in this, transitory world of the Jivas? The meaning is ‘protect your truth and send me to Death.’
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अनुपश्य यथा पूर्वे प्रतिपश्य तथा परे ।
 सस्यमिव मर्त्यः पच्यते सस्यमिवाजायते पुनः ॥ ६ ॥
 एवं मत्वा परिदेवनापूर्वकमाह पितरं शोकाविष्टं किं मयोक्तमिति — अनुपश्य आलोचय विभावयानुक्रमेण यथा येन प्रकारेण वृत्ताः पूर्वे अतिक्रान्ताः पितृपितामहादयस्तव । तान्दृष्ट्वा च तेषां वृत्तमास्थातुमर्हसि । वर्तमानाश्च अपरे साधवो यथा वर्तन्ते तांश्च तथा प्रतिपश्य आलोचय । न च तेषां मृषाकरणं वृत्तं वर्तमानं वा अस्ति । तद्विपरीतमसतां च वृत्तं मृषाकरणम् । न च मृषाभूतं कृत्वा कश्चिदजरामरो भवति ; यतः सस्यमिव मर्त्यः मनुष्यः पच्यते जीर्णो म्रियते, मृत्वा च सस्यमिव आजायते आविर्भवति पुनः ; एवमनित्ये जीवलोके किं मृषाकरणेन ? पालयात्मनः सत्यम् । प्रेषय मां यमायेत्यभिप्रायः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V07_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वैश्वानरः प्रविशति अतिथिर्ब्राह्मणो गृहान् ।
+तस्यैतां शान्तिं कुर्वन्ति हर वैवस्वतोदकम् ॥ ७ ॥
+स एवमुक्तः पिता आत्मनः सत्यतायै प्रेषयामास । स च यमभवनं गत्वा तिस्रो रात्रीरुवास यमे प्रोषिते । प्रोष्यागतं यमम् अमात्या भार्या वा ऊचुर्बोधयन्तः — वैश्वानरः अग्निरेव साक्षात् प्रविशति अतिथिः सन् ब्राह्मणः गृहान् दहन्निव । तस्य दाहं शमयन्त इवाग्नेः एतां पाद्यासनादिदानलक्षणां शान्तिं कुर्वन्ति सन्तोऽतिथेर्यतः, अतः हर आहर हे वैवस्वत, उदकं नचिकेतसे पाद्यार्थम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Having been addressed thus, the father sent (him) for the sake of his own veracity. And he, having gone to Death's abode, lived for three nights (i.e. days), Death being out. When Death returned from his sojourn, his councillors or wives said to him by way of advice:
@@ -312,12 +386,11 @@ Brāhmaṇaḥ, a Brāhmaṇa; as atithiḥ, guest; praviśati enters, like vai�
 Com.—Thus addressed, the father sent him to Death to keep his word and he having gone to the mansion of Death fasted for three nights, Death being away; when Death had gone and returned, his ministers or wife said to inform him, ‘a Brahman guest, verily like fire itself, enters houses burning them; and good men to allay his burning heat as that of fire, propitiate him by giving water to clean his feet, seat to sit upon, etc. Therefore, Oh Vaivasvata! fetch water to be given to Nachiketas; also because evil consequences are declared in default.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 वैश्वानरः प्रविशति अतिथिर्ब्राह्मणो गृहान् ।
 तस्यैतां शान्तिं कुर्वन्ति हर वैवस्वतोदकम् ॥ ७ ॥
 स एवमुक्तः पिता आत्मनः सत्यतायै प्रेषयामास । स च यमभवनं गत्वा तिस्रो रात्रीरुवास यमे प्रोषिते । प्रोष्यागतं यमम् अमात्या भार्या वा ऊचुर्बोधयन्तः — वैश्वानरः अग्निरेव साक्षात् प्रविशति अतिथिः सन् ब्राह्मणः गृहान् दहन्निव । तस्य दाहं शमयन्त इवाग्नेः एतां पाद्यासनादिदानलक्षणां शान्तिं कुर्वन्ति सन्तोऽतिथेर्यतः, अतः हर आहर हे वैवस्वत, उदकं नचिकेतसे पाद्यार्थम् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - स एवमुक्तः पितेति ॥ ७ - ८ ॥</summary>
@@ -327,8 +400,18 @@ Com.—Thus addressed, the father sent him to Death to keep his word and he havi
 स एवमुक्तः पितेति ॥ ७ - ८ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V08_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आशाप्रतीक्षे सङ्गतं सूनृतां च इष्टापूर्ते पुत्रपशूंश्च सर्वान् ।
+एतद्वृङ्क्ते पुरुषस्याल्पमेधसो यस्यानश्नन्वसति ब्राह्मणो गृहे ॥ ८ ॥
+यतश्चाकरणे प्रत्यवायः श्रूयते — आशाप्रतीक्षे, अनिर्ज्ञातप्राप्येष्टार्थप्रार्थना आशा, निर्ज्ञातप्राप्यार्थप्रतीक्षणं प्रतीक्षा, ते आशाप्रतीक्षे ; सङ्गतं सत्संयोगजं फलम् , सूनृतां च सूनृता हि प्रिया वाक् तन्निमित्तं च, इष्टापूर्ते इष्टं यागजं फलं पूर्तम् आरामादिक्रियाजं फलम् , पुत्रपशूंश्च पुत्रांश्च पशूंश्च सर्वान् , एतत् सर्वं यथोक्तं वृङ्क्ते वर्जयति विनाशयतीत्येतत् । पुरुषस्य अल्पमेधसः अल्पप्रज्ञस्य, यस्य अनश्नन् अभुञ्जानः ब्राह्मणः गृहे वसति । तस्मादनुपेक्षणीयः सर्वावस्थास्वप्यतिथिरित्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Āśāpratīkṣe: āśā is the hope for a desirable thing which is attainable though unknown; pratīkṣā is expectation for something that is attainable and known; these two, hope and expectation, are āśāpratīkṣe; saṁgatam is the fruit derived from the association with the holy people.footnote{We read this portion of the commentary as "saṁgatam, satsaṁyogajam". But some read it as "saṁgatam, tatsaṁyogajam", which means "the fruit resulting from association with that, viz the objects of hope and expectation".} Sūnṛtām ca: sūnṛtā is sweet discourse—the fruit of that also. Iṣṭā-pūrte: iṣṭa is the fruit of sacrifice and pūrta is that of (charitable) work. Putra-paśūn ca, sons and cattle. Sarvān etat should be sarvam etat, all this, as described; (he) vṛṅkte, excludes (from) i.e. destroys; puruṣasya alpamedhasaḥ from (i.e. of) a man of little intelligence; yasya, in whose; gṛhe, house; brāhmaṇaḥ, a Brāhmaṇa; anaśnan, fasting; vasati, abides. Therefore a guest should not be neglected under any condition. This is the idea.
@@ -342,15 +425,24 @@ Shankara’s Commentary:
 Com.—Hope, i.e., wish for something not definitely known but attainable. Expectation, looking out for something definitely known and attainable. Company with good men, i.e., the fruit resulting from association with good men. Sweet discourse, i.e., the fruit of true and pleasant speech. Ishtam, i.e., the fruit of a sacrifice. Púrtam, i.e., the fruit resulting from charities such as the laying out of a garden, etc. Putrapasun, i.e., children and cattle. All this is destroyed of the men with little intelligence in whose house, a Brahman, fasting stays. The meaning is that a guest is, therefore, under no circumstances to be neglected.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 आशाप्रतीक्षे सङ्गतं सूनृतां च इष्टापूर्ते पुत्रपशूंश्च सर्वान् ।
 एतद्वृङ्क्ते पुरुषस्याल्पमेधसो यस्यानश्नन्वसति ब्राह्मणो गृहे ॥ ८ ॥
 यतश्चाकरणे प्रत्यवायः श्रूयते — आशाप्रतीक्षे, अनिर्ज्ञातप्राप्येष्टार्थप्रार्थना आशा, निर्ज्ञातप्राप्यार्थप्रतीक्षणं प्रतीक्षा, ते आशाप्रतीक्षे ; सङ्गतं सत्संयोगजं फलम् , सूनृतां च सूनृता हि प्रिया वाक् तन्निमित्तं च, इष्टापूर्ते इष्टं यागजं फलं पूर्तम् आरामादिक्रियाजं फलम् , पुत्रपशूंश्च पुत्रांश्च पशूंश्च सर्वान् , एतत् सर्वं यथोक्तं वृङ्क्ते वर्जयति विनाशयतीत्येतत् । पुरुषस्य अल्पमेधसः अल्पप्रज्ञस्य, यस्य अनश्नन् अभुञ्जानः ब्राह्मणः गृहे वसति । तस्मादनुपेक्षणीयः सर्वावस्थास्वप्यतिथिरित्यर्थः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V09_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तिस्रो रात्रीर्यदवात्सीर्गृहे मे अनश्नन्ब्रह्मन्नतिथिर्नमस्यः ।
+नमस्तेऽस्तु ब्रह्मन्स्वस्ति मेऽस्तु तस्मात्प्रति त्रीन्वरान्वृणीष्व ॥ ९ ॥
+एवमुक्तो मृत्युरुवाच नचिकेतसमुपगम्य पूजापुरःसरम् — तिस्रः रात्रीः यत् यस्मात् अवात्सीः उषितवानसि गृहे मे मम अनश्नन् हे ब्रह्मन् अतिथिः सन् नमस्यः नमस्कारार्हश्च, तस्मात् नमः ते तुभ्यम् अस्तु भवतु । हे ब्रह्मन् स्वस्ति भद्रं मे अस्तु । तस्मात् भवतोऽनशनेन मद्गृहवासनिमित्ताद्दोषात् । तत्प्राप्त्युपशमेन यद्यपि भवदनुग्रहेण सर्वं मम स्वस्ति स्यात् , तथापि त्वदधिकसम्प्रसादनार्थमनशनेनोषितामेकैकां रात्रिं प्रति त्रीन् वरान् वृणीष्व अभिप्रेतार्थविषयान्प्रार्थयस्व मत्तः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Having been warned thus, Death approached Naciketā with adoration and said:
@@ -365,15 +457,24 @@ Brahman, O Brāhmaṇa; yat, since; avātsīḥ, you have lived; gṛhe me, in m
 Com.—Thus addressed, Death having approached Nachiketas worshipfully, said ‘as you have been living in my house fasting for three nights, a Brahman guest worthy of reverence, therefore be my prostration to you. Oh Brahman, therefore be good unto me and let me be freed from the sin of your having lived here fasting; although all good may befall me by your mere grace, still in order that I may propitiate you better, ask of me any three objects you wish for, one for every night you fasted.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 तिस्रो रात्रीर्यदवात्सीर्गृहे मे अनश्नन्ब्रह्मन्नतिथिर्नमस्यः ।
 नमस्तेऽस्तु ब्रह्मन्स्वस्ति मेऽस्तु तस्मात्प्रति त्रीन्वरान्वृणीष्व ॥ ९ ॥
 एवमुक्तो मृत्युरुवाच नचिकेतसमुपगम्य पूजापुरःसरम् — तिस्रः रात्रीः यत् यस्मात् अवात्सीः उषितवानसि गृहे मे मम अनश्नन् हे ब्रह्मन् अतिथिः सन् नमस्यः नमस्कारार्हश्च, तस्मात् नमः ते तुभ्यम् अस्तु भवतु । हे ब्रह्मन् स्वस्ति भद्रं मे अस्तु । तस्मात् भवतोऽनशनेन मद्गृहवासनिमित्ताद्दोषात् । तत्प्राप्त्युपशमेन यद्यपि भवदनुग्रहेण सर्वं मम स्वस्ति स्यात् , तथापि त्वदधिकसम्प्रसादनार्थमनशनेनोषितामेकैकां रात्रिं प्रति त्रीन् वरान् वृणीष्व अभिप्रेतार्थविषयान्प्रार्थयस्व मत्तः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V10_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शान्तसङ्कल्पः सुमना यथा स्याद्वीतमन्युर्गौतमो माभिमृत्यो ।
+त्वत्प्रसृष्टं माभिवदेत्प्रतीत एतत्त्रयाणां प्रथमं वरं वृणे ॥ १० ॥
+नचिकेतास्त्वाह — यदि दित्सुर्वरान् , शान्तसङ्कल्पः उपशान्तः सङ्कल्पो यस्य मां प्रति ‘यमं प्राप्य किं नु करिष्यति मम पुत्रः’ इति, सः शान्तसङ्कल्पः सुमनाः प्रसन्नचित्तश्च यथा स्यात् वीतमन्युः विगतरोषश्च गौतमः मम पिता मा अभि मां प्रति हे मृत्यो ; किञ्च, त्वत्प्रसृष्टं त्वया विनिर्मुक्तं प्रेषितं गृहं प्रति मा माम् अभिवदेत् प्रतीतः लब्धस्मृतिः, ‘स एवायं पुत्रो ममागतः’ इत्येवं प्रत्यभिजानन्नित्यर्थः । एतत्प्रयोजनं त्रयाणां वराणां प्रथमम् आद्यं वरं वृणे प्रार्थये यत्पितुः परितोषणम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 As for Naciketā he said:
@@ -388,12 +489,11 @@ If you want to grant boons, then, *mṛtyo*, O Death; (I pray so) *yathā*, as; 
 Com.—But Nachiketas replies ‘if willing to grant boons, that my father be freed from anxiety, i.e., about me as to what his son would be doing after reaching Death, be calm in mind and not wrath against me; and again my father remember and believe me as the very son sent by him to you and sent home back by you and welcome me recognizing, Oh Death—is the first of the three boons I ask, the end of which is to gladden my father.’
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 शान्तसङ्कल्पः सुमना यथा स्याद्वीतमन्युर्गौतमो माभिमृत्यो ।
 त्वत्प्रसृष्टं माभिवदेत्प्रतीत एतत्त्रयाणां प्रथमं वरं वृणे ॥ १० ॥
 नचिकेतास्त्वाह — यदि दित्सुर्वरान् , शान्तसङ्कल्पः उपशान्तः सङ्कल्पो यस्य मां प्रति ‘यमं प्राप्य किं नु करिष्यति मम पुत्रः’ इति, सः शान्तसङ्कल्पः सुमनाः प्रसन्नचित्तश्च यथा स्यात् वीतमन्युः विगतरोषश्च गौतमः मम पिता मा अभि मां प्रति हे मृत्यो ; किञ्च, त्वत्प्रसृष्टं त्वया विनिर्मुक्तं प्रेषितं गृहं प्रति मा माम् अभिवदेत् प्रतीतः लब्धस्मृतिः, ‘स एवायं पुत्रो ममागतः’ इत्येवं प्रत्यभिजानन्नित्यर्थः । एतत्प्रयोजनं त्रयाणां वराणां प्रथमम् आद्यं वरं वृणे प्रार्थये यत्पितुः परितोषणम् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - किञ्च त्वत्प्र­सृ­ष्ट­मिति ॥ ९ - १० ॥</summary>
@@ -403,8 +503,18 @@ Com.—But Nachiketas replies ‘if willing to grant boons, that my father be fr
 किञ्च त्वत्प्रसृष्टमिति ॥ ९ - १० ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V11_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथा पुरस्ताद्भविता प्रतीत औद्दालकिरारुणिर्मत्प्रसृष्टः ।
+सुखं रात्रीः शयिता वीतमन्युस्त्वां ददृशिवान्मृत्युमुखात्प्रमुक्तम् ॥ ११ ॥
+मृत्युरुवाच — यथा बुद्धिः त्वयि पुरस्तात् पूर्वम् आसीत्स्नेहसमन्विता पितुस्तव, भविता प्रीतिसमन्वितस्तव पिता तथैव प्रतीतः प्रतीतवान्सन् । औद्दालकिः उद्दालक एव औद्दालकिः अरुणस्यापत्यम् आरुणिः द्व्यामुष्यायणो वा मत्प्रसृष्टः मयानुज्ञातः सन् इतरा अपि रात्रीः सुखं प्रसन्नमनाः शयिता स्वप्ता वीतमन्युः विगतमन्युश्च भविता स्यात् , त्वां पुत्रं ददृशिवान् दृष्टवान् सन् मृत्युमुखात् मृत्युगोचरात् प्रमुक्तं सन्तम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Death said:
@@ -420,12 +530,11 @@ Shankara’s Commentary:
 Com.—Death replied ‘just as your father’s heart was affectionate towards you before, so your father Auddalaki, the son of Aruna (or the Dvyamushyayana, son of both Uddalaka and Aruna), will be affectionate towards you and confide in you with my permission; he will sleep the rest of the nights in peace of mind and will lose his wrath when he sees you released from the jaws of Death.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यथा पुरस्ताद्भविता प्रतीत औद्दालकिरारुणिर्मत्प्रसृष्टः ।
 सुखं रात्रीः शयिता वीतमन्युस्त्वां ददृशिवान्मृत्युमुखात्प्रमुक्तम् ॥ ११ ॥
 मृत्युरुवाच — यथा बुद्धिः त्वयि पुरस्तात् पूर्वम् आसीत्स्नेहसमन्विता पितुस्तव, भविता प्रीतिसमन्वितस्तव पिता तथैव प्रतीतः प्रतीतवान्सन् । औद्दालकिः उद्दालक एव औद्दालकिः अरुणस्यापत्यम् आरुणिः द्व्यामुष्यायणो वा मत्प्रसृष्टः मयानुज्ञातः सन् इतरा अपि रात्रीः सुखं प्रसन्नमनाः शयिता स्वप्ता वीतमन्युः विगतमन्युश्च भविता स्यात् , त्वां पुत्रं ददृशिवान् दृष्टवान् सन् मृत्युमुखात् मृत्युगोचरात् प्रमुक्तं सन्तम् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - द्व्यामुष्यायणो वेति ।</summary>
@@ -437,8 +546,18 @@ Com.—Death replied ‘just as your father’s heart was affectionate towards y
 अमुष्य प्रख्यातस्यापत्यमामुष्यायणः । द्वयोः पित्रोः पूर्वभाषादिना सम्बन्धी चासावामुष्यायणश्च । न जारज इत्यर्थः ॥ ११ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V12_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वर्गे लोके न भयं किञ्चनास्ति न तत्र त्वं न जरया बिभेति ।
+उभे तीर्त्वा अशनायापिपासे शोकातिगो मोदते स्वर्गलोके ॥ १२ ॥
+नचिकेता उवाच — स्वर्गे लोके रोगादिनिमित्तं भयं किञ्चन किञ्चिदपि नास्ति । न च तत्र त्वं मृत्यो सहसा प्रभवसि, अतो जरया युक्त इह लोक इव त्वत्तो न बिभेति कश्चित्तत्र । किं च उभे अशनायापिपासे तीर्त्वा अतिक्रम्य शोकमतीत्य गच्छतीति शोकातिगः सन् मानसेन दुःखेन वर्जितः मोदते हृष्यति स्वर्गलोके दिवि ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Naciketā said:
@@ -454,12 +573,11 @@ Shankara’s Commentary:
 Com. —Nachiketas said ‘In heaven there is no fear at all caused by disease, etc. Nor do you rule there of might.' Therefore, none there, fears you, as men in this world do in old age; again, having subdued both hunger and thirst, one in heaven being free from all afflictions of the mind rejoices.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 स्वर्गे लोके न भयं किञ्चनास्ति न तत्र त्वं न जरया बिभेति ।
 उभे तीर्त्वा अशनायापिपासे शोकातिगो मोदते स्वर्गलोके ॥ १२ ॥
 नचिकेता उवाच — स्वर्गे लोके रोगादिनिमित्तं भयं किञ्चन किञ्चिदपि नास्ति । न च तत्र त्वं मृत्यो सहसा प्रभवसि, अतो जरया युक्त इह लोक इव त्वत्तो न बिभेति कश्चित्तत्र । किं च उभे अशनायापिपासे तीर्त्वा अतिक्रम्य शोकमतीत्य गच्छतीति शोकातिगः सन् मानसेन दुःखेन वर्जितः मोदते हृष्यति स्वर्गलोके दिवि ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - स्वर्गे लोक इति ॥ १२ - १३ ॥</summary>
@@ -469,8 +587,18 @@ Com. —Nachiketas said ‘In heaven there is no fear at all caused by disease, 
 स्वर्गे लोक इति ॥ १२ - १३ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V13_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स त्वमग्निं स्वर्ग्यमध्येषि मृत्यो प्रब्रूहि तं श्रद्दधानाय मह्यम् ।
+स्वर्गलोका अमृतत्वं भजन्त एतद्द्वितीयेन वृणे वरेण ॥ १३ ॥
+एवं गुणविशिष्टस्य स्वर्गलोकस्य प्राप्तिसाधनभूतम् अग्निं स्वर्ग्यं स त्वं मृत्युः अध्येषि स्मरसि, जानासीत्यर्थः । हे मृत्यो, यतः तं प्रब्रूहि कथय श्रद्दधानाय श्रद्धावते मह्यं स्वर्गार्थिने । येनाग्निना चितेन स्वर्गलोकाः स्वर्गो लोको येषां ते स्वर्गलोकाः यजमानाः अमृतत्वम् अमरणतां देवत्वं भजन्ते प्राप्नुवन्ति, तत् एतत् अग्निविज्ञानं द्वितीयेन वरेण वृणे ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Mṛtyo, O Death; since saḥ tvam, you, such as you are; adhyeṣi, remember, i.e. know; svargyam agnim, the Fire that is the means for the attainment of heaven—heaven that is possessed of the qualities aforesaid; (therefore) tvam, you; prabrūhi, speak; mahyam śraddadhānāya, to me who am full of faith, and who pray for heaven—(tell me of that Fire) by worshipping which; svarga-lokāḥ, the dwellers of heaven, those who have got heaven as their place of attainment, the sacrificers; bhajante, get; amṛtatvam, immortality, divinity. That fact which is etat, this knowledge of Fire; vṛṇe, I seek for; dvitīyena vareṇa, through the second boon.
@@ -484,15 +612,24 @@ Shankara’s Commentary:
 Com.—The fire, which helps one to attain the heaven possessed of such attributes, thou, Oh Death! knowest; and as thou knowest, teach me who am zealous by which fire sacrificing, men attain heaven and immortality or become Devas. This knowledge of the fire, I crave by my second boon.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 स त्वमग्निं स्वर्ग्यमध्येषि मृत्यो प्रब्रूहि तं श्रद्दधानाय मह्यम् ।
 स्वर्गलोका अमृतत्वं भजन्त एतद्द्वितीयेन वृणे वरेण ॥ १३ ॥
 एवं गुणविशिष्टस्य स्वर्गलोकस्य प्राप्तिसाधनभूतम् अग्निं स्वर्ग्यं स त्वं मृत्युः अध्येषि स्मरसि, जानासीत्यर्थः । हे मृत्यो, यतः तं प्रब्रूहि कथय श्रद्दधानाय श्रद्धावते मह्यं स्वर्गार्थिने । येनाग्निना चितेन स्वर्गलोकाः स्वर्गो लोको येषां ते स्वर्गलोकाः यजमानाः अमृतत्वम् अमरणतां देवत्वं भजन्ते प्राप्नुवन्ति, तत् एतत् अग्निविज्ञानं द्वितीयेन वरेण वृणे ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V14_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र ते ब्रवीमि तदु मे निबोध स्वर्ग्यमग्निं नचिकेतः प्रजानन् ।
+अनन्तलोकाप्तिमथो प्रतिष्ठां विद्धि त्वमेतं निहितं गुहायाम् ॥ १४ ॥
+मृत्योः प्रतिज्ञेयम् — ते तुभ्यं प्रब्रवीमि ; यत्त्वया प्रार्थितं तत् उ मे मम वचसः निबोध बुध्यस्व एकाग्रमनाः सन् । स्वर्ग्यं स्वर्गाय हितं स्वर्गसाधनम् अग्निं हे नचिकेतः प्रजानन् विज्ञातवान्सन्नहमित्यर्थः । प्रब्रवीमि तन्निबोधेति च शिष्यबुद्धिसमाधानार्थं वचनम् । अधुनाग्निं स्तौति — अनन्तलोकाप्तिं स्वर्गलोकफलप्राप्तिसाधनमित्येतत् , अथो अपि प्रतिष्ठाम् आश्रयं जगतो विराट्स्वरूपेण, तम् एतम् अग्निं मयोच्यमानं विद्धि विजानीहि त्वं निहितं स्थितं गुहायाम् । विदुषां बुद्धौ निविष्टमित्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 This is the promise of Death:
@@ -508,12 +645,11 @@ Shankara’s Commentary:
 Com.—This is Death’s declaration. I will tell thee what has been solicited by thee; attend to what I say with concentrated mind. I know the fire, Oh Nachiketas, which helps one to heaven; ‘I will tell thee and attend’ are expressions used to concentrate the disciple's intellect; now he praises the fire, know this fire as leading to heaven and as the stay of the universe in its form of virat and as located in the intelligence of knowing men.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 प्र ते ब्रवीमि तदु मे निबोध स्वर्ग्यमग्निं नचिकेतः प्रजानन् ।
 अनन्तलोकाप्तिमथो प्रतिष्ठां विद्धि त्वमेतं निहितं गुहायाम् ॥ १४ ॥
 मृत्योः प्रतिज्ञेयम् — ते तुभ्यं प्रब्रवीमि ; यत्त्वया प्रार्थितं तत् उ मे मम वचसः निबोध बुध्यस्व एकाग्रमनाः सन् । स्वर्ग्यं स्वर्गाय हितं स्वर्गसाधनम् अग्निं हे नचिकेतः प्रजानन् विज्ञातवान्सन्नहमित्यर्थः । प्रब्रवीमि तन्निबोधेति च शिष्यबुद्धिसमाधानार्थं वचनम् । अधुनाग्निं स्तौति — अनन्तलोकाप्तिं स्वर्गलोकफलप्राप्तिसाधनमित्येतत् , अथो अपि प्रतिष्ठाम् आश्रयं जगतो विराट्स्वरूपेण, तम् एतम् अग्निं मयोच्यमानं विद्धि विजानीहि त्वं निहितं स्थितं गुहायाम् । विदुषां बुद्धौ निविष्टमित्यर्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - इयं च वक्ष्यमाणा मृत्योः प्रत्निज्ञाऽवगन्तव्या ।</summary>
@@ -521,8 +657,18 @@ Com.—This is Death’s declaration. I will tell thee what has been solicited b
 इयं च वक्ष्यमाणा मृत्योः प्रत्निज्ञाऽवगन्तव्या । “स त्रेधाऽऽत्मानं व्यकुरुत”(बृ.उ. १-२-३) इति श्रुतेरग्निवाय्वादित्यरूपेण समष्टिरूपो विराडेव व्यवस्थित इति । तेन विराड्रूपेणाग्निर्जगतः प्रतिष्ठेत्युच्यते ॥ १४ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V15_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+लोकादिमग्निं तमुवाच तस्मै या इष्टका यावतीर्वा यथा वा ।
+स चापि तत्प्रत्यवदद्यथोक्तमथास्य मृत्युः पुनरेवाह तुष्टः ॥ १५ ॥
+इदं श्रुतेर्वचनम् — लोकादिं लोकानामादिं प्रथमशरीरित्वात् अग्निं तं प्रकृतं नचिकेतसा प्रार्थितम् उवाच उक्तवान्मृत्युः तस्मै नचिकेतसे । किञ्च, याः इष्टकाः चेतव्याः स्वरूपेण यावतीर्वा सङ्ख्यया यथा वा चीयतेऽग्निर्येन प्रकारेण सर्वमेतदुक्तवानित्यर्थः । स चापि नचिकेताः तत् मृत्युनोक्तं प्रत्यवदत् यथावत्प्रत्ययेनावदत् प्रत्युच्चारितवान् । अथ अस्य प्रत्युच्चारणेन तुष्टः सन् मृत्युः पुनरेवाह वरत्रयव्यतिरेकेणान्यं वरं दित्सुः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 These are words of the Upaniṣad itself:
@@ -538,12 +684,11 @@ Shankara’s Commentary:
 Com.—This, the Sruti itself says. Death explained o Nachiketas, the fire, which was the source of the worlds, being the first embodied existence, the same that was asked for by Nachiketas; again he told him of what form the sacrificial bricks were to be, how many in number and in what manner the sacrificial fire was to be lit and all this; Nachiketas also faithfully repeated what was told him by Death. Then delighted by his repetition, Death said to him again inclined to grant him a boon other than the three promised.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 लोकादिमग्निं तमुवाच तस्मै या इष्टका यावतीर्वा यथा वा ।
 स चापि तत्प्रत्यवदद्यथोक्तमथास्य मृत्युः पुनरेवाह तुष्टः ॥ १५ ॥
 इदं श्रुतेर्वचनम् — लोकादिं लोकानामादिं प्रथमशरीरित्वात् अग्निं तं प्रकृतं नचिकेतसा प्रार्थितम् उवाच उक्तवान्मृत्युः तस्मै नचिकेतसे । किञ्च, याः इष्टकाः चेतव्याः स्वरूपेण यावतीर्वा सङ्ख्यया यथा वा चीयतेऽग्निर्येन प्रकारेण सर्वमेतदुक्तवानित्यर्थः । स चापि नचिकेताः तत् मृत्युनोक्तं प्रत्यवदत् यथावत्प्रत्ययेनावदत् प्रत्युच्चारितवान् । अथ अस्य प्रत्युच्चारणेन तुष्टः सन् मृत्युः पुनरेवाह वरत्रयव्यतिरेकेणान्यं वरं दित्सुः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - इदं श्रुतेर्वचनमिति ॥ १५ - १६ ॥</summary>
@@ -553,8 +698,18 @@ Com.—This, the Sruti itself says. Death explained o Nachiketas, the fire, whic
 इदं श्रुतेर्वचनमिति ॥ १५ - १६ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V16_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तमब्रवीत्प्रीयमाणो महात्मा वरं तवेहाद्य ददामि भूयः ।
+तवैव नाम्ना भवितायमग्निः सृङ्कां चेमामनेकरूपां गृहाण ॥ १६ ॥
+कथम् ? तं नचिकेतसम् अब्रवीत् प्रीयमाणः शिष्यस्य योग्यतां पश्यन्प्रीयमाणः प्रीतिमनुभवन् महात्मा अक्षुद्रबुद्धिः वरं तव चतुर्थम् इह प्रीतिनिमित्तम् अद्य इदानीं ददामि भूयः पुनः प्रयच्छामि । तवैव नचिकेतसः नाम्ना अभिधानेन प्रसिद्धः भविता मयोच्यमानः अयम् अग्निः । किञ्च, सृङ्कां शब्दवतीं रत्नमयीं मालाम् इमाम् अनेकरूपां विचित्रां गृहाण स्वीकुरु । यद्वा, सृङ्काम् अकुत्सितां गतिं कर्ममयीं गृहाण । अन्यदपि कर्मविज्ञानमनेकफलहेतुत्वात्स्वीकुर्वित्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 How did he say? Prīyamāṇaḥ, being delighted—feeling highly pleased at the fitness of the disciple, mahātmā, the high-souled one, one who was not narrow-minded; tam, to him to Naciketā; abravīt, said: "Iha, here, out of delight; tava, for you; a fourth boon;footnote{The other three being, his father's composure, knowledge about Fire, and knowledge of the Self.} adya, now; dadāmi,, I offer; bhūyaḥ, again. Ayam agniḥ, this fire—the fire that is being spoken of by me; bhavitā will become—famous; tava eva nāmnā, by your name indeed. Ca, moreover; gṛhāṇa, accept; imām, this; sṛṅkām, necklace; (which is) anekarūpām, multiformed and variegated—resounding, set with jewels, and of various hues. Or sṛṅkām (may mean) the course—that consists of rites and is not ignoble; you accept. The idea is this: You accept an additional knowledge about (variegated) karma—(multiformed) because it leads to various results."
@@ -568,15 +723,24 @@ Shankara’s Commentary:
 Com.—How? He said to Nachiketas, being delighted with, i.e., experiencing great delight at the sight of true discipleship, and being liberal-minded ‘I give you now here this other boon, the fourth, being pleased with you; the fire that I have explained shall become celebrated by your name alone. Moreover, accept this sounding garland set with precious stones and wonderful’; or, the word ‘srinkam’ may mean ‘the no mean goal that can be attained by karma the whole passage signifying ' accept also the knowledge of Karma because it is the source of many fruits.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 तमब्रवीत्प्रीयमाणो महात्मा वरं तवेहाद्य ददामि भूयः ।
 तवैव नाम्ना भवितायमग्निः सृङ्कां चेमामनेकरूपां गृहाण ॥ १६ ॥
 कथम् ? तं नचिकेतसम् अब्रवीत् प्रीयमाणः शिष्यस्य योग्यतां पश्यन्प्रीयमाणः प्रीतिमनुभवन् महात्मा अक्षुद्रबुद्धिः वरं तव चतुर्थम् इह प्रीतिनिमित्तम् अद्य इदानीं ददामि भूयः पुनः प्रयच्छामि । तवैव नचिकेतसः नाम्ना अभिधानेन प्रसिद्धः भविता मयोच्यमानः अयम् अग्निः । किञ्च, सृङ्कां शब्दवतीं रत्नमयीं मालाम् इमाम् अनेकरूपां विचित्रां गृहाण स्वीकुरु । यद्वा, सृङ्काम् अकुत्सितां गतिं कर्ममयीं गृहाण । अन्यदपि कर्मविज्ञानमनेकफलहेतुत्वात्स्वीकुर्वित्यर्थः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V17_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+त्रिणाचिकेतस्त्रिभिरेत्य सन्धिं त्रिकर्मकृत्तरति जन्ममृत्यू ।
+ब्रह्मजज्ञं देवमीड्यं विदित्वा निचाय्येमां शान्तिमत्यन्तमेति ॥ १७ ॥
+पुनरपि कर्मस्तुतिमेवाह — त्रिणाचिकेतः त्रिः कृत्वा नाचिकेतोऽग्निश्चितो येन सः त्रिणाचिकेतः ; तद्विज्ञानवान्वा । त्रिभिः मातृपित्राचार्यैः एत्य प्राप्य सन्धिं सन्धानं सम्बन्धम् , मात्राद्यनुशासनं यथावत्प्राप्येत्येतत् । तद्धि प्रामाण्यकारणं श्रुत्यन्तरादवगम्यते ‘यथा मातृमान्पितृमान्’(बृ. उ. ४ । १ । २) इत्यादेः । वेदस्मृतिशिष्टैर्वा प्रत्यक्षानुमानागमैर्वा । तेभ्यो हि विशुद्धिः प्रत्यक्षा । त्रिकर्मकृत् इज्याध्ययनदानानां कर्ता तरति अतिक्रामति जन्ममृत्यू । किञ्च, ब्रह्मजज्ञम् , ब्रह्मणो हिरण्यगर्भाज्जातो ब्रह्मजः ब्रह्मजश्चासौ ज्ञश्चेति ब्रह्मजज्ञः । सर्वज्ञो ह्यसौ । तं देवं द्योतनाज्ज्ञानादिगुणवन्तम् , ईड्यं स्तुत्यं विदित्वा शास्त्रतः, निचाय्य दृष्ट्वा चात्मभावेन इमां स्वबुद्धिप्रत्यक्षां शान्तिम् उपरतिम् अत्यन्तम् एति अतिशयेनैति । वैराजं पदं ज्ञानकर्मसमुच्चयानुष्ठानेन प्राप्नोतीत्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 He (Yama) praises the karma itself again:
@@ -592,12 +756,11 @@ Shankara’s Commentary:
 Com.—Again he praises Karma; the three-fold Nachiketas, i.e., he by whom the Nachiketa fire has been kindled thrice; or, he who knows, studies and performs in, the Nachiketa fire. United with the three, i.e., who united with his mother, father and preceptor, i.e., having duly received instruction from them; for, that such instruction is a source of authority, is inferred from other Srpitis, such as ‘he who has a mother’ and ‘he who has a father,’ etc. or, the three may refer to ‘direct perception,’ ‘inference’ and ‘agamas or to ‘the vedas,’ ‘the Smritis’ and ‘good men’; for, knowledge of virtue from these sources is an obvious fact. Doing the threefold karma, i.e., performing sacrifices, reciting the vedas, and making gifts. Whoso does these, crosses or travels beyond birth and death; again Brahmajagnam: Brahmaja means born of Brahma, i.e., Hiranyagarbha; he who is born of Brahma and is omniscient is Brahmajagnah. Devam, so called because shining, i.e., having the qualities of knowledge, etç. Idyam, worthy of praise. Knowing such fire, from the Sastras and having realised him as his own atman, one attains this absolute renunciation which is realized in his intellect. The meaning is that one attains the place of the virat, by the continued practice of Upasana and Karma.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 त्रिणाचिकेतस्त्रिभिरेत्य सन्धिं त्रिकर्मकृत्तरति जन्ममृत्यू ।
 ब्रह्मजज्ञं देवमीड्यं विदित्वा निचाय्येमां शान्तिमत्यन्तमेति ॥ १७ ॥
 पुनरपि कर्मस्तुतिमेवाह — त्रिणाचिकेतः त्रिः कृत्वा नाचिकेतोऽग्निश्चितो येन सः त्रिणाचिकेतः ; तद्विज्ञानवान्वा । त्रिभिः मातृपित्राचार्यैः एत्य प्राप्य सन्धिं सन्धानं सम्बन्धम् , मात्राद्यनुशासनं यथावत्प्राप्येत्येतत् । तद्धि प्रामाण्यकारणं श्रुत्यन्तरादवगम्यते ‘यथा मातृमान्पितृमान्’(बृ. उ. ४ । १ । २) इत्यादेः । वेदस्मृतिशिष्टैर्वा प्रत्यक्षानुमानागमैर्वा । तेभ्यो हि विशुद्धिः प्रत्यक्षा । त्रिकर्मकृत् इज्याध्ययनदानानां कर्ता तरति अतिक्रामति जन्ममृत्यू । किञ्च, ब्रह्मजज्ञम् , ब्रह्मणो हिरण्यगर्भाज्जातो ब्रह्मजः ब्रह्मजश्चासौ ज्ञश्चेति ब्रह्मजज्ञः । सर्वज्ञो ह्यसौ । तं देवं द्योतनाज्ज्ञानादिगुणवन्तम् , ईड्यं स्तुत्यं विदित्वा शास्त्रतः, निचाय्य दृष्ट्वा चात्मभावेन इमां स्वबुद्धिप्रत्यक्षां शान्तिम् उपरतिम् अत्यन्तम् एति अतिशयेनैति । वैराजं पदं ज्ञानकर्मसमुच्चयानुष्ठानेन प्राप्नोतीत्यर्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - दृष्ट्वा चाऽऽत्मभावेनेति ।</summary>
@@ -609,8 +772,18 @@ Com.—Again he praises Karma; the three-fold Nachiketas, i.e., he by whom the N
 अयमर्थः - विंशत्यधिकानि सप्त शतानीष्टकानां सङ्ख्या संवत्सरस्योरात्राणि च तावत्सङ्ख्याकान्येव सङ्ख्यासामान्यात्तैरिष्टकास्थानीयैश्चितोऽग्निरहमित्यात्मभावेन ध्यात्वेति ॥ १६ - १७ - १८ - १९ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V18_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+त्रिणाचिकेतस्त्रयमेतद्विदित्वा य एवं विद्वांश्चिनुते नाचिकेतम् ।
+स मृत्युपाशान्पुरतः प्रणोद्य शोकातिगो मोदते स्वर्गलोके ॥ १८ ॥
+इदानीमग्निविज्ञानचयनफलमुपसंहरति, प्रकरणं च — त्रिणाचिकेतः त्रयं यथोक्तम् ‘या इष्टका यावतीर्वा यथा वा’ इति । एतत् विदित्वा अवगम्य यश्च एवम् आत्मस्वरूपेण अग्निं विद्वान् चिनुते निर्वर्तयति नाचिकेतमग्निं क्रतुम् , सः मृत्युपाशान् अधर्माज्ञानरागद्वेषादिलक्षणान् पुरतः अग्रतः, पूर्वमेव शरीरपातादित्यर्थः, प्रणोद्य अपहाय, शोकातिगः मानसैर्दुःखैर्विगत इत्येतत् , मोदते स्वर्गलोके वैराजे विराडात्मस्वरूपप्रतिपत्त्या ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Now he concludes the results of the knowledge about the Fire, and of its piling up, as also the topic under discussion:
@@ -626,15 +799,24 @@ Shankara’s Commentary:
 Com.—He now concludes the fruits, of the knowledge and the performance of sacrifice and with them, the present topic. The three-fold Nachiketas who properly understands what was said about the bricks, their numbers and mode and who realizing the fire as the atman completes the sacrifice called Nachiketa, shakes off even before death, the meshes of Death consisting in vice, ignorance, desire and hatred, etc., and devoid of all grief rejoices in heaven, i.e., by realizing his Self as the virat.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 त्रिणाचिकेतस्त्रयमेतद्विदित्वा य एवं विद्वांश्चिनुते नाचिकेतम् ।
 स मृत्युपाशान्पुरतः प्रणोद्य शोकातिगो मोदते स्वर्गलोके ॥ १८ ॥
 इदानीमग्निविज्ञानचयनफलमुपसंहरति, प्रकरणं च — त्रिणाचिकेतः त्रयं यथोक्तम् ‘या इष्टका यावतीर्वा यथा वा’ इति । एतत् विदित्वा अवगम्य यश्च एवम् आत्मस्वरूपेण अग्निं विद्वान् चिनुते निर्वर्तयति नाचिकेतमग्निं क्रतुम् , सः मृत्युपाशान् अधर्माज्ञानरागद्वेषादिलक्षणान् पुरतः अग्रतः, पूर्वमेव शरीरपातादित्यर्थः, प्रणोद्य अपहाय, शोकातिगः मानसैर्दुःखैर्विगत इत्येतत् , मोदते स्वर्गलोके वैराजे विराडात्मस्वरूपप्रतिपत्त्या ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V19_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एष तेऽग्निर्नचिकेतः स्वर्ग्यो यमवृणीथा द्वितीयेन वरेण ।
+एतमग्निं तवैव प्रवक्ष्यन्ति जनासस्तृतीयं वरं नचिकेतो वृणीष्व ॥ १९ ॥
+एषः ते तुभ्यम् अग्निः वरः हे नचिकेतः, स्वर्ग्यः स्वर्गसाधनः, यम् अग्निं वरम् अवृणीथाः वृतवान् प्रार्थितवानसि द्वितीयेन वरेण, सोऽग्निर्वरो दत्त इत्युक्तोपसंहारः । किञ्च, एतम् अग्निं तवैव नाम्ना प्रवक्ष्यन्ति जनासः जना इत्येतत् । एष वरो दत्तो मया चतुर्थस्तुष्टेन । तृतीयं वरं नचिकेतः वृणीष्व । तस्मिन्ह्यदत्ते ऋणवानेवाहमित्यभिप्रायः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Naciketaḥ, O Naciketā; te, to you; eṣaḥ, this is; svargyaḥ agniḥ, the Fire—the boon about the Fire—that leads to heaven; yam, which—which Fire as a boon; avṛṇīthāḥ, you prayed for; dvitīyena vareṇa, through the second boon. That boon about the Fire is granted to you. This is only a conclusion of what was said earlier. Moreover, janāsaḥ (is the same as janāḥ), people; pravakṣyanti, will speak of; etam agnim, this Fire; tava eva, as yours—by your name—indeed. This is the fourth boon that I have given out of my satisfaction. Naciketaḥ, O Naciketā; vṛṇīṣva, ask for; tṛtīyaṁ varam, the third boon. The idea is this: "unless that is given, I shall remain indebted."
@@ -650,15 +832,24 @@ Shankara’s Commentary:
 Com.—Oh Nachiketas, this is the fire leading to heaven that you craved for, by the second boon; and the expression ‘the boon has been granted’ should be supplied by way of concluding what has been said again, people will call this fire by thy name; this is the fourth boon which I granted being delighted with thee; Oh Nachiketas, demand the third boon. The meaning is that Death considered himself a debtor if that were not granted..
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 एष तेऽग्निर्नचिकेतः स्वर्ग्यो यमवृणीथा द्वितीयेन वरेण ।
 एतमग्निं तवैव प्रवक्ष्यन्ति जनासस्तृतीयं वरं नचिकेतो वृणीष्व ॥ १९ ॥
 एषः ते तुभ्यम् अग्निः वरः हे नचिकेतः, स्वर्ग्यः स्वर्गसाधनः, यम् अग्निं वरम् अवृणीथाः वृतवान् प्रार्थितवानसि द्वितीयेन वरेण, सोऽग्निर्वरो दत्त इत्युक्तोपसंहारः । किञ्च, एतम् अग्निं तवैव नाम्ना प्रवक्ष्यन्ति जनासः जना इत्येतत् । एष वरो दत्तो मया चतुर्थस्तुष्टेन । तृतीयं वरं नचिकेतः वृणीष्व । तस्मिन्ह्यदत्ते ऋणवानेवाहमित्यभिप्रायः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V20_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+येयं प्रेते विचिकित्सा मनुष्ये अस्तीत्येके नायमस्तीति चैके ।
+एतद्विद्यामनुशिष्टस्त्वयाहं वराणामेष वरस्तृतीयः ॥ २० ॥
+एतावद्ध्यतिक्रान्तेन विधिप्रतिषेधार्थेन मन्त्रब्राह्मणेनावगन्तव्यं यद्वरद्वयसूचितं वस्तु नात्मतत्त्वविषययाथात्म्यविज्ञानम् । अतो विधिप्रतिषेधार्थविषयस्य आत्मनि क्रियाकारकफलाध्यारोपणलक्षणस्य स्वाभाविकस्याज्ञानस्य संसारबीजस्य निवृत्त्यर्थं तद्विपरीतब्रह्मात्मैकत्वविज्ञानं क्रियाकारकफलाध्यारोपणशून्यमात्यन्तिकनिःश्रेयसप्रयोजनं वक्तव्यमित्युत्तरो ग्रन्थ आरभ्यते । तमेतमर्थं द्वितीयवरप्राप्त्याप्यकृतार्थत्वं तृतीयवरगोचरमात्मज्ञानमन्तरेणेत्याख्यायिकया प्रपञ्जयति । यतः पूर्वस्मात्कर्मगोचरात्साध्यसाधनलक्षणादनित्याद्विरक्तस्यात्मज्ञानेऽधिकार इति तन्निन्दार्थं पुत्राद्युपन्यासेन प्रलोभनं क्रियते । नचिकेता उवाच ‘तृतीयं वरं नचिकेतो वृणीष्व’ इत्युक्तः सन् — येयं विचिकित्सा संशयः प्रेते मृते मनुष्ये, अस्ति इत्येके अस्ति शरीरेन्द्रियमनोबुद्धिव्यतिरिक्तो देहान्तरसम्बन्ध्यात्मा इत्येके मन्यन्ते, नायमस्ति इति चैके नायमेवंविधोऽस्तीति चैके । अत्र चास्माकं न प्रत्यक्षेण नाप्यनुमानेन निर्णयविज्ञानम् । एतद्विज्ञानाधीनो हि परः पुरुषार्थ इत्यतः एतत् विद्यां विजानीयाम् अहम् अनुशिष्टः ज्ञापितः त्वया । वराणामेष वरस्तृतीयोऽवशिष्टः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Yā iyam vicikitsā, this doubt, that arises; prete manuṣye, when a man dies; eke, some (say); asti iti, (It), the Self, which is distinct from the body, senses, mind, and intellect, and which gets connected with a fresh body (in the next life), exists; ca eke, and others (say); ayam, this one, a Self of this kind; na asti, does not exist. Hence It is a thing whose knowledge can be acquired by us neither through direct perception nor through inference. And yet the supreme human goal is dependent on a clear knowledge of It. Therefore, tvayā anuśiṣṭaḥ, being instructed by you; aham, I; etat vidyām, would know this. Varāṇām, of all the boons; eṣaḥ, this one; varaḥ, boon; is tṛtīyaḥ, the third—the remaining one.
@@ -672,12 +863,11 @@ Shankara’s Commentary:
 Com.—Thus much, which has been indicated by the two boons, is alone to be understood from the preceding Mantras and Brahmanas, which are mandatory or prohibitory in their import but not the knowledge of the true nature of the entity of the atman. Therefore, for the dispelling of natural ignorance (Avidya), which deals with matters the subject of positive and prohibitory injunctions, which consists in superposing on the atman, activity, agency and enjoyment, and which is the seed of samsara, it is necessary to explain the knowledge of the identity of the Brahman and the atman, which is contrary to that previously explained which is free from the fault of superposition of activity; agency, and enjoyment on the atman, and whose result is the attainment of absolute emancipation; with this end, the subsequent portion of this work is commenced. The anecdote explains how without this well-known knowledge of the atman, the subject of the third boon, all that is desirable is not achieved even by the obtaining of the second boon. Because, it is only those, who are disgusted with the result previously named in the nature of means and ends, transitory, and produced by karma, that are entitled to acquire the knowledge of the atman; therefore, to denounce Karma, it is sought to tempt Nachiketas away from his object, by promise of sons and the rest. Nachiketas being asked by Death to name his third boon, said: ‘This doubt regarding man when dead,—some say that there is an atman distinct from body, senses, mind and intellect and entering into another body; some say that there is no such atman; and this doubt cannot be resolved by us, either by direct perception or logical inference; and because the attainment of the highest consummation depends upon a clear knowledge of this. I would acquire this knowledge, being instructed by thee. This, the third, i.e., the last of the boons.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 येयं प्रेते विचिकित्सा मनुष्ये अस्तीत्येके नायमस्तीति चैके ।
 एतद्विद्यामनुशिष्टस्त्वयाहं वराणामेष वरस्तृतीयः ॥ २० ॥
 एतावद्ध्यतिक्रान्तेन विधिप्रतिषेधार्थेन मन्त्रब्राह्मणेनावगन्तव्यं यद्वरद्वयसूचितं वस्तु नात्मतत्त्वविषययाथात्म्यविज्ञानम् । अतो विधिप्रतिषेधार्थविषयस्य आत्मनि क्रियाकारकफलाध्यारोपणलक्षणस्य स्वाभाविकस्याज्ञानस्य संसारबीजस्य निवृत्त्यर्थं तद्विपरीतब्रह्मात्मैकत्वविज्ञानं क्रियाकारकफलाध्यारोपणशून्यमात्यन्तिकनिःश्रेयसप्रयोजनं वक्तव्यमित्युत्तरो ग्रन्थ आरभ्यते । तमेतमर्थं द्वितीयवरप्राप्त्याप्यकृतार्थत्वं तृतीयवरगोचरमात्मज्ञानमन्तरेणेत्याख्यायिकया प्रपञ्जयति । यतः पूर्वस्मात्कर्मगोचरात्साध्यसाधनलक्षणादनित्याद्विरक्तस्यात्मज्ञानेऽधिकार इति तन्निन्दार्थं पुत्राद्युपन्यासेन प्रलोभनं क्रियते । नचिकेता उवाच ‘तृतीयं वरं नचिकेतो वृणीष्व’ इत्युक्तः सन् — येयं विचिकित्सा संशयः प्रेते मृते मनुष्ये, अस्ति इत्येके अस्ति शरीरेन्द्रियमनोबुद्धिव्यतिरिक्तो देहान्तरसम्बन्ध्यात्मा इत्येके मन्यन्ते, नायमस्ति इति चैके नायमेवंविधोऽस्तीति चैके । अत्र चास्माकं न प्रत्यक्षेण नाप्यनुमानेन निर्णयविज्ञानम् । एतद्विज्ञानाधीनो हि परः पुरुषार्थ इत्यतः एतत् विद्यां विजानीयाम् अहम् अनुशिष्टः ज्ञापितः त्वया । वराणामेष वरस्तृतीयोऽवशिष्टः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - एतावद्धीति ।</summary>
@@ -705,8 +895,18 @@ Com.—Thus much, which has been indicated by the two boons, is alone to be unde
 प्रत्यक्षेण स्थाणौ निर्णीते पुरुषो न वेति सन्देहादर्शनाद्व्यतिरिक्तात्मास्तित्वे च सन्देहदर्शनान्न प्रत्यक्षेण निर्णयः परलोकसम्बन्ध्यात्मना च कस्यचिल्लिङ्गस्याविनाभावादर्शनान्नानुमानेनापि निर्णय इत्यर्थः ॥ २० - २१ - २२ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V21_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देवैरत्रापि विचिकित्सितं पुरा न हि सुविज्ञेयमणुरेष धर्मः ।
+अन्यं वरं नचिकेतो वृणीष्व मा मोपरोत्सीरति मा सृजैनम् ॥ २१ ॥
+किमयमेकान्ततो निःश्रेयससाधनात्मज्ञानार्हो न वेत्येतत्परीक्षणार्थमाह — देवैरपि अत्र एतस्मिन्वस्तुनि विचिकित्सितं संशयितं पुरा पूर्वम् । न हि सुविज्ञेयं सुष्ठु विज्ञेयम् असकृच्छ्रुतमपि प्राकृतैर्जनैः, यतः अणुः सूक्ष्मः एषः आत्माख्यः धर्मः । अतः अन्यम् असन्दिग्धफलं वरं नचिकेतः, वृणीष्व । मा मां मा उपरोत्सीः उपरोधं मा कार्षीः अधमर्णमिवोत्तमर्णः । अतिसृज विमुञ्च एनं वरं मा मां प्रति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 With a view to testing whether this one (i.e. Naciketā) is absolutely fit or not for the knowledge of the Self, which (knowledge) is the means for the highest consummation, Death says:
@@ -722,15 +922,24 @@ Shankara’s Commentary:
 Com.—Death in order to test whether he was or was not absolutely fit to acquire the knowledge of the atman leading to emancipation, said this: ‘Even by the gods in older times, doubt was entertained on this point. It is not easy to be known, though heard explained, by ordinary men. Because this subject of the atman is subtle. Therefore, Oh, Nachiketas, ask for another boon, whose fruit is certain; press me not as a creditor presses a debtor. Give up this boon for me.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 देवैरत्रापि विचिकित्सितं पुरा न हि सुविज्ञेयमणुरेष धर्मः ।
 अन्यं वरं नचिकेतो वृणीष्व मा मोपरोत्सीरति मा सृजैनम् ॥ २१ ॥
 किमयमेकान्ततो निःश्रेयससाधनात्मज्ञानार्हो न वेत्येतत्परीक्षणार्थमाह — देवैरपि अत्र एतस्मिन्वस्तुनि विचिकित्सितं संशयितं पुरा पूर्वम् । न हि सुविज्ञेयं सुष्ठु विज्ञेयम् असकृच्छ्रुतमपि प्राकृतैर्जनैः, यतः अणुः सूक्ष्मः एषः आत्माख्यः धर्मः । अतः अन्यम् असन्दिग्धफलं वरं नचिकेतः, वृणीष्व । मा मां मा उपरोत्सीः उपरोधं मा कार्षीः अधमर्णमिवोत्तमर्णः । अतिसृज विमुञ्च एनं वरं मा मां प्रति ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V22_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देवैरत्रापि विचिकित्सितं किल त्वं च मृत्यो यन्न सुज्ञेयमात्थ ।
+वक्ता चास्य त्वादृगन्यो न लभ्यो नान्यो वरस्तुल्य एतस्य कश्चित् ॥ २२ ॥
+एवमुक्तो नचिकेता आह — देवैरत्रापि विचिकित्सितं किलेति भवत एव नः श्रुतम् । त्वं च मृत्यो, यत् यस्मात् न सुज्ञेयम् आत्मतत्त्वम् आत्थ कथयसि । अतः पण्डितैरप्यवेदनीयत्वात् वक्ता च अस्य धर्मस्य त्वादृक् त्वत्तुल्यः अन्यः पण्डितश्च न लभ्यः अन्विष्यमाणोऽपि । अयं तु वरो निःश्रेयसप्राप्तिहेतुः । अतः न अन्यः वरः तुल्यः सदृशः अस्ति एतस्य कश्चिदपि । अनित्यफलत्वादन्यस्य सर्वस्यैवेत्यभिप्रायः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Being spoken to thus, Naciketā said:
@@ -746,15 +955,24 @@ Shankara’s Commentary:
 Com.—Thus addressed, Nachiketas said, ‘I have heard from yourself that even the gods had doubt on this point and you say, Oh Death, that the true nature of the atman is not easy to know. As this cannot be known even by the learned, another, learned like you 2 to explain this, cannot be found, though sought.’ This boon also is a means to the attainment of emancipation and there is no other boon which can at all weigh with this. The meaning is that other boons bear only transitory fruits.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 देवैरत्रापि विचिकित्सितं किल त्वं च मृत्यो यन्न सुज्ञेयमात्थ ।
 वक्ता चास्य त्वादृगन्यो न लभ्यो नान्यो वरस्तुल्य एतस्य कश्चित् ॥ २२ ॥
 एवमुक्तो नचिकेता आह — देवैरत्रापि विचिकित्सितं किलेति भवत एव नः श्रुतम् । त्वं च मृत्यो, यत् यस्मात् न सुज्ञेयम् आत्मतत्त्वम् आत्थ कथयसि । अतः पण्डितैरप्यवेदनीयत्वात् वक्ता च अस्य धर्मस्य त्वादृक् त्वत्तुल्यः अन्यः पण्डितश्च न लभ्यः अन्विष्यमाणोऽपि । अयं तु वरो निःश्रेयसप्राप्तिहेतुः । अतः न अन्यः वरः तुल्यः सदृशः अस्ति एतस्य कश्चिदपि । अनित्यफलत्वादन्यस्य सर्वस्यैवेत्यभिप्रायः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V23_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शतायुषः पुत्रपौत्रान्वृणीष्व बहून्पशून्हस्तिहिरण्यमश्वान् ।
+भूमेर्महदायतनं वृणीष्व स्वयं च जीव शरदो यावदिच्छसि ॥ २३ ॥
+एवमुक्तोऽपि पुनः प्रलोभयन्नुवाच मृत्युः — शतायुषः शतं वर्षाणि आयूंषि येषां तान् शतायुषः पुत्रपौत्रान् वृणीष्व । किञ्च, गवादिलक्षणान् बहून् पशून् हस्तिहिरण्यम् , हस्ती च हिरण्यं च हस्तिहिरण्यम् , अश्वांश्च । किञ्च, भूमेः पृथिव्याः महत् विस्तीर्णम् आयतनम् आश्रयं मण्डलं साम्राज्यं वृणीष्व । किञ्च, सर्वमप्येतदनर्थकं स्वयं चेदल्पायुरित्यत आह — स्वयं च त्वं जीव धारय शरीरं समग्रेन्द्रियकलापं शरदः वर्षाणि यावत् इच्छसि जीवितुम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Although told this, still Death says by way of tempting:
@@ -770,15 +988,24 @@ Shankara’s Commentary:
 Com.—Though thus addressed, still Death said, to tempt him again. ‘Satayushah, those who live a hundred years, i.e., centenarians; ask for centenarian sons and grandsons, besides, many cattle such as cows, etc., elephants, gold and horses. Ask for sovereignty over a large circuit of earth.’ And as all this would be useless, if he were himself short-lived, Death added ‘and yourself live as many years as you like with a body, where all the organs are vigorou.’
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 शतायुषः पुत्रपौत्रान्वृणीष्व बहून्पशून्हस्तिहिरण्यमश्वान् ।
 भूमेर्महदायतनं वृणीष्व स्वयं च जीव शरदो यावदिच्छसि ॥ २३ ॥
 एवमुक्तोऽपि पुनः प्रलोभयन्नुवाच मृत्युः — शतायुषः शतं वर्षाणि आयूंषि येषां तान् शतायुषः पुत्रपौत्रान् वृणीष्व । किञ्च, गवादिलक्षणान् बहून् पशून् हस्तिहिरण्यम् , हस्ती च हिरण्यं च हस्तिहिरण्यम् , अश्वांश्च । किञ्च, भूमेः पृथिव्याः महत् विस्तीर्णम् आयतनम् आश्रयं मण्डलं साम्राज्यं वृणीष्व । किञ्च, सर्वमप्येतदनर्थकं स्वयं चेदल्पायुरित्यत आह — स्वयं च त्वं जीव धारय शरीरं समग्रेन्द्रियकलापं शरदः वर्षाणि यावत् इच्छसि जीवितुम् ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V24_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतत्तुल्यं यदि मन्यसे वरं वृणीष्व वित्तं चिरजीविकां च ।
+महाभूमौ नचिकेतस्त्वमेधि कामानां त्वा कामभाजं करोमि ॥ २४ ॥
+एतत्तुल्यम् एतेन यथोपदिष्टेन सदृशम् अन्यमपि यदि मन्यसे वरम् , तमपि वृणीष्व । किञ्च, वित्तं प्रभूतं हिरण्यरत्नादि चिरजीविकां च सह वित्तेन वृणीष्वेत्येतत् । किं बहुना ? महाभूमौ महत्यां भूमौ राजा नचिकेतः त्वम् एधि भव । किञ्चान्यत् , कामानां दिव्यानां मानुषाणां च त्वा त्वां कामभाजं कामभागिनं कामार्हं करोमि, सत्यसङ्कल्पो ह्यहं देवः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Yadi, if; manyase, you think; some other varam, boon; etat-tulyam, as equal to this; even that boon, vṛṇīṣva, you ask for. Moreover, (you ask for) vittam, wealth—plenty of gold, jewels, etc; ca cirajīvikām, and long life—i.e. you ask for a long life together with wealth. In brief, tvam, you—Naciketā; edhi, become (a king); mahābhūmau, in a vast region. Besides, karomi, I make; tvā, you; kāmabhājam, partaker in the enjoyment—fit for enjoyment; kāmānām, of enjoyable things—divine as well as human; for I am a deity whose will never fails.
@@ -792,12 +1019,11 @@ Shankara’s Commentary:
 Com.—If you think of any other boon equal to that already explained, ask for that also; besides, ask for large quantities of gold and precious stones and longevity to boot. In short, rule as king in the, wide earth; moreover, I shall make thee enjoy all thy desires pertaining to men and gods; for, I am a Deva whose will never fails.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 एतत्तुल्यं यदि मन्यसे वरं वृणीष्व वित्तं चिरजीविकां च ।
 महाभूमौ नचिकेतस्त्वमेधि कामानां त्वा कामभाजं करोमि ॥ २४ ॥
 एतत्तुल्यम् एतेन यथोपदिष्टेन सदृशम् अन्यमपि यदि मन्यसे वरम् , तमपि वृणीष्व । किञ्च, वित्तं प्रभूतं हिरण्यरत्नादि चिरजीविकां च सह वित्तेन वृणीष्वेत्येतत् । किं बहुना ? महाभूमौ महत्यां भूमौ राजा नचिकेतः त्वम् एधि भव । किञ्चान्यत् , कामानां दिव्यानां मानुषाणां च त्वा त्वां कामभाजं कामभागिनं कामार्हं करोमि, सत्यसङ्कल्पो ह्यहं देवः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - किञ्च वित्तं प्रभूतमिति ।</summary>
@@ -809,8 +1035,19 @@ Com.—If you think of any other boon equal to that already explained, ask for t
 ‘अस्’ भुवीति धातोर्लोण्मध्यमपुरुषैकवचनान्तस्य निपात एधीति ततो भवेति व्याख्यातम् ॥ २३ - २४ - २५ - २६ - २७ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V25_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ये ये कामा दुर्लभा मर्त्यलोके सर्वान्कामांश्छन्दतः प्रार्थयस्व ।
+इमा रामाः सरथाः सतूर्या न हीदृशा लम्भनीया मनुष्यैः ।
+आभिर्मत्प्रत्ताभिः परिचारयस्व नचिकेतो मरणं मानुप्राक्षीः ॥ २५ ॥
+ये ये कामाः प्रार्थनीयाः दुर्लभाश्च मर्त्यलोके, सर्वान् तान् कामान् छन्दतः इच्छातः प्रार्थयस्व । किञ्च, इमाः दिव्या अप्सरसः, रमयन्ति पुरुषानिति रामाः, सह रथैर्वर्तन्त इति सरथाः, सतूर्याः सवादित्राः, ताश्च न हि लम्भनीयाः प्रापणीयाः ईदृशाः एवंविधाः मनुष्यैः मर्त्यैः अस्मदादिप्रसादमन्तरेण । आभिः मत्प्रत्ताभिः मया प्रदत्ताभिः परिचारिकाभिः परिचारयस्व आत्मानम् , पादप्रक्षालनादिशुश्रूषां कारयात्मन इत्यर्थः । हे नचिकेतः, मरणं मरणसम्बद्धं प्रश्नं प्रेत्यास्ति नास्तीति काकदन्तपरीक्षारूपं मा अनुप्राक्षीः मैवं प्रष्टुमर्हसि ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Ye ye, all things; that are kāmāḥ, desirable; and durlabhāḥ, difficult to get; martyaloke, in the human world; sarvān kāmān, all those desirable things; prārthayasva, ask for; chandataḥ, according to your choice. Moreover, imāḥ, here are; the celestial nymphs—the rāmāḥ (lit. women) who are so called because they delight (ramayanti) men; (and who are there) sarathāḥ, with chariots, and satūryāḥ, with musical instruments. Īdṛśāḥ, such (women); na hi lambhanīyāḥ, are not surely to be had—without the favour of persons like us; manuṣyaiḥ, by mortals. Ābhiḥ, by these—by these female attendants; matprattābhiḥ, who are offered by me; paricārayasva, get (yourselt ) served— i.e. get your own service performed, such as washing of feet etc. O Naciketā, maraṇam, of death—as to the problem of death, as to whether anything exists after the fall of the body or not, which question is (useless) like the examination of the teeth of a crow; mā anuprākṣīḥ, do not inquire—it does not befit you to ask thus.
@@ -824,16 +1061,25 @@ Shankara’s Commentary:
 Com.—Ask, as you like, for all desired objects, which are covetable, but not easily attainable in the land of mortals. Again, here are these celestial nymphs (the term Ramas meaning those who delight males) with their chariots and with their musical instruments; and women like these cannot be obtained by mortals without the grace of beings like us; with these female attendants given by me, have thy services performed, such as cleaning the feet with water, etc.; Oh Nachiketas, it does not become you to put me the question connected with death, i.e., whether, when man is dead, there is or is not anything surviving—a question (as unprofitable as that) of examining the number of crow’s teeth.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 ये ये कामा दुर्लभा मर्त्यलोके सर्वान्कामांश्छन्दतः प्रार्थयस्व ।
 इमा रामाः सरथाः सतूर्या न हीदृशा लम्भनीया मनुष्यैः ।
 आभिर्मत्प्रत्ताभिः परिचारयस्व नचिकेतो मरणं मानुप्राक्षीः ॥ २५ ॥
 ये ये कामाः प्रार्थनीयाः दुर्लभाश्च मर्त्यलोके, सर्वान् तान् कामान् छन्दतः इच्छातः प्रार्थयस्व । किञ्च, इमाः दिव्या अप्सरसः, रमयन्ति पुरुषानिति रामाः, सह रथैर्वर्तन्त इति सरथाः, सतूर्याः सवादित्राः, ताश्च न हि लम्भनीयाः प्रापणीयाः ईदृशाः एवंविधाः मनुष्यैः मर्त्यैः अस्मदादिप्रसादमन्तरेण । आभिः मत्प्रत्ताभिः मया प्रदत्ताभिः परिचारिकाभिः परिचारयस्व आत्मानम् , पादप्रक्षालनादिशुश्रूषां कारयात्मन इत्यर्थः । हे नचिकेतः, मरणं मरणसम्बद्धं प्रश्नं प्रेत्यास्ति नास्तीति काकदन्तपरीक्षारूपं मा अनुप्राक्षीः मैवं प्रष्टुमर्हसि ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V26_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+श्वोभावा मर्त्यस्य यदन्तकैतत्सर्वेन्द्रियाणां जरयन्ति तेजः ।
+अपि सर्वं जीवितमल्पमेव तवैव वाहास्तव नृत्यगीते ॥ २६ ॥
+मृत्युना एवं प्रलोभ्यमानोऽपि नचिकेता महाह्रदवदक्षोभ्य आह — श्वो भविष्यन्ति न वेति सन्दिह्यमान एव येषां भावो भवनं त्वयोपन्यस्तानां भोगानां ते श्वोभावाः । किञ्च, मर्त्यस्य मनुष्यस्य अन्तक हे मृत्यो, यत् एतत् सर्वेन्द्रियाणां तेजः तत् जरयन्ति अपक्षपयन्ति । अप्सरःप्रभृतयो भोगा अनर्थायैवैते, धर्मवीर्यप्रज्ञातेजोयशःप्रभृतीनां क्षपयितृत्वात् । यां चापि दीर्घजीविकां त्वं दित्ससि तत्रापि शृणु । सर्वं यद्ब्रह्मणोऽपि जीवितम् आयुः अल्पमेव, किमुतास्मदादिदीर्घजीविका । अतः तवैव तिष्ठन्तु वाहाः रथादयः, तथा तव नृत्यगीते च ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Although tempted thus, Naciketā, who was not to be perturbed like a vast lake, said:
@@ -849,15 +1095,24 @@ Shankara’s Commentary:
 Com.—Though thus tempted, Nachiketas unagitated like a large lake, said: svobhavah, enjoyments whose existence the next day is a matter of doubt; the enjoyments enumerated by you are ephemeral; again. Oh Death, they tend to the decline of the vigour of all the organs of man. These nymphs and other enjoyments only tend to harm, because they destroy virtue, strength, intellect, vigour, fame and the rest. As for the longevity that you will give me, hear me on that point. All life, even that of Brahma is, indeed, short. What need be said of our longevity. Therefore, keep the chariots, etc., for thyself alone, as also the dance and music.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 श्वोभावा मर्त्यस्य यदन्तकैतत्सर्वेन्द्रियाणां जरयन्ति तेजः ।
 अपि सर्वं जीवितमल्पमेव तवैव वाहास्तव नृत्यगीते ॥ २६ ॥
 मृत्युना एवं प्रलोभ्यमानोऽपि नचिकेता महाह्रदवदक्षोभ्य आह — श्वो भविष्यन्ति न वेति सन्दिह्यमान एव येषां भावो भवनं त्वयोपन्यस्तानां भोगानां ते श्वोभावाः । किञ्च, मर्त्यस्य मनुष्यस्य अन्तक हे मृत्यो, यत् एतत् सर्वेन्द्रियाणां तेजः तत् जरयन्ति अपक्षपयन्ति । अप्सरःप्रभृतयो भोगा अनर्थायैवैते, धर्मवीर्यप्रज्ञातेजोयशःप्रभृतीनां क्षपयितृत्वात् । यां चापि दीर्घजीविकां त्वं दित्ससि तत्रापि शृणु । सर्वं यद्ब्रह्मणोऽपि जीवितम् आयुः अल्पमेव, किमुतास्मदादिदीर्घजीविका । अतः तवैव तिष्ठन्तु वाहाः रथादयः, तथा तव नृत्यगीते च ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V27_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न वित्तेन तर्पणीयो मनुष्यो लप्स्यामहे वित्तमद्राक्ष्म चेत्त्वा ।
+जीविष्यामो यावदीशिष्यसि त्वं वरस्तु मे वरणीयः स एव ॥ २७ ॥
+किञ्च, न प्रभूतेन वित्तेन तर्पणीयो मनुष्यः । न हि लोके वित्तलाभः कस्यचित्तृप्तिकरो दृष्टः । यदि नामास्माकं वित्ततृष्णा स्यात् , लप्स्यामहे प्राप्स्यामहे वित्तम् , अद्राक्ष्म दृष्टवन्तो वयं चेत् त्वा त्वाम् । जीवितमपि तथैव — जीविष्यामः यावत् याम्ये पदे त्वम् ईशिष्यसि ईशिष्यसे प्रभुः स्याः । कथं हि मर्त्यस्त्वया समेत्याल्पधनायुर्भवेत् ? वरस्तु मे वरणीयः स एव यदात्मविज्ञानम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Besides, manuṣyaḥ, man; na tarpaṇīyaḥ, is not to be satisfied; vittena, with wealth—in abundance; for the acquisition of wealth is not seen in this world to satisfy anyone. Should there arise in us any hankering for wealth, lapsyāmahe, we shall acquire, i.e. we shall get; vittam, wealth; cet adrākṣma, now that we have seen; tvā, you—tvā being the same as tvām, you. Thus, too, we shall get longevity. Jīviṣyāmaḥ, we shall live; yāvat, as long as; tvam, you; īśiṣyasi (should rather be īśiṣyase), will rule—lord it over in the position of Death. How can a man, after having met you, become poor or short-lived? Varaḥ tu me varaṇīyaḥ saḥ eva, but the boon that is worth praying for by me is that alone—that which is the knowledge of the Self.
@@ -871,15 +1126,24 @@ Shankara’s Commentary:
 Com.—Moreover, man is not to be satisfied with much wealth; for, attainment of wealth has not been found to ensure delight to anybody. If ever we have thirst for wealth, we shall get it, if we have seen thee; so also, long life; we shall live, as long as you rule in your place; for, how could a mortal, after approaching thee, become poor or short-lived. Therefore, the boon fit to be craved for by me is that alone, i.e., the knowledge of the atman.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 न वित्तेन तर्पणीयो मनुष्यो लप्स्यामहे वित्तमद्राक्ष्म चेत्त्वा ।
 जीविष्यामो यावदीशिष्यसि त्वं वरस्तु मे वरणीयः स एव ॥ २७ ॥
 किञ्च, न प्रभूतेन वित्तेन तर्पणीयो मनुष्यः । न हि लोके वित्तलाभः कस्यचित्तृप्तिकरो दृष्टः । यदि नामास्माकं वित्ततृष्णा स्यात् , लप्स्यामहे प्राप्स्यामहे वित्तम् , अद्राक्ष्म दृष्टवन्तो वयं चेत् त्वा त्वाम् । जीवितमपि तथैव — जीविष्यामः यावत् याम्ये पदे त्वम् ईशिष्यसि ईशिष्यसे प्रभुः स्याः । कथं हि मर्त्यस्त्वया समेत्याल्पधनायुर्भवेत् ? वरस्तु मे वरणीयः स एव यदात्मविज्ञानम् ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V28_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अजीर्यताममृतानामुपेत्य जीर्यन्मर्त्यः क्वधःस्थः प्रजानन् ।
+अभिध्यायन्वर्णरतिप्रमोदानतिदीर्घे जीविते को रमेत ॥ २८ ॥
+यतश्च अजीर्यतां वयोहानिमप्राप्नुवताम् अमृतानां सकाशम् उपेत्य उपगम्य आत्मन उत्कृष्टं प्रयोजनान्तरं प्राप्तव्यं तेभ्यः प्रजानन् उपलभमानः स्वयं तु जीर्यन् मर्त्यः जरामरणवान् क्वधःस्थः कुः पृथिवी अधश्चासावन्तरिक्षादिलोकापेक्षया तस्यां तिष्ठतीति क्वधःस्थः सन् कथमेवमविवेकिभिः प्रार्थनीयं पुत्रवित्ताद्यस्थिरं वृणीते । ‘क्व तदास्थः’ इति वा पाठान्तरम् । अस्मिन्पक्षे चैवमक्षरयोजना— तेषु पुत्रादिषु आस्था आस्थितिः तात्पर्येण वर्तनं यस्य स तदास्थः । ततोऽधिकतरं पुरुषार्थं दुष्प्रापमपि अभिप्रेप्सुः क्व तदास्थो भवेत् ? न कश्चित्तदसारज्ञस्तदर्थी स्यादित्यर्थः । सर्वो ह्युपर्युपर्येव बुभूषति लोकः । तस्मान्न पुत्रवित्तादिलोभैः प्रलोभ्योऽहम् । किञ्च, अप्सरःप्रमुखान् वर्णरतिप्रमोदान् अनवस्थितरूपतया अभिध्यायन् निरूपयन् यथावत् अतिदीर्घे जीविते कः विवेकी रमेत ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Besides, upetya, having approached the proximity; ajīryatām, of the undecaying, of those who do not undergo the loss of age; amṛtānām, of the immortals; (and) prajānan, knowing, perceiving—that some other better benefit can be derived from them; but himself being jīryan martyaḥ, subject to decrepitude and death; (and himself) kvadhaḥsthaḥ, living on the earth—the word being derived thus: ku is the earth and it is adhaḥ, below, in relation to the sky and other regions; one who lives (tiṣṭhati) there is kvadhaḥsthaḥ. (Being so) how can he ask for such evanescent things as sons, wealth, gold etc. which are fit to be prayed for by the non-discriminating people? Or there may be a different reading—kva tadāsthaḥ—in which case the words are to be construed thus: tadāsthaḥ is one who has āsthā, absorption in, resorts to with absorption (teṣu) in those, sons etc; kva (means) when. (So the phrase means)—when will one, who wishes to achieve a human goal higher than that, difficult though it is to secure, become tadāsthaḥ, occupied with them? The idea is that nobody who knows their worthlessness will hanker after them. For every person verily wants to go higher and higher up. Therefore I am not to be seduced by the lure of sons, wealth etc. Moreover kaḥ, who, what sensible man; abhidhyāyan, while deliberating on—ascertaining the real nature of; varṇaratipramodān, music, disport, and delight—derivable from celestial nymphs etc.; as transitory; rameta, will delight; atidīrghe jīvite, in a long life?
@@ -893,12 +1157,11 @@ Shankara’s Commentary:
 Com.—Again, having approached those whose age knows no decay and who are immortal and knowing of some other surpassing benefit to be had from them, how çould a mortal, himself living on earth below (below, relatively the Antariksha, i.e., region of the sky), pray for such transitory things, as sons, wealth, gold, etc., covetable only by the ignorant? Another reading has ‘Kvatadasthah’ for ‘Kvadhasthah’; the meaning according to this reading is this: Tadasthah, one who ardently covets them, i.e., sons and the rest; when will one, who seeks higher objects than these though difficult to attain, thirst for these? The meaning is that no one who knows them as valueless, will wish for them. Everybody in the world wishes to become something higher and higher than he is; therefore, I am not to be tempted by the prospect of sons, wealth, etc.; and what sensible man will delight in longevity who knows the transitory nature: of nymphs and of the delights of music and sports?
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अजीर्यताममृतानामुपेत्य जीर्यन्मर्त्यः क्वधःस्थः प्रजानन् ।
 अभिध्यायन्वर्णरतिप्रमोदानतिदीर्घे जीविते को रमेत ॥ २८ ॥
 यतश्च अजीर्यतां वयोहानिमप्राप्नुवताम् अमृतानां सकाशम् उपेत्य उपगम्य आत्मन उत्कृष्टं प्रयोजनान्तरं प्राप्तव्यं तेभ्यः प्रजानन् उपलभमानः स्वयं तु जीर्यन् मर्त्यः जरामरणवान् क्वधःस्थः कुः पृथिवी अधश्चासावन्तरिक्षादिलोकापेक्षया तस्यां तिष्ठतीति क्वधःस्थः सन् कथमेवमविवेकिभिः प्रार्थनीयं पुत्रवित्ताद्यस्थिरं वृणीते । ‘क्व तदास्थः’ इति वा पाठान्तरम् । अस्मिन्पक्षे चैवमक्षरयोजना— तेषु पुत्रादिषु आस्था आस्थितिः तात्पर्येण वर्तनं यस्य स तदास्थः । ततोऽधिकतरं पुरुषार्थं दुष्प्रापमपि अभिप्रेप्सुः क्व तदास्थो भवेत् ? न कश्चित्तदसारज्ञस्तदर्थी स्यादित्यर्थः । सर्वो ह्युपर्युपर्येव बुभूषति लोकः । तस्मान्न पुत्रवित्तादिलोभैः प्रलोभ्योऽहम् । किञ्च, अप्सरःप्रमुखान् वर्णरतिप्रमोदान् अनवस्थितरूपतया अभिध्यायन् निरूपयन् यथावत् अतिदीर्घे जीविते कः विवेकी रमेत ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यत­श्चा­जी­र्य­ता­मि­त्या­दिना ॥ २८ - २९ ॥</summary>
@@ -910,8 +1173,19 @@ Com.—Again, having approached those whose age knows no decay and who are immor
 इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमच्छुद्धानन्दपूज्यपादशिष्यानन्दज्ञानविरचिते काठकोपनिषद्भाष्यव्याख्याने प्रथमा वल्ली समाप्ता ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V29_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यस्मिन्निदं विचिकित्सन्ति मृत्यो यत्साम्पराये महति ब्रूहि नस्तत् ।
+योऽयं वरो गूढमनुप्रविष्टो नान्यं तस्मान्नचिकेता वृणीते ॥ २९ ॥
+अतो विहायानित्यैः कामैः प्रलोभनम् , यन्मया प्रार्थितं यस्मिन् प्रेते इदं विचिकित्सनं विचिकित्सन्ति अस्ति नास्तीत्येवंप्रकारं हे मृत्यो, साम्पराये परलोकविषये महति महाप्रयोजननिमित्ते आत्मनो निर्णयविज्ञानं यत् , तत् ब्रूहि कथय नः अस्मभ्यम् । किं बहुना, योऽयं प्रकृत आत्मविषयः वरः गूढं गहनं दुर्विवेचनं प्राप्तः अनुप्रविष्टः, तस्मात् वरात् अन्यम् अविवेकिभिः प्रार्थनीयमनित्यविषयं वरं नचिकेताः न वृणीते मनसापि इति श्रुतेर्वचनमिति ॥
+इति प्रथमवल्लीभाष्यम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Hence give up alluring me with transitory things and brūhi naḥ tell us; tat, that, which is prayed for by me; yasmin, about which—which Self; people idam vicikitsanti, entertain this doubt—as to whether it exists or not; sāmparāye, in the context of the next world—when a man dies; yat, which—which conclusive knowledge of the Self; mahati, is calculated to lead to a great result. To be brief, ayam varaḥ, this boon—that relates to the Self under discussion; yaḥ, which (boon); gūḍham anupraviṣṭaḥ, has entered into an inaccessible recess—has become very inscrutable: apart from that boon anyam, any other—any boon with regard to the non-Self that can be sought after by senseless people; naciketā na vṛṇīte, Naciketā does not pray for—even in thought. This (last sentence) is a statement by the Upaniṣad itself (and is not an utterance of Naciketā).
@@ -927,18 +1201,27 @@ Com.—Therefore, giving up the idea of tempting me by promise of ephemeral obje
 Here ends the First Part.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यस्मिन्निदं विचिकित्सन्ति मृत्यो यत्साम्पराये महति ब्रूहि नस्तत् ।
 योऽयं वरो गूढमनुप्रविष्टो नान्यं तस्मान्नचिकेता वृणीते ॥ २९ ॥
 अतो विहायानित्यैः कामैः प्रलोभनम् , यन्मया प्रार्थितं यस्मिन् प्रेते इदं विचिकित्सनं विचिकित्सन्ति अस्ति नास्तीत्येवंप्रकारं हे मृत्यो, साम्पराये परलोकविषये महति महाप्रयोजननिमित्ते आत्मनो निर्णयविज्ञानं यत् , तत् ब्रूहि कथय नः अस्मभ्यम् । किं बहुना, योऽयं प्रकृत आत्मविषयः वरः गूढं गहनं दुर्विवेचनं प्राप्तः अनुप्रविष्टः, तस्मात् वरात् अन्यम् अविवेकिभिः प्रार्थनीयमनित्यविषयं वरं नचिकेताः न वृणीते मनसापि इति श्रुतेर्वचनमिति ॥
 इति प्रथमवल्लीभाष्यम् ॥
-
+</details>
 </details>
 
 ## प्रथमोऽध्यायः द्वितीया वल्ली
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V01_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यच्छ्रेयोऽन्यदुतैव प्रेयस्ते उभे नानार्थे पुरुषं सिनीतः ।
+तयोः श्रेय आददानस्य साधु भवति हीयतेऽर्थाद्य उ प्रेयो वृणीते ॥ १ ॥
+परीक्ष्य शिष्यं विद्यायोग्यतां चावगम्याह — अन्यत् पृथगेव श्रेयः निःश्रेयसं तथा अन्यत् उतैव अपि च प्रेयः प्रियतरमपि ते श्रेयःप्रेयसी उभे नानार्थे भिन्नप्रयोजने सती पुरुषम् अधिकृतं वर्णाश्रमादिविशिष्टं सिनीतः बध्नीतः । ताभ्यां विद्याविद्याभ्यामात्मकर्तव्यतया प्रयुज्यते सर्वः पुरुषः । प्रेयःश्रेयसोर्हि अभ्युदयामृतत्वार्थी पुरुषः प्रवर्तते । अतः श्रेयःप्रेयःप्रयोजनकर्तव्यतया ताभ्यां बद्ध इत्युच्यते सर्वः पुरुषः । ते यद्यप्येकैकपुरुषार्थसम्बन्धिनी विद्याविद्यारूपत्वाद्विरुद्धे इत्यन्यतरापरित्यागेनैकेन पुरुषेण सहानुष्ठातुमशक्यत्वात्तयोः हित्वा अविद्यारूपं प्रेयः, श्रेय एव केवलम् आददानस्य उपादानं कुर्वतः साधु शोभनं शिवं भवति । यस्त्वदूरदर्शी विमूढो हीयते वियुज्यते अर्थात् पुरुषार्थात्पारमार्थिकात्प्रयोजनान्नित्यात् प्रच्यवत इत्यर्थः । कोऽसौ ? य उ प्रेयः वृणीते उपादत्ते इत्येतत् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Having tested the disciple and found his fitness for knowledge, he (Yama) said:
@@ -954,12 +1237,11 @@ Shankara’s Commentary:
 Com.—Having thus tested the disciple and found him worthy of the knowledge, Death said ‘good is one thing and pleasant is another.’ Both these, the good and the pleasant, serving different ends, bind man competent for both, subject to the varying conditions of caste, orders of life, etc., i.e., all men are propelled in their mind by these two actions; for, according as one wishes for prosperity or immortality, he attempts at what is good and what is pleasant. Therefore as men have to perform acts to obtain what is good and what is pleasant, all men are said to be bound by these. These two, though connected with the realisation of one or other of the covetables of man, are opposed to each other, one being in the nature of knowledge and the other of ignorance. Thus, as both these are impossible to be pursued by the same individual without abandoning either, happiness falls to him who, of these two, rejects what is merely pleasant, being in the nature of ignorance, and pursues only the good. But he, who is not far-sighted, who is ignorant and who pursues only the pleasant, is separated from, i.e., misses the true and eternal end of man.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अन्यच्छ्रेयोऽन्यदुतैव प्रेयस्ते उभे नानार्थे पुरुषं सिनीतः ।
 तयोः श्रेय आददानस्य साधु भवति हीयतेऽर्थाद्य उ प्रेयो वृणीते ॥ १ ॥
 परीक्ष्य शिष्यं विद्यायोग्यतां चावगम्याह — अन्यत् पृथगेव श्रेयः निःश्रेयसं तथा अन्यत् उतैव अपि च प्रेयः प्रियतरमपि ते श्रेयःप्रेयसी उभे नानार्थे भिन्नप्रयोजने सती पुरुषम् अधिकृतं वर्णाश्रमादिविशिष्टं सिनीतः बध्नीतः । ताभ्यां विद्याविद्याभ्यामात्मकर्तव्यतया प्रयुज्यते सर्वः पुरुषः । प्रेयःश्रेयसोर्हि अभ्युदयामृतत्वार्थी पुरुषः प्रवर्तते । अतः श्रेयःप्रेयःप्रयोजनकर्तव्यतया ताभ्यां बद्ध इत्युच्यते सर्वः पुरुषः । ते यद्यप्येकैकपुरुषार्थसम्बन्धिनी विद्याविद्यारूपत्वाद्विरुद्धे इत्यन्यतरापरित्यागेनैकेन पुरुषेण सहानुष्ठातुमशक्यत्वात्तयोः हित्वा अविद्यारूपं प्रेयः, श्रेय एव केवलम् आददानस्य उपादानं कुर्वतः साधु शोभनं शिवं भवति । यस्त्वदूरदर्शी विमूढो हीयते वियुज्यते अर्थात् पुरुषार्थात्पारमार्थिकात्प्रयोजनान्नित्यात् प्रच्यवत इत्यर्थः । कोऽसौ ? य उ प्रेयः वृणीते उपादत्ते इत्येतत् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - परीक्ष्ये</summary>
@@ -979,8 +1261,18 @@ Com.—Having thus tested the disciple and found him worthy of the knowledge, De
 ते यद्यप्येकैकपुरुषसम्बन्धिनी तथाऽपि विरुद्धे ॥ १ - २ - ३ - ४ - ५ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V02_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+श्रेयश्च प्रेयश्च मनुष्यमेतस्तौ सम्परीत्य विविनक्ति धीरः ।
+श्रेयो हि धीरोऽभि प्रेयसो वृणीते प्रेयो मन्दो योगक्षेमाद्वृणीते ॥ २ ॥
+यद्युभे अपि कर्तुं स्वायत्ते पुरुषेण, किमर्थं प्रेय एवादत्ते बाहुल्येन लोक इति, उच्यते । सत्यं स्वायत्ते ; तथापि साधनतः फलतश्च मन्दबुद्धीनां दुर्विवेकरूपे सती व्यामिश्रीभूते इव मनुष्यं पुरुषम् आ इतः एतः प्राप्नुतः श्रेयश्च प्रेयश्च । अतो हंस इवाम्भसः पयः, तौ श्रेयःप्रेयःपदार्थौ सम्परीत्य सम्यक्परिगम्य मनसा आलोच्य गुरुलाघवं विविनक्ति पृथक्करोति धीरः धीमान् । विविच्य च श्रेयो हि श्रेय एव अभिवृणीते प्रेयसोऽभ्यर्हितत्वाच्छ्रेयसः । कोऽसौ ? धीरः । यस्तु मन्दः अल्पबुद्धिः सः सदसद्विवेकासामर्थ्यात् योगक्षेमात् योगक्षेमनिमित्तं शरीराद्युपचयरक्षणनिमित्तमित्येतत् । प्रेयः पशुपुत्रादिलक्षणं वृणीते ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 If both can be done by a man at will, why do people cling mostly to the pleasurable only? This is being answered:
@@ -998,15 +1290,24 @@ Shankara’s Commentary:
 Com.—If both the sweet and the good can be pursued at will, why do the mankind, in general, pursue the sweet? This is explained; it is true that they can both be pursued; still, as they are not easily distinguishable by persons of poor intelligence, either in respect of the means to their attainment, or in respect of their fruits, both the sweet and the good become as it were mingled, and approach man. Therefore the intelligent man examines both the sweet and the good as a flamingo separates milk and water and having considered in his mind their relative weight, divides them both and follows the good alone, as preferable to the sweet; but the man of poor intelligence, incapable of such discernment, pursues the sweet, such as cattle, sons and the rest, for the purpose of fattening and preserving his body, etc.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 श्रेयश्च प्रेयश्च मनुष्यमेतस्तौ सम्परीत्य विविनक्ति धीरः ।
 श्रेयो हि धीरोऽभि प्रेयसो वृणीते प्रेयो मन्दो योगक्षेमाद्वृणीते ॥ २ ॥
 यद्युभे अपि कर्तुं स्वायत्ते पुरुषेण, किमर्थं प्रेय एवादत्ते बाहुल्येन लोक इति, उच्यते । सत्यं स्वायत्ते ; तथापि साधनतः फलतश्च मन्दबुद्धीनां दुर्विवेकरूपे सती व्यामिश्रीभूते इव मनुष्यं पुरुषम् आ इतः एतः प्राप्नुतः श्रेयश्च प्रेयश्च । अतो हंस इवाम्भसः पयः, तौ श्रेयःप्रेयःपदार्थौ सम्परीत्य सम्यक्परिगम्य मनसा आलोच्य गुरुलाघवं विविनक्ति पृथक्करोति धीरः धीमान् । विविच्य च श्रेयो हि श्रेय एव अभिवृणीते प्रेयसोऽभ्यर्हितत्वाच्छ्रेयसः । कोऽसौ ? धीरः । यस्तु मन्दः अल्पबुद्धिः सः सदसद्विवेकासामर्थ्यात् योगक्षेमात् योगक्षेमनिमित्तं शरीराद्युपचयरक्षणनिमित्तमित्येतत् । प्रेयः पशुपुत्रादिलक्षणं वृणीते ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V03_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स त्वं प्रियान्प्रियरूपांश्च कामानभिध्यायन्नचिकेतोऽत्यस्राक्षीः ।
+नैतां सृङ्कां वित्तमयीमवाप्तो यस्यां मज्जन्ति बहवो मनुष्याः ॥ ३ ॥
+स त्वं पुनः पुनः मया प्रलोभ्यमानोऽपि प्रियान् पुत्रादीन् प्रियरूपांश्च अप्सरःप्रभृतिलक्षणान् कामान् अभिध्यायन् चिन्तयन् तेषामनित्यत्वासारत्वादिदोषान् हे नचिकेतः, अत्यस्राक्षीः अतिसृष्टवान् परित्यक्तवानसि ; अहो बुद्धिमत्ता तव । न एताम् अवाप्तवानसि सृङ्कां सृतिं कुत्सितां मूढजनप्रवृत्तां वित्तमयीं धनप्रायाम् ; यस्यां सृतौ मज्जन्ति सीदन्ति बहवः अनेके मूढा मनुष्याः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Saḥ tvam, you, such as you are—though tempted by me again and again; abhidhyāyan, having considered—the defects such as impermanence and unsubstantiality of; kāmān, desirable things; viz priyān, dear ones, such as children etc.; ca, and; priyarūpān, producers of delight, such as nymphs etc.:footnote{Children are one's own Self, as it were, whereas nymphs are a degree removed from one.} naciketaḥ, O Naciketā; atyasrākṣīḥ, you have discarded. What an intelligence you have! Na avāptaḥ, you have not accepted; etām, this; ugly sṛṅkām, course; vittamayīm, abounding in wealth; which is resorted to by ignorant people; yasyām, in which course; bahavaḥ, many; manuṣyāḥ, men; majjanti, sink, come to grief.
@@ -1020,15 +1321,24 @@ Shankara’s Commentary:
 Com.—You, though repeatedly tempted by me, have renounced objects of desires, such as sons, etc., and also objects of sweet shape, such as nymphs, judging well of them and ascertaining their faults, i.e., their ephemeral and sapless nature. Oh Nachiketas, how intelligent you are! You have not taken up this contemptible path of wealth, trodden by the ignorant men, in which many fools come to grief.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 स त्वं प्रियान्प्रियरूपांश्च कामानभिध्यायन्नचिकेतोऽत्यस्राक्षीः ।
 नैतां सृङ्कां वित्तमयीमवाप्तो यस्यां मज्जन्ति बहवो मनुष्याः ॥ ३ ॥
 स त्वं पुनः पुनः मया प्रलोभ्यमानोऽपि प्रियान् पुत्रादीन् प्रियरूपांश्च अप्सरःप्रभृतिलक्षणान् कामान् अभिध्यायन् चिन्तयन् तेषामनित्यत्वासारत्वादिदोषान् हे नचिकेतः, अत्यस्राक्षीः अतिसृष्टवान् परित्यक्तवानसि ; अहो बुद्धिमत्ता तव । न एताम् अवाप्तवानसि सृङ्कां सृतिं कुत्सितां मूढजनप्रवृत्तां वित्तमयीं धनप्रायाम् ; यस्यां सृतौ मज्जन्ति सीदन्ति बहवः अनेके मूढा मनुष्याः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V04_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दूरमेते विपरीते विषूची अविद्या या च विद्येति ज्ञाता ।
+विद्याभीप्सिनं नचिकेतसं मन्ये न त्वा कामा बहवोऽलोलुपन्त ॥ ४ ॥
+‘तयोः श्रेय आददानस्य साधु भवति हीयतेऽर्थाद्य उ प्रेयो वृणीते’ इति ह्युक्तम् ; तत्कस्मात् ? यतः दूरं दूरेण महतान्तरेण एते विपरीते अन्योन्यव्यावृत्तरूपे विवेकाविवेकात्मकत्वात् तमःप्रकाशाविव विषूची विषूच्यौ नानागती भिन्नफले संसारमोक्षहेतुत्वेनेत्येतत् । के ते इति, उच्यते । या च अविद्या प्रेयोविषया विद्येति च श्रेयोविषया ज्ञाता निर्ज्ञाता अवगता पण्डितैः । तत्र विद्याभीप्सिनं विद्यार्थिनं नचिकेतसं त्वामहं मन्ये । कस्मात् ? यस्मादविद्वद्बुद्धिप्रलोभिनः कामाः अप्सरःप्रभृतयः बहवोऽपि त्वा त्वां न अलोलुपन्त न विच्छेदं कृतवन्तः श्रेयोमार्गादात्मोपभोगाभिवाञ्छासम्पादनेन । अतो विद्यार्थिनं श्रेयोभाजनं मन्ये इत्यभिप्रायः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 It has been said, "Good befalls him who accepts the preferable among these two. He who selects the pleasurable falls from the true end" (Ka. I.ii. 1). Why is that so?—Because:
@@ -1044,15 +1354,24 @@ Shankara’s Commentary:
 Com.—It has been stated that he who, of these pursues the good, attains the good and he that pursues the pleasant forfeits consummation; why is that so? Because, these two travel at a great distance from each-other, being mutually exclusive as they are of the nature of knowledge and ignorance, like light and darkness going different ways, i.e., leading to different results, being the cause of bondage and emancipation. What are these two is explained. Ignorance which, deals with ‘the pleasant’ and knowledge which deals with ‘the good,’ both well understood by the intelligent; here, I regard you Nachiketas, as longings after knowledge, because objects of desire the nymphs and the rest—which tempt the intellect of the ignorant, have not, though numerous, shaken thee, i.e., diverted thee from the path of ‘the good, by creating in you a desire for worldly enjoyment. Therefore, I regards you as longing after knowledge and worthy of attaining ‘the good.’ This is the drift.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 दूरमेते विपरीते विषूची अविद्या या च विद्येति ज्ञाता ।
 विद्याभीप्सिनं नचिकेतसं मन्ये न त्वा कामा बहवोऽलोलुपन्त ॥ ४ ॥
 ‘तयोः श्रेय आददानस्य साधु भवति हीयतेऽर्थाद्य उ प्रेयो वृणीते’ इति ह्युक्तम् ; तत्कस्मात् ? यतः दूरं दूरेण महतान्तरेण एते विपरीते अन्योन्यव्यावृत्तरूपे विवेकाविवेकात्मकत्वात् तमःप्रकाशाविव विषूची विषूच्यौ नानागती भिन्नफले संसारमोक्षहेतुत्वेनेत्येतत् । के ते इति, उच्यते । या च अविद्या प्रेयोविषया विद्येति च श्रेयोविषया ज्ञाता निर्ज्ञाता अवगता पण्डितैः । तत्र विद्याभीप्सिनं विद्यार्थिनं नचिकेतसं त्वामहं मन्ये । कस्मात् ? यस्मादविद्वद्बुद्धिप्रलोभिनः कामाः अप्सरःप्रभृतयः बहवोऽपि त्वा त्वां न अलोलुपन्त न विच्छेदं कृतवन्तः श्रेयोमार्गादात्मोपभोगाभिवाञ्छासम्पादनेन । अतो विद्यार्थिनं श्रेयोभाजनं मन्ये इत्यभिप्रायः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V05_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अविद्यायामन्तरे वर्तमानाः स्वयं धीराः पण्डितंमन्यमानाः ।
+दन्द्रम्यमाणाः परियन्ति मूढा अन्धेनैव नीयमाना यथान्धाः ॥ ५ ॥
+ये तु संसारभाजो जनाः, अविद्यायाम् अन्तरे मध्ये घनीभूत इव तमसि वर्तमानाः वेष्ट्यमानाः पुत्रपश्वादितृष्णापाशशतैः, स्वयं धीराः प्रज्ञावन्तः पण्डिताः शास्त्रकुशलाश्चेति मन्यमानाः ते दन्द्रम्यमाणाः अत्यर्थं कुटिलामनेकरूपां गतिं गच्छन्तः जरामरणरोगादिदुःखैः परियन्ति परिगच्छन्ति मूढाः अविवेकिनः अन्धेनैव दृष्टिविकलेनैव नीयमानाः विषमे पथि यथा बहवः अन्धाः महान्तमनर्थमृच्छन्ति, तद्वत् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 But those who are fit for worldly existence, they, vartamānāḥ, living; avidyāyām antare, in the midst of ignorance—as though in the midst of thick darkness, being entangled in hundreds of fetters, forged by craving for sons, cattle, etc; manyamānāḥ, considering—(thinking of themselves), svayam “we ourselves are; dhīrāḥ, intelligent; and paṇḍitāḥ, versed in the scriptures”; those mūḍhāḥ, senseless, non-discriminating people; pariyanti, go round and round; dandramyamāṇāḥ, by followingfootnote{Our reading is gacchantạḥ. A different reading is icchantạḥ, wishing for.} very much the various crooked courses, being afflicted by old age, death, disease, etc.; just as many andhāḥ, blind people; nīyamānāḥ, being led; andhena eva, by the blind indeed, on an uneven road, come to great calamity.
@@ -1066,15 +1385,24 @@ Shankara’s Commentary:
 Com.—But those men living in Samsara in the midst of ignorance as in thick darkness, entangled in a hundred meshes formed by attachment for sons, cattle and the rest, regarding themselves as intelligent and well-versed in the Sastras, go round and round, get into many crooked ways afflicted with miseries such as old age, death, disease, etc., devoid of discernment, just as the blind led by the blind in uneven paths come to great grief.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अविद्यायामन्तरे वर्तमानाः स्वयं धीराः पण्डितंमन्यमानाः ।
 दन्द्रम्यमाणाः परियन्ति मूढा अन्धेनैव नीयमाना यथान्धाः ॥ ५ ॥
 ये तु संसारभाजो जनाः, अविद्यायाम् अन्तरे मध्ये घनीभूत इव तमसि वर्तमानाः वेष्ट्यमानाः पुत्रपश्वादितृष्णापाशशतैः, स्वयं धीराः प्रज्ञावन्तः पण्डिताः शास्त्रकुशलाश्चेति मन्यमानाः ते दन्द्रम्यमाणाः अत्यर्थं कुटिलामनेकरूपां गतिं गच्छन्तः जरामरणरोगादिदुःखैः परियन्ति परिगच्छन्ति मूढाः अविवेकिनः अन्धेनैव दृष्टिविकलेनैव नीयमानाः विषमे पथि यथा बहवः अन्धाः महान्तमनर्थमृच्छन्ति, तद्वत् ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V06_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न साम्परायः प्रतिभाति बालं प्रमाद्यन्तं वित्तमोहेन मूढम् ।
+अयं लोको नास्ति पर इति मानी पुनः पुनर्वशमापद्यते मे ॥ ६ ॥
+अत एव मूढत्वात् न साम्परायः प्रतिभाति । सम्परेयत इति सम्परायः परलोकः, तत्प्राप्तिप्रयोजनः साधनविशेषः शास्त्रीयः साम्परायः । स च बालम् अविवेकिनं प्रति न प्रतिभाति न प्रकाशते नोपतिष्ठत इत्येतत् । प्रमाद्यन्तं प्रमादं कुर्वन्तं पुत्रपश्वादिप्रयोजनेष्वासक्तमनसं तथा वित्तमोहेन वित्तनिमित्तेनाविवेकेन मूढं तमसाच्छन्नम् । स तु अयमेव लोकः योऽयं दृश्यमानः स्त्र्यन्नपानादिविशिष्टः नास्ति परः अदृष्टो लोकः इत्येवं मननशीलः मानी पुनः पुनः जनित्वा वशम् अधीनताम् आपद्यते मे मृत्योर्मम । जननमरणादिलक्षणदुःखप्रबन्धारूढ एव भवतीत्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Because of this alone, because of ignorance, the means for the attainment of the other world does not become revealed (to them):
@@ -1090,15 +1418,24 @@ Shankara’s Commentary:
 Com.—Therefore alone, i.e., being ignorant, the way to the other world shines not for him. Samparayah, the other world. Samparayah, some means pointed out by the Sastras and leading to the attainment of the other world; that means does not shine for the benefit of the ignorant man who is led astray, his mind being engrossed by such benefits, as son, cattle, etc., and who is enveloped by the darkness Of ignorance caused by wealth. Constantly thinking that this world alone which is perceived and which consists of women, food, drink, etc., exists, and that there is no other invisible world, he is born again and again and becomes subject to me, i.e., Death. The meaning is that he becomes subject to be tossed in grief, such as birth, death, etc., such is the world in general.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 न साम्परायः प्रतिभाति बालं प्रमाद्यन्तं वित्तमोहेन मूढम् ।
 अयं लोको नास्ति पर इति मानी पुनः पुनर्वशमापद्यते मे ॥ ६ ॥
 अत एव मूढत्वात् न साम्परायः प्रतिभाति । सम्परेयत इति सम्परायः परलोकः, तत्प्राप्तिप्रयोजनः साधनविशेषः शास्त्रीयः साम्परायः । स च बालम् अविवेकिनं प्रति न प्रतिभाति न प्रकाशते नोपतिष्ठत इत्येतत् । प्रमाद्यन्तं प्रमादं कुर्वन्तं पुत्रपश्वादिप्रयोजनेष्वासक्तमनसं तथा वित्तमोहेन वित्तनिमित्तेनाविवेकेन मूढं तमसाच्छन्नम् । स तु अयमेव लोकः योऽयं दृश्यमानः स्त्र्यन्नपानादिविशिष्टः नास्ति परः अदृष्टो लोकः इत्येवं मननशीलः मानी पुनः पुनः जनित्वा वशम् अधीनताम् आपद्यते मे मृत्योर्मम । जननमरणादिलक्षणदुःखप्रबन्धारूढ एव भवतीत्यर्थः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V07_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+श्रवणायापि बहुभिर्यो न लभ्यः शृण्वन्तोऽपि बहवो यं न विद्युः ।
+आश्चर्यो वक्ता कुशलोऽस्य लब्धा आश्चर्यो ज्ञाता कुशलानुशिष्टः ॥ ७ ॥
+प्रायेण ह्येवंविध एव लोकः । यस्तु श्रेयोर्थी स सहस्रेषु कश्चिदेवात्मविद्भवति त्वद्विधः यस्मात् श्रवणायापि श्रवणार्थं श्रोतुमपि यः न लभ्यः आत्मा बहुभिः अनेकैः, शृण्वन्तोऽपि बहवः अनेके अन्ये यम् आत्मानं न विद्युः न विदन्ति अभागिनः असंस्कृतात्मानो न विजानीयुः । किञ्च, अस्य वक्तापि आश्चर्यः अद्भुतवदेव, अनेकेषु कश्चिदेव भवति । तथा श्रुत्वापि अस्य आत्मनः कुशलः निपुण एवानेकेषु लब्धा कश्चिदेव भवति । यस्मात् आश्चर्यः ज्ञाता कश्चिदेव कुशलानुशिष्टः कुशलेन निपुणेनाचार्येणानुशिष्टः सन् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 But among thousands, it is only one like you who hankers after the preferable, and who becomes a knowner of the Self; because:
@@ -1114,12 +1451,11 @@ Shankara’s Commentary:
 Com.—Of thousands who seek good, it is some one like you who becomes the knower of the atman; for, even for hearing, the atman is not attainable by many; many others, though they hear of him, do not know the atman, not being entitled, because their minds are not purified; again, the expounder of the itman is, like a wonder, some one among many, Similarly, even among many who have so heard, some one alone of many, that is able, attains the atman; the knower of the atman is a wonder—some me who is instructed by an able preceptor.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 श्रवणायापि बहुभिर्यो न लभ्यः शृण्वन्तोऽपि बहवो यं न विद्युः ।
 आश्चर्यो वक्ता कुशलोऽस्य लब्धा आश्चर्यो ज्ञाता कुशलानुशिष्टः ॥ ७ ॥
 प्रायेण ह्येवंविध एव लोकः । यस्तु श्रेयोर्थी स सहस्रेषु कश्चिदेवात्मविद्भवति त्वद्विधः यस्मात् श्रवणायापि श्रवणार्थं श्रोतुमपि यः न लभ्यः आत्मा बहुभिः अनेकैः, शृण्वन्तोऽपि बहवः अनेके अन्ये यम् आत्मानं न विद्युः न विदन्ति अभागिनः असंस्कृतात्मानो न विजानीयुः । किञ्च, अस्य वक्तापि आश्चर्यः अद्भुतवदेव, अनेकेषु कश्चिदेव भवति । तथा श्रुत्वापि अस्य आत्मनः कुशलः निपुण एवानेकेषु लब्धा कश्चिदेव भवति । यस्मात् आश्चर्यः ज्ञाता कश्चिदेव कुशलानुशिष्टः कुशलेन निपुणेनाचार्येणानुशिष्टः सन् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - सम्यक्प्राक्काले देहपातादूर्ध्वमेवेयते गम्यत इति शेषः ॥</summary>
@@ -1127,8 +1463,18 @@ Com.—Of thousands who seek good, it is some one like you who becomes the knowe
 सम्यक्प्राक्काले देहपातादूर्ध्वमेवेयते गम्यत इति शेषः ॥ ६ - ७ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V08_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न नरेणावरेण प्रोक्त एष सुविज्ञेयो बहुधा चिन्त्यमानः ।
+अनन्यप्रोक्ते गतिरत्र नास्ति अणीयान्ह्यतर्क्यमणुप्रमाणात् ॥ ८ ॥
+कस्मात् ? न हि नरेण मनुष्येण अवरेण प्रोक्तः अवरेण हीनेन प्राकृतबुद्धिनेत्येतत् । उक्तः एषः आत्मा यं त्वं मां पृच्छसि । न हि सुष्ठु सम्यक् विज्ञेयः विज्ञातुं शक्यः यस्मात् बहुधा अस्ति नास्ति कर्ताकर्ता शुद्धोऽशुद्ध इत्याद्यनेकधा चिन्त्यमानः वादिभिः । कथं पुनः सुविज्ञेय इति, उच्यते — अनन्यप्रोक्ते अनन्येन अपृथग्दर्शिनाचार्येण प्रतिपाद्यब्रह्मात्मभूतेन प्रोक्ते उक्ते आत्मनि गतिः, अनेकधा अस्तिनास्तीत्यादिलक्षणा चिन्ता गतिः, अत्र अस्मिन्नात्मनि नास्ति न विद्यते सर्वविकल्पगतिप्रत्यस्तमितरूपत्वादात्मनः । अथवा स्वात्मभूते अनन्यस्मिन् आत्मनि प्रोक्ते अनन्यप्रोक्ते गतिः अत्र अन्यावगतिर्नास्ति ज्ञेयस्यान्यस्याभावात् । ज्ञानस्य ह्येषा परा निष्ठा यदात्मैकत्वविज्ञानम् । अतः गन्तव्याभावान्न गतिरत्रावशिष्यते संसारगतिर्वात्र नास्त्यनन्य आत्मनि प्रोक्ते नान्तरीयकत्वात्तद्विज्ञानफलस्य मोक्षस्य । अथवा प्रोच्यमानब्रह्मात्मभूतेनाचार्येण अनन्यतया प्रोक्ते आत्मनि अगतिः अनवबोधोऽपरिज्ञानमत्र नास्ति । भवत्येवावगतिस्तद्विषया श्रोतुस्तदनन्योऽहमित्याचार्यस्येवेत्यर्थः । एवं सुविज्ञेय आत्मा आगमवताचार्येणानन्यतया प्रोक्तः । इतरथा अणीयान् अणुतरः अणुप्रमाणादपि सम्पद्यत आत्मा । अतर्क्यम् अतर्क्यः, अणुप्रमाणो न तर्क्यः स्वबुद्ध्यभ्यूहेन केवलेन तर्केण । तर्क्यमाणेऽणुपरिमाणे केनचित्स्थापिते आत्मनि ततोऽणुतरमन्योऽभ्यूहति ततोऽप्यन्योऽणुतरमिति । न हि तर्कस्य निष्ठा क्वचिद्विद्यते ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Why (so)? Because:
@@ -1152,15 +1498,24 @@ Shankara’s Commentary:
 Com.—Why so? Because, taught by a man of worldly understanding, the atman which you ask me about, is not easily knowable, because he is variously discussed by disputants, whether he exists or not, whether he is a doer or not, whether he is pure or not and so forth. How then can he be well-known is explained. If the atman is taught by a preceptor who is free from the notion of duality and who has become one with the Brahman, none of the various doubts exists, such as whether he is or not, etc., because the nature of the atman absorbs all such doubtful alternatives; or, the text may be thus construed: when the atman, which is none other than his own Self, is taught, there is no knowing any other thing; for, there is no other knowable; for, the knowledge of the oneness of the atman is the highest state of knowledge. Therefore, there being nothing else to be known, knowledge stops there; or, Gatiratra nasti, may mean there is no travelling into Samsara when the atman, not distinct from the Self has been taught; because, emancipation, the fruit of such knowledge, is its necessary concomitant. Or, it may mean that when the atman is explained by a preceptor who is become one with the Brahman to be taught, there is no failing to understand it. The meaning is that as in the case of the preceptor, the hearer’s knowledge of the Brahman will take the form, ‘I am not other than that.’ Thus the atman can easily be known when explained by the preceptor versed in the agamas, to be no other than one’s self; otherwise, the atman will be subtler than even the subtle and cannot be known by dint of one’s mere intelligent reasoning When the atman is established by argument to be something subtle by one man, another argues it to be subtler than that and another infers it to be something yet subtler; for, there is no finality reached by mere argumentation.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 न नरेणावरेण प्रोक्त एष सुविज्ञेयो बहुधा चिन्त्यमानः ।
 अनन्यप्रोक्ते गतिरत्र नास्ति अणीयान्ह्यतर्क्यमणुप्रमाणात् ॥ ८ ॥
 कस्मात् ? न हि नरेण मनुष्येण अवरेण प्रोक्तः अवरेण हीनेन प्राकृतबुद्धिनेत्येतत् । उक्तः एषः आत्मा यं त्वं मां पृच्छसि । न हि सुष्ठु सम्यक् विज्ञेयः विज्ञातुं शक्यः यस्मात् बहुधा अस्ति नास्ति कर्ताकर्ता शुद्धोऽशुद्ध इत्याद्यनेकधा चिन्त्यमानः वादिभिः । कथं पुनः सुविज्ञेय इति, उच्यते — अनन्यप्रोक्ते अनन्येन अपृथग्दर्शिनाचार्येण प्रतिपाद्यब्रह्मात्मभूतेन प्रोक्ते उक्ते आत्मनि गतिः, अनेकधा अस्तिनास्तीत्यादिलक्षणा चिन्ता गतिः, अत्र अस्मिन्नात्मनि नास्ति न विद्यते सर्वविकल्पगतिप्रत्यस्तमितरूपत्वादात्मनः । अथवा स्वात्मभूते अनन्यस्मिन् आत्मनि प्रोक्ते अनन्यप्रोक्ते गतिः अत्र अन्यावगतिर्नास्ति ज्ञेयस्यान्यस्याभावात् । ज्ञानस्य ह्येषा परा निष्ठा यदात्मैकत्वविज्ञानम् । अतः गन्तव्याभावान्न गतिरत्रावशिष्यते संसारगतिर्वात्र नास्त्यनन्य आत्मनि प्रोक्ते नान्तरीयकत्वात्तद्विज्ञानफलस्य मोक्षस्य । अथवा प्रोच्यमानब्रह्मात्मभूतेनाचार्येण अनन्यतया प्रोक्ते आत्मनि अगतिः अनवबोधोऽपरिज्ञानमत्र नास्ति । भवत्येवावगतिस्तद्विषया श्रोतुस्तदनन्योऽहमित्याचार्यस्येवेत्यर्थः । एवं सुविज्ञेय आत्मा आगमवताचार्येणानन्यतया प्रोक्तः । इतरथा अणीयान् अणुतरः अणुप्रमाणादपि सम्पद्यत आत्मा । अतर्क्यम् अतर्क्यः, अणुप्रमाणो न तर्क्यः स्वबुद्ध्यभ्यूहेन केवलेन तर्केण । तर्क्यमाणेऽणुपरिमाणे केनचित्स्थापिते आत्मनि ततोऽणुतरमन्योऽभ्यूहति ततोऽप्यन्योऽणुतरमिति । न हि तर्कस्य निष्ठा क्वचिद्विद्यते ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V09_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नैषा तर्केण मतिरापनेया प्रोक्तान्येनैव सुज्ञानाय प्रेष्ठ ।
+यां त्वमापः सत्यधृतिर्बतासि त्वादृङ् नो भूयान्नचिकेतः प्रष्टा ॥ ९ ॥
+अतोऽनन्यप्रोक्त आत्मन्युत्पन्ना येयमागमप्रभवा मतिः, नैषा तर्केण स्वबुद्ध्यभ्यूहमात्रेण आपनेया नापनीया न प्रापणीयेत्यर्थः ; नापनेतव्या वा ; नोपहन्तव्या । तार्किको ह्यनागमज्ञः स्वबुद्धिपरिकल्पितं यत्किञ्चिदेव कल्पयति । अत एव च येयमागमप्रभूता मतिः अन्येनैव आगमाभिज्ञेनाचार्येणैव तार्किकात् , प्रोक्ता सती सुज्ञानाय भवति हे प्रेष्ठ प्रियतम । का पुनः सा तर्कागम्या मतिः इति, उच्यते — यां त्वं मतिं मद्वरप्रदानेन आपः प्राप्तवानसि । सत्या अवितथविषया धृतिर्यस्य तव स त्वं सत्यधृतिः । बतासीत्यनुकम्पयन्नाह मृत्युर्नचिकेतसं वक्ष्यमाणविज्ञानस्तुतये । त्वादृक् त्वत्तुल्यः नः अस्मभ्यं भूयात् भवतात् । भवत्वन्यः पुत्रः शिष्यो वा प्रष्टा । कीदृक् ? यादृक्त्वं हे नचिकेतः प्रष्टा ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Therefore eṣā, this—this wisdom about the Self, as presented by the Vedas, that arises when the Self is taught by one who has become identified with It; tarkeṇa, through argumentation—called up merely by one's own intellect; na āpaneyā, is not to be attained. Or (reading the word as apaneyā, the expression means)—is not to be eradicated, not to be destroyed. For logician, who is not versed in the Vedas, talks of all sorts of things that can be called up by his own intellect. Therefore, preṣṭha, O dearest one; this wisdom that originates from the Vedas, sujñānāya bhavati, leads to sound knowledge; when prokte, imparted; anyena eva, by a different person indeed—by a teacher who is versed in the Vedas and is different from the logician. What, again is that belief that is beyond argumentation? This is being said: yām, that which— the wisdom that; tvam āpaḥ, you have attained; through the granting of the boon by me. Asi, you are; satyadhṛtiḥ, of true resolution—your resolves refer to real things. Death utters the word bata (a particle expressing compassion) out of compassion for Naciketā, thereby eulogising the knowledge that is going to be imparted. Any other praṣṭā, questioner—whether a son or a disciple; (that there may be naḥ, to us; bhūyāt, may he be; tvādṛk, like you. Of what sort? The kind of questioner that you are; naciketaḥ, O Naciketā.
@@ -1174,12 +1529,11 @@ Shankara’s Commentary:
 Com.—This idea of the atman knowable by the agamas and taught by a preceptor who is one with the atman is not to be attained by dint of one’s intelligent reasoning; or, it may mean, cannot be dispelled by mere intelligent reasoning; for, a logician not versed in the agamas will postulate something created by his own intelligence. Therefore alone, this idea arising from the agamas helps one, Oh dearest, to sound knowledge, only when taught by a preceptor who is not a logician and who is conversant with the agamas. What is that idea which can not be attained by reasoning is explained. That idea which you have now attained by my granting of the boon. Oh thou art fixed in truth. Death says this of Nachiketas with sympathetic favour, for the purpose of enlogising the knowledge which he was going to inculcate. May we find, Oh Nachiketas, a questioner like thee, a son or a disciple.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 नैषा तर्केण मतिरापनेया प्रोक्तान्येनैव सुज्ञानाय प्रेष्ठ ।
 यां त्वमापः सत्यधृतिर्बतासि त्वादृङ् नो भूयान्नचिकेतः प्रष्टा ॥ ९ ॥
 अतोऽनन्यप्रोक्त आत्मन्युत्पन्ना येयमागमप्रभवा मतिः, नैषा तर्केण स्वबुद्ध्यभ्यूहमात्रेण आपनेया नापनीया न प्रापणीयेत्यर्थः ; नापनेतव्या वा ; नोपहन्तव्या । तार्किको ह्यनागमज्ञः स्वबुद्धिपरिकल्पितं यत्किञ्चिदेव कल्पयति । अत एव च येयमागमप्रभूता मतिः अन्येनैव आगमाभिज्ञेनाचार्येणैव तार्किकात् , प्रोक्ता सती सुज्ञानाय भवति हे प्रेष्ठ प्रियतम । का पुनः सा तर्कागम्या मतिः इति, उच्यते — यां त्वं मतिं मद्वरप्रदानेन आपः प्राप्तवानसि । सत्या अवितथविषया धृतिर्यस्य तव स त्वं सत्यधृतिः । बतासीत्यनुकम्पयन्नाह मृत्युर्नचिकेतसं वक्ष्यमाणविज्ञानस्तुतये । त्वादृक् त्वत्तुल्यः नः अस्मभ्यं भूयात् भवतात् । भवत्वन्यः पुत्रः शिष्यो वा प्रष्टा । कीदृक् ? यादृक्त्वं हे नचिकेतः प्रष्टा ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - अणुत्वं परोक्षत्वम् ॥</summary>
@@ -1187,8 +1541,18 @@ Com.—This idea of the atman knowable by the agamas and taught by a preceptor w
 अणुत्वं परोक्षत्वम् ॥ ८ - ९ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V10_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+जानाम्यहं शेवधिरित्यनित्यं न ह्यध्रुवैः प्राप्यते हि ध्रुवं तत् ।
+ततो मया नाचिकेतश्चितोऽग्निरनित्यैर्द्रव्यैः प्राप्तवानस्मि नित्यम् ॥ १० ॥
+पुनरपि तुष्ट आह — जानाम्यहं शेवधिः निधिः कर्मफललक्षणः निधिरिव प्रार्थ्यत इति । असौ अनित्यम् अनित्य इति जानामि । न हि यस्मात् अनित्यैः अध्रुवैः यत् नित्यं ध्रुवम् , तत् प्राप्यते परमात्माख्यः शेवधिः । यस्त्वनित्यसुखात्मकः शेवधिः, स एवानित्यैर्द्रव्यैः प्राप्यते हि यतः, ततः तस्मात् मया जानतापि नित्यमनित्यसाधनैः प्राप्यत इति नाचिकेतः चितः अग्निः अनित्यैः द्रव्यैः पश्वादिभिः स्वर्गसुखसाधनभूतोऽग्निः निर्वर्तित इत्यर्थः । तेनाहमधिकारापन्नो नित्यं याम्यं स्थानं स्वर्गाख्यं नित्यमापेक्षिकं प्राप्तवानस्मि ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Being pleased, he said again:
@@ -1204,12 +1568,11 @@ Shankara’s Commentary:
 Com.—Delighted, Death says again: I know that the treasure, i.e., the reward of Karma, because it is sought after like a treasure, is not eternal; for, that which is constant, i.e., the treasure named Paramatman cannot be reached by things not constant. That treasure alone, which is in the nature of uncertain happiness, can be obtained by uncertain things. Therefore, by me, though I know that the eternal cannot be attained by ephemeral aids, has been propitiated, the fire Nachiketas leading to the attainment of heavenly joys with ephemeral things. By virtue of that, I have attained the position of authority, this office of Death known as Svarga eternal, but only relatively.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 जानाम्यहं शेवधिरित्यनित्यं न ह्यध्रुवैः प्राप्यते हि ध्रुवं तत् ।
 ततो मया नाचिकेतश्चितोऽग्निरनित्यैर्द्रव्यैः प्राप्तवानस्मि नित्यम् ॥ १० ॥
 पुनरपि तुष्ट आह — जानाम्यहं शेवधिः निधिः कर्मफललक्षणः निधिरिव प्रार्थ्यत इति । असौ अनित्यम् अनित्य इति जानामि । न हि यस्मात् अनित्यैः अध्रुवैः यत् नित्यं ध्रुवम् , तत् प्राप्यते परमात्माख्यः शेवधिः । यस्त्वनित्यसुखात्मकः शेवधिः, स एवानित्यैर्द्रव्यैः प्राप्यते हि यतः, ततः तस्मात् मया जानतापि नित्यमनित्यसाधनैः प्राप्यत इति नाचिकेतः चितः अग्निः अनित्यैः द्रव्यैः पश्वादिभिः स्वर्गसुखसाधनभूतोऽग्निः निर्वर्तित इत्यर्थः । तेनाहमधिकारापन्नो नित्यं याम्यं स्थानं स्वर्गाख्यं नित्यमापेक्षिकं प्राप्तवानस्मि ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - पुनरपि तुष्ट आहे</summary>
@@ -1219,8 +1582,18 @@ Com.—Delighted, Death says again: I know that the treasure, i.e., the reward o
 पुनरपि तुष्ट आहेति ॥ १० - ११ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V11_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कामस्याप्तिं जगतः प्रतिष्ठां क्रतोरनन्त्यमभयस्य पारम् ।
+स्तोममहदुरुगायं प्रतिष्ठां दृष्ट्वा धृत्या धीरो नचिकेतोऽत्यस्राक्षीः ॥ ११ ॥
+त्वं तु कामस्य आप्तिं समाप्तिम् , अत्र हि सर्वे कामाः परिसमाप्ताः, जगतः साध्यात्माधिभूताधिदैवादेः प्रतिष्ठाम् आश्रयं सर्वात्मकत्वात् , क्रतोः उपासनायाः फलं हैरण्यगर्भं पदम् , अनन्त्यम् आनन्त्यम् , अभयस्य च पारं परां निष्ठाम् , स्तोमं स्तुत्यं महत् अणिमाद्यैश्वर्याद्यनेकगुणसंहतम् , स्तोमं च तन्महच्च निरतिशयत्वात् स्तोममहत् , उरुगायं विस्तीर्णां गतिम् , प्रतिष्ठां स्थितिमात्मनोऽनुत्तमामपि दृष्ट्वा धृत्या धैर्येण धीरः नचिकेतः, धीमान् बुद्धिमान्सन् अत्यस्राक्षीः परमेवाकाङ्क्षन्नतिसृष्टवानसि सर्वमेतत्संसारभोगजातम् । अहो बतानुत्तमगुणोऽसि ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 But you, dṛṣṭvā, having seen, examined; (Hiraṇyagarbha as) kāmasya āptim, the end of desire—that here indeed all desires endfootnote{Here, i.e. in the state of Hiraṇyagarbha. Desire cannot lead men beyond Hiraṇyagarbha.} (vide Mu. III. ii. 2); having seen Hiraṇyagarbha as) jagataḥ pratiṣṭhām, the support—because of His all-pervasiveness—of the world comprising all that is personal, elemental, heavenly, etc.; (having seen) the ānantyam, infinitude; kratoḥ, of meditationfootnote{This is according to Bālagopālendra. Some translate it as "of sacrifice".}—the (relatively) infinite result (of meditation on Hiraṇyagarbha), which is the state of Hiraṇyagarbha; (having seen) pāram, the other shore, the utmost limit; abhayasya, of fearlessness; (having seen) the urugāyam, extensive course of (Hiraṇyagarbha):footnote{Since thereby is attained the state of Hiraṇyagarbha which lasts for a long time till final dissolution.} which is stoma-mahat: that which is stoma, praiseworthy, and mahat, great—abounding in many attributes such as divine faculties of becoming subtle etc.—is stoma-mahat, because it is possessed of super-excellence; (and having seen) pratiṣṭhām, existence—your own state, unsurpassable though it is; naciketaḥ, O Naciketā; having seen all these dhṛtyā, with patience; and having become, dhīraḥ, intelligent; atyasrākṣīḥ, you have renounced—have given up all these worldly enjoyments (up to the state of Hiraṇyagarbha), being desirous only of the Supreme One. O! what an unsurpassable quality you are endowed with!
@@ -1234,15 +1607,24 @@ Shankara’s Commentary:
 Com.—But you having beheld the end of all desires (for, here, i.e., in Hiranyagarbha, all desires are fulfilled), the support of all the worlds comprising the Adhyatma, the Adhibhuta and the Adhidaiva, i.e., (the bodies, elements and gods), the immortal goal of worship, the place of Hiranyagarbha, the extreme state of fearlessness, praiseworthy, great as combining many desirable powers such as anima (praiseworthy and great because it is unsurpassable) the boundless and unsurpassable goal of the atman, have boldly, being intelligent, rejected, wishing only for the highest, all this host of enjoyments within the pale of Samsara. Oh, what unsurpassable qualities you possess!
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 कामस्याप्तिं जगतः प्रतिष्ठां क्रतोरनन्त्यमभयस्य पारम् ।
 स्तोममहदुरुगायं प्रतिष्ठां दृष्ट्वा धृत्या धीरो नचिकेतोऽत्यस्राक्षीः ॥ ११ ॥
 त्वं तु कामस्य आप्तिं समाप्तिम् , अत्र हि सर्वे कामाः परिसमाप्ताः, जगतः साध्यात्माधिभूताधिदैवादेः प्रतिष्ठाम् आश्रयं सर्वात्मकत्वात् , क्रतोः उपासनायाः फलं हैरण्यगर्भं पदम् , अनन्त्यम् आनन्त्यम् , अभयस्य च पारं परां निष्ठाम् , स्तोमं स्तुत्यं महत् अणिमाद्यैश्वर्याद्यनेकगुणसंहतम् , स्तोमं च तन्महच्च निरतिशयत्वात् स्तोममहत् , उरुगायं विस्तीर्णां गतिम् , प्रतिष्ठां स्थितिमात्मनोऽनुत्तमामपि दृष्ट्वा धृत्या धैर्येण धीरः नचिकेतः, धीमान् बुद्धिमान्सन् अत्यस्राक्षीः परमेवाकाङ्क्षन्नतिसृष्टवानसि सर्वमेतत्संसारभोगजातम् । अहो बतानुत्तमगुणोऽसि ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V12_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तं दुर्दर्शं गूढमनुप्रविष्टं गुहाहितं गह्वरेष्ठं पुराणम् ।
+अध्यात्मयोगाधिगमेन देवं मत्वा धीरो हर्षशोकौ जहाति ॥ १२ ॥
+यं त्वं ज्ञातुमिच्छस्यात्मानं तं दुर्दर्शं दुःखेन दर्शनमस्येति दुर्दर्शः अतिसूक्ष्मत्वात् तम् , गूढं गहनम् , अनुप्रविष्टं प्राकृतविषयविज्ञानैः प्रच्छन्नमित्येतत् । गुहाहितं गुहायां बुद्धौ हितं निहितं स्थितं तत्रोपलभ्यमानत्वात् । गह्वरेष्ठं गह्वरे विषमे अनेकानर्थसङ्कटे तिष्ठतीति गह्वरेष्ठम् । यत एवं गूढमनुप्रविष्टो गुहाहितश्च, अतोऽसौ गह्वरेष्ठः ; अतो दुर्दर्शः । तं पुराणं पुरातनम् अध्यात्मयोगाधिगमेन विषयेभ्यः प्रतिसंहृत्य चेतस आत्मनि समाधानमध्यात्मयोगः तस्याधिगमः प्राप्तिः तेन मत्वा देवम् आत्मानं धीरः हर्षशोकौ आत्मन उत्कर्षापकर्षयोरभावात् जहाति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Tam, Him—the Self that you want to know; which is durdarśam, hard to see, because of Its extreme subtleness; gūḍham anupraviṣṭam, lodged inaccessibly, i.e. hidden by knowledge that changes in accordance with worldly objects; guhāhitam, located in the intellect—because It is perceived there; gahvareṣṭham, existing in the midst of misery—in the body and senses which are the source of many miseries. Since It is thus lodged inaccessibly and located in the intellect, therefore It is seated in the midst of misery. Hence It is hard to see; matvā, meditating on; that purāṇam, old (everlasting); devam, Deity—the Self; adhyātmayogādhigamena—concentration of the mind on the Self after withdrawing it from the outer objects is adhyātma-yoga—through the attainment of that; dhīraḥ, the intelligent man; jahāti, gives up; harṣaśokau, happiness and sorrow—since there is no excellence or deterioration for the Self.
@@ -1256,12 +1638,11 @@ Shankara’s Commentary:
 Com.—The atman which you wish to know is hard to see, being extremely subtle, lodged in the inmost recess, being concealed by the modifications of consciousness, caused by worldly objects. Located in intelligence (being realised, as if there lodged) and seated amidst manifold miseries. Being lodged in the inmost recess and located in intelligence, he is seated amidst miseries; (being thus seated he is hard to see) dwelling on that ancient atman, with a mind weaned from all external objects and concentrated on the atman, the intelligent man renounces joy and grief, as there is neither superiority nor inferiority for the atman.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 तं दुर्दर्शं गूढमनुप्रविष्टं गुहाहितं गह्वरेष्ठं पुराणम् ।
 अध्यात्मयोगाधिगमेन देवं मत्वा धीरो हर्षशोकौ जहाति ॥ १२ ॥
 यं त्वं ज्ञातुमिच्छस्यात्मानं तं दुर्दर्शं दुःखेन दर्शनमस्येति दुर्दर्शः अतिसूक्ष्मत्वात् तम् , गूढं गहनम् , अनुप्रविष्टं प्राकृतविषयविज्ञानैः प्रच्छन्नमित्येतत् । गुहाहितं गुहायां बुद्धौ हितं निहितं स्थितं तत्रोपलभ्यमानत्वात् । गह्वरेष्ठं गह्वरे विषमे अनेकानर्थसङ्कटे तिष्ठतीति गह्वरेष्ठम् । यत एवं गूढमनुप्रविष्टो गुहाहितश्च, अतोऽसौ गह्वरेष्ठः ; अतो दुर्दर्शः । तं पुराणं पुरातनम् अध्यात्मयोगाधिगमेन विषयेभ्यः प्रतिसंहृत्य चेतस आत्मनि समाधानमध्यात्मयोगः तस्याधिगमः प्राप्तिः तेन मत्वा देवम् आत्मानं धीरः हर्षशोकौ आत्मन उत्कर्षापकर्षयोरभावात् जहाति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यं त्वं ज्ञातु­मि­च्छ­सी­त्या­दिना ॥ १२ - १३ ॥</summary>
@@ -1271,8 +1652,18 @@ Com.—The atman which you wish to know is hard to see, being extremely subtle, 
 यं त्वं ज्ञातुमिच्छसीत्यादिना ॥ १२ - १३ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V13_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतच्छ्रुत्वा सम्परिगृह्य मर्त्यः प्रवृह्य धर्म्यमणुमेतमाप्य ।
+स मोदते मोदनीयं हि लब्ध्वा विवृतं सद्म नचिकेतसं मन्ये ॥ १३ ॥
+किञ्च, एतदात्मतत्त्वं यदहं वक्ष्यामि, तच्छ्रुत्वा आचार्यसकाशात् सम्यगात्मभावेन परिगृह्य उपादाय मर्त्यः मरणधर्मा धर्मादनपेतं धर्म्यं प्रवृह्य उद्यम्य पृथक्कृत्य शरीरादेः अणुं सूक्ष्मम् एतम् आत्मानम् आप्य प्राप्य सः मर्त्यः विद्वान् मोदते मोदनीयं हि हर्षणीयमात्मानं लब्ध्वा । तदेतदेवंविधं ब्रह्म सद्म भवनं नचिकेतसं त्वां प्रत्यपावृतद्वारं विवृतम् अभिमुखीभूतं मन्ये, मोक्षार्हं त्वां मन्ये इत्यभिप्रायः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Moreover, śrutvā, after hearing—through the favour of the teacher; etat, that reality of the Self that I shall speak of; samparigṛhya, after grasping (It) fully—as one's own Self; pravṛhya, after separating (from body etc); this dharmyam, righteousfootnote{Lit. that which is conducive to virtue, the knowledge of Reality being the highest virtue.} (thing, the Self); and āpya, after attaining; etam aṇum, this subtle thing—the Self; saḥ martyaḥ, that mortal—(who has become) the enlightened man; modate, rejoices; labdhvā, having obtained; modanīyam, that which causes delight. Therefore manye, I consider; that the sadma, mansion—the abode of Brahman, which is of this kind; vivṛtam, is wide open to—has approached towards;footnote{Brahman and the mansion are identical, and the approach of this mansion towards Naciketā consists in the propitiousness of Brahman.} naciketasam, (you) Naciketā. The idea is: "I consider you fit for emancipation."
@@ -1288,15 +1679,24 @@ Shankara’s Commentary:
 Com.—Again having heard this, the true atman which I shall explain to you—from the presence of the preceptor and well-grasped it as his own Self, having abstracted the virtuous atman from the body, etc., and having realized this subtle atman, the learned mortal rejoices having obtained what gives him joy, i.e., the atman. The door of such abode of Brahman is, I think, wide open for you, Nachiketas. The drift is ‘I think you worthy of emancipation.’
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 एतच्छ्रुत्वा सम्परिगृह्य मर्त्यः प्रवृह्य धर्म्यमणुमेतमाप्य ।
 स मोदते मोदनीयं हि लब्ध्वा विवृतं सद्म नचिकेतसं मन्ये ॥ १३ ॥
 किञ्च, एतदात्मतत्त्वं यदहं वक्ष्यामि, तच्छ्रुत्वा आचार्यसकाशात् सम्यगात्मभावेन परिगृह्य उपादाय मर्त्यः मरणधर्मा धर्मादनपेतं धर्म्यं प्रवृह्य उद्यम्य पृथक्कृत्य शरीरादेः अणुं सूक्ष्मम् एतम् आत्मानम् आप्य प्राप्य सः मर्त्यः विद्वान् मोदते मोदनीयं हि हर्षणीयमात्मानं लब्ध्वा । तदेतदेवंविधं ब्रह्म सद्म भवनं नचिकेतसं त्वां प्रत्यपावृतद्वारं विवृतम् अभिमुखीभूतं मन्ये, मोक्षार्हं त्वां मन्ये इत्यभिप्रायः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V14_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यत्र धर्मादन्यत्राधर्मादन्यत्रास्मात्कृताकृतात् ।
+अन्यत्र भूताच्च भव्याच्च यत्तत्पश्यसि तद्वद ॥ १४ ॥
+एतच्छ्रुत्वा नचिकेताः पुनराह — यद्यहं योग्यः, प्रसन्नश्चासि भगवन् , मां प्रति अन्यत्र धर्मात् शास्त्रीयाद्धर्मानुष्ठानात्तत्फलात्तत्कारकेभ्यश्च पृथग्भूतमित्यर्थः । तथा अन्यत्र अधर्मात् विहिताकरणरूपात् पापात् , तथा अन्यत्रास्मात्कृताकृतात् , कृतं कार्यमकृतं कारणमस्मादन्यत्र । किञ्च, अन्यत्र भूताच्च अतिक्रान्तात्कालात् भव्याच्च भविष्यतश्च तथा अन्यत्र वर्तमानात् । कालत्रयेण यन्न परिच्छिद्यत इत्यर्थः । यदीदृशं वस्तु सर्वव्यवहारगोचरातीतं पश्यसि जानासि तद्वद मह्यम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Anyatra dharmāt, different from virtue—i.e. from the performance of scriptural duties, their results, and their accessories; so also anyatra adharmāt, different from vice; so also anyatra asmāt kṛtākṛtāt, different from this kṛta, the effect, and akṛta, the cause; moreover, anyatra bhūtāt ca bhavyāt ca, different from what was, or will be—as also what is—i.e. what is not limited by the three times (past, present, and future); yat, what—the thing of this kind that is beyond the reach of all empirical experience, which; paśyasi, you see, you know; tat, that thing; vada, you tell—me.
@@ -1314,12 +1714,11 @@ Shankara’s Commentary:
 Com.—If I am worthy, and you are, Oh Baghavan, pleased with me: other than virture, i.e., different from the performance of acts enjoined by the Sastras, their fruits and their requisites and similarly from vice; other than what is made, i.e., effect; and what is not made, i.e., cause; and again other than the past, i.e., time gone by; and the future, i.e., time yet to come; and similarly the present, i.e., what is not conditioned by time (past, present and future); if you see or know anything like this, beyond the reach of all wordly experience, tell me that.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अन्यत्र धर्मादन्यत्राधर्मादन्यत्रास्मात्कृताकृतात् ।
 अन्यत्र भूताच्च भव्याच्च यत्तत्पश्यसि तद्वद ॥ १४ ॥
 एतच्छ्रुत्वा नचिकेताः पुनराह — यद्यहं योग्यः, प्रसन्नश्चासि भगवन् , मां प्रति अन्यत्र धर्मात् शास्त्रीयाद्धर्मानुष्ठानात्तत्फलात्तत्कारकेभ्यश्च पृथग्भूतमित्यर्थः । तथा अन्यत्र अधर्मात् विहिताकरणरूपात् पापात् , तथा अन्यत्रास्मात्कृताकृतात् , कृतं कार्यमकृतं कारणमस्मादन्यत्र । किञ्च, अन्यत्र भूताच्च अतिक्रान्तात्कालात् भव्याच्च भविष्यतश्च तथा अन्यत्र वर्तमानात् । कालत्रयेण यन्न परिच्छिद्यत इत्यर्थः । यदीदृशं वस्तु सर्वव्यवहारगोचरातीतं पश्यसि जानासि तद्वद मह्यम् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यद्यहं योग्य इत्यादिना ।</summary>
@@ -1331,8 +1730,18 @@ Com.—If I am worthy, and you are, Oh Baghavan, pleased with me: other than vir
 अत एव वरदानव्यतिरेकेणापूर्वोऽयं प्रश्न इति नाऽऽशङ्कनीयं पूर्वपृष्टस्यैव याथातथ्यप्रश्नः पृष्टस्य वस्तुनो विशेषणान्तरं ज्ञानसाधनं वक्तुमित्यर्थः ॥ १४ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V15_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वे वेदा यत्पदमामनन्ति तपांसि सर्वाणि च यद्वदन्ति ।
+यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं सङ्ग्रहेण ब्रवीम्योमित्येतत् ॥ १५ ॥
+इत्येवं पृष्टवते मृत्युरुवाच, पृष्टं वस्तु विशेषणान्तरं च विवक्षन् । सर्वे वेदा यत्पदं पदनीयं गमनीयम् अविभागेन अविरोधेन आमनन्ति प्रतिपादयन्ति, तपांसि सर्वाणि च यद्वदन्ति यत्प्राप्त्यर्थानीत्यर्थः । यदिच्छन्तो ब्रह्मचर्यं गुरुकुलवासलक्षणमन्यद्वा ब्रह्मप्राप्त्यर्थं चरन्ति, तत् ते तुभ्यं पदं यज्ज्ञातुमिच्छसि सङ्ग्रहेण सङ्क्षेपतः ब्रवीमि ओं इत्येतत् । तदेतत्पदं यद्बुभुत्सितं त्वया तदेतदोमिति ओंशब्दवाच्यमोंशब्दप्रतीकं च ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
 
 15. The goal which all the Vedas uniformly extol, which all acts of tapas speak of, and wishing for which men lead the life of a Brahmacharin, that goal I tell you briefly—It is this—Om.
@@ -1341,12 +1750,11 @@ Shankara’s Commentary:
 Com.—To him, who had thus questioned, Death explained the thing asked for and also something else, i.e., the worship of ‘Om.’ What praiseworthy goal all Vedas without break, i.e., with one voice, declare, to which goal all acts of iapas are intended to lead, and desirous of which men live in the residence of their preceptor, or practise other kinds of Brahmacharya to attain the Brahman, that goal which you wish to learn, I shall tell you briefly. It is this — ‘Om’. The goal which you wish to learn is the goal which is denoted by the word ‘Om,’ and of which the word ‘Om’ is a substitute (Pratika).
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 सर्वे वेदा यत्पदमामनन्ति तपांसि सर्वाणि च यद्वदन्ति ।
 यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं सङ्ग्रहेण ब्रवीम्योमित्येतत् ॥ १५ ॥
 इत्येवं पृष्टवते मृत्युरुवाच, पृष्टं वस्तु विशेषणान्तरं च विवक्षन् । सर्वे वेदा यत्पदं पदनीयं गमनीयम् अविभागेन अविरोधेन आमनन्ति प्रतिपादयन्ति, तपांसि सर्वाणि च यद्वदन्ति यत्प्राप्त्यर्थानीत्यर्थः । यदिच्छन्तो ब्रह्मचर्यं गुरुकुलवासलक्षणमन्यद्वा ब्रह्मप्राप्त्यर्थं चरन्ति, तत् ते तुभ्यं पदं यज्ज्ञातुमिच्छसि सङ्ग्रहेण सङ्क्षेपतः ब्रवीमि ओं इत्येतत् । तदेतत्पदं यद्बुभुत्सितं त्वया तदेतदोमिति ओंशब्दवाच्यमोंशब्दप्रतीकं च ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - सर्वे वेदा</summary>
@@ -1366,8 +1774,18 @@ Com.—To him, who had thus questioned, Death explained the thing asked for and 
 यस्य शब्दस्योच्चारणे यत्स्फुरति तत्तस्य वाच्यं प्रसिद्धं समाहितचित्तस्योङ्कारोच्चारणे यद्विषयानुपरक्तं संवेदनं स्फुरति तदोङ्कारमवलम्ब्य तद्वाच्यं ब्रह्मास्मीति ध्यायेत्तत्राप्यसमर्थ ओंशब्द एव ब्रह्मदृष्टिं कुर्यादित्यर्थः ॥ १५ - १६ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V16_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतद्ध्येवाक्षरं ब्रह्म एतद्ध्येवाक्षरं परम् ।
+एतद्ध्येवाक्षरं ज्ञात्वा यो यदिच्छति तस्य तत् ॥ १६ ॥
+अतः एतद्ध्येवाक्षरं ब्रह्म अपरम् एतद्ध्येवाक्षरं परं च । तयोर्हि प्रतीकमेतदक्षरम् । एतद्ध्येवाक्षरं ज्ञात्वा उपास्य ब्रह्मेति यो यदिच्छति परमपरं वा तस्य तत् भवति । परं चेत् ज्ञातव्यम् , अपरं चेत् प्राप्तव्यम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 (Since Om is the name and symbol of Brahman), therefore:
@@ -1383,15 +1801,24 @@ Shankara’s Commentary:
 Com.—Therefore, the word, indeed, is Brahman, (manifested). This word, indeed, is also the highest- Brahman. For, this word is the substitute for both of them. Whoso worships this word as Brahman obtains what he wants, i.e., the manifested or the unmanifested Brahman. If it be unmanifested, it should be known; if it be manifested, it should be reached.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 एतद्ध्येवाक्षरं ब्रह्म एतद्ध्येवाक्षरं परम् ।
 एतद्ध्येवाक्षरं ज्ञात्वा यो यदिच्छति तस्य तत् ॥ १६ ॥
 अतः एतद्ध्येवाक्षरं ब्रह्म अपरम् एतद्ध्येवाक्षरं परं च । तयोर्हि प्रतीकमेतदक्षरम् । एतद्ध्येवाक्षरं ज्ञात्वा उपास्य ब्रह्मेति यो यदिच्छति परमपरं वा तस्य तत् भवति । परं चेत् ज्ञातव्यम् , अपरं चेत् प्राप्तव्यम् ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V17_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतदालम्बनं श्रेष्ठमेतदालम्बनं परम् ।
+एतदालम्बनं ज्ञात्वा ब्रह्मलोके महीयते ॥ १७ ॥
+यत एवम् , अत एव एतत् ब्रह्मप्राप्त्यालम्बनानां श्रेष्ठं प्रशस्यतमम् । एतदालम्बनं परम् अपरं च, परापरब्रह्मविषयत्वात् । एतदालम्बनं ज्ञात्वा ब्रह्मलोके महीयते । परस्मिन्ब्रह्मण्यपरस्मिंश्च ब्रह्मभूतो ब्रह्मवदुपास्यो भवतीत्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Since this is so, therefore, among all the mediums, (e.g. Gāyatrī), for the attainment of Brahman, etat ālambanam, this medium, is śreṣṭham, the highest—the most praiseworthy; etat ālambanam, this medium (is); param, supreme Brahman—as well as the inferior Brahman, since it relates to both the inferior Brahman and the supreme Brahman. Jñātvā, meditating on; etat ālambanam, this medium; brahmaloke mahīyate, one is worshipped in the world of Brahman. The idea is this: Getting identified with the supreme Brahman or the inferior Brahman, (as a result of meditation), he becomes adorable like Brahman.
@@ -1407,15 +1834,24 @@ Shankara’s Commentary:
 Com.—This being so, this prop is the best, i.e., the most praiseworthy of all props, to attain the Brahman. This prop is both the higher and lower; for, it leads to both the highest and the manifested Brahman i.e., of the highest Brahman and the manifested Brahman. The meaning is: he becomes one with the Brahman and he becomes fit to be worshipped like Brahman.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 एतदालम्बनं श्रेष्ठमेतदालम्बनं परम् ।
 एतदालम्बनं ज्ञात्वा ब्रह्मलोके महीयते ॥ १७ ॥
 यत एवम् , अत एव एतत् ब्रह्मप्राप्त्यालम्बनानां श्रेष्ठं प्रशस्यतमम् । एतदालम्बनं परम् अपरं च, परापरब्रह्मविषयत्वात् । एतदालम्बनं ज्ञात्वा ब्रह्मलोके महीयते । परस्मिन्ब्रह्मण्यपरस्मिंश्च ब्रह्मभूतो ब्रह्मवदुपास्यो भवतीत्यर्थः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V18_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न जायते म्रियते वा विपश्चिन्नायं कुतश्चिन्न बभूव कश्चित् ।
+अजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे ॥ १८ ॥
+अन्यत्र धर्मादित्यादिना पृष्टस्यात्मनोऽशेषविशेषरहितस्यालम्बनत्वेन प्रतीकत्वेन चोङ्कारो निर्दिष्टः अपरस्य च ब्रह्मणो मन्दमध्यमप्रतिपत्तॄन्प्रति । अथेदानीं तस्योङ्कारालम्बनस्यात्मनः साक्षात्स्वरूपनिर्दिधारयिषयेदमुच्यते । न जायते नोत्पद्यते म्रियते वा न म्रियते च उत्पत्तिमतो वस्तुनोऽनित्यस्यानेका विक्रियाः, तासामाद्यन्ते जन्मविनाशलक्षणे विक्रिये इहात्मनि प्रतिषिध्येते प्रथमं सर्वविक्रियाप्रतिषेधार्थं न जायते म्रियते वेति । विपश्चित् मेधावी अपरिलुप्तचैतन्यस्वभावत्वात् । किञ्च, नायमात्मा कुतश्चित् कारणान्तरात् बभूव न प्रभूतः । अस्माच्चात्मनो न बभूव कश्चिदर्थान्तरभूतः । अतोऽयमात्मा अजो नित्यः शाश्वतः अपक्षयविवर्जितः । यो ह्यशाश्वतः, सोऽपक्षीयते ; अयं तु शाश्वतः अत एव पुराणः पुरापि नव एवेति । यो ह्यवयवोपचयद्वारेणाभिनिर्वर्त्यते, स इदानीं नवः, यथा कुड्यादिः ; तद्विपरीतस्त्वात्मा पुराणो वृद्धिविवर्जित इत्यर्थः । यत एवम् , अतः न हन्यते न हिंस्यते हन्यमाने शस्त्रादिभिः शरीरे ; तत्स्थोऽप्याकाशवदेव ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Now this (verse) is being said with a view to ascertaining directly the nature of that Self which has the Om as Its medium:
@@ -1431,12 +1867,11 @@ Shankara’s Commentary:
 Com.—The particle ‘Om’ has been pointed out as a prop of and as a substitute for the atman, asked about in the text beginning with ‘Anyaira dharmat,’ etc., and devoid of all attributes, for the benefit of the ignorant and the middling class of men who wish to attain the Brahman, manifested and unmanifested. Now, this text is indroduced for the purpose of directly ascertaining the real nature of the atman, to attain whom the word ‘Om’ was mentioned as a prop; he is not born, i.e., produced; nor does he die; various modifications are incidental to a thing which is produced and not eternal. Of those, the first and the last modifications namely birth and death are at the outset denied of the atman, with the object of denying all modifications by the expressions ‘he is not born nor does he die.’ Vipaschit, intelligent; for, he is by nature of indestructible intelligence. Again, this atman came not from anything, i.e., from any other cause; nor did any other real thing proceed from this atman; therefore, this atman is unborn, eternal, everlasting, undecaying (for, whoso is not everlasting decays; but he is everlasting); therefore, ancient, i.e., new, even formerly; (for, that which undergoes a development of its parts, is then said to be new); for instance a pot, etc.; but the atman who is of a contrary nature is ancient, i.e., incapable of development; this being so, he is not slain or affected, even though the body is slain by swords, etc. Though in it, he is in it like the akas.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 न जायते म्रियते वा विपश्चिन्नायं कुतश्चिन्न बभूव कश्चित् ।
 अजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे ॥ १८ ॥
 अन्यत्र धर्मादित्यादिना पृष्टस्यात्मनोऽशेषविशेषरहितस्यालम्बनत्वेन प्रतीकत्वेन चोङ्कारो निर्दिष्टः अपरस्य च ब्रह्मणो मन्दमध्यमप्रतिपत्तॄन्प्रति । अथेदानीं तस्योङ्कारालम्बनस्यात्मनः साक्षात्स्वरूपनिर्दिधारयिषयेदमुच्यते । न जायते नोत्पद्यते म्रियते वा न म्रियते च उत्पत्तिमतो वस्तुनोऽनित्यस्यानेका विक्रियाः, तासामाद्यन्ते जन्मविनाशलक्षणे विक्रिये इहात्मनि प्रतिषिध्येते प्रथमं सर्वविक्रियाप्रतिषेधार्थं न जायते म्रियते वेति । विपश्चित् मेधावी अपरिलुप्तचैतन्यस्वभावत्वात् । किञ्च, नायमात्मा कुतश्चित् कारणान्तरात् बभूव न प्रभूतः । अस्माच्चात्मनो न बभूव कश्चिदर्थान्तरभूतः । अतोऽयमात्मा अजो नित्यः शाश्वतः अपक्षयविवर्जितः । यो ह्यशाश्वतः, सोऽपक्षीयते ; अयं तु शाश्वतः अत एव पुराणः पुरापि नव एवेति । यो ह्यवयवोपचयद्वारेणाभिनिर्वर्त्यते, स इदानीं नवः, यथा कुड्यादिः ; तद्विपरीतस्त्वात्मा पुराणो वृद्धिविवर्जित इत्यर्थः । यत एवम् , अतः न हन्यते न हिंस्यते हन्यमाने शस्त्रादिभिः शरीरे ; तत्स्थोऽप्याकाशवदेव ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - अन्यत्र धर्मा­दि­त्या­दि­नेति ।</summary>
@@ -1448,8 +1883,18 @@ Com.—The particle ‘Om’ has been pointed out as a prop of and as a substitu
 यद्यात्मनोऽन्यद्ब्रह्म स्यात्तत्र जन्मादिप्राप्त्यभावादप्राप्तनिषेधः स्यादतो जन्मादिप्रतिषेेधेन ब्रह्मोपदिशन्नात्मस्वरूपमेवोपदिशतीति गम्यते । मरणनिमित्ता च नास्तित्वाशङ्कात्मनो मरणाभावेऽस्तित्वविषयप्रश्नस्याप्येतदेव प्रतिवचनं भवतीति द्रष्टव्यम् ॥ १७ - १८ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V19_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+हन्ता चेन्मन्यते हन्तुं हतश्चेन्मन्यते हतम् ।
+उभौ तौ न विजानीतो नायं हन्ति न हन्यते ॥ १९ ॥
+एवं भूतमप्यात्मानं शरीरमात्रात्मदृष्टिः हन्ता चेत् यदि मन्यते चिन्तयति इच्छति हन्तुं हनिष्याम्येनमिति योऽप्यन्यो हतः सोऽपि चेन्मन्यते हतमात्मानं हतोऽहमिति उभावपि तौ न विजानीतः स्वमात्मानम् ; यतः नायं हन्ति अविक्रियत्वादात्मनः, तथा न हन्यते आकाशवदविक्रियत्वादेव । अतोऽनात्मज्ञविषय एव धर्माधर्मादिलक्षणः संसारः नात्मज्ञस्य, श्रुतिप्रामाण्यान्न्यायाच्च धर्माधर्माद्यनुपपत्तेः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Even though the Self is of this kind, still cet, if; someone who looks upon the mere body as the Self, manyate, thinks—of It; hantum, for the sake of killing—(if he) thinks, “I shall kill It”; and the other who is hataḥ, killed; cet, if; he too, should manyate, think; the Self to be hatam, killed—(if he) thinks, “I am killed”; ubhau tau, both of them, equally; na vijānītaḥ, do not know—their own Self; because ayam, this one; na hanti, does not kill—the Self being unchangeable; similarly na hanyate, It is not killed—because of the very fact of unchangeability, as in the case of space. Therefore the worldly existence, consisting of virtue and vice, relates merely to the ignorant man, it does not belong to the knower of Brahman, because for him virtue and vice are inappropriate both according to the Vedic authority and logic.
@@ -1463,12 +1908,11 @@ Shankara’s Commentary:
 Com.—Even the atman of such description, the slayer who sees the mere body as the atman thinks of slaying and he who thinks that his atman is slain, both these do not know their own atman; for, he does not slay the atman, being incapable of modification; nor is he slain being incapable of modification like the akas. Therefore, all samsara, the fruit of virtue and vice is only in the case of those who do not know the atman, and not in the case of one who knows the Brahman; for in his case, virtue and vice are inappropriate both from the authority of the srutis and from the cogency of reasoning.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 हन्ता चेन्मन्यते हन्तुं हतश्चेन्मन्यते हतम् ।
 उभौ तौ न विजानीतो नायं हन्ति न हन्यते ॥ १९ ॥
 एवं भूतमप्यात्मानं शरीरमात्रात्मदृष्टिः हन्ता चेत् यदि मन्यते चिन्तयति इच्छति हन्तुं हनिष्याम्येनमिति योऽप्यन्यो हतः सोऽपि चेन्मन्यते हतमात्मानं हतोऽहमिति उभावपि तौ न विजानीतः स्वमात्मानम् ; यतः नायं हन्ति अविक्रियत्वादात्मनः, तथा न हन्यते आकाशवदविक्रियत्वादेव । अतोऽनात्मज्ञविषय एव धर्माधर्मादिलक्षणः संसारः नात्मज्ञस्य, श्रुतिप्रामाण्यान्न्यायाच्च धर्माधर्माद्यनुपपत्तेः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - अनात्मज्ञविषय एवेति ।</summary>
@@ -1488,8 +1932,18 @@ Com.—Even the atman of such description, the slayer who sees the mere body as 
 तदुक्तम् - “विवेकी सर्वदा मुक्तः कुर्वतो नास्ति कर्तृता । अलेपवादमाश्रित्य श्रीकृष्णजनकौ यथा” इति ॥ १९ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V20_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अणोरणीयान्महतो महीयानात्मास्य जन्तोर्निहितो गुहायाम् ।
+तमक्रतुः पश्यति वीतशोको धातुप्रसादान्महिमानमात्मनः ॥ २० ॥
+कथं पुनरात्मानं जानातीति, उच्यते — अणोः सूक्ष्मात् अणीयान् श्यामाकादेरणुतरः । महतो महत्परिमाणात् महीयान् महत्तरः पृथिव्यादेः ; अणु महद्वा यदस्ति लोके वस्तु, तत्तेनैवात्मना नित्येनात्मवत्सम्भवति । तदात्मना विनिर्मुक्तमसत्सम्पद्यते । तस्मादसावेवात्मा अणोरणीयान्महतो महीयान् , सर्वनामरूपवस्तूपाधिकत्वात् । स च आत्मा अस्य जन्तोः ब्रह्मादिस्तम्बपर्यन्तस्य प्राणिजातस्य गुहायां हृदये निहितः आत्मभूतः स्थित इत्यर्थः । तम् आत्मानं दर्शनश्रवणमननविज्ञानलिङ्गम् अक्रतुः अकामः, दृष्टादृष्टबाह्यविषयेभ्य उपरतबुद्धिरित्यर्थः । यदा चैवं तदा मनआदीनि करणानि धातवः शरीरस्य धारणात्प्रसीदन्तीत्येषां धातूनां प्रसादादात्मनो महिमानं कर्मनिमित्तवृद्धिक्षयरहितं पश्यति अयमहमस्मीति साक्षाद्विजानाति ; ततो विगतशोको भवति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 How does one know the Self? This is being said:
@@ -1505,12 +1959,11 @@ Shankara’s Commentary:
 Com.—How then does one know the atman is explained? Subtler than the subtle, i.e., subtler than grain, etc.; greater than the great, i.e., greater than things of great dimensions, such as the earth (whatever thing is in the world, that is known to exist only by virtue of the eternal atman; divorced from the atman it becomes a non-entity; therefore, this atman alone is subtler than the subtle and greater than the great, because all names, forms and actions are only conditions imposed upon it). This atman is seated, as the atman, in the heart of every living creature, irons Brahma down to the worm. That atman to whose realisation, hearing, thought and meditation are indicated as aids; one free from desire, i.e., one whose intelligence has been diverted from all external objects, either of this world or of the world to come (when he is so,—the mind and the senses which are called Dhatus.—because they suppprt the body, become composed); sees, i.e., directly realises, in the form ‘I am he’, the glory of the atman, devoid of increase or diminution due to Karma; and, therefore, he becomes absolved from grief.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अणोरणीयान्महतो महीयानात्मास्य जन्तोर्निहितो गुहायाम् ।
 तमक्रतुः पश्यति वीतशोको धातुप्रसादान्महिमानमात्मनः ॥ २० ॥
 कथं पुनरात्मानं जानातीति, उच्यते — अणोः सूक्ष्मात् अणीयान् श्यामाकादेरणुतरः । महतो महत्परिमाणात् महीयान् महत्तरः पृथिव्यादेः ; अणु महद्वा यदस्ति लोके वस्तु, तत्तेनैवात्मना नित्येनात्मवत्सम्भवति । तदात्मना विनिर्मुक्तमसत्सम्पद्यते । तस्मादसावेवात्मा अणोरणीयान्महतो महीयान् , सर्वनामरूपवस्तूपाधिकत्वात् । स च आत्मा अस्य जन्तोः ब्रह्मादिस्तम्बपर्यन्तस्य प्राणिजातस्य गुहायां हृदये निहितः आत्मभूतः स्थित इत्यर्थः । तम् आत्मानं दर्शनश्रवणमननविज्ञानलिङ्गम् अक्रतुः अकामः, दृष्टादृष्टबाह्यविषयेभ्य उपरतबुद्धिरित्यर्थः । यदा चैवं तदा मनआदीनि करणानि धातवः शरीरस्य धारणात्प्रसीदन्तीत्येषां धातूनां प्रसादादात्मनो महिमानं कर्मनिमित्तवृद्धिक्षयरहितं पश्यति अयमहमस्मीति साक्षाद्विजानाति ; ततो विगतशोको भवति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - कथं पुनरिति ।</summary>
@@ -1528,8 +1981,18 @@ Com.—How then does one know the atman is explained? Subtler than the subtle, i
 अणु महद्वेति ॥ २० ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V21_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आसीनो दूरं व्रजति शयानो याति सर्वतः ।
+कस्तं मदामदं देवं मदन्यो ज्ञातुमर्हति ॥ २१ ॥
+अन्यथा दुर्विज्ञेयोऽयमात्मा कामिभिः प्राकृतपुरुषैर्यस्मात् आसीनः अवस्थितोऽचल एव सन् दूरं व्रजति शयानः याति सर्वतः, एवमसावात्मा देवो मदामदः समदोऽमदश्च सहर्षोऽहर्षश्च विरुद्धधर्मवानतोऽशक्यत्वाज्ज्ञातुं कः तं मदामदं देवं मदन्यो ज्ञातुमर्हति । अस्मदादेरेव सूक्ष्मबुद्धेः पण्डितस्य विज्ञेयोऽयमात्मा स्थितिगतिनित्यानित्यादिविरुद्धानेकधर्मोपाधिकत्वाद्विरुद्धधर्मवान् विश्वरूप इव चिन्तामणिवत्कस्यचिदवभासते । अतो दुर्विज्ञेयत्वं दर्शयति — कस्तं मदन्यो ज्ञातुमर्हतीति । करणानामुपशमः शयनं करणजनितस्यैकदेशविज्ञानस्योपशमः शयानस्य भवति । यदा चैवं केवलसामान्यविज्ञानत्वात्सर्वतो यातीव यदा विशेषविज्ञानस्थः स्वेन रूपेण स्थित एव सन् मनआदिगतिषु तदुपाधिकत्वाद्दूरं व्रजतीव । स चेहैव वर्तते ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Otherwise, the Self is difficult to be known by ordinary people who are possessed of desire, because:
@@ -1545,12 +2008,11 @@ Shankara’s Commentary:
 Com.—Otherwise, this atman cannot be known by worldly men having desires, because sitting, i.e., not moving, he goes a great distance. Lying, he goes everywhere. Thus the atman is both joyful and joyless. Thus he has properties mutually opposed; therefore it being impossible to know him, who else but me can know the atman, who is joyful and joyless. It is only by persons like us of subtle intellect and learning that the atman can be known. Being conditioned by conflicting attributes of fixity and movement, and of constancy and change, the atman appears as if itself possessed conflicting attributes like Visvarupa, a sum of various forms, or (more properly) like Chintamani (a gem which appears according to the fancy of the seer). Therefore, Death indicates the difficulty of knowing the atman by the statement ‘who else but me can know the atman.’ The cessation of the activity of the senses is ‘lying;’ in the person lying, there is a cessation of the partial knowledge produced by the senses. In this state the atman seems to go everywhere, because its knowledge then is of a general character, i.e., unqualified by conditions; but, though fixed in its own nature, when it has special or qualified knowledge it seems to go a great distance, because it is conditioned by the motion of the mind and the rest, but really he is here alone, i.e., in this body.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 आसीनो दूरं व्रजति शयानो याति सर्वतः ।
 कस्तं मदामदं देवं मदन्यो ज्ञातुमर्हति ॥ २१ ॥
 अन्यथा दुर्विज्ञेयोऽयमात्मा कामिभिः प्राकृतपुरुषैर्यस्मात् आसीनः अवस्थितोऽचल एव सन् दूरं व्रजति शयानः याति सर्वतः, एवमसावात्मा देवो मदामदः समदोऽमदश्च सहर्षोऽहर्षश्च विरुद्धधर्मवानतोऽशक्यत्वाज्ज्ञातुं कः तं मदामदं देवं मदन्यो ज्ञातुमर्हति । अस्मदादेरेव सूक्ष्मबुद्धेः पण्डितस्य विज्ञेयोऽयमात्मा स्थितिगतिनित्यानित्यादिविरुद्धानेकधर्मोपाधिकत्वाद्विरुद्धधर्मवान् विश्वरूप इव चिन्तामणिवत्कस्यचिदवभासते । अतो दुर्विज्ञेयत्वं दर्शयति — कस्तं मदन्यो ज्ञातुमर्हतीति । करणानामुपशमः शयनं करणजनितस्यैकदेशविज्ञानस्योपशमः शयानस्य भवति । यदा चैवं केवलसामान्यविज्ञानत्वात्सर्वतो यातीव यदा विशेषविज्ञानस्थः स्वेन रूपेण स्थित एव सन् मनआदिगतिषु तदुपाधिकत्वाद्दूरं व्रजतीव । स चेहैव वर्तते ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - स्थितिगतीति ।</summary>
@@ -1576,8 +2038,18 @@ Com.—Otherwise, this atman cannot be known by worldly men having desires, beca
 मनुष्योऽहं नीलं पश्यामीत्यादिपरिच्छिन्नविज्ञानस्येत्यर्थः ॥ २१ - २२ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V22_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अशरीरं शरीरेषु अनवस्थेष्ववस्थितम् ।
+महान्तं विभुमात्मानं मत्वा धीरो न शोचति ॥ २२ ॥
+तद्विज्ञानाच्च शोकात्यय इत्यपि दर्शयति — अशरीरः स्वेन रूपेणाकाशकल्प आत्मा तम् अशरीरं शरीरेषु देवपितृमनुष्यादिशरीरेषु अनवस्थेषु अवस्थितिरहितेष्वनित्येषु अवस्थितं नित्यम् अविकृतमित्येतत् । महान्तम् । महत्त्वस्यापेक्षिकत्वशङ्कायामाह — विभुं व्यापिनम् आत्मानम् ; आत्मग्रहणं स्वतोऽनन्यत्वप्रदर्शनार्थम् । आत्मशब्दः प्रत्यगात्मविषय एव मुख्यः तमीदृशमात्मानं मत्वा अयमहमिति, धीरः धीमान् न शोचति । न ह्येवंविधस्वात्मविदः शोकोपपत्तिः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 The text further shows how from the knowledge of the Self comes the elimination of grief as well:
@@ -1593,15 +2065,24 @@ Shankara’s Commentary:
 Com.—This text shows that by knowing him, grief also vanishes. ‘Bodiless,’ the atman being like the akas by its own nature; ‘bodies,’ bodies of the gods, the manes, men and the rest. ‘Perishable,’ devoid of firmness, not eternal; ‘firmly seate,’ eternal, i.e., not subject to modifications; ‘great,’ to avoid the doubt that the greatness may be relative, the text adds ‘all-pervading.’ The word ‘atman’ is used to show that it is not distinct from one’s Self. The word atman is primarily used to denote the Pratyagatman, i.e., the atman in the body. Having known the atman of this description, i.e., having realised him in the form ‘I am he,’ the intelligent do not grieve. There is no occasion for such a knower of the atman to grieve.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अशरीरं शरीरेषु अनवस्थेष्ववस्थितम् ।
 महान्तं विभुमात्मानं मत्वा धीरो न शोचति ॥ २२ ॥
 तद्विज्ञानाच्च शोकात्यय इत्यपि दर्शयति — अशरीरः स्वेन रूपेणाकाशकल्प आत्मा तम् अशरीरं शरीरेषु देवपितृमनुष्यादिशरीरेषु अनवस्थेषु अवस्थितिरहितेष्वनित्येषु अवस्थितं नित्यम् अविकृतमित्येतत् । महान्तम् । महत्त्वस्यापेक्षिकत्वशङ्कायामाह — विभुं व्यापिनम् आत्मानम् ; आत्मग्रहणं स्वतोऽनन्यत्वप्रदर्शनार्थम् । आत्मशब्दः प्रत्यगात्मविषय एव मुख्यः तमीदृशमात्मानं मत्वा अयमहमिति, धीरः धीमान् न शोचति । न ह्येवंविधस्वात्मविदः शोकोपपत्तिः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V23_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन ।
+यमेवैष वृणुते तेन लभ्यस्तस्यैष आत्मा विवृणुते तनूंस्वाम् ॥ २३ ॥
+यद्यपि दुर्विज्ञेयोऽयमात्मा तथाप्युपायेन सुविज्ञेय एवेत्याह — नायमात्मा प्रवचनेन अनेकवेदस्वीकरणेन लभ्यः ज्ञेयः ; नापि मेधया ग्रन्थार्थधारणशक्त्या ; न बहुना श्रुतेन न बाहुश्रुत्येन केवलेन । केन तर्हि लभ्य इति, उच्यते — यमेव स्वमात्मानम् एष साधको वृणुते प्रार्थयते, तेनैवात्मना वरित्रा स्वयमात्मा लभ्यः ज्ञायत इत्येतत् । निष्कामश्चात्मानमेव प्रार्थयते । आत्मनैवात्मा लभ्यत इत्यर्थः । कथं लभ्यत इति, उच्यते — तस्यात्मकामस्य एष आत्मा विवृणुते प्रकाशयति पारमार्थिकीं स्वां तनूं स्वकीयं याथात्म्यमित्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 The text says that though this Self is difficult to know, It can be known well through proper means:
@@ -1619,12 +2100,11 @@ Shankara’s Commentary:
 Com.—This text says that though this atman is hard to know, still he can certainly be known well by proper means. This atman is not attainable by the study of many Vedas, or by intelligence, i.e., a retentive memory of the import of books, or by any amount of mere learning. By what then can he be attained is explained. That atman (self) whom the neophyte seeks, by the same self, i.e., by the seeker, can the atman be known. The meaning is that, of one who seeks only the atman, being free from desire, the atman is attained by the atman alone. How it is attained is explained. To the man who seeks the atman, the atman reveals its real form, i.e., its own true nature.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन ।
 यमेवैष वृणुते तेन लभ्यस्तस्यैष आत्मा विवृणुते तनूंस्वाम् ॥ २३ ॥
 यद्यपि दुर्विज्ञेयोऽयमात्मा तथाप्युपायेन सुविज्ञेय एवेत्याह — नायमात्मा प्रवचनेन अनेकवेदस्वीकरणेन लभ्यः ज्ञेयः ; नापि मेधया ग्रन्थार्थधारणशक्त्या ; न बहुना श्रुतेन न बाहुश्रुत्येन केवलेन । केन तर्हि लभ्य इति, उच्यते — यमेव स्वमात्मानम् एष साधको वृणुते प्रार्थयते, तेनैवात्मना वरित्रा स्वयमात्मा लभ्यः ज्ञायत इत्येतत् । निष्कामश्चात्मानमेव प्रार्थयते । आत्मनैवात्मा लभ्यत इत्यर्थः । कथं लभ्यत इति, उच्यते — तस्यात्मकामस्य एष आत्मा विवृणुते प्रकाशयति पारमार्थिकीं स्वां तनूं स्वकीयं याथात्म्यमित्यर्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - न बहुना श्रुतेनेति ।</summary>
@@ -1648,8 +2128,18 @@ Com.—This text says that though this atman is hard to know, still he can certa
 लक्षणया परमात्मानुग्रहेणैव वरित्राऽभेदानुसन्धानवता यथानुसन्धानमात्मतयैव परमात्मा लभ्यो भवतीत्यर्थः । वैपरीत्येन वा योजना । आत्मा त्वेष प्रकरणी परमात्माऽन्तर्यामिरूपेणाऽऽचार्यरूपेण वा व्यवस्थितो यमेव मुमुक्षुं वृणुते भजतेऽनुगृह्णाति तेनैव परमेश्वरानुगृहीतेनाभेदानुसन्धानवता लभ्यत इत्यर्थः ॥ २३ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V24_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाविरतो दुश्चरितान्नाशान्तो नासमाहितः ।
+नाशान्तमानसो वापि प्रज्ञानेनैनमाप्नुयात् ॥ २४ ॥
+किञ्चान्यत् । न दुश्चरितात् प्रतिषिद्धाच्छ्रुतिस्मृत्यविहितात्पापकर्मणः अविरतः अनुपरतः । नापि इन्द्रियलौल्यात् अशान्तः अनुपरतः । नापि असमाहितःअनेकाग्रमनाः विक्षिप्तचित्तः । समाहितचित्तोऽपि सन्समाधानफलार्थित्वात् नापि अशान्तमानसः व्यापृतचित्तो वा । प्रज्ञानेन ब्रह्मविज्ञानेन एनं प्रकृतमात्मानम् आप्नुयात् , यस्तु दुश्चरिताद्विरत इन्द्रियलौल्याच्च, समाहितचित्तः समाधानफलादप्युपशान्तमानसश्चाचार्यवान् प्रज्ञानेन एवं यथोक्तमात्मानं प्राप्नोतीत्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Na avirataḥ, not one who has not desisted; duścaritāt, from bad conduct—from sinful works either prohibited, or not sanctioned by the Vedas and the Smṛtis; na aśāntaḥ, nor one whose senses are not controlled—one who has not turned away from the lure of the senses; na asamāhitaḥ, nor one whose mind is not concentrated—one whose mind is scattered; na, nor one whose mind may be concentrated, but still who is aśāntamānasaḥ, whose mind is not at rest, because of hankering for the result of concentration; āpnuyāt, can attain; enam, this Self, that is being considered; prajñānena, through knowledge—of Brahman. But the man who has desisted from bad conduct, as also from the lure of the senses, whose mind has become concentrated, and who is also free from anxiety about the results of concentration, and has a teacher, attains the aforesaid Self through knowledge. This is the idea.
@@ -1663,12 +2153,11 @@ Shankara’s Commentary:
 Com.—Yet something more: who has not turned away from bad conduct, i.e., from sinful acts prohibited and not permitted by the srutis and the smritis, who has no quietude from the activity of the senses, whose mind is not concentrated, i.e., whose mind is deverted off and on; whose mind is not at rest, i.e., whose mind, though collected, is engaged in looking forward to the fruits of being so collected, cannot attain the atman now treated of, but only by means of the knowledge of Brahman; the meaning is that he alone who has turned away from bad conduct, who is free from the activity of the senses, whose mind is collected, and whose mind is at rest, even in respect of the fruits of its being so collected, taught by a preceptor, attains the atman above described by knowing him.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 नाविरतो दुश्चरितान्नाशान्तो नासमाहितः ।
 नाशान्तमानसो वापि प्रज्ञानेनैनमाप्नुयात् ॥ २४ ॥
 किञ्चान्यत् । न दुश्चरितात् प्रतिषिद्धाच्छ्रुतिस्मृत्यविहितात्पापकर्मणः अविरतः अनुपरतः । नापि इन्द्रियलौल्यात् अशान्तः अनुपरतः । नापि असमाहितःअनेकाग्रमनाः विक्षिप्तचित्तः । समाहितचित्तोऽपि सन्समाधानफलार्थित्वात् नापि अशान्तमानसः व्यापृतचित्तो वा । प्रज्ञानेन ब्रह्मविज्ञानेन एनं प्रकृतमात्मानम् आप्नुयात् , यस्तु दुश्चरिताद्विरत इन्द्रियलौल्याच्च, समाहितचित्तः समाधानफलादप्युपशान्तमानसश्चाचार्यवान् प्रज्ञानेन एवं यथोक्तमात्मानं प्राप्नोतीत्यर्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - दुश्चरितं कायिकं पापम् ॥</summary>
@@ -1676,8 +2165,19 @@ Com.—Yet something more: who has not turned away from bad conduct, i.e., from 
 दुश्चरितं कायिकं पापम् ॥ २४ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V25_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यस्य ब्रह्म च क्षत्रं च उभे भवत ओदनः ।
+मृत्युर्यस्योपसेचनं क इत्था वेद यत्र सः ॥ २५ ॥
+यस्त्वनेवंभूतः यस्य आत्मनः ब्रह्म च क्षत्रं च ब्रह्मक्षत्रे सर्वधर्मविधारके अपि सर्वप्राणभूते उभे ओदनः अशनं भवतः स्याताम् , सर्वहरोऽपि मृत्युः यस्य उपसेचनमिवौदनस्य, अशनत्वेऽप्यपर्याप्तः, तं प्राकृतबुद्धिर्यथोक्तसाधनानभियुक्तः सन् कः इत्था इत्थमेवं यथोक्तसाधनवानिवेत्यर्थः, वेद विजानाति यत्र सः आत्मेति ॥
+इति द्वितीयवल्लीभाष्यम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 But how can one, who is not of this kind, know the Self—the Self yasya, for which; ubhe, both; brahma ca kṣatram ca, the Brāhmaṇa and the Kṣatriya—though they are the upholders of all righteousness and the protectors of all; bhavataḥ, become; odanaḥ, food; yasya, for which Self; mṛtyuḥ, death—though it is the destroyer of all; (becomes) upasecanam, supplement to the food (like curry)—being unfit even to be a food; kaḥ, who—being a man with a worldly intellect, and devoid of the disciplines described above; veda knows; itthā, in this way—like the man endowed with the above mentioned disciplines; yatra, as to where;footnote{The Self, the eater—destroyer of the universe—exists in Its own glory. Who knows It as such?} saḥ, It—the Self (exists)?
@@ -1693,13 +2193,12 @@ Com.—As for him who is not of this description, the sruti says: Of whom Brahmi
 Here ends the Second Part.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यस्य ब्रह्म च क्षत्रं च उभे भवत ओदनः ।
 मृत्युर्यस्योपसेचनं क इत्था वेद यत्र सः ॥ २५ ॥
 यस्त्वनेवंभूतः यस्य आत्मनः ब्रह्म च क्षत्रं च ब्रह्मक्षत्रे सर्वधर्मविधारके अपि सर्वप्राणभूते उभे ओदनः अशनं भवतः स्याताम् , सर्वहरोऽपि मृत्युः यस्य उपसेचनमिवौदनस्य, अशनत्वेऽप्यपर्याप्तः, तं प्राकृतबुद्धिर्यथोक्तसाधनानभियुक्तः सन् कः इत्था इत्थमेवं यथोक्तसाधनवानिवेत्यर्थः, वेद विजानाति यत्र सः आत्मेति ॥
 इति द्वितीयवल्लीभाष्यम् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - अश­न­त्वेऽ­प्य­प­र्याप्त इति ।</summary>
@@ -1713,10 +2212,20 @@ Here ends the Second Part.
 इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमच्छुद्धानन्दपूज्यपादशिष्यानन्दज्ञानविरचिते काठकोपनिषद्भाष्यव्याख्याने द्वितीया वल्ली समाप्ता ॥
 
 </details>
+</details>
 
 ## प्रथमोऽध्यायः तृतीया वल्ली
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V01_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ऋतं पिबन्तौ सुकृतस्य लोके गुहां प्रविष्टौ परमे परार्धे ।
+छायातपौ ब्रह्मविदो वदन्ति पञ्चाग्नयो ये च त्रिणाचिकेताः ॥ १ ॥
+ऋतं पिबन्तावित्यस्या वल्ल्याः सम्बन्धः — विद्याविद्ये नाना विरुद्धफले इत्युपन्यस्ते, न तु सफले ते यथावन्निर्णीते । तन्निर्णयार्था रथरूपककल्पना, तथा च प्रतिपत्तिसौकर्यम् । एवं च प्राप्तृप्राप्यगन्तृगन्तव्यविवेकार्थं रथरूपकद्वारा द्वावात्मानावुपन्यस्येते — ऋतं सत्यम् अवश्यंभावित्वात्कर्मफलं पिबन्तौ ; एकस्तत्र कर्मफलं पिबति भुङ्क्ते नेतरः, तथापि पातृसम्बन्धात्पिबन्तावित्युच्येते च्छत्रिन्यायेन । सुकृतस्य स्वयङ्कृतस्य कर्मणः ऋतमिति पूर्वेण सम्बन्धः । लोके अस्मिञ्शरीरे, गुहां गुहायां बुद्धौ प्रविष्टौ, परमे, बाह्यपुरुषाकाशसंस्थानापेक्षया परमम् , परार्धे परस्य ब्रह्मणोऽर्धं स्थानं परार्धं हार्दाकाशम् । तस्मिन्हि परं ब्रह्मोपलभ्यते । ततः तस्मिन्परमे परार्धे हार्दाकाशे प्रविष्टावित्यर्थः । तौ च च्छायातपाविव विलक्षणौ संसारित्वासंसारित्वेन ब्रह्मविदो वदन्ति कथयन्ति । न केवलमकर्मिण एव वदन्ति । पञ्चाग्नयो गृहस्थाः । ये च त्रिणाचिकेताः त्रिःकृत्वो नाचिकेतोऽग्निश्चितो यैस्ते त्रिणाचिकेताः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 The connection that this canto, beginning with ṛtam pibantau, has (with the earlier ones) is this: Knowledge and ignorance have been presented as possessed of diverse, opposite results; but they have not been ascertained properly (as regards their natures and means) together with their results. For the determination of this is called up the analogy of the chariot, inasmuch as this leads to easy comprehension. Thus also are presented two selves, for distinguishing between the attained and the attainer, and the goal and the goer.
@@ -1732,12 +2241,11 @@ Shankara’s Commentary:
 Com.— The connection of the present valli is this. Knowledge and ignorance have already been described, as leading to many contrary results; but each of them has not been described, in its own nature, with its results. The imagining of the analogy of the chariot is for the purpose of determining them, as also for the easy understanding of the subject. Thus two atmans are here described for the purpose of distinguishing between the attainer and the attained and the goer and the goal. Drinking, i.e., enjoying; truth, i.e., the fruits of the enjoyer, on the analogy of using the expression ‘the umbrella-carriers go’ when not all of them carry umbrellas. Sukritasya means of deeds done by themselves and is connected with the previous word ‘fruits.’ Loke, means in this body. Guham pravishtau, means lodged in intelligence. Parame, superior in relation to the space of the akas of the external body. Parardhe, in the abode of Brahman, for, there, can Brahman be realised. The meaning is that they are lodged in the akas within the cavity of the heart; again they are dissimilar like shadow and light, being within the pale of Samsara and free from Samsara, respectively. So do the knowers of Brahman tell; not those alone who do not perform Karma say so; but also householders maintaining five sacrificial fires, and others by whom the sacrificial Nachiketa fire has been thrice lit.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 ऋतं पिबन्तौ सुकृतस्य लोके गुहां प्रविष्टौ परमे परार्धे ।
 छायातपौ ब्रह्मविदो वदन्ति पञ्चाग्नयो ये च त्रिणाचिकेताः ॥ १ ॥
 ऋतं पिबन्तावित्यस्या वल्ल्याः सम्बन्धः — विद्याविद्ये नाना विरुद्धफले इत्युपन्यस्ते, न तु सफले ते यथावन्निर्णीते । तन्निर्णयार्था रथरूपककल्पना, तथा च प्रतिपत्तिसौकर्यम् । एवं च प्राप्तृप्राप्यगन्तृगन्तव्यविवेकार्थं रथरूपकद्वारा द्वावात्मानावुपन्यस्येते — ऋतं सत्यम् अवश्यंभावित्वात्कर्मफलं पिबन्तौ ; एकस्तत्र कर्मफलं पिबति भुङ्क्ते नेतरः, तथापि पातृसम्बन्धात्पिबन्तावित्युच्येते च्छत्रिन्यायेन । सुकृतस्य स्वयङ्कृतस्य कर्मणः ऋतमिति पूर्वेण सम्बन्धः । लोके अस्मिञ्शरीरे, गुहां गुहायां बुद्धौ प्रविष्टौ, परमे, बाह्यपुरुषाकाशसंस्थानापेक्षया परमम् , परार्धे परस्य ब्रह्मणोऽर्धं स्थानं परार्धं हार्दाकाशम् । तस्मिन्हि परं ब्रह्मोपलभ्यते । ततः तस्मिन्परमे परार्धे हार्दाकाशे प्रविष्टावित्यर्थः । तौ च च्छायातपाविव विलक्षणौ संसारित्वासंसारित्वेन ब्रह्मविदो वदन्ति कथयन्ति । न केवलमकर्मिण एव वदन्ति । पञ्चाग्नयो गृहस्थाः । ये च त्रिणाचिकेताः त्रिःकृत्वो नाचिकेतोऽग्निश्चितो यैस्ते त्रिणाचिकेताः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - रथरूपककल्पनेति ।</summary>
@@ -1753,8 +2261,18 @@ Com.— The connection of the present valli is this. Knowledge and ignorance hav
 गार्हपत्यो दक्षिणाग्निराहवनीयः सभ्य आवसथ्यश्चेत्येते पञ्चाग्नयो येषां ते यथोक्ताः । द्युपर्जन्यपृथिवीपुरुषयोषित्स्वग्निदृष्टिं ये कुर्वन्ति तेऽग्निहोत्रादिकारिणस्ते वा पञ्चाग्नय इत्यर्थः ॥ १ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V02_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यः सेतुरीजानानामक्षरं ब्रह्म यत्परम् ।
+अभयं तितीर्षतां पारं नाचिकेतं शकेमहि ॥ २ ॥
+यः सेतुः सेतुरिव सेतुः ईजानानां यजमानानां कर्मिणाम् , दुःखसन्तरणार्थत्वात् । नाचिकेतं नाचिकेतोऽग्निः तम् , वयं ज्ञातुं चेतुं च शकेमहि शक्तवन्तः । किञ्च, यच्च अभयं भयशून्यं संसारस्य पारं तितीर्षतां तरितुमिच्छतां ब्रह्मविदां यत्परम् आश्रयम् अक्षरम् आत्माख्यं ब्रह्म, तच्च ज्ञातुं शकेमहि । परापरे ब्रह्मणी कर्मिब्रह्मविदाश्रये वेदितव्ये इति वाक्यार्थः ; तयोरेव ह्युपन्यासः कृतः ‘ऋतं पिबन्तौ’ इति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Śakemahi, we were able to know as well as to pile up, Nāciketam, the Nāciketa Fire (which is Virāṭ); yaḥ, who; is like a setuḥ, bridge—since it is calculated to lead beyond sorrow; ījānānām, for the sacrificers—the performers of rites. Moreover, that which is abhayam, the fearless; akṣaram brahma, the undecaying Brahman—which is the supreme resort and is called the Self; pāram titīrṣatām, for those who want to go to the shore—to the shore of the (sea of this) world—that also we succeeded to know. The meaning of the sentence is that both the immanent and transcendental Brahmans, which are the refuge of the knowers of rites and Brahman respectively, are worthy of realisation. For these two, in fact, have been introduced in the verse, "ṛtam pibantau" etc.
@@ -1772,12 +2290,11 @@ Com.—The Nachiketa fire, which is, as it were, a bridge for persons performing
 It is a description of these that has been given in the previous text.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यः सेतुरीजानानामक्षरं ब्रह्म यत्परम् ।
 अभयं तितीर्षतां पारं नाचिकेतं शकेमहि ॥ २ ॥
 यः सेतुः सेतुरिव सेतुः ईजानानां यजमानानां कर्मिणाम् , दुःखसन्तरणार्थत्वात् । नाचिकेतं नाचिकेतोऽग्निः तम् , वयं ज्ञातुं चेतुं च शकेमहि शक्तवन्तः । किञ्च, यच्च अभयं भयशून्यं संसारस्य पारं तितीर्षतां तरितुमिच्छतां ब्रह्मविदां यत्परम् आश्रयम् अक्षरम् आत्माख्यं ब्रह्म, तच्च ज्ञातुं शकेमहि । परापरे ब्रह्मणी कर्मिब्रह्मविदाश्रये वेदितव्ये इति वाक्यार्थः ; तयोरेव ह्युपन्यासः कृतः ‘ऋतं पिबन्तौ’ इति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यः सेतु­रि­वे­त्या­दिना ।</summary>
@@ -1787,8 +2304,18 @@ It is a description of these that has been given in the previous text.
 यः सेतुरिवेत्यादिना ।
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V03_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आत्मानं रथिनं विद्धि शरीरं रथमेव तु ।
+बुद्धिं तु सारथिं विद्धि मनः प्रग्रहमेव च ॥ ३ ॥
+तत्र यः उपाधिकृतः संसारी विद्याविद्ययोरधिकृतो मोक्षगमनाय संसारगमनाय च, तस्य तदुभयगमने साधनो रथः कल्प्यते — तत्रात्मानम् ऋतपं संसारिणं रथिनं रथस्वामिनं विद्धि विजानीहि ; शरीरं रथम् एव तु रथबद्धहयस्थानीयैरिन्द्रियैराकृष्यमाणत्वाच्छरीरस्य । बुद्धिं तु अध्यवसायलक्षणां सारथिं विद्धि ; बुद्धिनेतृप्रधानत्वाच्छरीरस्य, सारथिनेतृप्रधान इव रथः । सर्वं हि देहगतं कार्यं बुद्धिकर्तव्यमेव प्रायेण । मनः सङ्कल्पविकल्पादिलक्षणं प्रग्रहमेव च रशनामेव विद्धि । मनसा हि प्रगृहीतानि श्रोत्रादीनि करणानि प्रवर्तन्ते रशनयेवाश्वाः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Of these, viddhi, know; ātmānam, the Self—the enjoyer of the fruits of karma, which is the soul in the worldly state; as rathinam, the rider, the master of the chariot; tu, and; (know) śarīram, the body; as the ratham, the chariot—since the body is pulled by the senses which occupy the place of the horses tied to the chariot; tu, and; viddhi, know; buddhim, the intellect—characterised by determination; as sārathim, charioteer—since the body has the guiding intellect as its chief, just as the chariot has the guiding charioteer as its chief, all physical work being generally directed by the intellect. (Know) manaḥ, the mind—characterised by volition, doubt, etc.; as pragraham, bridle—for just as the horses act, when held in by the reins, similarly the senses such as ear, etc. act when held in by the mind.
@@ -1802,12 +2329,11 @@ Shankara’s Commentary:
 Com.—Here a chariot is imagined for the atman, conditioned in Samsara, entitled to acquire knowledge and perform Karma for attaining emancipation and for travelling in Samsara, as a means to reach both. Know the atman, who is the enjoyer of the fruits of Karma and is in the bondage of Samsara, to be the lord of the chariot. Know the body to be verily the chariot, because like a chariot the body is drawn by the senses occupying the place of horses. Know also the intelligence to be the driver, furnished with the capacity for determination, because the body is mainly guided by the intelligence, as the chariot is mainly guided by the driver; for, everything done by the body is generally done by the intelligence. Know the mind with its characteristics of volition, doubt, etc., to be the reins; for, the senses, such as the ear, perform their functions when grasped by the mind as horses by the reins.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 आत्मानं रथिनं विद्धि शरीरं रथमेव तु ।
 बुद्धिं तु सारथिं विद्धि मनः प्रग्रहमेव च ॥ ३ ॥
 तत्र यः उपाधिकृतः संसारी विद्याविद्ययोरधिकृतो मोक्षगमनाय संसारगमनाय च, तस्य तदुभयगमने साधनो रथः कल्प्यते — तत्रात्मानम् ऋतपं संसारिणं रथिनं रथस्वामिनं विद्धि विजानीहि ; शरीरं रथम् एव तु रथबद्धहयस्थानीयैरिन्द्रियैराकृष्यमाणत्वाच्छरीरस्य । बुद्धिं तु अध्यवसायलक्षणां सारथिं विद्धि ; बुद्धिनेतृप्रधानत्वाच्छरीरस्य, सारथिनेतृप्रधान इव रथः । सर्वं हि देहगतं कार्यं बुद्धिकर्तव्यमेव प्रायेण । मनः सङ्कल्पविकल्पादिलक्षणं प्रग्रहमेव च रशनामेव विद्धि । मनसा हि प्रगृहीतानि श्रोत्रादीनि करणानि प्रवर्तन्ते रशनयेवाश्वाः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - तत्रे</summary>
@@ -1817,8 +2343,18 @@ Com.—Here a chariot is imagined for the atman, conditioned in Samsara, entitle
 तयोः प्रथमग्रन्थोक्तयोरात्मनोर्मध्ये ॥ ३ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V04_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इन्द्रियाणि हयानाहुर्विषयांस्तेषु गोचरान् ।
+आत्मेन्द्रियमनोयुक्तं भोक्तेत्याहुर्मनीषिणः ॥ ४ ॥
+इन्द्रियाणि चक्षुरादीनि हयानाहुः रथकल्पनाकुशलाः, शरीररथाकर्षणसामान्यात् । तेषु इन्द्रियेषु हयत्वेन परिकल्पितेषु गोचरान् मार्गान् रूपादीन्विषयान् विद्धि । आत्मेन्द्रियमनोयुक्तं शरीरेन्द्रियमनोभिः सहितं संयुतमात्मानं भोक्तेति संसारीति आहुः मनीषिणः विवेकिनः । न हि केवलस्यात्मनो भोक्तृत्वमस्ति ; बुद्ध्याद्युपाधिकृतमेव तस्य भोक्तृत्वम् । तथा च श्रुत्यन्तरं केवलस्याभोक्तृत्वमेव दर्शयति — ‘ध्यायतीव लेलायतीव’(बृ. उ. ४ । ३ । ७) इत्यादि । एवं च सति वक्ष्यमाणरथकल्पनया वैष्णवस्य पदस्यात्मतया प्रतिपत्तिरुपपद्यते, नान्यथा, स्वभावानतिक्रमात् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Āhuḥ, they—those versed in calling up the imagery of the chariot—call; indriyāṇi, the senses—eye etc.; hayān, horses—because of the similarity of drawing the chariot and the body. Teṣu, those very senses, having been imagined as horses; know, viṣayān, the objects—such as colour etc.; as gocarān, the roads. Manīṣiṇaḥ, the discriminating people; āhuḥ, call; ātmendriyamanoyuktam, the Self as associated with the body, senses, and mind; as bhoktā, the enjoyer, the transmigrating soul. For the absolute Self can have no enjoyership; Its enjoyership is in fact created by the limiting adjuncts such as the intellect etc. Thus also there is another Vedic text which shows the non-enjoyership of the absolute (Self): "It thinks, as it were, and shakes, as it were" etc. (Bṛ. IV. iii. 7). Only if this is so, does it become appropriate to attain the state of Viṣṇu (Ka. I. iii. 9) as one's own, through the analogy of the chariot which is going to be elaborated; but not otherwise, because one cannot transcend one's (true) nature.
@@ -1834,12 +2370,11 @@ Shankara’s Commentary:
 Com.—Those who are versed in the construction of chariots call the senses, such as the eye and the rest, horses, from the similitude of their drawing the body. Know the objects (such as form, etc.), of these senses, regarded as horses, to be the roads. The intelligent call the atman combined with the body, the senses and the mind, the enjoyer, i.e., one in Samsara; for, the pure atman cannot be the enjoyer. Its enjoyment is only the product of its conditions such as intelligence, etc.; accordingly also, other srutis declare that the pure atman is certainly not the enjoyer. ‘It seems to think and to move’; only if this is so, in working out the analogy of the chariot to be described, it will be appropriate to understand. ‘The Vishnu Pada’ as the pure atman but not otherwise; for, there can be no going beyond Samsara in the case of the pure atman.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 इन्द्रियाणि हयानाहुर्विषयांस्तेषु गोचरान् ।
 आत्मेन्द्रियमनोयुक्तं भोक्तेत्याहुर्मनीषिणः ॥ ४ ॥
 इन्द्रियाणि चक्षुरादीनि हयानाहुः रथकल्पनाकुशलाः, शरीररथाकर्षणसामान्यात् । तेषु इन्द्रियेषु हयत्वेन परिकल्पितेषु गोचरान् मार्गान् रूपादीन्विषयान् विद्धि । आत्मेन्द्रियमनोयुक्तं शरीरेन्द्रियमनोभिः सहितं संयुतमात्मानं भोक्तेति संसारीति आहुः मनीषिणः विवेकिनः । न हि केवलस्यात्मनो भोक्तृत्वमस्ति ; बुद्ध्याद्युपाधिकृतमेव तस्य भोक्तृत्वम् । तथा च श्रुत्यन्तरं केवलस्याभोक्तृत्वमेव दर्शयति — ‘ध्यायतीव लेलायतीव’(बृ. उ. ४ । ३ । ७) इत्यादि । एवं च सति वक्ष्यमाणरथकल्पनया वैष्णवस्य पदस्यात्मतया प्रतिपत्तिरुपपद्यते, नान्यथा, स्वभावानतिक्रमात् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - आत्मे­न्द्रि­य­म­नो­यु­क्त­मिति ।</summary>
@@ -1865,8 +2400,18 @@ Com.—Those who are versed in the construction of chariots call the senses, suc
 एवं च सतीति ॥ ४ - ५ - ६ - ७ - ८ - ९ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V05_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यस्त्वविज्ञानवान्भवत्ययुक्तेन मनसा सदा ।
+तस्येन्द्रियाण्यवश्यानि दुष्टाश्वा इव सारथेः ॥ ५ ॥
+तत्रैवं सति यस्तु बुद्ध्याख्यः सारथिः अविज्ञानवान् अनिपुणोऽविवेकी प्रवृत्तौ च निवृत्तौ च भवति यथेतरो रथचर्यायाम् अयुक्तेन अप्रगृहीतेन असमाहितेन मनसा प्रग्रहस्थानीयेन सदा युक्तो भवति, तस्य अकुशलस्य बुद्धिसारथेः इन्द्रियाणि अश्वस्थानीयानि अवश्यानि अशक्यनिवारणानि दुष्टाश्वाः अदान्ताश्वाः इव इतरसारथेः भवन्ति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Yaḥ tu, he however who—the charioteer called the intellect; bhavati, becomes; avijñānavān, unskilful—lacking in discrimination as regards engagement and disengagement, just as the other (real charioteer) is in conducting the chariot; being sadā, ever; associated ayuktena manasā, with an uncontrolled mind; tasya, his—of that incompetent intellect, i.e. of the driver; indriyāṇi, the senses—which are analogous to the horses; are avaśyāni, unruly uncontrollable; duṣṭāśvāḥ iva, like the vicious horses; sāratheḥ, of the charioteer—of the other (real) driver.
@@ -1880,15 +2425,24 @@ Shankara’s Commentary:
 Com.—This being so, of that driver known as Buddhi, who is not capable of discrimination as to what is to be done or omitted to be done, as the other driver in the guiding of his chariot has a mind like the reins of a chariot not well-grasped by the driver, i.e., uncontrolled by the intellect; of that incompetent driver, i.e., intellect, the senses which stand in the place of the horses become unruly and uncontrollable, as the vicious horses of the other driver.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यस्त्वविज्ञानवान्भवत्ययुक्तेन मनसा सदा ।
 तस्येन्द्रियाण्यवश्यानि दुष्टाश्वा इव सारथेः ॥ ५ ॥
 तत्रैवं सति यस्तु बुद्ध्याख्यः सारथिः अविज्ञानवान् अनिपुणोऽविवेकी प्रवृत्तौ च निवृत्तौ च भवति यथेतरो रथचर्यायाम् अयुक्तेन अप्रगृहीतेन असमाहितेन मनसा प्रग्रहस्थानीयेन सदा युक्तो भवति, तस्य अकुशलस्य बुद्धिसारथेः इन्द्रियाणि अश्वस्थानीयानि अवश्यानि अशक्यनिवारणानि दुष्टाश्वाः अदान्ताश्वाः इव इतरसारथेः भवन्ति ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V06_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यस्तु विज्ञानवान्भवति युक्तेन मनसा सदा ।
+तस्येन्द्रियाणि वश्यानि सदश्वा इव सारथेः ॥ ६ ॥
+यस्तु पुनः पूर्वोक्तविपरीतसारथिर्भवति तस्य फलमाह — यस्तु विज्ञानवान् निपुणः विवेकवान् युक्तेन मनसा प्रगृहीतमनाः समाहितचित्तः सदा, तस्य अश्वस्थानीयानीन्द्रियाणि प्रवर्तयितुं निवर्तयितुं वा शक्यानि वश्यानि दान्ताः सदश्वा इवेतरसारथेः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Yaḥ tu, but that (intellect), again,—which is a charioteer opposed to the previous one; which bhavati, becomes; vijñānavān, skilful and possessed of discrimination; yuktena manasā sadā, being ever associated with a controlled mind—being endowed with a concentrated mind; tasya, of that (intellect); indriyāṇi, the senses—that are analogous to the horses; are vaśyāni, controllable—can be urged on or stopped; sadaśvāḥ iva like the good horses; sāratheḥ, of the charioteer—of the other (real) driver.
@@ -1902,15 +2456,24 @@ Shankara’s Commentary:
 Com.—But of him who is a driver, the contrary of one already explained, i.e., of the driver who knows and who has the mind always under restraint, the senses standing in the place of the horses can be let go or stopped, i.e., controlled like the good horses of the other driver.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यस्तु विज्ञानवान्भवति युक्तेन मनसा सदा ।
 तस्येन्द्रियाणि वश्यानि सदश्वा इव सारथेः ॥ ६ ॥
 यस्तु पुनः पूर्वोक्तविपरीतसारथिर्भवति तस्य फलमाह — यस्तु विज्ञानवान् निपुणः विवेकवान् युक्तेन मनसा प्रगृहीतमनाः समाहितचित्तः सदा, तस्य अश्वस्थानीयानीन्द्रियाणि प्रवर्तयितुं निवर्तयितुं वा शक्यानि वश्यानि दान्ताः सदश्वा इवेतरसारथेः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V07_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यस्त्वविज्ञानवान्भवत्यमनस्कः सदाशुचिः ।
+न स तत्पदमाप्नोति संसारं चाधिगच्छति ॥ ७ ॥
+तत्र पूर्वोक्तस्याविज्ञानवतो बुद्धिसारथेरिदं फलमाह — यस्त्वविज्ञानवान्भवति । अमनस्कः अप्रगृहीतमनस्कः सः तत एव अशुचिः सदैव । न सः रथी तत् पूर्वोक्तमक्षरं यत्परं पदम् आप्नोति तेन सारथिना । न केवलं तन्नाप्नोति, संसारं च जन्ममरणलक्षणम् अधिगच्छति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 This is the result that is being foretold for the rider who has the aforesaid intellect as his charioteer:
@@ -1926,15 +2489,24 @@ Shankara’s Commentary:
 Com.—Now the text mentions the results produced by the driver (intelligence) who is unknowing, as above stated; the lord of the chariot, who does not know and who has not the mind under control and who is, therefore, always unclean, does not attain that immortal great goal already described, by reason of having such a driver. It is not alone that he does not attain that, but he reaches Samsara marked by births and deaths.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यस्त्वविज्ञानवान्भवत्यमनस्कः सदाशुचिः ।
 न स तत्पदमाप्नोति संसारं चाधिगच्छति ॥ ७ ॥
 तत्र पूर्वोक्तस्याविज्ञानवतो बुद्धिसारथेरिदं फलमाह — यस्त्वविज्ञानवान्भवति । अमनस्कः अप्रगृहीतमनस्कः सः तत एव अशुचिः सदैव । न सः रथी तत् पूर्वोक्तमक्षरं यत्परं पदम् आप्नोति तेन सारथिना । न केवलं तन्नाप्नोति, संसारं च जन्ममरणलक्षणम् अधिगच्छति ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V08_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यस्तु विज्ञानवान्भवति समनस्कः सदा शुचिः ।
+स तु तत्पदमाप्नोति यस्माद्भूयो न जायते ॥ ८ ॥
+यस्तु द्वितीयो विज्ञानवान् भवति विज्ञानवत्सारथ्युपेतो रथी, विद्वानित्येतत् । युक्तमनाः समनस्कः सः तत एव सदा शुचिः । स तु तत्पदमाप्नोति, यस्मादाप्तात्पदादप्रच्युतः सन् भूयः पुनः न जायते संसारे ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 The other one, yaḥ tu, who, however; is vijñānavān, associated with a discriminating charioteer—i.e. the rider of the chariot who has knowledge; samanaskaḥ, who is possessed of a controlled mind; and who is for that very reason, sadā śuciḥ, ever pure; saḥ tu, he however; tat padam āpnoti, attains that state; yasmāt, from which—becoming non-alienable from which acquired goal; bhūyaḥ, again; he na jāyate, is not born—in the world.
@@ -1948,15 +2520,24 @@ Shankara’s Commentary:
 Com.—But the second, i.e., the lord of the chariot who has a discriminating intellect as his driver, i.e., the knowing man, having his mind under control and being, therefore, always clean, reaches that goal from which never falling, he is not born again in Samsara.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यस्तु विज्ञानवान्भवति समनस्कः सदा शुचिः ।
 स तु तत्पदमाप्नोति यस्माद्भूयो न जायते ॥ ८ ॥
 यस्तु द्वितीयो विज्ञानवान् भवति विज्ञानवत्सारथ्युपेतो रथी, विद्वानित्येतत् । युक्तमनाः समनस्कः सः तत एव सदा शुचिः । स तु तत्पदमाप्नोति, यस्मादाप्तात्पदादप्रच्युतः सन् भूयः पुनः न जायते संसारे ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V09_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विज्ञानसारथिर्यस्तु मनःप्रग्रहवान्नरः ।
+सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम् ॥ ९ ॥
+किं तत्पदमित्याह — विज्ञानसारथिः यस्तु यो विवेकबुद्धिसारथिः पूर्वोक्तः मनःप्रग्रहवान् प्रगृहीतमनाः समाहितचित्तः सन् शुचिर्नरो विद्वान् , सः अध्वनः संसारगतेः पारं परमेव, अधिगन्तव्यमित्येतत् , आप्नोति, मुच्यते सर्वसंसारबन्धनैः । तत् विष्णोः व्यापनशीलस्य ब्रह्मणः परमात्मनो वासुदेवाख्यस्य परमं प्रकृष्टं पदं स्थानम् , सतत्त्वमित्येतत् , यत् असावाप्नोति विद्वान् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 What is that goal? The text says, It is this:
@@ -1972,15 +2553,24 @@ Shankara’s Commentary:
 Com.—What that goal is, is now explained; but the man who has discerning intelligence for the driver, whose mind is under control, and who is clean, i.e., the knowing man reaches the end of the road of Samsara, i.e., realises the Supreme; i.e., is absolved from all the ties of Samsara. The man of knowledge attains 1 the highest place of Vishnu, i.e., the nature of the all-pervading Brahman, the Paramatman known as Vasudeva (the Self-luminous).
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 विज्ञानसारथिर्यस्तु मनःप्रग्रहवान्नरः ।
 सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम् ॥ ९ ॥
 किं तत्पदमित्याह — विज्ञानसारथिः यस्तु यो विवेकबुद्धिसारथिः पूर्वोक्तः मनःप्रग्रहवान् प्रगृहीतमनाः समाहितचित्तः सन् शुचिर्नरो विद्वान् , सः अध्वनः संसारगतेः पारं परमेव, अधिगन्तव्यमित्येतत् , आप्नोति, मुच्यते सर्वसंसारबन्धनैः । तत् विष्णोः व्यापनशीलस्य ब्रह्मणः परमात्मनो वासुदेवाख्यस्य परमं प्रकृष्टं पदं स्थानम् , सतत्त्वमित्येतत् , यत् असावाप्नोति विद्वान् ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V10_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इन्द्रियेभ्यः परा ह्यर्था अर्थेभ्यश्च परं मनः ।
+मनसस्तु परा बुद्धिर्बुद्धेरात्मा महान्परः ॥ १० ॥
+अधुना यत्पदं गन्तव्यं तस्येन्द्रियाणि स्थूलान्यारभ्य सूक्ष्मतारतम्यक्रमेण प्रत्यगात्मतयाधिगमः कर्तव्य इत्येवमर्थमिदमारभ्यते । स्थूलानि तावदिन्द्रियाणि, तानि यैः परैरर्थैरात्मप्रकाशनायारब्धानि तेभ्य इन्द्रियेभ्यः स्वकार्येभ्यः ते परा हि अर्थाः सूक्ष्मा महान्तश्च प्रत्यगात्मभूताश्च । तेभ्योऽपि अर्थेभ्यश्च परं सूक्ष्मतरं महत्प्रत्यगात्मभूतं च मनः । मनःशब्दवाच्यं मनस आरम्भकं भूतसूक्ष्मम् , सङ्कल्पविकल्पाद्यारम्भकत्वात् । मनसोऽपि परा सूक्ष्मतरा महत्तरा प्रत्यगात्मभूता च बुद्धिः, बुद्धिशब्दवाच्यमध्यवसायाद्यारम्भकं भूतसूक्ष्मम् । बुद्धेरात्मा सर्वप्राणिबुद्धीनां प्रत्यगात्मभूतत्वादात्मा महान् सर्वमहत्त्वात् अव्यक्ताद्यत्प्रथमं जातं हैरण्यगर्भं तत्त्वं बोधाबोधात्मकं महानात्मा बुद्धेः पर इत्युच्यते ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Now this portion begins in order to show how the goal (i.e. Brahman), that is to be reached, is to be realised as the indwelling Self through an ascending gradation, from grossness to subtleness, commencing from the gross senses:
@@ -1996,12 +2586,11 @@ Shankara’s Commentary:
 Com.—Now this subsequent portion is introduced for the purpose of showing that the goal to be reached should be understood to be the Pratyak (the internal) atman, the subtlest proceeding from the gross senses in the ascending degree of subtlety. The senses are gross and those rudiments (Vishaya) from which these spring for their own illumination are subtler than the senses, their own effects, greater than these and the atman of these, i.e., bound up with these; subtler than these rudiments and greater than these, being the atman of these, is the mind. Here, by the word mind is denoted the rudiments of the Bhuta (Bhuta Sukshma) from which mind originates. Than the mind which is the origin of volition, deliberation and the rest, the intellect is subtler, greater, and more possessed of the functions of seeing, hearing, etc., does not shine, as the atman of any being concealed by ignorance and delusion. Oh, how deep, unfathomable and marvellous this Maya, that every living being, though really in its nature the Brahman, does not, though instructed, grasp the truth ‘I am the Paramatman’ and feels convinced, without any instruction that he is such a person's son mistaking for the atman the combination of the body, and the senses, etc., which is not the atman and is only perceived by him, like the pot, etc.; indeed, the world wanders repeatedly deluded by the Maya of the Brahman alone; so the smriti also says ‘Being concealed by Yogamaya, I do not shine to all, etc.’ Are not these statements inconsistent? Knowing him, the intelligent do not grieve and ‘he does not shine.’ It is not so. It is said he does not shine, because he cannot be known by the unpurified intellect; but he is seen by the purified intellect. Agryaya, like a point, i.e., concentrated, subtle, i.e., capable of perceiving subtle objects. By whom? By the subtle seers, i.e., by persons, who, by seeing the different degrees of subtlety as pointed out by the rudiments, are subtler than the senses, etc., are characteristically able to see the subtlest, i.e., by learned persons.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 इन्द्रियेभ्यः परा ह्यर्था अर्थेभ्यश्च परं मनः ।
 मनसस्तु परा बुद्धिर्बुद्धेरात्मा महान्परः ॥ १० ॥
 अधुना यत्पदं गन्तव्यं तस्येन्द्रियाणि स्थूलान्यारभ्य सूक्ष्मतारतम्यक्रमेण प्रत्यगात्मतयाधिगमः कर्तव्य इत्येवमर्थमिदमारभ्यते । स्थूलानि तावदिन्द्रियाणि, तानि यैः परैरर्थैरात्मप्रकाशनायारब्धानि तेभ्य इन्द्रियेभ्यः स्वकार्येभ्यः ते परा हि अर्थाः सूक्ष्मा महान्तश्च प्रत्यगात्मभूताश्च । तेभ्योऽपि अर्थेभ्यश्च परं सूक्ष्मतरं महत्प्रत्यगात्मभूतं च मनः । मनःशब्दवाच्यं मनस आरम्भकं भूतसूक्ष्मम् , सङ्कल्पविकल्पाद्यारम्भकत्वात् । मनसोऽपि परा सूक्ष्मतरा महत्तरा प्रत्यगात्मभूता च बुद्धिः, बुद्धिशब्दवाच्यमध्यवसायाद्यारम्भकं भूतसूक्ष्मम् । बुद्धेरात्मा सर्वप्राणिबुद्धीनां प्रत्यगात्मभूतत्वादात्मा महान् सर्वमहत्त्वात् अव्यक्ताद्यत्प्रथमं जातं हैरण्यगर्भं तत्त्वं बोधाबोधात्मकं महानात्मा बुद्धेः पर इत्युच्यते ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - प्रत्य­गा­त्म­भू­ता­श्चेति ।</summary>
@@ -2025,8 +2614,18 @@ Com.—Now this subsequent portion is introduced for the purpose of showing that
 ज्ञानक्रियाशक्त्यात्मकमित्यर्थः । अथवाऽधिकारिपुरुषाभिप्रायेण बोधात्मकत्वमव्यक्तस्याऽऽद्यः परिणाम उपाधिरपञ्चीकृतभूतात्मकस्तेन रूपेणाबोधात्मकत्वं हिरण्यगर्भस्येत्यर्थः ॥ १० ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V11_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+महतः परमव्यक्तमव्यक्तात्पुरुषः परः ।
+पुरुषान्न परं किञ्चित्सा काष्ठा सा परा गतिः ॥ ११ ॥
+महतोऽपि परं सूक्ष्मतरं प्रत्यगात्मभूतं सर्वमहत्तरं च अव्यक्तं सर्वस्य जगतो बीजभूतमव्याकृतनामरूपं सतत्त्वं सर्वकार्यकारणशक्तिसमाहाररूपम् अव्यक्तम् अव्याकृताकाशादिनामवाच्यं परमात्मन्योतप्रोतभावेन समाश्रितं वटकणिकायामिव वटवृक्षशक्तिः । तस्मादव्यक्तात् परः सूक्ष्मतरः सर्वकारणकारणत्वात्प्रत्यगात्मत्वाच्च महांश्च, अत एव पुरुषः सर्वपूरणात् । ततोऽन्यस्य परस्य प्रसङ्गं निवारयन्नाह — पुरुषान्न परं किञ्चिदिति । यस्मान्नास्ति पुरुषाच्चिन्मात्रघनात्परं किञ्चिदपि वस्त्वन्तरम् , तस्मात्सूक्ष्मत्वमहत्त्वप्रत्यगात्मत्वानां सा काष्ठा निष्ठा पर्यवसानम् । अत्र हि इन्द्रियेभ्य आरभ्य सूक्ष्मत्वादि परिसमाप्तम् । अत एव च गन्तॄणां सर्वगतिमतां संसारिणां सा परा प्रकृष्टा गतिः, ‘यद्गत्वा न निवर्तन्ते’(भ. गी. १५ । ६) इति स्मृतेः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Mahataḥ, as compared (even) with Mahat (the Great Soul); param, higher—subtler, inner self, and the most pervasive; is avyaktam, the Unmanifested—that which is the seed of the whole universe, the essence of unmanifested name and form, the state of combination of all powers of causes and effects,footnote{During cosmic dissolution.} called by such names as avyakta (Unmanifested), avyākṛta (Unevolved), ākāśa (Space), etc., resting on the supreme Self through and through like the power of a banyan tree in a tiny banyan seed.footnote{“As the seed, with the potentiality of the tree, is but a single entity, without a second, similarly Brahman, too, as possessed of the power of Māyā is not a dual entity”—A.G.} Avyaktāt, as compared with that avyakta;footnote{That has no individuality when ascertained from the point of view of existence etc. It is the cause of the whole manifested world. Since it is dependent on the supreme Self, the latter is indirectly called the cause. But in reality the Self is not the cause, because It is not subject to mutation. 11} (Puruṣa is) paraḥ, higher—subtler and greater, being the cause of all the causes and the inmost self of all—and therefore too, He is called puruṣaḥ (lit. person), because (derivatively) He fills up everything. Ruling out the possibility of anything being higher than Him, the text says, puruṣāt na param kim cit, there is nothing higher than Puruṣa. Since there is no other substance beyond Puruṣa who is a mass of pure consciousness, the Puruṣa is kāṣṭhā, the acme, the culmination—of subtleness, greatness, and inwardness as Self. Here, indeed, end all subtleness etc., commencing from the senses. Hence this is parā gatiḥ, the supreme goal—of all travellers, all individual souls that transmigrate; because the Smṛti says, “Going where they do not return” (G. VIII. 21; XV. 6).
@@ -2043,12 +2642,11 @@ Beyond the great Ātman is the Unmanifested; beyond the Unmanifested is the Puru
 NOTE: Tranlsation and commentary is missing from the book. The alternate translation for the verse presented above is from Swami Paramananda.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 महतः परमव्यक्तमव्यक्तात्पुरुषः परः ।
 पुरुषान्न परं किञ्चित्सा काष्ठा सा परा गतिः ॥ ११ ॥
 महतोऽपि परं सूक्ष्मतरं प्रत्यगात्मभूतं सर्वमहत्तरं च अव्यक्तं सर्वस्य जगतो बीजभूतमव्याकृतनामरूपं सतत्त्वं सर्वकार्यकारणशक्तिसमाहाररूपम् अव्यक्तम् अव्याकृताकाशादिनामवाच्यं परमात्मन्योतप्रोतभावेन समाश्रितं वटकणिकायामिव वटवृक्षशक्तिः । तस्मादव्यक्तात् परः सूक्ष्मतरः सर्वकारणकारणत्वात्प्रत्यगात्मत्वाच्च महांश्च, अत एव पुरुषः सर्वपूरणात् । ततोऽन्यस्य परस्य प्रसङ्गं निवारयन्नाह — पुरुषान्न परं किञ्चिदिति । यस्मान्नास्ति पुरुषाच्चिन्मात्रघनात्परं किञ्चिदपि वस्त्वन्तरम् , तस्मात्सूक्ष्मत्वमहत्त्वप्रत्यगात्मत्वानां सा काष्ठा निष्ठा पर्यवसानम् । अत्र हि इन्द्रियेभ्य आरभ्य सूक्ष्मत्वादि परिसमाप्तम् । अत एव च गन्तॄणां सर्वगतिमतां संसारिणां सा परा प्रकृष्टा गतिः, ‘यद्गत्वा न निवर्तन्ते’(भ. गी. १५ । ६) इति स्मृतेः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - परमात्मनीति ।</summary>
@@ -2068,8 +2666,18 @@ NOTE: Tranlsation and commentary is missing from the book. The alternate transla
 भाविवटवृक्षशक्तिमद्वटबीजं स्वशक्त्या न सद्द्वितीयं कथ्यते तद्वद् ब्रह्मापि न मायाशक्त्या सद्वितीयम् । सत्त्वादिरूपेण निरूप्यमाणे व्यक्तिरस्य नास्तीत्यव्यक्तम् । ततोऽव्यक्तशब्दादप्यद्वैताविरोधित्वं द्रष्टव्यम् । सर्वस्य प्रपञ्चस्य कारणमव्यक्तम् । तस्य परमात्मपरतन्त्रत्वात्परमात्मन उपचारेण कारणत्वमुच्यते न त्वव्यक्तवद्विकारितयाऽनादित्वादव्यक्तस्य पारतत्र्यं च पृथक्सत्त्वे प्रमाणाभावादात्मसत्तयैव सत्तावत्त्वाच्चेत्यर्थः ॥ ११ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V12_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एष सर्वेषु भूतेषु गूढोऽत्मा न प्रकाशते ।
+दृश्यते त्वग्न्यया बुद्ध्या सूक्ष्मया सूक्ष्मदर्शिभिः ॥ १२ ॥
+ननु गतिश्चेदागत्यापि भवितव्यम् , कथम् ‘यस्माद्भूयो न जायते’(क. उ. १ । ३ । ८) इति ? नैष दोषः । सर्वस्य प्रत्यगात्मत्वादवगतिरेव गतिरित्युपचर्यते । प्रत्यगात्मत्वं च दर्शितम् इन्द्रियमनोबुद्धिपरत्वेन । यो हि गन्ता सोऽयमप्रत्यग्रूपं पूरुषं गच्छति अनात्मभूतं न विन्दति स्वरूपेण । तथा च श्रुतिः ‘अनध्वगा अध्वसु पारयिष्णवः’(?) इत्याद्या । तथा च दर्शयति प्रत्यगात्मत्वं सर्वस्य — एष पुरुषः सर्वेषु ब्रह्मादिस्तम्बपर्यन्तेषु भूतेषु गूढः संवृतः दर्शनश्रवणादिकर्मा अविद्यामायाच्छन्नः अत एव आत्मा न प्रकाशते आत्मत्वेन कस्यचित् । अहो अतिगम्भीरा दुरवगाह्या विचित्रा चेयं माया, यदयं सर्वो जन्तुः परमार्थतः परमार्थसतत्त्वोऽप्येवं बोध्यमानोऽहं परमात्मेति न गृह्णाति, अनात्मानं देहेन्द्रियादिसङ्घातमात्मनो दृश्यमानमपि घटादिवदात्मत्वेनाहममुष्य पुत्र इत्यनुच्यमानोऽपि गृह्णाति । नूनं परस्यैव मायया मोमुह्यमानः सर्वो लोकोऽयं बम्भ्रमीति । तथा च स्मरणम् — ‘नाहं प्रकाशः सर्वस्य योगमायासमावृतः’(भ. गी. ७ । २५) इत्यादि । ननु विरुद्धमिदमुच्यते — मत्वा धीरो न शोचति, न प्रकाशत इति च । नैतदेवम् । असंस्कृतबुद्धेरविज्ञेयत्वान्न प्रकाशत इत्युक्तम् । दृश्यते तु संस्कृतया अग्न्यया, अग्रमिवाग्न्या तया, एकाग्रतयोपेतयेत्येतत् ; सूक्ष्मया सूक्ष्मवस्तुनिरूपणपरया । कैः ? सूक्ष्मदर्शिभिः ‘इन्द्रियेभ्यः परा ह्यर्थाः’इत्यादिप्रकारेण सूक्ष्मतापारम्पर्यदर्शनेन परं सूक्ष्मं द्रष्टुं शीलं येषां ते सूक्ष्मदर्शिनः, तैः सूक्ष्मदर्शिभिः, पण्डितैरित्येतत् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Eṣaḥ, this one—this Puruṣa; sarveṣu bhūteṣu, in all creatures—from Brahmā to a clump of grass; gūḍhaḥ, is hidden;—though He has such activities as hearing, seeing, etc., yet He is covered by avidyā, i.e. Māyā.footnote{The very word avidyā (ignorance) suggests that it is removable by vidyā (knowledge); and Māyā (cosmic illusion) suggests that it is unreal.} Thus, since He is the ātmā, the Self (of all); na prakāśate, (He) does not appear as the Self of anyone.footnote{The Self, as such, cannot be the content of any conventional idea.} Alas, how unfathomable, inscrutable, and variegated is this Māyā, that every creature, though in reality identical with the supreme Entity, and is instructed as such, does not grasp the fact, "I am the supreme Self", while even without being told, he accepts as his Self the non-selves, viz the aggregate of body and senses, under the idea, "I am the son of such a one", though these (latter) are objects of perception (and are hence not his selves) like pots etc.! Verily, it is through the Māyā of the supreme Being, that every man moves, again and again (through birth and death). There is this Smṛti on this point: "I am not revealed to all, being veiled by my Yoga-Māyā" (i.e. the illusion born of the congress of the guṇas) etc. (G. VII. 25).
@@ -2086,12 +2694,11 @@ This Ātman (Self), hidden in all beings, does not shine forth; but It is seen b
 NOTE: Tranlsation and commentary is missing from the book.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 एष सर्वेषु भूतेषु गूढोऽत्मा न प्रकाशते ।
 दृश्यते त्वग्न्यया बुद्ध्या सूक्ष्मया सूक्ष्मदर्शिभिः ॥ १२ ॥
 ननु गतिश्चेदागत्यापि भवितव्यम् , कथम् ‘यस्माद्भूयो न जायते’(क. उ. १ । ३ । ८) इति ? नैष दोषः । सर्वस्य प्रत्यगात्मत्वादवगतिरेव गतिरित्युपचर्यते । प्रत्यगात्मत्वं च दर्शितम् इन्द्रियमनोबुद्धिपरत्वेन । यो हि गन्ता सोऽयमप्रत्यग्रूपं पूरुषं गच्छति अनात्मभूतं न विन्दति स्वरूपेण । तथा च श्रुतिः ‘अनध्वगा अध्वसु पारयिष्णवः’(?) इत्याद्या । तथा च दर्शयति प्रत्यगात्मत्वं सर्वस्य — एष पुरुषः सर्वेषु ब्रह्मादिस्तम्बपर्यन्तेषु भूतेषु गूढः संवृतः दर्शनश्रवणादिकर्मा अविद्यामायाच्छन्नः अत एव आत्मा न प्रकाशते आत्मत्वेन कस्यचित् । अहो अतिगम्भीरा दुरवगाह्या विचित्रा चेयं माया, यदयं सर्वो जन्तुः परमार्थतः परमार्थसतत्त्वोऽप्येवं बोध्यमानोऽहं परमात्मेति न गृह्णाति, अनात्मानं देहेन्द्रियादिसङ्घातमात्मनो दृश्यमानमपि घटादिवदात्मत्वेनाहममुष्य पुत्र इत्यनुच्यमानोऽपि गृह्णाति । नूनं परस्यैव मायया मोमुह्यमानः सर्वो लोकोऽयं बम्भ्रमीति । तथा च स्मरणम् — ‘नाहं प्रकाशः सर्वस्य योगमायासमावृतः’(भ. गी. ७ । २५) इत्यादि । ननु विरुद्धमिदमुच्यते — मत्वा धीरो न शोचति, न प्रकाशत इति च । नैतदेवम् । असंस्कृतबुद्धेरविज्ञेयत्वान्न प्रकाशत इत्युक्तम् । दृश्यते तु संस्कृतया अग्न्यया, अग्रमिवाग्न्या तया, एकाग्रतयोपेतयेत्येतत् ; सूक्ष्मया सूक्ष्मवस्तुनिरूपणपरया । कैः ? सूक्ष्मदर्शिभिः ‘इन्द्रियेभ्यः परा ह्यर्थाः’इत्यादिप्रकारेण सूक्ष्मतापारम्पर्यदर्शनेन परं सूक्ष्मं द्रष्टुं शीलं येषां ते सूक्ष्मदर्शिनः, तैः सूक्ष्मदर्शिभिः, पण्डितैरित्येतत् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - पारयिष्णव इति ।</summary>
@@ -2119,8 +2726,18 @@ NOTE: Tranlsation and commentary is missing from the book.
 निदिध्यासनप्रचयेनैकाग्र्यमापन्नमन्तःकरणं यदा सहकारि सम्पाद्यते तदा तत्सहकृतान्महावाक्यादहं ब्रह्मास्मीति या बुद्धिवृत्तिरुत्पद्यते तस्यामभिव्यक्तो ब्रह्मभाव इति स्वतोऽपरोक्षतया व्यवह्रियत इति दृश्यत्वमुपचर्यते । यो हि यत्प्रयुक्तव्यवहारः स तद्दृश्य इति प्रसिद्धम् ॥ १२ - १३ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V13_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यच्छेद्वाङ्मनसी प्राज्ञस्तद्यच्छेज्ज्ञान आत्मनि ।
+ज्ञानमात्मनि महति नियच्छेत्तद्यच्छेच्छान्त आत्मनि ॥ १३ ॥
+तत्प्रतिपत्त्युपायमाह — यच्छेत् नियच्छेदुपसंहरेत् प्राज्ञः विवेकी । किम् ? वाक् वाचम् ; वागत्रोपलक्षणार्था सर्वेषामिन्द्रियाणाम् । क्व ? मनसी मनसि । छान्दसं दैर्घ्यम् । तच्च मनः यच्छेत् ज्ञाने प्रकाशस्वरूपे बुद्धावात्मनि । बुद्धिर्हि मनआदिकरणान्याप्नोतीत्यात्मा प्रत्यक् च तेषाम् । ज्ञानं बुद्धिम् आत्मनि महति प्रथमजे नियच्छेत् । प्रथमजवत्स्वच्छस्वभावकमात्मनो विज्ञानमापादयेदित्यर्थः । तं च महान्तमात्मानं यच्छेत् शान्ते सर्वविशेषप्रत्यस्तमितरूपे अविक्रिये सर्वान्तरे सर्वबुद्धिप्रत्ययसाक्षिणि मुख्ये आत्मनि ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 The means for His attainment is being stated:
@@ -2138,15 +2755,24 @@ Shankara’s Commentary:
 Com.—The text states the means of attaining that Yatchet, draw into. Prajnah, one having discernment. What? Vaky, i.e., speech. The word ‘vak,’ i.e, speech, is illustratively used to denote all the senses. Where? In the mind. The lengthening of the vowel in manasi is a Vedic license; and that mind, let him sink into gnana, i.e., intellect bright by nature; ‘intellect’ is called atman here; for, it pervades the mind and the other senses; therefore, it is their ‘Pratyagatman,’ i.e., internal principle; let him sink the intellect into the atman; ‘great,’ i.e., first born Hiranyagarbha. The meaning is, let him make his intelligence as clear in its nature as the first born; let him sink that great atman also into the peaceful atman, i.e., into the primary atman whose nature does not admit of any conditions, which is unmodified, which is within all and which is the witness of all the modifications of the intellect.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यच्छेद्वाङ्मनसी प्राज्ञस्तद्यच्छेज्ज्ञान आत्मनि ।
 ज्ञानमात्मनि महति नियच्छेत्तद्यच्छेच्छान्त आत्मनि ॥ १३ ॥
 तत्प्रतिपत्त्युपायमाह — यच्छेत् नियच्छेदुपसंहरेत् प्राज्ञः विवेकी । किम् ? वाक् वाचम् ; वागत्रोपलक्षणार्था सर्वेषामिन्द्रियाणाम् । क्व ? मनसी मनसि । छान्दसं दैर्घ्यम् । तच्च मनः यच्छेत् ज्ञाने प्रकाशस्वरूपे बुद्धावात्मनि । बुद्धिर्हि मनआदिकरणान्याप्नोतीत्यात्मा प्रत्यक् च तेषाम् । ज्ञानं बुद्धिम् आत्मनि महति प्रथमजे नियच्छेत् । प्रथमजवत्स्वच्छस्वभावकमात्मनो विज्ञानमापादयेदित्यर्थः । तं च महान्तमात्मानं यच्छेत् शान्ते सर्वविशेषप्रत्यस्तमितरूपे अविक्रिये सर्वान्तरे सर्वबुद्धिप्रत्ययसाक्षिणि मुख्ये आत्मनि ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V14_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत ।
+क्षुरस्य धारा निशिता दुरत्यया दुर्गं पथस्तत्कवयो वदन्ति ॥ १४ ॥
+एवं पुरुषे आत्मनि सर्वं प्रविलाप्य नामरूपकर्मत्रयं यन्मिथ्याज्ञानविजृम्भितं क्रियाकारकफललक्षणं स्वात्मयाथात्म्यज्ञानेन मरीच्युदकरज्जुसर्पगगनमलानीव मरीचिरज्जुगगनस्वरूपदर्शनेनैव स्वस्थः प्रशान्तः कृतकृत्यो भवति यतः, अतस्तद्दर्शनार्थमनाद्यविद्याप्रसुप्ताः उत्तिष्ठत हे जन्तवः, आत्मज्ञानाभिमुखा भवत ; जाग्रत अज्ञाननिद्राया घोररूपायाः सर्वानर्थबीजभूतायाः क्षयं कुरुत । कथम् ? प्राप्य उपगम्य वरान् प्रकृष्टानाचार्यांस्तत्त्वविदः, तदुपदिष्टं सर्वान्तरमात्मानमहमस्मीति निबोधत अवगच्छत ; न ह्युपेक्षितव्यमिति श्रुतिरनुकम्पया आह मातृवत् , अतिसूक्ष्मबुद्धिविषयत्वाज्ज्ञेयस्य । किमिव सूक्ष्मबुद्धिरिति, उच्यते — क्षुरस्य धारा अग्रं निशिता तीक्ष्णीकृता दुरत्यया दुःखेनात्ययो यस्याः सा दुरत्यया । यथा सा पद्भ्यां दुर्गमनीया तथा दुर्गं दुःसम्पाद्यमित्येतत् ; पथः पन्थानं तत्वज्ञानलक्षणं मार्गं कवयः मेधाविनो वदन्ति । ज्ञेयस्यातिसूक्ष्मत्वात्तद्विषयस्य ज्ञानमार्गस्य दुःसम्पाद्यत्वं वदन्तीत्यभिप्रायः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 You creatures, who are sleeping in ignorance that has no beginning, uttiṣṭhata, arise, turn towards the knowledge of the Self; jāgrata, awake—put an end to the sleep of ignorance which is terrible by nature and is the seed of all evil. How (to put an end to it)? Prāpya, approaching; varān, the adorable ones, the excellent teachers—who know that (Self); nibodhata, learn—understand the all-pervading Self, taught by them, as "I am that". The Upaniṣad says out of compassion, like a mother, that this should not be neglected, for the thing to be known is comprehensible by a very fine intellect. With what can that fine intellect be compared? This is being said: Dhārā, the edge; kṣurasya, of a razor; niśitā, being sharpened; becomes, duratyayā, such as can be passed over with great difficulty, impassable. As that razor is difficult to walk on with the feet, similarly, kavayaḥ, the intelligent people; vadanti, describe; pathaḥ (should rather be panthānam), the path; (as) durgam, impassable, i.e. hard to attain. The idea is that since the object to be known is very subtle, they speak of the path of knowledge leading to it as impassable.
@@ -2162,12 +2788,11 @@ Shankara’s Commentary:
 Com.—Having thus merged into the purusha, the atman, all the three, i.e., name, form and karma which are produced by false knowledge and are of the nature of action, agents and fruits, by a knowledge of the true nature of his atman, as the water in the mirage, the serpent in the rope and the colour of the sky, disappear by seeing the true nature of the mirage, rope and the sky, one becomes free from anxiety and calm, his purpose accomplished. Therefore to know that, arise, Oh, living beings sleeping in beginningless ignorance, i.e., turn towards the acquisition of the knowledge of the atman; and awake, i.e., put an end to the sleep of ignorance, horrible in form and the seed of all misery. How? Having approached excellent preceptors who know that, realise the atman taught by them, the innermost and in all, thus ‘I am he.’ This is not to be neglected. Thus, the sruti, like a mother, says from compassion; because the object to be known can be realised only by very subtle intelligence. Why is it stated ‘by subtle in-tellect’'? The edge of a razor is pointed, i.e., made sharp and impassable, i.e., passable with difficulty; as that cannot be walked over by the feet, similarly hard to attain, the intelligent say, is the road of the knowledge of truth. The meaning is that because the object to be known is very subtle, they say the road of knowledge leading to that is not easily attainable.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत ।
 क्षुरस्य धारा निशिता दुरत्यया दुर्गं पथस्तत्कवयो वदन्ति ॥ १४ ॥
 एवं पुरुषे आत्मनि सर्वं प्रविलाप्य नामरूपकर्मत्रयं यन्मिथ्याज्ञानविजृम्भितं क्रियाकारकफललक्षणं स्वात्मयाथात्म्यज्ञानेन मरीच्युदकरज्जुसर्पगगनमलानीव मरीचिरज्जुगगनस्वरूपदर्शनेनैव स्वस्थः प्रशान्तः कृतकृत्यो भवति यतः, अतस्तद्दर्शनार्थमनाद्यविद्याप्रसुप्ताः उत्तिष्ठत हे जन्तवः, आत्मज्ञानाभिमुखा भवत ; जाग्रत अज्ञाननिद्राया घोररूपायाः सर्वानर्थबीजभूतायाः क्षयं कुरुत । कथम् ? प्राप्य उपगम्य वरान् प्रकृष्टानाचार्यांस्तत्त्वविदः, तदुपदिष्टं सर्वान्तरमात्मानमहमस्मीति निबोधत अवगच्छत ; न ह्युपेक्षितव्यमिति श्रुतिरनुकम्पया आह मातृवत् , अतिसूक्ष्मबुद्धिविषयत्वाज्ज्ञेयस्य । किमिव सूक्ष्मबुद्धिरिति, उच्यते — क्षुरस्य धारा अग्रं निशिता तीक्ष्णीकृता दुरत्यया दुःखेनात्ययो यस्याः सा दुरत्यया । यथा सा पद्भ्यां दुर्गमनीया तथा दुर्गं दुःसम्पाद्यमित्येतत् ; पथः पन्थानं तत्वज्ञानलक्षणं मार्गं कवयः मेधाविनो वदन्ति । ज्ञेयस्यातिसूक्ष्मत्वात्तद्विषयस्य ज्ञानमार्गस्य दुःसम्पाद्यत्वं वदन्तीत्यभिप्रायः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - एवं पुरुष इत्यादिना ॥ १४ ॥</summary>
@@ -2177,8 +2802,18 @@ Com.—Having thus merged into the purusha, the atman, all the three, i.e., name
 एवं पुरुष इत्यादिना ॥ १४ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V15_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अशब्दमस्पर्शमरूपमव्ययं तथारसं नित्यमगन्धवच्च यत् ।
+अनाद्यनन्तं महतः परं ध्रुवं निचाय्य तं मृत्युमुखात्प्रमुच्यते ॥ १५ ॥
+तत्कथमतिसूक्ष्मत्वं ज्ञेयस्येति, उच्यते । स्थूला तावदियं मेदिनी शब्दस्पर्शरूपरसगन्धोपचिता सर्वेन्द्रियविषयभूता तथा शरीरम् । तत्रैकैकगुणापकर्षेण गन्धादीनां सूक्ष्मत्वमहत्त्वविशुद्धत्वनित्यत्वादितारतम्यं दृष्टमबादिषु यावदाकाशमिति । ते गन्धादयः सर्व एव स्थूलत्वाद्विकाराः शब्दान्ताः यत्र न सन्ति, किमु तस्य सूक्ष्मत्वादिनिरतिशयत्वं वक्तव्यमित्येतद्दर्शयति श्रुतिः — अशब्दमस्पर्शमरूपमरसमगन्धवच्च यत् , एतद्व्याख्यातं ब्रह्म । अव्ययम् , यद्धि शब्दादिमत् , तद्व्येति ; इदं त्वशब्दादिमत्त्वादव्ययं न व्येति न क्षीयते ; अत एव च नित्यम् ; यद्धि व्येति, तदनित्यम् ; इदं तु न व्येति ; अतो नित्यम् । इतश्च नित्यम् — अनादि अविद्यमानः आदिः कारणमस्य तदिदमनादि । यच्चादिमत् , तत्कार्यत्वादनित्यं कारणे प्रलीयते यथा पृथिव्यादि ; इदं तु सर्वकारणत्वादकार्यम् , अकार्यत्वान्नित्यम् ; न तस्य कारणमस्ति यस्मिन्प्रलीयेत । तथा अनन्तम् अविद्यमानोऽन्तः कार्यमस्य तदनन्तम् । यथा कदल्यादेः फलादिकार्योत्पादनेनाप्यनित्यत्वं दृष्टम् , न च तथाप्यन्तवत्त्वं ब्रह्मणः ; अतोऽपि नित्यम् । महतः महत्तत्त्वाद्बुद्ध्याख्यात् परं विलक्षणं नित्यविज्ञप्तिस्वरूपत्वात् ; सर्वसाक्षि हि सर्वभूतात्मत्वाद्ब्रह्म । उक्तं हि — ‘एष सर्वेषु भूतेषु’(क. उ. १ । ३ । १२) इत्यादि । ध्रुवं च कूटस्थं नित्यं न पृथिव्यादिवदापेक्षिकं नित्यत्वम् । तत् एवंभूतं ब्रह्म आत्मानं निचाय्य अवगम्य तम् आत्मानं मृत्युमुखात् मृत्युगोचरादविद्याकामकर्मलक्षणात् प्रमुच्यते वियुज्यते ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Yat, that which—is described as; aśabdam, soundless, asparśam, touchless; arūpam, colourless; avyayam, undiminishing; tathā and also; arasam, tasteless; nityam, eternal—that is the undecaying Brahman. That which is possessed of sound etc. diminishes. But this one, being soundless etc., is avyayam—It does not diminish, does not decay; and because of this, It is eternal. Whatever decays is non-eternal; but this one does not decay, therefore it is permanent. For this further reason, too, It is eternal: that which has no ādi (beginning), cause, is anādi, beginningless. That which has a cause is impermanent, because it is an effect and it merges into its cause, as for instance earth etc. But this one being the cause of all, is not the effect, and hence It is eternal; It has no cause into which It can merge. Similarly, anantam, infinite—that which has no end. As the plantain etc. are seen to be impermanent after yielding their products in the form of fruits etc., not even that way has Brahman any finitude; hence too, It is eternal. Mahataḥ, from the principle Mahat, called buddhi, intelligence; It is param, distinct, by nature—for It is the witness of all, being eternal Consciousness; and It is Brahman, being the Self of all beings. For it has been already said, "He is hidden in all beings" (Ka. I.iii.12). And dhruvam, is that which is changelessly constant, whose eternality is not relative unlike that of the earth etc. Nicāyya, realising; tat that Self—the Self that is the Brahman of this kind; pramucyate, one gets freed from—detached from; mṛtyumukhāt, from the jaws, grasp of Death—which consists of ignorance, desire, and action.
@@ -2194,12 +2829,11 @@ Com.—How the object to be known is very subtle is explained. This earth produc
 But this having no sound, etc., does not decay or suffer diminution; therefore also, it is eternal; for what decays is ephemeral; but this does not decay. Therefore, it is eternal; and being eternal, it is beginningless; i.e., has no cause; what has a beginning, that being an effect, is not eternal and is absorbed into its cause as earth, etc. But this being the cause of all is not an effect and not being an effect, it is eternal. It has no cause into which it could be absorbed; similarly endless, i.e., that which has no end or anything to be done by it. As the ephemeral nature of plantains, etc., is seen, by the fact of their yielding fruit and other results; not even thus, is it seen that Brahman, has an end; therefore also eternal. Beyond the mahat, distinct in nature from the principle known as mahat called intelligence, for it is the witness of all, eternal knowledge being its nature, and Brahman being the atman of all things. For, it has been already said ‘This atman concealed in all living beings, etc.’ Constant, i.e., changeless and eternal. Its eternal nature is not relative like that of the earth, etc. Having realised Brahman thus described as the atman, one releases the atman from the mouth of Death, i.e., from what is incidental to Death, i.e., from ignorance, desire and karma.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अशब्दमस्पर्शमरूपमव्ययं तथारसं नित्यमगन्धवच्च यत् ।
 अनाद्यनन्तं महतः परं ध्रुवं निचाय्य तं मृत्युमुखात्प्रमुच्यते ॥ १५ ॥
 तत्कथमतिसूक्ष्मत्वं ज्ञेयस्येति, उच्यते । स्थूला तावदियं मेदिनी शब्दस्पर्शरूपरसगन्धोपचिता सर्वेन्द्रियविषयभूता तथा शरीरम् । तत्रैकैकगुणापकर्षेण गन्धादीनां सूक्ष्मत्वमहत्त्वविशुद्धत्वनित्यत्वादितारतम्यं दृष्टमबादिषु यावदाकाशमिति । ते गन्धादयः सर्व एव स्थूलत्वाद्विकाराः शब्दान्ताः यत्र न सन्ति, किमु तस्य सूक्ष्मत्वादिनिरतिशयत्वं वक्तव्यमित्येतद्दर्शयति श्रुतिः — अशब्दमस्पर्शमरूपमरसमगन्धवच्च यत् , एतद्व्याख्यातं ब्रह्म । अव्ययम् , यद्धि शब्दादिमत् , तद्व्येति ; इदं त्वशब्दादिमत्त्वादव्ययं न व्येति न क्षीयते ; अत एव च नित्यम् ; यद्धि व्येति, तदनित्यम् ; इदं तु न व्येति ; अतो नित्यम् । इतश्च नित्यम् — अनादि अविद्यमानः आदिः कारणमस्य तदिदमनादि । यच्चादिमत् , तत्कार्यत्वादनित्यं कारणे प्रलीयते यथा पृथिव्यादि ; इदं तु सर्वकारणत्वादकार्यम् , अकार्यत्वान्नित्यम् ; न तस्य कारणमस्ति यस्मिन्प्रलीयेत । तथा अनन्तम् अविद्यमानोऽन्तः कार्यमस्य तदनन्तम् । यथा कदल्यादेः फलादिकार्योत्पादनेनाप्यनित्यत्वं दृष्टम् , न च तथाप्यन्तवत्त्वं ब्रह्मणः ; अतोऽपि नित्यम् । महतः महत्तत्त्वाद्बुद्ध्याख्यात् परं विलक्षणं नित्यविज्ञप्तिस्वरूपत्वात् ; सर्वसाक्षि हि सर्वभूतात्मत्वाद्ब्रह्म । उक्तं हि — ‘एष सर्वेषु भूतेषु’(क. उ. १ । ३ । १२) इत्यादि । ध्रुवं च कूटस्थं नित्यं न पृथिव्यादिवदापेक्षिकं नित्यत्वम् । तत् एवंभूतं ब्रह्म आत्मानं निचाय्य अवगम्य तम् आत्मानं मृत्युमुखात् मृत्युगोचरादविद्याकामकर्मलक्षणात् प्रमुच्यते वियुज्यते ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - स्थूला तावदित्यादिना ॥ १५ - १६ - १७ ॥</summary>
@@ -2213,8 +2847,18 @@ But this having no sound, etc., does not decay or suffer diminution; therefore a
 श्रीमत्परमहंसपरिव्राजकाचार्य श्रीमच्छुद्धानन्दपूज्यपादशिष्यानन्दज्ञानविरचिते काठकोपनिषद्भाष्यव्याख्याने प्रथमोऽध्यायः समाप्तः ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V16_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाचिकेतमुपाख्यानं मृत्युप्रोक्तं सनातनम् ।
+उक्त्वा श्रुत्वा च मेधावी ब्रह्मलोके महीयते ॥ १६ ॥
+प्रस्तुतविज्ञानस्तुत्यर्थमाह श्रुतिः — नाचिकेतं नचिकेतसा प्राप्तं नाचिकेतं मृत्युना प्रोक्तं मृत्युप्रोक्तम् इदमाख्यानमुपाख्यानं वल्लीत्रयलक्षणं सनातनं चिरन्तनं वैदिकत्वात् उक्त्वा ब्राह्मणेभ्यः श्रुत्वा च आचार्येभ्यः मेधावी ब्रह्मैव लोको ब्रह्मलोकः तस्मिन् ब्रह्मलोके महीयते आत्मभूत उपास्यो भवतीत्यभिप्रायः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 For the sake of eulogising the knowledge under discussion the Upaniṣad says:
@@ -2230,15 +2874,26 @@ Shankara’s Commentary:
 Com.—The sruti, for extolling the knowledge treated of, says: Nachiketam ] obtained by Nachiketas. Mrityuproktam ] told by Death. The story] contained in the three vallis. Old] of ancient date, being narrated in the Vedas. Repeating] to Brahmins. Hearing] from preceptors; world of Brahman ] world which is Brahman; attains glory] having become the atman, is fit to be worshipped.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 नाचिकेतमुपाख्यानं मृत्युप्रोक्तं सनातनम् ।
 उक्त्वा श्रुत्वा च मेधावी ब्रह्मलोके महीयते ॥ १६ ॥
 प्रस्तुतविज्ञानस्तुत्यर्थमाह श्रुतिः — नाचिकेतं नचिकेतसा प्राप्तं नाचिकेतं मृत्युना प्रोक्तं मृत्युप्रोक्तम् इदमाख्यानमुपाख्यानं वल्लीत्रयलक्षणं सनातनं चिरन्तनं वैदिकत्वात् उक्त्वा ब्राह्मणेभ्यः श्रुत्वा च आचार्येभ्यः मेधावी ब्रह्मैव लोको ब्रह्मलोकः तस्मिन् ब्रह्मलोके महीयते आत्मभूत उपास्यो भवतीत्यभिप्रायः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V17_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+य इमं परमं गुह्यं श्रावयेद्ब्रह्मसंसदि । प्रयतः श्राद्धकाले वा तदानन्त्याय कल्पते ॥
+तदानन्त्याय कल्पत इति ॥ १७ ॥
+यः कश्चिदिमं ग्रन्थं परमं प्रकृष्टं गुह्यं गोप्यं श्रावयेत् ग्रन्थतोऽर्थतश्च ब्राह्मणानां संसदि ब्रह्मसंसदि प्रयतः शुचिर्भूत्वा श्राद्धकाले वा श्रावयेत् भुञ्जानाम् , तत् श्राद्धम् अस्य आनन्त्याय अनन्तफलाय कल्पते समर्थ्यते । द्विर्वचनमध्यायपरिसमाप्त्यर्थम् ॥
+इति तृतीयवल्लीभाष्यम् ॥
+इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य श्रीमच्छङ्करभगवतः कृतौ काठकोपनिषद्भाष्ये प्रथमोऽध्यायः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Should yaḥ, anyone; prayataḥ, after becoming purified; idam śrāvayet, cause this text to be recited—verbatim, as also with explanation; (that is) paramam guhyam, the greatest secret; brahmasaṃsadi, in an assemblage of Brāhmaṇas; śrāddhakāle vā, or at the time of the ceremonies for the dead, to the Brāhmaṇs seated fort he feast; (then) tat, that--funeral ceremony, of that man; kalpate, becomes conducive; ānantyāya, to eternal result. The repetition is for concluding the Part.
@@ -2254,23 +2909,29 @@ Com.—Whoever causes this text, this highest secret to be recited verbatim and 
 Here ends the first section and the third part.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 य इमं परमं गुह्यं श्रावयेद्ब्रह्मसंसदि । प्रयतः श्राद्धकाले वा तदानन्त्याय कल्पते ॥
 तदानन्त्याय कल्पत इति ॥ १७ ॥
 यः कश्चिदिमं ग्रन्थं परमं प्रकृष्टं गुह्यं गोप्यं श्रावयेत् ग्रन्थतोऽर्थतश्च ब्राह्मणानां संसदि ब्रह्मसंसदि प्रयतः शुचिर्भूत्वा श्राद्धकाले वा श्रावयेत् भुञ्जानाम् , तत् श्राद्धम् अस्य आनन्त्याय अनन्तफलाय कल्पते समर्थ्यते । द्विर्वचनमध्यायपरिसमाप्त्यर्थम् ॥
 इति तृतीयवल्लीभाष्यम् ॥
 इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य श्रीमच्छङ्करभगवतः कृतौ काठकोपनिषद्भाष्ये प्रथमोऽध्यायः ॥
-
+</details>
 </details>
 
 ## द्वितीयोऽध्यायः चतुर्थी वल्ली
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_I01)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ‘एष सर्वेषु भूतेषु गूढोऽत्मा न प्रकाशते। दृश्यते त्वग्र्यया बुद्ध्या’(क. उ. १ । ३ । १२) इत्युक्तम् । कः पुनः प्रतिबन्धोऽग्र्याया बुद्धेः, येन तदभावादात्मा न दृश्यत इति तददर्शनकारणप्रदर्शनार्था वल्ली आरभ्यते ; विज्ञाते हि श्रेयःप्रतिबन्धकारणे तदपनयनाय यत्न आरब्धुं शक्यते, नान्यथेति —
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+‘एष सर्वेषु भूतेषु गूढोऽत्मा न प्रकाशते। दृश्यते त्वग्र्यया बुद्ध्या’(क. उ. १ । ३ । १२) इत्युक्तम् । कः पुनः प्रतिबन्धोऽग्र्याया बुद्धेः, येन तदभावादात्मा न दृश्यत इति तददर्शनकारणप्रदर्शनार्था वल्ली आरभ्यते ; विज्ञाते हि श्रेयःप्रतिबन्धकारणे तदपनयनाय यत्न आरब्धुं शक्यते, नान्यथेति —
 </details>
 
 <details><summary>आनन्दगिरिः - एष सर्वे­ष्वि­त्या­दिना ।</summary>
@@ -2282,8 +2943,18 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 यदीन्द्रियाण्यन्तर्मुखानि स्युस्तदा तान्यात्मनिष्ठतयाऽमृतत्वमीयुरत इन्द्रियाणि बहिर्मुखानि सृष्टानीति यत्तत्तेषां हननमेव कृतमिर्त्थः । ‘आप्लृ’ व्याप्ताविति धात्वर्थानुसारेण व्यापक आत्मशब्दार्थः । यद्यस्मादादत्ते संहरति स्वात्मन्येव सर्वमिति जगदुपादानं लभ्यते विषयानत्तीत्यात्मेति व्युत्पत्त्या स्वचैतन्याभासेनोपलब्धृत्वमात्मशब्दार्थः । येन कारणेनास्याऽऽत्मनः सन्ततो निरन्तरा भावः कल्पितस्याधिष्ठानसत्तामन्तरेण सत्ताभावाद्यथा रज्ज्वामध्यस्ते सर्पे रज्ज्वाः सातत्यं तथा कल्पितं सर्वं येन स्वस्वरूपवत्स आत्मेत्यर्थः ॥ १ - २ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V01_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पराञ्चि खानि व्यतृणत्स्वयम्भूस्तस्मात्पराङ् पश्यति नान्तरात्मन् ।
+कश्चिद्धीरः प्रत्यगात्मानमैक्षदावृत्तचक्षुरमृतत्वमिच्छन् ॥ १ ॥
+पराञ्चि परागञ्चन्ति गच्छन्तीति, खानि तदुपलक्षितानि श्रोत्रादीनीन्द्रियाणि खानीत्युच्यन्ते । तानि पराञ्च्येव शब्दादिविषयप्रकाशनाय प्रवर्तन्ते । यस्मादेवंस्वभावकानि तानि व्यतृणत् हिंसितवान् हननं कृतवानित्यर्थः । कोऽसौ ? स्वयम्भूः परमेश्वरः स्वयमेव स्वतन्त्रो भवति सर्वदा न परतन्त्र इति । तस्मात् पराङ् पराग्रूपाननात्मभूताञ्शब्दादीन् पश्यति उपलभते उपलब्धा नान्तरात्मन् नान्तरात्मानमित्यर्थः । एवंस्वभावेऽपि सति लोकस्य कश्चित् नद्याः प्रतिस्रोतःप्रवर्तनमिव धीरः धीमान्विवेकी प्रत्यगात्मानं प्रत्यक् चासावात्मा चेति प्रत्यगात्मा । प्रतीच्येवात्मशब्दो रूढो लोके, नान्यत्र । व्युत्पत्तिपक्षेऽपि तत्रैवात्मशब्दो वर्तते ; ‘यच्चाप्नोति यदादत्ते यच्चात्ति विषयानिह । यच्चास्य सन्ततो भावस्तस्मादात्मेति कीर्त्यते’ ; इत्यात्मशब्दव्युत्पत्तिस्मरणात् । तं प्रत्यगात्मानं स्वस्वभावम् ऐक्षत् अपश्यत् पश्यतीत्यर्थः, छन्दसि कालानियमात् । कथं पश्यतीति, उच्यते — आवृत्तचक्षुः आवृत्तं व्यावृत्तं चक्षुः श्रोत्रादिकमिन्द्रियजातमशेषविषयात् यस्य स आवृत्तचक्षुः । स एवं संस्कृतः प्रत्यगात्मानं पश्यति । न हि बाह्यविषयालोचनपरत्वं प्रत्यगात्मेक्षणं चैकस्य सम्भवति । किमिच्छन्पुनरित्थं महता प्रयासेन स्वभावप्रवृत्तिनिरोधं कृत्वा धीरः प्रत्यगात्मानं पश्यतीति, उच्यते । अमृतत्वम् अमरणधर्मत्वं नित्यस्वभावताम् इच्छन् आत्मन इत्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 It has been stated, "He is hidden in all beings, and hence He does not appear as the Self (of all). But He is seen through a pointed and fine intellect" (Ka. I. iii. 12). What again is the obstacle to this pointed intellect because of which there is an absence of that intellect and the Self is not seen? This canto is begun to show the cause of that non-perception.footnote{This is according to the reading tadadarśana. The other reading is taddarśana, which gives the opposite meaning.} For only when the cause that bars the good is known, can effort be made to remove it and not otherwise:
@@ -2299,15 +2970,24 @@ Shankara’s Commentary:
 Com.—It was stated that this atman concealed in all living beings does not shine but is seen by the subtle intellect. What is the obstacle to the subtle intellect seeing the atman, in the absence of which the atman can be seen? This valli is begun for the purpose of showing why it is not seen; for it is only when the cause of the obstacle to the attainment of good is known, that it is possible to attempt to remove it and not otherwise. Paranchi ] which go out; khani ] the senses; the ear and the rest are indicated illustratively by this word khani. These senses go outward to enlighten their objects, such as sound, etc., as they are of this nature; Paramesvara has damned them. Who is that? The self-existent, the lord of all, because he alone is always independent and never dependent on others. Therefore, the perceiver sees the external objects which are not the atman, such as sound, etc., and not the atman within. Though this is the nature of the world, some discerning man, like turning back the current of a river, sees the atman within (pratyagatman) the atman which is pratyak; it is to denote the pratyak (the inner spirit) that the word atman is technically used in the world and not to denote any other; and even according to its etymology, it is that alone which the word atman denotes; for, according to the smriti which declares the derivative meaning of the word atman, what pervades, what absorbs, what enjoys objects here and what makes the continuous existence of this universe is, therefore, called the atman. The word ‘aikshat’ meaning ‘saw’, here means ‘sees’; for the tense is not strictly observed in the Vedas. How he sees is explained. With his eyes turned with all his senses, the eye, the ear and the rest diverted from all objects. Thus prepared, he sees pratyagatman; for it is not possible for the same man to be intent on external objects and go to see the pratyagatman. Why again the intelligent man with such great efforts and by restraining his senses from their natural activity sees the pratyagatman, is explained. Being desirous to secure immortality, i.e., eternal existence for his atman.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 पराञ्चि खानि व्यतृणत्स्वयम्भूस्तस्मात्पराङ् पश्यति नान्तरात्मन् ।
 कश्चिद्धीरः प्रत्यगात्मानमैक्षदावृत्तचक्षुरमृतत्वमिच्छन् ॥ १ ॥
 पराञ्चि परागञ्चन्ति गच्छन्तीति, खानि तदुपलक्षितानि श्रोत्रादीनीन्द्रियाणि खानीत्युच्यन्ते । तानि पराञ्च्येव शब्दादिविषयप्रकाशनाय प्रवर्तन्ते । यस्मादेवंस्वभावकानि तानि व्यतृणत् हिंसितवान् हननं कृतवानित्यर्थः । कोऽसौ ? स्वयम्भूः परमेश्वरः स्वयमेव स्वतन्त्रो भवति सर्वदा न परतन्त्र इति । तस्मात् पराङ् पराग्रूपाननात्मभूताञ्शब्दादीन् पश्यति उपलभते उपलब्धा नान्तरात्मन् नान्तरात्मानमित्यर्थः । एवंस्वभावेऽपि सति लोकस्य कश्चित् नद्याः प्रतिस्रोतःप्रवर्तनमिव धीरः धीमान्विवेकी प्रत्यगात्मानं प्रत्यक् चासावात्मा चेति प्रत्यगात्मा । प्रतीच्येवात्मशब्दो रूढो लोके, नान्यत्र । व्युत्पत्तिपक्षेऽपि तत्रैवात्मशब्दो वर्तते ; ‘यच्चाप्नोति यदादत्ते यच्चात्ति विषयानिह । यच्चास्य सन्ततो भावस्तस्मादात्मेति कीर्त्यते’ ; इत्यात्मशब्दव्युत्पत्तिस्मरणात् । तं प्रत्यगात्मानं स्वस्वभावम् ऐक्षत् अपश्यत् पश्यतीत्यर्थः, छन्दसि कालानियमात् । कथं पश्यतीति, उच्यते — आवृत्तचक्षुः आवृत्तं व्यावृत्तं चक्षुः श्रोत्रादिकमिन्द्रियजातमशेषविषयात् यस्य स आवृत्तचक्षुः । स एवं संस्कृतः प्रत्यगात्मानं पश्यति । न हि बाह्यविषयालोचनपरत्वं प्रत्यगात्मेक्षणं चैकस्य सम्भवति । किमिच्छन्पुनरित्थं महता प्रयासेन स्वभावप्रवृत्तिनिरोधं कृत्वा धीरः प्रत्यगात्मानं पश्यतीति, उच्यते । अमृतत्वम् अमरणधर्मत्वं नित्यस्वभावताम् इच्छन् आत्मन इत्यर्थः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V02_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पराचः कामाननुयन्ति बालास्ते मृत्योर्यन्ति विततस्य पाशम् ।
+अथ धीरा अमृतत्वं विदित्वा ध्रुवमध्रुवेष्विह न प्रार्थयन्ते ॥ २ ॥
+यत्तावत्स्वाभाविकं परागेवानात्मदर्शनं तदात्मदर्शनस्य प्रतिबन्धकारणमविद्या तत्प्रतिकूलत्वाद्या च पराक्ष्वेवाविद्योपप्रदर्शितेषु दृष्टादृष्टेषु भोगेषु तृष्णा ताभ्यामविद्यातृष्णाभ्यां प्रतिबद्धात्मदर्शनाः पराचः बहिर्गतानेव कामान् काम्यान्विषयान् अनुयन्ति अनुगच्छन्ति बालाः अल्पप्रज्ञाः ते तेन कारणेन मृत्योः अविद्याकामकर्मसमुदायस्य यन्ति गच्छन्ति विततस्य विस्तीर्णस्य सर्वतो व्याप्तस्य पाशं पाश्यते बध्यते येन तं पाशं देहेन्द्रियादिसंयोगवियोगलक्षणम् । अनवरतं जन्ममरणजरारोगाद्यनेकानर्थव्रातं प्रतिपद्यन्त इत्यर्थः । यत एवम् अथ तस्मात् धीराः विवेकिनः प्रत्यगात्मस्वरूपावस्थानलक्षणम् अमृतत्वं ध्रुवं विदित्वा । देवाद्यमृतत्वं ह्यध्रुवम् , इदं तु प्रत्यगात्मस्वरूपावस्थानलक्षणं ध्रुवम् , ‘न कर्मणा वर्धते नो कनीयान्’ इति श्रुतेः । तदेवंभूतं कूटस्थमविचाल्यममृतत्वं विदित्वा अध्रुवेषु सर्वपदार्थेषु अनित्येषु निर्धार्य, ब्राह्मणा इह संसारेऽनर्थप्राये न प्रार्थयन्ते किञ्चिदपि प्रत्यगात्मदर्शनप्रतिकूलत्वात् । पुत्रवित्तलोकैषणाभ्यो व्युत्तिष्ठन्त्येवेत्यभिप्रायः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Now then, the natural tendency to perceive outwardly the things that are not the Self is the cause of the obstruction of the vision of the Self; and it is ignorance, since it is opposed to that (vision). And there is that thirst for the enjoyment of those very outer things, whether seen or unseen, which are presented by ignorance. Those whose vision of the Self is obstructed by those two—ignorance and thirst—those bālāḥ, men of little intelligence; anuyanti, follow; only parācaḥ kāmān, the external desirable things. Te, they; because of that reason; yanti, get entangled in; pāśam, the snares—those by which one is bound, consisting in the association with or dissociation from the body, senses, etc.; vitatasya, of that which is vast, spread everywhere; mṛtyoḥ, of death—of the group of ignorance, desire, and action. The meaning is that they are constantly subject to birth, death, old age, disease, and other multifarious evils. Since this is so, atha, hence; dhīrāḥ, the discriminating people; viditvā, having known; amṛtatvam, immortality —which consists in continuing in the true state of the indwelling Self; as the dhruvam, sure thing; for the immortality of the gods and others is unstable, whereas this immortality consisting in continuing in the true state of the indwelling Self is stable, as is supported by the text, “It neither increases nor decreases through work” (Bṛ. IV. iv. 23). Having known the constant and unshakable immortality which is of this kind, having ascertained it from adhruveṣu, amidst all impermanent things; the knowers of Brahman na prārthayante, do not pray for—anything; iha, in this world, that is full of evil; because all this is opposed to the vision of the innermost Self. The idea is that they inevitably rise above the desires for progeny, wealth, and worlds (of enjoyment).
@@ -2321,15 +3001,24 @@ Shankara’s Commentary:
 Com.—The natural tendency to see external objects which are not atman is the cause of the obstacle, i.e., ignorance, to the realisation of the atman. Being, opposed to it, the desire of enjoyments pertaining to this world and to the next, external to self and held up by ignorance, is another obstacle. The realisation of the atman being impeded by ignorance and desire, men with little intelligence pursue only external objects of desire. By that cause, they get into the meshes of widespread, i.e., omnipresent death, i.e., the combination of ignorance, desire and karma. Meshes] that which binds, consisting in the possession and deprivation of the body, the senses, etc. The meaning is that they fall into a continuous stream of manifold misery, such as birth, death, old age, sickness, etc., This being so, the intelligent, knowing the certain immortality of concentration in the pratyagatman (the immortality of the Devas and the rest is uncertain; but this consisting in concentration in the pratyagatman is certain, because it does not increase or suffer diminution by karma); i.e., knowing this constant and unshakable immortality, the knowers of Brahman do not covet any, among the ephemeral objects here, i.e., in samsara full of misery, because these objects are opposed to the realisation of the pratyagatman. The drift is that they rise above the desires of sons, wealth and worlds.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 पराचः कामाननुयन्ति बालास्ते मृत्योर्यन्ति विततस्य पाशम् ।
 अथ धीरा अमृतत्वं विदित्वा ध्रुवमध्रुवेष्विह न प्रार्थयन्ते ॥ २ ॥
 यत्तावत्स्वाभाविकं परागेवानात्मदर्शनं तदात्मदर्शनस्य प्रतिबन्धकारणमविद्या तत्प्रतिकूलत्वाद्या च पराक्ष्वेवाविद्योपप्रदर्शितेषु दृष्टादृष्टेषु भोगेषु तृष्णा ताभ्यामविद्यातृष्णाभ्यां प्रतिबद्धात्मदर्शनाः पराचः बहिर्गतानेव कामान् काम्यान्विषयान् अनुयन्ति अनुगच्छन्ति बालाः अल्पप्रज्ञाः ते तेन कारणेन मृत्योः अविद्याकामकर्मसमुदायस्य यन्ति गच्छन्ति विततस्य विस्तीर्णस्य सर्वतो व्याप्तस्य पाशं पाश्यते बध्यते येन तं पाशं देहेन्द्रियादिसंयोगवियोगलक्षणम् । अनवरतं जन्ममरणजरारोगाद्यनेकानर्थव्रातं प्रतिपद्यन्त इत्यर्थः । यत एवम् अथ तस्मात् धीराः विवेकिनः प्रत्यगात्मस्वरूपावस्थानलक्षणम् अमृतत्वं ध्रुवं विदित्वा । देवाद्यमृतत्वं ह्यध्रुवम् , इदं तु प्रत्यगात्मस्वरूपावस्थानलक्षणं ध्रुवम् , ‘न कर्मणा वर्धते नो कनीयान्’ इति श्रुतेः । तदेवंभूतं कूटस्थमविचाल्यममृतत्वं विदित्वा अध्रुवेषु सर्वपदार्थेषु अनित्येषु निर्धार्य, ब्राह्मणा इह संसारेऽनर्थप्राये न प्रार्थयन्ते किञ्चिदपि प्रत्यगात्मदर्शनप्रतिकूलत्वात् । पुत्रवित्तलोकैषणाभ्यो व्युत्तिष्ठन्त्येवेत्यभिप्रायः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V03_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+येन रूपं रसं गन्धं शब्दान्स्पर्शांश्च मैथुनान् ।
+एतेनैव विजानाति किमत्र परिशिष्यते । एतद्वै तत् ॥ ३ ॥
+यद्विज्ञानान्न किञ्चिदन्यत्प्रार्थयन्ते ब्राह्मणाः, कथं तदधिगम इति, उच्यते — येन विज्ञानस्वभावेनात्मना रूपं रसं गन्धं शब्दान् स्पर्शांश्च मैथुनान् मैथुननिमित्तान्सुखप्रत्ययान् विजानाति विस्पष्टं जानाति सर्वो लोकः । ननु नैवं प्रसिद्धिर्लोकस्य आत्मना देहादिविलक्षणेनाहं विजानामीति । देहादिसङ्घातोऽहं विजानामीति तु सर्वो लोकोऽवगच्छति । न त्वेवम् देहादिसङ्घातस्यापि शब्दादिस्वरूपत्वाविशेषाद्विज्ञेयत्वाविशेषाच्च न युक्तं विज्ञातृत्वम् । यदि हि देहादिसङ्घातो रूपाद्यात्मकः सन् रूपादीन्विजानीयात् , तर्हि बाह्या अपि रूपादयोऽन्योन्यं स्वं स्वं रूपं च विजानीयुः । न चैतदस्ति । तस्माद्देहादिलक्षणांश्च रूपादीन् एतेनैव देहादिव्यतिरिक्तेनैव विज्ञानस्वभावेनात्मना विजानाति लोकः । यथा येन लोहो दहति सोऽग्निरिति तद्वत् आत्मनोऽविज्ञेयम् । किम् अत्र अस्मिंल्लोके परिशिष्यते न किञ्चित्परिशिष्यते सर्वमेव त्वात्मना विज्ञेयम् , यस्यात्मनोऽविज्ञेयं न किञ्चित्परिशिष्यते, स आत्मा सर्वज्ञः । एतद्वै तत् । किं तत् यन्नचिकेतसा पृष्टं देवादिभिरपि विचिकित्सितं धर्मादिभ्योऽन्यत् विष्णोः परमं पदं यस्मात्परं नास्ति तद्वै एतत् अधिगतमित्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 How is that known, by realising which the men of enlightenment do not pray for anything else? This is being said:
@@ -2349,12 +3038,11 @@ Shankara’s Commentary:
 Com.—How is that to be known, other than the knowledge of which Brahmins do not crave anything. This is explained. By which, i.e., the atman whose nature is intelligence; all the world clearly knows form, taste, smell, sounds, touches and the pleasurable sensations due to the commingling of the sexes. It may here be objected that the experience of the world is not in the form ‘I know by the atman distinct from the body, etc.’; but that all the world thinks in the form ‘I, the combination of the body, etc., Know.’ Not so; even the combination of the body, etc., not being distinguishable in its nature from sounds and the rest and being in the nature of a knowable, it is not reasonable to attribute the nature of knower to it; for if the combination of the body, etc., being no other than form, etc., could perceive other forms, etc., even external forms, etc., may perceive their own and
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 येन रूपं रसं गन्धं शब्दान्स्पर्शांश्च मैथुनान् ।
 एतेनैव विजानाति किमत्र परिशिष्यते । एतद्वै तत् ॥ ३ ॥
 यद्विज्ञानान्न किञ्चिदन्यत्प्रार्थयन्ते ब्राह्मणाः, कथं तदधिगम इति, उच्यते — येन विज्ञानस्वभावेनात्मना रूपं रसं गन्धं शब्दान् स्पर्शांश्च मैथुनान् मैथुननिमित्तान्सुखप्रत्ययान् विजानाति विस्पष्टं जानाति सर्वो लोकः । ननु नैवं प्रसिद्धिर्लोकस्य आत्मना देहादिविलक्षणेनाहं विजानामीति । देहादिसङ्घातोऽहं विजानामीति तु सर्वो लोकोऽवगच्छति । न त्वेवम् देहादिसङ्घातस्यापि शब्दादिस्वरूपत्वाविशेषाद्विज्ञेयत्वाविशेषाच्च न युक्तं विज्ञातृत्वम् । यदि हि देहादिसङ्घातो रूपाद्यात्मकः सन् रूपादीन्विजानीयात् , तर्हि बाह्या अपि रूपादयोऽन्योन्यं स्वं स्वं रूपं च विजानीयुः । न चैतदस्ति । तस्माद्देहादिलक्षणांश्च रूपादीन् एतेनैव देहादिव्यतिरिक्तेनैव विज्ञानस्वभावेनात्मना विजानाति लोकः । यथा येन लोहो दहति सोऽग्निरिति तद्वत् आत्मनोऽविज्ञेयम् । किम् अत्र अस्मिंल्लोके परिशिष्यते न किञ्चित्परिशिष्यते सर्वमेव त्वात्मना विज्ञेयम् , यस्यात्मनोऽविज्ञेयं न किञ्चित्परिशिष्यते, स आत्मा सर्वज्ञः । एतद्वै तत् । किं तत् यन्नचिकेतसा पृष्टं देवादिभिरपि विचिकित्सितं धर्मादिभ्योऽन्यत् विष्णोः परमं पदं यस्मात्परं नास्ति तद्वै एतत् अधिगतमित्यर्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - येने</summary>
@@ -2382,8 +3070,18 @@ Com.—How is that to be known, other than the knowledge of which Brahmins do no
 यदि हीति ॥ ३ - ४ - ५ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V04_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वप्नान्तं जागरितान्तं चोभौ येनानुपश्यति ।
+महान्तं विभुमात्मानं मत्वा धीरो न शोचति ॥ ४ ॥
+अतिसूक्ष्मत्वाद्दुर्विज्ञेयमिति मत्वैतमेवार्थं पुनः पुनराह — स्वप्नान्तं स्वप्नमध्यं स्वप्नविज्ञेयमित्येतत् । तथा जागरितान्तं जागरितमध्यं जागरितविज्ञेयं च । उभौ स्वप्नजागरितान्तौ येन आत्मना अनुपश्यति लोकः इति सर्वं पूर्ववत् । तं महान्तं विभुमात्मानं मत्वा अवगम्यात्मभावेन साक्षादहमस्मि परमात्मेति धीरः न शोचति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Thinking that the Self, being subtle, is difficult to know, the text states the same idea over and over again:
@@ -2398,15 +3096,24 @@ That by which a mortal perceives, both in dream and in waking, by knowing that g
 NOTE: Tranlsation and commentary is missing from the book. The alternate translation for the verse presented above is from Swami Paramananda.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 स्वप्नान्तं जागरितान्तं चोभौ येनानुपश्यति ।
 महान्तं विभुमात्मानं मत्वा धीरो न शोचति ॥ ४ ॥
 अतिसूक्ष्मत्वाद्दुर्विज्ञेयमिति मत्वैतमेवार्थं पुनः पुनराह — स्वप्नान्तं स्वप्नमध्यं स्वप्नविज्ञेयमित्येतत् । तथा जागरितान्तं जागरितमध्यं जागरितविज्ञेयं च । उभौ स्वप्नजागरितान्तौ येन आत्मना अनुपश्यति लोकः इति सर्वं पूर्ववत् । तं महान्तं विभुमात्मानं मत्वा अवगम्यात्मभावेन साक्षादहमस्मि परमात्मेति धीरः न शोचति ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V05_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+य इमं मध्वदं वेद आत्मानं जीवमन्तिकात् ।
+ईशानं भूतभव्यस्य न ततो विजुगुप्सते । एतद्वै तत् ॥ ५ ॥
+किञ्च, यः कश्चित् इमं मध्वदं कर्मफलभुजं जीवं प्राणादिकलापस्य धारयितारमात्मानं वेद विजानाति अन्तिकात् अन्तिके समीपे ईशानम् ईशितारं भूतभव्यस्य कालत्रयस्य, ततः तद्विज्ञानादूर्ध्वमात्मानं न विजुगुप्सते न गोपायितुमिच्छति, अभयप्राप्तत्वात् । यावद्धि भयमध्यस्थोऽनित्यमात्मानं मन्यते तावद्गोपायितुमिच्छत्यात्मानम् । यदा तु नित्यमद्वैतमात्मानं विजानाति, तदा कः किं कुतो वा गोपायितुमिच्छेत् । एतद्वै तदिति पूर्ववत् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Moreover, yaḥ, anyone who; veda, knows; antikāt, proximately, imam, this; ātmānam, Self;—jīvam, the sustainer of the whole lot of vital force etc.; madhvadam, the enjoyer of the fruits of works—as īśānam, the ruler; bhūtabhavyasya, of past and future—of all the three times; tataḥ, after that—after that knowledge; na vijugupsate, does not want to save (himself)—because he has attained fearlessness. One wants to save the Self so long as one is in the midst of fear and considers the Self to be impermanent. But when one knows the eternal, non-dual Self, then who would wish to save what or from whom? Etat vai tat, is to be explained as before.
@@ -2419,15 +3126,24 @@ He who knows this Ātman, the honey- eater (perceiver and enjoyer of objects), e
 NOTE: Tranlsation and commentary is missing from the book. The alternate translation for the verse presented above is from Swami Paramananda.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 य इमं मध्वदं वेद आत्मानं जीवमन्तिकात् ।
 ईशानं भूतभव्यस्य न ततो विजुगुप्सते । एतद्वै तत् ॥ ५ ॥
 किञ्च, यः कश्चित् इमं मध्वदं कर्मफलभुजं जीवं प्राणादिकलापस्य धारयितारमात्मानं वेद विजानाति अन्तिकात् अन्तिके समीपे ईशानम् ईशितारं भूतभव्यस्य कालत्रयस्य, ततः तद्विज्ञानादूर्ध्वमात्मानं न विजुगुप्सते न गोपायितुमिच्छति, अभयप्राप्तत्वात् । यावद्धि भयमध्यस्थोऽनित्यमात्मानं मन्यते तावद्गोपायितुमिच्छत्यात्मानम् । यदा तु नित्यमद्वैतमात्मानं विजानाति, तदा कः किं कुतो वा गोपायितुमिच्छेत् । एतद्वै तदिति पूर्ववत् ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V06_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यः पूर्वं तपसो जातमद्भ्यः पूर्वमजायत ।
+गुहां प्रविश्य तिष्ठन्तं यो भूतेभिर्व्यपश्यत । एतद्वै तत् ॥ ६ ॥
+यः प्रत्यगात्मेश्वरभावेन निर्दिष्टः, स सर्वात्मेत्येतद्दर्शयति — यः कश्चिन्मुमुक्षुः पूर्वं प्रथमं तपसः ज्ञानादिलक्षणाद्ब्रह्मण इत्येतत् ; जातम् उत्पन्नं हिरण्यगर्भम् । किमपेक्ष्य पूर्वमिति, आह — अद्भ्यः पूर्वम् अप्सहितेभ्यः पञ्चभूतेभ्यः, न केवलाभ्योऽद्भ्य इत्यभिप्रायः । अजायत उत्पन्नः यस्तं प्रथमजं देवादिशरीराण्युत्पाद्य सर्वप्राणिगुहां हृदयाकाशं प्रविश्य तिष्ठन्तं शब्दादीनुपलभमानं भूतेभिः भूतैः कार्यकरणलक्षणैः सह तिष्ठन्तं यो व्यपश्यत यः पश्यतीत्येतत् ; य एवं पश्यति, स एतदेव पश्यति — यत्तत्प्रकृतं ब्रह्म ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Now it is being shown that the indwelling Self, that has been identified with God, is the Self of all:
@@ -2443,12 +3159,11 @@ Shankara’s Commentary:
 Com.—This shows that he who was pointed as the pratyagatman and Isvara is the atman of all. Yah ] some seeker after emancipation. Purvam ] first. Tapasah ] from the Brahman defined as knowledge, etc. Jatam ] created or produced, the first-born of Brahman, i.e., Hiranyagarhha. ‘Born before whom’ is explained. Adbhyah purvam ] before the five elements, including water; not before water alone; ajayata ] was born. This first-born who having created the bodies of the Devas, etc., entered the akas of the heart of every living thing and is there seated, perceiving sounds, etc., Bhutebhih means Bhutah or elements in the nature of cause and effect. Who sees him seated with them: who sees thus. See this alone, i.e., Brahman the subject of our present discussion.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यः पूर्वं तपसो जातमद्भ्यः पूर्वमजायत ।
 गुहां प्रविश्य तिष्ठन्तं यो भूतेभिर्व्यपश्यत । एतद्वै तत् ॥ ६ ॥
 यः प्रत्यगात्मेश्वरभावेन निर्दिष्टः, स सर्वात्मेत्येतद्दर्शयति — यः कश्चिन्मुमुक्षुः पूर्वं प्रथमं तपसः ज्ञानादिलक्षणाद्ब्रह्मण इत्येतत् ; जातम् उत्पन्नं हिरण्यगर्भम् । किमपेक्ष्य पूर्वमिति, आह — अद्भ्यः पूर्वम् अप्सहितेभ्यः पञ्चभूतेभ्यः, न केवलाभ्योऽद्भ्य इत्यभिप्रायः । अजायत उत्पन्नः यस्तं प्रथमजं देवादिशरीराण्युत्पाद्य सर्वप्राणिगुहां हृदयाकाशं प्रविश्य तिष्ठन्तं शब्दादीनुपलभमानं भूतेभिः भूतैः कार्यकरणलक्षणैः सह तिष्ठन्तं यो व्यपश्यत यः पश्यतीत्येतत् ; य एवं पश्यति, स एतदेव पश्यति — यत्तत्प्रकृतं ब्रह्म ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यदिति ।</summary>
@@ -2456,8 +3171,18 @@ Com.—This shows that he who was pointed as the pratyagatman and Isvara is the 
 यः कश्चित्पूर्वं तपसो जातं पश्यति स प्रकृतं ब्रह्मैव पश्यतीति सम्बन्धः । अद्भ्यः पूर्वमित्यादिना हिरण्यगर्भस्य विशेषणान्तःकरणांशेन जीवावच्छेदकत्वाज्जीवतादात्म्यविवक्षया विशेषणं शब्दादीनुपलभमानमिति । यस्माल्लोके सुवर्णाज्जातं कुण्डलं सुवर्णमेव भवति तद्वद्ब्रह्मणो जातो हिरण्यगर्भोऽपि ब्रह्मात्मक एवेत्यर्थः ॥ ६ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V07_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+या प्राणेन सम्भवति अदितिर्देवतामयी ।
+गुहां प्रविश्य तिष्ठन्तीं या भूतेभिर्व्यजायत । एतद्वै तत् ॥ ७ ॥
+किञ्च, या सर्वदेवतामयी सर्वदेवतात्मिका प्राणेन हिरण्यगर्भरूपेण परस्माद्ब्रह्मणः सम्भवति शब्दादीनामदनात् अदितिः तां पूर्ववद्गुहां प्रविश्य तिष्ठन्तीम् अदितिम् । तामेव विशिनष्टि — या भूतेभिः भूतैः समन्विता व्यजायत उत्पन्नेत्येतत् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Furthermore, yā aditiḥ, that Aditi—so called because of enjoying (adana) all such things as sound; who is devatāmayī, comprises all the deities; (and) who sambhavati, takes birth; prāṇena as Hiraṇyagarbha—from the supreme Brahman. The portion "He who sees that Aditi as existing in the cavity of the heart after having entered there"—is to be explained as before. That very Aditi is being distinguished—yā which; bhūtebhiḥ as associated with the elements; vyajāyata took birth i.e. was created.
@@ -2471,12 +3196,11 @@ Shankara’s Commentary:
 Com.—Devatamayi ] in the form of all the Devatas. Prapena ] as Hiranyagarbha; is born] from the highest Brahman; aditi ] so called, because she eats as it were sounds, etc.; her] who as before entered the heart and is there seated, the text describes her. Who was born along with bhutas or living creatures.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 या प्राणेन सम्भवति अदितिर्देवतामयी ।
 गुहां प्रविश्य तिष्ठन्तीं या भूतेभिर्व्यजायत । एतद्वै तत् ॥ ७ ॥
 किञ्च, या सर्वदेवतामयी सर्वदेवतात्मिका प्राणेन हिरण्यगर्भरूपेण परस्माद्ब्रह्मणः सम्भवति शब्दादीनामदनात् अदितिः तां पूर्ववद्गुहां प्रविश्य तिष्ठन्तीम् अदितिम् । तामेव विशिनष्टि — या भूतेभिः भूतैः समन्विता व्यजायत उत्पन्नेत्येतत् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - किञ्चे</summary>
@@ -2486,8 +3210,18 @@ Com.—Devatamayi ] in the form of all the Devatas. Prapena ] as Hiranyagarbha; 
 किञ्चेति ॥ ७ - ८ - ९ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V08_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अरण्योर्निर्हितो जातवेदा गर्भ इव सुभृतो गर्भिणीभिः ।
+दिवे दिव ईड्यो जागृवद्भिर्हविष्मद्भिर्मनुष्येभिरग्निः । एतद्वै तत् ॥ ८ ॥
+किञ्च, यः अधियज्ञम् उत्तराधरारण्योर्निहितः स्थितः जातवेदा अग्निः पुनः सर्वहविषां भोक्ता अध्यात्मं च योगिभिः, गर्भ इव गर्भिणीभिः अन्तर्वत्नीभिरगर्हितान्नभोजनादिना यथा गर्भः सुभृतः सुष्ठु सम्यग्भृतो लोके, इत्थमेव ऋत्विग्भिर्योगिभिश्च सुभृत इत्येतत् । किञ्च, दिवे दिवे अहन्यहनि ईड्यः स्तुत्यो वन्द्यश्च कर्मिभिर्योगिभिश्चाध्वरे हृदये च जागृवद्भिः जागरणशीलैः अप्रमत्तैरित्येतत् । हविष्मद्भिः आज्यादिमद्भिः ध्यानभावनावद्भिश्च मनुष्येभिः मनुष्यैः अग्निः ; एतद्वै तत् तदेव प्रकृतं ब्रह्म ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Besides, that jātavedāḥ, Fire; which is nihitaḥ, lodged; as the deity of the sacrifice, araṇyoḥ, in the upper and lower pieces of wood—(by rubbing which fire is produced); which, as the eater of all oblations, is (lodged) in the individual person (as Virāṭ, in the heart); and which is subhṛtaḥ, well protected—by the men of contemplation; garbhaḥ iva, just as the foetus—is well protected; garbhiṇībhiḥ, by pregnant women—through food, drink etc., that are not condemned. The meaning is that, just as in the world, the foetus is well protected, similarly it (i.e. the Fire) is protected by the priests and the meditators. Moreover, that agniḥ, Fire; which is īḍyaḥ, laudable and adorable—by sacrificers and meditators in the sacrifices and the hearts; dive dive, every day; jāgṛvadbhiḥ, by the sleepless, i.e. vigilant; manuṣyebhiḥ, i.e. manuṣyaiḥ, by men; haviṣmadbhiḥ, who are possessed of oblations, e.g. ghee, as also possessed of meditation and contemplation; tat, that Fire; etat vai, is this only—the Brahman that is being discussed.
@@ -2501,15 +3235,24 @@ Shankara’s Commentary:
 Com.—Again, the sacrificial fire lodged in the upper arani and the lower arani, the eater of all offerings and the fire within the body; which are well-maintained by the ritviks and yogins, respectively, as the foetus is well-maintained in the world by pregnant women, by means of food, drink, etc., not condemned. Moreover, fit to be worshipped, i.e., eulogised and adored every day by those who follow Karma and by those who follow yoga, in sacrifices and at heart; jagrivadbhih, who are by nature on the alert, i.e., watchful. Havishmadbhih, by those having offerings such as ghee, etc., and by those having contemplation and meditation. This verily is that—that Brahman now treated of.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अरण्योर्निर्हितो जातवेदा गर्भ इव सुभृतो गर्भिणीभिः ।
 दिवे दिव ईड्यो जागृवद्भिर्हविष्मद्भिर्मनुष्येभिरग्निः । एतद्वै तत् ॥ ८ ॥
 किञ्च, यः अधियज्ञम् उत्तराधरारण्योर्निहितः स्थितः जातवेदा अग्निः पुनः सर्वहविषां भोक्ता अध्यात्मं च योगिभिः, गर्भ इव गर्भिणीभिः अन्तर्वत्नीभिरगर्हितान्नभोजनादिना यथा गर्भः सुभृतः सुष्ठु सम्यग्भृतो लोके, इत्थमेव ऋत्विग्भिर्योगिभिश्च सुभृत इत्येतत् । किञ्च, दिवे दिवे अहन्यहनि ईड्यः स्तुत्यो वन्द्यश्च कर्मिभिर्योगिभिश्चाध्वरे हृदये च जागृवद्भिः जागरणशीलैः अप्रमत्तैरित्येतत् । हविष्मद्भिः आज्यादिमद्भिः ध्यानभावनावद्भिश्च मनुष्येभिः मनुष्यैः अग्निः ; एतद्वै तत् तदेव प्रकृतं ब्रह्म ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V09_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यतश्चोदेति सूर्यः अस्तं यत्र च गच्छति ।
+तं देवाः सर्वे अर्पितास्तदु नात्येति कश्चन । एतद्वै तत् ॥ ९ ॥
+किञ्च, यतश्च यस्मात्प्राणात् उदेति उत्तिष्ठति सूर्यः, अस्तं निम्लोचनं तिरोधानं यत्र यस्मिन्नेव च प्राणे अहन्यहनि गच्छति, तं प्राणमात्मानं देवाः सर्वे अग्न्यादयः अधिदैवं वागादयश्चाध्यात्मं सर्वे विश्वे अरा इव रथनाभौ अर्पिताः सम्प्रवेशिताः स्थितिकाले । सोऽपि ब्रह्मैव । तत् एतत्सर्वात्मकं ब्रह्म, तदु नात्येति नातीत्य तदात्मकतां तदन्यत्वं गच्छति, कश्चन कश्चिदपि एतद्वै तत् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Moreover, yataḥ ca, that from which—from which Prāṇa (i.e. Hiraṇyagarbha); udeti, rises; sūryaḥ, the sun; yatra, where, in which Prāṇa itself; astam gacchati, sets—day after day; tam, on that—on the Prāṇa which is the Self; sarve devāḥ, all the gods—Fire etc., in the divine context, and speech etc., in the personal context; arpitāḥ, are fixed—like spokes on the nave of a chariot wheel—during the period of existence (of the universe). He (that Prāṇa), too, is Brahman. This is that all-pervading Brahman. Tat u, that indeed; na kaḥ cana, nobody—whosoever; atyeti, transcends—ceasing to be identified with It becomes something other than that. This is that.
@@ -2523,15 +3266,24 @@ Shankara’s Commentary:
 Com.—Moreover, that prana from which the sun rises and that where alone the sun every day sets, that prana. i.e., the Adhidaiva and the Adhyatma aspect of Atman as the gods and speech, etc., as the senses enter into, while they last, as spokes in a wheel. Even he is certainly Brahman. That is this Brahman, the atman of all. None certainly passes beyond that] none ceasing to be of the nature of that becomes other than that. This verily is that.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यतश्चोदेति सूर्यः अस्तं यत्र च गच्छति ।
 तं देवाः सर्वे अर्पितास्तदु नात्येति कश्चन । एतद्वै तत् ॥ ९ ॥
 किञ्च, यतश्च यस्मात्प्राणात् उदेति उत्तिष्ठति सूर्यः, अस्तं निम्लोचनं तिरोधानं यत्र यस्मिन्नेव च प्राणे अहन्यहनि गच्छति, तं प्राणमात्मानं देवाः सर्वे अग्न्यादयः अधिदैवं वागादयश्चाध्यात्मं सर्वे विश्वे अरा इव रथनाभौ अर्पिताः सम्प्रवेशिताः स्थितिकाले । सोऽपि ब्रह्मैव । तत् एतत्सर्वात्मकं ब्रह्म, तदु नात्येति नातीत्य तदात्मकतां तदन्यत्वं गच्छति, कश्चन कश्चिदपि एतद्वै तत् ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V10_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदेवेह तदमुत्र यदमुत्र तदन्विह ।
+मृत्योः स मृत्युमाप्नोति य इह नानेव पश्यति ॥ १० ॥
+यद्ब्रह्मादिस्थावरान्तेषु वर्तमानं तत्तदुपाधित्वादब्रह्मवदवभासमानं संसार्यन्यत्परस्माद्ब्रह्मण इति मा भूत्कस्यचिदाशङ्केतीदमाह — यदेवेह कार्यकारणोपाधिसमन्वितं संसारधर्मवदवभासमानमविवेकिनाम् , तदेव स्वात्मस्थम् अमुत्र नित्यविज्ञानघनस्वभावं सर्वसंसारधर्मवर्जितं ब्रह्म । यच्च अमुत्र अमुष्मिन्नात्मनि स्थितम् , तदनु इह तदेव इह कार्यकरणनामरूपोपाधिम् अनु विभाव्यमानं नान्यत् । तत्रैवं सति उपाधिस्वभावभेददृष्टिलक्षणया अविद्यया मोहितः सन् य इह ब्रह्मण्यनानाभूते परस्मादन्योऽहं मत्तोऽन्यत्परं ब्रह्मेति नानेव भिन्नमिव पश्यति उपलभते, स मृत्योर्मरणात् मृत्युं मरणं पुनः पुनः जननमरणभावमाप्नोति प्रतिपद्यते । तस्मात्तथा न पश्येत् । विज्ञानैकरसं नैरन्तर्येणाकाशवत्परिपूर्णं ब्रह्मैवाहमस्मीति पश्येदिति वाक्यार्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 The following verse is there to counteract the doubt that may arise in anybody's mind that the entity which exists in all beings from Brahmā down to the immovable and appears as non-Brahman, owing to those particular limiting adjuncts, is an individual soul different from the supreme Brahman, and is subject to birth and death:
@@ -2547,12 +3299,11 @@ Shankara’s Commentary:
 Com.—This is said in order that the doubt may not arise in anybody; that what exists in all from the Brahma down to the immovable and appears, being subject to particular conditions, as something other than Brahman and subject to samsara, he is different from the highest Brahman. What indeed is here subject to conditions of causes and effects and appears to the ignorant as possessing the attributes of samsara, he is indeed the Brahman there centred within the body, in his nature dense with eternal knowledge and devoid of the attributes of all samsara; again, what there is centred with self is itself here subject to conditions of name, form, cause and effect and is no other. This being so, he who here deluded by ignorance, which consists in seeing difference by the nature of the conditions sees in the Brahman which is one, a variety, thinking thus ‘I am other than the highest Brahman and the highest Brahman is other than I’, goes from death to death, i.e., is again born and dies; so, one should not see thus. The drift of the text is that one should see thus. ‘I am indeed the Brahman, the one unalloyed intelligence, all-pervading, filling all space like the akas’.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यदेवेह तदमुत्र यदमुत्र तदन्विह ।
 मृत्योः स मृत्युमाप्नोति य इह नानेव पश्यति ॥ १० ॥
 यद्ब्रह्मादिस्थावरान्तेषु वर्तमानं तत्तदुपाधित्वादब्रह्मवदवभासमानं संसार्यन्यत्परस्माद्ब्रह्मण इति मा भूत्कस्यचिदाशङ्केतीदमाह — यदेवेह कार्यकारणोपाधिसमन्वितं संसारधर्मवदवभासमानमविवेकिनाम् , तदेव स्वात्मस्थम् अमुत्र नित्यविज्ञानघनस्वभावं सर्वसंसारधर्मवर्जितं ब्रह्म । यच्च अमुत्र अमुष्मिन्नात्मनि स्थितम् , तदनु इह तदेव इह कार्यकरणनामरूपोपाधिम् अनु विभाव्यमानं नान्यत् । तत्रैवं सति उपाधिस्वभावभेददृष्टिलक्षणया अविद्यया मोहितः सन् य इह ब्रह्मण्यनानाभूते परस्मादन्योऽहं मत्तोऽन्यत्परं ब्रह्मेति नानेव भिन्नमिव पश्यति उपलभते, स मृत्योर्मरणात् मृत्युं मरणं पुनः पुनः जननमरणभावमाप्नोति प्रतिपद्यते । तस्मात्तथा न पश्येत् । विज्ञानैकरसं नैरन्तर्येणाकाशवत्परिपूर्णं ब्रह्मैवाहमस्मीति पश्येदिति वाक्यार्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यद्ब्र­ह्मा­दी­त्या­दिना ।</summary>
@@ -2564,8 +3315,18 @@ Com.—This is said in order that the doubt may not arise in anybody; that what 
 अमुष्मिञ्जगत्कारणत्वोपाद्यौ । उपाधिस्वभावश्च भेददृष्टिश्च ताभ्यां कारणतया लक्ष्यत इत्युपाधिस्वभावभेददृष्टिलक्षणा । न ह्यन्तःकरणाद्युपाधेर्भेददृष्टेश्चानिर्वाच्याविद्यामन्तरेण सम्भवः कार्यकारणभावस्य संवित्सम्बन्धस्य च दुर्निरूपत्वात् । नानेवेत्युपमार्थ इवशब्दः । यथा स्वप्ने नानात्वाभावेऽपि नानात्वमध्यारोप्य सत्यत्वाभिनिवेशेन व्यवहरति तथा जागरितेऽपि नानात्वमध्यारोप्य सत्यत्वाभिनिवेशेन यो व्यवहरति तस्य निन्दितत्वादेकरसं ब्रह्मैवास्मीति प्रतिपत्तव्यमित्यर्थः ॥ १० ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V11_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मनसैवेदमाप्तव्यं नेह नानास्ति किञ्चन ।
+मृत्योः स मृत्युं गच्छति य इह नानेव पश्यति ॥ ११ ॥
+प्रागेकत्वविज्ञानादाचार्यागमसंस्कृतेन मनसैव इदं ब्रह्मैकरसम् आप्तव्यम् आत्मैव नान्यदस्तीति । आप्ते च नानात्वप्रत्युपस्थापिकाया अविद्याया निवृत्तत्वात् इह ब्रह्मणि नाना नास्ति किञ्चन अणुमात्रमपि । यस्तु पुनरविद्यातिमिरदृष्टिं न मुञ्चति इह ब्रह्मणि नानेव पश्यति, स मृत्योर्मृत्युं गच्छत्येव स्वल्पमपि भेदमध्यारोपयन्नित्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Before attaining the knowledge of unity, idam this—Brahman which is homogeneous; āptavyam, is to be attained, as identical with the Self, there being nothing else existing; manasā, through the mind—which is purified by the teacher and the scriptures. And since ignorance, that presents diversity, ceases on this attainment; iha, here—in the Brahman; nānā, diversity; kim cana, even so little; na asti, does not exist. On the other hand, yaḥ, he who—does not give up his vision of ignorance that is comparable to darkness; (and) nānā iva paśyati, sees as though there is diversity; saḥ, he; mṛtyoḥ mṛtyuṁ gacchati, does (indeed) go from death to death, even by superimposing the slightest difference. This is the idea.
@@ -2581,12 +3342,11 @@ Com.—Before attaining the knowledge of the oneness, by the mind purified by th
 * NOTE: The following page is missing from the book
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 मनसैवेदमाप्तव्यं नेह नानास्ति किञ्चन ।
 मृत्योः स मृत्युं गच्छति य इह नानेव पश्यति ॥ ११ ॥
 प्रागेकत्वविज्ञानादाचार्यागमसंस्कृतेन मनसैव इदं ब्रह्मैकरसम् आप्तव्यम् आत्मैव नान्यदस्तीति । आप्ते च नानात्वप्रत्युपस्थापिकाया अविद्याया निवृत्तत्वात् इह ब्रह्मणि नाना नास्ति किञ्चन अणुमात्रमपि । यस्तु पुनरविद्यातिमिरदृष्टिं न मुञ्चति इह ब्रह्मणि नानेव पश्यति, स मृत्योर्मृत्युं गच्छत्येव स्वल्पमपि भेदमध्यारोपयन्नित्यर्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - प्रागे­क­त्व­वि­ज्ञा­ना­दिति ॥ ११ ॥</summary>
@@ -2596,8 +3356,18 @@ Com.—Before attaining the knowledge of the oneness, by the mind purified by th
 प्रागेकत्वविज्ञानादिति ॥ ११ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V12_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अङ्गुष्ठमात्रः पुरुषो मध्य आत्मनि तिष्ठति ।
+ईशानं भूतभव्यस्य न ततो विजुगुप्सते । एतद्वै तत् ॥ १२ ॥
+पुनरपि तदेव प्रकृतं ब्रह्माह — अङ्गुष्ठमात्रः अङ्गुष्ठपरिमाणः । अङ्गुष्ठपरिमाणं हृदयपुण्डरीकं तच्छिद्रवर्त्यन्तःकरणोपाधिरङ्गुष्ठमात्रः अङ्गुष्ठमात्रवंशपर्वमध्यवर्त्यम्बरवत् । पुरुषः पूर्णमनेन सर्वमिति । मध्ये आत्मनि शरीरे तिष्ठति यः तम् आत्मानम् ईशानं भूतभव्यस्य विदित्वा, न तत इत्यादि पूर्ववत् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 The Upaniṣad again speaks of that Brahman which is being discussed:
@@ -2612,12 +3382,11 @@ The Puruṣa (Self), of the size of a thumb, resides in the middle of the body a
 NOTE: Tranlsation and commentary is missing from the book. The alternate translation for the verse presented above is from Swami Paramananda.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अङ्गुष्ठमात्रः पुरुषो मध्य आत्मनि तिष्ठति ।
 ईशानं भूतभव्यस्य न ततो विजुगुप्सते । एतद्वै तत् ॥ १२ ॥
 पुनरपि तदेव प्रकृतं ब्रह्माह — अङ्गुष्ठमात्रः अङ्गुष्ठपरिमाणः । अङ्गुष्ठपरिमाणं हृदयपुण्डरीकं तच्छिद्रवर्त्यन्तःकरणोपाधिरङ्गुष्ठमात्रः अङ्गुष्ठमात्रवंशपर्वमध्यवर्त्यम्बरवत् । पुरुषः पूर्णमनेन सर्वमिति । मध्ये आत्मनि शरीरे तिष्ठति यः तम् आत्मानम् ईशानं भूतभव्यस्य विदित्वा, न तत इत्यादि पूर्ववत् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - पुनरपि तदेवे</summary>
@@ -2629,8 +3398,18 @@ NOTE: Tranlsation and commentary is missing from the book. The alternate transla
 इति श्रीमत्परमहंसपरिव्राजकाचार्य श्रीमच्छुद्धानन्दपूज्यपादशिष्यानन्दज्ञानविरचिते काठकोपनिषद्भाष्यव्याख्याने द्वितीयाध्याये प्रथमवल्ली समाप्ता ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V13_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अङ्गुष्ठमात्रः पुरुषो ज्योतिरिवाधूमकः ।
+ईशानो भूतभव्यस्य स एवाद्य स उ श्वः । एतद्वै तत् ॥ १३ ॥
+किञ्च, अङ्गुष्ठमात्रः पुरुषः ज्योतिरिव अधूमकः, अधूमकमिति युक्तं ज्योतिःपरत्वात् । यस्त्वेवं लक्षितो योगिभिर्हृदये ईशानः भूतभव्यस्य स एव नित्यः कूटस्थः अद्य इदानीं प्राणिषु वर्तमानः स उ श्वोऽपि वर्तिष्यते, नान्यस्तत्समोऽन्यश्च जनिष्यत इत्यर्थः । अनेन ‘नायमस्तीति चैके’(क. उ. १ । १ । २०) इत्ययं पक्षो न्यायतोऽप्राप्तोऽपि स्ववचनेन श्रुत्या प्रत्युक्तः, तथा क्षणभङ्गवादश्च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Moreover, the aṅguṣṭhamātraḥ puruṣaḥ, the Puruṣa (the all-pervasive entity) of the size of a thumb, is jyotiḥ iva adhūmakaḥ, like a smokeless light. Adhūmakaḥ should rather be adhūmakam, since it qualifies jyotiḥ (which is neuter). He, who is perceived as such by the Yogis in their hearts, is the īśānaḥ bhūtabhavyasya, lord of the past and the future. Saḥ, He, the eternal and unchanging; exists adya, now, in all beings; u and; saḥ, He, will exist; śvaḥ, even tomorrow. The idea is that none equals Him now, nor will any be born in future (to do so). Though one of the alternatives, viz "Some say that He does not exist (after death)" (Ka. I.i.20), cannot logically arise, yet hereby it is refuted by the Upaniṣad itself in its own words, and so also is dismissed the theory of momentary existence.
@@ -2643,15 +3422,24 @@ That Puruṣa, of the size of a thumb, is like a light without smoke, lord of th
 NOTE: Tranlsation and commentary is missing from the book. The alternate translation for the verse presented above is from Swami Paramananda.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अङ्गुष्ठमात्रः पुरुषो ज्योतिरिवाधूमकः ।
 ईशानो भूतभव्यस्य स एवाद्य स उ श्वः । एतद्वै तत् ॥ १३ ॥
 किञ्च, अङ्गुष्ठमात्रः पुरुषः ज्योतिरिव अधूमकः, अधूमकमिति युक्तं ज्योतिःपरत्वात् । यस्त्वेवं लक्षितो योगिभिर्हृदये ईशानः भूतभव्यस्य स एव नित्यः कूटस्थः अद्य इदानीं प्राणिषु वर्तमानः स उ श्वोऽपि वर्तिष्यते, नान्यस्तत्समोऽन्यश्च जनिष्यत इत्यर्थः । अनेन ‘नायमस्तीति चैके’(क. उ. १ । १ । २०) इत्ययं पक्षो न्यायतोऽप्राप्तोऽपि स्ववचनेन श्रुत्या प्रत्युक्तः, तथा क्षणभङ्गवादश्च ।
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V14_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथोदकं दुर्गे वृष्टं पर्वतेषु विधावति ।
+एवं धर्मान्पृथक्पश्यंस्तानेवानुविधावति ॥ १४ ॥
+पुनरपि भेददर्शनापवादं ब्रह्मण आह — यथा उदकं दुर्गे दुर्गमे देशे उच्छ्रिते वृष्टं सिक्तं पर्वतेषु पर्ववत्सु निम्नप्रदेशेषु विधावति विकीर्णं सद्विनश्यति, एवं धर्मान् आत्मनोऽभिन्नान् पृथक् पश्यन् पृथगेव प्रतिशरीरं पश्यन् तानेव शरीरभेदानुवर्तिनः अनुविधावति । शरीरभेदमेव पृथक् पुनः पुनः प्रतिपद्यत इत्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 The Upaniṣad again presents a refutation of the perception of difference with regard to Brahman:
@@ -2668,15 +3456,24 @@ As rain water, (falling) on the mountain top, runs down over the rocks on all si
 NOTE: Tranlsation and commentary is missing from the book. The alternate translation for the verse presented above is from Swami Paramananda.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यथोदकं दुर्गे वृष्टं पर्वतेषु विधावति ।
 एवं धर्मान्पृथक्पश्यंस्तानेवानुविधावति ॥ १४ ॥
 पुनरपि भेददर्शनापवादं ब्रह्मण आह — यथा उदकं दुर्गे दुर्गमे देशे उच्छ्रिते वृष्टं सिक्तं पर्वतेषु पर्ववत्सु निम्नप्रदेशेषु विधावति विकीर्णं सद्विनश्यति, एवं धर्मान् आत्मनोऽभिन्नान् पृथक् पश्यन् पृथगेव प्रतिशरीरं पश्यन् तानेव शरीरभेदानुवर्तिनः अनुविधावति । शरीरभेदमेव पृथक् पुनः पुनः प्रतिपद्यत इत्यर्थः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V15_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथोदकं शुद्धे शुद्धमासिक्तं तादृगेव भवति । एवं मुनेर्विजानत आत्मा भवति गौतम ॥ १५ ॥
+अस्य पुनर्विद्यावतो विध्वस्तोपाधिकृतभेददर्शनस्य विशुद्धविज्ञानघनैकरसमद्वयमात्मानं पश्यतो विजानतो मुनेर्मननशीलस्यात्मस्वरूपं कथं सम्भवतीति, उच्यते — यथा उदकं शुद्धे प्रसन्ने शुद्धं प्रसन्नम् आसिक्तं प्रक्षिप्तम् एकरसमेव नान्यथा, तादृगेव भवति आत्माप्येवमेव भवति एकत्वं विजानतो मुनेः मननशीलस्य हे गौतम । तस्मात्कुतार्किकभेददृष्टिं नास्तिककुदृष्टिं चोज्झित्वा मातृपितृसहस्रेभ्योऽपि हितैषिणा वेदेनोपदिष्टमात्मैकत्वदर्शनं शान्तदर्पैरादरणीयमित्यर्थः ॥
+इति चतुर्थवल्लीभाष्यम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Yathā, as; śuddham udakam, pure water; āsiktam, being poured; śuddhe, on pure (water); bhavati, becomes; tādṛk eva, of that kind only, of the same quality and not anything else; ātmā, the Self, too; bhavati, becomes; evam, so; vijānataḥ, of one who knows—realises unity; muneḥ, of one who deliberates; O Gautama. Therefore, giving up the perception of duality that bad logicians have and the erroneous notions that the non-believers entertain, the people whose pride has been quelled should eagerly seek after the realisation of the unity of the Self, that is inculcated by the Vedas that are more beneficent than thousands of fathers and mothers. This is the idea.
@@ -2692,17 +3489,26 @@ Com.—But how becomes the atman of a thinker who has acquired knowledge, whose 
 Here ends the Fourth Part.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यथोदकं शुद्धे शुद्धमासिक्तं तादृगेव भवति । एवं मुनेर्विजानत आत्मा भवति गौतम ॥ १५ ॥
 अस्य पुनर्विद्यावतो विध्वस्तोपाधिकृतभेददर्शनस्य विशुद्धविज्ञानघनैकरसमद्वयमात्मानं पश्यतो विजानतो मुनेर्मननशीलस्यात्मस्वरूपं कथं सम्भवतीति, उच्यते — यथा उदकं शुद्धे प्रसन्ने शुद्धं प्रसन्नम् आसिक्तं प्रक्षिप्तम् एकरसमेव नान्यथा, तादृगेव भवति आत्माप्येवमेव भवति एकत्वं विजानतो मुनेः मननशीलस्य हे गौतम । तस्मात्कुतार्किकभेददृष्टिं नास्तिककुदृष्टिं चोज्झित्वा मातृपितृसहस्रेभ्योऽपि हितैषिणा वेदेनोपदिष्टमात्मैकत्वदर्शनं शान्तदर्पैरादरणीयमित्यर्थः ॥
 इति चतुर्थवल्लीभाष्यम् ॥
-
+</details>
 </details>
 
 ## द्वितीयोऽध्यायः पञ्चमी वल्ली
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V01_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पुरमेकादशद्वारमजस्यावक्रचेतसः ।
+अनुष्ठाय न शोचति विमुक्तश्च विमुच्यते । एतद्वै तत् ॥ १ ॥
+पुनरपि प्रकारान्तरेण ब्रह्मतत्त्वनिर्धारणार्थोऽयमारम्भः, दुर्विज्ञेयत्वाद्ब्रह्मणः — पुरं पुरमिव पुरम् । द्वारद्वारपालाधिष्ठात्राद्यनेकपुरोपकरणसम्पत्तिदर्शनात् शरीरं पुरम् । पुरं च सोपकरणं स्वात्मना असंहतस्वतन्त्रस्वाम्यर्थं दृष्टम् । तथेदं पुरसामान्यादनेकोपकरणसंहतं शरीरं स्वात्मना असंहतराजस्थानीयस्वाम्यर्थं भवितुमर्हति । तच्चेदं शरीराख्यं पुरम् एकादशद्वारम् ; एकादश द्वाराण्यस्य — सप्त शीर्षण्यानि, नाभ्या सहार्वाञ्चि त्रीणि, शिरस्येकम् , तैरेकादशद्वारं पुरम् । कस्य ? अजस्य जन्मादिविक्रियारहितस्यात्मनो राजस्थानीयस्य पुरधर्मविलक्षणस्य । अवक्रचेतसः अवक्रम् अकुटिलमादित्यप्रकाशवन्नित्यमेवावस्थितमेकरूपं चेतो विज्ञानमस्येति अवक्रचेताः तस्यावक्रचेतसः राजस्थानीयस्य ब्रह्मणः यस्येदं पुरं तं परमेश्वरं पुरस्वामिनम् अनुष्ठाय ध्यात्वा । ध्यानं हि तस्यानुष्ठानं सम्यग्विज्ञानपूर्वकम् । तं सर्वैषणाविनिर्मुक्तः सन्समं सर्वभूतस्थं ध्यात्वा न शोचति । तद्विज्ञानादभयप्राप्तेः शोकावसराभावात्कुतो भयेक्षा । इहैवाविद्याकृतकामकर्मबन्धनैर्विमुक्तो भवति । विमुक्तश्च सन्विमुच्यते ; पुनः शरीरं न गृह्णातीत्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 As Brahman is difficult to know, this is a fresh commencement for ascertaining in another way the reality that It is:
@@ -2720,12 +3526,11 @@ Shankara’s Commentary:
 Com.—As Brahman is not easily knowable, this if commenced for the purpose of ascertaining the entity of the Brahman, again by another method. City] being like a city, this body is called a city, because we find in it the appendages of a city such as gatekeepers, their controllers, etc.; a city with all its appendages has been found to exist, for an owner independent of it and not mixed up with it; similarly, from its resemblance to a city, the body, a bundle of many appendages, must exist for an owner occupying the place of a king and not mixed up with it; and this city named body has eleven gates; seven in the head, and three lower down including the navel and one at the top of the head; whose this is, i.e., of the unborn] of the atman not subject to modifications such as birth, etc., occupying the place of the king and dissimilar in its properties to the city; avakra chetasah: whose chetah, i.e., knowledge is not crooked and eternally existent like the splendour of the sun and uniform, i.e., of the Brahman occupying the place of the king; contemplating on that Paramesvara, highest Lord, the owner of the city; for the word anushthanam here means the contemplation of him leading to sound knowledge or realisation of him contemplating on him, as living equally in all things, one does not grieve, being freed from all desire; fearlessness being attained by knowing him, there being no occasion for grief, whence could he fear? Even here, he becomes freed from the ties of desire and karma induced by ignorance and being thus freed, he becomes free, i.e., does not enter a body again.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 पुरमेकादशद्वारमजस्यावक्रचेतसः ।
 अनुष्ठाय न शोचति विमुक्तश्च विमुच्यते । एतद्वै तत् ॥ १ ॥
 पुनरपि प्रकारान्तरेण ब्रह्मतत्त्वनिर्धारणार्थोऽयमारम्भः, दुर्विज्ञेयत्वाद्ब्रह्मणः — पुरं पुरमिव पुरम् । द्वारद्वारपालाधिष्ठात्राद्यनेकपुरोपकरणसम्पत्तिदर्शनात् शरीरं पुरम् । पुरं च सोपकरणं स्वात्मना असंहतस्वतन्त्रस्वाम्यर्थं दृष्टम् । तथेदं पुरसामान्यादनेकोपकरणसंहतं शरीरं स्वात्मना असंहतराजस्थानीयस्वाम्यर्थं भवितुमर्हति । तच्चेदं शरीराख्यं पुरम् एकादशद्वारम् ; एकादश द्वाराण्यस्य — सप्त शीर्षण्यानि, नाभ्या सहार्वाञ्चि त्रीणि, शिरस्येकम् , तैरेकादशद्वारं पुरम् । कस्य ? अजस्य जन्मादिविक्रियारहितस्यात्मनो राजस्थानीयस्य पुरधर्मविलक्षणस्य । अवक्रचेतसः अवक्रम् अकुटिलमादित्यप्रकाशवन्नित्यमेवावस्थितमेकरूपं चेतो विज्ञानमस्येति अवक्रचेताः तस्यावक्रचेतसः राजस्थानीयस्य ब्रह्मणः यस्येदं पुरं तं परमेश्वरं पुरस्वामिनम् अनुष्ठाय ध्यात्वा । ध्यानं हि तस्यानुष्ठानं सम्यग्विज्ञानपूर्वकम् । तं सर्वैषणाविनिर्मुक्तः सन्समं सर्वभूतस्थं ध्यात्वा न शोचति । तद्विज्ञानादभयप्राप्तेः शोकावसराभावात्कुतो भयेक्षा । इहैवाविद्याकृतकामकर्मबन्धनैर्विमुक्तो भवति । विमुक्तश्च सन्विमुच्यते ; पुनः शरीरं न गृह्णातीत्यर्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - पुनरपीति ।</summary>
@@ -2737,8 +3542,18 @@ Com.—As Brahman is not easily knowable, this if commenced for the purpose of a
 भूयोऽपि पथ्यं वक्तव्यमिति न्यायेनोपायान्तरेण ब्रह्म ज्ञाप्यते तत्रोपाया एव भिद्यन्ते नोपेयस्य भेदोऽस्तीति । पुरेणासंहतत्वं स्वामिनः पुरोपचयापचयाभ्यामुपचयापचयराहित्यम् । तत्सत्ताप्रतीतिमन्तरेण सत्ताप्रतीतिमत्त्वं स्वातन्त्र्यम् ॥ १ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V02_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+हंसः शुचिषद्वसुरन्तरिक्षसद्धोता वेदिषदतिथिर्दुरोणसत् ।
+नृषद्वरसदृतसद्व्योमसदब्जा गोजा ऋतजा अद्रिजा ऋतं बृहत् ॥ २ ॥
+स तु नैकपुरवर्त्येवात्मा किं तर्हि सर्वपुरवर्ती । कथम् ? हंसः हन्ति गच्छतीति । शुचिषत् शुचौ दिवि आदित्यात्मना सीदतीति । वसुः वासयति सर्वानिति । वाय्वात्मना अन्तरिक्षे सीदतीति अन्तरिक्षसत् । होता अग्निः, ‘अग्निर्वै होता’ इति श्रुतेः । वेद्यां पृथिव्यां सीदतीति वेदिषत् , ‘इयं वेदिः परोऽन्तः पृथिव्याः’(ऋ. मं. १ । २२ । १६४ । ३५) इति मन्त्रवर्णात् । अतिथिः सोमः सन् दुरोणे कलशे सीदतीति दुरोणसत् । ब्राह्मणोऽतिथिरूपेण वा दुरोणेषु गृहेषु सीदतीति दुरोणसत् । नृषत् नृषु मनुष्येषु सीदतीति नृषत् । वरसत् वरेषु देवेषु सीदतीति वरसत् । ऋतसत् ऋतं सत्यं यज्ञो वा, तस्मिन् सीदतीति ऋतसत् । व्योमसत् व्योम्नि आकाशे सीदतीति व्योमसत् । अब्जाः अप्सु शङ्खशुक्तिमकरादिरुपेण जायत इति अब्जाः । गोजाः गवि पृथिव्यां व्रीहियवादिरूपेण जायत इति गोजाः । ऋतजाः यज्ञाङ्गरूपेण जायत इति ऋतजाः । अद्रिजाः पर्वतेभ्यो नद्यादिरूपेण जायत इति अद्रिजाः । सर्वात्मापि सन् ऋतम् अवितथस्वभाव एव । बृहत् महान् , सर्वकारणत्वात् । यदाप्यादित्य एव मन्त्रेणोच्यते तदाप्यात्मस्वरूपत्वमादित्यस्याङ्गीकृतमिति ब्रह्मणि व्याख्यानेऽप्यविरोधः । सर्वव्याप्येक एवात्मा जगतः, नात्मभेद इति मन्त्रार्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 (As) haṁsaḥ, a mover—derived from the root han, meaning to go; He is śuciṣat—derived from śuci, pure, and sad, to live—a dweller, as the sun, in heaven which is pure. As vasuḥ—derived from the causative form of the root vas, meaning to provide dwelling for—as all-pervasive air; He is antarikṣasad, a dweller in the intermediate space. As hotā (meaning) fire—because of the Vedic text, "Fire, indeed, is hotā" (Cityupaniṣad, III. 1., VII. 1); (He is) vediṣat derived from the root sad—a resider on the vedi, i.e. earth—because of the mantra which begins with, "This vedi (sacrificial altar) is the highest state of the earth" (Ṛ. II.iii.20). Atithiḥ (san), as the Soma juice, (He is) duroṇasat, a dweller in a jar (duroṇa); or as a Brāhmaṇa guest, He dwells in houses (duroṇa). (He is) nṛṣat, a dweller among men; varasat, a dweller among the adorable ones—the gods; ṛtasat, a dweller in ṛta, i.e. truth or sacrifice; vyomasat, a dweller in ākāśa (space); abjāḥ—derived from ap (water) and jā (to be born)—born in water, as conch, mother of pearl, makara (a sea animal), etc.; gojāḥ, born on earth (go), as paddy, barley, etc.; ṛtajāḥ, born in the sacrifice, (ṛta), as its appendages; adrijāḥ, born from mountains (adri), as rivers etc.; although He is the Self of all, He is verily ṛtam, unchanging in nature; (and) bṛhat, great—being the cause of all. Even if it be a fact that the sun is spoken of in this verse (and not the Self), still, as the sun is regarded in reality as the Self, there is no contradiction with the brāhmaṇa which explains that way.footnote{"In the brāhmaṇa portion of the Veda this verse is explained thus: 'That sun is the haṁsaḥ śuciṣat.' But there is a mantra which says, 'The sun is the Self of all that moves and does not move', (Ṛ. I. cxv. 1; Ai. II.iii.3) from which it is known that the sun symbolises the all-perva-sive Consciousness."—A.G.} The meaning of this verse is that the world has but one Self which is all-pervasive, and that there is no plurality of selves.
@@ -2752,12 +3567,11 @@ Shankara’s Commentary:
 Com.—And he the atman does not live in the city of one body alone; but he lives in all cities. How hamsah ] one who moves; suchishat ] dwelling in heaven as the sun. Vasuh, one who animates all; dwells in the inter-space, as wind; hota ] fire, according to the sruti ‘fire indeed is hota;’ Vedishat ] dwelling in Vedi or earth, according to the srutis ‘ this Vedi is the supreme nature of earth,’ etc. Atithih ] somah. Duronasat ] dwelling in Durona, i.e., vessel; or a Brahmin dwelling in the house (Durona) as a guest (atithih); nrishat ] dwelling in men; Varasat ] dwelling in betters, i.e., the Devas. Ritasat dwelling in rita, i.e., truth or sacrifice; Vyomasat dwelling in Vyoma, i.e., akasa, Abjah ] those born in water, in the form of conch, mother of pearl, whale, etc.; gojah ] those born of the earth in the form of corn, grain, etc.; ritajah, those born in the form of appendages ta sacrifice; adrijah ] those born of mountains in the form of rivers, etc.; though the atman of all, he is ritam, i.e., of unchanging nature. Brihat, great, being the cause of all; even when the sun alone is described by the mantra, even then, from the fact that the sun is accepted as atman in his nature, there is no conflict in this commentary. The meaning of the mantra is that the atman of the universe is only one and all-pervading and there is no difference in the atman.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 हंसः शुचिषद्वसुरन्तरिक्षसद्धोता वेदिषदतिथिर्दुरोणसत् ।
 नृषद्वरसदृतसद्व्योमसदब्जा गोजा ऋतजा अद्रिजा ऋतं बृहत् ॥ २ ॥
 स तु नैकपुरवर्त्येवात्मा किं तर्हि सर्वपुरवर्ती । कथम् ? हंसः हन्ति गच्छतीति । शुचिषत् शुचौ दिवि आदित्यात्मना सीदतीति । वसुः वासयति सर्वानिति । वाय्वात्मना अन्तरिक्षे सीदतीति अन्तरिक्षसत् । होता अग्निः, ‘अग्निर्वै होता’ इति श्रुतेः । वेद्यां पृथिव्यां सीदतीति वेदिषत् , ‘इयं वेदिः परोऽन्तः पृथिव्याः’(ऋ. मं. १ । २२ । १६४ । ३५) इति मन्त्रवर्णात् । अतिथिः सोमः सन् दुरोणे कलशे सीदतीति दुरोणसत् । ब्राह्मणोऽतिथिरूपेण वा दुरोणेषु गृहेषु सीदतीति दुरोणसत् । नृषत् नृषु मनुष्येषु सीदतीति नृषत् । वरसत् वरेषु देवेषु सीदतीति वरसत् । ऋतसत् ऋतं सत्यं यज्ञो वा, तस्मिन् सीदतीति ऋतसत् । व्योमसत् व्योम्नि आकाशे सीदतीति व्योमसत् । अब्जाः अप्सु शङ्खशुक्तिमकरादिरुपेण जायत इति अब्जाः । गोजाः गवि पृथिव्यां व्रीहियवादिरूपेण जायत इति गोजाः । ऋतजाः यज्ञाङ्गरूपेण जायत इति ऋतजाः । अद्रिजाः पर्वतेभ्यो नद्यादिरूपेण जायत इति अद्रिजाः । सर्वात्मापि सन् ऋतम् अवितथस्वभाव एव । बृहत् महान् , सर्वकारणत्वात् । यदाप्यादित्य एव मन्त्रेणोच्यते तदाप्यात्मस्वरूपत्वमादित्यस्याङ्गीकृतमिति ब्रह्मणि व्याख्यानेऽप्यविरोधः । सर्वव्याप्येक एवात्मा जगतः, नात्मभेद इति मन्त्रार्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यदाऽप्यादित्य एवेति ।</summary>
@@ -2769,8 +3583,18 @@ Com.—And he the atman does not live in the city of one body alone; but he live
 सूर्य आत्मा जगतस्तस्थुषश्चेति मन्त्रान्मण्डलोपलक्षितस्य चिद्धातोरिष्यत एव सर्वात्मत्वमित्यर्थः ॥ २ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V03_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ऊर्ध्वं प्राणमुन्नयति अपानं प्रत्यगस्यति ।
+मध्ये वामनमासीनं विश्वे देवा उपासते ॥ ३ ॥
+आत्मनः स्वरूपाधिगमे लिङ्गमुच्यते — ऊर्ध्वं हृदयात् प्राणं प्राणवृत्तिं वायुम् उन्नयति ऊर्ध्वं गमयति । तथा अपानं प्रत्यक् अधः अस्यति क्षिपति यः इति वाक्यशेषः । तं मध्ये हृदयपुण्डरीकाकाशे आसीनं बुद्धावभिव्यक्तं विज्ञानप्रकाशनं वामनं वननीयं सम्भजनीयं विश्वे सर्वे देवाः चक्षुरादयः प्राणाः रूपादिविज्ञानं बलिमुपाहरन्तो विश इव राजानम् उपासते तादर्थ्येनानुपरतव्यापारा भवन्तीत्यर्थः । यदर्था यत्प्रयुक्ताश्च सर्वे वायुकरणव्यापाराः, सोऽन्यः सिद्ध इति वाक्यार्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 A (logical) basis is being provided for comprehending the nature of the Self:
@@ -2786,12 +3610,11 @@ Shankara’s Commentary:
 Com.—In realising the existence of the atman an evidence is offered—Upwards] from the heart. Praba ] the wind, whose function is connected with breath. Unnayati ] leads upwards. Similarly casts the apana downwards. The word yah (who), should be supplied to complete the sentence. Him seated in the middle, i.e., in the akas of the lotus of the heart, with the light of knowledge clearly shining in the intellect and worthy of worship, all the Devas, i.e., the senses, the eyes and the rest propitiate, by bringing in the perceptions of form, etc., as the subjects please the king, by offerings, i.e., they are uninterruptedly active on his account. The drift of the text is that there is another on whose behalf and by whom is directed all the activity of the winds and the senses.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 ऊर्ध्वं प्राणमुन्नयति अपानं प्रत्यगस्यति ।
 मध्ये वामनमासीनं विश्वे देवा उपासते ॥ ३ ॥
 आत्मनः स्वरूपाधिगमे लिङ्गमुच्यते — ऊर्ध्वं हृदयात् प्राणं प्राणवृत्तिं वायुम् उन्नयति ऊर्ध्वं गमयति । तथा अपानं प्रत्यक् अधः अस्यति क्षिपति यः इति वाक्यशेषः । तं मध्ये हृदयपुण्डरीकाकाशे आसीनं बुद्धावभिव्यक्तं विज्ञानप्रकाशनं वामनं वननीयं सम्भजनीयं विश्वे सर्वे देवाः चक्षुरादयः प्राणाः रूपादिविज्ञानं बलिमुपाहरन्तो विश इव राजानम् उपासते तादर्थ्येनानुपरतव्यापारा भवन्तीत्यर्थः । यदर्था यत्प्रयुक्ताश्च सर्वे वायुकरणव्यापाराः, सोऽन्यः सिद्ध इति वाक्यार्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - आत्मनः स्वरूपाधिगम इत्यादिना ।</summary>
@@ -2803,8 +3626,18 @@ Com.—In realising the existence of the atman an evidence is offered—Upwards]
 सर्वे प्राणकरणव्यापाराश्चेतनार्थास्तत्प्रयुक्ता भवितुमर्हन्ति जडचेष्टात्वाद्रथचेष्टावदित्यर्थः ॥ ३ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V04_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अस्य विस्रंसमानस्य शरीरस्थस्य देहिनः ।
+देहाद्विमुच्यमानस्य किमत्र परिशिष्यते । एतद्वै तत् ॥ ४ ॥
+किञ्च, अस्य शरीरस्थस्य आत्मनः विस्रंसमानस्य भ्रंशमानस्य देहिनो देहवतः । विस्रंसनशब्दार्थमाह — देहाद्विमुच्यमानस्येति । किमत्र परिशिष्यते प्राणादिकलापे न किञ्चन परिशिष्यते ; अत्र देहे पुरस्वामिविद्रवण इव पुरवासिनां यस्यात्मनोऽपगमे क्षणमात्रात्कार्यकरणकलापरूपं सर्वमिदं हतबलं विध्वस्तं भवति विनष्टं भवति, सोऽन्यः सिद्ध आत्मा ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Moreover, asya dehinaḥ śarīrasthasya, of this embodied one (the Self) that is in the body; visraṁsamānasya, as It gets loosened, detached. The meaning of the word visraṁsana (loosening) is being given: dehād vimucyamānasya, as It gets freed from the body, kim atra pariśiṣyate, what else remains here--in this group of vital force etc.?footnote{This is according to the reading, prāṇādikalāpe. If the reading is prāṇādikalāpaḥ, the meaning will be "nothing of the group of prāṇa etc. remains".} Nothing remains here in this body. That Self is proved to be different (from the body etc.), on whose departure all this aggregate of body and senses becomes instantaneously powerless, defunct, and destroyed, just as it happens in the case of the citizens when the lord of the city retreats.
@@ -2820,12 +3653,11 @@ Shankara’s Commentary:
 Com.—Again, of this atman in the body, visramsamanasya ] escaping. Dehinah ] embodied. The meaning of the word visramsamana is explained by the expression dehat vimuchyamanasya (being free from the body); what here remains? nothing of the whole lot of prana, etc., remains. Here] in the body; the atman, on whose leaving the body, all this lot of effects and causes becomes in an instant enervated, destroyed and defunct, as in the case of the inhabitants of a city, when the lord of the city, is driven out of it, has been established to be some other than all this.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अस्य विस्रंसमानस्य शरीरस्थस्य देहिनः ।
 देहाद्विमुच्यमानस्य किमत्र परिशिष्यते । एतद्वै तत् ॥ ४ ॥
 किञ्च, अस्य शरीरस्थस्य आत्मनः विस्रंसमानस्य भ्रंशमानस्य देहिनो देहवतः । विस्रंसनशब्दार्थमाह — देहाद्विमुच्यमानस्येति । किमत्र परिशिष्यते प्राणादिकलापे न किञ्चन परिशिष्यते ; अत्र देहे पुरस्वामिविद्रवण इव पुरवासिनां यस्यात्मनोऽपगमे क्षणमात्रात्कार्यकरणकलापरूपं सर्वमिदं हतबलं विध्वस्तं भवति विनष्टं भवति, सोऽन्यः सिद्ध आत्मा ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - किं चास्येति ॥ ४ ॥</summary>
@@ -2835,8 +3667,18 @@ Com.—Again, of this atman in the body, visramsamanasya ] escaping. Dehinah ] e
 किं चास्येति ॥ ४ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V05_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न प्राणेन नापानेन मर्त्यो जीवति कश्चन ।
+इतरेण तु जीवन्ति यस्मिन्नेतावुपाश्रितौ ॥ ५ ॥
+स्यान्मतं प्राणापानाद्यपगमादेवेदं विध्वस्तं भवति न तु व्यतिरिक्तात्मापगमात् , प्राणादिभिरेवेह मर्त्यो जीवतीति ; नैतदस्ति — न प्राणेन नापानेन चक्षुरादिना वा मर्त्यः मनुष्यो देहवान् कश्चन जीवति न कोऽपि जीवति । न ह्येषां परार्थानां संहत्यकारित्वाज्जीवनहेतुत्वमुपपद्यते । स्वार्थेनासंहतेन परेण संहतानामवस्थानं न दृष्टं केनचिदप्रयुक्तं यथा गृहादीनां लोके ; तथा प्राणादीनामपि संहतत्वाद्भवितुमर्हति । अत इतरेण तु इतरेणैव संहतप्राणादिविलक्षणेन तु सर्वे संहताः सन्तः जीवन्ति प्राणान्धारयन्ति । यस्मिन् संहतविलक्षणे आत्मनि सति परस्मिन् एतौ प्राणापानौ चक्षुरादिभिः संहतौ उपाश्रितौ यस्यासंहतस्यार्थे प्राणापानादिः सर्वं व्यापारं कुर्वन्वर्तते संहतः सन् स ततोऽन्यः सिद्ध इत्यभिप्रायः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Na prāṇena na apānena, neither through the function of exhaling nor through that of inhaling—nor by the eye and the rest; kaḥ cana martyaḥ, any human being; jīvati, lives—nobody lives. Inasmuch as these are meant for somebody else and act jointly, they cannot be the source of life. Composite things like houses etc., are not seen to exist in this world, unless this existence is brought about by someone for his own benefit, who is not part of the assemblage. This should be so in the case of prāṇa etc. too, since they also form a combination. Therefore all these jīvanti, live, maintain life, having been combined by someone else who is dissimilar to the prāṇa etc., that constitute the group. Yasmin, that on which—that Self, true and supreme, and distinct from the combination, on which; etau these two—prāṇa and apāna, in combination with eye etc.; upāśritau, are dependent;footnote{Or—Yasmin (sati) whose existence—the existence of which Self, supreme and distinct from the combination—being taken for granted; etau upāśritau, these two get supported.} and for the benefit of which uncombined Self, prāṇa, apāna, etc. exist as a combination, performing their own functions; that Self is established to be distinct from them. This is the purport.
@@ -2850,12 +3692,11 @@ Shankara’s Commentary:
 Com.—The theory may be urged ‘that the body becomes destroyed only by the exit of prana, apana, etc., and not by the exit of the atman distinct from these; for, man lives only by prana and the rest’. This is not so; not by prana, not by apana, not by the eyes, etc., does a mortal having a body live. These acting jointly for the benefit of some other cannot be the source of life. The existence of houses, etc., composite in their nature, has not been seen in the world to be undirected by some other not connected with them, for whose benefit they exist; so also, it should be in the case of the combination of prana and the rest. Therefore, it is by some other alone, dissimilar to the combination of prapa and the rest, all these combined maintain their life. On which atman, dissimilar to those combined, the really existent and the highest, these two prana, and apana combined with the eyes and the rest, depend and for the benefit of whom (not so combined) prana, apana and the rest perform their functions in combination, he is established to be other than they.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 न प्राणेन नापानेन मर्त्यो जीवति कश्चन ।
 इतरेण तु जीवन्ति यस्मिन्नेतावुपाश्रितौ ॥ ५ ॥
 स्यान्मतं प्राणापानाद्यपगमादेवेदं विध्वस्तं भवति न तु व्यतिरिक्तात्मापगमात् , प्राणादिभिरेवेह मर्त्यो जीवतीति ; नैतदस्ति — न प्राणेन नापानेन चक्षुरादिना वा मर्त्यः मनुष्यो देहवान् कश्चन जीवति न कोऽपि जीवति । न ह्येषां परार्थानां संहत्यकारित्वाज्जीवनहेतुत्वमुपपद्यते । स्वार्थेनासंहतेन परेण संहतानामवस्थानं न दृष्टं केनचिदप्रयुक्तं यथा गृहादीनां लोके ; तथा प्राणादीनामपि संहतत्वाद्भवितुमर्हति । अत इतरेण तु इतरेणैव संहतप्राणादिविलक्षणेन तु सर्वे संहताः सन्तः जीवन्ति प्राणान्धारयन्ति । यस्मिन् संहतविलक्षणे आत्मनि सति परस्मिन् एतौ प्राणापानौ चक्षुरादिभिः संहतौ उपाश्रितौ यस्यासंहतस्यार्थे प्राणापानादिः सर्वं व्यापारं कुर्वन्वर्तते संहतः सन् स ततोऽन्यः सिद्ध इत्यभिप्रायः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - स्यान्मतमिति ।</summary>
@@ -2875,8 +3716,18 @@ Com.—The theory may be urged ‘that the body becomes destroyed only by the ex
 कादाचित्कस्य प्राणशरीरसंयोगस्य स्वभावतोऽनुपपत्तेः सङ्घातस्य च लोके परप्रयुक्तस्यैव दर्शनाद्भवितव्यमन्येन सङ्घातप्रयोजकेनेत्यर्थः ॥ ५ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V06_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+हन्त त इदं प्रवक्ष्यामि गुह्यं ब्रह्म सनातनम् ।
+यथा च मरणं प्राप्य आत्मा भवति गौतम ॥ ६ ॥
+हन्तेदानीं पुनरपि ते तुभ्यम् इदं गुह्यं गोप्यं ब्रह्म सनातनं चिरन्तनं प्रवक्ष्यामि । यद्विज्ञानात्सर्वसंसारोपरमो भवति, अविज्ञानाच्च यस्य मरणं प्राप्य यथा च आत्मा भवति यथा आत्मा संसरति तथा शृणु हे गौतम ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Hanta, well, now again; te, to you; pravakṣyāmi, I shall tell; idam, this; guhyam, secret; sanātanam brahma, everlasting Brahman; through knowledge of which comes about a cessation of all worldly existence, and through ignorance of which, maraṇaṁ prāpya, attaining death; yathā, how; ātmā, the soul; bhavati, becomes—how It transmigrates; that you hear, O Gautama.
@@ -2890,12 +3741,11 @@ Shankara’s Commentary:
 Com.—I will now explain to thee again this secret ancient Brahman by whose knowledge cessation of all samsara results and not knowing which, how after death the atman travels in samsara. Listen, Oh Gautama.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 हन्त त इदं प्रवक्ष्यामि गुह्यं ब्रह्म सनातनम् ।
 यथा च मरणं प्राप्य आत्मा भवति गौतम ॥ ६ ॥
 हन्तेदानीं पुनरपि ते तुभ्यम् इदं गुह्यं गोप्यं ब्रह्म सनातनं चिरन्तनं प्रवक्ष्यामि । यद्विज्ञानात्सर्वसंसारोपरमो भवति, अविज्ञानाच्च यस्य मरणं प्राप्य यथा च आत्मा भवति यथा आत्मा संसरति तथा शृणु हे गौतम ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - हन्तेदानीमिति ॥ ६ - ७ - ८ ॥</summary>
@@ -2905,8 +3755,18 @@ Com.—I will now explain to thee again this secret ancient Brahman by whose kno
 हन्तेदानीमिति ॥ ६ - ७ - ८ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V07_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+योनिमन्ये प्रपद्यन्ते शरीरत्वाय देहिनः ।
+स्थाणुमन्येऽनुसंयन्ति यथाकर्म यथाश्रुतम् ॥ ७ ॥
+योनिं योनिद्वारं शुक्रबीजसमन्विताः सन्तः अन्ये केचिदविद्यावन्तो मूढाः प्रपद्यन्ते शरीरत्वाय शरीरग्रहणार्थं देहिनः देहवन्तः योनिं प्रविशन्तीत्यर्थः । स्थाणुं वृक्षादिस्थावरभावम् अन्ये अत्यन्ताधमा मरणं प्राप्य अनुसंयन्ति अनुगच्छन्ति । यथाकर्म यद्यस्य कर्म तद्यथाकर्म यैर्यादृशं कर्म इह जन्मनि कृतं तद्वशेनेत्येतत् । तथा यथाश्रुतं यादृशं च विज्ञानमुपार्जितं तदनुरूपमेव शरीरं प्रतिपद्यन्त इत्यर्थः ; ‘यथाप्रज्ञं हि सम्भवाः’(ऐ. आ. २ । ३ । २) इति श्रुत्यन्तरात् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Anye dehinaḥ, some souls—some ignorant fools; śarīratvāya, for assuming bodies; yonim prapadyante, enter into the womb. Anye, others—the extremely inferior ones; after death, anusaṁyanti, follow; sthāṇum, the state of motionless things like trees etc.; yathākarma, in accordance as each one's work is—i.e. under the impulsion of the (fruits of) works they have accomplished in this life; similarly, too, yathāśrutam, in conformity with the nature of knowledge acquired. The idea is that they take bodies accordingly; for another Vedic text says; "Creatures are born in accordance with their knowledge."
@@ -2920,15 +3780,24 @@ Shankara’s Commentary:
 Com.—Into wombs, combined with semen virile. Some ignorant fools go to take a body. The meaning is that the jivas having a body enter the womb. Others, yet inferior after death, become immoveable, such as trees and the rest; ‘according to their karma, means according to karma performed by them, i.e., by the form of karma performed by them, in this birth. Similarly also , ‘ according to their knowledge,’ i.e., according to the nature of knowledge acquired by them. The meaning is that they take a body corresponding to them; for, another sruti says ‘they are born according to their knowledge.’
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 योनिमन्ये प्रपद्यन्ते शरीरत्वाय देहिनः ।
 स्थाणुमन्येऽनुसंयन्ति यथाकर्म यथाश्रुतम् ॥ ७ ॥
 योनिं योनिद्वारं शुक्रबीजसमन्विताः सन्तः अन्ये केचिदविद्यावन्तो मूढाः प्रपद्यन्ते शरीरत्वाय शरीरग्रहणार्थं देहिनः देहवन्तः योनिं प्रविशन्तीत्यर्थः । स्थाणुं वृक्षादिस्थावरभावम् अन्ये अत्यन्ताधमा मरणं प्राप्य अनुसंयन्ति अनुगच्छन्ति । यथाकर्म यद्यस्य कर्म तद्यथाकर्म यैर्यादृशं कर्म इह जन्मनि कृतं तद्वशेनेत्येतत् । तथा यथाश्रुतं यादृशं च विज्ञानमुपार्जितं तदनुरूपमेव शरीरं प्रतिपद्यन्त इत्यर्थः ; ‘यथाप्रज्ञं हि सम्भवाः’(ऐ. आ. २ । ३ । २) इति श्रुत्यन्तरात् ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V08_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+य एष सुप्तेषु जागर्ति कामं कामं पुरुषो निर्मिमाणः । तदेव शुक्रं तद्ब्रह्म तदेवामृतमुच्यते ।
+तस्मिंल्लोकाः श्रिताः सर्वे तदु नात्येति कश्चन । एतद्वै तत् ॥ ८ ॥
+यत्प्रतिज्ञातं गुह्यं ब्रह्म प्रवक्ष्यामीति तदाह — य एष सुप्तेषु प्राणादिषु जागर्ति न स्वपिति ; कथम् ? कामं कामं तं तमभिप्रेतं स्त्र्याद्यर्थमविद्यया निर्मिमाणः निष्पादयन् , जागर्ति पुरुषः यः, तदेव शुक्रं शुभ्रं शुद्धं तद्ब्रह्म नान्यद्गुह्यं ब्रह्मास्ति । तदेव अमृतम् अविनाशि उच्यते सर्वशास्त्रेषु । किञ्च, पृथिव्यादयो लोकास्तस्मिन्नेव सर्वे ब्रह्मणि श्रिताः आश्रिताः, सर्वलोककारणत्वात्तस्य । तदु नात्येति कश्चनेत्यादि पूर्ववदेव ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 The Upaniṣad speaks of the secret Brahman about which it was promised, "I shall tell":
@@ -2944,15 +3813,24 @@ Shankara’s Commentary:
 Com.—What was pledged in ‘I will explain the secret Brahman’ is now explained. This Purusha who wakes, i.e., does not sleep, when all, i.e., when prana and the rest are asleep, creating by ignorance whatever was desired, i.e., objects of perception, such as woman and the rest, is certainly pure; and that is the Brahman. There is no other secret Brahman. It is that alone which is said to be immortal, i.e., deathless in all the sastras. Moreover, the worlds, earth and the rest, all depend on the Brahman, that being the cause of all worlds. None passeth beyond that, etc., as already explained.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 य एष सुप्तेषु जागर्ति कामं कामं पुरुषो निर्मिमाणः । तदेव शुक्रं तद्ब्रह्म तदेवामृतमुच्यते ।
 तस्मिंल्लोकाः श्रिताः सर्वे तदु नात्येति कश्चन । एतद्वै तत् ॥ ८ ॥
 यत्प्रतिज्ञातं गुह्यं ब्रह्म प्रवक्ष्यामीति तदाह — य एष सुप्तेषु प्राणादिषु जागर्ति न स्वपिति ; कथम् ? कामं कामं तं तमभिप्रेतं स्त्र्याद्यर्थमविद्यया निर्मिमाणः निष्पादयन् , जागर्ति पुरुषः यः, तदेव शुक्रं शुभ्रं शुद्धं तद्ब्रह्म नान्यद्गुह्यं ब्रह्मास्ति । तदेव अमृतम् अविनाशि उच्यते सर्वशास्त्रेषु । किञ्च, पृथिव्यादयो लोकास्तस्मिन्नेव सर्वे ब्रह्मणि श्रिताः आश्रिताः, सर्वलोककारणत्वात्तस्य । तदु नात्येति कश्चनेत्यादि पूर्ववदेव ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V09_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अग्निर्यथैको भुवनं प्रविष्टो रूपं रूपं प्रतिरूपो बभूव ।
+एकस्तथा सर्वभूतान्तरात्मा रूपं रूपं प्रतिरूपो बहिश्च ॥ ९ ॥
+अतः कुतार्किकपाषण्डबुद्धिविचालितान्तःकरणानां प्रमाणोपपन्नमप्यात्मैकत्वविज्ञानमसकृदुच्यमानमप्यनृजुबुद्धीनां ब्राह्मणानां चेतसि नाधीयत इति तत्प्रतिपादने आदरवती पुनः पुनराह श्रुतिः — अग्निः यथा एक एव प्रकाशात्मा सन् भुवनम् , भवन्त्यस्मिन्भूतानीति भुवनम् , अयं लोकः, तमिमं प्रविष्टः अनुप्रविष्टः, रूपं रूपं प्रति, दार्वादिदाह्यभेदं प्रतीत्यर्थः, प्रतिरूपः तत्र तत्र प्रतिरूपवान् दाह्यभेदेन बहुविधो बभूव ; एक एव तथा सर्वभूतान्तरात्मा रूपं रूपं सर्वेषां भूतानामभ्यन्तर आत्मा अतिसूक्ष्मत्वाद्दार्वादिष्विव सर्वदेहं प्रति प्रविष्टत्वात् प्रतिरूपो बभूव बहिश्च स्वेनाविकृतेन रूपेण आकाशवत् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Since the knowledge of the unity of the Self, though validated by proof and reiterated more than once does not find a lodging in the hearts of those Brāhmaṇas of insincere intellect whose minds are swayed by the intellect of numerous logicians, therefore the Upaniṣad, being eager to inculcate it, says again and again:
@@ -2968,12 +3846,11 @@ Shankara’s Commentary:
 Com.—As the knowledge of the oneness of the atman, though supported by authority and often reiterated, is not firmly grasped by the intellect of perverse-headed Brahmins, whose mind is shaken by the intellect (arguments) of many logicians, the sruti, being anxious to inculcate it, says again and again: as fire, though one, bright by nature, having entered the world (Bhuvanam meaning world, because all bhavanti, i.e., are born there) in respect of everything to be burnt assumes separate shapes; so, being one only, the internal atrnan of all, having entered all bodies such as fire in logs, etc., being extremely subtle, assumes forms responsive and is also without them all, like the akas, in his own unmodified nature.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अग्निर्यथैको भुवनं प्रविष्टो रूपं रूपं प्रतिरूपो बभूव ।
 एकस्तथा सर्वभूतान्तरात्मा रूपं रूपं प्रतिरूपो बहिश्च ॥ ९ ॥
 अतः कुतार्किकपाषण्डबुद्धिविचालितान्तःकरणानां प्रमाणोपपन्नमप्यात्मैकत्वविज्ञानमसकृदुच्यमानमप्यनृजुबुद्धीनां ब्राह्मणानां चेतसि नाधीयत इति तत्प्रतिपादने आदरवती पुनः पुनराह श्रुतिः — अग्निः यथा एक एव प्रकाशात्मा सन् भुवनम् , भवन्त्यस्मिन्भूतानीति भुवनम् , अयं लोकः, तमिमं प्रविष्टः अनुप्रविष्टः, रूपं रूपं प्रति, दार्वादिदाह्यभेदं प्रतीत्यर्थः, प्रतिरूपः तत्र तत्र प्रतिरूपवान् दाह्यभेदेन बहुविधो बभूव ; एक एव तथा सर्वभूतान्तरात्मा रूपं रूपं सर्वेषां भूतानामभ्यन्तर आत्मा अतिसूक्ष्मत्वाद्दार्वादिष्विव सर्वदेहं प्रति प्रविष्टत्वात् प्रतिरूपो बभूव बहिश्च स्वेनाविकृतेन रूपेण आकाशवत् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - अने­क­ता­र्कि­के­त्या­दिना ।</summary>
@@ -2985,8 +3862,18 @@ Com.—As the knowledge of the oneness of the atman, though supported by authori
 प्रतिरूपः उपाधिसदृशश्चतुष्कोणत्वादिधर्मके हि दारुणि तद्रूपो वह्निरपि लक्ष्यत इत्यर्थः ॥ ९ - १० ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V10_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वायुर्यथैको भुवनं प्रविष्टो रूपं रूपं प्रतिरूपो बभूव ।
+एकस्तथा सर्वभूतान्तरात्मा रूपं रूपं प्रतिरूपो बहिश्च ॥ १० ॥
+तथान्यो दृष्टान्तः — वायुर्यथैक इत्यादि । प्राणात्मना देहेष्वनुप्रविष्टः । रूपं रूपं प्रतिरूपो बभूवेत्यादि समानम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Similarly there is another illustration:
@@ -3002,15 +3889,24 @@ Shankara’s Commentary:
 Com.— So, another illustration (is offered by ‘as wind though one’, etc.). The analogy is complete, as he enters all bodies as pratta and takes forms corresponding to every form.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 वायुर्यथैको भुवनं प्रविष्टो रूपं रूपं प्रतिरूपो बभूव ।
 एकस्तथा सर्वभूतान्तरात्मा रूपं रूपं प्रतिरूपो बहिश्च ॥ १० ॥
 तथान्यो दृष्टान्तः — वायुर्यथैक इत्यादि । प्राणात्मना देहेष्वनुप्रविष्टः । रूपं रूपं प्रतिरूपो बभूवेत्यादि समानम् ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V11_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सूर्यो यथा सर्वलोकस्य चक्षुर्न लिप्यते चाक्षुषैर्बाह्यदोषैः ।
+एकस्तथा सर्वभूतान्तरात्मा न लिप्यते लोकदुःखेन बाह्यः ॥ ११ ॥
+एकस्य सर्वात्मत्वे संसारदुःखित्वं परस्यैव स्यादिति प्राप्ते, इदमुच्यते — सूर्यः यथा चक्षुष आलोकेनोपकारं कुर्वन्मूत्रपुरीषाद्यशुचिप्रकाशनेन तद्दर्शिनः सर्वलोकस्य चक्षुः अपि सन् न लिप्यते चाक्षुषैः अशुच्यादिदर्शननिमित्तैराध्यात्मिकैः पापदोषैः बाह्यैश्च अशुच्यादिसंसर्गदोषैः एकः सन् , तथा सर्वभूतान्तरात्मा न लिप्यते लोकदुःखेन बाह्यः । लोको ह्यविद्यया स्वात्मन्यध्यस्तया कामकर्मोद्भवं दुःखमनुभवति । न तु सा परमार्थतः स्वात्मनि । यथा रज्जुशुक्तिकोषरगगनेषु सर्परजतोदकमलानि न रज्ज्वादीनां स्वतो दोषरूपाणि सन्ति, संसर्गिणि विपरीतबुद्ध्यध्यासनिमित्तात्तु तद्दोषवद्विभाव्यन्ते ; न तद्दोषैस्तेषां लेपः, विपरीतबुद्ध्यध्यासबाह्या हि ते ; तथा आत्मनि सर्वो लोकः क्रियाकारकफलात्मकं विज्ञानं सर्पादिस्थानीयं विपरीतमध्यस्य तन्निमित्तं जन्ममरणादिदुःखमनुभवति ; न त्वात्मा सर्वलोकात्मापि सन् विपरीताध्यारोपनिमित्तेन लिप्यते लोकदुःखेन । कुतः ? बाह्यः रज्ज्वादिवदेव विपरीतबुद्ध्यध्यासबाह्यो हि स इति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Since the contingency arises that if the one entity is the Self of all, then the sorrowfulness of the world will belong to the supreme Brahman Itself, (therefore) this is being said:
@@ -3026,12 +3922,11 @@ Shankara’s Commentary:
 Com.—Seeing that if one be the atman of all, he may be regarded as subject to the grief of samsara, this is said. As the sun benefiting the eye by its rays and manifesting even unclean things such as urine, ordure, etc., though being the eye of all, the world seeing them is not tainted with sins and other blemishes due to seeing unclean things, etc., and by stains caused by physical contact with unclean objects so the one internal atman is not tainted with the misery of the world, being outside that; for, the world by ignorance superposed on the atman, suffers misery arising from desire and karma. But that is not really in the atman, just as, the serpent, silver, water and dirt superposed on the rope, mother-of-pearl, barren spot and the sky, respectively, do not really exist as blemishes in the rope, etc.; from the superposition, by false notion, they are perceived as blemishes in the true objects connected (by the notion); the true objects are not tainted by such blemishes because they are external to the false notion so superposed. Thus the world having superposed on the atman, the false notion of deed, agency and fruits like the notion of the serpent (on the rope), suffers the misery of birth, death, etc., due to that. But the atman, though the atman of all the world, is not tainted by the misery of the world arising from the superposition of a false notion. Why? being external. Because he is like the rope, etc., external to the false notion superposed on him.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 सूर्यो यथा सर्वलोकस्य चक्षुर्न लिप्यते चाक्षुषैर्बाह्यदोषैः ।
 एकस्तथा सर्वभूतान्तरात्मा न लिप्यते लोकदुःखेन बाह्यः ॥ ११ ॥
 एकस्य सर्वात्मत्वे संसारदुःखित्वं परस्यैव स्यादिति प्राप्ते, इदमुच्यते — सूर्यः यथा चक्षुष आलोकेनोपकारं कुर्वन्मूत्रपुरीषाद्यशुचिप्रकाशनेन तद्दर्शिनः सर्वलोकस्य चक्षुः अपि सन् न लिप्यते चाक्षुषैः अशुच्यादिदर्शननिमित्तैराध्यात्मिकैः पापदोषैः बाह्यैश्च अशुच्यादिसंसर्गदोषैः एकः सन् , तथा सर्वभूतान्तरात्मा न लिप्यते लोकदुःखेन बाह्यः । लोको ह्यविद्यया स्वात्मन्यध्यस्तया कामकर्मोद्भवं दुःखमनुभवति । न तु सा परमार्थतः स्वात्मनि । यथा रज्जुशुक्तिकोषरगगनेषु सर्परजतोदकमलानि न रज्ज्वादीनां स्वतो दोषरूपाणि सन्ति, संसर्गिणि विपरीतबुद्ध्यध्यासनिमित्तात्तु तद्दोषवद्विभाव्यन्ते ; न तद्दोषैस्तेषां लेपः, विपरीतबुद्ध्यध्यासबाह्या हि ते ; तथा आत्मनि सर्वो लोकः क्रियाकारकफलात्मकं विज्ञानं सर्पादिस्थानीयं विपरीतमध्यस्य तन्निमित्तं जन्ममरणादिदुःखमनुभवति ; न त्वात्मा सर्वलोकात्मापि सन् विपरीताध्यारोपनिमित्तेन लिप्यते लोकदुःखेन । कुतः ? बाह्यः रज्ज्वादिवदेव विपरीतबुद्ध्यध्यासबाह्यो हि स इति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - एकस्य सर्वात्मकत्व इति ।</summary>
@@ -3053,8 +3948,18 @@ Com.—Seeing that if one be the atman of all, he may be regarded as subject to 
 स्वरूपेण भ्रामाविषयत्वं विपरीतबुद्ध्यध्यासबाह्यत्वं रज्ज्वादीनां तथा चैतन्यस्योपाधिस्वरूपेणाध्यासाश्रयत्वेऽपि निरुपाधिकबिम्बकल्पब्रह्मरूपेणाध्यासानाश्रयत्वान्न दुःखित्वप्राप्तिरित्यर्थः ॥ ११ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V12_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एको वशी सर्वभूतान्तरात्मा एकं रूपं बहुधा यः करोति ।
+तमात्मस्थं येऽनुपश्यन्ति धीरास्तेषां सुखं शाश्वतं नेतरेषाम् ॥ १२ ॥
+किञ्च, स हि परमेश्वरः सर्वगतः स्वतन्त्रः एकः, न तत्समोऽभ्यधिको वान्योऽस्ति । वशी, सर्वं ह्यस्य जगद्वशे वर्तते । कुतः ? सर्वभूतान्तरात्मा । यत एकमेव सदैकरसमात्मानं विशुद्धविज्ञानघनरूपं नामरूपाद्यशुद्धोपाधिभेदवशेन बहुधा अनेकप्रकारेण यः करोति स्वात्मसत्तामात्रेण अचिन्त्यशक्तित्वात् , तत् आत्मस्थं स्वशरीरहृदयाकाशे बुद्धौ चैतन्याकारेणाभिव्यक्तमित्येतत् — न हि शरीरस्याधारत्वमात्मनः, आकाशवदमूर्तत्वात् ; आदर्शस्थं मुखमिति यद्वत् — तमेतमीश्वरमात्मानं ये निवृत्तबाह्यवृत्तयः अनुपश्यन्ति आचार्यागमोपदेशमनु साक्षादनुभवन्ति धीराः विवेकिनः, तेषां परमेश्वरभूतानां शाश्वतं नित्यं सुखम् आत्मानन्दलक्षणं भवति, नेतरेषां बाह्यासक्तबुद्धीनामविवेकिनां स्वात्मभूतमपि, अविद्याव्यवधानात् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Moreover, He indeed is the supreme Lord, all-pervasive, independent, and ekaḥ, one; there is none equal to or greater than Him. (He is) vaśī, controller—for the whole universe is under His control. Why? Because (He is) sarvabhūtāntarātmā, the Self in all beings. Since He, yaḥ, who, because of His inscrutable power; karoti, makes—by His mere existence; (His) ekaṁ rūpam, one form—His own Self that is homogeneous and consists of unalloyed consciousness; bahudhā, diverse—through the differences in the impure conditions of name and form; tam ātmastham, Him as residing in the space of the heart within the body, i.e. as manifested as knowledge in the intellect, like a face appearing to exist in a mirror, it being impossible for the body to be the receptacle of the Self that is formless like space; ye dhīrāḥ, those discriminating people who—those who have ceased from external activities; anupaśyanti, realise directly—as a result of the pursuance of the instruction of the teacher—realise that God who is the Self; teṣām, for them, who have become identified with the supreme Lord; is śāśvataṁ sukham, eternal happiness—consisting in the blissfulness of the Self; na itareṣām, not for others for those non-discriminating people whose intellects are attached to external things, for though the happiness is their very Self, (they do not get it), because of the obstruction of ignorance.
@@ -3068,12 +3973,11 @@ Shankara’s Commentary:
 Com.—Moreover, he, the lord of all, all-pervading, independent, is one (there is none other equal to him or greater than he); vasi ] under whose control all the universe is; because he is the internal atman of all; for, he makes himself though one, of the nature of unalloyed pure knowledge, diverse by the differences of impure conditions of name, form, etc., by his mere existence, having unthinkable powers. Âtmastham ] clearly perceived in the form of knowledge, in the conditioned intellect, in the akasa of the heart, within the body; for, the body is not the supporter of the atman, he being formless as the akasa. He is like the face reflected in the mirror. To those discerning persons who perceive this lord, this atman, all their external activities being checked in accordance with the teaching of the preceptor and the agamas and realise him directly, to those who have become lords of all, belongs the eternal bliss, i.e., delight in self and not to the undiscerning others, whose intelligence is engrossed by external objects, though the bliss is their own atman, which in the case of the latter is concealed by ignorance.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 एको वशी सर्वभूतान्तरात्मा एकं रूपं बहुधा यः करोति ।
 तमात्मस्थं येऽनुपश्यन्ति धीरास्तेषां सुखं शाश्वतं नेतरेषाम् ॥ १२ ॥
 किञ्च, स हि परमेश्वरः सर्वगतः स्वतन्त्रः एकः, न तत्समोऽभ्यधिको वान्योऽस्ति । वशी, सर्वं ह्यस्य जगद्वशे वर्तते । कुतः ? सर्वभूतान्तरात्मा । यत एकमेव सदैकरसमात्मानं विशुद्धविज्ञानघनरूपं नामरूपाद्यशुद्धोपाधिभेदवशेन बहुधा अनेकप्रकारेण यः करोति स्वात्मसत्तामात्रेण अचिन्त्यशक्तित्वात् , तत् आत्मस्थं स्वशरीरहृदयाकाशे बुद्धौ चैतन्याकारेणाभिव्यक्तमित्येतत् — न हि शरीरस्याधारत्वमात्मनः, आकाशवदमूर्तत्वात् ; आदर्शस्थं मुखमिति यद्वत् — तमेतमीश्वरमात्मानं ये निवृत्तबाह्यवृत्तयः अनुपश्यन्ति आचार्यागमोपदेशमनु साक्षादनुभवन्ति धीराः विवेकिनः, तेषां परमेश्वरभूतानां शाश्वतं नित्यं सुखम् आत्मानन्दलक्षणं भवति, नेतरेषां बाह्यासक्तबुद्धीनामविवेकिनां स्वात्मभूतमपि, अविद्याव्यवधानात् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - किञ्च स हीत्यादिना ॥ १२ ॥</summary>
@@ -3083,8 +3987,18 @@ Com.—Moreover, he, the lord of all, all-pervading, independent, is one (there 
 किञ्च स हीत्यादिना ॥ १२ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V13_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नित्यो नित्यानां चेतनश्चेतनानामेको बहूनां यो विदधाति कामान् ।
+तमात्मस्थं येऽनुपश्यन्ति धीरास्तेषां शान्तिः शाश्वती नेतरेषाम् ॥ १३ ॥
+किञ्च, नित्यः अविनाशी नित्यानाम् अविनाशिनाम् । चेतनः चेतनानां चेतयितॄणां ब्रह्मादीनां प्राणिनाम् । अग्निनिमित्तमिव दाहकत्वमनग्नीनामुदकादीनामात्मचैतन्यनिमित्तमेव चेतयितृत्वमन्येषाम् । किञ्च, स सर्वज्ञः सर्वेश्वरः कामिनां संसारिणां कर्मानुरूपं कामान् कर्मफलानि स्वानुग्रहनिमित्तांश्च कामान् यः एको बहूनाम् अनेकेषाम् अनायासेन विदधाति प्रयच्छतीत्येतत् । तम् आत्मस्थं ये अनुपश्यन्ति धीराः, तेषां शान्तिः उपरतिः शाश्वती नित्या स्वात्मभूतैव स्यात् । न इतरेषाम् अनेवंविधानाम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Furthermore, nityaḥ, indestructible, anityānām, among the destructible; cetanaḥ, consciousness; cetanānām, among the conscious—among the manifestors of consciousness such as the living creatures beginning with Brahmā. As it is owing to fire that water etc., that are not fire, come to be possessed of the power to burn, similarly, the power to manifest consciousness that is seen in others is owing to the consciousness of the Self. Besides, He (is) the omniscient Lord of all—yaḥ, who; ekaḥ, alone; vidadhāti, arranges diversely, i.e. dispenses without effort; kāmān, desirable things, the fruits of work according to merit, as also out of His own grace; bahūnām, of many, of the desirous, worldly people. Those discriminating people who realise Him in their hearts—for them śāntiḥ, cessation; is śāśvatī, eternal— for them accrues peace that is their very Self; and na itareṣām, not for others who are of a different sort.
@@ -3098,12 +4012,11 @@ Shankara’s Commentary:
 Com.—Again, deathless among mortal things, conscious among the conscious, such as Brahma and other living beings. As the power of burning in water and the rest, which are not fire in themselves, is due to fire, so, the intelligence of others is due to the intelligence of the atman; again, he, omniscient and lord over all, dispenses to those having desire, i.e., to those in samsara, according to their respective karma, the fruits of karma and desired objects, according to his grace, himself one, to many, without effort. To such intelligent men as see him seated in their selves, eternal peace accrues, not to others, i.e., to those who do not see so.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 नित्यो नित्यानां चेतनश्चेतनानामेको बहूनां यो विदधाति कामान् ।
 तमात्मस्थं येऽनुपश्यन्ति धीरास्तेषां शान्तिः शाश्वती नेतरेषाम् ॥ १३ ॥
 किञ्च, नित्यः अविनाशी नित्यानाम् अविनाशिनाम् । चेतनः चेतनानां चेतयितॄणां ब्रह्मादीनां प्राणिनाम् । अग्निनिमित्तमिव दाहकत्वमनग्नीनामुदकादीनामात्मचैतन्यनिमित्तमेव चेतयितृत्वमन्येषाम् । किञ्च, स सर्वज्ञः सर्वेश्वरः कामिनां संसारिणां कर्मानुरूपं कामान् कर्मफलानि स्वानुग्रहनिमित्तांश्च कामान् यः एको बहूनाम् अनेकेषाम् अनायासेन विदधाति प्रयच्छतीत्येतत् । तम् आत्मस्थं ये अनुपश्यन्ति धीराः, तेषां शान्तिः उपरतिः शाश्वती नित्या स्वात्मभूतैव स्यात् । न इतरेषाम् अनेवंविधानाम् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - किञ्च नित्य इति ।</summary>
@@ -3133,8 +4046,18 @@ Com.—Again, deathless among mortal things, conscious among the conscious, such
 किञ्च स इति ॥ १३ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V14_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदेतदिति मन्यन्तेऽनिर्देश्यं परमं सुखम् ।
+कथं नु तद्विजानीयां किमु भाति विभाति वा ॥ १४ ॥
+यत्तदात्मविज्ञानसुखम् अनिर्देश्यं निर्देष्टुमशक्यं परमं प्रकृष्टं प्राकृतपुरुषवाङ्मनसयोरगोचरमपि सन्निवृत्तैषणा ये ब्राह्मणास्ते तदेतत्प्रत्यक्षमेवेति मन्यन्ते, कथं नु केन प्रकारेण तत्सुखमहं विजानीयाम् इदमित्यात्मबुद्धिविषयमापादयेयं यथा निवृत्तविषयैषणा यतयः । किमु तत् भाति दीप्यते प्रकाशात्मकं तत् यतोऽस्मद्बुद्धिगोचरत्वेन विभाति विस्पष्टं दृश्यते किं वा नेति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 (Yat) tat, that—that knowledge of the Self, that is sukham, bliss; anirdeśyam, indescribable; and paramam, superexcellent; (yat tat), that which, though beyond the range of speech and mind of ordinary people, still, the Brāhmaṇas, who are free from desires, manyante, consider; etat iti, as "this", as something directly known; katham nu, how indeed; vijānīyām, I shall know; tat, that—happiness; how can I make It an object of my consciousness as "This", as do the sannyāsins who are free from desires? Kim u tat bhāti, does It shine?—That which is self-effulgent, does It vibhāti, appear, is It seen, distinctly as an object of our intellect? Vā, or, is It not? (Orfootnote{The word yat being interpreted as meaning since.}—since It is effulgent, is It perceived clearly as an object of our intellect, or is It not?)
@@ -3150,12 +4073,11 @@ Shankara’s Commentary:
 Com.—That bliss of the knowledge of the atman which is indescribable, highest and which, though beyond the speech and mind of men, under the sway of Prakriti, they, the Brahmins freed from all desire, describe as this, i.e., as something directly perceived; how; i.e., by what process shall I know that bliss: i.e., realise it as thus perceivable by my intelligence, as the sanyasins freed from desire, do? Is that which is luminous of itself an object clearly perceivable by our intelligence or not?
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 तदेतदिति मन्यन्तेऽनिर्देश्यं परमं सुखम् ।
 कथं नु तद्विजानीयां किमु भाति विभाति वा ॥ १४ ॥
 यत्तदात्मविज्ञानसुखम् अनिर्देश्यं निर्देष्टुमशक्यं परमं प्रकृष्टं प्राकृतपुरुषवाङ्मनसयोरगोचरमपि सन्निवृत्तैषणा ये ब्राह्मणास्ते तदेतत्प्रत्यक्षमेवेति मन्यन्ते, कथं नु केन प्रकारेण तत्सुखमहं विजानीयाम् इदमित्यात्मबुद्धिविषयमापादयेयं यथा निवृत्तविषयैषणा यतयः । किमु तत् भाति दीप्यते प्रकाशात्मकं तत् यतोऽस्मद्बुद्धिगोचरत्वेन विभाति विस्पष्टं दृश्यते किं वा नेति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यत्त­दा­त्म­वि­ज्ञा­न­मिति ।</summary>
@@ -3175,8 +4097,19 @@ Com.—That bliss of the knowledge of the atman which is indescribable, highest 
 इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमच्छुद्धानन्दपूज्यपादशिष्यानन्दज्ञानविरचिते काठकोपनिषद्भाष्यव्याख्याने द्वितीयाध्याये द्वितीयवल्लीभाष्यटीका समाप्ता ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V15_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः ।
+तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति ॥ १५ ॥
+अत्रोत्तरमिदम् — भाति च विभाति चेति । कथम् ? न तत्र तस्मिन्स्वात्मभूते ब्रह्मणि सर्वावभासकोऽपि सूर्यः भाति तद्ब्रह्म न प्रकाशयतीत्यर्थः । तथा न चन्द्रतारकम् , नेमा विद्युतो भान्ति, कुतः अयम् अस्मद्दृष्टिगोचरः अग्निः । किं बहुना ? यदिदमादित्यादिकं भाति तत् तमेव परमेश्वरं भान्तं दीप्यमानम् अनुभाति अनुदीप्यते । यथा जलोल्मुकादि अग्निसंयोगादग्निं दहन्तमनुदहति न स्वतः, तद्वत् । तस्यैव भासा दीप्त्या सर्वमिदं सूर्यादि विभाति । यत् एवं तदेव ब्रह्म भाति च विभाति च । कार्यगतेन विविधेन भासा तस्य ब्रह्मणो भारूपत्वं स्वतोऽवगम्यते । न हि स्वतोऽविद्यमानं भासनमन्यस्य कर्तुं शक्यम् , घटादीनामन्यावभासकत्वादर्शनात् भारूपाणां च आदित्यादीनां तद्दर्शनात् ॥
+इति पञ्चमवल्लीभाष्यम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Tatra, there—in Brahman which is one's Self; sūryaḥ, the sun; na bhāti, does not shine, i.e. it does not illuminate that Brahman, though it illumines all. Similarly, na candra-tārakam, na imāḥ vidyutaḥ bhānti, neither the moon and stars nor these flashes of lightning shine; kutaḥ ayam agniḥ, how can this fire—that is seen by us—(shine)? To cut short, all, inclusive of these, that shines, anubhāti, shine according as, tam eva bhāntam, He, the supreme Lord, shines. Just as (hot) water, fire-brand, etc., owing to their contact with fire, burn according as the fire does, but not independently, similarly, it is verily tasya bhāsā, by His effulgence, that sarvam idam, all this—the sun etc.; vibhāti, shines variously. This being so it is that Brahman Itself that is effulgent and shines variously. Through the various kinds of effulgence in the effects, it is known that the characteristic of luminosity is intrinsic to that Brahman. For that luminosity which does not exist naturally cannot impart it to others; for a pot etc. are not seen to illuminate others, whereas luminous things like the sun etc., are seen to do so.
@@ -3192,18 +4125,28 @@ Com.—The reply here is that it shines and is perceived as shining. The sun, th
 Here ends the Fifth Part.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः ।
 तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति ॥ १५ ॥
 अत्रोत्तरमिदम् — भाति च विभाति चेति । कथम् ? न तत्र तस्मिन्स्वात्मभूते ब्रह्मणि सर्वावभासकोऽपि सूर्यः भाति तद्ब्रह्म न प्रकाशयतीत्यर्थः । तथा न चन्द्रतारकम् , नेमा विद्युतो भान्ति, कुतः अयम् अस्मद्दृष्टिगोचरः अग्निः । किं बहुना ? यदिदमादित्यादिकं भाति तत् तमेव परमेश्वरं भान्तं दीप्यमानम् अनुभाति अनुदीप्यते । यथा जलोल्मुकादि अग्निसंयोगादग्निं दहन्तमनुदहति न स्वतः, तद्वत् । तस्यैव भासा दीप्त्या सर्वमिदं सूर्यादि विभाति । यत् एवं तदेव ब्रह्म भाति च विभाति च । कार्यगतेन विविधेन भासा तस्य ब्रह्मणो भारूपत्वं स्वतोऽवगम्यते । न हि स्वतोऽविद्यमानं भासनमन्यस्य कर्तुं शक्यम् , घटादीनामन्यावभासकत्वादर्शनात् भारूपाणां च आदित्यादीनां तद्दर्शनात् ॥
 इति पञ्चमवल्लीभाष्यम् ॥
-
+</details>
 </details>
 
 ## द्वितीयोऽध्यायः षष्ठी वल्ली
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V01_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ऊर्ध्वमूलोऽवाक्शाख एषोऽश्वत्थः सनातनः ।
+तदेव शुक्रं तद्ब्रह्म तदेवामृतमुच्यते ।
+तस्मिंल्लोकाः श्रिताः सर्वे तदु नात्येति कश्चन । एतद्वै तत् ॥ १ ॥
+तूलावधारणेनैव मूलावधारणं वृक्षस्य यथा क्रियते लोके, एवं संसारकार्यवृक्षावधारणेन तन्मूलस्य ब्रह्मणः स्वरूपावदिधारयिषया इयं षष्ठी वल्ली आरभ्यते । ऊर्ध्वमूलः ऊर्ध्वं मूलं यत् तद्विष्णोः परमं पदमस्येति सोऽयमव्यक्तादिस्थावरान्तः संसारवृक्षः ऊर्ध्वमूलः । वृक्षश्च व्रश्चनात् विनश्वरत्वात् । अविच्छिन्नजन्मजरामरणशोकाद्यनेकानर्थात्मकः प्रतिक्षणमन्यथास्वभावः मायामरीच्युदकगन्धर्वनगरादिवद्दृष्टनष्टस्वरूपत्वादवसाने च वृक्षवदभावात्मकः कदलीस्तम्भवन्निःसारः अनेकशतपाषण्डबुद्धिविकल्पास्पदः तत्त्वविजिज्ञासुभिरनिर्धारितेदन्तत्त्वः वेदान्तनिर्धारितपरब्रह्ममूलसारः अविद्याकामकर्माव्यक्तबीजप्रभवः अपरब्रह्मविज्ञानक्रियाशक्तिद्वयात्मकहिरण्यगर्भाङ्कुरः सर्वप्राणिलिङ्गभेदस्कन्धः तत्तत्तृष्णाजलासेकोद्भूतदर्पः बुद्धीन्द्रियविषयप्रवालाङ्कुरः श्रुतिस्मृतिन्यायविद्योपदेशपलाशः यज्ञदानतपआद्यनेकक्रियासुपुष्पः सुखदुःखवेदनानेकरसः प्राण्युपजीव्यानन्तफलः तत्तृष्णासलिलावसेकप्ररूढजटिलीकृतदृढबद्धमूलः सत्यनामादिसप्तलोकब्रह्मादिभूतपक्षिकृतनीडः प्राणिसुखदुःखोद्भूतहर्षशोकजातनृत्यगीतवादित्रक्ष्वेलितास्फोटितहसिताक्रुष्टरुदितहाहामुञ्चमुञ्चेत्याद्यनेकशब्दकृततुमुलीभूतमहारवः वेदान्तविहितब्रह्मात्मदर्शनासङ्गशस्त्रकृतोच्छेदः एष संसारवृक्ष अश्वत्थः अश्वत्थवत्कामकर्मवातेरितनित्यप्रचलितस्वभावः । स्वर्गनरकतिर्यक्प्रेतादिभिः शाखाभिः अवाक्शाखः, अवाञ्चः शाखा यस्य सः, सनातनः अनादित्वाच्चिरप्रवृत्तः । यदस्य संसारवृक्षस्य मूलं तदेव शुक्रं शुभ्रं शुद्धं ज्योतिष्मत् चैतन्यात्मज्योतिःस्वभावं तदेव ब्रह्म सर्वमहत्त्वात् । तदेव अमृतम् अविनाशस्वभावम् उच्यते कथ्यते सत्यत्वात् । वाचारम्भणं विकारो नामधेयमनृतमन्यदतो मर्त्यम् । तस्मिन् परमार्थसत्ये ब्रह्मणि लोकाः गन्धर्वनगरमरीच्युदकमायासमाः परमार्थदर्शनाभावावगमनाः श्रिताः आश्रिताः सर्वे समस्ताः उत्पत्तिस्थितिलयेषु । तदु तद्ब्रह्म नात्येति नातिवर्तते मृदादिकमिव घटादिकार्यं कश्चन कश्चिदपि विकारः । एतद्वै तत् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 As in the world, the root of a (silk-cotton) tree can be traced by coming to know its cotton,footnote{By seeing the cotton of the silk-cotton tree etc., one can infer hat it comes from a tree which is rooted somewhere.} similarly the sixth canto is commenced in order to ascertain the real nature of Brahman through the determination of the tree of the universe of which Brahman is the root:
@@ -3219,13 +4162,12 @@ Shankara’s Commentary:
 Com.—As in the world, the ascertainment of the root of a tree is made by ascertaining the nature of the tula (panicle of the flower), this sixth valli (part) is begun with the object of ascertaining the nature of the Brahman, the source (of the samsara tree,) by ascertaining the nature of the effect, the tree of samsara. Root up, having its root up, i.e., ‘that highest place of Vishnu’ is its root, this tree of samsara, extending from the avyakta to the immoveable, has its root up, i.e., in Brahman. It is vriksha (tree), so called, because it is felled; this tree consisting in manifold miseries of birth, decay, death and grief, etc., changing its nature every moment, like jugglery, waters of the mirage, a city formed by the clouds in the sky, etc.; because like these perceived only to vanish ultimately, non-existent like a tree, sapless like the stem of the plantain tree, the subject of several doubtful alternatives in the intellects of many hundreds of sceptics, not ascertained to be what it really is by seekers after truth, receiving its sap from its source, i.e., the highest Brahman ascertained by Vedanta, growing from the seed of ignorance, desire, karma and avyaktam, having for its sprout hiranyagarbha—the combination of the power of knowledge and activity of the lower Brahman, having for its skandha (trunk), the various subtle bodies of all living things, possessed of the pride of stature from the sprinkling of the waters of desire, having for its tender buds the objects of intelligence and the senses, having for its leaves the srutis, the smritis, logic, learning and instruction, filled with the lovely flowers of sacrifice, gift, penance and many other deeds, having various tastes such as the experience of joy and sorrow, having endless fruits on which living beings subsist, with its roots well grown, i.e., (tendencies of the mind) entwined and fastened firm by the sprinkling of the waters of desire for the fruits, with the nests built by birds, i.e., all living beings from Brahma downwards in the seven worlds beginning with that called satya, reverberating with the tumultuous noise arising from dancing, singing, instrumental music, joking, clapping on the shoulders, laughing, pulling, crying, exclaiming ‘leave me,’ ‘leave me,’ etc., induced by mirth and grief, produced by the happiness and misery of living beings and felled by the unresisted sword of the realisation of the Paramatman proved by the Vedanta, this tree of Samsara, always shaking by its nature to the wind of desire and karma, like the asvattha tree, having its branches, i.e., heaven, hell, the world of beasts and pretas, etc., downwards, existing from time immemorial, because having no beginning. That which is the root of this tree of Samsara is indeed pure, bright, i.e., resplendent, the intelligence of atman; that indeed is Brahman, being greater than all; that indeed is described as immortal in nature, being true; any other than that is a mere matter of speech, modification, name and falsehood and therefore subject to death. On that, i. e., on the Brahman absolutely true, do all the worlds, false like the city of clouds in the sky, waters of the mirage and jugglery (maya) and perceived as non-existent by the knowledge of the absolute truth, depend during their birth, stay and absorption. None, i.e., no modification passes beyond that, i.e., Brahman, as the thing made, such as pot, etc., does not pass beyond the mud, etc. This verily is that.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 ऊर्ध्वमूलोऽवाक्शाख एषोऽश्वत्थः सनातनः ।
 तदेव शुक्रं तद्ब्रह्म तदेवामृतमुच्यते ।
 तस्मिंल्लोकाः श्रिताः सर्वे तदु नात्येति कश्चन । एतद्वै तत् ॥ १ ॥
 तूलावधारणेनैव मूलावधारणं वृक्षस्य यथा क्रियते लोके, एवं संसारकार्यवृक्षावधारणेन तन्मूलस्य ब्रह्मणः स्वरूपावदिधारयिषया इयं षष्ठी वल्ली आरभ्यते । ऊर्ध्वमूलः ऊर्ध्वं मूलं यत् तद्विष्णोः परमं पदमस्येति सोऽयमव्यक्तादिस्थावरान्तः संसारवृक्षः ऊर्ध्वमूलः । वृक्षश्च व्रश्चनात् विनश्वरत्वात् । अविच्छिन्नजन्मजरामरणशोकाद्यनेकानर्थात्मकः प्रतिक्षणमन्यथास्वभावः मायामरीच्युदकगन्धर्वनगरादिवद्दृष्टनष्टस्वरूपत्वादवसाने च वृक्षवदभावात्मकः कदलीस्तम्भवन्निःसारः अनेकशतपाषण्डबुद्धिविकल्पास्पदः तत्त्वविजिज्ञासुभिरनिर्धारितेदन्तत्त्वः वेदान्तनिर्धारितपरब्रह्ममूलसारः अविद्याकामकर्माव्यक्तबीजप्रभवः अपरब्रह्मविज्ञानक्रियाशक्तिद्वयात्मकहिरण्यगर्भाङ्कुरः सर्वप्राणिलिङ्गभेदस्कन्धः तत्तत्तृष्णाजलासेकोद्भूतदर्पः बुद्धीन्द्रियविषयप्रवालाङ्कुरः श्रुतिस्मृतिन्यायविद्योपदेशपलाशः यज्ञदानतपआद्यनेकक्रियासुपुष्पः सुखदुःखवेदनानेकरसः प्राण्युपजीव्यानन्तफलः तत्तृष्णासलिलावसेकप्ररूढजटिलीकृतदृढबद्धमूलः सत्यनामादिसप्तलोकब्रह्मादिभूतपक्षिकृतनीडः प्राणिसुखदुःखोद्भूतहर्षशोकजातनृत्यगीतवादित्रक्ष्वेलितास्फोटितहसिताक्रुष्टरुदितहाहामुञ्चमुञ्चेत्याद्यनेकशब्दकृततुमुलीभूतमहारवः वेदान्तविहितब्रह्मात्मदर्शनासङ्गशस्त्रकृतोच्छेदः एष संसारवृक्ष अश्वत्थः अश्वत्थवत्कामकर्मवातेरितनित्यप्रचलितस्वभावः । स्वर्गनरकतिर्यक्प्रेतादिभिः शाखाभिः अवाक्शाखः, अवाञ्चः शाखा यस्य सः, सनातनः अनादित्वाच्चिरप्रवृत्तः । यदस्य संसारवृक्षस्य मूलं तदेव शुक्रं शुभ्रं शुद्धं ज्योतिष्मत् चैतन्यात्मज्योतिःस्वभावं तदेव ब्रह्म सर्वमहत्त्वात् । तदेव अमृतम् अविनाशस्वभावम् उच्यते कथ्यते सत्यत्वात् । वाचारम्भणं विकारो नामधेयमनृतमन्यदतो मर्त्यम् । तस्मिन् परमार्थसत्ये ब्रह्मणि लोकाः गन्धर्वनगरमरीच्युदकमायासमाः परमार्थदर्शनाभावावगमनाः श्रिताः आश्रिताः सर्वे समस्ताः उत्पत्तिस्थितिलयेषु । तदु तद्ब्रह्म नात्येति नातिवर्तते मृदादिकमिव घटादिकार्यं कश्चन कश्चिदपि विकारः । एतद्वै तत् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - तूलावधारणेनेति ।</summary>
@@ -3273,8 +4215,18 @@ Com.—As in the world, the ascertainment of the root of a tree is made by ascer
 अपरब्रह्मणो विज्ञानक्रियाशक्तिद्वयात्मको हिरण्यगर्भः प्रथमोऽवस्थाभेदोऽङ्कुरोऽस्येति तथोक्तः । बुद्धीन्द्रियाणां विषयाः शब्दादयः प्रवालाङ्कुराः किसलयान्यस्येति स तथोक्तः । श्रुत्यादीनि पलाशानि पत्राण्यस्येति । सुखदुःखे प्राणिवेदना एवानेको रसोऽस्येति । फलतृष्णैव सलिलावसेकस्तेन प्ररूढानि कर्मवासनादीनि सात्त्विकादिभावेन मिश्रीकृतानि दृढबन्धनान्यवान्तरमूलान्यस्य वटवृक्षस्येव तथोक्तः । सत्यनामादिषु सप्तलोकेषु ब्रह्मादीनि भूतान्येव पक्षिणस्तैः कृतं नीडं यस्मिन् । प्राणिनां सुखदुःखाभ्यामुद्भूतौ हर्षशोकौ ताभ्यां यथासङ्ख्येन जातानि नृत्यादीनि रुदितादिशब्दाश्चैतैः कृतस्तुमुलीभूतो महारवो यस्मिन्निति विग्रहः ॥ १ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V02_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदिदं किञ्च जगत्सर्वं प्राण एजति निःसृतम् ।
+महद्भयं वज्रमुद्यतं य एतद्विदुरमृतास्ते भवन्ति ॥ २ ॥
+यद्विज्ञानादमृता भवन्तीत्युच्यते, जगतो मूलं तदेव नास्ति ब्रह्म ; असत एवेदं निःसृतमिति, तन्न — यदिदं किञ्च यत्किञ्चेदं जगत्सर्वं प्राणे परस्मिन्ब्रह्मणि सति एजति कम्पते, तत एव निःसृतं निर्गतं सत् प्रचलति नियमेन चेष्टते । यदेवं जगदुत्पत्त्यादिकारणं ब्रह्म तत् महद्भयम् , महच्च तत् भयं च बिभेत्यस्मादिति महद्भयम् , वज्रमुद्यतम् उद्यतमिव वज्रम् ; यथा वज्रोद्यतकरं स्वामिनम् अभिमुखीभूतं दृष्ट्वा भृत्या नियमेन तच्छासने वर्तन्ते, तथेदं चन्द्रादित्यग्रहनक्षत्रतारकादिलक्षणं जगत्सेश्वरं नियमेन क्षणमप्यविश्रान्तं वर्तत इत्युक्तं भवति । ये एतत् विदुः स्वात्मप्रवृत्तिसाक्षिभूतमेकं ब्रह्म अमृताः अमरणधर्माणः ते भवन्ति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 It may be said that the very root of the world, Brahman, by realising which it is stated that people become immortal, does not exist, and that this (universe) has emerged out of nothing. But this is wrong:
@@ -3290,12 +4242,11 @@ Shankara’s Commentary:
 Com.—If it be said that Brahman, the source of the world, by knowledge of which men are said to become immortal, does not exist and that all this has come out of nothing, it is not sound; all this universe, the highest Brahman existing, moves; and having come out of that alone, acts regularly. This Brahman, the cause of the origin, etc., of the universe is mahatbhaya, i. e., great and terrible. It is like the thunderbolt uplifted; as, at the sight of the master with the thunderbolt raised in his hand, the servants regularly keep his commands, so this world, with its lords and with the sun, moon, planets, constellation and stars, etc., regularly and without a moment's respite obeys the law. This is the drift. Those who know this, this highest Brahman, the witness of all the modifications of one’s mind, become immortal.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यदिदं किञ्च जगत्सर्वं प्राण एजति निःसृतम् ।
 महद्भयं वज्रमुद्यतं य एतद्विदुरमृतास्ते भवन्ति ॥ २ ॥
 यद्विज्ञानादमृता भवन्तीत्युच्यते, जगतो मूलं तदेव नास्ति ब्रह्म ; असत एवेदं निःसृतमिति, तन्न — यदिदं किञ्च यत्किञ्चेदं जगत्सर्वं प्राणे परस्मिन्ब्रह्मणि सति एजति कम्पते, तत एव निःसृतं निर्गतं सत् प्रचलति नियमेन चेष्टते । यदेवं जगदुत्पत्त्यादिकारणं ब्रह्म तत् महद्भयम् , महच्च तत् भयं च बिभेत्यस्मादिति महद्भयम् , वज्रमुद्यतम् उद्यतमिव वज्रम् ; यथा वज्रोद्यतकरं स्वामिनम् अभिमुखीभूतं दृष्ट्वा भृत्या नियमेन तच्छासने वर्तन्ते, तथेदं चन्द्रादित्यग्रहनक्षत्रतारकादिलक्षणं जगत्सेश्वरं नियमेन क्षणमप्यविश्रान्तं वर्तत इत्युक्तं भवति । ये एतत् विदुः स्वात्मप्रवृत्तिसाक्षिभूतमेकं ब्रह्म अमृताः अमरणधर्माणः ते भवन्ति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यद्विज्ञानादिति ।</summary>
@@ -3307,8 +4258,18 @@ Com.—If it be said that Brahman, the source of the world, by knowledge of whic
 तन्न । शशविषाणादेरसतः समुत्पत्त्यदर्शनात्सत्पूर्वकत्वप्रसिद्धेश्चास्ति सद्रूपं वस्तु जगतो मूलं तच्च प्राणपदलक्ष्यं प्राणप्रवृत्तेरपि हेतुत्वादित्यर्थः ॥ २ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V03_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भयादस्याग्निस्तपति भयात्तपति सूर्यः ।
+भयादिन्द्रश्च वायुश्च मृत्युर्धावति पञ्चमः ॥ ३ ॥
+कथं तद्भयाज्जगद्वर्तत इति, आह — भयात् भीत्या अस्य परमेश्वरस्य अग्निः तपति ; भयात्तपति सूर्यः, भयादिन्द्रश्च वायुश्च मृत्युर्धावति पञ्चमः । न हि, ईश्वराणां लोकपालानां समर्थानां सतां नियन्ता चेद्वज्रोद्यतकरवन्न स्यात् , स्वामिभयभीतानामिव भृत्यानां नियता प्रवृत्तिरुपपद्यते ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 The text says how out of fear of Him the world behaves:
@@ -3324,15 +4285,24 @@ Shankara’s Commentary:
 Com.—How the world lives from fear, of him, is explained. The fire burns from fear of him, the lord of all; the sun shines from fear; from fear, Indra and Wind; and Death, the fifth, runs; for, if Brahman did not exist as controller of the competent protectors of the world, like one with the thunderbolt uplifted in his hand, their well-regulated activity, as that of the servants trembling from fear of the master would not be possible.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 भयादस्याग्निस्तपति भयात्तपति सूर्यः ।
 भयादिन्द्रश्च वायुश्च मृत्युर्धावति पञ्चमः ॥ ३ ॥
 कथं तद्भयाज्जगद्वर्तत इति, आह — भयात् भीत्या अस्य परमेश्वरस्य अग्निः तपति ; भयात्तपति सूर्यः, भयादिन्द्रश्च वायुश्च मृत्युर्धावति पञ्चमः । न हि, ईश्वराणां लोकपालानां समर्थानां सतां नियन्ता चेद्वज्रोद्यतकरवन्न स्यात् , स्वामिभयभीतानामिव भृत्यानां नियता प्रवृत्तिरुपपद्यते ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V04_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इह चेदशकद्बोद्धुं प्राक्शरीरस्य विस्रसः ।
+ततः सर्गेषु लोकेषु शरीरत्वाय कल्पते ॥ ४ ॥
+तच्च इह जीवन्नेव चेत् यद्यशकत् शक्तः सन् जानातीत्येतत् , भयकारणं ब्रह्म बोद्धुम् अवगन्तुम् , प्राक् पूर्वं शरीरस्य विस्रसः अवस्रंसनात्पतनात् संसारबन्धनाद्विमुच्यते । न चेदशकद्बोद्धुम् , ततः अनवबोधात् सर्गेषु, सृज्यन्ते येषु स्रष्टव्याः प्राणिन इति सर्गाः पृथिव्यादयो लोकाः तेषु सर्गेषु, लोकेषु शरीरत्वाय शरीरभावाय कल्पते समर्थो भवति ; शरीरं गृह्णातीत्यर्थः । तस्माच्छरीरविस्रंसनात्प्रागात्मावबोधाय यत्न आस्थेयः यस्मादिहैवात्मनो दर्शनमादर्शस्थस्येव मुखस्य स्पष्टमुपपद्यते, न लोकान्तरेषु ब्रह्मलोकादन्यत्र । स च दुष्प्रापः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Cet, if; (one) being competent; aśakat, i.e. śaknoti, succeeds; boddhum, in knowing—knows that Brahman which is the cause of this fear; even iha, here—while still living; prāk śarīrasya visrasaḥ, before the disintegration, falling off, of the body; then one becomes free from the bondage of the world. If one does not succeed in knowing, then tataḥ, because of that non-realisation, sargeṣu lokeṣu, in the worlds of creatable things—on earth etc., the word sarga being derived from the root sṛj in the sense of the places where creatable beings are created; kalpate, one becomes fit; śarīratvāya, for embodiment; the idea is that one assumes a body (in those worlds).
@@ -3346,12 +4316,11 @@ Shankara’s Commentary:
 Com.—If he is able to know and knows even during life, this Brahman} the cause of fear, before the falling of the body, then he becomes freed from the bond of Samsara. If he is not able to know, then, i.e., from want of that knowledge, he becomes able to take, i.e., he takes a body in earth and other worlds, where those who are fit to be created, are created. Therefore, before the falling of the body, attempt should be made to realise the atman; for the realisation of the atman even here will be clearly horrible as that of a face reflected in a mirror; not in other worlds except the Brahmaloka; and that is hard to reach.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 इह चेदशकद्बोद्धुं प्राक्शरीरस्य विस्रसः ।
 ततः सर्गेषु लोकेषु शरीरत्वाय कल्पते ॥ ४ ॥
 तच्च इह जीवन्नेव चेत् यद्यशकत् शक्तः सन् जानातीत्येतत् , भयकारणं ब्रह्म बोद्धुम् अवगन्तुम् , प्राक् पूर्वं शरीरस्य विस्रसः अवस्रंसनात्पतनात् संसारबन्धनाद्विमुच्यते । न चेदशकद्बोद्धुम् , ततः अनवबोधात् सर्गेषु, सृज्यन्ते येषु स्रष्टव्याः प्राणिन इति सर्गाः पृथिव्यादयो लोकाः तेषु सर्गेषु, लोकेषु शरीरत्वाय शरीरभावाय कल्पते समर्थो भवति ; शरीरं गृह्णातीत्यर्थः । तस्माच्छरीरविस्रंसनात्प्रागात्मावबोधाय यत्न आस्थेयः यस्मादिहैवात्मनो दर्शनमादर्शस्थस्येव मुखस्य स्पष्टमुपपद्यते, न लोकान्तरेषु ब्रह्मलोकादन्यत्र । स च दुष्प्रापः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - तच्चे</summary>
@@ -3363,8 +4332,18 @@ Com.—If he is able to know and knows even during life, this Brahman} the cause
 इहैव बोद्धुं शक्तः सन्निहैव चेज्जानाति तदा मुच्यत एवेति सम्बन्धः ॥ ३ - ४ - ५ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V05_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथादर्शे तथात्मनि यथा स्वप्ने तथा पितृलोके ।
+यथाप्सु परीव ददृशे तथा गन्धर्वलोके च्छायातपयोरिव ब्रह्मलोके ॥ ५ ॥
+कथमिति, उच्यते — यथा आदर्शे प्रतिबिम्बभूतमात्मानं पश्यति लोकः अत्यन्तविविक्तम् , तथा इह आत्मनि स्वबुद्धावादर्शवन्निर्मलीभूतायां विविक्तमात्मनो दर्शनं भवतीत्यर्थः । यथा स्वप्ने अविविक्तं जाग्रद्वासनोद्भूतम् , तथा पितृलोके अविविक्तमेव दर्शनमात्मनः कर्मफलोपभोगासक्तत्वात् । यथा च अप्सु अविविक्तावयवमात्मस्वरूपं परीव ददृशे परिदृश्यत इव, तथा गन्धर्वलोके अविविक्तमेव दर्शनमात्मनः एवं च लोकान्तरेष्वपि शास्त्रप्रामाण्यादवगम्यते । छायातपयोरिव अत्यन्तविविक्तं ब्रह्मलोक एवैकस्मिन् । स च दुष्प्रापः, अत्यन्तविशिष्टकर्मज्ञानसाध्यत्वात् । तस्मादात्मदर्शनाय इहैव यत्नः कर्तव्य इत्यभिप्रायः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Hence effort is to be made for the realisation of the Self before the falling off of the body, for here alone is it possible for the vision of the Self to be as clear as that of a face in a mirror, whereas this is not possible in other worlds apart from that of Brahmā, which however, is difficult to attain. How? This is being answered:
@@ -3380,15 +4359,24 @@ Shankara’s Commentary:
 Com.—How is explained. As one in the world sees his own image reflected in a mirror very distinctly, so the realisation of the atman in one's intelligence, when spotless like a mirror, becomes clear. As in dreams, the perception is indistinct and produced, i.e., (obscured) by the reminiscences of the waking state, so indistinct is the realisation of the atman in the world of the manes, being engrossed in the enjoyment of the fruits of karma. As the image of one's self reflected in water is seen indistinctly, with the various parts not defined, so is the realisation of the atman in the world of the Gandharvas certainly indistinct. Thus, it is inferred from the authority of the sastras, even in other worlds, it is only in one, the Brahmaloka, that it is very distinct, as that of light and shadow and that (Brahmaloka) is hard to attain requiring as means, a combination of very special karma and knowledge, i.e., (worship). The drift, therefore, is that one should attempt to realise the atman even while here (in this world).
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यथादर्शे तथात्मनि यथा स्वप्ने तथा पितृलोके ।
 यथाप्सु परीव ददृशे तथा गन्धर्वलोके च्छायातपयोरिव ब्रह्मलोके ॥ ५ ॥
 कथमिति, उच्यते — यथा आदर्शे प्रतिबिम्बभूतमात्मानं पश्यति लोकः अत्यन्तविविक्तम् , तथा इह आत्मनि स्वबुद्धावादर्शवन्निर्मलीभूतायां विविक्तमात्मनो दर्शनं भवतीत्यर्थः । यथा स्वप्ने अविविक्तं जाग्रद्वासनोद्भूतम् , तथा पितृलोके अविविक्तमेव दर्शनमात्मनः कर्मफलोपभोगासक्तत्वात् । यथा च अप्सु अविविक्तावयवमात्मस्वरूपं परीव ददृशे परिदृश्यत इव, तथा गन्धर्वलोके अविविक्तमेव दर्शनमात्मनः एवं च लोकान्तरेष्वपि शास्त्रप्रामाण्यादवगम्यते । छायातपयोरिव अत्यन्तविविक्तं ब्रह्मलोक एवैकस्मिन् । स च दुष्प्रापः, अत्यन्तविशिष्टकर्मज्ञानसाध्यत्वात् । तस्मादात्मदर्शनाय इहैव यत्नः कर्तव्य इत्यभिप्रायः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V06_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इन्द्रियाणां पृथग्भावमुदयास्तमयौ च यत् ।
+पृथगुत्पद्यमानानां मत्वा धीरो न शोचति ॥ ६ ॥
+कथमसौ बोद्धव्यः, किं वा तदवबोधे प्रयोजनमिति, उच्यते — इन्द्रियाणां श्रोत्रादीनां स्वस्वविषयग्रहणप्रयोजनेन स्वकारणेभ्य आकाशादिभ्यः पृथगुत्पद्यमानानाम् अत्यन्तविशुद्धात्केवलाच्चिन्मात्रात्मस्वरूपात् पृथग्भावं स्वभावविलक्षणात्मकताम् , तथा तेषामेवेन्द्रियाणाम् उदयास्तमयौ च उत्पत्तिप्रलयौ जाग्रत्स्वप्नावस्थाप्रतिपत्त्या नात्मन इति मत्वा ज्ञात्वा विवेकतो धीरः धीमान् न शोचति, आत्मनो नित्यैकस्वभावत्वाव्यभिचाराच्छोककारणत्वानुपपत्तेः । तथा च श्रुत्यन्तरम् ‘तरति शोकमात्मवित्’(छा. उ. ७ । १ । ३) इति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 How is He to be known and what is the need of His knowledge? This is being answered:
@@ -3404,15 +4392,24 @@ Shankara’s Commentary:
 Com.—How is he to be known and what avails it to know him are explained. Of the senses, such as the ear, etc., separately originating from their causes, the akasa, etc., for perceiving their respective objects, knowing their distinctness, i.e., dissimilarity of their nature to the nature of the atman extremely pure, untainted, and all intelligence; and also the rising and setting, i.e., the creation and absorption of the senses, to depend on the waking and sleeping states and that the atman has neither beginning nor end, the intelligent man does not grieve. The eternally identical nature of the atman never changing, there can be no cause of grief. So also another sruti says ‘The knower of the atman crosses grief.’
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 इन्द्रियाणां पृथग्भावमुदयास्तमयौ च यत् ।
 पृथगुत्पद्यमानानां मत्वा धीरो न शोचति ॥ ६ ॥
 कथमसौ बोद्धव्यः, किं वा तदवबोधे प्रयोजनमिति, उच्यते — इन्द्रियाणां श्रोत्रादीनां स्वस्वविषयग्रहणप्रयोजनेन स्वकारणेभ्य आकाशादिभ्यः पृथगुत्पद्यमानानाम् अत्यन्तविशुद्धात्केवलाच्चिन्मात्रात्मस्वरूपात् पृथग्भावं स्वभावविलक्षणात्मकताम् , तथा तेषामेवेन्द्रियाणाम् उदयास्तमयौ च उत्पत्तिप्रलयौ जाग्रत्स्वप्नावस्थाप्रतिपत्त्या नात्मन इति मत्वा ज्ञात्वा विवेकतो धीरः धीमान् न शोचति, आत्मनो नित्यैकस्वभावत्वाव्यभिचाराच्छोककारणत्वानुपपत्तेः । तथा च श्रुत्यन्तरम् ‘तरति शोकमात्मवित्’(छा. उ. ७ । १ । ३) इति ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V07_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इन्द्रियेभ्यः परं मनो मनसः सत्त्वमुत्तमम् ।
+सत्त्वादधि महानात्मा महतोऽव्यक्तमुत्तमम् ॥ ७ ॥
+यस्मादात्मनः इन्द्रियाणां पृथग्भाव उक्तो नासौ बहिरधिगन्तव्यः यस्मात्प्रत्यगात्मा स सर्वस्य ; तत्कथमिति, उच्यते — इन्द्रियेभ्यः परं मन इत्यादि । अर्थानामिहेन्द्रियसमानजातीयत्वादिन्द्रियग्रहणेनैव ग्रहणम् । पूर्ववदन्यत् । सत्त्वशब्दाद्बुद्धिरिहोच्यते ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 The Self, in relation to which the dissimilarity of the senses has been pointed out, is not to be realised outside, for It is the inmost Self of all. How can that be? This is being said:
@@ -3428,12 +4425,11 @@ Shankara’s Commentary:
 Com.—As the senses have been stated to be distinct from the atman, he cannot be externally perceived; because he is the internal principle of all. How it is so, is explained. Beyond the senses, is the mind, etc., As arthas (rudiments) here are of the same class with the senses, they are included in the word Indriya. The rest as previously explained. The word saiva here denotes ‘intellect.’
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 इन्द्रियेभ्यः परं मनो मनसः सत्त्वमुत्तमम् ।
 सत्त्वादधि महानात्मा महतोऽव्यक्तमुत्तमम् ॥ ७ ॥
 यस्मादात्मनः इन्द्रियाणां पृथग्भाव उक्तो नासौ बहिरधिगन्तव्यः यस्मात्प्रत्यगात्मा स सर्वस्य ; तत्कथमिति, उच्यते — इन्द्रियेभ्यः परं मन इत्यादि । अर्थानामिहेन्द्रियसमानजातीयत्वादिन्द्रियग्रहणेनैव ग्रहणम् । पूर्ववदन्यत् । सत्त्वशब्दाद्बुद्धिरिहोच्यते ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - अर्थानामिहेति ॥ ६ - ७ ॥</summary>
@@ -3443,8 +4439,18 @@ Com.—As the senses have been stated to be distinct from the atman, he cannot b
 अर्थानामिहेति ॥ ६ - ७ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V08_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अव्यक्तात्तु परः पुरुषो व्यापकोऽलिङ्ग एव च ।
+यं ज्ञात्वा मुच्यते जन्तुरमृतत्वं च गच्छति ॥ ८ ॥
+अव्यक्तात्तु परः पुरुषः व्यापकः, व्यापकस्याप्याकाशादेः सर्वस्य कारणत्वात् । अलिङ्गः लिङ्ग्यते गम्यते येन तल्लिङ्गं बुद्ध्यादि, तदविद्यमानं यस्य सोऽयमलिङ्गः एव च ; सर्वसंसारधर्मवर्जित इत्येतत् । यं ज्ञात्वा आचार्यतः शास्त्रतश्च मुच्यते जन्तुः अविद्यादिहृदयग्रन्थिभिर्जीवन्नेव ; पतितेऽपि शरीरे अमृतत्वं च गच्छति । सोऽलिङ्गः परोऽव्यक्तात्पुरुष इति पूर्वेणैव सम्बन्धः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Avyaktāt tu paraḥ puruṣaḥ, Puruṣa is superior to the Unmanifested; and He is vyāpakaḥ, pervasive—for He is the source of all pervasive things such as space etc.; aliṅgaḥ—liṅga derivatively means that sign through which anything is comprehended, i.e. intellect etc.—He who has not that liṅga, intellect etc., is indeed aliṅga; that is, He who is devoid of all worldly attributes; eva, indeed. Yaṃ jñātvā, having known whom—from the teacher and the scriptures; jantuḥ, a man; mucyate, becomes freed—even while living—from the bondages of the heart, such as ignorance etc.; and when the body falls, he gacchati amṛtatvam ca, attains immortality as well. This part is to be construed with the earlier thus: He, the aliṅgaḥ (incomprehensible) paraḥ (supreme) Puruṣa, by knowing whom a man becomes free and attains immortality, is superior to the Unmanifested.
@@ -3458,12 +4464,11 @@ Shankara’s Commentary:
 Com.—Beyond the Avyaktam is Purusha all-pervad-ing, being the cause of all akasa, etc., which is all-pervading. Devoid of linga ] that by which anything is reached (known) is linga such as intellect, etc. That does not exist in him; so he is devoid of linga. The meaning in effect is devoid of all the attributes of samsara. Him knowing, both from the preceptor and the sastras, the mortal, even during life, is freed from the knots of the heart, such as ignorance, etc., and even when the body falls, attains immortality. This clause is connected with the previous one thus. He is the Purusha beyond the Avyaktam, etc.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अव्यक्तात्तु परः पुरुषो व्यापकोऽलिङ्ग एव च ।
 यं ज्ञात्वा मुच्यते जन्तुरमृतत्वं च गच्छति ॥ ८ ॥
 अव्यक्तात्तु परः पुरुषः व्यापकः, व्यापकस्याप्याकाशादेः सर्वस्य कारणत्वात् । अलिङ्गः लिङ्ग्यते गम्यते येन तल्लिङ्गं बुद्ध्यादि, तदविद्यमानं यस्य सोऽयमलिङ्गः एव च ; सर्वसंसारधर्मवर्जित इत्येतत् । यं ज्ञात्वा आचार्यतः शास्त्रतश्च मुच्यते जन्तुः अविद्यादिहृदयग्रन्थिभिर्जीवन्नेव ; पतितेऽपि शरीरे अमृतत्वं च गच्छति । सोऽलिङ्गः परोऽव्यक्तात्पुरुष इति पूर्वेणैव सम्बन्धः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - लिङ्ग्यते गम्यते येने</summary>
@@ -3473,8 +4478,18 @@ Com.—Beyond the Avyaktam is Purusha all-pervad-ing, being the cause of all aka
 लिङ्ग्यते गम्यते येनेति ॥ ८ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V09_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न सन्दृशे तिष्ठति रूपमस्य न चक्षुषा पश्यति कश्चनैनम् ।
+हृदा मनीषा मनसाभिक्लृप्तो य एतद्विदुरमृतास्ते भवन्ति ॥ ९ ॥
+कथं तर्हि तस्य अलिङ्गस्य दर्शनमुपपद्यत इति, उच्यते — न सन्दृशे सन्दर्शनविषये न तिष्ठति प्रत्यगात्मनः अस्य रूपम् । अतः न चक्षुषा सर्वेन्द्रियेण, चक्षुर्ग्रहणस्योपलक्षणार्थत्वात् , पश्यति नोपलभते कश्चन कश्चिदपि एनं प्रकृतमात्मानम् । कथं तर्हि तं पश्येदिति, उच्यते — हृदा हृत्स्थया बुद्ध्या, मनीषा मनसः सङ्कल्पादिरूपस्य ईष्टे नियन्तृत्वेनेति मनीट् तया मनीषा विकल्पवर्जितया बुद्ध्या । मनसा मननरूपेण सम्यग्दर्शनेन अभिक्लृप्तः अभिसमर्थितः अभिप्रकाशित इत्येतत् । आत्मा ज्ञातुं शक्य इति वाक्यशेषः । तमात्मानं ब्रह्म एतत् ये विदुः अमृताः ते भवन्ति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 How can there, then, be any possibility of the vision of the incomprehensible? This is being said:
@@ -3489,12 +4504,11 @@ Asya rūpam, His form—the form of this inmost Self; na tiṣṭhati, does not 
 NOTE: Commentary is missing from the book.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 न सन्दृशे तिष्ठति रूपमस्य न चक्षुषा पश्यति कश्चनैनम् ।
 हृदा मनीषा मनसाभिक्लृप्तो य एतद्विदुरमृतास्ते भवन्ति ॥ ९ ॥
 कथं तर्हि तस्य अलिङ्गस्य दर्शनमुपपद्यत इति, उच्यते — न सन्दृशे सन्दर्शनविषये न तिष्ठति प्रत्यगात्मनः अस्य रूपम् । अतः न चक्षुषा सर्वेन्द्रियेण, चक्षुर्ग्रहणस्योपलक्षणार्थत्वात् , पश्यति नोपलभते कश्चन कश्चिदपि एनं प्रकृतमात्मानम् । कथं तर्हि तं पश्येदिति, उच्यते — हृदा हृत्स्थया बुद्ध्या, मनीषा मनसः सङ्कल्पादिरूपस्य ईष्टे नियन्तृत्वेनेति मनीट् तया मनीषा विकल्पवर्जितया बुद्ध्या । मनसा मननरूपेण सम्यग्दर्शनेन अभिक्लृप्तः अभिसमर्थितः अभिप्रकाशित इत्येतत् । आत्मा ज्ञातुं शक्य इति वाक्यशेषः । तमात्मानं ब्रह्म एतत् ये विदुः अमृताः ते भवन्ति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - न सन्दृश इति ।</summary>
@@ -3538,8 +4552,18 @@ NOTE: Commentary is missing from the book.
 यद्यन्मया दृश्यते बाह्यं घटादि तत्तदहं यथा न भवामि तथाऽस्मिन्नपि सङ्घाते यद्यद्दृश्यं तत्तदहं न भवामि किन्तु योऽत्र ज्ञोंऽशः सोऽपि सर्वशरीरेष्वेकलक्षणलक्षितत्वादेक एवेति विचारेण प्रथमं सम्भावित इत्यर्थः ॥ ९ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V10_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदा पञ्चावतिष्ठन्ते ज्ञानानि मनसा सह ।
+बुद्धिश्च न विचेष्टति तामाहुः परमां गतिम् ॥ १० ॥
+सा हृन्मनीट् कथं प्राप्यत इति तदर्थो योग उच्यते — यदा यस्मिन्काले स्वविषयेभ्यो निवर्तितानि आत्मन्येव पञ्च ज्ञानानि — ज्ञानार्थत्वाच्छ्रोत्रादीनीन्द्रियाणि ज्ञानान्युच्यन्ते — अवतिष्ठन्ते सह मनसा यदनुगतानि, येन सङ्कल्पादिव्यावृत्तेनान्तःकरणेन । बुद्धिश्च अध्यवसायलक्षणा न विचेष्टति स्वव्यापारेषु न विचेष्टते न व्याप्रियते, तामाहुः परमां गतिम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 How can the ruler in the heart be attained? For that purpose yoga is being inculcated:
@@ -3554,12 +4578,11 @@ When the five organs of perception become still, together with the mind, and the
 NOTE: Tranlsation and commentary is missing from the book. The alternate translation for the verse presented above is from Swami Paramananda.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यदा पञ्चावतिष्ठन्ते ज्ञानानि मनसा सह ।
 बुद्धिश्च न विचेष्टति तामाहुः परमां गतिम् ॥ १० ॥
 सा हृन्मनीट् कथं प्राप्यत इति तदर्थो योग उच्यते — यदा यस्मिन्काले स्वविषयेभ्यो निवर्तितानि आत्मन्येव पञ्च ज्ञानानि — ज्ञानार्थत्वाच्छ्रोत्रादीनीन्द्रियाणि ज्ञानान्युच्यन्ते — अवतिष्ठन्ते सह मनसा यदनुगतानि, येन सङ्कल्पादिव्यावृत्तेनान्तःकरणेन । बुद्धिश्च अध्यवसायलक्षणा न विचेष्टति स्वव्यापारेषु न विचेष्टते न व्याप्रियते, तामाहुः परमां गतिम् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - सा हृदिति ।</summary>
@@ -3577,8 +4600,18 @@ NOTE: Tranlsation and commentary is missing from the book. The alternate transla
 येन येन मनसाऽधिष्ठितानि तेन तेन सहावतिष्ठन्ते निवृत्तव्यापाराणि भवन्तीत्यर्थः ॥ १० ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V11_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तां योगमिति मन्यन्ते स्थिरामिन्द्रियधारणाम् ।
+अप्रमत्तस्तदा भवति योगो हि प्रभवाप्ययौ ॥ ११ ॥
+ताम् ईदृशीं तदवस्थां योगमिति मन्यन्ते वियोगमेव सन्तम् । सर्वानर्थसंयोगवियोगलक्षणा हीयमवस्था योगिनः । एतस्यां ह्यवस्थायाम् अविद्याध्यारोपणवर्जितस्वरूपप्रतिष्ठ आत्मा स्थिरामिन्द्रियधारणां स्थिरामचलामिन्द्रियधारणां बाह्यान्तःकरणानां धारणमित्यर्थः । अप्रमत्तः प्रमादवर्जितः समाधानं प्रति नित्यं यत्नवान् तदा तस्मिन्काले, यदैव प्रवृत्तयोगो भवतीति सामर्थ्यादवगम्यते । न हि बुद्ध्यादिचेष्टाभावे प्रमादसम्भवोऽस्ति । तस्मात्प्रागेव बुद्ध्यादिचेष्टोपरमात् अप्रमादो विधीयते । अथवा, यदैव इन्द्रियाणां स्थिरा धारणा, तदानीमेव निरङ्कुशमप्रमत्तत्वमित्यतोऽभिधीयते अप्रमत्तस्तदा भवतीति । कुतः ? योगो हि यस्मात् प्रभवाप्ययौ उपजनापायधर्मक इत्यर्थः । अतः अपायपरिहारायाप्रमादः कर्तव्य इत्यभिप्रायः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Manyante, they consider; tām, that state—which is such; viz sthirām indriyadhāraṇām, the steady control of the senses, i.e. keeping the inner and outer organs steady; yogam iti, as yoga (joining)—though in reality it is disjunction, for this state of the yogi consists in the cessation of the contact with all evils, and in this state, indeed, is the Self established in Its own nature, free from the superimposition of ignorance. Bhavati, one becomes; apramattaḥ, unerring—ever careful about the concentration of mind; tadā, at that time—at the very time that one commences yoga, which meaning follows from the implication of the context; for when the intellect etc., cease to function, there can be no possibility of carelessness; therefore the carefulness is enjoined even before the cessation of the activities of the intellect etc. Or since unimpeded vigilance is possible only when the senses are kept steady, it is stated, "One becomes unerring at that time." Why? Yogaḥ hi prabhavāpyayau, for yoga is subject to growth and decay—this is the meaning. Therefore vigilance is needed for avoiding decay.footnote{The sentence "Therefore" etc., follows up the first interpretation, where the Upaniṣad gives an injunction about the need of vigilance, the word, "becomes", being transformed into "should become". The second interpretation—starting with "Or since"—is a statement of fact.} This is the idea.
@@ -3593,12 +4626,11 @@ This firm holding back of the senses is what is known as Yoga. Then one should b
 NOTE: Tranlsation and commentary is missing from the book. The alternate translation for the verse presented above is from Swami Paramananda.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 तां योगमिति मन्यन्ते स्थिरामिन्द्रियधारणाम् ।
 अप्रमत्तस्तदा भवति योगो हि प्रभवाप्ययौ ॥ ११ ॥
 ताम् ईदृशीं तदवस्थां योगमिति मन्यन्ते वियोगमेव सन्तम् । सर्वानर्थसंयोगवियोगलक्षणा हीयमवस्था योगिनः । एतस्यां ह्यवस्थायाम् अविद्याध्यारोपणवर्जितस्वरूपप्रतिष्ठ आत्मा स्थिरामिन्द्रियधारणां स्थिरामचलामिन्द्रियधारणां बाह्यान्तःकरणानां धारणमित्यर्थः । अप्रमत्तः प्रमादवर्जितः समाधानं प्रति नित्यं यत्नवान् तदा तस्मिन्काले, यदैव प्रवृत्तयोगो भवतीति सामर्थ्यादवगम्यते । न हि बुद्ध्यादिचेष्टाभावे प्रमादसम्भवोऽस्ति । तस्मात्प्रागेव बुद्ध्यादिचेष्टोपरमात् अप्रमादो विधीयते । अथवा, यदैव इन्द्रियाणां स्थिरा धारणा, तदानीमेव निरङ्कुशमप्रमत्तत्वमित्यतोऽभिधीयते अप्रमत्तस्तदा भवतीति । कुतः ? योगो हि यस्मात् प्रभवाप्ययौ उपजनापायधर्मक इत्यर्थः । अतः अपायपरिहारायाप्रमादः कर्तव्य इत्यभिप्रायः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - सर्वानर्थेति ।</summary>
@@ -3626,8 +4658,18 @@ NOTE: Tranlsation and commentary is missing from the book. The alternate transla
 कुत इति ॥ ११ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V12_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नैव वाचा न मनसा प्राप्तुं शक्यो न चक्षुषा ।
+अस्तीति ब्रुवतोऽन्यत्र कथं तदुपलभ्यते ॥ १२ ॥
+बुद्ध्यादिचेष्टाविषयं चेद्ब्रह्म इदं तदिति विशेषतो गृह्येत, बुद्ध्याद्युपरमे च ग्रहणकारणाभावादनुपलभ्यमानं नास्त्येव ब्रह्म । यद्धि करणगोचरं तदस्तीति प्रसिद्धं लोके विपरीतं चासदिति । अतश्चानर्थको योगोऽनुपलभ्यमानत्वाद्वा नास्तीत्युपलब्धव्यं ब्रह्मेत्येवं प्राप्ते, इदमुच्यते । सत्यम् । नैव वाचा न मनसा न चक्षुषा नान्यैरपीन्द्रियैः प्राप्तुं शक्यते इत्यर्थः । तथापि सर्वविशेषरहितोऽपि जगतो मूलमित्यवगतत्वादस्त्येव, कार्यप्रविलापनस्यास्तित्वनिष्ठत्वात् । तथा हीदं कार्यं सौक्ष्म्यतारतम्यपारम्पर्येणानुगम्यमानं सद्बुद्धिनिष्ठामेवावगमयति । यदापि विषयप्रविलापनेन प्रविलाप्यमाना बुद्धिः, तदापि सा सत्प्रत्ययगर्भैव विलीयते । बुद्धिर्हि नः प्रमाणं सदसतोर्याथात्म्यावगमे । मूलं चेज्जगतो न स्यादसदन्वितमेवेदं कार्यमसदसदित्येव गृह्येत, न त्वेतदस्ति ; सत्सदित्येव तु गृह्यते ; यथा मृदादिकार्यं घटादि मृदाद्यन्वितम् । तस्माज्जगतो मूलमात्मा अस्तीत्येवोपलब्धव्यः । कस्मात् ? अस्तीति ब्रुवतः अस्तित्ववादिन आगमार्थानुसारिणः श्रद्दधानादन्यत्र नास्तिकवादिनि नास्ति जगतो मूलमात्मा निरन्वयमेवेदं कार्यमभावान्तं प्रविलीयत इति मन्यमाने विपरीतदर्शिनि, कथं तद्ब्रह्म तत्त्‌वत उपलभ्यते ; न कथञ्चनोपलभ्यत इत्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 It is true that na eva vācā, neither through speech; na manasā, nor through mind; na cakṣuṣā, nor through eye; nor through the other senses; prāptum śakyaḥ, It is to be attained; i.e. It cannot be attained; still though It is devoid of all attributes, It does exist, since It is known as the root of the universe; for the denial of effects presupposes some existence as their ultimate limit. Similarly, this effect (in the form of the universe) when traced back in ascending order of subtleness, makes one apprised of the idea of existence as its ultimate resort. Even when the intellect is being attenuated through the sublation of objects, the intellect dissolves only as pregnant with a concept of existence. And reason, indeed, is the proof for us in ascertaining the real nature of the existent and the non-existent. If the world had no root, this creation would be filled with non-existence and would be perceived as non-existent. But in fact, this is not so; it is perceived as "existing", just as a pot etc., produced from earth etc., are perceived as permeated with earth. Therefore the Self, the root of the universe, is to be realised as existing. Why? Asti iti bruvataḥ, apart from the faithful one who, following the scriptures, speaks of existence; anyatra, anywhere else—in the one who holds the theory of non-existence, in the one who thinks perversely in this way, "The root of the world, the Self, does not exist; this effect is causeless, and it gets dissolved into non-existence as its end"; katham, how; can tat, that Brahman; upalabhyate, be known? The idea is that It is not perceived in any way.
@@ -3641,12 +4683,11 @@ Shankara’s Commentary:
 Com.—If the Brahman could be perceived by the operation of the intellect, etc., it can be specifically apprehended as this or that. When the intellect, etc., cease to act, Brahman which is not cognised, in the absence of the cause of cognition, does certainly not exist; for, it is only when anything is perceived by the instruments of cognition, it is reputed in the world to exist; and the contrary is said to be non-existing; and, therefore, yoga is useless; or, the Brahman not being known should be known as non-existing. If it is thus urged, it is thus replied ‘true not by speech, not by mind, not by the eye, not by other senses, could he be known; still, though devoid of any attributes, being known as the origin of the universe, he certainly exists; for, that into which effects are absorbed must certainly exist; for, here also, this effect traced back in the ascending series of subtlety leads only to the conviction of something as existent (in the last resort).’ The intellect, even in the ultimate analysis of all the objects of perception, is still pregnant with a belief in the existence of something; for, the intellect is our authority in the comprehending of the real nature of existence and non-existence. If the universe had no existing cause, then the effect (the world) being inseparably connected with non-existence would be apprehended as nonexisting. But this is not so; it is perceived as existing only as pot, etc., made of earth, is perceived in combination with earth. Therefore, the cause of the world, the atman, must be known as existing. Wherefore? In any other than him who believes in existence, follows the drift of the agamas and is possessed of faith, i.e., one who argues that there is no atman, the source of the universe, and that all this effect not connected with any cause is absorbed into nonexistence and who thus sees perversely, how can that Brahman be truly known? The meaning is it cannot at all be known.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 नैव वाचा न मनसा प्राप्तुं शक्यो न चक्षुषा ।
 अस्तीति ब्रुवतोऽन्यत्र कथं तदुपलभ्यते ॥ १२ ॥
 बुद्ध्यादिचेष्टाविषयं चेद्ब्रह्म इदं तदिति विशेषतो गृह्येत, बुद्ध्याद्युपरमे च ग्रहणकारणाभावादनुपलभ्यमानं नास्त्येव ब्रह्म । यद्धि करणगोचरं तदस्तीति प्रसिद्धं लोके विपरीतं चासदिति । अतश्चानर्थको योगोऽनुपलभ्यमानत्वाद्वा नास्तीत्युपलब्धव्यं ब्रह्मेत्येवं प्राप्ते, इदमुच्यते । सत्यम् । नैव वाचा न मनसा न चक्षुषा नान्यैरपीन्द्रियैः प्राप्तुं शक्यते इत्यर्थः । तथापि सर्वविशेषरहितोऽपि जगतो मूलमित्यवगतत्वादस्त्येव, कार्यप्रविलापनस्यास्तित्वनिष्ठत्वात् । तथा हीदं कार्यं सौक्ष्म्यतारतम्यपारम्पर्येणानुगम्यमानं सद्बुद्धिनिष्ठामेवावगमयति । यदापि विषयप्रविलापनेन प्रविलाप्यमाना बुद्धिः, तदापि सा सत्प्रत्ययगर्भैव विलीयते । बुद्धिर्हि नः प्रमाणं सदसतोर्याथात्म्यावगमे । मूलं चेज्जगतो न स्यादसदन्वितमेवेदं कार्यमसदसदित्येव गृह्येत, न त्वेतदस्ति ; सत्सदित्येव तु गृह्यते ; यथा मृदादिकार्यं घटादि मृदाद्यन्वितम् । तस्माज्जगतो मूलमात्मा अस्तीत्येवोपलब्धव्यः । कस्मात् ? अस्तीति ब्रुवतः अस्तित्ववादिन आगमार्थानुसारिणः श्रद्दधानादन्यत्र नास्तिकवादिनि नास्ति जगतो मूलमात्मा निरन्वयमेवेदं कार्यमभावान्तं प्रविलीयत इति मन्यमाने विपरीतदर्शिनि, कथं तद्ब्रह्म तत्त्‌वत उपलभ्यते ; न कथञ्चनोपलभ्यत इत्यर्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - बुद्ध्या­दि­चे­ष्टा­वि­षयं</summary>
@@ -3712,8 +4753,18 @@ Com.—If the Brahman could be perceived by the operation of the intellect, etc.
 अस्तीति ब्रुवत इत्यादिना ॥ १२ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V13_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अस्तीत्येवोपलब्धव्यस्तत्त्वभावेन चोभयोः ।
+अस्तीत्येवोपलब्धस्य तत्त्वभावः प्रसीदति ॥ १३ ॥
+तस्मादपोह्यासद्वादिपक्षमासुरम् अस्तीत्येव आत्मा उपलब्धव्यः सत्कार्यबुद्ध्याद्युपाधिभिः । यदा तु तद्रहितोऽविक्रिय आत्मा कार्यं च कारणव्यतिरेकेण नास्ति ‘वाचारम्भणं विकारो नामधेयं मृत्तिकेत्येव सत्यम्’(छा. उ. ६ । १ । ४) इति श्रुतेः, तदा तस्य निरुपाधिकस्यालिङ्गस्य सदसदादिप्रत्ययविषयत्ववर्जितस्यात्मनस्तत्त्वभावो भवति । तेन च रूपेणात्मोपलब्धव्य इत्यनुवर्तते । तत्राप्युभयोः सोपाधिकनिरुपाधिकयोरस्तित्वतत्त्वभावयोः — निर्धारणार्था षष्ठी — पूर्वमस्तीत्येवोपलब्धस्यात्मनः सत्कार्योपाधिकृतास्तित्वप्रत्ययेनोपलब्धस्येत्यर्थः । पश्चात्प्रत्यस्तमितसर्वोपाधिरूप आत्मनः तत्त्वभावः विदिताविदिताभ्यामन्योऽद्वयस्वभावः नेति नेतीत्यस्थूलमनण्वह्रस्वमदृश्येऽनात्म्ये निरुक्तेऽनिलयन इत्यादिश्रुतिनिर्दिष्टः प्रसीदति अभिमुखीभवति । आत्मप्रकाशनाय पूर्वमस्तीत्युपलब्धवत इत्येतत् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Therefore, eschewing the devilish company of those who advance the theory of non-existence, asti iti eva upalabdhavyaḥ, the Self should be realised as existing (i.e. immanent in all)—as productive of effects in which existence inheres, and as having the intellect etc., as Its limiting adjuncts. But when the Self is devoid of all that and is not subject to changes—and effects do not exist apart from their cause, because of the Vedic text, "All modification is mere name, being supported by speech—earth alone is real" (Ch. VI.i.4)—then of that unconditioned, attributeless Self that is free from becoming an object of such concepts as existence and non-existence; tattvabhāvaḥ, the true (transcendental) nature—(bhavati) is revealed. (Tattvabhāvena), in that (truly revealed) form, too—“is the Self to be realised”, this much is to be supplied. The sixth (genitive) case in ubhayoḥ is used to imply selection. Ubhayoḥ, of the two (aspects), again—of the conditioned and the unconditioned, of the aspects of immanence and transcendence; the tattvabhāvaḥ, the real (transcendental) aspect; asti iti eva upalabdhasya, of that very Self which was earlier realised as existingfootnote{The Self which was inferred as existing from the fact of Its being the cause of all the effects that are perceived as existing.} (as immanent), i.e., which was known through the idea of existence called up by the limiting adjuncts that are themselves the effects of an existing entity; that real aspect of that very Self prasīdati, becomes favourably disposed for revealing Itself—i.e. to the man who had realised It earlier as existence; the real aspect being that from which all limiting adjuncts have vanished, which is different from the known and the unknown, is non-dual by nature, and is ascertained by such Vedic texts as, “not this, not this” (Bṛ. II.iii.6, III.ix.26), “not gross, not subtle, not short” (Bṛ. III.viii.8), “in the changeless, bodiless, inexpressible, unsupporting” (Tai. II.vii.1).
@@ -3727,12 +4778,11 @@ Shankara’s Commentary:
 Com.—Therefore, having abandoned the theory of those who argue for non-existence, the atman should be known as existing, as productive of effects and conditioned by intelligence. But when the atman is devoid of that and subject to no modification (an effect has no existence independent of the cause); as the sruti says ‘a modification is a mere matter of speech and name; that it is mud is alone true,’ then, is the true nature of the atman unconditioned, devoid of indicative marks, and incapable of being thought of, as existent or non-existent. In that nature also, ‘the atman should be known’ follows. Of these two] of the conditioned and the unconditioned, i.e., known as existence and its true nature; the genitive case has the froce of Nirdharana, i.e., determining; of the atman previously known as merely existent] of the atman known by the belief in its existence produced by its limitations, i.e., its perceived effects. Afterwards, the real nature of the atman subject to no condition, different from both the known and the unknown, i.e., the manifested universe and the prakriti, one without a second, and indicated by the srutis ‘ not this, not that, etc.,’ ‘not gross, not subtle, not short ‘in the invisible, bodiless, supportless, etc.,’ faces him who had previously realised it as existent.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अस्तीत्येवोपलब्धव्यस्तत्त्वभावेन चोभयोः ।
 अस्तीत्येवोपलब्धस्य तत्त्वभावः प्रसीदति ॥ १३ ॥
 तस्मादपोह्यासद्वादिपक्षमासुरम् अस्तीत्येव आत्मा उपलब्धव्यः सत्कार्यबुद्ध्याद्युपाधिभिः । यदा तु तद्रहितोऽविक्रिय आत्मा कार्यं च कारणव्यतिरेकेण नास्ति ‘वाचारम्भणं विकारो नामधेयं मृत्तिकेत्येव सत्यम्’(छा. उ. ६ । १ । ४) इति श्रुतेः, तदा तस्य निरुपाधिकस्यालिङ्गस्य सदसदादिप्रत्ययविषयत्ववर्जितस्यात्मनस्तत्त्वभावो भवति । तेन च रूपेणात्मोपलब्धव्य इत्यनुवर्तते । तत्राप्युभयोः सोपाधिकनिरुपाधिकयोरस्तित्वतत्त्वभावयोः — निर्धारणार्था षष्ठी — पूर्वमस्तीत्येवोपलब्धस्यात्मनः सत्कार्योपाधिकृतास्तित्वप्रत्ययेनोपलब्धस्येत्यर्थः । पश्चात्प्रत्यस्तमितसर्वोपाधिरूप आत्मनः तत्त्वभावः विदिताविदिताभ्यामन्योऽद्वयस्वभावः नेति नेतीत्यस्थूलमनण्वह्रस्वमदृश्येऽनात्म्ये निरुक्तेऽनिलयन इत्यादिश्रुतिनिर्दिष्टः प्रसीदति अभिमुखीभवति । आत्मप्रकाशनाय पूर्वमस्तीत्युपलब्धवत इत्येतत् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यदा त्विति ।</summary>
@@ -3752,8 +4802,18 @@ Com.—Therefore, having abandoned the theory of those who argue for non-existen
 सदुपलभ्यमानं कार्यमुपाधिर्यस्य कारणत्वस्य तत्कृतो योऽस्तित्वप्रत्ययः कारणत्वादस्ति पर आत्मेति तेनोपलब्धस्येति योजना ॥ १३ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V14_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदा सर्वे प्रमुच्यन्ते कामा येऽस्य हृदि श्रिताः ।
+अथ मर्त्योऽमृतो भवत्यत्र ब्रह्म समश्नुते ॥ १४ ॥
+एवं परमार्थात्मदर्शिनो यदा यस्मिन्काले सर्वे कामाः कामयितव्यस्यान्यस्याभावात् प्रमुच्यन्ते विशीर्यन्ते ; ये अस्य प्राक्प्रतिबोधाद्विदुषो हृदि बुद्धौ श्रिताः आश्रिताः ; बुद्धिर्हि कामानामाश्रयः नात्मा, ‘कामः सङ्कल्पः’(बृ. उ. १ । ५ । ३) इत्यादिश्रुत्यन्तराच्च ; अथ तदा मर्त्यः प्राक्प्रबोधादासीत् स प्रबोधोत्तरकालमविद्याकामकर्मलक्षणस्य मृत्योर्विनाशात् अमृतो भवति गमनप्रयोजकस्य मृत्योर्विनाशाद्गमनानुपपत्तेः । अत्र इहैव प्रदीपनिर्वाणवत्सर्वबन्धनोपशमात् ब्रह्म समश्नुते ब्रह्मैव भवतीत्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Of the man who has realised the supreme Reality, yadā, when; sarve kāmāḥ, all desires; pramucyante, fall off, are broken to pieces; owing to the absence of anything else to be desired; ye, the desires which; hṛdi śritāḥ, clung to the heart; asya, of that man of knowledge, before his enlightenment—the intellect, and not the Self, being the seat of the desires, which fact is also supported by another Vedic text—“desire, thought, (doubt, etc., all these are but the mind)” (Bṛ. I. v. 3); atha, then; he who was before enlightenment martyaḥ, mortal, amṛtaḥ bhavati, becomes immortal, after enlightenment—by virtue of the elimination of death constituted by ignorance, desire, and deeds; death, which causes departure, having been destroyed, there remains no possibility of departure, and hence atra, here itself; owing to the cessation of all bondage, like the blowing out of a lamp, samaśnute brahma, (he) attains Brahman, i.e. (he) becomes Brahman Itself.
@@ -3769,12 +4829,11 @@ Shankara’s Commentary:
 Com.—When of the person thus seeing the truth, all desires, which were clinging to the intellect of the knower before he attained the knowledge, fall off from want of anything else to be desired (for intellect and not the atman is the seat of desires, and also from another sruti which says desire, volition, etc.), then the mortal (he was so before he attained the knowledge), subsequently to the acquisition of knowledge, becomes immortal, death consisting in ignorance, desire and karma being destroyed, and becomes Brahman even here (there being no necessity of going, death resulting in a going having been destroyed) like fire extinguished, all bondage being destroyed.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यदा सर्वे प्रमुच्यन्ते कामा येऽस्य हृदि श्रिताः ।
 अथ मर्त्योऽमृतो भवत्यत्र ब्रह्म समश्नुते ॥ १४ ॥
 एवं परमार्थात्मदर्शिनो यदा यस्मिन्काले सर्वे कामाः कामयितव्यस्यान्यस्याभावात् प्रमुच्यन्ते विशीर्यन्ते ; ये अस्य प्राक्प्रतिबोधाद्विदुषो हृदि बुद्धौ श्रिताः आश्रिताः ; बुद्धिर्हि कामानामाश्रयः नात्मा, ‘कामः सङ्कल्पः’(बृ. उ. १ । ५ । ३) इत्यादिश्रुत्यन्तराच्च ; अथ तदा मर्त्यः प्राक्प्रबोधादासीत् स प्रबोधोत्तरकालमविद्याकामकर्मलक्षणस्य मृत्योर्विनाशात् अमृतो भवति गमनप्रयोजकस्य मृत्योर्विनाशाद्गमनानुपपत्तेः । अत्र इहैव प्रदीपनिर्वाणवत्सर्वबन्धनोपशमात् ब्रह्म समश्नुते ब्रह्मैव भवतीत्यर्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - सर्वे कामाः</summary>
@@ -3792,8 +4851,18 @@ Com.—When of the person thus seeing the truth, all desires, which were clingin
 बुद्धिर्हीति ॥ १४ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V15_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदा सर्वे प्रभिद्यन्ते हृदयस्येह ग्रन्थयः ।
+अथ मर्त्योऽमृतो भवत्येतावद्ध्यनुशासनम् ॥ १५ ॥
+कदा पुनः कामानां मूलतो विनाश इति, उच्यते — यदा सर्वे प्रभिद्यन्ते भेदमुपयान्ति विनश्यन्ति हृदयस्य बुद्धेरिह जीवत एव ग्रन्थयो ग्रन्थिवद्दृढबन्धनरूपा अविद्याप्रत्यया इत्यर्थः । अहमिदं शरीरं ममेदं धनं सुखी दुःखी चाहमित्येवमादिलक्षणाः तद्विपरीतात् ब्रह्मात्मप्रत्ययोपजननात् ब्रह्मैवाहमस्म्यसंसारीति विनष्टेष्वविद्याग्रन्थिषु तन्निमित्ताः कामा मूलतो विनश्यन्ति । अथ मर्त्योऽमृतो भवति एतावद्धि एतावदेवैतावन्मात्रं नाधिकमस्तीत्याशङ्का कर्तव्या । अनुशासनम् अनुशिष्टः उपदेशः सर्ववेदान्तानामिति वाक्यशेषः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Yadā, when; sarve granthayaḥ, all the knots—i.e. all concepts arising from ignorance, that bind one fast like knots; hṛdayasya, of the intellect; prabhidyante, get shattered, are destroyed; iha, here—even while a man is living.
@@ -3811,12 +4880,11 @@ Shankara’s Commentary:
 Com.—When again, the up-rooting of all desires takes place is explained. When all the ties of the heart of one, while yet alive, i.e., all the modifications of the intellect due to ignorance which are in the nature of fast-bound knots are destroyed; when the ties of the heart, i.e., such as the beliefs ‘I am this body,’ ‘this is my wealth,’ ‘I am happy or miserable,’ etc., are destroyed by the rise of the contrary belief in the identity of the Brahman and the atman, in the form ‘I am certainly Brahman not subject to Samsara’ the desires which originate in those ties are destroyed to their very root; then the mortal becomes immortal. Thus much alone—the doubt that there is more should not be raised—is the instruction. Of all the Vedantas’ should be supplied to complete the sentence,
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यदा सर्वे प्रभिद्यन्ते हृदयस्येह ग्रन्थयः ।
 अथ मर्त्योऽमृतो भवत्येतावद्ध्यनुशासनम् ॥ १५ ॥
 कदा पुनः कामानां मूलतो विनाश इति, उच्यते — यदा सर्वे प्रभिद्यन्ते भेदमुपयान्ति विनश्यन्ति हृदयस्य बुद्धेरिह जीवत एव ग्रन्थयो ग्रन्थिवद्दृढबन्धनरूपा अविद्याप्रत्यया इत्यर्थः । अहमिदं शरीरं ममेदं धनं सुखी दुःखी चाहमित्येवमादिलक्षणाः तद्विपरीतात् ब्रह्मात्मप्रत्ययोपजननात् ब्रह्मैवाहमस्म्यसंसारीति विनष्टेष्वविद्याग्रन्थिषु तन्निमित्ताः कामा मूलतो विनश्यन्ति । अथ मर्त्योऽमृतो भवति एतावद्धि एतावदेवैतावन्मात्रं नाधिकमस्तीत्याशङ्का कर्तव्या । अनुशासनम् अनुशिष्टः उपदेशः सर्ववेदान्तानामिति वाक्यशेषः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - कदा पुनरिति ॥ १५ ॥</summary>
@@ -3826,8 +4894,18 @@ Com.—When again, the up-rooting of all desires takes place is explained. When 
 कदा पुनरिति ॥ १५ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V16_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शतं चैका च हृदयस्य नाड्यस्तासां मूर्धानमभिनिःसृतैका ।
+तयोर्ध्वमायन्नमृतत्वमेति विष्वङ्ङन्या उत्क्रमणे भवन्ति ॥ १६ ॥
+निरस्ताशेषविशेषव्यापिब्रह्मात्मप्रतिपत्त्या प्रभिन्नसमस्ताविद्यादिग्रन्थेः जीवत एव ब्रह्मभूतस्य विदुषो न गतिर्विद्यते, ‘अत्र ब्रह्म समश्नुते’(क. उ. २ । ३ । १४) इत्युक्तत्वात् ‘न तस्य प्राणा उत्क्रामन्ति ब्रह्मैव सन्ब्रह्माप्येति’(बृ. उ. ४ । ४ । ६) इति श्रुत्यन्तराच्च । ये पुनर्मन्दब्रह्मविदो विद्यान्तरशीलिनश्च ब्रह्मलोकभाजः ये च तद्विपरीताः संसारभाजः, तेषामेष गतिविशेष उच्यते प्रकृतोत्कृष्टब्रह्मविद्याफलस्तुतये । किञ्चान्यत् , अग्निविद्या पृष्टा प्रत्युक्ता च । तस्याश्च फलप्राप्तिप्रकारो वक्तव्य इति मन्त्रारम्भः । तत्र — शतं च शतसङ्ख्याकाः एका च सुषुम्ना नाम पुरुषस्य हृदयाद्विनिःसृताः नाड्यः सिराः ; तासां मध्ये मूर्धानं भित्त्वा अभिनिःसृता निर्गता एका सुषुम्ना नाम । तया अन्तकाले हृदये आत्मानं वशीकृत्य योजयेत् । तया नाड्या ऊर्ध्वम् उपरि आयन् गच्छन् आदित्यद्वारेण अमृतत्वम् अमरणधर्मत्वमापेक्षिकम् — ‘आभूतसम्प्लवं स्थानममृतत्वं हि भाष्यते’(वि. पु. २ । ८ । ९७) इति स्मृतेः — ब्रह्मणा वा सह कालान्तरेण मुख्यममृतत्वमेति भुक्त्वा भोगाननुपमान्ब्रह्मलोकगतान् । विष्वङ् नानागतयः अन्या नाड्यः उत्क्रमणे उत्क्रमणनिमित्तं भवन्ति संसारप्रतिपत्त्यर्था एव भवन्तीत्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 The nerves that issue out of the heart of a man are śatam, a hundred in number; ca ekā, and one—called suṣumṇā. Tāsām, of these; ekā, the one—the suṣumṇā; abhiniḥsṛtā, goes out, by piercing through mūrdhānam, the head. At the time of death one should bring one's mind under control through that (suṣumṇā) nerve, and get it concentrated in the heart. Tayā, through that nerve; ūrdhvam āyan, going up—along the Path of Sun (uttara-mārga); one eti, attains; amṛtatvam, immortality—which is relative because of the Smṛti, "The place (i.e. Brahmaloka) that lasts till the absorption of all the elements (i.e. cosmic dissolution) is called immortality" (Viṣṇu Purāṇa, II. viii. 97). Or—after having enjoyed incomparable pleasures, abounding in the world of Brahmā, he attains immortality, in the primary sense of the word, along with Hiraṇyagarbha (Brahmā), in due course of time. Viṣvak anyāḥ, the other nerves that branch out (otherwise), in different directions, become the causes utkramaṇe, for death, i.e. for the attainment of the worldly state alone.
@@ -3841,12 +4919,11 @@ Shankara’s Commentary:
 Com.—It has been stated that there is no going; for, the knower who has attained the knowledge that the atman is the all-pervading Brahman devoid of all attributes and who has untied all the knots due to ignorance, &c., and who has become Brahman even while alive; because, says the sruti ‘ he attains Brahman here’ and also says another sruti ‘ his pranas do not go out.’ ‘Being Brahman, he attains Brahman; but, for those who attain Brahmaloka by the knowledge of the lower Brahman and by other kinds of worship and for those of an opposite kind who whirl in samsara this special way is pointed out, with a view to eulogise the fruits of the knowledge of the higher Brahman now treated of; moreover, the knowledge of the agni has been made the subject of a question and a reply and this mantra is begun also for the purpose of stating the process by which the fruit of that knowledge is attained. Here, nerves, one hundred in number, and one other named sushumna branch out from the heart of man. Among them, the one named sushumna has gone out piercing the head. At the moment of death, one should control the atman in the heart and make it join that nerve, nadi; going up by that nerve, one goes through the orb of the sun and attains relative immortality; according to the smriti permanency till the absorption of the elements is spoken of as immortality; or, he attains absolute immortality along with Brahma, in due course of time, having enjoyed incomparable pleasures in the Brahmaloka. At the time of death, the other nerves travel diverse ways, i.e., they become the cause of one, being born again in samsara alone.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 शतं चैका च हृदयस्य नाड्यस्तासां मूर्धानमभिनिःसृतैका ।
 तयोर्ध्वमायन्नमृतत्वमेति विष्वङ्ङन्या उत्क्रमणे भवन्ति ॥ १६ ॥
 निरस्ताशेषविशेषव्यापिब्रह्मात्मप्रतिपत्त्या प्रभिन्नसमस्ताविद्यादिग्रन्थेः जीवत एव ब्रह्मभूतस्य विदुषो न गतिर्विद्यते, ‘अत्र ब्रह्म समश्नुते’(क. उ. २ । ३ । १४) इत्युक्तत्वात् ‘न तस्य प्राणा उत्क्रामन्ति ब्रह्मैव सन्ब्रह्माप्येति’(बृ. उ. ४ । ४ । ६) इति श्रुत्यन्तराच्च । ये पुनर्मन्दब्रह्मविदो विद्यान्तरशीलिनश्च ब्रह्मलोकभाजः ये च तद्विपरीताः संसारभाजः, तेषामेष गतिविशेष उच्यते प्रकृतोत्कृष्टब्रह्मविद्याफलस्तुतये । किञ्चान्यत् , अग्निविद्या पृष्टा प्रत्युक्ता च । तस्याश्च फलप्राप्तिप्रकारो वक्तव्य इति मन्त्रारम्भः । तत्र — शतं च शतसङ्ख्याकाः एका च सुषुम्ना नाम पुरुषस्य हृदयाद्विनिःसृताः नाड्यः सिराः ; तासां मध्ये मूर्धानं भित्त्वा अभिनिःसृता निर्गता एका सुषुम्ना नाम । तया अन्तकाले हृदये आत्मानं वशीकृत्य योजयेत् । तया नाड्या ऊर्ध्वम् उपरि आयन् गच्छन् आदित्यद्वारेण अमृतत्वम् अमरणधर्मत्वमापेक्षिकम् — ‘आभूतसम्प्लवं स्थानममृतत्वं हि भाष्यते’(वि. पु. २ । ८ । ९७) इति स्मृतेः — ब्रह्मणा वा सह कालान्तरेण मुख्यममृतत्वमेति भुक्त्वा भोगाननुपमान्ब्रह्मलोकगतान् । विष्वङ् नानागतयः अन्या नाड्यः उत्क्रमणे उत्क्रमणनिमित्तं भवन्ति संसारप्रतिपत्त्यर्था एव भवन्तीत्यर्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - निर­स्ता­शे­षे­त्या­दिना ।</summary>
@@ -3858,8 +4935,18 @@ Com.—It has been stated that there is no going; for, the knower who has attain
 यदभाणि भास्करेण प्रकरणाद्ब्रह्मविद्विषयैवेयं गतिरिति । तदसत् । गतिश्रवणेन लिङ्गेन परिच्छिन्ने गमनयोग्येऽस्या गतेः सम्बन्धावगमे सति दुर्बलेन प्रकरणेन प्रकृतब्रह्मवित्सम्बन्धानुपपत्तेः । नाड्यन्तराणामपि तत्सम्बन्धप्रसङ्गाच्छ्रुतिविरुद्धत्वप्रसङ्गाच्च । विस्तरश्च प्रकटार्थ द्रष्टव्यः ॥ १६ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V17_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अङ्गुष्ठमात्रः पुरुषोऽन्तरात्मा सदा जनानां हृदये संनिविष्टः । तं स्वाच्छरीरात्प्रवृहेन्मुञ्जादिवेषीकां धैर्येण ।
+तं विद्याच्छुक्रममृतं तं विद्याच्छुक्रममृतमिति ॥ १७ ॥
+इदानीं सर्ववल्ल्यर्थोपसंहारार्थमाह — अङ्गुष्ठमात्रः पुरुषः अन्तरात्मा सदा जनानां सम्बन्धिनि हृदये संनिविष्टः यथाव्याख्यातः ; तं स्वात् आत्मीयात् शरीरात् प्रवृहेत् उद्यच्छेत् निष्कर्षेत् पृथक्कुर्यादित्यर्थः । किमिवेति, उच्यते — मुञ्जादिवेषीकाम् अन्तःस्थां धैर्येण अप्रमादेन । तं शरीरान्निष्कृष्टं चिन्मात्रं विद्यात् विजानीयात् शुक्रं शुद्धम् अमृतं यथोक्तं ब्रह्मेति । द्विर्वचनमुपनिषत्परिसमाप्त्यर्थम् , इतिशब्दश्च ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Now concluding the purport of all the cantos the Upaniṣad says:
@@ -3875,15 +4962,24 @@ Shankara’s Commentary:
 Com.—Now the sruti says this, for the purpose of concluding the drift of all the vallis. The Purusha of the size of a thumb, the internal atman, as previously explained, is seated in the heart of all men. One should draw him out, i.e., separate him from one’s own body; ‘like what’ is explained. As the stalk within the grass, from the grass boldly with self-composure. Him, so drawn out from the body, one should know as Brahman previously described, pure, immortal and mere intelligence. The repetition and the use of the particle ‘iti’ are to show that the Upanishad ends here.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अङ्गुष्ठमात्रः पुरुषोऽन्तरात्मा सदा जनानां हृदये संनिविष्टः । तं स्वाच्छरीरात्प्रवृहेन्मुञ्जादिवेषीकां धैर्येण ।
 तं विद्याच्छुक्रममृतं तं विद्याच्छुक्रममृतमिति ॥ १७ ॥
 इदानीं सर्ववल्ल्यर्थोपसंहारार्थमाह — अङ्गुष्ठमात्रः पुरुषः अन्तरात्मा सदा जनानां सम्बन्धिनि हृदये संनिविष्टः यथाव्याख्यातः ; तं स्वात् आत्मीयात् शरीरात् प्रवृहेत् उद्यच्छेत् निष्कर्षेत् पृथक्कुर्यादित्यर्थः । किमिवेति, उच्यते — मुञ्जादिवेषीकाम् अन्तःस्थां धैर्येण अप्रमादेन । तं शरीरान्निष्कृष्टं चिन्मात्रं विद्यात् विजानीयात् शुक्रं शुद्धम् अमृतं यथोक्तं ब्रह्मेति । द्विर्वचनमुपनिषत्परिसमाप्त्यर्थम् , इतिशब्दश्च ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V18_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मृत्युप्रोक्तां नचिकेतोऽथ लब्ध्वा विद्यामेतां योगविधिं च कृत्स्नम् ।
+ब्रह्म प्राप्तो विरजोऽभूद्विमृत्युरन्योऽप्येवं यो विदध्यात्ममेव ॥ १८ ॥
+विद्यास्तुत्यर्थोऽयमाख्यायिकार्थोपसंहारः अधुनोच्यते — मृत्युप्रोक्ताम् एतां यथोक्तां ब्रह्मविद्यां योगविधिं च कृत्स्नं समस्तं सोपकरणं सफलमित्येतत् । नचिकेताः अथ वरप्रदानान्मृत्योः लब्ध्वा प्राप्येत्यर्थः । किम् ? ब्रह्म प्राप्तोऽभूत् मुक्तोऽभवदित्यर्थः । कथम् ? विद्याप्राप्त्या विरजः विगतरजाः विगतधर्माधर्मः विमृत्युः विगतकामाविद्यश्च सन् पूर्वमित्यर्थः । न केवलं नचिकेता एव, अन्योऽपि य एवं नचिकेतोवदात्मवित् अध्यात्ममेव निरुपचरितं प्रत्यक्स्वरूपं प्राप्यतत्त्वमेवेत्यभिप्रायः । नान्यद्रूपमप्रत्यग्रूपम् । तदेवमध्यात्मम् एवम् उक्तेन प्रकारेण वेद विजानातीति एवंवित् , सोऽपि विरजाः सन् ब्रह्म प्राप्य विमृत्युर्भवतीति वाक्यशेषः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Now this conclusion of the purport of the story is being stated with a view to eulogising the knowledge:
@@ -3903,15 +4999,23 @@ Shankara’s Commentary:
 Com.—This conclusion of the story intended to eulogise knowledge is now stated. Nachiketas having obtained from Death by the granting of boons, the knowledge of the Brahman imparted as above said and also all the instruction about yoga with its fruits, attained Brahman, i.e., became immortal. How? Being already freed from vice and virtue and from desire and ignorance. Not merely Nachiketas alone but even another who like Nachiketas, knows the atman and realizes its true nature unconditioned and within all, and not its form which is not within all. Who knows the nature of the atman, as thus stated, such knower also; ‘being untainted becomes deathless, by attaining Brahman’ should be supplied to complete the sentence.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 मृत्युप्रोक्तां नचिकेतोऽथ लब्ध्वा विद्यामेतां योगविधिं च कृत्स्नम् ।
 ब्रह्म प्राप्तो विरजोऽभूद्विमृत्युरन्योऽप्येवं यो विदध्यात्ममेव ॥ १८ ॥
 विद्यास्तुत्यर्थोऽयमाख्यायिकार्थोपसंहारः अधुनोच्यते — मृत्युप्रोक्ताम् एतां यथोक्तां ब्रह्मविद्यां योगविधिं च कृत्स्नं समस्तं सोपकरणं सफलमित्येतत् । नचिकेताः अथ वरप्रदानान्मृत्योः लब्ध्वा प्राप्येत्यर्थः । किम् ? ब्रह्म प्राप्तोऽभूत् मुक्तोऽभवदित्यर्थः । कथम् ? विद्याप्राप्त्या विरजः विगतरजाः विगतधर्माधर्मः विमृत्युः विगतकामाविद्यश्च सन् पूर्वमित्यर्थः । न केवलं नचिकेता एव, अन्योऽपि य एवं नचिकेतोवदात्मवित् अध्यात्ममेव निरुपचरितं प्रत्यक्स्वरूपं प्राप्यतत्त्वमेवेत्यभिप्रायः । नान्यद्रूपमप्रत्यग्रूपम् । तदेवमध्यात्मम् एवम् उक्तेन प्रकारेण वेद विजानातीति एवंवित् , सोऽपि विरजाः सन् ब्रह्म प्राप्य विमृत्युर्भवतीति वाक्यशेषः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V19_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सह नाववतु । सह नौ भुनक्तु । सह वीर्यं करवावहै । तेजस्विनावधीतमस्तु मा विद्विषावहै ॥ १९ ॥
+अथ शिष्याचार्ययोः प्रमादकृतान्यायेन विद्याग्रहणप्रतिपादननिमित्तदोषप्रशमनार्थेयं शान्तिरुच्यते — सह नौ आवाम् अवतु पालयतु विद्यास्वरूपप्रकाशनेन । कः ? स एव परमेश्वरः उपनिषत्प्रकाशितः । किञ्च, सह नौ भुनक्तु तत्फलप्रकाशनेन नौ पालयतु । सहैव आवां विद्याकृतं वीर्यं सामर्थ्यं करवावहै निष्पादयावहै । किञ्च, तेजस्विनौ तेजस्विनोरावयोः यत् अधीतं तत्स्वधीतमस्तु । अथवा, तेजस्वि नौ आवाभ्यां यत् अधीतं तदतीव तेजस्वि वीर्यवदस्त्वित्यर्थः । मा विद्विषावहै शिष्याचार्यावन्योन्यं प्रमादकृतान्यायाध्ययनाध्यापनदोषनिमित्तं द्वेषं मा करवावहै इत्यर्थः । शान्तिः शान्तिः शान्तिरिति त्रिर्वचनं सर्वदोषोपशमनार्थम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
 
 19. Let Him protect us both; let us exert together may what we study be well studied; may we not hate.
@@ -3924,11 +5028,10 @@ Com.—This santi (expiatory prayer) is stated here for the purpose of removing 
 Here ends the Kathopanishad.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 सह नाववतु । सह नौ भुनक्तु । सह वीर्यं करवावहै । तेजस्विनावधीतमस्तु मा विद्विषावहै ॥ १९ ॥
 अथ शिष्याचार्ययोः प्रमादकृतान्यायेन विद्याग्रहणप्रतिपादननिमित्तदोषप्रशमनार्थेयं शान्तिरुच्यते — सह नौ आवाम् अवतु पालयतु विद्यास्वरूपप्रकाशनेन । कः ? स एव परमेश्वरः उपनिषत्प्रकाशितः । किञ्च, सह नौ भुनक्तु तत्फलप्रकाशनेन नौ पालयतु । सहैव आवां विद्याकृतं वीर्यं सामर्थ्यं करवावहै निष्पादयावहै । किञ्च, तेजस्विनौ तेजस्विनोरावयोः यत् अधीतं तत्स्वधीतमस्तु । अथवा, तेजस्वि नौ आवाभ्यां यत् अधीतं तदतीव तेजस्वि वीर्यवदस्त्वित्यर्थः । मा विद्विषावहै शिष्याचार्यावन्योन्यं प्रमादकृतान्यायाध्ययनाध्यापनदोषनिमित्तं द्वेषं मा करवावहै इत्यर्थः । शान्तिः शान्तिः शान्तिरिति त्रिर्वचनं सर्वदोषोपशमनार्थम् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - आत्मानं देहमधिकृत्य वर्तत इत्यध्यात्मम् ।</summary>
@@ -3940,12 +5043,22 @@ Here ends the Kathopanishad.
 इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमच्छुद्धानन्दपूच्यपादशिष्यानन्दज्ञानविरचिते काठकोपनिषद्भाष्यव्याख्याने द्वितीयाध्यायः समाप्तः ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V19_B02)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य श्रीमच्छङ्करभगवतः कृतौ काठकोपनिषद्भाष्यम् सम्पूर्णम् ॥
 इति षष्ठी वल्ली ॥
 इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य श्रीमच्छङ्करभगवतः कृतौ काठकोपनिषद्भाष्ये द्वितीयोऽध्यायः ॥
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य श्रीमच्छङ्करभगवतः कृतौ काठकोपनिषद्भाष्यम् सम्पूर्णम् ॥
+इति षष्ठी वल्ली ॥
+इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य श्रीमच्छङ्करभगवतः कृतौ काठकोपनिषद्भाष्ये द्वितीयोऽध्यायः ॥
+</details>
 </details>

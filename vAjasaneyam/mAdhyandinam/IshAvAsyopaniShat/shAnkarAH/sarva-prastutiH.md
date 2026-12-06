@@ -12,6 +12,13 @@ M. H.
 ## १ विभागः
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_I01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+‘ईशा वास्यम्’ इत्यादयो मन्त्राः कर्मस्वविनियुक्ताः, तेषामकर्मशेषस्यात्मनो याथात्म्यप्रकाशकत्वात् । याथात्म्यं चात्मनः शुद्धत्वापापविद्धत्वैकत्वनित्यत्वाशरीरत्वसर्वगतत्वादि वक्ष्यमाणम् । तच्च कर्मणा विरुध्यत इति युक्त एवैषां कर्मस्वविनियोगः । न ह्येवंलक्षणमात्मनो याथात्म्यम् उत्पाद्यं विकार्यम् आप्यं संस्कार्यं वा कर्तृभोक्तृरूपं वा, येन कर्मशेषता स्यात् ; सर्वासामुपनिषदामात्मयाथात्म्यनिरूपणेनैवोपक्षयात् , गीतानां मोक्षधर्माणां चैवम्परत्वात् । तस्मादात्मनोऽनेकत्वकर्तृत्वभोक्तृत्वादि च अशुद्धत्वपापविद्धत्वादि चोपादाय लोकबुद्धिसिद्धं कर्माणि विहितानि । यो हि कर्मफलेनार्थी दृष्टेन ब्रह्मवर्चसादिना अदृष्टेन स्वर्गादिना च द्विजातिरहं न काणत्वकुब्जत्वाद्यनधिकारप्रयोजकधर्मवानित्यात्मानं मन्यते सोऽधिक्रियते कर्मस्विति ह्यधिकारविदो वदन्ति । तस्मादेते मन्त्रा आत्मनो याथात्म्यप्रकाशनेन आत्मविषयं स्वाभाविककर्मविज्ञानं निवर्तयन्तः शोकमोहादिसंसारधर्मविच्छित्तिसाधनमात्मैकत्वादिविज्ञानमुत्पादयन्तीति । एवमुक्ताधिकार्यभिधेयसम्बन्धप्रयोजनान्मन्त्रान्सङ्क्षेपतो व्याख्यास्यामः —
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Introduction: The (Vedic) mantras (verses) beginning with Iśāvāsyam have not been utilised in karma (rituals etc.), for they serve to reveal the true nature of the Self, which is not an appendage to karma. The real nature of the Self consists in Its purity, sinlessness, oneness, eternity, incorporeity, omnipresence, etc., which will be indicated later on (Īś. 8). As that (nature) would conflict with karma, it is but natural that the verses are not applied to karma; for neither is the Self in Its real nature, as defined, a thing to be created, transformed, achieved, or purified, nor is It of the nature of an agent or enjoyer, whereby It could become a factor in karma. Moreover, all the Upaniṣads exhaust themselves simply by determining the true nature of the Self, and the Gītā and the scriptures dealing with mokṣa (the emancipation of the soul) have only this end in view. Accordingly all karmas have been enjoined by assuming such qualities for the Self as multiplicity, agentship, enjoyership, etc., and impurity, sinfulness, etc., which common sense takes for granted. For people who are versed in the science dealing with competence (of people treading this path) say that a man is qualified for karma when he hankers after the results of karma, be they of this world in the form of spiritual eminence etc., or of the hereafter in the form of heaven etc., and thinks of himself thus: "I am a twice-born man and am free from such defects as being one-eyed or hump-backed which stand in the way of one's competence for karma." Therefore these verses remove inherent ignorance through the revelation of the true nature of the Self, and thereby produce the knowledge of the oneness etc. of the Self, which is the means for the uprooting of sorrow, delusion, etc., incidental to mundane existence. We shall briefly explain these (Vedic) verses for which have thus been determined the competent students, the subject matter, the relation between the Vedic text and the subject matter and the purpose.footnote{One who wants emancipation is the competent student; the identity of the individual self and the absolute Self is the subject matter; the relation of the Vedic text and the subject matter consists in the former being the revealer of the latter; and the purpose is the removal of ignorance and the attainment of supreme Bliss.}
@@ -93,10 +100,9 @@ Desire, which is either for attaining happiness or for avoiding misery necessari
 In the beginning of a commentary it is customary to point out specifically the qualifications of persons entitled to study the treatise, its subject-matter, the aim of its teaching and their inter-relation, especially that between the last two. Deficiency in respect of any of these which are termed the Anubandhachatuṣṭayam is understood to indicate the unworthiness of the treatise to be commented upon.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 ‘ईशा वास्यम्’ इत्यादयो मन्त्राः कर्मस्वविनियुक्ताः, तेषामकर्मशेषस्यात्मनो याथात्म्यप्रकाशकत्वात् । याथात्म्यं चात्मनः शुद्धत्वापापविद्धत्वैकत्वनित्यत्वाशरीरत्वसर्वगतत्वादि वक्ष्यमाणम् । तच्च कर्मणा विरुध्यत इति युक्त एवैषां कर्मस्वविनियोगः । न ह्येवंलक्षणमात्मनो याथात्म्यम् उत्पाद्यं विकार्यम् आप्यं संस्कार्यं वा कर्तृभोक्तृरूपं वा, येन कर्मशेषता स्यात् ; सर्वासामुपनिषदामात्मयाथात्म्यनिरूपणेनैवोपक्षयात् , गीतानां मोक्षधर्माणां चैवम्परत्वात् । तस्मादात्मनोऽनेकत्वकर्तृत्वभोक्तृत्वादि च अशुद्धत्वपापविद्धत्वादि चोपादाय लोकबुद्धिसिद्धं कर्माणि विहितानि । यो हि कर्मफलेनार्थी दृष्टेन ब्रह्मवर्चसादिना अदृष्टेन स्वर्गादिना च द्विजातिरहं न काणत्वकुब्जत्वाद्यनधिकारप्रयोजकधर्मवानित्यात्मानं मन्यते सोऽधिक्रियते कर्मस्विति ह्यधिकारविदो वदन्ति । तस्मादेते मन्त्रा आत्मनो याथात्म्यप्रकाशनेन आत्मविषयं स्वाभाविककर्मविज्ञानं निवर्तयन्तः शोकमोहादिसंसारधर्मविच्छित्तिसाधनमात्मैकत्वादिविज्ञानमुत्पादयन्तीति । एवमुक्ताधिकार्यभिधेयसम्बन्धप्रयोजनान्मन्त्रान्सङ्क्षेपतो व्याख्यास्यामः —
-
 </details>
 
 <details><summary>आनन्दगिरिः - येनाऽऽत्मना परेणेशा व्याप्तं विश्वमशेषतः ।</summary>
@@ -196,8 +202,18 @@ In the beginning of a commentary it is customary to point out specifically the q
 तस्मादेत इति ।
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V01_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईशा वास्यमिदं सर्वं यत्किंच जगत्यां जगत् ।
+तेन त्यक्तेन भुञ्जीथा मा गृधः कस्य स्विद्धनम् ॥ १ ॥
+ईशा ईष्टे इति ईट् , तेन ईशा । ईशिता परमेश्वरः परमात्मा सर्वस्य । स हि सर्वमीष्टे सर्वजन्तूनामात्मा सन् प्रत्यगात्मतया । तेन स्वेन रूपेणात्मना ईशा वास्यम् आच्छादनीयम् । किम् ? इदं सर्वं यत्किंच यत्किञ्चित् जगत्यां पृथिव्यां जगत् तत्सर्वम् । स्वेनात्मना ईशेन प्रत्यगात्मतया अहमेवेदं सर्वमिति परमार्थसत्यरूपेणानृतमिदं सर्वं चराचरमाच्छादनीयं स्वेन परमात्मना । यथा चन्दनागर्वादेरुदकादिसम्बन्धजक्लेदादिजमौपाधिकं दौर्गन्ध्यं तत्स्वरूपनिघर्षणेनाच्छाद्यते स्वेन पारमार्थिकेन गन्धेन, तद्वदेव हि स्वात्मन्यध्यस्तं स्वाभाविकं कर्तृत्वभोक्तृत्वादिलक्षणं जगद्द्वैतरूपं जगत्यां पृथिव्याम् , जगत्यामित्युपलक्षणार्थत्वात्सर्वमेव नामरूपकर्माख्यं विकारजातं परमार्थसत्यात्मभावनया त्यक्तं स्यात् । एवमीश्वरात्मभावनया युक्तस्य पुत्राद्येषणात्रयसंन्यासे एवाधिकारः, न कर्मसु । तेन त्यक्तेन त्यागेनेत्यर्थः । न हि त्यक्तो मृतः पुत्रो भृत्यो वा आत्मसम्बन्धिताभावादात्मानं पालयति । अतस्त्यागेनेत्ययमेवार्थः । भुञ्जीथाः पालयेथाः । एवं त्यक्तैषणस्त्वं मा गृधः गृधिम् आकाङ्क्षां मा कार्षीः धनविषयाम् । कस्य स्वित् धनं कस्यचित् परस्य स्वस्य वा धनं मा काङ्क्षीरित्यर्थः । स्विदित्यनर्थको निपातः । अथवा, मा गृधः । कस्मात् ? कस्य स्विद्धनम् इत्याक्षेपार्थः । न कस्यचिद्धनमस्ति, यद्गृध्येत । आत्मैवेदं सर्वमितीश्वरभावनया सर्वं त्यक्तम् । अत आत्मन एवेदं सर्वम् , आत्मैव च सर्वम् । अतो मिथ्याविषयां गृधिं मा कार्षीरित्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 One who lords it over is Īṭ;footnote{Īṭ is derived from the root īś, meaning "to rule" or "to have power".} Īśā, by Īṭ, by the Lord. He who is the supreme Ruler and supreme Self of all is the Lord. For as the indwelling soul of all, He is the Self of all beings and as such rules all. (So) Īśā (means) by that Lord, in His true form as the Self; vāsyam, should be covered. What (is to be covered)? Idam sarvam yat kiṁ ca, all this whatsoever; jagat, moves; jagatyām, on the earth. All this is to be covered by one's own Self, the Lord, through His supreme reality (present in the realisation): "As the indwelling Self (of all), I am all this": all that is unreal, whether moving or not moving, is to be covered by its own supreme Self. As the adventitious bad odour of sandal, agaru, etc., resulting from moisture etc., because of their contact with water etc., is covered up by their natural smells through the process of rubbing those woods themselves, just so, (whatsoever moves on the earth will be abandoned through the contemplation of the Self which is the supreme Truth). "Whatever moves" means the apparent duality, the effect of ignorance, which is characterised by such ideas as doership, enjoyership, etc., and which is superimposed on one's own Self; and the phrase "on the earth" having been used illustratively (for all the worlds), it follows that all the bundle of modifications known as name, form, and action will be abandoned through the contemplation of the Self which is the supreme Truth. He, who is thus engaged in the thought of the Self as God, has competence only for renouncing the three kinds of desire for son etc.,footnote{For son, wealth, and worlds (vide Bṛ. IV. iv. 22).} and not for karma. Tena tyaktena, through that detachment. Tyaktena means through detachment, (and not "by any abandoned thing"); for a son or a servant, when abandoned or dead, does not protect one, since he has no connection with oneself. So the meaning of the Vedic word (tyaktena) is "through renunciation". Bhuñjīthāḥ, protect. You who have renounced desires, mā gṛdhaḥ, do not covet, do not cherish any desire for wealth. Do not long for kasya svid, anybody's—either your own or somebody else's; dhanam, wealth—this is the meaning. The word svit is a meaningless particle. Or the meaning is this: Do not covet. Why? Kasya svid dhanam, whose is wealth?—this (question) is used in the sense of a denial, because nobody has any wealth which can be coveted. The idea is this: All this has been renounced through this thought of the "Lord", "All this is but the Self", so that all this belongs to the Self, and the Self is all. Therefore do not have any hankering for things that are unreal.
@@ -221,12 +237,11 @@ Or, it may be thus interpreted. Do not covet. Why? ‘Whose is wealth?’ is use
 He who rules is (termed) Īt. Īśā (means), ‘by the Lord’. The Lord is the Ruler and the real Self of every creature[1]. By such a Lord, identical with oneself, is to be overspread i.e, covered. What? idam sarvam = (all this), yat kincha = whatsoever. jagatyām= on earth. jagat = all that (moves). By one’s own Self,—the Lord, the supreme Self—which is the sole reality, all these unreal (things), both movable and immovable, have to be covered over, (perceiving) thus—‘I am the inner Self of all’.[2] Just as adventitious bad odour in a piece of sandal, arising from moisture, is overcome by true fragrance when the (sandal) piece is rubbed[3], so indeed, will all the congenital variety of the world, such as being an agent or an enjoyer, superimposed on the Self, disappear at the perception (everywhere) of the (one) really existent Self. Since jagatyām is (here used) in an indicatory sense, all kinds of effects differentiated as name, form and action (are to be understood as connoted by it). What a person, that is so full of the conception that the Lord is the Self of all, ought to do is to renounce the three-fold desire for offspring etc., and not (be engaged in) karma. In tena tyaktena, tyakta means renunciation (being used as an abstract noun). (It is not to betaken here as a past participle in the sense of ‘given up’ because) a son or a servant (for example) who has been abandoned or is dead, cannot save one since all connection is severed between them. Therefore (the word) can only mean ‘renunciation’. bhuñjīthāḥ =do save[4]. Having thus renounced desires, be not greedy (mā gṛdhaḥ) i.e., do not long for wealth, kasya svit = (of anybody). (The meaning is)—Do not long for the wealth of anybody—i.e., yourself or another. (In this interpretation) svit is a mere expletive. Or (we may say as follows)—Be not greedy. Why? (The answer is )—kasya svit dhanam= Whose is wealth?—implying a denial. If wealth could belong to anybody it might be sought; (but) everything having disappeared through the discovery of the Lord (everywhere), all this is of the Self, and all this is the Self. Thus it means—Do not seek an unreality.’[5]
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 ईशा वास्यमिदं सर्वं यत्किंच जगत्यां जगत् ।
 तेन त्यक्तेन भुञ्जीथा मा गृधः कस्य स्विद्धनम् ॥ १ ॥
 ईशा ईष्टे इति ईट् , तेन ईशा । ईशिता परमेश्वरः परमात्मा सर्वस्य । स हि सर्वमीष्टे सर्वजन्तूनामात्मा सन् प्रत्यगात्मतया । तेन स्वेन रूपेणात्मना ईशा वास्यम् आच्छादनीयम् । किम् ? इदं सर्वं यत्किंच यत्किञ्चित् जगत्यां पृथिव्यां जगत् तत्सर्वम् । स्वेनात्मना ईशेन प्रत्यगात्मतया अहमेवेदं सर्वमिति परमार्थसत्यरूपेणानृतमिदं सर्वं चराचरमाच्छादनीयं स्वेन परमात्मना । यथा चन्दनागर्वादेरुदकादिसम्बन्धजक्लेदादिजमौपाधिकं दौर्गन्ध्यं तत्स्वरूपनिघर्षणेनाच्छाद्यते स्वेन पारमार्थिकेन गन्धेन, तद्वदेव हि स्वात्मन्यध्यस्तं स्वाभाविकं कर्तृत्वभोक्तृत्वादिलक्षणं जगद्द्वैतरूपं जगत्यां पृथिव्याम् , जगत्यामित्युपलक्षणार्थत्वात्सर्वमेव नामरूपकर्माख्यं विकारजातं परमार्थसत्यात्मभावनया त्यक्तं स्यात् । एवमीश्वरात्मभावनया युक्तस्य पुत्राद्येषणात्रयसंन्यासे एवाधिकारः, न कर्मसु । तेन त्यक्तेन त्यागेनेत्यर्थः । न हि त्यक्तो मृतः पुत्रो भृत्यो वा आत्मसम्बन्धिताभावादात्मानं पालयति । अतस्त्यागेनेत्ययमेवार्थः । भुञ्जीथाः पालयेथाः । एवं त्यक्तैषणस्त्वं मा गृधः गृधिम् आकाङ्क्षां मा कार्षीः धनविषयाम् । कस्य स्वित् धनं कस्यचित् परस्य स्वस्य वा धनं मा काङ्क्षीरित्यर्थः । स्विदित्यनर्थको निपातः । अथवा, मा गृधः । कस्मात् ? कस्य स्विद्धनम् इत्याक्षेपार्थः । न कस्यचिद्धनमस्ति, यद्गृध्येत । आत्मैवेदं सर्वमितीश्वरभावनया सर्वं त्यक्तम् । अत आत्मन एवेदं सर्वम् , आत्मैव च सर्वम् । अतो मिथ्याविषयां गृधिं मा कार्षीरित्यर्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - ईशि</summary>
@@ -298,12 +313,19 @@ He who rules is (termed) Īt. Īśā (means), ‘by the Lord’. The Lord is the
 स्विदिति निपातस्य सामान्यार्थत्वेऽपि कस्यस्विदिति वितर्कार्थत्वमन्यत्र प्रसिद्धं तदिह न गृह्यत इत्यनर्थकमित्युक्तम् । व्यवहारदृष्ट्याऽप्यात्मन एवेदं सर्वं शेषभूतं जडस्य चित्परतन्त्रत्वादतोऽप्राप्ते विषये नाऽऽङ्क्षा कर्तव्या । परमार्थतस्त्वात्मैव सर्वमित्याकाङ्क्षाविषय एव नास्तीत्यर्थः ॥ १ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V02_I01)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमात्मविदः पुत्राद्येषणात्रयसंन्यासेनात्मज्ञाननिष्ठतया आत्मा रक्षितव्य इत्येष वेदार्थः । अथेतरस्य अनात्मज्ञतयात्मग्रहणायाशक्तस्य इदमुपदिशति मन्त्रः —
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एवमात्मविदः पुत्राद्येषणात्रयसंन्यासेनात्मज्ञाननिष्ठतया आत्मा रक्षितव्य इत्येष वेदार्थः । अथेतरस्य अनात्मज्ञतयात्मग्रहणायाशक्तस्य इदमुपदिशति मन्त्रः —
 </details>
 
 <details><summary>आनन्दगिरिः - एवमात्मविद</summary>
@@ -313,8 +335,18 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 एवमात्मविद इत्यादिना ।
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V02_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः ।
+एवं त्वयि नान्यथेतोऽस्ति न कर्म लिप्यते नरे ॥ २ ॥
+कुर्वन्नेव निर्वर्तयन्नेव इह कर्माणि अग्निहोत्रादीनि जिजीविषेत् जीवितुमिच्छेत् शतं शतसङ्ख्याकाः समाः संवत्सरान् । तावद्धि पुरुषस्य परमायुर्निरूपितम् । तथा च प्राप्तानुवादेन यज्जिजीविषेच्छतं वर्षाणि तत्कुर्वन्नेव कर्माणीत्येतद्विधीयते । एवम् एवंप्रकारेण त्वयि जिजीविषति नरे नरमात्राभिमानिनि इतः एतस्मादग्निहोत्रादीनि कर्माणि कुर्वतो वर्तमानात्प्रकारात् अन्यथा प्रकारान्तरं नास्ति, येन प्रकारेणाशुभं कर्म न लिप्यते ; कर्मणा न लिप्यस इत्यर्थः । अतः शास्त्रविहितानि कर्माण्यग्निहोत्रादीनि कुर्वन्नेव जिजीविषेत् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 So far as the knower of the supreme Self is concerned, the purport of the Vedic text (i.e. of the first verse) is this, that the Self is to be saved through firm devotedness to the knowledge of the Self after the renunciation of the threefold desire for sons etc. As for the other person who is unable to cognise the Self because of his mental preoccupation with the non-Self, the Vedic text (i.e. the second verse) imparts this instruction:
@@ -381,19 +413,25 @@ How is it to be understood that the former verse assigns to a sannyāsin devotio
 We shall indicate (in the sequel) the distinction between these two (paths).
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः ।
 एवं त्वयि नान्यथेतोऽस्ति न कर्म लिप्यते नरे ॥ २ ॥
 कुर्वन्नेव निर्वर्तयन्नेव इह कर्माणि अग्निहोत्रादीनि जिजीविषेत् जीवितुमिच्छेत् शतं शतसङ्ख्याकाः समाः संवत्सरान् । तावद्धि पुरुषस्य परमायुर्निरूपितम् । तथा च प्राप्तानुवादेन यज्जिजीविषेच्छतं वर्षाणि तत्कुर्वन्नेव कर्माणीत्येतद्विधीयते । एवम् एवंप्रकारेण त्वयि जिजीविषति नरे नरमात्राभिमानिनि इतः एतस्मादग्निहोत्रादीनि कर्माणि कुर्वतो वर्तमानात्प्रकारात् अन्यथा प्रकारान्तरं नास्ति, येन प्रकारेणाशुभं कर्म न लिप्यते ; कर्मणा न लिप्यस इत्यर्थः । अतः शास्त्रविहितानि कर्माण्यग्निहोत्रादीनि कुर्वन्नेव जिजीविषेत् ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V02_B02)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कथं पुनरिदमवगम्यते — पूर्वेण मन्त्रेण संन्यासिनो ज्ञाननिष्ठोक्ता, द्वितीयेन तदशक्तस्य कर्मनिष्ठेति ? उच्यते — ज्ञानकर्मणोर्विरोधं पर्वतवदकम्प्यं यथोक्तं न स्मरसि किम् ? इहाप्युक्तम् — यो हि जिजीविषेत्स कर्माणि कुर्वन्नेव इति ; ‘ईशा वास्यमिदं सर्वम्’, ‘तेन त्यक्तेन भुञ्जीथाः मा गृधः कस्य स्विद्धनम्’ इति च । ‘न जीविते मरणे वा गृधिं कुर्वीतारण्यमियात् इति पदं ततो न पुनरेयात्’(?) इति च संन्यासशासनात् । उभयोः फलभेदं च वक्ष्यति । ‘इमौ द्वावेव पन्थानावनुनिष्क्रान्ततरौ भवतः क्रियापथश्चैव पुरस्तात्संन्यासश्च’ उत्तरेण निवृत्तिमार्गेणैषणात्रयस्य त्यागः(?) ; तयोः संन्यास एवातिरेचयति — ‘न्यास एवात्यरेचयत्’(तै. नारा. ७८) इति तैत्तिरीयके । ‘द्वाविमावथ पन्थानौ यत्र वेदाः प्रतिष्ठिताः । प्रवृत्तिलक्षणो धर्मो निवृत्तिश्च विभाषितः’(मो. ध. २४१ । ६) इत्यादि पुत्राय विचार्य निश्चितमुक्तं व्यासेन वेदाचार्येण भगवता । विभागं चानयोः प्रदर्शयिष्यामः ॥
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+कथं पुनरिदमवगम्यते — पूर्वेण मन्त्रेण संन्यासिनो ज्ञाननिष्ठोक्ता, द्वितीयेन तदशक्तस्य कर्मनिष्ठेति ? उच्यते — ज्ञानकर्मणोर्विरोधं पर्वतवदकम्प्यं यथोक्तं न स्मरसि किम् ? इहाप्युक्तम् — यो हि जिजीविषेत्स कर्माणि कुर्वन्नेव इति ; ‘ईशा वास्यमिदं सर्वम्’, ‘तेन त्यक्तेन भुञ्जीथाः मा गृधः कस्य स्विद्धनम्’ इति च । ‘न जीविते मरणे वा गृधिं कुर्वीतारण्यमियात् इति पदं ततो न पुनरेयात्’(?) इति च संन्यासशासनात् । उभयोः फलभेदं च वक्ष्यति । ‘इमौ द्वावेव पन्थानावनुनिष्क्रान्ततरौ भवतः क्रियापथश्चैव पुरस्तात्संन्यासश्च’ उत्तरेण निवृत्तिमार्गेणैषणात्रयस्य त्यागः(?) ; तयोः संन्यास एवातिरेचयति — ‘न्यास एवात्यरेचयत्’(तै. नारा. ७८) इति तैत्तिरीयके । ‘द्वाविमावथ पन्थानौ यत्र वेदाः प्रतिष्ठिताः । प्रवृत्तिलक्षणो धर्मो निवृत्तिश्च विभाषितः’(मो. ध. २४१ । ६) इत्यादि पुत्राय विचार्य निश्चितमुक्तं व्यासेन वेदाचार्येण भगवता । विभागं चानयोः प्रदर्शयिष्यामः ॥
 </details>
 
 <details><summary>आनन्दगिरिः - कथं पुन</summary>
@@ -463,12 +501,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 द्वाविमाविति ॥ २ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V03_I01)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथेदानीमविद्वन्निन्दार्थोऽयं मन्त्र आरभ्यते —
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अथेदानीमविद्वन्निन्दार्थोऽयं मन्त्र आरभ्यते —
 </details>
 
 <details><summary>आनन्दगिरिः - अथे</summary>
@@ -480,8 +525,18 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 ते लोका इति तच्छब्दो यच्छब्दार्थे ।
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V03_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+असुर्या नाम ते लोका अन्धेन तमसा वृताः ।
+तांस्ते प्रेत्याभिगच्छन्ति ये के चात्महनो जनाः ॥ ३ ॥
+असुर्याः परमात्मभावमद्वयमपेक्ष्य देवादयोऽप्यसुराः । तेषां च स्वभूता लोका असुर्याः नाम । नामशब्दोऽनर्थको निपातः । ते लोकाः कर्मफलानि लोक्यन्ते दृश्यन्ते भुज्यन्त इति जन्मानि । अन्धेन अदर्शनात्मकेनाज्ञानेन तमसा आवृताः आच्छादिताः । तान् स्थावरान्तान् , प्रेत्य त्यक्त्वेमं देहम् अभिगच्छन्ति यथाकर्म यथाश्रुतम् । ये के च आत्महनः आत्मानं घ्नन्तीत्यात्महनः । के ? ते जनाः येऽविद्वांसः । कथं ते आत्मानं नित्यं हिंसन्ति ? अविद्यादोषेण विद्यमानस्यात्मनस्तिरस्करणात् । विद्यमानस्यात्मनो यत्कार्यं फलमजरामरत्वादिसंवेदनादिलक्षणम् , तत् हतस्येव तिरोभूतं भवतीति प्राकृता अविद्वांसो जना आत्महन इत्युच्यन्ते । तेन ह्यात्महननदोषेण संसरन्ति ते ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Now begins the verse for decrying the man who is devoid of knowledge:
@@ -508,12 +563,11 @@ From the standpoint of Unity in the form of the supreme Self, even devas are (re
 Now is explained of what nature this Self is, by slaying which the ignorant transmigrate and, as distinguished from them, the learned, by not slaying it, attain final release—
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 असुर्या नाम ते लोका अन्धेन तमसा वृताः ।
 तांस्ते प्रेत्याभिगच्छन्ति ये के चात्महनो जनाः ॥ ३ ॥
 असुर्याः परमात्मभावमद्वयमपेक्ष्य देवादयोऽप्यसुराः । तेषां च स्वभूता लोका असुर्याः नाम । नामशब्दोऽनर्थको निपातः । ते लोकाः कर्मफलानि लोक्यन्ते दृश्यन्ते भुज्यन्त इति जन्मानि । अन्धेन अदर्शनात्मकेनाज्ञानेन तमसा आवृताः आच्छादिताः । तान् स्थावरान्तान् , प्रेत्य त्यक्त्वेमं देहम् अभिगच्छन्ति यथाकर्म यथाश्रुतम् । ये के च आत्महनः आत्मानं घ्नन्तीत्यात्महनः । के ? ते जनाः येऽविद्वांसः । कथं ते आत्मानं नित्यं हिंसन्ति ? अविद्यादोषेण विद्यमानस्यात्मनस्तिरस्करणात् । विद्यमानस्यात्मनो यत्कार्यं फलमजरामरत्वादिसंवेदनादिलक्षणम् , तत् हतस्येव तिरोभूतं भवतीति प्राकृता अविद्वांसो जना आत्महन इत्युच्यन्ते । तेन ह्यात्महननदोषेण संसरन्ति ते ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यथाश्रुत</summary>
@@ -557,12 +611,19 @@ Now is explained of what nature this Self is, by slaying which the ignorant tran
 तेन हीति ॥ ३ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V04_I01)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्यात्मनो हननादविद्वांसः संसरन्ति, तद्विपर्ययेण विद्वांसो मुच्यन्तेऽनात्महनः, तत्कीदृशमात्मतत्त्वमित्युच्यते —
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यस्यात्मनो हननादविद्वांसः संसरन्ति, तद्विपर्ययेण विद्वांसो मुच्यन्तेऽनात्महनः, तत्कीदृशमात्मतत्त्वमित्युच्यते —
 </details>
 
 <details><summary>आनन्दगिरिः - यस्यात्मनो हननादविद्वांसः</summary>
@@ -572,8 +633,18 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 यस्याऽऽत्मन इत्यादिना ।
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V04_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनेजदेकं मनसो जवीयो नैनद्देवा आप्नुवन्पूर्वमर्षत् ।
+तद्धावतोऽन्यानत्येति तिष्ठत्तस्मिन्नपो मातरिश्वा दधाति ॥ ४ ॥
+अनेजत् न एजत् । ‘एजृ कम्पने’, कम्पनं चलनं स्वावस्थाप्रच्युतिः, तद्वर्जितम् , सर्वदा एकरूपमित्यर्थः । तच्च एकं सर्वभूतेषु । मनसः सङ्कल्पादिलक्षणात् जवीयो जववत्तरम् । कथं विरुद्धमुच्यते — ध्रुवं निश्चलमिदम् , मनसो जवीय इति च ? नैष दोषः, निरुपाध्युपाधिमत्त्वेनोपपत्तेः । तत्र निरुपाधिकेन स्वेन रूपेणोच्यते — अनेजदेकम् इति । मनसः अन्तःकरणस्य सङ्कल्पविकल्पलक्षणस्योपाधेरनुवर्तनात् । इह देहस्थस्य मनसो ब्रह्मलोकादिदूरस्थसङ्कल्पनं क्षणमात्राद्भवतीत्यतो मनसो जविष्ठत्वं लोकप्रसिद्धम् । तस्मिन्मनसि ब्रह्मलोकादीन् द्रुतं गच्छति सति, प्रथमप्राप्त इवात्मचैतन्याभासो गृह्यते । अतः मनसो जवीयः इत्याह । नैनद्देवाः, द्योतनाद्देवाः चक्षुरादीनीन्द्रियाणि, एनत् प्रकृतमात्मतत्त्वं नाप्नुवन् न प्राप्तवन्तः । तेभ्यो मनो जवीयः । मनोव्यापारव्यवहितत्वादाभासमात्रमप्यात्मनो नैव देवानां विषयीभवति ; यस्माज्जवनान्मनसोऽपि पूर्वमर्षत् पूर्वमेव गतम् , व्योमवद्व्यापित्वात् । सर्वव्यापि तदात्मतत्त्वं सर्वसंसारधर्मवर्जितं स्वेन निरुपाधिकेन स्वरूपेणाविक्रियमेव सत् , उपाधिकृताः सर्वाः संसारविक्रिया अनुभवतीवाविवेकिनां मूढानामनेकमिव च प्रतिदेहं प्रत्यवभासत इत्येतदाह — तत् धावतः द्रुतं गच्छतः अन्यान् आत्मविलक्षणान्मनोवागिन्द्रियप्रभृतीन् अत्येति अतीत्य गच्छतीव । इवार्थं स्वयमेव दर्शयति — तिष्ठदिति, स्वयमविक्रियमेव सदित्यर्थः । तस्मिन् आत्मतत्त्वे सति नित्यचैतन्यस्वभावे, मातरिश्वा मातरि अन्तरिक्षे श्वयति गच्छतीति मातरिश्वा वायुः सर्वप्राणभृत्क्रियात्मकः, यदाश्रयाणि कार्यकरणजातानि यस्मिन्नोतानि प्रोतानि च, यत्सूत्रसंज्ञकं सर्वस्य जगतो विधारयितृ, स मातरिश्वा, अपः कर्माणि प्राणिनां चेष्टालक्षणानि अग्न्यादित्यपर्जन्यादीनां ज्वलनदहनप्रकाशाभिवर्षणादिलक्षणानि, दधाति विभजतीत्यर्थः, धारयतीति वा ; ‘भीषास्माद्वातः पवते’ इत्यादिश्रुतिभ्यः । सर्वा हि कार्यकरणविक्रिया नित्यचैतन्यात्मस्वरूपे सर्वास्पदभूते सत्येव भवन्तीत्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 What is the nature of the Self by slaying which the ignorant people transmigrate, and contrariwise, the men of knowledge, the non-killers of the Self, become freed? This is being answered now:
@@ -604,12 +675,11 @@ Anejat is a compound of na and ejat. The root ejri means to shake. Shaking is mo
 Anejat=not shaking, from the root to shake. Shaking is moving, i.e., lapsing from its real state. (The Self is) free from it, i.e., is always of the same form. It is also one in all beings. manaso javīyaḥ= speedier than the mind which is characterised by desire &c. Wherefore these conflicting statements—that it is at once assuredly motionless and speedier than the mind? This is not wrong, for it can be justified (on the basis of the Self) being conditioned or unconditioned. In its original unconditioned form it is stated to be unmoving and one. (It is also possible to predicate motion of the Self) because it reflects (the features of) its conditioning mind which is the internal sense charaterised by desire and doubt. Since the mind, though residing here within the body can, in an instant, conceive of the distant Brahmaloka and the like, it is ordinarily taken as possessing great speed. When such mind, for instance reaches (in thought) Brahmaloka, with rapidity, the Self appears to have reached there already. Therefore it is said here 'speedier than the mind’. devāḥ=senses such as the eye—so called because they illuminate. enat =this entity of the Self. na-āpnuvan=did not reach, the mind being speedier than they. Since mental operation (always) intervenes, not even the semblance of the Self becomes perceivable by the Senses.[3] (And it is beyond the mind itself) because the Self is always in advance (of it) being all-pervading like space. (Now the verse) states that the Self, always[4] free from all features of transmigration, in its own unconditioned form and being altogether changeless, appears to the undiscriminating ignorant, as experiencing all the several modes of life due to limiting adjuncts and also as being many, i.e., one in each body. tat=(that). dhāvataḥ=speedily going. anyān=mind, the organs of speech &c., which are all other than the Self. atyeti =seems to outstrip. The text itself indicates the sense of iva (seems) by tiṣṭhat which means ‘itself remaining immutable.’ tasmin i.e. in virtue of the existence of the Self which is of the nature of eternal sentiency. Mātariśvā=He who moves (śvayati) in the heavens (mātari); the Wind, the active principle in all creatures; on which are dependent all the aggregates of causes and effects and into which they are woven like warp and woof and which is also termed ‘the connecting thread’ and is the support of the whole universe. Such is mātariśvā. apaḥ=functions[5] of things, such as flaming and burning of Fire, shining of the Sun, raining of the Cloud and so on. dadhāti=allots[6]; or the word may mean ‘directs’ agreeably to texts like “Through fear of Him the wind blows &c.” (Taitirriya Upanishad: II, viii, 1). The idea is that all changes of the nature of cause and effect take place only when the Self, the eternal sentiency and substrate of all, exists.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अनेजदेकं मनसो जवीयो नैनद्देवा आप्नुवन्पूर्वमर्षत् ।
 तद्धावतोऽन्यानत्येति तिष्ठत्तस्मिन्नपो मातरिश्वा दधाति ॥ ४ ॥
 अनेजत् न एजत् । ‘एजृ कम्पने’, कम्पनं चलनं स्वावस्थाप्रच्युतिः, तद्वर्जितम् , सर्वदा एकरूपमित्यर्थः । तच्च एकं सर्वभूतेषु । मनसः सङ्कल्पादिलक्षणात् जवीयो जववत्तरम् । कथं विरुद्धमुच्यते — ध्रुवं निश्चलमिदम् , मनसो जवीय इति च ? नैष दोषः, निरुपाध्युपाधिमत्त्वेनोपपत्तेः । तत्र निरुपाधिकेन स्वेन रूपेणोच्यते — अनेजदेकम् इति । मनसः अन्तःकरणस्य सङ्कल्पविकल्पलक्षणस्योपाधेरनुवर्तनात् । इह देहस्थस्य मनसो ब्रह्मलोकादिदूरस्थसङ्कल्पनं क्षणमात्राद्भवतीत्यतो मनसो जविष्ठत्वं लोकप्रसिद्धम् । तस्मिन्मनसि ब्रह्मलोकादीन् द्रुतं गच्छति सति, प्रथमप्राप्त इवात्मचैतन्याभासो गृह्यते । अतः मनसो जवीयः इत्याह । नैनद्देवाः, द्योतनाद्देवाः चक्षुरादीनीन्द्रियाणि, एनत् प्रकृतमात्मतत्त्वं नाप्नुवन् न प्राप्तवन्तः । तेभ्यो मनो जवीयः । मनोव्यापारव्यवहितत्वादाभासमात्रमप्यात्मनो नैव देवानां विषयीभवति ; यस्माज्जवनान्मनसोऽपि पूर्वमर्षत् पूर्वमेव गतम् , व्योमवद्व्यापित्वात् । सर्वव्यापि तदात्मतत्त्वं सर्वसंसारधर्मवर्जितं स्वेन निरुपाधिकेन स्वरूपेणाविक्रियमेव सत् , उपाधिकृताः सर्वाः संसारविक्रिया अनुभवतीवाविवेकिनां मूढानामनेकमिव च प्रतिदेहं प्रत्यवभासत इत्येतदाह — तत् धावतः द्रुतं गच्छतः अन्यान् आत्मविलक्षणान्मनोवागिन्द्रियप्रभृतीन् अत्येति अतीत्य गच्छतीव । इवार्थं स्वयमेव दर्शयति — तिष्ठदिति, स्वयमविक्रियमेव सदित्यर्थः । तस्मिन् आत्मतत्त्वे सति नित्यचैतन्यस्वभावे, मातरिश्वा मातरि अन्तरिक्षे श्वयति गच्छतीति मातरिश्वा वायुः सर्वप्राणभृत्क्रियात्मकः, यदाश्रयाणि कार्यकरणजातानि यस्मिन्नोतानि प्रोतानि च, यत्सूत्रसंज्ञकं सर्वस्य जगतो विधारयितृ, स मातरिश्वा, अपः कर्माणि प्राणिनां चेष्टालक्षणानि अग्न्यादित्यपर्जन्यादीनां ज्वलनदहनप्रकाशाभिवर्षणादिलक्षणानि, दधाति विभजतीत्यर्थः, धारयतीति वा ; ‘भीषास्माद्वातः पवते’ इत्यादिश्रुतिभ्यः । सर्वा हि कार्यकरणविक्रिया नित्यचैतन्यात्मस्वरूपे सर्वास्पदभूते सत्येव भवन्तीत्यर्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - मनस</summary>
@@ -667,15 +737,32 @@ Anejat=not shaking, from the root to shake. Shaking is moving, i.e., lapsing fro
 सर्वा हीति ॥ ४ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V05_I01)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न मन्त्राणां जामितास्तीति पूर्वमन्त्रोक्तमप्यर्थं पुनराह —
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+न मन्त्राणां जामितास्तीति पूर्वमन्त्रोक्तमप्यर्थं पुनराह —
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V05_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदेजति तन्नैजति तद्दूरे तद्वन्तिके ।
+तदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः ॥ ५ ॥
+तत् आत्मतत्त्वं यत्प्रकृतम् एजति चलति तदेव च नैजति स्वतो नैव चलति, स्वतः अचलमेव सत् चलतीवेत्यर्थः । किञ्च, तद्दूरे वर्षकोटिशतैरप्यविदुषामप्राप्यत्वाद्दूर इव । तदु अन्तिके समीपे अत्यन्तमेव विदुषाम् , आत्मत्वात् न केवलं दूरे, अन्तिके च । तत् अन्तः अभ्यन्तरे अस्य सर्वस्य, ‘य आत्मा सर्वान्तरः’ इति श्रुतेः, अस्य सर्वस्य जगतो नामरूपक्रियात्मकस्य । तत्तु सर्वस्य अस्य बाह्यतः ; व्यापकत्वादाकाशवन्निरतिशयसूक्ष्मत्वादन्तः ; ‘प्रज्ञानघन एव’(बृ. उ. ४ । ५ । १३) इति शासनान्निरन्तरं च ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Since the Vedic mantras are untiring in their emphasis, the idea imparted by the previous verse is being stated again:
@@ -702,12 +789,11 @@ Not weary of repeating, the Veda states once again what has already been said in
 Tad=the Self in question. ejati=moves. The same does not move (na ejati) i.e., in itself. In other words, being in truth motionless, it (only) appears to move. Moreover, it, tat=it, dūre=(at a distance). It is distant, as it were, because the ignorant cannot get at it even in a thousand million years. tat u=(it is also); antike=near. Absolutely so, to the wise for it is their very Self. It is not merely far and near; it is (also) antaḥ i.e. inside of all this. Compare—‘Which Self is inmost of all’—(Brihadaranyaka Upanishad III, iv, 1). asya savasya =(of this all) i.e., the universe consisting of name, form and action. It is outside all this, being pervasive; inside, being supremely subtle like space. (We should also remember) that it is without interstices from the teaching contained in passages like “wholly solid sentiency &c.’—(Brihadaranyaka Upanishad IV, v, 13)
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 तदेजति तन्नैजति तद्दूरे तद्वन्तिके ।
 तदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः ॥ ५ ॥
 तत् आत्मतत्त्वं यत्प्रकृतम् एजति चलति तदेव च नैजति स्वतो नैव चलति, स्वतः अचलमेव सत् चलतीवेत्यर्थः । किञ्च, तद्दूरे वर्षकोटिशतैरप्यविदुषामप्राप्यत्वाद्दूर इव । तदु अन्तिके समीपे अत्यन्तमेव विदुषाम् , आत्मत्वात् न केवलं दूरे, अन्तिके च । तत् अन्तः अभ्यन्तरे अस्य सर्वस्य, ‘य आत्मा सर्वान्तरः’ इति श्रुतेः, अस्य सर्वस्य जगतो नामरूपक्रियात्मकस्य । तत्तु सर्वस्य अस्य बाह्यतः ; व्यापकत्वादाकाशवन्निरतिशयसूक्ष्मत्वादन्तः ; ‘प्रज्ञानघन एव’(बृ. उ. ४ । ५ । १३) इति शासनान्निरन्तरं च ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - प्रज्ञानघन एवे</summary>
@@ -717,8 +803,18 @@ Tad=the Self in question. ejati=moves. The same does not move (na ejati) i.e., i
 प्रज्ञानघन एवेति ॥ ५ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V06_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यस्तु सर्वाणि भूतानि आत्मन्येवानुपश्यति ।
+सर्वभूतेषु चात्मानं ततो न विजुगुप्सते ॥ ६ ॥
+यस्तु परिव्राट् मुमुक्षुः सर्वाणि भूतानि अव्यक्तादीनि स्थावरान्तानि आत्मन्येव अनुपश्यति, आत्मव्यतिरिक्तानि न पश्यतीत्यर्थः । सर्वभूतेषु तेष्वेव च आत्मानं तेषामपि भूतानां स्वमात्मानमात्मत्वेन — यथास्य देहस्य कार्यकरणसङ्घातस्यात्मा अहं सर्वप्रत्ययसाक्षिभूतश्चेतयिता केवलो निर्गुणोऽनेनैव स्वरूपेणाव्यक्तादीनां स्थावरान्तानामहमेवात्मेति सर्वभूतेषु चात्मानं निर्विशेषं यस्त्वनुपश्यति, सः ततः तस्मादेव दर्शनात् न विजुगुप्सते विजुगुप्सां घृणां न करोति । प्राप्तस्यैवानुवादोऽयम् । सर्वा हि घृणा आत्मनोऽन्यद्दुष्टं पश्यतो भवति ; आत्मानमेवात्यन्तविशुद्धं निरन्तरं पश्यतो न घृणानिमित्तमर्थान्तरमस्तीति प्राप्तमेव — ततो न विजुगुप्सत इति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Yaḥ, he who—the mendicant who wants to be freed; anupaśyati, sees; sarvāṇi bhūtāni, all beings—beginning from the Unmanifested and ending with the immobile; (as existing) ātmani eva, in the very Self—i.e. he does not see them as different from the Self, sarvabhūteṣu ca, and in all those beings; sees ātmānam, the Self—sees the Self of those beings as his own Self thus: "Just as I, the soul of the body which is an aggregate of causes and effects, am the witness of all perceptions, and as such I am the source of its consciousness, and am pure and unconditioned, similarly in that very aspect of mine am I the soul of all, beginning from the Unmanifested and ending with the immobile"; he (who realises the unconditioned Self in all beings thus), tataḥ, by virtue of that vision; na vijugupsate, feels no hatred, does not hate. This is only a restatement of a known fact. For this is a matter of experience that all revulsion comes to one who sees something as bad and different from oneself, but for one who sees only the absolutely pure Self as a continuous entity, there is no object that can be the cause of revulsion. Therefore he does not hate.
@@ -741,12 +837,11 @@ Com.—Who, i.e., the sanyasin, who wishes for emancipation. All Bhutas, i.e., f
 Yaḥ tu i.e., a sannyāsin desiring final release. sarvāṇi bhūtāni= all beings (i.e., existences) from prakṛti down to the immovable, ātmani eva anupaśyati =(discovers in himself) i.e., does not understand as other than his own Self, sarva bhūteṣu cha i.e. and in the same (beings), ātmānam = (himself) i.e., his own Self as the Self of all those beings as well. (The reference here is to him) who beholds himself, the same in all beings thus—‘Just as I, the cogniser of all notions, the perceiver, one and devoid of all attributes, am the Self of this my body, the aggregate of causes and effects, so also am I in the same form, the Self of all beings from prakṛti down to the immovable. tataḥ = through such perception, na vijugupsate = does not feel repelled. This is an iteration of what is (empirically) known. All aversion is from evil things other than one’s own self, and if one recognises (everywhere) only the Self, absolutely pure and continuous, it is clear that (for such an one) there is nothing to excite repulsion. Hence the statement—‘He has no aversion thence’.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यस्तु सर्वाणि भूतानि आत्मन्येवानुपश्यति ।
 सर्वभूतेषु चात्मानं ततो न विजुगुप्सते ॥ ६ ॥
 यस्तु परिव्राट् मुमुक्षुः सर्वाणि भूतानि अव्यक्तादीनि स्थावरान्तानि आत्मन्येव अनुपश्यति, आत्मव्यतिरिक्तानि न पश्यतीत्यर्थः । सर्वभूतेषु तेष्वेव च आत्मानं तेषामपि भूतानां स्वमात्मानमात्मत्वेन — यथास्य देहस्य कार्यकरणसङ्घातस्यात्मा अहं सर्वप्रत्ययसाक्षिभूतश्चेतयिता केवलो निर्गुणोऽनेनैव स्वरूपेणाव्यक्तादीनां स्थावरान्तानामहमेवात्मेति सर्वभूतेषु चात्मानं निर्विशेषं यस्त्वनुपश्यति, सः ततः तस्मादेव दर्शनात् न विजुगुप्सते विजुगुप्सां घृणां न करोति । प्राप्तस्यैवानुवादोऽयम् । सर्वा हि घृणा आत्मनोऽन्यद्दुष्टं पश्यतो भवति ; आत्मानमेवात्यन्तविशुद्धं निरन्तरं पश्यतो न घृणानिमित्तमर्थान्तरमस्तीति प्राप्तमेव — ततो न विजुगुप्सत इति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यस्त्वि</summary>
@@ -756,15 +851,32 @@ Yaḥ tu i.e., a sannyāsin desiring final release. sarvāṇi bhūtāni= all be
 यस्त्विति ॥ ६ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V07_I01)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इममेवार्थमन्योऽपि मन्त्र आह —
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इममेवार्थमन्योऽपि मन्त्र आह —
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V07_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यस्मिन्सर्वाणि भूतानि आत्मैवाभूद्विजानतः ।
+तत्र को मोहः कः शोक एकत्वमनुपश्यतः ॥ ७ ॥
+यस्मिन्सर्वाणि भूतानि यस्मिन् काले यथोक्तात्मनि वा, तान्येव भूतानि सर्वाणि परमार्थात्मदर्शनात् आत्मैवाभूत् आत्मैव संवृत्तः परमार्थवस्तु विजानतः, तत्र तस्मिन्काले तत्रात्मनि वा, को मोहः कः शोकः । शोकश्च मोहश्च कामकर्मबीजमजानतो भवति, न त्वात्मैकत्वं विशुद्धं गगनोपमं पश्यतः । को मोहः कः शोक इति शोकमोहयोरविद्याकार्ययोराक्षेपेणासम्भवप्रकाशनात् सकारणस्य संसारस्यात्यन्तमेवोच्छेदः प्रदर्शितो भवति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Another verse also expresses the same purport:
@@ -848,12 +960,11 @@ The first point taught here in Verse 1 is (exclusive) devotion to true knowledge
 In verses 3—8, by first showing, dis-paragement of the ignorant, the real nature of the Self has been explained to such as devote themselves, after renunciation, to Self-realisation; for it is the knowers and not the worldly-minded that are qualified for it (Self-realisation). The same has been distinctly stated in the Śvetāśvatara Upaniṣad (vi, 21)—“To those in the highest religious stage, he well explained the sacred truth followed by many sages” The following verses are (now) addressed to the worldly-minded who, devoting themselves to karma, desire to live a life of activity. How is it to be known (that they are addressed to such alone) and not to all? The reply is—None but the deluded would associate with karma or with other kinds of knowledge, that knowledge of Self-unity, which arises from the destruction of all difference between end and means as taughc to the unworldly in verse 7. In what follows the dispraise of the ignorant is with a view to associate Karma with Vidyā. (Hence we should understand that) only such (knowledge) is meant here as can, with reason or in accordance with śāstra, be combined with karma. That knowledge is knowledge of deities (upāsanā or meditation), known as ‘divine wealth’ which is taught here as co-existent with, and not the knowledge of the supreme Self, for a specific result is known to follow (from a knowledge of deities) from the text—“The world of the gods through meditation” (Brihadaranyaka Upanishad I, v, 16). The separate practice of meditation and karma is condemned here with a view to (inculcate their) simultaneous practice and not for altogether deprecating (either); for specific results are known (from the Veda) to follow from each. Compare—‘That, They ascend through meditation’; ‘The world of the gods through meditation’ ‘Those who take the southern path do not go there ‘The world of the manes by karma’. Nothing that śāstra prescribes can possibly be blameworthy.—
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यस्मिन्सर्वाणि भूतानि आत्मैवाभूद्विजानतः ।
 तत्र को मोहः कः शोक एकत्वमनुपश्यतः ॥ ७ ॥
 यस्मिन्सर्वाणि भूतानि यस्मिन् काले यथोक्तात्मनि वा, तान्येव भूतानि सर्वाणि परमार्थात्मदर्शनात् आत्मैवाभूत् आत्मैव संवृत्तः परमार्थवस्तु विजानतः, तत्र तस्मिन्काले तत्रात्मनि वा, को मोहः कः शोकः । शोकश्च मोहश्च कामकर्मबीजमजानतो भवति, न त्वात्मैकत्वं विशुद्धं गगनोपमं पश्यतः । को मोहः कः शोक इति शोकमोहयोरविद्याकार्ययोराक्षेपेणासम्भवप्रकाशनात् सकारणस्य संसारस्यात्यन्तमेवोच्छेदः प्रदर्शितो भवति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - शोकश्च मोहश्चे</summary>
@@ -863,12 +974,19 @@ In verses 3—8, by first showing, dis-paragement of the ignorant, the real natu
 शोकश्च मोहश्चेत्यादिना ॥ ७ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V08_I01)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योऽयमतीतैर्मन्त्रैरुक्त आत्मा, स स्वेन रूपेण किंलक्षण इत्याह अयं मन्त्रः —
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+योऽयमतीतैर्मन्त्रैरुक्त आत्मा, स स्वेन रूपेण किंलक्षण इत्याह अयं मन्त्रः —
 </details>
 
 <details><summary>आनन्दगिरिः - योऽय</summary>
@@ -878,8 +996,18 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 ‘स्नु’ प्रक्षरणे धातुः । स्नावयन्ति शरीरमिति स्नावाः शिराः । क्रान्तमतिक्रान्तं नष्टमित्युपलक्षणं भूतभविष्यद्वर्तमानदर्शी ॥ ८ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V08_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स पर्यगाच्छुक्रमकायमव्रणमस्नाविरं शुद्धमपापविद्धम् ।
+कविर्मनीषी परिभूः स्वयम्भूर्याथातथ्यतोऽर्थान्व्यदधाच्छाश्वतीभ्यः समाभ्यः ॥ ८ ॥
+स पर्यगात् , सः यथोक्त आत्मा पर्यगात् परि समन्तात् अगात् गतवान् , आकाशवद्व्यापीत्यर्थः । शुक्रं शुभ्रं ज्योतिष्मत् दीप्तिमानित्यर्थः । अकायम् अशरीरं लिङ्गशरीरवर्जित इत्यर्थः । अव्रणम् अक्षतम् । अस्नाविरम् स्नावाः सिरा यस्मिन्न विद्यन्त इत्यस्नाविरम् । अव्रणमस्नाविरमित्येताभ्यां स्थूलशरीरप्रतिषेधः । शुद्धं निर्मलमविद्यामलरहितमिति कारणशरीरप्रतिषेधः । अपापविद्धं धर्माधर्मादिपापवर्जितम् । शुक्रमित्यादीनि वचांसि पुंलिङ्गत्वेन परिणेयानि, स पर्यगात् इत्युपक्रम्य कविर्मनीषी इत्यादिना पुंलिङ्गत्वेनोपसंहारात् । कविः क्रान्तदर्शी सर्वदृक् , ‘नान्योऽतोऽस्ति द्रष्टा’(बृ. उ. ३ । ७ । २३) इत्यादिश्रुतेः । मनीषी मनस ईषिता, सर्वज्ञ ईश्वर इत्यर्थः । परिभूः सर्वेषां परि उपरि भवतीति परिभूः । स्वयम्भूः स्वयमेव भवतीति, येषामुपरि भवति यश्चोपरि भवति स सर्वः स्वयमेव भवतीति स्वयम्भूः । स नित्यमुक्त ईश्वरः याथातथ्यतः सर्वज्ञत्वात् यथातथाभावो याथातथ्यं तस्मात् यथाभूतकर्मफलसाधनतः अर्थान् कर्तव्यपदार्थान् व्यदधात् विहितवान् , यथानुरूपं व्यभजदित्यर्थः । शाश्वतीभ्यः नित्याभ्यः समाभ्यः संवत्सराख्येभ्यः प्रजापतिभ्य इत्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
 
 8. He pervaded all, resplendent, bodiless, scatheless, having no muscles, pure, untouched by sin; far-seeing, omniscient, transcendent, self-sprung, (he) duly allotted to the various eternal creators their respective functions.
@@ -888,19 +1016,25 @@ Shankara’s Commentary:
 Com.—This text describes the real nature of the Atman, spoken of. in the previous texts. Sah means ‘the Atman previously spoken of.’ ‘Paryagat means went round.’ The meaning is ‘he is all-pervading like the Akas.’ Sukram means pure, hence bright, resplendent. Akayam, means ‘bodiless,’ i.e., having no linga sarira or subtle, boy. Avranam means ‘scatheless.’ ‘Asnaviram’ means ‘having no muscles.’ The adjuncts Avranam and Asnaviram show that the Atman has no sthula sarira or gross body. By the word suddha, pure or free from the taint of ignorance, it is shown that it has no karana sarira or causal body. ‘Apapa-viddham means ‘untouched by Karma, good or bad.’ ‘Sukram’ and the following epithets are to be read as masculine, because of the beginning and the end being in the masculine, as sah, kavih etc. Kavih means far-seeing, i.e., all-seeing; for, says the Sruti “There is no seer other than the Atman, etc.” ‘Manishi’ means ‘prompting the mind,’ hence ‘omniscient, omnipotent.’ Paribhuh means ‘being above all.’ Svayambhuh means ‘himself being all above and all below becomes all.’ He, the ever free, and omnipotent, being omniscient, allotted their respective functions, i.e., objects to be created to the various and eternal Prajapatis, known popularly as ‘years,’ as aids to the enjoyment of the fruits of Karma.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 स पर्यगाच्छुक्रमकायमव्रणमस्नाविरं शुद्धमपापविद्धम् ।
 कविर्मनीषी परिभूः स्वयम्भूर्याथातथ्यतोऽर्थान्व्यदधाच्छाश्वतीभ्यः समाभ्यः ॥ ८ ॥
 स पर्यगात् , सः यथोक्त आत्मा पर्यगात् परि समन्तात् अगात् गतवान् , आकाशवद्व्यापीत्यर्थः । शुक्रं शुभ्रं ज्योतिष्मत् दीप्तिमानित्यर्थः । अकायम् अशरीरं लिङ्गशरीरवर्जित इत्यर्थः । अव्रणम् अक्षतम् । अस्नाविरम् स्नावाः सिरा यस्मिन्न विद्यन्त इत्यस्नाविरम् । अव्रणमस्नाविरमित्येताभ्यां स्थूलशरीरप्रतिषेधः । शुद्धं निर्मलमविद्यामलरहितमिति कारणशरीरप्रतिषेधः । अपापविद्धं धर्माधर्मादिपापवर्जितम् । शुक्रमित्यादीनि वचांसि पुंलिङ्गत्वेन परिणेयानि, स पर्यगात् इत्युपक्रम्य कविर्मनीषी इत्यादिना पुंलिङ्गत्वेनोपसंहारात् । कविः क्रान्तदर्शी सर्वदृक् , ‘नान्योऽतोऽस्ति द्रष्टा’(बृ. उ. ३ । ७ । २३) इत्यादिश्रुतेः । मनीषी मनस ईषिता, सर्वज्ञ ईश्वर इत्यर्थः । परिभूः सर्वेषां परि उपरि भवतीति परिभूः । स्वयम्भूः स्वयमेव भवतीति, येषामुपरि भवति यश्चोपरि भवति स सर्वः स्वयमेव भवतीति स्वयम्भूः । स नित्यमुक्त ईश्वरः याथातथ्यतः सर्वज्ञत्वात् यथातथाभावो याथातथ्यं तस्मात् यथाभूतकर्मफलसाधनतः अर्थान् कर्तव्यपदार्थान् व्यदधात् विहितवान् , यथानुरूपं व्यभजदित्यर्थः । शाश्वतीभ्यः नित्याभ्यः समाभ्यः संवत्सराख्येभ्यः प्रजापतिभ्य इत्यर्थः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V09_I01)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्राद्येन मन्त्रेण सर्वैषणापरित्यागेन ज्ञाननिष्ठोक्ता प्रथमो वेदार्थः ‘ईशावास्यमिदं सर्वम्. . . मा गृधः कस्य स्विद्धनम्’(ई. उ. १) इति । अज्ञानां जिजीविषूणां ज्ञाननिष्ठासम्भवे ‘कुर्वन्नेवेह कर्माणि जिजीविषेत्’(ई. उ. २) इति कर्मनिष्ठोक्ता द्वितीयो वेदार्थः । अनयोश्च निष्ठयोर्विभागो मन्त्रद्वयप्रदर्शितयोर्बृहदारण्यकेऽपि दर्शितः — ‘सोऽकामयत जाया मे स्यात्’(बृ. उ. १ । ४ । १७) इत्यादिना अज्ञस्य कामिनः कर्माणीति । ‘मन एवास्यात्मा वाग्जाया’(बृ. उ. १ । ४ । १७) , इत्यादिवचनात् अज्ञत्वं कामित्वं च कर्मनिष्ठस्य निश्चितमवगम्यते । तथा च तत्फलं सप्तान्नसर्गस्तेष्वात्मभावेनात्मस्वरूपावस्थानम् । जायाद्येषणात्रयसंन्यासेन चात्मविदां कर्मनिष्ठाप्रातिकूल्येन आत्मस्वरूपनिष्ठैव दर्शिता — ‘किं प्रजया करिष्यामो येषां नोऽयमात्मायं लोकः’(बृ. उ. ४ । ४ । २२) इत्यादिना । ये तु ज्ञाननिष्ठाः संन्यासिनस्तेभ्यः ‘असुर्या नाम ते’(ई. उ. ३) इत्यादिना अविद्वन्निन्दाद्वारेणात्मनो याथात्म्यम् ‘स पर्यगात्’(ई. उ. ८) इत्येतदन्तैर्मन्त्रैरुपदिष्टम् । ते ह्यत्राधिकृता न कामिन इति । तथा च श्वेताश्वतराणां मन्त्रोपनिषदि — ‘अत्याश्रमिभ्यः परमं पवित्रं प्रोवाच सम्यगृषिसङ्घजुष्टम्’(श्वे. उ. ६ । २१) इत्यादि विभज्योक्तम् । ये तु कामिनः कर्मनिष्ठाः कर्म कुर्वन्त एव जिजीविषवः, तेभ्य इदमुच्यते — ‘ अन्धं तमः’(ई. उ. ९) इत्यादि । कथं पुनरेवमवगम्यते, न तु सर्वेषाम् इति ? उच्यते — अकामिनः साध्यसाधनभेदोपमर्देन ‘यस्मिन्सर्वाणि भूतानि आत्मैवाभूद्विजानतः । तत्र को मोहः कः शोक एकत्वमनुपश्यतः’(ई. उ. ७) इति यत् आत्मैकत्वविज्ञानम् , तन्न केनचित्कर्मणा ज्ञानान्तरेण वा ह्यमूढः समुच्चिचीषति । इह तु समुच्चिचीषया अविद्वदादिनिन्दा क्रियते । तत्र च यस्य येन समुच्चयः सम्भवति न्यायतः शास्त्रतो वा तदिहोच्यते । तद्दैवं वित्तं देवताविषयं ज्ञानं कर्मसम्बन्धित्वेनोपन्यस्तं न परमात्मज्ञानम् , ‘विद्यया देवलोकः’(बृ. उ. १ । ५ । १६) इति पृथक्फलश्रवणात् । तयोर्ज्ञानकर्मणोरिहैकैकानुष्ठाननिन्दा समुच्चिचीषया, न निन्दापरैव एकैकस्य, पृथक्फलश्रवणात् — ‘विद्यया तदारोहन्ति’ ‘विद्यया देवलोकः’ ‘न तत्र दक्षिणा यान्ति’ ‘कर्मणा पितृलोकः’(बृ. उ. १ । ५ । १६) इति । न हि शास्त्रविहितं किञ्चिदकर्तव्यतामियात् । तत्र —
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अत्राद्येन मन्त्रेण सर्वैषणापरित्यागेन ज्ञाननिष्ठोक्ता प्रथमो वेदार्थः ‘ईशावास्यमिदं सर्वम्. . . मा गृधः कस्य स्विद्धनम्’(ई. उ. १) इति । अज्ञानां जिजीविषूणां ज्ञाननिष्ठासम्भवे ‘कुर्वन्नेवेह कर्माणि जिजीविषेत्’(ई. उ. २) इति कर्मनिष्ठोक्ता द्वितीयो वेदार्थः । अनयोश्च निष्ठयोर्विभागो मन्त्रद्वयप्रदर्शितयोर्बृहदारण्यकेऽपि दर्शितः — ‘सोऽकामयत जाया मे स्यात्’(बृ. उ. १ । ४ । १७) इत्यादिना अज्ञस्य कामिनः कर्माणीति । ‘मन एवास्यात्मा वाग्जाया’(बृ. उ. १ । ४ । १७) , इत्यादिवचनात् अज्ञत्वं कामित्वं च कर्मनिष्ठस्य निश्चितमवगम्यते । तथा च तत्फलं सप्तान्नसर्गस्तेष्वात्मभावेनात्मस्वरूपावस्थानम् । जायाद्येषणात्रयसंन्यासेन चात्मविदां कर्मनिष्ठाप्रातिकूल्येन आत्मस्वरूपनिष्ठैव दर्शिता — ‘किं प्रजया करिष्यामो येषां नोऽयमात्मायं लोकः’(बृ. उ. ४ । ४ । २२) इत्यादिना । ये तु ज्ञाननिष्ठाः संन्यासिनस्तेभ्यः ‘असुर्या नाम ते’(ई. उ. ३) इत्यादिना अविद्वन्निन्दाद्वारेणात्मनो याथात्म्यम् ‘स पर्यगात्’(ई. उ. ८) इत्येतदन्तैर्मन्त्रैरुपदिष्टम् । ते ह्यत्राधिकृता न कामिन इति । तथा च श्वेताश्वतराणां मन्त्रोपनिषदि — ‘अत्याश्रमिभ्यः परमं पवित्रं प्रोवाच सम्यगृषिसङ्घजुष्टम्’(श्वे. उ. ६ । २१) इत्यादि विभज्योक्तम् । ये तु कामिनः कर्मनिष्ठाः कर्म कुर्वन्त एव जिजीविषवः, तेभ्य इदमुच्यते — ‘ अन्धं तमः’(ई. उ. ९) इत्यादि । कथं पुनरेवमवगम्यते, न तु सर्वेषाम् इति ? उच्यते — अकामिनः साध्यसाधनभेदोपमर्देन ‘यस्मिन्सर्वाणि भूतानि आत्मैवाभूद्विजानतः । तत्र को मोहः कः शोक एकत्वमनुपश्यतः’(ई. उ. ७) इति यत् आत्मैकत्वविज्ञानम् , तन्न केनचित्कर्मणा ज्ञानान्तरेण वा ह्यमूढः समुच्चिचीषति । इह तु समुच्चिचीषया अविद्वदादिनिन्दा क्रियते । तत्र च यस्य येन समुच्चयः सम्भवति न्यायतः शास्त्रतो वा तदिहोच्यते । तद्दैवं वित्तं देवताविषयं ज्ञानं कर्मसम्बन्धित्वेनोपन्यस्तं न परमात्मज्ञानम् , ‘विद्यया देवलोकः’(बृ. उ. १ । ५ । १६) इति पृथक्फलश्रवणात् । तयोर्ज्ञानकर्मणोरिहैकैकानुष्ठाननिन्दा समुच्चिचीषया, न निन्दापरैव एकैकस्य, पृथक्फलश्रवणात् — ‘विद्यया तदारोहन्ति’ ‘विद्यया देवलोकः’ ‘न तत्र दक्षिणा यान्ति’ ‘कर्मणा पितृलोकः’(बृ. उ. १ । ५ । १६) इति । न हि शास्त्रविहितं किञ्चिदकर्तव्यतामियात् । तत्र —
 </details>
 
 <details><summary>आनन्दगिरिः - अत्राद्य</summary>
@@ -992,8 +1126,18 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 न फलशब्दो मोक्षे रूढो मोक्षमनिच्छतामपि समीहिते फलव्यवहारदर्शनात्ततो यो देवलोकादिमुकपादित्सते तस्य तदपि फलं भवत्येवेत्यर्थः ॥ १-१०-११ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V09_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्धं तमः प्रविशन्ति ये अविद्यामुपासते ।
+ततो भूय इव ते तमो य उ विद्यायां रताः ॥ ९ ॥
+अन्धं तमः अदर्शनात्मकं तमः प्रविशन्ति । के ? ये अविद्याम् , विद्याया अन्या अविद्या कर्मेत्यर्थः, कर्मणो विद्याविरोधित्वात् , तामविद्यामग्निहोत्रादिलक्षणामेव केवलाम् उपासते तत्पराः सन्तोऽनुतिष्ठन्तीत्यभिप्रायः । ततः तस्मादन्धात्मकात्तमसः भूय इव बहुतरमेव ते तमः प्रविशन्ति । के ? कर्म हित्वा ये उ ये तु विद्यायामेव देवताज्ञाने एव रताः अभिरताः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Of these two, they praviśanti, enter; into andhaṁ tamaḥ, blinding darkness, characterised by absence of perception. Who? Ye avidyām, those who (worship) avidyā. Avidyā is different from vidyā, i.e. it is karma, since karma is opposed to vidyā; (they) upāsate, worship; that avidyā in the form of Agnihotra etc., alone. The import is that they perform this whole-heartedly. Tataḥ, than that darkness, characterised as blindness; bhūyaḥ iva tamaḥ, into greater darkness; te, they; enter. Who? Ye, they, who giving up rites; vidyāyām u ratāḥ, are engaged only in vidyā, are always bent on the meditation on (and worship of) gods.
@@ -1022,22 +1166,38 @@ andham tamaḥ = blinding darkness, praviśanti =(they pass). Who? ye avidyām u
 Now follows a statement of the distinction between the respective fruits of meditation and karma, as an argument for their simultaneous practice. Otherwise, if of the two thus proximately stated, one only is known to bear fruit and not the other, the relation between them would be (according to rules of interpretation, not one of co-ordination but) only that of subordination[4].
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अन्धं तमः प्रविशन्ति ये अविद्यामुपासते ।
 ततो भूय इव ते तमो य उ विद्यायां रताः ॥ ९ ॥
 अन्धं तमः अदर्शनात्मकं तमः प्रविशन्ति । के ? ये अविद्याम् , विद्याया अन्या अविद्या कर्मेत्यर्थः, कर्मणो विद्याविरोधित्वात् , तामविद्यामग्निहोत्रादिलक्षणामेव केवलाम् उपासते तत्पराः सन्तोऽनुतिष्ठन्तीत्यभिप्रायः । ततः तस्मादन्धात्मकात्तमसः भूय इव बहुतरमेव ते तमः प्रविशन्ति । के ? कर्म हित्वा ये उ ये तु विद्यायामेव देवताज्ञाने एव रताः अभिरताः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V10_I01)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्रावान्तरफलभेदं विद्याकर्मणोः समुच्चयकारणमाह । अन्यथा फलवदफलवतोः संनिहितयोरङ्गाङ्गितया जामितैव स्यादिति —
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तत्रावान्तरफलभेदं विद्याकर्मणोः समुच्चयकारणमाह । अन्यथा फलवदफलवतोः संनिहितयोरङ्गाङ्गितया जामितैव स्यादिति —
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V10_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यदेवाहुर्विद्यया अन्यदाहुरविद्यया ।
+इति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे ॥ १० ॥
+अन्यत् पृथगेव विद्यया क्रियते फलमिति आहुः वदन्ति ‘विद्यया देवलोकः’ ‘विद्यया तदारोहन्ति’ इति श्रुतेः, अन्यदाहुरविद्यया कर्मणा क्रियते फलमिति । तथोक्तम् — ‘कर्मणा पितृलोकः, विद्यया देवलोकः’(बृ. उ. १ । ५ । १६) इति । इति एवं शुश्रुम श्रुतवन्तो वयं धीराणां धीमतां वचनम् । ये आचार्या नः अस्मभ्यं तत् कर्म च ज्ञानं च विचचक्षिरे व्याख्यातवन्तः, तेषामयमागमः पारम्पर्यागत इत्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 ent result (is achieved), and they say that by avidyā a different result (is achieved)", thus have we heard the (teaching of) those wise men who explained that to us.
@@ -1062,22 +1222,38 @@ Com.—‘Anyat’ means ‘something distinct.’ They say that by Vidya, some 
 anyat-eva= quite distinct. Vidyayā =(by meditation) i.e. the fruit borne by meditation is distinct. āhuḥ= they say; (the second pāda) means “karma yields a distinct fruit altogether”; as recorded in “The world of manes through karma; the world of gods through meditation”. iti =thus. śuśruma =we have heard, dhīrānām i.e. (the saying) of the wise, ye—i.e., which teachers. naḥ= to us. tat i.e. karma and meditation. vicacakṣire =explained well. The purport is that this their teaching has been handed down by tradition,
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अन्यदेवाहुर्विद्यया अन्यदाहुरविद्यया ।
 इति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे ॥ १० ॥
 अन्यत् पृथगेव विद्यया क्रियते फलमिति आहुः वदन्ति ‘विद्यया देवलोकः’ ‘विद्यया तदारोहन्ति’ इति श्रुतेः, अन्यदाहुरविद्यया कर्मणा क्रियते फलमिति । तथोक्तम् — ‘कर्मणा पितृलोकः, विद्यया देवलोकः’(बृ. उ. १ । ५ । १६) इति । इति एवं शुश्रुम श्रुतवन्तो वयं धीराणां धीमतां वचनम् । ये आचार्या नः अस्मभ्यं तत् कर्म च ज्ञानं च विचचक्षिरे व्याख्यातवन्तः, तेषामयमागमः पारम्पर्यागत इत्यर्थः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V11_I01)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत एवमतः —
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यत एवमतः —
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V11_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विद्यां चाविद्यां च यस्तद्वेदोभयं सह ।
+अविद्यया मृत्युं तीर्त्वा विद्ययामृतमश्नुते ॥ ११ ॥
+विद्यां च अविद्यां च देवताज्ञानं कर्म चेत्यर्थः । यस्तत् एतदुभयं सह एकेन पुरुषेण अनुष्ठेयं वेद तस्यैवं समुच्चयकारिण एवैकपुरुषार्थसम्बन्धः क्रमेण स्यादित्युच्यते — अविद्यया कर्मणा अग्निहोत्रादिना मृत्युम् , स्वाभाविकं कर्म ज्ञानं च मृत्युशब्दवाच्यम् , तदुभयं तीर्त्वा अतिक्रम्य विद्यया देवताज्ञानेन अमृतं देवतात्मभावम् अश्नुते प्राप्नोति । तद्ध्यमृतमुच्यते, यद्देवतात्मगमनम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Since this is so, therefore vidyā and avidyā, i.e. meditation on deities and rites; yaḥ tad veda ubhayaṁ saha, he who knows these together, knows them as things to be performed by the same person; for that man alone, who thus combines (the two), there occurs the successive acquisition of the two goals in the same individual. This is being said:
@@ -1104,22 +1280,38 @@ Since it is so,
 The first pāda means ‘meditating on deities and karma’. yah= (whoever.) ta = etat =this. ubhayam =(two) saha—i.e. to be practised by the same person. veda =(understands). (The second half of the verse) states that only a person, practising both together, will in due course, achieve the chief end[5] avidyayā= by karma like agnihotra. mṛtyum—by this word are here meant usual activity and knowledge. having overcome those two. vidyayā= by meditation on deities. amṛtam= (immortality); godhead. aśnute =attains. Becoming one with the deity (meditated upon) is termed ‘immortality’ here.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 विद्यां चाविद्यां च यस्तद्वेदोभयं सह ।
 अविद्यया मृत्युं तीर्त्वा विद्ययामृतमश्नुते ॥ ११ ॥
 विद्यां च अविद्यां च देवताज्ञानं कर्म चेत्यर्थः । यस्तत् एतदुभयं सह एकेन पुरुषेण अनुष्ठेयं वेद तस्यैवं समुच्चयकारिण एवैकपुरुषार्थसम्बन्धः क्रमेण स्यादित्युच्यते — अविद्यया कर्मणा अग्निहोत्रादिना मृत्युम् , स्वाभाविकं कर्म ज्ञानं च मृत्युशब्दवाच्यम् , तदुभयं तीर्त्वा अतिक्रम्य विद्यया देवताज्ञानेन अमृतं देवतात्मभावम् अश्नुते प्राप्नोति । तद्ध्यमृतमुच्यते, यद्देवतात्मगमनम् ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V12_I01)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अधुना व्याकृताव्याकृतोपासनयोः समुच्चिचीषया प्रत्येकं निन्दोच्यते —
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अधुना व्याकृताव्याकृतोपासनयोः समुच्चिचीषया प्रत्येकं निन्दोच्यते —
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V12_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्धं तमः प्रविशन्ति येऽसम्भूतिमुपासते ।
+ततो भूय इव ते तमो य उ सम्भूत्यां रताः ॥ १२ ॥
+अन्धं तमः प्रविशन्ति ये असम्भूतिम् , सम्भवनं सम्भूतिः सा यस्य कार्यस्य सा सम्भूतिः तस्या अन्या असम्भूतिः प्रकृतिः कारणम् अव्याकृताख्यम् , तामसम्भूतिमव्याकृताख्यां प्रकृतिं कारणमविद्यां कामकर्मबीजभूतामदर्शनात्मिकाम् उपासते ये ते तदनुरूपमेवान्धं तमः अदर्शनात्मकं प्रविशन्ति । ततः तस्मादपि भूयो बहुतरमिव तमः ते प्रविशन्ति ये उ सम्भूत्यां कार्यब्रह्मणि हिरण्यगर्भाख्ये रताः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Now, with a view to combining the worship of the Manifested and the Unmanifested, each is being denounced separately:
@@ -1146,22 +1338,38 @@ Now with a view to inculcate their simultaneous practice, follows the condemnati
 Saṃbhavanam means birth. That which is born and is an effect is sambhūti. asambhūti is what is other than sambhūti i.e., prakṛti, the undifferentiated cause whose essence is nescience and which is the source of all activity and desire. They who devote themselves to such Cause enter (as may be expected) darkness which is correspondingly blind in its nature. Sambhūtyām i.e., in the phenomenal Brahman known as Hiraṇyagarbha. They who delight only in Him enter darkness which is, as it were, more blinding still.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अन्धं तमः प्रविशन्ति येऽसम्भूतिमुपासते ।
 ततो भूय इव ते तमो य उ सम्भूत्यां रताः ॥ १२ ॥
 अन्धं तमः प्रविशन्ति ये असम्भूतिम् , सम्भवनं सम्भूतिः सा यस्य कार्यस्य सा सम्भूतिः तस्या अन्या असम्भूतिः प्रकृतिः कारणम् अव्याकृताख्यम् , तामसम्भूतिमव्याकृताख्यां प्रकृतिं कारणमविद्यां कामकर्मबीजभूतामदर्शनात्मिकाम् उपासते ये ते तदनुरूपमेवान्धं तमः अदर्शनात्मकं प्रविशन्ति । ततः तस्मादपि भूयो बहुतरमिव तमः ते प्रविशन्ति ये उ सम्भूत्यां कार्यब्रह्मणि हिरण्यगर्भाख्ये रताः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V13_I01)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अधुना उभयोरुपासनयोः समुच्चयकारणमवयवफलभेदमाह —
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अधुना उभयोरुपासनयोः समुच्चयकारणमवयवफलभेदमाह —
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V13_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यदेवाहुः सम्भवादन्यदाहुरसम्भवात् ।
+इति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे ॥ १३ ॥
+अन्यदेव पृथगेव आहुः फलं सम्भवात् सम्भूतेः कार्यब्रह्मोपासनात् अणिमाद्यैश्वर्यलक्षणम् आख्यातवन्त इत्यर्थः । तथा च अन्यदाहुरसम्भवात् असम्भूतेः अव्याकृतात् अव्याकृतोपासनात् यदुक्तम् ‘अन्धं तमः प्रविशन्ति’(ई. उ. ९) इति, प्रकृतिलय इति च पौराणिकैरुच्यते । इति एवं शुश्रुम धीराणां वचनं ये नस्तद्विचचक्षिरे व्याकृताव्याकृतोपासनफलं व्याख्यातवन्त इत्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Now in this verse are being stated the results of the two constituent worships, which (results) necessitate the combination of those worships:
@@ -1188,22 +1396,38 @@ Now follows as an argument for their simultaneous practice, a statement of the d
 anyat-eva= altogether distinct. āhuḥ =(they say). Sambhavāt =from that which has birth i.e., from meditating on the phenomenal Brahman, supernatural power such as assuming, at will, extreme subtlety is said to result. Similarly, they say that there is a (distinctive) fruit from meditating on the unmanifest,—that, alluded to in pāda 1 of verse 12 and which is known as “absorption into primal cause”[6] to those versed in the Purāṇas. iti =thus. śuśruma-dhīrāṇām—i.e., we have heard the saying of the wise. The last pāda means “who explained to us the results of meditating on the manifest and the unmanifest”
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अन्यदेवाहुः सम्भवादन्यदाहुरसम्भवात् ।
 इति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे ॥ १३ ॥
 अन्यदेव पृथगेव आहुः फलं सम्भवात् सम्भूतेः कार्यब्रह्मोपासनात् अणिमाद्यैश्वर्यलक्षणम् आख्यातवन्त इत्यर्थः । तथा च अन्यदाहुरसम्भवात् असम्भूतेः अव्याकृतात् अव्याकृतोपासनात् यदुक्तम् ‘अन्धं तमः प्रविशन्ति’(ई. उ. ९) इति, प्रकृतिलय इति च पौराणिकैरुच्यते । इति एवं शुश्रुम धीराणां वचनं ये नस्तद्विचचक्षिरे व्याकृताव्याकृतोपासनफलं व्याख्यातवन्त इत्यर्थः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V14_I01)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत एवम् , अतः समुच्चयः सम्भूत्यसम्भूत्युपासनयोर्युक्तः एकैकपुरुषार्थत्वाच्चेत्याह —
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यत एवम् , अतः समुच्चयः सम्भूत्यसम्भूत्युपासनयोर्युक्तः एकैकपुरुषार्थत्वाच्चेत्याह —
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V14_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सम्भूतिं च विनाशं च यस्तद्वेदोभयं सह ।
+विनाशेन मृत्युं तीर्त्वा सम्भूत्यामृतमश्नुते ॥ १४ ॥
+सम्भूतिं च विनाशं च यस्तद्वेदोभयं सह, विनाशेन, विनाशो धर्मो यस्य कार्यस्य स तेन धर्मिणा अभेदेनोच्यते ‘विनाशः’ इति । तेन तदुपासनेनानैश्वर्यमधर्मकामादिदोषजातं च मृत्युं तीर्त्वा, हिरण्यगर्भोपासनेन ह्यणिमादिप्राप्तिः फलम् , तेनानैश्वर्यादिमृत्युमतीत्य, असम्भूत्या अव्याकृतोपासनया अमृतं प्रकृतिलयलक्षणम् अश्नुते । ‘सम्भूतिं च विनाशं च’ इत्यत्रावर्णलोपेन निर्देशो द्रष्टव्यः, प्रकृतिलयफलश्रुत्यनुरोधात् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Since this is so, and since both are meant for the same human goal, it is proper to combine the worship of the Manifested and the Unmanifested. This is being said by the verse:
@@ -1234,12 +1458,11 @@ The first half of the verse means “He who understands that meditation on the m
 The result derivable, according to śāstra, through worldly and divine ‘wealth’[8] extends up to absorption into the First Cause. Thus far is metempsychosis. Higher than that, is the realisation of the unity of Self spoken of in verse 9—the result of renouncing all desires and devoting oneself (exclusively) to true knowledge. Thus the twofold teaching of the Veda, as relating to worldly activity and to withdrawal from it, has been explained here. And the (Śatapatha) Brāhmaṇa up to (the chapters on) Pravargya (purificatory ceremonies described in Khanda xiv chapters 1—3 ) concerns itself with elucidating, in full, the Vedic teaching relating to the path of activity, consisting of injunctions and prohibitions. The succeeding portion, viz., the Brhadāraṇyaka, explains the path of withdrawal from the world. In verse 11 it has been stated[9] that he who desires to live performing karma (in its entirety) from conception to death, and along with it, practises meditation on the lower (phenomenal) Brahman will attain immortality. It is now pointed out by what course, one so qualified becomes immortal. (We read in the Brihadaranyaka Upanishad V, v, 2) “That is what is Truth; it is the Sun, the Person in this disc, as also the Person in the right eye”. The worshipper of this two-fold Brahman—Truth—who has also been performing karma as prescribed, addresses thus, when the end is come, Brahman who is Truth, beseeching Him for entrance—
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 सम्भूतिं च विनाशं च यस्तद्वेदोभयं सह ।
 विनाशेन मृत्युं तीर्त्वा सम्भूत्यामृतमश्नुते ॥ १४ ॥
 सम्भूतिं च विनाशं च यस्तद्वेदोभयं सह, विनाशेन, विनाशो धर्मो यस्य कार्यस्य स तेन धर्मिणा अभेदेनोच्यते ‘विनाशः’ इति । तेन तदुपासनेनानैश्वर्यमधर्मकामादिदोषजातं च मृत्युं तीर्त्वा, हिरण्यगर्भोपासनेन ह्यणिमादिप्राप्तिः फलम् , तेनानैश्वर्यादिमृत्युमतीत्य, असम्भूत्या अव्याकृतोपासनया अमृतं प्रकृतिलयलक्षणम् अश्नुते । ‘सम्भूतिं च विनाशं च’ इत्यत्रावर्णलोपेन निर्देशो द्रष्टव्यः, प्रकृतिलयफलश्रुत्यनुरोधात् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - चित्तन्त्रा माया परमेश्वरस्योपाधिः ।</summary>
@@ -1247,12 +1470,19 @@ The result derivable, according to śāstra, through worldly and divine ‘wealt
 चित्तन्त्रा माया परमेश्वरस्योपाधिः । “मायां तु प्रकृतिं विद्यान्मायिनंतुमहेश्वरमि”(श्वे. उ. ४ । १०) त्यादिश्रुत्यन्तरप्रसिद्धाऽत्रासम्भूतिश्ब्देनोच्यते न ब्रह्म । तस्य निर्विकारस्य साक्षात्प्रकृतित्वानुपपत्तेः । भास्कराभिमतस्तु परिणामवादस्तत्त्वालोके निरस्त एवास्माभिः । सांसारिकदुःखानुभवाभावेन च सुषुप्तिवत्प्रकृतिलयस्य पुरुषेणार्थ्यमानताऽप्युपपद्यते । फलं च कर्मोपासन इव प्रकृत्युपासनेऽपि परमेश्वर एव दास्यति । ततो जडत्वात्प्रकृतेः फलदातृत्वानुपपत्तेरुपास्यत्वानुपपत्तिरित्यपि कुचोद्यमेव ॥१२-१३-१४ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V15_I01)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मानुषदैववित्तसाध्यं फलं शास्त्रलक्षणं प्रकृतिलयान्तम् ; एतावती संसारगतिः । अतः परं पूर्वोक्तम् ‘आत्मैवाभूद्विजानतः’ इति सर्वात्मभाव एव सर्वैषणासंन्यासज्ञाननिष्ठाफलम् । एवं द्विप्रकारः प्रवृत्तिनिवृत्तिलक्षणो वेदार्थोऽत्र प्रकाशितः । तत्र प्रवृत्तिलक्षणस्य वेदार्थस्य विधिप्रतिषेधलक्षणस्य कृत्स्नस्य प्रकाशने प्रवर्ग्यान्तं ब्राह्मणमुपयुक्तम् । निवृत्तिलक्षणस्य वेदार्थस्य प्रकाशने अत ऊर्ध्वं बृहदारण्यकमुपयुक्तम् । तत्र निषेकादिश्मशानान्तं कर्म कुर्वन् जिजीविषेद्यो विद्यया सहापरब्रह्मविषयया, तदुक्तम् — ‘विद्यां चाविद्यां च यस्तद्वेदोभयं सह । अविद्यया मृत्युं तीर्त्वा विद्ययामृतमश्नुते’(ई. उ. १) इति, तत्र सोऽधिकारी केन मार्गेणामृतत्वमश्नुते इत्युच्यते — ‘तद्यत्तत्सत्यमसौ स आदित्यो य एष एतस्मिन्मण्डले पुरुषो यश्चायं दक्षिणेऽक्षन्पुरुषः’(बृ. उ. ५ । ५ । २) एतदुभयं सत्यं ब्रह्मोपासीनः यथोक्तकर्मकृच्च यः, सोऽन्तकाले प्राप्ते सत्यात्मानमात्मनः प्राप्तिद्वारं याचते —
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+मानुषदैववित्तसाध्यं फलं शास्त्रलक्षणं प्रकृतिलयान्तम् ; एतावती संसारगतिः । अतः परं पूर्वोक्तम् ‘आत्मैवाभूद्विजानतः’ इति सर्वात्मभाव एव सर्वैषणासंन्यासज्ञाननिष्ठाफलम् । एवं द्विप्रकारः प्रवृत्तिनिवृत्तिलक्षणो वेदार्थोऽत्र प्रकाशितः । तत्र प्रवृत्तिलक्षणस्य वेदार्थस्य विधिप्रतिषेधलक्षणस्य कृत्स्नस्य प्रकाशने प्रवर्ग्यान्तं ब्राह्मणमुपयुक्तम् । निवृत्तिलक्षणस्य वेदार्थस्य प्रकाशने अत ऊर्ध्वं बृहदारण्यकमुपयुक्तम् । तत्र निषेकादिश्मशानान्तं कर्म कुर्वन् जिजीविषेद्यो विद्यया सहापरब्रह्मविषयया, तदुक्तम् — ‘विद्यां चाविद्यां च यस्तद्वेदोभयं सह । अविद्यया मृत्युं तीर्त्वा विद्ययामृतमश्नुते’(ई. उ. १) इति, तत्र सोऽधिकारी केन मार्गेणामृतत्वमश्नुते इत्युच्यते — ‘तद्यत्तत्सत्यमसौ स आदित्यो य एष एतस्मिन्मण्डले पुरुषो यश्चायं दक्षिणेऽक्षन्पुरुषः’(बृ. उ. ५ । ५ । २) एतदुभयं सत्यं ब्रह्मोपासीनः यथोक्तकर्मकृच्च यः, सोऽन्तकाले प्राप्ते सत्यात्मानमात्मनः प्राप्तिद्वारं याचते —
 </details>
 
 <details><summary>आनन्दगिरिः - मानु­ष­दै­व­वि­त्त­साध्य</summary>
@@ -1274,8 +1504,18 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 तदुक्तमिति तं प्रत्युक्तं मन्त्रेण विद्यां चेत्यादिनाऽऽपेक्षिकामृतत्वं फलमित्युक्तमस्माभिरिति ॥ १५ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V15_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखम् ।
+तत्त्वं पूषन्नपावृणु सत्यधर्माय दृष्टये ॥ १५ ॥
+हिरण्मयेन पात्रेण हिरण्मयमिव हिरण्मयम् , ज्योतिर्मयमित्येतत् , तेन पात्रेणेव अपिधानभूतेन सत्यस्य आदित्यमण्डलस्थस्य ब्रह्मणः अपिहितम् आच्छादितं मुखं द्वारम् ; तत् त्वं हे पूषन् अपावृणु अपसारय सत्यधर्माय तव सत्यस्योपासनात्सत्यं धर्मो यस्य मम सोऽहं सत्यधर्मा तस्मै मह्यम् ; अथवा, यथाभूतस्य धर्मस्यानुष्ठात्रे, दृष्टये तव सत्यात्मन उपलब्धये ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Hiraṇmaya means golden, appearing as though made of gold, i.e. resplendent; by that; pātreṇa, by the vessel, which is like a lid that hides from view; apihitam, is concealed, covered; mukham, the face, the door, satyasya, of Truth, of that very Brahman who is in the solar orb. Tat tvam pūṣan, that thou, O Sun; apāvṛṇu, do open, i.e. remove. I who have got the quality of Truth, by meditating on you as Truth, am satyadharmā; so satyadharmāya means, for my sake who am of that kind (truthful); or it means, for the sake of one (i.e. me) who performs the rightful duties. Dṛṣṭaye, so as to be seen; so that you yourself, who are the Truth, may be realised.
@@ -1298,15 +1538,25 @@ Com.—The highest result that could be achieved. according to the Sastras, by w
 Hiranmayam =seeming golden, resplendent tena =by such. pātrena =lid, as it were, satyasya i.e., of the Brahman residing in the Solar disc, apihitam =covered. mukham= entrance. tat= (that); tvam =(you); he-pūṣan =O Sun, apāvṛṇu =remove. satyadharmāya i.e., to me who am through meditation on you who are Truth. Or this expression may mean “one that practises true piety” Dṛṣṭaye i.e., for reaching you whose essence is Truth.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखम् ।
 तत्त्वं पूषन्नपावृणु सत्यधर्माय दृष्टये ॥ १५ ॥
 हिरण्मयेन पात्रेण हिरण्मयमिव हिरण्मयम् , ज्योतिर्मयमित्येतत् , तेन पात्रेणेव अपिधानभूतेन सत्यस्य आदित्यमण्डलस्थस्य ब्रह्मणः अपिहितम् आच्छादितं मुखं द्वारम् ; तत् त्वं हे पूषन् अपावृणु अपसारय सत्यधर्माय तव सत्यस्योपासनात्सत्यं धर्मो यस्य मम सोऽहं सत्यधर्मा तस्मै मह्यम् ; अथवा, यथाभूतस्य धर्मस्यानुष्ठात्रे, दृष्टये तव सत्यात्मन उपलब्धये ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V16_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पूषन्नेकर्षे यम सूर्य प्राजापत्य व्यूह
+रश्मीन्समूह तेजो यत्ते रूपं कल्याणतमं
+तत्ते पश्यामि योऽसावसौ पुरुषः सोऽहमस्मि ॥ १६ ॥
+हे पूषन् जगतः पोषणात्पूषा रविः । तथा एक एव ऋषति गच्छतीत्येकर्षिः हे एकर्षे । तथा सर्वस्य संयमनाद्यमः हे यम । तथा रश्मीनां प्राणानां रसानां च स्वीकरणात्सूर्यः हे सूर्य । प्रजापतेरपत्यं प्राजापत्यः हे प्राजापत्य । व्यूह विगमय रश्मीन् स्वान् । समूह एकीकुरु उपसंहर तेजः तावकं ज्योतिः । यत् ते तव रूपं कल्याणतमम् अत्यन्तशोभनम् , तत् ते तवात्मनः प्रसादात् पश्यामि । किञ्च, अहं न तु त्वां भृत्यवद्याचे योऽसौ आदित्यमण्डलस्थः असौ व्याहृत्यवयवः पुरुषः पुरुषाकारत्वात् , पूर्णं वानेन प्राणबुद्ध्यात्मना जगत्समस्तमिति पुरुषः ; पुरि शयनाद्वा पुरुषः । सोऽहम् अस्मि भवामि ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Pūṣan, O Sun! The sun is the pūṣā, nourisher, because he nourishes the world. Similarly he travels alone (ekarṣat); hence he is ekarṣi. Ekarṣe, O solitary traveller. So also he is yama, controller, because of controlling (saṁyamanāt) all; O controller. Likewise he is sūrya, acquirer, because of securing to himself (svīkaraṇāt) all rays, vital forces, and liquids; O acquirer. The son of Prajāpati is prājāpatya; O son of Prajāpati. Vyūha, remove; thy own raśmīn, rays; samūha, gather up, withdraw; thy tejaḥ, heat, the oppressing dazzle. Yat te, that which is thy; rūpam kalyāṇatamam, most benign, most graceful, form; tat, that; paśyāmi, I shall see; by te, thy—thy grace, who art the Self. Moreover, I do not entreat thee like a servant; yaḥ asau, the Person who is there, in the solar orb—whose limbs are the vyāhṛtis,footnote{Bhūḥ (earth) is his head; Bhuvaḥ (sky) his hands; svaḥ (heaven) his legs (Bṛ. V.v. 3-4, Tai. I. v-vı, f.n., p. 254).} and who is called a Person (Puruṣa) because he has the figure of a person; or because by him, in the form of the vital forces and intelligence, the whole world is filled; or because he resides in the city (of the heart)—saḥ aham asmi, that Person am I.
@@ -1329,13 +1579,12 @@ Com.—‘Pushan,’ vocative case meaning ‘O Sun.’ The Sun is called Pushan
 Pūṣan=the sun, so called because he protects the world. Ekarṣe, because he traverses (the sky) alone. Yama, Death, because he controls all. Sūrya, because he sucks up rays, life and water. Prājāpatya, because he is the son of Prajāpati, the Creator. vyūha =remove, raśmīn i.e. your rays. samūha= unite i.e. withdraw. your light, yat-te =what is yours. rūpam =form, kalyāṇatamam = loveliest, tat-te =that of yours paśyāmi i.e. I may see by your grace. Further I am not entreating you as a servant, because whoever is the Person in the Solar disc, composed of vyāhṛtis,[10] the same am I. He is known as purusha (person) because He is of the form of a person, or because this world is full of Him in His modes of activity and thought or, again, because He lies in the citadel of the body.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 पूषन्नेकर्षे यम सूर्य प्राजापत्य व्यूह
 रश्मीन्समूह तेजो यत्ते रूपं कल्याणतमं
 तत्ते पश्यामि योऽसावसौ पुरुषः सोऽहमस्मि ॥ १६ ॥
 हे पूषन् जगतः पोषणात्पूषा रविः । तथा एक एव ऋषति गच्छतीत्येकर्षिः हे एकर्षे । तथा सर्वस्य संयमनाद्यमः हे यम । तथा रश्मीनां प्राणानां रसानां च स्वीकरणात्सूर्यः हे सूर्य । प्रजापतेरपत्यं प्राजापत्यः हे प्राजापत्य । व्यूह विगमय रश्मीन् स्वान् । समूह एकीकुरु उपसंहर तेजः तावकं ज्योतिः । यत् ते तव रूपं कल्याणतमम् अत्यन्तशोभनम् , तत् ते तवात्मनः प्रसादात् पश्यामि । किञ्च, अहं न तु त्वां भृत्यवद्याचे योऽसौ आदित्यमण्डलस्थः असौ व्याहृत्यवयवः पुरुषः पुरुषाकारत्वात् , पूर्णं वानेन प्राणबुद्ध्यात्मना जगत्समस्तमिति पुरुषः ; पुरि शयनाद्वा पुरुषः । सोऽहम् अस्मि भवामि ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - व्याहृत्यव</summary>
@@ -1345,8 +1594,18 @@ Pūṣan=the sun, so called because he protects the world. Ekarṣe, because he 
 तस्य भूरिति शिरः भुव इति बाहू सुवरिति प्रतिष्ठा पादावित्यर्थः ॥ १६-१७ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V17_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वायुरनिलममृतमथेदं भस्मान्तं शरीरम् ।
+ओं क्रतो स्मर कृतं स्मर क्रतो स्मर कृतं स्मर ॥ १७ ॥
+अथेदानीं मम मरिष्यतो वायुः प्राणः अध्यात्मपरिच्छेदं हित्वा अधिदैवतात्मानं सर्वात्मकम् अनिलम् अमृतं सूत्रात्मानं प्रतिपद्यतामिति वाक्यशेषः । लिङ्गं चेदं ज्ञानकर्मसंस्कृतमुत्क्रामत्विति द्रष्टव्यम् , मार्गयाचनसामर्थ्यात् । अथ इदं शरीरमग्नौ हुतं भस्मान्तं भस्मावशेषं भूयात् । ओमिति यथोपासनम् ओम्प्रतीकात्मकत्वात्सत्यात्मकमग्न्याख्यं ब्रह्माभेदेनोच्यते । हे क्रतो सङ्कल्पात्मक स्मर यन्मम स्मर्तव्यं तस्य कालोऽयं प्रत्युपस्थितः, अतः स्मर एतावन्तं कालं भावितं कृतम् अग्ने स्मर यन्मया बाल्यप्रभृत्यनुष्ठितं कर्म तच्च स्मर । क्रतो स्मर कृतं स्मर इति पुनर्वचनमादरार्थम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Atha, now; as I am dying, let my vāyuḥ, vital force: give up its physical limitation and attain its divine nature which is the all-pervading, amṛtam anilam, immortal Air, i.e. sūtrātmā (Hiraṇyagarbha). The word "attain" has to be supplied to complete the sentence. The idea, "And let this subtle body, purified by rites and meditation, ascend", is also understood, by virtue of the solicitation for the path (to ascend by). Atha, now; idam śarīram, this body; being offered as an oblation to fire; bhasmāntam, may be reduced to ashes. Since Brahman has Om as Its symbol, therefore, consonantly with the meditation followed (by the dying man), Brahman, which is called Fire and is Truth by nature, is presented here as identical with Om. Krato, O mind, whose characteristic is volition; smara, (you) remember; the time has arrived when all that has to be remembered by me should be remembered; therefore (you) remember all that has been thought of so long. And O Fire, smara, remember; kṛtam smara, whatever work has been done from my childhood, that too, thou remember. Krato smara, kṛtam smara—this repetition implies solicitude.
@@ -1369,22 +1628,38 @@ Com.—Now, as I am dying, let my Prana leave its confinement within this body a
 Now that I am dying, may my life (Vāyu) abandoning the bodily adjunct assume the godly, in the immortal breath of the universal Self, the ‘connecting thread’ of all. pratipadyatām (“may reach”) is to be understood. The meaning, agreeably to the prayer for entrance, is “May this subtle body purified by meditation and karma advance”. atha =(and). idam =(this), śarīram =(body), hutam =(burnt) in fire. bhasmāntam i.e., may it end in ashes. Om—thus is addressed Brahman—as identical with what is known as Agni the essence of Truth—following the mode of meditating on Him-through this symbol, krato i.e., O mind, so called because it desires, smara i.e., remember what has to be remembered, for the time for it is now come. Therefore remember what has till now been meditated upon. Remember also whatever karma you have done till now[11]—since boyhood. The repetition of the third pāda indicates-earnestness.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 वायुरनिलममृतमथेदं भस्मान्तं शरीरम् ।
 ओं क्रतो स्मर कृतं स्मर क्रतो स्मर कृतं स्मर ॥ १७ ॥
 अथेदानीं मम मरिष्यतो वायुः प्राणः अध्यात्मपरिच्छेदं हित्वा अधिदैवतात्मानं सर्वात्मकम् अनिलम् अमृतं सूत्रात्मानं प्रतिपद्यतामिति वाक्यशेषः । लिङ्गं चेदं ज्ञानकर्मसंस्कृतमुत्क्रामत्विति द्रष्टव्यम् , मार्गयाचनसामर्थ्यात् । अथ इदं शरीरमग्नौ हुतं भस्मान्तं भस्मावशेषं भूयात् । ओमिति यथोपासनम् ओम्प्रतीकात्मकत्वात्सत्यात्मकमग्न्याख्यं ब्रह्माभेदेनोच्यते । हे क्रतो सङ्कल्पात्मक स्मर यन्मम स्मर्तव्यं तस्य कालोऽयं प्रत्युपस्थितः, अतः स्मर एतावन्तं कालं भावितं कृतम् अग्ने स्मर यन्मया बाल्यप्रभृत्यनुष्ठितं कर्म तच्च स्मर । क्रतो स्मर कृतं स्मर इति पुनर्वचनमादरार्थम् ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V18_I01)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुनरन्येन मन्त्रेण मार्गं याचते —
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+पुनरन्येन मन्त्रेण मार्गं याचते —
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_V18_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अग्ने नय सुपथा राये अस्मान्विश्वानि देव वयुनानि विद्वान् ।
+युयोध्यस्मज्जुहुराणमेनो भूयिष्ठां ते नमउक्तिं विधेम ॥ १८ ॥
+हे अग्ने नय गमय सुपथा शोभनेन मार्गेण । सुपथेति विशेषणं दक्षिणमार्गनिवृत्त्यर्थम् । निर्विण्णोऽहं दक्षिणेन मार्गेण गतागतलक्षणेन ; अतो याचे त्वां पुनः पुनः गमनागमनवर्जितेन शोभनेन पथा नय । राये धनाय, कर्मफलभोगायेत्यर्थः । अस्मान् यथोक्तधर्मफलविशिष्टान् विश्वानि सर्वाणि हे देव वयुनानि कर्माणि, प्रज्ञानानि वा विद्वान् जानन् । किञ्च, युयोधि वियोजय विनाशय अस्मत् अस्मत्तः जुहुराणं कुटिलं वञ्चनात्मकम् एनः पापम् । ततो वयं विशुद्धाः सन्तः इष्टं प्राप्स्याम इत्यभिप्रायः । किन्तु वयमिदानीं ते न शक्नुमः परिचर्यां कर्तुम् ; भूयिष्ठां बहुतरां ते तुभ्यं नमउक्तिं नमस्कारवचनं विधेम नमस्कारेण परिचरेम इत्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 He prays for the path again through another verse:
@@ -1513,20 +1788,27 @@ The opponent may argue at this stage that the antithesis hithereto spoken of is 
 This is said in reference to the Vedic text. “na tasya prānā utkrāmanti” (Brihadaranyaka Upanishad v, 6), which declares that final release is attained by a knower, where he is, and not by his going elsewhere.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अग्ने नय सुपथा राये अस्मान्विश्वानि देव वयुनानि विद्वान् ।
 युयोध्यस्मज्जुहुराणमेनो भूयिष्ठां ते नमउक्तिं विधेम ॥ १८ ॥
 हे अग्ने नय गमय सुपथा शोभनेन मार्गेण । सुपथेति विशेषणं दक्षिणमार्गनिवृत्त्यर्थम् । निर्विण्णोऽहं दक्षिणेन मार्गेण गतागतलक्षणेन ; अतो याचे त्वां पुनः पुनः गमनागमनवर्जितेन शोभनेन पथा नय । राये धनाय, कर्मफलभोगायेत्यर्थः । अस्मान् यथोक्तधर्मफलविशिष्टान् विश्वानि सर्वाणि हे देव वयुनानि कर्माणि, प्रज्ञानानि वा विद्वान् जानन् । किञ्च, युयोधि वियोजय विनाशय अस्मत् अस्मत्तः जुहुराणं कुटिलं वञ्चनात्मकम् एनः पापम् । ततो वयं विशुद्धाः सन्तः इष्टं प्राप्स्याम इत्यभिप्रायः । किन्तु वयमिदानीं ते न शक्नुमः परिचर्यां कर्तुम् ; भूयिष्ठां बहुतरां ते तुभ्यं नमउक्तिं नमस्कारवचनं विधेम नमस्कारेण परिचरेम इत्यर्थः ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_C01_I02)  
-<details open><summary>मूलम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ‘अविद्यया मृत्युं तीर्त्वा विद्ययामृतमश्नुते’(ई. उ. ११) ‘विनाशेन मृत्युं तीर्त्वा असम्भूत्यामृतमश्नुते’(ई. उ. १४) इति श्रुत्वा केचित्संशयं कुर्वन्ति । अतस्तन्निर्धारणार्थं सङ्क्षेपतो विचारणां करिष्यामः । तत्र तावत्किंनिमित्तः संशय इति, उच्यते — विद्याशब्देन मुख्या परमात्मविद्यैव कस्मान्न गृह्यते, अमृतत्वं च ? ननूक्तायाः परमात्मविद्यायाः कर्मणश्च विरोधात्समुच्चयानुपपत्तिः । सत्यम् । विरोधस्तु नावगम्यते, विरोधाविरोधयोः शास्त्रप्रमाणकत्वात् ; यथा अविद्यानुष्ठानं विद्योपासनं च शास्त्रप्रमाणकम् , तथा तद्विरोधाविरोधावपि । यथा च ‘न हिंस्यात्सर्वा भूतानि’ इति शास्त्रादवगतं पुनः शास्त्रेणैव बाध्यते ‘अध्वरे पशुं हिंस्यात्’ इति, एवं विद्याविद्ययोरपि स्यात् ; विद्याकर्मणोश्च समुच्चयः । न ; ‘दूरमेते विपरीते विषूची अविद्या या च विद्येति ज्ञाता’(क. उ. १ । २ । ४) इति श्रुतेः । ‘विद्यां चाविद्यां च’ इति वचनादविरोध इति चेत् , न ; हेतुस्वरूपफलविरोधात् । विद्याविद्याविरोधाविरोधयोर्विकल्पासम्भवात् समुच्चयविधानादविरोध एवेति चेत् , न ; सहसम्भवानुपपत्तेः । क्रमेणैकाश्रये स्यातां विद्याविद्ये इति चेत् , न ; विद्योत्पत्तौ अविद्याया ह्यसत्वात् तदाश्रयेऽविद्यानुपपत्तेः ; न हि अग्निरुष्णः प्रकाशश्च इति विज्ञानोत्पत्तौ यस्मिन्नाश्रये तदुत्पन्नम् , तस्मिन्नेवाश्रये शीतोऽग्निरप्रकाशो वा इत्यविद्याया उत्पत्तिः । नापि संशयः अज्ञानं वा, ‘यस्मिन्सर्वाणि भूतानि आत्मैवाभूद्विजानतः । तत्र को मोहः कः शोक एकत्वमनुपश्यतः’(ई. उ. ७) इति शोकमोहाद्यसम्भवश्रुतेः । अविद्यासम्भवात्तदुपादानस्य कर्मणोऽप्यनुपपत्तिमवोचाम । ‘अमृतमश्नुते’ इत्यापेक्षिकममृतम् ; विद्याशब्देन परमात्मविद्याग्रहणे ‘हिरण्मयेन’(ई. उ. १५) इत्यादिना द्वारमार्गयाचनमनुपपन्नं स्यात् । तस्मात् उपासनया समुच्चयो न परमात्मविज्ञानेनेति यथाव्याख्यात एव मन्त्राणामर्थ इत्युपरम्यते ॥
 इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य श्रीमच्छङ्करभगवतः कृतौ ईशावास्योपनिषद्भाष्यम् सम्पूर्णम् ॥
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+‘अविद्यया मृत्युं तीर्त्वा विद्ययामृतमश्नुते’(ई. उ. ११) ‘विनाशेन मृत्युं तीर्त्वा असम्भूत्यामृतमश्नुते’(ई. उ. १४) इति श्रुत्वा केचित्संशयं कुर्वन्ति । अतस्तन्निर्धारणार्थं सङ्क्षेपतो विचारणां करिष्यामः । तत्र तावत्किंनिमित्तः संशय इति, उच्यते — विद्याशब्देन मुख्या परमात्मविद्यैव कस्मान्न गृह्यते, अमृतत्वं च ? ननूक्तायाः परमात्मविद्यायाः कर्मणश्च विरोधात्समुच्चयानुपपत्तिः । सत्यम् । विरोधस्तु नावगम्यते, विरोधाविरोधयोः शास्त्रप्रमाणकत्वात् ; यथा अविद्यानुष्ठानं विद्योपासनं च शास्त्रप्रमाणकम् , तथा तद्विरोधाविरोधावपि । यथा च ‘न हिंस्यात्सर्वा भूतानि’ इति शास्त्रादवगतं पुनः शास्त्रेणैव बाध्यते ‘अध्वरे पशुं हिंस्यात्’ इति, एवं विद्याविद्ययोरपि स्यात् ; विद्याकर्मणोश्च समुच्चयः । न ; ‘दूरमेते विपरीते विषूची अविद्या या च विद्येति ज्ञाता’(क. उ. १ । २ । ४) इति श्रुतेः । ‘विद्यां चाविद्यां च’ इति वचनादविरोध इति चेत् , न ; हेतुस्वरूपफलविरोधात् । विद्याविद्याविरोधाविरोधयोर्विकल्पासम्भवात् समुच्चयविधानादविरोध एवेति चेत् , न ; सहसम्भवानुपपत्तेः । क्रमेणैकाश्रये स्यातां विद्याविद्ये इति चेत् , न ; विद्योत्पत्तौ अविद्याया ह्यसत्वात् तदाश्रयेऽविद्यानुपपत्तेः ; न हि अग्निरुष्णः प्रकाशश्च इति विज्ञानोत्पत्तौ यस्मिन्नाश्रये तदुत्पन्नम् , तस्मिन्नेवाश्रये शीतोऽग्निरप्रकाशो वा इत्यविद्याया उत्पत्तिः । नापि संशयः अज्ञानं वा, ‘यस्मिन्सर्वाणि भूतानि आत्मैवाभूद्विजानतः । तत्र को मोहः कः शोक एकत्वमनुपश्यतः’(ई. उ. ७) इति शोकमोहाद्यसम्भवश्रुतेः । अविद्यासम्भवात्तदुपादानस्य कर्मणोऽप्यनुपपत्तिमवोचाम । ‘अमृतमश्नुते’ इत्यापेक्षिकममृतम् ; विद्याशब्देन परमात्मविद्याग्रहणे ‘हिरण्मयेन’(ई. उ. १५) इत्यादिना द्वारमार्गयाचनमनुपपन्नं स्यात् । तस्मात् उपासनया समुच्चयो न परमात्मविज्ञानेनेति यथाव्याख्यात एव मन्त्राणामर्थ इत्युपरम्यते ॥
+इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य श्रीमच्छङ्करभगवतः कृतौ ईशावास्योपनिषद्भाष्यम् सम्पूर्णम् ॥
 </details>
 
 <details><summary>आनन्दगिरिः - अविद्यया मृत्युं तीर्त्वे</summary>
@@ -1601,4 +1883,5 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 इति श्रीपरमहंसपरिव्राजकाचार्य श्रीशुद्धानन्दभगवत्पूज्यपादशिष्यभगवदानन्दज्ञानकृता वाजसनेयसंहितोपनिषद्भाष्यटीका समाप्ता ॥
 
+</details>
 </details>

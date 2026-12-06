@@ -9,6 +9,8 @@ title = "+सर्व-प्रस्तुतिः"
   - [Swami Gambhirananda (tr.)](https://indike.org/pramana/in.veda.upanisad.mukhya.taittiriya!sankara~en-gambhirananda)
   - [A. Mahadeva Sastri (tr., Śaṅkara + Vārttika + Vanamālā)](https://indike.org/pramana/in.veda.upanisad.mukhya.taittiriya!sankara~en-mahadevasastri)
   - Superseded by Advaita Sharada above: [आनन्दगिरिः](https://indike.org/pramana/in.veda.upanisad.mukhya.taittiriya!sankara!anandagiri)
+  - [विद्यारण्यः - तैत्तिरीयोपनिषद्भाष्यवार्तिकदीपिका](https://indike.org/pramana/in.veda.upanisad.mukhya.taittiriya!sankara!taittiriyavarttika!vidyaranya)
+  - Superseded by Advaita Sharada above: [अच्युतकृष्णानन्द-तीर्थः - वनमाला](https://indike.org/pramana/in.veda.upanisad.mukhya.taittiriya!sankara!krsnananda-sarasvati)
 </details>
 
 <details><summary>Mahadeva Sastri - Introduction (यान्त्रिक-पाठः)</summary>
