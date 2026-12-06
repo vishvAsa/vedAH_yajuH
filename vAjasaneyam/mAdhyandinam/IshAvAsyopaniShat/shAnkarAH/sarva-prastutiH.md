@@ -12,7 +12,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - येनाऽऽत्मना परेणेशा व्याप्तं विश्वमशेषतः ।</summary>
+<details><summary>आनन्दगिरिः - येनाऽऽत्मना परेणेशा व्याप्तं विश्वमशेषतः ।</summary>
 
 येनाऽऽत्मना परेणेशा व्याप्तं विश्वमशेषतः ।
 
@@ -20,7 +20,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - ‘ईशा वास्यम्’ इत्यादय</summary>
+<details><summary>आनन्दगिरिः - ‘ईशा वास्यम्’ इत्यादय</summary>
 
 ईशा वास्यमित्यादिमन्त्रान्व्याचिख्यासुर्भगवन्भाष्यकारस्तेषां कर्मशेषत्वशङ्कां तावद्व्युदस्यति । तथाहि कर्मजडाः केचन मन्यन्ते स्म । ईशा वास्यमित्यादयो मन्त्राः कर्मशेषा मन्त्रत्वाविशेषादिवेत्वादिमन्त्रवत् । अतः पृथक्प्रयोजनाद्यभावादव्याख्येया इति तान्प्रत्याह -
 
@@ -28,7 +28,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - कर्म­स्व­वि­नि­युक्ता</summary>
+<details><summary>आनन्दगिरिः - कर्म­स्व­वि­नि­युक्ता</summary>
 
 इति ।
 
@@ -36,7 +36,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - तेषामि</summary>
+<details><summary>आनन्दगिरिः - तेषामि</summary>
 
 श्रौतविनियोगाभावेऽपि ‘बर्हिर्देवसदनं दामी’ त्यस्य बर्हिर्लवनप्रकाशनसामर्थ्याद्बर्हिर्लवने यथा विनियोगस्तथा कर्मशेषात्मप्रकाशनसामर्थ्येन कर्मस्वेषां विनियोग इत्यपि नाऽऽशङ्कनीयमित्याह -
 
@@ -44,7 +44,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - याथात्म्यं चे</summary>
+<details><summary>आनन्दगिरिः - याथात्म्यं चे</summary>
 
 शुद्धत्वादिविशेषणस्याऽऽत्मनः कर्मशेषत्वे प्रमाणाभावात्तद्याथात्म्यं न केवलं कर्मानुपयोगि किन्तु कर्मणा विरुध्यते चेत्याह -
 
@@ -54,7 +54,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - न ह्येव</summary>
+<details><summary>आनन्दगिरिः - न ह्येव</summary>
 
 तथाऽऽत्मयाथात्म्यं कर्तृ भोक्तृ च न भवति । येन ममेदं समीहितसाधनं ततो मया कर्तव्यमित्यहङ्कारान्वयपुरः सरः कर्त्रन्वयः स्यादित्याह -
 
@@ -62,7 +62,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - सर्वासामु</summary>
+<details><summary>आनन्दगिरिः - सर्वासामु</summary>
 
 ननूपनिषदां जपोपयोगित्वादन्यस्य च प्रमाणस्यादर्शनान्नास्त्येवैतादृशमात्मयाथात्म्यं तत्राऽऽह -
 
@@ -72,7 +72,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - गीताना</summary>
+<details><summary>आनन्दगिरिः - गीताना</summary>
 
 किञ्च प्रत्ययसम्वादोऽपि बलवत्त्वे कारणं प्रसिद्धम् । विद्यते चोपनिषदर्थे गीतादिसम्वादस्तस्मादुपनिषत्पदसमन्वयेनावगम्यमानमैकात्म्यं न प्रमाणान्तरानुपलम्भविरोधेनापलपनीयम् । यथेन्द्रियान्तरेणानवगम्यमानमपि रूपं चक्षुपाऽवगम्यमानं नापह्नूयते तथैकात्म्यमपि नापह्नवार्हमित्याह -
 
@@ -82,7 +82,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - तस्मा</summary>
+<details><summary>आनन्दगिरिः - तस्मा</summary>
 
 यद्येतादृशमात्मतत्त्वं तर्हि निरधिकारित्वात्कर्मकाण्डमुच्छिद्येतेत्यपि नाऽऽशङ्कनीयमित्याह -
 
@@ -92,7 +92,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - यो हि</summary>
+<details><summary>आनन्दगिरिः - यो हि</summary>
 
 अत्र जैमिनिप्रभृतीनां सम्मतिमाह -
 
@@ -102,7 +102,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - तस्मादेत</summary>
+<details><summary>आनन्दगिरिः - तस्मादेत</summary>
 
 यस्मादात्मयाथात्म्यप्रकाशका मन्त्रा न कर्मविधिशेषभूता न च मानान्तरविरुद्धास्तस्मात्प्रयोजनादिमत्त्वमपि तेषां सिद्धमित्याह -
 
@@ -119,7 +119,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - ईशि</summary>
+<details><summary>आनन्दगिरिः - ईशि</summary>
 
 व्याख्येयत्वमुक्त्वा प्रतिपदं व्याचष्टे -
 
@@ -133,7 +133,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - सर्व­ज­न्तू­ना­मात्मा सन्</summary>
+<details><summary>आनन्दगिरिः - सर्व­ज­न्तू­ना­मात्मा सन्</summary>
 
 ईशित्रीशितव्यभावेन तर्हि भेदः प्राप्त इत्याशङ्क्याऽऽह -
 
@@ -143,7 +143,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - यथा</summary>
+<details><summary>आनन्दगिरिः - यथा</summary>
 
 यस्यौपदेशिकज्ञानमात्रेणानृतदृष्टिर्न तिरस्क्रियते तस्य विचारादिप्रयत्नेन तत्त्वप्रकाशे सत्यनृतदृष्टिस्तिरस्क्रियेतेत्यभिप्रेत्य दृष्टान्तमाह -
 
@@ -151,7 +151,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - तद्वदेव हि</summary>
+<details><summary>आनन्दगिरिः - तद्वदेव हि</summary>
 
 चन्दनागर्वादेरुदकादिसम्बन्धादार्द्रीभावादिना जातं यद्दौर्गन्ध्यमौपाधिकं मिथ्या तद्यथा तत्स्वरूपनिघर्षणाभिव्यक्तेन स्वाभाविकेन गन्धेनाऽऽच्छाद्यते तद्वद्विचारादेः स्वरूपसद्भावान्मिथ्याबुद्धेर्बाधकत्वं सम्भवतीत्याह -
 
@@ -161,7 +161,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - एवमीश्वरात्मे</summary>
+<details><summary>आनन्दगिरिः - एवमीश्वरात्मे</summary>
 
 “त्यजतैव हितज्ज्ञेयंत्यक्तुः प्रत्यक्परं पदम् ” इत्यन्यत्राप्युक्तत्वात्पुत्राद्येषणायाश्चित्तविक्षेपहेतुत्वेन प्रसिद्धत्वाच्चेत्यभिप्रेत्याऽऽह -
 
@@ -169,7 +169,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - तेन त्यक्तेने</summary>
+<details><summary>आनन्दगिरिः - तेन त्यक्तेने</summary>
 
 चिकीर्षितं संन्यासं स्तौति -
 
@@ -179,7 +179,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - एवं त्यक्तैषण</summary>
+<details><summary>आनन्दगिरिः - एवं त्यक्तैषण</summary>
 
 संन्यासिनः शरीरसंधारणोपयुक्तकौपीनाच्छादनभिक्षाशनादिव्यतिरिक्तेऽपि कथञ्चिद्द्रव्यपरिग्रहे रागश्चेत्प्राप्नोति तन्निरोधे यत्नः कर्तव्यः । तस्य प्रधानविरोधत्वादित्यभिप्रेत्य नियमविधिमाह -
 
@@ -196,7 +196,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - एवमात्मविद</summary>
+<details><summary>आनन्दगिरिः - एवमात्मविद</summary>
 
 आद्यमन्त्रस्य पूर्वार्धेन तत्त्वोपदेशः कृतस्तृतीयपादेनापरिपक्वज्ञानस्य संन्यासविधिरुक्तश्चतुर्थपादेन संन्यासिनो नियमविधिरुक्त इति प्रतिपदं व्याख्याय संक्षिप्यार्थमनुवदत्युत्तरस्य सम्बन्धाभिधित्सया -
 
@@ -220,7 +220,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - कथं पुन</summary>
+<details><summary>आनन्दगिरिः - कथं पुन</summary>
 
 पूर्वमन्त्रेण ज्ञानं विहितं यस्य तस्यैवोत्तरमन्त्रेण कर्म विहितं ततः समुच्चयानुष्ठाने तात्पर्यं मन्त्रद्वयस्येत्येकदेशिशङ्कामुद्भावयति -
 
@@ -230,7 +230,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - ज्ञान­क­र्म­णो­र्वि­रोध</summary>
+<details><summary>आनन्दगिरिः - ज्ञान­क­र्म­णो­र्वि­रोध</summary>
 
 केवलकर्मविषयो निषेध इति न च वाच्यं केवलपदव्यवच्छेद्याभावात्समुच्चयविधेरद्याप्यनिश्चितत्वात्तस्मान्न समच्चये तात्पर्यं मन्त्रद्वयस्येत्याह -
 
@@ -240,7 +240,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - इहाप्युक्तम्</summary>
+<details><summary>आनन्दगिरिः - इहाप्युक्तम्</summary>
 
 मन्त्रलिङ्गादपि तयोर्भिन्नाधिकारत्वं प्रतीयत इत्याह -
 
@@ -250,7 +250,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - न जीवित</summary>
+<details><summary>आनन्दगिरिः - न जीवित</summary>
 
 जिजीविषा हि कर्माधिकारिण एव न ज्ञानाधिकारिण इत्यत्र प्रमाणमाह -
 
@@ -260,7 +260,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - उभयो</summary>
+<details><summary>आनन्दगिरिः - उभयो</summary>
 
 इतश्च नैकफलकामस्य ज्ञानकर्मणोरधिकारः प्रतिपत्तव्य इत्याह -
 
@@ -270,7 +270,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - इमौ द्वावेवे</summary>
+<details><summary>आनन्दगिरिः - इमौ द्वावेवे</summary>
 
 नारायणोपनिषद्वाक्यमपि भिन्नाधिकारित्वे प्रमाणयति -
 
@@ -280,7 +280,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - द्वाविमावि</summary>
+<details><summary>आनन्दगिरिः - द्वाविमावि</summary>
 
 व्यासवाक्यमपि सम्वादकमाह -
 
@@ -295,7 +295,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - अथे</summary>
+<details><summary>आनन्दगिरिः - अथे</summary>
 
 आद्यमन्त्रार्थं प्रपञ्चयितुं प्रथममविद्वन्निन्दा क्रियत इत्याह -
 
@@ -314,7 +314,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - यथाश्रुत</summary>
+<details><summary>आनन्दगिरिः - यथाश्रुत</summary>
 
 मिति ।
 
@@ -322,7 +322,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - कथं त</summary>
+<details><summary>आनन्दगिरिः - कथं त</summary>
 
 आत्महन्तृत्वस्योदरभेदिनि प्रसिद्धेः कथमविद्वांस आत्महन इत्याह -
 
@@ -330,7 +330,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - अविद्यादोषेणे</summary>
+<details><summary>आनन्दगिरिः - अविद्यादोषेणे</summary>
 
 उदरभेदिनोऽध्यात्माधिकारे प्रसङ्गाभावादशुद्धत्वाध्यासेन तिरस्कार एवाऽऽत्महन्तृत्वमित्याह -
 
@@ -340,7 +340,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - विद्यमानस्ये</summary>
+<details><summary>आनन्दगिरिः - विद्यमानस्ये</summary>
 
 अजरामरत्वादिलक्षणोऽहमिति सम्वेदनमभिधानं च यत्कार्यं तद्धतस्येव न दृश्यत इति हननमुपचर्यत इत्याह -
 
@@ -348,7 +348,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - तेन</summary>
+<details><summary>आनन्दगिरिः - तेन</summary>
 
 अस्याऽऽत्मघातस्य प्रायश्चितविधानादर्शनात्संसरणमेव फलमित्याह -
 
@@ -363,7 +363,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - यस्यात्मनो हननादविद्वांसः</summary>
+<details><summary>आनन्दगिरिः - यस्यात्मनो हननादविद्वांसः</summary>
 
 उत्तरमन्त्रमवतारयति -
 
@@ -380,7 +380,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - मनस</summary>
+<details><summary>आनन्दगिरिः - मनस</summary>
 
 अविक्रियमेकं चेदात्मतत्त्वं कथं तर्हि केचन स्वर्गगामिनः केचन नरकगामिन इति सांसारिकव्यवस्था स्यादिति चेन्मनउपाधिनिबन्धनेत्यभिप्रेत्याऽह -
 
@@ -390,7 +390,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - देहस्थस्ये</summary>
+<details><summary>आनन्दगिरिः - देहस्थस्ये</summary>
 
 ननु मनसो देहान्तःस्थात्वद्बहिर्गमनायोग्यत्वात्कथं वेगवत्त्वमित्याशङ्क्याह -
 
@@ -398,7 +398,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - नैनद्देवाः, द्योतनाद्देवाः</summary>
+<details><summary>आनन्दगिरिः - नैनद्देवाः, द्योतनाद्देवाः</summary>
 
 जवीयस्त्वादश्वादिवत्तर्हि चक्षुरादिग्राह्यत्वं प्राप्तमित्याशङ्क्याऽऽह -
 
@@ -408,7 +408,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - यस्मा</summary>
+<details><summary>आनन्दगिरिः - यस्मा</summary>
 
 मनसो वा कथं न विषय आत्मेत्यत आह -
 
@@ -418,7 +418,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - तस्मिन् आत्मतत्त्वे सति</summary>
+<details><summary>आनन्दगिरिः - तस्मिन् आत्मतत्त्वे सति</summary>
 
 उक्तात्मसम्भावनायोपपत्तिमाह -
 
@@ -428,7 +428,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - सर्वा हि</summary>
+<details><summary>आनन्दगिरिः - सर्वा हि</summary>
 
 ईश्वरस्यापि हिरण्यगर्भस्य नियतप्रवृत्त्यन्यथानुपपत्त्याऽधिष्ठाता परमेश्वरः सम्भाव्यत इत्युक्तमिदानीं मातरिश्वग्रहणमुपलक्षणार्थमादाय तात्पर्यमाह -
 
@@ -452,7 +452,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - प्रज्ञानघन एवे</summary>
+<details><summary>आनन्दगिरिः - प्रज्ञानघन एवे</summary>
 
 जामिता - आलस्यम् । व्यापित्वाद्बाह्यतोऽस्ति निरतिशयसूक्ष्मत्वादन्तश्चेदस्ति तर्हि निरन्तरमेकरसं न स्यान्मानाभावादित्याशङ्क्याऽऽह -
 
@@ -469,7 +469,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - यस्त्वि</summary>
+<details><summary>आनन्दगिरिः - यस्त्वि</summary>
 
 उक्तात्मज्ञानस्य फलं विधिनिषेधातीतजीवन्मुक्तस्वरूपेणावस्थानमित्याह -
 
@@ -493,7 +493,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - शोकश्च मोहश्चे</summary>
+<details><summary>आनन्दगिरिः - शोकश्च मोहश्चे</summary>
 
 निरतिशयानन्दस्वरूपमत एव दुःखास्पृष्टमात्मानमजानतः शोको भवति हा हतोऽहं न मे पुत्रोऽस्ति न मे क्षेत्रमिति । ततः पुत्रादीन्कामयते तदर्थं देवताराधनादि चिकीर्षति न त्वात्मैकत्वं पश्यतस्ततोऽन्वयव्यतिरेकाभ्यां शोकादेरविद्याकार्यत्वावधारणान्मूलाविद्यानिवृत्त्यैव शोकादेरात्यन्तिकी निवृत्तिर्विद्याफलत्वेन विवक्षिता लयमात्रस्य सुषुप्तेऽपि भावादित्याह -
 
@@ -508,7 +508,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - योऽय</summary>
+<details><summary>आनन्दगिरिः - योऽय</summary>
 
 मिति ।
 
@@ -532,7 +532,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - अत्राद्य</summary>
+<details><summary>आनन्दगिरिः - अत्राद्य</summary>
 
 प्रकरणविभागं दिदर्शयिषुर्वृत्तमनुवदति -
 
@@ -542,7 +542,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - अनयोश्चे</summary>
+<details><summary>आनन्दगिरिः - अनयोश्चे</summary>
 
 मन्त्रार्थे ब्राह्मणसम्मतिं दर्शयितुमुपक्रमते -
 
@@ -550,7 +550,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - मन एवे</summary>
+<details><summary>आनन्दगिरिः - मन एवे</summary>
 
 तत्र वाक्ये कथमज्ञत्वमवगम्यत इत्याशङ्क्याऽऽह -
 
@@ -560,7 +560,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - तथा चे</summary>
+<details><summary>आनन्दगिरिः - तथा चे</summary>
 
 तेषां च कर्मणां फलं संसाराप्तिरेवेत्यपि तत्रैव दर्शितमित्याह -
 
@@ -570,7 +570,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - ये तु ज्ञाननिष्ठा</summary>
+<details><summary>आनन्दगिरिः - ये तु ज्ञाननिष्ठा</summary>
 
 एवं मन्त्रप्रदर्शिते निष्ठाद्वये ब्राह्मणसम्मतिं दर्शयित्वा प्रकरणविभागं दर्शयति -
 
@@ -578,7 +578,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - अत्याश्रमिभ्य</summary>
+<details><summary>आनन्दगिरिः - अत्याश्रमिभ्य</summary>
 
 इति ।
 
@@ -586,7 +586,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - तत्र च यस्ये</summary>
+<details><summary>आनन्दगिरिः - तत्र च यस्ये</summary>
 
 ततः किमित्यत आह -
 
@@ -594,7 +594,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - तद्दैवं वित्तं</summary>
+<details><summary>आनन्दगिरिः - तद्दैवं वित्तं</summary>
 
 कस्य तर्हि ज्ञानस्य कर्मसमुच्चयः समभ्वतीत्यत आह -
 
@@ -604,7 +604,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - विद्यये</summary>
+<details><summary>आनन्दगिरिः - विद्यये</summary>
 
 ननु देवताज्ञानस्य कर्मफलातिरिक्तफलाभावात्समुच्चयो न सम्भवतीत्यत आह -
 
@@ -612,7 +612,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - तयो­र्ज्ञा­न­क­र्मणो</summary>
+<details><summary>आनन्दगिरिः - तयो­र्ज्ञा­न­क­र्मणो</summary>
 
 ननु समुच्चिचीषया निन्देति किमिति व्याख्यायते । अध्ययनविधेर्मोक्षादर्वाक्पर्यवसानानुपपत्तेर्देवलोकादिप्राप्तेः फलाभासत्वात्प्रहाणार्थैव निन्दा किं नेष्यते तत्राऽऽह -
 
@@ -711,7 +711,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - चित्तन्त्रा माया परमेश्वरस्योपाधिः ।</summary>
+<details><summary>आनन्दगिरिः - चित्तन्त्रा माया परमेश्वरस्योपाधिः ।</summary>
 
 चित्तन्त्रा माया परमेश्वरस्योपाधिः । “मायां तु प्रकृतिं विद्यान्मायिनंतुमहेश्वरमि”(श्वे. उ. ४ । १०) त्यादिश्रुत्यन्तरप्रसिद्धाऽत्रासम्भूतिश्ब्देनोच्यते न ब्रह्म । तस्य निर्विकारस्य साक्षात्प्रकृतित्वानुपपत्तेः । भास्कराभिमतस्तु परिणामवादस्तत्त्वालोके निरस्त एवास्माभिः । सांसारिकदुःखानुभवाभावेन च सुषुप्तिवत्प्रकृतिलयस्य पुरुषेणार्थ्यमानताऽप्युपपद्यते । फलं च कर्मोपासन इव प्रकृत्युपासनेऽपि परमेश्वर एव दास्यति । ततो जडत्वात्प्रकृतेः फलदातृत्वानुपपत्तेरुपास्यत्वानुपपत्तिरित्यपि कुचोद्यमेव ॥१२-१३-१४ ॥
 
@@ -724,7 +724,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - मानु­ष­दै­व­वि­त्त­साध्य</summary>
+<details><summary>आनन्दगिरिः - मानु­ष­दै­व­वि­त्त­साध्य</summary>
 
 विस्तरेेणोक्तमर्थजातं संक्षिप्योपसंहरति -
 
@@ -734,7 +734,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - तत्र निषेका</summary>
+<details><summary>आनन्दगिरिः - तत्र निषेका</summary>
 
 उत्तरग्रन्थस्य सम्बन्धाभिधित्सयाऽर्थविशेषमनुवदति -
 
@@ -763,7 +763,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - व्याहृत्यव</summary>
+<details><summary>आनन्दगिरिः - व्याहृत्यव</summary>
 
 इति ।
 
@@ -804,7 +804,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - अविद्यया मृत्युं तीर्त्वे</summary>
+<details><summary>आनन्दगिरिः - अविद्यया मृत्युं तीर्त्वे</summary>
 
 मन्त्रान्पदशो व्याख्याय संक्षेपतो विचारमारभते -
 
@@ -812,7 +812,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - अमृतत्वं च</summary>
+<details><summary>आनन्दगिरिः - अमृतत्वं च</summary>
 
 अमृतत्वं चेति ।
 
@@ -820,7 +820,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - दूरमेते</summary>
+<details><summary>आनन्दगिरिः - दूरमेते</summary>
 
 शास्त्रीययोर्ज्ञानकर्मणोर्विरोधाविरोधौ शास्त्रीयावेव ग्राह्यौ न तर्कमात्रेणेति परेणोक्ते सिद्धान्ती शास्त्रसिद्ध एव विरोध इत्याह -
 
@@ -830,7 +830,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - सह­स­म्भ­वा­नु­प­पत्तेः</summary>
+<details><summary>आनन्दगिरिः - सह­स­म्भ­वा­नु­प­पत्तेः</summary>
 
 सहसम्भवानुपपत्तेरिति ।
 
@@ -838,7 +838,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - न ; विद्योत्पत्तौ अविद्याया</summary>
+<details><summary>आनन्दगिरिः - न ; विद्योत्पत्तौ अविद्याया</summary>
 
 सहसम्भवानुपपत्तावपि क्रमेणैकाश्रये विद्याविद्ये स्यातामिति चेद्यदि पूर्वमविद्या पश्चात्तु विद्येति क्रमस्तर्हीष्यत एव । यदि पश्चात्तर्ह्यसम्भव इत्याह -
 
@@ -848,7 +848,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - अविद्यासम्भवात्तदुपादानस्य</summary>
+<details><summary>आनन्दगिरिः - अविद्यासम्भवात्तदुपादानस्य</summary>
 
 विद्योत्पत्तौ मा भूदविद्या कर्म तु भविष्यति विदुषोऽपि व्याख्यानभिक्षाटनादिदर्शनादित्याशङ्क्याह -
 
@@ -858,7 +858,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - ‘अमृतमश्नुते’ इत्यापेक्षिकममृतम् ;</summary>
+<details><summary>आनन्दगिरिः - ‘अमृतमश्नुते’ इत्यापेक्षिकममृतम् ;</summary>
 
 यदुक्तममृतशब्देन मुख्यमेवामृतत्वं किं न गृह्यते विद्याशब्देन च परमात्मविद्येति तत्राऽऽह -
 
@@ -868,7 +868,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/isha-bhashya/1/AIS/?u=IS_
 
 </details>
 
-<details><summary>टीका - ईशाप्रभृतिभाष्यस्य शाङ्करस्य परात्मनः ।</summary>
+<details><summary>आनन्दगिरिः - ईशाप्रभृतिभाष्यस्य शाङ्करस्य परात्मनः ।</summary>
 
 ईशाप्रभृतिभाष्यस्य शाङ्करस्य परात्मनः ।
 
