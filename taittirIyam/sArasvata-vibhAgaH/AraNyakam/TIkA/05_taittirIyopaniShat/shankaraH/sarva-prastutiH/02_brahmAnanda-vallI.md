@@ -11,6 +11,89 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The invocation beginning with śaṁ no mitraḥ was recited (at the end of the last Part) in order to avert the impediments to the acquisition of the knowledge set forth earlier. Now is being recited the invocation, śaṁ no mitraḥ etc.,footnote{Some books omit these references here to "Śaṁ no" etc. in the commentary, as also the invocation itself.} as also saha nāvavatu etc., for averting the obstacles to the acquisition of the knowledge of Brahman that is going to be stated:
+
+(For "Śaṁ no" etc. see I. i.).
+
+Śaṁ no etc., is easy to understand just as before. Saha nāvavatu: Avatu, may He protect, nau, us both—the teacher and the taught; saha, together: Bhunaktu, may He nourish; nau saha. Karavāvahai, may we both accomplish; vīryam, strength—arising from knowledge; saha. Let the adhītam, study; nau, of us both—who are both bright; tejasvi astu, be brilliant;—let what we read be well read, i. e. let it be conducive to the comprehension of meaning. There is occasion for ill-feeling on the part of the student in the matter of learning, as also on the part of the teacher, consequent on unwitting lapses; hence the prayer, "May we not cavil" etc., is made in order to forestall this. Mā vidviṣāvahai, may we not entertain ill-feeling against each other. The three repetitions in the form śāntiḥ, śāntiḥ, śāntiḥ—peace, peace, peace—have been explained already (as meant for averting bodily, natural, and supernatural hindrances). Moreover, this invocation is for warding off the impediments to the knowledge that is going to be imparted. An unobstructed acquisition of the knowledge of the Self is being prayed for, since the supreme goal is dependent on that enlightenment.
+
+The meditations relating to conjoining that are not opposed to rites and duties have been stated (Tai. I. iii). After that, with the help of the Vyāhṛtis, has been described the meditation on the conditioned Self within the heart (I. v-vi), which (meditation) culminates in the attainment of one's independent sovereignty by oneself (I. vi. 2). But thereby one does not achieve the total eradication of the seed of worldly existence. Hence is begun, the text, brahmavidāpnoti param etc., for the sake of realising the Self as freed from all distinctions that are created by limiting adjuncts, so that (as a result of the realisation), ignorance which is the seed of all miseries, may cease. And the need of this knowledge of Brahman is the cessation of ignorance, as also the total eradication of worldly existence which results from that. And the Upaniṣad will declare, "The enlightened man has nothing to be afraid of" (Tai. II. ix. 1), and that it is inconceivable to be established in a state of fearlessness so long as the causes of worldly existence persist (II. vii), and that things done and not done, virtue and vice, do not fill him with remorse (II. ix). Therefore it is understood that the absolute cessation of the worldly existence follows from this knowledge which has for its content Brahman that is the Self of all. And in order to apprise us of its own relation and utility at the very beginning, the Upaniṣad itself declares its utility in the sentence; brahmavid āpnoti param–the knower of Brahman reaches the highest. For one engages in hearing, mastering, cherishing, and practising a science only when its utility and relation are well known. The result of knowledge certainly succeeds hearing etc., in accordance with such other Vedic texts as “It is to be heard of, reflected on, and meditated upon” (Bṛ. II. iv. 5, IV. v. 6).
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+A peace-chant was recited (in Śikṣāvallī, Anuvāka I) with a view to remove obstacles in the way of the (lower) wisdom therein taught. And here again the peace-chant is recited for removal of obstacles in the way of the Brahma-Vidyā which is going to be taught.
+
+Thanks-giving.
+[1] Om. May Mitra be propitious to us, and Varuṇa propitious be; may Aryaman propitious be to us; propitious be Indra and Bṛhaspati to us; to us propitious may Viṣṇu of vast extent be. Bow to Brahman! Bow to Thee, Vāyu! Thou art indeed Brahman perceptible. Thee indeed have I declared Brahman perceptible. The right have I declared; and I have declared the true. That has protected me, That has protected the teacher; aye, That has protected me, That has protected the teacher. Om! Peace! Peace! Peace!
+
+Prayer for mutual good-feeling between Master and disciple.
+May Brahman protect us both!
+May He give us both to enjoy!
+Efficiency may we both attain!
+Effective may our study prove!
+Hate may we not (each other) at all!
+Om! Peace! Peace! Peace!
+
+May Brahman protect us both together, both the teacher and the pupil! May Brahman give us both to enjoy! May we achieve efficiency for wisdom; and may we, thus efficient, pursue our study effectively, ī. e. may the study enable us to understand what is taught! May we not hate each other at all! On the occasion of instruction, enmity may arise from some unworthy act which the pupil or the teacher may have done unawares. It is to prevent this that the benediction is uttered: May we never have occasion to cheṛṣ mutual hatred!
+
+The peace-chant is read here with a view to remo/e all ill-feeling which, in the intercourse between the master and the pupil, may have arisen from an unworthy act. The knowledge imparted by the master cannot bear fruit unless the mind (antaḥ-karaṇa) of the master is pacified; for, the master is not different from Īśvara.—(S)
+
+The meaning of the word “peace” uttered thrice here has been already explained.[2]
+
+This peace-chant serves also to remove obstacles in the way of the knowledge which is going to be imparted. It is indeed to be wished that knowledge of the Self may be attained without let or hindrance; there lies the source of the highest good.
+
+This peace-chant is intended to remove all obstacles in the way of Brahma-vidyā which is going to be taught.—As to what has been already taught, no peace-chant is here necessary, as the Śruti says “That has protected me,” thus shewing that the knowledge already imparted has produced its effect without any obstacle.—Indeed in the sequel, the Upaniṣad will teach the inherent identity of the Self and Brahman, a knowledge of which will devour all ignorance. Freedom from kāma (desire) accrues only from the knowledge of That which being unknown, kāma (desire), with all its train, comes into being.—(S)
+
+In the Sāṃhitī-Upaniṣad was clearly expounded the means to Brahma-vidyā. In the Vāruṇī-Upaniṣad the real nature of Brahman will clearly be explained.
+
+First the śruti gives a mantra intended for recitation, and which will prevent the rise of all mutual enmity between the master and the pupil, so that there may reign perfect mutual amity between them.
+
+Master and disciple.
+The disciple for whom the teaching herein embodied is intended is one who has conceived a taste for knowledge as a result of the performance, in this birth or in the past births, of the nitya and naimittika (obligatory and occasional) works enjoined in the ritualistic section; whose mind has been turned inward and has attained one-pointedness by the practice of contemplation taught in various forms in the Sāṃhitī-Upaniṣad; who has clearly seen the impermanency of all the worlds that can be earned by kāmya (desire-prompted) works, and who has, therefore, grown disgusted with them; who, having concluded that mokṣa cannot be attained by works, approaches the Guru for the sake of the knowledge of Brahman’s real nature, which alone can lead to mokṣa. And the Guru is one who has studied the Vedas, who has mastered the whole of the Vedic teaching and is therefore competent to instruct; whose mind, being ever devoted to Brahman, is never engrossed in external things. Accordingly the Ātharvaṇikas say:
+
+“Having surveyed the worlds that deeds (done for reward) build up, he who loves God unto renunciation should betake himself. The uncreate is not by the create fto be obtained). To find out that, he verily should to a teacher go—versed in the law, who takes his final stand on God—fuel in hand.”[3]
+
+And the Kaṭhas, too, read as follows:
+
+“Of Him the speaker is a wonder, and able is he who attains (HimJ; a wonder is he who knows (Him) taught by an adept.”[4]
+
+Here, though the Guru has achieved all aspirations and has nothing more to achieve, yet the disciple prays, in this mantra, for the welfare of both.
+
+May Brahman whom I can know after securing the grace of the master (āchārya) protect both me and the Guru! May Brahman so guard us both at the time of instruction that the Guru may teach me with full energy and at the same time I may grasp the teaching with full comprehension and without doubts!—-Thus the disciple first prays for Brahman’s providential care in the matter of ultimate result, namely, that his grasp of the teaching may be such as to dispel all his avidyā and that the master may be pleased on seeing this cessation of avidyā. To attain this end,—the disciple prays,—may we both so co-operate as to infuse into the knowledge a power to produce the desired effect! Then the disciple prays for the means by which this can be effected: May all the texts which we, the Guru and the disciple, have been studying together, prove effective by way of illumining the teaching therein embodied! May we not cheṛṣ mutual hatred! The disciple may be displeased that the Guru has not properly explained, and the Guru may grow displeased with the disciple for want of ardent devotion; may there be no occasion for this kind of displeasure!
+
+[1]:
+
+Sāyaṇa has construed this anuvāka as a supplement to the teaching imparted in the Śikṣāvallī. But according to Śaṅkarāchārya, it forms a prelude to what follows here in the Brahmavallī.
+
+[2]:
+
+Vide page 28.
+
+[3]:
+
+Muṇḍ. Up. 1-2-12.
+
+[4]:
+
+Kaṭh. Up. 2-7.
+
+Homage to the eternal Consciousness, That which is present in all divers things, never a thing of the past, the Innermost one, the Immutable, neither to be secured nor to be avoided!—(S)
+
+Brahma-Vidyā is the specific theme of this section.
+In Book I. were first taught those contemplations— the contemplations of Samhita and the like—which are not incompatible with works; then was taught the contemplation of the Conditioned Self through the Vyāhṛtis, whereof fruit is independent sovereignty (svārājya). But these alone cannot bring about a complete annihilation of the seed of samsāra.[1] With a view, therefore, to the extinction of ajñāna or ignorance which is the seed of all trouble,—with a view to impart a knowledge of the Self divested of all conditions,[2] the sruti proceeds with this section (Book II) as follows:
+
+1. The knower of Brahman reaches the Supreme.
+
+The Seeker of Brahmajñāna should renounce works.
+Brahmavidyā is intended for that person who has become pure in mind (antaḥ-karaṇa) by the observance of obligatory duties, with no more attachment for the immediate fruits of actions than for the sons, etc., seen in a dream. From sense-perception, from the Scriptures, and from inference, he learns that all fruits accruing from works are perishable; and thus knowing, he loses all attachment for them as for a hell. That (state of liberation) which is free from all faults, which is marked by the extinction of all desire, is unattained merely because of our Tamas(ajñāna or nescience); for, this non-attainment of liberation rests in popular belief, unsupported by reason. No factor of action can destroy the nescience which has placed mokṣa beyond reach; and therefore he alone who has renounced all works and is equipped with the qualifications stated above is qualified for a knowledge of the Inner One. Renunciation is verily the best of all means to mokṣa. He alone who has renounced all can know It, his own Inner Self, the Supreme Abode. “Give up dharma and adharma, and likewise the true and the false.” And so the Taittirīya-śruti also says: “Renunciation is Brahman.”[3] The disciple should, therefore, see that whatever is brought about by works is perishable; and then, equipped solely with the renunciation of works, he should strive for knowledge of the Inner Self. If a thing comes of itself into existence, of what use is action there? If it be in the nature of a thing never to come into existence, what have works to do there either? But when a thing is capable of being produced and needs only a cause for its birth, then alone action is necessary to cause the birth as in the case of a pot which has to be produced from clay. On the other hand, that which, like a flower in empty space, never comes into existence, or that which, like ākāśa, always exists, can never be brought into existence by an act. And the śruti does not purpose to enjoin that anything should be done.—It does not enjoin that the end in view should be achieved, because everybody knows it without an injunction. Nor does the śruti purpose to command the performance of the mere sacrificial act, because the mere act is painful.[4] The śruti[5] purposes to instruct merely as to the means of attaining the desirable. “Do thou by tapas seek to know Brahman well;”[6] in these words the śruti stimulates us to work for Brahmajñāna, and in the words “Whence (all) these beings are born”[7] the śruti speaks of the characteristic nature of Brahman whom -we seek to know. And the means of realising Brahman consists in abandoning the sheaths (kośas) one after another, in rejecting everything that has any concern with action, and thus entering the Innermost Being, That which is at the back of all Kośas.—(Ś).
+
+Cessation of Avidyā is the specific end.
+And the aim of this Brahmavidyā is the extinction of avidyā, and, through it, the final cessation of saṃsāra. The śruti will accordingly declare “Brahman’s bliss knowing, he fears not from anything whatever.”[8] So long as the cause of saṃsāra exists, it cannot be said that “the Fearless he attains as the mainstay;”[9] nor that “sins committed or virtues neglected burn him not.”[10] We are thus given to understand that from this knowledge of Brahman as the All-Self, comes the cessation of saṃsāra.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतीतविद्याप्राप्त्युपसर्गप्रशमनार्था शान्तिः पठिता । इदानीं तु वक्ष्यमाणब्रह्मविद्याप्राप्त्युपसर्गोपशमनार्था शान्तिः पठ्यते -
@@ -46,6 +129,17 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Brahmavit, the knower of Brahman; Brahman is that whose characteristics will be stated and who is called Brahman because of (the etymological sense of) bṛhattamatva, being the greatest. He who vetti, knows, that Brahman is brahmavit. He āpnoti, attains; param, the absolutely highest. That very Brahman (that occurs as the object of the verb, vid, to know) must be the highest (goal as well), since the attainment of something does not logically follow from the knowledge of something else and since another Vedic text, viz "He who knows that supreme Brahman becomes Brahman indeed" etc., (Mu. III. ii. 9), clearly shows the attainment of Brahman by the knower of Brahman.
+
+Objection: The Upaniṣad will say that Brahman permeates everything and is the Self of all; hence It is not attainable. Moreover, one thing is seen to be attained by another — one limited thing by another limited thing. And Brahman is unlimited and identical with all; hence Its attainment — as of something that is limited and is different from one's Self — is incongruous.
+
+Answer: This is no fault.
+
+Objection: How?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -135,6 +229,442 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Answer: Because the attainment or non-attainment of Brahman is contingent on Its realisation or non-realisation. The individual soul, though intrinsically none other than Brahman, still identifies itself with, and becomes attached to, the sheaths made of food etc., which are external, limited, and composed of the subtle elements; and as (in the story) a man, whose mind is engrossed in the counting of others, misses counting himself, though that personality is the nearest to him and supplies the missing number,footnote{Ten men, after crossing a river, were faced with the question, "Have we lost one of us in the stream?" So they went on counting themselves. But each one missed taking himself into account and concluded that they were only nine, one having actually been drowned. They then began wailing, when a passer-by found out their foolishness, counted them one by one, and then turning to the last counter said, "You are the tenth." That reassured them.} just so, the individual soul, under a spell of ignorance, that is characterised by the non-perception of one's own true nature as Brahman, accepts the non-Selves, such as the body composed of food, as the Self, and as a consequence, begins to think, "I am none other than those non-Selves composed of food etc." In this very way, Brahman, that is the Self, can become the non-Self through ignorance. Just as through ignorance, there is a non-discovery (in the story) of the individual himself who makes up the requisite number, and just as there is the discovery of the selfsame person through knowledge when he is reminded of that personage by someone, similarly in the case of one, to whom Brahman remains unattained owing to his ignorance, there may be a discovery of that very Brahman by realising that omnipresent Brahman to be none other than one's own Self—a realisation that comes through enlightenment consequent on the instruction of the scriptures.
+
+The sentence, "The knower of Brahman attains the highest", is a statement in brief of the purport of the whole Part (II). The ideas involved in quoting a Ṛg-mantra with the words, "Tad eṣā abhyuktā—here is a verse uttering that very fact", are (as follows). (First) It is sought to determine the true nature of Brahman through a definition that is capable of indicating the intrinsic nature (in all its nakedness) of that very Brahman which was briefly referred to as a knowable entity in the pithy sentence, "The knower of Brahman attains the highest", but of which any distinct feature remained undetermined; (secondly) the knowledge of that Brahman having been spoken of (earlier) in an indefinite way, it is now sought to make that very Brahman realisable as non-different from one's own indwelling Self; (and lastly) the idea is to demonstrate that the attainment of supreme Brahman by a knower of Brahman—which (attainment) is spoken of as the result of the realisation of Brahman—is really nothing but identity with the Self of all, which is Brahman Itself transcending all worldly attributes. Tat, with regard to that—with regard to what has been said by the brāhmaṇa portion (of the Upaniṣad), eṣā, this Ṛk (mantra); is abhyuktā, uttered:
+
+The sentence satyaṁ jñānam anantam brahma—Brahman is truth, knowledge, infinite—is meant as a definition of Brahman. For the three words beginning with satya are meant to distinguish Brahman which is the substantive. And from the fact that Brahman is the thing intended to be known, it follows that Brahman is the substantive. Since Brahman is sought to be presented as the chief object of knowledge—the knowable must be the substantive. And just because (Brahman and satya etc.) are related as the substantive and its attributives, the words beginning with satya have the same case-ending, and they stand in apposition. Brahman, being qualified by the three adjectives, satya etc., is marked out from other nouns. Thus, indeed, does a thing become known when it is differentiated from others; as for instance, in common parlance, a particular lotus is known when it is described as blue, big, and sweet-smelling.
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+In the words “the knower of Brahman reaches the Supreme” the śruti itself speaks of the purpose with a view to shew, at the very outset, the bearing and the purpose of the Brahmavidyā. The bearing and the purpose of Vidyā being known, one will try and listen to the teaching, grasp it, and hold it in the mind; for Vidyā is attainable only through these processes, such as śravaṇa (listening to the teaching), as elsewhere the śruti says:
+
+“Ātman should be heard, should be thought of” etc.[11]
+
+In speaking of the end as conceived by a person who owing to avidyā, longs for it (as though it were something external, as something he has yet to attain to), the śruti means to stimulate the effort whereby to attain the end which—being one with the true Self of the seeker—is really infinite. Since all the works which have been spoken of in the ritualistic section are intended to bring about some effects, i.e., to yield fruits external to the Self, the disciple will act in no other way. On learning that results of all actions are perishable, the man loses all longing for them; but, as avidyā, the root of kāma, is yet not destroyed, he still cherishes a desire to rise up from this lower region (of causes and effects) to the Supreme. Thus, in the words “the knower of Brahman reaches the Supreme,” the śruti speaks of an end and a means, only with a view to the attainment of what is quite the contrary, by way of leading the disciple to the Innermost One. Like a mother inducing her child to drink a medicinal mixture, by saying that thereby his hair will grow in profusion, the śruti induces one who is yet a child in knowledge to strive for that which cannot be attained except by knowledge. As to the notion that it detracts from the nature of mokṣa to thus think of it as an effect produced by a means, that notion is burnt away into nothing in the fire of the knowledge that Brahman is one. That inborn desire of every man which expresses itself in the form “May I not be put to the slightest misery, may I always be happy,” is possible only when the object of that desire—namely, mokṣa—exists. Though he has not realised the true nature of mokṣa, still man works for liberation all the same, his mind burning with the desire described above, and filled with the fear of saṃsāra. Since everywhere activity can be induced only by (stating) the end to be attained, the śruti starts with the words “the knower of Brahman reaches the Supreme,” with a view to allure man (to the proper course of action). Attracted by the fruits declared in the śruti, he betakes himself to śravaṇa and other processes of acquiring knowledge; for, these are the only processes by which knowledge can be acquired, as the śruti itself has declared. No activity, here, of whatever kind,—be it the one enjoined in the Vedas or that which is concerned with a worldly pursuit,—is without an end in view. It is therefore the end in view that can induce activity.—(Ś).
+
+Brahman will be defined in the sequel. Brahman is so called because He is the greatest. The knower of Brahman reaches the Supreme, the Unsurpassed. The Supreme here spoken of must be Brahman himself, inasmuch as by knowing one thing something else cannot be attained. Elsewhere the śruti clearly says that the knower of Brahman attains Brahman:
+
+“He who doth truly know that Brahman Supreme, he Brahman Himself becomes.”[12]
+
+Here the end is stated in the words “reaches the Supreme.” The attainer of the end is spoken of as “the knower of Brahman.” By this sentence the śruti necessarily implies that Brahmavidyā is the means of attaining the Supreme. Just as a sacrificer achieves svarga by means of Agnihotra, so the knower of Brahman can attain to the Supreme by means of Brahmavidyā.—(Ś).
+
+To speak of Brahman as one to be reached is only a figure of speech.
+(Objection):—The śruti declares in the sequel that Brahman is present in all and forms the Self of all; so that He is not one to be reached. We generally speak of one thing being reached by another, of one limited object by another limited object. Brahman being unlimited and the Self of all, it is not proper to speak of His attainment as though He were limited and distinct from one’s own Self.
+
+Attainment being always associated with duality, with the limitations of space, time &c., how can it be predicated of Brahman who is not limited by them.—(S).
+
+(Answer):—There is no incongruity here.—How?—Because of the attainment or non-attainment of Brahman being dependent on perception or non-perception. [To explain): The Jīva who, though in reality one with Brahman, yet identifies himself with the physical (annamaya) and other bodies which are limited and external to the Self and formed of material elements, and he becomes engrossed in them. Then, just as a man, whose mind is engrossed in the enumeration of those that are external to himself, is oblivious of his own existence, though in reality he is immediately present there to make up the required number,[13] so the jīva is quite oblivious of his being in reality one with Brahman; and regarding, in virtue of this avidyā (nescience), the physical and other external bodies,— the non-self— as his own Self, he thinks himself to be none other than the physical and other bodies, the non-self; so that by avidyā, Brahman, though one’s own Self, becomes unattained. Thus, we can quite understand how jīva, owing to avidyā, has not attained his true nature as Brahman, and how he attains it by vidyā, on seeing that Brahman, who is the Self of all, as taught in the śruti, is his own Self,—like a man who, owing to ignorance, misses himself making up the required number, and who, when reminded by some one else, finds himself again by knowledge.
+
+The non-attainment of the One Self, who is the All, is due to avidyā, like the missing of the tenth man, the avidyā consisting in regarding the five bodies severally annamaya etc,—as his own seifs. By the knowledge that “I am the tenth”, the tenth man is attained only through the destruction of ajñāna; and similarly Brahman is attained by the removal of ajñāna. So long as we admit that the knower, the knowable and the like are distinct from Brahman, we understand the word Brahman in its secondary sense. To understand the word in its primary sense, we should know that the knower, the objects of knowledge, etc., are all one with Brahman. There is then no occasion for an injunction^niyoga) of an act,[14] as there is during our recognition of duality, inasmuch as here the evil is removed by the mere destruction of ignorance, as a sick man becomes himself on the eradication of his malady. He who invests his Inner Self with agency and then wishes to attain that Self who is not an agent is like one who, suffering from an intense chill and seeking for fire, approaches a fire demon. Granted that, by a man still chersing the notion of agency, Brahman is attained; we ask, what is the cause of His non-attainment? There is indeed no cause other than non-perception. Wherefore, here, by way of removing the evil of avidyā and all its effects, the śruti teaches that the Inner Self, whose agency is due to avidyā, is really immutable. Displacing the consciousness of the universals and other external objects which pre-supposes the agency of the knower, by means of that (immutable) Consciousness of the Inner Self which is the essence of the other consciousness, one attains the Supreme.—(Ś).
+
+Having given in the First Lesson, the mantra to be recited for the removal of all possible obstacles, such as mutual enmity between the master and the pupil, the śruti states at the outset of the Second Lesson, concisely and in an aphoristic form, the essence of the whole Upaniṣad. The doctrine of Liberation by knowledge of Brahman is the essential teaching of the whole Upaniṣad.
+
+The primary meaning of ‘Brahman’.
+The word ‘Brahman’ derived from the root “bṛṃh” to grow, denotes ‘a great thing’. And unsurpassed or absolute greatness must be here intended, inasmuch as there is nothing in the context, nor any word or particle in the sentence, pointing to a limitation. If we have been speaking of a thing which is relatively great, or if there be a significant word or particle in the sentence (implying limitation), then limitation may be meant. In fact, neither of them is found here. Absolute greatness consists in being eternally pure and so on. This is evidently what His Holiness (Śrī Śaṅkarāchārya ) means when He writes in the commentary on the Śārīraka-Mīmāmsā (or the Vedānta-sūtras) as follows:—
+
+“There must exist Brahman, who, by nature, is eternally pure, conscious and free, omniscient and omnipotent. The etymology of the word ‘Brahman’ points indeed to what is eternally pure and so on, in accordance with the meaning of the root ‘bṛṃh’.”
+
+That this is the intended meaning of the word will be clear from the definition “Real, Consciousness, Infinite is Brahman.”
+
+Brahman is knowable.
+He who knows—i. e., realises intuitively by manas—-Brahman thus described is here spoken of as ‘Brahmavid’, the knower of Brahman. The Vājasaneyins read as follows:
+
+“By manas alone can He be realised; there is here no duality whatever.”[15]
+
+By means of manas operating through the eye and other senses, one perceives, not the pure Brahman, but the Brahman associated with name and form. Accordingly the śruti says that Brahman has to be seen ‘by manas alone’, by manas unassociated (with the external senses).
+
+(Objection):—Though independent of the eye and other senses, manas depends (for its knowledge of Brahman) on Vedic Revelation, Brahman being knowable only through Śāstra (Revelation).
+
+(Answer):— Yes; hence the word “realised.” That is, Brahman as taught in the Vedas can be brought home to one’s mind by means of manas acting independently of the senses. By the word ‘alone,’ all organs of external sensation, such as the eye, are excluded; and by the word ‘realised’—Sk. anu-draṣṭavya = can be seen after—Revelation is admitted.
+
+An immediate knowledge of Brahman possible.
+It should not, however, be supposed that, Brahman being revealed by the Vedas, an indirect (parokṣa) knowledge of Brahman is alone possible, as in the case of Dharma and Adharma. The analogy between the two is not so complete; for, Brahman is, by His very nature, the Immediate (aparokṣa),—as the śruti has declared, “That Brahman which is the very Immediate”[16]—whereas Dharma and Adharma are, in their nature, remote. We admit that though Brahman is in Himself the Immediate, there is the illusion that He is remote. Hence it is that in the subordinate propositions—such as “Real, Consciousness, Infinite is Brahman”—the śruti speaks of Brahman in His aspect as the Cause of the universe, and then, with a view to remove the false notion of remoteness, teaches in the main propositions that Brahman is one with the Pratyagātman, the Inner Self. Accordingly, the Vājasaneyins declare, “He that knows ‘I am Brahman’ becomes this all”[17] Here, too, in the Taittirīya Upaniṣad, Brahman’s identity with the Inner Self is taught in the words “Whoso knoweth the One hid in the cave,” etc. It is not possible even to imagine that anybody will ever fall into the error of supposing the Pratyagātman to be remote; for, by all men including children and cowherds, the Inner Self, the Pratyagātman, is regarded as immediately perceived in manas. If things like a pot,—which are apprehended by the Pratyagātman or Inner Self through sight and other senses, and which are even insentient in themselves,[18]—can be regarded as immediate because they are not apprehended through a medium—such as liṅga (a mark, forming the middle term of a syllogism),—how is it possible for one to suppose, even by a mistake, that the Pratyagātman is remote (parokṣa),—that Pratyagātman whose remoteness we cannot so much as imagine, the very Chit or Conscious Principle which is self-luminous and illumines all? That the Pratyagātman is self-luminous and illumines all is taught in the śruti in the following words:
+
+“After Him alone shining, all things shine; by His light does all this clearly shine.”[19]
+
+Such being the case, it is not possible to suppose that any one will, even by a mistake, regard as remote the Pratyagātman who is really the illuminator of all, the very Chit or Consciousness shining forth in the notion of ‘I’ even in our consciousness of practical life.
+
+(Objection):—The Witness fsākṣin), as distinguished from the physical body and other sheaths (kośas), five in all, is remote (parokṣa).
+
+(Answer):—No, because of His being absolutely immediate. Because He is regarded as immediate even when associated with the physical body and other sheaths which are insentient (jaḍa) and therefore capable of obscuring Him, much more therefore is He immediate when unassociated with them. Thus, because of His being one with the Inner Self who is immediate, Brahman, though knowable through Revelation, is apprehended in manas as the Immediate.
+
+Brahman realisable through manas.
+(Objection):—What is apprehended by manas can never be Brahman, as the Talavakāras say:
+
+“What by manas one thinks not, by what, they say, manas is thought, That alone, do thou know, is Brahman, not that which they worship thus.”[20]
+
+This passage may be explained as follows:—That Witness-Consciousness (Sākṣi-Chaitanya) which no born creature can apprehend by manas as an object of thought, and by which, as those who know the mysteries of the Vedas declare, that manas is illumined,—do thou, O disciple, understand that the Witness-Consciousness is Brahman. As to the Brahman whom the Upāsakas worship as the Cause of the Universe revealed in the scriptures, as something external to their own Self, like a pot presenting itself as an object of perception,—the Being thus worshipped cannot be the Brahman properly so called, because no being that is external to one’s own Self, that is an object of perception, that is conditioned by an upādhi, can be the Brahman proper. Because of such denial, what is perceived immediately by manas as an object of thought cannot be Brahman.
+
+(Answer):—No such objection can be raised here. We do not indeed admit that the śruti means that Brahman cannot be apprehended by manas. If, on the contrary, that be the meaning of the passage, how is it that the śruti teaches “That alone, do thou know, is Brahman”?
+
+(Objection):—As the Witness is self-luminous, it does not stand to reason to say that He is illumined, like a pot, by the consciousness proceeding from manas.
+
+(Answer): —Well, we explain thus. Certainly, Brahman is not illumined by the phala, by the resulting or generated consciousness of manas. He is, however, illumined by the vṛtti, by the mental modification, i.e., by the manas thrown into a particular mode. When Brahman is grasped by the mano-vṛtti, by manas in that particular state into which it is thrown by the teaching of the mahāvākya or main proposition which teaches that Brahman is identical with the Witness-Consciousness,—when manas is thrown into this state, i.e., when the right knowledge of the Reality has been attained avidyā which is the cause of all distinction between Brahman and the Inner Self vanishes altogether. It cannot be urged that this state of manas is only a remote knowledge; for, contaét with the object can alone bring about a change in the mode (vṛtti) of manas. When a change in the mode of manas is brought about through the eye, it then assumes the form of a pot in virtue of its contact with the pot, and people call it immediate perception. Why should we not in the same way regard as immediate perception that mode also of manas in which it assumes the form of the Witness-Consciousness by coming in contruft with it?
+
+How Revelation helps the realisation of Brahman.
+It should not be objected that, if only by contact with the object the manas can be made to assume the form of the Witness-Consciousness, Revelation (Vākya) has no purpose to serve. For, Revelation alone can remove the illusion that Brahman, defined as the Cause of the Universe, is distinét from the Pratyagātman, the Inner Self. Thus, that mode of manas which apprehends the unity of the Inner Self and Brahman is brought about only by contact with the viṣaya or object of knowledge in consequence of the śruti having denied all distinction; so that, this knowledge, though produced by Revelation, is immediate. But in the case of a person whose mind is turned outward and does not therefore come in contact with the Witness-Consciousness dwelling within, the knowledge he has of the unity of the Inner Self and Brahman has been brought about by Revelation alone. Such knowledge is mediate, remote (parokṣa), like the knowledge we have of Dharma, Adharma, Svarga, Naraka, and soon. And here the absence of sākṣātkāra or immediate perception is not due to any fault in Revelation. It is due to the fault of the person himself in that his mind is turned outward. We do not, for instance, think it a fault of the eye that a person who faces the east does not see the color and form of the things in the west. When the person whose mind has been turned outward resorts to Brahma-dhyāna—to nididhyāsana as it is called,—and thereby brings about that state of the mind (buddhi) wherein, being turned inward and becoming one-pointed, it is competent to investigate and apprehend the subtle, then, the mind (buddhi) comes in contact with the Inner Self, puts on His form, and, aided by Revelation, casts away the illusion of duality. And this state of buddhi is called Sākṣātkāra. In the case of a mukhyādhikārin or duly qualified disciple whose mind has been turned inward even prior to listening to the Revelation (of unity) by the contemplation of Saguṇa Brahman, or by nididhyāsana after listening to the teaching of the unity, and who, by a course of logical reasoning based upon agreement and difference, has been able to distinguish the Witness-Consciousness from the physical body, etc., and to realise It, and who has determined the nature of Brahman as taught in the subsidiary passages (avāntara-vākya),—the mahā-vākya gives rise to the very sākṣātkāra or direCt perception of the Self as one with Brahman, not a mere indirect knowledge. This very idea is explained in the Vākya-vṛtti as follows:
+
+“The Inner Consciousness that shines forth is the very non-dual Bliss,[21] and the non-dual Bliss is the very Inner Consciousness. When the knowledge of their mutual identity thus arises, then, indeed, the non-Brahmanness of the ‘Thou’ ceases, as also the remoteness of the ‘That.’ If so, what then? Listen: The Inner Consciousness is established as the very Perfect Bliss”[22]
+
+Absolute Identity of Brahman and the Self.
+(Objection):—Though mutual unity (anyonya-tādātmya) may be predicated of Brahman and the Self, yet they cannot be One Impartible Essence (akhaṇḍa-eka-rasa); for despite the unity of ‘blue’ and ‘lotus,’ they are yet distinct as attribute and substance. Accordingly, here, too, there may still remain the distinction as Brahman and the Self.
+
+(Answer); —No; there is a difference between the two cases, because of the failure of unity in the case of a substance and its attribute. The attribute of ‘blue’ is found in the clouds and the like, and thus its unity with the lotus fails. Even the substance, namely the lotus, fails to coexist with blue colour inasmuch as there are white and red lotuses. Being thus distinct from each other, an impartible unity (akhaṇḍa-artha) between a substance and its attribute is impossible; whereas the unity of Brahman and the Self never fails, and they are therefore one and the same thing, the One Impartible Essence. And this truth has been taught by Viśvarūpāchārya[23] in the following words:
+
+“No Self-ness (Ātma-tā) can be outside Brahman; nor Brahman-ness (Brahma-tā) outside the Self. Therefore the unity of these two is different from that of ‘blue’ and ‘lotus’.”
+
+(Objection):—If so, the words ‘Ātman’ and ‘Brahman’ being synonymous, there would be no use having two separate words.
+
+(Answer):—Not so. Despite the absence of all distinction in the thing denoted, a distinction yet exists in the ideas to be removed which are creatures of delusion, namely, the non-Brahman-ne 9 s (of the Self) and the remoteness (of Brahman). This, too, has been taught by the Āchārya as follows:
+
+“Though the very Self, Brahman is, owing to delusion, tainted with remoteness. So also, though the very Brahman, the Self thinks as if there is some other being.”[24]
+
+The Thing is one alone. In Its aspect as revealed only in the śruti, It is called Brahman. In Its aspect as the one immediately perceived in manas, It is called Ātman, the Self. Its nature, as the Cause of the universe, as the Omniscient Being, and so on, is revealed only by the śruti; and the mediateness of our knowledge thereof leads to the illusory idea that Brahman Himself is remote. And since the physical body and the like called up in the immediate manasic perception of ‘I’ are non-Brahman, we fall into the error of thinking that even the Witness, the Conscious Self, is non-Brahman. Because the distinction between Brahman and Ātman thus conceived accounts for the two separate words in use while the real thing spoken of is the One Impartible Essence, an immediate knowledge of Brahman as identical with the immediate Self within, arises from the mahāvākya. A person who is endued with this kind of knowledge is here spoken of as Brahmavid, the knower of Brahman.
+
+He who knows Brahman becomes Brahman.
+Such a one is fit to attain the Supreme; and so indeed the śruti says: ‘He reaches the Supreme’. The (Sanskrit) word ‘para’(here translated as ‘Supreme’) means also ‘other’. But the word cannot mean ‘other’ here, inasmuch as the Thing is non-dual, the śruti having denied all duality in the words “Here is no duality whatever.”[25] If the word signifies ‘highest’, Brahman must be the thing denoted by the word ‘para’, all the rest being low as made up of māyā. Thus it is tantamount to saying that he who knows Brahman reaches Brahman Himself. The Ātharvaṇikas expressly say: “he who verily knows that Supreme Brahman becomes Brahman Himself.”[26]
+
+(Objection.);—The act of reaching spoken of in such sentences as “he reaches the village” consists in a contact with the village preceded by a passage. Therefore, just as an upāsaka of the Saguṇa Brahman rises up through the nādī of the head, and after passing on the Path of Light, reaches the Brahma-loka, by a similar process,—we should explain,—the knower of Brahman reaches Brahman.
+
+(Answer): —No, because of the denial of ascent and passage. Ascent is denied by the śruti in the words “His prāṇas (the vital air and the senses) do not ascend.” The denial of passage is conveyed by the sṛuti in the following words:
+
+“As to the path of the person who has become the Self of all beings and who rightly sees all beings, Devas are confounded, looking out (as they do) for the path of the pathless.”
+
+To explain: The Brahmavid, who is the Self of all beings of life, sees all those beings rightly as one with himself. What his path is, even Devas are at a loss to know. These Devas are the Guiding Intelligences (the Ātivāhikas, Transporters) on the ‘northern,’ ‘southern’ and downward paths; and they get confounded when looking out for the path of the pathless, of the Brahmavid who has no path; they are at a loss to find his path, whereas they can trace the course of those who have to pass through the three paths, namely, the upāsakas (those who have practised contemplation), the performers of sacrificial rites and acts of charity and non-performers of these acts. Wherefore, it is only a figure of speech to say that Brahman is reached. And the dissolution (of the Brahmavid’s life-principles in the universal life) is spoken of by the śruti in the following words:
+
+“His prāṇas ascend not;” “here alone they are dissolved.” “Being Brahman himself, he is merged in Brahman.”[27]
+
+Though he is the very Brahman even prior to knowledge, by ajñāna he imagines himself, to be a jīva, and on the attainment of knowledge he himself, i.e., the upādhi in whose association he has become a jīva, disappears altogether so that he becomes Brahman even in consciousness. A man, not being aware of the jewel on the neck, searches for it elsewhere; and when reminded by some one, he feels the jewel and then says, as if by a figure, that it has been attained. Similarly, to say that Brahman is attained is only a figure of speech.
+
+[1]:
+
+For, these Upāsanas have their origin in kāma and karma, in desire and works.—(S)
+
+[2]:
+
+i. e., to impart a knowledge of the Thing in itself, of the Self as He is.—(S).
+
+[3]:
+
+Mahānārāyaṇa-Up, 21-2.
+
+[4]:
+
+And it cannot be that the śruti which has man’s happiness in view teaches what primarily is painful to him.
+
+[5]:
+
+The source of all stimulus to action lies in our own rāga or passion.
+
+[6]:
+
+Tait. Up. 3–2; i.e., if you want to know Brahman, you should resort to tapas,
+
+[7]:
+
+Ibid 3–1.
+
+[8]:
+
+Tait. Up. 2-9.
+
+[9]:
+
+Ibid. 2-7.
+
+[10]:
+
+Ibid. 2-9.
+
+[11]:
+
+Bṛ. Up. 2-4-5.
+
+[12]:
+
+Muṇḍ. Up. 3-2-9.
+
+[13]:
+
+A story is told of ten way-farers who, after crossing a stream, wanted to see whether all the passengers were alive. But each of them, counting all the nine.’others except himself, found that one was missing and all began to weep bitterly for the loss of one of them, till at last they were disillusioned by some one telling each of them that the reckoner himself was the tenth.
+
+[14]:
+
+Such as the act of meditation by which Brahman may actually be reached.—(A),
+
+[15]:
+
+Bṛ. Up, 4-4-49,
+
+[16]:
+
+Bṛ. Up. 3-4-1.
+
+[17]:
+
+Ibid. 1–4–10.
+
+[18]:
+
+and which may therefore be regarded as remote from the Self.
+
+[19]:
+
+Kaṭha. Up. 5–15,
+
+[20]:
+
+Kena. Up. 1–6,
+
+[21]:
+
+i. e., Brahman.–(Tr.)
+
+[22]:
+
+Op. cit. 39–41.
+
+[23]:
+
+alias Sureśvarāchārya.
+
+[24]:
+
+Bṛ. Up. Saṃbandha-Vārtika 909.
+
+[25]:
+
+Bṛ. Up. 4-4-19.
+
+[26]:
+
+Muṇḍ. Up. 3-2-9.
+
+[27]:
+
+Bṛ. Up. 4-4-7; 3-2-11.
+
+The question as to the essential nature of Brahman will be discussed later on (in Chap IV.) We shall now proceed to discuss some points in connection with the knowledge of Brahman and the attainment of the Supreme.
+
+Knowledge is an independent means to the end of man.
+That the knowledge of Brahman referred to in the expression “the knower of Brahman” is an independent means to the summum bonum has been determined in the Vedānta-sūtras III. iv. i. as follows:
+
+(Question):—Is the Self-knowledge an independent means to the end of man, or is it a mere accessory to sacrificial rites?
+
+(Prima facie view):—In the absence of the knowledge that the Self (Ātman) is distinct from the body, a person is not sure that there is a soul going to the other world, and he will not therefore engage in the Jyotiṣṭoma and other sacrificial rites. Thus, as impelling one to sacrificial rites, the Self-knowledge imparted by the Upaniṣads is an accessory factor (anga) of sacrificial rites.
+
+(Conclusion):—As against the foregoing we hold as follows: Knowledge of the Self (Ātman) as distinct from the body is of two kinds: one is the knowledge that the Self (Ātman ) is an agent and passes from this to the other world, while the other is the right knowledge that the Self is one with Brahman. Of the two, the knowledge of the Self as the agent rouses activity; but the knowledge of the truth that the Self is the non-dual Brahman does not induce action; nay, it even brings about cessation of activity by its denial of the reality of action and its various operative factors as well as of its fruits.
+
+(Objection):—We are told that even men of right knowledge such as Janaka were engaged in action.
+
+(Answer): —Yes; they took to that course of life for loka-sangraha, i. e., with a view to set an example to the world. If performance of works be necessary even for men of right knowledge to secure liberation, then how to explain the śruti which speaks (in their case) of the worthlessness of offspring etc., in the words “what have we with offspring to do, we to whom this here, this Self, is the world.”[1] Thus the śruti says that when the world of the True Self has been immediately realised, the offspring etc., which are the means of securing happiness in the world of nonself, turn out to be of no use. Of the same tenor are the statements “For what end are we to study Vedas?” “For what end are we to worship?” and so on. Wherefore, knowledge of the True Self is an independent means to the snmtnum bonnm, not a mere accessory factor of sacrificial rites.
+
+The student attains knowledge in this or in a future birth.
+As to when that knowledge arises, the Vedānta-sūtra (III. iv. 5.) discusses as follows:
+
+(Question):—Does the student of Brahmavidyā attain the knowledge invariably in this birth, or does he attain it either in this birth or in a future birth?
+
+(Prima facie view):—When the processes of śravaṇa (study), manana (reflection) and nididhyāsana (meditation) have been gone through, the knowledge does, of necessity, arise in this very birth. There is certainly no necessity for the alternative in point of time that it is attained either in this very birth or in a future birth; for, the man who engages in śravaṇa and other processes desires to attain knowledge in this very birth. A person engages in the study with the desire “may I come by wisdom in this very birth.” It should not be supposed that since sacrificial rites, etc., produce their effects in the unseen (i.e. in future births), and since the sacrificial rites, etc., are said to be the means of attaining the knowledge of Brahman, this knowledge of Brahman can, like svarga and other fruits of sacrificial rites, etc., be reaped only in a future birth. For, the sacrificial rites, etc., have served their purpose—by way of creating a desire for knowledge,—even before the student engages in śravaṇa and other processes. Wherefore, the knowledge does, of necessity, arise in. this very birth.
+
+(Conclusion)-.—We maintain that, in the absence of obstacles, the knowledge arises in this very birth. But when there is an obstacle in the way, it arises in a future birth, in virtue of the śravaṇa and other processes gone through in this brith. That many an obstacle may exist is declared as follows:
+
+“Of whom the many have no chance even to hear, whom many cannot know though they have heard.”[2]
+
+Against this it should not be argued that there exists no evidence for the assertion that the knowledge arises in a future birth as a result of the śravaṇa and other processes of study gone through in former births; for, the śruti speaks of Vāmadeva having attained knowledge while yet in the womb:
+
+“Lying still in the womb, Vāmadeva thus uttered it.”[3]
+
+Therefore knowledge arises in this very birth or in a future birth.
+
+Nothing is real except Brahman.
+It has been said above[3] that because there exists nothing real except Brahman, the word ‘para’ here in the Upaniṣad cannot mean ‘other’. The unreality of all else has been determined as follows in the Vedānta-sūtras III. ii. 31—37:
+
+(Question):—Does anything exist or not beyond Brahman?
+
+(Prima facie view):—It must be admitted that, beyond Brahman who is said, in the words “not thus, not thus,”[4] to be devoid of all perceptible attributes, there exists something. The reasons are:
+
+(1) Brahman is spoken of as a bridge in the following passage: “Then, as to the Ātman, He is the bridge, the support.”[5] Now, in common parlance, a bridge is bounded by the shore on either side and keeps the water in its place; and crossing over the bridge one reaches the dry land. Similarly, Brahman is a bridge maintaining the universe in its place; and there must be something else beyond, which one reaches after crossing over Brahman.
+
+(2) The śruti applies a measure to Brahman in the words “Four-footed is Brahman,”[6] “The Puruṣa has sixteen phases.”[7] We find such measures applied in common parlance to a quadruped or the like beyond which there is something else, but never to a thing beyond which there is none else.
+
+(3) The śruti speaks of Brahman’s contact with another in the words “With the Existence, my dear, he then becomes united.”[8] And that contact is possible only when something
+
+exists beyond Brahman, the Existence.
+
+(4) In the words “Ātman, verily, my dear, should be seen,” the śruti refers to a distinction as the seer and the seen.
+
+For these reasons, it cannot be held that there is nothing beyond Brahman.
+
+(Conclusion):—In the first place Brahman cannot be a bridge in the primary sense of the word; for, otherwise, it would even follow that Brahman is formed of earth and wood. If, on the other hand, Brahman is spoken of as a bridge on account of some point of agreement with it, then let the point of agreement consist merely in holding something in its place, not in regard to something else existing beyond; and the śruti, too, reads “the bridge, the support.” As to the śruti applying a measure, it is only for the purposes of contemplation; for such measures are applied in the śruti when treating of a contemplation, not when teaching as to what the Reality is. Such distinctions as the śruti refers to are due to the upādhis, like the distinction between the infinite ākāśa and the ākāśa limited by a pot. Thus, because the passages which seem to imply that there is something else beyond Brahman admits of a different explanation, and because the śruti denies all else in the words “One alone without a second,” there exists nothing beyond Brahman.
+
+A peculiar feature of the death of the Brahmavid.
+It has been said that the attainment of Brahman here spoken of is unlike that of the Brahma-loka, in that the life-principles of a Brahmavid does not, at death, depart from his body. This point has been established in the Vedānta-sūtras (IV. ii. 12-14) as follows:
+
+(Question):—“His prāṇas do not depart;”[9] in these words the śruti denies the departure of prāṇas (i. e., the life-principles which make up the Liṅga-śarīra, comprising the prāṇamaya, manomaya, and vijñānamaya kośas) in the case of the person who has known the Reality. Is it the departure from the physical body or the departure from the jīva that is denied here?
+
+(Prima facie view):—It is the departure from the jīva that is denied here; for otherwise, if life does not depart from the body, then there would be no death of the body.
+
+(Conclusion):—Water sprinkled on a heated stone goes nowhere else, nor even is it seen there; on the other hand, it disappears altogether. Similarly, the life-principles of the person who has known the Reality, though not departing from the body, do not yet remain in the body; on the other hand, they become altogether dissolved. Thus, owing to absence of vitality, the body is said to be dead. It need not be urged here that, in the absence of life’s departure, the body cannot be said to die. For, from the distension (and inertness) of the body we have to infer that the life-principles which are said to have not departed from the body do not remain in the body either.
+
+(Objection):—In preference to all this trouble, let us admit life’s departure from the body and deny its departure from the jīva.
+
+(Answer):—We cannot say so; for, the wearing of another body being inevitable so long as the prāṇas or life-principles departing from the body cling to the jīva, there can be no mokṣa at all. Therefore it is life’s departure from the body, not from jīva, that is denied here.
+
+To reach Brahman is to be rid of separateness.
+It has been said above[10] that the reaching of the Supreme consists in the extinction of the upādhi or limitation which makes Ātman a jīva. This extinction of the upādhi has been discussed in the Vedānta-sūtras IV. ii. 15. as follows:
+
+(Question)Do the wise man’s prāṇas or vital powers, i. e., speech and other senses, become dissolved in the Supreme Brahman or in their respective causes?
+
+(Prima facie view):—When speech and other prāṇas (life-principles) of the wise man undergo dissolution at death they are dissolved in their respective causes, but not in the Paramātman, the Supreme Self; for, in the words “When, this person dying, speech goes to the Fire, life-breath to the Air, sight to the Sun”[11] etc., the śruti teaches that life-breath etc.,—designated as kalās (constituents of the organism) in the passage “To their bases go the fifteen kalās,”[12]—are absorbed in their respective causes referred to (in this latter passage) as the basic 'principles (pratiṣṭhās).
+
+(Conclusion):—From the stand-point of the person who has realised Truth, they are absorbed in the Paramātman Himself, as ascertained from the śruti which elsewhere says:
+
+“Just as the rivers onward rolling unto their setting in the ocean go, quitting both name and form; just so the sage, from name and form set free, goes to the shining Man beyond Beyond.”[13]
+
+This passage speaks, in the illustration, of the absorption of rivers into the ocean. It may be urged that the absorption (of prāṇas) in the Paramātman,—which is the point to be established,—is not quite so explicit here. If so, there is the following passage which makes it quite clear:
+
+“Just as these rivers rolling onward, towards ocean tending, on reaching ocean sink, their name and form (distinctive) peṛṣ—‘ocean’ they’re simply called; in just the self-same way, of that all-watchful one, these sixteen phases, Man-wards tending, on reaching Him sink in the Man, their name and form do peṛṣ—the Man they’re simply called.”[14]
+
+This last passage represents the stand-point of the Tattva-vid himself, i.e., of the person who has realised Truth. That passage of the śruti, on the other hand, which has been quoted in support of the prima facie view represents the stand-point of the by-standers. On the death of the Tattva-vid, the persons standing near think, from their own stand-point, that even his speech and other prāṇas are absorbed in the Fire, etc. Hence no discordance between the two passages. Therefore the prāṇas of the Tattva-vid are dissolved in the Paramātman, the Supreme Self.
+
+Jīva is ever liberated.
+The nature of liberation which is attained on the extinction of the upādhi has been determined in the Vedānta-sūtras IV. iv. 1 - 3. as follows:
+
+(Question):—The śruti says: “Serene, rising out from this body and becoming that Supreme Light, he attains to his true Self.”[15] This passage may be explained thus: On the extinction of the upādhi, jīva attains perfect serenity. Thus serene, jīva gives up all attachment for the three bodies, reaches the Supreme Brahman and dwells in the state of liberation. Now the question is: Is this state of liberation a new acquisition? or has it been inherent in jīva all along?
+
+(Prima facie view):—The state of liberation here referred to has not already existed in jīva; it is, on the other hand, an acquired state, since the śruti declares in the words “he attains to his true Self” that the state has been newly brought into existence. If it existed before, it must have existed even in the state of samsāra and cannot therefore be a result achieved. Therefore the state of liberation is like svarga a newly acquired condition.
+
+(Conclusion):—The state of liberation has already existed in jīva since it is spoken of as ‘the true Self’ in the passage “he attains to his true Self.” The śruti “svena rūpeṇa abhiniṣpadyate” cannot simply mean that he attains to a state or form belonging to him, (the word ‘sva’ being interpreted to mean ‘his own’); for, then, the statement would be of no purpose. The state of liberation, whatever that might be, belongs to jīva as a matter of course; and the statement, therefore, would convey no specific meaning. If, on the other hand, the expression “svena rūpeṇa abhiniṣpadyate” is interpreted to mean ‘he attains to his true Self,’ then the statement will serve to show that it is not a mere possession or belonging (i. e., something external which has been newly acquired). Nor does the word “attain” imply that the state of liberation has been produced, inasmuch as what has already existed does not admit of production. On the other hand, the attainment here consists in the manifestation of the Brahman-ṇīśś in virtue of the knowledge of Truth. It may perhaps be urged here that in that case the expressions “becoming the Supreme Light,” and “attains to his true Self” are tautological. We answer: the expression “becoming the Supreme Light” merely points to the fact of having eliminated from ‘That’ (i.e., from Brahman, the Cause) all that is foreign to His essential nature, while the expression “attains to his true Self” points to the fact of having realised the import of the whole proposition (“That Thou art”). And the fact that liberation has existed does not detract from its being an end to be aimed at; for, the liberation that has hitherto existed has not been free from ajñāna. Therefore the state of liberation is none other than the Ancient Thing Itself, (the One Reality that has always been in existence).
+
+The Liberated Soul is identical with Brahman.
+Yet another feature of the state of liberation has been discussed in the Vedānta-sūtras IV. iv. 4. is as follows:
+
+(Question):—Is the liberated soul distinct or not distinct from the Supreme Brahman?
+
+(Prima facie view):—The liberated soul must be distincīt from the Supreme Brahman, inasmuch as they are respectively spoken of as the agent and the object of an action. In the words “The serene one approaches (or becomes) the Supreme Light”[16] the ‘serene one,’ i. e., jīva, is spoken of as the agent of the act of approaching, and Brahman, ‘the Supreme Light,’ is spoken of as the object. Wherefore, the liberated jīva is distindt from Brahman.
+
+(Conclusion):—It has been said that to approach or become the Supreme Light is merely to know the essential nature of ‘That’ (i. e., Brahman the Cause) eliminating therefrom all that is foreign to it.[17] So, at that stage there may yet be a sense of duality. Subsequently in the words “he attains to his true Self,” the śruti refers to that state of the liberated soul which corresponds to the import[18] of the proposition “That Thou art” taken as a whole. At this stage there can be no distinction between jīva and Brahman, since later on in the words “He is the Highest Puruṣa (spirit)”[19] the śruti refers to the liberated Soul and declares that ‘He’— i.e., the jīva who has attained to his true Self— is the same as the Highest Spirit, i.e., Brahman. Therefore, the liberated Soul is not distinct from Brahman.
+
+How Brahman is both conditioned and unconditioned.
+Yet another point in this connection is discussed in the Vedānta-sūtras IV. iv. 5 — 7.
+
+(Question):—Brahman who is identical with the liberated Soul is spoken of in the śruti in two ways, as conditioned (sa-viśeṣa) in some places and as unconditioned (nir-viśeṣa) in some other places, as witness the following passages:
+
+“It is the Self, free from sin, free from old age, from death and grief, from hunger and thirst, whose desires are unfailing, whose purposes are unfailing.”[20]
+
+“As a mas 3 of salt has neither inside nor outside, but is altogether a mass of taste, thus indeed has the Self neither inside nor outside, but is altogether a mass of knowledge.”[21]
+
+The question is, is Brahman both conditioned and unconditioned at the same moment? or, is Brahman conditioned at one time and unconditioned at another?
+
+(Prima facie view): —Brahman, when in the state of liberation, cannot be both conditioned and unconditioned at the same moment, the two states being quite opposed to each other. It must, therefore, be that He is in the two states alternately at different moments.
+
+(Conclusion):—As against the foregoing, we hold as follows: From two different stand-points of view, Brahman may be conditioned and unconditioned at the same time. He is unconditioned from the stand-point of the liberated one, whereas from the stand-point of one who is still held in bondage, Brahman, who is one with the liberated, appears to be the Cause of the universe endued with omniscience and other attributes. Certainly,the liberated ones are never conscious that they are possessed of omniscience, unfailing will and other such attributes, inasmuch as the avidyā which lies at the root of the idea has been destroyed. But those who are held in bondage are under the sway of avidyā and therefore imagine that Brahman who is ever unconditioned is endued with omniscience and other such attributes. It being thus possible to explain that Brahman is at the same moment conditioned or unconditioned according as the stand-point is the one or the other, it is idle to suggest that Brahman exists in these two different states alternately at different periods of time. Wherefore Brahman is both conditioned and unconditioned at the same time.
+
+Liberation is the highest state.
+One more point has been discussed in the Vedānta-sūtras III. iv. 52 as follows:
+
+(Question):—Is there any state higher than the state of liberation here referred to?
+
+(Prima facie view):—The Brahma-loka, the region of Brahman to which the upāsakas of Saguṇa Brahman attain as the fruit of their contemplation, is of four states: Sālokya (being in the same world as Brahman, the Four-faced), Sārūpya (being of the same form as Brahman), Sāmīpya (being very close to Brahman), and Sārṣṭi (being equal in rank to Brahman). Or thus: By the rule “more work, better results” svarga is of various sorts. Similarly, liberation here referred to, which is alike the fruit of an act may be surpassed by some other state.
+
+(Conclusion):—What we call liberation is none other than one’s own inherent nature as Brahman, but not an acquired state like svarga. It has been taught in the śruti and even stands to reason that Brahman is of one nature. Therefore, liberation is of one sort, whether attained by Brahman, the Four-faced, or by man. The Sālokya and other specific kinds of liberation mentioned above are acquired results and therefore admit of degrees of excellence according to the quality of the upāsana; but the mukti or liberation (spoken of here), we may conclude, is not of that nature.
+
+[1]:
+
+Bṛ. Up. 4-4-22.
+
+[2]:
+
+Aitareya. Up. 2-4-1.
+
+[3]:
+
+Vide. ante p. 217.
+
+[4]:
+
+Bṛ. Up. 2-3-6.
+
+[5]:
+
+Chhā. 8-4-1.
+
+[6]:
+
+Ibid. 3-18-2.
+
+[7]:
+
+Ibid. 6-7-1.
+
+[8]:
+
+Ibid. 6-8-1.
+
+[9]:
+
+Bṛ. Up. 4-4-6.
+
+[10]:
+
+Vide ante p. 219.
+
+[11]:
+
+Bṛ. Up. 3-2-13
+
+[12]:
+
+Muṇḍ. Up. 3-2-7.
+
+[13]:
+
+Ibid. 3-2-8.
+
+[14]:
+
+Prasna. Up. 6-5.
+
+[15]:
+
+Chhā. Up. 8-12-2.
+
+[16]:
+
+Ibid.
+
+[17]:
+
+Brahman being still regarded as separate from jīva.—(Tr.)
+
+[18]:
+
+Viz., the absolute identity of Brahman and jīva.—(Tr.)
+
+[19]:
+
+Ibid 8-12-3.
+
+[20]:
+
+Ibid 8-1-5.
+
+[21]:
+
+Bri, Up. 4-5-13,
+
+An Explanatory Verse.
+In the words “the knower of Brahman reaches the Supreme” the śruti has aphoristically set forth knowledge and mokṣa, the means and the end; and their nature has been determined in the Vedānta-Sūtras as shewn in the foregoing chapter. Now the śruti cites a certain verse which forms a short commentary on the aphorism.
+
+“The knower of Brahman reaches the Supreme:” this is to express in an aphoristic form the whole teaching of the Second Book (Ānanda-Vallī). Now the following verse (ṛch) is quoted (i) with a view to determine the nature of Brahman—who, as has been indicated in the words “the knower of Brahman reaches the Supreme,” is the Thing to be known, but whose characteristic nature has not been stated definitely—by way of giving a definition which will set forth His characteristic nature as distinguished from all else; (2) with a view that Brahman, of whom it has been but vaguely said that He should be known, may be more definitely known, ī. c., in order that we may know that Brahman, as defined below, is the same as our own Inner Self (Pratyagātman) and no other; and (3) with a view to shew that the fruit of Brahmavidyā declared above in the words “the knower of Brahman reaches the Supreme” consists in attaining to the state of the Universal Being (Sarvātma-bhāva, lit., all-Self-ness), in being Brahman Himself who is beyond all attributes of samsāra.
+
+2. On that, this has been chanted: “Real, Consciousness, Infinite is Brahman;....”
+</details>
+
 <details><summary>मूलम्</summary>
 
 संहितादिविषयाणि कर्मभिरविरुद्धान्युपासनान्युक्तानि । अनन्तरं च अन्तःसोपाधिकमात्मदर्शनमुक्तं व्याहृतिद्वारेण स्वाराज्यफलम् । न चैतावता अशेषतः संसारबीजस्य उपमर्दनमस्ति । अतः अशेषोपद्रवबीजस्य अज्ञानस्य निवृत्त्यर्थं विधूतसर्वोपाधिविशेषात्मदर्शनार्थमिदमारभ्यते -
@@ -215,6 +745,17 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: A noun can be distinguished only when there is the possibility of its ruling out some other adjective (that does not belong to it), as for instance a (white) lotus can be distinguished by ruling out either red or blue. An adjective is meaningful when there are many nouns which belong to the same class and which are capable of having many adjectives; but it can have no meaning with regard to a single noun, where there is no possibility of any alternative adjective. There is a single Brahman, just as there is a single sun; there do not exist other Brahmans from which It can be distinguished, unlike a blue lotus that can be (marked out from a red one).
+
+Answer: No, there is nothing wrong, since the adjectives are used by way of definition (also).
+
+Objection: How?
+
+Answer: Since the adjectives (here) bear a pre-dominatingly defining sense and not a qualifying sense.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -365,6 +906,83 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: What again is the difference between the two relations—(1) that existing between the definition and the thing defined; and (2) that between the quality and the thing qualified?
+
+The answer is: An adjective distinguishes a noun from things of its own class, whereas a definition marks it out from everything else, as for instance, (the definition of) ākāśa is that which provides space. And we said that the sentence (under discussion) stands for a definition.
+
+The words, satya etc., are unrelated among themselves, since they subserve something else; they are meant to be applied to the substantive. Accordingly, each of the attributive words is thus related with the word Brahman, independently of the others: satyaṁ brahma, jñānaṁ brahma, anantaṁ brahma. As for satya, a thing is said to be satya, true, when it does not change the nature that is ascertained to be its own; and a thing is said to be unreal when it changes the nature that is ascertained to be its own. Hence a mutable thing is unreal, for in the text, "A mutable thing (like a vessel of earth) exists only in name depending on speech; the earth alone is true" (Ch. VI. i. 4), it has been emphasised that, that alone is true that exists (Ch. VI. ii. 1). So the phrase satyaṁ brahma (Brahman is truth) distinguishes Brahman from unreal things.
+
+From this it may follow that (the unchanging) Brahman is the (material) cause (of all subsequent changes); and since a material cause is a substance, it can be an accessory as well, thereby becoming insentient like earth. Hence it is said that Brahman is jñānam. Jñāna means knowledge, consciousness. The word jñāna conveys the abstract notion of the verb (jñā, to know); and being an attribute of Brahman along with truth and infinitude, it does not indicate the agent of knowing. If Brahman be the agent of knowing, truth and infinitude cannot justly be attributed to It. For as the agent of knowing, It becomes changeful; and, as such, how can It be true and infinite? That, indeed, is infinite which is not separated from anything. If it be the agent of knowing, It becomes delimited by the knowable and the knowledge, and hence there cannot be infinitude, in accordance with another Vedic text: "That is the Infinite in which one does not know anything else. And that in which one knows anything else is limited" (Ch. VII. xxiv.1).
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+As referring to what is taught in the foregoing Brāhmaṇa text, the following verse (ṛch) is chanted: “Real, Consciousness, Infinite is Brahman;...”
+
+For a clear understanding of what has been taught in the foregoing aphoristic statement, this sacred verse is cited. That is to say, the whole meaning of the aphorism is clearly explained in the verse. In the foregoing aphoristic expression, the śruti speaks of the “knower of Brahman.” Now, one will be inclined to ask what Brahman is. Accordingly, the śruti describes the nature of Brahman in the four words “Real, Consciousness, Infinite (is) Brahman.”
+
+Definition of Brahman.
+The sentence “Real, Consciousness, Infinite is Brahman” forms a definition of Brahman. The three words, “Real,” “Consciousness,” and “Infinite” are the attributive adjuncts[1] (viśeṣaṇārtha) of Brahman, the substantive (viśeṣya). Brahman is the substantive, because, as the Thing to be known, Brahman forms the subject of discourse. Because of their relation as substantive and attributive, the words—“Real” and so on—are in the same case, all of them referring to one and the same thing—(samāna-dhikaraṇab When qualified by the three epithets, “Real,” etc., Brahman is distinguished from all other substances. Indeed, a thing is known only when it is distinguished from all else, as, for instance, when we speak of “a blue big sweet-smelling lily.”
+
+That is to say,—just as the epithets ‘blue,’ ‘big,’ and ‘sweet-smelling’ serve to define a lily, so the epithets ‘Real’ etc., serve to define Brahman, the Supreme Being. When so defined by the epithets “Real” and so on, Brahman is distinguished from all other subtances, none of which possess the said attributes of Brahman, (i.e., which are all unreal, insentient and finite). A thing is said to be known when known as distinguished from all else. A blue lily, for instance, is said to be known only when known as distinguished from the red lily and the lilies of other colours. Similarly, Brahman can be said to be known only when known as distinguished from all else, (from the unreal etc.), since, otherwise, there can be no definite conception of Brahman.—(Ś).
+
+Since the words ‘Real,’ etc., are of the same case, all referring to one and the same thing, they must be related as attributive and substantive (viśeṣaṇa-viśeṣya), just as in the phrase “a blue big sweet-smelling lily” the words are related as attributive and substantive. In the passage of the śruti under consideration, Brahman must be regarded as the substantive, because, as having been declared to be the knowable, Brahman forms the main subject of discourse; and the words ‘Real’ etc., mark off Brahman from all that are unreal etc.
+
+What is a definition?
+(Objection):—A substantive is specified by an attributive, only when it also admits of qualification by quite a different attributive, like, for instance, the lily, which is either red or blue or of some other colour. When there are many substances coming under one genus, each being distinguished by a distinctive attribute, then only do the attributes have a meaning, but not when there is one thing alone of the kind; for then it admits of no qualification by any other attributive. Just as there is only one sun which we see, so there is only one Brahman; there are no other Brahmans from whom He may be distinguished, unlike the blue lily (which can be distinguished from the red lily and other varieties.)
+
+A substantive is a thing which admits of being qualified by various attributives in turn. As there is no Brahman of another kind, how can Brahman be a substantive?—(S). That is to say:—When a substantive denotes a thing which exists in various forms of manifestation, each form being distinct from others, then that substantive needs qualification by an attributive if any particular form of the thing should be denoted. The lily, for instance, being of various kinds, each distinct from others, it has to be qualified by ‘red’ or ‘blue’ or the like, in order that a particular variety may be denoted. Brahman being secondless, there are not many Brahmans, and therefore Brahman cannot be qualified by an attributive.— (A).
+
+Besides the blue big sweet-smelling lily spoken of at present, there are other kinds of lily, namely, a red lily, a small lily, a slightly fragrant lily, which are all met with in common experience. Therefore, in this case, the words ‘blue,’ etc., serve to distinguish the lily meant here from other lilies. But there are no other kinds of Brahman; there is no Brahman who is not real, there is no Brahman who is insentient, there is no Brahman who is finite. Just as the sun we see is only one, so Brahman also is one alone. Since there are no other Brahmans from whom the one meant here has to be distinguished, the adjuncts ‘Real,’ etc., are of no use.
+
+(Answer): —No, because of the adjuncts being intended as a definition.—To explain: The objection does not apply here.—Why?—For, the main purpose of the attributives here is to define Brahman, not merely to state His specific attributes.—What is the difference between a definition and the defined on the one hand, and the attributive and the substantive on the other?—We shall tell you. The attributives serve to distinguish the substantive from others of the same genus only, while a definition aims to distinguish the thing defined from all else, as when we say “ākāśa is the space-giving substance.” And we have said that the sentence ‘ Real... is intended as a definition.
+
+If ‘Brahman’ and ‘real’ etc., be respectively regarded as the substantive (viśeṣya) and the attributive (viśeṣaṇa), then the objection may apply. But, since we regard them as the defined (lakṣya) and definition (lakṣaṇa) respectively, the foregoing objection cannot in the least apply to our interpretation. Now, that is termed attributive (viśeṣaṇa) which abides in a heterogeneous thing it qualifies, and which is a coinhering attribute distinguishing it from others of the same class.—(Ś). That is to say, an attributive is that which always coexists with the substantive in consciousness, distinguishing it from others (of the same genus)— (A). The substantive (viśeṣya) is that which exists both as a genus and as particulars,and which is possessed of various attributes, each of these attributes being sometimes found and sometimes not found in association with it—(Ś). That is to say, the substantive (viśeṣya) is that which denotes a thing as distinguished only from others of the same genus— (Ā). A definition or characteristic mark (lakṣaṇa) is that attribute which isolates all things from the thing defined, i.e., which enables one to distinguish in consciousness the thing defined from all others, and which always inheres in the thing defined—(Ś). That is to say, a definition distinguishes the thing defined from all else, of the same and other genera.—(Ā). A thing is said to be defined by a definition, when the definition marks it off from others of the same genus as also of other and therefore opposed genera.—(Ś). That is to say, a thing is defined when it is marked off from all else.—(Ā).
+
+The words “real,” etc., form defining adjuncts of Brahman, and there do exist things which have to be excluded from the conception of Brahman. A simple attributive serves merely to distinguish the thing described from others of the same class; whereas the defining adjunct serves to distinguish the thing defined from all else. Accordingly the words ‘real,’ etc., serve to distinguish Brahman from all things that are not Brahman,—from all unreal, insentient and finite things. When we define ākāśa as space, the definition serves to distinguish ākāśa from all corporeal substances, and yet there is nothing else belonging to the same class, i.e., no other ākāśa, from which it has to be distinguished. Similarly, here, all unreal, insentient and finite things are excluded from the conception of Brahman.
+
+The words ‘real,’ ‘consciousness’ and ‘infinite’ do not qualify one another, because they are all intended to qualify something else. Here, they qualify the substantive ‘ Brahman.’ Therefore, every one of these adjuncts is independent of the other adjuncts and is directly related to Brahman. Thus: Brahman is the Real, Brahman is Consciousness, Brahman is the Infinite.
+
+Brahman is the Real.
+Whatever does not deviate from the form in which it has been once ascertained to be is real; and whatever deviates from the form in which it has been once ascertained to be is unreal.
+
+When a thing never puts on a form different from that form in which it has been once proved to be, that thing is real, and as such it must be quite distinct from kārya or what is produced.—(Ś).
+
+All changing form (vikāra) is, therefore, unreal, as the sruti definitely says;
+
+“(All) changing form (vikāra) is a name, a creation of speech; what is called clay is alone real: thus, Existence (Sat) alone is real.”[2]
+
+Thus, in the words “Brahman is real,” the śruti distinguishes Brahman from all changing forms (vikāra).
+
+When a thing which has been ascertained to be of a certain form never deviates from that form, then that thing is real, we say,—as, for example, the rope which has been mistaken for a serpent. That thing is unreal which deviates from its (once ascertained) form, as, for example, the serpent which comes up in idea when in reality there is. only a rope. Similarly Brahman, who forms the basis of the whole universe, is real because of the absence of deviation even in mukti. As proving false when right knowledge arises, the universe is subject to deviation in mukti and is therefore unreal. Accordingly the Māṇḍṇkya-Upani-shad teaches the unreality of the universe in the words “a mere myth (māyā) is this duality.”[3] The Chhandogas, too, declare, by way of illustration, the unreality of pots and other changing forms (vikāra) and the reality of clay, the material cause (prakṛti), as follows:
+
+“(All) changing form is a name, a creation of speech; what is called clay is alone real: thus, Existence (Sat) alone is real.”[2]
+
+Brahman is Consciousness.
+From this,[4] it may follow that Brahman is the cause. And it may also follow that, being the cause, Brahman, like any other substance is a factor of an action, and is like clay insentient (achit). The śruti, therefore, says that Brahman is Consciousness.
+
+The meaning is: consciousness alone is absolutely real, while the insentient matter is real only from the standpoint of our ordinary worldly experience (v^yavahāra).
+
+The word ‘jñāna’ means knowledge, consciousness. Here the word ‘jñāna’ should be derived so as to mean ‘knowledge’ itself, but not “that which knows,” since the word is used as an adjunct of Brahman along with ‘real’ and ‘infinite.’
+
+The word ‘jṃraa’ maybe derived in four ways: it may denote, with reference to the act of knowing, either the agent of the act, or the object of the act, or the instrument of the act, or the act itself; i.e., it may mean the knower, or the object known, or the instrument of knowledge, or the act of knowing. The question is, which one of these is here meant? Because the word is used to distinguish Brahman from all else, and because it goes along with the adjuncft ‘infinite,’the word should, in all propriety, mean ‘knowledge’; since, otherwise, it is open to many objections. By ‘jñāna’ we should understand that knowledge which is real (i. e., unfailing,) and infinite. Thus, as standing best to reason, the word ‘jñāna’ should be derived so as to mean knowledge itself.— (S) Elsewhere this etymology would make ‘jñāna’ mean the act of knowing; but, here, from its association with the adjuncts ‘real’ and ‘infinite,’ the word ‘jñāna’ denotes Consciousness pure and simple, the undifferentiated unconditioned Consciousness.—(Ā)
+
+Brahman, indeed, cannot be real and infinite if He were the agent of the act of knowing: how can Brahman be real and infinite while undergoing change as the agent in the act of knowing? That, again, is infinite which is not limited by anything else. If Brahman were the knower, He would be marked off from what is known and from (the act of) knowing and cannot therefore be infinite, as the śruti elsewhere says:
+
+“Where one sees nothing else,......understands nothing else, that is the Infinite. But where one......understands something else, that is the finite.”[5]
+
+(Objection):—Since in the passage “where one understands nothing else” it is only the knowing of non-self that is denied, the śruti may mean that one knows one’s own Self.
+
+(Answer): —No; for, the passage is intended to convey a definition of the Infinite.—The śruti quoted above, “where one sees nothing else......” is intended to define the nature of the Infinite (Bhūman’. Taking for granted the prevalent notion that “what one sees is something else, (something other than one’s own self), the śruti here gives us to know the nature of the Infinite in the words “where there is no seeing of something else, that is the Infinite.” Since the words “something else” are used in the śruti where it seeks to deny what we prima facie understand by seeing etc.,[6] the passage cannot convey the idea that one can act upon (i. e., know) one’s own Self. Owing to the absence of duality in one’s own Self, there can be no knowing of one’s own Self. If the Self were the thing known, there would be no knower, inasmuch as the Self is concerned in the act only as the thing known. It cannot be contended that the one Self alone is concerned in both ways, both as the knower and as the known; for, as devoid of parts, the one Self cannot be both the knower and the known simultaneously. Being indivisible, the Self cannot, indeed, be the known and the knower, at the same time. Moreover, if the Self be know-able like a pot, etc., all instruction through the scriptures as to the knowledge thereof would be useless. Indeed, instruction as to the knowledge of what can be known in the ordinary way like a pot, etc., would, indeed, be of no use. Therefore, if Brahman be the knower, He cannot be infinite. If Brahman be subject to special conditions of existence as the knower and so on, He cannot be the Existence pure and simple, and the pure and simple Existence alone is real, as elsewhere the śruti says “That is real.”[7] Therefore the word ‘jñāna’ being used as an adjunct of Brahman along with the words ‘real’ and ‘infinite,’ the word should be so derived as to mean knowledge or Consciousness, and the expression ‘Brahman is Consciousness’ serves to dispel the notion that Brahman is an agent or any other factor of an action, as also the notion that He is, like clay, etc., an insentient (achit) thing.
+
+Brahman is the Infinite.
+Brahman being defined as Consciousness, it will perhaps be thought that He is finite, since we find that all worldly consciousness is finite. To prevent this supposition the śruti says “Brahman is Infinite.”
+
+Brahman is infinite or endless, i. e., having no limit or measure.—(Ś)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -662,6 +1280,15 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: From the denial of particulars in the (above) statement, "One does not know anything else", it follows that one knows the Self.
+
+Answer: No, for the sentence is intended to enunciate a definition of the Infinite. The sentence, "in which one does not see anything else", etc., is devoted wholly to the presentation of the distinguishing characteristics of Brahman. Recognising the well-known principle that one sees something that is different from oneself, the nature of the Infinite is expressed in that text by declaring that the Infinite is that in which that kind of action does not exist. Thus, since the expression, "anything else", is used (in the above sentence) for obviating the recognised fact of duality, the sentence is not intended to prove the existence of action (the act of knowing) in one's Self. And since there is no split in one's Self, cognition is impossible (in It). Moreover, if the Self be a knowable, there will remain no one else (as a knower) to know It, since the Self is already postulated as the knowable.
+
+Objection: The same self can exist both as the knower and the known.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सत्यादिशब्दा न परस्परं सम्बध्यन्ते, परार्थत्वात् ; विशेष्यार्था हि ते । अत एव एकैको विशेषणशब्दः परस्परं निरपेक्षो ब्रह्मशब्देन सम्बध्यते - सत्यं ब्रह्म ज्ञानं ब्रह्म अनन्तं ब्रह्मेति । सत्यमिति यद्रूपेण यन्निश्चितं तद्रूपं न व्यभिचरति, तत्सत्यम् । यद्रूपेण यन्निश्चितं तद्रूपं व्यभिचरति, तदनृतमित्युच्यते । अतो विकारोऽनृतम् , ‘ वाचारम्भणं विकारो नामधेयं मृत्तिकेत्येव सत्यम्’(छा. उ. ६ । १ । ४) एवं सदेव सत्यमित्यवधारणात् । अतः ‘सत्यं ब्रह्म’ इति ब्रह्म विकारान्निवर्तयति । अतः कारणत्वं प्राप्तं ब्रह्मणः । कारणस्य च कारकत्वम् , वस्तुत्वात् मृद्वत् अचिद्रूपता च प्राप्ता ; अत इदमुच्यते - ज्ञानं ब्रह्मेति । ज्ञानं ज्ञप्तिः अवबोधः, - भावसाधनो ज्ञानशब्दः - न तु ज्ञानकर्तृ, ब्रह्मविशेषणत्वात्सत्यानन्ताभ्यां सह । न हि सत्यता अनन्तता च ज्ञानकर्तृत्वे सत्युपपद्येते । ज्ञानकर्तृत्वेन हि विक्रियमाणं कथं सत्यं भवेत् , अनन्तं च ? यद्धि न कुतश्चित्प्रविभज्यते, तदनन्तम् । ज्ञानकर्तृत्वे च ज्ञेयज्ञानाभ्यां प्रविभक्तमित्यनन्तता न स्यात् , ‘यत्र नान्यद्विजानाति स भूमा, अथ यत्रान्यद्विजानाति तदल्पम्’(छा. उ. ७ । २४ । १) इति श्रुत्यन्तरात् । ‘नान्यद्विजानाति’ इति विशेषप्रतिषेधात् आत्मानं विजानातीति चेत् , न ; भूमलक्षणविधिपरत्वाद्वाक्यस्य । ‘यत्र नान्यत्पश्यति’ इत्यादि भूम्नो लक्षणविधिपरं वाक्यम् । यथाप्रसिद्धमेव अन्योऽन्यत्पश्यतीत्येतदुपादाय यत्र तन्नास्ति, स भूमा इति भूमस्वरूपं तत्र ज्ञाप्यते । अन्यग्रहणस्य प्राप्तप्रतिषेधार्थत्वात् न स्वात्मनि क्रियास्तित्वपरं वाक्यम् । स्वात्मनि च भेदाभावाद्विज्ञानानुपपत्तिः । आत्मनश्च विज्ञेयत्वे ज्ञात्रभावप्रसङ्गः, ज्ञेयत्वेनैव विनियुक्तत्वात् ॥
@@ -834,6 +1461,81 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Answer: No, this cannot be simultaneously, since the Self is without parts. A featureless (indivisible) thing cannot simultaneously be both the knower and the known. Moreover, if the Self can be cognised in the sense that a pot is, (scriptural) instruction about Its knowledge becomes useless. For if an object is already familiar, just as a pot for instance is, the (Vedic) instruction about knowing it can have no meaning. Hence if the Self be a knower, It cannot reasonably be infinite. Besides, if It has such distinctive attributes as becoming the agent of knowing, It cannot logically be pure existence. And pure existence is truth, according to another Vedic text, "It is truth" (Ch. VI. vii. 7). Therefore the word jñāna (knowledge), having been used adjectivally along with truth and infinitude, is derived in the cognate sense of the verb, and it is used to form the phrase, jñānam brahma (Brahman is knowledge), in order to rule out (from Brahman) all instrumentality as that of an agent, as also for denying non-consciousness as that of earth etc.
+
+From the phrase, jñānam brahma, it may follow that Brahman is limited, for human knowledge is seen to be finite. Hence, in order to obviate this, the text says, anantam, infinite.
+
+Objection: Since the words, satya (truth) etc., are meant only for negating such qualities as untruth, and since the substantive Brahman is not a well-known entity like a lotus, the sentence beginning with satya has nothing but a non-entity as its content, just as it is the case with the sentence, "Having bathed in the water of the mirage, and having put a crown of skyflowers on his head, there goes the son of a barren woman, armed with a bow made of a hare's horn."
+
+Answer: No, for the sentence is meant as a definition. And we said that even though satya etc. are attributive words, their chief aim is to define. Since a sentence, stating the differentia of a non-existing substantive, is useless, and since the present sentence is meant to define, it does not, in our opinion, relate to a non-entity. Should even satya etc., have an adjectival sense, they do not certainly give up their meanings.footnote{"Etymologically, the word satya indicates an existing entity that is not sublated; the word jñāna means the self-revealing cognition of things; and the word ananta is used with regard to something pervasive, as in (the expression) 'the sky is infinite' etc. Hence they negate opposite ideas by the very fact of their imparting their own meanings to the substantives. Therefore they cannot be reduced to mere negation."—A G.} If the words satya etc., be meaningless, they cannot logically distinguish their substantive. But if they are meaningful, as having the senses of truth etc., they can justifiably differentiate their substantive Brahman from other substantives that are possessed of opposite qualities. And the word Brahman, too, has its own individual meaning.footnote{Derived from the root bṛh having the sense of growth, vastness, Brahman is that which is not limited by time, space or causation. Thus the word has its own positive import and cannot refer to a void.} Among these words, the word, ananta, becomes an adjective by way of negating finitude; whereas the words, satya and jñāna, become adjectives even while imparting their own (positive) senses to the substantive.
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+To prevent the supposition that Brahman spoken of as Consciousness is finite like the consciousness of a pot, the śruti says that ‘Brahman is infinite’. In common parlance, the word ‘ jñāna’ (knowledge or consciousness), which etymologically means ‘that through which something is known or shines forth,’ is applied to that particular mode (vṛtti) of mind (antaḥ-karaṇa), which connects a pot or the like with Consciousness; and this state of mind is material (bhautika) inasmuch as the śruti says “formed of food (annamaya), verily, my dear, is manas.”[8] It stands to reason that such jñāna (consciousness) is limited. But here (in the definition of Brahman) the word is derived so as to mean knowledge itself and denotes the very consciousness (sphuraṇa). As this consciousness is immaterial, it is infinite, limitless. There are three kinds of limit, due respectively to space, to time, and to other things. Now, there is no limitation (in Brahman) due to space or time, inasmuch as in the words “like ākāśa, He is all-pervading and eternal,” the śruti gives us to understand that He is present at all times and in all places. Like His presence at all times and in all places, His essential oneness with all things is declared in the śruti as follows:
+
+“Aye, this immortal Brahman is before; Brahman is behind, on right and left, stretched out above, below. This Brahman is surely this all. He is the best.”[9]
+
+So, since there exists nothing distinct from Brahman, there is no limitation caused by other existing things either. Thus, the passage means: Brahman is that which is distinguished from all that is unreal, from all that is insentient, from all that is finite.
+
+Brahman is not a non entity.
+(Objection):—Since the attributives, ‘Real,’ etc., serve to merely exclude unreality and the like, and since Brahman, the substantive, unlike such (substantives) as ‘lily,’ is not known[10], it would appear that the passage “Real, Consciousness, Infinite is Brahman,” conveys the idea of a non-entity (śūnya) like the following:
+
+“Bathed in the waters of the mirage, crested with sky-flowers, here goes the son of a barren woman, carrying a bow of the hare’s horn.”
+
+This objection has been started against the statement already made that the attributives ‘Real’ etc., are meant to exclude the unreal etc., (vide p. 238). The meaning of the objection is this: As a matter of fact, all substantives such as lily denote things which fall within the range of other sources of knowledge than śabda or word, whereas Brahman, the substantive here, is not a thing knowable from any other source of knowledge than the scriptures; and the mere word ‘Brahman’ cannot be a proof as to His existence and nature. And since the words ‘real,’ etc., are merely meant to exclude the unreal, etc., the passage ‘Real, Consciousness, Infinite is Brahman’ cannot give us an idea of a positive entity.
+
+(Answer):—This passage does not refer to anon-entity for the following reasons:
+
+(1) We have nowhere experienced an illusion which does not embrace (i. e., rest on) some reality. Accordingly all illusion rests only on some reality.—(S).
+
+That is to say, when the passage “Real, Consciousness, Infinite is Brahman,” excludes the unreal etc., it means to teach that Brahman is the reality lying at the basis of the illusory manifestation of the whole universe.—(Tr).
+
+(2) A word such as ‘lily’ conveys to us an idea of the thing denoted by the word; it cannot convey an idea of the absence of the thing,—an idea which forms the import of a vākya or assemblage of words.—(S).
+
+That is to say, ‘not unreal,’ ‘not insentient,’ ‘not unlimited,’—each of these is an idea that can be imported only by an assemblage of words, and therefore the single words ‘real’ etc., cannot convey the negations referred to. These words, on the other hand, convey respectively the ideas of supreme reality, self-luminosity, and fullness (infinity).—(A).
+
+(3) One grasps from a word first the thing denoted by the word, and then comes to know of the absence of the opposite, because of their mutual opposition, as in the case of inimical animals, the slayer and its victim__(S).
+
+When we see a place infested with rats, we infer the absence there of-their enemy, the cat. Similarly, from the word “real,” etc., we first obtain the idea of supreme reality, and so on; and then we infer (by arthāpatti, Presumption)[11] the absence of the opposite,—of unreality and the like,—since such contraries as reality and unreality cannot abide in one and the same thing. Accordingly, as knowable primarily from a different source of knowledge (mānāntara), the absence of what is opposed to the thing directly denoted by a word cannot be the primary sense of that word.—(A).
+
+(4) From a proposition (śabda) we understand, in the first instance, the relation (sangati), of the substance and the attribute (dbarmin and dharma), whereas the absence of the contrary is known from quite a different source of knowledge (mānāntara) and is not therefore looked upon as the import of the proposition.—(S).
+
+The proposition ‘Brahman is real’ imports, in the first instance, the idea of the co-existence (tādātmya) of Brahman and reality as the substance and the attribute; and then on a second consideration,—namely, If Brahman is real, how can He be unreal?— i.e., by arthāpatti or presumption which is a quite different source of knowledge, the absence of unreality in Brahman is known. Accordingly, not being unknowable from other sources of knowledge, the latter does not form the main import of the proposition. The meaning derived secondarily from the import of a proposition, cannot be itself the import of the proposition.—(A).
+
+(5) The idea of blue does not arise without involving the idea of the thing that is blue; so, too, the idea of a substance does not arise without involving that of the attribute.—(S).
+
+The ideas of substantive and attributive are always correlated, so that the śruti speaking of Brahman as Real, Consciousness and Infinite, cannot refer to a mere nothing.—(A).
+
+(6) Every word such as ‘blue’ primarily conveys to us the idea of a thing as related to something else. This is why there always arises the question, what is it that is blue?—(S).
+
+Since no non-entity can be related to anything, no word in a sentence can ever denote a non-entity.—(A ).
+
+Brahman is not a momentary existence.
+The passage cannot refer to a momentary existence (kṣaṇika) either. The Vārtikakāra says:
+
+Similarly, as may be determined by pratyakṣa or immediate perception, it is not possible to establish the momentariness of anything whatever.—(S).
+
+It is acknowledged by all that every pramāṇa or instrument of knowledge is such only as revealing what has hitherto remained unknown. And as a thing cannot be both known and unknown at the same moment, this difference must be due to its different conditions at different moments of its existence. Accordingly, there is no evidence for the momentary existence of anything whatever. The śruti, moreover, declares that Ātman’s vision is never obscured,—(A).
+
+(2) Moreover, the idea of the destruction of a thing is inconceivable.—(A).
+
+Destruction of a pot cannot take place when the pot exists; nor even can (the attribute of) destruction inhere in the pot. If it should inhere in the substance (pot) as its attribute, then the pot has not been destroyed at the moment any more than before—(S).
+
+A pot cannot be said to have undergone destruction so long as it exists. Since existence and destruction are opposed to each other, they cannot pertain to a thing at the same moment. Destruction cannot take place when the pot does not exist; for, what is there to be destroyed? Perhaps the opponent may say: though destruction has taken place when the pot exists, the destruction itself has been destroyed in its turn on facing its opposite, the existence of the pot. As against this, the Vartikalcāra says (A).
+
+Do you maintain that destruction itself has been destroyed? Then, we agree. May you live a hundred years! My contention is that the pot is not subject to destruction, and so far you do not argue against it. The act of destruction cannot do away with the thing, such as a pot, which undergoes destruction,—i. e., in which the action takes place,— any more than the act of going can do away with the goer. How can anything, which depends for its existence upon something else existing, do away with that other thing— (S).
+
+Brahman defined here is a positive entity.
+Admitting that here the words ‘real,’ etc., are meant as mere attributives pointing to the denial of what the substantive is not, we have tried to shew that the passage refers neither to anon-entity nor to a momentary existence. Now in point of fact, as said before, the passage is meant to define the essential nature of Brahman in Himself and cannot, therefore, point to a non-entity or to a momentary existence. So, the Bhāṣyakāra proceeds to answer the objection as follows:—(A).
+
+The objection cannot apply here, because the passage is intended as a definition.
+
+For Brahman to be a substantive, it is enough if we have an idea that He exists; and it is not necessary that He should fall within the range of some other pramāṇa or source of right knowledge.[12] And we form an idea of the possibility of Brahman’s existence on the following consideration: Where a rope is mistaken for a serpent, we know that the false serpent rests on a reality, namely, the rope. Similarly, there should exist some reality at the basis of the whole manifested universe, which is false because, like the illusory serpent, it is a phenomenon (dṛśya), an appearance. The śruti, therefore, defines here not a mere non-entity, but the essential nature of Brahman who is thus presumed to exist. Moreover, we should understand that no specifying attributes of Brahman are sought here, inasmuch as Brahman’s essential nature is not itself known already.—(A).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1037,6 +1739,81 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Since in the text, "From that Brahman which is the Self, (was produced this space)" (Tai. II. i), the word Self (ātmā) is used with regard to Brahman Itself, it follows that Brahman is the Self of the cognising individual; and this is supported by the text, "He attains this self made of bliss" (Tai. II. vii. 5), where Brahman is shown to be the Self. Moreover, it is Brahman which has entered (into men); for by the text, "having created that, (He) entered into that very thing" (Tai. II. vi. 1), it is shown that very Brahman has entered into the body as the individual soul. Hence the cogniser, in his essential nature, is Brahman.
+
+Objection: If thus Brahman be the Self, It becomes the agent of cognition, since it is a well-known fact that the Self is a knower. And from the text, "He desired" (Tai. II. vi. 1), it is well established that the one who desires is also an agent of cognition. Thus, Brahman being the cogniser, it is improper to hold that Brahman is consciousness. Besides, that (latter conclusion) leads to Its impermanence. For even if it be conceded that jñāna (cognition) is nothing but consciousness, and thus Brahman has only the cognate sense (knowledge) of the verb ("to know", and not the verbal sense of knowing), It (Brahman) will still be open to the charge of impermanence and dependence. For the meanings of verbs are dependent on the cases (of the nouns). And knowledge is a sense conveyed by a root (dependent on a noun). Accordingly, Brahman becomes impermanent as well as dependent.
+
+Answer: No, since without implying that knowledge is separable from Brahman, it is referred to as an activity by way of courtesy. (To explain): Knowledge, which is the true nature of the Self, is inseparable from the Self, and so it is everlasting. Still the intellect, which is the limiting adjunct of the Self, becomes transformed in the shape of the objects while issuing out through the eyes etc., (for cognising thing). These configurations of the intellect in the shape of sound etc., remain objectively illumined by the Consciousness that is the Self, even when they are in a state of incubation; and when they emerge as cognitions, they are still enlightened by that Consciousness.footnote{In the incipient stage, they have the fitness to be illumined; and after emergence, they remain soaked in consciousness.} Hence these semblances of Consciousness—a Consciousness that is really the Self—that are referable by the word knowledge and bear the root meaning (of the verb "to know"), are imagined by the non-discriminating people to be attributes of the Soul Itself and to be subject to mutation. But the Consciousness of Brahman is inherent in Brahman and is inalienable from It, just as the light of the sun is from the sun or the heat of fire is from fire. Consciousness is not dependent on any other cause for its (revelation), for it is by nature eternal (light).
+
+And since all that exists is inalienable from Brahman in time or space, Brahman being the cause of time, space, etc., and since Brahman is surpassingly subtle, there is nothing else whether subtle or screened or remote or past, present or future which can be unknowable to it. Therefore, Brahman is omniscient. Besides, this follows from the text of the mantra: "Though He is without hands and feet, still He runs and grasps; though He is without eyes, still He sees; though He is without ears, still He hears. He knows the knowable, and of Him there is no knower. Him they called the first, great Person" (Śv. III. 19). There are also such Vedic texts as: "For the knower's function of knowing can never be lost, because It is immortal; but (It does not know, as) there is not that second thing, (separated from It, which It can know)" (Bṛ. IV. iii. 30). Just because Brahman's nature of being the knower is inseparable and because there is no dependence on other accessories like the sense-organs, Brahman, though intrinsically identical with knowledge, is well known to be eternal. Thus, since this knowledge is not a form of action, it does not also bear the root meaning of the verb. Hence, too, Brahman is not the agent of cognition. And because of this, again, It cannot even be denoted by the word jñāna (knowledge). Still Brahman is indicated, but not denoted, by the word knowledge which really stands for a verisimilitude of Consciousness as referring to an attribute of the intellect;
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+We have said above[13] that, though they are mere attributives, ‘real’ and other adjuncts are intended, in the main, to define the essential nature of Brahman. If the thing defined were anon-entity (śūnya), the definition would serve no purpose.[14] Thus, because the passage is intended as a definition, we think that it does not refer to a mere non-entity. Though serving to exclude the opposite, the adjuncts ‘real,’ etc., do not, of course, abandon their own connotation.
+
+The word ‘real’ connotes unfailing existence, the word ‘consciousness’ connotes self-luminous knowledge of objects, and the word ‘infinite’ connotes all-pervading-ness. Thus, each of the adjuncts conveys a positive idea while excluding the opposite, and therefore does not signify a mere negation.—(A).
+
+Certainly, if the adjuncts ‘real,’ etc., were to connote mere negation (śwnya), they cannot be the determinants of a substantive. If, on the other hand, the adjuncts convey positive ideas of their own such as reality, then we can understand how they serve to determine the nature of Brahman, the substantive, as distinguished from other substantives which are possessed of the opposite attributes. Moreover, even the word ‘Brahman’ conveys a positive idea of its own.
+
+In conjunction with other words,—‘real’ etc.,—the word ‘Brahman’ connotes a positive idea of its own, namely, greatness. Absolute greatness consists in being unlimited in space and time and being secondless; and nothing here warrants a limitation of the greatness connoted by the word. The word ‘Brahman’ connotes a being who is of unsurpassed or absolute greatness. This is another reason why the passage cannot refer to a non-entity.—(A).
+
+The word ‘Brahman’ has a known meaning of its own as conveyed by the root ‘bṛh’ to grow. His Holiness (Śrī Śaṅkarāchārya) has shewn (elsewhere), in another way, how the word ‘Brahman’ has a definite sense of its own:
+
+“As Brahman is the Self of all, everybody knows of His existence. Every one, indeed, feels the existence of the Self.[15]”
+
+Thus, as the Self of all, Brahman’s existence is familiar to every one. And that Brahman is the Self is declared by the śruti in the words “This here, the Self, is Brahman.”[16] Thus, since the passage does not refer to a mere non-entity, we can understand how the words ‘real,’ etc., serve to specify Brahman and define Brahman’s essential nature. Otherwise, what is there to be specified? or whose essential nature has to be defined?
+
+Of these (attributive words), the word ‘infinite’ constitutes a qualifying adjunct by way of denying all limitation, while the words ‘real’ and ‘consciousness’ are qualifying adjuncts by themselves conveying some (positive) ideas of their own.
+
+The exclusion of the opposite is, as was already shewn,[17] only an implication, not the primary import of the words.—(Ś)
+
+As one with the Self, Brahman is infinite.
+Since in the passage “From Him, verily, from this Self (Ātman), was ākāśa born,”[18] etc., the word ‘Self’ (Ātman) is used with reference to Brahman, Brahman is the very Self of the knower. And in the words “He unites with this blissful Self”[19] the śruti declares that Brahman is the Self. And also because of His entrance: in the words “having created it, He entered into that very thing,[20]” the śruti shews that Brahman Himself has penetrated into the body in the form of jīva. Brahman is, therefore, the knower’s own Self.
+
+Brahman will be spoken of as “one hid in the cave,”[21] and again as the Self (Ātman) in the words “From Him, verily, from this Ātman here, was ākāśa born”.[22] From these two passages we may conclude that the words ‘Brahman’ and ‘Ātman’ denote one and the same thing.[23] Do you maintain that the Supreme Brahman is spoken of as distinct from the conscious Self?[24] Then how could the distinction, alleged to be taught by the Scripture as an absolute truth, be ever set aside?[25] If the Self be notin Himself the Supereme Brahman, how can His nature be altered by the mere command[26] of the śruti,—how can it be altered by something else (i. e., by constant meditation of the unity?) From him who directs his mind to the Inner Self, who has rid himself of all attributes alien to the Self, and who has then attained, in accordance with the teaching of the scriptures, the knowledge that ‘I am Brahman’,—how can the Supreme be different from him? If all such attributes ns “not gross,”[27] be held to be the attributes of Brahman who is distinct from the Self, of what avail are they, all of them being alien to the Self? If, on the other hand, they are the attributes of the Self, they serve to obliterate the idea of all distinction between the Self and Brahman. The śruti[28] opens with the word ‘Brahman’ and ends with the word ‘Ātman’. Each of the words ‘Brahman’ and ‘Ātman’ will find its complete signification only when it includes the connotation of the other, and this is not possible if Brahman and Ātman were two distinct entities.—(S).
+
+Brahman is the eternal, infinite, independent Consciousness.
+(Objection):—If so, Brahman being the Self, He is the knower, the agent of the act of knowing. It is a well-known fact that the Self is the knower. “He desired:”[29] in these words the śruti gives us to understand that he who has desire is the knower.[30] Thus, as Brahman is the knower, it would not be proper to speak of Brahman as knowledge or consciousness.[31] It would also make Brahman non-eternal. If Brahman were knowledge,—i. e., the dhātvartha, the root-sense, the very act of knowing,—then Brahman would be noneternal. And then Brahman would also be relative or dependent; for, the act signified by the root ‘jñā’ to know depends upon the operation of kārakas or accessories of action; and knowledge or consciousness being here the meaning of the root, it is non-eternal and dependent.
+
+(Answer): —No; for, as it is not distinct from the essential nature (of the Self), knowledge or consciousness is spoken of as an effect, only by courtesy. Consciousness is the essential nature of the Self (Ātman); it is not distinct from the Self, and it is therefore eternal. Now to explain: The manifestations—in the form of sound, etc.,—of the buddhi, which is an upādhi of (the Self), and which, passing through the eye and other sense-organs, puts on the forms of sense-objects, are objects of Ātman’s consciousness; and whenever they arise, they become permeated by Ātman’s consciousness; and it is these manifestations of buddhi,—illumined by the Ātman’s consciousness and spoken of as consciousness itself,—which constitute the meaning of the root ‘jñā’ = to know and are imagined by the undiscriminating men to be the inherent attributes (dharmas) of Ātman Himself, changing every now and then.
+
+The changes which take place in the buddhi are ascribed to the Self owing to non-discrimination. The Self is not the agent in the act of knowing, because knowledge or consciousness which is the essential nature of the Self is not distinct from Him. It is the buddhi which gives rise to the cognitions, and its agency is ascribed by courtesy to the Witness thereof. For, the buddhi gives rise to vṛttis or cognitions permeated by Ātman’s consciousness—all embraced by the consciousness—as sparks of incandescent iron (are permeated by fire). On seeing that these cognitions to which the buddhi has given rise are all set with Consciousness, the ignorant think that Consciousness itself is produced, though It is eternal, immutable (Kṇṭastha). What other witness can be cited to prove the agency of that Witness whose evidence is the only one men have as to the manifestation and obscuration of the buddhi? As Consciousness is unaffected prior to the rise of any particular state of buddhi, so, too, even on the rise of that state, Consciousness remains unaffected, as our own experience proves.—(S) That is to say, there exists no evidence to prove that any change has taken place in Consciousness which witnesses the absence as well as the presence of a state of buddhi. The Witness-Consciousness remains unaffected by the state of buddhi while merely witnessing the absence or presence of buddhi’s modes.—(A)
+
+As to Brahman’s Consciousness, however, it is, like the sun’s light or like the heat of the fire, not distinct from Brahman’s essential nature (svarūpa); nay, it is the very essential nature of Brahman, not dependent on any external cause, inasmuch as it is His own eternal nature. As all beings are undivided from Him in time and space, as He is the cause of time and ākaśa and all else, as He is extremely subtle,—to Him there is nothing unknowable, however subtle, concealed and remote it may be, whether past or present or future. Wherefore, Brahman is all-knowing. And there is also the following mantra:
+
+“Without hands, without feet, He moveth, He graspeth; eyeless He seeth, earless He heareth. He knoweth what is to be known, yet is there no knower of Him. Him call they first, mighty, the Man.”[32]
+
+The Śruti further says:
+
+“Knowing is inseparable from the knower, because it cannot peṛṣ. But there is then no second, nothing else different from Him that He could know”[33]
+
+Because Brahman is not different from the Conscious one (Self) and has not to rely (for His Consciousness) on the sense-organs and other instruments of knowledge, we must understand that, though essentially of the nature of Consciousness, Brahman is yet eternal. His Consciousness is not what is connoted by the root (namely, the temporary act of knowing), inasmuch as It is immutable. And for the same reason, Brahman is not the agent of the act of knowing.
+
+Brahman is beyond speech.
+For the same reason, Brahman cannot be designated by the word ‘jñāna’. On the other hand, by the word ‘jñāna’ which refers only to a semblance of His (Consciousness) and denotes a state (dharma) of buddhi, Brahman is indicated, but not designated, inasmuch as Brahman is devoid of attributes such as genus (quality, act, etc.), through denoting which words can be applied to things, and inasmuch as the word refers to the same thing to which ‘real’ and ‘infinite’ refer.
+
+As Brahman illumines agents and acts, words which designate agents and acts can but remotely indicate the Supreme Brahman; they do not directly designate Him. Brahman’s Consciousness, which is inseparate from all, which is immutable and is not different from Brahman, is immanent in all as their Innermost Self.—(S)
+
+Neither can Brahman be designated by the word ‘Real.’ Being in His essential nature devoid of all alien elements, Brahman, when defined as real, is only indicated by the word which denotes the genus or universal of being (sattā-sāmānya) in the external world. Brahman cannot indeed be primarily denoted by the word ‘satya’.
+
+Accordingly, in their close mutual proximity, the words ‘real,’ etc., determine the sense of one another; and while thus shewing that Brahman cannot be directly designated by the words ‘real’ etc., they serve also to indicate the essential nature of Brahman.
+
+These words, without giving up their own meaning, indicate the nature of the Supreme by eliminating every thing alien to His nature and removing the ignorance which is the root of all illusion. ‘Real’ and other words used here have different meanings only in so far as they serve to eliminate different ideas such as unreality. When the elimination has taken place, all these words point to the one essential nature of Brahman, which is not therefore a complex idea conveyed by an assemblage of words (vākya).—(S)
+
+Hence the unspeakableness of Brahman by a word, as the śruti declares in the following words:
+
+“Whence (all) words return without attaining, as also manas.”[34]
+
+“He finds his fearless mainstay in the Unuttered, in the Homeless.”[35]
+
+Hence, too, is He, unlike the blue lotus, not denoted by an assemblage of words.
+
+All such passages as these can have a meaning only when Brahman is of the nature described above.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1378,6 +2155,258 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+for Brahman is free from such things as class etc., which make the use of the word (knowledge) possible. Similarly, Brahman is not denoted even by the word satya (truth), since Brahman is by nature devoid of all distinctions. In this way, the word satya, which means external reality in general, can indirectly refer to Brahman (in such expressions) as "Brahman is truth", but it cannot denote It. Thus the words truth etc., occurring in mutual proximity, and restricting and being restricted in turns by each other, distinguish Brahman from other objects denoted by the words, truth etc., and thus become fit for defining It as well. So, in accordance with the Vedic texts, "Failing to reach which (Brahman), words, along with the mind turn back" (Tai. II. iv. 1), and "(Whenever an aspirant gets fearlessly established in this changeless, bodiless,) inexpressible, and unsupporting Brahman" (Tai. II. vii. 1), it is proved that Brahman is indescribable, and that unlike the construction of the expression, "a blue lotus", Brahman is not to be construed as the import of any sentence.footnote{Brahman cannot be comprehended through the common relationship of words and things denoted by them. Nor can It be denoted through the relationship of substance and quality.}
+
+Yaḥ veda, anyone who knows—that Brahman, described before; as nihitam, (hidden) existing; guhāyām, in the intellect; guhā, being derived from the root guha in the sense of hiding, means the intellect; because in that intellect are hidden the categories—knowledge, knowable, and knower; or because in that intellect are hidden the two human objectives—enjoyment and liberation. Parame vyoman, in the supreme space (that permeates its own effect, the intellect), vyoman being the same as vyomni—in the space, which is called the Unmanifested (i.e. Māyā), that, indeed, being the supreme space in accordance with the Vedic text, "By this Immutable (Brahman), O Gārgī, is the (Unmanifested) space (ākāśa, i.e., Māyā) pervaded" (Bṛ. III. viii. 11), where ākāśa occurs in the proximity of akṣara (Immutable.)footnote{"The Unmanifested called vyoma (space, ākāśa) is inherent in the intellect (guhā), which is the effect of the former. In that Unmanifested is placed Brahman. The element called ākāśa is not accepted} Or from the apposition (of guhā and vyoma) in the expression, guhāyāṁ vyomni, the Unmanifested space (Māyā) itself is the guhā (cavity); for in that, too, are hidden all things during the three periods (creation, existence, and dissolution), it being their cause as well as more subtle. In that (Māyā) is hidden Brahman. It is, however, reasonable to accept the space circumscribed by the cavity of the heart as the supreme space, for the text wants to present space here as something entering into realisation or meditation as a part of it.footnote{Brahman is placed, i.e. manifest as the witness, in the cavity of the intellect that is lodged in the space circumscribed by the heart, and It is directly perceived there as such. If, however, Brahman is placed in the Cosmic Unmanifested, i.e., in the principle called Māyā, It will become an object of indirect perception. And an indirect realisation cannot negate the direct superimposition that a man suffers from.} The space within the heart is well known as the supreme space from the other Vedic texts; "The space that is outside the individual (Ch. III. xii. 7) ... is the same as the space within the individual (Ch. III. xii. 8) (and that again) is the same as the space within the lotus of the heart" (Ch. III. xii. 9). (Thus the meaning of the sentence is): Within the cavity of the intellect that is within the (supreme) space defined by the heart, is nihitam, lodged, placed, Brahman; in other words, Brahman is perceived clearly through the function of that intellect; for apart from this perception, Brahman can have no connection, (in the sense of being lodged in), with any particular time or space, Brahman being all-pervasive and beyond all distinctions.
+
+here as the meaning of vyoma, since the element ākāśa cannot be called parama (supreme), it being an effect of Unmanifested ākāśa. Besides in the Bṛhadāraṇyaka, the Unmanifested ākāśa and not the Element ākāśa, occurs in the proximity of Immutable Brahman (akṣara)"—A.G.
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+Thus (the meaning of the words in the definition is as follows); The word ‘real (satya)’ signifies immutability (kūtastha-tā), and the word ‘jñāna (knowledge)’ consciousness. Consciousness being in itself immutable (and forming the nature of Brahman), the knower, (i. e., the Witness, Brahman) is infinite (ananta), i. e., One.—(S).
+
+‘Real,’ etc., construed as specifying attributives.
+Though in reality there is only one Brahman and no more, still, as associated with upādhis which are unreal, insentient, and limited, three other Brahmans—belonging to the same genus of Brahman as the Real Brahman, but who are respectively unreal, insentient, and limited,—may appear to exist, from the stand-point of an ignorant person. Accordingly, the words ‘real’, etc., serve to distinguish the Brahman meant here from the other Brahmans.
+
+‘Real’ etc., construed as defining attributives.
+But when the passage is regarded as a definition, it serves to distinguish the one Brahman from the upādhis which belong to a different genus altogether. Elsewhere, for example, the śruti has defined the Infinite (Bhūman) by distinguishing It from all ordinary consciousness which is triple (tripuṭī), i. e., which always comprises the three elements of perceiver, perception and percept. The Chhando-gas read as follows:
+
+“Where one sees nothing else, hears nothing else, and understands nothing else, that is the Infinite.”[36]
+
+Here the śruti teaches that the Infinite is that thing in which the threefold consciousness of one seeing another is absent and thus points to the Reality which is beyond all ordinary experience by distinguishing It from everything else. Similarly, here, too, we may understand that in the words ‘real,’ etc., the śruti defines Brahman to be untinged with unreality and so on by way of distinguishing Him from all that is unreal.
+
+‘Real,’ etc., define Brahman by mutual government.
+Now, when construed as mere (specifying) attributives, the three words—‘real,’ ‘consciousness,’ and ‘infinite’— combine together by way of governing the meaning of one another and point to the essential nature of Brahman.
+
+To explain: The word ‘real,’ which means absence of bādha or liability to prove false, denotes three kinds of reality, namely—
+
+Prātibhāsika or pertaining to illusion,
+
+Vyāvahārika or pertaining to practical or ordinary life,
+
+Pāramārthika or absolutely true.
+
+In the case in which the mother-of-pearl is mistaken for silver, the silver does not prove false so long as the illusion (pratibhāsa) lasts, and this sort of reality is therefore spoken of as Prātibhāsika. Earth and other elements of matter, as also the body (śarīra) and other material compounds, do not prove false in our conseriousness of practical life, and their reality is therefore spoken of as Vyāvahārika or pertaining to ordinary or practical life. Not proving false even after the attainment of the knowledge produced by the Vedānta (Upaniṣad), the reality of Brahman is Pāramārthika or absolutely true. The word ‘real’ applied to the three kinds of reality alike, points here to Brahman, as it is governed— i.e., as its application is restricted—by the words ‘consciousness (jñāna)’ and ‘infinite (ananta).’ The real of the illusory and the ordinary consciousness are neither conscious nor infinite. Even the word ‘jñāna (knowledge or consciousness),’ applied alike to Consciousness (Chit) and to the vṛttis or modes of buddhi, points here to Brahman whose essential nature is Chit or Consciousness, since the use of the word is restricted by the words ‘real’ and ‘infinite.’ Certainly, unlike Brahman, the buddhi-vṛttis or states of mind are neither absolutely real (abādhya),—i. e., beyond all liability to prove false,—nor devoid of the three[37] kinds of limitation. The word ‘infinite’, too, applied alike to the ākāśa which is unlimited in space and to Brahman who is devoid of all kinds of limitation, applies to Brahman alone when its use is restricted by the words ‘real’ and ‘consciousness,’ for the reason that ākāśa is neither consciousness nor absolutely real. Thus governing one another, the three words ‘real,’ ‘consciousness’ and ‘infinite’ point to Brahman who is immutable, conscious, and secondless.
+
+So the teachers of old say:
+
+“‘Real’ means immutable, ‘jñāna(knowledge)’ means consciousness, and ‘infinite’ means one. Thus by the three words is Brahman denoted.”
+
+Of the three words, the word “infinite” denotes Brahman by merely excluding all else, whereas the words “real” and “consciousness” refer to Brahman by primarily signifying in themselves immutability and consciousness and incidentally excluding falsity and insentiency (jñḍya) as the Vārtikakāra has said.[38] There the Vārtikakāra has said that the idea of exclusion is not the primary import of the sentence and that it is derived from another source of knowledge. This other source of knowledge is the inexplicability of a coexistence of the pairs of opposites—reality and unreality, consciousness and unconsciousness.
+
+It is true that the relation (here imported) of substance and attribute is not real; still, it does forma gateway to the knowledge of Brahman in His true nature in the same way as a reflection, which is false in itself, leads to a knowledge of the real object, or in the same way as the seeing of a woman in a dream indicates the good that is to come. In so far as from the three adjuncts we thus get a knowledge of the essential nature of Brahman, they constitute a definition of Brahman.
+
+Brahman defined as the Real.
+Or, each of these adjuncts is in itself an independent definition of Brahman. The unreal,—namely, ajñāna and its effects,—being excluded by the word ‘real,’ there remains one thing alone, the indivisible (akhaṇḍa) Consciousness, i. e., Brahman. The attribute of reality, which has thus hinted at the essential nature of Brahman, is itself an effect of ajñāna and therefore false; and as such it is excluded by the very word ‘real.’ The kataka[39] dust, for example, when dropped into the muddy water, removes the muddiness, and itself disappears. Or, to take another example: a drug swallowed for the digestion of the food already eaten causes the digestion of itself and of the food. It should not be supposed that, as the attribute of reality is thus excluded, it will follow that Brahman is false. For, unreality has been already excluded. On the disappearance of the kataka dust, for example, the former muddiness does not again appear; nor, when the drug has been digested, does the food again become undigested. Both reality and unreality having been thus excluded, the result is to define that Brahman is attributeless. Does any one imagine that such a thing is non-existent? He should not; for then the Thing cannot be Existence (Sat) and the Self (Ātman). The Chhandogas declare ‘Brahman is Existence and the Self.’ Having begun with the Reality under the designation ‘Existence (Sat)’—in the words “Existence alone, my dear, this at first was”—they read “That is real (satya), That the Self (Ātman).”[40] Thus the very thing, that is here (in the Taittirīya-upaniṣad) spoken of as ‘real’ is in the Chhāndogya-Upaniṣad declared to be Existence and the Self. Certainly, Existence cannot be non-existent, any more than light can be darkness. We have already refuted the idea of the non-existence of the Self by citing the bhāṣyakāra’s (Śaṅkarāchārya’s) words.[41] Moreover, Brahman cannot be non-existent, because He is the basic reality whereon rests the illusory notions of reality, falsity, and so on. There can, indeed, be no illusion without an underlying basic reality. To this end, the Chhāndogya-Upaniṣad first expounds, as the opponent’s view, the theory of Non-existence in the words, “On that, verily, some say that Non-existence alone this at first was, one alone without a second; from that Non-existence the existence was born;” then it condemns that theory in the words “How, indeed, my dear, can it be thus?, he said, how can existence be born of Non-existence?and then finally it concludes with the theory of Existence, as its own, in the words “Existence alone, verily, my dear, this at first was, one alone without a second.”[42] And this theory alone is consistent with experience. If, on the other hand, Non-existence were the upādāna or material cause of the universe, (i. e., if the universe is made up of Non-existence), then the whole universe would present itself to consciousness in association with non-existence,—thus: earth does not exist, water does not exist, and so on. But the universe is not so regarded. Wherefore, Brahman, the Cause of the Universe, is Existence itself.
+
+Just as in the Chhāndogya are expounded the merits and faults of the theories of Existence and Non-existence in regard to Brahman, the Cause, so also here in the Taittirīya Upaniṣad will be expounded the merits and faults of the theories of Existence and Non-existence with reference to Brahman in His aspect as the Inner Self (Pratyagātman):
+
+“Non-being, verily, doth one become if he doth Brahman as non-being know. Brahman is!—if thus one knows, they then as being Him do know.”[43]
+
+The Kaṭhas also read, “‘He exists’—thus alone is He to be known.”[44] Therefore, though actually devoid of the attribute of reality or being, still, as the basic reality whereon rests that illusory notion, Brahman is Being,—Existence itself.
+
+(Objection):—If a thing cannot exist in either of the only two possible alternative modes of existence, no other mode of existence is indeed possible. On this principle, we think that it does not stand to reason that Brahman is devoid of both the attributes, reality and unreality.
+
+(Answer):—Not so. It is possible, as in the case of a eunuch (napuṃsaka). A eunuch is neither of the -male sex nor of the female sex. So here.
+
+(Objection):—The existence of this third class of persons is proved by immediate or sensuous perception.
+
+(Answer):—If so, Brahman also is known from the śruti (to be neither real nor unreal.)
+
+(Objection):—But, in the words “Brahman is real,” the śruti says that Brahman is denoted by the word ‘real’ and thus admits of the attribute of reality.
+
+(Answer):—No, because of the sruti declaring that Brahman is beyond speech in the words, “whence all words turn back.”[45] But the word ‘real’ which in common parlance is applied to the real of our ordinary consciousness, and which, on the strength of the attribute of such reality falsely ascribed to Brahman, excludes the opposite attribute of unreality, points to the real Brahman, the mere Existence devoid of both the attributes, just as a person extracts by one thorn another that has pierced into his sole, and then, casting aside both, leaves the sole alone. Thus, the definition that ‘Brahman is real’ is faultless.
+
+Brahman defined as Consciousness.
+(Objection)As jñāna (knowledge, consciousness), Brahman may be concerned in an act. Jñāna may mean either that by which something is known, or the very act of knowing. In the former case, Brahman becomes an instrument in the act of knowing, and in the latter He becomes an act. But, properly speaking, Brahman cannot be either. “Partless, actionless, tranquil;”[46] in these words action is altogether excluded. Therefore the definition of Brahman as jñāna is fallacious.
+
+(Answer):—Not so. Like the word ‘real (satya)Ā the word ‘ consciousness (jñāna)’ also is a lakṣana, an indicator. The root, in itself, denotes only a mode of mind (buddhi-vṛtti). Accordingly in the Upadeśa-sahasrī it is said:
+
+“The Ātman’s semblance (ābhāsa) is the agent, and the act of buddhi is the meaning of the root. Both these, combined together without discrimination, form the meaning of the word ‘knows.’ Buddhi has no consciousness, and the Atman has no action; so that, properly speaking, neither of these can alone be said to know.”[47]
+
+The word ‘jñāna’ which denotes primarily the buddhi or mind having consciousness reflected in it, and manifesting some sense-object as sound, touch, and so on, ascribes to Brahman the attribute of cognition, with a view first to exclude inertness and insentiency (jaḍatva) from Brahman and then to indicate the true nature of Brahman as devoid of even that attribute, i. e., as the Pratyagātman (Inner Self), as the Eternal Consciousness. All this has been clearly explained by the Vārtikakāra.[48] The śruti says:
+
+“Sight is indeed inseparable from the seer.”[49]
+
+“As a mass of salt has neither inside nor outside, but is altogether a mass of taste, thus, indeed, has the Self neither inside nor outside, but is altogether a mass of knowledge.”[50]
+
+In these passages the śruti declares that the Self is one Eternal Pure Consciousness, and it is the actionless Self of this nature that is here hinted at by the word ‘jñāna (consciousness) Therefore the definition that Brahman is Consciousness is free from all faults.
+
+Brahman defined as the Infinite.
+(Objection):—The definition that Brahman is the Infinite excludes the three kinds of limitation, so that, it follows that Brahman has the absence of limitation for its attribute. To say, for instance, that there is no pot here on this piece of land is to signify that the piece of land has the absence of a pot for its attribute. Accordingly, the passage cannot point to one Indivisible Essence (akhaṇḍa-eka-rasa).
+
+(Answer):—When limitation of Brahman by a second thing is excluded, even abhāva or non-existence as something distinct from Brahman has been excluded: so that the word ‘infinite’ first predicates of Brahman an association with abhāva or non-existence,—which is itself a product of māyā,—with a view to exclude limitation, and then excluding, on the principle of the kataka dust,[51] even that abhāva, it points only to the One Essence, the One Existence. Thus alone can we explain the śruti which says elsewhere, “Existence alone, my dear, this at first was.” Therefore the definition of Brahman as the Infinite is faultless. Accordingly the Vārtikakāra says:
+
+“As the Śelf is the womb of time and space, as the Self is the All, as nothing else exists, the Supreme Self is absolutely infinite.
+
+“There can be indeed no limitation of the Uncreated Reality by the fictitious. Time and other things (we experience) here are all fictitious, because of the śruti ‘mere creation of speech is all changing form.’”[52]
+
+Other definitions of Brahman.
+On the same principle of construction that has been adopted in interpreting the expression ‘Brahman is real,’ we should construe, as forming each an independent definition, such words as ‘bliss (ānanda),’ ‘self-luminous (svayaw-jyotis),’ ‘full (pūrṇa),’ occurring in the passages like the following:
+
+“Consciousness and Bliss is Brahman.”[53]
+
+“There he becomes the self-luminous Puruṣa.”[54]
+
+“Full is That, Full is This.”[55]
+
+Accordingly, bliss and other attributes should be gathered together in this connection. Such plurality of definitions is due to the plurality of the popular illusions—concerning the nature of Brahman—which have to be removed; and Brahman is not, on that account, of many kinds. It is the Unconditioned (Nir-viśeṣa) alone that all the definitions ultimately refer to.
+
+The principle of the gathering together (upasaṃhāra) of bliss and other defining adjuncts in this connection has been discussed in the Vedānta-sūtras III. iii. n -13 as follows:
+
+(Question):—The Taittirīya-Upaniṣad describes the Supreme Brahman as ‘Bliss,’ ‘Real,’ and so on in the following passages: “Bliss is Brahman;” “Real, Consciousness, Infinite is Brahman.” The question is: Is it necessary or not necessary to take into account these attributes of Brahman when studying the teaching of the Aitareyaka and other Upaniṣads concerning the Supreme Brahman, as contained in such passages as “Consciousness (prajñāna) is Brahman?”[56]
+
+(Prima facie view):—Not necessary, because such attributes are peculiar to the Vidyā (upāsana) inculcated in that particular Upaniṣad, as in the case of the attributes like “the Dispenser of blessings.”—To explain: In the Upakosala-Vidyā, Brahman is spoken of as “the Dispenser of blessings,” “the Dispenser of Light,”[57] and so on, while in the Dahara-Vidyā, He is spoken of as “one of unfailing desires and unfailing purposes.”[58] But the attributes mentioned in the one Vidyā are not to be taken into account in the other. A similar assortment should be made here in the case of ‘bliss’ and other attributes.
+
+(Conclusion):—The two cases are not quite analogous. Since the attributes such as “the Dispenser of blessings” are mentioned where specific courses of contemplation are enjoined (for specific purposes), each group of attributes should be held quite apart from other groups in strict accordance with the injunctions. But the attributes such as ‘ bliss’ are calculated to give rise to a knowledge of Brahman, and, as such, they do not form subjects of injunction. Accordingly, since there is no room at all here for injunction pointing to a particular assortment of attributes, and since all of them alike are calculated to lead to a knowledge of Brahman, they should all be taken into account in determining the essential nature of Brahman.
+
+Brahman is unconditioned.
+That Brahman is unconditioned has been discussed in the Vedānta-sūtras, III. ii. 11-21 as follows:
+
+(Question):—Is Brahman conditioned or unconditioned?
+
+(Prima facie view):—“This Brahman is four-footed:”[59] in such words as these the śruti declares Brahman to be conditioned. “Not gross, not subtle:”[60] in these words the śruti declares Brahman to be unconditioned. Therefore, Brahman actually exists in both ways.
+
+(Conclusion):—It is the Unconditioned that is taught in the scriptures, inasmuch as it is the Unconditioned that other sources of knowledge cannot tell us anything about. On the contrary, Brahman, conditioned as the author of the universe, can be known by a process of inference such as the following: the earth and all other things must have a cause because they are effects. Therefore, when in the upāsana section the conditioned Brahman is presented for contemplation, the śruti only reiterates the nature of Brahman as ascertainable from other sources of knowledge. But that is not the idea concerning the nature of Brahman which the śruti aims, in the main, to inculcate. We should not, however, suppose that Brahman really exists in both ways, as made out respectively by inference and from the śruti. To say that one and the same thing is both conditioned and unconditioned is a contradiction in terms. Thus, inasmuch as the notion that Brahman is conditioned does not constitute the chief aim of this teaching, it must be a mere illusion; and therefore Brahman is in reality unconditioned. It is this Brahman, the One Indivisible Essence, that is referred to in the passage ‘Real, Consciousness, Infinite is Brahman.’
+
+[1]:
+
+i. e., epithets stating the specific attributes of Brahman.—(A)
+
+[2]:
+
+Chhā. Up. 6-1-4.
+
+[3]:
+
+Gauḍapāda-Kārikās i—17.
+
+[4]:
+
+i.e., from the analogy of day.
+
+[5]:
+
+Chhā Up. 7-24-1.
+
+[6]:
+
+i. e., to deny the seeing, hearing, etc., of things beyond the Self.—(Tr)
+
+[7]:
+
+Chhā Up. 6-7-8.
+
+[8]:
+
+Chhā. Up. 6-5-4.
+
+[9]:
+
+Muṇḍ. Up. 2–2–11.
+
+[10]:
+
+there being no source of knowledge, other than śruti, concerning Brahman.
+
+[11]:
+
+Vide Minor Upaniṣads Vol. II. p. 26,
+
+[12]:
+
+As the opponent suggests. Vide ante p. 216.
+
+[13]:
+
+Vide ante p. 238.
+
+[14]:
+
+A non-entity need not be defined simply because it is a non entity.—(A).
+
+[15]:
+
+Vide the Bhāṣya on the Vedānta-sūtras, Vol. I, p. 14 (S. B. E).
+
+[16]:
+
+Maṇḍ. Up. 2.
+
+[17]:
+
+Vide ante pp.247-248.
+
+[18]:
+
+Taitt. Up. 2-1.
+
+[19]:
+
+Ibid. 2-8.
+
+[20]:
+
+Ibid. 2-6.
+
+[21]:
+
+Ibid. 2-1. i. e. as the witness of the buddhi, i. e., again as the Self (Ātman)—(A)
+
+[22]:
+
+Ibid.
+
+[23]:
+
+Therefore Brahman cannot be limited by the Self.—(A)
+
+[24]:
+
+In such passages as “who abides in the Self (Ātman)” etc., Bṛ. Up. 3-7 (Mādhyandina-Śākhā)—(A)
+
+[25]:
+
+That is to say, inasmuch as it could not be set aside, we should understand that the śruti merely reiterates the distinction, as set up by illusion, with a view to teach unity.—(A)
+
+[26]:
+
+The alleged Vedic command being “Let the mind dwell in the thought that ‘thou art That’.”—(A)
+
+[27]:
+
+Bṛ. Up. 3-8-8.
+
+[28]:
+
+The passage here referred to is “Tell me Brahman who is visible, not invisible, the Self (Ātman) who is within all” Bṛ. Up, 3–4–1.– (A).
+
+[29]:
+
+Bṛ. Up. 1-2; 1-4.
+
+[30]:
+
+And as shewn in the Tarka-śāstras or the Sciences of Logic, it is but proper that the Self (Ātman) is an agent—(S)
+
+[31]:
+
+As was done before. Vide ante p. 242.
+
+[32]:
+
+Śvetā. Up. 3-19.
+
+[33]:
+
+Bṛ. Up. 4-3-30.
+
+[34]:
+</details>
+
 <details><summary>मूलम्</summary>
 
 तद्यथाव्याख्यातं ब्रह्म यः वेद विजानाति निहितं स्थितं गुहायाम् , गूहतेः संवरणार्थस्य निगूढा अस्यां ज्ञानज्ञेयज्ञातृपदार्था इति गुहा बुद्धिः, गूढावस्यां भोगापवर्गौ पुरुषार्थाविति वा, तस्यां परमे प्रकृष्टे व्योमन् व्योम्नि आकाशे अव्याकृताख्ये ; तद्धि परमं व्योम, ‘एतस्मिन्खल्वक्षरे गार्ग्याकाशः’(बृ. उ. ३ । ८ । ११) इत्यक्षरसंनिकर्षात् ; ‘गुहायां व्योमन्’ इति वा सामानाधिकरण्यादव्याकृताकाशमेव गुहा ; तत्रापि निगूढाः सर्वे पदार्थास्त्रिषु कालेषु, कारणत्वात्सूक्ष्मतरत्वाच्च ; तस्मिन्नन्तर्निहितं ब्रह्म । हार्दमेव तु परमं व्योमेति न्याय्यम् , विज्ञानाङ्गत्वेन व्योम्नो विवक्षितत्वात् । ‘यो वै स बहिर्धा पुरुषादाकाशो यो वै सोऽन्तः पुरुष आकाशो योऽयमन्तर्हृदय आकाशः’(छा. उ. ३ । १२ । ७) , इति श्रुत्यन्तरात्प्रसिद्धं हार्दस्य व्योम्नः परमत्वम् । तस्मिन्हार्दे व्योम्नि या बुद्धिर्गुहा, तस्यां निहितं ब्रह्म तद्व्यावृत्त्या विविक्ततयोपलभ्यत इति । न ह्यन्यथा विशिष्टदेशकालसम्बन्धोऽस्ति ब्रह्मणः, सर्वगतत्वान्निर्विशेषत्वाच्च । सः एवं ब्रह्म विजानन् ; किमित्याह - अश्नुते भुङ्क्ते सर्वान् निरवशेषान् कामान् काम्यभोगानित्यर्थः । किमस्मदादिवत्पुत्रस्वर्गादीन्पर्यायेण ? नेत्याह - सह युगपत् एकक्षणोपारूढानेव एकयोपलब्ध्या सवितृप्रकाशवन्नित्यया ब्रह्मस्वरूपाव्यतिरिक्तया, यामवोचाम ‘सत्यं ज्ञानम्’ इति । एतत्तदुच्यते - ब्रह्मणा सहेति । ब्रह्मभूतो विद्वान् ब्रह्मस्वरूपेणैव सर्वान्कामान् सह अश्नुते । न तथा यथोपाधिकृतेन स्वरूपेणात्मनो जलसूर्यकादिवत्प्रतिबिम्बभूतेन सांसारिकेण धर्मादिनिमित्तापेक्षांश्चक्षुरादिकरणापेक्षांश्च सर्वान्कामान्पर्यायेणाश्नुते लोकः । कथं तर्हि ? यथोक्तेन प्रकारेण सर्वज्ञेन सर्वगतेन सर्वात्मना नित्यब्रह्मात्मस्वरूपेण धर्मादिनिमित्तानपेक्षान् चक्षुरादिकरणानपेक्षांश्च सर्वान्कामान्सहाश्नुत इत्यर्थः । विपश्चिता मेधाविना सर्वज्ञेन । तद्धि वैपश्चित्यम् , यत्सर्वज्ञत्वम् । तेन सर्वज्ञस्वरूपेण ब्रह्मणा अश्नुत इति । इतिशब्दो मन्त्रपरिसमाप्त्यर्थः ॥
@@ -1622,6 +2651,1012 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Saḥ, he—one who has known Brahman thus; what does he do? Aśnute, enjoys; sarvān, all without any exception; kāmān, desires, i.e. all enjoyable things. Does he enjoy the sons, heavens, etc. in sequence as we do? The text says: No; he enjoys all the desirable things, that get focussed in a single moment, saha, simultaneously—through a single perception which is eternal like the light of the sun, which is non-different from Brahman Itself, and which we called "truth, knowledge, infinite". That very fact is described here as brahmaṇā saha, in identification with Brahman. The man of knowledge, having become Brahman, enjoys as Brahman, all the desirable things simultaneously; and he does not enjoy in sequence the desirable things that are dependent on such causes as merit and demerit, and such sense-organs as the eyes, as does an ordinary man, identified with the worldly Self which is conditioned by limiting adjuncts, and which is a reflection (of the supreme Self) like that of the sun on water. How does he then enjoy? As identified with the eternal Brahman which is omniscient, all-pervasive, and the Self of all, he enjoys simultaneously, in the manner described above, all the desirable things that are not dependent on all such causes as merit etc., and are independent of the organs like the eyes etc. This is the idea. Vaipaścityam means, as (identified with) the intelligent, i.e. all-knowing (Brahman), for that, indeed, is true intelligence which is omniscience. The idea is that, he enjoys in his identity with the all-knowing Brahman. The word iti is used to indicate the end of the mantra.
+
+The entire purport of the chapter is summed up succinctly in the sentence, "The knower of Brahman attains the highest", occurring in the brāhmaṇa portion. And that pithy statement (aphorism) is briefly explained by the mantra (the Ṛg verse). Since the meaning of that very statement has to be elaborately ascertained again, the succeeding text, tasmād vā etasmāt etc., is introduced as a sort of a gloss to it. As to that, it has been said at the beginning of the mantra that Brahman is truth, knowledge, and infinite. The text proceeds to show how It can be truth, knowledge, and infinite. As to that, there are three kinds of infinitude—from the standpoint of space, time, and objects. To illustrate: The sky is unlimited from the point of view of space, for it is not limited in space. But the sky is not infinite as regards time or as regards (other) substances. Why? Since it is a product. Brahman is not thus limited in time like the sky, since It is not a product. A created thing is circumscribed by time, but Brahman is not created. Hence It is infinite from the point of view of time as well. Similarly, too, from the point of view of substances. How, again, is established Its infinitude from the point of view of substances? Since It is identical with all substances. A thing that is different acts as a limitation to another. For when the intellect gets occupied with something, it becomes detached from something else. That, because of which an idea becomes circumscribed, acts as a limit to that idea. To illustrate: The idea of cowhood is repelled by the idea of horsehood; hence horsehood debars cowhood, and the idea (of cowhood) becomes delimited indeed. That limitation is seen in the case of distinct substances. Brahman is not differentiated in this way. Hence It has infinitude even from the standpoint of substances. How, again, is Brahman non-different from everything? The answer is: Because It is the cause of everything. Brahman is verily the cause of all things—time, space, etc.
+
+Objection: From the standpoint of substances, Brahman is limited by Its own effects.
+
+Answer: No, since the things that are effects are unreal. For apart from the cause, there is really no such thing as effect by which the idea of the cause can become delimited. This fact is borne out by another Vedic text which says that "All modifications exist in name only, being supported by mere words; the earth (inhering in the modifications of earth) alone is true" (Ch. VI. 1. 4.); similarly, existence (i.e. Brahman that permeates everything) alone is true (Ch. VI. ii. 1). Brahman, then, is spatially infinite, being the cause of space etc. For space is known to be spatially infinite; and Brahman is the cause of that space. Hence it is proved that the Self is spatially infinite; for no all-pervading thing is seen in this world to originate from anything that is not so. Hence the spatial infinitude of Brahman is absolute. Similarly, temporally, too, Brahman's infinitude is absolute, since Brahman is not a product. And because there is nothing different from Brahman, It is infinite substantially as well. Hence Its reality is absolute.
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+Taitt. Up. 2-4.
+
+[35]:
+
+Ibid. 2-7
+
+[36]:
+
+Chhānd. Up. 7-24-1.
+
+[37]:
+
+Vide ante pp. 245, 246.
+
+[38]:
+
+Vide ante p. 248.
+
+[39]:
+
+The clearing-nut, a seed of the plant Strychnos Potatorum, which being rubbed upon the inside of the water-jars occasions a precipitation of the earthy particles diffused through the water and removes them.
+
+[40]:
+
+Chhā, Up. 6-9-4.
+
+[41]:
+
+Vide ante p. 253.
+
+[42]:
+
+Op. cit. 6-2-1, 2.
+
+[43]:
+
+Taitt. Up. 2-6.
+
+[44]:
+
+Kaṭha. Up. 6-13.
+
+[45]:
+
+Śveta. Up. 6-19.
+
+[46]:
+
+Tait. Up. 2-4.
+
+[47]:
+
+Op. cit. (Verse) xviii. 53-54.
+
+[48]:
+
+Vide ante p. 257.
+
+[49]:
+
+Bṛ. Up. 4-3-23.
+
+[50]:
+
+Ibid. 4-5-13,
+
+[51]:
+
+Vide ante p. 265.
+
+[52]:
+
+Tait. Up. Vārtika, Brahmavallī, 134–135.
+
+[53]:
+
+Bṛ. Up. 3-9-28.
+
+[54]:
+
+Ibid. 4-3-9.
+
+[55]:
+
+Ibid. 5-1-1.
+
+[56]:
+
+Ait. Up. 5-3.
+
+[57]:
+
+Chhā. Up. 4-15-3, 4.
+
+[58]:
+
+Ibid. 8-1-5.
+
+[59]:
+
+Chhā. Up. 3-18-2.
+
+[60]:
+
+Bṛ. Up. 3-8-8.
+
+Having thus explained the nature of Brahman in the first foot (quarter) of the verse which is calculated to unfold the meaning of the aphorism “the knower of Brahman reaches the Supreme,” the śruti proceeds to explain, in the remaining portion of the verse, the nature of the knowledge and of the attainment of the Supreme referred to in the aphorism.
+
+2. “....Whoso knoweth the one hid in the cave in the highest heaven attains all desires together, as Brahman, as the Wise.”
+
+He that knows Brahman—of the nature described above—abiding in the cave in the highest heaven attains all desires without any exception: he enjoys all the pleasures that one may desire, he enjoys them all simultaneously, as one with the Omniscient Brahman.
+
+What it is to know Brahman.
+(Objection):—As one with the knower, the Supreme Brahman cannot be a thing that the knower may seek to attain. And since there is no (knower) other than Brahman, how can it be said “whoso knoweth the one hid in the cave,” and so on?—(S).
+
+If Brahman and the Self be identical, there can be no knower, nothing knowable, no knowledge. How can there be a knowing of Brahman at all?
+
+(Answer):—All statements as to the knowing of Brahman, as to the attainment of all desires, and as to mukti, are figurative. The Vārtikakāra says:
+
+The knower attains the one who is (ever) attained, by the mere cessation of nescience on attaining to the consciousness of the absence (in Brahman) of unreality and other such attributes as have been set up by his ignorance of (the true nature of) Brahman as real etc. Thus alone does a person come to know (Brahman) though already known; thus alone does the Self come to be liberated though already liberated; thus alone does nescience cease to exist though really it never existed. I can swear thrice to it.[1] So, with the vision obscured by agency and other attributes ascribed (to the Self) by avidyā, one fails to see Brahman in His true nature as real, etc., though He is one’s own Inner Self. Wherefore, when on the cessation of avidyā the vision is fully open at all times, one devours away all notions of duality such as the knower, and sees the Inner Self (Pratyagātman)—(S)
+
+Just as a person comes to know that he is the tenth man on hearing the statement “thou art the tenth,”[2] though evidently the knower, the thing known, and knowledge are not really different from one another, so also, in pursuance of the teaching of the śruti, a person may come to know also that he is himself Brahman. So long, however, as he does not know that he himself is Brahman, the illusion that he is a jīva does not cease by the mere knowledge of Brahman (the Cause). He should, therefore, know that one’s own Inner Self ‘hid in the cave’ is identical with Brahman.
+
+The Avyākṛta as ‘the highest heaven.’
+The cave (guhā, from the root ‘guh’—to hide)—the buddhi (the intellect),—is so called because therein are hidden all things, such as the knower, knowledge, and the knowable; or because the human ends, enjoyment and liberation, are therein hidden. In the buddhi is the highest heaven, i. e., the highest ākāśa (lit., the bright one) known as the Avyākṛta, the Undifferentiated. That (the Avyākṛta),[3] indeed, is the highest[4] ākāśa, because of its nearness to ‘Akṣara’ (the Supreme Brahman) as shown in the following passage:
+
+“Here, O Gārgī in this Indestructible One (Akṣara) the ākāśa (Avyākṛta) is woven like warp and woof.”[5]
+
+In so speaking of Brahman being “hid in the cave in the highest heaven,”[6] the śruti refers to the state of things as they are. For, there is no evidence that any one, other than Brahman defined as real, etc., dwells within the buddhi. The devotee, having then (on hearing the teaching of the śruti) completely withdrawn his mind from all things that are not real, etc., enters into what dwells within the mind and realises the Self (Ātman), the Real—(S).
+
+That is to say, on hearing the teaching of the śruti that Brahman, who is devoid of all conditions of cause and effect, lies hidden in the Avyākṛta, the cause of Buddhi, the devotee who belongs to the highest class of the students of Brahma-Vidyā,—i. e., whose mind is turned away from all unreal, insentient and limited objects (which are painful in themselves) completely (i. e., without cheṛṣing the least doubt or misconception regarding their real nature)—first conceives Brahman as the Cause; and then, seeing that all effects as well as their absence (abhāva) are mere illusions having no real existence apart from Brahman, the Cause, and seeing also that Brahman, the Cause, is not distincīt from Brahman who is neither the cause nor the effect, he comes to the conclusion that the Witness of the buddhi is really none other than Brahman who is the Real, Consciousness, the Infinite, and Bliss.—(A).
+
+Thus, with a view to point out the means of realising the unity of Brahman and the Self, the śruti has taught to us—in the words “hid in the cave, in the highest heaven,”—that Brahman who is beyond all causes and effects, who lies in the Avyākṛta,—in the Brahman that abides in the buddhi—as the cause lies in the effect.—(S. & A).
+
+The ‘cave’ is the five kośas (sheaths of the Self) in their aggregate. So we have elsewhere said:
+
+“Behind the physical body there is prāṇa; behind prāṇa, there is manas; behind that again is the agent (kartṛ); behind this again is the enjoyer (bhoktṛ). This series is the cave.”[7]
+
+The Avyākṛta, the cause of these five kośas, is here spoken of as the ‘highest heaven.’ The nature of the Avyākṛta has been described by those who are acquainted with the tradition as follows:
+
+“The nescience concerning Ātman, with a semblance of consciousness in it, is the Avyākṛta, the cause of the two bodies (the gross and subtle bodies, the sthūla and sūkṣma śarīras).”
+
+And the śruti also shews—in the words “That, verily, the Avyākṛta then this was.”[8]—that, before evolution, this whole universe was the Avyākṛta. To be the Avyākṛta is to be in an unmanifested condition. On account of Its similarity to ākāśa in so far as both are alike incorporeal (amūrta), the Vājasaneyins speak of the Avyākṛta as ākāśa in the Akṣara-Brāhmaṇa, where Gārgī puts a question and Yājñavalkya answers:
+
+(Question):—“In what is the ākāśa (Avyākṛta) woven, like warp and woof?”[9]
+
+(Answer):—“Here, indeed, in the Akṣara, O Gārgī, is the ākāśa woven like warp and woof.”[10]
+
+As the cause of the five elements of matter (including ākāśa commonly so called, the air, and so on) this (Avyākṛta) ākāśa is the highest. The Supreme Brahman abides in this highest ākāśa. It is no doubt true that the universe including the Avyākṛta and the five elements abides in the imperishable Supreme Brahman called Akṣara, since the universe is superimposed upon Him who is the basic reality underlying all. Still, the buddhi (intellect) of the seeker of knowledge (realisation) dismisses from its view all external objects of sense (sound, etc.,) and entering within through the annamaya and other kośas up to the Avyākṛta, it realises the true nature of Brahman as transcending the universe. It is, therefore, from the standpoint of the one who seeks realisation, that Brahman is spoken of as though He were abiding in the Avyākṛta, here spoken of as “the highest heaven.”
+
+Or, [11]the words ‘cave’ and ‘heaven’ may be construed as put in apposition to each other. Then the ‘cave’ is the Avyākṛta-ākāśa itself; and being the Cause and the subtlest, the Avyākṛta, too, has all things contained within It in the three times (past, present, and future). Within this cave of the Avyākṛta, Brahman lies hidden.
+
+Such is the construction put upon this part of the passage by some commentators.—(A).
+
+They construe ‘cave’ and ‘heaven,’ as we have seen, in two ways: (1 ) as vyadhikaraṇa, referring to two distinct things, to buddhi and (Avyākṛta) Brahman respectively, whereof the latter is located as it were in the former, as the cause (such as clay) is located (i. e., is constantly present) in all its effects (such as pot); (2) as samānādhikaraṇa, as referring to one and the same thing, the Avyākṛta Brahman being the cave wherein all things are contained, as the effcets are all contained in the cause.—(Tr).
+
+The akasa of the heart as the ‘highest heaven.’
+Now Śaṅkarāchārya proceeds to give what he considers to be a better interpretation:—(A).
+
+But it is proper to understand by “the highest heaven” the heaven or ākāśa[12] of the heart, inasmuch as ‘the heaven’ is intended as vijñāna-anga, as an aid to the realisation or immediate knowledge (of Brahman). That the ‘heaven’ or ākāśa of the heart is the highest is clear from another passage of the śruti which says:
+
+“And the ākāśa which is around us is the same as the ākāśa which is within us; and the ākāśa which is within us, that is the same as the ākāśa which is within the heart.”[13]
+
+The (material) ākāśa in the heart is supreme when compared with the ākāśa outside the heart. It is the ākāśā wherein the buddhi rests.—(S)
+
+The thumb-sized ākāśa which, as all know, exists within the heart-lotus is itself spoken of as ‘the highest heaven.’ It is but proper to speak of the ākāśa in the heart as the highest one when compared with the ākāśa outside the body and the ākāśā within the body, inasmuch as the ākāśa within the heart is the seat of the samādhi and the suṣupti states of consciousness which are free from all pain, whereas the other two are seats of the jāgrat (waking) and svapna (dream) states of consciousness. In that ākāśa lies the ‘cave,’ the buddhi, so called because the triple consciousness—comprising the knower, knowledge and the known,—as well as the jīva’s enjoyment and liberation caused respectively by illusion and discrimination, are located in the buddhi.
+
+In the material ākāśa of the heart lies the buddhi (the understanding); and in the buddhi dwells Brahman; i. e., Brahman is manifested in the buddhi.—This interpretation of the passage stands best to reason. For, then, it amounts to saying that as one with the Seer,—with the Witness, with the Self,—Brahman is the Immediate (aparokṣa). Otherwise, i. e., if the passage be interpreted to mean that Brahman dwells in the Universal Being (Samaṣṭi), i. e., in the Avyākṛta or Māyā, it would follow that Brahman is remote (parokṣa). Then, owing to its remoteness, the knowledge thus imparted cannot remove the illusion of saṃsāra which is a fact of immediate perception. Because the śruti intends to teach that, as one with the Seer or the Immediate Consciousness within, Brahman is immediate, dwelling in every one’s own heart, therefore we should understand that the ākāśa of the heart is the ‘heaven’ here spoken of. Then alone can the śruti impart to us an immediate knowledge of Brahman.—(A)
+
+Brahman ‘hid in the cave’ is one’s own Self.
+In this ‘heaven’ of the heart there is the cave, the buddhi or understanding; and there (in the cave) is Brahman hidden; which means that Brahman is clearly perceived through the vṛtti or state of the buddhi. In no other manner,[14] indeed, can Brahman be related to any particular time or place, inasmuch as He is present everywhere and devoid of all conditions.
+
+The Self (Ātman) is spoken of as lying in the buddhi because the idea that the Self is the doer and the enjoyer has arisen from His contact with matter (i. e., with the antaḥ-karaṇa, the inner sense, the buddhi), or because Brahman is perceived through the state (vṛtti) of the buddhi free from Tamas and Rajas, as the śruti elsewhere says “By manas alone can Brahman be seen.”[15] The buddhi is spoken of as a cave because those who have turned their mind inward see Brahman quite hidden in the buddhi, beset with kāma and avidyā.—(S).
+
+Brahman is said to be hidden in the buddhi because it is in the buddhi that Brahman is perceived. It is, indeed, there that Brahman dwells as the Inner Self. Though Brahman is one’s own Self, He is not perceived by those whose minds are directed outward, veiled as He is by kāma, avidyā and so on. But He is perceived by those whose minds are turned inward, since in their case the veil of kāma and avidyā is torn away.
+
+With a view to remove the duality involved in the idea that the Supreme Brahman is knowable by the knower, the śruti here teaches that the Knowable is “in the cave in the highest heaven,” i.e., in the knower.[16]—(S).
+
+(Objection):—If jīva and Brahman, the knower and the Knowable, were identical, then, since jīva is a saṃsārin, it would follow that Brahman also is a saṃsārin, and then nobody would seek to attain Brahman.—(A).
+
+(Answer):—He who has been all along treading the path of ends and means, enters at last, in his own Self, the Supreme, who is altogether unrelated to ends and means.—(S).
+
+That is to say, the jīva, the saṃsārin, who has all along been acting with the hope of attaining svarga and other objects of desire by means of sacrificial rites, realises at last as one with his own Self the Supreme Brahman, who is neither an end nor a means. When even the saṃsārin thus ceases to be a saiṇsārin, where is room for the objection that our interpretation makes Brahman a saṃ-sārin by speaking of His identity with jīva who is a saṃ-sārin.—(A).
+
+Attainment of the Supreme Bliss.
+What of him who thus realises Brahman?—He enjoys all desires, i.e., all desirable pleasures, without any exception. Does he enjoy them alternately one after another as we enjoy sons, svarga, and the like? The śruti answers: No; simultaneously he enjoys them all amassed together at one and the same moment in one single consciousness, which, like the sun’s light, is eternal and inseparate from the true nature of Brahman, and which we have described as Real, Consciousness and Infinite. This is the meaning of the words “together, as Brahman.” The enlightened sage becomes Brahman; and, as Brahman Himself, he enjoys all pleasures simultaneously, not like the man of the world who enjoys pleasures one after another,—his true Self being limited by an upādhi and so forming a mere reflection as it were like the sun’s image in water, and partaking of the nature of saṃsāra, while his pleasures are dependent on dharma and other causes, on the eye and other sense-organs.—How then (does he enjoy the pleasures)?—In the manner mentioned above: he enjoys all pleasures simultaneously, as be is identical, in his true essential nature, with Brahman the Omniscient, the Omnipresent, the Universal Being; while his pleasures are not dependent on dharma and other causes, or upon the eye and other sense-organs.—‘ The wise’ means ‘the omniscient.’ Indeed, nothing short of omniscience can be properly called wisdom. Himself being omniscient and Brahman, he enjoys all pleasures. The word ‘iti’ (in the original = thus), added to the mantra at the end, is intended to mark the close of the mantra quoted.
+
+So long as the consciousness of agency remains, there can be no enjoying of all pleasures at one moment. Accordingly the śruti says that he enjoys them all as Brahman. If the śruti be interpreted to mean that he enjoys all the pleasures along with Brahman,—thus implying duality,— then Brahman would not be one with the Inner Self. It is not even possible to think that the Supreme Brahman, defined as “Real, Consciousness, Infinite” is external to the Self. Since the word ‘saha’ is a mere particle,[17] it cannot be contended that the word means ‘along with’ and nothing else. So, the passage means that the sage who has known Brahman enjoys all pleasures simultaneously. When all that is unreal, etc., has been removed by the right knowledge of Brahman, there exists nothing else except the Self (Ātman). Accordingly, as Brahman, the wise, the sage attains all pleasures at one and the same moment. Nothing else besides the Inner Self is found abiding within the cave of the heart. Wherefore, to him who has realised Brahman (defined as Real, Consciousness, Infinite), Brahman is the same as the Inner Self and none other. To shew that there exists none to be known and attained other than the wise man himself, ‘Brahman’ and ‘the wise’ are grammatically put in apposition to each other, thus denoting that the two words refer to one and the same thing. By the one consciousness which admits of no sequence, he comprehends all pleasures occurring in a sequential order, as the śruti elsewhere says:
+
+“But as to the man who does not desire, who, not desiring (and) freed from desires, is satisfied in his desires, or desires the Self only,” etc.[18]
+
+At the beginning, at the end, and in the middle, the minds working in all the innumerable bodies are indeed permeated by the one undifferentiated Consciousness experiencing none separate from the Self. Since the knower of Brahman has attained all desires, which are the stimuli of all kinds of activity, he no longer enters on any pursuit whatever, for want of a motive. Avidyā is the source of all desires, and all activities grow out of desires. Activity gives rise to Dharma and Adharma, and these give rise to the body which is the seat of evil. Therefore, in the case of the wise sage, immediately on the destruction of avidyā follows a complete cessation of all the phenomena (of mind) which are the main-springs of all activity.—(S).
+
+In the words “he attains all pleasures,” etc., the śruti explains what the attainment of the Supreme is which was spoken of in the aphorism. The knower of Brahman attains simultaneously all pleasures experienced by all beings of life. The man without the knowledge puts on, one after another, bodies of different kinds as the result of his own actions (karma); and then, in the form of jīva,—a reflection of his own true Self caused by his connection with the upādhi, like the sun reflected in water,—he enjoys pleasures through the eye and other sense-organs as the Vārtikakāra has explained above.
+
+(Objection):—A mantra in the Muṇḍaka-Upaniṣad declares the existence of two sentient entities in the body, in the following words:
+
+“Two beauteous-winged companions, ever mates, perch on the self-same tree; one of the twain devours the luscious fruit; fasting, the other looks on.”[19]
+
+Of the two, it is the jīva, the enjoyer,—limited by the upādhi and forming as it were a reflection of the true Self, and having only one body—who comes by enjoyment; whereas it is by the Witness, the non-enjoyer, the Absolute Consciousness called Brahman, who, as free from all upādhis, is present everywhere,—it is by Him that the whole world of objects of enjoyment is illumined. This is common to the wise and the ignorant alike. Under such circumstances, we ask, on what special ground is it spoken of as the result attained by the wise man?
+
+(Answer):—We answer: the wise man, realising that Brahman who illumines all objects of enjoyment is one with himself in his true nature, feels quite happy. But the ignorant man does not feel in that way.
+
+(Objection):—Just as the pleasures of all beings are illumined by the consciousness of Brahman, so, too, all the miseries of all beings may be illumined by that consciousness. By this consciousness of the miseries, the wise sage may also feel pain.
+
+(Answer):—No, because of the absence of all taint of misery in Brahman, the Witness. Accordingly, the Kaṭhas read:
+
+“Just as the sun, the eye of all the world, is not besmirched with outer stains seen by the eyes; so, that one inner Self of all creation is never smeared with any pain the world can give, for it standeth apart.”[20]
+
+(Objection):—Neither is Brahman affected by happiness any more than by misery.
+
+(Answer):—True. Brahman is not affected by happiness. But bliss is the very nature of Brahman, as the śruti declares:
+
+“Bliss is Brahman, he knew.”[21]
+
+“Consciousness and Bliss is Brahman.”[22]
+
+Though Bliss is the very nature of Brahman, it puts on the form of a sensual pleasure (viṣayānanda) when limited by a state of mind (chitta-vṛtti). In his longing pursuit after an object of desire, a man feels miserable on failing to obtain it; but when at any time that object is obtained in virtue of a past merit (puṇya), his longing for it ceases, and then his mind is turned inward and thrown into a peculiar sāttvic state (vṛtti). The mind in that state comprehends a portion of Brahman’s Bliss within, and this limited Bliss is called viṣayānanda, the sensual pleasure.
+
+This is the meaning of the Bṛhadāraṇyaka when it says:
+
+“This is His highest bliss. All other creatures live on a small portion of that bliss.”[23]
+
+It is these sensual pleasures (viṣayānanda)—those small bits of Brahman’s Bliss snatched by the sāttvic vṛttis and experienced by all living beings from Brahmā (the Fourfaced) down to the plant—which are here referred to by the śruti in the words “he attains all desires”. “Desire” here means that which is desired. It is pleasures, not miseries, that are desired by all beings of life. The Brahmavid, the person who has realised Brahman, disregards, in virtue of his right knowledge, all limitations in these pleasures which are due to the vṛttis or states of mind; and then he realises as Brahman that residual essence which has been thus liberated from all limitation and whose essential nature is Bliss and Bliss alone. Then, he feels happy in the perennial thought that all that is worth achieving has been achieved and that all that is worth attaining has been attained. It is this happiness which distinguishes the wise sage from the ignorant.
+
+[1]:
+
+i. e., I assert this on the authority of the scriptures which say “One alone without a second” and so on—(A).
+
+[2]:
+
+Vide ante the note on page 206.
+
+[3]:
+
+Here follows the reason why ākāśa ṭvyoman) is interpreted to mean the Avyākṛta, not the element of matter known as ākāśa—(A).
+
+[4]:
+
+The material ākāśa is low in comparison with the Avyākṛta; the latter may, therefore, be spoken of as the highest ākāśa,—(A)
+
+[5]:
+
+Bṛ. Up. 3-8-U.
+
+[6]:
+
+i. e., in the Avyākṛta. The Avyākṛta is Brahman unknown (ajñāta). When removed by ignorance from the Self, i. e., when unrecognised as one with the Self, Brahman is called the Avyākṛta and forms the Cause of.tho whole universe.— (A)
+
+[7]:
+
+Vedānta-Panchadaśī, 3-2,
+
+[8]:
+
+Bṛ. Up. 1-4-7.
+
+[9]:
+
+Ibid. 3-8-7,
+
+[10]:
+
+Bṛ, Up. 3–8–11.
+
+[11]:
+
+i. e., instead of construing ‘cave’ and ‘heart’as Vyadhikaraṇa, as referring to two distinct things, one being located in the other.—(A.)
+
+[12]:
+
+i. e., the material (bhūta) ākāśa enclosed in tbe heart.—(A).
+
+[13]:
+
+Chhā. Up. 3-12-7,8,9.
+
+[14]:
+
+than as being clearly perceived through the buddhi.— (A)
+
+[15]:
+
+Bṛ. Up. 4-4-19,
+
+[16]:
+
+i. e., again, that Brahman is the same as the Witness and no more, and that the Witness is the same as Brahman and no more.— (A).
+
+[17]:
+
+A particle (nipāta) can have more meanings than one.—(Ā)
+
+[18]:
+
+Bri. Up. 4–4–6,
+
+[19]:
+
+Op. cit. 3–1–4.
+
+[20]:
+
+Kaṭha-Up. 5–11.
+
+[21]:
+
+Taitt-Up. 3–6.
+
+[22]:
+
+Bṛ-Up. 3–9–28.
+
+[23]:
+
+Op. cit. 4–3–32.
+
+The relation of the sequel to the foregoing.
+The subject-matter of the whole vallī (Book II), expressed in an aphoristic form in the Brāhmaṇa passage (Chapter II) “The knower of Brahman reaches the Supreme,” has been briefly explained in the mantra (Chaps. Ill and IV). Again with a view to determine at greater length the meaning of the same passage, the śruti proceeds with the sequel which forms a sort of commentary thereon.
+
+Mantra and Brāhmaṇa.
+The Veda consists of two portions, Mantra and Brāhmaṇa.[1] The Brahmavallī[2] falls under the category of Brāhmaṇa. Brāhmaṇa again is eight-fold. And the eight varieties of Brāhmaṇa are enumerated by the Vājasaneyins[3]: as follows:
+
+1. Itihāsa or story—“Bhṛgu, the son oī Varuṇa, once approached his father Varuṇa,”[4] and so on.
+
+2. Purāna (cosmogony):—the portion treating of sarga and pratisarga, primary and secondary creations: such as “That from which all these creatures are born,” etc.[5]
+
+3. Vidyā or Upāsana:—the contemplations, such as are enjoined in the words “Whoso should contemplate these great conjunctions thus declared,” etc.[6].
+
+4. Upaniṣad or instruction in the secret wisdom:—In the Lesson XI (Exhortation) in the Śikṣāvallī, it has been said “This is the secret of the Vedas.”[7]
+
+5. Ślokas or verses:—such as those to be quoted in the sequel of this Book, Ānanda-vallī.
+
+6. Sūtra or aphorism—such as “the knower of Brahman reaches the Supreme.”[8]
+
+7. Anuvyākhyāna or a short succinct gloss, such as “Real Consciousness, Infinite is Brahman,” etc.,[9] where the words of the sūtra are succinctly explained one after another.
+
+8. Vyākhyāna or a clear exhaustive exposition of that point in the anuvyākhyāna which needs further explanation. The passage forming the text ' of the present chapter is a Vyākhyāna, because of the evolution (sṛṣṭi) being described there with a view to explain how Brahman is infinite as declared in the Anuvyākhyāna. So the Vākyavṛttikāra says:
+
+“Do thou know That which the śruti (first) declares to be infinite, and to prove whose infinitude the śruti then says that the universe is evolved from it.”
+
+The evolution which will serve to shew that Brahman is infinite, the śruti describes as follows:
+
+3. From That, verily,—from This Self—is ākāśa (ether) born; from ākāśa, the air; from the air, fire; from fire, water; from water, earth; from earth, plants; from plants, food: from food, man.
+
+Brahman is absolutely infinite.
+Now, in the beginning of the mantra it has been said “Real, Consciousness, Infinite, is Brahman”. How can Brahman be real and infinite?
+
+It has been taught in the mantra that one’s own Self is Brahman who is the Real, Consciousness, and the Infinite; who is beyond the five kośas; who is the Fearless; who is described in the śāstras as invisible” and so on. Then the question arises, how can Brahman be such? —(S) That is to say, like all things which are marked by the threefold limitation, Brahman is also a thing divided from other things, and like them He must be finite, unconscious and unreal. How can Brahman be the Real, Consciousness, and the Infinite?—(A)
+
+We answer:[10] Brahman is infinite in three respects—in respect of time, in respect of place, and in respect of things respectively. Ākaśa for example, is infinite[11] in space; for, there is no limit to it in space. But Ākāśa is not infinite either in respect of time or in respect of things.—Why?—Because it is an effect (kārya).[12] Unlike ākāśa, Brahman is unlimited even in respect of time, because He is not an effect. What forms an effect is alone limited by time. And Brahman is not an effect and is therefore unlimited even in respect of time. So, too, in respect of things.—How is He infinite in respect of things?—Because He is inseparate from all. That thing, indeed, which is seperate from another forms the limit of that other; for, when the mind is engaged in the former, it withdraws from the latter. The thing which causes the termination of the idea of another thing forms the limit of that other thing. The idea of the cow, for instance, terminates at the horse; and because the (idea of) cow thus terminates at the horse, the cow is limited, finite. And this limit is found among things which are separate from one another. There is no such separation in the case of Brahman. He is therefore unlimited even in respect of things.
+
+Here one may ask: How is Brahman inseparate from all?—Listen. Because He is the cause of all things. Brahman, indeed, is the cause of all things,—time, ākāśa, and so on.
+
+(Objection):—Then Brahman is limited by other things, in so far as there are other things called effects.
+
+(Answer):—No, because the things spoken of as effects are unreal. Apart from the cause, there is indeed no such thing as an effect really existing, at which the idea of the cause may terminate; and the śruti says:[13] “(All) changing form (vikāra) is a name, a creation of speech,” etc. (vide ante p. 241). So, in the first place, as the cause of ākāśa, etc.,[14] Brahman is infinite in space; for, it is admitted by all that ākāśa is unlimited in space. And Brahman is the cause of ākāśa. From this it may be concluded that (Ātman) is infinite in respect of space. Indeed an all-pervading thing is never found to arise from that which is not all-pervading. Hence the Ātman's absolute infinitude in point of space. Similarly, not being an effeét, Ātman is infinite in point of time; and owing to the absence of anything separate from Him, He is infinite in respect of things. Hence His absolute reality.
+
+Since thus the threefold infinitude of Brahman and the unreality of all causes and effeéts have to be clearly shewn in the sequel, we should understand that it is the true nature of Brahman as real, etc., which the śruti expounds in the sequel by way of describing the evolution of the universe, and that the evolution does not form the main subject-matter.—(S. & A.).
+
+Identity of Brahman and the Self.
+“From That”: ‘That’ here refers to Brahman as described in the original aphoristic expression. “From This Self”: ‘This’ here refers to Brahman as subsequently] defined in the words of the mantra. From Brahman who has been first referred to in the aphoristic passage of the Brāhmaṇa section and next defined in the words “Real, Consciousness, Infinite is Brahman,”—from Him, from Brahman here, from Him who is spoken of as the Self (Ātman), is ākāśa born.— Brahman is indeed the Self of all, as the śruti elsewhere says “That is real, That is the Self.[15] And thus Brahman is Ātman.—From Him, from Brahman who is here in us as our own Self, is ākāśa born.
+
+Since in the words ‘the knower of Brahman reaches the Supreme,’ the śruti tells us that by mere knowledge of Brahman one attains Brahman; and since the word ‘wise’ in the expression “as Brahman, the wise,”is put in apposition to ‘Brahman,’ thus showing that Brahman and the wise man are one and the same, we understand that the Self and Brahman are identical. And in the passage we are now construing, ‘That’ and ‘This’ are put in apposition to each other; so that, here also, the śruti evidently implies the identity of Brahman and the Self. Indeed the word ‘Self’ does not primarily denote anything other than our own Inner Self. “From me all this is born; in me it is dissolved in the end; alone I support all this:” these words of the scripture also, speaking of the Self as the cause of the universe, point to the identity of the Self and Brahman, since there cannot be two causes of the universe.—(S).
+
+The Thing spoken of as ‘Brahman’ and ‘Supreme’ in the aphorism is here referred to by the word ‘That’ signifying remoteness. And the Thing spoken of—as ‘Real’ etc., and as ‘hid’—in the verse just preceding the passage we now interpret and forming a sort of commentary on the aphorism is here referred to by the word ‘This’ signifying proximity or immediateness. ‘Verily’ shews certainty. These three words imply that the Thing spoken of in the aphorism and the Thing spoken of in the verse are one and the same.
+
+Or,—the word ‘That’ denoting remoteness (parokṣa) points to the Thing in Its aspect as Brahman which is revealed by Śruti. The word ‘verily’ signifies that such Brahman is declared in all Upaniṣads. The word ‘this’ implying immediateness (pratyakṣa) denotes the aspect of the Thing as one’s own immediate consciousness. To make this clear, the word ‘Self’ is used. The words ‘That’ and ‘This,’ put in apposition to each other and referring to one and the same thing, imply oneness (tādātmya) of the Self and Brahman. It is this oneness that is signified in the preceding verse by the words ‘Brahman’ and ‘wise’ being put in apposition to each other and thus referring to one and the same thing.
+
+Brahman is the material cause of the universe.
+That the Supreme Brahman who is the Inner Self of all living beings is the prakṛti or material out of which the ether (ākāśa), air, and all other born things are made is denoted by the ablative-case-termination ‘from.’ Pāṇini says that the ablative denotes the prakṛti, the material, of which the thing that is born or comes into being is made up. “Ākāśa is born:” this means that ākāśa passes through birth, is the agent in the act of being born or coming into being. So, the ablative termination signifies that Brahman is the upādāna-kāraṇa, the material cause, of ākāśa. ‘Prakṛti’ literally means that of which the effect is essentially made, and it therefore denotes the material cause, such as clay. It is true that even the potter, the efficient cause, has a share in producing the pot; still, in the production thereof, the potter’s share is not so important. The potter, indeed, is not constantly present in the pot produced, in the same way as clay is present. Thus, because of the importance of its share in the production of the effect, the upādāna or material cause alone is meant by the word ‘Prakṛti.’
+
+(Objection):—It is Māyā, not Brahman, that is the material cause of the universe. So the Śvetāśvataras read:
+
+“Māyā, indeed, as prakṛti man should know, and as the owner of Māyā the Mighty Lord.”[16]
+
+(Answer):—The objection has no force, because Māyā is only a śakti or power of Brahman and as such has no independent existence. That Māyā is only a śakti or power of Brahman is declared in the same Upaniṣad as follows:
+
+“Of Him is no result, no means of action; none like to Him is seen, none surely greater. In divers ways His power (śakti) supreme is hymned, His wisdom (and) His might dwell in Himself alone.”[17]
+
+“Such men, by art of meditation, saw, in its own modes concealed, the power of the Divine.”[18]
+
+No śakti or power can ever indeed detach itself from its seat (āśraya) and remain independent. Therefore, to say that Māyā, which is a power, is the prakṛti is tantamount to saying that Brahman who possesses that power is the prakṛti. The word ‘Ātman’ in the ablative case here refers to the Paramātman (Supreme Self), the Maheśa (Mighty Lord), the Māyin ("possessor of the Māyā), the prakṛti of the Universe. From Him, from the Paramātman who is the Māyin, ākāsā was born. That is to say, it is the Paramātman Himself that is manifested in the form of the ākāśa, air, etc.
+
+The three Theories of Creation.
+The upādāna or material cause such as clay gives rise to a pot which is quite distinct from clay. The material cause such as milk is itself transformed into curd. The material cause such as a rope, combined with ignorance, turns out to be a serpent. The philosophers of the Nyāya school declare, on the analogy of clay and pot, that the universe comprising earth and so on is newly created out of atoms, (paramāṇus); whereas the Sāṅkhyas declare, on the analogy of milk and curd, that the Pradhāna composed of the guṇas,—Sattva, Rajas, and Tamas,—transforms Itself into the universe composed of Mahat, Ahaṅkāra, etc. But the Vedāntins declare, on the analogy of rope and serpent, that Brahman Himself, the One Partless Essence, the Basic Reality underlying the whole imaginary universe, puts on, in virtue of His own Māyā, the form of the universe. Of these three theories, the theory of creation and the theory of transformation, the Ārambha-vāda and the Pariṇāma-vāda, have been refuted in the Sārīraka-Mīmāmsā (the Vedānta-sūtras).
+
+How far the Nyāya theory is right.
+How then, it may be asked, to explain the theories propounded by the two great Ṛṣis, Gautama and Kapila? We answer thus: The two theories have been propounded to help the dull intellects and refer to secondary or minor evolutions (avāntara-sṛṣṭis). The Great Īṛṣi, Gautama, taught the creation of earth, etc., out of the atoms, with a view to impart instruction concerning jīva and Īśvara to him who, following the views of the Lokāyatas or materialists, identifies himself with the body; who, not knowing that there is a self distimft from the body and going to svarga or naraka, does not observe the Jyotiṣṭoma and other sacrificial rites; and who, not knowing that there exists Īśvara whom he should worship, does not practise the contemplation of Īśvara which leads him to Brahma-loka. Ākāśa, time, space, and atoms having been once evolved from the Supreme Brahman, the First Cause, the process of further evolution from that point may correspond to the account given by Gautama and others of his school. How is the Vedāntin’s theory violated by it? So far, the Māyā theory is not vitiated by it, inasmuch as Gautama’s false theory—false because it is dṛśya, an object of consciousness external to the Self—has been generated by the very Māyā which gives rise to the illusion of saṃsāra of wonderful variety in all beings of life from Brahmā down to plants.
+
+How far the Sāṅkhya theory is right.
+On the same principle,—it may perhaps be urged,—the Evolution described in the Vedānta (Upaniṣad) is also an illusion. We admit that it is an illusion, and it is the very objedt of the Vedānta to teach that the whole creation is an illusion. Just as Gautama’s endeavour is to teach to the duller intellects (mandādhikārins) that there is a soul distinct from the body who is the doer of actions and who is capable of going to svarga, so the great sage, Kapila, taught the Sāṅkhya-śāstra with a view to impart to men of average intellect (madhyamādhikārins) a knowledge of the Conscious Ātman,—the mere Witness, free from agency and attachment of every kind,—and thus to prepare them for Brahma-jñāna. In the Sāṅkhya-śāstra, Evolution in some of its later stages prior to the Evolution of atoms is described in order to enable the student to distinguish between Chit and Achit, Spirit and Matter. Where there is Brahman alone who is the One Partless Essence, Māyā sets up two distinct things such as chit (sentient) and jaḍa (insentient), sets up many individual souls distinct from one another, and sets up Guṇas such as Sattva, Rajas, and Tamas. The subsequent process of evolution may correspond to the account given in the Sāṅkhya system.
+
+Similarly, the Śaivāgamas treat of the evolution of eleven tattvas or principles prior to the evolution of the twenty-five described in the Sāṅkhya, with a view to clear the conception of Īśvara, the object of all worship.
+
+All accounts of Evolution contribute only to a knowledge of Brahman.
+The Śruti, however, has here described just a little of the Evolution beginning with ākāśa, only by way of illustration. An exhaustive description of the evolution is indeed impossible and is of no avail. This description of evolution is intended as a means to the knowledge of Brahman, and this purpose is served by a description of even a part of the evolution. That the evolution serves as a means to the knowledge of Brahman is declared by Gauḍapādāchārya in his memorial verses on the Māṇḍūkya-upaniṣad as follows:
+
+“Evolution as described by illustrations of earth, iron, sparks of fire, has another implication; for, they are only means to the realisation of the Absolute; there being nothing like distinction.”[19]
+
+No contemplation or knowledge of evolution in itself is declared anywhere as a means to a distinct end. Nowhere does the sṛuti say “Let a man contemplate evolution;” or “the knower of evolution attains to well-being.” Hence it is that all accounts of evolution given in the śruti, the śmṛti, the āgama, and the purāṇa have been accepted by the Vārtikakāra:
+
+“By whatever account (of evolution) a knowledge of the Inner Self (Pratyagātman) can be imparted to men, that here (in the Vedic Religion) is the right one; and there is no one (process)fixed for all.”[20]
+
+There can be no rule that, of the various dreams seen by many, a certain one alone should be accepted and not the rest. Let us not discuss more, lest we may say too much.
+
+Unreality of Evolution.
+Seeing that Brahman is inseparate from all, changeless, one, neither the cause nor the effect, it is not possible to maintain that evolution takes place in the Supreme Brahman Himself. All things other than Brahman should— because of that very fact of their being other than Brahman—be regarded as effects. And since Bahman is not the cause,[21] there can be no cause of evolution. If the cause of evolution lies in the very essential nature of Brahman, then since Brahman’s presence is constant, the universe must be constant,—which cannot be; for (every thing that is born has its birth in time and space, and) there cannot be another time and another space in which that time and that space can have their birth.—(S).
+
+Evolution (of the universe from Brahman) was not (in the past), because Brahman is not of the past; and Brahman was not of the past because He is the cause of time.—(S) That is to say, Brahman, the alleged creator, is unrelated (asanga) to anything else and is therefore unrelated to the time past. And unlike pots, etc., Brahman is not conditioned or limited by time. Such association with time as is implied in the statement that He is the cause of time is a mere maya. —(A). And the evolution (of the universe from Brahman) will not take place in the future, since (Brahman) is not of the future; and He is not of the future because no change can ever arise in Brahman. Evolution does not take place in the present because Ātman is ever secondless and immutable. Therefore, from the standpoint of the real state of things, the evolution of the universe from Brahman never was, nor is, nor is yet to be. It is quite as meaningless to speak of the evolution as having taken place in the past or as taking place now or as yet to take place in the future, as it is meaningless to speak of an atom as a camel. Therefore avidyā alone is the cause of the evolution.—(S.)
+
+The universe, again, must have been existent or nonexistent as such before its birth. It could not have been non-existent, since then it could have no cause. If the universe were non-existent, how could there have been that relation between it and the cause, in virtue of which the universe should come into being? Neither could the universe have existed as such prior to its birth; for there would be nothing new in the effect. Moreover, birth, destruction and other changes to which all things in the universe are subject cannot themselves be subject to birth, destruction and so on, and must therefore be eternal and immutable; for, to speak of the birth of birth involves the fallacy of infinite regress (anavasthā): which is absurd.—(S&A)
+
+As the triple time (past, present and future) has its origin in avidyā, it cannot be the cause of the universe. For the same reason, neither Karma nor Devas, nor Īśvara, nor anything else can be the cause. The birth of the universe, its continuance (sthiti) and its dissolution, all these occur every moment. The śruti indeed declares that the creator (kartṛb generates the universe by his mind and acts. As a moon is generated by the eye-desease called timira, so is akaśa born of Brahman tainted with avidyā, which has neither a beginning nor a middle nor an end. What is thus evolved cannot stand even for a single moment: whence its permanence? To the deluded vision it appears permanent like the serpent generated by avidyā out of the rope. He who is attacked by the eye-desease (timira/ thinks of the moon-light born of it as something external to himself; similarly one looks upon the (universe) evolved (out of the Self) as distinct from the Self—(S).
+
+Ākāśa.
+Ākāśa is that thing which has sound for its property and which affords space to all corporeal substances.
+
+The ākāśa thus evolved out of the material cause (upā-dāna)—namely, Brahman combined with Māyā,—partakes of the nature of both Brahman and Māyā. Brahman has been described as Real, and this means that Brahman is Existence; for, having started with the words “Existence alone, my dear, this at first was,” the śruti concludes “That, the Existence, is Real.”[22] Ākāśa partakes of (the nature of Brahman as) Existence, inasmuch as it presents itself to our consciousness as something existing. Māyā means wonder; for, when houses, mountains, etc., are swallowed by a juggler, people say “this is māyā.” Just as the appearance of a reflected image of the vast expanse of heaven in an imporous mirror of solid bell-metal is a wonder, so the appearance of ākāśa in Brahman is a wonder, it being inconceivable how ākāśa can make its appearance in Brahman who is impenetrable, who is the pure essence of Bliss and Bliss alone, who is Real, Consciousness, and Infinite. Since none but a juggler can swallow houses and mountains, others call it a wonder; similarly, since none of the jīvas can create ākāśa and other things which have been created by Īśvara, those things are a wonder to us. In so far as ākāśa is thus something wonderful, it partakes of the nature of Māyā. But the power of ākāśa to afford space to all (corporeal) things constitutes its own peculiar nature. “Ākāśa is a wonderful thing affording space in this form ākāśa presents itself to our consciousness as partaking of the nature of Brahman and Māyā. And it has sound for its property. The echo heard in mountain-caves etc., is supposed to be inherent in ākāśa and is therefore said to be the property of ākāśa.
+
+Evolution by Brahman’s Will and Idea.
+The will (kāma) and idea (saṅkalpa[23]) alone concerning the evolution of ākāśa—which, as has been shewn above, has mere sound for its property and affords space to all corporeal substances — pertain to the Brahman endued with Māyā. His will (kāma) takes the following form, “I will create ākāśa.” His idea (saṅkalpa) is the thought “let ākāśa (of the said description) come into being.” Brahman being devoid of mind, it is true that no idea in the form of a mano-vṛtti or mode of mind is possible. Still His Māyā, the unthinkable power (achintya-śakti), transforms itself nto the two vṛttis or modes called kāma and saṅkalpa, will and idea. That in virtue of His unthinkable power (śakti) all experience is possible for Brahman though He is devoid of sense-organs is declared by the śruti in the following words:
+
+Without hands, without feet, He moveth, He graspeth; eyeless He seeth; (and) earless He heareth.”[24]
+
+All acts (karmas), which were done by sentient creatures in a former evolution and were then unripe, remain during the time of pralaya (dissolution of the universe) in the Brahman endued with Māyā and slowly ripen. When the acts become ripe, He creates the world in order that the creatures may enjoy the fruits of those acts. This has been declared in the Tattvaprakāśikā, a digest of the teaching of the Śaiva-Āgamas:
+
+“Out of mercy to all living beings who have been wearied in saṃsāra, the Lord brings about the Great Dissolution of all things for the repose of those very beings. Again, in virtue of their acts having become ripe, the Supreme Lord, out of mercy to the souls (paśus), brings about creation and fructifies the acts of the emboided beings.”
+
+Therefore, owing to the ripeness of the acts of living beings, there arises in the Supreme Lord a desire to create and an idea (saṅkalpa=the imagining) of the things that are to be evolved in the creation. The things that are to be evolved come into being just in accordance with the will and the idea of the Lord. Accordingly, the Paramātman, the Supreme Self, is described in the śruti as “One whose desires are true, whose ideas are true.” Such being the case, all the things come into being one after another exactly as He thinks of them.
+
+Vayu (the air.)
+Thence, i.e., from ākāśa, comes into being Vāyu, the air, with two properties, the property of touch which is its own, and the property of sound belonging to ākāśa already evolved. Of these elements such as ākāśa, each is said to be possessed of one, two or more properties according as it is the first, second, and so on, in the order of evolution; for, on the principle that every effect is pervaded by cause, each of the succeeding elements is pervaded by the element or elements preceding it in the order of evolution. The air (Vāyu) is not born of the ākāśa, because the latter is a mere effect (kārya). The air (Vāyu) is born from Ātman assuming the form of ākāśa. Therefore it is from Ātman that the air takes its birth. The same is true in regard to the birth of other elements.—(S)
+
+From Brahman associated with Māyā and having put on the form (upādhi) of ākāśa which was first evolved, the air was born. Māyā and Brahman are the cause of all things and, as such, are common to all, and therefore it is on account of the special relation of the air to Brahman’s Upādhi of ākāśa as its proximate invariable antecedent, that the air is declared to be born of ākāśa. The property of the air is touch which is neither hot nor cold. To carry away is the function of the air just as it is the function of ākāśa to afford space. In the air, also, the attributes of its cause are all present. The attribute of existence expressed in the words “the air exists” pertains to Brahman. That peculiar nature of the air which is not found in other things and is therefore strange is an attribute of the Māyā. The noise made by the air blowing on the sea-shore and other places is the attribute of sound pertaining to ākāśa.
+
+The sound which inheres in ākāśa as its property is present in the air, etc., and the undiscriminating person ascribes it to the air itself, and so on, just as a person ascribes all the attributes of a garland to the serpent when he has mistaken the garland for the serpent (S. 115).
+
+Fire.
+In the same way we should interpret the [other passages, such as “from the air, the fire is born,” and so on.
+
+From the air was born fire having three attributes, composed of the two preceding attributes and (the attribute of) colour which is its own.
+
+Luminosity is the special property of fire, and its function is to illumine. In this case also, the existence of fire is the attribute of Brahman; its strangeness as something distinct from all other things is the attribute of Māyā. The “bhitg bhug” sound of the blazing fire is the attribute of ākāśa. It is hot to the touch: this is the attribute of the air. Now the touch and the sound of the fire are peculiar, distinct from the touch of the air and the sound of ākāśa; and this peculiarity causes wonder and is therefore due to Māyā.
+
+Water.
+From fire was born water with four attributes, comprising its own attribute of taste and the three preceding ones.
+
+The special property of water is sweet taste. The attributes of the cause are also present in it. Thus, water exists. Owing to liquidity which distinguishes it from all the rest, it is something strange. In a current of water flowing through rocky river-beds the “bul! bul!” sound is heard. It is cold to the touch and white in colour.
+
+Earth.
+From water earth came into being, with five attributes, comprising smell which is its own and the four preceding attributes.
+
+From water, of the nature described above, was born earth. Smell is its special property. Earth exists. It is something strange on account of its solidity which distinguishes it from all the rest. By contact with a corporeal substance the “kata! kata!” sound is produced. It is hard to the touch. It is of various colours, black, green and so on. Its taste is sweet and so on.
+
+Thus has been described the evolution of the five elements of matter from ākāśa to earth.
+
+Primary elements are only five.
+(Question):—The Kauṣītakī-Up. (3-8) speaks of ten bhṇta-mātras or elements of matter. How is it that here the śruti speaks of only five?—(A)
+
+(Answer):—There are only five primary elements of matter such as ākāśa mentioned above. Nothing else, we deem, exists besides the five elements, of which all causes and effects are made up.—(S)
+
+Brahman is not made up of matter.
+Though earth is possessed of the four attributes pertaining respectively to ākāśa and so on, yet it is not itself present in those four elements. Similarly though the whole uni verse is made up of Brahman, still Brahman is not made up of the universe.—(S)
+
+Thus has been established the proposition declared above, that Brahman is Real, Consciousness, Infinite and Second-less, and that in Him nothing else is experienced.—(S )
+
+Evolution of material objects.
+From earth plants were born; from plants, food; and from food, transformed into semen, was born man (puruṣa) with a form composed of the head, hands and so on.
+
+Plants, food and man are formed of matter. Their evolution here stands for the evolution of the whole universe of material objects comprising mountains, rivers, oceans and so on. Though the bodies of cattle and the like which are born of sexual union are all ‘formed of food’ (annamaya), still owing to the importance of the human being as one qualified for the path of knowledge and works, the śruti has here spoken of man among others. The importance of man is thus declared in the Aitareyaka:
+
+“But in man the Self is more manifested, for he is most endowed with knowledge. He says what he has known, he sees what he has known, he knows what is to happen tomorrow, he knows heaven and hell. By means of the mortal, he desires the immortal; thus is he endowed. With regard to the other animals, hunger and thirst only are a kind of understanding. But they do not say what they have known, nor do they see what they have known. They do not know what is to happen tomorrow, nor heaven and hell.”
+
+Evolution of the Virāj and the Sūtra.
+In declaring the evolution of matter and material objects the śruti tacitly implies the evolution of the Virāj whose body is made up of material objects in the aggregate. So, the Vārtikakāra says: whose senses are Diś and other (Devatās or Intelligences), who wears a body formed of the five elements (quintupled = panchīkṛta), and who glows with the consciousness “I am all.” And prior to the evolution of the Virāj must have occurred the evolution of the Sūtra[25]; for, the Virāj could come into being after the Sūtra had come into being. The śruti elsewhere speaks of the Sūtra as the basis of the Virāj; and therefore, since the evolution of the Virāj is here mentioned, the evolution of the Sūtra also must have been meant here. Moreover, the śruti will speak of the Intelligence (i. e., the Sūtra) in the words “Intelligence increases sacrifice;” and this shows that the evolution of the Sūtra also is implied here. Further the śruti will refer to the Sūtra as “Life, sight, hearing, mind, speech,” distinguishing Him from “food (anna)”[26] etc., and will also enjoin the contemplation (upāsana)[27] of the sūtra in the words “Intelligence, as Brahman the eldest, do all the Gods adore.” Here “Intelligence” cannot refer to the mere act (of knowing) since a mere act cannot be an object of contemplation and cannot be qualified as ‘Brahman the eldest Neither can it refer to the individual soul, because one cannot contemplate oneself. Nor does the word denote Brahman, the first cause, because the first cause cannot be spoken of as Intelligence (Vijñāna). Therefore, the word ‘ Intelligence’ denotes the sūtra and it is the contemplation of the sūtra that is there enjoined. As the sūtra will be thus spoken of as an object of contemplation, the evolution of the sūtra is also implied in this connection. Piror to the evolution of the Virāj (the effect) the sūtra remains undifferentiated from the one Existence, the Paramātman, the Cause of the sūtra; and, therefore, though an effect, the sūtra does not manifest Himself as an effect. After evolving the effect (the Virāj) as clay evolves-the pot, the sūtra becomes as it were the effect. That is to say, in the form of the Virāj the sūtra becomes visible. But as long as the effect is not evolved, the sūtra is prajñāna-ghana, pure and simple consciousness; i. e., He abides as a mere potentiality of intelligence and motion (vijñāna and kriyā) in Brahman, the first cause, because of the absence of a vehicle through which to manifest Himself as the Universal Intelligence or as individual Intelligences, as Samaṣṭi or Vyaṣṭi. When conditioned by the effect (Virāj), the sūtra manifests Himself as the Universal Intelligence and the individual Intelligences—(S. & A.).
+
+Akasa is not unborn.
+The evolution of ākāśa from Brahman has been discussed as follows, in the Vedānta-sūtras (II. iii. 1—7).
+
+(Question):—The question at issue is, whether ākāśa is eternal or has a birth.
+
+(Prima facie view):—The śruti says “From Him, from This here, from the Self, is ākāśa born.” The ākāśa here spoken of is eternal and has no birth. For, it is hard to make out the three necessary causes of its birth,—namely, the samavāyin or material cause, the nimitta or efficient cause, and the asamavāyin or other accessory causes. But the śruti speaks of it as having been born from Ātman simply because it possesses the attribute of existence like those things which are admitted to have been born of Ātman. Therefore the ākāśa, which has neither a beginning nor an end, is not born.
+
+(Conclusion):—All Upaniṣads proclaim aloud, as if by beat of drum, that, the one Thing being known, all else is known. This dictum can be explained only if ākāśa also is born of Brahman and, as such, is one with Brahman in the same way that the pot is one with clay; but not otherwise. Moreover, ākāśa must have a birth because it is separate from other things, like a pot etc. The proof of its separateness from other things lies in the well-marked distinction between it and the other things such as the air. Against this it may perhaps be urged that Brahman is distinct from other things and yet has no birth. We answer that Brahman is one with all and that it is not possible to shew that He is distinct from anything whatsoever. And, moreover, the śruti speaking of the birth of ākāśa will be respected if we maintain that it has a birth. As to the contention that it is impossible to make out the three necessary causes of its production, it is wrong to say so, because, though according to the Nyāya theory of new creation (ārambha-vāda) the three causes are necessary, they are not necessary according to the theory of illusion (vivarta-vāda). On these grounds we maintain that ākāśa is born from Brahman, the Cause.
+
+The air is not unborn.
+In the Vedānta-sūtra (II. iii. 8) the question of the birth of the air is discussed as follows:
+
+(Question):—Is the air (vāyu) eternal, or is it born of anything else?
+
+(Prima facie view):—It is only in the Taittirīyaka that the air is spoken of as born from ākāśa. And this birth is only figurative, inasmuch as, when treating of creation, the Chhāndogya speaks of the birth of fire, water, and earth, but not of the air. It may be asked, how can the Taittirīya passage be regarded as figurative in direct contravention to the well-recognized principle that omission in one place cannot render nugatory what is expressly declared in another place? In reply we say that the passage should be understood in a figurative sense because it contradicts another statement of the śruti. In the Bṛhadāraṇyaka, for instance, it is said “This Intelligence (Devatā) whom we speak of as Vāyu never vanishes”.[28] Because the destruction of Vāyu is thus denied in the śruti, and because the denial of destruction is incompatible with birth, we maintain that the air is unborn.
+
+(Conclusion):—It is true that the Chhāndogya does not speak of its birth; still, on the same principle[29] on which we understand in one place the attributes mentioned in another place though they are not expressly declared in the former, we may regard the birth of the air as declared in the Chhāndogya, seeing that all that is said in the Taittirīyaka have to be understood in the Chhāndogya. As to the statement of the śruti that Vayu never vanishes, it should not bj construed quite so literally. Occurring in a section devoted to upāsana or contemplation, it only serves to extol the Intelligence (Devatā). All the arguments, too, by which the birth of ākāśa has been established apply to the present case alike. It should not be supposed that, as having been evolved from ākāśa, the air is not comprehended in Brahman and that threfore by knowing Brahman we cannot know the air; for, it will be shewn in the sequel that Brahman Himself takes the form of every antecedent effect and so forms the cause of the succeeding effect: so that, here too, as having assumed the form of ākāśa, Brahman Himself is the cause of the air. We therefore conclude that the air has a birth.
+
+Brahman has no birth. (Vedānta-sūtra II. iii. 9).
+(Question):—Now the question arises, has Brahman a birth or no birth.
+
+(Prima facie view):—“Existence alone this at first was.”[30] The Existence here spoken of, i. e., Brahman, must have a birth, because all causes must have a birth, as for instance ākāśa.
+
+(Conclusion):—Brahman, the Existence, has no birth; for, it is hard to conceive a cause that can produce Brahman. In the first place non-existence cannot be the cause, because of the denial “how can existence be born of nonexistence?”[30] Neither is existence itself the cause of Existence; how can a thing be the cause of itself? Nor can ākāśa or the like be the cause of Existence; for, ākāśa, etc., are themselves born of Existence. And as to the induction that every cause must have a birth, it is invalidated by the śruti “That One, the Self here, is great and unborn.”[31] Therefore Brahman, the Existence, has no birth.
+
+How fire is evolved from Brahman.
+The Vedānta-sutra (II. iii. 10) discusses the birth of fire as follows:
+
+(Question):—“It created fire:”[30] in these words the Chhāndogya speaks of fire as born of Brahman, while the Taittirīya declares fire to have been born of the air. There arises the question, Is fire born of Brahman or of the air?
+
+(Prima facie view):—The Taittirīyaka passage admits of the interpretation that fire comes after the air, and it may therefore be concluded that fire is born of Brahman.
+
+(Conclusion):—The word ‘born’ occurring in a previous sentence has to be understood in the sentence “from the air, fire;” so that the sentence cannot but mean primarily that fire is evolved from the air as its material cause. By harmonising the Chhāndogya and the Taittirīyaka statements, we arrive at the conclusion that it is out of Brahman assuming the form of the air that fire is evolved.
+
+Water is evolved from Brahman.
+With reference to the evolution of water, the Vedānta-sūtra (II. iii. 11) discusses the question as follows:
+
+(Question):—Is water born of Brahman, or of fire?
+
+(Prima facie view):—It is true that both the Chhāndogya and the Taittirīyaka Upaniṣads declare that water is born of fire. But we cannot accept this statement, since two things so opposed to each other as fire and water, which can never coexist with each other, can be related as cause and effect.
+
+(Conclusion):—Though the quintupled (panchīkṛta)fire and water of our sensuous perception are opposed to each other, still we should not suppose that the unquintupled (a-panchīkṛta) fire and water, which are beyond our sensuous perception and which are therefore knowable through the śruti alone, are opposed to each other. Further, we see that increase of heat produces perspiration. Therefore, as taught in the two Upaniṣads, water is born out of Brahman assuming the form of fire.
+
+‘Food’ means earth.
+The Chhāndogya says, “they (waters) created food.”[32] This statement has been discussed as follows in the Vedān-ta-sūtra (II. iii. 12):
+
+(Question):—What does ‘food’ mean? Does it mean the element of matter known as earth, or does it mean the eatable things such as barley?
+
+(Prima facie view):—In common parlance the word ‘food’ is used in the latter sense.
+
+(Conclusion):—The word ‘food’ means here the element of matter called earth, inasmuch as it occurs in a section treating of the evolution of the mahābhṇtas or primary elements of matter. Further, the sruti says: “The red colour of burning fire is the colour of fire, the white colour of fire is the colour of water, the black colour of fire is the colour of food.”[33] It is mostly in earth, not in barley or rice, that we meet with black colour. And the parallel teaching is expressed in the Taittirīyaka in the words “from water, earth.” On the strength of this parallelism, we may interpret ‘food’ to mean earth. It should not be urged that this interpretation is not warranted by the etymology of the word ‘anna’ (what is eaten); for, the element of earth and food being related to each other as cause and effect, they are looked upon as one. Therefore the word ‘food’ here signifies earth.
+
+Brahman is the essential cause of all evolved things. (Vedānta-sūtra, II. iii. 13)
+(Question):—In settling the various points discussed above, it has been assumed that every effect is evolved from Brahman Himself who assumes the form of the effect preceding. The question we how propose to discuss is: Is it the ākāśa, the air, etc, that produce their effects? or, is it Brahman assuming the form of the ākāśa, the air, etc., that produces the effects?
+
+(Prima facie view):—The first of the two alternatives appears to be reasonable. In the words “from ākāśa, the air is born; from the air, fire,” and so on, the śruti declares that from the ākāśa, etc., unassociated with Brahman, the succeeding things are evolved.
+
+(Conclusion):—In the words “He who is within controlling the ākāśa,”[34] “He who is within controlling the air,”[34] the śruti denies the independence of the ākāśa, etc. Similarly in the words “the light saw”[35] “the waters saw,”[35] etc., the śruti teaches that light, etc., are creators endued with thought; and this power of thinking is not possible in the insentient things which are quite independent of the intelligent Brahman. Wherefore the cause of every thing is Brahman Himself assuming the form of ākāśa etc.
+
+Dissolution occurs in the reverse order of Evolution. (Vedānta-sūtra II. iii. 14.)
+(Question):—Does the dissolution of things take place in the same order in which they are evolved, or in a different order?
+
+(Prima facie view):—The order in which the evolution of things takes place being once defined, the same order must apply to the process of dissolution.
+
+(Conclusion):—If it be held that the cause is dissolved before the effect, it would follow that the effect will remain for a time without its material cause: which is absurd. On the other hand, the Purāṇa says:
+
+“O God-sage, the world-basis, namely, earth, is dissolved in water, water is dissolved in fire, fire is dissolved in the air.”
+
+Thus the reverse order of evolution is equally well defined in the Purāṇa as the order in which dissolution takes place. We conclude therefore that dissolution takes place from earth upward, the order of evolution being reversed here.
+
+No Self-contradiction in the Sruti as to Evolution. (Vedānta-sūtra, II. iii. 15.)
+(Question):—Is the foregoing order of evolution contradicted or not by the following passage of the śruti:
+
+“From Him rise life, mind, and all the senses, aether, air, fire, water, and earth supporting all.”[36]
+
+(Prima facie view):—The order of evolution from ākāśa downwards is violated by the order given in this passage wherein prāṇa, etc., are said to have been evolved prior to ākāśa, etc.
+
+(Conclusion):—.“For, truly, my child, mind comes of earth, life comes of water, speech comes of fire.”[37] In these words, the śruti declares that prāṇa, etc. are things composed of the elements of matter. They should accordingly be classed with the elements of matter, and therefore there can be no reference here to any special order of their evolution. Moreover, the passage quoted above from the Muṇḍaka does not mean any particular order at all. There is no word or particle in the passage signifying order, as there is in the Taittirīya passage, “from ākāśa is born the air” and so on; whereas the Muṇḍaka passage is a mere enumeration of things evolved. Hence no contradiction between the two passages.
+
+[1]:
+
+Mantra and Brāhmaṇa are thus distinguished: Mantra is that portion of the Veda which consists of prayers or hymns or words of adoration addressed to a deity or deities and intended for recitation. Brāhmaṇa is that portion of the Veda which contains rules for the employment of the mantras at various sacrifices, detailed explanations of these sacrifices, their origin and meaning, with illustrations in the way of stories and legends.
+
+[2]:
+
+Or Ānandavallī as Śaṅkarāchārya calls it. (T’r).
+
+[3]:
+
+Bri. Up. 2—1—19.
+
+[4]:
+
+§ Taitti. Up. o—1.
+
+[5]:
+
+Ibid.
+
+[6]:
+
+Ibid. 1-3.
+
+[7]:
+
+Ibid. 1-11.
+
+[8]:
+
+Ibid. 2-1.
+
+[9]:
+
+Ibid.
+
+[10]:
+
+Brahman being the cause of time, space, and all, He is infinite in all three respects, and as such He is the Real and Consciousness; so that it is now necessary to show first that He is the cause of all; and when it is shewn that Brahman is infinite in all three respects, it will necessarily follow that He is the Beal and Consciousness.—(S),
+
+[11]:
+
+Because ākāśa is the prakṛti or material cause of all that exists in spa»e. An effect is, indeed, a part of the cause, and does not exist elsewhere outside the cause.—(S).
+
+[12]:
+
+i. e., it is born in time. And ākāśa is not infinite as a thing; for, there are other things besides ākāśa.
+
+[13]:
+
+What is real or not imaginary cannot be limited by what is imaginary; and that time, etc., are imaginary is shewn in the srnti quoted hero.—(S)
+
+[14]:
+
+fund therefore one with all things.
+
+[15]:
+
+Chhā. Up. 6–8–7.
+
+[16]:
+
+Op. cit. 4–10.
+
+[17]:
+
+Op. cit. 6–8.
+
+[18]:
+
+Op. cit 1–3.
+
+[19]:
+
+Op. cit. 3–15.
+
+[20]:
+
+Bṛ. Up. Vārtika, 1-4-402.
+
+[21]:
+
+i.e., since Brahman is eternal and immutable (Kūṭastha)—(A);
+
+[22]:
+
+Chhā, 6.
+
+[23]:
+
+= the imagining.
+
+[24]:
+
+Śvetā. Up. 3–19.
+
+[25]:
+
+The Sūtrātmau (the Thread-Soul), the Cosmic Intelligence, the Hiraṇyagarbha, having for His upādhi or vehicle the totality of the subtle bodies.
+
+[26]:
+
+3–1
+
+[27]:
+
+2–5
+
+[28]:
+
+Op. Cit. 1–5–22
+
+[29]:
+
+Vide ante pp. 46-47.
+
+[30]:
+
+Chhā. 6-2.
+
+[31]:
+
+Bṛ. Up. 4-4-22.
+
+[32]:
+
+Op. cit. 6-2-4.
+
+[33]:
+
+Ibid. 6–4–1.
+
+[34]:
+
+Bṛ. Up. 3–7.
+
+[35]:
+
+Chhā. 6–2.
+
+[36]:
+
+Muṇḍaka. Up. 2-1-3.
+
+[37]:
+
+Chhā. 6-5-4.
+
+Māyā described.
+Māyā is the upādāna or material cause of the whole universe which is made up of elements of matter and material objects, from ākāśa down to man. Being itself the material cause, Māyā makes Brahman also, in whom it inheres, the prakṛti or material cause. The peculiar nature of Māyā is clearly described in the Nṛsiṃha-Uttara-Tāpanīya-Upa-niṣad in the following words:
+
+“And Māyā is of the nature of darkness (Tamas), as-our experience shows. It is insentient; it is ignorance itself; it is infinite, void, formed of ‘this,’ pertaining to This here, and revealing It eternal. Though ever non-existent, Mayā appears to the deluded as if it were one with the Self. It shows the being and non-being of This here, as manifested and unmanifested, as independent and dependent.[1]
+
+To explain:[2]
+
+Māyā as a fact of common experience.
+Māyā is of the nature of Tamas,—darkness, nescience (ajñāna). The proof of its existence lies in our own experience, as the śruti itself declares. So the common question— how can ajñāna inhere in Brahman who is pure consciousness?—is answered by an appeal to our own experience. The association of Brahman (Consciousness) with Māyā or Avidyā (nescience) is a fact of experience, and there is no use putting the question. “It is insentient (jaḍa), it is ignorance in these words the śruti appeals to the facts of our experience to prove the existence of Māyā. All objects other than the Chit or Consciousness, such as pots, are insentient; and this insentiency of the external objects is none other than the insentiency experienced in suṣupti. When intellect fails to perceive a thing, people call it ignorance (moha). ‘I am ignorant;’ ‘This is ignorant;’ the ignorance which manifests itself in this form is none other than the ignorance which supervenes the Self in the state of suṣupti (deep dreamless sleep); and the ignorance of the suṣupti state, too, is a fact of every one’s experience. Thus, the insentient and delusive Māyā is experienced by all people in their ordinary life. As all persons, from the most intelligent down to children and cowherds, experience the Māyā, it is said to be infinite, i. e., universal. Likewise, the ignorance of the suṣupti state is all-comprehending; and there is nothing which does not come within the sweep of ignorance even in the waking state. Ignorance (moha) is therefore infinite (ananta). The infinite insentient Māyā, of the nature of ignorance, is thus a fact of every man’s experience, and therefore the teaching of the śruti that Māyā is the cause of the universe is not opposed to experience. And it is with a view to give us to understand the non-duality of Brahman that the śruti teaches that the whole universe is nothing but Māyā (a strange inexplicable phenomenon), of the nature of Tamas (darkness) or avidyā (nescience)
+
+Maya as inexplicable.
+Though Māyā is a fact of every one’s experience, it is not real, because, from a rational point of view, it is inexplicable (anirvachanīya), as the śruti has described it in the words “Then it was not ‘asat,’ it was not ‘sat.’”[3] We cannot say that it is ‘a-sat’, that it does not exist: because it is present before consciousness. Neither can we say that it is ‘sat,’ that it exists: because it is denied in the śruti in the words “there is no duality whatever here”.[4]—Māyā is inexplicable from another point of view. In the state of dreamless sleep there is in us no other light than the self-luminous Chit or Consciousness, and Māyā is experienced as inhering in that pure Consciousness, as we have already seen. We are at a loss to explain how the insentient Māyā can thus inhere in pure Consciousness (Chit).
+
+Māyā as a non entity.
+It is from the stand-point of wisdom (vidyā) or right knowledge that Māyā is declared in the śruti to be a nonentity (tuchchha); for, in the vision of the enlightened, Māyā is ever absent.
+
+It is in this Māyā or Avidyā experienced in the suṣupti that the whole universe, everything comprised in the vast Evolution, is contained in the form of vāsanās or latent tendencies and impressions. Thus Māyā is of three kinds differing with the three stand-points of view. It is at all times non-existent, a mere void (tuchchha), from the standpoint of the śruti, which represents the right knowledge of the enlightened. It is inexplicable from the stand-point of reason. It is a fact from the standpoint of ordinary experience.
+
+Māyā is rooted in the pure Ātman.
+(Objection):—Where does the root of this Māya or Avidyā lie? It cannot be in jīva, because jīva is subservient to Avidyā, he being a creature thereof. The question is, wherein,—prior to the evolution of jīva and other things in the universe—does Māyā rest? and what is that thing which being an object (viṣaya) of Avidyā,—i. e., which being unknown,—jīva and other things in the universe come into being? Neither in Īśvara is Māyā rooted; for, He is omniscient in Himself and a product of Avidyā.[5]
+
+(Answer): —Yes; for the reasons adduced above, Māyā is rooted neither in Īśvara nor in jīva. On the other hand, it pertains to This here; it is rooted in the pure Chit, in the Absolute Conciousness, which shines forth self-luminous to the whole world in the suṣupti, constituting the basis as well as the object of Avidyā whereon rests all differentiation of jīva and Īśvara.
+
+Māyā tends to make Ātman the more luminous.
+It is no doubt evident from the fact of every one’s experience expressed in the words “I do not know myself”, that ajñāna or nescience is primarily rooted in the Ātman alone, in the Absolute Consciousness, and that it is this Absolute Consciousness which being primarily unknown, the universe presents itself to Consciousness. This relation, however, of Ātman to Avidyā never really detracts in the least from His purity: on the other hand, like clarified butter poured into the fire, it only tends to increase His luminosity as its Witness.
+
+(Objection): —Then, as the blazing fire burns up the clarified butter, Ātman may burn up Avidyā; so that there can be no Avidyā at all?
+
+(Answer):—Yes: Avidyā is ever non-existent.
+
+(Objection):—Then, how is it that Avidyā is spoken of as the cause of the universe?
+
+(Answer):—Though Avidyā is really non-existent, the ignorant, who cannot discriminate, imagine that it exists and that it is one as it were with the Ātman. The non-existent appears to the ignorant as if it were existent. From the stand-point of the ignorant, therefore, Avidyā may be spoken of as the cause of the universe.
+
+Māyā differentiates Ātman into jiva and Īśvara.
+Māyā or Avidyā reveals the ‘being’ or existence of Consciousness,—the locus as well as the object of Avidyā, —by way of constituting the object witnessed by Consciousness and thus enabling Consciousness to shine forth, notwithstanding that the pure Consciousness cannot in Itself be spoken of either as being or non-being in the ordinary sense of these terms; while, in the case of the ignorant, Māyā renders Consciousness non-existent by veiling It. When Consciousness is manifested, it is a being; when It is unmanifested it is a non-being. The absolute undifferentiated Consciousness, existing by virtue of Its own inherent power, becomes manifested by contact with Avidyā, by way of bringing that Avidyā into light, just as light diffused in space becomes manifested by bringing corporeal objects into light. Though Consciousness is self-luminous, still It becomes unmanifested when the insentient preponderates,— such being the very nature of Avidyā. According as Ātman is manifested or unmanifested, He is independent or dependent, He is the Īśvara or ajiva. Ātman is independent with reference to Māyā in so far as, while able to manifest Himself, He makes it appear to exist and contributes to its creative power, (arthakriyākārin). And Ātman becomes dependent on Māyā when Consciousness appears to be subordinate to the Māyā which abides in Him, and as a result the Self is identified with the Māyā itself. Thus the One Consciousness appears in the differentiated form of jīva and Īśvara, according as It is or is not associated with ahaṅkāra (egoism).
+
+Māyā and the Universe.
+Māyā exhibits the being and non-being of the universe by evolution and involution, by unrolling and rolling in, like a cloth with painted pictures. Māyā is dependent, inasmuch as it is not perceived apart from Consciousness. It is also independent because it brings about a change in the Self who is unattached. It converts Ātman, who is immutable and free from attachment, into the universe, and has also created Īśvara and jīva out of a semblance of Consciousness.
+
+Māyā as a wonder-worker.
+Without affecting at all the Immutable Self (Kṇṭastha) Māyā creates the universe and all. There is here naught that is surprising to us, since it is in the very nature of Māyā to bring about the impossible. Just as liquidity is an inherent property of water, heat of fire, hardness of stone, so also the achievement of the impossible is an inherent property of Māyā. It is not due to external causes. One’s mind is filled with astonishment at a juggler’s phenomenon so long only as one does not know that it is caused by the juggler; once it is known, one rests satisfied that it is a mere māyā.
+
+All questions arise against those only who maintain the reality of the universe. No question can arise against Māyā because it is itself a question, a wonder. If you raise a question against this question itself, I raise another question against your question. Wherefore the question should be solved, but it should not be attacked by a counter question. Māyā, which is a wonder by its very nature, is a question by itself; and all intelligent persons should, if they can, try and find a solution for it.
+
+The Universe is a Māyā.
+(Objection):—That the universe is a Māyā has itself yet to be made out.
+
+(Answer):—If so, we shall proceed to determine it. Let us first see what sort of a thing that is which we call māyā in common parlance. That which presents itself clearly to our mind, but which it is not possible to explain,—people apply to that the term māyā, as for instance, the indrajāla, the phenomenon produced by a juggler. Now, the universe clearly presents itself to our consciousness; but its explanation is impossible. Therefore the universe is a mere Māyā, as you may see if you view the matter impartially.
+
+Even if all learned men were to join together and proceed to explain the universe, ignorance stares them in the face in some one quarter or anotner. What answers, for instance, can you give to the following questions?—How are the body, its sense-organs and the rest produced from semen? How has consciousness come to be there?—Do you say that such is the very nature of semen?—Then pray tell me how you have come to know it. The inductive method of agreement and difference fails you here; for there is such a thing as sterile semen. “I know nothing whatever:” this is your last resort. It is for this reason that the Great Ones regard the universe to be a magic. On this the ancients say: “what else can be a greater magic than that the semen abiding in the womb should become a conscious being endued with various off-shoots springing from it such as hands, head and feet, and that the same should become invested with the marks of infancy, youth, and old age following one another and should see, eat, hear, smell, go and come?” As in the case of the body, so in the case of the fig seed and tree and the like. Ponder well. Where is the tiny seed, and where is the big tree? Therefore rest assured that the universe is a māyā. As to the Tārkikas (logicians) and others who profess to give a rational explanation of the universe, they have all been taught a severe lesson by Harṣamiśra and others. Manu says that those things which are beyond thought should not be subjected to argument, and it is indeed impossible to imagine even in mind how the universe has been produced. Be assured that Māyā is the seed endued with the potentiality of producing what is unthinkable. This seed, Māyā, is alone present to consciousness in suṣupti or deep dreamless sleep.
+
+Various views as to the origin and purpose of Creation.
+The Śvetāśvataras speak of the Maheśvara, the Great Lord, as one who owns this Māyā and excercises control over it. That He is the creator is also declared by the Śvetāśvataras in the following words:
+
+“From that, the magic Master (Māyin) brings this all; in this another by His magic power (Māyā) is held in bonds.”[6]
+
+As to the origin and purpose of Creation, Gauḍapādāchārya states in his memorial verses on the Māṇḍūkya-Upaniṣad the various views on the subject in the following words:
+
+“Others who contemplate on Creation deem it an expansion (vibhṇti). By others Creation is supposed to be of the nature of a dream (svapna) or māyā. ‘ Creation is a mere will of the Lord thus has been Creation determined (by some). Those who contemplate on Time think that all beings proceed from Time.
+
+Some say that Creation is for the sake of pleasure; others hold that it is for sport. It is the inherent nature of the Shining One (Deva): what desire can He have who has attained all pleasures?”[7]
+
+To explain:[8] Several views are held as regards the nature and purpose of Creation. One view is that the Īśvara creates the world with the view of manifesting His own glory as the Lord of the Universe, i. e., with a view to shew how great and mighty He is. This and other views to be explained below as to the nature and purpose of Creation are advanced only by those who study evolution, whereas those whö study the Absolute Truth lay no stress on evolution. The śruti says that “It is the Lord who by His Māyā shines in all the various forms.”[9] A juggler, for instance, projects the magical thread in space (ākāśa); and thereby ascending into the air, weapons in hand, he goes far beyond our ken, is there hacked by the sword into pieces in battle, falls down in pieces on earth, and again rises up alive in the presence of the spectators; but these spectators do not care to find out the truth or otherwise of the māyā and the phenomenon produced by the māyā. Similarly, here, the three states of consciousness, namely, suṣupti, (deep sleep), svapna ṭdream) and jāgrat (waking state), are like the magic thread projected in space by the juggler. The reflections of Ātman in these states, called respectively the Prājña (wise), the Taijasa (luminous), the Viśva (penetrating), and so on, may be compared to the juggler who appears to ascend into the air by the magic thread. Entirely distinct from the thread and from the man who ascends by it is the juggler (māyāvin), the real personage who has all the while been standing invisible on the earth, veiled by his māyā; and like him is the Supreme Reality, the Fourth One lying beyond the three states of consciousness. Consequently, those Āryas (noble persons) who seek liberation take to the study of the Supreme Reality alone, not to the fruitless study of Creation. Therefore the various views here referred to are the theories held by students of evolution.
+
+Accordingly, there are also persons who hold that Creation is, like a dream, a casual manifestation, occurring in the absence of enquiry; and there are others still who hold that evolution is a māyā, the sole purpose being the exhibition of a wonder-working power. These two theories are to be distinguished from the siddhānta or othodox Vedāntic view. The things seen in a dream have a real counterpart in the waking consciousness; and as such they may be real in one sense. Similarly the māyā, inhering in the magical stone or the like which is a real substance, may be so far real in one sense. According to the orthodox view, the universe has not even this much of reality in it.
+
+A fourth view as to the nature of Creation is that it is controlled entirely by the mere will (ichchhā) of the Īśvara. When many dishes of sweet viands are placed before a man, it depends entirely on his own choice as to which one or more dishes he will partake of. So also here. Īśvara’s will is unfailing, unobstructed. A pot, for instance, is a mere act of the potter’s will and nothing more; for, he first forms within in his mind an idea of what its image and form and name ought to be and then produces the thing in the external world. So the Īśvara’s creation is His mere thought and nothing more. Such is the view of Creation held by some Theists.
+
+Others, again,—namely, the jyotir-vids, the students of astronomy,—maintain that Time, not the Īśvara, is the cause of the universe, the Īśvara remaining quite an indifferent impartial spectator. Trees put forth flowers and fruits at particular seasons of the year, so that this budding forth and ripening of fruits depends upon time. Similarly the manifestation of the universe depends on Time.
+
+Thus various views are held as to the origin of the universe. Divergent views prevail even as regards the purpose of Creation. According to some, God creates the universe for His own enjoyment, in the same way that a man engages in agriculture or commerce for his own enjoyment; while according to some others, God engages in the creation of universe for mere sport, just as a man plays at dice or engages in other games as a matter of diversion.
+
+Orthodox theory as to the nature of Evolution.
+Last comes the orthodox theory of the Vedānta. Evolution is the very nature (svabhāva) of the Divine Being, and is a creation of Māyā which is inherent in Him, and which, as has been already shewn, is a fact of universal experience. Just as Brahman is, in His essential nature, Real, Consciousness, and Bliss and nothing else, so birth, existence, and destruction of the universe are natural to Brahman endued with Māyā; so that no specific purpose need be sought for, as He is devoid of all desire. This is the orthodox theory.
+
+The two theories as to the purpose of Creation just discussed are false. “What desire can He cheṛṣ who has attained all pleasures?” Thus does the Teacher (Gauḍapādāchārya) set aside the two views regarding the purpose of Creation.
+
+Or it may be that here the Teacher sets aside all the foregoing theories in the words, “what desire can He have who has attained all pleasures?” But for Māyā, the Supreme Self who is in possession of all pleasures can never be supposed to think of evolving the universe with the object of manifesting His own glory and lordly power. The universe created out of māyā and dream cannot but be of the nature of māyā and dream; and the words ‘māyā’ and ‘dream (svapna)’ denote what is unreal. Neither is it ever possible for the Supreme One, who is essentially Bliss and Bliss alone, to cheṛṣ a desire (ichchhā) or to engage in a voluntary act. Being never subject to any change in Himself, He can never cheṛṣ a desire or engage in a voluntary act. To Brahman unaffected by Māyā, no pleasure or sport can be ascribed. Therefore all creation by the Lord is a mere illusion (māyā).
+
+Now as to the theory that all beings proceed from Time (kāla). The rope appears to be a serpent in virtue of its own nature, owing to our ajñāna, i. e., when we are ignorant of its real nature; similarly the Supreme manifests Himself as ākāśa and so on by virtue of His own inherent power, owing to Māyā or our ignorance of His true nature. The śruti nowhere declares that Time is the cause of all beings, whereas it expressly declares that ākāśa is born from the Self.
+
+Īśvara is the Dispenser of the fruits of actions.
+(Objection):—It is the former acts (karmas) of sentient creatures which generate the bodies in which those creatures reap the fruits of their acts. Of what avail is the Īśvara spoken of?
+
+(Answer):—Not so; Īśvara alone is the Dispenser of all fruits of actions as has been established in the Vedānta-sūtras III. ii. 38 — 41. There the point is discussed as
+
+follows:
+
+(Question):—Is it the act (karma) itself that dispenses its fruit, or is it the Īśvara worshipped by means of the act?
+
+(Prima facie view):—An act is no doubt of only a temporary duration. It does not, however, according to the ritualistic school of Jaimini, disappear altogether without generating something new called apūrva, which may be supposed to be either a form put on by the act after it has disappeared from view, or a form put on by the effect prior to its manifestation at a subsequent period. And through this apūrva the act done, which to all appearance is temporary, may itself produce the effect. To maintain therefore that Īśvara is the Dispenser of fruits involves a needless assumption.
+
+(Conclusion):—The apūrva of karma is insentient in itself and has therefore no power to dispense the fruit of the act just in accordance with its specific nature and magnitude. In our own experience we see no such power possessed by an act of service, which is insentient. Therefore it should be admitted that, as it is the king to whom service is rendered that dispenses the fruits of the service, so it is Īśvara worshipped by works that dispenses the fruits of the works. Certainly, this view involves no needless assumption; for, Īśvara is revealed in the Vedas and is therefore not an assumption. That Īśvara alone is the dispenser of the fruits of good and bad deeds, of dharma and adharma, and that He alone impels men to those acts is taught by the śruti in the following words:
+
+“For, He makes him, whom He wishes to lead up from these worlds, do a good deed; and the same makes him, whom He wishes to lead down from these worlds, do a bad deed.”[10]
+
+On the contrary, as Īśvara is thus proved by proper evidence, it is the objector’s position that involves a gratuitous assumption, the alleged apūrva being nowhere spoken of in the śruti. Hence the conclusion that Īśvara who is worshipped by works is the dispenser of the fruits of those works.
+
+Īśvara is both the efficient and the material cause of the universe.
+That Īśvara is both the efficient and the material cause of the universe has been established in theVedānta-sūtras I. iv. 23 - 27, as follows:
+
+(Question):—The Upaniṣads teach that Brahman is the cause of the universe. The question is: Do they teach that He is the mere efficient cause of the universe? or that He is the material cause as well?
+
+(Prima facie view):—He is only the efficient cause of the universe. For, in the words “He thought” the śruti refers to His having thought of the universe to be evolved. Certainly the thinking of the effect to be produced makes Him the mere efficient (nimitta) cause.
+
+(Conclusion):—“He thought, ‘may I be born manifold:’” in these words the śruti declares that the Thinker Himself becomes manifold by being born in various forms. Therefore, Īśvara is the upādāna or material cause as well. Further, the śruti declares that the One Brahman being known, the whole universe, though not taught, becomes known. That is to say, to know the One is to know all. This dictum can be explained only if Brahman is the material cause of all; for, then, it is easy to justify the dictum on the ground that the universe is evolved from Brahman. If, on the contrary, Brahman were the mere efficient cause of the universe, all things comprised in the evolved universe would be distinct from Brahman; how, then, could one be said to know all by knowing Brahman? Therefore the śruti means that Brahman is the material as well as the efficient cause of the universe.
+
+No self-contradiction in the Upaniṣads as to the Brahma = vada.
+In the Vedānta-sūtras (from I. i. 5 to I. iv. 13) it has been shewn that all the Upaniṣads teach, in one voice, that Brahman is the material as well as the efficient cause of the universe. This interpretation has been justified in the Vedānta-sūtras I. i. 14-15, by way of explaining all apparent self-contradictions on the subject.
+
+(Question):—Are we right or not in construing thus the Vedānta teaching as to the Cause of the universe?
+
+(Prima facie view):—It would seem that this interpretation is not right; for, the Upaniṣads are full of self-contradictions and cannot be regarded as a pramāṇa or right source of knowledge at all. The Taittirīya-Upaniṣad, for instance, teaches that Brahman creates ākāśa, etc., whereas the Chhāndogya-Upaniṣad teaches that He creates light,etc. In the Aitareyaka it is said that He begins His creation with “these worlds,” while the Muṇḍaka-Upaniṣad teaches that He starts with the creation of prāṇa and so on. Thus there are self-contradictions in the teachings of the Upaniṣads as to the things created by Brahman. Even their teaching as to the nature of the Cause involves a self-contradiction. The Chhāndogya speaks of the Cause as Existence in the words “Existence alone this at first was,” whereas the Taittirīyaka speaks of it as Non-existence in the words “Non-existence verily this at first was,” and the Aitareyaka says that the Self is the Cause, in the words “The Self, verily, this at first was, one alone.” Owing to such self-contradictions as these, it is not right to maintain that an harmonious self-consistent doctrine as to the Cause of the universe can be made out from the teaching of the Upaniṣads.
+
+(Conclusion):— Granted that a difference exisfs in the teaching of the Upaniṣads as to the things created such as ākāśa, and also as to the order in which they are created. Ākāśa and other created things are mentioned in the Upaniṣads not for their own sake, but solely with a view to impart a knowledge of Brahman. On the other hand, there is no difference whatever in the teaching of the Upaniṣads as to the nature of Brahman, the Creator of the universe, who forms the main subject of discourse. Brahman spoken of in one place as Existence is designated in another place as the Self (Ātman) with a view to teach that Brahman Himself is in the form of the jīva or Ego in all. When the śruti speaks of the Cause as Non-existence, it refers to the Avyākṛta, the Undifferentiated, but not to an absolute Non-existence; for, elsewhere, in the words “How can existence come out of non-existence?” the śruti expressly teaches that Non-existence cannot be the Cause. All the apparent self-contradictions thus admitting of an easy explanation, we are right in maintaining that the śruti teaches in one accord that Brahman is the Cause of the universe.
+
+The Upaniṣads do not support other doctrines of Cause.
+In the Vedānta-sūtra I. iv. 28, the same interpretation that we have put upon the teaching of the Upaniṣads as to the Cause of the universe has been upheld by way of shewing that the śruti does not lend any support to the doctrine that the atoms, etc., are the cause of the universe.
+
+(Question):—Does the Upaniṣad anywhere teach that, like Brahman, the atoms, the void (śūnya), and the like are the Cause of the universe? Or does it teach everywhere that Brahman alone, and nothing else, is the Cause?
+
+(Prima facie view):—The śruti teaches also that atoms, etc., are the Cause of the universe, for, it illustrates the Cause by the example of a fig seed. To explain: In the sixth adhyāya of the Chhāndogya-Upaniṣad, where one Uddālaka instructs his pupil Śvetaketu, the former refers by way of illustration to fig seeds which hold mighty trees in their womb, with a view to shew how the vast external universe of gross physical objects is comprehended within the one subtle principle. From this we may understand that the śruti means that atoms (paramāṇus), corresponding to the fig seeds in the illustration, are the Cause of the universe. And the void (śūnya) also is directly declared to be the Cause of the universe in the words “Non-existence this in the beginning was.”[11] The theories of Nature (svabhāva) and Time are also referred to in the words “Svabhāva, the inherent nature, is the cause, as some sages say; Time as some others hold.”[12] Therefore the śruti supports those theories also which respectively maintain that atoms, etc., are the Cause of the universe.
+
+(Conclusion) —The dictum that, the One being known, all is known, cannot be explained in the light of nihilism (śūnya-vāda) or other theories. The śūnya and the like being incapable of producing Brahman, Brahman cannot be known by knowing the void (śūnya) and the like. The illustration of fig seeds and so on can be explained on the ground that Brahman, who is beyond the ken of the senses, is very subtle. It has been said[13] that the word “non-existence” denotes the Avyākṛta or the Undifferentiated, devoid of name and form. Nature (svabhāva) and Time theories are referred to in the śruti only as theories which should be rejected. Hence the conclusion that Brahman alone, as taught in the śruti, is the Cause of the universe,— not the atoms, or the like.
+
+[1]:
+
+Op. cit. 9.
+
+[2]:
+
+A clear explanation of this passage is given by Vidyāraṇya in his commentary on the Upaniṣad, as also in the Chitradīpa, the sixth section in the Vedānta-Panchadasī. The accompanying explanation is derived from both.—(Tr.)
+
+[3]:
+
+Taitt. Brā. 2-8-9.
+
+[4]:
+
+Kaṭha. Up. 4-11.
+
+[5]:
+
+That is to say, Isvara as distinct from jīva is a being evolved from Chit by Avidyā.
+
+[6]:
+
+Op. cit. 4–9.
+
+[7]:
+
+Op. Cit. i. 7-9.
+
+[8]:
+
+The explanation is taken from the commentaries of Śāṅkarā-Chārya, Ānandagiri, and Vidyāraṇya.
+
+[9]:
+
+Bṛ. Up. 2-5-19.
+
+[10]:
+
+Kaus. Up. 3-8.
+
+[11]:
+
+Tait. Up. 2-7-1
+
+[12]:
+
+Śvetā 6-l.
+
+[13]:
+
+Vide ante p, 358
+
+Defence of the Vedic Doctrine.
+In the Vedānta-sūtras (in the Pāda i of the Adhyāya II) all objections raised against the doctrine of Brahman,—which has been made out in the First Adhyāya as the one taught by all Upaniṣads in one voice,—on the ground that it is opposed to the srmitis or teachings of some individual sages and to the logic of experience, have been answered in thirteen disquisitions (adhikaraṇas), all of which together form a defence of the foregoing exposition of the Vedic doctrine. The first disquisition has been digested as follows:
+
+The Veda versus the Sāṅhya system. (Vedānta-sūtras II. i. 1 - 2).
+(The opponent):—The Vedic doctrine of Brahman should make room for the Sāṅkhya teaching; for, as the Sāṅkhya teaching would otherwise have no scope at all, it must prevail as against the other. Of course the Sāṅkhya doctrine has been promulgated for the express purpose of teaching the nature of things as they are; it has nothing whatever to do with Dharma, i e., with the teaching of what one has to do; and therefore, if the teaching of the Sāṅkhya system be set aside even in that matter, then it would have no scope at all. If, on the other hand, the teaching of the Veda, which treats of Dharma as well as Brahman, be set aside so far as it concerns one of them, namely, Brahman, even then it will have ample scope, so far as it treats of Dharma. Accordingly, it is but proper that the Vedic doctrine of Brahman should give in to the Sāṅkhya teaching, inasmuch as otherwise the latter would have no scope at all; whereas (as shewn above) the Vedic teaching can afford to make room for the other.
+
+(The Vedāntin):—As against the foregoing, we hold as follows: It is not right that the Vedic teaching should be made to give in to the Sāṅkhya doctrine; for, the latter has been falsified by the institutes of Manu and the like which speak of Brahman as the Cause of the universe. The institutes of Manu and the like are indeed more authoritative, inasmuch as they are based on the Vedic texts now extant, while Kapila’s doctrine has no such basis. Certainly, we know of no Vedic text whatever supporting the doctrine that Pradhāna is the Cause; and it has been already shewn that all extant Vedic texts point to Brahman as the Cause of the universe. Hence the impropriety of making the Vedic doctrine give in to the Sāṅkhya teaching.
+
+The Veda versus the Yoga system. (Vedānta-sūtras II i. 3)
+(The opponent):—The Yoga doctrine is the science taught by Patañjali. The eight-stepped yoga therein taught is taught in the extant Vedic texts also. In the Śvetāśvata-ra-Upaniṣad, for instance, yoga is taught at great length. Further, yoga is a means to knowledge; for, in the words “with the sharp and subtle mind He is beheld”[1] the śruti declares that the one-pointedness of mind which can be accomplished by yoga is a means to the immediate realisation of Brahman. Hence the authority of the science of Yoga. And this science teaches that Pradhāna alone is the Cause of the universe. Therefore ihe Veda should make room for the Yoga doctrine.
+
+(The Vedāntin):—Indeed the Yoga doctrine is an authority so far as it is concerned with its main aim, which is to teach the eight-stepped yoga; but it is no authority as regards the non-Vedic theory of Pradhāna, which lies away from the main aim of its teaching.—To explain: Having started with the words “Now commences the teaching of yoga,” the science then defines yoga in the words “yoga is the restraint of the modifications of the thinking principle”, and expounds yoga at great length in the sequel; so that the main aim of the science is yoga. The science does not, on the other hand, start with Pradhāna and the rest as the main subject of its teaching. When in the second section which is devoted to an exposition of yama, niyarna, and other steps on the path of yoga, the author explains the evil, the cause of evil, its abandoning, and the means of abandoning it, he makes a casual mention of Pradhāna, etc., as taught in the Sāṅkhya. Pradhāna does not therefore form the main subject of its teaching. Hence no necessity for the Veda giving in to the Yoga doctrine.
+
+The Veda versus the Sāṅkhya reasoning. (Vedānta-sūtras II. i. 4 — 11).
+(The opponent):—It should give in to the empirical reasoning such as the following: The insentient universe cannot have been born of Brahman who is intelligent; for the one is of quite a different nature from the other. What is quite opposed to another cannot be born of that other; as for example, the buffalo is not born of the cow.
+
+(The Vedāntin):—The dictum that the cause and the effect are of the same nature fails in the case of scorpions and hair. We know that the scorpion, a sentient organism, is born of cow-dung which is insentient, and that an insentient thing such as hair is born of the human organism which is sentient. Therefore no dry reasoning independent of the Veda can take a final stand in any matter. Accordingly one of the teachers has said:
+
+“A thing inferred with ever so great a care by logicians however expert is quite otherwise explained by other and greater experts.”[2]
+
+Therefore, the Vedic doctrine cannot be set aside on the strength of the specious argument based upon the distinction between Brahman and the universe.
+
+The Veda versus empirical reasoning generally. (Vedānta-sūtra II. i. 12).
+(The opponent):—Granted that the Vedic doctrine cannot be set aside on the strength of the Sāṅkhya and Yoga systems and their logic. There are, however, other systems, those of Kaṇāda, Buddha and so on; and the Vedic doctrine will have to give way to their teachings and their logic. Kaṇāda, a Maharshi, a great sage, has taught that the atoms (paramāṇus) are the cause of the universe, and supports this theory by the following argument: All things produced are produced out of smaller parts; a cloth, for instance, is produced out of threads; and all molecules are things produced; therefore they must have been produced out of things which are smaller in magnitude. And Buddha, again, who is an incarnation of Viṣṇu, teaches that the universe has come out of abhāva or non-existence and supports that view by logic: Every existing thing is preceded by its non-existence; the dream-world, for instance, is preceded by suṣupti or dreamless sleep. Wherefore, the Vedic doctrine should give in to the mighty systems of Kaṇāda and the like.
+
+(The Vedāntin):—As against the foregoing we argue as follows: When even the Sāṅkhya and Yoga doctrines, treating of Prakṛti, Puruṣa and other things, and which are incidentally here and there cited by the authors of the Purā-ṇas,—by the crest-jewels of Vedic teachers,—have been set aside as weak and unwarranted so far as their teaching as to the Cause of the universe is concerned, much more readily should we set aside as weak and unwarranted the theories of Kaṇāda and the like which are ignored by all wise teachers. Certainly, nowhere in the Purāṇas,—the Pādrna, the Brāhma and the like,—is the theory of atoms and molecules cited even incidentally. On the contrary, in the words “One should not honor, even by a word of mouth, the sceptical rationalists and hypocritical devotees,”[3] such systems are altogether condemned. As to the generalisation that all produced things are produced out of smaller parts, it does not apply to illusion (vivarta); for, we see mighty trees on a distant mountain-top giving rise to the illusory idea of the very minute tip of the grass-blade. Even as to the inference that the universe has come out of non-being, the example of the dream-world cited above does not warrant the general proposition that every produced thing is preceded by its non-existence; for suṣupti is only an avasthā or condition of the Self (Ātman), and since the existence of the Self during suṣupti has thus to be admitted, it follows that the dream-world is preceded by something existing. Wherefore the Vedic doctrine should not give way to the systems of Kaṇāda, Buddha and the like.
+
+The Vedānta versus sensuous perception. (Vedānta-sūtra II. i. 13)
+(The opponent):—The non-duality which has been made out by a connected interpretation of Vedic texts is proved false by pratyakṣa etc.,—by sensuous perception, empirical inference, etc.,—which reveal a distinction between the perceiver and the things perceived.
+
+(The Vedāntin):—No. For, in the case of the ocean we perceive both duality and non-duality: in the form of waves it is dual; and as a body of water it is non-dual. Only, these opposites, duality and non-duality, cannot coexist in that thing which does not altogether admit of even a distinction of aspects and is absolutely one. Wherefore, when it is possible to distinguish two aspects—non-dual as Brahman, and dual as differentiated into the perceiver and the objects of perception,—the Vedic doctrine cannot be set aside on the ground of opposition to our perception of duality.
+
+Non-duality in duality—how far real. (Vedānta-sūtras, II. i. 14 - 20)
+(Question):—Is this non-duality in duality absolutely real or only apparently so?
+
+(Prima facie view):—It is absolutely real; for it never proves false in the case of Brahman any more than in the case of the ocean.
+
+(Conclusion):—“Here there is no duality whatever:”[4] in these words the śruti denies all duality. By reasoning, too, we come to the same conclusion. For, duality and nonduality, which are mutually destructive, cannot coexist in one and the same thing, just as the one moon cannot be two. As to the conclusion arrived at in the preceding article that duality and non-duality in the One Thing are due to difference in Its aspects, even this is not right; for, the non-dual Reality does noLadmit of different aspects. In the ocean or the like, however, both duality and non duality are admitted because of a difference in its aspects, which is a fact of experience; and it is a well-established principle that no fact of experience can be dismissed as unreasonable. It cannot be said that, in the present case also, two different aspects, as Brahman and as the universe, are facts of experience; for, Brahman is knowable only through śās-tras (scriptures). Wherefore non-duality in duality in the case of Brahman is opposed to both śruti and reasoning and has only a relative (vyāvahārika) reality, i.e., it is real only from the stand-point of the unenlightened.—It may be asked, then, what is the Absolute reality? We reply: Non-duality is alone real: apart from the cause, there is no effect; and therefore the cause alone is real. And accordingly the śruti teaches that the cause alone is real, and illustrates the truth by clay and the like.
+
+“By one clod of clay, for instance, my dear, all that is made of clay is known. A product of speech is the changing form, a name; what we call clay is alone real: so, my dear, is the one spoken of.”[5]
+
+This passage may be explained as follows: A big clod of clay is the cause, and pots and dishes, etc., are its changing forms. The Tārkikas (logicians) maintain that pots and dishes, etc., are things quite distinct from clay. To shew that pots, etc., are not independent realities, the śruti speaks of them as vikāras or changing forms; which means that pots, etc., are only different forms of the one thing, clay, and that they are not independent realities any more than childhood, youth, and dotage are independent of Deva-datta. So that even while it manifests itself in the form of pots, etc., clay alone is the independent reality. Therefore, when clay is known, the whole real essence of pots, etc., is known. Unreal as these are, they are not worth knowing. Though these changing forms manifest themselves through the eye, yet, when properly scrutinised, they are found to have no being whatever of their own apart from clay. They exist only in names,—dish, pots, etc.,—which are but a creation of speech. Thus these changing forms have no real being of their own and yet present themselves to consciousness: that is to say, they are false appearance3(mithyā) and are therefore unreal; whereas clay has a being of its own even apart from its changing forms and is therefore real. It is in accordance with this illustration that we should understand the Vedic teaching regarding Brahman, and it is quite clear that in that teaching Brahman corresponds to clay, and the universe to pots, etc. Wherefore, the universe being one with Brahman, the truth is that Brahman is non-dual. Those persons, however, who have not thus investigated the matter learn on the one hand from the teaching of the Veda that Brahman is nondual, while again they are convinced of duality by sensuous perception and empirical inference. As thus the twofold knowledge arises only at first sight, i. e., in the absence of a thorough investigation, we may conclude that the non-duality in duality presented to the mind in the case of Brahman and the universe, as in the case of the ocean and its waves, is but relatively true (vyāvahārika), and that it is considered real only in the absence of investigation.
+
+Īśvara untainted by good and evil. (Vedānta-sūtras II. i. 21 - 23)
+(The opponent):—In the case of jīvas merged in the saṃsā-ra, the Parameśvara or Supreme Lord does good to them by way of endowing them with non-attachment (vairāgya). He has also created evil in the form of sin(adharma)leading to hell (naraka); and while doing so, He, as the Omniscient, knows His identity with the jīvas. This is to say that He does both good and evil to Himself, which is incongruous; for, no sensible person in the world neglects his own good or does evil to himself. The Vedic doctrine, therefore, is open to the objection that it makes the Lord neglect His own good.
+
+(The Vedāntin):—As against the foregoing we hold as follows:—Īśvara is omniscient, and therefore knows that the jīva’s saṃsāra is unreal and that He is untainted in Himself. Hence no room for the objection that the Lord is affected by good and evil.
+
+Duality evolved from non-duality. (Vedānta-sūtras, II. i. 24 - 25.)
+(Theopponent):—“One alone without a second”:[6] from these words we learn that Brahman is devoid of all duality;
+
+i. e., we learn that He is not in Himself made up of distinct parts and that there exists nothing else belonging to the same class as Brahman or to a different class. On the contrary, the things to be created, such as ākāśa, the air, etc., are various. When there is no variety in the cause, there cannot certainly be any variety in the effect; otherwise, from one thing, such as milk, might be evolved things of different kinds, such as curd, oil and so on. Moreover, the śruti describes the evolution of ākāśa and other things in a certain order; and we are at a loss to know what there is to determine the particular order of evolution. Therefore, the evolution of the universe in all its variety and in a particular order cannot take place from Brahman who is one and secondless.
+
+(The Vedāntin):—In point of fact, Brahman is, no doubt, non-dual; but the śruti, reason, and experience tell us that Brahman is associated with avidyā. The śruti says: “Māyā verily is Prakriti(cause), man should know; and Īśvara the possessor of Māyā.” Māyā is the same as avidyā, since both alike are characterised by indefinability. It should not be supposed that this admission of Māyā lands us in duality; for, nothing is veal except Brahman. Thus, though one, Brahman can produce the universe in all its variety with the help of avidyā. Neither should it be supposed that there exists nothing to determine the particular order in the evolution of things; for, avidyā may possess potentialities which bring about the evolution of things in a particular order. Therefore, the evolution of things in the universe in all their variety and in a particular order can take place from Brahman, the secondless.
+
+The theory of transformation maintained. (Vedānta-sūtras II. i. 26 - 29.)
+(The opponent):—In the sixth article (adhikaraṇa)[7] it has been shewn that cause and effect are one; so that, the Vaiśeṣika’s theory of the production of an effect distinct from the cause is not acceptable to the Brahmavādin. He is therefore obliged to accept the theory of transformation (pariṇama), as in the case of milk and curd. Then he may be asked this question: Is it wholly or in part that Brahman transforms Himself into the universe? In the former case, Brahman would be non-eternal; in the latter, Brahman would be made up of parts. Wherefore the theory of transformation cannot be maintained.
+
+(The Vedāntin):—Brahman’s transformation of Himself into the universe is effected by the potentialities of Māyā, as the śruti says, “The Lord appears multiform through māyās (false ideas)”[8] It is not a reality. Therefore the Brahma-vāda cannot be caught between the two horns of the dilemma,—transformation as a whole or transformation in part. Thus, the theory of transformation is not difficult for the Brahmavādin to maintain.
+
+Though incorporeal, Brahman possesses Māyā. (Vedānta-sūtras. II. i. 30 — 31)
+(The opponent):—In the world we find all jugglers, who display magical powers, possessed of a body. Brahman being without a body, how can He have the power of Māyā?
+
+(The Vedāntin):—Though the house-builders and other architects stand in need of earth, timber, grass and other external objects quite distinct from themselves, yet, a juggler can construct houses and the like without resorting to any external things. Similarly, though the worldly juggler stands in need of a body, still, without a body, Brahman may possess Māyā. Perhaps it may be urged that we have the authority of sensuous perception for maintaining that a juggler can produce houses, etc., without any external aids. If so, then, even as regards Brahman, we may rely on the authority of the śruti which says that “the Maheśvara is the possessor of Māyā,”[9] and maintain that He is without a body and yet possesses Māyā.
+
+Evolution as an act of sport. (Vedānta-sūtras II. i. 32 — 33)
+(The opponent):—“Bliss is Brahman:”[10] in these words the śruti declares that the Parameśvara, the Supreme Lord, is ever-contented. If we admit that such a being cherishes a desire for creation, it will detract from His ever-contentedness. If, on the other hand, we deny any such desire, then it is tantamount to saying that, as creating the universe without an intelligent purpose in view, the Īśvara behaves like a lunatic.
+
+(The Vedāntin):—Princes and others, who are quite intelligent, engage in hunting and other kinds of activity only as a matter of sport, with no specific end in view. And inspiration and expiration are facts of everybody’s experience. There are innumerable instances of purposeless activities displayed by children. Like these, Īśvara, though ever-contented, may create the whole universe without any specific end in view and yet be not a lunatic.
+
+Īśvara acquitted of partiality and cruelty. (Vedānta-sūtras. II. i. 34 — 36)
+(The opponent):—Īśvara creates most happy beings such as Devas, as also most unhappy beings such as cattle and other lower animals, and also men who are midway between the two. Thus bestowing happiness and misery of different degrees upon different classes of souls, how can Īśvara be other than partial? Or, bringing about the destruction of Devas, lower animals, men and other creatures in the whole universe,—an act which is extremely reprehensible even to the meanest being,—how can He be other than merciless? Thus, the Īśvara of the Vedānta is open to the charge of partiality and mercilessness.
+
+(The Vedāntin):—In the first place Īśvara cannot be charged with partiality, inasmuch as the different creatures are born in the highest class or in the middle class or in the lowest class of beings just according to their respective karmas. It cannot, however, be urged that this detracts from the independence of Īśvara; for, as the Antaryāmin, the Inner Regulator and Controller dwelling in all beings, He rules all karma.
+
+Here one may say: If, to avoid the charge of partiality against Īśvara, you say that karma is the cause of difference, and again if, to secure Īśvara’s independence, you make Him the Regulator of karma’s operations, in the end you make Īśvara Himself the cause of difference in the lots of different creatures.
+
+In reply we say that this is not a fault at all. The act of regulating consists in the mere preventing of the potentialities of the different things in nature from getting into confusion. These potentialities form the very body or essence of Māyā; and Īśvara is not their creator. Since the respective karmas of the different beings are, by virtue of their inherent potentialities, the cause of the differences, Īśvara who is the mere regulator of their operations cannot be charged with partiality.
+
+Like suṣupti or dreamless sleep, the destruction of the universe, is not a source of pain; on the contrary, it removes all pain; so that Īśvara only shews His mercy by this act.
+
+(Objection):—Though Īśvara is not open to the charge of partiality when, in the minor evolutions, He creates the universe in accordance with the preceding karma, still He is open to the charge as regards His first creation, since there existed no karma preceding that creation.
+
+(Answer):—No. The series of creations is beginningless, as the scriptures say, “no end, no beginning.”[11]
+
+The Attributeless as the material cause. (Vedānta-sūtra II. i. 37)
+(The opponent)That is said to be the prakṛti or material cause which changes itself into the effect. In our experience we find that all material causes such as clay are possessed of attributes. Then, how can the attributeless Brahman be the material cause of the universe?
+
+(The Vedāntin):—It is true that etymologically the term ‘prakṛti’ means that which undergoes change. But this change may take place in two ways: either by way of actual transformation as in the case of milk, etc., or by being mistaken for something else, as a rope is mistaken for a serpent. Now, though the attributeless Brahman cannot undergo actual transformation, He may be mistaken for something else. We do find that one jāti or species, which is attributeless, is mistaken for another: on seeing, for instance, a dirty brāhmaṇa, people mistake him for a śūdra. Therefore, though attributeless, Brahman can be the prakṛti or material cause of the universe.
+
+[1]:
+
+Kaṭha. Up. 3-12.
+
+[2]:
+
+Śloka-Vārtika.
+
+[3]:
+
+Viṣṇupuraṇa, 3–18–101.
+
+[4]:
+
+Kaṭha. Up. 4-11.
+
+[5]:
+
+Chhā. 6–1–4.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्व एव वल्ल्यर्थः ‘ब्रह्मविदाप्नोति परम्’ इति ब्राह्मण वाक्येन सूत्रितः । स च सूत्रितोऽर्थः सङ्क्षेपतो मन्त्रेण व्याख्यातः । पुनस्तस्यैव विस्तरेणार्थनिर्णयः कर्तव्य इत्युत्तरस्तद्वृत्तिस्थानीयो ग्रन्थ आरभ्यते - तस्माद्वा एतस्मादित्यादिः । तत्र च ‘ सत्यं ज्ञानमनन्तं ब्रह्म’ इत्युक्तं मन्त्रादौ ; तत्कथं सत्यमनन्तं चेत्यत आह । त्रिविधं ह्यानन्त्यम् - देशतः कालतो वस्तुतश्चेति । तद्यथा - देशतोऽनन्त आकाशः ; न हि देशतस्तस्य परिच्छेदोऽस्ति । न तु कालतश्चानन्त्यं वस्तुतश्च आकाशस्य । कस्मात् ? कार्यत्वात् । नैवं ब्रह्मण आकाशवत्कालतोऽप्यन्तवत्त्वम् । अकार्यत्वात् । कार्यं हि वस्तु कालेन परिच्छिद्यते । अकार्यं च ब्रह्म । तस्मात्कालतोऽस्यानन्त्यम् । तथा वस्तुतः । कथं पुनर्वस्तुत आनन्त्यम् ? सर्वानन्यत्वात् । भिन्नं हि वस्तु वस्त्वन्तरस्य अन्तो भवति, वस्त्वन्तरबुद्धिर्हि प्रसक्ताद्वस्त्वन्तरान्निवर्तते । यतो यस्य बुद्धेर्निवृत्तिः, स तस्यान्तः । तद्यथा गोत्वबुद्धिरश्वत्वान्निवर्तत इत्यश्वत्वान्तं गोत्वमित्यन्तवदेव भवति । स चान्तो भिन्नेषु वस्तुषु दृष्टः । नैवं ब्रह्मणो भेदः । अतो वस्तुतोऽप्यानन्त्यम् । कथं पुनः सर्वानन्यत्वं ब्रह्मण इति, उच्यते - सर्ववस्तुकारणत्वात् । सर्वेषां हि वस्तूनां कालाकाशादीनां कारणं ब्रह्म । कार्यापेक्षया वस्तुतोऽन्तवत्त्वमिति चेत् , न ; अनृतत्वात्कार्यस्य वस्तुनः । न हि कारणव्यतिरेकेण कार्यं नाम वस्तुतोऽस्ति, यतः कारणबुद्धिर्विनिवर्तेत ; ‘वाचारम्भणं विकारो नामधेयं मृत्तिकेत्येव सत्यम्’(छा. उ. ६ । १ । ४) एवं सदेव सत्यमिति श्रुत्यन्तरात् । तस्मादाकाशादिकारणत्वाद्देशतस्तावदनन्तं ब्रह्म । आकाशो ह्यनन्त इति प्रसिद्धं देशतः ; तस्येदं कारणम् ; तस्मात्सिद्धं देशत आत्मन आनन्त्यम् । न ह्यसर्वगतात्सर्वगतमुत्पद्यमानं लोके किञ्चिद्दृश्यते । अतो निरतिशयमात्मन आनन्त्यं देशतः । तथा अकार्यत्वात्कालतः ; तद्भिन्नवस्त्वन्तराभावाच्च वस्तुतः । अत एव निरतिशयसत्यत्वम् ॥
@@ -1826,6 +3861,83 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+By the word tasmāt, from that, is called to mind the Brahman that was briefly stated in the sentence started with; and by the word etasmāt, from this, is called to memory the Brahman just as It was defined immediately afterwards in the mantra. Ātmanaḥ, from the Self—from the Brahman that was enunciated in the beginning in the words of the brāhmaṇa portion, and that was defined immediately afterwards as truth, knowledge, infinite (in the mantra)—from that Brahman that is called the Self; for It is the Self of all, according to another Vedic text, "It is truth, It is the Self" (Ch VI. viii-xvi). Hence Brahman is the Self.. From that Brahman, that is identical with the Self, ākāśaḥ, space; sambhūtaḥ, was created. Ākāśa means that which is possessed of the attribute of sound and provides space for all things that have forms. Ākāśāt, from that space; vāyuḥ, air—which has two attributes, being possessed of its own quality, touch, and the quality, sound, of its cause (ākāśa). The verb, "was created", is understood. Vāyoḥ, from that air, was created agniḥ, fire—which has three attributes, being possessed of its own quality, colour, and the two earlier ones (of its cause, air). Agneḥ, from fire, was produced, āpaḥ, water—with four attributes, being endowed with its own quality, taste, and the three earlier ones (of fire). Adbhyaḥ, from water, was produced pṛthivī, earth—with five attributes, consisting of its own quality, smell, and the four earlier qualities (of its cause, water). Pṛthivyāḥ, from the earth; oṣadhayaḥ, the herbs. Oṣadhībhyaḥ, from the herbs; annam, food. Annāt, from food, transformed into human seed, (was created), puruṣaḥ, human being, possessed of the limbs—head, hands, etc. Saḥ vai eṣaḥ puruṣaḥ, that human being, such as he is; annarasamayaḥ, consists of the essence of food, is a transformation of the food substance. Since the semen, the seed, emerging as it does as the energy from all the limbs, is assumed to be of the human shape, therefore the one that is born from it should also have the human shape; for in all classes of beings, the offsprings are seen to be formed after the fathers.
+
+Objection: Since all beings, without exception, are modifications of the essence of food and since all are equally descendants of Brahman, why is man alone specified?
+
+Answer: Because of his pre-eminence.
+
+Objection: In what, again, does the pre-eminence consist?
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+[6]:
+
+Chhā. 6–2–1.
+
+[7]:
+
+Vide ante pp. 346–349.
+
+[8]:
+
+Bṛ. Up. 2–5–19.
+
+[9]:
+
+Śvetā. 4–10.
+
+[10]:
+
+Tai. Up. 3–6–1.
+
+[11]:
+
+Bhg. Gītā. 15–3.
+
+The second pāda (quarter) of the second Adhyāya of the Vedānta-sūtras establishes in eight articles (adhikaraṇas) the theory that Brahman is the cause of the universe, by way of condemning all other theories.
+
+The Vedānta versus the Sāṅkhya. (Vedānta-sūtras II. ii. 1—10)
+(Sāṅkhya):—Pradhāna which is composed of pleasure, and pain and ignorance is the prakṛti or material cause of the universe, inasmuch as we find the universe made up of objects of pleasure, pain and ignorance. To explain:—A pot, a cloth, and the like produce pleasure when they are obtained, since they serve the purpose of fetching water, covering the body, and so on. For this very reason, when a person is robbed of them by others, they form a source of pain. When, again, no water has to be fetched, then the pot is not a source of pleasure or pain; it remains an object of indifference. Ignorance (moha) concerning the pot consists in its being thus an object of indifference. Moha (ignorance) is derived from the root ‘muḥ’—to be unconscious; and with reference to objects of indifference no chitta-vṛtti or state of consciousness is seen to arise. Since pleasure, pain and ignorance thus run through the whole universe, Pradhāna is the cause of the universe.
+
+(Vedāntin):—Pradhāna is not the cause of the universe, because, insentient as it is, it cannot have the power of designing and building the universe composed of such a variety of things as the bodies, the senses, mountains, and so on, each with a peculiar form and structure of its own. In the world we see that complex structures such as palaces, of which each part serves a distinct purpose of its own, are all the work of very highly intelligent authors. This incapacity for designing the structure of the universe apart, we cannot conceive how the insentient Pradhāna can ever so act as to bring the universe into existence; for, we see no carriages or other insentient things acting when not acted on by intelligent beings. If, then, to avoid this difficulty, the Sāṅkhya should admit that the sentient spirit (Puruṣa) acts upon Pradhāna, the admission runs counter to his postulate that Puruṣa is unattached. As to the assertion that pleasure, pain and ignorance run through pots and other things in the universe, we say that the proposition cannot de maintained, because pleasure, pain and ignorance are internal (subjective states) whereas pots and other things are external objects. Therefore, Pradhāna cannot be the cause of the universe.
+
+The Vedānta versus the Vaiśeṣika.
+In the last chapter, when answering the Sāṅkhya’s objection against the theory that from the sentient Brahman is evolved the universe which is insentient and is therefore of quite a different nature from its cause, the Vedāntin illustrated his theory by the observed fact of the birth of a scorpion from the cow-dung. Thereby the Sāṅkhya’s objection was answered, and the Vedānta theory was so far maintained.
+
+In the present chapter the Vedāntin has attempted a refutation of rival theories and has overthrown, in the first article the Sāṅkhya doctrine of cause. He has now to refute the Vaiśeṣika theory.
+
+How far the Vaiśeṣika theory supports the Brahmavada. (Vedānta-sūtra II. ii. n.)
+The Vaiśeṣika theory having been worked out in great detail, a person who has been thoroughly impressed with that theory, would pay no regard to the theory that Brahman is the cause, unless he is furnished with an illustration—of a cause producing an effect differing in its nature from that cause,—taken from his own system. Now, we shall proceed to enquire whether the Vaiśeṣika system furnishes an instance of a cause producing a dissimilar effect. It may at first sight appear that the system furnishes no instance; for, according to that system, a white cloth is produced out of white threads only, not out of threads of red colour. The Vedāntin maintains that the system does furnish instances of causes producing dissimilar effects. To explain: a paramāṇu (ultimate infinitesimal particle) is, according to the Vaiśeṣika, of the size spoken of as all-round-ness, (pārimāṇḍalya). A combination of two paramāṇus—as opposed to atoms—which cannot be measured in terms of atoms produces a dvi-aṇuka (a molecule of two atoms) which can be measured in terms of an atom. This is one instance. Similarly, a dvi-aṇuka is short (hrasva) in measure, and has therefore no length; and a combination of three such molecules produces a tri-aṇuka (three-atomed) molecule having the measure of length, and so far immeasurable in terms of atoms. This is another instance. So also other instances can be cited from the Vaiśeṣika system.
+
+The Vaiśeṣika theory of creation overthrown. (Vedānta-sūtras II. ii. 12—17)
+(The Vaiśeṣika):—The universe of the last cycle is dissolved at the time of Pralaya; and again, when a desire to create arises in the Great Lord, then, in virtue of the karma of sentient beings, activity springs up for the first time in the unmoving paramāṇus (ultimate particles). As a result of this activity, one paramāṇu combines with another, and out of this combination a dvi-aṇuka is formed, and out of a combination of three dvi-aṇukas, a tri-aṇuka is formed. In this way the whole universe is produced. In the absence of all contradiction to this theory, we maintain that paramāṇus combine together and produce the universe.
+
+(The Vedāntin):—It has been said that activity first springs up in the paramāṇus. We ask: Has this activity a cause or not? If it has no cause, it may spring up at all times, since there is nothing to restrict it to a particular occasion; and then there can be no dissolution (pralaya). If it has a cause, then, again, we ask: Is that cause seen or unseen? Is it something suggested by our ordinary experience or something transcendental? In the first place the cause cannot be something seen or what our ordinary experience can suggest; for, no action or reaction (pra-yatna or pratighāta) is possible prior to the creation of the bodily organism. As to Īśvara’s action (prayatna), it is eternal and cannot therefore be an in variable antecedent of the first activity which is occasional. In the next place, the cause of the first activity cannot be something unseen or transcendental; for, the transcendental or supersensu-ous cause (adṛṣṭa or the latent force of the past karma) is said to inhere in the Ātman and cannot, therefore, be related to paramāṇus. Being placed in such dilemmas as these, the Vaiśeṣika’s explanation of the first activity in the paramāṇus cannot be accepted, and no combination of paramāṇus as a result of that activity is therefore possible. Thus the theory that the universe arose out of the paramāṇus combined together is for ever cast away.
+
+The Vedānta versus Buddhist Realist. (Vedānta-sūtras II. ii. 18 — 27.)
+(The Buddhists):—There are some Buddhists who maintain that external objects exist as such, and they hold as follows: There are two aggregates, the external and the internal. The external aggregate comprises the objects such as earth, rivers, oceans, and so on; and the internal group is made up of the mind and its modes. The whole universe consists of these two aggregates and no more. The paramāṇus are the cause of the external aggregate. They are of four classes; some of them are hard and are spoken of as the atoms of earth. Some are viscid and are spoken of as the atoms of water. The atoms of a third class are hot and are spoken of as the atoms of fire. The atoms of the fourth class are mobile and are spoken of as the atoms of the air. Out of the ultimate atoms (paramāṇus) of these four classes combining together simultaneously is formed the external aggregate. The cause of the internal aggregate is made up of five skandhas (groups).
+
+These groups are
+
+Rūpa-skandha, the group of forms, composed of sounds, touch, etc., which are perceived through the mind;
+
+Vijñāna-skandha, the group of knowledge, which consists of cognitions of these forms;
+
+Vedanā-skandha, the group of feeling, which consists of pleasure and pain caused by the cognitions;
+
+Saṃjñā-skandha, the group of designations, which is made up of names such as Devadatta;
+
+Saṃskāra-skandha, the group of tendencies, made up of the latent impressions left by the four groups mentioned above.
+
+Out of these five groups (skandhas) combined together is evolved the internal aggregate. Thus the two aggregates admit of an explanation.[1]
+
+(The Vedāntin):—We ask: Is there an Intelligence external to these two aggregates and bringing about aggregations of atoms and skandhas? Or do they themselves aggregate together? Suppose the answer to the former question is in the affirmative; then we ask again, is that Intelligence an abiding entity or a momentary existence? To say that the Intelligence is an abiding entity is to contradict the fundamental doctrine of the Buddhists that everything is momentary. Suppose the Intelligence is momentary; then it is impossible to explain how, having not itself existed at one moment, it can bring about the aggregation at the next instant. If the Buddhist should say that there exists no Intelligence external to the aggregates and bringing about their aggregation, we then ask, how can the insentient skandhas and atoms aggregate together into their respective forms, of their own accord without a governing Intelligence. Thus the Buddhistic doctrine of the two aggregates does not accord with reason.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2162,6 +4274,340 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Answer: In his competence for karma and knowledge. For man alone is qualified for rites and duties as also for knowledge, by virtue of his ability, craving (for results), and non-indifference (to results). That a person, desirous (of results) and possessed of learning and capacity is qualified for work and knowledge, is proved by the evidence of another Vedic text which says: "In man alone is the Self most manifest, for he is the best endowed with intelligence. He speaks what he knows, he sees what he knows; he knows what will happen tomorrow; he knows the higher and lower worlds; he aspires to achieve immortality through mortal things. He is thus endowed (with discrimination), while other beings have consciousness of hunger and thirst only" (Ai. Ā. II. iii. 2. 5).
+
+The intention here is to make that very human being enter into the inmost Brahman through knowledge. But his intellect, that remains engaged in the particulars that simulate the outer objects, thinking them to be the Self, though they are non-Selves, cannot without the support of some distinct object, be suddenly made contentless and engaged in the thoughts of the inmost, indwelling Self. Therefore, on the analogy of the moon on the bough,footnote{Though the moon is far away, it is at times spoken of as "the moon on the bough", because she appears to be near it. The point is that, the idea of something, which escapes ordinary comprehension, is sought to be communicated with the help of something more tangible though, in reality, the two are entirely disparate.} the text takes the help of a fiction that has an affinity with the identification of the Self and the physical body; and leading thereby the intellect inward, the text says, tasya idam eva śiraḥ: tasya, of that human being who is a modification of the essence of food, idam eva śiraḥ, this is verily the head—that is well known. The text, "This is verily the head", is stated lest somebody should think that the head is to be imagined here just as it is in the case of the vital body etc., where things that are not heads are imagined to be so. Similar is the construction in the case of the side etc. Ayam, this—the right hand of a man facing east—is the dakṣiṇaḥ pakṣaḥ, the southern side. Ayam, this—the left hand—is the uttaraḥ pakṣaḥ, the northern side. Ayam, this—the middle portion (trunk) of the body—is the ātmā, self, soul of the limbs, in accordance with the Vedic text, "The middle of these limbs is verily their soul" (Ai. III. v. 4). Idam, this—the portion of the body below the navel, is the puccham pratiṣṭhā, the tail that stabilises. Pratiṣṭhā derivatively means that by which one remains in position. The puccha (here) is that which is comparable to a tail, on the analogy of hanging behind, as does the tail of a cow. On this pattern is established the symbolism in the case of the succeeding vital body etc., just as an image takes its shape from molten copper poured into a crucible. Tat api, as to that also, illustrative of that very idea contained in the brāhmaṇa portion; eṣaḥ bhavati ślokaḥ, here occurs a verse—which presents the self made of food.
+
+Since Brahman, that is truth, knowledge, and infinity, brought about this creation—starting with space and ending with the body made of food—then It entered into it, and seems to be possessed of distinctions because of this fact of entry, therefore one should realise thus: “I am that Brahman which is the Bliss that is distinct from all creation and is possessed of such characteristics as invisibility.” For the (subject of ) entry (of Brahman) is meant to imply this. In the case of one who knows thus, good and bad deeds do not bring about a rebirth. This was the idea intended to be conveyed in the Part On Bliss (Ānanda-vallī). The knowledge of Brahman, too, has been concluded. After this is to be taught concentration which is helpful to the knowledge of Brahman as also such meditations with regard to food etc., as have not been dealt with so far. Therefore this Part beigns. The story is meant to heighten the value of the knowledge by showing that it was imparted to a son by a father.footnote{As a valuable heritage out of affection.}
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+The Vedānta versus Buddhistic Idealism (Vedānta-sūtras, II. ii. 28 — 32).
+(The Buddhist):—Some Buddhists maintain that external objects do not really exist as such. They say that Vijñāna-skandha (group of cognitions)is alone real. It cannot be urged, they say, that this proposition is opposed to our ordinary experience (vyavahāra). For, in svapna (dream) experience of external objects is possible although at the time the mind alone really exists while the external objects do not really exist. So our experience of external objects is possible in the waking state, though they do not really exist at the time. Thus it stands to reason that Vijñāna-skandha alone is real.
+
+(The Vedāntin):—As against the foregoing we hold as follows: The illustration of svapna or dream state does not apply to the case; for, our dream experience proves false in the waking state; whereas our experience of the waking state never proves false. Neither can it be said that there is no evidence for the existence of external objects; for it is witnessed by our consciousness. Pots, etc, are indeed experienced in consciousness as things existing in the external world. Perhaps it may be urged on the other side that it is our own mind (buddhi) that manifests itself as pots and other external objects, and that this idea is expressed in the words, “the reality that is knowable within manifests itself as if it were something external.” If so, we reply that these very words constitute the evidence for the existence of the external world. If external objects nowhere exist at all, no idea of external objects is possible, and the words “as if it were something external” would have no meaning at all. Therefore, as external objects do exist, it cannot be maintained that Vijñāna alone is real.
+
+The Vedāntin versus the Arhats. (Vedānta-sūtras, II. ii. 33 — 36)
+(The Arhat):—There are in the main two padārthas (categories), Jīva and a-Jīva. Jīva, the soul, is intelligent, is of the size of the body in which it dwells, and is made up of parts. A Jīva, the non-soul, is of six classes: one class comprises mountains and the like, and the other five are:
+
+āsrava, the aggregate of the senses, so called because it is through these senses that the soul moves among the sense-objects;
+
+saṃvara, (non-discrimination, etc.,) which enshrouds the discriminating faculty;
+
+nirjara (austerity)—such as plucking of the hair, sitting upon a heated stone—the means of causing the decay of desire, anger, and other passions;
+
+bandha (bondage), the series of births and deaths brought about by the eight kinds of karma, four of them being injurious acts and constituting the four kinds of sins, and the four others being non-injurious acts and constituting the four kinds of meritorious action;
+
+mokṣa (release) which consists in the soul constantly rising upward when, by the means pointed out in the scriptures, it has risen above the eight kinds of karma.
+
+[In the Sarvadarśana-sangraha, Sāyaṇa explains this point further as follows:
+
+If a thing absolutely exists, it exists altogether, always, everywhere, and with every-body, and no one at any time or place would ever make an effort to obtain or avoid it, as it would be absurd to treat what is already present as an object to be obtained or avoided. But if it be relative (or indefinite), the wise will concede that at certain times and in certain places any one may seek or avoid it. Moreover, suppose that the question to be asked is this: “Is being or non-being the real nature of the thing.?” The real nature of the thing cannot be being, for then you could not properly use the pharse, “It is a pot” (ghaṭo’sti), as the two words “is” and “pot” would be tautological; nor ought you to say, “It is not a pot,” as the words thus used would imply a direct contradiction; and the same argument is to be used in other questions. As it has been declared,
+
+“It must not be said ‘It is a pot,’ since the word ‘pot’ implies ‘is’; nor may you say ‘it is not a pot,’ for existence and non-existence are mutually exclusive,” &c.
+
+Thus said the teacher in the Syādvāda-mañjarī—
+
+“A thing of an entirely indeterminate nature is the object only of the Omniscient; a thing partly determined is held to be the true object of scientific investigation. When our reasonings based on one point proceed in the revealed way, it is called the revealed Syād-vāda, which ascertains the entire meaning of all things.”
+
+“All other systems are full of jealousy from their mutual propositions and counter-propositions; it is only the doctrine of the Arhat which with no partiality equally favours all sects.” [2]]
+
+The nature of these seven categories is determined on the principle known as the saptabhaṅgī-nyāya, ‘the system of seven paralogisms.’ This principle is stated as follows:
+
+“May be, it is,”
+
+“May be, it is not,”
+
+“May be, it is and it is not,”
+
+“May be, it is indefinable,”
+
+“May be, it is and yet indefinable,
+
+“May be, it is not and indefinable,”
+
+“May be, it is and it is not and indefinable.”
+
+‘Syāt’ (may be) is here an indeclinable particle meaning ‘a little.’ Now there are four classes of opponents (to the Jain doctrine) who severally hold the doctrine of existence, the doctrine of non-existence, the doctrine of existence and non-existence successively, and the doctrine that everything is indefinable (anirvachanīya). And again there are three other classes holding one or another of the three first theories in conjunction with the fourth. As against these seven classes of opponents, the seven kinds of reasoning should be employed. When, for example, the holder of the doctrine of existence comes up and scornfully asks the Ārhata, “Does mokṣa exist in your system?” then the Ārhata answers “It exists a little.” Similarly, as against other schools, he answers “It does not exist a little,’, and so on. Thereby all opponents are abashed to silence. Thus, by the all-sufficient principle of saptabhaṅgīnyāya, the nature of jīva and other categories is made out, and so far there is nothing anomalous in the system.
+
+(The Vedāntin): —This reasoning on the so-called principle of saptabhaṅgī is illogical, inasmuch as it predicates existence of soul when answering the question of the holder of the doctrine of existence, and it predicates non-existence of the same soul when answering the question of the holder of the doctrine of non-existence. The Ārhat predicates two quite opposite attributes of one and the same subject. And it is not right to maintain that the soul is made up of parts; for, then it would be non-eternal. If the soul be non-eternal who is there to seek for mokṣa as an end? Wherefore, the nature of the soul and other categories cannot be determined by the illogical reasoning called the sapta-bhaṅgī.
+
+The Vedānta versus Theism. (Vedānta-sūtras, II. ii. 37—41)
+It has already[3] been shewn, on the mere strength of scriptures, that Īśvara is both the efficient and the material cause of the universe. The Tārkikas, Śaivas and other theists do not assent to this doctrine and maintain on the contrary that Īśvara is the mere efficient cause of the universe. In support thereof, they resort to the following course of empirical reasoning: The potter is not the material cause of the pot which he makes; he is only the efficient cause, as the controlling agent operating upon the rod, wheel and other things. Like the potter, Īśvara only stands beside the universe of which he is the efficient cause.
+
+(The Vedāntin):—It is not right to maintain that Īśvara is the mere efficient cause; for, then, it will be difficult to acquit Him of partiality, cruelty and other faults. It may be asked, how does the Vedāntin acquit Him of those faults? We reply that Īśvara creates the universe in accordance with the karma of living beings; and we say so on the authority of Revelation (Āgama). If the thiest should seek refuge with Āgama as the last resort, then he should abandon the doctrine of extra-cosmic God, inasmuch as in the words “Manifold may I become”[4] the śruti declares-that Īśvara is the material cause. Hence the unsoundness of the theory of extra-cosmic God.”
+
+The Vedānta versus the Pāncharātra. (Vedānta-sūtras, II. ii. 42 — 45)
+(The Pāncharātra):—The Bhāgavatas of the Pāncharātra school hold as follows: The One Lord, Vāsudeva, is the material as well as the efficient cause of the universe. The breaking of the bondage of mundane existence is effected by worshipping Him, by knowing Him and by meditating on Him. From Vāsudeva, jīva who is spoken of as Sankarshaṇa is born; from jīva is born manas spoken of as Pradyumna; from manas is born egoism (ahaṃkāra) spoken of as Aniruddha. The whole universe is arrayed in the four forms of Vāsudeva, Saṃkarṣaṇa, Pradyumna and Aniruddha.
+
+(The Vedāntin):—As not opposed to the teaching of the śruti, the teaching of the Pāncharātra regarding Vāsudeva and His worship, etc., may be accepted. But the assertion that jīva is born is wrong and cannot be maintained. for, if jīva were born it would lead us to the conclusion that a man will not reap what he has sown and that he reaps what he has not sown. To explain: since the jīva of a former creation had a birth at the beginning of that creation, he must have been destroyed at the end of it, so that the acts of dharma and adharma done by him could not bear fruit, and it would therefore follow that they were destroyed. And the new jīva that is born at the beginning of this creation comes by pleasure and pain here, though he has not already done acts of dharma and adhrma, and thus reaps what he has not sown. Thus the birth of the soul as taught in the Pāncharātra is unsound.
+
+[1]:
+
+Vide Minor Up. Vol II. pp. 89–90.
+
+[2]:
+
+Translated by Prof. Cowell.
+
+[3]:
+
+Vide ante pp. 335–336.
+
+[4]:
+
+Tai. Up. 2—6.
+
+The seed of human organism.
+From earth co-operated by rain, etc., all plants, such as rice, composed of the five guṇas or component parts, come into being in orderly succession. To say that the earth is co-operated by rain, etc., is to say that the earth becomes quintupled; i.e., it combines with the other four elements and thus forms a compound of all the five elements. And all food, all that is edible, is derived from plants. From the food, when digested, comes chyle (rasa); chyle generates blood, blood generates flesh, and flesh gives birth to fat (medas); from fat bones are produced, and bones give rise to marrow (majjā); from marrow comes the semen, which, combined with the mother’s blood (asṛj), constitutes the seed (bīja).
+
+The seed developing into man.
+With his intellect enveloped by the mighty snares of avidyā or ignorance of his real Self, with his heart carried away by the fish-hook of insatiable kāma(desire) that is born of non-discrimination (moha), man, the father of the one yet to be born, is assailed by darkness (tamas), struck down by the arrows of sense-objects that are poisoned with attachment and discharged from the bow of desire with all the force of purposeful thoughts. Then he is powerless as if possessed with a demon; and urged on by the karma of the person that is to be born, he falls amain into the woman-fire, as the moth rushes into a blazing fire, covetous of its flame. When the man has embraced the woman, the semen described above is extracted from every part of the body; and through the semen-carrying tube (nāḍī), it is soon let into the womb, in the manner determined by their karma and knowledge.[2] The semen thus poured into the womb and acted on by the controlling force of the two causes— namely, the former karma and knowledge—passes successively through the embryonic states of ‘kalala’ and ‘budbuda’ in a few days. Then it passes on into the state of the foetus (peśī) and then becomes a compact mass (ghana). This compact mass gradually assumes the form of a body endued with various limbs, and from these limbs grow the hairs. With whatever elements of matter (bhūtas) and with whatever senses (karaṇas) the soul was associated in the former birth, the same elements and the same sense-organs go to make up the organism in which the soul is to be born here in the present life;[3] and this we maintain on the strength of the śruti which declares as follows:
+
+“As a goldsmith, taking a piece of gold, turns it into another newer and more beautiful shape, so does this self, after having thrown off this body and dispelled all ignorance make unto himself another newer and more beautiful shape.”[4]
+
+The action of five fires in the birth of man.
+The śruti elsewhere says:
+
+“Into the five fires of heaven, rain-cloud, earth, man and woman, the Devas pour the oblations of faith, soma (moon), rain, food, and semen; and when the fifth oblation has been made, the soul is born as man.”[5]
+
+Here the śruti mentions the stages through which the constituents of human organism have passed. The Devas, i.e., the prānas or life-forces of the man[6], pour his faith (śraddhā) into the fire of heaven. The matter of heaven, thus acted on by the faith of the individual and by the life-forces, becomes the luminous matter of heaven, the soma-rājan. The same life-forces of man then pour that matter of heaven (soma) into the fire of rain-cloud; and thence it comes as rain. Then the Devas pour this rain into the third fire called earth, and there comes the food. This food enters into man and is converted into semen, and this semen, when cast into the woman’s womb, becomes man.
+
+Limitation of the Self as man by avidyā.
+The Virāj, the Universal Self manifested in His vesture of the gross physical matter of the universe, has been evolved from the Sūtra, the same Universal Self manifested in the subtle matter of the universe; and though infinite and coextensive with the whole universe, He yet becomes a limited being through ignorance (sammoha), and thinks “this much I am”—with reference to the physical body of man, in virtue of kāma and karma. In the same fashion the sūtra, manifested both as the Universal Being and as limited beings in the subtle matter of the universe, becomes limited as the liṅga-śarīra or subtle body 'of man which is made up of the seventeen constituents.[7] The source of this twofold limitation is in the Avyakta, the Unmanifested Cause; and this Avyakta, as limited in the human organism, is identical with man’s Ego in the suṣupti state. The Supreme Self who is beyond the cause and the effects above referred to, and who is infinite in Himself, becomes by avidyā what is called the Kṣetrajña, the knower of the body, the self-conscious Ego, as manifested in man, who is a mere semblance of the Supreme Conscious Self. Hence the words of our Lord, Śrī Kṛṣṇa: “Do thou know Me as the Kṣetrajña.”[8]
+
+Avidyā and its proof.
+It is avidyā,—the consciousness ‘I do not know,’ bringing about the limitation of the Supreme Self as the self of man,—which is the sole cause of the threefold limitation above referred to. Our consciousness is the sole evidence of its existence, just as the consciousness of the owl is the sole evidence of the night’s darkness that it sees during our daytime. That is to say: nothing but Consciousness exists as an objective reality; and for the existence of avidyā in It, there is no proof other than our own experience (svānu-bhava). He who seeks to prove avidyā by proper tests of truth is, indeed, like one who tries to see the darkness of a mountain-cave by means of a lamp. What the human consciousness knows as the non-self is all evolved from avidyā, and is looked upon as avidyā itself, as false knowledge. Vidyā or real knowledge is identical with the Self; it is Consciousness itself. Avidyā is the non-perception of the Self, the veil of the Self. It is not a mere negative of vidyā, since the mere absence of vidyā cannot act as the veil of the Self. The negative prefix ‘a’ in ‘avidyā’ implies only that the thing denoted by the word is something opposed to or other than vidyā, —as in ‘a-mitra (non-friend)’ and ‘a-dharma (demerit)’; —not that it is the mere absence of vidyā. And, when properly examined, all differentiation perceived by the deluded minds in the nonself,—in the external universe,—as being and non-being, resolves itself into this non-perception, i.e., is finally traceable to the idea ‘I do not know’; and it is therefore proper to hold that it is all a manifestation of avidyā.
+
+The growth of the subtle body
+With his discrimination obscured by this avidyā, the human Ego (jīva) abandons his former body, and with the upādhi of the liṅga-śarīra enters the womb of the mother, wafted thither by the strong winds of karma.
+
+The solid, watery, and fiery substances eaten by the mother are each resolved into three parts; and each of these three parts undergoes a definite transformation. Thus the subtlest portion of the solid food builds up manas, buddhi, and indriyas (senses); the subtlest part of the watery food builds up prāṇa or life-breath in all its various manifestations; the subtlest part of the fiery food builds up speech and other organs of action. Their less subtle parts are transformed respectively into flesh, blood, and marrow; and the grossest parts are transformed into dung, urine, and bone.
+
+Evolution of manas, etc., from Consciousness.
+The several senses are evolved from the Ahaṃkāra (Egoism) under the impulse of former impressions (bhāvanās) which are now brought up by karma; and the nature and efficiency of the senses so evolved depend therefore upon the former karma and knowledge of the individual concerned. To illustrate: The organ of hearing is evolved from the consciousness “I am the hearer;” and this principle should be extended to the evolution of the other indriyas or senses: from Egoism conjoined with the consciousness “I am the toucher” the sense of touch is evolved; and from the Egoism conjoined with the consciousness “I am the seer,” the sense of sight is evolved. Thus it is from the Ahaṃkāra acted on by Consciousness that the senses are evolved, not from the Ahaṃkāra pure and simple as some Sāṇkhyas hold.
+
+The Self is unborn.
+Ātman is said to be born when the body is born just as when the pot is produced the ākāśa of the pot is said to be produced. Ātman being thus really not subject to birth, He is not subject to other changes, inasmuch as all these changes presuppose the change called birth.
+
+Review of the past lives just before birth.
+As this visible physical body of the man lying in the womb develops, his liṅga-śarīra also develops itself more and more. In the ninth or tenth month after conception, when all his senses (karaṇas) have been developed, and prior to his birth into the world, all the vāsanās or latent impressions gathered up in the past innumerable births present themselves one after another to the view of the embodied soul who, in his liṅga-śarīra, has already entered into the womb under the impulse of his past dharma and adharma and is lying there awake in all his senses. Man, thus awakened as to his past experience stored up in him as vāsanās or latent impressions, becomes alive to the misery of existence in the womb and the like.
+
+“Ah, what a great misery has befallen me!” Thus feeling dejected, he then grieves about himself in the following wise:
+
+“Ere entering this womb, I often suffered intolerable excruciating pain; I often fell into the burning sands of the hell that burn the wicked souls; but these drops of the pitta fluid heated by the digestive fire of the stomach cause more excruciating pain to me who am held down in the womb; and the worms in the stomach, with their mouths as sharp as the thorns of the kūṭaśālmalī plant,[9] torture me, who am already tormented by the saw-like bones on each side. The misery of the kumbhīpāka hell looks very small by the side of the torture in the womb which is full of all mal-odors and is burning with the digestive fire of the stomach. Lying in the womb, I suffer all the misery of the hells where the wicked souls have to drink of pus, blood and rheum, and to eat of things vomitted; and I suffer all the misery of the worms that live in the dung. The greatest misery of all hells put together cannot exceed the pain now suffered by me lying in the womb.”[10]
+
+The misery of birth and infancy
+Then squeezed by the net-work of bones, overwhelmed by the fire of the stomach, with all the limbs smeared with blood and liquid discharges, and enveloped in a membrane, tormented by excruciating pain, crying aloud, with the face downwards, he emerges out of the womb as if delivered from a snare and drops down lying on the back. Then the baby knows nothing, and remains like a mass of flesh and foetus. He has to be guarded from the grip of dogs, cats and other carnivores, by others with sticks in hand. He cannot distinguish the demon from the father and Ḍākinī[11] from the mother; he cannot distinguish pus from milk. Fie upon this miserable state of infancy!
+
+The misery of youth.
+Then, on attaining youth, he grows haughty and is assailed with the fever of sexual passion. All on a sudden he sings aloud, and as suddenly he leaps or jumps and ascends a tree. He frightens the mild; and, blinded by the intoxicating love and anger, he pays no heed to anything whatsoever.
+
+The misery of old age.
+Then attaining to the age of decrepitude which is the object of all insult, he becomes miserable. With the chest choked up by phlegm, he cannot digest the food; with fallen teeth, with weak sight, having to eat of sharp and bitter and astringent things, with the loins, neck and hands, thighs and legs, bent down by the morbid humours of wind, he becomes quite helpless, assailed by myriads of diseases, insulted by his own kinsmen, precluded from all ablutions, smeared with dirt all over the body, lying on the floor, embracing the earth as it were. Having swallowed all the intelligence, memory, courage, bravery, and the strength of the youth, this damsel of a Jarā[12] feels as if she has achieved all and dances with joy to the drum of asthmatic cough, to the kettle-drum of the roaring stomach, to the flute of the sonorous breath, with the garment-hem of white mustachios, with the petty-coat of the wrinkled and grey-haired skin, having a third leg as it were in the staff, again and again reeling and tumbling; brilliant in the gold-jewels of projecting knots of flesh, veiled in the thin skin, with the tinklings of moving anklets caused by the rubbing of the heel and knee-bones.
+
+The misery of death and the after career.
+To the death-pangs that succeed, there is no parallel. Creatures suffering from the direst maladies of the body are afraid of death. In the very embraces of kinsmen, the mortal creature is dragged away by death, as the serpent lying hidden in the depths of the ocean is dragged away by the kite. “Ah! my dear! my wealth! O my son!” While thus bitterly weeping, man is swallowed by death as a frog by a serpent. It is meet that the seeker of mokṣa should remember the pangs of the dying man whose vitals are cut to pieces, and whose joints are unloosed. “When thy consciousness fails thee and with it thy perceptive faculty, when tied by the band of death, how canst thou find a saviour? Encountering darkness everywhere, as when entering a deep pit, thou wilt see with distressed eyes, thy kinsmen beating their breasts. Thou wilt then find thyself dragged by kinsmen all around with their iron-bands of affection.” Tormented by hiccough, withering away by hard breathing, dragged by bands of death, man finds no refuge.
+
+Mounted on the wheel of saṃsāra, and led on by the couriers of death, and bound fast by the death-band, man grieves, ‘where am I to go?’ As man goes alone after death, his karma alone leading him on,—is he a wise man who in this world of māyā thinks that the mother, father, elders, sons and kinsmen are all his and will come to his help? This world of mortals is verily like a resting-tree. One evening birds meet together on a tree for the night’s rest, and the next morning they leave the tree and part from one another and go their way; just so do men meet for a time as relatives and strangers in this world and then disperse. Birth leads to death, and death to birth; thus without rest man wanders for ever like ghaṭī-yantra (a machine for raising water).
+
+The study of kośas and its purpose.
+Having described the evolution—from Brahman—of the universe including man, the śruti proceeds to shew how to bring about the destruction of the great evil of saṃsāra. It is with this end in view that the five kośas of man will be described; and by resolving each kośa into that which precedes it in evolution, each effect into its immediate cause till the Ultimate Cause is reached, man will be led on to a knowledge of Brahman who is neither the cause nor the effect, and of the unity of his Self and Brahman.
+
+Saṃsāra is due to avidyā.
+The dwelling in the womb and all other vicissitudes of existence described above as making up the evil of saṃsāra pertain to the liṅga-deha, or subtle body. Though the real Self of man has nothing to do with those vicissitudes, still, by delusion (sam-moha), by confounding together the two bodies and the real Self, he thinks that he himself is subject to the changes. Identifying himself with buddhi (understanding, intellect), man regards himself as the cogniser, and engages in the act of congnising. Identifying himself with manas, he regards himself as the thinker, and as a result of this confusion he performs mental acts. Identifying himself with prāṇa (up-breathing) and other forms of vitality he feels concerned in all outgoing activities. And identifying himself with sight and other senses, he is engrossed in thinking of color and so on. Similarly, when the physical body is burnt, he thinks himself burnt; the deluded man regards himself black and thus puts on the blackness of the body. By avidyā man becomes attached to cattle, wealth and the like and thinks himself the owner of them; and by attachment he ascribes to himself the affections of the physical body and the liṅga-śarīra, and thinks that he is a student, a householder, an ascetic, a sage, and so on. The body is in fact a product of the various elements of matter, quite foreign to the real Self of man, and man subjects himself to evil by mere delusion, by regarding the human organism as ‘I’ and ‘mine’.
+
+Brahmavidyā is intended for man.
+Though all beings alike—the lower kingdoms as well as man,—are products of food and are evolved from Brahman primarily, still, the human being is here made the subject of investigation, simply because it is man who is qualified for karma and jñāna, who is capable of acting and knowing aright. Man is plunged deep down in this ocean of saṃsāra, in this repository of all evil; and it is man whom the śruti seeks, by means of Brahmavidyā, to unite to Brahman, to his own Innermost Self.
+
+The process of imparting Brahmavidya.
+The śruti tries to impart this Brahmavidyā or knowledge of Brahman by an exposition of the five kośas. By affording to man an insight into the nature of the kośas (the sheaths of the Self), it will be shewn that Brahman beyond the kośas is one with man’s real Self within. It is indeed by first pointing to the end of the tree’s branch that one points out the moon beyond. The human mind which is fully tainted with the vāsanās—with the tendencies and impressions of past mundane experiences—that have accumulated in this beginningless saṃsāra can realise the real Self within only by some peculiarly appropriate process, and it is this appropriate process which the śruti describes in the sequel.
+
+The one Self differentiated into the Ego and the non-Ego.
+The Pratyagātman, the real Self within, is one in Himself, untouched with any duality; neither does there exist anything whatever even outside the Self. The one Self is, owing to avidyā, differentiated into the two false categories of the Ego and the non-Ego. That is to say, when the one true Self is not realised in His true nature as one, that very Self appears differentiated as the Ego and the non-Ego; so that all the differentiation we are conscious of is due to avidyā and therefore false; and the Self remains all the while one in fact, untouched by duality.
+
+The kośas, subjective and objective.
+There are five kośas or sheaths in which the Self manifests Himself as the Ego,—namely, the Annamaya or the one composed of food, the Prāṇamaya or the one composed of vitality, the Manomaya or the one composed of thought, the Vijñānamaya or the one composed of intelligence, and the Ānandamaya or the one composed of bliss; and corresponding to these there are five kośas or sheaths in which the same Self manifests Himself as the objective, as the non-Ego,—namely, Anna or food, Prāṇa or vitality, Manas or thought, Vijñāna or intelligence, and Ānanda or bliss.
+
+So that, ultimately, there are five principles,—
+
+Anna,
+
+Prāṇa,
+
+Manas,
+
+Vijñāna
+
+and Ānanda.
+
+Anna is the Virāj (the radiant), that which is manifested to our senses, the physical. This has grown or evolved out of Prāṇa or vitality.
+
+Prāṇa, Manas, and Vijñāna constitute what is called the sūtrātman. This Sūtrātman is made up primarily of two kinds of matter: one of them is the vehicle of all outgoing activity (kriyā-śakti) and is called Prāṇa or life-principle; the other kind of matter is the vehicle of all intellection or knowledge (vijñāna-śakti) and is of two kinds, Manas and Vijñāna.
+
+Manas is the antaḥ-karaṇa, that kind of matter in which all concrete (savikalpaka) thought expresses itself. It is in the mānasic form of matter that all concrete thoughts, such as those embodied in the Rig-Veda, the Yajur-Veda, and the Sāma-Veda, express themselves. And Manas is behind Prāṇa: that is to say, it is from Manas that Prāṇa has been evolved.
+
+Vijñāna or intelligence, too, is the antaḥ-karaṇa, the matter in which all abstract (nirvikalpaka) thought expresses itself. All determinate ascertained knowledge, such as that concerning the truths taught in the Veda, constitute the Buddhi, the understanding. These three kośas of Prāṇa, Manas, and Vijñāna constitute the sūtrātman.
+
+Ānanda is the bliss which results from knowledge and action, and is the ultimate cause of all.
+
+Thus,
+
+Anna or physical matter constitutes the Virāj-kośa;
+
+Prāṇa, Manas, and Vijñāna constitute the Sūtrātman;
+
+and Ānanda constitutes the Kāraṇakośa (the Cause sheath).
+
+The same five kośas (sheaths or principles) are mentioned in the Bṛhadāraṇyaka[13] under the names of Anna, Prāṇa, Manas, Vāch (sheech, corresponding to Vijñāna here) and Avyākṛīta (the undifferentiated Root of matter). Prāṇa Manas and Vāch, spoken of as the three foods of Prajāpati, constitute the sūtrātman; Anna is the Virāj; and the Avyākṛta is the Kāraṇa, the ultimate Cause of all.
+
+The relation between the subjective and the objective kośas.
+The five sheaths of the non-Ego or objective group constitute respectively the material essences of which the five sheaths of the Ego or subjective group are built up. On realising the nature of the ten kośas of the Ego and the non-Ego groups, the student should first resolve in thought the five sheaths of the Ego group into their respective material essences in the objective group; i. e., he should understand that the Annamaya-kośa is made up of the matter on the plane of physical matter, that the Prāṇamaya-kośa is made up of matter on the plane of Prāṇa or vital essence, and so on. He should then realise that, as the effect is not distinct from the cause, the Annamaya is not distinct from Anna, its material cause. So, too, with regard to the other kośas. The student should now take the next step: he should see that as Anna has been evolved from Prāṇa, the one is not distinct from the other, its material cause, and is therefore one with it. In the same way he should see that Prāṇa is not distinct from Manas, that Manas is not distinct from Vijñāna, and that Vijñāna is not distinct from Ānanda, the first Cause.
+
+The Self beyond.
+When the student has by this process risen above the level of effects and attained to the level of the Cause, he is taught the grand truth that the Self and Brahman are identical. In the light of this teaching he ceases to identify himself with the Cause and rises to the level of Brahman beyond the Cause, and thus realises the unity of Brahman and the Self.
+
+Contemplation of the sheaths as altars of sacred fire.
+As Ānanda is the innermost essence of the remaining four principles of the non-Ego group, so, the Ānandamaya-kośa is the pratyagātman or the innermost essence of the remaining four sheaths of the Ego group, inasmuch as these sheaths are all manifestations of the one jīva who is consciousness pure and simple (prajñāna-ghana). The contemplation, however, enjoined in the sequel, of the Ānandamaya-kośa which is consciousness pure and simple —as made up of a head, two Wings, a trunk and a tail—may be explained as referring to the variety in the manifested forms of bliss resulting from the acts of the individual. Each sheath is represented as made up of a head and so on for the purposes of contemplation. Accordingly, the teachers of old have explained that these are but imaginary representations of the kośas in the form of altars of the sacred fire. The Annamaya-kośa, for instance, should be contemplated as the altar of the sacred fire arranged in the form of a bird:[14] the head of the human physical body corresponding to the head of the bird, the arms to the wings, the middle portion to the trunk, and the remaining part to the tail of the bird.
+
+The purpose of the contemplation of kośas.
+By a constant contemplation of these kośas represented as altars of the sacred fire, the student attains wisdom. His buddhi or understanding becomes purer and acquires the faculty of true discrimination. With the growth of the faculty of true discrimination, he abandons the first kośa and recedes to the one next behind. Thus step by step he abandons one kośa after another, and receding behind all kośas and dissolving away all of them, he attains to a knowledge of his unity with Brahman and becomes liberated. The śruti further declares that he who contemplates Anna or the Virāj obtains all food. This must be the additional fruit of the contemplation accruing to the devotee; for, so the Veda teaches, and no teaching of the Veda can ever be doubted. Doubt may arise only as to the matters known through sensuous perception or through inference therefrom, the vision in this case being distorted by the idiosyncrasies of the human mind. The Vedic revelation, on the other hand, is not subject to any such distortion.
+
+Or, the purpose of the teaching of these upāsanas may be explained in another way:—Man naturally identifies himself with the kośas. The śruti, taking hold of this natural bent of the human mind, enables man to resolve, by Dhyāna or meditation, each kośa into what is behind it, till he reaches the Self behind all kośas, and then enjoins him to hold on to that Self alone. The fruits of the contemplation mentioned in connection with the several kośas should not be supposed to accrue as declared here. The unity of Brahman and the Self is the main point of teaching, and that alone therefore is the truth which the śruti seeks to impress in this connection. A parallel case is found in the Chhāndogya-Upaniṣad. There[15] the śruti teaches the contemplation of name, etc.,—to which man resorts of his own accord, without the śruti enjoining it,—only with a view to enjoin the contemplation of the Infinite (Bhūman), declaring it as the highest of the upāsanas therein taught.
+
+Or, it may be that in speaking of the contemplation of food, etc., and the fruits thereof, the Taittirīya merely reiterates the teaching of the Bṛhadāraṇyaka concerning the contemplations of the Virāj and the sūtrātman,—which are there enjoined as the means of attaining fruits ranging below mokṣa,—while the main object of the Taittirīya is to impart a knowledge of the Absolute Reality as the means of attaining the highest good.
+
+[1]:
+
+The whole of this Chapter is a translationof the Vārtika and of portions of Ānandagirīs gloss thereon.
+
+[2]:
+
+i. e. by the karma and knowledge of the parent and the offspring, or of the two parents of the forthcoming child.—(A)
+
+[3]:
+
+That is to say, the same five elements of matter that entered into the composition of the former body form the material cause of the present body, and the same senses that functioned in the former body become manifested in the present one.—(A)
+
+[4]:
+
+Bri. Up. 4–4–4.
+
+[5]:
+
+This is an abstract of the Chhā. Up. 5–4, et seq.
+
+[6]:
+
+The yajamāna, who in his former birth was engaged in the sacrificial ritual.
+
+[7]:
+
+These are manas, buddhi, five Jñānendriyas or organs of knowledge, five Karmendriyas or organs of action, and five prāṇas or vital airs.
+
+[8]:
+
+Bh. Gītā XIII 2.
+
+[9]:
+
+with which the wicked are tortured in the world of Yāma.
+
+[10]:
+
+The saṃsāra in its hideous aspect as experienced in the Womb is here described with a view to create a disgust for saṃsāra and to spur on the disciple to a strong endeavour to get out of it and to avoid future return to the womb.—(A)
+
+[11]:
+
+A kind of female imp.
+
+[12]:
+
+Old age personified
+
+[13]:
+
+1–2.
+
+[14]:
+
+In sacrificial rites, the altars of the sacred fire are usually arranged in the form of a bird, such as a hawk.
+
+[15]:
+
+Op. cit. 7.
+
+Introduction.
+In chapters VI to IX, it has been well established that the whole universe from ākāśa down to man has been evolved from Brahman endued with Māyā. This being established, it becomes quite evident that Brahman is infinite; for, as the effect has no existence apart from the cause, Brahman Himself is in the form of space, time and all things. Having thus established the infinitude of Brahman declared in the words “Real, Consciousness and Infinite is Brahman,” the śruti proceeds to establish the statement that He is ‘hid in the cave,’ by way of discriminating the real Brahman from the five kośas beginning with the Annamaya and ending with the Ānandamaya.
+
+Composition of the Annamaya-kośa.
+To treat first of the Annamaya-kośa:
+
+4. He, verily, is this man, formed of food-essence.
+
+This human being whom we perceive is a vikāra or product of food-essence. It is, indeed, the semen,—the essence of all parts of the body, bearing the (generator’s) thought-impress of human form,—that here constitutes the seed; and he who is born from that seed (which bears the thought-impress of human form) must be likewise of human form; for, as a rule we find that all creatures that are born, of whatever class of beings, are of the same form as the parents.
+
+(Question):—All creatures alike being formed of food-essence and descended from Brahman, why is man alone taken (for examination)?
+
+(Answer):—Because of his importance.
+
+(Question):—Wherein does his importance lie?
+
+(Answer):—In so far as he is qualified for karma and jñāna, for acting and knowing aright. Man alone, indeed, is qualified for karma and jñāna, because he alone is competent to follow the teaching, and because he alone seeks the ends which they are intended to secure. Accordingly the śruti says elsewhere: “But in man the Self is more manifested” &c.[1] It is man whom the śruti seeks to unite to Brahman, the Innermost Being, through Vidyā or wisdom.
+
+[2] With a view to transport man by the ship of Brahmavidya to the farthest shore of the great ocean of evil-producing kośas (sheaths), the śruti says “He, verily, is this man” etc. Here ‘He’ refers to the Ātman, the Self, the Primal Being; and ‘verily,’ shows that He is the Ātman taught in all Upaniṣads. In the words ‘this man’ the śruti teaches that the Ātman Himself has become the man of kośas by avidyā, by not knowing himself. Just as a rope becomes a serpent only by avidyā,—for, a rope can never actually become a serpent,—so, by avidyā Ātman becomes the man of five kośas and appears to suffer along with the kośas. ‘Annarasamaya’ means a thing formed of food-essence. Reason[3] as well as revelation[4] teach that the Supreme Self is not formed of any material, unlike a pot which is formed of clay. But we know that the body is made of food-essence. The śruti says that “He (the Self), verily, is this man formed of food,” simply because the physical body is an upādhi of the Self.—(S & A).
+
+By “this man formed of food-essence” we should understand the piṇḍa or individual human organism only; but that organism is one with the Virāj, with the whole visible universe constituting the physical body of the Cosmic Soul. Elsewhere, in the words “The Self alone was all this in the beginning, in the form of man,”[5] the śruti teaches the unity of the body and the Virāj; and here, too, in the words “Those who contemplate upon Anna (food) as Brahman,” the śruti directs us to regard Brahman and Anna as one. When by upāsana the organism which is limited to the individual is unified with the Virāj or Cosmic Organism, Prāṇa (life) becomes also unified with Vāyu, the Hiraṇya-garbha; and then the Self in the upādhi of the Hiraṇya-garbha passes beyond the limits of individuality, in the same way that a lamp-light confined within a pot becomes diffused in space when the confining pot is broken to pieces—(S. & A.).
+
+The human organism, composed of a head, hands, feet, etc., and which at the beginning of creation was evolved after the evolution of ākāśa and other things mentioned already,—that very human organism is the one which every man regards as ‘my body.’ Certainly, what a person now regards as his own body is not itself the one evolved at the beginning of creation; still, as both alike are formed of food-element evolved in the course of the evolution beginning with ākāśa, man’s body is of the same kind as the one evolved at the beginning of creation. Hence the words “He, verily, is this man.” The words “formed of food-essence (anna-rasa)” clearly point to this idea. There are six kinds of food-essence: sweet, acid, saline, bitter, acrid and astringent. The physical body is formed of these six essences of food. The essence of the food eaten by the parents is in due course converted into the seven principles of this body,—namely, skin, blood, flesh, fat, bone, marrow and semen; and on entering the womb it is again changed into a human body. The Garbha-upaniṣad says:
+
+“The food-essence is of six kinds. From this essence blood is formed; from blood, flesh; from flesh, fat; from fat, bone; from bone, marrow; from marrow, semen. From a combination of semen and blood the fætus is formed.”
+
+The gross physical body mentioned here as formed of food-essence includes also the subtle body lying within it, inasmuch as this latter body is formed of simple (a-pañchīkṛta, unquintupled, uncompounded) elements of matter (bhṇta) and is nourished and maintained by food, etc., eaten by man. That the subtle body is formed of elements of matter is declared by the Teacher in the following words:
+
+“The five unquintupled primary elements of matter, and the senses which are evolved from them, constitute together the Liṅga-Śarīra composed of the seventeen constituents; the Liṅga-Śarīra thus being material.”[6]
+
+That the subtle body is nourished and maintained by food, etc., is taught in the Chhāndogya:
+
+“Formed of food, verily, is manas; formed of water is prāṇa; formed of fire is speech.”[7]
+
+From our ordrinary experience it can be shewn that in the case of all beings, when manas is weakened by fasting, it is invigorated by breaking the fast. Similarly, we find in our experience that, when prāṇa or vitality is weakened by the fatigue of a journey, it is refreshed by drinking water. So also we see songsters purify their throats by drinking ghee, oil, and other tejasic (fiery) substances and thus improve their voice. The physical body which we perceive—formed of food, and associated with the Liṅga-deha (subtle body)which is composed of manas, prāṇa, speech, etc., and whose nature has just been described,—is the ādhyātmika, i.e., belongs to the individual soul. From this we may also understand the nature of the Ādhidaivika, the body of the Cosmic Soul, the Vairājic body called Brahmāṇḍa, the Mundane Egg.
+
+The Vārtikakāra has described it as follows:
+
+“Then came into being the Virāj, the manifested God, whose senses are Diś (space) and other (Devatās or Intelligences), who wears a body formed of the five gross elements of matter, and who glows with the consciousness ‘I am all’.”
+
+The Annamaya-kośa has been described by the śruti only with a view to ultimately enable the disciple to understand the real nature of Brahman, just as the end of a tree’s branch is first shown with a view to point out the moon over against it.
+
+Contemplation of the Annamaya-kośa.
+The śruti now proceeds to represent for the purposes of contemplation the five parts of the Annamaya-kośa in the form of a bird as in the case of a sacrificial fire. The sacrificial fire arranged in the form of a hawk, a heron, or some other bird, has a head, two wings, a trunk and a tail. So also, here, every kośa is represented to be made up of five parts:
+
+5. This itself is his head; this is the right wing, this is the left wing, this is the self, this is the tail, the support.
+
+The disciple’s mind having been accustomed to regard the non-self as the Self—to regard as the Self the several forms, bodies, or kośas which are external to the Self—it is impossible for it all at once to comprehend the Innermost Self without the support (of its former experience),[8] and to dwell in Him detached altogether from that support. Accordingly, the śruti tries to lead man within (to one self within another till the real Self is reached) by representing (the inner embodied selves, the Prāṇamaya and so on) after the fashion of the physical body, of that embodied self with which all are familiar,—i.e., by representing them as having a head, etc., like the Annamaya self,—in the same way that a man shows the moon shining over against a tree by first pointing to a branch of the tree.[9]
+
+The Annamaya-kośa is here represented by the śruti as a bird, as having wings and a tail, in order that the Prāṇamaya and other kośas may also be represented in the form of a bird. The intellect will thereby be divested of its engrossment in external objects and can then be directed steadily to the self. No contemplation of a kośa is intended for the specific fruit spoken of here. The present section starts and concludes with a discussion of the unity of the Self and Brahman; therefore this unity must be the aim of its teaching. To suppose that the contemplation for a specific purpose is also intended here is to admit that the present section deals with two different topics, which is opposed to all principles of interpretation. As to the śruti speaking of the specific fruits, it should be construed into a mere praise of the intermediate steps in the process of Brahmavidyā, calculated to induce the student to push on the investigation with zest. By meditating upon the kośas one after another, the student realises their true nature. When the mind dwells steadily in one kośa and realises its true nature, it loses sight of all objects of its former regard; and when thus divested, gradually, of the idea of one kośa after another, the student’s mind is competent to dwell steadily in the Self.—(A).
+
+Of the man formed of food-essence, what we call head is itself the head. In the case of the Prāṇamaya and the like, what is not actually the head is represented as the head; and to guard against the idea that the same may be the case here (i.e., with the Annamaya), the śruti emphasises, “this itself is the head”. The same is true with regard to wings, etc.—This, the right arm of the man facing the east, is the right wing; this, the left arm, is the left wing; this, the central part of the body, is the self, the trunk, as the śruti says, “The central one, verily, is the self of these limbs.” This, the part of the body below the navel,—the tail as it were, because, like the tail of a bull, it hangs down,—is the support, i.e., that by which man stands.
+
+As to the Annamaya which is to be meditated upon, what we call head, the part of the body situated above the neck, is itself the head. There is no figure here. The two hands themselves we see are to be meditated upon as the two wings. The part of the body situated below the neck and above the navel is the self, the middle part of the body, the suitable abode of jīva.........It is plain that the part of
+
+the human body below the navel is the support of the upper part. In the body of the bull and other animals, the tail forms a support in so far as it serves to drive away flies and musquitoes and the like. This idea of the tail being the support of the bodies is presented here for purposes of contemplation.[10]
+
+As fashioned after the mould of the physical body, the Prāṇamaya and others to be mentioned below are also represented to be of the same form, having a head and so on; the molten mass of copper, for example, poured into the mould of an idol takes the form of that idol.
+
+Though the Prāṇamaya and the other three kośas are not actually made up of,a head and so on, still, as the molten metal poured into a mould takes the form of that mould, so the Prāṇamaya and other kośas which lie within the Annamaya-kośa may be imagined to be moulded after the latter. Such a representation is only intended to facilitate the meditation and discrimination of the four kośas—(S&A)
+
+A Mantra on the unity of the Virāj and the Annamaya.
+Thus has been taught the form in which the Annamaya-kośa should be contemplated. Now, the śruti quotes a mantra with a view to confirm what has been taught in the Brāhmaṇa here regarding the kośa and its upāsana:
+
+tadapyeṣa śloko bhavati || 6 ||
+[iti prathamo'nuvākaḥ]
+</details>
+
 <details><summary>मूलम्</summary>
 
 स हि पुरुषः इह विद्यया आन्तरतमं ब्रह्म सङ्क्रामयितुमिष्टः । तस्य च बाह्याकारविशेषेष्वनात्मसु आत्मभाविताबुद्धिः विना आलम्बनविशेषं कञ्चित् सहसा आन्तरतमप्रत्यगात्मविषया निरालम्बना च कर्तुमशक्येति दृष्टशरीरात्मसामान्यकल्पनया शाखाचन्द्रनिदर्शनवदन्तः प्रवेशयन्नाह - तस्येदमेव शिरः । तस्य अस्य पुरुषस्यान्नरसमयस्य इदमेव शिरः प्रसिद्धम् । प्राणमयादिष्वशिरसां शिरस्त्वदर्शनादिहापि तत्प्रसङ्गो मा भूदिति इदमेव शिर इत्युच्यते । एवं पक्षादिषु योजना । अयं दक्षिणो बाहुः पूर्वाभिमुखस्य दक्षिणः पक्षः । अयं सव्यो बाहुः उत्तरः पक्षः । अयं मध्यमो देहभागः आत्मा अङ्गानाम् , ‘मध्यं ह्येषामङ्गानामात्मा’ इति श्रुतेः । इदमिति नाभेरधस्ताद्यदङ्गम् , तत् पुच्छं प्रतिष्ठा । प्रतितिष्ठत्यनयेति प्रतिष्ठा । पुच्छमिव पुच्छम् , अधोलम्बनसामान्यात् , यथा गोः पुच्छम् । एतत्प्रकृत्य उत्तरेषां प्राणमयादीनां रूपकत्वसिद्धिः, मूषानिषिक्तद्रुतताम्रप्रतिमावत् । तदप्येष श्लोको भवति । तत् तस्मिन्नेवार्थे ब्राह्मणोक्ते अन्नमयात्मप्रकाशके एष श्लोकः मन्त्रः भवति ॥
@@ -2349,6 +4795,135 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Annāt, from food—transformed into chyle; prajāḥ, the living beings—moving or stationary; prajāyante, take birth; (the living beings), yāḥ kāḥ ca, whichever (they be)—without distinction; who, pṛthivīm śritāḥ, rest on, have taken as their resort, the earth—all of them are verily born from food. The word vai is used for calling up to memory (something mentioned earlier). Atho, moreover, when born, annena eva, by food, indeed; they jīvanti, live—preserve their lives, i.e. grow. Atha, besides; antataḥ, at the end, at the conclusion of the growth that is indicative of life; api-yanti, (they) move towards, the prefix api being used in the sense of towards; enat, it, i.e. food; the idea is that they get absorbed advancing in the direction of food, (and culminating in food). Why? Hi, since; annam, food; is jyeṣṭham, the first born; bhūtānām, of all beings. Since food is the source of all the other creatures beginning with the physical, all living beings originate from food, live on food, and merge into food. Since this is so, tasmāt, therefore; food is ucyate, called; sarvauṣadham, a medicine for all, a curative that alleviates the bodily discomfort of all. The goal achieved by the knower of food as Brahman is being stated: Te, they; āpnuvanti, acquire; sarvaṁ vai annam, all the food. Who? Ye, those who; upāsate, meditate on; annaṁ brahma, food as Brahman—as shown earlier. How? Thus: "I am born of food, am identical with food, and merge in food. Therefore food is Brahman." How, again, does the meditation on food, as identical with oneself, result in the acquisition of all the food? The answer is: Hi annaṁ jyeṣṭhaṁ bhūtānām, since food is the first born of all beings; since it is the eldest, being born before all the creatures, tasmāt sarvauṣadham ucyate (see ante). Therefore it is logical that one who worships all food as identical with oneself should acquire all food. The repetition in "annāt bhūtāni jāyante, from food originate all creatures; jātāni annena vardhante, when born they grow through food" is for the sake of summing up The etymology of the word anna is now being shown. Since food is adyate, eaten, by creatures; and itself atti, eats, bhūtāni, the creatures; tasmāt, therefore—by virtue of being eaten by creatures and of eating the creatures; tat annam ucyate, it is called food. The word iti is to indicate the end of the first sheath.
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+6. On that, too, there is this verse:[11]
+
+[Anuvaka II]
+1 “From food indeed are (all) creatures born, whatever(creatures) dwell on earth; by food, again, surely they live; then again to the food they go at the end. Food, surely, is of beings the eldest; thence it is called the medicament of all. All food, verily, they obtain, who food as Brahman regard; for, food is the eldest of beings, and thence it is called the medicament of all. From food are beings born; when born, by food they grow. It is fed upon, and it feeds on beings; thence food it is called.”
+
+Bearing on this teaching of the Brāhmaṇa, there is the following mantra which refers to the nature of the Annamaya-ātman, the self of the physical body.
+
+The śloka is quoted here in corroboration of the teaching of the Brāhmaṇa, with the benevolent idea of impressing the truth the more firmly.—(S).
+
+Just as a mantra was quoted before with reference to what was taught in the aphorism “the knower of Brahman reaches the Supreme,” so also a verse is quoted here in corroboration of what has been just taught. This verse consists of fourteen pādas or lines. Though no such metre is met with in ordinary language, this extraordinary metre must have been current in the Vedic literature.
+
+The Virāj.
+From food,[12] indeed, converted into rasa (chyle) and other forms, are born all creatures, moving and unmoving (sthāvara and jangama). Whatever creatures dwell on earth, all of them are born of food and food alone. After they are born, by food alone they live and grow. Then again, at the end when their growth, their life, has come to an end, to food they go; i.e., in food they are dissolved.—Why?—For, food is of all living beings the eldest, the first-born. Of the others,— of all creatures, of the Annamaya and other kośas,[13]— food is the source. All creatures are therefore born of food, live by food, and return into food at the end. Because such is the nature of food, it is therefore called the medicament of all living creatures, that which allays the scorching (hunger) in the body.
+
+Food, the Virāj, was evolved before all creatures on earth, and is therefore the First-born. Hence the assertion of the Purāṇa “He verily was the first embodied one”. Those who know the real nature of food call it the medicament (auṣadha) of all, because it affords a drink that can assuage the fire of hunger which would otherwise have to feed upon the very dhātus or constituents of the body. This cow of food suckles her calf of the digestive fire in all beings, through the four udders of the four food-dishes.[14]—(S)
+
+All creatures,—the womb-born, the egg-born, and so on,—all creatures that dwell on earth, are born of food (anna), as has been already shewn......The bodies of animals, etc., form the food of the tigers and the like; hence the assertion that they dissolve in food at the end. Because food is the source of the bodies of all living beings, it is the medicine of all, as removing the disease of hunger. By removing the disease of hunger, food forms the cause of a creature’s life, of its very existence.—The śruti speaks of food as the remover of hunger simply to shew that it is the cause of the existence of all creatures. The śruti has described the Annamaya-kośa at length by speaking of food as the cause of the birth, existence and dissolution of all living creatures.
+
+Contemplation of the Virāj and its fruits.
+The śruti then proceeds to declare the fruit that accrues to him who has realised the Food-Brahman, the unity of food and Brahman.—They who contemplate the Food-Brahman as directed above obtain all kinds of food. Because “I am born of food, I have my being in food, and I attain dissolution in food,” therefore, food is Brahman.[15] How, it may be asked, can the contemplation of the Self as food lead to the attainment of all food? The śruti answers: For, food is the eldest of all beings, because it was evolved before all creatures; and it is therefore said to be the medicine[16] of all. It therefore stands to reason that the worshipper of Ātman as food in the aggregate attains all food.
+
+The śruti speaks of food as Brahman because food is the cause of the birth, existence, and destruction of the universe. He who contemplates this Brahman, the Virāj, fora long time with great reverence and uninterrupted devotion and contemplates the Virāj as one with the devotee himself,—he becomes one with the Virāj and attains all food that all individual creatures severally attain. That is to say, the devotee of the Virāj partakes of all food, like the Virāj Himself. In the words “This here is the Virāj” the Tāṇḍins declare that the Virāj is the eater of all food. How this is possible the śruti explains by declaring that the whole visible universe is pervaded by the Virāj as the eater thereof, as every effect must be pervaded by its cause.—(S)
+
+Those men who contemplate Brahman in food, taking food as a symbol of Brahman,—i. e., those who elevate food in thought to the height of Brahman and contemplate it as having assumed the form of the physical body made up of a head, a tail and other members,—these devotees attain all food.—Or, the food which was at first evolved from Brahman through the evolution of ākāśa and so on is now manifested as the physical’ bodies of individual souls, such as human and other bodies, as also in the form of the Virāj, i.e., as the body of the Universal Soul. Those who contemplate Brahman as manifested in the upādhi of food thus transformed attain unity with the Universal Being, the Virāj, and partake of all kinds of food which all the different classes of living beings, from Brahman down to plants, severally attain, each class attaining the food appropriate to it.
+
+Addressing at first the disciple who seeks to know the Truth, the śruti has declared “food, surely, is the eldest of beings,” etc., with a view to describe the nature of the Annamaya-kośa, the physical body, since knowledge of the body is a step on the path to knowledge of Brahman. And the śruti repeats the same statement again. with a view to extol the Being to be contemplated upon. The passage means: Because food (Anna) is the eldest-born, the cause of all living beings from man to the Virāj, therefore it is the medicament of all, as removing all diseases of saṃsāra. For, by practising contemplation on the line indicated above, one attains the Virāj, and in due course attains salvation as well.
+
+“From food are beings born; when born, by food they grow.” This repetition of what has been already said is intended to mark the conclusion of the present subject.
+
+The Virāj, here presented for contemplation, is a lofty Being, for the further reason that He is the cause of the origin and growth of the bodies of all living beings.
+
+The Virāj as the nouṛṣer and the destroyer.
+The etymology, too, of the word ‘anna’ points to the loftiness of Food as the cause of all bodies.
+
+Now the śruti gives the etymology of the word ‘anna’. It is so called because it is eaten by all beings and is itself the eater of all beings. As eaten by all beings and as the eater of all beings, Food is called Anna.[17] The word “iti” (in the text) meaning ‘thus’ marks the close of the exposition of the first kośa.
+
+‘Anna’ (Food) is so called because it is eaten by all beings for their living existence; or because it destroys all beings. It is a well-known fact that all bodies die of diseases generated by disorderly combinations of food-essences in them. Here, the śruti marks the close of the verse quoted, as well as the end of the exposition of the Annamaya-kośa.
+
+Knowledge of the Annamaya-kośa is a stepping-stone to knowledge of Brahman.
+To the man who seeks to know the nature of Brahman ‘hid in the cave’, the śruti has expounded the Annamaya-kośa as a step to the knowledge of Brahman. The exposition forms a step to the knowledge by way of removing all attachment to external objects—such as sons, friends, wife, home, land, property,—and confining the idea of self to one’s own body. Every living being naturally identifies himself with his sons, etc., as if they form his very self; and this fact is admitted by the śruti in the words “Thou art the very self, under the name ‘son’.”[18] In the Aitareyaka also it is said
+
+“This self of his takes his place as to the good acts; while the other self, reaching the (old) age and having achieved all he had to do, departs.”[19] The meaning of the passage is this: A householder, gifted with a son, has two selves, one in the form of the son and the other in the form of the father. His self in the form of the son is installed in the house for the performance of the purificatory rites (puṇya-karma) enjoined in the śruti and the smṛti; whereas his self in the form of the father, having achieved all that he has had to do, dies, his life-period having been over. The Blessed Bhāṣyakāra (Śrī Śaṅkarāchārya) has also referred to this fact of experience in the following words: “when children, wife, etc., are defective or perfect, man thinks that he himself is defective or perfect, and thus ascribes to the Self the attributes of external things.” Since every man is aware that the son is distinct from himself, the notion that the son is himself is like the notion that “Devadatta is a lion.” Therefore the Annamaya-kośa has been expounded here with a view to shew this kind of its superiority as self,—i. e., with a view to confine the disciple’s idea of self within the limits of one’s own body by withdrawing the idea from the whole external world composed of sons, friends, etc. The śruti. will explain this clearly in the sequel, in the following words:
+
+“He who thus knows, departing from this world, into this self formed of food doth pass.”[20]
+
+There may be a person who, owing to the preponderance of the deeply ingrained seeds of attachment for external objects, does not, when once taught, take his stand in the Annamaya self. It is to enable such a man to do it that the contemplation of the Annamaya self has been taught. He who practises this contemplation, constantly fixing his thought on the Annamaya self, withdraws altogether from the external objects and takes his stand in the Annamaya self. If a devotee of this class be short-lived and die while still engaged in this contemplation without passing through the subsequent stages of investigating the real nature of the Prāṇamaya and other selves and thus perfecting the knowledge of the true nature of Brahman, then, he will attain all food as declared above.
+
+It is this truth that the Lord has expressed in the following words
+
+“Having attained to the worlds of the righteous and having dwelt there for eternal years, he who failed in yoga is reborn in a house of the pure and wealthy.”[21]
+
+Thus with a view primarily to remove all attachment for external objects, the śruti has treated of the nature of the Annamaya-kośa, and has incidentally spoken of its upāsana and the fruit thereof.
+
+[1]:
+
+Aita. Āra. 2-3-2-5. The passage is quoted in full on page 311.
+
+[2]:
+
+Here the Vārtikakāra’s explanation differs from the Bhāṣyakāras,
+
+[3]:
+
+The reason is: that He has no parts, that He is unattached, and so on.
+
+[4]:
+
+“He is not born, He does not die,” etc. (Kaṭha-up. 2-18)
+
+[5]:
+
+Bṛ, Up. 1–4–1
+
+[6]:
+
+These seventeen constituents are: the five primary elements tīiefive jñāna-indriyas (senses of knowledge), the five karma-indriyas (senses of action), manas, and buddhi.
+
+[7]:
+
+Op. cit 6–5–4.
+
+[8]:
+
+i. e., independently of all reference to the kosas formerly regarded as selves.
+
+[9]:
+
+He who wants to show the moon to another first teaches that the end of the branch of the tree is the moon. When the eye has thus been directed towards the end of the branch, and has been withdrawn from all other directions, then the moon oyer against the end of the branch is shown.
+
+[10]:
+
+That is to say, the value of the idea consists in the fact that a contemplation thereof leads to a comprehension of the true nature of Brahman in man,—which is here the main subject of discourse. Brahman will be spoken of as the support of the Ānandamaya self.—(Tr.)
+
+[11]:
+
+According to the division current among the students of these days, the first anuvāka ends here. Some students give to these divisions the name ‘Khaṇḍas’ or sections. Sāyaṇa does not recognise this division and even condemns it as not founded on any logical division of subject-matter. He looks upon the whole Ānandavallī, beginning with “The knower of Brahman reaches the Supreme”, as the second anuvāka, the Peace-Chant being the first anuvāka. These two anuvākas with the Bhrigu-vallī, the third anuvāka,constitute what Sāyaṇa calls the Vāruṇī-Upaniṣad.
+
+[12]:
+
+i.e., from the Virāj.
+
+[13]:
+
+The Prāṇamaya and other kosas arc certainly not constituted of Anna, the physical food; but they attain growth by the food eaten by man.
+
+[14]:
+
+The four kinds of food are those which have to be eaten respectively by mastication, by sacking, by swallowing, and by licking.
+
+[15]:
+
+Food is Brahman, because it is the cause of tbe birth, existence, and dissolution of all Annamaya-kosas. Tbe disciple should contemplate on the idea “I am the Food-Brahman,” because it is not possible to attain all food without being embodied in tbe body of tbe Virāj, the Food-Brahman, and because the disciple cannot attain to that state without contemplating his unity with the Virāj.
+
+[16]:
+
+See the Vārtikakāra’s explanation on page 398.
+
+[17]:
+
+This etymology is intended to shew that the Prajāpati, who is manifested in the form of Food, exists in two forms, as both the eaten and the eater.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्नाद्वै प्रजाः प्रजायन्ते । याः काश्च पृथिवीं श्रिताः । अथो अन्नेनैव जीवन्ति । अथैनदपि यन्त्यन्ततः । अन्नं हि भूतानां ज्येष्ठम् । तस्मात्सर्वौषधमुच्यते । सर्वं वै तेऽन्नमाप्नुवन्ति । येऽन्नं ब्रह्मोपासते । अन्नं हि भूतानां ज्येष्ठम् । तस्मात्सर्वौषधमुच्यते । अन्नाद्भूतानि जायन्ते । जातान्यन्नेन वर्धन्ते । अद्यतेऽत्ति च भूतानि । तस्मादन्नं तदुच्यत इति । तस्माद्वा एतस्मादन्नरसमयात् । अन्योऽन्तर आत्मा प्राणमयः । तेनैष पूर्णः । स वा एष पुरुषविध एव । तस्य पुरुषविधताम् । अन्वयं पुरुषविधः । तस्य प्राण एव शिरः । व्यानो दक्षिणः पक्षः । अपान उत्तरः पक्षः । आकाश आत्मा । पृथिवी पुच्छं प्रतिष्ठा । तदप्येष श्लोको भवति ॥ १ ॥
@@ -2393,6 +4968,11 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Brahman is the inmost of all the selves beginning from the physical sheath and ending with the blissful one. The scripture starts with the text tasmāt vā etasmāt annarasamayāt etc., with a view to revealing, through knowledge, that Brahman as the indwelling Self by following a process of eliminating the five sheaths, just as rice is extracted from the grain called kodrava that has many husks. Tasmāt vai etasmāt, as compared with the body made of the essence of food, as described above; there is anyaḥ, a different; ātmā, self; antaraḥ, which is inside, (which is) imagined through ignorance to be a self, just as the physical body is; (which latter self is) prāṇamayaḥ: prāṇa is air (vital force), and prāṇamaya means constituted by air, possessed predominantly of air. Tena, by that airy (vital) self; pūrṇaḥ, is filled; eṣaḥ this one—the self constituted by the essence of food, just as bellows are filled with air. Saḥ vai eṣaḥ prāṇamayaḥ ātmā, this vital self that has been spoken of; is puruṣavidhaḥ eva, also of a human form possessing a head, sides, etc. Is it so naturally? The text says, no The self constituted by the essence of food is well known to have a human shape: anu, in accordance with; puruṣavidhatām tasya, the human shape of that self, constituted by the essence of food, ayam, this, the self constituted by air; is puruṣavidhaḥ, humanly shaped like an image cast in a crucible, but not naturally. Similarly, the succeeding selves become human in shape in accordance with the human shapes of the preceding ones; and the earlier ones are filled up by the succeeding ones. How, again, is constituted its human form? The answer is tasya, of him, of the self constituted by the vital force that is a transformation of air; prāṇaḥ eva, the special function of exhaling through mouth and nostrils; is imagined, through the authority of the text, as śiraḥ, head. The imagination of the sides etc., at every turn, is just because of scriptural authority. Vyānaḥ, the function called vyāna (pervading the whole body); is dakṣiṇaḥ pakṣaḥ, the right side. Apānaḥ, apāna (the function of inhaling); is uttaraḥ pakṣaḥ, the northern side. Ākāśaḥ, space, i.e. the function (of air) existing in space as samāna; is ātmā, the self - being comparable to the Self. (Ākāśa means samāna), for it is the context of the functions of the vital force, and it is the self, being in the middle as compared with the other functions that are in the periphery. The one that exists in the middle is recognised as the self in the Vedas, in accordance with the text. The middle (i.e the trunk) of these limbs is the "self" (Ai. III v 4). Pṛthivī pucchaṁ pratiṣṭhā: pṛthivī means the deity of the earth; and this deity supports the physical vital force, since this deity is the cause of its stability according to another Vedic text, "That deity, taking help of the apāna in a man" (Pr. III. viii). Else the body would ascend upwards because of the action of the vital function called udāna, or there would be falling down because of its weight. Therefore the deity of the earth is the stabilising tail of the vital self. Tat, pertaining to that very idea with regard to the vital self; here is eṣaḥ, ślokaḥ, this verse.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2594,6 +5174,389 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Devāḥ, the gods—Fire etc.; prāṇanti, perform the act of breathing—become active through the functioning of the vital force; anu prāṇam, after the self that is constituted by air; that is to say, the gods perform the vital functions by becoming identified with that which possesses the power of sustaining life. Or because this is the context of the physical body, devāḥ means the sense-organs; (they) prāṇam anu prāṇanti, become active by following the function of breathing, that subsists in the mouth. Similarly, ye manuṣyāḥ paśavaḥ ca, those that are human beings and animals, they become active through the function of breathing. Hence, also, it is not simply by possessing the limited self in the form of the body, built up by food, that creatures become dowered with selves. What then? Human beings and others are endowed with selves by virtue of possessing a vital body within each physical body, which former is common to, and pervades, each physical body as a whole. Similarly, all creatures are possessed of selves by virtue of being provided with the bodies beginning with the mental and ending with the blissful which successively pervade the preceding ones and which are made up of the elements, beginning with ākāśa, that are the creations of ignorance. So also are they blessed with a self by the Self that is common to all, self-existent, the source of ether etc., everlasting, unchanging, all-pervading, defined as "truth, knowledge, and infinite", and beyond the five sheaths. And by implication it is also said that this is the real Self of all. It has been said that the senses act by following the activity of the vital force. How is that so? This is being answered: Hi, since; prāṇaḥ, the vital force; is āyuḥ, life; bhūtānām, of creatures—which accords with another Vedic text, "Life lasts so long as the vital force resides in this body" (Kau. III. 2); therefore it (the vital force) is sarvāyuṣam: sarvāyuḥ means the life of all; and that which is sarvāyuḥ, ucyate, is called sarvāyuṣam, the life of all. Since death is a known consequence of the departure of the vital force, the latter is universally recognised as the life of all. Hence those who, after detaching themselves from this external, personal, physical body, meditate on the inner, common vital force as Brahman with the idea, "I am the vital force, that is the self and the determinator of the span of life, being the source of life", get the full span of life in this world, i.e. they do not meet with any accidental death before the ordained span of life. The word sarvāyuḥ should, however, properly mean (full span of life, i.e.) one hundred years in accordance with the well-recognised fact in the Vedic text, "He attained the full span of life" (Ch. II. xi-xx, IV. xi-xiii). What is the reason (of attaining the full life)? Prāṇaḥ hi bhūtānām āyuḥ tasmāt sarvāyuṣam ucyate (see ante). The repetition of the expression prāṇaḥ hi etc., is to indicate the logic of the attainment of the fruit of meditation, to wit: Anyone who worships Brahman as possessed of certain qualities, himself shares in them.
+
+Tasya pūrvasya, of the physical body described above; eṣaḥ eva, this verily is; the śārīraḥ ātmā, the self existing in the body made of food. Which is it? Yaḥ eṣaḥ that which is this one—constituted by the vital force. The rest beginning with tasmāt vai etasmāt is to be construed as before. Anyaḥ antaraḥ ātmā, there is another inner self; manomayaḥ constituted by mind. Manaḥ means the internal organ comprising volition etc. That which consists of mind is manomaya, just as in the case of annamaya. It is the inner self of the vital body. Tasya, of that mental body; yajuḥ eva śiraḥ, the Yajur-mantras are the head. Yajuḥ means a kind of mantra in which the number of letters and feet, and length (of lines) are not restricted; the word yajuḥ denotes (prose) sentences of that class. It is the head because of its pre-eminence, and the pre-eminence is owing to its subserving a sacrifice directly, for an oblation is offered with a Yajur-mantra uttered along with a svāhā etc. Or the imagination of the head etc., everywhere is only on the authority of the text. (Yajuḥ is a constituent of the mental sheath) since yajuḥ is that state of the mind which is related to organs (of utterance), effort (involved in utterance), sound (produced thereby), intonation, letters, words, and sentences; which consists of a volition with regard to these factors; which is pre-occupied with their thoughts; which has the organs of hearing etc., for its communication; and which has the characteristics of the Yajur-mantras. Thus also are (to be understood) the Ṛg mantras, and thus the Sāma-mantras. Thus, when the mantras are considered as mental states, their mental repetition (japa) becomes possible, since that implies that those states alone are continued in the mind. Else, mental repetition of a mantra would not be possible, since the mantra would then be outside the mind just as much as pot etc., arefootnote{The words in the mantra would be outside the mind, and mind would have no independence with regard to them.} But, as a matter of fact, the repetition of mantras has to be undertaken (since it) is enjoined variously in connection with rites.
+
+Objection: The (mental) repetition of a mantra can be accomplished by the repetition of the memory of letters (constituting it).
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+[18]:
+
+The Taittirīya Ekāgnikāṇḍa. 2–11–33.
+
+[19]:
+
+Aita. Up, 4–4
+
+[20]:
+
+Tai. Up. 2–8.
+
+[21]:
+
+Bhag. Gītā. 6–41.
+
+The purpose of the sequel.
+Now the śāstra proceeds to shew,—by means of wisdom, i.e., by way of removing the five sheaths of the Self which avidyā has set up,—that Brahman, who is behind all the illusory selves from the Annamaya down to the Ānandamaya, is one’s own true Inner self, in the same way that, by threshing the many-sheathed seed of kodrava (Paspalum scrobiculatum), one brings to view the grain within.
+
+First, with a view to lead the mind—which has lost its longing for external objects—to the inner being which is behind food and the food-sheath, the śruti proceeds to expound the nature of Prāṇa or vital air and the Prāṇamaya-kośa or the vital body—(S)
+
+The Prāṇamaya-kośa.
+2. Than that, verily,—than this one formed of food-essence,—there is another self within, formed of Prāṇa; by him this one is filled.
+
+Distinct from that,—from the gross physical body (piṇḍa) formed of food-essence, which has been described above,[1]—there is a self within formed of Prāṇa or vital air, and quite as falsely imagined to be the self as the gross body. The self formed of Prāṇa, the vital air (vāyu), fills the self which is formed of food-essence, as the air fills the bellows.
+
+The effect is one with the cause.
+“Than that”—:here ‘that—refers to the Virāj, being the one at a distance, i. e., manifested as food or gross physical matter which is external to the individual being formed of that food. “Verily”: This particle serves to call back to memory the Virāj described. “Than this one”: The word ‘this’ here denotes the immediate, individual being. By this appositional use of ‘than that’ and ‘than this one’ the śruti teaches that the individual being (the effect, the product,) is one with the Virāj, the Cosmic Being, is in truth identical with the cause. So, too, in similar contexts in the sequel, the appositional use of ‘than that’ and ‘than this one’ shews the oneness of the effect (such as the Prāṇamaya) with the cause (such as Prāṇa).[2] Otherwise,— i. e., if the effect be not one with the cause,—Brahman and the universe would be two distinct things: and this is nothing but the duality of the Sāṅkhya system.—(S). Moreover, the cause, such as the Prāṇamaya, is said to exist independently of the effect, such as the Annamaya, while the effect cannot exist independently of the cause. This also points to the same conclusion, namely, that the effect is one with the cause, is not distinct from the cause, is the cause itself—.(S)
+
+The composition of the Prāmaya-kośa
+And the Prāṇamaya-kośa is of a distinct nature from the Annamaya, and is within it as its basic substance. It is a. self, because like the Annamaya it is also falsely identified with the Self.—(S)
+
+Now the first mentioned sheath, the Annamaya-kośa, is permeated by four kośas, by the Prāṇamaya and the rest. Similarly the Prāṇamaya is permeated by three kośas, the Manomaya by two kośas, and the Vijñānamaya by one kośa.—(S)
+
+The Annamaya is filled by the Prāṇamaya as the serpent is filled by the rope, (where the latter is mistaken for the former). The Annamaya is an effect of the Prāṇamaya; it is a mere imagination, as the śruti says “all effect is a mere name, a creation by speech.”[3]—(S).
+
+In the words of the Brāhmaṇa it was declared that the Paramātman (the Supreme Self) Himself attained the state of the Annamaya-kośa in the course of evolution beginning with ākāśa; and the same truth was then confirmed by quoting a verse. Distinct from the self first spoken of in the words of the Brāhmaṇa, and then in the verse, as the one experienced in the consciousness “I am a man”,—distinct from this self is the Prāṇamaya self, dwelling within it. By the Prāṇamaya self the Annamaya is filled. Within the physical body dwells the body of vital airs, pervading it from head to foot.
+
+In the Liṅga-śarīra, there are two śaktis or potentialities, jñāna-śakti and Kriyā-śakti, the potentiality of consciousness, and the potentiality of action. What we call Prāṇa is a substance evolved from the kriyā-śakti of the Liṅga-śarīra. A form built of Prāṇa is tbe Prāṇamaya-kośa, the aggregate of the five vṛttis or functions of Prāṇa. These vṛttis are peculiar functions of the principle of Prāṇa, known as prāṇa (out-breathing), apāna (ih-breathing), vyāna (diffused breathing), udāna (up-breathing), and samāna (essential or complete breathing). And the functions are manifested each in its appropriate region, such as the heart. Accordingly, it is said: “In the heart lies prāṇa; in the anus lies apāna; samāna is established in the navel; udāna lies in the throat; vyāna pervades the whole body.” This aggregate of vital functions,—this Prāṇamaya-kośa—is falsely ascribed to the Self, and we see it identified with the Self by him who thinks ‘I breathe’; it is therefore here spoken of as ātman, the self. Now, just as sons and other external objects are regarded as non-self when the idea of self has been confined to one’s own physical body,—which, when compared with sons, etc., is the immediate self of man,—so also, the physical body ceases to be regarded as the self when the Prāṇamaya self within the Annamaya has been clearly presented to view. Though neither the son nor the physical body is the real Self, still, in common parlance, they are distinguished from each other. The son is gauṇa-ātman; that is to say, a man speaks of his son as the self only in a figurative sense; whereas when a man speaks of his body as the self, he actually mistakes the body for the real Self; that is to say, the body is a mithyā-ātman, is a false self, is actually mistaken for the real self. In the one case, man is conscious that the son is distinct from himself, while, in the other, he is not conscious that the body is distinct from himself. This difference is referred to by the Bhāṣyakāra (Śrī Śaṅkarāchārya) in the following words:
+
+“When the son and the body are regarded as the non-self, the figurative self and the false self cease to be. On the rise of the knowledge that ‘I am Brahman, the Existence,’ where is room for action?”[4]
+
+The physical body is not the Self.
+The philosophers of the Lokāyata or materialistic school, as well as those among the laity who are not aware of the distinction between the body and the Self, regard the body itself as the Self. That this view is false is here indirectly taught by the śruti teaching of the Prāṇamaya self. This point has been discussed in the Vedānta sūtra III. iii. 53.
+
+(Question):—In the article preceding the one under reference, it has been determined that the contemplation of the sacred fires constituted of manas, etc., does nof form part of any sacrificial rite, and that a man may practise it independently of any sacrificial rite. Then the question arises, What is man? This question has to be answered in connection with the Ritualistic section as well as in connection with the section of Brahmavidyā; for, it deals with the existence of the Self independent of the body and [attaining svarga and mokṣa.
+
+(The Materialist):—The body itself is the Self; for consciousness is invariably found in connection with the body and the body alone. Consciousness is manifested only where there is a body, but not in the absence of a body. It should not be urged that consciousness is a thing quite distinct from the body and that therefore the Self is quite independent of the body. For, like the power, of intoxication arising from a combination of arecanut and betel leaf and lime, consciousness, too, is born of the elements of matter combining together so as to form the physical body; how can consciousness be quite a different kind of thing? Wherefore, the Self is no other than the physical body which is found to have the power of sensation.
+
+(The Vedāntin)The consciousness we have of earth and other elements of matter must be distinct from those elements of matter, because it is their perceiver. In every case of perception, the perceiver must be distinct from the thing perceived; the sense of sight, for instance, is distinct from colour. Such being the case, when a person says that the perceiving consciousness is the Self, how can the Self ever be identified with the body which is made up of matter? As to the argument that consciousness is found where there is a body, and that it is not found where there is no body, we say that the negative part of the argument cannot be maintained, inasmuch as the scriptures speak of the intelligent Self passing into the other world without the physical body. And the authority of the scriptures must be upheld by all.
+
+Prāṇa has a birth.
+That the vital principle (Prāṇa) dwelling within the physical body—which has been proved to be the non-self —has a birth has been determined as follows in the Vedānta-sūtra II. iv. 8:
+
+(Question):—In man there is the vital air traversing the aperture of the mouth and causing him to breathe in and out. Has it a beginning or no beginning?
+
+(Primafacie view):—It has no beginning; for, in speaking of the state of things prior to creation, the śruti refers to the activity of Prāṇa in the words “It breathed airless.”
+
+(Conclusion):—The word ‘breathed’ does not here denote the action of the vital air, inasmuch as the existence of the air has been denied by the śuti in the words “it breathed airless.” There the śruti speaks only of the existence of Brahman; for, that passage is of the same tenor as many other passages of the śruti speaking of the state of things prior to creation, such as “Existence alone this at first was.”[5] And the passage “Hence come into being Prāṇa,”[6] etc., speaks very clearly of the birth of Prāṇa. Therefore, like the senses, Prāṇa has a birth.
+
+Prāṇa is a distinct principle. (Vedānta-sūtras II. iv. 9 — 12).
+(Question):—Is Prāṇa, the vital air, identical with Vāyu, the air outside? Or is it a mere function of the five senses? Or is it something else?
+
+(Prima facie view):—The external air itself, entering through the aperture of the mouth into the body just as it enters into the aperture of a bamboo stick, is termed Prāṇa. There exists no distinct principle (tattva) called Prāṇa; for, the śruti says “What we call Prāṇa is the air itself.”[7]
+
+Or, just as the several birds that are confined in one cage cause that cage to move while they themselves are moving, so also the eleven senses—the five organs of sensation, the five organs of action, and manas—cause the body to move while they are engaged in their respective activities. This common function of all the senses, which results in the bodily motion, is what is called Prāṇa or vitality. And accordingly, the Sāṅkhyas teach that “the common function of the senses constitutes the five airs such as prāṇa or out-breathing.”[8] Therefore, Prāṇa is not a distinct principle.
+
+(Conclusion):—“Prāṇa, verily, is Brahman’s fourth foot; it shines by the light of Vāyu.”[9] In these words, the śruti, speaking elsewhere of the contemplation of the four-footed Brahman, clearly points out a distinction between the ādhyātmika Prāṇa (the vital principle in the individual organism) and the ādhidaivika Vāyu (the cosmic principle of air), the one being helped by the other. Therefore the unity declared in the words “what we call Prāṇa is the air itself” should be explained as referring to their unity as cause and effect. As to the contention of the Sāṅkhyas, we say that it is quite untenable, since there can be no function which is common to all the senses. In the case of the birds, however, the motion generated by them all is of one kind and contributes to the motion of the cage. Not so, indeed, are the functions of seeing, hearing, thinking, etc., all offone kind. Neither are they all such as can contribute to the movement of the body. Therefore, we conclude—as the only alternative left—that Prāṇa is a distinct principle.
+
+The limited size of the principle of Prāṇa. (Vedānta-sūtra I. iv. 13.)
+(Question):—Is this principle of Prāṇa (in the individual organism) all-pervading, or small in size?
+
+(Prima facie view):—Prāṇa pervades all bodies, from that of the lowest animalcule up to that of the Hiraṇyagarbha, as the śruti says:
+
+“He is equal to a grub, equal to a gnat, equal to an elephant, equal to these three worlds, equal to this universe.”[10]
+
+Therefore Prāṇa is all-pervading.
+
+(Conclusion):—The cosmic principle, the Prāṇa of the Hiraṇyagarbha, exists—as the śruti says “Vāyu (the air) itself is the Cosmic Being”—both as a principle in the Cosmic Being and as a principle in the separate individual beings, and it may therefore be regarded as all-pervading. It is this all-pervadingness that the śruti quoted above refers to, for the purpose of contemplation. The principle of Prāṇa in the individual being is, like the senses, invisible and limited in size.
+
+Contemplation of the Prāṇamaya.
+Now with a view to enjoin another contemplation on him who, in virtue of the strong sub-conscious idea (vāsanā)—that the body itself is his own self—which has been cherished through many births, feels unable to shake off that notion, the śruti proceeds to present the form in which the Prāṇamaya-kośa should be contemplated.
+
+3. He, verily,—this one,—is quite of man’s shape. After his human shape, this one is of man’s shape. Of him prāṇa itself is the head, vyāna is the right wing, apāna is the left wing, ākāśa is the self, the earth is the tail, the support.
+
+He, verily,—namely, this Prāṇamaya self—is certainly of man’s shape, having a head, wings, etc.—Is it in itself (possessed of a head, etc)?—No, says the śruti. The self made of food-essence (anna-rasa) is human in form, as every one knows. This Prāṇamaya self is fashioned in human form not by himself,[11] but only after the human shape of the Annarasamaya self; just as an idol is fashioned after the mould into which the melted metal is poured. Similarly, every succeeding self becomes fashioned in human form after the human form of the preceding one; and the latter is filled by the former.
+
+That one, who has been said to dwell within the physical body, is verily this one, namely, the Prāṇamaya self, who presents himself to consciousness in the idea “I breathe.” This one, no doubt, is devoid of a head and other members; still, one should imagine these members and contemplate him as human in form. It should not be supposed that even this imagining is impossible. For, it is quite possible to imagine that the Prāṇamaya self, abiding within the Annamaya in full, is moulded into human form after the human form of the Annamaya, just as the melted copper poured into a mould assumes the form of an idol.
+
+How, then, is he of human form?—The śruti answers; The head of the Prāṇamaya is prāṇa itself. The Prāṇamaya self is formed of Vāyu (the vital air), and prāṇa (the outward breath), that particular aspect (vṛtti) of the vital air in which it traverses through the mouth and nostrils, is to be imagined as the head, on the authority of the scriptural teaching. The imagining of wings, etc., is in all cases here based entirely on the scriptural teaching. The vyāna aspect (of the vital air) is the right wing, and the apāna aspect is the left wing. The ākāśa is the self: that is to say, that particular aspect of vitality which is known as samāna is the self as it w'ere. ‘Ā kāśa’ here denotes samāna,—which abides in ākāśa or the middle of the body,—as the word occurs in a section treating of Prāṇa-vṛttis or aspects of vitality. As occupying a central position with reference to the other aspects of the vital air, samāna is the self; and that the trunk or the central part is the self is declared by the śruti in the words, “Indeed the middle one of these members is the self.” The earth is the tail, the support. The earth, i, e., the Devatā or Intelligence so called, is the support of the principle of Prāṇa in the individual organism, as the cause of its stay. The śruti elsewhere says “She props up man’s apāna,”[12] etc. But for this support, the body may be carried aloft by the udāna aspect of vitality, or it may have a fall owing to its weight. Therefore the Pṛthivī-Devatā, the Intelligence called Earth, is the prop of Prāṇamaya self.
+
+The prāṇa (out-breathing) aspect of the Prāṇamaya-kośa is represented as its head because of its eminence as abiding in the mouth. The vyāna aspect is represented as the right wing because of its superior strength (as pervading the whole body), while the apāna aspect is represented as the left wing because it is not quite so strong. The samāna aspect is termed ākāśa because of its similarity to ākāśa (as all-pervading), and it is said to be the self of the prāṇas or life-functions, because therein, according to the śruti, abide all prāṇas.—(S)
+
+The vitality in its prāṇa (out-breathing) aspect passes upward from the heart and traverses through the mouth and the nostrils. This should be contemplated as the head of the Prāṇamaya. In its vyāna aspect the vital principle traverses through all the nāḍis; and in its apāna aspect it passes from the heart downwards. These two aspects should be regarded as the right and left wings. ‘Ākāśa’ here denotes the space in the middle of the belly about the navel, and it stands for the vital principle in its samāna aspect abiding in that region. The samāna-vāyu is the centre of the Prāṇamaya-kośa. The word ‘earth’ stands for the remaining aspect of Prāṇa, namely, the udāna-vāyu.[13] To understand here the word ‘ākāśa’ in its primary meaning would be to depart from the main subject of discourse, namely, the Prāṇamaya-kośa. The earth is the preserver of all living beings and is therefore said to be their support. Similarly, the udāna air preserves prāṇa and other vital airs in the body, these last remaining in the body only so long as the udāna-vāyu does not depart. It is therefore said to be their support. The independence of the vital principle in its udāna aspect, as causing the stay or departure of the principle in all its aspects, is declared by the Ātharvaṇikas in the following words:
+
+“He thought: on what now going out, shall I go out; or, on what staying, shall I stay? Thus thinking, He evolved life.”[14]
+
+Therefore the udāna aspect of the Prāṇa principle forms the tail of the Prāṇamaya-kośa represented for the purposes of contemplation in the form of a bird. The principle of Prāṇa as well as its five aspects,—represented as the head, wings and so on,—are clearly described in the Maitreya-upaniṣad as follows:
+
+“In the beginning, Prajāpati (the lord of creatures) stood alone. He had no happiness when alone. Meditating on himself, he created many creatures. He looked on them and saw they were, like a stone, without understanding, and standing like a lifeless post. He had no happiness. He thought, I shall enter within, that they may awake. Making himself like air (vāyu), he entered within. Being one, he could not do it. Then dividing himself five-fold, he is called Prāṇa, Apāna, Samāna, Udāna, Vyāna. Now, that air which rises upwards is Prāṇa. That which moves downwards is Apāna. That by which these two are supposed to be held is Vyāna. That which carries the grosser material of food to the Apāna and brings the subtler material to each limb has the name Samāna. That which brings up or carries down what has been drunk and eaten is the Udāna.”[15]
+
+That is to say, having found no amusement in Himself when He was alone, the Prajāpati created bodies for the purpose, and with a view to attain conscious experience in those bodies, He has entered into them as their Jīvātman in the upādhi of the vital air, and he leads a conscious life in the upādhi in its five aspects.
+
+Prāṇa, the Universal Life.
+tadapyeṣa śloko bhavati || 4 ||
+[iti dvitīyo'nuvākaḥ]
+
+4. On that, too, there is this verse:
+
+As to the teaching concerning the Prāṇamaya self, there is the following verse:
+
+atha tṛtīyo'nuvākaḥ
+
+(Anuvaka III.)
+1. After Prāṇa do Devas live, as also men and beasts. Prāṇa, verily, is the life-duration of beings; thence it is called the life-duration of all. The whole life-duration do they reach, who Prāṇa as Brahman regard. Prāṇa, verily, is of beings the life-duration; thence it is called the life-duration of all. Thus (ends the verse).
+
+After Prāṇa,—after Vāyu in whom inheres the life-potentiality, i. e., ensouled and informed by Prāṇa,—do Agni and other Gods (Devas) breathe, i. e., they do the act of breathing, i e., again, they become active by way of breathing.[16]—Or, since the present section deals with microcosmic or individual (ādhyātmika) organisms, [17] ‘Devas’ here denotes senses (indriyas). Only when the life proper functions, the senses also can function. So also do men and beasts[18] function only when the life-principle functions. So that the living creatures have their being, not in the Annamaya self alone, which is heterogeneous (parichchhinna) or made up of distinct and well-defined parts; on the other hand, men, etc., have their being in the Prāṇamaya self also, which lies within the Annamaya self, and which (unlike the other) is a homogeneous undivided whole (sādhāraṇa), permeating the whole physical body (sarva-piṇḍa-vyāpin).[19] Similarly, all living creatures are informed by the Manomaya and other subtler and subtler selves,—one abiding within another,—inclusive of the Ānandamaya; the internal permeating the external selves which lie outside, and all of them alike being set up by avidyā and formed of ākāśa and other elements of matter. And they are ensouled also by the true Self lying within them all like the Kodrava grain in its many coats,—that Self who is All, the cause of ākāśa and all the rest, who is eternal, unchanging, all-pervading, who has been defined as “Real, Consciousness, Infinite,” who transcends the five kośas. He, indeed,—that is to say,— is really the Self of all.[20]
+
+It has been said that “after Prāṇa do Devas live.”— How so?—The Śruti says: because Prāṇa is the life-duration of all beings. The Śruti elsewhere says, “Life is possible only so long as Prāṇa dwells within this body;”[21] and therefore Prāṇa is the life-duration of all. On the departure of Prāṇa death takes place, as everybody knows; and everybody understands that Prāṇa is the life-duration of all. Wherefore, those who, departing away[22] from this external Annamaya self,—which is asādhāraṇa[23] or made up of various distinguishable parts,—retire to the Prāṇamaya self within, which is sādhāraṇa[24] or made up of homogeneous parts, and contemplate him as Brahman,—i. e. those who contemplate “I am Prāṇa who, as the source of life, as the life-span of all, is the Self[25] of all beings,”—they attain the full life-period in this world, they do not die an unnatural death before the allotted period.[26] By the full life-period, we should, of course, understand one-hundred years, as the śruti[27] declares.—How so?—The śruti says “Prāṇa, verily, is of beings the life-duration; thence it is called the life-duration of all.” This repetition is intended to explain how this Vidyā (upāsana) can yield the fruit mentioned here. The explanation lies in the principle that with whatever attributes a man contemplates Brahman, he is, as the result, endued with the same attributes.
+
+As in the case of the Annamaya self, there is a verse treating of the Prāṇamaya self also. Devas live only when Prāṇa breathes; they do not live by themselves. “When thou rainest here, then alone do these live.”[28] Others, too, such as men and beasts, depend for their life on Prāṇa. The śruti says that all senses, both in the microcosm and in the macrocosm, have cast off death by attaining to the being of Prāṇa or Cosmic Life (Adhidaivata)[29] All this does, in truth, apply to Prāṇa, because a creature lives only so long as there is Prāṇa informing it. Thence Prāṇa is often called by sages the life-duration of all. Those who devoutly contemplate the Prāṇamaya self as endued with the attribute of being the life of all attain to that very Prāṇa who is the life of all.—(S)
+
+The Sāttvic beings such as Agni, Indra and other Gods, the Rājasic beings such as the brāhmaṇas, kṣatriyas and other men, the Tāfnasic beings such as beasts, all these discharge their functions only so long as the prāṇa-vāyu or the vital air, abiding within their respective bodies, functions. It is indeed the vital air that puts the body in motion. Accordingly, the Kauṣītakins declare:
+
+“But Prāṇa alone is the conscious self (prajñātman) and has laid hold of this body; it makes it rise up.”[30]
+
+In the course of His speech concerning His part in the support of the body which the God of Prāṇa addressed to the Gods of the elements of matter such as ākāśa, and to the Gods of the senses such as speech, the Ātharvaṇikas declare:
+
+“Life—and life is best—said unto them: ‘Straight into error do not step. It is I who by this quintuple division of myself together keep and hold this arrow up.’”[31]
+
+Just as an arrow is propelled by a bowman, so this body is propelled by Prāṇa and is therefore denoted by the word ‘arrow.’ Because Prāṇa produces activity in the bodies of Devas, men and beasts, and because thereon depends the life-duration of all creatures, therefore it is called the life-duration of all. Those who, by this mere knowledge of the Prāṇamaya-kośa, are unable to give up altogether their tendency to regard the Annamaya-kośa as the Self, and who, with a view to get rid of that tendency, resort to the contemplation of Brahman in the upādhi of Prāṇa,—they attain full life-duration in this birth without meeting an unnatural death, as the result of their contemplation of Brahman in the upādhi of the microcosmic (ādhyātmika) Prāṇa; and by their contemplation of Brahman in the upādhi of the Hiraṇyagarbha,—the Ādhidaivika or macrocosmic Prāṇa—they become themselves the Hiraṇyagarbha in the future birth and attain full life-period reaching up to Mahāpralaya, the Great Cosmic Dissolution, “Prāṇa, verily, is of beings” etc: in these words, at first, the Prāṇamaya-kośa has been extolled; here again they are repeated with a view to extol the upāsana or contemplation taught here.
+
+The outcome of the study of the Prāṇamaya-kośa.
+Now, the śruti shews the aim of all this teaching regarding the Prāṇamaya-kośa:
+
+2. Thereof,—of the former,—this one, verily, is the self embodied.
+
+Thereof,—of the former, i.e. of the Annamaya,—this one—namely, the Prāṇamaya—is the self, having the Annamaya for his body.
+
+The Prāṇamaya which has been just described is the self dwelling in the Annamaya-kośa. When the idea that the Prāṇamaya is the self is deeply ingrained, the illusion that the Annamaya is one’s own self disappears. Then there arises the conviction that the Annamaya is the body, and that the Prāṇamaya is one’s own self dwelling in that body, there being no room for two selves.
+
+The Prāṇamaya just described is the self of the Annamaya,—is the self embodied therein,—because the latter is ensouled by the former.—(S)
+
+Or,[32] the ‘self’ refers here to the one described above as “Real, Consciousness, Infinite.” Any self other than the one thus defined in the śruti is such only in a secondary sense of the word. That Self alone lies within all.—This interpretation gives a rational meaning to the words “yaḥ pūrvasya (the Self of the former)” in the original.[33] We hold that the real Self underlying all false selves is the öne described above as “Real” etc., who is devoid of all saṃsāra. Certainly, the real basis of the illusory serpent is in the rope; it cannot be in any other false appearance such as a rod which illusion may set up in the place of the real rope—(S).
+
+[1]:
+
+and represented as a bird.
+
+[2]:
+
+For, on the principle of the oneness of effect with the cause, the whole external universe can be resolved into Brahman, the Cause. And on realising the identity of Brahman with the Self as taught by Revelation, Brahman the Cause becomes the Infinite Being who is neither the cause nor the] effect.—(S)
+
+[3]:
+
+Chhā. 6-1-4.
+
+[4]:
+
+Vide commentary on the Vedānta-sūtra I. i. 4.
+
+[5]:
+
+Chhā. 6–2–1.
+
+[6]:
+
+Muṇḍ, Up. 2-1-3,
+
+[7]:
+
+Bṛ. Up. 3-1-5.
+
+[8]:
+
+Sāṅkhya-Kārikā, 29.
+
+[9]:
+
+Chhā-Up. 3-18-4,
+
+[10]:
+
+Bṛ. Up. 1–3–22.
+
+[11]:
+
+because the Prāṇamaya is incorporeal—(S).
+
+[12]:
+
+apāna here stands for the Prāṇamaya-kośa—(V)
+
+[13]:
+
+Here Sāyaṇa differs from Śaṅkarāchārya,
+
+[14]:
+
+Praś. Up. 6–3.
+
+[15]:
+
+Op. cit. 2–6.
+
+[16]:
+
+I. e., the other Gods are only different aspects of the Sūtrāt-man, as the Śākalya-Brāhmaṇa says. Or, these Gods have attained to the state of the sūtrātman in virtue of their past contemplation of the Sūtrātman. Or, like ourselves, these Gods have, for their upādhi, Prāṇa, the seat of Kriyā-śakti.
+
+[17]:
+
+i. e., the Prāṇamaya-kosa.
+
+[18]:
+
+i. e., their physical bodie
+
+[19]:
+
+That is to say, the Prāṇamayakosa is not cut oft' into distinct regions as the piṇḍa or microcosmic physical body is. Unlike the latter, it has no specialised organs, each discharging a specific function. It is a unity present in every part of the body. Or, the idea here intended may be that the Prāṇamaya, in the cosmic aspect as the sūtrātman, pervades all the piṇḍas or individual physical bodies.
+
+[20]:
+
+One kośa has been spoken of as the self of another only relatively, i. e., without reference to the absolute truth. In reality all kosas are illusory aspects of the one real Self.—(A)
+
+[21]:
+
+Kauṣītaki. Up. 3-2.
+
+[22]:
+
+i. e., abandoning tbe idea that the Annamaya is the self.
+
+[23]:
+
+Vyāvṛtta-svarūpa, not of one and the same nature in all its parts.
+
+[24]:
+
+i. e., common to all senses (indriyas), because tbe food eaten by Prāṇa serves to nouṛṣ all the senses.
+
+[25]:
+
+in the form of the Sūtrātman—(A).
+
+[26]:
+
+At birth, the present body is allotted a Certain length of life-duration.
+
+[27]:
+
+“Man lives on hundred years.”—[Taittirīya Saṃhita]
+
+[28]:
+
+Praśna. Up. 2-10.
+
+[29]:
+
+Bṛ. Up.
+
+[30]:
+
+Kau. Up. 5–3.
+
+[31]:
+
+Praśna. Up. 2–3.
+
+[32]:
+
+Śrī Śaṅkarāchārya has interpreted this passage in accordance with the view of the Vṛttikāra, who holds that the Ānandamaya is Brahman. Here, as in the Vedānta-sūtras (I. i. 12-19). the Bhāṣyakāra first gives the Vṛttikāra’s interpretation, only to set it aside later on.
+
+[33]:
+
+Then the whole passage should he rendered as follows: The same Chit-dhātu or Principle of Consciousness that is the real Self of the former (Annamaya) is the Self of the Prāṇamaya —(A).
+
+From Prāṇamaya to Manomaya.
+The śruti now proceeds to unite to the Manomaya self him who, on the ground that all creatures have their birth and being and dissolution in Prāṇa as declared in the sequel,[1] has abandoned the false Annamaya self and has taken his stand in the Prāṇamaya, in the consciousness “I am prāṇa.”—(S)
+
+3. Than that, verily,—than this one formed of Prāṇa,—there is another self within formed of Manas (thought-stuff). By him this one is filled.
+
+Manas.
+Manas is the antaḥ-karaṇa, the internal organ or instrument, consisting of saṅkalpa (fancies, purposes, impulses) and vikalpa (thoughts of distinct objects, doubts). Formed of this stuff is the Manomaya, as the Annamaya is formed of food-stuff. And this is the inner self of the Prāṇamaya. The rest may be interpreted as before.[2]
+
+Māyā, which resides in Brahman and is the material cause of the universe, is made up of three guṇas or principles. The guṇa of Tamas being the cause of the Annamaya, inertness is found to predominate in that kośa; there exists in it neither the kriyā-śakti nor the jñāna-śakti, neither the power of action nor the power of cognition. The guṇa of Rajas being the cause of the Prāṇamaya, the power of action inheres in the Prāṇamaya. The guṇa of Sattva being the cause of the three kośas from the Manomaya upward, the power of cognition inheres in those three kośas. The cause of the Manomaya is Sattva mixed with Tamas; and therefore we find in it the Tāmasic qualities, such as attachment and hatred. The cause of the Vijñāna-maya is Sattva mixed with Rajas, and therefore we find in it the agency with reference to all Vedic sacrificial rites and all secular acts such as agriculture. The pure guṇa of Sattva is the cause of the Ānandamaya, and therefore we find therein only joys of various kinds, termed love and so on. No doubt, the jñāna-śakti, the essence of cognition, is in itself only one; still it appears threefold owing to a difference in its aspects or functions,—as the instrument (karaṇa-śakti), as the agent (kartṛ-śakti), and as enjoyment (bhoga-śakti). Manas is a product of jñāna-śakti, or essence of cognition in its aspect as an instrument; and formed of this Manas is the Manomaya, the aggregate of the vṛttis or states of mind such as desires, fancies, and the like. These states of mind are enumerated by the Vājasaneyins as follows:
+
+“Desire, representation, doubt, faith, want of faith, firmness, want of firfnness, shame, reflection, fear,-—all is mind.”[3]
+
+In this connection may be cited other passages such as the following:
+
+“Thirst fondness passion, covetousness” etc.[4]
+
+The Manomaya lies within the Prāṇamaya, so that, on account of proximity, the Ātman’s Consciousness, which permeates all, is manifested in Manas; and because of this manifestation of Ātman in it, the Manomaya is the self of the Prāṇamaya. The Prāṇamaya is permeated by the Manomaya,—the external by the internal. Just as the kriyā-śakti or the power of action pervades the whole body from head to foot, so also is the jñāna-śakti found to pervade the whole body. Manas, the internal sense, stands here for the ten external senses also, such as those of sight, speech, etc. It should therefore be observed that all senses, both of cognition and of action, are included in the Mano-maya-kośa.
+
+Senses are born of the Paramātman.
+The origin of these senses has been thus discussed in the Vedānta-sūtras II. iv. i —4:
+
+(Question):—Are the senses beginningless, or have they been created by the Supreme Self?
+
+(Prima facie view): —The senses are beginningless, because their existence prior to creation has been declared by the śruti in the following words:
+
+“Those Āishis alone at the beginning were existent.—Who are those Aiṣis?—Prāṇas (the vital powers, senses)verily are the Ṛṣis.”
+
+(Conclusion):—In the first place the proposition that, the One being known, all is known, cannot be true unless the senses (indriyas) are included among created things. And the statement that “mind comes of food, breath of water, and speech of fire”[5] shows that the senses are products of the elements of matter. The birth of the senses is clearly declared in the words “hence is born prāṇa, manas and all senses.”[6] As to the passage which speaks of their existence prior to creation, it should be interpreted as referring to a minor creation. We therefore conclude that senses are born from the Paramātman.
+
+The senses are eleven in number. (Vedānta-sūtras. II. iv. 5 — 6).
+(Question):—How many are the senses, seven or eleven?
+
+(Prima facie vieiv):—The senses are seven in number; for the śruti says in general “seven senses are born thence.”[7] The śruti speaks also specifically of them as dwelling in the seven apertures of the head, in the words “Seven, indeed, are the prāṇas located in the head.”[8]
+
+(Conclusion):—As against the foregoing we hold as follows: Senses other than those located in the head, such as hands and the like, are mentioned in the Veda; “Both hands and what one must handle, both organ of joy and what must be enjoyed.”[9] So, in determining the number on the sole authority of the Vedas, we find there are eleven separate functions—namely, seeing, hearing, smelling, tasting, touching, speaking, taking, going, enjoying, excreting, and thinking; and there must be eleven separate sense-organs concerned severally with these eleven functions.
+
+The senses are not all-pervading. (Vedānta-sūtras. II. iv. 8 — 13.)
+(Question)—Are the senses all-pervading or limited in extent?
+
+(The Sāṅkhya):—The senses are all-pervading; but their functions are confined to particular regions of the several organisms in order that therein the several jīvas may enjoy the fruits of their respective actions.
+
+(The Vedāntin):—This involves a needless assumption. When all our experience can be explained by supposing that the senses are of the same extent as the bodily regions where they function, of what avail is the needless assumption that the senses are all-pervading without functioning throughout. Moreover, the śruti speaks of the ascent, departure, and return of jīva; and since these are not possible in the jīva who in himself is all-pervading, it has been assumed that the senses form the upādhi of the jīva and that it is by this upādhi or vehicle of the senses that he really ascends, departs, and returns. If even this upādhi were all-pervading, what then is it which really ascends, departs, and returns? Wherefore, the senses are not all-pervading. When the sūtrakāra (the author of the Vedānta-sūtras) speaks of these middle-sized senses as aṇus(=atoms, subtle ones), he only means that they are invisible, so subtle that they transcend the ken of ordinary men.
+
+The senses are dependent on Devas. (Vedānta-sūtras; II. iv. 14 — 16)
+(Question): —Are the senses quite independent in their working or dependent on Devas?
+
+(Prima facie view):—Speech and other senses perform their respective functions quite independently; they are not dependent on Devas. Otherwise, the Devas would be the enjoyers or sufferers by the experience acquired through the senses, and the jīvātman (individual embodied soul) would derive no experience at all.
+
+(Conclusion):—In the words “Agni became speech and entered the mouth”[10] and so on, the śruti declares that speech and other senses are under the influence respectively of Agni and other gods; and their operation therefore depends entirely upon the Devas. From this it by no means follows that the Devas are the enjoyers of the fruits of the experience. Certainly, it is not right that the Devas, who have attained to the state of Devas as the fruit of their highly meritorious karma, should be affected by the experience so low in its kind; on the contrary, a very high enjoyment accrues to them in their Devatā bodies. It is the human soul that enjoys the fruits of his karma in the form of the experience gained through the senses working under the influence of the Devas. We therefore conclude that the senses are dependent on the Devas for their action.
+
+The senses are distinct from Prāṇa proper. (Vedānta-sūtras II. iv. 17 — 19).
+(Question):—Are these senses mere functions of Prāṇa, or are they principles quite distinct from Prāṇa?
+
+(Prima facie view):—Speech and other senses must be mere functions of Prāṇa proper; for, the śruti declares that they are only forms of Prāṇa, in the words “They were all of this one alone.”[11] Moreover, in common parlance, they are designated by the very term Prāṇa: as for instance, it is sometimes said, “the prāṇas of this dying one have not as yet gone.” The śruti also speaks of speech and other senses under one and the same designation ‘prāṇa’:
+
+“And the people do not call them the tongues, the eyes, the ears, the minds, but the breaths (prāṇas).”[12]
+
+Therefore the senses are not distinct from Prāṇa.
+
+(Conclusion):—One distinction between them is this: while speech and other senses are overcome with weariness in their respective spheres of work, Prāṇa is unwearied in its operation. The śruti says:
+
+“Death having become weariness, took them and seized them.........Having seized them, death held them back from their work. Therefore speech grows weary.”[13]
+
+Again, in the dialogue between Prāṇa and the senses, the śruti declares first that the body did not peṛṣ or rise as speech and other senses departed from or entered into it; and then, that the body perished or rose as Prāṇa departed from or entered into it. Because of these distinguishing features declared in the śruti, it is only in a figurative sense that speech and other senses are said to be mere forms of Prāṇa and are spoken of under the designation ‘prāṇa.’ And the senses are spoken of as prāṇas because of their following Prāṇa so closely as servants follow their master. There is a vast difference in their functions. The senses are limited in their respective spheres of action and are instruments of thought; whereas Prāṇa is the leader of the senses and the body. Accordingly, because of their weariness and other distinguishing features, the senses are principles quite distinct from Prāṇa.
+
+Manas is the chief among the senses.
+Of these eleven senses Manas is the chief, and therefore the Manomaya-kośa is named after it. And Manas is the chief of the senses because speech and other senses depend on it for their respective functions. Indeed in all their respective functions they invariably presuppose a state of mind called prajñā (consciousness) such as a desire to speak, to see, to hear, or the like. This truth has been stated at length by the Kauṣītakins, viewing the matter both in its positive and negative aspects. Viewing the matter in its positive aspect, they declare:
+
+“Having by prajñā (consciousness) taken possession of speech, he reaches by speech all words......Having by prajñā taken possession of the eye he reaches all forms.........”[14]
+
+The negative side of the proposition is declared as follows
+
+“For, without prajñā, speech does not make known any word. ‘My mind was absent,’ he says, ‘I did not perceive that word’...Without prajñā the eye does not make known any form. ‘My mind was absent,’ he says, ‘I did not perceive that form.’”[15]
+
+Contemplation of the Manomaya.
+Having taught that the Manomaya, the aggregate of all senses, is one’s own self, the śruti now proceeds to enjoin the contemplation thereof, in order to strongly impress the idea in the heart; and with a view to this end the śruti first teaches the form in which it should be contemplated:
+
+4. He, verily, this one, is quite of man’s shape. After his human shape, this one is of man’s shape. Of him, the Yajus itself is the head, the Ṛk is the right wing, the Sāman is the left wing, the ordinance is the self, the Atharva-Aṅgirases are the tail, the support.
+
+[16] The Manomaya which has been declared to abide within the Prāṇamaya as the self, and which we feel in the consciousness “I think, I imagine,” is represented, for contemplation’s sake, to be of human form made up of five members. As explained above,[17] the human form of this kośa follows from that of the Prāṇamaya, after the fashion of the melted metal assuming the form of the mould into which it is poured.
+
+What the Veda in reality is.
+Of him, the Yajus is the head.—Yajus is that class of mantras which are not subject to any definite rule as to the syllables, lines and endings. All speech of this kind is here referred to by the word ‘Yajus.’ It is here represented as the head because of its importance; and the importance lies in its being of immediate use in sacrificial rites, etc. For, it is with the Yajus—with the words svāhā, etc.,[18]—that an oblation is offered. Or, the representation of the Yajus as the head and other like representations should always be based entirely on the authority of the śruti.[19] What we call Yajus is only a mano-vṛtti,—a state, a mode, a function, an act, of mind,—and consists in thinking of the particular syllables, words and sentences—as uttered by particular organs, with particular effort, pitch and accent,—as constituting the Yajurveda; and it is this thought that manifests itself through hearing and other organs and is given the appellation of Yajus. The same thing applies to the Īvfik, and to the Sāman.
+
+The word ‘yajus,’ is generally used to denote an aggregate of external sounds known by that name. But, lest the criticism of the śruti might be carried too far, we should absolutely accept its authority and understand that ‘yajus’ here denotes a particular state of mind—which may be expressed in the words “we now study the Yajurveda; these syllables occurring in this particular order constitute the Yajurveda which we should study.”—(A). So that what we call Yajus is a particular state of Manas woven into the consciousness of Īśvara, and which, in the form of words and sentences, becomes manifested through hearing and other organs.—(S). That is to say, the Yajus, theĀik, etc., are only particular states of mind impregnated with consciousness; or they are all mere consciousness in the form of particular states of mind.—(A).
+
+Mantras being thus only vṛttis or functions of mind, and since a function can be repeated, we can understand how a mental repetition of mantras is possible Otherwise, as incapable of repetition, a mantra could not be repeated (in mind) any more than a pot; so that it would be absurd to talk of a mental repetition of mantras.
+
+If mantras were not functions or acts of mind,—were something other than acts, like pots, etc.,—no such thing as a repetition of the mantra would be possible; for, it is only an act or function,—which every state of consciousness is,— that can be repeated, but not an external thing such as a pot. The mind cannot directly act upon objects which are external to it and therefore beyond its scope; so that, if the mantras were something external to the mind, to speak of a mental repetition of them would be absurd.—(S & A).
+
+But a repetition of mantras is often enjoined in connection with sacrificial rites.
+
+And such injunctions shew that mantras are acts or functions which alone, unlike external objects such as pots, are capable of repetition.—(A).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2799,6 +5762,79 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Answer: No, since (on that assumption) there is no possibility of repetition in the primary sense. The repetition of Ṛg-mantra is enjoined in the text., "The first Ṛg-mantra is to be repeated thrice and the last Ṛg-mantra is to be repeated thrice."
+
+That being so, if the Ṛg-mantras themselves be not made the objects of repetition, and if the repetition of their memory be undertaken, the repetition of the Ṛg-mantra, in the primary sense, that is enjoined in "the first Ṛg-mantra is to be repeated thrice", will be discarded. Hence the mantras called Yajuḥ are (in the last analysis) nothing but the Consciousness of the Self that is identical with the beginningless and endless Self—lodged in and conditioned by the mental functions that act as Its limiting adjuncts. Thus is the eternality of the Vedas justifiable. Else, if they are objects like colour etc., they will be impermanent. Nor is that right. And the Vedic text, "Where all the Vedas get united is the Self in the mind"footnote{Where the Self exists as the witness of all mental functions.} (Cityupaniṣad, Xl. 1, Tai. Ā. III. ii. 1), which declares the identity of the Ṛg-mantras etc., with the eternal Self, can be reconciled only if the mantras are eternal. And there is also the mantra text, "The Ṛg-mantras exist in that undecaying and supreme space (Brahman) where all the gods reside" (Śv. IV. 8). Ādeśaḥ here means the brāhmaṇa portion of the Vedas, since (in consonance with the etymological meaning of ādeśa, command) the brāhmaṇa portion inculcates all that has to be enjoined. Atharvāṅgiraasaḥ, the mantra and the brāhmaṇa portions seen by Atharvāṅgiras; are puccham pratiṣṭhā, the stabilising tail, since they are chiefly concerned with rites performed for acquiring peace, prosperity, etc., which bring about stability. Pertaining to this is a verse, just as before, which reveals the self that is constituted by the mind:
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+(Objection):—The mental repetition of a mantra may be effected by way of repeating the thought (smṛti) of its syllables.
+
+That is to say, though the mantra cannot itself be repeated (in mind), as beyond its direct reach, the repetition may be effected by revovling in thought the meaning of the mantra—(S).
+
+(Answer): —No, because it would involve a departure from the primary sense of words. To explain: the formula “let him thrice repeat the first (verse) and thrice the last” enjoins a repetition of certain verses. If the verse cannot itself be the subject of repetition,— if, on the other hand, the mere thought of it were repeated,—it would be tantamount to a neglect of what is primarily enjoined in the words “Let him thrice repeat the first verse.”
+
+To repeat the mere idea of what is taught in the verse is to resort to a secondary sense of the injunction; for, the idea of what is taught in the verse is different from the verse itself, of which a repetition is here enjoined. Moreover, in the words “mental repetition is deemed a thousand times more effective,” it is said that a mental repetition of mantras is more fruitful, and that the external repetition,— i.e., the repetition of mantras through word of mouth,—is less fruitful. Wherefore the mental repetition is what is primarily enjoined; while the other—i.e. repetition by word of mouth—can be made out by understanding the text in its secondary sense. When a passage is capable of a literal interpretation, it is not right to understand it in a secondary sense.—(S & A)
+
+Therefore, the mantras are nothing other than the Ātman’s[20] Consciousness limited by the upādhi of the states of mind and manifested in these states of mind;—that Consciousness of Ātman which has neither a beginning nor an end, and which is here spoken of as Yajus. And so, we can explain how the Vedas are eternal. Otherwise,—i. e., if they are objects external
+
+to consciousness, like colour, etc.,—the Vedas would be non-eternal; and this conclusion is quite unsound. And the śruti which speaks of the unity of the Veda with the Eternal Self, in the words “He is the Ātman abiding in Manas,[21] in whom all Vedas become one,”[22] will have a meaning only if the Ṛk and other portions of the Veda are eternal. There is also a mantra which reads as follows:
+
+“The Ṛks are seated in Akṣara (the Indestructible), in the Supreme Heaven, wherein all Devas sit on high.”[23]
+
+Since it has been established that mantras are mental states, and since all mental states are found invariably permeated by the Conscious Self, the mantras are one with the Conscious Self. Thus the view that mantras are mental states or acts explains not only the possibility of their repetition, but also the eternality of the Vedas which are ultimately one with Ātman. Further, as the Veda is one with Consciousness, as it is not a mere insentient word, it is capable of throwing light upon Dharma and other things worth knowing. This view obviates the necessity for the unwarranted postulate of ‘Sphoṭa’ or eternal sound—that form of the Veda in which it is said to be distinct from the insentient syllables of which it is composed, and in which it is supposed to be able to throw light upon truth.—(S&A)
+
+The ‘ordinance’ here refers to the Brāhmaṇa, (that section of the Veda) which ordains things requiring specific directions. The Atharva-Angirases, i.e., the mantras seen by Atharvan and Aṇgiras, including their Brāhmaṇa, is the support, because they treat mostly of rites which promote man’s well-being by conducing to his peace and strength.
+
+The Brāhmaṇa section of the Veda consists of ordinances and is therefore here referred to by the word “ordinance.” Or, the Brāhmaṇa is so called because it is the command of the Supreme Brahman.—(S).
+
+The three Vedas here designated as the Yajus, etc., refer to the mantras comprised in them, while the Brāhmaṇa portion is referred to by the word “ordinance”........The mantras of the Atharva-Veda are represented as the support, because, as contributing to the attainment of what is desirable and to the avoidance of what is undesirable here in this life, they promote man’s well-being. It is true that the Yajus and other Vedas are formed of words, not of mind; but here the words ‘yajus,’ etc., stand for the states of mind concerned with the thought of those words.[24]
+
+tadapyeṣa śloko bhavati || 5 ||
+[iti tṛtīyo'nuvākaḥ]
+
+5. On that as well there is this verse:
+
+As in former cases, this verse throws light upon the Manomaya self.
+
+Brahman beyond speech and thought.
+[atha caturthā'nuvākaḥ]
+
+Anuvaka IV.
+1. Whence all words turn back as well as Manas, without reaching; he who knows Brahman’s bliss fears not at any time.
+
+This verse is cited as evidence concerning the nature of the Manomaya-kośa described above. That is to say, this verse is quoted here to shew that the Vedas are of the nature described above. It is Brahman that is inaccessible to words; nothing else is inaccessible to words. As Brahman is the Eternal Consciousness, even Manas has no access to Him. The śruti declares that Brahman is beyond the reach of mind, by describing Him as “that which one thinks not by Manas.”[25]—(S)
+
+Or, the śruti has quoted this verse with a view to teach that the wise man should understand that the Manomaya is composed of speech and thought (Manas), beyond whose reach nothing lies except Brahman, the Untainted. Brahman is not the main thing referred to in this verse, inasmuch as there is no occasion to treat of Him in this chapter.—(S.)
+
+As this chapter relates to the Manomaya-kośa, it cannot be the Supreme Brahman that is described here. Now to explain the verse as descriptive of the Manomaya-kośa: Manas may be said to lie beyond the scope of speech, because it is immediately witnessed by consciousness and does not therefore stand in need of speech or other senses to manifest itself in consciousness. It is also beyond the reach of Manas; for, it is impossible to think that Manas is reached by its own vṛtti or state. As the sūtrātman is Great or Unlimited, and as Manas is one in essence with the sūtrātman, even the word ‘Brahman’ may be applied to Manas. That man has nothing to fear at any time who knows that bliss is the fruit of the contemplation of this Manomaya Brahman, and who, by contemplation, has attained Brahman’s bliss and dwells in the state of the Hiraṇyagarbha— (A).
+
+He has never anything to fear, who contemplates Brahman’s bliss in the upādhi of the Manomaya,—that bliss which is the essential nature of Brahman, whom no words nor thought can reach, though speech and mind can speak and think of all else. In the first place, no words can denote Brahman as He belongs to no particular genus and is devoid of qualities, etc. On this the Naiṣkarmyasiddhi[26] says:
+
+“Relation, qualities, action, genus, and usage,— these make a word applicable to a thing. None of these exists in Ātman: thence Ātman is never denoted by a word.”
+
+When Manas thinks of things, it thinks of them as of this or that form. In neither way can Brahman be thought of. Therefore Manas recedes from Brahman. This idea has been expressed in the Pañchakośa-viveka (in the Vedānta-Pañchadaśī) as follows:
+
+“Under what form then does Self exist?—if one were to ask this, we would reply that the notion of this or that mode does not apply to Self. That which is not like this nor like that, you must regard with certainty as Self in its essence. An object known through the senses is commonly spoken of as “like this,” and that which is not presented to consciousness as “like that.” The cogniser (viṣayin) is not known through the sense-organs; nor is there a non-presentation of Self; for, the nature of Self implies presentation.”[27].
+
+Fearlessness, the fruit of the contemplation.
+Just as the śruti has taught in the preceding chapters the contemplation of Brahman in the upādhis of the Annamaya and the Prāṇamaya, so here it means to teach the contemplation of Brahman in the upādhi of the Manomaya. Otherwise, it would be of no use to represent the Yajus, etc., as the head and so on. Here the root ‘vid’ of the word “vidvān” (knower) denotes contemplation (upāsana), inasmuch as the two verbs “vid” and “upa-ās” are used synonymously in the sections treating of upāsana. This has been clearly shewn by Śrī Śaṅkarāchārya in his commentary on the Vedānta-sūtras (IV. i. i):
+
+“In some passages the verb ‘vid’ ‘to know’ is used at the beginning and the verb ‘upa-ās’ ‘to contemplate’ at the end. For example, we have at the beginning ‘He who knows what he knows is thus spoken of by me’[28] and then ‘Teach me, sir, the deity which you contemplate.’[29] In some passages the verb ‘upa-ās’ occurs at the beginning and the verb ‘vid’ at the end; as for example, we have at the beginning ‘let a man contemplate on mind as Brahman,’[30] and at the end ‘ He who knows this shines and warms through his celebrity, fame and glory of countenance.”[31]
+
+Accordingly the verb ‘vid,’ to know, here denotes contemplation. As a result of this contemplation, there will be no fear either here or hereafter. In him who is incessantly engaged in the contemplation, there is no room for the feelings of attachment and hatred, and the devotee is therefore free from all fear of the world. As he has thereby secured mukti which will accrue to him in due course, (i. e., after passing through the state of the Hiraṇyagarbha, the Lower Brahman), he is devoid of all fear of the future. The absence of both kinds of fear is indicated by the words “at any time.”
+
+The outcome of the study of the Manomaya.
+Now the śruti proceeds to point out the main purpose of this teaching concerning the nature of the Manomaya:
+
+2. Thereof,—of the former,—this one, verily, is the self embodied.
+
+Thereof, of the former, i. e., of the Prāṇamaya, this one, namely the Manomaya, is the self, having the Prāṇamaya for his body.[32]
+</details>
+
 <details><summary>मूलम्</summary>
 
 वाचनिकी वा शिरआदिकल्पना सर्वत्र । मनसो हि स्थानप्रयत्ननादस्वरवर्णपदवाक्यविषया तत्सङ्कल्पात्मिका तद्भाविता वृत्तिः श्रोत्रकरणद्वारा यजुःसङ्केतेन विशिष्टा यजुरित्युच्यते । एवम् ऋक् ; एवं साम च । एवं च मनोवृत्तित्वे मन्त्राणाम् , वृत्तिरेव आवर्त्यत इति मानसो जप उपपद्यते । अन्यथा अविषयत्वान्मन्त्रो नावर्तयितुं शक्यः घटादिवत् इति मानसो जपो नोपपद्यते । मन्त्रावृत्तिश्चोद्यते बहुशः कर्मसु । अक्षरविषयस्मृत्यावृत्त्या मन्त्रावृत्तिः स्यात् इति चेत् , न ; मुख्यार्थासम्भवात् । ‘त्रिः प्रथमामन्वाह त्रिरुत्तमाम्’ इति ऋगावृत्तिः श्रूयते । तत्र ऋचः अविषयत्वे तद्विषयस्मृत्यावृत्त्या मन्त्रावृत्तौ च क्रियमाणायाम् ‘त्रिः प्रथमामन्वाह’ इति ऋगावृत्तिर्मुख्योऽर्थश्चोदितः परित्यक्तः स्यात् । तस्मान्मनोवृत्त्युपाधिपरिच्छिन्नं मनोवृत्तिनिष्ठमात्मचैतन्यमनादिनिधनं यजुःशब्दवाच्यम् आत्मविज्ञानं मन्त्रा इति । एवं च नित्यत्वोपपत्तिर्वेदानाम् । अन्यथाविषयत्वे रूपादिवदनित्यत्वं च स्यात् ; नैतद्युक्तम् । ‘सर्वे वेदा यत्रैकं भवन्ति स मानसीन आत्मा’ इति च श्रुतिः नित्यात्मनैकत्वं ब्रुवन्ती ऋगादीनां नित्यत्वे समञ्जसा स्यात् । ‘ऋचोऽक्षरे परमे व्योमन्यस्मिन्देवा अधि विश्वे निषेदुः’(श्वे. उ. ४ । ८) इति च मन्त्रवर्णः । आदेशः अत्र ब्राह्मणम् , आदेष्टव्यविशेषानादिशतीति । अथर्वणाङ्गिरसा च दृष्टा मन्त्रा ब्राह्मणं च शान्तिकपौष्टिकादिप्रतिष्ठाहेतुकर्मप्रधानत्वात् पुच्छं प्रतिष्ठा । तदप्येष श्लोको भवति मनोमयात्मप्रकाशकः पूर्ववत् ॥
@@ -2996,6 +6032,72 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Yataḥ vācaḥ nivartante etc., (For commentary see Tai. II. ix). Tasya pūrvasya, of that preceding one—of the one constituted by vital force; eṣaḥ eva ātmā, this one is verily the self; śārīraḥ, existing in the body. Which? yaḥ eṣaḥ manomayaḥ, that which is constituted by mind. "Tasmād vai etasmāt, as compared with this one" etc., is to be explained as before. Anyaḥ antaraḥ ātmā, there is another self that is internal—the intelligence-self being within the mental-self. It has been mentioned that the mental self consists of the Vedas. The wisdom about the contents of the Vedas, amounting to certitude, is vijñāna; and that (vijñāna), again, in the form of determination, is a characteristic of the internal organ. Vijñānamaya is the self consisting of such vijñāna, and it is constituted by well-ascertained knowledge that is authoritative by nature. For sacrifice etc., are undertaken where there exists knowledge arising from a valid source. And the (next) verse will declare that it is the source of sacrifices. In one, who is possessed of well-ascertained knowledge, there arises first śraddhā, faith, with regard to the things to be performed. Since that faith precedes all duties, it is the śiraḥ, head, i.e. comparable to a head. Ṛta and satya, righteousness and truth, are as they have been explained before (I. i). Yogaḥ is conjunction, concentration. It is the ātmā, self, being comparable to the Self. Faith etc., like the limbs of a body, become fit for the acquisition of valid knowledge in a man who is possessed of a self by virtue of his concentration. Therefore, yogaḥ, concentration, is the self (i.e. trunk) of the body constituted by knowledge. Mahaḥ puchhaṁ pratiṣṭhā: Mahaḥ means the principle called Mahat—the first born, in accordance with another Vedic text, "(He who knows) this Mahat (great), adorable, first-born being (as the Satya-Brahman).[1] (Bṛ. V. iv. 1). It is puccham pratiṣṭhā, the supporting tail, since it is the cause (of the intelligent self). The cause is, in fact, the support of the effects, as for instance, the earth is of trees and creepers. The principle, called Mahat, is the cause of all intellectual cognitions. Thereby it becomes the support of the cognitive self consisting of intelligence. Pertaining to that there occurs this verse, just as before. Just as there are verses expressive of the physical self etc., that are mentioned in the brāhmaṇa portion, so also is there a verse with regard to the cognitive one. footnote{The Cosmic Person comprising all gross and subtle things.}
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+Then arises the strong conviction that the Prāṇamaya is the body and that the Manomaya is its lord. The Bṛhadāraṇyaka records a dialogue between Bālāki and Ajātaśatru. Bālāki regards Prāṇa as the Self; and in order to prove that Prāṇa is not the Self, Ajātaśatru takes him to a man who is asleep. He calls the man out by the four scriptural names of Prāṇa. The man not awaking at the call, it is concluded that the insentient Prāṇa is not the Self. And then, to shew that the self is self-conscious,—something other than Prāṇa,—Ajātaśatru rubs the man in hand and wakes him up. Then the conscious Ātman rises. And accordingly the śruti says:
+
+“And the two together came to a person who was asleep. He called him by these names, ‘Thou, great one, clad in white raiment, Soma, king.’ He did not rise. Then rubbing him with his hand, he woke him, and he arose.”[33]
+
+[1]:
+
+Tai. Up. 3–3,
+
+[2]:
+
+Vide ante. p. 406
+
+[3]:
+
+Bṛ. Up. 1-5-3.
+
+[4]:
+
+Maitri-Up. 3-5
+
+[5]:
+
+Chhā. Up. 6-5-4.
+
+[6]:
+
+Muṇḍ. Up. 2-1-3.
+
+[7]:
+
+Ibid. 2-1-8
+
+[8]:
+
+Tait. Saṃ. 5–1–7
+
+[9]:
+
+Praśna. Up. 4— 8.
+
+[10]:
+
+Ait. Up. 2-4.
+
+[11]:
+
+Bṛ. Up. 1–5–21.
+
+[12]:
+
+Chhā, 5–1–15.
+
+[13]:
+
+Bṛ. Up. 1–5–21.
+
+[14]:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3202,6 +6304,685 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vijñānaṁ yajñaṁ tanute, knowledge actualises a sacrifice; for a man of knowledge executes it with faith etc. Hence knowledge is presented as the doer in (the expression) "Knowledge actualises the sacrifice". Api ca, and also; it karmāṇi tanute, executes the duties. Since everything is accomplished by knowledge, it is reasonable to say that the cognitive self is Brahman. Moreover, sarve devāḥ, all the gods, Indra and others; upāsate, meditate on; vijñānaṁ brahma, Brahman as conditioned by cognition; (which is) the jyeṣṭham, the first-born—since it was born before all or because all actions presuppose it. That is to say, they meditate on that knowledge-Brahman, identifying themselves with it. Hence, through the worship of the Mahat Brahman, they become possessed of knowledge and glory. Cet, if; veda, one knows; that vijñānaṁ brahma, Brahman as conditioned by cognition; and not only does one know, but also, cet, if, na pramādyati tasmāt, does not err about that Brahman does not deviate from that Brahman. Since one is prone to thinking the external non-Selves as the Self, there arises the possibility of swerving from the thought of the knowledge-Brahman as identified with one's Self; in order to bar out that possibility, the text says, "if one does not err about that Brahman", that is to say, if one has eschewed all ideas of identity of the physical selves etc., with his own Self and goes on thinking of the knowledge-Brahman as his Self. What will happen thereby? The answer is: śarīre pāpmanaḥ hitvā, abandoning all sins in the body. All sins are verily caused by the identification of oneself with the body. And on the analogy of the removal of the shade, on the removal of the umbrella, their eradication is possible when their cause is removed as a result of the identification of oneself with the knowledge-Brahman. So the meaning is this: hitvā śarīre, having abandoned in the body itself, all the physical pāpmanaḥ, sins, that are caused by the identification of oneself with the body; and becoming identified with the knowledge-Brahman (i.e. Hiraṇyagarbha); one samaśnute, fully enjoys, through the cognitive self; sarvān kāmān, all desirable things, that are there in the knowledge-Brahman.
+
+Tasya pūrvasya, of the preceding one, of the mental self; eṣaḥ eva ātmā, this is verily the self, that is lodged in the mental śarīra, body, and is hence the śārīraḥ, embodied. Which? Yaḥ eṣaḥ, that which is this; vijñānamayaḥ, the cognitive one.
+
+Tasmāt vai etc., is as already explained. From the context and from the use of the suffix, mayaṭ (made of), it is to be understood that a conditioned self is implied by the word ānandamayaḥ (made of bliss). For the conditioned selves—made of food etc.—which are material, are dealt with here. And the self made of bliss also is included in that context. Besides, the suffix mayaṭ is used here in the sense of transmutation (and not abundance), as in the case of ānandamaya. Hence the ānandamaya is to be understood as a conditioned self. This also follows from the fact of saṅkramaṇa (attaining). The text will say, "He attains the self made of bliss" (II. viii. 5). And things that are non-Selves and effects are seen to be attained by others. Moreover, the self made of bliss is mentioned in the text as the object of the act of attaining, just as it is in the text, annamayam ātmānam upasaṅkrāmati, he attains the self made of food (II. viii. 5). Nor is the (unconditioned) Self attainable, since such an attainment is repugnant to the trend of the passage and it is logically impossible. For the (unconditioned) Self cannot be attained by the Self, inasmuch as there is no split within the Self, and Brahman (the goal) is the Self of the attainer. Moreover, (on the supposition that the unconditioned Self is spoken of), the fancying of head etc., becomes illogical. For the imagination of limbs, head etc., is not possible in one (i.e. in the Self) which has the characteristics mentioned earlier, which is the cause of space etc., and which is not included in the category of effects. And this is borne out by such Vedic texts, denying distinctive attributes in the Self, as the following: "(Whenever an aspirant gets fearlessly established) in this changeless, bodiless, inexpressible, and unsupporting (Brahman)" (Tai. II. vii. 1), "It is neither gross nor minute" (Bṛ. III. viii. 8), "The Self is that which has been described as 'not this', 'not this' " (Bṛ. III. ix. 26). This also follows from the illogicality (otherwise) of quoting the (succeeding) mantra; for the quotation of the mantra, "If anyone knows Brahman as non-existing, he himself becomes non-existent" (Tai II. vi. 1), cannot be justified on the supposition that Brahman is directly perceived to be the self possessed of such limbs as joy for Its head, and so on, since on that supposition there cannot exist any such doubt as "Brahman does not exist". Besides, it is unjustifiable to refer separately to Brahman as the stabilising tail in "Brahman is the stabilising tail". So the ānandamaya (made of bliss or blissful) ātmā (self) belongs to the category of the conditioned ones; it is not the supreme Self. Ānanda (bliss) is an effect of meditation and rites, and ānandamaya is constituted by this bliss. And this self is more internal than the cognitive self, since it has been shown by the Upaniṣad to be indwelling the cognitive self which is the cause of sacrifices etc., Inasmuch as the fruit of meditation and rites is meant for the enjoyer,footnote{Since enjoyment follows action.} it must be the inmost of all; and the blissful self is the inmost as compared with the others. Further, this follows from the fact that meditation and rites are meant for the acquisition of joy etc., for meditation and rites are undertaken for joy etc. Thus since joy etc., which are the fruits (or rites and meditation), are nearer to the Self, it is logical that they should be within the cognitive self; for the blissful self, revived by the impression of joy etc., is perceived in dream as sustained by the cognitive self.footnote{"The self, possessed of joy etc, is not the primary self, since it is perceived by the witnessing Self in dream"—A.G.}
+
+Tasya, of him, of the self made of bliss; the priyam, joy arising from seeing such beloved objects as a son; is the śiraḥ, head comparable to a head, because of its pre-eminence. Modaḥ, enjoyment the joy that follows the acquisition of an object of desire. When that enjoyment reaches its acme it is pramodaḥ, exhilaration. Ānandaḥ, Bliss pleasure in general, which is the soul (trunk) of the different limbs, (i.e. expressions) of happiness in the form of joy etc., for this ānanda, (i.e. common Bliss), permeates them all. Ānanda (Bliss) is supreme Brahman; for it is Brahman which manifests Itself in various mental modifications, evoked by past good deeds, with regard to such limiting adjuncts as a son, a friend, etc., in the presence of which the mind, freed from tamas (gloom, darkness, etc.), becomes placid. And this is known in the world as objective happiness. This happiness is momentary, since the result of past deeds that brings about those particular modifications of the mind is unstable. That being so, as much as that mind becomes purified through austerities that dispel tamas (indolence), and also through meditation, continence, and faith, so much do particular joys attain excellence and gain in volume in that calm and free mind. And this Upaniṣad will say, "That is verily the source of joy; for one becomes happy by coming in contact with that source of joy. This one, indeed, enlivens people" (Tai. II. vii. 1). There is also this other Vedic text to the point, "On a particle of this very Bliss other beings live" (Bṛ. IV. iii. 32). Thus, too, it will be said that bliss increases a hundredfold in every successive stage, in proportion to the perfection of detachment from desires (Tai. II. viii).footnote{If the increase of bliss were dependent on things alone, the Upaniṣad would not speak of bliss with reference to a man of detachment as it does in fact in Tai II viii. In reality, bliss becomes higher in proportion as the heart becomes purer, calm, and more freed from objects, whereby it becomes abler to reflect the Bliss that is Brahman.} Thus, speaking from the standpoint of the knowledge of the supreme Brahman, Brahman is certainly the highest as compared with the blissful self that evolves gradually. The Brahman under discussion—which is defined as "truth, knowledge, infinite" (Tai. II. 1), for whose realisation have been introduced the five sheaths, commencing with the one made of food, which is the inmost of them all, and by which they become endowed with their selves (entity)—that brahma, Brahman, is puccham pratiṣṭhā, the tail that stabilises. That non-dual Brahman, again, which is the farthest limit of all negation of duality, superimposed by ignorance, is the support of the blissful self, for this self culminates in unity. (It follows, therefore, that) there does exist that One, the non-dual Brahman, as the farthest limit of the negation of duality, called up by ignorance, and this Brahman supports (the duality) like a tail. Illustrative of this fact, too, here is a verse:
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+Kau. Up. 3–6.
+
+[15]:
+
+Ibid, 3–7.
+
+[16]:
+
+The first two sentences should be explained as before. Vide ante pp. 414-415.
+
+[17]:
+
+Ibid.
+
+[18]:
+
+The other words are ‘svadhā,’ ‘vaṣaṭ’—(S).
+
+[19]:
+
+Inasmuch as the sruti is of a higher authority; whereas all attempt to seek for an analogy as the basis of the representation is human.—(S.)
+
+[20]:
+
+Īśvara’s—(S),
+
+[21]:
+
+as the witness thereof—(A).
+
+[22]:
+
+Taitt, Āra. 3—11,
+
+[23]:
+
+Taitt. Āra.
+
+[24]:
+
+Sāyaṇa’s interpretation is somewhat at variance with the Bhāṣyakāra’s.
+
+[25]:
+
+Kena. Up. 1-5
+
+[26]:
+
+a work of Sureśvarāchārya; III. 103.
+
+[27]:
+
+Op. Cit 26–27.
+
+[28]:
+
+Chhā. 4–1–4.
+
+[29]:
+
+Ibid. 4–2–2.
+
+[30]:
+
+Ibid. 3–18–1.
+
+[31]:
+
+Ibid. 3–18–6,
+
+[32]:
+
+For a full explanation of this, Vide ante pp. 424–425.
+
+[33]:
+
+Bṛ. Up, 2–1–15.
+
+To him who has completely withdrawn from the Prāṇamaya, the śruti teaches the Vijñānamaya with a view to lead him still farther within, beyond even the Manomayakośa.
+
+The relation between the Manomaya and the Vijñānamaya.
+3. Than that, verily,—than this one formed of Manas,—there is another self within, formed of Vijñāna. By him this one is filled.
+
+This should be interpreted as before. The inner self of the Manomaya is the Vijñānamaya. It has been shewn that the Manomaya is made up of the Vedas. Vijñāna or Intelligence is the knowledge of what is taught in the Vedas,—the certain or determinative knowledge (niśchaya). And this determinative knowledge[1] (adhyavasāya) is an attribute (dharma) of the antaḥ-karaṇa, the inner sense. Made up of this,— i. e., formed of these determinative cognitions, which are regarded as pramāṇas or right cognitions—is the Vijñānamaya self. Indeed,[2] the sacrificial rites, etc., are performed by one only after ascertaining their nature from right sources of knowledge; and the śruti says in the verse (to be quoted below) that Vijñāna is the source of all sacrificial rites.
+
+The Manomaya, which has been described to be made up of the Vedas, is mainly composed of vṛttis or states of mind, while the next one is the owner of those states. Buddhi, which is made up of determinative cognitions (vyavasāya), is regarded as the owner of the states of mind. The śruti says, “Intelligence performs the sacrifice:” this will have no meaning unless Intelligence (Vijñāna) is regarded as an agent, as the owner of the mental states, as one who passes through those states. Buddhi or Intelligence itself,—not the Ātman, because He is immutable,—containing within it a semblance of Ātman’s Consciousness, is the agent. Since the Ātman cannot be the agent, Vijñāna must be the performer of the sacrificial rites. If Vijñāna were not the agent, no sacrificial rite would be possible.—(S).
+
+The nature of the Vijñānamaya.
+The Manomaya is made up of mental states such as kāma and saṃkalpa,—desires, impulses and formative thoughts. Being the upādhi of the Pratyagātman,—i. e., being a medium or vehicle in which the Inner Self manifests Himself,—the Manomaya has been spoken of as the self. Behind this self,—which manifests itself in consciousness as “I desire, I imagine” and so on,—there is another self called Vijñānamaya, the Intelligence-made. By the Vijñānamaya lying within, the Manomaya—the external one,—is filled. When the jñāna-śakti or the knowing principle which is evolved out of the Sattva-guṇa is influenced by the Tamas, Manas or thought-principle is formed, with its Tāmasic attributes of attachment, hatred, etc. So Vijñāna or the cognising principle, with its Rājasic attribute of agency, is formed out of a combination of the knowing principle and the Guṇa of Rajas. Among the states of consciousness, there is a particular one in the form “I am the agent,” and the principle apprehended in this particular state of consciousness with the attribute of agency pertaining to it is the thing denoted by the word ‘Vijñāna’; and ‘Vijñānamaya’ means “formed of Vijñāna.” Vijñāna, which is evolved from Sattva associated with Rajas, assumes the form of the Ego, apprehended as ‘I’ in consciousness. It is this principle of Ego that all people think of as ‘I.’ There are two sets of ideas, the idea of ‘this’ and the idea of ‘I.’ The idea of ‘this’ refers to what is known, to something distinct from the knower, to something that is outward; whereas the idea of ‘I’ refers to the inward, to the knower himself. Tljis analysis should not be objected to because of the fact that the knower (pramātṛ) and the known (prameya) are always found mixed up; for, this mixture is a fact of experience, and it cannot therefore vitiate our analysis. It is a well-recognised principle that no ascertained fact of experience should be dismissed on the ground of its inexplicability. The Ego apprehended in consciousness as ‘I,’ who is the cogniser of all knowledge through whatsoever organ obtained, is the one here spoken of as the Vijñānamaya. Having in view this principle, the Ātharvaṇikas first enumerate all instruments of knowledge and all things knowable through them, and then mention quite separately—as distinct from them all—him who experiences them:
+
+“Both sight and what must be seen, both hearing and what must be heard,...............He is the seer, toucher, hearer, smeller, taster, the mind of impulse and of reason, the agent, the knowing self, the man.”[3]
+
+And the Kauṣītakins also first declare, from both the positive and negative points of view, that all experience of objects through senses depends upon Manas, and then mention, as distinct from them all, the subject of all those experiences:
+
+“Having by prajñā (self-conscious knowledge) taken possession of speech, he obtains by speech all words......Let no man try to find out what speech is, let him know the speaker.”[4]
+
+(Objection):—The subject of all experiences is Ātman Himself, not the fourth sheath called Vijñānamaya. Hence, it is that in discussing the nature of the jīvātman, the Blessed Bādarāyaṇa has said “(Ātman) is the agent (kartṛī) because then the scriptures will have a meaning”(II. iii. 33).
+
+(Answer);—There is no room for such objection; for, the agency of the Ātman is due to an upādhi, as has been shewn in the Vedānta-sūtra II. iii. 40. This sūtra says: Just as a carpenter can build a house with external implements, such as a hatchet, and cannot at all build without them, so also, Ātman is in Himself quite unattached and becomes an agent when associated with the senses, such as the sense of speech.
+
+(Objection):—Then the Ātman becomes an agent in association with the Manomaya composed of the inner sense (antaḥ-karaṇa) and the external senses. What purposes does the Vijñānamaya serve?
+
+(Answer): —Not so; for on this principle, one might urge that even the carpenter is useless. Since the brāhmaṇas and others may build a house with hatchets and other implements, the carpenter would be quite useless. If the carpenter is necessary because of the absence,— in others such as brāhmaṇas,— of the requisite knowledge and skill concerning the structure, then, here, too, there is a necessity for the Vijñānamaya which has the power of knowing and acting in all matters of experience. And this two-fold power cannot pertain to Ātman, the real Self, except by false imputation; and we say that an attribute is falsely imputed to a thing only when that attribute really pertains to some other thing. A serpent, for instance, really exists in a hole, and it is for a serpent, actually existsing in a hole, that a rope is mistaken. Accordingly, here too, the two-fold power of knowing and acting, which really inheres in the Vijñānamaya, is falsely imputed to the pure Conscious Ātman. This is what the Vājasaneyins mean when they read:
+
+“He is within the heart, surrounded by the prāṇas (senses),—the self-luminous Spirit (Puruṣa) consisting of knowledge. Becoming equal with it, He wanders along the two worlds, as if thinking, as if moving.”[5]
+
+To explain: Puruṣa (Spirit) is in Himself the pure self-luminous Consciousness; but, when in association with the upādhi of the Vijñānamaya, He becomes coextensive with it, i. e., limited by that upādhi; and with the wandering upādhi, He Himself wanders through the two worlds. Though Puruṣa does not Himself wander at all, He appears to wander because of the upādhi wandering. Indeed when a pot is carried from one place to another, the ākāśa within the pot is carried as it were to that other place, whereas in fact the ākaśa is not carried from the one place to the other. This idea is clearly conveyed by the words “as if.” When the upādhi thinks, one imagines that the self-conscious Ātman Himself thinks. Similarly, when the upādhi moves, one imagines that the Ātman Himself moves. This wandering of Ātman in saṃsāra,—this departing (from the body), going and returning,—as caused by His connection with the upādhi, has been explained by the Blessed Bādarāyaṇa in the Vedānta. sūtra (II. iii. 29). So that we must admit that even agency (karṭṛtva) really abides in the upādhi of the Vijñanamaya and is falsely imputed to the Ātman. The Vijñānamaya endued with agency is the inner self of the Manomaya which acts only as an instrument.
+
+(Objection);—The Mīmāmsā-śāstra (the Vedānta-sūtra) treats of the Liṅga-śarīra as made up only of the eleven senses (including Manas) and of prāṇa in its five aspects: No such principle as Vijñāna has been spoken of in the work.
+
+(Answer):—Though not described in connection with the prāṇas or senses (II. iv.), still it has been discussed in the previous section (II. iii. 29, et seq.) as the principle which is the source of the imputation of the attributes of saṃsāra to the jīvātman. Moreover, it is only by admitting the principle of Buddhi or Vijñāna that the number seventeen of the Liṅgaśarīra can be made up. The number enters into the Blessed Teacher’s description of the Liṅgaśarīra: “the primary unquintupled elements of matter and their products make up the liṅga-śarīra composed of seventeen principles.” And these seventeen principles have been enumerated by Viśvarūpāchārya[6] as follows: “Five organs of perception and as many organs of action, five airs, with Buddhi and Manas, are the seventeen principles, as they say.”
+
+(Objection);—Manas, Buddhi, Ahaṃkāra, and Chitta,— these four are four different vṛttis or modifications of the one antaḥ-karaṇa or inner sense. Manas is the state of mind called doubt (saiṇśaya); Buddhi, is that known as niśchaya or determinate knowledge; Ahaīṇkāra is that known as Egoism; and Chitta is that known as imagination. These vṛttis or states of mind, as well as the objects they relate to, are enumerated by the Ātharvaṇikas in the following words:
+
+“Both impulse (Manas) and what impulse must seek, both reason (buddhi) and what one must reason, both that which makes things ‘mine’ and things that must be referable to ‘me,’ imagination (chitta) too and what must be imagined.......”[7]
+
+All these different states of mind are momentary, and arise only at different times. Indeed, everybody knows that one characteristic feature of Manas is the non-simultaneity of its cognitions. Thus, the Manomaya and the Vijñānamaya are mere vṛttis or states of mind and cannot therefore be regarded as distinct principles (tattvas) like the Annamaya and the Prāṇamaya; and since those states of mind arise at different moments, it is not right to regard the one as informing the other.
+
+(Answer): —You cannot say so; because, we hold that, as the agent (kartṛ) and the instrument (karaṇa) respectively, they are distinct principles. The four states of mind above referred to—namely, doubt, determinate knowledge, egoism, and imagination—are different functions of the instrument (karaṇa). But the agent is quite a different principle from the instrument; and it has been here and there designated as Vijñāna (intelligence), or as Buddhi (understanding), or as Ahaṃkāra (Egoism). The Kaṭhas, for instance, designate the agent as Buddhi in the following passage:
+
+“Know the Self as the lord of the chariot, the body as only the car, know also the reason (buddhi) as the driver, and the impulse (Manas) as the reins. The senses, they say, are the horses, the objects for them are the roads.”[8]
+
+To explain: The Chidātman, the Conscious Self, is the lord of the chariot. The charioteer is Buddhi, which is insentient in itself, the seat of agency, or the medium in which Consciousness (chaitanya) is reflected. Buddhi becomes sentient when impregnated with a semblance of the Chit or Consciousness; and thus becoming an agent, it is independent, and, like a charioteer, controls the senses by means of manas, as the charioteer controls horses by means of reins and thus drives the chariot of the body. Thus Buddhi and Manas are two distinct principles (tattvas). We are further given to understand that Buddhi is permanent and coeval with Manas. The word ‘vijñāna’ is also applied to the same thing in the same context:
+
+“Aye, the man who hath reason (vijñāna) for driver, holding tight unto impulse’s reins, he reacheth the end of the journey, that supreme home of Viṣṇu.”[9]
+
+In the same context, with a view to shew that Buddhi lies within Manas, it is declared that the one is superior to the other:
+
+“Beyond the senses are the rudiments; beyond the rudiments, impulsive mind (Manas); beyond this mind, the reason (Buddhi)”[10]
+
+So also, when the teaching of the Nirodha-samādhi,—the samādhi which consists in the entire suppression of Manas, as a means of intuiting the Pratyagātman, — the śruti declares that Buddhi lies inside Manas:
+
+“The wise should sink speech into mind; this he should sink in the jñānātman (reason.)”[11]
+
+That is to say, speech and other external senses should first be sunk in the internal Manas. Then Manas should be sunk in the conscious self, (jñānātman) which lies farther inward than even Manas. Here the term ‘jñānātman’ denotes the Vijñānamaya,—not the Chidātman, the Supreme Conscious Self; for the latter is in the sequel mentioned as the Śānta-Ātman, the Tranquil Self. The first upādhi in which the Supreme Brahman, the True Self (Pratyagātman), enters into saṃsāra or transmigratory existence, is Vijñāna, the next is Manas, and outside even this Manas is Prāṇa. This order has been adopted by the Vājasaneyins in their description of saṃsāra:
+
+“The self is indeed Brahman consisting of reason (vijñāna), impulsive mind (manas),life (prāṇa), etc.”[12]
+
+It is the principle designated as Vijñāna or Buddhi that, in common parlance, is spoken of as‘I.’ While explaining, in His commentary on the Vedānta-sūtras, the adhyāsa or false imputation, the Bhāṣyakāra (the Commentator, Śrī Śaṅkarāchārya) first 'illustrates the imputation in the case of son, wife, the physical body, the senses and manas; and then, as a further illustration, he refers to the imputation of the Vijñānamaya in the following words:
+
+“Thus falsely identifying Ahampratyayin— the subject that feels as ‘I’—with the Pratyagātman, the True Self, the Witness of all its conduct,” etc.
+
+And so also, when commenting on the Vedānta-sūtra I. i. 4, he says:
+
+“By the same Ahaṃkartṛ or principle of Ego, by the Ahaṃpratyayin—the subject that feels as ‘I,’—all acts are accomplished, and he alone is the enjoyer of their fruits.”
+
+It is this agent and enjoyer or experiencer (karṭri and bhoktṛ) that the jfollowers of the Nyāya school regard as the jīvātman. And the Sāṅkhyas say that the antaḥkaraṇa is threefold: Manas, the eleventh of the senses, being one, Ahaṃkāra the second, and the principle of Mahat the third. They define Ahaṃkāra as “Egoism (abhimāna).” It is the Ahaṃkāra, impregnated with a semblance of Chit or Consciousness (Chit-chhāyā), which is here spoken of as Vijñānamaya. The Manomaya is penetrated by the Vijñānamaya; and the Annamaya is penetrated by the Prāṇamaya which is itself penetrated by the Manomaya; so that there arises, throughout the Annamaya from head to foot, the notion of egoism, that “I am a man.”
+
+Contemplation of the Vijñānamaya.
+With a view to enjoin the contemplation of the Vijñānamaya as a means of confirming the notion that the Vijñānamaya is the self, the śruti proceeds to describe the form in which it should be contemplated:
+
+4, He, verily, this one, is quite of man’s shape. After his human shape, this one is of man’s shape. Of him faith surely is the head, righteousness is the right wing, truth is the left wing, Yoga is the self, and Mahaḥ is the tail, the support.
+
+He who has acquired (through Vedas) a determinate knowledge, first cherishes faith(śraddhā)as to the things he has to do. As faith is a primary element in all things to be done, it is the head as it were of the Vijñānamaya.
+
+Faith is the head because of the smṛti “Whatever is sacrificed, given, or done, and whatever austerity is practised, without faith, it is called unrighteous, O Pārtha; it is naught here or hereafter.”[13]
+
+‘Śrat’ means truth, and ‘dhā’ means to hold. Śraddhā is according to the Mahātmans, the conviction that the Pratyagātman (the Inner Self) alone is true.—(S)
+
+‘Righteousness’ and ‘truth’ have been already explained.[14] Yoga—composure, meditation—is the self, the trunk as it were. As limbs serve their purposes when resting in the trunk, so it is only when a man is self-composed by the practice of meditation that faith, etc, enable him to acquire a knowledge of the Reality. Therefore, meditation (yoga) is the self (the trunk) of the Vijñānamaya. Mahaḥ is the principle of Mahat,[15] the First-born,—“the Great Adorable One, the Firstborn”[16] as the śruti elsewhere says. As the support of the Vijñanamaya, Mahat is the tail. Certainly, the cause is the support of the effects, as the earth is the support of the trees, shrubs &c. And the principle of Mahat is the source of all knowledge possessed by Buddhi. Therefore Mahat is the support of the Vijñānamaya self.
+
+The agent who, as has been shewn above, is so universally recognised by the Śruti, by the Nyāya and other systems of philosophy, as well as by the ordinary experience of people, is the same principle that we all experience in consciousness as “I am the agent”; and that agent is here spoken of as the Vijñānamaya. After the pattern of the Manomaya—represented in contemplation with a head, wings and so on,—the Vijñānamaya is of human form, represented alike with a head, wings, etc. Though faith, etc., are only vṛttis or states of mind, and are, as such, functions of the Manomaya, still, inasmuch as the Vijñānamaya is the agent and is therefore the owner of the instrument (manas) and its functions, these states of mind may also form part of the Vijñānamaya and may be represented as the head and so on. Śraddhā is the highest faith that what is taught by the teacher and the scriptures is true and that the knowledge of the teaching and the means to that knowledge as prescribed in the śruti are fruitful. ‘Righteousness’ and ‘truth’ here stand for the agency concerned with those two states of mind. Yoga is the samādhi of both kinds, (1) the saṃprajñāta-samādhi and (2) the asaṃprajñāta-samādhi—i. e., (1) the samādhi in which there still remains a consciousness of the distinction as cogniser, the cognised and cognition, and (2) the samādhi in which there is no such consciousness, the mind being entirely en rapport with the object of meditation and putting on the form of that one object exclusively. Yoga is, indeed, defined “as the restraint of all modifications of the thinking principle.”[17] ‘Mahat’ here means the principle of Mahat, the Hiraṇyagarbha, the first thing evolved out of the Avyākṛta,—out of that Undifferentiated Roet of matte: which is described in the śruti as lying beyond the Mahat. This principle is the aggregate of all agents presenting themselves in the consciousness of individual beings as ‘I,’ and is therefore the support of the Vijñānamaya. It is this principle of Mahat that is described in the Nṛsiṃha-Uttara-Tāpanīya as “The Universal Ego, the Hiraṇyagarbha.”[18]
+
+tadapyeṣa śloko bhavati || 5 ||
+[iti caturtho'nuvākaḥ]
+
+5. On that as well there is this verse:
+
+Contemplation of Vijñāna as the Hiraṇyagarbha.
+atha pañcamo'nuvākaḥ
+
+(Anuvaka V.)
+1. Intelligence accomplishes sacrifice, and deeds as well does it accomplish. Intelligence do all Gods worship as Brahman, the Eldest. If Intelligence as Brahman one knows, if from That he swerves not, in body sins forsaking, he all desires achieves.
+
+Just as there are verses throwing light on the teachings of the Brāhmaṇa concerning the Annamaya, etc., so there is a verse concerning the Vijñānamaya. “Intelligence accomplishes sacrifice.” It is indeed a man of intelligence who in due faith performs a sacrifice. Hence the agency of Vijñāna or Intelligence. And it performs deeds[19] as well. Because all is done by intelligence (Vijñāna), therefore the Vijñānamaya self[20] is Brahman. All Gods such as Indra[21] contemplate the Intelligence-Brahman, who is the eldest because He is the First-born or because He[22] is the source of all activities. When thus contemplating, they identify themselves with the Vijñānamaya Brahman. It is in virtue of the contemplation of this Brahman,—the Mahat,—that they are endued with higher knowledge and power (jñāna and aiśvarya).[23]
+
+It is the very Supreme Brahman, wearing of His own accord the coat of Buddhi or Intelligence, that is here spoken of as the Intelligence-Brahman. Buddhi illuminates pots and other objects by putting itself en rapport 'with them. Accordingly Buddhi should place itself en rapport with Brahman, the Absolute Consciousness, so that it may illumine Brahman.—(S). By speaking of Brahman as associated with Buddhi, the śruti shews that the seeker of mokṣa may easily attain a knowledge of Brahman.—(A). Agni and other Devas always worship this Being, the Firstborn, the Intelligence-Brahman, with a view to attain Him. And the śruti says:
+
+“He behind whom the year (sa;ṇvatsara-Pra-jāpati) revolves with the days, Him the Gods worship as the Light of lights, as immortal Time.”[24]—(S).
+
+It is this Intelligence (Vijñāna), acting as the agent of all works, that performs the Jyotiṣṭoma and other sacrificial rites. What intelligence performs is falsely imputed to the witness thereof, the pure Conscious Ātman. Similarly, all worldly acts, such as those concerned with industry, trade, ect., are achieved only by Vijñāna. This intelligence in the individual, the agent in all worldly and spiritual activities, is worshipped by Indra and other Gods as one with Brahman, the First-born, the principle of Mahat designated as the Hiraṇyagarbha, whose body is the first-born and therefore the eldest.
+
+“This one, the Mahat, the First-born, the Adorable”[25]
+
+“The Hiraṇyagarbha came into existence first.”[26]
+
+“He, verily, is the first embodied one; He verily is called Puruṣa; Brahmā the first creator is He of all beings; He came first into being.”
+
+The fruits of the contemplation of the Hiraṇyagarbha.
+If a person realises this Intelligence-Brahman, and further, if after realisation he never swerves from that Brahman,-—for, it is possible that, in virtue of the external non-egos having been long regarded severally as the Self, he may fail, on occasions, to regard the Vijñānamaya Brahman as the Self,—that is to say, if he ceases to regard as Self the Annamaya and the like, and dwells constantly in the thought that the Vijñānamaya Brahman is the Self, then the following will be the result: In this body he abandons sins. Indeed, all sins arise only from self-identification with the body; and it stands to reason that their cessation should be brought about by self-identification with the Vijñānamaya Brahman, just as the shade is removed by the removal of the umbrella. Accordingly he leaves in the body itself all sins born of the body, all sins arising from self-identification with the body, and, becoming one in essence with the Vijñānamaya Brahman, he attains completely all desires, remaining all the while as the Vijñānamaya self.
+
+Since the seat of all sins is the body, which is made up of nāma, rūpa, kriyā,—names (or thoughts), forms, and deeds,—the removal of the body puts an end to all sins. Firm in the idea that “I am Intelligence and Intelligence alone,” he deposits all sins in the body itself and attains all wishes. The devotee, becomes one with the Intelligence, the Hiraṇyagarbha, endued with all the wonderful powers of Aṇimā and the like;[27] and, as such, he attains all objects of desire in the world of effects, inasmuch as the world of effects is pervaded by the Cause, the Hiraṇyagarbha, the source of all fruits of action.—(S) He who, like Indra and other Gods, is devoted to a contemplation of Brahman in the upādhi of Vijñāna, and he who, thus contemplating till death, never turns away from that Brahman, he, that is to say, who never breaks the continuity of the thought that “I am the Intelligence-Brahman” and who never feels like ordinary men that “I am a man, I am the doer and the enjoyer, I am happy, I am miserable”—he, while remaining in the body, is rid of all sins leading to the misery of future birth; and then, after enjoying in the Brahma-loka all pleasures, which he will compass by merely willing them, he will attain true knowledge and be finally released.
+
+How Brahmavidyā is acquired by persons other than the twice born.
+Though Indra and other Gods have no occasion to study the Veda, any more than women and the śūdras, still they have access to the Brahmavidyā as taught in the Veda. The śūdras and women, on the other hand, are not entitled to receive Brahmavidyā through the Vedas, though it may be taught to them through the smṛtis, purāṇas, and so on.
+
+Devas acquire Brahmavidyā through the Veda. (Vedānta-sūtras I. iii. 26 — 33)
+(Question):—“Whoever among Devas awoke, he indeed became That'; and so with Ṛṣis and men.”[28] Whoever among Devas knows Brahman, he becomes Brahman. Now the question arises, Are Devas qualified for Brahmavidyā or not?
+
+(Prima facie view):—It would seem that Devas, Īṛṣis, and the like are not qualified for Vidyā. It is said that a Vedic command is meant for him alone who seeks the fruit of the act enjoined, who is competent to observe the command, who has the requisite knowledge to do the act enjoined, and who does not belong to the class of persons specifically excluded by the scripture. These qualifications are not all found in disembodied beings such as Devas. It cannot be urged that the Vedic hymns (mantras) and explanatory passages (arthavādas) speak of Devas as embodied beings; for, these texts are intended to point to what is taught in the mqin injunction, but not to what their words literally mean.
+
+(Conclusion):—The arthavādas or explanatory passages which are subsidiary to injunctions (vidhis) are of three kinds: (1) Guṇa-vādas, figurative speech; (2) Anuvādas repetition; (3) Bhṇtārthavāda, narration of real facts or past events. To explain: The śruti says: “The sun is the sacrificial post;” “The Sacrificer is the prastara (the handful of kuśa grass).” These texts being opposed to observed facts when literally understood, they should be interpreted in a figurative sense. The sacrificial post is spoken of as the sun because of its lustre, and the sacrifi-cer is spoken of as the kuśa grass because of his important share in the achievement of a sacrifice. Such passages are Guṇa-.vādas. Again, “Fire is the antidote for frost;” “The air is the swiftest God:” such passages as these repeat merely what we have ascertained from other sources of knowledge and are therefore classed as Anuvādas. “Indra raised the vajra (thunder-bolt) against Vṛtra; ” since
+
+passages like this describe things as they are or as they happened and are unopposed to what we have learnt from other sources, there is nothing to prevent the impression that what they teach is true, so long as we admit that the Veda is an independent source of knowledge. Such passages as these, which are spoken of as bhṇtārthavādas, incidentally teach as truths the ideas which they convey when their words are construed by themselves, while their main purpose is to contribute, to the meaning of the main injunctions, that part which can be made out by construing together the whole sentences. The same principle applies to the mantras or original chants.[29] Accordingly, on the authority of the mantras (hymns) and the arthavādas (explanatory and illustrative passages), we understand that the Devas and the like are embodied beings, and that, as such, they are competent to receive instruction. We can also easily conceive how, on seeing that their own glory is perishable and that there is a still higher one beyond, the Devas may seek for Brahmavidyā. Even the requisite knowledge is within their reach; for, though they neither undergo the ceremony of upanayana nor study the Vedas, still, the Vedas present themsālves to their vision. It is not, therefore, possible to exclude Devas from Brahmavidyā. It may be granted that the Saguṇa-Brahmavidyā (contemplation of the conditioned Brahman), involving as it does the contemplation of a particular Deva—as, for instance, Āditya, the sun—is not meant for that particular Deva, because there exists no other God of the same description, and because the state of Āditya to be attained as the fruit of the contemplation has been already attained by him; but the title of the Devas to Nirguṇa-Vidyā, to the contemplation of the Unconditioned, is beyond all question. So, Devas are qualified for Brahmavidyā.
+
+Is Brahmavidyā accessible to the Śūdras?
+The title of the Śūdras (the caste of labourers) to the Brahmavidyā is discussed in the Vedānta-sūtras (I. iii. 34 - 38) as follows:
+
+(Question):—Is the śūdra entitled or not to instruction in the Vedic wisdom?
+
+(Prima facie view):—In the Saṃvargavidyā occurs a passage which reads as follows:—
+
+“Thou hast brought these, O śūdra, that by that means alone thou mayst make me speak.’[30]
+
+The meaning of the passage may be explained as follows: A certain disciple, named Jānaśruti, approached the teacher named Raikva and offered to him, as presents, one thousand cows, a daughter, a necklace of pearls, a car, and a certain number of villages. Then Raikva addressed him hus: “O Jānaśruti, O śūdra, thou hast brought these
+
+things,—one thousand cows, etc.,—thinking that, by thus presenting the daughter, etc., to me, thou wilt please my mind and make me impart instruction.” From this passage it would seem that even the śūdra who is beyond the pale of the three twice-born classes is qualified for Vedic Wisdom; for, like the Devas who are beyond the pale of the three higher castes, the śūdra also may be qualified for Brahma-Vidyā, though he is beyond the pale of the three higher castes.
+
+(Conclusion):—There is a difference between Devas and the śūdras. Though Devas do not undergo the process of upanayana and adhyayana,— of formal initiation and study,—still the Vedas present themselves immediately to their minds as a result of good acts they had done in the past. The śūdra, on the contrary, has done no such deeds in the past, and the Vedas, therefore, do not present themselves immediately to his vision. Neither has he any occasion to study the Vedas, inasmuch as he is not entitled to initiation (upanayana). In the absence of one of the qualifications for treading the path of Vedic Wisdom,— namely, the requisite knowledge,—the śūdra cannot tread the path.
+
+(Objection):—Then, how is it that Jānaśruti, who iā addressed as a śūdra, has been taught Vedic Wisdom?
+
+(Answer):-pThe word ‘śūdra’ as applied to Jānaśruti should not be understood in the sense in which it is commonly used. The word should be understood in its etymological sense. It then means he who, owing to the grief (Sk. ‘śuch’) that he was wanting in wisdom, has run (Sk. ‘dru’) to the teacher to obtain it. It should not be urged that common usage should prevail as against etymology. For, the common usage can convey here no sense at all. In the whole story there are many indications,—such as the ordering of the charioteer and other signs of wealth and power,—shewing that Jānaśruti is a Kṣatriya.
+
+(Objection):—If the śūdra be not qualified for Vedic Wisdom, then he cannot attain mokṣa despite his intense aspiration for it.
+
+(Answer):—Not so; he may acquire Brahmavidyā through the smṛtis and the purāṇas and thereby attain mokṣa. Therefore we conclude that the śūdra is not qualified for the Vedic teaching.
+
+The Upasaka liberated before death.
+That the devotee who has realised by contemplation the Saguṇa (conditioned) Brahman is rid of merit and demerit even before death, has been established in the Vedānta-sūtras (III. iii. 27 - 28):
+
+(Question):—Does the release from good and had karma take place after death or before it, in the case of one who has by contemplation realised Saguṇa Brahman?
+
+(Prima facie view):—It takes place after death on the way to Brahma-loka. The śruti teaches that it takes place after the crossing of the river that lies close to that loka: “He comes to the river Virajā and crosses it by the mind alone, and there shakes off his good and evil deed.”[31]
+
+(Conclusion):—It is useless to carry the karma till the crossing of the river, since on the way to the loka there remains no fruit to accrue from the good and bad deeds, the attainment of Brahman being the only fruit yet to be realised. Moreover, in the case of the disembodied, there could be no means whereby to shake off the good and bad deeds—which are alleged to have not been shaken off before death,—inasmuch as it is impossible for the disembodied to do an act whereby to shake them off. It cannot be urged that the assertion that they are shaken off before death is unfounded; for the Tāṇḍins declare that the soul shakes them off as “the horse shakes off the hair.” On these considerations, we should set aside the Kauṣītakin’s teaching that the good and bad karma is shaken off after the crossing of the river. Accordingly we conclude that it is before death that the upāsaka is released from his good and bad deeds.
+
+The outcome of the study of the Vijñānamaya.
+Now the śruti proceeds to shew that the realisation of the Vijñānamaya by the upāsaka leads to the conviction that the Manomaya is but a body:
+
+2. Thereof,—of the former,—this one is the self embodied.
+
+Of the former,—i.e., of the Manomaya,—this one, namely, the Vijñānamaya, is the self, having the Manomaya for his body.
+
+In ordinary experience we know that a hatchet or other instruments cannot be the self. So also, as a mere instrument, the Manomaya cannot be the self and must therefore be counted as a body.
+
+[1]:
+
+including the determinative knowledge gained in ordinary experience.—(A).
+
+[2]:
+
+This is to shew that “Vijñāna” here means knowledge of the truths taught in the Veda concerning the sacrifices to be performed.
+
+[3]:
+
+Praśna. Up. 4–8, 9.
+
+[4]:
+
+Kauṣ. Up. 3-6, 8.
+
+[5]:
+
+Bṛ. Up. 4–3–7.
+
+[6]:
+
+alias Sureśvarāchārya.
+
+[7]:
+
+Praśna. Up. 4–8.
+
+[8]:
+
+Kaṭha. Up. 1–3–3,4.
+
+[9]:
+
+Ibid. 1–3–9.
+
+[10]:
+
+Ibid. 1–3–10.
+
+[11]:
+
+Ibid. 1–3–13.
+
+[12]:
+
+Bṛ. Up. 4–4–5.
+
+[13]:
+
+Bha. Gītā XVII. 28.
+
+[14]:
+
+Vide (ante p. 26) the Commentary on ‘the right’ and ‘the true,’
+
+[15]:
+
+The Hiraṇyagarbha, the Sūtra.—(Ah
+
+[16]:
+
+Bṛ. Up. 5-4-1.
+
+[17]:
+
+Yogasūtras i, 2.
+
+[18]:
+
+Op. cit. 9
+
+[19]:
+
+i.e., worldly acts. v
+
+[20]:
+
+Vijñāna has been describe I as the agent of all acts, with a view to establish a point of similarity between the Vijñānamaya and Brahman—i.e., Sūtrātman, the Cause of the universe, —so that the former may be contemplate 1 as one with the latter,
+
+[21]:
+
+The Vanamālā, a gloss on the bhāṣya, explains this to mean that the Devas practised this contemplation in a former birth and have become Devas in virtue of the contemplation.
+
+[22]:
+
+as the sūtrātman.
+
+[23]:
+
+That is to say, this higher knowledge and power which they possess indicates that Brahman has been worshipped in th'ṛr former birth.
+
+[24]:
+
+Bṛ. Up. 4-4-16.
+
+[25]:
+
+Ibid. 5-4-1.
+
+[26]:
+
+Tait. Saṃh. 4-1-8.
+
+[27]:
+
+Vide Minor Upaniṣads Vol. II. p. 135—130.
+
+[28]:
+
+Bṛ. Up. 1-4-10.
+
+[29]:
+
+The arthavādas come under the Brāhmaṇa portion of the Veda, which is intended to explain the meaning and purpose of the mantras. Vide ante pp.291-292.
+
+[30]:
+
+Chhā, Up. 4–2–5.
+
+[31]:
+
+Kauṣī. Up. 1-4.
+
+The nature of the Ānandamaya self
+With a view to teach that even this Vijñānamayakośa is not the Self, the śruti proceeds to teach the Ānandamaya:
+
+3. Than that, verily,—than this one formed of Vijñāna,—there is another self within formed of bliss: by him this one is filled.
+
+To bring about the removal of the idea of agency from the Self, the Śruti proceeds to speak of the Ānandamaya,— the consciousness of the Pratyagātman or the True Self, conditioned by the upādhi of the antaḥ-karaṇa manifested as joy, the fruit of knowledge and action. In the last chapter the Self has been described in His aspect as the agent, under the designation of the Vijñānamaya; and now the śruti teaches of the Self in His aspect as the enjoyer, as the inner self of the Vijñānamaya. Though pure in Himself, the Self becomes the enjoyer by avidyā as He identifies Himself with the upādhi of the Buddhi (antaḥ-karaṇa), this latter taking the form of love and so on.—(S)
+
+The Ānandamaya is not Brahman.
+(Objection):—There are some soi-disant scholars,[1] who contend as follows: This one, the Ānandamaya, is the Supreme Being Himself; for (in the sequel) Bhṛgu and Varuṇa close their investigation at this stage, i. e., with the Ānandamaya. Further, the śruti often declares that Ānanda or bliss is Brahman; and hence, too, the appropriateness of the designation ‘Ānanda-vallī’ given to this portion of the Upaniṣad.—(S)
+
+(Answer):—We understand that the Ānandamaya self here treated of is one of the evolved principles,[2] as shewn by the context and by the termination “maya.” The present section has, indeed, hitherto spoken of evolved principles,—those formed of food and other material elements; and in the same series occurs this one, the Ānandamaya. And here the termination ‘maya’ is used in the sense of product (vikāra), as it undoubtedly is in[3] Annamaya,’ that which is produced out of food. We should therefore understand that the Ānandamaya is a product.
+
+If, on the contrary, we understand the termination maya’ to mean ‘abounding in,’ the termination would be understood in two different senses in the same context.—(S) And without resorting to any such deviation, it is possible to make out a consistent meaning of the passsge.—(A)
+
+And also because of (the liberated one) passing into it.—To explain: The śruti will teach (in the sequel) that he (who has realised Brahman as his own true Self) “passes into the Ānandamaya self.’Ā We see (in the section whence the passage is quoted) that it is only into things outside the Real Self,—only into the things of the evolved universe,—that he is said to pass: and he passes into the Ānandamaya self in the same way that he passes into the Annamaya. And it cannot be that he passes into the Real Self; because it would be opposed to the context.[4] And such a thing is also impossible: it is not possible for one to pass into one’s Self, simply because there is no duality in one’s own Self; and Brahman is the very Self of him that passes.
+
+The act of passing, too, spoken of in the śruti, points to the conclusion that the Ānandamaya is a product. That all products pass into or become merged in the Cause is a thing which we all can understand.—To pass into the Paramātman must be either to pass beyond Him or to attain him. None, indeed, can pass beyond Brahman, the Supreme Self, as the śruti itself has clearly taught.[5] And Brahman, the Supreme Self, is already attained, because He is the very Self: Īśvara never passes into His own Self by Himself; no athlete, however clever, can mount upon his own shoulder.—(S)
+
+And also because of the incongruity of representing the Ānandamaya[6] as possessed of a head and so on.— It is not of course proper to imagine a head and other members in the One described above,[7] who is the cause of ākāśa, etc., who does not fall under the category of products.—And the śruti expressly excludes from Him all specific attributes in such passages as the following:
+
+“Transcending sight and self, beyond defining, void of base.”[8]
+
+“Not great, not small.”[9]
+
+“Not thus, not thus”[10]
+
+Since the Supreme Reality is neither corporeal nor incorporeal, we cannot imagine Him as possessed of a head, etc. Moreover, Brahman will be described as “transcending sight and self”, which is opposed to what is said here of the Ānandamaya.—(S)
+
+And also because of the incongruity of the mantra quoted here.—Since no doubt can ever arise as to the existence of Brahman if He were identical with the Ānandamaya self that is immediately experienced as composed of love and other parts, we cannot explain why the śruti quotes the mantra “Non-being verily does one become if he doth Brahman as non-being know.”[11]
+
+Since the Ānandamaya has a definite form, there is no room for doubt as to its existence. The śruti speaks of a doubt as to the existence of Brahman, and therefore Brahman is not identical with the Ānandamaya.—(S & A).
+
+Further, it would be incongruous to speak of Brahman as the support, i. e., as something distinct (from the Ānandamaya)—in the words “Brahman is the tail, the support.”
+
+Therefore, the Ānandamaya falls under the category of products; it is not the very Supreme Self.
+
+Bhṛgu’s closing of the investigation with the Ānandamaya can be explained even on the theory that the Ānandamaya is a product.—Brahman is first described in the Ānandavallī. And then with a view to teach the means of realising Him, the śruti makes Bhṛgu ask Varuṇa “Teach, Brahman, O Lord.” Brahman, the end, having been already explained, the means of attaining the end remains to be taught. And these means are the five kośas (sheaths), because it is by an (investigation of) these kośas that one attains Brahman. By anvaya and vyatireka,—by the method of conjoint presence and absence,—applied to the five kośas, the Ātman is realised; and they are therefore regarded as the means of attaining Brahman. Thus, the Ānandavallī having explained the end,—namely, the unity of the Self and Brahman,—and the Bhṛguvallī having to concern itself only with the teaching of the means of attaining that end, it is but right that Bhṛgu should close the investigation with Ānanda, which is the last step on the path of investigation.—(S)
+
+(Objection):—The Bhṛgu-vallī does not enjoin the investigation of Brahman. On the contrary, it is concerned with the knowledge of Brahman Himself. Hence the reference at the outset (upakrama) to the knowledge, in the passage “The knower of Brahman reaches the Supreme.”—(S)
+
+(Answer):— A person can be commanded to do only that thing which altogether depends on his will. But the right knowledge of Brahman does not altogether depend on any one’s will. The connection of the Bhṛgu-vallī with the knowledge of Brahman—spoken of at the outset in the words “The knower of Brahman reaches the Supreme”— may be explained as merely pointing to the relation between knowledge and investigation as the end and the means.—(S)
+
+Accordingly Varuṇa has taught to Bhṛgu only the five kośas as the means by which to realise the nature of Brahman described in the Ānanda-vallī; and as the remainder,— namely, the real nature of Brahman to be realised—can be known from the passages where it is described, Bhṛgu stopped his investigation with Ānanda, the fifth kośa; but not because he ever meant that the Ānandamaya is Brahman.—(S)
+
+We even grant that the Ānanda, last spoken of in the Bhṛgu-vallī, is identical with the Supreme Brahman. Who has ever denied that the Bliss (Ānanda) which in its nature admits of no difference whatever is the"same as Brahman? Bliss is verily the essential nature of the Supreme Self (Paramātman). But that bliss which manifests itself as love and so on cannot be identical with the Supreme Brahman. We call that Bliss Brahman, in which such distinctions as love and so on have no place, and which is quite beyond the reach of manas. As the five kośas have been excluded from Brahman as having their origin in ajñāna, it does not stand to reason to identify the Ānandamaya-kośa with that Bliss which is beyond the reach of thought and word.—(S) Just as the other kośas, such as the Annamaya which are products evolved from Brahman, are permeated by Brahman, the Supreme Bliss, so also is the Ānandamaya permeated by the Supreme Bliss and hence spoken of as Ānandamaya evolved from Ānanda.—(S)
+
+Therefore the Ānandamaya self here spoken of is the self associated with an upādhi, with the upādhi of Buddhi manifesting itself in the form of love and so on as the result of thought and action.—(S)
+
+The bliss (Ānanda) here spoken of is the happiness which results from thought and action. Formed of this bliss-stuff is the Ānandamaya. And this lies within the Vijñānamaya, because the śruti declares that it lies within the Vijñānamaya, the source of all sacrificial rites and the like. The result of all thought and action being indeed meant for the enjoyment of the enjoyer, it must lie within the Vijñānamaya, the source of all sacrificial rites.[12] And so the Ānandamaya self must lie in the innermost recesses of the former kośas. Further, Vidyā (upāsana, contemplation) and karma are intended to secure love and other forms of bliss. It is a fact, indeed, that the object of all contemplation and action is to secure lovej and other (forms of happiness). Therefore, since love and other (forms of happiness) resulting (from thought and action) are very near to the Self, it is but proper to say that this Ānandamaya is within the Vijñānamaya. And, indeed, the Ānandamaya, made up of the vāsanās (latent impressions) of love and other forms of happiness, presents itself to consciousness in svapna (dream) in association with the Vijñānamaya.
+
+Being thus an object witnessed in svapna by the Pratyagātman, this Ānandamaya cannot be Brahman Himself—(S & A).
+
+The bliss of the Ānandamaya-kośa.
+Bliss is the essential nature of the Supreme Brahman as declared by the śruti in the words “Bliss as Brahman he knew;”[13] “Consciousness and Bliss is Brahman”[14] A form (vikāra) of this Bliss is the Ānandamaya,—the aggregate of love, joy, etc.,—to be mentioned below. It is true that the Bliss which is identical with Brahman undergoes no change; still, as ākāśa is imagined to undergo limitation through the upādhi or medium of pots, etc., so in the case of Bliss we may imagine a limitation through the sāttvic vṛttis of antaḥ-karaṇa, through the states of the mind in its parity; and in virtue of this limitation Bliss puts on the form of love, joy and so on. This Ānandamaya self is interior to, and is quite distinct from, the Vijñānamaya looked upon as the agent in all actions. By this Ānandamaya is filled the Vijñānamaya described before. Just as motion which is a function of Prāṇa is experienced throughout the body permeated by the Prāṇamaya, just as senti-ency or sensation (jñāna-śakti) which is a function of manas is experienced throughout the body which is endued with Prāṇa and permeated by. the Manomaya, and just as the consciousness of agency—“I am the doer”—is experienced throughout the body which is endued with both Prāṇa and Manas and permeated by the Vijñānamaya, so also special forms of pleasure are experienced throughout the whole body,—in the hands, feet, etc.,—which are endued with Vijñāna, Manas and Prāṇa, and permeated by the Ānandamaya. This is the idea conveyed by saying that the Vijñānamaya is permeated by the Ānandamaya.
+
+(Objection):—Like pleasure, pain also is experienced in the hands and other parts of the body.
+
+(Answer):—What if it be experienced? It is experienced by reason of the body being permeated by the Manomaya, which gives rise to the state of pain. Pain is a property of the Manomaya, and pleasure is a property of the Ānandamaya as will be clearly explained in the sequel.
+
+Bliss is a positive state.
+Now we have to discuss the question, what is Ānanda or pleasure? Is it a mere cessation of pain, or is it a positive state?
+
+(Prima facie view):—At first it may be supposed that pleasure is a mere cessation of pain, inasmuch as sensation of pleasure is felt on the cessation of the pain caused by hunger, thirst and sickness.
+
+(Objection):—Pleasure is a positive state in itself; only it is lost sight of during the existence of pain, the opposite state; so that, if pleasure should manifest itself, it is necessary that pain should cease. Thus since the manifestation of pleasure and the disappearance of pain are simultaneous, the one is mistaken for the other.
+
+(Answer):—No. On being rid of fever, we have no experience of any positive state of pleasure apart from the cessation of pain. Therefore, pleasure is nothing but the cessation of pain.
+
+(Conclusion):—As against the foregoing we hold as follows: we conclude that pleasure is a positive state because of the consciousness of pleasure, experienced on hearing all on a sudden the musical strain of a lute when there is no consciousness of pain preceding. But if pleasure were a mere negative state, it should be felt as the absence of some pain, and the consciousness should therefore include a memory of that pain, since every consciousness of a negative state,— such as the absence of a pot, the absence of a cloth,— includes the consciousness of the thing that is absent. This point has been well established by the teachers of old. Thus, because pleasure is presented to mind without any reference to pain, it is not the mere cessation of pain. That which is presented to mind without reference to pain,—as for example, a pot—cannot be the absence of pain.
+
+Or, pleasure is a positive state because, like pain, it admits of higher degrees of intensity and these higher degrees of intensity of pleasure will be enumerated later on at length when dealing with the pleasure of an emperor, etc.
+
+Theories of pleasure.
+Having thus determined that bliss is a positive state, we have now to discuss the following point: what is bliss? Is it an act? Or a quality? Or a reflection of something else? Is it a conditioned form of something? Or is it unconditioned and independent?
+
+(Prima facie view):—At first sight it may seem that it is of the nature of an act; because the word ‘ānanda’ is derived from the verb ‘nad,’ to be pleased. And when the Kauṣītakins, enumerating the organs of action, speak of the organ of generation, they include, in the scope of its activity, the act of enjoying: “Having by consciousness taken possession of the organ of generation, he obtains enjoyment, amusement and offspring.”[15] Here the word ‘enjoyment’ denotes the union of the several parts of the bodies in contact, pervaded throughout by the activity called enjoyment (ānanda-kriyā) produced by the organs of generation. ‘Amusement’ is the pastime that is the natural concomittant of the union; the offspring is the generation of children which is the result of the union. Just as speaking and other kinds of activity are generated by the sense-organ of speech and the like, so also enjoying is a kind of activity generated by the sexual organ. Accordingly the Sāṅkhyas say: “Speaking, taking, walking, excreting and enjoying are the functions of the five organs.”[16] And the Ātharvaṇikas have also declared the objects reached by these organs of action along with their activities mentioned above:
+
+“Both voice and what must be voiced, both hands and what one must handle, both organ of joy and what must be enjoyed, both organ of voiding and what must be voided, both feet and what must be footed.”[17]
+
+This act of enjoying generated by the sexual organ should properly be included in the Manomaya, and it is not therefore right to speak of the Ānandamaya as something interior to Vijñānamaya.
+
+(Conclusion):—No, because by ‘ānanda’ we mean here something different from the act of enjoying you have referred to. As to the nature of this Ānanda different views are held by different schools of philosophers.
+
+According to the Vaiśeṣikas, ānanda or pleasure is a momentary affection produced in the Ātman by contact with Manas,—the Ātman or Soul being himself the doer and the enjoyer. They hold that the nine affections—such as understanding, pleasure, pain, desire, etc.,—are characteristic attributes of the Ātman.
+
+The Sāṅkhyas hold as follows: The Ātman being free
+
+from all ties, desire and other affections are only modifications (pariṇāma) of the three Guṇas of Prakṛti. Pleasure is a modification of the Sattva-guṇa, activity is a modification of the Rajo-guṇa, and error is a modification of the Tamo-guṇa. And accordingly the Lord has said:
+
+“Sattva attaches one to pleasure, Rajas to action, O descendant of Bharata; while, veiling knowledge, Tamas attaches one to error.”[18]
+
+Some followers of the Nyāya system hold as follows: The sensual pleasure is a mere pain because of its association with pain. What with the trouble of securing the objects of pleasure, what with the different degrees there are of pleasure, and what with its liability to destruction, one can easily see that sensual pleasure is necessarily associated with pain. But in the state of liberation (mokṣa) ;he eternal bliss which is an inherent attribute of Ātman is perceived in consciousness, which is likewise an inherent attribute of Ātman. Mokṣa is therefore an object of aspiration.
+
+The Vedantin’s theory of pleasure.
+The Vaiśeṣika and other theories of pleasure which have been just described are founded on human speculation. But the śruti has declared that the sensual pleasure is but a chip of that eternal Bliss which forms the very being of the Self and which is an entity by itself. The śruti says:
+
+“This is His highest Bliss; all other creatures live on a small portion of that Bliss.”[19]
+
+While giving expression to his wisdom, a certain Yogin has stated this truth in the following words:
+
+“Abiding all the while in the midst of the milk-ocean of bliss, I have foolishly spent all this time, tasting only such drops of the ocean as come forth from the fire of the sense-objects.”
+
+This chip of Bliss may be either a reflection of the original Bliss, or a bit of it chopped off. The theory of Reflection has been stated by the teachers of old as follows:
+
+“Now we shall discuss the sensual pleasure which contains within it a portion of Brahman’s Bliss, and which forms the gateway to it. The śruti has declared that the sensual pleasure is a bit of Brahman’s Bliss;—that the Supreme Bliss, which is one indivisible homogeneous essence, is of this Self, that all other creatures enjoy but a portion of this Bliss.
+
+“Manas is subject to three kinds of states: namely, tranquil (śānta), violent (ghora), erring (mūḍha.) The tranquil states are dispassion (vairāgyā), endurance, generosity, and so on. The violent states are thirst, fondness, attachment, covetousness, and so on. The erring states are delusion, fear, etc. In all these states of mind Brahman’s Consciousness is reflected, while in the tranquil states of mind His Bliss as well is reflected. The śruti says that ‘He becomes in form like to the various forms.’[20]
+
+“The Vedānta-sūtra (III. ii. 18) compares Brahman’s manifestations in the various forms to the reflected images of the sun. ‘The Self of all creatures is one alone, and He appears in one and many ways like the moon in water.’[21] The image of the moon is imperfect when reflected in dirty water, whereas it is quite perfect when reflected in clear water. Similarly, Brahman reflected in mental states is of two sorts. Owing to the impurity of the violent and erring states of mind, Brahman’s bliss is unmanifested in them, while, owing to their partial purity, His consciousness is reflected in them. Or, to illustrate more aptly: It is only the heat, not the light, of fire that passes into water, however pure it may be; similarly, consciousness alone is manifested in the violent and erring states of mind. On the other hand, both the heat and the light of fire pass into a piece of wood; and, just so, both Consciousness and Bliss are manifested in the tranquil states of mind.”[22]
+
+Thus the theory of Reflection has been described. Now as to the theory of Separation. That bliss which constitutes the essential being of the jīvātman, and which is self-manifested in the upādhis or vehicles of Consciousness— the body, the senses, etc.;—is the bliss that has been chopped off, as it were, from Brahman. As the object of highest love, jīvātman is bliss itself. That the bliss is the essential being of the jīvātman and that he is the object of highest love is declared by the Vājasaneyins as follows:
+
+“This Self, who is nearer to us than anything, is dearer than a son, dearer than wealth, dearer than all else.”[23]
+
+This Self,—who is immediately experienced in the notion ‘here I am,” who is the witness of the body, senses, etc.,—this self is the innermost principle of our being; and surely it is dearer than wealth, sons and all else,—these being of varying degrees of nearness. These varying degrees of nearness are explained by the Vārtikakāra as follows:
+
+“Sons are dearer than wealth; dearer than sons is one’s own body; the senses are dearer than the body; and prāṇa is dearer than the senses; dearer even than prāṇa is the Self beyond.”
+
+Wealth and other things which are outside the Self are objects of love because of their being subservient to the Self. But love for the Self is the highest because it is absolute. All this has been illustrated in the Maitreyi-Brāhmaṇa by many examples such as the following:
+
+“Verily, a husband is dear to one, not because of love for the husband; but, because of the love for the Self, the husband is dear.”[24]
+
+And all the examples mentioned in this connection have been compiled by a writer as follows:
+
+“A husband, a wife, a son, wealth, cattle, Brāhmaṇas, Kṣatriyas, worlds, Devas, Vedas, creatures—all these are beloved for the sake of the Self.”
+
+As the object of genuine love, the Self is in his essential nature the true Bliss itself; and as dwelling in each body .eparately, the Bliss-Ātman becomes divided as it were. As the genuine Bliss, the Bliss-Ātman is the original, whose reflections enter into tranquil states of the mind when thinking of agreeable objects such as wealth, sons, etc. These reflections are as false as the images reflected in water or in a mirror; and though the bliss which has become separated by the upādhis is real, still, it has the fault of limitation. Consequently, neither the reflected image of Bliss nor its detached bits can constitute the genuine Bliss. On the contrary, that Bliss is real which constitutes the essential nature of Brahman, and which is not subject to any kind of limitation. Accordingly in the dialogue between Nārada and Sanatkumāra, the Chhan-dogas declare as follows:
+
+“‘......This bliss, however, we must seek to know’
+
+‘Sir, I desire to know the bliss.’
+
+‘The Infinite is bliss. There is no bliss in the finite, The Infinite alone is bliss, and the Infinite alone, verily, we must seek to know’
+
+‘Sir, I desire to know the Infinite.’
+
+‘Where one sees nothing else, hears nothing else, cognises nothing else, that isthe Infinite.
+
+‘Where one sees something else, hears something else, cognises something else, that is the finite. The Infinite is immortal, and the finite is mortal.’”[25]
+
+Nārada asked Sanat-Kumāra how he might reach the end of grief; and the latter said that, to reach the end of grief, the real nature of bliss should be investigated. Nūrada undertook to investigate it, and the master taught him that the Bhūman, the Infinite, was Bliss. “Bhūman” means infinity. It has been said above that since neither the context nor any accompanying word suggests a limitation in its literal sense, the word ‘Brahman’ denotes absolute or unlimited greatness. So here, too, the word ‘Bhūman’ means absolute infinity. We see that, people find pleasure, not in limited wealth, but only in the vastness of wealth. So, the Infinite is Bliss, and certainly the Infinite alone should be investigated. Seeing that Nūrada was prepared for the investigation, Sanat-kumūra defined the Infinite in the words “Where one sees nothing else,” etc. In our ordinary experience, one sees colour by the eye, i.e., one sees something distinct from oneself. This is one aspect of the tripuṭī or triple consciousness, made up of the seer, what is seen, and the act of seeing. There are other aspects: such as the one made up of the hearer, what is heard, and the act of hearing; the one made up of the cogniser, what is cognised, and the act of cognising; and so on. That which does not admit of triple consciousness in any one of its aspects is the Infinite. The triple consciousness in its several aspects obtains only in forms set up by Māyā; and all such forms are finite. Of the two, the Infinite is imperishable and the finite is perishable. The finite things in this universe of duality contain seeds of pain and are therefore painful in their nature; whereas the Infinite, the Non-dual, is devoid of all seeds of pain and is therefore Bliss itself. This Infinite, in Its genuine nature as Bliss, is felt in the suṣupti and samādhi states in which the triple consciousness is altogether absent. But on awaking from suṣupti and samādhi, i. e., in the jāgrat and vyutthāna states which are associated with triple consciousness, the universe of finite objects, embraced in the consciousness of the ordinary world, is experienced in its painful nature by the enlightened sage as well as by the unenlightened man of the world. Thus as they are mixed with pain, both the limited bliss, which constitutes the essential nature of the jīva, and the reflections thereof in the mental states are not genuine. The Infinite alone is the genuine Bliss.
+
+Contemplation of the Ānandamaya.
+Now the śruti proceeds to teach of the form in which the Ānandamaya,—which is a vikāra or modified form of the genuine Bliss just described, composed of love, joy and other forms of Bliss—should be contemplated, so that the conviction that the Ānandamaya is the self may be strengthened.
+
+4. He, verily, this one, is quite of man’s shape. After his human shape, this one is of man’s shape. Of him, love itself is the head, joy is the right wing, delight is the left wing, bliss is the self, Brahman is the tail, the support.
+
+Love, which springs up at the sight of a beloved son and the like, is the head, as it were, of the Ānandamaya self, because of its prominence. Joy is the exultation caused by the acquisition of a beloved object. The same exultation raised to a high pitch is called delight.
+
+The Ānandamaya, lying within the Vijñānamaya, is none other than he who feels “I am happy, I am the enjoyer.” After the pattern of the Vijñānamaya, made up of a head, &c., the Ānandamaya, too, is of human form. Love, joy and delight are reflections of Bliss manifested in the Sāttvic states of mind. Delight is caused by the benefit derived from a beloved object.
+
+Bliss is happiness in general; and it is the self,[26] as it were, of love and other forms of bliss, because it runs through them all. Bliss (Ānanda)[27] is the Supreme Brahman. And this Bliss is manifested is that state of mind (antaḥ-karaṇa) which is brought about when sons, friends, or such other objects of regard, are presented to consciousness in virtue of good karma, when the veil of Tamas (darkness) has been lifted and the mind is tranquil.
+
+Under the action of Dharma, darkness vanishes from Buddhi. The more does it vanish, the more is the Buddhi self-collected, and the greater is the happiness.—(S)
+
+This is what is known among people as the sensual pleasure (viṣaya-sukha). And this pleasure is impermanent because the karma which brings about such a state of mind is impermanent
+
+As the antaḥ-karaṇa is more purified by austerity (tapas) which is calculated to dispel darkness, by contemplation (vidyā), by chastity and pious devotion (brahma-charya), and by reverential faith (śraddhā), it becomes more and more free (from Tamas) and becomes more and more tranquil; and then the Bliss manifests itself in a higher and higher degree and expands more and more. The śruti says in the sequel:
+
+“Nectar, indeed, is he. Nectar, indeed, possessing, he becomes a thing of Bliss.’[28]
+
+“He, verily, it is who bestows bliss.”[29]
+
+“All other creatures live on a small portion of that bliss.”[30]
+
+Thus bliss is of different degrees of intensity, owing to the variety of karma producing it.—(S)
+
+The bliss here referred to is that which is reflected in ajñāna, the upādāna or material cause of the vṛttis or vehicles of consciousness described above. Or, it maybe that the limited bliss, forming the essential nature of the jīvātman, the original counterpart, is reflected in the vehicles described above, (namely, love, joy, delight, etc.).
+
+Accordingly the śruti will describe in the sequel different degrees of bliss, rising in scale a hundredfold higher and higher as the subjugation of desire (kāma) is more and more complete. Of the Ānandamaya self, thus admitting of different degrees of intensity, the Supreme Brahman Himself—the object of the śruti being to give us to understand what Brahman, the Supreme Reality, is[31]—is the tail, the support.
+
+That one perfect Brahman wherein this increasing bliss attains its highest degree, is the tail, because it is the basis of all.—(S).
+
+It is the Supreme Brahman, forming the main subject of discourse, that has been described as “Real, Consciousness, Infinite;” and it is to impart a knowledge of the Supreme Brahman that the five kośas, beginning with the Annamaya, have been described. The Supreme Brahman, the Innermost One lying within them alibis also the Self of them all. It is this non-dual Brahman that constitutes the support, i.e, the ultimate basic reality underlying all duality which avidyā has set up. Since the Ānandamaya leads ultimately to unity, there does exist the One, the non-dual Brahman, who is the ultimate basis of duality imagined by avidyā, who is the tail, the support, of the Ānandamaya.
+
+The infinite and genuine Bliss is Brahman, and is the basis of all the rest; thence come the finite bliss of jīvātman and the reflections thereof. Love, joy and delight are no doubt states of the mind which is an instrument, and are therefore external to the Vijñānamaya who is the agent. Still, inasmuch as they contain the reflections of the inner finite bliss of jīva or of the inner infinite bliss of Brahman, the Ānandamaya Self is regarded as interior to the Vijñānamaya.
+
+Concentration in Brahman attained.
+On realising intuitively by contemplation the Ānandamaya Self, the mind attains concentration in Brahman Himself who has been figuratively spoken of as the tail of the Ānandamaya; and then, as conveying no reflection of any kind, the mind surely realises the true nature of Brahman, as the śruti says, “With sharp and subtle mind is He beheld.”[32] It is like one who mistakes the radiant rays of a gem for the gem itself, and who, on approaching, finds out what the real gem is. This circumstantial realisation of the true nature of Brahman is the fruit of the contemplation (of the Ānandamaya), and therefore, without mentioning any other fruit, the śruti concludes by merely teaching the true nature ot Brahman,—who is the basis of the whole universe,—in the words “Brahman is the tail, the support.” Accordingly, the śruti proceeds to cite a verse which describes Brahman, the chief element in the Ānandamaya-kośa:
+
+5. On that, too, there is this verse:
+
+As bearing on this teaching, too, the following verse may be cited:
+
+The śruti cites the following verse, in order that, through that verse, the student may understand what has been already taught.—(S)
+
+Brahman, the one Being.
+(Anuvaka VI.)
+1. Non-being, verilv, does one become if he ns non-being knows līrahman. It one knows thnt Brahman is, then they regard him as being. Thus (reads the verse).
+
+He who knows Brahman to be non-being becomes equal to a non-being himself. That is to say, he attains no human aspirations, any more than one who is non-existent.
+
+If a person knows that Brahman is non-being, though He exists in the form of the Self, he, as identifying himself with the kośas, surely becomes non-existent. The Self does not indeed exist as a kośa without existing as Brahman. How can the (illusory) serpent have a being except as the rope which alone is real?—(S).
+
+If, on the contrary, a man knows that there exists Brahman, who is the basis of all differentiation, who is the seed of alPevolution, and who in Himself is characterised by no distinguishing features (we know of,...—
+
+Now, it may be asked, whence at all arises the supposition that Brahman does not exist? We replv: it arises from the fact that Brahman is beyond sensuous experience. The mind (buddhi), trained as it has indeed been to regard that as existing which falls within the range of sensuous experience and which is but a creature of speech, has also come to believe that what is contrary thereto, i.e., what is beyond sensuous experience, is non-existent. People, for instance, understand that a pot exists, when it is brought within the range of experience, and that it does not exist, when it does not come within the range of experience. Similarly, here too, one may suppose that Brahman does not exist. Hence the supposition “if one knows that Brahman is.”
+
+What of him who knows that Brahman exists? The śruti says: Because of his knowledge that Brahman exists, those who know Brahman regard him as being; they regard that, being one with Brahman, he is the Supreme Being and Reality. That is to say, others regard that he is Brahman Himself.
+
+Suppose a person knows Brahman, the One, the Existent, as distinguished from the kośas which are non-existent; then, the Self (the witness) being none other than Brahman, the Brāhmaṇas (i. e., devotees of Brahman) regard him as Being. Such being the case, one should abandon all thought of the kośas which have been created by ajñāna, and should resort solely to the Paramātman, the Supreme Self, who is free from all change, who has neither a beginning nor an end. Being Paramātman, the Self can never be a non-being, because there is no non-being except as kośas; hence the śruti “Death, verily, is the non-being;”[33] “‘He exists’; thus alone should one regard;”[34] “Existent, verily, this at first was.”[35] Nothing can really have a being anywhere except in Brahman, the Self.—(S)
+
+So far as sensuous experience goes, all living beings think that a pot exists, only with reference to that pot which can be used for bringing water, which can be seen by the eye, and so on. If the contrary were the case, they think that no pot exists. So, with this kind of experience firmly ingrained in his nature, man thinks that Brahman, who is beyond sensuous experience, does not exist. As opposed to him, he who has the power of discrimination thinks that all matter and all material things which fall within the range of sensuous experience are non-existent, because of his conviction of their illusory nature, founded on the śruti, reason and experience. He believes in the existence of Brahman beyond sensuous experience, as proved by the śruti and other authorities. The man who regards Brahman as non-being will be himself non-existent; for, it has been shewn that the Annamaya and other kośas are non-self, and he does not admit the existence of Brahman beyond the kośas. Suppose a man knows Brahman who is beyond the five kośas; then, that very Brahman is his essential being, and therefore, in virtue of his knowledge of the existence of Brahman, those who have exhaustively studied the scriptures say that he, this discriminating man, has a being, has a Self.
+
+Or, (to interpret the verse in a better way): He who understands that Brahman does not exist has no faith in the righteous path of any kind based upon distinctions of caste and religious order (varṇa and āśrama), and he therefore comes to believe that there is no such path,—the path being in fact intended solely for the realisation of Brahman. So that, being an unbeliever (nāstika), he is regarded by people as unrighteous. As opposed to him, he who understands that Brahman exists believes in the righteous path based upon the distinction of caste and religious order, and therefore resorts to it in accordance with the ordinance; and consequently the wise call him a righteous man, a follower of the right path. This is, in effect, to say that we should know that Brahman exists.
+
+He who believes that Brahman is non-existent is certainly unrighteous. Since the whole path of righteousness— based upon distinctions of caste, religious order, and the like—is intended to lead to a knowledge of Brahman, he who condemns the whole path of righteousness by way of denying the existence of Brahman is a thorough unbeliever. On the contrary, him who believes in the existence of Brahman, they regard as righteous, as the pillar of the righteous path. This is the idea which the Kaṭhas express in the words; “‘He exists’: thus should one regard,”
+
+Brahman, the Innermost Self.
+Now the śruti proceeds to direct the upāsaka to firmly dwell in the idea that the Ānandamaya is his Self, while teaching the aspirant of right knowledge that the Self is identical with the Real Brahman:
+
+2. Thereof,—of the former,—this one, verily, is the Self embodied.
+
+Thereof,—of the former,— i.e., of the Vijñānamaya, this one, surely,—namely, the Ānandamaya,—is the embodied Self, i.e., the Self dwelling in the Vijñānamaya body.
+
+That one who has no body, who is the one Existence, the Non-dual, the Partless, is the Self of all other selves mentioned above,—ending with the Ānandamaya. There is no other Self beyond— (S).
+
+There can never arise a doubt that this one (the Ānandamaya) does not exist. But, as to Brahman, there is room for the doubt that He does not exist, since He is devoid of special conditions of existence and is common to all alike.[36]
+
+This very Ānandamaya is the master of the Vijñānamaya,—the latter being the body of the former. So far as the upāsaka is concerned, the passage should be construed to mean that the Ānandamaya is the Self. As to the aspirant after true knowledge it should be construed as follows: The Brahman just spoken of as the tail is the Self of the former, i. e., of the quaternary made up of love, joy, delight and bliss; the quaternary constituting the body, and Brahman who has the quaternary for His body being the Self. The self-same idéa has been expressed by the Vārtikakāra. Vide ante p. 425 11. 4 - 10.
+
+The Ānandamaya construed as the Paramātman.
+The meaning of this section has been discussed in the Brahmasūtras (I. i. 12 — 19). One school of commentators has interpreted the sūtras as follows:
+
+(Question):—In the Taittirīya-Upaniṣad, five principles—-the physical body, Prāṇa, Manas, Buddhi, and Ānanda,—have been mentioned under the designations of Annamaya, Prāṇamaya, Manomaya, Vijñānamaya and Ānandamaya,— every succeeding one being interior to the one preceding it. Now a doubt arises as to whether the Ānandamaya, the innermost of them all, is ah entity of tbe world (saṃsārin) or the Supreme Self (Paramātman).
+
+(Prima facie view):—It would seem that the Ānandamaya is an entity of the world; for, the word “ānandamaya” means a modified form (vikāra) of Ānanda and is therefore applicable only to an entity of the world. This word cannot be applied to the Supreme Self, the Immutable one. Moreover, the Ānandamaya has been spoken of as made up of five members: “Love is the head, joy is the right wing, delight is the left wing, Bliss is the self, Brahman is the tail, the support.” Love is the pleasure which arises at the sight of an object of desire. The pleasure caused by the acquisition of that object is joy, and that which arises from its enjoyment is delight. Bliss is pleasure in the abstract, which manifests itself in the upādhi of ajñāna during suṣupti and the like. That bliss which is unconnected with any upādhi or condition whatsoever is Brahman. The five members of the Ānandamaya, spoken of as love and so on, are represented in imagination as the head, etc., only to facilitate our contemplation and comprehension. Of the Ānandamaya thus represented in imagination, the head and the two wings form three members; the central portion is spoken of as the self and constitutes the fourth member; while the tail, the lower part, the support, the basis, constitutes the fifth member. Certainly the partless Paramātman can have no parts. Therefore, the Ānandamaya is surely a samsārin, an entity of the world.
+
+(Conclusion):—As against the foregoing, it is argued as follows; The Ānandamaya is the Paramātman, because of the repetition. Again and again the Ānandamaya is referred to in this section of the Upaniṣad, in the passages like the following.;
+
+“This is the enquiry concerning bliss.”[37]
+
+“Into this self formed of bliss he passes on.”[38]
+
+Frequent reference is a mark of the main subject of discourse; and we have shewn that the one main theme of all Upaniṣads (Vedanta) is Brahman, and Brahman alone. Moreover, the section opens with Brahman in the words “Real, Consciousness, Infinite is Brahman,”[39] and again He is spoken of as the creator of the universe in the words “He created all this;”[40] and therefore the Ānandamaya is Brahman. It should not be urged that the word ending in the termination “maya,” and meaning “formed of bliss” cannot be applied to Brahman; for, the word may also mean “abounding in bliss.” And as to love, etc. being spoken of as members of the Ānandamaya, it is due to the upādhis, such as perception of the sense-objects. Wherefore the Ānandamaya is Brahman.
+
+Such is the construction put upon the Vedānta-sūtras (I. i. 12 — 19) by one school of the Vedāntins.
+
+The Ānandamaya construed as the jīva.
+Now the same sūtras will be interpreted according to the orthodox (Śaṅkarāchārya’s) school of the Vedānta:
+
+(Question):—It has been said that “Brahman is the tail, the support.” Here, a doubt arises as to whether the śruti means that Brahman is a member of the Ānandamaya, or that Brahman is to be know n as an independent entity in Himself.
+
+(Prima facie view):—It would appear that Brahman should be comprehended as a member of the Ānandamaya, inasmuch as in common parlance the term ‘tail’ is a ppli-cable only to a member of the body.
+
+(Conclusion):—The word ‘tail’ does not mean a member of the body. It is that long appendage which is attached to the bodies of some animals. And the Ānandamaya cannot be said to be possessed of a tail, which is only a part of the Annamaya or physical body of animals such as the cow. Since the word ‘tail’ does not thus admit of a literal interpretation here, we should understand it in a figurative sense as meaning ‘basis’. Brahman is the basic reality underlying the Ānandamaya or jīva, since Brahman is mistaken for jīva. And the Ānandamaya cannot be the Supreme Self (Paramātman); for, even if we understand the word “ānandamaya” as signifying “abounding in bliss” it would imply some admixture of pain. Wherefore, as the basic reality underlying jīva, Brahman is presented here as the main thing to be comprehended. Hence the frequent reference to Brahman in such passages as “Non-being verily does one become if he as non-being knows Brahman;” as also the opening words of the section, “the knower of Brahman reaches the Supreme.” So that, on the principle of interpretation discussed in the case of the Puruṣa spoken of in the Kaṭha-Upaniṣad, it is Brahman alone that is here presented for comprehension, but not the evolution of ākāśa, etc., nor the Annamaya and other kośas.
+
+Brahman, the sole theme of the Upaniṣads.
+The principle of interpretation above referred to is dis cussed as follows in the Vedānta-sūtras (III. iii. 14—15).
+
+(Question):—In the Kaṭha-Upaniṣad, occurs the following passage:
+
+“Beyond the senses, verily, are objects; and beyond objects is Manas; even beyond Manas is Buddhi; beyond Buddhi is Ātman, the Mahat; beyond the Mahat is Avyakta; beyond Avyakta is Puruṣa; beyond Puruṣa there is nothing whatsoever; That is the farthest, That the Supreme Goal.”[41]
+
+The meaning of the passage may be explained as follows: A person first craves in manas for sense-objects and then reaches them through the senses. Now, the senses being internal with reference to external objects, everybody can understand that the former transcend the latter. But as objects of desire, these sense-objects are internal, or subjective, in relation to the senses. And beyond these objects of desire is the desire itself, a state of mind, which is quite internal or subjective. Buddhi, the subject experiencing these changes of manas, transcends the changes of manas, and beyond even Buddhi is the Self, the Hiraṇyagarbha, designated as Mahat, the upādā-na or material cause of Buddhi. Transcending even Mahat is the material cause thereof, called Avyakta, the Ajñāna lying at the root of all; and even beyond Avyakta is Puruṣa, the Supreme principle of Consciousness, the basic Reality underlying Avyakta. And there exists naught beyond Puruṣa. Puruṣa is the last rung in the ladder of ascending transcendentality and is the Supreme Goal to be reached by all aspirants of the Highest Good.
+
+Now a doubt arises as to whether the whole series of things enumerated here, or Puruṣa alone, is presented by the śruti for comprehension.
+
+(Prima facie view):—The whole series of things beginning with the senses is presented by the śruti for comprehension, equally with Puruṣa, the main subject of discourse. Otherwise, the exposition of the series would be in vain. It may perhaps be urged that to hold that the section expounds so many things would tantamount to the admission that it treats of different propositions. We answer that the section certainly treats of different propositions, it being impossible to make out that only one single proposition is here treated of.
+
+(Conclusion):—Since knowledge of Puruṣa brings about the cessation of ajñāna which is the source of all saṃsāra, it is Puruṣa alone that forms the subject of discourse. Accordingly, as a means of attaining this knowledge of Puruṣa alone, Yoga has been specially taught in the sequel in the following words:
+
+“This one, the Self, hid in all beings, shines not; but He is seen with sharp subtle buddhi by them that see the subtle.”[42]
+
+This passage may be explained as follows: As the innermost being in all, the Self lies hidden and does not manifest Himself to him whose mind is turned outward. On the contrary He manifests Himself to Him whose mind is turned inward. For him whose mind is thus turned inward and who always seeks to see the subtle Reality, it is possible to see the Self by means of Buddhi which by practice of Yoga has attained to one-pointedness and is able to grasp the subtle. It cannot be objected that, if Puruṣa alone be the subject of exposition, the description of the whole series of things would be useless; for, this series is the means whereby the mind which is turned outward is enabled gradually to approach Puruṣa. Therefore, Puruṣa alone is the thing to be known.
+
+Conclusion.
+In accordance with this principle of interpretation, we understand that the evolution of ākāśa, etc., has been expounded with a view to shew that Brahman is the Infinite, and that the five kośas—the Annamaya, etc.,— have been described with a view to shew that Brahman lies in the cave. It is Brahman, and Brahman alone, that is presented everywhere for comprehension. We therefore conclude that Brahman is Real, Consciousness, and Infinite, and that, as lying in the cave, He is also the innermost Self of all.
+
+[1]:
+
+The Vṛttikāra.—(A)
+
+[2]:
+
+not the Supreme Brahman—(S).
+
+[3]:
+
+Tait. Up. 2-8.
+
+[4]:
+
+In that section, the other things that the knower of Brahman is said to pass into are all outside the Real Self.
+
+[5]:
+
+Kaṭha. Up. 4–9.
+
+[6]:
+
+alleged to be identical with Brahman.
+
+[7]:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3774,6 +7555,265 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+sider him as existing by virtue of that (knowledge).
+
+Saḥ, he; bhavati, becomes; asan eva, non-existing indeed--like something non-existent; just as a non-entity has no relation with any human objective, similarly, he remains dissociated from any human objective (viz liberation). Who is that? He who, cet, perchance; veda, knows; brahma, Brahman; asat iti, as non-existing. As opposed to that, cet veda, should he know, that thing; brahma iti, as Brahman; which is asti, does exist--as the basis of all diversification, the seed of all activity, though in Itself It is devoid of all distinctions, (then the knowers of Brahman consider him as existing). Why, again, should there be any apprehension of Its non-existence? We say that (this is so, because) Brahman is beyond all empirical relationships. The intellect that is prone to think of existence with regard to everything, possessed of human value and having speech alone as its substance, may assume non-existence with regard to anything that is opposed to this and is transcendental. For instance, it is well known that a pot, comprehended as a thing that man can deal with, is true, while anything of an opposite nature is false. Thus, by a parity of reasoning, there may arise here an apprehension of the non-existence of Brahman. Therefore it is said, "if anyone knows that Brahman does exist". What again, will happen to one who knows Brahman as existing? That is being answered: Tataḥ, because of that realisation of of existence; the knowers of Brahman viduḥ, know; enam, this one—who has this realisation; as santam, existing—as identified with the Self that is absolutely real, for he has become one with the Brahman that exists. The idea is that he becomes worthy to be known by others, just as Brahman is. Or (the alternative meaning is) if a man thinks, "Brahman is non-existence", then that man, by his want of faith, apprehends the entire righteous path, consisting of the scheme of castes, stages of life, etc., as false (non-existing), inasmuch as that path is not calculated to lead him to Brahman. Hence this atheist is called asat, unrighteous—in this world. As opposed to such a man, if anyone knows that "Brahman does exist", then, he, because of his faith, accepts truly the righteous path, comprising the scheme of castes, stages of life, etc., and leading to the realisation of Brahman. Since this is so, tataḥ, therefore; the good people know this one as santam, treading the righteous path. The purport of the sentence is this: Because of this fact, Brahman is to be accepted as existing.
+
+Tasya pūrvasya, of the preceding one of the cognitive one; eṣaḥ eva, this one, indeed is; śārīraḥ ātmā, the self existing in the body. Which is that? Yaḥ eṣaḥ, that which is this one the self made of bliss. As to this self there is no apprehension of non-existence. But Brahman’s non-existence may be suspected, since It is devoid of all distinctions, and since It is common to all.footnote{Since Brahman pervades everything, Its utility should be perceptible at every turn. But actually this is not so. Hence Its existence can be questioned. But ānandamaya’s (blissful self’s) existence is not doubted in this sense. Hence ānandamaya is not the subject-matter of the verse quoted above.} Since this is so, ataḥ, therefore; atha, afterwards; there are these anupraśnāḥ: praśnāḥ means questions, by the disciple who is the hearer, and anu, means after; the questions after what the teacher has spoken are the anupraśnāḥ. Brahman, being the cause of space etc., is equally common to the man of knowledge and the ignorant man. Therefore, it may be suspected that the ignorant man, too, reaches Brahman. Uta has the meaning of api, used in introducing a question. Cana is used in the sense of api (implying even). Pretya, departing, from here; does kaḥ cana avidvān, even one who is ignorant? gacchati, reach; amum lokam, that world—the Self? The question, “Or does he not go?” is implied because of the use of the plural number in anupraśnāḥ, questions put after the teacher’s instruction. The remaining two questions are with regard to the enlightened man. If the ignorant man fails to reach Brahman, though It is the common source of all, then the attainment of Brahman by an enlightened man may as well be doubted. Hence with regard to him is the question: Āho vidvān etc. Does kaḥ cit, someone; who is a vidvān, enlightened man knower of Brahman; pretya, departing, from here; amum lokam samaśnute, reach the other world? In the expression samaśnute u, the e (in te) is replaced by ay, of which the y having been dropped out, the a becomes lengthened, and the expression becomes samaśnutā u. And the letter u, occurring later, should be transferred from the bottom and the letter ta should be detached from uta, occurring earlier, (to form a new word uta). Placing this (new) uta before the word āho, the question is being put: Uta āho vidvān etc., or does the enlightened man attain the other world? The other question is: "Or does the enlightened man not attain it, just as the ignorant man does not?" Alternatively, there are only two questions relating to the enlightened and unenlightened men. The plural occurs with reference to other questions that may crop up by implication. From hearing, "If one knows Brahman, as non-existing", and "if one knows that Brahman does exist", the doubt arises as to whether It exists or does not exist. From that, by implication, crops up this first question after the teacher's instruction: "Does Brahman exist or does It not?" The second one is: "Since Brahman is impartial, does the unenlightened man reach It or does he not?" Even if Brahman is equal to all, Its non-attainment, in the case of the enlightened man, can be suspected as much as in the case of the unenlightened one; and hence the third question following on the teacher's instruction, is, "Does the man of knowledge attain or does he not?" The succeeding text is introduced for answering these questions.
+
+Apropos of this, existence is being first spoken of. It remains to be explained as to what kind of truth is meant in the assertion that was made thus: "Brahman is truth, knowledge, infinite". Hence it is being said: Brahman's truth is affirmed by speaking of Its existence; for it is asserted that the existing is the true (an echo of Ch. VI. ii. 1). Therefore, the very affirmation of existence amounts to an avowal of reality. How is it known that this text bears such an import? From the trend of the words of this text. For the succeeding sentences, such as "They call that Brahman truth" (Tai. II. vi. 1), "(Who, indeed, will inhale and who exhale) if this Bliss (Brahman) be not there in the supreme space (within the heart)?"
+
+Objection: While on this topic, the suspicion arises that Brahman is non-existent. Why? Because whatever exists is perceived as possessed of distinctive attributes, as for instance a pot etc. Whatever is non-existent is not perceived, as for instance the horn of a hare etc. Brahman is not perceived in that way. So Brahman does not exist, since It is not perceived as possessed of distinguishing attributes.
+
+Answer: This is not tenable, since Brahman is the cause of space etc. It is not a fact that Brahman does not exist. Why? Since all the products of Brahman, such as space etc., are perceived. It is a matter of common experience in this world that any thing from which something is produced does exist, as for instance, earth, seed, etc., which are the causes of a pot, a sprout, etc. So Brahman does exist, since It is the cause of space etc. Nor is any effect perceived in this world as having been produced from nonentity. If such effects as name and form had originated from nonentity, they should not have been perceived since they have no reality. But, as a matter of fact, they are perceived. Hence Brahman exists. Should any effect originate from nonentity, it should remain soaked in unreality even while being perceived. But facts point otherwise. Therefore Brahman exists. Pertaining to this another Vedic text—“How can a thing, that exists, come out of a thing that does not ?” (Ch. VI.ii.2) —points out the logical impossibility of the creation of something out of nothing. Therefore, it stands to reason that Brahman is a reality.
+
+Objection: As to that, should Brahman be the cause like earth, seed, etc., It will be insentient.
+
+Answer: No, since It is capable of desiring. It is not certainly a matter of experience that one who can desire can be insentient. And we have said that Brahman is, indeed omniscient; and so it is but reasonable that It should be capable of desiring.
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+As the Real, Consciousness, the Infinite, i. e,, as having no specific attributes and therefore not forming an object of contemplation.
+
+[8]:
+
+Tai. Up. 2-7.
+
+[9]:
+
+Bṛ. Up. 3-8-8.
+
+[10]:
+
+Bṛ. Up. 2-3-6.
+
+[11]:
+
+Tai. Up. 2-6.
+
+[12]:
+
+That is to say, the enjoyer comes(?) after the agent,—(A)
+
+[13]:
+
+Tait, Up. 3-6.
+
+[14]:
+
+Bṛ. Up. 3-9-28.
+
+[15]:
+
+Kauṣ. Up, 3–6.
+
+[16]:
+
+Sāṅkhya-Kārikās, 28,
+
+[17]:
+
+Praśna. Up. 4–8.
+
+[18]:
+
+Bhag. Gītā. XIV. 9.
+
+[19]:
+
+Bṛ. Up. 4–3–32.
+
+[20]:
+
+Kaṭha. Up. 5–9.
+
+[21]:
+
+Brahmabindu. Up.
+
+[22]:
+
+Vedānta-Panchadaśī, XV. 1–11.
+
+[23]:
+
+Bṛ. Up. 1–1–8.
+
+[24]:
+
+Bṛ. Up. 2–4–5.
+
+[25]:
+
+Chhā. Up. 7–23–1.
+
+[26]:
+
+i.e., the centre.
+
+[27]:
+
+which is devoid of all duality.—(S)
+
+[28]:
+
+Tait, Up. 2–6.
+
+[29]:
+
+Ibid.
+
+[30]:
+
+Bṛ. Up. 4–3–32.
+
+[31]:
+
+That is to say, the śruti teaches thereby that Brahman is the Innermost one in all.
+
+[32]:
+
+Kaṭha. Up. 3-12.
+
+[33]:
+
+Bṛ. Up. 1–3–28.
+
+[34]:
+
+Kaṭha. Up. 6–13.
+
+[35]:
+
+Chhā. Up. 6-2-1.
+
+[36]:
+
+Here the commentator tries once more to impress the notion that the mantra quoted above refers to Brahman, but not to the Ānandamaya as the Vṛttikāra contends.
+
+[37]:
+
+Tait. Up. 2-8.
+
+[38]:
+
+Ibid.
+
+[39]:
+
+Ibid.
+
+[40]:
+
+Ibid.
+
+[41]:
+
+Op. cit. 3-10, 11.
+
+[42]:
+
+Ibid. 3-12.
+
+The purpose of the sequel.
+It has been said that “the knower of Brahman reaches the Supreme,” not the ignorant man who holds to the unreal (asat). With a view to demonstrate this truth, the śruti proceeds with the sequel.—(S).
+
+Now the following question arises: If Brahman is common to—is the essential being of—both the enlightened and the unenlightened alike, the attainment or non-attainment of Brahman may apply to both alike, there being apparently no ground whatever for a distinction between the two. Now, the purpose of the sequel is to shew wherein the distinction between the two lies.—(S & A).
+
+Or, since the mind (antaḥ-karaṇa) of the one in the darkness (of ignorance) is wedded to mere forms of Evolution (kāryamātra), i. e., since the unenlightened man identifies himself with the sheaths (kośas), he cannot recognise the existence of the Supreme Self, though He is a self-evident Being. So the sequel is intended to prove the existence of the Self who is beyond all creation, as also to answer the two questions that follow here.—(S & A).
+
+Śrāvana and Manana.
+Having finished the exposition of Brahman, i. e., the section of śrāvana (hearing), the śruti next proceeds with the section of manana (reflection) dealing with the rationale of the Brahma-vidyā, for the benefit of those who are engrossed in outward forms. Now, at the beginning of the section, the śruti formulates the questions that arise in the mind of the disciple.
+
+Owing to perversity of the disciple’s intellect (buddhi), many doubts arise in his mind with reference to the teachings of the master; and the śruti therefore raises here such questions as are naturally suggested by what has been taught already. That the process of manana (reflection) follows that of sravaua (hearing master’s exposition), as suggested here by the word ‘then,’ is quite clearly expressed elsewhere by the śruti:
+
+“The Self, verily, my dear, should be heard, reflected and meditated upon.”[1]
+
+These two processes are further explained by the smṛti in the following words:
+
+“(The Self) should be heard (studied) through the words of the śruti, and reflected upon in reason.”
+
+Their purposes are distinguished by the śruti in the following words:
+
+“The heart’s knot is dissolved, all doubts are cut apart.”[2]
+
+When the true nature of Brahman has been learnt from instructions (upadeśa), the heart’s knot, i. e. the illusion of oneness of the Inner Self with the antaḥ-karaṇa, is dissolved. Doubts are cut asunder by reflection (manana), in the process of finding the rationale of what has been taught in the instruction. Therefore questions are raised here embodying the doubts to be cut asunder.
+
+The Questions of the Disciple.
+3. Hence, then, the questions that follow: whether does any one who knows not, departing, goes to that region? Or, does any one who knows, departing, attain that region?
+
+Because such is the case[3], these then are the disciple’s questions following upon the teacher’s exposition.[4]
+
+Because Brahman is the Self of both the enlightened and the unenlightened and is unknowable, the disciple addressed the following questions to the teacher after hearing his exposition.— (S).
+
+Brahman, indeed, is the same in the enlightened and the unenlightened, as He is the cause of ākāśa,[5] etc. Therefore, it may be supposed that the attainment of Brahman is possible even in the case of the unenlightened.—Hence the question: Does even he who knows not,hence departing[6], attain that region, the Supreme Self (Paramātman)? Or does he not attain?—This second question should be here understood, because of the (Sanskrit) plural[7] “questions”; two other questions referring to “him who knows.”
+
+If, though Brahman is the cause of both alike (of him who knows and of him who knows not), he who knows not does not attain Brahman, one may suppose that even he who knows does not attain Brahman. Hence arise two questions:—Does he who knows Brahman, hence departing, attain that region? Or does he, like him who knows not, not attain?—This latter question is the second one (concerning him who knows).
+
+......Brahman who is the cause of the whole.universe and who, as jīva, has entered all bodies, is present in the unenlightened as well as in the enlightened. If, therefore, the latter attains Brahman, the former too may attain Him. If the unenlightened cannot attain Brahman, even the enlightened may not attain Him.
+
+Or,[8] only two questions are here meant, concerning (respectively) him who knows not and him who knows. The plural, however, holds good, as embracing a third question suggested by implication.—To explain: The words “if he as non-beiūg knows Brahman,” and “if one knows that Brahman is,” (vide ante p. 491), give rise to the doubt whether Brahman exists or not. Hence the first question which naturally arises close upon the master’s instruction is: Does Brahman exist or not? Brahman being the same in all, a second question arises, Does he who knows not attain Brahman or not? If he who knows not does not attain Brahman who is the same everywhere, then, even he who knows, it may be supposed, does not attain Brahman. Hence the third of the questions which follows: Does he who knows attain Brahman or not?
+
+That is to say, if the unenlightened does not attain Brahman, what evidence is there to shew that the enlightened attains Brahman?—(S).
+
+[1]:
+
+Bṛ. Up. 2-4-5.
+
+[2]:
+
+Muṇḍ.-Up. 2-2-8.
+
+[3]:
+
+i. e., because Brahman is the same in all.
+
+[4]:
+
+From the foregoing exposition, the disciple has come to understand that the knower of Brahman reaches the Supreme and that He who is thus attainable through knowledge is the source of all being, is the essence of all, is the all.
+
+[5]:
+
+i. e., as He is the source of all jīvas associated with matter (bhūtas)—(A).
+
+[6]:
+
+i.e. after death.
+
+[7]:
+
+shewing that three or more questions are meant here.
+
+[8]:
+
+The answer begins with the words “He desired,” which cannot be construed as an answer to any of the four questions. Hence the alternative interpretation.
+
+The purpose of the sequel.
+In the sequel, the Upaniṣad proceeds to answer the foregoing questions.
+
+And now, first of all, it proceeds to establish the very existence (of Brahman'.
+
+As the two other questions presuppose the existence of Brahman, the śruti proceeds to establish, first of all, the existence of Brahman.—(S).
+
+It has been said, “Real, Consciousness, Infinite is Brahman.” Now, as it is necessary to explain how Brahman is Real, the śruti proceeds with this, the present section. Brahman’s existence being once established, His reality is also established. It is, indeed, taught that “The Existent is the Real[1];” so that, existence being proved, reality also is proved.
+
+(Question):—How do you know that the sequel is intended for this purpose (of proving the reality of Brahman by proving the existence of Brahman)?
+
+(Answer):—By closely following the tenor of the texts. It is, indeed, this idea[2] (of existence) which runs through the succeeding passages such as the following:
+
+“They declare That as Real.” “If this Ākāśa, (this) Bliss, existed not.”
+
+As an answer to the disciple’s first question, i.e., the question concerning the existence of Brahman, the Guru proceeds to describe creation (sṛṣṭi) with a view to prove the existence of Brahman.
+
+Brahman exists.
+(Objection): —Now, it may be supposed that Brahman is altogether non-existent.—Why?—Because, that which exists, such as a pot, is perceived in actual experience; that which does not exist, such as the rabbit’s horn, is not perceived. Brahman, likewise, is not perceived; and so, not being perceived in actual experience, He does not exist.
+
+(Answer): —Not so; for, Brahman is the Cause of ākāśa &c.
+</details>
+
 <details><summary>मूलम्</summary>
 
 असन्नेव स भवति । असद्ब्रह्मेति वेद चेत् । अस्ति ब्रह्मेति चेद्वेद । सन्तमेन न्ततो विदुरिति । तस्यैष एव शारीर आत्मा । यः पूर्वस्य । अथातोऽनुप्रश्नाः । उताविद्वानमुं लोकं प्रेत्य । कश्चन गच्छती ३ । आहो विद्वानमुं लोकं प्रेत्य । कश्चित्समश्नुता ३ उ । सोऽकामयत । बहु स्यां प्रजायेयेति । स तपोऽतप्यत । स तपस्तप्त्वा । इदं सर्वमसृजत । यदिदं किञ्च । तत्सृष्ट्वा । तदेवानुप्राविशत् । तदनुप्रविश्य । सच्च त्यच्चाभवत् । निरुक्तं चानिरुक्तं च । निलयनं चानिलयनं च । विज्ञानं चाविज्ञानं च । सत्यं चानृतं च सत्यमभवत् । यदिदं किञ्च । तत्सत्यमित्याचक्षते । तदप्येष श्लोको भवति ॥ १ ॥
@@ -3931,6 +7971,205 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: Since Brahman has desires, It has wants like ourselves.
+
+Answer: Not so, for It is independent. Such defects as desire cannot impel Brahman to action, just as they do others, by subjecting them to their influence. What then are these (desires of Brahman)? They are by nature truth and knowledge, and they are pure by virtue of their identity with Brahman.footnote{“Brahman, as reflected on Māyā, is the material cause of the world, and It is possessed of desires that are the modifications of Māyā. But these modifications are not distinguishable from truth and knowledge, since they are permeated by Consciousness that is not subject to ignorance etc.; and they are pure, since they are untouched by unrighteousness etc. by virtue of their non-distinction from Brahman.” —A.G.} Brahman is not impelled to action by them. But Brahman ordains them in accordance with the results of actions of the creatures. Therefore, Brahman has independence with regard to desires. So Brahman has no want. And this follows also from the fact of Brahman's non-dependence on any other means. To explain, Brahman has no dependence on accessories etc., as others have whose desires are not identified with themselves but are dependent on such causes as righteousness, and require the extraneous body and senses as their instruments. How do they exist then (in Brahman)? They are non-different from Itself.footnote{"Since Māyā, as possessed of the impressions of desires, has identity with Brahman (through superimposition), the desires, that are the modifications of this Māyā, have also identity with Brahman. Therefore, there is no need for a physical body, etc." (for making possible the existence of desires in Brahman, as it is in our case)—A.G.} That fact is stated in saḥ akāmayata: saḥ, the Self from which space originated; akāmayata, desired. How? Bahu syām: syām, I shall become, bahu, many.
+
+Objection: How can the One become many, unless It enters into something else?
+
+The answer is in prajāyeya, "I shall be born". The multiplication here does not refer to becoming something extraneous as one does by begetting a son. How then? Through the manifestation of name and form that are latent in Itself. When name and form, existing latently in the Self, get manifested, they evolve into all the states by retaining their intrinsic nature as the self and remaining indistinguishable from Brahman in time and space. Then that evolution of name and form is (what is called) the appearance of Brahman as many. In no other way can one justify either the evolution of Brahman as a plurality, or Its finitude. Its finitude and plurality are just as in the case of (the delimitation and diversification of) space, where these are the creations of extraneous factors. Hence the Self becomes multiple through these alone. For no such subtle, disconnected and remote thing exists as a non-Self, in the past, present, or future, which is different from the Self and separated from It by time or space. Therefore, it is because of the Self (i.e. Brahman) that name and form have their being under all circumstances, but Brahman does not consist of them. They are said to be essentially Brahman, since they cease to exist when Brahman is eliminated. And as conditioned by these two limiting adjuncts, Brahman enters as a factor into all empirical dealings involving such words as knowledge, knower, and knowable, as also their implications etc.
+
+Having such a desire, saḥ, He—that Self; tapaḥ atapyata: by tapaḥ is meant knowledge since another Vedic text says, "He whose tapaḥ consists of knowledge" (Mu. I.i.9), and since the other kind of tapaḥ (austerity) is out of place in one in whom all desires remain fulfilled. That kind of tapaḥ, knowledge, he atapyata, practised. The idea is that the Self reflected on the plan etc. of the creation of the world. Saḥ tapaḥ taptvā, He, having reflected thus; asṛjata, created; in consonance with such contributory factors as the results of actions of creatures; idam sarvam, all this; yat idam kim ca, whatever there is, without any exception—this universe, together with space, time, name, and form as He perceived it, and as it is perceived by all beings under all circumstances. Brahman, sṛṣṭvā, having created; tat, that, this world. What did He do? The answer is: tat eva, into that very world—which had been created; anuprāviśat, He entered.
+
+With regard to this, it is a matter for consideration as to how He entered. Did the Creator enter in the very form of the Creator or in some other form? Which is the reasonable position?
+
+Psuedo-Vedāntist: From the use of the suffix ktvā (-ing), it follows that the Creator Himself entered.footnote{Grammar indicates that the finite verb and the verb ending with ktvā (-ing), in the same sentence, refer to the same nominative.}
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+(To explain:—It cannot be that Brahman does not exist.—Why?—For, it is taught (in the śruti,[3] that ākāśa and all elseṛn the creation have been born of Brahman. It is a fact of common experience that that thing exists from which something else is born, as, for example, clay and the seed, which are the sources of a pot and a tree. So, being the cause of ākāśa &c., Brahman exists. Nothing that is born is ever found to have been born of non-existence. If the whole creation, comprising names and forms and so on, were born of non-existence, it would likewise be non-existent and could not therefore have been perceived (as existing). But it is perceived (as such). Therefore Brahman exists. If the creation were born of non-existence, it would, even when perceived, have been perceived only in association with non-existence (i.e., only as non-existent). And such is not the case. Therefore Brahman exists. Elsewhere in the words “How can existence be born of non-existence?”[4] the śruti has declared from the point of reason[5] the impossibility of the birth of existence from non-existence. It therefore stands to reason to say that Brahman is existent and existent only.
+
+Moreover, the non-existent cannot be the Cause, because it has no existence. The Cause is that which exists before the effect. Non-existence (the void, śūnya) cannot therefore be a cause.
+
+(Objection): —Brahman, too, cannot be the Cause, because He is immutable (kūṭastha).
+
+(Answer):—Just as the magnet, while immutable in itself, can produce an effect, so also, Brahman may be the Cause. If the cause be a thing that is ever active, then, where is room for anything new? (To explain):—If it be held that the cause is a thing which is ever active, then, it is tantamount to saying that the cause is immutable, not undergoing change. If, on the contrary, again, it be held that the cause is a thing which is active only on a particular occasion, the cause must have been previously inactive, i.e., immutable.—(S & A).
+
+Brahman’s Creative Will.
+(Objection):—If Brahman be the cause like clay and the seed, then He would be insentient.
+
+(Answer):—No; for, Brahman is one who has desires. Indeed, in our experience, there exists no insentient being having desires. And we have stated[6] that Brahman is Omniscient; and it is therefore but right to speak of Brahman as one who has desires.
+
+Brahman is independent of desires.
+(Objection): —Then, as one having desires, Brahman, like ourselves, has unattained objects of desire.[7]
+
+(Answer):—No, because of His independence. Brahman’s desires do not rouse Him to action in the same way that impure desires influence others and guide their action.—How then (are they)?—They are true (satya) and wise (jñāna)[8] in themselves, one with Himself[9], and therefore pure. By them Brahman is not guided. It is, on the other hand, Brahman who guides them in accordance with the Karma of sentient beings. Brahman is thus independent as regards desires. Therefore, Brahman has no desires unattained.
+
+And also because Brahman is independent of external factors. (That is to say), unlike the desires of other beings,—.(the desires) which lie beyond them[10], which are dependent on the operation of Dharma and other causes, and which stand (for their realisation) in need of additional aids such as the body (kārya, the effect, the physical body) and the sense-organs (karaṇa, the Liṅga-śarīra) distinct from the beings themselves,— Brahman’s desires are not dependent on external causes and the like. -What then?—They are one with Himself[11].
+
+The Mīmāṃsā[12] answers the foregoing objection by comparing His desires to sportive acts and the respiratory process. He is also distinguished from jīvas by the fact that His desires are never frustrated. So says the śruti: “Of unfailing desires and of unfailing purposes He is.”[13]
+
+It is this truth that the Upaniṣad teaches in the following words:
+
+4. He desired: many may I be, may I be born!
+
+He, the Ātman, the Self,—from whom ākāśa was born,—desired, many may I be!
+
+It is the Pratyagātman, associated with Āvidyā i. e., the Pratyagātman not fully realising Himself, and who was spoken of before as the source of ākāśa,—it is this Pratya-gātman that is here said to have desired; for, without avidyā, kāma (desire) cannot arise in any being whatever. —(S & A).
+
+He: That Brahman who was spoken of as “the tail, the support” of tbe Anandamaya-kośa, and who was described as “the Self embodied’ of the five sheaths from the Annamaya to the Ānandamaya. He, this Ātman, who, prior to sṛṣṭi, was one alone without a second, desired, in virtue of association with His own potentiality (śakti). That is to say, the Māyā-śakti, that wonder-producing potentiality which is ever present in Ātman, modified itself into the form of desire. Certainly, without Māyā, there can arise no desire in the One Immutable Principle of Consciousness.
+
+Duality is an illusion.
+The śruti describes the form of His desire in the words “many may I be.”
+
+(Question):—It may be asked, how can one thing become many, except by association with other things?
+
+We see that the multiplicity of ākāśa arises from association with upādhis, with other things such as a pot. But, how can Brahman, who was without a second, become many?
+
+(Answer):—The śruti answers in the words, “may I be born.”
+
+That is to say, may I reproduce Myself increasingly, may I assume more forms than the one which has been hitherto in existence.
+
+Brahman does not indeed multiply Himself by giving birth to things quite distinct, (as the father multiplies himself) by giving birth to a son.—How then?—It is by the manifestation of the name and form which have remained unmanifested in Himself.
+
+The father who gives birth to a son remains a separate being. He himself is not born as the son. Similarly, in the present case, one may suppose that Brahman, the Creator of the universe, is not Himself born as the universe, and ask, how is it that the śruti represents Brahman as having desired to be so born? The answer is that name and form which come into being are not quite distinct from Brahman. Just as the waves manifesting themselves in the ocean are not quite distinct from the ocean, so also, name and form, which first reside unmanifested in Māyā, Brahman’s inherent potentiality (śakti), come into manifestation afterwards, and remaining one with Brahman in His essential nature as existence, become themselves manifested as existent. This very idea is expressed by the Vājasaneyins in the words “All this was then undeveloped. It became developed by name and form.”[14] Hence the propriety of the words “may I be born,” the Māyā of Brahman manifesting itself in the form of the universe.
+
+When name and form which have remained unmanifested in the Ātman become differentiated in all their variety,[15] in no way abandoning their essential nature as Ātman[16], not existing in space and time apart from Brahman, then,by this differentiation of name and form, Brahman becomes manifold. In no other way can the partless Brahman become manifold, or become small. It is, for instance, through other things that ākāśa appears small or manifold. So it is through them[17] alone that Ātman becomes many. Indeed there exists nothing other than Ātman, no not-self—however subtle, removed and remote, whether of the past or the present or the future,—as distinguished from Brahman in space and time. Therefore name and form in all their variety have their being only in Brahman. Brahman’s being is not in them. They have no being when Brahman is ignored and are therefore said to have their being in Him. It is through these upādhis (of name and form) that Brahman is manifested to us as all categories of being,—as the knower, as the objects known, as knowledge, as words, as objects.
+
+Just as a burning faggot, while remaining of one shape, puts on various shapes owing to some external causes,[18] so also the multiplicity of the Supreme Ātman is due to the illusion of names and forms. So, it is only by way of manifesting Himself in these illusory names and forms that the Lord must have desired to be born. These names and forms residing in the Ātman spring forth into manifestation in all variety from the Ātman, the Lord, in their due time and place, subject to the Karma of the (sentient beings in the) universe. It is this daily differentiation of names and forms from out of Viṣṇu which the śruti represents as Brahman becoming manifold, and which is like a juggler (māyin, magician) putting on manifold forms. Indeed, Brahman being without parts, it cannot be that He actually becomes manifold. Wherefore, it is only in a figurative sense that Brahman is spoken of as becoming manifold, in the same way that ākāśa becomes manifold through jars and other objects extending in space.—(S).
+
+Brahman’s Creative Thought.
+5. He made tapas.
+
+With this desire, He, the Ātman, made tapas. ‘Tapas’ here means ‘thought’, as śruti elsewhere says “whose tapas consists of thought itself[19] As he has attained all desires, the other kind of tapas[20] cannot be meant here.
+
+The tapas (penance) of the common parlance, belonging as it does to the world of effects, cannot be meant here. The penance the śruti here speaks of is the īśvara’s thought concerning creation.— (S).
+
+To the Supreme Lord (Parameśvara) the various forms of the penance of self-mortification can be of no avail.
+
+Such tapas He made; that is to say, He thought about the design of the universe to be created.
+
+6. Having made tapas, He sent forth all this, and what of this more.
+
+Having thus thought, He emanated all this universe,— as the karma, or the past acts of sentient beings, and other operative circumstances determined,—in time and space, with names and forms as we experience them, as they are experienced by all sentient beings in all states of being. He emanated all this and whatever else is of the same nature.
+
+The Īśvara, having pondered according to the śruti, emanated the universe, according to the desires and acts of the sentient beings to be born, in their proper forms and shapes.—(S).
+
+A summary of the foregoing argument.
+Here the existence of Paramātman is established on the following grounds:
+
+that He is the Being who willed.
+
+that Pie is the Being who thought.
+
+that He is the Being who created.
+
+The Nihilist (asad-vādin) holds as follows: It may be inferred from experience that all that exists is composed of names and forms, as, for instance, ākāśa and other elements of matter, and the bodies composed of those elements of matter such as those of Devas and animals. But the Paramātman is distinct from name and form, as the śruti elsewhere says:
+
+“He, who is called Akāśa, is the revealer of name and form. He, in whom these are, is Brahman.”[21]
+
+As to the assertions such as “Paramātman is Brahman,” they cannot go to establish His existence,—inasmuch as they are mere fancies (vikalpas)—any more than the words “the rabbit’s horn” can establish the existence of the rabbit’s horn. Patañjali says:
+
+“Fancy is a notion founded on a knowledge conveyed by words, but corresponding to which there is no object in reality.”[22]
+
+So, Brahman, being devoid of name and form, is also devoid of existence which is always associated with a name and a form. This view is quite on all fours with the statements of the śruti such as the following:
+
+“Non-existent, verily, this at first was.”[23]
+
+“Whence words recede.”[24]
+
+“Then follows the teaching ‘ not thus, not thus[25]
+
+“Neither coarse nor fine, neither short nor long.”[26]
+
+So, we conclude that Brahman does not exist.
+
+As against the Nihilist who argues thus, the śruti establishes the existence of Brahman by an argument in the following form: The Paramātman, as the Being who desired, must be existent, just as a man who desires svarga and the like exists. He is also the Being who thought, and therefore, like other thinkers such as a king’s minister, He must be existent. He is also the creator, and therefore, like all other creators such as a potter who makes pots, He must be existent. The very existence you have asserted of names and forms is itself Brahman as we understand Him, the names and forms being mere illusions set up by Māyā in the substratum of Brahman who alone is existent. As to the texts of the śruti referred to as supporting the Nihilist’s position, their meaning will be explained in the sequel.
+
+[1]:
+
+i.e. existence and reality are synonymous.—(V).
+
+[2]:
+
+But not the idea of the wise or the unwise attaining or not attaining Brahman.—(V),
+
+[3]:
+
+In the words, “All this Ho created.
+
+[4]:
+
+Chhā. Up. 6-2-2.
+
+[5]:
+
+By adding the fact that non-existence does not run through the objects of experience.—(V.).
+
+[6]:
+
+While commenting on the passage Real, Consciousness, and Infinite is Brahman.”
+
+[7]:
+
+If Īśvara had desires caused by Māyā, then, like the jīva. He would not be ever-satisfied as He is said to be.
+
+[8]:
+
+Like Brahman.—(Y),
+
+[9]:
+
+Brahman as reflected in Māyā is the cause of the Universe. His desires are forms (pariṇāraas) of Māyā and are ensouled by Consciousness which is not overpowered by ignorance, avidyā, &c. They are therefore true and wise, like Brahman. As one with Brahman, as the upādhi of Brahman, they are unaffected by sin (adharma) and are therefore pure.—(A).
+
+[10]:
+
+Beyond the control of those beings.—(V).
+
+[11]:
+
+i. e., Their fulfilment is dependent on Himself alone,—(Y.)
+
+[12]:
+
+Vide Vedānta-Sūtras, II. i. 33.
+
+[13]:
+
+Chhā 8-1-5.
+
+[14]:
+
+Bṛ. Up. 1-4-7.
+
+[15]:
+
+As Tanmātras, as gross elements of matter, as the Mundane Egg, and as various forms of being within It.—(V).
+
+[16]:
+
+i.e., remaining all the while as one with the Self, their source,—not existing as distinct from the Self.
+
+[17]:
+
+Through name and form.
+
+[18]:
+
+When it is shaken or whirled round.
+
+[19]:
+
+Muṇḍ. Up. 1-1-9.
+
+[20]:
+
+Self-mortification through body and mind.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4319,6 +8558,88 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: Is that not illogical, since on the supposition that Brahman is a (material) cause in the same sense as clay is, the effects are non-different from Brahman? For it is the cause that becomes transformed into the effect. Hence it is illogical that, after the production of the effect, the cause should enter over again into the effect as a separate entity, as though it had not done so already.footnote{The action denoted by the verb having the suffix ktvā precedes the action of the finite verb. This is not possible here, since the production of the effect and the entry of the cause into it are simultaneous.} Apart from being shaped into a pot, the clay has no other entry into the pot, to be sure.
+
+Pseudo-Vedāntist: Just as earth, in the form of dust, enters into a pot (made of earth), similarly, the Self can enter into name and form under some other guise. And this also follows from another Vedic text, "Entering in the form of this individual soul" (Ch. VI. iii. 2).
+
+Objection: This is not proper, since Brahman is one. In the case of earth, however, it is possible to enter into a pot in the form of dust, since lumps of earth are many and have parts, and since powder of earth has places still not penetrated by it. In the case of the Self, however, there cannot possibly be any entry, since It is one at the same time that It has no dimension and has nowhere to enter into.
+
+Pseudo-Vedāntist: What kind of entry will it be then? The fact of entry has to be upheld anyhow in view of the Upaniṣadic statement: "He entered into that very thing." That being so, Brahman may as well have dimensions, and having dimensions, it is but proper that Brahman's entry into name and form should be like that of a hand into the mouth.
+
+Objection: No, since there is no empty space. For Brahman, which has become transformed into effects, has no other space, apart from that occupied by the effects, consisting of name and form, which is devoid of It and into which It can enter as an individual soul. Should It (i.e. Brahman as the individual soul) enter into the cause (viz Brahman as such),footnote{Brahman is the common cause of everything including the individual souls. Now, the individual soul may enter into Brahman which, though transformed as name and form, is still its cause.} It will cease to be an individual soul, just as a pot ceases to be a pot on entering into (i.e. on being reduced to) earth. Hence the text, "He entered into that very thing", cannot justifiably imply entry into the cause.
+
+Pseudo-Vedāntist: Let (the entry be into) another effect. The text, "He entered into that very thing," means that one effect, viz the individual soul, entered into another effect, viz name and form.
+
+Objection: No, since this involves a contradiction; for a pot does not become merged into another pot. Besides, this runs counter to the Vedic texts that speak of their distinction; so that the Vedic texts that reaffirm the difference of the individual soul from the effect, name and form, will be contradicted. Furthermore, if the soul merges into name and form, liberation will be impossible. It does not stand to reason that one merges into what one tries to get freed from. The freedom of a thief, when captured, does not lie in his entering into the fetters.
+
+Pseudo-Vedāntist. Suppose Brahman is transformed into two parts, external and internal. To explain, that very Brahman, which is the cause, has become diversified as the receptacle in the shape of body etc., and as the thing contained in the shape of the embodied soul.
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+[21]:
+
+Chhān. Up. 8-14-1.
+
+[22]:
+
+Yoga-sūtras 1-9.
+
+[23]:
+
+Tai. Up. 2-7-1.
+
+[24]:
+
+Ibid. 2-9-1.
+
+[25]:
+
+Bṛ. Up. 2-3-5.
+
+[26]:
+
+Bṛ. Up. 3-8-8.
+
+Brahman entering the Universe.
+The śruti now presents another argument to prove Brahman’s Existence. Brahman, as the Being who entered the creation, is existent, like a person who enters the house or the like.
+
+7. This having sent foith, into that very thing He then entered'
+
+Having emanated the universe, what did He do? In answer the śruti says: Into that very universe which was created, He then entered.
+
+He, the Lord of Lords, the Māyāvin, the Wonder-worker, having created the universe, then entered that very universe by the same māyā or mysterious power, in the same way that a garland is said to enter the serpent, &c., for which it is mistaken.—(S).
+
+Having emanated all forms (śarīras) in existence, from the Hiraṇyagarbha down to unmoving objects, the Para-mātman entered those very forms which He brought into being.
+
+No literal interpretation of entering is possible.
+Now we have to enquire[1] how He entered into the creation. Did He who emanated the universe enter into it in the self-same form (as the Emanator) or in a different form?
+
+(Question):—Which of the two appears to be reasonable?
+
+(Answer):—The participial form, ‘having sent forth’, indicates that the Emanator Himself entered into the universe.
+
+(The opponent):—This does not stand to reason if Brahman is the Cause (of the universe) as clay (is of pots &c.), inasmuch as the effect is one with the cause. (To explain): Since the cause itself is transformed into the effect, it does not stand to reason to say that the cause enters once more, separately, (into the effect), subsequent to the production of the effect, like one that had not already entered it. Indeed, over and above the transformation of clay in the form of a jar, there is no entering of clay into the jar. So we explain as follows: Just as clay may enter into the jar in the form of dust, so also, the Ātman may enter in a different form into the universe composed of names and forms. And the śruti also says elsewhere “Having entered in this form, in the form of jīva.”[2]
+
+(Answer):—This does not stand to reason, for Brahman is one. No doubt a cause like clay may, in the form of dust, enter the jar, because clay is multiple in its constitution and is made up of parts, and there is a place not already filled in by dust. On the contrary, Ātman is one, and is, moreover, partless; and there is no place not already filled in by Him. Wherefore the entering of Brahman cannot be explained (in the way suggested above'.
+
+(The opponent):—Then, how is the entering to be explained? And the entering must be a thing not opposed to reason, as it is taught in the śruti, in the words “into that very thing He then entered.” So, let us explain it by supposing that Brahman is made up of parts. As having parts, it is quite possible that fie entered into the names and forms in the creation in the form of jīva, like the hand entering the mouth.
+
+As to the śruti speaking of Brahman’s entrance, let us suppose that Brahman is finite. Then, like the hand entering the mouth, the entering of Brahman is possible.—(S).
+
+(Answer):—This explanation will not do; for there is no void. (To explain): When the Ātman transformed Himself into the effect (universe', there can exist no place for Him to enter in the form of jīva,—no place which is devoid of Ātman, over and above the place of the effect (universe) consisting of names and forms.
+
+Whether finite or infinite in space, the cause does pervade the effect and so there is no place—devoid of Ātman— which the Supreme may enter in the form of jīva.—(S).
+
+(The opponent):—He enters the cause itself.
+
+That is to say, the Lord (as jīva) so enters the universe which He created that it finally assumes the form of the cause.—(S).
+
+(Answer):—Then he would no longer be the jīvātman, just as a jar ceases to be a jar when it enters into clay (i.e. when it becomes clay).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4761,6 +9082,760 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: No, for entry is possible only for what is outside. Not that a thing that is (naturally) comprised within another is said to have entered there. The entry should be of something that is outside, for the word entry (praveśa) is seen to carry that sense, as for instance in the sentence, "He entered into the house after erecting it."
+
+Pseudo-Vedāntist. The entry may be like that of reflections, as of the sun etc., in water.
+
+Objection: No, since Brahman is not limited, and since It has no configuration. A thing that is limited and has features can be reflected on something else which is by nature transparent, as for instance, the sun etc., can be reflected on water; but of the Self there can be no reflection, since It has no form. Moreover, the entry of the Self in the form of a reflection is not possible, since the Self is all-pervasive, being the cause of space etc., and since there is no other substance which can hold the Self's reflection by being placed somewhere unconnected with the Self. This being so, there is no entry whatsoever. Nor do we find any other interpretation possible for the text "He entered into that very thing." And a Vedic text is meant to enlighten us about supersensuous realities. But from this sentence, not even diligent people can derive any enlightenment. Well, then, this sentence, "Having created it, He entered into that very thing," has to be discarded, since it conveys no meaning.
+
+Vedāntist's answer: No, (it need not be discarded). As the sentence bears a different meaning, why should there be this discussion that is out of context? You should remember the other meaning which is implied in this sentence and which is the subject under discussion here, as stated in the text: "The knower of Brahman attains the highest. .. Brahman is truth, knowledge, and infinite. He who knows (that Brahman) as existing in the intellect (lodged in the supreme space in the heart)" (Tai. II. i. 1.) The knowledge sought to be imparted is of that Brahman, and that is also the topic under discussion. And the effects, beginning with space and ending with the body made of food, have been introduced with a view to inducing knowledge about the nature of that Brahman, and the topic started with is also the knowledge of Brahman. Of these, the self made of the vital force indwells and is different from the self made of food; within that is the self made of mind and the self made of intellect. Thus (by stages) the self has been made to enter into the cavity of the intellect. And there, again, has been presented a distinct self that is made of bliss. After this, through the comprehension of the blissful self which acts as a pointer (to the Bliss Brahman), one has to realise, within this very cavity of the heart, that Self as the culmination of the growth of bliss, which is Brahman (conceived of) as the stabilising tail (of the blissful self), which is the support of all modifications and which is devoid of all modifications. It is with this idea that the entry of the Self is assumed. Inasmuch as Brahman has no distinctive attribute, It cannot be realised anywhere else. It is a matter of experience that knowledge of a thing is dependent on its association with distinct entities. Just as the knowledge of Rāhu arises from its association with the distinct entities, the sun and the moon,footnote{Rāhu is a mythological being that has no limb except a head. During eclipses it swallows the sun or the moon, and then alone we are conscious of its existence.} similarly, the association of the Self with the cavity of the internal organ causes the knowledge of Brahman, for the internal organ has proximity (to the Self) and the power of illumination. Just as pot etc., are perceived when in contact with light, so also the Self is perceived when in contact with the light of intellectual conviction.footnote{A thing becomes illumined with the light of knowledge, only when the internal organ is in contact with it, but not otherwise. A reflecting medium must be transparent enough to catch an image properly. The intellect alone can reflect the Self best. Again, light removes darkness, though both are insentient, similarly, intellectual conviction removes ignorance, though both are insentient. The intellect cannot reveal Brahman objectively.} Hence it suits the context to say that the Self is lodged in the cavity of the intellect which is the cause of Its experience. In the present passage, however, which is a sort of elaboration of that theme, the same idea is repeated in the form, "Having created it, He entered into that very thing." Tat, that very Brahman Itself—which is the cause of space; and which sṛṣṭvā, after creating, the effect; has entered into the creation, as it were; is perceived, within the cavity of intellect, as possessed of such distinctions as being a seer, a hearer, a thinker, a knower, etc. That, indeed, is Its entry. Hence Brahman, as the cause of this phenomenon, must exist. Accordingly, just because It exists, It should be apprehended as such.
+
+What did It do after entering creation? It abhavat, became; sat ca, the formed (gross); tyat ca, and the formless (subtle). The formed and the formless, existing in the Self in their state of unmanifested name and form, are manifested by the indwelling Self; and even when manifested and known as the formed and the formless, they still continue to be inseparable from the Self in time and space. Having this fact in view, it is said that the Self became these two. Moreover, the (Self became) niruktaṁ ca aniruktaṁ ca, the definable and the undefinable. Nirukta is that which is definable as "this is that", by distinguishing it from things of its own class as also from things of other classes, and by associating it with a certain time and space. Anirukta is its opposite. Nirukta and anirukta, too, are but attributes of the formed and the formless. Just as the formed and the formless are the visible and invisible, so also are the nilayanaṁ ca anilayanaṁ ca, the sustaining and the non-sustaining. Nilayana means a nest, a sustaining thing; and this is an attribute of the formed. Anilayana, a non-sustaining thing—is opposed to that (nilayana) and is an attribute of the formless. Though invisible, undefinable, and non-sustaining are the attributes of the formless, they relate only to the manifested, for they are referred to in the Vedas as occurring after creation. By tyat, the formless, are meant the vital force etc.; and they, again, are inexpressible as well as non-sustaining. So all these adjectives belonging to the formless, relate to the manifested (created). Vijñānaṁ is sentient, and avijñānaṁ is devoid of sentience, insentient stone etc. It follows from the context that satyam is veracity as found in empirical dealings, and not absolute truth. For the absolute truth is only one, which is Brahman. But here the relative truth, as found in the empirical world, is referred to; as for instance, water is said to be true in comparison with the water in a mirage which is false. Anṛtam, untruth, is the opposite of that. What is it that abhavat, became, all this? That which is satyam, the absolute truth. What is that, again? It is Brahman; for it is Brahman that has been introduced as the topic of discussion by the sentence, "Brahman is truth, knowledge, infinite." The knowers of Brahman ācakṣate call it satyam, truth, because it is the one Brahman, called satya, truth; that abhavat, became; yat kim ca idam, all this that there is—all modifications, without any exception, starting with the visible and the invisible, all of which are the features of the formed and the formless—there being no existence of any of these modifications of name and form apart from that Brahman.
+
+The question that was mooted after the teacher's instruction concerned existence and non-existence. As an answer to this, it has been said that the Self desired, "I shall become many." He created, in accordance with His wish, such products as space etc., which are characterised as the visible and invisible etc., and then He entered into them to appear as many through His acts of seeing, hearing, thinking, and knowing. Hence it is implied thereby that the Self must be accepted as existing, since It is the cause of space etc., exists in this creation, is lodged in the supreme space within the cavity of the heart, and is perceived through Its diverse reflections on the mental concepts.footnote{The mental concepts are "I am a doer", "I am an enjoyer", etc.; and these, again, being the different appearances of the light of the Self, reveal the Self in Its conditioned form, and not in Its unconditioned essence.}
+
+Tat, pertaining to this concerning this idea expressed in the brāhmaṇa portion; eṣaḥ ślokaḥ bhavati, occurs this verse. Just as in the preceding five chapters occurred verses expressive of the selves, counting from the one constituted by food, so, too, is there this verse which indicates through Its effects the existence of the Self that indwells everything.
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+The opponent’s suggestion is tantamount to saying that this passage teaches that the effect is not an effect, that it is one with the cause, just as the passage “I am Brahman” teaches that the Ego is one with Brahman. Then where is the effect, the universe, for Īśvara to enter?—(S. & A.)
+
+Besides, as the śruti itself says “Into that very thing (the universe, the effect) He then entered”, it will not do to hold that He (as jīva) entered into the cause.
+
+(The opponent):—It may be that Brahman becomes another kind of effect. (To explain): By the words “Into that very thing He then entered”, the śruti means that Brahman first becomes an effect in the form of jīva and then becomes transformed into another kind of effect consisting of names and forms.
+
+The Brahman’s entering may be explained to mean that jīva, an effect of Paramātman, becomes transformed into ahankāra and other effects.—(S. & A.).
+
+(Answer): —No, because it is opposed to reason. A pot, for instance, cannot become another pot. Moreover, it is opposed to the śruti which speaks of distinction: it is opposed to the texts wnich presuppose a distinction between jīva and the universe consisting of names and forms. And also because of the impossibility of mokṣa if jīva becomes (the universe of names and forms). Certainly no one becomes that very thing from which he is to be released; no person, such as a robber, who is bound (with a chain), becomes that chain itself.
+
+(Āṇ opponent):—Let us explain the passage to mean that Brahman transformed Himself as the external and the internal; that is to say, that Brahman Himself, the Cause, became at once transformed in the form of the receptacles such as the bodies (śarīra) and also in the form of the jīvas who are to be contained within those bodies.
+
+(Answer):—This will not do; for entrance is possible only in the case of one who stands outside. We cannot indeed conceive that, when one thing lies within another, the same thing enters into that other. One can enter a thing only when he is outside that thing; for, in that sense alone is the word ‘enter’ understood in common parlance, as when we say, ‘he built the house and entered it.’
+
+(An opponent):—The entering may be likened to reflection, as in the case of water and sun’s reflection in it.
+
+(Answer): —No; for Brahman is infinite and incorporeal. We can only conceive a finite and corporeal object being reflected in another object which is transparent, as the sun is reflected in water. On the contrary, we cannot understand how the entrance of Ātman may be likened to reflection, seeing that He is incorporeal, that He is the Cause of ākāśa &c., that He is infinite, and that there can exist no object removed from Him in space, which may serve as the reflecting medium.
+
+The true import of the passage.
+(The opponent):—If so, then there is no entering at all. Neither do we find any other way (of explaining the passage). But the śruti says, “into that very thing He then entered;” and for us the śruti is the source of knowledge as regards supersensuous matters. However much we try, we cannot make anything out of this passage.
+
+(Another opponent): —Ah! then, as conveying no meaning, we have to ignore[3] altogether the passage, “This having sent forth, into that very thing He then entered.”
+
+(Answer):—No; for the passage is intended to treat of quite a different thing altogether.—Why all this discussion beside the point? For, this passage is intended to treat of quite a different thing with which the śruti is at present concerned. We should call that to our mind. The śruti (Ānandavallī) started with the following words:
+
+“The knower of Brahman reaches the Supreme.”
+
+“Real, Consciousness, Infinite is Brahman. Whoso knoweth the one hid in the cave......”
+
+This last passage is intended to teach that Brahman is no other than the Ātman, the Self. And to show that Atman is no other than Brahman, Ātman is qualified “This Self is Brahman.”[4] Thus, when these two negative aspects of their identity have been recognised, then liberation is attained. Because the knowledge productive of this result is intended to be taught here, therefore the non-dual Brahman is said to be hidden in the ‘cave,’ is said (in the mantra and brāhmaṇa) to have entered the mind (antaḥ-karaṇa).—(S).
+
+It is knowledge concerning Brahman that is to be imparted here; and it is the subject with which the śruti is concerned. And with a view to impart knowledge of Brahman, the śruti treated of the emanation from Him of the effects, from the ākāśa down to the physical body; then the knowledge of Brahman was begun (in the section which treats of the five kośas or sheaths). There the śruti taught that within the Annamaya self there is another self formed of Prāṇa, that within the latter there is the Manomaya self, and that within this latter there is the Vijñānamaya self, and thus the śruti taught that Brahman dwells in the cave of intelligence (Vijñāna). Again the śruti taught that therein lies the Ānandamaya self, the Self in a specific form. Further on, seeing that it is only through cognising His manifestation as the Ānandamaya that the Ātman—the finality of ever-increasing bliss, “Brahman, the tail, the support”, the basis of all differentiated manifestation, (in Himself) devoid of all differentiation—can be recognised in that very cave, He is represented[5] to have entered into it.[6]
+
+It is the Undifferentiated One who is to be cognised in this cave of intelligence (buddhi) which is the source of all differentiation; the entrance is therefore an imaginary representation, not an actual fact.—(S).
+
+Not elsewhere, indeed, is Brahman cognised, because He is in Himself devoid of all special manifestation. Our experience shews that it is only association with a specific condition that enables us to cognise Him. Just as Rāhu (the eclipsing shadow) is cognised only when in association with a specific object such as the sun or the moon, so also it is association of the Ātman with the cave of intelligence (antaḥ-karaṇa) that causes the cognition of Brahman, because of the proximity and luminous nature of the intelligence (antaḥ-karaṇa). And just as the cognition of jars and other objects is associated with light, so also the cognition of Ātman is associated with the light of a buddhi-pratyaya or intellectual state.
+
+Because in the luminous intelligence (antaḥ-karaṇa), we perceive Brahman by illusion as the seer, hearer &c., therefore the Upaniṣad represents Him as having entered the intelligence, with a view to teach the indentity of the Self and Brahman.—(S & A).
+
+So the theme with which the.Upaniṣad started in the passage “the one hid in the cave”, in the cave which causes cognition of Brahman, is again treated of in the words “this having emanated, into that very thing He then entered,”—this latter passage forming a sort of commentary on the former. He who emanated ākāśa etc., emanated this universe around us and then entered into it. He is cognised within, in the cave of intellect (buddhi), in such specific forms of manifestation as seer, hearer, thinker, knower, and so on. It is this which constitutes His entrance.
+
+Moreover, in the words “Thereof, this one is the Self embodied,” the śruti teaches that He who has entered the heart and He who has not entered the heart are identical, for the Supreme Brahman Himself has assumed the form of jīva by entering into the five kośas. This explains why the śruti, in the sequel of this Anuvāka, teaches the absence in the Supreme Self of all conditions ascribed to Him such as agency connected with the act of entering. Therefore, with a view to teach the oneness of Kṣetrajña and Īśvara by discarding all distinction between the two, He who has not actually entered the universe is represented to have entered it.-(S).
+
+Therefore, Brahman, the Cause, exists. So we should know Him as existing only.
+
+A clear summary of the discussion.
+[The foregoing discussion is put in a simpler and clearer form by Sāyaṇa as follows: ]
+
+Let us now enquire: Did the Paramātman, who was the Creator, enter the universe in the same form as Creator or in a different form?
+
+(One answer):—The participial form “having emanated” shews that creation and entrance are the acts of one and the same agent and that therefore Brahman entered as Creator Himself.
+
+(Objection):—This view cannot be maintained; for, in the case of a material cause (upādāna), like a clod of clay, the entering is impossible. The same clod of clay which has been transformed into a pot cannot itself enter the pot. Similarly, how is it possible for the Creator, who transformed Himself as bodies, to enter into those very bodies?
+
+(Another answer):—Then, let us suppose that Brahman entered in a different form. Just as clay, in the form of dust, may enter a pot produced out of a clod of clay, so also, if Brahman’s entrance as īśvara is not possible, let Him enter in the form of the jīva.
+
+(Objection):—Not so. The non-dual cannot have two forms. Even granting this possible, there can be no place for Brahman to enter. As the material cause, He is already present in all the bodies; and therefore, as there is no place devoid of the Paramātman, where can He enter?
+
+(Another answer):—It may be that He as jīva enters the Paramātman (the cause) Himself who is present in those bodies (as their material cause).
+
+(Objection) No; for, in the words “into that very thing He then entered,” the śruti teaches that He entered the bodies that were created.
+
+(Another answer):—The effect, namely, the body that was created, is again transformed into another effect in the form of jīva, and this transformation is spoken of as entrance.
+
+(Objection):—No; for, we do not find one transformation such as pot being itself transformed into another transformation such as a dish.
+
+(Answer):—Brahman’s entering may be likened to reflection, like the sun’s reflection in water.
+
+(Objection):—No; for Brahman is infinite and incorporeal, and there is no medium of reflection removed from Him in space. The orb of the sun, which is limited in space and corporeal, becomes reflected in a medium such as water removed from it in space. On the contrary, Brahman is not limited in space, nor corporeal; neither is there any medium (upādhi) whatever which is removed from Brahman in space. Therefore in no way can Brahman’s entering be explained.
+
+(Conclusion):—This entering should be explained like the creation of the universe. Just as the Supreme Lord (Para-meśvara) created by the power of PI is māyā this universe of inconceivable design, so also by the same power of māyā He may have entered it.
+
+Here one may say: The śruti does not mean that this mysterious (māyāmaya) creation of ākāśa, etc., should be regarded as real. The śruti only means that the effect does not exist apart from the cause any more than a jar exists apart from clay, and merely refers to the universe as set up by illusion (bhrānti), with a view to establish the infiniteness of Brahman already stated.—Similarly, then, we argue that the śruti, having first explained the proposition that Brahman is ‘hid in the cave’ by teaching at the end, in the exposition of the five sheaths, that ‘Brahman is the tail,’ refers to the entering of Brahman, which is a mere illusion, only with a view to explain more clearly the same thing over again. Just as a person who builds a house and enters it is found to remain within it, so also, Brahman is perceived, in the intellect (buddhi) situated in the heart-lotus, in specific aspects as seer, hearer, knower, and so on, as though He created ākāśa and other things in the universe and then entered within it. This truth is figuratively represented as Brahman entering the universe.
+
+Another passage of the same import.
+This entering is taught by the Vājasaneyins in the following words:—
+
+“He, this one, here entered, up to the very tips of the finger-nails, as a razor ina razor-case, or as fire in a fire-place (fire-wood)”[7]
+
+The meaning of this passage is explained very clearly in the Vārtika-sāra as follows:
+
+The One Life and Its aspects.
+‘He’ refers to the Witness (Sākṣin), the illuminator (Witness) of the Unmanifested; ‘this one’ refers to him who dwells in (or limited by the upādhi of) the body immediately perceived by all.
+
+(Objection):—The Adhiṣṭhāna, the Supreme or Basic Consciousness, being non-dual, whereas the dweller in the body is associated with duality (body), it is impossible to speak of them as one, in the words “He, this one.”
+
+(Answer):—No; for, in the case of one who (by illusion) does not know the true nature of the Real, nothing is impossible,[8] as witness the ether (ākāśa) perceived by the eye as blue like a cloth of blue colour. The question of possibility or impossibility arises in the case of things known through proper evidence, not as regards things set up by illusion.
+
+By the word ‘here’ are denoted the bodies, from the Sūtra (Hiraṇyagarbha) down to unmoving objects. In these bodies, this one, the jīva, is very clearly perceived; and this perception of Chit (Life, Spirit, Consciousness) as jīva,—made up of a semblance of Consciousness (chidābhāsa) and nescience (tamas)—is denoted by the word ‘ entered/ Life (chit) in its semblance enters into—becomes directly associated with—the Pratyak-moha, the ignorance of the True Self; and this semblance is present in all transformations or effects of that ignorance and constitutes the upādhi or condition in which Life (Chit) enters the universe. Just as the scarlet colour of the japā flower is falsely ascribed to the white crystal (sphatika) stone, so also this entering of the semblance of Life is falsely ascribed to Life. Thus, the Supreme One, having created by His own māyā the universe from the Sūtra down to unmoving objects, entered it in a form which is a mere semblance of Himself. How far He entered is taught in the words “to the very tips of the finger-nails,” the presence of Life in the body up to the very tips of the finger-nails being indicated by the body being felt warm up to that limit.
+
+Life exists in the body, pervading it both in a general aspect and in particular aspects: and this twofold existence is referred to in this passage by the two illustrations. Just as fire exists in the firewood, pervading the whole of it, so also the Ātman exists in the body pervading the whole of it; and just as a razor lies in a razor-case without pervading the whole of it, so also, dwelling within the auditory and other specific nāḍīs (nervous tubes), the Ātman lies without pervading the body in those specific aspects. Just as different razors occupy different places in the razor-case, so also Consciousness in different aspects occupy different nāḍīs. In thejāgrat (waking) and svapna (dream) states, jīva presents both forms; and in suṣupti (dreamless sleep) jīva exhibits Life in its general aspect alone. Life in its general aspect serves the purpose of keeping the body alive here, and Life in its particular aspects functioning in the body is concerned in thinking of objects such as sound.
+
+Thus the passage speaking of Brahman’s entrance has been clearly explained word by word and in its main purport.
+
+Brahman does not literally enter the Universe.
+Now, let us enquire into the rationale of the teaching.
+
+Does Brahman enter (the universe) (1) as Devadatta enters a house, or (2) as a serpent enters a stone, or (3) as the sun’s orb enters water, or (4) as qualities enter a substance, or (5) as seeds enter the fruit.
+
+The first illustration does not apply, for Devadatta is limited in space and has parts, whereas the Ātman is not so. As the Ātman, in His very nature, is absent nowhere and pervades all, any limitation of Ātman is inconceivable, the śruti denying it in the words “not thus, not thus.”[9] Accordingly in the case of the Ātman who is infinite and devoid of parts, there can be no such thing as entering a new and different place by leaving the former one.
+
+Neither is the second illustration applicable, because of the Ātman’s not being subject to transformation. The bhūtas or elements of matter are transformed into the serpent lying within the stone. But the Ātman is not subject to transformation (pariṇāma).
+
+Nor is the third illustration appropriate. Unlike the water and the sun, the body and the Conscious Ātman cannot unite and disunite, and cannot therefore enter (the body in the way suggested).
+
+The fourth illustration, too, does not apply, because of the Ātman’s being not dependent on another. Attributes (guṇas) and the like are dependent on substances; but the Ātman is not dependent on the body, the śruti speaking of Him as “the Lord of all.”
+
+The fifth illustration is not more apt, because of the Ātman’s immutability. The seed is associated with change; but the Ātman is declared conclusively in the scriptures to be devoid of the six changes to which all things in the universe are subject.
+
+No tautology is involved in the second and fifth illustrations being separately given; for, there is a difference between the two. The serpent and the stone are related as container and contained, whereas the fruit and the seed within are related as whole and part.
+
+Then, one may say, it is the limited jīva or individual self who enters the bodies. So there can be no objection.
+
+You cannot say so, because it is the Creator that entered. As the śruti says “this having sent forth, into that very thing He then entered,” the Creator and the enterer must be one, as when one says “Having eaten he goes.”
+
+Thus it would at first sight appear that Brahman’s entrance is in no way explicable.
+
+Entering means manifestation.
+As against the foregoing, we will now shew how Brahman’s entrance is explicable. Devoid as He is of space, direction and the like, it is not in His essential nature to actually enter into another. In His case, the entering is a mere imaginary representation, as in the case of the solar orb reflected in a vessel of water. Though the two cases differ in so far as the latter, unlike the former, admits of separation &c., yet they are analogous in those points wherein analogy is intended. Who can deny the analogy between the two in so far as both alike are capable of perception only when associated with an upādhi? The two—the illustration and the illustrated—agree in the following respects: they are both capable of perception only in association with an upādhi, i. e., only when they are limited or conditioned; they then appear otherwise than what they really are; and they are then manifested as many. Firstly: the solar orb is too bright in itself for us to see, but the same orb is clearly seen when reflected in water; similarly, the self-luminous Ātman cannot be perceived when unassociated with an upādhi; but when conditioned by the insentient physical body, &c., He is clearly perceived. Secondly: when a man’s vision, obstructed in its course by a mirror and turning its way back towards his own face, comprehends the face, an inverted image of the face is presented to view. Similarly, when the intellect influenced by the body comprehends the Self, it makes out the Immutable One as subject to change. Thirdly: the sun, though one, appears as many, because of the multiplicity of the vessels of water; so, too, owing to the multiplicity of the bodies, the Self, though one, appears as many. Though He is devoid of all multiplicity and its cause[10], though He is not divisible, though there is no witness other than Himself, yet, in virtue of the illusion of entering, He seems to be endued with such attributes. Prior to it, the true Inner Self (Pratyagātman) was devoid of all form,—was not a seer, or a hearer, or the like. On the birth of Name andd Form[11], He was endued with form, became a seer, a hearer, and so on. He who is endued with form—he who is the seer, hearer, and so on,—and He who has no form, conditioned respectively by mind (buddhi) and its cause (māyā) are respectively designated as Kṣetrajña andīśvara, the individual soul and the Supreme Lord. Through these indirectly is to be comprehended the One who, immutable, knows “I smell this odor,” the One who is the mere Witness of all. Just as the sun in the heavens is comprehended through the sun reflected in the vessel of water, so is the All-Witness to be comprehended through him who dwells in the intellect as the doer and the enjoyer. And just as the luminary, the moon, is comprehended through the extremity of a tree’s branch which is not luminous, so is the Ātman, the Conscious One, to be comprehended through the upādhi of the Cause, which is not conscious.
+
+It is this very illusion of separate individuality (jīvātman) which, because of its use in the comprehension of the True Inner Self, is here represented as the entering (of Brahman), analogously with the sun’s image reflected in the water in a vessel. Certainly, the Supreme One, devoid as He is of time, space, or direction, cannot be said to enter, in the literal sense of the word, like a serpent entering a hole; this entering must therefore be a mere imaginary representation from the standpoint of avidyā or ignorance. Though a mere witness, uncontaminated by any, He is, owing to avidyā, for want of discrimination, perceived with the attributes of mind (buddhi) and other creatures of ignorance (avidyā), as though He were reflected in them. In illustration of this, the scripture has cited the analogy of fire, the sun and air,[12] thereby showing that the Ātman is said to have entered the universe, though by nature He cannot have entered it. As fire, (the śruti says), though one, entering the world—composed of firewood, stomach and the like—became in form like them, (so does the Inner Self of all creation, though one, became in form like the various forms He entered); but as a matter of fact fire does not enter them. As the air, (the śruti says again), though one, entering the world composed of different sorts of fans, assumed various forms, (so did the Self); but in point of fact the air has not entered them. Again the śruti speaks of the sun as entering water in different vessels though it remains quite outside them all. Similarly, the Ātman, too, though He has not entered the universe, looks as though He has entered it. As creation and the like are imaginary representations, so should the entering be regarded as a mere fiction. Creation does not admit of a reasonable explanation and is therefore a fiction. What is non-existent cannot take birth; and what is existent cannot take birth either, because it already exists. In the Immutable One there can be no change. Therefore birth is due to ignorance. As for the verse of the śruti just quoted it decidedly speaks of creation &c., with the mere view of giving an insight into the true nature of the Pratyagātman, the Inner Self. The entering of the Self in the particular parts of the body, as illustrated in the śruti by razors and the razor-case, points to His clear perceptibility even in the senses, while the entering into the body as a whole, as illustrated by fire and firewood, points to His pervading of the whole creation as the substratum thereof. Nowhere do we find one thing altogether co-extensive with another except when one of them is the substratum of which the other is a false appearance. Two things which are quite distinct, such as the cow and the horse, cannot be altogether co-extensive with each other. Neither can two things which are altogether identical be said to be co-extensive with each other, inasmuch as we cannot conceive one of the two as co-extensive with the other. And it is impossible to find two things which are distinct as well as identical. We are therefore driven to the conclusion that a thorough-going co-extensiveness can exist only between a substratum and its false appearances. Just as a garland enters— i.e., is mistaken for—a serpent only on account of darkness, but not in reality, so also, it is by the power of māyā that our Self has entered the things set up by the ignorance of the Inner Self. Thus the Self has entered the universe in two ways, (i) by way of pervading the whole universe and (2) by way of revealing Himself (as jīva or the individual soul).
+
+Brahman in manifestation is unaffected by multiplicity.
+Now we shall answer the objections that are levelled against this doctrine of entering.
+
+Firstly, it has been said: If the Supreme One Himself entered the universe, then, because of the multiplicity of the things wherein He has entered, and with which He has become identical, it would follow that the Supreme Lord becomes manifold.
+
+Our doctrine is not open to this objection; for, we may turn the table by asking: As the many things in the universe have become identical with the One, why do you not say that there must be a unity? In this case, where both the alternatives are possible, the scripture is the determining authority, and it denies all multiplicity. A rope does not become manifold in virtue of the multiplicity of the objects for which it is mistaken, such as a serpent, etc. and the śruti[13] says that the One Deva has entered the universe in the various forms. We have therefore to regard the Īśvara, the Supreme Lord, as One alone, like the ākāśa.
+
+Brahman as the Ego is unaffected by pleasure and pain.
+Secondly, it has been also said: Since those into whom He has entered are worldly beings (saṃsārins), and since the Supreme has become one with them, it would follow that He also is a being of the world (saṃsārin) and is subject to its sorrows.
+
+We answer: The sruti[14] says that He has risen above hunger, etc.
+
+(Objection):—It cannot be so; for we see in Him pleasure pain, extreme delusion, and the like.
+
+(Answer): —No; the śruti[15] says, He is not tainted by the world’s sorrows, He is quite outside the world. The experience of sorrows and the like can find room in thai one who is created by the upādhi, it pertains to that semblance of Consciousness (chidābhāsa) which manifests itself in the upādhi. If Ātman were to experience pain, who is the witness of that sufferer? The sufferer cannot be a witness; and so also the witness cannot be a sufferer. Without undergoing change, one cannot suffer pain; and how can one be a witness when one undergoes change? Wherefore I, who am the witness of the thousands of changing mental states, am subject to no change. Pleasure and pain affect the mind which has the semblance of Consciousness (chidābhāsa) in it and regards the aggregate of the body and the senses as the self. Like a spectator regarding the man who is ready to fight with a club in hand, so does the witness regard the mind, which is subject to pleasure and pain, standing apart away from the aggregate. Accordingly, the pain that is felt through the senses pertains only to the not-Self. The Veda declares that senses do not comprehend the Inner Self: the śruti says, “whereby can one know the Knower?”[16] Further, it says, “It is quite distinct from the known and quite distinct from the unknown.”[17] The knowledge “I feel pain,” which affects only the semblance of the Self, is ascribed to the Self by the deluded; and with the wise it has only a secondary sense. Moreover, how can pain pertain to the Self, since it is felt in particular parts of the body, thus: ‘I feel great pain in the tip of the nose, in the tip of the foot-thumb’ and so on? If pain pertained to the Inner Self, it would pervade the whole body like consciousness, and would not—as pertaining, like consciousness, to the very nature of the Seer—be repulsive to us.
+
+Against this it may be said as follows: Since the śruti says that all things are dear only as causing pleasure to the Self, pleasure pertains to the Self.
+
+We answer: this is not right; for, in the words “when there is a creation of other things, then one sees another,”[18] the śruti teaches that all duality including pleasure pertains to the illusory self; and in the words “when to him all has become the Self, then, whereby has one to see and what?”[19] all duality including pleasure and pain is denied when the Self has been known. If this is not convincing to you, it is on account of your sin; but to me, it is a matter of direct experience. To the vision turned solely towards the Inner One, there is no evil of any kind in the Self.
+
+It is true that the Tārkikas lay down the dogma that qualities such as desire and hatred pertain to the Self; but it cannot stand the test of reason. If the Self be always a matter of mere inference, then his suffering cannot be perceived through mind. If the Self be perceived, then there can be no perceiver. Being devoid of parts, He cannot be both the perceiver and the perceived. If made of parts, He would be impermanent. Wherefore, the Ātman is not the sufferer of pain.
+
+(Objection):—If the Supreme Self be not subject to pain, and as no other being really exists, where is the sufferer of pain? It is for the cessation of pain that you study the Upaniṣads.
+
+(Answer):—We study the Upaniṣad for the mere annihilation of the illusion that I am the sufferer of pain, an illusion caused by ignorance of the True Self. Just as that one among ten persons who, seeing only the nine others, does not, on account of illusion, see himself as the tenth, though all the while he is the tenth man seeing the nine others, so also, while seeing all that is not-self, he who does not know the real nature of the Self does not know of the oneness of the Self, though as the one Self he sees all that is outside the Self. When the ignorance of the fact that he is the tenth man is burnt up in the fire of the true knowledge which arises when another man tells him ‘you are the tenth,’ then the tenth man sees that he is the tenth. Similarly, having burnt up the Self-ignorance in the fire of the knowledge which arises from the teaching of the śruti “That thou art,”[20] one attains the oneness of the Self, as the result of that knowledge. By means of the scripture and the teacher, set up by the ignorance of the Inner Self, one attains to the unity of the Self, a unity which is opposed to the very means by which it is attained; and all this is due to Māyā.
+
+Thus, it is not possible for schoolmen to level against our system any objection whatsoever based on the doctrine of entrance. Hence the soundness of our doctrine of entrance.
+
+Other passages, too, speaking of the entrance of Brahman should be explained in the same way. The Nṛsiṃha-Uttara-Tāpanīya, for instance, says:
+
+“Having created and entered the Virāj, the Devatās, and the sheaths, tbe Undeluded acts as if He were deluded, only by Māyā.”[21]
+
+Liṅga-deha is the upādhi of Jīva.
+The upādhi of the vital breath (prāṇa-vāyu) is the means whereby the All-pervading enters the physical body. And accordingly the Maitreya-Upaniṣad says:
+
+“He, having made Himself like the air, entered within.”[22]
+
+The entrance and the departure of that vital air are ascribed to the Ātman. The Ātharvaṇikas say:
+
+“He thought, on what going out, shall I go out, or on what staying, shall I stay? Thus thinking, He life evolved.”[23]
+
+No doubt, the whole of the Liṅga-deha constitutes the upādhi by which the Ātman effects His entrance into the gross physical body (sthūla-śarīra); still, we must bear in mind that prāṇa or the vital principle is the most prominent factor in it. This upādhi of the Liṅga-deha enters the body at the tips of the feet; and, ascending upwards, it establishes itself in the two thighs lying above, in the abdomen, in the chest, and in the head. This has been declared by the Aitareyins as follows:
+
+“Brahman entered into that man by the tips of his feet.”[24]
+
+(Objection):—Elsewhere in the words “He had the thought: By which (end) should I enter it,” the same
+
+Aitareyins start with an enquiry into the gate by which the Supreme Self entered the body, and then read as follows:
+
+“Having cleft apart this end, He entered by this door.”[25]
+
+Here they teach that He forced open the gate in the head, i. e. the tip of the suṣumnā, and entered within the body by that door. There is thus a contradiction between these two passages.
+
+(Answer):—They are not mutually contradictory; for the two passages are intended to convey two distinct ideas, according to two distinct standpoints. The Liṅga-deha subserving us in perceiving the ordinary world is said to have entered the body through the tips of the feet; whereas, the one-pointed mental state termed ‘samādhi,’ which reveals the True Being, being attainable in the suṣumnā, the Liṅga-deha in that condition is said to have entered the body at that end. Bearing this in view, the śruti says:
+
+“Suṣumnā, forsooth, merged in the Supreme, taintless, and one in form with Brahman.”[26]
+
+Now there is a passage in the Aitareya Upaniṣad which reads:
+
+“Fire, becoming speech, entered in the mouth.
+Air, becoming life, entered into the nostrils.”[27]
+
+This means simply that speech and other constituent parts of the Liṅga-deha, which entered the body through the tips of the feet, sustained by their respective Devatās or presiding deities, are situated in the respective regions of the body such as the cavity of the mouth. And the Chhandogas also read:
+
+“Let Me now enter those three beings in the form of this jīva, in the form of this self, and let me then reveal names and forms.”[28]
+
+‘Jīva’ means the sustainer of life; and the passage means that Brahman enters the body in the form of jīva.
+
+Thus, then, after a consideration of the meaning of this and such other passages, we conclude that the Supreme Self enters the body as jīva.
+
+[1]:
+
+This enquiry is put in a simpler and clearer form by Sāyaṇa in the sequel. Vide. p. 532, ff.
+
+[2]:
+
+Chhā. Up. 6-3-2.
+
+[3]:
+
+like a child’y babble.—(S).
+
+[4]:
+
+Māṇḍ. 2.
+
+[5]:
+
+in the passage under consideration—(Y).
+
+[6]:
+
+The cave of Vijñānamaya.—(V).
+
+[7]:
+
+Bṛ. Up. 1-4-7.
+
+[8]:
+
+i. e., it is not impossible that he should regard his Self as limited by the upādhi.
+
+[9]:
+
+Bṛ. Up. 2-3-6.
+
+[10]:
+
+Objective perception.
+
+[11]:
+
+tbe subjective and the objective universe.
+
+[12]:
+
+Kaṭha. Up, 5-9, 10,(?)11.
+
+[13]:
+
+Śve, Up. 6-11.
+
+[14]:
+
+Bṛ. Up. 3-5-1.
+
+[15]:
+
+Kaṭha-Up, 5-11.
+
+[16]:
+
+Bṛ, 2-4-14.
+
+[17]:
+
+Kena. Up. 1-3.
+
+[18]:
+
+Bṛ. 4-3-31.
+
+[19]:
+
+Ibid. 2-4-14.
+
+[20]:
+
+Chhā. 6-9-4.
+
+[21]:
+
+Op. cit. 9.
+
+[22]:
+
+Op. cit. 2-6.
+
+[23]:
+
+Praśna. Up. 6-3.
+
+[24]:
+
+Aita. Āraṇya. 2-1-4-1.
+
+[25]:
+
+Ait. Up. 3-12.
+
+[26]:
+
+Kṣura. Up. 15.
+
+[27]:
+
+Op. cit. 2-4.
+
+[28]:
+
+Op. cit. 6-3-2.
+
+Now, to discuss some points concerning the nature of jīva.
+
+Jīva is not the Creator. (Vedānta-sūtras, II. iv. 20 - 23.)
+In the Vedānta-sūtras, it has been shown that jīva is not the creator of Names and Forms. The disquisition is digested in the following form:
+
+(Prima facie view):—The five elements having been created by Īśvara, it must be jīva and none else who creates Names and Forms, the material objects we perceive, such as the mountains and the like. For, in the words, “Let me now enter these three beings in the form of this jīva, who is myself, and let me then reveal Names and Forms,”[1] the śruti declares that it is in the form of jīva that Īśvara is engaged in the creation.
+
+(Conclusion):—As against the foregoing we hold as follows: In the śruti we see that it is only in the act of entering that Īśvara assumes the form of jīva; for, the expression “in the form of jīva” should be construed with “enter” owing to their mutual proximity. To construe the expression with “reveal” would be to connect it with a more remote verb. Indeed, jīva has not the power of creating mountains and rivers; whereas Īśvara has all powers, as the śruti says “Supreme is His power, and of all sorts.”[2] Besides, the verb “I shall reveal” in the first person admits of a better interpretation when construed with īśvara. Wherefore Īśvara is the creator of Names and Forms. As to the potter and the like being the makers of jars, cloths and the like, they become such only when impelled to the acts by the Lord. Therefore we conclude that īśvara Himself is the creator of all.
+
+In the same work, the Vedānta-sūtras, the nature of jīva has been discussed in eight disquisitions. Their digests are given hereunder.
+
+Jīva is not subject to birth and death. (Vedānta-sūtras, II. iii. 16.)
+(Question):—Is it jīva or the body that undergoes birth and death?
+
+(Prima facie view):—In common parlance we say “a son is born to me and the śāstra prescribes sacraments such as the birth-ceremony. So birth and death pertain to jīva.
+
+(Conclusion):—As against the foregoing we hold as follows: Birth and death which really pertain to the body are, by courtesy, spoken of as pertaining to jīva; for, if it be admitted that birth and death pertain to jīva, it would be impossible to avoid the two fallacious conclusions that jīva’s acts in this birth vanish without producing their effects, and that he reaps in this birth the fruits of acts which he never did. The common parlance and the scriptural ordinance of the birth-ceremony are based upon birth and death ascribed by mere courtesy to jīva. In the words “when devoid of jīva, forsooth, this body dies, jīva never dies,”[3] the Upaniṣad teaches that it is the body devoid of jīva that really dies, and denies jīva’s liability to death. Therefore birth and death pertain to the body.
+
+Jīva is not of the Creation. (Vedānta-sūtras, II. ii. 17.)
+(Question):—Is jīva born, as ākāśa, &c., are born, at the beginning of the Kalpa? or is he not born?
+
+(Prima facie view):—The non-duality of Brahman prior to creation, taught by the śruti in the words “One alone without a second”[4] cannot be explained if jīva, as distinguished from Brahman, had no birth. And the śruti, moreover, refers to the birth of jīva by comparing it to the sparks of fire:
+
+“As from fire small sparks start up around, just so, from this one,the Self, all vital energies, all worlds, all gods, all beings, all these seifs, start up around.”[5]
+
+Therefore, at the beginning of the Kalpa, jīva is born from Brahman, like the ākāśa, &c.
+
+(Conclusion):—As against the foregoing we hold as follows: Brahman, who is non-dual, Himself enters as jīva
+
+into the mind (buddhi) that is born, as the śruti says, “This having sent forth, into that very thing He then entered.”[6] Whence it cannot be said that in the absence of jīva’s birth, the non-duality taught in the śruti does not hold good. As to the passage in which jīva is compared to the sparks of fire, it must simply refer to the birth of the jīva as related to the upādhi; otherwise, we would be driven to the fallacious conclusion that acts done here undergo annihilation and the fruits of acts not done before are reaped here in this birth. From the stand-point of reality, however, the śruti teaches the eternality of jīva: “the eternal of the eternal, the sentient of the sentient.”[7] Therefore, jīva is not born at the beginning of the kalpa.
+
+Jīva is the self-conscious principle. (Vedānta-sūtras, II. iii. 18.)
+(Question):—Is Jīva a conscious or an unconscious principle?
+
+(Prima facie view):—As Tārkikas (the followers of Vaiśeṣika and Nyāya systems) maintain, jīva is an unconscious principle; for, consciousness fails in the states of suṣupti, swoon, and samādhi; and in the waking state, the quality of consciousness is produced by the conjunction of Ātman with mind (manas).
+
+(Conclusion):—This view is wrong; for, the śruti says that the conscious Brahman Himself has entered the body as jīva. And consciousness does not fail in suṣupti and such other states; it is still present as the witness of these states, inasmuch as, otherwise, there could be no subsequent reference to the experience thereof. Now it may be asked, how is it that there is then no consciousness of the external world of duality? It is, we answer, because of the nonexistence of duality. Accordingly the śruti says:
+
+“As to the saying that then He sees not, (we say that) while seeing, verily, He then sees not. For, no failure there is of the Seer’s sight, as it is undying; but no second one exists, distinct and separate from Him, which he might see.”[8]
+
+This passage means -What the people aver,—that then, in suṣupti, jīva sees nothing,—is not true. While jīva then actually sees, it is merely through illusion that people say that jīva does not see. Whence his vision? The śruti explains thus: There is indeed no failure of the Self’s inherent vision, because in itself it is never-failing. Otherwise, even for him who maintains that consciousness fails in those states, it is not possible to speak of a failure not witnessed by consciousness. How is it then, it may be asked, that people think, though erroneously, that jīva is not conscious? The śruti explains thus: The duality of the universe,—as distinguished from the conscious principle of Brahman,— made up of action, of various factors in action, and of the fruits of action, does not then exist, because it has become merged in the cause; so that there is no consciousness of the perceiver, perception and objects of perception, as in the waking state. Hence the erroneous belief of the people that jīva does not see. Therefore, jīva is a conscious principle.
+
+Jīva is all-pervading. (Vedānta-sūtras, II. iii. 19 - 32).
+(Question):—Is jīva infinitesimal (aṇu)? or is he all-pervading?
+
+(Prima facie view):—“This One, the Self, is very small (aṇu); He is to be known by mind;”[9] thus the śruti says that jīva is very small. His departure is also spoken of in the words “from this body he departs”;[10] his goal in the words “to the moon verily do they all go”;[11] and his return in the words “from that world he again comes back.”[12] Of course, the departure, &c., are not possible in case jīva is all-pervading. They can, no doubt, be explained on the supposition that he is of a middling size; but then it would be opposed to the śruti which teaches that he is very small (aṇu), and his impermanency would then be inevitable. Therefore jīva is very small.
+
+(Conclusion):—The mind (buddhi) containing reflected consciousness is not all-pervading. Jīva being conditioned by the mind as his upādhi or vehicle, it is easy to explain the śruti speaking of his smallness, departure, &c. In himself, however, jīva is one with Brahman and is therefore all-pervading. The śruti declares that he is all-pervading in the words “He, verily, this One, theSelf is a great being;”[13] “he is all-pervading, the inner Self of all beings.”[14] Therefore jīva is all-pervading.
+
+Jīva is the agent. (Vedānta-sutras, II. iii. 33 - 39).
+(Question):—Is jīva the agent or not?
+
+(Prima facie view):—The Sāṅkhyas hold that agency, which means engagement in action, pertains to the mind (buddhi) because it is subject to transformation (pariṇāma), but not to the jīva or self who is unattached.
+
+(Conclusion):—This view is unsound. It being evident that the mind serves as an organ or instrument, it cannot be regarded as the agent. Instruments such as an axe never act as agents. If the mind were the agent, we would have to look out for something else which might serve as its organ. You cannot say, let there be no agent at all; for, the sacrificial acts enjoined in the first section of the Veda, the study of theosophy and the like enjoined in the second, and all worldly occupations such as cultivation, presuppose an agent. Therefore jīva is the agent.
+
+Jīva’s agency is illusory. (Vedānta-sūtras, II. iii. 40).
+(Question):—Is jīva’s agency which has been established in the previous article, real or illusory?
+
+(Prima facie view):—Being uncontradicted, it must be real.
+
+(Conclusion):—As against the foregoing we say: Agency which is an attachment is denied by the śruti in the words, “Devoid of attachment, verily, is this one, the Puruṣa.”[15] Just as, owing to the proximity of the white crystal stone to the china-rose (japā) flower, the red colour of the latter is ascribed to the former, so also, agency is ascribed to the Self owing to His proximity to the mind (antaḥ-karaṇa).
+
+Jīva is impelled to action by Īśvara. (Vedānta-sūtras, II. iii. 41 - 42).
+(Question):—Is it the Supreme Lord or passion that impels jīva to action?
+
+(Prima facie view):—In the ordinary affairs of the world we see likes and dislikes alone impelling cultivators and other agents to action. In accordance with this, we should regard that likes and dislikes alone impel jīva to action when he engages in righteous and unrighteous acts, dharma and adharma. If īśvara were the impeller, the conclusion would be inevitable that He is partial, as impeH'ng some jīvas to righteous acts, and some others to unrighteous acts. Therefore it is not īśvara that impels jīva to action.
+
+(Conclusion):—In the first place, īśvara does not become guilty of partiality, inasmuch as He is a general cause like rain. Though rain is the cause of the growth of corn, still it is the seeds that make them different, as rice, barley, and so on Similarly, though the Lord is the general impeller of jīvas to action by way of willing “let the jīvas act each in his own way” still He is not partial, inasmuch as differences in their lots are due to their respective acts in farmer births and their respective vāsanās or tendencies.
+
+(Objection):—Acts bring forth only their fruits; they do not cause other acts.
+
+(Answer):—True. As impelling jīva to action with a view to yield their own fruits in the form of pleasure and pain, they indirectly bring about other acts, and thus we are forced to the conclusion that one act causes another act.
+
+Vāsanās or tendencies, however, are the direct causes of acts. Such being the case, where is room for the charge of partiality against īśvara?
+
+As to the assertion that passion is found to impel men to action, we grant that it is so. This, however, cannot in any way vitiate the view that Īśvara impels jīva to action; for, even passion is subject to the control of Īśvara who is the Antaryāmin, the Ruler of all from within. Therefore it is īśvara that impels jīva to action.
+
+Jīva as distinguished from Īśvara. (Vedānta-sūtras, II. iii. 43).
+(Question):—Is there any distinction between jīva and Īśvara, or are they indistinguishable?
+
+(Prima facie view):—The śruti teaches identity of jīva and Īśvara in such words as “That thou art.”[16] Again in the words “the Ātman should be seen,”[17] they are distinguishable as seer and the one to be seen. So that, in the first place, as the śruti speaks of them as distinct, it is not possible to ignore the existence of jīva; since the śruti speaks also of their identity, neither is it possible to maintain the existence of jīva as distinct from Īśvara. The inevitable conclusion is that jīva exists, but that he is indistinguishable from Īśvara. And as a corollary of this, jīvas are mutually indistinguishable, because of their identity with Īśvara. Therefore, in the Brahmavādin’s theory, jīva and īśvara are indistinguishable.
+
+(Conclusion):—Though there is no real absolute distinction between jīva and īśvara such as there is between a cow and a buffalo, still the scriptures define the nature of jīva in three ways in accordance with his distinctive features arising from the- upādhis or conditions with which he is associated in our ordinary experience. It is taught that he is an aṃśa or constituent portion of īśvara in the words, “A portion of Myself, in the world of jīva, constituting the very life and eternal”[18] In the words “He, being equal with it, both regions he traverses,”[19] the śruti represents jīva in his aspect of intelligence (vijñāna) as of equal extent with the mind (buddhi) designated as intellect, and thus gives us to understand that he is Īśvara limited by intellect, as ākāśa is limited by a jar. It is also taught that he is a reflection of Īśvara in the following words:
+
+“One alone, verily, is the Self of all beings, separate in each being; in one way as also in many ways is He seen, like the moon in water.”[20]
+
+Therefore the Brahmavādin can easily distinguish the jīva and the īśvara from each other. And it is easier still for him to explain the mutual distinction among jīvas themselves as observed in our experience, on the analogy of the manifold images of the sun reflected in manifold vessels of water. Thus this doctrine is open to no objection whatever.
+
+[1]:
+
+Chhā. Up. 6-3-2.
+
+[2]:
+
+Śve. Up. 6-8.
+
+[3]:
+
+Chhā. Up. 6-11-3.
+
+[4]:
+
+Ibid. 6-2-1
+
+[5]:
+
+Bṛ. Up. 2-2-20.
+
+[6]:
+
+Tait. Up. 2-6-7.
+
+[7]:
+
+Kaṭha. Up. 5–13.
+
+[8]:
+
+Bṛ. Up. 4-3-23.
+
+[9]:
+
+Muṇḍ. 3-1-9.
+
+[10]:
+
+Chhā. 8-6-5.
+
+[11]:
+
+Kauṣ. 1-2.
+
+[12]:
+
+Bṛ. 4-4-6.
+
+[13]:
+
+Bṛ. 4-4-22.
+
+[14]:
+
+Śve. 6-11.
+
+[15]:
+
+Bṛ. 4-3-15.
+
+[16]:
+
+Chhā. Up. 6-2-7.
+
+[17]:
+
+Bṛ. Up. 2-4-5.
+
+[18]:
+
+Bha. Gītā. 15-6.
+
+[19]:
+
+Bṛ. 4-3-7.
+
+[20]:
+
+Brahmabindu. Up. 12.
+
+In the Vedānta-sūtras six articles (adhikaraṇas) are devoted to a discussion of jīva’s passage from this to other worlds and back. They are summarised in this chapter.
+
+Jīva carries to the other worlds the seeds of the future body. (Vedānta-sūtras, III. i. i— 7).
+(Question):—Does jīva, when departing from this world, carry with him elements of subtle matter (bhūta-sūkṣma), or not?
+
+(Prima facie view):—When the jīva conditioned by the upādhi of prāṇa or vital principle departs from this world to pass into another body, he does not carry with him elements of subtle matter constituting the root-principles of his future body; for, the five elements of matter being easily available everywhere, it is unnecessary to carry them from here.
+
+(Conclusion):—As against the foregoing we hold as follows: Though mere elements of matter are easily available everywhere, those that constitute the root-elements oī the body are not easily available in all places and are therefore to be carried from here. Moreover, the senses (indriyas) which constitute the upādhi of jīva cannot pass into other worlds without material elements, as they are never found disjoined in life. Further the śruti says, “In the fifth oblation, the waters are termed man.”[1] The meaning of this passage may be explained as follows: Heaven, rain-cloud, earth, man, and woman,—these five objects are represented as fires for the purposes of contemplation. The jīva, going to svarga and returning again, is represented as an oblation in those fires. The jīva who has performed sacrificial and charitable acts ascends to svarga. On the exhaustion of the fruits of the acts, he descends into the rain-cloud and is precipitated to the earth as rain. In the form of food he enters man; and then through man’s semen he enters the woman and there puts on the body. Therefore the five elements of matter which are the root-elements of the body—and which, by metonymy, are here, in the passage just quoted, spoken of as water,—pass with jīva into the five regions beginning with heaven and are transformed in the fifth region into the body called man. Therefore, when passing into the other world, jīva does carry with him the root-elements of the body.
+
+Jīva descends to earth with residual karma. (Vedānta-sūtras, III. i. 8— 11).
+(Question):—When descending from svarga, does or does not jīva bring with him any residual karma (anuśaya)?
+
+(Prima facie view):—The man who descends from svarga after enjoying its bliss, comes to earth without anusaya,
+
+‘Anuśaya,’—literally, that which clings to jīva,—means residual karma. No one has any residual karma to carry with him when descending from svarga, all the fruits of karma having.been enjoyed in svarga. Accordingly, speaking of man’s descent to earth, the śruti says “Having lived as long as their works (sampāta) last, then, by this very way they again come back.”[2] Sampāṭa, —literally, that by which one ascends to svarga,—is the aggregate of one’s karma. So the passage means that jīva lives in svarga until the fruit of ail his karma is enjoyed. Wherefore, when descending from heaven, he brings with him no residual karma.
+
+(Conclusion):—Though the karma which has to yield its fruits in svarga has been exhausted by enjoyment of the fruits thereof, there is still left with jīva an accumulation of righteous and unrighteous acts, whose fruits have not yet been reaped. Otherwise, in the absence of righteous and unrighteous deeds done in this birth, it would be hard to explain why the body that is just born is subject to pleasure and pain.
+
+As to the view, maintained by some, that the whole aggregate of the acts done in one birth is exhausted by enjoyment of the fruits thereof in the next succeeding birth alone, we say it is wrong, because this view, that the whole karma is exhausted in one birth, is untenable, inasmuch as the aśvamedha (the horse-sacrifice) and the like which take the doer to the position of Indra, and the sinful acts such as those which make one born in the body of a hog and so on, cannot both of them yield their fruits in one and the same birth. So that, though, out of the acts done in one birth, the fruits of the acts such as jyotiṣṭoma have been enjoyed, there should remain other acts whose fruits have not been reaped. The word ‘sampāta’ (in the passage quoted above) refers only to the svarga-yielding act, not to other acts. The śruti speaks of the souls who, descending from svarga, put on the human body in the fifth oblation, as also of the existence of the acts of merit and sin which bring about the body:
+
+“Whoso have been of good conduct here, they soon attain good birth, the birth of a brāhmaṇa or the birth of a kṣatriya or the birth of a vaiśya. But whoso are of bad conduct here, they soon attain evil birth, the birth of a dog, or of a hog, or of an outcaste (chaṇḍāla)”[3]
+
+Thus we are to conclude that souls descend to earth carrying with them the residual of their past karma.
+
+The sinful do not reach svarga. (Vedānta-sūtras, III. i. 12 — 21).
+(Question):—Does the sinful man reach svarga or not?
+
+(Prima facie view):—“Whoso from this world depart, to the Chandramas (moon), verily, they all go:” in these words the śruti teaches that even the sinful go to svarga which is here termed Chandramas (lit., a lovely region). It is true that the sinful are not destined to enjoy the bliss of svarga; but we must suppose that they pass into heaven, so that, the fire of woman wherein the souls, on their return to earth, put on the body, may count as the fifth fire.
+
+(Conclusion):—Souls pass into svarga, only for the enjoyment of bliss, not because it is necessary to pass through the five fires named. For, the number of fires vary in certain cases. In the case of Droṇa, for instance, the fire of woman is absent, while in the case of Sītā even the fire of man is absent. The words “they all”, in the śruti quoted above, refer to men of good deeds. As to the sinful, the śruti says that they go to the world of Yama:
+
+“Worship with oblations Yama, son of Vivasvat, the goal of men.”[4]
+
+This passage means: “Do ye propitiate Yama to whom the sinfiul men will have to go.” Therefore, the sinful do not go to svarga.
+
+Jīva’s return from svarga. (Vedānta-sūtras, III. i. 22).
+(Question):—The descent from svarga is described in the śruti as follows:
+
+“They return again that way, as they went, to the ether (ākāśa), from the ether to the air. Then the sacrificer, having become air, becomes smoke; having become smoke, he becomes mist; having become mist, he becomes a cloud; having become a cloud, he rains down.”[5]
+
+Here the question arises: Does jīva, in his descent from svarga, become of the same nature as ākāśa &c.? or does he become merely similar to them?
+
+(Prima facie view):—He becomes one in nature with them, inasmuch as the śruti, in the words “becoming air” and so on, teaches that the jīva becomes one with them.
+
+(Conclusion):—It being impossible for one thing to become another, we hold that to attain to ākāśā means to attain the subtlety of ākāśa; to become air means to come under its control; to become smoke, etc., is to come in contact with them.
+
+The relative speed of jīva when returning. (Vedānta-sūtras, III. i. 23).
+(Question):—After coming down as rain, jīva unites with rice, etc., as the śruti says:
+
+“Then he is born as rice and corn, herbs and trees, sesamum and beans.”[6]
+
+The question is: Is jīva’s return from ākāśa, prior to his union with rice, &c., slow or rapid?
+
+(Prima facie view):—Nothing in the śruti points to either way. Hence no definite rule.
+
+(Conclusion):—In the words “from this, verily, it is hard to escape,”[7] the śruti speaks of the difficulty of passage on uniting with rice, &c., and so teaches definitely that on uniting with rice, &c., jīva’s passage is tardy. By implication, therefore, this leads us to the conclusion that, prior to this stage, his passage is rapid.
+
+Jīva is not born as a plant. (Vedānta-sūtras, III, i. 24—27).
+(Question):—Are jīvas born as rice, &c., on their descent from heaven? or do they merely unite with them?
+
+(Prima facie view):—The śruti means that jīvas do not merely unite with rice, sesamum, etc., as they do with ākāsa, etc., but that they are actually born as such; for, the śruti says that they are ‘born’ as such. It cannot be contended that it is impossible for the soul descending from svarga after enjoying there the fruit of the meritorious acts to be born as a plant (sthāvara), which birth is the effect of very sinful acts; for, there exists the cause of such a birth, namely, the killing of animals for sacrificial purposes. Therefore we conclude that jīvas are actually born as plants.
+
+(Conclusion):—Being enjoined by the śruti, the killing of animals for sacrificial purposes is no sin. Therefore the word “born” in the śruti means simply that they unite with the plants mentioned. On the contrary, no actual birth is meant, inasmuch as the śruti does not speak of it as due to the operation of any acts. And where actual birth is meant, the śruti refers to it as the result of acts, as when speaking of “men of good deeds” and “men of evil deeds.” Therefore we conclude that, when descending from svarga, jīvas merely unite with rice, etc.
+
+[1]:
+
+Chhā. Up. 5-9-1.
+
+[2]:
+
+Chhā. Up. 5-10-5.
+
+[3]:
+
+Chhā. Up. 5-10-7.
+
+[4]:
+
+Ṛg. Veda, x. 14. 1.
+
+[5]:
+
+Chhā. Up. 5-10-5-6.
+
+[6]:
+
+Chhā. Up. 5-10-6.
+
+[7]:
+
+Ibid.
+
+The objects seen in svapna are unreal. (Vedānta-sūtras, III. ii. i—6)
+(Question):—Is the creation of objects in dream real or unreal?
+
+(Prima facie view):—The śruti speaks of the creation in dream (svapna) of carriages and other things, in the words “he himself creates chariots, horses, and roads.”[1] This creation must therefore be real so far as our ordinary expe rience goes, like the creation of ākāśa, &c. We do not find any distinction between tbe waking state and the dream state, since the act of eating and the like occurring in the latter serve alike the actual purposes of appeasing hunger, &c. So we hold that the creation in question is as real as the creation of ākāśa, both being alike the acts of Īśvara.
+
+(Conclusion):—The dream-creation must be false, as there are no appropriate time and place. Certainly, within the nāḍīs which are very narrow like the thousandth part of the hair, there is no sufficient room for mountains, rivers, oceans and the like; and in the case of one who goes to sleep at midnight, there is no appropriate time for the occurrence of a solar eclipse. Neither are there, in the case of a boy who has not undergone the ceremony of upanayana, occasions for exultation at the birth of a son. Moreover, the objects seen in dream prove false in dream itself. The object perceived to be a tree at one moment comes at the next moment to be regarded as a mountain. As to the allegation that dream-creation is taught in the śruti, it may be seen that the śruti speaks of the creation as fictitious:
+
+“There are no (real) chariots in this state, no horses, no roads, but he himself creates chariots, horses and roads.”[2]
+
+Therefore the śruti means that the cars, &c., which in reality are non-existent, are mere illusory appearances like silver in the mother-of-pearl. As to its similarity with the jāgrat state adduced above, even that is not of much avail here, inasmuch as we have pointed out points of disparity— such as want of appropriate time and place—which preponderate over those of similarity. It has been also alleged that dream-objects are created by Īśvara; but this is untenable, for, in the words “The man that wakes when others sleep, dispensing all desires,”[3] the śruti also teaches that it is jīva who is the creator of the objects of dream-consciousness. Therefore the dream-creation is illusory.
+
+Where jīva lies in suṣupti. (Vedānta-sūtras, III. ii. 7 — 8.)
+(Question):—Regarding the suṣupti state, the śruti says:
+
+“Then he has entered into these nāḍīs.”[4]
+
+“Through them he moves forth and rests in the purītat”[5]
+
+“He lies in the Ākāśa which is in the heart.”[6]
+
+In these passages the śruti declares that in suṣupti jīva lies in the nāḍīs, in the purītat, and also in Brahman, here designated as Ākāśa. The question is, Is it separately or conjointly that these places—the nādīs, &c.,—constitute the seat of jīva in suṣupti?
+
+(Prima facie view):—They constitute the seat of jīva separately, each by itself, inasmuch as all of them severally serve the one purpose in view. When the śruti says “let a man sacrifice either with rice or with barley,” we understand that two alternatives are meant by the śruti, inasmuch as either one of them serves the one purpose of furnishing the sacrificial oblation. So also, the purpose to be served here being one and the same, namely, suṣupti, we should understand that three alternatives are meant here by the śruti; that jīva attains suṣupti in the nāḍis at one time, in the purītat at another time, and in Brahman at yet another time.
+
+(Conclusion):—We do not admit that they all severally serve one and the same purpose; for it is easy to shew that they serve distinct purposes. Now the nāḍīs serve as the paths by which the jīva who has been wandering in the sense-organs of sight, &c., may pass to Brahman dwelling in the heart. Hence the words of the śruti, “through them he moves forth,” shewing that nāḍīs are the means by which jīva passes. The purītat, the envelope of the heart, serves as an enclosure, like a bed-room, and Brahman forms the seat, like a bed-stead. Accordingly, just as one enters by the gateway and lies on a bed in a room, so jīva passes through the nāḍīs and lies in Brahman within the purītat. Distinct purposes being thus served by them severally, they conjointly constitute the abode of jīva in suṣupti.
+
+(Objection):—If jīva lies in Brahman during suṣupti, then how is it that we are not then conscious of their relation as such?
+
+(Answer):—Because they have become one, we say. When a pot of water is immersed in a reservoir of water, we do not see its existence as distinct from the reservoir; so also, we are not conscious of jīva, conditioned by the upādhi of antaḥ-karaṇa, as distinct from Brahman, inasmuch as he as wed as his enshrouding darkness is then merged in Brahman. It is for this reason that the śruti elsewhere speaks of jīva becoming one with Brahman during suṣupti: “With the Existent, my dear, he then becomes one.”
+
+Identity of jīva who sleeps and wakes. (Vedānta-sūtras, III. ii. 9)
+(Question):—Is the jīva who wakes from sleep necessarily the same as he who went to sleep? or, may he be a different one?
+
+(Prima facie view):—When a drop of water has been cast into the ocean, the identical drop cannot again be unfailingly aken out from the ocean; similarly when one jīva has been merged in Brahman during suṣupti, it is not possible that necessarily the identical jīva wakes from sleep. Therefore it may be that any one of the many jīvas wakes from sleep.
+
+(Conclusion):—As against the foregoing, we hold as follows: The two cases are not quite analogous. Tbe jīva is a conscious entity, and when he becomes merged in Brahman, he is still enveloped in his karma and avidyā; whereas when the drop of water is cast into the ocean, it is unenclosed by anything. When a glass, filled with the water of the Ganges and with its mouth covered, is thrown into the sea, the glass can be taken again out of the sea, and we can clearly identify the water of the Ganges therein contained. Similarly, the identical jīva may wake from sleep. Therefore the śruti says:
+
+“Whatever these creatures are here, whether a tiger, or a lion, or a wolf, or a boar, or a worm, or a midge, or a gnat, or a musquito, that they become again and again.”[7]
+
+Thatistosay, whatever bodies the tiger and other jīvas have severally occupied prior to sleep, the same bodies are occupied by those jīvas on waking after sleep. Neither can it be contendèd that the jīva who attains Brahman during sleep cannot again come into being, in the same way that the liberated one does not come into being; for, in the case of the former, the limiting upādhi still exists, so that when the upādhi starts up into being, the jīva must start up into existence. Therefore, when a jīva goes to sleep, it is the same jīva that wakes from sleep.
+
+Swoon is a distinct state of consciousness. (Vedānta-sūtras, III. ii. 10)
+(Question):—Is swoon (mūrchhā) comprehended in any one of the three states above referred to, or is it distinct from them all?
+
+(Prima facie view):—We are not aware of a state of consciousness distinct from jāgrat, svapna and suṣupti. Therefore, swoon is comprehended in one of those states.
+
+(Conclusion):—As it stands quite alone, we must admit that it is a distinct state. It cannot be included either in jāgrat or svapna, for, unlike these states, there is no consciousness of duality in it. Nor can it be included in suṣupti; because the two states appear to be quite different. When a man is asleep, his face is calm, his breath balanced, and his body motionless; whereas, in the case of one who is in a fit of swoon, the face becomes agitated, his breath is uneven, and his body shakes. It is true that swoon is not a state quite familiar to children and the like because it is not of daily occurrence like jāgrat and other states; still experts do know the state of swoon occurring on rare occasions and apply proper remedies. Therefore, it is a distinct state of consciousness.
+
+Elimination of foreign elements from jīva.
+Thus, in these four articles, the nature of the jīva—the ‘thou’ in “That Thou art”—has been divested of all foreign elements. In the first place, by shewing that the world of dream is an illusion, it has been shewn that though we are then conscious of pleasure, pain and agency, jīva remains free from attachment; and so far, the foreign elements have been eliminated from jīva’s nature. It has been further taught that this absence of all attachment in jīva’s nature is to be found in our own experience during sleep, because, it has been shewn that jīva becomes then one with Brahman. By shewing that the same jīva that goes to sleep wakes also from sleep, it has been impressed upon us that he is not impermanent. Lastly, by way of discussing the state of swoon, it has been taught that, though breathing and all other signs of life fail at death, it should not be supposed that jīva is then dead.
+
+[1]:
+
+Bṛ. Up. 4-3-10.
+
+[2]:
+
+Bṛ. Up. 4-5-10.
+
+[3]:
+
+Kaṭha. Up. 5-8.
+
+[4]:
+
+Chhā. Up. 8-6-3.
+
+[5]:
+
+Bṛ. Up. 2-1-19.
+
+[6]:
+
+Bṛ. Up. 2-1-17.
+
+[7]:
+
+Chhā. Up. 6-9-3.
+
+Having thus proved the existence of the Paramātman by referring to His presence in the body as jiva, the perceiver, the śruti, with a view to afford a further proof of His existence in the form of the objects of perception, now proceeds to teach that He has transformed Himself as the objects of perception.
+
+8. That having entered, both the being and the beyond He became, the definite and the indefinite, the abode and the non-abode, the conscious and the unconscious; both the real and the false did the Real become, and whatever else is here. That, they say, is the Real.
+
+Form and the formless.
+Having entered the creation, He became the being and the beyond, the corporeal and the incorporeal, form and the formless, mūrta and amūrta.
+
+All things from the Avyākṛta or Unmanifested Being down to the bodies are included in these two classes of objects, form and formless.—(S).
+
+Having entered in the form of the perceiver (bhokṭri) the bodies that were created, He then transformed Himself into the objects of perception, the being and the beyond, See. ‘The being’ refers to the visible objects, the three states of matter, namely, earth (pṛthvī), water (ap) and fire (tejas); and ‘ the beyond’ refers to the two invisible states of matter, air (vāyu) and ether (ākāśa). The Bṛhadāraṇyaka-upa-niṣad teaches, in the words “Form comprises this, what is distinct from air and from ether,”that the three states of matter other than air and ether, namely, earth, water and fire, are corporeal, and describes them as sat or the being, “this is the being air and ether being described as tyad or the beyond. Under these two categories are brought together all objects which are distinguished as the visible and the invisible. To these two categories should be added two other categories composed of their abhāvas or negations. Thus, Brahman transformed Himself into the four categories of things.
+
+These,—forms and the formless,—which, prior to creation, resided in the Ātman, undifferentiated in name and form, are (now, at the beginning of creation) differentiated by the Ātman dwelling within them. Though thus differentiated and spoken of as form and formless, they still remain one with the Ātman in time and place, and therefore He is said to have become the being and the beyond.
+
+The definite is that object which is distinguished from other classes of objects and from other objects of the same class, and known as existing at a particular time and a particular place; that which can be specifically pointed out “this it is.” What is opposed to the definite is the indefinite.
+
+The definite: What can be fully defined, as, this pot which is here before me with its body widely bulging out, which is made of clay, a tangible object capable of holding water. What is opposed to this is the indefinite, that which can be spoken of only in vague terms, as for example, the minute distinctions of a particular taste such as sweetness or of a particular odour, and so on; these cannot be fully described.
+
+These two, the definite and the indefinite, are only descriptive attributes of form and the formless respectively. Thus, form and the formless are respectively the definite and the indefinite, the visible and the invisible. So also they are the abode and the non-abode. Abode constitutes an attribute of form and the non-abode of the formless.
+
+The abode: the seat, such as the flower, sugar. That which is opposed to this is non-abode, that which dwells in another, such as odour and taste.
+
+Though “the beyond,” etc., are spoken of as the attributes of the formless, still they pertain to objects in the differentiated world, inasmuch as they are said to have come into being after creation. ‘The beyond’ denotes Prāṇa (vāyu or air), etc.; and these—namely, air and ether—are indefinite and also constitute the non-abode. Wherefore, these attributes of the formless pertain only to the category of the differentiated being.[1]
+
+The conscious and the unconscious.
+‘The conscious’ means the sentient beings, and ‘the unconscious’ the insentient objects such as stone.
+
+The real and the false.
+The real and the false: ‘The real’ here means the realities commonly so-called,—on account of the context: it does not mean the Absolute Reality, for
+
+Brahman, the Absolute Reality, is one alone. As to the real here refered to, it is only relatively so, what we commonly speak of as real. Water, for instance, is said to be real as compared with the mirage, which is illusory. ‘The false’ means the so-called unreal.
+
+That which never fails in our ordinary experience is veal, and what in our ordinary experience is erroneously ascribed is false. For example, the mother-of-pearl, a rope, a pillar, etc., are real; and when they are mistaken for silver, a serpent, a thief, &c., these latter are said to be false.
+
+The categories of things here mentioned stand for the whole universe, including these and other categories of being such as heat and cold, pleasure and pain, honor and dishonor, &c.
+
+The One Reality.
+(Question):—What is it that has become all this?
+
+(Answer):—The Real, the Absolute Reality.
+
+(Question):—What, again, is that Reality?
+
+(Answer):—Brahman, the subject of treatment here, wherewith this Book began in the words “Real, Consciousness, Infinite is Brahman.”
+
+The Creator became by avidyā all this which has sprung from avidyā. It is by denying all that is composed of “the being and the beyond” that the truth is presented to us in the sequel,—the truth that ‘I am Brahman,’ the truth that all duality is absent in the true Self. Because all that we speak of as existing and as not existing have their origin in ignorance (moha), the Lord of the World says also, “It is not said to be being or non-being.”[2] Be it known that it is the One Inner Self who, witnessing the mind’s manifestation and disappearance, is unfailing. Therefore there must exist that Supreme Brahman, by whose existence all creatures of avidyā, manifesting themselves as causes and effects, appear to exist. Whatever involves intelligent design presupposes an intelligent being, as for instance, a pot; so also, the subject of contention here—namely, the universe—involving as it does a complicate design, presupposes an intelligent being.—(S).
+
+Brahman transformed Himself as the universe made up of things classed as “the being and the beyond,” and so on. By this the śruti means to teach that Brahman must exist, as having transformed Himself in the form of the objects of perception, just as milk exists prior to its transformation as curd, &c.
+
+Brahman experienced by the wise.
+Because the one Brahman alone, who is called the Existence, became “the being and the beyond” and whatever else is included in the two categories of form and the formless,—in short, all that is comprised in the category of phenomena (vikāra), without any exception, there existing no phenomena of name and form outside Brahman,—therefore the knowers of Brahman say that all this is Brahman, the Real.
+
+Having established Brahman’s existence by inference, the śruti proceeds here to establish the same by an appeal to the experience of the wise.
+
+Whatever we see in this universe, whether it be the perceiver or the object perceived, it is not really the universe as such; but it is the never-failing Brahman. So say the wise. Wherefore it is wrong to say that Brahman does not exist, since His existence is a fact of wise men’s experience.
+
+The bearing of the present section.
+Now to shew the bearing of this section: The section started with the question, does Brahman exist or not? In answer to this question, it has been said that the Ātman “desired, many may I be!” And in accordance with this desire He emanated ākāśa and other things in the universe, comprising ‘the being and the beyond’ and so on; and entering the universe so created He became many, as the seer, as the hearer, as the thinker, as the knower. So that, we should understand that this Brahman—the very Brahman who is the cause of ākāśa, etc., He who dwells in all creatures, who lies hid in the highest heaven of the heart-cave, revealing Himself in all the cognitions of the mind, in all His specific manifestations (as hearer, seer, and so on),—does exist.
+
+Brahman, the self-cause.
+9. On that, too, there is this verse.
+
+Just as, in the case of the five sheaths described above, verses were quoted descriptive of the Self in the Annamaya-kośa, etc., so also, a verse is quoted here which speaks of the existence of the Innermost Ātman in all, by speaking, of the universe.
+
+[Anuvaka VII.]
+1. Non-being, verily, this in the beginning was. Thence, indeed, was the being born. That created itself by itself; thence is That the selfcause called.
+
+‘Non-being’ means the unmanifested Brahman, as distinguished from the universe with specific names and forms manifested;[3] it does not mean absolute non-existence. ‘This’ refers to the universe composed of specific names and forms. Prior to creation, this universe was Brahman Himself, here spoken of as ‘non-being’. Thence, from that Non-being,[4] was born the being, with specific names and forms distinctly marked.
+
+The universe composed of names and forms are in themselves non-existent, because they are not-Self. What is existent came, verily, from that One Existence, namely Brahman.—(S).
+
+Was the creation quite distinct from Him, as the son is distinct from the father?
+
+The śruti answers: That created itself by itself. Brahman spoken of as non-being, created Himself by Himself.[5]
+
+That one who is “Real, Consciousness, Infinite,” creates Himself by Himself into “the being and the beyond,” when associated with avidyā.
+
+This all-powerful Lord created all this by Himself: and therefore, the Mahātmans call Him as the well-doer (su-kṛta)—(S).
+
+Indeed there exists nothing—neither a material cause of the universe similar to clay, nor an efficient cause like the potter—over and above Brahman. On the contrary, Brahman takes the place of both.
+
+Such being the case, Brahman is called ‘su-kṛta,’ the Cause par excellence,[6] the self-cause. It is well known to the world[7] that Brahman is the independent cause, for, He is the cause of all.
+
+Those who are versed in the śāstras say that Brahman is an agent by Himself. On the other hand, the jīvas are not agents by themselves; they are impelled to act by the Antaryāmin, the Inner Ruler, as the following passages of śruti and smṛti show.”
+
+“Who from within rules the self.”[8]
+
+“He is thy Self, the Inner Ruler, the Immortal.”[9]
+
+“It is He who makes one do a good deed.”[10]
+</details>
+
 <details><summary>मूलम्</summary>
 
 देवेदमाकाशादिकारणं कार्यं सृष्ट्वा तदनुप्रविष्टमिवान्तर्गुहायां बुद्धौ द्रष्टृ श्रोतृ मन्तृ विज्ञात्रित्येवं विशेषवदुपलभ्यते । स एव तस्य प्रवेशः ; तस्मादस्ति तत्कारणं ब्रह्म । अतः अस्तित्वादस्तीत्येवोपलब्धव्यं तत् । तत् कार्यमनुप्रविश्य ; किम् ? सच्च मूर्तं त्यच्च अमूर्तम् अभवत् । मूर्तामूर्ते ह्यव्याकृतनामरूपे आत्मस्थे अन्तर्गतेन आत्मना व्याक्रियेते मूर्तामूर्तशब्दवाच्ये । ते आत्मना त्वप्रविभक्तदेशकाले इति कृत्वा आत्मा ते अभवदित्युच्यते । किं च, निरुक्तं चानिरुक्तं च, निरुक्तं नाम निष्कृष्य समानासमानजातीयेभ्यः देशकालविशिष्टतया इदं तदित्युक्तम् ; अनिरुक्तं तद्विपरीतम् ; निरुक्तानिरुक्ते अपि मूर्तामूर्तयोरेव विशेषणे । यथा सच्च त्यच्च प्रत्यक्षपरोक्षे, तथा निलयनं चानिलयनं च । निलयनं नीडम् आश्रयः मूर्तस्यैव धर्मः ; अनिलयनं तद्विपरीतम् अमूर्तस्यैव धर्मः । त्यदनिरुक्तानिलयनानि अमूर्तधर्मत्वेऽपि व्याकृतविषयाण्येव, सर्गोत्तरकालभावश्रवणात् । त्यदिति प्राणाद्यनिरुक्तं तदेवानिलयनं च । अतो विशेषणानि अमूर्तस्य व्याकृतविषयाण्येवैतानि । विज्ञानं चेतनम् ; अविज्ञानं तद्रहितमचेतनं पाषाणादि । सत्यं च व्यवहारविषयम् , अधिकारात् ; न परमार्थसत्यम् ; एकमेव हि परमार्थसत्यं ब्रह्म । इह पुनः व्यवहारविषयमापेक्षिकं सत्यम् , मृगतृष्णिकाद्यनृतापेक्षया उदकादि सत्यमुच्यते । अनृतं च तद्विपरीतम् । किं पुनः ? एतत्सर्वमभवत् , सत्यं परमार्थसत्यम् ; किं पुनस्तत् ? ब्रह्म, ‘सत्यं ज्ञानमनन्तं ब्रह्म’ इति प्रकृतत्वात् । यस्मात् , सत्त्यदादिकं मूर्तामूर्तधर्मजातं यत्किञ्चेदं सर्वमविशिष्टं विकारजातमेकमेव सच्छब्दवाच्यं ब्रह्माभवत् , तद्व्यतिरेकेणाभावान्नामरूपविकारस्य, तस्मात् तत् ब्रह्म सत्यमित्याचक्षते ब्रह्मविदः । अस्ति नास्तीत्यनुप्रश्नः प्रकृतः ; तस्य प्रतिवचनविषये एतदुक्तम् - ‘आत्माकामयत बहु स्याम्’ इति । स यथाकामं च आकाशादिकार्यं सत्त्यदादिलक्षणं सृष्ट्वा तदनुप्रविश्य पश्यञ्शृण्वन्मन्वानो विजानन् बह्वभवत् ; तस्मात् तदेवेदमाकाशादिकारणं कार्यस्थं परमे व्योमन् हृदयगुहायां निहितं तत्प्रत्ययावभासविशेषेणोपलभ्यमानमस्तीत्येवं विजानीयादित्युक्तं भवति । तत् एतस्मिन्नर्थे ब्राह्मणोक्ते एषः श्लोकः मन्त्रः भवति । यथा पूर्वेष्वन्नमयाद्यात्मप्रकाशकाः पञ्चस्वपि, एवं सर्वान्तरतमात्मास्तित्वप्रकाशकोऽपि मन्त्रः कार्यद्वारेण भवति ॥
@@ -5071,6 +10146,332 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+(within the heart). This one, indeed, enlivens (people). For, whenever an aspirant gets fearlessly established in this unperceivable, bodiless inexpressible, and unsupporting Brahman, he reaches the state of fearlessness. For, whenever the aspirant creates the slightest difference in It, he is smitten with fear. Nevertheless, that very Brahman is a terror to the (so-called) learned man who lacks the unitive outlook.
+
+Illustrative of this is this verse here:
+
+Asat vai idam agre āsīt, in the beginning all this was but the unmanifested (Brahman). By the word asat is meant the unconditioned Brahman as contrasted with the state in which distinctions of name and form become manifested. Not that absolute non-existence (the root meaning of the word, asat) is meant, for the existent cannot come out of the non-existent. Idam, this, standing for the manifested world possessed of the distinctions of name and form; agre, in the beginning—before creation; āsīt asat, was but Brahman that could be called asat. Tataḥ, from that—from that unconditioned; vai, indeed; sat that which is distinguished by manifested name and form; ajāyata was born. Is the effect entirely separated from that (cause), just as a son is from the father? The answer is being given negatively: Tat, that which is called the unconditioned (Brahman); svayam, Itself; akuruta, created; ātmānam, Itself. Since this is so, tasmāt, therefore; tat, that Brahman Itself; ucyate, is called; sukṛtam, selfcreator.footnote{Sukṛtam (standing for svakṛta) should mean self-created. But Śaṅkara takes it as a Vedic licence for self-creator"—A.G.} By virtue of being the cause of everything, Brahman is well recognised in this world as the self-creator. Or, since Brahman Itself created everything by virtue of Its being everything, therefore that very Brahman, which is the cause from the standpoint of virtue as well, is called sukṛta (merit).footnote{Sukṛta (lit. well done) means merit, which is one of the causes of creation.} At all events, whether the meaning of sukṛta be "merit" or it be the other one (self-creator) a cause which is related to the fruit etc. is familiarly known in the world as sukṛta. That universal recognition is possible only if there is an eternal consciousness acting as the cause. Hence, from the universal fact of the admission of sukṛta, it follows that Brahman exists.
+
+It exists because of this further reason. Of which reason? Since It is the source of joy. How is Brahman well known as the source of joy? The answer is: Yat vai tat sukṛtam, that which is known as the self-creator; rasaḥ vai saḥ, is verily the rasaḥ (a source of joy). Rasaḥ stands for anything that is a means for satisfaction, i.e. a source of joy, such as sweet and sour things which are well known to be so in the world. Hi, since, rasam labdhvā, begetting a thing of joy; ayam bhavati, one becomes, ānandī, happy. A nonentity is not seen in this world to be a cause of happiness. Inasmuch as those Brāhmaṇas (who have realised Brahman) are seen to be as happy as one is from obtaining an external source of joy—though, in fact, they do not take help of any external means of happiness, make no effort, and cherish no desire—it follows, as a matter of course, that Brahman is the source of of their joy. Hence there does exist that Brahman which is full of joyfootnote{Taking the expression, rasavat, to mean "like a juice, i.e a sweet thing" (instead of "full of joy"), the concluding portion may be} and is the spring of their happiness.
+
+Brahman exists because of this additional reason. Of which? Since such actions as exhaling are seen. This body, too, of a living being, exhales through that function of the vital force called prāṇa and inhales through that other called apāna. Thus are the body and senses, in their association, seen to perform their vital and organic functions. This achievement of unity for serving a common purpose is not possible unless there is an intelligence which is not a part of this conglomeration. For such is not the case anywhere else.footnote{Building materials themselves, for instance, do not erect a structure. A house stands there because somebody built it and yet did not form a part of it.} That fact is being stated: yat, if; eṣaḥ ānandaḥ, this Bliss; na syāt, should not be there; ākāśe, in the (supreme) space—that is lodged in the cavity of the heart; then in this world, kaḥ hi eva, who, indeed; anyāt, should inhale—should perform the function of apāna; or kaḥ prāṇyāt, who should exhale—should perform the function of prāṇa? Therefore that Brahman exists. People's happiness is caused by that very entity for whose purpose there are such activities of the body and senses, as exhaling etc., How? Eṣaḥ hi eva, this one—this supreme Self—indeed; ānandayāti (is the same as ānandayati), enlivens—people, in accordance with their merit. The idea is this: That very Self, which is Bliss by nature, is thought of as limited and diversified by people because of their ignorance.
+
+That Brahman exists as the cause of fear and fearlessness of the men of ignorance and knowledge (respectively). For fearlessness comes as a result of taking refuge in something that exists, whereas fear cannot cease by resorting to something that does not exist. How does Brahman become the cause of fearlessness? The answer is: Hi, since; yadā eva, at the very time that eṣaḥ, this one—an aspirant; etasmin, in this one—in Brahman. (Brahman) of what kind? Adṛśye: dṛśya is anything that is meant to be seen, that is to say, any modification; for a modification is meant to be perceived; what is not a dṛśya is adṛśya, i.e. changeless. In this adṛśye, changeless, that which is not an object of cognition. Anātmye, in the unembodied. Since It is imperceptible, It is incorporeal. Since It is incorporeal, It is aniruktam, inexpressible. Anything possessed of attributes can alone be expressed in words, and anything possessed of attributes is mutable, whereas Brahman is changeless, It being the source of all modifications. Hence, It is inexpressible. That being so, It is anilayanam: nilayana is a nest, refuge; anilayana is the opposite of that; It is not the sustainer. The meaning of the sentence is: (When) in that entity which is this changeless, unembodied, inexpressible, unsustaining Brahman, (the aspirant) vindate, gets; pratiṣṭhām, stability, Self-absorption; abhayam, in a fearless way. The word, abhayam (fearlessly), is used adverbially (to modify the verb vindate, gets); or it has to be changed in gender to abhayām fearless) to qualify the noun (pratiṣṭhām, stability). (When the aspirant gets this fearless stability in Brahman) atha, then; since he does not see then diversity that is the creation of ignorance and is the cause of fear, therefore, saḥ, he; abhayam gataḥ bhavati, becomes established in fearlessness. When he becomes established in his true nature, then he does not see anything else, does not hear anything else, does not know anything else. Someone gets afraid of someone else, but it is not logical that the Self should be afraid of the Self. Hence the Self is the source of fearlessness for the Self. There are Brāhmaṇas to be found who are free of fear from all quarters. This would be unjustifiable if Brahman, the protector from fear were not there, at the same time that the causes of fear persisted. Therefore, from the fact of noticing their fearlessness, it follows that Brahman exists as the source of that intrepidity. When does that aspirant reach fearlessness? When he does not perceive anything else and does not create any antaram, difference, in the Self, then he attains fearlessness. This is the idea.
+
+On the contrary, hi, since; yadā, when, in the state of ignorance; eṣaḥ, this one, the ignorant man; sees in this Self something, presented by nescience, like the vision of a second moon seen by a man suffering from the eye-disease called timira: and etasmin, in this, in Brahman; kurute, he creates; ut aram, even a slight; antaram, hole, difference--since the perception of difference is the cause of fear,footnote{Another reading is bhedadarśanaṁ eva hi antarakaraṇam—"the seeing of difference itself is the creator of difference".} it means that even if he sees the slightest difference—atha, then, because of that seeing of difference; tasya, for that soul that perceives difference; bhayaṁ bhavati, fear crops up. So the Self alone is the cause of fear for the ignorant man himself. The Upaniṣad states that very fact here: Tu, nevertheless; tat eva, that very Brahman; is bhayam, a terror; viduṣaḥ, to the man of (apparent) learning, who perceives difference: that very Brahman, when perceived through a sense of duality and called God, becomes a terror for the (apparently) learned man who knows thus, "God is different from me, and I am a worldly creature different from God," and who creates the slightest difference—(a terror) amanvānasyā, for that unthinking (learned) man, who does not view from the standpoint of unity. Accordingly, the man who does not realise the entity of the Self as one and undifferentiated is really unenlightened, though he may be learned. Anyone who considers oneself destructible becomes struck with fear at the very sight of a destructive agency. A destroyer (in the ultimate analysis) can be so, only if it is itself indestructible.footnote{The ultimate cause of fear must itself be indestructible, since a contrary supposition will lead to an infinite regress. And such an eternal agent is Brahman.} Now, if there be no cause of destruction, there should be no such fear in the destructible as issues from a perception of a destroyer. The whole world, however, is seen to be stricken with fear. Therefore, from the perceived fact of fear in the world, it follows that there does exist a terrifying thing which is an indestructible agency of destruction, because of which the world shudders.
+
+Expressive of this idea, too, there is this verse:
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+“In what way I am impelled by that unknown God residing in the heart, in that way I do.”
+
+Brahman, the Good Deed.
+Or, to interpret the passage in another way:—Because Brahman created all out of Himself, remaining one with the whole universe, therefore, as an embodiment of such a meritorious act (puṇya), Brahman, the Cause, is called ‘su-kṛta’ the good or meritorious act.
+
+‘Su-kṛta’ literally means that which is well done, a good act; it refers to the act of the Lord, not to the Lord Himself who is the agent. Even in common parlance, whatever is done by the master himself with effort, that alone is said to be well done, but not that which is done by the servants—(S).
+
+In either case, however, there exists, as is well-known in the world, what is here termed su-kṛta, that which brings about the effects (of former acts) etc., be it the Good Deed itself (puṇya), or the other one;[11] and this well-known truth can be explained only on the supposition that an Intelligent Eternal Cause exists. Accordingly, it being well-known that there exists an Independent Agent, or that there exists the Good Deed, we conclude that Brahman exists.
+
+[1]:
+
+but not to the Unmanifested Brahman, the Cause, who is also formless.
+
+[2]:
+
+Bhagavadgītā XIII. 12. The meaning of this as well as the śruti is, not that notliig exists, but that cause and effect, which are not constant, are not Brahman. —(A).
+
+[3]:
+
+The manifested universe being called sat or being.
+
+[4]:
+
+From the Cause.
+
+[5]:
+
+i.e. without being impelled by any one else, He made Himself as the universe—(V),
+
+[6]:
+
+The independent cause.—(Y).
+
+[7]:
+
+The world here refers to the sāsfcra or scriptures.
+
+[8]:
+
+Bṛ. Up. 3-7-22.
+
+[9]:
+
+Bṛ. Up. 3-7-3.
+
+[10]:
+
+Kau. Up. 3-8.
+
+[11]:
+
+namely, Brahman, the independent cause.
+
+To prove Brahman’s existence in yet other ways, the śruti teaches that Brahman is Bliss (Ānanda).
+
+Brahman, the source of the supersensuous pleasure.
+2. That one, verily, called the self-cause, He is the Flavour. Flavour, indeed, this one having got, blest becomes he.
+
+On the following ground also, Brahman exists.—On what ground?—Because He is the Flavour. Whence is Brahman known to be a Flavour? The śruti says: He who is known as the self-cause,—He is, verily, the Flavour. ‘Flavour’ in common parlance, means that which causes satisfaction, that which causes pleasure, i. e., an object which is sweet, acid, etc. Having got the Flavour, man here becomes blest or happy.
+
+Brahman who manifests Himself as ‘the being and the beyond’ is said to be the Supreme ‘Rasa’ or Flavour in this creation which in itself is destitute of flavour. Flavour means essence, the Immortal Brahman, the Bliss, the Joy. By this Flavour it is that the universe, which in itself is flavourless, appears to be flavoury. How, it may be asked, can this supersensuous Flavour be the Bliss? The śruti answers in the words “Flavour, indeed,” etc.—(S).
+
+In our experience no non-existent object is found to cause pleasure. Though possessing no external sources of happiness, the wise brāhmaṇas (devotees of Brahman) who do not work for happiness and who cheṛṣ no desire are found full of happiness as though they have obtained external objects of pleasure. To them, certainly, Brahman and Brahman alone is Flavour, the source of pleasure.
+
+These pure ones, the saṇmyāsins, those who have renounced all, attain supreme Bliss, which is supersensuous. In them, certainly, there must reign that Supreme Peace which thoroughly delights their minds; in them, certainly, we find all marks of delightful minds. In those who have realised the Self we find such outward symptoms of peace as we find in a man who, diseased with itch, sits near the fire scratching his body with his mind immersed in joy. This inference of Bliss is meant for those only who have not realised the true nature of the Bliss-Self; but, for those who have realised the true nature of the Self, it is a fact of immediate experience—(S).
+
+Therefore that One, the source of their bliss,—namely Brahman,—does exist, as flavour exists.
+
+Brahman is Flavour, because He is the source of the sage’s happiness, of his feeling that he has achieved all, and so on. Brahman is so called because He is to be tasted with love, relished in the knowledge—the state of mind—produced by the flavoury Vedāntic teaching. Brahman is indeed approached with love by all who seek the knowledge. Love for Brahman cannot arise if He were not of the nature of bliss. Hence the word ‘flavour’ points to Brahman being the Bliss itself. Against this it may be urged that those who seek to know Dharma approach it with love, though Dharma is not the Bliss itself. We answer thus: men do not indeed love Dharma for its own sake; they love it as the means by which to attain the bliss of svarga. On the contrary, Brahman is not a means to any bliss superior to Himself; so that, as the primary object of love, Brahman is the Bliss itself. Hence it is that we find the sage who, having realised the Flavour, is filled with joy and regards himself as blest. The sage does not possess the worldly objects of pleasure, such as flowers, woman, &c. He possesses only the Self, and does not regard other things, such as flowers, as a possession at all. The scripture says “Beyond the gain of the Self, there is nothing higher.”[1] Wherefore we should admit that Brahman exists as the Bliss which is the source of the happiness of the sage.
+
+Brahman is the source of activity and sensual pleasure.
+Further, with a view to shew that Brahman exists even as the source of our physical activity and sensual pleasure, the śruti proceeds to shew that Brahman is the cause of both:
+
+3. Who indeed could live, who breathe, should not this Bliss be in ākāsa? This verily it is that bestows bliss.
+
+For the following reason also Brahman exists.—For what reason? — Because of the breathing and other kinds of activity we see. Our body, for instance,[2] when alive, breathes up and down by the aid of prāṇa and apāna, the vital airs; and thus we see that vital functions and sensational activities are carried on by the body and the senses combined. This conjunction in mutual dependence for the benefit of one single entity is not possible in the absense of an Intelligence outside the combination; for, it is not found possible elsewhere.[3]
+
+So the śruti says: If in Akaśa—in the Supreme Ether, in the cave (of the heart),—this One, the Bliss, do not exist, who indeed in the world could breathe in and who could breathe up? Therefore there exists that One, namely, Brahman, whose enjoyment, indeed all the activities of the body and the senses as well as all the vital functions subserve; and it is He who causes the pleasure of (all beings in the) world.—Why so?—For, it is this One, the Supreme Self, who makes (all beings in) tbe world happy according to their merit (Dharma). The Supreme Self is the Bliss, which is revealed only in its limited forms to sentient beings on account of their avidyā or ignorance.
+
+This bliss, which the sentient beings in the world attain in different degrees according to their meritorious acts, reaches its culmination in the Infinite Bliss; and therefore there must be in existence that Supreme Bliss, that Flavour, which is the object of our absolute love.—(S).
+
+Akāsa: the text may be construed also to mean “should this one, the Ākāśa, the Bliss, exist not.” For the word “Ākāśa” literally means that which shines everywhere by itself, the self-luminous One. If this Bliss, the Self, previously spoken of as the Flavour, do not exist, whence then is the agent who within this body acts through the senses and breathes? The Ātharvaṇikas teach that Ātman is the agent who acts through the eye and other sense-organs:
+
+“He is the seer, toucher, the hearer, smeller, taster, thinker, knower, the agent, the conscious self, the Puruṣa.”[4]
+
+In common parlance, birth and death being found concomitant with the presence and the absence of the vital air in the body, the ignorant believe that prāṇa itself, the vital air, is the Self. Relying on this belief, Bālāki[5] regarded prāṇa as the Self and argued with Ajātaśatru who held that Brahman was the Self. Accordingly, with a view to remove the illusion that it is prāṇa that sees and does other acts, the śruti here separates prāṇa from the real Self, in the words “who could breathe?” In the absence of the Bliss-Ātman, who is to do the act of breathing by means of prāṇa? That prāṇa is a mere instrument while the Self is the agent is also clearly taught in the Uṣasti-Brāhmaṇa:
+
+“He who breathes by prāṇa, He is thy Self and within all”[6]
+
+It is true that the Bliss-Ātman who is devoid of all attachment, cannot in Himself be the agent of the acts done through 1 he senses &c.; still, He can be the agent when associated with the upādhi of the Vijñānamaya-kośa. Therefore, as the cause of all activity, Brahman does exist. It is this Bliss-Ātman, the cause of all activity, who bestows pleasure on all beings. On obtaining an object of desire, the mind withdraws its attention from the object, and, turning inwards before the rise of a desire for another object, it enjoys the Bliss of the Inner Self (Pratyagātman). This is what is usually called sensual pleasure. 'This truth is known only to the people who are endued with discrimination. Thus we should admit that Brahman exists, as the source of this sensual pleasure.
+
+[1]:
+
+Āpastāmba-Dharmasūtrā, 1–22–2.
+
+[2]:
+
+as well as the bodies of the Devas or Cosmic Intelligences.
+
+[3]:
+
+For instance, earth, timber and other materials out of which a house is built, do not combine together without an intelligent being, quite outside them all, who is to occupy the house as its lord.
+
+[4]:
+
+Praśna. Up. 4-9.
+
+[5]:
+
+Vide. Bṛ. Up. 2-1.
+
+[6]:
+
+Bṛ. Up. 3-4-1.
+
+The purpose of the sequel.
+Arguments for the existence of Brahman have been clearly stated.[1] The śruti now proceeds to answer the questions “Whether does any one who knows not, departing, go to that region? Or does any one who knows, departing, attain that region?” It is indeed the man of wisdom that reaches Brahman, in whom there is no fear, but who is the source of fear; for, the tamas, the darkness of ignorance, is the only obstacle to the attainment of Brahman; and certainly there exists no other obstacle. Whatever obstacle there may exist, it is caused solely by avidyā, and therefore avidyā alone prevents the attainment of liberation (mokṣa). Though the True Self within is the witness of avidyā, i.e., though Avidyā itself exists to us only as witnessed by the True Self within, whose light ever shines and never sets, still He is screened by avidyā; and this is due to the power of avidyā. The question as to why the ignorant one does not attain Brahman who is present in both the wise and the ignorant alike would arise only if it be held that Brahman could be attained without knowledge: but no such question could arise when we hold that knowledge alone leads to the attainment of Brahman, by removing avidyā, the cause of saṃsāra. We do not indeed deny that Brahman, who is the Self of all and is therefore present in the ignorant as well as the wise, is in fact attained as such by both alike. We have already said[2] that, inasmuch as Brahman is the very Self of all, knowledge leads to the attainment of Brahman—who in Himself is ever present in us—by way of removing ignorance (avidyā). Accordingly the śruti now tries, in the following passage, to prove with great assiduity this truth, that it is the wise man, not the ignorant one, who attains Brahman.—(S).
+
+The question as regards the ignorant man attaining or not attaining Brahman, though first in order, is for the moment set aside inasmuch as there is much to be said about it. The śruti first removes the doubt as to the wise man’s attainment of Brahman.
+
+Even as the cause of the ignorant man’s fear and the wise man’s fearlessness, Brahman exists. It is only by resorting to an existing being that one can attain fearlessness. Cessation of fear cannot accrue from resort to a non-existent being.—How is Brahman the cause of fearlessness?—The śruti proceeds to answer:
+
+True knowledge leads to fearlessness.
+4. When in truth this (soul) gains fearless support in Him who is invisible, selfless, undefined, non-abode, then has he the Fearless reached.
+
+When the aspirant finds his support in Brahman without fearing, i.e., when he finds that Brahman is his own Self, then, he attains fearlessness, inasmuch as he perceives in Him no duality[3] generated by avidyā, the cause of all fear.
+
+Brahman’s real nature.
+(Question):—Of what nature is Brahman?
+
+(Answer):—He is invisible, &c....
+
+Invisible: Visible means what is capable of perception, i.e., a phenomenon (vikāra); every phenomenon subserves perception. Brahman is not visible, i.e., He is not a phenomenon, no object of perception. Self-less: formless, having no body. Because Brahman is invisible, He is formless. Because He is selfless, He is undefined. It is only a viśeṣa, a specific or particular thing, that can be defined; and every particular is a phenomenon (vikāra). But Brahman is not a phenomenon, because He is the source of all phenomena. Whence He is undefined. Because such is Brahman, He is the non-abode. He is no abode or substratum of attributes. This is tantamount to saying that Brahman is devoid of all attributes of the objects of creation.
+
+According to the common usage, perception means the consciousness of objects obtained through any of the senses; and in interpreting the scripture we are to understand its words in accordance with their common usage. The visible or perceptible is a thing which possesses individuality; for, an individual or particular object alone can be an object of perception. Neither the Eternal Consciousness nor mere negation (abhāva) can be an object of perception. Brahman has nothing that is perceptible in Him and is therefore invisible. Self (in ‘selfless’) means what can be imagined to have self-existence, i.e., the universal (sāmānya) running through the particulars which are perceptible. Having no existence in itself, it exists to us only through the particulars. Selfless therefore means devoid of universal.—(S).
+
+Or,—the visible or perceptible means the universe we perceive in the waking state—which is usually regarded as the perceptible,—the physical body, the Annamaya-kośa, the Virāj, the universe composed of the physical compounded or quintupled matter. The self in (self-less) refers to the Prāṇamaya, Manomaya, and Vijñanamaya kośas, which are all subservient to the Self; that is, it refers to the subtle body, the Sūtrātman, the universe composed of subtle, uncompounded, or unquintupled matter. Then remains the fifth one, the Ānandamaya-kośa, the repository of the experiences resulting from the other kośas, the jiva, the semblance of the One Consciousness, and this is here spoken of as defined. Brahman the Supreme is undefined, transcending the Ānandamaya, beyond the cause and the effect, the Pure Consciousness, referred to by the word ‘Thou’ in ‘That, Thou art.’—(S).
+
+The abode means the unknown, the cause of the five sheaths, wherein the universe is merged (at pralaya) and whence the submerged universe come into being (at the time of creation). The non-abode means Brahman beyond the Cause, referred to by the word ‘That,’ the One who is Eternal, Pure, Intelligent and Free, and identical with the one referred to by ‘Thou.’—(S).
+
+Or, these negative epithets such as ‘invisible’ are meant to deny what has been above spoken of as ‘the being and the beyond,’ and so on. It was said that Brahman became ‘the being and the beyond’; and from this one may suppose that the universe actually exists in Brahman. The removal here of this idea which is uppermost in the mind of the student is quite in its proper place. The two categories, namely, forms and the formless, have been spoken of as ‘the being and the beyond,’and so on; and it is the denial of these that is here meant, inasmuch as the śruti elsewhere makes the same denials. In this case we should understand ‘abode’ as meaning—not the Primary Cause, but—the antaḥ-karaṇa, the abode of all tendencies (vāsanās), inasmuch as the denial of the Primary Cause is included in the denial of ‘the formless.’ Thus, these being denied, one can directly see what is Brahman’s real nature.—(S).
+
+I'or a firm knowledge of the Self it will not do merely to get an idea of what the Self is in Himself. The mind (buddhi) being drawn away from the Self when it is engrossed in the being and the non-being—in the not-self, in the objects of the external world, in causes and effects— the śruti denies the being and the non-being and thereby diverts the mind from them and causes it to dwell firmly in the Inner Self.—(S).
+
+Brahman is the Self.
+By denying the visible, the śruti means to teach that the Inner Self is one with Brahman, that Brahman is no other than the Self. How can anything other than the Self be absolutely real? Neither negation nor an illusory phenomenon is conceivable except through association with the Absolute Reality, the Immutable Eternal Consciousness—(S).
+
+Brahman here described as invisible is in reality identical with the Self. It is because of this identity, that the śruti which starts with the words “The Knower of Brahman reaches the Supreme,” concludes[4] with the words “when this soul gains his support in Brahman” etc. When a man intuitively perceives Brahman who is beyond perception, etc., ī. e,, when one realises the identity of the Self and Brahman by direct intuition “I am Brahman,” then, at that very moment, he is free from avidyā and attains the Supreme, the Fearless. The words “gains his support” shew that this passage refers to Brahman, who has been described as “Brahman, the tail, the support”—(S).
+
+The four epithets beginning with ‘invisible’ qualify Brahman. He is invisible, cannot be reached by the senses. As having no specific marks He is unknowable through inference. Though the three bodies are the specific mark of jiva, as creatorship is of the īśvara, there are no specific mark or marks through which the real nature of Brahman transcending the universe can be inferred. Brahman cannot be fully described. There is no word that can denote the real nature of Brahman. Thus, Brahman cannot be reached through perception, inference and revelation. Brahman is therefore of a different nature from the whole universe of effects. Further, He is abodeless, inasmuch as the śruti speaks elsewhere of Him as being “established in His own greatness.”[5] Though the Primary Avidyā cannot likewise be known through perception, inference or revelation, still, as it abides in Brahman, it is distinguishable from Him who has no abode. When the aspirant of Brahmavidya attains the firm conviction that this Brahman—the Brahman whose existence has been established and whom one can realise in one’s own experience—is identical with his own Self, then he attains Liberation, a state in which there is no fear of birth and death. His Liberation is coeval with knowledge: he attains Brahman at the very moment he knows Him,—a truth to which all sages bear testimony.
+
+When the aspirant finds that Brahman is his own Self, he attains fearless state. For, then he is established in his True Self; then he sees nothing else, hears nothing else, knows nothing else. Indeed one’s fear arises from some one else; it is not right to say that one’s fear arises from one’s own Self. Therefore it is something outside the Self that causes fear to the Self. Despite the sources[6] of fear existing all around, the brāhmaṇas,—those who have known Brahman,—are found to be afraid of none anywhere. This cannot be explained in the absence of Brahman affording to them shelter from fear. Because we find them fearless, we conclude that Brahman does exist as the cause of their fearlessness.
+
+(Question):—When does the aspirant attain the Fearless?
+
+(Answer):—When he sees nothing else. When he sees no duality in the Self, then he attains the Fearless.
+
+Knowledge of duality causes fear.
+Now the śruti proceeds to explain clearly how the ignorant man, departing hence, does not reach the Supreme Goal.—(S).
+
+The doubt regarding the wise man having been removed by the śruti asserting that he attains Brahman, the śruti proceeds now to remove the doubt regarding the ignorant man, by asserting that he does not attain Brahman.
+
+5. When indeed this (soul) makes in this One even the smallest break, then for him there is fear.
+
+When, on the contrary, in the state of ignorance, the ignorant man sees ‘in this One,’ in the Atman, in Brahman, things set up by avidyā, as the timira- affected eye sees a second moon, when he sees even the smallest difference,—to make difference means to perceive it—then, because of that perception of difference, there is fear for the perceiver of the difference. Thus the Self is the cause of the Self’s fear.
+
+Duality is a creature of avidyā.
+Because ignorance makes what is ever attained appear as unattained, therefore, the śruti has emphatically asserted that the wise man alone attains Brahman. Such being the case, the ignorant cannot attain Him, the Īśvara; for, when screened by avidyā, what is actually attained becomes unattained. Though the One Self who transcends the visible ever remains one with Brahman, He is deceived by avidyā. Just as by ignorance one thinks an object in hand as unattained, so also, by ignorance one does not attain Brahman, one’s very Self. By ignorance, man separates himself from the One Consciousness, and regards himself as doer and enjoyer, in the same way that, by illusion, a rope itself becomes a serpent. On account of ignorance he makes a distinction between himself and Brahman, as the knower and the known, and regards that the Īśvara, the Lord, is one being and that he himself is another being, quite powerless. Thus making a distinction where there is no distinction, he comes by the evil of fear which arises from that distinction. Though in fact he has no cause of fear, still he imagines, through ignorance, the One Self as many, and is afraid of Him. Fear arises when there is a second object, as the śruti itself has loudly declared elsewhere “From the second, verily, fear arises.”[7]—(S).
+
+There is no real distinction of any kind between jīva and Brahman; and therefore when the man of the world sees the smallest difference between them, when he sees that Brahman is in any way distinct from himself, then he is subject to the fear of birth and death, as the śruti elsewhere says:
+
+“From death to death he goes who here below sees seeming difference.”[8]
+
+“Whosoever looks for Brahman elsewhere than in the Self shall be abandoned by Brahman.”[9]
+
+Now one may suppose that a person who has mastered the ritualistic section of the Veda, or a person who has realised the Saguṇa or Conditioned Brahman by contemplation, attains liberation in virtue of the knowledge he possesses, in the same way that the knower of the Nirguṇa or Unconditioned Brahman attains liberation by his knowledge. This supposition is removed by the śruti in the following words:
+
+6. That, verily, is fear to the knower who does not reflect.
+
+Because the Lord is the source of fear to him who imagines himself to be subject to His control and distinct from Him, therefore the very Brahman in whom there is nothing to cause fear becomes the source of fear. Ah! None lies beyond the power of avidyā which causes fear even to Brahman whom Agni and other Devas fear. The Divine Lord is fearless and causes fear even to the Lords; even in Him avidyā generates fear. Nothing is beyond its scope.—(S).
+
+Brahman, whom having known, the wise man attains fearlessness,—the very Brahman who thus causes fearlessness forms the source of fear to the Self owing to ignorance. That One who is invisible, etc., and in whom there is nothing to fear, proves, when screened by ignorance, when He becomes subject to the control of avidyā, a source of fear to Himself. If the knower of Brahman should, by ignorance, separate the Inner Self from Brahman to so small an extent as the tip of the hair, then his very Self proves a source of fear to himself—(S).
+
+Brahman’s Existence as the source of fear.
+Brahman Himself is the cause of fear to him who sees distinction, who thinks “The Lord is distinct from me; I am distinct from Him, a being of the world (saṃsāra).” When thus regarded as distinct, Brahman causes fear to him who makes the smallest distinction, not seeing the identity. Therefore, though knowing, yet ignorant is that man who sees not the one True Self that is identical with himself. It is by perception of the cause of distinction that one cherishes fear, regarding oneself as liable to destruction.[10] It is he alone who is not himself destructible that can be the cause of destruction.[11] In the absence of the Cause of all destruction who is not Himself liable to destruction, it would be hard to account for fear, which can arise only when the cause of danger is seen. In point of fact there is fear in the whole world. Wherefore, as there is fear in the world, we understand that there must certainly exist He who is the Cause of fear, who, being Himself indestructible, is the cause of all destruction, and of whom the whole world is afraid.
+
+The non-dual Self.
+The passage admits of another interpretation:—Brahman is the source of fear to the unreflecting knower of Brahman, to him who thinks that he has known Brahman, who regards Brahman as knowable by him and therefore distinct from himself. The True Self who is one with Brahman is neither the knower nor the knowable; and therefore, to regard oneself as the knower is an illusion, in the same way as it is an illusion to regard the mother-of-pearl as silver; and a person who so regards himself is therefore said to be unreflecting. The śruti says:
+
+“He thinks of It, for whom It passes thought.”[12]
+
+“Other than known is That, beyond the unknown too.”[13]
+
+These passages mean:—It is quite distinct from the knowable, It is quite distinct from the unknowable; It is distinct from the knowable and the knower. It is words and nameable things that become either known or unknown. They are insentient and subject to transformation. So, too, is the knower of the known, the knower being a particular transformation of the mind (antaḥ-karaṇa with semblance-consciousness in it). But Ātman who is pure Consciousness cannot be the known or the unknown or the knower; otherwise He could not be one with the Immutable, Non-dual Brahman. Having separated the Self from the known and knowledge as also from the knower, which are all set up by ignorance, and having also separated Him from the unknown, from ignorance and the ignorant, one should know “I am Brahman” as taught in the śruti.—(S).
+
+He who does not know the real nature of Brahman sees distinction between himself and Brahman, and therefore Brahman is the source of fear,—the fear of saṃsāra, of birth and death—as well to him (who knows the Conditioned Brahman) as to him who is quite ignorant. He does not attain liberation.
+
+Brahman as the Ruler of the Universe.
+To confirm the assertion that there is fear for him who has no knowledge of the real nature of Brahman, though he may possess other knowledge, the śruti quotes a verse:
+
+7. There, too, there is this verse.
+
+[Anuvaka VIII.]
+1. From fear of Him does Wind blow, from fear of Him does Sun rise, from fear of Him Agni and Indra (act) and Death the fifth does run.
+
+Wind and others here mentioned, who are very noble beings and lords in themselves, discharge their respective functions of blowing and the like, which involve much trouble, according to a certain law. This, their regular discharge of their respective functions, is possible only when there is a Ruler outside them. Therefore, we conclude that there is Brahman, their Ruler, of whom they are afraid, and from fear of whom they perform their functions like the servants of a king.
+
+For want of the knowledge of unity described above, even the lords of lords do their respective acts, afraid of Brahman, the true Inner Self. Wind and others here mentioned are very powerful beings, self-reliant, full of physical strength and very mighty. They are still afraid of Brahman and discharge their respective functions from fear.—(S).
+
+He who has in a former birth done very noble acts and practised a lofty contemplation is born in this birth as the Wind-God. Though endued with such greatness, and though he is a God, he is ever unweariedly engaged in the act of blowing, from fear of Brahman, the Antaryāmin,—of Him who rules all from within. So, too, do the Sun, Agni and Indra, perform their respective functions. Death is the fifth God, in reference to the four gods already mentioned. He runs always here and there towards those living beings whose life-period has been over, with a view to kill them. Though the Unconditioned Brahman, who in Himself is without attachment, cannot be the cause of fear, still, when associated with the upādhi of māyā, He may, as the Antaryāmin, be the cause of fear, as the Vārtikakāra says: “He, conditioned by Tamas or Avidyā, is the Ruler of the universe, which is subject to rule.” Elsewhere the śruti says:
+
+“Who rules the air within, He is thy Self, the Ruler within, the Immortal.”[14]
+
+“By the command of that Imperishable, O Gārgī, sun and moon stand apart.”[15]
+
+That Brahman is the Cause of fear, the Regulator, the Ruler from within, is settled in the following disquisition:
+
+(Vedānta-sūtras. I. ii. 5.)
+
+(Question):—In the Bṛhadāraṇyaka-Upaniṣad, Yājña-vafkya said to Uddālaka as follows:
+
+“He who dwells in the earth and within the earth, whom the earth does not know, whose body the earth is, and who rules the earth within, He is thy Self, the Ruler within, the Immortal”[16]
+
+Now the question arise?, who is the Ruler of the universe, comprising the earth, etc.? Is it the Pradhāna, or Jīva, or the īśvara?
+
+(Prima. facie view):—Being the material cause of the whole universe, the Pradhāna may be supposed to be the Ruler of its emanations. Or, jīva may be the ruler, for, it is he who has done acts of merit and sin (dharma and adharma); and these acts bring the universe into existence so that their fruits may be reaped through that universe. Being thus the creator of the universe through his acts, jiva may be its ruler.
+
+(Conclusion):—As against the foregoing, we hold as follows: In the words “He is thy Self, the Ruler within, the Immortal.........” the śruti teaches that the Ruler is one with jīva and immortal. So, as the śruti teaches that He is the Inner Ruler of the earth, the mid-air and all things, we learn that He is all-pervading. For these reasons, the Parameśvara, the Supreme Lord, is the Ruler. The Pradhāna cannot ba the Ruler, inasmuch as the śruti speaks of the Ruler as the seer and hearer, “Unseen, He is the seer; unheard, He is the hearer.”[17] The insentient Pradhāna cannot be a seer or a hearer. Neither can jīva be the ruler, as he is classed among the ruled: “who, being Avithin, rules the self.”[18] Wherefore the Supreme Lord is the Antaryāmin, the Inner Ruler. From this it will be seen that it is the ignorant alone who has to fear, not he who knows the Real.
+
+[1]:
+
+in chapters II—VIII.
+
+[2]:
+
+Vide ante pp. 207-208.
+
+[3]:
+
+i.e., He does not perceive duality as real; for, it is admitted that even the wise man does perceive duality which, however, he regards as unreal.—(V).
+
+[4]:
+
+Thus shewing that to know Brahman is to gain Him, which will not hold good unless Self and Brahman are identical. None but the Self can be gained by mere knowledge.—(A).
+
+[5]:
+
+Chhā. 7-24-1,
+
+[6]:
+
+Such as serpents, tigers, &c.
+
+[7]:
+
+Bṛ. 1-4-2.
+
+[8]:
+
+Kaṭha. Up. 4-10
+
+[9]:
+
+Bṛ. Up. 2-4-6.
+
+[10]:
+
+It is indeed he who believes that Paramesvara will destroy him or cast him into the hell that has any reason to fear.—(A).
+
+[11]:
+
+To say that the Cause of destruction is destructible involves the fallacy of infinite regress (anavasthā),and therefore the cause of all destruction is eternal and cannot be other than Brahman.—(A).
+
+[12]:
+
+Kena. Up. 2–3.
+
+[13]:
+
+Ibid. 1–3.
+
+[14]:
+
+Bṛ. Up. 3-7-7.
+
+[15]:
+
+Ibid. 3-8-9.
+
+[16]:
+
+Op. cit. 3-7-3.
+
+[17]:
+
+Bṛ. Up. 3-7-23.
+
+[18]:
+
+Ibid. 3-7-22.
+
+The purpose of the sequel.
+In Chapters II—IX, all the questions have been answered. In the words “he attains all desires together,”[1] it has been said very concisely that the knower of Brahman attains all objects of desire at once; and it has been also said—in the words “That One, verily, is the Flavour,”[2]—that Brahman is Bliss. With a view to establish these two propositions the śruti starts an enquiry.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5649,6 +11050,278 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Bhīṣā, through fear; asmāt, of Him,; vātaḥ pavate, (the god of) Wind blows. Bhīṣā, through fear; udeti, rises; sūryaḥ, the Sun. Bhīṣā asmāt, through fear of Him; dhāvati, runs; agniḥ, ca Indraḥ ca, Fire as also Indra; (and) mṛtyuḥ pañcamaḥ, Death, the fifth. Since Wind etc., greatly adorable and lordly though themselves they are, engage regularly in such highly strenuous works as blowing, it is reasonable to conclude that this is possible on the supposition of a ruler because of whom they have their disciplined activity. Since they engage in their duties out of fear of this Brahman, just as servants do out of fear of a king, therefore, Brahman does exist as their ruler as a terrifying entity.
+
+And that Brahman, the source of fear, is Bliss. Eṣā bhavati, this is; a mīmāṁsā, evaluation; ānandasya, of the Bliss, that is the aforesaid Brahman. What is there to be assessed about the Bliss? The answer is: The Bliss can be studied thus from this point of view; whether It arises from the contact of subject and object, as is the case with worldly bliss, or whether It is natural. As to that, the worldly bliss attains excellence owing to a concurrence of external and internal means. The bliss, thus attained, is being instanced here as an approach to the Bliss that is Brahman; for through this familiar bliss can be approached the Bliss that is comprehended by an intellect, free from objective thought. Even worldly bliss is a particle of the Bliss that is Brahman, which becomes transmuted into impermanent worldly bliss, consequent on knowledge becoming covered up by ignorance, and ignorance becoming successively thicker according as the individuals, starting with Hiraṇyagarbha, think diversely of this Bliss under the impulsion of the result of their past actions and in conformity with their past contemplations. Again, according as ignorance and desire become attenuated, that very Bliss appears to the vision of one, who is learned, versed in the Vedas, and free from passion, as rising higher and higher a hundredfold each time, in the planes starting with that of the man-Gandharvas, till the bliss of Hiraṇyagarbha is reached. But when the division of subject and object is eliminated by enlightenment, there is only the all-pervading and intrinsic Bliss that is one without a second. In order to impart this idea, the text says: yuvā syāt etc.
+
+Yuvā, a youth—one in the prime of life. Sādhu yuvā is an adjective of youth, and means one who is both young and good. A youth may be bad, and a good man may not be young. Hence the specification, "Suppose there is a young man who is a good youth." Adhyāyakaḥ, is one who has studied the Vedas. Āśiṣṭhaḥ, the best ruler or the quickest in action. Dṛḍhiṣṭhaḥ, most hardy (i.e. having all the senses intact). Baliṣṭhaḥ, strongest. (Suppose the youth is) blessed with such physical accessories. (And let there be) tasya, for him, iyam sarvā pṛthivī, this whole earth; pūrṇā filled, enriched; vittasya, (should rather be vittena), with wealth—with seen objects that are meant for enjoyment, and unseen objects that follow from karma. The idea is that he is a king ruling over the earth. Saḥ, the joy that he has; is ekaḥ mānuṣaḥ ānandaḥ a single human bliss—a unit of the highest human bliss. Te ye śataṁ mānuṣāḥ ānandāḥ, that human bliss multiplied a hundredfold; is saḥ ekaḥ manuṣya-gandharvāṇām ānandaḥ, a unit of the bliss of the man-Gandharvas. The happiness of man-Gandharvas becomes a hundred times better than that of man. Man-Gandharvas are those human beings who become Gandharvas through some special karmas and meditations. As they are possessed of the power of disappearance etc., being endowed with subtle bodies and senses, so obstacles in their way are few, and they have the power to resist obstacles and have a wealth of accessories. Therefore, a man-Gandharva will have mental tranquillity inasmuch as he remains unopposed and can repel opposition. From the progress of that tranquillity follows a progressive expression of Bliss. Thus it stands to reason that in proportion to the betterment of tranquillity on the succeeding planes as compared with that on the preceding ones, the excellence of bliss also progresses a hundredfold. The man free from desire has not been taken into consideration at the initial stage with a view to showing that the bliss of one, who observes Vedic duties and is untouched by desire for the enjoyment of human objects, is a hundred times higher than the human bliss and is comparable to that of a man-Gandharva. Devotion to Vedic duties and sinlessness (Bṛ. IV. iii. 33) are implied by the two terms "learned" and "young and good". These two qualities are, indeed, common to all the planes. But desirelessness has been treated distinctively in order to demonstrate the superiority and inferiority of bliss independently of the superiority and inferiority of objects. Thus since happiness is seen to improve a hundredfold proportionately with the advance of desirelessness, it is treated here with a view to enjoining dispassionateness as a means for the attainment of supreme Bliss. The rest has been already explained.
+
+Deva-Gandharvāḥ, divine-Gandharvas, are so from their birth. The term ciralokalokānām, of those whose world lasts for ever, is an adjective of pitṝṇām, of the manes, the manes being so qualified since their world lasts (relatively) for ever. Ājāna is the world of the gods; those who are born there—born in the regions of gods as a result of special rites prescribed by the Smṛtis—are the Ājānaja gods. The karmadevāḥ are those who reach the gods by mere Vedic karma, such as Agnihotra etc. The devāḥ, gods, are those who are thirty-three in numberfootnote{Eight Vasus, eleven Rudras, twelve Ādityas, Indra, and Prajāpati.} and receive oblations. Indra is their lord. His preceptor is Bṛhaspati. Prajāpati is Virāṭ who has the three worlds (earth, heaven, and intermediate space) as his body.footnote{Commentary on Bṛ. III. iii. 2.} Brahmā pervades the whole universe as the cosmic and individual persons. This Brahmā is Hiraṇyagarbha in whom all these varieties of bliss become unified, and in whom reside virtue as the cause of that bliss, consciousness of that bliss, and dispassionateness of the highest order. This bliss of His is directly perceived everywhere by one who is versed in the Vedas, free from sin, and unsullied by desire. Hence it is inferred that these three qualities are the means (for the attainment of Bliss). Of these, Vedic learning and sinlessness are invariable (in all the planes), whereas desirelessness improves; and hence the last is known to be its best means. The Bliss of Brahman that is perceivable on the perfection of desirelessness and is also open to the direct vision of one who follows the Vedas, that supreme Bliss, a particle or a bit of which forms the bliss of this Brahmā, in accordance with the Vedic text, "On a particle of this very Bliss other beings live" (Bṛ. IV. iii. 32), is that very Bliss from which all this bliss has separated like spray from the sea and into which it gets united again. It is the natural supreme Bliss, and in It there is no bifurcation of the joy and the enjoyer, since It is non-dual.
+
+The result of this evaluation is being concluded here:
+
+Expressive of this there occurs this verse:
+
+He who, after projecting all the creation—beginning with space and ending with the body made of the essence of food—entered into it and is lodged in the supreme space within the cavity of the heart, is here indicated by the words saḥ yaḥ, He who. Who is He? Ayam puruṣe yaḥ ca asau āditye, He is in the human person, and He is the same as resides in the sun. The supreme Bliss, that has been indicated as directly perceptible to the follower of the Vedas, and on a particle of which subsist all the beings, worthy of joy—counting from Brahmā—that supreme Bliss is being described as "He is the same as resides in the sun". He is one in the same sense that the space in a pot, standing separately, is one with space (as such).
+
+Objection: In the matter of describing that Bliss, the corporeal soul should not be referred to in general terms by saying, "He that is in the human person", rather it is proper to indicate that soul by saying, "And He that is in the right eye" (Bṛ.II.iii.5, IV.ii.2, V.v.2.), that being better known.
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+Is Brahman’s Bliss inherent or generated?
+2. This is the enquiry concerning bliss.
+
+Brahman, the Source of fear, is Bliss.[3] Here follows the enquiry concerning Brahman the Bliss.
+
+(Question):—What is there concerning Bliss which has to be inquired into?
+
+(Answer):—The question concerning bliss which has to be settled by enquiry is this: Is (Brahman’s) Bliss generated by the contact of the subject and the object like the worldly pleasure, or is it inherent in Him?
+
+In other words: Is it generated by the contact of the senses and sense-objects like the worldly pleasure? Or, is it quite independent of all external means?—(S).
+
+Brahman’s Bliss to be comprehended through sensual pleasure.
+The enquiry that follows here is treated of by the śruti elsewhere. The Bṛhadāraṇyaka-Upaniṣad has discussed at great length and determined the nature of Bliss in the section which begins as follows:
+
+“If a man is healthy, well accomplished, and lord of others, surrounded by all human enjoyments, that is the highest blessing of man.”[4]
+
+‘Healthy’ means sound in body and the senses; ‘well-accomplished’ means possessed oī knowledge and other such attainments.
+
+Now the highest worldly pleasure is occasioned by the combination of the necessary external means and personal accomplishments, and this is here pointed out for a comprehension of Brahman’s Bliss. It is, of course, through this bliss which is familiar to us, that it will be possible for us to conceive Brahman’s Bliss attainable through the mind (buddhi) from which all sense-objects have turned away.
+
+The word ‘bliss’ in the text means the worldly pleasure generated by the combination of external objects and personal accomplishments. By means of this bliss within our ken, raised to the highest point, we shall indicate that Bliss which is ungenerated and does not depend on any external means. We see that whatever admits of higher and lower degrees culminates in what is infiinite in itself; so, too, in the case of bliss. Whatever admits of a higher measure culminates in what is immeasurable in itself; so our bliss culminates in the Supreme Bliss. The śruti itself teaches this here to those whose vision is directed outwards and who are therefore unable to comprehend the Inner Self.—(S).
+
+Even the worldly pleasure is a part (or semblance) of Brahman-Bliss. When wisdom is screened by unwisdom (avidyā) and ignorance is in the ascendant, the Brahman-Bliss becomes the worldly pleasure admitting of various degrees as experienced by Brahmā and other beings of the world in accordance with their deeds (karma), their wisdom, and the external means at their command. The same Brahman-Bliss, the Bliss which is present to the mind of the man who has realised Brahman and who is unassailed by desire, is the bliss which is experienced a hundredfold more and more in the ascending orders of beings, rising from man, gandharvas and upwards, according as avidyā or ignorance, desire and karma decrease, till the culminating point is reached in the bliss of Brahmā, the Hiraṇyagarbha. When the distinction of the subject and the object caused by avidyā has been set aside by vidyā or wisdom, then there will remain the one inherent, perfect non-dual Bliss.
+
+The Brahman-Bliss which has to be determined by enquiry does not admit of higher and lower degrees. It is the bliss generated by karma which we find in the world admitting of higher and lower degrees, from the bliss of Brahma down to that of man. Where this bliss, rising higher and higher from man upwards, reaches its culminating point,—we should understand that to be Brahman, having no beginning, middle, or end. It is a drop of this Brahman-Bliss which the whole world from Brahmā down to man enjoy according to their purity and meritorious deeds. So, rising higher and higher from man upwards, we can see face to face the inherent infinite Bliss of our Self.
+
+The unit of human bliss.
+With a view to make us understand this truth, the śruti proceeds as follows:
+
+3. Suppose a youth, a good youth, learned in the sacred lore, promptest in action, steadiest in heart, strongest in body,—suppose his is all this earth full of wealth. This is one human bliss.
+
+Youth: one in prime of life. Though a youth, one may not be good; and though good, one may not be young. Hence the qualification “good youth.
+
+In childhood man cannot appreciate the objects of pleasure and is therefore incapable of experiencing the sensual pleasures derived from flowers, good scents, women, and so on. In old age, though man can appreciate things, still, he lacks capacity for enjoyment; and therefore there is no pleasure for him either. So that youth alone is the period of enjoyment. A youth who is ugly and cherishes feelings of enmity and the like suffers much pain: hence the qualification ‘good.’ Though a good youth, a man will have to suffer pain if he lacks the knowledge of any one of the fourteen sciences and the sixty-four arts: hence the epithet “learned in sacred lore.” Though learned in all lore, he who is slow in action, or he who, owing to slowness of digestion, does not relish food, cannot enjoy: hence the qualification ‘promptest,’ or ‘best-eater’ (as the word ‘āśiṣṭha’ is otherwise rendered), i. e., one who can eat all articles of food with great relish. Even such a man, if wanting in fortitude, cannot exhibit courage in war and the like affairs: hence the epithet “steadiest in heart.” Though endued with courage, he who lacks physical strength cannot be equal to such tasks as horse-riding: hence the epithet “strongest.”
+
+Thus all personal accomplishments have been spoken of. If to such a man belongs the whole earth endued with all wealth—with material objects necessary for enjoyment in this visible world and with all materials necessary for those rituals by which to secure the pleasures of the unseen world—i. e., if such a man be the king, the ruler of the whole earth, then his bliss is the highest pleasure of man, the unit of human bliss.
+
+The possession of external objects of pleasure is referred to by the śruti in the second supposition. To this should be added such qualifications as “the lord of others” spoken of in the Bṛhadāraṇyaka-Upaniṣad. If a ruler of the whole earth should ever possess all the qualifications, then his bliss would represent the unit of human bliss.
+
+The pleasures which are lower than these are no bliss at all, as they are mixed with pain. Certainly, no man other than a ruler of the earth described above, is found anywhere to enjoy satisfaction in all respects. Bliss means satisfaction; satisfaction is incompatible with desire for external objects; and desire for an object of pleasure necessarily springs up if the object is not already possessed. But, in the case of a ruler of the earth, nothing mars his satisfaction, inasmuch as all objects in this world of man are in his possession.
+
+Such being the case, as desire grows less and less, bliss also rises higher and higher. Having this in view, the śruti proceeds to treat of the bliss which is higher than the one described above:
+
+The bliss of the Manuṣya-Gandharvas.
+4. What is a hundred times the human bliss, that is one bliss of human fairies, as also of the man versed in the Vedas, not smitten by passion.
+
+The bliss of the human fairies (manuṣya-gandharvas) is a hundred times superior to the human bliss. The human fairies are those who, while they are men, have, in virtue of works and knowledge of a superior sort, have become Gandharvas. They indeed have the power of making themselves invisible and the like, and they have very subtle bodies and senses.
+
+These Gandharvas of the human world emit sweet odours; they can assume whatever form they like; they possess the power of making themselves invisible and other powers of the kind, and they are experts in dancing and music.—(S).
+
+The conditions of higher bliss.
+They have accordingly fewer obstacles; they possess power to resist the pairs of opposites (such as, pleasure and pain, heat and cold), and they command all materials of pleasure. Therefore, being unobstructed and able to counteract obstruction, the human fairy has peace of mind. Owing to greater peace of mind, there is a better manifestation of pleasure. Thus, we see that, owing to the superior tranquillity, the bliss attainable at a higher stage is a hundred times superior to the bliss attainable in the next lower stage.
+
+Of the stages mentioned here up to Brahmā, each succeeding stage is a hundred times superior to the one preceding it.—(S.)
+
+By omitting the epithet “not smitten by passion” in the first instance,[5] the śruti shews that a man of sacred lore who cherishes no longing for human pleasures can attain a pleasure which is a hundred times superior to the human pleasure, i. e., a pleasure which is equal to the pleasure of a human fairy.
+
+A man of sacred lore who is averse to all human pleasures, but who cherishes a desire for the pleasures of the next higher stage, can realise the pleasure which is a hundred times superior to the unit of human pleasure.—(S).
+
+The qualification “a good youth, learned in the sacred lore” implies sacred knowledge and sinlessness, and they are common to all stages, whereas the absence of desire differs (at different stages) tending to a high or low bliss according as the object (of desire) is high or low. Accordingly, inasmuch as from a superior development of this last attribute accrues a hundred times superior pleasure, the śruti teaches—by the epithet * not smitten by passion’—that the attribute of being unsmitten by passion is the means for the attainment of Supreme Bliss.
+
+The śruti teaches that the means of attaining the Supreme Bliss are three, namely, sacred lore, righteousness, and absence of desire. The first two are common to all stages from the human stage up to Brahma, while the third rises higher and higher with the ascending orders of beings and is therefore superior to the other two.—(S).
+
+The king being a human being, his pleasure can become an object of our aspiration, and therefore the qualification of ‘sacred lore’ has not been mentioned in connection with human pleasure. The human fairies dwell in the antarik-sha or mid-region, as the śruti says elsewhere “By the Yakṣas, the Gandharvas and hosts of the Apsarases is the anta-rikṣa inhabited so that, the pleasure of human fairies, is not familiar to man, and the qualification ‘man versed in the Vedas’ is therefore intended to shew how that pleasure comes to be known in the world of man. Indeed by a study-of the scriptures and by his own experience, such a man sees many defects in the enjoyment of pleasure-giving objects in all regions,—namely, that it has to be secured with much trouble,that it is impermanent, and that there are yet higher pleasures,—and cherishes no longing for that kind of enjoyment. So that a man versed in the sacred lore and unassailed by passion enjoys all the pleasure that accrues to one from possession of the objects peculiar to the region of human fairies. Though an ignorant man who is unaware of the region of human fairies may at present remain unassailed by a desire for the pleasures of that region, still, at a subsequent period when he will know more of the region through the scriptures, a desire for its pleasures may spring up in him, and then he will cease to be indifferent. But since the man of the sacred lore who sees evil in those pleasures never cherishes a longing for them, he always remains unassailed by desire.
+
+Peace is the essential condition of bliss.
+(Objection):—In the case of a Gandharva, dancing, music and the like, cause now and then a welling up of mind and gives rise to delight; but this is not possible in the case of the man of sacred lore who is free from passion.
+
+(Answer):—Let there be no such delight for him. Being but a momentary passing state of mind, it is not a genuine bliss. The genuine bliss consists in the peculiar satisfaction which prevails in the mind when, on the attainment of the object desired, the desire for it ceases, and the delight and other passing states of mind subside. It has been said:
+
+“Neither the sensual pleasure in this world nor the great pleasure of heaven is equal to a sixteenth part of the pleasure of the extinction of desire.”
+
+Bliss in the form of satisfaction, equal to that of the fairy, exists for him who is versed in the sacred lore unassailed by desire.
+
+What has been said in these two instances—namely, that the bliss of satisfaction manifests itself more and more as greater tranquillity prevails in the mind,—should be understood in the other cases that follow here.
+
+The bliss of the Deva-Qandharvas.
+5. What is a hundred times the bliss of human fairies, that is one bliss of celestial fairies, as also of the man versed in the Vedas, not smitten by passion.
+
+These are fairies (Gandharvas) by birth.
+
+They are singers of the celestial regions (Deva-loka) born as such at the very beginning of creation.
+
+The bliss of the Pitris.
+6. What is a hundred times the bliss of the celestial fairies, that is one bliss of the Pitṛs who dwell in the long-enduring world, as also of the man versed in the Vedas, not smitten by passion.
+
+Those who dwell long in the Pitṛ-lokas are here referred to, and such are the departed souls of those who, while here, perform the ceremonies such as the Pitṛ-śrāddha (oflering to the Pitṛś).—(S).
+
+The bliss of the Devas born in the Ājāna.
+7. What is a hundred times the bliss of the Pitṛs who dwell in the long-enduring world, that is one bliss of the Devas born in the Ājāna, as also of the man versed in the Vedas, not smitten by passion.
+
+The Ājāna (lit., birth) is the region of the Gods (Devaloka). As a reward for the performance of the acts (of public charity) enjoined in the smṛti, souls are born in the region of the Gods (Devas).
+
+The Ajāna is a Devaloka so called, lying just above the region of Pitṛs.
+
+The bliss of the Karma-Devas.
+8. What is a hundred times the bliss of the Devas born in the Ājāna, that is one bliss of the Devas (known as) Karma-Devas, those who have reached Devas by work, as also of the man versed in the Vedas, not smitten by passion.
+
+They have reached Devas by mere work, by mere Vedic ritual such as fire-worship, Agnihotra.
+
+They are unenlightened; i. e., they possess no knowledge of Brahman.
+
+The bliss of Devas proper.
+9. What is a hundred times the bliss of the Devas (known as) Karma-Devas, that is one bliss of Devas, as also of the man versed in the Vedas, not smitten by passion.
+
+The Devas here referred to are the thirty-three[6] Devas who partake of the oblations offered in the sacrificial rites.
+
+These reside on the Northern or Higher Path, the Deva-yāna, the Path of the Gods; they are those who have practised both sacrificial rituals and contemplation of Brahman.
+
+The bliss of Indra.
+10. What is a hundred times the bliss of Devas, that is one bliss of Indra, as also of the man versed in the Vedas, not smitten by passion.
+
+Indra is the Lord of the Devas described just above.
+
+The bliss of Bṛhaspati.
+12. What is a hundred times the bliss of Indra, that is one bliss of Bṛhaspati, as also of the man versed in the Vedas, not smitten by passion.
+
+Bṛhaspati is Indra's teacher.
+
+The bliss of the Prajāpati.
+12. What is a hundred times the bliss of Bṛhaspati, that is one bliss of the Prajāpati, as also of the man versed in the Vedas, not smitten by passsion.
+
+Prajāpati, the Lord of creatures, is the Virāj, who has the three worlds for his body.
+
+The bliss of the Hiraṇyagarbha.
+13. What is a hundred times the bliss of Prajāpati, that is one bliss of Brahma, as alsoofthe man versed in the Vedas, not smitten by passion.
+
+Brahmā, the Hiraṇyagarbha, who is manifested as the Universal Being as well as the individual beings, who pervades all the universe of samsāra, in whom all the different degrees of bliss described above unite into one, who possesses the Dharma which causes that bliss, the knowledge concerning that (Dharma and its results), as also the utmost freedom from desire.
+
+He is the Sūtrātman, the first of the embodied beings, as the śruti says, “The Hiraṇyagarbha was in the beginning.”[7] The smṛti also says “He, verily, is the first embodied being, He is called Puruṣa, the soul; He, the original creator of all beings, this Brahma came into being in the beginning.” Therefore the ever-increasing bliss in this universe of saṃsāra culminates in Him.
+
+Freedom from desire is the pre-eminent conditon of Bliss.
+His bliss in its entirety is experienced directly by him who is versed in the Vedas, who is free from all sin and unassailed by desire. Therefore we learn that these three attributes form the means (to the Supreme Bliss). Knowledge of the Vedic teaching and freedom from sin are necessary (at all stages), while freedom from desire rises higher and higher at different stages; wherefore, we understand that this last—freedom from desire—is the pre-eminent condition (of the Supreme Bliss).
+
+By teaching, as shewn above, that all degrees of bliss lie within the scope of the man versed in the Vedas, the śruti has explained how it is that “whoso knoweth the One hid in the cave in the highest heaven attains all desires together.”
+
+The Supreme Bliss and its manifestations.
+Even this bliss of the Hiraṇyagarbha, which comes within the scope of the man learned in the Veda on developing the utmost freedom from desire, is only a part of the Supreme Bliss, as the Śruti says, “Of this Bliss, verily, other beings enjoy a part.”[8] This Bliss, from which its parts are separated[9] as drops of water from ocean, and wherein those parts attain unity, [10]—this Supreme Bliss is inherent in Brahman because it is non-dual.
+
+In that Supreme Bliss beyond the Hiraṇyagarbha all our separated blisses attain unity; there all desire for higher and higher degrees of bliss and all knowledge of duality are absent, in virtue of true Knowledge; and there freedom from desire in all its ascending degrees reaches its culminating point.—Having thus arrived at a knowledge of the Supreme Bliss, we should then understand through the scriptures that “I am this Supreme Bliss.”—(S).
+
+Here there is no such distinction as bliss and the enjoyer of bliss.
+
+For, the śruti itself has taught that not the smallest distinction should be made in Brahman. No accessories are necessary for the attainment of one’s own Self, because it is naturally attained. The removal of ignorance is alone necessary. Just as a man who is sunk down under a heavy burden attains greater and greater ease by the gradual removal of the burden, so also by the gradual removal of avidyā, one attains gradually greater and greater peace in one’s own Self.— (S).
+
+Thus the highest bliss in the world of saṃsāra which forms the door leading to the Supreme Bliss, has been made known through both Revelation and the direct experience of the man versed in the Vedas. Now, the śruti proceeds to speak of the Supreme Brahman-Bliss.
+
+The Supreme Bliss is one and non-dual.
+The result of the foregoing enquiry is concluded as follows;
+
+14. And this one who is in the man, and that one who is in the sun, He is one.
+
+He who is hid in the cave in the highest heaven, who, having emanated ākāśa and the rest in the universe down to the physical body (annamaya), has entered into that very universe, is here spoken of as “this one who.”—Who is here referred to? The one in this body (puruṣa). “That one who is in the sun” refers to that Supreme Bliss which is said to be within the scope of the man learned in the Vedas and whereof a part alone contributes to the bliss of all beings, from Brahmā downwards, who are entitled to happiness. He is one, as the ākāśa in different jars occupying different places is one.
+
+(Objection):—In referrring to His existence in man, it is not right to refer to it in such terms merely as “this one who is in the man,” without any specification; it would, on the other hand, be right to refer to it in the words “this one who is in the right eye for so does the śruti refer to it elsewhere.[11]
+
+(Answer):—No: for, this section treats of the Supreme Brahman.[12] It is the Supreme Ātman that the śruti treats of in this section, as witness the passages:
+
+“When in truth this soul gains fearless support in Him who is invisible, selfless, undefined, non-abode, then has he the Fearless reached.[13]
+
+“From fear of Him does Wind blow.”[14]
+
+“This is the enquiry concerning Bliss.”[15]
+
+It is not of course right to introduce a foreign subject all on a sudden, while the śruti intends to impart here a knowledge of the Paramātman. It is, therefore, the Supreme Brahman that is here referred to in the words “He is one.” Is it not indeed an enquiry into Bliss with which the śruti is here concerned? The result of that enquiry has to be stated here, in the conclusion, namely, that the Bliss of Brahman is inherent and nondual, the Paramātman Himself, that it is not produced by the contact of the subject and the object. Consonant with this, indeed, is the indication of Brahman in the words “This one who is in the man, and that one who is in the sun, He is one,” by doing away with the special features existing in the different beings.
+
+The direct result of the foregoing enquiry into Bliss, as stated here, is that Brhaman is the non-dual bliss, quite independent of external means; i. e., that the Brahman whose nature as Supreme Bliss has been shewn to us through inference—the limited bliss of the beings in the universe pointing to the existence of the infinite Bliss—is identical with the inner Self. Brahman, who is devoid of all saṃsāra and described as “Real, Consciousness and Infinite,” has been raised above the unreal and the unconscious and shown to be one with the Self abiding in the mind of man. By the extrication from the not-self—the egoism, etc., that lies in the lap of avidyā,—of the Witness thereof, we are made to perceive directly that the Witness is the same as Brahman; for, the Witness being self-luminous and immediately known, He is here referred to as “this one.” The Inner Self of the man free from avidyā as described in the words, “the man learned in the Vedas, not smitten by passion” occurring in the last instance, is, owing to proximity, referred to in “this one in the man;” and so the śruti here teaches that this Inner Self of man, the Pratyagātman, is one with Brahman.—(S).
+
+When there is no avidyā, Brahman comes, of Himself, within the range of experience. Where an unknown object is to be known, there it is that an external source of knowledge is needed, the ego continuing to be the perceiver; but as to Brahman who is Himself Consciousness, no such external source of knowledge is necessary. Here knowledge of the Self is identical with the Self and involves no consciousness of a foreign object; and therefore no external knowledge is needed. This consciousness of the Self has, unlike others, neither a rising nor a setting.—(S).
+
+The location denoted by the words ‘in the man’ in the passage “this one who is in the man” is secondary and should therefore be ignored as unintended, the śruti referring mainly to the Self as it does elsewhere in such passages as “This intelligent one who is in the prāṇas.”[16] So, in the words “this one who is in the man,” the śruti teaches that jīva is identical with that one who is the constant Witness of the mind, and who can be reached by the mind which is not smitten by passion. “That one who is in the Sun” refers to the Paramātman who shines brightest in the sun and is devoid of all separation from us. That the Para-mātman is present in the sun is taught in the śruti:
+
+“The Sun is the Ātman of the moving and the unmoving.”[17]
+
+Because by avidyā the One Reality puts on different forms as Kṣetrajña and īśvara, therefore, by discarding this distinction, we should regard them as one in reality, just as the ākāśa of a jar and ākāśa outside the jar are one.—(S).
+
+(Objection):—Even then, the reference to the particular entity of the sun is of no use.
+
+(Answer):—The reference is not useless. It serves to shew that the inferiority of man and the superiority of the sun should be ignored. Of course, the highest excellence in this world of duality, made up of form and formless matter, is reached in the sun. When we ignore the special features of man, we will find that the Supreme Bliss exists the same (in man and in the sun); and therefore neither superiority nor inferiority exists for one who has reached this state (of unity). It therefore stands to reason to assert “This soul gains fearless support in Him,” etc.
+
+The sun is the highest object in the universe made up of the matter having form and of the formless matter. Identity of the Consciousness in us with the Consciousness in the sun, as taught in the śruti, is possible only when the elements which make the man and the sun the lower and the higher beings are eliminated. In the words “this one who is in the man” the śruti refers to jīva, the lower entity, manifested in the mind of man and predicates his unity with īśvara, the higher entity, as when we say the “serpent is rope.’Tn virtue of this predication of unity with īśvara, jīva’s inferiority which is correlated to īśvara’s superiority should be lost sight of, being incompatible with his unity with Īśvara; and then īśvara’s superiority should also be lost sight of, inasmuch as it can exist only in relation to the inferiority of jīva. So, the result of this predication is that the superiority in the sun and the inferiority in the jīva are both lost sight of. Thus discarding both, we get at that which is not what the words of the sentence directly denote, that which is taught only in the words “not thus, not thus,” namely, the truth that Brahman is the Self and that the Self is Brahman. Neither superiority nor inferiority exists in the Ātman. It is they, whose vision is overpowered by ignorance, that see superiority and inferiority. Ignorance alone leads to the perception of superiority, etc.; they do not exist in reality: therefore when ignorance is devoured by knowledge, all distinctions vanish. Moreover, since the Bliss of the Supreme Brahman excels all blisses ranging from man up to that of the Hiraṇyagarbha, we should hold to the unity of the Self in man and of Brahman in the sun; and then, ignorance which is the source of all differentiation will disappear. By describing Brahman as “Real, Consciousness,” the śruti denies the unreal and ignorance in the very nature of Brahman. Ignorance which is the cause of all distinction, being thus removed, the unity of jīva in man with Brahman in the sun is not incompatible with reason.—(S).
+
+‘Man’ here means the aspirant of wisdom. In him there exists some bliss, as both reason and experience shew. The śruti elsewhere has started at length the argument for its existence. Having started with the words “for the Self’s pleasure, indeed, does everything become dear,”[18] the śruti shews that all objects of pleasure such as sons, wealth, etc., are dear as subservient to the Self, and thereby proves that the Self, as the object of supreme love, is the Bliss itself. Every one feels, “May I ever live! May I never die!” It is thus a fact of every one’s experience that the Self is Bliss. Man here stands for all sentient beings of the same class; and in speaking of bliss in man the śruti has in view the bliss in all the external beings that we see around us. The bliss in the sun is typical of the bliss which is beyond our perception and stands for the bliss of all the Devatās or Cosmic Intelligences of the same class as the sun. In whatever being there is bliss, whether it be in man, or in the other sentient creatures around him, or in the Devatās or Cosmic beings,—in whatever upādhis or vehicles it is contained, all bliss is one and the same in its essential form. All the distinctions that we make in bliss,—such as human bliss, the bliss of gods, and so on,—have reference only to the upādhi. This One Partless Bliss of Brahman, with all the distinctions thereof due to the upādhis from the Hiraṇyagarbha down to the unmoving objects, has been referred to by the śruti elsewhere in the words:
+
+“This is His highest bliss. All other creatures live on a small portion of this bliss.”[19]
+
+Thus the foregoing enquiry points to this conclusion: that the seekers of knowledge should understand that Brahman’s Bliss is one and one alone, that it is one and indivisible, that it is as it were the ocean of bliss whereof the blisses of the Hiraṇyagarbha and others are so many drops.
+
+[1]:
+
+Vide ante p. 275.
+
+[2]:
+
+Vide ante p. 584.
+
+[3]:
+
+Brahman has been spoken of before as such in the passage “That One, verily, is the Flavour.”
+
+[4]:
+
+Bṛ. 4-3-33.
+
+[5]:
+
+i. e., when speaking of the human bliss.
+
+[6]:
+
+Namely, the eight Vasus, the eleven Rudras, the twelve Ādityas, Indra, and Prajāpati.
+
+[7]:
+
+Tait. Saṃhitā. 4-1-8.
+
+[8]:
+
+Bṛ. 4-3-32.
+
+[9]:
+
+through their upādhis.
+
+[10]:
+
+on the extinction of the upādhis.
+
+[11]:
+
+Bṛ. Up. 2-3-5.
+
+[12]:
+
+Whereas the passage quoted above occurs in a section treating of the conditioned Brahman.—(V),
+
+[13]:
+
+p. 591.
+
+[14]:
+
+p. 603.
+
+[15]:
+
+p. 606.
+
+[16]:
+</details>
+
 <details><summary>मूलम्</summary>
 
 भीषास्माद्वातः पवते । भीषोदेति सूर्यः । भीषास्मादग्निश्चेन्द्रश्च । मृत्युर्धावति पञ्चम इति । सैषानन्दस्य मीमां सा भवति । युवा स्यात्साधुयुवाध्यायकः । आशिष्ठो दृढिष्ठो बलिष्ठः । तस्येयं पृथिवी सर्वा वित्तस्य पूर्णा स्यात् । स एको मानुष आनन्दः । ते ये शतं मानुषा आनन्दाः ॥ १ ॥
@@ -5716,6 +11389,87 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Answer: No, for the discussion is here about the supreme Self.footnote{The other text, quoted above, refers to a meditation based on the identity of the individual soul and Hiraṇyagarbha, and not the identity, as such, of the individual self and the supreme Self.} The supreme Self certainly forms the subject matter here in the texts, "In the changeless, bodiless" (Tai.II.viii), "Out of His fear the Wind blows" (II.viii.1), "This, then, is an evaluation of that Bliss" (ibid). It is not reasonable to refer suddenly to something out of context. And the subject sought to be taught is the knowledge of the supreme Self.footnote{"The same unsurpassing Bliss of the conscious Reality that is reflected on a superior medium, viz the sun, is also reflected on an inferior medium, viz a human being possessing head, hands, etc. Thus, from the standpoint of supreme Bliss, the two distinct entities are on a par, and intrinsically they are the same. This is what is taught." —A.G.} Therefore the supreme Self is referred to in the expression, saḥ ekaḥ, He is one.
+
+Objection: Is not the topic started with an estimation of Bliss? The result of that estimation, too, has to be concluded by saying: "The Bliss that is non-different and intrinsic, and not a product of the contact between the subject and the object, is the supreme Self."
+
+Answer: It is not quite in line with that to indicate (that Self) by way of eliminating the distinctions, pertaining to different loci, that we come across here in the sentence, "He that is in the human person and that is in the sun is the same"?
+
+Objection: Even so, is it not useless to single out the sun?
+
+Answer: No, it is not useless, because it is meant for obviating (notions of) superiority and inferiority. In the sun is found the highest perfection of duality, consisting of the formed and the formless. If, from the standpoint of the supreme Bliss, that perfection can be placed on the same footing with the human personality, after eliminating the peculiarities of the latter, there will remain no superiority or inferiority for one who attains that goal; and hence it becomes reasonable to say that "he attains a state of fearlessness" (Tai.II.vii).
+
+The question as to whether Brahman exists or not, raised after the teacher's instruction, has been dealt with. One of these post-questions has been dismissed by saying that from the reasonings that justify the phenomena of creation, acquisition of joy, functioning of life, reaching a state of fearlessness, and experience of fear, it follows that Brahman does exist as the cause of those space etc. There are two other post-questions relating to the attainment or non-attainment of Brahman by the enlightened man and the unenlightened man. Of these, the last post-question is, "Does the enlightened man attain or does he not?" In order to settle this, it is being said (as below). The middle post-question is settled by the answer to the last one; and hence no (separate) effort is made for solving it.
+
+Saḥ yaḥ, anyone that; is evaṁvit, a knower of this kind; who, having discarded all ideas of superiority and inferiority, knows Brahman, described earlier, in this manner, "I am the non-dual truth, knowledge, infinity"; for the word evam, thus, is used for alluding to some topic already mooted. What does he become? The totality of things seen and unseen is indicated by the term "this world"; he, pretya, (lit. after departing), desisting, becoming indifferent; asmāt lokāt, from this world—as described; upasaṁkrāmati, attains; etam annamayam ātmānam, this body built up by food, as described already. The idea is that he does not perceive the totality of objects as different from his body built up by food; he sees all the gross elements as identical with his body built up by food.footnote{He attains identity with Virāṭ, the gross Cosmic Person, whose body is constituted by the three worlds—earth, heaven, and intermediate space.} Then he attains etam prāṇamayam ātmānam, this body constituted by the vital force, that is itself undivided and is inside the (cosmic) body built up by all the food. Then he attains this body made of mind, this body made of intelligence,footnote{Hiraṇyagarbha, conceived of as possessing the powers of action, will, and knowledge, has a subtle body constituted by the totality of vital, mental, and intellectual energy.} this body made of bliss. Then he reaches the state of fearlessness in the changeless, bodiless, inexpressible, and unsupporting (Tai.II.vii).
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+Bṛ. Up. 4-4-22.
+
+[17]:
+
+Tait. Saṃ. 2-4-14.
+
+[18]:
+
+Bṛ. 2-4-5.
+
+[19]:
+
+Bṛ. 4-3-32.
+
+The purpose of the sequel.
+The question as to whether Brahman exists or does not exist has been answered. The creation, the enjoyment of bliss, the vital functions, the fearless state, and existence of fear,—all these point to the existence of Brahman (their Cause), the Source of ākāśa &c. Thus one question has been answered. The two other questions relate to the wise and the ignorant, as to whether they do or do not attain Brahman. The last of the three questions is, Does the wise man attain or not attain Brahman? It is this question which the śruti proceeds to answer in the sequel. The middle one of the three questions being answered when the last question is answered, no (separate) attempt will be made to answer that question.
+
+The foregoing is the Bhāṣyakāra’s (Śaṅkarāchārya’s) view. As against this, the Vārtikakāra (Sureśvarāchārya) says as follows:
+
+I, whose dense ignorance has been consumed in the fire of His Holiness’s (Śaṅkarāchārya’s) speech, think that these questions relating to the wise and the ignorant have been answered in the words, “When in truth this soul gains fearless support in Him who is invisible ...."(Vide anti p. 590 et seq). By construing the passage just referred to as meant to answer the two questions, not only is the question as to the existence or non-existence of Brahman answered, but also direct answers to both the other questions are obtained.—(S).
+
+To know Brahman is to attain Him.
+Tbe śruti now proceeds to describe the result of knowing the Bliss as explained above:
+
+15. He who thus knows, departing from this world, attains this Annamaya self, this Prāṇa-maya self does he attain, this Manomaya self he attains, this Vijūānamaya self he attains, he attains this Ānandamaya self.
+
+Whoever knows thus, i. e., —‘thus’ referring to what has been just said—whoever knows “I am Brahman,” Brahman described above, whoever casts aside all inferiority and superiority, and realises his identity with the non-dual Brahman, the Real, Consciousness, the Infinite, he departs from this world, he withdraws from this world, i. e., he becomes indifferent to this world, to this congeries of visible and invisible objects of desire, and attains the Annamaya self described before at length. He does not see the aggregate of the external objects as distinct from his physical body; that is to say, he regards the whole universe of gross matter[1] as his own physical body (annamaya-ātman).[2] Then he identifies himself with the whole Prāṇamaya being[3] described above, which dwells within the whole Annamaya; then with the Manomaya, then with the Vijñānamaya, then with the Ānandamaya, described above. And then, he attains his fearless stand in the Invisible, the Selfless, the Undefined, the Abodeless.
+
+Whenever a person in this world, as it rarely happens, has perfected himself in the course of many past births, and intuitively perceives his identity with Brahman described above, then he loses attachment for this personal self which is full of evil as also for all external beings, and attains to that Being in whom this physical universe takes its rise, has its being, and attains dissolution at the end. ‘He who thus knows’ means the person who, thus, in virtue of his knowledge of the truth, has given up all attachment for the separate body or bodies with which he identified himself through attachment; and it is such a person who attains the Annamaya self, and so on. In the course of his investigation into the nature of things, he sees his identity with the Annamaya-ātman, the Virāj; and seeing all the individual beings—such as sons, grandsons &c., —in the physical world as none other than the Virāj from whom they have been evolved, he rises above them all. Similarly, he sees the Annamaya self as none other than the Prāṇamaya self and rises above the former by identifying himself with the latter. Then again, by identifying himself with the Manomaya which lies within the Prāṇa-maya, he, as a matter of course, gives up his identity with the external, the Prāṇamaya, just as the serpent for which a rope is mistaken loses its identity as such when seen in its true form as rope. Thus, by passing into the higher and higher self, he gives up the lower ones until he attains finally the Fearless, the Brahman beyond the visible and the invisible.—(S).
+
+When a man knows the Inherent Bliss of the Self in the way described above, he attains that bliss in the same order. Brahman defined above as “Real, Consciousness,” and so on, has evolved, by the power of His māyā, the whole universe from ākāśa down to our bodies, and is present in the cave of the five sheaths as though He has entered into it; that is to say, He can be directly perceived in us in His unconditioned form. And this Brahman is one partless Essence, the one Supreme Bliss. Now the śruti proceeds to teach by what steps one who has realised Brahman in this form attains the Bliss.
+
+The universe created by Brahman is twofold, made up of the perceiver and the object of perception, the bhoktri and the bhogya. The former includes the egos ranging from the Inner Conscious Self (Pratyak-chaitanya) down to the self of the physical body. That part of the universe which lies outside our body presenting itself to our consciousness as ‘this,’ and comprising the son, the wife, etc., comes under the category of bhogya, the objects of perception. No doubt the son, the wife, &c., are found identified with the self, as witness people Avho feel happy or miserable when the sons, &c., are happy or miserable; still, their separateness from oneself being clearly recognised by all, they are selves only in a secondary sense, but not in the literal sense of the word; and accordingly the śruti, with a view to prevent their identification with the Self, first treated of the Annamaya self. The aspirant for knowledge, too, understanding this truth, departs from this world, i. e., gives up his attachment for the son and the like perceived as external to the self, and identifies himself with the Annamaya self as taught in the śruti. That is to say, no longer identifying himself with the pleasures and pains of the sons, &c., he rests in the mere Annamaya self. In the same manner he passes from the Annamaya into the Prāṇamaya and other seifs. On passing into the Ānandamaya, he gradually gives up the four aspects of the Ānandamaya sheath and finally rests in Brahman, the One Partless Bliss, spoken of as “Brahman, the tail.”
+
+What is truth, Duality or Non-Duality?
+Now we have to discuss this point: Who is he that thus knows? and how does he attain (Brahman)?—Is he who attains (Brahman) distinct and quite separate from the Supreme Ātman? or is he identical with the Supreme Ātman?
+
+Or, is he both distinct from and identical with the Supreme Ātman?—(S).
+
+(Question):—What would follow from this?
+
+That is to say, where is the necessity for this discussion? A discussion must be calculated to remove a doubt and to serve a definite purpose.—(A).
+
+(Answer);—If he be distinct from the Supreme Ātman, it would go against the śruti which says:
+
+“This having sent forth, into that very thing He then entered.”[4]
+
+“Now if a man worships another Deity, thinking ‘the Deity is one, I am another,’ he does not know.”[5]
+
+“Existence......one alone, without a second.”[6]
+
+“That, Thou art.”[7]
+
+If he be identical with the Supreme Ātman, then he would be both the agent and the object of the action spoken of in the words “be attains the Ānandamaya self;” which is opposed to reason. Moreover, then, either the Supreme would be subject to the misery of saṃsāra, or there would be no Supreme Being at all.[8]
+
+The third case is evidently open to objection. The three sides of the question being all alike apparently open to objection, it is necessary to discuss the matter thoroughly, with a view to determine which of them is quite free from objection; and everybody knows that it is a determinate and certain knowledge which can be of any benefit.—(A).
+
+(The opponent):—If it be not possible to refute the objections to which both the sides are severally open, then there is no use discussing the point. If, on the contrary, it is settled that one of the two sides is not open to objection, or if there be a third side which is quite unobjectionable, then that must be the meaning of the śruti, and a discussion of the point would be quite uncalled for.
+
+(Answer):—No; because that settlement is the very object in view.—Certainly, if the objections urged against the two sides could not be answered, or if there be a third side which is recognised as unobjectionable, then the discussion would be useless. But that point has not been settled as yet; so that this discussion, intended as it is for a settlement of the point, does serve a purpose.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5802,6 +11556,23 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+With regard to that, this has got to be considered:
+
+What is he who knows thus, and how does he attain? Is the attainer different from or the same as the supreme Self? What follows from that? Should the attainer be different, the conclusion will run counter to such Vedic texts as "Having created that, He entered into that very thing" (Tai. II.vi), "(One who worships another god thinking), 'He is one, and I am another', he does not know" (Bṛ. I.iv.10), "One without a second" (Ch. VI.ii.1), "Thou art that" (Ch. VI. viii-xvi). On the contrary, if the Self Itself attains the blissful self, we shall be faced with the unsoundness of the same entity being both subject and object; moreover, the supreme Self will either be reduced to a transmigratory soul or a nonentity.
+
+Objection: The discussion is useless if the fault that arises on either assumption is unavoidable. On the other hand, if either of the assumptions is free from defect, or if a third flawless assumption is so, then that alone is the meaning of the scripture, so that the discussion is uncalled for.
+
+Answer: No, for the discussion is meant for its ascertainment. True it is that the accruing defect cannot be avoided by accepting either of the two positions, and that the discussion becomes useless if a third flawless position is ascertained; but that third alternative has not been determined. Hence this consideration is fruitful as it is calculated to lead to that ascertainment.
+
+Objection: True it is that an investigation is fruitful so far as it culminates in the fixing of the meaning of a scripture. But in your case, you will simply cogitate without ever hitting upon any meaning.
+
+Answer: Is it your view that there can occur any Vedic sentence whose meaning need not be determined?
+
+Objection: No.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6005,6 +11776,23 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Counter objection: How then (is the discussion useless)?
+
+Objection: Because there are many opponents. You are a monist, since you follow the Vedic ideas, while the dualists are many who are outside the Vedic pale and who are opposed to you. Therefore I apprehend that you will not be able to determine.
+
+Answer: This itself is a blessing for me that you brand me as sworn to monism and faced by many who are wedded to plurality. Therefore I shall conquer all; and so I begin the discussion.
+
+The attainer must be the supreme Self alone, inasmuch as merger into that state is the idea implied. What is sought to be imparted here in the text, "The knower of Brahman attains the highest" (Tai.II.i), is becoming the supreme Self through Its knowledge. One thing cannot surely become something else.
+
+Objection: Is it not also unsound to say that the individual soul becomes the supreme Self?
+
+Answer: No, for the idea conveyed is that of removal of the identity (with the body etc.) created by ignorance. The attainment of one's own Self through the knowledge of Brahman, that is taught, is meant to imply the elimination of the distinct selves—such as the food-self, the products of nescience—which are really non-Selves, superimposed as Selves.
+
+Objection: How is such a meaning understood?
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदेतन्मीमांसाफलमुपसंह्रियते -
@@ -6019,6 +11807,86 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Answer: Because knowledge alone is prescribed. The effect of knowledge is seen to be the eradication of ignorance; and here that knowledge alone is prescribed as the means for the attainment of the Self.
+
+Objection: May not that be like the communicating of information about a path? So the mere prescription of knowledge as a means does not amount to showing that the supreme Self is the Self of the attainer.
+
+Counter Objection: Why?
+
+Opponent: For it is seen that, in the matter of reaching a different place, the information about the way is communicated. Not that the village itself can be the goer.footnote{The traveller is not the village, though the knowledge of the path to the village is valuable to him. Similarly, the individual is not Brahman, though the instruction about knowledge of Brahman is valuable; for by practising it he can reach Brahman.}
+
+Answer: Not so, for the analogy is inept.footnote{One does not say, "You are the village", when talking about the path leading to it, whereas the identity of the two is taught here explicitly.} In the illustration cited, the information imparted is not of the village, but it is of the path, leading to one's arrival there. But in this case, no information about any other means apart from the knowledge of Brahman is imparted.
+
+Objection: The knowledge of Brahman, as depending on such means as rites etc., enjoined earlier, is taught as a means for the attainment of the highest.
+
+Answer: No, for this was refuted earlier by saying "Since liberation is eternal" etc.footnote{Brahman is identical with liberation, and as such, It is not to be attained. But we can know Brahman in the sense that our ignorance about It can be removed.} And the text, "Having created that, He entered into that very thing" (Tai. II.vi), shows that the Self, immanent in creation, is identical with the Supreme. And this follows from the logic of attaining the state of fearlessness. For if the man of enlightenment sees nothing as different from his own Self, then the statement, "He gets established in that state of fearlessness", becomes appropriate, since (for him) nothing exists as a separate entity which can cause fear. Moreover, if duality is a creation of nescience, then only is it reasonable to show its dissipation through knowledge; for (the proof of) the non-existence of a second moon consists in its not being seen by one whose eyes are not affected by the disease called timira.
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+(The opponent):—Yes, the discussion has a purpose to serve, inasmuch as it is intended to determine the meaning of the śāstra or scriptures- So, you are welcome to discuss the matter, but you cannot establish the point.
+
+(The Vedāntin):—What! is there a Vedic commandment that the point shall not be established?
+
+(The opponent):—No.
+
+(The Vedāntin):—Why then (do you say that I cannot establish the point)?
+
+(The opponent):—Because many are arrayed against you. Relying as you do solely on the teaching of the Vedas, you maintain oneness. But many, indeed, are those who are arrayed against you, arguing for duality and not caring for the Vedas. I have therefore a doubt as to whether you can establish your point.
+
+(The Vedāntin):—A benediction, indeed, to me is this very thing,—your saying that I, a monist, have many dualists arrayed against me. I will conquer them all; and I shall now commence the discussion.
+
+Non-duality is truth, because duality is a creature of ignorance.
+I maintain that ‘he who thus knows’[9] is the Supreme Ātman Himself; for, it is here intended to teach that he is identical with the Supreme. Here,[10] in the words “the knower of Brahman reaches the Supreme,” the śruti has indeed proposed to teach that jiva attains identity with the Supreme through knowledge of that Supreme One. Certainly, it is not possible that one can ever attain identity with another altogether distinct.
+
+Whether destroyed or not, one cannot become another; a pot, whether destroyed or not, does not become a cloth.—(A).
+
+(The opponent):—Neither is it possible that one can ever attain identity with oneself.
+
+If jīva be identical with Brahman, he is already Brahman. What then is the meaning of the śruti which says, “He who knows Brahman reaches the Supreme;” “He who knows Brahman becomes Brahman Himself.” * —(S)
+
+(Answer):—It is true that jiva is already Brahman, for, he who is not Brahman cannot become Brahman. As to the śruti teaching that the knowerof Brahman attains Brahman, it only means to say that what is unattained by avidyā becomes attained by vidyā or knowledge, just as the tenth man who, by ignorance, did not know that he was the tenth, became the tenth by knowledge.—(S).
+
+We answer the opponent thus:—The object of the śruti is to remove the idea of separateness caused by avidyā. The attainment of one’s own Self through Brahma-vidyā, as taught (by the śruti in the words quoted above), consists in the giving up of the non-self, of the personal self connected with the physical body, etc., which are erroneously regarded each in turn as the self.
+
+(Question):—How are we to understand that such is the purpose of the teaching?
+
+(Answer):—Because the śruti teaches knowledge and no more. And we all see that the result of knowledge is the removal of ignorance. And mere knowledge is here taught as the means of attaining the Self.
+
+Apart from the removal of avidyā, no reaching of Brahman like the reaching of a village is meant here.—(S).
+
+(The opponent):—ft is like imparting knowledge of the road. The teaching of mere knowledge (of Brahman) as the means does not point to identity with Him.—Why?—For, we see that knowledge of the road is imparted for reaching a strange village; and certainly the man who has to go to the village is not identical with the village.
+
+Just as the knowledge of the road to the village is the means of reaching the village through walking, so also, knowledge of Brahman is the means of reaching Brahman through a repeated practice of contemplation of that knowledge.— (S).
+
+(Answer):—No, because that is a different case. Certainly, no knowledge of the village itself is there imparted; it is only knowledge of the road leading to the village that is imparted. On the contrary, here (in the Upaniṣad) no knowledge of means other than knowledge of Brahman is imparted.
+
+One literally reaches the village by travelling on the road; whereas here the reaching is figurative and consists in the giving up of avidyā by knowledge.— (S).
+
+(The opponent):—It means that knowledge of Brahman aided by the ritual and other acts treated of in the śruti constitutes the means to the attainment of the Supreme.
+
+(Answer):—No; for, we have already answered this objection by saying that mokṣa is eternal, and so on.
+
+So far as liberation is concerned, there is not the least thing to be effected by ritual. The Real is in His inherent nature ever wise and therefore ever pure. Brahman is therefore ever free. What is there for works to do here.?—(S).
+
+And the śruti, in the words “this having sent forth, into that very thing He entered,” teaches that the one embodied in the created objects is identical with Brahman.
+
+Fearlessness in mokṣa is compatible only with non-duality.
+It is only on this theory that we can explain how the knower of Brahman attains fearless stay in Brahman. Of course, it is only when the knower sees none other than himself that he may be said to have attained the fearless state by knowledge, there being then none other[11] than himself that might cause fear. And all beings other than the Self must be creatures of avidyā; for then alone can mere knowledge lead us to regard the external being as unreal.
+
+It is only when duality is a creature of avidyā and the real existence is one alone that the following passages will have a meaning:
+
+“He who thinks ‘Deity is one, I am another, he does not know.”[12]
+
+“He is to be known as one alone.”[13]—(S).
+
+Duality is not perceived by Atman in His natural state.
+
+The existence of a second moon, indeed, is one which is not perceived by him who has eyes unaffected by the disease of timira.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6154,6 +12022,23 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Objection: But non-perception of duality is not thus a matter of experience.
+
+Answer: No, for duality is not perceived by those who are deeply absorbed in the Self during sleep (or samādhi).
+
+Objection: The non-perception of duality in deep sleep is comparable to the non-perception by one who is preoccupied with something else.
+
+Answer: Not so, for then (i.e. in sleep and samādhi) there is non-perception of everything (so that there can be no preoccupation with anything).
+
+Objection: Duality has existence because of its perception in the dream and waking states.
+
+Answer: No, for the dream and waking states are creations of ignorance. The perception of duality that occurs in the dream and waking states is the result of ignorance, because it ceases on the cessation of ignorance.
+
+Objection: The non-perception (of duality) in sleep is also a result of ignorance.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अस्ति नास्तीत्यनुप्रश्नो व्याख्यातः । कार्यरसलाभप्राणनाभयप्रतिष्ठाभयदर्शनोपपत्तिभ्योऽस्त्येव तदाकाशादिकारणं ब्रह्मेत्यपाकृतः अनुप्रश्न एकः ; द्वावन्यानुप्रश्नौ विद्वदविदुषोर्ब्रह्मप्राप्त्यप्राप्तिविषयौ ; तत्र विद्वान्समश्नुते न समश्नुत इत्यनुप्रश्नोऽन्त्यः ; तदपाकरणायोच्यते । मध्यमोऽनुप्रश्नः अन्त्यापाकरणादेव अपाकृत इति तदपाकरणाय न यत्यते । स यः कश्चित् एवं यथोक्तं ब्रह्म उत्सृज्योत्कर्षापकर्षमद्वैतं सत्यं ज्ञानमनन्तमस्मीत्येवं वेत्तीति एवंवित् ; एवंशब्दस्य प्रकृतपरामर्शार्थत्वात् । स किम् ? अस्माल्लोकात्प्रेत्य दृष्टादृष्टेष्टविषयसमुदायो हि अयं लोकः, तस्मादस्माल्लोकात्प्रेत्य प्रत्यावृत्य निरपेक्षो भूत्वा एतं यथाव्याख्यातम् अन्नमयमात्मानमुपसङ्क्रामति विषयजातमन्नमयात्पिण्डात्मनो व्यतिरिक्तं न पश्यति, सर्वं स्थूलभूतमन्नमयमात्मानं पश्यतीत्यर्थः । ततः अभ्यन्तरमेतं प्राणमयं सर्वान्नमयात्मस्थमविभक्तम् । अथैतं मनोमयं विज्ञानमयमानन्दमयमात्मानमुपसङ्क्रामति । अथादृश्येऽनात्म्येऽनिरुक्तेऽनिलयनेऽभयं प्रतिष्ठां विन्दते ॥
@@ -6238,6 +12123,87 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Answer: No, for it is natural. The natural state of a substance is immutable, for it exists in its own right. Mutability is not its real nature, since that depends on other factors. The real condition of a substance cannot be dependent on external agencies. Any peculiarity that arises in an existing substance is a result of external agencies, and a peculiarity implies a change. The perceptions occurring in the dream and waking states are but modal expressions, for the true state of a thing is that which exists in its own right, and the unreal state is that which depends on others, inasmuch as it ceases with the cessation of others. Hence, unlike what happens in the dream and waking states, no modality occurs in deep sleep, for the non-perception in the latter state is natural.
+
+For those, however, for whom God is different from the Self, and creation, too, is distinct, there is no elimination of fear; for fear is caused by something external; and neither can an existent be annihilated, nor can a non-existent emerge into being.
+
+Objection: Something external becomes the source of fear when it is supplemented by others.footnote{God, in association with merits and demerits of creatures, causes fear. But the liberated man has no fear of God since he is free from merit etc.}
+
+Answer: That, too, stands on an equal footing. For that permanent or impermanent agency,footnote{Adṛṣṭa, unseen result, whose help God takes.} which helps demerit etc., and whose help that something else takes to become the cause of fear for others, cannot have self-effacement by the very fact of what that agency is assumed to be;footnote{This above view cannot be advanced either by the Sāṁkhyas or the Naiyāyikas; for the former do not believe that an existing demerit can be wholly annihilated; and the latter do not say that so long as demerit persists, its effect will be totally absent. Adṛṣṭa also creates the same difficulty.} or should that have self extinction, the real and the unreal will become mutually convertible, so that nobody will have any faith in anything. From the standpoint of non-duality, however, that objection has no bearing, since the world is a superimposition through ignorance. For a second moon, seen by a man afflicted by the eye-disease, called timira, does not attain any reality, nor is it annihilated.
+
+Objection: Knowledge and ignorance are qualities of the Self.footnote{If knowledge removes ignorance, then both of them must be qualities of the soul, and the soul must be subject to mutation by their emergence or disappearance.}
+
+Answer: Not so, for they are perceived. Discrimination (i.e. knowledge) and non-discrimination (i.e. ignorance) are directly perceived, like colour etc., as attributes of the mind. Not that colour, perceived as an object, can be an attribute of the perceiver. And ignorance is ascertained by such forms of its perception as, "I am ignorant", "My knowledge is indistinct". Similarly, the difference of knowledge (from the Self) is perceived, and the enlightened people communicate the knowledge of the Self to others; and so, too, others grasp it. Accordingly, knowledge and ignorance are to be ranked with name and form; they are not attributes of the Self,footnote{"The beginningless and inscrutable nescience, dependent on pure Consciousness for its existence, gets transformed as the internal organ. That organ, again, gets modified in the form of real knowledge and error in accordance with the preponderance of its sāttvika or tāmasika qualities. The substance called Consciousness, when reflected on such an organ, is either called enlightened or deluded. In reality Consciousness is neither enlightened nor unenlightened."—A.G.} in accordance with another Vedic text, "(That which is called Space) brings about the manifestation of name and form. That in which these two exist is Brahman" (Ch. VIII.xiv.1). And those name and form are imagined to exist in Brahman like night and day in the sun, though in reality they are not there.
+
+Objection: If (the Self and Brahman are) non-different then there arises the absurdity of the same entity becoming the subject and object in the text, "He attains that blissful Self" (Tai.II.viii 5).
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+The knowledge that the moon is one will be true only if a second moon is not seen by those other than the timira-diseased man.—(S).
+
+(The opponent ):—It cannot be granted that no external being is perceived.
+
+(Answer):—You should not say so; for it is not perceived in the states of suṣupti and samādhi.
+
+Speaking of suṣupti, the śruti says, “Then there is no duality.” So that, though perceived at times, duality is not perceived at other times and is therefore unreal.—(S).
+
+(The opponent):—Non-perception (of duality) in suṣupti is like the non-perception of a thing by one who is quite preoccupied with another thing.
+
+(Answer):—No; for there is then (in suṣupti) no perception of anything at all.
+
+(The opponent):—Since there is a perception of external objects in the jāgrat and svapna states, the external objects must really exist.
+
+(Answer): —No, because the jāgrat and svapna are creatures of avidyā.[14]—The perception of external objects in the jāgrat and svapna states is caused by avidyā, because it does not exist in the absence of avidyā.
+
+(The opponent):—Then even the non-perception in suṣupti is due to avidyā.
+
+(Answer): —No, because this non-perception is the natural state (of Ātman).— (To explain): It is the immutable state of Ātman that constitutes His real nature, because it is not dependent on other things. No changing state can ever constitute His real nature, because it is dependent on other things. Certainly the real nature of Ātman has no need of an external operative cause. It is only a specific aspect of Ātman that stands in need of an external cause to bring it about. This specific aspect is a change, and perception (of external objects) in the jāgrat and svapna states is a specific aspect (of the Ātman). Indeed, that state of a thing which does not depend on an external cause is the real nature of that thing; what is dependent on an external cause does not constitute the inherent nature of the thing, inasmuch as it disappears on the disappearance of the external cause. Therefore, suṣupti being the inherent state of the Ātman, the specific aspect (of perception) is then unmanifested, whereas it is manifested in the jāgrat and svapna states.
+
+Fearlessness is incompatible with duality.
+In the case, however, of those who hold that there exists an Īśvara and a universe distinct from the Self, there can be no cessation of fear; for, fear arises from an external being; and an external being, if existent, can never undergo annihilation; and[15] what is nonexistent cannot make its existence felt.
+
+(The opponent):—The external being becomes the source of fear only when conjoined with another cause.[16]
+
+(Answer): —No, for it is the same with this other cause. Even supposing that the external being becomes the source of fear only when there exists another auxiliary co-operative cause, permanent or transitory, such as good and bad acts (dharma and adharma), we cannot suppose that such a cause will ever cease to exist, and therefore there would be no cessation of fear. If, on the contrary, we should suppose that such a cause would cease to exist, then existence and non-existence would be mutually interchangeable, and no faith could be placed in anything whatsoever.
+
+Supposing fear can arise without a cause and is therefore not caused by īśvara, even then there would be no cessation of fear. If fear be inherent in Ātman, then it would cease only with the cessation of Ātman. But no follower of the Vedas would ever admit that Ātman will ever cease to exist.—(S).
+
+On the other hand, this objection does not apply to the theory of oneness, inasmuch as (the fear of) saṃsāra as well as its cause are creations of ignorance. Certainly, the second moon seen by the ṭmīṛa-diseased eye neither comes into being nor undergoes annihilation.
+
+Fear being caused by ignorance, it disappears on the disappearance of ignorance. If it be caused by an external object, then there will be fear always. If it be caused by the Self, then the Self having no control over it, it would not cease unless the Self ceases to exist, which nobody is prepared to grant. And if the Self should cease to exist, there would be none to reap the fruit of the cessation of fear. If we hold that fear is caused by mere avidyā, all this can be easily explained. When avidyā will be absent, fear will be absent too; for, fear arises only when there is avidyā. Fear arises when Brahman is not realised. Whence can fear arise when Brahman is realised? Where is the serpent when the rope is seen? Therefore avidyā alone must be the cause of fear.—(S).
+
+Ignorance and knowledge are not the attributes of the Self.
+(The opponent):—Then knowledge and ignorance, vidyā and avidyā, are the attributes of Ātman.
+
+(Answer):—No, because they are cognised in immediate perception (pratyakṣa). Discrimination and non-discrimination, knowledge and ignorance, are, like colour, perceived by immediate perception, as pertaining to the mind (antaḥ-karaṇa). Certainly, as an object of immediate perception, colour can never be an attribute of the percipient. And avidyā or ignorance is cognised by one’s own experience, “I am ignorant, and my understanding cannot discriminate.” So also, knowledge or discrimination is cognised in one’s own experience; and the wise impart their knowledge to others, and accordingly those others understand also. Therefore knowledge and ignorance, vidyā and avidyā, should be brought under the category of name and form. Name and form are certainly not the attributes of the Ātman, since the śruti says:
+
+“He who is called Ākāśa is the revealer of name and form. That which is distinct from them is Brahman.”[17]
+
+These again, name and form, are mere fictions, just as, with reference to the sun, day and night are mere fictions; they do not exist in reality.
+
+Attainment is knowledge.
+(The opponent):—In the theory of non-duality, an identical being would be both the agent and the object of the action spoken of in the śruti “this Ānandamaya Self he attains.”
+
+(Answer):—No, for this attainment consists in mere knowledge. No reaching, as in the case of a leech (jalūka), is meant here.—What then?—The reaching spoken of in the śruti means mere knowledge.
+
+I. e., the knowledge “I am Brahman,” which removes avidyā as well as its effects erroneously ascribed to Brahman, the True Self. So that, on the attainment of knowledge, there would be no occasion for this objection.—(A).
+
+It may be urged that the Ātman never sees himself as subject to pleasure and pain; i. e. it may be objected that, since Brahman who is ever free is never subject to saṃsāra, He cannot regard the cessation of saṃsāra, resulting from knowledge, as of any benefit. In reply, we ask, then tell me who the seeker of mokṣa is. There being no saṃsārin other than Brahman, there would be no seeker of mokṣa if Brahman be not subject to saṃsāra, and the scriptures treating of mokṣa would all go in vain. Moreover, in the states of jāgrat, svapna and suṣupti, the Self experiences Himself as subject to saṃsāra, by His inherent Consciousness, as “I am black, I am happy, I do not know.” Being devoid of causes and effects, of the senses and the body, the Supreme Ātman is not subject to such division as the agent and the object, and so on. Because of the absence of these, the Ātman is nothing but pure Consciousness. Knowledge removes from the Ātman all connection with action, which arises from avidyā. In Himself the Ātman is unrelated to action. No works are necessary for one to attain one’s own inherent nature; for works are necessary only to bring about a change or what is not inherent in the nature of a thing. The rituals enjoined in the Veda are useful only in cleansing the mind and preparing the way for the removal of ignorance.—(S).
+
+(The opponent):—Attainment should be understood in its literal sense, it being declared in the śruti that the knower attains Ātman.
+
+(Answer):—No; for actual union is not seen in the case of the Annamaya self.
+
+When the knower is said to pass from the external world into the Annamaya self, we find that no actual reaching takes place as in the case of a leech or in any other fashion.
+
+(The opponent):—The Manomaya, or the Vijñanamaya, having gone out towards external objects, turns back again and attains itself, i. e., abides in itself.
+
+Like the manas or buddhi, which, after going out towards external objects through its vṛttis or functions, turns back and reaches itself, so also the Ātman goes out towards the physical body, etc., through manas, and then turning back, comes to Himself.—(S).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6366,6 +12332,85 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Answer: Not so, for the attainment consists in mere enlightenment. The reaching taught here is not like that by a leech. How then? The text treating of attainment means merely realisation.footnote{"The blissful self is not the supreme Self, nor is there any saṁkramaṇa in the sense of entry. But what is meant here is the transcendence or negation of the blissful self, accepted falsely as the Self, through the realisation of Brahman, not as an object, but as identical with the Self."—A.G.}
+
+Objection: Attainment in the literal sense is meant here by the expression upasaṁkrāmati.
+
+Answer: Not so, for this is not seen in the case of the body made of food; for in the case of one reaching the (cosmic) food-body (i.e. Virāṭ), one is not seen to reach out from this external world like a leech or in any other manner.
+
+Objection: (Attainment is possible in the sense that) the mental body or the intellectual body, when it has gone out (in dream etc.), can return to acquire its own natural state again.
+
+Answer: No, for there can be no action in one's own Self. (Moreover), the topic raised (by you) was that somebody, different from the food-body reaches the food-body; to say now that either the mental body or the intellectual body reaches its own state involves a contradiction. Similarly, the returning to its own state by the blissful self is not the meaning of saṁkramaṇa.footnote{The opponent might say that the saṁkramaṇa, in the case of the blissful self, means the attainment of its natural composure after a sorrowful experience. But this also is open to the objection that this runs counter to the opponent's line of argument, and the existence in one's own nature is not an acquisition in the real sense.}
+
+Therefore saṁkramaṇa does not mean acquisition, nor does it mean the reaching of one of the five sheaths beginning with the food-body, by one among themselves. As a last resort, saṁkramaṇa can reasonably consist only in realisation by some entity, other than the selves beginning with the food-self and ending with the blissful self. If saṁkramaṇa means realisation alone, then through that saṁkramaṇa i.e. through the rise of knowledge about the difference of the Self (from the non-Self) is removed the error of thinking of the non-Selves like the food-body as the Self, which error arises from the association of the Self with the cavity of the heart; for the Self, while residing within the blissful self, really permeates everything, since It entered into creation after projecting all things counted from space to food. The word saṁkramaṇa is used figuratively with regard to this eradication of error created by ignorance, for in no other way can the attainment of the all-pervading Self be justified. Moreover, there is no other thing (that can reach the Self). Besides, the attainment cannot be of oneself; for a leech does not reach itself. Hence it is with a view to realising the Self, which has been defined above in the text, "Brahman is truth, knowledge, infinity" (Tai. II. i. 1), that becoming many, entering into creation, acquisition of bliss, fearlessness, attainment, etc. have been attributed to Brahman, conceived of as the basis of all empirical dealings; but with regard to the really transcendental Brahman, beyond all conditions, there can be no such ascription.
+
+Tat api, with regard to this also—with regard to the fact that by reaching, i.e. realising, the unconditioned Self by stages in this way, one ceases to have any fear from anywhere, and one gets established in the state that is fearlessness—eṣaḥ ślokaḥ bhavati, there occurs this verse. This verse stands for expressing briefly the meaning of the whole topic, the gist of this Part called the Ānandavallī, the Part On Bliss.
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+(Answer):—Seeing that one cannot act upon oneself, you have asserted that some one outside the Annamaya self passes into the latter; but you here speak of the Manomaya or the Vijñānamaya returning to itself: this is a self-contradiction.
+
+Even a leech, however active, cannot reach itself by itself. Even supposing that a leech, being made of several parts, reaches one of its parts by another, the Ātman cannot do so, inasmuch as He has no parts.—(S).
+
+So, too, it is impossible to explain the actual attainment of the Self by the Ānandamaya.
+
+Therefore the attainment is not reaching. Neither is it one of the Annamaya, &c., that attains Brahman. As the only remaining alternative unobjectionable view, the union (spoken of here) must be mere knowledge, attained by one who is outside the sheaths ranging from the Annamaya to the Ānandamaya.
+
+It is only from ignorance that the Supreme Self, the Innermost Self in all, who lies beyond all sheaths and who is immutable, is said to attain or know the Self, just as it is on account of ignorance that ākāśa is said to be a spacegiving substance.—(S).
+
+When union is thus viewed as mere knowledge, (we can understand how), on the rise of the knowledge of one’s true Self, vanishes away the Ātman’s illusory knowledge, that identification of the Self with the not-self—such as the Annamaya—which arises from the Ātman’s connection with the heart-cave,—that Ātman who is within all, who abides in the not-self including the Ānandamaya, and who, having created the universe from the ākāśa down to the physical body, then entered into that very universe. The word “attain” is used in this figurative sense, namely, the cessation of illusion of avidyā or ignorance; the attaining of the all-pervading Ātman cannot indeed be explained in any other way. Moreover, there is no being other than Ātman; and one cannot attain oneself. Certainly a leech does not attain itself. Therefore, it is only with a view to impart the knowledge of the oneness of the Self with Brahman defined above in the words “Real,Consciousness, Infinite is Brahman,” that Brahman who is the object of all experience is represented as multiplying Himself, as creating the universe, as entering it; as the Flavour attained by the wise, as the Fearless, as the Goal attained, and so on; whereas, in point of fact, no such conditions can exist in the unconditioned Brahman.
+
+That is to say, all this representation is intended to lead to the knowledge “I am Brahman” who is the Real, the Infinite, the never-failing Consciousness. On the rise of the sun of knowledge, the Self who lies beyond the five sheaths devours one by one all the five sheaths, and, like a lamp, becomes extinguished in Himself.—(S).
+
+A summary of the foregoing discussion.
+Sāyaṇa gives a clear summary of the results of the foregoing discussion as follows:
+
+(Question):—Who is meant by the words “he who thus knows?”— Is it Paramātman or some one else? It cannot be Paramātman, for, He is the one to be known and cannot therefore be the knower. It cannot be some one else either, for, it would be opposed to the teaching such as “That, Thou art.”
+
+(Answer):—This objection does not apply to our theory; for, the Paramātman can be both the knower and the known. When conditioned by the physical body, the senses, and other upādhis, He is the knower; as the one partless Bliss, He is the one to be known.
+
+(Objection):—The śruti says that ‘he who thus knows’ attains Brahman. Attainment (saṃ-kramaṇa) means firm conjunction, as we find in the case of a leech firmly holding on to a blade of grass; and certainly, the knower, the Paramātman, conditioned by the upādhis such as the body and the senses, cannot be said to attain the Annamaya self in the manner of a leech.
+
+(Answer):—Not so, for, attainment here means the disappearance of illusion as a result of knowledge. And accordingly the Bhāṣyakāra (Śaṅkarāchārya) has said, “the word ‘attain’ is used in a figurative sense,—the cessation of illusion, of avidyā.” Mere knowledge cannot indeed be the means of attaining, in the literal sense; we do not, for example, find that the mere knowledge “this is composed of collyrium” ever attaches collyrium to the eye.
+
+(Objection):—Already, in the words “departing from this world” occurring in the first instance, the śruti has spoken of the disappearance of illusory knowledge concerning external objects such as children.
+
+(Answer):—If so, then, by the attainment of the Annamaya self the śruti may mean that the illusion regarding children and the like will spring up no more. W'e have accordingly explained the attainment of the Annamaya to mean resting in the Annamaya self. On the same principle, by the attainment of the Prāṇamaya we mean that, as a result of the realisation of the Prāṇamaya self, the illusion of the identification of the Self with the Annamaya, which has once disappeared, does not spring up again. And so in the subsequent cases. Though the Annamaya, etc., are not the True Self, still, they are spoken of as the Self, because from illusion they are commonly regarded as the Self, as the thing corresponding to the notion of ‘I.’ Seeing that Brahman, the Real Bliss, is beyond speech and thought, the śruti does not speak of the attainment of Brahman, the real Bliss, by the four-aspected bliss of the Ānandamaya-kośa, though as a matter of fact there exists such attainment.
+
+[1]:
+
+i.e., the Virāj.—(Y).
+
+[2]:
+
+i.e., he sees that he is identical with Brahman in the form of the physieal matter comprising both the individual (vyaṣṭi) physical body as well as the universal (samaṣṭi) physical body,—(V).
+
+[3]:
+
+i.e., the Sūtrātman.—(V).
+
+[4]:
+
+Ante p. 524.
+
+[5]:
+
+Bṛ. Up. 1-4-10.
+
+[6]:
+
+Chhā 6-2-1.
+
+[7]:
+
+Ibid 6-8-7.
+
+[8]:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7266,6 +13311,459 @@ title = "०२ ब्रह्मानन्द-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Yataḥ, that from which — from the Self, which is unconditioned, has the aforesaid definition, and is non-dual and Bliss; vācaḥ, words that stand for conditioned objects. Though words are applied by their users even with regard to the unconditioned and non-dual Brahman, expecting to express It because of Its similarity with other substances still those words aprāpya, without reaching, without expressing (that Brahman); nivartante, turn back, become despoiled of their power. The word manaḥ stands for a notion, a cognition. And as a word proceeds to anything, supersensuous though it be, conceptual knowledge also strives to encompass that thing as well as its significance; and where there is knowledge, there words too go. Hence words and ideas, speech and mind, move together everywhere. Therefore, that Brahman which is beyond all concepts and all words, and which has such attributes as invisibility, from which words, though used by their utterers in all possible ways for expressing Brahman, return manasā saha, together with the mind — with conceptual knowledge that is able to encompass everything else; the vidvān, one who has known, through the aforesaid process; that brahmaṇaḥ ānandam, Bliss of Brahman — the supreme Bliss of Brahman that is the Self of the follower of the Vedas, who is sinless, unaffected by desire, and wholly free from all craving—the Bliss that is free from the relation of subject and object, is natural, eternal, and indivisible; (the man of knowledge) having known that Bliss, na bibheti kutaścana, is not afraid of anything, for there remains no cause of fear. There does not certainly exit anything, distinct from the man of knowledge, of which he can be afraid; for it has been said that, when anyone creates the slightest difference in this Brahman, through ignorance, then one is subject to fear (Tai. II. vii). But since for the enlightened man, the effects of ignorance have been removed like the second moon seen by a man with diseased eyes, it is proper that he has no fear of anything. This verse was quoted in the context of the mental self as well, because the mind is an aid to the knowledge of Brahman. But there the idea of Brahman was superimposed on the mental self, and then by saying by way of eulogy of that imaginary Brahman that "one is not subject to fear at any time" (II. iv), fear alone was denied; but by saying, "he is not afraid of anything", in the (present) context of the non-dual (Brahman), the cause itself of fear is negated.
+
+Objection: But causes of fear, viz omission of good deeds and commission of bad deeds, do persist (even in his case).
+
+Answer: Not so.
+
+Objection: How?
+
+The answer is: (Such omission and commission) na tapati, do not worry or afflict; etam, such a man, who is a knower as aforesaid. Ha and vāva, are particles implying emphasis.
+
+Objection: How, again, omission of virtue and commission of sin do not afflict (him)?
+
+The answer is: When death approaches, the remorse comes in the form—"Kim, why; na akaravam, I did not perform; sādhu, good deeds?" Similarly, the repentance in the form—"Kim, why; akaravam, I did; pāpam, prohibited things?"—comes to him who is thrown into hell. These two—omission of the good and commission of the bad—do not torment this one, as they do the ignorant man.
+
+Objection: Why, again, do they not afflict the enlightened man?
+
+The answer is: Saḥ yaḥ evaṁ vidvān, he who knows (Brahman) thus; spṛṇute delights or strengthens; ete ātmānam, these two– virtue and vice, the causes of grief—which are (really) the Self. The idea is that he considers both as identified with the supreme Self. Hi since, he who having divested both virtue and vice of their individual distinctions, has known ete ātmānam eva, these two as verily the Self; he ātmānam spṛṇute, strengthens the Self. Who? Yaḥ evaṁ veda, he that knows Brahman thus—as non-dual and Bliss as described earlier. Virtue and vice, seen by him as identified with the Self, become powerless and harmless, and they do not bring about rebirth. Iti upaniṣat, this is the secret instruction—thus has been stated in this Part the knowledge of Brahman called Upaniṣad. The idea is that the most secret of all knowledge has been revealed; for in it is ingrained the highest consummation.
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+If jīva and the Supreme be identical, either jīva should he merged in the Supreme, or the Supreme should be merged in jīva. In the former ease, the existing saṃsāra should pertain to the Supremo; in the latter case there would be no place for the Supreme, the Ruler of jīvas.—(V).
+
+[9]:
+
+i.e., the jīva.
+
+[10]:
+
+At the commencement of this Vallī.
+
+[11]:
+
+such as Īśvara.
+
+[12]:
+
+Bṛ. Up. 1-4-10.
+
+[13]:
+
+Bṛ. Up. 4-4-20.
+
+[14]:
+
+Avidyā is the erroneous identification of the Self with the body, etc.—(A).
+
+[15]:
+
+This is said against a possible supposition of the opponent, that fear is non-existent and is therefore absent in mokṣa.
+
+[16]:
+
+This other cause being jīva’s dharma and adharma.
+
+[17]:
+
+Chhā. Up. 8-14-1.
+
+Brahman is beyond speech and thought.
+tadapyeṣa śloko bhavati || 16 ||
+ityaṣṭamo'nuvākaḥ
+
+16. On that, too, there is this verse.
+
+Here is a verse which also teaches that on realising— by knowledge, in the manner described above— that One, the Unconditioned Self, one is not afraid of any thing whatever, i. e., attains a fearless permanent stay. This verse serves also as a brief summary of the whole teaching of the present section, the Ānanda-Vallī.
+
+This verse is quoted for the purpose of explaining the view that Brahman is beyond the scope of speech and thought.
+
+[Anuvaka IX]
+1. He who knows the bliss of Brahman, whence (all) words recede, as well as mind, without reaching, he is not afraid of any one whatsoever.
+
+From the Unconditioned Non-dual Bliss-Self defined above, all words—all designations which can denote only conditioned things such as substances (dravya), but which are employed by authors to denote the Unconditioned Non-dual Brahman alike, because of the fact that He is also an existent thing—recede without reaching Him; i. e., failing to denote Brahman, they show themselves powerless. Mind (manas) means thought, cognition. And whatever thing speech is employed to denote,—and it is employed to denote even the supersensuous,—thought also proceeds to comprehend that thing. And wherever cognition acts, there speech also acts. Thus everywhere speech and thought, word and cognition, act together.
+
+[1] Be it known that Brahman lies beyond the reach of speech. Because of the absence in the Paramātman of the features—such as relation with another thing, attributes, action, genus, popular usage, etc.,—which may occasion the application of words, the śruti studiedly asserts, in the words “without reaching,” that Brahman cannot be denoted by words. We have therefore said before (Vide p. 237 et seq.) that the words “Real,” etc., merely define the nature of Brahman by denying the applicability to Him of substantives and attributives which are applicable only to the five sheaths. We hold that the Self is Brahman devoid of the ideas of ‘I, Fgo’ and ‘mined Therefore, words which are applicable to substantives &c. recede from Brahman because of the absence of the necessary features mentioned above. As well as mind: All cognitions which are transformations of mind (buddhi) are incapable of reaching Him who is the Witness of the mind and its functions. Therefore, as cognitions fail to reach Him, words which generate cognitions ‘recede, as well as mind,’ i. e., as well as the cognitions produced by the words.
+
+(Question):—Then how is it that Brahman is said to be known through the śāstras or scriptures?
+
+(Answer):—All the words which are used to impart a true knowledge of Brahman only give us to understand Him indirectly, by implication; they fail to denote Him directly.
+
+The mental cognition which is generated by a word has a form, and so fails to reach the self-conscious Brahman; thus cognitions recede from Him along with the words.
+
+The Word removes our ignorance of Brahman without denoting Him.
+(Question);—If Brahman be beyond speech, and beyond the thought generated by speech, how can speech (Revelation) remove the ignorance concerning Him?
+
+(Answer) Speech, such as “That, Thou art,” has that peculiar power in it in virtue of which it removes the ignorance concerning Ātman without directly designating Him, just as, in the case of a man who is asleep, his sleep is removed by such words as “O Devadatta, arise” which are used to awake him, but which do not designate him who awakes. And ignorance disappears because it has a weak basis as compared with knowledge. Knowledge is the very essential form of the Self, and therefore ignorance can hardly exist in the Self. Moreover, speech has an inconceivable power, as seen in the case of spell-chants used for curing bites of poisonous animals; and accordingly we know Brahman through words, which, without directly denoting Him, can produce a knowledge of Him and thereby dispel our ignorance. When men who are asleep are awakened by means of words, they give up sleep and awake without having grasped the relation between the words and what is denoted by them; for, in sleep no one grasps words as he grasps them in the waking state. Thus in the case of a man who is asleep the knowledge caused by speech is effective though there is no grasp of the relation between the words and their respective meanings. So when ignorance is despelled by speech, there can arise the knowledge ‘I am Brahman/ Though the words ‘that’ and' thou’ in the sentence “That, Thou art,” can in themselves denote only the conditioned consciousness, the sentence as a whole generates by implication the idea of the One Invisible Essence,—of Brahman as identical with the Inner Self, though this last is not directly denoted by the words; and this knowledge of the oneness destroying the ignorance of it, we realise in experience our identity with Brahman.
+
+The two occurrences, namely, the rise of knowledge and the disappearance of ignorance, are not identical and simultaneous; they are related as cause and effect, the one preceding the other. There is therefore no room for any such question as “which of them precedes the other?” The word which dispels ignorance (avidyā) gives rise to the knowledge 'I am Brahman'; and this knowledge disappears along with ignorance after destroying it, just as the medicinal drug itself disappears after removing the disease. Then there remains that One who is ever self-conscious, pure, and free.
+
+The doctrine of the injunction of Brahma-jñana refuted.
+Thus Brahman being eternal and ever free, no necessity exists either for operation (bhāvanā) of any kind or for evidence (māna) of any other sort.
+
+Brahman being Himself Consciousness, He is above the ordinary run of knowable things; and it is only in the case of the knowable things of our ordinary experience which are known through external means—that is to say, in the case of things which are not self-known like Brahman— that a necessity for external evidence exists. Unlike the fact that “there are fruits on the bank of the river” asserted by a trustworthy person, the fact of Brahman’s non-duality is not amenable to such evidence as sensuous perception (pratyakṣa); how, then, can one say that the śruti speaking of Brahman’s non-duality stands in need of further evidence? What evidence does one need to become conscious of That One, by whose presence alone one becomes conscious of the knower, of the instrument of knowledge, of the object known, and of the resulting knowledge. Unlike the consciousness of a pot, which suffers interruption for want of appropriate conditions—an appropriate time, an appropriate place, an appropriate state of mind,—the consciousness of Brahman never suffers interruption in any State whatever, in jāgrat or svapna or suṣupti; for, He is the witness of the presence or absence of the interrupting causes. The mind which apprehends ‘this should be done thus,’ and ‘this should not be done thus,’ does not exist by itself; it has its being in this One, the Self; what operation or external evidence, therefore does His existence need? What evidence does the One Consciousness need, that One who is wide awake even prior to the operation of the agent, etc.,—that is to say, in suṣupti, etc.,—unassociated with conditions (upādhis) and unconcerned with the not-self?
+
+Though commanded by a Vedic injunction, how can one see that Thing which is not denoted by words and which thought, too, cannot reach? Being eternally existent, Ātman does not stand in need of human effort to bring Him into being; and being beyond the reach of speech and thought, neither can the knowledge of Him form a subject of injunction. If the statements of fact such as “That, Thou art,” should be construed as subsidiary to the injunction of knowledge, “the Ātman should be seen,” then, the identity of the Self and Brahman asserted in such subsidiary propositions will have to be set aside, as lying outside our ordinary experience; for nothing that is said in a subsidiary proposition can be accepted as meant by the Veda to be true if it should run counter to the evidence furnished by sensuous perception and the like. It is true that the Veda sometimes enjoins things which do not exist as facts of our ordinary experience, as, for instance, when it enjoins us to regard the heavens as fire; but it does so only when the several things spoken of, such as the heavens and fire, are, when taken by themselves, facts of our experience. On the contrary, Brahman who is said to be eternally pure and free is never a fact of our ordinary experience and cannot therefore form a subject of an injunction. A Vedic commandment, though lying outside our ordinary experience, can be made out, as formed of a peculiar correlation of several known things brought together; but Brahman is one and indivisible and is not a composite thing which can be spoken of in a sentence as made up of several detached parts correlated together: Brahman cannot therefore form a subject of injunction.
+
+It cannot be urged that such a thing as the Brahman described above cannot possibly exist; for, how can one say that such a Brahman cannot possibly exist, seeing that evidence as well as non-evidence, as also spurious evidence, all do bear testimony to His existence—all of them existing to us only as witnessed by Him who is the Eternal Consciousness?
+
+(Objection):—If the Vedanta does not enjoin knowledge, how can its teaching be authoritative?
+
+(Answer):—Why should not the assertive[2] sentences, such as “That Thou art,” be regarded as authoritative? They do impart knowledge, which removes the ignorance of the Immutable Consciousness as also the pain that results from that ignorance. Even the injunction (niyoga) of knowledge can have no meaning unless this knowledge of the Immutable Consciousness be held as true; and the injunction itself, which is insentient, cannot make itself known in the absence of this Consciousness.
+
+If the Vedanta enjoins the knowledge of Brahman, in the words “He shall see Ātman,” we ask, whence is the existence of the Unconditioned Brahman known? Is it from the sentence of command or from any other sentence? It cannot be from the sentence of command; for the whole meaning of the sentence consists in enjoining on man the duty of acquiring knowledge of Brahman. A sentence of command enjoins a duty on man without reference to the reality or unreality of the things referred to in it, and cannot therefore be an authority as to the real nature of the things it speaks of.
+
+In point of fact, knowledge cannot form a subject of injunction, inasmuch as it cannot be done or undone or otherwise done by a person at will; he cannot therefore undertake the act though he may be enjoined by hundreds of sentences. He can engage only in an act which it is possible for him to do. It cannot be said that the nature of Brahman can be known from such assertive sentences as “That Thou art;” for, these sentences being held as subsidiary to the sentence of command, cannot describe Brahman unconditioned by the subject-matter of the main proposition; and therefore Brahman described in such subsidiary assertive sentences must be one who is concerned with action. Those who are given never to transgress Vedic commands may even eat their own flesh and give up their dear lives, these acts being in their power to do. But one does not undertake the boiling of gold pieces though enjoined. He who, believing that he is enjoined by śruti to know Brahman, blindly undertakes the act without any regard to its possibility, would fail to achieve his purpose and so put himself to unnecessary pain, like the thief among boiler-makers.[3]
+
+Neither can it be said that contemplation (upāsanā) of the Conditioned Brahman, which can form the subject of an injunction, gives rise to the Brahma-jñāna or knowledge of the Unconditioned; for, it is a principle laid down in the śruti and the smṛti that the result of contemplation is the attainment of the Conditioned Brahman in accordance with the contemplation, but not of the knowledge of the Unconditioned.
+
+If the contemplation enjoined does not comprehend the real nature of Brahman, then such a contemplation cannot give rise to Brahma-jñāna; the idea of silver, repeated ever so often, cannot give rise to the idea of the mother-of-pearl mistaken for silver.
+
+If the Ātman could be known, then injunction of the knowledge (jñāna) or contemplation (upāsanā) of the Atman would be possible. As the śruti saysthat the Ātman cannot be known, there can be no injunction of the knowledge or contemplation of Ātman who is beyond the reach of knowledge.
+
+The Niyoga-vādins hold that the Upaniṣads give us to know the Reality only in connection with an injunction, believing that a mere assertive sentence of the Veda unconnected with an injunction has no value as evidence of truth. This cannot be; for, it is works that are enjoined in the Vedic injunctions, and a person may be directed by these injunctions to do acts, which he can accomplish with effort. How can he ever be made to undertake what has not to be accomplished by effort and action, namely, the real nature of the Self?
+
+Neither is it the knowledge of the Self that is enjoined here in the Upaniṣad by the sentences of command; for such an injunction is included in the general injunction “Every one shall study his own section of the scriptures.” Just as the knowledge of the injunction of a sacrificial act does not itself require an injunction other than this general injunction, so also the knowledge of Ātman does not require a separate injunction.
+
+Suppose the Niyoga-vādin says as follows:—It may be so, if, even in the absence of an injunction, we find people regarding Self-knowledge as a means to the end of man. On the contrary, we do not find that such is the case. It being only from a Vedic injunction of Self-knowledge that we come to know that Self-knowledge leads to the good of man, neither mere assertive statements nor other sources of knowledge can impart the knowledge of that fact.
+
+(We Answer):—It is not so; for we cannot conceive of any result of knowledge other than a comprehension of the object to be known. Since the knowledge of the Self can arise even in the absence of an injunction other than the general one “Every one shall study his own section of the scriptures,” what purpose is there to be served by an injunction of Self-knowledge?
+
+Suppose the Niyoga-vādin rejoins thus:—It is not the śābda-jñāna, or such knowledge of the Self as can be imparted by the words of the śruti, that is enjoined in the Upaniṣad. On the other hand, the Upaniṣad enjoins quite a different knowledge of the Self. It enjoins the achievement of that transcendental intuitive knowledge of the Supreme Self through the cultivation of perfect self-control, perfect tranquillity, perfect endurance, perfect balance of mind. Indeed it is not possible to comprehend Brahman, like a jar, by such knowledge as can be imparted by words, inasmuch as Brahman is not a thing which can be denoted by a sentence. The import of a sentence, as held by experts in the subject, consists in the correlation of things denoted by the several words in the sentence. We do hold that Vākya or speech is the right source of knowledge regarding Brahman; but, as lying beyond the scope of speech, Brahman’s real nature cannot form the import of a sentence; so that we are forced to admit that Brahman has to be comprehended by some other kind of knowledge than that produced by words.
+
+Against this it may be urged as follows:—If you do not grant that Brahman can be comprehended by such knowledge as can be imparted by a sentence, then Brahman cannot be taught by the Vedas.
+
+The Niyoga-vādin answers:—You cannot say so; for, Brahman does form the subject of Vedic teaching, inasmuch as He is comprehended by that intuitive knowledge (sākṣātkāra) which is achieved by a constant contemplation of such knowledge of Brahman as is pro-duced by the Vedic texts. We cannot admit, on the mere authority of your dictum, that Brahman constitutes the subject of Vedic teaching, and forms the import of a sentence; for, then, knowledge of Brahman would not depend on the effort of man. Unlike Dharma, the Ātman’s nature cannot form the import of a sentence, as He cannot be connoted by any word. Even supposing that He is connoted by a word, He cannot form the import of a sentence; for, single detached words can only connote universals (sāmānya) or generic attributes, whereas a sentence as a whole points to a particular object. Though Brahman may be conceived as a universal (sāmānya), He cannot be regarded as a particular. In point of fact, however, the Vedāntin holds that Brahman does not admit of such distinctions as a universal and a particular; so, how can He be comprehended by speech? Being not denoted by a word, Brahman cannot form the import of a sentence; so that no knowledge of Brahman can be imparted by speech. Therefore the intuitive knowledge that “I am Brahman” is beyond the reach of a sentence; and as this intuitive knowledge is generated by a constant contemplation of that knowledge of Brahman which can be imparted by the Vedas, Brahman may be regarded as forming, in a way, the subject of the Vedic teaching.
+
+The One Self is self-luminous, unconditioned, immutable, non-dual.
+(Siddhānta):—A refutation of the theory that the nature of Brahman is taught m the Upaniṣads in association with an injunction is contained in the verse quoted by the Upaniṣad here and explained by us. ‘This is the object known,’ ‘this is knowledge,’ ‘I am the knower,’—being thus always clearly perceived as distinguished from one another, it is not these three categories of things, of which the Ātman is ignorant. Neither can the Ātman, who is the Witness of all cognitions, be of a nature other than that of pure consciousness; that is to say, the Pratyagātman, being the basis of all illusory manifestations, cannot himself be an illusory manifestation. Though of the nature of pure consciousness, the Ātman is not perceived as such owing to ajñāna, illusion, ignorance. He has nothing in Him to cast off and has nothing to acquire. Being the Witness of all that is cast away, and of-all that is acquired, He must in Himself be immutable, subject to no change; and He becomes the Witness of the perceiver, etc., only in virtue of His association with ajñāna which is the cause of the perceiver, etc. It is the ego—the buddhi, the understanding—that takes these forms, “I know,” “I do’not know;” and this ego is only an aspect or function of the mind (antaḥ-karaṇa-vṛtti) and is the seat of pratya-bhijñā, the faculty of the cognition of identity, i. e., the faculty which holds together in association the different cognitions in their sequence. It is the perceiver— i. e., the mind, the antaḥ-karaṇa with a semblance of consciousness —that lacks or comes by knowledge. As the Ātman beyond all the sheaths is indivisible, He cannot put on the different forms referred to, as the mind can. It is the knower—ī. c., the ego, the agent, who puts on different forms, and who has a semblance-consciousness,—who is said to recognise, in the form “this is the thing I saw” or “I am the same person that was”: i. e., at the present moment, when the mind is impressed with an object presented to the senses, he recalls his former experience as the perceiver of an object, having all along carried with himself the impression of the object caused by the experience thereof in a former state of mind. Like this recognition of identity, even ignorance (ajñāna), etc., pertain only to the mind, not to the Immutable Consciousness; and it is by illusion that one thinks that ignorance, etc., pertain to the Self. This is a fault of the mind (buddhi): it is buddhi, the ego, the mind with reflected consciousness, that puts on the forms of external objects, the form of the self or knower, and the appearance of consciousness. Such variety and change of forms cannot pertain to the Self who is Immutable.
+
+Knowledge of the one Self imparted by Revelation.
+By the process of manana, i.e., by following what is called the method of ‘conjoint presence and absence’ (anvaya-vyatireka) as indicated by the śruti, the aspirant of mokṣa sets aside as foreign to the True Self, all that is the not-self,—which is perceived by the mind, and whose form is reproduced in the mind at the time of perception,—seeing that the not-self is not always present in the jāgrat, s vapna, and suṣupti states; and, seeing that pure consciousness is always present in all states, he holds on in the mind to that pure Consciousness, the Self, the ‘Thou’, the mind being then thrown into the form of the pure consciousness, which is not a thing that can be described in a sentence; that is to say, which does not admit of that correlation of things which is necessarily comprehended in the import of a sentence. Then the sentence “That, Thou art” or the like, shewing the unreality of what is inconstant produces the knowledge “I am Brahman,” a state of the mind (buddhi-vṛtti) which, at the very next moment after its rise, burns away the ignorance of the Self and all its effects and gives the student to know that the Self is Brahman and that Brahman is the Self,—to know the Unconditioned One. Just as in virtue of the agreement in case (sāmānādhikaraṇya) of the two terms in the sentence “The ākāśa in the jar is the mighty expanse of ākāśa,” we set aside the limitations of the two ākāśas as incompatible with their unity and comprehend the one ākāśa underlying the two limited ones spoken of as identical, so also, in virtue of the agreement in case of the two words ‘That’ and ‘Thou' in “That, Thou art,” which shows the things directly denoted by the two words are related as substantive and attributive, we set aside all the limitations denoted by the two words as incompatible with the unity here implied and intuitively comprehend the One, not forming the direct import of the sentence; and inasmuch as the words of the sentence have thus served to indicate the One Reality, the knowledge of the One may be considered to have been directly imparted by the sentence,— the sentence being by itself capable of imparting the knowledge of the One who does not form the import of a sentence.
+
+No external evidence is necessary to prove the Self.
+The assertion that another kind of knowledge has yet to be achieved is like threshing the husk of the grain. Nonconception, misconception and doubt are found to arise only with reference to a jar and the like, but not with reference to the cogniser’s cognition and the Witness-consciousness. As to cognition there can be no non-cognition, misconception or doubt; for, being immediately present before consciousness it does not need an external evidence. (To explain):—A cognition, whether it is in the form of certainty or of doubt, presents itself to the cogniser without any medium; wherefore it does not need an external proof. Nor does even the cogniser admit of non-cognition, misconception or doubt, inasmuch as he is immediatly present before the Witness-consciousness. Such being the case, it needs no saying that the Unconditioned Self whose never-failing consciousness bears a constant testimony to the existence of the cogniser, cognition, etc., require no external evidence at all.
+
+Therefore no knowledge other than that imparted by the words of the Upaniṣad has to be achieved for further enlightenment. Moreover, this Unconditioned non-dual Self, admitting of no such relations as are implied in the direct import of any sentence, is experienced in suṣupti; and this experience cannot be an illusion, as it is supported by the authority of the śruti which says “As to the view that there (in the suṣupti) he does not see, (we say), though seeing, he does not see.”[4] The very inherent consciousness of the Brahman-Self manifesting itself in that state of mind which results from a proper understanding of the final teaching of the Upaniṣads, constitutes the knowledge which can remove the nescience, that knowledge being as constant as the Self whereas the not-self is but a temporary manifestation. This Self cannot be regarded as the known or the unknown, as knowledge or ignorance, as one who knows or one who knows not; for such things exist to us as witnessed by the Self; and even His witnessship is not absolutely real. Wherefore no further knowledge is called for with a view to an elimination of these elements from the Self.
+
+Knowledge of Brahman cannot be enjoined.
+An injunction (niyoga), moreover, can command a person to do what lies in his power; but knowledge of things as they are, depends, not on the will of a person, but upon things themselves. If the knowledge ‘it is to be done thus’ and ‘it is to be done not thus’ can be derived from the ritualistic section of the Veda, without that knowledge being separately enjoined, why can a person not derive a knowledge of truth from an assertive sentence such as “That, Thou art” without a separate injunction. An injunction can command an action to be done; the agent, &c., do not form the subject of an injunction, because they already exist; and it is further held that an identical sentence cannot point to two things, i. e., (in the present instance) cannot both command an act and impart a knowledge of the true nature of things referred to in the sentence.
+
+It cannot be maintained that all speech implies injunction; for, there is a difference perceived by the ear in the very wording of the two kinds of sentences, those which express an injunction and those which assert. If it be held that sensuous perception cannot always be relied upon, then the definition of sensuous perception—that it is the knowledge arising in the ego from contact of the senses with what then exists—as given by the omniscient sage, Jaimini, would go in vain.
+
+An agent can exercise his independent will with regard to an act. His will has no sway over the nature of things as they are. Mukti, in our view, is the state of Ātman as He is; if it could be secured by action, then it would be impermanent.
+
+We hold that knowledge alone as true which comprehends a thing as it is. The knowledge which has its origin solely in man’s effort can be no true knowledge any more than that of silver (arising when the mother-of-pearl is mistaken for silver). As right knowledge comprehends things as they are, it is impossible for the Yedānta to teach the real nature of the Thing as it is in connection with an injunction.
+
+What is the reason for saying that the Upaniṣad teaches Brahman as related to an injunction? Does every sentence or every pramāṇa (source of knowledge) convey knowledge of things as subsidiary to an injunction? Unless some such invariable association is adduced as a reason, we cannot admit that the Vedāntic texts impart knowledge of Brahman only as related to an injunction. We hold quite a different view: we hold that the texts of the Upaniṣad which are not connected with any injunction constitute the authority as to the true nature of the Inner Self as He is, though we admit that such texts of the Upaniṣad as are connected with injunctions enjoin acts such as śravaṇa, the study of the scriptures, and so on. Moreover, all effort on the part of man enjoined by the śruti in connection with the knowledge of Brahman, be it the knowledge imparted by the very texts or the knowledge which is alleged to result from a repeated practice thereof, presupposes that Brahman forms the subject of treatment in the Upaniṣads. If this be not admitted, then the injunction of the knowledge of Brahman would be impossible. The theory that the Reality is taught only as associated with an injunction runs counter to the fact that such passages as “Brahman is not gross,”[5] “Brahman is beyond words”[6], &c., treat of Brahman as He is. These passages should not be rendered unauthoritative concerning the nature of Brahman by being made subsidiary to an injunction. It cannot be urged that, if unassociated with an injunction, these passages, like the speech of an untrustworthy person, would have no authority. For, if such passages be not authoritative as treating of Brahman, then the injunction would have no scope at all. Even though enjoined to know Brahman, who is in fact unknowable, one cannot do it; none has power to make a thing what it is not. If it be said that the Vedic injunction •would impel him to the act, then he would do it like the thief among the boiler-makers.[7]
+
+Moreover, the injunction of knowledge runs counter to the texts which, in a commanding tone, assert that Brahman is other than what is known and other than what is unknown. The śruti denies Brahman’s knowability, in sentences of command such as “whereby shall one know the knower?”[8] “Thou shalt not see the seer of sight.”[9] Brahman being the Eternal self-luminous Consciousness illumining all luminaries, to know Him is impossible.
+
+(Objection):—It is Ātman that sees the visible universe. So, how can it be said that Ātman is not the object directly perceived?
+
+(Answer):—If so, in the act of knowing the Atman, the agent and the object of the action would be identical, namely, the Ātman. In fact, being unseen, He cannot be the object; and being immutable (kūṭastha) he cannot be the agent in the act of seeing. Thus alone, can we explain the denial—with reference to Ātman—of the six changes of state such as birth. It is such distinguishable forms as the cogniser, cognition and the cognised, that are said to be the objects of perception, being themselves not luminous. If, as the Witness-Consciousness, the cogniser be also the object cognised, then the cognition and the instrument of cognition would also be nothing more than the Witness-Consciousness, and the terms ‘the cogniser,’ ‘the cognised’ &c., would not denote what are ordinarily meant by such terms. So the Witness-Consciousness cannot be the object of cognition.
+
+The authority of the ‘anuvādas.’
+If the anuvāda—repetition of a single notion or of a proposition, in a word or a sentence, in connection with an injunction—convey no evidence as to what it signifies in itself, it would not be possible to connect the substance of milk with the act of offering.[10] It is no reply to say that milk may be connected with svarga; for the substance of milk by itself cannot be connected with svarga except through an act. Moreover, when the śruti enjoins (in connection with Darśa and Pūrṇamāsa) “He shall obtain cattle by milk-pafi”[11] instead of by a pan (chamasa), it is held that partly the śruti intends a repetition of what is already taught,—namely that water should be poured into a vessel, and that the pouring of water into a vessel is a means to the svarga—and that it teaches a new truth in so far as it enjoins that instead of a pan (chamasa) a milk-pail should be used by him who seeks to secure cattle. Thus even here it is through its relation with the pouring of water—during the performance of the sacrificial rites of Darśa and Pūrṇamāsa which are said to be the means to svarga—that the substance of the milk-pail can bring about the intended fruit, namely, cattle. This would be impossible if the repetitions (anuvādas) should convey no authority as to what they signify. Perhaps it may be urged that, on account of the use of the milk-pail, which is different from pan (chamasa), the two acts of pouring are altogether different and that therefore there is no repetition of what is already taught. If this be true, then, it would also follow that the two acts are different as being enjoined in connection with different fruits, namely, svarga and cattle respectively; in which case all injunctions prescribing the use of particular substances for particular fruits in connection with acts already prescribed would have no scope at all.
+
+The authority of assertive sentences.
+(Objection):—The assertive sentences which do not teach either that something should be given up or that something should be acquired can convey no authority as to what they signify; so that, the sentence imparting the knowledge “I am Brahman” conveys no authority with it.
+
+(Answer):—As Brahman is our very Self, we need not put forth a fresh effort to secure Brahman. Being none other than one’s Self, Brahman cannot be given up either. Since the assertive passage such as “That, Thou art” imparts the knowledge of Brahman which leads to the highest bliss, what more is left here for an injunction to do? Without an injunction, the passage is a self-sufficient authority. Similarly, it cannot but be admitted by the crows (of mīmāṃsakas) that anuvādas are authorities as regards what they signify. It is when we seek to know the purpose of anuvādas that we have to connect them with an injunction. Thus in no case can it be shewn that a sentence can convey authority as to what it signifies only when viewed in relation to an injunction. Whence then the necessity that from an injunction alone is authoritative knowledge derived?
+
+If the original teaching and its repetition (vāda and anuvāda) convey different meanings, then the repetition should convey authority with it, as imparting the knowledge of what has been not known. And it is a fact of our experience that the two do convey two different meanings; the former is looked upon as teaching what is not already known and the latter as repeating what is already known.
+
+If it be held that the repetitions convey ideas of things which are as illusory as the mirage-water, then injunction can have no scope anywhere. Every single term in a sentence (which is of the nature of an anuvāda) can give us to know what it designates, without presupposing anything else: If it should lack power to give us to know even that much independently, then its utterance would be altogether futile.
+
+We ask, whence have you come to know that a term is an anuvāda or repeats what has been otherwise known, and that it is sākāṅkṣa or presupposes its connection with something else? It cannot be from the term itself having those attributes; for, terms are looked upon as conveying no authority with them. And as to the injunction itself? its signification has been exhausted by giving us to know the thing enjoined. When a term presupposes anything, what is presupposed must be something else which is not designated by the term itself; if it should convey no authority with it as to what it signifies, how can the meaning of a sentence be construed?
+
+We may further ask, whence do you know that a term has no authority? Certainly pratyakṣa (immediate perception) and other pramāṇas (instruments of knowledge) give us to know what exists, but not what does not exist, a mere abhāva or non-existence.
+
+And the śruti will, in the sequel (Bhṛgu-Vallī), give us to know the real nature of the Self by shewing that the Self is not of the nature of the physical body, or of the vital air, or of the mind; and it is therefore hard to shew that an injunction teaches it. The śruti does not teach that the Self is distinct (bhinna) from the physical body, etc., as though these latter really exist. Such a thing as distinction cannot be apprehended by any of the pramāṇas; for, distinction between one thing and another should mean absence (abhāva) of the one in the other, and this absence being a mere negation cannot come in contact with the senses. As other pramāṇas are based upon sensuous perception (pratyakṣa), they, too, cannot apprehend distinction. The opponents may urge that distinction is an abhāva and can be apprehended through the absence of the other parmāṇas, which is also an abhāva. Then, an abhāva of pramāṇa is considered to be a pramāṇa, which is absurd. In the absence of consciousness manifested in the mind as the result of the operation of a pramāṇa, nothing can manifest itself to us. Even the opponents, however, hold that the absence of pramāṇas is not altogether an abhāva; which is quite inconsistent with the contention that an abhāva of pramāṇas gives us to know distinction which is an abhāva. Wherefore the śruti does not teach that the Self is distinct from the physical body, etc., The assertive sentences in the śruti give us to know the nature of the Self as He is, by denying the nature of the physical body, etc., falsely ascribed to Him.
+
+It cannot be urged that the knowledge generated by an assertive sentence derives its authority from an injunction. How can a knowledge which has no authority in itself derive authority from an injunction? Akāśa, for instance, cannot be converted into trays, however skilfully a potter may operate upon it.
+
+If knowledge of the Ātman be already made out, why should it need an injunction, any more than one injunction needs another injunction? If it be not already made out, how can it be enjoined?
+
+If it be urged that from an injunction alone can one learn that knowledge leads to liberation, then one would have to look out for another injunction teaching that a Vedic injunction subserves human good; so that we understand that the knowledge imparted by the texts such as “That, Thou art” yields its fruit by itself, just as eating produces satisfaction by itself.
+
+Just as we understand the meaning of the injunction, “Every one shall study his own portion of the scriptures,” without another injunction, so also we understand the meaning of the assertive sentence without any injunction. If, in the absence of an injunction, the knowledge imparted by the assertive sentence is false, then the meaning of the injunction “Every one shall study his own portion of the scriptures” must also be false.
+
+Either the injunction should be held subservient to the assertion, or the assertion should be held subservient to the injunction. The result would be this:—If the assertion be subservient to the injunction, then, the knowledge imparted would be like the knowledge that “the heavens is fire,” calculated to produce some invisible results in future; it would not impart right knowledge, knowledge of the Thing as it is. If, on the other hand, the injunction be held subservient to the assertion, then, no injunction of knowledge can be made out.
+
+The scope of injunction in the Vedānta.
+Prior, however, to the attainment of the knowledge of the truth as a whole, taught in the assertive sentences such as “That, Thou art,” injunction is possible, enjoining that it is incumbent on a student to discriminate the nature of the things spoken of in the main assertive texts, by the application of the method of anvaya-vyatireka, of “conjoint presence and absence.” This investigation is necessary, because ignorance of the true nature of the things spoken of in the passages referred to is an obstacle in the way of the understanding of the truth a,s a whole taught in those propositions,
+
+If what is taught by a Vedic text is a thing which has yet to be done and stands in need of operative factors, that, then, is a thing which can be enjoined. When one of quite a different nature, the Eternal One who is not concerned with action, is known from a Vedic text, He cannot be made the subject of an injunction. Since the knowledge “That, Thou art,” on its very rise can bring about the removal of ignorance without any extraneous aid, the knowledge is not meant for nididhyāsana or deep contemplation. If the knowledge that has been attained cannot bring about its own result, namely, the removal of ignorance, it cannot do so wyhen it is made subservient to the injunction of nididhyāsana.
+
+Wisdom eradicates fear.
+[12] He who knows the inherent, eternal, partless, supreme Bliss of Brahman,—that incomprehensible, unutterable, invisible Bliss of Brahman, which words, employed to denote Brahman by authors in ever so many ways, as well as the understanding that is capable of comprehending all, fail to reveal; which is very Self of the man of spiritual enlightenment who is free from sin and unassailed by desires of all kinds; which is above all contact of the subject and the object;—he who has realised the Brahman-Bliss as described above, has no fear from any quarter, as there is no cause of fear. Certainly, there exists nothing apart from the wise one, nothing distinct from him, of which he has to fear. For, it has been said that, when one makes even the smallest difference, there is fear for him. And since, in the case of the wise man, all cause of fear which is the creature of avidyā has disappeared like the second moon seen by the ṭīṃīṛā-diseased eye, it is but proper to say he has no fear from any quarter.
+
+He who knows Brahman’s Bliss—the Immutable Consciousness, wherein there is no duality of any kind,—has no fear from anything whatsoever.—(S).
+
+The duality signified by the expression “Brahman’s Bliss,” as also by the expression “the bliss of the brāhmaṇa (śrotriya)”—of him who has known Brahman and thereby become Brahman,—is figurative, like “the duality signified by “Rāhu’s head”; there being actually no such duality, inasmuch as Brahman is unconditioned (nirguṇa). This grandeur of the brāhmaṇa, of him who has known Brahman, admits of no increase or decrease, as it is his inherent nature. On knowing this, he has no fear from any quarter. In the wrords “He who knows Brahman-Bliss is not afraid of any one whatsoever,” the śruti teaches that the fruit of the knowledge is coeval with the knowledge, as the satisfaction resulting from eating food is coeval with the eating: it is unlike svarga, which has to be attained at some future time. Since there is no other obstacle in the way of mokṣa except avidyā, the śruti says that mokṣa is coeval with knowledge, it is duality which is the source of fear; and duality has its origin in avidyā; so that when avidyā has been consumed by the fire of vidyā, fear can arise from no quarter whatsoever. That is to say, when avidyā has been removed by the knowledge that our pure Inner Self is the very Paramātman, the Supreme-Self, there is no fear from anything whatsoever.—(S).
+
+In the words “Whence all words recede,” the śruti gives us to understand that Brahman cannot be signified by a word or a sentence; and the śruti which teaches absolute truth uses the words “as well as manas” with a view to deny in the Supreme Ātman all the differentiations that can be imagined by mind. Accordingly the śruti denies all extraneous knowledge of the Self and speaks of Brahman as unconscious of anything other than Himself:
+
+“This Self is not obtainable by explanation, nor yet by mental grasp, nor hearing many times; by him whornso He chooses, by him is He obtained. For him the Self His proper form reveals.”[13]—(S).
+
+This verse (mantra) was quoted in the section treating of the Manomaya-kośa, inasmuch as manas is the organ of Brahma-jñāna. There the Manomaya is by courtesy regarded as Brahman: and with a view to extol it, mere fear was denied in the words “fears not at any time.” But here, in the verse treating of the non-dual Brahman, the very cause of fear is denied in the words “is not afraid of any one whatsoever.”
+
+Because all duality terminates in Brahman, the Inner Self,_i. e., because the five sheaths do not exist apart from the Self—as the serpent terminates finally in the rope, this verse was quoted by the śruti in the section treating of the Manomaya-kośa.
+
+The wise man is himself the Supreme Brahman. He sees in Himself the non-dual Self. One alone, without a second, he has no fear, as there exists no cause of fear.
+
+Sayana’s explanation of the verse.
+The explanation of this verse in the chapter on the Manomaya kośa should be here referred to. We explain the verse further as follows:—Words can denote only conditioned things; they are nevertheless used by authors to denote even the Unconditioned Brahman simply because He is an existent being; but then they recede without denoting Him: their power of denoting fails altogether. And the mind grasps all supersensuous truths only in the wake of the words, but not independently by themselves; so that when words recede, the mind also recedes along with words. Accordingly, Brahman’s Bliss being superior to that of the Hiraṇyagarbha, it is impossible to speak or think of its extent. Whoever understands the Bliss which constitutes the very inherent nature of Brahman, which the words can merely hint at by suggestion (lakṣaṇā-vṛtti), and which the mind can grasp at in the same way, that person is not afraid of anything whatsoever.
+
+As quoted in the chapter on the Manomaya-kośa, the verse reads “fears not at any time.'’ Considering the context of the verse as quoted there, we explain it as follows: He who contemplates Brahman as conditioned by the Manomaya is not afraid at any time either in this birth or in a future birth, since he can ward off any fear that may ever arise. But here in the case of the one who knows, through proper instruments of knowledge, the non-dual bliss of Brahman, the very cause of fear does not exist: hence the words “is not afraid of any one whatsoever.” As the śruti says “from a second thing, verily, does fear arise,”[14] the cause of fear is the thing which lies outside the Self; and such a thing has no place in the non-dual Brahman.
+
+Positive and negative definitions of Brahman.
+The author of the Vākyavṛtti has said, “Having thus determined the meaning of ‘Thou,’ the student should reflect upon the meaning of ‘That’ as defined by the śruti in both the negative and positive aspects.” The śruti has defined Brahman in His positive aspect as “Real, Consciousness, Infinite is Brahman.” It has been said above[15] that, in thinking of this positive aspect of Brahman, one should assemble in one array all such definitions as ‘Brahman is Bliss,’ ‘Brahman is self-luminous,’ and so on. In the words “whence all words recede,” Brahman is defined in his negative aspect. In reflecting upon this aspect, the student should bear in mind all such negative definitions as “not gross, not small, not short,” as has been determined in the Vedānta-sūtras.
+
+(Vedānta-sūtras, III. iii. 33).
+
+(Question):—In the Gārgī-Brāhmaṇa, Brahman is defined by certain negations such as “not gross, not small, not short.”[16] So also in the Kaṭha-Upaniṣad: “without sound,without touch, without colour, without peṛṣing.”[17] Similar definitions are found in other Upaniṣads. The question is: Is it necessary or not that the student of one
+
+Upaniṣad should note all negative definitions given in other Upaniṣads?
+
+(Prima facie view):—It is not necessary: for, unlike the attributes such as reality and bliss, these negations do not constitute the inherent nature of Ātman, and therefore no purpose is served by noting all the negative definitions.
+
+(Conclusion):—As against the foregoing we hold as follows: Just as the negations contained in one Upaniṣad
+
+serve to indicate the nature of Ātman though they do not constitute the very nature of Ātman, so also, those negations collected from other Upaniṣads serve the same purpose. It should not be urged that, since those negations alone which are contained in one’s own Upaniṣad serve to indicate the nature of Ātman, it is useless to note the negations contained in other Upaniṣads; for, these latter serve to strengthen the knowledge. Otherwise, even in the case of one’s own Upaniṣad, it would be useless to note all the negations contained therein when two or three alone might serve the purpose. Therefore all negations should be collected together.
+
+Brahman is not denied. (Vedānta-sūtras, III. ii. 22 — 30).
+As regards the negations thus collected together, there remains a particular point to be discussed.
+
+(Question):—In the section of the Bṛhadāraṇyaka-Upaniṣad treating of the two kinds of matter,—the matter having form and the formless matter,—the śruti, after describing at great length the matter with form comprising earth, water and fire, as well as the formless matter comprising air and ether, proceeds to describe Brahman in the words “Now then is the instruction ‘not thus, not thus.’” The question is, Does Brahman also come or not come within the sweep of this negation?
+
+(Prima facie view):—After treating of the two kinds of matter, which are manifestations of Brahman, it is necessary to treat of Brahman who manifests Himself in those forms; and with this view the śruti says, ‘not thus, not thus.’ The universe being denied by one of the two negations, the other would be meaningless if Brahman be not denied by the second negation. So that, Brahman also comes within the sweep of the negation.
+
+(Conclusion):—As against the foregoing we hold as follows: The second negation is not useless, since it serves
+
+to strengthen the same idea by repetition. By this repetition, the śruti teaches that nothing which can be perceived, i. e., nothing which can be indicated by the word ‘thus,’ can be Brahman. Suppose we do not understand such a repetition here; then, since by one negation alone are denied the two kinds of matter—matter having form and matter having no form—which are the subject of treatment here and which can be indicated by ‘thus,’ we would have to regard as Brahman what remains undenied, namely, the abhāva or absence of the two kinds of matter as well as the primary avidyā.
+
+(Objection):—Though we understand repetition here, the difficulty will still remain unexplained: for, repetition has unrestricted scope and may include Brahman within its sweep.
+
+(Answer):—No; for, Brahman is not an object of perception and cannot therefore be indicated by the word ‘thus,’ which represents the things to be denied. Moreover, if the śruti which has proposed to teach Brahman with much effort,in the words “Now then follows the instruction,” were to deny the self-same Brahman, it would be a mere self-contradiction. The sequel, too, goes against the denial of Brahman. In the sequel the śruti speaks of Brahman as “the Real of the real,” meaning thereby that Brahman is pre-eminently and absolutely real as compared with what are commonly regarded as real, namely, mountains, rivers, oceans, etc. All this would go in vain if all is denied including Brahman. Wherefore Brahman does not come within the sweep of the negation.
+
+[1]:
+
+The comments running from this paragraph onwards up to where Śaṅkarāchārya’s Commentary is resumed are taken from Sureśvarāchārya’s Vārtika and Ānandajñāna’s gloss thereon.—(Tr).
+
+[2]:
+
+as opposed to sentences implying command or injunction.
+
+[3]:
+
+A thief, with a view to prevent the discovery of his theft, took shelter in the house of a boiler-maker close by. The master of the house ordered him to make a boiler. He could not help undertaking it; but, not having been trained to it, be was doing tbe task very awkwardly. Meanwhile, the city police, who were in search of the thief, soon appeared there, and, seeing how awkwardly he was doing the work, they thought he was the thief and arrested him.
+
+[4]:
+
+Bṛ. Up. 4-3-23.
+
+[5]:
+
+Bṛ. Up. 3-8-8.
+
+[6]:
+
+Kaṭha. Up. 3-15.
+
+[7]:
+
+Vide note on p. 658.
+
+[8]:
+
+Bṛ. 2-4-14.
+
+[9]:
+
+Ibid. 3-4-2.
+
+[10]:
+
+The reference here is to the injunction “He shall offer milk,” where the act denoted by the word “offer” is a repetition of what was already enjoined in a separate sentence.
+
+[11]:
+
+In this injunction the śruti seems at first sight to connect the substance of the milk-pail with the result directly, without the intervention of an act.
+
+[12]:
+
+Here we resume Śaṅkarāchārya’s Comment once more. (Vide ante p. 652, note.).
+
+[13]:
+
+Kaṭha Up. 2-23.
+
+[14]:
+
+Bṛ. Up. 1-4-2.
+
+[15]:
+
+Vide ante pp. 271–273.
+
+[16]:
+
+Bṛ. Up. 3-8-8.
+
+[17]:
+
+Op. cit. 3-15
+
+The enlightened one is not afflicted by anxiety about good and evil.
+(The opponent):—There do exist causes of fear, namely omission of righteous acts, and commission of sinful ones.
+
+It is wrong to say that he who knows Brahman has no fear from anything whatsoever; for, there exists a cause of fear in the form of anxiety relating to dharma and adharma.
+
+(Answer):—Not so.
+
+Why?
+
+The śruti says:—
+
+2. Him, verily, burns not the thought, “Why have I not done the right? Why have I done sin?”
+
+He who knows (Brahman) as described above does not feel afflicted at heart.—Now, it may be asked, in what way do the omission of righteousness and commission of sin not afflict him?—We answer: At the approach of death a man feels an after-compunction at heart, thinking ‘why have I not done the right act?’ Similarly, he may feel afflicted, fearing that he may fall into the hell and the like, and thinking ‘Why have I done the forbidden act?’ These two, the omission of the right and the commission of sin, do not afflict him (who knows Brahman) as they afflict him who knows not Brahman.
+
+Him who knows the Self as the non-agent, omission of the right act and the commission of sin do not afflict, inasmuch as all fruit of action goes to the agent. “An accursed being I am who while alive have never done a good act; I have always done sin so that fear has overtaken me!” It is such thoughts as these that cause fear, at the approach of death, in those whose mind is invested with avidyā, when fatal hiccoughs have overpowered them. It is in the very nature of the fruit of an action that it accrues to the doer of the act. Good and evil, which have their origin in him who knows not, do not therefore afflict him who knows himself as the non-agent.—(S).
+
+At the approach of death all sentient beings feel anxious in mind on the rush of such reflections as the following: Formerly in youth, when the body and the senses were strong, when there w’as plenty of wealth and other resources, why did I not do sacrificial acts, acts of gift, and such other meritorious acts which are the means of attaining svarga and other regions of the kind; and why did I do acts of sin, such as the robbing of other men’s wealth, which will take me to the hell? Such thoughts, though causing anxiety to all others, do not assail that man who has known Brahman.
+
+The enlightened one derives strength from good and evil.
+(Question):—For what reason do they not afflict the wise man?
+
+(Answev):—Being one with the immutable and non-dual Self, he consumes dharma and adharma, good and evil, as well as avidyā, by the fire of knowledge, and dwells in his own Self.—(S).
+
+The śruti says:
+
+3. Whoso knows thus, these two as the Self does he chers.
+
+He who knows Brahman as described above cherishes these,—good and evil,—as the Self; he regards them both as the Supreme Self.
+
+Good and evil exist and manifest themselves to consciousness. These two factors in their being, existence and manifestation, are derived from the Self; and whatever else is associated with them as causes of good and evil,—their specific names and forms,—are not real, as they are dissociated from existence and manifestation. The Self was originally regarded as virtue and sin owing to avidyā; but now, the wise man thinks that the things which were regarded as sources of good and evil are identical with the Self, and by this knowledge he cherishes the Self the more, and rejoices at the sight of what to the worldly people appears as good and evil, without ever chersing the least fear.—(A).
+
+He who knows Brahman as his own Inner Self at once burns away good and evil generated by avidyā in the fire of the knowledge that he is the non-agent. Having thus annihilated good and evil without any remnant, he strengthens the Selfthe more. Though strong in Himself, the Ātman is weakened by the disease of avidyā. When the terrible disease of avidyā is reduced by Vidyā, the latter is saidĀo make the Ātman strong. When a man is wakened from sleep, the objects seen in his dream-perception are found to have no existence outside the wakened soul. So here good and evil remain only as the One Self and no more.—(S).
+
+The śruti gives the reason why the knower of Brahman feels no anxiety. The person who has learnt from the scriptures and reason that good and evil acts are the source of anxiety cherishes the Self with a view to avoid the anxiety caused by the acts. He feels happy in the conviction that this Self is merely the Witness, but not the doer of good and evil acts. As the conviction that “I am Brahman” has altogether destroyed even the avidyā which is the cause of the whole saṃsāra comprising dharma and adharma and . their fruits, he grows very strong; that is to say, he is never overtaken by dharma and adharma.
+
+(Objection):—Though it has been known that the Self is Brahman and non-agent, good and evil acts are necessarily brought about by the activities of the sense-organs and the body which still continue to be active: and there remain also some good and evil acts done in former births.
+
+(Answer):—The śruti explains as follows:
+
+4. Both these, verily, as the Self does he chers who thus knows.
+
+The wise man regards virtue and- sin as identical with the Self, divesting them of their specific forms, and thus cherishes the Self.—Who is it that cherishes the Self thus?—He who knows thus, i. e., who knows the non-dual Bliss-Brahman. Virtue and sin, looked upon by him as the Self, become weak and harmless, and do not lead him to any more births.
+
+Because the wise man who has become the Real Invisible Brahman makes out, by his right knowledge, that good and evil are both one with Brahman, therefore he only cherishes the Self the more through good and evil; so that these can no longer disturb his peace. It is to the subtle body that weakness pertains, and this is due to karma. Karma again has its origin in the agent, etc., and these are set up by the ignorance of the Self. And when the ignorance which is the cause of weakness is destroyed by the knowledge that “I, the True Inner Self, am Brahman,” he remains as one alone and grows all the stronger. Such, it is said, is the fruit accruing to him who knows his own Inner Self as described above,—as inherently wise, as inherently pure and inherently free.—(S).
+
+He who has known that good and evil acts cause anxiety and that knowledge of the Self removes the anxiety, looks upon good and evil acts as the very Self. That is to say, following the teaching of the scriptures, he regards good and evil acts in their aspects as the Supreme Self. He never regards them in their aspects as good and evil which are mere creatures of Māyā. It is a fact known to all sages who see the reality. To the knower of Brahman, good and evil acts—whether it be those which were done in the past births or those which are done in the present birth—do not exist as such, as distinct from his own Self. When such is the case, it needs no saying that he suffers no pain arising from anxiety about them.
+
+Conclusion of the Ānandavalli.
+5. Such is the Sacred Wisdom.
+
+Thus has been revealed, in this vallī, this Brahmavidya, this sacred wisdom, this supremely secret science among all sciences, the science wherein lies imbedded the HighestGood.
+
+This vallī is spoken of as the Upaniṣad because it directly leads to the knowledge of the non-dual Brahman. But ‘Upaniṣad’ means wisdom itself; and wisdom is so called because it is by wisdom that a person approaches (upa+etya) the non-dual Brahman and attains (nip+sad) his fearless Self; whereas this sacred Vallī, as meant to impart that wisdom, is called Upaniṣad, only for courtesy’s sake, by those who know Brahman and have abandoned all desires.—(3).
+
+The enlightened one is above sin. (Vedānta-sūtras IV. i. 13).
+(Question):—Is the enlightened man affected or not by the taint of sin?
+
+(Prima facie view):—“No karma is exhausted even in hundreds of crores of eons (kalpas) without its fruit being reaped by the doer:” in these terms the scriptures declare that no sin is exhausted without its fruit being reaped; so that even he who has acquired knowledge of Brahman is affected by the taint of sin.
+
+(Conclusion):—As against the foregoing we hold as follows: In the case of him who has realised the Unconditioned (nirguṇa) Brahman, one cannot so much as suspect that he will be affected by sin; for he is firmly convinced that he is Brahman, the non-agent, in all the three periods of time, past, present and future; he feels “I never acted, I do not act, I shall never act.” Certainly, not even the dull-witted would ever think that he who is not the doer of an act is affected by the results of the act. Neither is the knower of the Conditioned Brahman affected by sin, inasmuch as the śruti teaches that he is not tainted by sins and that all his sins peṛṣ. That he is not, after attaining an intuitive realisation (sākṣātkāra) of Brahman, affected by the sins which may be supposed to arise from his continued outward activities through the body and the senses, the śruti teaches in the following words:
+
+“And as water does not cling to a lotus leaf,
+so no evil deed clings to one who knows it.”[1]
+
+And the śruti speaks also of the destruction of all the sins which accumulated, prior to the realisation of (Conditioned) Brahman, both here in this birth and in the past births:
+
+“As the soft fibres of the iṣīkā reed, when thrown into the fire, are burnt, thus all his sins are burnt.”[2]
+
+As to the assertion that no karma peṛṣes without yielding its fruit, it applies only to those persons who possess neither the knowledge of the Unconditioned Brahman nor that of the Conditioned Brahman. Wherefore we conclude that he who possesses a knowledge of Brahman is untainted by sin.
+
+The enlightened one is above good deeds. (Vedānta-sūtras. IV. i. 14)
+(Question):—Is the enlightened one affected or not by good deeds (puṇya)?
+
+(Prima facie view):—Though unaffected by sins, he may be affected by good deeds. As the good deeds are enjoined by the Vedas, they cannot be opposed to the Brahma-jñāna which is derived from the same source.
+
+(Conclusion):—As against the foregoingwe hold as follows: The Self is not an agent, and, as such, He cannot be tainted by good deeds any more than by evil deeds. As to him who knows only the Conditioned Brahman, the śruti says in the Dahara-Vidyā that “all sins recede from him.”[3] The śruti here regards as sins all the good deeds other than the Contemplation of Brahman, inasmuch as the good deeds belonging to the category of interested acts give rise, like evil deeds, to inferior births and bodies; and it teaches that all good and evil deeds as well as their results (referred to in the passage preceding the one here quoted) are all evil and recede from the devotee of Brahman. “Both these, verily, does he cross beyond”:[4] in these words the śruti declares that the enlightened one crosses beyond good and evil deeds alike. Wherefore, we conclude that he is untainted by good deeds in the same way as he is untainted by evil ones.
+
+The indestructibility of the prārabdha-karma. (Vedānta-sūtras, IV. i. 15)
+(Question):—Of the acts done prior to enlightenment, some have not begun to yield their fruits while others have given rise to the present birth. The question is, Is this latter portion of the acts liable to destruction on the rise of knowledge?
+
+(Prima facie view):—With reference to both the classes of acts alike, the Self is not the agent, and therefore they prove false, both alike. From this it would follow that, like the good and evil acts which have not begun to yield their fruits, those which have begun to yield their fruits are liable to destruction on the very dawn of knowledge.
+
+(Conclusion):—The śruti, experience (anubhava), and analogy, (yukti), all point to the indestructibility of the good and evil acts which have already begun to yield their fruits. The śruti says: “For him, there is only delay so
+
+long as he is not delivered (from the body); then he will be perfect.”[5] This passage may be explained as follows: The Liberation of him who has known the Real, though delayed, is not delayed very long. It is delayed only so long as the vitalities (prāṇas) do not depart from the body; and this is because the span of life which has been fixed at the time of impregnation (garbhādhāna) cannot be shortened. And when the body and the vitality part with each other, then he becomes one with Brahman. Thus the śruti teaches in this passage that the enlightened one is subject to saṃśāra till the close of the present body. The experience of the enlightened ones clearly confirms the truth of this teaching. Now, as to analogy from ordinary experience: Though an archer is free to discharge or withhold an arrow so long as it remains in the quiver, still, once the arrow is discharged, he becomes helpless; and the discharged arrow drops down of itself on the exhaustion of the force imparted to it. We may also adduce the analogy of the revolving motion of the potter’s wheel. So, in the present case, too, the Brahma-jñāna may have power to destroy anārabdha-karma, i.e., the acts which have not yet begun to yield their fruits; but it has no power to destroy the ārabdha-karma, the acts which have already begun to yield their fruits. If the śruti, etc., do not admit the indestructibility of the ārabdha-karma, then, for want of a teacher, the wisdom-tradition (vidyā-sampradāya) would cease altogether. Certainly, it cannot be held that the unenlightened one would teach wisdom; and if the enlightened one were liberated at the very moment that he came by knowledge, who would be the teacher then? Hence the indestructibility of the good and evil deeds which have already begun their effects.
+
+The indestructibility and use of obligatory acts. (Vedānta-sūtras, IV. i. 16 - 17).
+(Question):—Are the Agnihotra (fire-worship) and the like acts, which are enjoined as obligatory duties (nitya-karma), liable to destruction on the dawn of knowledge?
+
+(Prima facie view):—It must be admitted that the Agnihotra and other obligatory acts done in this birth prior to the attainment of knowledge, or in previous births, are liable to destruction, equally with the interested (kāmya) acts, in virtue of the knowledge that Atman is not the agent.
+
+(Conclusion):—As against the foregoing we hold as follows: An obligatory act is made up of two factors, the
+
+primary factor conducing to the purification of chitta, the organ of thought, and the other, a secondary factor, yielding svarga and other fruits of the kind. We grant that the latter is liable to destruction. But since the other factor which conduces to the purification of chitta has served its purpose by helping the rise of knowledge, it is not possible to conceive it as having been destroyed. Indeed, no one looks upon rice and the like as lost when consumed as food. As to the obligatory acts done after the rise of knowledge, they, like the acts done with a view to reward, do not taint him who possesses knowledge.
+
+All obligatory acts are aids to Wisdom. (Vedanta-sūtras. IV. i. 18).
+(Question):—The obligatory acts which conduce to the rise of knowledge may be classed under two heads, those which combine contemplation (upāsanā) in connection with some of their constituent parts, and those which do not combine it. The question is: Do both classes of obligatory acts alike conduce to the rise of knowledge? Or do those of the former class alone conduce to it?
+
+(Prima facie view):—Those acts which combine contemplation in them are superior, and therefore they alone conduce to the rise of knowledge, not those which are devoid of contemplation.
+
+(Conclusion):—“Whatever one does with Vidyā (knowledge, contemplation), that alone is more powerful.”[6] The śruti which, in these words, teaches that an act associated with contemplation has an increased power, implies that even an act which is unassociated with contemplation has power; otherwise, there would be no occasion for the use of the adjective in the comparative degree. Wherefore the acts which do not combine contemplation in them conduce to knowledge, as well as those which do combine it, but only to a smaller extent than the latter.
+
+Liberation necessarily accrues from right knowledge. (Vedānta-sūtras. III. iii. 32)
+(Question) Does the knowledge of the real nature of Brahman necessarily lead to mokṣa or not?
+
+(Prima facie view):—Those who have attained knowledge of Brahman do not necessarily attain mokṣa. It is said in the Purāṇas that, under the command of Viṣṇu, a Vedic teacher, Apāntaratamas by name, incarnated himself as Kṛṣṇa-Dvaipāyana at the end of the Dvāpara-yuga. Similarly, Sanatkumāra was born of Pārvati and Para-meśvara as Skanda. In the same way, several others, too, such as Vasiṣṭha, who were all possessed of true knowledge, were born here and there in other bodies, under the influence of a curse, or in fulfilment of a promise, or of their own accord.
+
+(Conclusion):—All these persons to whom you have referred are rulers of the world; and having in a former cycle (kalpa) worshipped the Supreme Lord by mighty austerities, they have attained to positions of administrative power which they should hold through several births; and on the exhaustion of the karma whereof the fruits are being thus reaped, they will be liberated. And there being nothing which can prevent the true wisdom from consuming the acts which have not yet begun their effects, liberation accrues as a matter of necessity to him who has attained true wisdom.
+
+Persistence of wisdom through subsequent incarnations. (Vedānta-sūtras, IV, i. 19).
+(Question):—Does or does not liberation accrue to those enlightened souls who will have to pass through several births in virtue of their prārabdha-karma?
+
+(Prima facie view):—There is no liberation to the persons who hold positions of administrative power; for, when many incarnations have to be undertaken with a view to work out the effects of the prārabdha-karma, the true wisdom which was formerly acquired disappears; and, as a result of the acts done subsequently, a series of incarnations becomes inevitable.
+
+(Conclusion):—The karma which has commenced its effect can only yield its own fruits in the form of happiness or misery, inasmuch as it operates only to that end. Indeed, none of the acts which were formerly done conduce to the loss of the true wisdom once acquired; so that it cannot be supposed that wisdom would be lost as a result of the past karma. Neither can it be supposed that loss of wisdom occurs during the interval caused by death; for, we see that wisdom is not lost during the interval caused by sleep. So that, wisdom persists through several births; and as the acts done in ever so many births after the attainment of wisdom do not taint the person, liberation does accrue to the rulers of the world.
+
+Though this point was determined in the third adhyāya of the Vedānta-sūtras, it is again discussed in the fourth adhyāya by way of answering an objection.
+
+[1]:
+
+Chhā. Up. 4-14-3.
+
+[2]:
+
+Ibid. 5-24-3.
+
+[3]:
+
+Chhā. Up. 8-4-1.
+
+[4]:
+
+Bṛ. Up. 4-4-22.
+
+[5]:
+
+Chhā. Up. 6–14–2.
+
+[6]:
+
+Chhā. Up. 1–1–10.
+</details>
 
 <details><summary>मूलम्</summary>
 

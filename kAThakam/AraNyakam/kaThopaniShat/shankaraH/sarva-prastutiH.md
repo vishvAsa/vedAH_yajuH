@@ -6,6 +6,29 @@ title = "सर्व-प्रस्तुतिः"
 ## प्रथमोऽध्यायः प्रथमा वल्ली
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_I01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Introduction: Salutation to Bhagavānfootnote{One who has knowledge of creation and dissolution, of birth and death of creatures, and of ignorance and knowledge.} Yama (Death), son of the Sun and the imparter of the knowledge of Brahman, and salutation to Naciketā.
+
+Now then, a brief exposition of the cantos of the Kaṭha Upaniṣad is begun for the sake of making their import easily comprehensible. The word upaniṣad is derived by adding upa (near) and ni (with certainty) as prefixes and kvip as a suffix to the root ṣad, meaning to split up (destroy), go (reach, attain), or loosen. And by the word upaniṣad is denoted the knowledge of the knowable entity, presented in the book that is going to be explained. By virtue of what relation with (any particular) significance (of the word upaniṣad), again, is knowledge denoted by the word upaniṣad? This is being stated. Knowledge is called upaniṣad by virtue of its association with this significance; It (viz knowledge) splits up, injures, or destroys the seeds of worldly existence such as ignorance etc., in the case of those seekers of emancipation who, after becoming detached from the desire for the seen and unseenfootnote{Ānuśravika (unseen objects) "revealed in the scriptures (Vedas), such as enjoyment in heaven etc."—A.G.} objects, approach (upa sad) the knowledge that is called upaniṣad and that bears the characteristics to be presented hereafter, and who then deliberate on it with steadiness and certainty (ni).footnote{Approaching means "receiving through the instruction of the teacher," and "deliberate" means "eliminate the idea of impossibility etc. with regard to such things as the unity of the individual Self and the transcendental Self."—A.G.} Thus it will be said later on, "knowing that, one becomes freed from the jaws of Death" (Ka. I. iii. 15). Or the knowledge of Brahman is called upaniṣad because of its conformity to the idea of leading to Brahman, inasmuch as it makes the seekers after emancipation, who are possessed of the qualities already mentioned, attain the supreme Brahman. Thus it will be said later on, "Having become free from virtue and vice, desire and ignorance, (he) attained Brahman (Ka. II. iii. 18). And even the knowledge about Fire, who preceded all the worlds, who was born of Brahman and is possessed of enlightenment, and whose knowledge is prayed for (by Naciketā) through the second boon (Ka. I. i. 13), is also called upaniṣad by virtue of its bearing the meaning (to loosen) of the root (sad), inasmuch as by leading to the result, achievement of heaven, it weakens or loosens such multitude of miseries as living in the womb, birth, old age, etc., continually recurring in lives hereafter. Thus it will be spoken, "The dwellers of heaven get immortality," etc. (ibid).
+
+Objection: Is it not a fact that by the word upaniṣad, the readers refer to the book in such sentences as: "We read the upaniṣad," and "We teach the upaniṣad"?
+
+Answer: Though, from this point of view, the meanings of the root sad—such as loosening the causes of the world, viz ignorance etc.—are inapplicable with regard to a mere book, and applicable to knowledge, still this is no fault, since the book, too, being meant for that purpose, can justifiably be denoted by that word, as for instance (in the sentence) "Clarified butter is indeed life". Thus with regard to knowledge, the word upaniṣad is used in its primary sense, while with regard to the book it is used in a secondary sense.
+
+Thus from the very derivation of the word upaniṣad, it is suggested that one who is possessed of special attributes is qualified for knowledge. And the subject matter of the knowledge is also shown to be a unique thing, viz the supreme Brahman that is the indwelling Self. And the purpose of this upaniṣad is the absolute cessation of the transmigratory state, which consists in the attainment of Brahman.footnote{Total cessation of the world (i e rotation of birth and death) follows the eradication of ignorance. And since the non-existence of a superimposed thing is identical with the thing on which the superimposition occurs, the cessation of the world is the same as the attainment of Brahman. Or Brahmaprāptilakṣaṇa in the commentary may mean that the cessation (of the world) is indicative of the realisation of the supreme Bliss that is Brahman.} And the connection (between knowledge and its purpose) has been mentioned ipso facto through the enunciation of such a purpose.footnote{"Knowledge is needed for the removal of ignorance which cannot be eradicated through work So the goal of knowledge is connected with itself as an end is with means."—A.G.} Thus these cantos themselves are (meant) for special persons (competent for their study), and have a special subject matter, a special purpose, and a special connection, inasmuch as they reveal, like an apple (lit. emblic myrobalan) placed in the hand, the knowledge that is (meant) for a man of special competence and has a special subject matter, a special purpose, and a special connection as already explained. Hence we shall explain these cantos to the best of our understanding. The story there is by way of eulogising the knowledge.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+Dr. ANNIE BESANT.
+President, Theosophical Society, Adyar, Madras, S,
+
+*** those who are fully competent to acquire knowledge have been stated. The whole subject matter of knowledge has also been stated to be the highest Brahman, the internal atman of all. The fruit of this knowledge has also been stated to be the thorough release from the bondage of samsara consisting in the attainment of the Brahman. The connection has also been stated by the enunciation of this result. Therefore these chapters, by making as clear as the apple in the hand, the knowledge (persons competent to acquire which, the subject matter of which, the results achieved by which, and the connection with which have been explained) also indicate the persons entitled to study them, their subject matter, their results and their connection. We shall, therefore, proceed to comment upon them to the best of our understanding. Here the anecdote is for the purpose of eulogising knowledge.
+
+*** NOTE! The first two pages are missing in my PDF, therefore this introduction is incomplete. If you own a copy of another PDF or have access to the first two pages in any way, let me know
+</details>
+
 <details open><summary>मूलम्</summary>
 
 ॐ नमो भगवते वैवस्वताय मृत्यवे ब्रह्मविद्याचार्याय, नचिकेतसे च ।
@@ -120,6 +143,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V01_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Uśan, being desirous of; ha and vai (equivalent to—once upon a time) are two indeclinable particles, recalling to mind what happened before. Vājaśravā is he whose śravaḥ, fame, is consequent on the giving of vāja, food. Or it is a proper name. His son, Vājaśravasa, being desirous of the fruit of the sacrifice, performed the Viśvajit sacrifice in which all is given away. In that sacrifice, he dadau, gave away; sarvavedasam, all (his) wealth. Tasya, of him, of that performer of sacrifice; āsa, there was; ha, as the story goes; naciketā nāma putraḥ, a son named Naciketā.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+1. From desire, as story tells, the son of Vajasrava made a gift of all his wealth; he had a son, so the story goes, by name Nachiketas.
+
+Shankara’s Commentary:
+Com.—Ushan, desiring for the fruits of the sacrifice. Ha and vai are two particles which have the force of recalling to mind what had passed. Vajasravasah: vaja means food, srava means fame; the compound, therefore, means one who had attained fame by the giving of food; or, the compound may be a proper name. The son of Vajasrava is Vajasravasah. Vajasravasah, it is said, performed the Visvajit sacrifice (in which all is given away) desirous of its fruits. During the sacrifice he gave away all his wealth. The performer of the sacrifice had a son named Nachiketas.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 उशन्ह वै वाजश्रवसः सर्ववेदसं ददौ । तस्य ह नचिकेता नाम पुत्र आस ॥ १ ॥
@@ -128,6 +164,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V02_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Tam, into him, into Naciketā; kumāraṁ santam, while still in the prime of life, still not adolescent, still a mere boy; śraddhā, faith (in the verity of the scriptures), induced by a desire to do good to his father; āviveśa, entered. At what time? This is being stated: dakṣiṇāsu nīyamānāsu, when gifts were being carried, when cows meant for presents were being led separately, to the priests and the assembled Brāhmaṇas; saḥ, he, that Naciketā who had an influx of faith; amanyata, thought.
+
+How he thought is being stated in pītodakā etc.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+2. Him, though young, zeal possessed when rewards were being distributed; he thought.
+
+Shankara’s Commentary:
+Com.—Him, i.e., Nachiketas, though in the prime of life, i.e., young and not possessed of the power of procreating zeal, i.e., faith in the existence of a future state, entered, induced by the desire of good to his father. At what time is explained; when cows were brought to be distributed among the Ritviks and the sadasyas for their rewards; possessed of zeal, Nachiketas thus thought.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 तꣳ ह कुमारꣳ सन्तं दक्षिणासु नीयमानासु श्रद्धाविवेश सोऽमन्यत ॥ २ ॥
@@ -142,6 +193,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V03_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The cows meant for presents to the Brāhmaṇas are being described: Those by which udakam, water, has been pītam, drunk, are pītodakāḥ;footnote{Water has been drunk earlier only; but later on, even the power to drink water is absent."—A.G. Similarly there is no power to eat grass or give milk.—Ed. 7} those by which tṛṇam, grass, has been jagdham, eaten, are jagdha-tṛṇāḥ; those whose dugdhaḥ, milk, has been dohaḥ, milked, are dugdha-dohāḥ; nirindriyāḥ, those that are devoid of the power of their organs, incapable of bearing calves; that is to say, the cows that are decrepit and barren. Dadat, giving; tāḥ those, the cows that are of this kind; to the priests as rewards for their service; gacchati, (he, the performer of sacrifice) goes; tān, to those (worlds); anandāḥ nāma te lokāḥ, which worlds are known as devoid of happiness, joyless.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+3. (These cows) have drunk water for the last time, eaten grass for the last time, have yielded all their milk and are devoid of vigour. Joyless verily are those worlds; them he attains who gives these.
+
+Shankara’s Commentary:
+Com.—How he thought is explained; the epithet Pitodakah and those which follow describe the cows to be given as rewards. Pítodakah, by which all water has been drunk; jagdhatrinah, by which all grass has been eaten. Dugdhadohah, from which all milk has been milched. Nirindriah (?), not capable of breeding. The meaning is—cows old and useless; giving such cows to the Ritviks for their rewards, the person performing the sacrifice attains those worlds which are joyless, i.e., devoid of happiness.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 पीतोदका जग्धतृणादुग्धदोहा निरिन्द्रियाः ।
@@ -151,6 +215,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V04_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+"The evil result thus accruing to my father as a consequence of the imperfection of the sacrifice should be warded off by me, who am a good son, by perfecting the sacrifice even through an offering of myself", thinking thus, saḥ, he—approached his father; and uvāca ha, said; pitaram, to the father—"Tata, (is the same as tāta), O father; kasmai, to whom, to which of the priests; māṁ dāsyasi, will you offer me, that is to say, offer me as a present?" iti. Though ignored by his father who was addressed thus, dvitīyam tṛtīyam uvāca, he spoke even a second time and a third time, thus: "To whom will you offer me?" "To whom will you offer me?" Incensed at the thought, "This one is not behaving like a boy", the father uvāca ha, said, tam, to him, to his son—"Mṛtyave, to Death, to the son of the Sun; dadāmi, I give away; tvā, you, being the same as tvām", iti, (this much).
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+4. He said unto his sire, ‘father, to whom wilt thou give me’; he said this again and for the third time. To him, he said ‘unto Death do I give thee.’
+
+Shankara’s Commentary:
+Com.—Thinking that, as being the duty of a good son, he should ward off the undesirable consequences, which might befall his father on account of the imperfection in the sacrifice, by even giving himself away and thus perfect the sacrifice, he approached his father and said to him, ‘father, to whom, i.e., to which of the Ritviks will you give me as Dakshina, i.e., reward? though unheeded by his father thus addressed, he repeated the question a second time and a third time ‘to whom will you give me,’ ‘to whom will you give me?’ The father incensed at the thought that that was not like a boy said to the son ‘to Death do I give thee.’
+</details>
+
 <details open><summary>मूलम्</summary>
 
 स होवाच पितरं तत कस्मै मां दास्यसीति द्वितीयं तृतीयं तं होवाच मृत्यवे त्वा ददामीति ॥ ४ ॥
@@ -165,6 +242,23 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V05_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+That son, having been spoken to thus, sorrowfully cogitated in a solitary place. How? That is being said:
+
+Bahūnām, among many—of many sons or disciples; emi, I go (rank); prathamaḥ, as first, that is to say, through the foremost conduct of a disciple etc. And bahūnām, among many—many middling ones; madhyamaḥ emi, I move (count) as a middling one, I behave through the middling conduct. But never do I behave as the worst.footnote{"The foremost conduct consists in engaging in the service of the teacher by ascertaining his wishes at the proper time. The engagement through an order is middling conduct. And disobedience to such orders is the worst."—A.G.} Though I am a son possessed of such quality, still to me my father has said, "To Death I shall offer you," Kim svit, what; kartavyam, purpose; yamasya, of Death—can there be; which purpose he (my father) adya, today; kariṣyati, will achieve; mayā, through me, by sending me?
+
+"My father must have certainly spoken so out of anger without any consideration of purpose. Still the words of that father must not be falsified", thinking thus, he said sorrowfully to his father, remorseful as the latter was because of the thought, "What a thing I have uttered!"
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+5. (Nachiketas thought) of many I go the first; of many I go midmost; what is there for Death to do which he can now do by me?
+
+Shankara’s Commentary:
+Com.—Thus addressed, the son alone in himself, anxiously reflected; how will be explained; among many, i.e., of disciples or sons, I go the first, i.e., in the matter of doing service as a disciple; of many a middling disciple, I behave like a middling disciple and never as the worst; still, my father has said that he will give me unto Death, though his son is of such good qualities. What is there to be done for Death which can now be done by me thus given? It is plain that my father has spoken under the influence of anger without any end in view; still my father’s words should not be falsified. Thus thinking, and after anxious reflection, he told his father who was full of grief ‘what have I said.’
+</details>
+
 <details open><summary>मूलम्</summary>
 
 बहूनामेमि प्रथमो बहूनामेमि मध्यमः ।
@@ -182,6 +276,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V06_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Anupaśya: anu, successively, paśya, consider, have a look at; yathā, how; your, pūrve, forebears, dead father, grandfather, etc. behaved. And seeing them, it behoves you to tread in their footsteps. Tathā, similarly too; as apare, others—other holy men, behave; them also; you pratipaśya, consider. Not that in them there ever was, or is, any falsification. Opposed to that is the behaviour of bad people, which consists of paltering with truth. Besides, not by prevarication can anyone become free from death and decrepitude. For martyaḥ, man; sasyam iva, like corn, pacyate, decays and dies; and after dying, punaḥ, again; sasyam iva ājāyate, reappears (is born) like corn. Thus what does one gain in this impermanent human world by breaking one's own words? Protect your own truth and send me to Death. This is the idea.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+6. Call to mind how our ancestors behaved and mark also how others now behave; like corn, decays the mortal and like corn is born again.
+
+Shankara’s Commentary:
+Com.—Remember and reflect how your deceased ancestor's father, grandfather and the rest conducted themselves; seeing them, it behoves you to travel in their path; see also how others, good men, now behave. There never was or is any falsehood in them; falsifying one’s word is the manner of bad men and none who has broken his word can ever become undecaying and immortal. What is there gained by breaking one’s word, seeing that man decays and dies like corn and is again born like corn in this, transitory world of the Jivas? The meaning is ‘protect your truth and send me to Death.’
+</details>
+
 <details open><summary>मूलम्</summary>
 
 अनुपश्य यथा पूर्वे प्रतिपश्य तथा परे ।
@@ -191,6 +298,20 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V07_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Having been addressed thus, the father sent (him) for the sake of his own veracity. And he, having gone to Death's abode, lived for three nights (i.e. days), Death being out. When Death returned from his sojourn, his councillors or wives said to him by way of advice:
+
+Brāhmaṇaḥ, a Brāhmaṇa; as atithiḥ, guest; praviśati enters, like vaiśvānaraḥ, fire itself; as though burning gṛhān, the houses. Since tasya, for his sake—for the guest; the good people kurvanti, accomplish; etām, this kind of; śāntim, propitiation—consisting in offering water for washing feet, a seat, etc., just as people do for allaying the conflagration of fire—and since evil consequences are declared in case of not doing so (Mu. I. ii. 3), therefore vaivasvata, O Death; hara, carry, udakam, water—for Naciketā for washing his feet.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+7. Like fire, a Brahman guest enters houses; men give this to quiet him. Vaivasvaia! fetch water.
+
+Com.—Thus addressed, the father sent him to Death to keep his word and he having gone to the mansion of Death fasted for three nights, Death being away; when Death had gone and returned, his ministers or wife said to inform him, ‘a Brahman guest, verily like fire itself, enters houses burning them; and good men to allay his burning heat as that of fire, propitiate him by giving water to clean his feet, seat to sit upon, etc. Therefore, Oh Vaivasvata! fetch water to be given to Nachiketas; also because evil consequences are declared in default.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 वैश्वानरः प्रविशति अतिथिर्ब्राह्मणो गृहान् ।
@@ -208,6 +329,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V08_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Āśāpratīkṣe: āśā is the hope for a desirable thing which is attainable though unknown; pratīkṣā is expectation for something that is attainable and known; these two, hope and expectation, are āśāpratīkṣe; saṁgatam is the fruit derived from the association with the holy people.footnote{We read this portion of the commentary as "saṁgatam, satsaṁyogajam". But some read it as "saṁgatam, tatsaṁyogajam", which means "the fruit resulting from association with that, viz the objects of hope and expectation".} Sūnṛtām ca: sūnṛtā is sweet discourse—the fruit of that also. Iṣṭā-pūrte: iṣṭa is the fruit of sacrifice and pūrta is that of (charitable) work. Putra-paśūn ca, sons and cattle. Sarvān etat should be sarvam etat, all this, as described; (he) vṛṅkte, excludes (from) i.e. destroys; puruṣasya alpamedhasaḥ from (i.e. of) a man of little intelligence; yasya, in whose; gṛhe, house; brāhmaṇaḥ, a Brāhmaṇa; anaśnan, fasting; vasati, abides. Therefore a guest should not be neglected under any condition. This is the idea.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+8. Hope and expectation, company with good men, true and pleasant discourse, sacrifices, acts of pious liberality, children and cattle, all these are destroyed in the case of the ignorant man, in whose house a Brahman guest fasting stays. (8)
+
+Shankara’s Commentary:
+Com.—Hope, i.e., wish for something not definitely known but attainable. Expectation, looking out for something definitely known and attainable. Company with good men, i.e., the fruit resulting from association with good men. Sweet discourse, i.e., the fruit of true and pleasant speech. Ishtam, i.e., the fruit of a sacrifice. Púrtam, i.e., the fruit resulting from charities such as the laying out of a garden, etc. Putrapasun, i.e., children and cattle. All this is destroyed of the men with little intelligence in whose house, a Brahman, fasting stays. The meaning is that a guest is, therefore, under no circumstances to be neglected.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 आशाप्रतीक्षे सङ्गतं सूनृतां च इष्टापूर्ते पुत्रपशूंश्च सर्वान् ।
@@ -217,6 +351,20 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V09_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Having been warned thus, Death approached Naciketā with adoration and said:
+
+Brahman, O Brāhmaṇa; yat, since; avātsīḥ, you have lived; gṛhe me, in my house; tisraḥ rātrīḥ for three nights; anaśnan, without eating, atithiḥ, a guest; and namasyaḥ, worthy of being saluted (venerable)—as you are; therefore namaḥ te astu, let salutations be to you; Brahman, O Brāhmaṇa; let there be svasti, good fortune; me, for me; through the aversion of the evil accruing tasmāt, therefore, from the lapse caused by your abiding in my house without food. Although all good will befall me through your favour, still for your propitiation all the more, *vṛṇīṣva* ask for; *trīn varān*, three boons—any particular three things you like; *prati*, one in respect of—each night you have spent without food.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+9. As you have lived here. Oh Brahman, a venerable guest in my house for three nights fasting, be my prostration to you, Oh Brahman, may good befall me. Therefore, ask three boons in return.
+
+Com.—Thus addressed, Death having approached Nachiketas worshipfully, said ‘as you have been living in my house fasting for three nights, a Brahman guest worthy of reverence, therefore be my prostration to you. Oh Brahman, therefore be good unto me and let me be freed from the sin of your having lived here fasting; although all good may befall me by your mere grace, still in order that I may propitiate you better, ask of me any three objects you wish for, one for every night you fasted.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 तिस्रो रात्रीर्यदवात्सीर्गृहे मे अनश्नन्ब्रह्मन्नतिथिर्नमस्यः ।
@@ -226,6 +374,20 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V10_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+As for Naciketā he said:
+
+If you want to grant boons, then, *mṛtyo*, O Death; (I pray so) *yathā*, as; my father *gautamaḥ*, Gautama; *syāt*, may become; *śānta-saṁkalpaḥ*—he whose mind is freed, with regard to me, from the anxiety, "How may my son behave after reaching Death," that man is *śāntasaṁkalpaḥ*; *sumanāḥ*, calm of mind; and also *vītamanyuḥ*, free from anger; *mā abhi*, towards me; moreover, he *abhivadet*, may talk to; *mā*, me; *tvatprasṛṣṭam*, freed by you—sent towards home; *pratītaḥ*, getting his memory revived—i.e. recognising (me) thus, "That very son of mine is come"footnote{"Favour me in such a way, that my father may not avoid me under the idea, 'This one has returned after becoming a ghost; he is not to be looked at.'"—A.G.};—*trayā-* ṇām, of the three boons; vṛṇe, I ask for; prathamam, as the first boon; etat, this one—that has this purpose, viz the satisfaction of my father.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+10. (Nachiketas said) That Gautama may be freed from anxiety, be calm in mind, not wrath against me, that he may recognise and welcome me let go by you—is, Oh Death, the first of the three boons I ask.
+
+Com.—But Nachiketas replies ‘if willing to grant boons, that my father be freed from anxiety, i.e., about me as to what his son would be doing after reaching Death, be calm in mind and not wrath against me; and again my father remember and believe me as the very son sent by him to you and sent home back by you and welcome me recognizing, Oh Death—is the first of the three boons I ask, the end of which is to gladden my father.’
+</details>
+
 <details open><summary>मूलम्</summary>
 
 शान्तसङ्कल्पः सुमना यथा स्याद्वीतमन्युर्गौतमो माभिमृत्यो ।
@@ -243,6 +405,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V11_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Death said:
+
+Yathā, as—the kind of affectionate feeling that your father had towards you; purastāt, before; your father auddālakiḥ, Auddālaki; pratītaḥ, having recognised (you); bhavitā, will become—possessed of affection, in that very same way. Uddālaka and Auddālaki refer to the same (person). And he is Āruṇiḥ, the son of Aruṇa; or he bears two family names.footnote{The suffix in auddālaki may not add any meaning to the original word uddālaka or it may signify the son of Uddālaka. In the latter case, he becomes a scion of the Uddālakas as also of the Aruṇas. This was possible when a brotherless girl was given in marriage with the stipulation that her son would be counted as belonging to either family, so that the offering of rice balls etc. to the departed of both the lines might be guaranteed.} Matprasṛṣṭaḥ, being permitted by me; (your father) śayitā, will sleep; during rātrīḥ, nights—other (future) nights, too; sukham, happily—with a composed mind; and he will become vītamanyuḥ, free from anger—as well; tvām dadṛśivān, having seen you—his son; mṛtyumukhāt pramuktam, as having been freed from the jaws—from the grasp—of Death.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+11. (Death replies) Auddalaki, the son of Aruna will recognise you, as before, with my permission, will sleep during nights in peace and when he sees you returned from the jaws of Death, will lose his wrath.
+
+Shankara’s Commentary:
+Com.—Death replied ‘just as your father’s heart was affectionate towards you before, so your father Auddalaki, the son of Aruna (or the Dvyamushyayana, son of both Uddalaka and Aruna), will be affectionate towards you and confide in you with my permission; he will sleep the rest of the nights in peace of mind and will lose his wrath when he sees you released from the jaws of Death.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यथा पुरस्ताद्भविता प्रतीत औद्दालकिरारुणिर्मत्प्रसृष्टः ।
@@ -262,6 +439,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V12_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Naciketā said:
+
+Svarge loke, in the heavenly world; bhayam kimcana na asti, there is no fear whatsoever—fear arising from disease etc.; and tvam, you, O Death; na tatra, are not there—you do not exert your might there all of a sudden; so unlike what happens in this world, there jarayā, because of old age; na bibheti, nobody shudders—at you. Moreover ubhe aśanāyā-pipāse tīrtvā, having transcended both hunger and thirst; and śokātigaḥ, having crossed over sorrow—being free from mental unhappiness; (one) modate, rejoices; svargaloke, in the heavenly world.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+12. (Nachiketas says) In heaven there is no fear. You are not there; nor there do they in old age fear. Having crossed both hunger and thirst, one in heaven rejoices being above grief.
+
+Shankara’s Commentary:
+Com. —Nachiketas said ‘In heaven there is no fear at all caused by disease, etc. Nor do you rule there of might.' Therefore, none there, fears you, as men in this world do in old age; again, having subdued both hunger and thirst, one in heaven being free from all afflictions of the mind rejoices.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 स्वर्गे लोके न भयं किञ्चनास्ति न तत्र त्वं न जरया बिभेति ।
@@ -279,6 +471,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V13_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Mṛtyo, O Death; since saḥ tvam, you, such as you are; adhyeṣi, remember, i.e. know; svargyam agnim, the Fire that is the means for the attainment of heaven—heaven that is possessed of the qualities aforesaid; (therefore) tvam, you; prabrūhi, speak; mahyam śraddadhānāya, to me who am full of faith, and who pray for heaven—(tell me of that Fire) by worshipping which; svarga-lokāḥ, the dwellers of heaven, those who have got heaven as their place of attainment, the sacrificers; bhajante, get; amṛtatvam, immortality, divinity. That fact which is etat, this knowledge of Fire; vṛṇe, I seek for; dvitīyena vareṇa, through the second boon.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+13. Oh Death! thou knowest the fire which leads to heaven; explain to me who am zealous that (the fire) by which those, whose world is heaven, attain immortality. I pray for this by my second boon.
+
+Shankara’s Commentary:
+Com.—The fire, which helps one to attain the heaven possessed of such attributes, thou, Oh Death! knowest; and as thou knowest, teach me who am zealous by which fire sacrificing, men attain heaven and immortality or become Devas. This knowledge of the fire, I crave by my second boon.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 स त्वमग्निं स्वर्ग्यमध्येषि मृत्यो प्रब्रूहि तं श्रद्दधानाय मह्यम् ।
@@ -288,6 +493,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V14_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+This is the promise of Death:
+
+Naciketas, O Naciketā; te, to you; pra-bravīmi, I shall say—what was prayed for by you. Me, from me, from my words; nibodha, understand with attention; tat u, that very thing, viz svargyam agnim, the Fire that is conducive to heaven—that is the means for the attainment of heaven; I shall tell you, prajānan, being well aware of (it)—this is the idea. The expressions, "I shall tell you" and "understand with attention" are meant for fixing the attention of the disciple (on the subject). Now he praises the Fire: That (Fire) which is anantalokāptim, the attainment of infinite world—that is, the means for the attainment of the result, viz heaven; atho, and also; pratiṣṭhām, the support—of the universe in the form of Virāṭfootnote{In the Bṛhadāraṇyaka Upaniṣad we read: "He (Virāṭ—the Cosmic Person, embodied in the gross universe) differentiated himself in three ways," (I. ii. 3)—from which Vedic text it follows that it is the cosmic Virāṭ who exists as fire, air, and the sun. Fire as consituting that aspect of Virāṭ, is the support of the universe."—A.G.} (Cosmic Person)—etam, this, this Fire which is being spoken of by me; viddhi, you know; (as) nihitaṁ guhāyām, located in the hidden place—i.e. placed in the intellect of men of knowledge.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+14. (Death says) I will tell thee well; attend to me, Oh Nachiketas, I know the fire leading to heaven; know the fire which leads to heaven and also the support of the universe and which is seated in the cavity.
+
+Shankara’s Commentary:
+Com.—This is Death’s declaration. I will tell thee what has been solicited by thee; attend to what I say with concentrated mind. I know the fire, Oh Nachiketas, which helps one to heaven; ‘I will tell thee and attend’ are expressions used to concentrate the disciple's intellect; now he praises the fire, know this fire as leading to heaven and as the stay of the universe in its form of virat and as located in the intelligence of knowing men.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 प्र ते ब्रवीमि तदु मे निबोध स्वर्ग्यमग्निं नचिकेतः प्रजानन् ।
@@ -303,6 +523,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V15_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+These are words of the Upaniṣad itself:
+
+Tasmai, to him, to Naciketā; Death uvāca, spoke of; tam lokādim agnim, that Fire—that is being dealt with, and that was prayed for by Naciketā—the Fire which (as Virāṭ) preceded the world—since it was the first embodied being. Moreover, yāḥ iṣṭakāḥ, the class of bricks, that are to be collected (for the sacrificial altar); yāvatīḥ vā, how many (the bricks are to be) in number; yathā vā, or how—how the fire is to be arranged;footnote{How the sacrificial wood is to be piled up, how the fire is to be procured, and how it is to be lit up.}—all this he said, this is the significance. Saḥ ca api, and he, Naciketā, too; pratyavadat, repeated verbatim, with understanding; tat, all that; yathoktam, just as Death had spoken. Atha, then; tuṣṭaḥ, being satisfied, by his repetition; mṛtyuḥ, Death, punaḥ eva āha, said over again—desiring to offer another boon beside the three.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+15. Death told him the fire, the source of the worlds what altars (to be raised), how many and how, and Nachiketas repeated it all as explained. Then Death, being delighted, said to him again.
+
+Shankara’s Commentary:
+Com.—This, the Sruti itself says. Death explained o Nachiketas, the fire, which was the source of the worlds, being the first embodied existence, the same that was asked for by Nachiketas; again he told him of what form the sacrificial bricks were to be, how many in number and in what manner the sacrificial fire was to be lit and all this; Nachiketas also faithfully repeated what was told him by Death. Then delighted by his repetition, Death said to him again inclined to grant him a boon other than the three promised.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 लोकादिमग्निं तमुवाच तस्मै या इष्टका यावतीर्वा यथा वा ।
@@ -320,6 +555,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V16_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+How did he say? Prīyamāṇaḥ, being delighted—feeling highly pleased at the fitness of the disciple, mahātmā, the high-souled one, one who was not narrow-minded; tam, to him to Naciketā; abravīt, said: "Iha, here, out of delight; tava, for you; a fourth boon;footnote{The other three being, his father's composure, knowledge about Fire, and knowledge of the Self.} adya, now; dadāmi,, I offer; bhūyaḥ, again. Ayam agniḥ, this fire—the fire that is being spoken of by me; bhavitā will become—famous; tava eva nāmnā, by your name indeed. Ca, moreover; gṛhāṇa, accept; imām, this; sṛṅkām, necklace; (which is) anekarūpām, multiformed and variegated—resounding, set with jewels, and of various hues. Or sṛṅkām (may mean) the course—that consists of rites and is not ignoble; you accept. The idea is this: You accept an additional knowledge about (variegated) karma—(multiformed) because it leads to various results."
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+16. Delighted, the high-souled Death told him. ‘I give thee here this other boon; by thy name alone, shall this fire be known; and take, thou, this garland also of various hues.
+
+Shankara’s Commentary:
+Com.—How? He said to Nachiketas, being delighted with, i.e., experiencing great delight at the sight of true discipleship, and being liberal-minded ‘I give you now here this other boon, the fourth, being pleased with you; the fire that I have explained shall become celebrated by your name alone. Moreover, accept this sounding garland set with precious stones and wonderful’; or, the word ‘srinkam’ may mean ‘the no mean goal that can be attained by karma the whole passage signifying ' accept also the knowledge of Karma because it is the source of many fruits.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 तमब्रवीत्प्रीयमाणो महात्मा वरं तवेहाद्य ददामि भूयः ।
@@ -329,6 +577,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V17_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+He (Yama) praises the karma itself again:
+
+Sandhim etya, getting connection; tribhiḥ, with the three—with mother, father, and teacher, i.e. getting his instruction from mother etc., properly—for that is known as a source of valid knowledge from another Vedic text: "As one who has a mother, father, and teacher should say" etc. (Bṛ. IV. i. 2). Or (tribhiḥ may mean) through the Vedas, the Smṛtis, and the good people; or through direct perception, inference, and the scriptures; for it is a matter of experience that clarityfootnote{"Comprehension of duties etc."—A.G.} follows from them. Triṇāciketaḥ, one who has piled up the Nāciketa fire thrice; or one who is possessed of its knowledge, studies it, and performs it; and trikarmakṛt, one who undertakes three kinds of karma—sacrifice, study (of the Vedas), and charity; tarati, crosses over; janmamṛtyū, birth and death. Moreover, viditvā, knowing—from scriptures; brahmajajñam: one that is born from Brahmā, i.e. Hiraṇyagarbha is brahmaja (Virāṭ), and one who is brahmaja and jña, illumined, is brahmajajña—for He (i.e. Virāṭ) is omniscient; (knowing) that devam, deity, who is so called because of his effulgence (which is the derivative meaning), i.e. One who is possessed of such attributes as knowledge; and who is īḍyam, praiseworthy (adorable); (and) nicāyya, looking (meditating) on (that Virāṭ)—as one's own Selffootnote{"The number of bricks (in this sacrifice) is 720; the days and nights in a year (identified with Virāṭ Prajāpati) have also the same number. Because of this similarity of number the Fire (Year-Prajāpati) constituted by those days and nights, am I'—meditating on the Fire (Virāṭ) in this way as identified with oneself."—A G.}; (one) eti, gets; imām, this (palpable), that is patent to one's understanding; śāntim, peace, cessation (from objects); atyantam, thoroughly. The idea is that through a combination of meditation and rites he attains the state of Virāṭ.footnote{Bālagopālendra's interpretation: "Just as one who undertakes three kinds of work after getting connected with the three crosses over death, so does he who performs the Nāciketa sacrifice three times. Moreover, getting knowledge of that omniscient One who is born of Brahmā and realising that One (as his Self), he attains this peace fully."}
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+17. The three-fold Nachiketas, being united with the three doing, the three-fold Karma, crosses birth and death, knowing the adorable, the bright, the omniscient fire born of Brahman and realising him, attains thorough peace.
+
+Shankara’s Commentary:
+Com.—Again he praises Karma; the three-fold Nachiketas, i.e., he by whom the Nachiketa fire has been kindled thrice; or, he who knows, studies and performs in, the Nachiketa fire. United with the three, i.e., who united with his mother, father and preceptor, i.e., having duly received instruction from them; for, that such instruction is a source of authority, is inferred from other Srpitis, such as ‘he who has a mother’ and ‘he who has a father,’ etc. or, the three may refer to ‘direct perception,’ ‘inference’ and ‘agamas or to ‘the vedas,’ ‘the Smritis’ and ‘good men’; for, knowledge of virtue from these sources is an obvious fact. Doing the threefold karma, i.e., performing sacrifices, reciting the vedas, and making gifts. Whoso does these, crosses or travels beyond birth and death; again Brahmajagnam: Brahmaja means born of Brahma, i.e., Hiranyagarbha; he who is born of Brahma and is omniscient is Brahmajagnah. Devam, so called because shining, i.e., having the qualities of knowledge, etç. Idyam, worthy of praise. Knowing such fire, from the Sastras and having realised him as his own atman, one attains this absolute renunciation which is realized in his intellect. The meaning is that one attains the place of the virat, by the continued practice of Upasana and Karma.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 त्रिणाचिकेतस्त्रिभिरेत्य सन्धिं त्रिकर्मकृत्तरति जन्ममृत्यू ।
@@ -348,6 +611,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V18_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Now he concludes the results of the knowledge about the Fire, and of its piling up, as also the topic under discussion:
+
+Viditvā, after knowing; etat trayam, these three—described earlier, "the kind and number of bricks, as also the manner of arranging the fire" (Ka. I.i.15); he who becomes triṇāciketaḥ, a performer of the Nāciketa sacrifice thrice; and yaḥ, who; evaṁ vidvān, having known the Fire (Virāṭ) thus—as identified with oneself; cinute, accomplishes; nāciketam, the Nāciketa fire, performs the sacrifice called Nāciketa;footnote{"Undertakes meditation on the Nāciketa Fire (i.e. Virāṭ)" according to Bālagopālendra, the word Kratu in the commentary being taken in the sense of "meditation".} saḥ, he; praṇodya, casting off; mṛtyupāśān, the snares of Death—consisting in vice, ignorance, desire, hatred, etc.; purataḥ, even earlier—i.e. before death; śokātigaḥ, crossing over sorrow—i.e. mental discomfort; modate, rejoices, svargaloke, in heaven, in the world of Virāṭ, by becoming identified with Him.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+18. The three-fold Nachiketas, knowing these three, who propitiates the Nachiketa fire with this knowledge, casts off Death’s meshes behind him, travels beyond grief and rejoices in heaven.
+
+Shankara’s Commentary:
+Com.—He now concludes the fruits, of the knowledge and the performance of sacrifice and with them, the present topic. The three-fold Nachiketas who properly understands what was said about the bricks, their numbers and mode and who realizing the fire as the atman completes the sacrifice called Nachiketa, shakes off even before death, the meshes of Death consisting in vice, ignorance, desire and hatred, etc., and devoid of all grief rejoices in heaven, i.e., by realizing his Self as the virat.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 त्रिणाचिकेतस्त्रयमेतद्विदित्वा य एवं विद्वांश्चिनुते नाचिकेतम् ।
@@ -357,6 +635,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V19_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Naciketaḥ, O Naciketā; te, to you; eṣaḥ, this is; svargyaḥ agniḥ, the Fire—the boon about the Fire—that leads to heaven; yam, which—which Fire as a boon; avṛṇīthāḥ, you prayed for; dvitīyena vareṇa, through the second boon. That boon about the Fire is granted to you. This is only a conclusion of what was said earlier. Moreover, janāsaḥ (is the same as janāḥ), people; pravakṣyanti, will speak of; etam agnim, this Fire; tava eva, as yours—by your name—indeed. This is the fourth boon that I have given out of my satisfaction. Naciketaḥ, O Naciketā; vṛṇīṣva, ask for; tṛtīyaṁ varam, the third boon. The idea is this: "unless that is given, I shall remain indebted."
+
+This much only, as indicated by the two boons, and not the true knowledge of the reality, called the Self, is attainable through the earlier mantras and brāhmaṇas (of the Vedas) which are concerned with injunction and prohibition. Hence for the elimination of the natural ignorance, which is the seed of mundane existence, which consists in superimposing activity, agentship, and enjoyment on the Self, and which has for its contents those objects of prohibition and injunction (the subject matter of the scriptures), it is necessary to speak of the knowledge of the unity of the Self and Brahman; which knowledge is opposed to this ignorance, is devoid of any tinge of superimposition (on the Self) of activity, agentship, and enjoyment, and has for its object absolute emancipation. Therefore the subsequent text is begun. Through the story is being elaborated the fact as to how in the absence of the knowledge of the Self, which is the subject matter of the third boon, there cannot be any contentment even after getting the second boon. Since one who has desisted from the impermanent ends and means that are comprised in the abovementioned rites becomes qualified for the knowledge of the Self, (therefore) with a view to decrying those ends and means, Naciketā is being tempted through the presentation of sons etc. Having been told, "O Naciketā, you ask for the third boon", Naciketā said:
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+19. This is thy fire, Oh Nachiketas, which leads to heaven and which you craved for, by the second boon; people will call this fire thine alone; Oh Nachiketas, demand the third boon.
+
+Shankara’s Commentary:
+Com.—Oh Nachiketas, this is the fire leading to heaven that you craved for, by the second boon; and the expression ‘the boon has been granted’ should be supplied by way of concluding what has been said again, people will call this fire by thy name; this is the fourth boon which I granted being delighted with thee; Oh Nachiketas, demand the third boon. The meaning is that Death considered himself a debtor if that were not granted..
+</details>
+
 <details open><summary>मूलम्</summary>
 
 एष तेऽग्निर्नचिकेतः स्वर्ग्यो यमवृणीथा द्वितीयेन वरेण ।
@@ -366,6 +659,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V20_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Yā iyam vicikitsā, this doubt, that arises; prete manuṣye, when a man dies; eke, some (say); asti iti, (It), the Self, which is distinct from the body, senses, mind, and intellect, and which gets connected with a fresh body (in the next life), exists; ca eke, and others (say); ayam, this one, a Self of this kind; na asti, does not exist. Hence It is a thing whose knowledge can be acquired by us neither through direct perception nor through inference. And yet the supreme human goal is dependent on a clear knowledge of It. Therefore, tvayā anuśiṣṭaḥ, being instructed by you; aham, I; etat vidyām, would know this. Varāṇām, of all the boons; eṣaḥ, this one; varaḥ, boon; is tṛtīyaḥ, the third—the remaining one.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+20. (Nachiketas said) This well-known doubt as to what becomes of a man after death,—some say he is and some, he is not,—I shall know being taught by thee. This boon is the third of the boons.
+
+Shankara’s Commentary:
+Com.—Thus much, which has been indicated by the two boons, is alone to be understood from the preceding Mantras and Brahmanas, which are mandatory or prohibitory in their import but not the knowledge of the true nature of the entity of the atman. Therefore, for the dispelling of natural ignorance (Avidya), which deals with matters the subject of positive and prohibitory injunctions, which consists in superposing on the atman, activity, agency and enjoyment, and which is the seed of samsara, it is necessary to explain the knowledge of the identity of the Brahman and the atman, which is contrary to that previously explained which is free from the fault of superposition of activity; agency, and enjoyment on the atman, and whose result is the attainment of absolute emancipation; with this end, the subsequent portion of this work is commenced. The anecdote explains how without this well-known knowledge of the atman, the subject of the third boon, all that is desirable is not achieved even by the obtaining of the second boon. Because, it is only those, who are disgusted with the result previously named in the nature of means and ends, transitory, and produced by karma, that are entitled to acquire the knowledge of the atman; therefore, to denounce Karma, it is sought to tempt Nachiketas away from his object, by promise of sons and the rest. Nachiketas being asked by Death to name his third boon, said: ‘This doubt regarding man when dead,—some say that there is an atman distinct from body, senses, mind and intellect and entering into another body; some say that there is no such atman; and this doubt cannot be resolved by us, either by direct perception or logical inference; and because the attainment of the highest consummation depends upon a clear knowledge of this. I would acquire this knowledge, being instructed by thee. This, the third, i.e., the last of the boons.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 येयं प्रेते विचिकित्सा मनुष्ये अस्तीत्येके नायमस्तीति चैके ।
@@ -401,6 +707,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V21_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+With a view to testing whether this one (i.e. Naciketā) is absolutely fit or not for the knowledge of the Self, which (knowledge) is the means for the highest consummation, Death says:
+
+Purā, in days of yore; atra, with regard to this thing; vicikitsitam, doubt was entertained; devaiḥ api, even by gods; hi, since; eṣaḥ, dharmaḥ, this principle—called the Self; na suvijñeyam, is not easily comprehensible—to common people, even though heard by them; It being aṇuḥ, subtle. Hence naciketas, O Naciketā; vṛṇīṣva, you ask for; anyam varam, some other boon—whose result is not subject to doubt. Mā uparotsīḥ, do not press; mā, me—as a creditor does a debtor—mā, being the same as mām (me); atisṛja, give up; enam, this boon; that is directed towards mā, me (that is to say, demanded of me).
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+21. Here, even the gods of yore had doubt. Indeed it is not easy to know—subtle is this matter—Oh, Nachiketas, ask for some other boon. Press not this on me; give this up for me.
+
+Shankara’s Commentary:
+Com.—Death in order to test whether he was or was not absolutely fit to acquire the knowledge of the atman leading to emancipation, said this: ‘Even by the gods in older times, doubt was entertained on this point. It is not easy to be known, though heard explained, by ordinary men. Because this subject of the atman is subtle. Therefore, Oh, Nachiketas, ask for another boon, whose fruit is certain; press me not as a creditor presses a debtor. Give up this boon for me.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 देवैरत्रापि विचिकित्सितं पुरा न हि सुविज्ञेयमणुरेष धर्मः ।
@@ -410,6 +731,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V22_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Being spoken to thus, Naciketā said:
+
+"Atra, with regard to this thing; doubt was entertained even by the gods"—this is heard by us from yourself. Ca, and; mṛtyo, O Death; yat, since; tvam, you; āttha, say; that the reality of the Self, na sujñeyam, is not well comprehended; therefore this thing is unknowable even to the learned; vaktā ca asya, and an instructor of this principle; anyaḥ, anyone else—who is a learned man tvādṛk, like you; na labhyaḥ, is not to be had—even by searching. But this boon is the means for the attainment of the highest goal. Hence na anyaḥ varaḥ, there is no other boon; kaḥ cit, whatsoever; which is etasya tulyaḥ, comparable to this one—since all the other bear impermanent fruits; this is the purport.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+22. Thou sayest, Oh Death, that even the gods had doubts here and that this is not easy to know. None other like thee, who could tell of this, can be found; no other boon can at all equal this.
+
+Shankara’s Commentary:
+Com.—Thus addressed, Nachiketas said, ‘I have heard from yourself that even the gods had doubt on this point and you say, Oh Death, that the true nature of the atman is not easy to know. As this cannot be known even by the learned, another, learned like you 2 to explain this, cannot be found, though sought.’ This boon also is a means to the attainment of emancipation and there is no other boon which can at all weigh with this. The meaning is that other boons bear only transitory fruits.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 देवैरत्रापि विचिकित्सितं किल त्वं च मृत्यो यन्न सुज्ञेयमात्थ ।
@@ -419,6 +755,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V23_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Although told this, still Death says by way of tempting:
+
+Vṛṇīṣva, you ask for; putra-pautrān, sons and grandsons; who are śatāyuṣaḥ, gifted with a hundred years of life. Moreover, bahūn, many; paśūn, animals, such as cows etc.; hasti-hiraṇyam, elephants and gold; and aśvān, horses. Besides vṛṇīṣva, ask for; mahat āyatanam, a vast expanse, habitat, region, a kingdom; bhūmeḥ, of the earth. Furthermore, all this is useless if you yourself are short-lived. Therefore he says, ca, and; svayam, you yourself; jīva, live, hold to your body with all the senses unimpaired; for as many śaradaḥ, years; yāvat icchasi, as you wish—to live.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+23. (Death says) ask for centenarian sons and grandsons, many cattle, elephants, gold and horses. Ask for wide extent of earth and live yourself, as many autumns as you like.
+
+Shankara’s Commentary:
+Com.—Though thus addressed, still Death said, to tempt him again. ‘Satayushah, those who live a hundred years, i.e., centenarians; ask for centenarian sons and grandsons, besides, many cattle such as cows, etc., elephants, gold and horses. Ask for sovereignty over a large circuit of earth.’ And as all this would be useless, if he were himself short-lived, Death added ‘and yourself live as many years as you like with a body, where all the organs are vigorou.’
+</details>
+
 <details open><summary>मूलम्</summary>
 
 शतायुषः पुत्रपौत्रान्वृणीष्व बहून्पशून्हस्तिहिरण्यमश्वान् ।
@@ -428,6 +779,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V24_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Yadi, if; manyase, you think; some other varam, boon; etat-tulyam, as equal to this; even that boon, vṛṇīṣva, you ask for. Moreover, (you ask for) vittam, wealth—plenty of gold, jewels, etc; ca cirajīvikām, and long life—i.e. you ask for a long life together with wealth. In brief, tvam, you—Naciketā; edhi, become (a king); mahābhūmau, in a vast region. Besides, karomi, I make; tvā, you; kāmabhājam, partaker in the enjoyment—fit for enjoyment; kāmānām, of enjoyable things—divine as well as human; for I am a deity whose will never fails.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+24. Some boon equal to this, if thou thinkest fit, demand—wealth and longevity; be king of the wide earth, Nachiketas, I shall make thee enjoy all thy desires (pertaining to earth and heaven).
+
+Shankara’s Commentary:
+Com.—If you think of any other boon equal to that already explained, ask for that also; besides, ask for large quantities of gold and precious stones and longevity to boot. In short, rule as king in the, wide earth; moreover, I shall make thee enjoy all thy desires pertaining to men and gods; for, I am a Deva whose will never fails.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 एतत्तुल्यं यदि मन्यसे वरं वृणीष्व वित्तं चिरजीविकां च ।
@@ -447,6 +811,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V25_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Ye ye, all things; that are kāmāḥ, desirable; and durlabhāḥ, difficult to get; martyaloke, in the human world; sarvān kāmān, all those desirable things; prārthayasva, ask for; chandataḥ, according to your choice. Moreover, imāḥ, here are; the celestial nymphs—the rāmāḥ (lit. women) who are so called because they delight (ramayanti) men; (and who are there) sarathāḥ, with chariots, and satūryāḥ, with musical instruments. Īdṛśāḥ, such (women); na hi lambhanīyāḥ, are not surely to be had—without the favour of persons like us; manuṣyaiḥ, by mortals. Ābhiḥ, by these—by these female attendants; matprattābhiḥ, who are offered by me; paricārayasva, get (yourselt ) served— i.e. get your own service performed, such as washing of feet etc. O Naciketā, maraṇam, of death—as to the problem of death, as to whether anything exists after the fall of the body or not, which question is (useless) like the examination of the teeth of a crow; mā anuprākṣīḥ, do not inquire—it does not befit you to ask thus.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+25. Whatever desires are difficult to realise in the land of mortals, ask, as thou likest, for all such desired objects. These nymphs have their chariots and lutes; and women like these are not enjoyable by mortals; with these, by me given, have thy services performed. Oh Nachiketas, do not ask about death.
+
+Shankara’s Commentary:
+Com.—Ask, as you like, for all desired objects, which are covetable, but not easily attainable in the land of mortals. Again, here are these celestial nymphs (the term Ramas meaning those who delight males) with their chariots and with their musical instruments; and women like these cannot be obtained by mortals without the grace of beings like us; with these female attendants given by me, have thy services performed, such as cleaning the feet with water, etc.; Oh Nachiketas, it does not become you to put me the question connected with death, i.e., whether, when man is dead, there is or is not anything surviving—a question (as unprofitable as that) of examining the number of crow’s teeth.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 ये ये कामा दुर्लभा मर्त्यलोके सर्वान्कामांश्छन्दतः प्रार्थयस्व ।
@@ -457,6 +834,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V26_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Although tempted thus, Naciketā, who was not to be perturbed like a vast lake, said:
+
+Antaka, O Death; the enjoyable things enumerated by you are śvobhāvāḥ, ephermeral—whose existence (bhāva) is subject to the doubt as to whether they will exist or not tomorrow (śvaḥ); moreover, all those enjoyable things such as nymphs etc. jarayanti, waste away; tejaḥ, the vigour; yat, that (that there is) sarvaindriyāṇām, of all the senses; martyasya, of a human being; so these enjoyable things are an evil since they wear away virtue, strength, intelligence, energy, fame, etc. As for long life which you wish to offer, about that too listen; Sarvam api jīvitam, all life—even that of Brahmā; is alpam eva, short indeed; what need be said of the longevity of those like us? Therefore vāhāḥ, the vehicles etc; and so also nṛtyagīte, the dances and songs; tava eva, yours alone—let them remain yours.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+26. (Nachiketas says) Ephemeral these; Oh Death, these tend to the decay of the fire (vigour) of all the senses in man. Even the longest life is, indeed, short. Thine alone be the chariots, the dance and music.
+
+Shankara’s Commentary:
+Com.—Though thus tempted, Nachiketas unagitated like a large lake, said: svobhavah, enjoyments whose existence the next day is a matter of doubt; the enjoyments enumerated by you are ephemeral; again. Oh Death, they tend to the decline of the vigour of all the organs of man. These nymphs and other enjoyments only tend to harm, because they destroy virtue, strength, intellect, vigour, fame and the rest. As for the longevity that you will give me, hear me on that point. All life, even that of Brahma is, indeed, short. What need be said of our longevity. Therefore, keep the chariots, etc., for thyself alone, as also the dance and music.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 श्वोभावा मर्त्यस्य यदन्तकैतत्सर्वेन्द्रियाणां जरयन्ति तेजः ।
@@ -466,6 +858,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V27_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Besides, manuṣyaḥ, man; na tarpaṇīyaḥ, is not to be satisfied; vittena, with wealth—in abundance; for the acquisition of wealth is not seen in this world to satisfy anyone. Should there arise in us any hankering for wealth, lapsyāmahe, we shall acquire, i.e. we shall get; vittam, wealth; cet adrākṣma, now that we have seen; tvā, you—tvā being the same as tvām, you. Thus, too, we shall get longevity. Jīviṣyāmaḥ, we shall live; yāvat, as long as; tvam, you; īśiṣyasi (should rather be īśiṣyase), will rule—lord it over in the position of Death. How can a man, after having met you, become poor or short-lived? Varaḥ tu me varaṇīyaḥ saḥ eva, but the boon that is worth praying for by me is that alone—that which is the knowledge of the Self.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+27. Man is not to be satisfied with wealth; if wealth, were wanted, we shall get it, if we only see thee. We shall also live, as long as you rule. Therefore, that boon alone is fit to be craved by me.
+
+Shankara’s Commentary:
+Com.—Moreover, man is not to be satisfied with much wealth; for, attainment of wealth has not been found to ensure delight to anybody. If ever we have thirst for wealth, we shall get it, if we have seen thee; so also, long life; we shall live, as long as you rule in your place; for, how could a mortal, after approaching thee, become poor or short-lived. Therefore, the boon fit to be craved for by me is that alone, i.e., the knowledge of the atman.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 न वित्तेन तर्पणीयो मनुष्यो लप्स्यामहे वित्तमद्राक्ष्म चेत्त्वा ।
@@ -475,6 +880,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V28_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Besides, upetya, having approached the proximity; ajīryatām, of the undecaying, of those who do not undergo the loss of age; amṛtānām, of the immortals; (and) prajānan, knowing, perceiving—that some other better benefit can be derived from them; but himself being jīryan martyaḥ, subject to decrepitude and death; (and himself) kvadhaḥsthaḥ, living on the earth—the word being derived thus: ku is the earth and it is adhaḥ, below, in relation to the sky and other regions; one who lives (tiṣṭhati) there is kvadhaḥsthaḥ. (Being so) how can he ask for such evanescent things as sons, wealth, gold etc. which are fit to be prayed for by the non-discriminating people? Or there may be a different reading—kva tadāsthaḥ—in which case the words are to be construed thus: tadāsthaḥ is one who has āsthā, absorption in, resorts to with absorption (teṣu) in those, sons etc; kva (means) when. (So the phrase means)—when will one, who wishes to achieve a human goal higher than that, difficult though it is to secure, become tadāsthaḥ, occupied with them? The idea is that nobody who knows their worthlessness will hanker after them. For every person verily wants to go higher and higher up. Therefore I am not to be seduced by the lure of sons, wealth etc. Moreover kaḥ, who, what sensible man; abhidhyāyan, while deliberating on—ascertaining the real nature of; varṇaratipramodān, music, disport, and delight—derivable from celestial nymphs etc.; as transitory; rameta, will delight; atidīrghe jīvite, in a long life?
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+28. What decaying mortal living in the world below and possessed of knowledge, having reached the company of the undecaying and the immortal, will delight in long life, knowing the nature of the delight produced by song and sport?
+
+Shankara’s Commentary:
+Com.—Again, having approached those whose age knows no decay and who are immortal and knowing of some other surpassing benefit to be had from them, how çould a mortal, himself living on earth below (below, relatively the Antariksha, i.e., region of the sky), pray for such transitory things, as sons, wealth, gold, etc., covetable only by the ignorant? Another reading has ‘Kvatadasthah’ for ‘Kvadhasthah’; the meaning according to this reading is this: Tadasthah, one who ardently covets them, i.e., sons and the rest; when will one, who seeks higher objects than these though difficult to attain, thirst for these? The meaning is that no one who knows them as valueless, will wish for them. Everybody in the world wishes to become something higher and higher than he is; therefore, I am not to be tempted by the prospect of sons, wealth, etc.; and what sensible man will delight in longevity who knows the transitory nature: of nymphs and of the delights of music and sports?
+</details>
+
 <details open><summary>मूलम्</summary>
 
 अजीर्यताममृतानामुपेत्य जीर्यन्मर्त्यः क्वधःस्थः प्रजानन् ।
@@ -494,6 +912,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S01_V29_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Hence give up alluring me with transitory things and brūhi naḥ tell us; tat, that, which is prayed for by me; yasmin, about which—which Self; people idam vicikitsanti, entertain this doubt—as to whether it exists or not; sāmparāye, in the context of the next world—when a man dies; yat, which—which conclusive knowledge of the Self; mahati, is calculated to lead to a great result. To be brief, ayam varaḥ, this boon—that relates to the Self under discussion; yaḥ, which (boon); gūḍham anupraviṣṭaḥ, has entered into an inaccessible recess—has become very inscrutable: apart from that boon anyam, any other—any boon with regard to the non-Self that can be sought after by senseless people; naciketā na vṛṇīte, Naciketā does not pray for—even in thought. This (last sentence) is a statement by the Upaniṣad itself (and is not an utterance of Naciketā).
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+29. Oh Death, tell us that in which men have this doubt, and which is about the great hereafter; no other boon doth Nachiketas crave, than this which entered into the secret.
+
+Shankara’s Commentary:
+Com.—Therefore, giving up the idea of tempting me by promise of ephemeral objects, tell us, Oh Death, that which was solicited by me, i.e., the well-ascertained knowledge of the atman, about which they doubt whether it is or no, when men die, which relates to the world to come and which serves to be of great benefit. Why say much? Than the present boon about the atman which goes into an inexplicable secret, no other boon which is to be craved for only by the ignorant and whose subject is something transitory, Nachiketas does crave for, even in thought. The Sruti itself says this.
+
+Here ends the First Part.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यस्मिन्निदं विचिकित्सन्ति मृत्यो यत्साम्पराये महति ब्रूहि नस्तत् ।
@@ -506,6 +939,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 ## प्रथमोऽध्यायः द्वितीया वल्ली
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V01_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Having tested the disciple and found his fitness for knowledge, he (Yama) said:
+
+Śreyaḥ, the preferable, the supreme goal (freedom); anyat eva (is) certainly different. Tathā similarly; uta. too; preyaḥ, the more pleasant; anyat eva, (is) different indeed. Te ubhe, both of them—the pleasurable and the preferable; nānā arthe, serving divergent purposes—as they do; sinītaḥ, bind; puruṣam, man—one who, as subject to caste, stage of life, etc., is competent for either. All men are impelled by these two under an idea of personal duty; for according as one hankers after prosperity or immortality, one engages in the pleasurable or the preferable. Therefore, all men are said to be bound by these two through their sense of duty with regard to what leads to the pleasurable or the preferable. These two, though related severally to the (two) human goalsfootnote{(i) Prosperity here and hereafter, and (ii) salvation.}, are opposed to each other, inasmuch as they are of the nature of knowledge and ignorance. Thus since these cannot be performed together by the same person, without discarding either of the two, therefore tayoḥ, of the two; ādadānasya, to one who accepts; only śreyaḥ, the preferable, by discarding the pleasurable, (the latter) being of the nature of ignorance; sādhu bhavati, well-being, good comes—as a result. But he, who is a short-sighted, ignorant man, hīyate, gets alienated; arthāt, from this objective, from the human goal; i.e. he falls from the eternal supreme purpose. Who is that man? Yaḥ u, the one that; preyaḥ vṛṇīte, selects, i.e. takes hold of, the pleasurable.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+1. (Death said) One is good while another is pleasant. These two, serving different ends, bind men; happiness comes to him, who, of these, chooses the good; whoso chooses the pleasant forfeits the true end.
+
+Shankara’s Commentary:
+Com.—Having thus tested the disciple and found him worthy of the knowledge, Death said ‘good is one thing and pleasant is another.’ Both these, the good and the pleasant, serving different ends, bind man competent for both, subject to the varying conditions of caste, orders of life, etc., i.e., all men are propelled in their mind by these two actions; for, according as one wishes for prosperity or immortality, he attempts at what is good and what is pleasant. Therefore as men have to perform acts to obtain what is good and what is pleasant, all men are said to be bound by these. These two, though connected with the realisation of one or other of the covetables of man, are opposed to each other, one being in the nature of knowledge and the other of ignorance. Thus, as both these are impossible to be pursued by the same individual without abandoning either, happiness falls to him who, of these two, rejects what is merely pleasant, being in the nature of ignorance, and pursues only the good. But he, who is not far-sighted, who is ignorant and who pursues only the pleasant, is separated from, i.e., misses the true and eternal end of man.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 अन्यच्छ्रेयोऽन्यदुतैव प्रेयस्ते उभे नानार्थे पुरुषं सिनीतः ।
@@ -533,6 +981,23 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V02_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+If both can be done by a man at will, why do people cling mostly to the pleasurable only? This is being answered:
+
+selects the delectable for the sake of growth and protection (of the body etc.).
+
+True it is that they are subject to (human) option; still, since they are not easily distinguishable by men of poor intellect either with regard to their means or with regard to their fruits, therefore śreyas ca preyas ca, the preferable and the pleasurable; manuṣyam etaḥ, approach men; as though they are intermixed. Therefore just as a swan separates milk from water, similarly dhīraḥ, a man of intelligence; samparītya, having surveyed fully, having considered mentally their importance and unimportance; vivinakti, separates; tau those two, viz the preferable and the pleasurable. And having distinguished, śreyaḥ hi, the electable indeed; abhivṛṇīte, (he) selects, because of its higher value, preyasaḥ, in comparison with the delectable. Who is he (that prefers)? Dhīraḥ, the intelligent man. As for the mandaḥ the man of poor intelligence; he, because of a lack of discrimination; yogakṣemāt, for the sake of yoga and kṣema, i.e. for the growth and protection of the body etc.; vṛṇīte, selects; preyaḥ, the delectable, constituted by cattle, sons, etc.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+2. Both the good and the pleasant approach the mortal; the intelligent man examines and distinguishes them; for, the intelligent man prefers the good to the pleasant; the ignorant man chooses the pleasant for the sake of his body.
+
+Shankara’s Commentary:
+Com.—If both the sweet and the good can be pursued at will, why do the mankind, in general, pursue the sweet? This is explained; it is true that they can both be pursued; still, as they are not easily distinguishable by persons of poor intelligence, either in respect of the means to their attainment, or in respect of their fruits, both the sweet and the good become as it were mingled, and approach man. Therefore the intelligent man examines both the sweet and the good as a flamingo separates milk and water and having considered in his mind their relative weight, divides them both and follows the good alone, as preferable to the sweet; but the man of poor intelligence, incapable of such discernment, pursues the sweet, such as cattle, sons and the rest, for the purpose of fattening and preserving his body, etc.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 श्रेयश्च प्रेयश्च मनुष्यमेतस्तौ सम्परीत्य विविनक्ति धीरः ।
@@ -542,6 +1007,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V03_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Saḥ tvam, you, such as you are—though tempted by me again and again; abhidhyāyan, having considered—the defects such as impermanence and unsubstantiality of; kāmān, desirable things; viz priyān, dear ones, such as children etc.; ca, and; priyarūpān, producers of delight, such as nymphs etc.:footnote{Children are one's own Self, as it were, whereas nymphs are a degree removed from one.} naciketaḥ, O Naciketā; atyasrākṣīḥ, you have discarded. What an intelligence you have! Na avāptaḥ, you have not accepted; etām, this; ugly sṛṅkām, course; vittamayīm, abounding in wealth; which is resorted to by ignorant people; yasyām, in which course; bahavaḥ, many; manuṣyāḥ, men; majjanti, sink, come to grief.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+3. Oh Nachiketas, thou hast renounced desires and desirable objects of sweet shape, judging them by their real value; thou hast not accepted this garland of such wealth, in which many mortals sink.
+
+Shankara’s Commentary:
+Com.—You, though repeatedly tempted by me, have renounced objects of desires, such as sons, etc., and also objects of sweet shape, such as nymphs, judging well of them and ascertaining their faults, i.e., their ephemeral and sapless nature. Oh Nachiketas, how intelligent you are! You have not taken up this contemptible path of wealth, trodden by the ignorant men, in which many fools come to grief.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 स त्वं प्रियान्प्रियरूपांश्च कामानभिध्यायन्नचिकेतोऽत्यस्राक्षीः ।
@@ -551,6 +1029,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V04_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+It has been said, "Good befalls him who accepts the preferable among these two. He who selects the pleasurable falls from the true end" (Ka. I.ii. 1). Why is that so?—Because:
+
+Ete, these two; are dūram, widely, by a great distance; viparīte, contradictory, mutually exclusive, like light and darkness, they being of the nature of discrimination and non-discrimination; viṣūcī, have divergent courses, i.e. they produce different results, being the cause of worldly existence and emancipation. This is the idea. Which are they? The answer is: Yā ca that which jñātā, is fully ascertained, known by the learned; avidyā iti, as ignorance—which has for its object the pleasurable; yā ca, and that which; (is known) vidyā iti, as knowledge—which has for its object the preferable. Of these two, manye, I consider; you naciketasam, Naciketā; vidyābhīpsinam, as desirous of knowledge. Why? Because kāmāḥ, the enjoyable things, such as nymphs etc.—which distract the intellect of the unenlightened; although they are bahavaḥ, many; they na alolupanta, did not tempt; tvā, you—tvā being the same as tvām; did not deflect you from the path of the preferable by arousing a desire for enjoying them. Therefore I consider you to be craving for enlightenment, to be fit for the preferable—this is the idea.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+4. These two are wide apart, mutually exclusive, leading to different ways, known as ignorance and knowledge. I regard Nachiketas as wishing for knowledge; desires, though numerous, have not shaken thee.
+
+Shankara’s Commentary:
+Com.—It has been stated that he who, of these pursues the good, attains the good and he that pursues the pleasant forfeits consummation; why is that so? Because, these two travel at a great distance from each-other, being mutually exclusive as they are of the nature of knowledge and ignorance, like light and darkness going different ways, i.e., leading to different results, being the cause of bondage and emancipation. What are these two is explained. Ignorance which, deals with ‘the pleasant’ and knowledge which deals with ‘the good,’ both well understood by the intelligent; here, I regard you Nachiketas, as longings after knowledge, because objects of desire the nymphs and the rest—which tempt the intellect of the ignorant, have not, though numerous, shaken thee, i.e., diverted thee from the path of ‘the good, by creating in you a desire for worldly enjoyment. Therefore, I regards you as longing after knowledge and worthy of attaining ‘the good.’ This is the drift.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 दूरमेते विपरीते विषूची अविद्या या च विद्येति ज्ञाता ।
@@ -560,6 +1053,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V05_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+But those who are fit for worldly existence, they, vartamānāḥ, living; avidyāyām antare, in the midst of ignorance—as though in the midst of thick darkness, being entangled in hundreds of fetters, forged by craving for sons, cattle, etc; manyamānāḥ, considering—(thinking of themselves), svayam “we ourselves are; dhīrāḥ, intelligent; and paṇḍitāḥ, versed in the scriptures”; those mūḍhāḥ, senseless, non-discriminating people; pariyanti, go round and round; dandramyamāṇāḥ, by followingfootnote{Our reading is gacchantạḥ. A different reading is icchantạḥ, wishing for.} very much the various crooked courses, being afflicted by old age, death, disease, etc.; just as many andhāḥ, blind people; nīyamānāḥ, being led; andhena eva, by the blind indeed, on an uneven road, come to great calamity.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+5. Living in the middle of ignorance and regarding themselves as intelligent and learned, the ignorant go round and round, in many crooked ways, like the blind led by the blind.
+
+Shankara’s Commentary:
+Com.—But those men living in Samsara in the midst of ignorance as in thick darkness, entangled in a hundred meshes formed by attachment for sons, cattle and the rest, regarding themselves as intelligent and well-versed in the Sastras, go round and round, get into many crooked ways afflicted with miseries such as old age, death, disease, etc., devoid of discernment, just as the blind led by the blind in uneven paths come to great grief.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 अविद्यायामन्तरे वर्तमानाः स्वयं धीराः पण्डितंमन्यमानाः ।
@@ -569,6 +1075,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V06_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Because of this alone, because of ignorance, the means for the attainment of the other world does not become revealed (to them):
+
+Sāmparāyaḥ is the other world, attainable after the falling of the body (sampara); sāmparāyaḥ is any particular scriptural means leading to the attainment of that other world. And this (means) na pratibhāti, does not become revealed to, i.e. does not become serviceable to bālam, a boy, a non-discriminating man; (who is) pramādyantam, blundering—whose mind clings to such needs as children, cattle etc.; and so also who is mūḍham, confounded, being covered by darkness (of ignorance); vittamohena, because of the non-discrimination caused by wealth. "Ayaṁ lokaḥ, there is only this world—that which is visible and abounds with women, food, drink, etc.; na paraḥ asti, there is no other world, that is invisible"—iti mānī, constantly thinking thus; (he) getting born, punaḥ punaḥ, again and again; āpadyate, becomes subject to the vaśam, control; me, of me, who am Death; that is, he remains involved in a succession of grief in the form of birth, death, etc. Such is the world in general.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+6. The way to the future does not shine for the ignorant man who blunders, rendered, blind by folly caused by wealth; thinking thus ‘this world is and none other,’ be gets into my power again and again.
+
+Shankara’s Commentary:
+Com.—Therefore alone, i.e., being ignorant, the way to the other world shines not for him. Samparayah, the other world. Samparayah, some means pointed out by the Sastras and leading to the attainment of the other world; that means does not shine for the benefit of the ignorant man who is led astray, his mind being engrossed by such benefits, as son, cattle, etc., and who is enveloped by the darkness Of ignorance caused by wealth. Constantly thinking that this world alone which is perceived and which consists of women, food, drink, etc., exists, and that there is no other invisible world, he is born again and again and becomes subject to me, i.e., Death. The meaning is that he becomes subject to be tossed in grief, such as birth, death, etc., such is the world in general.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 न साम्परायः प्रतिभाति बालं प्रमाद्यन्तं वित्तमोहेन मूढम् ।
@@ -578,6 +1099,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V07_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+But among thousands, it is only one like you who hankers after the preferable, and who becomes a knowner of the Self; because:
+
+Yaḥ, that which—the Self that; na labhyaḥ, is not attainable; bahubhiḥ, by many; śravaṇāya api, even for the sake of hearing; yam, which—which Self; bahavaḥ, many (others); śṛṇvantaḥ api, even while hearing; na vidyuḥ, do not know; the unfortunate whose minds have not been purified may not know. Moreover, asya vaktā, Its expounder; (is) āścaryaḥ, wonderful—comparable to a wonder—a rare one, indeed, among many. Similarly, even after hearing of the Self, kuśalaḥ, one who is proficient—a rare one among many; becomes the labdhā, attainer. For āścaryaḥ jñātā, a wonderful man—a rare soul—becomes a knower; kuśalānuśiṣṭaḥ, being instructed by a proficient teacher.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+7. Who cannot be attained even for hearing by many; whom, many though hearing, do not know; the expounder of him is a wonder; and able, the attainer of him; a wonder, the knower of him instructed by the able.
+
+Shankara’s Commentary:
+Com.—Of thousands who seek good, it is some one like you who becomes the knower of the atman; for, even for hearing, the atman is not attainable by many; many others, though they hear of him, do not know the atman, not being entitled, because their minds are not purified; again, the expounder of the itman is, like a wonder, some one among many, Similarly, even among many who have so heard, some one alone of many, that is able, attains the atman; the knower of the atman is a wonder—some me who is instructed by an able preceptor.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 श्रवणायापि बहुभिर्यो न लभ्यः शृण्वन्तोऽपि बहवो यं न विद्युः ।
@@ -593,6 +1129,29 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V08_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Why (so)? Because:
+
+Eṣaḥ, this—the Self about whom you ask me; (when) proktaḥ, spoken of; avareṇa nareṇa, by an inferior man, i.e. by a man of worldly understanding; na hi suvijñeyaḥ, is not certainly liable to be adequately understood; for It is bahudhā, variously—such as "It exists", "It does not exist", "It is the doer", "It is not the doer"; cintyamānaḥ, deliberated on—by disputants. How, again, is It well understood? This is being said: The Self ananyaprokte, when spoken of by a non-different man, by the teacher who does not see duality, who has become identified with the Brahman that is to be revealed (by himfootnote{Or—"revealed in the Upaniṣads"—Bālagopālendra.}); atra, here, with regard to the Self; na asti, there does not remain; gatiḥ, cogitation, of various kinds as to whether It exists or not; for from the Self is ruled out all thoughts involving doubt.
+
+Or—ananyaprokte, when the (supreme) Self, that is non-different from, and is, one's very Self is adequately taught;footnote{Or—"taught as non-different from, and as, one's very Self"—Bālagopālendra.} na asti gatiḥ, there is no other comprehension;footnote{Apart from the realisation: "I am Brahman."} atra, in this Self; as there is nothing elsefootnote{Apart from the unity of the Self and Brahman.} to be known. For the realisation of the unity of the Self is the culmination of all knowledge. Therefore, as there is no knowable, there remains nothing to be known here.
+
+Or—when the non-different Self is spoken of, na asti atra gatiḥ, there remains no transmigration;footnote{Bālagopālendra interprets saṁsāra-gati as the appearance of duality as a reality. This appearance ceases after Self-knowledge.} for emancipation, which is the result of that realisation, follows immediately.
+
+Or—when the Self is spoken of by a teacher who has become identified with the Brahman that he speaks of, there is na agatiḥ, no non-comprehension non-realisation. To this hearer, the realisation, "I am that (Self)", does come, just as it did in the case of the teacher. This is the idea.
+
+Thus is the Self well understood when It is taught to be non-different (from the taught) by a teacher who is well versed in the scriptures.footnote{"When It is taught by a teacher, well versed in the scriptures and established in a state of non-difference"—Bālagopālendra.} Else the Self becomes aṇīyān, more subtle; even aṇupramāṇāt, than an atomic thing. (For It is) atarkyam (should be atarkyaḥ) cannot be argued out—cannot be known through mere reasoning called up through one's own (independent) intellect.footnote{As distinguished from the intellect purified by the teachings of an adept.} For if the Self be regarded as an object of argumentation and postulated to be atomic in quantity, someone else may hold It to be subtler than that, while still another may hold It to be the subtlest. Thus there is no finality about sophistry.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+8. This atman now explained cannot easily be known, of taught by a person of inferior intellect being variously regarded. When it is taught by a preceptor, one with the Brahman, there is no further travel, his being subtler than the subtle and not arguable.
+
+Shankara’s Commentary:
+Com.—Why so? Because, taught by a man of worldly understanding, the atman which you ask me about, is not easily knowable, because he is variously discussed by disputants, whether he exists or not, whether he is a doer or not, whether he is pure or not and so forth. How then can he be well-known is explained. If the atman is taught by a preceptor who is free from the notion of duality and who has become one with the Brahman, none of the various doubts exists, such as whether he is or not, etc., because the nature of the atman absorbs all such doubtful alternatives; or, the text may be thus construed: when the atman, which is none other than his own Self, is taught, there is no knowing any other thing; for, there is no other knowable; for, the knowledge of the oneness of the atman is the highest state of knowledge. Therefore, there being nothing else to be known, knowledge stops there; or, Gatiratra nasti, may mean there is no travelling into Samsara when the atman, not distinct from the Self has been taught; because, emancipation, the fruit of such knowledge, is its necessary concomitant. Or, it may mean that when the atman is explained by a preceptor who is become one with the Brahman to be taught, there is no failing to understand it. The meaning is that as in the case of the preceptor, the hearer’s knowledge of the Brahman will take the form, ‘I am not other than that.’ Thus the atman can easily be known when explained by the preceptor versed in the agamas, to be no other than one’s self; otherwise, the atman will be subtler than even the subtle and cannot be known by dint of one’s mere intelligent reasoning When the atman is established by argument to be something subtle by one man, another argues it to be subtler than that and another infers it to be something yet subtler; for, there is no finality reached by mere argumentation.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 न नरेणावरेण प्रोक्त एष सुविज्ञेयो बहुधा चिन्त्यमानः ।
@@ -602,6 +1161,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V09_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Therefore eṣā, this—this wisdom about the Self, as presented by the Vedas, that arises when the Self is taught by one who has become identified with It; tarkeṇa, through argumentation—called up merely by one's own intellect; na āpaneyā, is not to be attained. Or (reading the word as apaneyā, the expression means)—is not to be eradicated, not to be destroyed. For logician, who is not versed in the Vedas, talks of all sorts of things that can be called up by his own intellect. Therefore, preṣṭha, O dearest one; this wisdom that originates from the Vedas, sujñānāya bhavati, leads to sound knowledge; when prokte, imparted; anyena eva, by a different person indeed—by a teacher who is versed in the Vedas and is different from the logician. What, again is that belief that is beyond argumentation? This is being said: yām, that which— the wisdom that; tvam āpaḥ, you have attained; through the granting of the boon by me. Asi, you are; satyadhṛtiḥ, of true resolution—your resolves refer to real things. Death utters the word bata (a particle expressing compassion) out of compassion for Naciketā, thereby eulogising the knowledge that is going to be imparted. Any other praṣṭā, questioner—whether a son or a disciple; (that there may be naḥ, to us; bhūyāt, may he be; tvādṛk, like you. Of what sort? The kind of questioner that you are; naciketaḥ, O Naciketā.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+9. This idea cannot be reached by mere reasoning. This idea, Oh dearest, leads to sound knowledge, only if taught by another; thou hast reached it; Oh, thou art fixed in truth. May we find, Oh Nachiketas, a questioner like thee!
+
+Shankara’s Commentary:
+Com.—This idea of the atman knowable by the agamas and taught by a preceptor who is one with the atman is not to be attained by dint of one’s intelligent reasoning; or, it may mean, cannot be dispelled by mere intelligent reasoning; for, a logician not versed in the agamas will postulate something created by his own intelligence. Therefore alone, this idea arising from the agamas helps one, Oh dearest, to sound knowledge, only when taught by a preceptor who is not a logician and who is conversant with the agamas. What is that idea which can not be attained by reasoning is explained. That idea which you have now attained by my granting of the boon. Oh thou art fixed in truth. Death says this of Nachiketas with sympathetic favour, for the purpose of enlogising the knowledge which he was going to inculcate. May we find, Oh Nachiketas, a questioner like thee, a son or a disciple.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 नैषा तर्केण मतिरापनेया प्रोक्तान्येनैव सुज्ञानाय प्रेष्ठ ।
@@ -617,6 +1189,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V10_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Being pleased, he said again:
+
+Aham jānāmi, I know; iti, (this fact) that; śevadhiḥ, the treasure—comprising the fruits of action, which are prayed for like a treasure; that treasure is anityam (rather anityaḥ), impermanent. Hi for anityaiḥ, through impermanent things, tat, that; dhruvam, permanent entity—which is the treasure called the supreme Self; na prāpyate, cannot be attained. But that treasure alone, which consists of impermanent pleasure, is to be attained through impermanent things. Hi since, this is so; tataḥ, therefore; mayā, by me—knowing, as I did that the permanent cannot be attained through the evanescent; nāciketaḥ agniḥ, the fire called Nāciketa; citaḥ was piled up, i.e. the sacrifice that is meant for the acquisition of heavenly bliss was accomplished; anityaiḥ dravyaiḥ, with impermanent things—by animals etc. Having acquired the requisite merit thereby, prāptavān asmi, I have achieved; nityam, the permanent—the relatively permanent abode of Death which is called heaven.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+10. I know that the treasure is uncertain; for, that which is constant is never reached by things which change. Therefore, has Nachiketa fire been propitiated by me with the perishable things, and I have attained the eternal.
+
+Shankara’s Commentary:
+Com.—Delighted, Death says again: I know that the treasure, i.e., the reward of Karma, because it is sought after like a treasure, is not eternal; for, that which is constant, i.e., the treasure named Paramatman cannot be reached by things not constant. That treasure alone, which is in the nature of uncertain happiness, can be obtained by uncertain things. Therefore, by me, though I know that the eternal cannot be attained by ephemeral aids, has been propitiated, the fire Nachiketas leading to the attainment of heavenly joys with ephemeral things. By virtue of that, I have attained the position of authority, this office of Death known as Svarga eternal, but only relatively.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 जानाम्यहं शेवधिरित्यनित्यं न ह्यध्रुवैः प्राप्यते हि ध्रुवं तत् ।
@@ -634,6 +1221,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V11_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+But you, dṛṣṭvā, having seen, examined; (Hiraṇyagarbha as) kāmasya āptim, the end of desire—that here indeed all desires endfootnote{Here, i.e. in the state of Hiraṇyagarbha. Desire cannot lead men beyond Hiraṇyagarbha.} (vide Mu. III. ii. 2); having seen Hiraṇyagarbha as) jagataḥ pratiṣṭhām, the support—because of His all-pervasiveness—of the world comprising all that is personal, elemental, heavenly, etc.; (having seen) the ānantyam, infinitude; kratoḥ, of meditationfootnote{This is according to Bālagopālendra. Some translate it as "of sacrifice".}—the (relatively) infinite result (of meditation on Hiraṇyagarbha), which is the state of Hiraṇyagarbha; (having seen) pāram, the other shore, the utmost limit; abhayasya, of fearlessness; (having seen) the urugāyam, extensive course of (Hiraṇyagarbha):footnote{Since thereby is attained the state of Hiraṇyagarbha which lasts for a long time till final dissolution.} which is stoma-mahat: that which is stoma, praiseworthy, and mahat, great—abounding in many attributes such as divine faculties of becoming subtle etc.—is stoma-mahat, because it is possessed of super-excellence; (and having seen) pratiṣṭhām, existence—your own state, unsurpassable though it is; naciketaḥ, O Naciketā; having seen all these dhṛtyā, with patience; and having become, dhīraḥ, intelligent; atyasrākṣīḥ, you have renounced—have given up all these worldly enjoyments (up to the state of Hiraṇyagarbha), being desirous only of the Supreme One. O! what an unsurpassable quality you are endowed with!
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+11. The end of all desires, the stay of all the universe, the endless fruit of worship, the other shore of fearlessness, the praiseworthy, the great and boundless goal, all these hast thou beheld, and being intelligent, Oh Nachiketas, hast boldly rejected all.
+
+Shankara’s Commentary:
+Com.—But you having beheld the end of all desires (for, here, i.e., in Hiranyagarbha, all desires are fulfilled), the support of all the worlds comprising the Adhyatma, the Adhibhuta and the Adhidaiva, i.e., (the bodies, elements and gods), the immortal goal of worship, the place of Hiranyagarbha, the extreme state of fearlessness, praiseworthy, great as combining many desirable powers such as anima (praiseworthy and great because it is unsurpassable) the boundless and unsurpassable goal of the atman, have boldly, being intelligent, rejected, wishing only for the highest, all this host of enjoyments within the pale of Samsara. Oh, what unsurpassable qualities you possess!
+</details>
+
 <details open><summary>मूलम्</summary>
 
 कामस्याप्तिं जगतः प्रतिष्ठां क्रतोरनन्त्यमभयस्य पारम् ।
@@ -643,6 +1243,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V12_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Tam, Him—the Self that you want to know; which is durdarśam, hard to see, because of Its extreme subtleness; gūḍham anupraviṣṭam, lodged inaccessibly, i.e. hidden by knowledge that changes in accordance with worldly objects; guhāhitam, located in the intellect—because It is perceived there; gahvareṣṭham, existing in the midst of misery—in the body and senses which are the source of many miseries. Since It is thus lodged inaccessibly and located in the intellect, therefore It is seated in the midst of misery. Hence It is hard to see; matvā, meditating on; that purāṇam, old (everlasting); devam, Deity—the Self; adhyātmayogādhigamena—concentration of the mind on the Self after withdrawing it from the outer objects is adhyātma-yoga—through the attainment of that; dhīraḥ, the intelligent man; jahāti, gives up; harṣaśokau, happiness and sorrow—since there is no excellence or deterioration for the Self.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+12. Contemplating with a concentrated mind, weaned from all external objects on the atman, ancient, hard to see, lodged in the inmost recess, located in intelligence, and seated amidst miserable surroundings, the intelligent man renounces joy and grief.
+
+Shankara’s Commentary:
+Com.—The atman which you wish to know is hard to see, being extremely subtle, lodged in the inmost recess, being concealed by the modifications of consciousness, caused by worldly objects. Located in intelligence (being realised, as if there lodged) and seated amidst manifold miseries. Being lodged in the inmost recess and located in intelligence, he is seated amidst miseries; (being thus seated he is hard to see) dwelling on that ancient atman, with a mind weaned from all external objects and concentrated on the atman, the intelligent man renounces joy and grief, as there is neither superiority nor inferiority for the atman.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 तं दुर्दर्शं गूढमनुप्रविष्टं गुहाहितं गह्वरेष्ठं पुराणम् ।
@@ -660,6 +1273,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V13_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Moreover, śrutvā, after hearing—through the favour of the teacher; etat, that reality of the Self that I shall speak of; samparigṛhya, after grasping (It) fully—as one's own Self; pravṛhya, after separating (from body etc); this dharmyam, righteousfootnote{Lit. that which is conducive to virtue, the knowledge of Reality being the highest virtue.} (thing, the Self); and āpya, after attaining; etam aṇum, this subtle thing—the Self; saḥ martyaḥ, that mortal—(who has become) the enlightened man; modate, rejoices; labdhvā, having obtained; modanīyam, that which causes delight. Therefore manye, I consider; that the sadma, mansion—the abode of Brahman, which is of this kind; vivṛtam, is wide open to—has approached towards;footnote{Brahman and the mansion are identical, and the approach of this mansion towards Naciketā consists in the propitiousness of Brahman.} naciketasam, (you) Naciketā. The idea is: "I consider you fit for emancipation."
+
+(Naciketā said), "If I am fit and you, too, sir, are pleased with me, then
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+13. Having heard and well-grasped this, the mortal abstracting the virtuous atman, attaining this subtle atman, rejoices having obtained what causes joy. I think that the mansion is wide open for Nachiketas.
+
+Shankara’s Commentary:
+Com.—Again having heard this, the true atman which I shall explain to you—from the presence of the preceptor and well-grasped it as his own Self, having abstracted the virtuous atman from the body, etc., and having realized this subtle atman, the learned mortal rejoices having obtained what gives him joy, i.e., the atman. The door of such abode of Brahman is, I think, wide open for you, Nachiketas. The drift is ‘I think you worthy of emancipation.’
+</details>
+
 <details open><summary>मूलम्</summary>
 
 एतच्छ्रुत्वा सम्परिगृह्य मर्त्यः प्रवृह्य धर्म्यमणुमेतमाप्य ।
@@ -669,6 +1297,23 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V14_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Anyatra dharmāt, different from virtue—i.e. from the performance of scriptural duties, their results, and their accessories; so also anyatra adharmāt, different from vice; so also anyatra asmāt kṛtākṛtāt, different from this kṛta, the effect, and akṛta, the cause; moreover, anyatra bhūtāt ca bhavyāt ca, different from what was, or will be—as also what is—i.e. what is not limited by the three times (past, present, and future); yat, what—the thing of this kind that is beyond the reach of all empirical experience, which; paśyasi, you see, you know; tat, that thing; vada, you tell—me.
+
+With a view to speaking of the thing asked for, as also some other attributes, Death said to him who had inquired thus:
+
+Yat padam, that attainable thing—the goal, which; sarve Vedāḥ, all the Vedas—without divergence; āmananti, propound; ca, and; yat, that which; sarvāṇi tapāṁsi, all the austerities; vadanti, speak of—are meant for the attainment of; yat icchantaḥ, wishing for which; caranti, (they) practise; brahmacaryam, Brahmacarya that consists either in residence (for study) in the house of the teacher or is of some other kind (i.e. lifelong celibacy) meant for the attainment of Brahman; bravīmi, I tell; te, you; saṁgraheṇa, in brief: tat, that thing—the goal; om iti etat, is this, viz Om. The goal that you desire to know is this that is indicated by the word Om and that has Om as its symbol.footnote{It is well known that the thing that is revealed (i.e. flashes in the mind) on the utterance of a word is signified by that word. Thus the knowledge, untouched by outer objects, that reveals itself to the man of concentrated mind on the utterance of the word Om, is also dependent on and signified by Om. One should meditate thus: "I am Brahman, as signified by Om and as conditioned by Māyā in which the sattva quality preponderates." If, however, one is not able to do so, one should superimpose the idea of Brahman on the symbol Om. The best minds can think of Brahman without Om. The middle ones can meditate on Brahman with the help of Om. And the inferior ones can worship Brahman on the symbol Om.}
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+14. What thou seest other than virtue and vice, other than what is made and what is not, other than the past and the future, tell me that.
+
+Shankara’s Commentary:
+Com.—If I am worthy, and you are, Oh Baghavan, pleased with me: other than virture, i.e., different from the performance of acts enjoined by the Sastras, their fruits and their requisites and similarly from vice; other than what is made, i.e., effect; and what is not made, i.e., cause; and again other than the past, i.e., time gone by; and the future, i.e., time yet to come; and similarly the present, i.e., what is not conditioned by time (past, present and future); if you see or know anything like this, beyond the reach of all wordly experience, tell me that.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 अन्यत्र धर्मादन्यत्राधर्मादन्यत्रास्मात्कृताकृतात् ।
@@ -688,6 +1333,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V15_B01)  
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+15. The goal which all the Vedas uniformly extol, which all acts of tapas speak of, and wishing for which men lead the life of a Brahmacharin, that goal I tell you briefly—It is this—Om.
+
+Shankara’s Commentary:
+Com.—To him, who had thus questioned, Death explained the thing asked for and also something else, i.e., the worship of ‘Om.’ What praiseworthy goal all Vedas without break, i.e., with one voice, declare, to which goal all acts of iapas are intended to lead, and desirous of which men live in the residence of their preceptor, or practise other kinds of Brahmacharya to attain the Brahman, that goal which you wish to learn, I shall tell you briefly. It is this — ‘Om’. The goal which you wish to learn is the goal which is denoted by the word ‘Om,’ and of which the word ‘Om’ is a substitute (Pratika).
+</details>
+
 <details open><summary>मूलम्</summary>
 
 सर्वे वेदा यत्पदमामनन्ति तपांसि सर्वाणि च यद्वदन्ति ।
@@ -715,6 +1368,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V16_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+(Since Om is the name and symbol of Brahman), therefore:
+
+Etat eva akṣaram brahma, this letter (Om), indeed, is (the inferior) Brahman (Hiraṇyagarbha). And etat eva akṣaram param, this letter (Om) is the supreme Brahman. For of them both this letter (Om) is the symbol. Jñātvā, (while) worshipping; etat eva akṣaram, this very letter Om as Brahman; anything that—whether the supreme or the inferior Brahman; yaḥ, anybody; icchati, wishes for; tat tasya, that becomes his: if it is the supreme Brahman (that he desires), It becomes knowable; if it is the inferior Brahman, It becomes attainable.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+16. This word is, indeed, Brahman, this word is, in deed, the highest; whoso knows this word obtains, indeed, whatever he wishes for.
+
+Shankara’s Commentary:
+Com.—Therefore, the word, indeed, is Brahman, (manifested). This word, indeed, is also the highest- Brahman. For, this word is the substitute for both of them. Whoso worships this word as Brahman obtains what he wants, i.e., the manifested or the unmanifested Brahman. If it be unmanifested, it should be known; if it be manifested, it should be reached.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 एतद्ध्येवाक्षरं ब्रह्म एतद्ध्येवाक्षरं परम् ।
@@ -724,6 +1392,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V17_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Since this is so, therefore, among all the mediums, (e.g. Gāyatrī), for the attainment of Brahman, etat ālambanam, this medium, is śreṣṭham, the highest—the most praiseworthy; etat ālambanam, this medium (is); param, supreme Brahman—as well as the inferior Brahman, since it relates to both the inferior Brahman and the supreme Brahman. Jñātvā, meditating on; etat ālambanam, this medium; brahmaloke mahīyate, one is worshipped in the world of Brahman. The idea is this: Getting identified with the supreme Brahman or the inferior Brahman, (as a result of meditation), he becomes adorable like Brahman.
+
+For those aspirants of medium and inferior quality, Om has been indicated both as a medium (for meditation on), and symbol (for worship), of the Self which is devoid of all attributes and which was inquired about in, "Tell me of that thing which you see as different from virtue" etc. (Ka. I.ii.14;) and It has also been presented similarly, for similar aspirants, who wish to know the inferior Brahman.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+17. This prop is the best. This prop is the highest Knowing this prop, one is worshipped in the world of Brahman.
+
+Shankara’s Commentary:
+Com.—This being so, this prop is the best, i.e., the most praiseworthy of all props, to attain the Brahman. This prop is both the higher and lower; for, it leads to both the highest and the manifested Brahman i.e., of the highest Brahman and the manifested Brahman. The meaning is: he becomes one with the Brahman and he becomes fit to be worshipped like Brahman.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 एतदालम्बनं श्रेष्ठमेतदालम्बनं परम् ।
@@ -733,6 +1416,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V18_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Now this (verse) is being said with a view to ascertaining directly the nature of that Self which has the Om as Its medium:
+
+Vipaścit, the intelligent one (Self)—intelligent because Its nature of consciousness is never lost; na jāyate, is not born—It is not produced; na vā mriyate, nor does It die. An impermanent thing, that has origination, is subject to many modifications. With a view to denying all the modifications in the Self, the first and last of these modifications, in the form of birth and death, are being first denied here in the text: "He is neither born nor dies." Moreover, ayam, this one—the Self; na kutaścit, did not come from anything—did not originate from any other cause; and from the Self Itself na kaścit babhūva, nothing originated—as something different from It. Therefore ayam, this Self; (is) ajaḥ, birthless; nityaḥ, eternal; śāśvataḥ, undecaying. That which is impermanent is subject to decay; but this one is everlasting; therefore, again, It is purāṇaḥ, ancient—new indeed even from of old. A thing is said to be new now which emerges into being through the development of its parts, as for instance, a pot etc. The Self, however, is opposed to them; It is ancient, i.e. devoid of growth. Since this is so, therefore, na hanyate, It is not killed—not injured; śarīre hanyamāne, when the body is killed—with weapons etc., though It exists there, just like space.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+18. The intelligent atman is not born, nor does he die; he did not come from anywhere nor was he anything, unborn, eternal, everlasting, ancient; he is not slain though the body is slain.
+
+Shankara’s Commentary:
+Com.—The particle ‘Om’ has been pointed out as a prop of and as a substitute for the atman, asked about in the text beginning with ‘Anyaira dharmat,’ etc., and devoid of all attributes, for the benefit of the ignorant and the middling class of men who wish to attain the Brahman, manifested and unmanifested. Now, this text is indroduced for the purpose of directly ascertaining the real nature of the atman, to attain whom the word ‘Om’ was mentioned as a prop; he is not born, i.e., produced; nor does he die; various modifications are incidental to a thing which is produced and not eternal. Of those, the first and the last modifications namely birth and death are at the outset denied of the atman, with the object of denying all modifications by the expressions ‘he is not born nor does he die.’ Vipaschit, intelligent; for, he is by nature of indestructible intelligence. Again, this atman came not from anything, i.e., from any other cause; nor did any other real thing proceed from this atman; therefore, this atman is unborn, eternal, everlasting, undecaying (for, whoso is not everlasting decays; but he is everlasting); therefore, ancient, i.e., new, even formerly; (for, that which undergoes a development of its parts, is then said to be new); for instance a pot, etc.; but the atman who is of a contrary nature is ancient, i.e., incapable of development; this being so, he is not slain or affected, even though the body is slain by swords, etc. Though in it, he is in it like the akas.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 न जायते म्रियते वा विपश्चिन्नायं कुतश्चिन्न बभूव कश्चित् ।
@@ -752,6 +1450,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V19_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Even though the Self is of this kind, still cet, if; someone who looks upon the mere body as the Self, manyate, thinks—of It; hantum, for the sake of killing—(if he) thinks, “I shall kill It”; and the other who is hataḥ, killed; cet, if; he too, should manyate, think; the Self to be hatam, killed—(if he) thinks, “I am killed”; ubhau tau, both of them, equally; na vijānītaḥ, do not know—their own Self; because ayam, this one; na hanti, does not kill—the Self being unchangeable; similarly na hanyate, It is not killed—because of the very fact of unchangeability, as in the case of space. Therefore the worldly existence, consisting of virtue and vice, relates merely to the ignorant man, it does not belong to the knower of Brahman, because for him virtue and vice are inappropriate both according to the Vedic authority and logic.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+19. The slayer who thinks of slaying this and the slain who thinks this slain, both these do not know. This slays not, nor is slain.
+
+Shankara’s Commentary:
+Com.—Even the atman of such description, the slayer who sees the mere body as the atman thinks of slaying and he who thinks that his atman is slain, both these do not know their own atman; for, he does not slay the atman, being incapable of modification; nor is he slain being incapable of modification like the akas. Therefore, all samsara, the fruit of virtue and vice is only in the case of those who do not know the atman, and not in the case of one who knows the Brahman; for in his case, virtue and vice are inappropriate both from the authority of the srutis and from the cogency of reasoning.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 हन्ता चेन्मन्यते हन्तुं हतश्चेन्मन्यते हतम् ।
@@ -779,6 +1490,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V20_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+How does one know the Self? This is being said:
+
+(The Self is) aṇīyān, subtler; aṇoḥ, than the subtle—such as a (tiny) śyāmāka grain; mahīyān, greater; mahataḥ, than the great—things that have a great dimension such as the earth. Whatever great or atomic thing there be in the world, can possibly be so by being possessed of its reality through that eternal Self. When deprived of that Self, it is reduced to unreality. Therefore that very Self is subtler than the subtle and greater than the great, for It is conditioned by all names, forms, and activities which are Its limiting adjuncts. And that ātmā, Self; nihitaḥ, is lodged—exists as the Self; guhāyām, in the heart; asya jantoḥ, of this creature—(in the heart) of all beings beginning from Brahmā and ending with a clump of grass. Tam, that Self—the means for whose realisation are hearing, thinking, and meditation;footnote{This is according to Bālagopālendra. The phrase darśana-śravaṇa-manana-vijñāna-liṅgam may also mean, "the Self whose existence is inferable from the acts of seeing, hearing, thinking, and knowing."} (he sees, who is) akratuḥ, a desireless man, i.e. one who has desisted from all outer objects, seen or unseen; and when this (detachment) takes place, dhātavaḥ, the organs, such as mind etc. become composed, the dhātus being so called because of their holding (dhāraṇa) the body. (So) dhātuprasādāt, through the serenity of these organs; (he) paśyati, sees; tam mahimānam, that glory; ātmanaḥ, of the Self—that is not subject to growth and decay in accordance with the results of work—he sees, i.e. he directly realises the Self as "I am the Self", and thereby he becomes vīta-śokaḥ, free from sorrow.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+20. Subtler than the subtle, greater than the great, in the heart of each living being, the atman reposes. One free from desire, with his mind and the senses composed, sees the glory of the atman and becomes absolved from grief.
+
+Shankara’s Commentary:
+Com.—How then does one know the atman is explained? Subtler than the subtle, i.e., subtler than grain, etc.; greater than the great, i.e., greater than things of great dimensions, such as the earth (whatever thing is in the world, that is known to exist only by virtue of the eternal atman; divorced from the atman it becomes a non-entity; therefore, this atman alone is subtler than the subtle and greater than the great, because all names, forms and actions are only conditions imposed upon it). This atman is seated, as the atman, in the heart of every living creature, irons Brahma down to the worm. That atman to whose realisation, hearing, thought and meditation are indicated as aids; one free from desire, i.e., one whose intelligence has been diverted from all external objects, either of this world or of the world to come (when he is so,—the mind and the senses which are called Dhatus.—because they suppprt the body, become composed); sees, i.e., directly realises, in the form ‘I am he’, the glory of the atman, devoid of increase or diminution due to Karma; and, therefore, he becomes absolved from grief.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 अणोरणीयान्महतो महीयानात्मास्य जन्तोर्निहितो गुहायाम् ।
@@ -804,6 +1530,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V21_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Otherwise, the Self is difficult to be known by ordinary people who are possessed of desire, because:
+
+(The Self) while āsīnaḥ, sitting—remaining stationary, motionless, dūram vrajati, goes far; śayānaḥ, while sleeping; yāti, goes; sarvataḥ, everywhere. Similarly, that Deity, the Self, is madāmada, possessed of mada, and devoid of mada—joyful and joyless—possessed of contradictory qualities. Hence it being difficult to know It, kaḥ, who; madanyaḥ, apart from me; jñātum arhati, can know; tam madāmadam devam, that joyful and joyless Deity? Since the Self, as conditioned by various limiting adjuncts, is possessed of opposite qualities and appears variously like a prism (viśvarūpa) or a philosopher's stone (cintāmaṇi),footnote{A viśvarūpa gem appears possessed of diverse colours, and a cintāmaṇi assumes various aspects in accordance with the thought of its possessor.} therefore it is only by a wise man of fine intellect, like us, that this Self can be known. Hence the difficulty of Its realisation is being pointed out in the sentence: kaḥ tam madanyaḥ jñātum arhati, who apart from me can know It? Sleep is the cessation of the activities of the senses. The delimitation of consciousness,footnote{Then consciousness has such limited expression as, "I am a man", "I see a blue thing", and so on.—A.G.} caused by the senses, ceases for a sleeping man. When the Self is in such a state (of sleep), Its consciousness being of a general character, It yāti sarvataḥ, seems to go, (to be present), everywhere. When It is in a state of particularised consciousness, It, though really stationary by Its own nature, dūram vrajati, seems to travel far, in accordance with the movement of mind etc., because It is conditioned by those mind etc. In reality, It continues here (in this body) only.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+21. Sitting, he goes far; lying, he goes everywhere. Who else but me deserves to know the God, who is joyful and joyless.
+
+Shankara’s Commentary:
+Com.—Otherwise, this atman cannot be known by worldly men having desires, because sitting, i.e., not moving, he goes a great distance. Lying, he goes everywhere. Thus the atman is both joyful and joyless. Thus he has properties mutually opposed; therefore it being impossible to know him, who else but me can know the atman, who is joyful and joyless. It is only by persons like us of subtle intellect and learning that the atman can be known. Being conditioned by conflicting attributes of fixity and movement, and of constancy and change, the atman appears as if itself possessed conflicting attributes like Visvarupa, a sum of various forms, or (more properly) like Chintamani (a gem which appears according to the fancy of the seer). Therefore, Death indicates the difficulty of knowing the atman by the statement ‘who else but me can know the atman.’ The cessation of the activity of the senses is ‘lying;’ in the person lying, there is a cessation of the partial knowledge produced by the senses. In this state the atman seems to go everywhere, because its knowledge then is of a general character, i.e., unqualified by conditions; but, though fixed in its own nature, when it has special or qualified knowledge it seems to go a great distance, because it is conditioned by the motion of the mind and the rest, but really he is here alone, i.e., in this body.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 आसीनो दूरं व्रजति शयानो याति सर्वतः ।
@@ -837,6 +1578,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V22_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The text further shows how from the knowledge of the Self comes the elimination of grief as well:
+
+The Self in Its own nature, is like space; (having meditated on) that Self (as) aśarīram, unembodied—as that bodiless Self; śarīreṣu, in the midst of bodies—of gods, Manes, human beings, etc.; (as) avasthitam, permanent, i.e. unchanging; anavastheṣu, in those that have no fixity—amidst the impermanent; and (having meditated) on the mahāntam, great (Self)—(and), lest the greatness be taken relatively, the text says vibhum, the pervasive; ātmānam, Self. The word Self (ātman) primarily means the indwelling Self. Matvā, having meditated—as "I am this"—on this Self that is of this kind; dhīraḥ, the wise man; na śocati, does not grieve. For grief cannot reasonably belong to a man of this kind who has known the Self.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+22. The intelligent man knowing the atman, bodiless, seated firmly in perishable bodies, great and all-pervading, does not grieve.
+
+Shankara’s Commentary:
+Com.—This text shows that by knowing him, grief also vanishes. ‘Bodiless,’ the atman being like the akas by its own nature; ‘bodies,’ bodies of the gods, the manes, men and the rest. ‘Perishable,’ devoid of firmness, not eternal; ‘firmly seate,’ eternal, i.e., not subject to modifications; ‘great,’ to avoid the doubt that the greatness may be relative, the text adds ‘all-pervading.’ The word ‘atman’ is used to show that it is not distinct from one’s Self. The word atman is primarily used to denote the Pratyagatman, i.e., the atman in the body. Having known the atman of this description, i.e., having realised him in the form ‘I am he,’ the intelligent do not grieve. There is no occasion for such a knower of the atman to grieve.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 अशरीरं शरीरेषु अनवस्थेष्ववस्थितम् ।
@@ -846,6 +1602,23 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V23_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The text says that though this Self is difficult to know, It can be known well through proper means:
+
+Ayam ātmā this Self; na labhyaḥ is not to be attained, is not to be known; pravacanena through the acquisition of many Vedas; and na medhayā not through the intellect—through the power of grasping the meaning of texts; na bahunā śrutena not through much hearing—alone. How is It then to be known? This is being said: Yam eva that (Self) indeed which is his (i.e. aspirant's) own Self which; eṣaḥ this one—the aspirant; vṛṇute prays to; tena by that—by that very Self which is the seeker (himself); the Self Itself is labhyaḥ can be known, i.e. It becomes known to be such and such. The meaning is that to a desireless man who seeks for the Self alone, the Self becomes known of Its own accord.footnote{Through Its grace. For other interpretations of this verse, see Mu. III. iii. 3.} How is It known? This is being said: eṣaḥ, this Self, tasya, of that seeker of the Self;footnote{Some take tasya to mean "to that seeker".} vivṛṇute, reveals; svām, Its own—Its real; tanūm, body, i.e. Its own nature.
+
+There is this further fact;
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+23. This atman is not to be attained by a study of the Vedas, nor by intelligence, nor by much hearing, but the atman can be attained, only by him who seeks to know it. To him, this atman reveals its true nature.
+
+Shankara’s Commentary:
+Com.—This text says that though this atman is hard to know, still he can certainly be known well by proper means. This atman is not attainable by the study of many Vedas, or by intelligence, i.e., a retentive memory of the import of books, or by any amount of mere learning. By what then can he be attained is explained. That atman (self) whom the neophyte seeks, by the same self, i.e., by the seeker, can the atman be known. The meaning is that, of one who seeks only the atman, being free from desire, the atman is attained by the atman alone. How it is attained is explained. To the man who seeks the atman, the atman reveals its real form, i.e., its own true nature.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन ।
@@ -877,6 +1650,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V24_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Na avirataḥ, not one who has not desisted; duścaritāt, from bad conduct—from sinful works either prohibited, or not sanctioned by the Vedas and the Smṛtis; na aśāntaḥ, nor one whose senses are not controlled—one who has not turned away from the lure of the senses; na asamāhitaḥ, nor one whose mind is not concentrated—one whose mind is scattered; na, nor one whose mind may be concentrated, but still who is aśāntamānasaḥ, whose mind is not at rest, because of hankering for the result of concentration; āpnuyāt, can attain; enam, this Self, that is being considered; prajñānena, through knowledge—of Brahman. But the man who has desisted from bad conduct, as also from the lure of the senses, whose mind has become concentrated, and who is also free from anxiety about the results of concentration, and has a teacher, attains the aforesaid Self through knowledge. This is the idea.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+24. None who has not turned away from bad conducts whose senses are not under control, whose mind is not collected, or whose mind is not at rest, can attain this atman by knowledge.
+
+Shankara’s Commentary:
+Com.—Yet something more: who has not turned away from bad conduct, i.e., from sinful acts prohibited and not permitted by the srutis and the smritis, who has no quietude from the activity of the senses, whose mind is not concentrated, i.e., whose mind is deverted off and on; whose mind is not at rest, i.e., whose mind, though collected, is engaged in looking forward to the fruits of being so collected, cannot attain the atman now treated of, but only by means of the knowledge of Brahman; the meaning is that he alone who has turned away from bad conduct, who is free from the activity of the senses, whose mind is collected, and whose mind is at rest, even in respect of the fruits of its being so collected, taught by a preceptor, attains the atman above described by knowing him.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 नाविरतो दुश्चरितान्नाशान्तो नासमाहितः ।
@@ -892,6 +1678,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S02_V25_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+But how can one, who is not of this kind, know the Self—the Self yasya, for which; ubhe, both; brahma ca kṣatram ca, the Brāhmaṇa and the Kṣatriya—though they are the upholders of all righteousness and the protectors of all; bhavataḥ, become; odanaḥ, food; yasya, for which Self; mṛtyuḥ, death—though it is the destroyer of all; (becomes) upasecanam, supplement to the food (like curry)—being unfit even to be a food; kaḥ, who—being a man with a worldly intellect, and devoid of the disciplines described above; veda knows; itthā, in this way—like the man endowed with the above mentioned disciplines; yatra, as to where;footnote{The Self, the eater—destroyer of the universe—exists in Its own glory. Who knows It as such?} saḥ, It—the Self (exists)?
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+25. Of whom, the Brahma and the Kshatriya classes are the food, and Death but pickles (to supplement it); how can one thus know where that atman is.
+
+Shankara’s Commentary:
+Com.—As for him who is not of this description, the sruti says: Of whom Brahmins and Kshatriyas, though the stay of all virtue and the protectors of all, are the food; and Death, though destroyer of all, is only a pickle being insufficient as food. How can one of worldly intellect, devoid of helps above described, know where that atman is, in this manner, as one who is furnished with the helps above described?
+
+Here ends the Second Part.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यस्य ब्रह्म च क्षत्रं च उभे भवत ओदनः ।
@@ -916,6 +1717,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 ## प्रथमोऽध्यायः तृतीया वल्ली
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V01_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The connection that this canto, beginning with ṛtam pibantau, has (with the earlier ones) is this: Knowledge and ignorance have been presented as possessed of diverse, opposite results; but they have not been ascertained properly (as regards their natures and means) together with their results. For the determination of this is called up the analogy of the chariot, inasmuch as this leads to easy comprehension. Thus also are presented two selves, for distinguishing between the attained and the attainer, and the goal and the goer.
+
+Pibantau, two drinkers of; ṛtam, truth, i.e. the results of work (which is called truth) because of its inevitability. Of these two, one drinks—enjoys—the fruit of work, and not the other. Still both are called enjoyers, because of association with the enjoyer, on the analogy of the expression "the possessors of the umbrella".footnote{When a king with his retinue moves out in a procession with umbrellas, people say, "Chatriṇaḥ yānti– people with umbrellas are going" though most of the people in the procession do not possess umbrellas.} Sukṛtasya, of what is done by oneself. This (word) is to be construed with ṛtam mentioned earlier—(meaning thereby the drinker of) the result of the work done by oneself. Praviṣṭau, (these) two have entered; loke, within this body; guhām, (is the same as guhāyām) into the cavity, into the intellect. Parame, (means) in the supreme; it (i.e. the space within the heart) is supreme in comparison with the outer space circumscribed by the human body; parārdhe, into that which is the abode (ardha) of Brahman (para)—there, indeed, is the supreme Brahman perceived. So the meaning is that they two have entered into the supreme abode of Brahman, which is the space within the heart. Brahmavidaḥ, the knowers of Brahman, vadanti, speak of—these two, again, as different like chāyātapau, shade and light—because of (their) worldliness and freedom from worldliness. Not only those who have given up rites speak (thus), but also pañcāgnayaḥ, those who worship the five fires—i.e. the householders; ca, and also; those who are triṇāciketāḥ, the people by whom has been piled up thrice the fire called Nāciketa.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+1. The two, who enjoy the fruits of their good deeds, being lodged in the cavity of the seat of the supreme, the knowers of Brahman call shadow and light, as also those who maintain five fires and have thrice propitiated the Nachiketa fire.
+
+Shankara’s Commentary:
+Com.— The connection of the present valli is this. Knowledge and ignorance have already been described, as leading to many contrary results; but each of them has not been described, in its own nature, with its results. The imagining of the analogy of the chariot is for the purpose of determining them, as also for the easy understanding of the subject. Thus two atmans are here described for the purpose of distinguishing between the attainer and the attained and the goer and the goal. Drinking, i.e., enjoying; truth, i.e., the fruits of the enjoyer, on the analogy of using the expression ‘the umbrella-carriers go’ when not all of them carry umbrellas. Sukritasya means of deeds done by themselves and is connected with the previous word ‘fruits.’ Loke, means in this body. Guham pravishtau, means lodged in intelligence. Parame, superior in relation to the space of the akas of the external body. Parardhe, in the abode of Brahman, for, there, can Brahman be realised. The meaning is that they are lodged in the akas within the cavity of the heart; again they are dissimilar like shadow and light, being within the pale of Samsara and free from Samsara, respectively. So do the knowers of Brahman tell; not those alone who do not perform Karma say so; but also householders maintaining five sacrificial fires, and others by whom the sacrificial Nachiketa fire has been thrice lit.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 ऋतं पिबन्तौ सुकृतस्य लोके गुहां प्रविष्टौ परमे परार्धे ।
@@ -939,6 +1755,23 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V02_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Śakemahi, we were able to know as well as to pile up, Nāciketam, the Nāciketa Fire (which is Virāṭ); yaḥ, who; is like a setuḥ, bridge—since it is calculated to lead beyond sorrow; ījānānām, for the sacrificers—the performers of rites. Moreover, that which is abhayam, the fearless; akṣaram brahma, the undecaying Brahman—which is the supreme resort and is called the Self; pāram titīrṣatām, for those who want to go to the shore—to the shore of the (sea of this) world—that also we succeeded to know. The meaning of the sentence is that both the immanent and transcendental Brahmans, which are the refuge of the knowers of rites and Brahman respectively, are worthy of realisation. For these two, in fact, have been introduced in the verse, "ṛtam pibantau" etc.
+
+For the sake of that one among these (two Selves), which has through limiting adjuncts become the transmigrating soul and is fit for knowledge and ignorance whereby to attain either emancipation or the worldly state, a chariot is being imagined as a means to its reaching either.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+2. We are able to know the fire which is the bridge of those who perform sacrifices, and also the highest immortal Brahman, fearless, and the other shore for those, who wish to cross the ocean of Samsara.
+
+Shankara’s Commentary:
+Com.—The Nachiketa fire, which is, as it were, a bridge for persons performing sacrifices for the purpose of crossing grief, we can light up. Moreover, what is fearless, and what is the main support of the knowers of Brahman, who wish to go to the other shore of Samsara, the immortal Brahman known as atman, we can know. The meaning of the text is that both the unmanifested and the manifested Brahman, the goal of the knowers of Brahman, and those who perform Karma are worthy to be known.
+
+It is a description of these that has been given in the previous text.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यः सेतुरीजानानामक्षरं ब्रह्म यत्परम् ।
@@ -956,6 +1789,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V03_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Of these, viddhi, know; ātmānam, the Self—the enjoyer of the fruits of karma, which is the soul in the worldly state; as rathinam, the rider, the master of the chariot; tu, and; (know) śarīram, the body; as the ratham, the chariot—since the body is pulled by the senses which occupy the place of the horses tied to the chariot; tu, and; viddhi, know; buddhim, the intellect—characterised by determination; as sārathim, charioteer—since the body has the guiding intellect as its chief, just as the chariot has the guiding charioteer as its chief, all physical work being generally directed by the intellect. (Know) manaḥ, the mind—characterised by volition, doubt, etc.; as pragraham, bridle—for just as the horses act, when held in by the reins, similarly the senses such as ear, etc. act when held in by the mind.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+3. Know the atman as the lord of the chariot, the body as only the chariot, know also intelligence as the driver; know the minds as the reins.
+
+Shankara’s Commentary:
+Com.—Here a chariot is imagined for the atman, conditioned in Samsara, entitled to acquire knowledge and perform Karma for attaining emancipation and for travelling in Samsara, as a means to reach both. Know the atman, who is the enjoyer of the fruits of Karma and is in the bondage of Samsara, to be the lord of the chariot. Know the body to be verily the chariot, because like a chariot the body is drawn by the senses occupying the place of horses. Know also the intelligence to be the driver, furnished with the capacity for determination, because the body is mainly guided by the intelligence, as the chariot is mainly guided by the driver; for, everything done by the body is generally done by the intelligence. Know the mind with its characteristics of volition, doubt, etc., to be the reins; for, the senses, such as the ear, perform their functions when grasped by the mind as horses by the reins.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 आत्मानं रथिनं विद्धि शरीरं रथमेव तु ।
@@ -973,6 +1819,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V04_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Āhuḥ, they—those versed in calling up the imagery of the chariot—call; indriyāṇi, the senses—eye etc.; hayān, horses—because of the similarity of drawing the chariot and the body. Teṣu, those very senses, having been imagined as horses; know, viṣayān, the objects—such as colour etc.; as gocarān, the roads. Manīṣiṇaḥ, the discriminating people; āhuḥ, call; ātmendriyamanoyuktam, the Self as associated with the body, senses, and mind; as bhoktā, the enjoyer, the transmigrating soul. For the absolute Self can have no enjoyership; Its enjoyership is in fact created by the limiting adjuncts such as the intellect etc. Thus also there is another Vedic text which shows the non-enjoyership of the absolute (Self): "It thinks, as it were, and shakes, as it were" etc. (Bṛ. IV. iii. 7). Only if this is so, does it become appropriate to attain the state of Viṣṇu (Ka. I. iii. 9) as one's own, through the analogy of the chariot which is going to be elaborated; but not otherwise, because one cannot transcend one's (true) nature.
+
+This being so,
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+4. The senses, they say, are the horses; the objects which they perceive, the way; the atman, the senses and the mind combined, the intelligent call the enjoyer.
+
+Shankara’s Commentary:
+Com.—Those who are versed in the construction of chariots call the senses, such as the eye and the rest, horses, from the similitude of their drawing the body. Know the objects (such as form, etc.), of these senses, regarded as horses, to be the roads. The intelligent call the atman combined with the body, the senses and the mind, the enjoyer, i.e., one in Samsara; for, the pure atman cannot be the enjoyer. Its enjoyment is only the product of its conditions such as intelligence, etc.; accordingly also, other srutis declare that the pure atman is certainly not the enjoyer. ‘It seems to think and to move’; only if this is so, in working out the analogy of the chariot to be described, it will be appropriate to understand. ‘The Vishnu Pada’ as the pure atman but not otherwise; for, there can be no going beyond Samsara in the case of the pure atman.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 इन्द्रियाणि हयानाहुर्विषयांस्तेषु गोचरान् ।
@@ -1006,6 +1867,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V05_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Yaḥ tu, he however who—the charioteer called the intellect; bhavati, becomes; avijñānavān, unskilful—lacking in discrimination as regards engagement and disengagement, just as the other (real charioteer) is in conducting the chariot; being sadā, ever; associated ayuktena manasā, with an uncontrolled mind; tasya, his—of that incompetent intellect, i.e. of the driver; indriyāṇi, the senses—which are analogous to the horses; are avaśyāni, unruly uncontrollable; duṣṭāśvāḥ iva, like the vicious horses; sāratheḥ, of the charioteer—of the other (real) driver.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+5. But of him who is not possessed of discrimination, and whose mind is always uncontrolled, the senses are not controllable as vicious horses of a driver.
+
+Shankara’s Commentary:
+Com.—This being so, of that driver known as Buddhi, who is not capable of discrimination as to what is to be done or omitted to be done, as the other driver in the guiding of his chariot has a mind like the reins of a chariot not well-grasped by the driver, i.e., uncontrolled by the intellect; of that incompetent driver, i.e., intellect, the senses which stand in the place of the horses become unruly and uncontrollable, as the vicious horses of the other driver.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यस्त्वविज्ञानवान्भवत्ययुक्तेन मनसा सदा ।
@@ -1015,6 +1889,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V06_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Yaḥ tu, but that (intellect), again,—which is a charioteer opposed to the previous one; which bhavati, becomes; vijñānavān, skilful and possessed of discrimination; yuktena manasā sadā, being ever associated with a controlled mind—being endowed with a concentrated mind; tasya, of that (intellect); indriyāṇi, the senses—that are analogous to the horses; are vaśyāni, controllable—can be urged on or stopped; sadaśvāḥ iva like the good horses; sāratheḥ, of the charioteer—of the other (real) driver.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+6. But of him who knows and has a mind always controlled, the senses are always controllable as the good horses of the driver.
+
+Shankara’s Commentary:
+Com.—But of him who is a driver, the contrary of one already explained, i.e., of the driver who knows and who has the mind always under restraint, the senses standing in the place of the horses can be let go or stopped, i.e., controlled like the good horses of the other driver.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यस्तु विज्ञानवान्भवति युक्तेन मनसा सदा ।
@@ -1024,6 +1911,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V07_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+This is the result that is being foretold for the rider who has the aforesaid intellect as his charioteer:
+
+Yaḥ tu, but he (the soul, the master of the chariot) who avijñānavān bhavati, is associated with a non-discriminating intellect; amanaskaḥ, whose mind is not under control; who is, because of that very reason, aśuciḥ, unclean; sadā, for ever; saḥ, that rider of the chariot; na āpnoti, does not achieve; tat padam, that goal—the aforesaid undecaying. One which is the supreme goal—with the help of that charioteer (viz intellect). Not only does he not attain emancipation, but also adhigacchati, he reaches; saṁsāram, worldly existence—involving birth and death.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+7. But he, whose intellect has no discrimination and whose thind is not under control and who is always unclean, does not reach that goal and falls into Samsara.
+
+Shankara’s Commentary:
+Com.—Now the text mentions the results produced by the driver (intelligence) who is unknowing, as above stated; the lord of the chariot, who does not know and who has not the mind under control and who is, therefore, always unclean, does not attain that immortal great goal already described, by reason of having such a driver. It is not alone that he does not attain that, but he reaches Samsara marked by births and deaths.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यस्त्वविज्ञानवान्भवत्यमनस्कः सदाशुचिः ।
@@ -1033,6 +1935,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V08_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The other one, yaḥ tu, who, however; is vijñānavān, associated with a discriminating charioteer—i.e. the rider of the chariot who has knowledge; samanaskaḥ, who is possessed of a controlled mind; and who is for that very reason, sadā śuciḥ, ever pure; saḥ tu, he however; tat padam āpnoti, attains that state; yasmāt, from which—becoming non-alienable from which acquired goal; bhūyaḥ, again; he na jāyate, is not born—in the world.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+8. But he, who knows, who has his mind always under control and who is clean, reaches that goal from which he is not born again.
+
+Shankara’s Commentary:
+Com.—But the second, i.e., the lord of the chariot who has a discriminating intellect as his driver, i.e., the knowing man, having his mind under control and being, therefore, always clean, reaches that goal from which never falling, he is not born again in Samsara.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यस्तु विज्ञानवान्भवति समनस्कः सदा शुचिः ।
@@ -1042,6 +1957,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V09_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+What is that goal? The text says, It is this:
+
+Yaḥ naraḥ tu, the man however, who, as described earlier; vijñānasārathiḥ, has a discriminating intellect as his charioteer; manaḥpragrahavān, who has the mind as his reins—whose mind is controlled, who having a concentrated mind has become holy; saḥ (naraḥ), that man—that man of knowledge; āpnoti, reaches; adhvanaḥ pāram, the end of the road—i.e. the very supreme goal to be reached beyond the course of the world. He becomes free from all the worldly bondages. Tat, that; is paramam padam, the highest place, i.e. the very nature; viṣṇoḥ, of Viṣṇu—of the all-pervading Brahman, of the supreme Self who is called Vāsudevafootnote{He who provides dwelling place (vāsa) for all in Himself is vāsu. Deva is effulgent, i.e. self-luminous. He is both vāsu and deva.}—which this man of knowledge attains.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+9. But the man who has a discriminating intellect for the driver and a controlling mind for the reins, reaches the end of the road, i.e., that highest place of Vishnu.
+
+Shankara’s Commentary:
+Com.—What that goal is, is now explained; but the man who has discerning intelligence for the driver, whose mind is under control, and who is clean, i.e., the knowing man reaches the end of the road of Samsara, i.e., realises the Supreme; i.e., is absolved from all the ties of Samsara. The man of knowledge attains 1 the highest place of Vishnu, i.e., the nature of the all-pervading Brahman, the Paramatman known as Vasudeva (the Self-luminous).
+</details>
+
 <details open><summary>मूलम्</summary>
 
 विज्ञानसारथिर्यस्तु मनःप्रग्रहवान्नरः ।
@@ -1051,6 +1981,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V10_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Now this portion begins in order to show how the goal (i.e. Brahman), that is to be reached, is to be realised as the indwelling Self through an ascending gradation, from grossness to subtleness, commencing from the gross senses:
+
+Now, then, the senses are gross. The arthāḥ, sense-objects, by which those senses were created for their (i.e. of the sense-objects) own revelation, are certainly parāḥ, higher—subtler, more pervasive, and are their inner selves; indriyebhyaḥ, than those senses—which are their own effects (the sense-organs having been created from sense-objects for perceiving them). Arthebhyaḥ ca, as compared with even those sense-objects, manaḥ, the mind; is param, higher—more subtle, pervasive, and is their inner self. By the word manaḥ, is indicated the elements in their rudimentary subtle form (tanmātras) which are the material cause of the mind, for they are the originators of volition and conjecture. Manasaḥ api, as compared with even the mind; buddhiḥ, the intellect; is parā, higher—subtler, more pervasive, and is their inner self. By the word buddhiḥ is denoted the rudimentary elements (tanmātras) which are the source of determination etc. Buddheḥ, as compared with the intellect; mahān ātmā, the Great Soul (is higher); it is ātmā, the soul, because it is the innermost principle of all the intelligence of all beings, and it is mahān, great, because it is the most pervasive of all. The principle called Hiraṇyagarbha, which was born before all, from the Unmanifested (Māyā), and which consists of both intelligence and activity, is called the Great Soul that is paraḥ, higher, than the intellect.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+10. Beyond the senses, are the rudiments of its objects; beyond these rudiments is the mind; beyond the mind is atman known as Mahat (great).
+
+Shankara’s Commentary:
+Com.—Now this subsequent portion is introduced for the purpose of showing that the goal to be reached should be understood to be the Pratyak (the internal) atman, the subtlest proceeding from the gross senses in the ascending degree of subtlety. The senses are gross and those rudiments (Vishaya) from which these spring for their own illumination are subtler than the senses, their own effects, greater than these and the atman of these, i.e., bound up with these; subtler than these rudiments and greater than these, being the atman of these, is the mind. Here, by the word mind is denoted the rudiments of the Bhuta (Bhuta Sukshma) from which mind originates. Than the mind which is the origin of volition, deliberation and the rest, the intellect is subtler, greater, and more possessed of the functions of seeing, hearing, etc., does not shine, as the atman of any being concealed by ignorance and delusion. Oh, how deep, unfathomable and marvellous this Maya, that every living being, though really in its nature the Brahman, does not, though instructed, grasp the truth ‘I am the Paramatman’ and feels convinced, without any instruction that he is such a person's son mistaking for the atman the combination of the body, and the senses, etc., which is not the atman and is only perceived by him, like the pot, etc.; indeed, the world wanders repeatedly deluded by the Maya of the Brahman alone; so the smriti also says ‘Being concealed by Yogamaya, I do not shine to all, etc.’ Are not these statements inconsistent? Knowing him, the intelligent do not grieve and ‘he does not shine.’ It is not so. It is said he does not shine, because he cannot be known by the unpurified intellect; but he is seen by the purified intellect. Agryaya, like a point, i.e., concentrated, subtle, i.e., capable of perceiving subtle objects. By whom? By the subtle seers, i.e., by persons, who, by seeing the different degrees of subtlety as pointed out by the rudiments, are subtler than the senses, etc., are characteristically able to see the subtlest, i.e., by learned persons.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 इन्द्रियेभ्यः परा ह्यर्था अर्थेभ्यश्च परं मनः ।
@@ -1082,6 +2027,22 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V11_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Mahataḥ, as compared (even) with Mahat (the Great Soul); param, higher—subtler, inner self, and the most pervasive; is avyaktam, the Unmanifested—that which is the seed of the whole universe, the essence of unmanifested name and form, the state of combination of all powers of causes and effects,footnote{During cosmic dissolution.} called by such names as avyakta (Unmanifested), avyākṛta (Unevolved), ākāśa (Space), etc., resting on the supreme Self through and through like the power of a banyan tree in a tiny banyan seed.footnote{“As the seed, with the potentiality of the tree, is but a single entity, without a second, similarly Brahman, too, as possessed of the power of Māyā is not a dual entity”—A.G.} Avyaktāt, as compared with that avyakta;footnote{That has no individuality when ascertained from the point of view of existence etc. It is the cause of the whole manifested world. Since it is dependent on the supreme Self, the latter is indirectly called the cause. But in reality the Self is not the cause, because It is not subject to mutation. 11} (Puruṣa is) paraḥ, higher—subtler and greater, being the cause of all the causes and the inmost self of all—and therefore too, He is called puruṣaḥ (lit. person), because (derivatively) He fills up everything. Ruling out the possibility of anything being higher than Him, the text says, puruṣāt na param kim cit, there is nothing higher than Puruṣa. Since there is no other substance beyond Puruṣa who is a mass of pure consciousness, the Puruṣa is kāṣṭhā, the acme, the culmination—of subtleness, greatness, and inwardness as Self. Here, indeed, end all subtleness etc., commencing from the senses. Hence this is parā gatiḥ, the supreme goal—of all travellers, all individual souls that transmigrate; because the Smṛti says, “Going where they do not return” (G. VIII. 21; XV. 6).
+
+Objection: Is it not a fact that if there is going, there shall be coming as well? How is it then said, "from which he is not born again" (Ka. I. iii. 8)?
+
+Answer: That is no fault. Since He is the indwelling Self of all, the fact of realising Him is figuratively spoken of as attaining Him. And that He is the indwelling Self is shown through His being higher than the senses, the mind, and the intellect. He who is a traveller goes, indeed, to something that is unattained, non-immanent, and non-Self; but not contrariwise. Thus there is the Vedic text: "Those who want to get beyond the ways (of the world) do not walk on roads" etc. (Itihāsa Upaniṣad, 18). Thus also is being shown that He is the indwelling Self of all:
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+Beyond the great Ātman is the Unmanifested; beyond the Unmanifested is the Puruṣa (the Cosmic Soul); beyond the Puruṣa there is nothing. That is the end that is the final goal.
+
+NOTE: Tranlsation and commentary is missing from the book. The alternate translation for the verse presented above is from Swami Paramananda.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 महतः परमव्यक्तमव्यक्तात्पुरुषः परः ।
@@ -1109,6 +2070,22 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V12_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Eṣaḥ, this one—this Puruṣa; sarveṣu bhūteṣu, in all creatures—from Brahmā to a clump of grass; gūḍhaḥ, is hidden;—though He has such activities as hearing, seeing, etc., yet He is covered by avidyā, i.e. Māyā.footnote{The very word avidyā (ignorance) suggests that it is removable by vidyā (knowledge); and Māyā (cosmic illusion) suggests that it is unreal.} Thus, since He is the ātmā, the Self (of all); na prakāśate, (He) does not appear as the Self of anyone.footnote{The Self, as such, cannot be the content of any conventional idea.} Alas, how unfathomable, inscrutable, and variegated is this Māyā, that every creature, though in reality identical with the supreme Entity, and is instructed as such, does not grasp the fact, "I am the supreme Self", while even without being told, he accepts as his Self the non-selves, viz the aggregate of body and senses, under the idea, "I am the son of such a one", though these (latter) are objects of perception (and are hence not his selves) like pots etc.! Verily, it is through the Māyā of the supreme Being, that every man moves, again and again (through birth and death). There is this Smṛti on this point: "I am not revealed to all, being veiled by my Yoga-Māyā" (i.e. the illusion born of the congress of the guṇas) etc. (G. VII. 25).
+
+Objection: Is it not contradictory to say, "Having realised It, the intelligent man does not grieve" (Ka. II.i. 4) and "He does not appear"?
+
+Answer. This is not so. Since He is not known to a man whose intellect has not been purified, it is said, "He does not appear". Tu (but); dṛśyate, (He) is seen; through the purified (intellect)—agryayā, through the pointed (intellect); that (intellect) which is like a point (agra) is agryā; through that, i.e. being associated with concentration; sūkṣmayā, through the subtle (intellect) that is engaged in ascertaining subtle things.footnote{"When the mind becomes concentrated through the perfection of meditation and thus becomes helpful, then from the mahāvākya (great saying—Thou art That), associated with that mind, there arises such a conviction as 'I am Brahman'. On that intellectual pattern is revealed the reality of Brahman; and this is conventionally referred to as the self-revealed immediate perception of Brahman."—A.G.} By whom? Sūkṣmadarśibhiḥ, by the seers of subtle things. These seers are those who have become skilled in penetrating into the subtlest thing through their perception of an ascending order of subtleness by following the process as indicated in the text, "The sense-objects are higher than the senses", etc. (Ka. I.iii. 10). By them, i.e. by the learned people.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+This Ātman (Self), hidden in all beings, does not shine forth; but It is seen by subtle seers through keen and subtle understanding.
+
+NOTE: Tranlsation and commentary is missing from the book.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 एष सर्वेषु भूतेषु गूढोऽत्मा न प्रकाशते ।
@@ -1144,6 +2121,23 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V13_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The means for His attainment is being stated:
+
+Prājñaḥ, the discriminating man; yacchet, should merge. What (should he merge)? Vāk, i.e. vācam, the organ of speech, (i.e. all the organs), vāk being used suggestively for all organs. Where? Manasī, into the mind; the use of the word with a long ī is a Vedic licence. Tat, that mind, again, yacchet, he should merge; jñāne ātmani, into the intellect—bright by nature—which is their self; as the intellect pervades the organs, beginning with the mind, it is their self, their innermost principle. Jñānam, the intellect; niyacchet, he should dissolve; mahati ātmani, in the Great Soul—the First Born (Hiraṇyagarbha). The idea is that he should make the intelligence as clear in its nature as is the First Born. And that Great Soul again, yacchet, he should sink; śānte, into the peaceful—whose nature does not admit of any distinction, which is unchangeable; (into that peaceful) ātmani, Self—into the real Self which is within all and is the witness of all the modifications of the intellect.
+
+Just as the water in a mirage, the snake on a rope, and dirt in the sky are eliminated through the perception of the real nature of the mirage, rope, and the sky, similarly by dissolving in Puruṣa—the Self—through the knowledge of the true nature of one's own Self, all that is projected by unreal ignorance, that is characterised by action, instrument, and result, and that is but constituted by the three—name, form, and action—one becomes established in the Self and peaceful in mind, and he has his goal achieved. Since this is so, therefore, for the sake of realizing this—
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+13. Let the intelligent man sink speech into mind, sink that into intelligence and intelligence into the great atman and sink that into the peaceful atman.
+
+Shankara’s Commentary:
+Com.—The text states the means of attaining that Yatchet, draw into. Prajnah, one having discernment. What? Vaky, i.e., speech. The word ‘vak,’ i.e, speech, is illustratively used to denote all the senses. Where? In the mind. The lengthening of the vowel in manasi is a Vedic license; and that mind, let him sink into gnana, i.e., intellect bright by nature; ‘intellect’ is called atman here; for, it pervades the mind and the other senses; therefore, it is their ‘Pratyagatman,’ i.e., internal principle; let him sink the intellect into the atman; ‘great,’ i.e., first born Hiranyagarbha. The meaning is, let him make his intelligence as clear in its nature as the first born; let him sink that great atman also into the peaceful atman, i.e., into the primary atman whose nature does not admit of any conditions, which is unmodified, which is within all and which is the witness of all the modifications of the intellect.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यच्छेद्वाङ्मनसी प्राज्ञस्तद्यच्छेज्ज्ञान आत्मनि ।
@@ -1153,6 +2147,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V14_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+You creatures, who are sleeping in ignorance that has no beginning, uttiṣṭhata, arise, turn towards the knowledge of the Self; jāgrata, awake—put an end to the sleep of ignorance which is terrible by nature and is the seed of all evil. How (to put an end to it)? Prāpya, approaching; varān, the adorable ones, the excellent teachers—who know that (Self); nibodhata, learn—understand the all-pervading Self, taught by them, as "I am that". The Upaniṣad says out of compassion, like a mother, that this should not be neglected, for the thing to be known is comprehensible by a very fine intellect. With what can that fine intellect be compared? This is being said: Dhārā, the edge; kṣurasya, of a razor; niśitā, being sharpened; becomes, duratyayā, such as can be passed over with great difficulty, impassable. As that razor is difficult to walk on with the feet, similarly, kavayaḥ, the intelligent people; vadanti, describe; pathaḥ (should rather be panthānam), the path; (as) durgam, impassable, i.e. hard to attain. The idea is that since the object to be known is very subtle, they speak of the path of knowledge leading to it as impassable.
+
+How very subtle is the thing to be known? That is being said. Now, then, this earth is gross developed as it is by (the principles of) sound, touch, colour, taste, and smell; and it is an object of perception to all the senses. So also is the body. Here a gradation of subtleness, pervasiveness, purity, permanence, etc., is noticed in water etc., through the elimination of the attributes of smell etc., one by one, till one reaches, ākāśafootnote{Earth is possessed of five qualities—smell, taste, colour, touch, and sound; water consists of the four qualities beginning from taste; fire of the next three; air of the next two; and space of the last one. It is difficult to translate the word ākāśa. Vedānta-sāra defines it as the element that provides space and has sound as its quality.} (space). Therefore what need is there to speak of the unsurpassable subtleness etc. of that in which there do not exist those attributes beginning with smell and ending with sound that are the causes of grossness. That is what the Upaniṣad shows:
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+14. Arise, awake; having reached the great, learn; the edge of a razor is sharp and impassable; that path, the intelligent say, is hard to go by.
+
+Shankara’s Commentary:
+Com.—Having thus merged into the purusha, the atman, all the three, i.e., name, form and karma which are produced by false knowledge and are of the nature of action, agents and fruits, by a knowledge of the true nature of his atman, as the water in the mirage, the serpent in the rope and the colour of the sky, disappear by seeing the true nature of the mirage, rope and the sky, one becomes free from anxiety and calm, his purpose accomplished. Therefore to know that, arise, Oh, living beings sleeping in beginningless ignorance, i.e., turn towards the acquisition of the knowledge of the atman; and awake, i.e., put an end to the sleep of ignorance, horrible in form and the seed of all misery. How? Having approached excellent preceptors who know that, realise the atman taught by them, the innermost and in all, thus ‘I am he.’ This is not to be neglected. Thus, the sruti, like a mother, says from compassion; because the object to be known can be realised only by very subtle intelligence. Why is it stated ‘by subtle in-tellect’'? The edge of a razor is pointed, i.e., made sharp and impassable, i.e., passable with difficulty; as that cannot be walked over by the feet, similarly hard to attain, the intelligent say, is the road of the knowledge of truth. The meaning is that because the object to be known is very subtle, they say the road of knowledge leading to that is not easily attainable.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत ।
@@ -1170,6 +2179,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V15_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Yat, that which—is described as; aśabdam, soundless, asparśam, touchless; arūpam, colourless; avyayam, undiminishing; tathā and also; arasam, tasteless; nityam, eternal—that is the undecaying Brahman. That which is possessed of sound etc. diminishes. But this one, being soundless etc., is avyayam—It does not diminish, does not decay; and because of this, It is eternal. Whatever decays is non-eternal; but this one does not decay, therefore it is permanent. For this further reason, too, It is eternal: that which has no ādi (beginning), cause, is anādi, beginningless. That which has a cause is impermanent, because it is an effect and it merges into its cause, as for instance earth etc. But this one being the cause of all, is not the effect, and hence It is eternal; It has no cause into which It can merge. Similarly, anantam, infinite—that which has no end. As the plantain etc. are seen to be impermanent after yielding their products in the form of fruits etc., not even that way has Brahman any finitude; hence too, It is eternal. Mahataḥ, from the principle Mahat, called buddhi, intelligence; It is param, distinct, by nature—for It is the witness of all, being eternal Consciousness; and It is Brahman, being the Self of all beings. For it has been already said, "He is hidden in all beings" (Ka. I.iii.12). And dhruvam, is that which is changelessly constant, whose eternality is not relative unlike that of the earth etc. Nicāyya, realising; tat that Self—the Self that is the Brahman of this kind; pramucyate, one gets freed from—detached from; mṛtyumukhāt, from the jaws, grasp of Death—which consists of ignorance, desire, and action.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+15. Which is soundless, touchless, formless, undecaying, so tasteless, eternal and scentless, beginningless, endless, beyond the Mahat, and constant, knowing that, man escapes from the mouth of Death.
+
+Shankara’s Commentary:
+Com.—How the object to be known is very subtle is explained. This earth produced by sound, touch, form, taste and scent, and the object of all the senses, is gross; so is the body. Here, by the elimination one by one, of these gunas, i.e., attributes from earth and the rest, difference in respect of subtlety, greatness, purity and durability, has been found in the element, from water upwards to the akas. Therefore the sruti shows that little need be said of the unsurpassable subtlety, etc., of that in which smell and the rest up to sound inclusive, mere modifications being gross, do not exist; which is soundless, touchless, formless, undecaying, so tasteless eternal and scentless, Brahman thus explained is undecaying; for, what has sound, etc., decays.
+
+But this having no sound, etc., does not decay or suffer diminution; therefore also, it is eternal; for what decays is ephemeral; but this does not decay. Therefore, it is eternal; and being eternal, it is beginningless; i.e., has no cause; what has a beginning, that being an effect, is not eternal and is absorbed into its cause as earth, etc. But this being the cause of all is not an effect and not being an effect, it is eternal. It has no cause into which it could be absorbed; similarly endless, i.e., that which has no end or anything to be done by it. As the ephemeral nature of plantains, etc., is seen, by the fact of their yielding fruit and other results; not even thus, is it seen that Brahman, has an end; therefore also eternal. Beyond the mahat, distinct in nature from the principle known as mahat called intelligence, for it is the witness of all, eternal knowledge being its nature, and Brahman being the atman of all things. For, it has been already said ‘This atman concealed in all living beings, etc.’ Constant, i.e., changeless and eternal. Its eternal nature is not relative like that of the earth, etc. Having realised Brahman thus described as the atman, one releases the atman from the mouth of Death, i.e., from what is incidental to Death, i.e., from ignorance, desire and karma.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 अशब्दमस्पर्शमरूपमव्ययं तथारसं नित्यमगन्धवच्च यत् ।
@@ -1191,6 +2215,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V16_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+For the sake of eulogising the knowledge under discussion the Upaniṣad says:
+
+Uktvā relating—to Brāhmaṇas; ca and; śrutvā hearing—from teachers; this sanātanam upākhyānam eternal anecdote—eternal because it is Vedic; (that was) nāciketam received by Naciketā; (and) mṛtyuproktam, told by Death; medhāvī, the intelligent man mahīyate, becomes glorified; i.e. he becomes adorable by becoming identified with Brahman; brahmaloke, in the region of Brahman that is identical with Brahman Itself.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+16. Hearing and repeating the old Nachiketa’s story told by Death, the intelligent man attains glory in the world of Brahman.
+
+Shankara’s Commentary:
+Com.—The sruti, for extolling the knowledge treated of, says: Nachiketam ] obtained by Nachiketas. Mrityuproktam ] told by Death. The story] contained in the three vallis. Old] of ancient date, being narrated in the Vedas. Repeating] to Brahmins. Hearing] from preceptors; world of Brahman ] world which is Brahman; attains glory] having become the atman, is fit to be worshipped.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 नाचिकेतमुपाख्यानं मृत्युप्रोक्तं सनातनम् ।
@@ -1200,6 +2239,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/1/AK/?u=Ka_C01_S03_V17_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Should yaḥ, anyone; prayataḥ, after becoming purified; idam śrāvayet, cause this text to be recited—verbatim, as also with explanation; (that is) paramam guhyam, the greatest secret; brahmasaṃsadi, in an assemblage of Brāhmaṇas; śrāddhakāle vā, or at the time of the ceremonies for the dead, to the Brāhmaṇs seated fort he feast; (then) tat, that--funeral ceremony, of that man; kalpate, becomes conducive; ānantyāya, to eternal result. The repetition is for concluding the Part.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+17. Whoever with zeal, causes to be recited before an. assembly of Brahmins or at the time of Sraddha of the ancestors, this highest secret, that secures immortality, secures immortality.
+
+Shankara’s Commentary:
+Com.—Whoever causes this text, this highest secret to be recited verbatim and with meaning, in an assembly of Brahmins, being himself clean, or causes it to be recited at the time of Sraddha to those who are there fed, that Sraddha is able to secure for him endless fruits. The repetition is for concluding the chapter.
+
+Here ends the first section and the third part.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 य इमं परमं गुह्यं श्रावयेद्ब्रह्मसंसदि । प्रयतः श्राद्धकाले वा तदानन्त्याय कल्पते ॥
@@ -1230,6 +2284,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V01_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+It has been stated, "He is hidden in all beings, and hence He does not appear as the Self (of all). But He is seen through a pointed and fine intellect" (Ka. I. iii. 12). What again is the obstacle to this pointed intellect because of which there is an absence of that intellect and the Self is not seen? This canto is begun to show the cause of that non-perception.footnote{This is according to the reading tadadarśana. The other reading is taddarśana, which gives the opposite meaning.} For only when the cause that bars the good is known, can effort be made to remove it and not otherwise:
+
+Parāñci, outgoing; by the word khāni (kha meaning an orifice, cavity) are referred to the senses such as ear etc., which are suggestively indicated by it. They surely proceed outward for revealing their objects, sound etc. He vyatṛṇat, afflicted, i.e. killed these; since they are of such a nature. Who is He (that did so)? Svayambhūḥ, the Great Lord—who (bhū) exists ever, and (svayam, by Himself) on His own right, and not subject to anything else; (since He injured them), tasmāt, therefore; the perceiver (individual) paśyati, sees, perceives; parāk, the outer—sounds etc., which are the non-Self and exist as external things; na antarātman, i.e. na antarātmānam, but (sees) not the inner Self. Though such is the nature of man, yet like reversing the current of a river kaḥ cit dhīraḥ, some (rare) discriminating man (sees); pratyagātmānam, the indwelling Self. That which is pratyak in the interior, and at the same time ātmā, the Self is the pratyagātmā. In common usage the word ātmā conventionally means only the individual soul, and not anything else. From the point of etymology, too, the word ātmā has that very sense. For in the Smṛti the derivation of the word is given thus: "Since It pervades, absorbs, and enjoys (all) objects in the world, and since from It the world derives its continuous existence, therefore, is It called the ātmā" (Liṅga Purāṇa, I.lxx.96). That indwelling Self—one's own reality—one aikṣat, saw, i.e. sees, for in the Vedas there is no regularity about the tenses. How one sees is being stated: (Becoming) āvṛttacakṣuḥ, having one's eyes covered—having one's eye, i.e. the group of organs beginning with the ear, turned away from all sense-objects. Such a one, who is purified thus, sees the indwelling Self. For it is not possible for the same person to be engaged in the thought of sense-objects and to have the vision of the Self as well. Why, again, should the discriminating man check his natural propensity thus through great effort and then realise the Self? This is the answer: Icchan, desiring—for oneself. amṛtatvam, immortality—one's own unchanging nature.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+1. The self-existent created the senses out-going: therefore, one sees outside and not the atman within. Some intelligent man, with his senses turned away, (from their object), desirous of immortality, sees the atman within.
+
+Shankara’s Commentary:
+Com.—It was stated that this atman concealed in all living beings does not shine but is seen by the subtle intellect. What is the obstacle to the subtle intellect seeing the atman, in the absence of which the atman can be seen? This valli is begun for the purpose of showing why it is not seen; for it is only when the cause of the obstacle to the attainment of good is known, that it is possible to attempt to remove it and not otherwise. Paranchi ] which go out; khani ] the senses; the ear and the rest are indicated illustratively by this word khani. These senses go outward to enlighten their objects, such as sound, etc., as they are of this nature; Paramesvara has damned them. Who is that? The self-existent, the lord of all, because he alone is always independent and never dependent on others. Therefore, the perceiver sees the external objects which are not the atman, such as sound, etc., and not the atman within. Though this is the nature of the world, some discerning man, like turning back the current of a river, sees the atman within (pratyagatman) the atman which is pratyak; it is to denote the pratyak (the inner spirit) that the word atman is technically used in the world and not to denote any other; and even according to its etymology, it is that alone which the word atman denotes; for, according to the smriti which declares the derivative meaning of the word atman, what pervades, what absorbs, what enjoys objects here and what makes the continuous existence of this universe is, therefore, called the atman. The word ‘aikshat’ meaning ‘saw’, here means ‘sees’; for the tense is not strictly observed in the Vedas. How he sees is explained. With his eyes turned with all his senses, the eye, the ear and the rest diverted from all objects. Thus prepared, he sees pratyagatman; for it is not possible for the same man to be intent on external objects and go to see the pratyagatman. Why again the intelligent man with such great efforts and by restraining his senses from their natural activity sees the pratyagatman, is explained. Being desirous to secure immortality, i.e., eternal existence for his atman.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 पराञ्चि खानि व्यतृणत्स्वयम्भूस्तस्मात्पराङ् पश्यति नान्तरात्मन् ।
@@ -1239,6 +2308,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V02_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Now then, the natural tendency to perceive outwardly the things that are not the Self is the cause of the obstruction of the vision of the Self; and it is ignorance, since it is opposed to that (vision). And there is that thirst for the enjoyment of those very outer things, whether seen or unseen, which are presented by ignorance. Those whose vision of the Self is obstructed by those two—ignorance and thirst—those bālāḥ, men of little intelligence; anuyanti, follow; only parācaḥ kāmān, the external desirable things. Te, they; because of that reason; yanti, get entangled in; pāśam, the snares—those by which one is bound, consisting in the association with or dissociation from the body, senses, etc.; vitatasya, of that which is vast, spread everywhere; mṛtyoḥ, of death—of the group of ignorance, desire, and action. The meaning is that they are constantly subject to birth, death, old age, disease, and other multifarious evils. Since this is so, atha, hence; dhīrāḥ, the discriminating people; viditvā, having known; amṛtatvam, immortality —which consists in continuing in the true state of the indwelling Self; as the dhruvam, sure thing; for the immortality of the gods and others is unstable, whereas this immortality consisting in continuing in the true state of the indwelling Self is stable, as is supported by the text, “It neither increases nor decreases through work” (Bṛ. IV. iv. 23). Having known the constant and unshakable immortality which is of this kind, having ascertained it from adhruveṣu, amidst all impermanent things; the knowers of Brahman na prārthayante, do not pray for—anything; iha, in this world, that is full of evil; because all this is opposed to the vision of the innermost Self. The idea is that they inevitably rise above the desires for progeny, wealth, and worlds (of enjoyment).
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+2. The ignorant pursue external objects of desire; they get into the meshes of widespread death: but the intelligent, knowing sure immortality, do not covet the uncertain things here.
+
+Shankara’s Commentary:
+Com.—The natural tendency to see external objects which are not atman is the cause of the obstacle, i.e., ignorance, to the realisation of the atman. Being, opposed to it, the desire of enjoyments pertaining to this world and to the next, external to self and held up by ignorance, is another obstacle. The realisation of the atman being impeded by ignorance and desire, men with little intelligence pursue only external objects of desire. By that cause, they get into the meshes of widespread, i.e., omnipresent death, i.e., the combination of ignorance, desire and karma. Meshes] that which binds, consisting in the possession and deprivation of the body, the senses, etc. The meaning is that they fall into a continuous stream of manifold misery, such as birth, death, old age, sickness, etc., This being so, the intelligent, knowing the certain immortality of concentration in the pratyagatman (the immortality of the Devas and the rest is uncertain; but this consisting in concentration in the pratyagatman is certain, because it does not increase or suffer diminution by karma); i.e., knowing this constant and unshakable immortality, the knowers of Brahman do not covet any, among the ephemeral objects here, i.e., in samsara full of misery, because these objects are opposed to the realisation of the pratyagatman. The drift is that they rise above the desires of sons, wealth and worlds.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 पराचः कामाननुयन्ति बालास्ते मृत्योर्यन्ति विततस्य पाशम् ।
@@ -1248,6 +2330,25 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V03_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+How is that known, by realising which the men of enlightenment do not pray for anything else? This is being said:
+
+Yena, that by which—by the Self which is consciousness by nature; all people vijānāti, know clearly; rūpam, colour; rasam, taste; gandham, smell; śabdam, sound; sparśan, touch; ca, and; maithunān, pleasurable sensations from sex.
+
+Objection: May it not be argued that the idea, "I know through the Self which is distinct from the body etc.", is not familiar to anyone? Rather all people experience thus: "I as the combination of the body etc. know."
+
+Answer: But this is not so. Since the aggregate of body etc., is substantially indistinguishable from (knowable objects like) sound, etc., and hence it, too, is equally a knowable, it cannot reasonably be the knower. If the aggregate of body etc., though constituted by colour etc., can perceive colour etc., then the external colour etc., may as well know each other as also their own individual feature. But this does not tally with facts. Therefore, just as that through which iron burns (anything) is (inferred to be) fire, similarly people perceive colour and other attributes, in the form of the body etc., etena eva, through this only—through the Self which is consciousness by nature and which is distinct from the body etc. Kim, what, atra, in this world; pariśiṣyate, remains, which is unknowable to the Self? Nothing remains; but everything can certainly be known through the Self. The Self to which nothing can remain unknown is omniscient. Etat vai tat, this (Self) indeed is that. What is that? That which was asked for by Naciketā, about which the gods had also doubts, which is different from virtue etc., which is the highest state of Viṣṇu, and beyond which there is nothing. That very thing, which is described thus, is comprehended here. This is the idea.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+3. By which alone, one knows form, taste, smell, sounds, touch and the pleasures of the sexes; what remains here unknown to that. This verily is that.
+
+Shankara’s Commentary:
+Com.—How is that to be known, other than the knowledge of which Brahmins do not crave anything. This is explained. By which, i.e., the atman whose nature is intelligence; all the world clearly knows form, taste, smell, sounds, touches and the pleasurable sensations due to the commingling of the sexes. It may here be objected that the experience of the world is not in the form ‘I know by the atman distinct from the body, etc.’; but that all the world thinks in the form ‘I, the combination of the body, etc., Know.’ Not so; even the combination of the body, etc., not being distinguishable in its nature from sounds and the rest and being in the nature of a knowable, it is not reasonable to attribute the nature of knower to it; for if the combination of the body, etc., being no other than form, etc., could perceive other forms, etc., even external forms, etc., may perceive their own and
+</details>
+
 <details open><summary>मूलम्</summary>
 
 येन रूपं रसं गन्धं शब्दान्स्पर्शांश्च मैथुनान् ।
@@ -1283,6 +2384,20 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V04_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Thinking that the Self, being subtle, is difficult to know, the text states the same idea over and over again:
+
+Yena, that—the Self—through which; a man, anupaśyati, perceives; svapnāntam, the content of sleep, the sleep objects; similarly jāgaritāntam, the content of the waking state, the waking objects; ubhau, both—the sleep and waking objects. All this is to be explained as before.footnote{The objection that can be raised, with regard to the Self's being the real knower is to be met as in II.1.3.} Matvā, realising; that mahāntam vibhum ātmānam, great and all-pervading Self; having directly known It as identified with oneself thus, "I am the supreme Self"; dhīraḥ, the wise man; na śocati, does not grieve.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+That by which a mortal perceives, both in dream and in waking, by knowing that great all-pervading Ātman the wise man grieves no more.
+
+NOTE: Tranlsation and commentary is missing from the book. The alternate translation for the verse presented above is from Swami Paramananda.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 स्वप्नान्तं जागरितान्तं चोभौ येनानुपश्यति ।
@@ -1292,6 +2407,18 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V05_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Moreover, yaḥ, anyone who; veda, knows; antikāt, proximately, imam, this; ātmānam, Self;—jīvam, the sustainer of the whole lot of vital force etc.; madhvadam, the enjoyer of the fruits of works—as īśānam, the ruler; bhūtabhavyasya, of past and future—of all the three times; tataḥ, after that—after that knowledge; na vijugupsate, does not want to save (himself)—because he has attained fearlessness. One wants to save the Self so long as one is in the midst of fear and considers the Self to be impermanent. But when one knows the eternal, non-dual Self, then who would wish to save what or from whom? Etat vai tat, is to be explained as before.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+He who knows this Ātman, the honey- eater (perceiver and enjoyer of objects), ever near, as the lord of the past and future, fears no more. This verily is That.
+
+NOTE: Tranlsation and commentary is missing from the book. The alternate translation for the verse presented above is from Swami Paramananda.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 य इमं मध्वदं वेद आत्मानं जीवमन्तिकात् ।
@@ -1301,6 +2428,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V06_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Now it is being shown that the indwelling Self, that has been identified with God, is the Self of all:
+
+Yaḥ, anyone—who being desirous of freedom, (vya-paśyata, sees) the pūrvam jātam, the First Born—Hiraṇyagarbha; yaḥ, who; ajāyata, was born; pūrvam, earlier. Earlier than what? That is being said: Adbhyaḥ, than water; the idea is that He was earlier than the five elements inclusive of water, and not merely earlier than water. Tapasaḥ, (born) from Brahman, characterised by consciousness etc. Anyone who (sees) that First Born, who after having created the bodies of gods etc., (and) praviśya guhām, having entered into the cavity of the heart, of everybody; tiṣṭhantam, remains in existence; bhūtebhiḥ, in association with the elements—in the midst of body and senses, perceiving sound etc.; yaḥ, vyapaśyata, i.e. paśyati, anyone who sees thus, he sees; etat vai tat, this very thing that is under discussion.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+Who sees him seated within the five elements,—him who was born of Tapas (Brahman) who was born before the waters and who having entered the cavity of the heart, is therein seated. This verily is that.
+
+Shankara’s Commentary:
+Com.—This shows that he who was pointed as the pratyagatman and Isvara is the atman of all. Yah ] some seeker after emancipation. Purvam ] first. Tapasah ] from the Brahman defined as knowledge, etc. Jatam ] created or produced, the first-born of Brahman, i.e., Hiranyagarhha. ‘Born before whom’ is explained. Adbhyah purvam ] before the five elements, including water; not before water alone; ajayata ] was born. This first-born who having created the bodies of the Devas, etc., entered the akas of the heart of every living thing and is there seated, perceiving sounds, etc., Bhutebhih means Bhutah or elements in the nature of cause and effect. Who sees him seated with them: who sees thus. See this alone, i.e., Brahman the subject of our present discussion.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यः पूर्वं तपसो जातमद्भ्यः पूर्वमजायत ।
@@ -1316,6 +2458,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V07_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Furthermore, yā aditiḥ, that Aditi—so called because of enjoying (adana) all such things as sound; who is devatāmayī, comprises all the deities; (and) who sambhavati, takes birth; prāṇena as Hiraṇyagarbha—from the supreme Brahman. The portion "He who sees that Aditi as existing in the cavity of the heart after having entered there"—is to be explained as before. That very Aditi is being distinguished—yā which; bhūtebhiḥ as associated with the elements; vyajāyata took birth i.e. was created.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+7. Who is born along with prapa manifested as all Devas, the eater, seated, having entered the heart, who was born with the elements. This verily is that.
+
+Shankara’s Commentary:
+Com.—Devatamayi ] in the form of all the Devatas. Prapena ] as Hiranyagarbha; is born] from the highest Brahman; aditi ] so called, because she eats as it were sounds, etc.; her] who as before entered the heart and is there seated, the text describes her. Who was born along with bhutas or living creatures.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 या प्राणेन सम्भवति अदितिर्देवतामयी ।
@@ -1333,6 +2488,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V08_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Besides, that jātavedāḥ, Fire; which is nihitaḥ, lodged; as the deity of the sacrifice, araṇyoḥ, in the upper and lower pieces of wood—(by rubbing which fire is produced); which, as the eater of all oblations, is (lodged) in the individual person (as Virāṭ, in the heart); and which is subhṛtaḥ, well protected—by the men of contemplation; garbhaḥ iva, just as the foetus—is well protected; garbhiṇībhiḥ, by pregnant women—through food, drink etc., that are not condemned. The meaning is that, just as in the world, the foetus is well protected, similarly it (i.e. the Fire) is protected by the priests and the meditators. Moreover, that agniḥ, Fire; which is īḍyaḥ, laudable and adorable—by sacrificers and meditators in the sacrifices and the hearts; dive dive, every day; jāgṛvadbhiḥ, by the sleepless, i.e. vigilant; manuṣyebhiḥ, i.e. manuṣyaiḥ, by men; haviṣmadbhiḥ, who are possessed of oblations, e.g. ghee, as also possessed of meditation and contemplation; tat, that Fire; etat vai, is this only—the Brahman that is being discussed.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+8. The fire lodged in the aranis, as the foetus is well-borne by the pregnant woman fit to be worshipped every day by watchful offerers and other men. This verily is that.
+
+Shankara’s Commentary:
+Com.—Again, the sacrificial fire lodged in the upper arani and the lower arani, the eater of all offerings and the fire within the body; which are well-maintained by the ritviks and yogins, respectively, as the foetus is well-maintained in the world by pregnant women, by means of food, drink, etc., not condemned. Moreover, fit to be worshipped, i.e., eulogised and adored every day by those who follow Karma and by those who follow yoga, in sacrifices and at heart; jagrivadbhih, who are by nature on the alert, i.e., watchful. Havishmadbhih, by those having offerings such as ghee, etc., and by those having contemplation and meditation. This verily is that—that Brahman now treated of.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 अरण्योर्निर्हितो जातवेदा गर्भ इव सुभृतो गर्भिणीभिः ।
@@ -1342,6 +2510,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V09_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Moreover, yataḥ ca, that from which—from which Prāṇa (i.e. Hiraṇyagarbha); udeti, rises; sūryaḥ, the sun; yatra, where, in which Prāṇa itself; astam gacchati, sets—day after day; tam, on that—on the Prāṇa which is the Self; sarve devāḥ, all the gods—Fire etc., in the divine context, and speech etc., in the personal context; arpitāḥ, are fixed—like spokes on the nave of a chariot wheel—during the period of existence (of the universe). He (that Prāṇa), too, is Brahman. This is that all-pervading Brahman. Tat u, that indeed; na kaḥ cana, nobody—whosoever; atyeti, transcends—ceasing to be identified with It becomes something other than that. This is that.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+9. Whence also the sun rises and where he sets, on that, all the Devas depend. None certainly passes beyond that. This verily is that.
+
+Shankara’s Commentary:
+Com.—Moreover, that prana from which the sun rises and that where alone the sun every day sets, that prana. i.e., the Adhidaiva and the Adhyatma aspect of Atman as the gods and speech, etc., as the senses enter into, while they last, as spokes in a wheel. Even he is certainly Brahman. That is this Brahman, the atman of all. None certainly passes beyond that] none ceasing to be of the nature of that becomes other than that. This verily is that.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यतश्चोदेति सूर्यः अस्तं यत्र च गच्छति ।
@@ -1351,6 +2532,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V10_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The following verse is there to counteract the doubt that may arise in anybody's mind that the entity which exists in all beings from Brahmā down to the immovable and appears as non-Brahman, owing to those particular limiting adjuncts, is an individual soul different from the supreme Brahman, and is subject to birth and death:
+
+Yat eva iha, what, indeed, is here—that entity which, being associated with limiting adjuncts, viz the body and senses (i.e. as existing here in the individual), appears to the ignorant to be possessed of worldly attributes; tat, that—that very entity, established in Its own reality, is; amutra, there—(existing in Its causal condition as) Brahman which is by nature a mass of consciousness and is devoid of all worldly attributes. And yat amutra, that which is there (in the causal condition), established in Itself; tat, that very thing; iha anu, (is) here likewise—appearing diversely in conformity with the limiting adjuncts such as name and form, body and senses; It is nothing else. This being so, yaḥ, anyone who—being deluded by ignorance, consisting in seeing differences that are natural to limiting adjuncts; paśyati, sees, perceives; iha, here—in this Brahman, which is not a plurality; nānā iva, as though there is difference; feels such differences as, "I am different from the supreme Self, and the supreme Brahman is different from me"; saḥ, he; āpnoti, gets; mṛtyoḥ mṛtyum, death after death, he becomes subject to repeated birth and death. Therefore one should not perceive like that; one should perceive thus: "I am, indeed, Brahman which is homogeneous consciousness and which pervades everything through and through like space." This is the meaning of the sentence.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+10. What indeed is here, is there; what there, that here again; from Death to Death he goes; who here sees, as if different.
+
+Shankara’s Commentary:
+Com.—This is said in order that the doubt may not arise in anybody; that what exists in all from the Brahma down to the immovable and appears, being subject to particular conditions, as something other than Brahman and subject to samsara, he is different from the highest Brahman. What indeed is here subject to conditions of causes and effects and appears to the ignorant as possessing the attributes of samsara, he is indeed the Brahman there centred within the body, in his nature dense with eternal knowledge and devoid of the attributes of all samsara; again, what there is centred with self is itself here subject to conditions of name, form, cause and effect and is no other. This being so, he who here deluded by ignorance, which consists in seeing difference by the nature of the conditions sees in the Brahman which is one, a variety, thinking thus ‘I am other than the highest Brahman and the highest Brahman is other than I’, goes from death to death, i.e., is again born and dies; so, one should not see thus. The drift of the text is that one should see thus. ‘I am indeed the Brahman, the one unalloyed intelligence, all-pervading, filling all space like the akas’.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यदेवेह तदमुत्र यदमुत्र तदन्विह ।
@@ -1370,6 +2566,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V11_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Before attaining the knowledge of unity, idam this—Brahman which is homogeneous; āptavyam, is to be attained, as identical with the Self, there being nothing else existing; manasā, through the mind—which is purified by the teacher and the scriptures. And since ignorance, that presents diversity, ceases on this attainment; iha, here—in the Brahman; nānā, diversity; kim cana, even so little; na asti, does not exist. On the other hand, yaḥ, he who—does not give up his vision of ignorance that is comparable to darkness; (and) nānā iva paśyati, sees as though there is diversity; saḥ, he; mṛtyoḥ mṛtyuṁ gacchati, does (indeed) go from death to death, even by superimposing the slightest difference. This is the idea.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+11. By mind alone could this be obtained, there is no difference here at all. He goes from death to death who sees as if there were difference here.
+
+Shankara’s Commentary:
+Com.—Before attaining the knowledge of the oneness, by the mind purified by the sastras and by the preceptor, this unalloyed essence of the Brahman should be attained in the form ‘There is the Brahman alone, nothing else exists.’ When attained, ignorance, the cause of the perception of difference being removed, there is not even the slightest difference here, i.e., in the Brahman. But he who does not give up......*
+
+* NOTE: The following page is missing from the book
+</details>
+
 <details open><summary>मूलम्</summary>
 
 मनसैवेदमाप्तव्यं नेह नानास्ति किञ्चन ।
@@ -1387,6 +2598,20 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V12_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The Upaniṣad again speaks of that Brahman which is being discussed:
+
+Aṅguṣṭhamātraḥ, of the size of a thumb, the lotus of the heart is of the size of a thumb; (and) as conditioned by the internal organ existing in the space within the lotus of the heart, (the Self) has the size of a thumb, just like space existing in a section of a bamboo that is of the size of a thumb. Puruṣaḥ, means He by whom everything is filled. Knowing Him, who tiṣṭhati, stays; madhye ātmani in the body; as the īśānamfootnote{The alternative reading is īśāno bhūtabhavyasya} bhūtabhavyasya, the ruler of the past and the present. (The portion) na tataḥ etc., is to be explained as before (Ka. II.i.5).
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+The Puruṣa (Self), of the size of a thumb, resides in the middle of the body as the lord of the past and the future, (he who knows Him) fears no more. This verily is That.
+
+NOTE: Tranlsation and commentary is missing from the book. The alternate translation for the verse presented above is from Swami Paramananda.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 अङ्गुष्ठमात्रः पुरुषो मध्य आत्मनि तिष्ठति ।
@@ -1406,6 +2631,18 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V13_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Moreover, the aṅguṣṭhamātraḥ puruṣaḥ, the Puruṣa (the all-pervasive entity) of the size of a thumb, is jyotiḥ iva adhūmakaḥ, like a smokeless light. Adhūmakaḥ should rather be adhūmakam, since it qualifies jyotiḥ (which is neuter). He, who is perceived as such by the Yogis in their hearts, is the īśānaḥ bhūtabhavyasya, lord of the past and the future. Saḥ, He, the eternal and unchanging; exists adya, now, in all beings; u and; saḥ, He, will exist; śvaḥ, even tomorrow. The idea is that none equals Him now, nor will any be born in future (to do so). Though one of the alternatives, viz "Some say that He does not exist (after death)" (Ka. I.i.20), cannot logically arise, yet hereby it is refuted by the Upaniṣad itself in its own words, and so also is dismissed the theory of momentary existence.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+That Puruṣa, of the size of a thumb, is like a light without smoke, lord of the past and the future. He is the same today and tomorrow. This verily is That.
+
+NOTE: Tranlsation and commentary is missing from the book. The alternate translation for the verse presented above is from Swami Paramananda.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 अङ्गुष्ठमात्रः पुरुषो ज्योतिरिवाधूमकः ।
@@ -1415,6 +2652,22 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V14_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The Upaniṣad again presents a refutation of the perception of difference with regard to Brahman:
+
+Yathā, as; udakam, water; vṛṣṭam, poured; durge, on an inaccessible place, on a height; vidhāvati, flows---being dispersed becomes dissipated; parvateṣu, over hills, over hilly lower regions; evam, similarly; paśyan, seeing; dharmān, the selves; pṛthak, differently---in everybody; anuvidhāvati, one runs after; tān eva, them only—those souls that conform to the different bodies. The meaning is that he assumes different bodies again and again.
+
+Now is being stated as to how the nature of the Self is attained by one who is a man of realisation, for whom has been destroyed the perception of difference that is created by limiting adjuncts, who sees the non-dual Self which is a homogeneous mass of pure consciousness, and who is possessed of knowledge and is engaged in meditation.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+As rain water, (falling) on the mountain top, runs down over the rocks on all sides; similarly, he who sees difference (between visible forms) runs after them in various directions.
+
+NOTE: Tranlsation and commentary is missing from the book. The alternate translation for the verse presented above is from Swami Paramananda.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यथोदकं दुर्गे वृष्टं पर्वतेषु विधावति ।
@@ -1424,6 +2677,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S01_V15_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Yathā, as; śuddham udakam, pure water; āsiktam, being poured; śuddhe, on pure (water); bhavati, becomes; tādṛk eva, of that kind only, of the same quality and not anything else; ātmā, the Self, too; bhavati, becomes; evam, so; vijānataḥ, of one who knows—realises unity; muneḥ, of one who deliberates; O Gautama. Therefore, giving up the perception of duality that bad logicians have and the erroneous notions that the non-believers entertain, the people whose pride has been quelled should eagerly seek after the realisation of the unity of the Self, that is inculcated by the Vedas that are more beneficent than thousands of fathers and mothers. This is the idea.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+15. As water pure poured into pure becomes the same only, so the atman of the thinker who knows thus, becomes; Oh Gautama.
+
+Shankara’s Commentary:
+Com.—But how becomes the atman of a thinker who has acquired knowledge, whose perception of difference due to conditions has been destroyed, and who knows the atman pure, dense with knowledge unalloyed, and one without a second, is explained. As water pure poured into pure becomes of the same quality, not otherwise, the atman also of the thinker becomes the same, Oh Gautama. Therefore, leaving the perception of difference induced by bad logic and the erroneous notion of no-here-after, the perception of the one-ness of the atman inculcated by the Vedas, a better well-wisher than thousands of mothers and fathers should be anxiously respected by those whose pride has been quelled.
+
+Here ends the Fourth Part.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यथोदकं शुद्धे शुद्धमासिक्तं तादृगेव भवति । एवं मुनेर्विजानत आत्मा भवति गौतम ॥ १५ ॥
@@ -1435,6 +2703,23 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 ## द्वितीयोऽध्यायः पञ्चमी वल्ली
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V01_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+As Brahman is difficult to know, this is a fresh commencement for ascertaining in another way the reality that It is:
+
+Puram, a city, i.e. comparable to a city; the body is the city, since in it we find an assemblage of such appendages of a city as gatekeepers, their commanders, etc.; and a city, together with its paraphernalia, is seen to be meant for an independent owner (viz king) who is not a constituent part of it;footnote{He does not grow or contract even though the city may do so, and His existence can be known independently of the city.} similarly, since this body, consisting of an assemblage of various paraphernalia, has resemblance with a city, it must exist for an owner who takes the position of a king, but does not form a part of it. This city then, that is called a body, ekādaśadvāram, is possessed of eleven doors—seven in the head, three, inclusive of the navel, in the lower parts, and one on the (top of the) head; because of these, it is a city possessed of eleven doors. Of Whom? Ajasya, of the birthless One---of the Self which is free from all modifications, such as birth etc., which occupies the place of the king, and which is dissimilar to the properties of the city; avakracetasaḥ, of the One whose knowledge is not crooked---whose cetaḥ, consciousness is avakra, straight, constant and unchanging like the light of the sun---i.e. of Brahman which is comparable to the king. Anuṣṭhāya, meditating, on Him to whom this city belongs, on the supreme Lord who is the owner of the city; for His anuṣṭhāna (lit. performance) consists in contemplation with a view to complete knowledge.footnote{Unobstructed, direct vision. Bālagopālendra interprets samyagvijñānapūrvakam as (meditation) that has complete realisation as its objective.} One who, after becoming entirely free from all desires, contemplates on Him as residing equally in all beings, na śocati, does not grieve. How can there be any vision of fear, since there is no occasion for sorrow after the attainment of fearlessness resulting from His realisation? Even here, (while still living), he becomes vimuktaḥ, free---free from the bondage of desire and duty, created by ignorance; vimuktaḥ ca, and having become free (while still living); vimucyate, he becomes emancipated, i.e. he does not take up a body again.
+
+But He (the Self) does not reside in the city of one body only. What then? He exists in all the cities? How?
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+1. The city of the unborn, whose knowledge is permanent, has eleven gates; thinking on him, one does not grieve and being freed, becomes free. This verily is that.
+
+Shankara’s Commentary:
+Com.—As Brahman is not easily knowable, this if commenced for the purpose of ascertaining the entity of the Brahman, again by another method. City] being like a city, this body is called a city, because we find in it the appendages of a city such as gatekeepers, their controllers, etc.; a city with all its appendages has been found to exist, for an owner independent of it and not mixed up with it; similarly, from its resemblance to a city, the body, a bundle of many appendages, must exist for an owner occupying the place of a king and not mixed up with it; and this city named body has eleven gates; seven in the head, and three lower down including the navel and one at the top of the head; whose this is, i.e., of the unborn] of the atman not subject to modifications such as birth, etc., occupying the place of the king and dissimilar in its properties to the city; avakra chetasah: whose chetah, i.e., knowledge is not crooked and eternally existent like the splendour of the sun and uniform, i.e., of the Brahman occupying the place of the king; contemplating on that Paramesvara, highest Lord, the owner of the city; for the word anushthanam here means the contemplation of him leading to sound knowledge or realisation of him contemplating on him, as living equally in all things, one does not grieve, being freed from all desire; fearlessness being attained by knowing him, there being no occasion for grief, whence could he fear? Even here, he becomes freed from the ties of desire and karma induced by ignorance and being thus freed, he becomes free, i.e., does not enter a body again.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 पुरमेकादशद्वारमजस्यावक्रचेतसः ।
@@ -1454,6 +2739,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V02_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+(As) haṁsaḥ, a mover—derived from the root han, meaning to go; He is śuciṣat—derived from śuci, pure, and sad, to live—a dweller, as the sun, in heaven which is pure. As vasuḥ—derived from the causative form of the root vas, meaning to provide dwelling for—as all-pervasive air; He is antarikṣasad, a dweller in the intermediate space. As hotā (meaning) fire—because of the Vedic text, "Fire, indeed, is hotā" (Cityupaniṣad, III. 1., VII. 1); (He is) vediṣat derived from the root sad—a resider on the vedi, i.e. earth—because of the mantra which begins with, "This vedi (sacrificial altar) is the highest state of the earth" (Ṛ. II.iii.20). Atithiḥ (san), as the Soma juice, (He is) duroṇasat, a dweller in a jar (duroṇa); or as a Brāhmaṇa guest, He dwells in houses (duroṇa). (He is) nṛṣat, a dweller among men; varasat, a dweller among the adorable ones—the gods; ṛtasat, a dweller in ṛta, i.e. truth or sacrifice; vyomasat, a dweller in ākāśa (space); abjāḥ—derived from ap (water) and jā (to be born)—born in water, as conch, mother of pearl, makara (a sea animal), etc.; gojāḥ, born on earth (go), as paddy, barley, etc.; ṛtajāḥ, born in the sacrifice, (ṛta), as its appendages; adrijāḥ, born from mountains (adri), as rivers etc.; although He is the Self of all, He is verily ṛtam, unchanging in nature; (and) bṛhat, great—being the cause of all. Even if it be a fact that the sun is spoken of in this verse (and not the Self), still, as the sun is regarded in reality as the Self, there is no contradiction with the brāhmaṇa which explains that way.footnote{"In the brāhmaṇa portion of the Veda this verse is explained thus: 'That sun is the haṁsaḥ śuciṣat.' But there is a mantra which says, 'The sun is the Self of all that moves and does not move', (Ṛ. I. cxv. 1; Ai. II.iii.3) from which it is known that the sun symbolises the all-perva-sive Consciousness."—A.G.} The meaning of this verse is that the world has but one Self which is all-pervasive, and that there is no plurality of selves.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+2. As mover, he dwells in heaven; as pervader, in inter-space; as fire, in the altar; as guest, in a house; he dwells in man, dwells in betters, dwells in truth and dwells in the akas. He is all that is born in water, all that is born of earth, all that is born of sacrifices and all that is born of mountain; true and great.
+
+Shankara’s Commentary:
+Com.—And he the atman does not live in the city of one body alone; but he lives in all cities. How hamsah ] one who moves; suchishat ] dwelling in heaven as the sun. Vasuh, one who animates all; dwells in the inter-space, as wind; hota ] fire, according to the sruti ‘fire indeed is hota;’ Vedishat ] dwelling in Vedi or earth, according to the srutis ‘ this Vedi is the supreme nature of earth,’ etc. Atithih ] somah. Duronasat ] dwelling in Durona, i.e., vessel; or a Brahmin dwelling in the house (Durona) as a guest (atithih); nrishat ] dwelling in men; Varasat ] dwelling in betters, i.e., the Devas. Ritasat dwelling in rita, i.e., truth or sacrifice; Vyomasat dwelling in Vyoma, i.e., akasa, Abjah ] those born in water, in the form of conch, mother of pearl, whale, etc.; gojah ] those born of the earth in the form of corn, grain, etc.; ritajah, those born in the form of appendages ta sacrifice; adrijah ] those born of mountains in the form of rivers, etc.; though the atman of all, he is ritam, i.e., of unchanging nature. Brihat, great, being the cause of all; even when the sun alone is described by the mantra, even then, from the fact that the sun is accepted as atman in his nature, there is no conflict in this commentary. The meaning of the mantra is that the atman of the universe is only one and all-pervading and there is no difference in the atman.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 हंसः शुचिषद्वसुरन्तरिक्षसद्धोता वेदिषदतिथिर्दुरोणसत् ।
@@ -1473,6 +2771,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V03_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+A (logical) basis is being provided for comprehending the nature of the Self:
+
+The word yaḥ, he who, is to be supplied. He who un-nayati, leads higher up; ūrdhvam, upward—from the heart; prāṇam, the air functioning as exhalation; similarly, pratyak asyati, thrusts inward, downward; apānam, the air function-ing as inhalation; that vāmanam, the adorable One; madhye āsīnam, sitting in the middle—sitting in the space inside the lotus of the heart, shining in the intellect as revealed know-ledge; viśve, all; devāḥ, deities—the organs such as the eye etc.; upāsate, worship—by carrying to Him presents in the form of perception of colour etc., just as the subjects do to a king. The idea is that they never cease from activity meant for Him. The purport of the sentence is that He for whom, and under whose direction, exist all the activities of the organs and the vital force, is proved to be different from them.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+3. He leads the prana upwards and casts the apana downwards; the dwarf seated in the middle, all Devas worship.
+
+Shankara’s Commentary:
+Com.—In realising the existence of the atman an evidence is offered—Upwards] from the heart. Praba ] the wind, whose function is connected with breath. Unnayati ] leads upwards. Similarly casts the apana downwards. The word yah (who), should be supplied to complete the sentence. Him seated in the middle, i.e., in the akas of the lotus of the heart, with the light of knowledge clearly shining in the intellect and worthy of worship, all the Devas, i.e., the senses, the eyes and the rest propitiate, by bringing in the perceptions of form, etc., as the subjects please the king, by offerings, i.e., they are uninterruptedly active on his account. The drift of the text is that there is another on whose behalf and by whom is directed all the activity of the winds and the senses.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 ऊर्ध्वं प्राणमुन्नयति अपानं प्रत्यगस्यति ।
@@ -1492,6 +2805,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V04_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Moreover, asya dehinaḥ śarīrasthasya, of this embodied one (the Self) that is in the body; visraṁsamānasya, as It gets loosened, detached. The meaning of the word visraṁsana (loosening) is being given: dehād vimucyamānasya, as It gets freed from the body, kim atra pariśiṣyate, what else remains here--in this group of vital force etc.?footnote{This is according to the reading, prāṇādikalāpe. If the reading is prāṇādikalāpaḥ, the meaning will be "nothing of the group of prāṇa etc. remains".} Nothing remains here in this body. That Self is proved to be different (from the body etc.), on whose departure all this aggregate of body and senses becomes instantaneously powerless, defunct, and destroyed, just as it happens in the case of the citizens when the lord of the city retreats.
+
+The opinion may be held that this body gets destroyed on the departure of the prāṇa, apāna, etc., but not owing to the exit of the Self that is distinct from them; for a man lives only by prāṇa and the rest. But this is not so.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+4. When this atman seated in the body escapes from the body what here remains? This verily is that.
+
+Shankara’s Commentary:
+Com.—Again, of this atman in the body, visramsamanasya ] escaping. Dehinah ] embodied. The meaning of the word visramsamana is explained by the expression dehat vimuchyamanasya (being free from the body); what here remains? nothing of the whole lot of prana, etc., remains. Here] in the body; the atman, on whose leaving the body, all this lot of effects and causes becomes in an instant enervated, destroyed and defunct, as in the case of the inhabitants of a city, when the lord of the city, is driven out of it, has been established to be some other than all this.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 अस्य विस्रंसमानस्य शरीरस्थस्य देहिनः ।
@@ -1509,6 +2837,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V05_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Na prāṇena na apānena, neither through the function of exhaling nor through that of inhaling—nor by the eye and the rest; kaḥ cana martyaḥ, any human being; jīvati, lives—nobody lives. Inasmuch as these are meant for somebody else and act jointly, they cannot be the source of life. Composite things like houses etc., are not seen to exist in this world, unless this existence is brought about by someone for his own benefit, who is not part of the assemblage. This should be so in the case of prāṇa etc. too, since they also form a combination. Therefore all these jīvanti, live, maintain life, having been combined by someone else who is dissimilar to the prāṇa etc., that constitute the group. Yasmin, that on which—that Self, true and supreme, and distinct from the combination, on which; etau these two—prāṇa and apāna, in combination with eye etc.; upāśritau, are dependent;footnote{Or—Yasmin (sati) whose existence—the existence of which Self, supreme and distinct from the combination—being taken for granted; etau upāśritau, these two get supported.} and for the benefit of which uncombined Self, prāṇa, apāna, etc. exist as a combination, performing their own functions; that Self is established to be distinct from them. This is the purport.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+5. Not by prana, not by apana, does any mortal live; but it is by some other on which these two depend that men live.
+
+Shankara’s Commentary:
+Com.—The theory may be urged ‘that the body becomes destroyed only by the exit of prana, apana, etc., and not by the exit of the atman distinct from these; for, man lives only by prana and the rest’. This is not so; not by prana, not by apana, not by the eyes, etc., does a mortal having a body live. These acting jointly for the benefit of some other cannot be the source of life. The existence of houses, etc., composite in their nature, has not been seen in the world to be undirected by some other not connected with them, for whose benefit they exist; so also, it should be in the case of the combination of prana and the rest. Therefore, it is by some other alone, dissimilar to the combination of prapa and the rest, all these combined maintain their life. On which atman, dissimilar to those combined, the really existent and the highest, these two prana, and apana combined with the eyes and the rest, depend and for the benefit of whom (not so combined) prana, apana and the rest perform their functions in combination, he is established to be other than they.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 न प्राणेन नापानेन मर्त्यो जीवति कश्चन ।
@@ -1536,6 +2877,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V06_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Hanta, well, now again; te, to you; pravakṣyāmi, I shall tell; idam, this; guhyam, secret; sanātanam brahma, everlasting Brahman; through knowledge of which comes about a cessation of all worldly existence, and through ignorance of which, maraṇaṁ prāpya, attaining death; yathā, how; ātmā, the soul; bhavati, becomes—how It transmigrates; that you hear, O Gautama.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+6. To thee, Oh Gautama, I will explain the secret ancient Brahman and also how after death, the atman becomes.
+
+Shankara’s Commentary:
+Com.—I will now explain to thee again this secret ancient Brahman by whose knowledge cessation of all samsara results and not knowing which, how after death the atman travels in samsara. Listen, Oh Gautama.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 हन्त त इदं प्रवक्ष्यामि गुह्यं ब्रह्म सनातनम् ।
@@ -1553,6 +2907,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V07_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Anye dehinaḥ, some souls—some ignorant fools; śarīratvāya, for assuming bodies; yonim prapadyante, enter into the womb. Anye, others—the extremely inferior ones; after death, anusaṁyanti, follow; sthāṇum, the state of motionless things like trees etc.; yathākarma, in accordance as each one's work is—i.e. under the impulsion of the (fruits of) works they have accomplished in this life; similarly, too, yathāśrutam, in conformity with the nature of knowledge acquired. The idea is that they take bodies accordingly; for another Vedic text says; "Creatures are born in accordance with their knowledge."
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+7. Some jivas (dehinah) go into wombs to be embodied; others pass into the immoveable, according to their karma and to their knowledge.
+
+Shankara’s Commentary:
+Com.—Into wombs, combined with semen virile. Some ignorant fools go to take a body. The meaning is that the jivas having a body enter the womb. Others, yet inferior after death, become immoveable, such as trees and the rest; ‘according to their karma, means according to karma performed by them, i.e., by the form of karma performed by them, in this birth. Similarly also , ‘ according to their knowledge,’ i.e., according to the nature of knowledge acquired by them. The meaning is that they take a body corresponding to them; for, another sruti says ‘they are born according to their knowledge.’
+</details>
+
 <details open><summary>मूलम्</summary>
 
 योनिमन्ये प्रपद्यन्ते शरीरत्वाय देहिनः ।
@@ -1562,6 +2929,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V08_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The Upaniṣad speaks of the secret Brahman about which it was promised, "I shall tell":
+
+Yaḥ, eṣaḥ, He who; jāgarti, keeps awake and does not sleep; supteṣu, when prāṇa etc., are asleep. How? Nirmimāṇaḥ, creating—through ignorance; kāmaṁ kāmam, each of those desirable things—such desirable things as woman etc. Puruṣaḥ, the Puruṣa (all-pervading Brahman)—who keeps awake, by accomplishing these; tat eva, that (Puruṣa) indeed; is śukram, white, pure; tat brahma, that is Brahman—there is no other secret Brahman; tat eva, that indeed; amṛtam ucyate, is called the indestructible—in all scriptures. Moreover, sarve lokāḥ, all the worlds—such as the earth etc.; tasmin, on It—on Brahman; śritāḥ, are supported—for It is the source of all the worlds. The text beginning with tat u nātyeti kaścana is to be explained as before (Ka. II.i.9).
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+8. This Purusha who wakes when all sleep, creating what was desired is certainly ‘the pure,’ that is Brahman and that is said to be immortal. All worlds are fastened on that; none passes beyond that. This verily is that.
+
+Shankara’s Commentary:
+Com.—What was pledged in ‘I will explain the secret Brahman’ is now explained. This Purusha who wakes, i.e., does not sleep, when all, i.e., when prana and the rest are asleep, creating by ignorance whatever was desired, i.e., objects of perception, such as woman and the rest, is certainly pure; and that is the Brahman. There is no other secret Brahman. It is that alone which is said to be immortal, i.e., deathless in all the sastras. Moreover, the worlds, earth and the rest, all depend on the Brahman, that being the cause of all worlds. None passeth beyond that, etc., as already explained.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 य एष सुप्तेषु जागर्ति कामं कामं पुरुषो निर्मिमाणः । तदेव शुक्रं तद्ब्रह्म तदेवामृतमुच्यते ।
@@ -1571,6 +2953,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V09_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Since the knowledge of the unity of the Self, though validated by proof and reiterated more than once does not find a lodging in the hearts of those Brāhmaṇas of insincere intellect whose minds are swayed by the intellect of numerous logicians, therefore the Upaniṣad, being eager to inculcate it, says again and again:
+
+Yathā, as; agniḥ, fire; though bright by nature and only ekaḥ, one; praviṣṭaḥ, having entered; bhuvanam—derived from the root bhū (to be), in the sense of a place where creatures come into being, the word means-this world; rūpaṁ rūpam prati, in conformity with each form, i.e. in respect of the difference of combustible substances, such as wood etc.; babhūva, became; pratirūpaḥ, multiformed, assuming the respective shapes of those different fuels; tathā, similarly; sarvabhūtāntarātmā, the Self that is inside all beings—by virtue of Its subtleness, like fire in fuels etc.; though only ekaḥ, one; has become pratirūpaḥ, formed in accordance with the individual shapes--in respect of all bodies, owing to Its entry there; bahiḥ ca, and (yet) It is outside—in Its own unmodified form, just like space.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+9. As fire, though one, having entered the world, takes a separate form in respect of every form, so does the internal atman of all living things assume a form for every form and is outside all forms.
+
+Shankara’s Commentary:
+Com.—As the knowledge of the oneness of the atman, though supported by authority and often reiterated, is not firmly grasped by the intellect of perverse-headed Brahmins, whose mind is shaken by the intellect (arguments) of many logicians, the sruti, being anxious to inculcate it, says again and again: as fire, though one, bright by nature, having entered the world (Bhuvanam meaning world, because all bhavanti, i.e., are born there) in respect of everything to be burnt assumes separate shapes; so, being one only, the internal atrnan of all, having entered all bodies such as fire in logs, etc., being extremely subtle, assumes forms responsive and is also without them all, like the akas, in his own unmodified nature.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 अग्निर्यथैको भुवनं प्रविष्टो रूपं रूपं प्रतिरूपो बभूव ।
@@ -1590,6 +2987,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V10_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Similarly there is another illustration:
+
+Yathā, as; vāyuḥ, air—in the form of vital force; having entered into the bodies; rūpaṁ rūpaṁ pratirūpaḥ babhūva, etc., is to be explained as before.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+10. As wind, though one, having entered the world, assumes forms responsive to every form, so the internal atman of all living things, though one, assumes forms responsive to every form and is outside them all.
+
+Shankara’s Commentary:
+Com.— So, another illustration (is offered by ‘as wind though one’, etc.). The analogy is complete, as he enters all bodies as pratta and takes forms corresponding to every form.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 वायुर्यथैको भुवनं प्रविष्टो रूपं रूपं प्रतिरूपो बभूव ।
@@ -1599,6 +3011,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V11_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Since the contingency arises that if the one entity is the Self of all, then the sorrowfulness of the world will belong to the supreme Brahman Itself, (therefore) this is being said:
+
+Yathā, as; sūryaḥ, the sun; even though by virtue of helping the eyes through its light, and illuminating such impure things as urine, ordure, etc., becomes sarvalokasya cakṣuḥ, the eye of all the people—who see those things: still na lipyate, it is not tainted; cākṣuṣaiḥ bāhyadoṣaiḥ, by the ocular and external blemishes—by ocular faults, physical lapses amounting to sin, which are caused by the sight of impurity etc., and by external faults consisting in the contact with impurity etc.; tathā similarly; (He who) though ekaḥ, one; is sarvabhūtāntarātma, the Self inside all; na lipyate lokaduḥkhena, is not tainted by the sorrows of the world; (since He is) bāhyaḥ, transcendental. It is through ignorance, superimposed on the Self, that people suffer the sorrows arising from desire and work. But that ignorance does not really inhere in one's Self just as the snake, the silver, the water, and the dirt, superimposed on a rope, a mother of pearl, a desert, and the sky (respectively), do not in reality exist as the distortions of the rope etc. But they appear as the defects of those things (rope etc.) because of the superimposition of false notions on the substances (rope etc.) that provide the bases for them.footnote{Or—"because of the superimposition of such false notions in the persons who come in contact with them."} They (the substances) are not tainted by those faults, for they are outside the notions thus falsely superimposed. Similarly, people, after having superimposed on the Self the false notions of action, agent, and fruit, like the snake (on a rope), experience the misery of birth, death, etc., consequent on that superimposition; but the Self, though It is the Self of all, is not tainted by the sorrows of the world arising from false superimposition. Why? (Because It is) outside. For just like the rope etc., It is extraneous to the superimposition of false notion.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+11. As the sun, the eye of all the world, is not tainted with the stains in external objects seen by the eyes, so, the one internal atman of all living things is not tainted with the world’s grief, being external to it.
+
+Shankara’s Commentary:
+Com.—Seeing that if one be the atman of all, he may be regarded as subject to the grief of samsara, this is said. As the sun benefiting the eye by its rays and manifesting even unclean things such as urine, ordure, etc., though being the eye of all, the world seeing them is not tainted with sins and other blemishes due to seeing unclean things, etc., and by stains caused by physical contact with unclean objects so the one internal atman is not tainted with the misery of the world, being outside that; for, the world by ignorance superposed on the atman, suffers misery arising from desire and karma. But that is not really in the atman, just as, the serpent, silver, water and dirt superposed on the rope, mother-of-pearl, barren spot and the sky, respectively, do not really exist as blemishes in the rope, etc.; from the superposition, by false notion, they are perceived as blemishes in the true objects connected (by the notion); the true objects are not tainted by such blemishes because they are external to the false notion so superposed. Thus the world having superposed on the atman, the false notion of deed, agency and fruits like the notion of the serpent (on the rope), suffers the misery of birth, death, etc., due to that. But the atman, though the atman of all the world, is not tainted by the misery of the world arising from the superposition of a false notion. Why? being external. Because he is like the rope, etc., external to the false notion superposed on him.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 सूर्यो यथा सर्वलोकस्य चक्षुर्न लिप्यते चाक्षुषैर्बाह्यदोषैः ।
@@ -1628,6 +3055,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V12_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Moreover, He indeed is the supreme Lord, all-pervasive, independent, and ekaḥ, one; there is none equal to or greater than Him. (He is) vaśī, controller—for the whole universe is under His control. Why? Because (He is) sarvabhūtāntarātmā, the Self in all beings. Since He, yaḥ, who, because of His inscrutable power; karoti, makes—by His mere existence; (His) ekaṁ rūpam, one form—His own Self that is homogeneous and consists of unalloyed consciousness; bahudhā, diverse—through the differences in the impure conditions of name and form; tam ātmastham, Him as residing in the space of the heart within the body, i.e. as manifested as knowledge in the intellect, like a face appearing to exist in a mirror, it being impossible for the body to be the receptacle of the Self that is formless like space; ye dhīrāḥ, those discriminating people who—those who have ceased from external activities; anupaśyanti, realise directly—as a result of the pursuance of the instruction of the teacher—realise that God who is the Self; teṣām, for them, who have become identified with the supreme Lord; is śāśvataṁ sukham, eternal happiness—consisting in the blissfulness of the Self; na itareṣām, not for others for those non-discriminating people whose intellects are attached to external things, for though the happiness is their very Self, (they do not get it), because of the obstruction of ignorance.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+12. Sole, controller, the internal atman of all living things who makes his own form diverse to the intelligent who realizes him as seated in the self, eternal bliss is theirs, not others.
+
+Shankara’s Commentary:
+Com.—Moreover, he, the lord of all, all-pervading, independent, is one (there is none other equal to him or greater than he); vasi ] under whose control all the universe is; because he is the internal atman of all; for, he makes himself though one, of the nature of unalloyed pure knowledge, diverse by the differences of impure conditions of name, form, etc., by his mere existence, having unthinkable powers. Âtmastham ] clearly perceived in the form of knowledge, in the conditioned intellect, in the akasa of the heart, within the body; for, the body is not the supporter of the atman, he being formless as the akasa. He is like the face reflected in the mirror. To those discerning persons who perceive this lord, this atman, all their external activities being checked in accordance with the teaching of the preceptor and the agamas and realise him directly, to those who have become lords of all, belongs the eternal bliss, i.e., delight in self and not to the undiscerning others, whose intelligence is engrossed by external objects, though the bliss is their own atman, which in the case of the latter is concealed by ignorance.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 एको वशी सर्वभूतान्तरात्मा एकं रूपं बहुधा यः करोति ।
@@ -1645,6 +3085,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V13_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Furthermore, nityaḥ, indestructible, anityānām, among the destructible; cetanaḥ, consciousness; cetanānām, among the conscious—among the manifestors of consciousness such as the living creatures beginning with Brahmā. As it is owing to fire that water etc., that are not fire, come to be possessed of the power to burn, similarly, the power to manifest consciousness that is seen in others is owing to the consciousness of the Self. Besides, He (is) the omniscient Lord of all—yaḥ, who; ekaḥ, alone; vidadhāti, arranges diversely, i.e. dispenses without effort; kāmān, desirable things, the fruits of work according to merit, as also out of His own grace; bahūnām, of many, of the desirous, worldly people. Those discriminating people who realise Him in their hearts—for them śāntiḥ, cessation; is śāśvatī, eternal— for them accrues peace that is their very Self; and na itareṣām, not for others who are of a different sort.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+13. Eternal among the ephemeral, conscious among the conscious, who, being one, dispenses desired objects to many, the intelligent who see him seated in their selves, to them, eternal peace, not to others.
+
+Shankara’s Commentary:
+Com.—Again, deathless among mortal things, conscious among the conscious, such as Brahma and other living beings. As the power of burning in water and the rest, which are not fire in themselves, is due to fire, so, the intelligence of others is due to the intelligence of the atman; again, he, omniscient and lord over all, dispenses to those having desire, i.e., to those in samsara, according to their respective karma, the fruits of karma and desired objects, according to his grace, himself one, to many, without effort. To such intelligent men as see him seated in their selves, eternal peace accrues, not to others, i.e., to those who do not see so.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 नित्यो नित्यानां चेतनश्चेतनानामेको बहूनां यो विदधाति कामान् ।
@@ -1682,6 +3135,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V14_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+(Yat) tat, that—that knowledge of the Self, that is sukham, bliss; anirdeśyam, indescribable; and paramam, superexcellent; (yat tat), that which, though beyond the range of speech and mind of ordinary people, still, the Brāhmaṇas, who are free from desires, manyante, consider; etat iti, as "this", as something directly known; katham nu, how indeed; vijānīyām, I shall know; tat, that—happiness; how can I make It an object of my consciousness as "This", as do the sannyāsins who are free from desires? Kim u tat bhāti, does It shine?—That which is self-effulgent, does It vibhāti, appear, is It seen, distinctly as an object of our intellect? Vā, or, is It not? (Orfootnote{The word yat being interpreted as meaning since.}—since It is effulgent, is It perceived clearly as an object of our intellect, or is It not?)
+
+The answer to this (aforesaid question) is that It is both self-effulgent and shines distinctly (or multifariously). How?
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+14. They think of that as this—the indescribable highest bliss. How shall I know that, whether that which shines is seen clearly or not.
+
+Shankara’s Commentary:
+Com.—That bliss of the knowledge of the atman which is indescribable, highest and which, though beyond the speech and mind of men, under the sway of Prakriti, they, the Brahmins freed from all desire, describe as this, i.e., as something directly perceived; how; i.e., by what process shall I know that bliss: i.e., realise it as thus perceivable by my intelligence, as the sanyasins freed from desire, do? Is that which is luminous of itself an object clearly perceivable by our intelligence or not?
+</details>
+
 <details open><summary>मूलम्</summary>
 
 तदेतदिति मन्यन्तेऽनिर्देश्यं परमं सुखम् ।
@@ -1709,6 +3177,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S02_V15_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Tatra, there—in Brahman which is one's Self; sūryaḥ, the sun; na bhāti, does not shine, i.e. it does not illuminate that Brahman, though it illumines all. Similarly, na candra-tārakam, na imāḥ vidyutaḥ bhānti, neither the moon and stars nor these flashes of lightning shine; kutaḥ ayam agniḥ, how can this fire—that is seen by us—(shine)? To cut short, all, inclusive of these, that shines, anubhāti, shine according as, tam eva bhāntam, He, the supreme Lord, shines. Just as (hot) water, fire-brand, etc., owing to their contact with fire, burn according as the fire does, but not independently, similarly, it is verily tasya bhāsā, by His effulgence, that sarvam idam, all this—the sun etc.; vibhāti, shines variously. This being so it is that Brahman Itself that is effulgent and shines variously. Through the various kinds of effulgence in the effects, it is known that the characteristic of luminosity is intrinsic to that Brahman. For that luminosity which does not exist naturally cannot impart it to others; for a pot etc. are not seen to illuminate others, whereas luminous things like the sun etc., are seen to do so.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+15. The sun does not shine there; nor do the moon and the stars, nor do these lightnings shine. How could this fire? Him shining, all shine after. All this shines by his light.
+
+Shankara’s Commentary:
+Com.—The reply here is that it shines and is perceived as shining. The sun, though the enlightener of all, does not shine in the Brahman, being his atman, i.e., the sun does not illumine the Brahman. Similarly, the moon and the stars do not; nor do these lightnings illumine. How could this fire, perceivable by us? Why say much? All these, the sun and the rest who shine, shine only after him, the lord of all; as water, firebrand, etc., from their contact with fire, burn after the burning fire and not by their own inherent virtue. It is by his light only, that all this, the sun and the rest shine. This being so, that Brahman alone shines and shines variously. From the various kinds of light possessed by its effects, the self-luminosity of the Brahman is inferred. It is not possible for one to impart to another luminosity, which one does not possess, because pots, etc., are found incapable of illumining other objects and the sun and the rest, luminous in their nature, are found capable of that.
+
+Here ends the Fifth Part.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः ।
@@ -1721,6 +3204,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 ## द्वितीयोऽध्यायः षष्ठी वल्ली
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V01_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+As in the world, the root of a (silk-cotton) tree can be traced by coming to know its cotton,footnote{By seeing the cotton of the silk-cotton tree etc., one can infer hat it comes from a tree which is rooted somewhere.} similarly the sixth canto is commenced in order to ascertain the real nature of Brahman through the determination of the tree of the universe of which Brahman is the root:
+
+Ūrdhvamūlaḥ, that which has its roots above—the root that is the state of supreme Viṣṇu. This tree of the world, comprising everything from the Unmanifested to the immovables, has its root above. It is called vṛkṣa (tree) because (of the root meaning) of being felled. It consists of many evils, such as birth, old age, death, sorrow, etc.; it changes itself every moment, inasmuch as no sooner is it seen than its nature is destroyed like magic, water in a mirage, a city in the sky, etc., and it ceases to exist ultimately like a tree; it is without any heart-wood like the stem of a plantain tree; it is subject to hundreds of doubts in the minds of sceptics; its reality is determined in its true colour by the seekers of truth;footnote{Or, according to another reading, "Its nature cannot be fixed as such and such by the seekers of truth.} its essence lies in its root, the supreme Brahman, ascertained in Vedanta; it grows from out of the seed of ignorance,footnote{Superimposition.} desire, action, and the Unmanifested; it has for its sprout Hiraṇyagarbha, the inferior Brahman, comprising the two powers of knowledge and action; it has for its trunk the diverse subtle bodies of all creatures; its vigour of growth results from the sprinkling of the water of desire; it has for its tender sprouts the objects of the senses of knowledge; its leaves are the Vedas, the Smṛtis, logic, learning, and instruction; its lovely flowers are the many deeds such as sacrifice, charity, austerity, etc.; its various tastes are the experience of happiness and sorrow; its infinite fruits are the means of subsistence of beings; it has its secondary roots well developed, entwined, and firmly fixed through the sprinkling of the water of desire (for those fruits);footnote{Desires for works develop from desires for results; they get entwined and mixed up with various dispositions—sāttvika, rājasika, and tāmasika (calm, active, and lazy).} it has for its nests the seven worlds beginning from the one called Satya, built by the birds which are the living beings from Brahmā downwards; it has its uproar, rendered tumultuous through the various sounds arising from dancing, singing, instrumental music, disport (play, jest, etc.), clapping on the arms, laughing, pulling, crying, exclaiming "Alas, alas!" "Leave me, leave me!" induced by mirth and grief arising from the enjoyment and pain of living beings; and it is felled by the weapons of detachment consisting of the realisation of the identity of Brahman and the Self as inculcated by Vedānta. This tree of the world is an aśvatthaḥfootnote{Lit. a not; sthātā existing; śvas, tomorrow; impermanent.}—its nature is ever unsteady, like the peepul tree, shaken as it is by the wind of desire and deeds; it is avākśākhaḥ—downwards are its branches, consisting of heaven, hell, and states of beasts and ghosts; (it is) sanātanaḥ, existing from time immemorial, having no beginning. Tat eva, that very thing—which is the root of the tree of the world—is; śukram, white, pure, resplendent—being in reality the light of the Self which is Consciousness; tat brahma, that is Brahman, being the greatest of all; tat eva, that indeed; ucyate, is called; amṛtam, indestructible by nature, being true. All else is false, being "mutable, existing as mere name dependent on speech" (Ch. VI. i. 4), and hence it is mortal. Tasmin, on Him, on Brahman that is absolutely true; sarve, all; lokāḥ, the worlds—which are comparable to a city in the sky, or water in a mirage, and which vanish on the realisation of the supreme Truth; śritāḥ, are fixed—during creation, existence, and dissolution, Kaḥ cana na, nothing whatsoever—no modification; atyeti, transcends; tat u, that—that Brahman; just as the products like pot etc., do not transcend (their material) earth etc. This verily is that.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+1. Root up and branches down is this ancient asvattha tree, that (its source) is pure. That is Brahman and that alone is called immortal. On that, do all worlds depend and none passes beyond that. This verily is that.
+
+Shankara’s Commentary:
+Com.—As in the world, the ascertainment of the root of a tree is made by ascertaining the nature of the tula (panicle of the flower), this sixth valli (part) is begun with the object of ascertaining the nature of the Brahman, the source (of the samsara tree,) by ascertaining the nature of the effect, the tree of samsara. Root up, having its root up, i.e., ‘that highest place of Vishnu’ is its root, this tree of samsara, extending from the avyakta to the immoveable, has its root up, i.e., in Brahman. It is vriksha (tree), so called, because it is felled; this tree consisting in manifold miseries of birth, decay, death and grief, etc., changing its nature every moment, like jugglery, waters of the mirage, a city formed by the clouds in the sky, etc.; because like these perceived only to vanish ultimately, non-existent like a tree, sapless like the stem of the plantain tree, the subject of several doubtful alternatives in the intellects of many hundreds of sceptics, not ascertained to be what it really is by seekers after truth, receiving its sap from its source, i.e., the highest Brahman ascertained by Vedanta, growing from the seed of ignorance, desire, karma and avyaktam, having for its sprout hiranyagarbha—the combination of the power of knowledge and activity of the lower Brahman, having for its skandha (trunk), the various subtle bodies of all living things, possessed of the pride of stature from the sprinkling of the waters of desire, having for its tender buds the objects of intelligence and the senses, having for its leaves the srutis, the smritis, logic, learning and instruction, filled with the lovely flowers of sacrifice, gift, penance and many other deeds, having various tastes such as the experience of joy and sorrow, having endless fruits on which living beings subsist, with its roots well grown, i.e., (tendencies of the mind) entwined and fastened firm by the sprinkling of the waters of desire for the fruits, with the nests built by birds, i.e., all living beings from Brahma downwards in the seven worlds beginning with that called satya, reverberating with the tumultuous noise arising from dancing, singing, instrumental music, joking, clapping on the shoulders, laughing, pulling, crying, exclaiming ‘leave me,’ ‘leave me,’ etc., induced by mirth and grief, produced by the happiness and misery of living beings and felled by the unresisted sword of the realisation of the Paramatman proved by the Vedanta, this tree of Samsara, always shaking by its nature to the wind of desire and karma, like the asvattha tree, having its branches, i.e., heaven, hell, the world of beasts and pretas, etc., downwards, existing from time immemorial, because having no beginning. That which is the root of this tree of Samsara is indeed pure, bright, i.e., resplendent, the intelligence of atman; that indeed is Brahman, being greater than all; that indeed is described as immortal in nature, being true; any other than that is a mere matter of speech, modification, name and falsehood and therefore subject to death. On that, i. e., on the Brahman absolutely true, do all the worlds, false like the city of clouds in the sky, waters of the mirage and jugglery (maya) and perceived as non-existent by the knowledge of the absolute truth, depend during their birth, stay and absorption. None, i.e., no modification passes beyond that, i.e., Brahman, as the thing made, such as pot, etc., does not pass beyond the mud, etc. This verily is that.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 ऊर्ध्वमूलोऽवाक्शाख एषोऽश्वत्थः सनातनः ।
@@ -1777,6 +3275,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V02_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+It may be said that the very root of the world, Brahman, by realising which it is stated that people become immortal, does not exist, and that this (universe) has emerged out of nothing. But this is wrong:
+
+Prāṇe (sati) the supreme Brahmanfootnote{"Brahman, being the source of activity of even the vital force (prāṇa), is figuratively referred to by the word prāṇa."—A.G.} (being there), yat idam kim ca jagat sarvam, all this universe that there is; niḥsṛtam (sat) having emerged—acts regularly. That Brahman which is thus the cause of the origination etc., of the world is mahat bhayam, greatly terrifying--bhayam being derived in the sense of that from which one gets fear; vajram udyatam, like an upraised thunderbolt. The idea imparted is that just as servants, finding their master in front with an uplifted thunderbolt, methodically follow his command, similarly this universe consisting of the sun, the moon, the planets, the constellations, and the stars, continues methodically without a moment's respite because it has a God. Ye, those who; viduḥ etat, know this—the Brahman as the witness of all the activities of their minds; te, they; bhavanti, become; amṛtāḥ, possessed of deathlessness.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+2. All this universe evolved (from prana) moves while Prana is; a mighty terror, the thunderbolt uplifted; those who know this become immortal.
+
+Shankara’s Commentary:
+Com.—If it be said that Brahman, the source of the world, by knowledge of which men are said to become immortal, does not exist and that all this has come out of nothing, it is not sound; all this universe, the highest Brahman existing, moves; and having come out of that alone, acts regularly. This Brahman, the cause of the origin, etc., of the universe is mahatbhaya, i. e., great and terrible. It is like the thunderbolt uplifted; as, at the sight of the master with the thunderbolt raised in his hand, the servants regularly keep his commands, so this world, with its lords and with the sun, moon, planets, constellation and stars, etc., regularly and without a moment's respite obeys the law. This is the drift. Those who know this, this highest Brahman, the witness of all the modifications of one’s mind, become immortal.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यदिदं किञ्च जगत्सर्वं प्राण एजति निःसृतम् ।
@@ -1796,6 +3309,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V03_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The text says how out of fear of Him the world behaves:
+
+Asya bhayāt, from fear of Him—of the supreme Lord; agniḥ tapati, Fire burns; bhayāt, from fear; tapati, shines; sūryaḥ, the Sun; bhayāt indraḥ, from fear, Indra; ca, and; vāyuḥ, Air; mṛtyuḥ ca, and Death; pañcamaḥ, the fifth; dhāvati, runs. For unless there was a ruler, like one with an uplifted thunderbolt in hand, over these protectors of the world who themselves are powerful, there would not have been any regulated activity as that of servants trembling out of fear for their master.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+3. From fear of him, fire burns; from fear, the sun shines; from fear, Indra and Wind; and Death, the fifth, speeds.
+
+Shankara’s Commentary:
+Com.—How the world lives from fear, of him, is explained. The fire burns from fear of him, the lord of all; the sun shines from fear; from fear, Indra and Wind; and Death, the fifth, runs; for, if Brahman did not exist as controller of the competent protectors of the world, like one with the thunderbolt uplifted in his hand, their well-regulated activity, as that of the servants trembling from fear of the master would not be possible.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 भयादस्याग्निस्तपति भयात्तपति सूर्यः ।
@@ -1805,6 +3333,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V04_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Cet, if; (one) being competent; aśakat, i.e. śaknoti, succeeds; boddhum, in knowing—knows that Brahman which is the cause of this fear; even iha, here—while still living; prāk śarīrasya visrasaḥ, before the disintegration, falling off, of the body; then one becomes free from the bondage of the world. If one does not succeed in knowing, then tataḥ, because of that non-realisation, sargeṣu lokeṣu, in the worlds of creatable things—on earth etc., the word sarga being derived from the root sṛj in the sense of the places where creatable beings are created; kalpate, one becomes fit; śarīratvāya, for embodiment; the idea is that one assumes a body (in those worlds).
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+4. If here he is able to know before the falling of the body, then in the worlds of created things, he becomes embodied.
+
+Shankara’s Commentary:
+Com.—If he is able to know and knows even during life, this Brahman} the cause of fear, before the falling of the body, then he becomes freed from the bond of Samsara. If he is not able to know, then, i.e., from want of that knowledge, he becomes able to take, i.e., he takes a body in earth and other worlds, where those who are fit to be created, are created. Therefore, before the falling of the body, attempt should be made to realise the atman; for the realisation of the atman even here will be clearly horrible as that of a face reflected in a mirror; not in other worlds except the Brahmaloka; and that is hard to reach.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 इह चेदशकद्बोद्धुं प्राक्शरीरस्य विस्रसः ।
@@ -1824,6 +3365,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V05_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Hence effort is to be made for the realisation of the Self before the falling off of the body, for here alone is it possible for the vision of the Self to be as clear as that of a face in a mirror, whereas this is not possible in other worlds apart from that of Brahmā, which however, is difficult to attain. How? This is being answered:
+
+Yathā, as—as one sees oneself very distinctly reflected; ādarśe, in a mirror; tathā, similarly; here, ātmani, in one's own intellect—the idea is that, when the intellect has become spotless like a mirror, there springs a distinct vision of the Self. Yathā svapne, as in a dream—the vision arising from the impressions of the waking state is indistinct; tathā, similarly; indistinct is the vision of the Self pitṛloke, in the world of the manes—because of being entangled in the enjoyment of the results of work. Yathā apsu, as in water; one's form pari iva dadṛśe—is equivalent to paridṛśyate iva—appears to be without clear demarcation of the parts (hazy); tathā, similarly; indistinct is the vision of the Self gandharvaloke, in the world of Gandharvas. It is known from the authority of the scriptures that similar is the case in other worlds as well. Only in one, viz brahmaloke, in the world of Brahmā, is the vision very distinct; chāyā-ātapayoḥ iva, as (it is) in the case of shade and light. But that world is difficult to attain, being the result of many special kinds of work and knowledge (i.e. of rites and meditation). Therefore effort should be made for the realisation of the Self here itself. This is the idea.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+5. As in a mirror, so within one's self; as in dreams, so in the world of the manes; as indistinctly seen in water, so in the world of the Gandharvas; as of light and shade, so in the world of Brahma.
+
+Shankara’s Commentary:
+Com.—How is explained. As one in the world sees his own image reflected in a mirror very distinctly, so the realisation of the atman in one's intelligence, when spotless like a mirror, becomes clear. As in dreams, the perception is indistinct and produced, i.e., (obscured) by the reminiscences of the waking state, so indistinct is the realisation of the atman in the world of the manes, being engrossed in the enjoyment of the fruits of karma. As the image of one's self reflected in water is seen indistinctly, with the various parts not defined, so is the realisation of the atman in the world of the Gandharvas certainly indistinct. Thus, it is inferred from the authority of the sastras, even in other worlds, it is only in one, the Brahmaloka, that it is very distinct, as that of light and shadow and that (Brahmaloka) is hard to attain requiring as means, a combination of very special karma and knowledge, i.e., (worship). The drift, therefore, is that one should attempt to realise the atman even while here (in this world).
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यथादर्शे तथात्मनि यथा स्वप्ने तथा पितृलोके ।
@@ -1833,6 +3389,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V06_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+How is He to be known and what is the need of His knowledge? This is being answered:
+
+Indriyāṇām, of the senses—such as ear etc.; pṛthak utpadyamānānām, that are separately produced—from their sources, ākāśa etc., for the purpose of perceiving their own respective objects; matvā knowing—through discrimination; their pṛthagbhāvam, difference—their nature of being essentially dissimilar to the nature of the Self that is extremely pure, absolute, and consciousness alone; similarly (knowing their) udayāstamayau, (rising and setting) creation and dissolution—in relation to the waking and sleeping states—as belonging to them and not to the Self; dhīraḥ, the intelligent man; na śocati, does not grieve; for, the constantly uniform nature of the Self being unchangeable, the Self cannot be the cause of sorrow. Similar is another Vedic text: "The knower of the Self crosses over sorrow" (Ch. VII.i.3).
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+6. The intelligent man knowing that the senses separately produced are distinct (from the atman) and also their rising and setting, does not grieve.
+
+Shankara’s Commentary:
+Com.—How is he to be known and what avails it to know him are explained. Of the senses, such as the ear, etc., separately originating from their causes, the akasa, etc., for perceiving their respective objects, knowing their distinctness, i.e., dissimilarity of their nature to the nature of the atman extremely pure, untainted, and all intelligence; and also the rising and setting, i.e., the creation and absorption of the senses, to depend on the waking and sleeping states and that the atman has neither beginning nor end, the intelligent man does not grieve. The eternally identical nature of the atman never changing, there can be no cause of grief. So also another sruti says ‘The knower of the atman crosses grief.’
+</details>
+
 <details open><summary>मूलम्</summary>
 
 इन्द्रियाणां पृथग्भावमुदयास्तमयौ च यत् ।
@@ -1842,6 +3413,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V07_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The Self, in relation to which the dissimilarity of the senses has been pointed out, is not to be realised outside, for It is the inmost Self of all. How can that be? This is being said:
+
+The sense-objects, belonging to the same class as they do with the senses, are understood to be enumerated by the mention of the senses. The rest is as before (Ka. I.iii.10). By the word sattva, the intellect is referred to here.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+7. Beyond the senses is the mind; higher than the mind is the intellect; above the intellect is the great atman; higher than the mahat is Avyaktam.
+
+Shankara’s Commentary:
+Com.—As the senses have been stated to be distinct from the atman, he cannot be externally perceived; because he is the internal principle of all. How it is so, is explained. Beyond the senses, is the mind, etc., As arthas (rudiments) here are of the same class with the senses, they are included in the word Indriya. The rest as previously explained. The word saiva here denotes ‘intellect.’
+</details>
+
 <details open><summary>मूलम्</summary>
 
 इन्द्रियेभ्यः परं मनो मनसः सत्त्वमुत्तमम् ।
@@ -1859,6 +3445,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V08_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Avyaktāt tu paraḥ puruṣaḥ, Puruṣa is superior to the Unmanifested; and He is vyāpakaḥ, pervasive—for He is the source of all pervasive things such as space etc.; aliṅgaḥ—liṅga derivatively means that sign through which anything is comprehended, i.e. intellect etc.—He who has not that liṅga, intellect etc., is indeed aliṅga; that is, He who is devoid of all worldly attributes; eva, indeed. Yaṃ jñātvā, having known whom—from the teacher and the scriptures; jantuḥ, a man; mucyate, becomes freed—even while living—from the bondages of the heart, such as ignorance etc.; and when the body falls, he gacchati amṛtatvam ca, attains immortality as well. This part is to be construed with the earlier thus: He, the aliṅgaḥ (incomprehensible) paraḥ (supreme) Puruṣa, by knowing whom a man becomes free and attains immortality, is superior to the Unmanifested.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+8. Beyond the Avyaktam is Purusha, all-pervading and devoid of linga (indicative mark), whom knowing the mortal is freed and attains immortality.
+
+Shankara’s Commentary:
+Com.—Beyond the Avyaktam is Purusha all-pervad-ing, being the cause of all akasa, etc., which is all-pervading. Devoid of linga ] that by which anything is reached (known) is linga such as intellect, etc. That does not exist in him; so he is devoid of linga. The meaning in effect is devoid of all the attributes of samsara. Him knowing, both from the preceptor and the sastras, the mortal, even during life, is freed from the knots of the heart, such as ignorance, etc., and even when the body falls, attains immortality. This clause is connected with the previous one thus. He is the Purusha beyond the Avyaktam, etc.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 अव्यक्तात्तु परः पुरुषो व्यापकोऽलिङ्ग एव च ।
@@ -1876,6 +3475,20 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V09_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+How can there, then, be any possibility of the vision of the incomprehensible? This is being said:
+
+Asya rūpam, His form—the form of this inmost Self; na tiṣṭhati, does not exist; saṁdṛśe, as an object of vision. Therefore na kaḥ cana, nobody; paśyati, sees, perceives; enam, this Self—that is being considered; cakṣuṣā, through the eyes—i.e. through any of the senses, for the word cakṣuḥ (eye) is used here suggestively for all the senses. How, then, He is to be seen is being said: hṛdā, by that which is in the heart; manīṣā, by the intellect—manīṭ being that which, as the controller, rules (īṣṭe) the mind (manas) characterised by thought. Abhiklṛptaḥ, when (It is) confirmed, i.e. revealed; by that (intellect) which is in the heart and is free from occupation with objects; manasā, through the adequate vision consisting in deliberation; then "the Self can be realised"—this should be supplied to complete the sentence. Ye, those who; viduḥ, know; etat, this, this fact that the Self is Brahman; te, they; amṛtāḥ bhavanti, become immortal.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+9. His form stands not within the fold of vision. None sees him with the eye. By the intellect controlling the mind, and by constant meditation is he revealed. Whoso knows that becomes immortal.
+
+NOTE: Commentary is missing from the book.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 न सन्दृशे तिष्ठति रूपमस्य न चक्षुषा पश्यति कश्चनैनम् ।
@@ -1927,6 +3540,20 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V10_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+How can the ruler in the heart be attained? For that purpose yoga is being inculcated:
+
+Yadā, at the time when; pañca jñānāni, the five senses of knowledge—such as ear etc., which are called jñāna (knowledge) being meant for it; saha manasā, together with the mind, which the senses follow—together with the internal organ (mind) which is (now) weaned away from (its functions of) thinking etc.; avatiṣṭhante, are at rest—in the Self alone, after desisting from their objects; ca buddhiḥ, and the intellect—characterised by determination; na viceṣṭate,footnote{An alternative reading is "viceṣṭati".} does not engage in its own activities; tām, that (state); āhuḥ, they call; paramām gatim, the highest state.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+When the five organs of perception become still, together with the mind, and the intellect ceases to be active: that is called the highest state.
+
+NOTE: Tranlsation and commentary is missing from the book. The alternate translation for the verse presented above is from Swami Paramananda.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यदा पञ्चावतिष्ठन्ते ज्ञानानि मनसा सह ।
@@ -1952,6 +3579,20 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V11_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Manyante, they consider; tām, that state—which is such; viz sthirām indriyadhāraṇām, the steady control of the senses, i.e. keeping the inner and outer organs steady; yogam iti, as yoga (joining)—though in reality it is disjunction, for this state of the yogi consists in the cessation of the contact with all evils, and in this state, indeed, is the Self established in Its own nature, free from the superimposition of ignorance. Bhavati, one becomes; apramattaḥ, unerring—ever careful about the concentration of mind; tadā, at that time—at the very time that one commences yoga, which meaning follows from the implication of the context; for when the intellect etc., cease to function, there can be no possibility of carelessness; therefore the carefulness is enjoined even before the cessation of the activities of the intellect etc. Or since unimpeded vigilance is possible only when the senses are kept steady, it is stated, "One becomes unerring at that time." Why? Yogaḥ hi prabhavāpyayau, for yoga is subject to growth and decay—this is the meaning. Therefore vigilance is needed for avoiding decay.footnote{The sentence "Therefore" etc., follows up the first interpretation, where the Upaniṣad gives an injunction about the need of vigilance, the word, "becomes", being transformed into "should become". The second interpretation—starting with "Or since"—is a statement of fact.} This is the idea.
+
+If Brahman be an object of the activities of the intellect etc., then It should be specifically apprehended as "This is such and such"; and since It cannot be perceived on the cessation of the intellect etc., there being then no instrument for cognition, Brahman should surely have no existence (then). It is a wellknown fact in the world that a thing exists so long as it is within the range of an instrument of cognition, and the contrary one is non-existent. Hence yoga is useless; or Brahman is to be perceived as non-existing inasmuch as It cannot be cognised. This contingency having arisen, this is the reply:
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+This firm holding back of the senses is what is known as Yoga. Then one should become watchful, for Yoga comes and goes.
+
+NOTE: Tranlsation and commentary is missing from the book. The alternate translation for the verse presented above is from Swami Paramananda.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 तां योगमिति मन्यन्ते स्थिरामिन्द्रियधारणाम् ।
@@ -1987,6 +3628,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V12_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+It is true that na eva vācā, neither through speech; na manasā, nor through mind; na cakṣuṣā, nor through eye; nor through the other senses; prāptum śakyaḥ, It is to be attained; i.e. It cannot be attained; still though It is devoid of all attributes, It does exist, since It is known as the root of the universe; for the denial of effects presupposes some existence as their ultimate limit. Similarly, this effect (in the form of the universe) when traced back in ascending order of subtleness, makes one apprised of the idea of existence as its ultimate resort. Even when the intellect is being attenuated through the sublation of objects, the intellect dissolves only as pregnant with a concept of existence. And reason, indeed, is the proof for us in ascertaining the real nature of the existent and the non-existent. If the world had no root, this creation would be filled with non-existence and would be perceived as non-existent. But in fact, this is not so; it is perceived as "existing", just as a pot etc., produced from earth etc., are perceived as permeated with earth. Therefore the Self, the root of the universe, is to be realised as existing. Why? Asti iti bruvataḥ, apart from the faithful one who, following the scriptures, speaks of existence; anyatra, anywhere else—in the one who holds the theory of non-existence, in the one who thinks perversely in this way, "The root of the world, the Self, does not exist; this effect is causeless, and it gets dissolved into non-existence as its end"; katham, how; can tat, that Brahman; upalabhyate, be known? The idea is that It is not perceived in any way.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+12. Not by speech, not by mind, not by the eye, can he be attained; except in his case who says ‘He is,’ how can that be known.
+
+Shankara’s Commentary:
+Com.—If the Brahman could be perceived by the operation of the intellect, etc., it can be specifically apprehended as this or that. When the intellect, etc., cease to act, Brahman which is not cognised, in the absence of the cause of cognition, does certainly not exist; for, it is only when anything is perceived by the instruments of cognition, it is reputed in the world to exist; and the contrary is said to be non-existing; and, therefore, yoga is useless; or, the Brahman not being known should be known as non-existing. If it is thus urged, it is thus replied ‘true not by speech, not by mind, not by the eye, not by other senses, could he be known; still, though devoid of any attributes, being known as the origin of the universe, he certainly exists; for, that into which effects are absorbed must certainly exist; for, here also, this effect traced back in the ascending series of subtlety leads only to the conviction of something as existent (in the last resort).’ The intellect, even in the ultimate analysis of all the objects of perception, is still pregnant with a belief in the existence of something; for, the intellect is our authority in the comprehending of the real nature of existence and non-existence. If the universe had no existing cause, then the effect (the world) being inseparably connected with non-existence would be apprehended as nonexisting. But this is not so; it is perceived as existing only as pot, etc., made of earth, is perceived in combination with earth. Therefore, the cause of the world, the atman, must be known as existing. Wherefore? In any other than him who believes in existence, follows the drift of the agamas and is possessed of faith, i.e., one who argues that there is no atman, the source of the universe, and that all this effect not connected with any cause is absorbed into nonexistence and who thus sees perversely, how can that Brahman be truly known? The meaning is it cannot at all be known.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 नैव वाचा न मनसा प्राप्तुं शक्यो न चक्षुषा ।
@@ -2060,6 +3714,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V13_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Therefore, eschewing the devilish company of those who advance the theory of non-existence, asti iti eva upalabdhavyaḥ, the Self should be realised as existing (i.e. immanent in all)—as productive of effects in which existence inheres, and as having the intellect etc., as Its limiting adjuncts. But when the Self is devoid of all that and is not subject to changes—and effects do not exist apart from their cause, because of the Vedic text, "All modification is mere name, being supported by speech—earth alone is real" (Ch. VI.i.4)—then of that unconditioned, attributeless Self that is free from becoming an object of such concepts as existence and non-existence; tattvabhāvaḥ, the true (transcendental) nature—(bhavati) is revealed. (Tattvabhāvena), in that (truly revealed) form, too—“is the Self to be realised”, this much is to be supplied. The sixth (genitive) case in ubhayoḥ is used to imply selection. Ubhayoḥ, of the two (aspects), again—of the conditioned and the unconditioned, of the aspects of immanence and transcendence; the tattvabhāvaḥ, the real (transcendental) aspect; asti iti eva upalabdhasya, of that very Self which was earlier realised as existingfootnote{The Self which was inferred as existing from the fact of Its being the cause of all the effects that are perceived as existing.} (as immanent), i.e., which was known through the idea of existence called up by the limiting adjuncts that are themselves the effects of an existing entity; that real aspect of that very Self prasīdati, becomes favourably disposed for revealing Itself—i.e. to the man who had realised It earlier as existence; the real aspect being that from which all limiting adjuncts have vanished, which is different from the known and the unknown, is non-dual by nature, and is ascertained by such Vedic texts as, “not this, not this” (Bṛ. II.iii.6, III.ix.26), “not gross, not subtle, not short” (Bṛ. III.viii.8), “in the changeless, bodiless, inexpressible, unsupporting” (Tai. II.vii.1).
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+13. He should be known to exist and also as he really is. Of these two, to him who knows him to exist, his real nature becomes revealed.
+
+Shankara’s Commentary:
+Com.—Therefore, having abandoned the theory of those who argue for non-existence, the atman should be known as existing, as productive of effects and conditioned by intelligence. But when the atman is devoid of that and subject to no modification (an effect has no existence independent of the cause); as the sruti says ‘a modification is a mere matter of speech and name; that it is mud is alone true,’ then, is the true nature of the atman unconditioned, devoid of indicative marks, and incapable of being thought of, as existent or non-existent. In that nature also, ‘the atman should be known’ follows. Of these two] of the conditioned and the unconditioned, i.e., known as existence and its true nature; the genitive case has the froce of Nirdharana, i.e., determining; of the atman previously known as merely existent] of the atman known by the belief in its existence produced by its limitations, i.e., its perceived effects. Afterwards, the real nature of the atman subject to no condition, different from both the known and the unknown, i.e., the manifested universe and the prakriti, one without a second, and indicated by the srutis ‘ not this, not that, etc.,’ ‘not gross, not subtle, not short ‘in the invisible, bodiless, supportless, etc.,’ faces him who had previously realised it as existent.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 अस्तीत्येवोपलब्धव्यस्तत्त्वभावेन चोभयोः ।
@@ -2087,6 +3754,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V14_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Of the man who has realised the supreme Reality, yadā, when; sarve kāmāḥ, all desires; pramucyante, fall off, are broken to pieces; owing to the absence of anything else to be desired; ye, the desires which; hṛdi śritāḥ, clung to the heart; asya, of that man of knowledge, before his enlightenment—the intellect, and not the Self, being the seat of the desires, which fact is also supported by another Vedic text—“desire, thought, (doubt, etc., all these are but the mind)” (Bṛ. I. v. 3); atha, then; he who was before enlightenment martyaḥ, mortal, amṛtaḥ bhavati, becomes immortal, after enlightenment—by virtue of the elimination of death constituted by ignorance, desire, and deeds; death, which causes departure, having been destroyed, there remains no possibility of departure, and hence atra, here itself; owing to the cessation of all bondage, like the blowing out of a lamp, samaśnute brahma, (he) attains Brahman, i.e. (he) becomes Brahman Itself.
+
+When again, the desires will be totally uprooted? This is being said;
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+14. When all desires clinging to the heart of one fall off, then the mortal becomes immortal and here attains Brahman.
+
+Shankara’s Commentary:
+Com.—When of the person thus seeing the truth, all desires, which were clinging to the intellect of the knower before he attained the knowledge, fall off from want of anything else to be desired (for intellect and not the atman is the seat of desires, and also from another sruti which says desire, volition, etc.), then the mortal (he was so before he attained the knowledge), subsequently to the acquisition of knowledge, becomes immortal, death consisting in ignorance, desire and karma being destroyed, and becomes Brahman even here (there being no necessity of going, death resulting in a going having been destroyed) like fire extinguished, all bondage being destroyed.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यदा सर्वे प्रमुच्यन्ते कामा येऽस्य हृदि श्रिताः ।
@@ -2112,6 +3794,23 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V15_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Yadā, when; sarve granthayaḥ, all the knots—i.e. all concepts arising from ignorance, that bind one fast like knots; hṛdayasya, of the intellect; prabhidyante, get shattered, are destroyed; iha, here—even while a man is living.
+
+The concepts arising from ignorance are, "I am this body", "This wealth is mine", "I am happy and unhappy", etc. When the bondages of ignorance are destroyed by the rise of the opposite knowledge of the identity of the Self and Brahman, in the form, "I am Brahman indeed and am not a transmigrating soul", then the desires originating from the knots become totally eradicated. Atha martyaḥ amṛtaḥ bhavati, then a mortal becomes immortal. Etāvat hi, this much only is—there should not be any anticipation that there is more; anuśāsanam, the instruction; the expression, "of all the Upaniṣads", should be supplied to complete the sentence.
+
+By asserting, "He attains Brahman here" (Ka. II. iii. 14), it has been declared that there is no going for an enlightened man for whom all the knots of ignorance become destroyed on the realisation of the identity of the Self with the all-pervading and absolutely attributeless Brahman, and who becomes Brahman even while living, which fact is also supported by another Vedic text: "Of him the organs do not depart. Being but Brahman he is merged in Brahman" (Bṛ. IV. iv. 6). But for those who are not much advanced in the knowledge of Brahman, who are engaged in other kinds of knowledge (i.e. in worship and meditation), and who are fit for the world of Brahmā, as also for those others who are the opposite of these and are fit for worldly existence, this particular kind of path is stated with a view to eulogising the superior result of the knowledge of Brahman that is being treated here. Moreover, the knowledge of Fire had been questioned about and was imparted. The process of the attainment of the fruit of that knowledge has also to be described. Hence this verse is begun. As to that,
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+15. When here all the knots of the heart are sundered, then the mortal becomes immortal. Thus, much, the instruction.
+
+Shankara’s Commentary:
+Com.—When again, the up-rooting of all desires takes place is explained. When all the ties of the heart of one, while yet alive, i.e., all the modifications of the intellect due to ignorance which are in the nature of fast-bound knots are destroyed; when the ties of the heart, i.e., such as the beliefs ‘I am this body,’ ‘this is my wealth,’ ‘I am happy or miserable,’ etc., are destroyed by the rise of the contrary belief in the identity of the Brahman and the atman, in the form ‘I am certainly Brahman not subject to Samsara’ the desires which originate in those ties are destroyed to their very root; then the mortal becomes immortal. Thus much alone—the doubt that there is more should not be raised—is the instruction. Of all the Vedantas’ should be supplied to complete the sentence,
+</details>
+
 <details open><summary>मूलम्</summary>
 
 यदा सर्वे प्रभिद्यन्ते हृदयस्येह ग्रन्थयः ।
@@ -2129,6 +3828,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V16_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The nerves that issue out of the heart of a man are śatam, a hundred in number; ca ekā, and one—called suṣumṇā. Tāsām, of these; ekā, the one—the suṣumṇā; abhiniḥsṛtā, goes out, by piercing through mūrdhānam, the head. At the time of death one should bring one's mind under control through that (suṣumṇā) nerve, and get it concentrated in the heart. Tayā, through that nerve; ūrdhvam āyan, going up—along the Path of Sun (uttara-mārga); one eti, attains; amṛtatvam, immortality—which is relative because of the Smṛti, "The place (i.e. Brahmaloka) that lasts till the absorption of all the elements (i.e. cosmic dissolution) is called immortality" (Viṣṇu Purāṇa, II. viii. 97). Or—after having enjoyed incomparable pleasures, abounding in the world of Brahmā, he attains immortality, in the primary sense of the word, along with Hiraṇyagarbha (Brahmā), in due course of time. Viṣvak anyāḥ, the other nerves that branch out (otherwise), in different directions, become the causes utkramaṇe, for death, i.e. for the attainment of the worldly state alone.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+16. A hundred and one are the nerves of the heart. Of them, one has gone out piercing the head; going up through it, one attains immortality; others at the time of death lead different ways.
+
+Shankara’s Commentary:
+Com.—It has been stated that there is no going; for, the knower who has attained the knowledge that the atman is the all-pervading Brahman devoid of all attributes and who has untied all the knots due to ignorance, &c., and who has become Brahman even while alive; because, says the sruti ‘ he attains Brahman here’ and also says another sruti ‘ his pranas do not go out.’ ‘Being Brahman, he attains Brahman; but, for those who attain Brahmaloka by the knowledge of the lower Brahman and by other kinds of worship and for those of an opposite kind who whirl in samsara this special way is pointed out, with a view to eulogise the fruits of the knowledge of the higher Brahman now treated of; moreover, the knowledge of the agni has been made the subject of a question and a reply and this mantra is begun also for the purpose of stating the process by which the fruit of that knowledge is attained. Here, nerves, one hundred in number, and one other named sushumna branch out from the heart of man. Among them, the one named sushumna has gone out piercing the head. At the moment of death, one should control the atman in the heart and make it join that nerve, nadi; going up by that nerve, one goes through the orb of the sun and attains relative immortality; according to the smriti permanency till the absorption of the elements is spoken of as immortality; or, he attains absolute immortality along with Brahma, in due course of time, having enjoyed incomparable pleasures in the Brahmaloka. At the time of death, the other nerves travel diverse ways, i.e., they become the cause of one, being born again in samsara alone.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 शतं चैका च हृदयस्य नाड्यस्तासां मूर्धानमभिनिःसृतैका ।
@@ -2148,6 +3860,21 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V17_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Now concluding the purport of all the cantos the Upaniṣad says:
+
+Aṅguṣṭhamātraḥ puruṣaḥ antarātmā sadā janānām hṛdaye, in the heart as related to men; saṁniviṣṭaḥ—all this is as has been already explained (Ka. II.i. 12-13). Tam, Him; pravṛhet, one should raise, should pull out, should separate; svāt śarīrāt, from one's own body. Like what? That is being said: Dhairyeṇa, unerringly; iṣīkām iva muñjāt, like a stalk from the Muñja grass, that is inside it. Vidyāt, one should know; tam, that thing—the absolute Consciousness as drawn out from the body—to be śukram amṛtam as pure and immortal—to be the Brahman previously described. The repetition (of "Him one", etc.), as also the word iti, is to show that the Upaniṣad is concluded.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+17. The Purusha of the size of a thumb, the internal atman, is always seated in the heart of all living creatures; one should draw him out from one’s own body boldly, as stalk from grass; one should know him as pure and immortal; one should know him as pure and immortal.
+
+Shankara’s Commentary:
+Com.—Now the sruti says this, for the purpose of concluding the drift of all the vallis. The Purusha of the size of a thumb, the internal atman, as previously explained, is seated in the heart of all men. One should draw him out, i.e., separate him from one’s own body; ‘like what’ is explained. As the stalk within the grass, from the grass boldly with self-composure. Him, so drawn out from the body, one should know as Brahman previously described, pure, immortal and mere intelligence. The repetition and the use of the particle ‘iti’ are to show that the Upanishad ends here.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 अङ्गुष्ठमात्रः पुरुषोऽन्तरात्मा सदा जनानां हृदये संनिविष्टः । तं स्वाच्छरीरात्प्रवृहेन्मुञ्जादिवेषीकां धैर्येण ।
@@ -2157,6 +3884,25 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V18_B01)  
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Now this conclusion of the purport of the story is being stated with a view to eulogising the knowledge:
+
+Naciketā, labdhvā, having attained—from Death, through the granting of boons; mṛtyuproktām etāṁ vidyām, this knowledge of Brahman imparted by Death—as stated above; yogavidhiṁ ca kṛtsnam, and the process of yoga in its entirety, i.e. together with all its accessories and results. What happened to him after that? Brahmaprāptaḥ abhūt, (he) attained Brahman, i.e. became free. How? By having already become virajaḥ, free from virtue and vice, (and) vimṛtyuḥ, free from desire and igorance, through the acquisition of knowledge. Not only Naciketā, but anyaḥ api, anyone else, too—becomes like Naciketā a knower of Brahman by attaining the Self, existing in the context of the body, as the innermost reality in Its absoluteness, and not in any other form—other than the indwelling Self. He who knows adhyātmam eva, the Self, that exists in the context of the body—in the manner as described; who is an evam-vit, a knower of this kind, "he, too, having become virajaḥ (free from virtue and vice), becomes vimṛtyuḥ (free from desire and ignorance)—by knowing Brahman”—this (sentence) is to be added to complete the idea.
+
+This valedictory prayer is uttered with a view to removing all faults incurred by the disciple and the teacher through lapses resulting from inadvertence during the course of acquiring or imparting the knowledge:
+
+Avatu, may He protect; saha nau, both of us together—by revealing the real nature of knowledge. Who? That supreme God Himself who is revealed in the Upaniṣads. Besides bhunaktu, may He protect, saha nau, both of us together—by revealing the result of that knowledge. Karavāvahai, may we both accomplish; saha, together—jointly indeed; vīryam, the power—originating from knowledge. Moreover, let adhītam, the lesson; tejasvinau (is to be construed as tejasvinoḥ), of us two who are of sharp intellect (be befitting for us)—let what has been studied by us be well studied. Or the meaning is: Let nau adhītam, what has been studied by us two—be, very tejasvi, potent, invigorating. Mā vidviṣāvahai, may we not two cavil at each other—i.e. may we not entertain that antagonism subsisting between a disciple and his teacher owing to defects in study and teaching that originate from unwitting lapses. Śāntiḥ, śāntiḥ, śāntiḥ, peace, peace, peace—this repetition three times is to avert all evils.footnote{On the three planes—physical, natural, and supernatural} Om.
+</details>
+
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+18. Nachiketas then having acquired this knowledge imparted by Death and also all the instruction about yoga, attained Brahman, having become free from taint and death; so does another also, who thus knows the nature of the atman.
+
+Shankara’s Commentary:
+Com.—This conclusion of the story intended to eulogise knowledge is now stated. Nachiketas having obtained from Death by the granting of boons, the knowledge of the Brahman imparted as above said and also all the instruction about yoga with its fruits, attained Brahman, i.e., became immortal. How? Being already freed from vice and virtue and from desire and ignorance. Not merely Nachiketas alone but even another who like Nachiketas, knows the atman and realizes its true nature unconditioned and within all, and not its form which is not within all. Who knows the nature of the atman, as thus stated, such knower also; ‘being untainted becomes deathless, by attaining Brahman’ should be supplied to complete the sentence.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 मृत्युप्रोक्तां नचिकेतोऽथ लब्ध्वा विद्यामेतां योगविधिं च कृत्स्नम् ।
@@ -2166,6 +3912,18 @@ Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=K
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kathaka-bhashya/2/AK/?u=Ka_C02_S03_V19_B01)  
+<details><summary>Sitarama Sastri (यान्त्रिक-पाठः)</summary>
+
+19. Let Him protect us both; let us exert together may what we study be well studied; may we not hate.
+
+Om! Peace! Peace! Peace!
+
+Shankara’s Commentary:
+Com.—This santi (expiatory prayer) is stated here for the purpose of removing all faults incurred by the disciple and preceptor, in the course of receiving, and imparting knowledge respectively, and caused by dereliction of rules due to oversight or excitement. Let him protect us both by illumining the nature of knowledge. Who? He alone, the Lord of all, revealed by the Upanishads. Again, let him protect us both, by revealing the fruits of such knowledge. Let us together acquire the strength produced by knowledge. Moreover, may what is studied by us, who are bright, be well studied! Or may what is studied, i.e., acquired by study, by us, be very potent! May we, disciple and preceptor, never hate each other, owing to blame incurred by us, by improper recital or instruction due to oversight! The repetition three times of ‘Peace,’ as ‘Peace! Peace! Peace!’ is for averting all evil. The word Om is to show that the Upanishad ends here.
+
+Here ends the Kathopanishad.
+</details>
+
 <details open><summary>मूलम्</summary>
 
 सह नाववतु । सह नौ भुनक्तु । सह वीर्यं करवावहै । तेजस्विनावधीतमस्तु मा विद्विषावहै ॥ १९ ॥

@@ -47,6 +47,11 @@ title = "०१ शीक्षा-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+(For translation etc see I.i. and II i)
+</details>
+
 <details><summary>मूलम्</summary>
 
 यस्माज्जातं जगत्सर्वं यस्मिन्नेव प्रलीयते ।  
@@ -804,6 +809,11 @@ title = "०१ शीक्षा-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The chapter "On the Science of Pronunciation" is begun, so that there may not be any slackness in the effort involved in the recital of the text; for the comprehension of meaning plays a prominent part in the Upaniṣad.footnote{Comprehension of meaning is dependent on proper pronunciation; and slackness in effort refers to errors in pronunciation.} Śīkṣā (derivatively) signifying that through which something is learnt, is the science of pronunciation of letters etc. Or from the (derivative) implication of those things that are learnt, śīkṣā means the letters etc. Śīkṣā is the same as śikṣā, the lengthening (of i) being a Vedic licence. That śīkṣām, science of pronunciation; vyākhyāsyāmaḥ, we shall explain—(derivatively meaning) we shall speak (khyāsyāmaḥ) clearly (vi) and fully (ā). This form of the verb, signifying, as it does, the revelation of the activity (of the organ of speech), is derived from the root cakṣiṅ which optionally changes into khyā, and is preceded by vi and ā. Now the varṇaḥ, alphabet, consists of a etc. The svaraḥ, accent, is udātta (elevated) etc. (svaritaḥ, pitched; and anudātta, unaccented). The mātrāḥ, measures (the times required to pronounce), are short etc. Balam, emphasis, is a kind of effort (in pronunciation). Sāmaḥ is uniformity—a medium mode of pronunciation of letters. Santānaḥ is the same as saṁhitā i.e. juxtaposition (conjoining of the letters etc.). This is, indeed, what is to be taught. The chapter in which śikṣā occurs is the śīkṣādhyāyaḥ. Iti, thus, uktaḥ, is spoken. The conclusion with the word, uktaḥ, is for the sake of making the way clear for what follows.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अर्थज्ञानप्रधानत्वादुपनिषदः ग्रन्थपाठे यत्नोपरमो मा भूदिति शीक्षाध्याय आरभ्यते -
@@ -920,6 +930,475 @@ title = "०१ शीक्षा-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Now is being stated the esoteric meditation on the saṁhitā (conjoining of letters). There, again, may the yaśaḥ, fame—that is prayed for as a reward for the full knowledge of the esoteric meditation on the saṁhitā etc.; come saha, simultaneously; nau, to us both--to the teacher and the taught. And the brahma-varcasam, spiritual pre-eminence, splendour, that results from it, may that, too, occur saha, simultaneously; nau, to us both. This is an expression of a prayer on the part of the pupil. For in the case of a pupil a prayer is appropriate, since his aspiration still remains unrealised. But this is not a prayer of the teacher, as he has gained the desired consummation. For a teacher is called so when his aspiration is fulfilled.
+
+Atha, after this, after the codification of the science of study; since the intellect that is too much occupied with (verbal) texts cannot easily be led to the domain of comprehension of meaning, ataḥ, therefore; vyākhyāsyāmaḥ, we shall state; upaniṣadam saṁhitāyāḥ, the Upaniṣad, i.e. meditation, with regard to the saṁhitā (conjoining of letters)—a subject that is closely related to the (verbal) text itself; pañcasu adhikaraṇeṣu, under five headings—through five means or subjects of knowledge. Which are they? They are being enumerated; adhilokam, the meditation that refers to the worlds; similarly, adhijyautiṣam, meditation concerning lights; adhividyam, meditation concerning knowledge; adhiprajam, meditation concerning progeny; adhyātmam, meditation concerning the body.footnote{As one thinks of an image as Viṣṇu, so one can think of the different factors in a juxtaposition as the deities that reside over them, the meditation being on the deities and not on the things that are enumerated under the five categories.} The people versed in the Vedas, ācakṣate, speak of; tāḥ, these ones—these meditations concerning five subjects—as mahāsaṁhitāḥ, great juxtapositions—they being great, since they relate to great things like the world, and being saṁhitās (juxtapositions) as well. Atha, now then; from among all these, as they are presented seriatim, adhilokam, the meditation with reference to the worlds, is being stated. The word atha is used everywhere to show the order (of meditation). Pṛthivī, the earth, is; pūrvarūpam, the earlier form, the earlier letter; this amounts to saying that one should think of the first letter, occurring in a juxtaposition, as the earth. Similarly, too, the uttararūpam, the last letter; is dyauḥ, heaven. Ākāśaḥ, sky (or space) is sandhiḥ, the middle one, between the first and the last letters, since in it the first and last forms get united.
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+The three divisions of the Taittirīya Upaniṣad.
+The Taittirīya-Upaniṣad is threefold—Sāṃhitī, Vāruṇī, and Yājñikī. The Upaniṣad as made up of the first prapāṭhaka or lecture is called Sāṃhitī, because the study of Saṃhitā forms a part of it. Varuṇa being the propagator of the traditional lore of Brahmavidyā embodied in the second and third lectures, the Upaniṣad which is made up of the two lectures is called after him. In the fourth lecture Mantras which are used in Yajñas or sacrificial rites are also mentioned, and therefore the Upaniṣad as made up of this lecture is called Yājñikī. Of these three, the chief is the Vāruṇī, inasmuch as therein is expounded the Brahmavidyā which is the direct means to man’s summum bonum, viz., the attaining of Brahman.
+
+Why Sāṃhitī-Upaniṣad should come first.
+It should not be objected that, as the chief of the three, the Vāruṇī-upaniṣad should be first read. For, to acquire the necessary qualification to study the chief one, the Sāṃhitī-Upaniṣad should be read first. By karma or Vedic ritual, no doubt, the seeker of knowledge has attained the necessary qualification for wisdom as well as a craving for wisdom; still, concentration or one-pointedness of mind cannot be brought about by works. On the other hand, owing to the multiplicity of activities, there will be a greater tendency to wander away from the one point of study. The Kaṭhas declare that concentration or one-pointedness of mind is essential for an intuitive realisation, in the following words: “By subtle seers alone, with a sharp and subtle mind, is He beheld.[1]
+
+This one-pointedness of mind is produced by a practice of dhyāna, meditation. Hence the aphorisms of Patañjali describing the nature of Yoga and the means thereto:
+
+“Yoga is the suppression of the transformations of the thinking principle.”[2]
+
+“Their suppression is secured by abhyāsa (practice) and vairāgya (non-attachment)[3]
+
+Wherefore it is but right that, for a practice of dhyāna or meditation, the Saṃhitā-Upaniṣad should come first.
+
+[1]:
+
+Kaṭha-Upa. 3-12.
+
+[2]:
+
+Op. cit 1-2.
+
+[3]:
+
+Op. cit 1-12
+
+Devas place obstacles in men’s way to Brahmavidyā.
+There is a popular saying that many are the obstacles which beset the way to a good end. On our way to Brahmavidyā, especially, there are possibly many obstacles placed by Devas. It is therefore necessary to endeavour to remove those obstacles. We learn from the following passage of the Bṛhadāraṇyaka-upaniṣad that Devas throw obstacles in the way to Brahmavidyā:
+
+“Now whoever worships the Devatā as separate, regarding ‘He is separate, I am separate,’ he knoweth not. As a a cow (is to us), so is he to Devas. Just as many cows feed one man, so every one man feeds all Devas. When one cow alone is taken away, it is unpleasant; how much more so if many are taken away! Therefore Devas do not like that men should know.”[1]
+
+The passage maybe explained as follows:—Men are of two classes,—those who know Brahman, and those who resort to works. That he who knows Brahman becomes all has been declared in the preceding passage in the words “He who knows thus etc.”[2] Not even Devas can throw obstacles in the way of a man becoming all when he knows the real nature of Brahman. For the man that knows Brahman becomes the Ātman—the very Self—of those Devas, as declared in the same Upaniṣad in the following words:
+
+“And Devas cannot, verily, make him powerless; he becomes their very self indeed.”[3]
+
+Having thus spoken of the knower of Brahman attaining the summum bonum, the Upaniṣad proceeds to shew the contrary result in the case of him who has no such knowledge, in the words “now whoever worships Devatā as separate” etc. Now, i.e., after describing the glory of Brahmavidyā, the power of avidyā or ignorance is going to be described. He who worships the Divine Being as distinct from himself, thinking that the Divine Being, the object of worship, is distinct from himself and that the worshipper himself is distinct from the Divine Being,—the worshipper, thus seeing a difference, knows not his own glory of being himself Brahman. Just as an animal,—an elephant or a horse,—not aware of its own superior strength, comes under the control of men who are inferior in strength, so does the ignorant worshipper come under the control of Devas. As many cattle—cows, sheep, horses, bulls, buffaloes etc.—subserve the happiness of a single man, each by an appropriate service such as yielding milk, carrying loads etc., so every individual who is ignorant subserves the happiness of Agni, Sūrya, Indra and other Devas by way of offering to them sacrificial oblations, and so on. Accordingly, with reference to Devas, every individual man stands in the place of all animals. A person, for instance, who owns many cattle will be put to much pain when even a single animal is carried away by a thief or a tiger: how much more so when many are carried away! Therefore Devas are put to much pain when men realise the identity of the Self and Brahman. Since the Veda itself thus declares that it is quite contrary to the wishes of the Devas that men should acquire Brahmavidyā, it is quite possible that Devas may place obstacles in the way of men who wish to acquire Brahmavidyā.
+
+This has been clearly stated in the Vārtikasāra as follows:
+
+“Without knowing the true nature of his own Self, a man works to nouṛṣ external Devas by sacrifices, gifts and other rites, as a bull works for a merchant. A man, though owning many cattle, yet suffers much pain when a single animal is stolen away. When the human animal,—constituting almost the whole property of Devas,—is carried away by the thief of Brahmavidyā, all Devas are put to much pain. Thus it will be painful to Devas if men should know the identity of the Self and Brahman, and therefore they obstruct the growth of wisdom. Accordingly we find even sannyāsins taking to a vicious course of life, being thrown off their guard, with the mind turned towards external objects, bent upon quarrelling,—all this because their hearts are poisoned by Devas.”
+
+Like Devas, even Ṛṣis and others are obstructors. This also has been declared in a passage in the Bṛhadāraṇyaka-upaniṣad, which is briefly explained in the Vārtikasāra as follows:
+
+“Identifying himself with a caste and a religious order, he who knows not the Truth, with his mind turned outward, forms the support of all creatures from Devas down to ants. The householder nouṛṣes all,—nouṛṣes Devas by worshipping and offering oblations to them, nouṛṣes Ṛṣis by studying Vedas, Pitṛs by Śrāddha rites, men by gifts of food and clothing and houses, cattle by grass and water, dogs and birds by the leavings and seeds of grain. Since no one does an act of good who has not been won by karma, the householder must have been acquired by Devas, etc., by their own karma. Devas and others always wish safety as much to the householder, who does good to them, as to their own bodies, acquired as they both alike are by their own karma. Neglect of works is the result of acquiring a knowledge of truth; and it is a great peril to which the householder is subject. This peril, indeed, cannot be averted by Devas and all. Neglect of works from sickness or languor is not a permanent loss, since man may do them afterwards. Accordingly, Devas and others thwart man’s attempts to attain wisdom lest his knowledge of the real nature of Brahman may deprive them of their whole property.”
+
+The same truth is expressed by the Kaṭhas in the following words:
+
+“Of whom the many have no chance to even hear, whom many cannot know though they have heard”[4]
+
+And our Lord has stated the same truth in the following verse:
+
+“Among thousands of men one perchance strives for perfection. Even among those who strive and are perfect, only one perchance knows Me in truth.”[5]
+
+Mantra for the removal of those obstacles.
+Since many obstacles lie in the way of man’s highest aspiration, a mantra to be recited for their overthrow is given in the opening section of the Saṃhitā-upaniṣad. But this mantra is not given at the commencement of the karma-kāṇḍa or ritualistic section, because performance of rites is desired even by the Devas and others and therefore no obstacles will lie in the way. It may perhaps be urged that all obstacles to wisdom have been removed by the performance of sacrificial works and gifts enjoined in the former section. We admit that it is true. But there may still exist some other obstacles which are removable by a recitation of this mantra. Want of relish for knowledge is the first obstacle, and this is the result of the great sins accumulated in the past as has been declared in the Purāṇa in the following words:
+
+“Wisdom-worship is not relishing to men of great sins; on the other hand, wisdom-worship even looks very repulsive in itself.”
+
+And those great sins are removed by sacrificial rites and gifts calculated to create a taste for knowledge of Brahman. It is this relish which is spoken of as vividiṣā, desire to know. That it is produced by sacrificial rites, etc., is declared in the following words:
+
+“Him do the Brāhmaṇās seek to know by sacrifice, by gifts, by the austerity of restricted food.”[6]
+
+Though the sacrificial rites, etc., when performed with a view to their immediate specific results lead to enjoyments, to samsāra or mundane life, still it stands to reason that when dedicated to the Lord they remove the great sins which obstruct the growth of wisdom. Hence the words of the Lord:
+
+“He who does actions, placing them in Brahman, abandoning attachment, is not tainted by sin as a lotus-leaf by water.”[7]
+
+And a sign of this extinction of sin is freedom from all attachment. Accordingly it has been said in the Naiṣkarmya-Siddhi,
+
+“The mind getting purer by works dedicated to the Īśvara manifests non-attachment for the region of Brahmā and the like, and then it is perfect in purity.”[8]
+
+In the Śreyomārga, too, it is said:
+
+“Man’s conviction of the worthlessness of all this mundane existence from Brahmā down to plant marks the ripening of his acts dedicated to the Divine Being, the Antaryāmin, the Indwelling Regulator.”
+
+Though the obstacle which has caused a dislike for knowledge has been removed on attaining vairāgya (nonattachment), still many obstacles may lie in the way of upā-sana (contemplation)—otherwise spoken of as yoga—by which the mind becomes one-pointed. They are enumerated by Patañjali as follows:
+
+“Disease, dullness, doubt, carelessness, sloth, worldly-mindedness, misconception, missing the point, and unsteadiness are the causes of the mind’s distraction and they are the obstacles.”[9]
+
+What diseases are is well-known. Dullness consists in the mind being unfit for work. Owing to a preponderance of tamas the mind does sometimes become unfit for work. Doubt is the absence of a determinate knowledge as to the object of contemplation. Carelessness is the occasional neglect of contemplation. Sloth is indifference, a tendency to procrastinate. Worldly-mindedness is the absence of vairāgya or non-attachment. Misconception is the false notion as to the nature of the object of contemplation. Missing the point is marked by the absence of a continuous progress through higher and higher stages in the concentration of mind. Unsteadiness consists in engaging in contemplation at one time, in sacrificial rites and gifts at another, in trade or agriculture yet again, and so on.
+
+Here follows the mantra which has to be recited for the removal of obstacles on the path of yoga:
+
+1. Om. May Mitra be propitious to us, and Varuṇa propitious be; may Aryaman propitious be to us; propitious be Indra and Bṛhaspati to us; to us propitious may Viṣṇu of vast extent be.
+
+Mitra is the Devatātman,[10]—the Shining One, the Intelligence, the Self identifying Himself with, and manifesting Himself as, day and prāṇa or upward current of life-breath. Varuṇa is the Intelligence concerned with night and apāna or downward current of life-breath, Aryaman with the eye and the sun, Indra with strength, Bṛhaspati with speech and buddhi or intellect, Viṣṇu with the feet. These and others are the Devatās working in the individual organism.[11]
+
+May all these Devatās be propitious to us. It is only when these are propitious to us that wisdom can be studied[12], retained in memory and imparted to others without any obstacle. Hence the prayer to them to be propitious.
+
+Viṣṇu is said to be of vast extent because in His incarnation as Trivikrama his feet were very extensive. Or it may be explained thus: Mitra and other Devatās or Intelligences who identify themselves with, and function through, prāna and other detached members of the bodily organism have been mentioned. The Virāj-Puruṣa who identifies Himself with, and functions in, the whole organism has yet to be mentioned. He is said to be of vast extent because He pervades all, having the whole Brahmāṇḍa for his body. Thus the Devas working severally in the whole body and its members have been invoked to bless the student by way of removing all obstacles.
+
+2. Bow to Brahman! Bow to Thee, Vāyu! Thou art indeed Brahman perceptible. Thee indeed will I declare Brahman perceptible. The right will I declare; and I will declare the true. May That protect me; may That protect the teacher. Me may That protect; may It protect the teacher.
+
+The seeker of Divine Wisdom bows to Vāyu and declares Him as Brahman for the mitigation of all troubles in the way of acquiring Brahmavidyā, since on Him depend the fruits of all actions. To Brahman, i.e., to Vāyu, I make this bow.—Here Vāyu himself is addresed Brahman.—Moreover, since Thou art Brahman immediate, when compared with the external organs of sensation such as the eye, I shall declare Thee Brahman perceptible.
+
+As Sūtra,—or Cosmic Life, Energy and Intelligence,—Prāṇa is no doubt remote. But the individualised Prāṇa or Vitality in the heart is present to everybody’s consciousness and is therefore immediate when compared with the eye etc., whose existence can only be inferred from the fact of colour etc., being perceived and which are therefore remote. Prāṇa is spoken of as Brahman perceptible, since in breathing the body expands (the root ‘bṛh’ means to expand). Though not the very Brahman, Prāṇa is addressed as such just in the same way that the gate-keeper of a king’s palace is addressed as king to get a ready admission. Prāṇa is the gate-keeper as it were of Brahman in the heart. The seeker of liberation who wishes to see Brahman addresses Prāṇa as Brahman with a view to praise the Intelligence func tioning in the vitality.—(A).
+
+Since the right— i.e., that which, by buddhi or intellect, is determined as right, as having been taught in the scriptures, and so constituting our duty—depends upon Thee, I will declare Thee to be the right. The right thing when executed in speech and by the body constitutes the true. Since this execution, too, depends upon Thee, I shall declare Thyself to be the true. May That, that Brahman who is called Vāyu, by me thus praised, protect me, the seeker of wisdom; and may the same Brahman protect the teacher by way of granting him power to teach.—The repetition of “May That protect,” etc., shows earnestness.
+
+Now, he bows to the Supreme Brahman who impels all these Devas,—as their Antaryāmin, as the Ruler indwelling them all,—in the words “Bow to Brahman.” Brahman as the Sūtra, endued with jñāna-śakti and kriyā-śakti, with the powers of intelligence and force, holds in their places all beings of life that put on the body of Vāyu, as declared in the following passage:—
+
+“Vāyu verily, O Gautama, is that Sūtra; by the Sūtra, verily, O Gautama, by Vāyu is this world and all beings are woven.”[13]
+
+Accordingly the student bows to Vāyu also. Now, the Antaryāmin is not addressed in the second person, inasmuch as He is out of sight, being known only through the scriptures and inference. As the Sūtrātman, however, i.e. as Vāyu, Brahman is known through the sense of touch. This very idea is clearly set forth in the words: “Thou art indeed Brahman perceptible.” Because Brahman, manifested through the upādhi or medium of Vāyu, is perceptible to the senses, the student says: I shall—in the sequel, in the passages treating of upāsana or contemplative worship—declare Thee, indeed, as Brahman fit for Sākṣātkāra or direct perception. It is, indeed, the Conditioned Brahman who after a long practice of contemplation can be directly perceived in the form in which He has been contemplated. Accordingly the Chhandogas read in the Śāṇḍilya-Vidyā as follows:
+
+“(He attains to the Īśvara’s state) who feels certain that ‘departing hence, I shall attain to Him,’ and to whom there is no doubt.”[14]
+
+The Vājasaneyins also declare “Becoming the Deva, he is absorbed in the Devas.”[15] ‘Becoming the Deva’ means, the Sākṣātkāra or immediate realisation of the Deva in this very birth. ‘To be absorbed in the Devas’ means to become the Deva himself after death. Wherefore, there is nothing untrue in what I am going to declare in the sequel. On the other hand, I am declaring a real fact when I say that ‘Thou art Brahman perceptible.’ ‘To declare the right’ is to contemplate in the mind of a real fact indeed to be expressed. To ‘declare the true’ is to give expression to it in speech. May the perceptible Brahman who will be spoken of in the sequel protect both myself, the student and the teacher, by granting to us respectively the power to grasp wisdom and the power to impart wisdom. The same idea is again repeated in the text,
+
+3. Om! Peace! Peace! Peace!
+
+The uttering of the word ‘peace’ three times is intended to ward off the troubles that occur on the path to wisdom owing to causes operating in the individual organism, in the external beings, and in the region of Devas or Cosmic Intelligences.
+
+Having thus prayed to the perceptible Brahman as Vāyu, the student contemplates by means of Praṇava which designates Him—the imperceptible Antaryāmin, the Ruler within, and prays for the removal of obstacles:
+
+There are three kinds of troubles:
+
+theĀdhyātmika, those which arise from causes operating in the student’s own body, namely, fever, pain in the head, and so on;
+
+the Ādhidaivika the troubles from the Devas etc.;
+
+the Ādhibhautika, troubles arising from Yakṣas, Rākṣasas, etc.
+
+For the cessation of these three, the word ‘peace’ is uttered thrice. That the contemplation of Īśvara by Praṇava is meant for the removal of obstacles is formulated by Patañjali in four Sūtras as follows:
+
+“Īśvara is a particular soul untouched by affliction, works, fruition and impressions. His designation is Praṇava. A constant repetition of it and an intense meditation on its meaning should be practised. Thence arises a cognition of the Inner Consciousness and absence of obstacles.”[16]
+
+[1]:
+
+Bṛ. up 1-4-10,
+
+[2]:
+
+Ibid.
+
+[3]:
+
+Ibid.
+
+[4]:
+
+Kaṭha Upa 2-7.
+
+[5]:
+
+Bhagavadgītā VII. 3.
+
+[6]:
+
+Bṛ. up 4-4-22.
+
+[7]:
+
+Bhag. Gita V. 10.
+
+[8]:
+
+Op. cit. 1-47.
+
+[9]:
+
+Yogasūtras, i. 30.
+
+[10]:
+
+Here it is Brahman, the Sūtrātman, that is invoked as Mitra, etc. (Su. & A.)
+
+[11]:
+
+Through prāṇa or life and sense-organs.—A.
+
+[12]:
+
+This study consists in determining the import of the Vedāntic texts by sitting at the feet of a teacher.—(A.)
+
+[13]:
+
+Bṛ. up 3-7-2.
+
+[14]:
+
+Chha. Up. 3-4-4.
+
+[15]:
+
+Bṛ. Up. 4-1-2.
+
+[16]:
+
+Yogasūtras i.-24-29.
+
+The Upaniṣad being mainly intended for a knowledge of its meaning, there should be no want of care in the study of the text.[1] Therefore here follows a lesson on Śikṣā, the doctrine of pronunciation.
+
+Om! We shall treat of the phonetics: sound, rhythm, quantity, strength, modulation, union. Thus has been declared the lesson on phonetics.
+
+Phonetics (Śikṣā) is the science which treats of sounds and their pronunciation. Or, the word ‘śikṣā’ may here signify the sounds etc., which are treated of in that science.[2] Sound: such as ‘ā’. Rhythm: such as udātta or high-pitched tone. Length: short, long, etc. Strength: intensity of effort. Modulation: pronunciation of sounds in the middle tone. Union: conjunction of several sounds.—These are the things to be learnt. Thus far is the lesson on phonetics, in these Words the Upaniṣad concludes the present subject with a view to proceed to the next.
+
+For him who, by the recitation of the mantra given in the first anuvāka, has removed obstacles, it is proper to proceed with the text treating of the ways of contemplation and of the nature of Brahman. As the text of the Upaniṣad is mainly intended for a knowledge of the things therein treated of, one should spare no pains in learning the text; and accordingly the Upaniṣad proceeds with a lesson on phonetics. Here one may ask, what if one be careless? We reply: carelessness will lead to evil. It has been said, “The Mantra, when wanting in rhythm or sound, or when wrongly used, conveys not the intended idea. That thunderbolt of speech will ruin the worshipper as the word ‘indra-śatru’ did owing to a fault in rhythm”[3]
+
+(Objection:)—If so, this lesson should have been given in the karma-kāṇḍa or ritualistic section.
+
+(Answer:)—True. For that very reason,—as the lesson subserves both the sections,—it is given between the two sections.
+
+(Objection:)—Then, as subservient to both, let it be given at the beginning of the Veda.
+
+(Answer:)—Though subservient to both, it has to be given in the theosophical section in order to shew its greater use as regards knowledge. As to the ritualistic section, despite the chance of misunderstanding the scriptures owing to error in the rhythm and sound, it is possible to do away with any imperfection in the performance by prāyaśchitta or an expiatory act. Accordingly, in such cases, the Veda gives the following mantra for an expiatory offering of clarified butter:
+
+“Whatever in the sacrifice is wrongly done, unknown or known, do, O Agni, rectify that (part) of this (sacrifice); thou indeed knowest what is right.”
+
+On the contrary, when the scriptures in the theosophical section are wrongly understood, the imperfection cannot be made up for. Indeed, it is not possible to do away with wrong knowledge by an expiatory act. We have never seen an illusory perception of serpent in a rope removed by the reciting of the Gāyatrī hymn. Wherefore no expiatory act whatever is enjoined in connection with knowledge, in the same way that it is enjoined in connection with the rituals. On the contrary, in the case of him who, striving in the path[4] of wisdom commits any sin, the scriptures deny all expiation other than theosophy, in the following words:
+
+“If the yogin should unguardedly commit a sin, he should resort to yoga alone, never to any other thing such as mantra.”
+
+Wherefore the lesson on the phonetics is given here especially to enjoin great care in the study of the Upaniṣads, so that there may be no defect in the knowledge acquired and that the scripture may be understood aright.
+
+............Modulation (sāma) consists in reciting the text neither too fast nor too slow, in pronouncing every sound according to its proper time...............As to the six things mentioned here the Veda should be recited according to the directions given in the several sciences; and these are the only six things in the science of phonetics to be attended to.—Since in the Upaniṣad “śikṣā” and other words are recited in one neutral accentless tone, this lesson cannot indeed insist on the accentuation of radical words and terminations as taught in the science of grammar; still the accentuation as current in the traditional mode of reciting the téxtś should be learnt. Though it does not enable us to acquire any special knowledge in particular, still, being enjoined in this lesson on phonetics, it may be of some:—to us unknown—service. That unknown service may consist in the removing of obstacles placed in the way of him who engages in contemplation and seeks to acquire wisdom.
+
+[1]:
+
+Otherwise, the intended meaning cannot be conveyed.
+
+[2]:
+
+The science of phonetics being expounded elsewhere, the second interpretation is preferable.—(A)
+
+[3]:
+
+Pāṇini-Śikṣā. 52. The story concerning “indra-satru” is told in the Taittirīya-Saṃhitā 2-4-12 as follows: Tvaṣṭā, “the Vulcan of the Hindus,” whose son had been slain by Indra, prepared to get up the Soma sacrifice without Indra. The latter wished for an invitation for it, but Tvaṣṭā would not invite him, who had slain his son. Then Indra interrupted the sacrifice and forcibly drank away the Soma juice. Thereupon Tvaṣṭā poured into the fire an oblation of the Soma juice that then remained, praying “O Agni, grow up into an Indra-satru.” Thence rose a person, named Vṛtra, who began to extend his form rapidly over the three regions of the earth, the interspace and heaven. Tvaṣṭā was afraid of his growing power and gave Indra a consecrated weapon to kill him with. With this weapon and with the whole strength of Viṣṇu at his back, Indra was able to draw away the whole strength of Vṛtra into himself and Viṣṇu, when Vṛtra became absorbed in Indra’s body. Tvaṣṭā of course prayed that the person should prove Indra’s destroyer; but, as he had mispronounced “Indra-satru,” with udātta (acute accent or high tone) on the first instead of on the last syllable, the result was quite the contrary.
+
+[4]:
+
+Taittirīya-Brāhmana 3-7-11.
+
+In the second lesson has been shewn in what particular way the text should be recited, to secure some visible and invisible good. In the third lesson is taught a certain contemplation which is calculated to secure fruits of this and the future world.
+
+Invocation for fame and lustre.
+There occurs first the following mantra which serves the purpose of an auspicious act. In the peace-chant given above, removal of obstacles was prayed for, while in this mantra the student prays for perfection in the contemplation and its fruits. The mantra reads as follows:
+
+1. Fame to us both: Brahma-varchasa to us both.
+
+Now the śruti proceeds with the Upaniṣad or sacred teaching concerning conjunction (saṃhitā).[1] Whatever fame[2] accrues from a knowledge of the sacred teaching regarding Saṃhitā, may it accrue to both of us, master and pupil. Whatever lustre[3] accrues from that cause, may it accrue to us both.—This invocation is uttered by the pupil. Such prayer, indeed, becomes him alone, as he has not yet achieved his aspirations. It does not become the master who has already achieved his aspirations. A master is one who has already achieved his aspirations.
+
+The pupil’s fame consists in his being known to have rightly practised the contemplation, and the master’s fame in being known to have taught it aright. This implies that the contemplation has attained perfection, not wanting in any of its parts. Brahma-varchasa is the lustre which a brāhmaṇa ought to possess, and which accrues from a study of the Veda. It stands for all the fruits spoken of in the sequel of this lesson............ No doubt the blessing prayed for accrues only to the pupil, the worshipper; still, by courtesy, it is spoken of as a good accruing also to the master, inasmuch as the master will feel happy when the pupil attains the fruits prayed for.
+
+Contemplation of Saṃhitā in the five objects.
+The śruti now enunciates the Vidyā or contemplation for which the auspicious act of invocation has been performed.
+
+2. Now, then, the Upaniṣad of Saṃhitā (the sacred teaching about conjunction) shall we declare in the five objects: in the worlds, in the lights, in knowledge, in progeny, in the self. These are great conjunctions, they say.
+
+Now: after what has been taught in the preceding lesson as to how the Upaniṣads should be recited. Then: because the buddhi or intellect, always accustomed as it has been to think of the text, cannot suddenly be directed to a knowledge of the truths taught in it The śruti says: We shall now teach the contemplation of Saṃhitā—how Saṃhitā should be regarded and meditated upon, a thing which is quite near to the mere text—with reference to the five objects of knowledge: namely, the contemplation of the worlds, of the lights, of knowledge, of progeny, of the self. As concerned with conjunction and with great things, these sacred teachings regarding the five objects of thought are spoken of as Mahā-saṃhitās, as great conjunctions, by those who know the Veda.
+
+The student having practised recitation of the sounds, rhythm, etc., of the text in the manner laid down in the preceding anuvāka, we shall first explain the contemplation of Saṃhitā, which concerns itself with the recitation of the Vedic text; for, the student who is going to engage in contemplation, fully imbued as he is with the idea of Vedic recitation by long practice, will find it very hard to direct his mind at once to contemplations not connected with the recitation of the Vedic text. ‘Saṃhitā’ means an extremely close approximation of sounds to one another, ‘Upaniṣad’ here means contemplation, because by contemplation a man finds, lying very near him, all the good such as progeny, cattle, and the brahma-varchasa. The conjunction which has to be contemplated upon will be described in relation to five groups of things. To shew that there are not as many distinct contemplations as there are groups of things to be contemplated, the śruti proposes here to treat of one single act of contemplation comprehending all the five groups of objects................The conjunctions are said to be great because in the contemplation they are to be regarded as great things such as the worlds.
+
+Contemplation of Saṃhitā in the Worlds.
+Now the śruti proceeds to deal with the first of the five groups of things to be thought of in the contemplation of Saṃhitā:
+
+3. Now as to the worlds: earth is the first form, heaven the next form, the interspace the junction, air the medium; thus far as to the worlds.
+
+Of the conjunctions mentioned above, contemplation of conjunction in the worlds will now be described. The word ‘now’ in all these passages denotes the order in which the objects are to be regarded in the course of contemplation.—Earth is the first form, the first sound; that is to say, the first of the two sounds joined together should be regarded as the earth.[4] Similarly heaven is the next sound. The interspace (antarikṣa) is the junction, the mid-space between the first and the second sounds, the place where the two sounds are joined together. Air is the medium[5], that by which they are joined together. Thus has been taught the contemplation of Saṃhitā in the worlds.
+
+In the scriptural text ‘iṣe-(t)-tvā,’ ‘e’ and ‘t’—the final and the initial sounds, respectively, of the words ‘ishe’ and ‘tvā’ which are to be joined together—are the two sounds joined together. The middle space between them should be regarded as the antarikṣa. The ‘t’ within the brackets is the sound which comes in by doubling the ‘t,’ one of the two sounds joined together, and it is this additional sound ‘t’ which has to be regarded as the air.
+
+Contemplation of Saṃhitā in the Lights.
+Then follows the second group:
+
+4. Now as to the lights: fire is the first form, sun the second form, water the junction, lightning the medium. Thus far as to the lights.
+
+This and the following groups should be interpreted like the preceding one.
+
+Contemplation of Saṃhitā in Knowledge.
+5. Now as to knowledge: master is the first form, pupil the second form, knowledge the junction, instruction the medium. Thus far as to knowledge.
+
+Knowledge stands for the text which has to be taught by the master and learnt by the pupil.
+
+Contemplation of Saṃhitā in Progeny.
+Then follows the fourth group:
+
+6. Now as to progeny: mother is the first form, father the second form, progeny the junction, procreation the medium. Thus far as to progeny.
+
+Progeny: sons, grandsons etc.
+
+Contemplation of Saṃhitā in the Self.
+7. Now as to the self: lower jaw is the first form, upper jaw the second form, speech the junction, tongue the medium. Thus far as to the self.
+
+‘Self’ here denotes the whole aggregate made up of the physical body, sense-organs, etc., as well as the Consciousness witnessing them all, inasmuch as the notion of self refers to this aggregate. It is this self with which the fifth group is concerned. Speech: the organ of speech located in the throat, palate, etc.
+
+The Śruti concludes the members of conjunction described above in the following words:
+
+8. Thus these are the great conjunctions.
+
+Contemplation of Saṃhitā enjoined for a specific end.
+This contemplation is prescribed as a means to a specific end in the following words:
+
+Whoso should contemplate these great conjunctions thus declared is endued with progeny and cattle, with brahma-varchasa, with food to eat, with the region of svarga.
+
+The Sanskrit verb ‘vid,’ to know, should be here understood in, the sense of upāsana or contemplation because this section treats of upāsana. Upāsana consists in a continuous flow of one and the same idea as recommended by the scripture, unmixed with other ideas, and made to hang on some perceptible object recommended by the scripture. He who renders constant service to the Guru or to the King is said to render upāsana to him, and he attains the fruit thereof. Here, too, he who contemplates in the manner described above attains progeny and other fruits.
+
+The Sanskrit root ‘vid,’ no doubt, denotes knowledge produced by the operation of sense-organs, not upāsana or the act of contemplation, a mental act depending on the will and effort of the individual. Still, the verb ‘vid’ which means toknow should here be understood in its secondary sense of upāsana or contemplation which is allied to knowledge, both knowledge and contemplation being alike functions of the mind. The word cannot be understood here in its primary sense inasmuch as mere knowledge which is not dependent on the individual’s will and effort cannot form the subject of an injunction. If mere knowledge were meant here, then, as it has been already imparted in the words “earth is the first form” and so on, there would be no need for an injunction. It cannot be urged that the form ‘veda’ occurring in the Upaniṣad is in the indicative mood and does not therefore mean an injunction. For, we regard the form ‘veda’ imperative, as often used in the Vedic texts. It may perhaps be also urged that this form ‘veda’ is indicative, not imperative, and that therefore the sentence merely repeats the truth already presented to the mind. In reply, we say that mere knowledge of the truth does not enable one to attain progeny, cattle, and other fruits mentioned. Wherefore, we are to understand that the word ‘veda’ is used in its secondary sense of contemplation, and is in the imperative mood, signifying an injunction. This interpretation is, moreover, in accordance with the context, the present section being concerned with upāsana as may be seen from the last words of the sixth lesson, “thus do thou, O Prāchīna-Yogya, contemplate (upāssva).” Here, svarga is indeed the fruit to be reaped in the future. As to the cattle and other fruits, they may be attained either here or hereafter, as in the case of the Chiīrā sacrifice whose fruits—namely, cattle—are said to be attainable here in the absence of all obstacles, or hereafter if there should be any obstacles in the way of its attainment in the present birth. It is for the attainment of fruits like these that the act of contemplation which depends on the individual’s will and effort is enjoined here by the word ‘veda.’
+
+The Philosophy of Contemplation.
+[In the Vedānta-sūtras, various points concerning upāsana have been discussed and settled. The Vedānta-sutras,—better known as the Śārīraka-Mīmāmsā, an enquiry into the embodied soul,—comprise four books (adhyāyas) divided each into four parts (pādas), each of these four parts containing several sections (adhikaraṇas.) An adhikaraṇa is made up of one or more aphorisms (sūtras) and forms a complete discussion of a single question. The commentator on this Upaniṣad gives here and there at the close of a lesson a digest of such discussions as bear upon the subject-matter of the lesson.
+
+Every such discussion will be presented here in its three following parts:
+
+1. Question:—A statement of the two or more different, antagonistic, alternative points of view presenting themselves on a subject.
+
+2. Pūrvapakṣa or the Prima Facie View: —The one or more points of view which will be ultimately set aside, with all the arguments in its or their support.
+
+3. Siddhānta or Conclusion:—That point of view which has the strongest support of evidence and which should therefore be accepted as the final demonstrated truth, as well as all the arguments which can be adduced in its behalf.]
+
+The Upasaka should be seated when engaged in Contemplation.
+The question of the upāsaka’s posture is discussed as follows in the Vedānta-Sūtras IV. i. 7-10:
+
+(Question):—Is it necessary or not necessary for a man to be seated while engaged in contemplation?
+
+(The Pvinm Facie View:)—It is unnecessary, inasmuch as no particular posture of the body has any bearing on the activity of manas.
+
+(Conclusion:)—It is necessary that he should be seated when engaged in contemplation. Otherwise, contemplation is impossible. In the first place it is impossible for a man to contemplate while lying down, since all on a sudden he may be overpowered by sleep. Neither is it possible for him to contemplate when standing or walking; for, the mind would then wander away from the point by having to attend to the balancing of the body and to ascertain the right road.
+
+No specific time and place necessary for Upāsana. (Vedānta-Sūtras, IV. i. II.)
+(Question:)—Is there any specific time or place wherein alone one should practise contemplation?
+
+(The prima facie view):—The Veda has prescribed the east as the proper direction for Brahmayajña, the place inclined towards the east for Vaiśvadeva, the afternoon for Piṇḍa-pitṛyajña, and so on. Thus, time and place of a specific character are prescribed in the case of Vedic rites. In the case of contemplation, too, which is alike an act enjoined by the Veda, there should be a specific time and place prescribed.
+
+(Conclusion:)—Concentration is the primary condition of meditation (dhyāna), and this concentration is not improved by resorting to any particular place or time. There can therefore be no specific time or place prescribed. Hence it is that the śruti, prescribing a proper place for the practice of yoga, recommends that the place selected should be agreeable to the mind. One should practise yoga only at a place which is pleasing to the mind. No specific place is prescribed in the scriptures. It is true that the śruti declares that the place selected for the practice of yoga should be “even, clean, free from gravel, fire and sand.”[6] But, as the śruti concludes by saying that the place should be pleasing to the mind, we understand that there the śruti only refers to some of the general conditions which facilitate contemplation, the end in view. These general conditions being satisfied, there is no restriction that any particular place or time should be resorted to for yoga. The śruti only means that contemplation should be practised where concentration is possible.
+
+The Scope of Saṃhitā-Upāsana.
+We have now to discuss as to how much of the attributes of the Being described in the scriptures should be brought within the sphere of contemplation. In the Aitareya-Upa-niṣad also, contemplation of Saṃhitā is given as follows:
+
+“Now, then, the sacred teaching regarding Conjunction”;[7]
+
+and so on. Now we have to enquire:
+
+Are the Upāsana given in the Aitareya recension and that given in the Tait-tirīya recension one and the same or different?
+
+Even if they are one and the same, is it necessary or not necessary that all that is taught in one place should be taken as taught in the other?
+
+As to the first question: on the principle established in the case of Panchāgni-Vidyā and Prāṇa-Vidyā, it may at first thought appear that the Upāsanas of Saṃhitā taught in the Aitareya and the Taittirīya recensions are one and the same.
+
+Identity of Upāsanas taught in different Upaniṣads.
+The identity of Upāsana in the case of Panchāgni-Vidyā and Prāṇa-Vidyā has been established in the Vedānta-Sūtras III. iii. i. as follows:
+
+(Question:)—The Chhāndogya and Bṛhadāraṇyaka Upaniṣads treat of the Upāsana of “the five fires.” Are the Upāsanas different or identical?
+
+(The Prima Facie View:)—The two Upaniṣads teach two different sorts of contemplation, these last being known by different names, Kauthuma and Vājasaneyaka respectively; so, too, in the case of other Upāsanas. There is yet another mark pointing to a distinction between the Upā-sanas taught in different recensions. The ceremony called Śiro-vrata is spoken of in the Muṇḍaka-Upaniṣad in the words: “This Brahma-Vidyā should be taught to those only by whom the vow of śiro-vrata has been duly observed.”[8] Śiro-vrata is a kind of vow enjoined only on the students of the Atharva-Veda, but not on others. It would, therefore, seem that difference in recension makes the Upāsanas quite distinct.
+
+(Conclusion):—Despite the difference of recension the Upāsana remains one and the same, because of the identity of the teaching. The contemplation of Prāṇa, for instance, is taught in the Chhāndogya-Upaniṣad in the words, “Whoso, verily, contemplates (Prāṇa) the Best and the Highest.”[9] And the Bṛhadāraṇyaka treats of the contemplation of Prāṇa in the same words. Similarly, the five fires of Heaven, Rain, Earth, Moon, and Woman, recommended for contemplation in what is called the Panchāgni-Vidyā are spoken of in exactly the same terms in the two recensions. And the fruits also of the Upāsana of Prāṇa,—namely, that the Upāsaka “verily becomes the best and the highest” are described in the two recensions in exactly the same terms. As to the Upāsana being known by different names such as Kauthuma, Vājasaneyaka, and so on, they are not so named by the śruti itself. It is, on the other hand, only the students who name the different recensions of the Veda after the sages who have taught them. As to the contention that the śiro-vrata goes to indicate a difference in the Upāsana, we answer that this ceremony is necessary for the learning of the Vedic text, not for a practice of the contemplation therein taught. The words ‘he that has not observed the vow should not learn it’[10] show that it is a vow connected with the learning of the text. Wherefore, there being so many marks of identity while there is none pointing to a distinction, it is but proper to maintain that the mere fact of an upāsana being taught in two different recensions makes no difference in the upāsana itself.
+
+Following the same principle in the present case, one may argue that even the upāsanas of conjunction as taught in the two recensions are identical, because, in the first place, the object to be contemplated upon is one and the same as indicated by the words “whoso thus contemplates this conjunction” and the words “Earth is the first form,” and so on; and also because the fruits of the upāsana as described in the two places are of the same kind, namely “He is endued with progeny and cattle.”
+
+When different attributes should be gathered together in Upāsana.
+Now, as to the second question raised above, the principle of gathering together all the attributes spoken of in different places in connection with one and the same upāsana has also been established in the Vedānta-Sūtras III. iii. 5. as follows:
+
+(Question:)—Are the various attributes, spoken of in connection with an upāsana taught in different places, to be gathered together or not?
+
+(Prima Facie View:)—The Vājasaneyaka-Upaniṣad, when teaching of the contemplation of Prāṇa, assigns to it an additional attribute—that it is the ‘semen,’—in the words “The semen, verily, soared up.”[11] As this attribute is not mentioned in the Chhāndogya, one may think that that attribute should not be thought of when contemplating Prāṇa according to the teaching of the latter, the purpose of contemplation being served by regarding the attributes of Prāṇa as the vital breath, as speech, and so on.
+
+(Conclusion:)—Though untaught in the Chhāndogya recension, the attribute should be added to the object of contemplation, because it is taught in the other recension. We do find Agnihotra and other sacrificial rites being performed in all their parts as taught in the different recensions. Against this it may be urged that, the purposes of contemplation being served by those attributes only which are given in one’s own recension, it is unnecessary to add to them those attributes also which are given elsewhere. This contention has no force; for, on the principle that more work produces more result, the attributes spoken of in other recensions are as serviceable as those given in one’s own. Wherefore it is necessary to collect together all the attributes mentioned in different recensions.
+
+In pursuance of the principle thus established, one may think that to the details of the Saṃhitā-Upāsana given in the Taittirīya-Upaniṣad should be added those given in the Aitareya-Upaniṣad, such as “Speech is the first form, manas the second form,”[12] and so on; and that to those given in the Aitareya-Upaniṣad should be added the details given in the Taittirīya-Upaniṣad, such as “Fire is the first form,” and so on.
+
+Thus āt first sight it would appear that the Upāsanas of Saṃhitā taught in the two recensions are one and the same, and that the several attributes mentioned in the two places should be gathered together in thought by him who wishes to contemplate Saṃhitā or conjunction.
+
+Two distinct Upāsanas of Saṃhitā.
+This prima facie view should be set aside in pursuance of the principle established in the Vedānta-Sūtras III. iii. 6, in the case of the Udgītha-Vidyā. This principle is discussed as follows:
+
+(Question):—Are the Udgītha-Vidyās taught in the Chhāndogya and the Bṛhadāraṇyaka identical or different?
+
+(The prima facie view):—As they are both alike designated as the Udgītha-Vidyā, they are properly one and the same. No doubt the designation is not authorised by the Veda; but such incidents as a war among the vital activities are related in both texts alike. Having represented the sāttvic and tāmasic activities of the senses as Devas and Asuras respectively, the Chhāndogya describes a war among them; and then, after shewing that speech and other Devas are assailed by Asuras, it declares that the Prāṇa-Deva alone is unassailed by them. All this is related in the same way in the Bṛhadāraṇyaka. The teachings of the two Upaniṣads refer apparently to one and the same vidyā (upāsana).
+
+(Conclusion):—They are really two different vidyās, the thing to be contemplated upon being different in each. In the Chhāndogya, the syllable ‘Om,’ occurring in the Udgītha, a particular song, has to be regarded as Prāṇa, Life; whereas in the Bṛhadāraṇyaka Prāṇa, represented as the chanter of the whole Udgītha song, as the stimulator of the organ of speech, has to be regarded as Udgātṛ,—that one of the four principal priests at a sacrifice whose function it is to chant the hymns of the Sāma-Veda. Thus owing to a difference in the thing to be contemplated, the two vidyās are quite different. As to the war among sense-organs being related alike in both, this point of similarity, found as it is only in minor details, cannot by itself point to an identity in the main vidyās. In both alike, no doubt, Prāṇa is represented to be the highest, as unassailable by the Asuras, and this ought to enter into the contemplation; but as the difference already pointed out in the thing to be contemplated has not been gainsaid, the Udgītha-Vidyās taught in the two Vedas are quite different.
+
+In accordance with the principle thus established, in the present case we should look upon the contemplation of conjunction taught in the Taittirīya and Aitareya Upaniṣads as different on account of a radical difference in the things to be contemplated upon. In the former, the things to be contemplated upon in the contemplation of conjunction have been declared in the five groups of objects; and in the latter, the things to be contemplated upon are divided into adhidaiva and adhyātma, cosmic and personal.
+
+It is there declared as follows:
+
+“Vāyu and Ākāśa, these are the adhidaivata.
+Then as to the adhyātma: Speech is the first
+form, and manas the second form,”[13] and so on.
+
+The extent of similarity in the thing to be contemplated—-in so far as the Earth is mentioned as the first form in both alike—is not sufficient to make the two vidyās identical. The points of difference preponderate, and it is but reasonable that the preponderant should prevail.
+
+The two vidyās being thus different, it is not right that the several things mentioned in the Aitareya-Upaniṣad as worth contemplating should be added to those declared here in the Taittirīya-Upaniṣad. No part of the New Moon and Full Moon sacrifices, for instance, is added to the Agnihotra, because the last is quite different from the two.
+
+It has been thus proved that the two vidyās taught in reference to Saṃhitā are different, and that therefore no part of the details given in the Aitareya should be added to what is given in the Taittirīya-Upaniṣad.
+
+Sef-Contemplation and Symbolic Contemplation.
+There is yet another point for discussion. Upāsanas are of two kinds, those which involve the contemplation of the Self, and those which are concerned with external symbols (Pratīka). In the former, the Paramātman, the Highest Self, is contemplated in His saguṇa or conditioned form, as taught in the sixth anuvāka. There it is taught that the Puruṣa, known as Paramātman, the Highest Self, abiding in the heart-space, has to be contemplated upon as made up of manas, as immortal, as golden, and so on, in the thought “I am that Paramātman.” This contemplation of the Self is well discussed in the Ve-dānta-Sūtras IV. i. 3. When the devotee contemplates a visible thing outside the Highest Self, and exalts that thing by way of regarding it as a great Devatā or as Brahman Himself, the contemplation is said to be symbolic, concerned with a symbol. In the present case it is taught that “Earth is first form.” Here the first sound in a conjunction has to be contemplated, being regarded as the Bhū-Devatā, the Intelligence functioning in the Earth. Where it is taught that “Manas should be contemplated as Brahman” and so on, it is manas, &c.,—exalted by being regarded as Brahman,—which should be contemplated.
+
+No Symbol should be contemplated as the Self.
+And this symbol should not be regarded by the devotee as his own Self. A symbol is an effect of or an emanation from Brahman, and as such it forms a fit object on which the contemplation of the Supreme may be made to hang. That such symbols should not be regarded as the Self has been established in the Vedānta-Sūtras, IV. i. 4. as follows:
+
+(Question:)—When it is taught that manas should be regarded as Brahman, that the Sun should be regarded as Brahman, and so on, it means that the symbols,—manas, the sun, etc.,—exalted by being regarded as Brahman, form the objects of contemplation. Are those symbols to be regarded in contemplation as one’s own Self?
+
+(Prima facie view:)—These symbols should also be contemplated as one’s own Self, for the symbols are effects of or emanations from Brahman, and as such are one with Brahman; and jīva, too, is one with Brahman. Thus all distinction being absent by both of them being alike one with Brahman, the symbol which is the object of contemplation and jīva who is the contemplator are one and the same.
+
+(Conclusion:)—When the symbol which is an effect of or emanation from Brahman is regarded as one with Brahman, then what has made it a symbol has quite vanished away. When the pot becomes one with clay, the pot as such has vanished away. When, again, the jīva, the separate individual Ego, is regarded as one with Brahman, then he ceases to be a separate individual Ego, and in consequence he ceases to be a contemplator. If, with a view to preserve intact the distinction between the object of contemplation and the contemplator, the oneness of cause and effect and the unity of jīva and Brahman be disregarded, then the symbol and the contemplator cannot be one, and they will be quite different from each other like the cow and the buffalo. Wherefore it is not right to contemplate the symbol as the Self.
+
+One mode alone of Self-Contemplation should be practised.
+Now, all upāsanas in which Brahman, the object of contemplation, is regarded as one with the Self, culminate in the sākṣātkāra or actual perception of Brahman; so that when Brahman is intuited by one Upāsana, other contemplations are of no use. By engaging in another contemplation, the mind may even wander away from the sākṣātkāra already attained. Accordingly, when several upāsanas are taught for the benefit of one who seeks to attain Brahma-sākṣātkāra, to intuitively realise Brahman, it has been decided that only one of them—it may be any one—should be resorted to.
+
+Symbolic Contemplations may be practised in any number.
+But, in the present case, the contemplation of conjunction may be practised in one, two, or more forms at will. This point has been settled in the Vedānta-Sūtras III. iii. 60. as follows:
+
+(Question:)—Is there any restriction as to the number of symbolic contemplations to be practised? Or can they be practised in any number at will?
+
+(Prima facie view:)—The principle established in the case of those upāsanas in which the Self is contemplated as one with the object of contemplation may be applied to the contemplation of symbols, the object in view here alike being the sākṣātkāra.
+
+(Conclusion:)—There is a vast difference between the two. As to the former, the Śruti gives us to understand—in the words, “Becoming the Deva, he is absorbed in the Devas”— that as the culminating point of contemplation, the contemplator realises while still alive his unity with the Deva, and that after death he becomes the Deva Himself. There is no evidence whatever to shew that contemplation of symbols produces sākṣātkāra. And as sākṣātkāra is not the aim of the contemplation of symbols, we should understand that the several objects of enjoyment, declared— in the respective contexts—to be attainable, constitute the fruits of the contemplation of symbols. Accordingly, as producing fruits of a distinct kind, one upāsana does not become useless when another has been practised. And the objection that the mind would wander away from the point does not at all apply to the present case; for, by contemplating one symbol at certain moments and again at another moment contemplating another symbol, the apūrva or invisible effect of the first contemplation does not become extinct. Therefore the symbolic contemplations may be practised at will, either one alone or more than one; and in the latter case the many contemplations may be practised either severally or conjointly.
+
+The Symbol should be contemplated as Brahman, not vice versa.
+From the expression “Earth is the first form” it may at first sight appear that, being the first mentioned, earth is the subject of the proposition and is therefore the thing to be contemplated, i.e., the symbol, and that the first sound in the conjunction, which is subsequently mentioned, is the predicate, showing how that symbol is to be regarded. On the other hand, earth being the superior of the two, the first sound in the conjunction should be looked upon as a symbol and contemplated as earth. For instance, the small sālagrā-ma stone is regarded as the Supreme—as Viṣṇu, as Śiva, and so on; but not vice versa. The principle that an inferior thing which is a symbol should be viewed in contemplation as a superior one is established in the Vedānta-sūtras IV. i. 5. as follows:
+
+(Question:)—The śruti teaches us to contemplate that “Manas is Brahman,” and so on. There arises the question, are we to regard manas etc. as Brahman, or are we to regard Brahman as manas etc.?
+
+(Prima facie view:)—Brahman being the Dispenser of the fruits of all actions, it is Brahman whom we should contemplate as manas, as something not Brahman.
+
+(Conclusion:)—Brahman is the superior of the two, and it is therefore proper that manas, the inferior one, should be contemplated as Brahman, the superior. To take an example from our wordly concerns: when a king’s servant is addressed as king himself, he feels honored, but not vice versa. The word ‘as’ (Sanskrit ‘iti.’) going with Brahman in the passages “let him contemplate manas as Brahman” shews that manas should be regarded as Brahman. It may be asked, how can Brahman award fruits of action, when something other than Brahman, such as manas, is worshipped? We answer thus: as the presiding Lord witnessing all actions, He can award fruits of our contemplation in the same way that He awards fruits when we worship a guest who is entitled to our hospitality. Wherefore, we should contemplate the symbol,—which in itself is a thing different from Brahman,—viewing it as Brahman.
+
+No doubt the words in the text, “the sacred teaching about conjunction shall we declare in the five worlds,” seem to imply that earth etc., denoted as they are by words in the locative case, are the objects to which contemplation should be directed—that is to say, that they are the symbols; still, it is but proper to understand that the first sound, etc, are the symbols which have to be viewed as earth etc. When, for instance, it is taught “Let him contemplate the fivefold Sāman in the worlds,” it has been made out that the Sāman forming an integral part of a sacrificial rite is the symbol which should be viewed as worlds, these last being denoted by a word in the locative case.
+
+Indeed, this point has been established in the Vedānta-Sūtra IV. i. 6, on the ground that Sāman used as the object of the act of contemplation is the main thing to be contemplated, and is therefore the symbol which should be viewed as worlds. Similarly, here in the passage “whoso should contemplate these conjunctions,” conjunctions form the object of the act of contemplation, and we are therefore to understand that they are symbols to be viewed as earth etc. Though earth, etc., are symbols, yet as constituting the forms in which the first sound, etc., are to be viewed, they may be properly referred to in the words “in the worlds” etc.
+
+Upāsana defined.
+To discuss yet another point:
+
+(Question -.)—What is upāsana? Is it a single act of thought or a frequent repetition of one and the same thought?
+
+(Prima facie view:)—Just as the scriptural injunction “He shall initiate a Brāhmaṇa of eight years into the study of Vedas” is duly observed when the act is once done, so too, by a single act of thought, the scriptural injunction is duly fulfilled, and no repetition of the thought is necessary.
+
+(Conclusion:)—Not so, we say; for, as in the learning of the Vedic texts, the thought should be repeated. Just as, in pursuance of the scriptural command that every one should learn his own scriptures, one recites the Vedic text frequently till he can fix it in memory, so, the thought should be often repeated. If the very word ‘adhyayana’ means repeated utterance, the word ‘upāsana’ also means a frequent repetition of thought. Accordingly the blessed bhāṣyakāra, in his commentary on the Vedānta-Sūtras IV. i. i. says as follows:
+
+“Moreover, the words ‘upāsana’ (devotion or contemplation) and ‘nididhyāsana’ (meditation) denote acts involving frequent repetition. Accordingly, indeed, when we say ‘he is devoted to (upāste) the prince’, or ‘he is devoted to guru’, we refer to a person who attends on the prince or guru intently, never swerving from the act. So, when we say ‘parted from her husband she meditates on him,’ we refer to a woman who thinks constantly of the husband and is quite anxious to meet him.
+
+It is true that no definite measure of the frequence of thought is anywhere prescribed in the śruti, as is done in the case of mantras meant for repetition; but the thought should be revolved until the idea that the symbol is the Deity contemplated upon has struck its roots deep down in the mind of the contemplator. Therefore the Vārtikakāra says:
+
+“To approach a thing, viewing it as something else as taught in the scriptures, and there to dwell long till they come to be regarded as one, constitutes what is called upāsana.”[14]
+
+It is like wise ministers’ having installed a boy prince ön the throne and constantly waiting on him till all people come to recognise his sovereignty and obey him as their king. When once the symbol has come to bo regarded as the Deity, the idea does not again depart from it. To illustrate: the idea of God comes up to the mind on seeing the idol in a ruined temple though no longer worshipped. The results spoken of in the scriptures will accrue to him who has contemplated the symbol till the idea that it is the Deity Himself has taken a firm root in the mind.
+
+[1]:
+
+The contemplation of gross physical objects through Saṃhitā or conjunction of physical sounds is first taught so that persons whose minds are habitually bent towards external objects may find an entrance into the subtle truths conveyed by the upaniṣads—(S.)
+
+[2]:
+
+On account of the observance of all duties enjoined ill the scriptures and by the study of the Veda under proscribed conditions— (S.)
+
+[3]:
+
+of the skin.—(A.)
+
+[4]:
+
+The earth, heaven, etc., here stand for the Devatās, the Intelligences functioning in the earth, heaven etc. The material forms are not worthy of worship.—(A.)
+
+[5]:
+
+The special effort.—(A.)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1044,6 +1523,38 @@ title = "०१ शीक्षा-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Vāyuḥ, air, is; sandhānam, link (a catalytic agent)—derived in the sense of that by which things are conjoined.footnote{"To illustrate: In the text iṣe tvā, the e that follows the ś is the symbol of the earth; the t that follows is identical with heaven; the intermediate space between these two letters is ākāśa (the tryst); the other t that emerges by duplication in that space as a result of the process of conjoining the two parts, the actual pronunciation being iṣet-tvā, is identified with Vāyu (the joining agent). This is how one should meditate."—Śaṅkarānanda.} Iti, thus far—is stated; adhilokam, the meditation with reference to the worlds. Atha adhijyautiṣam etc., are to be similarly explained. The two words, iti and imāḥ, thus and these, allude to what was mentioned earlier. Yaḥ, anyone who; evam, thus; veda, meditates; on etāḥ mahāsaṁhitāḥ, these great juxtapositions; vyākhyātāḥ, as explained. The meaning of the word veda should be upāsanā, meditation or adoration, because the topic is of perfect knowledge,footnote{If this meditation is resorted to by one who desires fruits, he gets these only. But this again leads a desireless man to knowledge of Brahman, and the second objective is aimed at by this Upaniṣad.} and because there is the text: "Thus O Prācīnayogya, you meditate" (Tai. I.vi.2). And meditation consists in a current of uniform concepts, not interspersed with dissimilar ones, which proceeds according to the scriptures and relates to an object enjoined in the scriptures. Besides, the word upāsanā is well known in the world in such sentences as, "He upāsate, waits on (i.e. adores), the Guru", "He upāsate, waits on (i.e. adores), the king"; for a man who constantly serves the Guru and others is said to be rendering upāsanā (adoration) to them; and he acquires the fruit of his adoration. Similarly, in the present context, too, he who meditates thus sandhīyate, is conjoined with the things beginning from progeny and ending with heaven; that is, he acquires the fruits such as progeny and others.
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+[6]:
+
+Śvetāśvatara-Upaniṣad, 2-10,
+
+[7]:
+
+Op. cit. 3-1-1-1.
+
+[8]:
+
+Op. cit. 3-2-10.
+
+[9]:
+
+Op. cit. 5-1-1.
+
+[10]:
+
+Muṇḍaka Up. 3-2-11.
+
+[11]:
+
+Bṛ.Up. 6-1-12
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1188,6 +1699,221 @@ title = "०१ शीक्षा-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+In the text, beginning with yaḥ chandasām, are being mentioned, for him who wants intelligence and wealth, a prayer and a sacrifice which are the means for their acquisition; and this conclusion is borne out by the indications implied in, "May that Indra strengthen me with wisdom", and "Then bring for me wealth". Yaḥ, he who; chandasām, among the Vedas; is ṛṣabhaḥ, a bull—like a bull, because of pre-eminence; viśvarūpaḥ, omni-form—because of permeating all speech, in accordance with another Vedic text: "To illustrate: as by fibres (all the leaves are permeated, so by Om is permeated all speech)" (Ch. II. xxiii. 3). Hence is Om the bull. Om is the object to be worshipped here; and hence its eulogy, through such words as "bull", is appropriate. Chandobhyaḥ, from the Vedas; amṛtāt, from immortality—the Vedas are indeed, immortal—from that immortality; abhisambabhūva, was born super-excellently. The idea is that, Om appeared as the quintessence when Prajāpati performed austerity (i.e. deliberated intently) with a view to extracting the finest pith from the worlds, the gods, and the Vedas. It was only a revelation (to him), for in the case of Om, which is everlasting, no real origination can properly be imagined. Saḥ, he—the Om, which is of this kind and which is indraḥ, the ordainer of all desires, the supreme Lord; spṛṇotu, may (He) gratify or strengthen—for the strength of wisdom is the object prayed for; mā, me; medhayā, with wisdom. Deva, O God; bhūyāsam, may (I) become; dhāraṇaḥ, the wearer; amṛtasya, of immortality—of the knowledge of Brahman which is the cause of immortality, this being the context of that knowledge.footnote{Unless a man has intelligence, he cannot acquire knowledge of Brahman. Hence even a prayer for intelligence is meant for that knowledge. And since a poor man cannot purify his heart by scriptural rites, he must perform a sacrifice that is calculated to make him wealthy. Thus such a sacrifice, too, is an indirect aid to knowledge.} Moreover, may, me, my; śarīram, body; become-vicarṣaṇam, skilful, i.e. fit. The verb bhūyāsam (in the first person) should (here) be changed into bhūyāt in the third person. (May) me, my; jihvā, tongue; (become) madhumattamā, exceedingly sweet, i.e. abundantly possessed of sweet speech. Karṇābhyām, through the ears; Viśruvam, may I hear, that is, may I become a hearer of;—viśruvam being the same as vyaśruvam; bhūri, much. The meaning of the passage is that the group of my body and senses should become fit for the knowledge of the Self.
+
+For the same purpose, intelligence, too, is being prayed for, Brahmaṇaḥ, of Brahman; asi, you are; the kośaḥ, sheath—like the scabbard of a sword, because you are the seat of realisation; for you are the symbol of Brahman, on you is Brahman realised. (You are) pihitaḥ, covered; medhayā, by worldly intelligence—your reality is not known to people of ordinary intellect. (You) gopāya, protect; me, my; śrutam, heard things—the knowledge, etc., of the Self, that I have acquired through hearing. The ideas is: Vouchsafe it that there may not be any forgetfulness etc., of what I have acquired through it. These mantras are meant to be used for self-repetition by one who wants intelligence. Now are being stated the mantras to be used for offering oblations by one who wants prosperity.
+
+Since prosperity to an unwise man is a cause of evil, therefore, tataḥ, after that, after the vouchsafing of intelligence; āvaha, bring; śriyam, the (Goddess of) Prosperity; which is āvahantī, a bringer; vitanvānā, an increaser—for the root tan implies that kind of action; (sarvadā, ever); kurvāṇā, an accomplisher, acīram, soon—acīram being the same as aciram, the lengthening (of i) being a Vedic licence; or the reading may be, ciram kurvāṇā, an accomplisher for ever; ātmanaḥ mama, for myself who belong to Prosperity herself. (Bringer, etc.) of what? That is being said: vāsāṁsi, clothes; ca, and; gāvaḥ, that is to say gāḥ, cattle; ca anna-pāne, and food and drink. (Bring) the Prosperity that, sarvadā, for ever, accomplishes all these. How is that Prosperity qualified? Lomaśām, furry—(Prosperity that is) endowed with goats, sheep etc.; saha, together with—(Prosperity that is) endowed with—other paśubhiḥ, animals. From the context, as determined by "āvaha, bring", it follows that Om itself is to be connected (with āvaha as its nominative). The utterance of svāhā is for indicating the end of the mantra meant for offering an oblation. The construction of ā is with the remote word yantu thus: āyantu mām (brahmacāriṇaḥ), may the Brahmacārins come to me (from all sides). Similarly, may brahmacāriṇaḥ, the Brahmacārins; vi mā āyantu, come to me variously; pra mā āyantu, come to me in a proper way;footnote{Vimāyantu and pramāyantu are also interpreted thus: "May they be sincere towards me, may they be recipients of valid knowledge." 16} damāyantu, be controlled in body; śamāyantu, be controlled in mind; etc.
+
+Asāni, may I become; yaśaḥ, i.e. yaśasvī, famous; jane, among a multitude. Vasyasaḥ, is the same as vasīyasaḥ, and means, from the supremely affluent or from him that excels all the wealthy; śreyān, more praiseworthy; asāni, I become—this is the construction. Moreover, tam tvā, into you, such as you are—as the sheath of Brahman; bhaga, O venerable One; praviśāni, may I enter, and after entering, may I become identified, become your very Self; this is the idea. Saḥ, that, you, too; bhaga, O adorable One; praviśa, enter; mā, into me; let there be nothing but identity among us. Tasmin, in you, such as you are; sahasraśākhe, who are greatly diversified, aham, I; mṛje, purify my sinful acts. Yathā, as; āpaḥ, water; yanti, goes (flows); pravatā, down a sloping place; and yathā, as; māsāḥ, months; (roll into) aharjaram, year—the year is aharjara since it, by undergoing change day by day, wears out people, or since the days get worn out, i.e. included in it. As the months go to it, evam, similarly, dhātaḥ, O Ordainer, of everything; let brahmacāriṇaḥ, the Brahmacārins; mām āyantu, come to me; sarvataḥ, from all quarters. Prativeśaḥ means a resting-place, a house at hand. Thus to those who are devoted to you, prativeśaḥ asi, you are like a rest-house, a place where all sorrows resulting from sin can be removed. Therefore, towards mā, me; prabhāhi, you reveal—yourself, and prapadyasva, reach me through and through—make me full of you and identified with you as a metal is when soaked in mercury. The prayer for prosperity is dealt with in this context of knowledge for the sake of wealth; for wealth is needed for rites, and rites are calculated to diminish accumulated sins, on the exhaustion of which knowledge becomes revealed. Supporting this view there is this Smṛti: "Just as one sees oneself on the clean surface of a mirror, so knowledge arises for man on the exhaustion of sin" (Mbh. Śā. 204.8; Garuḍa. I. 237.6).
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+[12]:
+
+Op. cit. 3-1-1-6.
+
+[13]:
+
+Op. cit. 3-1-1-5,6.
+
+[14]:
+
+Taittirīya-Upaniṣad-Vārtika.
+
+In the third lesson contemplation of conjunction has been taught for the attainment of progeny and other fruits. From that indirectly accrues also the power of concentrating thought, a necessary condition for the attainment of a knowledge of Brahman. Now, no man who is wanting in retentive power of intellect, who forgets the teaching of scriptures once learned, can acquire a knowledge of Brahman. And no man who, owing to sickness and such other causes, lacks physical vigor, etc., or who suffers from want of food and clothing and the like, can apply himself to the study of the scriptures and such other means of acquiring a knowledge of Brahman. Therefore mantras conducive to the attainment of retentive power of intellect and the like are taught in the fourth lesson.
+
+Prayer for intellectual vigour.
+First, the śruti teaches the mantra to be recited by him who wishes to acquire retentive power:
+
+I. Who, of all forms, the bull of chants, sprung up from chants immortal,— May He, the Lord, me with intelligence cheer. Of the immortal, O God, the possessor may I be!
+
+Here are taught japa and homa—the recitation of mantras and the offering of oblations—as means of obtaining medhā and śrī, intelligence and fortune. (That such is the purpose of this lesson is) shewn by the expressions, “May He, the Lord, me with intelligence cheer and “then to me fortune bring,.”
+
+Praṇava, the essence of the Vedas.
+The syllable ‘Om’ is said to be the bull of Vedas because of the ascendency thereof as of the bull in a herd of cattle. It is ‘of all forms,’ because it pervades all speech, as declared elsewhere in the śruti:
+
+“As all leaves are fast bound in the stalk, so is all speech fast bound in the syllable ‘Om.’ The syllable ‘Om’ is all this.”[1]
+
+It is for this reason that it is spoken [of as the “bulk of chants.” The syllable ‘Om’ is indeed the object of contemplation here, and it is therefore but proper to extol it as the bull of chants and so on. The Vedas are verily immortal, and it is from such immortal Vedas that the syllable ‘Om’ was born: that is to say, as the most essential element of the Vedas did it, shine forth to Prajāpati, the Lord of creatures, when he began to meditate with the object of knowing what was the most essential element in all Vedic and vulgar speech. The syllable ‘Om’ is eternal and cannot therefore be literally said to have a birth. May that syllable ‘Om,’ the Supreme Lord, the Dispenser of all aspirations, cheer me with wisdom! Or (to interpret the śruti better still): May He strengthen me with intelligence.—It is the strengthening of intelligence that is here prayed for.— Of the immortal, i.e., (by the context), of that knowledge of Brahman which is the means to immortality, the possessor may I be.
+
+Praṇava is the highest among the Vedas—which are chanted in Gāyatrī and other metres,—as declared in the Kaṭha-Upaniṣad:
+
+“That place which all the Vedas declare, for which they declare all penances, which seeking they live the life of celibacy, that place I tell thee briefly: it is ‘Om.’”[2]
+
+The whole universe is only Its embodiment, inasmuch as all things are comprehended in speech composed of words, and the whole speech is comprehended in that syllable ‘ā,’ the first member of Praṇava. That all things are comprehended in speech is declared in the Aitareyaka as follows:
+
+“Speech is his (the breath’s) rope, the names its knots. Thus by his speech as by a rope, and by his names as by knots, all this is bound. For, all these are names indeed.”[3]
+
+Just as a dealer in cattle ties together many animals by bands attached to one long extended rope, so, in the hands of Parameśvara, the Supreme Lord, speech is the long rope, and names such as ‘Devadatta’ are bands, and by these all things in the universe are tied up. Everything therefore rests in speech. That is to say, every man, on hearing his own [name pronounced by another, comes up to him as though he were bound and dragged by bands of rope. That the whole of speech, with all the things in the universe comprehended within it, is itself comprehended in Praṇava is declared by the Chhandogas in the following words:
+
+“As all leaves are fast bound in the stalk, so, is all speech fast bound in the syllable ‘Om.’ The syllable ‘Om’ is all this.”[4]
+
+Just as the vaṭa, aśvattha and other fig leaves are pervaded by fibres running through them, so is the whole speech pervaded by the syllable ‘Om.’ We should bear in mind that it is through the syllable ‘a’ that the whole speech is comprehended in the Praṇava, as declared in the Aitareyaka:
+
+“‘A’ is the whole of speech; and manifested through different kinds of contact (mutes) and of winds (sibilants), it becomes many and different.”[5]
+
+Those sounds which are termed sparśas and those which are termed ūṣmans are uttered in the Mātṛkā-mantra with ‘a’ attached to them. The sound ‘a’ is therefore said to be embodied in the whole speech. Thus has been shewn how Praṇava is ‘of all forms,’ embodied in the whole universe. Praṇava manifested itself to Prajāpati as the highest or most essential element of the Vedas. Accordingly the Chhandogas read as follows:
+
+“Prajāpati brooded on the world. From them thus brooded on threefold knowledge issued forth. He brooded on it, and from it thus brooded on issued the three utterances (vyāhṛtis), Bhūḥ, Bhuvaḥ, Svaḥ. He brooded on them, and from them thus brooded on issued the syllable ‘Om’”[6]
+
+To brood upon the worlds is to meditate deeply upon them with a view to find out their essence. To issue forth is to clearly shine forth as the essence. Immortality or freedom from death constitutes what is known as liberation, and that is the end for which the syllable ‘Om’ manifested itself. Hence it is that the Chhandogas, in the opening section treating of the syllable ‘Om,’ read at the commencement, “He that is well established in Brahman attains immortality.” Praṇava being the designation of Brahman, he alone who devoutly contemplates Praṇava can be said to be well established in Brahman.
+
+May He, the Supreme Lord, who is designated by Praṇava, cheer me, the seeker of wisdom, (by endowing me) with the power of retaining in memory the scriptural texts and their teaching. May I, O God, by Thy Grace grasp the immortal, i.e., the scriptural texts and their teachings whereby to attain immortality.
+
+Prayer for physical and moral health.
+Having given the mantra for acquiring retentiveness, the śruti now proceeds to teach a mantra for securing immunity from sickness:
+
+2. Able may my body be, sweetest be my tongue! With ears much may I hear! The sheath of Brahman art thou, veiled by intelligence. What I have learned do Thou keep.
+
+Moreover, may my body be able! May my tongue be sweetest, uttering only what is most agreeable! With ears much may I hear! May my kārya-kāraṇa-sanghāta the aggregate of the causes and the effects, i.e., the gross physical body and the subtle senses making up my whole bodily organism—be competent for Ātma-jñāna, competent to acquire a knowdedge of the Self. And it is for the same end that I pray for medhā, intellectual retentiveness. Of Brahman, of the Paramātman or Highest Self, Thou art the sheath, as of a sword, being the seat of His manifestation.
+
+I speak of Thee as the sheath of Brahman because those who have cast aside all worldly desires perceive the Suprem e in Thee, and because, as both the designation and the symbol of Brahman, Thou art alone the means of perceiving Him.—(S.)
+
+Thou art indeed the Pratīka, the symbol of Brahman: in Thee Brahman is perceived. By worldly intelligence Thou art concealed: that is to say, the truth concerning Thee is unknown to men of common intelligence.
+
+Concealed as Thou art[7] by their worldly intelligence, they whose thoughts are engrossed in the external objects do not contemplate Thee, the Divine Being, who givest immortality.—(S.)
+
+Do Thou guard what I have heard, do thou guard my wisdom, the knowledge of the Self and the like which I have acquired by hearing the scriptural texts; that is to say, do Thou enable me to acquire wisdom and retain it.
+
+Do Thou guard my wisdom from the attacks of attachment, aversion and other such evils: do Thou so watch that when I am engaged in the study of scriptures and in other means of acquiring knowledge, I may not meet with any obstacles to wisdom, such as worldly attachment and the like.—(S.)
+
+These mantras are to be repeated by him who wishes to improve the retentive power of memory.
+
+As I seek wisdom, may my body be healthy and thus efficient for a practice of contemplation! May my tongue be endued with extreme sweetness; may it be an apt organ wherewith to recite the scriptural texts! May I hear many a scriptural text conducive to the growth of wisdom: may I not be afflicted with the evil of deafness. O Praṇava, Thou art the place where I may meditate upon the Supreme Being, the Cause of the universe. Just as a leather-sheath is the place for preserving a sword, so is Praṇava the place for a safe meditation of Brahman. Accordingly, concerning the syllable ‘Om,’ the Kaṭha-Upaniṣad says:
+
+“This is the best means, this the highest means.”[8]
+
+Thus Praṇava is associated with the retentive power of intellect. Do Thou, O Supreme Lord, designated as Thou art by that grand Praṇava, protect my learning—all the secret truths of the Veda that I have learned with my ears— by way of removing the obstacles of forgetfulness and the like.
+
+Prayer for fortune.
+Here follow the mantras with which the seeker of fortune should offer oblations:
+
+3. Bringing to me and increasing ever and anon clothes and kine, food and drink, doing this long, do Thou then bring to me fortune woolly, along with cattle. Svāhā!
+
+Then,[9] after endowing me with medhā or intelligence, do Thou endow me with fortune which in an instant—rather, ever—will bring to me and increase clothes and kine, food and drink. For to one who is devoid of wisdom fortune is indeed only a source of evil.
+
+Works conducing to man’s good' in this or the future world can be accomplished only by means of wealth, human and divine,—i. e., material wealth such as money, and spiritual wealth such as contemplation of the Divine Being and wisdom. Hence the prayer for the two.—(S.)
+
+Fortune is, said to be wholly because the fortune sought for includes goats and sheep as well as other kinds of cattle. From the context we are to understand that here the syllable ‘Om’ is addressed. The word[10] ‘svāhā’ shews that the mantra is intended for an oblation.
+
+The word also marks the end of a mantra here as well as in the succeeding cases.—(S.)
+
+Do Thou, Supreme Lord, designated by Praṇava, secure to me fortune from all sources, providing me with clothes, etc., for my enjoyment, increasing them when acquired, preserving them, when thus increased, long and safe for me who is the seeker of wisdom......To that God, who will endow me with fortune, may this thing—clarified butter or the like—be an oblation!
+
+Prayer for obtaining disciples.
+Now the śruti gives five, mantras wherewith the person who has been endowed with fortune abounding in clothes, food, drink, etc., offers oblations with a view to obtain disciples for the propagation of the traditional wisdom.
+
+4. May devotees of Brahman come to me from every side! Svāhā!
+
+5. Variously may devotees of Brahman come to me! Svāhā!
+
+6. Well-equipped may devotees of Brahman come to me! Svāhā!
+
+7. Self-controlled may devotees of Brahman come to me! Svāhā!
+
+8. Peaceful may devotees of Brahman come to me! Svāhā!
+
+May disciples, intent on the acquisition of knowledge, come to me, a teacher of the traditional wisdom! Whatever be their respective ends,—be it cattle, or the region of svarga, or the region of Brahmā, or liberation,—to me may they come, endued with intellectual aptitude for wisdom, abstaining from all puerile, sportive outgoing activities of the sense-organs, free from anger and other evil tendencies of the mind!
+
+The mantras from the 5 to 8 are not read in this context in some countries, in the belief that they belong to some other recension.[11]
+
+Prayer for fame.
+Here follow the mantras productive of fayne as a teacher of traditional, wisdom:
+
+9. Famous among people may I become! Svāhā!
+
+10. Superior to the wealthiest may I become! Svāhā!
+
+...Superior to the wealthiest among the same class of people as myself, may I become; that is to say, may I be superior in virtues to the class of men who possess wealth!
+
+By Thy Grace, O Supreme Lord, may I be famous among all people as a teacher.........
+
+Prayer for union with the Divine.
+How the worshipper may become famous and superior is described in the following mantras:
+
+11. That Self of Thine, O God, may I enter! Svāhā!
+
+12. Do Thou, O God, enter me. Svāhā!
+
+13. In that Self of Thine, of a thousand branches, O God, do I wash myself. Svāhā!
+
+May I enter into Thee, the sheath of Brahman. Having entered into Thee, may I not be other than Thyself! Do Thou also, O Lord, enter into me. Let us be one alone in Self.[12] In Thee alone (as in a river) of a thousand branches, I wash all acts of sin.
+
+God (Bhagavat): ‘Bhaga’ is the name given to the six perfections collectively,—perfection in power, in virtue, in fame, in fortune, in wisdom, in non-attachment. May I, O Supreme Lord, enter into Thee, may I ever lovingly serve Thee as though I have become one with Thyself! Do Thou also enter into me, i.e., do Thou graciously hold me in great love as though Thou hast entered into me. In Thee, in Thy thousand forms, I wash myself. That is to say, devotion to Thee is the sole path to Bliss.
+
+Prayer for many disciples.
+The śruti then proceeds to give a mantra intended to secure many disciples, illustrating the thing by analogies.
+
+14. As waters run to a low level, as months into the year, so unto me may devotees of Brahman, O Disposer of all, come from every side! Svāhā!
+
+The year (aharjara, consumer by days, or consumer of days) is so called because, revolving round and round in the form of days, it wastes away the w'orlds, or because days are consumed in the year in which they are comprehended.
+
+As water flows quickly down an inclined level, ās months run into the year, not one of them transgressing it, so may the devotees of Brahman come unto me from all parts of tfiè country with extreme quickness, and may they never transgress me!
+
+Prayer for light and peace.
+15. Refuge[13] Thou art, to me do Thou shine forth; forth unto me must Thou come!
+
+Thou art like a refuge, like a rest-house close by, wherein to shake off all weariness. Thoū art the abode wherein resting, thy devotees can shake off all sīn and pain. Do Thou, therefore, shine forth to me. Do Thbū come unto me: do thou make me one with Thyself, as the metallic head of an arrow 'becomes one with the body it pierces into).
+
+The seeker of fortune, as spoken of in this section,—i.e., in the chapter on wisdom,—must be one who seeks wealth wherewith to perform the sacrificial rite? which serve to destroy all accumulated sins of the past. It is only on the extinction of these sins that wisdom shines forth, as the smṛti says:
+
+“Wisdom arises in men on the extinction of sinful karma. As in a clear mirror, they see the Self in the self.”
+
+Do Thou make me illustrious as the teacher of Brahma vidyā. Do thou come to me, i.e, be gracious to me.
+
+[1]:
+
+Chhā-Up. 2-23-4.
+
+[2]:
+
+Kaṭha-Up. 2-15.
+
+[3]:
+
+Aitareya-Āraṇyaka 2-1-6-1.
+
+[4]:
+
+Chhā. Up. 2-23-4.
+
+[5]:
+
+Aita. Āraṇyaka 2-3-6-14.
+
+[6]:
+
+Chhā. Up. 2-23-3, 4.
+
+[7]:
+
+As a sālagrāma stone is concealed by the idea of God.—(A.)
+
+[8]:
+
+Op. cit. 2—17.
+
+[9]:
+
+On my acquiring a knowledge of the Vedic teaching.—(S.)
+
+[10]:
+
+The word is explained to mean ‘May it be a fit oblation;’ or ‘the śruti has itself said.’
+
+[11]:
+
+Nor does Śri Śaṅkarāchārya recognise them as forming apart of this Upaniṣad
+
+[12]:
+
+i. e., do Thou destroy all cause of distinction.—(S.)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1484,6 +2210,98 @@ title = "०१ शीक्षा-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The meditation with regard to conjoining has been stated. After that have been dealt with, in an orderly way, the mantras for one who desires intelligence and prosperity. They, too, are indirectly helpful to knowledge. Then is being commenced the internal meditation on Brahman as identified with the Vyāhṛtis,footnote{Bhūḥ, bhuvaḥ, suvaḥ, etc., which stand for the respective worlds, are technically called the Vyāhṛtis. "These Vyāhṛtis had been accepted with faith (by the student). If Brahman is now taught by ignoring them, it will not be comprehended by the student's intellect. Hence Brahman embodied in the Vyāhṛtis as Hiraṇyagarbha, is being presented for his inward meditation."—A. G.} which has for its result the attainment of independent sovereignty (Tai. I. vi. 2). The recital of the text bhūḥ bhuvaḥ suvaḥ iti, is for drawing attention to what was stated (earlier). The statement etāḥ tisraḥ, these three, is for calling up to memory the ones that have been enumerated; and vai (indeed) is used for refreshing the memory with regard to the things called up. Thus we are reminded of these three well-known Vyāhṛtis. Tāsām, of these; this is the fourth Vyāhṛti called Maha. Māhācamasyaḥ, the son of Mahācamasa, pravedayate, knows—i.e. knew, or visualised, because (the particles) u, ha, and sma, refer to what is past; tām etām caturthīm, this fourth one. The mention of Māhācamasya is by way of alluding to the seer (Ṛṣi). And from the fact of his mention in the instruction here, it is to be understood that the remembrance of the seer, too, forms a part of the meditation. The Vyāhṛti that was seen (discovered) by Māhācamasya, Mahaḥ iti, as Maha; tat, that, is brahma, Brahman; for Brahman is great (mahat), and the Vyāhṛti, too, is Maha. What is that again? It is the Self—the word ātmā (Self) being derived from the root āp in the sense of encompassing; for the other Vyāhṛtis, comprising the worlds, gods, the Vedas, and the vital forces, are encompassed by the Self in the form of the Vyāhṛti, Maha, that is identical with the sun, the moon, the Atharva-Veda, and food. Therefore anyāḥ devāḥ, the other gods, are the aṅgāni, limbs. The mention of the gods is suggestive of the worlds and other factors as well. Since the others, viz the gods, the worlds, etc., are the limbs of the Self in the form of the Vyāhṛti, called Maha, therefore, the text says that the worlds etc., are made great by the sun etc., just as the limbs are made great, through the self (i.e. the trunk of the body). To become great (mahanam) is to grow, to develop; so mahīyante means (they) grow. Ayam lokaḥ (this world), agniḥ (fire), ṛgvedaḥ (the Ṛg-Veda), prāṇaḥ (exhalation)—these are the first Vyāhṛti, Bhūḥ. Similarly, each of the succeeding ones becomes fourfold.footnote{The Vyāhṛti, called Maha, is the trunk or self of the body of Brahman in Its aspect of Hiraṇyagarbha, for the trunk is the main thing on which are fixed and by which are sustained the subsidiary limbs. The first Vyāhṛti (bhūḥ) forms the legs; the second (bhuvaḥ) constitutes the hands; the third (suvaḥ) is the head of the Cosmic Person. The main injunction here is about the meditation on Brahman as embodied in the Vyāhṛtis. Then follow four other subsidiary meditations on the individual Vyāhṛtis, each of which is to be looked upon as identical with four things.}
+
+Maha is Brahman. Brahman means Om, for this being a context of words, any other meaning is inadmissible. The remaining portion is already explained. Tāḥ vai etāḥ, these above-mentioned ones—Bhūḥ, Bhuvaḥ, Suvaḥ, Mahaḥ; these catasraḥ, four—each individually is caturdhā, of four kinds, the suffix dhā, implying mode. The meaning is that they, forming groups of four (things), become fourfold (individually).footnote{As the moon is made of sixteen digits, so also the Cosmic Person can be imagined to be constituted by sixteen limbs. Hence by thinking on each of the four Vyāhṛtis as consisting of four parts, one really meditates on the Cosmic Person in His totality.} And the instruction, over again, regarding those very things that were thought of before, is for the sake of making a strict rule about the sequence of their meditation. Yaḥ veda, anyone who knows; tāḥ, those—the Vyāhṛtis as mentioned; saḥ veda, he knows. Knows what? Brahma, Brahman.
+
+Objection: Is it not a fact that when Brahman has been already known in (the text), "It is Brahman, it is the Self", there should not be the statement again, "he knows Brahman", as though It is still unknown?
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+[13]:
+
+Or the haunt of all living creatures,— (S.)
+
+Contemplation of Saṃhitā (conjunction) was first taught. Then followed the mantras intended for him who seeks wisdom and those intended for him who seeks fortune. These mantras subserve wisdom indirectly. Here follows the contemplation of Brahman within, in the form of Vyāhṛtis, the utterances hereby to secure the fruits of self-lordship (svārājya).
+
+Accordingly this section proceeds to extol His glory.—(S.)
+
+The three Vyāhṛtis being held in high regard, Brahman declared independently of them may not be readily accepted by the intellect; wherefore the śruti teaches the disciple to contemplate, within the heart, Brahman, otherwise termed the Hiraṇyagarbha, as embodied in the Vyāhṛtis.—(A.)
+
+The fifth arid the sixth anuvākas treat of the contemplation of Brahman; the fifth treating of the contemplation, of the subordinate Devatās, while the sixth treats of Brahman, the Supreme Devatā. First, the śruti speaks of the three Vyāhṛtis as the symbols of the three subordinate Devatās.
+
+The three Utterances.
+1. ‘Bhūḥ,’ ‘Bhuvaḥ,’ ‘Suvaḥ’: there are thus, verily, these three utterances.
+
+The utterances mentioned here are known as the most celebrated ones.
+
+Vyāhṛtis are so called because they are uttered in various rituals, such as agnihotra, as is well known to all.
+
+The Fourth Utterance.
+Having thus spoken of the three Vyāhṛtis well known in connection with the ritualistic section, the śruti proceeds to declare another Vyāhṛti as a symbol:
+
+2. Of them, verily, that one, the fourth, ‘Mahaḥ’, did the son of Mahāchamasa discover.
+
+This Vyāhṛti, namely ‘Mahaḥ’, is the fourth of them. It was the son of Mahāchamasa that discovered this fourth Vyāhṛti. As a past event is described here, the present tense should be understood in the sense of past time. Mention of Māhāchamasya is intended to show that the Vyāhṛti was discovered by a Ṛṣi. Since the name of the Ṛṣi is mentioned here, we understand that contemplation of the Ṛṣi forms an integral part of the upāsana taught here.
+
+Mahāchamasa is so named after the great vessel (chamasa) of Soma. The vesssel of Soma is spoken of as ‘great because it is used in most of the Soma Sacrifices. His son is the Ṛṣi here referred to as Māhāchamasya. That Ṛṣi teaches the Vyāhṛti ‘Mahaḥ’,—the fourth of the Vyāhṛtis of which three have been mentioned as Bhūḥ etc.,—as the main object of contemplation.
+
+Contemplation oī the Utterances.
+Now the śruti proceeds to enjoin how the four Vyāhṛtis should be regarded in contemplation.
+
+3. That is Brahman; that is Ātman; its limbs the other Gods.
+
+The Vyāhṛti uttered as Mahaḥ, and discovered by the son ot Mahāchamasa,—that is Brahman.[1] Indeed, Brahman is Mahat (the Great); and the fourth Vyāhṛti, too, is Mahaḥ.—What else is that Vyāhṛti?—It is that Ātman,[2] because it is all-reaching. The other Vyāhṛtis,—i. e., the worlds, the Gods, the Vedas, the prāṇas,—are all, indeed, reached by the Vyāhṛti, ‘Mahaḥ,’ i.e., by the sun, the moon, Brahman (Praṇava) and food respectively. The other Gods are therefore its limbs. Here ‘Gods’ stand for others also, namely, worlds, Vedas and prāṇas.
+
+‘Mahaḥ’, the fourth Vyāhṛti, should be regarded as Brahman, the Reality. Because it is Brahman, this fourth Vyāhṛti is Ātman abiding in the middle of the body. The other Gods of the Vyāhṛtis should be regarded as its limbs, namely, hands, feet, and the like.—Or, this may be a mere praise of the fourth Vyāhṛti, no contemplation of them as such being enjoined here.. The word ‘Mahaḥ’ being derived from a root meaning ‘to worship,’ it is but proper to praise the Vyāhṛti as Brahman, the Adorable One. Just as the conscious Self is superior to the limbs of the body, so ‘Mahaḥ’ the fourth Vyāhṛti is superior to the other Vyāhṛtis.
+
+Contemplation of the Utterances as the Worlds.
+The Upaniṣad proceeds to enjoin the contemplation' of the Vyāhṛtis as the worlds:
+
+4. As Bhūḥ, verily, is this world; as Bhuvaḥ, the mid-region; as Suvaḥ, the other world; as Mahaḥ, the sun; by the sun, indeed, do all worlds excel.
+
+Because Gods, the worlds, etc., are all the limbs of the Vyāhṛti ‘Mahaḥ,’ which is the trunk as it were, therefore it is said that by the sun the worlds attain growth and so forth. It is indeed by the trunk of the body that the limbs attain growth. Thus the first Vyāhṛti ‘Bhūḥ’ should be regarded as the world, as Agni, as the Ṛgveda, as prāṇa; and so should the other Vyāhṛtis be regarded each in four forms.
+
+The Vyāhṛti ‘Mahaḥ’ is the trunk as it were of Brahman or the Hiraṇyagarbha who ensouls the worlds etc. As the trunk of the body contributes to the growth of the limbs, so in the form of the sun etc., the Vyāhṛti ‘Mahaḥ’ contributes to the growth of the worlds and so on.—This is another reason why Mahaḥ is spoken of as Ātman, the first reason being that Mahaḥ reaches all.—(A. & S.)
+
+Because all worlds fall within the ken of our regard (mah = to regard with reverence) only when illumined by the sun, it is very proper that Mahaḥ should be regarded as the sun.......
+
+Contemplation of the Utterances as Gods.
+Now the Upaniṣad enjoins the contemplation of the Vyāhṛtis as Gods:
+
+5. As Bhūḥ, verily, is Agni, Fire; as Bhuvaḥ is Vāyu, the Air; as Suvaḥ is Āditya, the Sun; as Mahaḥ is Chandramas, the Moon; by Chandramas, indeed, do all luminaries excel.
+
+It is only when the moon shines that all the stars around shine in excellent forms.
+
+Contemplation of the Utterances as the Vedas.
+Then the Upaniṣad enjoins the contemplation of the Vyāhṛtis as the Vedas:
+
+6. As Bhūḥ, verily, as the Ṛks; as Bhuvaḥ, the Sāmans; as Suvaḥ, the Yajuses.; as Mahaḥ, Brahman; by Brahman, indeed, do all the Vedas excel.
+
+“Brahman” here means the syllable ‘Om’; none else can be meant here where we are concerned with words, namely, the Vedas.
+
+The Ṛks, the Sāmans, and the Yajuses refer to the mantras occurring in the three Vedas respectively. ‘Brahman’ here denotes the syllable ‘Om.’ By ‘Om’ indeed are all the Vedas made excellent, inasmuch as the recitation of the Vedas is preceded by that of the Praṇava.
+
+Contemplation of the Utterances as life-breaths.
+Now the Upaniṣad enjoins the contemplation of. the Vyāhṛtis as prāṇa, life-breath:
+
+7. As Bhūḥ, verily, is the upward life; as Bhuvaḥ, the downward life; as Suvaḥ, the pervading life; as Mahaḥ, the food; by food, indeed, do all lives excel.
+
+It is only when food is eaten that the cravings of vitality are satisfied.
+
+Vyāhṛtis represent Puruṣa in His sixteen phases.
+Now the Upaniṣad concludes its teaching concerning the Vyāhṛtis regarded as the worlds and so on:
+
+8. They, verily, these four (Vyāhṛtis) become fourfold; four, four are the Vyāhṛtis.
+
+They, namely, these four (Vyāhṛtis), Bhūḥ, Bhuvaḥ, Suvaḥ and Mahaḥ, are each fourfold, each being in four forms. Four in all, they become each four.—Reiteration of them as presented above is meant to impress that they should necessarily be contemplated in the aforesaid manner.
+
+It is not merely to magnify the Vyāhṛtis that this is repeated. It is intended to impress that each Vyāhṛti should be contemplated in its four aspects, so that the contemplation may comprehend the Supreme Spirit (Puruṣa) in His sixteen phases —(A.)
+</details>
+
 <details><summary>मूलम्</summary>
 
 संहिताविषयमुपासनमुक्तम् । तदनु मेधाकामस्य श्रीकामस्य चानुक्रान्ता मन्त्राः । ते च पारम्पर्येण विद्योपयोगार्था एव । अनन्तरं व्याहृत्यात्मनो ब्रह्मणः अन्तरुपासनं स्वाराज्यफलं प्रस्तूयते -
@@ -1527,6 +2345,41 @@ title = "०१ शीक्षा-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Answer: No, there is no fault; since the intention is to state some speciality about Brahman. It is true that Brahman was known as identified with the fourth Vyāhṛti (Mahaḥ), but the special fact of Its being realised within the heart was not known, nor were known the attributes beginning with "who is realised through mind (i.e. knowledge)" etc., and ending with "enriched with peace" (I.vi. 1-2) that are being presented through a relationship of substance and qualities. Therefore, with a view to speaking of these, the scripture assumes as though Brahman is unknown, and says, "he knows Brahman". Thus there is no defect. The idea is this: He, indeed, knows Brahman who knows It as qualified by the attributes to be mentioned hereafter. Hence the present chapter is connected with the succeeding one through a single idea; for in both the chapters there is but a single meditation. And this is borne out by an indication (liṅga), too. For (the continuity of thought and imagery involved in) the statement, "He resides in fire in the form of the Vyāhṛti Bhūḥ" etc., (occurring in the sixth chapter) points to the unity of the meditation. Moreover, this (unity) follows from the absence of any (independent) verb of injunction, for (in the sixth chapter) there is no such imperative word as veda (should meditate), upāsitavyaḥ (is to be meditated on).footnote{"We do not find two independent verbs of injunction, from which to get the idea of two independent meditations. Besides, the division of the two chapters can be justified by holding the one as dealing with a primary injunction and the other with a subsidiary injunction. Accordingly, there is no justification for splitting up the meditation."—A. G.} And again since the statement tāḥ yaḥ veda (he who meditates on them) (I.v.3) implies something that has still to be stated, there is nothing to lead to a splitting up of the meditation (into two). And by asserting that there is an intention of stating some speciality, it has already been shown (by us) how this chapter has an ideological connection with what follows.
+
+Asmai, to this one—who has known thus: sarve devāḥ, all the deities—that form the limbs; āvahanti, carry, bring;, baliṃ, offering--i.e. when "he himself attains independent sovereignty" (I.vi.2).
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+Each Vyāhṛti becoming four, the Vyāhṛtis in all become sixteen. To show that all of them should enter into the contemplation, ‘four’ is twice repeated in the last sentence.
+
+Contemplation of the Utterances enjoined.
+Now the Upaniṣad enjoins the contemplation of the Vyāhṛtis:
+
+9. Whoso contemplates them, he knows Brahman; to him do all Devas offer tribute.
+
+He who contemplates the Vyāhṛtis mentioned above knows Brahman,
+
+(Objection):—Brahman being already known,—as has been declared above “That is Brahman; That the Ātman,”—there is no necessity to declare here that he knows Brahman, as if Brahman were unknown before.
+
+(Answer:) —No. There is no room here for such objection, because the śruti intends to teach something in special about Brahman.—True; that the fourth Vyāhṛti is Brahman has been known; but neither the distinctive feature of His being knowable within the heart nor the whole description (to be given in the next lesson) of Himself and of His attributes,—that He is formed of thought, that He is full of peace, and so on,— is yet known. It is indeed with a view to teach all this that the śāstra looks upon Brahman as if unknown and says “he knows Brahman.” Hence no room for the objection. The meaning is this: he knows Brahman, who contemplates Him as possessed of all the attributes to be described in the sequel. So that this lesson relates to the same thing that is treated of in the next: both the lessons treat, indeed, of one and the same upāsana. And there is also something in the sequel which points to this conclusion. The words “He is established in Fire as Bhūḥ” constitute a mark pointing to the unity of upāsana. Nothing here goes to signify that two distinct contemplations are here enjoined. There are no words, indeed, such as ‘Veda,’ ‘upāsīta,’— i.e. ‘let him regard’, ‘let him contemplate,’— marking off one injunction from the other., The words “he who knows (veda) them,” occurring in the fifth lesson refer to what is to come next and does not therefore point to any distinction in the contemplation (upāsana). It has been shewn how these words refer to what is to be said in the next lesson which teaches the distinctive features of Brahman (to be contemplated here).
+
+To him who contemplates thus, all Devas, becoming his subordinates, bring tribute on his attaining to selflordship (svārājya). All the worlds as well as all Devas contribute to his enjoyment according to their respective powers. This is the fruit accruing to the contemplator.
+
+To him who contemplates the Vyāhṛtis regarded as the Earth and. so on, Indra and all other Gods pay reverential homage.
+
+(Objection):—He who contemplates symbols such as the Vyāhṛtis here spoken of cannot attain to the Brahmā-loka, inasmuch as in the Vedānta-sūtras, IV. iii. 15, it has been determined that those alone attain to that region who contemplate Brahman independent of a symbol. Thus as they do not attain to Brahman, it is not right to say that he is worshipped by all Gods.
+
+(Answer):—No such objection can be urged here. For, when a person contemplates the Vyāhṛtis, he contemplates Brahman also as taught in the next lesson. The contemplation of Brahman is, indeed, the primary factor, while the contemplation of the Vyāhṛtis is supplemental to it. The contemplator, therefore, does attain to Brahman, and it is but right to say that he will be worshipped by all Gods.
+
+[1]:
+
+That is to say, let this fourth vyāhṛti be contemplated upon as Brahman. It should be regarded as Brahman, because of its greatness, and as Ātman because it pervades all.—(S.)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1813,6 +2666,44 @@ title = "०१ शीक्षा-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+It has been said that the other deities, viz those of Bhūḥ, Bhuvaḥ, and Svaḥ, are the limbs of Brahman as identified with the Vyāhṛti called Mahaḥ. Just as a Sālagrāma (a stone symbol of Viṣṇu) is in the case of Viṣṇu, so the cavity of the heart is being presented as the place for the direct realisation of and the meditation on Brahman of which those Vyāhṛtis are the limbs. For when Brahman is meditated on there, It is directly realised as possessed of such attributes as being "realised through knowledge" etc., like a myrobalan fruit in the hand. Moreover, the way to the realisation (of Brahman) as the Self of all has to be stated. Hence begins this chapter:
+
+The word saḥ (he) is to be construed with ayam puruṣaḥ (this Person), skipping over the intermediate words. Yaḥ eṣaḥ, this (space) that is antaḥ hṛdaye, inside the heart. The heart is a lump of flesh in the shape of a lotus, which is the seat of the vital force, which opens out through many nerves, which has its stalk upwards and face downwards, and which is perceived as a familiar thing when an animal is dissected. Within that is the ākāśaḥ, space—that is quite familiar like the space within a water-pot; tasmin, within that; exists ayam puruṣaḥ, this Person—who was mentioned earlier. Puruṣa is (derivatively) so called because of sleeping (śayana) within puri, the city (of the heart); or He by whom the worlds, such as the earth, are filled up (pūrṇa) is the Puruṣa. (He is) manomayaḥ: manaḥ means knowledge, being derived from the root man implying, to know; manomaya means consisting of that knowledge, because of being realised through it.footnote{Since Brahman pervades the mind, It is realised in the mind which becomes transformed as knowledge (of Brahman).} Or manaḥ may mean the internal organ (mind), being derived from the root man in the sense of that through which one thinks; and one who presides over the mind, is identified with it, or is indicated by it, is manomaya. (He is) amṛtaḥ, deathless, hiraṇmayaḥ, effulgent. A path is being indicated which leads to the realisation of that Indra (i.e.
+
+Brahman) in His aforesaid nature who has these attributes, and who is realised within the cavity of the heart, and who is the Self of the man of knowledge. The nerve, called suṣumṇā, goes upward from the heart and is well known in the scriptures on Yoga. And that nerve runs, antareṇa, in the well-known middle part; tāluke (should be tālukayoḥ), of the two palates. And yaḥ eṣaḥ, that one—the piece of flesh which; stanaḥ iva avalambate, hangs down like a teat—between the palates; (the suṣumṇā runs) through that even—this is the idea. And yatra, where; keśāntaḥ, the ends or roots, of the hairs; vivartate, divide—i.e. the top of the head; reaching that place, (the path) emerges out of it, vyapohya, splitting; śīrṣakapāle, the skull-bones on the head; that which (thus) issues forth, sā indrayoniḥ, that is the path of Indra, Brahman—the path for the realisation of His true nature. The man of knowledge, who thus realises the Self as identified with the mind, passes through the head, and pratitiṣṭhati, gets established; agnau, in Fire—(the deity) who presides over this world, who is identified with the Vyāhṛti Bhūḥ, and who is a limb of the great Brahman (as identified with Mahaḥ). The idea is that the enlightened man pervades this world through his identity with Fire. Similarly, Bhuvaḥ iti, as the second Vyāhṛti Bhuvaḥ, that is identified with Air; vāyau, in Air;
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+[2]:
+
+Ātman is derived from a root which means ‘to reach,’ ‘to pervade.’
+
+It has been said that the other Gods represented by Bhūḥ, Bhuvaḥ, and Suvaḥ are the limbs of Brahman, the Hiraṇyagarbha represented by Mahaḥ, the fourth Vyāhṛti. Now the śruti declares that the hṛdaya-ākāśa, the bright space in the heart, is the proper place for the contemplation and immediate perception of that Brahman whose limbs the other Gods are, just as the sālagrāma stone is the proper place for the contemplation of Viṣṇu. Indeed, when contemplated there, that Brahman is immediately perceived in all His attributes,—as formed of thought and so on,—as the āmalaka fruit is seen in full when held in the palm. It is necessary also to declare the path by which to attain to the state of the universal Self. With this end in view the śruti proceeds with the sixth anuvāka.
+
+Brahman in the Heart.
+1. Here, in this bright space within the heart, is He, that Soul who is formed of thought, undying, full of light.
+
+The heart is the lotus-like fleshy organ, the seat of life, with the apertures of many a nāḍī opening into it, with its head downward; and it is seen and well recognised by all when a sacrificial animal is dissected. There is ākāśa or bright space within it as there is in a vessel. Therein is the Puruṣa, the Soul, so called because He lies in the body, or because by Him the Earth and all other worlds are filled. He is mano-maya, formed of manas, thought or consciousness,— so described because He is known through thought or consciousness. Or, ‘manas’ may mean antaḥ-karaṇa, the organ of thinking, and the Manomaya is He who identifies Himself with thought, or whose characteristic mark it is. He is immortal. He is effulgent, full of light.
+
+Brahman, who has been declared as if He were remote, is now said to be the immediate one.—Do thou see the Self by thyself in the space within the heart. This space within the heart is the abode of buddhi, the intellect. There dwells the Soul (Puruṣa) to be cognised immediately as one formed of thought (Manomaya). The Soul is spoken of as Manomaya because, just as Rāhu, the eclipsing shadow, is seen along with the moon, so is the Soul directly seen only along with the manas. Or, because the manas is the organ by which the Soul (Puruṣa) can think of objects, He is spoken of as Manomaya. Or, the Soul is spoken of as Manomaya because He identifies Himself with manas; or because the Soul is manifested through manas, which therefore forms the mark pointing to His existence.-—(S).
+
+In the fifth lesson the contemplation of the subordinate Gods has been taught. The sixth treats of the contemplation of the paramount God.
+
+In the middle of the heart-lotus there is ākāśa, the bright space, of the same capacity as the thumb of the individual to whom the heart belongs, and so often talked of in the Śrutis and in the Yoga-Śāstras. In this bright space is Puruṣa, the Paramātman, the Highest Self, the All-pervading. He is no doubt everywhere; but here the śruti teaches that the heart is the place where we may contemplate and realise Him. Indeed, manas can intuitively realise Him only when, having been restrained by samādhi in the middle of the heart, it becomes one-pointed, as the śruti elsewhere says “He is seen by the sharp intellect.” The word ‘this’ (Sanskrit ‘ayam’= this here) preceding the word ‘soul,’ signifies immediateness and therefore shews that the Soul is capable of being immediately realised in intuition. That Soul shines forth in all His grace and beauty when contemplated in the middle of the heart. Accordingly the heart is spoken of in connection with the Dahara-vidyā and Śāṇḍilya-Vidyā.[1] Manas is the main feature of the Soul who is thus to be contemplated in the heart: those who seek knowledge realise Him by manas, and those who resort to contemplation have to meditate with manas. He transcends death and shines by His own light.
+
+The Path of Light leading to Brahman,
+Now the Śruti proceeds to show the path by which the sage attains to Brahman described above, as realised in the bright space of the heart, forming the very Self of the sage, and here referred to as Indra, the Lord:
+
+2. In the mid-region of the throat’s two pillars, that which hangs down like a nipple,—that is the birth-place of Indra, where the hair-end splits up dividing the two regions of the skull.
+
+There is a nāḍī (tube) called suṣumnā, passing upward from the heart, and often referred to in the yoga-śāstras. It passes through the mid-region of the throat’s two pillars, as also of that bit of flesh which hangs down like a nipple between the throat’s two pillars, and through the region of the skull where the roots of hair lie apart. When it reaches this last place, the nāḍī passes up breaking open the two regions of the head. That is the birth-place of Indra, that the path by which to attain to one’s own true nature.
+
+The suṣumnā-nāḍī which starts up from the heart forms the path by which to reach Indra, the Lower Brahman presented here for contemplation. This path will be found described at length in the works on Yoga. The sage has to force his way up through the nipple-like piece of flesh hanging down in the throat with its face turned downward, and to pass by the path of suṣumnā filled with udāna-vāyu, the up-going current of the vital air. This, it should be known, is the path of Indra, and the sage can effect his passage through it by means of the Rechaka-Prāṇāyāma, that process of restraining breath which consists in driving the life-current upwards and outwards. Passing by that path, he breaks open the two regions of the skull and reaches the surface of the head where we find the hair-roots parted frorn one another—(S. & A.)
+</details>
+
 <details><summary>मूलम्</summary>
 
 भूर्भुवः सुवः स्वरूपा मह इत्येतस्य हिरण्यगर्भस्य व्याहृत्यात्मनो ब्रह्मणोऽङ्गान्यन्या देवता इत्युक्तम् । यस्य ता अङ्गभूताः, तस्यैतस्य ब्रह्मणः साक्षादुपलब्ध्यर्थमुपासनार्थं च हृदयाकाशः स्थानमुच्यते, सालग्राम इव विष्णोः । तस्मिन्हि तद्ब्रह्म उपास्यमानं मनोमयत्वादिधर्मविशिष्टं साक्षादुपलभ्यते, पाणाविवामलकम् । मार्गश्च सर्वात्मभावप्रतिपत्तये वक्तव्य इत्यनुवाक आरभ्यते -
@@ -1851,6 +2742,41 @@ title = "०१ शीक्षा-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+"he gets established"—this is understood, He becomes established, āditye, in the Sun, Suvaḥ iti, as the third Vyāhṛti Svaḥ, which is identified with the Sun. He becomes established brahmaṇi, in Brahman; Mahaḥ iti, as the fourth Vyāhṛti Mahaḥ, which is identified with Brahman and of which the others are parts. Remaining in them as identified with them and becoming Brahman, āpnoti, he attains; svārājyam, the state of a sovereign—he himself becomes a king who rules over all others, just as Brahman does over the gods that form Its limbs. And the deities that become his limbs carry offerings to the enlightened man just as they do to Brahman. Āpnoti manasaspatim, he attains the lord of the mind; since Brahman is all pervasive, It is the lord of all the minds; for It thinks through all the minds; a man who meditates thus attains It. Moreover, bhavati, he becomes; vākpatiḥ, the ruler of all the organs of speech. Similarly, also cakṣuṣpatiḥ, the ruler of all the eyes; śrotrapatiḥ, the ruler of all the ears; and vijñānapatiḥ, the ruler of all kinds of knowledge. The idea is that he, being all-pervasive, becomes possessed of the respective senses through identification with the sense of all beings. Besides, tataḥ, over and above all that; etat bhavati, he becomes this. What is that? The answer is being given; (He becomes) ākāśaśarīram—that which has ākāśa (space) as its body or whose body is as subtle as ākāśa. Who is that? Brahma, the Brahman, that is being discussed.
+
+It is satyātma: that which has satya, the gross and the subtle as also truth as Its ātmā, real characteristic, is this satyātma. (That Brahman is) prāṇārāmam: that which has its āramaṇa, disport, in the prāṇas, vital forces, is prāṇārāma; or that in which life finds its ārāma, delight, is prāṇārāma. (It is) mana-ānandam: that whose mind (manaḥ) has become bliss (ānanda), a producer of happiness is mana-ānanda. (It is) śānti-samṛddham: śāntiḥ is peace; the very entity that is peace, being also prosperous (samṛddha) is śānti-samṛddha; or that which is seen to be enriched (samṛddha) with peace is śānti-samṛddha. (It is) amṛtam immortal by nature. These additional attributes are to be understood as belonging to the earlier context beginning with manomayaḥ etc. Thus prācīnayogya, O Prācīnayogya; upāssva meditate on the aforesaid Brahman as possessed of the qualities of being realisable through knowledge etc. This is a presentation of the teacher's utterance by way of demonstrating his love (for meditation). The meaning of the word upāsanā (meditation) has already been explained.
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+The right and left sides of the mouth’s interior situated just above the root of the tongue are called the tālukas, “the throat’s two pillars.” Between them lies a small piece of flesh hanging down like the nipple of a heifer, and often referred to in the Yogaśātras,[2] quite visible to others, and even touched by an exper c in the Lambikā-yoga[3] with the tip of his own tongue. That is the seat of Indra, of Parame-śvara, the Supreme Lord. This piece of flesh stands for the Suṣumnā nāḍī; and the śruti here speaks of it as if it were Suṣumnā itself which lies quite close to it, in the same way that, when pointing out the moon, we point to the end of a tree’s branch as the place where the moon is. And penetrating into this nāḍī, the mind becomes one-pointed, and is then able to immediately realise the Paramātman, the Supreme Self. To this end the Kṣurikā-Upaniṣad reads as follows:
+
+“There are one-hundred and one nāḍīs. Of them suṣumnā is regarded the best, which rests in the Supreme, untainted, of the same form as Brahman. Iḍā lies to the left and Pingalā to the right. Between them is the Supreme Abode, and he that knows It knows the Veda.”
+
+Thus, the Suṣumnā-nāḍī is the abode of the Supreme Lord. And it is His abode because it is also the path by which to attain immortality. That it is the path to immortality is declared by the Chhandogas and the Kaṭhas as follows:
+
+“Of the heart there are a hundred nāḍīs and one more; of them that one pierces right through the head. Rising up by this, one reaches deathlessness; the others, leading in divers ways, are used for going out.”[4]
+
+The Suṣumnā-nāḍī forces its way up between the right and left portions ot the head especially there where the roots of the hair lie. Just as the tip of the hair beyond which there is no hair is spoken of as the hair-end, so here the root of the hair below which there is no hair is spoken of as the hair-end.
+
+State of Brahman attained.
+Having thus taught the path of the upāsaka’s exit for attaining the fruit of the contemplation, the śruti proceeds to declare what that fruit is:
+
+3. In Agni as Bhūḥ he rests, in Vāyu as Bhuvaḥ, in Āditya as Suvaḥ, in Brahman as Mahaḥ. He attains self-lordship ; he attains to the lord of manas, the lord of speech, the lord of sight, the lord of hearing, the lord of intelligence. Then he becomes this,—the Brahman whose body is the bright space, whose nature is true, whose delight is life, whose manas is bliss, who is replete with peace, who is immortal.
+
+By that path, he who thus contemplates and realises that Self who is formed of thought makes his exit from the head and becomes established in Agni (Fire),— represented by the Vyāhṛti ‘Bhūḥ,’—who is the lord of this world, a limb as it were of the Great Brahman; i.e., in the form of Agni he pervades this world. Similarly in Vāyw, Air, represented by the second Vyāhṛti, ‘Bhuvaḥ,’ he is established. So, too, he is established in Āditya, the Sun, represented by the third Vyāhṛti, ‘Suvaḥ.’ He is also established in Brahman, the main body represented by the fourth Vyāhṛti, ‘Mahaḥ.’ Resting in them all as their very Self, becoming Brahman Himself, he attains to svārājya, selflordship; i. e. he becomes himself the lord of the subordinate Gods, in the same way that Brahman is their lord.
+
+In this world, he who has none else for his king, who is himself the king, is said to be a svarāj, an independent lord. The contemplator becomes such a king here and attains to such kingship over manas, speech, sight, ear, intellect; there is no doubt of it. Such excellent results accrue from the contemplation of the Divine Being described above—(S.)
+
+And to him all Gods will offer tribute in subordination to him, just as they offer tribute to Brahman. He attains to the lord of manas: he attains indeed to the Lord of all minds, to Brahman who is the Soul of all things, It is indeed Brahman who thinks with all minds. To Brahman he attains who contemplates Him in the aforesaid manner. Moreover, he becomes the lord of all organs of speech, the lord of all organs of sight, of all organs of hearing, and of all organs of understanding. As the Soul of all things he becomes the owner of the sense-organs of all beings of life.
+
+Moreover, he becomes something even greater than that; he becomes, to wit, the very Brahman of whom we are speaking, whose body is ākāśa, the bright space,— rather, whose body is as subtle as ākāśa; whose nature is true whether expressed through matter with form or through formless matter; who sports in the prāṇas or life-functions, who is the pleasure-ground of all life-functions; to whom the mind causes nothing but happiness; who is peace and perfection, who is found full of peace and endued with the attribute of immortality.—It should be here understood that these additional attributes pertain to the same Being who has been already described as Manomaya and so on.
+
+The Śruti here describes the form of Brahman represented by the Vyāhṛti, with a view to enjoin the contemplation thereof. As the life-giving Soul of the three worlds, this Brahman expresses Himself in as ‘sat-tya,’ as ‘sat’ and ‘tyad,’ as ‘rnūrta’ and ‘amūrta,’ as matter with form and as matter with no form.[5] He has His pleasure-ground in the senses (prāṇas); or, in Him the senses have their pleasure-ground.—(S.)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2063,6 +2989,11 @@ title = "०१ शीक्षा-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Of that very Brahman (i.e. Hiraṇyagarbha) that has been presented for meditation as identified with the Vyāhṛtis, another meditation, as identified with the groups of five things beginning with the earth, is being stated. Because of the similarity of the number five, they are equated with the metre called Paṅkti.footnote{Sampat is a kind of meditation in which a lower thing is thought of as some other higher thing because of some point of similarity. Here the point of similarity is the number five. The different five factors, constituting the lower human personality, are here identified with the factors making up the higher cosmic Virāṭ.} Thereby everything becomes identified with Paṅkti. And a sacrifice, too, is identified with Paṅkti, because the (metre) Paṅkti has five feet (with five letters in each), and a Vedic text says. "The sacrifice is equated with Paṅkti"footnote{Since a sacrifice is performed with five factors—the sacrificer and his wife, the priest, divine wealth, and human wealth. Thus everything can be equated not only with the metre Paṅkti, but also with sacrifice.} (Bṛ. I.iv.17). As a result, all things beginning from the worlds and ending with the ātmā (Virāṭ) that are thought of as reduced to Paṅkti, are thereby virtually imagined to be a sacrifice. Through the sacrifice, thus imagined, one becomes Prajāpati, who is identified with all that is equated with Paṅkti. As to that, it is being shown how all this universe consists of Paṅkti (five factors):
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदेतद्व्याहृत्यात्मकं ब्रह्मोपास्यमुक्तम् , तस्यैवेदानीं पृथिव्यादिपाङ्क्तस्वरूपेणोपासनमुच्यते -
@@ -2093,6 +3024,11 @@ title = "०१ शीक्षा-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The earth, sky, heaven, the (primary) quarters, and the intermediate quarters—these constitute the groups of five in the context of the worlds. Fire, Air, Sun, Moon, Stars—these constitute the group of five deities (lit. shining ones). Water, herbs, trees, space, and ātmā, constitute the collection of five natural things. The word ātmā implies the cosmic gross body (Virāṭ) because this is a context of natural factors. Iti adhibhūtam, this with regard to natural things—this expression is used to imply the two groups of five worlds and the five deities as well, because the collections of the five worlds and the five deities, too, have been mentioned earlier. Atha, after that; adhyātmam, with regard to the human person—the three groups of five each, in the context of the individual, are being stated: Those beginning with prāṇa (function of exhaling) constiute the group of five vital forces. Those starting with cakṣu (eye) make up the group of five sense organs. Those commencing with carma (skin) form the group of five material constituents of the body. This much, indeed, is all that pertains to the human person. And the external also is fivefold. Therefore, etat adhividhāya, having imagined these thus; ṛṣiḥ, the Vedas, or some seer endowed with this vision; avocat, said. What? That is being said: pāṅktam vai idam sarvam, all this is constituted by five factors; pāṅktena eva, through the fivefold ones—the ones relating to the human person; spṛṇoti, one strengthens, fills up; pāṅktam, the (external) fivefold ones; that is to say, they are realised as identical. The meaning is that, he who realises all this (existence) as fivefold becomes identified with Prajāpati Himself.footnote{Constituted by the five elements.}
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2222,6 +3158,11 @@ title = "०१ शीक्षा-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The meditation on Brahman as identified with the Vyāhṛtis was stated (Tai. I.v.vi). Then followed a meditation on the same Brahman, conceived of as a fivefold entity (Tai. I.vii). Now is being enjoined a meditation on Om which is involved as a factor in all meditations. For though Om is a mere word, it becomes a means for the attainment of the supreme Brahman or of Hiraṇyagarbha in accordance as it is meditated on with the idea of the supreme Brahman or of Hiraṇyagarbha. For just as an image is a symbol of Viṣṇu, so is Om a symbol for both, (Brahman and Hiraṇyagarbha), in accordance with the Vedic text: "One becomes united with either of the two with the help of this sanctuary (i.e. symbol)" (Pr. V.2).
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्याहृत्यात्मनो ब्रह्मण उपासनमुक्तम् । अनन्तरं च पाङ्क्तस्वरूपेण तस्यैवोपासनमुक्तम् । इदानीं सर्वोपासनाङ्गभूतस्य ओङ्कारस्योपासनं विधित्स्यते ।
@@ -2259,6 +3200,11 @@ title = "०१ शीक्षा-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Om iti: the word iti (this) is used for distinguishing the word Om as such (and not its meaning). One should contemplate in one's mind, i.e. meditate, that Om, as a word, is Brahman. For om iti idam sarvam, all this, that consists of sound, is Om—since everything is permeated by Om, in accordance with another Vedic text: "As by the fibres (the leaves are pervaded, so by Om is pervaded all speech)" (Ch. II. xxiii. 3). And since all that is nameable is dependent on the names, it is said that all this is Om. The remaining passage is for the praise of Om, for it is to be meditated on. Om iti etat, this word that is Om, is anukṛtiḥ, a word of concurrence (lit. imitation). When somebody says, "I do", or "I shall go", another approves the act or speech by uttering the word Om. Therefore Om is imitation (approval). Ha, sma, and vai, indicate something well known, for Om is well known as a word of imitation (concurrence). Adi, moreover, āśrāvayanti, (they) make them recite, with the words of direction, "O śrāvaya iti, Om, make (the gods) hear"footnote{The priests offering oblations, get the direction from their leader thus: "Om, make the gods hear the formulas for oblations", and then they chant the mantras.}. Similarly, the singers of Sāmas, gāyanti, sing, (start singing); om iti, uttering the word Om. The reciters of the śastras, too, śaṁsanti, intonate; śastrāṇi, the śastras;footnote{The Ṛk mantras set to tune are the Sāmas; those that are not so set are the śastras.} om śom iti, by uttering the words "Om śom".footnote{Śam, meaning bliss, changes to śom, in om śom, uttered as an acceptance of the directions of the leading priest.} Similarly, the priest, Adhvaryu, pratigṛṇāti utters; pratigaram, the encouraging words; om iti, with the word Om.footnote{Adhvaryu is the priest in charge of the Yajur-mantras. The priest in charge of the Ṛg-mantras seeks his permission with the words "Om, may we pray". And he replies, "Om, this will be pleasing to us." Śaṅkarānanda, however, gives an alternative meaning thus: Pratigara is a rite; prati pratigaram, with regard to this rite; gṛṇāti, he utters (Om).} Brahmā, the priest called Brahmā (who is versed in all the Vedas and supervises the rite), prasauti, approves—through direction, makes them recite. When told, "I shall pour oblation", om iti agnihotram anujānāti, he gives permission for the Agnihotra sacrifice by uttering the word Om. Brāhmaṇaḥ, the Brāhmaṇa; pravakṣyan, when about to recite the Vedas, when intent on studying; āha, utters; om iti, the word Om—indeed; that is, he takes refuge in Om for the sake of study; under the idea, upāpnavāni iti, may I get—I shall acquire; brahma, the Vedas; upāpnoti eva brahma, he does master the Vedas. Or brahma means the supreme Self. (In this case the meaning is this): Pravakṣyan, wishing to make the Self attained; under the idea upāpnavāni iti, "May I attain, the supreme Self"; om iti āha, one utters the word Om—indeed; and he brahma upāpnoti eva, does indeed attain Brahman—through that Om. The purport of the passage is that, since the activities that are undertaken with the utterance of Om become fruitful, Om should be meditated on as Brahman.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2418,6 +3364,11 @@ title = "०१ शीक्षा-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+From the statement that knowledge alone leads to the attainment of independent sovereignty (Tai. I.vi), it may follow that the duties enjoined by Vedas and Smṛtis are useless. In order to avoid such a contingency, the duties are being presented here, so that they may be shown as contributory to the attainment of human goals.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विज्ञानादेवाप्नोति स्वाराज्यमित्युक्तत्वात् श्रौतस्मार्तानां कर्मणामानर्थक्यं प्राप्तमित्येतन्मा प्रापदिति कर्मणां पुरुषार्थं प्रति साधनत्वप्रदर्शनार्थ इहोपन्यासः -
@@ -2450,6 +3401,11 @@ title = "०१ शीक्षा-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The word ṛta has been explained.footnote{Tai. I. 1: The definite ideas regarding duty imbibed from scriptures} Svādhyāyaḥ is study (of the scriptures). Pravacana is teaching (of the scriptures), or self-recital of the Vedas (called brahmayajña). These, viz ṛta etc., are to be practised—this much is understood at the end of the sentence. And satyam means truthfulness in speech or what has been explained earlier;footnote{Tai. I. 1: Righteousness reduced to practice.} tapaḥ is austerity etc; damaḥ is the control of the outer organs; śamaḥ is the control of the inner organs (mind). Agnayaḥ, the fires—are to be piled up. And agnihotram, the Agnihotra sacrifice—is to be performed. And atithayaḥ, the guests—are to be adored. Mānuṣam means social good conduct; that too should be practised as the occasion demands. And prajā, progeny—is to be begotten. Prajanaḥ ca, and procreation in due course. Prajātiḥ is the raising of a grandson; in other words, the son is to be married. Learning and teaching are mentioned in all the contexts in order to imply that these two are to be carefully practised even by one who is engaged in all these duties. The comprehension of meaning is dependent on study; and the supreme goal (emancipation) is dependent on the understanding of the meaning. And teaching is for the preservation of that memory and for the increase of virtue. Therefore one has to entertain a love for learning and teaching. Satyam iti, truth alone—is to be practised. Satyavacāḥ is one whose speech consists of truth; or Satyavacāḥ is his name. Rāthītaraḥ, the teacher Rāthītara, born in the line of Rathītara, thinks. Tapaḥ iti, austerities alone—are to be undertaken. Taponityaḥ, one who is ever (nitya) steeped in austerity (tapaḥ), or whose name is Taponitya. The teacher pauruśiṣṭiḥ, who is the son of Puruśiṣṭi, thinks. Svādhyāya-pravacane eva, learning and teaching alone—are to be practised; iti this is what; the teacher thinks, who was Nākaḥ, Nāka by name, and Maudgalyaḥ, a son of Mudgala. Hi, since; tat, that—learning and teaching, verily constitute tapaḥ, austerity; therefore they are to be followed—this is the idea. Although truth, austerity, learning, and teaching were mentioned earlier, they are dealt with over again in order to show solicitude for them.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2576,6 +3532,13 @@ title = "०१ शीक्षा-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The mantra commencing with aham vṛkṣasya rerivā is introduced here for the sake of self-recital (japa), and from the context it follows that the self-recital is for the sake of development of knowledge; for the present topic is concerned with knowledge, and no other purpose appears to be implied; moreover, it is considered that knowledge arises in one whose mind is purified by self-recital.
+
+Aham, I—as the self that rules from within—am; rerivā, the invigorator; vṛkṣasya, of the tree—the tree of saṁsāra (the world), that is subject to uprooting. My kīrtiḥ, fame — is high; iva, like; pṛṣṭham, the ridge; gireḥ, of a mountain. Ūrdhvapavitraḥ, I who am the all-pervasive Self, and whose ūrdhvam, cause, is pavitram, purifying, revealable through knowledge — the pure, supreme Brahman — that I am ūrdhvapavitra. Vājini iva is the same as vājavati iva; vājam is food, and (vājini means) in one that is possessed of food — that is to say, in the sun. Just as it is a fact, well known from hundreds of Vedic and Smṛti texts, that the amṛtam, nectar, the reality of the Self, that is lodged in the sun, is pure; similarly, asmi, am I; the svamṛtam, beautiful, holy, reality of the Self. Savarcasam means effulgent; and draviṇam is wealth; (and) "I am that (wealth) that is the reality of the self" — the expression "I am" is to be supplied at the end. Or the knowledge of Brahman is effulgent, inasmuch as it reveals the reality of the Self; and it is called wealth, being comparable to wealth because of its producing the bliss of emancipation. On this interpretation, "(this wealth) has been attained by me" (and not "I am") has to be supplied at the end. I, whose wisdom (medhas) is beautiful (su), characterised by omniscience, that I am sumedhāḥ; this fine wisdom being due to my being endued with the skill of preserving, creating, and destroying the world. And therefore, I am amṛtaḥ, possessed of the attribute of immortality, (and) akṣitaḥ, inexhaustible, undecaying. Or the (latter) word may be ukṣitaḥ soaked in, i. e. soaked in amṛta, nectar; for there is a Brāhmaṇa text, too: "I am soaked in nectar." Iti, thus; was the vedānuvacanam: vacanam is the statement tnu, after — after the attainment of, vedaḥ i. e. vedanam, ahe realisation of the unity of the Self — triśaṅkoḥ of Trinśaṅku — a seer who had known Brahman and become Brahman. This statement (of his) was for the sake of expressing the fact that he had reached the goal of all desires, just like Vāmadeva (Ai. II. 5). The idea is that the traditional text in the form of the mantra, as visualised by Triśaṅku through the eyes of a seer, reveals the knowledge of the Self. And it can be understood that the self-repetition of this mantra is calculated to lead to knowledge. From the introduction of duty in the chapter commencing with, "Righteousness and" (I. ix), and the conclusion later on with the text, "Thus was the statement after the attainment of realisation", it becomes evident that the visions of the seers, with regard to the Self etc., become revealed to one who engages in the obligatory duties enjoined in the Vedas and Smṛtis, who is devoid of selfish motives, and who hankers after the realisation of the supreme Brahman.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2815,6 +3778,11 @@ title = "०१ शीक्षा-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+The instruction about duties, in the text commencing with "Having taught the Vedas", is meant to indicate that, before the realisation of Brahman, the duties inculcated in the Vedas and Smṛtis are to be performed regularly; for the Vedic reference to post-instruction (i. e. instruction after the study of the Vedas, implied in anuśāsti) is meant for creating proper tendencies in a man; for in accordance with the Smṛti, "He eradicates sin through austerities, and attains immortality through knowledge" (M. XII. 104), the knowledge of the Self dawns easily on one who has the proper mental disposition and whose mind is purified. And this Upaniṣad will say, "Crave to know Brahman through concentration” (III. ii. 5). Therefore, the duties are to be undertaken so that knowledge may emerge. From the mention of injunction implied in the expression, “imparts this post-instruction”, it follows that guilt will be the consequence of the transgression of the command. Moreover, there is the fact of the earlier treatment of the rites etc. Rites etc., have been dealt with before the introduction of the absolute knowledge of Brahman. And this Upaniṣad will show the absence of rites etc., after the rise of knowledge, in such passages as, “(Whenever the aspirant) gets fearlessly established (in Brahman)” (II. vii. 1), “(The enlightened man) has nothing to be afraid of” (II. ix. 1). “(Him, indeed, this remorse does not afflict): why did I not perform good deeds?” (II. ix. 1). Hence it is known that duties are calculated to lead to the dawn of knowledge through the eradication of sins accumulated in the past. And this is borne out by the Vedic text: “Crossing over death through rites etc., one attains immortality through meditation” (Īś. 11). The earlier inculcation of ṛta (righteousness) etc., (Tai. I. ix) was for the sake of avoiding the idea of their uselessness. And the present instruction is for making an obligatory rule about their performance, they being ordained for leading to the rise of knowledge.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3133,6 +4101,11 @@ title = "०१ शीक्षा-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Anūcya, having instructed; vedam, the Vedas; ācāryaḥ, the teacher; anuśāsti, imparts a post-instruction; i.e. anu, after the mastery of the verbal text; śāsti, makes him, i.e, the antevāsinam, the disciple, understand its meaning. Hence it is implied that a student, who has studied the Vedas, should not leave his preceptor's house without inquiring into the scriptural duties. And this is supported by the Smṛti: "One should begin the duties after understanding them" (Āp. II. xxi. 5). How does he instruct? The answer is: Satyam vada, speak the truth; satyam is that which accords with what is grasped through valid means of knowledge and is fit to be uttered; that thing vada, (you) speak. Similarly, dharmam cara, practise righteousness. Inasmuch as truth etc., are specifically mentioned, the word dharma (righteousness) is a generic term for all that is to be practised. Svādhyāyāt, from study; mā pramadaḥ make no deviation. Acāryāya, for the preceptor; āhṛtya, having brought, having offered; priyam dhanam, the desirable wealth, in exchange for the knowledge; and having taken a worthy partner with his permission, mā vyavacchetsīḥ, do not break; prajātantum, the line of progeny — the family line should not be broken. The idea is that, even though a son is not begotten, effort should be made for his birth through such rites as the Putreṣṭi, which conclusion follows from the mention of the son, procreation, and getting a grandson (in Tai. I. ix); for, otherwise, the single word procreation would have been mentioned (there). Satyāt na pramaditavyam, there should be no negligence about truth. Inadvertence about truth is tantamount to falsehood. So from the force of the word pramāda, inadvertence, it follows that a falsehood should not be uttered even through forgetfulness; this is the idea. Else there would have been a mere prohibition of untruthfulness. Dharmāt na pramaditavyam: since the word dharma relates to practices to be undertaken, the pramāda, inadvertence, consists in not undertaking the practices; that should not be the case. That is to say, righteous actions must be undertaken. Similarly, kuśalāt, from an action meant for one's own protection, na pramaditavyam. Bhūtiḥ means vibhūtiḥ, welfare; bhūtyai, from that welfare, from an activity meant for welfare, from propitious work; na pramaditavyam. Svādhyāya-pravacanābhyāṁ na pramaditavyam Svādhyāya is learning, and pravacana is teaching; there should be no carelessness about them. The idea is that they should be regularly practised.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्रैतच्चिन्त्यते विद्याकर्मणोर्विवेकार्थम् - किं कर्मभ्य एव केवलेभ्यः परं श्रेयः, उत विद्यासंव्यपेक्षेभ्यः, आहोस्विद्विद्याकर्मभ्यां संहताभ्याम् , विद्याया वा कर्मापेक्षायाः, उत केवलाया एव विद्याया इति । तत्र केवलेभ्य एव कर्मभ्यः स्यात् , समस्तवेदार्थज्ञानवतः कर्माधिकारात् ‘वेदः कृत्स्नोऽधिगन्तव्यः सरहस्यो द्विजन्मना’ इति स्मरणात् । अधिगमश्च सहोपनिषदर्थेनात्मज्ञानादिना । ‘विद्वान्यजते’ ‘विद्वान्याजयति’ इति च विदुष एव कर्मण्यधिकारः प्रदर्श्यते सर्वत्र ज्ञात्वानुष्ठानमिति च । कृत्स्नश्च वेदः कर्मार्थ इति हि मन्यन्ते केचित् । कर्मभ्यश्चेत्परं श्रेयो नावाप्यते, वेदोऽनर्थकः स्यात् । न ; नित्यत्वान्मोक्षस्य । नित्यो हि मोक्ष इष्यते । कर्मकार्यस्य चानित्यत्वं प्रसिद्धं लोके । कर्मभ्यश्चेच्छ्रेयः, अनित्यं स्यात् ; तच्चानिष्टम् । ननु काम्यप्रतिषिद्धयोरनारम्भात् आरब्धस्य च कर्मण उपभोगेनैव क्षयात् नित्यानुष्ठानाच्च प्रत्यवायानुपपत्तेः ज्ञाननिरपेक्ष एव मोक्ष इति चेत् , तच्च न, कर्मशेषसम्भवात्तन्निमित्ता शरीरान्तरोत्पत्तिः प्राप्नोतीति प्रत्युक्तम् ; कर्मशेषस्य च नित्यानुष्ठानेनाविरोधात्क्षयानुपपत्तिरिति च । यदुक्तं समस्तवेदार्थज्ञानवतः कर्माधिकारादित्यादि, तच्च न ; श्रुतज्ञानव्यतिरेकादुपासनस्य । श्रुतज्ञानमात्रेण हि कर्मण्यधिक्रियते, नोपासनज्ञानमपेक्षते । उपासनं च श्रुतज्ञानादर्थान्तरं विधीयते मोक्षफलम् ; अर्थान्तरप्रसिद्धेश्च स्यात् ; ‘श्रोतव्यः’ इत्युक्त्वा तद्व्यतिरेकेण ‘मन्तव्यो निदिध्यासितव्यः’ इति यत्नान्तरविधानात् मनननिदिध्यासनयोश्च प्रसिद्धं श्रवणज्ञानादर्थान्तरत्वम् । एवं तर्हि विद्यासंव्यपेक्षेभ्यः कर्मभ्यः स्यान्मोक्षः ; विद्यासहितानां च कर्मणां भवेत्कार्यान्तरारम्भसामर्थ्यम् ; यथा स्वतो मरणज्वरादिकार्यारम्भसमर्थानामपि विषदध्यादीनां मन्त्रसशर्करादिसंयुक्तानां कार्यान्तरारम्भसामर्थ्यम् , एवं विद्याहितैः कर्मभिः मोक्ष आरभ्यत इति चेत् , न ; आरभ्यस्यानित्यत्वादित्युक्तो दोषः । वचनादारभ्योऽपि नित्य एवेति चेत् , न ; ज्ञापकत्वाद्वचनस्य । वचनं नाम यथाभूतस्यार्थस्य ज्ञापकम् , नाविद्यमानस्य कर्तृ । न हि वचनशतेनापि नित्यमारभ्यते, आरब्धं वा अविनाशि भवेत् । एतेन विद्याकर्मणोः संहतयोर्मोक्षारम्भकत्वं प्रत्युक्तम् ॥
@@ -3382,6 +4355,11 @@ title = "०१ शीक्षा-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+So also devapitṛ-kāryābhyām, from duties towards the gods and manes; na pramaditavyam, there should be no deviation; the duties towards the gods and manes must be performed. Mātṛ-devaḥ is one to whom the mother is a deity; as such, you bhava, do become, mātṛ-devaḥ. Similarly, you become pitṛdevaḥ, ācārya-devaḥ, atithidevaḥ: the idea is that these (father, teacher, guest) are to be worshipped as gods. Moreover, yāni karmāṇi, those activities; that are anavadyāni, not blameworthy, that constitute the conduct of the good people; tāni sevitavyāni, those are to be resorted to - by you; no itarāṇi, not the others—the others that are censurable are to be shunned, though they may be followed by the good people. Yāni, those that are; asmākam, our—of us teachers; sucaritāni, good conduct - not opposed to scriptures; tāni, those—alone, upāsyāni tvayā, are to be performed by you, for the sake of unseen results; that is to say, they are to be undertaken regularly; no itarāṇi, not the others, that are opposed to these, though they be done by the teacher. Ye ke ca asmat-śreyāṁsaḥ, those who are superior to, or more praiseworthy than, us—whoever they may be—by virtue of their distinction in teachership etc.; and are brāhmaṇāḥ, Brāhmaṇas—and not Kṣatriyas and others; teṣām, of them; praśvasitavyam tvayā, the fatigue must be removed by you; āsanena, by the offering of a seat etc.; praśvāsanam is the same as prasvāśaḥ the removal of fatigue. Besides (the sentence may be construed thus): Teṣām āsane, in their assemblage, when they are assembled for a meeting; na praśvasitavyam tvayā, (so much as) deep breathing should not be done by you—you should only try to grasp the meaning of what they say.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विद्याकर्मणी मोक्षप्रतिबन्धहेतुनिवर्तके इति चेत् , न ; कर्मणः फलान्तरदर्शनात् । उत्पत्तिविकारसंस्काराप्तयो हि फलं कर्मणो दृश्यन्ते । उत्पत्त्यादिफलविपरीतश्च मोक्षः । गतिश्रुतेराप्य इति चेत् - ‘सूर्यद्वारेण’ ‘तयोर्ध्वमायन्’(क. उ. २ । ३ । १६) इत्येवमादिगतिश्रुतिभ्यः प्राप्यो मोक्ष इति चेत् , न ; सर्वगतत्वात् गन्तृभ्यश्चानन्यत्वात् । आकाशादिकारणत्वात्सर्वगतं ब्रह्म, ब्रह्माव्यतिरिक्ताश्च सर्वे विज्ञानात्मानः ; अतो नाप्यो मोक्षः । गन्तुरन्यद्विभिन्नदेशं च भवति गन्तव्यम् । न हि, येनैवाव्यतिरिक्तं यत् , तत्तेनैव गम्यते । तदनन्यत्वसिद्धिश्च ‘तत्सृष्ट्वा तदेवानुप्राविशत्’(तै. उ. २ । ६ । १) ‘क्षेत्रज्ञं चापि मां विद्धि सर्वक्षेत्रेषु’(भ. गी. १३ । २) इत्येवमादिश्रुतिस्मृतिशतेभ्यः । गत्यैश्वर्यादिश्रुतिविरोध इति चेत् - अथापि स्यात् यद्यप्राप्यो मोक्षः, तदा गतिश्रुतीनाम् ‘स एकधा’(छा. उ. ७ । २६ । २) ‘स यदि पितृलोककामः भवति’(छा. उ. ८ । २ । १) ‘स्त्रीभिर्वा यानैर्वा’(छा. उ. ८ । १२ । ३) इत्यादिश्रुतीनां च कोपः स्यात् इति चेत् , न ; कार्यब्रह्मविषयत्वात्तासाम् । कार्ये हि ब्रह्मणि स्त्र्यादयः स्युः, न कारणे ; ‘एकमेवाद्वितीयम्’(छा. उ. ६ । २ । १) ‘यत्र नान्यत्पश्यति’(छा. उ. ७ । २४ । १) ‘तत्केन कं पश्येत्’(बृ. उ. २ । ४ । १४) इत्यादिश्रुतिभ्यः । विरोधाच्च विद्याकर्मणोः समुच्चयानुपपत्तिः । प्रलीनकर्त्रादिकारकविशेषतत्त्वविषया हि विद्या तद्विपरीतकारकसाध्येन कर्मणा विरुध्यते । न ह्येकं वस्तु परमार्थतः कर्त्रादिविशेषवत् तच्छून्यं चेति उभयथा द्रष्टुं शक्यते । अवश्यं ह्यन्तरन्मिथ्या स्यात् । अन्यतरस्य च मिथ्यात्वप्रसङ्गे युक्तं यत्स्वाभाविकाज्ञानविषयस्य द्वैतस्य मिथ्यात्वम् ; ‘यत्र हि द्वैतमिव भवति’ (बृ. उ. २ । ४ । १४) ‘मृत्योः स मृत्युमाप्नोति’(क. उ. २ । १ । १०) ‘अथ यत्रान्यत्पश्यति तदल्पम्’(छा. उ. ७ । २४ । १) ‘अन्योऽसावन्योऽहमस्मि’(बृ. उ. १ । ४ । १०) ‘उदरमन्तरं कुरुते’ ‘अथ तस्य भयं भवति’(तै. उ. २ । ७ । १) इत्यादिश्रुतिशतेभ्यः । सत्यत्वं च एकत्वस्य ‘एकधैवानुद्रष्टव्यम्’(बृ. उ. ४ । ४ । २०) ‘एकमेवाद्वितीयम्’ ‘ब्रह्मैवेदं सर्वम्’ ‘आत्मैवेदं सर्वम्’(छा. उ. ७ । २५ । २) इत्यादिश्रुतिभ्यः । न च सम्प्रदानादिकारकभेदादर्शने कर्मोपपद्यते । अन्यत्वदर्शनापवादाश्च विद्याविषये सहस्रशः श्रूयन्ते । अतो विरोधो विद्याकर्मणोः । अतश्च समुच्चयानुपपत्तिः ॥
@@ -3574,6 +4552,11 @@ title = "०१ शीक्षा-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Moreover, whatever is to be given, deyam, should be given; śraddhayā, with reverence; it adeyam, should not be given; aśraddhayā, disrespectfully. It deyam, should be offered; śriyā, according to (one's) prosperity. And deyam, should be given; hriyā, with modesty. And deyam, should be given; bhiyā, with fear; and saṁvidā, with saṁvid, which means friendly action, etc. Atha, then—while you are conducting yourself thus; yadi, if—at any time; syāt, should there be; te, (in) your (mind); karma-vicikitsā vā vṛtta-vicikitsā vā: vicikitsā, doubt, with regard to the karmas, rites and duties, inculcated by the Vedas and Smṛtis, or with regard to vṛtta, conduct, consisting in customary behaviour; should there be doubt, then you vartethāḥ, should behave; tathā, in that manner; yathā, as, in the manner in which; tatra, with regard to that work or conduct; te, they—those Brāhmaṇas varteran, may behave; ye brāhmaṇāḥ, the Brāhmaṇas, who; syuḥ, may happen; tatra, at that time or place, to be yuktāḥ, adepts; tatra, in those works, etc.,—the word tatra being related with the remote word yuktāḥ—(the Brāhmaṇas who are) sammarśinaḥ, able deliberators; yuktāḥ, adepts in duties or customs; āyuktāḥ, not directed by others; alūkṣāḥ—is the same as arūkṣāḥ, not cruel (or not crooked) in disposition; dharmakāmāḥ, desirous of merit, i. e. not moved by passion. Atha, then; abhyākhyāteṣu: abhyākhyātāḥ are those who are charged by somebody with some doubtful guilt, with regard to them also; you should apply all the text, ye tatra, etc., in the way as shown before. Eṣaḥ, this is; ādeśaḥ, (the scriptural) injunction; eṣaḥ this is; upadeśaḥ, instruction—to sons and others by fathers and others; eṣā, this is veda-upaniṣat, the secret of the Vedas, i. e. the meaning of the Vedas. Etat, this is—verily; anuśāsanam, the behest of God—for the word ādeśa has already been explained as (scriptural) injunction. Or anuśāsanam means the direction of all those who are accepted as authoritative. Since this is so, therefore, etat, this; upāsitavyam, should be meditated on; evam, thus. Evam u ca etat upāsyam, and thus must this be meditated on—and this meditation is not to be neglected. The repetition is to show solicitude.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4011,6 +4994,1109 @@ title = "०१ शीक्षा-वल्ली"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Salutation to that (Brahman) which is of the nature of consciousness, from which this whole universe was born, into which it gets dissolved, and by which this is sustained.
+
+I bow down ever before those adorable Teachers by whom was explained this Upaniṣad in the past, by taking into consideration the words, the sentences, and the means of valid knowledge.
+
+With the grace of my Teacher, and for the benefit of those who prefer a clear exposition, I compose this explanation of this Upaniṣad that is the essence of (that section of the Vedas, called) the Taittirīya.
+
+Introduction: In the preceding textfootnote{The Taittirīya Āraṇyaka of which this Upaniṣad forms a part} have been studied the obligatory duties that are meant for diminishing the accumulated sins, and the optional rites that are resorted to by people craving for results. Now is commenced the knowledge of Brahman with a view to eschewing the causes that lead to the performance of karma.footnote{Rites, duties, etc., enjoined by scriptures.} Desire must be the source of karma, since it stimulates action; for no impulsion to activity is possible in the case of those whose desires have been fulfilled, they being then established in their own Self as a result of the absence of desire. And fulfilment of desires follows from the desire for the Selffootnote{Really speaking, desire relates to the non-Self, and this ceases on the realisation of the Self. Therefore "the desire for the Self" is to be understood as implying an unfettered devotion to the Self with the idea that It alone is the Reality, and nothing else exists.} inasmuch as the Self, indeed, is Brahman, and for the knower of Brahman will be declared the attainment of the Highest (Tai. II. i. 1). Therefore the continuance in one's own Self, on the eradication of ignorance, is tantamount to the attainment of the Highest, which fact is supported by such Vedic texts as: "One gets fearlessly established in (Brahman)" (II. vii), "He attains this Self made of Bliss" (II. viii. 5).
+
+Objection: May it not be said that emancipation consists in remaining established in one's own Self without any positive effort—a state that ensues as a consequence of the non-commencement of optional and prohibited activities, the exhaustion through enjoyment of karmas that are commenced, and the absence of sin owing to the performance of obligatory karmas. Or, otherwise, emancipation results from the activities themselves, since karmas are the source of that unsurpassable happiness which is called heaven.
+
+Answer: This cannot be so, because karma is multifarious; and, as such, there is the possibility that the actions, done in many previous births and bearing fruits (in this life) or remaining in abeyance, may have opposite results. Accordingly, since those of the actions that have not begun to bear fruit (in this life) cannot possibly become exhausted through enjoyment in (this) one single birth, it is reasonable that a fresh body may be created as a result of the residual fruits of action; and the existence of residual fruits of work is also proved by hundreds of Vedic and Smṛti texts such as: "Those who act here virtuously (take birth in a good womb)” (Ch. V. x.7); “Owing to the residual (results, the soul gets its future birth)” (Āp. II.2.2.3; Go. Sm. 11).
+
+Objection: The obligatory duties are calculated to consume all the good and bad fruits of actions that are still inoperative.
+
+Answer: No; for it is stated that the non-performance (of obligatory duties) entails pratyavāya. And the word pratyavāya means evil consequences. Since it is admitted that the obligatory duties are meant for warding off the evil consequence in the form of a future sorrow, they cannot be meant for consuming the actions that have not begun to bear fruit. Granted, however, that the obligatory duties are capable of dissipating the actions that are yet inoperative, it is only the impure ones that they can sweep away and not the pure ones; for there is no contradiction (between the pure actions and obligatory duties) inasmuch as the actions that have desirable results are pure by nature, and, as such, they cannot be logically opposed to obligatory duties, the pure and the impure alone being reasonably opposed to each other.
+
+Moreover, since desires, that are the springs of action, cannot cease unless there is enlightenment, there is no possibility of the eradication of actions as a whole. And it has been said that since desire has for its objects things other than the Self, it belongs to one who has not realised the Self; that there can be no desire in one’s own Self, It being ever realised;footnote{“To those who see everything as the Self, there can be really no object (of desire) and hence there is no possibility of desire”.—A.G.} and that the Self is the supreme Brahman. Besides, the non-performance of the obligatory duties is a negation, from which an evil consequence cannot reasonably follow;footnote{"A future sorrow is called a pratyavāya, which being a positive entity, cannot have a non-entity as its cause. For according to the Vedic text, 'Sin arises from sin' (Bṛ IV. iv. 5) sorrow is caused by the performance of prohibited actions."--A.G.} hence the non-observance of the obligatory duties is a pointer to the fruition of the evil consequences flowing from the sins accumulated in the past. Accordingly, the use of the suffix śatṛ (-ing) is not unreasonable in the text: "Not performing the obligatory duty (and performing the prohibited ones and getting attached to sense-objects, a man courts his downfall)"footnote{The use of the śatṛ (-ing) along with a negative (in 'not performing') cannot be construed to mean that non-performance is the cause of downfall; for the sentence bears a more reasonable interpretation. For good people point to evil consequences thus: "Had there been a proper performance of obligatory and occasional duties, there would have been an attenuation of accumulated sins. But this man did not perform the enjoined duties; hence there must be pratyavāya (i.e. non-elimination of future sorrow)." Non-performance is thus only a pointer and not a cause.} (M. XI. 44). Else there will emerge a positive entity from a non-entity, which fact will nullify all means of valid knowledge. Therefore, it is not proved that such a man (as a result of karma) remains poised in his Self without any positive (spiritual) effort.
+
+As for the statement "emancipation is attainable through activity inasmuch as the unsurpassable happiness, called heaven, is a result of works", that too is wrong. For emancipation is a permanent entity, and nothing that is everlasting can ever have a beginning. Whatever is produced in this world is impermanent. Therefore, emancipation is not a creation of work.
+
+Objection: Karma in association with meditation (and worship) has the capacity of producing a permanent thing.
+
+Answer: No, because that involves a contradiction. It is self-contradictory to say that a thing that is eternal is still created.
+
+Objection: Since the very thing which is destroyed cannot be produced again, therefore liberation, though permanent, can be brought into existence just like non-existence in the form of destruction (which is brought about by action).footnote{According to the Nyāya philosophy, non-existences are of four kinds: (i) absolute non-existence (atyantābhāva), (ii) mutual non-existence (anyonyābhāva), (iii) non-existence in the form of destruction (pradhvaṃsābhāva), and (iv) previous non-existence (prāgabhāva) As regards the third kind of non-existence, it occurs where a thing, e.g. a pot, is broken. Since that very pot cannot be created over again, the destruction, once encompassed, continues for eternity. Or, in other words, the destruction is created, but it is eternal. Similarly, a created salvation can be eternal.}
+
+Answer: No, for freedom is a positive entity.footnote{And not a non-existence, which destruction is.} (Moreover) since non-existences, (as such), cannot be distinguished, it is a mere fancy to aver that non-existence in the form of destruction has a beginning.footnote{It is wrong to deny a beginning for other forms of non-existence while allowing it for destruction only. Nyāya believes that emancipation means destruction of sorrow and nothing positive.} Non-existence is in fact that which is opposed to existence. On the analogy that existence, though one, is differentiated by a pot or a cloth, as the existence of a pot or the existence of cloth, the non-existence of existence, too, though undifferentiated, is imagined to be differentiated owing to the (fancied) association (with it) of action, quality, etc. Not that a non-existence can co-exist with a quality in the sense that a lotus does (with its colour etc.). Should it be possessed of an adjective, it will become nothing but existence.footnote{An adjective co-exists with a noun. Now non-existence cannot co-exist with its counterpart—a positive attribute—though the latter is prefixed to it as an adjective (as in ghaṭābhāva—pot's non-existence); for if co-existence were possible, then on the assumption that pradhvaṁsābhāva is eternal, its adjectival counterpart, viz pot, would also, become eternal. Moreover, if it co-exists with the pot, then it cannot be non-existence, for existence and non-existence are mutually exclusive. Therefore, the supposition that different classes of non-existences can be distinguished is only an error arising from similar concepts pertaining to their positive counterparts.}
+
+Objection: Since the agent of meditation and action is eternal. The salvation emerging as a result of a flow of meditation and actionfootnote{Since the means flow as a constant current, the end, too, will go on flowing concurrently and eternally.} is eternal.
+
+Answer: No. For the agentship that flows like the current of the Gaṅgā is an evil in itself, and salvation will be subject to cessation on the cessation of agentship.footnote{If agentship flows on unceasingly, there will be no emancipation; and if the flow stops, emancipation too will stop.} Therefore, emancipation consists in continuance in one's own Self on the cessation of the material cause, viz ignorance, desire, and activity. The Self, as such, is Brahman; and from the knowledge of Brahman follows liberation consisting in the eradication of ignorance. Hence is commenced this Upaniṣad which is calculated to lead to the acquisition of the knowledge of Brahman. Knowledge (itself) is referred to by the word Upaniṣad, for, in the case of those who are devoted to it, it either loosens or ends such things as being born in a womb and old age, or because it takes one near Brahman, or because the highest good is proximately embedded in it. And the book, too, is called the Upaniṣad because it is meant for that purpose.
+
+May Mitra—the deity who identifies himself with and is the self of the function of exhaling and of day; become śam, blissful; naḥ, to us. Similarly, too, Varuṇa is the deity who identifies himself with and is the self of the function of inhaling and of night. Aryaman identifies himself with the eye and the sun, Indra with strength, and Bṛhaspati with speech and intellect. Viṣṇu is urukramaḥ, possessed of great strides—and identifies himself with the feet. These are the deities in the context of the body. The expression, śaṁ naḥ bhavatu, may he be blissful to us, is to be connected with all. Since the comprehension, retention, and communication of knowledge of Brahman can proceed without hindrance when the gods are benevolent, their benignity is being prayed for by saying, śaṁ naḥ bhavatu etc. By one, craving for the knowledge of Brahman, salutation and eulogy are offered to Vāyu (Air), so that the hindrances to the knowledge of Brahman may be averted; for the fruits of all actions are in his keeping. Vāyu is Brahman; brahmaṇe, to that Brahman; namaḥ (humble) salutation; the expression, "I offer", has to be added to complete the sentence. Namaḥ, salutation; te, to you, vāyo, O Vāyu, i.e. I salute you. Thus Vāyu (Air, Life) himself is referred to both mediately and immediately. Besides, (O Air), since tvam eva asi, you yourself are; pratyakṣam brahma, the direct and immediate Brahman—being proximate and without any intervention, as contrasted with outer organs like the eye etc; therefore, vadiṣyāmi, I shall call; tvām eva, you alone; as pratyakṣam brahma, the direct and immediate Brahman.footnote{Brahman is referred to indirectly by such words as, "that", and directly by the word Vāyu; for Vāyu, in the form of the vital force (prāṇa) is directly perceived, though as Sūtra (Hiraṇyagarbha linking up all) he is known indirectly. The life force is more directly cognised than the sense-organs like the eye etc., which have to be inferred from the facts of their perceiving colour etc. The vital force is directly cognised by the Witness (Self); and as compared with the sense-organs, it is nearer to the Self. Besides, the word Brahman, derivatively means that which nourishes; the vital force nourishes the body. Therefore it is Brahman with regard to the body.} Ṛtam, righteousness, is an idea, fully-ascertained by the intellect in accordance with the scriptures and in conformity with practice; that, too, being subject to you, vadiṣyāmi, I shall speak, of you alone as, that (ṛta). Satyam, truth, is that which is reduced to practice by speech and bodily action; since that truth, too, is practised under you, vadiṣyāmi, I shall call—you that truth. May tat, that, the all-pervasive Brahman, called Vāyu, being thus prayed to by me who hanker after knowledge, avatu mām, protect me—by endowing me with knowledge. May tat, that—very Brahman; avatu, protect; vaktāram, the expounder—by endowing him with the power of exposition. The repetition of the expressions, avatu mām, avatu vaktāram, is for showing solicitude (for the knowledge). The three repetitions in Om śāntiḥ, śāntiḥ, śāntiḥ, (Om, peace, peace, peace) are for destroying the three kinds of obstacles to the acquisition of knowledge, viz the physical, the natural, and the supernatural.
+
+Here, for the sake of distinguishing between knowledge and karma (i. e. scriptural rites and duties) we enter into a consideration of the question as to whether the supreme goal (emancipation) results from karmas alone, or from karmas aided by knowledge, or from karmas and knowledge in combination, or from knowledge aided by karmas, or from knowledge alone.
+
+First opponent: As to that, the supreme goal must be the result of karmas alone, since a man who is versed in the full import of the Vedas is competent for karmas, in accordance with the Smṛti, "The Vedas, together with their secret, are to be mastered by the twice-born." And the mastery must be along with the purport of the Upaniṣads, which consists in the knowledge of the Self etc. Besides, the competence for duties is declared everywhere in such terms as: "The man of knowledge performs a sacrifice", "The knowing man gets the sacrifice performed." And there is the further text, "After knowing follows the practice."footnote{Seems to be an echo of G. XVI. 24.} For some people consider that the Vedas, as a whole, are meant for karma; now, if the supreme goal be unattainable through karma, the Vedas will become useless.
+
+Answer: No, for freedom is a permanent entity. That freedom is eternal is an admitted fact. It is a matter of common experience that anything that is produced by action is impermanent. Should liberation be a result of action, it will be transitory; and this is undesirable, since it contradicts the logically justifiable Vedic text, “As the result of action becomes exhausted in this world (so also) the other world acquired through virtue, gets exhausted” (Ch. VIII. i. 6).
+
+Objection: Since the obligatory karmas are undertaken,footnote{Thereby warding off all latent suffering.} and since the works that are prompted by motives and those that are prohibited are not resorted to, and since the works that have begun to bear fruit in this life get consumed through enjoyment and suffering, emancipation follows independently of knowledge.
+
+Answer: That, too, is inadmissible. For this was refuted by us by saying that, since there is the possibility of residual results of work, there lies the contingency of the production of a fresh body by them, and by saying that since the residual results of work are not opposed to the performance of obligatory duties, their elimination (by the latter) is illogical (see Introduction). As for the assertion that a man, possessed of the full import of the Vedas, is competent for karma (and that, therefore, the supreme goal must be the result of karma), that, too, is wrong; for there is such a thing as meditation which is different from what is acquired by merely hearing the Vedas (at the house of the teacher). For one becomes competent to undertake karmas from a mere knowledge got through hearing, and he need not have to wait for meditation; whereas meditation is enjoined apart from such Vedic study (at the teacher's house).footnote{There is the general injunction about the study of the Vedas, to be sure. But the study may be merely of the verbal text or of its meaning as well. Besides, one need not know the meaning of all the texts to be qualified for rites and duties, since he can proceed to them after understanding those texts only that bear on them; the portion dealing with meditation may well be left over, since that portion is not necessary for these rites and duties.} And this meditation has emancipation as its result and is well known as different (from mere study). Moreover, after having said, "(The Self) is to be heard (of)", other efforts are enjoined by saying, "It is to be thought of and meditated on" (Bṛ. II. iv. 5); and deliberation and meditation are well known (in life) to be different from the knowledge acquired through hearing.footnote{Śravaṇa (lit. hearing) means intelligent understanding of the import; manana (lit. thinking) means bringing conviction to oneself by deliberating on it and counteracting opposite ideas; and nididhyāsana (lit. concentrated meditation) means making it part of one's being by constant meditation.}
+
+Second opponent: In that case emancipation will result from karma aided by knowledge. Karma, as associated with knowledge, has the power of producing a different result. Just as poison, curd, etc., which by themselves are calculated to effect death or fever, can produce different results when mixed with sacred formulae, sugar, etc., similarly, emancipation is generated by karma when associated with knowledge.
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+By the contemplation of the three Vyāhṛtis the contemplator becomes established in Agni and so on: he attains the powers which Agni, Vāyu and Āditya possess. By the contemplation of the fourth Vyāhṛti he becomes established in' Brahman abiding in the Satyaloka: he attains the power of that Brahman. It is this power which is described at length in the words “he attains self-lordship” etc. He becomes himself the Lord of Agni and other subordinate Gods. Because he is their king, it is said that all the Devas offer tribute to him. Not only does he become himself the lord of all, he attains to lordship over the minds of all beings of life. As the very Soul of all living beings, he is the lord of all sense-organs.—The anthaḥ-karaṇa or inner sense which is one in itself, is spoken of as manas and vijñāna, in virtue of its two distinct functions: when acting as an organ, it is called manas, the mind, while acting as an agent it is spoken of as vijñāna, the intellect.—Formerly, he was the lord of the mind, speech and other organs pertaining to ah individual organism, whereas, now that he has by contemplation attained to the upādhi of the Virāj, to the state of the Universal Soul, he becomes the lord of the mind, speech, etc., pertaining to all organisms.
+
+After attaining to the state of the Virāj, the Macrocosmic Soul, he will be endowed with a knowledge of the real nature of Brahman; and when nescience (avidyā) is thus destroyed, he attains to a state which the śruti proceeds to describe as follows: Like ākāśa Brahman is, in His nature, devoid of form. Or,—to interpret the śruti in another way,— as the basic Reality on wkich the imagination of the whole universe rests, Brahman is the essence of all; and, as such, may be said to be one with ākāśa in nature. In ākāśa there are two elements found, one being the Real Basic Substance that may be described as Sat, Chit, Ānanda,—or Existence, Consciousness and Bliss,—and the other being an imaginary element made up of nāma and rūpa, name and form. The latter of the two elements, composed of name and form, is false and cannot therefore constitute the nature of Brahman; but the Basic Substance is real and constitutes the nature of Brahman. The same thing is meant when Brahman is described as one “whose nature is true.” As the Reality whereon rests the whole imaginary universe, Brahman’s being is real, can never be reduced to a non-entity. So also, all life’s play, all its activity such as birth and the like, takes place in Brahman. That prāṇa or life is born of Brahman is declared as follows: “From Him is prāṇa born, manas and all senses.”[6] The same thing is taught in the form of question and answer:
+
+Question:—“Blessed Lord, whence is thisjprāṇa born?”[7]
+
+Answer:—“From Ātman is this prāṇa born.”[8]
+
+The śruti thus speaking of prāṇa’s birth also serves to account for the popular notions as to the Ātman being present in the body or departing from it. This, too, has been declared by the śruti as follows:
+
+“On what staying shall I say?—Thus thinking, He evolved prāṇa.”[9]
+
+Brahman is the seat of all this play of life. And Brahman is the Being in whom lies the bliss of manas. When manas ceases to face sense-objects and turns towards Brahman, then it is that great happiness accrues to manas. And this is declared in the Maitreya-Upaniṣad as follows:
+
+“That happiness which belongs to a mind which by deep meditation has been washed clean from all impurity and has entered within the Self cannot be described here by words; it can be felt by the inward power only.”[10]
+
+In this Upaniṣad, too, it is declared as follows:
+
+“Nectar, in good sooth, this (soul) possessing a thing of bliss becomes”[11]
+
+And Brahman is replete with peace, the mind having ceased altogether to wander away. Indeed, Brahman being known, the mind, immersed as it is in the pure nectar of bliss, will never wander away. This kind of peace is described by the Śvetāśvataras in the words “knowing Śiva he attains unlimited peace.”[12]
+
+The Lord also has taught as follows:
+
+“Thus always keeping the mind steadfast, the yogin, with the mind controlled, attains to the peace to be found in Me, culminating in Nirvāṇa.”[13]
+
+Wherefore, Brahman is full of peace obtaining in the mind.—Or, the peace now spoken of may be said to inhere in Brahman Himself. Unlike Māyā, which is subject to change, transforming itself into the universe, Brahman never changes; He is quite immutable (kūṭastha), as the śruti says,
+
+”Unborn is Ātman, great and firm.”[14]
+
+Accordingly, Brahman is replete with peace inherent in Himself. And Brahman is devoid of death. Death means departure of the vital breath from the body, and this is possible only in the case of the Jīva who is associated with the vital air, not in the case of the Paramātman, unassocia- ed with the vital air. The absence of the vital air in Brahman is declared elsewhere in the śruti as follows: “He is without life,' without manas, pure.”[15]
+
+Contemplation of Brahman enjoined.
+Having thus described the Entity to be contemplated, the path by which to reach to Him, as also the fruits of the contemplation, the Śruti proceeds to enjoin the contemplation as follows:
+
+4. Thus, do thou, O Prāchīna-yogya, contemplate.
+
+Thus do thou, O Prāchīna-yogya, contemplate Brahman described above, endued with the attribute of thought and so on.—This exhortation of the teacher implies the high regard he has for the truth here taught.
+
+Thus does the Teacher named Māhāchamasya instruct the disciple who is prāchīna-yogya, i.e., who has prepared himself for the course of contemplation, having washed away all his sins by the observance of all obligatory rites prescribed in the former (or ritualistic) section, both nitya and naimittika, those which have to be practised every day of one’s life as well as those which have to be performed on particular occasions. The word “thus” shows that the disciple has to contemplate the Entity described as dwelling within the heart and so on, with the attributes described in the words “whose body is ākāśa,” and so on. No doubt, in the words “This then he becomes,” the śruti seems to imply that the state of Brahman is the result to which the contemplator will attain after having attained to the condition of theVirāj; and we should accordingly understand that the sequel—the portion commencing with “whose body is ākāśa —treats of mukti, the state of liberation. But, since the śruti—“In whatever form he worships Him, that he becomes,”—declares that the object of contemplation and the resultant state should be identical, the attributes described in the words “whose body is ākāśa” should also enter into the contemplation of Brahman here taught. Hence it is that the Teacher (Śaṅkarāchārya) has construed the passage as describing the attributes of Brahman here presented for contemplation.
+
+The Fifth and Sixth Lessons treat of one and the same Upāsanā.
+Now we have to discuss the following question: Do the Fifth and Sixth Lessons treat of one upāsanā or two different upāsanās?
+
+(Prima facie view):—They treat of two different upāsanās, inasmuch as the things to be contemplated as well as the fruits of contemplation spoken of in the two lessons are different. In the fifth, the thing to be contemplated is a symbol, the Vyāhṛti, regarded as the worlds etc., whereas, in the sixth, the object of contemplation is Brahman formed of thought and endued with other attributes. In the former the fruit of the contemplation is described in the words “To him all Devas offer tribute; whereas the latter speaks of quite a different result, namely, the attainment of independent sovereignty. Therefore the upāsanās treated of in the two lessons are quite different.
+
+(Conclusion):—Both being addressed to one and the same person, one upāsanā alone is taught in the two places. In the words “whoso contemplates them, he knows Brahman” (V. 9) the śruti declares that the contemplation of Brahman is intended for the same person for whom the contemplation of the Vyāhṛtis is intended. Further, the sixth lesson declares the fruits of the contemplation of theVyāhṛti as well, in the words “In Agni as Bhūḥ ha becomes established.” (VI. 3). Wherefore, one upāsanā alone is taught in both the lessons. As to the difference in the things to be contemplated, it may be easily explained by considering their mutual relation to be one of aṇgāṅgi-bhāva, that of chief and subordinate factors. Then, the offering of tribute by all the Devas may be regarded as the fruit accru ing from the aṇga or subordinate factor. In the case of the fruit of a subordinate factor spoken of in the passage “He who pours oblation with the leaf-ladle (parṇamayī juhūḥ), he never hears of evil repute,”[16] it is but proper to maintain that the passage is intended merely to recommend the main act of sacrifice, but not to reveal any particular fruit accruing from the subordinate factor referred to, inasmuch as nobody ever seeks to know the fruit of the act of pouring oblations with a leaf-ladle, that act forming but an integral part of the main sacrifice and being therefore incapable of producing any fruit of its own, distinct from the fruits of the main act. But, here, contemplation ot Brahman, independent of the Vyāhṛtis, is possible, and it may therefore be concluded that the latter is taught with a view to a particular fruit of it's Own; and its fruits are spoken of not merely with a view to recommend the main factor in the contemplation. The two, therefore, together constitute one upāsanā, of which they are respectively the chief and subordinate factors.
+
+Many are the Self-Comprehending Upāsanās.
+We cannot, however, by extending the principle thus established to the contemplation of Brahman as earth &c. to be taught in the Seventh Lesson, hold that it constitutes one upāsanā with what is taught in the Sixth Lesson; for, on the principle discussed in connection with the Śāṇḍilya-Vidyā, the Dahara-Vidyā, and the like, it must be quite distinct from the other. This latter principle is determined in the Vedānta-Sūtras III. iii. 58. as follows:
+
+(Question):—The Dahara-Vidyā,[17] the Śāṇḍilya-Vidyā,[18] the Madhu-Vidyā[19] and the like, are described in the Chhāndogya and other Upaniṣads. Now a question arises as to whether all these vidyās (contemplations) together constitute one upāsana or each constitutes a distinct upāsana by itself.
+
+(Prima facie view):—On the principle determined in the preceding section, all of them constitute together but one upāsana, inasmuch as a contemplation of all of them put together is the best course and there is but one Brahman.
+
+(Conclusion):—Because it is impossible to practise all contemplations combined into one whole, the Vidyās must be different. And Brahman, the object of contemplation in these Vidyās, cannot be regarded as one and the same; for, He differs with the different attributes assigned to Him. Nor is it impossible to determine the scope of each Vidyā, inasmuch as in each case the upakrama and the upasaṃhāra, the opening and the concluding sentences, serve to cleārly define the limits of the Vidyā. Therefore the several Vīdyḍs are distinct from one another.
+
+One alone of the Self-Comprehending Upāsanās should be practised.
+The two Vidyās described in the Sixth and Seventh Lessons being thus distinct from each other, one alone of them should be practised, but not both. This point has been determined in the same work III. iii. 59.
+
+(Question):—Now, Upāsanās are either Self-comprehending or symbolic. The former comprise all the contemplations of the Conditioned Ātman, in each of which the Being contemplated upon is, as pointed out in the Vedānta-Sūtras IV. 1. 3, regarded as one’s own Self; and the latter are concerned with the contemplation of the symbols (pratīkas),— of things external to the Self and elevated in thought by being studiedly regarded as some Devatā or God. Is there, or is there not, a restriction as to the number of the Self-comprehending Upāsanas which one should practise?
+
+(Prima facie view):—Of the Self-comprehending Vidyās such as Śāṇḍilya-Vidyā, either one alone may be practised, or two, or three, as a person chooses, since no authority constrains us to practise any one or more particular upāsanās; and there is indeed no reason whatever why a person should practise the Śāṇḍilya-Vidyā alone or the Dahara-Vidyā alone, or any other Vidyā exclusively. The matter is therefore left to one’s own choice.
+
+(Conclusion):—There is in the first place one determining factor, namely, the fact that no purpose is served by others. To explain: The object of the Upāsana is an immediate intuitive realisation of Īśvara. If it can be accomplished by a single upāsana, other upāsanas serve no purpose. Moreover, the realisation obtained by an upāsana is not one brought about by an organ of right knowledge; it is, on the other hand, generated by incessant meditation and consists in thinking of oneself as one with the Entity contemplated upon. How can this idea of identity remain firm, when, after practising one kind of upāsana, the person abandons it and resorts to another, and thus his mind passes from one idea to another? Thus, by reason of the practice of more than one upāsana having no purpose to serve and even causing unsteadiness of mind, it is necessary that one alone of the Self-comprehending upāsanas should be practised, and no more.
+
+Contemplation of Brahman as the Self.
+As in the case of the right knowledge of Brahman, so, even when contemplating Brahman, He should be regarded as one with the Self. That the right knowledge of Brahman consists in knowing that He is one with one’s own Self has been shewn in the Vedānta-Sūtras IV. i. 3:
+
+(Question):—Should the knower apprehend Brahman as distinct from himself or as one with his own Self?
+
+(Prima facie view)Brahman treated of in the scriptures should be known by Jīva, the knower, to be quite distinct from himself, inasmuch as Jīva and Brahman cannot be identical, the one being subject to misery, and the other being above all misery.
+
+(Conclusion):—The difference lies only in the upādhi. It has been clearly shewn in the Vedānta-sūtras II. iii. 40 that Jīva, though Brahman in reality, is subject to the miseries of worldly existence as caused by his connection with the upādhi of antaḥ-karaṇa. As there is no real distinction between them, it should be known that Brahman is identical with one’s own Self. Hence it is that those who know the real truth understand Brahman to be identical with the Self, as declared in the grand propositions “I am Brahman;” “This Self is Brahman;” and they even teach the same thing to their disciples in the words “That, Thou art.” Therefore it should be known that Brahman is identical with the Self.
+
+Accordingly, in the present case, the contemplation should be practised thus: “I am the Paramātman, the Supreme Self, formed of thought, immortal, full of light.”
+
+How Paramatman is Manomaya, formed of thought.
+In the Vedānta-sūtras I. ii. I. it has been discussed, with reference to the Śāṇḍilya-Vidyā, how the Paramātman can be spoken of as Manomaya, formed of thought.
+
+(Question):—In the Chhāndogya-Upaniṣad, the Entity to be contemplated is described as “formed of thought, luminous in form, embodied in prāṇa.”[20] Is it Jīva or Īśvara who is thus spoken of?
+
+(Prima facie view):—It is Jīva; for, in the case of Jīva it is easy to explain his connection with manas and the like. The word “manomaya” meaning “formed of manas” refers to a connection with manas or thought, and the word “prāṇa-śarīra” meaning “having prāṇa for his body” refers to a connection with prāṇa or life. Neither of these can be explained in the case of Īśvara, owing to the denial of manas and prāṇa (in the description of Īśvara) in the words “Having no prāṇa, having no manas, who is pure.”[21] Moreover, it can in no way be explained how He who has no place to rest in can have His abode in the heart, or how He who pervades all can be very small in size as declared by the śruti in the Śāṇḍilya-Vidyā: “This Ātman who is within the heart, and who is very small.”[22] Hence it is Jīva that is spoken of in the passage referred to.
+
+(Conclusion):—The very Brahman who is spoken of in the preceding passage—where peace (śama) is enjoined in the words “All this is Brahman, born from Him, dissolving into and breathing in Him; so let every one contemplate Him in peace”, [23]—is the Thi ig to which the epithets ‘manomaya’ and ‘prāṇaśarīra’ refer. The meaning of the passage which enjoins peace may be explained as follows:—All that we see is Brahman, because from Him it is born, unto Him it dissolves, and in Him it breathes. Therefore, since Brahman who is Himself the All can have no likes or dislikes, one should be peaceful at the time of contemplation. Brahman being thus construed to be the subject of discussion in this passage, the next passage in which the epithet ‘manomaya’ occurs must also refer to Brahman. And there is no inconsistency in speaking of Brahman as associated with manas and prāṇa; for, though not applicable to the Unconditioned, the epithets can be ex-pl ained as shewing how Brahman should be contemplated in His conditioned form. Therefore, here as in all other Upaniṣads, Brahman is declared to be the object of worship. Nowhere, indeed, in the Upaniṣads, is Jīva declared to be the object of worship. The conclusion, therefore, is that it is Brahman who should be contemplated.
+
+Just as, in the Chhāndogya-upaniṣad, it is to Brahman spoken of in the passage enjoining peace during contemplation that the epithet ‘manomaya’ refers, so also, here in this lesson, it is the Paramātman,—designated by the word ‘puruṣa’ which means ‘all-pervading’,—who is spoken of as ‘formed of thought’. That the word ‘puruṣa’ means ‘all-pervading’ is taught in the Śreyo-mārga as follows:
+
+“Puruṣa is so called because of His lying in the body, or because He is full in Himself, or because all that we see is pervaded by Him.”
+
+(Objection):—The first etymology “lying in the body” applies to jīva also.
+
+(Answer):—No, because Brahman is here the subject of treatment, as shown by the opening words “whoso knoweth these, he knoweth Brahman,” as also by the concluding words “Brahman whose body is the bright space.”
+
+How Brahman is full of light.
+That the words “full of light” may be applied to Brahman has been determined in the Vedānta-Sūtras I. i. 20 as follows:
+
+(Question):—In the first adhyāya of the Chhāndogya-upaniṣad, the śruti first taught all the subsidiary objects of contemplation connected with the Udgītha-Upāsana and then proceeds to speak of the main object of contemplation in the following words:
+
+“Now that golden (i. e., full of light) Soul (Puruṣa) who is seen within the sun,”[24] and so on.
+
+Now, in the solar orb there dwells a certain jīva or individual soul who, in virtue of his works (karma) and knowledge (vidyā) of a superior kind, has attained to the position of a God (Deva) and is engaged in the government of the world. And, as present everywhere, Īśvara dwells in the solar orb also. Hence the question, which of the two is spoken of in the passage quoted above?
+
+(Prima facie view):—It may be that the Devatā or the Individual Intelligence functioning in the solar orb is referred to here; for the soul (puruṣa) here spoken of is said to have a limited sovereignty, a seat and a colour. His limited sovereignty is referred to in the following words:
+
+“And He is the lord of these worlds which are beyond it (the sun), as also of the desires of the Devas.”[25]
+
+And His seat is referred to in the words “who is seen (lying) within the sun”. The epithet “golden’ refers to His colour. Now, Parameśvara who is the Lord of all, who is the abode of all, who has no colour or form, cannot, indeed, be said to have a limited sovereignty, or to dwell in another as His abode, or to possess a colour or form. Wherefore it must be some Devatā or Individual Intelligence who is here spoken of.
+
+(Conclusion):—The ‘golden Puruṣa’ here spoken of must be the Īśvara, for He is said to be the Sarvātman, Himself the all, to be one with all, to be immanent in all things as their very essence. In the passage, “That is the Rik, that the Sāman, that the Uktha, that the Yajus, that the Brahman (Vedas),”[26] the śruti refers by the word ‘that’ to the golden Puruṣa, the subject of discussion, and teaches that He is one with the whole universe including the Rik, Sāman etc. And this can literally apply to the One Second-less Parameśvara, not to a Devatā or Individual Intelligence of the dual universe. And the attribute of being free from all sins, as described in the words “He has risen above all sins,” is a characteristic mark of Brahman. No doubt, the Devatā of the solar orb has risen above works (karma) and therefore generates no acts of virtue and sin in the present or in the future; but, as He is still subject to pain caused by the asuras (demons) and the like, we may presume that the accumulated sins of past births still cling to Him, giving rise to the pain. The limited sovereignty, seat, and colour pertaining to an up.ādhi can also apply to the Paramātman, the object of worship, when associated with the upādhi. Wherefore it is Īśvara who is spoken of as the golden Soul (Puruṣa).
+
+Attributes of Brahman mentioned elsewhere should be borrowed.
+Just as, in the passages of the Chhāndogya Upaniṣad under reference, oneness with all and the like attributes are regarded as characteristic features of Brahman, so, here in the Sixth Lesson, immortality and true-naturedness and the like may be regarded as characteristic features of Brahman. Therefore, it is the Paramātman who should be contemplated upon as endued with intelligence and other qualities. In the Śāṇḍilya-Vidyā the Chhandogas read as follows:
+
+“Full of intelligence, embodied in life, luminous in form, of unfailing will.”[27]
+
+The Vājasaneyins, again, read in the Bṛhadāraṇyaka as follows:
+
+“That person, full of intelligence, unfailing light indeed, is within the heart, small like a grain of rice or barley. He is the Ruler of all, the Lord of all; He rules all this, whatsoever exists.”[28]
+
+So that, on the principle † of the Panchāgni-Vidyā— contemplation of the five fires,—we should understand that, though the three Upaniṣads belong to different recensions, one and the same Vidyā (contemplation) is taught in all of them, inasmuch as the Being who is presented in them for contemplation is of the same nature—viz., fie who is full of intelligence, and so on. The principle of the Panchāgni-Vidyā has been discussed in the Third Lesson.[29] The Vidyā being identical, each of the three recensions should borrow whatever new features are spoken of in the two others and contemplate the Being in all His features thus brought together. And this principle, too, of borrowing new features from other recension or recensions has been discussed in the same Lesson.
+
+Upāsanā should be practised till death.
+The contemplation should be practised till the attainment of sākṣātkāra or immediate perception, i.e., till the devotee comes to regard himself as one with Brahman endued with all the attributes gathered together as shown above. The word ‘upāsana’means “repetition of an idea,’ as has been shewn in the Third Lesson.[30] And the śruti also— viz., “Becoming the Deva, he is absorbed in the Devas,[31]”—speaks of the sākṣātkāra, or intuitive realisation of Divinity in this very birth. Even after attaining the sākṣātkāra, the upāsana of Brahman should be continued till death. This point is discussed in the Vedānta-sūtras IV. i. 12, as follows:
+
+(Question): —Are upāsanas to be practised as long as one chooses or till death?
+
+(Prima facie view):—The word ‘upāsana’ means a continued current of one and the same idea uninterrupted by any foreign idea. This can be accomplished in a limited period of time. Wherefore, it may be practised as long as one chooses, and it is not necessary to practise it till death.
+
+(Conclusion):—The idea prevailing at the last moment of life is the one which determines the future birth; and that idea cannot arise easily except by practising upāsana till death. Hence the smṛti:
+
+“Whatever object a man thinks of at death when he leaves the body, that, O son of Kuntī reaches he by whom that object has been constantly meditated upon”[32]
+
+(Objection): —How, then, can the idea of svarga possibly arise at the last moment of life in him who has to go to svarga in virtue of the Jyotiṣṭoma and other acts of sacrifice?
+
+(Answer):—We say that the apūrva, the unseen effect generated by the sacrificial act, will produce the idea.
+
+(Objection): —Even in the case of an upāsana there may exist some apūrva or unseen effect.
+
+(Answer):—Yes, it exists; but then we should not, on this score, dispen;e with the constant repetition of the idea, which is a known and tangible means of obtaining the result. Otherwise, every kind of pleasure or pain or the like being the result of an apūrva or invisible cause, there is no use making an effort to obtain food etc., which is the known means of securing the pleasure. Wherefore, practice of contemplation till death is necessary, as it is the known means of obtaining the intended result.
+
+Where the upāsaka’s path of departure diverges.
+A special feature in the departure of the upāsaka, who has been thus repeating the contemplation till death, is discussed in the Vedānta-sūtras IV. ii. 17 as follows:
+
+(Question):—Is there any or no special feature in the departure of one who has been practising contemplation, as compared with other men’s departure?
+
+(Primafacie view)'. It has been said that an upāsaka’s departure is the same as that of others till they come to the starting-point on their paths. Now, it is but proper to hold that, even after they start on their paths, their departure is the same, inasmuch as, in the case of both alike, the śruti speaks of the flashing of the heart etc. Accordingly the śruti says:
+
+“The tip of his heart flashes; with that flash this soul (Ātman/ makes his exit through the head or through other parts of the body.”[33]
+
+This passage may be explained as follows:—
+
+The present birth closes when ‘the sense of speech attains unity with manas’ and so on,[34] i.e., when the whole liṅga-śarīra combined with Jīva becomes absorbed in Paramāt-man, remaining in Him as a mere potentiality. Then; for the next birth, the liṅga-śarīra again manifests itself in the heart. At that moment, in the liṅga-śarīra which then rests in the tip of the heart, there occurs an illumination in the form of an idea of the future birth which is to come next, commonly spoken of as ‘antya-pratyaya,’ the idea of the last moment. With this idea in mind, the soul departs through the nāḍīs. And this is the same for all. Wherefore the upāsaka’s departure differs in no way from that of others.
+
+(Conclusion): —As against the foregoing we hold as follows: An upāsaka makes his exit exclusively by the nāḍī in the head,—others making their exit by other nāḍīs only,—because of the upāsaka having constantly thought of the nāḍī in the head, and in virtue of the peculiar power of the contemplation of the Conditioned (Saguṇa) Brahman. This point is clearly set forth elsewhere in the śruti in the following words:
+
+“Of the heart there are” etc.[35]
+
+That is to say, the other nāḍīs serve only for exit, but not for the attainment of immortality. Wherefore there is some speciality in the departure of an upāsaka.
+
+How far the process of death is the same for all.
+As to that part of the process of departure which precedes the point of divergence where the upāsaka makes his exit through the nāḍī of the head, five points are discussed in the Vedānta-Sūtras referring to a passage in another Upaniṣad. The passage referred to occurs in the Chhāndogya-Upaniṣad and reads as follows:
+
+“The speech, my dear, of that departing person is absorbed in manas, manas in life, life in fire, and fire in the Supreme God.”[36]
+
+With reference to this passage, the five following points have been discussed and established:—
+
+(1). The Upaniṣad does not mean that the ten senses of the dying man,—‘speech’ standing here for all the ten senses,—are not totally and substantially absorbed in manas. It only means that the action of speech, etc., ceases while manas is still active, their activity being thus absorbed as it were in the activity of manas. (Vedānta-sūtras IV. ii. 1-2).
+
+(2) Similarly, when manas is said to be absorbed in life, the Upaniṣad only means that the activity of manas ceases when prāṇa or life-breath is still active. (IV. ii. 3).
+
+(3). Life becomes absorbed, not in fire (the element of matter called tejas), but in Jīva, the man’s own conscious Ego, as declared in the Bṛhadāraṇyaka-Upaniṣad:
+
+“To this Self, at the last moment, do all prāṇas go.’[37] (Vedānta-Sūtras. IV. ii. 4-6.)
+
+(4). The process of departure—consisting in the cessation of one activity after another—up to the starting-point on the path of exit through a nāḍī is the same for all the three,—for him who is led by Dharma and Adharma, for an upāsaka, and for him who has attained to an intuitive knowledge of the truth. (IV. ii. 7).
+
+(5). The activity of the external organs of sensation, manas, and prāṇa, having been absorbed in that of Jīvātman, the conscious individual Ego, the activity of this Jīvātman is in its turn absorbed in that of the five subtle elements of matter,—tejas or fire (in the passage quoted from the Chhāndogya-Upaniṣad ) standing here for all the five subtle elements, among which the element of fire predominates. These subtle elements of matter are then absorbed in the Paramātman. In the case of him who has not yet realised the true nature of Brahman, the elements of matter do not in their substance become absorbed in the Paramātman; it is only their activity that ceases, while in their substance they exist potentially in the Paramātman who alone is awake at the time (IV. ii. 8-11).
+
+Thus in five sections has been discussed that part of the process of departure which is common to all.
+
+The Path of Light.
+The present birth closes with the absorption, in the Paramātman, of all activity of the liṅga-śarīra made up of the five subtle elements. Subsequently (IV. ii. 17) is discussed a special feature in the departure of an upāsaka who, wending his way to Brahma-loka, makes his exit through the nāḍī of the head. And the path of exit has been described here (in part) in the second passage of this lesson. We should understand that this portion of the path stands for the whole Path of Light which leads to the region of Brahman.
+
+Concerning the path to the region of Brahman, six points are discussed in the Vedānta-sūtras with reference to a passage in the Chhāndogya-upaniṣad which reads as follows;
+
+“Now, when he so starts up from this body, then, by these rays alone does he start upward.”*
+
+The departing soul of the upasaka joins the sun’s rays even at night.
+(i) In this passage the Chhandogas declare that, on making his exit through the nāḍī of the head, the soul joins the rays of the sun. One may perhaps think that, though it is possible for the upāsaka, dying during the day-time, to join the sun’s rays, it is not possible for him to do so if he should die at night. As against this it has been argued that, though at night the sun’s rays are not manifested, yet the soul does join them, since there exists a connection between the nāḍīs and the sun’s rays as long as the body exists (IV. ii. 18-19).
+
+Even the upāsaka dying in Dakṣiṇāyana has access to the Northern Path.
+(ii) In the Uttara-mārga or Northern Path which begins with the sun’s rays, the Uttarāyaṇa (i.e., the progress of the sun north of the equator) is mentioned as a stage. This may at first lead one to think that the upāsaka dying in the Dakṣiṇāyana does not attain the fruits of the upāsana. Against this it has been argued that the fruit does accrue to the upāsaka inasmuch as the term ‘uttarāyaṇa’ means here the Devatā or Intelligence who identifies himself with the period of time so called. (IV. ii. 20-21).
+
+The Path of Light is but one.
+(iii) In the Chhāndogya and Bṛhadāraṇyaka Upaniṣads, the Path is spoken of in connection with the Panchāgni-Vidyā, as commencing with light (archis), in the words “they arrive at light,”[38] and so on. In connection with another Vidyā, the Vājasaneyins speak of the Path as commencing with the Vāyu-loka, the region ofVāyu ṭAir), in the words “He comes to Vāym”[39] In the Paryanka-Vidyā, the Kauṣītakins speak of it as commencing with the Agni-loka, the region of fire, in the words “Betaking himself to this path gone by the Devas, he comes to the Agni-loka.”[40] These passages may lead to the view that the Northern Path is of several kinds. Against this it has been argued that it is possible to construe the passages cited above by regarding the regions of Vāyu and Agni, etc., as definite stages on one path. (IV. iii. 1.)
+
+[The stages on the Path of Light leading to Brahman are mentioned differently in different Upaniṣads as follows:
+
+1. The Chhandogya-Upaniṣad: — The Light (Archis), the Day (Ahan), the Bright Half of the Moon (Āpūryamāṇa-pakṣa), the Six Months during which the Sun goes to the North, the Year (Samvatsara), the Sun (Āditya), the Moon (Chandramas), the Lightning (Vidyuth), Brahman.
+
+2. The Brihadaranyaka-Upaniṣad: — The Light, the Day, the Bright Half of the Moon, the Six Months during which the Sun goes to the North, the Region of Devas (Devaloka), the Sun, the Lightning, Brahman.
+
+3. The Kauṣitaki-Upaniṣad:— The Region of Fire (Agni), the Region of the Air (Vāyu), the Region of Varuṇa, the Region of Prajāpati, the Region of Brahman.
+
+The ascending order of the stages as determined by the Vedānta-sūtras is as follows:
+
+The Light or the Region of Agni,
+
+the Day,
+
+the Bright Half of the Moon,
+
+the Six Months during which the Sun goes to the North,
+
+the Year,
+
+the Region of Devas,
+
+the Region of the Air,
+
+the Sun,
+
+the Moon,
+
+the Lightning,
+
+the Region of Varuṇa,
+
+the Region of Indra,
+
+the Region of Prajāpati,
+
+the Region of Brahman.—Tr.]
+
+The Vāyu-loka precedes the Āditya-loka.
+(iv). The question arising as to the situation, on the path, of the Vāyu-loka spoken of by the Kauṣītakins, it has been shewn that it is situated just below the Āditya-loka, the reigon of the Sun, because it is said in the Bṛhadāraṇyaka that the soul reaches Āditya by the path afforded by Vāyu.[41] (IV. iii. 2).
+
+The region of Lightning precedes that of Varuna.
+(v). The Kauṣītakins place on the Path of Light the regions of Varuṇa, Indra and Prajāpati. There arising a question as to their relative situation on the path, it has been argued that inasmuch as the Lightning and Varuṇa (the Lord of w ater) are related to each other through rain, the region of Varuṇa should be placed next above that of the Lightning, and that the regions of Indra and Prajāpati should be placed above the region of Varuṇa, on the principle that new-comers should be placed last. (IV. iii. 3.)
+
+The Light, etc., are the guiding Intelligences.
+(vi). The Light, etc., placed by the śruti on the path, constitute neither sign-posts on the way (mārga-chihna), nor regions of enjoyment (bhoga-bhūmi); but they are Devatās or intelligences who lead the soul from one region to another on the way. (IV. iii. 4-6).
+
+The Path of Light is common to all upāsakas of Saguṇa Brahman.
+The path whose course has been thus determined is meant only for those who contemplate Saguṇa Brahman. He who has realised the true nature of Brahman by the right sources of knowledge has nothing to do with the path. This departure by the Path of Light applies to all upāsanas of Saguṇa Brahman, not to those upāsanas only in connection with which the path is mentioned in the śruti. By this Path, the upāsaka attains to Brahman; for, it has been declared that “a non-human Spirit dwelling in the region of the Lightning conducts the souls to Brahman. It has also been determined that the upāsaka’s (immediate) goal is not Parabrahman Himself, Who cannot be said to be reached by a path, but that particular region of Brahman which falls within the sphere of evolution. (IV. iii. 7-14.)
+
+The worshippers of symbols cannot attain to Brahma-loka.
+This region of Brahman in the evolved universe cannot be reached by those who contemplate symbols (pratīkas). It can be reached only by those who contemplate Brahman, not by others. (IV. iii. 15-16.)
+
+The glory of the Brahma-loka.
+It is this region of Brahman (constituting the Goal reached by the Path of Light) which is described by the śruti in para 3 of this lesson. On reaching the Brahma-loka, the upāsaka identifies himself with both the Individual Intelligences and the Universal Intelligence. As identifying himself wdth the Individual Intelligences, he becomes one with Agni, Vāyu, Āditya and other Intelligences and partakes of their powers. As identifying himself with the Universal Intelligence, he becomes Brahman, the Lord of the Earth (Bhūḥ) and all other worlds, and attains to Svārājya; i.e., he becomes an independent lord.
+
+In saying that the Yogin attains to the state of Brahman now described the Kauṣītakins speak of him in the Paryanka-Vidyā as follows:
+
+“Then five hundred Apsarases (celestial damsels) go towards him, one hundred with chowries in their hands, one hundred with garlands in their hands, one hundred with ointments in their hands, one hundred with garments in their hands, one hundred with fruits in their hands. They adorn him with an adornment worthy of Brahman, and wdien thus adorned with the adornment of Brahman the knower of Brahman moves towards Brahman.”[42]
+
+Concerning this very attainment of Brahman, this independent dominion (svārājya), the following four points have been discussed and settled in the Vedānta-sūtras:
+
+In Brahma-loka, the Yogin secures objects of enjoyment by mere thoughts.
+(i). The Yogin who dwells in the Brahma-loka attains ob jects of enjoyment by merely thinking of them. He does not stand in need of any external means to bring them about. —(IV. iv. 8-9)
+
+In Brahma-loka, the Yogin can enjoy with or without a body.
+(ii). Concerning the Yogin who has himself thus created objects of enjoyment by thought, one śruti declares that he assumes a body[43] wherewith to enjoy the objects, while another declares that the Yogin does not assume a body for the purpose. To explain this difference, it is not necessary to suppose that there are two different classes of Yogins, to whom respectively they apply. The fact, on the other hand, is that one and the same person may, as he chooses, assume a body or not for the purpose. (IV. iv. 10 - 14).
+
+The bodies of a Yogin’s creation have each a soul.
+(iii). When the Yogin above referred to chooses to create simultaneously more bodies than one, it may be supposed that Jīva, the individual soul, is present only in one of them while the others are soulless. But, as a matter of fact, all bodies have their respective souls (Jīvātmans), all of these latter acting according to the will of one individual. (IV. iv. 15 - 16)
+
+No Yogin can create the universe as a whole.
+(iv). Though the Yogin can thus create, by mere thought, the objects of his enjoyment, his bodies, and his souls (Jīvat-mans), he cannot, in the same way, create the great elements of matter such as ākāśa (ether) or the Brahmāṇḍa (the Mundane. Egg) or the worlds made of matter. It is the beginningless, eternal Parameśvara, the Supreme Lord alone, but not a Yogin, who is the creator of the universe. (IV. iv, 17 - 22).
+
+Thence the Yogin attains to Videha-kaivalya in due course.
+The, Yogin who has become an independent Lord as shewn above attains, while still in the Brahma-loka, to the sākṣātkāra, immediate intuitive realisation of the true nature of the unconditioned Brahman; and then, on the Brahma-loka coming to an end, he attains Videha-kaivalya, the disembodied state of mukṣa. This state has been described in this lesson in the words “Then he becomes this,” etc. The same has been expressed by the Blessed Vyāsa in the following aphorism:
+
+“At the close of creation, along with its Lord, (they go) then to the Supreme, as said (in the śruti).” (IV. iii. 10).
+
+That is to say, on the dissolution of the Brahma-loka, they attain to the Supreme Brahman, along with Brahman, the Four-faced, the Lord of the world, as declared in the śruti and the smṛti:
+
+“Those aspirants who by Vedāntic wisdom have well ascertained the Thing, and whose minds have been purified by the yoga of renunciation, they all, at the last moment of the Great Cycle, become released from the Great, the Immortal.”[44]
+
+“When the dissolution comes at the end of the Great Cycle, they all, perfected in soul, enter the Supreme Abode.”
+
+Thus, he who contemplates Brahman first attains to Brahma-loka and then attains absolute salvation.
+
+[1]:
+
+Vide Chhāndogya-Upaniṣad VIII. 1-6; III. 14.
+
+[2]:
+
+Vide Minor Upaniṣads Vol. II. pp. 62-66.
+
+[3]:
+
+Ibid p. 128.
+
+[4]:
+
+Kaṭha-Upa. 6-16. Chhāndogya-Upa. 8 - 6 - 6.
+
+[5]:
+
+See Bṛh. Up. 2-3. The air and ether (ākāśa) are formless, while light, water and earth present themselves in forms.
+
+[6]:
+
+Muṇḍaka-Up 2-1-3.
+
+[7]:
+
+Prasna-Up 3-1.
+
+[8]:
+
+Ibid. 3-3.
+
+[9]:
+
+Ibid. 6-3, 4.
+
+[10]:
+
+Op. cit. 6-34.
+
+[11]:
+
+Tait. Up. 2-7.
+
+[12]:
+
+Op. cit. 4-14.
+
+[13]:
+
+Bha. Gītā 6-15.
+
+[14]:
+
+Bṛ. Up. 4-4-20.
+
+[15]:
+
+Muṇḍ. Up. 2 - 1 - 2,
+
+[16]:
+
+Taittirīya-saṃhitā III. 5. 7.
+
+[17]:
+
+Chhā-Up. VIII. 1-6.
+
+[18]:
+
+Ibid III, 14.
+
+[19]:
+
+Ibid III. 1-11,
+
+[20]:
+
+Op. cit. 3-14-2.
+
+[21]:
+
+Muṇḍ. Up. 2-1-2.
+
+[22]:
+
+Chhā. Up. 3-14-3.
+
+[23]:
+
+Ibid. 3-14-1.
+
+[24]:
+
+Op. cit. (?)-6-6.
+
+[25]:
+
+Ibid. 1-6-8.
+
+[26]:
+
+Ibid. 1-7-5.
+
+[27]:
+
+Chhā. Up. 3-14-2.
+
+[28]:
+
+Bṛ. Up. 5-6-1.
+
+[29]:
+
+Vide ante pp. 44-46.
+
+[30]:
+
+Ante pp. 56-57.
+
+[31]:
+
+Bṛ. Up- 4 - 1-2
+
+[32]:
+
+Bha. Gītā VIII, 6.
+
+[33]:
+
+Bṛ. Up. 4-4-2.
+
+[34]:
+
+For the whole process read the sequel.
+
+[35]:
+
+Kaṭh. Up. 6-16. Quoted in full on p. 84.
+
+[36]:
+
+Op. cit. 6-8-6.
+
+[37]:
+
+Op. cit. 4-4-1.
+
+[38]:
+
+Chh. Up. 4-15-5; Bṛ. Up. 6-2-15.
+
+[39]:
+
+Ibid. 5-10-1.
+
+[40]:
+
+Kau. Up. 1-3.
+
+[41]:
+
+Op-cit. 6-10-1.
+
+[42]:
+
+Kauṣ, Up. 1-4.
+
+[43]:
+
+The physical body and the organs of external sensation.
+
+[44]:
+
+Kaivalya-Up. 2-3.
+
+This lesson treats of the contemplation of the Hiraṇyagarbha.
+The śruti has thus taught us to contemplate Brahman in the form of the Vyāhṛti; and now it proceeds to teach that the self-same Brahman should be contemplated in the pāṅktas or five-membered groups of objects composed of the earth and so on.[1] As related to the number five, the universe made up of these groups may be regarded in the light of the paṅkti metre [2] and the whole is therefore a pāṅkta, made up of the paṅkti. And a yajña or sacrificial rite is also a pāṅkta[3] as declared in the śruti “Five-footed is the paṅkti (metre) and yajña is a pāṅkta.” Therefore to regard this whole universe as the pāṅkta, as made up of (the five-fold groups of objects such as the earth and other) worlds and so on, is tantamount to regarding it as a yajña or sacrificial rite itself. By the yajña thus effected, one becomes the Prajāpati manifested as the pāṅkta,—as the universe made up cf the five-membered groups of objects.
+
+The Hiraṇyagarbha or Prajāpati, i.e., Brahman manifest-ed as the universe, is a pāṅkta, because the universe has been built out of the five elements of matter. To regard the Hiraṇyagarbha as a pāṅkta is to regard Him as a yajña, which is also a pāṅkta, as brought about by the interaction of five factors,—namely,
+
+the sacrifices
+
+his wife,
+
+his son,
+
+divine wealth such as Vidyā or contemplation,
+
+and human wealth such as man’s action and the materials used in performing the sacrificial rite.
+
+By the yajña thus effcted in contemplation, the upāsaka attains to the state of the Prajāpati, the governing Soul of the universe, manifesting Himself in the form of the three worlds.—(S. & A.).
+
+In the Sixth Lesson has been taught the contemplation of Brahman regarded as manomaya (formed of thought) and so on. Inasmuch as this Brahman, who has none of the attributes perceivable by the eye, can be grasped only by the aspirants of the highest class, the śruti proceeds to teach in the Seventh Lesson the contemplation of Brahman endued with attributes perceptible to the eye,—a contemplation which is suited to the aspirants of a lower class.
+
+External groups of the visible.
+Now the śruti first gives three groups of five members each, external to the human organism, as the attributes (forms or embodiments) of the Brahman who has to be contemplated.
+
+1. Earth, the mid-region, heaven, (the main) quarters and the intermediate quarters; Agni (Fire), Vāyu (Air), Āditya (Sun), Chandramas (Moon) and Nakṣatras (the Stars); waters, plants, trees, the bright space (ākāśa), and Ātman (the Self): thus far among the external beings.
+
+Now the śruti proceeds to show how the whole universe is a pāṅkta. Earth, etc., constitute the pāṅkta of worlds (lokas); Agni, etc., of Devatās; waters, etc., of bhṇtas or external beings. Mentioned as one among the bhṇtas, ‘Ātman’ here means the Virāj (the Universal Soul manifesting Himself in the form of the visible or physical worlds). Before the words ‘among the external beings’ we should understand the words “among the worlds, among the Devatās,” inasmuch as the pāṅktas of the worlds and Devatās also have been mentioned.
+
+...Waters, etc., are the five substances (dravya)......These three groups of five objects pertain to external being, because they are made up of the earth and other {objects of creation which are regarded as external, comprehended in the notion of ‘this,’ as distinguished from prāṇa (upward vital breath) and others to be mentioned below, which are comprehended in the notion of ‘I.’ So far has been taught how to contemplate Brahman in the external world,
+
+Internal groups of the visible.
+To prevent the confounding of the preceding groups with those which follow, the śruti marks off the latter from the former and proposes to describe three more groups of five things each;
+
+2. Now, as to the self. Prāṇa, vyāna, apāna,- udāna, samāna; the eye, the ear, manas, speech, touch; skin, flesh, muscle (snāvā), bonc> marrow.
+
+Now will be mentioned three internal groups of five things each. Praṇa, etc., form the group of the five airs; the eye, etc., form the group of the five senses; skin, etc., form the group of the five ingredients of the physical body.
+
+After the enumeration of the three groups of external objects, three groups of five things each comprising the self are enumerated.—The self here spoken of refers to the self familiarly so called, namely, the aggregate of the physical body and the senses, which those people who have n 1 philosophic culture look upon as ‘I’. Now the śruti proceeds to treat of the contemplation of Brahman in this self. Prāṇa, etc., are none other than the five different functions of that one vital air which abides in the middle of the body. Hence the aphorism of the Holy Sage Vyāsa concerning Prāna, “of fivefold functions like manas is it said to be” (Vedānta-sūtras II. iv. 12). And the several seats of these functions are enumerated by the ancients as follows:
+
+“In the heart is the prāṇa; in the anus, the apāna; samāna is in the navel situated; udāna lies in the region of the throat; vyāna traverses the whole body,”
+
+The upāsana enjoined.
+The three fivefold groups of external things as well as the three fivefold groups of internal things thus far enumerated represent together the whole universe constituting Brahman’s upādhi or seat of function. It is Brahman of this nature, associated with the upādhi, that has to be contemplated. The contemplation is enjoined in the following passage by way of speaking about it in appreciative terms:
+
+3. This having ordained, the Ṛṣi spake thus: Pāṅkta, verily, is this all; by pāṅkta, indeed, does one the pāṅkta strengthen.
+
+Having ordained that this whole universe, external as well as internal, is fivefold (pāṅkta), the ĪUshi, i.e., the Veda, or a certain sage who attained to a realisation of the same, said as follows: all this is pāṅkta, built on the principle of five. The number (five) being present in both alike, by the internal pāṅkta does (the upāsaka) strengthen the external; i.e., the former fills the latter; i.e., again the former is perceived as one with the latter. That is to say, he who contemplates thus, regarding all this as pāṅkta, as built on the principle of five, becomes one with the Prajāpati, indeed.
+
+Having realised that the whole universe is pāṅkta, is built on the principle of five, the ḥfishi said that all this universe from Brahmā down to plant is pāṅkta and no other. Because of this identity in number, by the internal (ādhyātmika) pāṅkta does one strengthen the whole external group, the former becoming one with the latter.—(S.)
+
+That is to say, on the principle that the lower object should be regarded as the higher, one should regard the internal group as one with the external.—(A).
+
+A certain Ṛṣi, a seer of super-sensuous truths revealed in the scriptures, perfected in contemplation, i.e., having intensely meditated upon the earth, mid-region and other objects of holy regard to the point of realisation, i.e., having attained in his own consciousness to the state of the Virāj, the Universal Soul,—the Ṛṣi taught to his disciples the truth which he has realised in his own consciousness, in the following words: All the world we perceive,—the body of the Virāj,—is pāṅkta, is related to the paṅkti metre, as is well known to all. To explain: According to the śruti “five-syllabled is paṅkti,” the number five enters into the metre of paṅkti. So also is the universe associated with the number five, because of the declaration of the adepts, —“namely, that the great quintupled elements of matter and all their evolutions constitute what is called the Virāj. Accordingly, in virtue of the relation of similarity which the universe bears to this paṅkti metre, the universe is said to be pāṅkta. So, too, even the contemplation of the earth, etc., as concerned with groups of five things, may be regarded as pāṅkta. Therefore, the upāsaka attains to the State of the Virāj,—who, as has been shewn, is pāṅkta,—by the contemplation of the earth, etc., which is also pāṅkta. By this appreciative reference to the upāsana, the śruti implies the injunction that he who wishes to attain to the state of the Virāj should contemplate in the manner described above. On the principle already enunciated, it is to be understood that, on attaining to the Virāj, mokṣa will be attained in due course, through knowledge of the truth.
+
+[1]:
+
+With a view to attain great results.—(S).
+
+[2]:
+
+Paṅkti is a Vedic metre consisting of five feet (pet das) of eight syllables each.
+
+[3]:
+
+That is to say, the universe may bo regarded not only in the light of the paṅkti metre as has been shewn above, but also in the light of a yajña or sacrificial rite.—(A.)
+
+The śruti has taught the contemplation of Brahman, first in the form of the Vyāhṛti (Utterance), and subsequently in the form of pāṅktas or fivefold groups. Now will be taught the contemplation of the syllable ‘Om’, which is an accessory to all kinds of worship. When contemplated as the Higher or Lower Brahman, the syllable ‘Om’, though a mere sound, forms indeed a means of attaining the Higher or Lower Brahman. It is, verily, the abode of the Higher as well as the Lower Brahman, just as an idol is the abode of Viṣṇu. So the śruti says, “By this means alone, he goes to one of Them.”[1]
+
+Praṇava being held by all in high regard, any teaching regarding the contemplation of Brahman will not be so readily accepted by the intellect if the teaching were altogether dissociated from Praṇava. The contemplation of Brahman is therefore taught here through Praṇava. The Praṇava which is a mere sound is, no doubt, insentient in itself and cannot therefore be conscious of the worship offered to it; still, as in the case of worship offered to an idol, it is the Īśvara who in all cases takes note of the act and dispenses the fruits thereof.—(A.)
+
+In the Seventh Lesson has been taught the contemplation of Brahman as manifested in the form of earth and other visible gross forms, for the benefit of the aspirants of low mental culture. In the Sixth Lesson was taught the contemplation of Brahman manifested in the subtler forms of manas and the like, for the benefit of the aspirants of a middling class who can grasp subtle truths to a certain extent. In the Eighth Lesson will be taught, for the benefit of the highest class of aspirants, the contemplation of pure Brahman as declared in the Vedanta and designated by Praṇava.
+
+The Praṇava-Brahman.
+The śruti first speaks of Praṇava, the object of contemplation:
+
+1. ‘Om’ is Brahman. ‘Om’ is this all.
+
+One should hold in mind— i. e., contemplate—that the sound ‘Om’ is Brahman. For, every form of sound is pervaded by the syllable ‘Om’, as declared elsewhere in the śruti, “As all leaves are fast bound in stalk”[2] etc. Inasmuch as the thing designated is dependent on its designation, all that we see is said to be the syllable ‘Om’.
+
+One of the points of similarity, on account of which the syllable ‘Om’ may be regarded as one with Brahman, is that, like Brahman, it is the basis of all.—(A.)
+
+The syllable ‘Om,’ and nothing else, is the designation of the Paramātman, as Patañjali says in his Yoga-sūtra already quoted: “His designation is Praṇava.” The being that has to be contemplated here is none other than that Brahman who is denoted only by the syllable ‘Om'. No such upādhi as the earth or manas should be thought of. That is to say, one should merely pronounce the syllable ‘Om’, the designation, and (while doing so) contemplate Brahman denoted by it. The śruti proceeds to explain how the syllable ‘Om’ can be the designation of Brahman, by stating that in this very syllable ‘Om’ all this universe, made up of names and forms, is comprehended. That all words are therein comprehended is declared by the śruti in the words “As all leaves are fast bound in the stalk,” etc., and “speech is his (breath’s) rope,”[3] etc. The śruti shows that all things are included in the syllable ‘Om’ through the words denoting them. All this has already been shown in the Fourth Lesson when commenting upon the phrase “of all forms.” Thus the Praṇava being present in every thing, it can be the designation of Brahman who is also present in every thing.
+
+The Praṇava extolled.
+In the sequel, the syllable ‘Om’ is extolled, since it is the thing to be contemplated:
+
+2. Om!—this verily is compliance; and on uttering ‘O recite,’ they begin to recite. With Om they sing sāmans. ‘Om! Som!’—with this do they tell the prayers. ‘Om!’—thus does the Adhvaryu convey acceptance. ‘Om!’—thus assents the Brahmā (priest). ‘Om!’—thus one permits the offering of an oblation to Fire. ‘Om!’—thus says the brāhmaṇa who is about to recite. “May I obtain Brahman —thus wishing, Brahman verily does he obtain.
+
+‘Om’ is the word of compliance. When one’s duty is declared by another, the former complies with it, by uttering ‘Om,’ thereby conveying the idea ‘I shall do so,’ or ‘I shall go there,’ and so on. Indeed, every one knows that ‘Om’ is the word of compliance. Moreover, when the direction “O recite” is given, they recite accordingly. Similarly, with ‘Om’ the Sāman-chanters sing the Sāmans. ‘Om Śom’—this being uttered, those who pray tell their prayers. So, with ‘Om,’ the Adhvaryu conveys acceptance. By ‘Om’ the Brahmā (one of the priests) expresses his assent. When a.sacrificer says that he is going to offer an oblation, by ‘Om’ verily does another give his permission. ‘Om’ indeed does a brāhmaṇa utter when about to recite the sacred texts: that is to say, with ‘Om’ does he start the recitation. Wishing to learn Brahman, the Veda, he does master the Veda. Or,—to interpret it in another way,—wishing to attain Brahman, the Paramātman, i. e., wishing to lead his self to the Paramātman, a brāhmaṇa utters ‘Om’ and ‘Om’ alone, aud by that syllable ‘Om’ he does attain Brahman.
+
+The meaning of the whole passage is this: because all undertakings which start with the syllable ‘Om’ become fruitful, therefore one should contemplate the syllable ‘Om’ as Brahman.
+
+[4] The śruti proceeds to show that the syllable ‘Om’ is related to all things, by citing a few instances connected with Vedic ritual. In the Darśa (New Moon), and the Pṇrṇamāsa (Full Moon) and other sacrificial rites,—when the Adhvaryus, i. e., the priests who perform the acts enjoined in the Yajur-Veda, have to address a direction to the Agnīdhra, they utter the mantra ‘śrāvayaḍ Āpastamba says that this direction may begin with ‘ā,’ or with ‘o,’ or with ‘Om’. The second alternative has been adopted by the śruti here. The ‘o’ in the mantra is intended to address the Agnīdhra. So the mantra means, “O Agnīdhra, give the Devas to know that an oblation is about to be offered.” The syllable ‘o’ in the mantra is similar to ‘Om.’ The word of direction “o śrāvaya” resembles ‘Om’ in so far as ‘o’ occurs in both, and everybody knows also that ‘o’ resembles a part of the Praṇava. Thus the Adhvaryus issue their direction by means of ‘o’ which is only a part of ‘Om.’ So the Sāman-chanters, the Udgātṛs, chant their Sāmans after uttering the Praṇava. Similarly, even the Hotṛs, the Rig-Vedic priests, recite the hymns with Praṇava, by uttering “Om Śom.’ The Hotṛs seeking the permission of the Adhvaryu for reciting the hymns, address the Adhvaryu and say “Śoṃsāvom, shall we pray?” Here ‘śom’ is the first syllable and ‘om’ the last. Putting together the first and last syllables, the śruti says that the Hotṛs pray with “Om Śom.” When the Hotṛ has recited the hymns, the Adhvaryu addresses them a word of encouragement, known as ‘pratigara.’ When uttering the word of encouragement, the Adhvaryu utters ‘Om.’ In the middle of a hymn, on the completion of the first half of a verse, the Adhvaryu utters the words of encouragement: “O Hotṛ, your chanting the first half of the verse has delighted us.” On the completion of the verse, the pratigam, or the word of encouragement, should be uttered with the Praṇava at its beginning; and the Praṇava so Uttered denotes assent to the chanting of the hymn. When the whole hymn is completed, the Praṇava alone should be uttered to convey assent. Thus even in the pratigara the Praṇava is present. The Brahmā (priest) is one who knows the conduct of the rituals as taught in the three Vedas. When he urges other priests to acts,—such as the sprinkling of Consecrated waters,—then he begins his direction with the Praṇava. In the Agnihotra-homa, when the Adhvaryu is about to take out milk by a ladle from the milk-vessel and to pour it into the Vessel named Agnihotra-havaṇī, then he asks the sacrificer’s permission in the words “Om! shall I take out the oblation for the Devas?” The sacrificer grants permission by uttering the syllable ‘Om.’ In the sahie way, when about to engage in the Brahina-yajña or sacred study of the Vedas, a brāhmaṇa commences the study by uttering the Praṇava. Thus by citing instances from the Vedic ritual, it has been shewn that the syllable ‘ Om’ pervades all.
+
+The Contemplation of Praṇava enjoined.
+Then the śruti proceeds to enjoin the upāsana of Praṇava by way of declaring the fruits of the upāsana. He who wishes to attain Brahman should contemplate Brahman as designated by the syllable ‘Om.’ By this contemplation! he will certainly attain Brahman.
+
+The relation between Om and Brāhman.
+Now we have to enquire, what does the passage “Om is Brahman” mean? Does it mean that the syllable Om is a symbol and should be deliberately looked upon as Brahman? Or does it mean that we should contemplate Brahman with the adjunct of Om, Brahman as designated by Om?
+
+It may at first appear to mean that one shold contemplate the word ‘Om’ itself as Brahman, thus regarding it as a symbol on which the idea of Brahman should be superimposed. So interpreted, the words ‘Om’ and ‘Brahman’ are in their proper order as the subject and the predicate of the proposition.
+
+As against the foregoing, we hold as follows: on the principle discussed in connection with the Udgītha-Vidyā, the syllable Om should be regarded as a mere adjunct of Brahman, not as the main object of contemplation. The principle referred to is discussed as follows in the Vedānta-sūtras III. iii. 9;
+
+The meaning of “Om, the Udgītha.”
+(Question):—It is said “Let him contemplate the syllable Om the Udgītha.”[5] Here the words ‘syllable’ and ‘Udgītha’ are put in apposition to each other; and this appositional use may be explained in four different ways:
+
+(1) It may mean mere adhyāsa or superimposition of the idea of Udgītha upon ‘Om,’ like the passage “let him contemplate name as Brahman.”
+
+(2) Or it may be intended to remove a mistaken idea; we say, for example, “the thief is a pillar” when we wish to undeceive a man who has mistaken a pillar for a thief.
+
+(3) Or, it may imply unity as in the sentence “Jīva is Brahman.”
+
+(4) Or, it may imply a relation of substance and attribute as in the sentence “The blue thing is a lotus.”
+
+In which one of these four ways should the passage under discussion be explained?
+
+(The pvima facie view):—In the absence of a determining cause we cannot construe the passage in any one particular way exclusively.
+
+(Conclusion):—It is possible to make out that ‘Udgītha’ should be construed as a specifying adjunct of the syllable ‘ Om.’—The syllable ‘Om’ occurs in the three Vedas, the Ṛg-veda, the Yajur-veda, and the Sāma-veda. The question may therefore arise,—which one of them is to be contemplated? This question is answered by the passage thus: that particular ‘Om,’—and not any other one—should be contemplated, which forms part of the Udgītha Sāman. Thus the ‘Om’ which is to be contemplated here is specified as the one occurring in the S.āma-veda. If we construe the passage otherwise, as implying a removal of illusion, or as implying unity, we will have to make a conjecture as to the fruit of the contemplation of ‘Om’ so conceived, for it is a contemplation which is quite independent of that which has been treated of in the remaining part of the section, and as such it must produce quite a distinct result. On the other hand, if we construe the passage to mean the relation ūf substance and attribute, the contemplation enjoined here will be that of the symbol ‘Om’ viewed as ‘rasatama, the most essential element’ as taught in the sequel; so that, no injunction of a contemplation distinct from the one which is to follow is intended in this connection, and therefore no conjecture need be made as to the fruit produced separately by that contemplation.
+
+(Objection):— The word ‘Udgītha’ denotes the whole song, of which the syllable ‘Om’ is only a part; the term ‘Udgītha’ cannot therefore be literally applied to ‘Om.’ Thus, if you interpret the passage so as to make ‘Udgītha’ a specifying adjunct of ‘Om,’ the word ‘Udgītha’ will have to be understood in a secondary sense.
+
+(Answer):—True. But to construe ‘Udgītha’ as a specifying adjunct of ‘Om’ is preferable to construing it in any other way. To interpret the appositional use as implying superimposition, i. e., to make the śruti speak of ‘Om’ as ‘Udgītha’ which ‘Om’ is really not, is to ignore the literal meaning of ‘Udgītha’ altogether, just as to speak of an idol as Viṣṇu is to ignore the literal meaning of the word ‘Viṣṇu’ altogether as applied to something which is not Viṣṇu. To do so is to violate the literal construction altogether. If, on the other hand, we construe the śruti so as to mean that the syllable ‘Om’ is a part of the Udgītha, i. e., if we interpret the word ‘Udgītha’ to mean ‘a part of the Udgītha,’ we do not ignore the literal meaning of ‘Udgītha’ altogether. This interpretation is at least in partial accordance with the literal sense and is therefore nearer to it than the rest. In applying in this sense the epithet ‘Udgītha’ to ‘Om,’ we surrender only a portion of the denotation of the word,—namely, all the syllables in the Udgītha other than ‘Om.’ Therefore, in the passage “Let him contemplate the syllable ‘Om’ the Udgītha,” the word ‘Udgītha’ is an epithet applied to ‘Om’ in order to distinguish it from the same syllable occurring in the other Vedas,
+
+The meaning of ‘Om is Brahman.’
+To return to the present subject. In the passage “Om is Brahman,” the word ‘Brahman’ may denote any one of the three kinds of Brahman: Brahman as manifested
+
+in the form of thought (Manomaya), or Brahman as manifested in the form of earth &c., or the pure Unconditioned Brahman. In accordance with the principle of interpretation discussed in connection with the Udgītha, the epithet ‘Om’ applied to Brahman shews that the Unconditioned Brahman is here spoken of as opposed to the Conditioned Brahman. The passage means that the Supreme Brahman denoted only by the designation ‘Om’ should be contemplated. If ‘Om’ be a mere symbol, then it is the word which has to be deliberately viewed as Brahman; and then it will be a contemplation of the word ‘Om,’ not of Brahman. In that case, the upāsaka of the symbol cannot hope to attain even the Brahma-loka, much less the Real Brahman. If Brahman cannot be attained, then the words of the śruti “Brahman verily does he obtain,” speaking of the fruits ol the contemplation, are falsified. When Brahman Himself designated by the sylladle ‘Om’ is contemplated, the upāsaka attians to the Brahma-loka; and there realising Brahman in His essential nature, he goes to Brahman Himself and thus attains Videha-mukti, Liberation from embodied existence altogether. Therefore the passage “Om is Brahman” speaks of Brahman in His essential nature as designated by the syllable ‘Om.’
+
+Contemplation of the Unconditioned Brahman.
+(Objection):—Brahman in His essential nature can be reached only by knowledge (vedana) coming from a right source (pramāṇa), not by upāsana or contemplation.[6] Hence it is that, in the Śāṇḍilya-Vidyā, Dahara-Vidyā and the like, the contemplation enjoined is that of the Saguṇa or Conditioned Brahman. In none of them is enjoined the contemplation of Brahman in His essential nature. Moreover, on ascertaining from the Vedāntic texts the Unconditioned Brahman in His essential nature, one has achieved all one’s aspirations, and can have nothing more to achieve by means of the upāsana. Further, those who.know Brahman are rid of all sense of agency; how can they engage in an upāsana?
+
+(Answer):—These considerations do not detract from the soundness of our conclusion. For, the Vedāntic propositions are of two sorts, avāntara-vākyas and mahā-vākyas, subordinate propositions and main propositions. A subordinate proposition is that which treats of the essential nature of Brahman as the cause of the universe, while the main proposition teaches that the Ego is essentially one with Brahman. Now, for him who has realised the unity as taught in the main proposition, there is, we admit, no purpose to be served by the contemplation, as the opponent has shown; nor can he regard himself as an agent concerned in the act of contemplation. On the other hand, he who has learned from the subordinate propositions the essential nature of Brahman as the mere cause of the universe does not lose the sense of his own agency; and he can be an upāsaka. We can even imagine the contemplation serving a purpose: the upāsaka goes first to the Brahma-loka, and realising there the true nature of Brahman, he attains Videha-mukti. Such a man should, therefore, contemplate the essential nature of Brahman. Accordingly the Nṛsimha-Uttara-Tāpanīya-Upaniṣad teaches many ways of contemplating the Unconditioned Brahman. The smṛti also enjoins the contemplation of Brahman in His essential nature:
+
+“When a man has entered the assembly of those who have committed minor sins or of those who have committed major sins, he should contemplate Brahman during a quarter of the night.”
+
+And the contemplation of Brahman in His essential nature has been discussed in the Vedānta-sūtras I.iii. 13. as follows:
+
+(Question):—The Praśnopaniṣad reads,
+
+“He, again, who contemplates that Supreme Spirit (Puruṣa) by this triple syllable ‘Om’”[7] and so on.
+
+What Brahman should be contemplated? Is it the Lower Brahman known as the Iiiraṇyagarbha, or is it the Supreme Brahman?
+
+(The prima facie view):—It is the Lower Brahman that should be contemplated. For, the śruti declares the fruit of the contemplation in the words “he by the sāmans is carried up to Brahma-loka.”[8] The upāsaka is said to go to the region of Brahman, the “Lotus-seated,” whereas the fruit of the contemplation of the Supreme Brahman, by which man should be able to realise his highest end, cannot be said to end there. The phrase “Supreme Spirit (Pursha),” an epithet of the Supreme Brahman, can be applied to the Lower Brahman also, inasmuch as the latter is supreme with reference to others below.
+
+(Conclusion):—It is the Supreme Brahman that should be contemplated here. For, the Upaniṣad speaks, in the sequel, of the Brahman contemplated here as identical with the Supreme Being that has to be finally realised. The passage of the Śruti referred to reads as follows:
+
+“He sees the Puruṣa lying in the body, the Higher than that highest, than that Jīva-ghana, the aggregate Soul.”[9]
+
+That is to say, he who, by upāsana, has attained to the Brahma-loka sees the Paramātman lying in the heart of all living beings, who is higher even than the Hiraṇyagarbha, than that Highest Being who is all Jīvas in the aggregate. The Paramātman who, in this passage, is spoken of as being realised at the end, is the very Being who at the commencement of the section is referred to as the Being who has to be contemplated. The words ‘Supreme’ and ‘Puruṣa’ occurring in both the places show that one and the same Brahman is spoken of in the two places. Neither is the Brahma-loka the only fruit attainable; for, from there liberation will be attained in due course. Therefore the passage means that the Supreme Brahman Himself should be contemplated.
+
+Thus the contemplation of Brahman even in His pure essential nature being possible, he who wishes to attain ta Brahman should utter the Praṇava and contemplate Him in His pure essential nature as designated by the Praṇava.
+
+[1]:
+
+Praśna-Up. 5-2.
+
+[2]:
+
+The passage is fully quoted on page 61.
+
+[3]:
+
+The passages are fully quoted on pp. 60—61.
+
+[4]:
+
+It may bo noted that Sāyaṇa’s interpretation of this passage differs from Śaṅkarāchārya’s in some particulars.
+
+[5]:
+
+Chhā. Up. 1-1-1.
+
+[6]:
+
+Which partakes of the peculiar colour of the mind of the individual concerned and does not therefore necessarily represent the Thing as it is.
+
+[7]:
+
+Op. cit. 5-5.
+
+[8]:
+
+Ibid.
+
+[9]:
+
+Ibid.
+
+As it has been taught that one becomes an independent Lord by mere knowlèdge (vijñāna), one may think that works enjoined in the śruti and in the smṛti are of no use. As a safeguard against this possible error, the Upaniṣad here proceeds to treat of works with a view to shew that they[1] are means of attaining the end of man.
+
+In the Eighth Lesson it has been taught that Brahman should be contemplated by means of Praṇava, which designates the Unconditioned Brahman. This may lead one to think that, because by mere upāsana the end of man,— namely, liberation attainable in due course,—can be accomplished, no purpose of an upāsaka is served by the obligatory duties enjoined in the śruti and the smṛti. To prevent this supposition, the Upaniṣad teaches in the Ninth Lesson that performance of the obligatory duties should be conjoined with the upāsana.
+
+The works incumbent on an Upāsaka.
+1. The right, as well as study and teaching; the true, as well as study and teaching; penance, as well as study and teaching; restraint, as well as study and teaching; peace, as well as study and teaching; the fires, as well as study and teaching; offering to fires, as well as study and teaching; guests, as well as study and teaching; the human, as well as study and teaching; the offspring, as well as study and teaching; begetting, as well as study and teaching; propagation of the race, as well as study and teaching.
+
+What ‘the right’ is has been already explained.[2] The right and the other duties to be mentioned below should be practised, as well as Svādhyāya, the learning of one’s own Veda, and Pravachana, which means either Adhyāpana, the teaching of it, or Brahma-Yajña, a daily solemn recitation of it. The meaning of ‘the true’ has been already explained along with ‘the right.’ Or ‘the true’ may mean truth-speaking. Penance (tapas): bodily mortification. Restraint (dama): calmness of the organs of external sensation. Tranquillity (Śama): calmness of manas, the internal organ. While practising these, fires should be consecrated, and oblations offered to them; guests should be honored; the human,—that is to say, social duties[3]—should be discharged as occasions arise; offspring should be begotten by having intercourse with wife in season,— at periods favourable for conception; the race should be propagated through children’s children, by getting the sons married. While engaged in all these acts, one should pay special attention to the studying and the teaching of the Veda. It is to impress this truth that study and teaching are repeated along with every one of the other duties. Indeed, a knowledge of the Vedic teaching can only be acquired by learning the Vedic text, and on that knowledge the highest good depends; while the teaching or recitation of the Veda is intended for retention of the text in memory as well as for increase of merit (Dharma). Special regard should therefore be paid to the study and teaching of the Veda.
+
+The right (rita): when a man wishes to say something, he first ponders over the thing as it is and then thinks of the word denoting it. Rita is this mānasic act of thinking as to the right word which will accurately describe the thing. Svādhyāya: the necessary study.... It will not do for the seeker of mokṣa to practise contemplation only; he should practise right speech, as also the study and teaching of the Veda. Penance (tapas): Fasting and other kinds of bodily mortification. The Śruti says “there is no higher penance than fasting.”[4] In the Śruti elsewhere—“by yajña, by gift, by tapas, by fasting,"[5]—fasting is mentioned separately from tapas, and this shews that gifts of money and the like are penances intended for those who cannot practise fasting. The Śruti says ‘ It is verily a penance, they say, when one gives away his property.”[6] Restraint: the withdrawing of sight and other organs of external sensation away from forbidden objects. Tranquillity: the restraining of the manas from all forbidden thoughts. Fires (Agnis): consecrated fires known as the Āhavanīya, etc. Agnihotra: the offering of oblation in the consecrated fires in the morning and in the evening. Guests: such as those who go to other’s houses to beg food on odd occasions, not on the new-moon day or any other specially sacred days. The human: the honouring of women and other such acts as are incumbent on people at marriage and on other like occasions. As sanctioned by the custom prevailing among the leaders of society, even these acts should be observed like those which are enjoined in the Śruti and the Smṛti. Offspring, etc: He should also observe the necessary sacramental rites antecedent to the child-bearing. He should have intercourse with wife in proper season with a view to produce children.
+
+Even the upāsaka should perform all acts and ceremonies enjoined in the Śruti and the Smṛti according to the caste and the religious order to which he belongs; otherwise, obstructed by the sin accruing from the neglect of enjoined works, the upāsana cannot produce the desired effect. We cannot, however, extend this principle and say that even a knowledge of the real nature of Brahman requires the aid of works to produce its intended effect; for, he who knows truth has nothing to do with works, inasmuch as all illusion regarding his own Self—i. e., the false idea that he is an agent, that he belongs to a particular caste or to a particular religious order—has ceased. But since, in the case of an upāsaka, the illusion still exists, he has yet some concern with works and it is therefore but proper that his upāsana should be conjoined with works. It may perhaps be urged that, for him who contemplates incessantly, it is not possible to engage in Agnihotra and similar rites which tend to mental distraction and involve a vast amount of labour. Then let him engage in that course of action which will help upāsana: let him practise self-control, controlling the body, the senses and the mind. This is the end the Yoga-Śāstra has in view when treating of yama and niyama,—the several forms of self-control, both of a positive and a negative character. Though performance of Agnihotra and practice of self-control are meant as alternative courses of action according as the person has a wavering or unwavering mind, yet the study and the teaching (or recitation) of scriptures are quite necessary. The Śruti repeats these two duties along with every other duty, with a view to impress the truth that they should be constantly practised in whatever other duties he may be engaged.
+
+The study of scriptures should under no circumstances be neglected, since in case of neglect, one becomes a Śūdra as the Smṛti says:—
+
+“That twice-born man who, without studying the Vedas, turns his attention to other things, soon becomes a śūdra while still alive, as well as his whole family.”
+
+As to the prohibition of the abandoning of the daily recitation, the Śruti declares in the section of Brahma-yajña as follows:—
+
+“Untouched by evil is the study of the Veda. It is, verily, the purifier even of the Devas. He that casteth it aside, is not lucky (even) in speech: no share hath he in heaven. So it is said: ‘He who hath abandoned (the Veda, which is) the friend, aye which knoweth the friend, for him there is no lot even in speech. Much may he hear, but he heareth false. Not indeed doth he know the path of good deeds.’”[7]
+
+As to the sannyāsin who renounces all former works, even he should not abandon the study of the Veda. To the same effect the Smṛti says:—
+
+“Let a man renounce all works, let him not renounce that one thing, the Veda.”
+
+(Objection):—The Āruṇi-Upaniṣad enjoins the abandonment even of the Vedic study (svādhyāya). There the things to be abandoned are enumerated as follows: “sons, brothers, relations, etc., hair-tuft, the sacred cord, the sacrificial rite, the canon, the Vedic study (svādhyaya)” and so on.
+
+(Answer):—This objection does not apply here. For the Śruti enjoins that the ritualistic section of the Veda, which is of no use to the parivrājakas or sannyāsins, should alone be abandoned. A repeated study, however, of the useful portion is necessary, as the same Upaniṣad mentions it as one of the sannyāsin’s duties, in the following words:—
+
+“He shall first take a bath at the three sandhis (connecting periods), he shall hold communion with Ātman in samādhi; he shall often repeat the Āraṇykas of all the Vedas; he shall repeat the Upaniṣad, aye shall he repeat the Upaniṣad.”
+
+That none should give up the study of one’s own scriptures or the teaching and reciting of them,—that is, that special regard should be paid to these duties,—is indicated by the repetition, in the śruti, of the words “study and teaching.”
+
+The most important of the upāsaka’s duties
+Now the śruti refers to the different views as to which one of the duties mentioned above is the most important:
+
+2. The true, as Satya-vachas, the son of Rathītara holds; penance, as Tapo-nitya, the son of Puruśiṣṭa holds; study and teaching alone, as Nāka, the son of Mudgala, holds; that, verly, is penance, aye that is penance.
+
+The teacher named Satyavachas, of the family of Rathītara,—so called because he speaks nothing but truth,—maintains that truth-speaking alone should be practised. The teacher named Tapo-nitya,—so called because of his constant penance,—the son of Puruśiṣṭa, holds that penance alone should be practised. The teacher named Naka, the son of Mudgala, thinks that the study and teaching of the Vedas should alone be practised. Because the study and teaching of the Vedas constitute in themselves a penance, they alone should be practised. Though already mentioned, truthspeaking, the study of the Vedas, and their recitation are again mentioned here with a view to inspire special regard for them.
+
+Nāka is so called because, always contented with the study and recitation of the Vedas, he never felt any sort of anguish. No doubt in the words, “By penance Devas were first to go to God; by penance did Ṛṣis attain svarga,”[8] the śruti declares that penance is the most important. This does not, however, detract from the validity of Maudgalya’s contention that the study and the recitation of the Vedas are the most important. They alone constitute the highest penance, as the repetition of the words shews, and are therefore the most important. It is because they constitute the highest penance, that the Vedic recitation termed Brahma-Yajña should be practised even on those days on which the first learners should not study the Vedas. Accordingly the śruti says:
+
+“He who, thus knowing, studies the Vedas even when it rains and lightens, when it roars and thunders, when the wind is blowing, even on the new' moon day, he only practises penance; study, indeed, is penance.”[9]
+
+Another passage points to the same idea:
+
+“Standing or walking, sitting or lying down, he shall not fail to recite the Veda; then he is a man of penance, he is pure, who, thus knowing, recites the Veda.”[10]
+
+Wherefore, as productive of great fruits, it is a penance higher even than the penance of fasting and giving away wealth, as declared by the śruti in the following words:
+
+“What measure of svarga he wins who gives away this earth full of wealth, that measure of the world he (who studies the Veda) w'ins,
+
+(a world) which is even greater and inexhaustible. He, moreover, conquers death, he attains unity with Brahman.”[11]
+
+[1]:
+
+They co-operate with the apara-vidyā or lower wisdom, and their purpose is therefore the same as that of the apara-vidyā-(A),
+
+[2]:
+
+Vide ante page 26.
+
+[3]:
+
+Such as marriage—(A.)
+
+[4]:
+
+Yajñiki Up. 78.
+
+[5]:
+
+Bṛ. Up. 4-4-22.
+
+[6]:
+
+Taitt. Saṃhitā VI. i. 6.
+
+[7]:
+
+Taitt. Āraṇyaka 2–15.
+
+[8]:
+
+Yajñiki-Up. 79.
+
+[9]:
+
+Tait. Āraṇyaka 2–14,
+
+[10]:
+
+Ibid. 2–12.
+
+[11]:
+
+Ibid, 2–14.
+
+A Mantra to be repeated.
+1. The Mover of the Tree I am; my fame like the mountain’s peak. The High One making (me) pure, I am the very Immortal One as He is in the sun; I am the Lustrous Wealth. Of High wisdom (I am), immortal, undecaying. So runs Trisanku’s teaching of wisdom.
+
+The purpose of the mantra.
+The mantra that comes next is meant for recitation; and its recitation leads to wisdom, as the context gives us to understand. Indeed, the present section is devoted to wisdom, and we are not given to understand that it is meant for any other purpose. And it stands to reason that wisdom arises in him whose mind has been purified by svādhyāya or recitation of the sacred text.
+
+The mantra is an expression of Self-realisation.
+As the Antaryāmin, I am the Mover, the Impeller[1] of the perishable tree of samsāra or mundane existence. My fame is on high, like the mountain’s peak. The High One is the Primal Source, acting as the purifier. Shining forth through wisdom, the Supreme Brahman restores me to purity,—me who am the Sarvātman, the Self of all.
+
+Brahman, the Primal Source, is the Supreme Purifier, because by shining forth through buddhi in consciousness, He frees me from samsāra or region of births.—(S). When thus purified, I become Brahman, the Pure One, the Primal Source.—(A)
+
+I am the Immortal, the Pure Principle of Ātman (the Self), the self-same Pure Immotal Principle of Ātman who, in hundreds of passages in the śruti and the smṛti, is said to abide in the Sun, the source of all our nouṛṣment. Verily, I am the Lustrous Wealth, the self-luminous Principle of Ātman. Or, (to interpret the śruti in another way:)—I have obtained the Lustrous Wealth, the Brahma-jñana or knowledge of Brahman, the wealth which conduces to the happiness of mokṣa, that which illumines the Principle of Ātman. I am highly wise, as endued with wisdom, with omniscience. I am omniscient because I am endued with the power of sustaining, producing and destroying the samsāra, or mundane existence. As such I am immortal, endued with the attribute of immortality; and I am undecaying. Or, (to interpret the śruti in another way:)— I am soaked with amṛta, with the waters of immortality.
+
+Thus the Ṛṣi, named Triśaṅku, who became Brahman and realised Brahman, said after attaining to a knowledge of Ātman’s oneness, with a view to proclaim, like the sage Vāmadeva, the fact that he had achieved all aspirations. This mantra which the iūishi had seen in his divine vision (ārsha darśana) is an expression of Ātmavidyā, showing what constitutes Self-realisation.
+
+The recitation (japa) of the mantra given above conduces to purity and progress. He who seeks liberation should devoutly repeat the mantra, well-balanced in mind, with a view to attain Brahmajñāna, the realisation of Brahman.—(S)
+
+Conditions of saintly vision.
+From the fact of this sacred text, which sets forth wisdom, being read next in order to the section (ninth lesson) which treats of right-thinking and other acts of virtue (Dharma), we may conclude that divine visions (ārṣāṇi darśanāni), relating to the Self (Ā tman) and other things, occur to him who, free from desire (kāma) and aspiring to know Brahman, is devoutly engaged in the obligatory works enjoined in the śruti and the smṛti.
+
+Not the recitation of the sacred text alone leads to Brahma-jṃma. On the other hand, all works conduce to the same end.—(A) The seeker of mokṣa, who devoutly performs the works enjoined in the śruti and the smṛti, attains saintly (ārsha) vision, an intuitive knowledge of truth to which leads to mokṣa.—(S) When the devotee performs the works enjoined in the śruti and the smṛti, in the service of the Lord (īśvara),—doing them devoutly for the sake of the Lord, not for the sake of their immediate fruits,—and when he has thereby been purified in buddhi and aspires for liberation alone, then he attains the intuitive knowledge which leads to liberation, that knowledge which arises in him untaught, revealing nothing but truth.—(A)
+
+Repetition of this mantra serves as a substitute for Brahmayajña.
+[2] In the Ninth Lesson it has been taught that the works enjoined in the Śruti and the Smṛti should be performed in addition to the contemplation of Brahman. It has also been incidentally taught that Brahmayajña is the best tapas(or austerity). But there may be persons who, though earnest, are yet not competent for Brahmayajña, as having not learned the Vedas owing to dullness of intellect or other causes. Now, in the Tenth Lesson the śruti gives a mantra, by repeating which even those persons can reap the fruits of Brahmayajña.
+
+Saṃsāra cut asunder by non-attachment.
+The tree here spoken of is the tree of samsāra, because (like a tree) samsṇra can be cut asunder by a knowledge of the Reality. This tree of saṃsāra is graphically described in the Taittirīya-Āraṇyaka in these words:
+
+“Now, He that knoweth the tree whose root is on high, whose branches are down below....”
+
+The Root, the Source of the tree of samsāra, is the Supreme Brahman, who rises high above all universe. Its branches are the bodies of Devas, men, and beasts, and they are down below. The Kaṭha-Upaniṣad reads:
+
+“This old, old tree that sees no morrow’s dawn (stands) with its roots up and branches down.”[3]
+
+The tree of samsāra is impermanent and does not stay the same to-morrow. It has no beginning. The Lord, too, has described it in the following words:
+
+“They speak of an eternal Aśvattha rooted above and branching below, whose leaves are the Vedas; he who knows it is a Veda-knower.”[4]
+
+May I, the seeker of liberation, be able to cut asunder the tree of samsāra by the sword of indifference (vairāgya) to sense-objects! That it is cut asunder by indifference has been taught by the Lord in the following verse:
+
+“Having cut asunder this firm-rooted-Aśvattha by the strong sword of non-attachment, then that Goal should be sought, whither having gone none return again.”[5]
+
+No obstacle lies on the path of the unattached Soul.
+The tree of samsāra being cut asunder, my fame becomes like unto a mountain’s peak; it rises high as the mountain’s peak is high. The fame concerning my liberation rises very high and spreads in the regions of Devas: so that even Devas cannot thwart my wishes. Accordingly the śruti says:
+
+“Indeed, not even Devas have power to prevent his becoming (Brahman).”[6]
+
+Purity of the unattached Soul.
+My purity transcends all. I am as pure as the Immortal abiding in the fast-coursing Sun. The Sun indeed courses always with extreme swiftness. So He is addressed:
+
+“I bow to Thee, who in one-half eye-wink traversest two thousand and two hundred and and two yojanas.”[7]
+
+In the sun there abides the Shining One, the Immortal Being. Accordingly, in the Madhuvidyā[8], the Chhandogas declare that the solar sphere is sweet honey, and that in its several compartments—eastern, western, etc.—there are stored up immortal essences of red, white, and other colours, constituting the fruits of works enjoined in the Āig-Veda and other scriptures. And it has also been declared that the Vasus and other gods live upon these immortal essences.
+
+Purity leads to wisdom and immortality.
+Extremely pure as I am, may I come by the lustrous wealth! Wealth is of two kinds, human and divine. Human wealth consists of gold, silver etc., which are perceived by the eye. That which is heard by the ear, i. e., the Brahma-jñāna and the like which are known only through the Veda, constitutes divine wealth. Accordingly, when treating of a certain course of contemplation, the Vājasaneyins enjoin the contemplation of the eye and the ear regarded respectively as symbols of human and divine wealth. “The eye is human wealth; by the eye indeed does one perceive it. The ear is divine wealth; by the ear indeed does one hear it.” The epithet ‘lustrous’ shews that the divine wealth is here prayed for. Here lustre is vigour; and Brahma-jñāna, the divine wealth, is vigorous because of its power Āo remove all samsāra.
+
+Endowed with these riches, with this divine wealth of Brahma-jñāna, may I be possessed of vigorous intelligence, of the intellectual power of clearly grasping the teachings of the scriptures which expound Brahma-jñāna; and may I then be soaked with the ambrosia of Brahmic bliss!
+
+According to the sage Triśaṅku, the recitation of this mantra constitutes the austerity of Vedic recitation known as Brahmayajña, which one should practise after learning the Veda from a teacher.
+
+[1]:
+
+The Generator.—(S.)
+
+[2]:
+
+Sāyaṇa’s interpretation of this lesson differs a little from Śaṅkarāchārya’s,
+
+[3]:
+
+Op. cit. 6-1.
+
+[4]:
+
+Bhag. Gītā. XV. 1.
+
+[5]:
+
+Ibid, XV. 3, 4.
+
+[6]:
+
+Bṛ. Up. 1—3—10.
+
+[7]:
+
+Yojana = about 8 or 9 miles.
+
+[8]:
+
+Chhā. III. et. seq.
+
+In the Tenth Lesson a mantra has been taught which may berecited in lieu of Brahma-yajña; so that, even to a man of dull intellect, Brahma-yajña is easy of performance. Thus it is possible for one to combine performance of the works taught in the śruti and the smṛti with practice of the contemplation taught before, thereby to attain liberation through an intermediate stage. In the Eleventh Lesson the śruti teaches that performance of works is by itself a step towards mokṣa, inasmuch as it creates a taste for wisdom.
+
+Works are necessary for wisdom.
+In proceeding in this lesson to enjoin the observance of certain necessary duties, the śruti evidently means that, prior to the attaining of the knowldge that the Self (Ātman) is one with Brahman, it is absolutely necessary to perform the works enjoined in the śruti and the smṛti. The aim of this exhortation is evidently the regeneration of the aspirant. Indeed, Self-knowledge does readily spring up in him who has been regenerated, i.e., whose manas (sattva) has been purified. Hence the smṛti,
+
+“By tapas (austerity) man killeth sin; by Vidyā (wisdom) he reacheth the Immortal.”
+
+In the sequel here the śruti says:
+
+“By tapas do thou seek to know Brahman.”[1]
+
+So, to bring about the dawn of wisdom, works must be performed, because of the śruti’s exhortation; and transgression of the exhortation cannot but lead to evil, First, too, in order comes the exposition of works. (In this Upaniṣad), prior to the exposition of pure Brahma-vidyā, works are treated of; and once the Brahma-vidyā has arisen, works serve no purpose, as this Upaniṣad teaches in the sequel:
+
+“He finds the Fearless as the mainstay.”[2]
+“Him verily in truth burns not the thought
+‘why have I not done righteousness?’”[3]
+“He has no fear of anything whatever.”[4]
+
+From this it may be concluded that works conduce to the rise of knowledge by way of extinguishing the past accumulated sins. And there is a mantra to the same effect:
+
+“By avidyā (works) crossing over death,
+by vidya does one reach the Immortal.”[5]
+
+The mention of right speech and other duties in the Ninth Lesson is meant to remove the impression that they are of no use whatever, while here the śruti means to teach that their observance is necessary as conducing to the dawn of knowledge.
+
+Two sides of the injunction should be distinguished here; (1) that prior to the attainment of knowledge it is necessary to perform works, and (2) that it is only prior to knowledge that their performance is necessary.—(A) He who aspires to mokṣa should observe the duties mentioned here with a view to obtain wisdom. They should be observed till the Self-knowledge is attained. Once the Self-knowledge has been attained, all human aspiration has been achieved; and as the Self is ever free in Himself, there is no more purpose to be served by works. It is, therefore, only prior to Brahma-jñāna that performance of works, as tending to the purification of manas, is absolutely necessary.—(S)
+
+Know as well as learn the Veda.
+Having taught the Veda, the teacher then exhorts the pupil.
+
+After teaching the Veda[6] to the pupil (ante-vāsin, lit., he that dwells near), then the teacher begins to exhort him: that is to say, when the pupil has learnt the texts, the teacher then instructs him in the meaning of the texts. This gives us to understand that after learning the Veda the pupil should not turn back from the abode of the teacher without making an enquiry into Dharma, into the nature of the works enjoined in the Veda, And the smṛti says:
+
+“And one should know and then engage in works.”[7]
+
+Who the teacher is, Manu says as follows:
+
+“The twice-born who draws the pupil near and teaches him the Veda with the (ritualistic) formulas as well as the secrets, him they call a teacher.”[8]
+
+The pupil is he who always dwells in close proximity with a teacher, such as the one described above. The smṛti says:
+
+“Never leaving him, his shadow as it were, (the pupil) should reside with the teacher.”
+
+To such a pupil, the master teaches the Veda after drawing him near, i. e., after due initiation (Śḥ. up-nī = to lead near). Then, when the pupil has learned the text, the teacher instructs him in the duties to be performed. From this we understand that after learning the Veda the pupil should not return home from the teacher’s family without enquiring into Dharma.
+
+Duties briefly stated.
+2. Speak the true. Follow Dharma.
+
+Speak the true: give utterance to what thou comest to know by proper evidence and what is worthy of utterance. And thou shalt follow Dharma, too. ‘Dharma’ here stands for duty in general, inasmuch as the several duties, such as truth-speaking, are particularised below.
+
+The wise who know all Dharma lay down that truth-speaking consists in giving utterance to a thing as it is perceived, without hypocrisy or a motive to do injury. The wise say that Dharma consists in the observance of Agnihotra and other works.—(S).
+
+Truth-speaking stands also for other virtues mentioned along with it, such as “harmlessness, truth, the abstaining from theft,” etc.[9] ‘Dharma’ means Agnihotra and other sacrificial rites enjoined in the extant śrutis. Jaimini has defined it thus; “Dharma is the thing taught in (the word of) command (Veda)”[10] Thus the two comprehensive sentences teach that all duties enjoined in the śruti and the smṛti should be observed.
+
+Duties never to be neglected.
+On the principle that “Once done, the command of the scriptures has been observed,” one may suppose that after a single performance of the works enjoined in the śruti and the smṛti they may be abandoned. To prevent this supposition the śruti commands as follows:
+
+3. From study swerve thou not. Having offered dear wealth to the teacher, cut thou not the progeny’s line. From the true it will not do to swerve, nor from Dharma, nor from welfare. Neither will it do to swerve from well-being, nor from study and teaching, nor from duties to Devas and Pitṛs.
+
+Be thou never negligent of study.
+
+Never forget the scriptures thou hast learnt from the Guru. The smṛti says:
+
+“Know that to forget what has been learnt Is equal to brāhmanicide.”
+
+As a return for the knowledge, do thou obtain for the teacher a most acceptable wealth[11] and give it to him. Then, with the permission of the teacher, secure a suitable wife and prevent break in the line of descent. It will not do to bring about a break in the line of descent. That is to say, if a son is not born, attempts should de made to get a son by means of sacrificial rites such as the Putrakamya-iṣṭi, a rite performed with a view to get sons. This appears to be the meaning of the śruti because of the mention of three duties, “offspring, begetting, and propagation.”[12] Otherwise, the śruti would have mentioned only one,—that of begetting. To swerve from the true is to have an occasion to utter a falsehood. In virtue of the word ‘swerve’ we understand that it will not do to utter falsehood even in forgetfulness: otherwise the śruti would have simply forbidden the uttering of falsehood.
+
+The śruti again speaks of the duty of truth-speaking with a view to teach that one should never tell a lie, however small, even in forgetfulness.—(S).
+
+It will not do to swerve from Dharma. Dharma refers to some particular works to be done; to swerve from Dharma, therefore, means to neglect those works. Dharma should never be neglected; it should be observed. It will never do to swerve from welfare—i. e., from acts tending to self-preservation—nor from well-being, i. e., from those auspicious acts which promote one's prosperity.
+
+The means of self-preservation are either physical or superphysical. The Vedas recommend certain rites whereby to secure longevity and health (vide. Taittirīya-Saṃhitā II. iii. 11), and these are the super-physical means; medicine and the like constitute the physical means. Similarly, there are both physical and super-physical means of acquiring wealth. The Taittirīya Saṃhitā 2–1–1 prescribes a super-physical means to it. The accepting of gifts from others is the physical means. Since, without welfare and wealth, it is not possible to perform the woks which are conducive to mokṣa, it is necessary to warn against the neglect of welfare and wealth.
+
+To study the Vedas and to teach them are indeed absolutely necessary.
+
+First the śruti warned against the forgetting of what has been learned. Here is a warning against the neglect of teaching to others what has been learnt, as well as against the omission of Brahma-yajña.
+
+It is also necessary to observe all the rites (enjoined for the propitiation) of Devas and Pitṛs.
+
+The rites propitiative of Devas—such as Vināyaka-Vrata, Ananta-Vrata—-are enjoined in the Purāṇa; the annual ceremonies and the like are propitiative of the Pitṛs.
+
+Persons worthy of worship.
+Now the śruti enjoins that one should worship one’s mother etc., as Devatās, without regarding them as mere men:
+
+4. Treat thy mother as a God; as a God treat thou thy father; as a God shalt thou treat thy teacher; thy guests as Gods shalt thou treat.
+
+These should be worshipped as Devatās.
+
+Worship thy mother as if she were a Deva,—Rudra, Viṣṇu, Vināyaka, or the like.
+
+How far to observe Vedic prescriptions and orthodox custom.
+5. What works are free from fault, they should be resorted to, not others,
+
+6. What are good works of ours, they should be done, not others.
+
+Thou shalt do such other works as are free from blame and sanctioned by śiṣṭāchāra or practice of wise men, but not those works which, though practised by the wise, are open to blame.
+
+As to the works intended to produce unseen results, thou shalt necessarily engage in the good works which
+
+we, the teachers, practise and which are not contrary to the teaching ot the Vedas, but not in the contrary ones though practised by the teachers.
+
+As to acts other than those mentioned above, thou shalt strive to perform those which are practised by the wise, and which do not seem to involve any evil. It will never do to resort to evil acts or to those which are open to the least suspicion of evil, though practis 3 d by the wise. Thou shalt follow our example only with regard to those acts which are not contrary to the śruti and smṛti and which are in accordance with the practice of the wise.—(S).
+
+As to the works tending to promote welfare and prosperity, the śruti lays down some restrictions.—These works are of two classes: those which are open to blame and those which are not. Those which have been already referred to,---namely, the sacrificial rites- cenducLe to longevity, acceptance of gifts, the conducting of a sacrificial rite for another,—are works not open to blame and are therefore worthy of performance; the others, such as the magical rites performed for malevolent purposes, though conducive to welfare by way of destroying the enemy, should not be resorted to, since they are open to blame as leading to hell.
+
+Wise men’s practice being authoritative like-the śruti and the smṛti, one may suppose that the teacher’s example should be followed in all acts. But here too, the śruti makes a certain reservation.
+
+Śrī Kṛṣṇa has described two kinds of sampad or nature—Daivī and Āsurī, divine and demoniac—in the following words:
+
+“Fearlessness, purity of heart, steadfastness in knowledge and Yoga, alms-giving, self-restraint and sacrifice, sacred reading, austerity, uprightness;
+
+“Harmlessness, truth, absence of anger, renunciation, tranquillity, absence of calumny, compassion to creatures, uncovetousness, gentleness, modesty, absence of fickleness;
+
+“Boldness, forgiveness, fortitude, purity, absence of hatred, absence of pride; these belong to one born for a divine lot, O Bhārata.
+
+“Ostentation, arrogance and self-conceit, anger as also insolence, and ignorance belong to one who is born, O Pārtha, for an Āsuric lot.”[13]
+
+Now thou shalt follow us in cultivating the good qualities such as fearlessness, but not ostentation etc. This principle should be extended to the whole range of śiṣṭachāra or orthodox custom. To illustrate: Paraśurāma, the son of Jama-dagni, killed his mother by the father’s command. Here we should follow the example of Paraśunzma in the good act of obeying the father’s command, but not in the sinful act of killing the mother. And so in other cases.
+
+Conduct towards great men.
+7. Whatever brāhmaṇas are better than ourselves, in their sitting it will not do for thee to breathe.
+
+Whoso among the brāhmaṇas—not kṣatriyas and others—are eminent as teachers[14] versed in the sāstras or scriptures etc., and are superior to ourselves, thou shalt entertain them by offering them seats and so on, ī. c., remove their fatigue. Or(to interpret in another way): when such bmhmaṇas are seated in an assembly for discussion, thou shalt not even so much as breathe; thou shalt merely grasp the essence of what they say.
+
+In their discourses, thou shalt not hasten to say anything. Thou shalt grasp the essence of their discourse and never thwart them, if ever you have power to do so.—(S)
+
+If ever you meet righteous persons, superior by age, knowledge and qualities to us who are thy teachers, thou shalt remove their fatigue by offering them seats, by washing their feet and by such other kinds of service. Or—to interpret in another way,—thou shalt not breathe in their assembly. Much less shalt thou engage in a discussion with them in a tone of familiarity, thinking that thou art very learned. All thy concern should be to learn what they teach.
+
+How to make gifts.
+8. With reverence should gifts be made, never with irreverence should a gift be made. With liberality should gifts be made, with modesty should gifts be made. With fear[15] should a gift be given, in friendliness should a gift be given.
+
+Whatever thou hast to give, do thou give it only with reverence. Never with irreverence should a thing be given.
+
+When thou givest wealth to a brāhmaṇa, thou shalt give it reverently. Nothing should be given with irreverence. What is irreverently given is of no use in either world. Accordingly the Lord says:
+
+Whatever is sacrificed, given, or done, and whatever austerity is practised without faith, it is called A sat, O Pārtha; it is naught here or hereafter.”[15]
+
+To interpret the śruti in another way: Just as a reverential man makes a gift, so, even in the absence of reverence, a mail should make a gift. The verse quoted above teaches only that thereby he does not reap the fruit of a gift made sāttvically. But he does reap the fruits of a rājasic or a tāmasic gift. Accordingly the Lord distinguishes three kinds of gifts:
+
+“That alms which is given—knowing it to be a duty to give—to one who does no service, in place and in time, and to a worthy person, that alms is held Sāttvic.
+
+“And what is given with a view to receiving in return, or looking for the fruit, or reluctantly, that alms is held to be Rājasic.
+
+“The gift that is given at a wrong place or time to unworthy persons, without respect or with disdain, that is declared to be Tāmasic.”[16]
+
+With ostentation, with modesty, or from fear of śāstras, with the discrimination of the nature of the time, place, and the donee should gifts be made. These sentences treat of the three kinds of giving mentioned above. “I am rich in wealth; as my wealth goes to slaves, men and women, so let it go to the brāhmaṇas.” When a gift is made thus insultingly by a man because of his vast wealth, that gift is tāmasic. When a man makes gifts in the same spirit because of the shame felt by him when abstaining from making gifts while his equals do so, his giving is rājasic. Those gifts are sāttvic which, for fear of sin, a man makes to the sacrificial priests and the like as laid down by law. A man with sāttvic nature should give with discrimination. For example, he should know that full fees are due to the four important priests such as the Adhvaryu, half fees to the next four such as Pratiprasthātṛ, one-third to the next four such as Neṣṭṛ, one-fourth to the next four such as Unnetṛ.
+
+Or, the whole passage speaks of sāttvic gift only. “There should be no guile in the matter of wealth”; thus the law lays down that gifts should be made according to one’s means. A wealthy man should make large gifts lest making small gifts may bring great shame on him.
+
+How to decide matters of doubt.
+Having thus taught of the duties which cannot otherwise be known, the śruti now proceeds to shew how to decide in matters of doubt:
+
+9. Now if to thee a doubt as to a deed, or a doubt as to conduct, should occur, as the brāhmaṇas there—who are thoughtful, zealous, well-versed, not hard (at heart), desirous of Dharma—would act in such matters, so there shalt thou act.
+
+If, to thee, thus acting, there should ever occur[17] a doubt as to a deed enjoined in the śruti or in the smṛti, or a doubt as to a custom (āchāra), then, in those matters, thou shalt act just in the way in which the brāhmaṇas of the country and the age—who are competent to judge[18], well versed in the matter, not urged on by others to the deed or custom, seeking Dharma, seeking what is beyond the senses, unassailed by kama (worldly desire)—would act in such matters.
+
+Deeds are of two classes, those which are enjoined in the śruti, such as the Agnihotra, and those which are enjoined in the smṛti such as the sandhyā-vandana or worship of the Divine Being at the main points of time in the day. To take an example from the works enjoined in the śruti; In one place the śruti says “The offering of oblation should be made when the sun has risen;” and elsewhere it says “The offering of oblation should be made when the sun has not yet risen.” This may give room to a doubt. Again, to take an example of the works enjoined in the smṛti: A doubt may arise as to whether the Sandhyā Devatā—the form in which the Divine Being should be worshipped at the main points of time in the day—is of the male or female sex, the scriptures speaking of the Devatā in either way. To take an example of a custom in worldly affairs handed down in the family: A doubt arises as to the propriety of marrying a maternal uncle’s daughter or of eating animal food, inasmuch as contradictory views obtain in these matters. In such matters of doubt as these thou shalt act in the way in which those brāhmaṇas would act who live in the same country, age, and tribe in which thou livest at the time; who, as free from attachment, aversion, anxiety and other evil tendencies of mind, are competent to decide as to the real meaning of the scriptures; who are themselves engaged in the observance of the constant and incidental duties, intent on their due performance; who are free from anger, free from bigotry; and who work only for virtue (Dharma), not for gain and honor.
+
+On intercourse with the accused.
+Having thus taught how to act in matters of doubt, the śruti now goes on to teach the procedure whereby to decide as to whether one should abstain or not from social intercourse with persons accused of a sinful act:
+
+10. Now as to the accused: as the brāhmaṇas there—who are thoughtful, zealous, well-versed, not hard (at heart), desirous of Dharma—would act in such matters, so there shalt thou act.
+
+Now as to those who are suspected to be guilty of a blameworthy act, do thou proceed as recommended above.
+
+The Peroration.
+The exhortation is concluded as follows:
+
+11. This is the direction; this the advice; this the secret of Vedas; this the command; thus shall devotion be, and thus verily (all) this shalt thou observe.
+
+This is the direction, this is the advice that fathers or others should give to their sons, etc. This is the secret,—-the meaning,—of the Vedas. This is the word of God[19]; this is the exhortation as to all things that are authoritative. Therefore all that has been taught shall be duly done. The repetition shews high regard for the instruction here set forth, implying that all this should be observed, that none should fail to observe it.
+
+The righteous should strive to obey every command that has been thus laid down.—(S).
+
+The instruction thus given from para 2 to 10 is ādeśa, the Vedic injunction. Just as a king commands his servants so does the Vedic injunction command the devotee. Upadeśa is the command laid down in the smṛti, so called because the smṛtis are very near to the śruti, upon which they are based. Even in the smṛtis that cannot be traced to the original śrutis, directions such as “speak the true” are given in the same form. What has been taught in the words “speak the true” etc., constitutes the essence of the Vedas. Of the three parts of the Vedas,—the mantras (prayers to Gods &c.), the arthavādas or subsidiary passages, and the vidhis or injunctions,—the last, namely, the injunctions, constitute the very essence of the Vedas. These commands are the commands of God, as the Lord says “Śruti and smṛti are my own command”
+
+Because these duties,—such as “speak the true”—taught in the śruti and the smṛti are enjoined by God Himself and constitute the essence of the Vedas, therefore it is a bounden duty to observe them.
+
+Seeing that here the śruti lays so much stress on works, some hold that works alone can lead to mokṣa: while some others hold that mokṣa results from works and knowledge combined. Both these theories were refuted by us (in the introduction to the study of the Upaniṣads) when discussing the relation between the ritualistic section and the wisdom section of the Vedas. Though works are not the direct cause of mokṣa, they conduce to it by way of creating a desire for knowledge. Hence the injunction of works in the wisdom section of the Veda.
+
+Does the highest good accrue from works or from knowledge?
+In the opening section (the introductory part of the bhāṣya) it was shewn that Vidyā or knowledge of Ātman by itself leads to the Highest Bliss. To establish the proposition still more firmly, the commentator again enters into a discussion of the point on this occasion when the śruti is found to enjoin works, his main object being to shew that works and knowledge serve each a distinct purpose—(A)
+
+Now, to discriminate between Vidyā and Karma, knowledge and works, we shall discuss the following question: Does the highest good accrue from works pure and simple, or from works aided by knowledge, or from knowledge and works operating together conjointly as co-ordinate factors, or from knowledge aided by works, or from knowledge pure and simple?
+
+The theory that the highest good accrues from works.
+One may say that the highest good accrues from works (karma) pure and simple, because he alone is qualified for works who possesses a knowledge of the whole Vedic teaching. And this knowledge includes a knowledge of Ātman as taught in the Upaniṣads, as the smṛti says “The whole Veda with the secret (rahasya) should be learnt by the twice-born.” In the words “knowing thus, one sacrifices,” “knowing thus, one officiates at a sacrifice,” the śruti shews that only a man of knowledge is qualified for works of any kind. It is also said “knowledge first, then action.” There are indeed some exegetists who maintain that the whole of Veda is intended to teach works; so that if the highest good cannot be attained by works, the Veda is of no use.
+
+It is a principle recognised by all exegetists that the Veda speaks of things as they are only with a view to teach something else which has to be done, which has to be newly brought into existence. On this principle, we should understand that, where the Veda treats of Ātman as He is, i: subserves an injunction of an act by way of creating an exalted notion of the nature of the agent concerned in the act; so that, the śruti speaking of the fruits accruing from the knowledge of Ātman points in the main to the injunction of an act. The highest good, therefore, accrues fiom works alone.—(A)
+
+Works cannot produce liberation.
+Not so, because of the eternality of mokṣa. It is indeed admitted that mokṣa is eternal, and it is also known to all that the effect of an act is temporary. If the highest good accrue from works, then it would bo temporary, a conclusion which nobody is prepared to accept.
+
+(Objection):—The interested and prohibited acts being avoided, the ārabdha-karma being exhausted by its fruits being enjoyed, no sin of omission being incurred when all obligatory duties are performed, mokṣa is attained even without knowledge.
+
+(Answer):—This cannot be, because, as was already shewn,[20] there possibly exists some residual karma which gives rise to another body; and the performance of obligatory works cannot neutralise that part of the residual karma which is not opposed to them.
+
+As to the contention that he alone is qualified for works who possesses a knowledge of the whole Vedic teaching, we answer: This too cannot be, because, apart from the knowledge acquired by a mere study of what is heard (i. e. of Vedic texts), there is upāsana. Possessing the knowleīge acquired by a mere study of Vedic texts, a man is indeed qualified for works; no such knowledge as has to be acquired by means of upāsana is necessary for works. And upāsana is laid down as another means to mokṣa, as a means which is quite distinct from the knowledge acquired by a study of Vedic texts. And so it must be, because the śruti declares that it is a distinct thing. That reflection (manana) and meditation (nididhyāsana or upāsana) are distinct from the knowledge acquired by a mere study of Vedic texts is clear from the fact of separate efforts being enjoined in the śṛuti, which, after directing “thou shalt hear of the Self,” teaches again that “thou shalt reflect and meditate upon the Self.”
+
+Neither does liberation accrue from works and Upāsana combined.
+(Objection): —So, then, let mokṣa accrue from works aided by Vidyā or Upāsana. It is possible that, when aided by Vidyā, works acquire a power to produce a new effect. Just as a poison, dadhi or thick sour milk, etc., though in themselves liable to produce death, fever and such other effects, acquire, when co-operating with a mantra, sugar, etc., power to produce quite new effects. So, mokṣa may be produced by works aided by Vidya.
+
+(Answer):—No.Theobjection already stated, that what is produced cannot be eternal, applies to this view also.
+
+(Objection):-On the authority of the Vachana[21] (saying, i. e. śruti) mokṣa, though produced, is eternal.
+
+(Answer):—No, because the śruti is a revelation. Śruti, as we all understand, reveals a thing as it is; it does not make what has not been in existence. Indeed, not even on the authority of a hundred śrutis, can it be that the eternal is produced, or that what is produced is imperishable.
+
+This argument will do also to refute the view that Vidyā and Karma, conjoined as co-ordinate factors, produce mokṣa.
+
+(Objection):—Vidyā and works serve to remove the obstacles on the way to mokṣa.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतीतविद्याप्राप्त्युपसर्गशमनार्थां शान्तिं पठति -
@@ -4029,6 +6115,404 @@ title = "०१ शीक्षा-वल्ली"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+Answer: No, for the defect was pointed out (by us) by stating that whatever is produced is impermanent.
+
+Objection: On the authority of scriptural text—e. g., "He does not return" (Ch. VIII. xv. 1)—emancipation is eternal, though it is produced.
+
+Answer: No, for a scriptural text is only informative. A scriptural passage supplies information of a thing existing as such; it cannot create a thing that does not exist. Anything that is eternal cannot have a beginning despite a hundred texts (to the contrary); nor can anything be indestructible if it has a beginning.
+
+Third opponent answered: Hereby is refuted the view that knowledge and karma in their combination can produce emancipation.
+
+Objection: Knowledge and karma remove the causes that hinder emancipation.footnote{"The hindrances are ignorance, vice, etc. Knowledge and karma remove them; but they do not produce emancipation itself. Thus the continuance in one's natural state (of freedom) can be eternal, since non-existence in the form of destruction (here—destruction of vice etc ) is known to be everlasting."—A. G. (see p. 235, footnote 1).}
+
+Answer: No, for karma is known to have a different effect; for karma is known to result in creation, improvement (purification), transformation, or acquisition. And liberation is opposed to such consummations as creation etc.
+
+Objection: Liberation is achievable in accordance with Vedic texts that speak of courses (that are followed by departing souls). That liberation can be acquired is proved by such texts as: "They proceed by the path of the sun" (Mu. I. ii. 11), "Going up through that (nerve)" (Ka. II. iii. 16).
+
+Answer: No, because it (i. e. liberation, being identical with Brahman) is all-pervasive and non-different from the goers. Brahman is omnipresent, because It is the (material) cause of ākāśa (space) etc.,footnote{Which are the material causes of everything.} and all conscious souls are non-different from Brahman. And hence liberation is not (an) achievable (result). A traveller has to reach a place which is different from himself. Not that the very place that is non-different from oneself can be reached by one-self. And this follows from the well-known fact of identity (of the individual and Brahman) gathered from hundreds of Vedic and Smṛti texts such as: "Having created it (the world), He entered into it" (Tai. II. vi. 1), "Know the individual soul also to be myself" (G. XIII. 2).
+
+Objection: This (conclusion) runs counter to the Vedic texts about courses (that the departing souls follow), and the glory (that they attain), etc. Moreover, if emancipation be unobtainable, not only will the texts talking about courses be contradicted, it will also contradict such Vedic texts as: "He assumes a single form (he assumes two forms, etc.)" (Ch. VII. xxvi. 2). "Should he desire to be united with the manes, (the manes get united with him by his mere wish)" (Ch. VIII. ii. 1), "(Remaining established in his own nature, he moves on, enjoying happiness) in the company of women or with vehicles" (Ch. VIII. xii. 3).
+
+Answer: No, for they (i. e. those texts) relate to the conditioned Brahman. Women and others can exist only in the conditioned Brahman but not in the unconditioned, according to such Vedic texts as: "One only without a second" (Ch. VI. ii. 1), "Where one does not see anything different" (Ch. VII. xxiv. 1). "What will one see there and with what?" (Bṛ. II. iv. 14; IV. v. 15). Besides, the combination of knowledge and karma is not possible, because of their mutual contradiction. For knowledge—which relates to an entity in which all distinction of accessories, such as the agent, get merged—is antithetical to karma that has to be accomplished with accessories that are opposed to it (knowledge). For the same thing cannot be visualised as being in reality both possessed of such distinctions as agentship etc., and as devoid of them. Either of the two must of necessity be false. And when one or the other has to be false, it is reasonable that falsehood should pertain to that duality which is the object of natural ignorance, in accordance with hundreds of Vedic texts such as: "Because when there is duality, as it were, (then one smells something, one sees something, etc.)" (Bṛ. II. iv. 14); "He goes from death to death (who sees differences, as it were, in It)" (Ka. II. i. 10; Bṛ. IV. iv. 19), "And that, in which one perceives a second, is limited" (Ch. VII. xxiv. 1); "While he who worships another god (thinking), He is one and I am another (does not know)" (Bṛ. I. iv. 10); For whenever this one (i. e. the aspirant) makes the slightest difference in It, (he is smitten with fear)" (Tai. II. vii. 1). And truth belongs to unity, according to such Vedic texts as: "It should be realised in one form only" (Bṛ. IV. iv. 20), "One without a second" (Ch. VI. ii. 1), "All this is but Brahman" (Mu. II. ii. 11). "All this is but the Self" (Ch. VII. xxv. 2). Nor is karma possible without perceiving the difference implied by such (grammatical) cases as the dative etc. Besides, the denunciation of the perception of difference in the sphere of knowledge is to be met with at a thousand places in the Vedas. Hence there is an opposition between knowledge and karma, and hence also is their combination impossible. This being so, the statement that liberation is brought about by a combination of knowledge and karma is not justifiable.
+
+Objection: (On such an assumption) there is a contradiction of the Vedas, for karmas are enjoined (by them). If like the knowledge of the rope etc., meant for eradicating the false knowledge of the snake etc., the knowledge of the unity of the Self is inculcated for eradicating the distinction of such accessories as the agent etc., then a contradiction becomes inevitable, since the Vedic injunctions about karma are left without any scope. But as a matter of fact, karmas are enjoined, and that contradiction is inadmissible, since Vedic texts are all means of valid knowledge.
+
+Answer: No, for the aim of the Vedas is to impart instruction in respect of human goals. That being so, the Vedic texts that are devoted to the communication of knowledge engage themselves in the revelation of knowledge under the belief that since a man has to be liberated from the world, ignorance, which is the cause of the world, must be eradicated through knowledge. Hence there is no contradiction.
+
+Objection: Even so, the scriptures establishing the existence of the accessories, viz agent etc., are certainly contradicted.
+
+Answer: No; the scriptures, on the assumption of the hypothetical existence of the accessories, enjoin rites and duties for the wearing away of the accumulated sins of those who aspire for liberation, and also as a means for the achievement of fruits by those who hanker after results. (But) they do not concern themselves with establishing the reality of those accessories. To explain: The rise of knowledge cannot be imagined for one who has hindrances constituted by accumulated sins. On the wearing away of those sins, knowledge will emerge; from that will follow the cessation of ignorance, and from that the absolute cessation of the world. Moreover, a man who perceives something as non-Self has craving for that non-Self. And a man, impelled by desire, engages himself in works. From that follows the worldly state, consisting in embodiment etc., for the sake of enjoying the fruits of that desire. Contrariwise, for a man who, in the absence of the perception of the non-Self, sees the unity of the Self, there arises no desire, since objects (of desire) do not exist. Besides, since desire cannot rise with regard to oneself, owing to non-difference, there ensues liberation consisting in existence in one's own Self. From this also follows, that knowledge and karma are contradictory. And just because of this conflict, knowledge does not depend on karma so far as emancipation is concerned. And we have said that in the matter of the attainment of one's Self, the obligatory karma becomes the cause for the dawn of knowledge by way of removing the hindrance constituted by accumulated sins. And we pointed out that this is the reason why karmas have been introduced in the present context. Thus the Vedic texts enjoining karmas are not at variance (with the Upaniṣads). Hence it is established that the highest goal is achievable through knowledge alone.
+
+Objection: In that case there is no possibility of any other stage of life (āśrama). Inasmuch as the rise of knowledge is contingent on karma and karma is enjoined in connection with the life of the householders, there can be only one stage of life. And from this point of view, the Vedic texts, such as "One should perform the Agnihotra sacrifice throughout one's life", become more apposite.
+
+Answer: No, for karmas are multifarious. Not that Agnihotra etc. are the only practices to be undertaken. There exist also such practices as celibacy, austerity, truthfulness, control of external and internal organs, and non-injury, which are familiarly associated with the other stages of life, besides such practices as concentration, meditation, etc.—all of which are best calculated to serve as means for the origination of knowledge, since they are unadulterated (with sinful acts). And this Upaniṣad will declare, "Crave to know Brahman through concentration" (III. ii. 5). And since, even before entering the householder's life, knowledge can emerge from the practices undertaken in earlier lives, and since one embraces the householder's life for performance of karmas, its acceptance becomes certainly meaningless when one has already acquired the knowledge that is (held to be) the result of karmas (to be performed in domestic life). Moreover, since sons etc., are meant for the (attainment of) worlds, how can there be any lingering inclination for karma in one who has (already) desisted from all desires for these worlds—to wit, this world, the world of the manes, and the world of the gods, which are attainable through such means as sons (and karma and meditation) (Bṛ. I. v. 16)—who has attained the world of the Self that exists eternally, and who has nothing to achieve through karma? Even for one who has accepted the life of a householder, there will simply be cessation from karma after the rise of knowledge and after the renunciation of everything on the maturity of knowledge when one feels no need for any karma, in accordance with the Vedic indication implied in such texts as, "My dear (Maitreyī), I am going to renounce this life for monasticism" (Bṛ. IV. v. 2).
+
+Objection: This is unsound, since the Vedas are at so much pains to prescribe karma. The Vedas display much solicitude for such karmas as Agnihotra; and karmas involve great effort, since Agnihotra etc., have to be performed with a variety of accessories. And since the practices pertaining to the other stages of life, such as austerity, celibacy, etc., are equally present in the householder's life, and since the other practices involve little trouble, it follows that a householder's duty should not be considered as an alternative, on the same footing with the duties of other stages of life.
+
+Answer: No, for (the dispassionate man) there is the favourableness ensured by practices in his previous lives. As for the statement that "the Vedas are much at pains to enjoin karma" etc., that is nothing damaging; for the karmas such as Agnihotra, as also the practices of celibacy etc., undertaken in the past lives, become helpful to the rise of knowledge, because of which fact, some are seen to be non-attached to the world from their very birth, while others are seen to be engaged in karma, attached to the world, and averse to enlightenment. Accordingly, in the case of those who have become detached, owing to the tendencies created in the past lives, it is desirable to resort to the other stage of life. And since there is a profuseness of karmas leading to a plethora of results comprising progeny, heaven, glory of holiness, etc., and since people have an abundance of desire for those results, it is reasonable that the Vedas should evince a great solicitude for karmas meant for them: for it is a matter of experience that peoples' desires expressed in such forms as "Let this be mine", "May that one be mine", are multifarious. Moreover, since karmas are a means (to enlightenment, the Vedas make greater effort with regard to them). We said that karmas are helpful to the rise of enlightenment; and one should pay more attention to the means rather than to the end.
+
+Objection: Since enlightenment is caused by karma, there is no need for any other effort. If it is a fact that enlightenment emerges on the wearing away of the past accumulated sins through karmas alone, then apart from the karmas, it is needless to make any effort for the hearing (i. e. understanding) etc. of the Upaniṣads.
+
+Answer: No, for there is no restrictive rule about that. There is surely no such rule that knowledge arises from the mere elimination of the obstructions alone, and not from the grace of God or the practice of austerity, meditation, etc.; for (as a matter of fact) non-injury, celibacy, etc., are aids to enlightenment; and hearing, thinking, and meditating are the direct causes of it. Hereby is established the need of other stages of life, and it is also proved that people in all stages of life can aspire for knowledge, and that the supreme goal is attainable through knowledge alone.
+
+An invocation is being read for warding off the obstructions to the knowledge already dealt with:
+
+This has been explained beforefootnote{The verbs in the second half are, however, put in the past tense. The translation of this half is: "I spoke of you as the immediate Brahman. I spoke of you as ṛta. I spoke of you as satya. He protected me. He protected the teacher. He protected me, protected the teacher."} (pp. 229-31).
+</details>
+
+<details><summary>Mahadeva Sastri (यान्त्रिक-पाठः)</summary>
+
+Avidyā and adharma are the obstacles. They are destroyed by Vidyā and works respectively. Thus, these do not produce mokṣa itself. Mokṣa, which consists in remaining as the Self, is eternal. And all philosophers admit that non-existence known as destruction (pradhvamsābhāva), though an effect produced, is eternal.— (A)
+
+(Answer): —No: we find that works produce quite a different effect. Works are found to bring about one of the following effects:—utpatti or production of a new thing, vikāra or change of state, samskāra or consecration, āpti or acquisition; but mokṣa is different from production or any other of these effects.
+
+The cessation of avidyā can be brought about only by Vidyā ('Brahma-jñāna) as taught in the śruti;
+
+“The heart’s knot is dissolved; all doubts are cut apart; deeds peṛṣ when higher and lower That have once been seen.”[22]
+
+To effect it, Vidyā does not require help; and the effect of work, it is well known, is something different. To llu.-trate these effects with reference to Vedic sacrificial acts; a sacrificial cake (puroḍāśa) is a thing produced by an act; grain is consecrated by the act of sprinkling water thereon while uttering some mantras; the soma plant changes its original state by the act of pressing out the juice of the plant; and the Veda is acquired by the act of studying. On the contrary, mokṣa, the state of remaining as the One Self, cannot have a beginning, is not capable of improvement, is not subject to change, is not a thing to be acquired; and it cannot therefore be an effect of Karma.—(A)
+
+(Objection):—Because of a path being spoken of in the śruti, mokṣa is attainable. The śruti speaks of a passage in the following words: “They, free from stain, go forth by the sun’s gate.”[23] “Rising by this, one reaches deathlessness.”[24] Mokṣa is therefore a thing to be reached.
+
+As the śruti speaks of the Path of Light leading to mok-sha, we understand that mokṣa consistsṛn reaching Brahman who dwells beyond the Brahmāṇḍa, the Mundane Egg. Therefore it cannot be contended that mokṣa is ever present, is inherent in the nature of the Self.—(A)
+
+(Answer): —No, because (the goal) is everywhere and is not a thing different from the pilgrim. As the cause of akāśa and all else, Brahman is omnipresent; and all conscious souls (Vijñānātmans) are identical with Brahman. So that, mokṣa is not a thing to be attained. What is to be gone to must be distinct from the goer, must be a thing removed in space from the goer. What is not distinct from another cannot be gone to by that other. That the goer here is not distinct from the Goal is taught in hundreds of passages in the śrut and the smṛti, such as the following:
+
+“Having created it, He penetrated into it.”[25]
+
+“And do thou also know Me as kṣetrajña in all kṣetras (bodies)[26]
+
+(Objection):—This contention is opposed to the śruti which speaks of the Path and the Divine glory (of the liberated Soul). To explain:—There is yet another objection. To hold that mokṣa is not a state to be attained is to contradict the passages speaking of the Path, and those passages which declare as follows:
+
+“He becomes one, he becomes three......”[27]
+
+“When he desires the world of the fathers (pitṛs) , by his mere will the fathers come to receive him..........”[28]
+
+“He moves about there eating, playing, and rejoicing, be it with women, carriages, or relatives, never minding the body into which he was born.”[29]
+
+(Answer): —No; because these passages refer to Kārya-Brahman, to Brahman manifested in the evolved universe. It is only in the evolved Brahman that women, etc., can be found, but not in Brahman who is the cause, as witness the following passages:
+
+“Existence alone, my dear, this at first was, one alone without a second.”[30]
+
+“Where one sees nothing else, hears nothing else, understands nothing else, that is the Infinite.”[31]
+
+“When the Self only is all this, how should he see another?”[32]
+
+Combination of Vidya and works is impossible.
+In arguing that works can have no effect on mokṣa, it has been hitherto assumed that a conjunction of works and knowledge is possible. Now the bbāṣyakāra proceeds to argue that the conjunction is impossible.—(A).
+
+And because of their mutual opposition, combination of (right) knowledge and works is an impossibility. Of course, Vidyā or Right Knowledge which is concerned with the Reality wherein agency and other factors of action are altogether absent, must be opposed to karma or works which can only be brought about by various factors operating together. It is, indeed, impossible to regard one and the same thing both as being really marked by agency and so on and as devoid of all such distinctions. One of the two states must, of necessity, be an illusion. If one of them is an illusion, it is the duality that should be regarded as an illusion, set up as it is by the innate ajñāna or ignorance of truth as said in hundreds of passages such as the following:
+
+“For, when there is, as it were, duality, then one sees the other.”[33]
+
+“He who sees any difference here goes from death to death.”[34]
+
+“Where one sees something else, that is the finite.”[35]
+
+“Now, if a man worships another deity, thinking the deity is one and he another, he does not know.”[36]
+
+“If he makes but the smallest distinction in It, there is fear for him.”[37]
+
+That oneness is the truth is declared in the following passages:
+
+“This Eternal Being that can never be proved is to be perceived as one only.”[38]
+
+“One alone without a second.”[39]
+
+“Brahman alone is all this.”[40]
+
+“The Self alone is all this.”[41].
+
+And no work is possible in the absence of a consciousness of all such factors of action as sampradāna, i. e., a being to whom something may be given. Moreover, there are thousands of passages in the śruti, teaching that, in right knowledge, there is no consciousness of distinction. Hence the mutual opposition between Vidyā and Karma, between right knowledge and works; and hence the impossibility of their combination. Wherefore, the contention that mokṣa accrues from Vidyā and Karma combined does not stand to reason.
+
+(Objection):—This contention is opposed to the śruti inasmuch as works are enjoined (in the śruti). (To explain): If it be argued that the śruti imparts a knowledge of the oneness of the Self by denying the agent and the other several factors of action, like unto that knowledge of the rope which removes the illusion that it is a serpent, this argument is opposed to all Vedic texts which treat of works, as there would be nothing left for them to teach. But the works are enjoined; and such an opposition will not do, since the Vedic texts are all authoritative.
+
+(Answer): —No, because the śruti aims to teach the best interests of man. (To explain): The passages of the śruti which are devoted to knowledge (Vidyā) aim at delivering man from samsāra and therefore proceed to impart wisdom with a view to bring about, by means of wisdom, the cessation of avidyā or nescience which is the cause of samsāra.
+
+(Objection):—Even this contention is opposed to the sāpira which aims to teach the reality of the agent and other factors of action^
+
+(Answer): —No. The śāstra which, assuming the existence of the several factors of action as popularly understood, enjoins works with a view to the extinction of sins already incurred is conducive to the interests of those who seek liberation as well of those who seek the (immediate) fruits of action, and as such it cannot operate so far as to teach further that the several factors of action are real.
+
+That is to say, the various texts of śruti which have been learned in pursuance of the Vedic command should be held as, authoritative (i. e., imparting true wisdom) not because the distinctions, mentioned therein are real, but because they teach what is to the best interests of man.—(A).
+
+No rise of wisdom is possible so long as the obstacle of accumulated sin lies in the way to it. And on the extinction of this sin[42] wisdom arises; then comes the cessation of avidyā, and then the final cessation of samsāra.
+
+Till now, the impossibility of a conjunction of Vidyā and Karma, of knowledge and works, has been argued on the ground that they are respectively based on truth and illusion. Now the bhāṣyakāra proceeds to argue the point on the ground that Vidyā and Karma are intended respectively for akāmins and kāmins, for those who are free from kāmā or desire and those who are not yet free from it.—(A)
+
+Moreover, desire for the not-self (external objects) arises in him who sees the not-self; and thus desiring, he does works; and, to reap the fruits of those works, he will have to take a body etc., to undergo samsāra, to pass through birch and death. To one who, on the contrary, sees the oneness of the Self (Ātman), there can be no desire. Ātman (the Self) being not different from one’s own self, Ātman cannot be an object of desire; so that to be established in one’s own true Self is mokṣa. Hence, too, the opposition between knowledge and works. And because of their mutual opposition, knowledge does not stand in need of works to bring about mokṣa.
+
+And we have shown that as to the (right) knowledge itself coming into existence, the obligatory works are the cause of knowledge as removing the accumulated sins of the past which lie as obstacles in the way, and that therefore the works are treated of in this section.[43] Hence no contradiction of the śrutis enjoining works.
+
+We therefore conclude that the Highest Good accrues from Vidyā alone, from knowledge pure and simple.
+
+Knowledge leads to salvation without the aid of works.
+That in leading to mokṣa, knowledge does not require the help of works, has been determined in the Vedānta-sūtras III, iv. 25, as follows:
+
+(Question):—Does or does not the Self-knowledge require the help of works in producing its fruits?
+
+(Prima facie view):—It does require the help of works, because these latter form its anga, its limb as it were. The Darśa-Pūrṇamāsa rite, for instance, does require the help of the Prayāja, its anga. It has been no doubt shewn in the opening section (III. iv. 1.) that knowledge, as an independent means to the end of man, cannot form an anga or appendage of works. It has not, however, been shewn that works do not form an anga or appendage of knowledge; so that, as our premise that works are an appendage of knowledge still holds good, knowledge cannot do without works.
+
+(Conclusion):—Bramajñāna, does not require any external help in removing what it has to remove (namely, avidyā or ignorance of the true nature of the Self), because it is an illuminator, like a light, or like the consciousness of a pot. As to the contention that works form its anga or appendage, we ask, in what way do works form its appendage? Is it by way of helping knowledge in bringing about its fruits like the prayāja, or because they are necessary to bring knowledge itself into existence, just as the pounding of grain is necessary to bring a cake into existence? The former cannot be the case; for, then, mokṣa as produced by works would be only a temporary effect. If the latter were the case, the prayāja and the like could not be called aṅgas, inasmuch as they do not bring the principal act into existence. Therefore, once the knowledge has arisen, it does not stand in need of works to produce its effect.
+
+Works are necessary for the rise of knowledge.
+That works are necessary for knowledge to arise has been determined in the Vedānta-sūtras III. iv. 26-27 as follows:
+
+(Question):—Are works necessary or not necessary for Brahma-Vidyā to arise?
+
+(Prima facie view):—Just as the Brahma-Vidyā does not require the help of works to produce its fruit, so also no works are necessary for its birth. Otherwise, it will be playing fast and loose, once saying that Brahma-Vidyā requires the aid of works and again that it does not require it.
+
+(Conclusion);—There is no playing fast and loose here. For, one and the same thing does or does not require an external aid according to the end in view and according to its capacity for the achieving of that end. A horse, for example, is not necessary for dragging a plough, but he is necessary for driving in a coach. And it cannot be urged that there is no authority to prove that works are necessary for knowledge to arise. “Him, by the recitation of the Vedas, do the brāhmaṇas seek to know, by sacrifice, by gifts, by the austerity of fasting;”[44] in these words the śruti gives us to understand that recitation of the Veda and' such other works form the remote means to the knowledge of Brahman, by way of creating a desire for knowledge. “Having become tranquil, self-controlled, quiet, patient, well-balanced, one sees the Self in the self:”[45] in these words
+
+the śruti enjoins tranquillity, self-control and other forms of nivṛtti or quietistic life as a means of bringing about knowledge; so that these form the proximate means to knowledge. Therefore, works like sacrificial rites, and virtues like tranquillity and self-control, are necessary for the rise of knowledge.
+
+In working for knowledge, the duties of the order are fulfilled.
+In the Vedānta-sūtras III. iv. 32—35 it has been determined that, in doing works for the sake of knowledge, the duties of the order are also fulfilled.
+
+(Question):—Is it necessary to perform the prescribed duties twice separately,—once for the sake of knowledge, and again by way of observing the duties of the order? Qr will it do to perform them only once?
+
+(Prima facie view):—The very works such as sacrifices etc., which are enjoined in the Upaniṣad as a means of acquiring knowledge, are also the works which are enjoined in the ritualistic section as the duties of the several orders. As the ends in view in the two cases are different, the works should be done twice.
+
+(Answer):—Not necessary. When a person eats food in fulfilment of a śrāddha (a ceremonial rite performed in honor of the manes) the call of hunger is also answered by that very act. So, too, by doing works for the sake of know ledge, the demands of the holy order to which the individual belongs are also answered. One may perhaps urge that works for knowledge are optional as prompted by desire, while the duties of the order are obligatory and therefore constant; and that, such being the case, when we do the works only once to achieve both the ends, we only confound together two such contradictory things as constant and temporary duties. But this objection cannot stand; for on the authority of scriptures, one and the same act may put on two different aspects. For example, the śruti says “the sacrificial post should be of khadira wood,” and again says “for the seeker of manliness, the sacrificial post shonld be of khadira wood.” Here on the authority of the scriptural injunction, one and the same thing serves the purposes of both the obligatory and the interested sacrificial acts. So, too, here. Therefore, it will do to perform the sacrificial acts, etc., only once for the attainment of both the ends in view.
+
+Works of all orders conduce to knowledge.
+(Objection):—If so, there is no room for other āśramas or orders of religious life, because of Vidyā being caused by works. And since works are enjoined exclusively with reference to the order of householders, it īā the only order of life (in which man may work for knowledge); and the texts, too, which enjoin life-long observance of works will favour this view above all others.
+
+(Answer):—No; for, works are of many kinds. Agnihotra, etc., are not the only works. There are works unmixed (with cruelty and the like),—namely, chastity (brahmacharya), penance (tapas), truth-speaking, śamā or control of the mind (or inner sense), dama or control of the external senses, ahiṃsā or abstention from cruelty, and others, enjoined on other orders as everybody knows, and which conduce even more effectively to knowledge; and there are also works such as Dhyāna, Dhāraṇā and the like. And the śruti itself is going to declare “By tapas (meditation) do thou seek to know Brahman.”[46] It is possible, in virtue of the works done in the former births, to attain knowledge even prior to entering on the life of a householder; and since the order of a householder is entered on only for the sake of works, it is quite useless for a man to become a householder when he possesses the knowledge for which works are intended. Moreover, sons etc., are intended for attaining to the several lokas or regions of enjoyment. How can a man actively engage in works, when from him have fled all desires for the enjoyments of this world, or of the Pitṛ-loka, or of the Devaloka, which are to be secured by means of sons (works and upāsana), and when, realising the eternal Self, he finds works of no use? Even a man who has already entered the order of householders should abstain from all works when, on the rise of right knowledge, he loses all attachment as the knowledge becomes ripe, and he finds all works quite useless to him. And this is indicated by the śruti in the words “Verily, my dear, I am about to go forth from this place.”[47]
+
+(Objection):—It is not proper to say so, because it is found that the greater part ot the śruti is devoted to works. The śruti puts forth more effort to teach Agnihotra and other works; and there is much trouble involved in the works themselves, inasmuch as Agnihotra and the like can be accomplished only with the aid of many things. Such duties as austerity and chastity enjoined on other orders pertain to the order of the householders alike, and all other works can be accomplished with very limited means. It is, therefore, improper to hold that other orders of life are alternatives quite equal to the order of householders.
+
+(Answer): —No, because of the aid rendered by the works done in former births. (To explain:)—The argument that a greater part of the śruti is devoted to works does not detract from the validity of our contention. For, even the works done in former births,—be they works like Agnihotra or works like the practice of brahmacharya (chastity),—are helpful to the rise of wisdom; and this is why we find some persons free from all attachment from their very birth, while some others, who are engaged in works, are not altogether free from attachment and hate knowledge. Wherefore it is desirable that those who, in virtue of the purificatory acts done in former births, are free from attachment, should enter other orders of life (than that of householders).
+
+And because of the multiplicity of Works. (Tū explain) Because innumerable results accrue from works, and because people long more for those results—“May I come by this,” “may I come by that;” thus do people desire innumerable things,—it is but right that a greater part of the śruti should be devoted to works.
+
+And because works are means.—We have already said that works are the means of attaining knowledge. Greater effort should be put forth as to the means, not as to the end.
+
+(Objection):—As knowledge is caused by works, there is no use making further effort. Knowledge arises from works on the extinction of the accumulated sins of the past which have obstructed its rise. All exertion—such as the study of Upaniṣads—other than the performance of karma or Vedic rituals is useless.
+
+(Answer): —No, because there is no such rule. There is no law laid down to the effect that knowledge comes from the extinction of obstacles alone, but not from the Divine Grace (Īśvara-Prasāda), or from the practice of austerity (tapas) and dhyāna and the like. Ahiṃsā (abstention from injury), brahmacharya (chastity) and the like are all conducive to wisdom, while śravaṇa (study of Upaniṣads), manana (reflection upon their teaching^, and nididhyāsana (meditation) are the immediate cause of wisdom. We therefore, conclude that there are other āśramas or orders of life. And we also conclude that all orders are qualified to work for vidyā, and that the highest good accrues from knowledge alone.
+
+Knowledge is possible even beyond the pale of asramas.
+That even the works of those who do not belong to any one of the four recognised orders conduce to knowledge has been determined in the Vedānta-sūtras III. iv. 36—39 as follows:
+
+(Question):—Does that man attain knowledge or not, who does not pertain to one of the four recognised orders?
+
+(Prima facie view):—-Knowledge of the Reality cannot be attained by a widower, by a snātaka (one who has finished his studies with the teacher and has been just initiated into the order of householders, but who has not yet taken a wife), and in short, by any person who, having completed the duties of one order, has not for some reason entered on the duties of the next succeeding order; for, such a person does not belong to any recognised order of religious life, which is the means of purifying the mind (buddhi).
+
+(Conclusion):—Knowledge is possible even for those who do not belong to any one of the four recognised orders of religious life, inasmuch as there are works, such as japa (recitation of the set formulas), which are quite independent of the four holy orders and are yet conducive to the purification of the mind. The smṛti says “By sacred recitation alone, verily, can a brāhmaṇa be perfected; there is no doubt of this.”[48] In the śruti, we are told that Raikva, who does not belong to any particular order and is yet to marry, is qualified for samvarga-vidyā.[49] Thus Gārgī and other instances of persons who do not belong to any one of the recognised orders may be cited. This does not mean that the recognised orders serve no purpose; for they tend to accelerate purification. Knowledge is, therefore, possible even for him who does not belong to any one of the recognised holy orders.
+
+[1]:
+
+3–2.
+
+[2]:
+
+T. U. H. 7.
+
+[3]:
+
+Ibid. II. 9.
+
+[4]:
+
+Ibid.
+
+[5]:
+
+Īśa-up. II.
+
+[6]:
+
+The whole Veda —(S)
+
+[7]:
+
+Vide Āpastamba-Dharmasūtra, 2—21 — 5.
+
+[8]:
+
+Op. cit. 2–140.
+
+[9]:
+
+Yājñavalkya-śmriti 1.122.
+
+[10]:
+
+Pūrvamīmāṃsā I. i. 2.
+
+[11]:
+
+Cows, gold, cloth &c. (Sāyāṇa) such as the teacher desires in accordance with the Law—(S).
+
+[12]:
+
+Tait. Up. X. 9.
+
+[13]:
+
+Bhag. Gītā XVI. 1–4.
+
+[14]:
+
+It is a common thing that for fear of the king etc.. people make gifts during marriage and other occasions.—(S)
+
+[15]:
+
+Bhag. Gītā XVII, 28
+
+[16]:
+
+Ibid. XVII. 20-22.
+
+[17]:
+
+Owing to confusion of mind—(S)
+
+[18]:
+
+Who are able to discern the subtle points—(S).
+
+[19]:
+
+Īśvara, the Paramātman, the Highest Self.—(S)
+
+[20]:
+
+Vide ante page 5.
+
+[21]:
+
+This refers to such passages as “And again he retur ns not.’ (Chha-Up. 8—15—1.)-—(A)
+
+[22]:
+
+Muṇḍ. Up. 2–2–8.
+
+[23]:
+
+Muṇḍ. Up. 2–11.
+
+[24]:
+
+Kaṭha. Up. 6–16.
+
+[25]:
+
+Taitt. Up. 2–6.
+
+[26]:
+
+Bha. Gītā XIII. 2.
+
+[27]:
+
+Chhā. 7.16.2.
+
+[28]:
+
+Ibid.
+
+[29]:
+
+Ibid. 8-12-3.
+
+[30]:
+
+Chhā. 6-2-1.
+
+[31]:
+
+Ibid. 7-24-1.
+
+[32]:
+
+Bṛ Up. 4-5-15.
+
+[33]:
+
+Ibid.
+
+[34]:
+
+Kaṭh. Up. 2-10.
+
+[35]:
+
+Chha. Up-7-24-1.
+
+[36]:
+
+Bṛ. Up-1-4-10
+
+[37]:
+
+Taitt. Up-2-7-1
+
+[38]:
+
+Bṛ.Up-4-4-20
+
+[39]:
+
+Chhā. Up- 6 - 2-1
+
+[40]:
+
+Nṛ. Ut.Tap-7.
+
+[41]:
+
+Chhā. 7-25-2
+
+[42]:
+
+By due performance of works enjoined.—(Tr.)
+
+[43]:
+
+Which is devoted to vidyā.–(Tr)
+
+[44]:
+
+Bṛ. Up. 4-4-22.
+
+[45]:
+
+Ibid. 4-4-23.
+
+[46]:
+
+Taīt-Up-3-2.
+
+[47]:
+
+Bri Up-4-5-2.
+
+[48]:
+
+Manu, 2–87.
+
+[49]:
+
+Vide Chhāndogya. Up. 4–1. et seq.
+
+In the Eleventh Lesson the master’s exhortation to the pupil has been given. So far it has been taught that there exist upāsanas and works which are remote aids to the right knowledge of Brahman. In the Twelfth Lesson the śruti gives the peace-chant which should be recited on reading the texts treating of these external aids, on studying their meaning, and on observing the acts thus enjoined.
+
+1. Om! May Mitra be propitious to us, and Varuṇa propitious be; may Aryaman propitious be to us; propitious be Indra and Bṛhaspati to us; to us propitious may Viṣṇu of vast extent be. Bow to Brahman, Bow to Thee, Vāyu! Thou art indeed Brahman perceptible. Thee indeed have I declared Brahman perceptible. The right have I declared; and I have declared the true. That has protected me, That has protected the teacher; aye, That has protected me, That has protected the teacher. Om! Peace! Peace! Peace!
+
+This lesson should be construed in the same way as the First Lesson. In the First Lesson, the words ‘I will declare Brahman’ are used because Brahman has not been taught already. Similarly, since the removal of obstacles has to be sought for, the words “May That protect me” are used; whereas at the end the words “I have declared Brahman,” “That has protected me,” are used inasmuch as Brahman, has already been spoken of, and all obstacles have been removed. The disciple refers to the removal of obstacles which has been already effected, with a view to shew that he is not ungrateful. Otherwise, if the seeker of mokṣa does not remember the good done by Indra, Varuṇa and other Gods, it would seem that he is ungrateful; but it is not proper to be ungrateful, inasmuch as the smṛti says,
+
+“In the case of brāhmanicide, an expiation is seen, but there is no expiation for ingratitude.”
+
+Even when the prescribed acts have been performed, their fruition may be obstructed by the sin of ingratitude. It is to avoid this sin that the pupil brings back to mind the good done by the Devas by way of having removed all obstacles arising from within and without the body.
+
+[1]:
+
+According to Śaṅkavāchārya, this Lesson should go along with the Brahmavallī.—(Tr)
+</details>
 
 <details><summary>मूलम्</summary>
 
