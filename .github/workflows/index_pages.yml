@@ -1,22 +1,31 @@
 name: Index site
 
 on:
-  push:
-    branches: [ 'gh-pages' ]
+  # NOTE: there is deliberately no `push: branches: [gh-pages]` trigger.
+  # gh-pages is a force-orphan deploy branch containing no .github/workflows,
+  # so a push trigger could never fire. Every run is a workflow_dispatch from
+  # build.yml's "Trigger indexing" step (ref: content).
   workflow_dispatch:
 
-# Same group as build.yml: the pagefind index push must also wait its turn on
-# gh-pages instead of racing concurrent site deploys.
+# Dedicated group, deliberately NOT shared with build.yml's `gh-pages` group:
+# indexing is idempotent and only the latest gh-pages state matters, so a
+# newer dispatch cancels stale queued/running indexes instead of piling up
+# behind them. (Sharing build's group let one hung ~47-min index block all
+# site deploys and grow the queue without bound, ending in "runner lost
+# communication" / "operation was canceled" failures.) A push race with a
+# concurrent site deploy is handled by retrying the deploy step below.
 concurrency:
-  group: gh-pages
-  cancel-in-progress: false
+  group: pagefind-index
+  cancel-in-progress: true
 
 jobs:
   transform:
     runs-on: ubuntu-latest
+    # Healthy runs take 5-8 min; fail fast instead of hanging ~47 min until
+    # the runner loses communication.
+    timeout-minutes: 30
     permissions:
-      contents: write  
-      actions: write
+      contents: write
     steps:
       - name: Inject slug/short variables
         uses: rlespinasse/github-slug-action@v4
@@ -31,20 +40,41 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: '20'
+          node-version: '24'
+
+      - name: Record pre-index disk/memory
+        run: |
+          df -h
+          free -h || true
 
       - name: Install and Run Pagefind
-        # This creates a 'pagefind' directory with the search index.
+        # Pinned version (was unpinned `npm install -g pagefind`, drifting with
+        # latest). v1.6.0 verified: ~12.5k pages / ~2.6M words indexed in
+        # under 5 min locally with ~410 MB output. `rm -rf pagefind` guarantees
+        # a clean output dir so stale fragments from a previous index can
+        # never linger or be re-indexed.
         run: |
-          npm install -g pagefind
-          npx pagefind --site . --output-path pagefind
+          rm -rf pagefind
+          npx --yes pagefind@1.6.0 --site . --output-path pagefind
+
+      - name: Record post-index disk usage
+        run: |
+          du -sh pagefind
+          df -h
 
       - name: Deploy Index to gh-pages
-        uses: peaceiris/actions-gh-pages@v4
+        # Retried: the push can lose a race with a concurrent site deploy
+        # ("cannot lock ref 'refs/heads/gh-pages'"); the next dispatch would
+        # heal it anyway, but a quick retry avoids wasting a 5-8 min index run.
+        uses: Wandalen/wretry.action@v3.8.0
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./pagefind
-          destination_dir: pagefind
-          publish_branch: gh-pages
-          keep_files: true
-          commit_message: 'Update Pagefind index [ci skip]'
+          action: peaceiris/actions-gh-pages@v4
+          attempt_limit: 3
+          attempt_delay: 30000
+          with: |
+            github_token: ${{ secrets.GITHUB_TOKEN }}
+            publish_dir: ./pagefind
+            destination_dir: pagefind
+            publish_branch: gh-pages
+            keep_files: true
+            commit_message: 'Update Pagefind index [ci skip]'
