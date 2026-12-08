@@ -22,8 +22,9 @@ jobs:
   transform:
     runs-on: ubuntu-latest
     # Healthy runs take 5-8 min; fail fast instead of hanging ~47 min until
-    # the runner loses communication.
-    timeout-minutes: 30
+    # the runner loses communication. (45 min allows headroom for runs that
+    # spill into swap on slow hosts.)
+    timeout-minutes: 45
     permissions:
       contents: write
     steps:
@@ -41,6 +42,19 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: '24'
+
+      - name: Add swap space for pagefind
+        # Measured peak RSS ~17 GB on this corpus (12.5k pages / ~2.6M words),
+        # but the runner only has ~15 GB RAM. Without extra swap the kernel
+        # OOM-kills pagefind (fast "operation was canceled") or the box
+        # thrashes until "runner lost communication" (~47 min). 16 GB of swap
+        # lets the build phase ride through the peak; disk has 80+ GB free.
+        run: |
+          sudo fallocate -l 16G /swapfile-pagefind || sudo dd if=/dev/zero of=/swapfile-pagefind bs=1M count=16384
+          sudo chmod 600 /swapfile-pagefind
+          sudo mkswap /swapfile-pagefind
+          sudo swapon /swapfile-pagefind
+          free -h
 
       - name: Record pre-index disk/memory
         run: |
