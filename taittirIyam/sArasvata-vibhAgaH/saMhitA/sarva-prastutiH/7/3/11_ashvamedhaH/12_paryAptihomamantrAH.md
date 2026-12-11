@@ -127,7 +127,7 @@ The Gayatri, the Tristubh, the Jagati, Vasat, hail, reverence!
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०४ पृथिव्य्</summary>
 
-पृथिव्य् अ᳓न्त᳓रिक्षम् द्यौर् वषट्त् स्वा᳓हा न᳓मः।
+पृथिव्य् अ᳓न्त᳓रिक्षम् द्यौ᳓र् व᳓षट्त् स्वा᳓हा न᳓मः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
