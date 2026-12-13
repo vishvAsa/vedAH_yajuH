@@ -102,3 +102,89 @@ Whom the disposer made famous, whom Indra, knowing all the quarters, made famous
 इदं यकार-स्वरेण न सङ्गच्छते। यदा इति ह्य् अन्तोदात्तः।
 </details>
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+**Part IV: The Sage's Vision**
+
+[[P26]] SECRET BEHIND NAMES and FORMS (nAma rUpa rahasya darshanam) vE-dA-ha-mE -tam pu-ru -SHam ma-hAn-tam-m~
+
+।  
+
+A-di-tya-var -Nam ta-ma -sa-stu
+
+pA-rE ।  
+
+sar-vA-Ni rU-pA-Ni vi-chit-ya dhee-ra
+
+-ha ।  
+nA-mA-ni kR~-tvA-bhi-va-dan~, ya-dA-stE-E ॥16॥  
+
+vaE-dAh (know)
+
+a-ham (I)
+
+E-tam (that)
+
+pu-ru-SHam (puruSHa)
+
+ma-hAn-tam (supreme) ।  
+
+A-di-tya-var-Nam (brilliant as Sun)
+
+ta-ma-sah (darkness)
+
+a-stu (who is)
+
+pA-rE (beyond) ।  
+
+sa-r-vA-Ni (all)
+
+rU-pA-Ni (forms)
+
+vi-chit-ya (having designed)
+
+dhee-ra-ha (glorious) ।  
+
+nA-mA-ni (names)
+
+kR~tvA (having made)
+
+a-bhi-va-dan (maintains)
+
+yat (that)
+
+A-stE (who is) ॥16॥  
+
+I have realized the supreme puruSHa, brilliant as the solar hue and beyond the veil of darkness. All the forms are formulated, categorized and sustained by that wise and glorious being. (Mantra 16)
+
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+वेदाहमेतं पुरुषं महान्तम्। आदित्यवर्णं तमसस्तु पारे।  
+सर्वाणि रूपाणि विचित्य धीरः। नामानि कृत्वाऽभिवदन् यदास्ते॥ १६॥  
+vedAhametam purusham mahAntam ।  
+AdityavaraNam tamasastu pAre ।  
+sarvANi rUpANi vicitya dhIraH ।  
+nAmAni krtvAbhivadan yadAste ॥ 16 ॥  
+Introduction:  
+
+vedAhametam ‐ According to SaayaNa, the mantra drashTA, the seer, who visualized this mantram articulates his dhyAna‐janita‐anubhavam (mantradrashtA svakIyam dhyAnAnubhavam prakaTayati). He [[P19]] salutes this radiant and gigantic Purushan beyond all guNams and who has the hue of Adityan and states that he knows this Purushan (etam purusham virAjam mahAntam sarvaguNairadikam Aditya varNam, Adityavat prakASamAnam, vedAham jAnAmi, sarvatA anubhavAmI ityartha:). That Purushan exists on the other side of tamas (i.e.), He is Suddha satvamayan (sa ca purushas‐tamas pAre aj~nAnAt parastAt vardhate). Without the SAstropadeSam from an AcAryan, the ignorant ones are incapable of experiencing this Purushan (ato guru SAstropadeSa‐rahitair‐mUDhaiH anubhavitumaSakhya ityarthaH). tamasastu pAreH dhIraH nAmAni krtvA abhivadan Aste – SrI Ranganatha Muni observes: By the 'tamas' Sabdam, prakrti is invoked. With his intellect/mind, enjoying the the creation of the nAma rUpa prapancam, this heroic One exists (tamaH Sabdena prakrtirucyate; dhiyA ramamANaH san nAmAni krtvA‐abhivadan‐yadAste).
+
+SrImat RaamAyaNam refers to this Parama Purushan, who is Lord Raamacandran at two KaaNDams, once through the word of Sage ViSvAmitrar and next through the words of Mandodari, the wife of RaavaNan:
+
+अहं वेद्मि महात्मानं रामं सत्यपराक्रमम्।  
+वसिष्ठोऽपि महातेजो ये चे इमे तपसि स्थिताः॥  
+aham vedmi mahAtmAnam rAmam satyaparAkramam ।  
+vasishTho'api mahAtejo ye ce me tapasi sthitAH ॥ ‐‐‐Sage ViswAmitrA  
+तमसः परमो धाता शङ्खचक्रगदाधरः।  
+श्रीवत्सवक्ष्ाा नित्यश्रीरजय्यः शाश्वतो ध्रुवः॥  
+tamasaH paramo dhAtA sankha‐cakra gadAdharaH ।  
+SrIvatsavakshA nitya SrIrajayyaH SASvato dhruvaH ॥  
+
+‐‐‐ Queen MaNDodhari Word by word meaning of the mantram: sarvANi rUpANi vicitya ‐ creating all rUpams (forms/rUpa prapancam) nAmAni krtvA abhivadan ‐ and providing them names (nAma prapancam), enters in to them and commands them from with in, yat dhIraH Aste, etam dhIram purusham aham veda ‐ I know that heroic Purushan performing all of the above vyavahArams (abhivadan)
+
+etam dhIram, mahAntam, Aditya varNam tamasastu pAre purusham aham veda ‐ That glorious and heroic Purushan shining like the Adityan and who is beyond the tamo guNam, Him I know.
+</details>
+

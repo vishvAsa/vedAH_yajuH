@@ -113,3 +113,21 @@ ________________________
 महानग्निरित्युक्तो ऽग्निर्देवताविशेषो न तु भूतम् ।  
 अजरः कविरिति विशेषणात् । नापि परमात्मा । परमात्मनस्तदीयशिखायां स्थित्युक्तेः ।। १२,१३ ।।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+तस्याः शिखाया मध्ये परमात्मा व्यवस्थितः।  
+स ब्रह्मा स शिवः सेन्द्र सोऽक्षरः परमः स्वराट्॥  
+tasyA: SikhAyA madhye paramAtmA vyavasthita: ।  
+sa brahmA sa Siva: sendra: sokshara: parama: svarAT ॥ 12 ॥  
+Meaning:  
+
+In the middle of that flame, the Supreme Lord, SrIman nArAyaNan resides [[P27]] steadily with His enchanting, golden form. He is the indweller of karma vasyAs like BrahmA, Siva, Indran as well as the mukta jIvan (akshara:) liberated from the karmAs of either kind.
+
+‘The Enchanting Golden form!’
+
+SrI Malayappa swami - tirumala Thanks : SrI Shreekrishna Akilesh Comments: Upanishad BhAshyakArar points out that BrahmA, Sivan, Indran, the other devatAs and the mukta jIvans are connected to the Parama svarAT, the uncontested Supreme Master (Seshi) of them (Seshans) through the principle of samAnAdhikaraNam because of the underlying tattvam of SarIrAtma bhAvam. He resides in the middle of that slender jvAlai with His PirATTi for [[P28]] helping the sAdhakAs to meditate upon Him displaying the golden hue. ‘The Supreme Brahman’
+
+tiruuttiramerUr divya dampati-s serti Thanks: SrI S Srivatsan
+
+</details>

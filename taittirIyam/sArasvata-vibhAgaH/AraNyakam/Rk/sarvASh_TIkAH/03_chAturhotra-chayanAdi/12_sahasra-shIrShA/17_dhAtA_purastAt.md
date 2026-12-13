@@ -137,3 +137,63 @@ The gods performed the sacrifice by the sacrifice (sacrificial person); these we
 निघण्टुः इति ।  
 इदं पुरुष-सूक्त-प्रतिपाद्य-पुरुष-ज्ञानं मोक्षोपाय इति ।। १७ ।।
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P27]] dhA-tA pu-ras-tAd-ya-mu -dA-Ja-hA-ra
+
+।  
+
+shak-rah pra-vi-dvAn pra-di-shash-cha-ta
+
+-sra-ha ।  
+
+ta-mE-vam vi-dvA-na-mR~-ta i-ha bha
+
+-va-ti ।  
+
+nAn-yah pan-thA
+
+a- ya-nA-ya vi-dya-tE ॥17॥  
+
+dhA-tA (brahma, praJApati)
+
+pu-ras-tAt (foremost)
+
+yam (whom)
+
+u-dA-Ja-hA-ra (proclaimed, glorified, or praised)।  
+
+shak-rah (indra)
+
+pra-vi-dvAn (knowledgeable, wise)
+
+p-ra-di-shas (cardinal directions)
+
+cha-ta-srah(four, connected with four, four times) ।  
+
+tam (him)
+
+E-vam (thus)
+
+vi-dvAn (knower)
+
+a-mR~ta (immortal)
+
+i-ha (here)
+
+bha-va-ti (becomes) ।  
+
+na (not)
+
+an-yah (any other)
+
+pan-thA (path)
+
+a-ya-nA-ya (for liberation)
+
+vi-dya-tah (exists or know of) ॥17॥  
+
+By knowing Him, whom the brahma proclaimed as the foremost and indra (proclaimed Him) as wise in the four quarters, one will gain immortality right here. There is no other (better) way for liberation. (Mantra 17)
+
+</details>

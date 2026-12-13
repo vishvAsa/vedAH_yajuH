@@ -55,3 +55,26 @@ Whatever world is seen or heard, Narayana stands pervading that all inwardly and
 
 अस्मिन्वर्तमाने जगति यत्किंचित्समीपवर्ति वस्तुजातं दृश्यते। अपि वा दूरस्थं श्रूयते। तत्सर्वं वस्तुजातमयं नारायणोऽन्तर्बहिश्च व्याप्यावस्थितः। यथा कटकमुकुटाद्याभरणस्योपादानकारणं सुवर्णमन्तर्बहिर्व्याप्यावतिष्ठते। तद्वत्।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+यच्च किञ्चिज्जगत्यस्मिन् दृश्यते श्रूयतेऽपि वा।  
+अन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितः॥  
+[[P18]] yacca kincit jagatyasmin drSyate SrUyate api vA ।  
+antarbahiSca tat sarvam vyApya nArAyaNa: sthita: ॥ 5 ॥  
+Meaning:  
+
+Whatever that our eyes see in this universe, whatever that is discussed in the SAstrAs, every one of them is pervaded by Him inside and outside. SrIman nArAyaNan pervades everything!
+
+Thanks: www.glimpseofkrishna.com Comments: The vyApti of SrIman nArAyaNan is established through this mantram. The vyApti is of two types: 1. antar-vyApti and 2. bahir vyApti.
+
+[[P19]] He achieves this difficult goal through His skills (SAmarthyam) to unite the polar opposites (agaTigaTanA sAmarthyam) celebrated by Swamy NammAzhvAr in His TiruviNNagar pAsurams (6.3.1): “Look at the marvelous splendor of my Lord! He is, He pervades, He is present in and is the controller of all – yes, all even mutually non-co-existables”. Upanishad BhAshyakArar also reminds us of the first mantram of ISAvAsyopanishad: “All this whatsoever is changeable in this world is pervaded by the Lord (ISA vAsyamidagum sarvam yatkincha jagatyAm jagat)”. He pervades all objects that are seen or heard in this world. Swamy ParASara BhaTTar in his VishNu sahasra nAma bhAshyam (nAmA 468) cites the instance, where His vyApti was seen, when He pervaded all the devAs and asurAs, the Mandara mountain and the serpent king Vaasuki through His power to enable them to churn the Milky Ocean for bringing out the nectar. The antaryAmi nature of the Supreme Brahman is expounded by brhadAraNayka Upanishad (4.4.22)
+
+स वा एष महानज आत्मा योऽयं विज्ञानमयः य एषोन्तर्हृदय आकाशस्तस्मिच्छेते  
+सर्वस्य वशी सर्वस्येशानः सर्वस्याधिपतिः  
+
+sa vA esha mahAnaja AtmA yo’ayam vij~nAnamaya: ya esha: antarhrdaya AkASa: tasmin Sete sarvasya vaSI, sarvasyeSAna: sarvasyAdhipati:.
+
+This is the essence of anataryAmi brahmaNam, which establishes body and soul relationship between the jIvan and Brahman on one side and the world and Brahman on the other hand. BrhadAraNyaka Upanishad has been shown to declare this body-soul relationship thirteen times to establish the centrality of this doctrine. Srimad RaamAyaNam declares the Lord being the body of all sentient and insentient (jagat sarvam SarIram te) and the sarvajn~an. Ahirbudhyanan also salutes SrIman nArAyaNan as the body (SarIram) of all the movable and immovable (carAcarANi bhUtAni sarvANi bhagavat vapu:). [[P20]] sarvAntaryAmi - namperumAL - SrIrangam (Thanks: www.thiruvarangam.com
+
+</details>

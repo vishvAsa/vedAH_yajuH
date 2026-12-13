@@ -56,6 +56,21 @@ Thou art the forehead of Visnu.
 
 हविर्धान-मण्डपस्य विष्णु-देवताकत्वाद् विष्णुत्वम्। पूर्व-द्वार-वर्ति-स्तम्भयोर् मध्ये काचिद् दर्भ-माला ग्रथ्यते, तां दर्भ-मालां तद्-बन्धनाधारं तिर्यग-वंशं वा संबोध्य पुरुष-ललाटत्वेनोपचरितुं विष्णो रराटम् असीत्य् उच्यते।
 </details>
+<details><summary>शठकोपः (En)</summary>
+
+**MANTHRAM 2**
+
+विष्णो रराटमसि विष्णोः पृष्टमसि विष्णोः îप्त्रेस्थो।  
+विष्णोः स्यूरसि विष्णोर्ध्रुवमसि वैष्णवमसि विष्णवे त्वा॥  
+vishNO: rarATamasi vishNO: prushTamasi vishNO: snaptrEsthO ।  
+vishNO: syUrasi vishNOrdhruvamasi vaishnavamasi VishNavE tvA ॥  
+
+**MEANING**
+
+Oh my Mind! You serve as the face of the Lord. You are the seat for the Lord. You have become the instrument to know our Lord. You serve as the firm seat made up of the stitching of nerves on both sides to hold Him firm. You have become the permanent place of residence of the Lord of infinite glories. Oh my mind! You are the property of the Lord. adiyEn presents you to Your Swami, the Owner. “adiyEn presents you to Your Swami, the Owner”
+
+</details>
+
 </details>
 
 ________

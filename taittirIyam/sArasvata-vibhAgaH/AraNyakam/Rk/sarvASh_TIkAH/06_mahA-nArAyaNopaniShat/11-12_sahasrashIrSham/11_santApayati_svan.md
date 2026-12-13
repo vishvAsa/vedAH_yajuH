@@ -41,3 +41,17 @@ That heats his own body from the foot to the head; in the middle of that there i
 तस्य॒ मध्ये॒ वह्नि॑शिखा अ॒णीयो॑र्ध्वा व्य॒वस्थि॑ता, इति।
 पादतलमारभ्य मस्तकपर्यन्तं कृत्स्नमपि स्वकीयं देहं सर्वदा संतापयति। सोऽयं शरीरगतः संतापोऽग्निसद्भावे लिङ्गम्। तस्य ज्वालाविशेषैः कृत्स्नदेहव्यापिनोऽग्नेर्मध्ये वह्निशिखा काचिज्ज्वालाऽणीयाऽत्यन्तसूक्ष्मोर्ध्वा सुषुम्नानाडीनालेनोर्ध्वं ब्रह्मरन्ध्रपर्यन्तं प्रसृत्य व्यवस्थिता विशेषेणावस्थिता।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+सन्तापयति स्वं देहमापादतलमस्तकम्।  
+santApayati svam dehamApAdatalamastakam । 10  
+Meaning:  
+
+The previous mantram described the Lord sitting in the middle of the MahA Agni (tasya madhye viSvato mukha: sa: tishThati). That agni was identified as jATharAgni, which is normally found in the stomach. The subtle flame makes its entrance into the heart through that subtle hole at the entrance of the downward turned lotus. The heat from that entire blazing flame spreads across the body from head to foot (ApAdatalamastakam) and warms the body (svam [[P25]] deham santApayati) of the antaryAmi Brahman.
+तस्य मध्ये वह्निशिखा अणीर्योर्ध्वा व्यवस्थितः।  
+tasya madhye vahniSikhA aNIryordhvA vyavasthita: ।  
+
+This very same jATharAgni keeps us warm from head to foot. In the middle of that agni is a slender flame (vahni SikhA) resembling a creeper that rises upward firmly and stays steady without any flicker. It is abundantly bright.
+
+</details>

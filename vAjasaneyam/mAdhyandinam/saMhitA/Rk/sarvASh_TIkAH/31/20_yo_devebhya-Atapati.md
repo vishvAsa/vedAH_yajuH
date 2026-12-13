@@ -175,3 +175,53 @@ Salutation to that shining Brahman, who shines for the sake of the gods, who is 
 
 भावार्थभाषाः -  हे माणसांनो ! ज्या ईश्वराने सर्वांच्या हितासाठी अन्न निर्माण व्हावे म्हणून सूर्य उत्पन्न केलेला आहे. त्याच परमेश्वराची उपासना करा.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P32]] SPIRITUAL GLOW (brahma tEJas)
+
+yO dE-vEbh-ya A-ta
+
+-pa-ti ।  
+
+yO dE-vA-nA-Am pu-rO-hi
+
+-ta-ha ।  
+
+pUr-vO yO dE-vEbh-yO
+
+JA-ta-ha ।  
+
+na-mO ru-chA-ya brA-h-ma
+
+-yE ॥22॥  
+
+yah (who)
+
+dE-vEbhyah [among dE-vAs (celestials)]
+
+A-ta-pa-ti (shines)।  
+
+yah (who)
+
+dE-vA-nAm [of dE-vAs (celestials)]
+
+pu-rO-hi-ta-ha (leader, well wisher)।  
+
+pUr-vah (before)
+
+yah (who)
+
+dE-vE- bhyah (god's)
+
+JA-ta-ha (born)।  
+
+na-mah (salutations)
+
+ru-chA-ya (brilliance, essence)
+
+brAh-ma-yE (pa-ra brah-man) ॥22॥  
+
+All salutations to that essence (radiance) of brahman, who shines bright amidst dEvAs (celestials). He is the preeminent master of dEvAs (celestials). (Mantra 22)
+
+</details>

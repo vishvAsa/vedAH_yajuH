@@ -81,3 +81,17 @@ that good arrangement of yours, O Agni, we rekindle you again.
 
 **मन्युना** शोकेन परीतो ऽहम् **अवर्त्या** दारिद्र्येण पाप्मना वा यत्त्वां **परोवप** विनाशितवान् हे अग्ने तदपि तव प्रसादात् सुकल्पं शोभनकृतिकमेव भवति । 'आद्युदात्तं द्व्यच्छन्दसि' इत्युत्तरपदाद्युदात्तत्वम् । 'युष्मदस्मदोर्ङसि' इति तवशब्द आद्युदात्तः । अतस्त्वां पूर्ववदेवोद्दीपयामसि उद्वपामः । 'इदन्तो मसि' ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+यत्त्वा क्रुद्धः परो वपमन्युना यदवर्त्या।  
+सुकल्पमग्ने तत्तव पुनस्त्वोद्दीपयामसि॥  
+yattvA kruddha: paro vapa manyunA yadavartyA ।  
+sukalpamagne tat tava punastvoddIpayAmasi ॥ 5 ॥  
+Meaning:  
+
+Oh sUrya! Out of the extreme anger (fury) born out of my enmity/poverty, I might have slipped in my ArAdhanam for You. Oh fire god! By your industriousness/entrepreneurship, You sow the seed and pour water for the Earth to grow! (agnerApa: adbhya: prthivI - taittirIyopanishad). From now, I vow to eulogize You in a way that will please You. Please accept our worship as well done, accept it and please be more effulgent again! (according to scriptures, the sun's brilliance is transferred to the fire from the evening twilight to the morning twilight-hence the sun is fire! Supporting kAlidAsa's words in the first verse of the fourth canto of raghuvamSa - dinAnte nihitam teja: savitrA hutASana:)
+
+Comments: The usage of the powerful word “manyu” in this mantram reminds us of the upAkarmA, where we do the “kAmokArshIt manyorakArshIt” mantra japam to seek pardon for our many trespasses.
+
+</details>

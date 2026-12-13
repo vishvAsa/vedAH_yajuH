@@ -198,3 +198,67 @@ I know this great Puruṣa of the colour of the sun, out of the darkness; he, wh
 
 भावार्थभाषाः -  माणसे जर इहलोक व परलोकाच्या सुखाच्या इच्छा बाळगतील, तर महान स्वयंप्रकाशी (सूर्याप्रमाणे) आनंदस्वरूप, (अंधःकारापासून) अज्ञानापासून दूर असलेल्या परमेश्वराला जाणूनच मृत्यू वगैरेच्या दुःख सागरातून पृथक होऊ शकतील. हाच (खरा) सुखदायक मार्ग आहे यापेक्षा कोणताही वेगळा असा मुक्तीचा मार्ग नाही.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P30]] SPIRITUAL REALIZATION (tatva sAxAtkAram)
+
+vE-dA-ha-mE -tam pu-ru -SHam ma-hAn-tam-m~
+
+।  
+
+A-dit-ya-var -Nam ta-ma -sah pa-ra
+
+-stAt~।  
+
+ta-mE-vam vi-dvA-na-mR~-ta i-ha bha
+
+-va-ti ।  
+
+nAn-yah pan-thA vid-ya-tE-ya
+
+-nA-ya ॥20॥  
+
+vE-dAh (know)
+
+a-ham (I)
+
+E-tam (that)
+
+pu-ru-SHam (puruSHa)
+
+ma–hAn-tam (supreme) ।  
+
+A-dit-ya-var-Nam (brilliant as Sun)
+
+ta-ma-sah (darkness)
+
+pa-ra-stAt (transcends) ।  
+
+tam (him)
+
+E-vam (thus)
+
+vi-dvA-n (who knows)
+
+a-mR~ta (immortal)
+
+i-ha (here)
+
+bha-va-ti (becomes) ।  
+
+na (no)
+
+an-yah (other)
+
+pan-thA (way)
+
+vi-dya-tah (know of or exists)
+
+a-ya-nA-ya (for liberation) ॥20॥  
+
+I have realized the supreme puruSHa, brilliant as the solar hue and beyond the veil of darkness (tamas). Knowing him thus, one will gain immortality in this very life. There is no other (better) way for liberation.
+
+(Mantra 20)
+
+</details>

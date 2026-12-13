@@ -124,3 +124,24 @@ May Bṛhaspati, Mātariśvan, and Vāyu, the winds blowing together, sing prais
 अस्य सहसः सर्वस्य बलस्येशाना नियामिका,  
 **मनोता** मनस्यूता पूजितेत्यर्थः।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+ध्रुवा दिशां विष्णुपत्न्यघोराऽस्येशाना सहसो या मनोता॥  
+dhruvA diSAm vishNupatnyaghorA
+
+asyeSAnA sahaso yA manotA ॥  
+
+May VishNu patni, BhUmi PiraTTi, who blesses Her devotees with mental fortitude and forbearance, accept aDiyEn’s ArAdhanam and bless every one in this direction with Her anugraha sankalpam!
+
+बृहस्पतिर्मातरिश्वोत वायुस्सन्धुवाना वाता अभि नो गृणन्तु।  
+brhaspatir mAtariSvota vAyu:
+
+sandhuvAnA vAtA abhi no grNantu ।  
+Meaning:  
+
+Brhaspati (the deva guru), the enduring samAna vAyu, the life sustaining Vaayu known as mAtariSvA and other prANa vAyus wish us only hitam (auspiciousness).
+
+Comments: The mAtariSvAn is the messenger of Vivasvat, a Vedic God, who brought hidden fire to the Bhrgus (Rg Vedam I.93.6). mAtariSvAn can be considered as a Vedic god associated with domestic fire. The fire stick in which the fire grows is also known as mAtariSvAn. In essence, mAtariSvAn is one of the vAyu-s (life currents). It is some times equated with samAna vAyu, one of the panca (five) [[P17]] PrANAs. These PrANA-s govern critical bodily functions and control the bodily energies through the control of the different cakrAs (mUlAdhAra, svAdhishThAna, maNipUra, anAhata, viSuddha, Aj~nA and sahasrAram). The Panca PrANA-s themselves are: PrANa, apAna, vyAna, udAna and, samAna vAyus. They move in the PrANa maya koSam and are the primary life currents or vital airs. PrANa is the outgoing breath, apAna is the incoming breath, vyAna is the retained breath, udAna is the ascending breath and samAna is the equalizing breath. Control of these breaths through PrANAyAma yogam for better health and gaining of siddhis is a major field involving expert guidance. SrI bhUmi devi, nILA devi sameta SrI sthalasayana perumAL - tirukkaDalmallai (Thanks: SrI B Senthil Kumar)
+
+</details>

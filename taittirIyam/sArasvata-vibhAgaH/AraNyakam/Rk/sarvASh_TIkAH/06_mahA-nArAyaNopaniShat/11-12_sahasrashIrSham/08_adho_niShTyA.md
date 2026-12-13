@@ -59,3 +59,17 @@ _____________________________________________________
 तद् एतन् निष्टि-नाभ्योर् मध्य-देश-वर्ति कमलं  
 **हृदयम्** इति **विजानीयात्**। तच्च हृदयं विश्वस्य सर्वस्य जगतो महदायतनम्। मनस्तावद्भृदयपुण्डरीके वर्तते "चन्द्रमा मनो भूत्वा त्द्ददयं प्राविशत् " इति श्रुत्यन्तरात्। तेव च मनसा स्वप्नवत्सर्वमिदं जगत्कल्पितम्। "मनोमूलमिदं द्वैतं यत्किंचित्सचाराचरम् " इति संप्रदायविद्भिरुक्तत्वात्।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+अधो निष्ट्या वितस्त्यां तु नाभ्यामुपरि तिष्ठति।  
+हृदयं तद्विजानीयाद्विश्वस्यायतनं महत्॥  
+adho nishTyA vitastyAm tu nAbhyAmupari tishThati ।  
+hrdayam tat vijAnIyAt viSvasyAyatanam mahat ॥ 7 ॥  
+Meaning:  
+
+nArAyaNan can not be described as being here and not there. He can not be defined as the One who is now here and not there at other times. He is present in all forms at all times and places. He is sarva vyApi. He has limitless kalyANa guNams. The heart is located in between the bones of the neck and the belly button (nAbhi) occupying the space of ten inches (angulams). This heart is the abode of the sarvAntaryAmi (indweller of all), SrIman nArAyaNan.
+
+Comments on first and second pAdam of mantram 7: dahara vidyA of ChAndogya Upanishad as an upAsanam for the attainment of the Lord is the subject of this section. The heart is compared to a downward pointing lotus bud located (tishThati) between the neck joint (nishTyA) and above the navel (nAbyAm upari) and having the measurement (vitasti) of twelve inches. That heart is recognized as the divine abode (mahat Ayatanam) of the Lord, who is the rakshakan of the world and its beings.
+
+</details>

@@ -51,3 +51,61 @@ He was born of the waters and the elixirs of the earth; he moved round in the ru
 
 योऽयं विराड्रूपो नारायणाख्यः पुरुषः सोऽयमद्भ्यः सम्भूतः सर्वत्र व्याप्तेषु जलेषु क्षीरमध्ये मण्डवद्ब्रह्माण्डगोलकमुत्पन्नम् । न केवलमद्भ्य एव किंतु पृथिव्यै रसाच्च भूम्याः सम्बन्धी योऽयं रसः सारस्तस्मादप्युत्पन्नः । "मण्डस्य योऽयं घनीभावः स पार्थिवः ये च तन्मध्ये द्रवांशास्त आप्याः, यत्कठिनं सा पृथिवी, यद्द्रवं तदापः" इत्यादिश्रुतेः । विश्वकर्मणो जगत्कर्तुः परमेश्वरादधिसमवर्तताऽऽधिक्येन निष्पन्नो योऽयं ब्रह्माण्डाभिमानी चेतनः पुमान्सोऽयमीश्वरांशस्तस्य विराट्पुरुषस्य रूपं चतुर्दशलोकरूपावयवसंस्थानं विदधन्निष्पादयंस्त्वष्टा विश्वकर्मा जगदीश्वरः । एति प्रवर्तते । पुरुषस्य विराडाख्यस्य सम्बन्धि तद्विश्वं प्रसिद्धं देवमनुष्यादिरूपं सर्वं जगदग्रे सृष्ट्यादावाजानं सर्वत उत्पन्नम् ।
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+MASTER BUILDER (vishva karma)
+
+ad-bhyas-sam-bhU-tah pR~-thi-vyai ra-sA-A-chcha ।  
+
+vish-va-kar -ma-Nas-sa -ma -var-ta-tA-dhi
+
+।  
+
+tas-ya tvaSH--TA vi-da-dhad
+
+-rU-pa-mE-ti ।  
+
+tat-pu-ru -SHas-ya
+
+vish-va -mA-JA-na -ma-grE-E ॥19॥  
+
+ad-bhyah (from water)
+
+sam-bhU-tah (produced)
+
+pR~thi-vyaih (Earth)
+
+ra-sAh (elements)
+
+cha (and) ।  
+
+vi sh-va-kar-ma-Nah (cosmic architect)
+
+sa-ma-var-ta-ta (to appear)
+
+a-dhi (more) ।  
+
+ta-sya (his)
+
+tvaSH-TA (carpenter, craftsman)
+
+vi-da-dhat (established, crafted)
+
+rU-pam (form)
+
+E-ti (thus) ।  
+
+tat (that)
+
+pu-ru-SHa-sya (puruSHa's)
+
+vish-vam (all)
+
+A-JA-nam (formed)
+
+a-grE (in the beginning) ॥19॥  
+
+From water, earth, and elements the cosmos was fashioned by the cosmic architect, who is greater than the cosmos. He (who was “all” before all was), as the master carpenter, crafted all the forms early on. (Mantra 19)
+
+</details>

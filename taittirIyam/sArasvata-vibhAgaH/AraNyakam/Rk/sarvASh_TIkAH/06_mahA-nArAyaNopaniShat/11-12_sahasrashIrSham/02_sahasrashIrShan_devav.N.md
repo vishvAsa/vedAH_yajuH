@@ -73,3 +73,27 @@ _____________________________________________________
 
 यानि तानि नारशब्देनोच्यन्ते। तान्येतान्येवायनं स्थानं यस्य स नारायणः। स एवेन्द्रमित्रादिरूपेणावस्थितत्वाद्देव इत्युच्यते। तथा च शाखान्तरे मन्त्र आम्नात: — "इन्द्रं मित्रं वरुणमग्निमाहुः " इति। न क्षरतीत्यक्षरः, अश्नुत इति वा तस्याक्षरत्वम्। कारणत्वेनोत्कर्षात्परमत्वम्। नियन्तु समर्थत्वात्प्रभुत्वम्।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+सहस्रशीर्षं देवं विश्वाक्षं विश्वशम्भुवम्।  
+विश्वं नारायणं देवमक्षरं परमं प्रभुम्॥  
+sahasraSIrsham devam viSvAksham viSvaSambhuvam ।  
+viSvam nArAyaNam devam aksharam paramam prabhum ॥ 1 ॥  
+Meaning:  
+
+Only nArAyaNan has thousand (infinite) heads. He performs the sports like the creation of the universe and its beings. He blesses all with auspiciousness. Since He is the indweller of all cetanams and acetanams, He has them as His body. He is the sole abode of all kalyANa guNams. He is pure (amalan) and has no heyams (defects) even if He resides in all sentient and insentient beings. He is eternal and avikAran (changeless). He is the One without an equal or superior. He is the sarva svAmi and is the possessor of all vibhUtis (aiSvaryams). He is the indweller of even Siva, who has the lokams as His SarIram, when He manifests as ashTa mUrti.
+
+Comments: The description of the Lord having “sahasra SIrsham” is a reference not to just thousand heads but infinite (ananta) number of heads in all directions. His pervasion everywhere is indicated. “viSvAksham” refers to His capability to perceive everything in the universe that He created. He is “viSva Sambhu”, who generates auspiciousness for all the worlds and their beings. The word [[P10]] “aksharam” means One who never wanes or declines. As an object of enjoyment by the nitya sUris and mukta jIvans, he ever grows more and more. “prabhu:” refers to His svAmitvam.
+
+‘The everlasting Supreme Being’ - ParamapadanAthan (Thanks: Nedumtheru SrI Mukund Srinivasan)
+
+niruktam comments: “brhamAdhInAm ca sarveshAm bhoga-moksha-samarpaNe samartha: prabhu: ityukta:”.
+
+[[P11]] He is the most powerful and can confer rare posts like Brahma padam to devAs and moksham to prapnnAs.
+
+The vision to relate to in the context of “sahasra SIrsham” is the Lord’s display of His cosmic form as revealed to us in the eleventh chapter of Srimad Bhagavad-Gita. In the fifth Slokam of this chapter, GeetAcAryan invites Arjuna to experience His many (hundreds and thousands of divine forms), different in hue and in manifold modes. Our Lord gives Arjuna the divine eye to see these wondrous forms. In the middle of the battle-field of Kuru Kshetram, Arjuna beheld the entire universe assembled together in one single spot within the body of the Lord of Lords. He witnessed the Lord of “sahasra SIrsham” blazing like thousands of Suns and burning fire. Arjuna salutes this viSva rUpan as “tvamaksharam, viSvasya param nidhAnam” and as “avyayan” and “SAsvata dharmagoptA”.
+
+Arjuna salutes the viSvarUpan as “You are the imperishable, Supreme One to be realized. You are the Supreme Substratum of this Universe. You are immutable, the guardian of the eternal law and you are the everlasting Supreme Being”.
+
+</details>

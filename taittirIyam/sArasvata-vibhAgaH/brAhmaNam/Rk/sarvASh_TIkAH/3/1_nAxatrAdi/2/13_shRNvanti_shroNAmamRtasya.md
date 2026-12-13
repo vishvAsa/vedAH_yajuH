@@ -38,3 +38,33 @@ may there be blessing for offspring, blessing for me.
 एनां श्रोणां वयं हविषा यजामः ।  
 कीदृशीम्— महीं महतीं गुणाधिकां देवीं द्योतमानां विष्णुपत्नीं विष्णोः पालयित्रीमजूर्यां ज्वरेण संतापेन रहितां प्रतीचीम् अस्माक- मभिमुखाम् ।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+श्रृण्वन्ति श्रोणाममृतस्य गोपाम्। पुण्यामस्या उपश्रृणोमि वाचम्।  
+
+SrNvantI SroNAmamrtasya gopAm l
+
+puNyAmasyA upaSruNomi vAcam । 14  
+
+As a mother SHE carefully listens to all our pleas!
+
+SrI bhUmi devi tAyAr - tiruviNNagaram
+
+Meaning:  
+
+As a Mother, she carefully listens to all our appeals for ever and she is the hidden and holy river of nectar; and as a bhaktA, aDiyEn never misses hearing Her words of solace and being comforted by being near Her.
+
+महीं देवीं विष्णुपत्नीमजूर्याम्।  
+प्रतीचीमेना‡हविषा यजामः।  
+त्रेधा विष्णुरुरुगायो विचक्रमे।  
+महीं दिवं पृथिवीमन्तरिक्षम्॥  
+mahIm devIm vishNu-patnImajUryAm ।  
+pratIcImenAgum havisha yajAma: ।  
+tredhA vishNururugAyo vicakrame ।  
+mahIm divam prthivImantariksham । 15  
+Meaning:  
+
+Let us all pray to this Goddess of Earth, the consort of Lord VishNu especially in sacrifices (yaj~na) by offering the oblations of food (havis) which will in turn, come back to us as Her grants. Lord VishNu with the gigantic stature (by incarnating as trivikrama) treaded the three steps (the great strides) and measured the fourteen worlds inclusive of the Earth (mahIm prthivIm) and the sky (divam and antariksham).
+
+</details>

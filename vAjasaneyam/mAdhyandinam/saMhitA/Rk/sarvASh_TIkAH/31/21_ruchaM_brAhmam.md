@@ -175,3 +175,57 @@ The gods, while producing the lights of the Brahman (consciousness), said in the
 
 भावार्थभाषाः -  विद्वानांचे पहिले कर्तव्य असे आहे की, (त्यांनी लोकांना सांगावे की) जी माणसे ईश्वर, धर्मामध्ये अभिरूची, उपदेश, अध्यापन, धार्मिकता, जितेंद्रियता, शरीर व आत्मशक्ती वाढवितात त्यांना सर्व उत्तम गुण व भोग प्राप्त होतात.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P33]] REWARD of REALIZATION (brahma gnA-na pha-lam)
+
+ru-cham brA-hman^ Ja-na-yan
+
+-ta-ha ।  
+
+dE-vA a-grE ta-da
+
+-b-ru-vann~ ।  
+
+yas-t-vai-vam brA-Ah
+
+-ma-NO vi-dyAt~ ।  
+
+tas-ya
+
+dE-vA a-san-va-shE-E ॥ 23॥  
+
+ru-cham (essence)
+
+brA-hmam (of knowledge of brahman)
+
+Ja-na-yan-tah (emanates, sends forth) ।  
+
+dE-vAh [dE-vAs (celestials)]
+
+a-grE (in the beginning)
+
+tat (this)
+
+a-b-ru-vann (said)।  
+
+yah-tu (whoever indeed)
+
+E-vam (thus)
+
+brA-hma-Nah (inclination towards brahman)
+
+vi-dyAt (knows) ।  
+
+ta-sya (his)
+
+dE-vAh[dE-vAs (celestials)]
+
+a-san (will be)
+
+va-shE (control) ॥ 23॥  
+
+dEvAs (celestials) that early on tasted the essence of brahman, said this: “Whoever knows the brahman thus, will indeed have mastery over us.” (Mantra 23)
+
+</details>

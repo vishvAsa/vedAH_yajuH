@@ -48,3 +48,17 @@ Which hangs by the nerves like the unblown lotus; in the middle of that there is
 तच् च शिराभिर् नाडीभिः संततं परितः सम्यग्व्याप्तम् "शतं चैका च हृदयस्य नाड्यः " इति श्रुत्यन्तरात्।  
 तस्य हृदयस्यान्ते समीपे सूक्ष्मं **सुषिरं** छिद्रं सुषुम्ना-नाडी-नालं तिष्ठति तस्मिन्सुषिरे सर्वमिदं जगत्प्रतिष्ठितमाश्रितम्। तत्र मनसि प्रविष्टे सति सर्वजगदाधारस्य ब्रह्मणोऽभिव्यज्यमानत्वात्।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+सन्तत~ सिराभिस्तु लम्बत्या कोशसन्निभम्।  
+तस्यान्ते सुषिर‡ सूक्ष्मं तस्मिन्सर्वं प्रतिष्ठितम्॥  
+santatagum sirAbhistu lambatyA koSa sannibham ।  
+tasyAnte sushiragum sUkshmam tasmin sarvam pratishThitam ॥ 8 ॥  
+Meaning:  
+
+This heart resembling a small closed lotus flower is well covered by veins on both sides. At the bottom of this lotus is a small space. nArAyaNan, the Self of all, is established there to present Himself to the upAsakAs. Comments: “tasyAnte sushiragum sUkshmam tasmin sarvam pratishThitam” - Inside the subtle opening (sushiragum sUkshmam ) at the end of the downward hanging, slightly closed lotus (heart) saravAtmA (the indweller of all ) is positioned/ established. This is the Supreme Brahman present there to help upAsakAs to meditate on Him as antaryAmi Brahman. He is seated in the middle of the jATharAgni that enters the heart through the subtle opening. The next two mantrams describe this mahA agni and its role.
+
+[[P23]] ‘daharAkASan’ - tirukkacchi divya dampati-s
+
+</details>

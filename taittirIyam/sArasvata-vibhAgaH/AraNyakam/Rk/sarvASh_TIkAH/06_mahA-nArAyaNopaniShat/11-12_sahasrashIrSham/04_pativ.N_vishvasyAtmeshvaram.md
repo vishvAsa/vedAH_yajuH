@@ -41,3 +41,17 @@ title = "04 पतिव्ँ विश्वस्यात्मेश्व�
 ना॒राय॒णं म॑हाज्ञे॒यं॒ वि॒श्वात्मा॑नं प॒राय॑णम्, इति।
 विश्वस्य जगतः पालकत्वात्पतिः। आत्मनां जीवानां नियाकत्वादीश्वरः। निरकान्तरं वर्तमानत्वाच्छाश्वतः। परममङ्गलत्वाच्छिवः। न च्यवत इत्यच्युतः। नारायणत्वं पूर्वमुक्तम्। ज्ञेयेषु तत्त्वेषु मध्ये प्रौढत्वान्महाज्ञेय(त्व)म्। जगदुपादानत्वेन तदभेदाद्विश्वात्मत्वम्। उत्कृष्टाधारत्वात् परायणत्वम्। सर्वमप्यारोपितं जगदधिष्ठाने वर्तते।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+पतिं विश्वस्यात्मेश्वर~ शाश्वत~ शिवमच्युतम्।  
+नारायणं महाज्ञेयं विश्वात्मानं परायणम्॥  
+patim viSvasyAtmeSvaragum SASvatagum Sivamacyutam ।  
+nArAyaNam mahAj~neyam viSvAtmAnam parAyaNam ॥ 3 ॥  
+Meaning:  
+
+nArAyaNan is the Lord (Master) of all. He has no Master and stays as the Master of Himself. He always has the form of auspiciousness (mangaLam). He never abandons anyone who sought His refuge (acyutan). He is the knowledge [[P14]] principle of all that is to be known, all that needs to be meditated upon and all lofty purushArthams that one wishes to obtain.
+
+‘Acyutan’ - SrI DevanAtha perumAL - tiruvendipuram Thanks: SrI Srivallabhan Rajagopalan Comments: The word “pati” means the Master. He is “viSvasya pati”, the Master of the cetanams and acetanams of this Universe created by Him. SrI Upanishad BhAshyakArar suggests that the word “pati” signifies “Sesha-Seshi bhAvam” or [[P15]] the Master-Servant relationship. “AtmeSvaram” refers to Him being samAnAdhikAra dharidran or the One with no equal or superior. He alone is the ruler of Himself and there is no one who rules over Him . “Sivam” here stands not for Lord Siva but for auspiciousness (nirupAdhika Suddhimatvam), which is eternal (SASvatam). He is “acyutan”. Swamy Desikan has composed an entire Satakam on acyutan and His acyuta tattvam (18th e-book in the Ahobilavalli series: http://www.ahobilavalli.org). “ASritAnAm cyuti: yasmAt nAsti sa: acyuta:”. He is never away from those who has sought His refuge. He never abandons them. This nArAyaNan is identified as the highest tattvam to be known (mahAj~neyam/j~neyatamam). He is the inner self of all in the Universe (viSvAtman). He is the Father of all this world of sentient and insentient. He is AcAryan worthy of utmost reverence (pitAsi lokasya carAcarasya, tvamasya pUjyaSca gurur-garIyAn).
+
+</details>

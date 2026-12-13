@@ -64,3 +64,19 @@ _____________________________________________________
 
 [[731]]
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P24]] तस्य मध्ये महानग्नि-र्विश्वार्चि-र्विश्वतोमुखः।  
+सोऽग्रभुग्विभजन्तिष्ठन्नाहारमजरः कविः॥  
+tasya madhye mahAnagnir viSvArcir viSvatomukha: ।  
+so’agrabhug vibhajan tishThan AhAramajara: kavi: ॥ 9 ॥  
+Meaning:  
+
+In the middle of that small space is there is the mighty tall fire (MahA Agni) known as jATharAgni. It spreads its tongues of flames on all four sides and spreads everywhere (viSvArcir-viSvatomukha:).
+
+It has a sound also accompanying it. It never gets extinguished. It consumes and digests what we eat and converts it in different forms and is involved in the growth the seven dhAtus.
+
+Comments: The Lord (ajara: kavi:) is visualized as sitting in the midst of that roaring gastric fire, breaks down the food (AhAram vibajan) and Himself consumes it (agrabhug). Thus takes place the antaryAmi ArAdhanam!
+
+</details>

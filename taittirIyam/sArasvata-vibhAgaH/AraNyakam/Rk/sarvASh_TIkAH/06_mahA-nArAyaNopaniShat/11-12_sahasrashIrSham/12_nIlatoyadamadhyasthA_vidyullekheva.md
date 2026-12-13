@@ -43,3 +43,19 @@ That is shining like the line of the lightning among the blue clouds, that is le
 नी॒वार॒शूक॑वत्त॒न्वी पी॒ता भा॑स्वत्य॒णूप॑मा, इति।
 तोयमुदकं ददातीति तोयदो मेघः, स च वर्षितुं जलपूर्णत्वान्नीलवर्णः। तादृशस्य मेघस्य मध्ये स्थिता विद्युल्लेखेव। सेयं पूर्वोक्ताऽग्निशिखा भास्वरा प्रभावती नीवारबीजस्य **शूकं** दीर्घं पुच्छं यथा तनु भवति तद्वदियं शिखा तन्वी बाह्यवह्निशिखेव पीता भास्वती पीतवर्णा दीप्तियुक्ता भवेत्। सा चाणूपमा लौकिकानां तनूनां सूक्ष्मवस्तूनामुपमा भवितुं योग्या।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+नीलतोयदमध्यस्था विद्युल्लेखेव भास्वरा।  
+नीवारशूकवत्तन्वी पीताभास्यात्तनूपमा॥  
+nIlatoyadamadhyasthA vidyullekheva bhAsvarA ।  
+nIvAra SUkavat tanvI pItAbhA syAt tanUpamA ॥ 11 ॥  
+
+It is shining like a flash of lightning in the middle of the darkish blue rainy season cloud, which is the dark-hued Lord displaying the gold-colored PirATTi on His chest. That flame of agni is slender like the tip of the nIvAra dhAnyam (grain). Comments: Both the ninth mantram and the eleventh mantram start with the word “tasya madhye” and focuses on the Lord sitting with His PirATTi in the middle of the vahni SikhA. The next mantram focuses also on the Supreme Brahman being established in the middle of that vahni SikhA. The Upanishad BhAshyakArar quotes AcArya RaamAnuja’s description in VedArtha sangraha: of the Lord being seated with His PirATTi in the subtle space in the heart lotus:
+
+सेयं दहरपुण्डरीक मध्यस्थाकाश वर्तिनी वह्निशिखा स्वान्तर्निहित-निलतोयदाभ परमात्मस्वरूपा  
+स्वान्तर्निहितनीलतोयदा विद्युदिवाभाति इत्यर्थः  
+
+[[P26]] seyam dahara puNDarIka madhyasthAkASa vartinI vahni SikhA, svAntarnihita nilatoyadAbha paramAtma svarUpA svAntar-nihita-nIlatoyadA vidyudiva AbhAti ityartha: namperumAL and SrI ranganAcciyAr panguni uttiram serti -SrIrangam Thanks: SrI Narasimha BhaTTar
+
+</details>

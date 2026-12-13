@@ -119,3 +119,29 @@ Spacious, invigorating, prosperous, may she be auspicious to us in the lap of Ad
 विष्णुः पतिः पालको यस्याः सा **विष्णुपत्नी**,  
 **विश्वव्यचा** जगद्-व्यापिनी, इषयन्तीषम् अन्नं कुर्वती, **सुभूतिः** शोभनैश्वर्योपेता।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+विष्टम्भो दिवो धरुणः पृथिव्या अस्येशाना जगतो विष्णुपत्नी॥  
+vishTambho divo dharuNa: prthivyA
+
+asyeSAnA jagato vishNupatnI ॥  
+
+BhUmi devi, who supports the svarga lokam and stays as the foundation of the BhU lokam is the Lord’s dharma patni. She is also the Empress of all the Universe.
+
+विश्वव्यचा इषयन्ती सुभूतिः शिवा नो अस्त्वदितिरुपस्थे॥  
+
+viSvavyacA ishayantI subhUti:
+
+[[P18]] SivA no astvaditirupasthe ॥  
+Meaning:  
+
+Surrounding the universe are the invigorating (nourishing good food) victuals. May these be auspicious for us and stand near us!
+
+Prosperity and subhiksham-s are received through performance of yaj~nas SrI Ahobila Mutt, SelaiyUr Comments: In the spirit of the above mantra, one Yajur Veda Mantram deals with the beauty of the universe (Earth) as a source of prosperity, and happiness, a fit place to dwell upon comfortably, full of corn, milk, sweet juices and fruits. This mantram also points out that such prosperity and subiksham is gained through the performance of yaj~nams with the recitation of Vedic verses in many [[P19]] metres like GayatrI, trishTup and jagati. This mantram is: gAyatreNa tvA cchandasA parigrhNAmi traishTubhena cchandasA parigrhNAmi jAgatena tvA cchandasA parigrhNAmi sukshmA cAsi SivA cAsi syonA cAsi sushadA cAsyUrjasvatI cAsi payasvatI ca --- Yajur Vedam I.27 VedAs speak at length about flora and fauna at many places. Speaking of flora, the VedAs salute the Lord as Vanaspati, the Master of Forests and plants (atharva Vedam III.8), the food grains, the cereals, the creepers, the fruit bearing trees and non-fruit bearing trees, the medicinal herbs (oushadis). SrI Dhanvantari bhagavAn - Lord of the Oushadi-s Thanks: www.exoticindiaart.com [[P20]] aayarpAdi girls waking up Nappinnai (thanks: www.desikan.com) [[P21]] The connection between the previous nILA sUkta mantram focusing on the panca prANAs and the abundant food stuffs from the flora (cereals, grains, medicinal herbs) and their utilization for higher goals is seen in another yajur veda Mantram ( I.20): dhAnyamasi dhinuhi devAn prANAya tvA dAnAya tvA vyAnAya tvA dIrgamanu prasitimAyushe dhAm devo va: savitA hiraNyapANi: prati grbNAtyacchidreNa pANinA cakshuse tvA mahInAm payo’asi
+
+Meaning:  
+
+“The foodstuffs and water purified by the performance of yaj~nA strengthen the body and sense organs. May we resort to yaj~nA for sound health, for activities, for vitality, for long life full of happiness and prosperity. The glorious creator and emancipator of Universe, through His perfect Omnipresence, blesses us for dissemination of true sublime knowledge”.
+
+</details>

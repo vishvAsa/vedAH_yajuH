@@ -56,3 +56,14 @@ title = "07 अनन्तम् अव्ययङ्"
 तच् च हृदय-शब्द-वाच्यम्।  
 लौकिकं पद्मम् ऊर्ध्वाभिमुखं हृदयपद्मं त्व् **अधोमुखम्** इति विशेषः।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P21]] अनन्तमव्ययं कवि ~ समुद्रेऽन्तं विश्वशम्भुवम्।  
+पद्मकोशप्रतीकाश~ हृदयं चाप्यधोमुखम्॥  
+anantamavyayam kavigum samudrentam viSvaSambhuvam ।  
+padmakoSapratIkAsagum hrdayam cApyadhomukham ॥ 6 ॥  
+
+Comments on the first pAdam of mantram 6: SrIman nArAyaNan is saluted as anantam (infinite), kavi (the Omniscient), samudrentam (one with His abode in the Ocean as KshIrAbdhi nAthan), viSva Sambhuvan (the inner controller of Sambhu, Sivan). There is the usage of a rare word here: “avyayam”. This word of salutation for SrIman nArAyaNa means “imperishable (that which is not liable to change)”. This noun of “avyaya:” for SrIman nArAyaNan salutes His undecaying, immutable nature. There is another meaning for “avyaya:” - 13th nAmA of SrI VishNu sahasra nAmam by Swamy ParASara BhaTTar based on the derivation from the verb “na vIyate” (not to turn away). It means Our Lord, SrIman nArAyaNan is the One [[P22]] who does not return the mukta jIvans back to samsAra maNDalam (na ca punarAvartate).
+
+</details>

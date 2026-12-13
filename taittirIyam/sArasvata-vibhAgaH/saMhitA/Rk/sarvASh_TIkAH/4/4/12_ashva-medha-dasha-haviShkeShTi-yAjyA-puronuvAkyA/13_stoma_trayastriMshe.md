@@ -114,3 +114,15 @@ rich in ghee under the overlordship of Savitṛ, rich in milk, may the delight, 
 तथाविधा **नोऽभिगृणाह्य्** अस्मान् प्रति हितमुपदिश।   
 हे **सवितर्** इयम् **आशा** दिङ्नोऽस्मान्प्रति घृतवती बहुलघुसंपादिका **ऽऽधिपत्यैर्** अधिकपालनशक्तिभिर् योजयित्री **पयस्वती** क्षीरसंपादिका **रन्तिः** प्रीतिहेतुर् अस्तुः।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+घृतवती सवितराधिपत्त्यैः पयस्वती रन्तिराशानो अस्तु।  
+ghrtavatI savitarAdhipattyai:
+
+payasvatI rantirASAno astu ।  
+[[P16]] Meaning:  
+
+Oh Lord who creates and rules this world and its beings! May all the directions where I am, be filled with the abundance of ghee, milk and nourishing vastus and also become pleasant places where the kith and kin as well as friends are protected with (Your) power.
+
+</details>

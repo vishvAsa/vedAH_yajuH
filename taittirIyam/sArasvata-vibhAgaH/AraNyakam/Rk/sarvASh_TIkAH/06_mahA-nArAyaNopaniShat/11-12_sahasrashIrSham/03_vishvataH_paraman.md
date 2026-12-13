@@ -46,3 +46,19 @@ Purusa (Person) is all this; all beings are dependant upon him, who is better th
 
 विश्वतो जगतो जडवर्गात्परममुत्कृष्टम्। ऋग्भेदेन पुनरुक्तिपरिहारो द्रष्टव्यः। यद्वा स्तुतिरूपत्वादनेन रूपेण ध्यातव्यत्वाच्च नास्ति पुनरुक्तिदोषः।विनाशरहितत्वान्नित्यत्वम्। सर्वात्मकत्वाद्विश्वत्वम्। नारायणत्वं पूर्वमेवोक्तम्। पापस्याज्ञानस्य च हरणाद्धरित्वम्। यदिदं विश्वमिदानीमज्ञानदृष्ठ्या प्रदृश्यते तत्सर्वं वस्तुतत्त्वदृष्ट्या पुरुषः परमात्मैव। स च परमात्मा तद्विश्वमुपजीवति स्वस्य व्यवहारार्थमाश्रयति।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+विश्वतः परमं नित्यं विश्वं नारायण~ हरिम्।  
+विश्वमेवेदं पुरुषस्तद्विश्वमुपजीवति॥  
+viSvata: paramam nityam viSvam nArAyaNagum harim ।  
+viSvamevedam purushastadviSvamupajIvati ॥ 2 ॥  
+Meaning:  
+
+SrIman nArAyaNan is the basis (AdhAram) for all created objects. He is superior to all vastus. He is eternal and is Adi madhyAnta rahitan. He removes the sins of all devotees and attracts them to Him. He is the antarAtmA for all. All what we see in this Universe are nothing but Him since all cetanAcetanams have Him as their substrate (AdhAram) and indweller.
+
+[[P12]] ‘The Indweller of All things in the Universe ‘ SrI PuNDareekAksha perumAL - tiruveLLarai (Thanks : www.thiruvarangam.com)
+
+[[P13]] Comments: SrIman nArAyaNan is “viSvata: paramam nityam” since He is the most Supreme and Eternal. He is this Universe and is the Hari nArAyaNan pervading it (viSvam nArAyaNagum harim). All this Universe is nothing but Purusha (viSvamevedam purusha:) since He is the indweller of all objects of the Universe. The upajIvyaupajIvi relationship between the Lord and His Universe is indicated by the words, “tadviSvamupajIvati”. The Universe has its jIvanam because of Him and therefore it is the upajIvi and SrIman nArAyaNan is the upajIvyam. The mantram points out that this Universe lives on account of the rakshakatvam of this Purushan. As praised by Arjuna in the battle-field, the Lord is the Supreme Being without beginning, middle and end (anAdimadhyAntan) with infinite might (ananta vIryan) with thousands of arms and mouths emitting burning fire that warms the whole Universe (GitA: 11.19). He pervades the interspaces between heaven and earth as well as all directions (dyAvAprthivyoridamantaram hi vyAptam tvayaikena diSaSca sarvA:). He has the Universe as His abode (jagannivAsan), the primal God (Adideva) and ancient person (purANa purushan) and the supreme resting place of the Universe (viSvasya param nidhAnam). There is none equal to You or greater to You in all the three worlds (na tvatsamo-astyabhydhika: kutoanyo, lokatraye api apratimaprabhAva?).
+
+</details>

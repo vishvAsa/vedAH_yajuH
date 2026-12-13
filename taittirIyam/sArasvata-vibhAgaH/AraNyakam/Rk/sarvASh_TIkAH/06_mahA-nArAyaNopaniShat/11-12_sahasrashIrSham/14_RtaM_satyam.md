@@ -54,3 +54,21 @@ ________________________
 याज्ञिक्यामुपनिषदि द्वादशोऽनुवाकः॥ १२॥
 ________________________
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+ऋत~ सत्यं परं ब्रह्म पुरुषं कृष्णपिङ्गळम्।  
+ऊर्ध्वरेतं विरूपाक्षं विश्वरूपाय वै नमः॥  
+rtagum satyam param brahma purusham krshNa pingaLam ।  
+Urdhvaretam virUpAksham viSvarUpAya vai nama: ॥ 13 ॥  
+Meaning:  
+
+Salutations to the Supreme Brahman (param brahma), the all pervasive sarva gata vibhu (rtagum) , the changeless nirvikAran (satyam) and who has the cosmic form (viSvarUpam). He has eyes that have different functions [[P29]] (virUpAkshan). One eye is like the scorching fire (vahni sankAsam) for the enemies of His bhAgavatAs and the other is like the cool Moon (tuhina sannibam) regarding His bhaktAs. He has risen above all changes (Urdhvareta nirvikAra purushan). The hue of this Purushan is a blend of dark blue and gold. The dark blue color is that of the Lord and the golden hue is from that of His PirATTi, the HiraNya varNai. This blended color is described as “krshNa pingaLam”. Upanishad BhAshyakArar quotes a passage from YogArNava text to salute the KrshNa pingaLa color of the Lord: namasye paramAnanda vapusham krshNapingaLam nArAyaNam jagannAtham vasudevamanAmayam “krshNa pingaLam” - SrI sampathkumarar with ubhaya nAccimArs - Melkote (Thanks: SrI Shreekrishna Akilesh)
+
+Comments: This ParamAtmA pervades in all directions (vibhu:). He is changeless unlike others who undergo changes in names and forms. He is therefore an avikAran [[P30]] (Urdhvaretas) . He is superior to every one. He is sarva vyApi. He has ananta KalyANa guNams. He has two hues blended in to one like the color of the neck region of a peacock (krshNa pingaLam); His own natural hue is dark and His PirATTi’s hue is golden yellow and they are blended in to one hybrid hue. He is the grantor of the highest PurushArtham of Mukti. He is the lofty hill of valour. He has the eyes which have different functions; one is cool and pleasing to welcome His bhaktAs, the other is fierce and frightening to punish the virodhis of His bhAgavatAs befitting His name as virUpAkshan. Those eyes look like the dawn, when Candran and sUryan arise at the same time. aDiyEn prostrates before this sarvAntaryAmi.
+
+‘aDiyEn prostrates before the sarvAntaryAmi’
+
+tiruvaDi-s of SrI Sampathkumarar of Melkote Thanks : SrI Shreekrishna Akilesh
+
+</details>

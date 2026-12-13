@@ -45,3 +45,59 @@ Prajāpati moves in the womb of the creation; he becomes born in various forms, 
 
 ब्रह्माण्डरूपे गर्भेऽन्तर्मध्ये प्रजापतिर्विग्रहवान्भूत्वा चरति । स च वास्तवेन रूपेण सत्यं ज्ञानमनन्तं ब्रह्मेत्यादिश्रुत्या प्रतिपादनादजायमान एव तथाऽपि मायिकेन रूपेण बहुधा स्थावरजङ्गमादिबहुप्रकारो विशेषेण जायते । तस्य प्रजापतेर्योनिं जगत्कारणरूपं वास्तवं स्वरूपं धीरा धैर्यवन्तो योगेन निरुद्धेन्द्रिया महात्मानो जानन्ति । वेधसो विधातारः सृष्टिकर्तारस्तमेवोपास्य मरीचीनां मरीच्यत्रिप्रमुखानां(णां) महर्षीणां पदं जगदुत्पादकत्वलक्षणमिच्छन्ति ।
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P31]] The LORD DWELLS WITHIN (antaryAmin)
+
+pra-JA-pa -tish-cha-ra-ti gar-bhE
+
+an-ta-ha ।  
+
+a-JA-ya -mA-nO
+
+ba-hu-dhA vi-JA-ya-tE ।  
+
+tas-ya dhee-rAH pa-ri -JA-nan-ti yO-nim-m~
+
+।  
+
+ma-ree -chee-nAm pa-da-mi -chcHan-ti vE-dha-sa
+
+-ha॥ 21॥  
+
+pra-JA-pa-tih (as procreator)
+
+cha-ra-ti (lives, moves)
+
+gar-bhE (in the womb)
+
+an-ta-ha (inside) ।  
+
+a-JA-ya-mA-nah (unborn)
+
+ba-hu-dhA (in many ways)
+
+vi-JA-ya-tE (appears) ।  
+
+tas-ya (his)
+
+dhee-rAh (wise)
+
+pa-ri-JA-nan-ti (understand)
+
+yO-nim (as the route cause or primary source) ।  
+
+ma-ree-chee-nAm (mareechi and alike)
+
+pa-dam (state or positions)
+
+i-chcHa-nti (desirous)
+
+vE-dha-sa-ha (daxa brahma and other subsequent creators) ॥ 21॥  
+
+He dwells in every womb. Himself unborn, yet giving birth to all. The aspirers of the exalted state of mareechi and other ancient sages realize puruSHa as the source.
+
+(Mantra 21)
+
+</details>
