@@ -683,12 +683,13 @@ vidádhat ← √dhā- 1 (root)
 वि᳓श्वान्य् अन्यो᳓ भु᳓वना विच᳓ष्ट ऋतूँ᳓र् अन्यो᳓ विद᳓धज् जायते पु᳓नः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पू॑र्वाप॒रं च॑रतो मा॒ययै॒तौ शिशू॒ क्रीड॑न्तौ॒ परि॑ यातोऽर्ण॒वम्।  
-विश्वा॒न्यो भुव॑ना वि॒चष्ट॑ ऋ॒तूँर॒न्यो वि॒दध॑ज्जायसे॒ नवः॑ ॥  
-पू॑र्वाप॒रंच॑रतो मा॒ययैतौ शिशू॒ क्रीड॑न्तौ॒ परि॑ यातोऽर्ण॒वम्।  
-विश्वा॒न्यो भुव॑नावि॒चष्ट॑ ऋ॒तूँर॒न्यो वि॒दध॑ज्जायसे॒ नवः॑ ॥
+पूर्वापरं᳓ चरतो मय᳓यैतौ᳓ शि᳓शू क्री᳓डन्तौ प᳓रि यातो ऽर्णव᳓म् ।  
+वि᳓श्वान्यो᳓ भु᳓वना विच᳓ष्ट ऋतूँ᳓र् अन्यो᳓ विद᳓धज् जायसे न᳓वः ॥
+
+पूर्वापरं᳓ चरतो मायै᳓तौ᳓ शि᳓शू क्री᳓डन्तौ प᳓रि यातो ऽर्णव᳓म् ।  
+वि᳓श्वान्यो᳓ भु᳓वना विच᳓ष्ट ऋतूं᳓र् अन्यो᳓ विद᳓धज् जायसे न᳓वः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -993,12 +994,12 @@ Bald voraus, bald hinterdrein wandeln abwechselnd diese beiden durch ein Kunstst
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. These two move on one after the other by magic (*māyā́*); two playing  
 young ones (*śíśu*), they go about the sea; the one looks abroad upon  
 all beings; thou, the other, disposing the seasons art born new.
 
-###### Notes
+**Notes**
   
   
   
@@ -1016,12 +1017,12 @@ the thrice occurring haplography, *víśvānyó* for *víśvānyanyó*, cf. iv.
 5. 5, note.⌋ Too irregular (11 + 12: 9 + 12 = 44) to be passed simply as  
 *triṣṭubh*. ⌊The other texts suggest the true rectification of the meter  
 of **c**.⌋  
-###### Translation
+**Translation**
 23. These two move on one after the other by magic; two sporting young  
 ones go about the ocean; the one looks abroad upon all beings; thou, the  
 other, disposing the seasons art born new.
 
-###### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>
@@ -1684,10 +1685,10 @@ The waters are divine; the waters were indeed clarified butter; the waters bear 
 sharp is the sap of those that blend with sweetness, coming readily; may it come to me with breath and splendor!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॑ भ॒द्रा घृ॒तमिदाप॑ आसन्न॒ग्नीषोमौ॑ बिभ्र॒त्याप॒ इत्ताः।  
-ती॒व्रो रसो॑ मधु॒पृचा॑मरंग॒म आ मा॑ प्रा॒णेन॑ स॒ह वर्च॑सा गमेत् ॥
+आ᳓पो भद्रा᳓ घृत᳓म् इ᳓द् आ᳓प आसन्न् अग्नी᳓षो᳓मौ बिभ्रत्य् आ᳓प इ᳓त् ताः᳓ ।  
+तीव्रो᳓ र᳓सो मधुपृ᳓चाम् अरंगम᳓ आ᳓ मा प्राणे᳓न सह᳓ व᳓र्चसा गमेत् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -1748,8 +1749,9 @@ sharp is the sap of those that blend with sweetness, coming readily; may it come
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - आसुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-- अग्नी᳓षो᳓मावि᳓त्यग्नी᳓-सो᳓मौ
+- अग्नी᳓-सो᳓मौ (देवताद्वन्द्वे च पा॰ ६.२.१४१)
 - बिभ्रति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- प्र-अने᳓न (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - गन्
 </details>
 
@@ -1932,10 +1934,10 @@ Now indeed I see, or rather I hear; the noise, the voice of these [waters] comes
 I considered myself a partaker of nectar then, when I satisfied you, the golden-hued.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आदित्प॑श्याम्यु॒त वा॑ शृणो॒म्या मा॒ घोषो॑ गच्छति॒ वाङ्मा॑साम्।  
-मन्ये॑ भेजा॒नो अ॒मृत॑स्य॒ तर्हि॒ हिर॑ण्यवर्णा॒ अतृ॑पं य॒दा वः॑ ॥
+आ᳓द् इ᳓त् पश्याम्य् उत᳓ वा शृणोम्य् आ᳓ मा घो᳓षो गछति वा᳓ङ् मासाम् ।  
+म᳓न्ये भेजानो᳓ अमृ᳓तस्य त᳓र्हि हि᳓रण्यवर्णा अ᳓तृपं यदा᳓ वः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -2199,10 +2201,10 @@ ráṇāya ← ráṇa- (nominal stem)
 महे᳓ र᳓णाय च᳓क्षमे
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॒ हि ष्ठा म॑यो॒भुव॒स्ता न॑ ऊ॒र्जे द॑धातन।  
-म॒हे रणा॑य॒ चक्ष॑से ॥
+आ᳓पो हि᳓ ष्ठा᳓ मयोभु᳓वस् ता᳓ न ऊर्जे᳓ दधातन ।  
+महे᳓ र᳓णाय च᳓क्षसे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -6372,10 +6374,10 @@ utá ← utá (invariable)
 प्रा॒तर्भगं॑ पू॒षणं॒ ब्रह्म॑ण॒स्पतिं॑ प्रा॒तः सोम॑मु॒त रु॒द्रं हु॑वेम ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒तर॒ग्निं प्रा॒तरिन्द्रं॑ हवामहे प्रा॒तर्मि॒त्रावरु॑णा प्रा॒तर॒श्विना॑।  
-प्रा॒तर्भगं॑ पू॒षणं॒ ब्रह्म॑ण॒स्पतिं॑ प्रा॒तः सोम॑मु॒त रु॒द्रं ह॑वामहे ॥
+प्रात᳓र् अग्निं᳓ प्रात᳓र् इ᳓न्द्रम् हवामहे प्रात᳓र् मित्रा᳓व᳓रुणा प्रात᳓र् अश्वि᳓ना ।  
+प्रात᳓र् भ᳓गं पूष᳓णं ब्र᳓ह्मणस् प᳓तिं प्रातः᳓ सो᳓मम् उत᳓ रुद्रं᳓ हवामहे ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -6698,12 +6700,12 @@ Am Morgen rufen wir Agni, am Morgen Indra, am Morgen Mitra und Varuna, am Morgen
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. Early (*prātár*) do we call Agni, early Indra, early  
 Mitra-and-Varuṇa, early the (two) Aśvins, early Bhaga, Pūshan,  
 Brahmaṇaspati, early Soma and Rudra do we call.
 
-###### Notes
+**Notes**
 The other texts, and Ppp. with them, read at the end of **d** *huvema*.
 </details>
 
@@ -6896,10 +6898,10 @@ yám ← yá- (pronoun)
 आ॒ध्रश्चि॒द्यं मन्य॑मानस्तु॒रश्चि॒द् राजा॑ चि॒द्यं भगं॑ भ॒क्षीत्याह॑ ॥३५ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॑त॒र्जितं॒ भग॑मु॒ग्रं ह॑वामहे व॒यं पु॒त्रमदि॑ते॒र्यो वि॑ध॒र्ता।  
-आ॒ध्रश्चि॒द्यं मन्य॑मानस्तु॒रश्चि॒द्राजा॑ चि॒द्यं भगं॑ भ॒क्षीत्याह॑ ॥
+प्रातर्जि᳓तं भ᳓गम् उग्र᳓म् हवामहे वयं᳓ पुत्र᳓म् अ᳓दितेर् यो᳓ विधर्ता᳓ ।  
+आध्र᳓श् चिद् यं᳓ म᳓न्यमानस् तुर᳓श् चिद् रा᳓जा चिद् यं᳓ भ᳓गं भक्षी᳓त्य् आ᳓ह ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -6937,6 +6939,11 @@ yám ← yá- (pronoun)
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 प्रा॒त॒र्जित॒मिति॑ प्रातः॒ऽजित॑म्। भग॑म्। उ॒ग्रम्। हु॒वे॒म॒। व॒यम्। पु॒त्रम्। अदि॑तेः। यः। वि॒ध॒र्त्तेति॑ विऽध॒र्त्ता। आ॒ध्रः। चि॒त्। यम्। मन्य॑मानः। तु॒रः। चि॒त्। राजा॑। चि॒त्। यम्। भग॑म्। भ॒क्षि॒। इति॑। आह॑। ३५।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- वि-धर्त्ता᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (तृच् प्रत्ययस्वरः पा॰ ३.१.३))
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>
@@ -7303,13 +7310,13 @@ Bhaga, den mächtigen Sieger am Morgen, wollen wir rufen, der Aditi Sohn, der de
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 2. The early-conquering formidable Bhaga do we call, the son of Aditi  
 who is disposer (*vidhartár*), to whom every one that thinks himself  
 weak \[or\] strong, ⌊to whom even the king⌋ says: "apportion \[me\] a  
 portion."
 
-###### Notes
+**Notes**
 *Bhakṣi* in **d** might also be 1st sing. mid. of the *s*-aorist, 'may I  
 obtain' (so Weber, etc.); the comm. explains it both ways. Again all the  
 other texts, including Ppp., have *huvema* for *havāmahe* in **a**; the  
@@ -7519,10 +7526,10 @@ syāma ← √as- 1 (root)
 भग॒ प्र नृभि॑र्नृ॒वन्त॑स्स्याम ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भग॒ प्रणे॑त॒र्भग॒ सत्य॑राधो॒ भगे॒मां धिय॒मुद॑वा॒ दद॑न्नः।  
-भग॒ प्र णो॑ जनय॒ गोभि॒रश्वै॒र्भग॒ प्र नृभि॑र्नृ॒वन्तः॑ स्याम ॥
+भ᳓ग प्र᳓णेतर् भ᳓ग स᳓त्यराधो भ᳓गेमां᳓ धि᳓यम् उ᳓द् अवा द᳓दन् नः ।  
+भ᳓ग प्र᳓ णो जनय गो᳓भिर् अ᳓श्वैर् भ᳓ग प्र᳓ नृ᳓भिर् नृव᳓न्तः स्याम ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -7876,12 +7883,12 @@ Bhaga, du Führer, Bhaga, du wahrhaft Belohnender, Bhaga, nimm dieses Gebet gut 
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 3. O Bhaga, conductor, Bhaga, thou of true bestowal, Bhaga, help upward  
 this prayer (*dhī́*), giving to us; O Bhaga, cause us to multiply with  
 kine, with horses, O Bhaga, with men,—rich in men may we be.
 
-###### Notes
+**Notes**
 In this verse AV. and RV. agree throughout; TB. reads *ava* with  
 unlengthened final in **b**, and VS. no with unlingualized nasal in  
 **c**.
@@ -8063,10 +8070,10 @@ vayám ← ahám (pronoun)
 उ॒तोदि॑ता मघव॒न्त्सूर्य॑स्य व॒यं दे॒वानां॑ सुम॒तौ स्या॑म ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒तेदानीं॒ भग॑वन्तः स्यामो॒त प्र॑पि॒त्व उ॒त मध्ये॒ अह्ना॑म्।  
-उ॒तोदि॑तौ मघव॒न्त्सूर्य॑स्य व॒यं दे॒वानां॑ सुम॒तौ स्या॑म ॥
+उते᳓दा᳓नीं भ᳓गवन्तः स्यामोत᳓ प्रपित्व᳓ उत᳓ म᳓ध्ये अ᳓ह्नाम् ।  
+उतो᳓दितौ मघवन्त् सू᳓र्यस्य वयं᳓ देवा᳓नां सुमतौ᳓ स्याम ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -8127,7 +8134,6 @@ vayám ← ahám (pronoun)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
-- मघवन्नि᳓ति मघ-वन्
 - सू᳓र्य्यस्य
 </details>
 
@@ -8423,12 +8429,12 @@ Und zu dieser Stunde möchten wir glücklich sein und im Vorrücken der Sonne un
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 4. Both now may we be fortunate (*bhágavant*), and in the advance (?  
 *prapitvá*) and in the middle of the days; and, O bounteous one, at the  
 up-going of the sun, may we be in the favor of the gods.
 
-###### Notes
+**Notes**
 As to the difficult word *prapitvá*, see Bloomfield, JAOS. xvi. 24 ff.;  
 "up-going" is probably here 'out-going, disappearance'; the comm.  
 renders *prapitvé* by *sāyāhne;* his understanding of *úditāu* is lost  
@@ -8633,10 +8639,10 @@ sá ← sá- ~ tá- (pronoun)
 तन्त्वा॑ भग॒ सर्व॒ इज्जो॑हवीमि॒ स नो॑ भग पुरए॒ता भ॑वे॒ह ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भग॑ ए॒व भग॑वाँ अस्तु दे॒वस्तेना॑ व॒यं भग॑वन्तः स्याम।  
-तं त्वा॑ भग॒ सर्व॒ इज्जो॑हवीमि॒ स नो॑ भग पुरए॒ता भ॑वे॒ह ॥
+भ᳓ग एव᳓ भ᳓गवाँ अस्तु देव᳓स् ते᳓ना वयं᳓ भ᳓गवन्तः स्याम ।  
+तं᳓ त्वा भग स᳓र्व इ᳓ज् जोहवीमि स᳓ नो भग पुरएता᳓ भवेह᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -9021,12 +9027,12 @@ Bhaga allein muß der Glückbringer sein, ihr Götter. Durch ihn möchten wir gl
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 5. Let the god Bhaga himself be fortunate; through him may we be  
 fortunate; on thee here, Bhaga, do I call entire; do thou, O Bhaga, be  
 our forerunner here.
 
-###### Notes
+**Notes**
 RV. (with VS. and TB.) leaves the final of *téna* unlengthened at  
 beginning of **b**; and RV. and VS. make the sense of **c** better by  
 reading *johavīti;* all the three have at the end of **a** the voc.  
@@ -9215,10 +9221,10 @@ vājínaḥ ← vājín- (nominal stem)
 अ॒र्वा॒ची॒नं व॑सु॒विदं॒ भगं॑ नो॒ रथ॑मि॒वाश्वा॑ वा॒जिन॒ आ व॑हन्तु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सम॑ध्व॒रायो॒षसो॑ नमन्त दधि॒क्रावे॑व॒ शुच॑ये प॒दाय॑।  
-अ॑र्वाची॒नं व॑सु॒विदं॒ भगं॑ मे॒ रथ॑मि॒वाश्वा॑ वा॒जिन॒ आ व॑हन्तु ॥
+स᳓म् अध्वरा᳓योष᳓सो नमन्त दधिक्रा᳓वेव शु᳓चये पदा᳓य ।  
+अर्वाचीनं᳓ वसुवि᳓दं भ᳓गं मे र᳓थम् इवा᳓श्वा वाजि᳓न आ᳓ वहन्तु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -9250,6 +9256,11 @@ vājínaḥ ← vājín- (nominal stem)
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 सम्। अ॒ध्व॒राय॑। उ॒षसः॑। न॒म॒न्त॒। द॒धि॒क्रावे॒वेति॑ दधि॒ऽक्रावा॑ऽइव। शुच॑ये। प॒दाय॑। अ॒र्वा॒ची॒नम्। व॒सु॒विद॒मिति॑ वसु॒ऽविद॑म्। भग॑म्। नः॒। रथ॑मि॒वेति॒ रथ॑म्ऽइव। अश्वाः॑। वाजिनः॑। आ। व॒ह॒न्तु॒। ३९।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- दधि-क्रा᳓वा-इव
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>
@@ -9542,13 +9553,13 @@ Dem Opfer sollen die Morgenröten geneigt sein, wie Dadhikravan der reinen Opfer
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 6. The dawns submit themselves (? *sam-nam*) to the sacrifice  
 (*adhvará*), as Dadhikrāvan to the bright place; hitherward let them  
 convey for me Bhaga, acquirer of good things, as vigorous (*vājín*)  
 horses a chariot.
 
-###### Notes
+**Notes**
 All the other texts, including Ppp., read *nas* instead of *me* at end  
 of **c**. The comm. renders *sáṁ namanta* by *saṁ gacchantām*, calls  
 *dadhikrāvan* a horse's name, and explains the action of the obscure  

@@ -252,16 +252,16 @@ verily he has the divine glory among the gods, the human glory among men.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/047_dIrghAyuH_prAptiH/01_agniH_prAtaHsavane.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let Agni at the morning libation (*sávana*) protect us, he that  
 belongs to all men (*vāiśvānará*), all-maker, all-wealful; let him, the  
 purifier, set us in property (*dráviṇa*); may we be long-lived, provided  
 with draughts.
 
-##### Notes
+###### Notes
 Ppp. ends **b** with *pathikṛd viśvakṛṣṭiḥ*, and TS. has *mahinā́*, KśS.  
 (ix. 3. 21) *mahīnām*, and MS. (i. 3. 36) *viśvaśrī́s*, for *viśvakṛ́t;*  
 all have *dráviṇam* (for *-ṇe*) in **c**; and MS. reads *prātáḥ sávanāt*  
@@ -295,10 +295,10 @@ May he, the purifier, grant us wealth [1];
 May we that share the draught be long-lived.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निः प्रा॑तःसव॒ने पा॑त्व॒स्मान्वै॑श्वान॒रो वि॑श्व॒कृद्वि॒श्वशं॑भूः।  
-स नः॑ पाव॒को द्रवि॑णे दधा॒त्वायु॑ष्मन्तः स॒हभ॑क्षाः स्याम ॥
+अग्निः᳓ प्रातःसवने᳓ पात्व् अस्मा᳓न् वैश्वानरो᳓ विश्वकृ᳓द् विश्व᳓शंभूः ।  
+स᳓ नः पावको᳓ द्र᳓विणे दधात्व् आ᳓युष्मन्तः सह᳓भक्षाः स्याम ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -485,15 +485,15 @@ May we that share the draught be long-lived.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/047_dIrghAyuH_prAptiH/02_vishve_devA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. May all the gods, the Maruts, Indra, not leave us at this second  
 libation; long-lived, speaking what is dear to them, may we be in the  
 favor of the gods.
 
-##### Notes
+###### Notes
 Neither Ppp. nor TS. nor KśS. (ix. 14. 17) have any variant in this  
 verse.
 </details>
@@ -511,10 +511,10 @@ Long-lived, speaking what is pleasing to them,
 May we enjoy the favour of the gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्वे॑ दे॒वा म॒रुत॒ इन्द्रो॑ अ॒स्मान॒स्मिन्द्वि॒तीये॒ सव॑ने॒ न ज॑ह्युः।  
-आयु॑ष्मन्तः प्रि॒यमे॑षां॒ वद॑न्तो व॒यं दे॒वानां॑ सुम॒तौ स्या॑म ॥
+वि᳓श्वे देवा᳓ मरु᳓त इ᳓न्द्रो अस्मा᳓न् अस्मि᳓न् द्विती᳓ये स᳓वने न᳓ जह्युः ।  
+आ᳓युष्मन्तः प्रिय᳓म् एषां व᳓दन्तो वयं᳓ देवा᳓नां सुमतौ᳓ स्याम ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -605,15 +605,15 @@ May we enjoy the favour of the gods.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/047_dIrghAyuH_prAptiH/03_idaM_tRtIyam.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. This third libation \[is\] of the poets (*kaví*), who rightfully  
 (*ṛténa*) sent out the bowl; let those Sāudhanvanas, who have attained  
 heaven, conduct our happy-offering unto what is better.
 
-##### Notes
+###### Notes
 That is (**a**), of the Ribhus, one of whose merits, leading to the  
 conferral of immortality upon them, was their service to the ceremonial  
 in connection with the libational bowl, which they made four. ⌊For this  
@@ -643,10 +643,10 @@ This is the third pressing of the poets, who stirred the goblet with truth;
 may the sons of Sudhanvan, having attained immortality, well-sacrificed, lead us to greater welfare!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं तृ॒तीयं॒ सव॑नं कवी॒नामृ॒तेन॒ ये च॑म॒समैर॑यन्त।  
-ते सौ॑धन्व॒नाः स्व᳡रानशा॒नाः स्वि᳡ष्टिं नो अ॒भि वस्यो॑ नयन्तु ॥
+इदं᳓ तृती᳓यं स᳓वनं कवीना᳓म् ऋते᳓न ये᳓ चमस᳓म् ऐ᳓रयन्त ।  
+ते᳓ सौधन्वनाः᳓ स्व᳙र् आनशानाः᳓ स्वि᳙ष्टिं नो अभि᳓ व᳓स्यो नयन्तु ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

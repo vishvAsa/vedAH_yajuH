@@ -23,7 +23,7 @@ unicode_script: devanagari
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/01_samiddho_adya.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इध्मः समिद्धोग्निर्वा
@@ -114,10 +114,10 @@ tvám ← tvám (pronoun)
 आ च॒ वह॑ मित्रमहश्चिकि॒त्वान्त्वं दू॒तः क॒विर॑सि॒ प्रचे॑ताः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समि॑द्धो अ॒द्य मनु॑षो दुरो॒णे दे॒वो दे॒वान्य॑जसि जातवेदः।  
-आ च॒ वह॑ मित्रमहश्चिकि॒त्वान्त्वं दू॒तः क॒विर॑सि॒ प्रचे॑ताः ॥
+स᳓मिद्धो अद्य᳓ म᳓नुषो दुरोणे᳓ देवो᳓ देवा᳓न् यजसि जातवेदः ।  
+आ᳓ च व᳓ह मित्रमहश् चिकित्वा᳓न् त्वं᳓ दूतः᳓ कवि᳓र् असि प्र᳓चेताः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -519,13 +519,13 @@ Heute in des Menschen Behausung entzündet, opferst du, der Gott, den Göttern, 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Kindled this day in the home of man (*mánus*), thou, a god, O  
 Jātavedas, dost sacrifice to the gods; and do thou bring \[them\],  
 understanding it, O thou of friendly might; thou art a forethoughtful  
 messenger, poet.
 
-##### Notes
+**Notes**
 The only variant in this verse is that MS. omits the peculiar and  
 problematic accent of *váha* in **c**.
 </details>
@@ -599,7 +599,7 @@ Entflammt als Gott im Haus des Menschen heute, o Wesenkenner, opferst du den Gö
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/02_tanUnapAtpatha_Rtasya.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - तनूनपात्
@@ -690,10 +690,10 @@ naḥ ← ahám (pronoun)
 मन्मा॑नि धी॒भिरु॒त य॒ज्ञमृ॒न्धन्दे॑व॒त्रा च॑ कृणुह्यध्व॒रं नः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तनू॑नपात्प॒थ ऋ॒तस्य॒ याना॒न्मध्वा॑ सम॒ञ्जन्त्स्व॑दया सुजिह्व।  
-मन्मा॑नि धी॒भिरु॒त य॒ज्ञमृ॒न्धन्दे॑व॒त्रा च॑ कृणुह्यध्व॒रं नः॑ ॥
+त᳓नूनपात् पथ᳓ ऋत᳓स्य या᳓नान् म᳓ध्वा समञ्ज᳓न्त् स्वदया सुजिह्व ।  
+म᳓न्मानि धीभि᳓र् उत᳓ यज्ञ᳓म् ऋन्ध᳓न् देवत्रा᳓ च कृणुह्य् अध्वर᳓म् नः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -748,19 +748,9 @@ naḥ ← ahám (pronoun)
 तनू॑नपा॒दिति॒ तनू॑ऽनपात्। प॒थः। ऋ॒तस्य॑। याना॑न्। मध्वा॑। स॒म॒ञ्जन्निति॑ सम्ऽअ॒ञ्जन्। स्व॒द॒य॒। सु॒जि॒ह्वेति॑ सुऽजिह्व। मन्मा॑नि। धी॒भिः। उ॒त। य॒ज्ञम्। ऋ॒न्धन्। दे॒व॒त्रेति॑ देव॒ऽत्रा। च॒। कृ॒णु॒हि॒। अ॒ध्व॒रम्। नः॒। २६।
 </details>
 
-<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
-
-- त᳓नूनपादि᳓ति त᳓नू-नपात्
-</details>
-
 <details><summary>पदपाठः - काण्वः</summary>
 
 तनू॑नपा॒दिति॒ तनू॑ऽनपात्। प॒थः। ऋ॒तस्य॑। याना॑न्। मध्वा॑। स॒म॒ञ्जन्निति॑ सम्ऽअ॒ञ्जन्। स्व॒द॒य॒। सु॒जि॒ह्वेति॑ सुऽजिह्व। मन्मा॑नि। धी॒भिः। उ॒त। य॒ज्ञम्। ऋ॒न्धन्। दे॒व॒त्रेति॑ देव॒ऽत्रा। च॒। कृ॒णु॒हि॒। अ॒ध्व॒रम्। नः॒। २।
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
-
-- त᳓नूनपादि᳓ति त᳓नू-नपात्
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
@@ -1116,14 +1106,14 @@ Tanunapat! Die gangbaren Wege der Ordnung mit Honig salbend mache das Opfer schm
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. O Tanūnapāt (son of thyself?), do thou, anointing with honey  
 (*mádhu*) the roads that go to righteousness (*ṛtá*), sweeten them, O  
 well-tongued one; prospering (*ṛdh*) with prayers (did) the devotions  
 (*mánman*) and the sacrifice, put (*kṛ*) thou also among the gods our  
 service (*adhvará*).
 
-##### Notes
+**Notes**
 The mss. accent, without assignable reason, *svadáyā* in **b**, but the  
 edition emends to *svadayā*, in agreement with the other texts.  
   
@@ -1770,10 +1760,10 @@ yakṣi ← √yaj- (root)
 त्वं दे॒वाना॑मसि यह्व॒ होता॒ स ए॑नान्यक्षीषि॒तो यजी॑यान् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒जुह्वा॑न॒ ईड्यो॒ वन्द्य॒श्चा या॑ह्यग्ने॒ वसु॑भिः स॒जोषाः॑।  
-त्वं दे॒वाना॑मसि यह्व॒ होता॒ स ए॑नान्यक्षीषि॒तो यजी॑यान् ॥
+आजु᳓ह्वान ई᳓ड्यो ब᳓न्द्यश् चा᳓ याह्य् अग्ने व᳓सुभिः सजो᳓षाः ।  
+त्वं᳓ देवा᳓नाम् असि यह्व हो᳓ता स᳓ एनान् यक्षीषितो᳓ य᳓जीयान् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -1843,11 +1833,6 @@ yakṣi ← √yaj- (root)
 <details><summary>पदपाठः - काण्वः</summary>
 
 आ॒जुह्वा॑न॒। इत्या॒ऽजुह्वा॑नः। ईड्यः॑। वन्द्यः॑। च॒। आ। या॒हि॒। अ॒ग्ने॒। वसु॑भि॒रिति॒ वसु॑ऽभिः। स॒जोषा॒ इति॑ स॒ऽजोषाः॑। त्वम्। दे॒वाना॑म्। अ॒सि॒। य॒ह्व॒। होता॑। सः। ए॒ना॒न्। य॒क्षि॒। इ॒षि॒तः। यजी॑यान्। ४।
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
-
-- आजु᳓ह्वान
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -2158,13 +2143,13 @@ Mit Schmalz begossen, zu berufen und zu beloben, komm her, Agni, mit den Vasu´s
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 3. Making oblation do thou, O Agni, to be praised and to be greeted,  
 come in accord with the Vasus. Thou art invoker (*hótṛ*) of the gods, O  
 youthful one (? *yahvá*); do thou, sent forth, skilled sacrificer  
 (*yájīyaṅs*), sacrifice to them.
 
-###### Notes
+**Notes**
 *Ajúhvāna* in **a** is perhaps to be understood as passive (= *ā́huta*),  
 'receiving oblation.' There are no variants. The Anukr. absurdly calls  
 this verse a *pan̄kti*, because, by omitting resolutions of semivowels  
@@ -2227,7 +2212,7 @@ Verehrungswerth und flehenswerth, o Agni, komm her vereint den Göttern, du geru
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/04_prAchInaM_barhiH.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - बर्हिः
@@ -2315,10 +2300,10 @@ syonám ← syoná- (nominal stem)
 व्यु॑ प्रथते वित॒रं वरी॑यो दे॒वेभ्यो॒ अदि॑तये स्यो॒नम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒चीनं॑ ब॒र्हिः प्र॒दिशा॑ पृथि॒व्या वस्तो॑र॒स्या वृ॑ज्यते॒ अग्रे॒ अह्ना॑म्।  
-व्यु॑ प्रथते वित॒रं वरी॑यो दे॒वेभ्यो॒ अदि॑तये स्यो॒नम् ॥
+प्राची᳓नं बर्हिः᳓ प्रदि᳓शा पृथिव्या᳓ व᳓स्तोर् अस्या᳓ वृज्यते अ᳓ग्रे अ᳓ह्नाम् ।  
+व्य् उ᳙ प्रथते वितरं᳓ व᳓रीयो देवे᳓भ्यो अ᳓दितये स्योन᳓म् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -2359,7 +2344,7 @@ syonám ← syoná- (nominal stem)
 - अ᳓ग्रे (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अ᳓ह्नाम् (नब्विषयस्यानिसन्तस्य फि॰ २.३)
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - प्रथते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वि-तर᳓म् (समासस्य पा॰ ६.१.२२३)
 - व᳓रीयः (ईयसुन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
@@ -2380,7 +2365,7 @@ syonám ← syoná- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
-- ऊँ इ᳓त्यूँ
+- ऊँ
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -2391,7 +2376,6 @@ syonám ← syoná- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - ऊँ
-- इ᳓त्यूँ
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
@@ -2712,12 +2696,12 @@ Ostwärts wird das Barhis in der Richtung der Erde an diesem Morgen, bei Anbruch
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. The forward *barhís*, through the fore-region of the earth, is  
 wreathed on this dawn (*vástu*), at the beginning (*ágra*) of the days;  
 it spreads out abroad more widely, pleasant to the gods, to Aditi.
 
-##### Notes
+**Notes**
 'Forward' and 'fore-region,' i.e. 'eastward' and 'east.' All our mss.  
 read *vṛjyase* in **b**, but the edition makes the necessary emendation  
 to *-te*, in accordance with the four other texts, and the translation  
@@ -2784,7 +2768,7 @@ Man streut den Grassitz nach der Erde Osten an diesem Morgen bei des Tages Anbru
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/05_vyachasvatIrurviyA_vi.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - देवीर्द्वारः
@@ -2874,10 +2858,10 @@ suprāyaṇā́ḥ ← suprāyaṇá- (nominal stem)
 दे॒वेभ्यो॑ भवथ सुप्राय॒णाः ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्यच॑स्वतीरुर्वि॒या वि श्र॑यन्तां॒ पति॑भ्यो॒ न जन॑यः॒ शुम्भ॑मानाः।  
-देवी॑र्द्वारो बृह॒तीर्वि॑श्वमिन्वा दे॒वेभ्यो॑ भवत सुप्राय॒णाः ॥
+व्य᳓चस्वतीर् उर्विया᳓ वि᳓ श्रयन्तां प᳓तिभ्यो न᳓ ज᳓नयः शु᳓म्भमानाः ।  
+दे᳓वीर् द्वारो बृहती᳓र् विश्वमिन्वा देवे᳓भ्यो भवत सुप्रायणाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -2941,6 +2925,7 @@ suprāyaṇā́ḥ ← suprāyaṇá- (nominal stem)
 
 - द्वा᳓रः (आमन्त्रितम् आद्युदात्तम्, पा॰ ६.१.१९८)
 - सुप्रायणाः᳓
+- सु-प्रायनाः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -3252,12 +3237,12 @@ Die Geräumigen sollen sich weit auftun wie die Frauen, die sich schön machen, 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. Expansive let them open (*vi-śri*) widely, like wives adorned for  
 their husbands; ye great, divine, all-furthering doors, be ye favorable  
 to the advance of the gods.
 
-##### Notes
+**Notes**
 Our *pada*-text divides the last word as *su-prāyanā́ḥ,* while the RV.  
 *pada* has *supra-ayanā́ḥ;* the meter appears to indicate that  
 *suprayāṇā́ḥ* is the true original reading.
@@ -3318,7 +3303,7 @@ Die Götterthore mögen weit sich öffnen, so wie geschmückte Frauen ihren Gatt
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/06_A_suShvayantI.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - उषासानक्ता
@@ -3423,10 +3408,10 @@ dádhāne ← √dhā- 1 (root)
 दिव्ये᳓ यो᳓षणे बृहती᳓ सुरुक्मे᳓ अ᳓धि श्रि᳓यँ शुक्रपि᳓शं द᳓धाने
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ सु॒ष्वय॑न्ती यज॒ते उ॒पाके॑ उ॒षासा॒नक्ता॑ सदतां॒ नि योनौ॑।  
-दि॒व्ये योष॑णे बृह॒ती सु॑रु॒क्मे अधि॒ श्रियं॑ शुक्र॒पिशं॒ दधा॑ने ॥
+आ᳓ सुष्व᳓यन्ती यजते᳓ उपा᳓के उषा᳓सान᳓क्ता सदतां नि᳓ यो᳓नौ ।  
+दिव्ये᳓ यो᳓षणे बृहती᳓ सुरुक्मे᳓ अ᳓धि श्रि᳓यं शुक्रपि᳓शं द᳓धाने ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3788,12 +3773,12 @@ Es sollen die beiden opferwürdigen, fruchtbaren, die benachbarten Morgen und Na
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6. Let Dawn and Night, dripping (? *suṣvay-*), worshipful, close, sit  
 down here in the lair (*yóni*)—the two heavenly, great, well-shining  
 women, putting on beauty (*śrī́*) with bright adornment.
 
-##### Notes
+**Notes**
 The other texts differ from ours only by accenting *úpāke*. ⌊The comment  
 to Prāt, ii. 91 cites *suṣvay* as a case of reduplication; and BR. vii.  
 1142 connect it with *su* 'impel.' But see Weber.—He renders *ā́* by  
@@ -3853,7 +3838,7 @@ Die eng verbundnen hehren Nacht und Morgen, sie mögen eilend auf den Platz sich
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/07_daivyA_hotArA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - दैव्यौ होतारौ प्रचेतसौ
@@ -3943,10 +3928,10 @@ pradíśā ← pradíś- (nominal stem)
 प्रा॒चीन॒ञ्ज्योति॑ᳶ प्र॒दिशा॑ दि॒शन्ता॑ ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दैव्या॒ होता॑रा प्रथ॒मा सु॒वाचा॒ मिमा॑ना य॒ज्ञं मनु॑षो॒ यज॑ध्यै।  
-प्र॑चो॒दय॑न्ता वि॒दथे॑षु का॒रू प्रा॒चीनं॒ ज्योतिः॑ प्र॒दिशा॑ दि॒शन्ता॑ ॥
+दै᳓व्या हो᳓तारा प्रथमा᳓ सुवा᳓चा मि᳓माना यज्ञं᳓ म᳓नुषो य᳓जध्यै ।  
+प्रचोद᳓यन्ता विद᳓थेषु कारू᳓ प्राची᳓नं ज्यो᳓तिः प्रदि᳓शा दिश᳓न्ता ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -4292,13 +4277,13 @@ Das erste göttliche Hotripaar, das beredte, das des Menschen Opfer ausrichtet, 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. The (two) invokers of the gods, first, well-voiced, shaping (*mā*)  
 the sacrifice for man (*mánus*) to sacrifice, urging forward at the  
 councils (*vidátha*) the (two) singers (*kārú*), pointing out forward  
 light through the fore-region.
 
-##### Notes
+**Notes**
 There are no variants. ⌊Griffith, after Mahīdhara, takes the "light" as  
 the *āhavanīya* fire.⌋
 </details>
@@ -4722,7 +4707,7 @@ Schnell komme Bhāratī zu unserm Opfer und Iḍā hier nach Menschen Art ersche
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/09_ya_ime.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - त्वष्टा
@@ -4813,10 +4798,10 @@ yakṣi ← √yaj- (root)
 तम॒द्य हो॑तरिषि॒तो यजी॑यान्दे॒वं त्वष्टा॑रमि॒ह य॑क्षि वि॒द्वान् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य इ॒मे द्यावा॑पृथि॒वी जनि॑त्री रू॒पैरपिं॑श॒द्भुव॑नानि॒ विश्वा॑।  
-तम॒द्य हो॑तरिषि॒तो यजी॑यान्दे॒वं त्वष्टा॑रमि॒ह य॑क्षि वि॒द्वान् ॥
+य᳓ इमे᳓ द्या᳓वापृथिवी᳓ ज᳓नित्री रूपै᳓र् अ᳓पिंशद् भु᳓वनानि वि᳓श्वा ।  
+त᳓म् अद्य᳓ होतर् इषितो᳓ य᳓जीयान् देवं᳓ त्व᳓ष्टारम् इह᳓ यक्षि विद्वा᳓न् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -4890,7 +4875,6 @@ yakṣi ← √yaj- (root)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
-- द्या᳓वापृथिवी᳓-इ᳓ति द्या᳓वापृथिवी᳓
 - अ᳓पिँशत् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.४.७१)
 </details>
 
@@ -4901,7 +4885,6 @@ yakṣi ← √yaj- (root)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- द्या᳓वापृथिवी᳓-इ᳓ति द्या᳓वापृथिवी᳓
 - अ᳓पिँशत् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.४.७१)
 </details>
 
@@ -5229,13 +5212,13 @@ Der diese beiden Erzeugerinnen, Himmel und Erde, alle Wesen mit ihren Formen gez
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 9. To him, god Tvashṭar, who adorned (*piś*) with forms these two  
 generatresses, heaven-and-earth, \[and\] all existences, do thou today,  
 O invoker, sent forth, skilled sacrificer, sacrifice here, understanding  
 it.
 
-##### Notes
+**Notes**
 There are no variants.
 </details>
 
@@ -5294,7 +5277,7 @@ Der Erd' und Himmel, diese beiden Mütter und alle Wesen schön mit Farben schm�
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/10_upAvasRja_tmanyA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वनस्पतिः
@@ -5384,10 +5367,10 @@ svádantu ← √svad- (root)
 स्वद॑न्तु ह॒व्यम्मधु॑ना घृ॒तेन॑ ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒पाव॑सृज॒ त्मन्या॑ सम॒ञ्जन्दे॒वानां॒ पाथ॑ ऋतु॒था ह॒वींषि॑।  
-वन॒स्पतिः॑ शमि॒ता दे॒वो अ॒ग्निः स्वद॑न्तु ह॒व्यं मधु॑ना घृ॒तेन॑ ॥
+उपा᳓वसृज त्म᳓न्या समञ्ज᳓न् देवा᳓नां पा᳓थ ऋतुथा᳓ हवीं᳓षि ।  
+व᳓नस्प᳓तिः शमिता᳓ देवो᳓ अग्निः᳓ स्व᳓दन्तु हव्यं᳓ म᳓धुना घृते᳓न ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -5760,13 +5743,13 @@ Entlasse freiwillig, sie salbend, pünktlich die Opferspenden in die Obhut der G
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 10. In thy way (? *tmányā*) anointing them, pour thou down upon  
 (*upa-ava-sṛj*) the track of the gods the oblations in due season; let  
 the forest-tree, the queller (*śamitár*), god Agni, relish (*svad*) the  
 oblation with honey, with ghee.
 
-##### Notes
+**Notes**
 'Forest-tree,' doubtless a big name for the sacrificial post. That the  
 'queller' is a separate personage is shown by the plural number of the  
 following verb. ⌊E. Sieg discusses *pā́thas*, Gurupūjakaumudī, 97 ff.;  
@@ -5835,7 +5818,7 @@ Nach deiner Art ergiess die Opfertränke der Ordnung nach der Götter Stätte sa
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/110/11_sadyo_jAto.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - स्वाहाकृतयः
@@ -5946,10 +5929,10 @@ svā́hākr̥tam ← svā́hākr̥ta- (nominal stem)
 अस्य᳓ हो᳓तुः प्रदि᳓श्यृत᳓स्य वाचि᳓ स्वा᳓हाकृतँ हवि᳓रदन्तु देवाः᳓
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒द्यो जा॒तो व्य॑मिमीत य॒ज्ञम॒ग्निर्दे॒वाना॑मभवत्पुरो॒गाः।  
-अ॒स्य होतुः॑ प्र॒शिष्यृ॒तस्य॑ वा॒चि स्वाहा॑कृतं ह॒विर॑दन्तु दे॒वाः ॥
+सद्यो᳓ जातो᳓ व्य् अ᳙मिमीत यज्ञ᳓म् अग्नि᳓र् देवा᳓नाम् अभवत् पुरोगाः᳓ ।  
+अस्य᳓ हो᳓तुः प्रशि᳓ष्य् ऋत᳓स्य वाचि᳓ स्वा᳓हाकृतं हवि᳓र् अदन्तु देवाः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

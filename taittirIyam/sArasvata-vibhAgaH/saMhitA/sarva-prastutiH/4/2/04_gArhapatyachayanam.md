@@ -2853,14 +2853,14 @@ Dem Beter schaff als Labung wunderreichen Besitz an Rindern fort und fort, o Agn
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/01_ayaM_te.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This is thy seasonable womb (*yóni*), whence born thou didst shine;  
 knowing it, O Agni, ascend thou; then increase our wealth.
 
-##### Notes
+###### Notes
 The verse is found in numerous other texts: besides RV. (iii. 29. 10),  
 in VS. (iii. 14 et al.), TS. (i. 5. 5² et al.), TB. (i. 2. 1¹⁶ et al.),  
 MS. (i. 5. 1 et al.), K. (vi. 9 et al.), Kap. (i. 16 et al.), JB. (i.  
@@ -2908,10 +2908,10 @@ knowing it, O Agni, mount it; then increase wealth for us!
 Then (he chants), "This is thy seasonal source (womb), born from which you shone forth. Knowing that, Oh! Agni! climb up (grow) and increase our wealth".
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं ते॒ योनि॑रृ॒त्वियो॒ यतो॑ जा॒तो अरो॑चथाः।  
-तं जा॒नन्न॑ग्न॒ आ रो॒हाथा॑ नो वर्धया र॒यिम् ॥
+अयं᳓ ते यो᳓निर् ऋत्वि᳓यो य᳓तो जातो᳓ अ᳓रोचथाः ।  
+तं᳓ जान᳓न्न् अग्न आ᳓ रोहा᳓धा नो वर्धय रयि᳓म् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

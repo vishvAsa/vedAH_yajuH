@@ -80,10 +80,10 @@ Placing in every house seven treasures,
 May your tongue move forth to the ghee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ना॑विष्णू॒ महि॒ तद्वां॑ महि॒त्वं पा॒थो घृ॒तस्य॒ गुह्य॑स्य॒ नाम॑।  
-दमे॑दमे स॒प्त रत्ना॒ दधा॑नौ॒ प्रति॑ वां जि॒ह्वा घृ॒तमा च॑रण्यात् ॥
+अ᳓ग्नाविष्णू म᳓हि त᳓द् वां महित्व᳓म् पाथो᳓ घृत᳓स्य गु᳓ह्यस्य ना᳓म ।  
+द᳓मेदमे सप्त᳓ र᳓त्ना द᳓धानौ प्र᳓ति वां जिह्वा᳓ घृत᳓म् आ᳓ चरण्यात् ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -161,7 +161,7 @@ May your tongue move forth to the ghee.
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
-- अ᳓ग्नाविष्णू इ᳓त्य᳓ग्ना-विष्णू
+- अ᳓ग्ना-विष्णू
 - वीत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - गु᳓ह्यानि
 - द᳓धाना
@@ -268,10 +268,10 @@ O Agni and Viṣṇu, great is your dear domain; enjoying the secret [portions] 
 Growing strong in house after house with good praise, toward you the tongue of ghee shall move.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ना॑विष्णू॒ महि॒ धाम॑ प्रि॒यं वां॑ वी॒थो घृ॒तस्य॒ गुह्या॑ जुषा॒णौ।  
-दमे॑दमे सुष्टु॒त्या वा॑वृधा॒नौ प्रति॑ वां जि॒ह्वा घृ॒तमुच्च॑रण्यात् ॥
+अ᳓ग्नाविष्णू म᳓हि धा᳓म प्रिय᳓म् वां वीथो᳓ घृत᳓स्य गु᳓ह्या जुषाणौ᳓ ।  
+द᳓मेदमे सुष्टुत्या᳓ वावृधानौ᳓ प्र᳓ति वां जिह्वा᳓ घृत᳓म् उ᳓च् चरण्यात् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -320,8 +320,9 @@ Growing strong in house after house with good praise, toward you the tongue of g
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
-- अ᳓ग्नाविष्णू इ᳓त्य᳓ग्ना-विष्णू
+- अ᳓ग्ना-विष्णू
 - जुषाणा᳓
+- सु-स्तुतीः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - वावृधाना᳓
 - चरण्येत्
 </details>
@@ -1423,10 +1424,10 @@ vayám ← ahám (pronoun)
 बृह॑स्पते सुप्र॒जा वी॒रव॑न्तो व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒वा पि॒त्रे वि॒श्वदे॑वाय॒ वृष्णे॑ य॒ज्ञैर्वि॑धेम॒ नम॑सा ह॒विर्भिः॑।  
-बृह॑स्पते सुप्र॒जा वी॒रव॑न्तो व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ॥
+एवा᳓ पित्रे᳓ विश्व᳓देवाय वृ᳓ष्णे यज्ञै᳓र् विधेम न᳓मसा हवि᳓र्भिः ।  
+बृ᳓हस्पते सुप्रजा᳓ वीर᳓वन्तो वयं᳓ स्याम प᳓तयो रयीणा᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1639,7 +1640,7 @@ O Br̥haspati, may we, possessed of good offspring and of heroes, be  lords of r
 </details>
 
 <div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/04/050/01-06.md">
-<details><summary><h2>01-06 ...{Loading}...</h2></summary>
+<details><summary><h6>01-06 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -5502,10 +5503,10 @@ Far away from us smite misfortune;
 Whatever sin we have done remove from us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमा॑रुद्रा॒ वि वृ॑हतं विषूची॒ममी॑वा॒ या नो॒ गय॑मावि॒वेश॑।  
-बाधे॑थां दू॒रं निरृ॑तिं परा॒चैः कृ॒तं चि॒देनः॒ प्र मु॑मुक्तम॒स्मत् ॥
+सो᳓मारुद्रा वि᳓ वृहतं वि᳓षूचीम् अ᳓मीवा या᳓ नो ग᳓यम् आविवे᳓श ।  
+बा᳓धेथां दूरं᳓ नि᳓रृतिम् पराचैः᳓ कृतं᳓ चिद् ए᳓नः प्र᳓ मुमुक्तम् अस्म᳓त् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -5742,10 +5743,10 @@ tanū́ṣu ← tanū́- (nominal stem)
 अव॑ स्यतं मु॒ञ्चतं॒ यन्नो॒ अस्ति॑ त॒नूषु॑ ब॒द्धं कृ॒तमेनो॑ अ॒स्मत् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमा॑रुद्रा यु॒वमे॒तान्य॒स्मद्विश्वा॑ त॒नूषु॑ भेष॒जानि॑ धत्तम्।  
-अव॑ स्यतं मु॒ञ्चतं॒ यन्नो॒ अस॑त्त॒नूषु॑ ब॒द्धं कृ॒तमेनो॑ अ॒स्मत् ॥
+सो᳓मारुद्रा युव᳓म् एता᳓न्य् अस्म᳓द् वि᳓श्वा तनू᳓षु भेषजा᳓नि धत्तम् ।  
+अ᳓व स्यतं मुञ्च᳓तं य᳓न् नो अ᳓सत् तनू᳓षु बद्धं᳓ कृत᳓म् ए᳓नो अस्म᳓त् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -6018,11 +6019,11 @@ Soma und Rudra! Bringet ihr unseren Leibern all diese Arzneien! Bindet ab, löse
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 2. O Soma-and-Rudra, do ye put all these remedies in our bodies; untie,  
 loosen from us what committed sin may be bound in our bodies.
 
-###### Notes
+**Notes**
 Found also in RV. (vi. 74. 3), TS.MS. (as above) ⌊TS. *yúvam*, by  
 misprint⌋; all read *asmé* for the ungrammatical *asmát* in **a**, and  
 the translation follows them; and they have *ásti* for *ásat* in **c**.

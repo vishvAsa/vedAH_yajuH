@@ -1088,10 +1088,10 @@ sámūḷham ← √vah- (root)
 स᳓मूढमस्य पाँसुरे᳓
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं विष्णु॒र्वि च॑क्रमे त्रे॒धा नि द॑धे प॒दा।  
-समू॑ढमस्य पांसु॒रे ॥
+इदं᳓ वि᳓ष्णुर् वि᳓ चक्रमे त्रेधा᳓ नि᳓ दधे पदा᳓ ।  
+स᳓मूढम् अस्य पंसुरे᳓ ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -1318,11 +1318,11 @@ Vishnu hat dieses All ausgeschritten, dreimal hat er seine Spur hinterlassen. In
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 4. Here Vishṇu strode out; thrice he set down his steps; \[it is\]  
 collected in his dust.
 
-###### Notes
+**Notes**
 This and the three following verses form one connected passage also in  
 RV. (i. 22. 17-20) and SV. (ii. 1019-22), but not in the other texts in  
 which they are, in part or all, found. In this verse, RV.SV. read  
@@ -1403,6 +1403,22 @@ Vischnu durchschritt die ganze Welt, trat dreimal nieder mit dem Fuss, An seinem
 <details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - पादटिप्पनी</summary>
 
 टिप्पणी:   यापैकी आकाशात राहणारे वायूच्या आधारे कारणरूप आहेत. तेच पृथ्वी व सूर्य इत्यादींना वाढविणारे आहे. ईश्वराखेरीज कोणीही हे जग उत्पन्न करण्यास समथ नाही, कारण असे कुणाचेच सामर्थ्य नाही. ॥ १७ ॥
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P15]] इदं विष्णुर्विचक्रमे त्रेधा निदधे पदम्।  
+समूढमस्य पाग्ंसुरे॥  
+idam vishNurvihakramE thrEdhA nidadhE padam ।  
+samUDhamasya paagumsurE ॥  
+
+--Rg Vedam: I.22.17
+
+**MEANING**
+
+“The Omnipresent and the all-powerful Lord dominates over all the three regions, earth, mid-region and the celestial. His one step is deeply rooted in the deep dark mystery, beyond the knowledge of mankind.”
+
+The Lord used three steps to measure the Universe at every level (trEdhA nidadhE padam). This earth filled with dust is brilliantly administered by the Lord. “SamUDhamasya paagumsurE (enveloped in dust)”: Here, niruktham says that the usage is metaphorical (i.e.), the foot steps of the Lord are not visible, as if they are enveloped in dust.
 </details>
 </details>
 </div>
@@ -2053,10 +2069,10 @@ fill your hands with many treasures, bestow from the right and from the left!
 fill your hands with many treasures, bestow [them] from the right and from the left!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वो वि॑ष्ण उ॒त वा॑ पृ॑थि॒व्या म॒हो वि॑ष्ण उ॒रोर॒न्तरि॑क्षात्।  
-हस्तौ॑ पृणस्व ब॒हुभि॑र्वस॒व्यैरा॒प्रय॑च्छ॒ दक्षि॑णा॒दोत स॒व्यात् ॥
+दिवो᳓ विष्ण उत᳓ पृथिव्या᳓ महो᳓ विष्ण उरो᳓र् अन्त᳓रिक्षात् ।  
+ह᳓स्तौ पृणस्व बहु᳓भिर् वसव्यै᳓र् आप्र᳓यछ द᳓क्षिणाद् ओ᳓त᳓ सव्या᳓त् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -2085,10 +2101,12 @@ fill your hands with many treasures, bestow [them] from the right and from the l
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - दिवः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
+- विष्णो
 - उत᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - वा (अनुदात्तम्, पा॰ ८.१.१८)
 - पृथिव्याः᳓
 - महः᳓
+- विष्णो
 - उरोः᳓
 - अन्त᳓रिक्षात्
 - ह᳓स्तौ (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -2110,8 +2128,6 @@ fill your hands with many treasures, bestow [them] from the right and from the l
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
-- विष्णो
-- विष्णो
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - यच्छ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -2337,10 +2353,10 @@ vicakramāṇáḥ ← √kramⁱ- (root)
 यो᳓ अ᳓स्कभायदु᳓त्तरँ सध᳓स्थं विचक्रमाण᳓स्त्रेधो᳓रुगायः᳓
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विष्णो॒र्नु कं॒ प्रा वो॑चं वी॒र्या᳡णि॒ यः पार्थि॑वानि विम॒मे रजां॑सि।  
-यो अस्क॑भाय॒दुत्त॑रं स॒धस्थं॑ विचक्रमा॒णस्त्रे॒धोरु॑गा॒यः ॥
+वि᳓ष्णोर् नु᳓ कं प्रा᳓ वोचं वीर्या᳙णि यः᳓ पा᳓र्थिवानि विममे᳓ र᳓जांसि ।  
+यो᳓ अ᳓स्कभायद् उ᳓त्तरं सध᳓स्थं विचक्रमाण᳓स् त्रेधो᳓रुगायः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2706,12 +2722,12 @@ Des Vishnu Heldentaten will ich nun verkünden, der die irdischen Räume durchme
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. Of Vishnu now I would speak forth the heroisms, who traversed  
 (*vi-mā*) the spaces of the earth, who established the upper station,  
 striding out triply, he the wide-going one.
 
-###### Notes
+**Notes**
 The verse is RV. i. 154. 1 (also VS. v. 18; TS. i. 2. 13³; MS. i. 2. 9,  
 all precisely like RV.), which reads at end of **a**, in different  
 order, *vīryā̀ṇi prá vocam*. *Prá* in our text is a misprint for *prá*,  
@@ -2784,6 +2800,20 @@ Des Vischnu grosse Thaten will ich preisen, der weit durchmessen hat der Erde R�
 
 भावार्थभाषाः -  जसा सूर्य आपल्या आकर्षणशक्तीने संपूर्ण भूगोलाला धारण करतो तसे सूर्य इत्यादी लोक, कारण व जीव यांना जगदीश्वर धारण करीत आहे. जो या असंख्य लोकांना निर्माण करतो, ज्याच्यात प्रलय होतो त्याचीच सर्वांनी उपासना केली पाहिजे. ॥ १ ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P6]] विष्णोर्नुकं वीर्याणि प्रवोचं यः पार्थिवानि विममे रजाग्ंसि।  
+यो अस्कभायदुत्तरग्ं सधस्थं विचक्रमाणस्रेधोरुगायः॥  
+
+vishNOrnukam veeryANi pravOcam ya: paarthivAni vimamE rajAgumsi yO askabhayaduttaragum sadhastham vicakramANastrEdhOrugAya: --TaitthirIya Samhithai: 1.2.27 & Rg.vedam 1.154.1
+
+**MEANING**
+
+With reverence, adiyEn will describe now the brave, divine and wondrous deeds of the Lord Thrivikraman. He measured the Universes with three steps. He is the One eulogized profoundly by the sages, who had the bhAgyam to witness this great performance. This amazing Lord set in order the Earth and the other worlds, which in dimensions are like dust specks from His Thiruvadi. He stabilized the upper regions like Svargam and made them stay firm through His power.
+
+[[P7]] Lord Thrivikraman
+</details>
 </details>
 </div>
 
@@ -2845,6 +2875,21 @@ Thou art the forehead of Visnu.
 
 हविर्धान-मण्डपस्य विष्णु-देवताकत्वाद् विष्णुत्वम्। पूर्व-द्वार-वर्ति-स्तम्भयोर् मध्ये काचिद् दर्भ-माला ग्रथ्यते, तां दर्भ-मालां तद्-बन्धनाधारं तिर्यग-वंशं वा संबोध्य पुरुष-ललाटत्वेनोपचरितुं विष्णो रराटम् असीत्य् उच्यते।
 </details>
+<details><summary>शठकोपः (En)</summary>
+
+**MANTHRAM 2**
+
+विष्णो रराटमसि विष्णोः पृष्टमसि विष्णोः îप्त्रेस्थो।  
+विष्णोः स्यूरसि विष्णोर्ध्रुवमसि वैष्णवमसि विष्णवे त्वा॥  
+vishNO: rarATamasi vishNO: prushTamasi vishNO: snaptrEsthO ।  
+vishNO: syUrasi vishNOrdhruvamasi vaishnavamasi VishNavE tvA ॥  
+
+**MEANING**
+
+Oh my Mind! You serve as the face of the Lord. You are the seat for the Lord. You have become the instrument to know our Lord. You serve as the firm seat made up of the stitching of nerves on both sides to hold Him firm. You have become the permanent place of residence of the Lord of infinite glories. Oh my mind! You are the property of the Lord. adiyEn presents you to Your Swami, the Owner. “adiyEn presents you to Your Swami, the Owner”
+
+</details>
+
 </details>
 
 ________

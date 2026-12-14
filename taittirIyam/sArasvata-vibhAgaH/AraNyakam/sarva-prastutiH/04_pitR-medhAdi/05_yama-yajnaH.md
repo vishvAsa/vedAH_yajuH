@@ -1893,7 +1893,7 @@ He, who knows Yama, becomes able to speak like that one Seer (God) who knows all
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/014/16_trikadrukebhiH_patati.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमः
@@ -1984,10 +1984,10 @@ yamé ← yamá- (nominal stem)
 गा॒य॒त्री त्रि॑ष्टुप्छन्दाँ॑सि॒ सर्वा॒ ता य॒म आहि॑ता ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रिक॑द्रुकेभिःपवते॒ षडु॒र्वीरेक॒मिद्बृ॒हत्।  
-त्रि॒ष्टुब्गा॑य॒त्री छन्दां॑सि॒ सर्वा॒ ता य॒मआर्पि॑ता ॥
+त्रि᳓कद्रुकेभिः पवते ष᳓ड् उर्वी᳓र् ए᳓कम् इ᳓द् बृह᳓त् ।  
+त्रिष्टु᳓ब् गायत्री᳓ छ᳓न्दांसि स᳓र्वा ता᳓ यम᳓ आ᳓र्पिता ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2288,12 +2288,12 @@ An den Trikadrukatagen fliegt er. Sechs Räume gibt es, das eine Hohe. Tristubh,
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6. With the *trikadrukas* it purifies itself; six wide ones, verily one  
 great one; *triṣṭúbh*, *gāyatrī́*, the meters: all those \[are\] set in  
 Yama.
 
-##### Notes
+**Notes**
 RV. x. 14. 16, the corresponding verse, has in **a** *patati*, and at  
 the end *ā́hitā;* TA, (in vi. 5. 3) agrees with it, but transposes  
 *triṣṭúbh* and *gāyatrī́* in **c**. The sense of the verse is wholly  

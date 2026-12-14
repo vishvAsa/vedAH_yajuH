@@ -46,10 +46,10 @@ hide of a red ox.
 Take thou this wrapper as a screen, to be a covering for the bride O Sinivali, let her bear children, and live in Bhaga's grace.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शर्म॒ वर्मै॒तदाह॑रा॒स्यै नार्या॑ उप॒स्तिरे॑।  
-सिनी॑वालि॒ प्र जा॑यतां॒ भग॑स्य सुम॒ताव॑सत्॥
+श᳓र्म व᳓र्मैत᳓द् आ᳓ हरास्यै᳓ ना᳓र्या उपस्ति᳓रे ।  
+सि᳓नीवालि प्र᳓ जायतां भ᳓गस्य सुमता᳓व् असत् ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>
@@ -404,10 +404,10 @@ verse by the very different reading *jāyāṁ yām asmā ’vidaṁ sā rasenā
 Let this man be again bedewed with this presented sacrifice. And comfort with the sap of life the bride whom they have brought to him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेन॑ भू॒तेन॑ ह॒विषा॒यमा प्या॑यतां॒ पुनः॑।  
-जा॒यां याम॑स्मा॒ आवा॑क्षु॒स्तां रसे॑ना॒भि व॑र्धताम् ॥
+ते᳓न भूते᳓न हवि᳓षाय᳓म् आ᳓ प्यायतां पु᳓नः ।  
+जाया᳓म् या᳓म् अस्मा आ᳓वाक्षुस् ता᳓म् र᳓सेनाभि᳓ वर्धताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -509,10 +509,10 @@ SPP's.
 With life's sap let him comfort her, and raise her high with princely sway. In wealth that hath a thousand powers, this pair be inexhausti- ble!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि व॑र्धतां॒ पय॑साभि रा॒ष्ट्रेण॑ वर्धताम्।  
-र॒य्या स॒हस्र॑वर्चसे॒मौ स्ता॒मनु॑पक्षितौ ॥
+अभि᳓ वर्धतां प᳓यसाभि राष्ट्रे᳓ण वर्धताम् ।  
+रय्या᳓ सह᳓स्रवर्चसेमौ᳓ स्ताम् अ᳓नुपक्षितौ ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>
@@ -723,10 +723,10 @@ long life-time.
 Tvashtar formed her to be thy dame, Tvashtar made thee to be her lord. Long life let Tvashtar give you both. Let Tvashtar give a thousand lives.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वष्टा॑ जा॒याम॑जनय॒त्त्वष्टा॑स्यै॒ त्वां पति॑म्।  
-त्वष्टा॑ स॒हस्र॒मायुं॑षि दी॒र्घमायुः॑ कृणोतु वाम् ॥
+त्व᳓ष्टा जाया᳓म् अजनयत् त्व᳓ष्टास्यै त्वां᳓ प᳓तिम् ।  
+त्व᳓ष्टा सह᳓स्रम् आ᳓युंषि दीर्घ᳓म् आ᳓युः कृणोतु वाम् ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>

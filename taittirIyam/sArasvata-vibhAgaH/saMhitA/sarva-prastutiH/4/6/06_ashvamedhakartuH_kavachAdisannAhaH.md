@@ -7496,7 +7496,7 @@ Er schlingt sich um den Arm wie eine Schlange, der Sehne Anprall um ihn her verw
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/26_vanaspate_vIDvango.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - रथः
@@ -7578,10 +7578,10 @@ te ← tvám (pronoun)
 गोभिः॒ सन्न॑द्धो असि वी॒ळय॑स्वास्था॒ता ते॑ जयतु॒ जेत्वा॑नि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वन॑स्पते वी॒ड्व᳡ङ्गो॒ हि भू॒या अ॒स्मत्स॑खा प्र॒तर॑णः सु॒वीरः॑।  
-गोभिः॒ संन॑द्धो असि वी॒डय॑स्वास्था॒ता ते॑ जयतु॒ जेत्वा॑नि ॥
+व᳓नस्पते वीड्व᳙ङ्गो हि᳓ भूया᳓ अस्म᳓त्सखा प्रत᳓रणः सुवी᳓रः ।  
+गो᳓भिः सं᳓नद्धो असि वीड᳓यस्वास्थाता᳓ ते जयतु जे᳓त्वानि ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -7953,8 +7953,8 @@ O tree, because you should become firm-limbed, a comrade to us,  furthering (us)
 you are knotted together with cows [=leather (straps)]. Be firm! Let the  one who mounts you win what is to be won.
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/26-31.md">
-<details><summary><h2>26-31 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/26-31.md">
+<details><summary><h6>26-31 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -8089,7 +8089,7 @@ O Wagengestell, sei fest an deinen Gliedern, uns ein Gefährte, vordringend, hel
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/27_divaspRthivyAH_paryoja.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - रथः
@@ -8183,10 +8183,10 @@ yaja ← √yaj- (root)
 अ॒पामो॒ज्मानं॒ परि॒ गोभि॒रावृ॑त॒मिन्द्र॑स्य॒ वज्रं॑ ह॒विषा॒ रथं॑ यज ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वस्पृ॑थि॒व्याः पर्योज॒ उद्भृ॑तं॒ वन॒स्पति॑भ्यः॒ पर्याभृ॑तं॒ सहः॑।  
-अ॒पामो॒ज्मानं॒ परि॒ गोभि॒रावृ॑तमिन्द्रस्य॒ वज्रं॑ हविषा॒ रथं॑ यज ॥
+दिव᳓स् पृथिव्याः᳓ प᳓र्य् ओ᳓ज उ᳓द्भृतं व᳓नस्प᳓तिभ्यः प᳓र्य् आ᳓भृतं स᳓हः ।  
+अपा᳓म् ओज्मा᳓नं प᳓रि गो᳓भिर् आ᳓वृतम् इ᳓न्द्रस्य व᳓ज्रं हवि᳓षा र᳓थं यज ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -8541,8 +8541,8 @@ To the strongness of the waters enclosed by cows, to the mace of
 Indra—to the Chariot—sacrifice with an oblation.
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/26-31.md">
-<details><summary><h2>26-31 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/26-31.md">
+<details><summary><h6>26-31 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -8565,13 +8565,13 @@ Von Himmel und Erde ward die Kraft entnommen, von den Bäumen ist seine Stärke 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Forth from heaven, from earth \[is its\] force brought up; forth  
 from forest-trees \[is its\] power brought hither; to the force of the  
 waters, brought forth hither by the kine, to Indra's thunderbolt, the  
 chariot, do thou sacrifice with oblation.
 
-##### Notes
+**Notes**
 Or all the nouns ("force" and "power" in **a, b** as well) are to be  
 taken as accusatives with *yaja* 'sacrifice to.' Ppp. reads *ābhṛtaṁ* at  
 end of **a**, and *parisambhṛtaṁ* in **b**. All the other versions have  
@@ -8685,7 +8685,7 @@ Die von der Erde und dem Himmel entnommene Kraft, die von den Bäumen hergenomme
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/28_indrasya_vajro.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - रथः
@@ -8802,10 +8802,10 @@ ratha ← rátha- (nominal stem)
 देव रथ प्रति हव्या गृभाय ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒स्यौजो॑ म॒रुता॒मनी॑कं मि॒त्रस्य॒ गर्भो॒ वरु॑णस्य॒ नाभिः॑।  
-स इ॒मां नो॑ ह॒व्यदा॑तिं जुषा॒णो देव॑ रथ॒ प्रति॑ ह॒व्या गृ॑भाय ॥
+इ᳓न्द्रस्यौ᳓जो मरु᳓ताम् अ᳓नीकं मित्र᳓स्य ग᳓र्भो व᳓रुणस्य ना᳓भिः ।  
+स᳓ इमां᳓ नो हव्य᳓दातिं जुषाणो᳓ दे᳓व रथ प्र᳓ति हव्या᳓ गृभाय ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -8841,9 +8841,19 @@ ratha ← rátha- (nominal stem)
 इन्द्रस्य। वज्रः॑। म॒रुता॑म्। अनी॑कम्। मि॒त्रस्य॑। गर्भः॑। वरु॑णस्य। नाभिः॑। सः। इ॒माम्। नः॒। ह॒व्यदा॑ति॒मिति॑ ह॒व्यऽदा॑तिम्। जु॒षा॒णः। देव॑। र॒थ॒। प्रति॑। ह॒व्या। गृ॒भा॒य॒। ५४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- हव्य᳓-दातिम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+</details>
+
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 इन्द्र॑स्य । वज्रः॑ । म॒रुता॑म् । अनी॑कम् । मि॒त्रस्य॑ । गर्भः॑ । वरु॑णस्य । नाभिः॑ ॥ सः । इ॒माम् । नः॒ । ह॒व्यदा॑ति॒मिति॑ ह॒व्य-दा॒ति॒म् । जु॒षा॒णः । देव॑ । र॒थ॒ । प्रतीति॑ । ह॒व्या । गृ॒भा॒य॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- हव्य᳓-दातिम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>
@@ -9042,7 +9052,7 @@ _________
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
 
-भावार्थभाषाः -  जिस सेना में शूर वीर सैनिक बिजुली की शक्ति और वायु के चढ़ाव-उतार क्रियाओं में कुशल होते है, वे सेनापति और सेनादल परस्पर सहाय करके विजयी होते हैं ॥३॥
+भावार्थभाषाः -  जिस सेना में शूर वीर सैनिक बिजुली की शक्ति और वायु के चढ़ाव-उतार क्रियाओं में कुशल होते है, वे सेनापति और सेनादल परस्पर सहाय करके विजयी होते हैं ॥३॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
@@ -9104,8 +9114,8 @@ The mace of Indra, the face of the Maruts, the embryo of Mitra, the  navel of Va
 taking pleasure in this oblation-giving of ours, god Chariot, accept our  oblations.
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/26-31.md">
-<details><summary><h2>26-31 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/26-31.md">
+<details><summary><h6>26-31 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -9147,12 +9157,12 @@ Des Indra Donnerkeil, die Heeresspitze der Marut, das Kind des Mitra, des Varuna
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Indra's force, the Maruts' front (*ánīka*), Mitra's embryo, Varuṇa's  
 navel—do thou, enjoying this oblation-giving of ours, O divine chariot,  
 accept the oblations.
 
-##### Notes
+**Notes**
 All the other versions have *vájras* for *ójas* in '**a**, and Ppp.  
 agrees with them. All, too (not Ppp.), combine *sé ’mā́m* at beginning of  
 **c**, against the requirement of the meter. The GB. quotes (i. 2. 21)  
@@ -9243,7 +9253,7 @@ Des Indra Blitz du, der Maruts Glanzerscheinung, des Mitra Spross, des Varuna Ve
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/29_upa_shvAsaya.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - दुन्दुभिः
@@ -9366,10 +9376,10 @@ sedha ← √sidh- (root)
 दूराद् दवीयो अप सेध शत्रून् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ श्वासय पृथि॒वीमु॒त द्यां पु॑रु॒त्रा ते॑ वन्वतां॒ विष्ठि॑तं॒ जग॑त्।  
-स दु॑न्दुभे स॒जूरिन्द्रे॑ण दे॒वैर्दू॒राद्दवी॑यो॒ अप॑ सेध॒ शत्रू॑न् ॥
+उ᳓प श्वासय पृथिवी᳓म् उत᳓ द्यं᳓ पुरुत्रा᳓ ते वन्वतां वि᳓ष्ठितम् ज᳓गत् ।  
+स᳓ दुन्दुभे सजू᳓र् इ᳓न्द्रेण देवै᳓र् दूरा᳓द् द᳓वीयो अ᳓प सेध श᳓त्रून् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -9729,8 +9739,8 @@ O Drum, along with Indra, with the gods, drive away the rivals farther  than far
 ᳓
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/26-31.md">
-<details><summary><h2>26-31 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/26-31.md">
+<details><summary><h6>26-31 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -9771,12 +9781,12 @@ Mach die Erde und den Himmel erdröhnen! Die vielerorts verbreitete Kreatur soll
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Blast thou unto heaven and earth; in many places let them win for  
 thee the scattered living creatures (*jágat*); do thou, O drum, allied  
 with Indra \[and\] the gods, drive away our foes further than far.
 
-##### Notes
+**Notes**
 The second pāda is translated according to the reading of our text,  
 whose *vanvatām*, however, can hardly be otherwise than a corruption of  
 the *manutām* of the other texts; Ppp. has instead *sunutām*, which is  
@@ -9867,7 +9877,7 @@ Auf, schnaube an die Erde und den Himmel, dein nehme wahr ringsum die ausgedehnt
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/30_A_krandaya.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - दुन्दुभिः
@@ -9988,10 +9998,10 @@ vīḷáyasva ← √vīḍ- ~ √vīḷ- (root)
 अपप्रोथ दुन्दुभे दुच्छुना इत इन्द्रस्य मुष्टिरसि वीडयस्व
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ क्र॑न्दय॒ बल॒मोजो॑ न॒ आ धा॑ अ॒भि ष्टन दुरि॒ता बाध॑मानः।  
-अप॑ सेध दुन्दुभे दु॒च्छुना॑मि॒त इन्द्र॑स्य मु॒ष्टिर॑सि वी॒डय॑स्व ॥
+आ᳓ क्रन्दय ब᳓लम् ओ᳓जो न आ᳓ धा अभि᳓ ष्टन दुरिता᳓ बा᳓धमानः ।  
+अ᳓प सेध दुन्दुभे दुछु᳓नाम् इत᳓ इ᳓न्द्रस्य मुष्टि᳓र् असि वीड᳓यस्व ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -10333,8 +10343,8 @@ Indra: be firm!
 ᳓
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/26-31.md">
-<details><summary><h2>26-31 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/26-31.md">
+<details><summary><h6>26-31 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -10371,12 +10381,12 @@ Brülle uns Stärke zu, verleih uns Kraft, donnere los, die Gefahren bannend! Sc
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Resound thou at \[them\]; mayest thou assign strength \[and\] force  
 to us; thunder against \[them\], forcing off difficulties; drive, O  
 drum, misfortune away from here; Indra's fist art thou; be stout.
 
-##### Notes
+**Notes**
 The other texts have, in **b**, *níḥ ṣṭanihi* for *abhi ṣṭana*, and, in  
 **c**, *protha* for *sedha*, and the plural *duchúnās* (save TS., which  
 gives -*nāṅ*, in *pada*-text *-nān*).

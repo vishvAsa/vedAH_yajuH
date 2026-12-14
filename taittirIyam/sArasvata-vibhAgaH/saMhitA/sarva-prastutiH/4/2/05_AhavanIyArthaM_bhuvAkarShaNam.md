@@ -1840,10 +1840,10 @@ sumnayā́ ← sumnayā́- (nominal stem)
 धीरा॑ दे॒वेषु॑ सुम्न॒या ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सीरा॑ युञ्जन्ति क॒वयो॑ यु॒गा वि त॑न्वते॒ पृथ॑क्।  
-धीरा॑ दे॒वेषु॑ सुम्न॒यौ ॥
+सी᳓रा युञ्जन्ति कव᳓यो युगा᳓ वि᳓ तन्वते पृ᳓थक् ।  
+धी᳓रा देवे᳓षु सुम्नयौ᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2135,12 +2135,12 @@ Die Seher schirren die Pflüge, sie stecken einzeln die Joche vor, die Kenner, u
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. The poets (*kaví*) harness the plows (*sī́ra*), they extend severally  
 the yokes—they the wise ones (*dhī́ra*), with desire of favor (?) toward  
 the gods.
 
-###### Notes
+**Notes**
 The verse seems to imply a hidden comparison of the poet's work with the  
 plowman's. The other texts (RV. x. 101. 4; VS. xii. 67; TS. iv. 2. 5⁵;  
 MS. ii. 7. 12; K. xvi. 11; Kap. xxv. 3) read *sumnayā́* (but K. has  
@@ -2216,15 +2216,15 @@ Die es verstehen, spannen die Stränge an und legen die Joche gesondert auf, die
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/02_yunakta_sIrA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Harness ye the plows, extend the yokes; scatter (*vap*) the seed here  
 in the prepared womb; may the bunch (?) of *virā́j* be burdened for us;  
 may the sickles draw in (*ā-yu*) the ripe \[grain\] yet closer.
 
-##### Notes
+###### Notes
 In the first half-verse, RV. (ib. 3) and VS. (ib. 68) have *tanudhvam*  
 for *tanota*, the rest (ibid.) agreeing with our text (but K. has *kṛto  
 yonir*); Ppp. reads *kṣetre* instead of *yonāu; yónāu*, of course,  
@@ -2270,10 +2270,10 @@ Yoke the plows, stretch the yokes apart; the womb is made, sow here the seed!
 And by our song may there be hearing, full of yield for us; nearer indeed let the sickles come to the ripe [grain]!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यु॒नक्त॒ सीरा॒ वि यु॒गा त॑नोत कृ॒ते योनौ॑ वपते॒ह बीज॑म्।  
-वि॒राजः॒ श्नुष्टिः॒ सभ॑रा असन्नो॒ नेदी॑य॒ इत्सृ॒ण्यः॑ प॒क्वमा य॑वन् ॥
+युन᳓क्त सी᳓रा वि᳓ युगा᳓ तनोत कृते᳓ यो᳓नौ वपतेह᳓ बी᳓जम् ।  
+विरा᳓जः श्नु᳓ष्टिः स᳓भरा असन् नो ने᳓दीय इ᳓त् सृण्यः᳙ पक्व᳓म् आ᳓ यवन् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

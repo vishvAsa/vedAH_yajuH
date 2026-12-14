@@ -2638,10 +2638,10 @@ knowing it, O Agni, mount it; then increase wealth for us!
 Then (he chants), "This is thy seasonal source (womb), born from which you shone forth. Knowing that, Oh! Agni! climb up (grow) and increase our wealth".
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं ते॒ योनि॑रृ॒त्वियो॒ यतो॑ जा॒तो अरो॑चथाः।  
-तं जा॒नन्न॑ग्न॒ आ रो॒हाथा॑ नो वर्धया र॒यिम् ॥
+अयं᳓ ते यो᳓निर् ऋत्वि᳓यो य᳓तो जातो᳓ अ᳓रोचथाः ।  
+तं᳓ जान᳓न्न् अग्न आ᳓ रोहा᳓धा नो वर्धय रयि᳓म् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

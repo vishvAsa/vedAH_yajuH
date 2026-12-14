@@ -124,7 +124,7 @@ unicode_script: devanagari
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/046/07_devAnAM_patnIrushatIravantu.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - देवपत्न्यः
@@ -235,10 +235,10 @@ yachata ← √yam- (root)
 ता नो॑ देवीस्सुहवा॒श्शर्म॑ यच्छत ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वानां॒ पत्नी॑रुश॒तीर॑वन्तु नः॒ प्राव॑न्तु नस्तु॒जये॒ वाज॑सातये।  
-याः पार्थि॑वासो॒ या अ॒पामपि॑ व्र॒ते ता नो॑ देवीः सु॒हवाः॒ शर्म॑ यच्छन्तु ॥
+देवा᳓नां प᳓त्नीर् उशती᳓र् अवन्तु नः प्रा᳓वन्तु नस् तुज᳓ये वा᳓जसातये ।  
+याः᳓ पा᳓र्थिवासो या᳓ अपा᳓म् अ᳓पि व्रते᳓ ता᳓ नो देवीः सुहवाः श᳓र्म यछन्तु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -503,13 +503,13 @@ Die Gemahlinnen der Götter sollen gern uns beistehen; sie sollen uns helfen zur
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Let the spouses of the gods, eager, help us; let them help us forward  
 unto offspring (? *tují*), unto winning of booty (*vā́ja*); they that are  
 of earth, they that are in the sphere (*vratá*) of the waters—let those  
 well-invoked goddesses bestow on us protection.
 
-##### Notes
+**Notes**
 The translation implies the accent *devī́s* in **d**. The other texts  
 read accordantly *devīḥ suhavāḥ* and *yachata;* ours substitutes  
 *yachantu* and adapts *suhávās* to it, but absurdly leaves *devīs*  
@@ -699,14 +699,14 @@ yáḥ ← yá- (pronoun)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-उ॒त ग्ना व्य॑न्तु दे॒वप॑त्नीरिन्द्रा॒ण्य१॒॑ग्नाय्य॒श्विनी॒ राट् ।  
+उ॒त ग्ना व्य॑न्तु दे॒वप॑त्नीरिन्द्रा॒ण्य१॒॑ग्नाय्य॒श्विनी॒ राट् ।  
 आ रोद॑सी वरुणा॒नी शृ॑णोतु॒ व्यन्तु॑ दे॒वीर्य ऋ॒तुर्जनी॑नाम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒त ग्ना व्य॑न्तु दे॒वप॑त्नीरिन्द्रा॒ण्य१॒॑ग्नाय्य॒श्विनी॒ राट्।  
-आ रोद॑सी वरुणा॒नी शृ॑णोतु॒ व्यन्तु॑ दे॒वीर्य ऋ॒तुर्जनी॑नाम् ॥
+उत᳓ ग्ना᳓ व्यन्तु देव᳓पत्नीर् इन्द्राण्य् अ᳙ग्ना᳓य्य् अश्वि᳓नी रा᳓ट् ।  
+आ᳓ रो᳓दसी वरुणानी᳓ शृणोतु व्य᳓न्तु देवी᳓र् य᳓ ऋतु᳓र् ज᳓नीनाम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -938,12 +938,12 @@ Auch die Götterfrauen sollen gern kommen, die Gemahlinnen der Götter: Indrani,
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 2. And let the women (*gnā́*) partake (*vī*), whose husbands are  
 gods—Indrāṇī, Agnāyī, Aśvinī the queen; let Ródasī, let Varuṇānī listen;  
 let the goddesses partake, \[at\] the season that is the wives'.
 
-###### Notes
+**Notes**
 The other texts offer no variants, save that the RV. *pada*-text  
 unaccountably reads in **c** *ródasī íti*, as if the word were the  
 common dual, instead of a proper name. The verse can be read as of 40  

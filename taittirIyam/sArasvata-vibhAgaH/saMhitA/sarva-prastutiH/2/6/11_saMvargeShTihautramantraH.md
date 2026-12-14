@@ -5534,7 +5534,7 @@ O Freunde bringet insgesammt dem Agni Lob und Labung dar, Dem herrlichsten der g
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/191/01_saMsamidyuvase_vRShannagne.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -5622,10 +5622,10 @@ vásūni ← vásu- (nominal stem)
 इ॒ळस्प॒दे समि॑ध्यसे॒ स नो॒ वसू॒न्या भ॑र ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-संस॒मिद्यु॑वसे वृष॒न्नग्ने॒ विश्वा॑न्य॒र्य आ।  
-इ॒डस्प॒दे समि॑ध्यसे॒ स नो॒ वसू॒न्या भ॑र ॥
+सं᳓सम् इ᳓द् युवसे वृषन्न् अ᳓ग्ने वि᳓श्वान्य् अर्य᳓ आ᳓ ।  
+इड᳓स् पदे᳓ स᳓म् इध्यसे स᳓ नो व᳓सून्य् आ᳓ भर ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -6019,12 +6019,12 @@ Alle Schätze, auch des hohen Herren, nimmst du, Bulle Agni, ganz in Beschlag. A
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. Thou collectest together for thyself, O Agni, bull, all things from  
 the foe (?); thou art kindled in the track of sacrifice (*íḍ*); do thou  
 bring to us good things.
 
-##### Notes
+**Notes**
 This is a RV. verse, found at x. 191. 1 (vss. 2-4 are our next hymn),  
 and is also to be met with at VS. xv. 30, TS. ii. 6. 11⁴, and MS. ii.  
 13. 7—in all its occurrences offering precisely the same text. It was  

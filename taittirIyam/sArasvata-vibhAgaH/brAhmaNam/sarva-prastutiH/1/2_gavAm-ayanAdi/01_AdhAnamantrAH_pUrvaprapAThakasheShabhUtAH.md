@@ -193,10 +193,10 @@ yós ← yós (invariable)
 शय्ँयोर् अ॒भि स्र॑वन्तु नः ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ दे॒वीर॒भिष्ट॑य॒ आपो॑ भवन्तु पी॒तये॑।  
-शं योर॒भि स्र॑वन्तु नः ॥
+शं᳓ नो देवी᳓र् अभि᳓ष्टय आ᳓पो भवन्तु पीत᳓ये ।  
+शं᳓ यो᳓र् अभि᳓ स्रवन्तु नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -473,11 +473,11 @@ Die Göttinnen sollen uns zu recht naher Hilfe, die Gewässer zum Trunke sein; W
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. Be the divine waters weal for us in order to assistance, to drink;  
 weal \[and\] health flow they unto us.
 
-###### Notes
+**Notes**
 The verse occurs further, without variants, in VS. (xxxvi. 12), TB. (i.  
 2. 1¹ et al.), TA. (iv. 42. 4), and Āp. (v. 4. 1); in SV. (i. 33) is  
 repeated *śáṁ nas* (instead of *ā́pas*) at beginning of **b**. The comm.  
@@ -524,7 +524,7 @@ Zur Hülfe seien heilvoll uns die Himmelswasser und zum Trunk, Von ihnen ström'
 
 <details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (देवीः-आपः) दिव्यगुणवत्यो दृश्यमानाः-स्नानार्हाः पानार्हा आपः (नः) अस्माकं (अभिष्टये) स्नानक्रियायै ‘अभिपूर्वात्ष्टै वेष्टने [भ्वादिः]ततः किः प्रत्ययः’। (पीतये) पानक्रियायै (शं भवन्तु) कल्याणरूपाः कल्याणकारिण्यो भवन्तु,ताः आपः (शंयोः) रोगाणां शमनं भयानां यावनं पृथक्करणं“शमनं च रोगाणां यावनं च भयानाम्” [निरु० ४।२१](../../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/अभिस्रवन्तु) अभितः-उभयतः स्रावयन्तु वाहयन्तु ॥४॥
+पदार्थान्वयभाषाः -  (देवीः-आपः) दिव्यगुणवत्यो दृश्यमानाः-स्नानार्हाः पानार्हा आपः (नः) अस्माकं (अभिष्टये) स्नानक्रियायै ‘अभिपूर्वात्ष्टै वेष्टने [भ्वादिः]ततः किः प्रत्ययः’। (पीतये) पानक्रियायै (शं भवन्तु) कल्याणरूपाः कल्याणकारिण्यो भवन्तु,ताः आपः (शंयोः) रोगाणां शमनं भयानां यावनं पृथक्करणं“शमनं च रोगाणां यावनं च भयानाम्” [निरु० ४।२१](../../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009अभिस्रवन्तु) अभितः-उभयतः स्रावयन्तु वाहयन्तु ॥४॥
 </details>
 </details>
 
@@ -5114,10 +5114,10 @@ knowing it, O Agni, mount it; then increase wealth for us!
 Then (he chants), "This is thy seasonal source (womb), born from which you shone forth. Knowing that, Oh! Agni! climb up (grow) and increase our wealth".
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं ते॒ योनि॑रृ॒त्वियो॒ यतो॑ जा॒तो अरो॑चथाः।  
-तं जा॒नन्न॑ग्न॒ आ रो॒हाथा॑ नो वर्धया र॒यिम् ॥
+अयं᳓ ते यो᳓निर् ऋत्वि᳓यो य᳓तो जातो᳓ अ᳓रोचथाः ।  
+तं᳓ जान᳓न्न् अग्न आ᳓ रोहा᳓धा नो वर्धय रयि᳓म् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

@@ -1228,7 +1228,7 @@ She seeketh not wealth for prosperity....
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/039/06_dadhikrAvNo_akAriShaM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - दधिक्राः
@@ -1322,10 +1322,10 @@ tāriṣat ← √tr̥̄- 1 (root)
 सुरभि᳓ नो मु᳓खा करत् प्र᳓ ना आ᳓यूँषि तारिषत्
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द॑धि॒क्राव्णो॑ अकारिषं जि॒ष्णोरश्व॑स्य वा॒जिनः॑।  
-सु॑र॒भि नो॒ मुखा॑ कर॒त्प्र ण॒ आयूं॑षि तारिषत् ॥
+दधिक्रा᳓व्णो अकारिषं जिष्णो᳓र् अ᳓श्वस्य वाजि᳓नः ।  
+सुरभि᳓ नो मु᳓खा करत् प्र᳓ ण आ᳓यूंषि तारिषत् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1379,6 +1379,7 @@ tāriṣat ← √tr̥̄- 1 (root)
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - दधिक्रा᳓व्णः
+- सु-रभि᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - आ᳓यूँषि (नब्विषयस्यानिसन्तस्य फि॰ २.३)
 </details>
 
@@ -1804,7 +1805,7 @@ Den Dadhikravan rühmte ich, das schnelle sieggewohnte Ross, Schönduftend mach 
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/01_Apo_hi.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - आपः
@@ -1884,10 +1885,10 @@ ráṇāya ← ráṇa- (nominal stem)
 महे᳓ र᳓णाय च᳓क्षमे
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॒ हि ष्ठा म॑यो॒भुव॒स्ता न॑ ऊ॒र्जे द॑धातन।  
-म॒हे रणा॑य॒ चक्ष॑से ॥
+आ᳓पो हि᳓ ष्ठा᳓ मयोभु᳓वस् ता᳓ न ऊर्जे᳓ दधातन ।  
+महे᳓ र᳓णाय च᳓क्षसे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2308,11 +2309,11 @@ Ihr Gewässer seid ja labend; verhelfet ihr uns zur Kraft, um große Freude zu s
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Since ye are kindly waters, do ye set us unto refreshment (*ū́rj*),  
 unto sight of great joy.
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>
@@ -2385,7 +2386,7 @@ Ihr Wasser seid erquickend ja, drum führet uns zu frischer Kraft, Damit wir hoh
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/02_yo_vaH.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - आपः
@@ -2459,10 +2460,10 @@ uśatī́ḥ ← √vaś- (root)
 उ॒श॒तीरि॑व मा॒तरः॑ ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वः॑ शि॒वत॑मो॒ रस॒स्तस्य॑ भाजयते॒ह नः॑।  
-उ॑श॒तीरि॑व मा॒तरः॑ ॥
+यो᳓ वः शिव᳓तमो र᳓सस् त᳓स्य भाजयतेह᳓ नः ।  
+उशती᳓र् इव मात᳓रः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2810,11 +2811,11 @@ Was euer angenehmstes Naß ist, des machet uns hier teilhaftig wie die liebevoll
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. What is your most propitious savor (*rása*), of that make us share  
 here, like zealous mothers.
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>
@@ -2876,7 +2877,7 @@ Welch segenreichster Saft euch ist, an dem lasst Theil uns haben hier, Den liebe
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/03_tasmA_araM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - आपः
@@ -2962,10 +2963,10 @@ naḥ ← ahám (pronoun)
 आ᳓पो जन᳓यथा च नः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॒ अरं॑ गमाम वो॒ यस्य॒ क्षया॑य॒ जिन्व॑थ।  
-आपो॑ ज॒नय॑था च नः ॥
+त᳓स्मा अ᳓रं गमाम वो य᳓स्य क्ष᳓याय जि᳓न्वथ ।  
+आ᳓पो जन᳓यथा च नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3369,11 +3370,11 @@ Dem möchten wir euch recht kommen, für dessen Haus ihr uns erfrischet und neug
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. We would satisfy you in order to that to the possession of which ye  
 quicken, O waters, and generate us.
 
-##### Notes
+**Notes**
   
   
   
@@ -3425,7 +3426,7 @@ Für solchen gehn wir euch zur Hand, zu dessen Sitz ihr eilend naht, Ihr Wasser 
 
 <details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (यस्य क्षयाय) यस्य रसस्य निवासाय शरीरे सात्म्यकरणाय संस्थापनाय“क्षि निवासगत्योः” [तुदादिः](../../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/आपः-जिन्वथ) हे आपः ! तर्पयथ (तस्मै वः-अरं गमाम) तत्प्राप्तये युष्मान् पूर्णरूपेण सेवेमहि (च) यतश्च (नः-जनयथ) अस्मान् प्रादुर्भावयथ पोषयथ, उक्तं यथा-“वेत्थ यदा पञ्चम्यामाहुतावापः पुरुषवचसो भवन्ति” [छान्दो० ५।३।३] ॥३॥
+पदार्थान्वयभाषाः -  (यस्य क्षयाय) यस्य रसस्य निवासाय शरीरे सात्म्यकरणाय संस्थापनाय“क्षि निवासगत्योः” [तुदादिः](../../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009आपः-जिन्वथ) हे आपः ! तर्पयथ (तस्मै वः-अरं गमाम) तत्प्राप्तये युष्मान् पूर्णरूपेण सेवेमहि (च) यतश्च (नः-जनयथ) अस्मान् प्रादुर्भावयथ पोषयथ, उक्तं यथा-“वेत्थ यदा पञ्चम्यामाहुतावापः पुरुषवचसो भवन्ति” [छान्दो० ५।३।३] ॥३॥
 </details>
 </details>
 </div>

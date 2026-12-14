@@ -112,10 +112,10 @@ utá ← utá (invariable)
 प्रा॒तर्भगं॑ पू॒षणं॒ ब्रह्म॑ण॒स्पतिं॑ प्रा॒तः सोम॑मु॒त रु॒द्रं हु॑वेम ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒तर॒ग्निं प्रा॒तरिन्द्रं॑ हवामहे प्रा॒तर्मि॒त्रावरु॑णा प्रा॒तर॒श्विना॑।  
-प्रा॒तर्भगं॑ पू॒षणं॒ ब्रह्म॑ण॒स्पतिं॑ प्रा॒तः सोम॑मु॒त रु॒द्रं ह॑वामहे ॥
+प्रात᳓र् अग्निं᳓ प्रात᳓र् इ᳓न्द्रम् हवामहे प्रात᳓र् मित्रा᳓व᳓रुणा प्रात᳓र् अश्वि᳓ना ।  
+प्रात᳓र् भ᳓गं पूष᳓णं ब्र᳓ह्मणस् प᳓तिं प्रातः᳓ सो᳓मम् उत᳓ रुद्रं᳓ हवामहे ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -640,10 +640,10 @@ yám ← yá- (pronoun)
 आ॒ध्रश्चि॒द्यं मन्य॑मानस्तु॒रश्चि॒द् राजा॑ चि॒द्यं भगं॑ भ॒क्षीत्याह॑ ॥३५ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॑त॒र्जितं॒ भग॑मु॒ग्रं ह॑वामहे व॒यं पु॒त्रमदि॑ते॒र्यो वि॑ध॒र्ता।  
-आ॒ध्रश्चि॒द्यं मन्य॑मानस्तु॒रश्चि॒द्राजा॑ चि॒द्यं भगं॑ भ॒क्षीत्याह॑ ॥
+प्रातर्जि᳓तं भ᳓गम् उग्र᳓म् हवामहे वयं᳓ पुत्र᳓म् अ᳓दितेर् यो᳓ विधर्ता᳓ ।  
+आध्र᳓श् चिद् यं᳓ म᳓न्यमानस् तुर᳓श् चिद् रा᳓जा चिद् यं᳓ भ᳓गं भक्षी᳓त्य् आ᳓ह ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1272,10 +1272,10 @@ syāma ← √as- 1 (root)
 भग॒ प्र नृभि॑र्नृ॒वन्त॑स्स्याम ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भग॒ प्रणे॑त॒र्भग॒ सत्य॑राधो॒ भगे॒मां धिय॒मुद॑वा॒ दद॑न्नः।  
-भग॒ प्र णो॑ जनय॒ गोभि॒रश्वै॒र्भग॒ प्र नृभि॑र्नृ॒वन्तः॑ स्याम ॥
+भ᳓ग प्र᳓णेतर् भ᳓ग स᳓त्यराधो भ᳓गेमां᳓ धि᳓यम् उ᳓द् अवा द᳓दन् नः ।  
+भ᳓ग प्र᳓ णो जनय गो᳓भिर् अ᳓श्वैर् भ᳓ग प्र᳓ नृ᳓भिर् नृव᳓न्तः स्याम ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1605,12 +1605,14 @@ O Bhaga the leader, o Bhaga whose generosity is real, o Bhaga—promote  this po
 Bhaga, propagate us with cows and horses; Bhaga, might we, possessed  of superior men, be preeminent through our men.
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/041/03-05.md">
-<details open><summary><h4>03-05 …{Loading}…</h4></summary>
+<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/041/03-05.md">
+<details><summary><h4>03-05 ...{Loading}...</h4></summary>
+
 <details><summary>Jamison Brereton Notes</summary>
 
 The concatenation continues in the next vss. The ending of vs. 3, … nṛvántaḥ syāma, echoes in the following two vss. The 1st pl. opt. syāma is repeated at the end of 4a and d and 5b, while the -vant-stem adj. shifts from nṛvántaḥ (3d) to another punning bhágavantaḥ (both ‘possessing a portion’ and ‘accompanied by Bhaga’) in bhágavantaḥ syāma (4a, 5b; cf. bhágavān 5a). And bhágavān in 5a matches maghavan in the same metrical position in 4c.
 </details>
+
 </details>
 </div>
 
@@ -1818,10 +1820,10 @@ vayám ← ahám (pronoun)
 उ॒तोदि॑ता मघव॒न्त्सूर्य॑स्य व॒यं दे॒वानां॑ सुम॒तौ स्या॑म ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒तेदानीं॒ भग॑वन्तः स्यामो॒त प्र॑पि॒त्व उ॒त मध्ये॒ अह्ना॑म्।  
-उ॒तोदि॑तौ मघव॒न्त्सूर्य॑स्य व॒यं दे॒वानां॑ सुम॒तौ स्या॑म ॥
+उते᳓दा᳓नीं भ᳓गवन्तः स्यामोत᳓ प्रपित्व᳓ उत᳓ म᳓ध्ये अ᳓ह्नाम् ।  
+उतो᳓दितौ मघवन्त् सू᳓र्यस्य वयं᳓ देवा᳓नां सुमतौ᳓ स्याम ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -2153,12 +2155,14 @@ And just now might we be possessed of portion [/accompanied by  Bhaga], and at e
 and at the rising of the sun, o bounteous one, might we be in the good  grace of the gods.
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/041/03-05.md">
-<details open><summary><h4>03-05 …{Loading}…</h4></summary>
+<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/041/03-05.md">
+<details><summary><h4>03-05 ...{Loading}...</h4></summary>
+
 <details><summary>Jamison Brereton Notes</summary>
 
 The concatenation continues in the next vss. The ending of vs. 3, … nṛvántaḥ syāma, echoes in the following two vss. The 1st pl. opt. syāma is repeated at the end of 4a and d and 5b, while the -vant-stem adj. shifts from nṛvántaḥ (3d) to another punning bhágavantaḥ (both ‘possessing a portion’ and ‘accompanied by Bhaga’) in bhágavantaḥ syāma (4a, 5b; cf. bhágavān 5a). And bhágavān in 5a matches maghavan in the same metrical position in 4c.
 </details>
+
 </details>
 </div>
 
@@ -2387,10 +2391,10 @@ sá ← sá- ~ tá- (pronoun)
 तन्त्वा॑ भग॒ सर्व॒ इज्जो॑हवीमि॒ स नो॑ भग पुरए॒ता भ॑वे॒ह ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भग॑ ए॒व भग॑वाँ अस्तु दे॒वस्तेना॑ व॒यं भग॑वन्तः स्याम।  
-तं त्वा॑ भग॒ सर्व॒ इज्जो॑हवीमि॒ स नो॑ भग पुरए॒ता भ॑वे॒ह ॥
+भ᳓ग एव᳓ भ᳓गवाँ अस्तु देव᳓स् ते᳓ना वयं᳓ भ᳓गवन्तः स्याम ।  
+तं᳓ त्वा भग स᳓र्व इ᳓ज् जोहवीमि स᳓ नो भग पुरएता᳓ भवेह᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2751,12 +2755,14 @@ Let Bhaga himself be possessed of portion, o gods. In this way might we  be poss
 Each and every one constantly calls on you, Bhaga. Become our guide  here, Bhaga.
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/041/03-05.md">
-<details open><summary><h4>03-05 …{Loading}…</h4></summary>
+<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/041/03-05.md">
+<details><summary><h4>03-05 ...{Loading}...</h4></summary>
+
 <details><summary>Jamison Brereton Notes</summary>
 
 The concatenation continues in the next vss. The ending of vs. 3, … nṛvántaḥ syāma, echoes in the following two vss. The 1st pl. opt. syāma is repeated at the end of 4a and d and 5b, while the -vant-stem adj. shifts from nṛvántaḥ (3d) to another punning bhágavantaḥ (both ‘possessing a portion’ and ‘accompanied by Bhaga’) in bhágavantaḥ syāma (4a, 5b; cf. bhágavān 5a). And bhágavān in 5a matches maghavan in the same metrical position in 4c.
 </details>
+
 </details>
 </div>
 
@@ -2971,10 +2977,10 @@ vājínaḥ ← vājín- (nominal stem)
 अ॒र्वा॒ची॒नं व॑सु॒विदं॒ भगं॑ नो॒ रथ॑मि॒वाश्वा॑ वा॒जिन॒ आ व॑हन्तु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सम॑ध्व॒रायो॒षसो॑ नमन्त दधि॒क्रावे॑व॒ शुच॑ये प॒दाय॑।  
-अ॑र्वाची॒नं व॑सु॒विदं॒ भगं॑ मे॒ रथ॑मि॒वाश्वा॑ वा॒जिन॒ आ व॑हन्तु ॥
+स᳓म् अध्वरा᳓योष᳓सो नमन्त दधिक्रा᳓वेव शु᳓चये पदा᳓य ।  
+अर्वाचीनं᳓ वसुवि᳓दं भ᳓गं मे र᳓थम् इवा᳓श्वा वाजि᳓न आ᳓ वहन्तु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

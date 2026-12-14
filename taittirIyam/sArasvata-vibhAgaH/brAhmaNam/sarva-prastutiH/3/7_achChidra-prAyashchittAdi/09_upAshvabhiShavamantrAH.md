@@ -1422,15 +1422,15 @@ Debt-free in this world, debt-free in the next,
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/117_AnRNyam/03_anRNA_asminnanRNAH.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Guiltless in this \[world\], guiltless in the higher, guiltless in  
 the third world may we be; the worlds traversed by the gods and  
 traversed by the Fathers—all the roads may we abide in guiltless.
 
-##### Notes
+###### Notes
 The verse is found in TB. (iii. 7. 9⁸⁻⁹), TA. (ii. 15⁴), and ĀpśS.  
 (xiii. 22. 5), with *-miṅs tṛ-* at junction of **a** and **b** (except  
 in TB. as printed), with *utá* inserted before *pitṛyā́ṇās* and *ca  
@@ -1458,10 +1458,10 @@ debt-free may we dwell along all the paths!
 We have just now come to this better homestead;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नृ॒णा अ॒स्मिन्न॑नृ॒णाः पर॑स्मिन्तृ॒तीये॑ लो॒के अ॑नृ॒णाः स्या॑म।  
-ये दे॑व॒यानाः॑ पितृ॒याणा॑श्च लो॒काः सर्वा॑न्प॒थो अ॑नृ॒णा आ क्षि॑येम ॥
+अनृणा᳓ अस्मि᳓न्न् अनृणाः᳓ प᳓रस्मिन् तृती᳓ये लोके᳓ अनृणाः᳓ स्याम ।  
+ये᳓ देवया᳓नाः पितृया᳓णश् च लोकाः᳓ स᳓र्वान् पथो᳓ अनृणा᳓ आ᳓ क्षियेम ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

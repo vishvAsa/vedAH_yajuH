@@ -199,7 +199,7 @@ Mount the chariot on its curved parts, O slayer of Vṛtra!
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/038/04_AtiShThantaM_pari.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -295,10 +295,10 @@ viśvárūpaḥ ← viśvárūpa- (nominal stem)
 आ वि॒श्वरू॑पो अ॒मृता॑नि तस्थौ ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒तिष्ठ॑न्तं॒ परि॒ विश्वे॑ अभूषं॒ छ्रियं॒ वसा॑नश्चरति॒ स्वरो॑चिः।  
-म॒हत्तद्वृष्णो॒ असु॑रस्य॒ नामा वि॒श्वरू॑पो अ॒मृता॑नि तस्थौ ॥
+आति᳓ष्ठन्तं प᳓रि वि᳓श्वे अभूषं छ्रि᳓यं व᳓सानश् चरति स्व᳓रोचिः ।  
+मह᳓त् त᳓द् वृ᳓ष्णो अ᳓सुरस्य ना᳓मा᳓ विश्व᳓रूपो अमृ᳓तानि तस्थौ ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -724,13 +724,13 @@ Alle umringten ihn, als er den Wagen bestieg. Seine Herrlichkeiten anlegend wand
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Him approaching all waited upon (*pari-bhūṣ*); clothing himself in  
 fortune, he goes about (*car*), having own brightness; great is that  
 name of the virile (*vṛ́ṣan*) Asura; having all forms, he approached  
 immortal things.
 
-##### Notes
+**Notes**
 This is a RV. verse (iii. 38. 4: repeated without variant as VS. xxxiii.  
 22), transferred from Indra to the king; RV. reads, as does Ppp.,  
 *śṛíyas* in **b**. TB. (as above) has *svárocās* at end of **b**, and  

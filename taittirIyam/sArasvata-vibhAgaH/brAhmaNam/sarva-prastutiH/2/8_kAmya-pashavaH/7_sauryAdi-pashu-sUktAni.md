@@ -21,7 +21,7 @@ unicode_script: devanagari
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/115/02_sUryo_devImuShasaM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सूर्यः
@@ -112,10 +112,10 @@ vitanvaté ← √tan- (root)
 यत्रा॒ नरो॑ देव॒यन्तो॑ यु॒गानि॑ वितन्व॒ते प्रति॑ भ॒द्राय॑ भ॒द्रम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्यो॑ दे॒वीमु॒षसं॒ रोच॑मानां॒ मर्यो॒ न योषा॑म॒भ्ये᳡ति प॒श्चात्।  
-यत्रा॒ नरो॑ देव॒यन्तो॑ यु॒गानि॑ वितन्व॒ते प्रति॑ भ॒द्राय॑ भ॒द्रम् ॥
+सू᳓र्यो देवी᳓म् उष᳓सं रो᳓चमानां म᳓र्यो न᳓ यो᳓षाम् अभ्य् ए᳙ति पश्चा᳓त् ।  
+य᳓त्रा न᳓रो देवय᳓न्तो युगा᳓नि वितन्वते᳓ प्र᳓ति भद्रा᳓य भद्र᳓म् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -148,7 +148,7 @@ vitanvaté ← √tan- (root)
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - यो᳓षाम्
 - अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - पश्चा᳓त् (अस्ताति प्रत्ययस्वरः पा॰ ३.१.३)
 - य᳓त्र (निपाता आद्युदात्ताः फि॰ ४.१२)
 - न᳓रः
@@ -849,7 +849,7 @@ Die schönen, goldnen, lichten Sonnenrosse, die schimmernden, begrüsst von Jube
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/115/04_tatsUryasya_devatvaM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सूर्यः
@@ -954,10 +954,10 @@ vā́saḥ ← vā́sas- (nominal stem)
 आद्रात्री॒ वास॑स्तनुते सि॒मस्मै॑ ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत्सूर्य॑स्य देव॒त्वं तन्म॑हि॒त्वं म॒ध्या कर्तो॒र्वित॑तं॒ सं ज॑भार।  
-य॒देदयु॑क्त ह॒रितः॑ स॒धस्था॒दाद्रात्री॒ वास॑स्तनुते सि॒मस्मै॑ ॥
+त᳓त् सू᳓र्यस्य देवत्वं᳓ त᳓न् महित्वं᳓ मध्या᳓ क᳓र्तोर् वि᳓ततं सं᳓ जभार ।  
+यदे᳓द् अ᳓युक्त हरि᳓तः सध᳓स्थाद् आ᳓द् रा᳓त्री वा᳓सस् तनुते सिम᳓स्मै ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -1015,6 +1015,7 @@ vā́saḥ ← vā́sas- (nominal stem)
 
 - सू᳓र्य्यस्य
 - क᳓र्त्तोः
+- सध᳓-स्थात
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -1026,6 +1027,7 @@ vā́saḥ ← vā́sas- (nominal stem)
 
 - सू᳓र्य्यस्य
 - क᳓र्त्तोः
+- सध᳓-स्थात
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1317,8 +1319,8 @@ This is the Sun’s divinity, this his greatness: in the middle of (her) work  (
 When he has yoked his tawny horses from their seat, just after that Night  stretches her garment for him.
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/01/115/04-05.md">
-<details><summary><h2>04-05 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="5" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/01/115/04-05.md">
+<details><summary><h5>04-05 ...{Loading}...</h5></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -1435,7 +1437,7 @@ Das ist des Sonnengottes Macht und Gottheit, im Wirken rollt den Aufzug er zusam
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/115/05_tanmitrasya_varuNasyAbhichaxe.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सूर्यः
@@ -1537,10 +1539,10 @@ sám ← sám (invariable)
 कृ॒ष्णम॒न्यद्ध॒रित॒स्सम्भ॑रन्ति ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तन्मि॒त्रस्य॒ वरु॑णस्याभि॒चक्षे॒ सूर्यो॑ रू॒पं कृ॑णुते॒ द्योरु॒पस्थे॑।  
-अ॑न॒न्तम॒न्यद्रुश॑दस्य॒ प्राजः॑ कृ॒ष्णम॒न्यद्ध॒रितः॒ सं भ॑रन्ति ॥
+त᳓न् मित्र᳓स्य व᳓रुणस्याभिच᳓क्षे सू᳓र्यो रूपं᳓ कृणुते द्यो᳓र् उप᳓स्थे ।  
+अनन्त᳓म् अन्य᳓द् रु᳓शद् अस्य प्रा᳓जः कृष्ण᳓म् अन्य᳓द् धरि᳓तः सं᳓ भरन्ति ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -1595,7 +1597,9 @@ sám ← sám (invariable)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
+- अभिच᳓क्षे
 - सू᳓र्य्यः
+- उप᳓स्थे
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -1889,8 +1893,8 @@ The Sun takes on his own form in the lap of heaven, for Mitra and  Varuṇa to s
 His one surface, gleaming, is unbounded; the tawny (horses) together  bring the other, the black one.
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/01/115/04-05.md">
-<details><summary><h2>04-05 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="5" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/01/115/04-05.md">
+<details><summary><h5>04-05 ...{Loading}...</h5></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -2959,7 +2963,7 @@ Grant that varied wealth, O sun!
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/115/01_chitraM_devAnAmudagAdanIkaM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सूर्यः
@@ -3069,10 +3073,10 @@ tasthúṣaḥ ← √sthā- (root)
 "चि॒त्रन्दे॒वाना॒मुद॑गा॒द् अनी॑क॒ञ् चक्षु॑र् मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः । आप्रा॒ द्यावा॑पृथि॒वी अ॒न्तरि॑क्षँ॒ सूर्य॑ आ॒त्मा जग॑तस् त॒स्थुष॒श्" चेति॑।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चि॒त्रं दे॒वाना॒मुद॑गा॒दनी॑कं॒ चक्षु॑र्मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः।  
-आप्रा॒द्द्यावा॑पृथि॒वी अ॒न्तरि॑क्षं॒ सूर्य॑ आ॒त्मा जग॑तस्त॒स्थुष॑श्च ॥
+चित्रं᳓ देवा᳓नाम् उ᳓द् अगाद् अ᳓नीकं च᳓क्षुर् मित्र᳓स्य व᳓रुणस्याग्नेः᳓ ।  
+आ᳓प्राद् द्या᳓वापृथिवी᳓ अन्त᳓रिक्षं सू᳓र्य आत्मा᳓ ज᳓गतस् तस्थु᳓षश् च ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3110,7 +3114,6 @@ tasthúṣaḥ ← √sthā- (root)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
-- द्या᳓वापृथिवी᳓-इ᳓ति द्या᳓वापृथिवी᳓
 - सू᳓र्य्यः
 </details>
 
@@ -3124,7 +3127,6 @@ tasthúṣaḥ ← √sthā- (root)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - चि᳓त्रम् (नब्विषयस्यानिसन्तस्य फि॰ २.३)
-- द्या᳓वापृथिवी᳓-इ᳓ति द्या᳓वापृथिवी᳓
 - सू᳓र्य्यः
 </details>
 
@@ -3473,13 +3475,13 @@ Prangend ist das Antlitz der Götter aufgegangen, das Auge von Mitra, Varuna, Ag
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 35. The wondrous front of the gods hath arisen, the eye of Mitra, of  
 Varuṇa, of Agni; he hath filled heaven-and-earth, the atmosphere; the  
 sun is the soul of the moving creation (*jágat*) and of the stationary  
 (*tasthivā́ṅs*).
 
-##### Notes
+**Notes**
 The verse is RV. i. 115. 1 (only variant *ā́: aprāḥ* in **c**), and it is  
 found almost everywhere else: thus, in SV. (i. 630: Nāigeya appendix),  
 VS. (vii. 42; xiii. 46), TS. (1. 4. 43¹; ii. 4. 14⁴), TB. (ii. 8. 7³),  

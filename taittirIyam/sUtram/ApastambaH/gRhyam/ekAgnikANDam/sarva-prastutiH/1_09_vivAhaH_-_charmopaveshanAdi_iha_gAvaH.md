@@ -157,10 +157,10 @@ upásthe ← upástha- (nominal stem)
 उपस्थे सोम आहितः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमे॑नादि॒त्याब॒लिनः॒ सोमे॑न पृथि॒वी म॒ही।  
-अथो॒ नक्ष॑त्राणामे॒षामु॒पस्थे॒ सोम॒ आहि॑तः॥
+सो᳓मेनादित्या᳓ बलि᳓नः सो᳓मेन पृथिवी᳓ मही᳓ ।  
+अ᳓थो न᳓क्षत्राणाम् एषा᳓म् उप᳓स्थे सो᳓म आ᳓हितः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -946,10 +946,10 @@ ví ← ví (invariable)
 सौभा॑ग्यमस्यै द॒त्त्वायाथास्तं॒ वि परे॑तन ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑मङ्ग॒लीरि॒यंव॒धूरि॒मां स॒मेत॒ पश्य॑त।  
-सौभा॑ग्यम॒स्यै द॒त्त्वा दौर्भा॑ग्यैर्वि॒परे॑तन॥
+सुमङ्गली᳓र् इयं᳓ वधू᳓र् इमां᳓ समे᳓त प᳓श्यत ।  
+सौ᳓भाग्यम् अस्यै दत्त्वा᳓ दौ᳓र्भाग्यैर् विप᳓रेतन ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

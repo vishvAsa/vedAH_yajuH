@@ -125,10 +125,10 @@ vicakramāṇáḥ ← √kramⁱ- (root)
 यो᳓ अ᳓स्कभायदु᳓त्तरँ सध᳓स्थं विचक्रमाण᳓स्त्रेधो᳓रुगायः᳓
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विष्णो॒र्नु कं॒ प्रा वो॑चं वी॒र्या᳡णि॒ यः पार्थि॑वानि विम॒मे रजां॑सि।  
-यो अस्क॑भाय॒दुत्त॑रं स॒धस्थं॑ विचक्रमा॒णस्त्रे॒धोरु॑गा॒यः ॥
+वि᳓ष्णोर् नु᳓ कं प्रा᳓ वोचं वीर्या᳙णि यः᳓ पा᳓र्थिवानि विममे᳓ र᳓जांसि ।  
+यो᳓ अ᳓स्कभायद् उ᳓त्तरं सध᳓स्थं विचक्रमाण᳓स् त्रेधो᳓रुगायः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -494,12 +494,12 @@ Des Vishnu Heldentaten will ich nun verkünden, der die irdischen Räume durchme
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. Of Vishnu now I would speak forth the heroisms, who traversed  
 (*vi-mā*) the spaces of the earth, who established the upper station,  
 striding out triply, he the wide-going one.
 
-###### Notes
+**Notes**
 The verse is RV. i. 154. 1 (also VS. v. 18; TS. i. 2. 13³; MS. i. 2. 9,  
 all precisely like RV.), which reads at end of **a**, in different  
 order, *vīryā̀ṇi prá vocam*. *Prá* in our text is a misprint for *prá*,  
@@ -571,6 +571,20 @@ Des Vischnu grosse Thaten will ich preisen, der weit durchmessen hat der Erde R�
 <details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
 
 भावार्थभाषाः -  जसा सूर्य आपल्या आकर्षणशक्तीने संपूर्ण भूगोलाला धारण करतो तसे सूर्य इत्यादी लोक, कारण व जीव यांना जगदीश्वर धारण करीत आहे. जो या असंख्य लोकांना निर्माण करतो, ज्याच्यात प्रलय होतो त्याचीच सर्वांनी उपासना केली पाहिजे. ॥ १ ॥
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P6]] विष्णोर्नुकं वीर्याणि प्रवोचं यः पार्थिवानि विममे रजाग्ंसि।  
+यो अस्कभायदुत्तरग्ं सधस्थं विचक्रमाणस्रेधोरुगायः॥  
+
+vishNOrnukam veeryANi pravOcam ya: paarthivAni vimamE rajAgumsi yO askabhayaduttaragum sadhastham vicakramANastrEdhOrugAya: --TaitthirIya Samhithai: 1.2.27 & Rg.vedam 1.154.1
+
+**MEANING**
+
+With reverence, adiyEn will describe now the brave, divine and wondrous deeds of the Lord Thrivikraman. He measured the Universes with three steps. He is the One eulogized profoundly by the sages, who had the bhAgyam to witness this great performance. This amazing Lord set in order the Earth and the other worlds, which in dimensions are like dust specks from His Thiruvadi. He stabilized the upper regions like Svargam and made them stay firm through His power.
+
+[[P7]] Lord Thrivikraman
 </details>
 </details>
 </div>
@@ -1515,6 +1529,29 @@ Gerühmt wird Vischnu wegen dieser Grossthat, gleich wildem Löwen, der durch Be
 
 भावार्थभाषाः -  कोणताही पदार्थ ईश्वर व सृष्टीच्या नियमाचे उल्लंघन करू शकत नाही, जो धार्मिक लोकांना मित्राप्रमाणे आनंद देणारा, दुष्टांना सिंहाप्रमाणे भयभीत करविणारा न्याय इत्यादी गुणांना धारण करणारा परमेश्वर आहे, तोच सर्वांचा अधिष्ठाता, न्यायाधीश आहे हे जाणले पाहिजे. ॥ २ ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+**MANTHRAM 4**
+
+प्र तद्विष्णुः स्तवते वीर्याय मृगो न भीमः कुचरो गिरिष्ठाः।  
+यस्योरुषु त्रिषु विक्रमणेषु अधिक्षियन्ति भुवनानि विश्वा॥  
+
+pra tadvishNu: stavatE veeryAya
+
+mrughO na bheema: kucarO girishThA: ।  
+
+yasyOrushu trishu vikramaNEshU
+
+adhikshayanti bhuvanAni viSvA ॥  
+
+— Rg Vedam I.154.2
+
+**MEANING**
+
+The all-pervading Thrivikraman dominates by His prowess like a powerful mountain lion. Within His three extended strides, all His creations rest (find their home). Just as an extraordinarily powerful lion strutting at the foot of the mountain jumps and reaches in a flash the top of the mountain, Our Lord extended His feet to measure the entire Universe. Every one who wishes to attain glory eulogizes the Lord in this way.
+
+</details>
 </details>
 </div>
 
@@ -1828,7 +1865,7 @@ We (only) know both your dusky realms of the earth; god Viṣṇu, you  yourself
 </details>
 
 <div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/099/01-02.md">
-<details><summary><h2>01-02 ...{Loading}...</h2></summary>
+<details><summary><h6>01-02 ...{Loading}...</h6></summary>
 
 The b-pādas of these two vss. are variants of each other, using two different roots for ‘attain’ (√naś, √āp) and two different formulations of ‘greatness’, the 2nd an elaboration on the first: 1b ná te mahitvám ánv aśnuvanti 2ab ná te … mahimnáḥ páram ántam āpa Another example of the freedom of RVic formulaics; see comm. ad VII.98.5 in the previous hymn for further on this.
 
@@ -1880,6 +1917,21 @@ Am Leibe wachsend über alle Maasse hast Grösse du erlangt, der keiner gleichko
 <details><summary>आर्यमुनि - पदार्थः</summary>
 
 पदार्थान्वयभाषाः -  (मात्रया) प्रकृत्यापञ्चतन्मात्ररूपेण (तन्वा) शरीरेण (वृधानः) वृद्धिं प्राप्तं (ते) तव (महित्वम्) महिमानं (विष्णो) हे विभो ! (न) नैव (अश्नुवन्ति) प्राप्नुवन्ति, हे विभो ! (ते) तव (उभे) उभावपि लोकौ (विद्म) जानीमः यौ (पृथिव्याः) पृथिवीतः (रजसी)  अन्तरिक्षपर्यन्तौ स्तः (देव) हेदिव्यशक्तिमन् ! (त्वम्) त्वमेव (अस्य) अस्य ब्रह्माण्डस्य (परम्) पारं (वित्से) जानासि नान्यः, यतः (परः) सर्वस्मात्परोऽसि ॥१॥
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+**MANTRAM 5**
+
+परो मात्रया तनुवा वृधान न ते महित्वमन्वîुवन्ति।  
+उभे ते विद्म रजसी पृथिव्याः विष्णो देव त्वं परमस्य विथ्से॥  
+
+parO mAtrayA tanuvA vrudhAna na tE mahitvamanvasnuvanti ubhE tE vidma rajasI pruthivyA: vishNO dEva tvam paramasya vithsE ---Rg vedam 7.99.1
+
+**MEANING**
+
+Oh Lord ThrivikramA of many mysteries! You grew into a gigantic form never seen before to measure the universe with Your three strides! Nobody fully comprehends Your infinite glories. Therefore You are the Supreme Lord (Parama Purushan / PurushOtthaman). You measured this enchanting BhU Lokam with one of Your stride and the upper Svarga lOkam with another stride. This we know of; however, You alone know about the greatness of Your Parama Padham. You begged for three steps of land with Your small feet as Vaamanan at MahA Bali’s Yaaga Saalai. You had in mind two measures for striding over the earth and Upper lOkam. In that case, You did not then need the third measure at all. That was our understanding. You had some thing else however in mind. You wanted to place that third step of Your Thiruvadi on the head of MahA Bali, who was born in the vamsam of a great BhaagavathA like PrahlAdhan. You begged MahA Bali therefore for the third measure of land to confer Your supreme anugraham. You alone were privy to this plan. We learnt about it (your purpose) later.
+
 </details>
 </details>
 </div>

@@ -125,10 +125,10 @@ tváyā ← tvám (pronoun)
 मह्यं॑ नमन्तां प्र॒दिश॒श्चत॑स्र॒स्त्वयाध्य॑क्षेण॒ पृत॑ना जयेम ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ममा॑ग्ने॒ वर्चो॑ विह॒वेष्व॑स्तु व॒यं त्वेन्धा॑नास्त॒न्वं॑ पुषेम।  
-मह्यं॑ नमन्तां प्र॒दिश॒श्चत॑स्र॒स्त्वयाध्य॑क्षेण॒ पृत॑ना जयेम ॥
+म᳓माग्ने व᳓र्चो विहवे᳓ष्व् अस्तु वयं᳓ त्वे᳓न्धानास् तन्व᳙म् पुषेम ।  
+म᳓ह्यं नमन्तां प्रदि᳓शश् च᳓तस्रस् त्व᳓या᳓ध्यक्षेण पृ᳓तना जयेम ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -392,12 +392,12 @@ Mein soll in den Wettanrufungen der Götter der Glanz sein, o Agni; wir wollen d
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. Be splendor mine, O Agni, in rival invocations (*vihavá*); may we,  
 kindling thee, adorn ourselves; let the four directions bow to me; with  
 thee as overseer may we conquer the fighters.
 
-###### Notes
+**Notes**
 The other texts (with MS. i. 4. 1) have no variants in this verse. Ppp.  
 appears to read *prathema* for *puṣema* in **b**.
 </details>
@@ -960,10 +960,10 @@ tanvā̀ ← tanū́- (nominal stem)
 दैव्या॒ होता॑रा वनिषन्त [29]  पूर्वेऽरि॑ष्टास्स्याम त॒नुवा॑ सु॒वीराः॑ ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मयि॑ दे॒वा द्रवि॑ण॒मा य॑जन्तां॒ मय्या॒शीर॑स्तु॒ मयि॑ दे॒वहू॑तिः।  
-दै॒वा होता॑रः सनिषन्न ए॒तदरि॑ष्टाः स्याम त॒न्वा॑ सु॒वीराः॑ ॥
+म᳓यि देवा᳓ द्र᳓विणम् आ᳓ यजन्तां म᳓यि आशी᳓र् अस्तु म᳓यि देव᳓हूतिः ।  
+दैवा᳓ हो᳓तारः सनिषन् न एत᳓द् अ᳓रिष्टाः स्याम तन्वा᳙ सुवी᳓राः ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -1301,13 +1301,13 @@ Für mich sollen sich die Götter um Reichtum bitten lassen, bei mir soll das Ge
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 5. On me let the gods bestow (*ā-yaj*) property; with me be blessing  
 (*āśís*), with me divine invocation; may the divine invokers (*hótar*)  
 win that for us; may we be unharmed with our self (*tanū́*), rich in  
 heroes.
 
-###### Notes
+**Notes**
 RV. has for **c** *dāivyā́ hótāro vanuṣanta pū́rve;* and TS. the same,  
 except *hótārā* and *vaniṣanta*. One or two of our mss. (Bp.H.) read  
 *saniṣam* in **c**. Ppp. begins **a** with *mahyam*, and has *mama* for  
@@ -2725,10 +2725,10 @@ rīriṣaḥ ← √riṣ- (root)
 -इन्द्र मा नो रीरिषो मा परा दाः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑रु॒व्यचा॑ नो महि॒षः शर्म॑ यच्छत्व॒स्मिन्हवे॑ पुरुहू॒तः पु॑रु॒क्षु।  
-स नः॑ प्र॒जायै॑ हर्यश्व मृ॒डेन्द्र॒ मा नो॑ रीरिषो॒ मा परा॑ दाः ॥
+उरुव्य᳓चा नो महिषः᳓ श᳓र्म यछत्व् अस्मि᳓न् ह᳓वे पुरुहूतः᳓ पुरुक्षु᳓ ।  
+स᳓ नः प्रजा᳓यै हर्यश्व मृडे᳓न्द्र मा᳓ नो रीरिषो मा᳓ प᳓रा दाः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3066,13 +3066,13 @@ Der umfängliche Büffel soll uns Zuflucht gewähren bei diesem Anruf, der Vielg
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 8. Let the bull (*mahiṣá*) of wide expanse grant us protection, having  
 much food (*-kṣú*), \[he\] the much-invoked in this invocation; do thou  
 be gracious unto our progeny, O thou of the bay horses; O Indra, harm us  
 not, do not abandon us.
 
-###### Notes
+**Notes**
 RV. and TS. read *yaṁsad* at end of **a**, and *mṛḍaya* at end of **c**  
 (also our O.); at end of **b**, RV. and Ppp. have *-kṣúḥ*, while TS.  
 agrees with our text. In **d** the *pada*-text has *ririṣaḥ*, by Prāt.  

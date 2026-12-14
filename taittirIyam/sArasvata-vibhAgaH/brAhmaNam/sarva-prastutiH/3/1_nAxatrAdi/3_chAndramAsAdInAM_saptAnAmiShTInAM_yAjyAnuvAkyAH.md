@@ -142,10 +142,10 @@ tirate ← √tr̥̄- 1 (root)
 भागं देवेभ्यो विदधात्यायन्प्र चन्द्रमास्तिरते दीर्घम्मायुः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नवो॑नवो भवसि॒ जाय॑मा॒नोऽह्नां॑ के॒तुरु॒षसा॑मे॒ष्यग्र॑म्।  
-भा॒गं दे॒वेभ्यो॒ वि द॑धास्या॒यन्प्र च॑न्द्रमस्तिरसे दी॒र्घमायुः॑ ॥
+न᳓वोनवो भवसि जा᳓यमानो᳓ ऽह्नां केतु᳓र् उष᳓साम् एष्य् अ᳓ग्रम् ।  
+भागं᳓ देवे᳓भ्यो वि᳓ दधास्य् आय᳓न् प्र᳓ चन्द्रमस् तिरसे दीर्घ᳓म् आ᳓युः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -162,7 +162,7 @@ tirate ← √tr̥̄- 1 (root)
 - अ᳓ह्नाम् (नब्विषयस्यानिसन्तस्य फि॰ २.३)
 - केतुः᳓
 - उष᳓साम्
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - अ᳓ग्रम् (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - भाग᳓म्
 - देवे᳓भ्यः (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
@@ -625,6 +625,7 @@ The guardians of the world make us to swell.
 - य᳓म्
 - आदित्याः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
 - अँशु᳓म्
+- आ-प्याय᳓यन्ति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१, णिच् पा॰ ३.१.३)
 - य᳓म्
 - अ᳓क्षितम्
 - अ᳓क्षितयः
@@ -637,6 +638,7 @@ The guardians of the world make us to swell.
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - प्याययन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - भु᳓वनस्य
+- गो-पाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1067,12 +1069,13 @@ víśvāya ← víśva- (nominal stem)
 दृ॒शे विश्वा॑य॒ सूर्य॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदु॒ त्यं जा॒तवे॑दसं दे॒वं व॑हन्ति के॒तवः॑।  
-दृशे विश्वा॑य॒ सूर्य॑म् ॥  
-उदु॒ त्यं जा॒तवे॑दसं दे॒वं व॑हन्ति के॒तवः॑।  
-दृ॒शे विश्वा॑य॒ सूर्य॑म् ॥
+उ᳓द् उ त्यं᳓ जात᳓वेदसं देवं᳓ वहन्ति केत᳓वः ।  
+दृ᳓शे᳓ वि᳓श्वाय सू᳓र्यम् ॥
+
+उ᳓द् उ त्यं᳓ जात᳓वेदसं देवं᳓ वहन्ति केत᳓वः ।  
+दृशे᳓ वि᳓श्वाय सू᳓र्यम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1084,7 +1087,7 @@ víśvāya ← víśva- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - त्य᳓म्
 - जात᳓-वेदसम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - देव᳓म् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
@@ -1118,7 +1121,7 @@ víśvāya ← víśva- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- ऊँ-इ᳓त्यूँ
+- ऊँ
 - सू᳓र्य्यम्
 - सू᳓र्य्यम्
 - उ (अनुदात्तम्, पा॰ ८.१.१८)
@@ -1672,10 +1675,10 @@ tasthúṣaḥ ← √sthā- (root)
 "चि॒त्रन्दे॒वाना॒मुद॑गा॒द् अनी॑क॒ञ् चक्षु॑र् मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः । आप्रा॒ द्यावा॑पृथि॒वी अ॒न्तरि॑क्षँ॒ सूर्य॑ आ॒त्मा जग॑तस् त॒स्थुष॒श्" चेति॑।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चि॒त्रं दे॒वाना॒मुद॑गा॒दनी॑कं॒ चक्षु॑र्मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः।  
-आप्रा॒द्द्यावा॑पृथि॒वी अ॒न्तरि॑क्षं॒ सूर्य॑ आ॒त्मा जग॑तस्त॒स्थुष॑श्च ॥
+चित्रं᳓ देवा᳓नाम् उ᳓द् अगाद् अ᳓नीकं च᳓क्षुर् मित्र᳓स्य व᳓रुणस्याग्नेः᳓ ।  
+आ᳓प्राद् द्या᳓वापृथिवी᳓ अन्त᳓रिक्षं सू᳓र्य आत्मा᳓ ज᳓गतस् तस्थु᳓षश् च ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1713,7 +1716,6 @@ tasthúṣaḥ ← √sthā- (root)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
-- द्या᳓वापृथिवी᳓-इ᳓ति द्या᳓वापृथिवी᳓
 - सू᳓र्य्यः
 </details>
 
@@ -1727,7 +1729,6 @@ tasthúṣaḥ ← √sthā- (root)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - चि᳓त्रम् (नब्विषयस्यानिसन्तस्य फि॰ २.३)
-- द्या᳓वापृथिवी᳓-इ᳓ति द्या᳓वापृथिवी᳓
 - सू᳓र्य्यः
 </details>
 
@@ -2299,10 +2300,10 @@ The great mother of those of good vows, the wife of truth, we would invoke for a
 of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हीमू॒ षु मा॒तरं॑ सुव्र॒ताना॑मृ॒तस्य॒ पत्नी॒मव॑से हवामहे।  
-तु॑विक्ष॒त्राम॒जर॑न्तीमुरू॒चीं सु॒शर्मा॑ण॒मदि॑तिं सु॒प्रणी॑तिम् ॥
+मही᳓म् ऊ षु᳓ मात᳓रं सुव्रता᳓नाम् ऋत᳓स्य प᳓त्नीम् अ᳓वसे हवामहे ।  
+तुविक्षत्रा᳓म् अज᳓रन्तीम् उरूचीं᳓ सुश᳓र्माणम् अ᳓दितिं सुप्र᳓णीतिम् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -2343,7 +2344,7 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - मही᳓म्
-- ऊं᳓
+- ऊं
 - सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - मात᳓रम्
 - सु-व्रता᳓नाम् (नञ्सुभ्याम् पा॰ ६.२.१७२)
@@ -2366,7 +2367,7 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
-- ऊँ-इ᳓त्यूँ
+- ऊँ
 - सुव्रता᳓नाम्
 - हुवेम
 - उरूची᳓म्
@@ -2383,6 +2384,7 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 - इ᳓त्यै (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - सु-त्रता᳓नाम् (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - उरूची᳓म्
+- सु-श᳓र्मणम्
 - क्षुम्
 </details>
 
@@ -2396,6 +2398,7 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 - उ (अनुदात्तम्, पा॰ ८.१.१८)
 - हुवेम
 - उरूची᳓म्
+- सु-प्र᳓णीतिम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -2430,8 +2433,6 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 
 टिप्पणी:   २−(महीम्) महतीम् (उ) अवधारणे (सु) सुष्ठु। सत्कारेण (मातरम्) मातृसमानहिताम् (सुव्रतानाम्) शोभनकर्मवताम् (ऋतस्य) सत्यधर्मस्य (पत्नीम्) पालयित्रीम् (अवसे) रक्षणाय (हवामहे) आह्वयामः (तुविक्षत्राम्) बहुबलां बहुधनाम् (अजरन्तीम्) अजराम् (उरूचीम्) अ० ३।३।१। बहुविस्तारगताम् (सुशर्म्माणम्) उत्तमगृहयुक्ताम्। बहुसुखवतीम् (अदितिम्) अ० २।२८।४। अदीनां पृथिवीम्-निघ० १।१। (सुप्रणीतिम्) सुष्ठु प्रकृष्टनीतियुक्ताम् ॥
 </details>
-
-<div class="js_include" includetitle="false" newlevelforh1="4" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/02_mahImU_Shu.md"> </div>
 
 <details><summary>उवट-टीका</summary>
 
@@ -2691,10 +2692,10 @@ sámūḷham ← √vah- (root)
 स᳓मूढमस्य पाँसुरे᳓
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं विष्णु॒र्वि च॑क्रमे त्रे॒धा नि द॑धे प॒दा।  
-समू॑ढमस्य पांसु॒रे ॥
+इदं᳓ वि᳓ष्णुर् वि᳓ चक्रमे त्रेधा᳓ नि᳓ दधे पदा᳓ ।  
+स᳓मूढम् अस्य पंसुरे᳓ ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -3006,6 +3007,22 @@ Vischnu durchschritt die ganze Welt, trat dreimal nieder mit dem Fuss, An seinem
 <details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - पादटिप्पनी</summary>
 
 टिप्पणी:   यापैकी आकाशात राहणारे वायूच्या आधारे कारणरूप आहेत. तेच पृथ्वी व सूर्य इत्यादींना वाढविणारे आहे. ईश्वराखेरीज कोणीही हे जग उत्पन्न करण्यास समथ नाही, कारण असे कुणाचेच सामर्थ्य नाही. ॥ १७ ॥
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P15]] इदं विष्णुर्विचक्रमे त्रेधा निदधे पदम्।  
+समूढमस्य पाग्ंसुरे॥  
+idam vishNurvihakramE thrEdhA nidadhE padam ।  
+samUDhamasya paagumsurE ॥  
+
+--Rg Vedam: I.22.17
+
+**MEANING**
+
+“The Omnipresent and the all-powerful Lord dominates over all the three regions, earth, mid-region and the celestial. His one step is deeply rooted in the deep dark mystery, beyond the knowledge of mankind.”
+
+The Lord used three steps to measure the Universe at every level (trEdhA nidadhE padam). This earth filled with dust is brilliantly administered by the Lord. “SamUDhamasya paagumsurE (enveloped in dust)”: Here, niruktham says that the usage is metaphorical (i.e.), the foot steps of the Lord are not visible, as if they are enveloped in dust.
 </details>
 </details>
 </div>
@@ -3564,6 +3581,29 @@ Gerühmt wird Vischnu wegen dieser Grossthat, gleich wildem Löwen, der durch Be
 <details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
 
 भावार्थभाषाः -  कोणताही पदार्थ ईश्वर व सृष्टीच्या नियमाचे उल्लंघन करू शकत नाही, जो धार्मिक लोकांना मित्राप्रमाणे आनंद देणारा, दुष्टांना सिंहाप्रमाणे भयभीत करविणारा न्याय इत्यादी गुणांना धारण करणारा परमेश्वर आहे, तोच सर्वांचा अधिष्ठाता, न्यायाधीश आहे हे जाणले पाहिजे. ॥ २ ॥
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+**MANTHRAM 4**
+
+प्र तद्विष्णुः स्तवते वीर्याय मृगो न भीमः कुचरो गिरिष्ठाः।  
+यस्योरुषु त्रिषु विक्रमणेषु अधिक्षियन्ति भुवनानि विश्वा॥  
+
+pra tadvishNu: stavatE veeryAya
+
+mrughO na bheema: kucarO girishThA: ।  
+
+yasyOrushu trishu vikramaNEshU
+
+adhikshayanti bhuvanAni viSvA ॥  
+
+— Rg Vedam I.154.2
+
+**MEANING**
+
+The all-pervading Thrivikraman dominates by His prowess like a powerful mountain lion. Within His three extended strides, all His creations rest (find their home). Just as an extraordinarily powerful lion strutting at the foot of the mountain jumps and reaches in a flash the top of the mountain, Our Lord extended His feet to measure the entire Universe. Every one who wishes to attain glory eulogizes the Lord in this way.
+
 </details>
 </details>
 </div>  
@@ -4307,6 +4347,11 @@ jihvā́m ← jihvā́- (nominal stem)
 भुवः॑ । य॒ज्ञस्य॑ । रज॑सः । च॒ । ने॒ता । यत्र॑ । नि॒युद्भि॒रिति॑ नि॒युत्-भिः॒ । सच॑से । शि॒वाभिः॑ ॥ दि॒वि । मू॒र्धान॑म् । द॒धि॒षे॒ । सु॒व॒र्षामिति॑ सुवः-साम् । जि॒ह्वाम् । अ॒ग्ने॒ । च॒कृ॒षे॒ । ह॒व्य॒वाह॒मिति॑ हव्य-वाह॑म् ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- सुवः-सा᳓म् (समासस्य पा॰ ६.१.२२३)
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *bhuvo* ← *bhuvaḥ* ← *bhū*
@@ -4776,11 +4821,13 @@ A joy to the giver.
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - अद्य᳓
+- अ᳓नु-मतिः (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - यज्ञ᳓म् (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
 - देवे᳓षु (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - मन्यताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
+- हव्य-वा᳓हनः
 - भ᳓वतम् (शप् अनुदात्त पा॰ ३.१.४)
 </details>
 
@@ -4947,6 +4994,7 @@ Impel us to purpose, to skill; may he prolong our lifespans.
 
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- अ᳓नु-मते (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - त्व᳓म्
 - म᳓न्यासै
 - श᳓म्
@@ -4968,11 +5016,6 @@ Impel us to purpose, to skill; may he prolong our lifespans.
 अनु॑। इत्। अ॒नु॒म॒त॒। इत्यनु॑ऽमते। त्वम्। मन्या॑सै। शम्। च॒। नः॒। कृ॒धि॒। क्रत्वे॒॑। दक्षा॑य। नः॒। हि॒नु॒। प्र। नः॒। आयूँ॑षि। ता॒रि॒षः॒। ३।
 </details>
 
-<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
-
-- अनुमत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-</details>
-
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 अन्विति॑ । इत् । अ॒नु॒म॒त॒ इत्य॑नु-म॒ते॒ । त्वम् । मन्या॑सै । शम् । च॒ । नः॒ । कृ॒धि॒ ॥ क्रत्वे॑ । दक्षा॑य । नः॒ । हि॒नु॒ । प्रेति॑ । नः॒ । आयूँ॑षि । ता॒रि॒षः॒ ॥
@@ -4980,7 +5023,7 @@ Impel us to purpose, to skill; may he prolong our lifespans.
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
-- अनुमत इ᳓त्यनु-मते (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- अनु-मते (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>

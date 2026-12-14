@@ -558,10 +558,10 @@ víhrutam ← √hvr̥- ~ hru- (root)
 पुरूवसुर् निष्कर्ता विहृतं पुनः ॥ +++(Bhatt. purūvasuni(⟨ rni)ṣkartā)+++
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ऋ॒तेचि॑दभि॒श्रिषः॑ पु॒रा ज॒त्रुभ्य॑ आ॒तृदः॑।  
-सन्धा॑ता स॒न्धिं म॒घवा॑पुरू॒वसु॒र्निष्क॑र्ता॒ विह्रु॑तं॒ पुनः॑ ॥
+य᳓ ऋते᳓ चिद् अभिश्रि᳓षः पुरा᳓ जत्रु᳓भ्य आतृ᳓दः ।  
+सं᳓धाता संधिं᳓ मघ᳓वा पुरूव᳓सुर् नि᳓ष्कर्ता वि᳓ह्रुतं पु᳓नः ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>
@@ -2085,10 +2085,10 @@ verse (13 + 11: 11 + 12 = 47) is but a poor *jagatī*.
 I look upon the house and bride's procession with prayer and with the gentle eye of friendship. All that is covered there in perfect beauty may Savitar make pleasant to the husband.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं का॑शयामिवह॒तुं ब्रह्म॑णा गृ॒हैरघो॑रेण॒ चक्षु॑षा मि॒त्रिये॑ण।  
-प॒र्याण॑द्धंवि॒श्वरू॑पं॒ यदस्ति॑ स्यो॒नं पति॑भ्यः सवि॒ता तत्कृ॑णोतु ॥
+सं᳓ काशयामि वहतुं᳓ ब्र᳓ह्मणा गृहै᳓र् अ᳓घोरेण च᳓क्षुषा मित्रि᳓येण ।  
+पर्या᳓णद्धं विश्व᳓रूपं य᳓द् अ᳓स्ति स्योनं᳓ प᳓तिभ्यः सविता᳓ त᳓त् कृणोतु ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>
@@ -2322,10 +2322,10 @@ priyā́ḥ ← priyá- (nominal stem)
 अभू॑तं गो॒पा मि॑थु॒ना शु॑भस्पती प्रि॒या अ॑र्य॒म्णो दुर्याँ॑ अशीमहि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आवा॑मगन्त्सुम॒तिर्वा॑जिनीवसू॒ न्य᳡श्विना हृ॒त्सु कामा॑ अरंसत।  
-अभू॑तं गो॒पामि॑थु॒ना शु॑भस्पती प्रि॒या अ॑र्य॒म्णो दुर्याँ॑ अशीमहि ॥
+आ᳓ वाम् अगन्त् सुमति᳓र् वाजिनीवसू न्य् अ᳙श्विना हृत्सु᳓ का᳓मा अरंसत ।  
+अ᳓भूतं गोपा᳓ मिथुना᳓ शुभस् पती प्रिया᳓ अर्यम्णो᳓ दु᳓र्याँ अशीमहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

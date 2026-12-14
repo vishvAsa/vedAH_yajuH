@@ -104,10 +104,10 @@ notes.⌋
 This woman utters wish and prayer, as down she casts the husks of corn: Long live my lord and master! yea, a hundred autumns let him live!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं नार्युप॑ब्रूते॒ पूल्या॑न्यावपन्ति॒का।  
-दी॒र्घायु॑रस्तु मे॒ पति॒र्जीवा॑ति श॒रदः॑ श॒तम्॥
+इयं᳓ ना᳓र्य् उ᳓प ब्रूते पू᳓ल्यान्य् आवपन्तिका᳓ ।  
+दीर्घा᳓युर् अस्तु मे प᳓तिर् जी᳓वाति शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>
@@ -299,10 +299,10 @@ sahá ← sahá (invariable)
 अग्ने प्रजया सह ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तुभ्य॒मग्रे॒पर्य॑वहन्त्सू॒र्यां व॑ह॒तुना॑ स॒ह।  
-स नः॒ पति॑भ्यो जा॒यां दा अ॑ग्ने प्र॒जया॑स॒ह ॥
+तु᳓भ्यम् अ᳓ग्रे प᳓र्य् अवहन्त् सूर्यां᳓ वहतु᳓ना सह᳓ ।  
+स᳓ नः प᳓तिभ्यो जायां᳓ दा᳓ अग्ने प्रज᳓या सह᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -681,10 +681,10 @@ jī́vāti ← √jīv- (root)
 दी॒र्घायु॑रस्या॒ यः पति॒र्जीवा॑ति श॒रदः॑ श॒तम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुनः॒पत्नी॑म॒ग्निर॑दा॒दायु॑षा स॒ह वर्च॑सा।  
-दी॒र्घायु॑रस्या॒ यः पति॒र्जीवा॑तिश॒रदः॑ श॒तम् ॥
+पु᳓नः प᳓त्नीम् अग्नि᳓र् अदाद् आ᳓युषा सह᳓ व᳓र्चसा ।  
+दीर्घा᳓युर् अस्या यः᳓ प᳓तिर् जी᳓वाति शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1907,10 +1907,10 @@ sahá ← sahá (invariable)
 अग्ने प्रजया सह ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तुभ्य॒मग्रे॒पर्य॑वहन्त्सू॒र्यां व॑ह॒तुना॑ स॒ह।  
-स नः॒ पति॑भ्यो जा॒यां दा अ॑ग्ने प्र॒जया॑स॒ह ॥
+तु᳓भ्यम् अ᳓ग्रे प᳓र्य् अवहन्त् सूर्यां᳓ वहतु᳓ना सह᳓ ।  
+स᳓ नः प᳓तिभ्यो जायां᳓ दा᳓ अग्ने प्रज᳓या सह᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2289,10 +2289,10 @@ jī́vāti ← √jīv- (root)
 दी॒र्घायु॑रस्या॒ यः पति॒र्जीवा॑ति श॒रदः॑ श॒तम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुनः॒पत्नी॑म॒ग्निर॑दा॒दायु॑षा स॒ह वर्च॑सा।  
-दी॒र्घायु॑रस्या॒ यः पति॒र्जीवा॑तिश॒रदः॑ श॒तम् ॥
+पु᳓नः प᳓त्नीम् अग्नि᳓र् अदाद् आ᳓युषा सह᳓ व᳓र्चसा ।  
+दीर्घा᳓युर् अस्या यः᳓ प᳓तिर् जी᳓वाति शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2911,10 +2911,10 @@ sahá ← sahá (invariable)
 अग्ने प्रजया सह ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तुभ्य॒मग्रे॒पर्य॑वहन्त्सू॒र्यां व॑ह॒तुना॑ स॒ह।  
-स नः॒ पति॑भ्यो जा॒यां दा अ॑ग्ने प्र॒जया॑स॒ह ॥
+तु᳓भ्यम् अ᳓ग्रे प᳓र्य् अवहन्त् सूर्यां᳓ वहतु᳓ना सह᳓ ।  
+स᳓ नः प᳓तिभ्यो जायां᳓ दा᳓ अग्ने प्रज᳓या सह᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3280,10 +3280,10 @@ jī́vāti ← √jīv- (root)
 दी॒र्घायु॑रस्या॒ यः पति॒र्जीवा॑ति श॒रदः॑ श॒तम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुनः॒पत्नी॑म॒ग्निर॑दा॒दायु॑षा स॒ह वर्च॑सा।  
-दी॒र्घायु॑रस्या॒ यः पति॒र्जीवा॑तिश॒रदः॑ श॒तम् ॥
+पु᳓नः प᳓त्नीम् अग्नि᳓र् अदाद् आ᳓युषा सह᳓ व᳓र्चसा ।  
+दीर्घा᳓युर् अस्या यः᳓ प᳓तिर् जी᳓वाति शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

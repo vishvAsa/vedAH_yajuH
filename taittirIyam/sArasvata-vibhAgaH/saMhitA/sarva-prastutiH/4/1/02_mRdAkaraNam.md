@@ -536,7 +536,7 @@ carrying Agni who loves us.
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/030/07_yogeyoge_tavastaraM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -611,10 +611,10 @@ sákhāyaḥ ← sákhi- (nominal stem)
 सखाय इन्द्रम् ऊतये ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-योगे॑योगे त॒वस्त॑रं॒ वाजे॑वाजे हवामहे।  
-सखा॑य॒ इन्द्र॑मू॒तये॑ ॥
+यो᳓गेयोगे तव᳓स्तरं वा᳓जेवाजे हवामहे ।  
+स᳓खाय इ᳓न्द्रम् ऊत᳓ये ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -942,11 +942,11 @@ Indra, der bei jedem Unternehmen der Stärkere ist, bei jedem Entscheidungskampf
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. We, companions, call to aid Indra the very mighty at every  
 conjuncture, in every contest (? *vā́ja*).
 
-##### Notes
+**Notes**
 This verse is, without variant, RV. i. 30.7; also found in SV. (i. 163;  
 ii. 93), VS. (xi. 14), TS. (in iv. 1. 2¹), MS. (in ii. 7. 2), ⌊MP. i. 6.  
 3⌋. *Sákhāyas*, in **c**, which might be either nominative or vocative,  
@@ -3403,7 +3403,7 @@ Der weise Gutsherr Agni schritt rings um die Opfertränke her, Verleihend Schutz
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/22_pari_tvAgne.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -3502,10 +3502,10 @@ hantā́ram ← hantár- (nominal stem)
 हन्तारं भङ्गुरावताम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ त्वाग्ने॒ पुरं॑ व॒यं विप्रं॑ सहस्य धीमहि।  
-धृ॒षद्व॑र्णं दि॒वेदि॑वे ह॒न्तारं॑ भङ्गु॒राव॑तः ॥
+प᳓रि त्वाग्ने पु᳓रं वयं᳓ वि᳓प्रं सहस्य धीमहि ।  
+धृष᳓द्वर्णं दिवे᳓दिवे हन्ता᳓रं भङ्गुरा᳓वतः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -3593,6 +3593,7 @@ hantā́ram ← hantár- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - भेत्ता᳓रम् (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
+- भङ्गुर᳓-वतः (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -3886,12 +3887,12 @@ Als einen Burgwall wollen wir dich, den Redekundigen, du übermächtiger Agni um
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Thee, the devout ⌊*vípra*⌋, O Agni, powerful one, would we fain put  
 about us \[as\] a stronghold, \[thee\] of daring color, day by day,  
 slayer of the destructive one.
 
-##### Notes
+**Notes**
 The verse is RV. x. 87. 22, which has at the end the plural (*-vatām*);  
 further found in VS. (xi. 26) and MS. (ii. 7. 2), both of which agree  
 with RV., and in TS. (i. 5. 6⁴ et al.), which has for **d** *bhettā́ram  
@@ -3906,12 +3907,12 @@ means 'Found in Pāipp. xix., cited' \[from its previous occurrence in
 xvi., where, according to R's Collation for viii. 3. 22, the variants  
 are *sahasva* and *bhan̄gurāvatām*\]. R. in his Notes says expressly that  
 Ppp. too "has *vipram* for the correct *vapram*."⌋  
-##### Translation
+**Translation**
 22. Thee the devout, O Agni, powerful one, would we fain put about us  
 \[as\] a stronghold, \[thee\] of daring color, day by day, slayer of the  
 destructive one.
 
-##### Notes
+**Notes**
 We have had this verse above, as vii. 71. 1; for its different  
 correspondences and variants, see the note at that place; ⌊but Ppp. here  
 ends with *bhan̄gurāvatām*⌋. The comm., though he notes it as 'explained  

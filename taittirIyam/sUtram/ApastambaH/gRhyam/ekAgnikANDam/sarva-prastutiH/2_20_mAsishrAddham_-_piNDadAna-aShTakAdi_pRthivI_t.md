@@ -876,10 +876,10 @@ presentation of the *piṇḍas*, and this one while then rinsing the mouth
 Giving the son and grandson satisfaction, let these the present Waters full of sweetness, Pouring forth food and Amrit for the Fathers, refresh both these and those, the Goddess Waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॒त्रंपौत्र॑मभित॒र्पय॑न्ती॒रापो॒ मधु॑मतीरि॒माः।  
-स्व॒धां पि॒तृभ्यो॑ अ॒मृतं॒दुहा॑ना॒ आपो॑ दे॒वीरु॒भयां॑स्तर्पयन्तु ॥
+पुत्रं᳓ पौ᳓त्रम् अभितर्प᳓यन्तीर् आ᳓पो म᳓धुमतीर् इमाः᳓ ।  
+स्वधां᳓ पितृ᳓भ्यो अमृ᳓तं दु᳓हाना आ᳓पो देवी᳓र् उभ᳓यांस् तर्पयन्तु ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>

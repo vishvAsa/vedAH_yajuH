@@ -1093,15 +1093,15 @@ may I be in his favor as you [are]; let not one of you drive past another!
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/15_pancha_vyuShTIranu.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Five milkings after five dawnings; five seasons after the five-named  
 cow; five quarters arranged by the fifteenth—those (f.) \[are\]  
 one-headed toward one world.
 
-##### Notes
+###### Notes
 'The fifteenth' (masc. or neut. sing.) might mean also 'fifteen-fold, of  
 fifteen parts,' etc. The verse is found in the three other texts (as  
 above), but in TS.MS. (also in K.?) separated at some distance from  
@@ -1133,10 +1133,10 @@ Along the five dawnings are the five milkings, the seasons five along the five-n
 the five quarters arranged by the fifteenfold [stoma], having a common summit toward one world.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पञ्च॒ व्यु᳡ष्टी॒रनु॒ पञ्च॒ दोहा॒ गां पञ्च॑नाम्नीमृ॒तवोऽनु॒ पञ्च॑।  
-पञ्च॒ दिशः॑ पञ्चद॒शेन॒ क्लृप्तास्ता एक॑मूर्ध्नीर॒भि लो॒कमेक॑म् ॥
+प᳓ञ्च व्यु᳙ष्टीर् अ᳓नु प᳓ञ्च दो᳓हा गां᳓ प᳓ञ्चनाम्नीम् ऋत᳓वो᳓ ऽनु प᳓ञ्च ।  
+प᳓ञ्च दि᳓शः पञ्चदशे᳓न क्ळ्प्ता᳓स् ता᳓ ए᳓कमूर्ध्नीर् अभि᳓ लोक᳓म् ए᳓कम् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -1201,6 +1201,7 @@ the five quarters arranged by the fifteenfold [stoma], having a common summit to
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - कॢप्ताः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- समान᳓-मूर्ध्नीः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>

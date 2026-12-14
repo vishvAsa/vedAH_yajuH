@@ -156,10 +156,10 @@ In greatness bestowed on thee, O new moon,
 Grant us wealth of good heroes, O fortunate one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ दे॒वा अकृ॑ण्वन्भाग॒धेय॒ममा॑वास्ये सं॒वस॑न्तो महि॒त्वा।  
-तेना॑ नो य॒ज्ञं पि॑पृहि विश्ववारे र॒यिं नो॑ धेहि सुभगे सु॒वीर॑म् ॥
+य᳓त् ते देवा᳓ अ᳓कृण्वन् भागधे᳓यम् अ᳓मावास्ये संव᳓सन्तो महित्वा᳓ ।  
+ते᳓ना नो यज्ञं᳓ पिपृहि विश्ववारे रयिं᳓ नो धेहि सुभगे सुवी᳓रम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

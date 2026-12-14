@@ -53,10 +53,10 @@ the fortunate goddess who brought forth Indra, she has come here, harmonizing wi
 You are a ruler.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सिं॒हे व्या॒घ्र उ॒त या पृदा॑कौ॒ त्विषि॑र॒ग्नौ ब्रा॑ह्म॒णे सूर्ये॒ या।  
-इन्द्रं॒ या दे॒वी सु॒भगा॑ ज॒जान॒ सा न॒ ऐतु॒ वर्च॑सा संविदा॒ना ॥
+सिँहे᳓ व्याघ्र᳓ उत᳓ या᳓ पृ᳓दाकौ त्वि᳓षिर् अग्नौ᳓ ब्राह्मणे᳓ सू᳓र्ये या᳓ ।  
+इ᳓न्द्रं या᳓ देवी᳓ सुभ᳓गा जजा᳓न सा᳓ न ऐ᳓तु व᳓र्चसा संविदाना᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -267,10 +267,10 @@ For sap-rich Indra, I mix you sap-rich.
 For long-lived Indra, I mix you long-lived.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रा॑ज॒न्ये᳡ दुन्दु॒भावाय॑ताया॒मश्व॑स्य॒ वाजे॒ पुरु॑षस्य मा॒यौ।  
-इन्द्रं॒ या दे॒वी सु॒भगा॑ ज॒जान॒ सा न॒ ऐतु॒ वर्च॑सा संविदा॒ना ॥
+राजन्ये᳙ दुन्दुभा᳓व् आ᳓यतायाम् अ᳓श्वस्य वा᳓जे पु᳓रुषस्य मायौ᳓ ।  
+इ᳓न्द्रम् या᳓ देवी᳓ सुभ᳓गा जजा᳓न सा᳓ न ऐ᳓तु व᳓र्चसा सम्विदाना᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -520,10 +520,10 @@ In the chariot, in the dice, in the vigor of the bull, in the wind, in Parjanya,
 the fortunate goddess who brought forth Indra, she has come here, harmonizing with luster.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रथे॑ अ॒क्षेष्वृ॑ष॒भस्य॒ वाजे॒ वाते॑ प॒र्जन्ये॒ वरु॑णस्य॒ शुष्मे॑।  
-इन्द्रं॒ या दे॒वी सु॒भगा॑ ज॒जान॒ सा न॒ ऐतु॒ वर्च॑सा संविदा॒ना ॥
+र᳓थे अक्षे᳓ष्व् ऋषभ᳓स्य वा᳓जे वा᳓ते पर्ज᳓न्ये व᳓रुणस्य शु᳓ष्मे ।  
+इ᳓न्द्रम् या᳓ देवी᳓ सुभ᳓गा जजा᳓न सा᳓ न ऐ᳓तु व᳓र्चसा संविदाना᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -1400,10 +1400,10 @@ Like a mother, O Aditi, give him protection,
 O ye All-gods, that he may win old age.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मम॒ग्न आयु॑षे॒ वर्च॑से नय प्रि॒यं रेतो॑ वरुण मित्र राजन्।  
-मा॒तेवा॑स्मा अदिते॒ शर्म॑ यच्छ॒ विश्वे॑ देवा ज॒रद॑ष्टि॒र्यथास॑त् ॥
+इम᳓म् अग्ने आ᳓युषे व᳓र्चसे नय प्रियं᳓ रे᳓तो वरुण मित्र राजन् ।  
+माते᳓वास्मा अदिते श᳓र्म यछ वि᳓श्वे देवा जर᳓दष्टिर् य᳓था᳓सत् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

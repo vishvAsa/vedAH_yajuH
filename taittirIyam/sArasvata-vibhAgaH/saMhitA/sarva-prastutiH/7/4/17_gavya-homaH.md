@@ -20,7 +20,7 @@ title = "१७ गव्य-होमः"
 </details>
 
 <div class="js_include collapsed" newlevelforh1="2" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/169/01_mayobhUrvAto_abhi.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h2>सर्वाष् टीकाः ...{Loading}...</h2></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - गावः
@@ -402,7 +402,7 @@ Heilbringend wehe an der Wind die Kühe, sie mögen nahrungsreiche Kräuter fres
 </details>
 
 <div class="js_include collapsed" newlevelforh1="2" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/169/02_yAH_sarUpA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h2>सर्वाष् टीकाः ...{Loading}...</h2></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - गावः
@@ -826,7 +826,7 @@ Die ähnlich, gleich, verschieden sind an Farbe, und deren Namen Agni kennt durc
 </details>
 
 <div class="js_include collapsed" newlevelforh1="2" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/169/03_yA_deveShu.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h2>सर्वाष् टीकाः ...{Loading}...</h2></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - गावः
@@ -961,6 +961,7 @@ rirīhi ← √rā- 1 (root)
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - तनु᳓वम्
+- अस्म᳓-भ्यम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1192,7 +1193,7 @@ Die ihre Leiber zu den Göttern brachten und deren Farben alle Soma kennet, Die 
 </details>
 
 <div class="js_include collapsed" newlevelforh1="2" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/169/04_prajApatirmahyametA_rarANo.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h2>सर्वाष् टीकाः ...{Loading}...</h2></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - गावः
@@ -1318,7 +1319,7 @@ vayám ← ahám (pronoun)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - गो-स्थ᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- अकरि᳓त्यकः
+- अकः
 - ता᳓साम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - वय᳓म्
 - प्र-ज᳓या (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
@@ -1329,11 +1330,6 @@ vayám ← ahám (pronoun)
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 प्र॒जाप॑ति॒रिति॑ प्र॒जा-प॒तिः॒ । मह्य॑म् । ए॒ताः । ररा॑णः । विश्वैः॑ । दे॒वैः । पि॒तृभि॒रिति॑ पि॒तृ-भिः॒ । सव्ँ॒वि॒दा॒न इति॑ सम्-वि॒दा॒नः ॥ शि॒वाः । स॒तीः । उपेति॑ । नः॒ । गो॒ष्ठमिति॑ गो-स्थम् । एति॑ । अ॒कः॒ । तासा॑म् । व॒यम् । प्र॒जयेति॑ प्र-जया॑ । समिति॑ । स॒दे॒म॒ ॥
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
-
-- अकः
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1794,10 +1790,10 @@ The great mother of those of good vows, the wife of truth, we would invoke for a
 of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हीमू॒ षु मा॒तरं॑ सुव्र॒ताना॑मृ॒तस्य॒ पत्नी॒मव॑से हवामहे।  
-तु॑विक्ष॒त्राम॒जर॑न्तीमुरू॒चीं सु॒शर्मा॑ण॒मदि॑तिं सु॒प्रणी॑तिम् ॥
+मही᳓म् ऊ षु᳓ मात᳓रं सुव्रता᳓नाम् ऋत᳓स्य प᳓त्नीम् अ᳓वसे हवामहे ।  
+तुविक्षत्रा᳓म् अज᳓रन्तीम् उरूचीं᳓ सुश᳓र्माणम् अ᳓दितिं सुप्र᳓णीतिम् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -1835,9 +1831,37 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 म॒हीम्। ऊं॒ इति॑। सु। मा॒तर॑म्। सु॒ऽव्र॒ताना॑म्। ऋ॒तस्य॑। पत्नी॑म्। अव॑से। ह॒वा॒म॒हे॒। तु॒वि॒ऽक्ष॒त्राम्। अ॒जर॑न्तीम्। ऊ॒रू॒चीम्। सु॒ऽशर्मा॑णम्। अदि॑तिम्। सु॒ऽप्रनी॑तिम्। ६.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मही᳓म्
+- ऊं
+- सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- मात᳓रम्
+- सु-व्रता᳓नाम् (नञ्सुभ्याम् पा॰ ६.२.१७२)
+- ऋत᳓स्य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- प᳓त्नीम्
+- अ᳓वसे (शप् अनुदात्त पा॰ ३.१.४)
+- हवामहे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- तुवि-क्षत्रा᳓म् (समासस्य पा॰ ६.१.२२३)
+- अज᳓रन्तीम्
+- ऊरूची᳓म्
+- सु-श᳓र्माणम् (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
+- अ᳓दितिम्
+- सु-प्र᳓नीतिम्
+</details>
+
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 म॒हीम्। ऊँ॒ऽइत्यूँ॑। सु। मा॒तर॑म्। सु॒व्र॒ताना॑म्। ऋ॒तस्य॑। पत्नी॑म्। अव॑से। हु॒वे॒म॒। तु॒वि॒क्ष॒त्रामिति॑ तुविऽक्ष॒त्राम्। अ॒जर॑न्तीम्। उ॒रू॒चीम्। सु॒शर्मा॑ण॒मिति॑ सु॒ऽशर्मा॑णम्। अदि॑तिम्। सु॒प्रणी॑तिम्। सु॒प्रनी॑ति॒मिति॑ सु॒ऽप्रनी॑तिम्। ५।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- ऊँ
+- सुव्रता᳓नाम्
+- हुवेम
+- उरूची᳓म्
+- सुप्र᳓णीतिम्
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -1845,9 +1869,26 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 म॒हीम्। इत्यै॑। सु। मा॒तर॑म्। सुव्र॒ताना॒मति॑। सु॒ऽत्र॒ताना॑म्। ऋ॒तस्य॑। पत्नी॑म्। अव॑से। हुवेम। ५ तुविक्ष॒त्रामिति॑ि तुवि॑ऽक्ष॒त्राम्। अ॒जर॑न्तीम्। उ॒रू॒चीम्। सु॒शर्म॑ण॒मिति॑ सु॒ऽशर्म॑णम्। अदि॑तिम्। सुप्रणी॑तम्। सु॒ऽप्रनी॑ति॒मति॑ सु॒ऽप्रनी॑तम्। क्षु॒म्। ५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- इ᳓त्यै (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- सु-त्रता᳓नाम् (नञ्सुभ्याम् पा॰ ६.२.१७२)
+- उरूची᳓म्
+- सु-श᳓र्मणम्
+- क्षुम्
+</details>
+
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 म॒हीम् । उ॒ । स्विति॑ । मा॒तर॑म् । सु॒व्र॒ताना॒मिति॑ सु-व्र॒ताना॑म् । ऋ॒तस्य॑ । पत्नी॑म् । अव॑से । हु॒वे॒म॒ ॥ तु॒वि॒क्ष॒त्रामिति॑ तुवि-क्ष॒त्राम् । अ॒जर॑न्तीम् । उ॒रू॒चीम् । सु॒शर्मा॑ण॒मिति॑ सु-शर्मा॑णम् । अदि॑तिम् । सु॒प्रणी॑ति॒मिति॑ सु-प्रणी॑तिम् ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- उ (अनुदात्तम्, पा॰ ८.१.१८)
+- हुवेम
+- उरूची᳓म्
+- सु-प्र᳓णीतिम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -1882,8 +1923,6 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 
 टिप्पणी:   २−(महीम्) महतीम् (उ) अवधारणे (सु) सुष्ठु। सत्कारेण (मातरम्) मातृसमानहिताम् (सुव्रतानाम्) शोभनकर्मवताम् (ऋतस्य) सत्यधर्मस्य (पत्नीम्) पालयित्रीम् (अवसे) रक्षणाय (हवामहे) आह्वयामः (तुविक्षत्राम्) बहुबलां बहुधनाम् (अजरन्तीम्) अजराम् (उरूचीम्) अ० ३।३।१। बहुविस्तारगताम् (सुशर्म्माणम्) उत्तमगृहयुक्ताम्। बहुसुखवतीम् (अदितिम्) अ० २।२८।४। अदीनां पृथिवीम्-निघ० १।१। (सुप्रणीतिम्) सुष्ठु प्रकृष्टनीतियुक्ताम् ॥
 </details>
-
-<div class="js_include" includetitle="false" newlevelforh1="3" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/02_mahImU_Shu.md"> </div>
 
 <details><summary>उवट-टीका</summary>
 
@@ -2118,10 +2157,10 @@ svastáye ← svastí- (nominal stem)
 दैवीं॒ नावं॑ स्वरि॒त्रामना॑गस॒मस्र॑वन्ती॒मा रु॑हेमा स्व॒स्तये॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॒त्रामा॑णं पृथि॒वीं द्याम॑ने॒हसं॑ सु॒शर्मा॑ण॒मदि॑तिं सु॒प्रणी॑तिम्।  
-दैवीं॒ नावं॑ स्वरि॒त्रामना॑गसो॒ अस्र॑वन्ती॒मा रु॑हेमा स्व॒स्तये॑ ॥
+सुत्रा᳓माणं पृथिवीं᳓ द्या᳓म् अनेह᳓सं सुश᳓र्माणम् अ᳓दितिं सुप्र᳓णीतिम् ।  
+दै᳓वीं ना᳓वं स्वरित्रा᳓म् अ᳓नागसो अ᳓स्रवन्तीम् आ᳓ रुहेमा स्वस्त᳓ये ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -2203,6 +2242,7 @@ svastáye ← svastí- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
+- सु-श᳓माणम्
 - सुप्र᳓णीतिम्
 - अ᳓स्रवन्तम्
 </details>

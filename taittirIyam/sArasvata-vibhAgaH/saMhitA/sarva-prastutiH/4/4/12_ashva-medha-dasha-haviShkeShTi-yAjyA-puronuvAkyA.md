@@ -1327,6 +1327,7 @@ rich in ghee under the overlordship of Savitṛ, rich in milk, may the delight, 
 - गृणाहि
 - घृत᳓-वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - सवितः
+- आ᳓धि-पत्यैः
 - प᳓यस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - र᳓न्तिः (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - आ᳓शा (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -1382,6 +1383,18 @@ rich in ghee under the overlordship of Savitṛ, rich in milk, may the delight, 
 हे **स्तोमत्रयस्त्रिंशे** त्रयस्त्रिंशाख्यः स्तोमो यस्या ऊर्ध्वाया दिशः स स्तोमत्रयस्त्रिंशा, तत्संबोधनमिदम्।   **भुवनस्य पत्नि** भूतजातस्य पत्नी पालीयत्री (तत्संहबोधनमिदम्)।   हे **विवस्तद्-वाते** विवस्वन्नामको वातो   २१०८ वायुर्यस्याः सा विवस्वद्वाता तत्संबोधनमिदम्।   विवस्वते त्वा वाताय स्वाहेत्य् अन्यत्राऽऽम्नातम्।   
 तथाविधा **नोऽभिगृणाह्य्** अस्मान् प्रति हितमुपदिश।   
 हे **सवितर्** इयम् **आशा** दिङ्नोऽस्मान्प्रति घृतवती बहुलघुसंपादिका **ऽऽधिपत्यैर्** अधिकपालनशक्तिभिर् योजयित्री **पयस्वती** क्षीरसंपादिका **रन्तिः** प्रीतिहेतुर् अस्तुः।
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+घृतवती सवितराधिपत्त्यैः पयस्वती रन्तिराशानो अस्तु।  
+ghrtavatI savitarAdhipattyai:
+
+payasvatI rantirASAno astu ।  
+[[P16]] Meaning:  
+
+Oh Lord who creates and rules this world and its beings! May all the directions where I am, be filled with the abundance of ghee, milk and nourishing vastus and also become pleasant places where the kith and kin as well as friends are protected with (Your) power.
+
 </details>
 </details>
 
@@ -1466,6 +1479,7 @@ May Bṛhaspati, Mātariśvan, and Vāyu, the winds blowing together, sing prais
 - मातरि᳓श्वा
 - उत᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - वायुः᳓ (यासुट् परस्मैपदेषूदात्तो ङिच्च पा॰ ३.४.१०३)
+- सम्-धुवानाः᳓ (समासस्य पा॰ ६.१.२२३)
 - वा᳓ताः (उणा॰ ३.८६ तन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
@@ -1522,8 +1536,36 @@ May Bṛhaspati, Mātariśvan, and Vāyu, the winds blowing together, sing prais
 
 <details><summary>सायण-टीका</summary>
 
-दिशां मध्ये या **घ्रुवा** स्थिरा सूर्यगतिसापेक्षप्राच्या+++(=??)+++ दिवि भागरहिता समानरूपा दिग्  
-यश्च **ब्रृहस्पतिर्यो** ऽपि **मातरिश्वाख्यो** मुख्यवायुर्येचान्ये **संधुवानाः** सम्यक्तत्र तत्र कम्पयन्तो वातास्ते सर्वेऽपि नोऽभिगृणन्त्वस्मान्प्रति हितमुपदिशन्तु।   कीदृशी घ्रुवा, विष्णुपत्नी विष्णुः पतिः पालको यस्याः सा विष्णुपत्नी, अघोरा शान्तरूपा, अस्य सहसः सर्वस्य बलस्येशाना नियामिका, **मनोता** मनस्यूता पूजितेत्यर्थः।
+दिशां मध्ये या **ध्रुवा** स्थिरा  
+सूर्य-गति-सापेक्ष-प्राच्या  
+दिवि भाग-रहिता समान-रूपा दिग्  
+यश् च **ब्रृहस्पति र्यो** ऽपि **मातरिश्वाख्यो** मुख्यवायुर् येचान्ये **संधुवानाः** सम्यक् तत्र तत्र कम्पयन्तो वातास्ते सर्वेऽपि **नोऽभिगृणन्त्व्** अस्मान् प्रति हितम् उपदिशन्तु।  
+कीदृशी घ्रुवा,  
+विष्णुपत्नी विष्णुः पतिः पालको यस्याः सा विष्णुपत्नी,  
+अघोरा शान्तरूपा,  
+अस्य सहसः सर्वस्य बलस्येशाना नियामिका,  
+**मनोता** मनस्यूता पूजितेत्यर्थः।
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+ध्रुवा दिशां विष्णुपत्न्यघोराऽस्येशाना सहसो या मनोता॥  
+dhruvA diSAm vishNupatnyaghorA
+
+asyeSAnA sahaso yA manotA ॥  
+
+May VishNu patni, BhUmi PiraTTi, who blesses Her devotees with mental fortitude and forbearance, accept aDiyEn’s ArAdhanam and bless every one in this direction with Her anugraha sankalpam!
+
+बृहस्पतिर्मातरिश्वोत वायुस्सन्धुवाना वाता अभि नो गृणन्तु।  
+brhaspatir mAtariSvota vAyu:
+
+sandhuvAnA vAtA abhi no grNantu ।  
+Meaning:  
+
+Brhaspati (the deva guru), the enduring samAna vAyu, the life sustaining Vaayu known as mAtariSvA and other prANa vAyus wish us only hitam (auspiciousness).
+
+Comments: The mAtariSvAn is the messenger of Vivasvat, a Vedic God, who brought hidden fire to the Bhrgus (Rg Vedam I.93.6). mAtariSvAn can be considered as a Vedic god associated with domestic fire. The fire stick in which the fire grows is also known as mAtariSvAn. In essence, mAtariSvAn is one of the vAyu-s (life currents). It is some times equated with samAna vAyu, one of the panca (five) [[P17]] PrANAs. These PrANA-s govern critical bodily functions and control the bodily energies through the control of the different cakrAs (mUlAdhAra, svAdhishThAna, maNipUra, anAhata, viSuddha, Aj~nA and sahasrAram). The Panca PrANA-s themselves are: PrANa, apAna, vyAna, udAna and, samAna vAyus. They move in the PrANa maya koSam and are the primary life currents or vital airs. PrANa is the outgoing breath, apAna is the incoming breath, vyAna is the retained breath, udAna is the ascending breath and samAna is the equalizing breath. Control of these breaths through PrANAyAma yogam for better health and gaining of siddhis is a major field involving expert guidance. SrI bhUmi devi, nILA devi sameta SrI sthalasayana perumAL - tirukkaDalmallai (Thanks: SrI B Senthil Kumar)
+
 </details>
 </details>
 
@@ -1589,6 +1631,7 @@ Spacious, invigorating, prosperous, may she be auspicious to us in the lap of Ad
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- वि-स्तम्भः᳓ (समासस्य पा॰ ६.१.२२३)
 - दिवः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - धरु᳓णः
 - पृथिव्याः᳓
@@ -1603,6 +1646,7 @@ Spacious, invigorating, prosperous, may she be auspicious to us in the lap of Ad
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अ᳓दितिः
+- उप᳓-स्थे
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
@@ -1657,9 +1701,35 @@ Spacious, invigorating, prosperous, may she be auspicious to us in the lap of Ad
 **उपस्थे** स्वोत्सङ्गे स्थितान् **नो**ऽस्मान् प्रति   
 **शिवाऽस्तु** शान्ता सुखकरी भवतु।    
 कीदृश्य् अदितिः, **दिवो विष्टम्भो** द्युलोकस्याऽऽधारभूता  
-**पृथिव्या घरुणो** भूमेर्धारयित्री,  
-अस्य **जगत ईशाना** सर्वस्य जगतः स्वामिभूता,  
-विष्णुः पतिः पालको यस्याः सा **विष्णुपत्नी**, विश्वव्यचा जगद्व्यापिनी, इषयन्तीषमन्नं कुर्वती, सुभूतिः शोभनैश्वर्योपेता।
+**पृथिव्या धरुणो** भूमेर् धारयित्री,  
+**अस्य जगत ईशाना** सर्वस्य जगतः स्वामिभूता,  
+विष्णुः पतिः पालको यस्याः सा **विष्णुपत्नी**,  
+**विश्वव्यचा** जगद्-व्यापिनी, इषयन्तीषम् अन्नं कुर्वती, **सुभूतिः** शोभनैश्वर्योपेता।
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+vishTambho divo dharuNa: prthivyA
+
+asyeSAnA jagato vishNupatnI ॥  
+
+BhUmi devi, who supports the svarga lokam and stays as the foundation of the BhU lokam is the Lord’s dharma patni. She is also the Empress of all the Universe.
+
+विश्वव्यचा इषयन्ती सुभूतिः शिवा नो अस्त्वदितिरुपस्थे॥  
+
+viSvavyacA ishayantI subhUti:
+
+[[P18]] SivA no astvaditirupasthe ॥  
+Meaning:  
+
+Surrounding the universe are the invigorating (nourishing good food) victuals. May these be auspicious for us and stand near us!
+
+Prosperity and subhiksham-s are received through performance of yaj~nas SrI Ahobila Mutt, SelaiyUr Comments: In the spirit of the above mantra, one Yajur Veda Mantram deals with the beauty of the universe (Earth) as a source of prosperity, and happiness, a fit place to dwell upon comfortably, full of corn, milk, sweet juices and fruits. This mantram also points out that such prosperity and subiksham is gained through the performance of yaj~nams with the recitation of Vedic verses in many [[P19]] metres like GayatrI, trishTup and jagati. This mantram is: gAyatreNa tvA cchandasA parigrhNAmi traishTubhena cchandasA parigrhNAmi jAgatena tvA cchandasA parigrhNAmi sukshmA cAsi SivA cAsi syonA cAsi sushadA cAsyUrjasvatI cAsi payasvatI ca --- Yajur Vedam I.27 VedAs speak at length about flora and fauna at many places. Speaking of flora, the VedAs salute the Lord as Vanaspati, the Master of Forests and plants (atharva Vedam III.8), the food grains, the cereals, the creepers, the fruit bearing trees and non-fruit bearing trees, the medicinal herbs (oushadis). SrI Dhanvantari bhagavAn - Lord of the Oushadi-s Thanks: www.exoticindiaart.com [[P20]] aayarpAdi girls waking up Nappinnai (thanks: www.desikan.com) [[P21]] The connection between the previous nILA sUkta mantram focusing on the panca prANAs and the abundant food stuffs from the flora (cereals, grains, medicinal herbs) and their utilization for higher goals is seen in another yajur veda Mantram ( I.20): dhAnyamasi dhinuhi devAn prANAya tvA dAnAya tvA vyAnAya tvA dIrgamanu prasitimAyushe dhAm devo va: savitA hiraNyapANi: prati grbNAtyacchidreNa pANinA cakshuse tvA mahInAm payo’asi
+
+Meaning:  
+
+“The foodstuffs and water purified by the performance of yaj~nA strengthen the body and sense organs. May we resort to yaj~nA for sound health, for activities, for vitality, for long life full of happiness and prosperity. The glorious creator and emancipator of Universe, through His perfect Omnipresence, blesses us for dissemination of true sublime knowledge”.
+
 </details>
 </details>
 
@@ -2955,10 +3025,10 @@ vr̥tā́ ← vŕ̥t- (nominal stem)
 कया॒ शचि॑ष्ठया वृ॒ता ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कया॑ नश्चि॒त्र आ भु॑वदू॒ती स॒दावृ॑धः॒ सखा॑।  
-कया॒ शचि॑ष्ठया वृ॒ता ॥
+क᳓या नश् चित्र᳓ आ᳓ भुवद् ऊती᳓ सदा᳓वृधः स᳓खा ।  
+क᳓या श᳓चिष्ठया वृता᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3252,7 +3322,7 @@ __________________
 
 <details><summary>Wilson</summary>
 
-###### English translation:
+**English translation:**
 
 “By what means may he who is ever augmenting, who is wonderful, who is our friend, be present with us, by what most effective rite?”
 </details>
@@ -3530,10 +3600,10 @@ yáḥ ← yá- (pronoun)
 य एषां भृत्याम् ऋणधत् स जीवात् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॒द्ययु॑ङ्क्ते धु॒रि गा ऋ॒तस्य॒ शिमी॑वतो भा॒मिनो॑ दुर्हृणा॒यून्।  
-आ॒सन्नि॑षून्हृ॒त्स्वसो॑ मयो॒भून्य ए॑षां भृ॒त्यामृ॒णध॒त्स जी॑वात् ॥
+को᳓ अद्य᳓ युङ्क्ते धुरि᳓ गा᳓ ऋत᳓स्य शि᳓मीवतो भामि᳓नो दुर्हृणायू᳓न् ।  
+आस᳓न्निषून् हृत्स्व᳓सो मयोभू᳓न् य᳓ एषां भृत्या᳓म् ऋण᳓धत् स᳓ जीवात् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3572,6 +3642,8 @@ yáḥ ← yá- (pronoun)
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - शि᳓मीवतः (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- आस᳓न्न्-इषून् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- हृत्सु-अ᳓सः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
@@ -3818,13 +3890,13 @@ Wer schirrt heute die Rinder an das Joch der Opferordnung, die heftigen grimmige
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 6. Who yokes to the pole today the kine of righteousness, the diligent,  
 the bright, the slow to wrath (? *durhṛṇāyú*), that have arrows in the  
 mouth, that shoot at the heart, amiable ones? whoso shall prosper their  
 burden, he shall live.
 
-###### Notes
+**Notes**
 This strangely intruded verse ⌊cf. Weber, *Sb.* 1895, p. 819 n.⌋ is RV.  
 i. 84. 16 (also found in TS. iv. 2. 11³; MS. iii. 16. 4), without  
 variant ⌊save that TS. accents *dúrhṛṇāyūn*. SV. has it at i. 341 (next  

@@ -43,7 +43,7 @@ In this Anuvaka also the Mantras for placing bricks on the altar are given.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/15_sAkaMjAnAM_saptathamAhurekajaM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -134,10 +134,10 @@ víkr̥tāni ← √kr̥- (root)
 तेषा॑मि॒ष्टानि॒ विहि॑तानि धाम॒शः स्था॒त्रे रे॑जन्ते॒ विकृ॑तानि रूप॒शः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सा॑कं॒जानां॑ स॒प्तथ॑माहुरेक॒जं षडिद्य॒मा ऋष॑यो देव॒जा इति॑।  
-तेषा॑मि॒ष्टानि॒ विहि॑तानि धाम॒श स्था॒त्रे रे॑जन्ते॒ विकृ॑तानि रूप॒शः ॥
+साकंजा᳓नां सप्त᳓थम् आहुर् एकजं᳓ ष᳓ड् इ᳓द् यमा᳓ ऋ᳓षयो देवजा᳓ इ᳓ति ।  
+ते᳓षाम् इष्टा᳓नि वि᳓हितानि धामश᳓ स्थात्रे᳓ रेजन्ते वि᳓कृतानि रूपशः᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -426,13 +426,13 @@ Sie sagen, daß der Siebente unter den Paarweise geborenen ein Einling ist. Sech
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 16. Of those born together the seventh they call sole-born; six, they  
 say, are twins, god-born seers; the sacrifices (? *iṣṭá*) of them,  
 distributed according to their abodes, quake in their station, being  
 altered (*vi-kṛ*) in respect to form.
 
-##### Notes
+**Notes**
 *Iṣṭā́ni* in **c** might equally mean 'things desired.' *Sthātré* in  
 **d** is most probably loc. of *-trá*, since, if from *sthātṛ́*, we  
 should expect instead the ablative. ⌊The vs. recurs at TA. i. 3. 1 with  

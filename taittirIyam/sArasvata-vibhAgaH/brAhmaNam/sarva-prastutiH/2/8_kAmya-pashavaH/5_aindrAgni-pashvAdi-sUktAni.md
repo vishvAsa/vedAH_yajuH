@@ -569,7 +569,7 @@ Gebetes Herr, sei dieses Liedes Lenker, und Kindeskinder mögest du uns schaffen
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/067/07_sa_IM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - बृहस्पतिः
@@ -657,10 +657,10 @@ ví ← ví (invariable)
 ब्रह्म॑ण॒स्पति॒र्वृष॑भिर्व॒राहै॑र्घ॒र्मस्वे॑देभि॒र्द्रवि॑णं॒ व्या॑नट् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स ईं॑ स॒त्येभिः॒ सखि॑भिः शु॒चद्भि॒र्गोधा॑यसं॒ वि ध॑न॒सैर॑दर्दः।  
-ब्रह्म॑ण॒स्पति॒र्वृष॑भिर्व॒राहै॑र्घ॒र्मस्वे॑देभि॒र्द्रवि॑णं॒ व्या᳡नट् ॥
+स᳓ ईं सत्ये᳓भिः स᳓खिभिः शुच᳓द्भिर् गो᳓धायसं वि᳓ धनसै᳓र् अदर्दः ।  
+ब्र᳓ह्मणस् प᳓तिर् वृ᳓षभिर् वरा᳓हैर् घर्म᳓स्वेदेभिर् द्र᳓विणं व्य् आ᳙नट् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -687,7 +687,7 @@ ví ← ví (invariable)
 - गो᳓-धायसम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - धन-सैः᳓ (समासस्य पा॰ ६.१.२२३)
-- अदर्दरि᳓त्यदर्दः
+- अदर्दः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - ब्र᳓ह्मणः (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - प᳓तिः
 - वृ᳓ष-भिः (उणा॰ १.१५४ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
@@ -2690,7 +2690,7 @@ On the distant pathway of heaven, on the distant pathway of earth;
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/017/06_prapathe_pathAmajaniShTa.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पूषा
@@ -2789,10 +2789,10 @@ prajānán ← √jñā- (root)
 आ च॒ परा॑ च चरति प्रजा॒नन् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रप॑थे प॒थाम॑जनिष्ट पू॒षा प्रप॑थे दि॒वः प्रप॑थे पृथि॒व्याः।  
-उ॒भे अ॒भि प्रि॒यत॑मे स॒धस्थे॒ आ च॒ परा॑ च चरति प्रजा॒नन् ॥
+प्र᳓पथे पथा᳓म् अजनिष्ट पूषा᳓ प्र᳓पथे दिवः᳓ प्र᳓पथे पृथिव्याः᳓ ।  
+उभे᳓ अभि᳓ प्रिय᳓तमे सध᳓स्थे आ᳓ च प᳓रा च चरति प्रजान᳓न् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3018,12 +3018,12 @@ In der Ferne der Wege ist Pusan geboren, in der Ferne des Himmels, in der Ferne 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. On the forward road of the roads hath Pūshan been born, on the  
 forward road of heaven, on the forward road of the earth; unto both the  
 dearest stations, both hither and yon, goeth he, foreknowing.
 
-##### Notes
+**Notes**
 The verse is, without variation, RV. x. 17. 6 (also TB. ii. 8. 5³, and  
 MS. iv. 14. 16, the latter with *ájaniṣṭa* accented).
 </details>
@@ -7071,7 +7071,7 @@ Mit aller Kraft, die dein ist, mächt'ger Indra, gerühmter, hilf den Männern, 
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/027/03_indro_rAjA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -7170,10 +7170,10 @@ rā́dhaḥ ← rā́dhas- (nominal stem)
 चोद॒द्राध॒ उप॑स्तुतश्चिद॒र्वाक् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॒ राजा॒ जग॑तश्चर्षणी॒नामधि॑ क्षमि॒ विषु॑रूपं॒ यद॑स्ति।  
-ततो॑ ददाति दा॒शुषे॒ वसू॑नि॒ चोद॒द्राध॒ उप॑स्तुतश्चिद॒र्वाक् ॥
+इ᳓न्द्रो रा᳓जा ज᳓गतश् चर्षणीना᳓म् अ᳓धि क्ष᳓मि वि᳓षुरूपं य᳓द् अ᳓स्ति ।  
+त᳓तो ददाति दाशु᳓षे व᳓सूनि चो᳓दद् रा᳓ध उ᳓पस्तुतश् चिद् अर्वा᳓क् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -7407,13 +7407,13 @@ Indra ist König über die Welt, über die Völker, über das Mannigfaltige, das
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Indra \[is\] king of the moving creation (*jágat*), of human beings  
 (*carṣaṇí*), whatever of various form is upon the earth (*kṣám*); thence  
 he gives good things to his worshiper (*dāśvā́ṅs*); may he, whenever  
 praised, urge (*cud*) hitherward bestowal (*rā́dhas*).
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Gemini 3.8 Flash</summary>

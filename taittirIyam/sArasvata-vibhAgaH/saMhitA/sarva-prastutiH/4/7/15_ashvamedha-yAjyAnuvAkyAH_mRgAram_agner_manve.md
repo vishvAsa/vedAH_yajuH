@@ -415,10 +415,10 @@ Who wins the battle, who is in control through combat, who unites the three pros
 distressed, I praise Indra, I call upon him repeatedly: may he release us from distress.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः सं॑ग्रा॒मान्न॑यति॒ सं यु॒धे व॒शी यः पु॒ष्टानि॑ संसृ॒जति॑ द्व॒यानि॑।  
-स्तौमीन्द्रं॑ नाथि॒तो जो॑हवीमि॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+यः᳓ संग्रामा᳓न् न᳓यति सं᳓ युधे᳓ वशी᳓ यः᳓ पुष्टा᳓नि संसृज᳓ति द्वया᳓नि ।  
+स्तौ᳓मी᳓न्द्रं नाथितो᳓ जोहवीमि स᳓ नो मुञ्चत्व् अंहसः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -467,6 +467,7 @@ distressed, I praise Indra, I call upon him repeatedly: may he release us from d
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- सम्-ग्राम᳓म् (समासस्य पा॰ ६.१.२२३)
 - त्रया᳓णि (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - अँ᳓हसः
 </details>
@@ -867,10 +868,10 @@ We think of the ordinances of Vāyu and Savitṛ, [ye] who sustain that which ha
 who have become the two overlords of all: release us from transgression.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॒योः स॑वि॒तुर्वि॒दथा॑नि मन्महे॒ यावा॑त्म॒न्वद्वि॒शथो॒ यौ च॒ रक्ष॑थः।  
-यौ विश्व॑स्य परि॒भू ब॑भू॒वथु॒स्तौ नो॑ मुञ्चत॒मंह॑सः ॥
+वायोः᳓ सवितु᳓र् विद᳓थानि मन्महे या᳓व् आत्मन्व᳓द् विश᳓थो यौ᳓ च र᳓क्षथः ।  
+यौ᳓ वि᳓श्वस्य परिभू᳓ बभूव᳓थुस् तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

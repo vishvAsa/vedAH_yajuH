@@ -1395,7 +1395,7 @@ Drum schenk, o Gott, uns Heldenkraft, die weithin reicht, des Rühmens werth, O 
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/027/13_ILenyo_namasyastirastamAMsi.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -1457,10 +1457,10 @@ vŕ̥ṣā ← vŕ̥ṣan- (nominal stem)
 सम॒ग्निरि॑ध्यते॒ वृषा॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ई॒लेन्यो॑ नम॒स्य᳡स्ति॒रस्तमां॑सि दर्श॒तः।  
-सम॒ग्निरि॑ध्यते॒ वृषा॑ ॥
+ईले᳓न्यो नमस्य᳙स् तिर᳓स् त᳓मांसि दर्शतः᳓ ।  
+स᳓म् अग्नि᳓र् इध्यते वृ᳓षा ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -1721,7 +1721,7 @@ Der preisenswerth, verehrungswerth, hin durch das Dunkel sichtbar ist, Agni, der
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/027/14_vRSho_agniH.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -1789,10 +1789,10 @@ tám ← sá- ~ tá- (pronoun)
 तं ह॒विष्म॑न्त ईळते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृषो॑ अ॒ग्निः समि॑ध्य॒तेऽश्वो॒ न दे॑व॒वाह॑नः।  
-तं ह॒विष्म॑न्त ईडते ॥
+वृ᳓षो अग्निः᳓ स᳓म् इध्यते᳓ ऽश्वो न᳓ देववा᳓हनः ।  
+तं᳓ हवि᳓ष्मन्तः ईलते ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -2070,7 +2070,7 @@ Agni, der Stier, wird hell entflammt, gleich wie ein Ross, das Götter fährt, I
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/027/15_vRShaNaM_tvA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -2135,10 +2135,10 @@ dī́dyatam ← √dī- 1 (root)
 अग्ने॒ दीद्य॑तं बृ॒हत् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृष॑णं त्वा व॒यं वृ॑ष॒न्वृष॑णः॒ समि॑धीमहि।  
-अग्ने॒ दीद्य॑तं बृ॒हत् ॥
+वृ᳓षणं त्वा वयं᳓ वृषन् वृ᳓षणः स᳓म् इधीमहि ।  
+अ᳓ग्ने दी᳓द्यतं बृह᳓त् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -2416,7 +2416,7 @@ O Stier, dich wollen wir, den Stier, entflammen, die wir Stiere sind, O Agni, di
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/012/01_agniM_dUtaM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -2475,10 +2475,10 @@ yajñásya ← yajñá- (nominal stem)
 अ॒स्य य॒ज्ञस्य॑ सु॒क्रतु॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निं दू॒तं वृ॑णीमहे॒ होता॑रं वि॒श्ववे॑दसम्।  
-अ॒स्य य॒ज्ञस्य॑ सु॒क्रतु॑म् ॥
+अग्निं᳓ दूतं᳓ वृणीमहे हो᳓तारं विश्व᳓वेदसम् ।  
+अस्य᳓ यज्ञ᳓स्य सुक्र᳓तुम् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

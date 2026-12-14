@@ -62,6 +62,25 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 
 नरशरीराणामुपादानरूपाण्यन्नादिपञ्चभूतानि नारशब्देनोच्यन्ते। तेषु भूतेषु या आपो मुख्यास्ता अयनमाधारो यस्य विष्णोः सोऽयं नारायणः। समुद्रजलशायीत्यर्थः। तथा च स्मर्यते--- "आपो नारा इति प्रोक्ता आपो वै नरसूनवः। अयनं तस्य ताः प्रोक्तास्तेन नारायणः स्मृतः" इति स च कृष्णावतारे वसुदेवस्य पुत्रत्वाद्वासुदेवः। स च स्वकीयेन वास्तवेन परब्रह्मरूपेण व्यापित्वाद्विष्णुः। ता एता गायत्र्यश्चित्तशुद्ध्यर्थ ध्यानपुरःसरं जपितव्याः।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+ओं नारायणाय विद्महे वासुदेवाय धीमहि।  
+तन्नो विष्णुः प्रचोदयात्॥  
+[[P31]] om nArAyaNAya vidmahe vAsudevAya dhImahi ।  
+tanno vishNu: pracodayAt ॥ 14 ॥  
+
+‘Meditate on SrIman nArAyaNan alone’
+
+Meaning:  
+
+May we meditate on SrIman nArAyaNan alone! For accomplishing that, let us position Lord Vaasudevan in our minds. He is free from all blemishes (amalan) and nirmalan (untouched by the dosham through contact with vastus with dosham). May this all pervading Lord invigorate us to travel by sanmArgam to His supreme abode!
+
+Comments: This is the celebrated VishNu gAyatrI mantram. All the three vyApaka mantrams of the Lord are integrated here: ashTAkshari, dvadaSAkshari and shaTakshari.
+
+SrImate nArAyaNAya nama: dAsan, Oppiliappan Koil VaradAchAri Sadagopan
+
+</details>
 </div>
 </details>
 
@@ -640,6 +659,25 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 <details><summary>सायण-टीका</summary>
 
 नरशरीराणामुपादानरूपाण्यन्नादिपञ्चभूतानि नारशब्देनोच्यन्ते। तेषु भूतेषु या आपो मुख्यास्ता अयनमाधारो यस्य विष्णोः सोऽयं नारायणः। समुद्रजलशायीत्यर्थः। तथा च स्मर्यते--- "आपो नारा इति प्रोक्ता आपो वै नरसूनवः। अयनं तस्य ताः प्रोक्तास्तेन नारायणः स्मृतः" इति स च कृष्णावतारे वसुदेवस्य पुत्रत्वाद्वासुदेवः। स च स्वकीयेन वास्तवेन परब्रह्मरूपेण व्यापित्वाद्विष्णुः। ता एता गायत्र्यश्चित्तशुद्ध्यर्थ ध्यानपुरःसरं जपितव्याः।
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+ओं नारायणाय विद्महे वासुदेवाय धीमहि।  
+तन्नो विष्णुः प्रचोदयात्॥  
+[[P31]] om nArAyaNAya vidmahe vAsudevAya dhImahi ।  
+tanno vishNu: pracodayAt ॥ 14 ॥  
+
+‘Meditate on SrIman nArAyaNan alone’
+
+Meaning:  
+
+May we meditate on SrIman nArAyaNan alone! For accomplishing that, let us position Lord Vaasudevan in our minds. He is free from all blemishes (amalan) and nirmalan (untouched by the dosham through contact with vastus with dosham). May this all pervading Lord invigorate us to travel by sanmArgam to His supreme abode!
+
+Comments: This is the celebrated VishNu gAyatrI mantram. All the three vyApaka mantrams of the Lord are integrated here: ashTAkshari, dvadaSAkshari and shaTakshari.
+
+SrImate nArAyaNAya nama: dAsan, Oppiliappan Koil VaradAchAri Sadagopan
+
 </details>
 </div>
 </details>
@@ -5115,10 +5153,10 @@ vr̥tā́ ← vŕ̥t- (nominal stem)
 कया॒ शचि॑ष्ठया वृ॒ता ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कया॑ नश्चि॒त्र आ भु॑वदू॒ती स॒दावृ॑धः॒ सखा॑।  
-कया॒ शचि॑ष्ठया वृ॒ता ॥
+क᳓या नश् चित्र᳓ आ᳓ भुवद् ऊती᳓ सदा᳓वृधः स᳓खा ।  
+क᳓या श᳓चिष्ठया वृता᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -5631,10 +5669,10 @@ vásu ← vásu- (nominal stem)
 दृ॒ळ्हा चि॑दा॒रुजे॒ वसु॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कस्त्वा॑ स॒त्यो मदा॑नां॒ मंहि॑ष्ठो मत्स॒दन्ध॑सः।  
-दृ॒ढा चि॑दा॒रुजे॒ वसु॑ ॥
+क᳓स् त्वा सत्यो᳓ म᳓दानां मं᳓हिष्ठो मत्सद् अ᳓न्धसः ।  
+दृल्हा᳓ चिद् आरु᳓जे व᳓सु ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -6218,10 +6256,10 @@ bhavāsi ← √bhū- (root)
 शतं᳓ भवास्य् ऊति᳓भिः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भी षु णः॒ सखी॑नामवि॒ता ज॑रितॄ॒णाम्।  
-श॒तं भ॑वास्यू॒तिभिः॑ ॥
+अभी᳓ षु᳓ नः स᳓खीनाम् अविता᳓ जरितॄणा᳓म् ।  
+शतं᳓ भवास्य् ऊति᳓भिः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -7093,10 +7131,10 @@ yós ← yós (invariable)
 शय्ँयोर् अ॒भि स्र॑वन्तु नः ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ दे॒वीर॒भिष्ट॑य॒ आपो॑ भवन्तु पी॒तये॑।  
-शं योर॒भि स्र॑वन्तु नः ॥
+शं᳓ नो देवी᳓र् अभि᳓ष्टय आ᳓पो भवन्तु पीत᳓ये ।  
+शं᳓ यो᳓र् अभि᳓ स्रवन्तु नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -7424,7 +7462,7 @@ Zur Hülfe seien heilvoll uns die Himmelswasser und zum Trunk, Von ihnen ström'
 
 <details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (देवीः-आपः) दिव्यगुणवत्यो दृश्यमानाः-स्नानार्हाः पानार्हा आपः (नः) अस्माकं (अभिष्टये) स्नानक्रियायै ‘अभिपूर्वात्ष्टै वेष्टने [भ्वादिः]ततः किः प्रत्ययः’। (पीतये) पानक्रियायै (शं भवन्तु) कल्याणरूपाः कल्याणकारिण्यो भवन्तु,ताः आपः (शंयोः) रोगाणां शमनं भयानां यावनं पृथक्करणं“शमनं च रोगाणां यावनं च भयानाम्” [निरु० ४।२१](../../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/अभिस्रवन्तु) अभितः-उभयतः स्रावयन्तु वाहयन्तु ॥४॥
+पदार्थान्वयभाषाः -  (देवीः-आपः) दिव्यगुणवत्यो दृश्यमानाः-स्नानार्हाः पानार्हा आपः (नः) अस्माकं (अभिष्टये) स्नानक्रियायै ‘अभिपूर्वात्ष्टै वेष्टने [भ्वादिः]ततः किः प्रत्ययः’। (पीतये) पानक्रियायै (शं भवन्तु) कल्याणरूपाः कल्याणकारिण्यो भवन्तु,ताः आपः (शंयोः) रोगाणां शमनं भयानां यावनं पृथक्करणं“शमनं च रोगाणां यावनं च भयानाम्” [निरु० ४।२१](../../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009अभिस्रवन्तु) अभितः-उभयतः स्रावयन्तु वाहयन्तु ॥४॥
 </details>
 </div>
 </details>
@@ -7510,10 +7548,10 @@ yācāmi ← √yāc- (root)
 अ॒पो या॑चामि भेष॒जम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ईशा॑ना॒ वार्या॑णां॒ क्षय॑न्तीश्चर्षणी॒नाम्।  
-अ॒पो या॑चामि भेष॒जम् ॥
+ई᳓शाना वा᳓र्याणां क्ष᳓यन्तीश् चर्षणीना᳓म् ।  
+अपो᳓ याचामि भेषज᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -7836,10 +7874,10 @@ ráṇāya ← ráṇa- (nominal stem)
 महे᳓ र᳓णाय च᳓क्षमे
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॒ हि ष्ठा म॑यो॒भुव॒स्ता न॑ ऊ॒र्जे द॑धातन।  
-म॒हे रणा॑य॒ चक्ष॑से ॥
+आ᳓पो हि᳓ ष्ठा᳓ मयोभु᳓वस् ता᳓ न ऊर्जे᳓ दधातन ।  
+महे᳓ र᳓णाय च᳓क्षसे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -8427,10 +8465,10 @@ uśatī́ḥ ← √vaś- (root)
 उ॒श॒तीरि॑व मा॒तरः॑ ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वः॑ शि॒वत॑मो॒ रस॒स्तस्य॑ भाजयते॒ह नः॑।  
-उ॑श॒तीरि॑व मा॒तरः॑ ॥
+यो᳓ वः शिव᳓तमो र᳓सस् त᳓स्य भाजयतेह᳓ नः ।  
+उशती᳓र् इव मात᳓रः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

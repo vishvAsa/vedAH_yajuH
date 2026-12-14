@@ -109,10 +109,10 @@ vāvr̥dhe ← √vr̥dh- (root)
 स्तो᳓मैर्वत्स᳓स्य वावृधे
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हाँ इन्द्रो॒ य ओज॑सा प॒र्जन्यो॑ वृष्टि॒माँ इ॑व।  
-स्तोमै॑र्व॒त्सस्य॑ वावृधे ॥
+महाँ᳓ इ᳓न्द्रो य᳓ ओ᳓जसा पर्ज᳓न्यो वृष्टिमाँ᳓ इव ।  
+स्तो᳓मैर् वत्स᳓स्य वावृधे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

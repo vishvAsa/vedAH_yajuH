@@ -422,10 +422,10 @@ with *suvarcās*, and **d**, reading *cārye*.⌋ \*⌊Misprinted *vaśānā́m*
 Thou for weal hast clothed thee in this garment: thou hast become our cows' sure guard from curses. Live thou a hundred full and plenteous autumns: then living, fair thyself, shalt deal forth treasures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परी॒दं वासो॑ अधिथाः स्व॒स्तयेऽभू॑र्वापी॒नाम॑भिशस्ति॒पा उ॑।  
-श॒तं च॒ जीव॑ श॒रदः॑ पुरू॒चीर्वसू॑नि॒ चारु॒र्वि भ॑जासि॒ जीव॑न् ॥
+प᳓रीदं᳓ वा᳓सो अधिथाः स्वस्त᳓ये᳓ ऽभूर् वापीना᳓म् अभिशस्तिपा᳓ उ ।  
+शतं᳓ च जी᳓व शर᳓दः पुरूची᳓र् व᳓सूनि चा᳓रुर् वि᳓ भजासि जी᳓वन् ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>

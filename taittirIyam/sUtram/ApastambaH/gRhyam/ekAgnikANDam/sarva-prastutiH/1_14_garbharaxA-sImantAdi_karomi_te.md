@@ -138,10 +138,10 @@ makes the meter correct.
 With that auspicious general flow wherewith steers propagate their kind, Do thou obtain thyself a son: be thou a fruitfu! mother-cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यानि॑ भ॒द्राणि॒ बीजा॑न्यृष॒भा ज॒नय॑न्ति च।  
-तैस्त्वं पु॒त्रं वि॑न्दस्व॒ सा प्र॒सूर्धेनु॑का भव ॥
+या᳓नि बद्रा᳓णि बी᳓जान्य् ऋषभा᳓ जन᳓यन्ति च ।  
+तै᳓स् त्वं᳓ पुत्रं᳓ विन्दस्व सा᳓ प्रसू᳓र् धे᳓नुका भव ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>

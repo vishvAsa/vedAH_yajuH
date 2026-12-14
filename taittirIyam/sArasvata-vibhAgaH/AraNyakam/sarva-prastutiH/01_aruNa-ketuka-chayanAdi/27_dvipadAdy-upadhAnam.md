@@ -895,15 +895,15 @@ Geschart mit den Aditja's und den Marut's mög' Indra sein der Schützer unsrer 
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/31_aShTAchakrA_navadvArA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 31. Eight-wheeled, nine-doored, is the impregnable stronghold of the  
 gods; in that is a golden vessel, heaven-going (*svargá*), covered with  
 light.
 
-##### Notes
+###### Notes
 The verse is found also in TA. (i. 27. 2-3), which reads *hiraṇmayas* in  
 **c**, and inserts *lokás* after *svargás* in **d**. ⌊Reminiscences of  
 this verse are seen in x. 8. 43 **a, b**.⌋
@@ -914,10 +914,10 @@ this verse are seen in x. 8. 43 **a, b**.⌋
 The fort of Gods, impregnable, with circles eight and portals nine, Contains a golden treasure-chest, celestial, begirt with light.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ष्टाच॑क्रा॒ नव॑द्वारा दे॒वानां॒ पूर॑यो॒ध्या।  
-तस्यां॑ हिर॒ण्ययः॒ कोशः॑ स्व॒र्गो ज्योति॒षावृ॑तः ॥
+अष्टा᳓चक्रा न᳓वद्वारा देवा᳓नां पू᳓र् अयोध्या᳓ ।  
+त᳓स्यां हिरण्य᳓यः को᳓शः स्वर्गो᳓ ज्यो᳓तिषा᳓वृतः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>

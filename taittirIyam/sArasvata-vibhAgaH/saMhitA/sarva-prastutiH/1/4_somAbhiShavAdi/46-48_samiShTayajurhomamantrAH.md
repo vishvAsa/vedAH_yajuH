@@ -54,10 +54,10 @@ May Tvastr, Visnu, accord generously
 Wealth with offspring to the sacrificer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता रा॒तिः स॑वि॒तेदं जु॑षन्तां प्र॒जाप॑तिर्नि॒धिप॑तिर्नो अ॒ग्निः।  
-त्वष्टा॒ विष्णुः॑ प्र॒जया॑ संररा॒णो यज॑मानाय॒ द्रवि॑णं दधातु ॥
+धाता᳓ रातिः᳓ सविते᳓दं᳓ जुषन्तां प्रजा᳓पतिर् निधि᳓पतिर् नो अग्निः᳓ ।  
+त्व᳓ष्टा वि᳓ष्णुः प्रज᳓या संरराणो᳓ य᳓जमानाय द्र᳓विणं दधातु ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -102,6 +102,12 @@ Wealth with offspring to the sacrificer.
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 धा॒ता । रा॒तिः । स॒वि॒ता । इ॒दम् । जु॒ष॒न्ता॒म् । प्र॒जाप॑ति॒रिति॑ प्र॒जा-प॒तिः॒ । नि॒धि॒पति॒रिति॑ निधि-पतिः॑ । नः॒ । अ॒ग्निः ॥ त्वष्टा॑ । विष्णुः॑ । प्र॒जयेति॑ प्र-जया॑ । सँ॒र॒रा॒ण इति॑ सम्-र॒रा॒णः । यज॑मानाय । द्रवि॑णम् । द॒धा॒तु॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- निधि-प᳓तिः
+- सम्-रराणः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (कानच् चितः पा॰ ६.१.१६३))
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
@@ -273,15 +279,15 @@ _______
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/053_sarvato_raxaNam/03_saM_varchasA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. We have become united with splendor, with fatness (*páyas*), with  
 bodies (*tanū́*), with propitious mind; let Tvashṭar make for us here  
 wider room; let him smooth down what of our body is torn apart.
 
-##### Notes
+###### Notes
 This verse is found also in many other texts, its first half generally  
 without variation; only PB. (i. 3. 9: this half-verse alone) has  
 *tapobhis* for *tanūbhis* at end of **a**. VS. (ii. 24 et al.) has for  
@@ -308,10 +314,10 @@ May Tvastr make fortune for us [1];
 May he set right whatever is amiss in our bodies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं वर्च॑सा॒ पय॑सा॒ सं त॒नूभि॒रग॑न्महि॒ मन॑सा॒ सं शि॒वेन॑।  
-त्वष्टा॑ नो॒ अत्र॒ वरी॑यः कृणो॒त्वनु॑ नो मार्ष्टु त॒न्वो॒३॒॑ यद्विरि॑ष्टम् ॥
+सं᳓ व᳓र्चसा प᳓यसा सं᳓ तनू᳓भिर् अ᳓गन्महि म᳓नसा सं᳓ शिवे᳓न ।  
+त्व᳓ष्टा नो अ᳓त्र व᳓रीयः कृणोत्व् अ᳓नु नो मार्ष्टु तन्वो᳙३ य᳓द् वि᳓रिष्टम् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -358,6 +364,7 @@ May he set right whatever is amiss in our bodies.
 
 - व᳓रिवः
 - तनु᳓वः (स्वादिभ्यः श्नुः पा॰ ३.१.७३, पा॰ ३.१.३)
+- वि᳓-लिष्टम् (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -749,14 +756,14 @@ _______
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/05_yajna_yajnam.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. O sacrifice, go to the sacrifice; go to the lord of sacrifice; go to  
 \[thine\] own source (*yóni*): hail!
 
-##### Notes
+###### Notes
 ⌊Prose.⌋ The same formula is found, without variant, as VS. viii. 22 a,  
 and in TS. i. 4. 44³\* and MS. i. 3. 38. The *saṁhitā*-mss. add a stroke  
 of punctuation before *svā́ṁ* which is wanting in the other texts, and  
@@ -794,10 +801,10 @@ go to thine own birthplace;
 hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यज्ञ॑ य॒ज्ञं ग॑च्छ य॒ज्ञप॑तिं गच्छ।  
-स्वां योनिं॑ गच्छ॒ स्वाहा॑ ॥
+य᳓ज्ञ यज्ञं᳓ गछ यज्ञ᳓पतिं गछ ।  
+स्वां᳓ यो᳓निं गछ स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -1006,14 +1013,14 @@ _______
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/06_eSha_te.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. This \[is\] thy sacrifice, O lord of sacrifice, accompanied with  
 song-utterance, of excellent heroism: hail!
 
-##### Notes
+###### Notes
 ⌊Prose.⌋ Again the A V. mss. add a punctuation-mark before *suvī́ryaḥ*,\*  
 omitted in our text, but given by SPP.; the other texts (VS. viii. 22 b;  
 TS.MS. as above) do not have it. TS. differs only by reading *suvī́raḥ;*  
@@ -1041,10 +1048,10 @@ hail!
 This is your sacrifice, O lord of the sacrifice, with the hymn of praise, with good heroes, svāhā!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ष ते॑ य॒ज्ञो य॑ज्ञपते स॒हसू॑क्तवाकः।  
-सु॒वीर्यः॒ स्वाहा॑ ॥
+एष᳓ ते यज्ञो᳓ यज्ञपते सह᳓सूक्तवाकः ।  
+सुवी᳓र्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -1081,6 +1088,7 @@ This is your sacrifice, O lord of the sacrifice, with the hymn of praise, with g
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - सह᳓सूक्त-वाकः
+- सु-वी᳓रः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/7 व्यत्यस्त-स्वराः)</summary>

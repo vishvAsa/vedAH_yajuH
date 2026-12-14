@@ -97,6 +97,64 @@ He was born of the waters and the elixirs of the earth; he moved round in the ru
 
 योऽयं विराड्रूपो नारायणाख्यः पुरुषः सोऽयमद्भ्यः सम्भूतः सर्वत्र व्याप्तेषु जलेषु क्षीरमध्ये मण्डवद्ब्रह्माण्डगोलकमुत्पन्नम् । न केवलमद्भ्य एव किंतु पृथिव्यै रसाच्च भूम्याः सम्बन्धी योऽयं रसः सारस्तस्मादप्युत्पन्नः । "मण्डस्य योऽयं घनीभावः स पार्थिवः ये च तन्मध्ये द्रवांशास्त आप्याः, यत्कठिनं सा पृथिवी, यद्द्रवं तदापः" इत्यादिश्रुतेः । विश्वकर्मणो जगत्कर्तुः परमेश्वरादधिसमवर्तताऽऽधिक्येन निष्पन्नो योऽयं ब्रह्माण्डाभिमानी चेतनः पुमान्सोऽयमीश्वरांशस्तस्य विराट्पुरुषस्य रूपं चतुर्दशलोकरूपावयवसंस्थानं विदधन्निष्पादयंस्त्वष्टा विश्वकर्मा जगदीश्वरः । एति प्रवर्तते । पुरुषस्य विराडाख्यस्य सम्बन्धि तद्विश्वं प्रसिद्धं देवमनुष्यादिरूपं सर्वं जगदग्रे सृष्ट्यादावाजानं सर्वत उत्पन्नम् ।
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+MASTER BUILDER (vishva karma)
+
+ad-bhyas-sam-bhU-tah pR~-thi-vyai ra-sA-A-chcha ।  
+
+vish-va-kar -ma-Nas-sa -ma -var-ta-tA-dhi
+
+।  
+
+tas-ya tvaSH--TA vi-da-dhad
+
+-rU-pa-mE-ti ।  
+
+tat-pu-ru -SHas-ya
+
+vish-va -mA-JA-na -ma-grE-E ॥19॥  
+
+ad-bhyah (from water)
+
+sam-bhU-tah (produced)
+
+pR~thi-vyaih (Earth)
+
+ra-sAh (elements)
+
+cha (and) ।  
+
+vi sh-va-kar-ma-Nah (cosmic architect)
+
+sa-ma-var-ta-ta (to appear)
+
+a-dhi (more) ।  
+
+ta-sya (his)
+
+tvaSH-TA (carpenter, craftsman)
+
+vi-da-dhat (established, crafted)
+
+rU-pam (form)
+
+E-ti (thus) ।  
+
+tat (that)
+
+pu-ru-SHa-sya (puruSHa's)
+
+vish-vam (all)
+
+A-JA-nam (formed)
+
+a-grE (in the beginning) ॥19॥  
+
+From water, earth, and elements the cosmos was fashioned by the cosmic architect, who is greater than the cosmos. He (who was “all” before all was), as the master carpenter, crafted all the forms early on. (Mantra 19)
+
+</details>
 </details>
 
 </div>
@@ -161,7 +219,7 @@ I know this mighty Purusha whose colour is like the Sun, beyond the reach of dar
 - विदित्वा᳓ (क्त्वा पा॰ ३.१.३)
 - अ᳓ति (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - मृत्यु᳓म्
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - अन्यः᳓
 - प᳓न्थाः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -320,6 +378,70 @@ I know this great Puruṣa of the colour of the sun, out of the darkness; he, wh
 
 भावार्थभाषाः -  माणसे जर इहलोक व परलोकाच्या सुखाच्या इच्छा बाळगतील, तर महान स्वयंप्रकाशी (सूर्याप्रमाणे) आनंदस्वरूप, (अंधःकारापासून) अज्ञानापासून दूर असलेल्या परमेश्वराला जाणूनच मृत्यू वगैरेच्या दुःख सागरातून पृथक होऊ शकतील. हाच (खरा) सुखदायक मार्ग आहे यापेक्षा कोणताही वेगळा असा मुक्तीचा मार्ग नाही.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P30]] SPIRITUAL REALIZATION (tatva sAxAtkAram)
+
+vE-dA-ha-mE -tam pu-ru -SHam ma-hAn-tam-m~
+
+।  
+
+A-dit-ya-var -Nam ta-ma -sah pa-ra
+
+-stAt~।  
+
+ta-mE-vam vi-dvA-na-mR~-ta i-ha bha
+
+-va-ti ।  
+
+nAn-yah pan-thA vid-ya-tE-ya
+
+-nA-ya ॥20॥  
+
+vE-dAh (know)
+
+a-ham (I)
+
+E-tam (that)
+
+pu-ru-SHam (puruSHa)
+
+ma–hAn-tam (supreme) ।  
+
+A-dit-ya-var-Nam (brilliant as Sun)
+
+ta-ma-sah (darkness)
+
+pa-ra-stAt (transcends) ।  
+
+tam (him)
+
+E-vam (thus)
+
+vi-dvA-n (who knows)
+
+a-mR~ta (immortal)
+
+i-ha (here)
+
+bha-va-ti (becomes) ।  
+
+na (no)
+
+an-yah (other)
+
+pan-thA (way)
+
+vi-dya-tah (know of or exists)
+
+a-ya-nA-ya (for liberation) ॥20॥  
+
+I have realized the supreme puruSHa, brilliant as the solar hue and beyond the veil of darkness (tamas). Knowing him thus, one will gain immortality in this very life. There is no other (better) way for liberation.
+
+(Mantra 20)
+
+</details>
 </details>
 
 </div>
@@ -389,6 +511,62 @@ Prajāpati moves in the womb of the creation; he becomes born in various forms, 
 <details><summary>सायण-टीका</summary>
 
 ब्रह्माण्डरूपे गर्भेऽन्तर्मध्ये प्रजापतिर्विग्रहवान्भूत्वा चरति । स च वास्तवेन रूपेण सत्यं ज्ञानमनन्तं ब्रह्मेत्यादिश्रुत्या प्रतिपादनादजायमान एव तथाऽपि मायिकेन रूपेण बहुधा स्थावरजङ्गमादिबहुप्रकारो विशेषेण जायते । तस्य प्रजापतेर्योनिं जगत्कारणरूपं वास्तवं स्वरूपं धीरा धैर्यवन्तो योगेन निरुद्धेन्द्रिया महात्मानो जानन्ति । वेधसो विधातारः सृष्टिकर्तारस्तमेवोपास्य मरीचीनां मरीच्यत्रिप्रमुखानां(णां) महर्षीणां पदं जगदुत्पादकत्वलक्षणमिच्छन्ति ।
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P31]] The LORD DWELLS WITHIN (antaryAmin)
+
+pra-JA-pa -tish-cha-ra-ti gar-bhE
+
+an-ta-ha ।  
+
+a-JA-ya -mA-nO
+
+ba-hu-dhA vi-JA-ya-tE ।  
+
+tas-ya dhee-rAH pa-ri -JA-nan-ti yO-nim-m~
+
+।  
+
+ma-ree -chee-nAm pa-da-mi -chcHan-ti vE-dha-sa
+
+-ha॥ 21॥  
+
+pra-JA-pa-tih (as procreator)
+
+cha-ra-ti (lives, moves)
+
+gar-bhE (in the womb)
+
+an-ta-ha (inside) ।  
+
+a-JA-ya-mA-nah (unborn)
+
+ba-hu-dhA (in many ways)
+
+vi-JA-ya-tE (appears) ।  
+
+tas-ya (his)
+
+dhee-rAh (wise)
+
+pa-ri-JA-nan-ti (understand)
+
+yO-nim (as the route cause or primary source) ।  
+
+ma-ree-chee-nAm (mareechi and alike)
+
+pa-dam (state or positions)
+
+i-chcHa-nti (desirous)
+
+vE-dha-sa-ha (daxa brahma and other subsequent creators) ॥ 21॥  
+
+He dwells in every womb. Himself unborn, yet giving birth to all. The aspirers of the exalted state of mareechi and other ancient sages realize puruSHa as the source.
+
+(Mantra 21)
+
 </details>
 </details>
 
@@ -595,6 +773,56 @@ Salutation to that shining Brahman, who shines for the sake of the gods, who is 
 
 भावार्थभाषाः -  हे माणसांनो ! ज्या ईश्वराने सर्वांच्या हितासाठी अन्न निर्माण व्हावे म्हणून सूर्य उत्पन्न केलेला आहे. त्याच परमेश्वराची उपासना करा.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P32]] SPIRITUAL GLOW (brahma tEJas)
+
+yO dE-vEbh-ya A-ta
+
+-pa-ti ।  
+
+yO dE-vA-nA-Am pu-rO-hi
+
+-ta-ha ।  
+
+pUr-vO yO dE-vEbh-yO
+
+JA-ta-ha ।  
+
+na-mO ru-chA-ya brA-h-ma
+
+-yE ॥22॥  
+
+yah (who)
+
+dE-vEbhyah [among dE-vAs (celestials)]
+
+A-ta-pa-ti (shines)।  
+
+yah (who)
+
+dE-vA-nAm [of dE-vAs (celestials)]
+
+pu-rO-hi-ta-ha (leader, well wisher)।  
+
+pUr-vah (before)
+
+yah (who)
+
+dE-vE- bhyah (god's)
+
+JA-ta-ha (born)।  
+
+na-mah (salutations)
+
+ru-chA-ya (brilliance, essence)
+
+brAh-ma-yE (pa-ra brah-man) ॥22॥  
+
+All salutations to that essence (radiance) of brahman, who shines bright amidst dEvAs (celestials). He is the preeminent master of dEvAs (celestials). (Mantra 22)
+
+</details>
 </details>
 
 </div>
@@ -795,6 +1023,60 @@ The gods, while producing the lights of the Brahman (consciousness), said in the
 
 भावार्थभाषाः -  विद्वानांचे पहिले कर्तव्य असे आहे की, (त्यांनी लोकांना सांगावे की) जी माणसे ईश्वर, धर्मामध्ये अभिरूची, उपदेश, अध्यापन, धार्मिकता, जितेंद्रियता, शरीर व आत्मशक्ती वाढवितात त्यांना सर्व उत्तम गुण व भोग प्राप्त होतात.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P33]] REWARD of REALIZATION (brahma gnA-na pha-lam)
+
+ru-cham brA-hman^ Ja-na-yan
+
+-ta-ha ।  
+
+dE-vA a-grE ta-da
+
+-b-ru-vann~ ।  
+
+yas-t-vai-vam brA-Ah
+
+-ma-NO vi-dyAt~ ।  
+
+tas-ya
+
+dE-vA a-san-va-shE-E ॥ 23॥  
+
+ru-cham (essence)
+
+brA-hmam (of knowledge of brahman)
+
+Ja-na-yan-tah (emanates, sends forth) ।  
+
+dE-vAh [dE-vAs (celestials)]
+
+a-grE (in the beginning)
+
+tat (this)
+
+a-b-ru-vann (said)।  
+
+yah-tu (whoever indeed)
+
+E-vam (thus)
+
+brA-hma-Nah (inclination towards brahman)
+
+vi-dyAt (knows) ।  
+
+ta-sya (his)
+
+dE-vAh[dE-vAs (celestials)]
+
+a-san (will be)
+
+va-shE (control) ॥ 23॥  
+
+dEvAs (celestials) that early on tasted the essence of brahman, said this: “Whoever knows the brahman thus, will indeed have mastery over us.” (Mantra 23)
+
+</details>
 </details>
 
 </div>
@@ -845,6 +1127,120 @@ A Yajus Mantra.
 
 ह्रीर्लज्जाभिमानिनी देवता । लक्ष्मीरैश्वर्याभिमानिनी देवता । हे परमात्मन् ह्रीश्च लक्ष्मीश्च ते तव पत्न्यौ भार्यास्थानीये ।
 </details>
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P34]] WEALTH & HUMILITY (dharma aishvarya samanvayam)
+
+hreesh-cha -tE lax-meesh-cha pa-tnyau-u
+
+।  
+
+a-hO-rAt-rE
+
+pArsh-vE । na-xa  
+-trA-Ni rU-pam ।  
+
+a-shvi-nau vyAt-tam-m~
+
+। i-SHTam ma  
+-ni-SHA-Na ।  
+
+a-mum ma
+
+-ni-SHA-Na । sar-vam  
+ma-ni-SHA-Na ॥24॥  
+
+Om shAn-tih shAn-tih shAn-tihi
+
+॥  
+
+hreeh (dignity, humility)
+
+cha (also)
+
+tE (Your)
+
+lax-meeh (shree, wealth)
+
+cha (also)
+
+pa-tnyau (consorts)।  
+
+a-hO-rA-trE (day and night)
+
+pA-r-shvE (sides) ।  
+
+na-xa-trA-Ni (stars)
+
+rU-pam (form, attributes, beauty spots) ।  
+
+a-shvi-nau (Sky and Earth)
+
+vyA-ttam (wide open mouth) ।  
+
+i –SHTam (desires)
+
+ma- ni-SHA-Na (grant) ।  
+a-mum (happiness) ma-ni-SHA-Na (grant us) ।  
+
+sar-vam (all that is)
+
+ma-ni-SHA-Na (grant us) ॥24॥  
+
+Wealth (shree) & dignity (hree) are Your consorts day & night are Your sides, stars are Your beauty spots sky and earth are the upper and lower jaws of Your wide open mouth. Grant me all that I desire. Grant me happiness. Grant me all there is! Bestow peace in all spheres of existence.
+
+(Mantra 24)
+
+[[P35]] shAnti mantra for taittireeya araNyaka prashnah 3 is recited at he beginning and conclusion of the pu-ru-SHa sU-k-ta Om ta-ch-cHam yO-rA-vR~
+
+-Nee-ma-hE ।  
+
+(Note: ch-cHam is Pronounced as ch-cHaiN^)
+
+gA-tum ya-gn^yA-ya
+
+।  
+
+gA-tum ya-gn^ya-pa
+
+-ta-yE ।  
+
+dai-vee-ee sva-sti-ras
+
+-tu-na-ha । sva-stir-mA-nu  
+-SHE-bhya-ha ।  
+
+Ur-dh-vam Ji
+
+-gA-tu bhE-SHa-Jam ।  
+Shan nO as-tu dvi-pa-dE-E । shan cha-tu-SHpa-dE ।  
+
+Om shAn-tih shAn-tih shAn-ti-hi
+
+॥  
+
+Om (The all encompassing sacred sound).
+
+We salute the congregation.
+
+May the yagn^ya ( sacrificial spirit) flourish.
+
+May the performer of yagn^ya (one with spirit of sacrifice) flourish. The divine grace be upon us. The divine grace be upon mankind. May plants grow upwards (bountiful).
+
+Auspiciousness be to the two footed animals.
+
+Auspiciousness be to the four footed (animals).
+
+Om (The all encompassing sacred sound).
+
+(May) three fold peace (prevail).
+
+Peace-(from natural calamities, acts of god, a-dhi-dai-vik), peace-(from physical ailments, a-dhi-bhau-tik),
+
+peace- (within, a-dhyAt-mik) ॥  
+
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ अहोरात्रे</summary>

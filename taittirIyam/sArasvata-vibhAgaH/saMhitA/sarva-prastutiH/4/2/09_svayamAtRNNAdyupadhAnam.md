@@ -3030,7 +3030,7 @@ Dies Opfer mögen netzen hold die grossen Erd' und Himmel uns, Und füllen uns m
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/022/20_tadviShNoH_paramaM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विष्णुः
@@ -3140,10 +3140,10 @@ iva ← iva (invariable)
 ह- तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः दिवीव चक्षुराततमिति ॥ १८ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्विष्णोः॑ पर॒मं प॒दं सदा॑ पश्यन्ति सू॒रयः॑।  
-दि॒वी᳡व॒ चक्षु॒रात॑तम् ॥
+त᳓द् वि᳓ष्णोः परमं᳓ पदं᳓ स᳓दा पश्यन्ति सूर᳓यः ।  
+दिवी᳓व च᳓क्षुर् आ᳓ततम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3182,6 +3182,12 @@ iva ← iva (invariable)
 तत्। विष्णोः॑। प॒र॒मम्। प॒दम्। सदा॑। प॒श्य॒न्ति॒। सू॒रयः॑। दि॒वी᳙वेति॑ दिविऽइ॑व। चक्षुः॑। आत॑त॒मित्यात॑तम्। ५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- दिवी᳙वेति दिवि-इव (इव अनुदात्तम् पा॰ ८.१.१८)
+- आ᳓ततम् (गतिरनन्तरः पा॰ ६.२.४९)
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 सत्। विष्णोः॑। प॒र॒मम्। प॒दम्। सदा॑। प॒श्य॒न्ति॒। सू॒रयः॑। दि॒वी᳙वेति॑ दिविऽइ॑व। चक्षुः॑। आत॑त॒मित्यात॑तम्। ६।
@@ -3190,6 +3196,8 @@ iva ← iva (invariable)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - स᳓त्
+- दिवी᳙वेति दिवि-इव (इव अनुदात्तम् पा॰ ८.१.१८)
+- आ᳓ततम् (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
@@ -3492,11 +3500,11 @@ he means to say when he says, 'The wise ever behold that highest step of Vishṇ
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. That highest step of Vishṇu the patrons (*sūrí*) ever behold, like an  
 eye stretched on the sky.
 
-##### Notes
+**Notes**
 In all the texts, this verse is given in connection with the preceding  
 one. RV.SV., and also VS. (vi. 5), have precisely our text; TS. (i. 3.  
 6² et al.) differs only by accenting, according to its usage, *divī́  
@@ -3572,6 +3580,22 @@ Auf ihn, des Vischnu höchsten Tritt; der wie des Himmels Auge glänzt, Schaun f
 <details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - पादटिप्पनी</summary>
 
 टिप्पणी:   या मंत्रात ‘परमम्’ पदम् या पदाचा अर्थ युरोपियन विल्सन साहेबांनी स्वर्ग होऊ शकत नाही, असे म्हटले आहे. हा त्यांचा भ्रम आहे. कारण परमपदाचा अर्थ स्वर्गच आहे. ॥ २० ॥
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P18]] तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः।  
+दिवीव चक्षुराततम्॥  
+tad vishNO: paramam padam sadA pasyanti sooraya: ।  
+divIva cakshurAtatam ॥  
+
+--Rg Vedam: I.22.20
+
+**MEANING**
+
+“The wise and true seekers realize the Lord through meditation within their own self; they see Him vividly as the eye ranges over the sky”.
+
+antaryAmi (thanks madhavapriya devidAsi)
 </details>
 </details>
 </div>

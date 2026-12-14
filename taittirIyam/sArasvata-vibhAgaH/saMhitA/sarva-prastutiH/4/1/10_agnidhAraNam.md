@@ -261,15 +261,15 @@ may all that be clarified butter for you; relish that, O youngest one!
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/055_rAyaspoShaprAptiH/01_rAtriMrAtrimaprayAtaM_bharanto-shvAyeva.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Night after night bringing to him without mixture, as fodder to a  
 horse that stands, let not us, O Agni, thy neighbors, receive harm,  
 reveling with abundance of wealth, with food (*íṣ*).
 
-##### Notes
+###### Notes
 The verse corresponds nearly with VS. xi. 75, also with a verse in TS.  
 iv. i. 10¹ and MS. ii. 7. 7. VS. begins **a** with *áhar-ahar* (but śB.  
 vi. 6. 4¹ ⌊like KśS. xvi. 6. 2⌋ gives a *pratīka* with *rā́trīṁ-rātrīm*  
@@ -351,10 +351,10 @@ Night after night bringing [food] without negligence, as grass to a horse standi
 rejoicing together in vigor with wealth's increase, o Agni, may we, your neighbors, not suffer harm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रात्रिं॑रात्रि॒मप्र॑यातं॒ भर॒न्तोऽश्वा॑येव॒ तिष्ठ॑ते घा॒सम॒स्मै।  
-रा॒यस्पोषे॑ण॒ समि॒षा मद॑न्तो॒ मा ते॑ अग्ने॒ प्रति॑वेशा रिषाम ॥
+रा᳓त्रिंरात्रिम् अ᳓प्रयातं भ᳓रन्तो᳓ ऽश्वायेव ति᳓ष्ठते घास᳓म् अस्मै᳓ ।  
+राय᳓स् पो᳓षेण स᳓म् इषा᳓ म᳓दन्तो मा᳓ ते अग्ने प्र᳓तिवेशा रिषाम ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -409,6 +409,7 @@ rejoicing together in vigor with wealth's increase, o Agni, may we, your neighbo
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- अ᳓प्र-यावम्
 - अ᳓श्वाय (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - इव (अनुदात्तम्, पा॰ ८.१.१८)
 - अस्मै (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)

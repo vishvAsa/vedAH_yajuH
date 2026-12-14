@@ -2525,15 +2525,15 @@ of those we seek thy favor.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/040_sarasvAn/01_yasya_vratam.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. \[He\] whose \[established\] course all the cattle go, in whose  
 course stand the waters, in whose course the lord of prosperity is  
 entered—him, Sarasvant, we call to aid.
 
-##### Notes
+###### Notes
 The verse is found in several other texts: TS. (iii. 1. 11³), MS. (iv.  
 10. 1), AśS. (iii. 8. 1), śśS. (vi. 11. 8); and it is a supplement  
 (Aufrecht,² p. 678) to RV. vii. 96. All these agree in reading *vratám*  
@@ -2561,10 +2561,10 @@ In whose vow all beasts move, in whose vow the waters stand,
 in whose vow the lord of nourishment is established—that Sarasvant we would invoke for aid.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ व्र॒तं प॒शवो॒ यन्ति॒ सर्वे॒ यस्य॑ व्र॒त उ॑पतिष्ठन्त॒ आपः॑।  
-यस्य॑ व्र॒ते पु॑ष्ट॒पति॒र्निवि॑ष्ट॒स्तं सर॑स्वन्त॒मव॑से हवामहे ॥
+य᳓स्य व्रतं᳓ पश᳓वो य᳓न्ति स᳓र्वे य᳓स्य व्रत᳓ उपतिष्ठन्त आ᳓पः ।  
+य᳓स्य व्रते᳓ पुष्टप᳓तिर् नि᳓विष्टस् तं᳓ स᳓रस्वन्तम् अ᳓वसे हवामहे ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -2612,6 +2612,7 @@ in whose vow the lord of nourishment is established—that Sarasvant we would in
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- पुष्टि-प᳓तिः
 - हुवेम
 </details>
 
@@ -2752,7 +2753,7 @@ This Sarasvant let us call on for aid.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/02/032/06_sinIvAli_pRthuShTuke.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सिनीवाली
@@ -2846,10 +2847,10 @@ prajā́m ← prajā́- (nominal stem)
 जु॒षस्व॑ ह॒व्यम् [37]  आहु॑तम्प्र॒जान्दे॑वि दिदिड्ढि नः ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सिनी॑वालि॒ पृथु॑ष्टुके॒ या दे॒वाना॒मसि॒ स्वसा॑।  
-जु॒षस्व॑ ह॒व्यमाहु॑तं प्र॒जां दे॑वि दिदिड्ढि नः ॥
+सि᳓नीवालि पृ᳓थुष्टुके या᳓ देवा᳓नाम् अ᳓सि स्व᳓सा ।  
+जुष᳓स्व हव्य᳓म् आ᳓हुतं प्रजां᳓ देवि दिदिड्ढि नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3170,11 +3171,11 @@ Sinivali mit breitem Zopfe, die du Schwester der Götter bist, genieße die geop
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. O Sinīvālī, of the broad braids, that art sister of the gods! enjoy  
 thou the offered oblation; appoint us progeny, O goddess.
 
-##### Notes
+**Notes**
 Some of the mss. (including our Bp.P.) wrongly leave *ási* unaccented in  
 **b**. Most of our mss. read *didiḍhḍhi* in **d**, but SPP. reports  
 nothing of the kind from his authorities; Ppp. gives *didiḍhi*. The  
@@ -3271,7 +3272,7 @@ Breitflechtige Sinīvālī, die du der Götter Schwester bist, Geniess' den darg
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/02/032/07_yA_subAhuH.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सिनीवाली
@@ -3352,10 +3353,10 @@ sinīvālyaí ← sinīvālī́- (nominal stem)
 सिनीवाल्यै जुहोतन ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या सु॑बा॒हुः स्व॑ङ्गु॒रिः सु॒षूमा॑ बहु॒सूव॑री।  
-तस्यै॑ वि॒श्पत्न्यै॑ ह॒विः सि॑नीवा॒ल्यै जु॑होतन ॥
+या᳓ सुबाहुः᳓ स्वङ्गुरिः᳓ सुषू᳓मा बहुसू᳓वरी ।  
+त᳓स्यै विश्प᳓त्न्यै हविः᳓ सिनीवाल्यै᳓ जुहोतन ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -3430,6 +3431,7 @@ sinīvālyaí ← sinīvālī́- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- सु-पाणिः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - विश्प᳓त्नियै
 </details>
 
@@ -3598,11 +3600,11 @@ Sinivali mit schönen Armen, schönen Fingern, die leicht gebärende, viel gebä
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. She that is of good arms, of good fingers, bearing well, giving birth  
 to many—to that Sinīvālī, mistress of the people, offer ye oblation.
 
-##### Notes
+**Notes**
 The verse is RV. ii. 32. 7, without variant (also TS.MS., as above, both  
 with *supāṇís* for *subāhús*). Ppp. reads in **a, b** *suman̄galis  
 suṣumā*.

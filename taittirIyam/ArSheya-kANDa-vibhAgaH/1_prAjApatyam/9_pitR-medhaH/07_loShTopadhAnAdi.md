@@ -43,7 +43,7 @@ Ceremony for raising a tumulus over the relic jar.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/018/13_utte_stabhnAmi.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पितृमेधः
@@ -155,10 +155,10 @@ yamáḥ ← yamá- (nominal stem)
 ए॒ताँ स्थूणां॑ पि॒तरो॑ धारयन्तु॒ तेऽत्रा॑ य॒मस्साद॑नात्ते मिनोतु ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ते॑ स्तभ्नामिपृथि॒वीं त्वत्परी॒मं लो॒गं नि॒दध॒न्मो अ॒हं रि॑षम्।  
-ए॒तां स्थूणां॑ पि॒तरो॑धारयन्ति ते॒ तत्र॑ य॒मः साद॑ना ते कृणोतु ॥
+उ᳓त् ते स्तभ्नामि पृथिवीं᳓ त्व᳓त् प᳓रीमं᳓ लोगं᳓ निद᳓धन् मो᳓ अह᳓म् रिषम् ।  
+एतां᳓ स्थू᳓णां पित᳓रो धारयन्ति ते त᳓त्र यमः᳓ सा᳓दना ते कृणोतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -498,12 +498,12 @@ Ich stemme die Erde über dir empor. Wenn ich diese Scholle niederlege, möchte 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 52. I brace up (*ut-stabh*) the earth from about thee; setting down this  
 clod (? *logá*), let me take no harm; this pillar do the Fathers  
 maintain for thee; let Yama there make seats for thee.
 
-##### Notes
+**Notes**
 The corresponding RV. verse (x. 18. 13) reads in **c-d** *dhārayantu té  
 ‘trā* ⌊p. *te átra*⌋, and ends with *minotu*. The TA. (in vi. 7. 1)  
 reads *tabhnomi* in **a** ⌊despite the interposition of *te:* an  
@@ -679,7 +679,7 @@ O earth, make him comfortful; do not check him; become full of good residence fo
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/018/12_uchChvanchamAnA_pRthivI.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पितृमेधः
@@ -776,10 +776,10 @@ viśvā́hā ← viśvā́hā (invariable)
 ते गृ॒हासो॑ मधु॒श्चुतो॒ विश्वाहा॑स्मै शर॒णास्स॒न्त्वत्र॑ ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उच्छ्वञ्च॑मानापृथि॒वी सु ति॑ष्ठतु स॒हस्रं॒ मित॒ उप॒ हि श्रय॑न्ताम्।  
-ते गृ॒हासो॑घृत॒श्चुतः॑ स्यो॒ना वि॒श्वाहा॑स्मै शर॒णाः स॒न्त्वत्र॑ ॥
+उ᳓च्छ्व᳓ञ्चमाना पृथिवी᳓ सु᳓ तिष्ठतु सह᳓स्रं मि᳓त उ᳓प हि᳓ श्र᳓यन्ताम् ।  
+ते᳓ गृहा᳓सो घृतश्चु᳓तः स्योना᳓ विश्वा᳓हास्मै शरणाः᳓ सन्त्व् अ᳓त्र ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1061,12 +1061,12 @@ Sich aufwölbend soll die Erde recht feststehen, denn tausend Pfosten sollen ang
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 51. Let the earth kindly remain swelling up, for let a thousand props  
 support (*upa-śri*) it; let these houses, dripping with ghee, pleasant,  
 be forever a refuge for him there (*átra*).
 
-##### Notes
+**Notes**
 ⌊As to *uchváñc-*, see note to vs. 50.⌋ The verse is RV. x. 18. 12,  
 which in **c** reads *bhavantu* for *syonā́s*. TA. (in vi. 7. 1) has in  
 **a** *úchmáñc-* ⌊so Calc. ed.: Poona has *ucchmáñc-*⌋ and *hí*  

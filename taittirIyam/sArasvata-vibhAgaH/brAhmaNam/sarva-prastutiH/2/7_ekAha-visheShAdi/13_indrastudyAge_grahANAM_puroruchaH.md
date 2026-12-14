@@ -654,7 +654,7 @@ An wessen Trank mag sich erfreun der Stier mit seinem Vielgespann, Der Vritrafei
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/007/05_indraM_vayaM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -723,10 +723,10 @@ yújam ← yúj- (nominal stem)
 युजव्ँ॑ वृ॒त्रेषु॑ व॒ज्रिण॑म् ॥41॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रं॑ व॒यं म॑हाध॒न इन्द्र॒मर्भे॑ हवामहे।  
-युजं॑ वृ॒त्रेषु॑ व॒ज्रिण॑म् ॥
+इ᳓न्द्रं वयं᳓ महाधन᳓ इ᳓न्द्रम् अ᳓र्भे हवामहे ।  
+यु᳓जं वृत्रे᳓षु वज्रि᳓णम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2596,7 +2596,7 @@ Komm her zu uns, versehn mit allen Hülfen, Gebet annehmend, du mit goldnen Ross
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/069/06_indrAya_gAva.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -2668,10 +2668,10 @@ yát ← yá- (pronoun)
 यत्सी॑मुपह्व॒रे वि॒दत् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा॑य॒ गाव॑ आ॒शिरं॑ दुदु॒ह्रे व॒ज्रिणे॒ मधु॑।  
-यत्सी॑मुपह्व॒रे वि॒दत् ॥
+इ᳓न्द्राय गा᳓व आशि᳓रं दुदुह्रे᳓ वज्रि᳓णे म᳓धु ।  
+य᳓त् सीम् उपह्वरे᳓ विद᳓त् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

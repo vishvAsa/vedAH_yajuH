@@ -1089,12 +1089,13 @@ víśvāya ← víśva- (nominal stem)
 दृ॒शे विश्वा॑य॒ सूर्य॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदु॒ त्यं जा॒तवे॑दसं दे॒वं व॑हन्ति के॒तवः॑।  
-दृशे विश्वा॑य॒ सूर्य॑म् ॥  
-उदु॒ त्यं जा॒तवे॑दसं दे॒वं व॑हन्ति के॒तवः॑।  
-दृ॒शे विश्वा॑य॒ सूर्य॑म् ॥
+उ᳓द् उ त्यं᳓ जात᳓वेदसं देवं᳓ वहन्ति केत᳓वः ।  
+दृ᳓शे᳓ वि᳓श्वाय सू᳓र्यम् ॥
+
+उ᳓द् उ त्यं᳓ जात᳓वेदसं देवं᳓ वहन्ति केत᳓वः ।  
+दृशे᳓ वि᳓श्वाय सू᳓र्यम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1106,7 +1107,7 @@ víśvāya ← víśva- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - त्य᳓म्
 - जात᳓-वेदसम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - देव᳓म् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
@@ -1140,7 +1141,7 @@ víśvāya ← víśva- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- ऊँ-इ᳓त्यूँ
+- ऊँ
 - सू᳓र्य्यम्
 - सू᳓र्य्यम्
 - उ (अनुदात्तम्, पा॰ ८.१.१८)
@@ -1449,11 +1450,11 @@ Dort fahren den Gott Jatavedas seine Strahlen herauf, auf daß die ganze Welt de
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 16. This heavenly Jātavedas the lights (*ketú*) draw (*vah*) up, for  
 every one to see the sun.
 
-###### Notes
+**Notes**
 Or *sū́ryam* may be in apposition with *jātávedasam*. 'Draw,' i.e. as  
 horses do. This verse, with the eight that follow, constitute RV. i. 50.  
 1-9, in the same order of verses, and with few variants; they are also  

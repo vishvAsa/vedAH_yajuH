@@ -467,15 +467,15 @@ Anointeth the ways with mead and ghee.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/03_madhvA_yajnam.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. With honey he attains the sacrifice, pleased, the praised of men  
 (*nárāśáṅsa*), Agni the well-doing, the heavenly impeller (*savitár*),  
 having all choice things.
 
-##### Notes
+###### Notes
 All the other texts, including Ppp., read in **a** *prīṇānás*, of which  
 our *prāiṇ-* is doubtless to be regarded as a blundering corruption.  
 VS.TS. have before it *nakṣase;* and, in **b**, *agne*, with  
@@ -502,9 +502,9 @@ Delighting, as Naraśansa, O Agni,
 The kindly god Savitr, with every boon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मध्वा॑ य॒ज्ञं न॑क्षति प्रैणा॒नो नरा॒शंसो॑ अ॒ग्निः सु॒कृद्दे॒वः स॑वि॒ता वि॒श्ववा॑रः ॥
+म᳓ध्वा यज्ञ᳓म् नक्षति प्रैणानो᳓ न᳓राशं᳓सो अग्निः᳓ सुकृ᳓द् देवः᳓ सविता᳓ विश्व᳓वारः ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -2667,14 +2667,14 @@ may Agni the slaughterer prepare the oblation.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/12_agne_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. O Agni, hail! make thou, O Jātavedas, the sacrifice for Indra; let  
 all the gods enjoy this oblation.
 
-##### Notes
+###### Notes
 The Yajus-texts put the pause in its proper place before *víśve*. For  
 *yajñám*, TS.VS. read *havyám*, and MS. has *devébhyas;* Ppp. has  
 *bhāgam*. This "*purauṣṇih*" counts (if we divide the last two pādas as  
@@ -2703,10 +2703,10 @@ O Agni, Jātavedas, utter 'svāhā' to the oblation for Indra;
 may all the gods enjoy this offering.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ग्ने॒ स्वाहा॑ कृणुहि जातवेदः।  
-इन्द्रा॑य य॒ज्ञं विश्वे॑ दे॒वा ह॒विरि॒दं जु॑षन्ताम् ॥
+अ᳓ग्ने स्वा᳓हा कृणुहि जातवेदः ।  
+इ᳓न्द्राय यज्ञं᳓ वि᳓श्वे देवा᳓ हवि᳓र् इदं᳓ जुषन्ताम् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -2954,7 +2954,7 @@ may all the gods enjoy this offering.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/121/01_hiraNyagarbhaH_samavartatAgre.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - कः
@@ -3074,10 +3074,10 @@ vidhema ← √vidh- (root)
 तस्मै देवाय हविषा विधेम ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॑रण्यग॒र्भः सम॑वर्त॒ताग्रे॑ भू॒तस्य॑ जा॒तः पति॒रेक॑ आसीत्।  
-स दा॑धार पृथि॒वीमु॒त द्यां कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ॥
+हिरण्यगर्भः᳓ स᳓म् अवर्तता᳓ग्रे भूत᳓स्य जातः᳓ प᳓तिर् ए᳓क आसीत् ।  
+स᳓ दाधार पृथिवी᳓म् उत᳓ द्यां᳓ क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3706,12 +3706,12 @@ Im Anfang wurde er zum goldnen Keim. Geboren ward er der alleinige Herr der Sch�
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. The golden embryo was evolved (*sam-vṛt*) in the beginning; it was,  
 when born, the sole lord of existence (*bhūtá*); it maintained earth and  
 heaven—to what god may we pay worship with oblation?
 
-##### Notes
+**Notes**
 As noted above, this is the first verse in the other continuous versions  
 of the hymn (it is VS. xiii. 4). The others agree in reading at the end  
 of **c** *pṛthivī́m dyā́m ute ’mam;* and, in addition, PB. (ix. 9. 12)  

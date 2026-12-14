@@ -1012,10 +1012,10 @@ vadanti ← √vadⁱ- (root)
 गुहा॒ त्रीणि॒ निहि॑ता॒ नेङ्ग॑यन्ति तु॒रीयं॑ वा॒चो म॑नु॒ष्या॑ वदन्ति ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च॒त्वारि॒ वाक्परि॑मिता प॒दानि॒ तानि॑ विदुर्ब्राह्म॒णा ये म॑नी॒षिणः॑।  
-गुहा॒ त्रीणि॒ निहि॑ता॒ नेङ्ग॑यन्ति तु॒रीयं॑ वा॒चो म॑नु॒ष्या᳡ वदन्ति ॥
+चत्वा᳓रि वा᳓क् प᳓रिमिता पदा᳓नि ता᳓नि विदुर् ब्राह्मणा᳓ ये᳓ मनीषि᳓णः ।  
+गु᳓हा त्री᳓णि नि᳓हिता ने᳓ङ्गयन्ति तुरी᳓यं वाचो᳓ मनुष्या᳙ वदन्ति ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1263,12 +1263,12 @@ Auf vier Viertel ist die Sprache bemessen; die kennen die nachsinnenden Brahmane
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 27. Speech \[is\] four measured out quarters (*padá*); those are known  
 by Brahmans who are skilful; three, deposited in secret, they do not set  
 in motion (*in̄gay-*); a fourth of speech human beings speak.
 
-###### Notes
+**Notes**
 This verse is found, without variant, in TB. (ii. 8. 8⁵) and śB. (iv. i.  
 3¹⁷), as well as in RV. ⌊vs. 45⌋. Our Bp.²D.Kp. read *ná: īn̄gayanti* in  
 **c**.

@@ -116,10 +116,10 @@ kévalaḥ ← kévala- (nominal stem)
 अ॒स्माक॑मस्तु॒ केव॑लः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रं॑ वो वि॒श्वत॒स्परि॒ हवा॑महे॒ जने॑भ्यः।  
-अ॒स्माक॑मस्तु॒ केव॑लः ॥
+इ᳓न्द्रं वो विश्व᳓तस् प᳓रि ह᳓वामहे ज᳓नेभ्यः ।  
+अस्मा᳓कम् अस्तु के᳓वलः ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -954,10 +954,10 @@ vr̥ṇe ← √vr̥- ~ vr̥̄- (root)
 इन्द्र॒ तानि॑ त॒ आ वृ॑णे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॑न्द्रि॒याणि॑ शतक्रतो॒ या ते॒ जने॑षु प॒ञ्चसु॑।  
-इन्द्र॒ तानि॑ त॒ आ वृ॑णे ॥
+इन्द्रिया᳓णि शतक्रतो या᳓ ते ज᳓नेषु पञ्च᳓सु ।  
+इ᳓न्द्र ता᳓नि त आ᳓ वृणे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -969,6 +969,7 @@ vr̥ṇe ← √vr̥- ~ vr̥̄- (root)
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - इन्द्रिया᳓णि
+- शत-क्रतो (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - या᳓
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - ज᳓नेषु (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -988,11 +989,6 @@ vr̥ṇe ← √vr̥- ~ vr̥̄- (root)
 <details><summary>पदपाठः - शौनकः</summary>
 
 इ॒न्द्रि॒याणि॑। श॒त॒क्र॒तो॒ इत‍ि॑ शतऽक्रतो। या। ते॒। जने॑षु। प॒ञ्चऽसु॑। इन्द्र॑। तानि॑। ते॒। आ। वृ॒णे॒। २०..२।
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः - शौनकः</summary>
-
-- शतक्रतो इ᳓ति शत-क्रतो
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -2261,10 +2257,10 @@ vā́ṇīḥ ← vā́ṇī- (nominal stem)
 इन्द्रं॒ वाणी॑रनूषत ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒मिद्गा॒थिनो॑ बृ॒हदिन्द्र॑म॒र्केभि॑र॒र्किणः॑।  
-इन्द्रं॒ वाणी॑रनूषत ॥
+इ᳓न्द्रम् इ᳓द् गाथि᳓नो बृह᳓द् इ᳓न्द्रम् अर्के᳓भिर् अर्कि᳓णः ।  
+इ᳓न्द्रं वा᳓णीर् अनूषत ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3904,10 +3900,10 @@ urúm ← urú- (nominal stem)
 अपा॑नुदो॒ जन॑ममित्र॒यन्त॑मु॒रुं दे॒वेभ्यो॑ अकृणोरु लो॒कम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑ क्ष॒त्रम॒भि वा॒ममोजोऽजा॑यथा वृषभ चर्षणी॒नाम्।  
-अपा॑नुदो॒ जन॑ममित्रा॒यन्त॑मु॒रुं दे॒वेभ्यो॑ अकृणोरु लो॒कम् ॥
+इ᳓न्द्र क्षत्र᳓म् अभि᳓ वाम᳓म् ओ᳓जो᳓ ऽजायथा वृषभ चर्षणीना᳓म् ।  
+अ᳓पानुदो ज᳓नम् अमित्रय᳓न्तम् उरुं᳓ देवे᳓भ्यो अकृणोर् उ लोक᳓म् ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -3947,7 +3943,7 @@ urúm ← urú- (nominal stem)
 - उरु᳓म्
 - देवे᳓भ्यः (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - अकृणोः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-- ऊं᳓
+- ऊं
 - लोक᳓म्
 </details>
 
@@ -4175,12 +4171,12 @@ Indra, du wurdest zu guter Herrschaft und Stärke geboren, du Bulle der Völker.
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 2. O Indra, unto dominion, \[unto\] pleasant force, wast thou born, thou  
 bull of men (*carṣaṇí*); thou didst push away the inimical people; thou  
 didst make wide room for the gods.
 
-###### Notes
+**Notes**
 This verse and the next are two verses, connected (but in inverted  
 order), in RV. (x. 180. 3, 2), found also in TS. i. 6. 12⁴. Both these  
 read in **c** *amitrayántam*, their only variant in this verse. In **d**  
@@ -4388,10 +4384,10 @@ ví ← ví (invariable)
 सृकँ सँश᳓य पवि᳓मिन्द्र तिग्मं᳓ वि᳓ श᳓त्रून्ताढि वि᳓ मृ᳓धो नुदस्व
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मृ॒गो न॑ भी॒मः कु॑च॒रो गि॑रि॒ष्ठाः प॑रा॒वत॒ आ ज॑गम्या॒त्पर॑स्याः।  
-सृ॒कं सं॒शाय॑ प॒विमि॑न्द्र ति॒ग्मं वि शत्रू॑न्ताढि॒ वि मृधो॑ नुदस्व ॥
+मृगो᳓ न᳓ भीमः᳓ कुचरो᳓ गिरिष्ठाः᳓ पराव᳓त आ᳓ जगम्यात् प᳓रस्याः ।  
+सृकं᳓ संशा᳓य पवि᳓म् इन्द्र तिग्मं᳓ वि᳓ श᳓त्रून् ताढि वि᳓ मृ᳓घो नुदस्व ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -4445,6 +4441,7 @@ ví ← ví (invariable)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
+- कु-चरः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३))
 - गिरिष्ठाः᳓
 - पराव᳓तः (मतुप् प्रत्ययस्वरः पा॰ ३.१.३)
 - वि (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
@@ -4457,6 +4454,7 @@ ví ← ví (invariable)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
+- ग-स्थाः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - जगन्य
 - सक᳓म्
 - समा-शा᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
@@ -4800,7 +4798,7 @@ _________
 
 <details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  हे (इन्द्र) सेनाओं के पति ! तू (कुचरः) कुटिल चाल चलता (गिरिष्ठाः) पर्वतों में रहता (भीमः) भयङ्कर (मृगः) सिंह के (न) समान (परावतः) दूरदेशस्थ शत्रुओं को (आ, जगन्थ) चारों ओर से घेरे (परस्याः) शत्रु की सेना पर (तिग्मम्) अति तीव्र (पविम्) दुष्टों को दण्ड से पवित्र करनेहारे (सृकम्) वज्र के तुल्य शस्त्र को (संशाय) सम्यक् तीव्र करके (शत्रून्) शत्रुओं को (वि, ताढि) ताड़ित कर और (मृधः) सङ्ग्रामों को (वि, नुदस्व) जीत कर अच्छे कर्मों में प्रेरित कर ॥७१ ॥
+पदार्थान्वयभाषाः -  हे (इन्द्र) सेनाओं के पति ! तू (कुचरः) कुटिल चाल चलता (गिरिष्ठाः) पर्वतों में रहता (भीमः) भयङ्कर (मृगः) सिंह के (न) समान (परावतः) दूरदेशस्थ शत्रुओं को (आ, जगन्थ) चारों ओर से घेरे (परस्याः) शत्रु की सेना पर (तिग्मम्) अति तीव्र (पविम्) दुष्टों को दण्ड से पवित्र करनेहारे (सृकम्) वज्र के तुल्य शस्त्र को (संशाय) सम्यक् तीव्र करके (शत्रून्) शत्रुओं को (वि, ताढि) ताड़ित कर और (मृधः) सङ्ग्रामों को (वि, नुदस्व) जीत कर अच्छे कर्मों में प्रेरित कर ॥७१ ॥
 </details>
 
 <details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
@@ -4867,12 +4865,12 @@ Im Gebirge hausend wie das furchtbare umherschweifende wilde Tier, bist du aus f
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 3. Like a fearful wild beast, wandering, mountain-staying, from distant  
 distance may he come hither; sharpening, O Indra, \[thy\] missile (?  
 *sṛká*), \[thy\] keen rim, smite away the foes, push away the scorners.
 
-###### Notes
+**Notes**
 The first half-verse was read above as 26. 2 **b, c**. The verse is RV.  
 x. 180. 2, TS. i. 6. 12⁴ (as noted under the preceding verse), and also  
 SV. ii. 1223, MS. iv. 12. 3, VS. xviii. 71; their only variant is at  

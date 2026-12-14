@@ -3107,7 +3107,7 @@ Dies Gut des Gottes Savitar, das labende, begehren wir; Das beste, allerquickend
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/16_striyaH_satIstA_N.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -3234,10 +3234,10 @@ yáḥ ← yá- (pronoun)
 यस्तावि॑जा॒नात्स॑वि॒तुः पि॒ताऽस॑त् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्त्रियः॑ स॒तीस्ताँ उ॑ मे पुं॒सः आ॑हुः॒ पश्य॑दक्ष॒ण्वान्न वि चे॑तद॒न्धः।  
-क॒विर्यः पु॒त्रः स ई॒मा चि॑केत॒ यस्ता वि॑जा॒नात्स पि॒तुष्पि॒तास॑त् ॥
+स्त्रि᳓यः सती᳓स् ता᳓म् उ मे पुंसः᳓ आहुः प᳓श्यद् अक्षण्वा᳓न्न् वि᳓ चेतद् अन्धः᳓ ।  
+कवि᳓र् यः᳓ पुत्रः᳓ स᳓ ईम् आ᳓ चिकेत य᳓स् ता᳓ विजाना᳓त् स᳓ पितु᳓ष् पिता᳓सत् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3251,7 +3251,7 @@ yáḥ ← yá- (pronoun)
 - स्त्रि᳓यः
 - सतीः᳓
 - ता᳓न्
-- ऊं᳓
+- ऊं
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 - पुंसः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - आहुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -3579,13 +3579,13 @@ Die eigentlich Frau sind, bezeichnen sie mir als Männer. Wer Augen hat, sieht s
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 15. Them, being women, they declared (*ah*) to me to be men; he who hath  
 eyes may see, \[but\] the blind will not distinguish (*vi-cit*); the son  
 that is a poet, he verily understood (*ā-cit*); whoever knows those  
 things apart, he shall be \[his\] father's father.
 
-##### Notes
+**Notes**
 RV. and Ppp. put this verse after our vs. 16. It is found also in TA. i.  
 11. 4, with *tā́ u* in **a**, *imā́s* in **c** for *īm ā́*, and *savitúḥ  
 p-* in **d**. Some of our mss. (P.s.m.O.K.T.) reads *pitúḥ p-* in **d**;  

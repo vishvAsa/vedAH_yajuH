@@ -7569,7 +7569,7 @@ Mit welchen Vielgespannen du, o Vaju, zum Frommen kommst ins Haus, um ihm zu hel
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/030/13_revatIrnaH_sadhamAda.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -7637,10 +7637,10 @@ yā́bhiḥ ← yá- (pronoun)
 क्षु॒मन्तो॒ याभि॒र्मदे॑म ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रे॒वती॑र्नः सध॒माद॒ इन्द्रे॑ सन्तु तु॒विवा॑जाः।  
-क्षु॒मन्तो॒ याभि॒र्मदे॑म ॥
+रेव᳓तीर् नः सधमा᳓द इ᳓न्द्रे सन्तु तुवि᳓वाजाः ।  
+क्षुम᳓न्तो या᳓भिर् म᳓देम ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -7669,6 +7669,7 @@ yā́bhiḥ ← yá- (pronoun)
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- सध-मा᳓दः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 - क्षुम᳓न्तः
 </details>
 

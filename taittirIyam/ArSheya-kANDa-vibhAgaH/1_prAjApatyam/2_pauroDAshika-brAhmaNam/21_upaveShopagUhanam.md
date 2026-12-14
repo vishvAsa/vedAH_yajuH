@@ -412,14 +412,14 @@ Then, having uttered his name, he hurls it at him:
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/075_sapatnaxayaNam/01_niramuM_nuda.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. I thrust yon man out of home, the rival who fights \[us\], with the  
 oblation of ejectment; Indra hath demolished him.
 
-##### Notes
+###### Notes
 One of our mss. (O.) reads at the end also here (cf. 66. 2, above ⌊and  
 note to 32. 2⌋) *-śarāit*. Ppp., also TB.Āp., have *nirb-* at the  
 beginning of **c**; and TB.Āp. have *eṇam* in **d** (the two agree in  
@@ -439,10 +439,10 @@ With the repelling oblation
 Indra shattered him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर॒मुं नु॑द॒ ओक॑सः स॒पत्नो॒ यः पृ॑त॒न्यति॑।  
-नै॑र्बा॒ध्ये᳡न ह॒विषेन्द्र॑ एनं॒ परा॑शरीत् ॥
+नि᳓र् अमुं᳓ नुद ओ᳓कसः सप᳓त्नो यः᳓ पृतन्य᳓ति ।  
+नैर्बाध्ये᳙न हवि᳓षे᳓न्द्र एनं प᳓राशरीत् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

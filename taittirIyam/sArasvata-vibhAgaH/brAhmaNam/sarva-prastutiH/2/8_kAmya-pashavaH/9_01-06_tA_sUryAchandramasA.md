@@ -679,12 +679,13 @@ vidádhat ← √dhā- 1 (root)
 वि᳓श्वान्य् अन्यो᳓ भु᳓वना विच᳓ष्ट ऋतूँ᳓र् अन्यो᳓ विद᳓धज् जायते पु᳓नः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पू॑र्वाप॒रं च॑रतो मा॒ययै॒तौ शिशू॒ क्रीड॑न्तौ॒ परि॑ यातोऽर्ण॒वम्।  
-विश्वा॒न्यो भुव॑ना वि॒चष्ट॑ ऋ॒तूँर॒न्यो वि॒दध॑ज्जायसे॒ नवः॑ ॥  
-पू॑र्वाप॒रंच॑रतो मा॒ययैतौ शिशू॒ क्रीड॑न्तौ॒ परि॑ यातोऽर्ण॒वम्।  
-विश्वा॒न्यो भुव॑नावि॒चष्ट॑ ऋ॒तूँर॒न्यो वि॒दध॑ज्जायसे॒ नवः॑ ॥
+पूर्वापरं᳓ चरतो मय᳓यैतौ᳓ शि᳓शू क्री᳓डन्तौ प᳓रि यातो ऽर्णव᳓म् ।  
+वि᳓श्वान्यो᳓ भु᳓वना विच᳓ष्ट ऋतूँ᳓र् अन्यो᳓ विद᳓धज् जायसे न᳓वः ॥
+
+पूर्वापरं᳓ चरतो मायै᳓तौ᳓ शि᳓शू क्री᳓डन्तौ प᳓रि यातो ऽर्णव᳓म् ।  
+वि᳓श्वान्यो᳓ भु᳓वना विच᳓ष्ट ऋतूं᳓र् अन्यो᳓ विद᳓धज् जायसे न᳓वः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -989,12 +990,12 @@ Bald voraus, bald hinterdrein wandeln abwechselnd diese beiden durch ein Kunstst
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. These two move on one after the other by magic (*māyā́*); two playing  
 young ones (*śíśu*), they go about the sea; the one looks abroad upon  
 all beings; thou, the other, disposing the seasons art born new.
 
-###### Notes
+**Notes**
   
   
   
@@ -1012,12 +1013,12 @@ the thrice occurring haplography, *víśvānyó* for *víśvānyanyó*, cf. iv.
 5. 5, note.⌋ Too irregular (11 + 12: 9 + 12 = 44) to be passed simply as  
 *triṣṭubh*. ⌊The other texts suggest the true rectification of the meter  
 of **c**.⌋  
-###### Translation
+**Translation**
 23. These two move on one after the other by magic; two sporting young  
 ones go about the ocean; the one looks abroad upon all beings; thou, the  
 other, disposing the seasons art born new.
 
-###### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>

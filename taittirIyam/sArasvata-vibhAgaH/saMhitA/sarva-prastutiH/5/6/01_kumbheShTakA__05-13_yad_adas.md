@@ -68,10 +68,10 @@ When yonder, streaming forth together, you sounded when the dragon was slain,
 therefore you are indeed named "rivers" (nadyàḥ); those are your names, O streams.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒दः सं॑प्रय॒तीरहा॒वन॑दता ह॒ते।  
-तस्मा॒दा न॒द्यो॒३॒॑ नाम॑ स्थ॒ ता वो॒ नामा॑नि सिन्धवः ॥
+य᳓द् अदः᳓ संप्रयती᳓र् अ᳓हाव् अ᳓नदता हते᳓ ।  
+त᳓स्माद् आ᳓ नद्यो᳙३ ना᳓म स्थ ता᳓ वो ना᳓मानि सिन्धवः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -119,6 +119,11 @@ therefore you are indeed named "rivers" (nadyàḥ); those are your names, O str
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 यत् । अ॒दः । स॒म्प्र॒य॒तीरिति॑ सम्-प्र॒य॒तीः । अहौ॑ । अन॑दत । ह॒ते ॥ तस्मा॑त् । एति॑ । न॒द्यः॑ । नाम॑ । स्थ॒ । ता । वः॒ । नामा॑नि । सि॒न्ध॒वः॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- सम्-प्रयतीः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
@@ -271,10 +276,10 @@ Then Indra obtained (apnot) you as ye went
 Therefore ye are waters (ápah).
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्प्रेषि॑ता॒ वरु॑णे॒नाच्छीभं॑ स॒मव॑ल्गत।  
-तदा॑प्नो॒दिन्द्रो॑ वो य॒तीस्तस्मा॒दापो॒ अनु॑ ष्ठन ॥
+य᳓त् प्रे᳓षिता व᳓रुणेना᳓च् छी᳓भम् सम᳓वल्गत ।  
+त᳓द् आप्नोद् इ᳓न्द्रो वो यती᳓स् त᳓स्माद् आ᳓पो अ᳓नु ष्ठन ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -412,10 +417,10 @@ Flowing against your will, he indeed held you back;
 Indra, with his powers, [held back] you, the divine [waters]; therefore the name "water" (vā́r) was assigned to you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑पका॒मं स्यन्द॑माना॒ अवी॑वरत वो॒ हि क॑म्।  
-इन्द्रो॑ वः॒ शक्ति॑भिर्देवी॒स्तस्मा॒द्वार्नाम॑ वो हि॒तम् ॥
+अपकामं᳓ स्य᳓न्दमाना अ᳓वीवरत वो हि᳓ कम् ।  
+इ᳓न्द्रो वः श᳓क्तिभिर् देवीस् त᳓स्माद् वा᳓र् ना᳓म वो हित᳓म् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -612,10 +617,10 @@ One god stood by when you came flowing;
 'The great ones have breathed upward (ud āniṣuḥ)!' [he cried]; therefore it is called water (udaka).
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एको॑ वो दे॒वोऽप्य॑तिष्ठ॒त्स्यन्द॑माना यथाव॒शम्।  
-उदा॑निषुर्म॒हीरिति॒ तस्मा॑दुद॒कमु॑च्यते ॥
+ए᳓कः वो देवो᳓ ऽप्य् अतिष्ठत् स्य᳓न्दमाना यथावश᳓म् ।  
+उ᳓द् आनिषुर् मही᳓र् इ᳓ति त᳓स्माद् उदक᳓म् उच्यते ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -806,10 +811,10 @@ The waters are divine; the waters were indeed clarified butter; the waters bear 
 sharp is the sap of those that blend with sweetness, coming readily; may it come to me with breath and splendor!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॑ भ॒द्रा घृ॒तमिदाप॑ आसन्न॒ग्नीषोमौ॑ बिभ्र॒त्याप॒ इत्ताः।  
-ती॒व्रो रसो॑ मधु॒पृचा॑मरंग॒म आ मा॑ प्रा॒णेन॑ स॒ह वर्च॑सा गमेत् ॥
+आ᳓पो भद्रा᳓ घृत᳓म् इ᳓द् आ᳓प आसन्न् अग्नी᳓षो᳓मौ बिभ्रत्य् आ᳓प इ᳓त् ताः᳓ ।  
+तीव्रो᳓ र᳓सो मधुपृ᳓चाम् अरंगम᳓ आ᳓ मा प्राणे᳓न सह᳓ व᳓र्चसा गमेत् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -870,8 +875,9 @@ sharp is the sap of those that blend with sweetness, coming readily; may it come
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - आसुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-- अग्नी᳓षो᳓मावि᳓त्यग्नी᳓-सो᳓मौ
+- अग्नी᳓-सो᳓मौ (देवताद्वन्द्वे च पा॰ ६.२.१४१)
 - बिभ्रति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- प्र-अने᳓न (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - गन्
 </details>
 
@@ -1067,10 +1073,10 @@ Now indeed I see, or rather I hear; the noise, the voice of these [waters] comes
 I considered myself a partaker of nectar then, when I satisfied you, the golden-hued.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आदित्प॑श्याम्यु॒त वा॑ शृणो॒म्या मा॒ घोषो॑ गच्छति॒ वाङ्मा॑साम्।  
-मन्ये॑ भेजा॒नो अ॒मृत॑स्य॒ तर्हि॒ हिर॑ण्यवर्णा॒ अतृ॑पं य॒दा वः॑ ॥
+आ᳓द् इ᳓त् पश्याम्य् उत᳓ वा शृणोम्य् आ᳓ मा घो᳓षो गछति वा᳓ङ् मासाम् ।  
+म᳓न्ये भेजानो᳓ अमृ᳓तस्य त᳓र्हि हि᳓रण्यवर्णा अ᳓तृपं यदा᳓ वः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -1326,10 +1332,10 @@ ráṇāya ← ráṇa- (nominal stem)
 महे᳓ र᳓णाय च᳓क्षमे
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॒ हि ष्ठा म॑यो॒भुव॒स्ता न॑ ऊ॒र्जे द॑धातन।  
-म॒हे रणा॑य॒ चक्ष॑से ॥
+आ᳓पो हि᳓ ष्ठा᳓ मयोभु᳓वस् ता᳓ न ऊर्जे᳓ दधातन ।  
+महे᳓ र᳓णाय च᳓क्षसे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1750,11 +1756,11 @@ Ihr Gewässer seid ja labend; verhelfet ihr uns zur Kraft, um große Freude zu s
 
 <details><summary>Whitney</summary>
 
-#### Translation
+**Translation**
 1. Since ye are kindly waters, do ye set us unto refreshment (*ū́rj*),  
 unto sight of great joy.
 
-#### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>
@@ -1906,10 +1912,10 @@ uśatī́ḥ ← √vaś- (root)
 उ॒श॒तीरि॑व मा॒तरः॑ ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वः॑ शि॒वत॑मो॒ रस॒स्तस्य॑ भाजयते॒ह नः॑।  
-उ॑श॒तीरि॑व मा॒तरः॑ ॥
+यो᳓ वः शिव᳓तमो र᳓सस् त᳓स्य भाजयतेह᳓ नः ।  
+उशती᳓र् इव मात᳓रः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2257,11 +2263,11 @@ Was euer angenehmstes Naß ist, des machet uns hier teilhaftig wie die liebevoll
 
 <details><summary>Whitney</summary>
 
-#### Translation
+**Translation**
 2. What is your most propitious savor (*rása*), of that make us share  
 here, like zealous mothers.
 
-#### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>
@@ -2416,10 +2422,10 @@ naḥ ← ahám (pronoun)
 आ᳓पो जन᳓यथा च नः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॒ अरं॑ गमाम वो॒ यस्य॒ क्षया॑य॒ जिन्व॑थ।  
-आपो॑ ज॒नय॑था च नः ॥
+त᳓स्मा अ᳓रं गमाम वो य᳓स्य क्ष᳓याय जि᳓न्वथ ।  
+आ᳓पो जन᳓यथा च नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2823,11 +2829,11 @@ Dem möchten wir euch recht kommen, für dessen Haus ihr uns erfrischet und neug
 
 <details><summary>Whitney</summary>
 
-#### Translation
+**Translation**
 3. We would satisfy you in order to that to the possession of which ye  
 quicken, O waters, and generate us.
 
-#### Notes
+**Notes**
   
   
   
@@ -2879,7 +2885,7 @@ Für solchen gehn wir euch zur Hand, zu dessen Sitz ihr eilend naht, Ihr Wasser 
 
 <details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (यस्य क्षयाय) यस्य रसस्य निवासाय शरीरे सात्म्यकरणाय संस्थापनाय“क्षि निवासगत्योः” [तुदादिः](../../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/आपः-जिन्वथ) हे आपः ! तर्पयथ (तस्मै वः-अरं गमाम) तत्प्राप्तये युष्मान् पूर्णरूपेण सेवेमहि (च) यतश्च (नः-जनयथ) अस्मान् प्रादुर्भावयथ पोषयथ, उक्तं यथा-“वेत्थ यदा पञ्चम्यामाहुतावापः पुरुषवचसो भवन्ति” [छान्दो० ५।३।३] ॥३॥
+पदार्थान्वयभाषाः -  (यस्य क्षयाय) यस्य रसस्य निवासाय शरीरे सात्म्यकरणाय संस्थापनाय“क्षि निवासगत्योः” [तुदादिः](../../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009आपः-जिन्वथ) हे आपः ! तर्पयथ (तस्मै वः-अरं गमाम) तत्प्राप्तये युष्मान् पूर्णरूपेण सेवेमहि (च) यतश्च (नः-जनयथ) अस्मान् प्रादुर्भावयथ पोषयथ, उक्तं यथा-“वेत्थ यदा पञ्चम्यामाहुतावापः पुरुषवचसो भवन्ति” [छान्दो० ५।३।३] ॥३॥
 </details>
 </details>
 </div>

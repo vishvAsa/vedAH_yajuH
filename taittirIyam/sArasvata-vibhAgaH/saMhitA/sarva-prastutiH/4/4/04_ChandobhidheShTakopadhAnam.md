@@ -2059,7 +2059,7 @@ Du bist des Opfers und der Lüfte Lenker, wohin du eilst mit holden Rossescharen
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/001/01_abodhyagniH_samidhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -2153,10 +2153,10 @@ sisrate ← √sr̥- 2 (root)
 य॒ह्वा इ॑व॒ प्र व॒यामु॒ज्जिहा॑नाः॒ प्र भा॒नवः॑ सिस्रते॒ नाक॒मच्छ॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अबो॑ध्य॒ग्निः स॒मिधा॒ जना॑नां॒ प्रति॑ धे॒नुमि॑वाय॒तीमु॒षास॑म्।  
-य॒ह्वा इ॑व॒ प्र व॒यामु॒ज्जिहा॑नाः॒ प्र भा॒नवः॑ सिस्रते॒ नाक॒मच्छ॑ ॥
+अ᳓बोध्य् अग्निः᳓ समि᳓धा ज᳓नानां प्र᳓ति धेनु᳓म् इवायती᳓म् उष᳓सम् ।  
+यह्वा᳓ इव प्र᳓ वया᳓म् उज्जि᳓हानाः प्र᳓ भान᳓वः सिस्रते ना᳓कम् अ᳓छ ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -2227,7 +2227,6 @@ sisrate ← √sr̥- 2 (root)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - उषा᳓सम्
-- उज्जि᳓हाना
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -2539,12 +2538,12 @@ Agni ist durch das Brennholz der Menschen wach geworden in Erwartung der Usas, d
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 46. Agni hath been awakened by the kindling of men to meet the dawn  
 coming like a milch-cow; like young (*yahvá*) \[birds?\] rising forth to  
 a branch, the lights (*bhānú*) go forth unto the firmament (*nā́ka*).
 
-##### Notes
+**Notes**
 Ppp. reads in **d** *sasṛje*. The verse is RV. v. 1. 1, and is found  
 also in other texts: SV. (i. 73; ii. 1096), VS. (xv. 24), TS. (iv. 4.  
 4¹), and MS. (ii. 13. 7), everywhere without a variant. ⌊SV. (both  
@@ -5473,7 +5472,7 @@ O Freunde bringet insgesammt dem Agni Lob und Labung dar, Dem herrlichsten der g
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/191/01_saMsamidyuvase_vRShannagne.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -5561,10 +5560,10 @@ vásūni ← vásu- (nominal stem)
 इ॒ळस्प॒दे समि॑ध्यसे॒ स नो॒ वसू॒न्या भ॑र ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-संस॒मिद्यु॑वसे वृष॒न्नग्ने॒ विश्वा॑न्य॒र्य आ।  
-इ॒डस्प॒दे समि॑ध्यसे॒ स नो॒ वसू॒न्या भ॑र ॥
+सं᳓सम् इ᳓द् युवसे वृषन्न् अ᳓ग्ने वि᳓श्वान्य् अर्य᳓ आ᳓ ।  
+इड᳓स् पदे᳓ स᳓म् इध्यसे स᳓ नो व᳓सून्य् आ᳓ भर ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -5958,12 +5957,12 @@ Alle Schätze, auch des hohen Herren, nimmst du, Bulle Agni, ganz in Beschlag. A
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. Thou collectest together for thyself, O Agni, bull, all things from  
 the foe (?); thou art kindled in the track of sacrifice (*íḍ*); do thou  
 bring to us good things.
 
-##### Notes
+**Notes**
 This is a RV. verse, found at x. 191. 1 (vss. 2-4 are our next hymn),  
 and is also to be met with at VS. xv. 30, TS. ii. 6. 11⁴, and MS. ii.  
 13. 7—in all its occurrences offering precisely the same text. It was  
@@ -8194,7 +8193,7 @@ O der du strahlst bei Nacht zumal, o Agni, und beim Morgenlicht, O scharfgezahnt
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/006/04_A_te.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -8310,11 +8309,11 @@ stotŕ̥bhyaḥ ← stotár- (nominal stem)
 इषँ स्त्रोतृ᳓भ्य आ᳓भर
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ त्वा॑ग्नइधीमहि द्यु॒मन्तं॑ देवा॒जर॑म्।  
-यद्घ॒ सा ते॒ पनी॑यसी स॒मिद्दी॒दय॑ति॒ द्यवि॑।  
-इषं॑ स्तो॒तृभ्य॒ आ भ॑र ॥
+आ᳓ त्वाग्न इधीमहि द्युम᳓न्तं देवाज᳓रम् ।  
+य᳓द् घ सा᳓ ते प᳓नीयसी समि᳓द् दीद᳓यति द्य᳓वि ।  
+इ᳓षं स्तोतृ᳓भ्य आ᳓ भर ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -8634,12 +8633,12 @@ Wir möchten, Gott Agni, dein glänzendes, alterloses Feuer entzünden, auf daß
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 88. Thee, O Agni, would we kindle, full of light (*dyumánt*), O god,  
 unwasting; as that very wondrous fuel of thine shall shine in the sky  
 (*dív*), bring thou food for thy praisers.
 
-##### Notes
+**Notes**
 The verse is RV. v. 6. 4, and occurs also as SV. i. 419 and ii. 372, and  
 in TS. iv. 4. 4⁶ and MS. ii. 13. 7. All these agree together throughout,  
 reading in **a** *te agna idh-* for *tvā ’gna idh-*, and in **c** *syā́*  
@@ -11376,7 +11375,7 @@ Durch diese Lieder – sei nah' uns immer, – wie Glanz des Himmels, Mit allen 
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/127/01_agniM_hotAraM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -11492,11 +11491,11 @@ sarpíṣaḥ ← sarpís- (nominal stem)
 घृ॒तस्य॒ विभ्रा॑ष्टि॒मनु॑ वष्टि शो॒चिषा॒जुह्वा॑नस्य स॒र्पिषः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निं होता॑रं मन्ये॒ दास्व॑न्तं॒ वसुं॑ सू॒नुं सह॑सो जा॒तवे॑दसं॒ विप्रं॒ न जा॒तवे॑दसम्।  
-य ऊ॒र्ध्वया॑ स्वध्व॒रो दे॒वो दे॒वाच्या॑ कृ॒पा।  
-घृ॒तस्य॒ विभ्रा॑ष्टि॒मनु॑ वष्टि शो॒चिषा॒ जुह्वा॑नस्य स॒र्पिषः॑ ॥
+अग्निं᳓ हो᳓तारम् मन्ये दा᳓स्वन्तं व᳓सुं सूनुं᳓ स᳓हसो जात᳓वेदसं वि᳓प्रं न᳓ जात᳓वेदसम् ।  
+य᳓ ऊर्ध्व᳓या स्वध्वरो᳓ देवो᳓ देवा᳓च्या कृपा᳓ ।  
+घृत᳓स्य वि᳓भ्राष्टिम् अ᳓नु वष्टि शोचि᳓षाजु᳓ह्वानस्य सर्पि᳓षः ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

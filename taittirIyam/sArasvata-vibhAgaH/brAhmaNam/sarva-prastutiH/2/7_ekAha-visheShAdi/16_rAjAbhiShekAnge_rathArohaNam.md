@@ -843,15 +843,15 @@ may the soma-pressing, delightful pressing-stones \[hear\] that;
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/07_enA_vyAghram.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Thus, embracing the tiger, they incite (*hi*) the lion unto great  
 good-fortune; as the well-being ones (*subhū́*) the ocean that stands, do  
 they rub thoroughly down the leopard amid the waters.
 
-##### Notes
+###### Notes
 Found also in TB. (ii. 7. 16⁴) and MS. (ii. 1. 9: besides K.). In **b**,  
 MS. has *mṛjanti* for *hinvanti*, and *dhánāya* (which rectifies the  
 meter) for *sāúbhagāya*. For **c**, MS. has a much less unmanageable  
@@ -886,10 +886,10 @@ they urge the lion toward great good fortune;
 like the easily invoked sea standing firm,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ना व्या॒घ्रं प॑रिषस्वजा॒नाः सिं॒हं हि॑न्वन्ति मह॒ते सौभ॑गाय।  
-स॑मु॒द्रं न॑ सु॒भुव॑स्तस्थि॒वांसं॑ मर्मृ॒ज्यन्ते॑ द्वी॒पिन॑म॒प्स्व१॒॑न्तः ॥
+एना᳓ व्याघ्रं᳓ परिषस्वजानाः᳓ सिंहं᳓ हिन्वन्ति महते᳓ सौ᳓भगाय ।  
+समुद्रं᳓ न᳓ सुभु᳓वस् तस्थिवां᳓सं मर्मृज्य᳓न्ते द्वीपि᳓नम् अप्स्व् अ᳙१न्तः᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

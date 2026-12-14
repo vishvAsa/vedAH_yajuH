@@ -1639,7 +1639,7 @@ all-nourishing from every side!
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/024/15_uduttamaM_varuNa.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वरुणः
@@ -1730,12 +1730,13 @@ syāma ← √as- 1 (root)
 अथा॑ व॒यमा॑दित्य व्र॒ते तवाना॑गसो॒ अदि॑तये स्याम ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदु॑त्त॒मं व॑रुण॒ पाश॑म॒स्मदवा॑ध॒मं वि म॑ध्य॒मं श्र॑थाय।  
-अधा॑ व॒यमा॑दित्य व्र॒ते त॒वाना॑गसो॒ अदि॑तये स्याम ॥  
-उदु॑त्त॒मंव॑रुण॒ पाश॑म॒स्मदवा॑ध॒मं वि म॑ध्य॒मं श्र॑थाय।  
-अधा॑ व॒यमा॑दित्य व्र॒ते तवाना॑गसो॒ अदि॑तयेस्याम ॥
+उ᳓द् उत्तमं᳓ वरुण पा᳓शम् अस्म᳓द् अ᳓वाधमं᳓ वि᳓ मध्यमं᳓ श्रथाय ।  
+अ᳓धा वय᳓म् आदित्य व्रते᳓ तवा᳓नागसो अ᳓दितये स्याम ॥
+
+उ᳓द् उत्तमं᳓ वरुण पा᳓शम् अस्म᳓द् अ᳓वाधमं᳓ श्रथाय ।  
+अ᳓धा वय᳓म् आदित्य व्रते᳓ त᳓वा᳓नागसो अ᳓दितये स्याम ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -2132,12 +2133,12 @@ Löse die oberste Schlinge von uns, o Varuna, löse die unterste ab, löse die m
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Loosen up the uppermost fetter from us, O Varuṇa, \[loosen\] down the  
 lowest, off the midmost; then may we, O Āditya, in thy sphere (*vratá*),  
 be guiltless unto Aditi.
 
-##### Notes
+**Notes**
 The verse is RV. i. 24. 15, and found also as VS. xii. 12, and in TS.  
 (i. 5. 11³ et al.), MS. (i. 2. 18 et al.), SV. i. 589 (Nāigeya appendix  
 i. 4), and MB. (i. 7. 10). All agree in reading *áthā* at beginning of  
@@ -2145,12 +2146,12 @@ i. 4), and MB. (i. 7. 10). All agree in reading *áthā* at beginning of
 further put *vayam* after *vraté* in **c**, while SV. accents *anāgásas*  
 in **d**. ⌊Knauer, Index to MGS., p. 148, cites many occurrences of the  
 verse.⌋ ⌊Repeated below as xviii. 4. 69.⌋  
-##### Translation
+**Translation**
 69. Loosen up the uppermost fetter from us, O Varuṇa, \[loosen\] down  
 the lowest, off the midmost; then may we in thy sphere, O Āditya, be  
 guiltless unto Aditi.
 
-##### Notes
+**Notes**
 The verse ⌊which is RV. i. 24. 15, etc.⌋ occurred above as vii. 83. 3  
 ⌊which see⌋; among our mss., only O.R. write it out in full. The comm.  
 notices the repetition, yet goes on to give a full explication. In Kāuś.  
@@ -2274,7 +2275,7 @@ O Varuna, lös' ab von uns die Stricke, den untersten, den mittelsten und höchs
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/01_A_tvAhArShamantaredhi.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -2370,10 +2371,10 @@ tvát ← tvám (pronoun)
 मा त्वद्रा॒ष्ट्रमधि॑भ्रशत् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ त्वा॑हार्षम॒न्तर॑भूर्ध्रु॒वस्ति॒ष्ठावि॑चाचलत्।  
-विश॑स्त्वा॒ सर्वा॑ वाञ्छन्तु॒ मा त्वद्रा॒ष्ट्रमधि॑ भ्रशत् ॥
+आ᳓ त्वाहार्षम् अन्त᳓र् अभूर् ध्रुव᳓स् तिष्ठा᳓विचाचलत् ।  
+वि᳓शस् त्वा स᳓र्वा वाञ्छन्तु मा᳓ त्व᳓द् राष्ट्र᳓म् अ᳓धि भ्रशत् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -2787,12 +2788,12 @@ Ich habe dich geholt, bleibe unter uns; steh fest ohne zu wanken! Alle Clane sol
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. I have taken thee; thou hast become within; stand thou fixed, not  
 unsteady; let all the people (*víśas*) want thee; let not the kingdom  
 fall away from thee.
 
-##### Notes
+**Notes**
 The RV. version has, in **a**, *edhi* for *abhūs;* and RV.TB. (also VS.  
 xii. 11) have *-cācalis* at end of **b**; and so has TS. (iv. 2. 1⁴),  
 though it reads ⌊in **d** *asmín* for *mā́ tvát* and *śraya* for  

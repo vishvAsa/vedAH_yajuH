@@ -218,7 +218,7 @@ Mantras for placing bricks.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/045/01_A_mandrairindra.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -335,10 +335,10 @@ tā́n ← sá- ~ tá- (pronoun)
 द॒ध॒न्वेव॒ ता इ॑हि ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ म॒न्द्रैरि॑न्द्र॒ हरि॑भिर्या॒हि म॒यूर॑रोमभिः।  
-मा त्वा॒ के चि॒द्वि य॑म॒न्विं न पा॒शिनो॑ऽति॒ धन्वे॑व॒ ताँ इ॑हि ॥
+आ᳓ मन्द्रै᳓र् इन्द्र ह᳓रिभिर् याहि᳓ मयू᳓ररोमभिः ।  
+मा᳓ त्वा के᳓ चिद् वि᳓ यमन् विं᳓ न᳓ पाशि᳓नो ऽति ध᳓न्वेव ताँ᳓ इहि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -375,9 +375,19 @@ tā́n ← sá- ~ tá- (pronoun)
 आ। म॒न्द्रैः। इ॒न्द्र॒। हरि॑भि॒रिति॒ हरि॑ऽभिः। या॒हि। म॒यूर॑रोमभि॒रिति॑ म॒यूर॑रोमऽभिः। मा। त्वा॒। के। चि॒त्। नि। य॒म॒न्। विम्। न। पा॒शिनः॑। अ॒ति॒धन्वे॒वेत्य॑ति॒धन्व॑ऽइव। तान्। इ॒हि॒। ५३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- अतिध᳓न्व-इव (इव अनुदात्तम् पा॰ ८.१.१८)
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 आ। म॒न्द्रैः। इ॒न्द्र॒। हरि॑भि॒रिति॒ हरि॑ऽभिः। या॒हि। म॒यूर॑रोमभि॒रिति॑ म॒यूर॑रोमऽभिः। मा। त्वा॒। के। चि॒त्। नि। य॒म॒न्। विम्। न। पा॒शिनः॑। अ॒ति॒धन्वे॒वेत्य॑ति॒धन्व॑ऽइव। तान्। इ॒हि॒। ७।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- अतिध᳓न्व-इव (इव अनुदात्तम् पा॰ ८.१.१८)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम् - 5/18 व्यत्यस्त-स्वराः)</summary>
@@ -768,11 +778,11 @@ Komm, Indra, mit den erfreulichen Falben, den pfauenschweifhaarigen! Nicht solle
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Come, O Indra, with pleasant peacock-haired bays; let not any hold  
 thee away, as snarers a bird; go over them as \[over\] a waste.
 
-##### Notes
+**Notes**
 The verse is RV. iii. 45. 1, found also as SV. i. 246 et al., VS. xx.  
 53, TA. i. 12. 2. Our (and SPP's) reading *yāhí* in **b** agrees with  
 all these, but is against our mss. and all but two of SPP's; they leave  

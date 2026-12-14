@@ -572,7 +572,7 @@ Entlass ihn, Agni, zu den Vätern wieder, der dir geweihet nun in Wonne wandert;
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/016/06_yatte_kRShNaH.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -683,10 +683,10 @@ yáḥ ← yá- (pronoun)
 सोमश् चा यो ब्राह्मणाँ आविवेश ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ कृ॒ष्णःश॑कु॒न आ॑तु॒तोद॑ पिपी॒लः स॒र्प उ॒त वा॒ श्वाप॑दः।  
-अ॒ग्निष्टद्वि॒श्वाद॑ग॒दंकृ॑णोतु॒ सोम॑श्च॒ यो ब्रा॑ह्म॒णाँ आ॑वि॒वेश॑ ॥
+य᳓त् ते कृष्णः᳓ शकुन᳓ आतुतो᳓द पिपीलः᳓ सर्प᳓ उत᳓ वा श्वा᳓पदः ।  
+अग्नि᳓ष् ट᳓द् विश्वा᳓द् अगदं᳓ कृणोतु सो᳓मश् च यो᳓ ब्राह्मणाँ᳓ आविवे᳓श ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1006,13 +1006,13 @@ Was der schwarze Vogel von dir angepickt hat, die Ameise, die Schlange oder ein 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 55. What of thee the black bird (*śakuná*) thrust at, the ant, the  
 serpent, or also the beast of prey (*śvā́pada*), let the all-eating  
 ⌊*viśva-ád*⌋ Agni make that free from disease, and the soma that hath  
 entered the Brahmans.
 
-##### Notes
+**Notes**
 The verse is RV. x. 16. 6 without variant. TA. has it also, in vi. 4. 2.  
 TA. reads in **c** ⌊for *viśvā́d* ('all-consuming') *agadám*, the  
 curiously perverted⌋ *víśvād* ('from every') *anṛṇám* ⌊which is glossed  
@@ -1126,15 +1126,15 @@ Mantra to be uttered while collecting the bones in a jar.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/003_pitRmedhaH/07_idaM_taekam.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Here is one for thee, beyond is one for thee; enter thou into union  
 with the third light; at entrance be thou fair (*cā́ru*) with \[thy\]  
 body, loved of the gods in the highest station.
 
-##### Notes
+###### Notes
 The verse is RV. x. 56. 1, which reads in **c** *tanvàs*, and in **d**  
 *janítre* (for *sadhásthe*). It is also found in SV. (i. 65), TB. (in  
 iii. 7. 1³), TA. (vi. 3. 1; 4. 2), and Āp. (ix. i. 17); in **a**,  
@@ -1155,10 +1155,10 @@ to be translated.
 Here is one light for thee, another yonder: enter the third and be therewith united. Uniting with a body be thou lovely, dear to the Gods in their sublimest mansion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं त॒एकं॑ प॒र ऊ॑ त॒ एकं॑ तृ॒तीये॑न॒ ज्योति॑षा॒ सं वि॑शस्व।  
-सं॒वेश॑ने त॒न्वा॒३॒॑चारु॑रेधि प्रि॒यो दे॒वानां॑ पर॒मे स॒धस्थे॑ ॥
+इदं᳓ त ए᳓कम् पुर᳓ ऊ त ए᳓कं तृती᳓येन ज्यो᳓तिषा सं᳓ विशस्व ।  
+संवे᳓शने तन्वा᳙३ चा᳓रुर् एधि प्रियो᳓ देवा᳓नां परमे᳓ सध᳓स्थे ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -1186,7 +1186,7 @@ Here is one light for thee, another yonder: enter the third and be therewith uni
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - ए᳓कम् (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 - परः᳓
-- ऊं᳓
+- ऊं
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - ए᳓कम् (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 - तृती᳓येन

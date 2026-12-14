@@ -1156,15 +1156,15 @@ Full on the west; (what the gods placed).
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/01_yatte_devA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What portion (*bhāgadhéya*) the gods made for thee, O Amāvāsyā,  
 dwelling together with might, therewith fill our offering, O thou of all  
 choice things; assign to us, O fortunate one, wealth rich in heroes.
 
-##### Notes
+###### Notes
 The verse occurs in TS. (iii. 5. 1¹), with *ádadhus* for *ákṛṇvan* in  
 **a**, and ⌊rectifying the meter⌋ *sā́* for *ténā* in **c**. Ppp.  
 combines *devā ’kṛṇvan* in **a**, and has *saṁvadantas* in **b**, and  
@@ -1192,10 +1192,10 @@ In greatness bestowed on thee, O new moon,
 Grant us wealth of good heroes, O fortunate one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ दे॒वा अकृ॑ण्वन्भाग॒धेय॒ममा॑वास्ये सं॒वस॑न्तो महि॒त्वा।  
-तेना॑ नो य॒ज्ञं पि॑पृहि विश्ववारे र॒यिं नो॑ धेहि सुभगे सु॒वीर॑म् ॥
+य᳓त् ते देवा᳓ अ᳓कृण्वन् भागधे᳓यम् अ᳓मावास्ये संव᳓सन्तो महित्वा᳓ ।  
+ते᳓ना नो यज्ञं᳓ पिपृहि विश्ववारे रयिं᳓ नो धेहि सुभगे सुवी᳓रम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

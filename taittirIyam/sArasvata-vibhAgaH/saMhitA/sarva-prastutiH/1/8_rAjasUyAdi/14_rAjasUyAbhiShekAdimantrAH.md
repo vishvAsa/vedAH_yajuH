@@ -752,10 +752,10 @@ vayám ← ahám (pronoun)
 व॒यँ स्या॑म॒ पत॑यो रयी॒णाम् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रजा॑पते॒ न त्वदे॒तान्य॒न्यो विश्वा॑ रू॒पाणि॑ परि॒भूर्ज॑जान।  
-यत्का॑मास्ते जुहु॒मस्तन्नो॑ अस्तु व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ॥
+प्र᳓जापते न᳓ त्व᳓द् एता᳓न्य् अन्यो᳓ वि᳓श्वा रूपा᳓णि परिभू᳓र् जजान ।  
+य᳓त्कामास् ते जुहुम᳓स् त᳓न् नो अस्तु वयं᳓ स्याम प᳓तयो रयीणा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1380,12 +1380,12 @@ Prajapati, kein anderer als du umspannt schützend alle diese Geschöpfe. Mit we
 
 <details><summary>Whitney</summary>
 
-#### Translation
+**Translation**
 3. O Prajāpati, no other than thou, encompassing, gave birth to all  
 these forms; what desiring we make libation to thee, be that ours; may  
 we be lords of wealth.
 
-#### Notes
+**Notes**
 ⌊Cf. vii. 79. 4.⌋ This verse is RV. x. 121. 10, and is repeated in  
 various other collections: VS. (x. 20 et al.), TS. (i. 8. 14² et al.),  
 TB. (ii. 8. 1³ et al.), MS. (ii. 6. 12; iv. 14. 1), MB. (ii. 5. 9). ⌊Cf.  

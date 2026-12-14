@@ -250,7 +250,7 @@ And may he accord us wealth [1] with all heroes.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/01_agne_achChA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -347,10 +347,10 @@ tvám ← tvám (pronoun)
 प्र नो रास्व विशस्पते धनदा असि नस्त्वम्
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ अच्छा॑ वदे॒ह नः॑ प्र॒त्यङ्नः॑ सु॒मना॑ भव।  
-प्र णो॑ यच्छ विशां पते धन॒दा अ॑सि न॒स्त्वम् ॥
+अ᳓ग्ने अ᳓छा वदेह᳓ नः प्रत्य᳓ङ् नः सुम᳓ना भव ।  
+प्र᳓ णो यछ विशां पते धनदा᳓ असि नस् त्व᳓म् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -643,12 +643,12 @@ Agni, heiß uns hier willkommen, wende dich uns zu, sei wohlgesinnt! Schenke uns
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. O Agni, speak unto us here; be turned toward us with good-will;  
 bestow upon us, O lord of the people (*víś*); giver of riches art thou  
 to us.
 
-##### Notes
+**Notes**
 RV. x. 141 begins with this verse, and it is found also in VS. (ix. 28),  
 TS. (i. 7. 10²), MS. (i. 11. 4), and K. (xiv. 2). RV.VS.MS.K. have *prá  
 no y-* in **c**, and, for *viśām pate*, RV.MS.K. read *viśas pate*, TS.  

@@ -105,10 +105,10 @@ te ← tvám (pronoun)
 धाता गर्भं दधातु ते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विष्णु॒र्योनिं॑ कल्पयतु॒ त्वष्टा॑ रू॒पाणि॑ पिंशतु।  
-आ सि॑ञ्चतु प्र॒जाप॑तिर्धा॒ता गर्भं॑ दधातु ते ॥
+वि᳓ष्णुर् यो᳓निं कल्पयतु त्व᳓ष्टा रूपा᳓णि पिंशतु ।  
+आ᳓ सिञ्चतु प्रजा᳓पतिर् धाता᳓ ग᳓र्भं दधातु ते ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -490,10 +490,10 @@ púṣkarasrajā ← púṣkarasraj- (nominal stem)
 गर्भं॑ ते अ॒श्विनौ॑ दे॒वावा ध॑त्तां॒ पुष्क॑रस्रजा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गर्भं॑ धेहि सिनीवालि॒ गर्भं॑ धेहि सरस्वति।  
-गर्भं॑ ते अ॒श्विनो॒भा ध॑त्तां॒ पुष्क॑रस्रजा ॥
+ग᳓र्भं धेहि सिनीवालि ग᳓र्भं धेहि सरस्वति ।  
+ग᳓र्भं ते अश्वि᳓नोभा᳓ धत्तां पु᳓ष्करस्रजा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

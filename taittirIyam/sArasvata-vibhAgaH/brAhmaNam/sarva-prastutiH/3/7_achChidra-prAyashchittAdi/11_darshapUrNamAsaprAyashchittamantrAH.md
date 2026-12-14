@@ -953,10 +953,10 @@ ví ← ví (invariable)
 वि द्विषो वि मृधो जहि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत॑ इन्द्र॒ भया॑महे॒ ततो॑ नो॒ अभ॑यं कृधि।  
-मघ॑वञ्छ॒ग्धि तव॒ त्वं न॑ ऊ॒तिभि॒र्वि द्विषो॒ वि मृधो॑ जहि ॥
+य᳓त इन्द्र भ᳓यामहे त᳓तो नो अ᳓भयं कृधि ।  
+म᳓घवं छग्धि᳓ त᳓व त्वं᳓ न ऊति᳓भिर् वि᳓ द्वि᳓षो वि᳓ मृ᳓धो जहि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1208,12 +1208,12 @@ Wovor wir uns fürchten, Indra, davor nimm uns die Furcht! Mache, du Gabenreiche
 
 <details><summary>Whitney</summary>
 
-#### Translation
+**Translation**
 1. What we fear, O Indra, make thou fearlessness for us of it; O  
 bounteous one, help (*śak*) that for us by thy aids; smite away haters,  
 away scorners.
 
-#### Notes
+**Notes**
   
   
   
@@ -1365,10 +1365,10 @@ somapā́ḥ ← somapā́- (nominal stem)
 वृषेन्द्रः॑ पु॒र ए॑तु नः सोम॒पा अ॑भयङ्क॒रः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॑स्ति॒दा वि॒शां पति॑र्वृत्र॒हा वि॑मृ॒धो व॒शी।  
-वृषेन्द्रः॑ पु॒र ए॑तु॒ नः सो॑म॒पा अ॑भयंक॒रः ॥
+स्वस्तिदा᳓ विशां᳓ प᳓तिर् वृत्रहा᳓ विमृधो᳓ वशी᳓ ।  
+वृ᳓षे᳓न्द्रः पुर᳓ एतु नः सोमपा᳓ अभयंकरः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1592,12 +1592,12 @@ Der heilspendende Clanherr, der Vritratöter, der die Verächter vertreibt, der 
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. Giver of well-being, lord of the people (*víś*), Vṛtra-slayer,  
 remover of scorners, controlling, let the bull Indra go before us,  
 soma-drinker, producing fearlessness.
 
-###### Notes
+**Notes**
 The comm. renders *vimṛdhás* by *viśeṣeṇa mardhayitā śatrūṇām*, although  
 he explains *mṛ́dhas* in vss. 2, 3 by *saṁgrāmān;* the word is plainly a  
 possessive compound ⌊accent! no genitive⌋, expressing in form of epithet  

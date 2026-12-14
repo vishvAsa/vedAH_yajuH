@@ -131,10 +131,10 @@ tirate ← √tr̥̄- 1 (root)
 भागं देवेभ्यो विदधात्यायन्प्र चन्द्रमास्तिरते दीर्घम्मायुः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नवो॑नवो भवसि॒ जाय॑मा॒नोऽह्नां॑ के॒तुरु॒षसा॑मे॒ष्यग्र॑म्।  
-भा॒गं दे॒वेभ्यो॒ वि द॑धास्या॒यन्प्र च॑न्द्रमस्तिरसे दी॒र्घमायुः॑ ॥
+न᳓वोनवो भवसि जा᳓यमानो᳓ ऽह्नां केतु᳓र् उष᳓साम् एष्य् अ᳓ग्रम् ।  
+भागं᳓ देवे᳓भ्यो वि᳓ दधास्य् आय᳓न् प्र᳓ चन्द्रमस् तिरसे दीर्घ᳓म् आ᳓युः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -151,7 +151,7 @@ tirate ← √tr̥̄- 1 (root)
 - अ᳓ह्नाम् (नब्विषयस्यानिसन्तस्य फि॰ २.३)
 - केतुः᳓
 - उष᳓साम्
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - अ᳓ग्रम् (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - भाग᳓म्
 - देवे᳓भ्यः (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
@@ -498,24 +498,24 @@ Immer wieder wird er neu geboren, als das Wahrzeichen der Tage geht er der Usas 
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 2. Ever new art thou, being born; sign (*ketú*) of the days, thou goest  
 to the apex (*ágra*) of the dawns; thou disposest their share to the  
 gods as thou comest; thou stretchest out, O moon, a long life-time.
 
-###### Notes
+**Notes**
 In RV. and MS. (as above), and TS. ii. 4. 14¹, the four verbs are in the  
 third person, and we have *candrámās* nom. in **d**. Further, TS. reads  
 *ágre* at end of **b**, and *tirati* in **d**. The application of **b**  
 to the moon is obscure. The absence of any allusion to the asterisms is  
 not without significance. ⌊Over "stretchest" W. interlines "extendest."⌋  
 ⌊Vss. 1-2 are repeated below as xiv. i. 23-24.⌋  
-###### Translation
+**Translation**
 24. Ever new art thou, being born; sign of the days, thou goest to the  
 apex of the dawns; thou disposest to the gods their share as thou  
 comest; thou extendest, O moon, a long life-time.
 
-###### Notes
+**Notes**
 These two verses are repeated here from vii. 81. 1, 2; ⌊see the notes to  
 those verses: also the Anukr. extracts at p. 739, ¶4. which refer vs. 23  
 to sun and moon and vs. 24 to the moon⌋. Most of verse 23 we had also as  
@@ -1004,10 +1004,10 @@ vavakṣe ← √vakṣ- (root)
 स्वरा᳓डि᳓न्द्रो द᳓म आ᳓ विश्व᳓गूर्तस्स्वरि᳓र᳓मत्रो ववक्षे र᳓णाय
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्येदे॒व प्र रि॑रिचे महि॒त्वं दि॒वस्पृ॑थि॒व्याः पर्य॒न्तरि॑क्षात्।  
-स्व॒राडिन्द्रो॒ दम॒ आ वि॒श्वगू॑र्तः स्व॒रिरम॑त्रो ववक्षे॒ रणा॑य ॥
+अस्ये᳓द् एव᳓ प्र᳓ रिरिचे महित्वं᳓ दिव᳓स् पृथिव्याः᳓ प᳓र्य् अन्त᳓रिक्षात् ।  
+स्वरा᳓ल् इ᳓न्द्रो द᳓म आ᳓ विश्व᳓गूर्तः स्वरि᳓र् अ᳓मत्रो ववक्षे र᳓णाय ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1462,10 +1462,10 @@ tasthúṣaḥ ← √sthā- (root)
 ईशा॑नम॒स्य जग॑तः स्व॒र्दृश॒मीशा॑नमिन्द्र त॒स्थुषः॑ ॥४॥ ४०
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि त्वा॑ शूर नोनु॒मोऽदु॑ग्धा इव धे॒नवः॑।  
-ईशा॑नम॒स्य जग॑तः स्व॒र्दृश॒मीशा॑नमिन्द्र त॒स्थुषः॑ ॥
+अभि᳓ त्वा शूर नोनुमो᳓ ऽदुग्धा इव धेन᳓वः ।  
+ई᳓शानम् अस्य᳓ ज᳓गतः स्वर्दृ᳓शम् ई᳓शानम् इन्द्र तस्थु᳓षः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1496,6 +1496,11 @@ tasthúṣaḥ ← √sthā- (root)
 अ॒भि। त्वा॒। शू॒र॒। नो॒नु॒मः॒। अदु॑ग्धा इ॒वेत्यदु॑ग्धाःऽइव। धे॒नवः॑। ईशा॑नम्। अ॒स्य। जग॑तः। स्व॒र्दृश॒मिति॑ स्वः॒दृऽश॑म्। ईशा॑नम्। इ॒न्द्र॒। त॒स्थुषः॑। ३५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- स्वःदृ᳓-शम्
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 अ॒भि। त्वा॒। शू॒र॒। नो॒नु॒मः॒। अदु॑ग्धा। इ॒वेत्यदु॑ग्धाःऽइव। धे॒नवः॑। ईशा॑नम्। अ॒स्य। जग॑तः। स्व॒र्दृश॒मिति॑ स्वः॒दृऽश॑म्। ईशा॑नम्। इ॒न्द्र॒। त॒स्थुषः॑। ४।
@@ -1504,6 +1509,7 @@ tasthúṣaḥ ← √sthā- (root)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - अ᳓दुग्धा
+- स्वःदृ᳓-शम्
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>
@@ -2003,10 +2009,10 @@ tvā́m ← tvám (pronoun)
 त्वां वृ॒त्रेष्वि॑न्द्र॒ सत्प॑तिं॒ नर॒स्त्वां काष्ठा॒स्वर्व॑तः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वामिद्धि हवा॑महे सा॒ता वाज॑स्य का॒रवः॑।  
-त्वां वृ॒त्रेष्वि॑न्द्र॒ सत्प॑तिं॒ नर॑स्त्वां॒ काष्ठा॒स्वर्व॑तः ॥
+त्वा᳓म् इ᳓द् धि᳓ ह᳓वामहे साता᳓ वा᳓जस्य कार᳓वः ।  
+त्वां᳓ वृत्रे᳓ष्व् इन्द्र स᳓त्पतिं न᳓रस् त्वां᳓ का᳓ष्ठास्व् अ᳓र्वतः ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -2196,7 +2202,7 @@ obstacles, you at the finish lines of our steed,
 </details>
 
 <div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/046/01-02.md">
-<details><summary><h2>01-02 ...{Loading}...</h2></summary>
+<details><summary><h6>01-02 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -2571,10 +2577,10 @@ ródasī ← ródasī- (nominal stem)
 अनु न जातमष्ट रोद॑सी इ॒ति ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्द्याव॑ इन्द्र ते श॒तं श॒तं भूमी॑रु॒त स्युः।  
-न त्वा॑ वज्रिन्त्स॒हस्रं॒ सूर्या॒ अनु॒ न जा॒तम॑ष्ट॒ रोद॑सी ॥
+य᳓द् द्या᳓व इन्द्र ते शतं᳓ शतं᳓ भू᳓मीर् उत᳓ स्युः᳓ ।  
+न᳓ त्वा वज्रिन्त् सह᳓स्रं सू᳓र्या अ᳓नु न᳓ जात᳓म् अष्ट रो᳓दसी ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -3061,10 +3067,10 @@ súyataḥ ← súyata- (nominal stem)
 सो॒तुर्बा॒हुभ्यां॒ सुय॑तो॒ नार्वा॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पिबा॒ सोम॑मिन्द्र॒ मन्द॑तु त्वा॒ यं ते॑ सु॒षाव॑ हर्य॒श्वाद्रिः॑।  
-सो॒तुर्बा॒हुभ्यां॒ सुय॑तो॒ नार्वा॑ ॥
+पि᳓बा सो᳓मम् इन्द्र म᳓न्दतु त्वा यं᳓ ते सुषा᳓व हर्यश्वा᳓द्रिः ।  
+सोतु᳓र् बाहु᳓भ्यां सु᳓यतो ना᳓र्वा ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3427,10 +3433,10 @@ yā́bhiḥ ← yá- (pronoun)
 क्षु॒मन्तो॒ याभि॒र्मदे॑म ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रे॒वती॑र्नः सध॒माद॒ इन्द्रे॑ सन्तु तु॒विवा॑जाः।  
-क्षु॒मन्तो॒ याभि॒र्मदे॑म ॥
+रेव᳓तीर् नः सधमा᳓द इ᳓न्द्रे सन्तु तुवि᳓वाजाः ।  
+क्षुम᳓न्तो या᳓भिर् म᳓देम ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3459,6 +3465,7 @@ yā́bhiḥ ← yá- (pronoun)
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- सध-मा᳓दः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 - क्षुम᳓न्तः
 </details>
 
@@ -4557,12 +4564,13 @@ víśvāya ← víśva- (nominal stem)
 दृ॒शे विश्वा॑य॒ सूर्य॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदु॒ त्यं जा॒तवे॑दसं दे॒वं व॑हन्ति के॒तवः॑।  
-दृशे विश्वा॑य॒ सूर्य॑म् ॥  
-उदु॒ त्यं जा॒तवे॑दसं दे॒वं व॑हन्ति के॒तवः॑।  
-दृ॒शे विश्वा॑य॒ सूर्य॑म् ॥
+उ᳓द् उ त्यं᳓ जात᳓वेदसं देवं᳓ वहन्ति केत᳓वः ।  
+दृ᳓शे᳓ वि᳓श्वाय सू᳓र्यम् ॥
+
+उ᳓द् उ त्यं᳓ जात᳓वेदसं देवं᳓ वहन्ति केत᳓वः ।  
+दृशे᳓ वि᳓श्वाय सू᳓र्यम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -4574,7 +4582,7 @@ víśvāya ← víśva- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - त्य᳓म्
 - जात᳓-वेदसम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - देव᳓म् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
@@ -4608,7 +4616,7 @@ víśvāya ← víśva- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- ऊँ-इ᳓त्यूँ
+- ऊँ
 - सू᳓र्य्यम्
 - सू᳓र्य्यम्
 - उ (अनुदात्तम्, पा॰ ८.१.१८)
@@ -4917,11 +4925,11 @@ Dort fahren den Gott Jatavedas seine Strahlen herauf, auf daß die ganze Welt de
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 16. This heavenly Jātavedas the lights (*ketú*) draw (*vah*) up, for  
 every one to see the sun.
 
-###### Notes
+**Notes**
 Or *sū́ryam* may be in apposition with *jātávedasam*. 'Draw,' i.e. as  
 horses do. This verse, with the eight that follow, constitute RV. i. 50.  
 1-9, in the same order of verses, and with few variants; they are also  
@@ -5090,10 +5098,10 @@ vicakṣaṇa ← vicakṣaṇá- (nominal stem)
 शो॒चिष्के॑शं विचक्षण ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त त्वा॑ ह॒रितो॒ रथे॒ वह॑न्ति देव सूर्य।  
-शो॒चिष्के॑शं विचक्ष॒णम् ॥
+सप्त᳓ त्वा हरि᳓तो र᳓थे व᳓हन्ति देव सूर्य ।  
+शोचि᳓ष्केशं विचक्षण᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -5255,7 +5263,7 @@ Seven fallow bay mares convey you, the flame-haired, in your chariot— o wide-g
 </details>
 
 <div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/01/050/08-09.md">
-<details><summary><h2>08-09 ...{Loading}...</h2></summary>
+<details><summary><h6>08-09 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -5296,11 +5304,11 @@ Sieben Falbinnen fahren dich zu Wagen, Gott Surya, den Flammenhaarigen, du Weits
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 23. Seven yellow steeds, O heavenly sun, draw in the chariot thee the  
 flame-haired, the out-looking.
 
-###### Notes
+**Notes**
 RV. reads at the end *vicakṣaṇa*, and SV. (i. 641) and TS. (ii. 4. 14⁴)  
 agree with it. MS. (iv. 10. 6) has instead *purupriya*, and, in the  
 preceding word, *śocíḥk-*.
@@ -5506,10 +5514,10 @@ tasthúṣaḥ ← √sthā- (root)
 "चि॒त्रन्दे॒वाना॒मुद॑गा॒द् अनी॑क॒ञ् चक्षु॑र् मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः । आप्रा॒ द्यावा॑पृथि॒वी अ॒न्तरि॑क्षँ॒ सूर्य॑ आ॒त्मा जग॑तस् त॒स्थुष॒श्" चेति॑।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चि॒त्रं दे॒वाना॒मुद॑गा॒दनी॑कं॒ चक्षु॑र्मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः।  
-आप्रा॒द्द्यावा॑पृथि॒वी अ॒न्तरि॑क्षं॒ सूर्य॑ आ॒त्मा जग॑तस्त॒स्थुष॑श्च ॥
+चित्रं᳓ देवा᳓नाम् उ᳓द् अगाद् अ᳓नीकं च᳓क्षुर् मित्र᳓स्य व᳓रुणस्याग्नेः᳓ ।  
+आ᳓प्राद् द्या᳓वापृथिवी᳓ अन्त᳓रिक्षं सू᳓र्य आत्मा᳓ ज᳓गतस् तस्थु᳓षश् च ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -5547,7 +5555,6 @@ tasthúṣaḥ ← √sthā- (root)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
-- द्या᳓वापृथिवी᳓-इ᳓ति द्या᳓वापृथिवी᳓
 - सू᳓र्य्यः
 </details>
 
@@ -5561,7 +5568,6 @@ tasthúṣaḥ ← √sthā- (root)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - चि᳓त्रम् (नब्विषयस्यानिसन्तस्य फि॰ २.३)
-- द्या᳓वापृथिवी᳓-इ᳓ति द्या᳓वापृथिवी᳓
 - सू᳓र्य्यः
 </details>
 
@@ -5910,13 +5916,13 @@ Prangend ist das Antlitz der Götter aufgegangen, das Auge von Mitra, Varuna, Ag
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 35. The wondrous front of the gods hath arisen, the eye of Mitra, of  
 Varuṇa, of Agni; he hath filled heaven-and-earth, the atmosphere; the  
 sun is the soul of the moving creation (*jágat*) and of the stationary  
 (*tasthivā́ṅs*).
 
-###### Notes
+**Notes**
 The verse is RV. i. 115. 1 (only variant *ā́: aprāḥ* in **c**), and it is  
 found almost everywhere else: thus, in SV. (i. 630: Nāigeya appendix),  
 VS. (vii. 42; xiii. 46), TS. (1. 4. 43¹; ii. 4. 14⁴), TB. (ii. 8. 7³),  

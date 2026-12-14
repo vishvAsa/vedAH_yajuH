@@ -1723,7 +1723,7 @@ Zwei ungleichfarb'ge gehn zu schönem Ziele, ihr Junges säugend, eine um die an
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/18_pUrvAparaM_charato.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सोमार्कौ
@@ -1828,12 +1828,13 @@ vidádhat ← √dhā- 1 (root)
 वि᳓श्वान्य् अन्यो᳓ भु᳓वना विच᳓ष्ट ऋतूँ᳓र् अन्यो᳓ विद᳓धज् जायते पु᳓नः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पू॑र्वाप॒रं च॑रतो मा॒ययै॒तौ शिशू॒ क्रीड॑न्तौ॒ परि॑ यातोऽर्ण॒वम्।  
-विश्वा॒न्यो भुव॑ना वि॒चष्ट॑ ऋ॒तूँर॒न्यो वि॒दध॑ज्जायसे॒ नवः॑ ॥  
-पू॑र्वाप॒रंच॑रतो मा॒ययैतौ शिशू॒ क्रीड॑न्तौ॒ परि॑ यातोऽर्ण॒वम्।  
-विश्वा॒न्यो भुव॑नावि॒चष्ट॑ ऋ॒तूँर॒न्यो वि॒दध॑ज्जायसे॒ नवः॑ ॥
+पूर्वापरं᳓ चरतो मय᳓यैतौ᳓ शि᳓शू क्री᳓डन्तौ प᳓रि यातो ऽर्णव᳓म् ।  
+वि᳓श्वान्यो᳓ भु᳓वना विच᳓ष्ट ऋतूँ᳓र् अन्यो᳓ विद᳓धज् जायसे न᳓वः ॥
+
+पूर्वापरं᳓ चरतो मायै᳓तौ᳓ शि᳓शू क्री᳓डन्तौ प᳓रि यातो ऽर्णव᳓म् ।  
+वि᳓श्वान्यो᳓ भु᳓वना विच᳓ष्ट ऋतूं᳓र् अन्यो᳓ विद᳓धज् जायसे न᳓वः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2138,12 +2139,12 @@ Bald voraus, bald hinterdrein wandeln abwechselnd diese beiden durch ein Kunstst
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. These two move on one after the other by magic (*māyā́*); two playing  
 young ones (*śíśu*), they go about the sea; the one looks abroad upon  
 all beings; thou, the other, disposing the seasons art born new.
 
-##### Notes
+**Notes**
   
   
   
@@ -2161,12 +2162,12 @@ the thrice occurring haplography, *víśvānyó* for *víśvānyanyó*, cf. iv.
 5. 5, note.⌋ Too irregular (11 + 12: 9 + 12 = 44) to be passed simply as  
 *triṣṭubh*. ⌊The other texts suggest the true rectification of the meter  
 of **c**.⌋  
-##### Translation
+**Translation**
 23. These two move on one after the other by magic; two sporting young  
 ones go about the ocean; the one looks abroad upon all beings; thou, the  
 other, disposing the seasons art born new.
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>
@@ -3896,7 +3897,7 @@ Wenn ihr, o reiche Maruts, seid im höchsten, im mittlern oder auch im tiefsten 
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/060/01_ILe_agniM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मरुतो मरुतो वाग्निश्च
@@ -3996,10 +3997,10 @@ stómam ← stóma- (nominal stem)
 र᳓थैर् इव प्र᳓भरे वाजय᳓द्भिः प्रदक्षिणि᳓न् मरु᳓ताँ स्तो᳓मम् अश्याम्
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ईडे॑ अ॒ग्निं स्वाव॑सुं॒ नमो॑भिरि॒ह प्र॑स॒क्तो वि च॑यत्कृ॒तं नः॑।  
-रथै॑रिव॒ प्र भ॑रे वा॒जय॑द्भिः प्रदक्षि॒णं म॒रुतां॒ स्तोम॑मृध्याम् ॥
+ई᳓डे अग्निं᳓ स्वा᳓वसुं न᳓मोभिर् इह᳓ प्रसक्तो᳓ वि᳓ चयत् कृतं᳓ नः ।  
+र᳓थैर् इव प्र᳓ भरे वाज᳓यद्भिः प्रदक्षिणं᳓ मरु᳓तां स्तो᳓मम् ऋध्याम् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -4293,13 +4294,13 @@ Agni, den gnädigen, rufe ich unter Verbeugungen an. Hierher gesetzt möge er f�
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. I praise Agni, who owns good things, with acts of homage; here,  
 attached, may he divide (*vi-ci*) our winnings; I am borne forward as it  
 were by booty-winning chariots; forward to the right may I further the  
 praise of the Maruts.
 
-##### Notes
+**Notes**
 The verse is RV. v. 60. 1, found also in TB. (ii. 7. 12⁴) and MS. (iv.  
 14. 11). All these texts give *sv-ávasam* in **a**, of which our reading  
 seems an awkward corruption; in **b** they have *prasattás* (but TB.  

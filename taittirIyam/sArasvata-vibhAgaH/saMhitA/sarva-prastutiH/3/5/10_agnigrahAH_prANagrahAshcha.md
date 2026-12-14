@@ -20,7 +20,7 @@ title = "१० अग्निग्रहाः प्राणग्रहा
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/120/03_tve_kratumapi.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -129,10 +129,10 @@ yodhīḥ ← √yudh- (root)
 स्वा॒दोस्स्वादी॑यस्स्वा॒दुना॑ सृजा॒ समत॑ ऊ॒ षु मधु॒ मधु॑ना॒भि यो॑धि  ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वे क्रतु॒मपि॑ पृञ्चन्ति॒ भूरि॒ द्विर्यदे॒ते त्रिर्भ॑व॒न्त्यूमाः॑।  
-स्वा॒दोः स्वादी॑यः स्वा॒दुना॑ सृजा॒ सम॒दः सु मधु॒ मधु॑ना॒भि यो॑धीः ॥
+त्वे᳓ क्र᳓तुम् अ᳓पि पृञ्चन्ति भू᳓रि द्वि᳓र् य᳓द् एते᳓ त्रि᳓र् भवन्त्य् ऊ᳓माः ।  
+स्वादोः᳓ स्वा᳓दीयः स्वादु᳓ना सृजा स᳓म् अदः᳓ सु᳓ म᳓धु म᳓धुनाभि᳓ योधीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -457,12 +457,12 @@ Nach dir richten alle ihren Willen, wenn auch diese Helfer zweimal und dreimal s
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. In thee they mingle skill abundantly, when they twice, thrice become  
 \[thine\] aids; unite thou with sweet (*svādú*) what is sweeter than  
 sweet; mayest thou fight against yonder honey with honey (*mádhu*).
 
-##### Notes
+**Notes**
 RV. differs only by reading *vṛñjanti víśve* at end of **a**; and SV.  
 (ii. 835) and AA. (as above) agree with it throughout; as does also  
 Ppp.; TS. (iii. 5. 10¹) begins **d** with *áta ū ṣú*, and ends it with  

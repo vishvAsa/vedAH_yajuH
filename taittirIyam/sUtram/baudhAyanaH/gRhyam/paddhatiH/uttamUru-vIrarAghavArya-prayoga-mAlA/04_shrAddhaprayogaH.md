@@ -3610,6 +3610,35 @@ title = "०४ श्राद्धप्रयोगः"
 </div>  
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/2_somayAgArambhaH/13_havirdhAna-maNDapa-nirmANam/viShNo_rarATam.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वि᳓ष्णो ररा᳓टम्+++(=ललाटम्)+++ असि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वि᳓ष्णोः पृष्ठ᳓म् असि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वि᳓ष्णोश् श्न᳓प्त्रे+++(=मुखकोणौ)+++ स्थः ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वि᳓ष्णोस् स्यू᳓र्+++(=सूची)+++ असि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वि᳓ष्णोर् ध्रुव᳓म् असि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वैष्णव᳓म् असि। वि᳓ष्णवे त्वा +++(अभिमृशामि)+++॥ [27]
+</details>
 </div>
 
 स्वाहा ॥ (विष्णव इदं न मम) ॥

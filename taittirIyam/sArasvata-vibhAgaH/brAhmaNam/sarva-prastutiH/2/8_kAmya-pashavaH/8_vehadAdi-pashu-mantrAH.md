@@ -768,7 +768,7 @@ The gods brought forth divine speech—what speech they speak—
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/08/100/11_devIM_vAchamajanayanta.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 देवीं᳓ वा᳓चम् अजनयन्त देवा᳓स्  
 तां᳓ विश्व᳓रूपाः पश᳓वो वदन्ति  
@@ -779,7 +779,7 @@ The gods brought forth divine speech—what speech they speak—
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/100/11_devIM_vAchamajanayanta.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वाक्
@@ -1086,7 +1086,7 @@ The gods begat goddess Speech. The beasts of all forms speak her. Gladdening, mi
 </details>
 
 <div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/100/10-11.md">
-<details><summary><h2>10-11 ...{Loading}...</h2></summary>
+<details><summary><h6>10-11 ...{Loading}...</h6></summary>
 
 For the possible mythological background of these verses, as adumbrated by Oldenberg, see the published introduction.
 
@@ -1130,7 +1130,7 @@ Die Göttin Vāk haben die Götter erzeugt, die vielgestaltigen Thieren reden si
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/08/100/10_yadvAgvadantyavichetanAni_rAShTrI.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 य᳓द् वा᳓ग् व᳓दन्त्य् अविचेतना᳓नि  
 रा᳓ष्ट्री देवा᳓नां निषसा᳓द मन्द्रा᳓ +++(अस्मत्कर्मणि)+++।  
@@ -1142,7 +1142,7 @@ Die Göttin Vāk haben die Götter erzeugt, die vielgestaltigen Thieren reden si
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/100/10_yadvAgvadantyavichetanAni_rAShTrI.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वाक्
@@ -1408,7 +1408,7 @@ she milked out in four (streams) nourishment and milk drinks. Where  indeed did 
 </details>
 
 <div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/100/10-11.md">
-<details><summary><h2>10-11 ...{Loading}...</h2></summary>
+<details><summary><h6>10-11 ...{Loading}...</h6></summary>
 
 For the possible mythological background of these verses, as adumbrated by Oldenberg, see the published introduction.
 
@@ -1459,7 +1459,7 @@ Wenn Vāk [die Stimme], die Königin der Götter, unverständliche Worte [den Do
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/40_anantAm_antAd.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 अनन्ता᳓म् अ᳓न्ताद् अ᳓धि **नि᳓र्मितां** मही᳓म्।  
 य᳓स्यां देवा᳓ **अदधुर्**+++(←अ᳓दधुर्)+++ भो᳓जनानि +++(होममन्त्रैरश्नन्ति)+++।  
@@ -1471,7 +1471,7 @@ Wenn Vāk [die Stimme], die Königin der Götter, unverständliche Worte [den Do
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/40_anantAm_antAd.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 in speech are set all these beings.
@@ -1505,7 +1505,7 @@ May she, the wife of Indra, favor our invocation:
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/44_vAchaM_devA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 वा᳓चं देवा᳓ **उ᳓पजीवन्ति** वि᳓श्वे।  
 वा᳓चं गन्धर्वाः᳓ पश᳓वो मनुष्याः᳙ ।  
@@ -1517,7 +1517,7 @@ May she, the wife of Indra, favor our invocation:
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/44_vAchaM_devA.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 speech, the imperishable syllable, first-born of truth,  
@@ -1550,7 +1550,7 @@ mother of the Vedas, navel of immortality!
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/48_vAg_axaram.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 वा᳓ग् अक्ष᳓रं प्रथम-जा᳓ ऋत᳓स्य।  
 वे᳓दानां माता᳓ ऽमृ᳓तस्य ना᳓भिः ।  
@@ -1562,7 +1562,7 @@ mother of the Vedas, navel of immortality!
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/48_vAg_axaram.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 May she, delighting \[in us\], come to the sacrifice;  
@@ -1596,7 +1596,7 @@ Whom the seers, the mantra-makers, the wise ones,
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/52_yAm_RShayo.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 या᳓म् ऋ᳓षयो मन्त्रकृ᳓तो मनीषि᳓णः ।  
 **+अन्वै᳓च्छन्** देवा᳓स् त᳓पसा श्र᳓मेण ।  
@@ -1608,7 +1608,7 @@ Whom the seers, the mantra-makers, the wise ones,
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/52_yAm_RShayo.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 sought out, \[whom\] the gods \[sought\] by ascetic toil, by effort;  
@@ -1645,7 +1645,7 @@ may she place us in the world of the well-done!
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/164/45_chatvAri_vAkparimitA.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 चत्वा᳓रि वा᳓क् प᳓रिमिता पदा᳓नि  
 ता᳓नि **विदुर्**, ब्राह्मणा᳓ ये᳓ मनीषि᳓णः +++(स᳓न्ति)+++।  
@@ -1657,7 +1657,7 @@ may she place us in the world of the well-done!
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/45_chatvAri_vAkparimitA.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वाक्
@@ -1748,10 +1748,10 @@ vadanti ← √vadⁱ- (root)
 गुहा॒ त्रीणि॒ निहि॑ता॒ नेङ्ग॑यन्ति तु॒रीयं॑ वा॒चो म॑नु॒ष्या॑ वदन्ति ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च॒त्वारि॒ वाक्परि॑मिता प॒दानि॒ तानि॑ विदुर्ब्राह्म॒णा ये म॑नी॒षिणः॑।  
-गुहा॒ त्रीणि॒ निहि॑ता॒ नेङ्ग॑यन्ति तु॒रीयं॑ वा॒चो म॑नु॒ष्या᳡ वदन्ति ॥
+चत्वा᳓रि वा᳓क् प᳓रिमिता पदा᳓नि ता᳓नि विदुर् ब्राह्मणा᳓ ये᳓ मनीषि᳓णः ।  
+गु᳓हा त्री᳓णि नि᳓हिता ने᳓ङ्गयन्ति तुरी᳓यं वाचो᳓ मनुष्या᳙ वदन्ति ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1999,12 +1999,12 @@ Auf vier Viertel ist die Sprache bemessen; die kennen die nachsinnenden Brahmane
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 27. Speech \[is\] four measured out quarters (*padá*); those are known  
 by Brahmans who are skilful; three, deposited in secret, they do not set  
 in motion (*in̄gay-*); a fourth of speech human beings speak.
 
-###### Notes
+**Notes**
 This verse is found, without variant, in TB. (ii. 8. 8⁵) and śB. (iv. i.  
 3¹⁷), as well as in RV. ⌊vs. 45⌋. Our Bp.²D.Kp. read *ná: īn̄gayanti* in  
 **c**.
@@ -3575,7 +3575,7 @@ we magnify with an oblation.
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/vishvAsa-prastutiH/13/03_brahma_jajnAnam.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 ब्र᳓ह्म +++(=मन्त्रः ([सौरमण्डलयज्ञे]))+++ जज्ञानं᳓ +++(=उत्पन्नम्)+++ प्रथमं᳓ पुर᳓स्ताद्  
 वि᳓ सीमत᳓स् सुरु᳓चो वेन᳓ **आवः** ।  
@@ -3587,7 +3587,7 @@ we magnify with an oblation.
 </div>
 <div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/01_brahma_jajnAnam.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -3646,10 +3646,10 @@ The holy power that was first born in the east, Vena has uncovered from the bril
 he uncovered its highest and lowest stations, the womb of being and of non-being.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ जज्ञा॒नं प्र॑थ॒मं पु॒रस्ता॒द्वि सी॑म॒तः सु॒रुचो॑ वे॒न आ॑वः।  
-स बु॒ध्न्या॑ उप॒मा अ॑स्य वि॒ष्ठाः स॒तश्च॒ योनि॒मस॑तश्च॒ वि वः॑ ॥
+ब्र᳓ह्म जज्ञानं᳓ प्रथमं᳓ पुर᳓स्ताद् वि᳓ सीमतः᳓ सुरु᳓चो वेन᳓ आवः ।  
+स᳓ बुध्न्या᳙ उपमा᳓ अस्य विष्ठाः᳓ सत᳓श् च यो᳓निम् अ᳓सतश् च वि᳓ वः ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -3725,7 +3725,6 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - ब्र᳓ह्म (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
-- आवरि᳓त्यावः
 - विष्ठाः᳓
 </details>
 
@@ -3737,12 +3736,9 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - ब्र᳓ह्म (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
-- आवरि᳓त्यावः
-- आवरि᳓त्यावः
 - बु᳓ध्न्यः
-- उपमा᳓
+- उपमाः᳓
 - विष्ठाः᳓
-- वि-स्था᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
@@ -3971,7 +3967,7 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/17_pitA_virAjAm.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 पिता᳓ विरा᳓जाम्, ऋषभो᳓ रयीणा᳓म् ।  
 अन्त᳓रिक्षव्ँ विश्व᳓-रूप **आ᳓विवेश** ।  
@@ -3984,7 +3980,7 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/17_pitA_virAjAm.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 The father of luminous bodies, the bull of riches,  
@@ -4020,7 +4016,7 @@ Brahman generated the gods;
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/21_brahma_devAn.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 ब्र᳓ह्म देवा᳓न् **अजनयत्** ।  
 ब्र᳓ह्म वि᳓श्वम् इद᳓ञ् ज᳓गत् ।  
@@ -4033,7 +4029,7 @@ Brahman generated the gods;
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/21_brahma_devAn.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 brahman \[generated\] this whole world;  
@@ -4067,7 +4063,7 @@ brahman is the Brahmin by himself;
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/25_antar_asminn.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 अन्त᳓र् अस्मिन्न् इमे᳓ लोकाः᳓ ॥ 67 ॥  
 अन्त᳓र् वि᳓श्वम् इद᳓ञ् ज᳓गत् ।  
@@ -4080,7 +4076,7 @@ brahman is the Brahmin by himself;
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/25_antar_asminn.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 within it are these worlds;
@@ -4117,7 +4113,7 @@ In brahman are the thirty-three gods;
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/29_brahman_devAs.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 ब्र᳓ह्मन् देवा᳓स् त्र᳓यस्-त्रिँशत् ।  
 ब्र᳓ह्मन्न् इन्द्र-प्रजापती᳓ ।  
@@ -4130,7 +4126,7 @@ In brahman are the thirty-three gods;
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/29_brahman_devAs.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 in brahman are Indra and Prajāpati;  
@@ -4165,7 +4161,7 @@ Let the four fires proceed to the quarters;
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/33_chatasra_AshApH.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 च᳓तस्र आ᳓शाᳶ प्र᳓चरन्त्वग्न᳓यः ।   
 इम᳓न्नो यज्ञ᳓न्नयतु प्रजान᳓न् ।   
@@ -4178,7 +4174,7 @@ Let the four fires proceed to the quarters;
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/33_chatasra_AshApH.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 knowing \[the way\], let him lead this sacrifice of ours,  
@@ -4216,7 +4212,7 @@ Brahman becomes the kindling-stick of the oblations.
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/06/028/01_A_gAvo.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 आ᳓ गा᳓वो अग्मन्न् उत᳓ भद्र᳓म् अक्रन्  
 सी᳓दन्तु गोष्ठे᳓ रण᳓यन्तु अस्मे᳓  
@@ -4227,7 +4223,7 @@ Brahman becomes the kindling-stick of the oblations.
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/028/01_A_gAvo.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - गावः
@@ -4318,10 +4314,10 @@ uṣásaḥ ← uṣás- (nominal stem)
 प्र॒जाव॑तीः पुरु॒रूपा॑ इ॒ह स्यु॒रिन्द्रा॑य पू॒र्वीरु॒षसो॒ दुहा॑नाः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ गावो॑ अग्मन्नु॒त भ॒द्रम॑क्र॒न्त्सीद॑न्तु गो॒ष्ठे र॒णय॑न्त्व॒स्मे।  
-प्र॒जाव॑तीः पुरु॒रूपा॑ इ॒ह स्यु॒रिन्द्रा॑य पू॒र्वीरु॒षसो॒ दुहा॑नाः ॥
+आ᳓ गा᳓वो अग्मन्न् उत᳓ भद्र᳓म् अक्रन्त् सी᳓दन्तु गोष्ठे᳓ रण᳓यन्त्व् अस्मे᳓ ।  
+प्रजा᳓वतीः पुरुरू᳓पा इह᳓ स्युर् इ᳓न्द्राय पूर्वी᳓र् उष᳓सो दु᳓हानाः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -4573,12 +4569,12 @@ Die Kühe sind angekommen und haben Glück gebracht. Sie sollen sich im Kuhstall
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. The kine have come, and have done what is excellent; let them stay  
 (*sad*) in the stall (*goṣṭhá*); let them take pleasure with us; may  
 they be rich in progeny here, many-formed, milking for Indra many dawns.
 
-###### Notes
+**Notes**
 The other texts have no variants for this verse. The comm., after his  
 wont, turns the two aorists in **a** into imperatives; he renders  
 *raṇayantu* alternatively by *ramayantu* and *ramantām;* and he takes  
@@ -4664,7 +4660,7 @@ Gekommen sind die Kühe, Holdes wirkend, sie mögen ruhn im Stall, bei uns sich 
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/06/028/02_indro_yajvane.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 इ᳓न्द्रो **य᳓ज्वने +++(हविः)+++ पृणते᳓ च शिक्षत्य्**,  
 उ᳓पे᳓द् **ददाति**, न᳓ स्वं᳓ **मुषायति** ।  
@@ -4676,7 +4672,7 @@ Gekommen sind die Kühe, Holdes wirkend, sie mögen ruhn im Stall, bei uns sich 
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/028/02_indro_yajvane.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रो गावो वा
@@ -4776,10 +4772,10 @@ ní ← ní (invariable)
 भूयो॑भूयो र॒यिमिद॑स्य व॒र्धय॒न्नभि॑न्ने खि॒ल्ये नि द॑धाति देव॒युम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॒ यज्व॑ने गृण॒ते च॒ शिक्ष॑त॒ उपेद्द॑दाति॒ न स्वं मु॑षायति।  
-भूयो॑भूयो र॒यिमिद॑स्य व॒र्धय॑न्नभि॒न्ने खि॒ल्ये नि द॑धाति देव॒युम् ॥
+इ᳓न्द्रो य᳓ज्वने गृणते᳓ च शि᳓क्षत उ᳓पे᳓द् ददाति न᳓ स्वं᳓ मुषायति ।  
+भू᳓योभूयो रयि᳓म् इ᳓द् अस्य वर्ध᳓यन्न् अ᳓भिन्ने खिल्ये᳓ नि᳓ दधाति देवयु᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -5051,13 +5047,13 @@ Indra will dem, der opfert und schenkt, nützlich sein; er gibt ihm noch dazu, a
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 2. To the sacrificer and singer, to the helpful one (?), Indra verily  
 gives further, steals not what is his; increasing more and more the  
 wealth of him, he sets the godly man (*devayú*) in an undivided domain  
 (? *khilyá*).
 
-###### Notes
+**Notes**
 The other texts have in **a** the decidedly better reading *pṛṇaté ca  
 śikṣati* of which ours is simply a corruption; the comm., heedless of  
 the accent, takes our *śíkṣate* as a verb (= *gāḥ prayacchati*). In  
@@ -5141,7 +5137,7 @@ Indra schenkt Gut dem opfernden und spendenden; er theilt ihm mit und entzieht i
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/6/63_na_tA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 **न᳓** ता᳓ +++(गाः)+++ **नशन्ति**+++(←नश् )+++, **न᳓ दभाति** त᳓स्करः।   
 नै᳓ना अमित्रो᳓ व्य᳓थिर्+++(←व्यथ्)+++ **आ᳓दधर्षति** ।  
@@ -5154,7 +5150,7 @@ Indra schenkt Gut dem opfernden und spendenden; er theilt ihm mit und entzieht i
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/028/03_na_tA.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - गावः
@@ -5271,10 +5267,10 @@ tā́bhiḥ ← sá- ~ tá- (pronoun)
 ज्योगित्ताभि॑स्सचते॒ गोप॑तिस्स॒ह ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न ता न॑शन्ति॒ न द॑भाति॒ तस्क॑रो॒ नासा॑मामि॒त्रो व्य॒थिरा द॑धर्षति।  
-दे॒वांश्च॒ याभि॒र्यज॑ते॒ ददा॑ति च॒ ज्योगित्ताभिः॑ सचते॒ गोप॑तिः स॒ह ॥
+न᳓ ता᳓ नशन्ति न᳓ दभाति त᳓स्करो ना᳓साम् आमित्रो᳓ व्यथि᳓र् आ᳓ दधर्षति ।  
+देवां᳓श् च या᳓भिर् य᳓जते द᳓दाति च ज्यो᳓ग् इ᳓त् ता᳓भिः सचते गो᳓पतिः सह᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -5522,7 +5518,7 @@ _________
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (ताः) वे [विद्यायें] (न) नहीं (नशन्ति) नष्ट होती हैं, (न) न [उन्हें] (तस्करः) चोर (दभाति) ठगता है, (न) न (आमित्रः) पीड़ा देनेवाला (व्यथिः) व्यथाकारी शत्रु (आसाम्) इनकी (आ दधर्षति) हंसी उड़ाता है। (च) और (गोपतिः) विद्याओं का स्वामी, वाचस्पति (याभिः) जिन [विद्याओं] से (देवान्) दिव्य गुणों को (यजते) पूजता (च) और (ददाति) देता है, (ताभिः सह) उन [विद्याओं] के साथ (ज्योक् इत्) बहुत ही काल तक वह (सचते) मिला रहता है ॥३॥
+पदार्थान्वयभाषाः -  (ताः) वे [विद्यायें] (न) नहीं (नशन्ति) नष्ट होती हैं, (न) न [उन्हें] (तस्करः) चोर (दभाति) ठगता है, (न) न (आमित्रः) पीड़ा देनेवाला (व्यथिः) व्यथाकारी शत्रु (आसाम्) इनकी (आ दधर्षति) हंसी उड़ाता है। (च) और (गोपतिः) विद्याओं का स्वामी, वाचस्पति (याभिः) जिन [विद्याओं] से (देवान्) दिव्य गुणों को (यजते) पूजता (च) और (ददाति) देता है, (ताभिः सह) उन [विद्याओं] के साथ (ज्योक् इत्) बहुत ही काल तक वह (सचते) मिला रहता है ॥३॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
@@ -5574,13 +5570,13 @@ Nicht sollen sie verloren gehen, kein Räuber soll sie überrumpeln, kein Feinds
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 3. They shall not be lost; no thief shall harm \[them\]; no hostile  
 \[person\] shall dare attack their track (?); with whom he both  
 sacrifices to the gods and gives, long verily with them does the  
 kine-lord go in company.
 
-###### Notes
+**Notes**
 Both the other texts\* accent *vyáthis* in **b**, as does one of our  
 mss. (O.), and one of SPP's. Before this word TB. has *nāí ’nā amitró*.  
 The comm. explains *vyathis* as *vyathājanakam āyudham*. The pāda is  
@@ -5663,7 +5659,7 @@ Nicht schwinden sie und nicht verletzt ein Räuber sie, an ihre Gänge waget sic
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/06/028/04_na_tA.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 **न᳓** ता᳓ +++(गाः)+++ अ᳓र्वा+++(=अश्वः)+++ रेणु᳓-ककाटो+++(=उत्थापकः)+++ **अश्नुते** +++(स्वाभाविक-वेगात्)+++  
 **न᳓** संस्कृत-त्र᳓म् +++(यष्टि-मन्तम्)+++ **उ᳓प यन्ति** ता᳓ अभि᳓ ।  
@@ -5675,7 +5671,7 @@ Nicht schwinden sie und nicht verletzt ein Räuber sie, an ihre Gänge waget sic
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/028/04_na_tA.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - गावः
@@ -5775,10 +5771,10 @@ yájvanaḥ ← yájvan- (nominal stem)
 उ॒रु॒गा॒यमभ॑यं॒ तस्य॒ ता अनु॒ गावो॒ मर्त॑स्य॒ वि च॑रन्ति॒ यज्व॑नः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न ता अर्वा॑ रे॒णुक॑काटोऽश्नुते॒ न सं॑स्कृत॒त्रमुप॑ यन्ति॒ ता अ॒भि।  
-उ॑रुगा॒यमभ॑यं॒ तस्य॒ ता अनु॒ गावो॒ मर्त॑स्य॒ वि च॑रन्ति॒ यज्व॑नः ॥
+न᳓ ता᳓ अ᳓र्वा रेणु᳓ककाटो ऽश्नुते न᳓ संस्कृतत्र᳓म् उ᳓प यन्ति ता᳓ अभि᳓ ।  
+उरुगाय᳓म् अ᳓भयं त᳓स्य ता᳓ अ᳓नु गा᳓वो म᳓र्तस्य वि᳓ चरन्ति य᳓ज्वनः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -6071,12 +6067,12 @@ Nicht holt sie das Streitroß mit staubbedecktem Nacken ein, nicht kommen sie zu
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 4. No dust-raising horseman (? *árvan*) reaches them; not unto the  
 slaughter-house (?) do they go; those kine of that sacrificing mortal  
 roam over wide-going fearlessness.
 
-###### Notes
+**Notes**
 RV. differs only by retaining the *a* of *aśnute* in **a**, as do one or  
 two of our mss. (O.K.) and half of SPP's; and its *pada*-text divides  
 *saṁskṛta॰tra* in **b**, while the AV. *pada*-mss. (except our Op.)  
@@ -6164,7 +6160,7 @@ Nicht holt ein Kriegsross mit bestäubtem Kopf sie ein, noch werden je sie zu de
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_27-33_A_gAvo/34_gAvo_bhago.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 गा᳓वो भ᳓गो, गा᳓व इ᳓न्द्रो मे अच्छात् ।   
 गा᳓वस् सो᳓मस्य प्रथम᳓स्य भक्षः᳓ ।   
@@ -6177,7 +6173,7 @@ Nicht holt ein Kriegsross mit bestäubtem Kopf sie ein, noch werden je sie zu de
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/028/05_gAvo_bhago.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - गावः
@@ -6294,10 +6290,10 @@ mánasā ← mánas- (nominal stem)
 इमा᳓ या गा᳓वस्स᳓ जनास इ᳓न्द्र इच्छा᳓मी᳓द्धृदा᳓ म᳓नसा चिदि᳓न्द्रम्
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गावो॒ भगो॒ गाव॒ इन्द्रो॑ म इछा॒द्गावः॒ सोम॑स्य प्रथ॒मस्य॑ भ॒क्षः।  
-इ॒मा या गावः॒ स ज॑नास॒ इन्द्र॑ इ॒च्छामि॑ हृ॒दा मन॑सा चि॒दिन्द्र॑म् ॥
+गा᳓वो भ᳓गो गा᳓व इ᳓न्द्रो म इछाद् गा᳓व सो᳓मस्य प्रथम᳓स्य भक्षः᳓ ।  
+इमा᳓ या᳓ गा᳓वः स᳓ जनास इ᳓न्द्र इछा᳓मि हृदा᳓ म᳓नसा चिद् इ᳓न्द्रम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -6592,12 +6588,12 @@ Diese Kühe sind mir wie Bhaga, die Kühe wie Indra erschienen, die Kühe wie ei
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 5. The kine \[are\] Bhaga; Indra has seemed to me the kine; the kine  
 \[are\] the draught of first soma; these kine—that, O people, \[is\]  
 Indra; with whatever heart \[and\] mind I seek Indra.
 
-###### Notes
+**Notes**
 The translation implies in **a** the RV. reading *achān*, of which our  
 *ichāt* seems merely an unintelligent and unintelligible corruption; TB.  
 has instead *acchāt*, and our O.K. give the same. Both the other texts  
@@ -6672,7 +6668,7 @@ Die Kühe dünken Bhaga mir und Indra, die Kühe sind des besten Soma Antheil; W
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/06/028/06_yUyaM_gAvo.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 यूयं᳓ गावो! **मेदयथा** कृशं᳓ चिद् +++(स्वामिनम्)+++,  
 अ-श्रीरं᳓+++(=श्लीलं)+++ चित् **कृणुथा** सु-प्र᳓तीकम् +++(अङ्ग-पुष्ट्या)+++।  
@@ -6684,7 +6680,7 @@ Die Kühe dünken Bhaga mir und Indra, die Kühe sind des besten Soma Antheil; W
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/028/06_yUyaM_gAvo.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - गावः
@@ -6775,10 +6771,10 @@ váyaḥ ← váyas- 2 (nominal stem)
 भ॒द्रं गृ॒हं कृ॑णुथ भद्रवाचो बृ॒हद्वो॒ वय॑ उच्यते स॒भासु॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यू॒यं गा॑वो मेदयथा कृ॒शं चि॑दश्री॒रं चि॑त्कृणुथा सु॒प्रती॑कम्।  
-भ॒द्रं गृ॒हं कृ॑णुथ भद्रवाचो बृ॒हद्वो॒ वय॑ उच्यते स॒भासु॑ ॥
+यूयं᳓ गावो मेदयथ कृशं᳓ चिद् अश्रीरं᳓ चित् कृणुथा सुप्र᳓तीकम् ।  
+भद्रं᳓ गृहं᳓ कृणुथ भद्रवाचो बृह᳓द् वो व᳓य उच्यते सभा᳓सु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -7038,12 +7034,12 @@ Ihr Kühe machet selbst den Mageren fett, selbst den Unschönen machet ihr schö
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 6. Ye, O kine, fatten whoever is lean; the unlovely (*aśrīrá*) one ye  
 make of good aspect; ye make the house excellent, O ye of excellent  
 voice; great is your vigor (*váyas*) called in the assemblies (*sabhā́*).
 
-###### Notes
+**Notes**
 The RV. version agrees at all points with ours; TB. accents *kṛ́śam* in  
 **a** and has *aślīlā́m* in **b** (its *kṛṇuthāt* is a misprint, as its  
 commentary shows). The comm. reads *kṛṇuta* in **c**; *sabhāsu* in **d**  
@@ -7123,7 +7119,7 @@ Ihr Kühe machet fett sogar den magern, den hässlichen auch macht ihr schön vo
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_27-33_A_gAvo/38_prajAvatIH_.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 प्रजा᳓वतीः +++(गाः)+++, सू-य᳓वसं +++(भक्षणेन)+++ **रिश᳓न्तीः**।  
 शुद्धा᳓ अपः᳓ सु-प्रपाणे᳓ **पि᳓बन्तीः** ।  
@@ -7136,7 +7132,7 @@ Ihr Kühe machet fett sogar den magern, den hässlichen auch macht ihr schön vo
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/028/07_prajAvatIH_sUyavasaM.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - गावः
@@ -7516,7 +7512,7 @@ An Kälbern reich, abweidend schöne Wiesen, an guter Tränke reines Wasser trin
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_27-33_A_gAvo/41_upedam_upaparchanam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 उ᳓पेद᳓म् उपप᳓र्चनम् +++(तृणादिकं)+++।  
 आसु᳓ गो᳓षू᳓प-**पृच्यताम्** ।   
@@ -7529,7 +7525,7 @@ An Kälbern reich, abweidend schöne Wiesen, an guter Tränke reines Wasser trin
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/028/08_upedamupaparchanamAsu_goShUpa.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रो गावो वा

@@ -438,7 +438,7 @@ Des Lebens Kraft erreicht zu hohem Alter, wie viel ihr seid, zu einem Zug verbun
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/018/05_yathAhAnyanupUrvaM_bhavanti.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - धाता
@@ -532,10 +532,10 @@ kalpaya ← √kl̥p- (root)
 यथा॒ न पूर्व॒मप॑रो॒ जहा॑त्ये॒वा धा॑त॒रायूं॑षि कल्पयैषाम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथाहा॑न्यनुपू॒र्वं भ॑वन्ति॒ यथ॒र्तव॑ ऋ॒तुभि॒र्यन्ति॑ सा॒कम्।  
-यथा॑ न॒ पूर्व॒मप॑रो॒ जहा॑त्ये॒वा धा॑त॒रायूं॑षि कल्पयै॒षाम् ॥
+य᳓था᳓हान्य् अनुपूर्वं᳓ भ᳓वन्ति य᳓थ र्त᳓व ऋतु᳓भिर् य᳓न्ति साक᳓म् ।  
+य᳓था न᳓ पू᳓र्वम् अ᳓परो ज᳓हात्य् एवा᳓ धातर् आ᳓यूंषि कल्पयैषा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -860,12 +860,12 @@ Wie die Tage in richtiger Folge erscheinen, wie die Jahreszeiten um Jahreszeiten
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 25. As days take place (*bhū*) one after another, as seasons go along  
 with seasons, as an after one does not desert (*hā*) a preceding—so, O  
 creator (*dhā́tṛ*), arrange their life-times.
 
-##### Notes
+**Notes**
 This verse is RV. x. 18. 5, found also in TA. (vi. 10. 1). For *sākám*,  
 at end of **b**, RV. reads *sādhú*, and TA. *kḷptā́ḥ*.
 </details>
@@ -987,7 +987,7 @@ O fire, mortal one has not done anything cruel for your body; he (acting) as a m
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/01_apa_naH.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा
@@ -1058,10 +1058,10 @@ naḥ ← ahám (pronoun)
 अप॑ नः॒ शोशु॑चद॒घम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑ नः॒ शोशु॑चद॒घमग्ने॑ शुशु॒ग्ध्या र॒यिम्।  
-अप॑ नः॒ शोशु॑चद॒घम् ॥
+अ᳓प नः शो᳓शुचद् अघ᳓म् अ᳓ग्ने शुशुग्ध्य् आ᳓ रयि᳓म् ।  
+अ᳓प नः शो᳓शुचद् अघ᳓म् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -1289,11 +1289,11 @@ Das Übel von uns hinwegflammend, flamme uns Reichtum zu, Agni - das Übel von u
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Gleaming (*śuc*) away our evil (*aghá*), O Agni, gleam thou wealth  
 unto \[us\]: gleaming away our evil.
 
-##### Notes
+**Notes**
 This first verse is found a second time in TA. (vi. 10. i). The refrain  
 is a mechanical repetition of 1 **a**, having no connection of meaning  
 with any of the verses. The comm. explains *ápa śóśucat* by *naśyatu*,  
@@ -2531,7 +2531,7 @@ Mantra for putting collyrium by the women.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/018/07_imA_nArIravidhavAH.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पितृमेधः
@@ -2616,10 +2616,10 @@ yónim ← yóni- (nominal stem)
 अ॒न॒श्रवो॑ऽनमी॒वाः सु॒रत्ना॒ आ रो॑हन्तु॒ जन॑यो॒ योनि॒मग्रे॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मा नारी॑रविध॒वाः सु॒पत्नी॒राञ्ज॑नेन स॒र्पिषा॒ सं स्पृ॑शन्ताम्।  
-अ॑न॒श्रवो॑ अनमी॒वाः सु॒रत्ना॒ आ रो॑हन्तु॒ जन॑यो॒ योनि॒मग्रे॑ ॥
+इमा᳓ ना᳓रीर् अविधवाः᳓ सुप᳓त्नीर् आ᳓ञ्जनेन सर्पि᳓षा सं᳓ स्पृशन्ताम् ।  
+अनश्र᳓वो अनमीवाः᳓ सुर᳓त्ना आ᳓ रोहन्तु ज᳓नयो यो᳓निम् अ᳓ग्रे ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -2905,12 +2905,12 @@ Diese Frauen, Nichtwitwen mit guten Gatten, sollen mit Butter als Augensalbe ges
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 31. Let these women, not widows, well-spoused, touch themselves with  
 ointment, with butter; tearless, without disease, with good treasures  
 (*-rátna*), let the wives ascend first to the place of union (*yóni*).
 
-##### Notes
+**Notes**
 This verse is repeated below, as xviii. 3. 57. It is RV. x. 18. 7, and  
 found also in TA. (vi. 10. 2). RV. has *viśantu*, and TA. *mṛśantām*,  
 for our *spṛśantām* in **b**, and TA. *suśévas* for *surátnās* in **c**;  
@@ -2921,12 +2921,12 @@ adhi talpaṁ vṛheyuḥ* ⌊intending *ruheyuḥ*⌋. With our verse, in Kāu�
 11, grass shoots dipped in butter are handed to the women; and 72. 12  
 appears to quote the Ppp. verse (the *pratīka* is given as *ime jīvā  
 avidhavāḥ sujāmaya*) to accompany a similar act to the men.  
-##### Translation
+**Translation**
 57. Let these women, not widows, well-spoused, touch themselves with  
 ointment, with butter; tearless, without disease, with good treasures,  
 let the wives ascend first to the place of union.
 
-##### Notes
+**Notes**
 This verse (= RV. x. 18. 7; TA. vi. 10. 2) was found above, as xii. 2.  
 31, where see: it is not used by Kāuś. in the book of funeral and  
 ancestral ceremonies.

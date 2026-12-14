@@ -3406,7 +3406,7 @@ Wir haben deine rechte Hand ergriffen, nach Schätzen lüstern, Indra, Herr der 
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/098/06_tavedaM_vishvamabhitaH.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -3497,10 +3497,10 @@ vásvaḥ ← vásu- (nominal stem)
 गवा॑मसि॒ गोप॑ति॒रेक॑ इन्द्र भक्षी॒महि॑ ते॒ प्रय॑तस्य॒ वस्वः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तवे॒दं विश्व॑म॒भितः॑ पश॒व्यं१॒॑ यत्पश्य॑सि॒ चक्ष॑सा॒ सूर्य॑स्य।  
-गवा॑मसि॒ गोप॑ति॒रेक॑ इन्द्र भक्षी॒महि॑ ते॒ प्रय॑तस्य॒ वस्वः॑ ॥
+त᳓वेदं᳓ वि᳓श्वम् अभि᳓तः पशव्य᳙१ं य᳓त् प᳓श्यसि च᳓क्षसा सू᳓र्यस्य ।  
+ग᳓वाम् असि गो᳓पतिर् ए᳓क इन्द्र भक्षीम᳓हि ते प्र᳓यतस्य व᳓स्वः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -3906,7 +3906,7 @@ unite us with the favor of the gods worthy of sacrifice!
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/042/07_ArAchChatrumapa_bAdhasva.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -4014,10 +4014,10 @@ vā́jaratnām ← vā́jaratna- (nominal stem)
 अस्मे᳓ धेहि य᳓वमद् गो᳓मद् इन्द्र कृधी᳓ धि᳓यं जरित्रे᳓ वा᳓जरत्नाम्
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒राच्छत्रु॒मप॑ बाधस्व दू॒रमु॒ग्रो यः शम्बः॑ पुरुहूत॒ तेन॑।  
-अ॒स्मे धे॑हि॒ यव॑म॒द्गोम॑दिन्द्र कृ॒धी धियं॑ जरि॒त्रे वाज॑रत्नाम् ॥
+आरा᳓च् छ᳓त्रुम् अ᳓प बाधस्व दूर᳓म् उग्रो᳓ यः᳓ श᳓म्बः पुरुहूत ते᳓न ।  
+अस्मे᳓ धेहि य᳓वमद् गो᳓मद् इन्द्र कृधी᳓ धि᳓यं जरित्रे᳓ वा᳓जरत्नाम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -4401,7 +4401,7 @@ To the creator, for he is pure;
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/050/04_bRhaspatiH_prathamaM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - बृहस्पतिः
@@ -4480,10 +4480,10 @@ ví ← ví (invariable)
 स॒प्तास्य॑स्तुविजा॒तो रवे॑ण॒ वि स॒प्तर॑श्मिरधम॒त्तमां॑सि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पतिः॑ प्रथ॒मं जाय॑मानो म॒हो ज्योति॑षः पर॒मे व्यो᳡मन्।  
-स॒प्तास्य॑स्तुविजा॒तो रवे॑ण॒ वि स॒प्तर॑श्मिरधम॒त्तमां॑सि ॥
+बृ᳓हस्प᳓तिः प्रथमं᳓ जा᳓यमानो महो᳓ ज्यो᳓तिषः परमे᳓ व्यो᳙मन् ।  
+सप्ता᳓स्यस् तुविजातो᳓ र᳓वेण वि᳓ सप्त᳓रश्मिर् अधमत् त᳓मांसि ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -4741,8 +4741,8 @@ he, possessing seven mouths [=Aṅgirases] and seven reins [=seers?],  being pow
 his roar.
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/04/050/01-06.md">
-<details><summary><h2>01-06 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="5" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/04/050/01-06.md">
+<details><summary><h5>01-06 ...{Loading}...</h5></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -4862,7 +4862,7 @@ Brihaspati, sobald er war geboren im höchsten Himmel aus dem hellen Glanze, Zer
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/073/03_bRhaspatiH_samajayadvasUni.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - बृहस्पतिः
@@ -4950,10 +4950,10 @@ hánti ← √han- (root)
 अ॒पः सिषा॑स॒न्त्स्व१॒॑रप्र॑तीतो॒ बृह॒स्पति॒र्हन्त्य॒मित्र॑म॒र्कैः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पतिः॒ सम॑जय॒द्वसू॑नि म॒हो व्र॒जान्गोम॑तो दे॒व ए॒षः।  
-अ॒पः सिषा॑स॒न्त्स्व१॒॑रप्र॑तीतो॒ बृह॒स्पति॒र्हन्त्य॒मित्र॑म॒र्कैः ॥
+बृ᳓हस्प᳓तिः स᳓म् अजयद् व᳓सूनि महो᳓ व्रजा᳓न् गो᳓मते देव᳓ एषः᳓ ।  
+अपः᳓ सि᳓षासन्त् स्व᳙१र् अ᳓प्रतीतो बृ᳓हस्प᳓तिर् ह᳓न्त्य् अमि᳓त्रम् अर्कैः᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

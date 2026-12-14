@@ -32,7 +32,7 @@ Mantras for Sūrya (sun).
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/050/04_taraNirvishvadarshato_jyotiShkRdasi.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सूर्यः
@@ -94,10 +94,10 @@ víśvam ← víśva- (nominal stem)
 विश्व॒मा भा॑सि रोच॒नम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒रणि॑र्वि॒श्वद॑र्शतो ज्योति॒ष्कृद॑सि सूर्य।  
-विश्व॒मा भा॑सि रोचन ॥
+तर᳓णिर् विश्व᳓दर्शतो ज्योतिष्कृ᳓द् असि सूर्य ।  
+वि᳓श्वम् आ᳓ भासि रोचन ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -400,9 +400,9 @@ Thou dost illumine all the firmament.
 
 Swift, visible to all, maker of light art thou, O Sūrya;  
 thou shinest upon all the luminous realm.  
-#### Other recensions (1)  
+**Other recensions (1)**
 - [Maitrāyaṇīsaṃhitā (unaccented copy of M. Fushimi's input)](https://indike.org/pramana/in.veda.samhita.krsnayajur*maitrayani*unaccented.4.10.1) — Sanskrit  
-#### Linked texts (1)  
+**Linked texts (1)**
 - [Maitrāyaṇīsaṃhitā](https://indike.org/pramana/in.veda.samhita.krsnayajur*maitrayani.4.10.1) — Sanskrit
 </details>
 
@@ -419,11 +419,11 @@ Pünktlich, allsichtbar, lichtmachend bist du Surya; du bescheinst den ganzen Li
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 19. Speedy, conspicuous to all, light-making art thou, O sun; thou  
 shinest unto everything, O bright space (*rocaná*).
 
-##### Notes
+**Notes**
 All our mss. read at the end *rocana*, save Bs., which has *rocanam*,  
 and M., *rocanám* and the translation follows them, although the word is  
 a senseless variant of *rocanám*, which is given by RV., and by all the  

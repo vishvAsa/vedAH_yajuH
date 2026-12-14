@@ -69,7 +69,7 @@ Mantra for offering Homa to the household fire after the death of someone.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/014/01_pareyivAMsaM_pravato.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमः
@@ -162,10 +162,10 @@ yamám ← yamá- (nominal stem)
 यमं राजानं हविषा दुवस्य ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑रेयि॒वांसं॑प्र॒वतो॑ म॒हीरिति॑ ब॒हुभ्यः॒ पन्था॑मनुपस्पशा॒नम्।  
-वै॑वस्व॒तं सं॒गम॑नं॒जना॑नां य॒मं राजा॑नं ह॒विषा॑ सपर्यत ॥
+परेयिवां᳓सं प्रव᳓तो मही᳓र् इ᳓ति बहु᳓भ्यः प᳓न्थाम् अनुपस्पशान᳓म् ।  
+वैवस्वतं᳓ संग᳓मनं ज᳓नानां यमं᳓ रा᳓जानं हवि᳓षा सपर्यत ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -406,12 +406,12 @@ Der den großen Wasserläufen nachgezogen ist und für viele den Weg entdeckt ha
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 49. Him that went away to the advances called great, spying out the road  
 for many, Vivasvant's son, gatherer of people, king Yama, honor  
 (*sapary*) ye with oblation.
 
-##### Notes
+**Notes**
 The verse is RV. x. 14. 1, which, however, reads *ánu* for *íti* at end  
 of **a**, and *duvasya* for *saparyata* in **d**. A verse in MS. iv. 14.  
 16 has the RV. version throughout. TA. (in vi. 1. 1) gives at the end  
@@ -685,7 +685,7 @@ Mantra addressing the dead body.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/017/03_pUShA_tvetashchyAvayatu.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पूषा
@@ -790,10 +790,10 @@ suvidatríyebhyaḥ ← suvidatríya- (nominal stem)
 अग्निर् देवेभ्यः सुविदत्र्येभ्यः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पू॒षात्वे॒तश्च्या॑वयतु॒ प्र वि॒द्वानन॑ष्टपशु॒र्भुव॑नस्य गो॒पाः।  
-स त्वै॒तेभ्यः॒परि॑ ददत्पि॒तृभ्यो॒ऽग्निर्दे॒वेभ्यः॑ सुविद॒त्रिये॑भ्यः ॥
+पूषा᳓ त्वेत᳓श् च्यावयतु प्र᳓ विद्वा᳓न् अ᳓नष्टपशुर् भु᳓वनस्य गोपाः᳓ ।  
+स᳓ त्वैते᳓भ्यः प᳓रि ददत् पितृ᳓भ्यो ऽग्नि᳓र् देवे᳓भ्यः सुविदत्रि᳓येभ्यः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1098,12 +1098,12 @@ Pusan soll dich von hier befördern, der Kundige, dem kein Vieh verloren geht, d
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 54. Let Pūshan, knowing, urge thee forth from here—he, the shepherd of  
 creation (*bhúvana*) who loses no cattle; may he commit thee to those  
 Fathers, \[and\] Agni to the beneficent gods.
 
-##### Notes
+**Notes**
 The RV. has a corresponding verse (x. 17. 3), without variant. TA. (in  
 vi. 1. i) has in **c** *dadāt* (as has our comm.), and at the end  
 *suvidátrebhyas*. The mss. are somewhat equally divided in **c-d**  
@@ -1244,7 +1244,7 @@ Pusan knows well all the quarters; may he carry us by the unfierce way; may he, 
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/017/04_AyurvishvAyuH_pari.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पूषा
@@ -1352,10 +1352,10 @@ tvā ← tvám (pronoun)
 तत्र त्वा देवः सविता दधातु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयु॑र्वि॒श्वायुः॒ परि॑ पातु त्वा पू॒षा त्वा॑ पातु॒ प्रप॑थे पु॒रस्ता॑त्।  
-यत्रास॑ते सु॒कृतो॒ यत्र॒ त ई॒युस्तत्र॑ त्वा दे॒वः स॑वि॒ता द॑धातु ॥
+आ᳓युर् विश्वा᳓युः प᳓रि पातु त्वा पूषा᳓ त्वा पातु प्र᳓पथे पुर᳓स्तात् ।  
+य᳓त्रा᳓सते सुकृ᳓तो य᳓त्र त᳓ ईयु᳓स् त᳓त्र त्वा देवः᳓ सविता᳓ दधातु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1654,12 +1654,12 @@ Ayus möge dich lebenslänglich schützen, Pusan soll dich auf der weiten Reise 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 55. May life-time, having all life-time, protect thee about; let Pūshan  
 protect thee in front on the forward road; where sit the well-doers,  
 whither they have gone, there let god Savitar set thee.
 
-##### Notes
+**Notes**
 RV., in the corresponding verse (x. 17. 4), reads *pāsati* in **a**, and  
 *té yayús* at end of **c** ⌊thus rectifying the meter in both places⌋;  
 and TA. (in vi. 1. 2) agrees with it both times; the comm. also has  
@@ -2074,15 +2074,15 @@ Mantras for the wife of the dead one.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/003_pitRmedhaH/01_iyaM_nArIpatilokam.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This woman, choosing her husband's world, lies down (*ni-pad*) by  
 thee that art departed, O mortal, continuing to keep \[her\] ancient  
 duty (*dhárma*); to her assign thou here progeny and property.
 
-##### Notes
+###### Notes
 Verses 1-4 are translated and interpreted (I think, incorrectly) by  
 Hillebrandt in ZDMG. xl. 708 ff. Kāuś. (80. 44) and the comm. declare  
 that with this verse the wife is made to lie down beside her dead  
@@ -2104,10 +2104,10 @@ accepts *-pālá-*; ⌊c.f. the phonetic relation of *udumbara* and
 Choosing her husband's world, O man, this woman lays herself down beside thy lifeless body. Preserving faithfully the ancient custom. Bestow upon here both wealth and offspring.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं नारी॑पतिलो॒कं वृ॑णा॒ना नि प॑द्यत॒ उप॑ त्वा मर्त्य॒ प्रेत॑म्।  
-धर्मं॑पुरा॒णम॑नुपा॒लय॑न्ती॒ तस्यै॑ प्र॒जां द्रवि॑णं चे॒ह धे॑हि ॥
+इयं᳓ ना᳓री पतिलोकं᳓ वृणाना᳓ नि᳓ पद्यत उ᳓प त्वा मर्त्य प्रे᳓तम् ।  
+ध᳓र्मं पुराण᳓म् अनुपाल᳓यन्ती त᳓स्यै प्रजां᳓ द्र᳓विणं चेह᳓ धेहि ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -2276,7 +2276,7 @@ Choosing her husband's world, O man, this woman lays herself down beside thy lif
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/018/08_udIrShva_nAryabhi.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पितृमेधः
@@ -2373,10 +2373,10 @@ sám ← sám (invariable)
 ह॒स्त॒ग्रा॒भस्य॑ दिधि॒षोस्तवे॒दं पत्यु॑र्जनि॒त्वम॒भि सं ब॑भूथ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदी॑र्ष्वनार्य॒भि जी॑वलो॒कं ग॒तासु॑मे॒तमुप॑ शेष॒ एहि॑।  
-ह॑स्तग्रा॒भस्य॑ दधि॒षोस्तवे॒दंपत्यु॑र्जनि॒त्वम॒भि सं ब॑भूथ ॥
+उ᳓द् ईर्ष्व नार्य् अभि᳓ जीवलोकं᳓ गता᳓सुम् एत᳓म् उ᳓प शेष ए᳓हि ।  
+हस्तग्राभ᳓स्य दधिषो᳓स् त᳓वेदं᳓ प᳓त्युर् जनित्व᳓म् अभि᳓ सं᳓ बभूथ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -2717,13 +2717,13 @@ Erhebe dich, o Weib, zur Welt der Lebenden; du liegst bei diesem Entseelten, kom
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Go up, O woman, to the world of the living; thou liest by (*upa-śī*)  
 this one who is deceased: come! to him who grasps thy hand, thy second  
 spouse (*didhiṣú*), thou hast now entered into the relation of wife to  
 husband.
 
-##### Notes
+**Notes**
   
   
   
@@ -3024,7 +3024,7 @@ Address to the fire while putting the sacrificial vessel, different parts of the
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/016/08_imamagne_chamasaM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -3123,10 +3123,10 @@ tásmin ← sá- ~ tá- (pronoun)
 तस्मिन्न् एवा अमृता मादयन्ते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मम॑ग्ने चम॒संमा वि जि॒ह्वरः॑ प्रि॒यो दे॒वाना॑मु॒त सो॒म्याना॑म्।  
-अ॒यं यश्च॑म॒सोदे॑व॒पान॒स्तस्मि॑न्दे॒वा अ॒मृता॑ मादयन्ताम् ॥
+इम᳓म् अग्ने चमसं᳓ मा᳓ वि᳓ जिह्वरः प्रियो᳓ देवा᳓नाम् उत᳓ सोम्या᳓नाम् ।  
+अयं᳓ य᳓श् चमसो᳓ देवपा᳓नस् त᳓स्मिन् देवा᳓ अमृ᳓ता मादयन्ताम् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -3427,12 +3427,12 @@ Diesen Becher, o Agni, sollst du nicht umkippen; lieb den Göttern und Somatrink
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 53. This bowl, O Agni, do not warp (*vi-hvṛ*); \[it is\] dear to the  
 gods and the delectable \[Fathers\]; this bowl here for the gods to  
 drink from—in it let the immortal gods revel.
 
-##### Notes
+**Notes**
 The RV. has in the corresponding verse (x. 16. 8) *eṣá* for *ayám* in  
 **c**, and at the end *mādayante;* TA. (in vi. 1. 4) reads in **a**  
 *jīhvaras*, and, like RV., *eṣá* in **c**. The Kāuś. (81. 9) makes it  
@@ -3514,7 +3514,7 @@ Address to the fire while putting different parts of the slaughtered cow.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/016/07_agnervarma_pari.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -3611,10 +3611,10 @@ vidhakṣyán ← √dah- (root)
 नेत्त्वा॑ धृ॒ष्णुर्हर॑सा॒ जर्हृ॑षाणो द॒धृग्वि॑ध॒क्ष्यन्प॑र्य॒ङ्खया॑ते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेर्वर्म॒परि॒ गोभि॑र्व्ययस्व॒ सं प्रोर्णु॑ष्व॒ मेद॑सा॒ पीव॑सा च।  
-नेत्त्वा॑धृ॒ष्णुर्हर॑सा॒ जर्हृ॑षाणो द॒धृग्वि॑ध॒क्षन्प॑री॒ङ्खया॑तै ॥
+अग्ने᳓र् व᳓र्म प᳓रि गो᳓भिर् व्ययस्व सं᳓ प्रो᳓र्णुष्व मे᳓दसा पी᳓वसा च ।  
+ने᳓त् त्वा धृष्णु᳓र् ह᳓रसा ज᳓र्हृषाणो दधृ᳓ग् विधक्ष᳓न् परीङ्ख᳓यातै ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -3895,13 +3895,13 @@ Mit den Kuhteilen lege dir einen Panzer gegen Agni um, bedecke dich mit Fett und
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 58. Wrap about thee of kine a protection from the fire; cover thyself up  
 with grease and fatness, lest the bold one, exulting with violence  
 (*háras*), shake thee strongly (*dadṛ́ḥ*) about, intending to consume  
 thee.
 
-##### Notes
+**Notes**
   
   
   
@@ -4941,7 +4941,7 @@ Address to the fire while burning the dead one.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/016/03_sUryaM_chaxurgachChatu.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -5059,10 +5059,10 @@ tiṣṭha ← √sthā- (root)
 ओषधीषु प्रति तिष्ठा शरीरैः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्यं॒ चक्षु॑षागच्छ॒ वात॑मा॒त्मना॒ दिवं॑ च॒ गच्छ॑ पृथि॒वीं च॒ धर्म॑भिः।  
-अ॒पो वा॑ गच्छ॒ यदि॒ तत्र॑ते हि॒तमोष॑धीषु॒ प्रति॑ तिष्ठा॒ शरी॑रैः ॥
+सू᳓र्यं च᳓क्षुषा गछ वा᳓तम् आत्म᳓ना दि᳓वं च ग᳓छ पृथिवीं᳓ च ध᳓र्मभिः ।  
+अपो᳓ वा गछ य᳓दि त᳓त्र ते हित᳓म् ओ᳓षधीषु प्र᳓ति तिष्ठा श᳓रीरैः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -5404,13 +5404,13 @@ In die Sonne soll dein Auge gehen, in den Wind der Lebenshauch, geh in den Himme
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. Go thou to the sun with thine eye, to the wind with thy soul  
 (*ātmán*); go both to heaven and to earth with \[their\] due shares (?  
 *dhárman*); or go to the waters, if there it is acceptable (*hitá*) to  
 thee; in the herbs stand firm with thy bodies.
 
-##### Notes
+**Notes**
 In the corresponding RV. verse (x. 16. 3) is read in **a** *cákṣur  
 gachatu* and *ātmā́;* in **b**, *dyā́m* and *dhármaṇā;* TA. (vi. 1. 4: cf.  
 9. 2) has the same, but also inserts *te* in *a* after *sū́ryam*, and  

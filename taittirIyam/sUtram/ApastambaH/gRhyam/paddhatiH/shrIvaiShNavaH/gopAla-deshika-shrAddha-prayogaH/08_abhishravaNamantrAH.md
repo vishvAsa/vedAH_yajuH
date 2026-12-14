@@ -602,7 +602,7 @@ title = "०८ अभिश्रवणमन्त्राः"
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/11-12_sahasrashIrSham/05_nArAyaNaparaM_brahma.md">
 <details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
-नारायण᳓-परं ब्र᳓ह्म-  
+नारायण᳓-परं ब्रह्म-  
 तत्त्व᳓न् नारायणः᳓ परः᳓ ।  
 नारायण᳓-परो ज्योतिर्-  
 आत्मा᳓ नारायणः᳓ परः᳓ ।

@@ -2806,15 +2806,15 @@ From the depth with the top he meted with measures, With the thunderbolt he crus
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/03_pra_yo.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. He who was born forth the knowing relative of it speaks all the  
 births (*jániman*) of the gods; he bore up the *bráhman* from the midst  
 of the *bráhman;* downward, upward, he set forth unto the *svadhā́s*.
 
-##### Notes
+###### Notes
 This is found elsewhere only in TS. (ii. 3. 14⁶), which, in **a, b**,  
 has the less unmanageable *asyá bándhuṁ víśvāni devó ján-;* and, in  
 **d**, *nīcā́d uccā́ svadháyā ’bhi*. Ppp. seems to aim at nearly the same  
@@ -2846,10 +2846,10 @@ He who was born as the wise one, knowing his kinship, proclaims all the births o
 he drew up the sacred word from the midst of the Brahman; from below, upward he stood forth according to his nature.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र यो ज॒ज्ञे वि॒द्वान॑स्य॒ बन्धु॒र्विश्वा॑ दे॒वानां॒ जनि॑मा विवक्ति।  
-ब्रह्म॒ ब्रह्म॑ण॒ उज्ज॑भार॒ मध्या॑न्नी॒चैरु॒च्चैः स्व॒धा अ॒भि प्र त॑स्थौ ॥
+प्र᳓ यो᳓ जज्ञे᳓ विद्वा᳓न् अस्य ब᳓न्धुर् वि᳓श्वा देवा᳓नां ज᳓निमा विवक्ति ।  
+ब्र᳓ह्म ब्र᳓ह्मण उ᳓ज् जभार म᳓ध्यान् निचै᳓र् उच्चैः᳓ स्वधा᳓ अभि᳓ प्र᳓ तस्थौ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -2916,6 +2916,7 @@ he drew up the sacred word from the midst of the Brahman; from below, upward he 
 - ज᳓निमा
 - नीचा᳓
 - उच्चा᳓
+- स्व-ध᳓या (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>

@@ -320,15 +320,15 @@ shining through all the quarters, beam out; bestow nourishment upon our two-foot
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/02_kramadhvamagninA_nAkamukhyAnhasteShu.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Stride ye with the fire to the firmament (*nā́ka*), bearing in your  
 hands vessel-\[fires\] (*úkhya*); having gone to the back of the sky, to  
 the heaven (*svàr*), sit ye mingled with the gods.
 
-##### Notes
+###### Notes
 The other texts (VS. xvii. 65; TS. iv. 6. 5¹; MS. ii. 10. 6) differ but  
 slightly from ours: all have the sing. *úkhyam* at beginning of **b**,  
 and TS.MS. combine *diváḥ p-* in **c**. Ppp. reads *agníbhis* in **a**,  
@@ -357,10 +357,10 @@ Do ye eat, mingled with the gods.
 Go ye by Agni to the sky bearing the Ukhya in your hands. Reaching the heights of sky and heaven stay intermingled with the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्रम॑ध्वम॒ग्निना॒ नाक॒मुख्या॒न्हस्ते॑षु॒ बिभ्र॑तः।  
-दि॒वस्पृ॒ष्ठं स्व॑र्ग॒त्वा मि॒श्रा दे॒वेभि॑राध्वम् ॥
+क्र᳓मध्वम् अग्नि᳓ना ना᳓कम् उ᳓ख्यान् ह᳓स्तेषु बि᳓भ्रतः ।  
+दिव᳓स् पृष्ठं᳓ स्व᳙र् गत्वा᳓ मिश्रा᳓ देवे᳓भिर् आध्वम् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -647,10 +647,10 @@ Do ye eat, mingled with the gods.
 Go ye by Agni to the sky bearing the Ukhya in your hands. Reaching the heights of sky and heaven stay intermingled with the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्रम॑ध्वम॒ग्निना॒ नाक॒मुख्या॒न्हस्ते॑षु॒ बिभ्र॑तः।  
-दि॒वस्पृ॒ष्ठं स्व॑र्ग॒त्वा मि॒श्रा दे॒वेभि॑राध्वम् ॥
+क्र᳓मध्वम् अग्नि᳓ना ना᳓कम् उ᳓ख्यान् ह᳓स्तेषु बि᳓भ्रतः ।  
+दिव᳓स् पृष्ठं᳓ स्व᳙र् गत्वा᳓ मिश्रा᳓ देवे᳓भिर् आध्वम् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -965,15 +965,15 @@ Have I attained the heaven, the light [1].
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/04_svaryanto_nApexanta.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Going to heaven (*svàr*) they look not away; they ascend to the sky,  
 the two firmaments (*ródasī*)—they who, well-knowing, have extended the  
 everywhere-streaming sacrifice.
 
-##### Notes
+###### Notes
 The other texts (VS. xvii. 68; TS. and MS. as above) have no variants;  
 but Ppp. ends **b** with *rohantu rādhasaḥ*. The comm. again takes  
 *svar* as *svarga;* and *viśvatodhāram* as either *sarvato dhārakam* or  
@@ -999,10 +999,10 @@ Going to the heavenly world they look not back; they mount up to the two rodases
 who, knowing well, have extended the sacrifice of all-sided stream.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व१॒॑र्यन्तो॒ नापे॑क्षन्त॒ आ द्यां रो॑हन्ति॒ रोद॑सी।  
-य॒ज्ञं ये वि॒श्वतो॑धारं॒ सुवि॑द्वांसो वितेनि॒रे ॥
+स्व᳙१र् य᳓न्तो ना᳓पेक्षन्त आ᳓ द्यां᳓ रोहन्ति रो᳓दसी ।  
+यज्ञं᳓ ये᳓ विश्व᳓तोधारं सु᳓विद्वांसो वितेनिरे᳓ ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -1308,10 +1308,10 @@ Going to the heavenly world they look not back; they mount up to the two rodases
 who, knowing well, have extended the sacrifice of all-sided stream.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व१॒॑र्यन्तो॒ नापे॑क्षन्त॒ आ द्यां रो॑हन्ति॒ रोद॑सी।  
-य॒ज्ञं ये वि॒श्वतो॑धारं॒ सुवि॑द्वांसो वितेनि॒रे ॥
+स्व᳙१र् य᳓न्तो ना᳓पेक्षन्त आ᳓ द्यां᳓ रोहन्ति रो᳓दसी ।  
+यज्ञं᳓ ये᳓ विश्व᳓तोधारं सु᳓विद्वांसो वितेनिरे᳓ ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

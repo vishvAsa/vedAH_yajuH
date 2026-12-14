@@ -1428,10 +1428,10 @@ The verse has no *jagatī* character at all.
 We call with lauds from his most lofty dwelling victorious Agni, conqueror in battles. May he conveyus over all distresses, may the God Agni bear us past our troubles.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑तना॒जितं॒ सह॑मानम॒ग्निमु॒क्थ्यैर्ह॑वामहे पर॒मात्स॒धस्था॑त्।  
-स नः॑ पर्ष॒दति॑ दु॒र्गाणि॒ विश्वा॒ क्षाम॑द्दे॒वोऽति॑ दुरि॒तान्य॒ग्निः ॥
+पृतनाजि᳓तं स᳓हमानम् अग्नि᳓म् उक्थ्यै᳓र् हवामहे परमा᳓त् सध᳓स्थात् ।  
+स᳓ नः पर्षद् अ᳓ति दुर्गा᳓णि वि᳓श्वा क्षा᳓मद् देवो᳓ ऽति दुरिता᳓न्य् अग्निः᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -1708,10 +1708,10 @@ yajasva ← √yaj- (root)
 स्वां चा॑ग्ने त॒न्वं॑ पि॒प्रय॑स्वा॒स्मभ्यं॑ च॒ सौभ॑ग॒मा य॑जस्व ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒त्नो हि कमीड्यो॑ अध्व॒रेषु॑ स॒नाच्च॒ होता॒ नव्य॑श्च॒ सत्सि॑।  
-स्वां चा॑ग्ने त॒न्वं᳡ पि॒प्राय॑स्वा॒स्मभ्यं॑ च॒ सौभ॑ग॒मा य॑जस्व ॥
+प्रत्नो᳓ हि᳓ कम् ई᳓ड्यो अध्वरे᳓षु सना᳓च् च हो᳓ता न᳓व्यश् च स᳓त्सि ।  
+स्वा᳓म् चाग्ने तन्वं᳙ पिप्रा᳓यस्वास्म᳓भ्यं च सौ᳓भगम् आ᳓ यजस्व ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -2012,12 +2012,12 @@ Denn als der ehemalige, bei den Opfern zu berufende Hotri, hast du seit alters d
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. Since, an ancient one, to be praised at the sacrifices, thou sittest  
 as *hótar* both of old and recent—do thou, O Agni, both gratify thine  
 own self, and bestow (*ā-yaj*) good fortune on us.
 
-###### Notes
+**Notes**
 The verse is RV. viii. 11. 10 (also TA. x. 1⁶⁹). Our text has several  
 bad readings, which are corrected in the other version: *kám* in **a**  
 should be *kam*, *satsi* should be *sátsi*, and *piprā́yasva* should be  

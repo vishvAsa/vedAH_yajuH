@@ -8339,10 +8339,10 @@ vidhema ← √vidh- (root)
 स्तोमै॑र्विधेमा॒ग्नये॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒क्षान्ना॑य व॒शान्ना॑य॒ सोम॑पृष्ठाय वे॒धसे॑।  
-स्तोमै॑र्विधेमा॒ग्नये॑ ॥
+उक्षा᳓न्नाय वशा᳓न्नाय सो᳓मपृष्ठाय वेध᳓से ।  
+स्तो᳓मैर् विधेमाग्न᳓ये ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

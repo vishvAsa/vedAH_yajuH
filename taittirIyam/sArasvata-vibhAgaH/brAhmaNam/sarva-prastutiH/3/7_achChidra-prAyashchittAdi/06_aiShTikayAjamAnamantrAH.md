@@ -3300,7 +3300,7 @@ Aufgehend heute, o Freunderfreuer, aufsteigend zum höchsten Himmel, o Sonnengot
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/050/12_shukeShu_me.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सूर्यः
@@ -3381,10 +3381,10 @@ ní ← ní (invariable)
 ह॒रि॒माण॒न्निद॑ध्मसि ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सुके॑षु ते हरि॒माणं॑ रोप॒णाका॑सु दध्मसि।  
-अथो॒ हारि॑द्रवेषु ते हरि॒माणं॒ नि द॑ध्मसि ॥
+शु᳓केषु ते हरिमा᳓णं रोपणा᳓कासु दध्मसि ।  
+अ᳓थो हारिद्रवे᳓षु ते हरिमा᳓णं नि᳓ दध्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3605,11 +3605,11 @@ Auf die Papageien, auf die Ropanaka´s legen wir meine Gelbsucht und auf die Har
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. In the parrots, in the *ropaṇā́kās*, we put thy yellowness; likewise  
 in the *hā́ridravas* we deposit thy yellowness.
 
-##### Notes
+**Notes**
 Not one of our mss. gives at the beginning the true reading *śúkesu*, as  
 found in RV. i. 50. 12 ⌊and Ppp.⌋ (and TB. iii. 7. 6²²), but it is  
 presented by the comm., and by three of SPP's authorities. RV. and TB.  

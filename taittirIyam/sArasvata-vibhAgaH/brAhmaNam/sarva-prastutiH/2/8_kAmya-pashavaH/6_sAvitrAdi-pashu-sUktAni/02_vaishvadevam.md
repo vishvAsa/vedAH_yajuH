@@ -469,7 +469,7 @@ Vereinigt mögen alle Götter kommen, Arjaman, Mitra, Varuna gemeinsam, Damit si
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/11_shaM_no.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -580,10 +580,10 @@ pā́rthivāḥ ← pā́rthiva- (nominal stem)
 शन्नो॑ दि॒व्याᳶ पार्थि॑वा॒श्शन्नो॒ अप्याः॑ ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ दे॒वा वि॒श्वदे॑वा भवन्तु॒ शं सर॑स्वती स॒ह धी॒भिर॑स्तु।  
-शम॑भि॒षाचः॒ शमु॑ राति॒षाचः॒ शं नो॑ दि॒व्याः पार्थि॑वाः॒ शं नो॒ अप्याः॑ ॥
+शं᳓ नो देवा᳓ विश्व᳓देवा भवन्तु शं᳓ स᳓रस्वती सह᳓ धीभि᳓र् अस्तु ।  
+श᳓म् अभिषा᳓चः श᳓म् उ रातिषा᳓चः शं᳓ नो दिव्याः᳓ पा᳓र्थिवाः शं᳓ नो अ᳓प्याः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -607,7 +607,7 @@ pā́rthivāḥ ← pā́rthiva- (nominal stem)
 - श᳓म्
 - अभि-सा᳓चः
 - श᳓म्
-- ऊं᳓
+- ऊं
 - राति-सा᳓चः
 - श᳓म्
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
@@ -847,13 +847,13 @@ Zum Glück sollen uns die Götter, die Allgötter sein, zum Glück Sarasvati mit
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Weal for us be the gods, the all-gods; weal be Sarasvatī with the  
 prayers (*dhī́*); weal the followers (? *abhiṣác*) and weal the  
 gift-following (*rātiṣác*); weal for us they of the sky, they of the  
 earth, weal for us they of the waters.
 
-##### Notes
+**Notes**
 This verse is found, without variant, also in TB. ii. 8. 6³ and MS. iv.  
 14. 11. The comm. declares *devā́ viśvádevās* to mean *bahustotrakā  
 indrādayaḥ; abhiṣā́cas, yajñam abhitaḥ samavayanto devāḥ;* and  

@@ -230,7 +230,7 @@ Mantras for placing bricks etc.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/089/10_aditirdyauraditirantarixamaditirmAtA_sa.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -352,10 +352,10 @@ jātám ← √janⁱ- (root)
 अदितिर् जातम् अदितिर् जनित्वम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अदि॑ति॒र्द्यौरदि॑तिर॒न्तरि॑क्ष॒मदि॑तिर्मा॒ता स पि॒ता स पु॒त्रः।  
-विश्वे॑ दे॒वा अदि॑ति॒र्पञ्च॒ जना॒ अदि॑तिर्जा॒तमदि॑ति॒र्जनि॑त्वम् ॥
+अ᳓दितिर् द्यौ᳓र् अ᳓दितिर् अन्त᳓रिक्षम् अ᳓दितिर् माता᳓ स᳓ पिता᳓ स᳓ पुत्रः᳓ ।  
+वि᳓श्वे देवा᳓ अ᳓दितिर् प᳓ञ्च ज᳓ना अ᳓दितिर् जात᳓म् अ᳓दितिर् ज᳓नित्वम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -689,11 +689,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-#### English translation:
+**English translation:**
 
 “**Aditi** is heaven; Aditi is the firmament; Aditi is mother, father and son; Aditi is all the gods; Aditi is the five classes of people; Aditi is genitive ration and birth.”
 
-#### Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Aditi = lit. independent or indivisible, may signify the earth or the mother of the gods. Aditi is hymned as the same with the universe. aditer vibhutim ācaṣṭe, the hymn declares the might of Aditi (**Nirukta** 4,23); five classes of people: **gandharvas** (including apsarāsas, serpents), **pitṛs** (ancestors), gods, **asuras** and **rākṣasas**;
 
@@ -725,12 +725,12 @@ Aditi ist der Himmel, Aditi das Luftreich, Aditi die Mutter, dieselbe auch Vater
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Aditi \[is\] heaven, Aditi atmosphere, Aditi mother, she father, she  
 son; all the gods \[are\] Aditi, the five races (jána); Aditi \[is\]  
 what is born, Aditi what is to be born.
 
-##### Notes
+**Notes**
 This verse is, without variation, RV. i. 89. 10 (also VS. xxv. 23; TA.  
 i. 13. 2; MS. iv. 14. 4); only RV. (in F. M. Müller's editions: but  
 probably by an error) divides the last word *jáni-tvam* in the  

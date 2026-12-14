@@ -888,10 +888,10 @@ Like a mother, O Aditi, give him protection,
 O ye All-gods, that he may win old age.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मम॒ग्न आयु॑षे॒ वर्च॑से नय प्रि॒यं रेतो॑ वरुण मित्र राजन्।  
-मा॒तेवा॑स्मा अदिते॒ शर्म॑ यच्छ॒ विश्वे॑ देवा ज॒रद॑ष्टि॒र्यथास॑त् ॥
+इम᳓म् अग्ने आ᳓युषे व᳓र्चसे नय प्रियं᳓ रे᳓तो वरुण मित्र राजन् ।  
+माते᳓वास्मा अदिते श᳓र्म यछ वि᳓श्वे देवा जर᳓दष्टिर् य᳓था᳓सत् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

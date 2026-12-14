@@ -1208,7 +1208,7 @@ A Rc has been quoted.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/070/05_yaddyAva_indra.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -1310,10 +1310,10 @@ ródasī ← ródasī- (nominal stem)
 अनु न जातमष्ट रोद॑सी इ॒ति ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्द्याव॑ इन्द्र ते श॒तं श॒तं भूमी॑रु॒त स्युः।  
-न त्वा॑ वज्रिन्त्स॒हस्रं॒ सूर्या॒ अनु॒ न जा॒तम॑ष्ट॒ रोद॑सी ॥
+य᳓द् द्या᳓व इन्द्र ते शतं᳓ शतं᳓ भू᳓मीर् उत᳓ स्युः᳓ ।  
+न᳓ त्वा वज्रिन्त् सह᳓स्रं सू᳓र्या अ᳓नु न᳓ जात᳓म् अष्ट रो᳓दसी ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

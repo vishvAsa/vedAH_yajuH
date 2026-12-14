@@ -121,10 +121,10 @@ sénāḥ ← sénā- (nominal stem)
 सङ्क्रन्दनोऽनिमिष᳓ एकवीर᳓श्शतँ से᳓ना अजयत्साक᳓मि᳓न्द्रः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒शुः शिशा॑नो वृष॒भो न भी॒मो घ॑नाघ॒नः क्षोभ॑णश्चर्षनीनाम्।  
-सं॒क्रन्द॑नोऽनिमि॒ष ए॑कवी॒रः श॒तं सेना॑ अजयत्सा॒कमिन्द्रः॑ ॥
+आशुः᳓ शि᳓शानो वृषभो᳓ न᳓ भीमो᳓ घनाघनः᳓ क्षो᳓भणश् चर्षणीना᳓म् ।  
+संक्र᳓न्दनो ऽनिमिष᳓ एकवीरः᳓ शतं᳓ से᳓ना अजयत् साक᳓म् इ᳓न्द्रः ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -205,6 +205,11 @@ sénāḥ ← sénā- (nominal stem)
 आ॒शुः। शिशा॑नः। वृ॒ष॒भः। न। भी॒मः। घ॒ना॒घ॒नः। क्षोभ॑णः। च॒र्ष॒णी॒नाम्। सं॒क्रन्द॑न॒ इति॑ स॒म्ऽक्रन्द॑नः। अ॒नि॒मि॒ष इत्य॑निऽमिषः। ए॒क॒वी॒र इत्ये॑कऽवी॒रः। श॒तम्। सेनाः॑। अ॒ज॒य॒त्। सा॒कम्। इन्द्रः॑। ३३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- अनि-मिषः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 आ॒शुः। शिशा॑नः। वृ॒ष॒भः। न। भी॒मः। घ॒ना॒घ॒नः। क्षोभ॑णः। च॒र्ष॒णी॒नाम्। सं॒क्रन्द॑न॒ इति॑ स॒म्ऽक्रन्द॑नः। अ॒नि॒मि॒ष। इत्य॑निऽमिषः। ए॒क॒वी॒र। इत्ये॑कऽवी॒रः। श॒तम्। सेनाः॑। अ॒ज॒य॒त्। सा॒कम्। इन्द्रः॑। १।
@@ -212,9 +217,7 @@ sénāḥ ← sénā- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- अनिमिष᳓
-- इ᳓त्यनि-मिषः
-- एकवीर᳓
+- अनि-मिषः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
@@ -570,12 +573,12 @@ Rasch, die Waffe wetzend wie ein furchtbarer Stier die Hörner, immer dreinschla
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Swift, sharp, terrible like a bull, greatly smiting, disturber of men  
 (*carṣaṇí*), roaring, unwinking, sole hero, Indra conquered a hundred  
 armies together.
 
-##### Notes
+**Notes**
 This verse ⌊RV. vs. 1⌋ agrees throughout with the RV. text; SV. and VS.  
 show no variants from RV. through the whole hymn; TS.MS. read here in  
 **a** *yudhmás* for *bhīmás*, and MS. has also *kṣóbhanas*. The mss.  
@@ -766,10 +769,10 @@ yúdhaḥ ← yúdh- (nominal stem)
 त᳓दि᳓न्द्रेण जयत त᳓त्सहध्वं यु᳓धो नर इ᳓षुहस्तेन वृ᳓ष्णा
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒क्रन्द॑नेनानिमि॒षेण॑ जि॒ष्णुना॑ऽयो॒ध्येन॑ दुश्च्यव॒नेन॑ धृ॒ष्णुना॑।  
-तदिन्द्रे॑ण जयत॒ तत्स॑हध्वं॒ युधो॑ नर॒ इषु॑हस्तेन॒ वृष्णा॑ ॥
+संक्र᳓न्दनेनानिमिषे᳓ण जिष्णु᳓नायोध्ये᳓न दुश्च्यवने᳓न धृष्णु᳓ना ।  
+त᳓द् इ᳓न्द्रेण जयत त᳓त् सहध्वं यु᳓धो नर इ᳓षुहस्तेन वृ᳓ष्णा ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1103,12 +1106,12 @@ Zusammen mit dem Heerrufer, der die Augen offen haltend, dem siegreichen, streit
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. With the roaring, unwinking, conquering, invincible, immovable, bold  
 one—with Indra thus conquer, thus overpower the fighters, O men, with  
 the arrow-armed bull (*vṛ́ṣan*).
 
-##### Notes
+**Notes**
 RV. ⌊vs. 2⌋ begins **b** with *yutkāréṇa*, and all the other texts agree  
 with it. The comm. carelessly reads *yodhyena* instead of *ay-*,  
 explaining it by *yuddhasaṁsaktena;* he takes *yúdhas* in **d** as  
@@ -1258,13 +1261,13 @@ ugrádhanvā ← ugrádhanvan- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 स इषु॑हस्तैः॒ स नि॑ष॒ङ्गिभि॑र्व॒शी संस्र॑ष्टा॒ स युध॒ इन्द्रो॑ ग॒णेन॑ ।  
-सं॒सृ॒ष्ट॒जित्सो॑म॒पा बा॑हुश॒र्ध्यु१॒॑ग्रध॑न्वा॒ प्रति॑हिताभि॒रस्ता॑ ॥
+सं॒सृ॒ष्ट॒जित्सो॑म॒पा बा॑हुश॒र्ध्यु१॒॑ग्रध॑न्वा॒ प्रति॑हिताभि॒रस्ता॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स इषु॑हस्तैः॒ स नि॑ष॒ङ्गिभि॑र्व॒शी संस्र॑ष्टा॒ स युध॒ इन्द्रो॑ ग॒णेन॑।  
-सं॑सृष्ट॒जित्सो॑म॒पा बा॑हुश॒र्ध्यु१॒॑ग्रध॑न्वा॒ प्रति॑हिताभि॒रस्ता॑ ॥
+स᳓ इ᳓षुहस्तैः स᳓ निषङ्गि᳓भिर् वशी᳓ सं᳓स्रष्टा स᳓ यु᳓ध इ᳓न्द्रो गणे᳓न ।  
+संसृष्टजि᳓त् सोमपा᳓ बाहुशर्ध्य् उ᳙ग्र᳓धन्वा प्र᳓तिहिताभिर् अ᳓स्ता ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -1329,9 +1332,21 @@ ugrádhanvā ← ugrádhanvan- (nominal stem)
 सः। इषु॑हस्तै॒रितीषु॑ऽहस्तैः। सः। नि॒ष॒ङ्गिभि॒रिति॑ निष॒ङ्गिऽभिः॑। व॒शी। सँस्र॒ष्टेति॒ सम्ऽस्र॑ष्टा। सः। युधः॑। इन्द्रः॑। ग॒णेन॑। सँ॒सृ॒ष्ट॒जिदिति॑ सँसृष्ट॒ऽजित्। सो॒म॒पा इति॑ सोम॒ऽपाः। बा॒हु॒श॒र्द्धीति॑ बाहुऽशर्द्धी। उ॒ग्रध॒न्वेत्यु॒ग्रऽध॑न्वा। प्रति॑हिताभि॒रिति॒ प्रति॑ऽहिताभिः। अस्ता॑। ३५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- सँसृष्ट-जि᳓त् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
+- बाहु-शर्द्धी
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 सः। इषु॑हस्तै॒रितीषु॑ऽहस्तैः। सः। नि॒ष॒ङ्गिभि॒रिति॑ निष॒ङ्गिऽभिः॑। व॒शी। सँस्र॒ष्टेति॒ सम्ऽस्र॑ष्टा। सः। युधः॑। इन्द्रः॑। ग॒णेन॑। सँ॒सृ॒ष्ट॒जिदिति॑ सँसृष्ट॒ऽजित्। सो॒म॒पा इति॑ सोम॒ऽपाः। बा॒हु॒श॒र्द्धीति॑ बाहुऽशर्द्धी। उ॒ग्रध॒न्वेत्यु॒ग्रऽध॑न्वा। प्रति॑हिताभि॒रिति॒ प्रति॑ऽहिताभिः। अस्ता॑। ३।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- सँसृष्ट-जि᳓त् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
+- बाहु-शर्द्धी
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
@@ -1677,13 +1692,13 @@ Er ist mit seinen Pfeilträgern, er mit den Köchergewappneten, er mit seinem Ge
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. He with the arrow-armed, he with the quiver-hung, \[is\] controller;  
 he, Indra with his train, brings together the fighters—\[he,\]  
 conquering those brought together, soma-drinker, defiant with his arms,  
 of formidable bow, shooting with fitted \[arrows\].
 
-##### Notes
+**Notes**
 ⌊Vs. 3 in RV.⌋ TS.MS. read in **d** *ūrdhvádhanvā;* and MS. has a very  
 different **b**, *sáṁsṛṣṭāsu yutsv índro gaṇéṣu*. Many of the mss. (as  
 often in such words) read in **b** *sáṁsṛṣṭā;* some (as also elsewhere)  
@@ -2801,10 +2816,10 @@ tiṣṭha ← √sthā- (root)
 अ॒भिवी॑रो अ॒भिस॑त्वा सहो॒जा जै॑त्रमिन्द्र॒ रथ॒माति॑ष्ठ गो॒वित् ॥५॥ ३७
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब॑लविज्ञा॒यः स्थवि॑रः॒ प्रवी॑रः॒ सह॑स्वान्वा॒जी सह॑मान उ॒ग्रः।  
-अ॒भिवी॑रो अ॒भिष॑त्वा सहो॒जिज्जैत्र॑मिन्द्र॒ रथ॒मा ति॑ष्ठ गो॒विद॑म् ॥
+बलविज्ञायः᳓ स्थ᳓विरः प्र᳓वीरः स᳓हस्वान् वाजी᳓ स᳓हमान उग्रः᳓ ।  
+अभि᳓वीरो अभि᳓षत्वा सहोजि᳓ज् जै᳓त्रम् इन्द्र र᳓थम् आ᳓ तिष्ठ गोवि᳓दम् ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -2855,11 +2870,6 @@ tiṣṭha ← √sthā- (root)
 <details><summary>पदपाठः - काण्वः</summary>
 
 ब॒ल॒वि॒ज्ञा॒य इति॑ बलऽविज्ञा॒यः। स्थवि॑रः। प्रवी॑र॒ इति॒ प्रऽवी॑रः। सह॑स्वान्। वा॒जी। सह॑मानः। उ॒ग्रः। अ॒भिवी॑र॒। इत्य॒भिऽवी॑रः। अ॒भिस॒त्वेत्य॒भिऽस॑त्वा। स॒हो॒जा इति॑ सहः॒ऽजाः। जैत्र॑म्। इ॒न्द्र॒। रथ॑म्। आ। ति॒ष्ठ॒। गो॒विदिति॑ गो॒ऽवित्। ५।
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
-
-- अभि᳓वीर
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>
@@ -3240,13 +3250,13 @@ An seiner Stärke zu erkennen, standfest, ein hervorragender Held, überlegen, s
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. To be known by his strength, stout, foremost hero, powerful, vigorous  
 (*vājín*), overpowering, formidable, excelling heroes, excelling  
 warriors, conquering with power—mount, O Indra, the victorious  
 kine-winning chariot.
 
-##### Notes
+**Notes**
   
   
   
@@ -3421,7 +3431,7 @@ yutsú ← yúdh- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 अ॒भि गो॒त्राणि॒ सह॑सा॒ गाह॑मानोऽद॒यो वी॒रः श॒तम॑न्यु॒रिन्द्रः॑ ।  
-दु॒श्च्य॒व॒नः पृ॑तना॒षाळ॑यु॒ध्यो॒३॒॑ऽस्माकं॒ सेना॑ अवतु॒ प्र यु॒त्सु ॥
+दु॒श्च्य॒व॒नः पृ॑तना॒षाळ॑यु॒ध्यो॒३॒॑ऽस्माकं॒ सेना॑ अवतु॒ प्र यु॒त्सु ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -3442,10 +3452,10 @@ yutsú ← yúdh- (nominal stem)
 दुश्च्यवनः᳓ पृतनाषा᳓डयुध्यो᳙ऽस्मा᳓कँ से᳓ना अवतु प्र᳓ युत्सु᳓
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि गो॒त्राणि॒ सह॑सा॒ गाह॑मानोऽदा॒य उ॒ग्रः श॒तम॑न्यु॒रिन्द्रः॑।  
-दु॑श्च्यव॒नः पृ॑तना॒षाड॑यो॒ध्यो॒३॒॑ऽस्माकं॒ सेना॑ अवतु॒ प्र यु॒त्सु ॥
+अभि᳓ गोत्रा᳓णि स᳓हसा गा᳓हमानो ऽदाय᳓ उग्रः᳓ शत᳓मन्युर् इ᳓न्द्रः ।  
+दुश्च्यवनः᳓ पृतनाषा᳓ड् अयोध्यो᳙३ ऽस्मा᳓कं से᳓ना अवतु प्र᳓ युत्सु᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3483,6 +3493,7 @@ yutsú ← yúdh- (nominal stem)
 
 - पृतना-षा᳓ट् (समासस्य पा॰ ६.१.२२३)
 - अयुध्यः᳙ (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- युत्सु᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -3494,6 +3505,7 @@ yutsú ← yúdh- (nominal stem)
 
 - पृतना-षा᳓ट् (समासस्य पा॰ ६.१.२२३)
 - अयुध्यः᳙ (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- युत्सु᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>
@@ -3780,12 +3792,12 @@ Der mit Gewalt in die Kuhställe eindringt, ohne Erbarmen, der Held Indra mit hu
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. Plunging with power into the cow-stalls, Indra, pitiless, formidable,  
 of hundred-fold fury, immovable, overpowering fighters, invincible—let  
 him favor our armies in the fights.
 
-##### Notes
+**Notes**
 The stalls, namely, in which the kine are shut up by the Asuras. All the  
 *saṁhitā*-mss. read *‘dāyá ugráḥ* at beginning of **b**, but all the  
 *pada*-mss. (except one of SPP's) give *adayáḥ*, and one of ours puts  
@@ -3943,10 +3955,10 @@ yantu ← √i- 1 (root)
 दे॒व॒से॒नाना॑मभिभञ्जती॒नां जय॑न्तीनां म॒रुतो॑ य॒न्त्वग्र॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑ एषां ने॒ता बृह॒स्पति॒र्दक्षि॑णा य॒ज्ञः पु॒र ए॑तु॒ सोमः॑।  
-दे॑वसे॒नाना॑मभिभञ्जती॒नां जय॑न्तीनां म॒रुतो॑ यन्तु॒ मध्ये॑ ॥
+इ᳓न्द्र एषां नेता᳓ बृ᳓हस्प᳓तिर् द᳓क्षिणा यज्ञः᳓ पुर᳓ एतु सो᳓मः ।  
+देवसेना᳓नाम् अभिभञ्जतीनां᳓ ज᳓यन्तीनां मरु᳓तो यन्तु म᳓ध्ये ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -4324,12 +4336,12 @@ Indra soll als deren Anführer, Brihaspati, die Daksina, das Opfer und Soma vora
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 9. Indra \[be\] their leader; let Bṛihaspati, the sacrificial gift, the  
 sacrifice, soma, go in front; in the midst of the smashing conquering  
 armies of the gods let the Maruts go.
 
-##### Notes
+**Notes**
 ⌊RV. vs. 8⌋ The text of MS. agrees throughout with ours; the others read  
 *āsām* in **a**, and *ágram* (for *mádhye*) in **d** ⌊but TS. *ágre*⌋.  
 The comm. does here a thing which is hardly paralleled elsewhere in his  
@@ -4527,10 +4539,10 @@ jáyatām ← √ji- 1 (root)
 महा᳓मनसां भुवनच्यवा᳓नां घो᳓षो देवा᳓नां ज᳓यतामु᳓दस्थात्
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य॒ वृष्णो॒ वरु॑णस्य॒ राज्ञ॑ आदि॒त्यानां॑ म॒रुतां॒ शर्ध॑ उ॒ग्रम्।  
-म॒हाम॑नसां भुवनच्य॒वानां॒ घोषो॑ दे॒वानां॒ जय॑ता॒मुद॑स्थात् ॥
+इ᳓न्द्रस्य वृ᳓ष्णो व᳓रुणस्य रा᳓ज्ञ आदित्या᳓नां मरु᳓तां श᳓र्ध उग्र᳓म् ।  
+महा᳓मनसां भुवनच्यवा᳓नां घो᳓षो देवा᳓नां ज᳓यताम् उ᳓द् अस्थात् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -4866,12 +4878,12 @@ Das Getöse des Bullen Indra, des Königs Varuna, der Aditya´s - der Marut gewa
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 10. Of Indra the bull (*vṛ́ṣan*), of king Varuṇa, of the Ādityas, of the  
 Maruts, the spirit (*śárdhas*) \[is\] formidable; the noise of the  
 great-minded, creation-stirring, conquering gods hath arisen.
 
-##### Notes
+**Notes**
 ⌊RV. vs. 9.⌋ All the other texts agree with ours throughout.
 </details>
 
@@ -5026,10 +5038,10 @@ u ← u (invariable)
 अ॒स्माकं॑ वी॒रा उत्त॑रे भवन्त्व॒स्माँ उ॑ देवा अवता॒ हवे॑षु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्माक॒मिन्द्रः॒ समृ॑तेषु ध्व॒जेष्व॒स्माकं॒ या इष॑व॒स्ता ज॑यन्तु।  
-अ॒स्माकं॑ वी॒रा उत्त॑रे भवन्त्व॒स्मान्दे॑वासोऽवता॒ हवे॑षु ॥
+अस्मा᳓कम् इ᳓न्द्रः स᳓मृतेषु ध्वजे᳓ष्व् अस्मा᳓कष् या᳓ इ᳓षवस् ता᳓ जयन्तु ।  
+अस्मा᳓कं वीरा᳓ उ᳓त्तरे भवन्त्व् अस्मा᳓न् देवासो ऽवता ह᳓वेषु ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -5066,7 +5078,7 @@ u ← u (invariable)
 - उ᳓त्-तरे (तरप् पित् अनुदात्तः पा॰ ३.१.४)
 - भवन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अस्मा᳓न्
-- ऊं᳓
+- ऊं
 - देवाः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - अवत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - ह᳓वेषु
@@ -5089,7 +5101,7 @@ u ← u (invariable)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
-- ऊँ-इ᳓त्यूँ
+- ऊँ
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -5099,8 +5111,7 @@ u ← u (invariable)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- उ᳓त्तर (तरप् पित् अनुदात्तः पा॰ ३.१.४)
-- ऊँ-इ᳓त्यूँ
+- ऊँ
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -5350,12 +5361,12 @@ Unser sei Indra, wann die Feldzeichen zusammentreffen. Unsere Pfeile, die sollen
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 11. Indra \[is\] ours when the banners meet \[in conflict\]; let the  
 arrows that are ours conquer; let our heroes be superior; us, O gods,  
 aid ye at the invocations.
 
-##### Notes
+**Notes**
 All the other texts read in **d** *asmā́ṅ u devās;* and MS. has the  
 peculiar ending *bháreṣv ā́*. The verse is vs. 11 of the RV. hymn, RV.  
 vs. 10 being omitted in the Atharvan (save as it is found in part as  

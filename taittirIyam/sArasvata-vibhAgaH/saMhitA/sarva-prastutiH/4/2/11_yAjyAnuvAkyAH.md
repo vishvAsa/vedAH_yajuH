@@ -1346,10 +1346,10 @@ sugopā́tamaḥ ← sugopā́tama- (nominal stem)
 स सु॑गो॒पात॑मो॒ जनः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मरु॑तो॒ यस्य॒ हि क्षये॑ पा॒था दि॒वो वि॑महसः।  
-स सु॑गो॒पात॑मो॒ जनः॑ ॥
+म᳓रुतो य᳓स्य हि᳓ क्ष᳓ये पाथा᳓ दिवो᳓ विमहसः ।  
+स᳓ सुगोपा᳓तमो ज᳓नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2581,10 +2581,10 @@ vr̥tā́ ← vŕ̥t- (nominal stem)
 कया॒ शचि॑ष्ठया वृ॒ता ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कया॑ नश्चि॒त्र आ भु॑वदू॒ती स॒दावृ॑धः॒ सखा॑।  
-कया॒ शचि॑ष्ठया वृ॒ता ॥
+क᳓या नश् चित्र᳓ आ᳓ भुवद् ऊती᳓ सदा᳓वृधः स᳓खा ।  
+क᳓या श᳓चिष्ठया वृता᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2878,7 +2878,7 @@ __________________
 
 <details><summary>Wilson</summary>
 
-###### English translation:
+**English translation:**
 
 “By what means may he who is ever augmenting, who is wonderful, who is our friend, be present with us, by what most effective rite?”
 </details>
@@ -3017,7 +3017,7 @@ Mit welcher Hülfe steht uns bei der lichte Freund, der stets erquickt? Mit welc
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/084/16_ko_adya.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -3122,10 +3122,10 @@ yáḥ ← yá- (pronoun)
 य एषां भृत्याम् ऋणधत् स जीवात् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॒द्ययु॑ङ्क्ते धु॒रि गा ऋ॒तस्य॒ शिमी॑वतो भा॒मिनो॑ दुर्हृणा॒यून्।  
-आ॒सन्नि॑षून्हृ॒त्स्वसो॑ मयो॒भून्य ए॑षां भृ॒त्यामृ॒णध॒त्स जी॑वात् ॥
+को᳓ अद्य᳓ युङ्क्ते धुरि᳓ गा᳓ ऋत᳓स्य शि᳓मीवतो भामि᳓नो दुर्हृणायू᳓न् ।  
+आस᳓न्निषून् हृत्स्व᳓सो मयोभू᳓न् य᳓ एषां भृत्या᳓म् ऋण᳓धत् स᳓ जीवात् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3164,6 +3164,8 @@ yáḥ ← yá- (pronoun)
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - शि᳓मीवतः (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- आस᳓न्न्-इषून् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- हृत्सु-अ᳓सः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
@@ -3410,13 +3412,13 @@ Wer schirrt heute die Rinder an das Joch der Opferordnung, die heftigen grimmige
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6. Who yokes to the pole today the kine of righteousness, the diligent,  
 the bright, the slow to wrath (? *durhṛṇāyú*), that have arrows in the  
 mouth, that shoot at the heart, amiable ones? whoso shall prosper their  
 burden, he shall live.
 
-##### Notes
+**Notes**
 This strangely intruded verse ⌊cf. Weber, *Sb.* 1895, p. 819 n.⌋ is RV.  
 i. 84. 16 (also found in TS. iv. 2. 11³; MS. iii. 16. 4), without  
 variant ⌊save that TS. accents *dúrhṛṇāyūn*. SV. has it at i. 341 (next  

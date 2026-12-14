@@ -7,6 +7,46 @@ title = "०१ गार्हपत्यम्"
 
 1अथ पुनराधेयमन्त्राः । तत्र गार्हपत्य आधीयमाने सर्पराज्ञीस्तिस्रोनुवर्तयति - भूमिर्भूम्नेति ॥ 
 </details>
+<details><summary>शठकोपः (En) - अवतारिका</summary>
+
+[[P54]] C O N T E N T S
+
+**Introduction**
+
+1 Mantrams and Commentaries 5-23
+
+**Nigamanam**
+
+22
+
+॥ श्रीः॥  
+भूसूक्तम्  
+
+bhUsUktam
+
+**INTRODUCTION BY SRI V. SADAGOPAN**
+
+BhU sUktam is one of the panca sUktams that is recited by us during Tirumanjanams for SrIman nArAyaNan and other auspicious occasions. This sUktam is an eulogy to the infinite kalyANa guNams and nAmAs of BhUmi devi, the KshamA (Forbearance) amSam of SrI devi. She is very dear to Her Lord and He displays His love for Her by carrying Her on His thousand heads in His AdiSesha rUpam, while He carries SrI devi only on His chest. That is the mode of expression of His affection (premai) for BhU devi. He took the VarAha avatAram to rescue Her from under the oceans, where She was held by an asuran. He destroyed the asuran and lifted His devi out of the ocean on His shoulder gently and placed Her on His left side forever as one of the ubhaya nAcchimAr. He adorned the name of BhU VarAhan to match that name with that of SrIdharan (VakshaH sthala lakshmIdharan).
+
+Our Lord's VarAha avatAram invokes the gigantic Lord taking the shape of a boar, diving into the vast ocean, killing the asuran HiraNyAkshan, who stole BhUmi devi and bringing Her back on His tusk (VishNu purANam 1.4.45-50, taittirIya samhitA:7.1.5 and taittirIya brahmaNa: 1.1.3.6. The taittirIya AraNyaka says that BhUmi devi was lifted from under the ocean by a black boar with hundred arms (krshNena Sata bAhunA). Satapata brAhmaNa also salutes this BhU VarAha avatAram (14.1.2.11). This avatAram of the Lord is thus Veda prasiddham.
+
+The compassionate BhUmi PirATTi had a great concern on behalf of us and begged Her Lord VarAha PerumAn to reveal a laghu upAyam (easy to practice means) for uplifting Their children suffering in samsAram. Her Lord responded with alacrity and used His devi as an excuse (vyAjam) to bless the baddha jIvans with two auspicious Slokams known as VarAha carama Slokams. The meanings and commentaries on these two Slokams are assembled as the 37th eBook in ahobilavalli series and 80th e-book in Srihayagrivan series Swami Desikan also composed a stuti with 33 Slokams to celebrate the vaibhavam of BhUmi PirATTi and named it as BhU stuti. (This stuti has been released as eBook # 2 in Sundarasimham series). This stuti has many echoes of BhU sUktam. In one of the Slokams of BhU stuti, Swami Desikan states that the living beings of this world are the object of mercy (anukampA) of BhUmi devi and get nourished through Her blessings. Swamy Desikan also points out that it is not only the cetanams that get nourished by Her compassion but Her Lord SrIman nArAyaNan also gets nourished by association with her (mAdhavi! tvat sangamAt haricandana: bhavati labdha posha:) and states that Her energized Lord goes about performing the many duties praised by the hundreds of branches of the Vedic tree. Our Lord indeed gets His nourishment to perform His duties such as jagat srshTi and rakshaNam. Swamy Desikan also says that among the five elements (PrthvI, water, Agni, Vaayu and ether), only PrthvI, the amSam of BhU devi has the five qualities such as taste, fragrance, shape, touch and sound (rUpa, rasa, gandha, Sabdam and sparSam). The rest of the four panca bhUtams have at best one or two of the five attributes only; as a result, BhUmi devi is the embodiment of mighty riches (Vasumati, VasundharA). Swamy Desikan reminds us that BhUmi devi has many other names by which her ananta kalyANa guNams are celebrated (anyAni ca nAmAni anya vimukhAni abidhAna vrttyA tava anubhAvam kathayanti). Some of these names besides PrthvI, Vasumati, KshamA and ViSvambarA are: sarvam sahA, avani, acalA, vipulA, anantA and daridhrI.
+
+Swamy Desikan instructs us that She is the first among the VyAhrtis following PraNavam (akAra vAcyan, BhagavAn) that is recited before performing GaayatrI mantra japam. nigamAnta mahA Desikan describes BhUmi PirATTi as the shore for the ocean of BhagavAn (vishNu jaladhe: velA iva) and that She is the ultimate limit for the rows of Bhagavat tattvams (tattva taranga pankte: viSrAnti bhUmi: asi).
+
+She has the vAllabhyam over Her Lord and through that vaSIkaraNa Sakti makes it easy for the sinners to approach Her Lord without fear. Exercising Her PurushakAram (interceding on behalf of Her children), She becomes the ladder (svargApavarga saraNi) as it were for ascent to svargam and moksham by baddha jIvans.
+
+She is seen and enjoyed by the yogis through their eyes of samAdhi (munibhi: samAdhi nayanena paSyanti). She showers the wealth equivalent to Kuberan for those who seek such wealth (tvAm sabhUtim samcintayan dhanadAdhikAran labhate). Of all the anugrahams that BhUmi PirATTi can confer, nothing can excel the one in which She stays as the upAyam (means) for accessing Her Lord and interceding with Him to bless the jIvans (kshame! nitya aparAdha nivahAt cakitasysa janto: mukunda caraNau gantum tvam SaraNam). She is the embodiment of blemishless compassion (anagha anukampA) and takes a vow on Her own to protect the suffering jIvans (tanu bhrtAm rakshA vidhau mahatIm apekshAm svayam vitanushe). Swamy Desikan concludes the BhU stuti with a moving appeal for Her to place him at the sacred feet of the Lord (sarvam sahe! vaitAna sUkara pate: caraNa aravinde samarpayitum tvam kshamA nanu). In the BhU stuti, Swamy Desikan pays tribute to BhUmi PirATTi’s KshamA guNam (forbearance) and easy approachability and infinite compassion (sulabha anukampA) and staying as the wish granting Kaamadhenu to those who have no recourses and resources (akincana kAmadhenU). Swamy Desikan performs his SaraNAgati at Her sacred feet as one who has no other means (varAha mahishIm viSvasya mAtaram viSvambarAm aSaraNa: SaraNam prapadye). Swamy Desikan compares Her to the divine wish granting celestial kalpaka creeper (sankalpa kalpa latikA) and recognizes Her as the ultimate boundary of all tattvams (tattva taranga pankte: viSrAnti bhumi: asi). The Kavi simham states that BhUmi PirATTi is beyond the words of praise (vAcAm abhUmi) and yet She is easy to approach (bhUmi: asi) by the devotees, who seek Her protection. She has immense power over Her dear Lord and intercedes successfully on behalf of Her children suffering from the ills of tApa trayam. dAsan, Oppiliappan Koil VaradAchAri Sadagopan bhUmi devi tAyAr with SrI Oppiliappan in sesha vAhanam - tiruviNNagaram (Thanks: www.oppiliappan.org)
+
+॥ श्रीः॥  
+भूसूक्तम्  
+
+bhUsUktam
+
+॥ हरिः ओम्॥  
+
+</details>
+
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/5_punarAdheyAdi/03_punar-AdhAna-mantrAH/01_gArhapatyam/02_bhUmir_bhUmnA.md">
@@ -64,6 +104,23 @@ I place, food-eater for the eating of food.
 
 प्रथमोपरिष्टाद्भृहती, अन्त्यस्य पादस्य द्वादशाक्षरत्वात् । हे देवि **अदिते** अखाण्डिते भूमे । आहवनीयो भूमित्वेन स्तूयते । **भूम्ना** बहुत्वेन विपुलत्वेन त्वं भूमिरेवासि । **द्यौर्** असि त्वं **वरिणा** उरुत्वेन । ताद्धर्म्यात्ताच्छब्द्यम् । अ[म?]कारलोपश्छान्दसः । अन्तरिक्षमसि माहित्वा माहात्म्येन । व्यञ्जनविपर्ययः । सर्वत्रोदात्तनिवृत्तिस्वरेण तृतीयाया उदात्तत्वम् । महित्वशब्दात्तृतीयाया आकारो वा । अत्र **तवोपस्थे** उत्सङ्गे गार्हपत्यात्मनि अग्निमन्नादमन्नस्य हविषोत्तारं **अन्नाद्याय** अन्नादनसामर्थ्यात्मिकायै ऋद्ध्यै **आदधे** स्थापयामि । पचाद्यचि **अन्नादः** । इतरत्र छान्दसो भावे यत् । 'लघावन्ते' इति मध्योदात्त उपस्थशब्दः । मरुद्वृधादित्वाद्वा ॥
 </details>
+<details><summary>शठकोपः (En)</summary>
+
+भूमिर्भूम्ना द्यौर्वरिणाऽन्तरिक्षं महित्वा।  
+उपस्थे ते देव्यदितेऽग्निमन्नादमन्नाद्यायादधे॥  
+॥ hari: om ॥  
+bhUmirbhUmnA dyaur-variNA antariksham mahitvA ।  
+upasthe te devyadite agnim annAdam annAdyAyAdadhe ॥ 1 ॥  
+Meaning:  
+
+Oh BhUmi PirATTi! You are called BhUmi because you are rich in all kinds of wealth. You are vast in Your breadth and length, lofty through Your vaibhavam and are resplendent and glorious in the milky way as well in all the space that is desired by all! Oh Devi, whose source (mother) is 'aditi' implying a good force as opposed to the evil force as You are ever ready to help us by being nearby, because of your unlimited compassion (nirhetuka-dayA) and your ever-forgiving attitude (aj~nAta-nigraha). Oh Devi who cannot be split by anyone! In the middle of You between the sky and the earth, I invoke you through AdhAna agni, who can consume the offered havis.
+
+Comments: Oh BhUmi devi! You are immeasurable in Your dimensions. It is not possible to assess Your expanse. You shine forth in a manner that is respected by every one. Your qualities of compassion and forbearance elevate You to dizzying heights. You cannot be divided into finite pieces by anyone. We offer the Agni that is capable of consuming the Havis for You producing the food that nourishes us.
+
+SrI bhUmi devi is lofty through Her vaibhavam SrI BhUmi devi tAyAr with SrI Oppiliappan - tiruviNNagaram
+
+</details>
+
 </details>
 
 _______
@@ -185,12 +242,13 @@ svàr ← svàr- (nominal stem)
 पितरं च प्रयंत्स्वः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयं गौः पृश्नि॑रक्रमी॒दस॑दन्मा॒तरं॑ पु॒रः।  
-पि॒तरं॑ च प्र॒यन्त्स्वः॑ ॥  
-आयं गौः पृश्नि॑रक्रमी॒दस॑दन्मा॒तरं॑ पु॒रः।  
-पि॒तरं॑ च प्र॒यन्त्स्वः᳡ ॥
+आ᳓यं᳓ गौः᳓ पृ᳓श्निर् अक्रमीद् अ᳓सदन् मात᳓रम् पुरः᳓ ।  
+पित᳓रम् च प्रय᳓न्त् स्वः᳙ ॥
+
+आ᳓यं᳓ गौः᳓ पृ᳓श्निर् अक्रमीद् अ᳓सदन् मात᳓रं पुरः᳓ ।  
+पित᳓रं च प्रय᳓न्त् स्वः᳙ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -565,11 +623,11 @@ Dieser bunte Stier ist hergeschritten und hat sich vor Mutter Erde und Vater Him
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. Hither hath stridden this spotted steer, hath sat upon his mother in  
 the east, and going forward to his father, the heaven (*svàr*).
 
-###### Notes
+**Notes**
 All the texts agree in this verse, except that TS. has *ásanat* and  
 *púnaḥ* in **b**, while Ppp. has *prayat* in **c**. It seems to be a  
 description of the rising of a heavenly body,—the comm. and the  
@@ -627,6 +685,7 @@ Den Wesenkenner spornet nun gleich einem schnellen Rosse an, Zu setzen sich auf 
 
 पदार्थान्वयभाषाः -  (अयं गौः) एष पृथिवीलोकः “गौः-पृथिवीनाम” [निघ० १।१] (पुरः आक्रमीत्) पूर्वस्यां दिशि-पूर्वाभिमुखमाक्रामति (पितरं च स्वः प्रयन्) पितरंपितृवत्सूर्यम् “स्वः-आदित्यो भवति” [निरु० २।१४] परितो गच्छन् (मातरं पृश्निम्-असदत्) मातरमन्तरिक्षं “मातरि अन्तरिक्षे” [निरु० ७।२७] “पृश्निः-अन्तरिक्षम्’ [ऋ० ४।३।२० दयानन्दः] सीदति ॥१॥
 </details>
+
 </details>
 
 </div>
@@ -695,4 +754,20 @@ Bear it with the days.
 
 तस्मात्तादृशः महानुभावः आदित्यात्मा त्वं **प्रत्यस्य** प्रति-कूलं यत्प्रकृतं तवोद्वासनं तद् **अस्य** विसृज बुद्धौ मा कृथाः । 'ससाधनां क्रियामुपसर्ग आह' इति प्रतिशब्देन प्रतिकूलमुच्यते । ततः प्रसन्नो भूत्वा **वह** हवींष्यस्माकं **द्युभिः** दिनेदिने । अधिकरणानां साधकतमत्वविवक्षया तृतीया; यथा 'स्थाल्या पचति' इति । 'ऊडिदम्' इति प्राप्तस्य विभक्त्युदात्तत्वस्य 'दिवो झल्' इति प्रतिषेधः । अस्मिन्व्याख्याने तिङः परत्वाद्वहेत्यस्य निघातो दुर्लभस्स्यात् । अथ ब्रूमः - एवं महातेजाः पतङ्गः अस्य प्रतिवह प्रतिरूपतया वर्तस्व द्युभिः तेजोभिः । अन्वादेशत्वादस्येति सर्वानुदात्तः ॥
 </details>
+<details><summary>शठकोपः (En)</summary>
+
+त्रि‡शद्धाम विराजति वाक् पतङ्गाय शिश्रिये।  
+प्रत्यस्य वह द्युभिः॥  
+trigum SaddhAma virAjati vAk patangAya SiSriye ।  
+pratyasya vaha dyubhi: ॥ 3 ॥  
+Meaning:  
+
+With the movement (sancAram) of the sUryan, the world shines with light for thirty nAzhikais (12 hours). May my speech in the form of eulogy reach Him as He moves rapidly in the sky! Oh Lord Preceptor sUrya! May Thou chase away my aparAdhAms and blemishes with the lustre of Your rays! May You be cool to me and favour me with health for eloquence in speech and May Thou accept the havis offered by me through Your jvAlais!
+
+Comments: The upcoming fifth mantram will refer to the close relationship between Agni and sUryan and the links of the sAdhaka to both. One of the Rg veda mantrams captures these links between the three (Rk I.1.7): upa tvAgne dive dive doshAvastardhiyA vayam; namo bharanta emasi Sage Aurobindo provides the meaning for the above Rk: “To Thee day by day, O Agni, in night and light, we by the thought come bearing our submissions (offerings)”.
+
+During the day (light), it is the Sun, who transfers His radiance to Agni during the night.
+
+</details>
+
 </details>

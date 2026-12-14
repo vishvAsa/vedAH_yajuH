@@ -949,7 +949,7 @@ Who moves in the sky as Hari, Pataga (sun), Patari (full of shining folds), Supa
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/02_sapta_yunjanti.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1056,10 +1056,10 @@ yátra ← yátra (invariable)
 यस्मिन्न् इमा विश्वा भुवनानि तस्थुः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त यु॑ञ्जन्ति॒ रथ॒मेक॑चक्र॒मेको॒ अश्वो॑ वहति स॒प्तना॑मा।  
-त्रि॒नाभि॑ च॒क्रम॒जर॑मन॒र्वं यत्रे॒मा विश्वा॒ भुव॒नाधि॑ त॒स्थुः ॥
+सप्त᳓ युञ्जन्ति र᳓थम् ए᳓कचक्रम् ए᳓को अ᳓श्वो वहति सप्त᳓नामा ।  
+त्रिना᳓भि चक्र᳓म् अज᳓रम् अनर्वं᳓ य᳓त्रेमा᳓ वि᳓श्वा भु᳓वना᳓धि तस्थुः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1378,12 +1378,12 @@ Sieben schirren den einrädrigen Wagen an; ein Pferd zieht ihn, das sieben Namen
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Seven harness (*yuj*) a one-wheeled chariot; one horse, having seven  
 names, draws (*vah*) \[it\]; of three naves \[is\] the wheel, unwasting,  
 unassailed, whereon stand all these existences.
 
-##### Notes
+**Notes**
 Doubtless the sun. The verse is repeated as xiii. 3. 18. It occurs also  
 in TA. iii. 11. 8, with *anarvāṁ yene ’mā v. bhuvanāni t.* in **c, d**  
 (the accent of the verse is too corrupt to heed).

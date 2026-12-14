@@ -30,7 +30,7 @@ Mantras for offering the oblations.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/01_apa_naH.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा
@@ -101,10 +101,10 @@ naḥ ← ahám (pronoun)
 अप॑ नः॒ शोशु॑चद॒घम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑ नः॒ शोशु॑चद॒घमग्ने॑ शुशु॒ग्ध्या र॒यिम्।  
-अप॑ नः॒ शोशु॑चद॒घम् ॥
+अ᳓प नः शो᳓शुचद् अघ᳓म् अ᳓ग्ने शुशुग्ध्य् आ᳓ रयि᳓म् ।  
+अ᳓प नः शो᳓शुचद् अघ᳓म् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -332,11 +332,11 @@ Das Übel von uns hinwegflammend, flamme uns Reichtum zu, Agni - das Übel von u
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Gleaming (*śuc*) away our evil (*aghá*), O Agni, gleam thou wealth  
 unto \[us\]: gleaming away our evil.
 
-##### Notes
+**Notes**
 This first verse is found a second time in TA. (vi. 10. i). The refrain  
 is a mechanical repetition of 1 **a**, having no connection of meaning  
 with any of the verses. The comm. explains *ápa śóśucat* by *naśyatu*,  
@@ -425,7 +425,7 @@ Er strahle Leid von uns hinweg, o Agni, strahle Reichthum her, Er strahle Leid v
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/02_suxetriyA_sugAtuyA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा
@@ -487,10 +487,10 @@ naḥ ← ahám (pronoun)
 अप॑ नः॒ शोशु॑चद॒घम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑क्षेत्रि॒या सु॑गातु॒या व॑सू॒या च॑ यजामहे।  
-अप॑ नः॒ शोशु॑चद॒घम् ॥
+सुक्षेत्रिया᳓ सुगातुया᳓ वसूया᳓ च यजामहे ।  
+अ᳓प नः शो᳓शुचद् अघ᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -663,11 +663,11 @@ Um Gutes Feld, um guten Weg und um Gut bringen wir Opfer - sei das Übel von uns
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. With desire of pleasant fields, of welfare, of good things, we  
 sacrifice—gleaming away our evil—
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Grassmann</summary>
@@ -740,7 +740,7 @@ Um schöne Felder, schön Gedeihn, nach Gut verlangend opfern wir, Er strahle Le
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/03_pra_yadbhandiShTha.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा
@@ -811,10 +811,10 @@ naḥ ← ahám (pronoun)
 अप॑ नः॒ शोशु॑चद॒घम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र यद्भन्दि॑ष्ठ एषां॒ प्रास्माका॑सश्च सू॒रयः॑।  
-अप॑ नः॒ शोशु॑चद॒घम् ॥
+प्र᳓ य᳓द् भ᳓न्दिष्ठ एषां प्रा᳓स्मा᳓कासश् च सूर᳓यः ।  
+अ᳓प नः शो᳓शुचद् अघ᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -989,8 +989,8 @@ So that the most fortunate one of these (would become) preeminent, and  preemine
 236 I.98–99
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/01/097/03-05.md">
-<details><summary><h2>03-05 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="5" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/01/097/03-05.md">
+<details><summary><h5>03-05 ...{Loading}...</h5></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -1018,11 +1018,11 @@ Auf daß der Beste unter ihnen und alle unsere Lohngeber den Vorrang haben - sei
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. In order that the most excellent of them, and in order that our  
 patrons (*sūrí*)—gleaming away our evil—
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>
@@ -1100,7 +1100,7 @@ Dass hell erstrahl der glänzendste der Sänger, unsre Fürsten auch, So strahl 
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/05_pra_yadagneH.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा
@@ -1174,10 +1174,10 @@ naḥ ← ahám (pronoun)
 अप॒ न॒श्शोशु॑चद॒घम् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र यद॒ग्नेः सह॑स्वतो वि॒श्वतो॒ यन्ति॑ भा॒नवः॑।  
-अप॑ नः॒ शोशु॑चद॒घम् ॥
+प्र᳓ य᳓द् अग्नेः᳓ स᳓हस्वतो विश्व᳓तो य᳓न्ति भान᳓वः ।  
+अ᳓प नः शो᳓शुचद् अघ᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1365,8 +1365,8 @@ When the beams of powerful Agni go forth in all directions
 ᳓
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/01/097/03-05.md">
-<details><summary><h2>03-05 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="5" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/01/097/03-05.md">
+<details><summary><h5>03-05 ...{Loading}...</h5></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -1394,11 +1394,11 @@ Wenn des gewaltigen Agni Strahlen nach allen Seiten ausgehen - sei das Übel von
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. As of the powerful Agni the lusters (*bhānú*) go forth in every  
 direction—gleaming away our evil.
 
-##### Notes
+**Notes**
 These four verses are (rejecting the intrusive refrain) one connected  
 sentence: the *prá*'s in vss. 3 and 4 repeat by anticipation the  
 *jā́yemahi prá* of vs. 4 **b**; "we" are, in fact, Agni's *sūri*'s, since  
@@ -1482,7 +1482,7 @@ Wenn Agni's Strahlen überall hindringen, des gewaltigen, So strahl er Leid von 
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/04_pra_yatte.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा
@@ -1556,10 +1556,10 @@ naḥ ← ahám (pronoun)
 अप॑ नः॒ शोशु॑चद॒घम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र यत्ते॑ अग्ने सू॒रयो॒ जाये॑महि॒ प्र ते॑ व॒यम्।  
-अप॑ नः॒ शोशु॑चद॒घम् ॥
+प्र᳓ य᳓त् ते अग्ने सूर᳓यो जा᳓येमहि प्र᳓ ते वय᳓म् ।  
+अ᳓प नः शो᳓शुचद् अघ᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1754,8 +1754,8 @@ So that we and our patrons would be further propagated through  you, o Agni,
 ᳓
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/01/097/03-05.md">
-<details><summary><h2>03-05 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="5" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/01/097/03-05.md">
+<details><summary><h5>03-05 ...{Loading}...</h5></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -1783,11 +1783,11 @@ Auf daß die Lohngeber durch seine Gnade kinderreich seien und auch wir - sei da
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. In order that thy patrons, O Agni; in order \[namely\] that we may be  
 propagated for thee with progeny—gleaming away our evil—
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Grassmann</summary>
@@ -1860,7 +1860,7 @@ Damit wir deine Kinder sein, o Agni, und die Opferherrn, So strahle Leid von uns
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/06_tvaM_hi.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा
@@ -1925,10 +1925,10 @@ naḥ ← ahám (pronoun)
 अप॑ नः॒ शोशु॑चद॒घम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं हि वि॑श्वतोमुख वि॒श्वतः॑ परि॒भूर॑सि।  
-अप॑ नः॒ शोशु॑चद॒घम् ॥
+त्वं᳓ हि᳓ विश्वतोमुख विश्व᳓तः परिभू᳓र् अ᳓सि ।  
+अ᳓प नः शो᳓शुचद् अघ᳓म् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -2112,11 +2112,11 @@ Denn du, nach allen Seiten Schauender, bist nach allen Seiten der Schirmer - sei
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6. For, O thou that facest in every direction, thou art \[our\]  
 encompasser on all sides: gleaming away our evil.
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Grassmann</summary>
@@ -2189,7 +2189,7 @@ Denn du, dess Antlitz überall, du bist's, der alles rings umfängt; Er strahle 
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/07_dviSho_no.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा
@@ -2257,10 +2257,10 @@ naḥ ← ahám (pronoun)
 अप॑ नः॒ शोशु॑चद॒घम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्विषो॑ नो विश्वतोमु॒खाति॑ ना॒वेव॑ पारय।  
-अप॑ नः॒ शोशु॑चद॒घम् ॥
+द्वि᳓षो नो विश्वतोमुखा᳓ति नावे᳓व पारय ।  
+अ᳓प नः शो᳓शुचद् अघ᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2442,11 +2442,11 @@ Bring uns, nach allen Seiten Schauender, über die Anfeindungen wie mit dem Schi
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. Our haters, O thou that facest in every direction, do thou make us  
 pass over as with a boat: gleaming away our evil.
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Grassmann</summary>
@@ -2519,7 +2519,7 @@ O du, dess Antlitz überall, fahr weg vom Feind uns wie zu Schiff; Er strahle Le
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/097/08_sa_naH.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निः शुचिर्वा
@@ -2590,10 +2590,10 @@ naḥ ← ahám (pronoun)
 अप॑ नः॒ शोशु॑चद॒घम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स नः॒ सिन्धु॑मिव ना॒वाति॑ पर्षा स्व॒स्तये॑।  
-अप॑ नः॒ शोशु॑चद॒घम् ॥
+स᳓ नः सि᳓न्धुम् इव नावा᳓ति पर्ष स्वस्त᳓ये ।  
+अ᳓प नः शो᳓शुचद् अघ᳓म् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -2796,11 +2796,11 @@ Bring uns hinüber zum Heil wie mit dem Schiff über den Strom - sei das Übel v
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 8. Do thou pass us over unto well-being, as \[over\] a river with a  
 boat: gleaming away our evil.
 
-##### Notes
+**Notes**
 Ppp. agrees with RV. ⌊and TA.⌋ in reading *nāváyā* (which implies  
 *síndhum ’va*) instead of *nāvā́* at end of **a**; and our O. has the  
 same.

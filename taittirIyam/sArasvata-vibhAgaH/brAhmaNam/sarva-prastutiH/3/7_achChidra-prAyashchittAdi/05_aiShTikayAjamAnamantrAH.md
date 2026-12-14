@@ -1799,15 +1799,15 @@ the share which Indra assigned to them.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/020_shatrunivAraNam/01_adArasRdbhavatu_deva.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let there be the *ádārasṛt*, O god Soma; at this sacrifice, O Maruts,  
 be gracious to us; let not a portent find us, nor an imprecation; let  
 not the wrong that is hateful find us.
 
-##### Notes
+###### Notes
 The first pāda is rendered on the assumption that the sāman of this  
 name, as described in PB. xv. 3. 7, is intended; it might be used of the  
 person intended to be benefited: 'let him be one not getting into a  
@@ -1838,10 +1838,10 @@ may hatred and treacherous plots not overtake us.
 We sacrifice to the vigorous bull,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अदा॑रसृद्भवतु देव सोमा॒स्मिन्य॒ज्ञे म॑रुतो मृ॒डता॑ नः।  
-मा नो॑ विददभि॒भा मो अश॑स्ति॒र्मा नो॑ विदद्वृजि॒ना द्वेष्या॒ या ॥
+अ᳓दारसृद् भवतु देव सोमास्मि᳓न् यज्ञे᳓ मरुतो मृड᳓ता नः ।  
+मा᳓ नो विदद् अभिभा᳓ मो᳓ अ᳓शस्तिर् मा᳓ नो विदद् वृजिना᳓ द्वे᳓ष्या या᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

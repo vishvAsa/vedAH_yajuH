@@ -95,10 +95,10 @@ navatī́ḥ ← navatí- (nominal stem)
 जघान नवतीर्नव
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ दधी॒चो अ॒स्थभि॑र्वृ॒त्राण्यप्र॑तिष्कुतः।  
-ज॒घान॑ नव॒तीर्नव॑ ॥
+इ᳓न्द्रो दधीचो᳓ अस्थ᳓भिर् वृत्रा᳓ण्य् अ᳓प्रतिष्कुतः ।  
+जघा᳓न नवती᳓र् न᳓व ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -703,10 +703,10 @@ itthā́ ← itthā́ (invariable)
 इ॒त्था च॒न्द्रम॑सो गृ॒हे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अत्राह॒ गोर॑मन्वत॒ नाम॒ त्वष्टु॑रपी॒च्य᳡म्।  
-इ॒त्था च॒न्द्रम॑सो गृ॒हे ॥
+अ᳓त्रा᳓ह गो᳓र् अमन्वत ना᳓म त्व᳓ष्टुर् अपीच्य᳙म् ।  
+इत्था᳓ चन्द्र᳓मसो गृहे᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -927,11 +927,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-###### English translation:
+**English translation:**
 
 “The (solar rays) found on this occasion the light of **Tvaṣṭā** verily concealed in the mansion of the moving moon.”
 
-###### Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 The text has only 'they found'; **Āditya**-raśmayaḥ, rays of the sun is added. Tvaṣṭā = the Sun, an Āditya; also, identified with **Indra**, to whom the hymn is addressed. 'The rays of the sun are reflected back in the bright watery orb of the moon'; 'the solar radiance, concealed by the night, enters into the moon, and thus dispels darkness by night, as well as by day'. One ray of the sun (that named śuṣumnā lights up the moon; therefore, moon's light is derived from the sun (**Nirukta** 2,6)(cf. **Viṣṇu Purāṇa** 36)
 </details>
@@ -1103,10 +1103,10 @@ vā́ṇīḥ ← vā́ṇī- (nominal stem)
 इन्द्रं॒ वाणी॑रनूषत ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒मिद्गा॒थिनो॑ बृ॒हदिन्द्र॑म॒र्केभि॑र॒र्किणः॑।  
-इन्द्रं॒ वाणी॑रनूषत ॥
+इ᳓न्द्रम् इ᳓द् गाथि᳓नो बृह᳓द् इ᳓न्द्रम् अर्के᳓भिर् अर्कि᳓णः ।  
+इ᳓न्द्रं वा᳓णीर् अनूषत ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1511,12 +1511,13 @@ vajrī́ ← vajrín- (nominal stem)
 इन्द्रो वज्री हिरण्ययः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒ इद्धर्योः॒ सचा॒ संमि॑श्ल॒ आ व॑चो॒युजा॑।  
-इन्द्रो॑ व॒ज्री हि॑र॒ण्ययः॑ ॥  
-इन्द्र॒ इद्धर्योः॒ सचा॒ संमिश्ल॒ आ व॑चो॒युजा॑।  
-इन्द्रो॑ व॒ज्री हि॑र॒ण्ययः॑ ॥
+इ᳓न्द्र इ᳓द् ध᳓र्योः स᳓चा सं᳓मिश्ल आ᳓ वचोयु᳓जा ।  
+इ᳓न्द्रो वज्री᳓ हिरण्य᳓यः ॥
+
+इ᳓न्द्र इ᳓द् ध᳓र्योः स᳓चा सं᳓मि᳓श्ल आ᳓ वचोयु᳓जा ।  
+इ᳓न्द्रो वज्री᳓ हिरण्य᳓यः ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -1900,10 +1901,10 @@ ví ← ví (invariable)
 वि᳓ गो᳓भिर् अ᳓द्रिम् ऐरयत्
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ दी॒र्घाय॒ चक्ष॑स॒ आ सूर्यं॑ रोहयद्दि॒वि।  
-वि गोभि॒रद्रि॑मैरयत् ॥
+इ᳓न्द्रो दीर्घा᳓य च᳓क्षस आ᳓ सू᳓र्यं रोहयद् दिवि᳓ ।  
+वि᳓ गो᳓भिर् अ᳓द्रिम् ऐरयत् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2266,10 +2267,10 @@ ugráḥ ← ugrá- (nominal stem)
 उग्र उग्राभिरूतिभिः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒ वाजे॑षु नोऽव स॒हस्र॑प्रधनेषु च।  
-उ॒ग्र उ॒ग्राभि॑रू॒तिभिः॑ ॥
+इ᳓न्द्र वा᳓जेषु नो ऽव सह᳓स्रप्रधनेषु च ।  
+उग्र᳓ उग्रा᳓भिर् ऊति᳓भिः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2616,10 +2617,10 @@ vr̥ṣabháḥ ← vr̥ṣabhá- (nominal stem)
 स वृषा॑ वृष॒भो भु॑वत् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तमिन्द्रं॑ वाजयामसि म॒हे वृ॒त्राय॒ हन्त॑वे।  
-स वृषा॑ वृष॒भो भु॑वत् ॥
+त᳓म् इ᳓न्द्रं वाजयामसि महे᳓ वृत्रा᳓य ह᳓न्तवे ।  
+स᳓ वृ᳓षा वृषभो᳓ भुवत् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2908,10 +2909,10 @@ somyáḥ ← somyá- (nominal stem)
 द्यु॒म्नी श्लो॒की स सो॒म्यः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रः॒ स दाम॑ने कृ॒त ओजि॑ष्ठः॒ स मदे॑ हि॒तः।  
-द्यु॒म्नी श्लो॒की स सो॒म्यः ॥
+इ᳓न्द्रः स᳓ दा᳓मने कृत᳓ ओ᳓जिष्ठः स᳓ म᳓दे हितः᳓ ।  
+द्युम्नी᳓ श्लोकी᳓ स᳓ सोम्यः᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

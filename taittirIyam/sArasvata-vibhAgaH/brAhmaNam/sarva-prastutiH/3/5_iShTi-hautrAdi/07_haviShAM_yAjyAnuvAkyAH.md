@@ -1128,7 +1128,7 @@ Du bist des Opfers und der Lüfte Lenker, wohin du eilst mit holden Rossescharen
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/121/10_prajApate_na.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - कः
@@ -1253,10 +1253,10 @@ vayám ← ahám (pronoun)
 व॒यँ स्या॑म॒ पत॑यो रयी॒णाम् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रजा॑पते॒ न त्वदे॒तान्य॒न्यो विश्वा॑ रू॒पाणि॑ परि॒भूर्ज॑जान।  
-यत्का॑मास्ते जुहु॒मस्तन्नो॑ अस्तु व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ॥
+प्र᳓जापते न᳓ त्व᳓द् एता᳓न्य् अन्यो᳓ वि᳓श्वा रूपा᳓णि परिभू᳓र् जजान ।  
+य᳓त्कामास् ते जुहुम᳓स् त᳓न् नो अस्तु वयं᳓ स्याम प᳓तयो रयीणा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1881,12 +1881,12 @@ Prajapati, kein anderer als du umspannt schützend alle diese Geschöpfe. Mit we
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. O Prajāpati, no other than thou, encompassing, gave birth to all  
 these forms; what desiring we make libation to thee, be that ours; may  
 we be lords of wealth.
 
-##### Notes
+**Notes**
 ⌊Cf. vii. 79. 4.⌋ This verse is RV. x. 121. 10, and is repeated in  
 various other collections: VS. (x. 20 et al.), TS. (i. 8. 14² et al.),  
 TB. (ii. 8. 1³ et al.), MS. (ii. 6. 12; iv. 14. 1), MB. (ii. 5. 9). ⌊Cf.  
@@ -3513,7 +3513,7 @@ Der schlägt den Feind und der erlanget Beute, der Indra-Agni, die gewalt'gen, e
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/008/01_endra_sAnasiM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -3575,10 +3575,10 @@ várṣiṣṭham ← várṣiṣṭha- (nominal stem)
 वर्षि॑ष्ठमू॒तये॑ भर ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एन्द्र॑ सान॒सिं र॒यिं स॒जित्वा॑नं सदा॒सह॑म्।  
-वर्षि॑ष्ठमू॒तये॑ भर ॥
+ए᳓न्द्र सानसिं᳓ रयिं᳓ सजि᳓त्वानं सदास᳓हम् ।  
+व᳓र्षिष्ठम् ऊत᳓ये भर ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -4378,10 +4378,10 @@ vāvr̥dhe ← √vr̥dh- (root)
 स्तो᳓मैर्वत्स᳓स्य वावृधे
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हाँ इन्द्रो॒ य ओज॑सा प॒र्जन्यो॑ वृष्टि॒माँ इ॑व।  
-स्तोमै॑र्व॒त्सस्य॑ वावृधे ॥
+महाँ᳓ इ᳓न्द्रो य᳓ ओ᳓जसा पर्ज᳓न्यो वृष्टिमाँ᳓ इव ।  
+स्तो᳓मैर् वत्स᳓स्य वावृधे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

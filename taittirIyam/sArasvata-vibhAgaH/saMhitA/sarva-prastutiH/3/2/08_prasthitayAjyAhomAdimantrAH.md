@@ -522,17 +522,17 @@ Him set free, O Viśvakarman [2], for safety.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/01_ye_bhaxayanto.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. They who, partaking \[of soma\] (*bhakṣ*), did not prosper (*ṛdh*) in  
 good things, whom the fires of the sacrificial hearth were distressed  
 about (*anu-tapya-*)—what was the expiation (*avayá*) of their  
 ill-sacrifice, may Viśvakarman ('the all-worker') make that for us a  
 good sacrifice.
 
-##### Notes
+###### Notes
 The translation implies emendation of *dúriṣṭis* in **c** to *-ṭes*, and  
 of *tā́n* in **d** to *tā́m;* *tā́m* is read by the comm., as well as by  
 TS. and MS., and SPP. even admits it into his text, though nearly all  
@@ -568,10 +568,10 @@ That is their offering to expiate the ill sacrifice
 A good sacrifice for us may Viśvakarman make it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये भ॒क्षय॑न्तो॒ न वसू॑न्यानृ॒धुर्यान॒ग्नयो॑ अ॒न्वत॑प्यन्त॒ धिष्ण्याः॑।  
-या तेषा॑मव॒या दुरि॑ष्टिः॒ स्वि॑ष्टिं न॒स्तां कृ॑णवद्वि॒श्वक॑र्मा ॥
+ये᳓ भक्ष᳓यन्तो न᳓ व᳓सून्य् आनृधु᳓र् या᳓न् अग्न᳓यो अन्व᳓तप्यन्त धि᳓ष्ण्याः ।  
+या᳓ ते᳓षाम् अवया᳓ दु᳓रिष्टिः स्वि᳙ष्टिं नस् तां᳓ कृणवद् विश्व᳓कर्मा ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

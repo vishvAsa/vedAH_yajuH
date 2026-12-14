@@ -48,7 +48,7 @@ Ceremonies after cremation.
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/008/01_pra_ketunA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -150,10 +150,10 @@ vavardha ← √vr̥dh- (root)
 अपाम् उपस्थे महिषो ववर्ध ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र के॒तुना॑बृह॒ता भा॑त्य॒ग्निरा रोद॑सी वृष॒भो रो॑रवीति।  
-दि॒वश्चि॒दन्ता॑दुप॒मामुदा॑नड॒पामु॒पस्थे॑ महि॒षो व॑वर्ध ॥
+प्र᳓ केतु᳓ना बृहता᳓ भात्य् अग्नि᳓र् आ᳓ रो᳓दसी वृषभो᳓ रोरवीति ।  
+दिव᳓श् चिद् अ᳓न्ताद् उपमा᳓म् उ᳓द् आनड् अपा᳓म् उप᳓स्थे महिषो᳓ ववर्ध ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -465,13 +465,13 @@ Mit hohem Banner geht Agni voran; der Bulle brüllt beide Welten an. Er reicht h
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 65. Agni shines forth with great show (*ketú*); the bull roars loudly  
 unto the two firmaments (*ródasī*); ⌊even⌋ from the end of heaven he  
 hath attained unto me (?); in the lap of the waters the buffalo  
 increased.
 
-##### Notes
+**Notes**
 The verse corresponds to RV. x. 8. 1, and is also found as SV. i. 71 and  
 in TA. vi. 3. 1. RV. and SV. read in **a** *yāti;* in **b** ⌊which  
 occurs again as RV. vi. 73. 1 **d** also⌋, TA. has *āvír víśvāni* (for  
@@ -547,15 +547,15 @@ Es schreitet Agni vor mit hohem Banner, und Erd' und Himmel brüllet laut der St
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/003_pitRmedhaH/07_idaM_taekam.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Here is one for thee, beyond is one for thee; enter thou into union  
 with the third light; at entrance be thou fair (*cā́ru*) with \[thy\]  
 body, loved of the gods in the highest station.
 
-##### Notes
+###### Notes
 The verse is RV. x. 56. 1, which reads in **c** *tanvàs*, and in **d**  
 *janítre* (for *sadhásthe*). It is also found in SV. (i. 65), TB. (in  
 iii. 7. 1³), TA. (vi. 3. 1; 4. 2), and Āp. (ix. i. 17); in **a**,  
@@ -576,10 +576,10 @@ to be translated.
 Here is one light for thee, another yonder: enter the third and be therewith united. Uniting with a body be thou lovely, dear to the Gods in their sublimest mansion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं त॒एकं॑ प॒र ऊ॑ त॒ एकं॑ तृ॒तीये॑न॒ ज्योति॑षा॒ सं वि॑शस्व।  
-सं॒वेश॑ने त॒न्वा॒३॒॑चारु॑रेधि प्रि॒यो दे॒वानां॑ पर॒मे स॒धस्थे॑ ॥
+इदं᳓ त ए᳓कम् पुर᳓ ऊ त ए᳓कं तृती᳓येन ज्यो᳓तिषा सं᳓ विशस्व ।  
+संवे᳓शने तन्वा᳙३ चा᳓रुर् एधि प्रियो᳓ देवा᳓नां परमे᳓ सध᳓स्थे ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -607,7 +607,7 @@ Here is one light for thee, another yonder: enter the third and be therewith uni
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - ए᳓कम् (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 - परः᳓
-- ऊं᳓
+- ऊं
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - ए᳓कम् (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 - तृती᳓येन
@@ -756,7 +756,7 @@ Address to fire for taking the dead body in the heaven.
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/123/06_nAke_suparNamupa.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वेनः
@@ -860,10 +860,10 @@ yónau ← yóni- (nominal stem)
 यमस्य योनौ शकुनं भुरण्यम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नाके॑सुप॒र्णमुप॒ यत्पत॑न्तं॒ हृ॒दा वेन॑न्तो अ॒भ्यच॑क्षत त्वा।  
-हिर॑ण्यपक्षं॒वरु॑णस्य दू॒तं य॒मस्य॒ योनौ॑ शकु॒नं भु॑र॒ण्युम् ॥
+ना᳓के सुपर्ण᳓म् उ᳓प य᳓त् प᳓तन्तं ह्र्दा᳓ वे᳓नन्तो अभ्य᳓चक्षत त्वा ।  
+हि᳓रण्यपक्षं व᳓रुणस्य दूतं᳓ यम᳓स्य यो᳓नौ शकुनं᳓ भुरन्यु᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1130,12 +1130,12 @@ Als sie dich als Vogel zum Himmel fliegen sahen mit dem Herzen schauend, des Var
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 66. As, longing with the heart, they looked upon thee, flying up\*  
 \[as\] an eagle in the firmament (*nā́ka*), golden-winged messenger of  
 Varuṇa, busy (*bhuraṇyú*) bird (*śakuná*) in the lair of Yama.
 
-##### Notes
+**Notes**
 The RV. has the verse (x. 123. 6), and it is found also in SV. (i. 320  
 and ii. 1196), TB. (in ii. 5. 8⁵), and TA. (vi. 3. 1); all read alike  
 throughout, save that the RV. (not the SV.) pada-text has the bad  
@@ -1609,15 +1609,15 @@ Addresses to Yama and his two envoys, the two four-eyed dogs to take care of the
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/002_pitRmedhaH/12_yau_te.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. What two defending dogs thou hast, O Yama, four-eyed, sitting by the  
 road, men-watching, with them, O king, do thou surround him; assign to  
 him well-being and freedom from disease.
 
-##### Notes
+###### Notes
 The verse is RV. x. 14. 11, which in **b** reads *pathirákṣī  
 nṛcákṣasāu*, and for **c** *tābhyām enam pári dehi rājan* (our *dhehi*  
 is a corruption), and in **d** inserts *ca* after *svastí*. TA. (in vi.  
@@ -1632,10 +1632,10 @@ is a corruption), and in **d** inserts *ca* after *svastí*. TA. (in vi.
 And those two dogs of thine, Yama, the watchers, four-eyed who look on men and guard the pathway Entrust this man, O King, to their protection, and with prosperity and health endow him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ ते॒ श्वानौ॑यम रक्षि॒तारौ॑ चतुर॒क्षौ प॑थि॒षदी॑ नृ॒चक्ष॑सा।  
-ताभ्यां॑ राज॒न्परि॑ धेह्येनंस्व॒स्त्य᳡स्मा अनमी॒वं च॑ धेहि ॥
+यौ᳓ ते श्वा᳓नौ यम रक्षिता᳓रौ चतुरक्षौ᳓ पथिष᳓दी नृच᳓क्षसा ।  
+ता᳓भ्यां राजन् प᳓रि धेह्य् एनं स्वस्त्य् अ᳙स्मा अनमीवं᳓ च धेहि ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -1751,7 +1751,7 @@ O king Yama, who are your two dogs, having four eyes, protectors of the ways, fa
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/014/12_urUNasAvasutRpA_udumbalau.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - श्वानौ
@@ -1842,10 +1842,10 @@ púnar ← púnar (invariable)
 ताव॒स्मभ्यं॑ दृ॒शये॒ सूर्या॑य॒ पुन॑र्दाता॒मसु॑म॒द्येह भ॒द्रम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑रूण॒साव॑सु॒तृपा॑वुदुम्ब॒लौ य॒मस्य॑ दू॒तौ च॑रतो॒ जनाँ॒ अनु॑।  
-ताव॒स्मभ्यं॑दृ॒शये॒ सूर्या॑य॒ पुन॑र्दाता॒मसु॑म॒द्येह भ॒द्रम् ॥
+उरूणसा᳓व् असुतृ᳓पाव् उदुम्बलौ᳓ यम᳓स्य दूतौ᳓ चरतो ज᳓नाँ अ᳓नु ।  
+ता᳓व् अस्म᳓भ्यं दृश᳓ये सू᳓र्याय पु᳓नर् दाताम् अ᳓सुम् अद्ये᳓ह᳓ भद्र᳓म् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -2125,12 +2125,12 @@ Die zwei breitnasigen Lebensräuber, die ..................., gehen als Yama´s 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 13. Broad-nosed, feeding on lives (? *asutṛ́p*), copper-colored, Yama's  
 two messengers go about after men (*jána*); let them give us back here  
 today excellent life (*ásu*), to see the sun.
 
-##### Notes
+**Notes**
 The corresponding verse in RV. (x. 14. 12) differs only by combining in  
 **a** *-tṛ́pā ud-* (p. *-tṛ́pāu: ud-*). TA. has the verse in vi. 3. 2: it  
 reads in **a** *-pāv ulumbalāú* ⌊which seems to answer phonetically to a  
@@ -2200,7 +2200,7 @@ Prayers for the attainment of the good region by the dead one.
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/154/01_soma_ekebhyaH.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - भाववृत्तं
@@ -2290,10 +2290,10 @@ tā́n ← sá- ~ tá- (pronoun)
 तांश् चिद् एवापि गच्छतात् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोम॒ एके॑भ्यःपवते घृ॒तमेक॒ उपा॑सते।  
-येभ्यो॒ मधु॑ प्र॒धाव॑ति॒ तांश्चि॑दे॒वापि॑ गच्छतात्॥
+सो᳓म ए᳓केभ्यः पवते घृत᳓म् ए᳓क उ᳓पासते ।  
+ये᳓भ्यो म᳓धु प्रधा᳓वति तां᳓श् चिद् एवा᳓पि गछतात् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2532,11 +2532,11 @@ Für die einen wird Soma geläutert, andere sitzen bei dem Schmalz. Für die der
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 14. Soma purifies itself for some; some wait upon (*upa-ās*) ghee; for  
 whom honey runs forward (?), unto them do thou go.
 
-##### Notes
+**Notes**
 The 'go' in these verses is *gachatāt*, imperative of remoter or after  
 action. The translation implies restoration in **c** of the RV. (x. 154.  
 1) reading *pradhā́vati*, of which our *pradhā́v* (p. *pra॰dhāú*) *ádhi*  
@@ -2608,7 +2608,7 @@ Den einen rieselt Somatrank, die andern lieben fette Kost; Auch sie, für die de
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/154/03_ye_yudhyante.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - भाववृत्तं
@@ -2701,10 +2701,10 @@ tā́n ← sá- ~ tá- (pronoun)
 तंश् चिद् एवापि गच्छतात् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये युध्य॑न्तेप्र॒धने॑षु॒ शूरा॑सो॒ ये तनू॒त्यजः॑।  
-ये वा॑ स॒हस्र॑दक्षिणा॒स्तांश्चि॑दे॒वापि॑ गच्छतात् ॥
+ये᳓ यु᳓ध्यन्ते प्रध᳓नेषु शू᳓रासो ये᳓ स्व᳙र् तनूत्य᳓जः ।  
+ये᳓ वा सह᳓स्रदक्षिणास् तां᳓ चिद् एवा᳓पि गछतात् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2972,12 +2972,12 @@ Die in den Kämpfen als Helden streiten, die ihr Leben opfern, oder die Tausend 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 17. They who fight in the contests (*pradhána*), who are  
 self-sacrificing (*tanūtyáj*) heroes, or who give thousand-fold  
 sacrificial gifts, unto them do thou go.
 
-##### Notes
+**Notes**
 The corresponding RV. verse (x. 154. 3) has no variant; TA. (in vi. 3.  
 2) has *tanuty* in **b**. Ppp. has the verse, in book xx., and reads for  
 **c**, *tās tvaṁ sahasradakṣiṇāḥ*, and in **d** *gachatām*.
@@ -3029,7 +3029,7 @@ Die kämpfen in so mancher Schlacht, ihr Leben lassen, Helden kühn, Die Opfer l
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/154/02_tapasA_ye.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - भाववृत्तं
@@ -3120,10 +3120,10 @@ tā́n ← sá- ~ tá- (pronoun)
 तपो॒ ये च॑क्रि॒रे म॒हत्ताँश्चि॑दे॒वापि॑ गच्छतात् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तप॑सा॒ येअ॑नाधृ॒ष्यास्तप॑सा॒ ये स्व᳡र्य॒युः।  
-तपो॒ ये च॑क्रि॒रे मह॒स्तांश्चि॑दे॒वापि॑गच्छतात् ॥
+त᳓पसा ये᳓ अनाधृष्या᳓स् त᳓पसा ये᳓ स्व᳙र् ययुः᳓ ।  
+त᳓पो ये᳓ चक्रिरे᳓ म᳓हस् तां᳓श् चिद् एवा᳓पि गछतात् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3378,11 +3378,11 @@ Die durch Kasteiung unbezwingbar waren, die durch Kasteiung zum Sonnenlicht gega
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 16. They who by fervor are unassailable, who by fervor have gone to  
 heaven (*svàr*), who made fervor their greatness, unto them do thou go.
 
-##### Notes
+**Notes**
 The corresponding RV. verse (x. 154. 2) has no variant; in TA. (vi. 3.  
 2), however, we find *gatā́s* for *yayús* in **b**, and *mahát* for  
 *máhas* in **c**: this latter reading the comm. appears to have in mind  
