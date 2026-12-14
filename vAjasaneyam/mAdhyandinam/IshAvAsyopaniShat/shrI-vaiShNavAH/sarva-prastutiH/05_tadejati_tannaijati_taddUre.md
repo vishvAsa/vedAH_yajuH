@@ -68,6 +68,13 @@ B.5
 नारायणः स्थितः (तै.ना.94) इति ।।
 </details>
 
+<details><summary>कूर-नारायणः (GPT 5.5 Th?)</summary>
+
+Mantra 5 - tad ejati tan naijati 110. The text again teaches the same wondrousness by another expression. 111. The mantra says: "It moves; it does not move. It is far; it is near. It is within all this; it is also outside all this." 112. The repeated instruction implies that teaching and hearing must be done again and again. 113. Thus it is heard: the teacher declared to Shaunaka that Brahma-knowledge by which one knows the imperishable Person. 114. "Truly" means in such a way that ignorance, doubt, and error are removed. 115. "He declared" means that one should teach clearly and repeatedly, after being asked again and again. 116. "It moves" means that the all-pervading Brahman seems to move, or seems swift. 117. "It does not move" means that in reality that very Brahman does not move. 118. "It is far and it is near" means that distance and nearness are predicated of the all-pervading one according to the difference between persons of demonic and divine disposition. 119. A tradition says: for those whose minds are turned away from Govinda and attached to sense objects, the supreme Brahman is farther than far. 120. For those whose minds are placed in Govinda, having renounced sense objects, it is to be known as near.
+
+121. The text states another marvel: that all-pervading Supreme Brahman is inside every object known by the means of knowledge. 122. That very same Brahman is, at that same time, outside everything. 123. Other things that are inside a house cannot at that time be outside, and things outside cannot be inside. 124. Thus there is a special wonder in Brahman. 125. Though "being inside" is not literally possible in atoms in the ordinary spatial sense, the expression is used because Brahman exists without obstruction, in an undivided relation to place. 126. The same qualification applies to His being outside. 127. This wonder is also stated in the Taittiriya tradition: Narayana stands pervading all this within and without.
+</details>
+
 
 <details><summary>श्रीरङ्गाचार्यः</summary>
 

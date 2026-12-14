@@ -47,6 +47,11 @@ B.9
 अज्ञानं विशन्ति । इव शब्दः तमसः इयत्ताया दुर्ग्रहत्वं द्योतयति ।।
 </details>
 
+<details><summary>कूर-नारायणः (GPT 5.5 Th?)</summary>
+
+Mantra 9 205. Having taught knowledge concerning the Supreme Self of manifold powers, together with auxiliaries such as karma-yoga, the text now speaks in three mantras. 206. It condemns those who rely only on karma and those who rely only on knowledge while abandoning the duties of their varna and ashrama. 207. It then states the attainment of the highest good. 208. The mantra says: "Into blind darkness enter those who worship ignorance; into still greater darkness, as it were, those who delight in knowledge." 209. This mantra is also recited in the Brhadaranyaka. 210. Those attached to enjoyment and power worship "ignorance." 211. Here "ignorance" means activity different from Vedic knowledge - merely karma, that is, karma devoid of knowledge. 212. A smriti says that karma is called "ignorance." 213. "Worship" means "practice." 214. "Blind darkness" means very deep darkness, that is, ignorance. 215. Or it means the hell inevitably connected with seeking the three worldly goals. 216. A shruti says that those foolish people who delight in inferior rites go again and again to old age and death. 217. "Those who delight in knowledge" means those attached only to knowledge after abandoning the karma appropriate to their own station. 218. They enter, as it were, darkness even greater than the blind darkness reached by those devoted only to karma. 219. The word "as it were" shows the excessiveness and difficulty of that darkness.
+</details>
+
 
 <details><summary>श्रीरङ्गाचार्यः</summary>
 

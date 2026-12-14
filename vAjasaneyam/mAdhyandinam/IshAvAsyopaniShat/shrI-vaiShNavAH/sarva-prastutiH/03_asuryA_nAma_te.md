@@ -54,6 +54,11 @@ B.3
 नारकलोकान्निरन्तरं गच्छन्ति इत्यर्थः ।।
 </details>
 
+<details><summary>कूर-नारायणः (GPT 5.5 Th?)</summary>
+
+Mantra 3 - asurya nama te lokah 72. By the first two mantras, the three realities and the performance of action as auxiliary to knowledge have been taught. 73. The teacher now teaches that those of demonic nature are slayers of the self and fall into hell. 74. Such people abandon scriptural injunctions, perform sacrifices and other actions for selfish purposes, and also practice prohibited acts. 75. The mantra says: "Those worlds are called asurya, covered by blind darkness; to them go, after death, all those people who slay the self." 76. "Asurya" means belonging to asuras, extremely dreadful. 77. "Called" indicates that scripture is well known to teach that there are worlds called hells, to be experienced by those of asuric nature. 78. "Covered by blind darkness" means covered by intensely deep darkness. 79. The sense is that they are devoid of any occasion for light, that is, knowledge. 80. "Whoever they are" means gods, human beings, Brahmanas, Kshatriyas, or others. 81. "Self-slayers" are those devoid of Brahman-knowledge, as taught by the passage, "If one knows Brahman as non-being, he becomes non-being." 82. They are devoted to desire-prompted and prohibited works. 83. "People" means beings subject to birth, wandering in samsara. 84. After death, having departed from the body, they go toward those worlds. 85. The meaning is that they repeatedly go to hells known by names such as earthly, atmospheric, heavenly, and Raurava.
+</details>
+
 
 <details><summary>श्रीरङ्गाचार्यः</summary>
 

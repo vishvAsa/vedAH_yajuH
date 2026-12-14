@@ -47,6 +47,13 @@ B.15
 (वेद उपासते इत्यादि परयोजनापूर्वकम् उपासनमन्त्रप्रतिपादनम्)
 </details>
 
+<details><summary>कूर-नारायणः (GPT 5.5 Th?)</summary>
+
+Mantra 15 - hiranmayena patrena 281. Having thus taught devotion to the Lord together with its auxiliaries, the text now teaches two mantras to be contemplated by one established in that devotion. 282. The mantra says: "The face of Truth is covered by a golden vessel. O Pushan, remove it for the vision of the one whose dharma is truth." 283. "Pushan" means the inner controller of the sun. 284. This is because the Shatapatha shruti begins, "He who stands in the sun," and says, "He who rules the sun from within." 285. Or, by the direct sense, Pushan means the one whose nature is to nourish those who depend on Him. 286. This is allowed by the sutra, "Jaimini says direct worship also is not contradictory." 287. "Truth" means the individual self, free from alteration of its essential nature. 288. The word "truth" is also used of the jiva in passages such as "truth and untruth" and "it became truth." 289. "Its face" means the mind. 290. The mind resembles a face because it supports many senses. 291. "By a golden vessel" means by a desirable group of objects resembling gold.
+
+292. That covering obstructs the mental movement directed toward the Supreme Self. 293. The sense is: the movement of the mind toward the Supreme Self hidden in the heart is obstructed. 294. Therefore the prayer means: remove the concealment of that mind, which is like the face of the jiva, and make it fit to be the ruler of the senses. 295. "For truth-dharma" means: for the vision that is an attribute of the true jiva. 296. The sense is: for the sake of seeing You.
+</details>
+
 
 <details><summary>श्रीरङ्गाचार्यः</summary>
 

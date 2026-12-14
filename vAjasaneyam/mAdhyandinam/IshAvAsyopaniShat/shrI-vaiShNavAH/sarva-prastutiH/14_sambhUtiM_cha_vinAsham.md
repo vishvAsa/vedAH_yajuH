@@ -45,6 +45,11 @@ B.14
 तथा सति मृत्युतरणामृतत्वप्राप्तिरूपफलवचनानौचित्यात् इति ।।
 </details>
 
+<details><summary>कूर-नारायणः (GPT 5.5 Th?)</summary>
+
+Mantra 14 271. The text now explains what was generally stated by "different." 272. The mantra says: "Becoming and destruction - he who knows both together crosses death through destruction and attains immortality through becoming." 273. "Becoming" means the Brahman-experience that has the form of samadhi. 274. "Destruction" means the giving up of things opposed to yoga. 275. The knower who knows both together in the relation of principal and accessory crosses death through destruction. 276. That is: through practicing the yoga-auxiliary consisting in the cessation of what must be abandoned, he removes sin opposed to samadhi. 277. Through the completed becoming, he attains immortality. 278. The meaning is that he attains the Supreme Brahman through becoming. 279. Shankara's explanation that "becoming" and "destruction" mean worship of Hiranayagarbha and worship of the unmanifest prakrti at dissolution is not appropriate here. 280. The reason is that the fruit taught here is crossing death and attaining immortality.
+</details>
+
 
 <details><summary>श्रीरङ्गाचार्यः</summary>
 

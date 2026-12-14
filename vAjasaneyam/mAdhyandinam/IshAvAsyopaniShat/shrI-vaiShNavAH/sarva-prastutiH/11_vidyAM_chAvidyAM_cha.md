@@ -69,6 +69,13 @@ B.11
 इत्यादीन्युपबृम्हणशतानि सुसङ्गतानि भवेयुः ।।
 </details>
 
+<details><summary>कूर-नारायणः (GPT 5.5 Th?)</summary>
+
+Mantra 11 233. The text now explains the means to liberation stated generally by the word "different." 234. The mantra says: "Knowledge and ignorance - he who knows both together crosses death through ignorance and attains immortality through knowledge." 235. In the earlier mantra "doing works here," karma-yoga was said to produce devotion to the Supreme through direct realization of the inner self. 236. Here the text says that the obligatory and occasional duties performed day after day by the knower devoted to bhakti-yoga strengthen devotion by exhausting karma. 237. This is so without the knower entirely abandoning the karma-yoga previously taught. 238. Because of the natural force of the word "together," this is not repetition. 239. "Knowledge" means Brahman-meditation, taught by "All this is to be clothed by the Lord" and the following passages. 240. "Ignorance" means action, which is an auxiliary to that knowledge. 241. One should know both together as principal and accessory, to be practiced together. 242. Through ignorance, that is, through action enjoined as auxiliary to knowledge, one crosses death.
+
+243. "Death" means past karma in the form of merit and demerit, which obstructs the attainment of knowledge. 244. "Crosses" means completely destroys it. 245. Through knowledge, meaning meditation on the Supreme Self, one attains immortality, liberation. 246. "Crossing death" refers to crossing what opposes the means. 247. "Attaining immortality" refers to release from all sins that oppose the attainment of Brahman, the goal. 248. Tradition illustrates this with Janaka: "Though established in Brahman-knowledge, he performed many sacrifices, relying on knowledge, in order to cross death through ignorance." 249. Janaka was a possessor of Brahman-knowledge produced by hearing scripture. 250. He rested upon Brahman-knowledge in the form of meditation, not as a fruit already possessed. 251. That is, he desired the arising of bhakti-yoga. 252. "Death" means the old mass of karma opposed to the arising of devotion. 253. Through ignorance, that is, karma as an auxiliary to knowledge, he performed many sacrifices such as Jyotishtoma in order to cross it, that is, to remove it completely. 254. This is like the usage "he cooks rice," where the action is named through its result. Mantras 12-14 - samadhi and removal of obstacles
+</details>
+
 
 <details><summary>श्रीरङ्गाचार्यः</summary>
 

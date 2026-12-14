@@ -44,6 +44,11 @@ B.12
 "रताः, ते ततो भूय इव- बहुतरमिव तमः प्रविशन्तीत्यर्थः ।। "
 </details>
 
+<details><summary>कूर-नारायणः (GPT 5.5 Th?)</summary>
+
+Mantra 12 255. Having taught that the completion of samadhi is accomplished by obligatory and occasional karma, the text now says, through three mantras, that it is also accomplished by the yoga-auxiliary consisting in abstention from what is prohibited. 256. First, as before, it criticizes each when taken alone. 257. The mantra says: "Into blind darkness enter those who worship non-becoming; into still greater darkness, as it were, those who delight in becoming." 258. In texts such as "I shall come to Brahman" and "I shall come to Brahma-loka," "becoming" is used for attaining Brahman. 259. Here, however, "becoming" means samadhi. 260. "Non-becoming" means abstention from what is prohibited, an auxiliary to samadhi. 261. This is clear because the following mantra uses "destruction" in place of "non-becoming." 262. Thus, those who, by force of scriptural command, worship only non-becoming - the cessation of things opposed to yoga such as pride, hypocrisy, violence, and stealing - are devoted merely to abstention. 263. They enter blind darkness, as before. 264. Those who delight only in becoming, that is, samadhi, enter, as it were, darkness still greater than that.
+</details>
+
 
 <details><summary>श्रीरङ्गाचार्यः</summary>
 

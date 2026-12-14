@@ -34,6 +34,13 @@ B.13
 लिडुत्तमः पूर्ववत् । स्पटमवशिष्टम् ।।
 </details>
 
+<details><summary>कूर-नारायणः (GPT 5.5 Th?)</summary>
+
+Mantra 13 265. What, then, is the means to liberation?
+
+266. The text says: "Different, indeed, they say, is what comes from becoming; different, they say, is what comes from non-becoming. Thus have we heard from the wise, who explained it to us." 267. "From becoming" means from samadhi. 268. "From non-becoming" means from the cessation of what opposes yoga. 269. The Upanishads say that the means to liberation is different from mere becoming and mere non-becoming when each is taken alone. 270. The established meaning is as before; what remains is clear.
+</details>
+
 
 <details><summary>श्रीरङ्गाचार्यः</summary>
 

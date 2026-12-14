@@ -44,6 +44,11 @@ B.10
 लिडुत्तमस्योपपत्तेः इत्याहुः ।।
 </details>
 
+<details><summary>कूर-नारायणः (GPT 5.5 Th?)</summary>
+
+Mantra 10 220. What, then, is the means to liberation? 221. The text answers: "Different, indeed, they say, is what comes through knowledge; different, they say, is what comes through ignorance. Thus have we heard from the wise, who explained it to us." 222. In "through knowledge," the instrumental has the sense of an ablative, "from knowledge." 223. Otherwise the word "different" would not connect properly, and this is also required by the following mantra. 224. Thus the Upanishads say that the means to liberation is different from knowledge when knowledge lacks karma as its support. 225. "Through ignorance" means "from ignorance," that is, from karma devoid of Brahman-knowledge. 226. The Upanishads say that the means to liberation is indeed different from such karma. 227. To show that this meaning is established by the ancient stream of tradition, the text says, "Thus have we heard." 228. Those earlier teachers explained that means to liberation to us, who had duly approached them with prostration and the other requirements. 229. "Of the wise" means the statement of intelligent persons devoted to meditation on the Supreme Self. 230. Or the genitive "of the wise" may have the force of an ablative: "from the wise." 231. "Thus have we heard" means: we have heard it in this form. 232. If it is objected that the first person "we have heard" is unsuitable where the object is remote, the answer is this: because Brahman-knowledge is hard to fathom, the first person expresses that we have not grasped it exhaustively.
+</details>
+
 
 <details><summary>श्रीरङ्गाचार्यः</summary>
 

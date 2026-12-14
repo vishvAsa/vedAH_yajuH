@@ -42,6 +42,11 @@ B.6
 विजुगुप्सते - कुतश्चिदपि न बीभत्सते स्वात्मविभूतिन्यायात् क्वचिदपि निन्दां न करोतीति भावः ।
 </details>
 
+<details><summary>कूर-नारायणः (GPT 5.5 Th?)</summary>
+
+Mantra 6 - yas tu sarvani bhutani 128. Having taught that everything has Brahman as its Self, the text now states the worldly benefit for one who meditates on the whole universe as having Brahman as its Self. 129. The mantra says: "But he who sees all beings in the Self alone, and the Self in all beings - because of that he does not shrink away." 130. The person qualified for knowledge of the Supreme Self sees, that is, meditates on, all beings from Brahma down to grass as woven into the Supreme Self alone. 131. The force of "alone" is that, though they appear to be supported by earth and other things, through those very supports they are truly established in the Supreme Self. 132. The word "but" indicates the special greatness of the person qualified for this teaching. 133. Further, he sees the Self, the Supreme Self, in all beings. 134. This statement concerns pervasion alone. 135. The reason is that the Supreme Person has no other support. 136. The relative pronoun "he who" requires the implied correlative "he." 137. Thus "he" means the knower of the kind described. 138. "Because of that" has the force of "in those beings," the ablative being used in the sense of a locative. 139. Having seen all beings as having Brahman as their Self, he does not feel disgust toward anything. 140. The sense is that, by analogy with his own self, he does not despise anything.
+</details>
+
 
 <details><summary>श्रीरङ्गाचार्यः</summary>
 
