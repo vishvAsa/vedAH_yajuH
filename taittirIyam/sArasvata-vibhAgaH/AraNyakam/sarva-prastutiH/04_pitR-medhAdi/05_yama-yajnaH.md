@@ -1718,6 +1718,14 @@ Sing the pleasant-hearing modes for Yama, who is a king not to be checked, who h
 </details>
 
 </div>
+<details><summary>सायणोक्त-विनियोगः</summary>
+
+**कल्पः** - 
+
+> "'यमो दधारेत्य्' अनुवाक-शेषेण हविर् उद्-हरन्ति"
+
+इति। तत्र प्रथमाम् आह -
+</details>
 
 <div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/04_pitR-medhAdi/05_yama-yajnaH/05_yamo_dAdhAra.md">
 
@@ -1764,12 +1772,6 @@ Yama has held the earth; Yama has held all this world; all this exists for Yama 
 </details>
 
 <details><summary>सायण-टीका</summary>
-
-**कल्पः** - 
-
-> "यमो दधारेत्य्' अनुवाक-शेषेण हविर् उद्-हरन्ति"
-
-इति। तत्र प्रथमाम् आह -
 
 पृथिवीं सर्वां यमो दधार धृतवान्।  
 तथा विश्वं सर्वम् इदं जगद् यमो धृतवान्।  
