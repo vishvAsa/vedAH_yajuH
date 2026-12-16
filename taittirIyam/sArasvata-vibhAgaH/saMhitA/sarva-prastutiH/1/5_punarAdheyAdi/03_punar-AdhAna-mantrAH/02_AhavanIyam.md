@@ -64,6 +64,24 @@ The bull discerneth the heaven.
 
 अन्य आहुः - **अस्याग्नेः सुवः** आदित्यात्मिका **रोचना** दीप्तिः प्राणादुदयात् **अपानती** अस्तं गच्छन्ती **अन्तः** द्यावापृथिव्योर् मध्ये **चरति** । महत्यन्तरिक्षे सीदति । व्यख्यत् प्रकाशयति च द्यावापृथिव्यौ । एवं महानुभावं त्वामादधामीति ॥
 </details>
+<details><summary>शठकोपः (En)</summary>
+
+अस्य प्राणादपानत्यन्तश्चरति रोचना।  
+व्यख्यन् महिषः सुवः॥  
+asya prANAt apAnatyanta: carati rocanA ।  
+vyakhyan mahisha: suva: ॥ 4 ॥  
+Meaning:  
+
+His (sUryan’s) lustre spreads from morning to evening, in between the earth and the sky and moves inside and out through the vital airs and invigorates as a lifegiver by ( Bhumi) Devi's grace. He reveals the great world of svargam for those dear to Him.
+
+Comments: The world perceptible to human kind is dividable into three spheres:- Earth, space and sky.
+
+A form of Fire (agni) is recognized in each of the spheres. His names are Agni in this world, Vaayu in the intermediary space/world and sUryan in the sky/ AkASam. When contemplated together, one universal fire principle emerges as PrajApati (the Lord of Progeny). Agni, Vaayu and sUrya come from this totality, PrajApati. The chAndogya mantrams (4.17.1-3) attest to the origin of the three (Agni, Vaayu and sUryan): “The Lord of progeny, for the sake of the world, entered into meditation (dhyAna). From the heat (born of His thought) the essence of the three worlds/spheres sprang forth. From Earth came Fire, from space, wind and from the sky came the Sun”. The above BhU sUkta mantram refers to this relationships among the three spheres and the Lord of Progeny, the Lord of all.
+
+SrI BhUmi devi tAyAr and SrI Oppiliappan in sUrya prabhai Thanks: www.oppiliappan.org
+
+</details>
+
 </details>
 
 _______
@@ -124,9 +142,11 @@ that good arrangement of yours, O Agni, we rekindle you again.
 - य᳓त्
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - क्रुद्धः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- परा-उव᳓प (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१)
 - मन्यु᳓ना
 - य᳓त्
 - अ᳓वर्त्या
+- सु-क᳓ल्पम् (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
 - अग्ने
 - त᳓त्
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
@@ -163,6 +183,21 @@ that good arrangement of yours, O Agni, we rekindle you again.
 
 **मन्युना** शोकेन परीतो ऽहम् **अवर्त्या** दारिद्र्येण पाप्मना वा यत्त्वां **परोवप** विनाशितवान् हे अग्ने तदपि तव प्रसादात् सुकल्पं शोभनकृतिकमेव भवति । 'आद्युदात्तं द्व्यच्छन्दसि' इत्युत्तरपदाद्युदात्तत्वम् । 'युष्मदस्मदोर्ङसि' इति तवशब्द आद्युदात्तः । अतस्त्वां पूर्ववदेवोद्दीपयामसि उद्वपामः । 'इदन्तो मसि' ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+यत्त्वा क्रुद्धः परो वपमन्युना यदवर्त्या।  
+सुकल्पमग्ने तत्तव पुनस्त्वोद्दीपयामसि॥  
+yattvA kruddha: paro vapa manyunA yadavartyA ।  
+sukalpamagne tat tava punastvoddIpayAmasi ॥ 5 ॥  
+Meaning:  
+
+Oh sUrya! Out of the extreme anger (fury) born out of my enmity/poverty, I might have slipped in my ArAdhanam for You. Oh fire god! By your industriousness/entrepreneurship, You sow the seed and pour water for the Earth to grow! (agnerApa: adbhya: prthivI - taittirIyopanishad). From now, I vow to eulogize You in a way that will please You. Please accept our worship as well done, accept it and please be more effulgent again! (according to scriptures, the sun's brilliance is transferred to the fire from the evening twilight to the morning twilight-hence the sun is fire! Supporting kAlidAsa's words in the first verse of the fourth canto of raghuvamSa - dinAnte nihitam teja: savitrA hutASana:)
+
+Comments: The usage of the powerful word “manyu” in this mantram reminds us of the upAkarmA, where we do the “kAmokArshIt manyorakArshIt” mantra japam to seek pardon for our many trespasses.
+
+</details>
+
 </details>
 
 </div>
@@ -225,4 +260,18 @@ And the Vasus gathered together.
 
 **ते** तव **मन्युपरोप्तस्य** मन्युना हेतुना मयोद्वासितस्य । 'तृतीया कर्मणि' इति पूर्वपदप्रकृतिस्वरत्वम् । **यत्** तेजः **पृथिवीम् अनुदध्वसे** ध्वस्तं पृथिवीम् अनुप्रविश्य वा नष्टं बभूव **तदादित्या विश्वे देवा वसवश्च समाभरन्** समाभरन्तु । 'हृग्रहोः' इति भत्वम् ॥
 </details>
+<details><summary>शठकोपः (En)</summary>
+
+यत्ते मन्युपरोप्तस्य पृथिवीमनु दध्वसे।  
+आदित्या विश्वे तद्देवाः वसवश्च समाभरन्॥  
+yat te manyuparoptasya prthivImanu dadhvase ।  
+AdityA viSve taddevA: vasavaSca samAbharan ॥ 6 ॥  
+Meaning:  
+
+Because of your anger from which emanated the earth and grew, May you sustain it! May the vasus, rudrAs, AdityAs and ViSvadevAs come together and take the collective responsibility to return to me my bhagavat bhakti that I threw away on ground because of my anger!
+
+Comments: After paying tribute to the power of sankalpa Sakti of the Lord to create and next protect what was created, the sAdhakan begs for the restoration of bhagavat bhakti, which he discarded in anger. He repents now and seeks the help of the ashTa vasus, ekAdaSa rudrAs, the twelve AdityAs and the universal gods (viSva devA-s) for the restoration of that lost bhakti.
+
+</details>
+
 </details>

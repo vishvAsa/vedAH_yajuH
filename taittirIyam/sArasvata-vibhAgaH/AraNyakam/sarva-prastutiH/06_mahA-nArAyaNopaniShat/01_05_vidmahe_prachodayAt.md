@@ -435,6 +435,25 @@ May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
 
 नरशरीराणामुपादानरूपाण्यन्नादिपञ्चभूतानि नारशब्देनोच्यन्ते। तेषु भूतेषु या आपो मुख्यास्ता अयनमाधारो यस्य विष्णोः सोऽयं नारायणः। समुद्रजलशायीत्यर्थः। तथा च स्मर्यते--- "आपो नारा इति प्रोक्ता आपो वै नरसूनवः। अयनं तस्य ताः प्रोक्तास्तेन नारायणः स्मृतः" इति स च कृष्णावतारे वसुदेवस्य पुत्रत्वाद्वासुदेवः। स च स्वकीयेन वास्तवेन परब्रह्मरूपेण व्यापित्वाद्विष्णुः। ता एता गायत्र्यश्चित्तशुद्ध्यर्थ ध्यानपुरःसरं जपितव्याः।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+ओं नारायणाय विद्महे वासुदेवाय धीमहि।  
+तन्नो विष्णुः प्रचोदयात्॥  
+[[P31]] om nArAyaNAya vidmahe vAsudevAya dhImahi ।  
+tanno vishNu: pracodayAt ॥ 14 ॥  
+
+‘Meditate on SrIman nArAyaNan alone’
+
+Meaning:  
+
+May we meditate on SrIman nArAyaNan alone! For accomplishing that, let us position Lord Vaasudevan in our minds. He is free from all blemishes (amalan) and nirmalan (untouched by the dosham through contact with vastus with dosham). May this all pervading Lord invigorate us to travel by sanmArgam to His supreme abode!
+
+Comments: This is the celebrated VishNu gAyatrI mantram. All the three vyApaka mantrams of the Lord are integrated here: ashTAkshari, dvadaSAkshari and shaTakshari.
+
+SrImate nArAyaNAya nama: dAsan, Oppiliappan Koil VaradAchAri Sadagopan
+
+</details>
 </details>
 
 </div>
