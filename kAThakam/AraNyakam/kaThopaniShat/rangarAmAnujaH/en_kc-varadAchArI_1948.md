@@ -5,11 +5,15 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/upaniShat/kaThopaniShat_ranga-rAmAnuja-bhAShyam_kc-varadAchArI_1948.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): contextual proofread (latin); hyphenate only Sanskrit prose/ślokas; split/interleave into individual Upaniṣad/section pages where applicable.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): contextual proofread (latin); hyphenate only Sanskrit prose/ślokas; split/interleave into individual Upaniṣad/section pages where applicable.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 SRI VENKATESVARA ORIENTAL SERIES No. 15
 EDITOR:-Prof. P. V. RAMANUJASWAMI, MA.

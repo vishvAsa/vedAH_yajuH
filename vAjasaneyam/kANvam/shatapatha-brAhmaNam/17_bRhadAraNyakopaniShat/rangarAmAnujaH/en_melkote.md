@@ -5,11 +5,15 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/upaniShat/Brihadaranyaka_Upanishad_Bhashya_Skt-Eng.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Devanāgarī+English proofread, Sanskrit hyphenation, and splitting/interleaving into 03-01..08-02.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Devanāgarī+English proofread, Sanskrit hyphenation, and splitting/interleaving into 03-01..08-02.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 NYPL RESEARCH LIBRARIES
 
