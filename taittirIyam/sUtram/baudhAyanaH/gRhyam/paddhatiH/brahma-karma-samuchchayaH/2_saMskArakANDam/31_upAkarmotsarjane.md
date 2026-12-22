@@ -417,7 +417,7 @@ title = "३१ उपाकर्मोत्सर्जने"
 इति भूमिमभिमन्त्र्य, 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_06/05_sahasraparamA_devI.md">
-सह᳓स्र-परमा देवी᳓  
+सहस्र-प᳓रमा देवी᳓  
 शत᳓-मूला शता᳓ङ्कुरा ।  
 स᳓र्वँ **हरतु** मे पाप᳓न्  
 दू᳓र्वा दुस्-स्वप्न-**ना᳓शिनी** ॥

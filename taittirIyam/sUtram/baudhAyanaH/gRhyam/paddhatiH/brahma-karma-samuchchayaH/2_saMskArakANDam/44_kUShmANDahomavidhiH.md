@@ -643,8 +643,8 @@ title = "४४ कूष्माण्डहोमविधिः"
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ४५(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/02_svAdhyAya-brAhmaNAdi/03-06_kUShmANDa-homa-mantrAH">
 <details open><summary>विश्वास-प्रस्तुतिः - ४५ भूमिर्माताऽदितिर्नो (2/21 व्यत्यस्त-स्वराः)</summary>
 
-भू᳓मिर्माता᳓ऽदितिर्नो जनि᳓त्रं भ्रा᳓तान्त᳓रिक्षमभि᳓शस्त [[एनः|ए᳓नः]] ।  
-द्यौ᳓र्नः पिता᳓ पितृया᳓च्छं᳓ भवासि जामि᳓ मित्वा᳓ मा᳓ [[विवित्सि|वि᳓वित्सि]] लोका᳓त् ।
+भू᳓मिर्माता᳓ऽदितिर्नो जनि᳓त्रं भ्रा᳓तान्त᳓रिक्षमभि᳓शस्त ए᳓नः ।  
+द्यौ᳓र्नः पिता᳓ पितृया᳓च्छं᳓ भवासि जामि᳓ मित्वा᳓ मा᳓ वि᳓वित्सि लोका᳓त् ।
 </details>
 </div>
 
