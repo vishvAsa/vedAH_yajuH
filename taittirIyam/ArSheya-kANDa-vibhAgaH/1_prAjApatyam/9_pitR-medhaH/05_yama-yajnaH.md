@@ -105,7 +105,7 @@ May well-known Yama come by pleasant-minded protections, may Yami (wife of Yama)
 - सु-प्रय᳓ते (मूले सुप्र॒यते॑ छान्दसः स्वरव्यत्ययः; सूपमानात् क्तः पा॰ ६.२.१४५ तु सु-प्रयते᳓, *MW*)
 - ह (अनुदात्तम्, पा॰ ८.१.१८, *TS*-61, *RV*-184, *AV*-70, *SB-K*-3779, *VS-K*-11, *KS*-25, *MS*-176; हशब्दः पादपूरणः)
 - बर्हि᳓षि (*TS*-12/75, *RV*-44/137, *TB*-4/53, *AV*-14/41, *SB-M*-7/75, *SB-K*-4/65, *VS-M*-6/16, *VS-K*-4/24, *KS*-0/13, *MS*-4/86)
-- ऊ᳓र्जाय (*TS*-0/80, *RV*-0/47, *TB*-0/16, *TK*-0/1, *AV*-0/32, *SB-M*-0/42, *SB-K*-0/46, *VS-M*-0/3, *VS-K*-0/8, *KS*-0/22, *MS*-0/73, ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, उणादिप्रत्ययस्वरः)
+- ऊ᳓र्जाय (*TS*-0/80, *RV*-0/47, *TB*-0/16, *TK*-0/1, *AV*-0/32, *SB-M*-0/42, *SB-K*-0/46, *VS-M*-0/3, *VS-K*-0/8, *KS*-0/22, *MS*-0/73)
 - जात्यै → **जा᳓त्यै** (*SB-M*-0/1, जन् + क्तिन् पा॰ ३.३.९४, ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७; भास्करः "जननाय प्रजात्यै", तुल्यम् *TS*-8, *TB*-9/11 प्र᳓जात्यै)
 - म᳓म (*TS*-28/565, *RV*-74/1308, *TB*-4/114, *AV*-75/1252, *SB-M*-46/723, *SB-K*-56/728, *VS-M*-11/127, *VS-K*-9/178, *KS*-10/242, *MS*-19/641)
 - शत्रु-ह᳓त्यै (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९; श᳓त्रु (*MW*))
@@ -1720,6 +1720,14 @@ Sing the pleasant-hearing modes for Yama, who is a king not to be checked, who h
 </details>
 
 </div>
+<details><summary>सायणोक्त-विनियोगः</summary>
+
+**कल्पः** - 
+
+> "'यमो दधारेत्य्' अनुवाक-शेषेण हविर् उद्-हरन्ति"
+
+इति। तत्र प्रथमाम् आह -
+</details>
 
 <div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/04_pitR-medhAdi/05_yama-yajnaH/05_yamo_dAdhAra.md">
 
@@ -1766,12 +1774,6 @@ Yama has held the earth; Yama has held all this world; all this exists for Yama 
 </details>
 
 <details><summary>सायण-टीका</summary>
-
-**कल्पः** - 
-
-> "यमो दधारेत्य्' अनुवाक-शेषेण हविर् उद्-हरन्ति"
-
-इति। तत्र प्रथमाम् आह -
 
 पृथिवीं सर्वां यमो दधार धृतवान्।  
 तथा विश्वं सर्वम् इदं जगद् यमो धृतवान्।  

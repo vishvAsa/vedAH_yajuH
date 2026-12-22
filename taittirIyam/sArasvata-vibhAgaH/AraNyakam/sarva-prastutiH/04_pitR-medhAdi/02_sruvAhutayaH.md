@@ -216,7 +216,7 @@ Hail for him who says his fame to the gods!
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- अभिला᳓लपते (प्रत्ययस्वरः पा॰ ३.१.३, फि॰ १.१)
+- अभिला᳓लपते (मूल-पाठः)
 - स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 
@@ -245,7 +245,7 @@ Hail for him who says his bad deeds to the gods!
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- अपला᳓लपते (प्रत्ययस्वरः पा॰ ३.१.३, फि॰ १.१)
+- अपला᳓लपते (मूल-पाठः)
 - स्वा᳓हा (*TS*-875, *RV*-19, *TB*-219, *TK*-63, *SB-K*-444, *VS-K*-498, *KS*-116, *MS*-536)
 </details>
 

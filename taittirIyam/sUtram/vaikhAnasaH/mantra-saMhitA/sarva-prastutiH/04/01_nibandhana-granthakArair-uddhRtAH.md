@@ -21143,7 +21143,7 @@ Mach, o Gebetsherr, glanzbegabt den, welcher dir den Soma bringt, Kakschivat, ih
 
 - श᳓रीरम् (*TS*, *RV*, *TB*, *TK*, *AV*, *SB-M*, *SB-K*, *VS-M*, *KS*, *MS*)
 - मे (अनुदात्तम्, पा॰ ८.१.१८, *TS*, *RV*, *AV*, *SB-K*, *VS-K*, *KS*, *MS*)
-- वि᳓चर्षणम् (*TS*, *RV*, ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, उणादिप्रत्ययस्वरः)
+- वि᳓चर्षणम् (*TS*, *RV*)
 - जिह्वा᳓ (*TS*, *RV*, *TB*, *TK*, *AV*, *SB-M*, *SB-K*, *VS-M*, *VS-K*, *KS*, *MS*)
 - मे (अनुदात्तम्, पा॰ ८.१.१८, *TS*, *RV*, *AV*, *SB-K*, *VS-K*, *KS*, *MS*)
 - म᳓धुमत्तमा (*TS*, *RV*, *AV*, *KS*, *MS*, तमप्/तरप् अनुदात्तौ सुप्पितौ पा॰ ३.१.४)

@@ -150,7 +150,7 @@ SrImate nArAyaNAya nama: dAsan, Oppiliappan Koil VaradAchAri Sadagopan
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- धनुर्धरा᳓यै (फिषोऽन्त उदात्तः फि॰ १.१)
+- धनुर्धरा᳓यै (मूल-पाठः)
 - वित् (*TB*, *KS*, *MS*)
 - म᳓हे (*MS*)
 - सर्व (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*, *RV*, *TB*, *TK*, *AV*, *SB-M*, *SB-K*, *VS-M*, *VS-K*, *KS*, *MS*)
