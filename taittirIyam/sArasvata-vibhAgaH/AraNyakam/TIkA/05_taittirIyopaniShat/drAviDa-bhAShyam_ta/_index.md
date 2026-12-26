@@ -1,6 +1,6 @@
 +++
-title = "+தைத்திரீயோபநிஷத் த்ராவிட பாஷ்யம் (Taittirīyopaniṣad Drāviḍa Bhāṣyam)"
-author = "த்ராவிட பாஷ்யகாரர்"
+title = "+तैत्तिरीयोबनिषत् त्राविड भाष्यम् (Taittirīyopaniṣad Drāviḍa Bhāṣyam)"
+author = "त्राविड पाष्यगारर्"
 unicode_script = "devanagari"
 text_extraction_tools = ["drive 20261223"]
 +++
@@ -18,4 +18,4 @@ Paid-LLM proofreading pending (do not treat as fully proofread).
 Remove this block only when the pending pass is completed.
 </details>
 
-தைத்திரீயோபநிஷத்தின் சீக்ஷாவல்லி, ஆனந்தவல்லி, பிருகுவல்லி மற்றும் நாராயணவல்லி (மஹாநாராயணோபநிஷத்) ஆகியவற்றிற்குரிய தமிழ் த்ராவிட பாஷ்யம்.
+तैत्तिरीयोबनिषत्तिऩ् सीक्षावल्लि, आऩन्दवल्लि, पिरुगुवल्लि मऱ्ऱुम् नारायणवल्लि (महानारायणोबनिषत्) आगियवऱ्ऱिऱ्कुरिय तमिऴ् त्राविड भाष्यम्.

@@ -1,6 +1,6 @@
 +++
-title = "+ப்ருஹதாரண்யகோபநிஷத் த்ராவிட பாஷ்யம் (Bṛhadāraṇyakopaniṣad Drāviḍa Bhāṣyam)"
-author = "த்ராவிட பாஷ்யகாரர்"
+title = "+प्रुहदारण्यगोबनिषत् त्राविड भाष्यम् (Bṛhadāraṇyakopaniṣad Drāviḍa Bhāṣyam)"
+author = "त्राविड पाष्यगारर्"
 unicode_script = "devanagari"
 text_extraction_tools = ["drive 20261225"]
 +++
@@ -18,4 +18,4 @@ Paid-LLM proofreading pending (do not treat as fully proofread).
 Remove this block only when the pending pass is completed.
 </details>
 
-சுக்ல யஜுர்வேத வாஜஸநேய காண்வ சாகையைச் சேர்ந்த ப்ருஹதாரண்யகோபநிஷத்திற்கான தமிழ் த்ராவிட பாஷ்யம் (அத்யாயங்கள் 3–8).
+शुक्ल यजुर्वेद वाजसनेय काण्व शाखैयैच् चेर्न्द प्रुहदारण्यगोबनिषत्तिऱ्काऩ तमिऴ् त्राविड भाष्यम् (अत्यायङ्गळ् 3–8).

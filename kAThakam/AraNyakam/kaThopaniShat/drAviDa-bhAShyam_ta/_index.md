@@ -1,6 +1,6 @@
 +++
-title = "+கடோபநிஷத் வ்யாக்யானம் (Kaṭhopaniṣad Vyākhyānam — Tamil)"
-author = "ஸ்ரீவைஷ்ணவ உரையாசிரியர்"
+title = "+कडोबनिषत् व्याक्याऩम् (Kaṭhopaniṣad Vyākhyānam — Tamil)"
+author = "श्रीवैष्णव उरैयासिरियर्"
 unicode_script = "devanagari"
 text_extraction_tools = ["drive 20261223"]
 +++
@@ -18,4 +18,4 @@ Paid-LLM proofreading pending (do not treat as fully proofread).
 Remove this block only when the pending pass is completed.
 </details>
 
-கடோபநிஷத்தின் இரண்டு அத்யாயங்களுக்குரிய தமிழ் உரை.
+कडोबनिषत्तिऩ् इरण्डु अत्यायङ्गळुक्कुरिय तमिऴ् उरै.
