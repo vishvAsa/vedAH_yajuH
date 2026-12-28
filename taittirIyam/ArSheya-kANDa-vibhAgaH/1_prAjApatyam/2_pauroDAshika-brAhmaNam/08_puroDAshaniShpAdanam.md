@@ -31,6 +31,11 @@ He says, 'With the hands of Pūṣan,'
 "दे॒वस्य॑ त्वा सवि॒तुᳶ प्र॑स॒व" इत्या॑ह॒ प्रसू॑त्यै ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+देव᳓स्य । त्वा । सवितुः᳓ । प्र-सवः᳓ । इ᳓ति । आह । प्र᳓-सूत्यै ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 व्याचष्टे- “देवस्य त्वा सवितुः प्रसव इत्याह प्रसूत्यै।" 
@@ -1318,6 +1323,11 @@ He says, 'O Agni, protect the oblation,' for protection.
 <details><summary>मूलम्</summary>
 
 "अग्ने॑ ह॒व्यँ र॑क्ष॒स्वे"त्या॑ह॒ गुप्त्यै॑ ॥34॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अ᳓ग्ने । हव्य᳓म् । रक्षस्व । इ᳓ति । आह । गु᳓प्त्यै ।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

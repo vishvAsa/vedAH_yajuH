@@ -25,6 +25,11 @@ For the smiting away of the rakṣases.
 रक्ष॑सा॒मप॑हत्यै ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अ᳓व-धूतम् । र᳓क्षः । अ᳓व-धूताः । अ᳓रातयः । इ᳓ति । आह । र᳓क्षसाम् । अ᳓प-हत्यै ।
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 अवधूतमिति कृष्णाजिनाधिवसनम् ।
@@ -46,6 +51,11 @@ For the smiting away of the rakṣases.
 <details><summary>मूलम्</summary>
 
 "अदि॑त्या॒स्त्वग॒सी"त्या॑ह।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अ᳓दित्याः । त्व᳓क् । असि । इ᳓ति । आह ।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -70,6 +80,11 @@ For the smiting away of the rakṣases.
 
 इ॒यव्ँ वा अदि॑तिः ॥39॥
 </details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+इय᳓म् । वै᳓ । अ᳓दितिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -83,6 +98,11 @@ For the smiting away of the rakṣases.
 
 अ॒स्या ए॒वैन॒त्त्वच॑ङ्करोति ।
 </details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अस्याः᳓ । एव᳓ । एनत् । त्व᳓चम् । करोति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -95,6 +115,11 @@ For the smiting away of the rakṣases.
 <details><summary>मूलम्</summary>
 
 प्रति॑ त्वा पृथि॒वी वे॒त्त्वित्या॑ह॒ प्रति॑ष्ठित्यै ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+प्र᳓ति । त्वा । पृथिवी᳓ । वेत्तु । इ᳓ति । आह । प्र᳓ति-ष्ठित्यै ।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -120,6 +145,11 @@ For the smiting away of the rakṣases.
 पु॒रस्ता॑त्प्रती॒चीन॑ग्रीव॒मुत्त॑रलो॒मोप॑स्तृणाति मेध्य॒त्वाय॑ ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+पुर᳓स्तात् । प्रतीची᳓न-ग्रीवम् । उ᳓त्तर-लोम । उ᳓प । स्तृणाति । मेध्य-त्वा᳓य ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 देशादिगुणविशिष्टमास्तरणं विधत्ते — “पुरस्तात्प्रतीचीनग्रीवमुत्तरलोमोपस्तृणति मेध्यत्वाय।
@@ -136,6 +166,11 @@ For the smiting away of the rakṣases.
 <details><summary>मूलम्</summary>
 
 तस्मा॑त्पु॒रस्ता॑त्प्र॒त्यञ्च॑ᳶ प॒शवो॒ मेध॒मुप॑तिष्ठन्ते ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+त᳓स्मात् । पुर᳓स्तात् । प्रत्य᳓ञ्चः । पश᳓वः । मे᳓धम् । उ᳓प । तिष्ठन्ते ।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -168,6 +203,11 @@ For the smiting away of the rakṣases.
 तस्मा॑त्प्र॒जा मृ॒गङ्ग्राहु॑काः ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+त᳓स्मात् । प्र-जा᳓ । मृग᳓म् । ग्रा᳓हुकाः ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 तस्मात्प्रजा मृगंग्राहुकाः” (ब्रा. का. ३ प्र. २ अ. ५) इति।  
@@ -186,6 +226,11 @@ For the smiting away of the rakṣases.
 <details><summary>मूलम्</summary>
 
 य॒ज्ञो दे॒वेभ्यो॒ निला॑यत॒ कृष्णो॑ रू॒पङ्कृ॒त्वा ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+यज्ञः᳓ । देवे᳓भ्यः । नि᳓लायत । कृ᳓ष्णः । रूप᳓म् । कृत्वा᳓ ।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -455,6 +500,11 @@ He says, 'With the hands of Pūṣan,'
 <details><summary>मूलम्</summary>
 
 "दे॒वस्य॑ त्वा सवि॒तुᳶ प्र॑स॒व" इत्या॑ह॒ प्रसू॑त्यै ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+देव᳓स्य । त्वा । सवितुः᳓ । प्र-सवः᳓ । इ᳓ति । आह । प्र᳓-सूत्यै ।
 </details>
 
 <details><summary>सायण-टीका</summary>

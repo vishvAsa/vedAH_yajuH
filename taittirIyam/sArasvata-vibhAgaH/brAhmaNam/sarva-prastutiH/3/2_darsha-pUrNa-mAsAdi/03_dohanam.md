@@ -531,6 +531,11 @@ He secures rain.
 "दृँह॑स्व॒ मा ह्वा॒"र् इत्या॑ह॒ धृत्यै॑ ॥17॥
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+दृं᳓हस्व । मा᳓ । ह्वाः । इ᳓ति । आह । धृ᳓त्यै ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 तृतीयभागे स्वयमप्यारोढुं शकटस्य धैर्यं संपाद्यत इत्याह — “दृँहस्व मा ह्वारित्याह धृत्यै” (ब्रा. का. ३ प्र. २ अ. ४ ) इति।
@@ -2760,6 +2765,11 @@ for the attainment of the heavenly realm.
 गर्भा॑णा॒न्धृत्या॒ अप्र॑पादाय ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अ᳓नधस् । सादयति । ग᳓र्भाणाम् । धृ᳓त्यै । अ᳓प्र-पादाय ।
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 14अनध इति ॥  
@@ -2784,6 +2794,11 @@ for the attainment of the heavenly realm.
 
 तस्मा॒द्गर्भा॑ᳶ प्र॒जाना॒मप्र॑पादुकाः ।
 </details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+त᳓स्मात् । ग᳓र्भाः । प्र-जा᳓नाम् । अ᳓-प्रपादुकाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2796,6 +2811,11 @@ for the attainment of the heavenly realm.
 <details><summary>मूलम्</summary>
 
 उ॒परी॑व॒ निद॑धाति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+उप᳓रि । इव । नि᳓ । दधाति ।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -2826,6 +2846,11 @@ for the attainment of the heavenly realm.
 
 उ॒परी॑व॒ हि सु॑व॒र्गो लो॒कः ।  
 सु॒व॒र्गस्य॑ लो॒कस्य॒ सम॑ष्ट्यै ॥6॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+उप᳓रि । इव । हि᳓ । सुवः-गः᳓ । लोकः᳓ । सुवः-ग᳓स्य । लोक᳓स्य । स᳓म्-अष्ट्यै ।
 </details>
 
 <details><summary>सायण-टीका</summary>

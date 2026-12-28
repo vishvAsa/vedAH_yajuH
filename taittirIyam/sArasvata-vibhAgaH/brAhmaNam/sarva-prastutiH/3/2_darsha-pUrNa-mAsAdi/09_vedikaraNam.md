@@ -163,6 +163,11 @@ he places virile power into the sacrificer.
 
 "इन्द्र॑स्य बा॒हुर् अ॑सि॒ दक्षि॑ण॒" इत्य् आ॑ह ।
 </details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+इ᳓न्द्रस्य । बाहुः᳓ । असि । द᳓क्षिणः । इ᳓ति । आह ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -175,6 +180,11 @@ he places virile power into the sacrificer.
 <details><summary>मूलम्</summary>
 
 इ॒न्द्रि॒यम् ए॒व यज॑माने दधाति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+इन्द्रिय᳓म् । एव᳓ । य᳓जमाने । दधाति ।
 </details>
 
 <details><summary>सायण-टीका</summary>

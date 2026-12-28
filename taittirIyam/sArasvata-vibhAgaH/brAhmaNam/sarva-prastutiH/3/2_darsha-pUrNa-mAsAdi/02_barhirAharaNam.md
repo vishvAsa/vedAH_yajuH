@@ -411,6 +411,11 @@ for the destruction of the demons.
 रक्ष॑सा॒म् अप॑हत्यै ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+प्र᳓त्युष्टम् । र᳓क्षः । प्र᳓त्युष्टाः । अ᳓रातयः । इ᳓ति । आह । र᳓क्षसाम् । अ᳓प-हत्यै ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 व्याचष्टे — “प्रत्युष्टँ रक्षः प्रत्युष्टा अरातय इत्याह। रक्षसामपहत्यै” (ब्रा. का. ३ प्र. २ अ. ४ ) इति।  
@@ -2041,6 +2046,11 @@ He sets \[it\] down not below.
 "उ॒र्व॑न्तरि॑क्ष॒मन्वि॒ही"त्या॑ह॒ गत्यै॑ ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+उरु᳓ । अन्त᳓रिक्षम् । अ᳓नु । इहि । इ᳓ति । आह । ग᳓त्यै ।
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 24उर्विति प्रत्यागच्छति ॥ तत्र अन्तरिक्षस्य उरुत्वाभिधानं गत्यै अविहतायै भवति ॥
@@ -2131,6 +2141,11 @@ for the attainment of the heavenly realm.
 गर्भा॑णा॒न्धृत्या॒ अप्र॑पादाय ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अ᳓नधस् । सादयति । ग᳓र्भाणाम् । धृ᳓त्यै । अ᳓प्र-पादाय ।
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 14अनध इति ॥  
@@ -2155,6 +2170,11 @@ for the attainment of the heavenly realm.
 
 तस्मा॒द्गर्भा॑ᳶ प्र॒जाना॒मप्र॑पादुकाः ।
 </details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+त᳓स्मात् । ग᳓र्भाः । प्र-जा᳓नाम् । अ᳓-प्रपादुकाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2167,6 +2187,11 @@ for the attainment of the heavenly realm.
 <details><summary>मूलम्</summary>
 
 उ॒परी॑व॒ निद॑धाति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+उप᳓रि । इव । नि᳓ । दधाति ।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -2197,6 +2222,11 @@ for the attainment of the heavenly realm.
 
 उ॒परी॑व॒ हि सु॑व॒र्गो लो॒कः ।  
 सु॒व॒र्गस्य॑ लो॒कस्य॒ सम॑ष्ट्यै ॥6॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+उप᳓रि । इव । हि᳓ । सुवः-गः᳓ । लोकः᳓ । सुवः-ग᳓स्य । लोक᳓स्य । स᳓म्-अष्ट्यै ।
 </details>
 
 <details><summary>सायण-टीका</summary>

@@ -16,7 +16,7 @@ unicode_script: devanagari
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/02_aham_asmi.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 अह᳓म् **अस्मि** प्रथमजा᳓ +++(=प्रथमजनयिता)+++ ऋत᳓स्य +++(=यज्ञस्य)+++ ।  
 पू᳓र्वं देवे᳓भ्यो अमृ᳓तस्य ना᳓भिः ।  
@@ -29,7 +29,7 @@ unicode_script: devanagari
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/02_aham_asmi.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 I am the first-born of truth,  
@@ -45,6 +45,11 @@ Prior to fire, food also consumes.
 पूर्व॑न्दे॒वेभ्यो॑ अ॒मृत॑स्य॒ नाभिः॑ ।  
 यो मा॒ ददा॑ति॒ स इदे॒वमावाः॑ ।  
 अ॒हमन्न॒मन्न॑न॒दन्त॑मद्मि ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अह᳓म् । अस्मि । प्रथम-जाः᳓ । ऋत᳓स्य । पू᳓र्वम् । देवे᳓भ्यः । अमृ᳓तस्य । ना᳓भिः । यः᳓ । मा । द᳓दाति । सः᳓ । इ᳓त् । एव᳓म् । आ᳓वाः । अह᳓म् । अ᳓न्नम् । अ᳓न्न । न । द᳓न्तम् । अद्मि ।
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -75,7 +80,7 @@ Prior to fire, food also consumes.
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/06_pUrvam_agner.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 पू᳓र्वम्  +++(मरण/नरक-)+++अग्ने᳓र् अ᳓पि **दहत्य्** अ᳓न्नम् +++(अदातारम्)+++।  
 यत्तौ᳓ +++(→ऽदाता, दाता च)+++ हा **ऽऽसते**, अहम्-उत्तरे᳓षु ।  
@@ -88,7 +93,7 @@ Prior to fire, food also consumes.
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/06_pUrvam_agner.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Where those two sit, in the highest \[heavens\],  
@@ -102,6 +107,11 @@ the wise perceive \[it\], the simple-minded wander about.
 य॒त्तौ हा॑साते अहमुत्त॒रेषु॑ ।  
 व्यात्त॑मस्य प॒शव॑स्सु॒जम्भ॑म् ।  
 पश्य॑न्ति॒ धीरा॒ᳶ प्रच॑रन्ति॒ पाकाः॑ ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+पू᳓र्वम् । अग्नेः᳓ । अ᳓पि । दहति । अ᳓न्नम् । यत् । तौ᳓ । ह । आसाते । अहम्-उत्तरे᳓षु । व्या᳓त्तम् । अस्य । पश᳓वः । सु । ज᳓म्भ् । अम् । प᳓श्यन्ति । धी᳓राः । प्र᳓ । चरन्ति । पा᳓काः ।
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -136,7 +146,7 @@ the wise perceive \[it\], the simple-minded wander about.
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/10_jahAmy_anyan.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 **ज᳓हाम्य्** अन्य᳓न्, **न᳓ जहाम्य्** अन्य᳓म् ।  
 अह᳓म् अ᳓न्नं, +++(उक्त-नियम-)+++व᳓शम् इ᳓च् **चरामि** ।  
@@ -149,7 +159,7 @@ the wise perceive \[it\], the simple-minded wander about.
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/10_jahAmy_anyan.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 I abandon the one, I do not abandon the other;  
@@ -165,6 +175,11 @@ what mortal would have mercy on me, the food?
 अ॒हमन्नव्ँ॒ वश॒म् इच् च॑रामि ॥ 59 ॥  
 स॒मा॒नम् अर्थ॒म् पर्ये॑मि भु॒ञ्जत् ।  
 को माम् अन्न॑म् मनु॒ष्यो॑ दयेत ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+ज᳓हामि । अन्य᳓त् । न᳓ । जहामि । अन्य᳓म् । अह᳓म् । अ᳓न्नम् । व᳓शम् । इ᳓त् । चरामि । सम्-आन᳓म् । अ᳓र्थम् । प᳓रि । एमि । भुञ्ज᳓त् । कः᳓ । मा᳓म् । अ᳓न्नम् । मनुष्यः᳙ । दया । इत ।
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -190,7 +205,7 @@ what mortal would have mercy on me, the food?
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/14_parAke_annam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 प᳓राके +++(→लोके)+++ अ᳓न्नं **नि᳓हितं** लोक᳓ एत᳓त् ।  
 वि᳓श्वैर् देवैः᳓ पितृ᳓भिर् **गुप्त᳓म्** अ᳓न्नम् ।  
@@ -203,7 +218,7 @@ what mortal would have mercy on me, the food?
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/14_parAke_annam.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Placed in the far distance, in this world,  
@@ -217,6 +232,11 @@ That which is eaten, that which is torn away, that which is cast aside—
 विश्वै॑र्दे॒वैᳶ पि॒तृभि॑र्गु॒प्तमन्न॑म् ।  
 यद॒द्यते॑ लु॒प्यते॒ यत्प॑रो॒प्यते॑ ।  
 श॒त॒त॒मी सा त॒नूर्मे॑ बभूव ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+प᳓राके । अ᳓न्नम् । नि᳓-हितम् । लोकः᳓ । एत᳓त् । वि᳓श्वैः । देवैः᳓ । पितृ᳓भिः । गुप्त᳓म् । अ᳓न्नम् । य᳓त् । अद्य᳓ते । लुप्य᳓ते । य᳓त् । परा । उप्य᳓ते । शत । तमी᳓ । सा᳓ । तनूः᳓ । मे । बभूव ।
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -240,7 +260,7 @@ That which is eaten, that which is torn away, that which is cast aside—
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/18_mahAntau_charU.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 महा᳓न्तौ चरू᳓ +++(=कुम्भौ)+++ सकृद् दुग्धे᳓न **पप्रौ**+++(←पूरणे)+++ ।  
 दि᳓वं च **पृश्नि** +++(=स्वल्पम् [अपि])+++ पृथिवीं᳓ च साक᳓म् ।  
@@ -253,7 +273,7 @@ That which is eaten, that which is torn away, that which is cast aside—
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/18_mahAntau_charU.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 that has become my hundredth body.  
@@ -268,6 +288,11 @@ drinking it fully, the wise ordainers do not diminish it;
 दिव॑ञ्च॒ पृश्ञि॑ पृथि॒वीञ्च॑ सा॒कम् ।  
 तत्स॒म्पिब॑न्तो॒ न मि॑नन्ति वे॒धसः॑ ।   
 नैतद्भूयो॒ भव॑ति॒ नो कनी॑यः ॥ 60 ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+महा᳓न्तौ । चरू᳓ । सकृत् । दुग्धे᳓न । पप्रौ । दि᳓वम् । च । पृ᳓श्ञि । पृथिवी᳓म् । च । साक᳓म् । त᳓त् । सम्-पि᳓बन्तः । न᳓ । मिनन्ति । वेध᳓सः । न᳓ । एत᳓त् । भू᳓यः । भ᳓वति । नो᳓ । क᳓नीयः ।
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -291,7 +316,7 @@ drinking it fully, the wise ordainers do not diminish it;
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/22_annaM_prANam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 अ᳓न्नं प्राण᳓म्, अ᳓न्नम् अपान᳓म् **आहुः** ।  
 अ᳓न्नं मृत्युं᳓ त᳓म् उ जीवा᳓तुम् +++(=जीवनौषधिम्)+++ **आहुः** ।  
@@ -304,7 +329,7 @@ drinking it fully, the wise ordainers do not diminish it;
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/22_annaM_prANam.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 it neither becomes greater nor less.
@@ -320,6 +345,11 @@ food the Brahmins call old age;
 अन्न॑म्मृ॒त्युन्तमु॑ जी॒वातु॑माहुः ।  
 अन्न॑म्ब्र॒ह्माणो॑ ज॒रसव्ँ॑वदन्ति ।  
 अन्न॑माहुᳶ प्र॒जन॑नम्प्र॒जाना॑म् ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अ᳓न्नम् । प्राण᳓म् । अ᳓न्नम् । अपान᳓म् । आहुः । अ᳓न्नम् । मृत्यु᳓म् । त᳓म् । उ । जीवा᳓तुम् । आहुः । अ᳓न्नम् । ब्रह्मा᳓णः । जर᳓सम् । वदन्ति । अ᳓न्नम् । आहुः । प्र-ज᳓ननम् । प्र-जा᳓नाम् ।
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -340,7 +370,7 @@ food the Brahmins call old age;
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/26_mogham_annav.N.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 मो᳓घम् अ᳓न्नव्ँ **विन्दते** अ᳓-प्र-चेताः +++(अदातृत्वेन लक्षितः)+++ ।  
 सत्य᳓म् **ब्रवीमि** वध᳓ इ᳓त्स᳓ त᳓स्य ।   
@@ -353,7 +383,7 @@ food the Brahmins call old age;
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/117/06_moghamannaM_vindate.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - धनान्नदानप्रशंसा
@@ -696,7 +726,7 @@ Vergeblich nur erwirbt der Thor sich Speise, ich spreche Wahrheit, sie wird nur 
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/30_aham_meghas.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 अह᳓म् मेघ᳓स् स्तन᳓यन् **व᳓र्षन्न् अस्मि** ।  
 मा᳓म् **अदन्त्य्**, अह᳓म् **अद्म्य्** अन्या᳓न् ॥ 61 ॥  
@@ -709,7 +739,7 @@ Vergeblich nur erwirbt der Thor sich Speise, ich spreche Wahrheit, sie wird nur 
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_01-08_ahamasmi_prathamajA/30_aham_meghas.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 eating alone, he becomes purely guilty.  
@@ -726,6 +756,11 @@ through me all the Ādityas shine with heat.
 माम॑दन्त्य॒हम॑द्म्य॒न्यान् ॥ 61 ॥  
 अ॒हँ सद॒मृतो॑ भवामि ।  
 मदा॑दि॒त्या अधि॒ सर्वे॑ तपन्ति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अह᳓म् । मेघः᳓ । स्तन᳓यन् । व᳓र्षन् । अस्मि । मा᳓ । मदन्ति । अह᳓म् । अद्मि । अन्या᳓न् । अह᳓म् । स᳓त् । अ-मृ᳓तः । भवामि । म᳓त् । आदित्याः᳓ । अ᳓धि । स᳓र्वे । तपन्ति ।
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1487,6 +1522,11 @@ May she, the wife of Indra, favor our invocation:
 वाच॑न्दे॒वा उप॑ जीवन्ति॒ विश्वे॑ ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अनन्ताः᳓ । म᳓न्ता । द᳓धि । निः᳓ । मिताम् । मही᳓म् । य᳓स्याम् । देवाः᳓ । अदधुः । भो᳓जनानि । ए᳓काक्षरान् । द्वि-प᳓दाम् । ष᳓ट्-पदा । अञ्च । वा᳓चम् । देवाः᳓ । उ᳓प । जीवन्ति । वि᳓श्वे ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 देवाः इन्द्रादयः यस्यां वाचि भोजनानि अदधुः संपादितवन्तः । इन्द्राय स्वाहेति मन्त्रेण हुतं भुङ्क्ते, अतो वाङ्निमित्तं तद्भोजनम् । तां वाचं स्वभोजनहेतुं विश्वे सर्वे देवाः उपजीवन्ति । सर्वेषामपि देवानां मन्त्रपुरस्सरं दत्तमेवान्नं जीवनहेतुः । कीदृशीं वाचं? अनन्तां न हि लौकिकवैदिकशब्दानामन्तः पारोऽस्ति । अत एव महाभाष्यकार उदाजहार - 'बृहस्पतिश्च वक्ता, इन्द्रश्चाध्येता, दिव्यं च वर्षसहस्रमध्ययनकालः, शब्दपारायणस्यान्तं च न जगाम' इति । अन्तादधिनिर्मितां, पूर्वसृष्टेरन्तः परमेश्वरस्वरूपं, तस्मिन्हि जगल्लीयते तस्मादन्तात्परमेश्वरादधिकत्वेन निर्मितां तामेकाक्षरां प्रणवरूपां द्विपदां संस्कृतापशब्दरूपां षट्पदां प्राकृतपैशाचिकादिभाषाभेदेन षड्विधां अत एव महीं महतीम् ॥
@@ -1530,6 +1570,11 @@ mother of the Vedas, navel of immortality!
 वाच॑ङ्गन्ध॒र्वाᳶ प॒शवो॑ मनु॒ष्याः॑ ।   
 वा॒चीमा विश्वा॒ भुव॑ना॒न्यर्पि॑ता ॥ 62 ॥  
 सा नो॒ हव॑ञ्जुषता॒मिन्द्र॑पत्नी ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+वा᳓चम् । देवाः᳓ । उ᳓प । जीवन्ति । वि᳓श्वे । वा᳓चम् । गन्धर्वाः᳓ । पश᳓वः । मनुष्याः᳙ । वाचि᳓ । इमाः᳓ । वि᳓श्वा । भु᳓वनानि । अ᳓र्पिता । सा᳓ । नः । ह᳓वम् । जुषताम् । इ᳓न्द्र-पत्नी ।
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1578,6 +1623,11 @@ Whom the seers, the mantra-makers, the wise ones,
 अव॑न्ती दे॒वी सु॒हवा॑ मे अस्तु ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+वा᳓क् । अक्ष᳓रम् । प्रथम-जाः᳓ । ऋत᳓स्य । वे᳓दानाम् । माता᳓ । अमृ᳓तस्य । ना᳓भिः । सा᳓ । नः । जुषाणः᳓ । अ᳓प । यज्ञ᳓म् । आ᳓ । गात् । अ᳓वन्ती । देवी᳓ । सु-ह᳓वा । मे । अस्तु ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 येयं वाक्सैव अक्षरं अविनश्वरं परमात्मस्वरूपं, तत उत्पन्नत्वात् । सा च ऋतस्य यज्ञस्य प्रथमजा प्रथममुत्पादयित्री । मन्त्रैर्हि कर्माण्युत्पाद्यन्ते । अत एवाथर्वणिका आमनन्ति - 'तदेतत्सत्यं मन्त्रेषु कर्माणि कवयो यान्यपश्यन्' इति । सा च ऋग्वेदादीनां माता, तेषां वाग्विशेषरूपत्वात् । अमृतस्य नाभिः अमृतत्वं हि देवत्वं । वाचि नह्यते बध्यते मन्त्रपूर्वकानुष्ठानेन तत्प्राप्तिः । मा वाग्देवी जुषाणा प्रीतियुक्ता सती न: अस्मदीयं यज्ञं उपागात् प्राप्नोतु । सा च देवी अवन्ती अस्मान्रक्षन्ती मे मम सुहवा सुखेनाह्वातुं शक्या अस्तु ॥
@@ -1622,6 +1672,11 @@ may she place us in the world of the well-done!
 अ॒न्वैच्छ॑न्दे॒वास्तप॑सा॒ श्रमे॑ण ।  
 तान्दे॒वीव्ँ वाचँ॑ ह॒विषा॑ यजामहे ।  
 सा नो॑ दधातु सुकृ॒तस्य॑ लो॒के ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+या᳓म् । ऋ᳓षयः । मन्त्र । कृ᳓तः । मनीषि᳓णः । अनु । ऐ᳓च्छन् । देवाः᳓ । त᳓पसा । श्र᳓मेण । ता᳓न् । देवी᳓म् । वा᳓चम् । हवि᳓षा । यजामहे । सा᳓ । नः । दधातु । सु-कृत᳓स्य । लोके᳓ ।
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -2093,7 +2148,7 @@ Die Rede hat vier abgegrenzte Gattungen; die sind bekannt den Brahmanen, welche 
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/151/01_shraddhayAgniH_samidhyate.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - श्रद्धा
@@ -2371,7 +2426,7 @@ Durch Glauben wird das Feu'r entflammt, durch Glauben Opferguss geweiht; Auch au
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/151/02_priyaM_shraddhe.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 प्रियं᳓ श्रद्धे द᳓दतः  
 प्रियं᳓ श्रद्धे दि᳓दासतः  
@@ -2382,7 +2437,7 @@ Durch Glauben wird das Feu'r entflammt, durch Glauben Opferguss geweiht; Auch au
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/151/02_priyaM_shraddhe.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - श्रद्धा
@@ -2659,7 +2714,7 @@ O Glaube, lieb mach dieses Wort des Spenders, der noch spenden will, Mach lieb e
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/151/03_yathA_devA.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 य᳓था देवा᳓ अ᳓सुरेषु  
 श्रद्धा᳓म् उग्रे᳓षु चक्रिरे᳓  
@@ -2670,7 +2725,7 @@ O Glaube, lieb mach dieses Wort des Spenders, der noch spenden will, Mach lieb e
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/151/03_yathA_devA.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - श्रद्धा
@@ -2947,7 +3002,7 @@ Wie Götter der Asurenschar, der starken, schenkten ihr Vertraun, So mache du au
 </details>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/151/04_shraddhAM_devA.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - श्रद्धा
@@ -3231,7 +3286,7 @@ Den Glauben ehren andachtsvoll die Götter, die der Wind beschirmt; Der Glaube w
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/151/05_shraddhAM_prAtarhavAmahe.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 श्रद्धां᳓ प्रात᳓र् **हवामहे**  
 श्रद्धां᳓ मध्य᳓न्दिनं **प᳓रि** ।  
@@ -3243,7 +3298,7 @@ Den Glauben ehren andachtsvoll die Götter, die der Wind beschirmt; Der Glaube w
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/151/05_shraddhAM_prAtarhavAmahe.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - श्रद्धा
@@ -3519,7 +3574,7 @@ Den Glauben rufen Morgens wir, den Glauben in der Mittagszeit Den Glauben, wenn 
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_15-20_shraddhayA/07_shraddhA_devAnadhi.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 श्रद्धा᳓ देवा᳓न᳓धि **वस्ते** ।  
 श्रद्धा᳓ वि᳓श्वम् इद᳓ञ् ज᳓गत् ।   
@@ -3532,7 +3587,7 @@ Den Glauben rufen Morgens wir, den Glauben in der Mittagszeit Den Glauben, wenn 
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_15-20_shraddhayA/07_shraddhA_devAnadhi.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 O Faith, inspire faith in me here!  
@@ -3548,6 +3603,11 @@ we magnify with an oblation.
 श्र॒द्धा विश्व॑मि॒दञ्जग॑त् ।   
 श्र॒द्धाङ्काम॑स्य मा॒तर॑म् ।   
 ह॒विषा॑ वर्धयामसि ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+श्रत्-धा᳓ । देवा᳓न् । अ᳓धि । वस्ते । श्रत्-धा᳓ । वि᳓श्वम् । इद᳓म् । ज᳓गत् । श्रत्-धा᳓म् । का᳓मस्य । मात᳓रम् । हवि᳓षा । वर्धयामसि ।
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -3998,6 +4058,11 @@ Brahman generated the gods;
 ``ब्रह्म॒ सन्त॒म्ब्रह्म॑णा व॒र्धय॑न्तः ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+पिता᳓ । वि-रा᳓जा । अम् । ऋषभः᳓ । रयीणा᳓म् । अन्त᳓रिक्षम् । विश्व᳓-रूपः । आ᳓-विवेश । त᳓म् । अर्कैः᳓ । अभि᳓ । अर्चन्ति । वत्स᳓म् । ब्र᳓ह्म । स᳓न्तम् । ब्र᳓ह्मणा । वर्ध᳓यन्तः ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 योऽयं वेन आदित्यः पूर्वमुक्तः सोऽयं विराजां विशेषेण राजमानानां रयीणां धनानां पिता पालयिता, ऋषभः श्रेष्ठः, विश्वरूपः पुर्वाह्णादिषु वसन्तादिषु कालविशेषेषु च बहुरूपः तादृशोऽयमिदमन्तरिक्षमाविवेश प्रतिदिनं प्रविशति । ब्रह्म सन्तं परब्रह्मस्वरूप एव भूत्वाऽवस्थितं ततं आदित्यं ब्रह्मणा मन्त्रेण वर्धयन्तो ब्राह्मणा अर्कैः अर्चनीयैः अभ्यर्चन्ति अभितः पूजयन्ति । तत्र दृष्टान्तः - वत्सं यथा दोग्धुकामाः पुरुषा वत्समुपलालयन्ति एवं फलकामा आदित्यमभ्यर्चन्ति ॥
@@ -4043,6 +4108,11 @@ brahman is the Brahmin by himself;
 ब्रह्म॒ विश्व॑मि॒दञ्जग॑त् ।  
 ब्रह्म॑णः क्ष॒त्रन्निर्मि॑तम् ।   
 ब्रह्म॑ ब्राह्म॒ण आ॒त्मना॑ ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+ब्र᳓ह्म । देवा᳓न् । अजनयत् । ब्र᳓ह्म । वि᳓श्वम् । इद᳓म् । ज᳓गत् । ब्र᳓ह्मणः । क्षत्र᳓म् । निः᳓-मितम् । ब्र᳓ह्म । ब्राह्मणः᳓ । आत्म᳓ना ।
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -4095,6 +4165,11 @@ In brahman are the thirty-three gods;
 तेन॒ को॑ऽर्हति॒ स्पर्धि॑तुम् ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अन्तः᳓ । अस्मिन् । इमे᳓ । लोकाः᳓ । अन्तः᳓ । वि᳓श्वम् । इद᳓म् । ज᳓गत् । ब्र᳓ह्म । एव᳓ । भूता᳓नाम् । ज्ये᳓ष्ठम् । ते᳓न । कः᳓ । अर्हति । स्प᳓र्धितुम् ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अस्मिन् ब्रह्मणि अन्तः मध्ये इमे भूरादयो लोकाः अवस्थिताः । तथैव अन्तः मध्ये विश्वं सर्वमिदं जगत्स्थावरजङ्गमरूपमवस्थितम् । तस्मात्कारणाद्ब्रह्मैव भूतानामाकाशादिपञ्चमहाभूतानां प्राणिनां च मध्ये ज्येष्ठं अतिशयेन श्रेष्ठं प्रशस्तं च । तेन तादृशेन ब्रह्मणा को नामान्यः पुरुषः स्पर्धितुमर्हति' तत्समानस्य स्पर्धा युक्ता, न चास्ति कश्चित्समानः । अत एव श्वेताश्वतरशाखायामभिधीयते 'न तत्समश्चाभ्यधिकश्च दृश्यते' इति ॥
@@ -4143,6 +4218,11 @@ Let the four fires proceed to the quarters;
 ना॒वीवा॒न्तस्स॒माहि॑ता ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+ब्र᳓ह्मन् । देवाः᳓ । त्र᳓यस्-त्रिंशत् । ब्र᳓ह्मन् । इन्द्र । प्रजापती᳓ । ब्र᳓ह्मन् । ह । वि᳓श्वा । भूता᳓नि । नावि᳓ । इव । अन्तः᳓ । समा᳓हिता ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 हे ब्रह्मन्यथोक्ते ब्रह्मणि त्रयस्त्रिंशद्देवाः 'ये देवा दिव्येकादश स्थ' इति मन्त्रोक्ताः समाहिताः । तथा ब्रह्मन् परब्रह्मण्येव देवस्वामिनाविन्द्रप्रजापती समाहितौ । तया ब्रह्मण्येव विश्वा भूतानि सर्वाणि स्थावरजङ्गमान्यन्तः समाहितानि सम्यगवस्थितानि । तत्र दृष्टान्तो नावीवेति । यथा समुद्रनद्यादितरणवेलायां चेतनाचेतनानि वस्तूनि नौमध्येऽवस्थाप्यन्ते तद्वत् ॥
@@ -4188,6 +4268,11 @@ Brahman becomes the kindling-stick of the oblations.
 चत॑स्र॒ आशा॒ᳶ **प्रच॑रन्त्व्** अ॒ग्नयः॑ ।   
 इ॒मन् नो॑ य॒ज्ञन् **न॑यतु प्रजा॒नन्** ।   
 घृ॒तम् **पिन्व॑न्न्** अ॒जरँ॑ सु॒वीर॑म् ॥ 68 ॥ ब्रह्म॑ स॒मिद् **भ॑व॒त्य्** आहु॑तीनाम् ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+च᳓तस्रः । आ᳓शाः । प्र᳓ । चरन्तु । अग्न᳓यः । इम᳓न् । नः । यज्ञ᳓न् । नयतु । प्र-जान᳓न् । घृत᳓म् । पि᳓न्वन् । अ-ज᳓रम् । सु-वी᳓रम् । ब्र᳓ह्म । सम्-इ᳓त् । भवति । आ᳓-हुतीनाम् ।
 </details>
 
 <details><summary>सायण-टीका</summary>

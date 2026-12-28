@@ -182,6 +182,11 @@ He leads forward the waters.
 अ॒पᳶ प्रण॑यति ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अपः᳓ । प्र᳓ण । यति ।
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 2अपः प्रणयतीत्यसकृद्विधानं फलविशेषार्थम् ।
@@ -203,6 +208,11 @@ He leads forward the waters.
 <details><summary>मूलम्</summary>
 
 श्र॒द्धा वा आपः॑ ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+श्रत्-धा᳓ । वै᳓ । आ᳓पः ।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -227,6 +237,11 @@ He leads forward the waters.
 
 श्र॒द्धामे॒वारभ्य॑ प्र॒णीय॒ प्रच॑रति ।
 </details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+श्रत्-धा᳓म् । एव᳓ । आ-र᳓भ्य । प्र-णी᳓य । प्र᳓ । चरति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -239,6 +254,11 @@ He leads forward the waters.
 <details><summary>मूलम्</summary>
 
 अ॒पᳶ प्रण॑यति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अपः᳓ । प्र᳓ण । यति ।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -264,6 +284,11 @@ He leads forward the waters.
 
 य॒ज्ञो वा आपः॑ ॥ 28॥
 </details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+यज्ञः᳓ । वै᳓ । आ᳓पः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -277,6 +302,11 @@ He leads forward the waters.
 
 य॒ज्ञमे॒वारभ्य॑ प्र॒णीय॒ प्रच॑रति ।
 </details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+यज्ञ᳓म् । एव᳓ । आ-र᳓भ्य । प्र-णी᳓य । प्र᳓ । चरति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -289,6 +319,11 @@ He leads forward the waters.
 <details><summary>मूलम्</summary>
 
 अ॒पᳶ प्रण॑यति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अपः᳓ । प्र᳓ण । यति ।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -314,6 +349,11 @@ He leads forward the waters.
 वज्रो॒ वा आपः॑ ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+व᳓ज्रः । वै᳓ । आ᳓पः ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 वज्रो वा आपः।
@@ -332,6 +372,11 @@ He leads forward the waters.
 वज्र॑मे॒व भ्रातृ॑व्येभ्यᳶ प्र॒हृत्य॑ प्र॒णीय॒ प्रच॑रति ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+व᳓ज्रम् । एव᳓ । भ्रा᳓तृव्येभ्यः । प्र-हृ᳓त्य । प्र-णी᳓य । प्र᳓ । चरति ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 वज्रमेव भ्रातृव्येभ्य प्रह्रत्य प्रणीय प्रचरति।
@@ -348,6 +393,11 @@ He leads forward the waters.
 <details><summary>मूलम्</summary>
 
 अ॒पᳶ प्रण॑यति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अपः᳓ । प्र᳓ण । यति ।
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -370,6 +420,11 @@ He leads forward the waters.
 रक्ष॑सा॒मप॑हत्यै ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+आ᳓पः । वै᳓ । रक्षः-घ्नीः᳓ । र᳓क्षसाम् । अ᳓प-हत्यै ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 आपो वै रक्षोघ्नीः।  
@@ -389,6 +444,11 @@ He leads forward the waters.
 अ॒पᳶ प्रण॑यति ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अपः᳓ । प्र᳓ण । यति ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अपः प्रणयति।
@@ -406,6 +466,11 @@ He leads forward the waters.
 
 आपो॒ वै दे॒वाना॑म्प्रि॒यन्धाम॑ ।
 </details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+आ᳓पः । वै᳓ । देवा᳓नाम् । प्रिय᳓म् । धा᳓म ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -418,6 +483,11 @@ He leads forward the waters.
 <details><summary>मूलम्</summary>
 
 दे॒वाना॑मे॒व प्रि॒यन्धाम॑ प्र॒णीय॒ प्रच॑रति ॥29॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+देवा᳓नाम् । एव᳓ । प्रिय᳓म् । धा᳓म । प्र-णी᳓य । प्र᳓ । चरति ।
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -439,6 +509,11 @@ He leads forward the waters.
 अ॒पᳶ प्रण॑यति ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अपः᳓ । प्र᳓ण । यति ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 अपः प्रणयति।
@@ -455,6 +530,11 @@ He leads forward the waters.
 <details><summary>मूलम्</summary>
 
 आपो॒ वै सर्वा॑ दे॒वताः॑ ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+आ᳓पः । वै᳓ । स᳓र्वाः । देव᳓ताः ।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -480,6 +560,11 @@ He leads forward the waters.
 दे॒वता॑ ए॒वारभ्य॑ प्र॒णीय॒ प्रच॑रति ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+देव᳓ताः । एव᳓ । आ-र᳓भ्य । प्र-णी᳓य । प्र᳓ । चरति ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 देवता एवाऽऽरभ्य प्रणीय प्रचरति” (ब्रा. का. ३ प्र. २ अ. ४ ) इति।
@@ -496,6 +581,11 @@ He leads forward the waters.
 <details><summary>मूलम्</summary>
 
 (आपो॒वैशा॒न्ताः । शा॒न्ताभि॑रे॒वास्य॑ शुचँ॑शमयति ॥)
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+आ᳓पः । वै᳓ । शान्ताः᳓ । शान्ता᳓भिः । एव᳓ । अस्य । शु᳓चम् । शमयति ।
 </details>
 </details>
 </details>
@@ -579,6 +669,11 @@ for the destruction of the demons.
 
 "प्रत्यु॑ष्टँ॒ रक्ष॒ᳶ प्रत्यु॑ष्टा॒ अरा॑तय॒" इत्या॑ह ।  
 रक्ष॑सा॒म् अप॑हत्यै ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+प्र᳓त्युष्टम् । र᳓क्षः । प्र᳓त्युष्टाः । अ᳓रातयः । इ᳓ति । आह । र᳓क्षसाम् । अ᳓प-हत्यै ।
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -875,6 +970,11 @@ He says, 'You are the uncrooked cart for oblations,' to prevent failure.
 "दृँह॑स्व॒ मा ह्वा॒"र् इत्या॑ह॒ धृत्यै॑ ॥17॥
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+दृं᳓हस्व । मा᳓ । ह्वाः । इ᳓ति । आह । धृ᳓त्यै ।
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 तृतीयभागे स्वयमप्यारोढुं शकटस्य धैर्यं संपाद्यत इत्याह — “दृँहस्व मा ह्वारित्याह धृत्यै” (ब्रा. का. ३ प्र. २ अ. ४ ) इति।
@@ -1035,6 +1135,11 @@ He says, 'With the hands of Pūṣan,'
 <details><summary>मूलम्</summary>
 
 "दे॒वस्य॑ त्वा सवि॒तुᳶ प्र॑स॒व" इत्या॑ह॒ प्रसू॑त्यै ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+देव᳓स्य । त्वा । सवितुः᳓ । प्र-सवः᳓ । इ᳓ति । आह । प्र᳓-सूत्यै ।
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1588,6 +1693,11 @@ He sets \[it\] down not below.
 "उ॒र्व॑न्तरि॑क्ष॒मन्वि॒ही"त्या॑ह॒ गत्यै॑ ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+उरु᳓ । अन्त᳓रिक्षम् । अ᳓नु । इहि । इ᳓ति । आह । ग᳓त्यै ।
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 24उर्विति प्रत्यागच्छति ॥ तत्र अन्तरिक्षस्य उरुत्वाभिधानं गत्यै अविहतायै भवति ॥
@@ -1709,6 +1819,11 @@ He says, 'O Agni, protect the oblation,' for protection.
 <details><summary>मूलम्</summary>
 
 "अग्ने॑ ह॒व्यँ र॑क्ष॒स्वे"त्या॑ह॒ गुप्त्यै॑ ॥34॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अ᳓ग्ने । हव्य᳓म् । रक्षस्व । इ᳓ति । आह । गु᳓प्त्यै ।
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
