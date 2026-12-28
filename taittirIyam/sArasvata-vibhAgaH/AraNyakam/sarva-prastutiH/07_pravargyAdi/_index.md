@@ -19823,7 +19823,7 @@ may that, being burnt, make me shine with life, brilliance[P205_4], splendour, p
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/vishvAsa-prastutiH/07_pravargyAdi/84_agne_vratapate/02_vratanchariShyAmi_tachChakeyantanme.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 (…) व्रत᳓ञ्चरिष्यामि । (84)  
 त᳓च्छकेयन्त᳓न्मे राद्ध्यताम् ।
@@ -19833,7 +19833,7 @@ may that, being burnt, make me shine with life, brilliance[P205_4], splendour, p
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarvASh_TIkAH/07_pravargyAdi/84_agne_vratapate/02_vratanchariShyAmi_tachChakeyantanme.md">
-<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 I will follow the rules; may I do so; may that be increased.
@@ -19843,6 +19843,17 @@ I will follow the rules; may I do so; may that be increased.
 
 (…) व्र॒तञ्च॑रिष्यामि । (84)  
 तच्छ॑केय॒न्तन्मे॑ राद्ध्यताम् ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- व्रत᳓म्
+- चरिष्यामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *TB*-1, *VS-M*-1, *VS-K*-1, *MS*-3)
+- त᳓त्
+- शकेयम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-5, *TB*-11, *VS-M*-2, *VS-K*-2, *KS*-4, *MS*-11)
+- त᳓त्
+- मे (अनुदात्तम्, पा॰ ८.१.२२, *TS*-585, *RV*-303, *TB*-143, *TK*-30, *AV*-402, *VS-M*-503, *VS-K*-332, *KS*-321, *MS*-469)
+- राद्ध्यताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *TB*-1)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -19885,7 +19896,7 @@ O wind, the lord of the rules,
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/vishvAsa-prastutiH/07_pravargyAdi/84_agne_vratapate/02_vratanchariShyAmi_tachChakeyantanme.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 (…) व्रत᳓ञ्चरिष्यामि । (84)  
 त᳓च्छकेयन्त᳓न्मे राद्ध्यताम् ।
@@ -19895,7 +19906,7 @@ O wind, the lord of the rules,
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarvASh_TIkAH/07_pravargyAdi/84_agne_vratapate/02_vratanchariShyAmi_tachChakeyantanme.md">
-<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 I will follow the rules; may I do so; may that be increased.
@@ -19905,6 +19916,17 @@ I will follow the rules; may I do so; may that be increased.
 
 (…) व्र॒तञ्च॑रिष्यामि । (84)  
 तच्छ॑केय॒न्तन्मे॑ राद्ध्यताम् ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- व्रत᳓म्
+- चरिष्यामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *TB*-1, *VS-M*-1, *VS-K*-1, *MS*-3)
+- त᳓त्
+- शकेयम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-5, *TB*-11, *VS-M*-2, *VS-K*-2, *KS*-4, *MS*-11)
+- त᳓त्
+- मे (अनुदात्तम्, पा॰ ८.१.२२, *TS*-585, *RV*-303, *TB*-143, *TK*-30, *AV*-402, *VS-M*-503, *VS-K*-332, *KS*-321, *MS*-469)
+- राद्ध्यताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *TB*-1)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -19934,7 +19956,7 @@ O Āditya, the lord of the rules,
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/vishvAsa-prastutiH/07_pravargyAdi/84_agne_vratapate/02_vratanchariShyAmi_tachChakeyantanme.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 (…) व्रत᳓ञ्चरिष्यामि । (84)  
 त᳓च्छकेयन्त᳓न्मे राद्ध्यताम् ।
@@ -19944,7 +19966,7 @@ O Āditya, the lord of the rules,
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarvASh_TIkAH/07_pravargyAdi/84_agne_vratapate/02_vratanchariShyAmi_tachChakeyantanme.md">
-<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 I will follow the rules; may I do so; may that be increased.
@@ -19954,6 +19976,17 @@ I will follow the rules; may I do so; may that be increased.
 
 (…) व्र॒तञ्च॑रिष्यामि । (84)  
 तच्छ॑केय॒न्तन्मे॑ राद्ध्यताम् ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- व्रत᳓म्
+- चरिष्यामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *TB*-1, *VS-M*-1, *VS-K*-1, *MS*-3)
+- त᳓त्
+- शकेयम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-5, *TB*-11, *VS-M*-2, *VS-K*-2, *KS*-4, *MS*-11)
+- त᳓त्
+- मे (अनुदात्तम्, पा॰ ८.१.२२, *TS*-585, *RV*-303, *TB*-143, *TK*-30, *AV*-402, *VS-M*-503, *VS-K*-332, *KS*-321, *MS*-469)
+- राद्ध्यताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *TB*-1)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -19983,7 +20016,7 @@ O Vratapati (lord of the rules), the ruling lord of the rules,
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/vishvAsa-prastutiH/07_pravargyAdi/84_agne_vratapate/02_vratanchariShyAmi_tachChakeyantanme.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 (…) व्रत᳓ञ्चरिष्यामि । (84)  
 त᳓च्छकेयन्त᳓न्मे राद्ध्यताम् ।
@@ -19993,7 +20026,7 @@ O Vratapati (lord of the rules), the ruling lord of the rules,
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarvASh_TIkAH/07_pravargyAdi/84_agne_vratapate/02_vratanchariShyAmi_tachChakeyantanme.md">
-<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>त्रिभुवनः</summary>
 
 I will follow the rules; may I do so; may that be increased.
@@ -20003,6 +20036,17 @@ I will follow the rules; may I do so; may that be increased.
 
 (…) व्र॒तञ्च॑रिष्यामि । (84)  
 तच्छ॑केय॒न्तन्मे॑ राद्ध्यताम् ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- व्रत᳓म्
+- चरिष्यामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *TB*-1, *VS-M*-1, *VS-K*-1, *MS*-3)
+- त᳓त्
+- शकेयम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-5, *TB*-11, *VS-M*-2, *VS-K*-2, *KS*-4, *MS*-11)
+- त᳓त्
+- मे (अनुदात्तम्, पा॰ ८.१.२२, *TS*-585, *RV*-303, *TB*-143, *TK*-30, *AV*-402, *VS-M*-503, *VS-K*-332, *KS*-321, *MS*-469)
+- राद्ध्यताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *TB*-1)
 </details>
 
 <details><summary>सायण-टीका</summary>

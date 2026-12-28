@@ -652,6 +652,13 @@ Next, touching the maiden on her right shoulder, the bridegroom recites:
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 प्र᳓तिगृह्णामि
 </details>
 </div>

@@ -96,6 +96,29 @@ title = "०७ उत्थापनम्"
 प्रतिग्रहीताऽऽचार्यः सप्त-दश-कृत्वो ऽपान्य, 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/01_agnaye_hiraNyam/">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -113,6 +136,45 @@ title = "०७ उत्थापनम्"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिणेऽग्न᳓ये हि᳓रण्यम् ।
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 

@@ -200,6 +200,16 @@ He, who knows the abode of the waters, becomes the possessor of an abode.
 आ॒यत॑नवान्भवति ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- यः᳓
+- अपा᳓म्
+- आ-य᳓तनम्
+- वे᳓द (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-128, *RV*-26, *TB*-160, *TK*-73, *AV*-143, *VS-M*-8, *VS-K*-11, *KS*-17, *MS*-140)
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 आयतनं स्थानं कारणम् ।  
@@ -258,6 +268,12 @@ Agni is thus the receptacle of Jalam. From Jalam, the fire under the ocean (Vada
 <details><summary>मूलम्</summary>
 
 आ॒यत॑नवान्भवति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -365,6 +381,16 @@ He, who knows the abode of the waters, becomes the possessor of an abode.
 आ॒यत॑नवान्भवति ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- यः᳓
+- अपा᳓म्
+- आ-य᳓तनम्
+- वे᳓द (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-128, *RV*-26, *TB*-160, *TK*-73, *AV*-143, *VS-M*-8, *VS-K*-11, *KS*-17, *MS*-140)
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 आयतनं स्थानं कारणम् ।  
@@ -419,6 +445,12 @@ In a similar vein, Vayu, Surya, Stars, Rain and Time have the dual relationship 
 <details><summary>मूलम्</summary>
 
 आ॒यत॑नवान्भवति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -521,6 +553,15 @@ He, who knows thus, becomes the possessor of an abode.
 आ॒यत॑नवान्भवति ।  
 य ए॒वव्ँ वेद॑ ।
 </details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
+- यः᳓
+- एव᳓म्
+- वे᳓द (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-128, *RV*-26, *TB*-160, *TK*-73, *AV*-143, *VS-M*-8, *VS-K*-11, *KS*-17, *MS*-140)
+</details>
 </details>
 </div>
 
@@ -542,6 +583,16 @@ He, who knows the abode of the waters, becomes the possessor of an abode.
 
 यो॑ऽपामा॒यत॑नव्ँ॒ वेद॑ ।  
 आ॒यत॑नवान्भवति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- यः᳓
+- अपा᳓म्
+- आ-य᳓तनम्
+- वे᳓द (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-128, *RV*-26, *TB*-160, *TK*-73, *AV*-143, *VS-M*-8, *VS-K*-11, *KS*-17, *MS*-140)
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -592,6 +643,12 @@ That burning (sun) is, verily, the abode of the waters.
 <details><summary>मूलम्</summary>
 
 आ॒यत॑नवान्भवति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -662,6 +719,15 @@ He, who knows thus, becomes the possessor of an abode.
 आ॒यत॑नवान्भवति ।  
 य ए॒वव्ँ वेद॑ ।
 </details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
+- यः᳓
+- एव᳓म्
+- वे᳓द (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-128, *RV*-26, *TB*-160, *TK*-73, *AV*-143, *VS-M*-8, *VS-K*-11, *KS*-17, *MS*-140)
+</details>
 </details>
 </div>
 
@@ -683,6 +749,16 @@ He, who knows the abode of the waters, becomes the possessor of an abode.
 
 यो॑ऽपामा॒यत॑नव्ँ॒ वेद॑ ।  
 आ॒यत॑नवान्भवति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- यः᳓
+- अपा᳓म्
+- आ-य᳓तनम्
+- वे᳓द (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-128, *RV*-26, *TB*-160, *TK*-73, *AV*-143, *VS-M*-8, *VS-K*-11, *KS*-17, *MS*-140)
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -746,6 +822,12 @@ The moon, verily, is the abode of the waters.
 <details><summary>मूलम्</summary>
 
 आ॒यत॑नवान्भवति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -819,6 +901,15 @@ He, who knows thus, becomes the possessor of an abode.
 आ॒यत॑नवान्भवति ।  
 य ए॒वव्ँ वेद॑ ।
 </details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
+- यः᳓
+- एव᳓म्
+- वे᳓द (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-128, *RV*-26, *TB*-160, *TK*-73, *AV*-143, *VS-M*-8, *VS-K*-11, *KS*-17, *MS*-140)
+</details>
 </details>
 </div>
 
@@ -840,6 +931,16 @@ He, who knows the abode of the waters, becomes the possessor of an abode.
 
 यो॑ऽपामा॒यत॑नव्ँ॒ वेद॑ ।  
 आ॒यत॑नवान्भवति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- यः᳓
+- अपा᳓म्
+- आ-य᳓तनम्
+- वे᳓द (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-128, *RV*-26, *TB*-160, *TK*-73, *AV*-143, *VS-M*-8, *VS-K*-11, *KS*-17, *MS*-140)
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -890,6 +991,12 @@ The constellations are, verily, the abode of the waters.
 <details><summary>मूलम्</summary>
 
 आ॒यत॑नवान्भवति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -976,6 +1083,15 @@ He, who knows thus, becomes the possessor of an abode.
 आ॒यत॑नवान्भवति ।  
 य ए॒वव्ँ वेद॑ ।
 </details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
+- यः᳓
+- एव᳓म्
+- वे᳓द (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-128, *RV*-26, *TB*-160, *TK*-73, *AV*-143, *VS-M*-8, *VS-K*-11, *KS*-17, *MS*-140)
+</details>
 </details>
 </div>
 
@@ -999,6 +1115,16 @@ He, who knows the abode of the waters, becomes the possessor of an abode.
 
 यो॑ऽपामा॒यत॑नव्ँ॒ वेद॑ ।  
 आ॒यत॑नवान्भवति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- यः᳓
+- अपा᳓म्
+- आ-य᳓तनम्
+- वे᳓द (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-128, *RV*-26, *TB*-160, *TK*-73, *AV*-143, *VS-M*-8, *VS-K*-11, *KS*-17, *MS*-140)
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1049,6 +1175,12 @@ The rain is, verily, the abode of the waters.
 <details><summary>मूलम्</summary>
 
 आ॒यत॑नवान्भवति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1133,6 +1265,15 @@ He, who knows thus, becomes the possessor of an abode.
 आ॒यत॑नवान्भवति ।  
 य ए॒वव्ँ वेद॑ ।
 </details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
+- यः᳓
+- एव᳓म्
+- वे᳓द (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-128, *RV*-26, *TB*-160, *TK*-73, *AV*-143, *VS-M*-8, *VS-K*-11, *KS*-17, *MS*-140)
+</details>
 </details>
 </div>
 
@@ -1154,6 +1295,16 @@ He, who knows the abode of the waters, becomes the possessor of an abode.
 
 यो॑ऽपामा॒यत॑नव्ँ॒ वेद॑ ।  
 आ॒यत॑नवान्भवति ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- यः᳓
+- अपा᳓म्
+- आ-य᳓तनम्
+- वे᳓द (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-128, *RV*-26, *TB*-160, *TK*-73, *AV*-143, *VS-M*-8, *VS-K*-11, *KS*-17, *MS*-140)
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1221,6 +1372,12 @@ The year is, verily, the abode of the waters.[P110_3]
 आ॒यत॑नवान्भवति ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 एवं वेदिता शोभनायतनः शोभनकारणो वा भवति ॥२॥
@@ -1279,6 +1436,15 @@ He, who knows thus, becomes the possessor of an abode.
 
 आ॒यत॑नवान्भवति ।  
 य ए॒वव्ँ वेद॑ ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- आ-य᳓तनवान् (*TS*-6/7, *TB*-2/3, *TK*-1, *KS*-2, *MS*-2/11, मतुप् अनुदात्तः पा॰ ३.१.४)
+- भवति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-539, *RV*-27, *TB*-306, *TK*-18, *AV*-84, *KS*-52, *MS*-317)
+- यः᳓
+- एव᳓म्
+- वे᳓द (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-128, *RV*-26, *TB*-160, *TK*-73, *AV*-143, *VS-M*-8, *VS-K*-11, *KS*-17, *MS*-140)
 </details>
 </details>
 </div>

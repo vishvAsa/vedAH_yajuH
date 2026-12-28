@@ -1718,6 +1718,29 @@ title = "२१ २ ब्रह्ममेधः"
 सू - दक्षिणाप्रतिग्रहैर्निर्मार्गः ॥ 
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/01_agnaye_hiraNyam">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -1735,6 +1758,45 @@ title = "२१ २ ब्रह्ममेधः"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिणेऽग्न᳓ये हि᳓रण्यम् ।
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1775,6 +1837,29 @@ title = "२१ २ ब्रह्ममेधः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/02_somAya_vAsaH">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -1792,6 +1877,45 @@ title = "२१ २ ब्रह्ममेधः"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिणे सो᳓माय वा᳓सः ।
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1834,6 +1958,29 @@ title = "२१ २ ब्रह्ममेधः"
 > *(सोमाय वासः प्रतिगृह्णन् अन्ते — ग्नास्त्वाऽकृन्तन् अपसस्त्वाऽतन्वत वरुत्रयस्त्वाऽवयन् — इति योजयेत् ।)*
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/03_rudrAya_gAm">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -1851,6 +1998,45 @@ title = "२१ २ ब्रह्ममेधः"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिणे रुद्रा᳓य गा᳓म् ।
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1891,6 +2077,29 @@ title = "२१ २ ब्रह्ममेधः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/04_varuNAyAshvam">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -1908,6 +2117,45 @@ title = "२१ २ ब्रह्ममेधः"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिणे व᳓रुणाया᳓श्वम् ।
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1948,6 +2196,29 @@ title = "२१ २ ब्रह्ममेधः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/05_prajApataye_puruSham">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -1965,6 +2236,45 @@ title = "२१ २ ब्रह्ममेधः"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिणे प्रजा᳓पतये पु᳓रुषम् ।
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2005,6 +2315,29 @@ title = "२१ २ ब्रह्ममेधः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/06_manave_talpam">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -2022,6 +2355,45 @@ title = "२१ २ ब्रह्ममेधः"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिणे म᳓नवे त᳓ल्पम् ।
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2062,6 +2434,29 @@ title = "२१ २ ब्रह्ममेधः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/07_tvaShTre_.ajam">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -2079,6 +2474,45 @@ title = "२१ २ ब्रह्ममेधः"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिणे त्व᳓ष्ट्रेऽजा᳓म् ।
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2119,6 +2553,29 @@ title = "२१ २ ब्रह्ममेधः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/09_nirRtyA_ashvatara-gardabhau">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -2136,6 +2593,45 @@ title = "२१ २ ब्रह्ममेधः"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिणे नि᳓रृत्या अश्वतरगर्दभौ᳓ ।
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2176,6 +2672,29 @@ title = "२१ २ ब्रह्ममेधः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/10_himavato_hastinam">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -2193,6 +2712,45 @@ title = "२१ २ ब्रह्ममेधः"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिणे हिम᳓वतो हस्ति᳓नम् ।
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2233,6 +2791,29 @@ title = "२१ २ ब्रह्ममेधः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/11_gandharvApsarAbhyaH">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -2250,6 +2831,45 @@ title = "२१ २ ब्रह्ममेधः"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिणे गन्धर्वाप्सरा᳓भ्यस् स्रग्-अलङ्करणे᳓।
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2290,6 +2910,29 @@ title = "२१ २ ब्रह्ममेधः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/12_vishvebhyo_devebhyo_dhAnyam">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -2307,6 +2950,45 @@ title = "२१ २ ब्रह्ममेधः"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिणे वि᳓श्वेभ्यो देवे᳓भ्यो [[धान्य᳓म्|धान्य᳙म्]] ।
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2347,6 +3029,29 @@ title = "२१ २ ब्रह्ममेधः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/13_vAche_.annam">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -2364,6 +3069,45 @@ title = "२१ २ ब्रह्ममेधः"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिणे वाचे᳓ऽन्नम् ।
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2404,6 +3148,29 @@ title = "२१ २ ब्रह्ममेधः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/14_brahmaNa_odanam">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -2421,6 +3188,45 @@ title = "२१ २ ब्रह्ममेधः"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिणे ब्र᳓ह्मण ओदन᳓म् ।
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2461,6 +3267,29 @@ title = "२१ २ ब्रह्ममेधः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/15_samudrAyApaH">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -2478,6 +3307,45 @@ title = "२१ २ ब्रह्ममेधः"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिणे समुद्रा᳓या᳓पः ।(17)
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2518,6 +3386,29 @@ title = "२१ २ ब्रह्ममेधः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/16_uttAnAyAngirasAyanaH">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -2535,6 +3426,45 @@ title = "२१ २ ब्रह्ममेधः"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिण उत्ताना᳓याङ्गीरसा᳓या᳓नः ।
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2588,6 +3518,29 @@ title = "२१ २ ब्रह्ममेधः"
 समान᳓म् अ᳓ज्मा+++(←~~अज्मा~~)+++ **प᳓रियाति** जा᳓गृविः ।
 </details>
 
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/devasya_tvA_savituH__pratigRhNAmi.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/04_havirnirvApaH/devasya_tvA_savituH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
++++(देवाध्वर्यू→)+++ ऽश्वि᳓नोर् बाहु᳓भ्याम्,  
+पूष्णो᳓ ह᳓स्ताभ्याम्…
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓तिगृह्णामि
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव᳓स्य त्वा सवितुᳶ᳓ प्रसवे᳙+++(=अनुज्ञायां)+++,  
@@ -2605,6 +3558,45 @@ title = "२१ २ ब्रह्ममेधः"
 रा᳓जा त्वा व᳓रुणो नयतु  
 देवि दक्षिणे वैश्वानरा᳓य र᳓थम् ।
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/03_chAturhotra-chayanAdi/10_pratigrahAH/tenAmRtatvam_ashyAm.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते᳓नामृतत्व᳓मश्याम् ।  
+व᳓यो+++(=अन्नम्)+++ दात्रे᳓ ।  
+म᳓यो म᳓ह्यम् अस्तु प्रतिग्रहीत्रे᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क᳓ इद᳓ङ्क᳓स्मा अदात् ।  
+का᳓मः का᳓माय ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मो दाता᳓ ।  
+(15)  
+का᳓मः प्रतिग्रहीता᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मँ समुद्र᳓म् आ᳓विश ।  
+का᳓मेन त्वा प्र᳓तिगृह्णामि ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+का᳓मैत᳓त् ते ।  
+एषा᳓ ते काम द᳓क्षिणा ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तान᳓स् त्वाङ्गीरसः᳓ प्र᳓तिगृह्णातु ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
