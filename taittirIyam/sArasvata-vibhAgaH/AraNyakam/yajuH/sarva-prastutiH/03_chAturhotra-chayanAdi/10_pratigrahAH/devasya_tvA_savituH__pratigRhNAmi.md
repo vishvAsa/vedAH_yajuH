@@ -83,6 +83,12 @@ O Goddess Dakṣiṇā (Sacrificial Fee), I take you by the impelling of the imp
 प्रति॑गृह्णामि
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- प्र᳓ति
+- गृह्णामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-55, *TB*-7, *TK*-2, *AV*-8, *VS-M*-39, *VS-K*-27, *KS*-29, *MS*-40)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 हे प्रतिगृह्यमाणद्रव्य सवितुर्देवस्य प्रेरणे सत्यश्विसम्बन्धिभ्यां बाहुभ्यां पूषसम्बन्धिभ्यां हस्ताभ्यां त्वां प्रतिगृह्णामि ।
