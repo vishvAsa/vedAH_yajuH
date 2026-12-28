@@ -18,6 +18,11 @@ He says, 'O Agni, protect the oblation,' for protection.
 "अग्ने॑ ह॒व्यँ र॑क्ष॒स्वे"त्या॑ह॒ गुप्त्यै॑ ॥34॥
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+अ᳓ग्ने । हव्य᳓म् । रक्षस्व । इ᳓ति । आह । गु᳓प्त्यै ।
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 17अग्ने हव्यमिति गार्हपत्याभिमन्त्रणम् ॥

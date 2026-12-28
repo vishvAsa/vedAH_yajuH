@@ -21,6 +21,11 @@ immortality placed within the Brahmins—
 
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+पावमानीः᳓ । स्वस्त्य᳓यनीः । सु-दु᳓घा । हि᳓ । प᳓यस्वतीः । ऋ᳓षिभिः । स᳓म्-भृतः । र᳓सः । ब्राह्मणे᳓षु । अ-मृ᳓तम् । हित᳓म् ।
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 12 अथ द्वादशी - पावमानीर् इत्यनुष्टुप् ॥  
