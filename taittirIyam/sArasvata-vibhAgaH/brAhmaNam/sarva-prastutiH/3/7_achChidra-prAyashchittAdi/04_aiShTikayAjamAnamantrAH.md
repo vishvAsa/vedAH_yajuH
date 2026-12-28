@@ -1211,7 +1211,7 @@ Rich in milk are the plants;
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/brAhmaNam/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/04_aiShTikayAjamAnamantrAH/18_agne_vratapate_vratanchariShyAmi.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Eggeling</summary>
 
 I will keep the vow! may I be equal to it, may I succeed in it!'
@@ -1247,7 +1247,15 @@ with that, O Indra, unite me.
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-अ᳓ग्ने । व्रत-पते । व्रत᳓म् । चरिष्यामि । त᳓त् । शकेयम् । त᳓त् । मे । राध्यताम् ।
+- अ᳓ग्ने (आमन्त्रितम् आद्युदात्तम्, पा॰ ६.१.१९८, *TS*-157, *RV*-265, *TK*-2, *AV*-59, *VS-M*-93, *VS-K*-104, *KS*-11, *MS*-78)
+- व्रत-पते (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-9, *AV*-1, *VS-M*-5, *VS-K*-5, *KS*-1, *MS*-18)
+- व्रत᳓म् (*TS*-35/52, *RV*-33/126, *TK*-1, *AV*-12/34, *VS-M*-4/15, *VS-K*-3/16, *KS*-7/9, *MS*-41/59)
+- चरिष्यामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *VS-M*-1, *VS-K*-1, *MS*-3)
+- त᳓त् (*TS*-687, *RV*-552, *TK*-43, *AV*-391, *VS-M*-119, *VS-K*-88, *KS*-124, *MS*-1095)
+- शकेयम् (*TS*-5, *VS-M*-2, *VS-K*-2, *KS*-4, *MS*-11)
+- त᳓त् (*TS*-687, *RV*-552, *TK*-43, *AV*-391, *VS-M*-119, *VS-K*-88, *KS*-124, *MS*-1095)
+- मे (अनुदात्तम्, पा॰ ८.१.२२, *TS*-585, *RV*-303, *TK*-30, *AV*-402, *VS-M*-503, *VS-K*-332, *KS*-321, *MS*-469)
+- राध्यताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - माध्यन्दिन-ब्राह्मणम्)</summary>

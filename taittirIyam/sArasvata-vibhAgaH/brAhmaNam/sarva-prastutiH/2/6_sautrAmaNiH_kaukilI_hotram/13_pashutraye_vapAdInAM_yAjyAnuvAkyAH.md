@@ -232,7 +232,7 @@ the bright wealth, the bounty from the Asura Namuci for Indra.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/20/68_yamashvinA_sarasvatI.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Griffith</summary>
 
 That Indra, strong through sacrifice by Asvins and Sarasvatî, Cleft Vala through to win him wealth, with Namuchi of Asura birth.
@@ -306,7 +306,19 @@ he split the power, the bounty, together with the Asura Namuci.
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-य᳓म् । अश्वि᳓ना । स᳓रस्वती । हवि᳓षा । इ᳓न्द्रम् । अ᳓वर्धयन् । सः᳓ । बिभेद । वल᳓म् । मघ᳓म् । न᳓मुचौ । आसुरे᳓ । स᳓चा ।
+- य᳓म् (*TS*-164, *RV*-269, *TK*-1, *AV*-176, *VS-M*-63, *VS-K*-33, *KS*-25, *MS*-162)
+- अश्वि᳓ना (*TS*-11/60, *RV*-69/122, *AV*-29/47, *VS-M*-57/111, *VS-K*-52/101, *KS*-8/26, *MS*-42/96)
+- स᳓रस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४, *TS*-20/45, *RV*-44/54, *AV*-15/32, *VS-M*-59/105, *VS-K*-57/92, *KS*-4/8, *MS*-61/99)
+- हवि᳓षा (*TS*-39/95, *RV*-56/166, *TK*-15/16, *AV*-52/116, *VS-M*-36/86, *VS-K*-39/77, *KS*-8/37, *MS*-33/167)
+- इ᳓न्द्रम् (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-101/491, *RV*-359/1345, *TK*-1/8, *AV*-125/607, *VS-M*-98/390, *VS-K*-96/352, *KS*-15/109, *MS*-95/617)
+- अ᳓वर्धयन् (*TS*-1, *RV*-4, *VS-M*-1, *VS-K*-1/2, *MS*-1)
+- सः᳓ (*TS*-766, *RV*-1037, *TK*-78, *AV*-690, *VS-M*-123, *VS-K*-92, *KS*-161, *MS*-740)
+- बिभेद (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-2, *AV*-3, *VS-M*-1, *VS-K*-1, *KS*-1, *MS*-2)
+- वल᳓म् (*TS*-2/3, *RV*-13/23, *AV*-7/12, *VS-K*-1, *MS*-3/5)
+- मघ᳓म् (*TS*-0/1, *RV*-8/35, *AV*-1/5, *VS-M*-2, *VS-K*-2, *KS*-0/1, *MS*-0/1)
+- न᳓मुचौ (*TS*-0/1, *RV*-1/9, *AV*-1/4, *VS-M*-5/10, *VS-K*-8/13, *MS*-0/6)
+- आसुरे᳓ (*TS*-0/4, *RV*-1/5, *AV*-1, *VS-M*-5/7, *VS-K*-4/6, *KS*-0/2, *MS*-1/6)
+- स᳓चा (*RV*-85, *AV*-15, *VS-M*-8, *VS-K*-11, *KS*-2, *MS*-4)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
@@ -468,7 +480,7 @@ he split the power, the bounty, together with the Asura Namuci.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/20/69_tamindraM_pashavaH.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Griffith</summary>
 
 Supporting him in sacrifice with sacred food and mighty powers, Sarasvatî, both Asvins and the cattle hymned that Indra's praise.
@@ -558,7 +570,20 @@ the sacrifice, sensory power, through the oblation.
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-त᳓म् । इ᳓न्द्रम् । पश᳓वः । स᳓चा । अश्वि᳓ना । उभा᳓ । स᳓रस्वती । द᳓धानाः । अभि᳓ । अनु । ऊषत । हवि᳓षा । यज्ञ᳓म् । इन्द्रिय᳓म् ।
+- त᳓म् (*TS*-356, *RV*-540, *TK*-49, *AV*-432, *VS-M*-109, *VS-K*-72, *KS*-99, *MS*-487)
+- इ᳓न्द्रम् (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-101/491, *RV*-359/1345, *TK*-1/8, *AV*-125/607, *VS-M*-98/390, *VS-K*-96/352, *KS*-15/109, *MS*-95/617)
+- पश᳓वः (*TS*-206/678, *RV*-2/36, *TK*-1/7, *AV*-55/140, *VS-M*-7/36, *VS-K*-7/29, *KS*-28/94, *MS*-249/795)
+- स᳓चा (*RV*-85, *AV*-15, *VS-M*-8, *VS-K*-11, *KS*-2, *MS*-4)
+- अश्वि᳓ना (*TS*-11/60, *RV*-69/122, *AV*-29/47, *VS-M*-57/111, *VS-K*-52/101, *KS*-8/26, *MS*-42/96)
+- उभा᳓ (*TS*-17/59, *RV*-45/137, *TK*-0/1, *AV*-20/82, *VS-M*-14/28, *VS-K*-17/32, *KS*-1/5, *MS*-11/61)
+- स᳓रस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४, *TS*-20/45, *RV*-44/54, *AV*-15/32, *VS-M*-59/105, *VS-K*-57/92, *KS*-4/8, *MS*-61/99)
+- द᳓धानाः (कानच् चितः पा॰ ६.१.१६३, *TS*-3/5, *RV*-31/68, *AV*-11/18, *VS-M*-6/7, *VS-K*-6/7, *KS*-2/3, *MS*-5/7)
+- अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३, *TS*-345, *RV*-754, *TK*-15, *AV*-270, *VS-M*-97, *VS-K*-108, *KS*-42, *MS*-312)
+- अनु (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१, *RV*-1, *TK*-4, *AV*-1, *VS-M*-2, *VS-K*-1, *KS*-25, *MS*-185)
+- ऊषत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-2)
+- हवि᳓षा (*TS*-39/95, *RV*-56/166, *TK*-15/16, *AV*-52/116, *VS-M*-36/86, *VS-K*-39/77, *KS*-8/37, *MS*-33/167)
+- यज्ञ᳓म् (*TS*-263/840, *RV*-186/448, *TK*-3/21, *AV*-81/231, *VS-M*-88/223, *VS-K*-85/182, *KS*-29/126, *MS*-267/881)
+- इन्द्रिय᳓म् (*TS*-133/191, *RV*-26/41, *TK*-0/1, *AV*-10/21, *VS-M*-86/106, *VS-K*-67/83, *KS*-3/33, *MS*-127/230)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -661,7 +686,7 @@ the sacrifice, sensory power, through the oblation.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/20/70_ya-indra-indriyaM_dadhuH.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Griffith</summary>
 
 Indra whom Bhaga, Savitar, and Varuna supplied with power, Lord of the sacrifice, may he, Good Guardian, love the worshipper.
@@ -721,7 +746,18 @@ and Sutrāman, lord of the oblation, attended the sacrificer.
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-यः᳓ । इ᳓न्द्रः । इन्द्रिय᳓म् । दधुः᳓ । सविता᳓ । व᳓रुणः । भ᳓गः । सः᳓ । सु-त्रा᳓मा । हविः᳓-पतिः । य᳓जमानाय । सश्चत ।
+- यः᳓ (*TS*-687, *RV*-1038, *TK*-123, *AV*-928, *VS-M*-145, *VS-K*-109, *KS*-156, *MS*-766)
+- इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-179/491, *RV*-564/1345, *TK*-5/8, *AV*-307/607, *VS-M*-97/390, *VS-K*-93/352, *KS*-43/109, *MS*-265/617)
+- इन्द्रिय᳓म् (*TS*-133/191, *RV*-26/41, *TK*-0/1, *AV*-10/21, *VS-M*-86/106, *VS-K*-67/83, *KS*-3/33, *MS*-127/230)
+- दधुः᳓ (*RV*-7/8, *AV*-0/2, *VS-M*-1, *VS-K*-5, *MS*-3)
+- सविता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३, *TS*-50/115, *RV*-103/157, *TK*-3, *AV*-80/96, *VS-M*-47/118, *VS-K*-44/108, *KS*-8/26, *MS*-53/105)
+- व᳓रुणः (उनर्वन्नन्तानाम् फि॰ २.९, *TS*-55/117, *RV*-169/308, *TK*-0/1, *AV*-52/113, *VS-M*-42/84, *VS-K*-39/79, *KS*-29/52, *MS*-90/194)
+- भ᳓गः (*TS*-4/13, *RV*-63/115, *TK*-0/1, *AV*-30/65, *VS-M*-8/26, *VS-K*-6/25, *KS*-3/5, *MS*-14/28)
+- सः᳓ (*TS*-766, *RV*-1037, *TK*-78, *AV*-690, *VS-M*-123, *VS-K*-92, *KS*-161, *MS*-740)
+- सु-त्रा᳓मा (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९, *TS*-2/9, *RV*-2/3, *AV*-5/6, *VS-M*-11/24, *VS-K*-10/18, *KS*-0/1, *MS*-8/15)
+- हविः᳓-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८, *RV*-1, *VS-M*-2, *VS-K*-1/2, *MS*-1)
+- य᳓जमानाय (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४, *TS*-36/378, *RV*-21/63, *TK*-1, *AV*-24/46, *VS-M*-16/52, *VS-K*-19/55, *KS*-10/35, *MS*-44/336)
+- सश्चत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-5, *VS-M*-2, *VS-K*-2, *MS*-2)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -828,7 +864,7 @@ and Sutrāman, lord of the oblation, attended the sacrificer.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/20/71_savitA_varuNo.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Griffith</summary>
 
 Savitar, Varuna bestow gifts on the liberal offerer, Strength, power and treasure which the Good Protector took from Namuchi!
@@ -880,7 +916,18 @@ Sutrāman, took the wealth, the power, and the faculty from Namuci.
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-सविता᳓ । व᳓रुणः । अद᳓धत् । य᳓जमानाय । दाशु᳓षे । आ᳓ । दत्त । न᳓मुचेः । व᳓सु । सु-त्रा᳓मा । ब᳓लम् । इन्द्रिय᳓म् ।
+- सविता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३, *TS*-50/115, *RV*-103/157, *TK*-3, *AV*-80/96, *VS-M*-47/118, *VS-K*-44/108, *KS*-8/26, *MS*-53/105)
+- व᳓रुणः (उनर्वन्नन्तानाम् फि॰ २.९, *TS*-55/117, *RV*-169/308, *TK*-0/1, *AV*-52/113, *VS-M*-42/84, *VS-K*-39/79, *KS*-29/52, *MS*-90/194)
+- अद᳓धत्
+- य᳓जमानाय (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४, *TS*-36/378, *RV*-21/63, *TK*-1, *AV*-24/46, *VS-M*-16/52, *VS-K*-19/55, *KS*-10/35, *MS*-44/336)
+- दाशु᳓षे (*TS*-16/18, *RV*-116/139, *AV*-20/21, *VS-M*-8/12, *VS-K*-6/12, *KS*-2, *MS*-11/14)
+- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-1105, *RV*-2810, *TK*-33, *AV*-1042, *VS-M*-464, *VS-K*-399, *KS*-205, *MS*-1134)
+- दत्त (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-7, *RV*-3, *AV*-3, *VS-M*-29, *VS-K*-27, *KS*-1, *MS*-11)
+- न᳓मुचेः (*TS*-1, *RV*-4/9, *AV*-1/4, *VS-M*-5/10, *VS-K*-5/13, *MS*-5/6)
+- व᳓सु (नब्विषयस्यानिसन्तस्य फि॰ २.३, *TS*-14/128, *RV*-99/311, *TK*-0/2, *AV*-27/90, *VS-M*-16/76, *VS-K*-13/80, *KS*-1/22, *MS*-19/113)
+- सु-त्रा᳓मा (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९, *TS*-2/9, *RV*-2/3, *AV*-5/6, *VS-M*-11/24, *VS-K*-10/18, *KS*-0/1, *MS*-8/15)
+- ब᳓लम् (*TS*-24/27, *RV*-13/19, *TK*-6/8, *AV*-41/62, *VS-M*-14/26, *VS-K*-10/21, *KS*-1/5, *MS*-14/22)
+- इन्द्रिय᳓म् (*TS*-133/191, *RV*-26/41, *TK*-0/1, *AV*-10/21, *VS-M*-86/106, *VS-K*-67/83, *KS*-3/33, *MS*-127/230)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -1359,7 +1406,7 @@ Sarasvatī and the sacrificer strengthened Indra with the oblation.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/20/74_tA_nAsatyA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Griffith</summary>
 
 May those Nâsatyas, fair of form, the Men who ride on paths of gold, Oblation-rich Sarasvatî, thou, Indra! help us in our rites.
@@ -1400,6 +1447,7 @@ and Sarasvatī, rich in oblations: protect us, Indra, in our rites!
 - स᳓रस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - हवि᳓ष्मती (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - इ᳓न्द्र (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- क᳓र्म-सु
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - अवत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -1411,7 +1459,17 @@ and Sarasvatī, rich in oblations: protect us, Indra, in our rites!
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-ताः᳓ । ना᳓सत्या । सु-पे᳓शसा । हि᳓रण्य-वर्तनी । न᳓रा । स᳓रस्वती । हवि᳓ष्मती । इ᳓न्द्र । क᳓र्मसु । नः । अवत ।
+- ताः᳓ (*TS*-136, *RV*-70, *TK*-54, *AV*-100, *VS-M*-20, *VS-K*-16, *KS*-43, *MS*-275)
+- ना᳓सत्या (*RV*-32/38, *VS-M*-4/5, *VS-K*-4/5, *MS*-1/2)
+- सु-पे᳓शसा (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९, *TS*-0/1, *RV*-5/18, *AV*-0/2, *VS-M*-6, *VS-K*-6, *MS*-5/9)
+- हि᳓रण्य-वर्तनी (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१, *RV*-6/8, *VS-M*-1, *VS-K*-1, *MS*-1)
+- न᳓रा (*TS*-0/14, *RV*-9/157, *AV*-0/19, *VS-M*-1/8, *VS-K*-1/7, *MS*-1/11)
+- स᳓रस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४, *TS*-20/45, *RV*-44/54, *AV*-15/32, *VS-M*-59/105, *VS-K*-57/92, *KS*-4/8, *MS*-61/99)
+- हवि᳓ष्मती (मतुप् पित् अनुदात्तः पा॰ ३.१.४, *TS*-2/4, *RV*-3/6, *AV*-2, *VS-M*-1/4, *VS-K*-1/3, *MS*-1/3)
+- इ᳓न्द्र (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-19/20, *RV*-226/237, *TK*-1, *AV*-94, *VS-M*-19, *VS-K*-23, *KS*-1, *MS*-7/10)
+- क᳓र्मसु (*RV*-2, *AV*-1, *VS-M*-5, *VS-K*-8, *MS*-1)
+- नः (अनुदात्तम्, पा॰ ८.१.२१, *TS*-587, *RV*-2404, *TK*-10, *AV*-1015, *VS-M*-440, *VS-K*-368, *KS*-117, *MS*-431)
+- अवत (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-9, *RV*-10, *AV*-3, *VS-M*-10, *VS-K*-8, *MS*-4)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -1561,7 +1619,7 @@ and Sarasvatī, rich in oblations: protect us, Indra, in our rites!
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/20/75_tA_bhiShajA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Griffith</summary>
 
 Those Leeches righteous in their deeds, She, rich in milk, Sarasvatî, That Vritra-Mayer hundred-powered, invested Indra with his might.
@@ -1607,6 +1665,7 @@ and that slayer of Vṛtra with hundredfold resource, placed faculty in Indra.
 - सु-दु᳓घा (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
 - स᳓रस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - सः᳓
+- वृत्र-हा᳓ (समासस्य पा॰ ६.१.२२३)
 - शत᳓क्रतुः
 - इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - दधुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -1620,13 +1679,23 @@ and that slayer of Vṛtra with hundredfold resource, placed faculty in Indra.
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- वृत्र-हा᳓ (समासस्य पा॰ ६.१.२२३)
 - दधुः᳓
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-ताः᳓ । भिष᳓जा । सु-क᳓र्मणा । सा᳓ । सु-दु᳓घा । स᳓रस्वती । सः᳓ । वृत्र-हा᳓ । शत᳓-क्रतुः । इ᳓न्द्राय । दधुः । इन्द्रिय᳓म् ।
+- ताः᳓ (*TS*-136, *RV*-70, *TK*-54, *AV*-100, *VS-M*-20, *VS-K*-16, *KS*-43, *MS*-275)
+- भिष᳓जा (*TS*-1/8, *RV*-5/8, *AV*-2/6, *VS-M*-15/19, *VS-K*-15/16, *MS*-8/17)
+- सु-क᳓र्मणा (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९, *RV*-0/5, *AV*-0/1, *VS-M*-1, *VS-K*-1)
+- सा᳓ (*TS*-167, *RV*-89, *TK*-6, *AV*-179, *VS-M*-30, *VS-K*-28, *KS*-60, *MS*-261)
+- सु-दु᳓घा (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९, *TS*-1, *RV*-4/19, *AV*-3/8, *VS-M*-3/7, *VS-K*-3/7, *KS*-1, *MS*-2)
+- स᳓रस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४, *TS*-20/45, *RV*-44/54, *AV*-15/32, *VS-M*-59/105, *VS-K*-57/92, *KS*-4/8, *MS*-61/99)
+- सः᳓ (*TS*-766, *RV*-1037, *TK*-78, *AV*-690, *VS-M*-123, *VS-K*-92, *KS*-161, *MS*-740)
+- वृत्र-हा᳓ (समासस्य पा॰ ६.१.२२३, *TS*-10/14, *RV*-57/67, *AV*-22/24, *VS-M*-5/7, *VS-K*-4/6, *MS*-3/5)
+- शत᳓-क्रतुः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१, *RV*-7/15, *AV*-0/1, *VS-M*-2/5, *VS-K*-1/4, *MS*-0/1)
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-141/491, *RV*-210/1345, *TK*-0/8, *AV*-40/607, *VS-M*-104/390, *VS-K*-78/352, *KS*-29/109, *MS*-156/617)
+- दधुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-17, *AV*-1, *VS-M*-29, *VS-K*-20, *MS*-14)
+- इन्द्रिय᳓म् (*TS*-133/191, *RV*-26/41, *TK*-0/1, *AV*-10/21, *VS-M*-86/106, *VS-K*-67/83, *KS*-3/33, *MS*-127/230)
 </details>
 
 <details><summary>उवट-टीका</summary>

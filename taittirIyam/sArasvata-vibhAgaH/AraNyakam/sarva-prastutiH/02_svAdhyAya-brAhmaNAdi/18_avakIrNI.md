@@ -504,7 +504,7 @@ he puts the life in himself.
 </details>
 </div>
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/Rk/sarvASh_TIkAH/3/05_07/02_varo_daxiNA_vareNaiva.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 The choice gift is the sacrificial gift; by the choice gift he preserves his choice self, for the self is the choice gift.
@@ -524,7 +524,15 @@ The choice gift is the sacrificial gift; by the choice gift he preserves his cho
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-व᳓रः । द᳓क्षिणा । व᳓रेण । एव᳓ । व᳓रम् । स्पृणोति । आत्मा᳓ । हि᳓ । व᳓रः ।
+- व᳓रः (*TS*-9/45, *RV*-0/44, *TB*-4/7, *AV*-1/9, *KS*-0/2, *MS*-14/29)
+- द᳓क्षिणा (णिनि प्रत्ययस्वरः पा॰ ३.१.३, *TS*-69/129, *RV*-28/51, *TB*-50/77, *AV*-7/51, *VS-M*-5/18, *VS-K*-4/15, *KS*-7/21, *MS*-108/161)
+- व᳓रेण (*TS*-0/45, *RV*-2/44, *TB*-0/7, *AV*-0/9, *KS*-0/2, *MS*-5/29)
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४, *TS*-3243, *RV*-173, *TB*-1853, *AV*-335, *VS-M*-24, *VS-K*-13, *KS*-432, *MS*-2378)
+- व᳓रम् (*TS*-30/45, *RV*-28/44, *TB*-3/7, *AV*-2/9, *KS*-1/2, *MS*-9/29)
+- स्पृणोति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-10, *TB*-8, *KS*-4, *MS*-12)
+- आत्मा᳓ (उणा॰ ४.१५२ मनिण्, प्रत्ययस्वरः पा॰ ३.१.३, *TS*-41/165, *RV*-13/20, *TB*-13/79, *AV*-14/62, *VS-M*-12/22, *VS-K*-8/17, *KS*-13/29, *MS*-47/192)
+- हि᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-456, *RV*-662, *TB*-216, *AV*-155, *VS-M*-48, *VS-K*-41, *KS*-58, *MS*-694)
+- व᳓रः (*TS*-9/45, *RV*-0/44, *TB*-4/7, *AV*-1/9, *KS*-0/2, *MS*-14/29)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -875,7 +883,7 @@ The cow (vara) is the Dakṣiṇā (sacrificial fee); he pleases the vara (Ātma
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/kAThakam/Rk/sarvASh_TIkAH/3/05_07/02_varo_daxiNA_vareNaiva.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 The choice gift is the sacrificial gift; by the choice gift he preserves his choice self, for the self is the choice gift.
@@ -895,7 +903,15 @@ The choice gift is the sacrificial gift; by the choice gift he preserves his cho
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-व᳓रः । द᳓क्षिणा । व᳓रेण । एव᳓ । व᳓रम् । स्पृणोति । आत्मा᳓ । हि᳓ । व᳓रः ।
+- व᳓रः (*TS*-9/45, *RV*-0/44, *TB*-4/7, *AV*-1/9, *KS*-0/2, *MS*-14/29)
+- द᳓क्षिणा (णिनि प्रत्ययस्वरः पा॰ ३.१.३, *TS*-69/129, *RV*-28/51, *TB*-50/77, *AV*-7/51, *VS-M*-5/18, *VS-K*-4/15, *KS*-7/21, *MS*-108/161)
+- व᳓रेण (*TS*-0/45, *RV*-2/44, *TB*-0/7, *AV*-0/9, *KS*-0/2, *MS*-5/29)
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४, *TS*-3243, *RV*-173, *TB*-1853, *AV*-335, *VS-M*-24, *VS-K*-13, *KS*-432, *MS*-2378)
+- व᳓रम् (*TS*-30/45, *RV*-28/44, *TB*-3/7, *AV*-2/9, *KS*-1/2, *MS*-9/29)
+- स्पृणोति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-10, *TB*-8, *KS*-4, *MS*-12)
+- आत्मा᳓ (उणा॰ ४.१५२ मनिण्, प्रत्ययस्वरः पा॰ ३.१.३, *TS*-41/165, *RV*-13/20, *TB*-13/79, *AV*-14/62, *VS-M*-12/22, *VS-K*-8/17, *KS*-13/29, *MS*-47/192)
+- हि᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-456, *RV*-662, *TB*-216, *AV*-155, *VS-M*-48, *VS-K*-41, *KS*-58, *MS*-694)
+- व᳓रः (*TS*-9/45, *RV*-0/44, *TB*-4/7, *AV*-1/9, *KS*-0/2, *MS*-14/29)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

@@ -21,7 +21,7 @@ unicode_script: devanagari
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/20/55_samiddho-agnirashvinA_tapto.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Griffith</summary>
 
 Fire hath been kindled, Asvins Twain! the Gharma warmed, the Radiant pressed, Here the Milch-Cow Sarasvatî hath poured bright Soma, Indra's own.
@@ -77,6 +77,7 @@ the milch-cow Sarasvatī milks out Soma, the bright faculty here.
 - अश्विना
 - तप्तः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - घर्मः᳓
+- वि-रा᳓ट् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - सुतः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - दुहे᳓
 - धेनुः᳓
@@ -94,7 +95,20 @@ the milch-cow Sarasvatī milks out Soma, the bright faculty here.
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-स᳓म्-इद्धः । अग्निः᳓ । अश्विना । तप्तः᳓ । घर्मः᳓ । वि-रा᳓ट् । सुतः᳓ । दुहे᳓ । धेनुः᳓ । स᳓रस्वती । सो᳓मम् । शुक्र᳓म् । इह᳓ । इन्द्रिय᳓म् ।
+- स᳓म्-इद्धः (गतिरनन्तरः पा॰ ६.२.४९, *TS*-6/10, *RV*-28/42, *TK*-1/2, *VS-M*-6/12, *VS-K*-5/9, *KS*-1/3, *MS*-3/7)
+- अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३, *TS*-403/1075, *RV*-393/856, *TK*-20/100, *AV*-219/419, *VS-M*-122/324, *VS-K*-116/287, *KS*-72/169, *MS*-475/1168)
+- अश्विना (*TS*-4, *RV*-269, *AV*-31, *VS-M*-18, *VS-K*-13, *KS*-1, *MS*-8)
+- तप्तः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३, *TS*-0/1, *RV*-1/6, *AV*-4/7, *VS-M*-1/4, *VS-K*-1/4, *MS*-0/5)
+- घर्मः᳓ (*TS*-9/18, *RV*-7/25, *AV*-7/18, *VS-M*-10/20, *VS-K*-7/18, *KS*-1/2, *MS*-21/39)
+- वि-रा᳓ट् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९, *TS*-66, *RV*-4, *AV*-22, *VS-M*-10, *VS-K*-7, *KS*-15, *MS*-40)
+- सुतः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३, *TS*-4/19, *RV*-98/392, *AV*-3/62, *VS-M*-5/39, *VS-K*-3/30, *KS*-0/4, *MS*-4/17)
+- दुहे᳓ (*TS*-9, *RV*-3/5, *AV*-5/7, *VS-M*-6, *VS-K*-6, *KS*-0/1, *MS*-11)
+- धेनुः᳓ (*TS*-13/29, *RV*-21/118, *AV*-14/41, *VS-M*-9/20, *VS-K*-8/16, *KS*-3/4, *MS*-24/45)
+- स᳓रस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४, *TS*-20/45, *RV*-44/54, *AV*-15/32, *VS-M*-59/105, *VS-K*-57/92, *KS*-4/8, *MS*-61/99)
+- सो᳓मम् (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-98/288, *RV*-228/728, *TK*-2/4, *AV*-58/214, *VS-M*-39/128, *VS-K*-32/109, *KS*-14/55, *MS*-117/367)
+- शुक्र᳓म् (*TS*-17/67, *RV*-28/105, *TK*-1, *AV*-12/29, *VS-M*-28/57, *VS-K*-24/46, *KS*-6/23, *MS*-35/88)
+- इह᳓ (*TS*-100, *RV*-277, *TK*-1, *AV*-262, *VS-M*-92, *VS-K*-86, *KS*-21, *MS*-79)
+- इन्द्रिय᳓म् (*TS*-133/191, *RV*-26/41, *TK*-0/1, *AV*-10/21, *VS-M*-86/106, *VS-K*-67/83, *KS*-3/33, *MS*-127/230)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
@@ -691,7 +705,7 @@ the two Aśvins, the physicians, placed mead, the medicine, at the pressing.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/20/58_AjuhvAnA_sarasvatIndrAyendriyANi.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Griffith</summary>
 
 Worshipped, Sarasvatî bestowed on Indra, senses, manly power. The Asvins, through oblations paid, combined food, energy, and wealth.
@@ -770,7 +784,19 @@ with refreshments the Aśvins provided food, energy, and wealth.
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-आ-अजु᳓ह्वाना । स᳓रस्वती । इ᳓न्द्राय । इन्द्रिया᳓णि । वीर्य᳙म् । इ᳓डाभिः । अश्वि᳓नौ । इ᳓षम् । स᳓म् । ऊ᳓र्जम् । स᳓म् । रयि᳓म् । दधुः ।
+- आ-अजु᳓ह्वाना
+- स᳓रस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४, *TS*-20/45, *RV*-44/54, *AV*-15/32, *VS-M*-59/105, *VS-K*-57/92, *KS*-4/8, *MS*-61/99)
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-141/491, *RV*-210/1345, *TK*-0/8, *AV*-40/607, *VS-M*-104/390, *VS-K*-78/352, *KS*-29/109, *MS*-156/617)
+- इन्द्रिया᳓णि (*TS*-3/191, *RV*-2/41, *TK*-0/1, *AV*-4/21, *VS-M*-6/106, *VS-K*-5/83, *KS*-0/33, *MS*-11/230)
+- वीर्य᳙म् (यत् तित्स्वरितम् पा॰ ६.१.१८५, *TS*-99, *RV*-25, *TK*-1, *AV*-20, *VS-M*-11, *VS-K*-11, *KS*-12, *MS*-140)
+- इ᳓डाभिः (*TS*-1/45, *RV*-6/53, *AV*-0/10, *VS-M*-7/26, *VS-K*-5/18, *KS*-0/3, *MS*-2/68)
+- अश्वि᳓नौ (*TS*-21/60, *RV*-11/122, *AV*-6/47, *VS-M*-8/111, *VS-K*-6/101, *KS*-1/26, *MS*-18/96)
+- इ᳓षम् (*TS*-27/35, *RV*-98/171, *AV*-13/17, *VS-M*-16/22, *VS-K*-23/28, *KS*-4/6, *MS*-17/23)
+- स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-547, *RV*-608, *TK*-14, *AV*-562, *VS-M*-187, *VS-K*-140, *KS*-121, *MS*-595)
+- ऊ᳓र्जम् (*TS*-73/79, *RV*-36/47, *TK*-1, *AV*-29/32, *VS-M*-21/28, *VS-K*-38/43, *KS*-14/19, *MS*-60/65)
+- स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-547, *RV*-608, *TK*-14, *AV*-562, *VS-M*-187, *VS-K*-140, *KS*-121, *MS*-595)
+- रयि᳓म् (*TS*-41/61, *RV*-198/269, *TK*-0/4, *AV*-50/65, *VS-M*-24/35, *VS-K*-26/35, *KS*-3/5, *MS*-32/44)
+- दधुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-17, *AV*-1, *VS-M*-29, *VS-K*-20, *MS*-14)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -877,7 +903,7 @@ with refreshments the Aśvins provided food, energy, and wealth.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/20/59_ashvinA_namucheH.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Griffith</summary>
 
 The Asvins brought from Namuchi pressed Soma bright with foaming juice. Sarasvatî with sacred grass brought that to Indra for his drink.
@@ -921,6 +947,7 @@ Sarasvatī brought that with sacrificial grass for Indra to drink.
 - सुत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - सो᳓मम् (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - शुक्र᳓म्
+- परि-स्रु᳓ता
 - स᳓रस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - त᳓म्
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
@@ -937,7 +964,18 @@ Sarasvatī brought that with sacrificial grass for Indra to drink.
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-अ᳓श्विना । न᳓मुचेः । सुत᳓म् । सो᳓मम् । शुक्र᳓म् । परि-स्रु᳓ता । स᳓रस्वती । त᳓म । अ᳓भरत् । बर्हि᳓षा । इ᳓न्द्राय । पा᳓तवे ।
+- अ᳓श्विना (*TS*-1/2, *RV*-29/31, *AV*-5, *VS-M*-3, *VS-K*-3, *MS*-2)
+- न᳓मुचेः (*TS*-1, *RV*-4/9, *AV*-1/4, *VS-M*-5/10, *VS-K*-5/13, *MS*-5/6)
+- सुत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३, *TS*-8/19, *RV*-75/392, *AV*-16/62, *VS-M*-11/39, *VS-K*-8/30, *KS*-2/4, *MS*-5/17)
+- सो᳓मम् (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-98/288, *RV*-228/728, *TK*-2/4, *AV*-58/214, *VS-M*-39/128, *VS-K*-32/109, *KS*-14/55, *MS*-117/367)
+- शुक्र᳓म् (*TS*-17/67, *RV*-28/105, *TK*-1, *AV*-12/29, *VS-M*-28/57, *VS-K*-24/46, *KS*-6/23, *MS*-35/88)
+- परि-स्रु᳓ता (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्त प्रत्ययस्वरः पा॰ ३.१.३), *TS*-0/1, *RV*-0/3, *AV*-0/1, *VS-M*-18/22, *VS-K*-9/13, *MS*-17/18)
+- स᳓रस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४, *TS*-20/45, *RV*-44/54, *AV*-15/32, *VS-M*-59/105, *VS-K*-57/92, *KS*-4/8, *MS*-61/99)
+- त᳓म (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-22, *RV*-43, *AV*-23, *VS-M*-10, *VS-K*-8, *KS*-9, *MS*-27)
+- अ᳓भरत् (*RV*-4, *MS*-1)
+- बर्हि᳓षा (*TS*-3/61, *RV*-0/137, *AV*-1/41, *VS-M*-5/41, *VS-K*-5/32, *KS*-0/8, *MS*-6/70)
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-141/491, *RV*-210/1345, *TK*-0/8, *AV*-40/607, *VS-M*-104/390, *VS-K*-78/352, *KS*-29/109, *MS*-156/617)
+- पा᳓तवे (*TS*-0/1, *RV*-16, *AV*-2/7, *VS-M*-3, *VS-K*-2, *KS*-0/1, *MS*-1)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -1052,7 +1090,7 @@ Sarasvatī brought that with sacrificial grass for Indra to drink.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/20/60_kavaShyo_na.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Griffith</summary>
 
 Sarasvatî and Indra with the Asvins Twain milked out desires From heaven and earth, the regions, the resounding and expansive doors.
@@ -1106,11 +1144,14 @@ like Indra the two world-halves milk, Sarasvatī milks all desires.
 - कवष्यः᳙ (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - व्य᳓चस्वतीः (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- अश्वि᳓-भ्याम्
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - दु᳓रः
 - दि᳓शः (पा॰ ३.२.५९, प्रत्ययस्वरः पा॰ ३.१.३)
 - इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- रो᳓दसी
+- उभे᳓
 - दुहे᳓
 - का᳓मान् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - स᳓रस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
@@ -1123,7 +1164,21 @@ like Indra the two world-halves milk, Sarasvatī milks all desires.
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-कवष् । यः᳙ । न᳓ । व्य᳓चस्वतीः । अश्वि᳓भ्याम् । न᳓ । दुरः᳓ । दि᳓शः । इ᳓न्द्रः । न᳓ । रो᳓दसी । दु᳓घे । दुहे᳓ । का᳓मान् । स᳓रस्वती ।
+- कवष्
+- यः᳙ (*TS*-687, *RV*-1038, *TK*-123, *AV*-928, *VS-M*-145, *VS-K*-109, *KS*-156, *MS*-766)
+- न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-758, *RV*-2095, *TK*-49, *AV*-648, *VS-M*-183, *VS-K*-153, *KS*-90, *MS*-728)
+- व्य᳓चस्वतीः (मतुप् पित् अनुदात्तः पा॰ ३.१.४, *TS*-0/4, *RV*-2, *AV*-1, *VS-M*-4/7, *VS-K*-4/8, *MS*-2/5)
+- अश्वि᳓भ्याम् (*TS*-6/60, *RV*-6/122, *AV*-2/47, *VS-M*-24/111, *VS-K*-23/101, *KS*-2/26, *MS*-16/96)
+- न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-758, *RV*-2095, *TK*-49, *AV*-648, *VS-M*-183, *VS-K*-153, *KS*-90, *MS*-728)
+- दुरः᳓ (*TS*-1, *RV*-4, *AV*-1, *VS-K*-0/1, *MS*-1)
+- दि᳓शः (पा॰ ३.२.५९, प्रत्ययस्वरः पा॰ ३.१.३, *TS*-66, *RV*-10, *TK*-8, *AV*-36, *VS-M*-24, *VS-K*-24, *KS*-10, *MS*-64)
+- इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-179/491, *RV*-564/1345, *TK*-5/8, *AV*-307/607, *VS-M*-97/390, *VS-K*-93/352, *KS*-43/109, *MS*-265/617)
+- न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-758, *RV*-2095, *TK*-49, *AV*-648, *VS-M*-183, *VS-K*-153, *KS*-90, *MS*-728)
+- रो᳓दसी (*TS*-14/17, *RV*-186/207, *TK*-1, *AV*-28, *VS-M*-13/15, *VS-K*-13/15, *KS*-2, *MS*-13/16)
+- दु᳓घे (*RV*-0/1, *TK*-0/1, *AV*-0/1, *VS-M*-4, *VS-K*-3, *MS*-1)
+- दुहे᳓ (*TS*-9, *RV*-3/5, *AV*-5/7, *VS-M*-6, *VS-K*-6, *KS*-0/1, *MS*-11)
+- का᳓मान् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-9/59, *RV*-3/75, *TK*-3/43, *AV*-6/64, *VS-M*-3/20, *VS-K*-2/18, *KS*-4/39, *MS*-6/74)
+- स᳓रस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४, *TS*-20/45, *RV*-44/54, *AV*-15/32, *VS-M*-59/105, *VS-K*-57/92, *KS*-4/8, *MS*-61/99)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
@@ -1649,7 +1704,7 @@ you two divine Hotṛs, physicians, protect Indra together at the pressing!
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/20/63_tisrastredhA_sarasvatyashvinA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Griffith</summary>
 
 The Asvins, and the Three, apart, Sarasvatî, Idâ, Bhâratî, As drink to gladden Indra, poured strong Soma with the foaming juice.
@@ -1701,9 +1756,11 @@ pressed strong Soma, the exhilarating drink, with the foaming liquor for Indra.
 - भा᳓रती
 - इ᳓डा
 - तीव्र᳓म्
+- परि-स्रु᳓ता
 - सो᳓मम् (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - सुषुवुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- सुसुवुः
 - म᳓दम्
 </details>
 
@@ -1714,7 +1771,19 @@ pressed strong Soma, the exhilarating drink, with the foaming liquor for Indra.
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-तिस्रः᳓ । त्रेधा᳓ । स᳓रस्वती । अश्वि᳓ना । भा᳓रती । इ᳓डा । तीव्र᳓म् । परि-स्रु᳓ता । सो᳓मम् । इ᳓न्द्राय । सुष । वुः । म᳓दम् ।
+- तिस्रः᳓ (उदात्तयणो हल्पूर्वात् पा॰ ६.१.१७४, *TS*-49, *RV*-48, *TK*-6, *AV*-27, *VS-M*-19, *VS-K*-16, *KS*-3, *MS*-56/57)
+- त्रेधा᳓ (*TS*-12, *RV*-10, *AV*-14, *VS-M*-4, *VS-K*-4, *KS*-1, *MS*-22)
+- स᳓रस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४, *TS*-20/45, *RV*-44/54, *AV*-15/32, *VS-M*-59/105, *VS-K*-57/92, *KS*-4/8, *MS*-61/99)
+- अश्वि᳓ना (*TS*-11/60, *RV*-69/122, *AV*-29/47, *VS-M*-57/111, *VS-K*-52/101, *KS*-8/26, *MS*-42/96)
+- भा᳓रती (*TS*-2, *RV*-8/10, *AV*-3, *VS-M*-9/10, *VS-K*-9/10, *MS*-6)
+- इ᳓डा (*TS*-17/45, *RV*-18/53, *AV*-5/10, *VS-M*-10/26, *VS-K*-10/18, *KS*-1/3, *MS*-31/68)
+- तीव्र᳓म् (*TS*-1/5, *RV*-5/21, *AV*-0/7, *MS*-1/5)
+- परि-स्रु᳓ता (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्त प्रत्ययस्वरः पा॰ ३.१.३), *TS*-0/1, *RV*-0/3, *AV*-0/1, *VS-M*-18/22, *VS-K*-9/13, *MS*-17/18)
+- सो᳓मम् (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-98/288, *RV*-228/728, *TK*-2/4, *AV*-58/214, *VS-M*-39/128, *VS-K*-32/109, *KS*-14/55, *MS*-117/367)
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-141/491, *RV*-210/1345, *TK*-0/8, *AV*-40/607, *VS-M*-104/390, *VS-K*-78/352, *KS*-29/109, *MS*-156/617)
+- सुष (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- वुः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-1)
+- म᳓दम् (*TS*-1/9, *RV*-23/273, *AV*-6/37, *VS-M*-1/11, *VS-K*-1/8, *MS*-3/10)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
@@ -2216,7 +2285,7 @@ yields Sarasvatī, the milch cow.
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/20/66_gobhirna_somamashvinA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>Griffith</summary>
 
 Asvins, to Indra ye with cows, with Mâsara and foaming drink Gave, with Sarasvatî—All hail!—the pressed-out Soma juice and mead.
@@ -2256,6 +2325,7 @@ Svāhā, honey pressed for Indra.
 - सो᳓मम् (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अश्विना
 - मा᳓सरेण
+- परि-स्रु᳓ता
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - अधातम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - स᳓रस्वत्या
@@ -2272,7 +2342,19 @@ Svāhā, honey pressed for Indra.
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-गो᳓भिः । न᳓ । सो᳓मम् । अश्विना । मा᳓सरेण । परिष्कृ᳓ता । स᳓म् । अधाताम् । स᳓रस्वत्या । स्वा᳓हा । इ᳓न्द्रे । सुत᳓म् । म᳓धु ।
+- गो᳓भिः (*TS*-6, *RV*-73, *AV*-20, *VS-M*-9, *VS-K*-6, *MS*-9/10)
+- न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-758, *RV*-2095, *TK*-49, *AV*-648, *VS-M*-183, *VS-K*-153, *KS*-90, *MS*-728)
+- सो᳓मम् (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-98/288, *RV*-228/728, *TK*-2/4, *AV*-58/214, *VS-M*-39/128, *VS-K*-32/109, *KS*-14/55, *MS*-117/367)
+- अश्विना (*TS*-4, *RV*-269, *AV*-31, *VS-M*-18, *VS-K*-13, *KS*-1, *MS*-8)
+- मा᳓सरेण (*VS-M*-2/7, *VS-K*-1/3, *MS*-2/5)
+- परिष्कृ᳓ता (क्त प्रत्ययस्वरः पा॰ ३.१.३)
+- स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-547, *RV*-608, *TK*-14, *AV*-562, *VS-M*-187, *VS-K*-140, *KS*-121, *MS*-595)
+- अधाताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *AV*-2, *MS*-2)
+- स᳓रस्वत्या (*TS*-2/45, *RV*-1/54, *AV*-1/32, *VS-M*-11/105, *VS-K*-8/92, *KS*-3/8, *MS*-8/99)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
+- इ᳓न्द्रे (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-3/491, *RV*-33/1345, *TK*-0/8, *AV*-11/607, *VS-M*-25/390, *VS-K*-22/352, *KS*-0/109, *MS*-8/617)
+- सुत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३, *TS*-8/19, *RV*-75/392, *AV*-16/62, *VS-M*-11/39, *VS-K*-8/30, *KS*-2/4, *MS*-5/17)
+- म᳓धु (नब्विषयस्यानिसन्तस्य फि॰ २.३, *TS*-23/42, *RV*-84/153, *TK*-3, *AV*-54/92, *VS-M*-50/70, *VS-K*-39/57, *KS*-5/13, *MS*-45/60)
 </details>
 
 <details><summary>उवट-टीका</summary>

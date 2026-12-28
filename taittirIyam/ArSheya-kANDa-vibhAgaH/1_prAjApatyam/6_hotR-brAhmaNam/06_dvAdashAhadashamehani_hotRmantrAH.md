@@ -13,6 +13,12 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+This is the end of the sacrifice,  
+namely the tenth day.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्तो॒ वा ए॒ष य॒ज्ञस्य॑ ।  
@@ -21,7 +27,14 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-अ᳓न्तः । वै᳓ । एषः᳓ । यज्ञ᳓स्य । य᳓त् । दश । म᳓म । हः ।
+- अ᳓न्तः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-4, *RV*-4, *TK*-4, *AV*-2, *VS-M*-2, *VS-K*-1, *KS*-1, *MS*-21)
+- वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-2126, *RV*-26, *TK*-135, *AV*-194, *VS-M*-2, *VS-K*-1, *KS*-312, *MS*-3718)
+- एषः᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८, *TS*-392, *RV*-108/112, *TK*-31, *AV*-72, *VS-M*-71, *VS-K*-51, *KS*-78, *MS*-563/566)
+- यज्ञ᳓स्य (*TS*-211/840, *RV*-56/448, *TK*-1/21, *AV*-25/231, *VS-M*-23/223, *VS-K*-15/182, *KS*-18/126, *MS*-174/881)
+- य᳓त् (*TS*-1461, *RV*-1325, *TK*-52, *AV*-725, *VS-M*-158, *VS-K*-128, *KS*-206, *MS*-1754)
+- दश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *AV*-1, *KS*-1, *MS*-1)
+- म᳓म (युष्मदस्मदोर्ङसि पा॰ ६.१.२११, *TS*-28, *RV*-74, *AV*-75, *VS-M*-14, *VS-K*-11, *KS*-5, *MS*-12)
+- हः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -46,6 +59,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+On the tenth day they praise with the verses of the Serpent Queen.
+</details>
+
 <details><summary>मूलम्</summary>
 
 द॒श॒मेऽह॑न्त्सर्परा॒ज्ञिया॑ ऋ॒ग्भिस्स्तु॑वन्ति ।
@@ -53,7 +71,11 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-दशमे᳓ । अहन् । सर्प-राज्ञि᳓याः । ऋग्भिः᳓ । स्तुवन्ति ।
+- दशमे᳓ (*TS*-7/12, *RV*-3/4, *TK*-0/2, *AV*-4/6, *VS-M*-1, *VS-K*-1, *MS*-4/13)
+- अहन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-14, *RV*-12, *AV*-3, *KS*-3, *MS*-36)
+- सर्प-राज्ञि᳓याः (*TS*-3)
+- ऋग्भिः᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८, *TS*-6, *RV*-1, *TK*-1, *AV*-3, *KS*-1, *MS*-1)
+- स्तुवन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-6, *RV*-2, *AV*-2, *KS*-3, *MS*-2)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -77,6 +99,12 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Having reached the end of the sacrifice,  
+they obtain proper food.
+</details>
+
 <details><summary>मूलम्</summary>
 
 य॒ज्ञस्यै॒वान्त॑ङ्ग॒त्वा ।  
@@ -85,7 +113,13 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-यज्ञ᳓स्य । एव᳓ । अ᳓न्तम् । गत्वा᳓ । अन्ना᳓द्यम् । अ᳓व । रुन्धते ।
+- यज्ञ᳓स्य (*TS*-211/840, *RV*-56/448, *TK*-1/21, *AV*-25/231, *VS-M*-23/223, *VS-K*-15/182, *KS*-18/126, *MS*-174/881)
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४, *TS*-3243, *RV*-173, *TK*-76, *AV*-335, *VS-M*-24, *VS-K*-13, *KS*-432, *MS*-2378)
+- अ᳓न्तम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-12/22, *RV*-14/38, *TK*-0/1, *AV*-4/13, *VS-M*-1/4, *VS-K*-1/4, *KS*-0/3, *MS*-15/29)
+- गत्वा᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८, *TS*-7, *AV*-4, *VS-M*-1, *VS-K*-2, *KS*-1, *MS*-7)
+- अन्ना᳓द्यम् (*KS*-4/12, *MS*-52/80)
+- अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-497, *RV*-217, *TK*-2, *AV*-114, *VS-M*-42, *VS-K*-38, *KS*-87, *MS*-451)
+- रुन्धते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-37, *AV*-1, *MS*-1)
 </details>
 </details>
 
@@ -96,6 +130,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+They praise with three \[verses\].
+</details>
+
 <details><summary>मूलम्</summary>
 
 ति॒सृभि॑स्स्तुवन्ति ।
@@ -103,7 +142,8 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-तिसृ᳓भिः । स्तुवन्ति ।
+- तिसृ᳓भिः (*TS*-10, *RV*-1/6, *AV*-2, *VS-M*-3, *VS-K*-2, *KS*-1, *MS*-8/9)
+- स्तुवन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-6, *RV*-2, *AV*-2, *KS*-3, *MS*-2)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -127,6 +167,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Three are these worlds;
+</details>
+
 <details><summary>मूलम्</summary>
 
 त्रय॑ इ॒मे लो॒काः ।
@@ -134,7 +179,9 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-त्र᳓यः । इमे᳓ । लोकाः᳓ ।
+- त्र᳓यः (*TS*-81/162, *RV*-21/153, *TK*-0/8, *AV*-15/59, *VS-M*-3/19, *VS-K*-1/19, *KS*-8/19, *MS*-38/123)
+- इमे᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१, *TS*-73/267, *RV*-105/320, *TK*-1/5, *AV*-55/274, *VS-M*-7/70, *VS-K*-7/73, *KS*-14/46, *MS*-97/368)
+- लोकाः᳓ (*TS*-52/641, *RV*-1/31, *TK*-3/122, *AV*-17/191, *VS-M*-4/48, *VS-K*-4/39, *KS*-6/41, *MS*-30/472)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -151,6 +198,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+from these worlds alone they obtain proper food.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ए॒भ्य ए॒व लो॒केभ्यो॒ऽन्नाद्य॒मव॑ रुन्धते ।
@@ -158,7 +210,12 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-एभ्यः᳓ । एव᳓ । लोके᳓भ्यः । अन्ना᳓द्यम् । अ᳓व । रुन्धते ।
+- एभ्यः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१, *TS*-19, *RV*-2, *AV*-1, *VS-M*-1, *VS-K*-1, *KS*-4, *MS*-43)
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४, *TS*-3243, *RV*-173, *TK*-76, *AV*-335, *VS-M*-24, *VS-K*-13, *KS*-432, *MS*-2378)
+- लोके᳓भ्यः (*TS*-21/641, *RV*-0/31, *TK*-0/122, *AV*-0/191, *VS-M*-1/48, *VS-K*-1/39, *KS*-2/41, *MS*-43/472)
+- अन्ना᳓द्यम् (*KS*-4/12, *MS*-52/80)
+- अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-497, *RV*-217, *TK*-2, *AV*-114, *VS-M*-42, *VS-K*-38, *KS*-87, *MS*-451)
+- रुन्धते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-37, *AV*-1, *MS*-1)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -179,6 +236,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+They contain \[the word\] 'pṛśni';
+</details>
+
 <details><summary>मूलम्</summary>
 
 पृश्ञि॑वतीर्भवन्ति ।
@@ -186,7 +248,9 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-पृ᳓श्ञि । वतीः । भवन्ति ।
+- पृ᳓श्ञि (*TS*-2/22)
+- वतीः (*KS*-1)
+- भवन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-111, *RV*-9, *TK*-1, *AV*-10, *KS*-10, *MS*-104)
 </details>
 </details>
 
@@ -197,6 +261,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+food is indeed 'pṛśni'.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्नव्ँ॒ वै पृश्ञि॑ ॥ 34 ॥
@@ -204,7 +273,9 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-अ᳓न्नम् । वै᳓ । पृ᳓श्ञि ।
+- अ᳓न्नम् (*TS*-185/201, *RV*-27/38, *TK*-4, *AV*-43/57, *VS-M*-6/16, *VS-K*-6/19, *KS*-17/24, *MS*-112/139)
+- वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-2126, *RV*-26, *TK*-135, *AV*-194, *VS-M*-2, *VS-K*-1, *KS*-312, *MS*-3718)
+- पृ᳓श्ञि (*TS*-2/22)
 </details>
 </details>
 
@@ -215,6 +286,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+They obtain food itself.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्न॑मे॒वाव॑ रुन्धते ।
@@ -222,7 +298,10 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-अ᳓न्नम् । एव᳓ । अ᳓व । रुन्धते ।
+- अ᳓न्नम् (*TS*-185/201, *RV*-27/38, *TK*-4, *AV*-43/57, *VS-M*-6/16, *VS-K*-6/19, *KS*-17/24, *MS*-112/139)
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४, *TS*-3243, *RV*-173, *TK*-76, *AV*-335, *VS-M*-24, *VS-K*-13, *KS*-432, *MS*-2378)
+- अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-497, *RV*-217, *TK*-2, *AV*-114, *VS-M*-42, *VS-K*-38, *KS*-87, *MS*-451)
+- रुन्धते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-37, *AV*-1, *MS*-1)
 </details>
 </details>
 
@@ -233,6 +312,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+With the mind he chants the prelude;
+</details>
+
 <details><summary>मूलम्</summary>
 
 मन॑सा॒ प्रस्तौ॑ति ।
@@ -240,7 +324,9 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-म᳓नसा । प्र᳓ । स्तौति ।
+- म᳓नसा (*TS*-58/139, *RV*-116/238, *TK*-2/17, *AV*-59/161, *VS-M*-30/86, *VS-K*-30/75, *KS*-10/30, *MS*-51/124)
+- प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-780, *RV*-1193, *TK*-34, *AV*-569, *VS-M*-203, *VS-K*-188, *KS*-142, *MS*-764)
+- स्तौति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *AV*-4, *MS*-1)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -264,6 +350,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+with the mind he sings the udgītha;
+</details>
+
 <details><summary>मूलम्</summary>
 
 मन॒सोद्गा॑यति ।
@@ -271,7 +362,9 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-म᳓नसा । उ᳓त् । गायति ।
+- म᳓नसा (*TS*-58/139, *RV*-116/238, *TK*-2/17, *AV*-59/161, *VS-M*-30/86, *VS-K*-30/75, *KS*-10/30, *MS*-51/124)
+- उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-274, *RV*-293, *TK*-6, *AV*-294, *VS-M*-114, *VS-K*-80, *KS*-61, *MS*-300)
+- गायति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-5, *RV*-2, *AV*-4, *KS*-4)
 </details>
 </details>
 
@@ -282,6 +375,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+with the mind he chants the response.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मन॑सा॒ प्रति॑हरति ।
@@ -289,7 +387,9 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-म᳓नसा । प्र᳓ति । हरति ।
+- म᳓नसा (*TS*-58/139, *RV*-116/238, *TK*-2/17, *AV*-59/161, *VS-M*-30/86, *VS-K*-30/75, *KS*-10/30, *MS*-51/124)
+- प्र᳓ति (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-334, *RV*-247, *TK*-11, *AV*-196, *KS*-46, *MS*-234)
+- हरति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-42, *AV*-7, *KS*-7, *MS*-30)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -306,6 +406,12 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+For Prajāpati is mind-like;  
+\[it is\] for the attainment of Prajāpati.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मन॑ इव॒ हि प्र॒जाप॑तिः ।  
@@ -314,7 +420,12 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-म᳓नः । इव । हि᳓ । प्रजा᳓-पतिः । प्रजा᳓-पतेः । आ᳓प्त्यै ।
+- म᳓नः (*TS*-65, *RV*-90/92, *TK*-11, *AV*-75, *VS-M*-41, *VS-K*-33, *KS*-18, *MS*-55)
+- इव (अनुदात्तम्, पा॰ ८.१.१८, *TS*-205, *RV*-1, *TK*-3, *AV*-2, *VS-M*-2, *VS-K*-2, *KS*-44, *MS*-203)
+- हि᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-456, *RV*-662, *TK*-6, *AV*-155, *VS-M*-48, *VS-K*-41, *KS*-58, *MS*-694)
+- प्रजा᳓-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८, *TS*-172/307, *RV*-5, *TK*-30/46, *AV*-50/76, *VS-M*-23/44, *VS-K*-20/38, *KS*-30/44, *MS*-186/285)
+- प्रजा᳓-पतेः (पत्यावैश्वर्ये पा॰ ६.२.१८, *TS*-44/307, *RV*-0/5, *TK*-2/46, *AV*-15/76, *VS-M*-5/44, *VS-K*-5/38, *KS*-6/44, *MS*-37/285)
+- आ᳓प्त्यै (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-29, *TK*-2)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -333,6 +444,12 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The gods are the serpents;  
+of them this \[earth\] is the queen.
+</details>
+
 <details><summary>मूलम्</summary>
 
 दे॒वा वै स॒र्पाः ।  
@@ -341,7 +458,12 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-देवाः᳓ । वै᳓ । सर्पाः᳓ । ते᳓षाम् । इय᳓म् । रा᳓ज्ञी ।
+- देवाः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३, *TS*-376/984, *RV*-238/1342, *TK*-12/31, *AV*-283/707, *VS-M*-108/527, *VS-K*-98/490, *KS*-62/200, *MS*-417/1015)
+- वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-2126, *RV*-26, *TK*-135, *AV*-194, *VS-M*-2, *VS-K*-1, *KS*-312, *MS*-3718)
+- सर्पाः᳓ (*TS*-5/18, *RV*-0/1, *AV*-4/13, *VS-M*-1/8, *VS-K*-1/7, *KS*-2, *MS*-4/15)
+- ते᳓षाम् (*TS*-52, *RV*-26, *TK*-1, *AV*-40, *VS-M*-21, *VS-K*-18, *KS*-8, *MS*-56)
+- इय᳓म् (*TS*-104, *RV*-74, *TK*-2, *AV*-68, *VS-M*-10, *VS-K*-9, *KS*-23/24, *MS*-131/149)
+- रा᳓ज्ञी (उणा॰ १.१५४ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-3, *TK*-2, *VS-M*-2, *VS-K*-1, *MS*-0/2)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -371,6 +493,12 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+In that they praise with the verses of the Serpent Queen,  
+they become established on this \[earth\] itself.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत्स॑र्परा॒ज्ञिया॑ ऋ॒ग्भिस्स्तु॒वन्ति॑ ।  
@@ -379,7 +507,14 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-य᳓त् । सर्प-राज्ञि᳓याः । ऋग्भिः᳓ । स्तुव᳓न्ति । अस्या᳓म् । एव᳓ । प्र᳓ति । तिष्ठन्ति ।
+- य᳓त् (*TS*-1461, *RV*-1325, *TK*-52, *AV*-725, *VS-M*-158, *VS-K*-128, *KS*-206, *MS*-1754)
+- सर्प-राज्ञि᳓याः (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-3)
+- ऋग्भिः᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८, *TS*-6, *RV*-1, *TK*-1, *AV*-3, *KS*-1, *MS*-1)
+- स्तुव᳓न्ति (*TS*-1/3, *RV*-0/6, *AV*-0/2, *MS*-0/3)
+- अस्या᳓म् (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१, *TS*-34/49, *RV*-4/28, *TK*-3, *AV*-110/129, *VS-M*-2/6, *VS-K*-2/6, *KS*-9/17, *MS*-57/113)
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४, *TS*-3243, *RV*-173, *TK*-76, *AV*-335, *VS-M*-24, *VS-K*-13, *KS*-432, *MS*-2378)
+- प्र᳓ति (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-334, *RV*-247, *TK*-11, *AV*-196, *KS*-46, *MS*-234)
+- तिष्ठन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-69, *RV*-4, *AV*-7, *MS*-7)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -406,6 +541,11 @@ unicode_script = "devanagari"
 [^egg_1044]: 452:1 According to this (and Tāṇḍya Br. IV, 9, 13) it would seem that the Hotr̥ is not to recite the hymn of the Mānasa-stotra, as prescribed by the Ait. Br. and Āśv.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The Hotṛ recites the Caturhotṛ formulas;
+</details>
+
 <details><summary>मूलम्</summary>
 
 चतु॑र्होतॄ॒न् होता॒ व्याच॑ष्टे ।
@@ -428,7 +568,11 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-च᳓तुर्-होतॄन् । हो᳓ता । वि᳓ । आ᳓ । चष्टे ।
+- च᳓तुर्-होतॄन् (न्रः सङ्ख्यायाः फि॰ २.५, *TK*-1, *KS*-1, *MS*-3)
+- हो᳓ता (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-43/63, *RV*-150/244, *TK*-5/6, *AV*-18/28, *VS-M*-58/73, *VS-K*-43/54, *KS*-14/18, *MS*-68/94)
+- वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-379, *RV*-952, *TK*-7, *AV*-458, *VS-M*-142, *VS-K*-122, *KS*-61, *MS*-469)
+- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-1105, *RV*-2810, *TK*-33, *AV*-1042, *VS-M*-464, *VS-K*-399, *KS*-205, *MS*-1134)
+- चष्टे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-5, *RV*-21, *AV*-4, *VS-M*-3, *VS-K*-3, *KS*-6, *MS*-4)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - माध्यन्दिन-ब्राह्मणम्)</summary>
@@ -474,6 +618,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+he recites along after the chant for appeasement.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्तु॒तमनु॑शँसति॒ शान्त्यै॑ ।
@@ -481,7 +630,10 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-स्तुत᳓म् । अ᳓नु । शंसति । शा᳓न्त्यै ।
+- स्तुत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३, *TS*-7/19, *RV*-0/40, *AV*-1/4, *VS-M*-0/11, *VS-K*-0/9, *KS*-0/1, *MS*-3/12)
+- अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-471, *RV*-475, *TK*-67, *AV*-299, *VS-M*-115, *VS-K*-107, *KS*-45, *MS*-299)
+- शंसति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-1, *AV*-2, *MS*-3)
+- शा᳓न्त्यै (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-32/38, *AV*-0/16, *VS-M*-0/12, *KS*-6/8, *MS*-17/40)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -504,6 +656,12 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+For this is the end of the sacrifice,  
+namely, the tenth day.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्तो॒ वा ए॒ष य॒ज्ञस्य॑ ।  
@@ -512,7 +670,14 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-अ᳓न्तः । वै᳓ । एषः᳓ । यज्ञ᳓स्य । य᳓त् । दश । म᳓म । हः ।
+- अ᳓न्तः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-4, *RV*-4, *TK*-4, *AV*-2, *VS-M*-2, *VS-K*-1, *KS*-1, *MS*-21)
+- वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-2126, *RV*-26, *TK*-135, *AV*-194, *VS-M*-2, *VS-K*-1, *KS*-312, *MS*-3718)
+- एषः᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८, *TS*-392, *RV*-108/112, *TK*-31, *AV*-72, *VS-M*-71, *VS-K*-51, *KS*-78, *MS*-563/566)
+- यज्ञ᳓स्य (*TS*-211/840, *RV*-56/448, *TK*-1/21, *AV*-25/231, *VS-M*-23/223, *VS-K*-15/182, *KS*-18/126, *MS*-174/881)
+- य᳓त् (*TS*-1461, *RV*-1325, *TK*-52, *AV*-725, *VS-M*-158, *VS-K*-128, *KS*-206, *MS*-1754)
+- दश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *AV*-1, *KS*-1, *MS*-1)
+- म᳓म (युष्मदस्मदोर्ङसि पा॰ ६.१.२११, *TS*-28, *RV*-74, *AV*-75, *VS-M*-14, *VS-K*-11, *KS*-5, *MS*-12)
+- हः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -538,6 +703,12 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+This indeed is the supreme secret brahman of the gods,  
+namely, the Caturhotṛ formulas.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ए॒तत्खलु॒ वै दे॒वाना॑म्पर॒मङ्गुह्य॒म्ब्रह्म॑ ।  
@@ -546,7 +717,15 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-एत᳓त् । ख᳓लु । वै᳓ । देवा᳓नाम् । परम᳓म् । गु᳓ह्यम् । ब्र᳓ह्म । य᳓त् । च᳓तुः-होतारः ।
+- एत᳓त् (*TS*-319, *RV*-40, *TK*-12, *AV*-100, *VS-M*-17, *VS-K*-14, *KS*-63, *MS*-866)
+- ख᳓लु (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-144, *RV*-1, *KS*-1, *MS*-68)
+- वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-2126, *RV*-26, *TK*-135, *AV*-194, *VS-M*-2, *VS-K*-1, *KS*-312, *MS*-3718)
+- देवा᳓नाम् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३, *TS*-184/984, *RV*-188/1354, *TK*-3/31, *AV*-111/708, *VS-M*-64/530, *VS-K*-65/492, *KS*-46/200, *MS*-183/1017)
+- परम᳓म् (*TS*-12/45, *RV*-17/74, *TK*-1/2, *AV*-14/53, *VS-M*-10/26, *VS-K*-10/25, *KS*-1/8, *MS*-8/29)
+- गु᳓ह्यम् (*TS*-1/4, *RV*-14/22, *TK*-1, *AV*-1/4, *VS-M*-1/2, *VS-K*-1/2, *MS*-1)
+- ब्र᳓ह्म (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-70/155, *RV*-96/237, *TK*-11/38, *AV*-133/266, *VS-M*-28/55, *VS-K*-23/46, *KS*-17/34, *MS*-108/211)
+- य᳓त् (*TS*-1461, *RV*-1325, *TK*-52, *AV*-725, *VS-M*-158, *VS-K*-128, *KS*-206, *MS*-1754)
+- च᳓तुः-होतारः (*TK*-2/7, *AV*-1, *KS*-1/4, *MS*-7/27)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -563,6 +742,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+On the tenth day he recites the Caturhotṛ formulas:
+</details>
+
 <details><summary>मूलम्</summary>
 
 द॒श॒मेऽहँ॒ श्चतु॑र्होतॄ॒न्व्याच॑ष्टे ।
@@ -570,7 +754,12 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-दशमे᳓ । अहन् । च᳓तुर्-होतॄन् । वि᳓ । आ᳓ । चष्टे ।
+- दशमे᳓ (*TS*-7/12, *RV*-3/4, *TK*-0/2, *AV*-4/6, *VS-M*-1, *VS-K*-1, *MS*-4/13)
+- अहन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-14, *RV*-12, *AV*-3, *KS*-3, *MS*-36)
+- च᳓तुर्-होतॄन् (न्रः सङ्ख्यायाः फि॰ २.५, *TK*-1, *KS*-1, *MS*-3)
+- वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-379, *RV*-952, *TK*-7, *AV*-458, *VS-M*-142, *VS-K*-122, *KS*-61, *MS*-469)
+- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-1105, *RV*-2810, *TK*-33, *AV*-1042, *VS-M*-464, *VS-K*-399, *KS*-205, *MS*-1134)
+- चष्टे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-5, *RV*-21, *AV*-4, *VS-M*-3, *VS-K*-3, *KS*-6, *MS*-4)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -587,6 +776,12 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+having gone to the very end of the sacrifice,  
+he secures the supreme secret brahman of the gods.
+</details>
+
 <details><summary>मूलम्</summary>
 
 य॒ज्ञस्यै॒वान्त॑ङ्ग॒त्वा ।  
@@ -595,7 +790,16 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-यज्ञ᳓स्य । एव᳓ । अ᳓न्तम् । गत्वा᳓ । परम᳓म् । देवा᳓नाम् । गु᳓ह्यम् । ब्र᳓ह्म । अ᳓व । रुन्धे ।
+- यज्ञ᳓स्य (*TS*-211/840, *RV*-56/448, *TK*-1/21, *AV*-25/231, *VS-M*-23/223, *VS-K*-15/182, *KS*-18/126, *MS*-174/881)
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४, *TS*-3243, *RV*-173, *TK*-76, *AV*-335, *VS-M*-24, *VS-K*-13, *KS*-432, *MS*-2378)
+- अ᳓न्तम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-12/22, *RV*-14/38, *TK*-0/1, *AV*-4/13, *VS-M*-1/4, *VS-K*-1/4, *KS*-0/3, *MS*-15/29)
+- गत्वा᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८, *TS*-7, *AV*-4, *VS-M*-1, *VS-K*-2, *KS*-1, *MS*-7)
+- परम᳓म् (*TS*-12/45, *RV*-17/74, *TK*-1/2, *AV*-14/53, *VS-M*-10/26, *VS-K*-10/25, *KS*-1/8, *MS*-8/29)
+- देवा᳓नाम् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३, *TS*-184/984, *RV*-188/1354, *TK*-3/31, *AV*-111/708, *VS-M*-64/530, *VS-K*-65/492, *KS*-46/200, *MS*-183/1017)
+- गु᳓ह्यम् (*TS*-1/4, *RV*-14/22, *TK*-1, *AV*-1/4, *VS-M*-1/2, *VS-K*-1/2, *MS*-1)
+- ब्र᳓ह्म (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-70/155, *RV*-96/237, *TK*-11/38, *AV*-133/266, *VS-M*-28/55, *VS-K*-23/46, *KS*-17/34, *MS*-108/211)
+- अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-497, *RV*-217, *TK*-2, *AV*-114, *VS-M*-42, *VS-K*-38, *KS*-87, *MS*-451)
+- रुन्धे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *AV*-1, *KS*-4, *MS*-1)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -611,6 +815,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+He brings it to light.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदे॒व प्र॑का॒शङ्ग॑मयति ॥ 36 ॥
@@ -618,7 +827,10 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-त᳓त् । एव᳓ । प्र-काश᳓म् । गमयति ।
+- त᳓त् (*TS*-687, *RV*-552, *TK*-43, *AV*-391, *VS-M*-119, *VS-K*-88, *KS*-124, *MS*-1095)
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४, *TS*-3243, *RV*-173, *TK*-76, *AV*-335, *VS-M*-24, *VS-K*-13, *KS*-432, *MS*-2378)
+- प्र-काश᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९, *TS*-2, *RV*-0/1, *KS*-1, *MS*-2/3)
+- गमयति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-50, *AV*-1, *KS*-9, *MS*-28)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -635,6 +847,12 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+That \[brahman\], having gone to light,  
+brings him to the light of offspring.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदे॑नम्प्रका॒शङ्ग॒तम् ।  
@@ -643,7 +861,13 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-त᳓त् । एनम् । प्र-काश᳓म् । गत᳓म् । प्र-काश᳓म् । प्र-जा᳓नाम् । गमयति ।
+- त᳓त् (*TS*-687, *RV*-552, *TK*-43, *AV*-391, *VS-M*-119, *VS-K*-88, *KS*-124, *MS*-1095)
+- एनम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४, *TS*-568, *RV*-76, *TK*-26, *AV*-250, *VS-M*-27, *VS-K*-20, *KS*-89, *MS*-608)
+- प्र-काश᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९, *TS*-2, *RV*-0/1, *KS*-1, *MS*-2/3)
+- गत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३, *TS*-0/1, *RV*-3/4, *AV*-0/3, *MS*-1/4)
+- प्र-काश᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९, *TS*-2, *RV*-0/1, *KS*-1, *MS*-2/3)
+- प्र-जा᳓नाम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-29/463, *RV*-0/70, *TK*-0/13, *AV*-6/164, *VS-M*-6/68, *VS-K*-3/58, *KS*-4/71, *MS*-34/391)
+- गमयति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-50, *AV*-1, *KS*-9, *MS*-28)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -661,6 +885,12 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+He restrains his speech  
+for the support of the sacrifice.
+</details>
+
 <details><summary>मूलम्</summary>
 
 वाचय्ँ॑यच्छति ।
@@ -669,7 +899,10 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-वा᳓चम् । यच्छति । यज्ञ᳓स्य । धृ᳓त्यै ।
+- वा᳓चम् (*TS*-68/71, *RV*-72/84, *AV*-39/43, *VS-M*-17/18, *VS-K*-15/16, *KS*-10/11, *MS*-92/97)
+- यच्छति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-46, *RV*-2, *KS*-14, *MS*-2)
+- यज्ञ᳓स्य (*TS*-211/840, *RV*-56/448, *TK*-1/21, *AV*-25/231, *VS-M*-23/223, *VS-K*-15/182, *KS*-18/126, *MS*-174/881)
+- धृ᳓त्यै (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-21/26, *TK*-1, *VS-M*-0/4, *VS-K*-0/2, *KS*-4/5, *MS*-23/25)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -694,6 +927,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Day belongs to the deity of the sacrificer;
+</details>
+
 <details><summary>मूलम्</summary>
 
 य॒ज॒मा॒न॒दे॒व॒त्यव्ँ॑ वा अहः॑ ।
@@ -701,7 +939,9 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-यजमान-देवत्य᳙म् । वै᳓ । अ᳓हः ।
+- यजमान-देवत्य᳙म् (यत् तित्स्वरितम् पा॰ ६.१.१८५, *TS*-0/1)
+- वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-2126, *RV*-26, *TK*-135, *AV*-194, *VS-M*-2, *VS-K*-1, *KS*-312, *MS*-3718)
+- अ᳓हः (उणा॰ १.१५६ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-50/84, *RV*-8/66, *TK*-1/4, *AV*-22/43, *VS-M*-4/9, *VS-K*-8/13, *KS*-4/5, *MS*-35/47)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -718,6 +958,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+night belongs to the deity of the rival.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भ्रा॒तृ॒व्य॒दे॒व॒त्या॑ रात्रिः॑ ।
@@ -725,7 +970,8 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-भ्रातृव्य-देवत्या᳙ । रा᳓त्रिः ।
+- भ्रातृव्य-देवत्या᳙ (यत् तित्स्वरितम् पा॰ ६.१.१८५, *TS*-2/4, *KS*-1/2, *MS*-1/2)
+- रा᳓त्रिः (*TS*-10/49, *RV*-0/11, *TK*-0/11, *AV*-1/54, *VS-M*-5/14, *VS-K*-5/18, *KS*-0/10, *MS*-21/58)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -764,6 +1010,12 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+By day he should meditate on the night;  
+thereby he deprives the rival of his world.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अह्ना॒ रात्रि॑न्ध्यायेत् ।
@@ -772,7 +1024,14 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-अ᳓ह्ना । रा᳓त्रिम् । ध्यायेत् । भ्रा᳓तृव्यस्य । एव᳓ । त᳓त् । लोक᳓म् । वृङ्क्ते ।
+- अ᳓ह्ना (*TS*-3/30, *RV*-2/50, *TK*-2/4, *AV*-3/19, *VS-M*-1/9, *VS-K*-1/7, *MS*-3/26)
+- रा᳓त्रिम् (*TS*-8/49, *RV*-0/11, *TK*-2/11, *AV*-14/54, *VS-M*-0/14, *VS-K*-0/18, *KS*-0/10, *MS*-3/58)
+- ध्यायेत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-11, *KS*-1, *MS*-9)
+- भ्रा᳓तृव्यस्य (*TS*-20/143, *TK*-0/1, *AV*-8/13, *VS-M*-2, *VS-K*-1, *KS*-2/17, *MS*-33/171)
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४, *TS*-3243, *RV*-173, *TK*-76, *AV*-335, *VS-M*-24, *VS-K*-13, *KS*-432, *MS*-2378)
+- त᳓त् (*TS*-687, *RV*-552, *TK*-43, *AV*-391, *VS-M*-119, *VS-K*-88, *KS*-124, *MS*-1095)
+- लोक᳓म् (*TS*-207/641, *RV*-23/31, *TK*-69/122, *AV*-71/191, *VS-M*-15/48, *VS-K*-13/39, *KS*-20/41, *MS*-143/472)
+- वृङ्क्ते (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-32, *RV*-1, *KS*-2, *MS*-29)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -794,6 +1053,12 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+If he should release speech by day,  
+he would leave the day over for the rival.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यद्दिवा॒ वाचव्ँ॑विसृ॒जेत् ।  
@@ -802,7 +1067,13 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-य᳓त् । दि᳓वा । वा᳓चम् । वि । सृजे᳓त् । अ᳓हः । भ्रा᳓तृव्यायो᳓च्छिंषेत् ।
+- य᳓त् (*TS*-1461, *RV*-1325, *TK*-52, *AV*-725, *VS-M*-158, *VS-K*-128, *KS*-206, *MS*-1754)
+- दि᳓वा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-9, *RV*-26, *AV*-15, *VS-M*-7, *VS-K*-7, *KS*-1, *MS*-23)
+- वा᳓चम् (*TS*-68/71, *RV*-72/84, *AV*-39/43, *VS-M*-17/18, *VS-K*-15/16, *KS*-10/11, *MS*-92/97)
+- वि (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१, *TK*-3, *AV*-1, *VS-M*-2, *VS-K*-2, *KS*-21, *MS*-117)
+- सृजे᳓त् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तुदादिभ्यः शः पा॰ ३.१.७७, *MS*-1)
+- अ᳓हः (उणा॰ १.१५६ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-50/84, *RV*-8/66, *TK*-1/4, *AV*-22/43, *VS-M*-4/9, *VS-K*-8/13, *KS*-4/5, *MS*-35/47)
+- भ्रा᳓तृव्यायो᳓च्छिंषेत्
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -826,6 +1097,12 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+If he should release \[speech\] by night,  
+he would leave the night over for the rival.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यन्नक्तव्ँ॑विसृ॒जेत् ।  
@@ -834,7 +1111,12 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-य᳓त् । न᳓क्तम् । वि । सृजे᳓त् । रा᳓त् । रिम्भ्रा᳓तृव्यायो᳓च्छिंषेत् ।
+- य᳓त् (*TS*-1461, *RV*-1325, *TK*-52, *AV*-725, *VS-M*-158, *VS-K*-128, *KS*-206, *MS*-1754)
+- न᳓क्तम् (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-15, *RV*-33, *AV*-11, *VS-M*-8, *VS-K*-6, *KS*-3, *MS*-22)
+- वि (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१, *TK*-3, *AV*-1, *VS-M*-2, *VS-K*-2, *KS*-21, *MS*-117)
+- सृजे᳓त् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तुदादिभ्यः शः पा॰ ३.१.७७, *MS*-1)
+- रा᳓त् (*MS*-1)
+- रिम्भ्रा᳓तृव्यायो᳓च्छिंषेत्
 </details>
 </details>
 
@@ -845,6 +1127,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+When the sun is above the trees, he releases his speech:
+</details>
+
 <details><summary>मूलम्</summary>
 
 अ॒धि॒वृ॒क्ष॒सू॒र्ये वाचव्ँ॒विसृ॑जति ।
@@ -852,7 +1139,10 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-अधिवृक्षसूर्ये᳓ । वा᳓चम् । वि᳓ । सृजति ।
+- अधिवृक्षसूर्ये᳓
+- वा᳓चम् (*TS*-68/71, *RV*-72/84, *AV*-39/43, *VS-M*-17/18, *VS-K*-15/16, *KS*-10/11, *MS*-92/97)
+- वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-379, *RV*-952, *TK*-7, *AV*-458, *VS-M*-142, *VS-K*-122, *KS*-61, *MS*-469)
+- सृजति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-31, *RV*-1, *AV*-5, *KS*-3, *MS*-22)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -874,6 +1164,12 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+he leaves only so much of the world over for him  
+as \[the time\] while the sun sets.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ए॒ताव॑न्तमे॒वास्मै॑ लो॒कमुच्छिँ॑षति ।
@@ -882,7 +1178,16 @@ unicode_script = "devanagari"
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-एता᳓वन्तम् । एव᳓ । अ᳓स्मै । लोक᳓म् । उ᳓त् । शिंषति । या᳓वत् । आदित्यः᳓ । अस्तम् । ए᳓ति ।
+- एता᳓वन्तम् (*TS*-0/13, *RV*-1, *VS-M*-0/1, *VS-K*-0/1, *MS*-0/1)
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४, *TS*-3243, *RV*-173, *TK*-76, *AV*-335, *VS-M*-24, *VS-K*-13, *KS*-432, *MS*-2378)
+- अ᳓स्मै (*RV*-5, *TK*-1, *AV*-4, *KS*-20, *MS*-147)
+- लोक᳓म् (*TS*-207/641, *RV*-23/31, *TK*-69/122, *AV*-71/191, *VS-M*-15/48, *VS-K*-13/39, *KS*-20/41, *MS*-143/472)
+- उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-274, *RV*-293, *TK*-6, *AV*-294, *VS-M*-114, *VS-K*-80, *KS*-61, *MS*-300)
+- शिंषति (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-3)
+- या᳓वत् (*TS*-20, *RV*-10, *TK*-9, *AV*-21, *VS-M*-1, *VS-K*-1, *KS*-10, *MS*-39)
+- आदित्यः᳓ (*TS*-59/187, *RV*-8/91, *TK*-5/21, *AV*-13/71, *VS-M*-4/44, *VS-K*-3/46, *KS*-5/46, *MS*-80/218)
+- अस्तम्
+- ए᳓ति (पादादावनिघातः पा॰ ८.१.२८; पा॰ ६.१.१८६, *TS*-2, *RV*-21, *TK*-2, *AV*-6, *VS-M*-4, *VS-K*-4, *KS*-14, *MS*-61)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

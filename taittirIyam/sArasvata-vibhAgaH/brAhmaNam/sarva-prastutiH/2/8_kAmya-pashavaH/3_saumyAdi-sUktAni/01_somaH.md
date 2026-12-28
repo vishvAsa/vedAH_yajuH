@@ -19,7 +19,7 @@ title = "०१ सोमः"
 </details>
 
 <div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/091/20_somo_dhenuM.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सोमः
@@ -168,7 +168,23 @@ yáḥ ← yá- (pronoun)
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-सो᳓मः । धेनु᳓म् । सो᳓मः । अ᳓र्वन्तम् । आशु᳓म् । सो᳓मः । वीर᳓म् । कर्मण्य᳙म् । ददातु । सादन्य᳙म् । विदथ्य᳙म् । सभे᳓यम् । पितुः । श्र᳓वणम् । यः᳓ । द᳓दाशत् । अस्मै ।
+- सो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-96/288, *RV*-229/728, *TK*-2/4, *AV*-89/214, *VS-M*-48/128, *VS-K*-43/109, *KS*-25/55, *MS*-121/367)
+- धेनु᳓म् (*TS*-3/29, *RV*-25/118, *AV*-9/41, *VS-M*-3/20, *VS-K*-3/16, *KS*-0/4, *MS*-5/45)
+- सो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-96/288, *RV*-229/728, *TK*-2/4, *AV*-89/214, *VS-M*-48/128, *VS-K*-43/109, *KS*-25/55, *MS*-121/367)
+- अ᳓र्वन्तम् (शतृ पा॰ ३.१.४ / ६.१.१९७, *TS*-3/4, *RV*-7/19, *AV*-0/1, *VS-M*-4/7, *VS-K*-2/3, *MS*-0/2)
+- आशु᳓म् (*TS*-1/14, *RV*-19/76, *TK*-0/2, *AV*-4/18, *VS-M*-2/11, *VS-K*-1/9, *KS*-1/3, *MS*-0/9)
+- सो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-96/288, *RV*-229/728, *TK*-2/4, *AV*-89/214, *VS-M*-48/128, *VS-K*-43/109, *KS*-25/55, *MS*-121/367)
+- वीर᳓म् (*TS*-4/20, *RV*-22/119, *AV*-6/66, *VS-M*-8/19, *VS-K*-6/15, *KS*-1/3, *MS*-8/28)
+- कर्मण्य᳙म् (यत् तित्स्वरितम् पा॰ ६.१.१८५, *RV*-1, *VS-M*-1, *VS-K*-1)
+- ददातु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-9, *RV*-14, *AV*-13, *VS-M*-8, *VS-K*-3, *KS*-3, *MS*-8)
+- सादन्य᳙म् (यत् तित्स्वरितम् पा॰ ६.१.१८५, *VS-M*-1, *VS-K*-1)
+- विदथ्य᳙म् (यत् तित्स्वरितम् पा॰ ६.१.१८५, *RV*-4, *VS-M*-1, *VS-K*-1)
+- सभे᳓यम् (*TS*-0/1, *RV*-1/2, *AV*-0/1, *VS-M*-1/2, *VS-K*-1, *KS*-0/1, *MS*-0/1)
+- पितुः
+- श्र᳓वणम् (ल्युट् लिति पा॰ ६.१.१९३, *TS*-1, *AV*-0/1, *MS*-1)
+- यः᳓ (*TS*-687, *RV*-1038, *TK*-123, *AV*-928, *VS-M*-145, *VS-K*-109, *KS*-156, *MS*-766)
+- द᳓दाशत् (*RV*-5, *VS-M*-1, *VS-K*-1)
+- अस्मै (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२, *TS*-286, *RV*-132, *TK*-11, *AV*-65, *VS-M*-11, *VS-K*-11, *KS*-24, *MS*-121)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -389,7 +405,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-#### English translation:
+**English translation:**
 
 “To him who present (offerings), **Soma** gives a cow, a swift horse, and a son who is able in affairs, skilful in domestic concerns, assiduous in worship, eminent in society, and who is an honour to his father.”
 </details>

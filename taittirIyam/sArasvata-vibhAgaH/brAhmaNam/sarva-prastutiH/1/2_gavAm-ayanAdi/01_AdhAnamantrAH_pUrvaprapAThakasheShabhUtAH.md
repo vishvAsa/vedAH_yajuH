@@ -2935,7 +2935,15 @@ yaviṣṭhya ← yáviṣṭhya- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-त᳓म् । त्वा । समि᳓द्भिः । अङ्गिरः । घृते᳓न । वर्धयामसि । बृह᳓त् । शोचा । यविष्ठ्य ।
+- त᳓म् (*TS*-356, *RV*-540, *TK*-49, *AV*-432, *VS-M*-109, *VS-K*-72, *KS*-99, *MS*-487)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३, *TS*-814, *RV*-590, *TK*-46, *AV*-539, *VS-M*-614, *VS-K*-509, *KS*-249, *MS*-753)
+- समि᳓द्भिः (*TS*-2, *RV*-3, *VS-M*-1)
+- अङ्गिरः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-10, *RV*-18, *TK*-1, *AV*-2, *VS-M*-7, *VS-K*-5, *KS*-2, *MS*-6)
+- घृते᳓न (क्तः प्रत्ययस्वरः पा॰ ३.१.३, *TS*-37, *RV*-31, *TK*-1, *AV*-35, *VS-M*-21, *VS-K*-21, *KS*-8, *MS*-29)
+- वर्धयामसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-2, *AV*-1, *VS-M*-1)
+- बृह᳓त् (*TS*-57, *RV*-151, *AV*-43, *VS-M*-27, *VS-K*-25, *KS*-6, *MS*-23)
+- शोचा (*TS*-1, *KS*-1)
+- यविष्ठ्य (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-3, *RV*-13, *AV*-1, *VS-M*-3, *VS-K*-3, *MS*-1)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -6578,7 +6586,7 @@ Yama has granted this resting-place of the earth;
 </details>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/1/2_gavAm-ayanAdi/01_AdhAnamantrAH_pUrvaprapAThakasheShabhUtAH/43_saMjnAnam_asi_kAma.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 सं॒ज्ञान॑म् असि काम॒-धर॑णम् ।  
@@ -6593,7 +6601,13 @@ Yama has granted this resting-place of the earth;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-सम्-ज्ञा᳓नम् । असि । काम-ध᳓रणम् । म᳓यि । ते । काम-ध᳓रणम् । भूयात् ।
+- सम्-ज्ञा᳓नम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (ल्युट् लिति पा॰ ६.१.१९३), *TS*-3/4, *RV*-1, *TK*-3, *AV*-6, *VS-M*-2/3, *VS-K*-1, *MS*-8)
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-782, *RV*-204, *TK*-48, *AV*-268, *VS-M*-508, *VS-K*-339, *KS*-223, *MS*-765)
+- काम-ध᳓रणम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (ल्युट् लिति पा॰ ६.१.१९३), *TS*-2, *VS-M*-3, *VS-K*-3, *MS*-2)
+- म᳓यि (*TS*-57, *RV*-8, *TK*-12, *AV*-49, *VS-M*-37, *VS-K*-34, *KS*-9, *MS*-36/39)
+- ते (अनुदात्तम्, पा॰ ८.१.२२, *TS*-541, *RV*-1280, *TK*-35, *AV*-1022, *VS-M*-391, *VS-K*-300, *KS*-163, *MS*-513)
+- काम-ध᳓रणम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (ल्युट् लिति पा॰ ६.१.१९३), *TS*-2, *VS-M*-3, *VS-K*-3, *MS*-2)
+- भूयात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-6, *AV*-1, *VS-M*-7, *VS-K*-4, *KS*-1, *MS*-4)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>

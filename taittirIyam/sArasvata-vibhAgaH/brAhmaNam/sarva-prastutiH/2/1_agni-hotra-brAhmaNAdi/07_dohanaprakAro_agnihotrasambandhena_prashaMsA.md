@@ -23,7 +23,8 @@ Belonging to Rudra in the cow;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-बृ᳓हस्प᳓तेः । उ᳓त्-नीतम् ।
+- बृ᳓हस्प᳓तेः (*TS*-10, *RV*-6, *TK*-2, *AV*-3, *VS-M*-9, *VS-K*-6, *KS*-5, *MS*-14)
+- उ᳓त्-नीतम् (गतिरनन्तरः पा॰ ६.२.४९, *TS*-0/1, *RV*-0/1, *VS-M*-0/1, *VS-K*-0/1, *MS*-3)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -59,7 +60,8 @@ belonging to Vāyu when let loose \[to the calf\];
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-बृ᳓हस्प᳓तेः । उ᳓त्-नीतम् ।
+- बृ᳓हस्प᳓तेः (*TS*-10, *RV*-6, *TK*-2, *AV*-3, *VS-M*-9, *VS-K*-6, *KS*-5, *MS*-14)
+- उ᳓त्-नीतम् (गतिरनन्तरः पा॰ ६.२.४९, *TS*-0/1, *RV*-0/1, *VS-M*-0/1, *VS-K*-0/1, *MS*-3)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -87,7 +89,8 @@ belonging to the Aśvins when being milked;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-वायव्य᳙म् । उ᳓प-सृष्टम् ।
+- वायव्य᳙म् (यत् तित्स्वरितम् पा॰ ६.१.१८५, *TS*-8, *MS*-6)
+- उ᳓प-सृष्टम् (गतिरनन्तरः पा॰ ६.२.४९, *MS*-0/1)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -116,7 +119,8 @@ belonging to Soma when milked;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-सौम्य᳓म् । दुग्ध᳓म् ।
+- सौम्य᳓म् (*TS*-20/49, *TK*-0/1, *VS-M*-0/5, *VS-K*-0/4, *KS*-1/11, *MS*-8/46)
+- दुग्ध᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३, *TS*-2/7, *RV*-8/10, *AV*-5/8, *VS-M*-3, *VS-K*-2, *KS*-0/1, *MS*-3/10)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -149,7 +153,8 @@ belonging to Varuṇa when placed on the fire;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-वारुण᳓म् । अ᳓धि-श्रितम् ।
+- वारुण᳓म् (*TS*-19/30, *AV*-0/2, *VS-M*-0/4, *VS-K*-0/3, *KS*-6/7, *MS*-21/43)
+- अ᳓धि-श्रितम् (गतिरनन्तरः पा॰ ६.२.४९, *AV*-0/1, *MS*-3/5)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -182,7 +187,8 @@ belonging to the Viśvedevas are the drops;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-वैश्व-देवाः᳓ । भिन्द᳓वः ।
+- वैश्व-देवाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३), *TS*-5/43, *AV*-0/1, *VS-M*-1/9, *VS-K*-1/6, *KS*-0/4, *MS*-1/45)
+- भिन्द᳓वः (*TS*-0/1, *RV*-0/1)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -215,7 +221,8 @@ belonging to Pūṣan when boiling up;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-पौष्ण᳓म् । उ᳓दन्तम् ।
+- पौष्ण᳓म् (*TS*-8/16, *VS-M*-0/6, *VS-K*-0/5, *KS*-0/2, *MS*-4/25)
+- उ᳓दन्तम् (*MS*-1)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -243,7 +250,8 @@ belonging to Sarasvatī when overflowing;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-सारस्वत᳓म् । वि-स्य᳓न्दमानम् ।
+- सारस्वत᳓म् (*TS*-6/10, *RV*-0/2, *VS-M*-1/3, *VS-K*-1/3, *KS*-1/5, *MS*-6/16)
+- वि-स्य᳓न्दमानम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४))
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -276,7 +284,8 @@ belonging to Mitra the scum;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-पौष्ण᳓म् । उ᳓दन्तम् ।
+- पौष्ण᳓म् (*TS*-8/16, *VS-M*-0/6, *VS-K*-0/5, *KS*-0/2, *MS*-4/25)
+- उ᳓दन्तम् (*MS*-1)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -304,7 +313,8 @@ belonging to Dhātṛ
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-मैत्र᳓म् । श᳓रः ।
+- मैत्र᳓म् (*TS*-7/10, *VS-M*-0/2, *VS-K*-0/2, *KS*-0/1, *MS*-4/9)
+- श᳓रः (*TS*-1, *AV*-1, *MS*-1/2)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -337,7 +347,8 @@ when removed \[from the fire\];
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-धातुः᳓ । उ᳓त्-वासितम् ।
+- धातुः᳓ (*TS*-11/48, *RV*-3/16, *TK*-0/1, *AV*-2/38, *VS-M*-3/17, *VS-K*-2/12, *KS*-1/4, *MS*-3/28)
+- उ᳓त्-वासितम् (गतिरनन्तरः पा॰ ६.२.४९, *MS*-2)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -370,7 +381,8 @@ belonging to Bṛhaspati when ladled out;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-बृ᳓हस्प᳓तेः । उ᳓त्-नीतम् ।
+- बृ᳓हस्प᳓तेः (*TS*-10, *RV*-6, *TK*-2, *AV*-3, *VS-M*-9, *VS-K*-6, *KS*-5, *MS*-14)
+- उ᳓त्-नीतम् (गतिरनन्तरः पा॰ ६.२.४९, *TS*-0/1, *RV*-0/1, *VS-M*-0/1, *VS-K*-0/1, *MS*-3)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -403,7 +415,8 @@ belonging to Savitṛ when stepped forward;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-सवितुः᳓ । प्र᳓-क्रान्तम् ।
+- सवितुः᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३, *TS*-37/115, *RV*-33/157, *TK*-0/3, *AV*-7/96, *VS-M*-52/118, *VS-K*-46/108, *KS*-14/26, *MS*-26/105)
+- प्र᳓-क्रान्तम् (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -431,7 +444,8 @@ belonging to heaven and earth
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-द्यावा-पृथिव्य᳙म् । ह्रिय᳓माणम् ।
+- द्यावा-पृथिव्य᳙म् (यत् तित्स्वरितम् पा॰ ६.१.१८५, *TS*-2/10, *KS*-0/2)
+- ह्रिय᳓माणम् (यक् पा॰ ३.१.६७, पा॰ ३.१.३, *TS*-1, *VS-M*-0/1, *VS-K*-0/1)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -464,7 +478,8 @@ when being carried;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-ऐन्द्राग्न᳓म् । उ᳓प-सन्नम् ।
+- ऐन्द्राग्न᳓म् (*AV*-2, *VS-M*-0/6, *VS-K*-0/3, *KS*-1/4, *MS*-18/36)
+- उ᳓प-सन्नम् (गतिरनन्तरः पा॰ ६.२.४९, *MS*-1)
 </details>
 </details>
 
@@ -487,7 +502,8 @@ belonging to Indra
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-ऐन्द्राग्न᳓म् । उ᳓प-सन्नम् ।
+- ऐन्द्राग्न᳓म् (*AV*-2, *VS-M*-0/6, *VS-K*-0/3, *KS*-1/4, *MS*-18/36)
+- उ᳓प-सन्नम् (गतिरनन्तरः पा॰ ६.२.४९, *MS*-1)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -520,7 +536,8 @@ and Agni when set down;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-सवितुः᳓ । प्र᳓-क्रान्तम् ।
+- सवितुः᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३, *TS*-37/115, *RV*-33/157, *TK*-0/3, *AV*-7/96, *VS-M*-52/118, *VS-K*-46/108, *KS*-14/26, *MS*-26/105)
+- प्र᳓-क्रान्तम् (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -548,7 +565,10 @@ belonging to Agni the first oblation;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-अग्नेः᳓ । पू᳓र्वा । अ᳓हु । तिः ।
+- अग्नेः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३, *TS*-163/1075, *RV*-54/856, *TK*-7/100, *AV*-43/419, *VS-M*-49/324, *VS-K*-44/287, *KS*-21/169, *MS*-184/1168)
+- पू᳓र्वा (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-1/77, *RV*-7/115, *TK*-0/4, *AV*-7/88, *VS-M*-1/20, *VS-K*-1/15, *KS*-0/9, *MS*-5/94)
+- अ᳓हु (नब्विषयस्यानिसन्तस्य फि॰ २.३, *TS*-0/1, *AV*-0/1, *KS*-1)
+- तिः
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -581,7 +601,8 @@ belonging to Prajāpati the second;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-प्रजा᳓-पतेः । उ᳓त्-तरा ।
+- प्रजा᳓-पतेः (पत्यावैश्वर्ये पा॰ ६.२.१८, *TS*-44/307, *RV*-0/5, *TK*-2/46, *AV*-15/76, *VS-M*-5/44, *VS-K*-5/38, *KS*-6/44, *MS*-37/285)
+- उ᳓त्-तरा (तरप् पित् अनुदात्तः पा॰ ३.१.४, *TS*-3/86, *RV*-9/59, *TK*-0/5, *AV*-6/36, *VS-M*-0/12, *VS-K*-0/10, *KS*-1/8, *MS*-7/72)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -614,7 +635,8 @@ belonging to Indra when offered.
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-ऐन्द्र᳓म् । हुत᳓म् ।
+- ऐन्द्र᳓म् (*TS*-42/75, *AV*-0/3, *VS-M*-6/9, *VS-K*-5/6, *KS*-3/6, *MS*-29/91)
+- हुत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३, *TS*-8/14, *RV*-0/1, *AV*-11/18, *VS-M*-2/3, *VS-K*-1/2, *KS*-0/8, *MS*-12/19)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
