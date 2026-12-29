@@ -69,9 +69,8 @@ May I be pleasing to speech; pleasing to the lord of speech, O divine speech. Th
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/1/10_pravRttahomAdimantrAbhidhAnam/05_RchA_stomam.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/1/10_pravRttahomAdimantrAbhidhAnam/05_RchA_stomam.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 By the Rc make the Soma to prosper,  
@@ -129,7 +128,6 @@ the Bṛhat having the gāyatra as its course!
 **समानान्तराणि:** cf. Mâitr. S. 2, 7, 1.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -214,9 +212,8 @@ Over it I say Hail! and offer it to Indra.
 **स्वा᳓हाकृतम्** इ᳓न्द्राय त᳓ञ् **जुहोमि** ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/1/10_pravRttahomAdimantrAbhidhAnam/12_yo_draphso.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/1/10_pravRttahomAdimantrAbhidhAnam/12_yo_draphso.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The drop, the shoot, that hath fallen on the ground,  
@@ -307,7 +304,6 @@ from the parched grains, the Soma, the Manthin cup, O Indra, from the Śukra cup
 - **[524_3]** So W 1, ohne Accent; T4 धानासोम᳓न्मन्थि᳓न; Ch धानासोमा मन्थित; cf. TS 3, 1, 10, 1. (Thus W1, without accent; T4 धानासोम᳓न्मन्थि᳓न; Ch धानासोमा मन्थित; cf. TS 3, 1, 10, 1.)
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -741,9 +737,8 @@ verily he makes the sacrifice.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/1/10_pravRttahomAdimantrAbhidhAnam/35_viShNo_tvan.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/1/10_pravRttahomAdimantrAbhidhAnam/35_viShNo_tvan.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 O Visnu, as our nearest, O mighty one, grant us protection; the streams dripping honey milk for thee the unfailing source.
@@ -782,7 +777,6 @@ O Visnu, as our nearest, O mighty one, grant us protection; the streams dripping
 मन्त्रार्थस्तु - हे **विष्णो** यज्ञात्मन् सोम **त्वं नः** अस्माकं **अन्तिमः** अन्तिकतमः प्रत्यासन्नतमः । 'तमेतादेश्च' इति कलोपः । सः त्वमस्मभ्यं **शर्म** सुखं **यच्छ** देहि । हे **सहन्त्य** परेषामभिभवितः महाप्रभाव । सहतेरौणादिको झच् । सहन्ताः सोढारः, ततस्स्वार्थिको यः । सहन्त्य ते तव धाराः रसप्रवाहाः मधुश्चुतः मधुरं रसं क्षरन्त्यः **उत्सं** कूपभूतं **अक्षितं** अनुपक्षीणं सोमरसं प्रदुह्रते प्रकर्षेण दुहताम् । तेन यच्छुष्यति तदाप्यायितं भवति । दुहेश्छान्दसे लेटि 'बहुलं छन्दसि' इति रुडागमः ॥
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ब्राह्मणम्</summary>

@@ -30,9 +30,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/11_bhrAtRvyavata_AgrahayaNagrahaH/02_triMshat_trayash.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/11_bhrAtRvyavata_AgrahayaNagrahaH/02_triMshat_trayash.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Three and thirty in troops the Rudras  
@@ -82,7 +81,6 @@ May all of them accept the Soma pressed for the pressing.
 क्व पुनस्ते वर्तन्ते? इत्याह - ये दिवं सचन्ते सेवन्ते, ये च पृथिवीं, ये चाप्सुषदः अन्तरिक्षेणावतीर्णाः; पूरणप्रत्ययान्ता वा ये त्रयो गणिनः, त्रयश्च गणा वर्तन्त इति; ते च विश्वे देवाः इमं सुतं सोमं आग्रयणाख्यं जुषन्तां सेवन्तां सवनाय सवनार्थं तृतीयसवनार्थं; तत्र हि तस्य सावित्रपात्नीवतहारियोजनेषु विनियोगः । यद्वा - तृतीयसवने जुषन्तामिति सप्तम्यर्थे चतुर्थी । 'रुग्णवत्यर्चा भ्रातृव्यवतो गृह्णीयात्' इति ब्राह्मणम् ॥
 </details>
 </details>
-
 </div>
 
 _______

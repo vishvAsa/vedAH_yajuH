@@ -784,7 +784,17 @@ title = "०५ भोजनम्"
 (मधुत्रयम्)
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/10_3_madhu">
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_3/01_madhu_vAtA.md">
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+
+म᳓धु वा᳓ता ऋतायते᳓  
+म᳓धु क्षरन्ति सि᳓न्धवः ।  
+मा᳓द्ध्वीर् नस् सन्त्व् ओ᳓षधीः ॥
+
+</details>
+</div>
+
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 म᳓धु वा᳓ता ऋतायते᳓  
 म᳓धु क्षरन्ति सि᳓न्धवः ।  
@@ -792,7 +802,17 @@ title = "०५ भोजनम्"
 
 </details>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_3/03_madhu_naktam.md">
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+
+म᳓धु न᳓क्तम् उतो᳓ष᳓सि  
+म᳓धुमत् पा᳓र्थिवँ र᳓जः ।   
+म᳓धु द्यौ᳓रस्तु नः पिता᳓ ॥
+
+</details>
+</div>
+
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 म᳓धु न᳓क्तम् उतो᳓ष᳓सि  
 म᳓धुमत् पा᳓र्थिवँ र᳓जः ।   
@@ -800,7 +820,17 @@ title = "०५ भोजनम्"
 
 </details>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/10_3/05_madhumAn_no.md">
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+
+म᳓धुमान् नो व᳓नस्प᳓तिर्  
+म᳓धुमाँ अस्तु सू᳓र्यः ।  
+मा᳓द्ध्वीर् गा᳓वो भवन्तु नः ॥
+
+</details>
+</div>
+
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 म᳓धुमान् नो व᳓नस्प᳓तिर्  
 म᳓धुमाँ अस्तु सू᳓र्यः ।  

@@ -341,9 +341,8 @@ auspicious and healing of suffering—with that be gracious to us, that we may l
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/49_yA_te.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/49_yA_te.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Rudra, with that auspicious form of thine which healeth every day, Auspicious, healer of disease, be kind to us that we may live.
@@ -574,7 +573,6 @@ auspicious and healing of suffering—with that be gracious to us, that we may l
 भावार्थभाषाः -  राजाचे वैद्य वगैरे विद्वानांनी धर्मनीतीचे पालन, औषधांचे दान, शस्त्रक्रिया करून प्रजेला व सेनेला रोगापासून वाचवावे व पुष्ट बनवून प्रसन्न ठेवावे.
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
@@ -1141,9 +1139,8 @@ Dem starken Rudra bringen diese Lieder wir, dem Männerherrscher mit dem aufgewu
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/114/01_imA_rudrAya.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/114/01_imA_rudrAya.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - रुद्रः
@@ -1688,7 +1685,6 @@ Dem starken Rudra bringen diese Lieder wir, dem Männerherrscher mit dem aufgewu
 भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. जेव्हा आप्त, सत्यवादी, धर्मात्मा, वेदांचे ज्ञाते, अध्यापक, उपदेशक, विद्वान, अध्यापिका व उपदेशिका, उत्तम शिक्षणाने ब्रह्मचारी व श्रोत्यांना, ब्रह्मचारिणी व श्रोत्या स्त्रियांना विद्यायुक्त करतात तेव्हाच हे लोक शरीर व आत्मा यांचे बल प्राप्त करून सर्व जगाला सुखी करतात. ॥ १ ॥
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
@@ -2197,9 +2193,8 @@ Sei hold, o Rudra, und verschaffe Freude uns, dir Männerherrscher dienen mit Ve
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/114/02_mRLA_no.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/114/02_mRLA_no.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - रुद्रः
@@ -2686,7 +2681,6 @@ Sei hold, o Rudra, und verschaffe Freude uns, dir Männerherrscher dienen mit Ve
 भावार्थभाषाः -  राजपुरुषांनी स्वतः सुखी व्हावे व सर्व प्रजेला सुखी करावे. या कामी कधी आळस करू नये. प्रजेने राजनीतीच्या नियमांचे पालन करावे व राजपुरुषांना सदैव प्रसन्न ठेवावे. ॥ २ ॥
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
@@ -3295,9 +3289,8 @@ Verletze nicht den grossen, noch den kleinen uns, nicht den erwachsnen, noch auc
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/114/07_mA_no.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/114/07_mA_no.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - रुद्रः
@@ -3884,7 +3877,6 @@ Verletze nicht den grossen, noch den kleinen uns, nicht den erwachsnen, noch auc
 भावार्थभाषाः -  हे माणसांनो ! जसा ईश्वर भेदभाव न करता धार्मिक लोकांना उत्तम कर्मांचे फळ देऊन सुखी करतो व पापी लोकांना पापाचे फळ देऊन पीडित करतो. तसा तुम्हीही चांगला प्रयत्न करा. ॥ ७ ॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/5_rudra-homa-mantrAH/10_drApe_andhasas-pate/07_mA_nas.md">
@@ -3899,9 +3891,8 @@ Verletze nicht den grossen, noch den kleinen uns, nicht den erwachsnen, noch auc
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/5_rudra-homa-mantrAH/10_drApe_andhasas-pate/07_mA_nas.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/5_rudra-homa-mantrAH/10_drApe_andhasas-pate/07_mA_nas.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Harm us not in our children, our descendants, our life; Harm us not in our cattle, in our horses;  
@@ -4006,7 +3997,6 @@ do not, in anger, slay our heroes, O Rudra; bearing oblations, with reverence le
 - **[367_8]** So T7; Ch विधोम; cf. RV 1, 114, 8. (Thus T7; Ch विधोम; cf. RV 1, 114, 8.)
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
@@ -4488,9 +4478,8 @@ Sing' dem berühmten, jungen Wagenkämpfer, der kräftig angreift, wie ein grimm
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/50_pari_no.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/50_pari_no.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 May Rudra's missile turn aside and spare us, the great wrath of the impetuous One avoid us. Turn, Bounteous God, thy strong bow from our princes, and be thou gracious to our seed and offspring.
@@ -4719,7 +4708,6 @@ Unstring your stiff [bows] away from our patrons; O bountiful one, be gracious t
 भावार्थभाषाः -  राजपुरुषांचा पुरुषार्थ असा असावा की, त्यांनी प्रजेचे रक्षण करावे, दुष्टांचा नाश करावा, धर्मयुक्त श्रेष्ठ वैद्यांनी सर्वांचे आरोग्य व स्वातंत्र्यता सुरक्षित राहील असा प्रयत्न करावा आणि सर्वांना सुखी करावे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -5081,9 +5069,8 @@ those thousands of missiles that are yours, let them strike down another than us
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/52_vikiridra_vilohita.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/52_vikiridra_vilohita.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 O Wound averter, purple-hued, to thee be homage, holy Lord! May all those thousand darts of thine strike dead another one than us.
@@ -5280,7 +5267,6 @@ those thousands of missiles that are yours, let them strike down another than us
 भावार्थभाषाः -  प्रजेने राजपुरुषांना असे म्हणावे की, तुमच्याजवळ जी शस्त्रास्त्रे आहेत त्यामुळे आम्ही सुरक्षित व स्थिर आहोत. त्या शस्त्रास्त्रांनीच तुम्ही शत्रूंचे निवारण करा.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -5298,9 +5284,8 @@ those thousands of missiles that are yours, let them strike down another than us
 **पराची᳓ना** मु᳓खा **कृधि** ॥ [25]
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/53_sahasrANi_sahasrasho.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/53_sahasrANi_sahasrasho.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Thousands of thousands are the shafts, the missiles ready in thy hands: Thou holy Lord, who hast the power, turn thou their points away from us.
@@ -5471,7 +5456,6 @@ The points of those which thou dost rule.
 भावार्थभाषाः -  राजपुरुषांनी आपल्या बलाने राज्य प्राप्त करावे, असंख्य शूर वीर पुरुषांची सेना बाळगावी व सर्व शत्रूंचा पराभव करावा.
 </details>
 </details>
-
 </div>
 
 चतुर्थाष्टके पञ्चमप्रपाठके एकादशोऽनुवाकः

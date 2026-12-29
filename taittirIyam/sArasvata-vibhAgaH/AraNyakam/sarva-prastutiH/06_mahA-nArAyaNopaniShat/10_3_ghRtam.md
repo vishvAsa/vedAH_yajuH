@@ -28,9 +28,8 @@ title = "१० ३ घृतम्"
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/02/003/11_ghRtaM_mimixe.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/02/003/11_ghRtaM_mimixe.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - स्वाहाकृतयः
@@ -581,7 +580,6 @@ Es strömt die Butter, Butter ist sein Ruhsitz, in Butter weilt er, Butter ist s
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जी माणसे यज्ञातील अग्नीप्रमाणे उपकार करून, परोपकाराच्या आश्रयाने इतरांना सुखी करतात तसे स्वतःही उपकृत होऊन आनंदित होतात. ॥ ११ ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -610,9 +608,8 @@ Es strömt die Butter, Butter ist sein Ruhsitz, in Butter weilt er, Butter ist s
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/058/01_samudrAdUrmirmadhumA_N_udAradupAMshunA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/058/01_samudrAdUrmirmadhumA_N_udAradupAMshunA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः सूर्यो वापो वा गावो वा घृतं वा
@@ -1233,5 +1230,4 @@ Dort aus dem Meer entsprang die süsse Welle, durch Somasaft drang sie zu ew'gem
 भावार्थभाषाः -  हे माणसांनो ! भूमीवरील जल सूर्यामुळे वायूद्वारे आकाशात जाते तेथे ईश्वरी सृष्टिक्रमानुसार मधुर गुणांनी युक्त होऊन अमृतस्वरूप होऊन वृष्टी होते, हे जाणा. ॥ १ ॥
 </details>
 </details>
-
 </div>

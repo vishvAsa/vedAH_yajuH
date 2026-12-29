@@ -27,9 +27,8 @@ title = "१० ३ मधु"
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/090/06_madhu_vAtA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/090/06_madhu_vAtA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -482,7 +481,6 @@ Dem frommen Mann ergiessen Meth die Winde, und die Ströme Meth, Uns sein die Kr
 भावार्थभाषाः -  हे अध्यापकानो! तुम्ही व आम्ही मिळून संपूर्ण आनंदासाठी असा प्रयत्न करावा की, ज्यामुळे सृष्टीच्या पदार्थांपासून विद्येद्वारे उपकार ग्रहण करता यावेत. ॥ ६ ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -510,9 +508,8 @@ Dem frommen Mann ergiessen Meth die Winde, und die Ströme Meth, Uns sein die Kr
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/090/07_madhu_naktamutoShaso.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/090/07_madhu_naktamutoShaso.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -966,7 +963,6 @@ Die Nacht sei Meth, die Morgen Meth, und reich an Meth der Erde Raum, Der Himmel
 भावार्थभाषाः -  जसे माणसांसाठी पृथ्वीवरील पदार्थ आनंददायक असतात. तसे अध्यापकांनी सर्व माणसांना गुण, ज्ञान व हस्तक्रियांनी विद्येचा उपयोग करून दिला पाहिजे. ॥ ७ ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -994,9 +990,8 @@ Die Nacht sei Meth, die Morgen Meth, und reich an Meth der Erde Raum, Der Himmel
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/090/08_madhumAnno_vanaspatirmadhumA_N.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/090/08_madhumAnno_vanaspatirmadhumA_N.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1446,5 +1441,4 @@ Uns sei der Waldbaum reich an Meth, und reich an Meth die Sonne uns, Die Kühe r
 भावार्थभाषाः -  हे विद्वान लोकांनो! तुम्ही व आम्ही मिळून असा पुरुषार्थ करावा की ज्यामुळे आमचे सर्व कार्य सिद्ध व्हावे. ॥ ८ ॥
 </details>
 </details>
-
 </div>

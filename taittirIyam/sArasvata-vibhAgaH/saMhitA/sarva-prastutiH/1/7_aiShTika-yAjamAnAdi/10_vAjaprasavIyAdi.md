@@ -26,9 +26,8 @@ title = "१० वाजप्रसवीयादि"
 वयँ᳓ राष्ट्रे᳓ **जाग्रियाम** पुरो᳓हिताः  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/10_vAjaprasavIyAdi/02_vAjasyemam_prasavas.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/10_vAjaprasavIyAdi/02_vAjasyemam_prasavas.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The instigation of strength pressed in aforetime  
@@ -108,7 +107,6 @@ may they be full of sweetness for us; may we be awake in the realm as domestic p
 **वाजस्यान्नस्य प्रसव** उत्पत्तिः, उत्पत्तिहेतुर्वा इदं कर्म, देवो वा सविता । **इमं** सोमं राजानं ओषधीष्वप्सु च **सुषुवे** उदपीपदत् आधिपत्येन तासु प्रवर्तयामास । अग्रे प्रथममेव ताः तादृश्यः सोमसम्बन्धा ओषधयः आपश्च अस्मभ्यमस्मदर्थं मधुमतीः मधुमत्यः मुधुरसवत्यो वा भवन्तु । 'वा छन्दसि' इति पूर्वसवर्णदीर्घत्वम् । वयं च तद्वत्तया राष्ट्रे जाग्रियाम प्रबुध्येमहि अप्रमत्ता भवेम । 'छन्दस्युभयथा ' इत्युभयभावात् 'रिङ्शयग्लिङ्क्षु' सलोपश्च । पुरोहिता धर्मकार्येष्वग्रतः कृताः प्रधानभूता इत्यर्थः । 'पुरोव्ययम्' इति गतित्वात् 'गतिरनन्तरः' इति पूर्वपदपकृतिस्वरत्वम् ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1128,9 +1126,8 @@ And Savitr the strong.
 ब्रह्मा᳓णञ् च बृ᳓हस्प᳓तिम् ॥
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/10_vAjaprasavIyAdi/08_somaM_rAjAnav.N.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/10_vAjaprasavIyAdi/08_somaM_rAjAnav.N.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Soma the king, Varuna,  
@@ -1200,7 +1197,6 @@ We take hold from behind King Soma, Varuṇa, Agni,
 सोमादीनग्निं च त्वामन्वारभामहे . यूयमेव प्रथमं कर्म आरभध्वम्, अभिमतप्रदत्वात् ; वयन्तु युष्मानन्वारभामहे । यद्वा - अन्वारम्भणमवलम्बनम् । अस्मिन् कर्मणि सोमादीनेवावलम्बामह इति । यद्वा - अन्वारम्भणं पश्चादरम्भणम्, रभिश्च याच्ञायाम् । युष्मद्दानानन्तरं पुनःपुनर्युष्मानेव वयं याचामहे, नान्यान्याचिष्महीति । आदित्यानप्येवमिति ॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/7_aiShTika-yAjamAnAdi/10_vAjaprasavIyAdi/devasya_tvA_sAmrAjyenAbhiShinchAmi.md">

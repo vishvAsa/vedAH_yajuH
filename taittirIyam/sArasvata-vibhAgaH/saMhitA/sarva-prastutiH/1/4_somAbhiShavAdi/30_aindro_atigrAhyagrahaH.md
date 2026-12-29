@@ -24,9 +24,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/076/10_uttiShThannojasA_saha.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/076/10_uttiShThannojasA_saha.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -392,7 +391,6 @@ Du schütteltest die Lippen dir, erhebend Indra dich mit Kraft, Nach des gepress
 पदार्थान्वयभाषाः -  हे मीढ्वः=आनन्दसेक्तः ! हे शतक्रतो=अनन्तकर्मन् ! हे पुरुस्तुत=बहुजनस्तुत ! हे इन्द्र=ईश ! अस्मिन् यज्ञे=पालनादिकार्य्ये। मरुत्वाँस्त्वम्। सोमं+पिब=संसारं रक्ष। पा रक्षणे यद्वा कृपया अवलोकय ॥७॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/10_AgrayaNagrahaH/upayAmagRhItaH.md">

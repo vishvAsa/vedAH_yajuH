@@ -21,9 +21,8 @@ _______
 य᳓जमानाय **द्र᳓विणन् दधातु** ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/017_draviNArtha_prArthanA/04_dhAtA_rAtiH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/017_draviNArtha_prArthanA/04_dhAtA_rAtiH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -166,7 +165,6 @@ Wealth with offspring to the sacrificer.
 धाता रातिरिति त्रिष्टुप् ॥ धाता स्रष्टा, रातिर्दाता सर्वश्रेयसाम् । 'मन्त्रे वृष' इति क्तिन उदात्तत्वम् । सविता सर्वस्य प्रेरयिता अभ्यनुज्ञाता वा प्रजापतिः परमेष्ठी । स एव विशेष्यते - निधिपतिः निधीयन्ते वेदाः पुरुषार्था वाऽस्मिन्निति तेषां पाता रक्षिता निधिपतिः । । 'परादिश्छन्दसि बहुलम्' इत्युत्तरपदाद्युदात्तत्वम्, इतरत्र तु 'पत्यावैश्वर्ये' इति पूर्वपदप्रकृतिस्वरत्वम् । अग्निस्त्वष्टा विष्णुश्चैते धात्रादयस्सर्वे इदं हविर्जुषन्तां सेवन्ताम् । एते च धात्रादयो यज्ञतनुविशेषा देवता द्रष्टव्याः, यथा 'धाता दीक्षायाम्' इत्यादि । अधुना एत एवैकैकश उच्यन्ते । एष धात्रादिर्देवः प्रजया संरराणः सम्यग्रममाणः प्रजया उत्पत्त्या हेतुना यजमानाय द्रविणं वरिष्ठं प्रजादिं दधातु । रातेस्ताच्छीलिके चानशि शपश्श्लुः, रमतेर्वाऽन्त्यलोपः ॥
 </details>
 </details>
-
 </div>
 
 _______
@@ -186,9 +184,8 @@ _______
 स᳓न् देवा᳓नाँ सुमत्या᳓ यज्ञि᳓यानाम् ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/46-48_samiShTayajurhomamantrAH/03_samindra_No.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/46-48_samiShTayajurhomamantrAH/03_samindra_No.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 O Indra, unite us in heart, with cattle,  
@@ -258,7 +255,6 @@ unite us with the favor of the gods worthy of sacrifice!
 हे इन्द्र त्वं मनसा स्मरणमात्रेण नोऽस्मान् गोभिः संनेषि संयोजय । हे मघवन् सूरिभिर्विद्वद्भिः पुत्रैः संयोजय । स्वस्त्या क्षेमेण संयोजय । देवकृतं देवार्थं निष्पन्नं यन्मन्त्रजातमस्ति तेन ब्रह्मणा मन्त्रजातेन संयोजय । यज्ञियानां यज्ञार्हाणां देवानां सुमत्या अनुग्रहबुद्ध्या संयोजय ॥
 </details>
 </details>
-
 </div>
 
 _______
@@ -490,9 +486,8 @@ _______
 वि᳓श्वे **ऽस्मे᳓ धत्त** वसवो **व᳓सूनि** ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/46-48_samiShTayajurhomamantrAH/06_svagA_vo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/46-48_samiShTayajurhomamantrAH/06_svagA_vo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 With Hail! to you, O gods, have we made this seat,  
@@ -578,7 +573,6 @@ having eaten and having drunk, O all you Vasus, bestow goods upon us!
 देवा विशेष्यन्ते - **ये यूयम् इदम्** इदानीं **सवना** सवनानि **आजग्म** आगताः जुषाणाः प्रीयमाणास्सेवमाना वा, तेषां सदनमकर्मेति । 'सुपां सुलुक्' इतीदमो विभक्तेर्लुक् । सवनशब्दात् 'शेश्छन्दसि' इति शेर्लोपः । 'जुषतेस्ताच्छीलिके चानशि शपो लुक् । ते **विश्वे** सर्वेपि यूयं **जक्षिवांसः** सवनीयपुरोडाशादि भक्षितवन्तः **पपिवांसश्** च सोमं पीतवन्तः हे **वसवः** लोकानां वासयितारः **अस्मे** अस्मासु **धत्त** स्थापयत **वसूनि** धनानि । 'लिट्यन्यतरस्याम् इत्यदेर्घस्लादेशः । अस्मछब्दात्परस्यास्सप्तम्याः 'सुपां सुलुक्' इति शे आदेशः ॥
 </details>
 </details>
-
 </div>
 
 _______
@@ -598,9 +592,8 @@ _______
 व᳓सुङ् घर्म᳓न् **दि᳓वम् आ᳓ तिष्ठता᳓ऽनु** ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/46-48_samiShTayajurhomamantrAH/07_yAn_Avaha.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/46-48_samiShTayajurhomamantrAH/07_yAn_Avaha.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The gods whom eager thou didst bring hither, O god,  
@@ -730,7 +723,6 @@ conveying and bearing the oblations, follow along the vital breath, the heat, he
 अधुना देवान्प्रत्याह - हे देवा यूयमपि हवींषि वहमांनाः रथादिभिर्वार्हनैः वाहयन्तः भरमाणा हस्तादिभिर्धारयन्तः । यद्वा - भुक्तशेषाण्यपत्याद्यर्थं परिपालयन्तः वसुं सर्वस्य लोकस्य वासयितारं घर्ममादित्यमातिष्ठत प्राप्नुत । अनु अनन्तरं च दिवं द्युलोकमातिष्ठत ॥
 </details>
 </details>
-
 </div>
 
 _______

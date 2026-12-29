@@ -1485,9 +1485,8 @@ Thou art broad, and wealthy art thou.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/09_vedikaraNam/109_purA_krUrasya.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/09_vedikaraNam/109_purA_krUrasya.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Before the cruel foe slips away, O glorious one,  
@@ -1534,7 +1533,6 @@ Which wise men use to guide them in the sacrifice.
 यद्वा - हे **विरप्शिन्** वेदे, क्रूरस्याररुनाम्नोऽसुरस्य विसर्पणात् प्रागेव यां त्वाम् **उदादाय चन्द्रमसि** स्थिताभिस् **स्वधाभिः** अमृतैर्हेतुभिः **जीरदानु**-भूतां पृथिवीम् **ऐरयन्** प्रापयन्, तां तथाविधां त्वां अनुदृश्य धीरा यजन्ते । तस्माद्वयमपि तादृशीं त्वामवगम्य यजामः इति । दासीभारादित्वात् (पा.सू. 6.2.42) चन्द्रमसीति पदे पूर्वपदप्रकृतिस्वरत्वम्' । 'यदेवास्या अमेध्यम्' (तै.ब्रा. 3.2.9) इत्यादि ब्राह्मणम् ॥
 </details>
 </details>
-
 </div>
 
 इति प्रथमे नवमोनुवाकः

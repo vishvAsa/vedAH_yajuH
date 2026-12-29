@@ -71,9 +71,8 @@ Invitation of Yama and his wife.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/04_pitR-medhAdi/05_yama-yajnaH/01_AyAtu_devas.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/04_pitR-medhAdi/05_yama-yajnaH/01_AyAtu_devas.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May well-known Yama come by pleasant-minded protections, may Yami (wife of Yama) also come accompanied by settled (protection); may they sit on the well-settled Darbha-grass, verily, for vigour, good caste and destruction of the enemies.
@@ -119,7 +118,6 @@ May well-known Yama come by pleasant-minded protections, may Yami (wife of Yama)
 तत्रावाहनार्थः प्रणवो ऽध्याहृतः। मन्त्रे ह-शब्दः प्रसिद्ध्य्-अर्थः, वा-शब्दः समुच्चये। प्रसिद्धो यमो देवः सुमनाभिः सौमनस्य-युक्ताभिर् ऊतिभिर् अस्मदीय-रक्षणैः सहित इह यम-यज्ञाख्ये कर्मण्य् आयातु। तथा प्रयताभिर् नियताभिर् ऊतिभिर् अक्तः संबद्धो यमी चायातु। मम यजमानस्योर्जाय अन्न-सिद्ध्यै जात्या उत्तम-जाति-सिद्ध्यै शत्रु-हत्यै शत्रु-वधाय च सुप्रयते सुष्ठु नियते बर्हिषि। ह प्रसिद्धौ। एतौ दम्पती आसीदताम् उपविशताम्।
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/013/02_yame_iva.md">
@@ -1498,9 +1496,8 @@ Praises of Yama.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/kAThakam/kaTha-kapiShTalAH/saMhitA/Rk/sarvASh_TIkAH/3_orimikA/38_sautrAmaNI/12/04_yo.asya_kauShTha.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/kAThakam/kaTha-kapiShTalAH/saMhitA/Rk/sarvASh_TIkAH/3_orimikA/38_sautrAmaNI/12/04_yo.asya_kauShTha.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 He who is the sole ruler of this earthly world, in the storehouse,  
@@ -1570,7 +1567,6 @@ Who is wealth-wishing one in this earthly region, he is the one lord of this; fo
 श्रवो ऽन्तर्धनं कीर्तिर्वा भङ्ग्यं भजनीयम् अतिप्रभूतत्वात् । यमस्य भङ्ग्यश्रवनामा कश्चित्, तस्यैव गोत्रनाम कौष्ठ्य इति । स यमं गायंश्चरति । तं प्रति इदमुच्यते - हे कौष्ठ्य! भङ्ग्यश्रवः! यो यमो ऽस्य पार्थिवस्य पृथिव्यां भवस्य जगतः जङ्गमस्य प्राणिजातस्य एक इद् एक एव वशी स्वामी यश्च यमः राजा सन् अनपरोध्यो ऽपरोधोऽतिक्रमो ऽनतिक्रमणीयस् तं यमं गाय ॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/05_yama-yajnaH/03_yama~N_gAya.md">
@@ -1586,9 +1582,8 @@ Who is wealth-wishing one in this earthly region, he is the one lord of this; fo
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/kAThakam/kaTha-kapiShTalAH/saMhitA/Rk/sarvASh_TIkAH/3_orimikA/38_sautrAmaNI/12/05_yamaM_gAya_bhangashravo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/kAThakam/kaTha-kapiShTalAH/saMhitA/Rk/sarvASh_TIkAH/3_orimikA/38_sautrAmaNI/12/05_yamaM_gAya_bhangashravo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Sing of Yama, of resounding fame, who is the king not to be expelled,  
@@ -1658,7 +1653,6 @@ Sing the pleasant-hearing modes for Yama, who is a king not to be checked, who h
 यममिति पूर्वार्धं गतम् । येन यमेन आपः समुद्रादिषु स्थिता नद्यः गङ्गाद्या धन्वानि मरुभूमयो ऽधिष्ठीयन्त इति शेषः । येन च द्यौः पृथिवी च दृढा भवति ॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/05_yama-yajnaH/04_hiraNyakaxyAn_sudhurAn.md">
@@ -1674,9 +1668,8 @@ Sing the pleasant-hearing modes for Yama, who is a king not to be checked, who h
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/04_pitR-medhAdi/05_yama-yajnaH/04_hiraNyakaxyAn_sudhurAn.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/04_pitR-medhAdi/05_yama-yajnaH/04_hiraNyakaxyAn_sudhurAn.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम्</summary>
 
 हि॒र॒ण्य॒क॒क्ष्यान् सु॒धुरा॑न् हिरण्या॒क्षान॑यश्श॒फान् ।  
@@ -1703,7 +1696,6 @@ Sing the pleasant-hearing modes for Yama, who is a king not to be checked, who h
 हिरण्यकक्ष्यान् हिरण्योदरपार्श्वान् सुधुरान् शोभनयुगान् हिरण्याक्षान् हिरण्यवर्णाक्षान् अयश्शफान् अयोवद् दृढखुरान् एवम्भूतान् अश्वान् अनश्यतो ऽविनाशितान् दीयत इति दानं बहवोऽश्वा एकं दानम् एवम्भूतान् अश्वान् दानं यमो राजा अभितिष्ठति । यमस्य एकमेव दानम् एवं विधमिति स्तुतिः ॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/04_pitR-medhAdi/05_yama-yajnaH/05_yamo_dAdhAra.md">
@@ -1727,9 +1719,8 @@ Sing the pleasant-hearing modes for Yama, who is a king not to be checked, who h
 इति। तत्र प्रथमाम् आह -
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/04_pitR-medhAdi/05_yama-yajnaH/05_yamo_dAdhAra.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/04_pitR-medhAdi/05_yama-yajnaH/05_yamo_dAdhAra.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Yama has held the earth; Yama has held all this world; all this exists for Yama whatever breathes being protected by the mind.
@@ -1780,7 +1771,6 @@ Yama has held the earth; Yama has held all this world; all this exists for Yama 
 सर्वम् इत् सर्वम् एव यमाय यमार्थं तस्थे तस्थौ अवस्थितवान्।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1805,9 +1795,8 @@ Mantras for taking up the ghee.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/kAThakam/kaTha-kapiShTalAH/saMhitA/Rk/sarvASh_TIkAH/3_orimikA/40_hiraNyagarbham/11/05_yathA_pancha_yathA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/kAThakam/kaTha-kapiShTalAH/saMhitA/Rk/sarvASh_TIkAH/3_orimikA/40_hiraNyagarbham/11/05_yathA_pancha_yathA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 As five, as six, as the fifteen ṛṣis,  
@@ -1881,7 +1870,6 @@ He, who knows Yama, becomes able to speak like that one Seer (God) who knows all
 यथा पञ्च ऋषयः सनकादयः यमं विजानते विजानन्ति । यथा षडृषयः काण्डर्षयः विजानते । यथा पञ्चदशऋषयः कर्मकृतो ऽध्वर्य्वादयः । अवयुत्य वादोऽयम् । यथा वा एकर्षिर् ब्रह्मा जगत्कर्ता विजानाति यथैते यमं विजानते एवम्भूतोऽयमिति । यथेति वचनात् तथेति गम्यते । तथा यमं यो विद्याज् जानीयात् स एव तं ब्रूयात् स एव तं वक्तुं प्रभवति के वयं तस्य वचन इति स्तुतिः ॥
 </details>
 </details>
-
 </div>
 
 (12)

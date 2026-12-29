@@ -94,9 +94,8 @@ and on one potsherd to Ka.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/8_rAjasUyAdi/03_chAturmAsyeShu_varuNapraghAsaparva/02_praghAsyAn_havAmahe.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/8_rAjasUyAdi/03_chAturmAsyeShu_varuNapraghAsaparva/02_praghAsyAn_havAmahe.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The voracious we invoke,  
@@ -161,7 +160,6 @@ sharing pleasure with the groats.
 दधि-सर्पिर्-मिश्रास् सक्तवः **करम्भाः** । जातावेकवचनम् । तद्योगात्ताच्छब्द्यम् । करम्भपात्रैर्हेतुभिः सजोषसस्समानप्रीतीन् परस्परमस्माभिर्वा सप्रीतीन् । 'परादिश्छन्दसि' इत्युत्तरपदाद्युदात्तत्वम् ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -180,9 +178,8 @@ sharing pleasure with the groats.
 हवि᳓ष्मतो मरु᳓तो +++(→मरुद्वतः)+++ **व᳓न्दते** गीः᳓  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/8_rAjasUyAdi/03_chAturmAsyeShu_varuNapraghAsaparva/03_mo_ShU.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/8_rAjasUyAdi/03_chAturmAsyeShu_varuNapraghAsaparva/03_mo_ShU.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Be not against us in battles, O god Indra  
@@ -346,7 +343,6 @@ The great song of praise reaches the expiation of the generous god, the Maruts, 
 - **[108_8]** So corr. Die Mss. वया॥ (Thus emended the mss. वया॥)
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

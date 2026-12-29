@@ -88,9 +88,8 @@ At a thousand leagues.
 ध᳓न्वानि **तन्मसि** ।}
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/55_asmin_mahatyarNave-ntarixe.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/55_asmin_mahatyarNave-ntarixe.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Bhavas there are above us in this mighty billowy sea of air, Of all of these do we unbend, etc.
@@ -311,7 +310,6 @@ at a thousand leagues away we unstring their bows.
 भावार्थभाषाः -  माणसे ज्याप्रमाणे पृथ्वीवरील जीव व वायू यांचा उपयोग करून घेतात, त्याप्रमाणे आकाशातील जीव व वायू यांचाही उपयोग करून घ्यावा.
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
@@ -535,9 +533,8 @@ at a thousand leagues away we unstring their bows.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/57_nIlagrIvAH_shitikaNThAH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/57_nIlagrIvAH_shitikaNThAH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Sarvas haunt realms beneath the earth—their necks are blue, their throats are white: Of these, etc.
@@ -739,7 +736,6 @@ at a thousand leagues away we unstring their bows.
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जो वायू भूमीकडून आकाशाकडे जातो व आकाशातून भूमीकडे येतो त्यात अग्नी व पृथ्वी इत्यादींचे अणू असतात. त्यांचे ज्ञान प्राप्त करून माणसांनी कार्य सिद्ध करावे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -758,9 +754,8 @@ at a thousand leagues away we unstring their bows.
 ध᳓न्वानि **तन्मसि** ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/56_nIlagrIvAH_shitikaNThA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/56_nIlagrIvAH_shitikaNThA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Rudras are dwelling in the sky, whose necks are blue, whose throats are white: Of these do we unbend the bows a thousand leagues away from us.
@@ -940,7 +935,6 @@ BI om. ये रुद्राः तेषाम् इति ॥ तेष�
 भावार्थभाषाः -  विद्वानांनी अग्नीतील वायू व जीव यांचे ज्ञान प्राप्त करावे व त्यांचा उपयोग करून घ्यावा आणि आग्नेय अस्त्रे तयार करावीत.
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
@@ -1550,9 +1544,8 @@ P वर्षमेघ, K वर्ष-वर्षमेघ for वर्ष
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/58_ye_vRxeShu.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/58_ye_vRxeShu.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 These, green like young grass, in the trees, with azure necks and purple hue, Of those, etc.
@@ -2140,7 +2133,6 @@ P वर्षमेघ, K वर्ष-वर्षमेघ for वर्ष
 भावार्थभाषाः -  माणसांनी वृक्षांवर राहणाऱ्या साप वगैरेंचा नाश करावा.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2159,9 +2151,8 @@ P वर्षमेघ, K वर्ष-वर्षमेघ for वर्ष
 ध᳓न्वानि **तन्मसि** ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/59_ye_bhUtAnAmadhipatayo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/59_ye_bhUtAnAmadhipatayo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Those, ministering spirits’ lords, with no hair-tufts, with braided locks, Of these, etc.
@@ -2298,7 +2289,6 @@ at a thousand leagues away we unstring their bows.
 भावार्थभाषाः -  माणसांनी हे जाणावे की, जे सन्यासी व ब्रह्मचारी, सूत्रात्मा व धनंजय वायूप्रमाणे सर्वांची शरीरे व आत्मे यांची पुष्टी करतात त्यांच्याकडून (विद्या) शिकून घेऊन व उपदेश ऐकून सर्व लोकांनी आपल्या बुद्धीची व शरीराची पुष्टी करावी.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2317,9 +2307,8 @@ at a thousand leagues away we unstring their bows.
 ध᳓न्वानि **तन्मसि** ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/62_ye-nneShu_vividhyanti.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/62_ye-nneShu_vividhyanti.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Those who, inhabiting the food, vex men while drinking from their cups, etc.
@@ -2451,7 +2440,6 @@ at a thousand leagues away we unstring their bows.
 भावार्थभाषाः -  जी माणसे अन्न खातात, पाणी पितात, स्वतः जगतात व इतर जीवांना मात्र मारून टाकतात त्यांच्यापासून सर्वांनी दूर राहावे.
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
@@ -2652,9 +2640,8 @@ at a thousand leagues away we unstring their bows.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/60_ye_pathAm.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/60_ye_pathAm.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Those, the protectors of the paths, bringers of food, who fight for life. Of these, etc.
@@ -2833,7 +2820,6 @@ at a thousand leagues away we unstring their bows.
 भावार्थभाषाः -  जसे राजपुरुष दिवसा व रात्री प्रजेचे योग्य प्रकारे रक्षण करतात तसे वायू, पृथ्वी व त्यावरील जीवनाचे रक्षण करतात हे माणसांने जाणावे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2852,9 +2838,8 @@ at a thousand leagues away we unstring their bows.
 ध᳓न्वानि **तन्मसि** ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/61_ye_tIrthAni.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/61_ye_tIrthAni.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Those who with arrows in their hand, and armed with words, frequent the fords, Of these, etc.
@@ -3037,7 +3022,6 @@ at a thousand leagues away we unstring their bows.
 भावार्थभाषाः -  माणसांनी हे जाणावे की, दोन प्रकारची तीर्थे असतात. त्यापैकी पहिले ब्रह्मचर्य, गुरूची सेवा, वेदादिशास्रांचे अध्ययन-अध्यापन, सत्संग, ईश्वराची उपासना व सत्यभाषण. हे दुःखसागरातून माणसांना तारून नेतात व दुसरे तीर्थ म्हणजे (नौका वगैरे) ज्याद्वारे समुद्र इत्यादी जलाशयातून जाता येते ते.
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/vishvAsa-prastutiH/16/63_ya-etAvantashcha_bhUyAsashcha.md">
@@ -3058,9 +3042,8 @@ at a thousand leagues away we unstring their bows.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/63_ya-etAvantashcha_bhUyAsashcha.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/63_ya-etAvantashcha_bhUyAsashcha.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Rudras so many and still more, lodged in the quarters of the sky, etc.
@@ -3207,7 +3190,6 @@ at a thousand leagues away we unstring their bows.
 भावार्थभाषाः -  जी माणसे सर्व दिशांमध्ये स्थित असलेल्या जीवांचा व वायूंचा यथायोग्य उपयोग करून घेतात त्यांची सर्व कामे सिद्ध होतात.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -41,9 +41,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/02_mama_nAma.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/02_mama_nAma.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The name that first, O all-knower,  
@@ -110,7 +109,6 @@ O Agni, may I bear thy name.
 “तस्माद्द्विनामा ब्राह्मणोऽर्धुकः” इति। तत्राध्यापनादेरूर्ध्वं प्रवृत्तत्वादुपाध्यायादिकं चरमम्। अग्ने जन्मकाले मातापितृभ्यां कृतत्वाद्देवदत्तादिकं प्रथमम्। हे जातवेदो मम यत्प्रथमं नाम तत्त्वं धारय। कियन्तं कालम्। पुनरा मदैतोः। आ मदीयपुरागमनात्। अहमपि तव नाम धारयाणि। त्वमत्र वैकल्यं निर्हरन्मदीयं कार्यं कुरु। त्वन्नामधारिणो मम गन्तव्यदेशे वैकल्यमेव न संभवतीत्यर्थः।  
 </details>
 </details>
-
 </div>
 
 _______
@@ -135,9 +133,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/07_mama_nAma.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/07_mama_nAma.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 My name and thine, O all-knower,  
@@ -195,7 +192,6 @@ Thou for life, and we to live.
 मम नाम तवेति। हे जातवेदो मम देवदत्तादि नाम तव च वह्न्यादि नामेत्येवं ये नामनी विपरिवृत्यान्योन्यवाससी विपर्ययेण वसानाविवेदानीमावां चरावः। अत ऊर्ध्वं ते नामनी त्वं चाहं च पुनरपि यथायथं त्वदीयं वह्न्यादिनाम तवैव मदीयं च देवदत्तादिनाम मदीयमेव यथा भवति तथा विपरिवृत्य परिदधावहै। एवं सत्यायुर्वृद्धिर्धनादिसंपत्त्या प्रशस्तजीवनं च भवति।  
 </details>
 </details>
-
 </div>
 
 _______
@@ -220,9 +216,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/12_namo.agnaye.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/12_namo.agnaye.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Homage to Agni, the unpierced,  
@@ -272,7 +267,6 @@ Powerful, the best, the Gandharva.
 नमोऽग्नय इति। अप्रतिविद्धाय केनचिदताडिताय। अनाधृष्ठाय। केनाप्यतिरस्कृताय। सम्राजे संहतदीप्तये। अषाढः शत्रूणां सोढुमशक्यः। बृहद्वया अपरिमितान्नः। विश्वजित्सर्वस्य जेता। सहन्त्यः स्वयं सहिष्णुः। श्रेष्ठो गन्धर्वः संगीतादिकलाविद्यास्वतिकुशलः।  
 </details>
 </details>
-
 </div>
 
 _______
@@ -296,9 +290,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/17_tvatpitAro_agne.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/17_tvatpitAro_agne.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 O Agni, the gods have thee for father,  
@@ -353,7 +346,6 @@ And bestow on me good fortune.
 त्वत्पितार इति। त्वमेव पिता पालको येषां देवानां ते त्वत्पितारः। त्वा प्राप्ता आहुतयो येषां देवानां ते त्वामाहुतयः। त्वयि हुताः सत्यो देवांस्तर्पयन्तीत्यर्थः। त्वमेव विशेषेण वाचनप्रख्यापयिता येषां ते त्वद्विवाचनाः। हेऽग्ने मां दीर्घायुषा संधाः संयोजय। गौपत्येन गवां स्वामित्वेन संयोजय। सुहिते सुष्ठु हिते पुरुषार्थे मा धाः, मां स्थापय।  
 </details>
 </details>
-
 </div>
 
 _______
@@ -377,9 +369,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/22_ayam_agnish.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/22_ayam_agnish.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Agni here is of all the best,  
@@ -432,7 +423,6 @@ To him be all good strength.
 अतिशयेन भगवान् **भगवत्तमः।** सहस्रसंख्याकस्य धनस्य सनितारो दातारस्ते-ष्वतिशयेन दाता **सहस्रसातमः**। तादृशस्याग्नेः प्रसादादस्मै यजमानाय मह्यं शोभनं सामर्थ्यमस्तु।  
 </details>
 </details>
-
 </div>
 
 _______
@@ -465,9 +455,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/27_mano_jyotir.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/27_mano_jyotir.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Mind, light, rejoice in the oblation  
@@ -542,7 +531,6 @@ I unite with oblation and ghee.
 मनो ज्योतिरिति। पूर्वार्धं भूमिर्भूम्नेत्यनुवाके व्याख्यातम्। या उषसः प्रातःकालोपलक्षिता आहुतयः, याश्च निम्रुचोऽस्तमयकालोपलक्षिता आहुतय इष्टा इतरैर्यजमानैरनुष्ठिता मया त्वन्तरितास्ताः सर्वा आहुतीरनेन घृतेन हविषा संदधामि अविच्छिन्नाः करोमि। 
 </details>
 </details>
-
 </div>
 
 ## प्राजापत्यम् इष्टियाजमानकाण्डम्
@@ -578,9 +566,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/32_payasvatIr_oShadhayaH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/32_payasvatIr_oShadhayaH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Rich in milk are the plants [2],  
@@ -671,7 +658,6 @@ Rich in milk are the plants;
 अपां मध्ये यत्पयः सारं यच्च पयसः गवादिक्षीरस्य पयः सारं तेन सारेण सर्वेण हे इन्द्र मां संसृज योजय ।
 </details>
 </details>
-
 </div>
 
 _______
@@ -832,9 +818,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/51_agniM_hotAram.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/51_agniM_hotAram.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Agni, the priest, I summon hither;  
@@ -891,7 +876,6 @@ Let the gods enjoy this oblation of me.
 इह कर्मणि देवानामाह्वातारं तमग्निमहमाह्वयामि। इह कर्मणि यान्देवानुद्दिश्य जुहुमस्तानपि यज्ञियान्देवानाह्वयामि। आहूताश्च ते देवाः सैमनस्यं प्राप्ता आगच्छन्तु। आगत्य च मेऽस्य हविषो मदीयमिदं हविर्वियन्तु भक्षयन्तु।
 </details>
 </details>
-
 </div>
 
 _______
@@ -1128,9 +1112,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/68_abhinno_gharmo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/68_abhinno_gharmo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Unbroken is the cauldron, sprinkling abundantly,  
@@ -1172,7 +1155,6 @@ It hath returned to that whence it came;
 </details>
 
 </details>
-
 </div>
 
 _______
@@ -1195,9 +1177,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/73_idhmo_vedipH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/73_idhmo_vedipH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The kindling-wood, the Vedi, and all the enclosing-sticks  
@@ -1238,7 +1219,6 @@ Attend the life of the sacrifice.
 मन्त्रशेषस्तु “यत्र आत्तस्तदगन्पुनः। इध्मो वेदिः परिधेयश्च सर्वे यज्ञस्याऽऽयुरनुसंचरन्ति” इति। घर्मो दीप्तः संतप्तोऽयं कपालविशेषः स्वयं मिन्नत्वेन प्रतीयमानोऽपि मन्त्र सामर्थ्यादभिन्न एव भिन्नत्वदोषं नाऽऽवहति। यस्मादयं जीरदानुः। जीरं जीवनं पुरोडाशाद्वारेण यज्ञस्य ददातीति जीरदानुः। यो ह्यन्यं जीवयति स कथं स्वयं भिन्नो भवेत्। अभिन्नत्वे तदाकारः कुतो न भातीत्याशङ्क्योत्तरमुच्यते - यतो यस्मान्मृद्रूपात्कारणादात्त उत्पन्नः पुनस्तत्कारणमगन्नाप्नोदतः कारणरूपमृदाकार एव प्रतीयते न तु कार्याकारः। तदप्रतीतावपीध्मादयः स्वस्वाकारेण प्रतीयमाना यज्ञपुरुषस्याऽऽयुरनुकृत्य संचरन्ति।  
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1262,9 +1242,8 @@ Attend the life of the sacrifice.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/77_trayastriMshat_tantavo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/10_pravAsopasthAnam_yAjamAnam/77_trayastriMshat_tantavo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The three and thirty threads that stretch,  
@@ -1314,7 +1293,6 @@ Of these the broken one I restore; hail!
 चतुर्थकाण्डे प्रजापतिर्मनसाऽन्धोऽच्छेत इत्यस्मिन्ननुवाक इष्टकोपधानार्था यज्ञतनुनामकास्त्रयस्त्रिंशन्मन्त्रा आम्नाताः। तन्मन्त्रप्रतिपाद्या यज्ञतनव इह तन्तुस्थानीयाः। यथा तन्तुभिः पटो निष्पाद्यते तथा तास्तनवो यज्ञं विस्तारयन्ति। ते तन्तवो यज्ञनिष्पादकाः। येऽप्यृत्विगादयः स्वधया हविषेमं यज्ञं ददन्तेऽनुतिष्ठन्ति तेषां प्राजापत्यादीनां यज्ञाभिमानिदेवानामृ- त्विगादियज्ञाङ्गानां च मध्ये यत्स्वरूपं विच्छिन्नं तदेतत्प्रतिसंधामि। 
 </details>
 </details>
-
 </div>
 
 _______

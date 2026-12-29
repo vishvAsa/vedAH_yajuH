@@ -607,9 +607,8 @@ Ye wealthy ones, do ye kindly resort to the lord of the sacrifice.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/06/30_uror_antarixAt_sajUr.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/06/30_uror_antarixAt_sajUr.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Meeting with heavenly Wind, from air's mid-region. Be thou united with this offering's body.
@@ -693,7 +692,6 @@ be united with its body
 किञ्च - अस्य पशोस्तन्वा शरीरेण सम्भव संयुजस्व । देवभूयस्याप्यस्य पशोश्शरीरं मा हिंसीः ।
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -920,9 +918,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/08_pashu-vishasanAdi/03_Apo_devIsh.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/08_pashu-vishasanAdi/03_Apo_devIsh.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 O ye waters, goddesses, purifying and pure, do ye bring the gods;  
@@ -969,7 +966,6 @@ may we, pure and served (by you), be servers upon you.
 यद्वा - ऊहतेरनुदात्तेतः प्राप्तिकर्मणो लोटि पूर्ववच्छपो लुक् । यद्वा - देवान्प्राति ऊढ्वं यथेमं पशुं देवा भुञ्जते तथा ऊढ्वं यतध्वमिति यावत् । अत्र देवानित्यत्र नकारस्य संहितायां 'आतोऽटि नित्यं' इति रुत्वम्, 'अत्रानुनासिकः पूर्वस्य तु वा' इत्यनुनासिकः, 'अनुनासिकात्परोनुस्वारः' । वयमपि युष्माभिः परिविष्टास्सर्वतोनुप्रविष्टाः अत एव शुद्धाः युष्मदवेक्षणादियोग्याः वः युष्माकं परिवेष्टारः सर्वतः परिवेष्टारो भूयास्म अवेक्षणादिना । 'गतिरनन्तरः' इति परिशब्दे पूर्वपदप्रकृतिस्वरत्वम् । परिवेष्टृशब्दे कृदुत्तरपदप्रकृतिस्वरत्वम् ॥
 </details>
 </details>
-
 </div>
 
 इति तृतीये अष्टमोनुवाकः ॥  

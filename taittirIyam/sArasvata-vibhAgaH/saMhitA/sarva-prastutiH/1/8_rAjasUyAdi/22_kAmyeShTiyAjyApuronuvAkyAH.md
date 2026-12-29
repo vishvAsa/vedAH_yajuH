@@ -220,9 +220,8 @@ May your tongue move forth to the ghee.
 प्र᳓ति वाञ् जिह्वा᳓ घृत᳓म् **उ᳓च्चरण्येत्**  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/029_agnAviShNU/02_agnAviShNU_mahi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/029_agnAviShNU/02_agnAviShNU_mahi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -386,7 +385,6 @@ Growing strong in house after house with good praise, toward you the tongue of g
 किञ्च - वीथो घृतस्य गुह्या गुह्यानि स्वरूपाणि चरुपुरोडाशरूपाणि । पूर्ववच्छेर्लोपः । जुषाणा जुषमाणौ प्रीयमाणौ (अग्नीयः) शपश्श्लुः । पूर्ववदाकारः । दमेदमे । गतम् । सुष्टुतीश्शोभनस्तुतिकाः गिरः वावृधाना वावृधानौ वर्धयन्तौ दधानौ । यद्वा - सुष्टुतीः क्रिया वर्धयन्तौ । ऋत्विगादिना क्विन् । प्रवर्तयन्तौ । अन्तर्भावितण्यर्थाद्वृधेर्लट् शानच् 'बहुलं छन्दसि' इति शपश्श्लुः, 'तुजादीनाम्' इत्यभ्यासस्य दीर्घत्वम्, 'छन्दस्युभयथा' इत्यार्धधातुकत्वाल्लसार्वधातुकत्वाभावः । छान्दसो वा लिटः कानजादेशः ; ताच्छीलिको वा चानश् । यस्मादेवं तस्माद्वां युवयोः जिह्वा प्रत्येकं घृतमुच्चरण्येत् प्राप्नोतु भक्षयतु ॥
 </details>
 </details>
-
 </div>
 
 ## सारस्वत-यागः
@@ -5468,9 +5466,8 @@ Es rinnen lustbringende Ströme, die Milchtränke, hin zu dem, der geopfert hat,
 **कृत᳓ञ्** चिद् ए᳓नᳶ **प्र᳓मुमुक्तम्** अस्म᳓त्  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/042_pApamochanam/01_somArudrA_vi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/042_pApamochanam/01_somArudrA_vi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -5624,7 +5621,6 @@ Whatever sin we have done remove from us.
 किञ्च - चेदर्थे चिच्छब्दः । एनः अस्माभिः कृतं चेदस्मदस्मत्तः अस्मत्सकाशात्प्रमुमुक्तं प्रकर्षेण मोचयतम् । शपश्श्लुः ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

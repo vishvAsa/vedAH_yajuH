@@ -31,9 +31,8 @@ unicode_script = "devanagari"
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/26_AyAtu_varadA/01_AyAtu_varadA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/26_AyAtu_varadA/01_AyAtu_varadA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May Gayatri, the boon-giving goddess, the mother of the metres come to me, the immortal one like Brahman; may that speak then Brahman (sacred knowledge) to us;
@@ -74,7 +73,6 @@ May Gayatri, the boon-giving goddess, the mother of the metres come to me, the i
 वरदाऽस्मदभीष्टवरप्रदा देवी गायत्री छन्दोभिमानिनी देवताऽक्षरं विनाशरहितं संमितं सम्यग्वेदान्तप्रमाणेन निश्चितं ब्रह्म जगत्कारणं परत- त्त्वमुद्दिश्याऽऽयात्वागच्छत्वस्माकं ब्रह्मतत्त्वं बोधयितुमागच्छत्वित्यर्थः। अयमेवार्थ उत्तरार्धेन स्पष्टी क्रियते---छन्दसां गायत्रीत्रिष्टुबादीनां वेदानां वा माता जननी देवता गायत्री गायत्रीशब्दाभिधेया नोऽस्मानिदं ब्रह्म वेदान्तप्रतिपाद्यं तत्त्वं जुषस्व जोषयतु, उपदिशत्वित्यर्थः।
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ ओजोऽसि</summary>

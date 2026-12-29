@@ -85,9 +85,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/02_antar_yachCha.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/02_antar_yachCha.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 O bounteous one, restrain (it), protect Soma,  
@@ -205,7 +204,6 @@ In harmony with the lower and higher gods, revel, O Maghavan, in the Antaryāma 
 केचिदाहुः - हे मघवन् सोममिममन्तर्यच्छ तस्याधोदेशे निधाय तिरोहितं कुरु । तथा च कृत्वा पाहि रक्ष यथा न मे भ्रातृव्याः पश्येयुः । 'उरुष्य रायः' इत्यादि पूर्ववत् ॥
 </details>
 </details>
-
 </div>
 
 _______

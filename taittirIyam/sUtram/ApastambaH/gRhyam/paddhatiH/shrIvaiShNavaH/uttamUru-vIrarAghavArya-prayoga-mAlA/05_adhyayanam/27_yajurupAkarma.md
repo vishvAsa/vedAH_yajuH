@@ -155,14 +155,34 @@ title = "२७ यजुरुपाकर्म"
 उपाय᳓वस् +++(=उपगन्तारः)+++ स्थ +++(दोहनकाले)+++।+++(र५)+++
 </details>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH/14_devo_vas.md">
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+
+देवो᳓ वस् सविता᳓ +++(प्रसूत्या)+++ **प्रा᳓र्पयतु**+++(=प्रस्थापयतु)+++  
+श्रे᳓ष्ठतमाय क᳓र्मणे +++(यज्ञाय)+++। +++(र५)+++
+
+</details>
+</div>
+
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 देवो᳓ वस् सविता᳓ +++(प्रसूत्या)+++ **प्रा᳓र्पयतु**+++(=प्रस्थापयतु)+++  
 श्रे᳓ष्ठतमाय क᳓र्मणे +++(यज्ञाय)+++। +++(र५)+++
 
 </details>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/1_darshapUrNamAsAdi/01_shAkhAharaNAdiH/19_A_pyAyadhvam.md">
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+
++++(वत्सैर्)+++ **आ᳓ प्यायध्वम्** अघ्निया+++(=अहननार्हाः)+++ देव-भाग᳓म्। 
+ऊ᳓र्जस्वतीᳶ प᳓यस्वतीᳶ  
+प्रजा᳓-वतीर् अन्-अमीवा᳓ अ-यक्ष्मा᳓  
+**मा᳓** वस् स्तेन᳓ **ईशत**+++(=स्ववशं कुर्यात्)+++ मा᳓ऽघ᳓शँसः।+++(र४)+++
+
+</details>
+</div>
+
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 +++(वत्सैर्)+++ **आ᳓ प्यायध्वम्** अघ्निया+++(=अहननार्हाः)+++ देव-भाग᳓म्। 
 ऊ᳓र्जस्वतीᳶ प᳓यस्वतीᳶ  
@@ -176,6 +196,13 @@ title = "२७ यजुरुपाकर्म"
 रुद्र᳓स्य हेतिःᳶ᳓  
 प᳓रि वो **वृणक्तु**+++(=वर्जयतु)+++।+++(र४)+++  
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/01/01_dhruvA_asmin_go.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ध्रुवा᳓ अस्मि᳓न् गो᳓-पतौ स्यात बह्वीः᳓
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -194,12 +221,30 @@ title = "२७ यजुरुपाकर्म"
 +++(बर्हिर् लवन-द्वारेण)+++ यज्ञ᳓स्य +++(रयिर्←)+++ घोष᳓द् असि +++(असिद!)+++। 
 </details>
 
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarva-prastutiH/01/34_pratyuShTa.N_raxaH_pratyuShTA.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्र᳓त्युष्टँ र᳓क्षः प्र᳓त्युष्टा अ᳓रातयः
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्र᳓त्युष्टँ र᳓क्षः प्र᳓त्युष्टा अ᳓रातयः
 </details>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/1_darshapUrNamAsAdi/02_barhirAstaraNam/14_praiyam_agAd.md">
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+
+प्र᳓+इय᳓म् +++(अश्वपर्शोर् धारा)+++ **अगाद्**, धिष᳓णा+++(=धृष्टा [लवने], धीः)+++ बर्हि᳓र् अ᳓च्छ +++(आप्तुं)+++  
+म᳓नुना कृता᳓, स्वध᳓या+++(→अश्वमांसेन)+++ वि᳓तष्टा+++(=वितनूकृता)+++।  
+त᳓ +++(कवयो बर्हिर्)+++ **आ᳓वहन्ति** कव᳓यᳶ पुर᳓स्ताद् +++(→पूर्वस्माद् यज्ञारम्भाय)+++  
++++(बर्हि᳓षस् स᳓मृद्ध्यै, क᳓र्मणो᳓ऽनपराधाय→)+++ देवे᳓भ्यो जु᳓ष्टम्, इह᳓ +++(वेद्यां)+++ बर्हि᳓र् आस᳓दे+++(=आसादयितव्यम्)+++।
+
+</details>
+</div>
+
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 प्र᳓+इय᳓म् +++(अश्वपर्शोर् धारा)+++ **अगाद्**, धिष᳓णा+++(=धृष्टा [लवने], धीः)+++ बर्हि᳓र् अ᳓च्छ +++(आप्तुं)+++  
 म᳓नुना कृता᳓, स्वध᳓या+++(→अश्वमांसेन)+++ वि᳓तष्टा+++(=वितनूकृता)+++।  
@@ -212,6 +257,13 @@ title = "२७ यजुरुपाकर्म"
 
 देवा᳓नाम् परि-षूत᳓म् असि +++(अतोऽनुमन्यस्व, नास्मद्-अपराधः)+++। 
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/02_barhirAstaraNam/varSha-vRddham.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वर्ष᳓-वृद्धम् असि।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -233,10 +285,24 @@ title = "२७ यजुरुपाकर्म"
 दे᳓वबर्हिश्! शत᳓-वल्शव्ँ+++(=प्ररोहं)+++ **वि᳓ रोह** ।
 </details>
 
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/02_barhirAstaraNam/sahasra-valshAH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सह᳓स्र-वल्शाः+++(=प्ररोहाः)+++ वि᳓ वयँ᳓ रुहेम ।
 </details>
+</div>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सह᳓स्र-वल्शाः+++(=प्ररोहाः)+++ वि᳓ वयँ᳓ रुहेम ।
+</details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/02_barhirAstaraNam/pRthivyAH.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पृथिव्या᳓स् सम्पृ᳓चᳶ पाहि ।
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -279,6 +345,14 @@ title = "२७ यजुरुपाकर्म"
 बृ᳓हस्प᳓तेर् मूर्ध्ना᳓ हरामि +++(त᳓तो᳓ ब्र᳓ह्मणैवै᳓नद् धरामि)+++।  
 </details>
 
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/02_barhirAstaraNam/urvantarixam.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उर्व् अ᳙न्त᳓रिक्षम् अ᳓न्विहि ।  
++++(महान् पन्थाः, सुखेन गच्छेति भावः ॥)+++
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उर्व् अ᳙न्त᳓रिक्षम् अ᳓न्विहि ।  
@@ -292,6 +366,13 @@ title = "२७ यजुरुपाकर्म"
 </div>  
 
 <div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/1_darshapUrNamAsAdi/03_sAnnAyyaM_-_pAtraproxaNAdi" unfilled newLevelForH1="5" includeTitle="false">
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/03_sAnnAyyaM_-_pAtraproxaNAdi/shundhadhvam.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
++++(पात्राणि!)+++ शु᳓न्धध्वन् दै᳓व्याय क᳓र्मणे देवयज्या᳓यै ।
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(पात्राणि!)+++ शु᳓न्धध्वन् दै᳓व्याय क᳓र्मणे देवयज्या᳓यै ।
@@ -316,6 +397,14 @@ title = "२७ यजुरुपाकर्म"
 +++('दिवश्च ह्येषा पृथिव्याश्च संभृता' (तै.ब्रा. 3.2.3) इति ब्राह्मणम् । )+++
 </details>
 
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/03_sAnnAyyaM_-_pAtraproxaNAdi/dRMhasva.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दृँ᳓हस्व+++(=दृढा भव)+++।  
+मा᳓ ह्वाः+++(=कुटिला भूः)+++।
+</details>
+</div>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृँ᳓हस्व+++(=दृढा भव)+++।  
@@ -337,6 +426,14 @@ title = "२७ यजुरुपाकर्म"
 +++(न᳓ हि᳓ हुतँ᳓ स्वा᳓हाकृतँ स्क᳓न्दति । )+++  
 ऽग्न᳓ये बृहते᳓ +++(दिवि वर्तमानाय)+++ ना᳓काय+++(=न+अकाय=नासुखाय)+++ 
 </details>
+
+<div class="js_include" includetitle="false" newlevelforh1="6" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/1_darshapUrNamAsAdi/03_sAnnAyyaM_-_pAtraproxaNAdi/svAhA.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
++++(इति)+++ स्वा᳓हा +++(←स्वा वाग् आह)+++।  
++++(निपाता आद्युदात्ताः।)+++
+</details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -368,7 +465,17 @@ title = "२७ यजुरुपाकर्म"
 सा᳓ विश्व᳓कर्मा +++(द्युलोकः)+++।
 </details>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/1_darshapUrNamAsAdi/03_sAnnAyyaM_-_pAtraproxaNAdi/57_sampRchyadhvam_RtAvarIr.md">
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+
++++(पयसा)+++ स᳓म्पृच्यध्वम् ऋतावरीर्+++(=ऋतवत्यः)+++  
+उर्मि᳓णीर् म᳓धुमत्तमाः +++(आपः)+++।  
+मन्द्रा᳓+++(=मादयित्र्यः)+++ ध᳓नस्य सात᳓ये+++(=लाभाय)+++ ।
+
+</details>
+</div>
+
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 +++(पयसा)+++ स᳓म्पृच्यध्वम् ऋतावरीर्+++(=ऋतवत्यः)+++  
 उर्मि᳓णीर् म᳓धुमत्तमाः +++(आपः)+++।  

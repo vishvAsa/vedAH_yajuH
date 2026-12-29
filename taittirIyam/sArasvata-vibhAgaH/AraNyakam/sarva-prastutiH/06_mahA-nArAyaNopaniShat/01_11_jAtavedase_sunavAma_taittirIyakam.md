@@ -39,9 +39,8 @@ unicode_script = "devanagari"
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/099/01_jAtavedase_sunavAma.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/099/01_jAtavedase_sunavAma.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निर्जातवेदा वा
@@ -406,7 +405,6 @@ Dem Wesenkenner lasst uns Soma brauen, des Bösen Reichthum möge er verbrennen,
 भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. जसे नाविक मोठ्या गहन समुद्रात विस्तीर्ण नावांद्वारे माणसे इत्यादींना सुखाने पलीकडे पोहोचवितात, तसा चांगल्या प्रकारे उपासना केलेला जगदीश्वर दुःखरूपी गहन अशा मोठ्या समुद्रात स्थित माणसांना विज्ञान इत्यादी दानांनी त्याच्या पलीकडे पोहोचवितो. त्यासाठी त्याची उपासना करणाराच शत्रूंचा पराभव करून उत्तम वीरता दाखवून आनंद प्राप्त करू शकतो. इतर कुणाचे असे सामर्थ्य असू शकते काय?
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -435,9 +433,8 @@ Dem Wesenkenner lasst uns Soma brauen, des Bösen Reichthum möge er verbrennen,
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/04_tAm_agnivarNAm.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/04_tAm_agnivarNAm.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 I obtain the shelter of the goddess Durga, the fire-coloured one, shining by the austerity, brilliant, standing in the fruits of the works; O good-crossing one, salutation to you, who make across.
@@ -481,7 +478,6 @@ I obtain the shelter of the goddess Durga, the fire-coloured one, shining by the
 येयं नवदुर्गाकल्पादिषु मन्त्रशास्त्रेषु प्रसिद्धा तां दुर्गां देवीमहं शरणं प्रपद्ये। कीदृशीम्। अग्निसमानवर्णाम्। तपसा स्वकीयेन संतापेन ज्वलन्तीमस्मच्छत्रून्दहन्तीम्। विशेषेण रोचते स्वयमेव प्रकाशत इति विरोचनः परमात्मा, तेन दृष्टत्वाद्वैरोचनीम्, कर्मफलेषु स्वर्गपशुपुत्रादिषु निमित्तभूतेषु जुष्टामुपासकैः सेवितम्। हे सुतरसि सुष्ठु संसारतरणे हेतो देवि तरसे तारयित्र्यै तुभ्यं नमोऽस्तु।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -975,9 +971,8 @@ O führ aufs neue Agni uns hinüber durch deinen Segen über alle Leiden; Sei ei
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/004/09_vishvAni_no.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/004/09_vishvAni_no.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -1389,7 +1384,6 @@ O Wesenkenner fahr uns über alle Gefahr und Noth wie übers Meer mit Schiffen; 
 भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. जे राजा, अध्यापक, उपदेशक सर्व लोकांना दुःखाच्या पलीकडे नेतात त्यांना अतुल सुख लाभते ॥ ९ ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1418,9 +1412,8 @@ O Wesenkenner fahr uns über alle Gefahr und Noth wie übers Meer mit Schiffen; 
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/063_duritanAshanam/01_pRtanAjitaM_sahamAnamagnimukthyairhavAmahe.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/063_duritanAshanam/01_pRtanAjitaM_sahamAnamagnimukthyairhavAmahe.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1589,7 +1582,6 @@ We sacrifice from the high place of seat for the fire, the winner of the armies,
 पृतनाः परकीयसेना जायतीति पृतनाजित्तमत एव सहमानं शत्रूनभिभवन्तमुग्रं भीतिदेतुमग्निं परमादुत्कृष्टात्सधस्थात्स्वकैर्भृत्यैः सहावस्थानदेशाद्धुवेमाऽऽह्वयाम। स न इत्यादि पूर्ववत्। किंचाग्निर्देवः क्षामदस्मदपराधान्क्षममाणोऽतिदुरिताऽतिशयितानि पातकानि ब्रह्महत्यादीन्यतिलङ्घयतीति शेषः।
 </details>
 </details>
-
 </div>
 
 <details open><summary>आन्ध्रपाठे ऽधिकाः</summary>
@@ -1625,9 +1617,8 @@ We sacrifice from the high place of seat for the fire, the winner of the armies,
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/011/10_pratno_hi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/011/10_pratno_hi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -2117,7 +2108,6 @@ Denn als uralter Priester bei den Festen setz' nieder dich, zu preisen jetzt wie
 पदार्थान्वयभाषाः -  (अग्ने) हे परमात्मन् ! (प्रत्नः) पुरातनः (हि) अतः (ईड्यः) स्तुत्यः (सनात्, च, होता) शाश्वतिको होता (नव्यः, च) नित्यनूतनश्च (अध्वरेषु, सत्सि) यज्ञेषु निषीदसि (स्वाम्, तन्वम्, च) स्वब्रह्माण्डरूपं शरीरं च (पिप्रयस्व) पोषय (अस्मभ्यम्, च) अस्मदर्थं च (सौभगम्, आयजस्व) सौभाग्यं समन्ताद्देहि। “कमिति पूरणः” ॥१०॥ इति श्रीमदार्य्यमुनिनोपनिबद्धे ऋक्संहिताभाष्ये  अष्टममण्डले पञ्चमाष्टके अष्टमोऽध्यायः समाप्तः ॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/14_gobhir_juShTam.md">
@@ -2133,9 +2123,8 @@ Denn als uralter Priester bei den Festen setz' nieder dich, zu preisen jetzt wie
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/14_gobhir_juShTam.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/14_gobhir_juShTam.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम्</summary>
 
 गोभि॒र् जुष्ट॑म्, अ॒युजो॒, निषि॑क्तं॒
@@ -2166,7 +2155,6 @@ Denn als uralter Priester bei den Festen setz' nieder dich, zu preisen jetzt wie
 - मादयन्ताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-5, *RV*-6, *SB-K*-2, *VS-K*-1, *MS*-1)
 </details>
 </details>
-
 </div>
 </details>
 

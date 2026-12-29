@@ -83,9 +83,8 @@ Winning great radiance for the Ksatriya.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/8_rAjasUyAdi/12_jala-saMskArAdi/03_anAdhRShTAs_sIdatorjasvatIr.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/8_rAjasUyAdi/12_jala-saMskArAdi/03_anAdhRShTAs_sIdatorjasvatIr.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Unsurpassed, sit ye down, full of strength,  
@@ -169,7 +168,6 @@ Sit, unassailable, full of strength, bestowing great splendor upon the kṣatriy
 हे आपः अनाधृष्टाः केनाप्यतिरस्कृताः ऊर्जस्वतीः बलवत्यः महि महत् वर्चः क्षत्रियायास्मै दधतीः दधत्यः धारयन्त्यः ददत्यो वा । एवम्भूतास्सत्यः अत्र सीदतेति ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -191,9 +189,8 @@ Sit, unassailable, full of strength, bestowing great splendor upon the kṣatriy
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/8_rAjasUyAdi/12_jala-saMskArAdi/04_anibhRShTam_asi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/8_rAjasUyAdi/12_jala-saMskArAdi/04_anibhRShTam_asi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Friend of speech, born of heat, thou art undefeated;
@@ -226,7 +223,6 @@ Friend of speech, born of heat, thou art undefeated;
 **अनिभृष्टम्** असन्तप्तम् **असि** रक्षोभिः । वाचो बन्धुः हिरण्यवतां हि वाक् सर्वानभिभवति, वाच उत्कर्षहेतुश्च । तपोजाः अग्नेर्जातत्वात् । 'जनसनखनक्रमगमो विट्' 'विड्वनोरनुनासिकस्यात्' इत्यात्वं, लिङ्गव्यत्ययः ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -348,9 +344,8 @@ The pure I purify you with the pure, the bright with the bright, the immortal wi
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/8_rAjasUyAdi/12_jala-saMskArAdi/06_sadhamAdo_dyumninIr.md">
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/10/07_sadhamAdo_dyumninIrApa-etA-anAdhRShTA-apasyo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/10/07_sadhamAdo_dyumninIrApa-etA-anAdhRShTA-apasyo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Sharers in joy are these majestic Waters, inviolate, industrious, investing. In these as homes hath Varuna made his dwelling, he, Child of Waters, in the best of mothers.
@@ -611,7 +606,6 @@ Varuṇa made a dwelling in the rivers, the child of the waters, within the most
 भावार्थभाषाः -  राजाने प्रयत्नपूर्वक आपल्या राज्यातील सर्व स्त्रियांना विदुषी करावे. या स्त्रियांनी जन्म दिलेल्या बालकांना विद्यायुक्त दाईजवळ ठेवावे, कारण कोणतेही बालक विद्या व उत्तम शिक्षण याविना राहता कामा नये. तसेच स्त्री ही दुर्बल राहता कामा नये.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

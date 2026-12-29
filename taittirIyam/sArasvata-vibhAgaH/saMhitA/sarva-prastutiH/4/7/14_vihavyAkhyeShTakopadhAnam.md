@@ -483,9 +483,8 @@ Glück werde mir, wenn ich dich, Agni, rufe, Heil sei den Leibern, wenn wir dich
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/02_mama_devA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/02_mama_devA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -837,7 +836,6 @@ Bei meinem Anruf seien alle Götter die Marutschar mit Indra, Vischnu, Agni, Mei
 पदार्थान्वयभाषाः -  (विहवे) विविधाह्वानप्रसङ्गे सङ्ग्रामे यज्ञे वा (सर्वे देवाः-मम सन्तु) सर्वे युद्धकामाः सैनिकाः, विद्वांसो वा मम सहायकाः भवन्तु (इन्द्रवन्तः-मरुतः) शत्रुभेदकेन विद्युत्सदृशेन सेनानायकेन सह सैनिकजनाः यजमानेन सह वा खल्वृत्विजः “मरुत ऋत्विग्नाम” [निघ० ३।१८] (विष्णुः-अग्निः) व्यापको वायव्यास्त्रवान् अग्निराग्नेयास्त्रवान् (मम-उरुलोकम्-अन्तरिक्षम्) मम बहु दर्शनीयमन्तरिक्षमिव राष्ट्रम्, यज्ञस्थानं वा (अस्तु) भवतु (अस्मिन् कामे) अस्मिन् कमनीये राष्ट्रे यद्वा कामयज्ञे (मह्यं वातः पवताम्) विस्तृतो वायुश्चलतु ॥२॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/7/14_vihavyAkhyeShTakopadhAnam/26_mayi_devA.md">
@@ -861,9 +859,8 @@ Bei meinem Anruf seien alle Götter die Marutschar mit Indra, Vischnu, Agni, Mei
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/03_mayi_devA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/03_mayi_devA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1356,7 +1353,6 @@ Die Götter mögen Reichthum mir gewähren, bei mir sei Bitte und der Götter An
 पदार्थान्वयभाषाः -  (देवाः-मयि द्रविणम्-आ यजन्ताम्) विद्वांसो यज्ञे समागताः-मयि ‘निमित्तसप्तमी’ मन्निमित्तं ज्ञानधनम्-“द्रविणम्-विद्यादिकम्” [यजु० ८।६० दयानन्दः] आसङ्गमयन्तु समन्तात् प्रापयन्तु (मयि-आशीः-अस्तु) मन्निमित्तं कामपूर्तिर्भवतु, (मयि देवहूतिः) मन्निमित्तं देवानां सत्कारफलं भवतु (पूर्वे दैव्याः-होतारः-वनुषन्त) देवं परमात्मानं ये खलूपदिशन्ति ते पूर्वे श्रेष्ठाः दैव्या होतारोऽध्यात्मयज्ञसाधकाः मां सम्भजन्तु-स्वीकुर्वन्तु ‘वनधातोर्विकरणत्रयमत्र उ सिप्-शप्’ (तन्वा-अरिष्टाः-सुवीराः स्याम) यज्ञसेवनेन खलु वयं शरीरेण दुःखतापरहिता सुष्ठु प्राणवन्तश्च भवेम “प्राणा वै दशवीराः” [श० १२।८।१।२२] ॥३॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2263,9 +2259,8 @@ And be their plotting at home ruined through thy foresight.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/07_dhAtA_dhAtRRNAM.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/07_dhAtA_dhAtRRNAM.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -2586,7 +2581,6 @@ Der Schöpfer Schöpfer, er der Herr der ganzen Welt, der Gott, der rettet, und 
 पदार्थान्वयभाषाः -  (यः धातॄणां धाता) यः पृथिवी-सूर्यादीनां धारकाणामपि धारकः (भुवनस्य पतिः) जगतः-स्वामी (देवं त्रातारम्-अभिमातिषाहम्) तं देवं रक्षकं तथाऽभिमानिनोऽभिभवितारं परमात्मानं स्तौमि-इति शेषः (उभा-अश्विना बृहस्पतिः-देवाः-यज्ञं यजमानं न्यर्थात्-पान्तु) उभावश्विनौ परमात्मना रचितावहोरात्रौ सूर्यश्च यद्वा-अध्यापकोपदेशकौ, विद्या सूर्यः-इत्येते देवाः पापात् यज्ञं यजमानं च रक्षन्तु ॥७॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -3614,9 +3608,8 @@ Es mögen fern von uns die Feinde bleiben, durch Indra, Agni stossen wir zurück
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/7/14_vihavyAkhyeShTakopadhAnam/95_arvAncham_indram.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/7/14_vihavyAkhyeShTakopadhAnam/95_arvAncham_indram.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Hitherward do we summon Indra from thence,  
@@ -3707,7 +3700,6 @@ we make you, lord of the bay horses, our comrade in this.
 अर्वाञ्चमस्मदभिमुखमिन्द्रममुतः स्वर्गादाह्वयामः । य इन्द्रो गोजित् शत्रुसंबन्धिनीर्गा जयेत संपादयति । यश्च तथैव धनजिदश्वजिच्च, तमिन्द्रं हवामहे इति पूर्वत्रैवान्वयः । हं हरिवः! हरिनामकाभ्यामश्वाभ्यां युक्तेन्द्र! विहवे विविधाह्वाने सत्यस्मदीयमिमं यज्ञं जुषस्व सेवस्व । अस्यानेन यज्ञेन त्वां मेदिनं स्निग्धशरीरं कुर्मः । एते ऋचौ कस्मिंश्चिज्जयहेतावैन्द्रे हविषि याज्यानुवाक्ये द्रष्टव्ये ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

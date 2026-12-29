@@ -20,9 +20,8 @@ title = "४२ षोडशिग्रहः"
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/42_ShoDashigrahaH/01_mahAM_indro.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/42_ShoDashigrahaH/01_mahAM_indro.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Great is Indra of the Sodaśin,  
@@ -66,7 +65,6 @@ May he smite him who hateth us.
 1महाँ इन्द्र इत्यादि । इयमप्यनुष्टुप् ॥ महत्त्वादिगुणविशिष्ट इन्द्रः अस्मभ्यं शर्म सुखं यच्छतु ददातु । स्वस्ति अविनाशं चास्माकं करोतु । हन्तु चास्माकं पाप्मानं पापम् । योस्मान्द्वेष्टि तं च हन्तु । यद्वा - योस्मान्द्वेष्टि तं पाप्मानं हन्तु ॥
 </details>
 </details>
-
 </div>
 
 _______

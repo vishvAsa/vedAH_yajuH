@@ -37,9 +37,8 @@ title = "०७ वाजपेयाध्वर्यवे रथसंस्
 वाच᳓स्प᳓तिर् वा᳓चम्, +++(यो)+++ अद्य᳓ स्वदाति+++(←स्वद्)+++ नः  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/07_vAjapeyAdhvaryave_rathasaMskArAH/02_deva_savitapH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/07_vAjapeyAdhvaryave_rathasaMskArAH/02_deva_savitapH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 O god Savitr, instigate the sacrifice, instigate the lord of the sacrifice for good luck; may the divine Gandharva who purifieth thoughts purify our thought; may the lord of speech to-day make sweet our utterance.
@@ -170,7 +169,6 @@ may the Lord of Speech sweeten our speech today!
 - **[194_7]** D केतं प्रकेतं
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -277,9 +275,8 @@ ______________
 त᳓स्यान् नो देव᳓स् सविता᳓ +++(रथस्य)+++ ध᳓र्म साविषत्+++(←षू प्रसवे)+++  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/18/30_vAjasya_nu.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/18/30_vAjasya_nu.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 In gain of wealth we celebrate, etc: = IX. 5.
@@ -539,7 +536,6 @@ into whom this whole world has entered, upon her may the god Savitṛ impel our 
 भावार्थभाषाः -  ज्या ईश्वराने सर्वांचा आधार असलेली भूमी बनविलेली आहे ती सर्वांना धारण करते. तेव्हा तोच ईश्वर सर्वांनी उपासना करण्यायोग्य आहे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -562,9 +558,8 @@ into whom this whole world has entered, upon her may the god Savitṛ impel our 
 अ᳓श्वा! भवथ वाजिनः!  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/09/14_apsvantar_amRtam_apsu.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/09/14_apsvantar_amRtam_apsu.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Amrit is in the Waters, in the Waters healing medicine. Yea, Horses! at our praises of the Waters grow ye fleet and strong.
@@ -677,7 +672,6 @@ be horses, O prize-winners!
 अत्र पादादित्वाद् **अश्वा** इति न निहन्यते । षाष्ठिकमामन्त्रिताद्युदात्तत्वम् ; तस्य च व्यत्ययेन विद्यमानवत्त्वाभावः । यद्वा - नाश्वा इत्यामन्त्रितम् । अपां प्रशस्तिष्वश्वा व्याप्तिमन्तो भवथ हे वाजिन इति । सर्वमिष्टं सिद्धम् । 'तादौ च निति' इति गतेः प्रकृतिस्वरत्वम् ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -696,9 +690,8 @@ be horses, O prize-winners!
 ते᳓ अस्मिञ् जव᳓म् आ᳓दधुः  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/07_vAjapeyAdhvaryave_rathasaMskArAH/05_vAyur_vA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/07_vAjapeyAdhvaryave_rathasaMskArAH/05_vAyur_vA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Or Vayu thee, or Manu thee,  
@@ -823,7 +816,6 @@ they first harnessed the horse; they placed speed in him.
 - **[195_1]** D अग्ने
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1027,9 +1019,8 @@ thou art the stride of Visnu.
 ते᳓ नो ऽग्न᳓यᳶ प᳓प्रयᳶ पारयन्तु ॥ [33]
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/07_vAjapeyAdhvaryave_rathasaMskArAH/07_ankau_nyankAv.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/07_vAjapeyAdhvaryave_rathasaMskArAH/07_ankau_nyankAv.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 May the two Ankas, the two Nyankas, which are on either side of the chariot, Speeding on with the rushing wind,  
@@ -1112,5 +1103,4 @@ may those Agnis, fulfilling, bear us across.
 रथे लब्धे तस्य चक्रे पक्षसी वा अभिमृशति - अङ्काविति ॥ ध्वान्तं । ध्वन शब्दे, छान्दस इडभावः । ध्वनितं वाताग्रम् । अगिर्गत्यर्थः वातवात् गन्तारं एवंभूतं रथं अभितः अनुसञ्चरन्तौ यौ अङ्कौ एवंनामानौ भूतविशेषौ तथा न्यङ्कौ यश्च दूरेहेतिः एवंनामा भूतविशेषः यश्च इन्द्रियावान् बलवान् पतत्री पतनशीलः एते भूतविशोषाः रथस्याधिष्ठातारः ते अग्नयः । अगिर्गत्यर्थः । गन्तारो रथेन सह । पप्रयः प्रा पूरणे कामानां पूरयितारः नः अस्मान् पारयन्तु पारं नयन्तु इष्टदेशं प्रापयन्तु ॥
 </details>
 </details>
-
 </div>

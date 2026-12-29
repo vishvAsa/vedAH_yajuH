@@ -70,9 +70,8 @@ _______
 विश्व᳓-प्स्निया+++(←प्सा भक्षणि)+++ विश्व᳓तस्-प᳓रि  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/10_saha_rayyA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/10_saha_rayyA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Agni, return with store of wealth. Swell with thine overflowing stream that feedeth all on every side.
@@ -258,5 +257,4 @@ all-nourishing from every side!
 भावार्थभाषाः -  विद्वान पुरुषांनी कधीही अधर्माचे आचरण करू नये व इतरांनाही अधर्माचा उपदेश करू नये. याप्रमाणे सर्व शास्त्रे व विद्या शिकून प्रशंसायोग्य बनावे.
 </details>
 </details>
-
 </div>

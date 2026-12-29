@@ -1045,9 +1045,8 @@ Do not go below my navel [3].
 कि᳓म् उ धूर्ति᳓र् अमृत! म᳓र्त्यस्य+++(→धूर्तिः)+++ ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/048/03_apAma_somamamRtA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/048/03_apAma_somamamRtA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सोमः
@@ -1417,7 +1416,6 @@ Wir tranken Soma, wurden nun unsterblich, erlangten Glanz und fanden auf die Gö
 पदार्थान्वयभाषाः -  हे मनुष्याः ! वयं सर्वे मिलित्वा। अद्य=इदानीम्। अजैष्म=सर्वाणि दुःखानि सर्वांश्च क्लेशान्। जयेम अभिभवेम। जित्वा च असनाम=नानाभोगान् संभजेम। तथा वयं सर्वदा। अनागसः=निरपराधा=अपापाश्च। अभूम=भवेम। हे उषः ! यस्माद् दुःस्वप्न्याद्। वयम्। अभैष्म=भीताः स्म। तत्पापम्। अपोच्छतु=अपगच्छतु। अनेहस इत्यादि प्रथममन्त्रभाष्ये द्रष्टव्यम् ॥१८॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

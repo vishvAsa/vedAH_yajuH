@@ -380,9 +380,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/06_soma-mAnAdikam/02_abhi_tyan.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/06_soma-mAnAdikam/02_abhi_tyan.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Unto that god, Savitr, within the two bowls, The sage,  
@@ -491,7 +490,6 @@ The golden-banded sage hath measured the heaven with his form.
 विराट्-छन्दसो ऽन्न-प्रदत्वाद् अन्नत्वम्। समन्त्रका-अमन्त्रकयोः प्रयोगयोः पूर्वोत्तर-भाव-साम्येन भूत-भविष्यद्-वस्तु-प्राप्तिः।
 </details>
 </details>
-
 </div>
 
 ________

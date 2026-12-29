@@ -23,9 +23,8 @@ title = "१३ अग्नियोगः, पुनश्चितिश्�
 ते᳓न वय᳓म्पतेम ब्रध्न᳓स्य विष्ट᳓पँ सु᳓वो रु᳓हाणा अ᳓धि ना᳓क उत्तमे᳓ ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/18/51_agniM_yunajmi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/18/51_agniM_yunajmi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 I yoke with power and flowing butter Agni, divine, strong- pinioned, great with vital vigour. Through him may we approach the Bright One's station, ascending to the loftiest sky, to heaven.
@@ -244,7 +243,6 @@ by him may we fly to the summit of the ruddy one, ascending light in the highest
 भावार्थभाषाः -  जी माणसे उत्तम रीतीने तयार केलेल्या सुगंधी पदार्थांना यज्ञाग्नीत अर्पण करून वायू वगैरे शुद्ध करतात. ते सर्व प्राण्यांना सुखी करतात व त्यांनाही अत्यंत सुख प्राप्त होते.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -261,9 +259,8 @@ by him may we fly to the summit of the ruddy one, ascending light in the highest
 ता᳓भ्याम्पतेम सुकृ᳓तामु लोकय्ँ᳓य᳓त्र᳓र्षयᳶ प्रथमजा᳓ ये᳓ पुराणाः᳓ ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/18/52_imau_te.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/18/52_imau_te.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 With these thy two ne’er-wasting feathered pinions wherewith thou drivest fiends away, O Agni, Let us fly to the regions of the pious whither have gone the first-born ancient Rishis.
@@ -474,7 +471,6 @@ with both may we fly to the world of the virtuous, whither went the ancient sage
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जसे शास्रवेते विद्वान लोक दोष दूर करून धर्माचे, सद्गुणांचे ग्रहण करतात आणि बृह्मप्राप्ती करून आनंदाने राहतात तसे त्यांच्या संगतीने सर्व माणसांनी सुखी बनले पाहिजे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -756,9 +752,8 @@ Whom men call him for whom the spread is strewed.
 ना᳓कङ्गृह्णाना᳓स्सुकृत᳓स्य लोके᳓ तृती᳓ये पृष्ठे᳓ अ᳓धि रोचने᳓ दिवः᳓ ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/15/50_taM_patnIbhiranu.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/15/50_taM_patnIbhiranu.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Gods, let us follow him with wives beside us, with sons, with brothers, with our gold adornments, Grasping the sky up in the world of virtue, on the third height, the luminous realm of heaven.
@@ -945,7 +940,6 @@ seizing the firmament in the world of the well-done, on the third back, upon the
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जसे विद्वान लोक आपली स्त्री, पुत्र, बंधू, कन्या, माता, पिता, सेवक व शेजारी यांना विद्या व चांगले शिक्षण देऊन धर्मात्मा व पुरुषार्थी बनवून संतुष्ट होतात तसे सर्व माणसांनी बनावे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -962,9 +956,8 @@ seizing the firmament in the world of the well-done, on the third back, upon the
 पृष्ठे᳓ पृथिव्या᳓ नि᳓हितो द᳓विद्युतदधस्पद᳓ङ्कृणुते [26] ये᳓ पृतन्य᳓वः ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/15/51_A_vAcho.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/15/51_A_vAcho.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 This Agni mounted up to Speech's Centre, Lord of the Brave, observant, ever-active. Laid on the back of Earth, may he, resplendent, cast under foot those who would fight against us.
@@ -1147,7 +1140,6 @@ deposited on the back of the earth, glittering, may he make those who fight [aga
 भावार्थभाषाः -  विद्वान माणसांनी हे जाणावे की जसा ईश्वर ब्रह्मांडात सूर्याची निर्मिती करून त्याची स्थापना करतो व सर्वांना सुख देतो तसे राजाने आपल्या राज्यात विद्या व बलाने शत्रूंना जिंकून प्रजेला सुख द्यावे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1164,9 +1156,8 @@ deposited on the back of the earth, glittering, may he make those who fight [aga
 विभ्रा᳓जमानस्सरिर᳓स्य म᳓ध्य उ᳓प प्र᳓ यात दिव्या᳓नि धा᳓म ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/15/52_ayamagnirvIratamo_vayodhAH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/15/52_ayamagnirvIratamo_vayodhAH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 May this most manly Agni, strength-bestower, giver of thousands, shine with care that fails not. Resplendent in the middle of the water, make thine approach to the celestial mansions.
@@ -1381,7 +1372,6 @@ shining forth from the midst of the water, go forth unto the divine abodes!
 भावार्थभाषाः -  माणसांनी धर्मात्मा लोकांबरोबर राहावे. प्रमाद न करता जितेन्द्रिय बनून आयुष्य वाढवावे. विद्या आणि धर्माच्या अनुष्ठानाने पवित्र होऊन परोपकारी बनावे.
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
@@ -1527,9 +1517,8 @@ Do thou bear this sacrifice for us.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/7/13_agniyogaH_punashchitishcha/45_udbudhyasvAgne_prati.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/7/13_agniyogaH_punashchitishcha/45_udbudhyasvAgne_prati.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Awake, O Agni; be roused for him;  
@@ -1616,7 +1605,6 @@ making them young again, the fathers have woven along this thread of yours.
 हेऽग्ने त्वमुद्बुध्यस्वास्माद्वेषये सावधानो भव।   एनं यजमानं प्रति जागृहि प्रतिदिनं जागारूकं सावधानं कुरु।   अयं च त्वं च मिलित्वेष्टापूर्ते श्रौतस्मार्तकर्मणी संसृजेथां संपादयतम्।   हे यजमान त्वां पितरं पालकं युवानं यौवनोपेतं पुनः कृण्वन्भूयो भूयः कुर्वन्नयमग्निस्त्वयि निमित्तभूते सत्येतं तन्तुं यज्ञप्रवाहमन्वातांसीदनुक्रमेण तनोतु संपादयतु।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1633,9 +1621,8 @@ making them young again, the fathers have woven along this thread of yours.
 त᳓ञ्जान᳓न्नग्न आ᳓ रोहा᳓था नो वर्धया रयि᳓म् ॥ [28]
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/01_ayaM_te.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/01_ayaM_te.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2165,7 +2152,6 @@ _______
 भावार्थभाषाः -  विवाहाच्या वेळी स्त्री-पुरुषांकडून ही दुसरी प्रतिज्ञा करवून घेतली पाहिजे की, ज्या ब्रह्मचर्य व विद्येमुळे तुम्ही स्त्री-पुरुष कृतकृत्य झाला आहात त्याचा सदैव प्रसार करा व पुरुषार्थाने धन वगैरे वाढवा व ते चांगल्या कामासाठी खर्च करा. येथे हेमंत ऋतूची व्याख्या पूर्ण झालेली आहे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

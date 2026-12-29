@@ -130,9 +130,8 @@ and to the Maruts as lords of the house he milks at evening an oblation of all (
 इ᳓षम् ऊ᳓र्जँ शत-क्रतो  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/03/49_pUrNA_darvi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/03/49_pUrNA_darvi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Full, fly away, O spoon, and filled completely fly thou back to us. O Satakratu, let us twain barter, like goods, our food and strength.
@@ -368,7 +367,6 @@ Let us two barter, as it were for a price, refreshment and nourishment, O Śatak
 भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. जेव्हा माणसे सुगंधी पदार्थ अग्नीला अर्पण करून हवन करतात तेव्हा ते पदार्थ अंतरिक्षात जाऊन वायू, वृष्टिजल शुद्ध करून पृथ्वीवर येतात. ज्यामुळे जव इत्यादी पदार्थ शुद्ध होऊन बल व सुख देतात. जसे वैश्य लोक रुपये इत्यादींचे देणे-घेणे करून अनेक प्रकारचे धान्य इत्यादी पदार्थ विकतात किंवा विकत घेतात. तसेच आपणही अग्नीला शुद्ध द्रव्ये अर्पण करून पर्जन्य इत्यादी अनेक प्रकारचे सुख विकत घेतो व पुन्हा वृष्टी व सुखासाठी अग्नीद्वारे हवन करतो.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

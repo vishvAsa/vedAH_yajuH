@@ -956,9 +956,8 @@ Who carouse in company with Yama.
 पितृणा᳓ञ् +++(←६.४.५ छन्दस्युभयथा)+++ च म᳓न्मभिः+++(=मननीयैः)+++  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/057/03_mano_nvA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/057/03_mano_nvA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1436,7 +1435,6 @@ Den Geist nun rufen wir herbei durch Loblied, das die Männer ehrt, Und durch de
 पदार्थान्वयभाषाः -  (नाराशंसेन सोमेन) नराणां प्रशंसाकारकेण परमात्मज्ञानेन वेदेन “येन नराः प्रशस्यन्ते स नाराशंसः” [निरु० ९।१०] तथा (पितॄणां मन्मभिः-च) पालकर्षीणां च मननीयैर्ज्ञानैरनुभवैश्च (मनः नु-आ हुवामहे) मनोऽन्तःकरणं शीघ्रं सुसम्पादयामः ॥३॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1454,9 +1452,8 @@ Den Geist nun rufen wir herbei durch Loblied, das die Männer ehrt, Und durch de
 ज्यो᳓क् च सू᳓र्यन् दृशे᳓  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/8_rAjasUyAdi/05_chAturmAsyeShu_sAkamedha-parva-mahApitR-yajnaH/06_A_na.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/8_rAjasUyAdi/05_chAturmAsyeShu_sAkamedha-parva-mahApitR-yajnaH/06_A_na.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Let mind return to us [2]  
@@ -1569,7 +1566,6 @@ and long to see the sun.
 **आ न एत्वि**ति द्वितीया । पितृयज्ञकरणादपक्रान्तमस्मदीयं 'मनः' 'पुनः' अस्मान् 'एतु' आगच्छतु । किमर्थम् ? 'क्रत्वे' क्रतुकर्मणे, 'दक्षाय' बलाय, 'जीवसे' जीवनाय, 'ज्योक्' चिरकालं 'सूर्यं च' 'दृशे' द्रष्टुम् । "दृशे विख्ये च"- (पा. सू. ३ । ४ । ११) इति तुमर्थे निपात्यते ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

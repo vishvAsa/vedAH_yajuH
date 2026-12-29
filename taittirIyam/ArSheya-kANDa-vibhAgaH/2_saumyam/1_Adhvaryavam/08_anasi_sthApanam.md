@@ -46,9 +46,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/08_anasi_sthApanam/02_ud_AyuShA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/08_anasi_sthApanam/02_ud_AyuShA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Up with life, with fair life,  
@@ -114,7 +113,6 @@ Up have I arisen along with the immortals.
 उत्थापनमन्त्रः - उदिति ॥ अमृता देवाः ताननु अहं उदस्थां उत्तिष्ठामि । तत्र विशेषः- उदायुषा आयुषा सहोत्तिष्ठामि । स्वायुषा स्वकीयेन शतसंवत्सरलक्षणेन सह उदोषधीनां रसेन रसो बलहेतुः तेन बलं लक्ष्यते तेनोत्तिष्ठामि । उत्पर्जन्यस्य शुष्मेण शुष्ममिति बलनाम पर्जन्यस्य यादृशं बलं तादृशेन बलेन उत्तिष्ठामि उदस्थाग्मिति सर्वत्रानुषङ्गः ॥
 </details>
 </details>
-
 </div>
 
 ________
@@ -865,9 +863,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/08_anasi_sthApanam/03_vaneShu_vyantarikhShan.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/08_anasi_sthApanam/03_vaneShu_vyantarikhShan.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 He hath stretched out the sky over the woods;  
@@ -982,7 +979,6 @@ will into hearts, Agni into the clans, the Sun into heaven, and Soma upon the ro
 अद्रि-शब्देनात्र पाषाण-बहुलो गिरिर् विवक्षितः। पाषाण-संधिषु सोमस्योत्पत्तेः। यजमानस् तेषु सोमं प्राप्नोति।
 </details>
 </details>
-
 </div>
 
 ________

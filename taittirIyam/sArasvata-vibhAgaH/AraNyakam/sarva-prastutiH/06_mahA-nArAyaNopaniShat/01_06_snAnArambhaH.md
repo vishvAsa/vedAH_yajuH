@@ -33,9 +33,8 @@ title = "०१ ०६"
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/05_sahasraparamA_devI.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/05_sahasraparamA_devI.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May the Durva-grass, the goddess, better than thousands, having hundred roots, the destroyer of the bad dreams destroy our all sin.
@@ -73,7 +72,6 @@ May the Durva-grass, the goddess, better than thousands, having hundred roots, t
 येयं दूर्वाभिमानिनी देवता सा मे पापं सर्वं हरतु। कीदृशी, सहस्रसंख्याकेभ्यः पावनहेतुभ्यो द्रव्येभ्यः परमोत्कृष्टा। सा च देवी द्योतनात्मिका। शतसंख्याकानि मूलानि यस्याः सा शतमूला। तथा शताङ्कुरा। शतशब्देन बहुत्वमात्रमत्रोपलक्ष्यते। दुःस्वप्नकृतमनिष्टफलं नाशयतीति दुःस्वप्ननाशिनी।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -107,9 +105,8 @@ May the Durva-grass, the goddess, better than thousands, having hundred roots, t
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/07_ashvakrAnte_rathakrAnte.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/07_ashvakrAnte_rathakrAnte.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 O earth, trodden by the horse, trodden by the chariot, trodden by Visnu protect us at every step being put on my head (by me).
@@ -148,7 +145,6 @@ O earth, trodden by the horse, trodden by the chariot, trodden by Visnu protect 
 येयं भूमिस्तामश्वाः शुद्धिहेतवः स्वपदैराक्रामन्ति, तादृशी भूमिरश्वक्रान्ता। अग्निचयन उखानिर्माणार्थं भूखननप्रदेशस्याश्वाक्रमणविधानादश्वपादानां मृच्छुद्धिहेतुत्वं गम्यते। तथा रथक्रान्ता पथसंचरणेन क्षुण्णा सती शुद्धा भवति। तथा त्रिविक्रमावतारे विष्णुः स्वपदेन भूमिमाक्रामति ततोऽपि शुद्धत्वम्। अश्वरथविष्णुभिराक्रान्ते शुद्धे हे भूमे वसुंधरा सर्वाणि वसूनि धारयन्ती सती स्नानकर्मण्येतस्मिन्मदीयशिरसा धारिता देवी द्योतमाना त्वं मां स्नानार्थं जलमध्ये गच्छन्तं पदे पदे रक्षस्व।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -171,9 +167,8 @@ O earth, trodden by the horse, trodden by the chariot, trodden by Visnu protect 
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/09_uddhRtAsi_varAheNa.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/09_uddhRtAsi_varAheNa.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 You have been raised up by the Black Boar, having hundred arms; you are the earth, the cow, the holder (of the plants etc.) and the holder of the beings.
@@ -209,5 +204,4 @@ You have been raised up by the Black Boar, having hundred arms; you are the eart
 हे मृत्तिके त्वं भूमिरूपा सती कृष्णवर्णेन शतसंख्याकबाहुयुक्तेन वराहावतारेण पूर्वमुद्धृताऽसि। कीदृशी भूमिः। धेनुः कामधेनुवत्प्रीणयित्री। धरणी सत्या(स्या?)नां धारयित्री। लोकधारिणी प्राणिनामपि धारयित्री।
 </details>
 </details>
-
 </div>

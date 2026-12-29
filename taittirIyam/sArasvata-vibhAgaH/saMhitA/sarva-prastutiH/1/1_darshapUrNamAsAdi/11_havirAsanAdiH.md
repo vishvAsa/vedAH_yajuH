@@ -755,9 +755,8 @@ ____
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/026/03_vItihotraM_tvA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/026/03_vItihotraM_tvA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -1149,7 +1148,6 @@ Dich zünden wir, der ruft zum Mahl, den glänzenden, o weiser, an, Den hohen Ag
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. माणसांनी शिल्पविद्येच्या सिद्धीसाठी अग्नी चांगल्या प्रकारे उपयोगात आणावा. ॥ ३ ॥
 </details>
 </details>
-
 </div>
 
 ____

@@ -1568,9 +1568,8 @@ _______
 **स्या᳓म** ते **सुमता᳓व्** अ᳓पि  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/044/24_vasurvasupatirhi_kamasyagne.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/044/24_vasurvasupatirhi_kamasyagne.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -1833,7 +1832,6 @@ Denn du bist guter Herr des Guts, du bist, o Agni, glanzbegabt, Lass fest uns st
 पदार्थान्वयभाषाः -  अग्निः=सर्वगतिरीशः। शुचिव्रततमः=अतिशयेन पवित्रव्रतोऽस्ति। शुचिः=शुद्धो विप्रो विद्वानस्ति। शुचिः कविरस्ति। पुनः। शुचिरस्ति। आहुतः सन्। हृदि रोचते=प्रकाशते ॥२१॥
 </details>
 </details>
-
 </div>
 
 _______
@@ -2651,9 +2649,8 @@ _______
 हव्य-वा᳓ड्+++(←वह्)+++ जुह्वा᳙स्यः  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/012/06_agninAgniH_samidhyate.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/012/06_agninAgniH_samidhyate.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निर्निर्मथ्योग्निराहवनीयश्च
@@ -2927,7 +2924,6 @@ Der Glut-Gott wird durch Glut entflammt, der weise Jüngling, Hauses Herr, Der O
 - षड्जः
 </details>
 </details>
-
 </div>
 
 _______

@@ -26,9 +26,8 @@ _______
 **स᳓र्वा भवन्तु** नो गृहे᳓  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/06_gArhapatyAhavanIyayor_upasthAnamantrAH/02_sampashyAmi_prajA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/06_gArhapatyAhavanIyayor_upasthAnamantrAH/02_sampashyAmi_prajA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 I gaze on offspring,  
@@ -92,7 +91,6 @@ may they be numerous in our house.
 **सं पश्यामि** सम्यक् वः पश्यामि अहं **प्रजाः** गृहनिवासिनः पशून्; 'यावन्त एव ग्राम्याः पशवस्तानेवाव रुन्धे' इति च ब्राह्मणम् । प्रजाशब्देन पशव उच्यन्ते । **इडप्रजसः** इडा गौः मनोः पुत्री वा । तस्याः प्रजा इडप्रजसः । सा वा यासां तथा ते सं पश्यामीति । यथोक्तम् - 'इडा वै मानवी' 'साब्रवीदिडा मनुम्' इत्यादि । 'ङ्यापोस्संज्ञाछन्दसोः' इति ह्रस्वत्वम्, 'नित्यमसिच्प्रजामेधयोः' इत्यत्र 'नित्यग्रहणमन्यत्रापि यथा स्यात्' इत्युक्तत्वादसिच् समासान्तः, दासीभारादित्वात्पूर्वपदप्रकृतिस्वरत्वम् । यद्वा - इडायाः प्रजायन्त इति 'गतिकारकयोरिति पूर्वपदप्रकृतिस्वरत्वं च' इत्यसुन्प्रत्ययान्ताद्धातोः अन्तलोपश्छान्दसः । डिद्वा प्रत्ययः कर्तव्यः । मानवीर्मनोरपत्यभूताः । जातिविशेषस्याविवक्षितत्वात् 'मनोर्जातौ' इति न प्रवर्तते । सर्वास्ताः सर्वा अपि गवादयः प्रजाः नः अस्माकं गृहे एतस्मिन् स्थाने भवन्तु पशुपुत्रमित्रकलत्रादिसर्वसम्पदः सदा प्रभूतास्सन्तु । 'अस्मदो द्वयोश्च' इति द्वितीये वाक्ये एकस्मिन्बहुवचनम् । यद्वा - पुत्रपौत्रादिसहितानामस्माकमिति वेदितव्यम् ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -824,9 +822,8 @@ _______
 व᳓र्धमानँ स्वे᳓ द᳓मे+++(=गृहे)+++ ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/001/08_rAjantamadhvarANAM_gopAmRtasya.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/001/08_rAjantamadhvarANAM_gopAmRtasya.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -1267,7 +1264,6 @@ Dir, der die Opfer du beherrschst, der glänzend du das Werk beschirmst, Und in 
 भावार्थभाषाः -  जसे विनाश व अज्ञान इत्यादी दोषांनी रहित परमेश्वर आपल्या अंतर्यामी रूपाने सर्व जीवांना सत्याचा उपदेश करतो व श्रेष्ठ विद्वानाचे आणि जगाचे रक्षण करतो, परमेश्वर स्वतः अत्यंत आनंदमय असतो. तसेच परमेश्वराचे उपासकही आनंदित, वर्धित होऊन विज्ञानवंत बनून परम आनंदरूपी विशेष फळ प्राप्त करतात. ॥ ८ ॥
 </details>
 </details>
-
 </div>
 
 _______
@@ -1286,9 +1282,8 @@ _______
 **स᳓चस्वा**+++(=सङ्गच्छस्व)+++ नस् स्वस्त᳓ये  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/001/09_sa_naH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/001/09_sa_naH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -1753,7 +1748,6 @@ Gewähre, Agni, uns Gehör, sowie der Vater seinem Sohn, Geleite uns zum Wohlerg
 टिप्पणी:   सायणाचार्य इत्यादी व युरोपियन डॉक्टर विल्सन इत्यादींनी या सूक्ताची व्याख्या विपरीत केलेली आहे. तेव्हा हे माझे भाष्य व त्यांची व्याख्या पाहता सर्वांना स्पष्ट कळून येईल. ॥
 </details>
 </details>
-
 </div>
 
 _______
@@ -2153,9 +2147,8 @@ Denn dich, o hellster, leuchtender, begehren wir zum Heil nun für die Freunde.
 अ᳓च्छा **नक्षि**+++(=प्राप्नुहि)+++ द्युम᳓त्तमो रयि᳓न्दाः  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/024/02_vasuragnirvasushravA_achChA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/024/02_vasuragnirvasushravA_achChA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -2501,7 +2494,6 @@ Als guter Agni, Gut-berühmt, komm her und gib uns allerschönsten Reichthum.
 भावार्थभाषाः -  हे राजन् ! यथा परमात्मा सर्वाभिव्याप्तः सर्वरक्षकः सर्वेभ्यो मङ्गलप्रदः सर्वपदार्थदाता सुखकारी वर्त्तते तथैव राज्ञा भवितव्यम् ॥२॥
 </details>
 </details>
-
 </div>
 
 _______

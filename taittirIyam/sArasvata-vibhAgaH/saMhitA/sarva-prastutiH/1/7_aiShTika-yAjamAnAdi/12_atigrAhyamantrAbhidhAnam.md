@@ -566,9 +566,8 @@ this is thy birthplace; to Indra thee!
 तव्ँ᳓ वो **गृह्णाम्य्** उत्तम᳓म् ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/12_atigrAhyamantrAbhidhAnam/03_apAM_rasam.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/7_aiShTika-yAjamAnAdi/12_atigrAhyamantrAbhidhAnam/03_apAM_rasam.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The sap of the waters, the vigorous,  
@@ -651,7 +650,6 @@ what is the sap of the sap of the waters, that highest of yours I take.
 - **[201_5]** Die Mss. अपाँ (The mss. अपाँ)
 </details>
 </details>
-
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/7_aiShTika-yAjamAnAdi/12_atigrAhyamantrAbhidhAnam/eSha_te_yonir_indrAya.md">
@@ -725,9 +723,8 @@ this is thy birthplace; to Indra thee!
 स्वा᳓याय्ँ य᳓त् तनु᳓वान् +++(काम् अपि)+++ तनू᳓म् **ऐ᳓रयत** ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/003_AtmA/01_ayA_viShThA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/003_AtmA/01_ayA_viShThA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1003,7 +1000,6 @@ he rose facing the firm foundation, the summit of the sweet drink, when he direc
 - **[633_6]** So nach 9, 6 und 14, 3 offenbar die Kathaka-Form dieses Verses; Ch liest hier स्वायन्तनू तन्वमे॰ (Thus according to 9, 6 and 14, 3 evidently the Kāṭhaka form of this verse; Ch reads here स्वायन्तनू तन्वमे॰)
 </details>
 </details>
-
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/upayAmagRhItaH.md">

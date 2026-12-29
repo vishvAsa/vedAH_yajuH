@@ -39,9 +39,8 @@ __________________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_10_ArdraM_jvalati/02_Ardra~n_jvalati.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_10_ArdraM_jvalati/02_Ardra~n_jvalati.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 The wet (water) is shining; I am the light. The light is shining; I am Brahman. Whoever am I, I am Brahman. I am Brahman, I am. I am I; I sacrifice for me.
@@ -91,7 +90,6 @@ The wet (water) is shining; I am the light. The light is shining; I am Brahman. 
 यदेतदुदकरूपमार्द्रं तदेतत्स्वाधिष्ठानचैतन्येन ज्वलति प्रकाशते। तच्चधिष्ठानचैतन्यरूपं ज्योतिरहमस्मि। देहेन्द्रियादिभ्यो विवेचितस्या मम तदेव जलाधिष्ठान- चैतन्यं स्वरूपमित्यर्थः। तदेवोपपाद्यते---यज्ज्योर्ज्वलतीत्युक्तं तज्ज्योतिर्ब्रह्मैव। अतो ज्योतिरहमस्मीति वाक्येन ब्रह्माहमस्मीत्युक्तं भवति। न च पूर्वसिद्धं जीवात्मनः स्वरूपं विनाश्य रूपान्तरस्य ब्रह्मत्वलक्षणस्य प्राप्तिर्भवति। किंतु योऽहं पुराजीवोऽस्मि स एवेदानीमहं ब्रह्मास्मि। वस्तुतो ब्रह्मण्येव मयि पूर्वमज्ञानाज्जीवत्वमारोपितमासीत्। तस्मिन्नज्ञाने विवेकेनापनीते सति वस्तुतः पूर्वसिद्धमेव ब्रह्मस्वरूपमिदानीमनुभविताऽस्मि, नतु नूतनं किंचिद्ब्रह्मत्वमागतम्। तस्मादहमेवाहं ब्रह्मभावानुभववेलायामपि पूर्वसिद्धोऽहमेव न तु योषित्यग्निध्यानवदुपचरितं ब्रह्मत्वम्। तादृशोऽहं जलरूपं मां जुहोमि उदराग्नौ प्रक्षिपामि। हविष्प्रदानवाची स्वाहाशब्दः। मद्देहवर्तिभ्यो देवेभ्यो जलरूपं हविर्दत्तमित्यर्थः।
 </details>
 </details>
-
 </div>
 
 __________________
@@ -131,9 +129,8 @@ __________________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_10_ArdraM_jvalati/05_akAryakAry_avakIrNI.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_10_ArdraM_jvalati/05_akAryakAry_avakIrNI.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Performer of improper deeds, one who has split his semen virile, the thief, the killer of the embryo, one who sleeps on the bed of his teacher (these are the great sinners); Varuna, the lord of the waters is the destroyer of the sins; one becomes released from that sin.
@@ -171,7 +168,6 @@ Performer of improper deeds, one who has split his semen virile, the thief, the 
 अकार्यं शास्त्रप्रतिषिद्धं कलञ्जभक्षणादिकं तत्कर्तुं शीलं यस्यासावकार्यकारी प्रतिषिद्धस्त्रीगमनवानवकीर्णी। ब्राह्मणसुवर्णहर्ता स्तेनः। वेदवेदाङ्गविद्ब्राह्मणो गर्भो वा भ्रूणस्तं हन्तीति भ्रूणहा। गुरुदारगामी तु गुरुतल्पगः। एतादृशपापकारिणमपि मामघमर्षणः पापविनाशकोऽपां स्वामी वरुणस्तस्मात्सर्वस्मात्पापात्प्रमुच्यते मोचयति।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

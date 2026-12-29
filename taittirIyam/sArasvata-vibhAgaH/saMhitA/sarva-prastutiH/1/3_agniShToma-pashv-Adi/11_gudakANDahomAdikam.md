@@ -683,9 +683,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/11_gudakANDahomAdikam/02_dhAmnodhAmno_rAjann.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/11_gudakANDahomAdikam/02_dhAmnodhAmno_rAjann.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 From every rule of thine, O King Varuna, set us free;  
@@ -733,7 +732,6 @@ From whatever oath by the waters, by the kine, by Varuna, we have sworn, From th
 निदर्शनं चैतत् प्रशस्तदेवतानामन्यासामपि । यथा - हे इर्श्वर, हे तपन, हे विधातरिति । तत्र लौकिकानां कृताद्युदात्तानामामन्त्रणपदानामिदमनुकरणम् । ततश्च सत्यपि पदात्परत्वे आमन्त्रितनिघातो न प्रवर्तते । न ह्यत्र मार्जयमाना अबादीनामन्त्रयन्ते । शप आक्रोशे स्वरितेत्त्वादात्मनेपदम् । यद्वा - 'शप उपालम्भने' इत्यात्मनेपदम् । वाचा शरीरस्पर्शनमुपालम्भः । अतोयमर्थः - हे आपः युष्मभ्यं शपामहे नेदमस्माभिर्ज्ञातमिति । एवं यच्छपामहे सत्यमिति वा विषये शोकावेगेन ततोपि पापादस्मान्मुञ्चेति । अघ्नियाशब्दो यत्प्रत्ययान्तोन्तोदात्तः । यथा 'पतिरघ्नियानाम्' इति । तस्य षाष्ठिकमामन्त्रिताद्युदात्तत्वम् । वरुणेत्यप्यघ्नियाशब्दानन्तरमामन्त्रितानुकरणत्वान्न निहन्यते, अन्यस्तु निहन्यत एव ॥
 </details>
 </details>
-
 </div>
 
 इति तृतीये एकादशोनुवाकः ॥  

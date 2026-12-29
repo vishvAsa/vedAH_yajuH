@@ -128,9 +128,8 @@ ____
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/08_saMvApAdiH/07_sam_Apo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/08_saMvApAdiH/07_sam_Apo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The waters have joined with the waters, the plants with sap.  
@@ -175,7 +174,6 @@ Join ye rich ones with the moving ones, sweet ones with the sweet.
 एतदुक्तं भवति - हे आपः रेवत्यो मधुमत्यश्च यूयं जगतीभिर्मधुमतीभिश्च ओषधीभिस्संसृज्यध्वम्, इति । 'आपो वा ओषधीर्जिन्वन्ति' (तै.ब्रा. 3.2.8) इत्यादि, 'आपो वै रेवतीः' (तै.ब्रा. 3.2.8) इत्यादि च ब्राह्मणम् ॥
 </details>
 </details>
-
 </div>
 
 ____

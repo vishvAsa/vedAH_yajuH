@@ -144,9 +144,8 @@ thou art Soma; be ready for the Aśvins, be ready for Sarasvati, be ready for In
 वा᳓रेण+++(=वालेन)+++ श᳓श्वता **त᳓ना**+++(←तन्)+++  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/09/001/06_punAti_te.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/09/001/06_punAti_te.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पवमानः सोमः
@@ -563,7 +562,6 @@ Der Sonne Tochter reinigt dir den Soma, der in stetem Lauf Hin durch des Widders
 पदार्थान्वयभाषाः -  हे परमात्मन् ! (ते) तव (परिस्रुतम्) सर्वत्र विस्तृतप्रभावम् (सोमम्) सौम्यस्वभावम् (सूर्य्यस्य दुहिता) सूर्य्यस्य पुत्री (पुनाति) पवित्रयति (वारेण) बाल्यादारभ्य (शश्वता) निरन्तरम् (तना) शरीरेण पुनाति ॥६॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -581,9 +579,8 @@ Der Sonne Tochter reinigt dir den Soma, der in stetem Lauf Hin durch des Widders
 इ᳓न्द्रस्य यु᳓ज्यस् स᳓खा  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/051_enonAshanam/01_vAyoH_pUtaH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/051_enonAshanam/01_vAyoH_pUtaH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -984,7 +981,6 @@ the allied friend of Indra, [purified by] Vāyu."
 भावार्थभाषाः -  या ओषधयः शुद्धे स्थले जले वायौ चोत्पद्यन्ते, पूर्वापरान् रोगान् शीघ्रं निस्सारयन्ति च, ता मनुष्यैर्मित्रवत् सदा सेवनीयाः ॥३ ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1003,9 +999,8 @@ the allied friend of Indra, [purified by] Vāyu."
 ये᳓ बर्हि᳓षो न᳓मो-वृक्तिन्+++(→व्यावृत्तिं)+++ **न᳓ जग्मुः᳓**  ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/131/02_kuvidanga_yavamanto.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/131/02_kuvidanga_yavamanto.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -1436,7 +1431,6 @@ Fürwahr, so recht wie Schnitter das Getreide in Reihen mähen, miteinander wech
 पदार्थान्वयभाषाः -  (अङ्ग) हे परमात्मन् ! राजन् ! वा (कुवित्) प्रशंसनीयमिदं यत् “कुवित् भूर्यर्थप्रशंसायां च” [अव्ययार्थनिबन्धनम्] (यवमन्तः) अन्नवन्तः “यवं दुहन्तो-अन्नं दुहन्तो” [निरु० ६।२६] कृषकाः (यथा यवं चित्) यथाऽन्नमपि (वियूय-अनुपूर्वं दान्ति) पृथक् पृथक् कृत्वा खल्वानुपूर्व्येण लुनन्ति “दाप् लवने” [अदादि०] एवं (इह-इह) अत्र स्थाने अत्र स्थाने (एषां भोजनानि कृणुहि) एतेषां यजमानानां भोगवस्तूनि कुरु (ये बर्हिषः) ये प्रजायाः (वृक्तिं न जग्मुः) अन्नदानवर्जनं न प्राप्नुवन्ति किन्तु तस्या भागं प्रयच्छन्ति हि ॥२॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

@@ -126,9 +126,8 @@ ____
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarvASh_TIkAH/01/01_devo_vaH_savitA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/yajuH/sarvASh_TIkAH/01/01_devo_vaH_savitA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 To noblest work God Savitar impel you.
@@ -648,7 +647,6 @@ B. om. नाम Blo11. यस्याः [[दशकात्रयो|दश�
 इयं च द्विपदा विराड्गायत्री जागतगायत्रपादत्वादिति । षू प्रेरणे । देवस्सविता सर्वस्य प्रेरकः, येन विना तृणाग्रमपि न चलति, स युष्मान् प्रार्पयतु प्रस्थापयतु । अर्तेर्णौ पुगागमः (पा.सू. 7.3.36) । किमर्थम्? श्रेष्ठतमाय कर्मणे यज्ञाय । 'यज्ञो हि श्रेष्ठतमं कर्म' (तै.ब्रा. 3.2.1) । प्रकर्षवतामपि पुनःप्रकर्षविवक्षायां द्वितीय आतिशायनिको भवत्येव । तृणादिभक्षणेन सान्नाय्यनिष्पत्यर्थत्वाद्यज्ञार्थं प्रेरणम् ।
 </details>
 </details>
-
 </div>
 
 ____

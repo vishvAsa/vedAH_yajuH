@@ -151,9 +151,8 @@ ____
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/02_barhirAstaraNam/14_praiyam_agAd.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/02_barhirAstaraNam/14_praiyam_agAd.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The Vedi hath come to the sacrificial straw,  
@@ -234,7 +233,6 @@ The delightful straw for the gods to sit on here.
 सदेर्ण्यन्तात् 'कृत्यार्थे तवैकेन्' (पा.सू. 3.4.14) इति केन्प्रत्ययः । 'बहुळं संज्ञाछन्दसोः' (उ.सू. 190) इति णेर्लुक् । 'न लुमता' (पा.सू. 1.1.63) इति वृद्ध्यभावः । कृदुत्तरपदप्रकृतिस्वरेण ('ञ्नित्यादिः' (पा.सू. 6.1.197) इति) नित्त्वात् आद्युदात्तः ॥
 </details>
 </details>
-
 </div>
 
 ____

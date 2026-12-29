@@ -792,9 +792,8 @@ ____
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/13_srug-vyUhanAdiH/63_yam_paridhim.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/13_srug-vyUhanAdiH/63_yam_paridhim.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The fence which thou didst put round thee  
@@ -841,7 +840,6 @@ That it be not removed from thee.
 तमेतं मध्यमं परिधिं तव जोषमिष्टम् । कर्मणि घञ् (पा.सू. 3.3.19) । अनुभरामि त्वामेवानुगतं हरामि प्रहरामि । 'हृग्रहोर्भश्छन्दसि' (पा.सू. 8.2.32 वा 1) इति भत्वम् । युक्तमेव खल्वेवं कर्तुमित्याह - एषः अयं परिधिः एवं नाम तवाभिमतः त्वत्तो हेतोः नेदपचेतयातै नैवापरक्तचित्तो भवेत्; यद्ययं न प्रह्रियेत, उपेक्षितोऽहमनेनाग्निनेति त्वत्तोऽपचेतयेत । तस्मात्त्वय्येवैनमनुप्रहरामि । चित संचेतने, चुरादिः, अनुदात्तेत् (पा.सू. 1.3.2), तस्माल्लेटि 'लेटोऽडाटौ' (पा.सू. 3.4.94) इत्याडागमः, 'वैतोन्यत्र' (पा.सू. 3.4.96) इत्यैत्वम्, 'निपातैर्यत्' (पा.सू. 8.1.30) इत्यादिना निघातप्रतिषेधः, पूर्ववद्गतिनिघातसमासौ, णिचश्चित्त्वादुदात्तत्वम् (पा.सू. 6.1.163) ॥
 </details>
 </details>
-
 </div>
 
 ____
@@ -914,9 +912,8 @@ ____
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/13_srug-vyUhanAdiH/73_sasrAvabhAgAs_sthaiShA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/13_srug-vyUhanAdiH/73_sasrAvabhAgAs_sthaiShA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Ye are sharers in the remains (of the oblation), well nourished, mighty  
@@ -966,7 +963,6 @@ Seated on this strew enjoy yourselves.
 ते विश्वेपि देवा देवनादिगुणयुक्ता यूयं, इमामस्मदीयां त्वद्विषयां स्तोत्ररूपां वाचं अभिगृणन्तः आभिमुख्येन शब्दयन्तः अहो सम्यगियं स्तुतिः कृतेत्येवं प्रशंसन्तः । 'अभिरभागे' (पा.सू. 1.4.91) इति लक्षणादिषु (पा.सू. 1.4.90) कर्मप्रवचनीयत्वम् । अस्मिन् बर्हिषि स्तीर्णे यज्ञे आसद्य उपविश्य मादयध्वं तृप्यत । मद तृप्तियोगे, चौरादिकः, आकुस्मीय आत्मनेपदी (आकुस्मादात्मनेपदिनः - गणसूत्रं - चित संचेतने इति धातौ) । आसद्येति कृदुत्तरपदप्रकृतिस्वरत्वम् (पा.सू. 6.2.139) । 'ऊडिदम्' (पा.सू. 6.1.171) इत्यादिना इदमस्सप्तम्या उदात्तत्वम् । 'स्रुचौ संप्रस्रावयति' (तै.ब्रा. 3.3.9) इत्यादि ब्राह्मणं । 'वैश्वदेव्यर्चा' (तै.ब्रा. 3.3.9) इत्यादि च ॥
 </details>
 </details>
-
 </div>
 
 ____

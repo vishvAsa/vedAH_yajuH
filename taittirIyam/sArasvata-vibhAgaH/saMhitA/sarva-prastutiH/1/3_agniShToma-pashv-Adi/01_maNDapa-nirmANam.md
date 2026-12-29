@@ -1145,9 +1145,8 @@ the shade of all folk.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/010/12_pari_tvA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/010/12_pari_tvA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -1598,7 +1597,6 @@ Es mögen diese Lieder dich umfangen rings, o Liederfreund, Liebreiche Liebe str
 टिप्पणी:   या मंत्रात सायणाचार्याने ‘परिभवन्तु’ या पदाचा अर्थ केलेला आहे तो हा की - ‘हे सर्व स्थानी प्राप्त व्हावेत’ हे व्याकरण इत्यादी शास्त्राने अशुद्ध आहे, कारण परौ ‘‘भुवोऽव ज्ञाने ’’ व्याकरणाच्या या सूत्राने परिपूर्वक ‘भू’ धातूचा अर्थ तिरस्कार अर्थात अपमान करणे असा होतो. आर्यावर्तवासी सायणाचार्य इत्यादी युरोपखंडदेशवासी साहेबांनी या दहाव्या सूक्ताच्या अर्थाचा अनर्थ केलेला आहे.
 </details>
 </details>
-
 </div>
 
 ________

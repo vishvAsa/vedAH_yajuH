@@ -778,9 +778,8 @@ The path that leadeth to the gods, along it may the sacrifice go to the gods.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/03_bhaxyAnumantraNAdi/02_asmAsv_indra.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/03_bhaxyAnumantraNAdi/02_asmAsv_indra.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 On us may Indra bestow power;  
@@ -836,7 +835,6 @@ To us be she dear, victorious, bountiful.
 तेन यज्ञेन तुष्ट इन्द्रोऽस्मास्विन्द्रियं यज्ञान्तरानुष्ठानाय चक्षुरादिपाटवं दधातु स्थापयतु। तादृशानस्मान्‍रायो यज्ञसाधनानि धनानि यज्ञा उत करिष्यमाणा यज्ञा अपि सचन्तमाश्रयन्तम्। आशिषस्तद्यज्ञफलान्यस्मासु सन्तु। सा तादृशी त्वं नोऽस्मान्प्रति सुप्रतूर्तिः सुष्ठु प्रकर्षेण शत्रूणां हिंसिका मघोनी धनवती च भव।  
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

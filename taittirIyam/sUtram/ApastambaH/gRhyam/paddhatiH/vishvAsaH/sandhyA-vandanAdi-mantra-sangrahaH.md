@@ -128,7 +128,20 @@ title = "सन्ध्या-वन्दनादि-मन्त्र-स�
 
 ## गायत्री
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/26_AyAtu_varadA">
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/26_AyAtu_varadA/01_AyAtu_varadA.md">
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+
++++(आरण्यक-स्वर-विकारम् उपेक्षते विश्वासः।)+++
+
+आ᳓यातु वरदा᳓ देवी᳓  
+अक्ष᳓रं ब्रह्मसं᳓मितम् ।  
+गायत्री᳙ञ् छ᳓न्दसां  
+माते᳓दं᳓ ब्र᳓ह्म जुषस्व नः ।
+
+</details>
+</div>
+
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 +++(आरण्यक-स्वर-विकारम् उपेक्षते विश्वासः।)+++
 

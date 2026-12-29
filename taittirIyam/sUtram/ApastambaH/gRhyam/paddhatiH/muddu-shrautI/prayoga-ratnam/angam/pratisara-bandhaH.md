@@ -1067,6 +1067,15 @@ script: grantha
 </details>
 </div>
 
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+
+**प᳓रि** णो रुद्र᳓स्य हेति᳓र् **वृणक्तु**  
+प᳓रि +++(क्रोध-)+++त्वेष᳓स्य दुर्मति᳓र् अघायोः᳓ +++(वृणक्तु)+++ ।   
+**अ᳓व स्थिरा᳓** मघ᳓वद्भ्यस् +++(धनूंषि)+++ **तनुष्व**  
+मी᳓ढ्वस् तोका᳓य त᳓नयाय मृडय ।
+
+</details>
+
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/02/033/11_stuhi_shrutaM.md">
 <details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
@@ -1077,6 +1086,15 @@ script: grantha
 
 </details>
 </div>
+
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+
+**स्तुहि᳓ श्रुत᳓ङ्** +++(रथ-)+++गर्त-स᳓दय्ँ यु᳓वानम्  
+मृग᳓न् न᳓ भीम᳓म्, उपहत्नु᳓म् उग्र᳓म् ।   
+**मृडा᳓** जरित्रे᳓+++(=गायकाय)+++ रुद्र **स्त᳓वानो**+++(=स्तुतो)+++  
+अन्य᳓न् ते अस्म᳓न् **नि᳓ वपन्तु** से᳓नाः ।   
+
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1095,6 +1113,16 @@ script: grantha
 </details>
 </div>
 
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+
+मी᳓ढुष्टम शि᳓वतम  
+शिवो᳓ नस् **सुम᳓ना भव** ।   
+परमे᳓ वृक्ष᳓ आ᳓युधन् **निधा᳓य**  
+कृ᳓त्तिव्ँ **व᳓सान आ᳓ चर**  
+पि᳓नाकम् **बिभ्रद् आ᳓ गहि** ।  
+
+</details>
+
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/02/001/06_tvamagne_rudro.md">
 <details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
@@ -1106,6 +1134,15 @@ script: grantha
 </details>
 </div>
 
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+
+त्व᳓म् अग्ने रुद्रो᳓, अ᳓सुरो महो᳓ दिव᳓स्,  
+त्वं᳓ श᳓र्धो मा᳓रुतं पृक्ष᳓+++(=अन्नम् → वृष्टिरूपम्)+++ ईशिषे ।  
+त्वं᳓ वा᳓तैर् अरुणै᳓र् यासि शङ्-गय᳓स्+++(=गृहम्)+++  
+त्वं᳓ पूषा᳓ **विधतः᳓**+++(←विध् पूजायां)+++ **पासि** नु᳓ त्म᳓ना ॥
+
+</details>
+
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/003/01_A_vo.md">
 <details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
@@ -1116,6 +1153,15 @@ script: grantha
 
 </details>
 </div>
+
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+
+आ᳓ वो रा᳓जानम् अध्वर᳓स्य रुद्रं᳓  
+हो᳓तारं सत्य-य᳓जं रो᳓दस्योः ।  
+अग्निं᳓ पुरा᳓ तनयित्नो᳓र् अचि᳓त्ताद्  
++हि᳓रण्य-रूपम् अ᳓वसे कृणुध्वम् ॥
+
+</details>
 </div>
 
 ### ब्रह्मसूक्तम्

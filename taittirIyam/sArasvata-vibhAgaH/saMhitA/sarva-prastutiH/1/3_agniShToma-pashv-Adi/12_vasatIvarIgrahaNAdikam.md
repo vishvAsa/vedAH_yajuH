@@ -43,9 +43,8 @@ _______
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/12_vasatIvarIgrahaNAdikam/02_haviShmatIr_imA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/12_vasatIvarIgrahaNAdikam/02_haviShmatIr_imA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 These waters are rich in oblation,  
@@ -152,7 +151,6 @@ possessed of oblation, he seeks to win [them]; possessed of oblation let Sūrya 
 तदर्थम् एताभिर्गृह्यमाणाभिः हविष्मान्भगवान् सूर्योस्तु । एतासां हविष्ट्वसम्पादनाय यावद्ग्रहणमस्तं नेयादित्यर्थः । 'यस्यागृहीता अभि निम्रोचेत्' इत्यादि ब्राह्मणम् । पूर्ववत्संहितायां रुत्वम् । 'देवा वै यज्ञमाग्नीध्रे व्यभजन्त ततो यदत्यशिष्यत' इत्यादि ब्राह्मणं समस्तोनुवाकः ॥
 </details>
 </details>
-
 </div>
 
 _______

@@ -49,9 +49,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/09_shakaTAt_somasya_grahaNam/02_prachyavasva_bhuvaspate.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/09_shakaTAt_somasya_grahaNam/02_prachyavasva_bhuvaspate.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Move forward, O lord of the world,  
@@ -134,7 +133,6 @@ Nor the Gandharva, Viçvavasu, injure thee.
 भू-शब्देन भूमौ स्थितानि भूतानि यजमानाध्वर्यु-प्रभृतीन्य् उपलक्ष्यन्ते। तेषां च भूतानां पालकत्वात् पतिः सोमः। हे भूत-पते सोम, विश्वानि धामानि प्राचीन-वंश-हविर्-धानादि-स्थानान्य् अभिलक्ष्य प्रकर्षेण च्यवस्व गच्छ। परिपरी मार्गे बाधकस् तस्कर-प्रभुः स त्वां मा जानातु। परिपन्थिनस् तद्-भृत्यास् ते ऽपि त्वां मा जानन्तु। वृका अरण्य-श्वानः। अघं पापं वध-रूपम् इच्छन्तीत्य् अघायवः। ते ऽपि त्वां मा जानन्तु। विश्वावसुर् गन्धर्वः स्वर्ग-मार्गे सोमस्यापहर्ता। सो ऽपि त्वां मा दधत्, मा प्रतीक्षताम्। 
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/2_somayAgArambhaH/09_shakaTAt_somasya_grahaNam/03_shyeno_bhUtvA.md">
@@ -149,9 +147,8 @@ Nor the Gandharva, Viçvavasu, injure thee.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/09_shakaTAt_somasya_grahaNam/03_shyeno_bhUtvA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/09_shakaTAt_somasya_grahaNam/03_shyeno_bhUtvA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Become an eagle and fly away   
@@ -226,7 +223,6 @@ to the house of our sacrificer, consecrated
 हे सोम, त्वं श्येनवद् उत्पतन-समर्थो भूत्वास्मद्-यजमानस्य गृहे प्राचीन-वंशे परापत शीघ्रं गच्छ। देव-सदृशैर् अध्वर्यु-प्रभृतिभिस् तवोपवेशनायाऽऽसन्दी-रूपं स्थानं संस्कृतम्।
 </details>
 </details>
-
 </div>
 
 ## उपस्थानादिकम्
@@ -297,9 +293,8 @@ Thou art the good luck of the sacrificer.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/051/16_api_panthAmaganmahi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/051/16_api_panthAmaganmahi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -659,7 +654,6 @@ Wir haben den Pfad betreten, der zum Heile führt und sicher ist, auf dem man al
 भावार्थभाषाः -  राजा वगैरेनी असे मार्ग बनवावेत की, जाताना वाटेत चोराचे भय वाटता कामा नये व द्रव्याचा लाभ व्हावा. ॥ १६ ॥
 </details>
 </details>
-
 </div>
 
 ________
@@ -703,9 +697,8 @@ ________
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/037/01_namo_mitrasya.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/037/01_namo_mitrasya.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सूर्यः
@@ -1284,7 +1277,6 @@ Anbetung sei dem Auge Mitra-Varuna's, dem Gotte bringt voll hoher Andacht Opfer 
 पदार्थान्वयभाषाः -  (मित्रस्य वरुणस्य चक्षसे नमः) प्रेरकस्य दिनरूपस्य “अहर्वै मित्रः” [ऐ० ४।१०] संसारस्य तथा स्वस्मिन् वरयितू रात्रिरूपस्य “रात्रिर्वरुणः” [ऐ० ४।१०] प्रलयस्य प्रख्यापकाय-परमात्मने नमोऽस्तु-अध्यात्मयज्ञोऽस्तु “यज्ञो वै नमः” [श० २।४।२।२४] (महः-देवाय तत्-ऋतं सपर्यत) महते परमात्मदेवाय तत् सत्य-सङ्कल्पं सत्यवचनं सत्यकर्मच सपर्यत निष्कामा भूत्वा कर्म कुरुत (दूरेदृशे) दूरेऽपि दृक्शक्तिर्यस्य तथाभूताय सर्वज्ञाय परमात्मने (देवजाताय) देवा जाता यस्मात् तस्मै (केतवे) प्रेरकाय (दिनः-पुत्राय) मोक्षधाम्नो दोषेभ्यः पवित्रकारकाय “पुवो ह्रस्वश्च” [उणा० ४।१६५] इति पूञ् धातोः क्तः-प्रत्ययः। पुत्रः यः पुनाति सः [ऋ० १।१८१।४ दयानन्दः] (सूर्याय) ज्ञानप्रकाशकाय (शंसत) स्तुतिं कुरुत ॥१॥
 </details>
 </details>
-
 </div>
 
 ________

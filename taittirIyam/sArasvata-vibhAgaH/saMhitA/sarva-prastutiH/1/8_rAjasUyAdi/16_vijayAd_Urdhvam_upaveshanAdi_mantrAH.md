@@ -329,9 +329,8 @@ May she hurt thee not; may she hurt me not.
 सा᳓म्राज्याय सु-क्र᳓तुः॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/025/10_ni_ShasAda.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/025/10_ni_ShasAda.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वरुणः
@@ -818,7 +817,6 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जसा परमेश्वर सर्व प्राण्यांचा उत्तम राजा आहे तसे ईश्वराच्या आज्ञेत असणारी धार्मिक, शरीर व बुद्धीने बलयुक्त माणसेच उत्तम राज्य करण्यायोग्य असतात. ॥ १० ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

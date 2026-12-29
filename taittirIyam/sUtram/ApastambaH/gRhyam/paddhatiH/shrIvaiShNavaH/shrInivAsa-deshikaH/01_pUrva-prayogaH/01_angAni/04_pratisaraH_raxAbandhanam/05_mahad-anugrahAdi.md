@@ -69,7 +69,7 @@ title = "०५ महद्-अनुग्रहादि"
 </details>
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/1/10_pravRttahomAdimantrAbhidhAnam/35_viShNo_tvan.md">
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 वि᳓ष्णो त्व᳓न् नो अ᳓न्तमश्+++(=अन्तिकतमः)+++  
 श᳓र्म **यच्छ**, +++(हे)+++ सहन्त्य ।   
@@ -77,5 +77,13 @@ title = "०५ महद्-अनुग्रहादि"
 उ᳓त्सन् **दुह्रते** अ᳓क्षितम्॥
 </details>
 </div>
+
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+
+वि᳓ष्णो त्व᳓न् नो अ᳓न्तमश्+++(=अन्तिकतमः)+++  
+श᳓र्म **यच्छ**, +++(हे)+++ सहन्त्य ।   
+प्र᳓ ते +++(श्रवणर्क्षस्थस्य, आकाश-गङ्गा→)+++ धा᳓रा मधुश्-चु᳓त  
+उ᳓त्सन् **दुह्रते** अ᳓क्षितम्॥
+</details>
 </details>
 </div>

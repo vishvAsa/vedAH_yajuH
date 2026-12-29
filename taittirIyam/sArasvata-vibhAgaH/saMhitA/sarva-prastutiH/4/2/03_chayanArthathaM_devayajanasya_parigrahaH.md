@@ -29,9 +29,8 @@ title = "०३ चयनार्थथं देवयजनस्य पर�
 प्र᳓प्र दाता᳓रन्तारिष ऊ᳓र्जन्नो धेहि द्विप᳓दे च᳓तुष्पदे ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/11/83_annapate-nnasya_no.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/11/83_annapate-nnasya_no.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 A share of food, O Lord of Food, vouchsafe us, invigorating food that brings no sickness. Onward, still onward lead the giver. Grant us maintenance both for quadruped and biped.
@@ -277,7 +276,6 @@ advance the giver further and further; bestow nourishment upon our two-footed an
 भावार्थभाषाः -  माणसांनी सदैव बल व आरोग्य वाढविणारे अन्न खावे व इतरांनाही द्यावे. माणसे व पशू यांचे सुख वाढवावे. शक्ती वाढवावी. ईश्वराच्या सृष्टिक्रमानुसार वर्तन केल्याने सर्वांच्या सुखात सदैव वाढ होते.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -296,9 +294,8 @@ advance the giver further and further; bestow nourishment upon our two-footed an
 स᳓ नो भव शिव᳓तमस्सुप्र᳓तीको विभा᳓वसुः ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/31_udu_tvA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/31_udu_tvA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 May all the Gods, O Agni, bear thee upward with their earnest thoughts: Not to be looked on, rich in light, be thou propitious unto us,
@@ -513,7 +510,6 @@ Be auspicious to us, fair of face, rich in light!
 भावार्थभाषाः -  जो माणूस विद्वानांकडून ज्या प्रकारची विद्या शिकतो तशा प्रकारची विद्या त्याने इतरांनाही शिकवावी.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -532,9 +528,8 @@ Be auspicious to us, fair of face, rich in light!
 बृह᳓द्भिर्भानु᳓भिर्भा᳓सन्मा᳓ हिँसीस्तनु᳓वा प्रजाः᳓ ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/32_predagne_jyotiShmAn.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/32_predagne_jyotiShmAn.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Agni, go forth resplendent, thou with thine auspicious flames of fire. Shining with mighty beams of light harm not my people with thy form.
@@ -651,7 +646,6 @@ shining with lofty beams, do not harm our offspring with your body!
 - गान्धारः
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -668,9 +662,8 @@ shining with lofty beams, do not harm our offspring with your body!
 आ᳓ [10]  अस्मिन्हव्या᳓ जुहोतन ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/044/01_samidhAgniM_duvasyata.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/044/01_samidhAgniM_duvasyata.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -1148,7 +1141,6 @@ Dem Agni dient mit Flammenholz, erweckt den Gast durch Opferschmalz, Ihm giesst 
 पदार्थान्वयभाषाः -  हे मनुष्याः ! वयम्। मन्द्रं=मादयितारम् आनन्दयितारम्। पुरुप्रियं=बहुप्रियम्। शीरं=सर्वेषु पदार्थेषु शयितारम् व्यापकमित्यर्थः। पावकशोचिषम्=पवित्रतेजस्कम्। ईदृशम्। अग्निम्। हृद्भिः=हृदयंगमैः। मन्द्रैः=आनन्दप्रदैः स्तोत्रैः। ईमहे=याचामहे प्रार्थयामहे यूयमपि तमेव प्रार्थयध्वम् ॥३१॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1165,9 +1157,8 @@ Dem Agni dient mit Flammenholz, erweckt den Gast durch Opferschmalz, Ihm giesst 
 अभि᳓ यᳶ᳓ पूरु᳓म्पृ᳓तनासु तस्थौ᳓ दीदा᳓य दै᳓व्यो अ᳓तिथिश्शिवो᳓ नः ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/34_praprAyamagnirbharatasya_shRNve.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/34_praprAyamagnirbharatasya_shRNve.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Far famed is this the Bharata's own Agni: he shineth like the Sun with lofty splendour. He who hath vanquished Pûru in the battle, the heavenly Guest hath shone for us benignly.
@@ -1379,7 +1370,6 @@ he who stood over Pūru in battles has shone, the divine guest, gracious to us.
 भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. शत्रूंवर विजय प्राप्त करणे व विद्याप्रसार करणे यासंबंधी ज्या माणसाची कीर्ती उत्तम असेल त्या कुलीन पुरुषाला माणसांनी सेनेचा अधिकारी बनवावे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1396,9 +1386,8 @@ he who stood over Pūru in battles has shone, the divine guest, gracious to us.
 त᳓स्मै नमन्ताञ्ज᳓नयस्सुप᳓त्नीर्माते᳓व पुत्र᳓म्बिभृता᳓ स्वेनम् ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/35_Apo_devIH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/35_Apo_devIH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Receive these ashes, ye celestial Waters, and lay them in a fair place full of fragrance. To him bow down the nobly-wedded Matrons! Bear this on waters as her son a mother.
@@ -1632,7 +1621,6 @@ let the wives, having good husbands, bow to him; bear him well like a mother her
 भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. माणसांनी परस्पर प्रसन्नतेने स्वयंवर विवाह करून धर्मानुसार पुत्र उत्पन्न करावेत व त्यांना विद्वान करून गृहस्थाश्रमाचे ऐश्वर्य वाढवावे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1649,9 +1637,8 @@ let the wives, having good husbands, bow to him; bear him well like a mother her
 ग᳓र्भे स᳓ञ्जायसे पु᳓नः ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/043/09_apsvagne_sadhiShTava.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/043/09_apsvagne_sadhiShTava.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -2110,7 +2097,6 @@ In Wassern, Agni, ist dein Sitz und den Gewächsen strebst du zu, Dem Mutterleib
 पदार्थान्वयभाषाः -  यद्=यदा। अग्निः। क्षमि=क्षमायां भूमौ। रोधति=प्रसरति। तदा जातवेदसोऽग्नेः। प्रयाणे=प्रसरणे। पत्सुतः= पदतलस्थानि। रजांसि=रेणवः। कृष्णा=कृष्णानि भवन्ति ॥६॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2126,9 +2112,8 @@ In Wassern, Agni, ist dein Sitz und den Gewächsen strebst du zu, Dem Mutterleib
 ग᳓र्भो वि᳓श्वस्य भूत᳓स्या᳓ग्ने ग᳓र्भो अपा᳓मसि ।
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/37_garbho-asyoShadhInAM_garbho.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/37_garbho-asyoShadhInAM_garbho.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Thou art the offspring of the plants, thou art the offspring of the trees: The offspring thou of all that is, thou, Agni, art the Waters’ Child,
@@ -2276,7 +2261,6 @@ the embryo of all that exists, O Agni; you are the embryo of the waters.
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. हे माणसांनो ! जे जीव विद्युतप्रमाणे सर्वांमध्ये (जल व इतर पदार्थांमध्ये) जन्म घेतात त्यांना जाणा.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2293,9 +2277,8 @@ the embryo of all that exists, O Agni; you are the embryo of the waters.
 सँसृ᳓ज्य मातृ᳓भिस्त्व᳓ञ्ज्यो᳓तिष्मान्पु᳓नरा᳓सदः ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/38_prasadya_bhasmanA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/38_prasadya_bhasmanA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 With ashes having reached the womb, the waters, Agni and the earth, United with the mothers, thou blazing hast seated thee again.
@@ -2460,7 +2443,6 @@ having united with the mothers, full of light, sit down again!
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. हे जीवांनो ! तुम्ही जेव्हा शरीर सोडाल तेव्हा हे शरीर राखरूपाने पृथ्वी इत्यादी पंचमहाभूतांमध्ये विलीन होऊ द्या. तुमचा आत्मा मातेच्या शरीरात गर्भाशयामध्ये प्रवेश करून पुनः शरीर धारण करून पुनर्जन्म घेतो.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2477,9 +2459,8 @@ having united with the mothers, full of light, sit down again!
 शे᳓षे मातु᳓र्य᳓थोप᳓स्थेऽन्त᳓रस्याँ᳓ शिव᳓तमः ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/39_punarAsadya_sadanamapashcha.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/39_punarAsadya_sadanamapashcha.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Seated again upon thy seat, the waters, Agni! and the earth, In her, thou, most auspicious One, liest as in a mother's lap.
@@ -2631,7 +2612,6 @@ you lie as if in the lap of a mother, inside her, most auspicious.
 भावार्थभाषाः -  ज्याप्रमाणे माता आपल्या पुत्रांना सुख देते त्याप्रमाणेच पुत्रांनी त्यांच्या अनुकूल सेवा करून आपल्या मातांना सदैव आनंदित करावे. माता व पिता यांना कधी विरोध करू नये, तसेच माता आणि पिता यांनीही आपल्या पुत्रांना अधर्माचे वाईट शिक्षण कधीही देऊ नये.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2892,9 +2872,8 @@ all-nourishing from every side!
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/10_saha_rayyA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/10_saha_rayyA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Agni, return with store of wealth. Swell with thine overflowing stream that feedeth all on every side.
@@ -3080,7 +3059,6 @@ all-nourishing from every side!
 भावार्थभाषाः -  विद्वान पुरुषांनी कधीही अधर्माचे आचरण करू नये व इतरांनाही अधर्माचा उपदेश करू नये. याप्रमाणे सर्व शास्त्रे व विद्या शिकून प्रशंसायोग्य बनावे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -3106,9 +3084,8 @@ all-nourishing from every side!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/44_punastvAdityA_rudrA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/44_punastvAdityA_rudrA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Again let the Âdityas, Rudras, Vasus, and Brahmans with their rites light thee, Wealth-bringer! Increase thy body with presented butter: effectual be the Sacrificer's wishes.
@@ -3345,7 +3322,6 @@ With ghee I increase your body; may the desires of the sacrificer come true!
 भावार्थभाषाः -  जी माणसे प्रयत्नपूर्वक सर्व विद्यांचे अध्ययन व अध्यापन करून वारंवार सत्संग करतात. कुपथ्य व विषय यांचा त्याग करून शरीर व आत्मा यांचे रोग दूर करून सदैव पुरुषार्थ करतात, त्यांचेच संकल्प खरे होतात, इतरांचे होत नाहीत.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -3362,9 +3338,8 @@ With ghee I increase your body; may the desires of the sacrificer come true!
 पी᳓यति त्वो अ᳓नु त्वो गृणाति वन्दा᳓रुस्ते तनु᳓वव्ँवन्दे अग्ने ।
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/147/02_bodhA_me.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/147/02_bodhA_me.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -3908,7 +3883,6 @@ Auf diese meine Rede acht' o jüngster, die sehr erfreut, o Herr, die vorgetragn
 भावार्थभाषाः -  जेव्हा आचार्याजवळ शिष्य शिकतो तेव्हा पूर्वी शिकलेल्याची परीक्षा द्यावी. शिकण्यापूर्वी आचार्यांना नमस्कार करून वन्दना करावी व जसे इतर मेधावी शिकतात, तसे स्वतःही शिकावे. ॥ २ ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -3924,9 +3898,8 @@ Auf diese meine Rede acht' o jüngster, die sehr erfreut, o Herr, die vorgetragn
 युयोध्य᳙स्म᳓द्द्वे᳓षाँसि ॥ [13]
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/03_chayanArthathaM_devayajanasya_parigrahaH/57_sa_bodhi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/03_chayanArthathaM_devayajanasya_parigrahaH/57_sa_bodhi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Be thou a bounteous patron,  
@@ -3982,7 +3955,6 @@ keep hatreds away from us!
 **समानान्तराणि:** cf. Mâitr.S.2,7,10; Kap.S.25,1.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

@@ -418,9 +418,8 @@ ____
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/12_AghAraH/37_ita_indro.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/12_AghAraH/37_ita_indro.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Hence Indra wrought mighty deeds.  
@@ -469,7 +468,6 @@ Offered to Indra, hail!
 कोस्य विशेषः यत एवमकरोत् ? इत्याह - इन्द्रावान् इन्द्रेण देवतया तद्वान् । 'अन्येषामपि दृश्यते' (पा.सू. 6.3.137) इति दीर्घः । यतोयमाघार इन्द्रावान् तस्मादयमेव खलु यज्ञपतेर्यजमानस्य । 'पत्यावैश्वर्ये' (पा.सू. 6.2.18) इति पूर्वपदप्रकृतिस्वरत्वम् । अह्रुतः अकुटिलः निश्चितफलो यज्ञः ।
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>

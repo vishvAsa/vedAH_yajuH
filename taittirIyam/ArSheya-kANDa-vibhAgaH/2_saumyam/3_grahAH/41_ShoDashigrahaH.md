@@ -29,9 +29,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/41_ShoDashigrahaH/02_sarvasya_pratishIvarI.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/41_ShoDashigrahaH/02_sarvasya_pratishIvarI.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Earth, covering all,  
@@ -76,7 +75,6 @@ Grant him protection, extending wide.
 किञ्च - अस्मै **शर्म** शरणं सुखं वा यच्छ देहि । **सप्रथाः** सर्वत्र प्रथिता विस्तीर्णा । छान्दसस्सवर्स्य सभावः । प्रथया सहितेति वा । बहुव्रीहौ 'परादिश्छन्दसि बहुलम्' इत्युत्तरपदाद्युदात्तत्वम् ॥
 </details>
 </details>
-
 </div>
 
 _______

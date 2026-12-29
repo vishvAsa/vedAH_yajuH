@@ -3716,9 +3716,8 @@ Do ye confer power and strength on this one.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/12_kAmyeShTi-mantrAH/03_vi_na.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/12_kAmyeShTi-mantrAH/03_vi_na.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Smite away our foes, O Indra;  
@@ -3804,7 +3803,6 @@ make him who seeks to harm us trampled beneath our feet.
 वि न इन्द्रेति। हे इन्द्र नोऽस्माकं मृधः शत्रून्विशेषेण जहि। किंच, पृतन्यतोऽस्मान्घातयितुं सेनामिच्छतः शत्रून्नीचान्न्यग्भूतान्यच्छोपरतान्कुरु। यश्चान्योऽस्मानभिदासत्युपक्षपयति तमीं तमपि वैरिणमधस्पदमस्मत्पादयोः प्रणतशिरस्कं कृधि कुरु।
 </details>
 </details>
-
 </div>
 
 ### याज्या
@@ -4286,9 +4284,8 @@ Zu grosser Macht und Herrschaft bist du, Indra, geboren als der Lebenden Gebiete
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/180/02_mRgo_na.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/180/02_mRgo_na.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -4948,7 +4945,6 @@ Du bist aus weiter Ferne hergekommen, ein grimmer Leu, der durch die Berge hinst
 पदार्थान्वयभाषाः -  (इन्द्र) हे राजन् ! त्वम् (कुचरः गिरिष्ठाः-मृगः-न भीमः) कुत्सितचरो वक्रगत्या चरणशीलः पर्वतस्थायी सिंह इव भयङ्करः (परस्याः परावतः-आजगन्थ) परस्या दिशः दूरदेशादपि खलूपयुक्तः सन् आगच्छसि (सृकं तिग्मं पविं संशाय) सरणशीलं तीक्ष्णं वज्रम् “पविर्वज्रनाम” [निघ० २।२०] तीक्ष्णीकृत्य (शत्रून्ताळ्हि) शत्रून् ताडय (मृधः-वि नुदस्व) संग्रामान् “मृधः संग्रामनाम” [निघ० २।१७] विक्षिप ॥२॥
 </details>
 </details>
-
 </div>
 
 ### याज्या
@@ -5061,9 +5057,8 @@ Of him who is hostile to us.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/11_trAtAramindramavitAramindraM_havehave.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/11_trAtAramindramavitAramindraM_havehave.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -5618,7 +5613,6 @@ Den Retter Indra und den Helfer Indra, der jeden Ruf erhört, den Helden Indra, 
 भावार्थभाषाः -  जी माणसे सर्वत्र परमेश्वराला सहायक या नात्याने जशी हाक मारतात तसा त्यांनी राजाचाही सर्वत्र आश्रय घ्यावा. ॥ ११ ॥
 </details>
 </details>
-
 </div>
 
 ### याज्या

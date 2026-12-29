@@ -348,9 +348,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/02_paridhyanumantraNAdi/02_yan_me.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/02_paridhyanumantraNAdi/02_yan_me.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Whatever, O Agni, in this sacrifice of mine may be spoiled [1],  
@@ -445,7 +444,6 @@ with that I smite the malevolent rival, and I place him in the lap of Nirṛti.
 हेऽग्नेऽस्य मम यज्ञस्य संबन्धि यद्बर्हिरादिकं रिष्यान्नश्येद्रक्षःप्रभृतिभिर्वि-नाशितं, आज्यस्योताऽऽज्यस्यापि संबन्धि यद्वा यदल्पं बिन्दुजातं जौहवादिकं स्कन्दादधः पतेत्, हे विष्णो व्यापक तेन नष्टेन स्कन्नेन च वैरिणं हन्मि। यः सपत्नो मारयितुमशक्य एनं दुर्भरायुं सपत्नं नित्याः पापदेवताया उपस्थ उत्सङ्ग आदधामि स्थापयामि।
 </details>
 </details>
-
 </div>
 
 _______
@@ -529,9 +527,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/02_paridhyanumantraNAdi/03_uchChuShmo_agne.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/02_paridhyanumantraNAdi/03_uchChuShmo_agne.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 O Agni, do thou strengthen the sacrificer;  
@@ -575,7 +572,6 @@ O Agni, kindled by the gods, kindled by Manu, with sweet tongue,
 एतच्च पदद्वयं निविद्ब्राह्मणेन व्याख्यातम् - “देवेद्ध इत्याह देवा ह्येतमैन्धत मन्विद्ध इत्याह मनुर्ह्ये-तमुत्तरो देवेभ्य ऐन्ध” इति। मन्द्रजिह्व मन्द्रा हर्षहेतुर्जिह्वा यस्येति विग्रहः। 
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

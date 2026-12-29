@@ -2025,9 +2025,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/026_viShNuH/08_divo_viShNa.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/026_viShNuH/08_divo_viShNa.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -2236,7 +2235,6 @@ fill your hands with many treasures, bestow [them] from the right and from the l
 - **[18_8]** Brl. द᳓क्षिणादु᳓त᳓ ; desgl. Ch, ohne Accent. (Brl. द᳓क्षिणादु᳓त᳓; likewise Ch, without accent.)
 </details>
 </details>
-
 </div>
 
 ________

@@ -27,9 +27,8 @@ title = "०१ ०५"
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_05/05_puruShasya_vidma.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_05/05_puruShasya_vidma.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May we know and meditate the form of the person, having thousand eyes, the great God (Mahadeva); may that Rudra impel us.
@@ -66,7 +65,6 @@ May we know and meditate the form of the person, having thousand eyes, the great
 "विश्वतश्चक्षुः " इत्यादिमन्त्रोक्तो विराट्पुरुषः सहस्राक्षः, तस्य पुरुषस्य स्वरूपं विद्म जानीमहि लभेमहि वा। तदर्थं तस्य विराड्रूपस्य महादेवस्य स्वरूपं धीमहि ध्यायेम। तत्तत्र ध्याने नोऽस्मान्‍रुद्रो विराड्रूपो महादेवः प्रचोदयात्प्रचोदयतु प्रेरयतु।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -94,9 +92,8 @@ May we know and meditate the form of the person, having thousand eyes, the great
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/maitrAyaNIyam/saMhitA/Rk/sarvASh_TIkAH/2/09/01/03_tat_puruShAya_vidmahe.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/maitrAyaNIyam/saMhitA/Rk/sarvASh_TIkAH/2/09/01/03_tat_puruShAya_vidmahe.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 We know that Puruṣa; we meditate upon Mahādeva;  
@@ -170,7 +167,6 @@ May we know and meditate the form of Purusa, Mahadeva; may that Rudra impell us.
 तत्पुरुषायेति व्याख्यातं 'अम्भस्यपारे' इत्यत्र । अत्रापि पुरुषेश्वर रुद्रव्यापको देवांशः कश्चित्प्रतिपाद्यः । आद्यं पदद्वयं तस्य नाम ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -198,9 +194,8 @@ May we know and meditate the form of Purusa, Mahadeva; may that Rudra impell us.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_05/09_tatpuruShAya_vidmahe.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_05/09_tatpuruShAya_vidmahe.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May we know and meditate the form of Vakratunda; may that Danti impel us.
@@ -237,7 +232,6 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 गजसमानवक्त्त्रत्वेन दीर्घस्य तुण्डस्य रत्नकलशादिधारणार्थं वक्रत्वम्। दन्तिर्महादन्तः।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -265,9 +259,8 @@ May we know and meditate the form of Vakratunda; may that Danti impel us.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_05/11_tat_puruShAya.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_05/11_tat_puruShAya.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May we know and meditate the form of the person, having golden feathers; may that Garuda impel us.
@@ -304,7 +297,6 @@ May we know and meditate the form of the person, having golden feathers; may tha
 शोभनपतनसाधनपक्षोपेतः सुवर्णपक्षः।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -332,9 +324,8 @@ May we know and meditate the form of the person, having golden feathers; may tha
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/01_kAtyAyanAya_vidmahe.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/01_kAtyAyanAya_vidmahe.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May we know and meditate the form of Katyayana, Kanyakumari; may that Durgi impel us.
@@ -370,7 +361,6 @@ May we know and meditate the form of Katyayana, Kanyakumari; may that Durgi impe
 कृत्तिं वस्त इति कात्यो रुद्रः। स एवायमनधिष्ठानमुत्पादको यस्या दुर्गायाः सा कात्यायनी। कुत्सितमनिष्टं मारयति निवारयतीति कुमारी। कन्या चासौ कुमारी चेति कन्यकुमारी। दुर्गिर्दुर्गा। लिङ्गादिव्यत्ययः सर्वत्र च्छान्दसो द्रष्टव्यः।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -398,9 +388,8 @@ May we know and meditate the form of Katyayana, Kanyakumari; may that Durgi impe
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/03_nArAyaNAya_vidmahe.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_06/03_nArAyaNAya_vidmahe.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May we know and meditate the form of Narayana Vasudeva; may that Visnu impel us.
@@ -455,5 +444,4 @@ SrImate nArAyaNAya nama: dAsan, Oppiliappan Koil VaradAchAri Sadagopan
 
 </details>
 </details>
-
 </div>

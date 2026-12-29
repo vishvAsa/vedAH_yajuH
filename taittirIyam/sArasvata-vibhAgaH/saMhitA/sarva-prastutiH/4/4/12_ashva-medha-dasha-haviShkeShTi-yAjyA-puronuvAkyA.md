@@ -34,9 +34,8 @@ title = "१२ अश्वमेध-दश-हविष्केष्टि-�
 इद᳓ङ् क्षत्रँ᳓ **रक्षतु** **पा᳓त्व्** अस्मा᳓न् ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/02_samid_dishAm.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/02_samid_dishAm.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 May the kindling-stick of the quarters, that winneth the heaven, (Guard us) according to our hopes;  
@@ -128,7 +127,6 @@ May the god Agni, hard to overcome, unbeguiled, protect this dominion, may he pr
 दुःखेन स्तरीताऽऽच्छादयिता दुष्ठरीता यो वैरी प्रावरणवस्त्रेणेव दुःखेनाऽऽच्छादयति तस्यापि दुःखकारिणो वैरिणोऽदाम्यो दम्भितुं हिंसितुमशक्यो योऽग्निर्देवः सोऽयमिदं क्षत्त्रमस्मदीयमिदं बलमस्मांश्च रक्षतु।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -147,9 +145,8 @@ May the god Agni, hard to overcome, unbeguiled, protect this dominion, may he pr
 समुद्रो᳓ वा᳓त इद᳓म् ओ᳓जᳶ **पिपर्तु**+++(←पूरणे)+++ ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/03_rathantaraM_sAmabhipH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/03_rathantaraM_sAmabhipH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 May the Rathantara with the Samans protect us,  
@@ -265,7 +262,6 @@ may the Trivṛt stoma with its placement among days, the ocean, the wind, fill 
 समुद्राख्यो यो वातोऽस्ति “समुद्राय त्वा वाताय स्वाहा”  “समुद्रोऽसि नभस्वान्” इत्यादावाम्नातस्तादृशो वायुरिदमोजोऽस्मदीयं बलं **पिपर्तु** पालयतु पूरयतु वा।
 </details>
 </details>
-
 </div>
 
 ## इन्द्रः
@@ -286,9 +282,8 @@ may the Trivṛt stoma with its placement among days, the ocean, the wind, fill 
 म᳓हि क्षत्रव्ँ᳓ विश्व᳓तो **धारयेद᳓म्** ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/04_ugrA_dishAm.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/04_ugrA_dishAm.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 (May) the dread among the quarters, the overpowering, giver of strength,  
@@ -437,7 +432,6 @@ through the overlordships of Indra may it fill us from here; may it support this
 वयसोऽन्ते दधातीति मध्यमपदलोपो द्रष्टव्यः।   शुचिराषाढमासः शुक्रो ज्येष्ठस्तयोः संबन्धिनि दिवसे यदौष्ण्यमस्ति ततोऽपि शुचिरोजसीनाऽतिशयेनौष्ण्यरूपौजोयुक्तः।   हे इन्द्र परमैश्वर्ययुक्त त्वमधिपतिस्तस्या उग्राया दिशस्तयोरत्युष्णयोश्च स्वामी।   तादृशस्त्वमत उभयस्मान्नेऽस्मान्पिपृतात्पालय ।   किंच विश्वतो महि सर्वस्मान्महदिदं क्षत्त्रं बलं धारय संपादय।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -461,9 +455,8 @@ through the overlordships of Indra may it fill us from here; may it support this
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/05_bRhathsAma_khShatrabhRd.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/05_bRhathsAma_khShatrabhRd.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 (May) the Brhat Saman, which supporteth kingly power, with vast strength,  
@@ -578,7 +571,6 @@ O Indra, with the fifteenfold stoma, with the wind, with the ocean, protect this
 - **[349_1]** So corr. Ch त्रिष्टुभो॰ (Thus emended; Ch reads त्रिष्टुभो॰)
 </details>
 </details>
-
 </div>
 
 ## विश्वे देवाः
@@ -859,9 +851,8 @@ Do ye accord great protection to this kingdom.
 मि᳓त्रा-वरुणा **र᳓क्षतम्** आ᳓धिपत्यैः ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/09_vairAje_sAmann.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/09_vairAje_sAmann.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 In the Vairaja Saman is my devotion;  
@@ -987,7 +978,6 @@ this dominion, rich in friends, giving moisture, strength, O Mitra and Varuṇa,
 - **[349_4]** So corr. Ch दान्वोजा (Thus emended; Ch reads दान्वोजा)
 </details>
 </details>
-
 </div>
 
 ## बृहस्पतिः
@@ -1007,9 +997,8 @@ this dominion, rich in friends, giving moisture, strength, O Mitra and Varuṇa,
 इमय्ँ᳓ यज्ञ᳓म् **अवन्तु** नो **घृता᳓चीः** ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/10_samrAD_dishAm.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/10_samrAD_dishAm.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 May the victorious among quarters, with the Saman, the strong one,  
@@ -1088,7 +1077,6 @@ With wind seeking help, lofty like the Śakvarī; may the [quarter] dripping wit
 दिशां मध्ये सम्यग्राजात इति सम्राडूर्ध्वा दिक्, सा च सहसाम्नी सामभिः सहिता सहस्वती बलवती नोऽस्मान्पिपर्तु पालयतु।   तथा हेमन्ताख्य ऋतुर्विष्ठया विशिष्टया स्थित्या नः पिपर्तु।   अवस्युवाता अवस्यवो क्षयितारो वाता वाययो यासां बृहतीनामृचां ता अवस्युवाता बृहतीर्बृहत्याख्यच्छन्दोयुक्तः शक्वरीर्नु शाक्वरसाम्नो योनिभूता ऋचोऽपि घृताचीर्घृताहुतियुक्ताः सत्यो नोऽस्मदीयमिमं यज्ञमवन्तु।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1270,9 +1258,8 @@ Without a foe, be kindly to us.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/13_stoma_trayastriMshe.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/13_stoma_trayastriMshe.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 O thou of the three-and-thirtyfold Stoma, lady of the world,  
@@ -1397,7 +1384,6 @@ Oh Lord who creates and rules this world and its beings! May all the directions 
 
 </details>
 </details>
-
 </div>
 
 ## अदितिः
@@ -1422,9 +1408,8 @@ Oh Lord who creates and rules this world and its beings! May all the directions 
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/14_dhruvA_dishAv.N.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/14_dhruvA_dishAv.N.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The firm among the quarters, lady of Visnu, the mild,  
@@ -1568,7 +1553,6 @@ Comments: The mAtariSvAn is the messenger of Vivasvat, a Vedic God, who brought 
 
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1587,9 +1571,8 @@ Comments: The mAtariSvAn is the messenger of Vivasvat, a Vedic God, who brought 
 **शिवा᳓ नो अस्त्व्** अ᳓दितिर् +++(त्वद्-)+++ उप᳓-स्थे ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/15_viShTambho_divo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/15_viShTambho_divo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Prop of the sky, supporter of the earth,  
@@ -1732,7 +1715,6 @@ Meaning:
 
 </details>
 </details>
-
 </div>
 
 ## वैश्वानरः

@@ -30,9 +30,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/10_AgrahayaNagrahaH/02_ye_devA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/10_AgrahayaNagrahaH/02_ye_devA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Ye gods that are eleven in the sky,  
@@ -148,7 +147,6 @@ who, dwelling in the waters, are eleven in greatness, O gods, enjoy this sacrifi
 एवं त्रयस्त्रिंशदपि यूयं हे देवा इममाग्रयणसाध्यं यज्ञं जुषध्वम् सेवध्वम् । नन्वस्य ग्रहस्य देवस्सविता पत्नीवानग्निः हरिवानिन्द्रः इति देवताः, न तु विश्वे देवाः । सत्यम्; सवितर्यग्नाविन्द्रे च द्युपृथिव्यन्तरिक्षस्था दश दशान्ये देवा अन्तर्भूता इति तेपि जुषध्वमित्युच्यते । पत्नीवदभिप्रायं वा ॥
 </details>
 </details>
-
 </div>
 
 _______

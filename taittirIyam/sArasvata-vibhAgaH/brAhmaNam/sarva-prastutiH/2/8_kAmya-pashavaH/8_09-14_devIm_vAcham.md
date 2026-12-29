@@ -738,9 +738,8 @@ Wenn Vāk [die Stimme], die Königin der Götter, unverständliche Worte [den Do
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/40_anantAm_antAd.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/40_anantAm_antAd.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 in speech are set all these beings.
@@ -784,7 +783,6 @@ May she, the wife of Indra, favor our invocation:
 देवाः इन्द्रादयः यस्यां वाचि भोजनानि अदधुः संपादितवन्तः । इन्द्राय स्वाहेति मन्त्रेण हुतं भुङ्क्ते, अतो वाङ्निमित्तं तद्भोजनम् । तां वाचं स्वभोजनहेतुं विश्वे सर्वे देवाः उपजीवन्ति । सर्वेषामपि देवानां मन्त्रपुरस्सरं दत्तमेवान्नं जीवनहेतुः । कीदृशीं वाचं? अनन्तां न हि लौकिकवैदिकशब्दानामन्तः पारोऽस्ति । अत एव महाभाष्यकार उदाजहार - 'बृहस्पतिश्च वक्ता, इन्द्रश्चाध्येता, दिव्यं च वर्षसहस्रमध्ययनकालः, शब्दपारायणस्यान्तं च न जगाम' इति । अन्तादधिनिर्मितां, पूर्वसृष्टेरन्तः परमेश्वरस्वरूपं, तस्मिन्हि जगल्लीयते तस्मादन्तात्परमेश्वरादधिकत्वेन निर्मितां तामेकाक्षरां प्रणवरूपां द्विपदां संस्कृतापशब्दरूपां षट्पदां प्राकृतपैशाचिकादिभाषाभेदेन षड्विधां अत एव महीं महतीम् ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -807,9 +805,8 @@ May she, the wife of Indra, favor our invocation:
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/44_vAchaM_devA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/44_vAchaM_devA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 speech, the imperishable syllable, first-born of truth,  
@@ -852,7 +849,6 @@ mother of the Vedas, navel of immortality!
 पूर्वमन्त्रोक्तरीत्या सर्वे देवा आहुतिकालीनमन्त्ररूपां वाचमेवोपजीवन्ति । गन्धर्वादयश्च वाचैव व्यवहरन्ति । पशूनामपि हम्भारवादिरूपया वाचैव व्यवहारो दृश्यते । तस्मात् इमा विश्वा भुवनानि सर्वलोकनिवासिन एते प्राणिनः वाच्यर्पिता वाचमेवाश्रित्य वर्तन्ते । येयमीदृशी वाक्सेयं इन्द्रपत्नी इन्द्रस्य पालयित्री ततो नो हवं अस्मदीयमिदं हविः जुषताम् ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -875,9 +871,8 @@ mother of the Vedas, navel of immortality!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/48_vAg_axaram.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/48_vAg_axaram.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 May she, delighting \[in us\], come to the sacrifice;  
@@ -922,7 +917,6 @@ Whom the seers, the mantra-makers, the wise ones,
 येयं वाक्सैव अक्षरं अविनश्वरं परमात्मस्वरूपं, तत उत्पन्नत्वात् । सा च ऋतस्य यज्ञस्य प्रथमजा प्रथममुत्पादयित्री । मन्त्रैर्हि कर्माण्युत्पाद्यन्ते । अत एवाथर्वणिका आमनन्ति - 'तदेतत्सत्यं मन्त्रेषु कर्माणि कवयो यान्यपश्यन्' इति । सा च ऋग्वेदादीनां माता, तेषां वाग्विशेषरूपत्वात् । अमृतस्य नाभिः अमृतत्वं हि देवत्वं । वाचि नह्यते बध्यते मन्त्रपूर्वकानुष्ठानेन तत्प्राप्तिः । मा वाग्देवी जुषाणा प्रीतियुक्ता सती न: अस्मदीयं यज्ञं उपागात् प्राप्नोतु । सा च देवी अवन्ती अस्मान्रक्षन्ती मे मम सुहवा सुखेनाह्वातुं शक्या अस्तु ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -945,9 +939,8 @@ Whom the seers, the mantra-makers, the wise ones,
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/52_yAm_RShayo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_09-14_devIm_vAcham/52_yAm_RShayo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 sought out, \[whom\] the gods \[sought\] by ascetic toil, by effort;  
@@ -995,7 +988,6 @@ may she place us in the world of the well-done!
 इति । तां तादृशीं वाचं देवीं अनेन हविषा यजामहे । सा च देवी सुकृतस्य कर्मणः फलभूते लोके नः अस्मान् दधातु स्थापयतु ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

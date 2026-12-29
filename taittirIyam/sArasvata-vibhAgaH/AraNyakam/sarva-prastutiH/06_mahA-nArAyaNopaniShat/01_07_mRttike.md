@@ -23,9 +23,8 @@ title = "०१ ०७ मृत्तिके"
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_07_mRttike/01_mRttike_hana.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_07_mRttike/01_mRttike_hana.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 O earth, destroy my sin and whatever bad deed I have done; may I live hundred autumns, my sins being destroyed by you.
@@ -67,7 +66,6 @@ O earth, destroy my sin and whatever bad deed I have done; may I live hundred au
 स्पष्टोऽर्थः।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -89,9 +87,8 @@ O earth, destroy my sin and whatever bad deed I have done; may I live hundred au
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_07_mRttike/03_mRttike_dehi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_07_mRttike/03_mRttike_dehi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 O earth, give me nourishing; everything stands firm in you.
@@ -124,7 +121,6 @@ O earth, give me nourishing; everything stands firm in you.
 यद्यत्पुष्टिसाधनं यवगोधूमादिद्रव्यं तत्सर्वं हे मृत्तिके त्वयि प्रतिष्ठितम्। तस्मान्मह्यं पुष्टिं देहि।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -153,9 +149,8 @@ O earth, give me nourishing; everything stands firm in you.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_07_mRttike/05_gandhadvArAn_durAdharShAn.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_07_mRttike/05_gandhadvArAn_durAdharShAn.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 I invite that prosperity (earth), which has the doors of the perfume, non-injurable, always satisfied, full of dung, the lord of all the beings.
@@ -194,5 +189,4 @@ I invite that prosperity (earth), which has the doors of the perfume, non-injura
 तां मृत्तिकाभिमानिनीं देवतामिहास्मिन्स्नानकर्मण्युपह्वये सामीप्येऽऽह्वयामि। कीदृशीम् गन्धद्वारां घ्राणग्राह्यो गन्ध उपलब्धिद्वारं यस्याः सा गन्धद्वारा। अत एव गन्धवती पृथिवीति तार्किका लक्षणमाहुः। दुराधर्षां प्रतिकूलैः पुरुषैरसुरादिभिराधर्षितुं तिरस्कर्तुमशक्याम्। नित्यपुष्टां सर्वदा व्रीह्यादिधान्यैः परिपूर्णाम्। करीषिणीं बहुलेन गोमयेन युक्तां गोमहिष्यादिपशुयुक्तामित्यर्थः। सर्वभूतानां देवतिर्यङ्मनुष्यरूपाणां प्राणिदेहानामीश्वरीमुत्पादकत्वेन नियन्त्रीम्। श्रियं सर्वैः सेव्याम्।
 </details>
 </details>
-
 </div>

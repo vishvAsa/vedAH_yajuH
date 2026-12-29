@@ -30,9 +30,8 @@ title = "२३ आपः पुनन्तु"
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/23_ApaH_punantu/01_ApaH_punantu.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/23_ApaH_punantu/01_ApaH_punantu.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May the waters purify the earth, may the purified earth purify me; may Brahmanaspati purify; may purified Brahma purify me;
@@ -80,7 +79,6 @@ May the waters purify the earth, may the purified earth purify me; may Brahmanas
 या आपः सन्ति ताः पृथिवीं पुनन्तु प्रक्षालनेन शोधयन्तु। सा च पृथिवी पूता शुद्धा सती मामनुष्ठातारं पुनातु शोधयतु। तथा ब्रह्मणो वेदस्या पतिः पतिं प्रतिपालकमाचार्यमेता आपः पुनन्तु। तेनाऽऽचार्येणोपदिष्टं ब्रह्म वेदस्वरूपं पूता स्वयं पूतं सन्मां पुनातु।
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/23_ApaH_punantu/03_yaduchChiShTam_abhojyay.N.md">
@@ -96,9 +94,8 @@ May the waters purify the earth, may the purified earth purify me; may Brahmanas
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/23_ApaH_punantu/03_yaduchChiShTam_abhojyay.N.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/23_ApaH_punantu/03_yaduchChiShTam_abhojyay.N.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 may the waters purify that all, whatever left food or the non-eatable food (I have eaten) or whatever misdeed has been done by me and whatever gift (I have taken) from the wicked ones.
@@ -146,5 +143,4 @@ may the waters purify that all, whatever left food or the non-eatable food (I ha
 अन्यभुक्तावशिष्टरूपमुच्छिष्टं यदस्ति यच्चाभोज्यं भोक्तुमयोग्यं तादृशं कदाचिन्मया भुक्तं यद्वा दुश्चरितमन्यदपि प्रतिषिद्धाचरणरूपं मम किंचित्संपन्नं तत्सर्वं परिहृत्येति शेषः। ततो मामापः पुनन्तु। तथाऽसतां शूद्रादीनां प्रतिग्रहं च मया कृतं पुनन्तु। तदर्थमिदमभिमन्त्रितमुदकं स्वाहा मदीयवक्त्राग्नौ स्वाहुतमस्तु॥
 </details>
 </details>
-
 </div>

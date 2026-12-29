@@ -383,9 +383,8 @@ ________
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/02_dIxA/02_Apo_devIr.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/02_dIxA/02_Apo_devIr.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 O ye divine, vast, all-sootbing waters!  
@@ -461,7 +460,6 @@ May Brhaspati rejoice in our oblation,
 बृहस्पतिर् विदधात्व् इत्य् उक्ते सत्य् अभिवृद्धेर् असूचितत्वाद् यज्ञ-विघ्नं यजमानः प्राप्नुयात् 'वृधात्व्' इत्य् उक्त्या तत्-परिहारः।
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -537,9 +535,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/04/08_vishvo_devasya.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/04/08_vishvo_devasya.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 May every mortal man elect the friendship of the guiding God. Each one solicits him for wealth: let him seek fame to prosper him.
@@ -898,7 +895,6 @@ every one craves riches, and would have glory for him to prosper, hail!'
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. सर्व माणसांनी परमेश्वराची उपासना करून परस्पर मैत्री करावी व युद्धात शत्रूला जिंकावे आणि लक्ष्मी प्राप्त करून सुखी व्हावे.
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1125,9 +1121,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/042/03_imAM_dhiyaM.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/042/03_imAM_dhiyaM.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वरुणः
@@ -1520,7 +1515,6 @@ O Gott, verschärfe dies Gebet des Frommen und seine Kraft, o Varuna, und Einsic
 पदार्थान्वयभाषाः -  अनुव्रता=व्रतानि=कर्माणि लक्षीकृत्य। यो वरुणः। श्वेतान्। निर्णिजो रश्मीन् दिवसानित्यर्थः। अधिचक्रे=अधिकरोति। निर्मातीत्यर्थः। पुनः। कृष्णान्। निर्णिजः=रात्रीः। चक्रे। यद्वा श्वेतान्=सात्त्विकान्। कृष्णान्=तद्विपरीतान्। निर्णिजः= जीवान्। करोतीत्यर्थः। सः। अनुव्रता=अनुव्रतानि। व्रतानि कर्माणि लक्षीकृत्य च। पूर्व्ये=पूर्ववत् पूर्णं पूर्वं वा। धाम=स्थानं। ममे=निर्माति। यश्च पुनः। स्कम्भेन=स्वमहिम्ना। रोदसी=परस्पररोधनशीले द्यावापृथिव्यौ। वि=विशेषेण। अधारयत्=धारयति। अत्र लौकिकदृष्टान्तः, अजो न द्याम्=सूर्य्य इव द्याम्। यथा सूर्य्यः ग्रहान् धारयति तद्वत् ॥१०॥
 </details>
 </details>
-
 </div>
 
 ________

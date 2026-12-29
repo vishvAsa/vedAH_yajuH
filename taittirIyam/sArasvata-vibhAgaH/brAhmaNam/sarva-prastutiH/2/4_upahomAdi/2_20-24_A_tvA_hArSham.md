@@ -26,9 +26,8 @@ unicode_script = "devanagari"
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/01_A_tvAhArShamantaredhi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/01_A_tvAhArShamantaredhi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -617,7 +616,6 @@ Ich habe dich hierher gebracht, sei hier, nicht wankend stehe fest; Lieb sollst 
 पदार्थान्वयभाषाः -  (त्वा-आहार्षम्) हे राजन् ! अहं पुरोहितो राजसूये यज्ञे त्वां राष्ट्रस्य स्वामित्वाय राजसूयवेद्यामानयम्-आनयामि (अन्तः-एधि) अस्माकं मध्ये स्वामी भव (ध्रुवः-अविचाचलिः-तिष्ठ) ध्रुवराजपदे नियतः प्रतिष्ठितो भव “यद्वै स्थिरं यत्प्रतिष्ठितं तद्ध्रुवम्” [श० ८।२।१।४] भृशमविचलः “चल धातोर्यङ्लुगन्तादौणादिक इ प्रत्ययः” राष्ट्रमधितिष्ठ (सर्वाः-विशः-त्वा वाञ्छन्तु) सर्वाः प्रजास्त्वां कामयन्ते लडर्थे लोट् व्यत्ययेन (त्वत्-राष्ट्रं मा-भ्रशत्) त्वत्तो त्वच्छासनाद्राष्ट्रं न भ्रश्येत-भ्रष्टं न भवतु ॥१॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/05_dhruvA_dyaur.md">
@@ -633,9 +631,8 @@ Ich habe dich hierher gebracht, sei hier, nicht wankend stehe fest; Lieb sollst 
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/088_dhruvo_rAjA/01_dhruvA_dyaurdhruvA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/088_dhruvo_rAjA/01_dhruvA_dyaurdhruvA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -725,7 +722,6 @@ Firm is the sky, firm is the earth, and firm is all this living world; Firm are 
 21त्रिषु पादेषु दृष्टान्ताः, चतुर्थो दार्ष्टान्तिकः - ध्रुवेत्यादि ॥ द्यौः पृथिवी च ध्रुवा । इदं च विश्वं ध्रुव जगत् आप्रवाहं नित्यं ध्रुवं, बहुकालावस्थायित्वात् । इमे च पर्वताः ध्रुवाः । अयं च विशां मनुष्याणां राजा ध्रुवः । तुल्ययोगोपमैषां, द्युप्रभृतिविषयो राजा भवत्विति यावत् ॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/08_ihaivaidhi_mA.md">
@@ -741,9 +737,8 @@ Firm is the sky, firm is the earth, and firm is all this living world; Firm are 
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/02_ihaivaidhi_mApa.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/02_ihaivaidhi_mApa.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -1168,7 +1163,6 @@ Sei hier, nicht wende dich hinweg, sei unerschüttert wie ein Berg; Hier stehe f
 पदार्थान्वयभाषाः -  (इह-एव-एधि) अस्मिन् राष्ट्रे हि स्वामित्वेन वर्तमानो भव (मा-अपच्योष्ठाः) न त्वं राजपदादपच्युतो भविष्यतीति-आश्वासनम् (पर्वतः-इव-अविचाचलिः) पर्वत इवातिशयेनाविचलो भव-भविष्यति (इन्द्रः-इव-इह ध्रुवः-तिष्ठ) ऐश्वर्यवान् परमेश्वर इवास्मिन् राष्ट्रे ध्रुवः स्थिरो भव (इह राष्ट्रम्-उ धारय) अस्मिन् राजसूयप्रसङ्गे प्रजानां समक्षे राष्ट्रं खलु धारय ॥२॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/12_abhitiShTha_pRtanyataH.md">
@@ -1184,9 +1178,8 @@ Sei hier, nicht wende dich hinweg, sei unerschüttert wie ein Berg; Hier stehe f
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/12_abhitiShTha_pRtanyataH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/12_abhitiShTha_pRtanyataH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 and maintain the kingdom here.  
@@ -1233,7 +1226,6 @@ Stand like Indra vRtra-killer.
 Thoroughly winning (their) deeds and lands.
 </details>
 </details>
-
 </div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/16_indra_eNam.md">
@@ -1249,9 +1241,8 @@ Thoroughly winning (their) deeds and lands.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/16_indra_eNam.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/16_indra_eNam.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 winning waters and fields.  
@@ -1301,6 +1292,5 @@ Gods speak in his favor!
 Him too, the brahmaNas-pati!
 </details>
 </details>
-
 </div>
 

@@ -193,9 +193,8 @@ One should give this Trisuparna-Mantra to the Brahmana even being not asked; the
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Brahmanas, who read the Trisuparna Mantra, they obtain soma and purify the line of thousand (Brahmanas eating together), Om.
@@ -234,7 +233,6 @@ Brahmanas, who read the Trisuparna Mantra, they obtain soma and purify the line 
 तेनोपदेशेन ये ब्राह्मणास्त्रिसुपर्णं पठन्ति त्रिसुपर्णमन्त्रं सर्वदा जपन्ति, एते पुरुषा ब्रह्महत्यां विनाशयन्ति। ततस्ते निष्पापाः सन्तः सोमयागं प्राप्नुवन्ति शुद्धां कुर्वन्ति। तस्मादों प्रणवप्रतिपाद्यः परमात्मैव त्रिसुपर्णमन्त्रस्य देवतेत्यर्थः॥
 </details>
 </details>
-
 </div>
 
 ## 49
@@ -2026,9 +2024,8 @@ Uns sei der Waldbaum reich an Meth, und reich an Meth die Sonne uns, Die Kühe r
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Brahmanas, who read the Trisuparna Mantra, they obtain soma and purify the line of thousand (Brahmanas eating together), Om.
@@ -2067,7 +2064,6 @@ Brahmanas, who read the Trisuparna Mantra, they obtain soma and purify the line 
 तेनोपदेशेन ये ब्राह्मणास्त्रिसुपर्णं पठन्ति त्रिसुपर्णमन्त्रं सर्वदा जपन्ति, एते पुरुषा ब्रह्महत्यां विनाशयन्ति। ततस्ते निष्पापाः सन्तः सोमयागं प्राप्नुवन्ति शुद्धां कुर्वन्ति। तस्मादों प्रणवप्रतिपाद्यः परमात्मैव त्रिसुपर्णमन्त्रस्य देवतेत्यर्थः॥
 </details>
 </details>
-
 </div>
 
 ## 50
@@ -2932,9 +2928,8 @@ They, who give this Trisuparna Mantra to Brahmana, they destroy the sin of killi
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/48-50_brahmam_etu_trisuparNAH/07_ye_brAhmaNAstrisuparNam.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 Brahmanas, who read the Trisuparna Mantra, they obtain soma and purify the line of thousand (Brahmanas eating together), Om.
@@ -2973,5 +2968,4 @@ Brahmanas, who read the Trisuparna Mantra, they obtain soma and purify the line 
 तेनोपदेशेन ये ब्राह्मणास्त्रिसुपर्णं पठन्ति त्रिसुपर्णमन्त्रं सर्वदा जपन्ति, एते पुरुषा ब्रह्महत्यां विनाशयन्ति। ततस्ते निष्पापाः सन्तः सोमयागं प्राप्नुवन्ति शुद्धां कुर्वन्ति। तस्मादों प्रणवप्रतिपाद्यः परमात्मैव त्रिसुपर्णमन्त्रस्य देवतेत्यर्थः॥
 </details>
 </details>
-
 </div>
