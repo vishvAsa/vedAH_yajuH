@@ -70,7 +70,7 @@ O fire, make him away, whom you have burnt; may here grow by some water any plan
 - अ᳓त्र (*TS*-20, *RV*-120, *TB*-4, *SB-K*-440, *VS-K*-8, *KS*-15, *MS*-59)
 - जायताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-4, *RV*-3, *SB-K*-4, *VS-K*-3, *KS*-5, *MS*-4)
 - पाक-दूर्वा᳓ (*RV*-1)
-- व्य᳙ल्कशा (मूल-पाठः)
+- व्य᳙ल्कशा (वि᳓ + अल्कशा, बहुव्रीहि-समासः पा॰ ६.२.१, उदात्तस्वरितयोर्यणः पा॰ ८.२.४, *RV*-1)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
