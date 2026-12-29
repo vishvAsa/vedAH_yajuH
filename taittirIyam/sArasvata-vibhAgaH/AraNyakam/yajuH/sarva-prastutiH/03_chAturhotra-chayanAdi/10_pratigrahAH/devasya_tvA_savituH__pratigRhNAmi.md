@@ -85,7 +85,7 @@ O Goddess Dakṣiṇā (Sacrificial Fee), I take you by the impelling of the imp
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- प्र᳓ति
+- प्र᳓ति (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-334, *RV*-247, *TB*-221, *TK*-11, *AV*-196, *KS*-46, *MS*-234)
 - गृह्णामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-55, *TB*-7, *TK*-2, *AV*-8, *VS-M*-39, *VS-K*-27, *KS*-29, *MS*-40)
 </details>
 

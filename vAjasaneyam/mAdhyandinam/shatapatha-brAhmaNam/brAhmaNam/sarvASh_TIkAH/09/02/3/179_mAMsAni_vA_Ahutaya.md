@@ -72,7 +72,7 @@ The samidhās are placed inside (the fire) and the oblations offered on (the fir
 - हि᳓ (*RV*-662, *TS*-456, *AV*-155, *TB*-212, *TK*-8, *VS-M*-48, *KS*-81, *MS*-717)
 - अ᳓स्थीनि (*TS*-0/5, *TB*-0/12, *AV*-3/13, *SB-M*-20/50, *VS-M*-1/3, *KS*-0/1, *MS*-0/5)
 - बा᳓ह्यानि (*TS*-0/2, *AV*-0/3, *SB-M*-7/42, *VS-M*-0/1, *VS-K*-0/1, *MS*-0/1)
-- मांसानि (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- मांसानि (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>सायणः</summary>

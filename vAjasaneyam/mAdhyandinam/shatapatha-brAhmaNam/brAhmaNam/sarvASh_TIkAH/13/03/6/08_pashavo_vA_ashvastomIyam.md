@@ -58,5 +58,5 @@ By offering first Aśvastomiya and then the Dvipadā, man gets established over 
 - अश्व-स्तोमी᳓य (*SB-M*-8, *TB*-8, *MW* ŚBr.)
 - हुत्वा᳓ (*Lanman*, *TS*-8, *TB*-14, *TK*-1, *KS*-4, *MS*-10)
 - द्वि᳓-पदा (*AV*-1/3, *SB-M*-3/16, *VS-M*-3/4, *VS-K*-2, *KS*-1/2, *MS*-2/3)
-- जुहोति᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
+- जुहोति᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ३.१.३)
 </details>

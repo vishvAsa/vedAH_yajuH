@@ -98,7 +98,7 @@ Those which are the glories are (same as) these heads of the paśus and those tr
 - ए᳓तानि (*SB-M*-0/9, *TS*-0/2, *RV*-0/6, *TB*-0/1, *VS-M*-0/4, *VS-K*-0/5, *KS*-0/4, *MS*-0/9, गतिरनन्तरः पा॰ ६.२.४९)
 - कु᳓सिन्धानि (*TB*-0/2, *AV*-0/1, *SB-M*-6)
 - सम् (तिङि चोदात्तवति पा॰ ८.१.७१, *TB*-68, *TK*-29, *AV*-1, *KS*-62, *MS*-217)
-- दधाति᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
+- दधाति᳓ (पा॰ ३.१.३)
 </details>
 
 <details><summary>सायणः</summary>
