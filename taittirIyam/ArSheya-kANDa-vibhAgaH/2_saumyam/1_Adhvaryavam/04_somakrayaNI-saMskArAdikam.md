@@ -359,6 +359,7 @@ In the impulse of thee, of true impulse, may I win a support for my speech. Hail
 - त᳓स्याः (पादादावनिघातः पा॰ ८.१.२८)
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - सत्य᳓-सवसः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- प्र-सवे᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - वाचः᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
 - यन्त्र᳓म्
 - अशीय
@@ -439,6 +440,7 @@ thou art the sacrifice for all the gods.
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अमृ᳓तम्
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- वैश्व-देव᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३))
 - हविः᳓
 </details>
 
@@ -487,9 +489,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/04/32_sUryasya_chaxurArohAgneraxNaH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/04/32_sUryasya_chaxurArohAgneraxNaH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Ascend the eye of Sûrya, mount the pupil set in Agni's eye Where, radiant through the Wise One, thou speedest along with dappled steeds.
@@ -711,7 +712,6 @@ when you go with dappled steeds, shining, wise!
 भावार्थभाषाः -  या मंत्रात श्लेषालंकार आहे. ज्याप्रमाणे विद्वान लोक ईश्वराची उपासना करतात व प्राण आणि विद्युत यांचे गुणधर्म जाणून कार्य सिद्ध करतात. त्याप्रमाणेच सर्व माणसांनी ईश्वरोपासना करावी व प्राण आणि विद्युत यांच्याद्वारे कार्यसिद्धी करून घ्यावी.
 </details>
 </details>
-
 </div>
 
 ________
@@ -806,6 +806,7 @@ thou art Aditi, double-headed.
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अ᳓दितिः
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- उभय᳓तः-शीर्ष्णी (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

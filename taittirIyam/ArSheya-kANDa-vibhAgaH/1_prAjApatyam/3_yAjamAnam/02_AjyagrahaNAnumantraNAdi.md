@@ -36,9 +36,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/01_AjyagrahaNAnumantraNAdi/02_san_tvA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/01_AjyagrahaNAnumantraNAdi/02_san_tvA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 By the Yajus I pour on thee  
@@ -102,7 +101,6 @@ Peace !
 Peace !
 </details>
 </details>
-
 </div>
 
 _______
@@ -149,6 +147,7 @@ Thou art butter, thou art truth, thou art the overseer of truth,
 - सत्य᳓म्
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - सत्य᳓स्य
+- अ᳓धि-अक्षम् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -198,6 +197,8 @@ thou art the oblation of Vaiśvanara, of the All-gods, with pure strength, of tr
 - हविः᳓
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वैश्वानर᳓म्
+- वैश्व-देव᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३))
+- उ᳓त्पूत-शुष्मम्
 - सत्य᳓-ओजाः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
@@ -301,6 +302,7 @@ overpower enmity, overpower those who practise emnity; thou art of a thousandfol
 - पृ᳓तनाः
 - स᳓हस्व (शप् अनुदात्त पा॰ ३.१.४)
 - पृतन्यतः᳓
+- सह᳓स्र-वीर्यम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -506,6 +508,7 @@ thou hast true strength;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सत्य᳓-शुष्मम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -774,6 +777,7 @@ For a prop, a support, of the five five-peoples I take thee.
 
 - पञ्चाना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- पञ्च-जना᳓नाम् (समासस्य पा॰ ६.१.२२३)
 - यन्त्रा᳓य
 - धर्त्रा᳓य
 - गृह्णामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -1003,6 +1007,7 @@ For excellence of strength I take thee.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सु-वी᳓र्याय
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - गृह्णामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -1042,6 +1047,7 @@ For wealth of offspring I take thee.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सुप्रजाः-त्वा᳓य (त्व प्रत्ययस्वरः पा॰ ३.१.३)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - गृह्णामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -1122,6 +1128,7 @@ For splendour I take thee.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- ब्रह्म-वर्चसा᳓य (समासस्य पा॰ ६.१.२२३)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - गृह्णामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -1189,6 +1196,7 @@ the oblation the gods, the benedictions the sacrificers'; for the divinities of 
 - अस्मा᳓कम्
 - हविः᳓
 - देवा᳓नाम् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- आ-शि᳓षः
 - य᳓जमानस्य (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
 - देवा᳓नाम् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)

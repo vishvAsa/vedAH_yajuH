@@ -277,6 +277,7 @@ on the place of sacrifice, on the abode of the offering, rich in ghee; hail!
 - मूर्ध᳓न्
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - जिघर्मि
+- देव-य᳓जने
 - इ᳓डायाः
 - पदे᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - घृत᳓-वति (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
@@ -714,9 +715,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/05_somakrayaNy-anugamanAdikam/02_tvaShTImatI_te.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/05_somakrayaNy-anugamanAdikam/02_tvaShTImatI_te.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Let me attend on thee, with Tvastr's aid;  
@@ -772,7 +772,6 @@ may I find a hero in thy presence.
 
 </details>
 </details>
-
 </div>
 
 _______

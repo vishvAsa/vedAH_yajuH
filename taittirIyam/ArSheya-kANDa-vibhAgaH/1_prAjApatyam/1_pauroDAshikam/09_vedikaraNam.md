@@ -320,6 +320,7 @@ Araru is smitten away from the earth.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓प-हतः (गतिरनन्तरः पा॰ ६.२.४९)
 - अर᳓रुः
 - पृथिव्यै᳓
 </details>
@@ -526,8 +527,10 @@ Araru is smitten away from the earth, the place of sacrifice.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓प-हतः (गतिरनन्तरः पा॰ ६.२.४९)
 - अर᳓रुः
 - पृथिव्यै᳓
+- देव-य᳓जन्यै
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -908,8 +911,10 @@ Araru is smitten away from the earth, he that sacrifices not to the gods.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अ᳓प-हतः (गतिरनन्तरः पा॰ ६.२.४९)
 - अर᳓रुः
 - पृथिव्याः᳓
+- अ᳓देव-यजनः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1350,7 +1355,9 @@ Thou art the right, thou art the seat of right, thou art the glory of right.
 
 - ऋत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- ऋत-स᳓दनम्
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- ऋत-श्रीः᳓ (समासस्य पा॰ ६.१.२२३)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -1403,6 +1410,7 @@ Thou art the holder, thou art the self-holder.
 
 - धाः᳓
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- स्व-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -1479,9 +1487,8 @@ Thou art broad, and wealthy art thou.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/09_vedikaraNam/109_purA_krUrasya.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/09_vedikaraNam/109_purA_krUrasya.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Before the cruel foe slips away, O glorious one,  
@@ -1528,7 +1535,6 @@ Which wise men use to guide them in the sacrifice.
 यद्वा - हे **विरप्शिन्** वेदे, क्रूरस्याररुनाम्नोऽसुरस्य विसर्पणात् प्रागेव यां त्वाम् **उदादाय चन्द्रमसि** स्थिताभिस् **स्वधाभिः** अमृतैर्हेतुभिः **जीरदानु**-भूतां पृथिवीम् **ऐरयन्** प्रापयन्, तां तथाविधां त्वां अनुदृश्य धीरा यजन्ते । तस्माद्वयमपि तादृशीं त्वामवगम्य यजामः इति । दासीभारादित्वात् (पा.सू. 6.2.42) चन्द्रमसीति पदे पूर्वपदप्रकृतिस्वरत्वम्' । 'यदेवास्या अमेध्यम्' (तै.ब्रा. 3.2.9) इत्यादि ब्राह्मणम् ॥
 </details>
 </details>
-
 </div>
 
 इति प्रथमे नवमोनुवाकः  

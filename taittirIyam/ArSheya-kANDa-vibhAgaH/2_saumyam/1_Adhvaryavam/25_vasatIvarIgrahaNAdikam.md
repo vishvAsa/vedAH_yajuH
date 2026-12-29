@@ -47,9 +47,8 @@ _______
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/12_vasatIvarIgrahaNAdikam/02_haviShmatIr_imA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/12_vasatIvarIgrahaNAdikam/02_haviShmatIr_imA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 These waters are rich in oblation,  
@@ -156,7 +155,6 @@ possessed of oblation, he seeks to win [them]; possessed of oblation let Sūrya 
 तदर्थम् एताभिर्गृह्यमाणाभिः हविष्मान्भगवान् सूर्योस्तु । एतासां हविष्ट्वसम्पादनाय यावद्ग्रहणमस्तं नेयादित्यर्थः । 'यस्यागृहीता अभि निम्रोचेत्' इत्यादि ब्राह्मणम् । पूर्ववत्संहितायां रुत्वम् । 'देवा वै यज्ञमाग्नीध्रे व्यभजन्त ततो यदत्यशिष्यत' इत्यादि ब्राह्मणं समस्तोनुवाकः ॥
 </details>
 </details>
-
 </div>
 
 _______
@@ -254,6 +252,8 @@ Ye are the share of Indra and Agni;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- इन्द्र-अग्नियोः᳓ (समासस्य पा॰ ६.१.२२३)
+- भाग-धे᳓यीः
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -297,6 +297,7 @@ ye are the share of Mitra and Varuna;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - मित्रा᳓-व᳓रुणयोः (देवताद्वन्द्वे च पा॰ ६.२.१४१)
+- भाग-धे᳓यीः
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -342,6 +343,7 @@ ye are the share of the all-gods.
 
 - वि᳓श्वेषाम् (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - देवा᳓नाम् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- भाग-धे᳓यीः
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 

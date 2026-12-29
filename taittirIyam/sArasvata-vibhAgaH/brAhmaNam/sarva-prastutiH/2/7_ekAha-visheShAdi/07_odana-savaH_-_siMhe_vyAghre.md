@@ -24,9 +24,8 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/01_siMhe_vyAghra.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/01_siMhe_vyAghra.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -205,7 +204,6 @@ You are a ruler.
 - **[548_9]** Ch द्विविर°
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -229,9 +227,8 @@ You are a ruler.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/04_rAjanye_dundubhAvAyatAyAmashvasya.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/04_rAjanye_dundubhAvAyatAyAmashvasya.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -388,7 +385,6 @@ For long-lived Indra, I mix you long-lived.
 - **[548_11]** Hier bricht Brl fol. 92 ab; desgl. T 7. (Here Brl fol. 92 breaks off; likewise T 7.)
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -412,9 +408,8 @@ For long-lived Indra, I mix you long-lived.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/7_ekAha-visheShAdi/07_odana-savaH_siMhe-vyAghre/08_yA_hastini.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/7_ekAha-visheShAdi/07_odana-savaH_siMhe-vyAghre/08_yA_hastini.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 That which is in the elephant, in the panther, that which is in gold,  
@@ -470,7 +465,6 @@ may she come to us, agreeing, with luster!
 - या देवो सुभगा सौभाग्ययुक्ता सती इन्द्रं परमैश्वर्ययुक्तं पुरुषं जजान उत्पादयामास । सा देवी वर्चसा वलेन संविदाना ऐकमत्यं गता सती नोऽस्मान्प्रति आगन् आगच्छतु ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -494,9 +488,8 @@ may she come to us, agreeing, with luster!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/03_rathe_axeShvRShabhasya.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/03_rathe_axeShvRShabhasya.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -676,7 +669,6 @@ the fortunate goddess who brought forth Indra, she has come here, harmonizing wi
 - **[548_6]** W 2 दिवी᳓; ebenso hat W 2 auch in den drei folgenden Versen दिवी᳓ für देवी᳓; cf. TBr. 2, 7, 7, 2. (W2 reads दिवी᳓; likewise W2 also has दिवी᳓ for देवी᳓ in the three following verses; cf. TBr. 2, 7, 7, 2.)
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -997,7 +989,7 @@ Unite me with fiery energy!”
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-65, *RV*-170, *TK*-2, *AV*-211, *VS-M*-60, *VS-K*-38, *KS*-26, *MS*-82)
 - मे (अनुदात्तम्, पा॰ ८.१.२२, *TS*-585, *RV*-303, *TK*-30, *AV*-402, *VS-M*-503, *VS-K*-332, *KS*-321, *MS*-469)
 - ते᳓ज (*TS*-111, *RV*-2, *TK*-7, *AV*-49, *VS-M*-17, *VS-K*-23, *KS*-19, *MS*-107)
-- स्वान्
+- स्वान् (उत्तरपद-खण्डः — पूर्वपदेन सह समासः)
 - विश्व᳓तः (तसिल् लिति पा॰ ६.१.१९३, *TS*-24, *RV*-65, *TK*-1, *AV*-24, *VS-M*-16, *VS-K*-16, *KS*-1, *MS*-14)
 - प्रत्य᳓ङ्ङ् (*TS*-16)
 - ते᳓जसा (*TS*-27/147, *RV*-3/7, *TK*-3/12, *AV*-18/77, *VS-M*-10/31, *VS-K*-16/48, *KS*-7/31, *MS*-37/150)
@@ -1097,9 +1089,8 @@ Might-filled may my face be;
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/7_ekAha-visheShAdi/07_odana-savaH_siMhe-vyAghre/45_ojasvad_astu.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/7_ekAha-visheShAdi/07_odana-savaH_siMhe-vyAghre/45_ojasvad_astu.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 ओज॑स्वदस्तु मे॒ मुख॑म् ।
@@ -1145,7 +1136,6 @@ Sap-rich be my face, sap-rich be my head;
 - **[549_2]** Ch स्वश्छिरो; W 2 स्वच्छि᳓रो
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1224,9 +1214,8 @@ that I bestow on you.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/7_ekAha-visheShAdi/07_odana-savaH_siMhe-vyAghre/50_payasvad_astu.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/7_ekAha-visheShAdi/07_odana-savaH_siMhe-vyAghre/50_payasvad_astu.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 पय॑स्वदस्तु मे॒ मुख॑म् ।  
@@ -1272,7 +1261,6 @@ Long-lived be my face, long-lived be my head;
 long-lived from every side, turned inwards, unite me with life.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1357,9 +1345,8 @@ Endowed with a lifespan may my face be;
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/7_ekAha-visheShAdi/07_odana-savaH_siMhe-vyAghre/55_AyuShmad_astu.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/7_ekAha-visheShAdi/07_odana-savaH_siMhe-vyAghre/55_AyuShmad_astu.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 आयु॑ष्मदस्तु मे॒ मुखम्॑ ।  
@@ -1403,7 +1390,6 @@ Here, with the gāyatrī meter, with the threefold stoma, with the Rathantara s�
 - **[549_3]** So T1 und Brl; Ch ष्मश्छिरो; W 2 ञ्छि᳓रो (Thus T1 and Brl; Ch ष्मश्छिरो; W 2 ञ्छि᳓रो)
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1422,9 +1408,8 @@ Here, with the gāyatrī meter, with the threefold stoma, with the Rathantara s�
 वि᳓श्वे देवा ज᳓र-दष्टिर् य᳓था᳓ **ऽसत्** ॥20॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/05_imamagna_AyuShe.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/05_imamagna_AyuShe.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1597,7 +1582,6 @@ O ye All-gods, that he may win old age.
 अग्नि-वरुण-सोमादिति-विश्वेभ्यः देवेभ्यः इदन्न मम ।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1672,9 +1656,8 @@ O All-gods,
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/7_ekAha-visheShAdi/07_odana-savaH_siMhe-vyAghre/66_yato_vAto.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/7_ekAha-visheShAdi/07_odana-savaH_siMhe-vyAghre/66_yato_vAto.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 यतो॒ वातो॒ मनो॑जवाः ।   
@@ -1717,7 +1700,6 @@ Whence the wind swift as thought [blows], whence flow the rivers,
 with the brilliance of all of them, with luster, I consecrate you.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1761,7 +1743,7 @@ like the sun pervading with light.”
 - समुद्रः᳓ (*TS*-15/51, *RV*-18/131, *TK*-1/3, *AV*-14/66, *VS-M*-10/35, *VS-K*-7/30, *KS*-2/10, *MS*-14/44)
 - इव (अनुदात्तम्, पा॰ ८.१.१८, *TS*-205, *RV*-1, *TK*-3, *AV*-2, *VS-M*-2, *VS-K*-2, *KS*-44, *MS*-203)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-782, *RV*-204, *TK*-48, *AV*-268, *VS-M*-508, *VS-K*-339, *KS*-223, *MS*-765)
-- गह्म᳓न्
+- गह्म᳓न् (फिषोऽन्त उदात्तः फि॰ १.१)
 - आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१, *TK*-32, *AV*-2, *VS-M*-6, *VS-K*-10, *KS*-99, *MS*-421)
 - सो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-96/288, *RV*-229/728, *TK*-2/4, *AV*-89/214, *VS-M*-48/128, *VS-K*-43/109, *KS*-25/55, *MS*-121/367)
 - इव (अनुदात्तम्, पा॰ ८.१.१८, *TS*-205, *RV*-1, *TK*-3, *AV*-2, *VS-M*-2, *VS-K*-2, *KS*-44, *MS*-203)
@@ -1867,7 +1849,7 @@ for splendorous might, for heroic power.
 - त᳓म् (*TS*-356, *RV*-540, *TK*-49, *AV*-432, *VS-M*-109, *VS-K*-72, *KS*-99, *MS*-487)
 - अह᳓म् (*TS*-162, *RV*-198, *TK*-30, *AV*-254, *VS-M*-61, *VS-K*-38, *KS*-48, *MS*-150)
 - अस्मै᳓ (*TS*-22, *RV*-21, *TK*-1, *AV*-59, *VS-M*-10, *VS-K*-8, *KS*-10, *MS*-23)
-- आमुष्यायणा᳓यः
+- आमुष्यायणा᳓यः (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - ओ᳓जसे (उणा॰ ४.१९१ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-5/95, *RV*-5/169, *TK*-0/3, *AV*-18/92, *VS-M*-5/37, *VS-K*-1/31, *KS*-4/22, *MS*-3/96)
 - वीर्या᳙य (यत् तित्स्वरितम् पा॰ ६.१.१८५, *TS*-3, *RV*-11, *AV*-6, *VS-M*-3, *VS-K*-3, *KS*-1, *MS*-3)
 - गृह्णामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-55, *TK*-2, *AV*-8, *VS-M*-39, *VS-K*-27, *KS*-29, *MS*-40)
@@ -1944,7 +1926,7 @@ for lifespan, for long life.”
 - अह᳓म् (*TS*-162, *RV*-198, *TK*-30, *AV*-254, *VS-M*-61, *VS-K*-38, *KS*-48, *MS*-150)
 - अस्मै᳓ (*TS*-22, *RV*-21, *TK*-1, *AV*-59, *VS-M*-10, *VS-K*-8, *KS*-10, *MS*-23)
 - आमुष्यायणा᳓य (*TS*-0/3, *AV*-0/30, *KS*-4/10, *MS*-0/20)
-- आयु᳙षे
+- आयु᳙षे (उदात्तस्वरितयोर्यणः स्वरितोऽनुदात्तस्य पा॰ ८.२.४)
 - दीर्घायु-त्वा᳓य (त्व प्रत्ययस्वरः पा॰ ३.१.३, *TS*-2, *RV*-1, *AV*-14, *KS*-2, *MS*-2)
 - गृह्णामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-55, *TK*-2, *AV*-8, *VS-M*-39, *VS-K*-27, *KS*-29, *MS*-40)
 </details>

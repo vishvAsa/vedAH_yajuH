@@ -69,6 +69,7 @@ Thou art secure; may I be secure among my equals, wise, a guardian, a granter of
 - भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - धी᳓रः
 - चे᳓त्ता
+- वसु-वि᳓त् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -126,9 +127,11 @@ Thou art dread; may I be dread among my equals, dread, a guardian, a granter of 
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - उग्रः᳓
 - अह᳓म्
+- स-जाते᳓षु (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
 - भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - उग्रः᳓
 - चे᳓त्ता
+- वसु-वि᳓त् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -181,10 +184,15 @@ Thou art overcoming; may I be overcoming among my equals, overcoming, a guardian
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अभि-भूः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- अभि-भूः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - अह᳓म्
+- स-जाते᳓षु (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
 - भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- अभि-भूः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - चे᳓त्ता
+- वसु-वि᳓त् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -247,6 +255,7 @@ To bear this oblation, O wise one;
 - हव्या᳓य
 - अस्मै᳓
 - वो᳓ढवे᳓
+- जात-वेदः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -297,8 +306,11 @@ With good heroes, bearing thee tribute.
 
 - इ᳓न्धानाः
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- सु-प्रज᳓सः
+- सु-वी᳓राः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 - ज्यो᳓क्
 - जीवेम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- बलि-हृ᳓तः
 - वय᳓म्
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
@@ -339,9 +351,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/02_paridhyanumantraNAdi/02_yan_me.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/02_paridhyanumantraNAdi/02_yan_me.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Whatever, O Agni, in this sacrifice of mine may be spoiled [1],  
@@ -436,7 +447,6 @@ with that I smite the malevolent rival, and I place him in the lap of Nirṛti.
 हेऽग्नेऽस्य मम यज्ञस्य संबन्धि यद्बर्हिरादिकं रिष्यान्नश्येद्रक्षःप्रभृतिभिर्वि-नाशितं, आज्यस्योताऽऽज्यस्यापि संबन्धि यद्वा यदल्पं बिन्दुजातं जौहवादिकं स्कन्दादधः पतेत्, हे विष्णो व्यापक तेन नष्टेन स्कन्नेन च वैरिणं हन्मि। यः सपत्नो मारयितुमशक्य एनं दुर्भरायुं सपत्नं नित्याः पापदेवताया उपस्थ उत्सङ्ग आदधामि स्थापयामि।
 </details>
 </details>
-
 </div>
 
 _______
@@ -520,9 +530,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/02_paridhyanumantraNAdi/03_uchChuShmo_agne.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/02_paridhyanumantraNAdi/03_uchChuShmo_agne.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 O Agni, do thou strengthen the sacrificer;  
@@ -566,7 +575,6 @@ O Agni, kindled by the gods, kindled by Manu, with sweet tongue,
 एतच्च पदद्वयं निविद्ब्राह्मणेन व्याख्यातम् - “देवेद्ध इत्याह देवा ह्येतमैन्धत मन्विद्ध इत्याह मनुर्ह्ये-तमुत्तरो देवेभ्य ऐन्ध” इति। मन्द्रजिह्व मन्द्रा हर्षहेतुर्जिह्वा यस्येति विग्रहः। 
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -611,6 +619,8 @@ I touch the head of thee, the immortal, O Hotr, for increase of wealth, good off
 - जिघर्मि
 - रायः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - पो᳓षाय (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- सुप्रजाः-त्वा᳓य (त्व प्रत्ययस्वरः पा॰ ३.१.३)
+- सु-वी᳓र्याय
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -755,6 +765,7 @@ Thou art speech, derived from Indra, destroying the foe [2];
 - वा᳓क्
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - ऐन्द्री᳓
+- सपत्न-क्ष᳓यणी
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1089,6 +1100,7 @@ Of the seasons the winter and the cool I delight; delighted may they two delight
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- हेमन्त-शिशिरौ᳓ (समासस्य पा॰ ६.१.२२३)
 - ऋतूना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
 - प्रीणामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - तौ᳓
@@ -1139,8 +1151,9 @@ By sacrifice to the gods, Agni and Soma, may I be possessed of sight.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
-- अग्नी᳓षो᳓मयोरि᳓त्यग्नी᳓-सो᳓मयोः
+- अग्नी᳓-सो᳓मयोः (देवताद्वन्द्वे च पा॰ ६.२.१४१)
 - अह᳓म्
+- देव-यज्य᳓या (समासस्य पा॰ ६.१.२२३)
 - च᳓क्षुष्मान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -1198,6 +1211,8 @@ By sacrifice to the god Agni, may I be an eater of food [3].
 
 - अग्नेः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - अह᳓म्
+- देव-यज्य᳓या (समासस्य पा॰ ६.१.२२३)
+- अन्न-अदः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -1325,8 +1340,10 @@ By sacrifice to the gods, Agni and Soma, may I be a slayer of foes.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
-- अग्नी᳓षो᳓मयोरि᳓त्यग्नी᳓-सो᳓मयोः
+- अग्नी᳓-सो᳓मयोः (देवताद्वन्द्वे च पा॰ ६.२.१४१)
 - अह᳓म्
+- देव-यज्य᳓या (समासस्य पा॰ ६.१.२२३)
+- वृत्र-हा᳓ (समासस्य पा॰ ६.१.२२३)
 - भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -1383,8 +1400,11 @@ may I be powerful and an eater of food.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- इन्द्र-अग्नियोः᳓ (समासस्य पा॰ ६.१.२२३)
 - अह᳓म्
+- देव-यज्य᳓या (समासस्य पा॰ ६.१.२२३)
 - इन्द्रियावी᳓
+- अन्न-अदः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -1443,6 +1463,7 @@ By sacrifice to the god Indra, may I be powerful.
 
 - इ᳓न्द्रस्य (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अह᳓म्
+- देव-यज्य᳓या (समासस्य पा॰ ६.१.२२३)
 - इन्द्रियावी᳓
 - भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -1498,7 +1519,9 @@ By sacrifice tothe god Mahendra, may I attain superiority and greatness.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- महा-इन्द्र᳓स्य (समासस्य पा॰ ६.१.२२३)
 - अह᳓म्
+- देव-यज्य᳓या (समासस्य पा॰ ६.१.२२३)
 - जेमा᳓नम्
 - महिमा᳓नम्
 - गमेयम्
@@ -1554,9 +1577,12 @@ enjoying long life.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अग्नेः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- स्विष्ट-कृ᳓तः
 - अह᳓म्
+- देव-यज्य᳓या (समासस्य पा॰ ६.१.२२३)
 - आ᳓युष्मान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- प्रति-स्था᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - गमेयम्
 </details>
 

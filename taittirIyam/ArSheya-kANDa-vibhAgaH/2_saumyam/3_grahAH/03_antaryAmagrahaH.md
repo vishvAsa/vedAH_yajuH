@@ -88,9 +88,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/02_antar_yachCha.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/03_antaryAmagrahaH/02_antar_yachCha.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 O bounteous one, restrain (it), protect Soma,  
@@ -208,7 +207,6 @@ In harmony with the lower and higher gods, revel, O Maghavan, in the Antaryāma 
 केचिदाहुः - हे मघवन् सोममिममन्तर्यच्छ तस्याधोदेशे निधाय तिरोहितं कुरु । तथा च कृत्वा पाहि रक्ष यथा न मे भ्रातृव्याः पश्येयुः । 'उरुष्य रायः' इत्यादि पूर्ववत् ॥
 </details>
 </details>
-
 </div>
 
 _______
@@ -638,7 +636,7 @@ Hail! Thee, of kindly nature, to the sun!
 
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
-- सु᳓-भवः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- सु-भवः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - सू᳓र्याय
 </details>
 
@@ -784,6 +782,7 @@ to inspiration thee!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अप-अना᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 </details>
 

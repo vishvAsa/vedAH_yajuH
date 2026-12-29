@@ -297,9 +297,11 @@ Thou art the strainer of the Vasus, of a hundred streams, thou art that of the V
 - व᳓सूनाम्
 - पवि᳓त्रम्
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- शत᳓-धारम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - व᳓सूनाम्
 - पवि᳓त्रम्
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- सह᳓स्र-धारम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -426,7 +428,7 @@ to sky and earth!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
-- द्या᳓वापृथिवी᳓भ्यामि᳓ति द्या᳓वा-पृथिवी᳓भ्याम्
+- द्या᳓वा-पृथिवी᳓भ्याम् (देवताद्वन्द्वे च पा॰ ६.२.१४१)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -591,9 +593,8 @@ ____
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/03_sAnnAyyaM_-_pAtraproxaNAdi/57_sampRchyadhvam_RtAvarIr.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/03_sAnnAyyaM_-_pAtraproxaNAdi/57_sampRchyadhvam_RtAvarIr.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 I Be ye united, that follow holy orders,  
@@ -663,7 +664,6 @@ cheering for the winning of wealth!
 - **[5_2]** So alle Miss.! Daher von mir beibehalten. (Thus all mss.! Therefore retained by me.)
 </details>
 </details>
-
 </div>
 
 ____

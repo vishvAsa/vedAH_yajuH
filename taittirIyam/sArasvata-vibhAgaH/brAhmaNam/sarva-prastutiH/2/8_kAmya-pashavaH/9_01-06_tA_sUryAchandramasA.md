@@ -23,9 +23,8 @@ title = "९ ०१-०६ ता सूर्याचन्द्रमसा"
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/9_01-06_tA_sUryAchandramasA/02_tA_sUryAchandramasA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/9_01-06_tA_sUryAchandramasA/02_tA_sUryAchandramasA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Those two, sun and moon, sustaining all, great,  
@@ -55,7 +54,7 @@ the course of which two gods has never been measured.
 - राजतः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-1, *AV*-2)
 - दिवि᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१, *TS*-45, *RV*-124, *TK*-4, *AV*-66, *VS-M*-27, *VS-K*-23, *KS*-10, *MS*-43)
 - सा᳓म (*TS*-33/50, *RV*-13/25, *TK*-0/3, *AV*-10/25, *VS-M*-13/19, *VS-K*-11/16, *KS*-6/13, *MS*-31/50)
-- आत्मा
+- आत्मा (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - अना (*KS*-1, *MS*-1)
 - चरतः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-12, *AV*-7, *VS-M*-1, *VS-K*-1, *MS*-1)
 - साम-चारि᳓णा (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (णिनि प्रत्ययस्वरः पा॰ ३.१.३))
@@ -72,7 +71,6 @@ the course of which two gods has never been measured.
 ययोः सूर्याचन्द्रमसोर्देवयोः संबन्धि व्रतं कर्म जातु कदाचिदपि न ममे कश्चिदपि मातुं न शक्तः । एतदीयं कर्मैतावता फलेन युक्तमिति न कोऽपि परिच्छेत्तुं शक्रोति । तौ तथाविधौ सूर्याचन्द्रमसौ दिवि राजतः द्युलोके दीप्येते । कीदृशौ? विश्वभृत्तमा अतिशयेन विश्वस्य भर्तारौ पोषकौ अत एव महत् महान्तौ तेजः तेजस्विनौ वसुमत् धनवन्तौ । **साम**-शब्देन साम-भेदाद्युपायेषु चतुर्षु प्रथमोपायोऽभिधीयते । तदात्मकौ प्रजापालने सामोपायप्रधानावित्यर्थः । अत एव **सामचारिणौ** साम्नोपायेन सर्वजगदनुग्राहकप्रकाशरूपेण चरणशीलौ चरतः परिभ्रमतः ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -96,9 +94,8 @@ the course of which two gods has never been measured.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/9_01-06_tA_sUryAchandramasA/07_ubhAv_antau.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/9_01-06_tA_sUryAchandramasA/07_ubhAv_antau.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 The two travel around both borders \[of the sky\];  
@@ -120,7 +117,7 @@ both discerning beings, having poetic vision,
 - अ᳓न्तौ (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-1/22, *RV*-1/38, *TK*-0/1, *AV*-3/13, *VS-M*-1/4, *VS-K*-1/4, *KS*-1/3, *MS*-1/29)
 - प᳓रि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-222, *RV*-506, *TK*-1, *AV*-297, *VS-M*-84, *VS-K*-76, *KS*-53, *MS*-199)
 - यातः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-1, *AV*-3, *MS*-1)
-- अ᳓र्म्या
+- अ᳓र्म्या (सन्दिग्ध-विच्छेदः)
 - दिवः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१, *TS*-85/104, *RV*-423/438, *TK*-3/4, *AV*-83/91, *VS-M*-44/54, *VS-K*-40/48, *KS*-19/25, *MS*-74/91)
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-758, *RV*-2095, *TK*-49, *AV*-648, *VS-M*-183, *VS-K*-153, *KS*-90, *MS*-728)
 - रश्मी᳓न् (*TS*-3/30, *RV*-4/69, *TK*-0/1, *AV*-6/24, *VS-M*-3/23, *VS-K*-2/23, *KS*-0/6, *MS*-6/39)
@@ -147,7 +144,6 @@ both discerning beings, having poetic vision,
 **दिवो न** दिवीव **अर्णवे** समुद्र-समाने ऽन्तरिक्षे **रश्मीन् वितनुतः** प्रसारयतः **भुवना भुवन्ती** लोकान् भावयन्ताव् उत्पादयन्तौ **कविक्रतू** कविर्मेधावी, क्रतुः कर्ता, कवी च तौ क्रतू च कविक्रतू हतामती हता विनाशिता प्राणिनाममतिरन्धकारनिमित्तमज्ञानं याम्यां तौ हतामती **सूर्या न चन्द्रा** सूर्यश्चन्द्रश्चेत्येतावुभौ **चरतः** संचारं कुरुतः ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -171,9 +167,8 @@ both discerning beings, having poetic vision,
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/9_01-06_tA_sUryAchandramasA/11_patI_dyumad.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/9_01-06_tA_sUryAchandramasA/11_patI_dyumad.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 sun and moon travel, minds intent;  
@@ -219,7 +214,6 @@ all-desirable, wide-ruling, both choice;
 द्युमत् द्युमन्तौ दीप्तिमन्ताबुभौ देवौ विश्वविदा सर्वज्ञौ दिवः पती द्युलोकस्य पालकौ वर्तेते । सूर्याचन्द्रमसा सूर्याचन्द्रमसेत्येतावुभौ विचक्षणा कुशलौ । विश्ववारा विश्वेषां शत्रूणां निवारयितारौ । **वरिवा** वरिवस्यमानौ सर्वैः परिचर्यमाणावुभौ देवौ वरेण्या वरणीयौ मतिमन्तौ अत्यन्तबुद्धियुक्तौ महिव्रता महता व्रतेन कर्मणा युक्तौ । ईदृशौ तावुभौ नोऽस्मानवतं रक्षतम् ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -243,9 +237,8 @@ all-desirable, wide-ruling, both choice;
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/9_01-06_tA_sUryAchandramasA/15_vishvavaparI_prataraNA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/9_01-06_tA_sUryAchandramasA/15_vishvavaparI_prataraNA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 may those two wise ones of great vows protect us!  
@@ -264,9 +257,9 @@ sun and moon, bright treasures, wondrous to behold,
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- विश्व-व᳓परी
+- विश्व-व᳓परी (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - प्रत᳓रणा (*TS*-0/3, *RV*-0/5, *AV*-0/3, *VS-M*-0/3, *VS-K*-0/3, *KS*-0/1, *MS*-0/2)
-- तर्
+- तर् (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - अन्ता᳓ (*VS-M*-0/1, *VS-K*-0/1, *MS*-1)
 - सुवः-वि᳓दा (*TS*-1/4)
 - दृश᳓ये (*RV*-8/10, *AV*-3)
@@ -293,7 +286,6 @@ sun and moon, bright treasures, wondrous to behold,
 **विश्ववपरी** विश्वस्मिञ्जगति रश्मीन् आवप्तारौ विस्तारयितारौ **प्रहरणा** आपदां प्रकर्षेण तारयितारौ **तरन्ता** आकाशसमुद्रं तरन्ती **सुवर्विदा** स्वर्गस्य लम्भयितारौ दृशये सर्वलोकस्य दर्शनाय **भूरिरश्मी** प्रभूतदीप्ती **सूर्या हि चन्द्रा** सूर्यश्चन्द्रश्चेत्येवं प्रसिद्धौ **वसु** वासयितारौ **त्वेषदर्शता** दीप्त्या दर्शनीयौ **मनस्विना** दृढेन मनसा युक्तौ **उभा** देवाबुभौ नु क्षिप्रं दिवं द्युलोकमनुसंचरतः ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -673,9 +665,8 @@ Die sieben Ströme wahren schutzreich seinen Ruhm, die weiten Erd' und Himmel se
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/18_pUrvAparaM_charato.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/18_pUrvAparaM_charato.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सोमार्कौ
@@ -819,13 +810,13 @@ vidádhat ← √dhā- 1 (root)
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-- पूर्वापर᳓म्
+- पूर्वापर᳓म् (फिषोऽन्त उदात्तः फि॰ १.१)
 - चरतः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-12, *AV*-7, *VS-M*-1, *VS-K*-1, *MS*-1)
 - माय᳓या (*TS*-0/7, *RV*-20/63, *TK*-1, *AV*-10/24, *VS-M*-1/4, *VS-K*-1/4, *KS*-1/2, *MS*-1/7)
 - एतौ᳓ (क्त प्रत्ययस्वरः पा॰ ३.१.३, *TS*-22/742, *RV*-2/166, *TK*-2/83, *AV*-8/142, *VS-M*-0/34, *VS-K*-0/31, *KS*-4/108, *MS*-40/976)
 - शि᳓शू (*TS*-0/9, *RV*-1/44, *AV*-3/6, *VS-M*-0/8, *VS-K*-0/9, *KS*-0/2, *MS*-0/3)
 - क्री᳓डन्तौ (शतृ पा॰ ३.१.४ / ६.१.१९७, *TS*-0/1, *RV*-2/8, *AV*-4, *MS*-0/2)
-- प᳓रियातः
+- प᳓रियातः (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - अध्वर᳓म् (*TS*-9/27, *RV*-49/196, *TK*-0/2, *AV*-5/21, *VS-M*-11/29, *VS-K*-9/21, *KS*-0/2, *MS*-10/25)
 - वि᳓श्वानि (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-16/274, *RV*-117/1116, *TK*-0/123, *AV*-16/352, *VS-M*-10/224, *VS-K*-8/207, *KS*-1/39, *MS*-10/213)
 - अन्यः᳓ (*TS*-28/164, *RV*-58/176, *TK*-0/1, *AV*-33/108, *VS-M*-8/32, *VS-K*-8/33, *KS*-4/22, *MS*-36/196)
@@ -1181,5 +1172,4 @@ Nacheinander umwandern mit ihrer Zaubermacht diese beiden munteren Kinder [Sonne
 पदार्थान्वयभाषाः -  (एतौ मायया पूर्वापरं चरतः) एतौ वरवध्वौ प्रज्ञया परस्परं पूर्वापरक्रमेण वर्तमानौ विचरतः (शिशू क्रीडन्तौ-अध्वरं परि यातः) प्रशंसनीयौ यद्वा शिशू इव क्रीडन्तौ गृहस्थयज्ञं परिप्राप्नुतः (अन्यः) एको वरः (विश्वानि भुवना-अभिचष्टे) सर्वाणि खल्वावश्यकवस्तूनि कार्याणि चाभिपश्यति पुनस्तानि सङ्गृह्णाति (अन्यः) वधूरित्यर्थः (ऋतून् विदधत्) ऋतुधर्मान् सेवमाना (पुनः-जायते) पुनः पुनः पुत्रं जनयति ॥१८॥
 </details>
 </details>
-
 </div>

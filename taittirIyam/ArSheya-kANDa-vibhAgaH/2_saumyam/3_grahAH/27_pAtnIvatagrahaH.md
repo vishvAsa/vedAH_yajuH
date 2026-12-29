@@ -34,9 +34,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/27_pAtnIvatagrahaH/02_bRhaspatisutasya_ta.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/27_pAtnIvatagrahaH/02_bRhaspatisutasya_ta.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Of thee, O drop, pressed by Brhaspati,  
@@ -70,7 +69,6 @@ I draw the cup connected with the wives.
 **इन्दो** सोम ते तव **बृहस्पतिसुतस्य** बृहस्पतिना ब्रह्मणैव सुतस्य । यद्वा - बृहतो महतो यज्ञाख्यस्य कर्मणः पत्या पालयित्रा यजमानेन सुतस्याभिषुतस्य । 'तृतीया कर्मणि' इति पूर्वपदप्रकृतिस्वरत्वम्, पूर्वपदं च वनस्पत्यादि, तस्यच सुट्स्वरावुक्तौ, तत्र वृत्तिविषये बृहच्छब्द आद्युदात्तः । ईन्द्रियावतः वीर्यवतः । 'मन्त्रे सोमाश्वेन्द्रियविश्वदेव्यस्य मतौ' इति दीर्घः । तवैकदेशेन पत्नीवन्तं ग्रहं गृह्णामि । 'छन्दसीरः' इति मतुपो वत्वम् ॥
 </details>
 </details>
-
 </div>
 
 _______
@@ -112,7 +110,8 @@ O Agni, with the wives, in unison with the god Tvastr, drink the Soma, hail.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
-- प᳓त्नी-वाः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- प᳓त्नी-वाः᳓ (वाक्यस्य टेः प्लुत उदात्तः पा॰ ८.२.८२, पूर्वत्रासिद्धम् पा॰ ८.२.१)
+- स-जूः᳓ (समासस्य पा॰ ६.१.२२३)
 - देवे᳓न (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - त्व᳓ष्ट्रा (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - सो᳓मम् (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)

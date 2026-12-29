@@ -54,9 +54,8 @@ _______
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/05_yUpachChedanam/02_atyanyAn_agAn.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/05_yUpachChedanam/02_atyanyAn_agAn.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 I have passed by some, I have not approached others.  
@@ -109,7 +108,6 @@ So I welcome thee, that art of Visnu, for the sacrifice to the gods.
 वृक्षा द्विविधा यूप्या अयूप्याश् च। पलाश-खदिरादयो यूप्याः। निम्ब-जम्बीरादयस् त्व्-अयूप्याः। हे पुरो-वर्ति-यूप्य-वृक्ष त्वत्तो ऽन्यान् कांश्-चिद् यूप्यान् अपि सम-प्र-देश-जन्मादि-लक्षण-रहितान् अत्यगाम्। अन्यांस् त्व्-अयूप्यान् नोपागाम्। त्वां त्व्-अविदं लब्धवान् अस्मि। कीदृशं, परैर् अर्वाग् उत्कृष्टैर् लक्षणैः प्रत्यासन्नं तल्-लक्षण-युक्तम् इत्य् अर्थः। पुनः कीदृशं, परो ऽवरैर् निकृष्टैर् लक्षणैर् दूर-वर्तिनं तद्-रहितम् इत्य् अर्थः। हे वृक्ष तं त्वां विष्णु-देवताकं देव-यजनार्थं सेवे।
 </details>
 </details>
-
 </div>
 
 _______
@@ -534,6 +532,7 @@ Thou, whom this sharp axe hath brought forward for great good fortune,
 - अय᳓म्
 - स्व᳓-धितिः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - ते᳓तिजानः
+- प्र-निना᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - महते᳓ (शतुरनुमो नद्यजादी पा॰ ६.१.१७३)
 - सौ᳓भगाय
 </details>

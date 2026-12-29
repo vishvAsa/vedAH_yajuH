@@ -23,9 +23,8 @@ title = "६ १५-२० कन्या-दक्षिणा"
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/6_15-20_kanyA-daxiNA/02_prajApatis_striyAy.N.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/6_15-20_kanyA-daxiNA/02_prajApatis_striyAy.N.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Prajāpati placed dignity in woman,  
@@ -55,7 +54,7 @@ thereof, O Agni, make me partake here.
 - आ-नन्द᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-1, *RV*-1/2, *AV*-0/4, *VS-M*-0/3, *VS-K*-0/3)
 - त᳓स्य (*TS*-178, *RV*-88, *TK*-21, *AV*-124, *VS-M*-30, *VS-K*-27, *KS*-58, *MS*-221)
 - अग्ने (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-219, *RV*-588, *TK*-13, *AV*-143, *VS-M*-112, *VS-K*-112, *KS*-66, *MS*-183)
-- भाजय्
+- भाजय् (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - एह᳓ (*AV*-1)
 - मा (अनुदात्तम्, पा॰ ८.१.२३, *TS*-202, *RV*-110, *TK*-12, *AV*-302, *VS-M*-69, *VS-K*-60, *KS*-30, *MS*-171)
 </details>
@@ -65,7 +64,6 @@ thereof, O Agni, make me partake here.
 योंऽयं प्रजापतीर्जगतः स्रष्टा स्त्रियां यशः भार्यायां गर्भरूरेण यशसः कारणं यद्वीर्यं तत् मुष्कयोरण्डयोः सपं सम्बन्धं अदधात् स्थापितवान् । तस्यैव स्थापितस्य विशेषणानि - कामस्य तृप्तिं तृप्तिकारणम् । तस्मिन् गलिते सत्येव योषिन्मे भूयादिति कामो निवर्तते तन्निवृत्तिरेव तृप्तिः । अत आनन्दं सुखकारणम् । हेऽग्ने इह विवाहे कर्मणि मां तस्य वीर्यस्य सुखं भाजय प्रापय ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -89,9 +87,8 @@ thereof, O Agni, make me partake here.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/6_15-20_kanyA-daxiNA/05_modapH_pramoda.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/6_15-20_kanyA-daxiNA/05_modapH_pramoda.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Joy, great joy, delight—
@@ -133,7 +130,6 @@ at the receipt of sacrificial gifts.
 अयमर्थः - ऋत्विजां दक्षिणाकाले कन्याऽपि दीयते । अत एवापस्तम्बधर्मेषु स्मर्यते - 'दैवे यज्ञतन्त्रे ऋत्विजे प्रतिपादयेत्' इति । दैवे विवाहे चिकीर्षिते सति यज्ञप्रयोगमध्ये ऋत्विजे कन्यां समर्पयेत् । आश्वलायनोऽपि दीक्षिणारूपायाः कन्याया अभिमर्शनं विधत्ते - 'अभिमृशेदप्राणि कन्यां च' इति । तस्माद्दक्षिणानां प्रतिग्रहे सति कन्यां प्राप्तस्य यादृशी तृप्तिस्तादृशी तृप्तिर्भवतीति ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -157,9 +153,8 @@ at the receipt of sacrificial gifts.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/6_15-20_kanyA-daxiNA/08_manasash_chittam.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/6_15-20_kanyA-daxiNA/08_manasash_chittam.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 That intention of the mind,  
@@ -198,7 +193,6 @@ may dignity and prosperity dwell in me.
 मनसः संबन्धि चित्तं विज्ञानमाकूतिं संकल्पं वाचः संबन्धि सत्यवदनं च अशीमहि प्राप्नुयाम । तथा पशूनां गवादीनां रूपमनेकविधं स्वरूपं अन्नस्य संबन्धि यशः कीर्ति च अशीमहि । मयि श्रीर्धनसमृद्धिः श्रयतां सेवताम् ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -222,9 +216,8 @@ may dignity and prosperity dwell in me.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/6_15-20_kanyA-daxiNA/11_yathA-hamasyA_atRpa.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/6_15-20_kanyA-daxiNA/11_yathA-hamasyA_atRpa.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Just as I, a man, have had my fill of this woman,  
@@ -270,7 +263,6 @@ the desired, dear \[portion\] of the sacrifice.
 अस्यै अस्यां स्त्रियां विवाहेन लब्धायां स्त्रियां पुमानहं यथाऽतृपं येन प्रकारेण तृप्तोऽस्मि, यथा च प्रिया स्त्री प्रिये पुंसि तृप्यति एवमहं भगस्य तृप्याणि सौभाग्येन तृप्तो भवानि । कीदृशोऽहं? यज्ञभ्य काम्यः यज्ञो हि स्वानुष्ठानाय मां कामयते । अत एव यज्ञस्याहं प्रियः ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -294,9 +286,8 @@ the desired, dear \[portion\] of the sacrifice.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/6_15-20_kanyA-daxiNA/14_dadAmIty_agnir.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/6_15-20_kanyA-daxiNA/14_dadAmIty_agnir.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 "I give," says Agni;  
@@ -339,7 +330,6 @@ the sun \[says\], "Indeed, truth, om!"
 एनां कन्यामहं ददामीत्येवमग्निर्ब्रूते । तत्तथाऽस्त्विति वायुरप्याह । चन्द्रमास्तु तत्सत्यं हन्त ममायं हर्ष इत्याह । आदित्यः सत्यमोमिति अवश्यमङ्गीकरोमीति ब्रूते ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -363,9 +353,8 @@ the sun \[says\], "Indeed, truth, om!"
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/6_15-20_kanyA-daxiNA/17_Apas_tath.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/6_15-20_kanyA-daxiNA/17_Apas_tath.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 The waters brought that truth,  
@@ -412,5 +401,4 @@ For they found no other spy than him,
 तस्माद् असौ पुत्रोत्पादनरूपो **मे कामः समृध्यतां** समृद्धो भवतु ।
 </details>
 </details>
-
 </div>

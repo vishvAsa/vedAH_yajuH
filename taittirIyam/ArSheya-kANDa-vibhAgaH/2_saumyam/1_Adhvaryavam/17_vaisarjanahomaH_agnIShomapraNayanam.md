@@ -491,9 +491,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/04_vaisarjanahomaH_agnIShomapraNayanam/02_ayan_no.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/04_vaisarjanahomaH_agnIShomapraNayanam/02_ayan_no.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 May Agni here make room for us;
@@ -590,7 +589,6 @@ may he, exultant, conquer the enemies; may he conquer booty in the contest for b
 पूर्व-द्वारेण निष्क्रामन्तो यम् अग्निं प्रणयन्ति। अयम् अग्निर् अस्माकं वरिवः कृणोतु श्रेयः करोतु। अयं मृधो वैरिणः प्रभिन्दन् पुर एतु अग्रे गच्छतु। अयं जर्हृषाणो हृष्टान्तःकरणः शत्रूञ् जयतु। वाजस्यान्नस्य सातिर् लाभो यस्मिन् संग्रामे स वाज-सातिस् तस्मिन्न् अयम् अस्मदर्थं वाजं जयतु वशी करोतु।
 </details>
 </details>
-
 </div>
 
 _______
@@ -615,9 +613,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/04_vaisarjanahomaH_agnIShomapraNayanam/03_uru_viShNo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/04_vaisarjanahomaH_agnIShomapraNayanam/03_uru_viShNo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Step widely, O Visnu;  
@@ -726,7 +723,6 @@ Drink the ghee, O you whose womb is ghee; advance the lord of sacrifice further 
 - **[26_8]** Ch तिरा
 </details>
 </details>
-
 </div>
 
 _______
@@ -1308,9 +1304,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/04_vaisarjanahomaH_agnIShomapraNayanam/04_etat_tvam.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/04_vaisarjanahomaH_agnIShomapraNayanam/04_etat_tvam.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 So, O Soma, god to the gods, hast thou gone, and I here man to man, with offspring, with increase of wealth.
@@ -1362,7 +1357,6 @@ So, O Soma, god to the gods, hast thou gone, and I here man to man, with offspri
 हे सोम त्वं देवः सन् भवदीयान् देवान् एतद् इदानीं प्राप्तो ऽसि। अहम् अपि मनुष्यः सन् मदीयान् मनुष्यान् इदम् इदानीं प्राप्तो ऽस्मि। कीदृशो ऽहं, पुत्रादि-प्रजया पश्वादि-धन-पुष्ट्या च सह वर्तमानः।
 </details>
 </details>
-
 </div>
 
 _______
@@ -1456,6 +1450,7 @@ Homage to the Pitrs!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- स्व-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - पितृ᳓-भ्यः
 </details>
 
@@ -1623,6 +1618,7 @@ Agni, lord of vows, thou art the vow-lord of vows.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अ᳓ग्ने
+- व्रत-पते (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - त्व᳓म्
 - व्रता᳓नाम्
 - व्रत᳓-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
@@ -1700,7 +1696,9 @@ Be aright the vows, O vow-lord, of both of us votaries.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- यथा-यथ᳓म् (समासस्य पा॰ ६.१.२२३)
 - नौ (अनुदात्तम्, पा॰ ८.१.२०)
+- व्रत-पते (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - व्रति᳓नोः
 - व्रता᳓नि
 </details>

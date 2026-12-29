@@ -48,6 +48,8 @@ By sacrifice to the divine straw, may I be possessed of children.
 
 - बर्हि᳓षः
 - अह᳓म्
+- देव-यज्य᳓या (समासस्य पा॰ ६.१.२२३)
+- प्रजा᳓-वान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -90,6 +92,8 @@ By sacrifice to the god Naraśansa, may I be possessed of cattle.
 
 - न᳓राशँ᳓सस्य
 - अह᳓म्
+- देव-यज्य᳓या (समासस्य पा॰ ६.१.२२३)
+- पशु-मा᳓न् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -132,9 +136,12 @@ By sacrifice to the god Agni Svistakrt, may I attain security through the sacrif
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अग्नेः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- स्विष्ट-कृ᳓तः
 - अह᳓म्
+- देव-यज्य᳓या (समासस्य पा॰ ६.१.२२३)
 - आ᳓युष्मान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- प्रति-स्था᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - गमेयम्
 </details>
 
@@ -188,6 +195,7 @@ May I be victorious through the victory of Agni.
 
 - अग्नेः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - अह᳓म्
+- उ᳓त्-जितिम् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - जेषम्
@@ -235,6 +243,7 @@ May I be victorious through the victory of Soma.
 
 - सो᳓मस्य (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अह᳓म्
+- उ᳓त्-जितिम् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - जेषम्
@@ -267,6 +276,7 @@ May I be victorious through the victory of Agni.
 
 - अग्नेः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - अह᳓म्
+- उ᳓त्-जितिम् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - जेषम्
@@ -297,8 +307,9 @@ May I be victorious through the victory of Agni and Soma.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
-- अग्नी᳓षो᳓मयोरि᳓त्यग्नी᳓-सो᳓मयोः
+- अग्नी᳓-सो᳓मयोः (देवताद्वन्द्वे च पा॰ ६.२.१४१)
 - अह᳓म्
+- उ᳓त्-जितिम् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - जेषम्
@@ -329,7 +340,9 @@ May I be victorious through the victory of Indra and Agni.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- इन्द्र-अग्नियोः᳓ (समासस्य पा॰ ६.१.२२३)
 - अह᳓म्
+- उ᳓त्-जितिम् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - जेषम्
@@ -362,6 +375,7 @@ May I be victorious through the victory of Indra [1].
 
 - इ᳓न्द्रस्य (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अह᳓म्
+- उ᳓त्-जितिम् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - जेषम्
@@ -392,7 +406,9 @@ May I be victorious through the victory of Mahendra.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- महा-इन्द्र᳓स्य (समासस्य पा॰ ६.१.२२३)
 - अह᳓म्
+- उ᳓त्-जितिम् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - जेषम्
@@ -424,7 +440,9 @@ I May I be victorious through the victory of Agni Svistakrt.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अग्नेः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- स्विष्ट-कृ᳓तः
 - अह᳓म्
+- उ᳓त्-जितिम् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - जेषम्
@@ -705,9 +723,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/04_anuyAjAnumantraNAdi/06_AimA_agmann.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/04_anuyAjAnumantraNAdi/06_AimA_agmann.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Hither these blessings have come, fain for milking,  
@@ -754,7 +771,6 @@ May we milk offspring and food.
 यस्मिन्काले होता सूक्तवाकं पठन्नाशास्तेऽयमित्यादिवाक्यामुच्चारयति तस्मिन्कालेऽध्वर्युर्यजमानमेमा अग्मन्नित्यादियज्ञदोहमन्त्रं वाचयति। सूक्तवाक आयुराशास्ते सुप्रजास्त्वमाशास्त इत्यादय आयुराद्याशिषः समाम्नाताः। इमा आशिषोऽग्मन्मां प्रत्यागच्छन्तु। वयमप्यायुरादिदोहं कामयमानास्तत्फलप्रदेनेन्द्रेण युक्तत्वादिन्द्रवन्तस्तमिन्द्रं वनामहे भजामहे। तेन भजनेन पुत्रपौत्रादिप्रजामिष-मिष्यमाणमन्नायुरादिकं धुक्षीमहि कामधेनुसदृशीमिन्द्रदेवतां दुह्यास्म।  
 </details>
 </details>
-
 </div>
 
 ## प्रस्तरप्रहारे
@@ -843,6 +859,7 @@ with the tawny ones may Indra convey thee to the god;
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- ह᳓रि-भ्याम्
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - देव᳓ताम् (तल् लिति पा॰ ६.१.१९३)
@@ -926,9 +943,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/04_anuyAjAnumantraNAdi/07_vi_te.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/04_anuyAjAnumantraNAdi/07_vi_te.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 I unyoke thy head ropes, thy reins,  
@@ -989,7 +1005,6 @@ Proclaim us sharers among the gods.
 लोके ह्यारुरुक्षुरारोहणीयमश्वं रशनादिभिः सर्वतो बध्नाति। तत्र रशनाशब्देन पल्ययनदार्ढ्यायोदरे बध्यमाना तन्तुमयी चर्ममयी वा कक्ष्याऽभिधीयते। रश्मिशब्देनाश्वमुखे संलग्नो हस्तेनाश्वनियमनार्थो रज्‍जु-विशेष उच्यते। योक्त्रशब्देनाश्वं स्तम्भे बद्धु(न्धु)मुपयुक्तो रज्‍जुविशेषः। पल्ययनस्य पुरतः पृष्ठतश्चापसरणं वारयितुमुरःपुच्छादौ बन्धनोपयुक्ता रज्जुविशेषाः परिचर्तनशब्देनोच्‍यन्ते। अश्ववदग्नेश्च रशनादिस्थानीयाः परिधयः। हेऽग्ने तव बन्धनहेतून्परिधिरूपान्‍रशनादीन्विमुञ्चामि। तद्विमोकेन संतुष्टस्त्वमस्मासु द्रविणं धेहि। यच्चान्यद्भद्रमन्नपानादिकं तदप्यस्मासु धेहि। अस्मदीयहविर्भुक्षु देवतासु भागधान्हविष्प्रदानस्मान्प्रकर्षेण ब्रूहि।  
 </details>
 </details>
-
 </div>
 
 ## शंयुवाकानुमन्त्रणम्
@@ -1033,8 +1048,11 @@ By sacrifice to the god Visnu, by the sacrifice, may I attain health and wealth,
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - वि᳓ष्णोः
+- शम्-योः᳓ (समासस्य पा॰ ६.१.२२३)
 - अह᳓म्
+- देव-यज्य᳓या (समासस्य पा॰ ६.१.२२३)
 - यज्ञे᳓न (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- प्रति-स्था᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - गमेयम्
 </details>
 
@@ -1092,6 +1110,8 @@ By sacrifice to the god Soma [3], possessing good seed, may I impregnate seed.
 
 - सो᳓मस्य (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अह᳓म्
+- देव-यज्य᳓या (समासस्य पा॰ ६.१.२२३)
+- सु-रे᳓ताः (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
 - रे᳓तः
 - धिषीय
 </details>
@@ -1136,6 +1156,7 @@ By sacrifice to the god Tvastr, may I prosper the form of cattle.
 
 - त्व᳓ष्टुः (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अह᳓म्
+- देव-यज्य᳓या (समासस्य पा॰ ६.१.२२३)
 - पशूना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
 - रूप᳓म्
 - पुषेयम्
@@ -1239,6 +1260,7 @@ by sacrifice to these deities, may I be propagated with a pair.
 
 - त᳓योः
 - अह᳓म्
+- देव-यज्य᳓या (समासस्य पा॰ ६.१.२२३)
 - मिथुने᳓न
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - भूयासम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -1412,9 +1434,8 @@ Thou art winning, thou art the winner, may I win.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/04_anuyAjAnumantraNAdi/08_ghRtavanta~N_kulAyinam.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/04_anuyAjAnumantraNAdi/08_ghRtavanta~N_kulAyinam.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 May the bundle bestow increase of wealth,  
@@ -1458,7 +1479,6 @@ A thousandfold, strong.
 किंच वेदो भवान्मह्यं रायस्पोषं धनं पुष्टिं ददाति। कीदृशं रायस्पोषं, घृतवन्तं घृतादिभोजनसाधनसमृद्धम्। कुलायिनं निवासहेतुबहुगृहोपेतम्। सहस्रिणं सहस्रलक्षादिसंख्योपेतम्। वाजिनं भोज्यान्नसमृद्धम्।
 </details>
 </details>
-
 </div>
 </details>
 </div>

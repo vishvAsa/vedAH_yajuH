@@ -66,12 +66,14 @@ Do thou swell for Indra.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अँशुः᳓-अँशुः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - देव (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - सोम
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - प्यायताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- एकधन-वि᳓दे
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - तु᳓भ्यम् (ङयि च पा॰ ६.१.२१२)
 - इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
@@ -318,6 +320,7 @@ Be right to the proclaimers of right.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - ऋत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- ऋतवादि᳓-भ्यः
 </details>
 </details>
 
@@ -421,6 +424,7 @@ that body of thine be in me.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अ᳓ग्ने
+- व्रत-पते (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - त्व᳓म्
 - व्रता᳓नाम्
 - व्रत᳓-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
@@ -490,6 +494,7 @@ Together, O lord of vows, be the vows of us two that keep vows.
 
 - सह᳓ (एवादीनामन्तः फि॰ ४.१४)
 - नौ (अनुदात्तम्, पा॰ ८.१.२०)
+- व्रत-पते (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - व्रति᳓नोः
 - व्रता᳓नि
 </details>
@@ -638,9 +643,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/11_upasadAhutyantam/02_yA_te.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/11_upasadAhutyantam/02_yA_te.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 That form of thine, O Agni, which rests in iron  
@@ -740,7 +744,6 @@ That noblest body which is thine, O Agni, laid in the lowest deep, encased in ir
 'या ते अग्ने' इति ।
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/2_somayAgArambhaH/11_upasadAhutyantam/03_rajAshayA.md">
@@ -763,9 +766,8 @@ That noblest body which is thine, O Agni, laid in the lowest deep, encased in ir
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/11_upasadAhutyantam/03_rajAshayA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/11_upasadAhutyantam/03_rajAshayA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 That form of thine, O Agni, which rests in silver  
@@ -840,7 +842,6 @@ That noblest body which is thine, O Agni, laid in the lowest deep, encased in ir
 बलेन त्वेषं दीप्तं वचः "अपावधीत् । हे अग्ने, हरिते शेत इति 'हरिशया । 'हरिशया तनूः वर्षिष्ठा' इत्य् आदि । समानार्थम् ॥८॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/2_somayAgArambhaH/11_upasadAhutyantam/04_harAshayA.md">
@@ -863,9 +864,8 @@ That noblest body which is thine, O Agni, laid in the lowest deep, encased in ir
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/11_upasadAhutyantam/04_harAshayA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/11_upasadAhutyantam/04_harAshayA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 That form of thine, O Agni, which rests in gold  
@@ -957,7 +957,6 @@ That noblest body which is thine, O Agni, laid in the lowest deep, encased in ir
 अन्यत् [[सर्व|सर्वं]] पूर्ववद् व्याख्येयम् ॥८॥
 </details>
 </details>
-
 </div>
 
 इति द्वितीये एकादशोनुवाकः

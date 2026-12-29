@@ -143,6 +143,7 @@ Offering to the gods, I seize thee with the noose of sacred order.
 
 - ऋत᳓स्य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- देव-हविः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - पा᳓शेन
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - रभे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -237,7 +238,9 @@ For the waters thee, for the plants thee, I sprinkle.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अत्-भ्यः᳓
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- ओ᳓षधि-भ्यः
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - उक्षामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -331,6 +334,7 @@ Ye divine waters, make it palatable, a very palatable offering for the gods.
 
 - स्वात्त᳓म्
 - चित् (अनुदात्तम्, पा॰ ८.१.१८)
+- स᳓-देवम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१, सहस्य सः पा॰ ६.३.८२)
 - हव्य᳓म्
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - देवीः
@@ -396,6 +400,7 @@ Let thy breath be united with the wind,
 
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
+- प्र-अनः᳓ (समासस्य पा॰ ६.१.२२३)
 - वायु᳓ना
 - गच्छताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -485,6 +490,7 @@ the lord of the sacrifice with his prayer.
 
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - यज्ञ᳓-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
+- आ-शि᳓षा (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -577,6 +583,8 @@ Ye wealthy ones, do ye kindly resort to the lord of the sacrifice.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - रे᳓वतीः (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- यज्ञ᳓-पतिम् (पत्यावैश्वर्ये पा॰ ६.२.१८)
+- प्रिय-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - विशत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -603,9 +611,8 @@ Ye wealthy ones, do ye kindly resort to the lord of the sacrifice.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/06/30_uror_antarixAt_sajUr.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/06/30_uror_antarixAt_sajUr.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Meeting with heavenly Wind, from air's mid-region. Be thou united with this offering's body.
@@ -689,7 +696,6 @@ be united with its body
 किञ्च - अस्य पशोस्तन्वा शरीरेण सम्भव संयुजस्व । देवभूयस्याप्यस्य पशोश्शरीरं मा हिंसीः ।
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -720,6 +726,7 @@ make the sacrifice of the lord of the sacrifice most successful.
 - व᳓र्षीयः (ईयसुन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - व᳓र्षीयसि (ईयसुन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - यज्ञे᳓ (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- यज्ञ᳓-पतिम् (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - धाः
 </details>
 
@@ -818,7 +825,7 @@ Homage to thee, O extended one.
 
 - न᳓मः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
-- आ᳓-तान (गतिरनन्तरः पा॰ ६.२.४९)
+- आ-तान (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -877,6 +884,7 @@ with increase of wealth.
 - कुल्या᳓म्
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - सह᳓ (एवादीनामन्तः फि॰ ४.१४)
+- प्र-ज᳓या (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - सह᳓ (एवादीनामन्तः फि॰ ४.१४)
 - रायः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - पो᳓षेण (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -914,9 +922,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/08_pashu-vishasanAdi/03_Apo_devIsh.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/08_pashu-vishasanAdi/03_Apo_devIsh.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 O ye waters, goddesses, purifying and pure, do ye bring the gods;  
@@ -963,7 +970,6 @@ may we, pure and served (by you), be servers upon you.
 यद्वा - ऊहतेरनुदात्तेतः प्राप्तिकर्मणो लोटि पूर्ववच्छपो लुक् । यद्वा - देवान्प्राति ऊढ्वं यथेमं पशुं देवा भुञ्जते तथा ऊढ्वं यतध्वमिति यावत् । अत्र देवानित्यत्र नकारस्य संहितायां 'आतोऽटि नित्यं' इति रुत्वम्, 'अत्रानुनासिकः पूर्वस्य तु वा' इत्यनुनासिकः, 'अनुनासिकात्परोनुस्वारः' । वयमपि युष्माभिः परिविष्टास्सर्वतोनुप्रविष्टाः अत एव शुद्धाः युष्मदवेक्षणादियोग्याः वः युष्माकं परिवेष्टारः सर्वतः परिवेष्टारो भूयास्म अवेक्षणादिना । 'गतिरनन्तरः' इति परिशब्दे पूर्वपदप्रकृतिस्वरत्वम् । परिवेष्टृशब्दे कृदुत्तरपदप्रकृतिस्वरत्वम् ॥
 </details>
 </details>
-
 </div>
 
 इति तृतीये अष्टमोनुवाकः ॥  

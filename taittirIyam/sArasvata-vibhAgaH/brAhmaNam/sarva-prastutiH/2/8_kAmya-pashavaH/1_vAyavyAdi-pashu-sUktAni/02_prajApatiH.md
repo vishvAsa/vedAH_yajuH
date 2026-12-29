@@ -1779,9 +1779,8 @@ Pradschāpati, kein anderer als du nur hält alle diese Wesen hier umschlungen, 
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH/02_rayINAm_patiy.N.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH/02_rayINAm_patiy.N.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 र॒यी॒णाम् पतिय्ँ॑ यज॒तम् बृ॒हन्त॑म् ।  
@@ -1827,7 +1826,6 @@ The lord of riches, the worshipful, the great, the most manly in this contest fo
 Prajāpati, the firstborn of truth, let us worship; may the god speak for us!
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1851,9 +1849,8 @@ Prajāpati, the firstborn of truth, let us worship; may the god speak for us!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH/03_prajApate_tvan.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH/03_prajApate_tvan.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 प्रजा॑पते॒ त्वन्नि॑धि॒पाᳶ पु॑रा॒णः ।  
@@ -1900,7 +1897,6 @@ O Prajāpati, you are the ancient guardian of treasure, father of the gods, bege
 lord of the whole world, highest protector, enjoy our oblation, O god, at the invocation!
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1924,9 +1920,8 @@ lord of the whole world, highest protector, enjoy our oblation, O god, at the in
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH/04_taveme_lokApH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH/04_taveme_lokApH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 तवे॒मे लो॒काᳶ प्र॒दिशो॒ दिश॑श्च ॥ 3 ॥  
@@ -1974,7 +1969,6 @@ Yours are these worlds, the intermediate directions and the directions, the dist
 O Prajāpati, creator of the all, rich in life, accept this our oblation, O god!
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2031,7 +2025,7 @@ may he untie for us the navel \[source\] of increase of wealth!
 - सु-वी᳓र्यम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यत् यतोऽनावः पा॰ ६.१.२१३), *TS*-14/19, *RV*-57/75, *AV*-4/7, *VS-M*-3/4, *VS-K*-0/1, *KS*-0/2, *MS*-10/12)
 - राय᳓स्-पो᳓षम् (*TK*-2, *KS*-5/12, *MS*-10/34)
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-379, *RV*-952, *TK*-7, *AV*-458, *VS-M*-142, *VS-K*-122, *KS*-61, *MS*-469)
-- ष्यतु
+- ष्यतु (उत्तरपद-खण्डः — पूर्वपदेन सह समासः)
 - ना᳓भिम् (*TS*-9/25, *RV*-11/35, *TK*-0/1, *AV*-6/24, *VS-M*-7/26, *VS-K*-7/22, *KS*-3/6, *MS*-6/31)
 - अस्मे᳓ (*TS*-31/104, *RV*-211/335, *TK*-0/4, *AV*-14/167, *VS-M*-28/70, *VS-K*-31/63, *KS*-9/24, *MS*-25/86)
 </details>
@@ -2063,9 +2057,8 @@ may he untie for us the navel \[source\] of increase of wealth!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH/06_yo_rAya.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/1_vAyavyAdi-pashu-sUktAni/02_prajApatiH/06_yo_rAya.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 यो रा॒य ईशे॑ शतदा॒य उ॒क्थ्यः॑ ।   
@@ -2111,5 +2104,4 @@ Who rules over wealth, hundred-granting, worthy of praise, who is the protector 
 Prajāpati, the firstborn of truth, possessing a thousand abodes, may he enjoy our oblation!
 </details>
 </details>
-
 </div>

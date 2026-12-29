@@ -926,9 +926,8 @@ _______
 धर्ता᳓ कृष्टीना᳓म् उत᳓ म᳓ध्य इद्धः᳓ ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/001/06_agnirhotA_nyasIdadyajIyAnupasthe.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/001/06_agnirhotA_nyasIdadyajIyAnupasthe.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -1365,7 +1364,6 @@ Agni sass nieder als der beste Opfrer im Schooss der Mutter, an dem duft'gem Ort
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जसा मातारूपी अग्नी वायूत स्थित असून विद्युतरूपाने सर्वांना सुख देतो, तसाच धार्मिक विद्वान सर्वांना आनंद देतो. ॥ ६ ॥
 </details>
 </details>
-
 </div>
 
 _______
@@ -2019,6 +2017,7 @@ ródasī ← ródasī- (nominal stem)
 
 - स्तन᳓यन्
 - इव (अनुदात्तम्, पा॰ ८.१.१८)
+- सम्-अञ्ज᳓न्न् (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
@@ -2079,7 +2078,7 @@ ródasī ← ródasī- (nominal stem)
 - द्यौः᳓ (*MS*-48/308, *TS*-37/270, *RV*-102/854, *TB*-25/119, *TK*-1/15, *AV*-62/340, *SB-M*-112/353, *SB-K*-107/342, *VS-M*-32/167, *VS-K*-30/179)
 - क्षा᳓मा (*TS*-2/10, *RV*-2/7, *TB*-0/1, *AV*-1/2, *SB-M*-1, *SB-K*-3, *VS-M*-4, *VS-K*-4)
 - रः᳓ (*TK*-1, *SB-M*-1)
-- रिहत् (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- रिहत् (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - वीरु᳓धः (*MS*-6/7, *TS*-9/10, *RV*-7/11, *TK*-1, *AV*-18/45, *SB-M*-2, *SB-K*-2, *VS-M*-5, *VS-K*-4/5)
 - सम्-अञ्ज᳓न् (*MS*-5, *TS*-1, *RV*-4, *TB*-5, *AV*-2, *SB-M*-1, *SB-K*-1, *VS-M*-8, *VS-K*-10)
 - सद्यः᳓ (*MS*-10, *TS*-11, *RV*-78, *TB*-10, *AV*-21, *SB-M*-9, *SB-K*-8, *VS-M*-9, *VS-K*-8)
@@ -2997,9 +2996,8 @@ _______
 अ᳓ग्ने का᳓माय येमिरे+++(←यम्)+++ ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/043/18_tubhyaM_tA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/043/18_tubhyaM_tA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -3372,7 +3370,6 @@ Dir, dem begehrten, streben zu die Angesessnen weit und breit, O Agni, bester An
 पदार्थान्वयभाषाः -  हे अग्ने ! सः त्वम्। विप्राय=मेधाविने जनाय। पुनः। दाशुषे=विज्ञानादिदानशीलाय च। सहस्रिणं= सहस्रसंख्याकमपरिमितम्। रयिं=जनम्। वीरवतीम्= वीरपुत्रपौत्रादिसमेताम्। इषमन्नञ्च। देहि ॥१५॥
 </details>
 </details>
-
 </div>
 
 _______
@@ -4598,9 +4595,8 @@ _______
 प᳓रा य᳓क्ष्मँ सुवामि ते ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/14_kAmyeShTiyAjyApuronuvAkyAH/04_AyuShTe_vishvato.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/14_kAmyeShTiyAjyApuronuvAkyAH/04_AyuShTe_vishvato.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 May he give thee life on every side,  
@@ -4665,7 +4661,6 @@ I drive away the disease from thee.
 हे यजमान ते तुभ्यं वरेण्यः श्रेष्ठोऽयमग्निर्विश्वत आयुर्दधत्संपूर्णमायुर्दधातु । अपमृत्युना गृहीतोऽपि ते प्राणः पुनरस्यानुग्रहेणाऽऽयाति त्वद्देहे समागच्छतु । ते तव यक्ष्मं व्याधिं परासुवामि विनाशयामि ।
 </details>
 </details>
-
 </div>
 
 ##  आयुष्मद्यागः
@@ -4824,9 +4819,8 @@ _______
 अ᳓ग्ने ज᳓नामि सुष्टुति᳓म् ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/043/02_asmai_te.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/043/02_asmai_te.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -5079,7 +5073,6 @@ Drum dir, dem gern empfangenden, o Wesenkenner, rüstiger, O Agni, zeug' ich Lob
 पदार्थान्वयभाषाः -  हे नासत्या=नासत्यौ। अश्विना=अश्विनौ। ! अत्रिः=अत्रः= त्राणरहितः। विप्रः=मेधावी। गीर्भिः=स्ववचनैः। यथा। वां=युवाम्। सोमपीतये। अजोहवीत्=आह्वयति। तथा अन्येऽपि युवाम्। आह्वयन्तु। येन। समे। अन्यके=अन्ये। नभन्ताम्=नश्यन्तु ॥५॥
 </details>
 </details>
-
 </div>
 
 _______
@@ -8577,9 +8570,8 @@ _______
 रा᳓जेव **जेर्** अवृके᳓, **क्षेष्य्** अन्तः᳓ ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/004/04_vadmA_hi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/004/04_vadmA_hi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -9024,7 +9016,6 @@ Denn Sänger bist, o Sohn, du, Tischgenosse; nach seiner Weise schuf die Bahn si
 भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. हे माणसांनो, जे विद्वान लोक आहेत त्यांनी ईश्वराप्रमाणे भेदभावरहित व धर्ममार्गात स्थित राहून परमेश्वराचे भजन करावे. ॥ ४ ॥
 </details>
 </details>
-
 </div>
 
 ## पवमानयागः

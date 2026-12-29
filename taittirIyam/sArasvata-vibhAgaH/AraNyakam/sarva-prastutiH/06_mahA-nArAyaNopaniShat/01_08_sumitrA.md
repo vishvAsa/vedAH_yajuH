@@ -45,10 +45,10 @@ May the waters and the plants be good friends to us;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- सु-मित्राः᳓
+- सु-मित्राः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२, *TS*-1/2, *RV*-1/7, *TB*-1, *KS*-1, *MS*-1)
 - नः (अनुदात्तम्, पा॰ ८.१.२१, *TS*-587, *RV*-2404, *TB*-117, *TK*-10, *AV*-1015, *VS-M*-440, *VS-K*-368, *KS*-117, *MS*-431)
-- आ᳓पः
-- ओ᳓षधयः
+- आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-98/107, *RV*-151, *TB*-77, *TK*-6, *AV*-141, *VS-M*-51, *VS-K*-36, *KS*-18, *MS*-112/122)
+- ओ᳓षधयः (प्रातिपदिकस्वरः पा॰ ३.१.४, *TS*-63/153, *RV*-3/65, *TB*-33/69, *TK*-0/1, *AV*-26/98, *VS-M*-21/49, *VS-K*-15/42, *KS*-11/26, *MS*-65/147)
 - सन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-24, *RV*-60, *TB*-7, *AV*-62, *VS-M*-23, *VS-K*-21, *KS*-2, *MS*-15)
 </details>
 
@@ -94,15 +94,15 @@ may they become bad friends to them, who hate us and whom we hate.
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- दुर्-मित्राः᳓
-- त᳓स्मै
+- दुर्-मित्राः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९, *TS*-1, *RV*-0/3, *TB*-1, *KS*-1, *MS*-1)
+- त᳓स्मै (प्रातिपदिकस्वरः पा॰ ३.१.४, *TS*-128, *RV*-58, *TB*-31, *TK*-5, *AV*-84, *VS-M*-33, *VS-K*-31, *KS*-17, *MS*-70)
 - भूयासुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *TB*-1, *MS*-3)
-- यः᳓
-- अस्मा᳓न्
+- यः᳓ (प्रत्ययस्वरः पा॰ ३.१.३, *TS*-687, *RV*-1038, *TB*-485/491, *TK*-123, *AV*-928, *VS-M*-145, *VS-K*-109, *KS*-156, *MS*-766)
+- अस्मा᳓न् (फिषोऽन्त उदात्तः फि॰ १.१, *TS*-46/104, *RV*-93/335, *TB*-14/31, *TK*-2/4, *AV*-119/167, *VS-M*-32/70, *VS-K*-23/63, *KS*-9/24, *MS*-38/86)
 - द्वे᳓ष्टि (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-31, *RV*-3, *TB*-8, *AV*-56, *VS-M*-22, *VS-K*-9, *KS*-4, *MS*-28)
-- य᳓म्
+- य᳓म् (प्रत्ययस्वरः पा॰ ३.१.३, *TS*-164, *RV*-269, *TB*-50, *TK*-1, *AV*-176, *VS-M*-63, *VS-K*-33, *KS*-25, *MS*-162)
 - च (अनुदात्तम्, पा॰ ८.१.१८, *TS*-1411, *RV*-1096, *TB*-484, *TK*-145, *AV*-1417, *VS-M*-920, *VS-K*-671, *KS*-658, *MS*-1531)
-- वय᳓म्
+- वय᳓म् (प्रत्ययस्वरः पा॰ ३.१.३, *TS*-88/89, *RV*-297/310, *TB*-39, *TK*-6, *AV*-196/197, *VS-M*-67/69, *VS-K*-52/54, *KS*-18, *MS*-83/84)
 - द्विष्मः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-30, *RV*-2, *TB*-4, *AV*-57, *VS-M*-27, *VS-K*-11, *KS*-14, *MS*-37)
 </details>
 
@@ -191,8 +191,8 @@ salutation to Indra
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- न᳓मः
-- इ᳓न्द्राय
+- न᳓मः (धातुस्वरः पा॰ ६.१.१६२, *TS*-291, *RV*-49/50, *TB*-49, *TK*-3, *AV*-230/231, *VS-M*-235, *VS-K*-146, *KS*-262, *MS*-237/247)
+- इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-141/491, *RV*-210/1345, *TB*-50/308, *TK*-0/8, *AV*-40/607, *VS-M*-104/390, *VS-K*-78/352, *KS*-29/109, *MS*-156/617)
 </details>
 </details>
 
@@ -215,8 +215,8 @@ salutation to Varuna
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- न᳓मः
-- व᳓रुणाय
+- न᳓मः (धातुस्वरः पा॰ ६.१.१६२, *TS*-291, *RV*-49/50, *TB*-49, *TK*-3, *AV*-230/231, *VS-M*-235, *VS-K*-146, *KS*-262, *MS*-237/247)
+- व᳓रुणाय (उनर्वन्नन्तानाम् फि॰ २.९, *TS*-15/117, *RV*-33/308, *TB*-9/73, *TK*-0/1, *AV*-7/113, *VS-M*-10/84, *VS-K*-9/79, *KS*-3/52, *MS*-15/194)
 </details>
 </details>
 
@@ -311,9 +311,8 @@ ______________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/11_yadapA~N_krUray.N.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/11_yadapA~N_krUray.N.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 What is cruel, impure and peaceless of the waters; may that go away.
@@ -348,7 +347,6 @@ What is cruel, impure and peaceless of the waters; may that go away.
 अपां संबन्धि यत्क्रूरं रूपं मरणकारणमावर्तादिकं यच्चामेध्यं निष्ठीवनादिदुष्टं यदप्यशान्तं वातश्लेष्मादिजनकं तत्सर्वमस्मान्निमज्जनप्रदेशादपगच्छतु।
 </details>
 </details>
-
 </div>
 
 ______________
@@ -391,9 +389,8 @@ ______________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/14_atyAshanAd_atIpAnAd.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/14_atyAshanAd_atIpAnAd.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May Varuna take away by his hand whatever sin I have done by eating much, drinking much, taking gifts cruelly;
@@ -432,7 +429,6 @@ May Varuna take away by his hand whatever sin I have done by eating much, drinki
 देवपितृमनुष्यादियज्ञमतीत्य भुक्तमत्याशनम्, देवर्षिपितृतर्पणमतीत्य पीतमुदकमतीपानम्, अशास्त्रवर्ती यः पुमांस्तस्माद्यो धनप्रतिग्रहः, एतैरत्य- शनातिपानदुष्प्रतिग्रहैः संपादितं यत्पापं मे मदीयं तत्सर्वं वरुणो राजा जलस्वामी स्वकीयेन पाणिनाऽपनयतु। ततः पापरहितः सोऽहं रजोगुणरहितः संसारकारणराद्वेषादिदोषान्निर्मुक्तोऽत एवानुष्ठास्यमानपापरहितः स्वर्गस्योपरिभागमारुह्य ब्रह्मणा हिरण्यगर्भेण समानभोक्तृत्वं गच्छेद्गच्छेयम्।
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः (स्वराः पूर्याः)" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/16_so-ham_apApo.md">
@@ -448,9 +444,8 @@ May Varuna take away by his hand whatever sin I have done by eating much, drinki
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/16_so-ham_apApo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/16_so-ham_apApo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 may that I, becoming sinless, without dust, free, free from the fault, ascending the back of the heaven go to the eternal Brahman.
@@ -482,7 +477,6 @@ may that I, becoming sinless, without dust, free, free from the fault, ascending
 सोऽहं त्वया अपमृष्टपापः पापैरनभिभवनीयः विरजः विरजा आणवादिसमस्तमलरहितः । छान्दसो लिङ्गव्यत्ययः । निर्युक्तः विमुक्तसंसारबन्धः । मुक्तकिल्बिषः विगळितसर्वपाशः । ततः नाकस्य सर्वदा विद्यमानसुखस्य । स्थानं पृष्ठम् उच्छ्रितप्रदेशं परमाकाशम् आरुह्य ततो गच्छेयम् । पुरुषव्यत्ययः । ब्रह्मणा परेण विश्वातीतेन समानलोकतां समानावकाशतां गच्छेयं गन्तुमर्होऽस्मि सञ्जातः ॥
 </details>
 </details>
-
 </div>
 
 _________________
@@ -522,9 +516,8 @@ _________________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/075/05_imaM_me.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/075/05_imaM_me.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - नद्यः
@@ -855,5 +848,4 @@ Empfangt mein Loblied, Çutudri, Sarasvati, o Ganga du und Jamuna, Paruschni auc
 - निषादः
 </details>
 </details>
-
 </div>

@@ -28,9 +28,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/07_AshvinagrahaH/02_prAtaryujau_vi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/07_AshvinagrahaH/02_prAtaryujau_vi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Ye that yoke early be unloosed  
@@ -67,7 +66,6 @@ To drink this Soma.
 हे **अश्विनौ** यौ युवां **प्रातर्-युजौ** प्रातर्-योक्तारौ तौ **विमुच्येथाम्** यजमानान्तरैर् विमुक्तौ भवतं अन्य-यजमानान् विहाय इहास्मिन्कर्मण्य् आगच्छतम् । किमर्थम् ? - **अस्य सोमस्य पीतये** पानाय । 'क्तिच्कौ च संज्ञायाम्' इति क्तिच्, पानविशेषस्य संज्ञात्वात् ॥
 </details>
 </details>
-
 </div>
 
 _______
@@ -144,6 +142,7 @@ to the Aśvins thee!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अश्वि᳓-भ्याम्
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 </details>
 </details>
@@ -184,6 +183,7 @@ This is thy birthplace; to the Aśvins thee!
 - एषः᳓
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - यो᳓निः
+- अश्वि᳓-भ्याम्
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 </details>
 </details>

@@ -54,9 +54,8 @@ May we propagate, O Rudra, through offspring!
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/50_pari_no.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/16/50_pari_no.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 May Rudra's missile turn aside and spare us, the great wrath of the impetuous One avoid us. Turn, Bounteous God, thy strong bow from our princes, and be thou gracious to our seed and offspring.
@@ -285,7 +284,6 @@ Unstring your stiff [bows] away from our patrons; O bountiful one, be gracious t
 भावार्थभाषाः -  राजपुरुषांचा पुरुषार्थ असा असावा की, त्यांनी प्रजेचे रक्षण करावे, दुष्टांचा नाश करावा, धर्मयुक्त श्रेष्ठ वैद्यांनी सर्वांचे आरोग्य व स्वातंत्र्यता सुरक्षित राहील असा प्रयत्न करावा आणि सर्वांना सुखी करावे.
 </details>
 </details>
-
 </div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/02/033/11_stuhi_shrutaM.md">
@@ -696,8 +694,8 @@ May we, rich in heroes,
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- मी᳓ढुः
-- टम्
+- मी᳓ढुः (प्रातिपदिकस्वरः पा॰ ३.१.४)
+- टम् (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - आः᳓ (*RV*-1, *VS-M*-1, *VS-K*-1, *KS*-1, *MS*-7)
 - हन् (*RV*-5, *TK*-1, *KS*-2, *MS*-1)
 - बिभर्षि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-8, *AV*-7)

@@ -200,7 +200,7 @@ When these are drawn,
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
 - आ᳓र्ति (पादादावनिघातः पा॰ ८.१.२८; पा॰ ६.४.७१, *TS*-52, *TK*-10, *AV*-3, *KS*-2, *MS*-21)
-- मा᳓र्च्छेयुः
+- मा᳓र्च्छेयुः (प्रातिपदिकस्वरः पा॰ ३.१.४)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -305,7 +305,7 @@ even so they connect the two wings of the year to the central day;
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
 - ना᳓र्तिम् (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *MS*-6)
-- आ᳓र्च्छन्
+- आ᳓र्च्छन् (धातुस्वरः पा॰ ६.१.१६२)
 - ति (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *VS-K*-1, *KS*-1, *MS*-8)
 </details>
 

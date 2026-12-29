@@ -93,6 +93,7 @@ Thou art the impeller.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उप-वीः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -654,9 +655,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/05/03_bhavataM_naH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/05/03_bhavataM_naH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Be ye for us one-minded, be one-thoughted, free from spot and stain. Harm not the sacrifice, harm not the sacrifice's lord. Be kind to us this day, Omniscient Ones!
@@ -882,7 +882,6 @@ be auspicious to us today!
 भावार्थभाषाः -  माणसांनी विद्येचा प्रचार, प्रसार करण्यासाठी अध्ययन, अध्यापन व चांगले आचरण सोडता कामा नये. कारण हेच सर्वोत्तम कर्म आहे.
 </details>
 </details>
-
 </div>
 
 _______
@@ -907,9 +906,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/07_pashUpAkaraNam/03_agnAv_agnish.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/07_pashUpAkaraNam/03_agnAv_agnish.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The fire moveth entering into the fire,  
@@ -957,7 +955,6 @@ Do thou not spoil the share of the gods.
 यद्वा - ब्रह्म बृहत् इदमाज्यं जुहोमि । 'तृतीया च होश्छन्दसि' इति तृतीया । त्वं च तथा हुतस्सन् देवानां भागधेयं भागं मिथुया मा कः मिथ्या मा कः मा कार्षीः; मिथ्याकरर्ण स्तेयम् । 'मन्त्रे घस' इत्यादिना च्लेर्लुक् । 'भागरूपनामभ्यो धेयः' इति स्वार्थे धेयप्रत्ययः । यद्वा - मिथःकरणं मिधुयाकरणं परस्परसङ्करो भागानां, यथा वायव्यमिन्द्राय प्रदीयते, तथा ऐन्द्रं वायव इति, तथा मा कार्षीः । 'अव्ययादाप्सुपः' इति लुकं बाधित्वा 'सुपां सुलुक्' इत्यादिना विभक्तेर्याजादेशः ॥
 </details>
 </details>
-
 </div>
 
 इति तृतीये सप्तमोनुवाकः ॥  

@@ -985,7 +985,7 @@ vindate ← √vid- 1 (root)
 - आसते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-6, *RV*-28, *TK*-1, *AV*-22, *MS*-3)
 - श्रत्-धा᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-2/5, *RV*-9/17, *TK*-2/13, *AV*-1, *VS-M*-3/5, *VS-K*-3/5, *KS*-1/2, *MS*-5/9)
 - हृदय्य᳙या (यत् तित्स्वरितम् पा॰ ६.१.१८५, *RV*-1)
-- अ᳓कूत्या
+- अ᳓कूत्या (नञ्तत्पुरुषे पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - श्रत्-ध᳓या (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-1/5, *RV*-5/17, *TK*-1/13, *AV*-0/1, *VS-M*-1/5, *VS-K*-1/5, *KS*-0/2, *MS*-0/9)
 - हूयते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-6, *KS*-2, *MS*-10)
 - हविः᳓ (*TS*-39/95, *RV*-67/166, *TK*-1/16, *AV*-46/116, *VS-M*-32/86, *VS-K*-25/77, *KS*-16/37, *MS*-79/167)
@@ -1466,9 +1466,8 @@ Den Glauben rufen Morgens wir, den Glauben in der Mittagszeit Den Glauben, wenn 
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_15-20_shraddhayA/07_shraddhA_devAnadhi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_15-20_shraddhayA/07_shraddhA_devAnadhi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 O Faith, inspire faith in me here!  
@@ -1508,5 +1507,4 @@ we magnify with an oblation.
 इयं श्रद्धा देवी देवानधिवस्ते देवेष्वधिवसति । विश्वं सर्वमिदं जगत् श्रद्धामयं, इच्छाविश्वासव्यतिरेकेण कस्यापि व्यवहारस्याभावात् । कामस्य मातरं काम्यमानफलस्योत्पादिका श्रद्धां देवीं अनेन हविषा वर्धयामसि अभिवृद्धां संतुष्टां कुर्मः ॥
 </details>
 </details>
-
 </div>

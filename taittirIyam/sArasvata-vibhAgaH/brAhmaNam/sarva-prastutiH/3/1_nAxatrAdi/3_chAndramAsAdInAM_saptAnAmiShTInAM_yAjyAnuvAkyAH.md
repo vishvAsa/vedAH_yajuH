@@ -598,9 +598,8 @@ Immer wieder neu wird er geboren, als der Tage Banner geht er den Morgenröthen 
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/2/4/14_kAmyeShTiyAjyApuronuvAkyAH/23_yam_AdityA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/2/4/14_kAmyeShTiyAjyApuronuvAkyAH/23_yam_AdityA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The drop which the Adityas make to swell,  
@@ -646,7 +645,6 @@ The guardians of the world make us to swell.
 यमंशुं रश्मिं आत्मीयरश्मिभूतं सोमम् आदित्या आप्याययन्ति वर्धयन्ति, यं च सोममक्षितमविच्छिन्नं सर्वेष्वपि पर्वसु अक्षितयोऽक्षीणाः पित्रादयः पिबन्ति, तेन सोमेन सह राजा देवराजः वरुणश्च बृहस्मतिश्चाप्याययन्तु इममक्षीणं यजमानं वर्धयन्तु भुवनस्य भूतजातस्य गोपाः प्रवृत्तिप्रदाः ॥
 </details>
 </details>
-
 </div>
 
 ## अहोरात्रे
@@ -693,7 +691,7 @@ may those two lunar mansions come to our call!
 - वि᳓-रूपे (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२, *TS*-3/8, *RV*-7/14, *AV*-4/10, *VS-M*-3/5, *VS-K*-4, *KS*-0/2, *MS*-0/3)
 - स᳓मनसा (*TS*-3/13, *RV*-7/15, *VS-M*-2/14, *VS-K*-3/12, *KS*-0/1, *MS*-1/14)
 - सम् (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१, *RV*-1, *TK*-28, *AV*-1, *VS-K*-2, *KS*-51, *MS*-207)
-- व्य᳓य्
+- व्य᳓य् (एकाच् उदात्तम् पा॰ ६.१.१५८)
 - अन्ती (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - सम्-आन᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९, *AV*-1, *VS-M*-0/1)
 - त᳓न्तुम् (उणा॰ १.६९ तुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-5/13, *RV*-15/22, *TK*-0/1, *AV*-8/14, *VS-M*-3/5, *VS-K*-3/8, *KS*-0/1, *MS*-1/11)
@@ -703,7 +701,7 @@ may those two lunar mansions come to our call!
 - ते (अनुदात्तम्, पा॰ ८.१.२२, *TS*-541, *RV*-1280, *TK*-35, *AV*-1022, *VS-M*-391, *VS-K*-300, *KS*-163, *MS*-513)
 - वि-भू᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-2/6, *RV*-0/25, *TK*-1, *AV*-3/9, *VS-M*-4/5, *VS-K*-1/2, *KS*-0/2, *MS*-4/9)
 - प्र-भू᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-1/3, *RV*-0/8, *TK*-1, *AV*-2/3, *VS-M*-1/2, *VS-K*-0/1, *KS*-0/1, *MS*-4/6)
-- अनुभू᳓
+- अनुभू᳓ (प्रत्ययस्वरः पा॰ ३.१.३)
 - विश्व᳓तः (तसिल् लिति पा॰ ६.१.१९३, *TS*-24, *RV*-65, *TK*-1, *AV*-24, *VS-M*-16, *VS-K*-16, *KS*-1, *MS*-14)
 - हुवे (*TS*-18, *RV*-44, *AV*-18, *VS-M*-2, *VS-K*-2, *KS*-1, *MS*-7)
 - ते᳓ (*TS*-451, *RV*-282, *TK*-12, *AV*-224, *VS-M*-118, *VS-K*-83, *KS*-76, *MS*-389)
@@ -783,7 +781,7 @@ increasing day and night with oblation,
 - अ᳓ति (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-75, *RV*-189, *TK*-9, *AV*-103, *KS*-13, *MS*-136)
 - पाप्मा᳓नम् (*TS*-22/49, *TK*-10/11, *AV*-3/23, *VS-M*-2/7, *VS-K*-2/3, *KS*-2/3, *MS*-20/65)
 - अ᳓ति (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-75, *RV*-189, *TK*-9, *AV*-103, *KS*-13, *MS*-136)
-- मुक्त्या
+- मुक्त्या (उत्तरपद-खण्डः — पूर्वपदेन सह समासः)
 - गमेम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-9, *VS-M*-1, *VS-K*-1)
 </details>
 
@@ -1080,7 +1078,7 @@ rising together with them, the radiant lunar mansion.
 - वत् (*KS*-1, *MS*-2)
 - सनि᳓म् (*TS*-4/7, *RV*-14/37, *AV*-1/2, *VS-M*-2, *VS-K*-1/2, *MS*-3/4)
 - पुष्टि (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-12, *RV*-12, *TK*-2, *AV*-6, *VS-M*-3, *VS-K*-4, *KS*-5, *MS*-27)
-- दा᳓म्
+- दा᳓म् (प्रत्ययस्वरः पा॰ ३.१.३)
 - वीर᳓वत्तमम् (तमप् पित् अनुदात्तः पा॰ ३.१.४, *TS*-2, *RV*-1)
 </details>
 
@@ -5322,9 +5320,8 @@ Impel us to purpose, to skill; may he prolong our lifespans.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/1/26_havyavAhamabhimAtiShAham_rakhShohaNampRtanAsu.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/1/26_havyavAhamabhimAtiShAham_rakhShohaNampRtanAsu.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 ह॒व्य॒वाह॑मभिमाति॒षाह॑म् ।   
@@ -5376,7 +5373,6 @@ luminous, shining, full of bounty, Agni the maker of good sacrifice, let us invo
 Favor that well-offered [rite], O Agni,
 </details>
 </details>
-
 </div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/1/29_sviShTamagne_abhi.md">
@@ -5392,9 +5388,8 @@ Favor that well-offered [rite], O Agni,
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/1/29_sviShTamagne_abhi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/1/29_sviShTamagne_abhi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 overcome all hostiles, O god;  
@@ -5412,7 +5407,7 @@ grant us luminous, unaging \[life\]!
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- स्वि᳙ष्टम्
+- स्वि᳙ष्टम् (उदात्तस्वरितयोर्यणः स्वरितोऽनुदात्तस्य पा॰ ८.२.४)
 - अग्ने (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-219, *RV*-588, *TK*-13, *AV*-143, *VS-M*-112, *VS-K*-112, *KS*-66, *MS*-183)
 - अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३, *TS*-345, *RV*-754, *TK*-15, *AV*-270, *VS-M*-97, *VS-K*-108, *KS*-42, *MS*-312)
 - त᳓त् (*TS*-687, *RV*-552, *TK*-43, *AV*-391, *VS-M*-119, *VS-K*-88, *KS*-124, *MS*-1095)
@@ -5441,5 +5436,4 @@ grant us luminous, unaging \[life\]!
 10स्विष्टमग्न इति ॥ हे! आग्ने! स्विष्टं सम्यगिष्टं तत् अभिपृणाहि आभिमुख्येन पूरय पालय वा । 'सेर्ह्यपिच्च' इत्यस्य 'वा छन्दसि' इति बाधितत्वात् ङित्त्वाभावः । हे! देव! विश्वाः पृतनाः संग्रामान् अभिष्य आभिमुख्येनान्तं गमय । स्यतेः लोटि हिलोपे 'विभाषा' इति निघाताभावः । अस्मभ्यं च उरुं विशिष्टं प्रसिद्धं पन्थां पन्थानं मार्गं प्रदिशन् ददत् विभाहि विशेषेण संदीप्यस्व । किं च ज्योतिष्मत् उज्ज्वलं लोकपूजितं अजरं अजय्यं आयुः अस्मज्जीवितं वा अस्मभ्यं धेहि देहि ॥
 </details>
 </details>
-
 </div>

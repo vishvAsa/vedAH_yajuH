@@ -53,7 +53,7 @@ May the oblation consecrated with svāhā reach the gods.
 - प᳓र्वाणि (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-2/5, *RV*-2/9, *AV*-4/10, *VS-M*-0/2, *VS-K*-0/2, *MS*-0/1)
 - प्र-तिर᳓न् (समासस्य पा॰ ६.१.२२३, *RV*-3, *KS*-1, *MS*-1)
 - एति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-152, *RV*-120, *TK*-20, *AV*-43, *KS*-14, *MS*-131)
-- कल्प᳓यन्
+- कल्प᳓यन् (प्रत्ययस्वरः पा॰ ३.१.३ / ६.२.१३९)
 - स्वा᳓हाकृता (*TS*-2, *RV*-0/1, *VS-M*-2, *VS-K*-2)
 - अ᳓हु (नब्विषयस्यानिसन्तस्य फि॰ २.३, *TS*-0/1, *AV*-0/1, *KS*-1)
 - तिरेत् (*TS*-1)
@@ -114,12 +114,12 @@ May the oblation consecrated with svāhā reach the gods.
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-1105, *RV*-2810, *TK*-33, *AV*-1042, *VS-M*-464, *VS-K*-399, *KS*-205, *MS*-1134)
-- श्रावितम्
+- श्रावितम् (उत्तरपद-खण्डः — पूर्वपदेन सह समासः)
 - अत्या᳓ (*MS*-14/15)
-- श्रावितम्
+- श्रावितम् (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - व᳓षट्-कृतम् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२, *TS*-2, *RV*-3/5, *AV*-2, *VS-M*-2, *VS-K*-1, *KS*-1, *MS*-1/2)
 - अति (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१, *TK*-3, *KS*-6, *MS*-71)
-- अ᳓नूक्तम्
+- अ᳓नूक्तम् (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - च (अनुदात्तम्, पा॰ ८.१.१८, *TS*-1411, *RV*-1096, *TK*-145, *AV*-1417, *VS-M*-920, *VS-K*-671, *KS*-658, *MS*-1531)
 - यज्ञे᳓ (*TS*-43/840, *RV*-27/448, *TK*-0/21, *AV*-20/231, *VS-M*-14/223, *VS-K*-13/182, *KS*-6/126, *MS*-41/881)
 - अ᳓ति-रिक्तम् (गतिरनन्तरः पा॰ ६.२.४९, *TS*-11/20, *TK*-2, *AV*-0/1, *KS*-4, *MS*-8/13)
@@ -131,7 +131,7 @@ May the oblation consecrated with svāhā reach the gods.
 - प᳓र्वाणि (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-2/5, *RV*-2/9, *AV*-4/10, *VS-M*-0/2, *VS-K*-0/2, *MS*-0/1)
 - प्र-तिर᳓न् (समासस्य पा॰ ६.१.२२३, *RV*-3, *KS*-1, *MS*-1)
 - एति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-152, *RV*-120, *TK*-20, *AV*-43, *KS*-14, *MS*-131)
-- कल्प᳓यन्
+- कल्प᳓यन् (प्रत्ययस्वरः पा॰ ३.१.३ / ६.२.१३९)
 - स्वा᳓हाकृता (*TS*-2, *RV*-0/1, *VS-M*-2, *VS-K*-2)
 - अ᳓हु (नब्विषयस्यानिसन्तस्य फि॰ २.३, *TS*-0/1, *AV*-0/1, *KS*-1)
 - तिरेत् (*TS*-1)
@@ -224,9 +224,8 @@ My work is extended; that indeed is extended again.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/110/01_tataM_me.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/110/01_tataM_me.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ऋभवः
@@ -623,7 +622,6 @@ Gespannt war mein Gewebe, wieder spann' ich es zu preisen euch, ertönt der süs
 भावार्थभाषाः -  या मंत्रात लुप्तोपमालंकार आहे. जसा संपूर्ण रत्नांनी भरलेला सागर दिव्य गुणांनी युक्त असतो तसेच धार्मिक शिकवण देणाऱ्यांनी माणसांमध्ये सत्य कर्म व उत्तम बुद्धीचा प्रचार करून दिव्य गुणांना प्रकट करावे. ॥ १ ॥
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ उद्वयन्तमसस्परि</summary>
@@ -756,9 +754,8 @@ You to us, O Agni; So you to us, O Agni;
 तिरो᳓ मृत्यु᳓न् **दधताम्** प᳓र्वतेन ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/11/17_imanjIvebhyapH_paridhindadhAmi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/7_achChidra-prAyashchittAdi/11/17_imanjIvebhyapH_paridhindadhAmi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 You, O Agni, are Ayās; O Prajāpati;  
@@ -825,7 +822,6 @@ I put this enclosure for the living ones; may none of us obtain only his half li
 इमम् अश्मानं जीवेभ्यो जीवानाम् अर्थे परिधिं परिधान-हेतुं दधामि स्थापयामि। नो ऽस्माकं मध्ये ऽपरो यः को ऽप्य् एतम् अर्धम् आयुषो भागं मानुगान् मानुगच्छतु। किंतु पुरूचीः विस्तृतिं गताः शरदः संवत्सरान् शतं जीवन्तु। पर्वतेन पर्वत-सदृशेन पाषाणेन मृत्युं तिरो दध्महे तिरो-भूतं कुर्मः।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -909,7 +905,7 @@ To success, svāhā! To full success, svāhā!
 - निः᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-292, *RV*-113, *TK*-12, *AV*-144, *VS-M*-21, *VS-K*-16, *KS*-46, *MS*-287)
 - कृत्यै (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-3)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
-- दौ᳓रार्ध्यै
+- दौ᳓रार्ध्यै (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - दै᳓वीभ्यस् (*TS*-0/32, *RV*-0/34, *AV*-0/16, *VS-M*-0/26, *VS-K*-0/21, *KS*-0/4, *MS*-0/33)
 - तनू᳓भ्यः (*TS*-0/52, *RV*-1/54, *AV*-2/27, *VS-M*-0/26, *VS-K*-0/32, *KS*-0/26, *MS*-1/61)
@@ -1798,7 +1794,7 @@ Swell, O lord of bay steeds, increasing;
 - अ᳓सि (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.१.१८६, *TS*-22, *RV*-79, *TK*-6, *AV*-41, *VS-M*-20, *VS-K*-22, *KS*-8, *MS*-22)
 - भूयिष्ठ (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-3, *RV*-4, *TK*-5, *KS*-1, *MS*-1)
 - भाः᳓ (*TS*-9, *RV*-9, *TK*-3, *AV*-1, *VS-M*-2, *VS-K*-3, *MS*-4)
-- अजः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- अजः (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - अ᳓ध (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-8, *RV*-195, *TK*-1, *AV*-39, *VS-M*-11, *VS-K*-13, *KS*-1, *MS*-6)
 - ते (अनुदात्तम्, पा॰ ८.१.२२, *TS*-541, *RV*-1280, *TK*-35, *AV*-1022, *VS-M*-391, *VS-K*-300, *KS*-163, *MS*-513)
 - स्याम (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-28, *RV*-113, *TK*-5, *AV*-47, *VS-M*-21, *VS-K*-16, *KS*-5, *MS*-16)
@@ -1865,7 +1861,7 @@ that is done mistakenly in the sacrifice,
 - त्व᳓म् (*TS*-158/224, *RV*-678/980, *TK*-5/7, *AV*-335/457, *VS-M*-111/166, *VS-K*-77/133, *KS*-30/50, *MS*-166/222)
 - हि᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-456, *RV*-662, *TK*-6, *AV*-155, *VS-M*-48, *VS-K*-41, *KS*-58, *MS*-694)
 - वे᳓त्थ (हि च पा॰ ८.१.३४; पा॰ ६.१.१८६, *RV*-3, *TK*-2, *AV*-5, *VS-M*-1, *MS*-1)
-- यथातथ᳓म्
+- यथातथ᳓म् (फिषोऽन्त उदात्तः फि॰ १.१)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1924,7 +1920,7 @@ man is proportionate to the sacrifice.
 - त्व᳓म् (*TS*-158/224, *RV*-678/980, *TK*-5/7, *AV*-335/457, *VS-M*-111/166, *VS-K*-77/133, *KS*-30/50, *MS*-166/222)
 - हि᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-456, *RV*-662, *TK*-6, *AV*-155, *VS-M*-48, *VS-K*-41, *KS*-58, *MS*-694)
 - वे᳓त्थ (हि च पा॰ ८.१.३४; पा॰ ६.१.१८६, *RV*-3, *TK*-2, *AV*-5, *VS-M*-1, *MS*-1)
-- यथातथ᳓म्
+- यथातथ᳓म् (फिषोऽन्त उदात्तः फि॰ १.१)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1956,9 +1952,8 @@ man is proportionate to the sacrifice.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/002/05_yatpAkatrA_manasA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/002/05_yatpAkatrA_manasA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -2300,7 +2295,6 @@ Wenn Sterbliche, im Geiste schwach an Einsicht in Thorheit nicht des Gottesdiens
 पदार्थान्वयभाषाः -  (पाकत्रा-मनसा) पक्तव्येनार्थादविपक्वेन “पाकः पक्तव्यः” [निरु० ६।१२] “देव....द्वितीयासप्तम्योर्बहुलम्” [अष्टा० ५।४।५६] बहुलग्रहणात् तृतीयायां वा प्रत्ययः, मनसा (दीनदक्षाः) क्षीणज्ञानबलाः (मर्त्यासः) मनुष्याः (यज्ञस्य न मन्वते) यज्ञं भुवनज्येष्ठं द्युमण्डलम् “यज्ञो वै भुवनज्येष्ठः” [कौ० २५।११] “यज्ञो वै भुवनम्” [तै० ३।३।७।५] द्वितीयार्थे षष्ठी व्यत्ययेन, न खलु जानन्ति (यत्-होता-क्रतुवित्-अग्निः-तत्-विजानन्) यत् ग्रहीता स्वाश्रये स्थापयिता, क्रियावन्तं ग्रहादिकं स्वाश्रये लब्धा प्रापयिता महान्-अग्निः-सूर्यो विज्ञायमानः, “कर्मणि कर्त्तृप्रत्ययः” (यजिष्ठः) अतिशयेन सर्वैः सह सङ्गतः (ऋतुशः-देवान् यजाति) कालशो यथाकालं ग्रहान् तद्गत्यां सङ्गमयति संयोजयति ॥५॥
 </details>
 </details>
-
 </div>
 
 <details><summary>विनियोगसङ्ग्रहः</summary>

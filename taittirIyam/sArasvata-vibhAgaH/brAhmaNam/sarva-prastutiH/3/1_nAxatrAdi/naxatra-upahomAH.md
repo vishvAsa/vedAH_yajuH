@@ -28,9 +28,8 @@ title = "नक्षत्रोपहोमाः"
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/02_agnaye_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/02_agnaye_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Agni, svāhā! To the Kṛttikās, svāhā!  
@@ -63,9 +62,9 @@ To Cupuṇīkā, svāhā!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - दुला᳓यै (*TS*-0/1)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
-- नितत्न्यै᳓
+- नितत्न्यै᳓ (फिषोऽन्त उदात्तः फि॰ १.१)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
-- अभ्रय᳓न्त्यै
+- अभ्रय᳓न्त्यै (प्रत्ययस्वरः पा॰ ३.१.३ / ६.२.१३९)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - मेघ᳓यन्त्यै (*TS*-0/1, *MS*-0/1)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
@@ -75,7 +74,6 @@ To Cupuṇīkā, svāhā!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## रोहिणी - प्रजापतिः
@@ -89,9 +87,8 @@ To Cupuṇīkā, svāhā!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/03_prajApataye_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/03_prajApataye_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Prajāpati, svāhā! To Rohiṇī, svāhā! To the shining one, svāhā! To offspring, svāhā!
@@ -106,7 +103,7 @@ To Prajāpati, svāhā! To Rohiṇī, svāhā! To the shining one, svāhā! To o
 
 - प्रजा᳓-पतये (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१, *TS*-27/307, *RV*-0/5, *TK*-12/46, *AV*-0/76, *VS-M*-14/44, *VS-K*-12/38, *KS*-3/44, *MS*-19/285)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
-- रोहिण्यै᳓
+- रोहिण्यै᳓ (णिनि प्रत्ययस्वरः पा॰ ३.१.३)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - रो᳓चमानायै (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४, *TS*-0/1, *RV*-0/12, *TK*-0/3, *AV*-0/6, *MS*-0/5)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
@@ -114,7 +111,6 @@ To Prajāpati, svāhā! To Rohiṇī, svāhā! To the shining one, svāhā! To o
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## मृगशीर्षम् - सोमः
@@ -173,9 +169,8 @@ To kingship, svāhā! To victory, svāhā!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/05_rudrAya_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/05_rudrAya_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Rudra, svāhā! To Ārdrā, svāhā!  
@@ -202,7 +197,6 @@ To the swelling one, svāhā! To domestic animals, svāhā!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## पुनर्वसू - अदितिः
@@ -217,9 +211,8 @@ To the swelling one, svāhā! To domestic animals, svāhā!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/06_adityai_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/06_adityai_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Aditi, svāhā! To the Punarvasus, svāhā! To prosperity, svāhā! To procreation, svāhā!
@@ -244,7 +237,6 @@ To Aditi, svāhā! To the Punarvasus, svāhā! To prosperity, svāhā! To procre
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## तिष्यम् / पुष्यम् - बृहस्पतिः
@@ -258,9 +250,8 @@ To Aditi, svāhā! To the Punarvasus, svāhā! To prosperity, svāhā! To procre
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/07_bRhaspataye_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/07_bRhaspataye_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Bṛhaspati, svāhā! To Tiṣya, svāhā!  
@@ -282,7 +273,6 @@ To spiritual preeminence, svāhā!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## आश्रेषाः - सर्पाः
@@ -297,9 +287,8 @@ To spiritual preeminence, svāhā!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/08_sarpebhyas_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/08_sarpebhyas_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the serpents, svāhā! To the Śreṣās, svāhā!  
@@ -317,15 +306,14 @@ To the biting serpents, svāhā!
 
 - सर्पे᳓भ्यः (*TS*-4/18, *RV*-0/1, *AV*-1/13, *VS-M*-4/8, *VS-K*-4/7, *KS*-0/2, *MS*-3/15)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
-- अश्र
+- अश्र (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - ईषा᳓भ्यः (*RV*-0/3, *AV*-0/1, *KS*-0/1, *MS*-0/1)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - दन्दशू᳓क (*TS*-2, *VS-M*-1, *VS-K*-1, *MS*-2)
-- इभ्यः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- इभ्यः (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## मघाः - पितरः
@@ -341,9 +329,8 @@ To the biting serpents, svāhā!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/09_pitRbhyas_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/09_pitRbhyas_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the fathers, svāhā! To the Maghās, svāhā! To the sinless ones, svāhā! To the disease-free ones, svāhā! To the unhindered ones, svāhā!
@@ -360,18 +347,17 @@ To the fathers, svāhā! To the Maghās, svāhā! To the sinless ones, svāhā! 
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - मघा᳓भ्यः (*TS*-0/1, *RV*-0/35, *AV*-0/5, *VS-M*-0/2, *VS-K*-0/2, *KS*-0/1, *MS*-0/1)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
-- अनघ᳓
+- अनघ᳓ (फिषोऽन्त उदात्तः फि॰ १.१)
 - आभ्यः (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२, *TS*-2, *RV*-2, *AV*-4, *VS-M*-1, *VS-K*-1, *KS*-1, *MS*-8)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - अगत् (*AV*-1, *KS*-1)
-- आ᳓भ्यः
+- आ᳓भ्यः (धातुस्वरः पा॰ ६.१.१६२)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - अरुन्धती᳓ (*AV*-1/2)
-- भ्यः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- भ्यः (उत्तरपद-खण्डः — पूर्वपदेन सह समासः)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## पूर्व-फल्गुन्यः  - अर्यमा
@@ -386,9 +372,8 @@ To the fathers, svāhā! To the Maghās, svāhā! To the sinless ones, svāhā! 
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/10_aryamNe_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/10_aryamNe_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Aryaman svāhā! To the Phalgunīs svāhā!  
@@ -410,7 +395,6 @@ To domestic animals svāhā!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## उत्तर-फल्गुन्यः - भगः
@@ -424,9 +408,8 @@ To domestic animals svāhā!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/11_bhagAya_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/11_bhagAya_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Bhaga svāhā! To the Phalgunīs svāhā!  
@@ -448,7 +431,6 @@ To preeminence svāhā!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## हस्तः - सविता
@@ -464,9 +446,8 @@ To preeminence svāhā!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/12_savitre_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/12_savitre_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Savitṛ svāhā! To Hasta svāhā! To the giver svāhā! To the bestower svāhā! To the dispenser svāhā! To the receiver svāhā!
@@ -491,11 +472,10 @@ To Savitṛ svāhā! To Hasta svāhā! To the giver svāhā! To the bestower sv�
 - य᳓च्छते (शतृ पा॰ ३.१.४ / ६.१.१९७, *RV*-0/1, *KS*-1, *MS*-1)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - प्रति (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१, *TK*-2, *AV*-1, *VS-K*-1, *KS*-19, *MS*-45)
-- गृभ्णते᳓
+- गृभ्णते᳓ (फिषोऽन्त उदात्तः फि॰ १.१)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## चित्रा - त्वष्टा
@@ -510,9 +490,8 @@ To Savitṛ svāhā! To Hasta svāhā! To the giver svāhā! To the bestower sv�
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/13_tvaShTre_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/13_tvaShTre_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Tvaṣṭṛ svāhā! To Citrā svāhā!  
@@ -530,14 +509,13 @@ To the manifold svāhā! To offspring svāhā!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - चित्रा᳓यै (*TS*-0/23, *RV*-0/135, *TK*-0/3, *AV*-0/17, *VS-M*-0/15, *VS-K*-0/14, *KS*-0/5, *MS*-0/45)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
-- चै᳓त्र
+- चै᳓त्र (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - आय (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-47, *RV*-30, *TK*-1, *AV*-7, *VS-M*-4, *VS-K*-3, *KS*-3, *MS*-2)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - प्र-जा᳓यै (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९, *TS*-12/463, *RV*-9/70, *TK*-0/13, *AV*-9/164, *VS-M*-0/68, *VS-K*-0/58, *KS*-0/71, *MS*-0/391)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## निष्ट्या, स्वातिः - वायुः
@@ -553,9 +531,8 @@ To the manifold svāhā! To offspring svāhā!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/14_vAyave_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/14_vAyave_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Vāyu svāhā! To Niṣṭyā svāhā!  
@@ -579,7 +556,6 @@ To free movement svāhā! To victory svāhā!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## विशाखे - इन्द्राग्नी
@@ -594,9 +570,8 @@ To free movement svāhā! To victory svāhā!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/15_indrAgnibhyAM_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/15_indrAgnibhyAM_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Indra and Agni svāhā! To the Viśākhās svāhā!  
@@ -620,7 +595,6 @@ To preeminence svāhā! To victory svāhā!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## पूर्णिमा
@@ -634,9 +608,8 @@ To preeminence svāhā! To victory svāhā!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/16_paurNamAsyai_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/16_paurNamAsyai_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the full-moon day svāhā! To desire svāhā! To attainment svāhā!
@@ -653,11 +626,10 @@ To the full-moon day svāhā! To desire svāhā! To attainment svāhā!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - का᳓माय (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-10/59, *RV*-3/75, *TK*-17/43, *AV*-5/64, *VS-M*-5/20, *VS-K*-4/18, *KS*-9/39, *MS*-14/74)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
-- अ᳓गत्यै
+- अ᳓गत्यै (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## अनूराधाः - मित्रः
@@ -672,9 +644,8 @@ To the full-moon day svāhā! To desire svāhā! To attainment svāhā!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/17_mitrAya_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/17_mitrAya_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Mitra svāhā! To the Anūrādhas svāhā!  
@@ -698,7 +669,6 @@ To friendship svāhā! To victory svāhā!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## ज्येष्ठा - इन्द्रः
@@ -713,9 +683,8 @@ To friendship svāhā! To victory svāhā!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/18_indrAya_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/18_indrAya_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Indra svāhā! To Jyeṣṭhā svāhā! To supremacy svāhā! To victory svāhā!
@@ -739,7 +708,6 @@ To Indra svāhā! To Jyeṣṭhā svāhā! To supremacy svāhā! To victory svā
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## मूलम् - निरृतिः
@@ -753,9 +721,8 @@ To Indra svāhā! To Jyeṣṭhā svāhā! To supremacy svāhā! To victory svā
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/19_prajApataye_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/19_prajApataye_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Prajāpati svāhā! To Mūla svāhā!  
@@ -777,7 +744,6 @@ To offspring svāhā!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## अषाढाः पूर्वाः - आपः
@@ -793,9 +759,8 @@ To offspring svāhā!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/20_adbhyas_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/20_adbhyas_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the Waters svāhā! To the Aṣāḍhās svāhā!  
@@ -822,7 +787,6 @@ To victory svāhā!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## अषाढाः उत्तराः - विश्वे देवाः
@@ -836,9 +800,8 @@ To victory svāhā!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/21_vishvebhyo_devebhyas.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/21_vishvebhyo_devebhyas.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the All-gods svāhā! To the Aṣāḍhās svāhā!  
@@ -858,13 +821,12 @@ To the unconquerable svāhā! To conquest svāhā!
 - अ-षाढा᳓भ्यः (नञ्सुभ्याम् पा॰ ६.२.१७२, *TS*-0/2, *AV*-0/1, *KS*-0/2, *MS*-0/2)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - अनप (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TK*-1)
-- जय्या᳓य
+- जय्या᳓य (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - जि᳓त्यै (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-2, *RV*-0/1, *AV*-0/1, *MS*-7)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## अभिजित्
@@ -878,9 +840,8 @@ To the unconquerable svāhā! To conquest svāhā!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/22_brahmaNe_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/22_brahmaNe_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the brahman svāhā! To Abhijit svāhā!  
@@ -904,7 +865,6 @@ To the world of brahman svāhā! To victory svāhā!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## श्रोणा / श्रवणम् - विष्णुः
@@ -919,9 +879,8 @@ To the world of brahman svāhā! To victory svāhā!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/23_viShNave_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/23_viShNave_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Viṣṇu hail! To Śroṇā hail!  
@@ -945,7 +904,6 @@ To praise hail! To what is heard hail!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## धनिष्ठाः/ श्रविष्ठाः - वसवः
@@ -960,9 +918,8 @@ To praise hail! To what is heard hail!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/24_vasubhyas_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/24_vasubhyas_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the Vasus hail! To the Śraviṣṭhās hail!  
@@ -987,7 +944,6 @@ To the forefront hail! To the attainment hail!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## शतभिषग् - वरुणः
@@ -1001,9 +957,8 @@ To the forefront hail! To the attainment hail!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/25_varuNAya_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/25_varuNAya_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Varuṇa hail! To Śatabhiṣaj hail!  
@@ -1019,13 +974,12 @@ To the healing herbs hail!
 
 - व᳓रुणाय (उनर्वन्नन्तानाम् फि॰ २.९, *TS*-15/117, *RV*-33/308, *TK*-0/1, *AV*-7/113, *VS-M*-10/84, *VS-K*-9/79, *KS*-3/52, *MS*-15/194)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
-- शत᳓भिषजे
+- शत᳓भिषजे (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - भेषजे᳓भ्यः (*TS*-0/26, *RV*-0/21, *TK*-0/1, *AV*-1/52, *VS-M*-0/33, *VS-K*-0/20, *KS*-0/4, *MS*-0/37)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## प्रोष्ठपदाः/ भाद्रपदाः पूर्वाः - अज एकपात्
@@ -1040,9 +994,8 @@ To the healing herbs hail!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/26_ajAyaikapade_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/26_ajAyaikapade_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Aja Ekapād hail! To the Proṣṭhapadas hail!  
@@ -1067,7 +1020,6 @@ To fiery energy hail! To spiritual preeminence hail!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## प्रोष्ठपदाः/ भाद्रपदाः उत्तराः  - अहिर् बिध्नियः
@@ -1082,9 +1034,8 @@ To fiery energy hail! To spiritual preeminence hail!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/27_ahaye_budhniyAya.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/27_ahaye_budhniyAya.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Ahi Budhnya hail! To the Proṣṭhapadas hail!  
@@ -1107,7 +1058,6 @@ To the firm foundation hail!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## रेवती - पूषा
@@ -1121,9 +1071,8 @@ To the firm foundation hail!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/28_pUShNe_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/28_pUShNe_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Pūṣan hail! To Revatī hail!  
@@ -1146,7 +1095,6 @@ To domestic animals hail!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## अश्विनौ
@@ -1160,9 +1108,8 @@ To domestic animals hail!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/29_ashvibhyAM_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/29_ashvibhyAM_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the two Aśvins hail! To the two Aśvayujas hail!  
@@ -1179,7 +1126,7 @@ To hearing hail! To hearing hail!
 - अश्वि᳓भ्याम् (*TS*-6/60, *RV*-6/122, *AV*-2/47, *VS-M*-24/111, *VS-K*-23/101, *KS*-2/26, *MS*-16/96)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - अश्व (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-71, *RV*-98, *AV*-1, *VS-M*-29, *VS-K*-25, *KS*-9, *MS*-2)
-- यु᳓क्
+- यु᳓क् (प्रत्ययस्वरः पा॰ ३.१.३)
 - भ्य (*VS-K*-1, *MS*-1)
 - अम् (*AV*-1)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
@@ -1189,7 +1136,6 @@ To hearing hail! To hearing hail!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## भरणी - यमः
@@ -1204,9 +1150,8 @@ To hearing hail! To hearing hail!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/30_yamAya_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/30_yamAya_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Yama hail! To the Apabharaṇīs hail!  
@@ -1230,7 +1175,6 @@ To sovereignty hail! To conquest hail!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>
 
 ## अमावास्या
@@ -1244,9 +1188,8 @@ To sovereignty hail! To conquest hail!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/31_amAvAsyAyai_svAhA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/31_amAvAsyAyai_svAhA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the new moon day hail! To desire hail! To attainment hail!
@@ -1263,9 +1206,8 @@ To the new moon day hail! To desire hail! To attainment hail!
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 - का᳓माय (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-10/59, *RV*-3/75, *TK*-17/43, *AV*-5/64, *VS-M*-5/20, *VS-K*-4/18, *KS*-9/39, *MS*-14/74)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
-- अ᳓गत्यै
+- अ᳓गत्यै (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-875, *RV*-19, *TK*-98, *AV*-171, *VS-M*-591, *VS-K*-480, *KS*-113, *MS*-519)
 </details>
 </details>
-
 </div>

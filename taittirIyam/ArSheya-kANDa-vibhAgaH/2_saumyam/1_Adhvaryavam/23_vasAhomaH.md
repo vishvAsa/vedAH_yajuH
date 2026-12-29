@@ -57,9 +57,12 @@ hail!
 - म᳓नसा
 - म᳓नः
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- प्र-अने᳓न (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- प्र-अनः᳓ (समासस्य पा॰ ६.१.२२३)
 - जु᳓ष्टम् (जुष्टार्पिते च छन्दसि पा॰ ६.१.२०९)
 - देवे᳓भ्यः (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - हव्य᳓म्
+- घृत᳓-वत् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
@@ -103,9 +106,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/10_vasAhomaH/02_aindrapH_prANo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/10_vasAhomaH/02_aindrapH_prANo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 May Indra's expiration be set in every limb;  
@@ -159,7 +161,6 @@ O god Tvastr, let mind be united for thee,
 एतद् उक्तं भवति, यद् विकर्तने पश्वङ्गं विच्छिन्नम् अवशिष्टं तत्सर्वं त्वया आर्द्रतया एकीकार्यम् इति । एवं हि कृत्स्नेन पशुना यागः कृतो भवति । 'प्रसमुपोदः पादपूरणे' इति समो द्विर्वचनम् । 'अनुदात्तं च' इति द्वितीयस्यानुदात्तत्वम् ।
 </details>
 </details>
-
 </div>
 
 ________
@@ -176,9 +177,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/10_vasAhomaH/03_viShurUpA_yat.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/10_vasAhomaH/03_viShurUpA_yat.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 When ye that are various become of one form;  
@@ -234,7 +234,6 @@ And thy father and mother rejoice.
 तदेवाह - **अवसे** रक्षणाय तव चात्मनश् च । तृप्त्यर्थं वा, अवतिर्हि तृप्तौ च पठ्यते । तस्मादसुन् । 'अनुमतमेवैनं मात्रा पित्रा सुवर्गं लोकं गमयति' ` इति च ब्राह्मणम् । मदि हर्षे दैवादिकः विकरणव्यत्ययेन शप् ॥
 </details>
 </details>
-
 </div>
 
 _______
@@ -422,6 +421,7 @@ Drink ghee, ye drinkers of ghee;
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - घृत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- घृत-पावानः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - पिबत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -456,6 +456,7 @@ drink fat, ye drinkers of fat.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - व᳓साम्
+- वसा-पावानः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - पिबत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -575,6 +576,9 @@ The quarters, the Pradiśes, the Adiśes, the Vidiśes, the Uddiśes.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - दि᳓शः (पा॰ ३.२.५९, प्रत्ययस्वरः पा॰ ३.१.३)
+- प्र-दि᳓शः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पा॰ ३.२.५९, प्रत्ययस्वरः पा॰ ३.१.३))
+- आ-दि᳓शः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पा॰ ३.२.५९, प्रत्ययस्वरः पा॰ ३.१.३))
+- वि-दि᳓शः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पा॰ ३.२.५९, प्रत्ययस्वरः पा॰ ३.१.३))
 </details>
 </details>
 
@@ -602,7 +606,9 @@ Hail to the quarters!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उत्-दि᳓शः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पा॰ ३.२.५९, प्रत्ययस्वरः पा॰ ३.१.३))
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+- दिक्-भ्यः᳓
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -657,6 +663,7 @@ Homage to the quarters.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓मः
+- दिक्-भ्यः᳓
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

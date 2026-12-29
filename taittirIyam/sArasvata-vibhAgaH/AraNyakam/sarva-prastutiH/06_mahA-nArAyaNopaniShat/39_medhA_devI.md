@@ -36,9 +36,8 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/02_medhA_devI.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/02_medhA_devI.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May the intellect, the goddess come to us being pleased; pervading all, auspicious and pleasant-minded. May we, having good sons, being accompanied with you (intellect), though speaking the bad words (not of Vedas) proclaim the great (Brahman), being praised in the assemblies.
@@ -85,7 +84,6 @@ May the intellect, the goddess come to us being pleased; pervading all, auspicio
 ग्रन्थतदर्थयोर्धारणशक्तिर्मेधा, तदभिमानिनी देवी जुषमाणा प्रीयमाणा सती नोऽस्मान्प्रत्यागादाच्छतु। कीदृशी देवी। विश्वमञ्चतीति विश्वाची सर्वावगाहनक्षमेत्यर्थः। अत एव भद्रा कल्याणी। सुमनस्यमाना शोभनं मनोऽस्मदनुग्राहकमिच्छन्ती । हे देवी त्वया जुष्टाऽनुगृहीता वयं दुरुक्ताञ्जुषमाणाः पुरुषार्थानुपयोगिनो वेदबाह्याञ्शब्दान्सेवमाना वेदैकनिष्ठाः सुविराः शोभनपुत्रशिष्यादिरूपा विदथे यज्ञेऽनुष्ठिते सति शुद्धान्तःकरणा भूत्वा बृहद्वदेम परब्रह्मतत्त्वं कथयाम।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -114,9 +112,8 @@ May the intellect, the goddess come to us being pleased; pervading all, auspicio
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/04_tvayA_juShTa.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/04_tvayA_juShTa.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 O goddess, one becomes the seer being accompanied with you; one becomes Brahman and also full of prosperity being accompanied with you; one obtains the wonderful wealth; O Intellect, be accompanied with me taking wealth.
@@ -152,7 +149,7 @@ O goddess, one becomes the seer being accompanied with you; one becomes Brahman 
 - नः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-587, *RV*-2404, *AV*-1005, *SB-K*-533, *VS-K*-111, *KS*-252, *MS*-616)
 - जुषस्व (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-13, *RV*-41, *SB-K*-9, *VS-K*-7, *KS*-10, *MS*-15)
 - द्र᳓विणेन (*AV*-2, प्रातिपदिकम् द्र᳓विण (*MW*))
-- मेधे (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- मेधे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *AV*-1)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -168,7 +165,6 @@ O goddess, one becomes the seer being accompanied with you; one becomes Brahman 
 हे देवि मेधाख्ये त्वया जुष्टः सेवितोऽनुगृहीतः पुरुष ऋषिरतीन्द्रियदर्शी भवति । तथा त्वया जुष्टः पुरुषो ब्रह्मा हिरण्यगर्भो भवति। उतापि च त्वया जुष्टः पुरुष आगतश्रीः प्राप्तसंपद्भवति। अत एव त्वया जुष्टः पुरुषश्चित्रं गवाश्वभूहिरण्यधान्यादिकं विविधं वसु धनं विन्दते लभते। हे मेधे देवि सा तादृशी त्वं नोऽस्मान्द्रविणेन धनेन जुषस्व सेवस्वानुगृहाणेत्यर्थः॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -196,9 +192,8 @@ O goddess, one becomes the seer being accompanied with you; one becomes Brahman 
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/06_medhAM_ma.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/06_medhAM_ma.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May Indra grant us intellect, may the goddess Sarasvati grant us intellect; may Asvines, both gods, having the garland of the lotus-flowers grant us intellect.
@@ -241,7 +236,6 @@ May Indra grant us intellect, may the goddess Sarasvati grant us intellect; may 
 योऽयमिन्द्रो देवो या च सरस्वती देवी यौ च पुष्करस्रजौ पद्ममालायुक्तावुभावश्विनौ देवौ ते सर्वे मे मह्यं मेधां प्रयच्छन्तु॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -269,9 +263,8 @@ May Indra grant us intellect, may the goddess Sarasvati grant us intellect; may 
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/08_apsarAsu_yA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/08_apsarAsu_yA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May that good-perfuming intellect be accompanied with me, which is in the Apsarases as intellect, in the Gandharvas as the mind, which is the divine intellect and which is the manly intellect.
@@ -317,7 +310,6 @@ May that good-perfuming intellect be accompanied with me, which is in the Apsara
 अप्सरासु देवस्त्रीषु या मेधा प्रसिद्धा वर्तते गन्धर्वेषु च देवगायकेषु यन्मनो मेधात्मकमस्ति दैवी हिरण्यगर्भादिदेवेषु स्थिता या मेधा विद्यते मनुष्यजा मनुष्येषु वेदशास्त्रवित्सु या मेधाऽस्ति सा सर्वा सुरभिः शोभनगन्धा सर्वकामदुघा वा भूत्वा मां जुषतां सेवताम्॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -345,9 +337,8 @@ May that good-perfuming intellect be accompanied with me, which is in the Apsara
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/10_A_mAm.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/39-42_medhA_devI/10_A_mAm.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>त्रिभुवनः</summary>
 
 May that intellect be accompanied with me which is good-perfuming, all-formed, gold-coloured, moving, obtainable, full of vigour, pleasing with the milk and of good appearance.
@@ -393,5 +384,4 @@ May that intellect be accompanied with me which is good-perfuming, all-formed, g
 मेधाशक्तिर्मां प्रत्यागच्छत्विति शेषः। कीदृशी मेधा, सुरभिः शोभनगन्धा कामदुधा वा। विश्वरूपा सकलवेदशास्त्रधारणक्षमत्वेन बहुरूपा। हिरव्यवर्णा देवताशरीरे हिरण्यसमानवर्णोपेता। जगती सर्वत्र वर्तमानत्वेन जगदात्मिका। जगम्या पुरुषार्थकामैर्भृशं गन्तुं योग्या। ऊर्जस्वती बलवती पयसा गोक्षीरादिरसेन पिन्वमानाऽस्मान्प्रीणयन्ती। सा तथाविधगुणयुक्ता मेधा सुप्रतीका सुमुखी भूत्वा मां जुषतां सेवताम्॥
 </details>
 </details>
-
 </div>

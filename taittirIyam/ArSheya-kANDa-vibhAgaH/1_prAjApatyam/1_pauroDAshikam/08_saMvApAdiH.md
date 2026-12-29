@@ -130,9 +130,8 @@ ____
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/08_saMvApAdiH/07_sam_Apo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/08_saMvApAdiH/07_sam_Apo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The waters have joined with the waters, the plants with sap.  
@@ -177,7 +176,6 @@ Join ye rich ones with the moving ones, sweet ones with the sweet.
 एतदुक्तं भवति - हे आपः रेवत्यो मधुमत्यश्च यूयं जगतीभिर्मधुमतीभिश्च ओषधीभिस्संसृज्यध्वम्, इति । 'आपो वा ओषधीर्जिन्वन्ति' (तै.ब्रा. 3.2.8) इत्यादि, 'आपो वै रेवतीः' (तै.ब्रा. 3.2.8) इत्यादि च ब्राह्मणम् ॥
 </details>
 </details>
-
 </div>
 
 ____
@@ -220,6 +218,7 @@ From the waters ye are born, be united with the waters.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अत्-भ्यः᳓
 - प᳓रि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - प्र᳓-जाताः (गतिरनन्तरः पा॰ ६.२.४९)
 - स्थ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -256,6 +255,7 @@ be united with the waters.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- अत्-भिः᳓
 - पृच्यध्वम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -380,7 +380,7 @@ For Agni and Soma thee!
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
-- अग्नी᳓षो᳓माभ्यामि᳓त्यग्नी᳓-सो᳓माभ्याम्
+- अग्नी᳓-सो᳓माभ्याम् (देवताद्वन्द्वे च पा॰ ६.२.१४१)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -621,7 +621,9 @@ I The Raksas is obstructed, the evil spirits are obstructed.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- अन्तः᳓-इतम् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - र᳓क्षः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- अन्तः᳓-इताः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - अ᳓रातयः
 </details>
 

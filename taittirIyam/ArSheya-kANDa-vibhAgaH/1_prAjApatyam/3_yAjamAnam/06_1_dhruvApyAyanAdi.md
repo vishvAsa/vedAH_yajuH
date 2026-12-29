@@ -32,9 +32,8 @@ _______
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/05_1_dhruvApyAyanAdi/02_A_pyAyatAn.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/6_aiShTika-yAjamAnAdi/05_1_dhruvApyAyanAdi/02_A_pyAyatAn.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Let the Dhruva swell with ghee,  
@@ -86,7 +85,6 @@ Broad streamed be the earth at this sacrifice.
 यज्ञंयज्ञं प्रति तां तामाहुतिं प्रति देवयद्भ्यो देवान्होतुमिच्छद्भ्य ऋत्विग्भ्यः। पर्याप्तेन घृतेनेयं ध्रुवाऽऽप्यायतां पुनः पुनः पूर्यताम्। ऊधःशब्देन पयःपूर्णस्तनसंघोऽभिधीयते। सूर्याशब्देनोषा आदित्यपत्नी विवक्ष्यते। तत्पत्नीत्वं च नक्षत्रेष्टावाम्नायते – ‘उषा वा अकामयत। प्रियाऽऽदित्यस्य सुभगा स्यामिति’ (ब्रा॰ का॰ ३ प्र॰ १ अ॰ ६) इति। इवशब्दोऽत्राध्याहर्तव्यः। यथा सूर्याया गोरूपधारिण्या ऊधः पयःपूर्णं तथा ध्रुवा घृतेनाऽऽप्यायताम्। किंच, अदित्या वेदिरूपायाः पृथिव्या उपस्थ उत्सङ्गे वर्तमाना सेयं ध्रुवोरूधारा महाधारा पुनः पुनः सिच्यमानाभिराज्यधारामिरुपेताऽत एव पृथिवी विस्तीर्णा सत्यस्मिन्सर्वस्मिन्यज्ञे सम्यगाप्यायताम्। 
 </details>
 </details>
-
 </div>
 
 _______
@@ -133,6 +131,7 @@ Prajapati's is the world called Vibhan.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - प्रजा᳓-पतेः (पत्यावैश्वर्ये पा॰ ६.२.१८)
+- वि-भा᳓न् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - ना᳓म (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - लोकः᳓
 </details>
@@ -570,6 +569,7 @@ in the zenith may the sacrifice, the year, the lord of the sacrifice make (me) b
 - ऊर्ध्वा᳓याम्
 - दिशि᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
 - यज्ञः᳓ (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- सम्-वत्सरः᳓ (मतुप् प्रत्ययस्वरः पा॰ ३.१.३)
 - यज्ञ᳓-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - मार्जयन्ताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

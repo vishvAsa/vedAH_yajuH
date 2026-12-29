@@ -358,9 +358,8 @@ to the All-gods thee!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/12_ukthyagrahaH/02_indrAya_tvA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/4_somAbhiShavAdi/12_ukthyagrahaH/02_indrAya_tvA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 To Indra thee, to him of the Brhat (Saman),  
@@ -404,7 +403,6 @@ To that thee! To Visnu thee!
 **उक्थायुवे** उक्थं शस्त्रं कामयमानाय । 'क्याच्छन्दसि' इत्युप्रत्ययः, 'न च्छन्दस्यपुत्रस्य' इतीत्वाभावः । 'जसादिषु वा वचनम्' इति 'घेर्ङिति' इति गुणाभावः । हे इन्द्र तव बृहत् प्रभूतं यद्वयः अन्नं सोमलक्षणं गृह्यमाणं तस्मै तदर्थं तत्पानार्थं त्वां प्रार्थयामह इति शेषः । विष्णवे व्यापकाय तस्मै वयसे त्वां प्रार्थयामह इति । यद्वा - हे सोम विष्णवे भगवते च त्वां गृह्णामीत्येव शेषः । अत्र विष्णुर्ग्रहणकाल एव देवता । यागकाले तु मित्रावरुणाविन्द्राग्नी च । विष्णुर्हि वृत्रवधे साहाय्यकमिन्द्रस्याचरत् । 'यदेव विष्णुरन्वतिष्ठत जहीति तस्माद्विष्णुमन्वाभजति' इति ब्राह्मणम् । इन्द्रस्य सखा विष्णुः तस्मै तदर्थं तत्प्रीत्यर्थं इन्द्राय त्वां गृह्णामीति ॥
 </details>
 </details>
-
 </div>
 
 _______
@@ -441,6 +439,7 @@ This is thy birthplace; to Indra, eager for praise, thee!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - एष᳓
+- अभिमाति-घ्ने᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 </details>

@@ -608,9 +608,8 @@ Go ye by Agni to the sky bearing the Ukhya in your hands. Reaching the heights o
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/02_kramadhvamagninA_nAkamukhyAnhasteShu.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/02_kramadhvamagninA_nAkamukhyAnhasteShu.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -888,7 +887,6 @@ Go ye by Agni to the sky bearing the Ukhya in your hands. Reaching the heights o
 भावार्थभाषाः -  राजपुरुषांनी विद्वानांबरोबर विचारविनिमय करून आग्नेय अस्त्रे इत्यादींनी शत्रूंसमोर पराक्रम गाजवावा व स्थिर सुख प्राप्त करुन वारंवार चांगले प्रयत्न करावे.
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
@@ -1272,9 +1270,8 @@ who, knowing well, have extended the sacrifice of all-sided stream.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/04_svaryanto_nApexanta.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/04_svaryanto_nApexanta.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1571,7 +1568,6 @@ who, knowing well, have extended the sacrifice of all-sided stream.
 भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. जसा सारथी घोड्यांना चांगल्या प्रकारे प्रशिक्षित करून योग्य मार्गाने योग्य स्थानी तत्काळ पोहोचतो तसे विद्वान नियमबद्ध योगी जितेंद्रिय बनून परमेश्वराची प्राप्ती करून घेतात व आनंद वाढवितात.
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
@@ -1649,9 +1645,8 @@ who, knowing well, have extended the sacrifice of all-sided stream.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/05_chityAm_agni-sthApanAdi-mAruta-homAntam/05_agne_prehi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/05_chityAm_agni-sthApanAdi-mAruta-homAntam/05_agne_prehi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 O Agni, advance, first of worshippers,  
@@ -1768,7 +1763,6 @@ eager to sacrifice, along with the Bhṛgus, let the sacrificers go safely to th
 - **[265_5]** T1 य᳓जमानस्स्व°; so auch Ch und W1, ohne Accent. (T1 य᳓जमानस्स्व°; thus also Ch and W1, without accent.)
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2368,9 +2362,8 @@ you rule over thousandfold wealth; to you as such may we worship for vigor, svā
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/17/71_agne_sahasrAxa.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/17/71_agne_sahasrAxa.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 O Agni, thousand-eyed and hundred-headed, thy breaths are hundred, thy through-breaths a thousand. Thou art the Lord of thousandfold possessions. To thee; for strength, may we present oblation.
@@ -2595,7 +2588,6 @@ you rule over thousandfold wealth; to you as such may we worship for vigor, svā
 भावार्थभाषाः -  जो योगी पुरुष तप, स्वाध्याय व ईश्वर प्रणिधान (धारणा, ध्यान, समाधिरूप, संयम) इत्यादी योगाच्या साधनांनी बल प्राप्त करून घेतो व अनेक प्राण्यांच्या शरीरात प्रवेश करून अनेक मस्तके, नेत्र इत्यादी अवयवांनी पाहण्याची क्रिया करू शकतो. अनेक पदार्थांचा किंवा धनाचा स्वामीही होऊ शकतो त्याचे आपण अवश्य अनुसरण केले पाहिजे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2732,9 +2724,8 @@ with thy brilliance make firm the quarters.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/17/73_AjuhvAnaH_supratIkaH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/17/73_AjuhvAnaH_supratIkaH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Receiving offerings, fair of aspect, eastward be duly seated in thy place, O Agni. In this the more exalted habitation be seated All-Gods and the Sacrificer.
@@ -2853,8 +2844,8 @@ on this higher seat may all the gods and the sacrificer sit down.
 - सध᳓-स्थे (*TS*-16/28, *RV*-24/45, *AV*-10/18, *VS-M*-15/27, *VS-K*-11/20, *KS*-1/3, *MS*-21/29)
 - अ᳓धि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-118, *RV*-310, *TK*-5, *AV*-242, *VS-M*-56, *VS-K*-53, *KS*-30, *MS*-166)
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-274, *RV*-293, *TK*-6, *AV*-294, *VS-M*-114, *VS-K*-80, *KS*-61, *MS*-300)
-- तर्
-- अस्मिन्न्
+- तर् (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
+- अस्मिन्न् (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - वि᳓श्वे (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-84/274, *RV*-186/1116, *TK*-6/123, *AV*-77/352, *VS-M*-56/224, *VS-K*-47/207, *KS*-11/39, *MS*-60/213)
 - देवाः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-28, *RV*-72, *TK*-1, *AV*-43, *VS-M*-19, *VS-K*-19, *KS*-14, *MS*-26)
 - य᳓जमानः (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४, *TS*-174/378, *RV*-10/63, *TK*-0/1, *AV*-4/46, *VS-M*-10/52, *VS-K*-10/55, *KS*-10/35, *MS*-160/336)
@@ -3021,7 +3012,6 @@ on this higher seat may all the gods and the sacrificer sit down.
 भावार्थभाषाः -  जे श्रेष्ठ कर्म करतात व योगाभ्यास करणाऱ्या विद्वानांच्या संगतीत राहून परस्पर प्रेमाने संवाद करतात व सर्वांचा आधार असलेल्या परमेश्वराला प्राप्त करून घेतात ते कृतकृत्य होतात.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -3988,9 +3978,8 @@ Wir huld'gen, Agni, dir in höchster Heimath, mit Liedern dir im untersten Berei
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/17/74_tA_saviturvareNyasya.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/17/74_tA_saviturvareNyasya.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 That wondrous all-mankind-embracing favour of Savitar, choice-worthy, I solicit, Even his which Kanva wont to milk, the mighty, the teeming Cow who yields a thousand milk-streams.
@@ -4195,7 +4184,6 @@ which Kaṇva milked from his abundant, thousand-streaming great cow of milk.
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जसे बुद्धिमान लोक परमेश्वराची विद्या प्राप्त करून उन्नती करतात तसे सामान्य लोकांनीही विद्या व योगवृद्धीसाठी तत्पर राहावे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -4218,9 +4206,8 @@ which Kaṇva milked from his abundant, thousand-streaming great cow of milk.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/03_punar-AdhAna-mantrAH/03_upasthAnam/02_sapta_te.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/5_punarAdheyAdi/03_punar-AdhAna-mantrAH/03_upasthAnam/02_sapta_te.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Seven are thy kindling-sticks, O Agni, seven thy tongues;  
@@ -4286,7 +4273,6 @@ Seven birthplaces with ghee do thou fill.
 तादृशस्त्वं सप्त योनीराहवनीयादि ( द्युत्पति ) स्थानानि घृतेन सर्वतः पूरय।  
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

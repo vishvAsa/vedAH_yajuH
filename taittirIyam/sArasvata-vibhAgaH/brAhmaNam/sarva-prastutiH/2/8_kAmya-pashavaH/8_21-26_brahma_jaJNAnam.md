@@ -418,9 +418,8 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/17_pitA_virAjAm.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/17_pitA_virAjAm.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 The father of luminous bodies, the bull of riches,  
@@ -464,7 +463,6 @@ Brahman generated the gods;
 योऽयं वेन आदित्यः पूर्वमुक्तः सोऽयं विराजां विशेषेण राजमानानां रयीणां धनानां पिता पालयिता, ऋषभः श्रेष्ठः, विश्वरूपः पुर्वाह्णादिषु वसन्तादिषु कालविशेषेषु च बहुरूपः तादृशोऽयमिदमन्तरिक्षमाविवेश प्रतिदिनं प्रविशति । ब्रह्म सन्तं परब्रह्मस्वरूप एव भूत्वाऽवस्थितं ततं आदित्यं ब्रह्मणा मन्त्रेण वर्धयन्तो ब्राह्मणा अर्कैः अर्चनीयैः अभ्यर्चन्ति अभितः पूजयन्ति । तत्र दृष्टान्तः - वत्सं यथा दोग्धुकामाः पुरुषा वत्समुपलालयन्ति एवं फलकामा आदित्यमभ्यर्चन्ति ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -488,9 +486,8 @@ Brahman generated the gods;
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/21_brahma_devAn.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/21_brahma_devAn.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 brahman \[generated\] this whole world;  
@@ -528,7 +525,6 @@ brahman is the Brahmin by himself;
 यज्जगत्कारणं ब्रह्म तदेव देवान् इन्द्रादीन् जनयत् । तथैव तद्ब्रह्मान्यदपि विश्वं सर्वमिदं जगत् अजनयत् । ब्रह्मणः सकाशात् क्षत्त्रं निर्मितं क्षत्त्रियजातिर्निर्मिता । यत्परं ब्रह्म तत् आत्मना स्वस्वरूपेणैव ब्राह्मणः अभवत् । अस्ति हि ब्राह्मणशरीरे परब्रह्मण आविर्भावविशेपः । अत एवाध्यापनादावधिक्रियते ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -552,9 +548,8 @@ brahman is the Brahmin by himself;
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/25_antar_asminn.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/25_antar_asminn.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 within it are these worlds;
@@ -598,7 +593,6 @@ In brahman are the thirty-three gods;
 अस्मिन् ब्रह्मणि अन्तः मध्ये इमे भूरादयो लोकाः अवस्थिताः । तथैव अन्तः मध्ये विश्वं सर्वमिदं जगत्स्थावरजङ्गमरूपमवस्थितम् । तस्मात्कारणाद्ब्रह्मैव भूतानामाकाशादिपञ्चमहाभूतानां प्राणिनां च मध्ये ज्येष्ठं अतिशयेन श्रेष्ठं प्रशस्तं च । तेन तादृशेन ब्रह्मणा को नामान्यः पुरुषः स्पर्धितुमर्हति' तत्समानस्य स्पर्धा युक्ता, न चास्ति कश्चित्समानः । अत एव श्वेताश्वतरशाखायामभिधीयते 'न तत्समश्चाभ्यधिकश्च दृश्यते' इति ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -622,9 +616,8 @@ In brahman are the thirty-three gods;
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/29_brahman_devAs.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/29_brahman_devAs.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 in brahman are Indra and Prajāpati;  
@@ -648,7 +641,7 @@ Let the four fires proceed to the quarters;
 - त्र᳓यस्-त्रिंशत् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१, *TS*-10, *AV*-8, *VS-M*-1, *MS*-8)
 - ब्र᳓ह्मन् (*TS*-9, *RV*-2, *VS-M*-4, *VS-K*-3, *MS*-2)
 - इन्द्र (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-36, *RV*-840, *TK*-6, *AV*-207, *VS-M*-38, *VS-K*-20, *KS*-9, *MS*-35)
-- प्रजापती᳓
+- प्रजापती᳓ (फिषोऽन्त उदात्तः फि॰ १.१)
 - ब्र᳓ह्मन् (*TS*-9, *RV*-2, *VS-M*-4, *VS-K*-3, *MS*-2)
 - ह (अनुदात्तम्, पा॰ ८.१.१८, *TS*-61, *RV*-184, *TK*-115, *AV*-70, *VS-M*-9, *VS-K*-6, *KS*-17, *MS*-168)
 - वि᳓श्वा (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-39/274, *RV*-273/1116, *TK*-2/123, *AV*-80/352, *VS-M*-32/224, *VS-K*-33/207, *KS*-4/39, *MS*-39/213)
@@ -664,7 +657,6 @@ Let the four fires proceed to the quarters;
 हे ब्रह्मन्यथोक्ते ब्रह्मणि त्रयस्त्रिंशद्देवाः 'ये देवा दिव्येकादश स्थ' इति मन्त्रोक्ताः समाहिताः । तथा ब्रह्मन् परब्रह्मण्येव देवस्वामिनाविन्द्रप्रजापती समाहितौ । तया ब्रह्मण्येव विश्वा भूतानि सर्वाणि स्थावरजङ्गमान्यन्तः समाहितानि सम्यगवस्थितानि । तत्र दृष्टान्तो नावीवेति । यथा समुद्रनद्यादितरणवेलायां चेतनाचेतनानि वस्तूनि नौमध्येऽवस्थाप्यन्ते तद्वत् ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -688,9 +680,8 @@ Let the four fires proceed to the quarters;
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/33_chatasra_AshApH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/33_chatasra_AshApH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 knowing \[the way\], let him lead this sacrifice of ours,  
@@ -733,5 +724,4 @@ Brahman becomes the kindling-stick of the oblations.
 यथोक्ते ब्रह्मणि चतस्र आशाः चतुर्विधाः प्राच्यादिदिशः प्रति अग्नय आहवनीयाद्याः प्रचरन्तु प्रकर्षेण वर्तन्ताम् । पूर्वस्यां दिश्याहववनीयः दक्षिणस्यां दिश्यन्वाहार्यपचनः पश्चिमायां दिशि गार्हपत्यः उदीच्यां दिश्याग्नीध्रीयः । तथाविधः सर्वाधारपरमात्मा नः अस्मदीयं इमं यज्ञं प्रजानन् प्रकर्षेणानुसंदधानो नयतु समाप्तिं प्रापयतु । किं कुर्वन्? अजरमविनश्वरं सुवीरं शोभनापत्यहेतुभूतमिदं घृतमाहुतिरूपं पिन्वन् पिबन् । किं बहुना, आहुतीनामस्माभिरनुष्ठीयमानानां ब्रह्म समिद्भवति परब्रह्मैव सम्यक्प्रकाशकं भवति ॥
 </details>
 </details>
-
 </div>

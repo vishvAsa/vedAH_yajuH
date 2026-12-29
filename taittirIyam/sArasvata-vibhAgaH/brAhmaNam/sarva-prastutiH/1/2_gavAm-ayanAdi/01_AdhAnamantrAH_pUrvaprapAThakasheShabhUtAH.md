@@ -59,7 +59,7 @@ may mother earth be peaceful to us in the winning of children.
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- उद्धन्
+- उद्धन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - य᳓मा (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *RV*-0/6, *AV*-0/2, *KS*-0/1, *MS*-1/4)
 - नमस्याः᳓ (*TS*-1/5, *RV*-1/11, *AV*-0/7, *MS*-0/2)
 - अ-मेध्य᳓म् (नञ्सुभ्याम् पा॰ ६.२.१७२, *TS*-12/15, *KS*-4/6, *MS*-19/26)
@@ -72,11 +72,11 @@ may mother earth be peaceful to us in the winning of children.
 - सन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-24, *RV*-60, *AV*-62, *VS-M*-23, *VS-K*-21, *KS*-2, *MS*-15)
 - प्र-दि᳓शः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पा॰ ३.२.५९, प्रत्ययस्वरः पा॰ ३.१.३), *TS*-10, *RV*-11, *AV*-44, *VS-M*-10, *VS-K*-10, *KS*-1, *MS*-5)
 - च᳓तस्रः (*TS*-26, *RV*-13, *TK*-1, *AV*-24, *VS-M*-3, *VS-K*-3, *KS*-5, *MS*-15/18)
-- श᳓त्
+- श᳓त् (प्रत्ययस्वरः पा॰ ३.१.३)
 - नः (अनुदात्तम्, पा॰ ८.१.२१, *TS*-587, *RV*-2404, *TK*-10, *AV*-1015, *VS-M*-440, *VS-K*-368, *KS*-117, *MS*-431)
 - माता᳓ (शतुरनुमो नद्यजादी पा॰ ६.१.१७३, *TS*-17/44, *RV*-63/165, *TK*-2, *AV*-36/77, *VS-M*-12/34, *VS-K*-14/37, *KS*-7/12, *MS*-19/43)
 - पृथिवी᳓ (*TS*-43/106, *RV*-89/156, *TK*-1/6, *AV*-77/155, *VS-M*-20/53, *VS-K*-21/54, *KS*-14/24, *MS*-34/83)
-- तो᳓क-साता
+- तो᳓क-साता (बहुव्रीहौ/तत्पुरुषे पूर्वपदप्रकृतिस्वरः पा॰ ६.२.१–२)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -123,9 +123,8 @@ may mother earth be peaceful to us in the winning of children.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/04_shaM_no.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/04_shaM_no.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - आपः
@@ -549,7 +548,6 @@ Zur Hülfe seien heilvoll uns die Himmelswasser und zum Trunk, Von ihnen ström'
 पदार्थान्वयभाषाः -  (देवीः-आपः) दिव्यगुणवत्यो दृश्यमानाः-स्नानार्हाः पानार्हा आपः (नः) अस्माकं (अभिष्टये) स्नानक्रियायै ‘अभिपूर्वात्ष्टै वेष्टने [भ्वादिः]ततः किः प्रत्ययः’। (पीतये) पानक्रियायै (शं भवन्तु) कल्याणरूपाः कल्याणकारिण्यो भवन्तु,ताः आपः (शंयोः) रोगाणां शमनं भयानां यावनं पृथक्करणं“शमनं च रोगाणां यावनं च भयानाम्” [निरु० ४।२१](../../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009अभिस्रवन्तु) अभितः-उभयतः स्रावयन्तु वाहयन्तु ॥४॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -594,7 +592,7 @@ flowing all around the earth,
 - वैश्वानर᳓स्य (*TS*-7/102, *RV*-3/42, *TK*-0/3, *AV*-6/31, *VS-M*-2/36, *VS-K*-2/32, *KS*-2/16, *MS*-5/107)
 - रूप᳓म् (*TS*-83/144, *RV*-18/37, *TK*-3, *AV*-15/46, *VS-M*-30/43, *VS-K*-26/40, *KS*-2/8, *MS*-76/129)
 - पृथिव्या᳓म् (*TS*-30/108, *RV*-31/139, *TK*-5/6, *AV*-40/92, *VS-M*-30/91, *VS-K*-25/80, *KS*-9/31, *MS*-29/124)
-- परि-स्र᳓सा
+- परि-स्र᳓सा (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - स्योन᳓म् (*TS*-5/13, *RV*-5/8, *AV*-16/36, *VS-M*-6/10, *VS-K*-5/9, *KS*-1/3, *MS*-3/7)
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-1105, *RV*-2810, *TK*-33, *AV*-1042, *VS-M*-464, *VS-K*-399, *KS*-205, *MS*-1134)
 - विशन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-8, *RV*-7, *AV*-7, *VS-M*-3, *VS-K*-3, *KS*-1, *MS*-6)
@@ -740,14 +738,14 @@ When wandering over the earth performing protective acts,
 - त᳓त् (*TS*-687, *RV*-552, *TK*-43, *AV*-391, *VS-M*-119, *VS-K*-88, *KS*-124, *MS*-1095)
 - ते (अनुदात्तम्, पा॰ ८.१.२२, *TS*-541, *RV*-1280, *TK*-35, *AV*-1022, *VS-M*-391, *VS-K*-300, *KS*-163, *MS*-513)
 - नि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-125, *RV*-482, *TK*-2, *AV*-208, *VS-M*-46, *VS-K*-36, *KS*-50, *MS*-158)
-- अकम्
+- अकम् (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - इह᳓ (*TS*-100, *RV*-277, *TK*-1, *AV*-262, *VS-M*-92, *VS-K*-86, *KS*-21, *MS*-79)
 - सम् (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१, *RV*-1, *TK*-28, *AV*-1, *VS-K*-2, *KS*-51, *MS*-207)
 - भ᳓रन्तः (शतृ पा॰ ३.१.४ / ६.१.१९७, *TS*-2/3, *RV*-4/6, *AV*-3/4, *VS-M*-2/3, *VS-K*-1/2, *MS*-1)
-- शत᳓ञ्
+- शत᳓ञ् (सन्दिग्ध-विच्छेदः)
 - जीवेम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *AV*-2, *KS*-2, *MS*-1)
 - शर᳓दः (*TS*-1/4, *RV*-25/26, *AV*-26/28, *VS-M*-8/10, *VS-K*-2/4, *KS*-1/3, *MS*-3/5)
-- स᳓वीराः
+- स᳓वीराः (प्रातिपदिकस्वरः पा॰ ३.१.४)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -805,14 +803,14 @@ Bringing the vigor and the sap of the earth,
 - पृथिव्या᳓ (*TS*-7/108, *RV*-9/139, *TK*-6, *AV*-4/92, *VS-M*-6/91, *VS-K*-10/80, *KS*-10/31, *MS*-20/124)
 - र᳓सम् (*TS*-17/51, *RV*-19/42, *AV*-9/27, *VS-M*-4/14, *VS-K*-3/9, *KS*-0/9, *MS*-26/69)
 - आ-भ᳓रन्तः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (शतृ पा॰ ३.१.४ / ६.१.१९७), *TS*-1, *VS-M*-1, *VS-K*-1, *MS*-1)
-- शत᳓ञ्
+- शत᳓ञ् (सन्दिग्ध-विच्छेदः)
 - जीवेम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *AV*-2, *KS*-2, *MS*-1)
 - शर᳓दः (*TS*-1/4, *RV*-25/26, *AV*-26/28, *VS-M*-8/10, *VS-K*-2/4, *KS*-1/3, *MS*-3/5)
 - पुरूचीः᳓ (*RV*-2, *AV*-5/6, *VS-M*-1, *VS-K*-1)
 - वम्री᳓भिः (*RV*-1)
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-471, *RV*-475, *TK*-67, *AV*-299, *VS-M*-115, *VS-K*-107, *KS*-45, *MS*-299)
 - वित् (*KS*-1, *MS*-11)
-- तङ्
+- तङ् (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - गु᳓हासु (वृषादीनां च पा॰ ६.१.२०३, *TS*-0/5, *RV*-0/54, *AV*-0/21, *VS-M*-0/8, *VS-K*-0/8, *MS*-0/4)
 - श्र (*TK*-1)
 - उत् (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१, *TK*-2, *VS-M*-1, *VS-K*-1, *KS*-18, *MS*-103)
@@ -895,7 +893,7 @@ may there be safe passage for the destruction of hunger.
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-65, *RV*-170, *TK*-2, *AV*-211, *VS-M*-60, *VS-K*-38, *KS*-26, *MS*-82)
 - उ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-723, *RV*-487, *TK*-39, *AV*-248, *VS-M*-68, *VS-K*-60, *KS*-93, *MS*-468)
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-780, *RV*-1193, *TK*-34, *AV*-569, *VS-M*-203, *VS-K*-188, *KS*-142, *MS*-764)
-- भिन्नम्
+- भिन्नम् (उत्तरपद-खण्डः — पूर्वपदेन सह समासः)
 - इ᳓षम् (*TS*-27/35, *RV*-98/171, *AV*-13/17, *VS-M*-16/22, *VS-K*-23/28, *KS*-4/6, *MS*-17/23)
 - ऊ᳓र्जम् (*TS*-73/79, *RV*-36/47, *TK*-1, *AV*-29/32, *VS-M*-21/28, *VS-K*-38/43, *KS*-14/19, *MS*-60/65)
 - प्र-जा᳓भ्यः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-30/463, *RV*-4/70, *TK*-2/13, *AV*-5/164, *VS-M*-13/68, *VS-K*-12/58, *KS*-8/71, *MS*-17/391)
@@ -1236,8 +1234,8 @@ bestowing across, may I cross over misfortune.
 - सम्-भ᳓रन् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (शतृ पा॰ ३.१.४ / ६.१.१९७))
 - उत्तरतः᳓ (*TS*-29, *TK*-3, *AV*-2, *VS-M*-3, *VS-K*-2, *MS*-15)
 - नि-धा᳓य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-1, *RV*-0/1, *VS-M*-1, *VS-K*-1, *KS*-4, *MS*-8/9)
-- अति-प्रय᳓च्छन्
-- दु᳓रितिन्
+- अति-प्रय᳓च्छन् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- दु᳓रितिन् (सन्दिग्ध-विच्छेदः)
 - तर (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-3, *RV*-2, *TK*-2, *AV*-2, *VS-M*-3, *VS-K*-2, *KS*-1, *MS*-3)
 - इयम् (*TK*-1, *AV*-1, *KS*-2, *MS*-2)
 </details>
@@ -1284,7 +1282,7 @@ may we live a hundred autumns with heroes.
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
 - अ᳓श्वः (पादादावनिघातः पा॰ ८.१.२८; पा॰ ६.४.७१, *TS*-39, *RV*-24, *AV*-9, *VS-M*-9, *VS-K*-8, *KS*-6, *MS*-34)
-- रूप᳓ङ्
+- रूप᳓ङ् (सन्दिग्ध-विच्छेदः)
 - कृत्वा᳓ (क्त्वा पा॰ ३.१.३, *TS*-40, *TK*-7, *AV*-43, *VS-M*-4, *VS-K*-3, *KS*-4, *MS*-34)
 - य᳓त् (*TS*-1461, *RV*-1325, *TK*-52, *AV*-725, *VS-M*-158, *VS-K*-128, *KS*-206, *MS*-1754)
 - अश्वत्थे᳓ (*TS*-1/5, *RV*-1/2, *AV*-0/9, *VS-M*-2, *VS-K*-1, *KS*-0/5, *MS*-0/8)
@@ -1296,14 +1294,14 @@ may we live a hundred autumns with heroes.
 - ला᳓य (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *RV*-1, *AV*-1)
 - त᳓त् (*TS*-687, *RV*-552, *TK*-43, *AV*-391, *VS-M*-119, *VS-K*-88, *KS*-124, *MS*-1095)
 - ते (अनुदात्तम्, पा॰ ८.१.२२, *TS*-541, *RV*-1280, *TK*-35, *AV*-1022, *VS-M*-391, *VS-K*-300, *KS*-163, *MS*-513)
-- न्य᳙क्तम्
+- न्य᳙क्तम् (उदात्तस्वरितयोर्यणः स्वरितोऽनुदात्तस्य पा॰ ८.२.४)
 - इह᳓ (*TS*-100, *RV*-277, *TK*-1, *AV*-262, *VS-M*-92, *VS-K*-86, *KS*-21, *MS*-79)
 - सम् (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१, *RV*-1, *TK*-28, *AV*-1, *VS-K*-2, *KS*-51, *MS*-207)
 - भ᳓रन्तः (शतृ पा॰ ३.१.४ / ६.१.१९७, *TS*-2/3, *RV*-4/6, *AV*-3/4, *VS-M*-2/3, *VS-K*-1/2, *MS*-1)
-- शत᳓ञ्
+- शत᳓ञ् (सन्दिग्ध-विच्छेदः)
 - जीवेम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *AV*-2, *KS*-2, *MS*-1)
 - शर᳓दः (*TS*-1/4, *RV*-25/26, *AV*-26/28, *VS-M*-8/10, *VS-K*-2/4, *KS*-1/3, *MS*-3/5)
-- स᳓वीराः
+- स᳓वीराः (प्रातिपदिकस्वरः पा॰ ३.१.४)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1361,7 +1359,7 @@ may we delight in refreshment with increase of wealth.
 - ऊ᳓र्जम् (*TS*-73/79, *RV*-36/47, *TK*-1, *AV*-29/32, *VS-M*-21/28, *VS-K*-38/43, *KS*-14/19, *MS*-60/65)
 - म᳓दन्तः (शतृ पा॰ ३.१.४ / ६.१.१९७, *TS*-2, *RV*-10/12, *AV*-7/8, *VS-M*-3, *VS-K*-3, *MS*-3)
 - राय᳓स्-पो᳓षेण (*TK*-0/2, *KS*-4/12, *MS*-15/34)
-- स᳓मिषा
+- स᳓मिषा (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - मदेम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-4, *RV*-12, *TK*-1, *AV*-6, *VS-M*-2, *VS-K*-1, *MS*-2)
 </details>
 
@@ -1499,7 +1497,7 @@ bringing it together, may I obtain that perceptibly.
 - ब्रह्म-वर्चस᳓म् (समासस्य पा॰ ६.१.२२३, *TS*-58/70, *AV*-1, *VS-M*-0/1, *VS-K*-0/4, *KS*-8/14, *MS*-36/42)
 - त᳓त् (*TS*-687, *RV*-552, *TK*-43, *AV*-391, *VS-M*-119, *VS-K*-88, *KS*-124, *MS*-1095)
 - सम्-भ᳓रन् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (शतृ पा॰ ३.१.४ / ६.१.१९७))
-- स्
+- स् (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - त᳓त् (*TS*-687, *RV*-552, *TK*-43, *AV*-391, *VS-M*-119, *VS-K*-88, *KS*-124, *MS*-1095)
 - अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-497, *RV*-217, *TK*-2, *AV*-114, *VS-M*-42, *VS-K*-38, *KS*-87, *MS*-451)
 - रुन्धीय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -1563,7 +1561,7 @@ I bring
 - सृष्ट᳓स्य (क्तः प्रत्ययस्वरः पा॰ ३.१.३, *TS*-0/14, *RV*-0/9, *TK*-0/1, *AV*-0/5, *KS*-1/10, *MS*-6/44)
 - अग्नेः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३, *TS*-163/1075, *RV*-54/856, *TK*-7/100, *AV*-43/419, *VS-M*-49/324, *VS-K*-44/287, *KS*-21/169, *MS*-184/1168)
 - हेति᳓म् (*TS*-1/22, *RV*-7/17, *AV*-3/28, *VS-M*-1/18, *VS-K*-1/19, *KS*-0/5, *MS*-1/16)
-- अ᳓शमयत्
+- अ᳓शमयत् (धातुस्वरः पा॰ ६.१.१६२)
 - प्रजा᳓-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८, *TS*-172/307, *RV*-5, *TK*-30/46, *AV*-50/76, *VS-M*-23/44, *VS-K*-20/38, *KS*-30/44, *MS*-186/285)
 - ता᳓म् (*TS*-104, *RV*-32, *TK*-3, *AV*-149, *VS-M*-15, *VS-K*-9, *KS*-36, *MS*-171)
 - इमा᳓म् (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१, *TS*-47/323, *RV*-55/436, *TK*-0/5, *AV*-55/352, *VS-M*-10/94, *VS-K*-8/95, *KS*-3/46, *MS*-60/429)
@@ -1709,11 +1707,11 @@ here, O Agni, be endowed with self and endowed with heart!
 - तान् (*TK*-2, *MS*-5)
 - त᳓स्य (*TS*-178, *RV*-88, *TK*-21, *AV*-124, *VS-M*-30, *VS-K*-27, *KS*-58, *MS*-221)
 - हृ᳓दयम् (उशीरादिः आद्युदात्तः फि॰ ३.१८, *TS*-8/12, *RV*-4/14, *TK*-14/25, *AV*-20/39, *VS-M*-4/8, *VS-K*-4/7, *KS*-5/6, *MS*-8/14)
-- आ᳓च्छिन्दञ्
+- आ᳓च्छिन्दञ् (सन्दिग्ध-विच्छेदः)
 - जात-वेदः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-18, *RV*-55, *AV*-54, *VS-M*-10, *VS-K*-9, *KS*-7, *MS*-15)
 - मरु᳓तः (उणा॰ १.९४ उति, प्रत्ययस्वरः पा॰ ३.१.३, *TS*-46, *RV*-134, *TK*-1, *AV*-37, *VS-M*-26, *VS-K*-20, *KS*-9, *MS*-58/60)
 - अद्भिः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१, *TS*-14, *RV*-15, *AV*-6, *KS*-2, *MS*-8)
-- तमय्
+- तमय् (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - इत्वा᳓ (क्त्वा पा॰ ३.१.३, *TS*-1, *VS-M*-1, *VS-K*-1, *KS*-1)
 - एत᳓त् (*TS*-319, *RV*-40, *TK*-12, *AV*-100, *VS-M*-17, *VS-K*-14, *KS*-63, *MS*-866)
 - ते (अनुदात्तम्, पा॰ ८.१.२२, *TS*-541, *RV*-1280, *TK*-35, *AV*-1022, *VS-M*-391, *VS-K*-300, *KS*-163, *MS*-513)
@@ -1721,7 +1719,7 @@ here, O Agni, be endowed with self and endowed with heart!
 - अशनेः᳓ (*AV*-0/2, *MS*-0/1)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-547, *RV*-608, *TK*-14, *AV*-562, *VS-M*-187, *VS-K*-140, *KS*-121, *MS*-595)
 - भरामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-1, *AV*-6, *VS-M*-1, *MS*-1)
-- सा᳓त्माः
+- सा᳓त्माः (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - अग्ने (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-219, *RV*-588, *TK*-13, *AV*-143, *VS-M*-112, *VS-K*-112, *KS*-66, *MS*-183)
 - स᳓हृदयः (*AV*-0/1)
 - भव (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-52, *RV*-67, *AV*-49, *VS-M*-39, *VS-K*-38, *KS*-10, *MS*-49)
@@ -1853,7 +1851,7 @@ for Agni to be engendered.
 
 - अश्वत्था᳓त् (*TS*-0/5, *RV*-0/2, *AV*-1/9, *VS-M*-0/2, *VS-K*-0/1, *KS*-0/5, *MS*-0/8)
 - धव् (*MS*-1)
-- यवाः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- यवाः (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - अहा᳓त् (*TS*-0/162, *RV*-0/198, *TK*-0/30, *AV*-0/254, *VS-M*-0/61, *VS-K*-0/38, *KS*-0/48, *MS*-0/150)
 - धि᳓ (*TS*-0/3, *RV*-0/17, *TK*-1, *AV*-0/2, *VS-M*-0/1, *VS-K*-0/1, *KS*-0/1, *MS*-31/37)
 - जाता᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३, *TS*-1/61, *RV*-1/144, *TK*-1/4, *AV*-8/95, *VS-M*-2/37, *VS-K*-2/34, *KS*-0/5, *MS*-4/48)
@@ -1865,7 +1863,7 @@ for Agni to be engendered.
 - शान्त᳓-योनिम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - शमी-गर्भ᳓म् (समासस्य पा॰ ६.१.२२३)
 - अग्न᳓ये (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३, *TS*-128/1075, *RV*-47/856, *TK*-34/100, *AV*-16/419, *VS-M*-44/324, *VS-K*-35/287, *KS*-42/169, *MS*-125/1168)
-- प्र᳓जनय्
+- प्र᳓जनय् (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - इत् (*TS*-77, *TK*-4, *KS*-6, *MS*-20)
 - अ᳓वे (*TS*-1, *RV*-3, *AV*-1, *VS-M*-0/1, *VS-K*-0/1, *MS*-2)
 </details>
@@ -2001,9 +1999,9 @@ wise one, lead us to a wide realm.
 - सम्-अ᳓भरन् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१, *TS*-1, *AV*-1)
 - जात-वेदः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-18, *RV*-55, *AV*-54, *VS-M*-10, *VS-K*-9, *KS*-7, *MS*-15)
 - य᳓था (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-123, *RV*-238, *TK*-5, *AV*-254, *VS-M*-27, *VS-K*-24, *KS*-26, *MS*-109)
-- शरीर᳓म्
+- शरीर᳓म् (फिषोऽन्त उदात्तः फि॰ १.१)
 - भूते᳓षु (क्तः प्रत्ययस्वरः पा॰ ३.१.३, *TS*-0/61, *RV*-0/22, *TK*-0/37, *AV*-2/74, *VS-M*-0/28, *VS-K*-0/25, *KS*-0/11, *MS*-1/61)
-- न्य᳙क्तम्
+- न्य᳙क्तम् (उदात्तस्वरितयोर्यणः स्वरितोऽनुदात्तस्य पा॰ ८.२.४)
 - सः᳓ (*TS*-766, *RV*-1037, *TK*-78, *AV*-690, *VS-M*-123, *VS-K*-92, *KS*-161, *MS*-740)
 - स᳓म्-भृतः (गतिरनन्तरः पा॰ ६.२.४९, *TS*-0/4, *RV*-1/10, *AV*-4/13, *VS-M*-3/6, *VS-K*-1/3, *MS*-1/2)
 - सीद (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-45, *RV*-15, *TK*-32, *AV*-8, *VS-M*-33, *VS-K*-25, *KS*-15, *MS*-36)
@@ -2065,9 +2063,8 @@ wise one, lead us to a wide realm.
 अ᳓व देवा᳓न् यजेहे᳓ड्यान् ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/1/2_gavAm-ayanAdi/1/90_pravedhase_kavaye.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/1/2_gavAm-ayanAdi/1/90_pravedhase_kavaye.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 प्रवे॒धसे॑ क॒वये॒ मेध्या॑य ।  
@@ -2102,7 +2099,7 @@ wise one, lead us to a wide realm.
 - देवा᳓नाम् (*MS*-211/1218, *TS*-184/1282, *RV*-188/1354, *TB*-124/582, *TK*-3/32, *AV*-111/708, *SB-M*-295/2032, *SB-K*-295/1945, *VS-M*-64/531, *VS-K*-68/532)
 - यजे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-13, *TS*-4, *TB*-7, *AV*-6, *SB-M*-1, *SB-K*-2)
 - हि᳓ (*MS*-717, *TS*-456, *RV*-662, *TB*-212, *TK*-8, *AV*-155, *SB-M*-2665, *SB-K*-2819, *VS-M*-48, *VS-K*-43)
-- ईड्यानि (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- ईड्यानि (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TB*-1)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -2131,7 +2128,6 @@ from whence fear comes, let there be freedom from fear for us; I sacrifice away 
 अर्व देवान्य॑जे हेड्या॑ ।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2149,9 +2145,8 @@ from whence fear comes, let there be freedom from fear for us; I sacrifice away 
 आ᳓ ऽस्मिन् हव्या᳓ जुहोतन ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/044/01_samidhAgniM_duvasyata.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/044/01_samidhAgniM_duvasyata.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -2629,7 +2624,6 @@ Dem Agni dient mit Flammenholz, erweckt den Gast durch Opferschmalz, Ihm giesst 
 पदार्थान्वयभाषाः -  हे मनुष्याः ! वयम्। मन्द्रं=मादयितारम् आनन्दयितारम्। पुरुप्रियं=बहुप्रियम्। शीरं=सर्वेषु पदार्थेषु शयितारम् व्यापकमित्यर्थः। पावकशोचिषम्=पवित्रतेजस्कम्। ईदृशम्। अग्निम्। हृद्भिः=हृदयंगमैः। मन्द्रैः=आनन्दप्रदैः स्तोत्रैः। ईमहे=याचामहे प्रार्थयामहे यूयमपि तमेव प्रार्थयध्वम् ॥३१॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2647,9 +2641,8 @@ Dem Agni dient mit Flammenholz, erweckt den Gast durch Opferschmalz, Ihm giesst 
 जुष᳓स्व समि᳓धो म᳓म ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/03/04_upa_tvAgne.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/03/04_upa_tvAgne.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Rich in oblations, dropping oil, to thee, sweet Agni, let them go. Accept with favour these my brands.
@@ -2786,7 +2779,6 @@ ladles dripping with clarified butter approach, o desired one;
 भावार्थभाषाः -  माणसे जेव्हा या अग्नीत समिधा, तूप इत्यादी पदार्थांची आहुती देतात तेव्हा अग्नी त्या पदार्थांना अतिसूक्ष्म करतो व वायूबरोबर सगळीकडे पसरवितो आणि दुर्गंध नाहीसा करून सर्व प्राण्यांना सुख देतो हे सर्व माणसांनी जाणले पाहिजे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -2804,9 +2796,8 @@ ladles dripping with clarified butter approach, o desired one;
 बृह᳓च् छोचा यविष्ठ्य ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/016/11_taM_tvA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/016/11_taM_tvA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -3233,7 +3224,6 @@ Dich, Angiras, verherrlichen mit Brennholz und mit Butter wir, Erstrahle hell, o
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जसा घृताने अग्नी प्रवृद्ध होतो तसे जे राजे इत्यादी लोक शिक्षण व सत्काराने शूर लोकांची वृद्धी करतात ते सदैव विजय मिळवितात. ॥ ११ ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -3252,9 +3242,8 @@ Dich, Angiras, verherrlichen mit Brennholz und mit Butter wir, Erstrahle hell, o
 सुयज्ञो᳓ अग्नि᳓र् यज᳓थाय देवा᳓न् ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/017/01_samidhyamAnaH_prathamAnu.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/017/01_samidhyamAnaH_prathamAnu.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -3632,7 +3621,6 @@ Entzündet nach althergebrachten Bräuchen wird er der reiche nun gesalbt mit Sa
 भावार्थभाषाः -  भावार्थ -जर अनंत गुणांनी युक्त अग्नी इत्यादी पदार्थाने कार्य सिद्ध होते, तर माणसे संपूर्ण कार्य का सिद्ध करू शकणार नाहीत? ॥ १ ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -3735,9 +3723,8 @@ Thee, Agni, being kindled, youngest one,
 पिते᳓व पुत्र᳓म् अभि᳓-रक्षताद् इम᳓म् ॥11॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/14_kAmyeShTiyAjyApuronuvAkyAH/AyurdA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/14_kAmyeShTiyAjyApuronuvAkyAH/AyurdA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Giving life, O Agni, rejoicing in the oblation  
@@ -3858,7 +3845,6 @@ a dazzling sight they placed in the urging \[offering\].
 यथा पिता पुत्रं रक्षति तद्वत् ।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -3877,9 +3863,8 @@ a dazzling sight they placed in the urging \[offering\].
 त्वेष᳓ञ् च᳓क्षुर् दधिरे चोदय᳓न्वति ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/008/06_tvAmagne_samidhAnaM.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/008/06_tvAmagne_samidhAnaM.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -4249,7 +4234,6 @@ Dich, den entflammten, machte sich die Götterschar zum Boten, jüngster Agni, d
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. माणसे विद्वानांच्या संगतीशिवाय अग्नीचे गुण व अग्नी इत्यादींच्या संयोगाचे गुण जाणू शकत नाहीत. ॥ ६ ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -4268,9 +4252,8 @@ Dich, den entflammten, machte sich die Götterschar zum Boten, jüngster Agni, d
 उरु᳓ ज्र᳓याँसि पा᳓र्थिवा वि᳓तिष्ठसे ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/008/07_tvAmagne_pradiva.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/008/07_tvAmagne_pradiva.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -4656,7 +4639,6 @@ Dich Agni haben huldbegier'ge einst entflammt, mit schönem Brennholz und mit Bu
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. हे माणसांनो ! जसे विद्वान सर्व पदार्थांतून विद्युतची विद्या उत्पन्न करतात तसेच विद्वान लोकही गुण ग्रहण करतात. ॥ ७ ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -4675,9 +4657,8 @@ Dich Agni haben huldbegier'ge einst entflammt, mit schönem Brennholz und mit Bu
 छुक्र᳓-वर्णाम् उ᳓दु नो यँसते धि᳓यम् ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/143/07_ghRtapratIkaM_va.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/143/07_ghRtapratIkaM_va.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -5071,7 +5052,6 @@ Der, Fett im Antlitz, eures Opfers Deichsel zieht, zu Agni wie zum Freunde streb
 भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. जो विद्युतप्रमाणे संपूर्ण गुणांची खाण, मित्राप्रमाणे सुख देणारा, संग्रामामध्ये वीराप्रमाणे जिंकणारा व दुःखांचा नाश करणारा असेल त्या विद्वानांचा आश्रय घेऊन सर्व माणसांनी विद्या प्राप्त करावी. ॥ ७ ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -5090,9 +5070,8 @@ Der, Fett im Antlitz, eures Opfers Deichsel zieht, zu Agni wie zum Freunde streb
 या᳓न्य् आ᳓सन्त् सवितु᳓स् सवे᳓ ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/1/2_gavAm-ayanAdi/1/130_prajA_agne.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/1/2_gavAm-ayanAdi/1/130_prajA_agne.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 प्र॒जा अ॑ग्ने॒ सव्ँवा॑सय  ।  
@@ -5143,7 +5122,6 @@ place in him the realms that were in the impulse of Savitṛ.
 प्रजा अस्मे संसय । आशांश्च पशुभिः सह । राष्ट्राण्य॑स्मा आधे॑हि । यान्यासन्सवितुः सवे ।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -5169,9 +5147,8 @@ place in him the realms that were in the impulse of Savitṛ.
 अध्वरा᳓णाञ् जनयथᳶ पुरोगा᳓म् ॥13॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/1/2_gavAm-ayanAdi/1/134_mahI_vishpatnI.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/1/2_gavAm-ayanAdi/1/134_mahI_vishpatnI.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 म॒ही वि॒श्पत्नी॒ सद॑ने ऋ॒तस्य॑ ।   
@@ -5194,7 +5171,7 @@ place in him the realms that were in the impulse of Savitṛ.
 - ऋत᳓स्य (*MS*-29/93, *TS*-45/80, *RV*-195/361, *TB*-13/62, *TK*-1/2, *AV*-39/107, *SB-M*-12/72, *SB-K*-13/74, *VS-M*-18/41, *VS-K*-21/45)
 - अर्वा᳓ची (*MS*-1, *TS*-2/5, *RV*-4, *AV*-2, *SB-M*-4/21, *SB-K*-5/23, *VS-M*-2/9, *VS-K*-4/10)
 - ए᳓तम् (*MS*-1/264, *TS*-1/249, *RV*-0/113, *TB*-0/117, *TK*-0/17, *AV*-0/39, *SB-M*-2/968, *SB-K*-5/980, *VS-M*-0/10, *VS-K*-1/14)
-- धरुणे (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- धरुणे (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TB*-1)
 - रयीणा᳓म् (*MS*-13/71, *TS*-13/63, *RV*-41/269, *TB*-4/20, *TK*-4, *AV*-12/65, *SB-M*-2/22, *SB-K*-2/20, *VS-M*-8/36, *VS-K*-7/37)
 - अन्त᳓र्वती (*RV*-2, *TK*-1)
 - ज᳓न्यम् (*MS*-2/3, *TS*-0/1, *RV*-1/5, *TB*-2/3, *AV*-0/2)
@@ -5229,7 +5206,6 @@ pregnant, generate the noble Jātavedas, who goes in front of the sacrifices.
 अन्तर्वत्नी गर्भिण्यौ युवां जन्यं जनयितारम् जातवेदसं जातवेदसं जातानां जातानां वेदितारम् अध्वराणां पुरोगां यज्ञानामग्रगामिणं जनयथ उत्पादयतम् ।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -5349,10 +5325,10 @@ that is true: that you bear a hero,
 - ऋ᳓त्वियवती (मतुप् पित् अनुदात्तः पा॰ ३.१.४, *MS*-1)
 - स्थः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-12, *RV*-9, *TK*-1, *VS-M*-15, *VS-K*-8, *KS*-2, *MS*-12)
 - अग्नि᳓-रेतसौ (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
-- गः᳓
+- गः᳓ (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - भन् (*KS*-1)
 - दध (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-4, *RV*-1, *AV*-11, *VS-M*-3, *VS-K*-3, *KS*-3, *MS*-1)
-- अथान्
+- अथान् (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - ते᳓ (*TS*-451, *RV*-282, *TK*-12, *AV*-224, *VS-M*-118, *VS-K*-83, *KS*-76, *MS*-389)
 - वा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-155, *RV*-323, *TK*-10, *AV*-148, *VS-M*-34, *VS-K*-35, *KS*-43, *MS*-183)
 - मह᳓न् (*AV*-1, *MS*-2)
@@ -5362,8 +5338,8 @@ that is true: that you bear a hero,
 - य᳓त् (*TS*-1461, *RV*-1325, *TK*-52, *AV*-725, *VS-M*-158, *VS-K*-128, *KS*-206, *MS*-1754)
 - वीर᳓म् (*TS*-4/20, *RV*-22/119, *AV*-6/66, *VS-M*-8/19, *VS-K*-6/15, *KS*-1/3, *MS*-8/28)
 - बिभृथः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-1)
-- वीर᳓ञ्
-- जनय्
+- वीर᳓ञ् (सन्दिग्ध-विच्छेदः)
+- जनय् (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - इषि᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८, *RV*-0/1)
 - अ᳓थः (*MS*-0/1)
 </details>
@@ -5415,12 +5391,12 @@ you, having brought forth, will cause me to bring forth,
 - प्रातः᳓ (शतुरनुमो नद्यजादी पा॰ ६.१.१७३, *TS*-12, *RV*-30, *AV*-16, *VS-M*-7, *VS-K*-1, *KS*-5, *MS*-34)
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-780, *RV*-1193, *TK*-34, *AV*-569, *VS-M*-203, *VS-K*-188, *KS*-142, *MS*-764)
 - जनिष्ये (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1)
-- अथे
+- अथे (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - ते᳓ (*TS*-451, *RV*-282, *TK*-12, *AV*-224, *VS-M*-118, *VS-K*-83, *KS*-76, *MS*-389)
 - मा (अनुदात्तम्, पा॰ ८.१.२३, *TS*-202, *RV*-110, *TK*-12, *AV*-302, *VS-M*-69, *VS-K*-60, *KS*-30, *MS*-171)
 - प्र᳓-जा (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२, *TK*-1, *MS*-0/2)
 - ते (अनुदात्तम्, पा॰ ८.१.२२, *TS*-541, *RV*-1280, *TK*-35, *AV*-1022, *VS-M*-391, *VS-K*-300, *KS*-163, *MS*-513)
-- प्र᳓जनय्
+- प्र᳓जनय् (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - इषि᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८, *RV*-0/1)
 - अ᳓थः (*MS*-0/1)
 - प्र-ज᳓या (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-59/463, *RV*-11/70, *TK*-1/13, *AV*-37/164, *VS-M*-7/68, *VS-K*-8/58, *KS*-7/71, *MS*-40/391)
@@ -5549,9 +5525,9 @@ having prospered in both worlds,
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- श᳓ल्कैः
+- श᳓ल्कैः (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - अग्नि᳓म् (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३, *TS*-293/1075, *RV*-287/856, *TK*-33/100, *AV*-67/419, *VS-M*-71/324, *VS-K*-64/287, *KS*-17/169, *MS*-270/1168)
-- इन्धानः᳓
+- इन्धानः᳓ (प्रत्ययस्वरः पा॰ ३.१.३)
 - उभौ᳓ (*TS*-8/59, *RV*-6/137, *TK*-0/1, *AV*-15/82, *VS-M*-3/28, *VS-K*-2/32, *KS*-1/5, *MS*-11/61)
 - लोकौ᳓ (*TS*-11/641, *RV*-0/31, *TK*-0/122, *AV*-0/191, *VS-M*-0/48, *VS-K*-0/39, *KS*-0/41, *MS*-2/472)
 - सनेम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-4, *AV*-4)
@@ -5559,7 +5535,7 @@ having prospered in both worlds,
 - उभ᳓योः (*TS*-20/59, *RV*-2/137, *TK*-0/1, *AV*-4/82, *VS-M*-1/28, *VS-K*-1/32, *KS*-0/5, *MS*-13/61)
 - लोक᳓ (*TS*-306, *RV*-25, *TK*-85, *AV*-106, *VS-M*-26, *VS-K*-22, *KS*-28, *MS*-1/8)
 - योः᳓ (*TS*-7, *RV*-25, *AV*-4, *VS-M*-1, *VS-K*-1, *KS*-1, *MS*-8)
-- ऋधु
+- ऋधु (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-1105, *RV*-2810, *TK*-33, *AV*-1042, *VS-M*-464, *VS-K*-399, *KS*-205, *MS*-1134)
 - अ᳓ति (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-75, *RV*-189, *TK*-9, *AV*-103, *KS*-13, *MS*-136)
 - मृत्यु᳓न् (*TS*-6, *RV*-2, *TK*-1, *AV*-23, *VS-M*-6, *VS-K*-7, *MS*-6)
@@ -5640,7 +5616,7 @@ bringing forth from the Śamī-womb, he who brings delight,
 - अ᳓धि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-118, *RV*-310, *TK*-5, *AV*-242, *VS-M*-56, *VS-K*-53, *KS*-30, *MS*-166)
 - हव्य-वा᳓हम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७), *TS*-4, *RV*-22/23, *TK*-2, *AV*-4/5, *VS-M*-3, *VS-K*-3, *KS*-2, *MS*-3)
 - शमी᳓ (णिनि प्रत्ययस्वरः पा॰ ३.१.३, *TS*-0/1, *RV*-0/4, *AV*-1/4, *VS-M*-0/1, *VS-K*-0/1, *KS*-1, *MS*-2/7)
-- गर्भा᳓त्
+- गर्भा᳓त् (फिषोऽन्त उदात्तः फि॰ १.१)
 - जन᳓यन् (*TS*-4, *RV*-27, *AV*-6, *VS-M*-3, *VS-K*-2, *KS*-2, *MS*-3)
 - यः᳓ (*TS*-687, *RV*-1038, *TK*-123, *AV*-928, *VS-M*-145, *VS-K*-109, *KS*-156, *MS*-766)
 - मयः-भूः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-7/9, *RV*-4/15, *AV*-3/4, *VS-M*-5/6, *VS-K*-5/6, *KS*-0/1, *MS*-8/9)
@@ -5666,9 +5642,8 @@ bringing forth from the Śamī-womb, he who brings delight,
 त᳓ञ्जान᳓न्नग्न आ᳓ रोहा᳓था नो वर्धया रयि᳓म् ॥ [28]
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/01_ayaM_te.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/01_ayaM_te.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -6198,7 +6173,6 @@ _______
 भावार्थभाषाः -  विवाहाच्या वेळी स्त्री-पुरुषांकडून ही दुसरी प्रतिज्ञा करवून घेतली पाहिजे की, ज्या ब्रह्मचर्य व विद्येमुळे तुम्ही स्त्री-पुरुष कृतकृत्य झाला आहात त्याचा सदैव प्रसार करा व पुरुषार्थाने धन वगैरे वाढवा व ते चांगल्या कामासाठी खर्च करा. येथे हेमंत ऋतूची व्याख्या पूर्ण झालेली आहे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6233,9 +6207,8 @@ _______
 अ᳓क्रन्न् इम᳓म् पित᳓रो लोक᳓म् अस्मै ॥16॥
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/45_apeta_vIta.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/45_apeta_vIta.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Go hence, depart, creep off in all directions, both ancient visitors and recent comers: Yama hath given a place on earth to rest in. This place for him the Fathers have provided.
@@ -6501,7 +6474,6 @@ You all that are stationed here from old and you that are new, Yama has given hi
 भावार्थभाषाः -  माता-पिता व आचार्य यांचा खरा धर्म हाच आहे, की संतानांना विद्या व चांगले शिक्षण द्यावे. अधर्मापासून दूर असणाऱ्या व परोपकाराची आवड असणाऱ्या तरुण व वृद्ध विद्वान लोकांनी सदैव सत्याचा उपदेश करावा व अविद्या नष्ट करून विद्या प्राप्त करण्याकडे कल ठेवावा आणि कृतकृत्य व्हावे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -6698,7 +6670,7 @@ let your mind be united,
 - म᳓नो (*TS*-1, *RV*-8, *AV*-1, *VS-M*-1, *KS*-1, *MS*-10)
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-65, *RV*-170, *TK*-2, *AV*-211, *VS-M*-60, *VS-K*-38, *KS*-26, *MS*-82)
 - वः (अनुदात्तम्, पा॰ ८.१.२१, *TS*-190, *RV*-565, *TK*-6, *AV*-273, *VS-M*-114, *VS-K*-69, *KS*-78, *MS*-182)
-- संं᳓सृष्टः
+- संं᳓सृष्टः (सन्दिग्ध-विच्छेदः)
 - प्राणो᳓ (*TK*-1, *MS*-1)
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-65, *RV*-170, *TK*-2, *AV*-211, *VS-M*-60, *VS-K*-38, *KS*-26, *MS*-82)
 - वः (अनुदात्तम्, पा॰ ८.१.२१, *TS*-190, *RV*-565, *TK*-6, *AV*-273, *VS-M*-114, *VS-K*-69, *KS*-78, *MS*-182)
@@ -6740,9 +6712,8 @@ let your mind be united,
 स᳓म्प्रियास् तनु᳓वो म᳓म ॥17 ॥
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/04_gArhapatyachayanam/06_say.NyA_va_priyAstanuvassampriyA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/04_gArhapatyachayanam/06_say.NyA_va_priyAstanuvassampriyA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Be united your dear bodies,  
@@ -6861,7 +6832,6 @@ let your soul be united in affection, united in affection my bodies.
 ऋत्विग्भिः सह शरीरे बहुत्वम् ।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -6890,9 +6860,8 @@ let your soul be united in affection, united in affection my bodies.
 म᳓म ज्यै᳓ष्ठ्याय स᳓व्रताः ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/13/42_kalpetAM_dyAvApRthivI_kalpantAm.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/13/42_kalpetAM_dyAvApRthivI_kalpantAm.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 May Heaven and Earth, may Waters, Plants and Agnis help, separate, accordant, my precedence.
@@ -7036,7 +7005,6 @@ may the fires separately, sharing my vow, be shaped for my preeminence.
 द्यावापृथिव्यादयः सर्वे मम ज्यैष्ठयायोत्तमफलसिद्धये सवता सवितृ बलेन कर्मणा युक्ताः सन्तः स्वस्वव्यापारक्षमा भवन्तु ।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -7055,9 +7023,8 @@ may the fires separately, sharing my vow, be shaped for my preeminence.
 इ᳓न्द्रम् इव देवा᳓ अभि᳓-सव्ँ᳓विशन्तु ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/11_RtavyeShTakopadhAnam/09_ye-gnayassamanaso-ntarA_dyAvApRthivI.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/4/11_RtavyeShTakopadhAnam/09_ye-gnayassamanaso-ntarA_dyAvApRthivI.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 May the fires which of one mind  
@@ -7194,7 +7161,6 @@ fitting with these two spring seasons, may they enter into [me] like the gods in
 यथा देवा इन्द्रमभिसंविशन्ति तद्वत् ।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -7243,7 +7209,7 @@ Mortals have engendered the immortal,
 - महिम्ना᳓ (*TS*-0/3, *RV*-3/6, *AV*-5/11, *VS-M*-0/3, *VS-K*-0/3, *KS*-0/1, *MS*-1/7)
 - अन्त᳓रिक्षस्य (*TS*-8/178, *RV*-1/94, *TK*-1/10, *AV*-1/143, *VS-M*-4/76, *VS-K*-3/64, *KS*-5/48, *MS*-11/173)
 - पो᳓षेण (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-17/59, *RV*-1/20, *AV*-6/32, *VS-M*-11/39, *VS-K*-7/34, *MS*-3/16)
-- सर्व᳓-पशुम्
+- सर्व᳓-पशुम् (बहुव्रीहौ/तत्पुरुषे पूर्वपदप्रकृतिस्वरः पा॰ ६.२.१–२)
 - आ᳓-दधे (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 </details>
 
@@ -7283,9 +7249,8 @@ Mortals have engendered the immortal,
 पु᳓माँसञ् जात᳓म् अभि᳓ सँ᳓रभन्ताम् ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/1/2_gavAm-ayanAdi/1/196_ajIjanann_amRtam.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/1/2_gavAm-ayanAdi/1/196_ajIjanann_amRtam.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 अजी॑जनन्न् अ॒मृत॒म् मर्त्या॑सः ।  
@@ -7350,7 +7315,6 @@ let the ten maiden sisters, acting together, take hold of the male that is born!
 दशसंख्याकास्ता अङ्गुलयः समीचीरनुकूला भूत्वा जातमेभिरूपं रूपं पुमांसमभिसंरभन्तामभितः संगृह्णन्तु ।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -7493,7 +7457,7 @@ a son making a realm for the father, Jātavedas.
 - व᳓ह (वृषादीनां च पा॰ ६.१.२०३, *TS*-1/2, *RV*-8/9, *AV*-4/5, *VS-M*-4, *VS-K*-4, *KS*-1, *MS*-1)
 - हव्या᳓नि (*TS*-4/50, *RV*-25/81, *AV*-2/25, *VS-M*-3/18, *VS-K*-2/17, *KS*-1/13, *MS*-1/47)
 - अग्ने (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-219, *RV*-588, *TK*-13, *AV*-143, *VS-M*-112, *VS-K*-112, *KS*-66, *MS*-183)
-- पु᳓त्
+- पु᳓त् (प्रत्ययस्वरः पा॰ ३.१.३)
 - रः᳓ (*TK*-1)
 - पित्रे᳓ (उदात्तयणो हल्पूर्वात् पा॰ ६.१.१७४, *TS*-2/116, *RV*-9/254, *TK*-0/6, *AV*-6/228, *VS-M*-1/80, *VS-K*-1/64, *KS*-0/22, *MS*-2/133)
 - लोक-कृ᳓त् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-1, *RV*-2, *AV*-1)
@@ -7616,7 +7580,7 @@ bestow nourishment of wealth, refreshment, vigor upon us.
 - अ᳓रातीः (*TS*-9/26, *RV*-18/44, *TK*-1/2, *AV*-4/37, *VS-M*-6/18, *VS-K*-3/12, *KS*-0/1, *MS*-4/17)
 - उष᳓सः (*TS*-9/20, *RV*-127/237, *TK*-0/1, *AV*-19/39, *VS-M*-10/21, *VS-K*-6/16, *KS*-1, *MS*-8/19)
 - श्रे᳓यसीश् (*AV*-0/1)
-- श्रेयसीर्
+- श्रेयसीर् (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - द᳓धत् (अभ्यस्तानामादिः पा॰ ६.१.१८९, *TS*-9, *RV*-25, *AV*-4, *VS-M*-32, *VS-K*-27, *MS*-10)
 - अ᳓ग्ने (*TS*-157, *RV*-265, *TK*-2, *AV*-59, *VS-M*-93, *VS-K*-104, *KS*-11, *MS*-78/87)
 - सप᳓त्नान् (*TS*-11/15, *RV*-1/4, *TK*-1, *AV*-47/67, *VS-M*-5/7, *VS-K*-5/8, *KS*-1/2, *MS*-12/27)
@@ -7962,9 +7926,8 @@ Wherever you have come into being, O Jātavedas,
 ऊ᳓र्जन् नो धेहि द्विप᳓दे च᳓तुष्पदे ।
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/17/66_prAchImanu_pradisham.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/17/66_prAchImanu_pradisham.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Agni, go forward to the eastern region, well-skilled, be here the fire in front of Agni. Illuming all the quarters, shine with splendour: supply with food our quadrupeds and bipeds.
@@ -8226,7 +8189,6 @@ shining through all the quarters, beam out; bestow nourishment upon our two-foot
 भावार्थभाषाः -  जे पूर्ण ब्रह्मचर्य पालन करतात व सर्व विद्यांचा अभ्यास करून युद्धविद्या जाणतात ते सर्वांच्या प्रशंसेस पात्र ठरतात असे लोक, माणसे व पशूंच्या खाण्याच्या पदार्थांची वृद्धी करून त्यांचे रक्षण करतात व आनंदात राहतात.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -8250,9 +8212,8 @@ shining through all the quarters, beam out; bestow nourishment upon our two-foot
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/11/17_anvagniruShasAmagramakhyadanvahAni_prathamo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/11/17_anvagniruShasAmagramakhyadanvahAni_prathamo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 Agni hath looked along the van of Mornings, looked on the days, the earliest Jâtavedas, And many a time along the beams of Sûrya: along the heaven and earth hast thou extended.
@@ -8463,7 +8424,6 @@ and you have stretched along the rays of the sun in many places, along heaven an
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. ज्याप्रमाणे कारणरूप विद्युत व कार्यरूप अग्नी क्रमाने सूर्य, उषःकाल व दिवस उत्पन्न करून पृथ्वी इत्यादी पदार्थांना प्रकाशित करतात त्याप्रमाणे विद्वानांनी सर्व माणसांना चांगले शिक्षण देऊन ब्रह्मचर्य, विद्या, धर्मानुष्ठान व सुस्वभाव यांचा सर्वत्र प्रसार करून सर्व माणसांना ज्ञानाच्या व आनंदाच्या प्रकाशाने उजळून टाकावे.
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -8508,7 +8468,7 @@ What \[is\] here of the sky, what yonder of the earth,
 - महा᳓म् (*TS*-11/26, *RV*-27/398, *TK*-1/3, *AV*-2/81, *VS-M*-18/35, *VS-K*-16/31, *KS*-0/1, *MS*-5/22)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-782, *RV*-204, *TK*-48, *AV*-268, *VS-M*-508, *VS-K*-339, *KS*-223, *MS*-765)
 - वे᳓दि (णिनि प्रत्ययस्वरः पा॰ ३.१.३, *TS*-20/23, *RV*-1/11, *AV*-1/17, *VS-M*-4/8, *VS-K*-1/7, *KS*-5/6, *MS*-1/35)
-- ष᳓त्
+- ष᳓त् (एकाच् उदात्तम् पा॰ ६.१.१५८)
 - मा᳓नुषेभ्यः (*TS*-0/8, *RV*-1/68, *AV*-0/11, *VS-M*-1/7, *VS-K*-1/6, *MS*-2/11)
 - त्रिषु᳓ (*TS*-2, *RV*-10, *TK*-1, *AV*-5, *VS-M*-5, *VS-K*-5, *MS*-3)
 - लोके᳓षु (*TS*-17/641, *RV*-0/31, *TK*-1/122, *AV*-2/191, *VS-M*-0/48, *VS-K*-0/39, *KS*-0/41, *MS*-9/472)
@@ -8683,7 +8643,7 @@ the protector for protection.
 - अन्नाद᳓म् (*TK*-0/1, *KS*-0/1, *MS*-4/23)
 - अन्ना᳓द्याय (*KS*-3/12, *MS*-4/80)
 - गोप्ता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३, *TS*-3/6, *AV*-2/11, *MS*-0/3)
-- रङ्
+- रङ् (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - गु᳓प्त्यै (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-3/4, *AV*-0/2, *KS*-1, *MS*-2/3)
 </details>
 
@@ -8903,11 +8863,11 @@ make our food poison-free.
 - अ᳓न्नम् (*TS*-185/201, *RV*-27/38, *TK*-4, *AV*-43/57, *VS-M*-6/16, *VS-K*-6/19, *KS*-17/24, *MS*-112/139)
 - इह᳓ (*TS*-100, *RV*-277, *TK*-1, *AV*-262, *VS-M*-92, *VS-K*-86, *KS*-21, *MS*-79)
 - आ᳓युषे (*TS*-8/151, *RV*-0/97, *TK*-0/3, *AV*-20/136, *VS-M*-11/51, *VS-K*-6/43, *KS*-6/17, *MS*-12/50)
-- अ᳓दब्धायो
-- अ᳓शीत-तनो
+- अ᳓दब्धायो (प्रातिपदिकस्वरः पा॰ ३.१.४)
+- अ᳓शीत-तनो (बहुव्रीहौ/तत्पुरुषे पूर्वपदप्रकृतिस्वरः पा॰ ६.२.१–२)
 - अ᳓विषत् (पा॰ ६.४.७१)
 - नः (अनुदात्तम्, पा॰ ८.१.२१, *TS*-587, *RV*-2404, *TK*-10, *AV*-1015, *VS-M*-440, *VS-K*-368, *KS*-117, *MS*-431)
-- पितु᳓ङ्
+- पितु᳓ङ् (सन्दिग्ध-विच्छेदः)
 - कृणु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-8, *AV*-36, *VS-M*-1)
 </details>
 
@@ -8980,7 +8940,7 @@ and those of one hoof, swift-running.
 - ये᳓ (*TS*-213, *RV*-445, *TK*-16, *AV*-448, *VS-M*-104, *VS-K*-82, *KS*-39, *MS*-160)
 - च (अनुदात्तम्, पा॰ ८.१.१८, *TS*-1411, *RV*-1096, *TK*-145, *AV*-1417, *VS-M*-920, *VS-K*-671, *KS*-658, *MS*-1531)
 - ए᳓क-शफाः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१, *TS*-2/3, *AV*-0/1, *VS-M*-1/2, *VS-K*-2/3, *KS*-1, *MS*-0/1)
-- आशुगाः᳓
+- आशुगाः᳓ (फिषोऽन्त उदात्तः फि॰ १.१)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -9047,7 +9007,7 @@ may they attend during their full lifespan.
 - गोपाय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-4, *AV*-1, *MS*-5)
 - ये᳓ (*TS*-213, *RV*-445, *TK*-16, *AV*-448, *VS-M*-104, *VS-K*-82, *KS*-39, *MS*-160)
 - च (अनुदात्तम्, पा॰ ८.१.१८, *TS*-1411, *RV*-1096, *TK*-145, *AV*-1417, *VS-M*-920, *VS-K*-671, *KS*-658, *MS*-1531)
-- स᳓भ्याः (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
+- स᳓भ्याः (प्रातिपदिकस्वरः पा॰ ३.१.४, *AV*-0/1, *MS*-0/2)
 - सभा-स᳓दः (*AV*-3, *MS*-1)
 - ता᳓न् (*TS*-94, *RV*-74, *TK*-11, *AV*-102, *VS-M*-23, *VS-K*-15, *KS*-31, *MS*-144)
 - इन्द्रिय᳓-वतः (मतुप् पित् अनुदात्तः पा॰ ३.१.४, *TS*-1/15, *AV*-0/1, *VS-M*-1/2, *VS-K*-0/1, *KS*-2/3, *MS*-1/4)
@@ -9191,7 +9151,7 @@ yield desires to me, the sacrificer.
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
 - च᳓तुः (*TK*-1, *VS-K*-0/2, *KS*-1, *MS*-1)
-- शिखण्डा
+- शिखण्डा (उत्तरपद-खण्डः — पूर्वपदेन सह समासः)
 - युवतिः᳓ (*TS*-1/2, *RV*-18/36, *AV*-1/6, *MS*-1/2)
 - सु-पे᳓शाः (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९, *RV*-2)
 - घृत᳓-प्रतीका (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१, *TS*-0/3, *RV*-1/6, *AV*-0/1, *VS-M*-0/2, *VS-K*-0/2)
@@ -9359,7 +9319,7 @@ the womb of Agni, the foundation.
 - अग्नी᳓न् (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३, *TS*-3/1075, *RV*-1/856, *TK*-0/100, *AV*-2/419, *VS-M*-0/324, *VS-K*-0/287, *KS*-0/169, *MS*-6/1168)
 - वि (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१, *TK*-3, *AV*-1, *VS-M*-2, *VS-K*-2, *KS*-21, *MS*-117)
 - अक्रामत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-13, *RV*-2, *AV*-36, *VS-M*-1, *VS-K*-1, *KS*-13, *MS*-31)
-- विरा᳓ट्त्
+- विरा᳓ट्त् (सन्दिग्ध-विच्छेदः)
 - सृष्टा᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३, *TS*-8/14, *RV*-3/9, *TK*-0/1, *AV*-1/5, *KS*-1/10, *MS*-7/44)
 - प्रजा᳓-पतेः (पत्यावैश्वर्ये पा॰ ६.२.१८, *TS*-44/307, *RV*-0/5, *TK*-2/46, *AV*-15/76, *VS-M*-5/44, *VS-K*-5/38, *KS*-6/44, *MS*-37/285)
 - ऊर्ध्वा᳓ (*TS*-10/58, *RV*-12/73, *TK*-1/2, *AV*-2/48, *VS-M*-2/23, *VS-K*-2/21, *KS*-1/13, *MS*-13/69)
@@ -9368,7 +9328,7 @@ the womb of Agni, the foundation.
 - यो᳓निः (*TS*-72/145, *RV*-9/110, *TK*-2/5, *AV*-5/45, *VS-M*-60/93, *VS-K*-45/79, *KS*-29/44, *MS*-111/193)
 - अग्नेः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३, *TS*-163/1075, *RV*-54/856, *TK*-7/100, *AV*-43/419, *VS-M*-49/324, *VS-K*-44/287, *KS*-21/169, *MS*-184/1168)
 - प्र᳓तिष्ठि (नब्विषयस्यानिसन्तस्य फि॰ २.३)
-- तिः
+- तिः (उत्तरपद-खण्डः — पूर्वपदेन सह समासः)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

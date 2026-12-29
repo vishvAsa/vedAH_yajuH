@@ -136,6 +136,7 @@ O juhu, come hither, Agni summons thee for the sacrifice to the gods.
 - अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - ह्वयति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- देव-यज्या᳓यै
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -180,12 +181,14 @@ O upabhrt, come hither, the god Savitr summons thee for the sacrifice to the god
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उ᳓प-भृत् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - इहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - देवः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - सविता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
 - ह्वयति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- देव-यज्या᳓यै
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -234,7 +237,7 @@ O Agni and Visnu, let me not step down upon you.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
-- अ᳓ग्नाविष्णू इ᳓त्य᳓ग्ना-विष्णू
+- अ᳓ग्ना-विष्णू
 - मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - वाम् (अनुदात्तम्, पा॰ ८.१.२०)
 - अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
@@ -346,7 +349,7 @@ Make ye a place for me, ye place-makers.
 
 - लोक᳓म्
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
-- लोककृतावि᳓ति लोक-कृतौ
+- लोक-कृतौ
 - कृणुतम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 </details>
@@ -418,9 +421,8 @@ ____
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/12_AghAraH/37_ita_indro.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/12_AghAraH/37_ita_indro.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Hence Indra wrought mighty deeds.  
@@ -469,7 +471,6 @@ Offered to Indra, hail!
 कोस्य विशेषः यत एवमकरोत् ? इत्याह - इन्द्रावान् इन्द्रेण देवतया तद्वान् । 'अन्येषामपि दृश्यते' (पा.सू. 6.3.137) इति दीर्घः । यतोयमाघार इन्द्रावान् तस्मादयमेव खलु यज्ञपतेर्यजमानस्य । 'पत्यावैश्वर्ये' (पा.सू. 6.2.18) इति पूर्वपदप्रकृतिस्वरत्वम् । अह्रुतः अकुटिलः निश्चितफलो यज्ञः ।
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -593,6 +594,7 @@ Guard me, O Agni, from misfortune, place me in good fortune.
 - पाहि᳓ (पादादावनिघातः पा॰ ८.१.२८; पा॰ ३.१.३)
 - मा (अनुदात्तम्, पा॰ ८.१.२३)
 - अग्ने
+- दुः᳓-चरितात् (गतिरनन्तरः पा॰ ६.२.४९)
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - मा (अनुदात्तम्, पा॰ ८.१.२३)
 - सु᳓-चरिते (गतिरनन्तरः पा॰ ६.२.४९)

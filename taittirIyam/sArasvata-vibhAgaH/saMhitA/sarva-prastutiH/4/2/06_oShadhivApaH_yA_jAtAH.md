@@ -36,9 +36,8 @@ title = "०६ ओषधिवापः"
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/06_oShadhivApaH_yA_jAtAH/02_yA_jAtA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/06_oShadhivApaH_yA_jAtAH/02_yA_jAtA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The plants born  
@@ -108,7 +107,6 @@ The seven and a hundred abodes.
 त्रियुगं वर्षाः शरद्वसन्त इति कालत्रयमुद्दिश्य पुरा सृष्ट्यादौ देवेभ्यः सकाशाद्या ओषधय उत्पन्ना बभ्रूणां प्राणिभ-रणसमर्थानां परिपपाकेन (ण) पिङ्गलवर्णानां वा तासामोषधीनां शतं धामानि शतसं-ख्याकाञ्जातिभेदान्सप्त च विशेषाकारेण ग्राम्यानारण्यांश्च सप्त धान्यमेदानवेक्ष्य मन्दामि हृष्यामि ।
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/06_oShadhivApaH_yA_jAtAH/03_shatav.N_vo.md">
@@ -132,9 +130,8 @@ The seven and a hundred abodes.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/02_shataM_vo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/02_shataM_vo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ओषधीस्तुतिः
@@ -611,7 +608,6 @@ Ja hundertfach ist eure Art und tausendfach ist euer Wuchs; Mit hundert Kräften
 पदार्थान्वयभाषाः -  (अम्ब वः शतं धामानि) हे मातृवत् सम्भजनीया आश्रयणीयाः ! युष्माकं शतं बहूनि प्रयोगस्थानानि (उत) अपि (वः सहस्रं रुहः) युष्माकं बहवः प्रादुर्भावाः-उद्गमभेदा वा (अध) अथ च (यूयं शतक्रत्वः) यूयं बहुकर्माणो बहूपयोग्याः (मे-इमम्-अगदं कृत) मम खल्वेतं रुग्णं जनं रोगरहितं कुरुत ॥२॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/06_oShadhivApaH_yA_jAtAH/04_puShpAvatIpH_prasUvatIpH.md">
@@ -635,9 +631,8 @@ Ja hundertfach ist eure Art und tausendfach ist euer Wuchs; Mit hundert Kräften
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/06_oShadhivApaH_yA_jAtAH/04_puShpAvatIpH_prasUvatIpH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/06_oShadhivApaH_yA_jAtAH/04_puShpAvatIpH_prasUvatIpH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 With flowers, with shoots,  
@@ -741,7 +736,6 @@ like victorious mares, the plants are crossing-over.
 - **[233_3]** Ch प्रसुमतोः
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/06_oShadhivApaH_yA_jAtAH/05_oShadhIr_iti.md">
@@ -835,9 +829,8 @@ Defilement [1] destroying.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/05_ashvatthe_vo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/05_ashvatthe_vo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ओषधीस्तुतिः
@@ -1431,7 +1424,6 @@ Von Feigenholz ist euer Bett, das Nestchen ist vom Bohnenbaum; Ihr wäret mir vi
 पदार्थान्वयभाषाः -  (वः) हे ओषधयः ! युष्माकं (निषदनम्-अश्वत्थे) नियोजनं देहे “अश्वत्थे श्वः”-न स्थाता-इद्देशे-देहे [यजु० १२।७९ दयानन्दः] (वः-वसतिः पर्णे कृता) युष्माकं वसतिर्वासना प्रभावस्थितिः पर्णवच्चञ्चले मनसिकृता भिषजा-वैद्येन (गोभाजः-इत् किल-असथ) यूयं गां वाचं भिषजो वाचं यथा भिषक् कथयति यदस्य रोगस्यैषा खल्वोषधिस्तथा तद्वाचं भजन्ते, तथाभूता हि खलु यूयं भवथ (यत्) यतो हि (पुरुषं-सनवथ) यूयं रोगिणं पुरुषं सम्भजथ स्वस्थं कुरुथ ॥५॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/06_oShadhivApaH_yA_jAtAH/07_yad_ahav.N.md">
@@ -1455,9 +1447,8 @@ Von Feigenholz ist euer Bett, das Nestchen ist vom Bohnenbaum; Ihr wäret mir vi
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/11_yadimA_vAjayannahamoShadhIrhasta.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/11_yadimA_vAjayannahamoShadhIrhasta.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ओषधीस्तुतिः
@@ -1586,11 +1577,6 @@ yathā ← yathā (invariable)
 यत्। इ॒माः। वा॒जय॑न्। अ॒हम्। ओष॑धीः। हस्ते॑। आ॒द॒ध। इत्या॑ऽद॒धे। आ॒त्मा। यक्ष्म॑स्य। न॒श्य॒ति॒। पु॒रा। जी॒व॒गृभ॒ इति॑ जीव॒ऽगृभः॑। य॒था॒। ११।
 </details>
 
-<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
-
-- आदध᳓
-</details>
-
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 यत् । अ॒हम् । वा॒जय॑न् । इ॒माः । ओष॑धीः । हस्ते॑ । आ॒द॒ध इत्या॑-द॒धे ॥ आ॒त्मा । यक्ष्म॑स्य । न॒श्य॒ति॒ । पु॒रा । जी॒व॒गृभ॒ इति॑ जीव-गृभः॑ । य॒था॒ ॥
@@ -1600,9 +1586,9 @@ yathā ← yathā (invariable)
 
 - यत् → **य᳓त्** (स्वर-लोपः, *MS*-48, *TS*-2, *TB*-9, *AV*-1, *SB-M*-10, *SB-K*-6)
 - अहम् → **अह᳓म्** (स्वर-लोपः, *MS*-6, *TS*-14, *RV*-12, *TB*-2, *AV*-1, *SB-M*-9, *SB-K*-8)
-- बाः (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- बाः (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - अजयन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-30, *TS*-24, *TB*-6, *TK*-1, *AV*-2, *SB-M*-15, *SB-K*-20, *VS-M*-5, *VS-K*-3)
-- वि-माः (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- वि-माः (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - ओ᳓षधीः (*MS*-45/137, *TS*-27/114, *RV*-50/89, *TB*-19/57, *TK*-2, *AV*-38/86, *SB-M*-54/93, *SB-K*-51/98, *VS-M*-22/44, *VS-K*-22/49)
 - ह᳓स्तः (*MS*-7/69, *TS*-1/40, *RV*-2/47, *TB*-5/17, *AV*-2/47, *SB-M*-5/59, *SB-K*-4/60, *VS-M*-0/29, *VS-K*-0/29)
 - आ (तिङि चोदात्तवति पा॰ ८.१.७१, *MS*-449, *TS*-5, *TB*-213, *TK*-32, *AV*-2, *SB-M*-601, *SB-K*-545, *VS-M*-6, *VS-K*-10)
@@ -1887,7 +1873,6 @@ Wenn ich, ihr Arzeneien, euch in meine Hände drohend fass', So macht das Siecht
 पदार्थान्वयभाषाः -  (यत्-अहं वाजयन्) यदाऽहं रोगिणे बलं स्वास्थ्यबलं प्रयच्छन् (इमाः-ओषधीः-हस्ते-आदधे) एना ओषधीः स्वहस्ते गृह्णामि (तदा यक्ष्मस्य-आत्मा पुरा नश्यति) रोगस्य स्वरूपं मूलं पूर्वमेव नष्टं भवति (जीवगृभः-यथा) जीवानां ग्रहीतुः सकाशाद् जीवाः पलायन्ते तथा ॥११॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1911,9 +1896,8 @@ Wenn ich, ihr Arzeneien, euch in meine Hände drohend fass', So macht das Siecht
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/06_oShadhivApaH_yA_jAtAH/08_yad_oShadhayas.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/06_oShadhivApaH_yA_jAtAH/08_yad_oShadhayas.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 When the plants come together  
@@ -1986,7 +1970,6 @@ that inspired priest is called a healer, demon-slayer, chaser of disease.
 - **[233_9]** So T1; W1 समज्मत; in Ch wohl ebenso; in D die resp. Ligatur ganz undentlich. (Thus T1; W1 समज्मत; in Ch probably likewise; in D the respective ligature entirely indistinct.)
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/06_oShadhivApaH_yA_jAtAH/09_niShkRtir_nAma.md">
@@ -2075,9 +2058,8 @@ Remove whatever is unwell.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/14_anyA_vo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/14_anyA_vo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ओषधीस्तुतिः
@@ -2511,7 +2493,6 @@ Von euch sei eins dem andern hold und jedes helf dem andern aus; Seid eines Sinn
 पदार्थान्वयभाषाः -  (अन्या-अन्याम्-अवतु) एका खल्वेकामोषधिं रक्षतु परस्परगुणयोगेन (अन्या-अन्यस्याः-उप-अवत) अन्या काचिदो-षधिरन्यस्या दीयमानाया ओषधेरुपरि तिष्ठेत् ‘लकारवचन-व्यत्ययश्छान्दसः’ (ताः सर्वाः संविदानाः) ताः सर्वा ओषधयः सम्मिलिताः (मे-इदं वचः प्र अवत) ममेदं रोगिणं प्रत्युक्तं यत्स्वस्थं करिष्यामि तत्परिपालयत ॥१४॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/06_oShadhivApaH_yA_jAtAH/11_uch_ChuShmA.md">
@@ -2535,9 +2516,8 @@ Von euch sei eins dem andern hold und jedes helf dem andern aus; Seid eines Sinn
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/08_uchChuShmA_oShadhInAM.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/08_uchChuShmA_oShadhInAM.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ओषधीस्तुतिः
@@ -2995,7 +2975,6 @@ Der Kräuter Düfte strömen aus, wie aus dem Stall die Heerde dringt, Um zu gew
 पदार्थान्वयभाषाः -  (सनिष्यन्तीनाम्-ओषधीनाम्) सनिष्यमाणानां सम्भज्यमानानां सेव्यमानानामोषधीनां (शुष्माः) बलवन्तो रसाः (गोष्ठात्-इव गावः-उत् ईरते) यथा गोस्थानात्-खलु गाव उद्गच्छन्ति तद्वदुत्प्लुत्य गच्छन्ति (पुरुष) हे रोगग्रस्त ! (तव-आत्मानम्-धनम्) तवात्मानं प्रति प्रीणनकरं रसमुत्स्रावयन्ति ॥८॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/06_oShadhivApaH_yA_jAtAH/12_ati_vishvAH.md">
@@ -3019,9 +2998,8 @@ Der Kräuter Düfte strömen aus, wie aus dem Stall die Heerde dringt, Um zu gew
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/10_ati_vishvAH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/10_ati_vishvAH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ओषधीस्तुतिः
@@ -3521,7 +3499,6 @@ Kein Hemmniss hält sie auf, sie sind der Dieb, der durch die Zäune bricht, Die
 पदार्थान्वयभाषाः -  (स्तेन-इव वज्रम्-अति-अक्रमुः) चोरो यथा गोस्थानमतिक्राम्यति त्रोटयति तथा (विश्वाः-परिष्ठाः-ओषधीः) सर्वाः सर्वतो वर्त्तमाना ओषधयः (तन्वः-यत्-किं च रपः) शरीरस्य यत्किं च रपः शरीरनाशको दोषोऽस्ति (प्र अचुच्यवुः) तं प्रच्युतं कुरुत ॥१०॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/06_oShadhivApaH_yA_jAtAH/13_yAs_ta.md">
@@ -3545,9 +3522,8 @@ Kein Hemmniss hält sie auf, sie sind der Dieb, der durch die Zäune bricht, Die
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/06_oShadhivApaH_yA_jAtAH/13_yAs_ta.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/2/06_oShadhivApaH_yA_jAtAH/13_yAs_ta.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Those [3] that have mounted thy self, That have entered every limb,  
@@ -3620,7 +3596,6 @@ let them thrust away your consumption, like a fierce arbiter in the midst.
 हे यजमान ते तवाऽऽत्मानं शरीरं या ओषधय आतस्थु-राक्रम्य तिष्ठन्ति, या ओषधयः परुःपरुराविविशू रसरूपेण तत्तत्पर्व प्रविष्टवत्यस्ताः सर्वास्ते तव यक्ष्मं रोगं विबाधन्तां विशेषेण नाशयन्तु ।   तत्र दृष्टान्तः—मध्यमशीरिव, मध्यमेन स्वकीयपरकीयपक्षपातरहितेन शास्त्रीयमार्गेण शेते वर्तत इति **मध्यमशीः** तादृशो राजा दुष्टान्त्पत्युग्रो भूत्वा यथा विनाशयति तद्वत् ।
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/06_oShadhivApaH_yA_jAtAH/14_sAkay.N_yakhShma.md">
@@ -3644,9 +3619,8 @@ let them thrust away your consumption, like a fierce arbiter in the midst.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/13_sAkaM_yaxma.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/13_sAkaM_yaxma.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ओषधीस्तुतिः
@@ -4076,7 +4050,6 @@ So fliege Krankheit, flieg davon, mit Elstern, mit den Hähern flieg, Auf Windes
 पदार्थान्वयभाषाः -  (यक्ष्म) हे राजरोग ! त्वम् (चाषेण साकं प्र पत) ओषधीनां भक्षणेन सहैव “चष भक्षणे” [भ्वादि०] शरीराद् बहिः प्रपतनं कुरु वमनरीत्या (किकिदीविना) किं किमिति कटुकगण्डूषेण सह प्रपतनं कुरु (वातस्य ध्राज्या साकं नश्य) अपानवायोर्वेगेन सह नष्टो भव (निहाकया साकम्) नितरां खङ्खङ्कारष्ठीवनक्रियया सह नष्टो भव ॥१३॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/06_oShadhivApaH_yA_jAtAH/15_ashvAvatIM_somavatIm.md">
@@ -4100,9 +4073,8 @@ So fliege Krankheit, flieg davon, mit Elstern, mit den Hähern flieg, Auf Windes
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/07_ashvAvatIM_somAvatImUrjayantImudojasam.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/07_ashvAvatIM_somAvatImUrjayantImudojasam.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ओषधीस्तुतिः
@@ -4522,7 +4494,6 @@ Das wäss'rige, das milchige, das nährende, das kräftige – Beisammen sind si
 पदार्थान्वयभाषाः -  (अश्वावतीम्) अश्ववच्छक्तिमतीमश्वगन्धादिकां (सोमावतीम्) सोम्यरसवतीम् (ऊर्जयन्तीम्) बलकारिणीम् (उदोजसाम्) उत्साहवतीम्-तथा (सर्वाः-ओषधीः) सर्वाः खल्वोषधीः (अस्मै-अरिष्टतातये) एतस्मै रोगिणे जनाय अरिष्टकरणाय रोगविमुक्तये (आवित्सि) अहं भिषग्जानामि यद्वोपयुञ्जे ॥७॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/06_oShadhivApaH_yA_jAtAH/16_yApH_phalinIr.md">
@@ -4546,9 +4517,8 @@ Das wäss'rige, das milchige, das nährende, das kräftige – Beisammen sind si
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/15_yAH_phalinIryA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/15_yAH_phalinIryA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ओषधीस्तुतिः
@@ -4938,7 +4908,6 @@ Was Früchte trägt, was ohne Frucht, was blühend ist, was blütelos, Sie möge
 पदार्थान्वयभाषाः -  (याः) या ओषधयः (फलिनीः) प्रशस्तफलवत्यः (याः-अफलाः) याः फलरहिताः (याः-अपुष्पाः) याः पुष्परहिताः (याः-च पुष्पिणीः) या बहुपुष्पवत्यः (ताः) ताः खलु (बृहस्पतिप्रसूताः) महाविदुषा भिषजा प्रेरिताः प्रयुक्ताः (नः) अस्मान् (अहंसः-मुञ्चन्तु) रोगदुःखात् “अंहसः रोगदुःखात्” [यजु० १२।८९ दयानन्दः] मोचयन्तु ॥१५॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/06_oShadhivApaH_yA_jAtAH/17_yA_oShadhayas.md">
@@ -5027,9 +4996,8 @@ Impel us to long life.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/17_avapatantIravadandiva_oShadhayaspari.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/17_avapatantIravadandiva_oShadhayaspari.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ओषधीस्तुतिः
@@ -5503,7 +5471,6 @@ Als von dem Himmel einst herab die Kräuter flogen, sprachen sie: Wen wir am Leb
 पदार्थान्वयभाषाः -  (दिवः-अवपतन्तीः-ओषधयः-परि-अवदन्) आकाशात् खलु जलरूपेण नीचैर्भूमौ प्रगच्छन्त्यः-ओषधयः सर्वतोभावेन घोषयन्तीव (यं जीवम्-अश्नवामहै) यं प्राणधारिणं व्याप्नुयामः (सः-पुरुषः-न रिष्याति) स जनो न पुना रोगेण पीडितो भवति ॥१७॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/06_oShadhivApaH_yA_jAtAH/19_yAsh_chedam.md">
@@ -5594,9 +5561,8 @@ Give ye him healing.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/20_mA_vo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/20_mA_vo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ओषधीस्तुतिः
@@ -5979,7 +5945,6 @@ Nicht nehme Schaden wer euch gräbt, noch der, für den ich grabe euch; Was zwei
 - गान्धारः
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/2/06_oShadhivApaH_yA_jAtAH/21_oShadhayas_sav.Nvadante.md">

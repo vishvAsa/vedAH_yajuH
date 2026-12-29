@@ -154,9 +154,8 @@ ____
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/02_barhirAstaraNam/14_praiyam_agAd.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/02_barhirAstaraNam/14_praiyam_agAd.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The Vedi hath come to the sacrificial straw,  
@@ -237,7 +236,6 @@ The delightful straw for the gods to sit on here.
 सदेर्ण्यन्तात् 'कृत्यार्थे तवैकेन्' (पा.सू. 3.4.14) इति केन्प्रत्ययः । 'बहुळं संज्ञाछन्दसोः' (उ.सू. 190) इति णेर्लुक् । 'न लुमता' (पा.सू. 1.1.63) इति वृद्ध्यभावः । कृदुत्तरपदप्रकृतिस्वरेण ('ञ्नित्यादिः' (पा.सू. 6.1.197) इति) नित्त्वात् आद्युदात्तः ॥
 </details>
 </details>
-
 </div>
 
 ____
@@ -275,6 +273,7 @@ Thou art impelled by the gods.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - देवा᳓नाम् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- परि-सूत᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -443,6 +442,7 @@ Let me come to no harm in cutting thee.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- आ-छेत्ता᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (तृच् प्रत्ययस्वरः पा॰ ३.१.३))
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - रिषम्
@@ -489,6 +489,7 @@ O divine straw, rise with a hundred shoots,
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - दे᳓व-बर्हिः
+- शत᳓-वल्शम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - रोह (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -626,6 +627,7 @@ I gather thee with good gathering.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सु-सम्भृ᳓ता
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - भरामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -718,6 +720,7 @@ the cord of Indrani.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - इन्द्राण्यै᳓
+- सं-न᳓हनम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -855,6 +858,7 @@ I hold thee up with the arms of Indra,
 
 - इ᳓न्द्रस्य (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- बाहु᳓-भ्याम्
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - यच्छे
 </details>
@@ -1016,6 +1020,7 @@ Thou art going to the gods.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- देवं-गम᳓म् (समासस्य पा॰ ६.१.२२३)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 

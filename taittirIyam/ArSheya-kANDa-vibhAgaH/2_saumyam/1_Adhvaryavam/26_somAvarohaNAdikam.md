@@ -391,8 +391,12 @@ let creatures descend to thee.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- प्र-जाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - त्व᳓म्
+- उप-अ᳓वरोह (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
+- प्र-जाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - त्वा᳓म्
+- उप-अ᳓वरोहन्तु (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१, शप् अनुदात्त पा॰ ३.१.४)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -428,9 +432,8 @@ ________
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/13_somAvarohaNAdikam/02_shRNotv_agnis.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/13_somAvarohaNAdikam/02_shRNotv_agnis.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Let Agni (kindled) with the kindling-stick hear my appeal, Let the waters hear, and the divine Dhisanas;  
@@ -521,7 +524,6 @@ Hear, O pressing stones, now the sacrifice of the wise one; may the god Savitṛ
 किञ्च - देवस्सविता सर्वस्य प्रेरकः मे मदीयं हवं शृणोतु । 'सवितृप्रसूत एव देवताभ्यो निवेद्यापोच्छैति' `इति ब्राह्मणम् । अग्न्यादयो मे हवं श्रुत्वा आगच्छन्तु, यज्ञं निर्वर्तयन्त्विति भावः ॥
 </details>
 </details>
-
 </div>
 
 ________
@@ -540,9 +542,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/13_somAvarohaNAdikam/03_devIr_Apo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/13_somAvarohaNAdikam/03_devIr_Apo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम् (संयुक्तम्)</summary>
 
 देवी॑रापो अपान्नपा॒द्य ऊ॒र्मिर्ह॑वि॒ष्य॑ इन्द्रि॒यावा॑न्म॒दिन्त॑मः
@@ -605,7 +606,6 @@ Pure to the drinkers of the pure, (to them) whose share ye are;
 पुनश्च विशेष्यते - शुक्रं सोमं सोमीभविष्यन्तम् । केभ्यः? शुक्रपेभ्यः देवानां मध्ये ये शुक्रपास्सोमपास्तेभ्यः । पुनश्च देवा विशेष्यन्ते - हे आपः येषां देवानां यूयं भागस्स्थ्य भागभूता भविष्यथ तेभ्यो धत्तेति । भागशब्दः 'कर्षात्वतः' इत्यन्तोदात्तः ॥
 </details>
 </details>
-
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -761,9 +761,8 @@ ________
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/027/07_yamagne_pRtsu.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/027/07_yamagne_pRtsu.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -1105,7 +1104,6 @@ Der Sterbliche, den, Agni, du in Schlachten schützest und beeilst, Erlanget ste
 भावार्थभाषाः -  जसा जगदीश्वर अनादीकाळापासून असलेल्या प्रजेचे रक्षण, रचना व व्यवस्था करणारा आहे, तसे जो माणूस या सर्वव्यापी सर्व प्रकारे रक्षण करणाऱ्या परमेश्वराची उपासना करून यथोक्त काम करतो, त्याला कधी त्रास होत नाही व त्याचा पराभव होत नाही. ॥ ७ ॥
 </details>
 </details>
-
 </div>
 
 इति तृतीये त्रयोदशोनुवाकः ॥

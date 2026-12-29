@@ -56,9 +56,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/03_vratagrahaNAd_devayajana-prAptiM_yAvat/02_daivIn_dhiyam.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/03_vratagrahaNAd_devayajana-prAptiM_yAvat/02_daivIn_dhiyam.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The thought divine we meditate,  
@@ -118,7 +117,6 @@ May it guide us safely according as we will.
 व्युष्टिः सु-प्रभातं कृत्स्न-यज्ञ-प्रकाशनम् इत्य् अर्थः।
 </details>
 </details>
-
 </div>
 
 ________
@@ -154,9 +152,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/03_vratagrahaNAd_devayajana-prAptiM_yAvat/03_ye_devA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/03_vratagrahaNAd_devayajana-prAptiM_yAvat/03_ye_devA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 The gods, mind-born, mind-using,  
@@ -252,7 +249,6 @@ To them honour! to them hail!
 
 </details>
 </details>
-
 </div>
 
 ________
@@ -293,9 +289,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/03_vratagrahaNAd_devayajana-prAptiM_yAvat/04_agne_tvam.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/03_vratagrahaNAd_devayajana-prAptiM_yAvat/04_agne_tvam.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 O Agni, be thou wakeful;  
@@ -354,7 +349,6 @@ Grant to us to wake again.
 इति।
 </details>
 </details>
-
 </div>
 
 ________
@@ -731,9 +725,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/03_vratagrahaNAd_devayajana-prAptiM_yAvat/05_vishve_devA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/03_vratagrahaNAd_devayajana-prAptiM_yAvat/05_vishve_devA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 All the gods have surrounded me,  
@@ -823,7 +816,6 @@ The god Savitr the giver of brightness.
 एना हिरण्यादि-रूपा दित्सिता दक्षिणाः।
 </details>
 </details>
-
 </div>
 
 ________
@@ -855,9 +847,8 @@ ________
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/03_vratagrahaNAd_devayajana-prAptiM_yAvat/06_rAsveyat_somA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/03_vratagrahaNAd_devayajana-prAptiM_yAvat/06_rAsveyat_somA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 O Soma, give so much, and bear more hither.  
@@ -910,7 +901,6 @@ Let me not be parted with life.
 किञ्च - इदं चाप्यस्तु - अस्मान् पृणन् धनेन पूरयन् पुर[न?]स्स्वयमपि पूर्त्या धनपोषेण मा विराधि धनपोषेण वियुक्तो मा कारि । अहं चायुषा मा विरात्सि वियुक्तो माकार्षि । पॄ पालनपूरणयोः क्रैयादिकः; प्वादित्वाद्ध्रस्वः, शतरि कृते विकरणस्वरस्तु लसार्वधातुकस्वरेण न बाध्यत इति शतुरेवोदात्तत्वम्, सत्यामपि सतिशिष्टेन बाधायां 'श्नाभ्यस्तयोरातः' इत्याकारलोपे उदात्तनिवृत्तिस्वरेण शतुरेवोदात्तत्वम्, ततः क्तिनि तु सति 'ऋकारल्वादिभ्यः' इति निष्ठावद्भावे प्राप्ते 'न ध्याख्यापृमूर्छिमदाम्' इति प्रतिषिद्ध्यते, तत्र व्यत्ययेन विभक्तेरुदात्तत्वम् । यद्वा - पूर्यते पुरुषोनयेति पूर्तिः, धनस्येयं संज्ञा । 'क्तिच्क्तौ च संज्ञायाम्' इति क्तिचि । 'उदात्तयणो हर्ल्पूवात्' इति विभक्तेरुदात्तत्वम् ॥
 </details>
 </details>
-
 </div>
 
 ________
@@ -1484,9 +1474,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/03_vratagrahaNAd_devayajana-prAptiM_yAvat/07_devIr_Apo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/03_vratagrahaNAd_devayajana-prAptiM_yAvat/07_devIr_Apo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 O divine waters, son of the waters, the stream  
@@ -1589,7 +1578,6 @@ Along an unbroken web of earth may I go.
 
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1640,6 +1628,7 @@ Along an unbroken web of earth may I go.
 - यः᳓
 - ऊर्मिः᳓
 - हविष्यः᳙ (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- इन्द्रिय᳓-वान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - मदि᳓न्तमः (तमप् पित् अनुदात्तः पा॰ ३.१.४)
 - त᳓म्
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
@@ -1781,6 +1770,7 @@ May Brhaspati be thy leader
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - बृ᳓हस्प᳓तिः
+- पुरः-एता᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (तृच् प्रत्ययस्वरः पा॰ ३.१.३))
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -1919,9 +1909,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/03_vratagrahaNAd_devayajana-prAptiM_yAvat/08_Aidam_aganma.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/03_vratagrahaNAd_devayajana-prAptiM_yAvat/08_Aidam_aganma.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 We have come to the place on earth for sacrifice to the gods,  
@@ -1999,7 +1988,6 @@ Let us rejoice in fullness of wealth, in sustenance.
 अध्वर्यु-प्रभृतयो ब्राह्मणा यद् देव-यजनम् इदानीम् अधितिष्ठन्ति तद् देवाः स्वयं सेवमाना एतान् सेवन्ते। यो यजते स एष संतरतीत्य् अन्वयः।
 </details>
 </details>
-
 </div>
 
 इति द्वितीये तृतीयोनुवाकः

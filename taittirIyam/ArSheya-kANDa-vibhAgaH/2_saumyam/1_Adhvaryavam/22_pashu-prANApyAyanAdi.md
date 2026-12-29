@@ -88,6 +88,7 @@ let thy breath swell,
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- प्र-अनः᳓ (समासस्य पा॰ ६.१.२२३)
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - प्यायताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -220,9 +221,8 @@ _______
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/09_pashu-prANApyAyanAdi/02_yA_te.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/3_agniShToma-pashv-Adi/09_pashu-prANApyAyanAdi/02_yA_te.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>मूलम् (संयुक्तम्)</summary>
 
 या ते॑ प्रा॒णाञ्छुग्ज॒गाम॒ या चक्षु॒र्या श्रोत्रय्ँ॒यत्ते॑ क्रू॒रय्ँयदास्थि॑त॒न्तत्त॒ आ प्या॑यता॒न्तत्त॑ ए॒तेन॑ शुन्धताम्
@@ -288,7 +288,6 @@ let that hereby be pure.
 हे पशो त्वदीयान्प्राणान् या शुक् जगाम प्राप या चक्षुर्जगाम या च श्रोत्रं जगाम, यच्च ते क्रूरमस्माभिः कृतम् । किं पुनस्तत्? निकर्तनमेव । यच्चान्यद्रक्षःप्रभृति मांसलोभेन त्वामास्थितं आश्रित्य स्थितम् । 'गतिरनन्तरः' इति पूर्वपदप्रकृतिस्वरत्वम् । तत्ततः । 'सुपां सुलुक्' इति पञ्चम्या लुक् । ततश्शुचः क्रूरादास्थातुश्च त्वदीय प्राणादिकं सर्वमाप्यायतां तस्मादनिष्टरूपान्निर्मुक्तं वर्धताम् । किञ्च – तस्मादेव निर्मुक्तमेतेन प्रक्षालनेन शुन्धतां शुद्धं भवतु । व्यत्ययेनात्मनेपदम् ॥
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -326,6 +325,7 @@ let that hereby be pure.
 
 - या᳓
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
+- प्र-अना᳓न् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - शु᳓क्
 - जगा᳓म
 - या᳓
@@ -336,6 +336,7 @@ let that hereby be pure.
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - क्रूर᳓म्
 - य᳓त्
+- आ᳓-स्थितम् (गतिरनन्तरः पा॰ ६.२.४९)
 - त᳓त्
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
@@ -517,6 +518,7 @@ Hail to the waters [1]!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - श᳓म्
+- अत्-भ्यः᳓
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -554,6 +556,7 @@ Hail to the plants!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - श᳓म्
+- ओ᳓षधि-भ्यः
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -631,6 +634,7 @@ Hail to night and day!
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - श᳓म्
+- अ᳓हः-भ्याम्
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1014,7 +1018,7 @@ In ghee, O sky and earth, be covered.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - घृते᳓न (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
-- द्या᳓वा᳓-पृथिवी (देवताद्वन्द्वे च पा॰ ६.२.१४१)
+- द्यावा-पृथिवी
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - ऊर्ण्वाथाम्
 </details>
@@ -1237,6 +1241,7 @@ Hail! go to Urdhva-nabhas, offspring of the Maruts.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+- ऊर्ध्व᳓-नभसम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - मारुत᳓म्
 - गच्छतम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

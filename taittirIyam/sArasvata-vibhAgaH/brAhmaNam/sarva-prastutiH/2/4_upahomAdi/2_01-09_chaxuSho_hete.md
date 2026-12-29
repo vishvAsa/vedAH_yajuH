@@ -28,9 +28,8 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/02_chaxuSho_hete.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/02_chaxuSho_hete.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Missile of the eye, missile of the mind,  
@@ -74,7 +73,6 @@ render him missile-less through your missile, O Agni!
 चक्षुरादीनां ज्ञानेन्द्रियाणां शत्रुसंबन्धिनां हे! हेते! विनाशहेतो! मनसस्चान्तःकरणस्य हेते! वागादीनां च कर्मेन्द्रियाणां हेते! ब्रह्मणो मन्त्रस्य कर्मणो वा हेते! यो मामघायुः अघं पापं वधादिकं ममेच्छन् 'छन्दसि परेच्छायामपि' इति क्यच् । 'अश्वाघस्स्यात्' इत्यात्वम् । अभिदासति क्षपयति 'दमु उपक्षये' वर्णविकारश्छान्दसः । हे! अग्ने! तदीयचक्षुरादिविनाशक! तं मेन्या वज्ज्रेणायुधेन अमेनिं अशरीरं कृणु कुरु । अमनस्कमित्येके । मारयेति यावत् ॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_01-09_chaxuSho_hete/05_yo_mA.md">
@@ -90,9 +88,8 @@ render him missile-less through your missile, O Agni!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/05_yo_mA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/05_yo_mA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Whoever attacks me with the eye, whoever with the mind,  
@@ -136,7 +133,6 @@ render that one missile-less!
 2यो मेति बृहतीविशेषः ॥ यो मां चक्षुरादिना अघायुः चक्षुरादिविनाशरूपं ममेच्छन् मामभिदासति अमुं अमुकशर्माणं मेन्या तया अमेनिं कृणु हे! अग्ने! ॥
 </details>
 </details>
-
 </div>
 
 ## अभिचार-प्रतीकारः
@@ -154,9 +150,8 @@ render that one missile-less!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/08_yat_kinchAsau.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/08_yat_kinchAsau.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Whatever that man offers with mind or with speech,  
@@ -205,7 +200,6 @@ strike down his offerings before they are accomplished!
 3यत्किंचेति त्रिष्टुप् ॥ असौ अमुकनामा मम मरणार्थं यत्किंचिन्मनसा वाचा च यज्ञैर्जुहोति हविर्भिस्माधनैः, तत् तदा अस्य आहुतीर्हन्तु मृत्युः । निर्ऋत्या कृच्छ्रवत्या संविदानः ऐकमत्यं गतः आदिष्टात्पुरा प्रागेव देवतादेशात् प्रागेव हन्तु उत्तरकाले हन्तुमशक्यत्वात् ॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_01-09_chaxuSho_hete/11_yAtudhAnA_nirRtir.md">
@@ -221,9 +215,8 @@ strike down his offerings before they are accomplished!
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/11_yAtudhAnA_nirRtir.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/11_yAtudhAnA_nirRtir.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 The sorcerers, Nirṛti, and the rakṣas—  
@@ -244,14 +237,14 @@ impelled by Indra, let them churn out his clarified butter;
 - यातु-धा᳓नाः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७), *TS*-1/2, *RV*-3/22, *AV*-5/42, *VS-M*-1/4, *VS-K*-1/3, *MS*-0/1)
 - निः᳓-ऋतिः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२, *TS*-2/24, *RV*-9/24, *AV*-13/39, *VS-M*-1/6, *VS-K*-1/2, *KS*-1/3, *MS*-13/37)
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-1105, *RV*-2810, *TK*-33, *AV*-1042, *VS-M*-464, *VS-K*-399, *KS*-205, *MS*-1134)
-- दुर᳓क्षः
+- दुर᳓क्षः (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - ते᳓ (*TS*-451, *RV*-282, *TK*-12, *AV*-224, *VS-M*-118, *VS-K*-83, *KS*-76, *MS*-389)
 - अस्य (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२, *TS*-315, *RV*-415, *TK*-24, *AV*-256, *VS-M*-56, *VS-K*-41, *KS*-50, *MS*-383)
 - घ्नन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-1, *AV*-4)
 - अ᳓नृतेन (*RV*-1, *AV*-3, *MS*-3)
 - सत्य᳓म् (*TS*-20/67, *RV*-52/133, *TK*-25/44, *AV*-33/71, *VS-M*-19/36, *VS-K*-23/44, *KS*-5/13, *MS*-57/91)
 - इ᳓न्द्र (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-19/20, *RV*-226/237, *TK*-1, *AV*-94, *VS-M*-19, *VS-K*-23, *KS*-1, *MS*-7/10)
-- इषिताः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- इषिताः (उत्तरपद-खण्डः — पूर्वपदेन सह समासः)
 - आ᳓ज्यम् (*TS*-32/54, *RV*-3/6, *TK*-0/1, *AV*-14/27, *VS-M*-4/44, *VS-K*-4/26, *KS*-10, *MS*-30/89)
 - अस्य (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२, *TS*-315, *RV*-415, *TK*-24, *AV*-256, *VS-M*-56, *VS-K*-41, *KS*-50, *MS*-383)
 - मथ्नन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *AV*-1)
@@ -268,7 +261,6 @@ impelled by Indra, let them churn out his clarified butter;
 4यातुधाना इति त्रिष्टुप् ॥ दक्षिणादिग्वासिनी निर्ऋतिरुक्ता । रक्षः प्रसिद्धम् । ते यज्ञविद्वेषिणः सर्वे अस्य मदीयस्य शत्रोः सत्यं यागफलं आदु अनन्तरमेव घ्नन्तु अनृतेन विपरीतसाधनेन । पुंसश्शेषश्छान्दसः । किंच ते सर्वेऽपि इन्द्रेषिता इन्द्रेण प्रेषिताः आज्यं आज्यादिकं हविः मथ्नन्तु । मा तत्समृद्धि तत्कर्म संगतर्द्धिकं समृद्धं मा भूत् । यदसौ यज्ञशर्मा करोति साधयति । यद्वा - तत्कर्म मा समृद्धिं यत्करोति कर्म अमुकः । च्लेः वर्णविकारः ॥
 </details>
 </details>
-
 </div>
 
 ## प्रतिज्ञा
@@ -286,9 +278,8 @@ impelled by Indra, let them churn out his clarified butter;
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/14_hanmi_te-ham.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/14_hanmi_te-ham.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 let not that which he performs succeed!  
@@ -314,7 +305,7 @@ I strike your prepared oblation,
 - यः᳓ (*TS*-687, *RV*-1038, *TK*-123, *AV*-928, *VS-M*-145, *VS-K*-109, *KS*-156, *MS*-766)
 - मे (अनुदात्तम्, पा॰ ८.१.२२, *TS*-585, *RV*-303, *TK*-30, *AV*-402, *VS-M*-503, *VS-K*-332, *KS*-321, *MS*-469)
 - घोर᳓ (*TS*-1/3, *RV*-6, *AV*-9, *MS*-6)
-- म᳓चीकृतः
+- म᳓चीकृतः (प्रातिपदिकस्वरः पा॰ ३.१.४)
 - अ᳓पाञ्चौ (क्विन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *AV*-1/3)
 - ते (अनुदात्तम्, पा॰ ८.१.२२, *TS*-541, *RV*-1280, *TK*-35, *AV*-1022, *VS-M*-391, *VS-K*-300, *KS*-163, *MS*-513)
 - उभौ᳓ (*TS*-8/59, *RV*-6/137, *TK*-0/1, *AV*-15/82, *VS-M*-3/28, *VS-K*-2/32, *KS*-1/5, *MS*-11/61)
@@ -329,7 +320,6 @@ I strike your prepared oblation,
 5हन्मि त इत्याद्या अनुष्टुभः ॥ शत्रो! त्वदीयं कृतं हविः अहं हन्मि नाशयामि यस्त्वं मे घोरं क्रूरं आयुरादिकं अचीकृतः कृन्तासि । 'कृती छेदने' । किंच तव ते उभावपि बाहू अपाञ्चौ अपगतौ आस्यं च अपनह्यामि ॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_01-09_chaxuSho_hete/17_apanahyAmi_te.md">
@@ -345,9 +335,8 @@ I strike your prepared oblation,
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/17_apanahyAmi_te.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/17_apanahyAmi_te.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 both your arms turned backwards  
@@ -389,7 +378,6 @@ by the brahman of god Agni,
 6अपनह्यामीत्याद्यर्धर्चो गतः । अग्नेर्देवस्य दीप्तिमतः ब्रह्मणा तेजसा कर्मणा वा ते त्वदीयं कृतं सर्वमपि कर्म अवधिषं हतवानेवास्मि ॥
 </details>
 </details>
-
 </div>
 
 ## अभिचार-प्रतीकारः
@@ -407,9 +395,8 @@ by the brahman of god Agni,
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/20_purA.amuShya.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/20_purA.amuShya.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 I have struck down all your preparation.  
@@ -435,7 +422,7 @@ may our offering be well sacrificed;
 - देवे᳓षु (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३, *TS*-41/984, *RV*-100/1342, *TK*-1/31, *AV*-26/707, *VS-M*-35/527, *VS-K*-30/490, *KS*-6/200, *MS*-43/1015)
 - नः (अनुदात्तम्, पा॰ ८.१.२१, *TS*-587, *RV*-2404, *TK*-10, *AV*-1015, *VS-M*-440, *VS-K*-368, *KS*-117, *MS*-431)
 - कृधि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-28, *RV*-76, *AV*-42, *VS-M*-16, *VS-K*-17, *KS*-8, *MS*-17)
-- स्वि᳙ष्टम्
+- स्वि᳙ष्टम् (उदात्तस्वरितयोर्यणः स्वरितोऽनुदात्तस्य पा॰ ८.२.४)
 - अस्मा᳓कम् (*TS*-18, *RV*-106/117, *AV*-309/312, *VS-M*-15, *VS-K*-13, *KS*-2, *MS*-32)
 - भूयात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-6, *AV*-1, *VS-M*-7, *VS-K*-4, *KS*-1, *MS*-4)
 - मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-205, *RV*-389, *TK*-15, *AV*-415, *VS-M*-146, *VS-K*-109, *KS*-56, *MS*-200)
@@ -450,7 +437,6 @@ may our offering be well sacrificed;
 7पुराऽमुष्येति ॥ अमुष्य यज्ञशर्मणो वषट्कारात्पुरैव अस्माकं यज्ञं देवेषु कृधि कुरु स्थापय । अस्य यज्ञः छिनत्तु । अस्माकं स्विष्टं भूयात् । अस्मान् मा प्रापन् अप्राप्यैव विनश्यन्तु ॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_01-09_chaxuSho_hete/23_anti_dUre.md">
@@ -466,9 +452,8 @@ may our offering be well sacrificed;
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/23_anti_dUre.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/23_anti_dUre.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 let not hostile forces reach us!  
@@ -507,7 +492,6 @@ Through the vaṣaṭ-call as a vajra,
 8अन्ति दूर इत्यादि ॥ अन्तिके दूरे वा सतः भ्रातृव्यस्य शत्रोः 'कादिलोपो बहुलम्' इत्यन्तिकस्य लोपः । अभिदासतः मामुपक्षयितुं प्रवृत्तस्य संबन्धिनीं तेन कृतां कृत्यां वज्रस्थानीयेन वषट्कारेण अहं हन्मि त्वत्प्रसादात् ॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_01-09_chaxuSho_hete/26_yo_mA.md">
@@ -523,9 +507,8 @@ Through the vaṣaṭ-call as a vajra,
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/26_yo_mA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_01-09_chaxuSho_hete/26_yo_mA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 I strike the sorcery that has been performed.  
@@ -558,7 +541,7 @@ and at the morning of the day looks maliciously upon me,
 - इन्द्र (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-36, *RV*-840, *TK*-6, *AV*-207, *VS-M*-38, *VS-K*-20, *KS*-9, *MS*-35)
 - व᳓ज्रेण (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-22/119, *RV*-34/137, *TK*-1/2, *AV*-18/54, *VS-M*-2/7, *VS-K*-0/2, *KS*-4/17, *MS*-31/142)
 - भाः᳓ (*TS*-9, *RV*-9, *TK*-3, *AV*-1, *VS-M*-2, *VS-K*-3, *MS*-4)
-- आतृ
+- आतृ (सन्दिग्ध-विच्छेदः / अस्वरित-मूलम्)
 - वि (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१, *TK*-3, *AV*-1, *VS-M*-2, *VS-K*-2, *KS*-21, *MS*-117)
 - अम् (*AV*-1)
 - पादय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *AV*-4)
@@ -570,5 +553,4 @@ and at the morning of the day looks maliciously upon me,
 9यो मा नक्तमिति ॥ नक्तं दिवा च अह्नोपि सायं प्रातश्च अविरतं यो मां निपीयति नियमेन पिबति शोषयति अद्य अस्मिन् कर्मणि अप्रतिहतशक्त्या तं भ्रातृव्यं पादयामसि गमयामः मनुष्यलोकात् हे! इन्द्र! त्वत्प्रसादात् ॥
 </details>
 </details>
-
 </div>

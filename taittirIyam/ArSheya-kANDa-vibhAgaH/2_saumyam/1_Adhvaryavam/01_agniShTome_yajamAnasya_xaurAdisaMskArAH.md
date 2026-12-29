@@ -153,6 +153,7 @@ For length of days, for glory.
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - उन्दन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - जीव᳓से
+- दीर्घायु-त्वा᳓य (त्व प्रत्ययस्वरः पा॰ ३.१.३)
 - व᳓र्चसे (शप् अनुदात्त पा॰ ३.१.४)
 </details>
 
@@ -346,6 +347,7 @@ Obedient to the gods I shear these.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- देव-श्रूः᳓ (समासस्य पा॰ ६.१.२२३)
 - एता᳓नि (क्त प्रत्ययस्वरः पा॰ ३.१.३)
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - वपे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -431,9 +433,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/04/06_Apo_asmAn_mAtaraH.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/04/06_Apo_asmAn_mAtaraH.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Griffith</summary>
 
 The Mother Floods shall make us bright and shining, cleansers of holy oil, with oil shall cleanse us.
@@ -527,7 +528,6 @@ With ghee let those that purify our ghee purify us.
 आपस्तम्बस् त्व् एक-मन्त्रतां मन्यते। अस्मान् अस्मदीयान् यजमानान्। क्षरद् उदकम् अत्र घृतम्। तेन पुनन्ति पर्जन्यादयो घृतपुवः रिप्रं पापम्। इमा आपः सर्वं पापम् अस्मत्तो ऽपनयन्तु।
 </details>
 </details>
-
 </div>
 
 ________
@@ -814,6 +814,7 @@ splendour [1] place in me.
 - महीना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
 - प᳓यः
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- वर्चः-धाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - व᳓र्चः
 - म᳓यि
@@ -921,6 +922,7 @@ guard my eye.
 - वृत्र᳓स्य
 - कनी᳓निका
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- चक्षुः-पाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - च᳓क्षुः
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
@@ -999,9 +1001,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/01_agniShTome_yajamAnasya_xaurAdisaMskArAH/03_chitpatis_tvA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/01_agniShTome_yajamAnasya_xaurAdisaMskArAH/03_chitpatis_tvA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 Let the lord of thought purify thee, let the lord of speech purify thee, let the god Savitr purify thee  
@@ -1086,7 +1087,6 @@ With the rays of the bright sun.
 [[P201]]
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/2_somayAgArambhaH/01_agniShTome_yajamAnasya_xaurAdisaMskArAH/04_vAkpatistvA_punAtu.md">
@@ -1102,9 +1102,8 @@ With the rays of the bright sun.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/01_agniShTome_yajamAnasya_xaurAdisaMskArAH/04_vAkpatistvA_punAtu.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/01_agniShTome_yajamAnasya_xaurAdisaMskArAH/04_vAkpatistvA_punAtu.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 let the lord of speech purify thee  
@@ -1153,7 +1152,6 @@ With the rays of the bright sun.
 **वसोर्** जगतां वासहेतोः **सूर्यस्य** मण्डलात्मनो **रश्मिभिः** जगतां शुद्धि-हेतुभिः **उत्पुनातु** । वसेः करणे उप्रत्ययः, (उ.सू. 10) स च नित् ।
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/2_somayAgArambhaH/01_agniShTome_yajamAnasya_xaurAdisaMskArAH/05_devas_tvA.md">
@@ -1168,9 +1166,8 @@ With the rays of the bright sun.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/01_agniShTome_yajamAnasya_xaurAdisaMskArAH/05_devas_tvA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/01_agniShTome_yajamAnasya_xaurAdisaMskArAH/05_devas_tvA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 let the god Savitr purify thee  
@@ -1225,7 +1222,6 @@ May the divine Savitṛ purify you with an unbroken strainer, with the rays of t
 **वसोर्** जगतां वासहेतोः **सूर्यस्य** मण्डलात्मनो **रश्मिभिः** जगतां शुद्धि-हेतुभिः **उत्पुनातु** । वसेः करणे उप्रत्ययः, (उ.सू. 10) स च नित् ।
 </details>
 </details>
-
 </div>
 
 ________
@@ -1273,6 +1269,7 @@ O lord of the purifier, with thy purifier for whatsoever I purify myself, that m
 
 - त᳓स्य
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
+- पवित्र-पते (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - पवि᳓त्रेण
 - य᳓स्मै
 - कम् (अनुदात्तम्, पा॰ ८.१.१८)
@@ -1336,9 +1333,8 @@ ________
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/01_agniShTome_yajamAnasya_xaurAdisaMskArAH/06_A_vo.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/2_somayAgArambhaH/01_agniShTome_yajamAnasya_xaurAdisaMskArAH/06_A_vo.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 We approach you, O gods,  
@@ -1390,7 +1386,6 @@ For that we ask you, O holy ones.
 हे देवा, युष्माकं संबन्धिन्य् अस्मिन्न् अध्वरे वयं सत्य-धर्माणो ऽवश्यंभाव्य्-अनुष्ठान-परा आगच्छामः। हे यज्ञ-संबन्धिनो देवा, यस्माद् आगुरी कर्मोद्यमे युष्मान् आह्वास्यामस् तस्माद् वयम् अत्रागच्छामः।
 </details>
 </details>
-
 </div>
 
 ________
@@ -1426,7 +1421,7 @@ Indra and Agni, heaven and earth, waters, plants.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
-- इ᳓न्द्राग्नी इ᳓ती᳓न्द्र-अग्नी
+- इ᳓न्द्र-अग्नी (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - द्या᳓वा-पृथिवी (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - ओषधीः
@@ -1496,6 +1491,7 @@ Thou art the lord of consecrations
 
 - त्व᳓म्
 - दीक्षा᳓णाम्
+- अ᳓धि-पतिः (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 

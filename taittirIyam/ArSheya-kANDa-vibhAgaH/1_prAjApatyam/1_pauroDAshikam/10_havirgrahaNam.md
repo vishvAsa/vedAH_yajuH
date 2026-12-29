@@ -172,11 +172,13 @@ May I not brush the place of the cattle, I brush thee that art strong and overco
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- गो-स्थ᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - निः᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - मृक्षम्
 - वाजि᳓नम्
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- सपत्न-साह᳓म् (समासस्य पा॰ ६.१.२२३)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - मार्ज्मि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -237,6 +239,7 @@ Speech, breath (may I not brush, I brush thee that art strong and overcomest foe
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - वा᳓चम्
+- प्र-अन᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -332,6 +335,7 @@ I brush thee that art strong and overcomest foes.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- प्र-जा᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - यो᳓निम्
 </details>
 
@@ -455,9 +459,8 @@ ____
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/10_havirgrahaNam/41_suprajasas_tvA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/10_havirgrahaNam/41_suprajasas_tvA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 With fair offspring, with noble husbands,  
@@ -495,7 +498,6 @@ The undeceivable, we that are not deceived.
 कीदृशं - सपत्नदम्भनं शत्रूणां विनाशसाधनम् । करणे ल्युटि, कृदुत्तरपदप्रकृतिस्वरत्वम् (पा.सू. 6.2.139) । यस्मादीदृशस्त्वं तस्मात् त्वामुपसीदामः । अदब्धासः त्वत्प्रसादेन केनाप्यहिंसिताः । 'आज्जसेरसुक्' (पा.सू. 7.1.50) । अदाभ्यं केनचिदप्यनभिभवनीयं त्वाम् । दभिः प्रकृत्यन्तरमस्तीति केचिदाहुः । 'दभेश्चेति वक्तव्यम्' (पा.सू. 3.1.124 वा 3) इति ण्यत्, उभयत्राप्यव्ययपूर्वपदप्रकृतिस्वरत्वम् (पा.सू. 6.2.139) ॥
 </details>
 </details>
-
 </div>
 
 ____
@@ -521,9 +523,8 @@ ____
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/10_havirgrahaNam/46_imav.N_viShyAmi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/10_havirgrahaNam/46_imav.N_viShyAmi.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 I loosen this bond of Varuna,  
@@ -571,7 +572,6 @@ I make it pleasant for me with my husband.
 किञ्च - धातुः प्रजापतेरपि योनौ स्थाने सुकृतस्य लोके शोभनकर्मसम्बन्धिनि लोके पत्या सह मे स्योनं सुखं करोमि, योक्त्रविमोकेन सम्यग्यज्ञनिष्पत्तेः । सुकृतशब्दोऽन्तोदात्तस्वरः ॥
 </details>
 </details>
-
 </div>
 
 ____
@@ -597,9 +597,8 @@ ____
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/10_havirgrahaNam/51_samAyuShA_samprajayA.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/1/1_darshapUrNamAsAdi/10_havirgrahaNam/51_samAyuShA_samprajayA.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Keith</summary>
 
 With life, with offspring,  
@@ -647,7 +646,6 @@ United be my spirit with my body.
 किञ्च - ममात्मा क्षेत्रज्ञस्तनुवा अविकलेन्द्रियेण शरीरेण संगच्च्छताम् । अनेन कर्मणा एतत्सर्वं ममास्त्विति । तनुवेति 'तन्वादीनां छन्दसि बहुलम्' (पा.सू. 6.4.77 वा 1) इत्युवङादेशः । ममेति 'युष्मदस्मदोर्ङसि' (पा.सू. 6.1.211) इत्याद्युदात्तत्वम् ॥
 </details>
 </details>
-
 </div>
 
 ____
@@ -845,6 +843,7 @@ for fair offspring.
 - च᳓क्षुषा
 - अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - ईक्षे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- सुप्रजाः-त्वा᳓य (त्व प्रत्ययस्वरः पा॰ ३.१.३)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -1068,6 +1067,7 @@ Be thou (good) for every sacrifice, for the gods, for every prayer.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- सु-भूः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - देवा᳓नाम् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - धा᳓म्ने-धाम्ने (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - देवे᳓भ्यः (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
