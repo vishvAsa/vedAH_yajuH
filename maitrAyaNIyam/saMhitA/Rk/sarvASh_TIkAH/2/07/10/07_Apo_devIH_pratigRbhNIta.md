@@ -56,7 +56,7 @@ While throwing the ashes into the water, they chant "O Divine Waters! receive th
 - स्योने᳓ (*TS*-2/14, *RV*-1/8, *TB*-0/10, *AV*-5/36, *SB-M*-3/10, *SB-K*-2/9, *VS-M*-2/10, *VS-K*-2/10, *KS*-2/6)
 - कृणुध्वम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-5, *RV*-23, *TB*-1, *AV*-3, *SB-M*-2, *SB-K*-2, *VS-M*-2, *VS-K*-1, *KS*-2)
 - सु-रभौ᳓ (*TS*-1, *VS-M*-1, *SB-M*-2)
-- उलोके᳓ (*MW*)
+- उलोके᳓ (फिषोऽन्त उदात्तः फि॰ १.१, *MW*)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - माध्यन्दिन-ब्राह्मणम्)</summary>

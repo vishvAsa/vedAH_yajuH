@@ -68,5 +68,5 @@ Royal power of course presses hard on the people. Hence he who wields royal powe
 - त᳓स्मात् (*TS*-468/4763, *RV*-15/3136, *TB*-241/2709, *TK*-8/363, *AV*-102/3165, *SB-M*-2753/20457, *VS-M*-11/768, *VS-K*-8/395, *KS*-80/1225, *MS*-495/5550)
 - राष्ट्री᳓ (*SB-M*-4)
 - वि᳓शम् (*Whitney*, *TS*-21/78, *RV*-1/133, *TB*-12/55, *TK*-0/3, *AV*-0/37, *SB-M*-43/192, *VS-M*-1/21, *VS-K*-1/8, *KS*-7/34, *MS*-31/105)
-- घातुकः᳓ (*Macdonell*, *Lanman*)
+- घातुकः᳓ (प्रत्ययस्वरः पा॰ ३.१.३, *Macdonell*, *Lanman*)
 </details>

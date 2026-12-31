@@ -53,6 +53,6 @@ Indeed this one (cow-speech) is the dominating one and this one is indeed sacrif
 - अ᳓दितिः (*TS*-38/95, *RV*-89/155, *TB*-23/43, *TK*-1/2, *AV*-28/48, *SB-M*-48/100, *VS-M*-27/63, *VS-K*-8/32, *KS*-12/29, *MS*-67/128)
 - अस्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-39, *AV*-15, *TS*-13, *TB*-11, *TK*-1, *KS*-5, *MS*-20)
 - उभयतः → **उभय᳓तः** (*TS*-28, *RV*-2, *TB*-19, *KS*-7, *MS*-34)
-- शीर्ष्णि᳓ (*MW*, *Macdonell*, *Lanman*)
+- शीर्ष्णि᳓ (फिषोऽन्त उदात्तः फि॰ १.१, *KS*-0/1, *MW*, *Macdonell*, *Lanman*)
 - इ᳓ति (*Whitney*, *TS*-1796, *AV*-1303, *TB*-1138, *RV*-83, *TK*-117, *VS-M*-2, *KS*-159, *MS*-1797)
 </details>

@@ -41,7 +41,7 @@ A black cloth for the Vāruṇa (oblation), for what is black belongs to Varuṇ
 
 <details><summary>पद-पाठः (यान्त्रिकः - काण्व-ब्राह्मणम्)</summary>
 
-- ग्रन्थिभिः᳓ (*MW*, *Macdonell*)
+- ग्रन्थिभिः᳓ (णिनि प्रत्ययस्वरः पा॰ ३.१.३, *MW*, *Macdonell*)
 - हि᳓ (*RV*-662, *TS*-456, *AV*-155, *TB*-212, *TK*-8, *VS-M*-48, *KS*-81, *MS*-717)
 - वा᳓सः (*Whitney*, *TS*-15/22, *RV*-8/12, *TB*-12/14, *TK*-1, *AV*-26/32, *SB-M*-35/54, *VS-M*-5, *VS-K*-3/4, *KS*-5, *MS*-28/30)
 - वारुण᳓म् (*TS*-19/31, *TB*-5/15, *AV*-0/2, *SB-M*-15/32, *VS-M*-0/4, *VS-K*-0/4, *KS*-6/7, *MS*-21/45)

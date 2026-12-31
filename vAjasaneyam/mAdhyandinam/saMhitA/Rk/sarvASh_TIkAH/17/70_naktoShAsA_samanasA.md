@@ -43,7 +43,7 @@ Night and Dawn, different in hue, accordant, etc., as in XII. 2.
 </details>
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/12/02_naktoShAsA_samanasA.md">
 
-<details open><summary><h8>०२ नक्तोषासा समनसा ...{Loading}...</h8></summary>
+<details open><summary><h5>०२ नक्तोषासा समनसा ...{Loading}...</h5></summary>
 <details><summary>Griffith</summary>
 
 Night and Dawn, different in hue, accordant, meeting together, suckle one same infant. Golden between the heaven and earth he shineth. The wealth-possessing Gods supported Agni.
@@ -118,10 +118,13 @@ between heaven and earth the gold disk shines; the wealth-giving gods have susta
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - न᳓क्तोषा᳓सा
+- न᳓क्तोष᳓सा
 - स᳓-मनसा (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१, सहस्य सः पा॰ ६.३.८२)
 - वि᳓-रूपे (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- धाप᳓येते (णिच् पा॰ ३.१.३)
 - शि᳓शुम्
 - ए᳓कम् (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- सम्-ईची᳓ (समासस्य पा॰ ६.१.२२३)
 - द्या᳓वाक्षा᳓मा
 - रुक्मः᳓
 - अन्तः᳓
@@ -130,6 +133,7 @@ between heaven and earth the gold disk shines; the wealth-giving gods have susta
 - देवाः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - अग्नि᳓म् (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - धारयन्
+- द्रविणः-दाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -144,7 +148,6 @@ between heaven and earth the gold disk shines; the wealth-giving gods have susta
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
-- धाप᳓येते (णिच् पा॰ ३.१.३)
 - समीची᳓ (अञ्चेश्छन्दस्यसर्वनामस्थानम् पा॰ ६.१.१७०)
 - द्या᳓वा
 - क्षा᳓म
@@ -176,7 +179,7 @@ between heaven and earth the gold disk shines; the wealth-giving gods have susta
 - शि᳓शुम् (*MS*-4/5, *TS*-6/9, *RV*-26/44, *TB*-0/1, *AV*-1/6, *SB-M*-4/11, *SB-K*-4/12, *VS-M*-5/8, *VS-K*-7/12)
 - ए᳓कम् (*MS*-20/146, *TS*-25/127, *RV*-76/218, *TB*-17/51, *TK*-0/3, *AV*-40/123, *SB-M*-164/615, *SB-K*-146/586, *VS-M*-9/32, *VS-K*-8/27)
 - सम्-ईची᳓ (*MS*-5, *TS*-3, *RV*-10/14, *SB-M*-1/5, *SB-K*-1/5, *VS-M*-2, *VS-K*-3)
-- द्व्या᳓ (*Macdonell*)
+- द्व्या᳓ (एकाच् उदात्तम् पा॰ ६.१.१५८, *Macdonell*)
 - वा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-211, *TS*-155, *RV*-323, *TB*-73, *TK*-10, *AV*-148, *SB-M*-933, *SB-K*-986, *VS-M*-34, *VS-K*-36)
 - क्षा᳓मा (*TS*-2/10, *RV*-2/7, *TB*-0/1, *AV*-1/2, *SB-M*-1, *SB-K*-3, *VS-M*-4, *VS-K*-4)
 - रुक्मः᳓ (*TS*-10/20, *RV*-5/12, *VS-M*-2, काठके रूक्मः)

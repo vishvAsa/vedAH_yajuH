@@ -100,7 +100,7 @@ Indeed this spine, is continuous, as it were. The two ghee libations are its min
 - स᳓रस्वान् (*TS*-1, *RV*-1, *SB-M*-4, *MS*-3)
 - च (अनुदात्तम्, पा॰ ८.१.१८, *AV*-1417, *TS*-1411, *RV*-1096, *TB*-530, *TK*-145, *KS*-766, *MS*-1700)
 - स᳓रस्वती (*TS*-20/45, *RV*-44/54, *TB*-55/87, *AV*-15/32, *SB-M*-36/63, *VS-M*-59/105, *VS-K*-42/78, *KS*-5/11, *MS*-79/122)
-- चेति᳓ (*MW*, *Macdonell*, *Lanman*)
+- चेति᳓ (णिनि प्रत्ययस्वरः पा॰ ३.१.३, *MW*, *Macdonell*, *Lanman*)
 </details>
 
 <details><summary>सायणः</summary>

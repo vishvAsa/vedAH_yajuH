@@ -66,7 +66,7 @@ With reference to that he says "Reach it in the most fragrant place". Further, h
 
 <details><summary>पद-पाठः (यान्त्रिकः - काण्व-ब्राह्मणम् - 3/27 व्यत्यस्त-स्वराः)</summary>
 
-- ज᳓ग्धम् (*Lanman*)
+- ज᳓ग्धम् (धातुस्वरः पा॰ ६.१.१६२, *KS*-0/1, *Lanman*)
 - वै᳓ (*TS*-2126, *TB*-1362, *AV*-194, *RV*-26, *TK*-135, *KS*-314, *MS*-3722)
 - एत᳓त् (*TS*-319/1674, *RV*-40/320, *TB*-182/858, *TK*-12/130, *AV*-100/340, *SB-M*-4802/11086, *VS-M*-17/129, *VS-K*-3/26, *KS*-65/287, *MS*-869/2587)
 - यात᳓-यामम् (*SB-M*-0/14, *TS*-0/10, *KS*-1, *MS*-1/6, *MW*, *Macdonell*)
