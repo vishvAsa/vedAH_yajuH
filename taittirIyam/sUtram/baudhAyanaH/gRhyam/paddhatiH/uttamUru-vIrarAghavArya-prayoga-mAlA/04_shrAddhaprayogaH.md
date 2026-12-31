@@ -1560,6 +1560,45 @@ title = "०४ श्राद्धप्रयोगः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:२२|२३|२४|२५|२६|२७|२८|२९)(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/9_ashvamedha-dvitIya-tRtIyAhar-vidhAnAdi/05">
+<details open><summary>विश्वास-प्रस्तुतिः - २२ अश्वमेवावरुन्धे</summary>
+
+अ᳓श्वमेवा᳓वरुन्धे ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २३ "किँ</summary>
+
+"किँ᳓ स्विदासीत्पिशङ्गिले᳓"त्याह ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २४ रात्रिर्वै</summary>
+
+रा᳓त्रिर्वै᳓ पिशङ्गिला᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २५ रात्रिमेवावरुन्धे</summary>
+
+रा᳓त्रिमेवा᳓वरुन्धे ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २६ "किँ</summary>
+
+"किँ᳓ स्विदासीत्पिलिप्पिले᳓"त्याह ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २७ श्रीर्वै</summary>
+
+श्री᳓र्वै᳓ पिलिप्पिला᳓ ।
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २८ अन्नाद्यमेवावरुन्धे</summary>
+
+अन्ना᳓द्यमेवा᳓वरुन्धे ॥22॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २९ "कस्स्विदेकाकी</summary>
+
+"क᳓स्स्विदेकाकी᳓ चरती᳓"त्याह ।
+</details>
 </div>
 
 [[218]]
@@ -1688,6 +1727,10 @@ title = "०४ श्राद्धप्रयोगः"
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ५२(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/9_ashvamedha-dvitIya-tRtIyAhar-vidhAnAdi/05">
+<details open><summary>विश्वास-प्रस्तुतिः - ५२ ब्रह्मवर्चसमेवावरुन्धे</summary>
+
+ब्रह्मवर्चस᳓मेवा᳓वरुन्धे ॥24॥
+</details>
 </div>
 
 ## दत्तम्

@@ -3501,6 +3501,13 @@ In the *Kumbhakoṇa Prayoga*, prior to the uniting of the rice-balls (*piṇḍ
 </div>
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ११(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/4_upahomAdi/4">
+<details open><summary>विश्वास-प्रस्तुतिः - ११ समानी व</summary>
+
+समानी᳓ व आ᳓कूतिः ।  
+समाना᳓ हृ᳓दयानि वः ।  
+समान᳓मस्तु वो म᳓नः ।  
+य᳓था वस्सु᳓सहा᳓सति ॥38॥
+</details>
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
