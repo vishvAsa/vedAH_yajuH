@@ -20,13 +20,14 @@ Mantras for placing the bricks on the altar.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (4/20 व्यत्यस्त-स्वराः)</summary>
-
-पवि᳓त्रवन्तः [[प᳓रिवा᳓जमा᳓सते|प᳓रिवा᳓जमासते]] ।  
-[[पितै᳓षां|पितै᳓षां᳓]] प्रत्नो᳓ अभि᳓रक्षति व्रत᳓म् ।  
-मह᳓स्समुद्रव्ँ᳓व᳓रुणस्तिरो᳓दधे ।  
-धी᳓रा [[इच्छेकुर्ध᳓रुणेष्वार᳓भम्|इ᳓च्छेकुर्धरु᳓णेष्वार᳓भम्]] ।
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/073/03_pavitravantaH_pari.md">
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+पवि᳓त्रवन्तः प᳓रि वा᳓चम् आसते  
+पितइ᳓षाम् प्रत्नो᳓ अभि᳓ रक्षति व्रत᳓म्  
+महः᳓ समुद्रं᳓ व᳓रुणस् तिरो᳓ दधे  
+धी᳓रा इ᳓च् छेकुर् धरु᳓णेषु आर᳓भम्
 </details>
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/09/073/03_pavitravantaH_pari.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -443,13 +444,14 @@ Sie lagern in der Seihe sich um das Getön, ihr alter Vater hütet des Gesetzes 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (3/21 व्यत्यस्त-स्वराः)</summary>
-
-पवि᳓त्रन्ते वि᳓ततं [[ब्र᳓ह्मणस्प᳓ते|ब्रह्मणस्पते]] ।  
-[[प्र᳓भुर्गा᳓त्राणि|प्रभु᳓र्गा᳓त्राणि]] प᳓र्येषि विश्व᳓तः ।  
-अ᳓तप्ततनूर्न᳓त᳓दामो᳓ अश्नुते ।  
-शृता᳓स इ᳓द्व᳓हन्तस्त᳓त्स᳓माशत ।
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/083/01_pavitraM_te.md">
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+पवि᳓त्रं ते वि᳓ततम् ब्रह्मणस् पते  
+प्रभु᳓र् गा᳓त्राणि प᳓रि एषि विश्व᳓तः  
+अ᳓तप्ततनूर् न᳓ त᳓द् आमो᳓ अश्नुते  
+शृता᳓स इ᳓द् व᳓हन्तस् त᳓त् स᳓म् आशत
 </details>
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/09/083/01_pavitraM_te.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -1025,13 +1027,14 @@ Dein Läutrungsnetz, Gebetes Herr, ist ausgespannt, durch seine Glieder gehst du
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (1/18 व्यत्यस्त-स्वराः)</summary>
-
-अमी᳓ य᳓ ऋ᳓क्षा नि᳓हितास उच्चा᳓ ।  
-न᳓क्तन्द᳓दृश्रे कु᳓हचिद्दि᳓वेयुः ।  
-अ᳓दब्धानि व᳓रुणस्य व्रता᳓नि ।  
-[[विचाक᳓शच्चन्द्र᳓मा|विचा᳓कशच्चन्द्र᳓मा]] न᳓क्षत्रमेति ।
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/024/10_amI_ya.md">
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+अमी᳓ य᳓ ऋ᳓क्षा नि᳓हितास उच्चा᳓  
+न᳓क्तं द᳓दृश्रे कु᳓ह चिद् दि᳓वेयुः  
+अ᳓दब्धानि व᳓रुणस्य व्रता᳓नि  
+विचा᳓कशच् चन्द्र᳓मा न᳓क्तम् एति
 </details>
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/024/10_amI_ya.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
@@ -2913,7 +2916,7 @@ Dies Gut des Gottes Savitar, das labende, begehren wir; Das beste, allerquickend
 
 <details open><summary>विश्वास-प्रस्तुतिः (1/15 व्यत्यस्त-स्वराः)</summary>
 
-अ᳓पागूहत [[सविता|सविता᳓]] तृ᳓भीन् ।  
+अ᳓पागूहत सविता᳓ तृ᳓भीन् ।  
 स᳓र्वान्दिवो᳓ अ᳓न्धसः ।  
 न᳓क्तन्ता᳓न्यभवन्दृशे᳓ ।  
 अ᳓स्थ्यस्थ्ना᳓ सं᳓भविष्यामः ।
@@ -2960,7 +2963,7 @@ Dies Gut des Gottes Savitar, das labende, begehren wir; Das beste, allerquickend
 
 <details><summary>सायण-टीका</summary>
 
-सविता सूर्यो नक्षत्रप्रकाशस्याऽऽवरणेनाऽऽन्ध्यापादकान्सर्वांस्तृभीन्रश्मीन्दिवोऽन्तरिक्षात्सकाशादपागूहतावगूहति रात्रौ गुप्तत्वेन स्थापयति । तस्मात्कारणात्तानि नक्षत्रज्योतींषि नक्तं रात्रौ दृशे दर्शनीयान्यभवन्द्रष्टुं योग्या(नि) भवन्ति । अयमर्थः । अहनि सूर्यरश्मिष्वाविर्भूतेषु तैरभिभूतत्वान्नक्षत्रज्योतींष्यन्धानि भवन्ति प्रकाशरहितानि भवन्ति रात्रौ तु सूर्यः स्वकीयान्रश्मीनुपसंहरत्यत आच्छादकाभावान्नक्षत्रज्योतींषि प्रकाशन्त इति ।
+सविता सूर्यो नक्षत्रप्रकाशस्याऽऽवरणेनाऽऽन्ध्यापादकान्सर्वांस् तृभीन् रश्मीन् दिवो ऽन्तरिक्षात् सकाशाद् अपागूहतावगूहति रात्रौ गुप्तत्वेन स्थापयति । तस्मात्कारणात्तानि नक्षत्रज्योतींषि नक्तं रात्रौ दृशे दर्शनीयान्यभवन्द्रष्टुं योग्या(नि) भवन्ति । अयमर्थः । अहनि सूर्यरश्मिष्वाविर्भूतेषु तैरभिभूतत्वान्नक्षत्रज्योतींष्यन्धानि भवन्ति प्रकाशरहितानि भवन्ति रात्रौ तु सूर्यः स्वकीयान्रश्मीनुपसंहरत्यत आच्छादकाभावान्नक्षत्रज्योतींषि प्रकाशन्त इति ।
 
 अहनि नक्षत्रज्योतिषामभावे दृष्टान्त उच्यते -
 
@@ -2982,10 +2985,10 @@ Dies Gut des Gottes Savitar, das labende, begehren wir; Das beste, allerquickend
 
 <details open><summary>विश्वास-प्रस्तुतिः (6/17 व्यत्यस्त-स्वराः)</summary>
 
-ना᳓म [[ना᳓मैव᳓|नामैव᳓]] [[नाम᳓|ना᳓म]] मे । [50]  
-[[न᳓पुँ᳓सकं|न᳓पुँसकं]] पु᳓माँस्त्र्य᳙स्मि ।  
-[[स्था᳓वरोऽस्म्यथ|स्थावरो᳙ऽस्म्य᳓थ]] ज᳓ड्गमः ।  
-[[यजे᳓य᳓क्षि|यजे᳓यक्षि]] [[य᳓ष्टाहे᳓|यष्टा᳓हे]] च ।
+ना᳓म नामैव᳓ ना᳓म मे । [50]  
+न᳓पुँसकं पु᳓माँस्त्र्य᳙स्मि ।  
+स्थावरो᳙ऽस्म्य᳓थ ज᳓ड्गमः ।  
+यजे᳓यक्षि यष्टा᳓हे च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3097,14 +3100,14 @@ Dies Gut des Gottes Savitar, das labende, begehren wir; Das beste, allerquickend
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (1/25 व्यत्यस्त-स्वराः)</summary>
-
-स्त्रि᳓यस्सतीः᳓ ।  
-ता᳓ उ मे पुँस᳓ आहुः ।  
-प᳓श्यदक्षण्वा᳓न्न᳓ वि᳓चेतदन्धः᳓ ।  
-कवि᳓र्यः᳓ पुत्र᳓स्स᳓ इमा᳓ [[चिकेत|चिके᳓त]] । [51]  
-य᳓स्ता᳓विजाना᳓त्सवितुः᳓ पिता᳓ऽसत् ।
+<div class="js_include" newlevelforh1="2" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/164/16_striyaH_satIstA_N.md">
+<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+स्त्रि᳓यः सती᳓स् ताँ᳓ उ मे पुंस᳓ आहुः  
+प᳓श्यद् अक्षण्वा᳓न् न᳓ वि᳓ चेतद् अन्धः᳓  
+कवि᳓र् यः᳓ पुत्रः᳓ स᳓ ईम् आ᳓ चिकेत  
+य᳓स् ता᳓ विजाना᳓त् स᳓ पितु᳓ष् पिता᳓सत्
 </details>
+</div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/16_striyaH_satIstA_N.md">
 <details><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>

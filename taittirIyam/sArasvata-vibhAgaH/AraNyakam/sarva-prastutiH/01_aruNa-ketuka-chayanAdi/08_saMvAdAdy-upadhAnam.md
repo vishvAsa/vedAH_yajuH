@@ -1167,8 +1167,8 @@ in the shape of the worms etc. they die with the touch of the rays of the sun.[P
 
 <details open><summary>विश्वास-प्रस्तुतिः (3/7 व्यत्यस्त-स्वराः)</summary>
 
-[[अ᳓पैतं|अ᳓पैतं᳓]] मृत्यु᳓ञ्जयति ।  
-य᳓ [[एवव्ँ|एवव्ँ᳓]] [[वेद᳓|वे᳓द]] ।
+अ᳓पैतं᳓ मृत्यु᳓ञ्जयति ।  
+य᳓ एवव्ँ᳓ वे᳓द ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1274,7 +1274,7 @@ That Brahmana, knowing thus, indeed, becomes (the possessor) of the greatest fam
 
 <details open><summary>विश्वास-प्रस्तुतिः (1/3 व्यत्यस्त-स्वराः)</summary>
 
-त᳓स्यैषा᳓ [[भ᳓वति|भवति]] ।
+त᳓स्यैषा᳓ भवति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1532,7 +1532,7 @@ the seer who is far-famed indeed is Indra's hot guest.
 
 <details open><summary>विश्वास-प्रस्तुतिः (1/3 व्यत्यस्त-स्वराः)</summary>
 
-त᳓स्यैषा᳓ [[भ᳓वति|भवति]] ।
+त᳓स्यैषा᳓ भवति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

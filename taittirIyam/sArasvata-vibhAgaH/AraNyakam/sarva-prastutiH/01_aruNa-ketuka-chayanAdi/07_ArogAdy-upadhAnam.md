@@ -159,7 +159,7 @@ he does not leave the Great Meru (-mountain).
 
 <details open><summary>विश्वास-प्रस्तुतिः (1/3 व्यत्यस्त-स्वराः)</summary>
 
-त᳓स्यैषा᳓ [[भ᳓वति|भवति]] ।
+त᳓स्यैषा᳓ भवति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
