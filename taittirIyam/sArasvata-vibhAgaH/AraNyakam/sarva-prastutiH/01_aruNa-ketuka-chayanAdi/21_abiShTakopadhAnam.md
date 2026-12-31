@@ -395,6 +395,7 @@ yát ← yá- (pronoun)
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - तुष्टुवाँ᳓सः
+- तुस्तु-वाँ᳓सः
 - अशेमहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -406,6 +407,7 @@ yát ← yá- (pronoun)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - तुष्टुवाँ᳓सः
+- तुस्तु-वाँ᳓सः
 - अशेमहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -423,16 +425,13 @@ yát ← yá- (pronoun)
 - यजत्राः
 - स्थिरैः᳓
 - अ᳓ङ्गैः
-- तुष्टुवां᳓सस् (*MS*-1, *VS-M*-1, *VS-K*-1/2)
-- तु (अनुदात्तम्, पा॰ ८.१.१८, *TB*-16, *TK*-2, *SB-M*-3, *SB-K*-3, *VS-K*-9, *MS*-23)
-- नू᳓भिः (*MW*)
+- तुष्टुवां᳓सः (*MS*-1, *VS-M*-1, *VS-K*-1/2)
+- तनू᳓भिः (*RV*-30, *TS*-11, *AV*-18, *VS-M*-5, *VS-K*-5)
 - वि (तिङि चोदात्तवति पा॰ ८.१.७१, *TB*-45, *TK*-3, *AV*-1, *SB-M*-424, *SB-K*-339, *VS-M*-2, *VS-K*-2, *MS*-130)
-- ऋशे (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
-- अम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TB*-1, *SB-K*-1, *VS-K*-2, *MS*-3)
+- अ᳓शेम (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, धातुस्वरः पा॰ ६.१.१६२, *RV*-6, *TS*-1, *AV*-2, *VS-M*-1)
 - देव᳓-हितम्
 - य᳓त्
-- आ᳓ (*MS*-1274, *TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-464, *VS-K*-414)
-- अयुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-141, *TS*-2, *TB*-60, *TK*-8, *SB-M*-25, *SB-K*-97)
+- आ᳓युः (*RV*-107, *TS*-79, *TB*-22, *AV*-98, *SB-M*-132, *SB-K*-122, *VS-M*-18, *VS-K*-16, *KS*-23, *MS*-85)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -697,11 +696,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-### English translation:
+**English translation:**
 
 “Let us hear, gods, with our ears, what is good; objects of sacrifice, let us see with our eyes what is good; let us, engaged in your praises, enjoy, with firm limb and (sound) bodies, the term of life granted by the gods.”
 
-### Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Devahitam = (singular) **Prajāpati**, a patriarch or **Brahmā**
 </details>

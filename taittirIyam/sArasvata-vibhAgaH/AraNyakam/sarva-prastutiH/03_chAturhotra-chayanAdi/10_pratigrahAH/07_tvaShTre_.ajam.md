@@ -2,6 +2,11 @@
 title = "०७ त्वष्ट्रे ऽजम्"
 +++
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+त्व᳓ष्ट्रेऽजा᳓म् ।
+</details>
+
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>त्रिभुवनः</summary>

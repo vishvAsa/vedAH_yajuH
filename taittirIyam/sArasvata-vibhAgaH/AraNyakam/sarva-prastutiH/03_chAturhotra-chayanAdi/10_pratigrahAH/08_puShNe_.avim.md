@@ -2,6 +2,11 @@
 title = "०८ पुष्णे ऽविम्"
 +++
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पूष्णे᳓ऽविम् ।
+</details>
+
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>त्रिभुवनः</summary>

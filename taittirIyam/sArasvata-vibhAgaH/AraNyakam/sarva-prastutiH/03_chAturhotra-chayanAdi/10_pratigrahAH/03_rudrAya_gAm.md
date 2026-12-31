@@ -2,6 +2,11 @@
 title = "०३ रुद्राय गाम्"
 +++
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+रुद्रा᳓य गा᳓म् ।
+</details>
+
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>त्रिभुवनः</summary>

@@ -294,9 +294,6 @@ Those, who knowing thus perform (the rite) of fourteen nights, prosper in both w
 
 In that the Prsthas are performed in succession [1], they conquer by them yonder world.
 </details>
-</details>
-A
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 

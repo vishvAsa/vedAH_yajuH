@@ -592,13 +592,6 @@ these are the teats of Ida, 'Ida is invoked'-Vayu is the calf-
 - वायुः᳓ (यासुट् परस्मैपदेषूदात्तो ङिच्च पा॰ ३.४.१०३)
 - वत्सः᳓
 </details>
-</details>
-
-ए॒ते । वै । इडा॑यै । स्तनाः॑ ।   
-इडा॑ । उप॑हू॒तेत्युप॑-हू॒ता॒ । इति॑ ।   
-वा॒युः । व॒त्सः ।   
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>भट्टभास्कर-टीका</summary>
 

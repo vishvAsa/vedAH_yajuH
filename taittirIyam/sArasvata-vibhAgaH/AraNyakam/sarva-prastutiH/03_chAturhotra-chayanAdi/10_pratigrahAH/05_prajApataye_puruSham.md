@@ -2,6 +2,11 @@
 title = "०५ प्रजापतये पुरुषम्"
 +++
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रजा᳓पतये पु᳓रुषम् ।
+</details>
+
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>त्रिभुवनः</summary>

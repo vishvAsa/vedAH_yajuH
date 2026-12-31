@@ -1089,10 +1089,6 @@ ________
 Thou art a horse;  
 be for my enjoyment [2]. 
 </details>
-</details>
-_____
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् (संयुक्तम्)</summary>
 

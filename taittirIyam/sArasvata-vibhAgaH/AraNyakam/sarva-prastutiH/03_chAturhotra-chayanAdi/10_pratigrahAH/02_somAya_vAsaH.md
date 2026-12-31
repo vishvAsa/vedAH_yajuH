@@ -10,6 +10,11 @@ title = "०२ सोमाय वासः"
 </details>
 </details>
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सो᳓माय वा᳓सः ।
+</details>
+
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>त्रिभुवनः</summary>

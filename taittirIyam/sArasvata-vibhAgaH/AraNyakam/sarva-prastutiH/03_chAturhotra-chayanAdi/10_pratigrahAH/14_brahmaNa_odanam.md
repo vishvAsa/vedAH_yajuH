@@ -2,6 +2,11 @@
 title = "१४ ब्रह्मण ओदनम्"
 +++
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ब्र᳓ह्मण ओदन᳓म् ।
+</details>
+
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>त्रिभुवनः</summary>

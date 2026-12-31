@@ -2,6 +2,11 @@
 title = "१६ उत्तानायाङ्गिरसायनः"
 +++
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्ताना᳓याङ्गीरसा᳓या᳓नः ।
+</details>
+
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>त्रिभुवनः</summary>

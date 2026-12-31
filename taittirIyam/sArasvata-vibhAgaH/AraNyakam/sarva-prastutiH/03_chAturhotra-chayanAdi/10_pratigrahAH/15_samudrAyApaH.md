@@ -2,6 +2,11 @@
 title = "१५ समुद्रायापः"
 +++
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समुद्रा᳓या᳓पः ।
+</details>
+
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>त्रिभुवनः</summary>

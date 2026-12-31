@@ -2,6 +2,11 @@
 title = "०९ निरृत्या अश्वतर-गर्दभौ"
 +++
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नि᳓र्ऋत्या अश्वतर-गर्दभौ᳓ ।
+</details>
+
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>त्रिभुवनः</summary>

@@ -2,6 +2,11 @@
 title = "११ गन्धर्वाप्सराभ्यः"
 +++
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+गन्धर्वाप्सरा᳓भ्यस् स्रगलङ्करणे᳓ ।
+</details>
+
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>त्रिभुवनः</summary>

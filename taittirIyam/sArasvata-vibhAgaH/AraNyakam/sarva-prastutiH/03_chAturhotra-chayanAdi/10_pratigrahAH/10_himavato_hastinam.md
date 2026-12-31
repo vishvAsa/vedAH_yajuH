@@ -2,6 +2,11 @@
 title = "१० हिमवतो हस्तिनम्"
 +++
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+हिम᳓वतो हस्ति᳓नम् ।
+</details>
+
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>त्रिभुवनः</summary>

@@ -252,6 +252,11 @@ title = "०४ श्राद्धप्रयोगः"
 [[197]]
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - ११(?:\s|$).*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/2_somayAgArambhaH/10_shAlApraveshAdikam">
+<details open><summary>विश्वास-प्रस्तुतिः - ११ वरुणोऽसि</summary>
+
++++(तादात्म्येनाऽधुना)+++ व᳓रुणोऽसि धृत᳓व्रतो, वारुण᳓म् असि ।  
++++('वरुणो वा एष यजमानमभ्यैति यत्क्रीतस्सोम उपनद्धः' इति ब्राह्मणम् ।)+++
+</details>
 </div>
 
  इति उत्पूय । उत्तरेणाग्निं दर्भेषु सादयित्वा - दर्भैः प्रच्छाद्य - वरुणाय नमः - सकलाराधनैः स्वर्चितम् ॥

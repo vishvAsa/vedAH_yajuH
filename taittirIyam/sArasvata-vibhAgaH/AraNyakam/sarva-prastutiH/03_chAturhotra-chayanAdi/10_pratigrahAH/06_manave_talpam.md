@@ -2,6 +2,11 @@
 title = "०६ मनवे तल्पम्"
 +++
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+म᳓नवे त᳓ल्पम् ।
+</details>
+
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>त्रिभुवनः</summary>

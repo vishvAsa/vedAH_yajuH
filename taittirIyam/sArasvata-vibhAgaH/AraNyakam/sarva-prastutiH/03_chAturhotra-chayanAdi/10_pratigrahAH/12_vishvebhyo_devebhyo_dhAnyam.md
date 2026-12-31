@@ -2,6 +2,11 @@
 title = "१२ विश्वेभ्यो देवेभ्यो धान्यम्"
 +++
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वि᳓श्वेभ्यो देवे᳓भ्यो धान्य᳓म् ।
+</details>
+
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>त्रिभुवनः</summary>
