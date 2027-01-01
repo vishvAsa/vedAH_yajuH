@@ -32,7 +32,7 @@ unicode_script: devanagari
 
 <details open><summary>1/02/05/03 …{Loading}…</summary>
 
-कर्तपत्यम् अनायुष्यं च ३
++++(नरक-विशेषः→)+++कर्तपत्यम् अनायुष्यं च ३
 </details>
 
 </div>
@@ -41,7 +41,7 @@ unicode_script: devanagari
 
 <details open><summary>1/02/05/04 …{Loading}…</summary>
 
-तस्माद् ऋषयो ऽवरेषु न जायन्ते नियमाति-क्रमात् ४
+तस्माद् ऋषयो ऽवरेषु न जायन्ते नियमातिक्रमात् ४
 </details>
 
 </div>
@@ -50,7 +50,8 @@ unicode_script: devanagari
 
 <details open><summary>1/02/05/05 …{Loading}…</summary>
 
-श्रुतर्षयस्तु भवन्ति केचित्कर्मफलशेषेण पुनःसंभवे ५
++++(मन्त्रकृतो न चेद् अपि)+++ श्रुत-र्षयस् तु भवन्ति केचित्  
+कर्म-फल-शेषेण पुनः-संभवे ५
 </details>
 
 </div>

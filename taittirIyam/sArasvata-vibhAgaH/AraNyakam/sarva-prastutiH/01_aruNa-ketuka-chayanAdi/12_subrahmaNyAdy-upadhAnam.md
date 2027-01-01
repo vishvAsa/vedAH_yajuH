@@ -1019,10 +1019,10 @@ Komm Indra mit den Füchsen her, den muntern, mit dem Pfauenschweif; Nicht fang 
 
 <details open><summary>विश्वास-प्रस्तुतिः (4/10 व्यत्यस्त-स्वराः)</summary>
 
-[[अग्नि᳓र्विभ्रा᳓ष्टिवसनः|अग्नि᳓र्वि᳓भ्राष्टिवसनः]] ।  
-[[वायु᳓श्श्वे᳓तसिकद्रुकः᳓|वायु᳓श्श्वेतसिकद्रुकः᳓]] ।  
+अग्नि᳓र्वि᳓भ्राष्टिवसनः ।  
+वायु᳓श्श्वेतसिकद्रुकः᳓ ।  
 सव्ँवत्सरो᳓ विषूव᳓र्णैः ।  
-[[नि᳓त्यास्ते᳓ऽनु᳓चरास्तव᳓|नि᳓त्यास्ते᳓ऽनुचरा᳓स्त᳓व]] ।
+नि᳓त्यास्ते᳓ऽनुचरा᳓स्त᳓व ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1319,7 +1319,7 @@ the place and the quantity (of them) have been mentioned before this.
 बृ᳓हस्प᳓तिश्च सविता᳓ च ।  
 विश्व᳓रूपैरिहा᳓गताम् ।  
 र᳓थेनोदकव᳓र्त्मना ।  
-अप्सु᳓षा [[इति|इ᳓ति]] [[त᳓द्द्वयोः|त᳓द्द्व᳓योः]] ।
+अप्सु᳓षा इ᳓ति त᳓द्द्व᳓योः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1495,7 +1495,7 @@ the place and the quantity (of them) have been mentioned before this.
 
 <details open><summary>विश्वास-प्रस्तुतिः (1/3 व्यत्यस्त-स्वराः)</summary>
 
-त᳓स्यैषा᳓ [[भ᳓वति|भवति]] ।
+त᳓स्यैषा᳓ भवति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

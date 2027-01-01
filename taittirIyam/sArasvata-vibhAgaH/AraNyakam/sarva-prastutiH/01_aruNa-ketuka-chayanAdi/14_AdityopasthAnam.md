@@ -30,8 +30,8 @@ Mantras for placing bricks etc.
 
 <details open><summary>विश्वास-प्रस्तुतिः (3/12 व्यत्यस्त-स्वराः)</summary>
 
-यो᳓ऽसौ [[तप᳓न्नुदे᳓ति|त᳓पन्नुदे᳓ति]] ।  
-स᳓ स᳓र्वेषां भूता᳓नां [[प्राणा᳓नादा᳓योदे᳓ति|प्राणा᳓नादा᳓यो᳓देति]] ।
+यो᳓ऽसौ त᳓पन्नुदे᳓ति ।  
+स᳓ स᳓र्वेषां भूता᳓नां प्राणा᳓नादा᳓यो᳓देति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -133,7 +133,7 @@ do not rise taking the breaths of my progeny, nor of my cattle, nor mine.
 <details open><summary>विश्वास-प्रस्तुतिः (2/11 व्यत्यस्त-स्वराः)</summary>
 
 असौ᳓ योऽस्तमे᳓ति ।  
-स᳓ स᳓र्वेषां भूता᳓नां [[प्राणा᳓नादा᳓यास्त᳓मे᳓ति|प्राणा᳓नादा᳓या᳓स्तमेति]] ।
+स᳓ स᳓र्वेषां भूता᳓नां प्राणा᳓नादा᳓या᳓स्तमेति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -226,7 +226,7 @@ do not set taking the breaths of my progeny, nor of my cattle, nor mine.
 <details open><summary>विश्वास-प्रस्तुतिः (2/10 व्यत्यस्त-स्वराः)</summary>
 
 असौ᳓ य᳓ आपू᳓र्यति ।  
-स᳓ स᳓र्वेषां भूता᳓नां [[प्राणै᳓रापू᳓र्यति|प्राणै᳓रा᳓पूर्यति]] ।
+स᳓ स᳓र्वेषां भूता᳓नां प्राणै᳓रा᳓पूर्यति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -265,7 +265,7 @@ do not set taking the breaths of my progeny, nor of my cattle, nor mine.
 <details open><summary>विश्वास-प्रस्तुतिः (2/10 व्यत्यस्त-स्वराः)</summary>
 
 मा᳓ मे प्रजा᳓या मा᳓ पशूना᳓म् ।  
-मा᳓ म᳓म [[प्राणै᳓रापू᳓रिष्ठाः|प्राणै᳓रा᳓पूरिष्ठाः]] ।
+मा᳓ म᳓म प्राणै᳓रा᳓पूरिष्ठाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -379,7 +379,7 @@ do not diminish taking the breaths of my progeny, nor of my cattle, nor mine.
 <details open><summary>विश्वास-प्रस्तुतिः (2/12 व्यत्यस्त-स्वराः)</summary>
 
 अमू᳓नि न᳓क्षत्राणि ।  
-स᳓र्वेषां भूता᳓नां [[प्राणै᳓र᳓पप्रसर्पन्ति|प्राणै᳓रपप्र᳓सर्पन्ति]] चो᳓त्सर्पन्ति च ।
+स᳓र्वेषां भूता᳓नां प्राणै᳓रपप्र᳓सर्पन्ति चो᳓त्सर्पन्ति च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -425,7 +425,7 @@ do not diminish taking the breaths of my progeny, nor of my cattle, nor mine.
 <details open><summary>विश्वास-प्रस्तुतिः (2/14 व्यत्यस्त-स्वराः)</summary>
 
 मा᳓ मे प्रजा᳓या मा᳓ पशूना᳓म् ।  
-मा᳓ म᳓म [[प्राणै᳓र᳓पप्रसृपत|प्राणै᳓रपप्र᳓सृपत]] मो᳓त्सृपत ।
+मा᳓ म᳓म प्राणै᳓रपप्र᳓सृपत मो᳓त्सृपत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -476,7 +476,7 @@ do not go away and come taking the breaths of my progeny, nor of my cattle, nor 
 <details open><summary>विश्वास-प्रस्तुतिः (2/15 व्यत्यस्त-स्वराः)</summary>
 
 इमे᳓ मा᳓साश्चार्धमासा᳓श्च ।  
-स᳓र्वेषां भूता᳓नां [[प्राणै᳓र᳓पप्रसर्पन्ति|प्राणै᳓रपप्र᳓सर्पन्ति]] चो᳓त्सर्पन्ति च ।
+स᳓र्वेषां भूता᳓नां प्राणै᳓रपप्र᳓सर्पन्ति चो᳓त्सर्पन्ति च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -520,7 +520,7 @@ do not go away and come taking the breaths of my progeny, nor of my cattle, nor 
 <details open><summary>विश्वास-प्रस्तुतिः (2/14 व्यत्यस्त-स्वराः)</summary>
 
 मा᳓ मे प्रजा᳓या मा᳓ पशूना᳓म् ।  
-मा᳓ म᳓म [[प्राणै᳓र᳓पप्रसृपत|प्राणै᳓रपप्र᳓सृपत]] मो᳓त्सृपत ।
+मा᳓ म᳓म प्राणै᳓रपप्र᳓सृपत मो᳓त्सृपत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -566,7 +566,7 @@ do not go and come taking the breaths of my progeny, nor of my cattle, nor mine.
 <details open><summary>विश्वास-प्रस्तुतिः (2/12 व्यत्यस्त-स्वराः)</summary>
 
 इम᳓ ऋत᳓वः ।  
-स᳓र्वेषां भूता᳓नां [[प्राणै᳓र᳓पप्रसर्पन्ति|प्राणै᳓रपप्र᳓सर्पन्ति]] चो᳓त्सर्पन्ति च ।
+स᳓र्वेषां भूता᳓नां प्राणै᳓रपप्र᳓सर्पन्ति चो᳓त्सर्पन्ति च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -607,7 +607,7 @@ These seasons go and come taking the breaths of all the beings;
 <details open><summary>विश्वास-प्रस्तुतिः (2/14 व्यत्यस्त-स्वराः)</summary>
 
 मा᳓ मे प्रजा᳓या मा᳓ पशूना᳓म् ।  
-मा᳓ म᳓म [[प्राणै᳓र᳓पप्रसृपत|प्राणै᳓रपप्र᳓सृपत]] मो᳓त्सृपत । [65]
+मा᳓ म᳓म प्राणै᳓रपप्र᳓सृपत मो᳓त्सृपत । [65]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -653,7 +653,7 @@ do not go and come taking the breaths of my progeny, nor of my cattle, nor mine.
 <details open><summary>विश्वास-प्रस्तुतिः (2/12 व्यत्यस्त-स्वराः)</summary>
 
 अयँ᳓ सव्ँवत्सरः᳓ ।  
-स᳓र्वेषां भूता᳓नां [[प्राणै᳓र᳓पप्रसर्पति|प्राणै᳓रपप्र᳓सर्पति]] चो᳓त्सर्पति च ।
+स᳓र्वेषां भूता᳓नां प्राणै᳓रपप्र᳓सर्पति चो᳓त्सर्पति च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -702,7 +702,7 @@ do not go and come taking the breaths of my progeny, nor of my cattle, nor mine.
 <details open><summary>विश्वास-प्रस्तुतिः (2/14 व्यत्यस्त-स्वराः)</summary>
 
 मा᳓ मे प्रजा᳓या मा᳓ पशूना᳓म् ।  
-मा᳓ म᳓म [[प्राणै᳓र᳓पप्रसृप|प्राणै᳓रपप्र᳓सृप]] मो᳓त्सृप ।
+मा᳓ म᳓म प्राणै᳓रपप्र᳓सृप मो᳓त्सृप ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -745,7 +745,7 @@ do not go and come taking the breaths of my progeny, nor of my cattle, nor mine.
 <details open><summary>विश्वास-प्रस्तुतिः (2/12 व्यत्यस्त-स्वराः)</summary>
 
 इद᳓म᳓हः ।  
-स᳓र्वेषां भूता᳓नां [[प्राणै᳓र᳓पप्रसर्पति|प्राणै᳓रपप्र᳓सर्पति]] चो᳓त्सर्पति च ।
+स᳓र्वेषां भूता᳓नां प्राणै᳓रपप्र᳓सर्पति चो᳓त्सर्पति च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -781,7 +781,7 @@ do not go and come taking the breaths of my progeny, nor of my cattle, nor mine.
 <details open><summary>विश्वास-प्रस्तुतिः (2/14 व्यत्यस्त-स्वराः)</summary>
 
 मा᳓ मे प्रजा᳓या मा᳓ पशूना᳓म् ।  
-मा᳓ म᳓म [[प्राणै᳓र᳓पप्रसृप|प्राणै᳓रपप्र᳓सृप]] मो᳓त्सृप ।
+मा᳓ म᳓म प्राणै᳓रपप्र᳓सृप मो᳓त्सृप ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

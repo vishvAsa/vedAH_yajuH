@@ -283,7 +283,7 @@ unicode_script: devanagari
 
 <details open><summary>1/02/05/03 …{Loading}…</summary>
 
-कर्तपत्यम् अनायुष्यं च ३
++++(नरक-विशेषः→)+++कर्तपत्यम् अनायुष्यं च ३
 </details>
 
 </div>
@@ -292,7 +292,7 @@ unicode_script: devanagari
 
 <details open><summary>1/02/05/04 …{Loading}…</summary>
 
-तस्माद् ऋषयो ऽवरेषु न जायन्ते नियमाति-क्रमात् ४
+तस्माद् ऋषयो ऽवरेषु न जायन्ते नियमातिक्रमात् ४
 </details>
 
 </div>
@@ -303,7 +303,8 @@ unicode_script: devanagari
 
 <details open><summary>1/02/05/07 …{Loading}…</summary>
 
-यत्किं च समाहितो ऽब्रह्माप्य् आचार्याद् उपयुङ्क्ते ब्रह्मवद् एव तस्मिन् फलं भवति ७
+यत् किं च समाहितो ऽब्रह्माप्य् आचार्याद् उपयुङ्क्ते  
+ब्रह्मवद् एव तस्मिन् फलं भवति ७
 </details>
 
 </div>
