@@ -3544,7 +3544,7 @@ Mantra for passing through two Palasa sticks planted over the pits.
 य᳓द् वै᳓ देव᳓स्य सवितुः᳓ पवि᳓त्रँ  
 सह᳓स्रधारव्ँ वि᳓ततम् अन्त᳓रिक्षे ।  
 ये᳓ना᳓पुनाद् इ᳓न्द्रम् अ᳓नार्तम् आ᳓र्त्यै  
-ते᳓नाहं᳓ माँ᳓ सर्व᳓तनुं पुनामि ।
+ते᳓नाहं᳓ माँ᳓ स᳓र्वतनुं पुनामि ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/04_pitR-medhAdi/03_yama-sUktam/11_yad_vai_devasya.md">
@@ -3559,7 +3559,7 @@ What is, verily, thousand-streamed, purifying (ray) of the divine Savitr, spread
 येनापु॑ना॒दिन्द्र॒मना॑र्त॒मार्त्यै॒ तेना॒हं माँ स॒र्वत॑नुं पुनामि ।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - 1/18 व्यत्यस्त-स्वराः)</summary>
 
 - य᳓त् (*TS*-1461/3383, *RV*-1325/4011, *TB*-102/728, *TK*-6/66, *AV*-726/3120, *SB-M*-4454/8327, *SB-K*-4555/8438, *VS-M*-5/244, *VS-K*-37/456, *KS*-257/818, *MS*-1830/3763)
 - वै᳓ (*TS*-2126, *RV*-26, *TB*-670, *TK*-82, *SB-K*-7309, *KS*-314, *MS*-3722)
@@ -3577,7 +3577,7 @@ What is, verily, thousand-streamed, purifying (ray) of the divine Savitr, spread
 - ते᳓न (*TS*-295/4763, *RV*-62/3136, *TB*-101/1327, *TK*-10/135, *AV*-217/3165, *SB-M*-616/20457, *SB-K*-684/20018, *VS-M*-24/268, *VS-K*-25/395, *KS*-80/1225, *MS*-494/5550)
 - अह᳓म् (*TS*-162/565, *RV*-198/1308, *TB*-18/114, *AV*-254/1252, *SB-M*-268/723, *SB-K*-254/728, *VS-M*-4/127, *VS-K*-15/178, *KS*-58/242, *MS*-160/641)
 - मा᳓म् (*TS*-31/565, *RV*-50/1308, *TB*-8/114, *AV*-47/1252, *SB-M*-42/723, *SB-K*-47/728, *VS-M*-4/127, *VS-K*-6/178, *KS*-12/242, *MS*-37/641)
-- सर्व᳓-तनुम् (स᳓र्व (*MW*) + तनु᳓ (*MW*), बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- सर्व᳓-तनुम् → **स᳓र्व-तनुम्** (*AV*-0/1, स᳓र्व (*TS*-10/281, *RV*-6/68, *AV*-11/443, *SB-M*-28/1221, *SB-K*-95/2224, *MS*-28/419, *MW*), बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - पुनामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-2, *SB-K*-5, *MS*-4)
 </details>
 

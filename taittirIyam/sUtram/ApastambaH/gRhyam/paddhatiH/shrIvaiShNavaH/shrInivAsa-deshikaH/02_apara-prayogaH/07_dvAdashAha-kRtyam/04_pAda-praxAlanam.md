@@ -40,7 +40,7 @@ title = "०४ पाद-प्रक्षालनम्"
 
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_07_mRttike/05_gandhadvArAn_durAdharShAn.md">
 गन्ध᳓द्वारान् दुराधर्षा᳓न्  
-नित्य᳓-पुष्टाङ् करीषि᳓णीम् ।  
+नि᳓त्य-पुष्टाङ् करीषि᳓णीम् ।  
 ईश्वरीँ᳓ स᳓र्व-भूतानान्  
 त्वा᳓म् **इहो᳓पह्वये** श्रि᳓यम् ॥
 </div>
